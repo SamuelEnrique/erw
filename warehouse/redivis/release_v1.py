@@ -228,6 +228,7 @@ for _t in ("boem_renewable_leases", "egrid_power_plants", "eia861_utility_sales"
            "eia_gas_other_uses_state_annual",
            "elexon_gb_demand_daily",
            "energinet_dk_production_hourly",
+           "ast_latvia_monthly",
            "seps_slovakia_annual",
            "eurostat_supply_diversity_annual",
            "eurostat_import_concentration_annual",

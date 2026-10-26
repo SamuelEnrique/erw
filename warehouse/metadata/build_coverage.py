@@ -289,6 +289,7 @@ SECTOR_RULES = [
     (r"^eia_gas_other_uses_state_annual$", "gas"),  # session 2164: EIA's gas vehicle, lease and plant, pipeline fuel and deliveries by state
     (r"^elexon_gb_demand_daily$", "power"),  # session 2162: Elexon's BMRS, Great Britain's daily demand outturn
     (r"^energinet_dk_production_hourly$", "power"),  # session 2217: Energinet, Denmark's production, consumption and exchanges an hour
+    (r"^ast_latvia_monthly$", "power"),  # session 2835: AST, Latvia's electricity production by type and balance a month from 2022
     (r"^seps_slovakia_annual$", "power"),  # session 2834: SEPS, Slovakia's gross electricity production, consumption and balance a year, 1983 to 2019
     (r"^eurostat_supply_diversity_annual$", "power;gas;oil;coal"),  # session 2832: Eurostat's nrg_ind_di, the diversity index of energy supply a year
     (r"^eurostat_import_concentration_annual$", "power;gas;oil;coal"),  # session 2827: Eurostat's nrg_ind_ioc, the EU's energy import origin concentration by fuel a year
