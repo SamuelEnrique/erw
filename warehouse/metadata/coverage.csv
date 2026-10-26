@@ -559,6 +559,7 @@ sbs_samoa_electricity_annual,sbs,,17,P1Y,2008-01-01T00:00:00Z,2025-01-01T00:00:0
 scarcity_hours_by_grid,scarcity,caiso_dam;caiso_rtm;ercot_dam;ercot_rtm,2,PT1H,2023-10-01T06:00:00Z,2026-10-01T07:00:00Z,178886,erw:scarcity_hours_by_grid,2026-10-13T18:59:37Z,pass,public,power,yes,derived
 scb_sweden_electricity_monthly,scb,,11,P1M,1974-01-01T00:00:00Z,2026-08-01T00:00:00Z,6059,scb:TAB1011,2026-10-24T03:01:41Z,pass,public,power,no,source
 scripps_co2_mlo_monthly,scripps,,1,P1M,1958-03-01T00:00:00Z,2026-09-01T00:00:00Z,1636,scripps:co2_mlo_monthly,2026-10-23T23:42:11Z,pass,public,carbon,no,source
+seps_slovakia_annual,seps,,3,P1Y,1983-01-01T00:00:00Z,2019-01-01T00:00:00Z,111,seps:vyroba_spotreba_1983_2019,2026-10-26T08:01:49Z,pass,internal,power,no,source
 shoulder_hours_monthly,CAISO;ERCOT,,3,P1D;P1M;P1Y,2019-01-01T00:00:00Z,2026-10-06T00:00:00Z,27197,erw:shoulder_hours,2026-10-19T11:43:46Z,pass,public,power,yes,derived
 siea_solomon_electricity_annual,siea,,6,P1Y,2017-01-01T00:00:00Z,2025-01-01T00:00:00Z,49,siea_sb:annual_report_2025_energy_produced,2026-10-25T04:52:48Z,pass,internal,power,no,source
 singstat_singapore_electricity,singstat,,18,P1M;P1Y,1975-01-01T00:00:00Z,2026-06-01T00:00:00Z,1009,singstat:M890831_M890841,2026-10-24T21:29:00Z,pass,public,power,no,source
