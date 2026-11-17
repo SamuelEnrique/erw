@@ -13,11 +13,14 @@ warn_mb: 6000 # was 350 (session 36C): load.py prints a warning above this, afte
 # Loaded whole, every run.
 full:
   - '^ercot_peak_premium_(annual|monthly)$'      # the two derived peak-premium tables
+  - '^ercot_peak_premium_node_monthly$'          # session 7020 (done-line request 35): the metrics per settlement point (about 17,500 rows)
+  - '^ercot_storage_rt_offers_monthly$'          # session 7020 (done-line request 30): the fleet's real-time offers to sell by price (about 175 rows)
   - '^news_index$'                               # the public news index
   - '^eia860m_retired_generators$'                # entities; session 19 human ruling: the operating and
                                                  # planned generators reach Supabase through energy_projects
   - '^(?!lbnl_)[a-z]+_interconnection_queue$'   # entities tables (session 62: not Berkeley Lab's national history)
   - '^eia_fuel_spot_prices$'
+  - '^eia_crude_first_purchase_prices$'      # session 7016 (done-line request 24): the states' first purchase prices for /severance (about 2,600 rows)
   # session 207: fred_daily_spot_prices is retired (warehouse/metadata/retired_tables.csv); its rows in Supabase stay
   # until a person runs load.py --prune
   - '^energy_deals$'                            # session 15: the deal tracker (public; the evidence table is internal)
