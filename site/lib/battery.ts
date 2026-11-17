@@ -64,7 +64,7 @@ export const DIFFICULTIES: Record<Difficulty, { label: string; forecastHours: nu
 export const START_MONEY = 5;
 /** Session 63: Hard's grid emergency (game rules). The spike: the day's dearest clock hour (vppHour on the real prices)
  * climbs toward the cap, each of its four intervals a share of the way from its real price to the cap; the cap is
- * ERCOT's system-wide offer cap since 2023 (USD 5,000/MWh), used for every grid. The outage: the eight intervals (two
+ * ERCOT's system-wide offer cap since 1 January 2022 (USD 5,000/MWh; ERCOT market notice M-A120721-01; session 7535 corrected "since 2023"), used for every grid. The outage: the eight intervals (two
  * hours) after the spike hour, the grid down: no buying or selling, and the house draws 1.5 kW from the battery (an
  * assumption: a home's evening load with air conditioning; the reserve is for exactly this). */
 export const EMERGENCY = { cap: 5000, ramp: [0.25, 0.5, 0.75, 0.9], outageIntervals: 8, houseKw: 1.5 };
@@ -412,6 +412,13 @@ export function optimum(prices: number[], r: Rules = V1, solar?: number[] | null
       }
       for (const a of [1, 0, -1] as Action[]) {
         const x = step(n.soc, a, P[i], r);
+        // session 7535 (docs/reviews/battery-game-faults-2026-11-16.md, row 3): a charge into a full battery or a sale
+        // from an empty one (or one at its reserve) moves nothing and is waiting in every respect (no cash, no wear, no
+        // delivery, the roof's money the same); it is not kept as a move, so the debrief and the replay never say the
+        // perfect battery "charged" through hours it sat full. The score is unchanged. Session 7535 (row 4): "moves
+        // nothing" is read at the states' own grain (a nanowatt-hour, the key below), so a sale of a rounding residue
+        // (1e-15 kWh left after a charge and a sale) is not kept as a move either.
+        if (a !== 0 && Math.round(x.soc * 1e9) === Math.round(n.soc * 1e9)) continue;
         const value = n.value + x.cash - x.wear + roofSale(sun[i], P[i], x.soc - n.soc, r).usd + (inVpp ? (x.delivered * bonusPrice) / 1000 : 0);
         if (r.money0 + value < 0) { endAt({ soc: x.soc, value, prev: n, a }, i); continue; }  // bankrupt: the game ends
         const k = Math.round(x.soc * 1e9);

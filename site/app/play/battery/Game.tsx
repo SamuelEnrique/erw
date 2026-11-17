@@ -388,7 +388,7 @@ const fromDraft = (d: Record<keyof Settings, string>): Settings => ({
  * checked against) and no battery at all; each with what it earned, what it bought and sold, and the average price of
  * each (tally: simulate()'s own path). One sentence under it says why the battery earns what it does. Until then the end
  * was three lines (session 66's EndLines); the hour lost the most is now its own line, on Normal and Hard. */
-function EndTable({ mine, perfect, none, rules, big }: { mine: Tally; perfect: Tally; none: number; rules: Rules; big: boolean }) {
+export function EndTable({ mine, perfect, none, rules, big }: { mine: Tally; perfect: Tally; none: number; rules: Rules; big: boolean }) {
   const p = (v: number | null) => (v === null ? "" : v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
   const kwh = (v: number) => v.toFixed(2);  // session 290: the unit is in the column's head, so a cell fits 390 px
   // session 2402: each row's hover names where its figures come from: the game's own model (lib/battery.ts, simulate and
@@ -423,7 +423,7 @@ function EndTable({ mine, perfect, none, rules, big }: { mine: Tally; perfect: T
       <p className="mt-1 text-xs text-muted">Under each amount, its average price in USD per MWh{rules.emergency ? "; on Hard the emergency hour's prices are a game rule" : ""}. {none !== 0 ? "No battery: the roof's power alone, sold as it is made." : "With no battery nothing is bought or sold, and nothing is earned."}</p>
       <p className={`mt-2 ${big ? "text-base" : "text-sm"}`} data-end-why>
         {spread !== null
-          ? <>A battery earns the spread: the perfect battery bought at an average of {p(perfect.buyPrice)} and sold at {p(perfect.sellPrice)} USD per MWh, {p(spread)} apart, and loses {Math.round((1 - rules.eta ** 2) * 100)} percent of the energy on the round trip{rules.deg > 0 ? `, plus ${usd(rules.deg)} of wear on each kWh it sells` : ""}. It starts half full, so it can sell more than it buys.</>
+          ? <>A battery earns the spread: the perfect battery bought at an average of {p(perfect.buyPrice)} and sold at {p(perfect.sellPrice)} USD per MWh, {p(spread)} apart, and loses {Math.round((1 - rules.eta ** 2) * 100)} percent of the energy on the round trip{rules.deg > 0 ? `, plus ${usd(rules.deg)} of wear on each kWh it draws out of the battery (each kWh sold is less, after the loss on the way out)` : ""}. It starts half full, so it can sell more than it buys.</>
           : perfect.soldKwh > 0
             ? <>The perfect battery only sold, at an average of {p(perfect.sellPrice)} USD per MWh: no price that day paid for charging again after the round trip&apos;s loss. It starts half full.</>
             : <>No hour that day paid for the round trip: the perfect battery&apos;s best play was to wait.</>}
@@ -435,7 +435,7 @@ function EndTable({ mine, perfect, none, rules, big }: { mine: Tally; perfect: T
 /** Session 66: the one hour where the player lost the most against the perfect battery, with what it did then and at
  * what price (worstHour over simulate()'s earnings per interval). Session 290: a line under the end table (it was the
  * third of session 66's three lines). */
-function WorstHour({ level, rules, mine, perfect }: { level: GameLevel; rules: Rules; mine: Result; perfect: Result }) {
+export function WorstHour({ level, rules, mine, perfect }: { level: GameLevel; rules: Rules; mine: Result; perfect: Result }) {
   const w = worstHour(level.price, mine, perfect, rules);
   const from = (i: number) => clock(level.tz, level.ts_utc[i]);
   const to = (i: number) => clock(level.tz, new Date(Date.parse(level.ts_utc[i]) + 15 * 60_000).toISOString());
@@ -458,7 +458,7 @@ function WorstHour({ level, rules, mine, perfect }: { level: GameLevel; rules: R
 }
 
 /** Why a play ended early, in words. Session 66: lights out costs money, and the note says what and why. */
-function EarlyEnd({ mine, at }: { mine: Result; at: string }) {
+export function EarlyEnd({ mine, at }: { mine: Result; at: string }) {
   if (mine.why === "bankrupt") {
     return <p className="mt-1 text-sm" role="status">Out of money at {at}: below $0 the game ends (a game rule). Buying when power is dear costs more than the battery can earn back.</p>;
   }
@@ -495,7 +495,7 @@ const PREVIEW_MS = 5000;
 // Session 3600 (ruling 2: the average and some of the variance): the numbers come from lib/battery.ts's glance(), which
 // adds the day's typical range (the average plus or minus one standard deviation) under the three; each number carries
 // the prices' source as a hover.
-function Preview({ level, hard, onDone, hover }: { level: GameLevel; hard: boolean; onDone: () => void; hover: string }) {
+export function Preview({ level, hard, onDone, hover }: { level: GameLevel; hard: boolean; onDone: () => void; hover: string }) {
   const gl = glance(level.price);
   const avg = gl?.avg ?? 0, lo = gl?.lo ?? 0, hi = gl?.hi ?? 0;  // a level always holds a whole day; gl is null only for none, never drawn
   const [left, setLeft] = useState(PREVIEW_MS);
@@ -542,17 +542,116 @@ function Preview({ level, hard, onDone, hover }: { level: GameLevel; hard: boole
   );
 }
 
-/** Session 289: the one page's three modes, in a line each (Samuel's ruling 16 of 14 October 2026). */
+/** Session 7535 (chain 304): the end's money in detail, the two fleets and the rules played, moved out of Game unchanged
+ * so that site/scripts/battery-game-figures.mjs can draw it for the replication (replication/battery_game/). */
+export function EndDetail({ result, perfect, easy, server }: { result: { mine: Result; rules: Rules; preset: string }; perfect: Result; easy: boolean; server: string }) {
+  // session 7551 (the read, rows 1 and 2): the money in detail on Easy too (Easy's score holds the fleet bonus, a game
+  // rule: USD 44.98 of the perfect battery's 240.23 on Winter Storm Uri's day), and one sentence on what a real battery is
+  // paid, with the trades' own money per kW of the battery's power and the battery page's rules beside the game's
+  const kw = result.rules.kw;
+  return (
+    <p className="mt-2 text-sm" data-end-detail>
+      In detail: {usd(result.mine.cash)} in the market{result.mine.wear > 0 ? `, less ${usd(result.mine.wear)} of wear` : ""}{result.mine.bonus > 0 ? <>, plus the <span className="cursor-help border-b border-dotted border-muted" title="A game rule: in the fleet call's hour (the day's dearest clock hour) each kWh delivered also earns that hour's mean price, never below zero. No market pays it to a home; it stands in for what an aggregator may pass on (the rules section below)." data-bonus-hover="1">fleet bonus</span> {usd(result.mine.bonus)}</> : ""}{result.rules.solarKw > 0 ? `, plus ${usd(result.mine.solar)} for the roof's power` : ""}{result.mine.penalty > 0 ? `, less the lights-out charge ${usd(result.mine.penalty)}` : ""}.{" "}
+      <span className="cursor-help border-b border-dotted border-muted" title={`A fictional fleet of ${FLEET.toLocaleString("en-US")} homes, each with this battery and each playing as you did: your score times ${FLEET.toLocaleString("en-US")}, and the perfect battery's times the same. A game rule, not a real fleet's earnings.`} data-fleet-end="1">Your fleet of {FLEET.toLocaleString("en-US")} homes</span>: <strong>{usd(result.mine.score * FLEET)}</strong>; the perfect battery&apos;s fleet: {usd(perfect.score * FLEET)}.
+      {!easy ? <> The rules: {presetLabel(result.preset)}.</> : null}{" "}
+      <span data-real-battery="1">
+        A real battery is paid by other rules. Per kW of this battery&apos;s {kw} kW, your trades netted <span data-real-mine-kw="1">{usd(result.mine.cash / kw)}</span> and the perfect battery&apos;s <span data-real-perfect-kw="1">{usd(perfect.cash / kw)}</span> (the market&apos;s money alone: no fleet bonus{result.mine.wear > 0 || perfect.wear > 0 ? ", before wear" : ""}).{" "}
+        <Link href="/cost-of-power/battery">The battery page</Link> models a grid battery of 2, 4 or 8 hours per kW of its power, with ancillary services, which the game does not hold; its stress days (Winter Storm Uri, Winter Storm Elliott, ERCOT&apos;s 2023 heat, CAISO&apos;s days of grid notices) are the same kind of day as the game&apos;s famous ones, but each is modeled on hourly prices, from an empty battery, one cycle a day at most, at an 86 percent round trip, so its figures and the game&apos;s are not the same measure.
+      </span>{" "}
+      <span className="text-muted">{server}</span>
+    </p>
+  );
+}
+
+/** Session 7535 (chain 304): the debrief under the end table on Normal and Hard (the day's real peak and low, the fleet
+ * call's hour, and what the perfect battery did), moved out of Game unchanged so that it can be drawn for the
+ * replication. `best` is the perfect plan (optimum's actions), `vppFirst` the first interval of the fleet call's hour. */
+export function Debrief({ level, result, best, vppFirst }: { level: GameLevel; result: { rules: Rules }; best: Action[]; vppFirst: number }) {
+  const peak = level.price.indexOf(Math.max(...level.price)), low = level.price.indexOf(Math.min(...level.price));
+  const charged = runs(best,level.ts_utc, 1, level.tz), discharged = runs(best, level.ts_utc, -1, level.tz);
+  const G = GRIDS[level.grid];
+  const ev = level.grid === "ERCOT" ? eventPageFor(level.date) : null;
+  return (
+    <p className="mt-2 max-w-3xl text-sm" data-debrief>
+      On {level.date} the real-time price at {G.hub} peaked at {level.price[peak].toLocaleString("en-US", { maximumFractionDigits: 2 })} USD/MWh at {clock(level.tz, level.ts_utc[peak])} {G.zone} time and
+      was lowest, {level.price[low].toLocaleString("en-US", { maximumFractionDigits: 2 })} USD/MWh, at {clock(level.tz, level.ts_utc[low])}. The dearest hour, the fleet call, began at {clock(level.tz, level.ts_utc[vppFirst])}. Knowing every
+      price in advance, this battery would have {charged.length ? `charged ${list(charged)}` : "never charged"} and {discharged.length ? `discharged ${list(discharged)}` : "never discharged"}: buy when power is cheap,
+      sell when it is dear, within {result.rules.kwh} kWh and {result.rules.kw} kW, losing {Math.round((1 - result.rules.eta ** 2) * 100)} percent of the energy on the round trip{result.rules.reserveKwh > 0 ? `, never below its ${result.rules.reserveKwh.toFixed(2)} kWh reserve` : ""}{result.rules.deg > 0 ? `, and paying ${usd(result.rules.deg)} of wear for each kWh it discharges` : ""}.
+      The grid: {G.name}. Real batteries on the grid do this every day: see <Link href="/storage">storage</Link> and <Link href={G.href}>{G.page}</Link>.
+      {ev ? <> What happened that day on the grid: <Link href={ev.href}>{ev.label}</Link>.</> : null}
+    </p>
+  );
+}
+
+/** Session 7535: the words of Hard's notice about the house's need in the outage against the backup reserve (Samuel's
+ * ruling 2a), moved out of Game unchanged so that it can be read for the replication. `need` is the charge the house
+ * takes from the battery in the outage (simulate's outageNeedKwh), kWh. */
+export function keepWordsFor(need: number, rules: Rules): string {
+  const reserveOk = rules.reserveKwh + 1e-9 >= need;
+  return need > 0
+    ? reserveOk
+      ? `The house will need ${need.toFixed(2)} kWh from the battery in the outage; your backup reserve holds ${rules.reserveKwh.toFixed(2)} kWh, enough by itself, so sell down to the reserve line.`
+      : `The house will need ${need.toFixed(2)} kWh from the battery in the outage; your backup reserve holds only ${rules.reserveKwh.toFixed(2)} kWh, so keep at least ${need.toFixed(2)} kWh.`
+    : rules.solarKw > 0 ? "Today the roof carries the house through the outage." : "";
+}
+/** Session 7535: what the outage banner says a dark house would pay, USD: the unserved energy of the whole outage (the
+ * house's need, less the roof, which is the battery's need times its one-way efficiency) at the value of lost load. */
+export const outageChargeFor = (need: number, rules: Rules) => (need * rules.eta * LIGHTS_OUT.usdPerMwh) / 1000;
+
+/** The banner in the outage (Hard). Session 7535 (faults file, row 5): when the roof carries the house through the whole
+ * outage (`need` is 0) the battery cannot run dry, and the banner no longer says the dark house would pay "$0.00"; it says
+ * the roof carries the house. Otherwise the words are as they were. */
+export function OutageBanner({ need, rules }: { need: number; rules: Rules }) {
+  return (
+    <div className="mb-1 border border-ink bg-panel px-2 py-1 text-sm" role="status" data-outage-banner>
+      Outage (a game rule): the grid is down. Your house runs on its battery, {EMERGENCY.houseKw} kW{rules.solarKw > 0 ? " (the roof's power first)" : ""}.{" "}
+      {need > 0
+        ? <>If the battery runs dry, the lights go out, the round ends, and you pay for the power the house needed in the whole outage ({usd(outageChargeFor(need, rules))}): a dark house in a grid emergency is what the battery is there to prevent.</>
+        : <>Today the roof carries the house through the whole outage, so the battery cannot run dry: a dark house in a grid emergency is what the battery and the roof are there to prevent.</>}
+    </div>
+  );
+}
+
+/** Session 289: the one page's three modes, in a line each (Samuel's ruling 16 of 14 October 2026). Session 7535: Hard's
+ * wear is charged on each kWh drawn out of the battery, not on each kWh sold (faults file, row 1). */
 const MODE_LINE: Record<Difficulty, string> = {
   easy: "The whole day's prices show ahead of time. Charge when the line is low, sell when it is high.",
   normal: "No forecast: the day arrives fifteen minutes at a time. Once, in the dearest hour, the grid calls the fleet.",
-  hard: "No forecast, a backup reserve, wear on every kWh sold, and a grid emergency that ends in a two-hour outage.",
+  hard: "No forecast, a backup reserve, wear on every kWh drawn out of the battery, and a grid emergency that ends in a two-hour outage.",
 };
 const MODES = ["easy", "normal", "hard"] as const;
 
-export function Game({ levels, top: firstTop, presets: firstPresets, initialMode = "easy" }: { levels: GameLevel[]; top: ScoreRow[]; presets: PresetCount[]; initialMode?: Difficulty }) {
+/** Session 7551 (the read, row 3: a teacher sends a class to one day): the level an address names, by its slug or its
+ * date (`?day=uri` or `?day=2021-02-15`); an unknown or absent day is the first level (today's, when there is one). */
+export function dayIndex(levels: { slug: string; date: string }[], day: string | undefined): number {
+  if (!day) return 0;
+  const i = levels.findIndex((l) => l.slug === day || l.date === day);
+  return i < 0 ? 0 : i;
+}
+/** Session 7551: the link to the chosen day and mode, for a class: everyone who opens it plays the same prices and joins
+ * the same leaderboard (the board follows the day, the mode and the battery). Today's level has no address of its own:
+ * it moves with the warehouse, so its link says it is today's. */
+export function DayLink({ mode, level }: { mode: Difficulty; level: { slug: string; date: string; title: string } }) {
+  const today = level.slug === "today";
+  return (
+    <p className="mb-1 text-sm" data-day-link={today ? "today" : level.slug}>
+      <Link href={gameAddress("/play/battery", mode, level.slug)}>{today ? "The link to today's level" : `The link to ${level.title}, ${level.date}`}</Link>
+      {" "}<span className="cursor-help border-b border-dotted border-muted" title={today ? "Today's level is the latest complete day the warehouse holds, so this address opens on a newer day tomorrow. A famous day's link always opens on that day." : "This address opens the game on this day and mode. Everyone who opens it plays the same real prices, and a posted score joins the same leaderboard as long as the battery is the same."}>(what it opens)</span>
+    </p>
+  );
+}
+/** Session 7551: the page's address for a mode and a day: `?mode=` unless Easy, `?day=` unless today's level. */
+export function gameAddress(path: string, mode: Difficulty, slug: string): string {
+  const q = new URLSearchParams();
+  if (mode !== "easy") q.set("mode", mode);
+  if (slug && slug !== "today") q.set("day", slug);
+  const s = q.toString();
+  return s ? `${path}?${s}` : path;
+}
+
+export function Game({ levels, top: firstTop, presets: firstPresets, initialMode = "easy", initialDay }: { levels: GameLevel[]; top: ScoreRow[]; presets: PresetCount[]; initialMode?: Difficulty; initialDay?: string }) {
   const [phase, setPhase] = useState<Phase>("pick");
-  const [pick, setPick] = useState(0);
+  const [pick, setPick] = useState(() => dayIndex(levels, initialDay));  // session 7551: the address's day
   const level = levels[pick];
   const n = level.price.length;
   const [draft, setDraft] = useState(toDraft(DEFAULT_SETTINGS));
@@ -867,7 +966,12 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
   const chooseMode = (d: Difficulty) => {
     setDifficulty(d);
     if (phase === "done") setPhase("pick");
-    try { window.history.replaceState(null, "", `${window.location.pathname}${d === "easy" ? "" : `?mode=${d}`}`); } catch { /* the address stays */ }
+    try { window.history.replaceState(null, "", gameAddress(window.location.pathname, d, level.slug)); } catch { /* the address stays */ }
+  };
+  // session 7551: picking a day writes it into the address, so the address a teacher copies opens on that day
+  const chooseDay = (i: number) => {
+    setPick(i);
+    try { window.history.replaceState(null, "", gameAddress(window.location.pathname, difficulty, levels[i].slug)); } catch { /* the address stays */ }
   };
 
   useEffect(() => () => cancelAnimationFrame(raf.current), []);
@@ -907,12 +1011,9 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
   const blocked = playing && hud.control === -1 && atReserve;
   // session 289 (Samuel's ruling 2a): on Hard the fleet call's notice names the emergency, and both say how much charge
   // the house will need in the outage against the reserve, so "sell then" and "keep charge" no longer contradict
-  const need = perfect.outageNeedKwh, reserveOk = rules.reserveKwh + 1e-9 >= need;
-  const keepWords = need > 0
-    ? reserveOk
-      ? `The house will need ${need.toFixed(2)} kWh from the battery in the outage; your backup reserve holds ${rules.reserveKwh.toFixed(2)} kWh, enough by itself, so sell down to the reserve line.`
-      : `The house will need ${need.toFixed(2)} kWh from the battery in the outage; your backup reserve holds only ${rules.reserveKwh.toFixed(2)} kWh, so keep at least ${need.toFixed(2)} kWh.`
-    : rules.solarKw > 0 ? "Today the roof carries the house through the outage." : "";
+  // session 7535: the words are keepWordsFor's (moved out unchanged, so the replication reads them)
+  const need = perfect.outageNeedKwh;
+  const keepWords = keepWordsFor(need, rules);
   const post = async () => {
     if (!result) return;
     setPosted("Posting...");
@@ -925,11 +1026,8 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
     setTop(j.top); setTopFor({ date: level.date, preset: j.preset }); setPosted("Posted.");
   };
 
-  // the debrief, from the level's prices and the optimum under the rules played
-  const peak = level.price.indexOf(Math.max(...level.price)), low = level.price.indexOf(Math.min(...level.price));
+  // the debrief (Debrief, session 7535), from the level's prices and the optimum under the rules played
   const at = (i: number | null) => (i === null ? "" : clock(level.tz, level.ts_utc[Math.min(n - 1, i)]));
-  const charged = runs(best.actions, level.ts_utc, 1, level.tz), discharged = runs(best.actions, level.ts_utc, -1, level.tz);
-  const G = GRIDS[level.grid];
   const otherPresets = topFor.date === levels[0].date ? firstPresets.filter((p) => p.preset !== topFor.preset) : [];
   const ev = level.grid === "ERCOT" ? eventPageFor(level.date) : null;  // session 46: a famous ERCOT day inside an /events window links to it
   // session 290: the end table's rows, from the finished play's own rules
@@ -952,7 +1050,7 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
         <div>
           {easy ? <p className="mb-3 text-base">Buy power into your battery when it is cheap and sell it when it is dear. You start with $5; the game ends if you go below $0.</p> : null}
           <label className="mb-1 block text-sm">The day:{" "}
-            <select value={pick} onChange={(e) => setPick(Number(e.target.value))} className="max-w-full border border-rule bg-panel px-2 py-1">
+            <select value={pick} onChange={(e) => chooseDay(Number(e.target.value))} className="max-w-full border border-rule bg-panel px-2 py-1">
               {(["ERCOT", "CAISO"] as const).filter((gr) => levels.some((l) => l.grid === gr)).map((gr) => (
                 <optgroup key={gr} label={`${GRIDS[gr].name}, ${GRIDS[gr].zone} time`}>
                   {levels.map((l, i) => (l.grid === gr ? <option key={l.slug} value={i}>{l.title}, {l.date}</option> : null))}
@@ -960,6 +1058,8 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
               ))}
             </select>
           </label>
+          <DayLink mode={difficulty} level={level} />
+
           <p className="mb-3 max-w-3xl text-xs text-muted">{level.why}{level.rule ? ` The rule: ${level.rule}` : ""}{!easy && ev ? <> <Link href={ev.href}>What happened: {ev.label}</Link></> : null}</p>
           {difficulty === "hard" && need > 0 ? <p className="mb-3 max-w-3xl text-sm">Hard, on this day: after the dearest hour the grid goes down for two hours. {keepWords}</p> : null}
           {!easy ? <SettingsPanel draft={draft} setDraft={setDraft} difficulty={difficulty} addonsOn={addonsOn} setAddonsOn={setAddonsOn} available={available} level={level} /> : null}
@@ -980,10 +1080,7 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
                 <span aria-live="polite">{playing && hud.idx < n ? `${clock(level.tz, level.ts_utc[Math.min(n - 1, hud.idx)])}` : result && result.mine.why ? `ended at ${at(result.mine.end)}` : "end of day"}</span>
               </div>
               {inOutage ? (
-                <div className="mb-1 border border-ink bg-panel px-2 py-1 text-sm" role="status">
-                  Outage (a game rule): the grid is down. Your house runs on its battery, {EMERGENCY.houseKw} kW{rules.solarKw > 0 ? " (the roof's power first)" : ""}. If the battery runs dry, the lights go out, the round ends,
-                  and you pay for the power the house needed in the whole outage ({usd((perfect.outageNeedKwh * rules.eta * LIGHTS_OUT.usdPerMwh) / 1000)}): a dark house in a grid emergency is what the battery is there to prevent.
-                </div>
+                <OutageBanner need={perfect.outageNeedKwh} rules={rules} />
               ) : inSpike ? (
                 <div className="mb-1 border border-ink bg-paper px-2 py-1 text-sm" role="status">
                   Grid emergency and fleet call (game rules): the price is climbing toward the {usd(EMERGENCY.cap).replace(".00", "")}/MWh cap, and each kWh you sell this hour also earns the fleet bonus. This hour&apos;s price is a {SPIKE_LABEL}. Next the grid goes down for two hours. {keepWords}
@@ -1046,21 +1143,8 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
           {ends ? <EndTable mine={ends.mine} perfect={ends.perfect} none={ends.none} rules={result.rules} big={easy} /> : null}
           <EarlyEnd mine={result.mine} at={at(result.mine.end)} />
           {!easy ? <WorstHour level={level} rules={result.rules} mine={result.mine} perfect={perfect} /> : null}
-          <p className="mt-2 text-sm">
-            {!easy ? <>In detail: {usd(result.mine.cash)} in the market{result.mine.wear > 0 ? `, less ${usd(result.mine.wear)} of wear` : ""}{result.mine.bonus > 0 ? `, plus the fleet bonus ${usd(result.mine.bonus)}` : ""}{result.rules.solarKw > 0 ? `, plus ${usd(result.mine.solar)} for the roof's power` : ""}{result.mine.penalty > 0 ? `, less the lights-out charge ${usd(result.mine.penalty)}` : ""}. </> : null}
-            <span className="cursor-help border-b border-dotted border-muted" title={`A fictional fleet of ${FLEET.toLocaleString("en-US")} homes, each with this battery and each playing as you did: your score times ${FLEET.toLocaleString("en-US")}, and the perfect battery's times the same. A game rule, not a real fleet's earnings.`} data-fleet-end="1">Your fleet of {FLEET.toLocaleString("en-US")} homes</span>: <strong>{usd(result.mine.score * FLEET)}</strong>; the perfect battery&apos;s fleet: {usd(perfect.score * FLEET)}.
-            {!easy ? <> The rules: {presetLabel(result.preset)}.</> : null} <span className="text-muted">{server}</span>
-          </p>
-          {!easy ? (
-            <p className="mt-2 max-w-3xl text-sm">
-              On {level.date} the real-time price at {G.hub} peaked at {level.price[peak].toLocaleString("en-US", { maximumFractionDigits: 2 })} USD/MWh at {clock(level.tz, level.ts_utc[peak])} {G.zone} time and
-              was lowest, {level.price[low].toLocaleString("en-US", { maximumFractionDigits: 2 })} USD/MWh, at {clock(level.tz, level.ts_utc[low])}. The dearest hour, the fleet call, began at {clock(level.tz, level.ts_utc[vpp.first])}. Knowing every
-              price in advance, this battery would have {charged.length ? `charged ${list(charged)}` : "never charged"} and {discharged.length ? `discharged ${list(discharged)}` : "never discharged"}: buy when power is cheap,
-              sell when it is dear, within {result.rules.kwh} kWh and {result.rules.kw} kW, losing {Math.round((1 - result.rules.eta ** 2) * 100)} percent of the energy on the round trip{result.rules.reserveKwh > 0 ? `, never below its ${result.rules.reserveKwh.toFixed(2)} kWh reserve` : ""}{result.rules.deg > 0 ? `, and paying ${usd(result.rules.deg)} of wear for each kWh it discharges` : ""}.
-              The grid: {G.name}. Real batteries on the grid do this every day: see <Link href="/storage">storage</Link> and <Link href={G.href}>{G.page}</Link>.
-              {ev ? <> What happened that day on the grid: <Link href={ev.href}>{ev.label}</Link>.</> : null}
-            </p>
-          ) : null}
+          <EndDetail result={result} perfect={perfect} easy={easy} server={server} />
+          {!easy ? <Debrief level={level} result={result} best={best.actions} vppFirst={vpp.first} /> : null}
           {!easy ? <Replay level={level} rules={result.rules} mine={result.actions} perfect={best.actions} sun={result.sun} earned={{ mine: result.mine.score, perfect: perfect.score }} /> : null}
           <ShareCard level={level} score={result.mine.score} optimal={perfect.score} none={ends?.none ?? 0} preset={result.preset} />
           <div className="mt-3 flex flex-wrap items-end gap-2 text-sm">
