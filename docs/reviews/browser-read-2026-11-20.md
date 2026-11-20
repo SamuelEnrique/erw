@@ -58,18 +58,19 @@ Rows here are counted once; a page's section points at them.
 
 ## The fixes, and what has been seen of them
 
-Eight branches, each cut from origin/main with its test, pushed. **None has been seen in a build:** this laptop had 1.0 to 1.8 GB of memory free from 11:37 UTC on (Samuel's own Chrome and the Claude programs hold the rest), under the 2 GB the chain asks for a build, and the whole suite was not run for the same cause. So no landing is requested yet (`docs/state/landing_request_portable.md`, rows 44 to 51, state "ready, not requested"). What was seen without a build is said on each line.
+Nine branches, each cut from origin/main with its test, pushed. **None has been seen in a build:** this laptop had 1.0 to 1.8 GB of memory free from 11:37 UTC on (Samuel's own Chrome and the Claude programs hold the rest), under the 2 GB the chain asks for a build, and the whole suite was not run for the same cause. So no landing is requested yet (`docs/state/landing_request_portable.md`, rows 44 to 52, state "ready, not requested"). What was seen without a build is said on each line.
 
 | Branch | Head | What it mends | Its test | Seen so far |
 |---|---|---|---|---|
-| `wip/9601-back-button-lists` | `dc046acff` | Row S1: the shared list after the back button | `tests/test_session9601_back_button.py` (7), with the two older tests that name the list: 32 pass; `site/scripts/check-back-button.mjs` | The check fails on production (4 of 16). In a real browser on a plain page of two lists (`runs/c620/backtest.mjs`): without the mend the list reads the later choice on the page shown again; with the same logic it reads the page's value. The browser puts the state back after the page's load and before its showing |
+| `wip/9601-back-button-lists` | `dc046acff` | Row S1: the shared list after the back button | `tests/test_session9601_back_button.py` (7), with the two older tests that name the list: 32 pass; `site/scripts/check-back-button.mjs` | The check fails on production (4 of 16). In a real browser on a plain page of two lists (`runs/c620/backtest.mjs`): without the mend the list reads the later choice on the page shown again; with the same logic it reads the page's value. The browser puts the state back after the page's load and before its showing. On production's own pages with the mend's logic put into each page as it loads (`runs/c620/back_button_emulated.mjs`): 6 of 6 pages keep their lists true after back and forward (`/queues/places`, `/storage/places`, `/curtailment/where-when`, `/ai-energy`, `/states`, `/industry`); as production is, 0 of 6 |
 | `wip/9601-findings-phone` | `4971346fa` | `/internal/findings` at 390 px | `tests/test_session9601_findings_phone.py` (3), with session 233's: 36 pass | The branch's one style applied to production's page in the browser: 390 px wide (was 470) |
 | `wip/9601-resource-set-legend` | `9632634e5` | The resource set's legend | `tests/test_session9601_resource_set_legend.py` (9); the replication 0 of 142 differ | Not seen in a browser. One older test fails on this branch and on main alike (`test_session8901_problem_sets_country.py`, "FAIL 16": it expects no dated edition, and the edition of 20 November exists) |
 | `wip/9601-authority-facts-words` | `225e96ed8` | "Net imports met -592 percent of its demand" | `tests/test_session9601_authority_facts_words.py` (5), with the panel's: 10 pass | Not seen in a browser |
-| `wip/9601-tour-headings` | `bff5d765a` | The tour's stops 1, 4, 11 and 12 | `tests/test_session9601_tour_headings.py` (7), with the tour's four older tests: 27 pass; the tour's render test passes | Not seen in a browser; `check-tour.mjs` on a build is the proof |
+| `wip/9601-tour-headings` | `bff5d765a` | The tour's stops 1, 4, 11 and 12 | `tests/test_session9601_tour_headings.py` (7), with the tour's four older tests: 27 pass; the tour's render test passes | The branch's stops and check run against production's pages: 94 of 97 pass (89 of 96 before). The three left: the Digest stop's two headings (for a ruling) and the tour's own fourth page, which still links `/grid` until the branch lands |
 | `wip/9601-policy-held-page` | `e029f90aa` | `/policy` when its list is held | `tests/test_session9601_policy_held_page.py` (6), with the seven older tests that name the page: 90 pass | Not seen in a browser |
 | `wip/9601-price-map-window` | `58d119d6d` | The Grid map's price over a window names its days | `tests/test_session9601_price_map_window.py` (6), with the map's: 13 pass | Not seen in a browser |
 | `wip/9601-line-ends-unnamed` | `5416bba3e` | A transmission line's end that HIFLD marks "UNKNOWN<number>" | `tests/test_session9601_line_ends_unnamed.py` (4), with the layers': 11 pass | Not seen in a browser |
+| `wip/9601-method-pages-phone` | `c6263da57` | Six method pages that scroll sideways at 390 px | `tests/test_session9601_method_pages_phone.py` (5), with the four older tests that name the stylesheet: 48 pass | The branch's one rule put on production's six pages in the browser: each 390 px wide (they were 392 to 544), tables unchanged, two pages that fitted unchanged |
 
 ## 1. `/internal/findings`: the findings review page
 
@@ -93,6 +94,29 @@ Read for rows 431 to 437 (`runs/c620/a2_sets.mjs`): every answer opened at both 
 |---:|---|---|---|---|
 | 1 | "What is under the ground and in the wind", the worked example: "switch on Global Horizontal Irradiance; the legend runs from its lowest to its highest value", then the legend on `/map?tab=resources` | The set: lowest 2.81, highest 6.50 kWh/m2/day, 2.32 times. The map's legend: 1.6 to 6.9. The map widens a layer's legend to hold Alaska's and Hawaii's parts; the set reads the contiguous states' range from the list of layers. Question 2 uses the same 6.50 | The set and the map give a student the same two numbers | fixed on `wip/9601-resource-set-legend`: the set reads each end of the legend over every part of the layer, as the map does (1.58 to 6.91, 4.36 times; question 2: 9 over 6.91, 1.30 times), each figure naming the part it is read from; the replication reads it the same way, 0 of 142 differ. The dated edition of 20 November keeps the old figures: data request 567 |
 | 2 | The same set, question 3: the wind legend's top | The set: 13.58 m/s. The map's legend: 13.6 (one decimal) | The same figure; the legend rounds | noted |
+
+## 3. The dated edition of 20 November 2026
+
+The data machine's file (chain 581), drawn by the old laptop's pages. Read with `runs/c620/b_edition.mjs`: the students' copy and the teacher's copy of each of the ten sets, at both widths.
+
+- **Seen:** twenty pages, each with its heading, no "undefined", no sideways scroll, the slowest 0.6 s. Each students' copy holds its questions and no answer; each teacher's copy holds an answer for every question (59 questions over the ten sets).
+- **Figures:** every figure the edition's file holds for a set (198 distinct figures over the ten) is on the teacher's copy at the screen's decimals; none missing.
+- **A figure the map contradicts:** the edition's resource set gives the sun's legend as 2.81 to 6.50; the map shows 1.6 to 6.9 (item 2, row 1). An edition keeps its day's numbers: data request 567 asks for a new edition once the mend lands.
+
+Pictures: `docs/reviews/browser-read-2026-11-20/edition/students-copy-1280.png`; `teachers-copy-1280.png` (the same set with its answers).
+
+## 4. The tour's new stops, and 18 to 26. The pages already read once, opened again
+
+Read with `runs/c620/b_sweep.mjs`: 101 addresses at 1280 and at 390 px, for what breaks a page quietly. The thirteen regions in the Grid tool (each region's Network, Mix and Clean tab), the Grid tool's four other openings, the nine events with two regions chosen, `/demand?view=country` and `/supply` for thirteen pairs of regions each, the resource map, the project map, two method pages, the tour and its fifteen stops.
+
+- **At 1280 px:** 101 opened, each its own page, no sideways scroll, no "undefined", "NaN" or "null", no empty chart, no error. One took 5.0 s the first time it was asked for (`/events/covid-2020` with two regions; 1.0 to 2.7 s on five more loads): a page not yet in the server's cache.
+- **At 390 px:** 101 opened; one scrolls sideways (row 1). The slowest 2.8 s.
+- **Not done again tonight for these pages:** the five cases and the figure by figure read. Chain 504 took them for the map, the regions and the resource map (`docs/reviews/grid-map-read-2026-11-19.md`), and the old laptop for the events, demand and supply pages; the old laptop's last fixes to those three are not on production (the note above the first pass).
+
+| # | What was done | What was seen | What should be seen | State |
+|---:|---|---|---|---|
+| 1 | `/data/methods/resources` at 390 px, then all 609 method pages at 390 px (`runs/c620/b_methods_wide.mjs`) | Six scroll sideways, each over one long unbroken word of the note's text: `resources` 544 px (a 61-character file name), `interconnection_queue_summary` 421, `amm_guatemala_generation_monthly` 417, `ercot_dam_esr_awards` 411, `makstat_macedonia_electricity_monthly` 401, `statcan_oil_gas_supply_monthly` 392 | 390 px | fixed on `wip/9601-method-pages-phone` (one rule of the prose style) |
+| 2 | `/internal/findings`, its size | 17.1 MB of HTML for 614 drafts, of which forty are shown at a time; 3.7 to 4.1 s to load over five loads | Inside five seconds on this laptop; heavy for a phone. An internal page | noted |
 
 ## 6. `/queues/places`: queues outside the seven grids
 
@@ -344,4 +368,27 @@ Read with `runs/c620/d_first_minute.mjs`, `d_menu_phone.mjs`, `d_ways_in.mjs`, `
 | D9 | The menu at 390 px, one group open | The open list covers the names of the groups on the rows under it (Economics open: Infrastructure, Analysis, Games and About are under it) | A reader closes the first group (a second press) to reach the next. The menu's own behaviour, older than this week | noted |
 
 Pictures: `docs/reviews/browser-read-2026-11-20/first-minute/a-stranger-at-the-home-page-1280.png`; `the-home-page-internal-view-1280.png`; `the-menu-open-390.png` (the last group open under a finger).
+
+## Part E: the pages built before 17 November, at 390 px with a finger
+
+A first pass, the five tools Samuel calls sellable first (`runs/c620/e_phone.mjs`, 12:32 to 12:54 UTC). For each page at 390 px: the time to load; sideways scroll, "undefined", "NaN", "null", an empty chart, an error; every "i" mark that is on the screen tapped (its box inside the screen); every switch tapped; every list changed; every chart tapped at four places; after each step the page's width and its errors. The figures in the page's text at 390 px were set beside the same page at 1280 px.
+
+| Page | Load | "i" marks on the screen | Switches | Lists | Charts under a finger | Width after every step |
+|---|---:|---|---|---|---|---|
+| `/cost-of-power/battery` (what a battery earns) | 0.3 s | 6 of 6 open inside the screen (3 more are in closed folds) | 30 tapped, no error | 7 changed, each changes the page | a card at 4 of 4 places | 390 px |
+| `/cost-of-power/seller` (what a generator earns) | 0.4 s | 2 of 2 | 15 tapped | 6 changed | 2 charts, 4 of 4 each | 390 px |
+| `/cost-of-power` (what a datacenter pays) | 2.4 s | none drawn as marks | 17 tapped | 5 changed | 4 of 4 | 390 px |
+| `/research` (Automated Analysis) | 0.2 s | none | 30 of 221 tapped | 6 changed | 10 charts, 4 of 4 each | 390 px |
+| `/grid` (the Grid tool, the Lower 48) | 1.1 s | none | 6 tapped | 2 changed | 3 charts, 4 of 4 each | 390 px |
+
+- **Then 22 more pages of the menu, the same pass:** `/board`, `/prices`, `/prices/compare`, `/supply`, `/contracts`, `/severance`, `/impact`, `/battery/customer`, `/shoulder`, `/demand`, `/curtailment`, `/storage`, `/datacenters`, `/deals`, `/companies`, `/deals/capital`, `/events`, `/thesis`, `/play/battery`, `/learn/bill`, `/data`, `/about`. On none does the page scroll sideways at any step, show "undefined", draw an empty chart or raise an error; every "i" mark on the screen opens its box under a finger from a fresh page (checked one by one on `/impact`, 29 marks, and `/cost-of-power/battery`).
+- **The figures at 390 px are the figures at 1280 px** on `/cost-of-power/seller` (501 figures in the text) and `/cost-of-power` (497), in the same order. On the battery page, `/research` and `/grid` the text differs only by a chart's own axis labels, which a narrower chart draws fewer of.
+- **The keyboard alone at 1280 px on the five tools** (`runs/c620/e_keys.mjs`): the Tab key walks 70, 78, 72, 361 and 66 stops in the page and reaches the foot; every stop is seen and carries a focus mark; Enter presses a switch. On the battery and the generator tools a choice rewrites the address in place, so the browser's back button leaves the tool rather than undoing the choice: the tools' own behaviour since they were built (the address always holds the choices), noted.
+- **The standing rulings on the Grid tool, as seen on production:** the color that opens is carbon intensity; the 3D network opens first; the "Watch" stories (Live now, California's evening, Texas during Uri, The June 2025 heat), the Batteries switch and the side panel on a press are there at 1280 and 390 px.
+- **A reader's sum on the battery page at 390 px** (`runs/c620/e_battery_sums.py`): ERCOT, 4 hours: "the last three full years, averaged: 255.08" is the mean of 2023 to 2025 as listed (530.14, 147.67, 87.44), and "the last seven full years: 739.80" the mean of 2019 to 2025; CAISO, 2 hours, holds two full years and offers neither average.
+- **Figures at 390 px against the page files, for the older pages that draw from one** (`runs/c620/figures_older.ps1`, a screen: a figure is found when a number of the file rounds to it at the decimals shown): `/prices/compare` 144 found, `/board` 98, `/demand` 111, `/demand?view=country` 404, `/supply` with two regions 1,029, Elliott's page with two regions 317. The figures not found were read one by one: years written with a comma after them, figures of another table on the same page (the futures positions on `/supply`, the hub price on the event page) and the pages' own sums. None is a wrong figure.
+- **Not done in this pass:** the five cases for each of these pages and their figures against the tables. The five tools' figures were replicated for their done line on 14 November (`docs/reviews/five-tools-signature-pack-2026-11-14.md`) and are not replicated again here.
+- **Found in part D and belonging here:** the menu's Policy page (row D1) and six method pages at 390 px (item 4, row 1), both mended on branches.
+
+Pictures at 390 px: `docs/reviews/browser-read-2026-11-20/phone/cost-of-power_battery-390.png`, `cost-of-power_seller-390.png`, `cost-of-power-390.png`, `research-390.png`, `grid-390.png`.
 
