@@ -410,6 +410,42 @@ The old laptop's section (chain 503), read on production on 20 November between 
 
 Pictures: `docs/reviews/browser-read-2026-11-20/supply-country/as-it-opens-1280.png` (the page as it opens); `the-whole-country-1280.png` (the section, Tennessee and its neighbours); `who-trades-with-whom-1280.png` (the pairs of regions for 2025); `tennessee-beside-midwest-1280.png` (after choosing Tennessee beside the Midwest).
 
+## 20. `/events` and `/events/<event>#whole-country`: the thirteen regions across each event (read in full by the desktop's second window)
+
+The old laptop's section (chain 503), read on production on 20 November between 21:05 and 21:40 UTC by the desktop's second window (session 9203). Scripts: `runs/c620w2/dump.mjs`, `runs/c620w2/cmp_events.py` (from `site/data/regions/events/<event>.json`, without the page's code; `RULE=page` follows the page's own counting, `RULE=both` the section's stated rule), `runs/c620w2/hand.mjs`. Four events were read in full: Elliott as it opens, Uri with Texas beside Central, the June 2025 heat with the Mid-Atlantic beside New York, COVID-19 with California beside the Northwest. The old laptop's last fixes to this section (session 8470, eleven commits: among them the hours a region's percent rests on, said on hover) are still not on main.
+
+**Five cases.**
+1. *A grid operator in the Carolinas.* How far above normal did Elliott push demand? "Each region across the event": the Carolinas 8,542.5 GWh over the window, +29.3 percent on the baseline, the highest hour 44,630 MW at 2022-12-24 11:00 UTC against 26,915 MW in the baseline that hour. Answered.
+2. *A Tennessee planner.* Who sent Tennessee power during Elliott? "Power between regions, pair by pair": the Midwest to Tennessee, 3,407 MW on average and 909.7 GWh over the window, against 1,220 MW in the baseline. Answered.
+3. *A Texas analyst.* Did Texas import during Uri? Texas beside Central: each region's demand, net imports and generation by source over the window, the event against its baseline. Answered.
+4. *A California utility.* What did COVID-19 do to California and the Northwest? California beside the Northwest over 2,210 hours: demand against the baseline, the two regions' charts one beside the other. Answered.
+5. *A student.* Which regions did a storm reach? The sentence over the table counts the regions whose demand stood 5 percent or more from the baseline, with the list on hover. Answered.
+
+**Figures.** Every figure of "Each region across the event" (13 regions) and of "Power between regions, pair by pair" (25 pairs) for the four events: **912 figures, all agree with the file as the page counts them.** Set beside the rule the section itself states, 12 differ (row 1).
+
+**What answers to the hand.** The keyboard alone at 1280 px: 101 stops from the top to the foot, each in sight with a focus mark. A finger at 390 px on 15 charts, four places each: a card on every one; 390 px wide throughout. A link carrying two regions opened fresh reads them; the back button after two choices gives the first choice with lists true. No error.
+
+**Quiet faults.** None. 1.8 to 2.9 s to load at 1280 px.
+
+| # | What was done | What was seen | What should be seen | State |
+|---:|---|---|---|---|
+| 1 | "Power between regions, pair by pair", set beside "How a figure here is formed" ("Each figure is a sum or a mean over the hours of the window that the file holds for both the event and the baseline") | A pair's mean and sum run over the hours its flow is held, and its baseline mean over the baseline's own hours (`pairs()` in `site/lib/countryfiles.ts`). Elliott, Central and Canada: 17 MW over 267 hours against a baseline over 219; over the hours both hold the mean is 10 MW and the sum 2.2 GWh, not 4.5. COVID-19, the Midwest to Central: 3,892 MW over 2,209 hours, 3,897 over the 2,207 both hold. 10 of the 224 pairs drawn over the nine events rest on different hours | The table and its note agree, and a pair's event and baseline means rest on the same hours, as the regions' figures do. Which way (the note's words, or the pair's hours) is a choice of method on the old laptop's page, whose pending branch `wip/8440-events-regions-done` changes the same lines and keeps this rule | ruling |
+| 2 | "Each region across the event", COVID-19, Florida | "Hours held 2,187 of 2,210" beside a demand summed over the 1,790 hours the event and the baseline both hold. The column says what it counts ("the hours ... for which the file holds the region's demand"), and the demand's hover says it is over the hours both hold | A reader takes the figure to rest on 2,187 hours. The old laptop's session 8470 (not on main) names the hours a region's percent rests on in the hover | noted |
+
+Pictures: `docs/reviews/browser-read-2026-11-20/events-country/events-index-1280.png` (the list of events); `elliott-as-it-opens-1280.png` (Elliott's page as it opens); `elliott-the-whole-country-1280.png` (the section, Tennessee and the Carolinas); `elliott-each-region-1280.png` (the thirteen regions across the storm); `elliott-pairs-1280.png` (the pairs of regions); `uri-texas-beside-central-1280.png` (Uri, after choosing Texas beside Central).
+
+## 1, 2, 5 and 22 to 26: the pictures still wanting, and what was seen taking them (the desktop's second window)
+
+Taken on production on 20 November about 21:40 UTC (`runs/c620w2/pics.mjs`). Items 22 to 24 were read in full by chain 504 (`docs/reviews/grid-map-read-2026-11-19.md`) and opened again for quiet faults by the portable laptop (item 4 above); their figures were not read again here.
+
+| # | What was done | What was seen | What should be seen | State |
+|---:|---|---|---|---|
+| 1 | `/grid?region=ten`, the Mix tab, "The latest hour held" | "2026-11-17 05:00 UTC (Mon, Nov 16, 23:00 in Tennessee)", while the Lower 48 on the same tool reads 2026-11-19 23:00 UTC. The region page files were built on 19 November and not since; each page says the hour it holds | The same day of data across the tool, or the file's day said beside it | filed (data request 570) |
+| 2 | The same table | "Solar -5 MW, -0.0%": EIA's figure (solar plants draw power at night), its share printed as "-0.0%" | A share that rounds to zero; the sign says it was below zero. The old laptop's session 8490 reads such a figure "0.0" on `/supply`; the two pages would then differ in how they print it | noted |
+| 3 | The 3D network as it opens, its legend | "Carbon intensity ... latest hour 2026-11-17 23:00 UTC"; the network's week opens on 2026-11-19 04:00 UTC. The color is two days behind the links | Part of the live set's lag (data requests 565 and 569) | noted |
+
+Pictures, under `docs/reviews/browser-read-2026-11-20/more/`: `findings-as-it-opens-1280.png` (item 1, the sheet of forty first); `problem-sets-index-1280.png`, `set-storm-across-the-country-1280.png`, `set-your-own-balancing-authority-1280.png` (items 2 and 11); `resource-map-as-it-opens-1280.png` (items 5 and 23, the map itself); `region-tennessee-mix-1280.png` (item 22, the latest hour held, the solar share of -0.0%); `region-tennessee-network-map-1280.png` (item 21 and 22, the map of the authorities with Tennessee chosen); `region-southwest-clean-1280.png` (item 22, the Clean tab); `network-3d-as-it-opens-1280.png` (item 24, the 3D network and its legend); `method-ba-boundaries-1280.png` (item 26).
+
 ## Part C: the same number in two places
 
 Each pair read on production on 20 November between 11:40 and 11:50 UTC (`runs/c620/survey.mjs` into `runs/c620/c1/`, and the page files).
@@ -423,6 +459,8 @@ Each pair read on production on 20 November between 11:40 and 11:50 UTC (`runs/c
 | C5 | The map's Price color against `/prices/compare`, the average over twelve months | The map: ERCOT's hub average 34.86, CAISO SP15 30.29, SPP North 34.50 USD/MWh | `/prices/compare`, "the twelve months to October 2026": 34.59, 30.27 and 34.27 | Both right, on different windows: the map's is the 365 days to its file's day (16 November), the comparison's the twelve calendar months to October. The map did not say which days | fixed on `wip/9601-price-map-window` (the hover names the window's days) |
 | C6 | The board's price against `/prices` | `/board`: ERCOT hub average, day-ahead, 54.09 USD/MWh, "16 Nov 2026 (stale)"; real time 22.68, 18 November | `/prices`: HB_HUBAVG 21.29 at 2026-11-20 11:00 (a 15-minute price); day-ahead "no data: no iso_dam_hub_prices row since 2026-11-19 11:00 UTC" | Not the same measure (a day's mean against the newest interval), and both behind: the board's newest whole day-ahead day is four days old, the price page's day-ahead hours stop a day ago. Part of the lag of data request 565; the map's 30-day figure for ERCOT is blank for the same cause ("673 of the window's 721 hours held") | filed (565) |
 | C7 | A state's mix on `/states` against its region's on the Grid tool | `/states?a=TX`, the last twelve months (EIA's state generation): gas 47.3%, wind 22.3%, solar 12.6%, coal 10.7%, nuclear 6.5% | The Grid tool: ERCOT's own facts over 2025-11 to 2026-10 (EIA-930): gas 40%, wind 24%, solar 16%, coal 12%; the Texas region, October 2026: gas 45.0%, wind 20.9%, solar 15.1% | Not the same thing: the state holds plants outside ERCOT and plants that report to EIA and not to the grid operator; the periods differ. Each page names its source. A reader comparing "Texas" with "Texas" sees gas at 47 against 40 percent | noted |
+| C8 | "The last twelve months" on the two sibling tools of ERCOT (read by the desktop's second window, 22:50 UTC) | `/cost-of-power/seller`, solar at the hub average: "Over the last twelve months, Oct 2025 to Sep 2026 ... the flat average of USD 32.17" | `/cost-of-power`, a flat load at LZ_NORTH: "USD 34.07 per MWh over the last twelve months ... Nov 2025 to Oct 2026" | Two windows of the same name a month apart (the generator tool's window ends where its generation profile ends), and two places. Each names its months. A reader who sets the two side by side compares September with October | noted |
+| C9 | The latest hour of the Grid tool's thirteen regions against its Lower 48 (the desktop's second window, 21:45 UTC) | `/grid?region=ten`, Mix: "The latest hour held 2026-11-17 05:00 UTC" | `/grid`, the Lower 48: the hour starting 2026-11-19 23:00 UTC | The region page files are of 19 November; each page says the hour it holds | filed (data request 570) |
 
 ## Part D: the first minute
 
@@ -470,6 +508,17 @@ A first pass, the five tools Samuel calls sellable first (`runs/c620/e_phone.mjs
 - **Found in part D and belonging here:** the menu's Policy page (row D1) and six method pages at 390 px (item 4, row 1), both mended on branches.
 
 Pictures at 390 px: `docs/reviews/browser-read-2026-11-20/phone/cost-of-power_battery-390.png`, `cost-of-power_seller-390.png`, `cost-of-power-390.png`, `research-390.png`, `grid-390.png`.
+
+### The five sellable tools in part B's form (the desktop's second window, 22:40 to 23:00 UTC)
+
+What the first pass above left: the figures set beside their tables, and the readers' cases. **Figures:** `site/scripts/check-values.mjs` on production, restricted to the five tools and every page under their addresses (the battery, seller and datacenter tools by grid, `/research` and its cards, `/grid` and its seven grids with their views): **4,119 of 4,122 figures match a direct query of Supabase.** The three that did not were one page, `/cost-of-power?grid=caiso`, whose carbon window read 9,399 hours where Supabase holds 9,567. The page had been cached before the live set's load of about 16:00 UTC, and the visit itself rebuilt it: read again a minute later, 78 of 78 match. At 390 px all five open 390 px wide, with no "undefined" and no empty chart (`/cost-of-power` 3.6 s, the others under 1.5 s).
+
+**Five cases, one a tool, each answered on the page at 390 px:**
+1. *A battery developer:* what did a 4-hour battery at ERCOT's hub earn? 80.34 USD per kW over the last twelve months, 255.08 averaged over the last three full years, and 3,430.56 in 2021, the year of Uri.
+2. *A solar developer:* what did a merchant plant earn? USD 59.85 per kW over October 2025 to September 2026 at the hub average, with a capture rate of 72 percent (23.27 against a flat 32.17 USD/MWh).
+3. *A datacenter buyer:* what does a flat 100 MW load at LZ_NORTH pay? USD 34.07 per MWh over November 2025 to October 2026, USD 29.85 million in all, USD 0.0691 per GPU-hour. How soon can it connect? ERCOT's report of 19 June 2026 gives 8,927 MW approved to energize and 3,900 MW observed running, and the page says ERCOT estimates no wait.
+4. *A researcher:* can the warehouse run an analysis? "Ask for an analysis" takes a question and up to ten public tables; each card downloads its data, its Stata do-file and its Python file.
+5. *A grid watcher:* what is the Lower 48 doing? 489,761 MW in the hour starting 2026-11-19 23:00 UTC, less than the 491,760 MW of a week before; natural gas the largest source.
 
 ### Every page with a fixed address, at both widths
 
