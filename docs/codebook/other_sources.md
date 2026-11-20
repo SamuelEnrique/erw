@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 94 public tables (9 entities, 6 events, 79 series; tiers: 94 source); 27 documented in full.
+**What the family holds.** 94 public tables (9 entities, 6 events, 79 series; tiers: 94 source); 94 documented in full.
 
 - [`abs_suriname_electricity_annual`](#abs_suriname_electricity_annual): One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics Publication.
 - [`aedg_alaska_generation_monthly`](#aedg_alaska_generation_monthly): One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway.
@@ -22,82 +22,82 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`bsee_offshore_incidents`](#bsee_offshore_incidents): One incident on the US outer continental shelf reported to the Bureau of Safety and Environmental Enforcement, from its calendar-year workbooks.
 - [`carb_auction_allowance_prices`](#carb_auction_allowance_prices): One cap-and-trade auction's (California, joint with Quebec) value of one result for its current-vintage or advance-vintage allowances.
 - [`carb_lcfs_credit_prices`](#carb_lcfs_credit_prices): One week's value of one Low Carbon Fuel Standard credit measure, as the California Air Resources Board publishes it.
-- [`cbs_curacao_electricity_annual`](#cbs_curacao_electricity_annual): Central Bureau of Statistics Curacao (CBS), Manufacturing: Curacao's electricity production a year, from Aqualectra (session 2591)
-- [`cbs_netherlands_electricity_monthly`](#cbs_netherlands_electricity_monthly): Statistics Netherlands (CBS), table 84575NED, Elektriciteitsbalans; aanbod en verbruik (the electricity balance), a month, 1976-01 to 2026-07 (session 2231)
-- [`cec_total_system_generation_annual`](#cec_total_system_generation_annual): California Energy Commission, Total System Electric Generation, California's in-state generation and its imports from the Northwest and the Southwest by fuel, and the total system power, 2009 to 2025 (session 2109)
-- [`censtatd_hk_electricity`](#censtatd_hk_electricity): Census and Statistics Department (C&SD), Hong Kong Energy Statistics, electricity: consumption by type of user a month 1979-01 to 2026-08; generation, imports, exports, own use and losses a quarter (session 2323)
+- [`cbs_curacao_electricity_annual`](#cbs_curacao_electricity_annual): Curacao's electricity production by Aqualectra in one year, from the Central Bureau of Statistics Curacao.
+- [`cbs_netherlands_electricity_monthly`](#cbs_netherlands_electricity_monthly): One month's value of one measure of the Netherlands' electricity balance (production by source, own use, imports and exports by country, losses, net consumption), from Statistics Netherlands table 84575NED.
+- [`cec_total_system_generation_annual`](#cec_total_system_generation_annual): One year's California in-state generation, or imports from the Northwest or Southwest, from one fuel, or the total system power by fuel, from the California Energy Commission.
+- [`censtatd_hk_electricity`](#censtatd_hk_electricity): One month's value of Hong Kong's electricity consumption by type of user (or exports to the Mainland), or one quarter's value of its generation, imports, exports, own use and losses, from the Census and Statistics Department.
 - [`cftc_cot_positions`](#cftc_cot_positions): One NYMEX futures contract's value of one Commitments of Traders measure for one report week.
-- [`cso_ireland_electricity_monthly`](#cso_ireland_electricity_monthly): Central Statistics Office, Ireland, PxStat table MSM01, Electricity Output, a month, 1975-01 to 2026-08 (session 2320)
-- [`czso_cz_regional_electricity_annual`](#czso_cz_regional_electricity_annual): Czech Statistical Office (CZSO), Comparison of Regions in the Czech Republic 2025, tables 14.101 and 14.103: each region's installed capacity and gross electricity production by type of plant, and its net consumption by activity, 2024 (the Energy Regulatory Office's data) (session 2809)
-- [`destatis_de_electricity_monthly`](#destatis_de_electricity_monthly): Destatis, Monatsbericht ueber die Elektrizitaets- und Waermeerzeugung der Stromerzeugungsanlagen fuer die allgemeine Versorgung: Germany's general supply plants by energy source, 2026-07 (provisional; Stand 7. Oktober 2026) (session 2807)
-- [`dfe_ni_electricity_monthly`](#dfe_ni_electricity_monthly): Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026: generation by type and fuel, and trade, a month (session 2544)
-- [`dosm_malaysia_electricity_monthly`](#dosm_malaysia_electricity_monthly): Department of Statistics Malaysia (data.gov.my), Malaysia's electricity supply and consumption a month by sector, 2018-01 to 2026-06 (session 2322)
-- [`dst_dk_electricity_supply_annual`](#dst_dk_electricity_supply_annual): Statistics Denmark, StatBank ENE1HT, Energy Account in specific units: Denmark's electricity supply, production and imports, and its wind, hydro and solar power, 1966 to 2025 (session 2756)
-- [`edf_sei_islands_electricity_annual`](#edf_sei_islands_electricity_annual): EDF Systemes Energetiques Insulaires (EDF SEI), the French island grids' net electricity production by source, 2018 to 2024 (session 2656)
+- [`cso_ireland_electricity_monthly`](#cso_ireland_electricity_monthly): Ireland's gross or net electricity output in one month, from the Central Statistics Office's table MSM01.
+- [`czso_cz_regional_electricity_annual`](#czso_cz_regional_electricity_annual): One Czech region's (or Czechia's) installed capacity or gross production by type of plant, or net consumption by activity, in 2024, from the Czech Statistical Office's Comparison of Regions.
+- [`destatis_de_electricity_monthly`](#destatis_de_electricity_monthly): One month's electricity or heat generation of Germany's general supply plants from one energy source (or in total), from Destatis' monthly report.
+- [`dfe_ni_electricity_monthly`](#dfe_ni_electricity_monthly): One month's value of Northern Ireland's renewable or non-renewable generation (by type or fuel) or its electricity trade, from the Department for the Economy's report figures 6 to 9.
+- [`dosm_malaysia_electricity_monthly`](#dosm_malaysia_electricity_monthly): One month's value of Malaysia's electricity supply or consumption by sector, from the Department of Statistics Malaysia.
+- [`dst_dk_electricity_supply_annual`](#dst_dk_electricity_supply_annual): One year's value of Denmark's electricity supply, production or imports, or its wind, hydro or solar power supply, from Statistics Denmark's Energy Account table ENE1HT.
+- [`edf_sei_islands_electricity_annual`](#edf_sei_islands_electricity_annual): One French island grid's net electricity production from one source, its net imports or its total supply, in one year, from EDF SEI.
 - [`egrid_power_plants`](#egrid_power_plants): One US power plant of eGRID2023 (data year 2023): its capacity, generation, emissions and emission rates, as EPA publishes them.
-- [`egrid_subregions_annual`](#egrid_subregions_annual): EPA, eGRID2023 subregions: nameplate capacity, net generation, CO2 and CO2e emissions, output emission rates and resource mix (session 985)
+- [`egrid_subregions_annual`](#egrid_subregions_annual): One eGRID2023 subregion's value of one measure (capacity, net generation, CO2 emissions and rates, resource mix) for data year 2023.
 - [`eia411_capacity_margins_annual`](#eia411_capacity_margins_annual): One NERC assessment area's value of one supply and demand measure (peak load, net internal demand, capacity resources, capacity margin) for one summer or winter season, actual or projected.
-- [`eia861m_utility_sales_monthly`](#eia861m_utility_sales_monthly): Form EIA-861M, each sampled utility's retail sales, revenue and customers by state and sector, a month (session 511)
-- [`elexon_gb_demand_daily`](#elexon_gb_demand_daily): Elexon BMRS, Great Britain's Initial National Demand Outturn per day (INDOD), 2021-04-27 to 2026-10-23 (session 2162)
-- [`emi_nz_generation_demand_monthly`](#emi_nz_generation_demand_monthly): the Electricity Authority's EMI, New Zealand's grid generation and demand a month, nationally and by island, 2015-01 to 2026-09 (session 2254)
-- [`energinet_dk_production_hourly`](#energinet_dk_production_hourly): Energinet, Energi Data Service, ProductionConsumptionSettlement: Denmark's production by technology, gross consumption and exchanges an hour, by price area, 2024-12-31 to 2026-10-13 (session 2217)
-- [`epe_brazil_consumption_monthly`](#epe_brazil_consumption_monthly): Empresa de Pesquisa Energetica (EPE), Statistical Yearbook of Electricity, raw data: monthly consumption and consumers by state, class and sector, 2011-01 to 2025-12 (session 2446)
-- [`epra_kenya_electricity_annual`](#epra_kenya_electricity_annual): EPRA (Energy and Petroleum Regulatory Authority), Kenya's generation capacity by technology and electricity consumption by customer category, fiscal years ending June 2024 to 2026 (session 2325)
-- [`fbos_fiji_electricity_annual`](#fbos_fiji_electricity_annual): Fiji Bureau of Statistics (FBoS), Key Statistics table 3.7[A] and Electricity 2024 Appendix III, Energy Fiji Limited's units produced and sold, 2011 to 2024 (session 2492)
-- [`fema_disaster_declarations`](#fema_disaster_declarations): FEMA, OpenFEMA Disaster Declarations Summaries (v2): each declaration and designated area, declared on or after 2015-01-01 (session 2056)
-- [`fhwa_motor_fuel_monthly`](#fhwa_motor_fuel_monthly): Federal Highway Administration (FHWA), Office of Highway Policy Information, Monthly Motor Fuel: the gallons of gasoline and of special fuels each state reports taxed a month, from DOT's DataHub (session 2035)
+- [`eia861m_utility_sales_monthly`](#eia861m_utility_sales_monthly): One sampled utility's retail sales, revenue or customers in one state and sector in one month, from Form EIA-861M.
+- [`elexon_gb_demand_daily`](#elexon_gb_demand_daily): Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
+- [`emi_nz_generation_demand_monthly`](#emi_nz_generation_demand_monthly): New Zealand's, the North Island's or the South Island's grid generation or demand in one month, from the Electricity Authority's EMI reports.
+- [`energinet_dk_production_hourly`](#energinet_dk_production_hourly): One Danish price area's (DK1 or DK2) value of one production, consumption or exchange measure in one hour, from Energinet's settlement data.
+- [`epe_brazil_consumption_monthly`](#epe_brazil_consumption_monthly): One Brazilian state's electricity consumption or consumers in one market class (captive or free) and sector in one month, from EPE's Statistical Yearbook raw data.
+- [`epra_kenya_electricity_annual`](#epra_kenya_electricity_annual): One fiscal year's value of one Kenyan generation capacity (by grid kind and technology) or electricity consumption (by customer category) measure, from EPRA's Energy and Petroleum Statistics Reports.
+- [`fbos_fiji_electricity_annual`](#fbos_fiji_electricity_annual): Energy Fiji Limited's units produced or sold (in total or to one consumer class) in one year, from the Fiji Bureau of Statistics.
+- [`fema_disaster_declarations`](#fema_disaster_declarations): One FEMA disaster declaration for one designated area (a county, a tribal area or a statewide area), declared on or after 2015-01-01, from OpenFEMA.
+- [`fhwa_motor_fuel_monthly`](#fhwa_motor_fuel_monthly): The gallons of gasoline or of special fuels one state reports taxed in one month, from FHWA's Monthly Motor Fuel source data.
 - [`frb_treasury_yields`](#frb_treasury_yields): One US Treasury maturity's market yield at constant maturity for one business day.
-- [`frb_utility_output_monthly`](#frb_utility_output_monthly): the Federal Reserve's G.17, industrial production and capacity utilization of electric and gas utilities, a month (session 889)
-- [`gfz_kp_index_3h`](#gfz_kp_index_3h): GFZ Helmholtz Centre for Geosciences, the planetary geomagnetic index Kp, every three hours from 1932 (session 2135)
-- [`hagstofa_iceland_power_annual`](#hagstofa_iceland_power_annual): Statistics Iceland, table IDN02101, installed capacity and generation in public power plants, 1976 to 2019 (session 2397)
-- [`hagstova_faroe_electricity_annual`](#hagstova_faroe_electricity_annual): Statistics Faroe Islands (Hagstova Foroya), tables UO03020 and UO03030, SEV's electricity production by source and sales by consumer group, 1990 to 2025 (session 2502)
+- [`frb_utility_output_monthly`](#frb_utility_output_monthly): One month's seasonally adjusted industrial production index or capacity utilization of one G.17 series (electric and gas utilities and their parts, with total industry and energy for comparison), from the Federal Reserve's G.17 release.
+- [`gfz_kp_index_3h`](#gfz_kp_index_3h): The planetary geomagnetic index Kp for one three-hour interval, from GFZ's file since 1932.
+- [`hagstofa_iceland_power_annual`](#hagstofa_iceland_power_annual): Iceland's installed capacity or generation in public power plants in one year, from Statistics Iceland's table IDN02101.
+- [`hagstova_faroe_electricity_annual`](#hagstova_faroe_electricity_annual): SEV's electricity production from one source, or its sales to one consumer group, in one year, from Statistics Faroe Islands tables UO03020 and UO03030.
 - [`hifld_transmission_lines`](#hifld_transmission_lines): One electric transmission line of 230 kV and above in HIFLD's Electric Power Transmission Lines layer.
-- [`ieso_generation_fuel_hourly`](#ieso_generation_fuel_hourly): Independent Electricity System Operator (IESO), Ontario, Generator Output by Fuel Type Hourly Report: Ontario's generation by fuel, an hour, 2020 to 2026 (session 2224)
-- [`ieso_ontario_demand_hourly`](#ieso_ontario_demand_hourly): Independent Electricity System Operator (IESO), Hourly Demand Report, Ontario, 2025 to 2026-10-23 (session 2070)
-- [`ilr_luxembourg_electricity`](#ilr_luxembourg_electricity): ILR (Institut Luxembourgeois de Regulation), Luxembourg's electricity sector statistics, 2017 to 2026-06 (session 2392)
+- [`ieso_generation_fuel_hourly`](#ieso_generation_fuel_hourly): Ontario's generation from one fuel (or the IESO's control actions line) in one hour, from the IESO's Generator Output by Fuel Type Hourly Report.
+- [`ieso_ontario_demand_hourly`](#ieso_ontario_demand_hourly): Ontario's demand or market demand in one hour, from the IESO's Hourly Demand Report.
+- [`ilr_luxembourg_electricity`](#ilr_luxembourg_electricity): One month's or year's value of one Luxembourg electricity measure (withdrawals by customer class, generation, capacity, injection, trade, customers, self-consumption), from the regulator ILR's statistics workbook.
 - [`imf_commodity_prices`](#imf_commodity_prices): One commodity's average price for one month, from the IMF's Primary Commodity Price System.
 - [`impact_tax_rules`](#impact_tax_rules): One tax rule the economic impact tool holds (a state's severance tax, fee or option on oil and gas, or a property tax rule for a generating project), or a record that no rule is held, each with its citation.
-- [`ine_es_dwellings_electricity_2021`](#ine_es_dwellings_electricity_2021): INE, Censo de Poblacion y Viviendas 2021, dwellings by intensity of use from their electricity consumption (JAXI tpx 59531), for Spain, its autonomous communities, provinces and municipalities (session 2765)
-- [`irs_soi_energy_credits_annual`](#irs_soi_energy_credits_annual): Internal Revenue Service, Statistics of Income, Historic Table 2 (individual income and tax data by state): the residential energy credits claimed, tax years 2015 to 2023, all incomes (session 2087)
-- [`miso_interconnection_queue`](#miso_interconnection_queue): Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261004T023527Z-local (2026-10-04T02:35:27Z); that run's own header of the table follows
-- [`msha_coal_mines`](#msha_coal_mines): Mine Safety and Health Administration (MSHA), Open Government Data, Mines: every coal mine, its current status, operator, place and type (session 2034)
-- [`msha_coal_production_quarterly`](#msha_coal_production_quarterly): Mine Safety and Health Administration (MSHA), Open Government Data, Quarterly Mine Employment and Production: each coal mine's quarter from 2010, its subunits summed (session 2034)
-- [`ncsi_oman_electricity_annual`](#ncsi_oman_electricity_annual): National Centre for Statistics and Information (NCSI), Oman, Energy Statistics 2026, tables 11 and 12, Oman's electricity by governorate and by source, 2023 to 2025 (session 2504)
-- [`nhc_hurdat2_track_points`](#nhc_hurdat2_track_points): NOAA National Hurricane Center, HURDAT2 best tracks: the fixes (six-hourly, landfalls and peaks between) of every cyclone in the Atlantic and the Northeast and North Central Pacific from 2000, with the landfalls the files mark (session 2059)
-- [`nlr_atb_electricity_costs`](#nlr_atb_electricity_costs): NLR (formerly NREL) 2025 Electricity Annual Technology Baseline, projected costs by technology and year (session 487)
-- [`ntd_transit_energy_annual`](#ntd_transit_energy_annual): Federal Transit Administration, National Transit Database, fuel and energy used by each agency, mode and type of service, report years 2022 to 2025, 553 agencies (session 2182)
-- [`nve_norway_reservoirs_weekly`](#nve_norway_reservoirs_weekly): Norwegian Water Resources and Energy Directorate (NVE), reservoir statistics (magasinstatistikk), Norway's hydropower reservoirs a week, 1995-01-08 to 2026-10-18 (session 2516)
-- [`ons_brazil_balance_hourly`](#ons_brazil_balance_hourly): ONS (Operador Nacional do Sistema Eletrico), Balanco de Energia nos Subsistemas, Brazil's generation by source, load and net interchange an hour by subsystem, 2020-01-01 to 2026-10-23 (session 2240)
-- [`owid_ember_electricity_annual`](#owid_ember_electricity_annual): Our World in Data, energy dataset, the columns from Ember alone: electricity demand and the power sector's greenhouse gas emissions by country and region, a year (session 2126)
-- [`ree_spain_balance_monthly`](#ree_spain_balance_monthly): Red Electrica (REE), REData, Spain's electrical energy balance a month: generation by technology, storage, exchanges and demand at busbars, 2020-01 to 2026-09 (session 2239)
+- [`ine_es_dwellings_electricity_2021`](#ine_es_dwellings_electricity_2021): One Spanish area's (nation, autonomous community, province or municipality) count of dwellings in one electricity use band, or its median annual consumption, from INE's 2021 census.
+- [`irs_soi_energy_credits_annual`](#irs_soi_energy_credits_annual): One state's (or the US's, or SOI's other areas') returns claiming, or amount of, one residential energy credit in one tax year, from IRS Statistics of Income Historic Table 2.
+- [`miso_interconnection_queue`](#miso_interconnection_queue): One position in MISO's generator interconnection queue, as held on 30 September 2026 (MISO pulls paused since 4 October 2026).
+- [`msha_coal_mines`](#msha_coal_mines): One US coal mine in MSHA's Mines data set, with its current status, operator, place and type.
+- [`msha_coal_production_quarterly`](#msha_coal_production_quarterly): One coal mine's production, employee hours or average employees in one calendar quarter, its subunits summed, from MSHA's Quarterly Mine Employment and Production.
+- [`ncsi_oman_electricity_annual`](#ncsi_oman_electricity_annual): One year's value of Oman's electricity production, distribution or connections by governorate, or production by source, from NCSI's Energy Statistics 2026 tables 11 and 12.
+- [`nhc_hurdat2_track_points`](#nhc_hurdat2_track_points): One best-track fix (six-hourly, or a landfall or peak between) of one tropical or subtropical cyclone in the Atlantic or the Northeast and North Central Pacific from 2000, from NOAA's HURDAT2.
+- [`nlr_atb_electricity_costs`](#nlr_atb_electricity_costs): One technology case's value of one cost or performance measure (capital cost, O&M, fuel, capacity factor, LCOE) for one projection year, from the 2025 Electricity Annual Technology Baseline of the National Laboratory of the Rockies (formerly NREL).
+- [`ntd_transit_energy_annual`](#ntd_transit_energy_annual): One transit agency's fuel or energy used by one mode and type of service in one report year, from the National Transit Database.
+- [`nve_norway_reservoirs_weekly`](#nve_norway_reservoirs_weekly): One Norwegian area's (the country, a price area or a water region) hydropower reservoir filling, stored energy or capacity in one week, from NVE's reservoir statistics.
+- [`ons_brazil_balance_hourly`](#ons_brazil_balance_hourly): One Brazilian subsystem's (or the national interconnected system's) generation by source, load or net interchange in one hour, from ONS's energy balance.
+- [`owid_ember_electricity_annual`](#owid_ember_electricity_annual): One country's or region's electricity demand or power sector greenhouse gas emissions in one year, the Ember columns of Our World in Data's energy dataset.
+- [`ree_spain_balance_monthly`](#ree_spain_balance_monthly): One month's value of one series of Spain's electrical energy balance (generation by technology, storage, exchanges, demand at busbars), from Red Electrica's REData.
 - [`rrc_lease_production_monthly`](#rrc_lease_production_monthly): One Texas Railroad Commission lease's reported production of oil, casinghead gas, gas or condensate in Martin County in one month.
-- [`rte_eco2mix_france_halfhourly`](#rte_eco2mix_france_halfhourly): RTE, eco2mix, France's consumption, production by source and net physical exchanges every half hour, 2019-12-31 to 2026-08-31 (session 2238)
-- [`scb_sweden_electricity_monthly`](#scb_sweden_electricity_monthly): Statistics Sweden (SCB), table TAB1011, Electricity supply in Sweden by type of production (the Swedish Energy Agency's statistics), a month, 1974-01 to 2026-08 (session 2236)
-- [`scripps_co2_mlo_monthly`](#scripps_co2_mlo_monthly): the Scripps CO2 Program (Scripps Institution of Oceanography, UC San Diego), atmospheric CO2 at Mauna Loa Observatory, Hawaii, from in situ air measurements, a month from 1958 (session 2137)
-- [`singstat_singapore_electricity`](#singstat_singapore_electricity): Singapore Department of Statistics, SingStat Table Builder M890831 (Electricity Generation, Monthly) and M890841 (Electricity Generation And Consumption, Annual), 1975-01 to 2026-06 (session 2308)
-- [`smard_germany_monthly`](#smard_germany_monthly): Bundesnetzagentur, SMARD, Germany's actual generation by source and grid load, a month, 2015-01 to 2026-09 (session 2230)
-- [`sne_panama_electricity_annual`](#sne_panama_electricity_annual): Secretaria Nacional de Energia, Panama, gross generation by plant type, net production, maximum demand and load factor, 1970 to 2021 (session 2407)
-- [`sne_panama_generation_monthly`](#sne_panama_generation_monthly): Secretaria Nacional de Energia, Panama, total gross generation a month, 1980-01 to 2021-12 (session 2407)
-- [`sors_serbia_electricity_annual`](#sors_serbia_electricity_annual): Statistical Office of the Republic of Serbia (SORS), Energy Balances, 2024 (final data), table 1, Serbia's balance of electricity in 2024 (session 2525)
-- [`ssb_norway_electricity_monthly`](#ssb_norway_electricity_monthly): Statistics Norway (SSB), table 14091, Electricity balance (MWh), by production and consumption, a month, 1993-01 to 2026-09 (session 2227)
-- [`stat_kz_kazakhstan_electricity_annual`](#stat_kz_kazakhstan_electricity_annual): Bureau of National Statistics of Kazakhstan, fuel and energy balances in physical terms, the electricity column: Kazakhstan's electricity output, trade and use, 2022 to 2025 (session 2664)
-- [`stat_tj_tajikistan_electricity_annual`](#stat_tj_tajikistan_electricity_annual): Agency on Statistics under the President of the Republic of Tajikistan, Tajikistan's electricity output, trade and consumption, 1991 to 2025 (session 2659)
-- [`statat_austria_electricity_annual`](#statat_austria_electricity_annual): Statistics Austria, Energy balances Austria 1970-2024, sheet Electricity, its blocks in MWh: the balance items, the transformation input and output by plant type, owner and fuel, final energy use by sector and the energy sector's use by branch, each year from 1970 to 2024 (session 2764)
-- [`statat_austria_electricity_monthly`](#statat_austria_electricity_monthly): Statistics Austria, Monthly electricity statistics (MEle2023 to MEle2026): Austria's net production by source and its monthly balance, 2023-01 to 2026-07 (session 2795)
-- [`statbank_moldova_electricity_monthly`](#statbank_moldova_electricity_monthly): National Bureau of Statistics of the Republic of Moldova, StatBank table ENE010100, Stocks, inputs and electricity consumption, a month, 2015-01 to 2026-08 (session 2358; written again offline in sessions 2362 and 2366)
-- [`statbel_be_electricity_production_annual`](#statbel_be_electricity_production_annual): Statbel, beSTAT, Evolution Gross electricity production 2025: Belgium's gross electricity production by energy product, each year from 2018 to 2025 (session 2770)
-- [`statee_estonia_electricity_monthly`](#statee_estonia_electricity_monthly): Statistics Estonia, table KE21, Electricity production, imports, exports and sale, a month, 2005-01 to 2026-08 (session 2278)
-- [`statfi_finland_electricity_monthly`](#statfi_finland_electricity_monthly): Statistics Finland, StatFin table 12su, Supplies and total consumption of electricity, a month, 1992-01 to 2026-06 (session 2273)
-- [`statsbots_botswana_electricity_monthly`](#statsbots_botswana_electricity_monthly): Statistics Botswana, Electricity Generation and Distribution Stats Brief, Botswana's local generation, imports and distribution a month, 2016-01 to 2026-06, and the brief's quarter by source (session 2421)
-- [`statsmu_mauritius_electricity_annual`](#statsmu_mauritius_electricity_annual): Statistics Mauritius, Energy and Water Statistics, electricity generation by source, capacity, peak demand and sales, 2017 to 2025 (session 2409)
-- [`usace_nid_dams`](#usace_nid_dams): U.S. Army Corps of Engineers, National Inventory of Dams, every dam the inventory lists (data last updated 2026-10-22) (session 982)
-- [`usdm_drought_state_weekly`](#usdm_drought_state_weekly): the U.S. Drought Monitor, the percent of each of the 48 contiguous states' area in each drought category, a week, from 2015 (session 2058)
-- [`uspvdb_solar_facilities`](#uspvdb_solar_facilities): USGS U.S. Large-Scale Solar Photovoltaic Database, the large-scale solar facilities as the database selects them (session 890)
-- [`uswtdb_wind_turbines`](#uswtdb_wind_turbines): USGS U.S. Wind Turbine Database, every utility-scale land-based and offshore wind turbine (session 496)
-- [`wapa_energy_sales_annual`](#wapa_energy_sales_annual): Western Area Power Administration (WAPA), Rates and Sales Data FY 2008-2025: energy sold and power rate by project, each federal fiscal year (October to September) from FY 2008 to FY 2025 (session 2751)
-- [`weather_forecast_hourly`](#weather_forecast_hourly): Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261116T155131Z-github (2026-11-16T15:51:31Z); that run's own header of the table follows
+- [`rte_eco2mix_france_halfhourly`](#rte_eco2mix_france_halfhourly): France's consumption, production from one source or net physical exchanges in one half hour, from RTE's eco2mix national files.
+- [`scb_sweden_electricity_monthly`](#scb_sweden_electricity_monthly): One month's electricity supply in Sweden from one type of production (or imports, or the sum), from Statistics Sweden's table TAB1011 (the Swedish Energy Agency's statistics).
+- [`scripps_co2_mlo_monthly`](#scripps_co2_mlo_monthly): Atmospheric CO2 at Mauna Loa Observatory in one month, from the Scripps CO2 Program's in situ record.
+- [`singstat_singapore_electricity`](#singstat_singapore_electricity): Singapore's monthly electricity generation (table M890831), or one row of its annual generation and consumption by sector (table M890841), from SingStat's Table Builder.
+- [`smard_germany_monthly`](#smard_germany_monthly): Germany's actual generation from one source, or its grid load, in one month, from the Bundesnetzagentur's SMARD.
+- [`sne_panama_electricity_annual`](#sne_panama_electricity_annual): One year's value of one Panama electricity measure (gross generation by plant type or system, net production, maximum demand, load factor), from the Secretaria Nacional de Energia's historical series.
+- [`sne_panama_generation_monthly`](#sne_panama_generation_monthly): Panama's total gross generation in one month, from the Secretaria Nacional de Energia's Cuadro GE-10.
+- [`sors_serbia_electricity_annual`](#sors_serbia_electricity_annual): One item of Serbia's balance of electricity in 2024 (production, trade, transformation, own use, losses, final consumption by sector), from the statistics office's Energy Balances table 1.
+- [`ssb_norway_electricity_monthly`](#ssb_norway_electricity_monthly): One month's value of one line of Norway's electricity balance (generation by source, trade, consumption by industry and households, losses), from Statistics Norway's table 14091.
+- [`stat_kz_kazakhstan_electricity_annual`](#stat_kz_kazakhstan_electricity_annual): One year's value of one item of the electricity column of Kazakhstan's fuel and energy balance (output by plant class, trade, own use, losses, consumption by sector), from the Bureau of National Statistics.
+- [`stat_tj_tajikistan_electricity_annual`](#stat_tj_tajikistan_electricity_annual): One year's value of Tajikistan's electricity output by plant type, trade, losses or consumption by sector, from the Agency on Statistics' analytical table 11.
+- [`statat_austria_electricity_annual`](#statat_austria_electricity_annual): One year's value of one item of Austria's electricity balance (trade, transformation input and output by plant type, owner and fuel, final energy use by sector, energy sector use by branch), from Statistics Austria's energy balances.
+- [`statat_austria_electricity_monthly`](#statat_austria_electricity_monthly): One month's value of Austria's net electricity production by source or of its monthly balance, from Statistics Austria's monthly electricity statistics.
+- [`statbank_moldova_electricity_monthly`](#statbank_moldova_electricity_monthly): One month's value of one electricity indicator of Moldova's stocks, inputs and consumption, from the National Bureau of Statistics' StatBank table ENE010100.
+- [`statbel_be_electricity_production_annual`](#statbel_be_electricity_production_annual): Belgium's gross electricity production from one energy product (or in total) in one year, from Statbel's beSTAT.
+- [`statee_estonia_electricity_monthly`](#statee_estonia_electricity_monthly): One month's value of Estonia's electricity production (total, hydro, wind, solar), imports or exports, from Statistics Estonia's table KE21.
+- [`statfi_finland_electricity_monthly`](#statfi_finland_electricity_monthly): One month's value of one line of Finland's electricity supply and consumption (generation by source, net imports by country, total consumption), from Statistics Finland's table 12su.
+- [`statsbots_botswana_electricity_monthly`](#statsbots_botswana_electricity_monthly): One month's Botswana local generation, imports or distribution, or one quarter's generation or imports by source, from Statistics Botswana's Electricity Stats Brief.
+- [`statsmu_mauritius_electricity_annual`](#statsmu_mauritius_electricity_annual): One year's value of one Mauritius electricity measure (generation by source, renewable share, sales, capacity, peak demand), from Statistics Mauritius' Energy and Water Statistics.
+- [`usace_nid_dams`](#usace_nid_dams): One dam (or a dam's associated structure) in the U.S. Army Corps of Engineers' National Inventory of Dams.
+- [`usdm_drought_state_weekly`](#usdm_drought_state_weekly): One contiguous state's percent of area in one U.S. Drought Monitor category (cumulative) in one weekly map.
+- [`uspvdb_solar_facilities`](#uspvdb_solar_facilities): One large-scale solar photovoltaic facility in the USGS U.S. Large-Scale Solar Photovoltaic Database.
+- [`uswtdb_wind_turbines`](#uswtdb_wind_turbines): One utility-scale land-based or offshore wind turbine in the USGS U.S. Wind Turbine Database.
+- [`wapa_energy_sales_annual`](#wapa_energy_sales_annual): One WAPA project's (or WAPA's total) energy sold or power rate in one federal fiscal year, from WAPA's Rates and Sales Data.
+- [`weather_forecast_hourly`](#weather_forecast_hourly): One airport's forecast temperature or wind speed for one hour, from the National Weather Service's hourly forecast.
 - [`weather_obs_hourly`](#weather_obs_hourly): One airport's mean observed temperature or wind speed in one hour, from the National Weather Service API.
-- [`wfigs_wildfires`](#wfigs_wildfires): National Interagency Fire Center (NIFC), Wildland Fire Interagency Geospatial Services (WFIGS), Incident Locations: every wildfire of 1,000 acres or more discovered from 2015 (session 2134)
+- [`wfigs_wildfires`](#wfigs_wildfires): One wildfire of 1,000 acres or more discovered from 2015, from NIFC's WFIGS Incident Locations.
 
 ### `abs_suriname_electricity_annual`
 
@@ -215,7 +215,7 @@ Shape: events. Keys: `event_id`. License: public; tier: source. Rows read on 202
 
 - **Time:** event_date is the publication's date; x_retrieved_at is when its copy was saved.
 - **Revisions:** Rewritten whole as one snapshot by each build from the session-read rows file; nothing converted, summed or averaged.
-- **Source:** erw:ai_energy_published the publications named per row (source_url), saved at warehouse/raw/ai_energy_published/ with their sha256: (https://sustainability.atmeta.com/asset/2025-environmental-data-index)
+- **Source:** erw:ai_energy_published the publications named per row (source_url), saved at warehouse/raw/ai_energy_published/ with their sha256: https://arxiv.org/abs/1906.02243; https://arxiv.org/abs/2104.10350; https://arxiv.org/abs/2204.05149; https://arxiv.org/abs/2211.02001; https://arxiv.org/abs/2311.16863; https://arxiv.org/abs/2508.15734; https://blog.samaltman.com/the-gentle-singularity; https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf (https://sustainability.atmeta.com/asset/2025-environmental-data-index)
 - **Method note:** [`docs/methods/ai_energy_published.md`](../methods/ai_energy_published.md)
 - **Cite as:** Energy Research Warehouse (ERW), from published figures. Energy per AI query, as published (docs/methods/ai_energy_published.md). Via the Energy Research Warehouse (ERW), table `ai_energy_published`.
 
@@ -762,7 +762,7 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 
 - **Time:** ts_utc is the first day of the auction month at 00:00:00Z (the summary gives no day); freq P3M.
 - **Revisions:** Merged by (entity, variable, ts_utc); each run reads the whole summary and replaces every row; vintage is not filled.
-- **Source:** carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated August 2026; linked from (https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf)
+- **Source:** carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated August 2026; linked from https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/auction-information) (https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf)
 - **Method note:** [`docs/methods/carb_auction_allowance_prices.md`](../methods/carb_auction_allowance_prices.md)
 - **Cite as:** California Air Resources Board (CARB). Summary of California and Joint Auction Settlement Prices and Results. Via the Energy Research Warehouse (ERW), table `carb_auction_allowance_prices`.
 
@@ -828,175 +828,183 @@ Variables (3):
 
 ### `cbs_curacao_electricity_annual`
 
-What a row is: not yet written.
+Curacao's electricity production by Aqualectra in one year, from the Central Bureau of Statistics Curacao.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 3.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y.
+- **Revisions:** Rewritten whole as one snapshot by each run from the saved page; vintage is not filled.
 - **Source:** cbs_cw:manufacturing_electricity_production Central Bureau of Statistics Curacao (CBS Curacao), Manufacturing: electricity production (source: Curacao Water and Power Company, Aqualectra)
 - **Method note:** [`docs/methods/cbs_curacao_electricity_annual.md`](../methods/cbs_curacao_electricity_annual.md)
 - **Cite as:** Central Bureau of Statistics Curacao (CBS). Manufacturing: electricity production (source Aqualectra). Via the Energy Research Warehouse (ERW), table `cbs_curacao_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | cbs_cw:aqualectra | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: cbs_cw:aqualectra on every row | none | text | cbs_cw:aqualectra | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 866900.0, 916300.0, 982800.0 | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | CW | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 3 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Electricity Production (mln kWh) | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: CW on every row | none | text | CW | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 3 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: CBS's label, not a pricing node | none | text | Electricity Production (mln kWh) | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | cbs_cw:manufacturing_electricity_production | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.cbs.cw/manufacturing-0 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T03:36:57Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 3 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 3 |
 
 Variables (1):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `production` |  | MWh | 3 | 2022-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `production` | Electricity produced by Aqualectra in the year (CBS's million kWh times 1,000) | MWh | 3 | 2022-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `cbs_netherlands_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of one measure of the Netherlands' electricity balance (production by source, own use, imports and exports by country, losses, net consumption), from Statistics Netherlands table 84575NED.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 8880.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 1976-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from CBS's table; vintage is the file's Last-Modified; x_status gives the period's status.
 - **Source:** cbs:84575NED Statistics Netherlands (CBS), table 84575NED (https://dataportal.cbs.nl/detail/CBS/84575NED)
 - **Method note:** [`docs/methods/cbs_netherlands_electricity_monthly.md`](../methods/cbs_netherlands_electricity_monthly.md)
 - **Cite as:** Statistics Netherlands (CBS). Table 84575NED: Elektriciteitsbalans; aanbod en verbruik. Via the Energy Research Warehouse (ERW), table `cbs_netherlands_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | cbs:nl | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: cbs:nl on every row | none | text | cbs:nl | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1976-01-01T00:00:00Z to 2026-07-01T00:00:00Z; 607 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 14256000.0; 3579 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | NL | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 8880 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Aardgas, België, Biomassa, Brandstoffen, totaal, Bruto productie, Denemarken, Distributieverliezen, Duitsland, Eigen verbruik bij elektr.productie, Invoer, totaal, Kernenergie, Kolen, Netto productie, totaal, Netto verbruik (berekend), Noorwegen, Olieproducten, Overige brandstoffen (niet-hernieuwbaar), Overige bronnen, Uitvoer, totaal, Verenigd Koninkrijk, Waterkracht, Windenergie op land, Windenergie op zee, Windenergie, totaal, Zonnestroom | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: NL on every row | none | text | NL | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 8880 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: CBS's Dutch title of the measure, not a pricing node | none | text | Aardgas, België, Biomassa, Brandstoffen, totaal, Bruto productie, Denemarken, Distributieverliezen, Duitsland, Eigen verbruik bij elektr.productie, Invoer, totaal, Kernenergie, Kolen, Netto productie, totaal, Netto verbruik (berekend), Noorwegen, Olieproducten, Overige brandstoffen (niet-hernieuwbaar), Overige bronnen, Uitvoer, totaal, Verenigd Koninkrijk, Waterkracht, Windenergie op land, Windenergie op zee, Windenergie, totaal, Zonnestroom | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | cbs:84575NED | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://datasets.cbs.nl/csv/CBS/nl/84575NED | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T02:51:52Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-29T18:03:10Z | 0 |
-| `x_measure` | not yet written |  | text | for example D004599, E006479, E006560; 30 distinct | 0 |
-| `x_status` | not yet written |  | text | Definitief, NaderVoorlopig, Voorlopig | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-09-29T18:03:10Z | 0 |
+| `x_measure` | CBS's code of the measure (the source's name: Measure) | none | text | for example D004599, E006479, E006560; 30 distinct | 0 |
+| `x_status` | The period's status in CBS's period codes: Definitief (final), NaderVoorlopig (revised provisional), Voorlopig (provisional) | none | text | Definitief, NaderVoorlopig, Voorlopig | 0 |
 
 Variables (30):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `distribution_losses` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `export` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `export_belgium` |  | MWh | 376 | 1982-08-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `export_denmark` |  | MWh | 91 | 2019-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `export_germany` |  | MWh | 376 | 1982-08-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `export_norway` |  | MWh | 219 | 2008-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `export_united_kingdom` |  | MWh | 183 | 2011-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `gross_production` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `import` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `import_belgium` |  | MWh | 340 | 1976-02-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `import_denmark` |  | MWh | 91 | 2019-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `import_germany` |  | MWh | 340 | 1976-02-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `import_norway` |  | MWh | 219 | 2008-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `import_united_kingdom` |  | MWh | 183 | 2011-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_biomass` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_coal` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_consumption` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_fuels` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_hydro` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_natural_gas` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_nuclear` |  | MWh | 134 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_oil_products` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_other_fuels` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_other_sources` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_production` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_solar` |  | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_wind` |  | MWh | 295 | 2002-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_wind_offshore` |  | MWh | 238 | 2006-10-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_wind_onshore` |  | MWh | 295 | 2002-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `own_use` |  | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `distribution_losses` | Distribution losses | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `export` | Exports, total | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `export_belgium` | Exports to Belgium | MWh | 376 | 1982-08-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `export_denmark` | Exports to Denmark | MWh | 91 | 2019-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `export_germany` | Exports to Germany | MWh | 376 | 1982-08-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `export_norway` | Exports to Norway | MWh | 219 | 2008-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `export_united_kingdom` | Exports to the United Kingdom | MWh | 183 | 2011-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `gross_production` | Gross electricity production | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `import` | Imports, total | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `import_belgium` | Imports from Belgium | MWh | 340 | 1976-02-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `import_denmark` | Imports from Denmark | MWh | 91 | 2019-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `import_germany` | Imports from Germany | MWh | 340 | 1976-02-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `import_norway` | Imports from Norway | MWh | 219 | 2008-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `import_united_kingdom` | Imports from the United Kingdom | MWh | 183 | 2011-05-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_biomass` | Net production from biomass | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_coal` | Net production from coal | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_consumption` | Net electricity consumption | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_fuels` | Net production from fuels, total | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_hydro` | Net production from hydro power | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_natural_gas` | Net production from natural gas | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_nuclear` | Net production from nuclear energy | MWh | 134 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_oil_products` | Net production from oil products | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_other_fuels` | Net production from other fuels | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_other_sources` | Net production from other sources | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_production` | Net electricity production, total | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_solar` | Net production from solar | MWh | 139 | 2015-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_wind` | Net production from wind, total | MWh | 295 | 2002-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_wind_offshore` | Net production from offshore wind | MWh | 238 | 2006-10-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_wind_onshore` | Net production from onshore wind | MWh | 295 | 2002-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `own_use` | Own use at electricity production | MWh | 607 | 1976-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
 
 ### `cec_total_system_generation_annual`
 
-What a row is: not yet written.
+One year's California in-state generation, or imports from the Northwest or Southwest, from one fuel, or the total system power by fuel, from the California Energy Commission.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 795.
 
+- **Time:** ts_utc is 1 January of the year at 00:00:00Z; freq P1Y; 2009 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from the Commission's workbook; vintage is the workbook's Last-Modified.
 - **Source:** cec:total_system_electric_generation California Energy Commission, Energy Almanac, Total System Electric Generation (https://www.energy.ca.gov/media/7311)
 - **Method note:** [`docs/methods/cec_total_system_generation_annual.md`](../methods/cec_total_system_generation_annual.md)
 - **Cite as:** California Energy Commission (CEC). Total System Electric Generation (Energy Almanac), the workbook of all years with totals. Via the Energy Research Warehouse (ERW), table `cec_total_system_generation_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example cec_tsp:california:biomass, cec_tsp:california:coal, cec_tsp:california:geothermal; 47 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: cec_tsp:<california, northwest, southwest or total>:<fuel> | none | text | for example cec_tsp:california:biomass, cec_tsp:california:coal, cec_tsp:california:geothermal; 47 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2009-01-01T00:00:00Z, 2010-01-01T00:00:00Z, 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 132157000.0; 655 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US-CA | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 795 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example California: Biomass, California: Coal, California: Geothermal; 47 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-CA on every row, imports included | none | text | US-CA | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 795 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The region and fuel as the workbook names them, not a pricing node | none | text | for example California: Biomass, California: Coal, California: Geothermal; 47 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | cec:total_system_electric_generation | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.energy.ca.gov/sites/default/files/2026-10/Total_System_Electric_Generation_2009-2025_with_totals_ada.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T21:44:27Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-07T22:24:36Z | 0 |
-| `x_region` | not yet written |  | text | california, northwest, southwest, total | 0 |
-| `x_fuel` | not yet written |  | text | biomass, coal, geothermal, large_hydro, natural_gas, nuclear, oil, oil_other, other, small_hydro, solar, unspecified, unspecified_imports, wind | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2026-10-07T22:24:36Z | 0 |
+| `x_region` | The region of the block: california (in-state), northwest or southwest (imports), total (total system power) | none | text | california, northwest, southwest, total | 0 |
+| `x_fuel` | The fuel as a slug; in the total block oil is combined with other (oil_other) and unspecified imports are unspecified | none | text | biomass, coal, geothermal, large_hydro, natural_gas, nuclear, oil, oil_other, other, small_hydro, solar, unspecified, unspecified_imports, wind | 0 |
 
 Variables (3):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `imports` |  | MWh | 404 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `in_state_generation` |  | MWh | 204 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `total_system_power` |  | MWh | 187 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `imports` | The Commission's estimate of the energy delivered to California from the region, by the generator's fuel (unspecified: source not traced) | MWh | 404 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `in_state_generation` | California's in-state generation from the fuel in the year | MWh | 204 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `total_system_power` | California's total system power from the fuel: in-state generation plus imports | MWh | 187 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `censtatd_hk_electricity`
 
-What a row is: not yet written.
+One month's value of Hong Kong's electricity consumption by type of user (or exports to the Mainland), or one quarter's value of its generation, imports, exports, own use and losses, from the Census and Statistics Department.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 3699.
 
+- **Time:** ts_utc is the period's first day at 00:00:00Z; freq P1M (table 915-91201) or P3M (table 915-91203).
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's periods replace the same periods and older ones are kept; vintage is not filled.
 - **Source:** censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK (https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201)
 - **Method note:** [`docs/methods/censtatd_hk_electricity.md`](../methods/censtatd_hk_electricity.md)
 - **Cite as:** Census and Statistics Department, Hong Kong (C&SD). Hong Kong Energy Statistics, tables 915-91201 (monthly consumption of electricity by type of user) and 915-91203 (electricity production, imports, exports and consumption). Via the Energy Research Warehouse (ERW), table `censtatd_hk_electricity`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | censtatd:915-91201, censtatd:915-91203 | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: censtatd:915-91201 (monthly consumption table) or censtatd:915-91203 (quarterly supply table), the C&SD table, not a place | none | text | censtatd:915-91201, censtatd:915-91203 | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1979-01-01T00:00:00Z to 2026-08-01T00:00:00Z; 572 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 14362222.222222222; 2630 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
-| `freq` | How long the interval of the row is | none | text | P1M, P3M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | HK | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 3699 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Hong Kong | 0 |
+| `freq` | How long the interval of the row is. Here: P1M for table 915-91201, P3M for table 915-91203 | none | text | P1M, P3M | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: HK on every row | none | text | HK | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 3699 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Hong Kong on every row, not a pricing node | none | text | Hong Kong | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | censtatd:hong_kong_energy_statistics | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.censtatd.gov.hk/api/get.php?id=915-91201&lang=en&full_series=1, https://www.censtatd.gov.hk/api/get.php?id=915-91203&lang=en&full_series=1 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T06:44:04Z, 2026-10-24T06:44:05Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 3699 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 3699 |
 
 Variables (10):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumption_commercial` |  | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `consumption_domestic` |  | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `consumption_industrial` |  | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `consumption_street_lighting` |  | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `consumption_total` |  | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `exports_mainland` |  | MWh | 623 | 1979-04-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `imports_mainland` |  | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `industry_own_use_and_losses` |  | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `local_consumption` |  | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `local_generation` |  | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `consumption_commercial` | Electricity consumption by commercial users | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `consumption_domestic` | Electricity consumption by domestic users | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `consumption_industrial` | Electricity consumption by industrial users | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `consumption_street_lighting` | Electricity consumption by street lighting | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `consumption_total` | Electricity consumption, all users (C&SD's terajoules converted) | MWh | 572 | 1979-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `exports_mainland` | Electricity exported to the Chinese Mainland | MWh | 623 | 1979-04-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `imports_mainland` | Electricity imported from the Chinese Mainland | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `industry_own_use_and_losses` | The power companies' own use and losses | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `local_consumption` | Local consumption (excluding the power companies' own use, losses and exports to the Mainland) | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `local_generation` | Local electricity generation | MWh | 54 | 2013-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
 
 ### `cftc_cot_positions`
 
@@ -1037,263 +1045,277 @@ Variables (4):
 
 ### `cso_ireland_electricity_monthly`
 
-What a row is: not yet written.
+Ireland's gross or net electricity output in one month, from the Central Statistics Office's table MSM01.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 644.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 1975-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from CSO's JSON-stat answer; vintage is the answer's updated time.
 - **Source:** cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01 (https://data.cso.ie/table/MSM01)
 - **Method note:** [`docs/methods/cso_ireland_electricity_monthly.md`](../methods/cso_ireland_electricity_monthly.md)
 - **Cite as:** Central Statistics Office, Ireland (CSO). PxStat table MSM01: Electricity Output (monthly). Via the Energy Research Warehouse (ERW), table `cso_ireland_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | cso:ie | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: cso:ie on every row | none | text | cso:ie | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1975-01-01T00:00:00Z to 2026-08-01T00:00:00Z; 620 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 503000.0 to 3004000.0; 543 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | IE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 644 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Gross Electricity Output, Net Electricity Output | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: IE on every row | none | text | IE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 644 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The statistic as CSO names it, not a pricing node | none | text | Gross Electricity Output, Net Electricity Output | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | cso:MSM01 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/MSM01/JSON-stat/2.0/en | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T06:48:25Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-09T11:00:00Z | 0 |
-| `x_code` | not yet written |  | text | MSM01C1, MSM01C2 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The JSON-stat answer's updated time (UTC) | none | utc time | 2026-10-09T11:00:00Z | 0 |
+| `x_code` | CSO's code of the statistic: MSM01C1 gross output, MSM01C2 net output | none | text | MSM01C1, MSM01C2 | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `gross_electricity_output` |  | MWh | 408 | 1975-01-01T00:00:00Z | 2008-12-01T00:00:00Z |
-| `net_electricity_output` |  | MWh | 236 | 2007-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `gross_electricity_output` | Gross electricity output in the month (to 2008-12, discontinued by CSO) | MWh | 408 | 1975-01-01T00:00:00Z | 2008-12-01T00:00:00Z |
+| `net_electricity_output` | Net electricity output in the month | MWh | 236 | 2007-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
 
 ### `czso_cz_regional_electricity_annual`
 
-What a row is: not yet written.
+One Czech region's (or Czechia's) installed capacity or gross production by type of plant, or net consumption by activity, in 2024, from the Czech Statistical Office's Comparison of Regions.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 360.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y; capacity at 31 December.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's rows replace the same keys and older ones are kept; vintage is the zip's Last-Modified.
 - **Source:** czso:comparison_of_regions_14_energy Czech Statistical Office (CZSO), Comparison of Regions in the Czech Republic 2025, 14. Energy (source: Energy Regulatory Office) (https://csu.gov.cz/produkty/comparison-of-regions-in-the-czech-republic-2025)
 - **Method note:** [`docs/methods/czso_cz_regional_electricity_annual.md`](../methods/czso_cz_regional_electricity_annual.md)
 - **Cite as:** Czech Statistical Office (CZSO). Comparison of Regions in the Czech Republic 2025, 14. Energy (tables 14.101 and 14.103). Via the Energy Research Warehouse (ERW), table `czso_cz_regional_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example czso_regions:CZ-10:agriculture_forestry, czso_regions:CZ-10:combined_cycle, czso_regions:CZ-10:construction; 225 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: czso_regions:<ISO 3166-2 region code, or CZ>:<item> | none | text | for example czso_regions:CZ-10:agriculture_forestry, czso_regions:CZ-10:combined_cycle, czso_regions:CZ-10:construction; 225 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2024-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 73881775.218; 312 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | CZ | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 360 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example CZSO CZ, Agriculture and forestry, CZSO CZ, Combined power plants, CZSO CZ, Construction; 255 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: CZ on every row, whatever the region (the region is in entity and x_region) | none | text | CZ | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 360 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: CZSO <area code>, <the table's English label>, in ASCII, not a pricing node | none | text | for example CZSO CZ, Agriculture and forestry, CZSO CZ, Combined power plants, CZSO CZ, Construction; 255 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | czso:comparison_of_regions_14_energy | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://csu.gov.cz/docs/107508/4491dd21-67d2-55cf-a3e6-926ec9c4b345/33020525.zip?version=1.1 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-26T05:01:44Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-02-12T12:46:51Z | 0 |
-| `x_region` | not yet written |  | text | Hl. m. Praha, Jihomoravský, Jihočeský, Karlovarský, Královéhradecký, Liberecký, Moravskoslezský, Olomoucký, Pardubický, Plzeňský, Středočeský, Vysočina, Zlínský, Ústecký, Česko Czechia | 0 |
-| `x_table` | not yet written |  | number | 14.101, 14.103 | 0 |
-| `x_label` | not yet written |  | text | Instalovaný výkon elektráren-ských soustrojí k 31. 12. (MW), Spotřeba elektřiny netto (GWh), Výroba elektřiny brutto (GWh), domácnosti, doprava, energetika, fotovoltaické elektrárny, jaderné elektrárny, obchod, služby, školství a zdravotnictví, parní elektrárny, paroplynové elektrárny, plynové a spalovací elektrárny, průmysl, stavebnictví, vodní elektrárny včetně přečerpávacích, větrné elektrárny, zemědělství a lesnictví | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The zip's Last-Modified (UTC) | none | utc time | 2026-02-12T12:46:51Z | 0 |
+| `x_region` | The region's name in Czech, as the tables give it | none | text | Hl. m. Praha, Jihomoravský, Jihočeský, Karlovarský, Královéhradecký, Liberecký, Moravskoslezský, Olomoucký, Pardubický, Plzeňský, Středočeský, Vysočina, Zlínský, Ústecký, Česko Czechia | 0 |
+| `x_table` | The CZSO table the row is read from: 14.101 (capacity and gross production by type of plant) or 14.103 (net consumption by activity) | none | number | 14.101, 14.103 | 0 |
+| `x_label` | The table's own label of the row, in Czech (the type of plant, the activity or the total) | none | text | Instalovaný výkon elektráren-ských soustrojí k 31. 12. (MW), Spotřeba elektřiny netto (GWh), Výroba elektřiny brutto (GWh), domácnosti, doprava, energetika, fotovoltaické elektrárny, jaderné elektrárny, obchod, služby, školství a zdravotnictví, parní elektrárny, paroplynové elektrárny, plynové a spalovací elektrárny, průmysl, stavebnictví, vodní elektrárny včetně přečerpávacích, větrné elektrárny, zemědělství a lesnictví | 0 |
 
 Variables (3):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `gross_production` | the source's label: paroplynové elektrárny; plynové a spalovací elektrárny; vodní elektrárny včetně přečerpávacích | MWh | 120 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `installed_capacity` | the source's label: paroplynové elektrárny; plynové a spalovací elektrárny; vodní elektrárny včetně přečerpávacích | MW | 120 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `net_consumption` | the source's label: energetika; stavebnictví; zemědělství a lesnictví | MWh | 120 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `gross_production` | Gross electricity production of the type of plant in the region in the year | MWh | 120 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `installed_capacity` | Installed capacity of the type of plant in the region at 31 December | MW | 120 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `net_consumption` | Net electricity consumption of the activity in the region in the year | MWh | 120 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `destatis_de_electricity_monthly`
 
-What a row is: not yet written.
+One month's electricity or heat generation of Germany's general supply plants from one energy source (or in total), from Destatis' monthly report.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 123.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; provisional figures.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's month replaces the same keys and older months are kept; vintage is the page's Last-Modified.
 - **Source:** destatis:monatsbericht_elektrizitaet_waerme Statistisches Bundesamt (Destatis), Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht) (https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html)
 - **Method note:** [`docs/methods/destatis_de_electricity_monthly.md`](../methods/destatis_de_electricity_monthly.md)
 - **Cite as:** Statistisches Bundesamt (Destatis). Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht). Via the Energy Research Warehouse (ERW), table `destatis_de_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example destatis:de, destatis:de:abfall_hausmuell_siedlungsabfaelle, destatis:de:andere_mineraloelprodukte; 27 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: destatis:de (Insgesamt, the total) or destatis:de:<energy source slug> | none | text | for example destatis:de, destatis:de:abfall_hausmuell_siedlungsabfaelle, destatis:de:andere_mineraloelprodukte; 27 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2026-07-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 11973315.0; 62 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | DE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 123 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Destatis general supply, Abfall (Hausmüll, Siedlungsabfälle), gross electricity generation, Destatis general supply, Abfall (Hausmüll, Siedlungsabfälle), net electricity generation, Destatis general supply, Abfall (Hausmüll, Siedlungsabfälle), net electricity generation in CHP; 123 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: DE on every row | none | text | DE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 123 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Destatis general supply, <label>, <measure>, not a pricing node | none | text | for example Destatis general supply, Abfall (Hausmüll, Siedlungsabfälle), gross electricity generation, Destatis general supply, Abfall (Hausmüll, Siedlungsabfälle), net electricity generation, Destatis general supply, Abfall (Hausmüll, Siedlungsabfälle), net electricity generation in CHP; 123 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | destatis:monatsbericht_elektrizitaet_waerme | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-26T04:45:04Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-26T04:45:04Z | 0 |
-| `x_label` | not yet written |  | text | for example Abfall (Hausmüll, Siedlungsabfälle), Andere Mineralölprodukte, Biogas; 27 distinct | 0 |
-| `x_cell` | not yet written |  | text | for example -, - -, 1 029 403; 63 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The page's Last-Modified (UTC) | none | utc time | 2026-10-26T04:45:04Z | 0 |
+| `x_label` | The page's label of the energy source, in German, as printed | none | text | for example Abfall (Hausmüll, Siedlungsabfälle), Andere Mineralölprodukte, Biogas; 27 distinct | 0 |
+| `x_cell` | The page's cell as printed ('-' is zero) | none | text | for example -, - -, 1 029 403; 63 distinct | 0 |
 
 Variables (5):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `gross_generation` | the source's label: Abfall (Hausmüll, Siedlungsabfälle); Biogas; Insgesamt | MWh | 24 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_generation` | the source's label: Abfall (Hausmüll, Siedlungsabfälle); Biogas; Insgesamt | MWh | 24 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_generation_chp` | the source's label: Abfall (Hausmüll, Siedlungsabfälle); Andere Mineralölprodukte; Insgesamt | MWh | 24 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_heat_generation` | the source's label: Abfall (Hausmüll, Siedlungsabfälle); Andere Mineralölprodukte; Insgesamt | MWh | 26 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_heat_generation_chp` | the source's label: Abfall (Hausmüll, Siedlungsabfälle); Andere Mineralölprodukte; Insgesamt | MWh | 25 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `gross_generation` | Gross electricity generation of general supply plants in the month | MWh | 24 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_generation` | Net electricity generation of general supply plants in the month | MWh | 24 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_generation_chp` | Net electricity generation in combined heat and power in the month | MWh | 24 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_heat_generation` | Net heat generation in the month | MWh | 26 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_heat_generation_chp` | Net heat generation in combined heat and power in the month | MWh | 25 | 2026-07-01T00:00:00Z | 2026-07-01T00:00:00Z |
 
 ### `dfe_ni_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of Northern Ireland's renewable or non-renewable generation (by type or fuel) or its electricity trade, from the Department for the Economy's report figures 6 to 9.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1326.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2018-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from the report's CSV figures; vintage is the files' Last-Modified.
 - **Source:** dfe_ni:electricity_consumption_renewable_generation_2026 Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026 (4 June 2026), figures 6 to 9
 - **Method note:** [`docs/methods/dfe_ni_electricity_monthly.md`](../methods/dfe_ni_electricity_monthly.md)
 - **Cite as:** Department for the Economy (Northern Ireland). Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026, figures 6 to 9. Via the Energy Research Warehouse (ERW), table `dfe_ni_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | dfe_ni:gb-nir:bioenergy, dfe_ni:gb-nir:coal, dfe_ni:gb-nir:distillate_other, dfe_ni:gb-nir:gas, dfe_ni:gb-nir:hydro_tidal, dfe_ni:gb-nir:landfill_gas, dfe_ni:gb-nir:solar, dfe_ni:gb-nir:total, dfe_ni:gb-nir:wind | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: dfe_ni:gb-nir:<item>: a type or fuel, or total | none | text | dfe_ni:gb-nir:bioenergy, dfe_ni:gb-nir:coal, dfe_ni:gb-nir:distillate_other, dfe_ni:gb-nir:gas, dfe_ni:gb-nir:hydro_tidal, dfe_ni:gb-nir:landfill_gas, dfe_ni:gb-nir:solar, dfe_ni:gb-nir:total, dfe_ni:gb-nir:wind | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2018-01-01T00:00:00Z to 2026-06-01T00:00:00Z; 102 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -136000.0 to 576000.0; 440 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | GB-NIR | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1326 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Bioenergy(GWh), Coal (GWh), Distillate and Other (GWh), Export (Gwh), Gas (GWh), Hydro/Tidal (GWh), Import (GWh), Landfill gas (GWh), Net imports (Gwh), Non-renewable generation (GWh), Renewable generation (GWh), Solar PV(GWh), Wind (GWh) | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: GB-NIR on every row | none | text | GB-NIR | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1326 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: DfE's column header, not a pricing node | none | text | Bioenergy(GWh), Coal (GWh), Distillate and Other (GWh), Export (Gwh), Gas (GWh), Hydro/Tidal (GWh), Import (GWh), Landfill gas (GWh), Net imports (Gwh), Non-renewable generation (GWh), Renewable generation (GWh), Solar PV(GWh), Wind (GWh) | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | dfe_ni:electricity_consumption_renewable_generation_2026 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://datavis.nisra.gov.uk/Economy/electricity-consumption-and-renewable-generation-report.html | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T21:58:24Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-03T08:30:10Z | 0 |
-| `x_figure` | not yet written |  | text | Figure 6.CSV (5kB), Figure 7.CSV (4kB), Figure 8.CSV (4kB), Figure 9.CSV (5kB) | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The CSV files' Last-Modified (UTC) | none | utc time | 2026-09-03T08:30:10Z | 0 |
+| `x_figure` | The report figure's link text the row is read from (Figure 6 to Figure 9) | none | text | Figure 6.CSV (5kB), Figure 7.CSV (4kB), Figure 8.CSV (4kB), Figure 9.CSV (5kB) | 0 |
 
 Variables (5):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `exports` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `imports` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `net_imports` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `non_renewable_generation` |  | MWh | 408 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `renewable_generation` |  | MWh | 612 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `exports` | Electricity exported in the month, written positive | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `imports` | Electricity imported in the month | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `net_imports` | Net imports in the month | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `non_renewable_generation` | Non-renewable generation in the month, total or by fuel (gas, coal, distillate and other) | MWh | 408 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `renewable_generation` | Renewable generation in the month, total or by type (wind, solar, bioenergy, landfill gas, hydro and tidal) | MWh | 612 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
 
 ### `dosm_malaysia_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of Malaysia's electricity supply or consumption by sector, from the Department of Statistics Malaysia.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1224.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; the latest six months provisional.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's months replace the same months and older ones are kept; vintage is each file's Last-Modified.
 - **Source:** dosm:electricity_supply_consumption Department of Statistics Malaysia, Monthly Electricity Supply and Monthly Electricity Consumption (compiled from TNB, SESB, Sarawak Energy and the Energy Commission) (https://data.gov.my/data-catalogue/electricity_supply)
 - **Method note:** [`docs/methods/dosm_malaysia_electricity_monthly.md`](../methods/dosm_malaysia_electricity_monthly.md)
 - **Cite as:** Department of Statistics Malaysia (DOSM). Monthly Electricity Supply and Monthly Electricity Consumption, by sector (data.gov.my catalogue). Via the Energy Research Warehouse (ERW), table `dosm_malaysia_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | dosm:MY | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: dosm:MY on every row | none | text | dosm:MY | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2018-01-01T00:00:00Z to 2026-06-01T00:00:00Z; 102 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 17563330.992741447; 970 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | MY | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1224 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Malaysia | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: MY on every row | none | text | MY | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1224 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Malaysia on every row, not a pricing node | none | text | Malaysia | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | dosm:electricity_supply_consumption | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://storage.data.gov.my/energy/electricity_consumption.csv, https://storage.data.gov.my/energy/electricity_supply.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T06:31:10Z, 2026-10-24T06:31:11Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-07T16:10:05Z, 2026-10-07T16:10:06Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC): the supply file or the consumption file | none | utc time | 2026-10-07T16:10:05Z, 2026-10-07T16:10:06Z | 0 |
 
 Variables (12):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumption_exports` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `consumption_local` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `consumption_local_commercial` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `consumption_local_domestic` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `consumption_losses` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `consumption_total` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `supply_distribution` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `supply_imports` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `supply_local` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `supply_local_private` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `supply_local_public` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `supply_total` |  | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `consumption_exports` | Electricity consumption, exports | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `consumption_local` | Electricity consumption, local | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `consumption_local_commercial` | Electricity consumption, local commercial (includes industry and mining) | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `consumption_local_domestic` | Electricity consumption, local domestic (includes public lighting) | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `consumption_losses` | Electricity consumption, losses | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `consumption_total` | Electricity consumption, total | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `supply_distribution` | DOSM's distribution sector of supply (equal to the total every month: never add it to the other sectors) | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `supply_imports` | Electricity supply, imports | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `supply_local` | Electricity supply, local | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `supply_local_private` | Electricity supply, local private | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `supply_local_public` | Electricity supply, local public | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `supply_total` | Electricity supply, total | MWh | 102 | 2018-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
 
 ### `dst_dk_electricity_supply_annual`
 
-What a row is: not yet written.
+One year's value of Denmark's electricity supply, production or imports, or its wind, hydro or solar power supply, from Statistics Denmark's Energy Account table ENE1HT.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 360.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 1966 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from the StatBank answer; vintage is not filled.
 - **Source:** dst:statbank_ene1ht Statistics Denmark, StatBank table ENE1HT, Energy Account in specific units (detailed table), supply
 - **Method note:** [`docs/methods/dst_dk_electricity_supply_annual.md`](../methods/dst_dk_electricity_supply_annual.md)
 - **Cite as:** Statistics Denmark (Danmarks Statistik). StatBank ENE1HT, Energy Account in specific units (detailed table), supply. Via the Energy Research Warehouse (ERW), table `dst_dk_electricity_supply_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | dst_ene:dk | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: dst_ene:dk on every row | none | text | dst_ene:dk | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1966-01-01T00:00:00Z to 2025-01-01T00:00:00Z; 60 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 59287000.0; 263 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | DK | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 360 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | EIMPORT Imports; EMEL Electricity (GWh), EPRODI Total production; EMEL Electricity (GWh), ETIL Total supply; EMEL Electricity (GWh), ETILVE Supply of renewable energy; EMSOLK Solar power (GWh), ETILVE Supply of renewable energy; EMVAND Hydro power (GWh), ETILVE Supply of renewable energy; EMVIND Wind power (GWh) | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: DK on every row | none | text | DK | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 360 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The StatBank codes and texts of the supply item and energy kind, not a pricing node | none | text | EIMPORT Imports; EMEL Electricity (GWh), EPRODI Total production; EMEL Electricity (GWh), ETIL Total supply; EMEL Electricity (GWh), ETILVE Supply of renewable energy; EMSOLK Solar power (GWh), ETILVE Supply of renewable energy; EMVAND Hydro power (GWh), ETILVE Supply of renewable energy; EMVIND Wind power (GWh) | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | dst:statbank_ene1ht | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://api.statbank.dk/v1/data/ENE1HT/CSV?lang=en&delimiter=Semicolon&valuePresentation=CodeAndValue&TILGANG=ETIL,EIMPORT,ETILVE,EPRODI&ENERGI1=EMEL,EMVIND,EMVAND,EMSOLK&Tid=* | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T22:15:24Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 360 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 360 |
 
 Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `electricity_imports` |  | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `electricity_production` |  | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `electricity_total_supply` |  | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `hydro_power_supply` |  | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `solar_power_supply` |  | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `wind_power_supply` |  | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electricity_imports` | Imports of electricity (EIMPORT, EMEL) | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electricity_production` | Total production of electricity (EPRODI, EMEL) | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electricity_total_supply` | Total supply of electricity (ETIL, EMEL) | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `hydro_power_supply` | Supply of renewable energy from hydro power (ETILVE, EMVAND) | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `solar_power_supply` | Supply of renewable energy from solar power (ETILVE, EMSOLK) | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `wind_power_supply` | Supply of renewable energy from wind power (ETILVE, EMVIND) | MWh | 60 | 1966-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `edf_sei_islands_electricity_annual`
 
-What a row is: not yet written.
+One French island grid's net electricity production from one source, its net imports or its total supply, in one year, from EDF SEI.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 326.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 2018 to 2024.
+- **Revisions:** Rewritten whole as one snapshot by each run from EDF's open data answer; vintage is not filled.
 - **Source:** edf_sei:production-annuelle-delectricite-par-filiere EDF SA, Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer
 - **Method note:** [`docs/methods/edf_sei_islands_electricity_annual.md`](../methods/edf_sei_islands_electricity_annual.md)
 - **Cite as:** EDF SA (EDF Systemes Energetiques Insulaires). Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer (annual net electricity production by source, the island grids). Via the Energy Research Warehouse (ERW), table `edf_sei_islands_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example edf_sei:corsica:bioenergy, edf_sei:corsica:diesel, edf_sei:corsica:hydro; 51 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: edf_sei:<territory>:<source> | none | text | for example edf_sei:corsica:bioenergy, edf_sei:corsica:diesel, edf_sei:corsica:hydro; 51 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 3089572.0; 316 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | BL, FR, FR-20R, GF, GP, MF, MQ, PM, RE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 326 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Corse, Guadeloupe, Guyane, Iles du Ponant, Martinique, Réunion, St Barthélemy, St Martin, St Pierre et Miquelon | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: The territory's code (FR-20R Corsica, GF, GP, MQ, RE, BL, MF, PM; FR for the Iles du Ponant) | none | text | BL, FR, FR-20R, GF, GP, MF, MQ, PM, RE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 326 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The territory as EDF names it, not a pricing node | none | text | Corse, Guadeloupe, Guyane, Iles du Ponant, Martinique, Réunion, St Barthélemy, St Martin, St Pierre et Miquelon | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | edf_sei:production-annuelle-delectricite-par-filiere | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://opendata.edf.fr/data-fair/api/v1/datasets/production-annuelle-delectricite-par-filiere/lines?size=1000 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T09:17:20Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 326 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 326 |
 
 Variables (3):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `generation` |  | MWh | 261 | 2018-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `net_imports` |  | MWh | 7 | 2018-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `supply` |  | MWh | 58 | 2018-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `generation` | Net energy injected into the territory's grid from the source in the year | MWh | 261 | 2018-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `net_imports` | Net imports over Corsica's links in the year | MWh | 7 | 2018-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `supply` | The territory's total in the year | MWh | 58 | 2018-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `egrid_power_plants`
 
@@ -1372,54 +1394,56 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 
 ### `egrid_subregions_annual`
 
-What a row is: not yet written.
+One eGRID2023 subregion's value of one measure (capacity, net generation, CO2 emissions and rates, resource mix) for data year 2023.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 540.
 
+- **Time:** ts_utc is 2023-01-01T00:00:00Z on every row; freq P1Y.
+- **Revisions:** Rewritten whole as one snapshot by each run from EPA's eGRID workbook; vintage is the workbook's Last-Modified.
 - **Source:** epa:egrid_subregions U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), subregion sheet SRL23 (https://www.epa.gov/egrid/download-data)
 - **Method note:** [`docs/methods/egrid_subregions_annual.md`](../methods/egrid_subregions_annual.md)
 - **Cite as:** U.S. Environmental Protection Agency (EPA). eGRID2023 (subregion sheet). Via the Energy Research Warehouse (ERW), table `egrid_subregions_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example egrid:AKGD, egrid:AKMS, egrid:AZNM; 27 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: egrid:<eGRID subregion acronym> | none | text | for example egrid:AKGD, egrid:AKMS, egrid:AZNM; 27 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 524352082.167; 353 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh, kgCO2/MWh, ratio, tCO2 | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | empty | no cell holds a value | 540 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 540 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example ASCC Alaska Grid, ASCC Miscellaneous, ERCOT All; 27 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: Not filled: a subregion crosses states | none | empty | no cell holds a value | 540 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 540 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The subregion's name, not a pricing node | none | text | for example ASCC Alaska Grid, ASCC Miscellaneous, ERCOT All; 27 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | epa:egrid_subregions | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-21T16:59:48Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2025-06-16T15:33:55Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2025-06-16T15:33:55Z | 0 |
 
 Variables (20):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `co2_emissions` |  | tCO2 | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `co2_rate` |  | kgCO2/MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `co2_rate_nonbaseload` |  | kgCO2/MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `co2e_emissions` |  | tCO2 | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `co2e_rate` |  | kgCO2/MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `nameplate_capacity` |  | MW | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `net_generation` |  | MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_biomass` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_coal` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_gas` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_geothermal` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_hydro` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_nonrenewables` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_nuclear` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_oil` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_other_fossil` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_other_unknown` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_renewables` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_solar` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `share_wind` |  | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_emissions` | Annual CO2 emissions, metric tons (eGRID's short tons times 0.90718474) | tCO2 | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate` | CO2 output emission rate, kg per MWh (eGRID's lb/MWh times 0.45359237) | kgCO2/MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2_rate_nonbaseload` | CO2 non-baseload output emission rate, kg per MWh | kgCO2/MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2e_emissions` | Annual CO2 equivalent emissions, metric tons (eGRID's short tons times 0.90718474) | tCO2 | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `co2e_rate` | CO2 equivalent output emission rate, kg per MWh | kgCO2/MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `nameplate_capacity` | The subregion's nameplate capacity | MW | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `net_generation` | The subregion's annual net generation | MWh | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_biomass` | Share of net generation from biomass (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_coal` | Share of net generation from coal (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_gas` | Share of net generation from gas (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_geothermal` | Share of net generation from geothermal (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_hydro` | Share of net generation from hydro (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_nonrenewables` | Share of net generation from non-renewables (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_nuclear` | Share of net generation from nuclear (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_oil` | Share of net generation from oil (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_other_fossil` | Share of net generation from other fossil fuels (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_other_unknown` | Share of net generation from other, unknown or purchased fuel (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_renewables` | Share of net generation from renewables (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_solar` | Share of net generation from solar (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `share_wind` | Share of net generation from wind (resource mix) | ratio | 27 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
 
 ### `eia411_capacity_margins_annual`
 
@@ -1467,388 +1491,406 @@ Waiting for a second look: 110 capacity margins (frcc, miso, pjm, spp and tre, 2
 
 ### `eia861m_utility_sales_monthly`
 
-What a row is: not yet written.
+One sampled utility's retail sales, revenue or customers in one state and sector in one month, from Form EIA-861M.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1051488.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2017-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from EIA's yearly files; vintage is not filled; x_data_status marks preliminary years.
 - **Source:** eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers (https://www.eia.gov/electricity/data/eia861m/)
 - **Method note:** [`docs/methods/eia861m_utility_sales_monthly.md`](../methods/eia861m_utility_sales_monthly.md)
 - **Cite as:** U.S. Energy Information Administration (EIA). Form EIA-861M, monthly sales to ultimate customers. Via the Energy Research Warehouse (ERW), table `eia861m_utility_sales_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example eia861m:10000:KS, eia861m:10000:MO, eia861m:10005:KS; 763 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia861m:<EIA utility number>:<state> | none | text | for example eia861m:10000:KS, eia861m:10000:MO, eia861m:10005:KS; 763 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2017-01-01T00:00:00Z to 2026-07-01T00:00:00Z; 115 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 1926363000.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, USD, count | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 52 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1051488 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example 4-County Electric Power Assn, A & N Electric Coop, AES Indiana; 402 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> | none | text | for example US-AK, US-AL, US-AR; 52 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1051488 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The utility's name, not a pricing node | none | text | for example 4-County Electric Power Assn, A & N Electric Coop, AES Indiana; 402 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:eia861m | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/electricity/data/eia861m/archive/xls/retail_sales_2017.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/retail_sales_2018.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/retail_sales_2019.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/retail_sales_2020.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/sales_ult_cust_2021.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/sales_ult_cust_2022.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/sales_ult_cust_2023.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/sales_ult_cust_2024.xlsx, https://www.eia.gov/electricity/data/eia861m/archive/xls/sales_ult_cust_2025.xlsx, https://www.eia.gov/electricity/data/eia861m/xls/sales_ult_cust_2026.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-21T19:29:43Z, 2026-10-21T19:29:44Z, 2026-10-21T20:26:09Z, 2026-10-21T20:26:10Z, 2026-10-21T20:26:12Z, 2026-10-21T20:26:13Z, 2026-10-21T20:26:15Z, 2026-10-21T20:26:16Z, 2026-10-21T20:26:18Z, 2026-10-21T20:26:19Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 1051488 |
-| `x_utility_number` | not yet written |  | integer | 84 to 67121; 369 distinct | 0 |
-| `x_state` | not yet written |  | text | for example AK, AL, AR; 52 distinct | 0 |
-| `x_ownership` | not yet written |  | text | Behind the Meter, Cooperative, Federal, Investor Owned, Municipal, Political Subdivision, Retail Power Marketer, State | 2580 |
-| `x_data_status` | not yet written |  | text | Final, Preliminary | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1051488 |
+| `x_utility_number` | EIA's utility number | none | integer | 84 to 67121; 369 distinct | 0 |
+| `x_state` | The state, two-letter code | none | text | for example AK, AL, AR; 52 distinct | 0 |
+| `x_ownership` | EIA's ownership type of the utility (Investor Owned, Cooperative, Municipal, Federal, State, Political Subdivision, Retail Power Marketer, Behind the Meter) | none | text | Behind the Meter, Cooperative, Federal, Investor Owned, Municipal, Political Subdivision, Retail Power Marketer, State | 2580: EIA leaves the ownership blank |
+| `x_data_status` | EIA's data status: Final or Preliminary | none | text | Final, Preliminary | 0 |
 
 Variables (15):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `commercial_customers` |  | count | 70152 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `commercial_revenue` |  | USD | 70147 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `commercial_sales` |  | MWh | 70148 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `industrial_customers` |  | count | 70121 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `industrial_revenue` |  | USD | 70109 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `industrial_sales` |  | MWh | 70109 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `residential_customers` |  | count | 69916 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `residential_revenue` |  | USD | 69905 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `residential_sales` |  | MWh | 69908 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `total_customers` |  | count | 70181 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `total_revenue` |  | USD | 70181 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `total_sales` |  | MWh | 70180 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `transportation_customers` |  | count | 70143 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `transportation_revenue` |  | USD | 70145 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `transportation_sales` |  | MWh | 70143 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `commercial_customers` | Commercial customers | count | 70152 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `commercial_revenue` | Revenue from commercial customers (EIA's thousand dollars times 1,000) | USD | 70147 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `commercial_sales` | Retail sales to commercial customers | MWh | 70148 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `industrial_customers` | Industrial customers | count | 70121 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `industrial_revenue` | Revenue from industrial customers (EIA's thousand dollars times 1,000) | USD | 70109 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `industrial_sales` | Retail sales to industrial customers | MWh | 70109 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `residential_customers` | Residential customers | count | 69916 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `residential_revenue` | Revenue from residential customers (EIA's thousand dollars times 1,000) | USD | 69905 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `residential_sales` | Retail sales to residential customers | MWh | 69908 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `total_customers` | Customers, all sectors | count | 70181 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `total_revenue` | Revenue, all sectors (EIA's thousand dollars times 1,000) | USD | 70181 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `total_sales` | Retail sales, all sectors | MWh | 70180 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `transportation_customers` | Transportation customers | count | 70143 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `transportation_revenue` | Revenue from transportation customers (EIA's thousand dollars times 1,000) | USD | 70145 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `transportation_sales` | Retail sales to transportation customers | MWh | 70143 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
 
 ### `elexon_gb_demand_daily`
 
-What a row is: not yet written.
+Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1932.
 
+- **Time:** ts_utc is the settlement day at 00:00:00Z (Decision 11), the day being Great Britain's own (Europe/London); freq P1D.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's days replace the same days and older ones are kept; vintage is not filled (x_publish_time holds Elexon's publication time).
 - **Source:** elexon:indod Elexon Limited, Balancing Mechanism Reporting Service (BMRS), Insights API, demand/outturn/daily (INDOD) (https://bmrs.elexon.co.uk/)
 - **Method note:** [`docs/methods/elexon_gb_demand_daily.md`](../methods/elexon_gb_demand_daily.md)
 - **Cite as:** Elexon Limited (BMRS). Balancing Mechanism Reporting Service, Initial National Demand Outturn per day (INDOD). Via the Energy Research Warehouse (ERW), table `elexon_gb_demand_daily`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | elexon:GB | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: elexon:GB on every row | none | text | elexon:GB | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2021-04-27T00:00:00Z to 2026-10-23T00:00:00Z; 1932 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 395760.0 to 909318.0; 1928 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1D | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | GB | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1932 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Great Britain | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: GB on every row | none | text | GB | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1932 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Great Britain on every row, not a pricing node | none | text | Great Britain | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | elexon:indod | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://data.elexon.co.uk/bmrs/api/v1/demand/outturn/daily?settlementDateFrom=2020-01-01&settlementDateTo=2021-12-31&format=csv, https://data.elexon.co.uk/bmrs/api/v1/demand/outturn/daily?settlementDateFrom=2022-01-01&settlementDateTo=2023-12-31&format=csv, https://data.elexon.co.uk/bmrs/api/v1/demand/outturn/daily?settlementDateFrom=2024-01-01&settlementDateTo=2025-12-31&format=csv, https://data.elexon.co.uk/bmrs/api/v1/demand/outturn/daily?settlementDateFrom=2026-01-01&settlementDateTo=2026-10-23&format=csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T00:17:29Z, 2026-10-24T00:17:30Z, 2026-10-24T00:17:31Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 1932 |
-| `x_settlement_date` | not yet written |  | date | 2021-04-27 to 2026-10-23; 1932 distinct | 0 |
-| `x_publish_time` | not yet written |  | utc time | 2021-04-27T23:15:00Z to 2026-10-23T23:15:00Z; 1932 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1932 |
+| `x_settlement_date` | The settlement day as Elexon gives it | none | date | 2021-04-27 to 2026-10-23; 1932 distinct | 0 |
+| `x_publish_time` | Elexon's publication time of the day's figure, UTC (the source's name: PublishTime) | none | utc time | 2021-04-27T23:15:00Z to 2026-10-23T23:15:00Z; 1932 distinct | 0 |
 
 Variables (1):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `indo_daily` |  | MWh | 1932 | 2021-04-27T00:00:00Z | 2026-10-23T00:00:00Z |
+| `indo_daily` | Initial national demand outturn (INDO) summed over the day's half hours, excluding station transformer, pumping and interconnector export demand | MWh | 1932 | 2021-04-27T00:00:00Z | 2026-10-23T00:00:00Z |
 
 ### `emi_nz_generation_demand_monthly`
 
-What a row is: not yet written.
+New Zealand's, the North Island's or the South Island's grid generation or demand in one month, from the Electricity Authority's EMI reports.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 846.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2015-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from EMI's two reports; vintage is not filled.
 - **Source:** emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C) (https://www.emi.ea.govt.nz/Wholesale/Reports)
 - **Method note:** [`docs/methods/emi_nz_generation_demand_monthly.md`](../methods/emi_nz_generation_demand_monthly.md)
 - **Cite as:** Electricity Authority (New Zealand). EMI reports: Generation trends (W_GG_C) and Demand trends (W_GD_C), monthly. Via the Energy Research Warehouse (ERW), table `emi_nz_generation_demand_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | emi:ni, emi:nz, emi:si | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: emi:nz (New Zealand), emi:ni (North Island) or emi:si (South Island) | none | text | emi:ni, emi:nz, emi:si | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 141 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 1087959.0 to 4136646.0; 846 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | NZ | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 846 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | New Zealand, North Island, South Island | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: NZ on every row, island rows included | none | text | NZ | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 846 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EMI's region name, not a pricing node | none | text | New Zealand, North Island, South Island | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | emi:generation_demand_trends | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.emi.ea.govt.nz/Wholesale/Download/DataReport/CSV/W_GD_C?DateFrom=20150101&DateTo=20260930&RegionType=ISLAND&TimeScale=MONTH&_si=v\|3, https://www.emi.ea.govt.nz/Wholesale/Download/DataReport/CSV/W_GD_C?DateFrom=20150101&DateTo=20260930&RegionType=NZ&TimeScale=MONTH&_si=v\|3, https://www.emi.ea.govt.nz/Wholesale/Download/DataReport/CSV/W_GG_C?DateFrom=20150101&DateTo=20260930&RegionType=ISLAND&TimeScale=MONTH&Show=Gwh&_si=v\|3, https://www.emi.ea.govt.nz/Wholesale/Download/DataReport/CSV/W_GG_C?DateFrom=20150101&DateTo=20260930&RegionType=NZ&TimeScale=MONTH&Show=Gwh&_si=v\|3 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T03:54:31Z, 2026-10-24T03:55:34Z, 2026-10-24T03:55:38Z, 2026-10-24T03:55:42Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 846 |
-| `x_region_id` | not yet written |  | text | NI, NZ, SI | 0 |
-| `x_report` | not yet written |  | text | W_GD_C, W_GG_C | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 846 |
+| `x_region_id` | EMI's region id: NZ, NI or SI | none | text | NI, NZ, SI | 0 |
+| `x_report` | EMI's report code: W_GG_C generation trends, W_GD_C demand trends | none | text | W_GD_C, W_GG_C | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `demand` |  | MWh | 423 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation` |  | MWh | 423 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `demand` | Grid demand in the month (report W_GD_C; EMI's GWh times 1,000) | MWh | 423 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation` | Grid generation in the month (report W_GG_C; EMI's GWh times 1,000) | MWh | 423 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `energinet_dk_production_hourly`
 
-What a row is: not yet written.
+One Danish price area's (DK1 or DK2) value of one production, consumption or exchange measure in one hour, from Energinet's settlement data.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 607311.
 
+- **Time:** ts_utc is the hour's start in UTC (Energinet's HourUTC); freq PT1H; x_hour_dk is the same hour in Danish time.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's hours replace the same hours (settlement data revised for up to two years) and older ones are kept; vintage is the answer's Last-Modified.
 - **Source:** energinet:production_consumption_settlement Energinet, Energi Data Service, Production and Consumption - Settlement (https://www.energidataservice.dk/tso-electricity/ProductionConsumptionSettlement)
 - **Method note:** [`docs/methods/energinet_dk_production_hourly.md`](../methods/energinet_dk_production_hourly.md)
 - **Cite as:** Energinet (Energi Data Service). Energi Data Service, Production and Consumption - Settlement (ProductionConsumptionSettlement). Via the Energy Research Warehouse (ERW), table `energinet_dk_production_hourly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | energinet:DK1, energinet:DK2 | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: energinet:DK1 or energinet:DK2, the price area | none | text | energinet:DK1, energinet:DK2 | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2024-12-31T23:00:00Z to 2026-10-13T23:00:00Z; more than 5000 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -3472.49 to 4870.058475; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | PT1H | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | DK | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 607311 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | DK1, DK2 | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: DK on every row | none | text | DK | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 607311 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The price area (DK1 or DK2), not a pricing node | none | text | DK1, DK2 | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | energinet:production_consumption_settlement | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://api.energidataservice.dk/dataset/ProductionConsumptionSettlement?start=2025-01-01T00:00&end=2026-10-15T00:00&limit=0&sort=HourUTC%20ASC | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T01:51:11Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-24T01:51:12Z | 0 |
-| `x_hour_dk` | not yet written |  | text | for example 2025-01-01T00:00:00, 2025-01-01T01:00:00, 2025-01-01T02:00:00; more than 5000 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The API answer's Last-Modified (UTC) | none | utc time | 2026-10-24T01:51:12Z | 0 |
+| `x_hour_dk` | The hour in Danish local time (Energinet's HourDK) (the source's name: HourDK) | none | text | for example 2025-01-01T00:00:00, 2025-01-01T01:00:00, 2025-01-01T02:00:00; more than 5000 distinct | 0 |
 
 Variables (21):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `central_power` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `commercial_power` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `commercial_power_self_con` |  | MWh | 29186 | 2024-12-31T23:00:00Z | 2026-08-31T23:00:00Z |
-| `exchange_gb` |  | MWh | 15625 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `exchange_ge` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `exchange_great_belt` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `exchange_nl` |  | MWh | 15625 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `exchange_no` |  | MWh | 15625 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `exchange_se` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `gross_consumption` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `hydro_power` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `local_power` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `offshore_wind_ge100mw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `offshore_wind_lt100mw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `onshore_wind_ge50kw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `onshore_wind_lt50kw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `solar_power_ge10lt40kw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `solar_power_ge40kw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `solar_power_lt10kw` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `solar_power_self_con` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
-| `unknown_prod` |  | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `central_power` | Energinet's CentralPowerMWh: production by central power plants | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `commercial_power` | Energinet's CommercialPowerMWh: commercial power production | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `commercial_power_self_con` | Energinet's LocalPowerSelfConMWh: self-consumption of local power, very uncertain by Energinet's word; ends 1 September 2026 | MWh | 29186 | 2024-12-31T23:00:00Z | 2026-08-31T23:00:00Z |
+| `exchange_gb` | Exchange with Great Britain (negative an export) | MWh | 15625 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `exchange_ge` | Exchange with Germany (negative an export) | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `exchange_great_belt` | Exchange over the Great Belt link between DK1 and DK2 (negative an export) | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `exchange_nl` | Exchange with the Netherlands (negative an export) | MWh | 15625 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `exchange_no` | Exchange with Norway (negative an export) | MWh | 15625 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `exchange_se` | Exchange with Sweden (negative an export) | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `gross_consumption` | Gross consumption: Energinet's sum of production and exchange | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `hydro_power` | Hydro power production | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `local_power` | Energinet's LocalPowerMWh: production by local power plants | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `offshore_wind_ge100mw` | Offshore wind production, turbines of 100 MW or more | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `offshore_wind_lt100mw` | Offshore wind production, turbines under 100 MW | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `onshore_wind_ge50kw` | Onshore wind production, turbines of 50 kW or more | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `onshore_wind_lt50kw` | Onshore wind production, turbines under 50 kW | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `solar_power_ge10lt40kw` | Solar power production, installations of 10 to 40 kW | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `solar_power_ge40kw` | Solar power production, installations of 40 kW or more | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `solar_power_lt10kw` | Solar power production, installations under 10 kW | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `solar_power_self_con` | Self-consumption of solar power | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
+| `unknown_prod` | Production of unknown type | MWh | 31250 | 2024-12-31T23:00:00Z | 2026-10-13T23:00:00Z |
 
 ### `epe_brazil_consumption_monthly`
 
-What a row is: not yet written.
+One Brazilian state's electricity consumption or consumers in one market class (captive or free) and sector in one month, from EPE's Statistical Yearbook raw data.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 105032.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; 2011-01 to 2025-12.
+- **Revisions:** Rewritten whole as one snapshot by each run from EPE's workbook; vintage is the workbook's Last-Modified.
 - **Source:** epe:anuario_dados_brutos EPE, Dados do Anuario Estatistico de Energia Eletrica, Dados Brutos (https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica)
 - **Method note:** [`docs/methods/epe_brazil_consumption_monthly.md`](../methods/epe_brazil_consumption_monthly.md)
 - **Cite as:** Empresa de Pesquisa Energetica (EPE). Statistical Yearbook of Electricity, raw data (Dados Brutos). Via the Energy Research Warehouse (ERW), table `epe_brazil_consumption_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example epe:br:ac:captive:comercial, epe:br:ac:captive:consumo_proprio, epe:br:ac:captive:iluminacao_publica; 354 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: epe:br:<state>:<captive or free>:<sector> | none | text | for example epe:br:ac:captive:comercial, epe:br:ac:captive:consumo_proprio, epe:br:ac:captive:iluminacao_publica; 354 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2011-01-01T00:00:00Z to 2025-12-01T00:00:00Z; 180 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -4093.602 to 19782929.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, count | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example BR-AC, BR-AL, BR-AM; 27 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 105032 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example AC: Cativo: Comercial, AC: Cativo: Consumo Próprio, AC: Cativo: Iluminação Pública; 354 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: BR-<state> | none | text | for example BR-AC, BR-AL, BR-AM; 27 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 105032 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The state, class and sector as EPE names them in Portuguese, not a pricing node | none | text | for example AC: Cativo: Comercial, AC: Cativo: Consumo Próprio, AC: Cativo: Iluminação Pública; 354 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | epe:anuario_dados_brutos | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/dados-abertos/Documents/Dados%20brutos.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T11:53:13Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-06-03T16:54:55Z | 0 |
-| `x_rows` | not yet written |  | integer | 1 to 57; 56 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2026-06-03T16:54:55Z | 0 |
+| `x_rows` | The number of EPE's rows summed into the value (over system, the sector's lower levels, voltage and band) | count | integer | 1 to 57; 56 distinct | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumers` |  | count | 52537 | 2011-01-01T00:00:00Z | 2025-12-01T00:00:00Z |
-| `consumption` |  | MWh | 52495 | 2011-01-01T00:00:00Z | 2025-12-01T00:00:00Z |
+| `consumers` | Consumers in the month | count | 52537 | 2011-01-01T00:00:00Z | 2025-12-01T00:00:00Z |
+| `consumption` | Electricity consumption in the month | MWh | 52495 | 2011-01-01T00:00:00Z | 2025-12-01T00:00:00Z |
 
 ### `epra_kenya_electricity_annual`
 
-What a row is: not yet written.
+One fiscal year's value of one Kenyan generation capacity (by grid kind and technology) or electricity consumption (by customer category) measure, from EPRA's Energy and Petroleum Statistics Reports.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 129.
 
+- **Time:** ts_utc is the fiscal year's 1 July at 00:00:00Z; freq P1Y; capacity as at 30 June.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's rows replace the same keys and older ones are kept; vintage is the report's Last-Modified.
 - **Source:** epra:energy_petroleum_statistics_report Energy and Petroleum Regulatory Authority (EPRA), Energy and Petroleum Statistics Reports for the fiscal years 2023/24, 2024/25 and 2025/26, tables 2.1 and 2.2 (https://www.epra.go.ke/index.php/statistics-0)
 - **Method note:** [`docs/methods/epra_kenya_electricity_annual.md`](../methods/epra_kenya_electricity_annual.md)
 - **Cite as:** Energy and Petroleum Regulatory Authority, Kenya (EPRA). Energy and Petroleum Statistics Report (fiscal years 2023/24 to 2025/26), table 2.1 (installed, effective and captive capacity) and table 2.2 (consumption by customer category). Via the Energy Research Warehouse (ERW), table `epra_kenya_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | epra:KE | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: epra:KE on every row | none | text | epra:KE | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-07-01T00:00:00Z, 2024-07-01T00:00:00Z, 2025-07-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.1 to 12444710.0; 84 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | KE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 129 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Kenya | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: KE on every row | none | text | KE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 129 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Kenya on every row, not a pricing node | none | text | Kenya | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | epra:energy_petroleum_statistics_report | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.epra.go.ke/sites/default/files/2024-10/EPRA%20Energy%20and%20Petroleum%20Statistics%20Report%20FY%202023-2024_2.pdf, https://www.epra.go.ke/sites/default/files/2025-09/Statistics-Report-June-2025-Web.pdf, https://www.epra.go.ke/sites/default/files/2026-09/Energy%20%26%20Petroleum%20Statistics%20Report%202026.pdf | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T07:11:19Z, 2026-10-24T07:12:01Z, 2026-10-24T07:12:08Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-10-17T13:42:23Z, 2025-09-29T18:41:35Z, 2026-09-28T10:44:25Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The report PDF's Last-Modified (UTC) | none | utc time | 2024-10-17T13:42:23Z, 2025-09-29T18:41:35Z, 2026-09-28T10:44:25Z | 0 |
 
 Variables (43):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity_captive_bioenergy` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_captive_geothermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_captive_hydro` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_captive_solar` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_captive_thermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_captive_total` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_captive_waste_heat_recovery` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_bioenergy` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_geothermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_hydro` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_imports` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_solar` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_thermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_total` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_effective_wind` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_bioenergy` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_geothermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_hydro` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_imports` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_solar` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_thermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_total` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_interconnected_installed_wind` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_offgrid_hydro` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_offgrid_solar` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_offgrid_thermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_offgrid_total` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_offgrid_wind` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_bioenergy` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_geothermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_hydro` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_imports` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_solar` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_thermal` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_total` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_waste_heat_recovery` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `capacity_total_installed_wind` |  | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `consumption_domestic` |  | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `consumption_e_mobility` |  | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `consumption_industrial` |  | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `consumption_small_commercial` |  | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `consumption_street_lighting` |  | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
-| `consumption_total` |  | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_bioenergy` | Captive capacity, bioenergy | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_geothermal` | Captive capacity, geothermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_hydro` | Captive capacity, hydro | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_solar` | Captive capacity, solar | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_thermal` | Captive capacity, thermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_total` | Captive capacity, total | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_captive_waste_heat_recovery` | Captive capacity, waste heat recovery | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_bioenergy` | Effective capacity on the interconnected grid, bioenergy | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_geothermal` | Effective capacity on the interconnected grid, geothermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_hydro` | Effective capacity on the interconnected grid, hydro | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_imports` | Effective capacity on the interconnected grid, imports | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_solar` | Effective capacity on the interconnected grid, solar | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_thermal` | Effective capacity on the interconnected grid, thermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_total` | Effective capacity on the interconnected grid, total | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_effective_wind` | Effective capacity on the interconnected grid, wind | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_bioenergy` | Installed capacity on the interconnected grid, bioenergy, as at 30 June | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_geothermal` | Installed capacity on the interconnected grid, geothermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_hydro` | Installed capacity on the interconnected grid, hydro | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_imports` | Installed capacity on the interconnected grid, imports | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_solar` | Installed capacity on the interconnected grid, solar | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_thermal` | Installed capacity on the interconnected grid, thermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_total` | Installed capacity on the interconnected grid, total | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_interconnected_installed_wind` | Installed capacity on the interconnected grid, wind | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_offgrid_hydro` | Off-grid capacity, hydro | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_offgrid_solar` | Off-grid capacity, solar | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_offgrid_thermal` | Off-grid capacity, thermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_offgrid_total` | Off-grid capacity, total | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_offgrid_wind` | Off-grid capacity, wind | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_bioenergy` | Total installed capacity, bioenergy | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_geothermal` | Total installed capacity, geothermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_hydro` | Total installed capacity, hydro | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_imports` | Total installed capacity, imports | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_solar` | Total installed capacity, solar | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_thermal` | Total installed capacity, thermal | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_total` | Total installed capacity, all technologies | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_waste_heat_recovery` | Total installed capacity, waste heat recovery | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `capacity_total_installed_wind` | Total installed capacity, wind | MW | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `consumption_domestic` | Electricity consumption by domestic customers in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `consumption_e_mobility` | Electricity consumption by e-mobility in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `consumption_industrial` | Electricity consumption by industrial customers in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `consumption_small_commercial` | Electricity consumption by small commercial customers in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `consumption_street_lighting` | Electricity consumption by street lighting in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+| `consumption_total` | Electricity consumption, all categories, in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
 
 ### `fbos_fiji_electricity_annual`
 
-What a row is: not yet written.
+Energy Fiji Limited's units produced or sold (in total or to one consumer class) in one year, from the Fiji Bureau of Statistics.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 83.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y; 2011 to 2024.
+- **Revisions:** Rewritten whole as one snapshot by each run from the two saved PDFs; vintage is not filled.
 - **Source:** fbos:electricity Fiji Bureau of Statistics, Key Statistics table 3.7[A] and Economic Surveys: Electricity 2024, Appendix III (source: Energy Fiji Ltd)
 - **Method note:** [`docs/methods/fbos_fiji_electricity_annual.md`](../methods/fbos_fiji_electricity_annual.md)
 - **Cite as:** Fiji Bureau of Statistics (FBoS). Key Statistics table 3.7[A] and Electricity 2024 Appendix III (Energy Fiji Ltd's production and sales). Via the Energy Research Warehouse (ERW), table `fbos_fiji_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | fbos:fj:commercial, fbos:fj:domestic, fbos:fj:efl, fbos:fj:industrial, fbos:fj:others | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: fbos:fj:efl (units produced and sold) or fbos:fj:<consumer class> (units sold) | none | text | fbos:fj:commercial, fbos:fj:domestic, fbos:fj:efl, fbos:fj:industrial, fbos:fj:others | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 11800.0 to 1218906.0; 81 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | FJ | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 83 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Commercial Sales, Units Sold (GWh), Domestic Sales, Units Sold (GWh), Industrial Sales, Units Sold (GWh), Others Sales, Units Sold (GWh), Units Produced (kwh), Units Sold (kwh) | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: FJ on every row | none | text | FJ | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 83 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: FBoS's row label, not a pricing node | none | text | Commercial Sales, Units Sold (GWh), Domestic Sales, Units Sold (GWh), Industrial Sales, Units Sold (GWh), Others Sales, Units Sold (GWh), Units Produced (kwh), Units Sold (kwh) | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | fbos:electricity | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.statsfiji.gov.fj/download/138/table-3/827/3-7a_electricity.pdf, https://www.statsfiji.gov.fj/download/271/electricity/5954/2024-electricity.pdf | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T15:00:20Z, 2026-10-24T15:00:42Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 83 |
-| `x_label` | not yet written |  | text | Commercial Sales, Units Sold (GWh), Domestic Sales, Units Sold (GWh), Industrial Sales, Units Sold (GWh), Others Sales, Units Sold (GWh), Units Produced (kwh), Units Sold (kwh) | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 83 |
+| `x_label` | FBoS's row label as printed (the same as node) | none | text | Commercial Sales, Units Sold (GWh), Domestic Sales, Units Sold (GWh), Industrial Sales, Units Sold (GWh), Others Sales, Units Sold (GWh), Units Produced (kwh), Units Sold (kwh) | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `generation` | the source's label: Units Produced (kwh) | MWh | 14 | 2011-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `sales` | the source's label: Commercial Sales, Units Sold (GWh); Domestic Sales, Units Sold (GWh); Units Sold (kwh) | MWh | 69 | 2011-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `generation` | Units produced by Energy Fiji Limited in the year | MWh | 14 | 2011-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `sales` | Units sold in the year, in total or to the consumer class (industrial, commercial, domestic, others) | MWh | 69 | 2011-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `fema_disaster_declarations`
 
-What a row is: not yet written.
+One FEMA disaster declaration for one designated area (a county, a tribal area or a statewide area), declared on or after 2015-01-01, from OpenFEMA.
 
 Shape: events. Keys: `event_id`. License: public; tier: source. Rows read on 2026-11-20: 26199.
 
+- **Time:** event_date is the declaration date; x_incident_begin and x_incident_end are the incident's UTC days.
+- **Revisions:** Rewritten whole as one snapshot by each run from OpenFEMA's CSV; vintage is the file's Last-Modified (empty here: none was given).
 - **Source:** fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2 (https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2)
 - **Method note:** [`docs/methods/fema_disaster_declarations.md`](../methods/fema_disaster_declarations.md)
 - **Cite as:** Federal Emergency Management Agency (FEMA). OpenFEMA Dataset: Disaster Declarations Summaries - v2. Via the Energy Research Warehouse (ERW), table `fema_disaster_declarations`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `event_id` | The identifier of the event, as namespace:native_id or a stable hash the connector documents | none | text | for example fema:DR-4205-MS:28091:99091, fema:DR-4206-CA:06000:72468, fema:DR-4207-VT:50001:99001; more than 5000 distinct | 0 |
+| `event_id` | The identifier of the event, as namespace:native_id or a stable hash the connector documents. Here: fema:<declaration>:<state and county FIPS>:<place code> | none | text | for example fema:DR-4205-MS:28091:99091, fema:DR-4206-CA:06000:72468, fema:DR-4207-VT:50001:99001; more than 5000 distinct | 0 |
 | `event_date` | The date the event happened or was announced (each table's file says which) | none | date | 2015-01-07 to 2026-10-17; 1004 distinct | 0 |
-| `event_type` | What kind of event the row is (ppa, interconnection_request, filing, announcement, acquisition, financing and others) | none | text | emergency, fire_management, major_disaster | 0 |
-| `parties` | The parties to the event, as the publisher names them, separated by semicolons | none | text | FEMA | 0 |
-| `entity_ids` | The entity_id values of the things involved, separated by semicolons | none | text | for example US-AK, US-AK;fips:02013, US-AK;fips:02016; 3277 distinct | 0 |
+| `event_type` | What kind of event the row is (ppa, interconnection_request, filing, announcement, acquisition, financing and others). Here: major_disaster, emergency or fire_management | none | text | emergency, fire_management, major_disaster | 0 |
+| `parties` | The parties to the event, as the publisher names them, separated by semicolons. Here: FEMA on every row | none | text | FEMA | 0 |
+| `entity_ids` | The entity_id values of the things involved, separated by semicolons. Here: US-<state>, and fips:<state><county> where FEMA names a county | none | text | for example US-AK, US-AK;fips:02013, US-AK;fips:02016; 3277 distinct | 0 |
 | `mw` | The capacity involved, in megawatts | MW | empty | no cell holds a value | 26199 |
 | `price` | The price, in the row's currency per MWh unless the table's file says otherwise | the row's currency per MWh, unless the table's file says otherwise | empty | no cell holds a value | 26199 |
 | `currency` | The currency of the price, as an ISO 4217 code (USD) | none | empty | no cell holds a value | 26199 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | text | closed, open | 0 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: open, or closed where FEMA gives a closeout date | none | text | closed, open | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | fema:openfema_disaster_declarations_v2 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.csv | 0 |
-| `x_incident_type` | not yet written |  | text | Biological, Chemical, Coastal Storm, Dam/Levee Break, Earthquake, Fire, Flood, Hurricane, Mud/Landslide, Other, Severe Ice Storm, Severe Storm, Snowstorm, Straight-Line Winds, Tornado, Toxic Substances, Tropical Depression, Tropical Storm, Typhoon, Volcanic Eruption, Winter Storm | 0 |
-| `x_title` | not yet written |  | text | for example 0419 FIRE, 1170 ROAD FIRE, 141ST FIRE; 797 distinct | 0 |
-| `x_state` | not yet written |  | text | for example AK, AL, AR; 56 distinct | 0 |
-| `x_designated_area` | not yet written |  | text | for example Abbeville (County), Absentee Shawnee-Citizens Band of Potawatomi (TJSA), Acadia (Parish); 2902 distinct | 0 |
-| `x_incident_begin` | not yet written |  | date | 2014-04-25 to 2026-10-16; 914 distinct | 0 |
-| `x_incident_end` | not yet written |  | date | 2014-12-06 to 2026-10-15; 898 distinct | 280 |
-| `x_programs` | not yet written |  | text | HM, IH, IH;HM, IH;PA, IH;PA;HM, PA, PA;HM | 0 |
-| `x_disaster_number` | not yet written |  | integer | 3372 to 5679; 1634 distinct | 0 |
-| `x_region` | not yet written |  | integer | 1, 10, 2, 3, 4, 5, 6, 7, 8, 9 | 0 |
-| `x_tribal` | not yet written |  | integer | 0, 1 | 0 |
+| `x_incident_type` | FEMA's incident type (Hurricane, Severe Storm, Flood, Fire, Biological and others) (the source's name: incidentType) | none | text | Biological, Chemical, Coastal Storm, Dam/Levee Break, Earthquake, Fire, Flood, Hurricane, Mud/Landslide, Other, Severe Ice Storm, Severe Storm, Snowstorm, Straight-Line Winds, Tornado, Toxic Substances, Tropical Depression, Tropical Storm, Typhoon, Volcanic Eruption, Winter Storm | 0 |
+| `x_title` | The declaration's title as FEMA writes it (the source's name: declarationTitle) | none | text | for example 0419 FIRE, 1170 ROAD FIRE, 141ST FIRE; 797 distinct | 0 |
+| `x_state` | The state or territory, two-letter code (the source's name: state) | none | text | for example AK, AL, AR; 56 distinct | 0 |
+| `x_designated_area` | The designated area as FEMA writes it (a county, parish, tribal area or statewide) (the source's name: designatedArea) | none | text | for example Abbeville (County), Absentee Shawnee-Citizens Band of Potawatomi (TJSA), Acadia (Parish); 2902 distinct | 0 |
+| `x_incident_begin` | The incident's first day, UTC (the source's name: incidentBeginDate) | none | date | 2014-04-25 to 2026-10-16; 914 distinct | 0 |
+| `x_incident_end` | The incident's last day, UTC (the source's name: incidentEndDate) | none | date | 2014-12-06 to 2026-10-15; 898 distinct | 280: FEMA gives no end date |
+| `x_programs` | The assistance programs declared, joined by ; (IH individuals and households, IA individual assistance, PA public assistance, HM hazard mitigation) | none | text | HM, IH, IH;HM, IH;PA, IH;PA;HM, PA, PA;HM | 0 |
+| `x_disaster_number` | FEMA's disaster number (the source's name: disasterNumber) | none | integer | 3372 to 5679; 1634 distinct | 0 |
+| `x_region` | The FEMA region, 1 to 10 (the source's name: region) | none | integer | 1, 10, 2, 3, 4, 5, 6, 7, 8, 9 | 0 |
+| `x_tribal` | 1 for a tribal request, else 0 (the source's name: tribalRequest) | none | integer | 0, 1 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T19:55:36Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 26199 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 26199 |
 
 ### `fhwa_motor_fuel_monthly`
 
-What a row is: not yet written.
+The gallons of gasoline or of special fuels one state reports taxed in one month, from FHWA's Monthly Motor Fuel source data.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 7998.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2020-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from the two files fetched fresh, so FHWA's revisions are taken; vintage is each file's Last-Modified.
 - **Source:** fhwa:monthly_motor_fuel FHWA, Monthly Motor Fuel Report source data, DOT DataHub (https://data.transportation.gov/stories/s/nrec-wf7k)
 - **Method note:** [`docs/methods/fhwa_motor_fuel_monthly.md`](../methods/fhwa_motor_fuel_monthly.md)
 - **Cite as:** U.S. Department of Transportation, Federal Highway Administration (FHWA). Monthly Motor Fuel: Gasoline Volumes Distributed; Special Fuel Volumes Distributed (DOT DataHub). Via the Energy Research Warehouse (ERW), table `fhwa_motor_fuel_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example fhwa_mf:AK, fhwa_mf:AL, fhwa_mf:AR; 52 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: fhwa_mf:<state postal code> | none | text | for example fhwa_mf:AK, fhwa_mf:AL, fhwa_mf:AR; 52 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2020-01-01T00:00:00Z to 2026-05-01T00:00:00Z; 77 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | integer | 663897 to 1325852618; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | gal | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 52 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 7998 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Alabama, Alaska, Arizona; 52 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> (50 states, DC, Puerto Rico) | none | text | for example US-AK, US-AL, US-AR; 52 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 7998 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The place as FHWA names it, not a pricing node | none | text | for example Alabama, Alaska, Arizona; 52 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | fhwa:monthly_motor_fuel | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://data.transportation.gov/api/views/5n49-mh85/rows.csv?accessType=DOWNLOAD, https://data.transportation.gov/api/views/5qxh-t94v/rows.csv?accessType=DOWNLOAD | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T19:42:07Z, 2026-10-23T19:42:12Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-29T21:01:49Z, 2026-09-29T21:04:18Z | 0 |
-| `x_data_type` | not yet written |  | text | Actual, Estimate, Gas Holiday | 0 |
-| `x_date_modified` | not yet written |  | text | 04/15/2026 12:00:00 AM, 08/14/2026 12:00:00 AM, 09/18/2024 12:00:00 AM, 09/28/2026 12:00:00 AM, 12/14/2023 12:00:00 AM | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC): the gasoline file or the special fuels file | none | utc time | 2026-09-29T21:01:49Z, 2026-09-29T21:04:18Z | 0 |
+| `x_data_type` | The dataset's DATA TYPE: Actual, Estimate or Gas Holiday (Georgia's months its gasoline tax was suspended: the volumes still taxed) (the source's name: DATA TYPE) | none | text | Actual, Estimate, Gas Holiday | 0 |
+| `x_date_modified` | The dataset's DATE MODIFIED as published (the source's name: DATE MODIFIED) | none | text | 04/15/2026 12:00:00 AM, 08/14/2026 12:00:00 AM, 09/18/2024 12:00:00 AM, 09/28/2026 12:00:00 AM, 12/14/2023 12:00:00 AM | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `gasoline_volume` |  | gal | 3999 | 2020-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
-| `special_fuel_volume` |  | gal | 3999 | 2020-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
+| `gasoline_volume` | Gallons of gasoline the state reports taxed in the month | gal | 3999 | 2020-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
+| `special_fuel_volume` | Gallons of special fuels the state reports taxed in the month | gal | 3999 | 2020-01-01T00:00:00Z | 2026-05-01T00:00:00Z |
 
 ### `frb_treasury_yields`
 
@@ -1886,138 +1928,146 @@ Variables (1):
 
 ### `frb_utility_output_monthly`
 
-What a row is: not yet written.
+One month's seasonally adjusted industrial production index or capacity utilization of one G.17 series (electric and gas utilities and their parts, with total industry and energy for comparison), from the Federal Reserve's G.17 release.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 15365.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M.
+- **Revisions:** Rewritten whole as one snapshot by each run: each release revises earlier months, and the table is the release read; vintage is not filled.
 - **Source:** frb:g17 Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization (https://www.federalreserve.gov/releases/g17/)
 - **Method note:** [`docs/methods/frb_utility_output_monthly.md`](../methods/frb_utility_output_monthly.md)
 - **Cite as:** Board of Governors of the Federal Reserve System. G.17 Industrial Production and Capacity Utilization. Via the Energy Research Warehouse (ERW), table `frb_utility_output_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | frb_g17:B50001, frb_g17:B50089, frb_g17:G2211, frb_g17:G22111, frb_g17:G221111A4T8, frb_g17:G22112, frb_g17:G2211A2, frb_g17:G2212, frb_g17:N221111, frb_g17:N221112, frb_g17:N221113, frb_g17:N221114T8, frb_g17:N22112C, frb_g17:N22112M, frb_g17:N22112R, frb_g17:N2212C, frb_g17:N2212M, frb_g17:N2212R, frb_g17:N2212T | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: frb_g17:<G.17 series code> | none | text | frb_g17:B50001, frb_g17:B50089, frb_g17:G2211, frb_g17:G22111, frb_g17:G221111A4T8, frb_g17:G22112, frb_g17:G2211A2, frb_g17:G2212, frb_g17:N221111, frb_g17:N221112, frb_g17:N221113, frb_g17:N221114T8, frb_g17:N22112C, frb_g17:N22112M, frb_g17:N22112R, frb_g17:N2212C, frb_g17:N2212M, frb_g17:N2212R, frb_g17:N2212T | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1919-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 1293 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 3.3284 to 271.2812; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | index, pct | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 15365 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Commercial and other electricity sales NAICS=22112pt., Commercial and other gas sales NAICS=2212pt., Electric and gas utilities NAICS=2211,2, Electric power generation NAICS=22111, Electric power generation, transmission, and distribution NAICS=2211, Electric power transmission, control, and distribution NAICS=22112, Energy, total, Fossil Fuel electric power generation NAICS=221112, Gas transmission NAICS=2212pt., Hydroelectric power generation NAICS=221111, Hydroelectric, renewables, and other NAICS=221111,4-8, Industrial electricity sales NAICS=22112pt., Industrial gas sales NAICS=2212pt., Natural gas distribution NAICS=2212, Nuclear electric power generation NAICS=221113, Renewables and other electric power generation NAICS=221114-8, Residential electricity sales NAICS=22112pt., Residential gas sales NAICS=2212pt., Total index | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US on every row | none | text | US | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 15365 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The series' title with its NAICS code, not a pricing node | none | text | Commercial and other electricity sales NAICS=22112pt., Commercial and other gas sales NAICS=2212pt., Electric and gas utilities NAICS=2211,2, Electric power generation NAICS=22111, Electric power generation, transmission, and distribution NAICS=2211, Electric power transmission, control, and distribution NAICS=22112, Energy, total, Fossil Fuel electric power generation NAICS=221112, Gas transmission NAICS=2212pt., Hydroelectric power generation NAICS=221111, Hydroelectric, renewables, and other NAICS=221111,4-8, Industrial electricity sales NAICS=22112pt., Industrial gas sales NAICS=2212pt., Natural gas distribution NAICS=2212, Nuclear electric power generation NAICS=221113, Renewables and other electric power generation NAICS=221114-8, Residential electricity sales NAICS=22112pt., Residential gas sales NAICS=2212pt., Total index | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | frb:g17 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.federalreserve.gov/releases/g17/ipdisk/ip_sa.txt, https://www.federalreserve.gov/releases/g17/ipdisk/utl_sa.txt | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T05:15:17Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 15365 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 15365 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `production` |  | index | 12497 | 1919-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `utilization` |  | pct | 2868 | 1967-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `production` | Industrial production index, seasonally adjusted, 2017 = 100 (never summed) | index | 12497 | 1919-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `utilization` | Capacity utilization, seasonally adjusted, percent of capacity | pct | 2868 | 1967-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `gfz_kp_index_3h`
 
-What a row is: not yet written.
+The planetary geomagnetic index Kp for one three-hour interval, from GFZ's file since 1932.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 277032.
 
-- **Source:** gfz:kp_ap_since_1932 GFZ Potsdam, Kp_ap_since_1932.txt,  (listed on (https://kp.gfz-potsdam.de/en/data)
+- **Time:** ts_utc is the three-hour interval's start (00, 03, ..., 21 UTC); freq PT3H.
+- **Revisions:** Rewritten whole as one snapshot by each run from GFZ's file; vintage is the file's Last-Modified; x_status marks preliminary intervals.
+- **Source:** gfz:kp_ap_since_1932 GFZ Potsdam, Kp_ap_since_1932.txt, https://kp.gfz-potsdam.de/fileadmin/files_for_gfz_cms/Kp_ap_since_1932.txt (listed on (https://kp.gfz-potsdam.de/en/data)
 - **Method note:** [`docs/methods/gfz_kp_index_3h.md`](../methods/gfz_kp_index_3h.md)
 - **Cite as:** GFZ Helmholtz Centre for Geosciences (Potsdam). Geomagnetic Kp index (Kp and ap since 1932). Via the Energy Research Warehouse (ERW), table `gfz_kp_index_3h`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | gfz:kp | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: gfz:kp on every row | none | text | gfz:kp | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1932-01-01T00:00:00Z to 2026-10-22T21:00:00Z; more than 5000 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 9.0; 28 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | index | 0 |
 | `freq` | How long the interval of the row is | none | text | PT3H | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | empty | no cell holds a value | 277032 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 277032 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | planetary | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: Not filled: a planetary index | none | empty | no cell holds a value | 277032 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 277032 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: planetary on every row, not a pricing node | none | text | planetary | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | gfz:kp_ap_since_1932 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://kp.gfz-potsdam.de/fileadmin/files_for_gfz_cms/Kp_ap_since_1932.txt | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T23:17:02Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-22T23:52:43Z | 0 |
-| `x_ap` | not yet written |  | integer | 0 to 400; 28 distinct | 0 |
-| `x_status` | not yet written |  | text | definitive, preliminary | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-10-22T23:52:43Z | 0 |
+| `x_ap` | The interval's ap, GFZ's equivalent amplitude (unitless; times 2 nT, the disturbance at 50 degrees geomagnetic latitude) | index | integer | 0 to 400; 28 distinct | 0 |
+| `x_status` | definitive or preliminary, GFZ's status of the interval | none | text | definitive, preliminary | 0 |
 
 Variables (1):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `kp` |  | index | 277032 | 1932-01-01T00:00:00Z | 2026-10-22T21:00:00Z |
+| `kp` | The planetary geomagnetic index Kp in thirds (5- is 4.667, 5o 5.000, 5+ 5.333) | index | 277032 | 1932-01-01T00:00:00Z | 2026-10-22T21:00:00Z |
 
 ### `hagstofa_iceland_power_annual`
 
-What a row is: not yet written.
+Iceland's installed capacity or generation in public power plants in one year, from Statistics Iceland's table IDN02101.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 88.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 1976 to 2019; capacity at the year's end.
+- **Revisions:** Rewritten whole as one snapshot by each run from one JSON-stat query; vintage is the answer's updated time.
 - **Source:** hagstofa:IDN02101 Statistics Iceland (Hagstofa Islands), from the National Energy Authority (https://px.hagstofa.is/pxen/pxweb/en/Umhverfi/Umhverfi__4_orkumal__2_framleidslaognotkun/)
 - **Method note:** [`docs/methods/hagstofa_iceland_power_annual.md`](../methods/hagstofa_iceland_power_annual.md)
 - **Cite as:** Statistics Iceland (Hagstofa Islands). Table IDN02101: installed capacity and generation in public power plants. Via the Energy Research Warehouse (ERW), table `hagstofa_iceland_power_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | hagstofa:is | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: hagstofa:is on every row | none | text | hagstofa:is | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1976-01-01T00:00:00Z to 2019-01-01T00:00:00Z; 44 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 502.7 to 19828868.0; 87 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | IS | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 88 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Annual generation of energy, GWh, Installed capacity at end of period, MW | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: IS on every row | none | text | IS | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 88 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The measure as Statistics Iceland names it, not a pricing node | none | text | Annual generation of energy, GWh, Installed capacity at end of period, MW | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | hagstofa:IDN02101 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://px.hagstofa.is/pxen/api/v1/en/Umhverfi/4_orkumal/2_framleidslaognotkun/IDN02101.px | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T10:14:30Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2015-12-10T10:41:00Z | 0 |
-| `x_table` | not yet written |  | text | IDN02101 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The JSON-stat answer's updated time (UTC) | none | utc time | 2015-12-10T10:41:00Z | 0 |
+| `x_table` | Statistics Iceland's table code (IDN02101) | none | text | IDN02101 | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity` |  | MW | 44 | 1976-01-01T00:00:00Z | 2019-01-01T00:00:00Z |
-| `generation` |  | MWh | 44 | 1976-01-01T00:00:00Z | 2019-01-01T00:00:00Z |
+| `capacity` | Installed capacity of public power plants at the year's end | MW | 44 | 1976-01-01T00:00:00Z | 2019-01-01T00:00:00Z |
+| `generation` | Annual generation of public power plants (the table's GWh times 1,000) | MWh | 44 | 1976-01-01T00:00:00Z | 2019-01-01T00:00:00Z |
 
 ### `hagstova_faroe_electricity_annual`
 
-What a row is: not yet written.
+SEV's electricity production from one source, or its sales to one consumer group, in one year, from Statistics Faroe Islands tables UO03020 and UO03030.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 421.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y; 1990 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from one JSON-stat query a table; vintage is not filled.
 - **Source:** hagstova:UO03 Statistics Faroe Islands (Hagstova Foroya) (https://statbank.hagstova.fo/pxweb/en/H2/H2__UO__UO03/)
 - **Method note:** [`docs/methods/hagstova_faroe_electricity_annual.md`](../methods/hagstova_faroe_electricity_annual.md)
 - **Cite as:** Statistics Faroe Islands (Hagstova Foroya). Tables UO03020 (SEV's electricity production by source) and UO03030 (SEV's electricity sales by consumer group). Via the Energy Research Warehouse (ERW), table `hagstova_faroe_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | hagstova:fo:biogas, hagstova:fo:finance_business_services, hagstova:fo:fisheries_aquaculture, hagstova:fo:households, hagstova:fo:hydro, hagstova:fo:production_construction, hagstova:fo:public_private_services, hagstova:fo:shops_hotels, hagstova:fo:solar, hagstova:fo:street_lights, hagstova:fo:thermal, hagstova:fo:tidal, hagstova:fo:total, hagstova:fo:total_sales, hagstova:fo:transport_communication, hagstova:fo:wind | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: hagstova:fo:<source or consumer group> | none | text | hagstova:fo:biogas, hagstova:fo:finance_business_services, hagstova:fo:fisheries_aquaculture, hagstova:fo:households, hagstova:fo:hydro, hagstova:fo:production_construction, hagstova:fo:public_private_services, hagstova:fo:shops_hotels, hagstova:fo:solar, hagstova:fo:street_lights, hagstova:fo:thermal, hagstova:fo:tidal, hagstova:fo:total, hagstova:fo:total_sales, hagstova:fo:transport_communication, hagstova:fo:wind | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z; 36 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 506249.0; 419 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | FO | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 421 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Agric., fish. ind., aquac., ressource comp., Biogas, Finance, insurance a.o. industrial serv., Houses, apts, summer and boat houses, Hydro, Production and construction, Publ. and priv. serv., church., meet. h., etc., Shops, restaurants and hotels, etc., Solar PV, Street lights, Thermal, Tidal energy, Total, Total sale of electricity, Transport, mail, and communication, Wind | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: FO on every row | none | text | FO | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 421 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The category as Statistics Faroe Islands names it, not a pricing node | none | text | Agric., fish. ind., aquac., ressource comp., Biogas, Finance, insurance a.o. industrial serv., Houses, apts, summer and boat houses, Hydro, Production and construction, Publ. and priv. serv., church., meet. h., etc., Shops, restaurants and hotels, etc., Solar PV, Street lights, Thermal, Tidal energy, Total, Total sale of electricity, Transport, mail, and communication, Wind | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | hagstova:UO03 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://statbank.hagstova.fo/api/v1/en/H2/UO/UO03/ork_elgerd.px, https://statbank.hagstova.fo/api/v1/en/H2/UO/UO03/ork_elsola.px | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T15:23:19Z, 2026-10-24T15:23:23Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 421 |
-| `x_table` | not yet written |  | text | UO03020, UO03030 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 421 |
+| `x_table` | The table's code: UO03020 (production by source) or UO03030 (sales by consumer group) | none | text | UO03020, UO03030 | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `generation` |  | MWh | 160 | 1990-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `sales` |  | MWh | 261 | 1997-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation` | SEV's electricity production from the source in the year (table UO03020) | MWh | 160 | 1990-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `sales` | SEV's electricity sales to the consumer group in the year (table UO03030) | MWh | 261 | 1997-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `hifld_transmission_lines`
 
@@ -2027,7 +2077,7 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 
 - **Time:** No time column; vintage is HIFLD's SOURCEDATE of the line (a date); the table is a snapshot as read on its retrieved_at.
 - **Revisions:** One row a line, rewritten whole as one snapshot by each build; vintage holds HIFLD's source date.
-- **Source:** hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA:  where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld_lines/20261120T024611Z/transmission.geojson) (https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query)
+- **Source:** hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld_lines/20261120T024611Z/transmission.geojson) (https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query)
 - **Method note:** [`docs/methods/map_layers.md`](../methods/map_layers.md)
 - **Cite as:** Homeland Infrastructure Foundation-Level Data (HIFLD), served by Penn State PASDA. Electric Power Transmission Lines, HIFLD open data layer, PASDA map service HIFLD_FEMA layer 178. Via the Energy Research Warehouse (ERW), table `hifld_transmission_lines`.
 
@@ -2065,121 +2115,129 @@ Waiting for a second look: x_inferred (HIFLD's INFERRED, Y or N): what it marks 
 
 ### `ieso_generation_fuel_hourly`
 
-What a row is: not yet written.
+Ontario's generation from one fuel (or the IESO's control actions line) in one hour, from the IESO's Generator Output by Fuel Type Hourly Report.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 371781.
 
+- **Time:** ts_utc is the hour's start in UTC (the IESO's hour ending in Eastern Standard Time, all year); freq PT1H.
+- **Revisions:** Rewritten whole as one snapshot by each run from the IESO's yearly files; vintage is each file's CreatedAt in UTC.
 - **Source:** ieso:gen_output_by_fuel_hourly IESO, Generator Output by Fuel Type Hourly Report (https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/)
 - **Method note:** [`docs/methods/ieso_generation_fuel_hourly.md`](../methods/ieso_generation_fuel_hourly.md)
 - **Cite as:** Independent Electricity System Operator (IESO), Ontario. Generator Output by Fuel Type Hourly Report. Via the Energy Research Warehouse (ERW), table `ieso_generation_fuel_hourly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ieso:ontario | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ieso:ontario on every row | none | text | ieso:ontario | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2020-01-01T05:00:00Z to 2026-10-23T04:00:00Z; more than 5000 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 12208.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | PT1H | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | CA-ON | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 371781 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | BIOFUEL, CONTROL ACTIONS, GAS, HYDRO, NUCLEAR, OTHER, SOLAR, WIND | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: CA-ON on every row | none | text | CA-ON | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 371781 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The fuel as the IESO names it, not a pricing node | none | text | BIOFUEL, CONTROL ACTIONS, GAS, HYDRO, NUCLEAR, OTHER, SOLAR, WIND | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ieso:gen_output_by_fuel_hourly | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2020.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2021.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2022.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2023.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2024.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2025.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2026.xml | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T01:57:52Z, 2026-10-24T01:58:04Z, 2026-10-24T01:58:15Z, 2026-10-24T01:58:25Z, 2026-10-24T01:58:36Z, 2026-10-24T01:58:47Z, 2026-10-24T01:58:57Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2021-01-01T11:50:49Z, 2022-01-01T11:50:44Z, 2023-01-01T11:50:41Z, 2024-01-01T11:50:48Z, 2025-01-01T11:50:47Z, 2026-01-01T11:50:43Z, 2026-10-23T11:50:49Z | 0 |
-| `x_quality` | not yet written |  | integer | -1, -12, -2, -3, -30, -4, -5, -6, -7, -8, 0 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The year's file's CreatedAt (UTC) | none | utc time | 2021-01-01T11:50:49Z, 2022-01-01T11:50:44Z, 2023-01-01T11:50:41Z, 2024-01-01T11:50:48Z, 2025-01-01T11:50:47Z, 2026-01-01T11:50:43Z, 2026-10-23T11:50:49Z | 0 |
+| `x_quality` | The report's OutputQuality for the value, as published (codes not defined in the repository) (the source's name: OutputQuality) | none | integer | -1, -12, -2, -3, -30, -4, -5, -6, -7, -8, 0 | 0 |
 
 Variables (8):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `control_actions` |  | MWh | 15 | 2026-07-15T14:00:00Z | 2026-07-16T04:00:00Z |
-| `generation_biofuel` |  | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
-| `generation_gas` |  | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
-| `generation_hydro` |  | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
-| `generation_nuclear` |  | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
-| `generation_other` |  | MWh | 13638 | 2025-04-02T18:00:00Z | 2026-10-23T04:00:00Z |
-| `generation_solar` |  | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
-| `generation_wind` |  | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+| `control_actions` | The IESO's CONTROL ACTIONS line in the hour | MWh | 15 | 2026-07-15T14:00:00Z | 2026-07-16T04:00:00Z |
+| `generation_biofuel` | Biofuel generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+| `generation_gas` | Gas generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+| `generation_hydro` | Hydro generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+| `generation_nuclear` | Nuclear generation in the hour (the report's Output) | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+| `generation_other` | Other generation in the hour | MWh | 13638 | 2025-04-02T18:00:00Z | 2026-10-23T04:00:00Z |
+| `generation_solar` | Solar generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+| `generation_wind` | Wind generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
+
+Waiting for a second look: x_quality (the report's OutputQuality): the codes 0 and -1 to -30 are not defined in the repository (the IESO's schema was not read)..
 
 ### `ieso_ontario_demand_hourly`
 
-What a row is: not yet written.
+Ontario's demand or market demand in one hour, from the IESO's Hourly Demand Report.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 31680.
 
+- **Time:** ts_utc is the hour's start in UTC (the IESO's hour ending in Eastern Standard Time all year); freq PT1H.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's hours replace the same hours and older ones are kept; vintage is the file's creation time.
 - **Source:** ieso:demand Independent Electricity System Operator, Hourly Demand Report (https://reports-public.ieso.ca/public/Demand/)
 - **Method note:** [`docs/methods/ieso_ontario_demand_hourly.md`](../methods/ieso_ontario_demand_hourly.md)
 - **Cite as:** Independent Electricity System Operator (IESO), Ontario. Hourly Demand Report (PUB_Demand). Via the Energy Research Warehouse (ERW), table `ieso_ontario_demand_hourly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ieso:ontario | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ieso:ontario on every row | none | text | ieso:ontario | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2025-01-01T05:00:00Z to 2026-10-23T05:00:00Z; more than 5000 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 11536.0 to 27678.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW | 0 |
 | `freq` | How long the interval of the row is | none | text | PT1H | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | CA-ON | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 31680 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Ontario | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: CA-ON on every row | none | text | CA-ON | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 31680 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Ontario on every row, not a pricing node | none | text | Ontario | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ieso:demand | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://reports-public.ieso.ca/public/Demand/PUB_Demand_2025.csv, https://reports-public.ieso.ca/public/Demand/PUB_Demand_2026.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T20:04:42Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-01-31T12:30:13Z, 2026-10-23T12:30:09Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The year's file's creation time (UTC) | none | utc time | 2026-01-31T12:30:13Z, 2026-10-23T12:30:09Z | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `market_demand` |  | MW | 15840 | 2025-01-01T05:00:00Z | 2026-10-23T05:00:00Z |
-| `ontario_demand` |  | MW | 15840 | 2025-01-01T05:00:00Z | 2026-10-23T05:00:00Z |
+| `market_demand` | Market demand: Ontario demand plus exports | MW | 15840 | 2025-01-01T05:00:00Z | 2026-10-23T05:00:00Z |
+| `ontario_demand` | Ontario demand: the demand of Ontario's consumers | MW | 15840 | 2025-01-01T05:00:00Z | 2026-10-23T05:00:00Z |
 
 ### `ilr_luxembourg_electricity`
 
-What a row is: not yet written.
+One month's or year's value of one Luxembourg electricity measure (withdrawals by customer class, generation, capacity, injection, trade, customers, self-consumption), from the regulator ILR's statistics workbook.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 668.
 
+- **Time:** ts_utc is the month's or the year's first day at 00:00:00Z (customers at 31 December of the year); freq P1M or P1Y.
+- **Revisions:** Rewritten whole as one snapshot by each run from ILR's workbook; vintage is the workbook's last-modified time; the current year's months carry x_status provisional.
 - **Source:** ilr:donnees-statistiques-electricite ILR, Donnees statistiques du secteur d'electricite (Tableau de bord), data.public.lu (https://data.public.lu/fr/datasets/donnees-statistiques-du-secteur-delectricite-ilr/)
 - **Method note:** [`docs/methods/ilr_luxembourg_electricity.md`](../methods/ilr_luxembourg_electricity.md)
 - **Cite as:** Institut Luxembourgeois de Regulation (ILR). Donnees statistiques du secteur d'electricite (data.public.lu). Via the Energy Research Warehouse (ERW), table `ilr_luxembourg_electricity`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ilr:lu:allemagne, ilr:lu:belgique, ilr:lu:biogaz, ilr:lu:biomasse, ilr:lu:clients_industriels_2gwh_an, ilr:lu:clients_professionnels_2gwh_an, ilr:lu:clients_residentiels, ilr:lu:cogeneration_a_gaz_naturel, ilr:lu:eolienne, ilr:lu:eolienne_nombre_de_pylones, ilr:lu:france, ilr:lu:hydroelectrique, ilr:lu:photovoltaique, ilr:lu:total, ilr:lu:usine_d_incineration | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ilr:lu:<customer class, energy source or neighbour country> | none | text | ilr:lu:allemagne, ilr:lu:belgique, ilr:lu:biogaz, ilr:lu:biomasse, ilr:lu:clients_industriels_2gwh_an, ilr:lu:clients_professionnels_2gwh_an, ilr:lu:clients_residentiels, ilr:lu:cogeneration_a_gaz_naturel, ilr:lu:eolienne, ilr:lu:eolienne_nombre_de_pylones, ilr:lu:france, ilr:lu:hydroelectrique, ilr:lu:photovoltaique, ilr:lu:total, ilr:lu:usine_d_incineration | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2017-01-01T00:00:00Z to 2026-06-01T00:00:00Z; 114 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 4302310.735; 615 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh, count | 0 |
-| `freq` | How long the interval of the row is | none | text | P1M, P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | LU | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 668 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Allemagne, Belgique, Biogaz, Biomasse, Clients industriels (>2GWh/an), Clients professionnels (≤2GWh/an), Clients résidentiels, Cogénération à gaz naturel, Eolienne, Eolienne (nombre de pylônes), France, Hydroélectrique, Photovoltaïque, Total, Usine d'incinération | 0 |
+| `freq` | How long the interval of the row is. Here: P1M for monthly withdrawals, P1Y for the annual blocks | none | text | P1M, P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: LU on every row | none | text | LU | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 668 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: ILR's label of the class, source or neighbour, in French, not a pricing node | none | text | Allemagne, Belgique, Biogaz, Biomasse, Clients industriels (>2GWh/an), Clients professionnels (≤2GWh/an), Clients résidentiels, Cogénération à gaz naturel, Eolienne, Eolienne (nombre de pylônes), France, Hydroélectrique, Photovoltaïque, Total, Usine d'incinération | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ilr:donnees-statistiques-electricite | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://download.data.public.lu/resources/donnees-statistiques-du-secteur-delectricite-ilr/20260901-135330/donnees-statistiques-du-secteur-delectricite.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T09:35:06Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-01T13:53:32Z | 0 |
-| `x_block` | not yet written |  | text | 1. Electricité prélevée en kWh, 1. Nombre de clients au 31/12, 2. Nombre de raccordement d'installations de production par type, 2. Production nationale en kWh, 2. Puissance installée par source d'énergie en kW, 2. Volume injecté en kWh, 3. Nombre d'autoconsommateurs ou partageurs d'énergie, 3. Puissance installée des autoconsommateurs et groupes de partages en kW, 3. Volume autoconsommée ou partagé en KWh, 3. Volume injecté des autoconsommateurs et partageurs en KWh, 7. Données annuelles: Import - Export en kWh | 0 |
-| `x_status` | not yet written |  | text | provisional | 650 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time (UTC) | none | utc time | 2026-09-01T13:53:32Z | 0 |
+| `x_block` | The sheet's number and the block's title, in French | none | text | 1. Electricité prélevée en kWh, 1. Nombre de clients au 31/12, 2. Nombre de raccordement d'installations de production par type, 2. Production nationale en kWh, 2. Puissance installée par source d'énergie en kW, 2. Volume injecté en kWh, 3. Nombre d'autoconsommateurs ou partageurs d'énergie, 3. Puissance installée des autoconsommateurs et groupes de partages en kW, 3. Volume autoconsommée ou partagé en KWh, 3. Volume injecté des autoconsommateurs et partageurs en KWh, 7. Données annuelles: Import - Export en kWh | 0 |
+| `x_status` | provisional for the current year's months | none | text | provisional | 650: Not provisional |
 
 Variables (12):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity` |  | MW | 32 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `connections` |  | count | 28 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `customers` |  | count | 36 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `export` |  | MWh | 27 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation` |  | MWh | 32 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `import` |  | MWh | 27 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `injection` |  | MWh | 32 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `self_consumer_injection` |  | MWh | 26 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `self_consumers` |  | count | 30 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `self_consumption` |  | MWh | 26 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `self_consumption_capacity` |  | MW | 30 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `withdrawal` |  | MWh | 342 | 2017-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `capacity` | Installed capacity of the energy source (kW / 1,000) | MW | 32 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `connections` | Production installations connected, by type | count | 28 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `customers` | Customers of the class at 31 December | count | 36 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `export` | Electricity exported to the neighbour country in the year | MWh | 27 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation` | National production from the energy source | MWh | 32 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `import` | Electricity imported from the neighbour country in the year | MWh | 27 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `injection` | Volume injected into the grid from the energy source | MWh | 32 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `self_consumer_injection` | Electricity self-consumers injected into the grid | MWh | 26 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `self_consumers` | Self-consumers | count | 30 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `self_consumption` | Electricity self-consumed | MWh | 26 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `self_consumption_capacity` | Capacity of self-consumers' installations | MW | 30 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawal` | Electricity withdrawn from the grid by the customer class (kWh / 1,000) | MWh | 342 | 2017-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
 
 ### `imf_commodity_prices`
 
@@ -2267,541 +2325,573 @@ Shape: events. Keys: `event_id`. License: public; tier: source. Rows read on 202
 
 ### `ine_es_dwellings_electricity_2021`
 
-What a row is: not yet written.
+One Spanish area's (nation, autonomous community, province or municipality) count of dwellings in one electricity use band, or its median annual consumption, from INE's 2021 census.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 58626.
 
+- **Time:** ts_utc is 2021-01-01T00:00:00Z, the 2021 census; freq P1Y.
+- **Revisions:** Rewritten whole as one snapshot by each run from INE's CSV; vintage is the file's Last-Modified.
 - **Source:** ine_es:jaxi_tpx_59531 Instituto Nacional de Estadistica (INE), Censo de Poblacion y Viviendas 2021, Viviendas segun su intensidad de uso (viviendas por intensidad de uso a partir del consumo electrico), data updated 22 November 2024
 - **Method note:** [`docs/methods/ine_es_dwellings_electricity_2021.md`](../methods/ine_es_dwellings_electricity_2021.md)
 - **Cite as:** Instituto Nacional de Estadistica (INE), Spain. Censo de Poblacion y Viviendas 2021: Viviendas segun su intensidad de uso. Via the Energy Research Warehouse (ERW), table `ine_es_dwellings_electricity_2021`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example ine_viv:ccaa_01, ine_viv:ccaa_02, ine_viv:ccaa_03; 3257 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ine_viv:es, ine_viv:ccaa_<code>, ine_viv:prov_<code> or ine_viv:mun_<code>, INE's codes | none | text | for example ine_viv:ccaa_01, ine_viv:ccaa_02, ine_viv:ccaa_03; 3257 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2021-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 26623708.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, count | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | ES | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 58626 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example 01 Andalucía: Mediana consumo anual, 01 Andalucía: Viviendas con bajo consumo, 01 Andalucía: Viviendas con consumo entre 1.001 y 2.000 kwh; more than 5000 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: ES on every row, whatever the area | none | text | ES | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 58626 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: INE's area code and name with the measure in Spanish, not a pricing node | none | text | for example 01 Andalucía: Mediana consumo anual, 01 Andalucía: Viviendas con bajo consumo, 01 Andalucía: Viviendas con consumo entre 1.001 y 2.000 kwh; more than 5000 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ine_es:jaxi_tpx_59531 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.ine.es/jaxi/files/tpx/es/csv_bdsc/59531.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T23:46:30Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-03-02T13:17:24Z | 0 |
-| `x_level` | not yet written |  | text | ccaa, municipality, nation, province | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The CSV's Last-Modified (UTC) | none | utc time | 2026-03-02T13:17:24Z | 0 |
+| `x_level` | The area's level: nation, ccaa (autonomous community or city), province or municipality | none | text | ccaa, municipality, nation, province | 0 |
 
 Variables (18):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `dwellings_1001_2000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_2001_3000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_3001_4000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_4001_5000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_5001_6000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_6001_7000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_7001_8000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_751_1000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_8001_9000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_9001_10000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_empty` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_low_consumption` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_occasional_251_500_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_occasional_501_750_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_occasional_use` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_over_10000_kwh` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `dwellings_total` |  | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `median_annual_consumption` |  | MWh | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_1001_2000_kwh` | Dwellings consuming 1,001 to 2,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_2001_3000_kwh` | Dwellings consuming 2,001 to 3,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_3001_4000_kwh` | Dwellings consuming 3,001 to 4,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_4001_5000_kwh` | Dwellings consuming 4,001 to 5,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_5001_6000_kwh` | Dwellings consuming 5,001 to 6,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_6001_7000_kwh` | Dwellings consuming 6,001 to 7,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_7001_8000_kwh` | Dwellings consuming 7,001 to 8,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_751_1000_kwh` | Dwellings consuming 751 to 1,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_8001_9000_kwh` | Dwellings consuming 8,001 to 9,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_9001_10000_kwh` | Dwellings consuming 9,001 to 10,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_empty` | Dwellings classed empty by their electricity consumption | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_low_consumption` | Dwellings of low electricity consumption | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_occasional_251_500_kwh` | Dwellings of occasional use, 251 to 500 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_occasional_501_750_kwh` | Dwellings of occasional use, 501 to 750 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_occasional_use` | Dwellings of occasional use, both bands | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_over_10000_kwh` | Dwellings consuming over 10,000 kWh a year | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `dwellings_total` | Dwellings, total | count | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `median_annual_consumption` | Median annual electricity consumption per dwelling (INE's kWh / 1,000) | MWh | 3257 | 2021-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
 
 ### `irs_soi_energy_credits_annual`
 
-What a row is: not yet written.
+One state's (or the US's, or SOI's other areas') returns claiming, or amount of, one residential energy credit in one tax year, from IRS Statistics of Income Historic Table 2.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1074.
 
+- **Time:** ts_utc is the tax year's first day at 00:00:00Z; freq P1Y; tax years 2015 to 2023.
+- **Revisions:** Rewritten whole as one snapshot by each run from SOI's yearly files; vintage is each file's Last-Modified.
 - **Source:** irs:soi_historic_table_2 Internal Revenue Service, SOI Tax Stats, Historic Table 2 (https://www.irs.gov/statistics/soi-tax-stats-historic-table-2)
 - **Method note:** [`docs/methods/irs_soi_energy_credits_annual.md`](../methods/irs_soi_energy_credits_annual.md)
 - **Cite as:** Internal Revenue Service (IRS), Statistics of Income. SOI Tax Stats: Historic Table 2, individual income and tax data by state. Via the Energy Research Warehouse (ERW), table `irs_soi_energy_credits_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example irs_soi:AK, irs_soi:AL, irs_soi:AR; 54 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: irs_soi:<SOI's state code>; US is SOI's national row, OA its other areas | none | text | for example irs_soi:AK, irs_soi:AL, irs_soi:AR; 54 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | integer | 110 to 7983695000; 1047 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | USD, count | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US, US-AK, US-AL; 53 distinct | 20 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1074 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example AK, AL, AR; 54 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state>, US for the national row, empty for OA (other areas) | none | text | for example US, US-AK, US-AL; 53 distinct | 20 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1074 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: SOI's state code, not a pricing node | none | text | for example AK, AL, AR; 54 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | irs:soi_historic_table_2 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.irs.gov/pub/irs-soi/15in54cmcsv.csv, https://www.irs.gov/pub/irs-soi/16in54cmcsv.csv, https://www.irs.gov/pub/irs-soi/17in54cmcsv.csv, https://www.irs.gov/pub/irs-soi/18in55cmagi.csv, https://www.irs.gov/pub/irs-soi/19in55cmcsv.csv, https://www.irs.gov/pub/irs-soi/20in55cmcsv.csv, https://www.irs.gov/pub/irs-soi/21in55cmcsv.csv, https://www.irs.gov/pub/irs-soi/22in55cmcsv.csv, https://www.irs.gov/pub/irs-soi/23in55cmcsv.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T21:13:17Z, 2026-10-23T21:13:19Z, 2026-10-23T21:13:21Z, 2026-10-23T21:13:23Z, 2026-10-23T21:14:17Z, 2026-10-23T21:14:19Z, 2026-10-23T21:14:21Z, 2026-10-23T21:14:22Z, 2026-10-23T21:14:24Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 1970-01-01T00:00:00Z, 2019-10-31T02:11:53Z, 2020-09-01T02:12:26Z, 2021-12-08T13:39:13Z, 2022-12-16T23:25:24Z, 2024-02-27T03:11:29Z, 2025-01-16T03:11:43Z, 2025-11-07T08:57:12Z, 2026-08-21T14:12:00Z | 0 |
-| `x_soi_column` | not yet written |  | text | A07260, A07262, A07265, N07260, N07262, N07265 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The year's file's Last-Modified (UTC; one file gives 1970-01-01, an epoch time) | none | utc time | 1970-01-01T00:00:00Z, 2019-10-31T02:11:53Z, 2020-09-01T02:12:26Z, 2021-12-08T13:39:13Z, 2022-12-16T23:25:24Z, 2024-02-27T03:11:29Z, 2025-01-16T03:11:43Z, 2025-11-07T08:57:12Z, 2026-08-21T14:12:00Z | 0 |
+| `x_soi_column` | SOI's column the value is read from (N07260, A07260, N07262, A07262, N07265, A07265: N a count of returns, A an amount) | none | text | A07260, A07262, A07265, N07260, N07262, N07265 | 0 |
 
 Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `energy_efficient_home_improvement_credit_amount` |  | USD | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `energy_efficient_home_improvement_credit_returns` |  | count | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `residential_clean_energy_credit_amount` |  | USD | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `residential_clean_energy_credit_returns` |  | count | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
-| `residential_energy_credit_amount` |  | USD | 429 | 2015-01-01T00:00:00Z | 2022-01-01T00:00:00Z |
-| `residential_energy_credit_returns` |  | count | 429 | 2015-01-01T00:00:00Z | 2022-01-01T00:00:00Z |
+| `energy_efficient_home_improvement_credit_amount` | Amount of the energy efficient home improvement credit (A07265, 2023) | USD | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `energy_efficient_home_improvement_credit_returns` | Returns claiming the energy efficient home improvement credit (N07265, 2023) | count | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `residential_clean_energy_credit_amount` | Amount of the residential clean energy credit (A07262, 2023) | USD | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `residential_clean_energy_credit_returns` | Returns claiming the residential clean energy credit (N07262, 2023) | count | 54 | 2023-01-01T00:00:00Z | 2023-01-01T00:00:00Z |
+| `residential_energy_credit_amount` | Amount of the residential energy credit (A07260, 2015 to 2022; SOI's thousands of dollars times 1,000) | USD | 429 | 2015-01-01T00:00:00Z | 2022-01-01T00:00:00Z |
+| `residential_energy_credit_returns` | Returns claiming the residential energy credit (N07260, 2015 to 2022) | count | 429 | 2015-01-01T00:00:00Z | 2022-01-01T00:00:00Z |
 
 ### `miso_interconnection_queue`
 
-What a row is: not yet written.
+One position in MISO's generator interconnection queue, as held on 30 September 2026 (MISO pulls paused since 4 October 2026).
 
 Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-20: 3881.
 
+- **Time:** No time column; queue_date, proposed_in_service_date and withdrawn_date are the ISO's dates (YYYY-MM-DD); vintage is the snapshot's time.
+- **Revisions:** A snapshot: a run replaces the whole table; MISO pulls are paused, so the table holds the queue as of 30 September 2026, rebuilt from the archive.
 - **Source:** miso:interconnection_queue MISO Generator Interconnection Queue (giqueue API) (https://www.misoenergy.org/api/giqueue/getprojects)
 - **Method note:** [`docs/methods/miso_interconnection_queue.md`](../methods/miso_interconnection_queue.md)
 - **Cite as:** Midcontinent Independent System Operator (MISO). Generator Interconnection Queue (giqueue API) [PAUSED 2026-10-04: MISO's terms forbid automated access; pulls paused pending a review of MISO's terms by a person (docs/methods/miso_pause.md)]. Via the Energy Research Warehouse (ERW), table `miso_interconnection_queue`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example miso_queue:J1000, miso_queue:J1001, miso_queue:J1002; 3881 distinct | 0 |
-| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists) | none | text | project | 0 |
-| `name` | The thing's name, as the publisher writes it | none | empty | no cell holds a value | 3881 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US-AK, US-AR, US-IA, US-IL, US-IN, US-KY, US-LA, US-MI, US-MN, US-MO, US-MS, US-MT, US-ND, US-SD, US-TX, US-WI | 211 |
+| `entity_id` | The identifier of the thing, as namespace:native_id. Here: miso_queue:<project number> | none | text | for example miso_queue:J1000, miso_queue:J1001, miso_queue:J1002; 3881 distinct | 0 |
+| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: project on every row | none | text | project | 0 |
+| `name` | The thing's name, as the publisher writes it. Here: Empty on every row | none | empty | no cell holds a value | 3881 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> where MISO gives a state, else empty | none | text | US-AK, US-AR, US-IA, US-IL, US-IN, US-KY, US-LA, US-MI, US-MN, US-MO, US-MS, US-MT, US-ND, US-SD, US-TX, US-WI | 211 |
 | `lat` | Latitude, in decimal degrees (WGS84) | degree | empty | no cell holds a value | 3881 |
 | `lon` | Longitude, in decimal degrees (WGS84) | degree | empty | no cell holds a value | 3881 |
-| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it | MW | number | 0.0 to 2220.0; 535 distinct | 0 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | text | active, completed, withdrawn | 0 |
-| `status_date` | The date the status took effect, or was reported where the effective date is unknown | none | date | 2017-02-17 to 2026-09-18; 429 distinct | 1755 |
-| `operator` | The operator or owner, as the publisher writes it | none | empty | no cell holds a value | 3881 |
+| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: The larger of MISO's summer and winter net MW, as gridstatus reads it | MW | number | 0.0 to 2220.0; 535 distinct | 0 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: active (Active, Pending Revision Approval, Pending Transfer), completed (Done, LEGACY: Done) or withdrawn, from iso_status | none | text | active, completed, withdrawn | 0 |
+| `status_date` | The date the status took effect, or was reported where the effective date is unknown. Here: The withdrawn date of a withdrawn row; no completed row has one | none | date | 2017-02-17 to 2026-09-18; 429 distinct | 1755 |
+| `operator` | The operator or owner, as the publisher writes it. Here: Empty on every row | none | empty | no cell holds a value | 3881 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | miso:interconnection_queue | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.misoenergy.org/api/giqueue/getprojects | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-09-30T23:33:22Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-30T00:00:00Z | 0 |
-| `queue_id` | not yet written |  | text | for example J1000, J1001, J1002; 3880 distinct | 0 |
-| `county` | not yet written |  | text | for example Acadia, Acadia Parish, Adair; 776 distinct | 175 |
-| `state` | not yet written |  | text | AK, AR, IA, IL, IN, KY, LA, MI, MN, MO, MS, MT, ND, SD, TX, WI | 211 |
-| `poi` | not yet written |  | text | for example "18CAMPBELLW”, “18CAMPBELLB, 08GIBSON (PSI) - 7ALBION   345.0kV, 10CULY13 253500 (F.B. Culley ) - 10AEP_T  353586 (tap between Culley (10CULY13 253500) - Grandview (; 2916 distinct | 157 |
-| `zone` | not yet written |  | empty | no cell holds a value | 3881 |
-| `transmission_owner` | not yet written |  | text | for example AMEREN ILLINOIS, AMEREN MISSOURI, AMEREN TRANSMISSION COMPANY OF ILLINOIS; 94 distinct | 130 |
-| `fuel_technology` | not yet written |  | text | Battery Storage, Biomass, Coal, Combined Cycle, Compressed Air Storage, Diesel, Gas, High Voltage DC, Hybrid, Hydro, Nuclear, Solar, Waste Heat Recovery, Wind | 325 |
-| `iso_status` | not yet written |  | text | Active, Done, LEGACY: Done, Pending Revision Approval, Pending Transfer, Withdrawn | 0 |
-| `queue_date` | not yet written |  | date | 2015-04-15 to 2026-09-09; 619 distinct | 6 |
-| `proposed_in_service_date` | not yet written |  | date | 1990-12-03 to 2030-06-01; 337 distinct | 3259 |
-| `actual_in_service_date` | not yet written |  | empty | no cell holds a value | 3881 |
-| `withdrawn_date` | not yet written |  | date | 2017-02-17 to 2026-09-22; 431 distinct | 1750 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: 2026-09-30T00:00:00Z, a timestamp, where other queues carry a day | none | utc time | 2026-09-30T00:00:00Z | 0 |
+| `queue_id` | MISO's project number of the request (the source's name: Queue ID) | none | text | for example J1000, J1001, J1002; 3880 distinct | 0 |
+| `county` | The county of the project as MISO writes it (the source's name: County) | none | text | for example Acadia, Acadia Parish, Adair; 776 distinct | 175: MISO gives no county |
+| `state` | The state of the project, two-letter code (the source's name: State) | none | text | AK, AR, IA, IL, IN, KY, LA, MI, MN, MO, MS, MT, ND, SD, TX, WI | 211: MISO gives no state |
+| `poi` | The point of interconnection: the substation or line where the project would connect (the source's name: Interconnection Location) | none | text | for example "18CAMPBELLW”, “18CAMPBELLB, 08GIBSON (PSI) - 7ALBION   345.0kV, 10CULY13 253500 (F.B. Culley ) - 10AEP_T  353586 (tap between Culley (10CULY13 253500) - Grandview (; 2916 distinct | 157: MISO gives none |
+| `zone` | The zone of the project (the source's name: Zone) | none | empty | no cell holds a value | 3881: Empty in every row: MISO's queue does not give it |
+| `transmission_owner` | The transmission owner the project connects to, as MISO names it (the source's name: Transmission Owner) | none | text | for example AMEREN ILLINOIS, AMEREN MISSOURI, AMEREN TRANSMISSION COMPANY OF ILLINOIS; 94 distinct | 130: MISO gives none |
+| `fuel_technology` | The project's generation type in MISO's words (Solar, Battery Storage, Wind, Hybrid, Gas and others) (the source's name: Generation Type) | none | text | Battery Storage, Biomass, Coal, Combined Cycle, Compressed Air Storage, Diesel, Gas, High Voltage DC, Hybrid, Hydro, Nuclear, Solar, Waste Heat Recovery, Wind | 325: MISO gives none |
+| `iso_status` | MISO's own status of the request (Active, Pending Revision Approval, Pending Transfer, Done, LEGACY: Done, Withdrawn) (the source's name: Status) | none | text | Active, Done, LEGACY: Done, Pending Revision Approval, Pending Transfer, Withdrawn | 0 |
+| `queue_date` | The date the request entered the queue (the source's name: Queue Date) | none | date | 2015-04-15 to 2026-09-09; 619 distinct | 6: MISO gives no queue date (6 rows) |
+| `proposed_in_service_date` | The date the project proposes to begin operating (the source's name: Proposed Completion Date) | none | date | 1990-12-03 to 2030-06-01; 337 distinct | 3259: MISO gives no proposed date |
+| `actual_in_service_date` | The date the project began operating (the source's name: Actual Completion Date (gridstatus)) | none | empty | no cell holds a value | 3881: Empty in every row: MISO gives no such date |
+| `withdrawn_date` | The date the request was withdrawn (the source's name: Withdrawn Date) | none | date | 2017-02-17 to 2026-09-22; 431 distinct | 1750: Not withdrawn, or withdrawn with no date given |
 
 ### `msha_coal_mines`
 
-What a row is: not yet written.
+One US coal mine in MSHA's Mines data set, with its current status, operator, place and type.
 
 Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-20: 35736.
 
+- **Time:** No time column; status_date is the current status date; the table is a snapshot as read on its retrieved_at.
+- **Revisions:** Rewritten whole as one snapshot by each run from MSHA's Mines.zip; vintage is the file's Last-Modified.
 - **Source:** msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data (https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp)
 - **Method note:** [`docs/methods/msha_coal_mines.md`](../methods/msha_coal_mines.md)
 - **Cite as:** U.S. Department of Labor, Mine Safety and Health Administration (MSHA). Open Government Data: Mines; Quarterly Mine Employment and Production. Via the Energy Research Warehouse (ERW), table `msha_coal_mines`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example msha_mine:0100114, msha_mine:0100153, msha_mine:0100163; more than 5000 distinct | 0 |
-| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists) | none | text | plant | 0 |
-| `name` | The thing's name, as the publisher writes it | none | text | for example # 1, # 1 Refuse, # 2; more than 5000 distinct | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 33 distinct | 0 |
-| `lat` | Latitude, in decimal degrees (WGS84) | degree | number | 0.000278 to 89.6297; more than 5000 distinct | 11789 |
-| `lon` | Longitude, in decimal degrees (WGS84) | degree | number | -148.966111 to -0.000278; more than 5000 distinct | 11789 |
-| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it | MW | empty | no cell holds a value | 35736 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | text | active, retired, suspended | 0 |
-| `status_date` | The date the status took effect, or was reported where the effective date is unknown | none | date | 1925-01-01 to 2026-10-22; more than 5000 distinct | 0 |
-| `operator` | The operator or owner, as the publisher writes it | none | text | for example 10-Creek Mining Company, 10-Tucky Farms & Stables Inc, 101 Coal Inc.; more than 5000 distinct | 0 |
+| `entity_id` | The identifier of the thing, as namespace:native_id. Here: msha_mine:<MINE_ID>, seven digits (EIA's coal tables drop the leading zero) | none | text | for example msha_mine:0100114, msha_mine:0100153, msha_mine:0100163; more than 5000 distinct | 0 |
+| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: plant on every row (a mine) | none | text | plant | 0 |
+| `name` | The thing's name, as the publisher writes it. Here: The current mine name | none | text | for example # 1, # 1 Refuse, # 2; more than 5000 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> | none | text | for example US-AK, US-AL, US-AR; 33 distinct | 0 |
+| `lat` | Latitude, in decimal degrees (WGS84). Here: As MSHA gives it; empty where zero or out of range | degree | number | 0.000278 to 89.6297; more than 5000 distinct | 11789 |
+| `lon` | Longitude, in decimal degrees (WGS84). Here: As MSHA gives it; empty where zero or out of range | degree | number | -148.966111 to -0.000278; more than 5000 distinct | 11789 |
+| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: Not filled: a mine has no MW | MW | empty | no cell holds a value | 35736 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: active (Active, New Mine), suspended (Temporarily Idled, NonProducing) or retired (Abandoned, Abandoned and Sealed), from MSHA's current status | none | text | active, retired, suspended | 0 |
+| `status_date` | The date the status took effect, or was reported where the effective date is unknown. Here: The current status date | none | date | 1925-01-01 to 2026-10-22; more than 5000 distinct | 0 |
+| `operator` | The operator or owner, as the publisher writes it. Here: The current operator | none | text | for example 10-Creek Mining Company, 10-Tucky Farms & Stables Inc, 101 Coal Inc.; more than 5000 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | msha:open_government_data | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T19:29:29Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-23T11:58:31Z | 0 |
-| `x_mine_status` | not yet written |  | text | Abandoned, Abandoned and Sealed, Active, New Mine, NonProducing, Temporarily Idled | 0 |
-| `x_mine_type` | not yet written |  | text | Facility, Surface, Underground | 108 |
-| `x_controller` | not yet written |  | text | for example (Donald) Todd  Kiscaden; Scott  Kiscaden, (Harold) Lynn  Keene; Larry  Stinson, (Landon) Keller  Smith; Karl  Singer; more than 5000 distinct | 339 |
-| `x_county_fips` | not yet written |  | integer | 1 to 999; 131 distinct | 0 |
-| `x_county` | not yet written |  | text | for example Accomack, Adams, Albany; 373 distinct | 0 |
-| `x_district` | not yet written |  | text | C03, C04, C05, C07, C08, C09, C10, M2, M3, M5, M6, M7 | 0 |
-| `x_primary_sic` | not yet written |  | text | Coal (Anthracite), Coal (Bituminous), Coal (Lignite) | 114 |
-| `x_employees` | not yet written |  | integer | 0 to 1207; 162 distinct | 12189 |
-| `x_nearest_town` | not yet written |  | text | for example (Near Bishop Tazewell), --Sutton, .Bickmore; 4245 distinct | 11367 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-10-23T11:58:31Z | 0 |
+| `x_mine_status` | MSHA's current mine status in its words (Active, New Mine, Temporarily Idled, NonProducing, Abandoned, Abandoned and Sealed) (the source's name: CURRENT_MINE_STATUS) | none | text | Abandoned, Abandoned and Sealed, Active, New Mine, NonProducing, Temporarily Idled | 0 |
+| `x_mine_type` | MSHA's current mine type: Surface, Underground or Facility (the source's name: CURRENT_MINE_TYPE) | none | text | Facility, Surface, Underground | 108: MSHA leaves it empty |
+| `x_controller` | The current controller's name, as published (the source's name: CURRENT_CONTROLLER_NAME) | none | text | for example (Donald) Todd  Kiscaden; Scott  Kiscaden, (Harold) Lynn  Keene; Larry  Stinson, (Landon) Keller  Smith; Karl  Singer; more than 5000 distinct | 339: MSHA leaves it empty |
+| `x_county_fips` | The county's FIPS code, as published (the source's name: FIPS_CNTY_CD) | none | integer | 1 to 999; 131 distinct | 0 |
+| `x_county` | The county's name, as published (the source's name: FIPS_CNTY_NM) | none | text | for example Accomack, Adams, Albany; 373 distinct | 0 |
+| `x_district` | MSHA's district code, as published (the source's name: DISTRICT) | none | text | C03, C04, C05, C07, C08, C09, C10, M2, M3, M5, M6, M7 | 0 |
+| `x_primary_sic` | The primary SIC (industry) of the mine: Coal (Anthracite), Coal (Bituminous) or Coal (Lignite) (the source's name: PRIMARY_SIC) | none | text | Coal (Anthracite), Coal (Bituminous), Coal (Lignite) | 114: MSHA leaves it empty |
+| `x_employees` | The number of employees, as published (the source's name: NO_EMPLOYEES) | count | integer | 0 to 1207; 162 distinct | 12189: MSHA leaves it empty |
+| `x_nearest_town` | The nearest town, as published (the source's name: NEAREST_TOWN) | none | text | for example (Near Bishop Tazewell), --Sutton, .Bickmore; 4245 distinct | 11367: MSHA leaves it empty |
 
 ### `msha_coal_production_quarterly`
 
-What a row is: not yet written.
+One coal mine's production, employee hours or average employees in one calendar quarter, its subunits summed, from MSHA's Quarterly Mine Employment and Production.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 294323.
 
+- **Time:** ts_utc is the calendar quarter's first day at 00:00:00Z; freq P3M; from 2010.
+- **Revisions:** Rewritten whole as one snapshot by each run from MSHA's file (the newest quarters grow as operators report); vintage is the file's Last-Modified.
 - **Source:** msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data (https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp)
 - **Method note:** [`docs/methods/msha_coal_mines.md`](../methods/msha_coal_mines.md)
 - **Cite as:** U.S. Department of Labor, Mine Safety and Health Administration (MSHA). Open Government Data: Mines; Quarterly Mine Employment and Production. Via the Energy Research Warehouse (ERW), table `msha_coal_production_quarterly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example msha_mine:0100328, msha_mine:0100329, msha_mine:0100347; 3378 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: msha_mine:<MINE_ID> | none | text | for example msha_mine:0100328, msha_mine:0100329, msha_mine:0100347; 3378 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2010-01-01T00:00:00Z to 2026-04-01T00:00:00Z; 66 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | integer | 0 to 31354008; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | count, short_ton | 0 |
 | `freq` | How long the interval of the row is | none | text | P3M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 27 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 294323 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example # 1 Refuse, # 2, # 4; 3130 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> | none | text | for example US-AK, US-AL, US-AR; 27 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 294323 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The mine's name (the last a quarter's rows give), not a pricing node | none | text | for example # 1 Refuse, # 2, # 4; 3130 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | msha:open_government_data | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://arlweb.msha.gov/OpenGovernmentData/DataSets/MinesProdQuarterly.zip | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T19:29:38Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-23T11:58:32Z | 0 |
-| `x_subunits` | not yet written |  | integer | 1, 2, 3, 4 | 0 |
-| `x_production_blank` | not yet written |  | integer | 0, 1, 2, 3 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-10-23T11:58:32Z | 0 |
+| `x_subunits` | The mine's subunits reported in the quarter and summed | count | integer | 1, 2, 3, 4 | 0 |
+| `x_production_blank` | The subunits whose production MSHA leaves empty in the quarter (the others are summed) | count | integer | 0, 1, 2, 3 | 0 |
 
 Variables (3):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `average_employees` |  | count | 98108 | 2010-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `coal_production` |  | short_ton | 98107 | 2010-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `employee_hours` |  | count | 98108 | 2010-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `average_employees` | The subunits' average employees in the quarter, summed | count | 98108 | 2010-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `coal_production` | Coal produced in the quarter (MSHA's tons, short tons) | short_ton | 98107 | 2010-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `employee_hours` | The hours the operator reports its employees worked in the quarter | count | 98108 | 2010-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
 
 ### `ncsi_oman_electricity_annual`
 
-What a row is: not yet written.
+One year's value of Oman's electricity production, distribution or connections by governorate, or production by source, from NCSI's Energy Statistics 2026 tables 11 and 12.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 126.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y; 2023 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from the saved bulletin; vintage is the PDF's Last-Modified.
 - **Source:** ncsi:energy_statistics National Centre for Statistics and Information (NCSI), Sultanate of Oman, Energy Statistics 2026 (Fifth Edition, data 2025), tables 11 and 12 (source: Public Services Regulatory Authority)
 - **Method note:** [`docs/methods/ncsi_oman_electricity_annual.md`](../methods/ncsi_oman_electricity_annual.md)
 - **Cite as:** National Centre for Statistics and Information, Oman (NCSI). Energy Statistics 2026 (Fifth Edition, data 2025), tables 11 and 12 (electricity). Via the Energy Research Warehouse (ERW), table `ncsi_oman_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ncsi:om:ad_dakhiliyah, ncsi:om:al_batinah_north, ncsi:om:al_batinah_south, ncsi:om:al_buraimi, ncsi:om:al_dhahirah, ncsi:om:al_wusta, ncsi:om:ash_sharqiyah_north, ncsi:om:ash_sharqiyah_south, ncsi:om:dhofar, ncsi:om:diesel, ncsi:om:gas, ncsi:om:musandam, ncsi:om:muscat, ncsi:om:other, ncsi:om:others, ncsi:om:solar, ncsi:om:total, ncsi:om:wind | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ncsi:om:<governorate, others or total; or source> | none | text | ncsi:om:ad_dakhiliyah, ncsi:om:al_batinah_north, ncsi:om:al_batinah_south, ncsi:om:al_buraimi, ncsi:om:al_dhahirah, ncsi:om:al_wusta, ncsi:om:ash_sharqiyah_north, ncsi:om:ash_sharqiyah_south, ncsi:om:dhofar, ncsi:om:diesel, ncsi:om:gas, ncsi:om:musandam, ncsi:om:muscat, ncsi:om:other, ncsi:om:others, ncsi:om:solar, ncsi:om:total, ncsi:om:wind | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 50973500.0; 122 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, count | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | OM | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 126 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Ad Dakhliyah, Connections (000), Ad Dakhliyah, Distribution (GWh), Ad Dakhliyah, Production (GWh); 42 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: OM on every row, whatever the governorate | none | text | OM | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 126 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: NCSI's row and column, not a pricing node | none | text | for example Ad Dakhliyah, Connections (000), Ad Dakhliyah, Distribution (GWh), Ad Dakhliyah, Production (GWh); 42 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ncsi:energy_statistics | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://api.ncsi.gov.om/uploads/pdfs/energy_statistics_bulletin_2026_1783504139.pdf | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T17:36:17Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-07-08T09:48:59Z | 0 |
-| `x_label` | not yet written |  | text | for example Ad Dakhliyah, Connections (000), Ad Dakhliyah, Distribution (GWh), Ad Dakhliyah, Production (GWh); 42 distinct | 0 |
-| `x_table` | not yet written |  | integer | 11, 12 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The PDF's Last-Modified (UTC) | none | utc time | 2026-07-08T09:48:59Z | 0 |
+| `x_label` | NCSI's row and column as printed, with the bulletin's unit (the same as node) | none | text | for example Ad Dakhliyah, Connections (000), Ad Dakhliyah, Distribution (GWh), Ad Dakhliyah, Production (GWh); 42 distinct | 0 |
+| `x_table` | The bulletin's table: 11 (by governorate) or 12 (by source) | none | integer | 11, 12 | 0 |
 
 Variables (4):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `connections` | the source's label: Ad Dakhliyah, Connections (000); Al Batinah North, Connections (000); Al Batinah South, Connections (000) | count | 36 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `distribution` | the source's label: Ad Dakhliyah, Distribution (GWh); Al Batinah North, Distribution (GWh); Al Batinah South, Distribution (GWh) | MWh | 36 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `production` | the source's label: Ad Dakhliyah, Production (GWh); Al Batinah North, Production (GWh); Al Batinah South, Production (GWh) | MWh | 36 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `production_by_source` | the source's label: Diesel (TWh); Gas (TWh); Other (TWh) | MWh | 18 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `connections` | Electricity connections in the governorate (table 11, from thousands) | count | 36 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `distribution` | Electricity distributed in the governorate in the year (table 11, from GWh) | MWh | 36 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `production` | Electricity production in the governorate in the year (table 11, from GWh) | MWh | 36 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `production_by_source` | Electricity production from the source in the year (table 12, from TWh to one decimal) | MWh | 18 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `nhc_hurdat2_track_points`
 
-What a row is: not yet written.
+One best-track fix (six-hourly, or a landfall or peak between) of one tropical or subtropical cyclone in the Atlantic or the Northeast and North Central Pacific from 2000, from NOAA's HURDAT2.
 
 Shape: events. Keys: `event_id`. License: public; tier: source. Rows read on 2026-11-20: 27812.
 
+- **Time:** event_date is the fix's UTC day; x_time_utc its UTC time (HHMM).
+- **Revisions:** Rewritten whole as one snapshot by each run from the two HURDAT2 files; vintage is each file's Last-Modified.
 - **Source:** nhc:hurdat2 NOAA National Hurricane Center, HURDAT2 (the best track data) (https://www.nhc.noaa.gov/data/#hurdat)
 - **Method note:** [`docs/methods/nhc_hurdat2_track_points.md`](../methods/nhc_hurdat2_track_points.md)
 - **Cite as:** NOAA National Weather Service, National Hurricane Center. HURDAT2: best track data, Atlantic and Northeast and North Central Pacific. Via the Energy Research Warehouse (ERW), table `nhc_hurdat2_track_points`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `event_id` | The identifier of the event, as namespace:native_id or a stable hash the connector documents | none | text | for example nhc:AL012000:200006071800, nhc:AL012000:200006080000, nhc:AL012000:200006080600; more than 5000 distinct | 0 |
+| `event_id` | The identifier of the event, as namespace:native_id or a stable hash the connector documents. Here: nhc:<storm id>:<YYYYMMDDHHMM> | none | text | for example nhc:AL012000:200006071800, nhc:AL012000:200006080000, nhc:AL012000:200006080600; more than 5000 distinct | 0 |
 | `event_date` | The date the event happened or was announced (each table's file says which) | none | date | 2000-05-22 to 2025-11-01; 3686 distinct | 0 |
-| `event_type` | What kind of event the row is (ppa, interconnection_request, filing, announcement, acquisition, financing and others) | none | text | disturbance, extratropical, hurricane, low, subtropical_depression, subtropical_storm, tropical_depression, tropical_storm, wave | 0 |
-| `parties` | The parties to the event, as the publisher names them, separated by semicolons | none | text | NHC | 0 |
+| `event_type` | What kind of event the row is (ppa, interconnection_request, filing, announcement, acquisition, financing and others). Here: The system's status at the fix (tropical storm, hurricane and others) | none | text | disturbance, extratropical, hurricane, low, subtropical_depression, subtropical_storm, tropical_depression, tropical_storm, wave | 0 |
+| `parties` | The parties to the event, as the publisher names them, separated by semicolons. Here: NHC on every row | none | text | NHC | 0 |
 | `entity_ids` | The entity_id values of the things involved, separated by semicolons | none | empty | no cell holds a value | 27812 |
 | `mw` | The capacity involved, in megawatts | MW | empty | no cell holds a value | 27812 |
 | `price` | The price, in the row's currency per MWh unless the table's file says otherwise | the row's currency per MWh, unless the table's file says otherwise | empty | no cell holds a value | 27812 |
 | `currency` | The currency of the price, as an ISO 4217 code (USD) | none | empty | no cell holds a value | 27812 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | empty | no cell holds a value | 27812 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 27812 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | nhc:hurdat2 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt, https://www.nhc.noaa.gov/data/hurdat/hurdat2-nepac-1949-2025-092926.txt | 0 |
-| `x_storm_id` | not yet written |  | text | for example AL012000, AL012001, AL012002; 973 distinct | 0 |
-| `x_storm_name` | not yet written |  | text | for example ADOLPH, ADRIAN, AGATHA; 341 distinct | 0 |
-| `x_basin` | not yet written |  | text | atlantic, pacific | 0 |
-| `x_time_utc` | not yet written |  | integer | 0 to 2330; 126 distinct | 0 |
-| `x_record` | not yet written |  | text | C, G, I, L, P, R, S, T, W | 27230 |
-| `x_landfall` | not yet written |  | integer | 0, 1 | 0 |
-| `x_lat` | not yet written |  | number | 0.4 to 70.7; 585 distinct | 0 |
-| `x_lon` | not yet written |  | number | -180.0 to 179.9; 1923 distinct | 0 |
-| `x_max_wind_kt` | not yet written |  | integer | 10 to 185; 34 distinct | 0 |
-| `x_min_pressure_mb` | not yet written |  | integer | 872 to 1024; 129 distinct | 41 |
+| `x_storm_id` | The storm's ATCF id (basin, number, season) | none | text | for example AL012000, AL012001, AL012002; 973 distinct | 0 |
+| `x_storm_name` | The storm's name as the file writes it (UNNAMED for some) | none | text | for example ADOLPH, ADRIAN, AGATHA; 341 distinct | 0 |
+| `x_basin` | The basin: atlantic or pacific | none | text | atlantic, pacific | 0 |
+| `x_time_utc` | The fix's UTC time, HHMM (0000, 0600, 1200, 1800, or another hour for a record the file marks) | none | integer | 0 to 2330; 126 distinct | 0 |
+| `x_record` | The file's record identifier: L a landfall, I an intensity peak, P a minimum pressure, others as the file writes them | none | text | C, G, I, L, P, R, S, T, W | 27230: The fix carries no record identifier |
+| `x_landfall` | 1 where x_record is L (a landfall), else 0 | none | integer | 0, 1 | 0 |
+| `x_lat` | The fix's latitude, decimal degrees, north positive | degree | number | 0.4 to 70.7; 585 distinct | 0 |
+| `x_lon` | The fix's longitude, decimal degrees, east positive | degree | number | -180.0 to 179.9; 1923 distinct | 0 |
+| `x_max_wind_kt` | The maximum sustained wind | kt | integer | 10 to 185; 34 distinct | 0 |
+| `x_min_pressure_mb` | The minimum central pressure | mb | integer | 872 to 1024; 129 distinct | 41: The file writes -999 (no pressure given) |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T20:09:44Z, 2026-10-23T20:09:46Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-30T18:37:36Z, 2026-09-30T18:37:37Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The basin file's Last-Modified (UTC) | none | utc time | 2026-09-30T18:37:36Z, 2026-09-30T18:37:37Z | 0 |
+
+Waiting for a second look: x_record: the record identifiers C, G, R, S, T and W are not defined in the connector or the method note (L, I and P are)..
 
 ### `nlr_atb_electricity_costs`
 
-What a row is: not yet written.
+One technology case's value of one cost or performance measure (capital cost, O&M, fuel, capacity factor, LCOE) for one projection year, from the 2025 Electricity Annual Technology Baseline of the National Laboratory of the Rockies (formerly NREL).
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 95000.
 
+- **Time:** ts_utc is the projection year's 1 January at 00:00:00Z; freq P1Y; 2023 to 2060.
+- **Revisions:** Rewritten whole as one snapshot by each run from the ATB's parquet file; vintage is the file's Last-Modified.
 - **Source:** nlr:atb_electricity National Laboratory of the Rockies (NLR, formerly NREL), 2025 Electricity Annual Technology Baseline (ATB) v1.0.0 (https://atb.nrel.gov/electricity/)
 - **Method note:** [`docs/methods/nlr_atb_electricity_costs.md`](../methods/nlr_atb_electricity_costs.md)
 - **Cite as:** National Laboratory of the Rockies (NLR, formerly NREL). Electricity Annual Technology Baseline (ATB), flat file. Via the Energy Research Warehouse (ERW), table `nlr_atb_electricity_costs`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example nlr_atb_2025:biopower:dedicated:biopower:utility:advanced, nlr_atb_2025:biopower:dedicated:biopower:utility:conservative, nlr_atb_2025:biopower:dedicated:biopower:utility:moderate; 547 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: nlr_atb_2025:<technology>:<detail>:<scenario>, lower case | none | text | for example nlr_atb_2025:biopower:dedicated:biopower:utility:advanced, nlr_atb_2025:biopower:dedicated:biopower:utility:conservative, nlr_atb_2025:biopower:dedicated:biopower:utility:moderate; 547 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T00:00:00Z to 2060-01-01T00:00:00Z; 38 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.1169815322192364 to 24600.93062840958; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | USD/MWh, USD/kW, USD/kW-year, ratio | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 95000 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Biopower - Dedicated, CSP - Class 2, CSP - Class 3; 183 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US on every row | none | text | US | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 95000 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The ATB's display name, not a pricing node | none | text | for example Biopower - Dedicated, CSP - Class 2, CSP - Class 3; 183 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | nlr:atb_electricity | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/parquet/2025/v1.0.0/ATBe.parquet | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-21T17:03:29Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-01T22:22:25Z | 0 |
-| `x_technology` | not yet written |  | text | Biopower, CSP, Coal_FE, Coal_Retrofits, CommPV, Commercial Battery Storage, DistributedWind, Geothermal, Hydropower, LandbasedWind, NaturalGas_FE, NaturalGas_Retrofits, Nuclear, OffShoreWind, Pumped Storage Hydropower, ResPV, Residential Battery Storage, Utility-Scale Battery Storage, Utility-Scale PV-Plus-Battery, UtilityPV | 0 |
-| `x_techdetail` | not yet written |  | text | for example 10Hr Battery Storage, 1Hr Battery Storage, 2Hr Battery Storage; 124 distinct | 456 |
-| `x_techdetail2` | not yet written |  | text | for example 90%-CCS, 95%-CCS, 99%-CCS; 59 distinct | 0 |
-| `x_resourcedetail` | not yet written |  | text | for example Class1, Class10, Class11; 39 distinct | 4104 |
-| `x_scale` | not yet written |  | text | Commercial, Residential, Utility | 0 |
-| `x_scenario` | not yet written |  | text | Advanced, Conservative, Moderate | 0 |
-| `x_display_name` | not yet written |  | text | for example Biopower - Dedicated, CSP - Class 2, CSP - Class 3; 183 distinct | 0 |
-| `x_default` | not yet written |  | integer | 0, 1 | 0 |
-| `x_maturity` | not yet written |  | text | N, Y | 0 |
-| `x_case` | not yet written |  | text | R&D | 0 |
-| `x_crp_years` | not yet written |  | integer | 30 | 0 |
-| `x_dollar_year` | not yet written |  | integer | 2023 | 0 |
-| `x_atb_version` | not yet written |  | text | 2025 v1.0.0 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The parquet file's Last-Modified (UTC) | none | utc time | 2026-09-01T22:22:25Z | 0 |
+| `x_technology` | The ATB's technology (UtilityPV, LandbasedWind, NaturalGas_FE, Utility-Scale Battery Storage and others) (the source's name: technology) | none | text | Biopower, CSP, Coal_FE, Coal_Retrofits, CommPV, Commercial Battery Storage, DistributedWind, Geothermal, Hydropower, LandbasedWind, NaturalGas_FE, NaturalGas_Retrofits, Nuclear, OffShoreWind, Pumped Storage Hydropower, ResPV, Residential Battery Storage, Utility-Scale Battery Storage, Utility-Scale PV-Plus-Battery, UtilityPV | 0 |
+| `x_techdetail` | The ATB's technology detail (a class, a duration, a configuration) (the source's name: techdetail) | none | text | for example 10Hr Battery Storage, 1Hr Battery Storage, 2Hr Battery Storage; 124 distinct | 456: The ATB gives no detail |
+| `x_techdetail2` | The ATB's second technology detail (a carbon capture share, a technology name) (the source's name: techdetail2) | none | text | for example 90%-CCS, 95%-CCS, 99%-CCS; 59 distinct | 0 |
+| `x_resourcedetail` | The ATB's resource detail (a resource class) (the source's name: resourcedetail) | none | text | for example Class1, Class10, Class11; 39 distinct | 4104: The ATB gives no resource detail |
+| `x_scale` | The ATB's scale: Utility, Commercial or Residential (the source's name: scale) | none | text | Commercial, Residential, Utility | 0 |
+| `x_scenario` | The ATB's scenario: Advanced, Moderate or Conservative (the source's name: scenario) | none | text | Advanced, Conservative, Moderate | 0 |
+| `x_display_name` | The ATB's display name of the technology case (the source's name: display_name) | none | text | for example Biopower - Dedicated, CSP - Class 2, CSP - Class 3; 183 distinct | 0 |
+| `x_default` | The ATB's default field, as published (1 or 0) (the source's name: default) | none | integer | 0, 1 | 0 |
+| `x_maturity` | The ATB's maturity field, as published (Y or N) (the source's name: maturity) | none | text | N, Y | 0 |
+| `x_case` | The ATB's cost case: R&D (no tax credits), the default view | none | text | R&D | 0 |
+| `x_crp_years` | The cost recovery period, years (30, the default view) | year | integer | 30 | 0 |
+| `x_dollar_year` | The dollar year of the costs (2023) | none | integer | 2023 | 0 |
+| `x_atb_version` | The ATB edition and version (2025 v1.0.0) | none | text | 2025 v1.0.0 | 0 |
 
 Variables (7):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity_factor` |  | ratio | 14496 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-| `capex` |  | USD/kW | 19844 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-| `fixed_om` |  | USD/kW-year | 20528 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-| `fuel` |  | USD/MWh | 393 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-| `lcoe` |  | USD/MWh | 14496 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-| `occ` |  | USD/kW | 19844 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-| `variable_om` |  | USD/MWh | 5399 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `capacity_factor` | Capacity factor | ratio | 14496 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `capex` | Capital expenditure, USD per kW (2023 dollars) | USD/kW | 19844 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `fixed_om` | Fixed operation and maintenance cost, USD per kW-year | USD/kW-year | 20528 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `fuel` | Fuel cost, USD per MWh | USD/MWh | 393 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `lcoe` | Levelized cost of energy, USD per MWh (R&D case, 30-year cost recovery period) | USD/MWh | 14496 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `occ` | Overnight capital cost, USD per kW | USD/kW | 19844 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+| `variable_om` | Variable operation and maintenance cost, USD per MWh | USD/MWh | 5399 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
+
+Waiting for a second look: x_default (the ATB's default field, 1 or 0) and x_maturity (the ATB's maturity field, Y or N): what each marks is not written in the connector, the method note or the header..
 
 ### `ntd_transit_energy_annual`
 
-What a row is: not yet written.
+One transit agency's fuel or energy used by one mode and type of service in one report year, from the National Transit Database.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 10161.
 
+- **Time:** ts_utc is the report year's first day at 00:00:00Z; freq P1Y; 2022 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from the FTA's CSV; vintage is the file's Last-Modified.
 - **Source:** fta:ntd_fuel_energy Federal Transit Administration, 2022 - 2025 NTD Annual Data - Fuel and Energy (DOT DataHub 8ehq-7his) (https://data.transportation.gov/d/8ehq-7his)
 - **Method note:** [`docs/methods/ntd_transit_energy_annual.md`](../methods/ntd_transit_energy_annual.md)
 - **Cite as:** U.S. Department of Transportation, Federal Transit Administration (FTA). 2022 - 2025 NTD Annual Data - Fuel and Energy. Via the Energy Research Warehouse (ERW), table `ntd_transit_energy_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example ntd_mode:00001:DR:PT, ntd_mode:00001:DR:TX, ntd_mode:00001:FB:DO; 1425 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ntd_mode:<NTD ID>:<mode>:<type of service> | none | text | for example ntd_mode:00001:DR:PT, ntd_mode:00001:DR:TX, ntd_mode:00001:FB:DO; 1425 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 28389998.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, gal, t | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 51 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 10161 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Academy Lines, Inc., dba: Academy: Commuter Bus (DO), Academy Lines, Inc.: Commuter Bus (DO), Access Services: Demand Response (PT); 1751 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state of the agency's headquarters> | none | text | for example US-AK, US-AL, US-AR; 51 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 10161 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The agency, mode and type of service as the FTA names them, not a pricing node | none | text | for example Academy Lines, Inc., dba: Academy: Commuter Bus (DO), Academy Lines, Inc.: Commuter Bus (DO), Access Services: Demand Response (PT); 1751 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | fta:ntd_fuel_energy | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://data.transportation.gov/api/views/8ehq-7his/rows.csv?accessType=DOWNLOAD | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T01:54:08Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-14T15:08:39Z | 0 |
-| `x_ntd_id` | not yet written |  | integer | 1 to 99425; 553 distinct | 0 |
-| `x_agency` | not yet written |  | text | for example Academy Lines, Inc., Academy Lines, Inc., dba: Academy, Access Services; 696 distinct | 0 |
-| `x_city` | not yet written |  | text | for example Akron, Albany, Albuquerque; 425 distinct | 16 |
-| `x_mode` | not yet written |  | text | AR, CB, CC, CR, DR, FB, HR, IP, LR, MB, MG, PB, RB, SR, TB, TR, VP, YR | 0 |
-| `x_tos` | not yet written |  | text | DO, PT, TN, TX | 0 |
-| `x_uza` | not yet written |  | text | for example Akron, OH, Albany, GA, Albany--Schenectady, NY; 302 distinct | 0 |
-| `x_mode_voms` | not yet written |  | integer | 0 to 5489; 466 distinct | 7 |
-| `x_reporter_type` | not yet written |  | text | Full Reporter, Reduced Reporter | 0 |
-| `x_questionable` | not yet written |  | empty | no cell holds a value | 10161 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-10-14T15:08:39Z | 0 |
+| `x_ntd_id` | The agency's NTD ID (the source's name: NTD ID) | none | integer | 1 to 99425; 553 distinct | 0 |
+| `x_agency` | The agency's name in the report year (it can differ between years) (the source's name: Agency) | none | text | for example Academy Lines, Inc., Academy Lines, Inc., dba: Academy, Access Services; 696 distinct | 0 |
+| `x_city` | The agency's city (the source's name: City) | none | text | for example Akron, Albany, Albuquerque; 425 distinct | 16: The FTA gives no city (four agencies) |
+| `x_mode` | The FTA's mode code (MB, DR, CB, VP and others; the mode's name is in node) (the source's name: Mode) | none | text | AR, CB, CC, CR, DR, FB, HR, IP, LR, MB, MG, PB, RB, SR, TB, TR, VP, YR | 0 |
+| `x_tos` | The type of service: DO directly operated, PT purchased transportation, and the FTA's other codes (the source's name: TOS) | none | text | DO, PT, TN, TX | 0 |
+| `x_uza` | The urbanized area (the source's name: UZA Name) | none | text | for example Akron, OH, Albany, GA, Albany--Schenectady, NY; 302 distinct | 0 |
+| `x_mode_voms` | Vehicles operated in maximum service in the mode (the source's name: Mode VOMS) | count | integer | 0 to 5489; 466 distinct | 7: The FTA leaves it blank |
+| `x_reporter_type` | The agency's reporter type: Full Reporter or Reduced Reporter (the source's name: Reporter Type) | none | text | Full Reporter, Reduced Reporter | 0 |
+| `x_questionable` | yes where the FTA marks the figure Questionable | none | empty | no cell holds a value | 10161: Not marked Questionable (no row is marked in this run) |
 
 Variables (9):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `biodiesel` |  | gal | 571 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `cng_gal_equivalent` |  | gal | 832 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `diesel` |  | gal | 2236 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `electric_battery` |  | MWh | 3000 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `electric_propulsion` |  | MWh | 359 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `gasoline` |  | gal | 2862 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `hydrogen` |  | t | 43 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `lpg_gal_equivalent` |  | gal | 222 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `other_fuel` |  | gal | 36 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `biodiesel` | Biodiesel used in the year | gal | 571 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cng_gal_equivalent` | Compressed natural gas used, gallon equivalents as the FTA reports them | gal | 832 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `diesel` | Diesel used in the year | gal | 2236 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electric_battery` | Electric battery energy used (the FTA's kWh / 1,000) | MWh | 3000 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electric_propulsion` | Electric propulsion energy used (the FTA's kWh / 1,000) | MWh | 359 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `gasoline` | Gasoline used in the year | gal | 2862 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `hydrogen` | Hydrogen used (the FTA's kg / 1,000) | t | 43 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `lpg_gal_equivalent` | Liquefied petroleum gas used, gallon equivalents as the FTA reports them | gal | 222 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `other_fuel` | Other fuel used in the year | gal | 36 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+
+Waiting for a second look: x_tos: the type-of-service codes TN and TX are not defined in the connector or the method note (DO and PT are)..
 
 ### `nve_norway_reservoirs_weekly`
 
-What a row is: not yet written.
+One Norwegian area's (the country, a price area or a water region) hydropower reservoir filling, stored energy or capacity in one week, from NVE's reservoir statistics.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 44793.
 
+- **Time:** ts_utc is the date NVE gives the week (its last day) at 00:00:00Z: a stock at that date; freq P1W.
+- **Revisions:** Rewritten whole as one snapshot by each run from NVE's one answer; vintage is not filled.
 - **Source:** nve:magasinstatistikk NVE, reservoir statistics (magasinstatistikk) (https://api.nve.no/doc/magasinstatistikk/)
 - **Method note:** [`docs/methods/nve_norway_reservoirs_weekly.md`](../methods/nve_norway_reservoirs_weekly.md)
 - **Cite as:** Norwegian Water Resources and Energy Directorate (NVE). Reservoir statistics (magasinstatistikk): filling share, stored energy and capacity a week. Via the Energy Research Warehouse (ERW), table `nve_norway_reservoirs_weekly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | nve:no:no, nve:no:no1, nve:no:no2, nve:no:no3, nve:no:no4, nve:no:no5, nve:no:region_1, nve:no:region_2, nve:no:region_3 | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: nve:no:<area>: no (the country), no1 to no5 (price areas), region_1 to region_3 (water regions) | none | text | nve:no:no, nve:no:no1, nve:no:no2, nve:no:no3, nve:no:no4, nve:no:no5, nve:no:region_1, nve:no:region_2, nve:no:region_3 | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1995-01-08T00:00:00Z to 2026-10-18T00:00:00Z; 1659 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 5.165346 to 87437580.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, pct | 0 |
 | `freq` | How long the interval of the row is | none | text | P1W | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | NO | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 44793 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example EL 1, 1995-W01, EL 1, 1995-W02, EL 1, 1995-W03; more than 5000 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: NO on every row, whatever the area | none | text | NO | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 44793 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: NVE's area type and number with the ISO week, not a pricing node | none | text | for example EL 1, 1995-W01, EL 1, 1995-W02, EL 1, 1995-W03; more than 5000 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | nve:magasinstatistikk | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://biapi.nve.no/magasinstatistikk/api/Magasinstatistikk/HentOffentligData | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T17:57:48Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 44793 |
-| `x_iso_week` | not yet written |  | text | for example 1995-W01, 1995-W02, 1995-W03; 1659 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 44793 |
+| `x_iso_week` | The ISO week (YYYY-Www) | none | text | for example 1995-W01, 1995-W02, 1995-W03; 1659 distinct | 0 |
 
 Variables (3):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity` |  | MWh | 14931 | 1995-01-08T00:00:00Z | 2026-10-18T00:00:00Z |
-| `filling_share` |  | pct | 14931 | 1995-01-08T00:00:00Z | 2026-10-18T00:00:00Z |
-| `stored_energy` |  | MWh | 14931 | 1995-01-08T00:00:00Z | 2026-10-18T00:00:00Z |
+| `capacity` | Reservoir capacity in energy (from TWh) | MWh | 14931 | 1995-01-08T00:00:00Z | 2026-10-18T00:00:00Z |
+| `filling_share` | Reservoir filling, percent of capacity, at the week's date | pct | 14931 | 1995-01-08T00:00:00Z | 2026-10-18T00:00:00Z |
+| `stored_energy` | Energy stored in the reservoirs at the week's date (from TWh) | MWh | 14931 | 1995-01-08T00:00:00Z | 2026-10-18T00:00:00Z |
 
 ### `ons_brazil_balance_hourly`
 
-What a row is: not yet written.
+One Brazilian subsystem's (or the national interconnected system's) generation by source, load or net interchange in one hour, from ONS's energy balance.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1790640.
 
+- **Time:** ts_utc is the hour's start in UTC, from Brasilia time (UTC-3) as ONS prints it; freq PT1H.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's hours replace the same hours (ONS revises its data) and older ones are kept; vintage is each yearly file's Last-Modified.
 - **Source:** ons:balanco_energia_subsistema ONS, open data, Balanco de Energia nos Subsistemas (hourly) (https://dados.ons.org.br/dataset/balanco-energia-subsistema)
 - **Method note:** [`docs/methods/ons_brazil_balance_hourly.md`](../methods/ons_brazil_balance_hourly.md)
 - **Cite as:** Operador Nacional do Sistema Eletrico (ONS). Dados Abertos ONS, Balanco de Energia nos Subsistemas (hourly). Via the Energy Research Warehouse (ERW), table `ons_brazil_balance_hourly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ons:N, ons:NE, ons:S, ons:SE, ons:SIN | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ons:<subsystem>: N, NE, S, SE, or SIN (the national interconnected system) | none | text | ons:N, ons:NE, ons:S, ons:SE, ons:SIN | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2020-01-01T03:00:00Z to 2026-10-23T02:00:00Z; more than 5000 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -16172.03099999 to 106148.66; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW | 0 |
 | `freq` | How long the interval of the row is | none | text | PT1H | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | BR | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1790640 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | NORDESTE, NORTE, SISTEMA INTERLIGADO NACIONAL, SUDESTE/CENTRO-OESTE, SUL | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: BR on every row | none | text | BR | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1790640 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: ONS's subsystem name in Portuguese, not a pricing node | none | text | NORDESTE, NORTE, SISTEMA INTERLIGADO NACIONAL, SUDESTE/CENTRO-OESTE, SUL | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ons:balanco_energia_subsistema | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2020.csv, https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2021.csv, https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2022.csv, https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2023.csv, https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2024.csv, https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2025.csv, https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2026.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T03:25:26Z, 2026-10-24T03:25:27Z, 2026-10-24T03:25:28Z, 2026-10-24T03:25:29Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-10-20T14:55:51Z, 2024-10-20T14:56:38Z, 2024-10-20T14:57:21Z, 2025-07-28T13:30:26Z, 2025-07-28T13:31:29Z, 2026-01-31T22:01:09Z, 2026-10-23T22:00:22Z | 0 |
-| `x_brasilia_hour` | not yet written |  | text | for example 2020-01-01 00:00:00, 2020-01-01 01:00:00, 2020-01-01 02:00:00; more than 5000 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The yearly file's Last-Modified (UTC) | none | utc time | 2024-10-20T14:55:51Z, 2024-10-20T14:56:38Z, 2024-10-20T14:57:21Z, 2025-07-28T13:30:26Z, 2025-07-28T13:31:29Z, 2026-01-31T22:01:09Z, 2026-10-23T22:00:22Z | 0 |
+| `x_brasilia_hour` | ONS's stamp of the hour as printed, Brasilia time (the source's name: din_instante) | none | text | for example 2020-01-01 00:00:00, 2020-01-01 01:00:00, 2020-01-01 02:00:00; more than 5000 distinct | 0 |
 
 Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `hydro` |  | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
-| `load` |  | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
-| `net_interchange` |  | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
-| `solar` |  | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
-| `thermal` |  | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
-| `wind` |  | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
+| `hydro` | Hydro generation, the hour's mean (ONS's MWmed) | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
+| `load` | Load, the hour's mean | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
+| `net_interchange` | ONS's net interchange, positive an export (it can differ from generation minus load) | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
+| `solar` | Solar generation, the hour's mean | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
+| `thermal` | Thermal generation, the hour's mean | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
+| `wind` | Wind generation, the hour's mean | MW | 298440 | 2020-01-01T03:00:00Z | 2026-10-23T02:00:00Z |
 
 ### `owid_ember_electricity_annual`
 
-What a row is: not yet written.
+One country's or region's electricity demand or power sector greenhouse gas emissions in one year, the Ember columns of Our World in Data's energy dataset.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 12406.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's years replace the same keys and older ones are kept; vintage is the file's Last-Modified.
 - **Source:** owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026) (https://ourworldindata.org/energy)
 - **Method note:** [`docs/methods/owid_ember_electricity_annual.md`](../methods/owid_ember_electricity_annual.md)
 - **Cite as:** Ember; Our World in Data. Energy dataset (owid_energy), Ember's electricity demand and emissions columns; Yearly Electricity Data and Yearly Electricity Data Europe (through Our World in Data). Via the Energy Research Warehouse (ERW), table `owid_ember_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example owid_energy:ABW, owid_energy:AFG, owid_energy:AGO; 239 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: owid_energy:<ISO alpha-3>, or owid_energy:<region or income group in snake case> | none | text | for example owid_energy:ABW, owid_energy:AFG, owid_energy:AGO; 239 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z; 36 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 31772350000.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, tCO2e | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | empty | no cell holds a value | 12406 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 12406 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example ASEAN (Ember), Afghanistan, Africa; 239 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 12406 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 12406 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The country's or region's name, not a pricing node | none | text | for example ASEAN (Ember), Afghanistan, Africa; 239 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | owid:energy | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T23:07:14Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-30T14:42:02Z | 0 |
-| `x_iso_code` | not yet written |  | text | for example ABW, AFG, AGO; 214 distinct | 1302 |
-| `x_owid_column` | not yet written |  | text | electricity_demand_twh, electricity_emissions_mtco2eq | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-09-30T14:42:02Z | 0 |
+| `x_iso_code` | The country's ISO alpha-3 code | none | text | for example ABW, AFG, AGO; 214 distinct | 1302: Empty on regions and income groups |
+| `x_owid_column` | Our World in Data's column the value is read from (electricity_demand_twh, electricity_emissions_mtco2eq) | none | text | electricity_demand_twh, electricity_emissions_mtco2eq | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `electricity_demand` |  | MWh | 6378 | 1990-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `electricity_emissions` |  | tCO2e | 6028 | 2000-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electricity_demand` | Electricity demand in the year (Ember via Our World in Data; TWh times 1,000,000) | MWh | 6378 | 1990-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electricity_emissions` | The power sector's greenhouse gas emissions in the year, CO2 equivalent (million tonnes times 1,000,000) | tCO2e | 6028 | 2000-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `ree_spain_balance_monthly`
 
-What a row is: not yet written.
+One month's value of one series of Spain's electrical energy balance (generation by technology, storage, exchanges, demand at busbars), from Red Electrica's REData.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1890.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2020-01.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's months replace the same months and older ones are kept; vintage is not filled.
 - **Source:** ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico (https://www.ree.es/en/datos/balance)
 - **Method note:** [`docs/methods/ree_spain_balance_monthly.md`](../methods/ree_spain_balance_monthly.md)
 - **Cite as:** Red Electrica (REE). REData API, electrical energy balance (balance-electrico), a month. Via the Energy Research Warehouse (ERW), table `ree_spain_balance_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ree:ES | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ree:ES on every row | none | text | ree:ES | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2020-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 81 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -2876662.709 to 25259616.550000016; 1873 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | ES | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1890 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Spain | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: ES on every row | none | text | ES | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1890 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Spain on every row, not a pricing node | none | text | Spain | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ree:redata_balance_electrico | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2020-01-01T00:00&end_date=2020-12-31T23:59&time_trunc=month, https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2021-01-01T00:00&end_date=2021-12-31T23:59&time_trunc=month, https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2022-01-01T00:00&end_date=2022-12-31T23:59&time_trunc=month, https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2023-01-01T00:00&end_date=2023-12-31T23:59&time_trunc=month, https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2024-01-01T00:00&end_date=2024-12-31T23:59&time_trunc=month, https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2025-01-01T00:00&end_date=2025-12-31T23:59&time_trunc=month, https://apidatos.ree.es/en/datos/balance/balance-electrico?start_date=2026-01-01T00:00&end_date=2026-12-31T23:59&time_trunc=month | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T03:18:21Z, 2026-10-24T03:18:54Z, 2026-10-24T03:19:23Z, 2026-10-24T03:19:46Z, 2026-10-24T03:20:09Z, 2026-10-24T03:20:34Z, 2026-10-24T03:21:03Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 1890 |
-| `x_group` | not yet written |  | text | Almacenamiento, Demand, Non-renewable, Renewable | 0 |
-| `x_series_id` | not yet written |  | integer | 10288, 10289, 10290, 10291, 10292, 10293, 10294, 10295, 10297, 10298, 10299, 10344, 10483, 1445, 1446, 1450, 1451, 1454, 1455, 1458, 1459, 1472, 1474, 2180, 2181 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1890 |
+| `x_group` | REE's group of the series: Renewable, Non-renewable, Almacenamiento (storage) or Demand (the source's name: type) | none | text | Almacenamiento, Demand, Non-renewable, Renewable | 0 |
+| `x_series_id` | REE's id of the series (the source's name: id) | none | integer | 10288, 10289, 10290, 10291, 10292, 10293, 10294, 10295, 10297, 10298, 10299, 10344, 10483, 1445, 1446, 1450, 1451, 1454, 1455, 1458, 1459, 1472, 1474, 2180, 2181 | 0 |
 
 Variables (25):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `battery_charging` |  | MWh | 45 | 2023-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `battery_delivery` |  | MWh | 45 | 2023-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `coal` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `cogeneration` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `combined_cycle` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `cross_border_exchange_balance` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `demand_at_busbars` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `diesel_engines` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `fuel_gas` |  | MWh | 18 | 2020-03-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `gas_turbine` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `hydro` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `hydroeolian` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `non_renewable_generation` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `non_renewable_waste` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `nuclear` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `other_renewables` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `pumping_consumption` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `pumping_turbine` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `renewable_generation` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `renewable_waste` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `solar_photovoltaic` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `steam_turbine` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `storage_balance` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `thermal_solar` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `wind` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `battery_charging` | Battery charging (negative, as REE gives it) | MWh | 45 | 2023-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `battery_delivery` | Battery delivery | MWh | 45 | 2023-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `coal` | Coal generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `cogeneration` | Cogeneration | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `combined_cycle` | Combined cycle generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `cross_border_exchange_balance` | Cross-border exchange balance (a net export negative) | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `demand_at_busbars` | Demand at busbars | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `diesel_engines` | Diesel engine generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `fuel_gas` | Fuel and gas generation | MWh | 18 | 2020-03-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `gas_turbine` | Gas turbine generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `hydro` | Hydro generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `hydroeolian` | Hydro-wind generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `non_renewable_generation` | Non-renewable generation, REE's subtotal | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `non_renewable_waste` | Non-renewable waste generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `nuclear` | Nuclear generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `other_renewables` | Other renewable generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `pumping_consumption` | Pumping consumption (negative, as REE gives it) | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `pumping_turbine` | Pumped storage turbine generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `renewable_generation` | Renewable generation, REE's subtotal | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `renewable_waste` | Renewable waste generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `solar_photovoltaic` | Solar photovoltaic generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `steam_turbine` | Steam turbine generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `storage_balance` | Storage balance, REE's subtotal | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `thermal_solar` | Solar thermal generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `wind` | Wind generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `rrc_lease_production_monthly`
 
@@ -2853,1059 +2943,1113 @@ Variables (4):
 
 ### `rte_eco2mix_france_halfhourly`
 
-What a row is: not yet written.
+France's consumption, production from one source or net physical exchanges in one half hour, from RTE's eco2mix national files.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1448927.
 
+- **Time:** ts_utc is the half hour's start in UTC, from RTE's date and hour in French local time; freq PT30M.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's half hours replace the same keys and older ones are kept; vintage is each file's Last-Modified; x_nature says definitive or consolidated.
 - **Source:** rte:eco2mix_national RTE (Reseau de Transport d'Electricite), eco2mix, national definitive and consolidated files (https://www.rte-france.com/eco2mix/telecharger-les-indicateurs)
 - **Method note:** [`docs/methods/rte_eco2mix_france_halfhourly.md`](../methods/rte_eco2mix_france_halfhourly.md)
 - **Cite as:** RTE (Reseau de Transport d'Electricite). eco2mix, national definitive and consolidated files (France, every half hour). Via the Energy Research Warehouse (ERW), table `rte_eco2mix_france_halfhourly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | rte_eco2mix:FR | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: rte_eco2mix:FR on every row | none | text | rte_eco2mix:FR | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2019-12-31T23:00:00Z to 2026-08-31T21:30:00Z; more than 5000 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -21063.0 to 90236.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW | 0 |
 | `freq` | How long the interval of the row is | none | text | PT30M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | FR | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1448927 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | France | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: FR on every row | none | text | FR | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1448927 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: France on every row, not a pricing node | none | text | France | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | rte:eco2mix_national | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_Annuel-Definitif_2020.zip, https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_Annuel-Definitif_2021.zip, https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_Annuel-Definitif_2022.zip, https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_Annuel-Definitif_2023.zip, https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_Annuel-Definitif_2024.zip, https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_Annuel-Definitif_2025.zip, https://eco2mix.rte-france.com/download/eco2mix/eCO2mix_RTE_En-cours-Consolide.zip | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T03:06:36Z, 2026-10-24T03:06:38Z, 2026-10-24T03:06:39Z, 2026-10-24T03:06:41Z, 2026-10-24T03:06:43Z, 2026-10-24T03:06:45Z, 2026-10-24T03:06:47Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2023-02-09T13:08:49Z, 2024-05-16T15:29:17Z, 2025-06-25T11:26:58Z, 2025-06-25T13:41:41Z, 2026-03-19T04:07:52Z, 2026-10-06T10:02:08Z, 2026-10-06T10:02:20Z | 0 |
-| `x_nature` | not yet written |  | text | Données consolidées, Données définitives | 0 |
-| `x_local_date` | not yet written |  | date | 2020-01-01 to 2026-08-31; 2435 distinct | 0 |
-| `x_local_hour` | not yet written |  | text | for example 00:00, 00:30, 01:00; 48 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2023-02-09T13:08:49Z, 2024-05-16T15:29:17Z, 2025-06-25T11:26:58Z, 2025-06-25T13:41:41Z, 2026-03-19T04:07:52Z, 2026-10-06T10:02:08Z, 2026-10-06T10:02:20Z | 0 |
+| `x_nature` | RTE's nature of the data: Donnees definitives (definitive) or Donnees consolidees (consolidated) | none | text | Données consolidées, Données définitives | 0 |
+| `x_local_date` | RTE's date in French local time | none | date | 2020-01-01 to 2026-08-31; 2435 distinct | 0 |
+| `x_local_hour` | RTE's hour in French local time (HH:MM) | none | text | for example 00:00, 00:30, 01:00; 48 distinct | 0 |
 
 Variables (13):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `bioenergy` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `coal` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `consumption` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `gas` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `hydro` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `nuclear` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `oil` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `physical_exchanges` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `pumping` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `solar` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `wind` |  | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
-| `wind_offshore` |  | MW | 81772 | 2021-12-31T23:30:00Z | 2026-08-31T21:30:00Z |
-| `wind_onshore` |  | MW | 81772 | 2021-12-31T23:30:00Z | 2026-08-31T21:30:00Z |
+| `bioenergy` | Production from bioenergy | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `coal` | Production from coal | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `consumption` | Consumption | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `gas` | Production from gas | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `hydro` | Production from hydro | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `nuclear` | Production from nuclear | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `oil` | Production from oil | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `physical_exchanges` | Net physical exchanges | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `pumping` | Pumping (negative) | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `solar` | Production from solar | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `wind` | Production from wind | MW | 116853 | 2019-12-31T23:00:00Z | 2026-08-31T21:30:00Z |
+| `wind_offshore` | Production from offshore wind (from 2022) | MW | 81772 | 2021-12-31T23:30:00Z | 2026-08-31T21:30:00Z |
+| `wind_onshore` | Production from onshore wind (from 2022) | MW | 81772 | 2021-12-31T23:30:00Z | 2026-08-31T21:30:00Z |
 
 ### `scb_sweden_electricity_monthly`
 
-What a row is: not yet written.
+One month's electricity supply in Sweden from one type of production (or imports, or the sum), from Statistics Sweden's table TAB1011 (the Swedish Energy Agency's statistics).
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 6059.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 1974-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from SCB's JSON-stat answer; vintage is SCB's updated time.
 - **Source:** scb:TAB1011 Swedish Energy Agency, via Statistics Sweden, table TAB1011 (https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__EN__EN0108/)
 - **Method note:** [`docs/methods/scb_sweden_electricity_monthly.md`](../methods/scb_sweden_electricity_monthly.md)
 - **Cite as:** Statistics Sweden (SCB). Table TAB1011: Electricity supply in Sweden by type of production, monthly. Via the Energy Research Warehouse (ERW), table `scb_sweden_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | scb:se | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: scb:se on every row | none | text | scb:se | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1974-01-01T00:00:00Z to 2026-08-01T00:00:00Z; 632 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 18923000.0; 3074 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | SE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 6059 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | - of which back pressure, industrial, - of which back-pressure, district heating work, - of which condensation, - of which gas turbine etc., conventional thermal power, net, hydro power (including pump power), net, import, nuclear power (condensation), net, solar power (on-grid), sum of supply, wind | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: SE on every row | none | text | SE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 6059 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: SCB's label as written, not a pricing node | none | text | - of which back pressure, industrial, - of which back-pressure, district heating work, - of which condensation, - of which gas turbine etc., conventional thermal power, net, hydro power (including pump power), net, import, nuclear power (condensation), net, solar power (on-grid), sum of supply, wind | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | scb:TAB1011 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://statistikdatabasen.scb.se/api/v2/tables/TAB1011 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T03:00:52Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-09T06:00:00Z | 0 |
-| `x_code` | not yet written |  | text | Gast, Imp, Karn, Kondens, Mottri, Mottrk, Solkraft, SumVarmeKraft, Tot, Vatten, Vind | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: SCB's updated time of the table (UTC) | none | utc time | 2026-10-09T06:00:00Z | 0 |
+| `x_code` | SCB's code of the type of production (Tot, Vatten, Vind, Karn and others) (the source's name: Prodslag) | none | text | Gast, Imp, Karn, Kondens, Mottri, Mottrk, Solkraft, SumVarmeKraft, Tot, Vatten, Vind | 0 |
 
 Variables (11):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `conventional_thermal_power` |  | MWh | 632 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `hydro_power` |  | MWh | 632 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `import` |  | MWh | 630 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `nuclear_power` |  | MWh | 629 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `of_which_back_pressure_district_heating_work` |  | MWh | 608 | 1976-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `of_which_back_pressure_industrial` |  | MWh | 608 | 1976-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `of_which_condensation` |  | MWh | 630 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `of_which_gas_turbine_etc` |  | MWh | 610 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `solar_power` |  | MWh | 92 | 2019-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `sum_of_supply` |  | MWh | 632 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `wind` |  | MWh | 356 | 1997-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `conventional_thermal_power` | Conventional thermal power, net (SumVarmeKraft) | MWh | 632 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `hydro_power` | Hydro power including pump power, net (Vatten) | MWh | 632 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `import` | Imports, including transit through Sweden from abroad (Imp) | MWh | 630 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `nuclear_power` | Nuclear power (condensation), net (Karn) | MWh | 629 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `of_which_back_pressure_district_heating_work` | Of which back pressure, district heating (Mottrk) | MWh | 608 | 1976-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `of_which_back_pressure_industrial` | Of which back pressure, industrial (Mottri) | MWh | 608 | 1976-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `of_which_condensation` | Of which condensation (Kondens) | MWh | 630 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `of_which_gas_turbine_etc` | Of which gas turbine and others (Gast) | MWh | 610 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `solar_power` | Solar power (Solkraft) | MWh | 92 | 2019-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `sum_of_supply` | Sum of supply (Tot) | MWh | 632 | 1974-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `wind` | Wind power (Vind) | MWh | 356 | 1997-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
 
 ### `scripps_co2_mlo_monthly`
 
-What a row is: not yet written.
+Atmospheric CO2 at Mauna Loa Observatory in one month, from the Scripps CO2 Program's in situ record.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1636.
 
-- **Source:** scripps:co2_mlo_monthly Scripps CO2 Program, monthly_in_situ_co2_mlo.csv,  (linked from (https://scrippsco2.ucsd.edu/data/primary-mauna-loa-co2-record/)
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 1958-03.
+- **Revisions:** Rewritten whole as one snapshot by each run from the Scripps file; vintage is the file's Last-Modified.
+- **Source:** scripps:co2_mlo_monthly Scripps CO2 Program, monthly_in_situ_co2_mlo.csv, https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv (linked from (https://scrippsco2.ucsd.edu/data/primary-mauna-loa-co2-record/)
 - **Method note:** [`docs/methods/scripps_co2_mlo_monthly.md`](../methods/scripps_co2_mlo_monthly.md)
 - **Cite as:** Scripps CO2 Program (Scripps Institution of Oceanography, UC San Diego). Primary Mauna Loa CO2 Record: monthly in situ CO2. Via the Energy Research Warehouse (ERW), table `scripps_co2_mlo_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | scripps:mlo | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: scripps:mlo on every row | none | text | scripps:mlo | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1958-03-01T00:00:00Z to 2026-09-01T00:00:00Z; 818 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 313.21 to 432.0; 1516 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | ppm | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | empty | no cell holds a value | 1636 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1636 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Mauna Loa Observatory | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1636 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1636 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Mauna Loa Observatory on every row, not a pricing node | none | text | Mauna Loa Observatory | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | scripps:co2_mlo_monthly | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T23:40:15Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-21T21:16:30Z | 0 |
-| `x_station` | not yet written |  | text | MKO, MLO | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's Last-Modified (UTC) | none | utc time | 2026-10-21T21:16:30Z | 0 |
+| `x_station` | The station measured: MLO (Mauna Loa), or MKO (Maunakea's summit) for the months after Mauna Loa's 2022 eruption | none | text | MKO, MLO | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `co2` |  | ppm | 818 | 1958-03-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `co2_seasonally_adjusted` |  | ppm | 818 | 1958-03-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `co2` | Monthly mean CO2 concentration, adjusted to the 15th of the month, ppm of dry air | ppm | 818 | 1958-03-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `co2_seasonally_adjusted` | Monthly mean CO2 concentration, seasonally adjusted, ppm of dry air | ppm | 818 | 1958-03-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `singstat_singapore_electricity`
 
-What a row is: not yet written.
+Singapore's monthly electricity generation (table M890831), or one row of its annual generation and consumption by sector (table M890841), from SingStat's Table Builder.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1009.
 
+- **Time:** ts_utc is the month's or the year's first day at 00:00:00Z; freq P1M (M890831) or P1Y (M890841).
+- **Revisions:** Rewritten whole as one snapshot by each run from SingStat's two tables; vintage is each table's dataLastUpdated.
 - **Source:** singstat:M890831_M890841 Singapore Department of Statistics, SingStat Table Builder (https://tablebuilder.singstat.gov.sg/table/TS/M890831)
 - **Method note:** [`docs/methods/singstat_singapore_electricity.md`](../methods/singstat_singapore_electricity.md)
 - **Cite as:** Singapore Department of Statistics (SingStat). Table Builder M890831 and M890841: electricity generation, monthly; generation and consumption, annual. Via the Energy Research Warehouse (ERW), table `singstat_singapore_electricity`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | singstat:sg | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: singstat:sg on every row | none | text | singstat:sg | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1975-01-01T00:00:00Z to 2026-06-01T00:00:00Z; 618 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 25900.0 to 60410400.0; 999 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
-| `freq` | How long the interval of the row is | none | text | P1M, P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | SG | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1009 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Accommodation And Food Services, Commerce And Service-Related, Construction, Electricity Consumption, Electricity Generation, Financial And Insurance Activities, Households, Industrial-Related, Information And Communications, Manufacturing, Other Commerce And Service-Related, Other Industrial-Related, Others, Professional, Scientific & Technical, Administration & Support Activities, Real Estate Activities, Transport-Related, Utilities, Wholesale And Retail Trade | 0 |
+| `freq` | How long the interval of the row is. Here: P1M for table M890831, P1Y for table M890841 | none | text | P1M, P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: SG on every row | none | text | SG | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1009 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The row as SingStat writes it, not a pricing node | none | text | Accommodation And Food Services, Commerce And Service-Related, Construction, Electricity Consumption, Electricity Generation, Financial And Insurance Activities, Households, Industrial-Related, Information And Communications, Manufacturing, Other Commerce And Service-Related, Other Industrial-Related, Others, Professional, Scientific & Technical, Administration & Support Activities, Real Estate Activities, Transport-Related, Utilities, Wholesale And Retail Trade | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | singstat:M890831_M890841 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://tablebuilder.singstat.gov.sg/api/table/tabledata/M890831, https://tablebuilder.singstat.gov.sg/api/table/tabledata/M890841 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T06:06:34Z, 2026-10-24T06:06:37Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-06-23T00:00:00Z, 2026-10-14T00:00:00Z | 0 |
-| `x_table` | not yet written |  | text | M890831, M890841 | 0 |
-| `x_series` | not yet written |  | text | 1, 2, 2.1, 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.2, 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.2.5, 2.2.6, 2.2.7, 2.3, 2.4, 2.5 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The table's dataLastUpdated, as a date at 00:00Z | none | utc time | 2026-06-23T00:00:00Z, 2026-10-14T00:00:00Z | 0 |
+| `x_table` | SingStat's table: M890831 (generation, monthly) or M890841 (generation and consumption, annual) | none | text | M890831, M890841 | 0 |
+| `x_series` | SingStat's series number of the row (1, 2, 2.1, 2.1.1 and so on: its place in the table's hierarchy) (the source's name: seriesNo) | none | text | 1, 2, 2.1, 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.2, 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.2.5, 2.2.6, 2.2.7, 2.3, 2.4, 2.5 | 0 |
 
 Variables (19):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `m890831_electricity_generation` |  | MWh | 618 | 1975-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `m890841_accommodation_and_food_services` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_commerce_and_service_related` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_construction` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_electricity_consumption` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_electricity_generation` |  | MWh | 51 | 1975-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `m890841_financial_and_insurance_activities` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_households` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_industrial_related` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_information_and_communications` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_manufacturing` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_other_commerce_and_service_related` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_other_industrial_related` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_others` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_professional_scientific_technical_administration_support_activities` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_real_estate_activities` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_transport_related` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_utilities` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `m890841_wholesale_and_retail_trade` |  | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890831_electricity_generation` | Electricity generation in the month (table M890831) | MWh | 618 | 1975-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `m890841_accommodation_and_food_services` | Annual electricity consumption, accommodation and food services | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_commerce_and_service_related` | Annual electricity consumption, commerce and service-related | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_construction` | Annual electricity consumption, construction | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_electricity_consumption` | Electricity consumption in the year, total (table M890841) | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_electricity_generation` | Electricity generation in the year (table M890841) | MWh | 51 | 1975-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `m890841_financial_and_insurance_activities` | Annual electricity consumption, financial and insurance activities | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_households` | Annual electricity consumption, households | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_industrial_related` | Annual electricity consumption, industrial-related | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_information_and_communications` | Annual electricity consumption, information and communications | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_manufacturing` | Annual electricity consumption, manufacturing | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_other_commerce_and_service_related` | Annual electricity consumption, other commerce and service-related | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_other_industrial_related` | Annual electricity consumption, other industrial-related | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_others` | Annual electricity consumption, others | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_professional_scientific_technical_administration_support_activities` | Annual electricity consumption, professional, scientific, technical, administration and support activities | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_real_estate_activities` | Annual electricity consumption, real estate activities | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_transport_related` | Annual electricity consumption, transport-related | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_utilities` | Annual electricity consumption, utilities | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `m890841_wholesale_and_retail_trade` | Annual electricity consumption, wholesale and retail trade | MWh | 20 | 2005-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `smard_germany_monthly`
 
-What a row is: not yet written.
+Germany's actual generation from one source, or its grid load, in one month, from the Bundesnetzagentur's SMARD.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1800.
 
+- **Time:** ts_utc is the month's first day (SMARD's Start date, a month in German time); freq P1M; from 2015-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from SMARD's one download; vintage is not filled.
 - **Source:** smard:market_data_month Bundesnetzagentur, SMARD market data (https://www.smard.de/en/downloadcenter/download-market-data)
 - **Method note:** [`docs/methods/smard_germany_monthly.md`](../methods/smard_germany_monthly.md)
 - **Cite as:** Bundesnetzagentur (SMARD). SMARD market data: actual generation and grid load. Via the Energy Research Warehouse (ERW), table `smard_germany_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | smard:de | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: smard:de on every row | none | text | smard:de | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 141 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 47418616.09; 1793 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | DE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1800 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Biomass, Fossil gas, Hard coal, Hydro pumped storage, Hydropower, Lignite, Nuclear, Other conventional, Other renewable, Photovoltaics, Wind offshore, Wind onshore, grid load | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: DE on every row | none | text | DE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1800 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The column as SMARD writes it, not a pricing node | none | text | Biomass, Fossil gas, Hard coal, Hydro pumped storage, Hydropower, Lignite, Nuclear, Other conventional, Other renewable, Photovoltaics, Wind offshore, Wind onshore, grid load | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | smard:market_data_month | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.smard.de/nip-download-manager/nip/download/market-data | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T02:45:34Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 1800 |
-| `x_file` | not yet written |  | text | Actual_consumption_201501010000_202610240445_Month_2.csv, Actual_generation_201501010000_202610240445_Month_1.csv | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1800 |
+| `x_file` | The file of SMARD's download the value is read from (actual generation or actual consumption) | none | text | Actual_consumption_201501010000_202610240445_Month_2.csv, Actual_generation_201501010000_202610240445_Month_1.csv | 0 |
 
 Variables (13):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `generation_biomass` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_fossil_gas` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_hard_coal` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_hydro_pumped_storage` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_hydropower` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_lignite` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_nuclear` |  | MWh | 108 | 2015-01-01T00:00:00Z | 2023-12-01T00:00:00Z |
-| `generation_other_conventional` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_other_renewable` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_photovoltaics` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_wind_offshore` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `generation_wind_onshore` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `grid_load` |  | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_biomass` | Actual generation from biomass | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_fossil_gas` | Actual generation from fossil gas | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_hard_coal` | Actual generation from hard coal | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_hydro_pumped_storage` | Actual generation from pumped storage hydro | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_hydropower` | Actual generation from hydropower | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_lignite` | Actual generation from lignite | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_nuclear` | Actual generation from nuclear | MWh | 108 | 2015-01-01T00:00:00Z | 2023-12-01T00:00:00Z |
+| `generation_other_conventional` | Actual generation from other conventional sources | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_other_renewable` | Actual generation from other renewables | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_photovoltaics` | Actual generation from photovoltaics | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_wind_offshore` | Actual generation from offshore wind | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `generation_wind_onshore` | Actual generation from onshore wind | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `grid_load` | Grid load | MWh | 141 | 2015-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `sne_panama_electricity_annual`
 
-What a row is: not yet written.
+One year's value of one Panama electricity measure (gross generation by plant type or system, net production, maximum demand, load factor), from the Secretaria Nacional de Energia's historical series.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 569.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y; 1970 to 2021.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's years replace the same keys and older ones are kept; vintage is the workbook's Last-Modified.
 - **Source:** sne:estadisticas_electricidad Secretaria Nacional de Energia, Panama, Generacion Historica Electrica (Serie 1970-2021), sheets C-GE-8 GenBruXTCen&PSis,80-21 and C-GE-14 ProdNet,DemMax,FactCar, listed at (https://www.energia.gob.pa/datos-y-estadisticas/)
 - **Method note:** [`docs/methods/sne_panama.md`](../methods/sne_panama.md)
 - **Cite as:** Secretaria Nacional de Energia, Panama. Generacion Historica Electrica (Serie 1970-2021), cuadros GE-8 (gross generation by plant type), GE-10 (monthly gross generation) and GE-14 (net production, maximum demand, load factor). Via the Energy Research Warehouse (ERW), table `sne_panama_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | sne:PA | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: sne:PA on every row | none | text | sne:PA | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1970-01-01T00:00:00Z to 2021-01-01T00:00:00Z; 52 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 13886520.0; 549 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh, pct | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | PA | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 569 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Panama | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: PA on every row | none | text | PA | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 569 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Panama on every row, not a pricing node | none | text | Panama | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | sne:estadisticas_electricidad | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | http://www.energia.gob.pa/wp-content/uploads/2024/04/2-CEE-1970-2021-GE-Generaci%C3%B3n-El%C3%A9ctrica.xls | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T10:11:29Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-04-01T15:57:18Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2024-04-01T15:57:18Z | 0 |
 
 Variables (17):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `generation_gross_biogas` |  | MWh | 6 | 2016-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_canal_authority` |  | MWh | 22 | 2000-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_gas_turbine_light_diesel` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_gas_turbine_marine_diesel` |  | MWh | 34 | 1988-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_hydro` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_interconnected` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_internal_combustion` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_isolated_systems` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_light_diesel_other` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_natural_gas` |  | MWh | 4 | 2018-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_solar` |  | MWh | 8 | 2014-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_steam_bunker` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_total` |  | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `generation_gross_wind` |  | MWh | 9 | 2013-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `load_factor` |  | pct | 49 | 1973-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `net_production` |  | MWh | 52 | 1970-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `peak_demand` |  | MW | 49 | 1973-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_biogas` | Gross generation, biogas | MWh | 6 | 2016-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_canal_authority` | Gross generation of the Panama Canal Authority's plants (from 2000) | MWh | 22 | 2000-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_gas_turbine_light_diesel` | Gross generation, gas turbines on light diesel | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_gas_turbine_marine_diesel` | Gross generation, gas turbines on marine diesel | MWh | 34 | 1988-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_hydro` | Gross generation, hydro plants | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_interconnected` | Gross generation of the national interconnected system | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_internal_combustion` | Gross generation, internal combustion (bunker or diesel) | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_isolated_systems` | Gross generation of the isolated systems (both a type and a part of the system) | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_light_diesel_other` | Gross generation, the sheet's Sub-Total (Diesel Liviano) | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_natural_gas` | Gross generation, natural gas (excluding the isolated systems' natural gas) | MWh | 4 | 2018-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_solar` | Gross generation, solar | MWh | 8 | 2014-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_steam_bunker` | Gross generation, steam plants (Vapor (Bunker); mostly coal from 2011, wholly coal from 2015) | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_total` | Gross generation, total (Cuadro GE-8; the Canal Authority's plants from 2000) | MWh | 42 | 1980-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `generation_gross_wind` | Gross generation, wind | MWh | 9 | 2013-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `load_factor` | Load factor (Cuadro GE-14) | pct | 49 | 1973-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `net_production` | Net production: net generation plus purchases from other companies (Cuadro GE-14) | MWh | 52 | 1970-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `peak_demand` | Maximum demand (Cuadro GE-14; neither sheet says whose) | MW | 49 | 1973-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
 
 ### `sne_panama_generation_monthly`
 
-What a row is: not yet written.
+Panama's total gross generation in one month, from the Secretaria Nacional de Energia's Cuadro GE-10.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 504.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; 1980-01 to 2021-12.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's months replace the same keys and older ones are kept; vintage is the workbook's Last-Modified.
 - **Source:** sne:estadisticas_electricidad Secretaria Nacional de Energia, Panama, Generacion Historica Electrica (Serie 1970-2021), sheet C-GE-10 GenBruTotMen,80-21, listed at (https://www.energia.gob.pa/datos-y-estadisticas/)
 - **Method note:** [`docs/methods/sne_panama.md`](../methods/sne_panama.md)
 - **Cite as:** Secretaria Nacional de Energia, Panama. Generacion Historica Electrica (Serie 1970-2021), cuadros GE-8 (gross generation by plant type), GE-10 (monthly gross generation) and GE-14 (net production, maximum demand, load factor). Via the Energy Research Warehouse (ERW), table `sne_panama_generation_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | sne:PA | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: sne:PA on every row | none | text | sne:PA | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1980-01-01T00:00:00Z to 2021-12-01T00:00:00Z; 504 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 135300.0 to 1280676.718807; 486 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | PA | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 504 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Panama | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: PA on every row | none | text | PA | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 504 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Panama on every row, not a pricing node | none | text | Panama | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | sne:estadisticas_electricidad | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | http://www.energia.gob.pa/wp-content/uploads/2024/04/2-CEE-1970-2021-GE-Generaci%C3%B3n-El%C3%A9ctrica.xls | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T10:11:29Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-04-01T15:57:18Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2024-04-01T15:57:18Z | 0 |
 
 Variables (1):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `generation_gross_total` |  | MWh | 504 | 1980-01-01T00:00:00Z | 2021-12-01T00:00:00Z |
+| `generation_gross_total` | Total gross generation in the month (the Canal Authority's plants included from 2000, so the series breaks there) | MWh | 504 | 1980-01-01T00:00:00Z | 2021-12-01T00:00:00Z |
 
 ### `sors_serbia_electricity_annual`
 
-What a row is: not yet written.
+One item of Serbia's balance of electricity in 2024 (production, trade, transformation, own use, losses, final consumption by sector), from the statistics office's Energy Balances table 1.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 36.
 
+- **Time:** ts_utc is 2024-01-01T00:00:00Z; freq P1Y.
+- **Revisions:** Rewritten whole as one snapshot by each run from the saved publication; vintage is the PDF's Last-Modified.
 - **Source:** sors:energy_balances_2024 Statistical Office of the Republic of Serbia (SORS), Energy Balances, 2024 (final data), table 1, Balance of Electricity in 2024
 - **Method note:** [`docs/methods/sors_serbia_electricity_annual.md`](../methods/sors_serbia_electricity_annual.md)
 - **Cite as:** Statistical Office of the Republic of Serbia (SORS). Energy Balances, 2024 (final data), table 1: Balance of Electricity in 2024. Via the Energy Research Warehouse (ERW), table `sors_serbia_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | sors:rs:agriculture, sors:rs:autoproducers, sors:rs:chp, sors:rs:coal_mines, sors:rs:coal_processing, sors:rs:construction, sors:rs:district_heating, sors:rs:households, sors:rs:hydro, sors:rs:industry, sors:rs:oil_gas_extraction, sors:rs:other, sors:rs:other_consumers, sors:rs:pumped_storage, sors:rs:refineries, sors:rs:solar, sors:rs:thermal, sors:rs:total, sors:rs:transport, sors:rs:wind | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: sors:rs:<item>: total, a plant type, an energy-sector branch, a final sector or a renewable source | none | text | sors:rs:agriculture, sors:rs:autoproducers, sors:rs:chp, sors:rs:coal_mines, sors:rs:coal_processing, sors:rs:construction, sors:rs:district_heating, sors:rs:households, sors:rs:hydro, sors:rs:industry, sors:rs:oil_gas_extraction, sors:rs:other, sors:rs:other_consumers, sors:rs:pumped_storage, sors:rs:refineries, sors:rs:solar, sors:rs:thermal, sors:rs:total, sors:rs:transport, sors:rs:wind | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2024-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 18460.0 to 37488627.0; 31 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | RS | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 36 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Ветроелектране, Грађевинарство, Губици; 31 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: RS on every row | none | text | RS | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 36 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: SORS's label in Serbian, not a pricing node | none | text | for example Ветроелектране, Грађевинарство, Губици; 31 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | sors:energy_balances_2024 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://publikacije.stat.gov.rs/G2026/pdf/G20265730.pdf | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T19:20:48Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-02-26T07:42:33Z | 0 |
-| `x_label` | not yet written |  | text | for example Ветроелектране, Грађевинарство, Губици; 31 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The PDF's Last-Modified (UTC) | none | utc time | 2026-02-26T07:42:33Z | 0 |
+| `x_label` | The row's label in Serbian, as SORS prints it (the same as node) | none | text | for example Ветроелектране, Грађевинарство, Губици; 31 distinct | 0 |
 
 Variables (10):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `available_final` | the source's label: Енергија расположива за финалну потрошњу | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `exports` | the source's label: Извоз | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `final_consumption` | the source's label: Грађевинарство; Домаћинства; Пољопривреда | MWh | 7 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `gross_available` | the source's label: Укупно расположива енергија | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `gross_production` | the source's label: Енергане; Термоелектране-топлане (ТЕ-ТО); Хидроелектране | MWh | 7 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `imports` | the source's label: Увоз | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `losses` | the source's label: Губици | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `own_use` | the source's label: Енергане; Рудници угља; Термоелектране-топлане (ТЕ-ТО) | MWh | 12 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `primary_production` | the source's label: Примарна производња енергије (hydro); Примарна производња енергије (solar); Примарна производња енергије (wind) | MWh | 3 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `transformation_input` | the source's label: Пумпање-реверзибилне хидроелектране; Утрошак за производњу енергије | MWh | 2 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `available_final` | Energy available for final consumption | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `exports` | Exports | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `final_consumption` | Final consumption, by sector | MWh | 7 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `gross_available` | Gross available energy | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `gross_production` | Gross electricity production, total or by plant type | MWh | 7 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `imports` | Imports | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `losses` | Losses | MWh | 1 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `own_use` | Own use of the energy sector, by branch | MWh | 12 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `primary_production` | Primary production of electricity (hydro, wind, solar) | MWh | 3 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `transformation_input` | Electricity used in transformation (pumped storage, production of other energy) | MWh | 2 | 2024-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `ssb_norway_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of one line of Norway's electricity balance (generation by source, trade, consumption by industry and households, losses), from Statistics Norway's table 14091.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 5550.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 1993-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from SSB's JSON-stat answer; vintage is SSB's updated time.
 - **Source:** ssb:14091 Statistics Norway, table 14091 (https://www.ssb.no/en/statbank/table/14091)
 - **Method note:** [`docs/methods/ssb_norway_electricity_monthly.md`](../methods/ssb_norway_electricity_monthly.md)
 - **Cite as:** Statistics Norway (SSB). Table 14091: Electricity balance (MWh). Via the Energy Research Warehouse (ERW), table `ssb_norway_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | ssb:norway | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: ssb:norway on every row | none | text | ssb:norway | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1993-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 405 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 92.0 to 17782573.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | NO | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 5550 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Consumption in cottages and holiday houses, Consumption in dwellings, Consumption in electricity supply, WSW, construction; 26 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: NO on every row | none | text | NO | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 5550 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The line's name as SSB writes it, not a pricing node | none | text | for example Consumption in cottages and holiday houses, Consumption in dwellings, Consumption in electricity supply, WSW, construction; 26 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | ssb:14091 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://data.ssb.no/api/v0/en/table/14091 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T02:25:07Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-19T06:00:00Z | 0 |
-| `x_code` | not yet written |  | number | 1.0 to 7.42; 26 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: SSB's updated time of the table (UTC) | none | utc time | 2026-10-19T06:00:00Z | 0 |
+| `x_code` | SSB's code for the line (1, 1.1, ..., 7.42: its place in the balance) | none | number | 1.0 to 7.42; 26 distinct | 0 |
 
 Variables (26):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumption_in_cottages_and_holiday_houses` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_dwellings` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_electricity_supply_wsw_construction` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_extraction_of_crude_petroleum_and_natural_gas` |  | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_households` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_manufacturing_excluding_power_intensive_manufacturing` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_mining_industries` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_power_intensive_manufacturing` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_primary_industries` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_production_of_aluminium_and_other_metals` |  | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_production_of_industrial_chemicals` |  | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_production_of_iron_steel_and_ferro_alloys` |  | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_production_of_pulp_paper_and_cardboard` |  | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_secondary_industries` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `consumption_in_tertiary_industries` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `export` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `grid_loss_and_statistical_difference` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `gross_electricity_consumption` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `hydro_power_generation` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `import` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `net_electricity_consumption` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `pump_storage_consumption` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `solar_power_generation` |  | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `thermal_power_generation` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `total_electricity_generation` |  | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `wind_power_generation` |  | MWh | 333 | 1999-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_cottages_and_holiday_houses` | Consumption in cottages and holiday houses | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_dwellings` | Consumption in dwellings | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_electricity_supply_wsw_construction` | Consumption in electricity supply, water, sewerage and waste, and construction, as SSB names the line | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_extraction_of_crude_petroleum_and_natural_gas` | Consumption in extraction of crude petroleum and natural gas | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_households` | Consumption in households | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_manufacturing_excluding_power_intensive_manufacturing` | Consumption in manufacturing excluding power-intensive manufacturing | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_mining_industries` | Consumption in mining industries | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_power_intensive_manufacturing` | Consumption in power-intensive manufacturing | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_primary_industries` | Consumption in primary industries | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_production_of_aluminium_and_other_metals` | Consumption in production of aluminium and other metals | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_production_of_industrial_chemicals` | Consumption in production of industrial chemicals | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_production_of_iron_steel_and_ferro_alloys` | Consumption in production of iron, steel and ferro-alloys | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_production_of_pulp_paper_and_cardboard` | Consumption in production of pulp, paper and cardboard | MWh | 201 | 2010-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_secondary_industries` | Consumption in secondary industries | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `consumption_in_tertiary_industries` | Consumption in tertiary industries | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `export` | Exports | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `grid_loss_and_statistical_difference` | Grid loss and statistical difference | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `gross_electricity_consumption` | Gross electricity consumption | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `hydro_power_generation` | Hydro power generation | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `import` | Imports | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `net_electricity_consumption` | Net electricity consumption | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `pump_storage_consumption` | Pump storage consumption | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `solar_power_generation` | Solar power generation | MWh | 81 | 2020-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `thermal_power_generation` | Thermal power generation | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `total_electricity_generation` | Total electricity generation | MWh | 405 | 1993-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `wind_power_generation` | Wind power generation | MWh | 333 | 1999-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
 
 ### `stat_kz_kazakhstan_electricity_annual`
 
-What a row is: not yet written.
+One year's value of one item of the electricity column of Kazakhstan's fuel and energy balance (output by plant class, trade, own use, losses, consumption by sector), from the Bureau of National Statistics.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 84.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 2022 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from the yearly workbooks; vintage is each workbook's Last-Modified.
 - **Source:** stat_kz:fuel_energy_balance_physical Bureau of National Statistics of the Agency for Strategic Planning and Reforms of the Republic of Kazakhstan, Fuel and energy balance of the Republic of Kazakhstan, in physical terms
 - **Method note:** [`docs/methods/stat_kz_kazakhstan_electricity_annual.md`](../methods/stat_kz_kazakhstan_electricity_annual.md)
 - **Cite as:** Bureau of National Statistics of Kazakhstan. Fuel and energy balance of the Republic of Kazakhstan, in physical terms (2022 to 2025), the electricity column. Via the Energy Research Warehouse (ERW), table `stat_kz_kazakhstan_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statkz:kz:agriculture, statkz:kz:biogas, statkz:kz:chpp_main, statkz:kz:chpp_secondary, statkz:kz:consumption, statkz:kz:exports, statkz:kz:households, statkz:kz:hydro, statkz:kz:imports, statkz:kz:industry, statkz:kz:losses, statkz:kz:other, statkz:kz:output, statkz:kz:own_use, statkz:kz:services, statkz:kz:solar, statkz:kz:statistical_difference, statkz:kz:tpp_main, statkz:kz:tpp_secondary, statkz:kz:transport, statkz:kz:wind | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statkz:kz:<item>: a plant class, a balance item or a sector | none | text | statkz:kz:agriculture, statkz:kz:biogas, statkz:kz:chpp_main, statkz:kz:chpp_secondary, statkz:kz:consumption, statkz:kz:exports, statkz:kz:households, statkz:kz:hydro, statkz:kz:imports, statkz:kz:industry, statkz:kz:losses, statkz:kz:other, statkz:kz:output, statkz:kz:own_use, statkz:kz:services, statkz:kz:solar, statkz:kz:statistical_difference, statkz:kz:tpp_main, statkz:kz:tpp_secondary, statkz:kz:transport, statkz:kz:wind | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -1208814.998 to 123782240.2; 82 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | KZ | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 84 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example 3. Final energy consumption, Agriculture/forestry, Combined Heat and Power Plants (CHPP) (main activity); 35 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: KZ on every row | none | text | KZ | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 84 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The row's label in the balance, not a pricing node | none | text | for example 3. Final energy consumption, Agriculture/forestry, Combined Heat and Power Plants (CHPP) (main activity); 35 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | stat_kz:fuel_energy_balance_physical | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://stat.gov.kz/api/iblock/element/205511/file/en/, https://stat.gov.kz/api/iblock/element/411633/file/en/, https://stat.gov.kz/api/iblock/element/411634/file/en/, https://stat.gov.kz/api/iblock/element/75937/file/en/ | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T10:27:38Z, 2026-10-25T10:28:52Z, 2026-10-25T10:28:57Z, 2026-10-25T10:29:01Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2023-08-01T11:06:34Z, 2024-08-01T13:42:57Z, 2025-08-01T04:35:25Z, 2026-08-03T06:42:05Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The year's workbook's Last-Modified (UTC) | none | utc time | 2023-08-01T11:06:34Z, 2024-08-01T13:42:57Z, 2025-08-01T04:35:25Z, 2026-08-03T06:42:05Z | 0 |
 
 Variables (7):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumption` |  | MWh | 28 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `exports` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation` |  | MWh | 36 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `imports` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `losses` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `own_use` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `statistical_difference` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `consumption` | Final consumption, total or by sector | MWh | 28 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `exports` | Exports (written positive) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation` | Electricity output, total or by plant class | MWh | 36 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `imports` | Imports | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `losses` | Losses | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `own_use` | Own use | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `statistical_difference` | Statistical difference | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `stat_tj_tajikistan_electricity_annual`
 
-What a row is: not yet written.
+One year's value of Tajikistan's electricity output by plant type, trade, losses or consumption by sector, from the Agency on Statistics' analytical table 11.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 475.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 1991 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from the saved workbook; vintage is the workbook's Last-Modified.
 - **Source:** stat_tj:analytical_table_11 Agency on Statistics under the President of the Republic of Tajikistan, analytical table: Electricity output, trade and consumption, 1991-2025 (www.stat.tj)
 - **Method note:** [`docs/methods/stat_tj_tajikistan_electricity_annual.md`](../methods/stat_tj_tajikistan_electricity_annual.md)
 - **Cite as:** Agency on Statistics under the President of the Republic of Tajikistan. Analytical table: Electricity output, trade and consumption, 1991-2025. Via the Energy Research Warehouse (ERW), table `stat_tj_tajikistan_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | tajstat:tj:agriculture, tajstat:tj:construction, tajstat:tj:consumption, tajstat:tj:discrepancy, tajstat:tj:exports, tajstat:tj:households, tajstat:tj:hydro, tajstat:tj:imports, tajstat:tj:industry, tajstat:tj:losses, tajstat:tj:other_sectors, tajstat:tj:output, tajstat:tj:thermal, tajstat:tj:transport | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: tajstat:tj:<item> | none | text | tajstat:tj:agriculture, tajstat:tj:construction, tajstat:tj:consumption, tajstat:tj:discrepancy, tajstat:tj:exports, tajstat:tj:households, tajstat:tj:hydro, tajstat:tj:imports, tajstat:tj:industry, tajstat:tj:losses, tajstat:tj:other_sectors, tajstat:tj:output, tajstat:tj:thermal, tajstat:tj:transport | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1991-01-01T00:00:00Z to 2025-01-01T00:00:00Z; 35 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -1000000.0 to 24000000.0; 149 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | TJ | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 475 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Agriculture, Construction, Discrepancy, Exports, Households, Hydropower, Imports, Industry, Losses, Other sectors, Output, Thermal power, Total internal consumption (by sector), Transport | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: TJ on every row | none | text | TJ | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 475 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The row's label, not a pricing node | none | text | Agriculture, Construction, Discrepancy, Exports, Households, Hydropower, Imports, Industry, Losses, Other sectors, Output, Thermal power, Total internal consumption (by sector), Transport | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | stat_tj:analytical_table_11 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.stat.tj/wp-content/uploads/2026/09/table_11-1.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T10:07:12Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-26T05:32:16Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2026-09-26T05:32:16Z | 0 |
 
 Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumption` |  | MWh | 245 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `distribution_losses` |  | MWh | 35 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `exports` |  | MWh | 35 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation` |  | MWh | 104 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `imports` |  | MWh | 35 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `statistical_difference` |  | MWh | 21 | 1991-01-01T00:00:00Z | 2014-01-01T00:00:00Z |
+| `consumption` | Consumption, total or by sector | MWh | 245 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `distribution_losses` | Distribution losses | MWh | 35 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `exports` | Exports | MWh | 35 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation` | Electricity output, total or by plant type (hydropower, thermal power) | MWh | 104 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `imports` | Imports | MWh | 35 | 1991-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `statistical_difference` | Discrepancy, as the table names it | MWh | 21 | 1991-01-01T00:00:00Z | 2014-01-01T00:00:00Z |
 
 ### `statat_austria_electricity_annual`
 
-What a row is: not yet written.
+One year's value of one item of Austria's electricity balance (trade, transformation input and output by plant type, owner and fuel, final energy use by sector, energy sector use by branch), from Statistics Austria's energy balances.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 6675.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 1970 to 2024.
+- **Revisions:** Rewritten whole as one snapshot by each run from the saved spreadsheet; vintage is the file's Last-Modified.
 - **Source:** statat:energy_balances_1970_2024 STATISTIK AUSTRIA, Energy balances Austria 1970-2024, sheet Electricity
 - **Method note:** [`docs/methods/statat_austria_electricity_annual.md`](../methods/statat_austria_electricity_annual.md)
 - **Cite as:** Statistics Austria (Statistik Austria). Energy balances Austria 1970-2024, sheet Electricity. Via the Energy Research Warehouse (ERW), table `statat_austria_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example statat_ele:at, statat_ele:branch:blast_furnaces, statat_ele:branch:coke_ovens; 117 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statat_ele:at (a total), statat_ele:<plant>[:<owner>[:<fuel>[:<sub-fuel>]]], statat_ele:sector:<sector> or statat_ele:branch:<branch> | none | text | for example statat_ele:at, statat_ele:branch:blast_furnaces, statat_ele:branch:coke_ovens; 117 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1970-01-01T00:00:00Z to 2024-01-01T00:00:00Z; 55 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -6779832.094 to 78753844.014; 4246 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | AT | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 6675 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example Energy sector use, Energy sector use / Blast furnaces, Energy sector use / Coke ovens; 124 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: AT on every row | none | text | AT | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 6675 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The sheet's labels joined, not a pricing node | none | text | for example Energy sector use, Energy sector use / Blast furnaces, Energy sector use / Coke ovens; 124 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statat:energy_balances_1970_2024 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.statistik.at/fileadmin/pages/99/energy_balances_austria_1970-2024_data.ods | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T23:33:09Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2025-11-07T08:00:30Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The spreadsheet's Last-Modified (UTC) | none | utc time | 2025-11-07T08:00:30Z | 0 |
 
 Variables (8):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `energy_sector_use` |  | MWh | 185 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `exports` |  | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `final_energy_use` |  | MWh | 1265 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `gross_inland_consumption` |  | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `imports` |  | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `transformation_input` |  | MWh | 165 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `transformation_output` |  | MWh | 4840 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
-| `transport_losses` |  | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `energy_sector_use` | The energy sector's use, by branch | MWh | 185 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `exports` | Exports of electricity | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `final_energy_use` | Final energy use, by sector | MWh | 1265 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `gross_inland_consumption` | Gross inland consumption of electricity (its net imports) | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `imports` | Imports of electricity | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `transformation_input` | Electricity used as transformation input | MWh | 165 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `transformation_output` | Transformation output: electricity generated, by plant type, owner and fuel | MWh | 4840 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `transport_losses` | Transport losses | MWh | 55 | 1970-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 
 ### `statat_austria_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of Austria's net electricity production by source or of its monthly balance, from Statistics Austria's monthly electricity statistics.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 793.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2023-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from the yearly files; vintage is each file's Last-Modified.
 - **Source:** statat:monthly_electricity_statistics STATISTIK AUSTRIA, Monthly electricity statistics (MEle2023 to MEle2026)
 - **Method note:** [`docs/methods/statat_austria_electricity_monthly.md`](../methods/statat_austria_electricity_monthly.md)
 - **Cite as:** Statistics Austria (Statistik Austria). Monthly electricity statistics (MEle2023 to MEle2026). Via the Energy Research Warehouse (ERW), table `statat_austria_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statat_mele:at, statat_mele:at:coal, statat_mele:at:combustible_renewables, statat_mele:at:conventional_thermal, statat_mele:at:hydro, statat_mele:at:mixed_hydro, statat_mele:at:natural_gas, statat_mele:at:oil, statat_mele:at:other_combustible_fuels_non_renewable, statat_mele:at:pure_hydro, statat_mele:at:solar, statat_mele:at:wind | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statat_mele:at or statat_mele:at:<source> | none | text | statat_mele:at, statat_mele:at:coal, statat_mele:at:combustible_renewables, statat_mele:at:conventional_thermal, statat_mele:at:hydro, statat_mele:at:mixed_hydro, statat_mele:at:natural_gas, statat_mele:at:oil, statat_mele:at:other_combustible_fuels_non_renewable, statat_mele:at:pure_hydro, statat_mele:at:solar, statat_mele:at:wind | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2023-01-01T00:00:00Z to 2026-07-01T00:00:00Z; 43 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 30300.0 to 7240000.0; 785 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | AT | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 793 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example 2023 Conventional thermal, 2023 Hydro, 2023 Total consumption (calculated); 74 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: AT on every row | none | text | AT | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 793 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The year and the row, not a pricing node | none | text | for example 2023 Conventional thermal, 2023 Hydro, 2023 Total consumption (calculated); 74 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statat:monthly_electricity_statistics | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.statistik.at/fileadmin/pages/99/MEle2023.ods, https://www.statistik.at/fileadmin/pages/99/MEle2024.ods, https://www.statistik.at/fileadmin/pages/99/MEle2025.ods, https://www.statistik.at/fileadmin/pages/99/MEle2026.ods | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-26T03:04:45Z, 2026-10-26T03:04:51Z, 2026-10-26T03:04:56Z, 2026-10-26T03:05:01Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-10-31T08:01:55Z, 2025-04-02T07:00:09Z, 2026-04-28T09:40:09Z, 2026-09-23T07:09:28Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The year's file's Last-Modified (UTC) | none | utc time | 2024-10-31T08:01:55Z, 2025-04-02T07:00:09Z, 2026-04-28T09:40:09Z, 2026-09-23T07:09:28Z | 0 |
 
 Variables (8):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `consumption` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `exports` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `exports_to_eu` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `imports` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `imports_from_eu` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `losses` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `net_production` |  | MWh | 492 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
-| `pumped_storage_use` |  | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `consumption` | Consumption | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `exports` | Exports | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `exports_to_eu` | Exports to the EU | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `imports` | Imports | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `imports_from_eu` | Imports from the EU | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `losses` | Losses | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `net_production` | Net electricity production, total or by source | MWh | 492 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
+| `pumped_storage_use` | Electricity used by pumped storage | MWh | 43 | 2023-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
 
 ### `statbank_moldova_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of one electricity indicator of Moldova's stocks, inputs and consumption, from the National Bureau of Statistics' StatBank table ENE010100.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 980.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2015-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from one JSON-stat query; vintage is not filled.
 - **Source:** statbank_md:ENE010100 National Bureau of Statistics of the Republic of Moldova, StatBank, Energy resources, monthly series (https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__15%20ENE__serii%20lunare/ENE010100.px/)
 - **Method note:** [`docs/methods/statbank_moldova_electricity_monthly.md`](../methods/statbank_moldova_electricity_monthly.md)
 - **Cite as:** National Bureau of Statistics of the Republic of Moldova (StatBank). StatBank table ENE010100: Stocks, inputs and electricity consumption, monthly. Via the Energy Research Warehouse (ERW), table `statbank_moldova_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statbank_md:md | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statbank_md:md on every row | none | text | statbank_md:md | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2015-01-01T00:00:00Z to 2026-08-01T00:00:00Z; 140 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 583245.2; 743 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | MD | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 980 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Acquired from other sources, Export, Gross inland consumption, Import, Production, Stock change, of which: consumed in the residential sector | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: MD on every row | none | text | MD | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 980 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The indicator as StatBank writes it, not a pricing node | none | text | Acquired from other sources, Export, Gross inland consumption, Import, Production, Stock change, of which: consumed in the residential sector | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statbank_md:ENE010100 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://statbank.statistica.md/PxWeb/api/v1/en/40%20Statistica%20economica/15%20ENE/serii%20lunare/ENE010100.px | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T08:30:00Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 980 |
-| `x_code` | not yet written |  | integer | 1, 2, 3, 4, 5, 6, 7 | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 980 |
+| `x_code` | StatBank's code of the indicator (1 to 7) | none | integer | 1, 2, 3, 4, 5, 6, 7 | 0 |
 
 Variables (7):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `acquired_from_other_sources` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `exports` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `gross_inland_consumption` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `imports` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `production` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `residential_consumption` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `stock_change` |  | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `acquired_from_other_sources` | Acquired from other sources | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `exports` | Exports | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `gross_inland_consumption` | Gross inland consumption | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `imports` | Imports | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `production` | Production (not called gross or net by the bureau) | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `residential_consumption` | Of which consumed in the residential sector | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `stock_change` | Stock change | MWh | 140 | 2015-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
 
 ### `statbel_be_electricity_production_annual`
 
-What a row is: not yet written.
+Belgium's gross electricity production from one energy product (or in total) in one year, from Statbel's beSTAT.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 200.
 
+- **Time:** ts_utc is the year's first day at 00:00:00Z; freq P1Y; 2018 to 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from beSTAT's CSV; vintage is not filled.
 - **Source:** statbel:bestat_gross_electricity_production Statbel (Directorate-General Statistics, Statistics Belgium), beSTAT, Evolution Gross electricity production 2025
 - **Method note:** [`docs/methods/statbel_be_electricity_production_annual.md`](../methods/statbel_be_electricity_production_annual.md)
 - **Cite as:** Statistics Belgium (Statbel). beSTAT: Evolution Gross electricity production 2025, by energy product. Via the Energy Research Warehouse (ERW), table `statbel_be_electricity_production_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statbel_gep:be:manufactered_gases:blast_furnace_gas, statbel_gep:be:manufactered_gases:coke_oven_gas, statbel_gep:be:manufactered_gases:other_recovered_gases, statbel_gep:be:natural_gas:natural_gas, statbel_gep:be:non_renewable_waste:non_renewable_industrial_waste, statbel_gep:be:non_renewable_waste:non_renewable_municipal_waste, statbel_gep:be:nuclear_energy:nuclear_energy, statbel_gep:be:oil_and_petroleum_products:gasoil_diesel, statbel_gep:be:oil_and_petroleum_products:heavy_fuel_oil, statbel_gep:be:oil_and_petroleum_products:lpg, statbel_gep:be:oil_and_petroleum_products:other_kerosene, statbel_gep:be:oil_and_petroleum_products:refinery_gas, statbel_gep:be:other_sources:other_sources, statbel_gep:be:other_sources:pumped_hydro, statbel_gep:be:other_sources:recovered_heat, statbel_gep:be:renewables_and_biofuels:biodiesel, statbel_gep:be:renewables_and_biofuels:biogas, statbel_gep:be:renewables_and_biofuels:natural_hydro, statbel_gep:be:renewables_and_biofuels:other_liquid_biofuels, statbel_gep:be:renewables_and_biofuels:renewable_municipal_waste, statbel_gep:be:renewables_and_biofuels:solar_photovoltaic, statbel_gep:be:renewables_and_biofuels:solid_biofuels, statbel_gep:be:renewables_and_biofuels:wind, statbel_gep:be:solid_fossil_fuels:other_bituminous_coal, statbel_gep:be:total | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statbel_gep:be:total or statbel_gep:be:<product group>:<product> | none | text | statbel_gep:be:manufactered_gases:blast_furnace_gas, statbel_gep:be:manufactered_gases:coke_oven_gas, statbel_gep:be:manufactered_gases:other_recovered_gases, statbel_gep:be:natural_gas:natural_gas, statbel_gep:be:non_renewable_waste:non_renewable_industrial_waste, statbel_gep:be:non_renewable_waste:non_renewable_municipal_waste, statbel_gep:be:nuclear_energy:nuclear_energy, statbel_gep:be:oil_and_petroleum_products:gasoil_diesel, statbel_gep:be:oil_and_petroleum_products:heavy_fuel_oil, statbel_gep:be:oil_and_petroleum_products:lpg, statbel_gep:be:oil_and_petroleum_products:other_kerosene, statbel_gep:be:oil_and_petroleum_products:refinery_gas, statbel_gep:be:other_sources:other_sources, statbel_gep:be:other_sources:pumped_hydro, statbel_gep:be:other_sources:recovered_heat, statbel_gep:be:renewables_and_biofuels:biodiesel, statbel_gep:be:renewables_and_biofuels:biogas, statbel_gep:be:renewables_and_biofuels:natural_hydro, statbel_gep:be:renewables_and_biofuels:other_liquid_biofuels, statbel_gep:be:renewables_and_biofuels:renewable_municipal_waste, statbel_gep:be:renewables_and_biofuels:solar_photovoltaic, statbel_gep:be:renewables_and_biofuels:solid_biofuels, statbel_gep:be:renewables_and_biofuels:wind, statbel_gep:be:solid_fossil_fuels:other_bituminous_coal, statbel_gep:be:total | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 300.0 to 100481800.0; 188 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | BE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 200 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | All products, Manufactered gases: Blast furnace gas, Manufactered gases: Coke oven gas, Manufactered gases: Other recovered gases, Natural gas: Natural gas, Non-renewable waste: Non-renewable industrial waste, Non-renewable waste: Non-renewable municipal waste, Nuclear energy: Nuclear energy, Oil and petroleum products: Gasoil/diesel, Oil and petroleum products: Heavy fuel oil, Oil and petroleum products: LPG, Oil and petroleum products: Other kerosene, Oil and petroleum products: Refinery gas, Other sources: Other sources, Other sources: Pumped hydro, Other sources: Recovered heat, Renewables and biofuels: Biodiesel, Renewables and biofuels: Biogas, Renewables and biofuels: Natural hydro, Renewables and biofuels: Other liquid biofuels, Renewables and biofuels: Renewable municipal waste, Renewables and biofuels: Solar photovoltaic, Renewables and biofuels: Solid biofuels, Renewables and biofuels: Wind, Solid fossil fuels: Other bituminous coal | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: BE on every row | none | text | BE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 200 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The product levels as Statbel writes them, not a pricing node | none | text | All products, Manufactered gases: Blast furnace gas, Manufactered gases: Coke oven gas, Manufactered gases: Other recovered gases, Natural gas: Natural gas, Non-renewable waste: Non-renewable industrial waste, Non-renewable waste: Non-renewable municipal waste, Nuclear energy: Nuclear energy, Oil and petroleum products: Gasoil/diesel, Oil and petroleum products: Heavy fuel oil, Oil and petroleum products: LPG, Oil and petroleum products: Other kerosene, Oil and petroleum products: Refinery gas, Other sources: Other sources, Other sources: Pumped hydro, Other sources: Recovered heat, Renewables and biofuels: Biodiesel, Renewables and biofuels: Biogas, Renewables and biofuels: Natural hydro, Renewables and biofuels: Other liquid biofuels, Renewables and biofuels: Renewable municipal waste, Renewables and biofuels: Solar photovoltaic, Renewables and biofuels: Solid biofuels, Renewables and biofuels: Wind, Solid fossil fuels: Other bituminous coal | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statbel:bestat_gross_electricity_production | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://bestat.statbel.fgov.be/bestat/api/views/cd9605c7-3f71-4527-9404-40bfb81c8523/result/CSV | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-26T00:03:53Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 200 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 200 |
 
 Variables (1):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `gross_electricity_production` |  | MWh | 200 | 2018-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `gross_electricity_production` | Gross electricity production from the energy product in the year (Statbel's GWh times 1,000) | MWh | 200 | 2018-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `statee_estonia_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of Estonia's electricity production (total, hydro, wind, solar), imports or exports, from Statistics Estonia's table KE21.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1344.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 2005-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from one JSON-stat query; vintage is not filled.
 - **Source:** statee:KE21 Statistics Estonia, table KE21 (https://andmed.stat.ee/en/stat/majandus__energeetika__energia-tarbimine-ja-tootmine__luhiajastatistika/KE21)
 - **Method note:** [`docs/methods/statee_estonia_electricity_monthly.md`](../methods/statee_estonia_electricity_monthly.md)
 - **Cite as:** Statistics Estonia. Table KE21: Electricity production, imports, exports and sale (monthly). Via the Energy Research Warehouse (ERW), table `statee_estonia_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statee:ee | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statee:ee on every row | none | text | statee:ee | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2005-01-01T00:00:00Z to 2026-08-01T00:00:00Z; 260 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 200.0 to 1375000.0; 818 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | EE | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 1344 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Electricity production from hydro energy, GWh, Electricity production from solar energy, GWh, Electricity production from wind energy, GWh, Exports of electricity, GWh, Imports of electricity, GWh, Total electricity production, GWh | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: EE on every row | none | text | EE | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1344 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The indicator as Statistics Estonia writes it, not a pricing node | none | text | Electricity production from hydro energy, GWh, Electricity production from solar energy, GWh, Electricity production from wind energy, GWh, Exports of electricity, GWh, Imports of electricity, GWh, Total electricity production, GWh | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statee:KE21 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://andmed.stat.ee/api/v1/en/stat/majandus/energeetika/energia-tarbimine-ja-tootmine/luhiajastatistika/KE21.PX | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T05:03:06Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 1344 |
-| `x_code` | not yet written |  | text | EXPORTS, IMPORTS, PROD_E, PROD_E_HYDR, PROD_E_SOLAR, PROD_E_WIND | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1344 |
+| `x_code` | Statistics Estonia's code of the indicator (PROD_E, PROD_E_HYDR, PROD_E_WIND, PROD_E_SOLAR, IMPORTS, EXPORTS) | none | text | EXPORTS, IMPORTS, PROD_E, PROD_E_HYDR, PROD_E_SOLAR, PROD_E_WIND | 0 |
 
 Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `electricity_production_from_hydro_energy` |  | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `electricity_production_from_solar_energy` |  | MWh | 44 | 2023-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `electricity_production_from_wind_energy` |  | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `exports_of_electricity` |  | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `imports_of_electricity` |  | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
-| `total_electricity_production` |  | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `electricity_production_from_hydro_energy` | Electricity production from hydro energy | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `electricity_production_from_solar_energy` | Electricity production from solar energy | MWh | 44 | 2023-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `electricity_production_from_wind_energy` | Electricity production from wind energy | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `exports_of_electricity` | Exports of electricity | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `imports_of_electricity` | Imports of electricity | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
+| `total_electricity_production` | Total electricity production | MWh | 260 | 2005-01-01T00:00:00Z | 2026-08-01T00:00:00Z |
 
 ### `statfi_finland_electricity_monthly`
 
-What a row is: not yet written.
+One month's value of one line of Finland's electricity supply and consumption (generation by source, net imports by country, total consumption), from Statistics Finland's table 12su.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 6350.
 
+- **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M; from 1992-01.
+- **Revisions:** Rewritten whole as one snapshot by each run from one JSON-stat query; vintage is the answer's updated time.
 - **Source:** statfi:12su Statistics Finland, StatFin, table 12su (https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ehk/statfin_ehk_pxt_12su.px/)
 - **Method note:** [`docs/methods/statfi_finland_electricity_monthly.md`](../methods/statfi_finland_electricity_monthly.md)
 - **Cite as:** Statistics Finland. StatFin table 12su: Supplies and total consumption of electricity, monthly. Via the Energy Research Warehouse (ERW), table `statfi_finland_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statfi:fi | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statfi:fi on every row | none | text | statfi:fi | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 1992-01-01T00:00:00Z to 2026-06-01T00:00:00Z; 414 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | -942000.0 to 9629000.0; 2908 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | FI | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 6350 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | 1 TOTAL ELECTRICITY GENERATION, 1.1 Hydro power, 1.2 Wind power, 1.3 Solar power, 1.4 Nuclear power, 1.5 Combined heat and power (CHP), 1.5.1 CHP, district heating, 1.5.2 CHP, industri, 1.5.3 Micro-CHP, 1.6 Conventional condensing power, 2 NET IMPORTS OF ELECTRICITY, 2.1 Norway, 2.2 Sweden, 2.3 Russia, 2.4 Estonia, SSS TOTAL ELECTRICITY CONSUMPTION | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: FI on every row | none | text | FI | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 6350 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The line as Statistics Finland writes it, code included, not a pricing node | none | text | 1 TOTAL ELECTRICITY GENERATION, 1.1 Hydro power, 1.2 Wind power, 1.3 Solar power, 1.4 Nuclear power, 1.5 Combined heat and power (CHP), 1.5.1 CHP, district heating, 1.5.2 CHP, industri, 1.5.3 Micro-CHP, 1.6 Conventional condensing power, 2 NET IMPORTS OF ELECTRICITY, 2.1 Norway, 2.2 Sweden, 2.3 Russia, 2.4 Estonia, SSS TOTAL ELECTRICITY CONSUMPTION | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statfi:12su | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/ehk/12su.px | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T04:09:36Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-23T05:00:00Z | 0 |
-| `x_code` | not yet written |  | text | 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.5.1, 1.5.2, 1.5.3, 1.6, 2, 2.1, 2.2, 2.3, 2.4, SSS | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The JSON-stat answer's updated time (UTC) | none | utc time | 2026-09-23T05:00:00Z | 0 |
+| `x_code` | Statistics Finland's code of the line (1, 1.1, ..., 2.4: its place in the table) | none | text | 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.5.1, 1.5.2, 1.5.3, 1.6, 2, 2.1, 2.2, 2.3, 2.4, SSS | 0 |
 
 Variables (16):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `chp_district_heating` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `chp_industri` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `combined_heat_and_power_chp` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `conventional_condensing_power` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `estonia` |  | MWh | 236 | 2006-11-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `hydro_power` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `micro_chp` |  | MWh | 318 | 2000-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `net_imports_of_electricity` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `norway` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `nuclear_power` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `russia` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `solar_power` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `sweden` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `total_electricity_consumption` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `total_electricity_generation` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `wind_power` |  | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `chp_district_heating` | CHP, district heating | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `chp_industri` | CHP, industry | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `combined_heat_and_power_chp` | Combined heat and power (CHP) | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `conventional_condensing_power` | Conventional condensing power | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `estonia` | Net imports from Estonia | MWh | 236 | 2006-11-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `hydro_power` | Hydro power | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `micro_chp` | Micro-CHP | MWh | 318 | 2000-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `net_imports_of_electricity` | Net imports of electricity | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `norway` | Net imports from Norway | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `nuclear_power` | Nuclear power | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `russia` | Net imports from Russia | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `solar_power` | Solar power | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `sweden` | Net imports from Sweden | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `total_electricity_consumption` | Total electricity consumption | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `total_electricity_generation` | Total electricity generation | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `wind_power` | Wind power | MWh | 414 | 1992-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
 
 ### `statsbots_botswana_electricity_monthly`
 
-What a row is: not yet written.
+One month's Botswana local generation, imports or distribution, or one quarter's generation or imports by source, from Statistics Botswana's Electricity Stats Brief.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 383.
 
+- **Time:** ts_utc is the month's 1st (freq P1M) or the quarter's first day (freq P3M) at 00:00:00Z.
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's periods replace the same keys and older ones are kept; vintage is the brief's Last-Modified.
 - **Source:** statsbots:electricity_stats_brief Statistics Botswana, Electricity Generation and Distribution Stats Brief (tables 2, 3, 7, 10 and 11), linked from (https://www.statsbots.org.bw/)
 - **Method note:** [`docs/methods/statsbots_botswana_electricity_monthly.md`](../methods/statsbots_botswana_electricity_monthly.md)
 - **Cite as:** Statistics Botswana. Electricity Generation and Distribution Stats Brief (tables 2, 3, 7, 10 and 11). Via the Energy Research Warehouse (ERW), table `statsbots_botswana_electricity_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statsbots_bw:BW | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statsbots_bw:BW on every row | none | text | statsbots_bw:BW | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2016-01-01T00:00:00Z to 2026-06-01T00:00:00Z; 126 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 3136.5 to 894024.9; 383 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
-| `freq` | How long the interval of the row is | none | text | P1M, P3M | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | BW | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 383 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Botswana | 0 |
+| `freq` | How long the interval of the row is. Here: P1M for generation, imports and distribution; P3M for the brief's one quarter by source | none | text | P1M, P3M | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: BW on every row | none | text | BW | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 383 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Botswana on every row, not a pricing node | none | text | Botswana | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statsbots:electricity_stats_brief | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.statsbots.org.bw/sites/default/files/Electricity%20Generation%20and%20Distribution%20Stats%20Brief%2C%20Second%20Quarter%202026.pdf | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T10:49:35Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-29T07:03:14Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The brief PDF's Last-Modified (UTC) | none | utc time | 2026-09-29T07:03:14Z | 0 |
 
 Variables (9):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `distribution` |  | MWh | 125 | 2016-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `generation` |  | MWh | 126 | 2016-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `generation_coal` |  | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `generation_diesel` |  | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `generation_solar` |  | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `imports` |  | MWh | 126 | 2016-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
-| `imports_cross_border` |  | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `imports_eskom` |  | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
-| `imports_sapp_markets` |  | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `distribution` | Electricity distributed in the month | MWh | 125 | 2016-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `generation` | Electricity generated locally in the month | MWh | 126 | 2016-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `generation_coal` | Generation from coal in the quarter | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `generation_diesel` | Generation from diesel in the quarter | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `generation_solar` | Generation from solar in the quarter | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `imports` | Electricity imported in the month | MWh | 126 | 2016-01-01T00:00:00Z | 2026-06-01T00:00:00Z |
+| `imports_cross_border` | Cross-border imports in the quarter | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `imports_eskom` | Imports from Eskom in the quarter | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
+| `imports_sapp_markets` | Imports from the SAPP markets in the quarter | MWh | 1 | 2026-04-01T00:00:00Z | 2026-04-01T00:00:00Z |
 
 ### `statsmu_mauritius_electricity_annual`
 
-What a row is: not yet written.
+One year's value of one Mauritius electricity measure (generation by source, renewable share, sales, capacity, peak demand), from Statistics Mauritius' Energy and Water Statistics.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 79.
 
+- **Time:** ts_utc is the year's 1 January at 00:00:00Z; freq P1Y; 2017 to 2025 (Tables 7 and 8: 2022 to 2025).
+- **Revisions:** Merged by (entity, variable, ts_utc): each run's years replace the same keys and older ones are kept; vintage is the edition's workbook's Last-Modified.
 - **Source:** statsmu:energy_water_statistics Statistics Mauritius, Economic and Social Indicators, Energy and Water Statistics 2025 (Issue 1929) and 2023 (Issue 1791), Tables 1, 7 and 8 (https://statsmauritius.govmu.org/Pages/Statistics/ESI/Energy_Water/Energy_Water_Yr25.aspx)
 - **Method note:** [`docs/methods/statsmu_mauritius_electricity_annual.md`](../methods/statsmu_mauritius_electricity_annual.md)
 - **Cite as:** Statistics Mauritius. Economic and Social Indicators, Energy and Water Statistics (2023 and 2025 editions), Tables 1, 7 and 8. Via the Energy Research Warehouse (ERW), table `statsmu_mauritius_electricity_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | statsmu:MU | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: statsmu:MU (the Republic of Mauritius) on every row | none | text | statsmu:MU | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 7.6 to 3551556.36; 79 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MW, MWh, pct | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | MU | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 79 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Mauritius | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: MU on every row | none | text | MU | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 79 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Mauritius on every row, not a pricing node | none | text | Mauritius | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | statsmu:energy_water_statistics | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://statsmauritius.govmu.org/Documents/Statistics/ESI/2024/EI1791/Energy_Water_Yr23_070624.xlsx, https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1929/ESI_Energy_Yr25_050626.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T10:33:20Z, 2026-10-24T10:33:57Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2024-06-07T07:40:46Z, 2026-06-05T04:58:07Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The edition's workbook's Last-Modified (UTC) | none | utc time | 2024-06-07T07:40:46Z, 2026-06-05T04:58:07Z | 0 |
 
 Variables (16):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `capacity_effective` |  | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `capacity_installed` |  | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `electricity_sold` |  | MWh | 9 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_bagasse` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_coal` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_fuel_oil_diesel` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_gas_turbine_kerosene` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_hydro` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_landfill_gas` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_photovoltaic` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_renewable` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_total` |  | MWh | 9 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `generation_wind` |  | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `peak_demand_mauritius` |  | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `peak_demand_rodrigues` |  | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `renewable_share` |  | pct | 9 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `capacity_effective` | Effective capacity (Table 7; not defined by the source) | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `capacity_installed` | Installed capacity, including plants not exporting to the CEB (Table 7) | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `electricity_sold` | The CEB's electricity sales (Table 1) | MWh | 9 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_bagasse` | Generation from bagasse (and fuelwood in the 2025 edition) (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_coal` | Generation from coal (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_fuel_oil_diesel` | Generation from fuel oil and diesel (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_gas_turbine_kerosene` | Generation from gas turbines on kerosene (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_hydro` | Generation from hydro (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_landfill_gas` | Generation from landfill gas (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_photovoltaic` | Generation from photovoltaics (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_renewable` | Generation from renewables (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_total` | Electricity generation, every producer's, own use included (Table 1) | MWh | 9 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `generation_wind` | Generation from wind (Table 8) | MWh | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `peak_demand_mauritius` | Peak demand, island of Mauritius (Table 7) | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `peak_demand_rodrigues` | Peak demand, Rodrigues (Table 7) | MW | 4 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `renewable_share` | Share of generation from renewables (Table 1) | pct | 9 | 2017-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `usace_nid_dams`
 
-What a row is: not yet written.
+One dam (or a dam's associated structure) in the U.S. Army Corps of Engineers' National Inventory of Dams.
 
 Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-20: 92788.
 
+- **Time:** No time column; vintage is the inventory's data-last-updated date; year_completed is the dam's completion year.
+- **Revisions:** Rewritten whole as one snapshot by each run from the inventory's national CSV; vintage is the date the inventory says its data were last updated.
 - **Source:** usace:nid U.S. Army Corps of Engineers, National Inventory of Dams (https://nid.sec.usace.army.mil/)
 - **Method note:** [`docs/methods/usace_nid_dams.md`](../methods/usace_nid_dams.md)
 - **Cite as:** U.S. Army Corps of Engineers (USACE). National Inventory of Dams (national download). Via the Energy Research Warehouse (ERW), table `usace_nid_dams`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example usace_nid:AK00001, usace_nid:AK00002, usace_nid:AK00003; more than 5000 distinct | 0 |
-| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists) | none | text | dam | 0 |
-| `name` | The thing's name, as the publisher writes it | none | text | for example "E" Pond Treatment, #1 Tailings Pond, #154; more than 5000 distinct | 4335 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 52 distinct | 0 |
-| `lat` | Latitude, in decimal degrees (WGS84) | degree | number | 0.0 to 71.266667; more than 5000 distinct | 162 |
-| `lon` | Longitude, in decimal degrees (WGS84) | degree | number | -176.6873 to 144.7061; more than 5000 distinct | 162 |
-| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it | MW | empty | no cell holds a value | 92788 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | empty | no cell holds a value | 92788 |
+| `entity_id` | The identifier of the thing, as namespace:native_id. Here: usace_nid:<Federal ID> (unique; the NID ID repeats for associated structures and is in nid_id) | none | text | for example usace_nid:AK00001, usace_nid:AK00002, usace_nid:AK00003; more than 5000 distinct | 0 |
+| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: dam on every row | none | text | dam | 0 |
+| `name` | The thing's name, as the publisher writes it. Here: The dam's name | none | text | for example "E" Pond Treatment, #1 Tailings Pond, #154; more than 5000 distinct | 4335 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state or territory> | none | text | for example US-AK, US-AL, US-AR; 52 distinct | 0 |
+| `lat` | Latitude, in decimal degrees (WGS84). Here: As the inventory gives it; empty where only one coordinate of the two is given (that one is in coordinate_given) | degree | number | 0.0 to 71.266667; more than 5000 distinct | 162 |
+| `lon` | Longitude, in decimal degrees (WGS84). Here: As the inventory gives it; empty where only one coordinate of the two is given (that one is in coordinate_given) | degree | number | -176.6873 to 144.7061; more than 5000 distinct | 162 |
+| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: Not filled: the inventory gives no MW | MW | empty | no cell holds a value | 92788 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 92788 |
 | `status_date` | The date the status took effect, or was reported where the effective date is unknown | none | empty | no cell holds a value | 92788 |
-| `operator` | The operator or owner, as the publisher writes it | none | text | for example & FRY;OLSEN;RUMFORD, & FRY;OLSON;RUMFORDS, (7) RANCH C/O GABRIELLE MANIGAULT; more than 5000 distinct | 6829 |
+| `operator` | The operator or owner, as the publisher writes it. Here: The owners' names | none | text | for example & FRY;OLSEN;RUMFORD, & FRY;OLSON;RUMFORDS, (7) RANCH C/O GABRIELLE MANIGAULT; more than 5000 distinct | 6829 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | usace:nid | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://nid.sec.usace.army.mil/api/nation/csv | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T13:59:04Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | date | 2026-10-22 | 0 |
-| `nid_id` | not yet written |  | text | for example AK00001, AK00002, AK00003; more than 5000 distinct | 3 |
-| `owner_types` | not yet written |  | text | for example Federal, Federal;Local Government, Federal;Private; 27 distinct | 12 |
-| `primary_owner_type` | not yet written |  | text | Federal, Local Government, Not Listed, Private, Public Utility, State, Tribal Government | 12 |
-| `primary_purpose` | not yet written |  | text | Debris Control, Fire Protection, Stock, Or Small Fish Pond, Fish and Wildlife Pond, Flood Risk Reduction, Grade Stabilization, Hydroelectric, Irrigation, Navigation, Other, Recreation, Tailings, Water Supply | 5873 |
-| `purposes` | not yet written |  | text | for example Debris Control, Debris Control;Debris Control;Other;Other, Debris Control;Fire Protection, Stock, Or Small Fish Pond; 571 distinct | 5869 |
-| `associated_structure` | not yet written |  | text | No, Yes | 0 |
-| `county` | not yet written |  | text | for example Abbeville, Acadia, Accomack; 1792 distinct | 155 |
-| `river` | not yet written |  | text | for example "Y" Branch, #Name?, (Dry Water Course); more than 5000 distinct | 9047 |
-| `primary_dam_type` | not yet written |  | text | Arch, Buttress, Concrete, Earth, Gravity, Masonry, Multi-Arch, Other, Rockfill, Roller-Compacted Concrete, Stone, Timber Crib | 7881 |
-| `nid_height_ft` | not yet written |  | integer | 0 to 789; 382 distinct | 0 |
-| `dam_length_ft` | not yet written |  | number | 0.0 to 470610.0; 4271 distinct | 14087 |
-| `year_completed` | not yet written |  | integer | 0 to 2026; 267 distinct | 19052 |
-| `nid_storage_acre_ft` | not yet written |  | number | 0.0 to 277540000.0; more than 5000 distinct | 0 |
-| `normal_storage_acre_ft` | not yet written |  | number | -48.0 to 277540000.0; more than 5000 distinct | 6718 |
-| `surface_area_acres` | not yet written |  | number | 0.0 to 20255000.0; 4683 distinct | 20390 |
-| `drainage_area_sq_mi` | not yet written |  | number | 0.0 to 8300000.0; 4902 distinct | 30860 |
-| `max_discharge_cfs` | not yet written |  | number | 0.0 to 3707516.0; more than 5000 distinct | 46769 |
-| `locks_n` | not yet written |  | integer | 0, 1, 2, 3, 4, 5 | 57464 |
-| `source_agency` | not yet written |  | text | for example Alabama, Alaska, Arizona; 69 distinct | 3 |
-| `record_updated` | not yet written |  | text | for example 01/07/2026, 01/08/2025, 01/08/2026; 261 distinct | 0 |
-| `coordinate_given` | not yet written |  | text | lat ; lon -79.87083333, lat ; lon -81.98228 | 92786 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The inventory's data-last-updated date (YYYY-MM-DD) | none | date | 2026-10-22 | 0 |
+| `nid_id` | The NID ID (shared by a dam's associated structures) (the source's name: NID ID) | none | text | for example AK00001, AK00002, AK00003; more than 5000 distinct | 3: The inventory leaves it blank |
+| `owner_types` | The owner types, joined by ; (Federal, State, Local Government, Private, Public Utility, Tribal Government, Not Listed) (the source's name: Owner Types) | none | text | for example Federal, Federal;Local Government, Federal;Private; 27 distinct | 12: The inventory leaves it blank |
+| `primary_owner_type` | The primary owner type (the source's name: Primary Owner Type) | none | text | Federal, Local Government, Not Listed, Private, Public Utility, State, Tribal Government | 12: The inventory leaves it blank |
+| `primary_purpose` | The dam's primary purpose (Recreation, Flood Risk Reduction, Hydroelectric, Irrigation, Water Supply and others) (the source's name: Primary Purpose) | none | text | Debris Control, Fire Protection, Stock, Or Small Fish Pond, Fish and Wildlife Pond, Flood Risk Reduction, Grade Stabilization, Hydroelectric, Irrigation, Navigation, Other, Recreation, Tailings, Water Supply | 5873: The inventory leaves it blank |
+| `purposes` | All the dam's purposes, joined by ; (the source's name: Purposes) | none | text | for example Debris Control, Debris Control;Debris Control;Other;Other, Debris Control;Fire Protection, Stock, Or Small Fish Pond; 571 distinct | 5869: The inventory leaves it blank |
+| `associated_structure` | Yes when the row is an associated structure of a dam, else No (the source's name: Is Associated Structure?) | none | text | No, Yes | 0 |
+| `county` | The county (the source's name: County) | none | text | for example Abbeville, Acadia, Accomack; 1792 distinct | 155: The inventory leaves it blank |
+| `river` | The river or stream name, as published (the source's name: River or Stream Name) | none | text | for example "Y" Branch, #Name?, (Dry Water Course); more than 5000 distinct | 9047: The inventory leaves it blank |
+| `primary_dam_type` | The primary dam type (Earth, Concrete, Gravity, Rockfill, Arch and others) (the source's name: Primary Dam Type) | none | text | Arch, Buttress, Concrete, Earth, Gravity, Masonry, Multi-Arch, Other, Rockfill, Roller-Compacted Concrete, Stone, Timber Crib | 7881: The inventory leaves it blank |
+| `nid_height_ft` | The dam's NID height (the source's name: NID Height (Ft)) | ft | integer | 0 to 789; 382 distinct | 0 |
+| `dam_length_ft` | The dam's length (the source's name: Dam Length (Ft)) | ft | number | 0.0 to 470610.0; 4271 distinct | 14087: The inventory leaves it blank |
+| `year_completed` | The year the dam was completed (the source's name: Year Completed) | none | integer | 0 to 2026; 267 distinct | 19052: The inventory leaves it blank |
+| `nid_storage_acre_ft` | The NID storage (the source's name: NID Storage (Acre-Ft)) | acre-ft | number | 0.0 to 277540000.0; more than 5000 distinct | 0 |
+| `normal_storage_acre_ft` | The normal storage (the source's name: Normal Storage (Acre-Ft)) | acre-ft | number | -48.0 to 277540000.0; more than 5000 distinct | 6718: The inventory leaves it blank |
+| `surface_area_acres` | The reservoir's surface area (the source's name: Surface Area (Acres)) | acre | number | 0.0 to 20255000.0; 4683 distinct | 20390: The inventory leaves it blank |
+| `drainage_area_sq_mi` | The drainage area (the source's name: Drainage Area (Sq Miles)) | sq mi | number | 0.0 to 8300000.0; 4902 distinct | 30860: The inventory leaves it blank |
+| `max_discharge_cfs` | The maximum discharge (the source's name: Max Discharge (Cubic Ft/Second)) | cubic ft/second | number | 0.0 to 3707516.0; more than 5000 distinct | 46769: The inventory leaves it blank |
+| `locks_n` | The number of locks (the source's name: Number of Locks) | count | integer | 0, 1, 2, 3, 4, 5 | 57464: The inventory leaves it blank |
+| `source_agency` | The agency that supplied the record (a state or a federal agency) (the source's name: Source Agency) | none | text | for example Alabama, Alaska, Arizona; 69 distinct | 3: The inventory leaves it blank |
+| `record_updated` | The date the record's data were last updated, as published (MM/DD/YYYY) (the source's name: Data Last Updated) | none | text | for example 01/07/2026, 01/08/2025, 01/08/2026; 261 distinct | 0 |
+| `coordinate_given` | Where the inventory gives only one coordinate of the two, the one given (lat and lon are then left empty) | none | text | lat ; lon -79.87083333, lat ; lon -81.98228 | 92786: Both coordinates or neither given |
 
 ### `usdm_drought_state_weekly`
 
-What a row is: not yet written.
+One contiguous state's percent of area in one U.S. Drought Monitor category (cumulative) in one weekly map.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 177696.
 
+- **Time:** ts_utc is the map date (a Tuesday) at 00:00:00Z; freq P1W; x_valid_start and x_valid_end give the week the map is valid for.
+- **Revisions:** Rewritten whole as one snapshot by each run from the Monitor's data services; vintage is not filled.
 - **Source:** usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA) (https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx)
 - **Method note:** [`docs/methods/usdm_drought_state_weekly.md`](../methods/usdm_drought_state_weekly.md)
 - **Cite as:** U.S. Drought Monitor (National Drought Mitigation Center, USDA, NOAA). U.S. Drought Monitor, state statistics: percent of area by drought category, weekly. Via the Energy Research Warehouse (ERW), table `usdm_drought_state_weekly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example usdm:AL, usdm:AR, usdm:AZ; 48 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: usdm:<state postal code> | none | text | for example usdm:AL, usdm:AR, usdm:AZ; 48 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2014-12-30T00:00:00Z to 2026-10-20T00:00:00Z; 617 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 100.0; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | pct | 0 |
 | `freq` | How long the interval of the row is | none | text | P1W | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AL, US-AR, US-AZ; 48 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 177696 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | for example AL, AR, AZ; 48 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> | none | text | for example US-AL, US-AR, US-AZ; 48 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 177696 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The state's postal code, not a pricing node | none | text | for example AL, AR, AZ; 48 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | usdm:state_statistics | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://usdmdataservices.unl.edu/api/StateStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=01%2C04%2C05%2C06%2C08%2C09%2C10%2C12%2C13%2C16%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25%2C26%2C27%2C28%2C29%2C30%2C31%2C32%2C33%2C34%2C35%2C36%2C37%2C38%2C39%2C40%2C41%2C42%2C44%2C45%2C46%2C47%2C48%2C49%2C50%2C51%2C53%2C54%2C55%2C56&startdate=1/1/2015&enddate=12/31/2018&statisticsType=1, https://usdmdataservices.unl.edu/api/StateStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=01%2C04%2C05%2C06%2C08%2C09%2C10%2C12%2C13%2C16%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25%2C26%2C27%2C28%2C29%2C30%2C31%2C32%2C33%2C34%2C35%2C36%2C37%2C38%2C39%2C40%2C41%2C42%2C44%2C45%2C46%2C47%2C48%2C49%2C50%2C51%2C53%2C54%2C55%2C56&startdate=1/1/2019&enddate=12/31/2022&statisticsType=1, https://usdmdataservices.unl.edu/api/StateStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=01%2C04%2C05%2C06%2C08%2C09%2C10%2C12%2C13%2C16%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25%2C26%2C27%2C28%2C29%2C30%2C31%2C32%2C33%2C34%2C35%2C36%2C37%2C38%2C39%2C40%2C41%2C42%2C44%2C45%2C46%2C47%2C48%2C49%2C50%2C51%2C53%2C54%2C55%2C56&startdate=1/1/2023&enddate=10/23/2026&statisticsType=1 | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T20:06:26Z, 2026-10-23T20:06:43Z, 2026-10-23T20:06:50Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 177696 |
-| `x_valid_start` | not yet written |  | date | 2014-12-30 to 2026-10-20; 617 distinct | 0 |
-| `x_valid_end` | not yet written |  | date | 2015-01-05 to 2026-10-26; 617 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 177696 |
+| `x_valid_start` | The first day the map is valid for (the source's name: ValidStart) | none | date | 2014-12-30 to 2026-10-20; 617 distinct | 0 |
+| `x_valid_end` | The last day the map is valid for (the source's name: ValidEnd) | none | date | 2015-01-05 to 2026-10-26; 617 distinct | 0 |
 
 Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `d0` |  | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
-| `d1` |  | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
-| `d2` |  | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
-| `d3` |  | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
-| `d4` |  | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
-| `none` |  | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
+| `d0` | Percent of the state's area abnormally dry or worse | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
+| `d1` | Percent of the state's area in moderate drought or worse | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
+| `d2` | Percent of the state's area in severe drought or worse | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
+| `d3` | Percent of the state's area in extreme drought or worse | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
+| `d4` | Percent of the state's area in exceptional drought | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
+| `none` | Percent of the state's area in none of the categories | pct | 29616 | 2014-12-30T00:00:00Z | 2026-10-20T00:00:00Z |
 
 ### `uspvdb_solar_facilities`
 
-What a row is: not yet written.
+One large-scale solar photovoltaic facility in the USGS U.S. Large-Scale Solar Photovoltaic Database.
 
 Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-20: 6611.
 
+- **Time:** No time column; project_year is the year of operation; image_date the date of the image it was drawn from.
+- **Revisions:** Rewritten whole as one snapshot by each run from the database's API; vintage is not filled.
 - **Source:** usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1) (https://energy.usgs.gov/uspvdb/)
 - **Method note:** [`docs/methods/uspvdb_solar_facilities.md`](../methods/uspvdb_solar_facilities.md)
 - **Cite as:** U.S. Geological Survey (USGS), with LBNL. U.S. Large-Scale Solar Photovoltaic Database (API v1). Via the Energy Research Warehouse (ERW), table `uspvdb_solar_facilities`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example uspvdb:400004, uspvdb:400005, uspvdb:400008; more than 5000 distinct | 0 |
-| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists) | none | text | plant | 0 |
-| `name` | The thing's name, as the publisher writes it | none | text | for example (3K) 59 Hetcheltown Rd, 0 Hammond St (CSG), 1 Commercial; more than 5000 distinct | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AL, US-AR; 50 distinct | 0 |
-| `lat` | Latitude, in decimal degrees (WGS84) | degree | number | 19.6558 to 66.8385; more than 5000 distinct | 0 |
-| `lon` | Longitude, in decimal degrees (WGS84) | degree | number | -162.5531 to -67.4623; more than 5000 distinct | 0 |
-| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it | MW | number | 0.2 to 690.0; 475 distinct | 0 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | empty | no cell holds a value | 6611 |
+| `entity_id` | The identifier of the thing, as namespace:native_id. Here: uspvdb:<case_id> | none | text | for example uspvdb:400004, uspvdb:400005, uspvdb:400008; more than 5000 distinct | 0 |
+| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: plant on every row | none | text | plant | 0 |
+| `name` | The thing's name, as the publisher writes it. Here: The facility's name (p_name) | none | text | for example (3K) 59 Hetcheltown Rd, 0 Hammond St (CSG), 1 Commercial; more than 5000 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> | none | text | for example US-AK, US-AL, US-AR; 50 distinct | 0 |
+| `lat` | Latitude, in decimal degrees (WGS84). Here: The outline's centroid (ylat) | degree | number | 19.6558 to 66.8385; more than 5000 distinct | 0 |
+| `lon` | Longitude, in decimal degrees (WGS84). Here: The outline's centroid (xlong) | degree | number | -162.5531 to -67.4623; more than 5000 distinct | 0 |
+| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: The facility's AC capacity (p_cap_ac) | MW | number | 0.2 to 690.0; 475 distinct | 0 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: Not filled: the database lists facilities in operation | none | empty | no cell holds a value | 6611 |
 | `status_date` | The date the status took effect, or was reported where the effective date is unknown | none | empty | no cell holds a value | 6611 |
 | `operator` | The operator or owner, as the publisher writes it | none | empty | no cell holds a value | 6611 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | usgs:uspvdb | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://energy.usgs.gov/api/uspvdb/v1/projects | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T05:19:06Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 6611 |
-| `case_id` | not yet written |  | integer | 400004 to 407577; more than 5000 distinct | 0 |
-| `eia_plant_id` | not yet written |  | integer | 645 to 69098; more than 5000 distinct | 0 |
-| `project_name` | not yet written |  | text | for example (3K) 59 Hetcheltown Rd, 0 Hammond St (CSG), 1 Commercial; more than 5000 distinct | 0 |
-| `project_year` | not yet written |  | integer | 1985, 1990, 2002, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | 0 |
-| `state` | not yet written |  | text | for example AK, AL, AR; 50 distinct | 0 |
-| `county` | not yet written |  | text | for example Accomack, Ada, Adair; 880 distinct | 0 |
-| `power_region` | not yet written |  | text | for example AECI, AK, AVA; 53 distinct | 17 |
-| `capacity_ac_mw` | not yet written |  | number | 0.2 to 690.0; 475 distinct | 0 |
-| `capacity_dc_mw` | not yet written |  | number | 1.0 to 788.2; 857 distinct | 0 |
-| `area_m2` | not yet written |  | integer | 869 to 18802490; more than 5000 distinct | 0 |
-| `technology_primary` | not yet written |  | text | PV | 0 |
-| `technology_secondary` | not yet written |  | text | c-si, c-si,cpv, c-si,cpv,thin-film, c-si,thin-film, cpv, other, thin-film | 236 |
-| `axis` | not yet written |  | text | dual-axis, dual-axis,fixed-tilt,single-axis, fixed-tilt, fixed-tilt,single-axis, single-axis | 284 |
-| `azimuth_deg` | not yet written |  | integer | 0 to 360; 185 distinct | 222 |
-| `tilt_deg` | not yet written |  | integer | 0 to 90; 54 distinct | 1323 |
-| `battery` | not yet written |  | text | batteries | 6236 |
-| `agrivoltaic` | not yet written |  | text | crop, crop,es, crop,grazing, crop,grazing,es, es, es,grazing, grazing, non-agrivoltaic | 0 |
-| `site_type` | not yet written |  | text | AML, PCSC, RCRA, greenfield, landfill, landfill named, superfund | 0 |
-| `system_type` | not yet written |  | text | canopy, canopy,ground, canopy,ground,rooftop, canopy,rooftop, floating, ground, ground,rooftop, rooftop | 0 |
-| `image_date` | not yet written |  | date | 2009-04-17 to 2026-02-08; 1573 distinct | 1 |
-| `digitizing_confidence` | not yet written |  | integer | 1, 2, 3, 4 | 0 |
-| `zscore` | not yet written |  | number | -1.04 to 58.18; 339 distinct | 0 |
-| `multi_polygon` | not yet written |  | text | multi, single | 0 |
-| `comments` | not yet written |  | text | community solar | 5510 |
-| `image_date_usgs` | not yet written |  | integer | 20090417 to 20260208; 1574 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 6611 |
+| `case_id` | The database's id of the facility (the source's name: case_id) | none | integer | 400004 to 407577; more than 5000 distinct | 0 |
+| `eia_plant_id` | EIA's plant id (the source's name: eia_id) | none | integer | 645 to 69098; more than 5000 distinct | 0 |
+| `project_name` | The facility's name (the source's name: p_name) | none | text | for example (3K) 59 Hetcheltown Rd, 0 Hammond St (CSG), 1 Commercial; more than 5000 distinct | 0 |
+| `project_year` | The year of operation (the newest year not complete) (the source's name: p_year) | none | integer | 1985, 1990, 2002, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | 0 |
+| `state` | The state, postal code (the source's name: p_state) | none | text | for example AK, AL, AR; 50 distinct | 0 |
+| `county` | The county (the source's name: p_county) | none | text | for example Accomack, Ada, Adair; 880 distinct | 0 |
+| `power_region` | The power region (PJM, MISO, ISNE, CISO, ERCO and others) (the source's name: p_pwr_reg) | none | text | for example AECI, AK, AVA; 53 distinct | 17: USGS leaves it blank |
+| `capacity_ac_mw` | The facility's AC capacity (the source's name: p_cap_ac) | MW | number | 0.2 to 690.0; 475 distinct | 0 |
+| `capacity_dc_mw` | The facility's DC capacity (the source's name: p_cap_dc) | MW | number | 1.0 to 788.2; 857 distinct | 0 |
+| `area_m2` | The outline's area (the source's name: p_area) | m2 | integer | 869 to 18802490; more than 5000 distinct | 0 |
+| `technology_primary` | The primary technology (PV on every row) (the source's name: p_tech_pri) | none | text | PV | 0 |
+| `technology_secondary` | The secondary technology (c-si crystalline silicon, thin-film, cpv concentrating PV, other) (the source's name: p_tech_sec) | none | text | c-si, c-si,cpv, c-si,cpv,thin-film, c-si,thin-film, cpv, other, thin-film | 236: USGS leaves it blank |
+| `axis` | The tracking: single-axis, fixed-tilt, dual-axis, or more than one (the source's name: p_axis) | none | text | dual-axis, dual-axis,fixed-tilt,single-axis, fixed-tilt, fixed-tilt,single-axis, single-axis | 284: USGS leaves it blank |
+| `azimuth_deg` | The panels' azimuth (the source's name: p_azimuth) | degree | integer | 0 to 360; 185 distinct | 222: USGS leaves it blank |
+| `tilt_deg` | The panels' tilt (the source's name: p_tilt) | degree | integer | 0 to 90; 54 distinct | 1323: USGS leaves it blank |
+| `battery` | batteries where the facility has them (the source's name: p_battery) | none | text | batteries | 6236: The facility has no battery listed |
+| `agrivoltaic` | non-agrivoltaic, or es, grazing, crop and their combinations, as USGS gives them (the source's name: p_agrivolt) | none | text | crop, crop,es, crop,grazing, crop,grazing,es, es, es,grazing, grazing, non-agrivoltaic | 0 |
+| `site_type` | The site type (greenfield, landfill, superfund and others, as USGS gives them) (the source's name: p_type) | none | text | AML, PCSC, RCRA, greenfield, landfill, landfill named, superfund | 0 |
+| `system_type` | The system type: ground, rooftop, canopy, floating, or more than one (the source's name: p_sys_type) | none | text | canopy, canopy,ground, canopy,ground,rooftop, canopy,rooftop, floating, ground, ground,rooftop, rooftop | 0 |
+| `image_date` | The image's date, YYYY-MM-DD (the source's name: p_img_date) | none | date | 2009-04-17 to 2026-02-08; 1573 distinct | 1: USGS's date is no calendar date (one row: 20240231) |
+| `digitizing_confidence` | The digitizing confidence (1 to 4) (the source's name: p_dig_conf) | none | integer | 1, 2, 3, 4 | 0 |
+| `zscore` | USGS's z-score, as published (the source's name: p_zscore) | none | number | -1.04 to 58.18; 339 distinct | 0 |
+| `multi_polygon` | single or multi: whether the facility's outline is one polygon or several, as USGS gives it (the source's name: multi_poly) | none | text | multi, single | 0 |
+| `comments` | USGS's comments (community solar) (the source's name: p_comm) | none | text | community solar | 5510: USGS gives no comment |
+| `image_date_usgs` | The image date as USGS gives it (YYYYMMDD) (the source's name: p_img_date) | none | integer | 20090417 to 20260208; 1574 distinct | 0 |
+
+Waiting for a second look: zscore (USGS's p_zscore): what the z-score measures is not written in the connector, the method note or the header.; site_type: the codes AML, PCSC and RCRA are not defined in the repository..
 
 ### `uswtdb_wind_turbines`
 
-What a row is: not yet written.
+One utility-scale land-based or offshore wind turbine in the USGS U.S. Wind Turbine Database.
 
 Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-20: 77839.
 
+- **Time:** No time column; project_year is the project's year, not the turbine's; image_date the date of the image it was located on.
+- **Revisions:** Rewritten whole as one snapshot by each run from the database's API; vintage is not filled.
 - **Source:** usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1) (https://energywind.usgs.gov/uswtdb/)
 - **Method note:** [`docs/methods/uswtdb_wind_turbines.md`](../methods/uswtdb_wind_turbines.md)
 - **Cite as:** U.S. Geological Survey (USGS), with LBNL and ACP. U.S. Wind Turbine Database (API v1). Via the Energy Research Warehouse (ERW), table `uswtdb_wind_turbines`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example uswtdb:3000001, uswtdb:3000003, uswtdb:3000008; more than 5000 distinct | 0 |
-| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists) | none | text | generator | 0 |
-| `name` | The thing's name, as the publisher writes it | none | text | for example 25 Mile Creek turbine 3118873, 25 Mile Creek turbine 3119095, 25 Mile Creek turbine 3119490; more than 5000 distinct | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AK, US-AR, US-AZ; 48 distinct | 0 |
-| `lat` | Latitude, in decimal degrees (WGS84) | degree | number | 13.38938 to 70.20971; more than 5000 distinct | 0 |
-| `lon` | Longitude, in decimal degrees (WGS84) | degree | number | -171.71307 to 144.72266; more than 5000 distinct | 0 |
-| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it | MW | number | 0.05 to 14.0; 109 distinct | 5056 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | empty | no cell holds a value | 77839 |
+| `entity_id` | The identifier of the thing, as namespace:native_id. Here: uswtdb:<case_id> | none | text | for example uswtdb:3000001, uswtdb:3000003, uswtdb:3000008; more than 5000 distinct | 0 |
+| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: generator on every row (a turbine) | none | text | generator | 0 |
+| `name` | The thing's name, as the publisher writes it. Here: The project's name (p_name) and turbine <case_id> | none | text | for example 25 Mile Creek turbine 3118873, 25 Mile Creek turbine 3119095, 25 Mile Creek turbine 3119490; more than 5000 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> | none | text | for example US-AK, US-AR, US-AZ; 48 distinct | 0 |
+| `lat` | Latitude, in decimal degrees (WGS84). Here: The turbine's position (ylat) | degree | number | 13.38938 to 70.20971; more than 5000 distinct | 0 |
+| `lon` | Longitude, in decimal degrees (WGS84). Here: The turbine's position (xlong) | degree | number | -171.71307 to 144.72266; more than 5000 distinct | 0 |
+| `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: The turbine's rated capacity | MW | number | 0.05 to 14.0; 109 distinct | 5056 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: Not filled: the database lists installed turbines | none | empty | no cell holds a value | 77839 |
 | `status_date` | The date the status took effect, or was reported where the effective date is unknown | none | empty | no cell holds a value | 77839 |
 | `operator` | The operator or owner, as the publisher writes it | none | empty | no cell holds a value | 77839 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | usgs:uswtdb | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://energy.usgs.gov/api/uswtdb/v1/turbines | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-21T18:33:12Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | empty | no cell holds a value | 77839 |
-| `case_id` | not yet written |  | integer | 3000001 to 3154451; more than 5000 distinct | 0 |
-| `eia_plant_id` | not yet written |  | integer | 90 to 69327; 1348 distinct | 5051 |
-| `project_name` | not yet written |  | text | for example 25 Mile Creek, 251 Wind, 30 MW Iowa DG Portfolio; 1805 distinct | 0 |
-| `project_year` | not yet written |  | integer | 1982 to 2026; 42 distinct | 842 |
-| `project_turbines` | not yet written |  | integer | 1 to 664; 190 distinct | 0 |
-| `project_capacity_mw` | not yet written |  | number | 0.05 to 1055.6; 845 distinct | 3857 |
-| `state` | not yet written |  | text | for example AK, AR, AZ; 48 distinct | 0 |
-| `county` | not yet written |  | text | for example Adair County, Adams County, Addison County; 587 distinct | 0 |
-| `fips_county` | not yet written |  | text | for example 02013, 02016, 02020; 722 distinct | 0 |
-| `manufacturer` | not yet written |  | text | for example AAER, AOC, AWE; 62 distinct | 4866 |
-| `model` | not yet written |  | text | for example 1.5-70.5, 1.5-77, 1.5_74; 329 distinct | 4909 |
-| `turbine_capacity_kw` | not yet written |  | integer | 50 to 14000; 109 distinct | 5056 |
-| `hub_height_m` | not yet written |  | number | 19.0 to 140.0; 104 distinct | 5450 |
-| `rotor_diameter_m` | not yet written |  | number | 13.4 to 222.0; 108 distinct | 5140 |
-| `rotor_swept_area_m2` | not yet written |  | number | 141.03 to 38707.56; 108 distinct | 5140 |
-| `total_height_m` | not yet written |  | number | 30.5 to 247.5; 226 distinct | 5500 |
-| `confidence_attributes` | not yet written |  | integer | 1, 2, 3 | 0 |
-| `confidence_location` | not yet written |  | integer | 1, 2, 3 | 0 |
-| `image_date` | not yet written |  | date | 2010-01-01 to 2026-08-21; 1597 distinct | 6467 |
-| `image_source` | not yet written |  | text | Bing Maps Aerial, Google Earth, NAIP, Planet, Vantor | 0 |
-| `retrofit` | not yet written |  | integer | 0, 1 | 0 |
-| `retrofit_year` | not yet written |  | integer | 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | 69130 |
-| `offshore` | not yet written |  | integer | 0, 1 | 0 |
-| `faa_ors` | not yet written |  | text | for example 02-000669, 02-020007, 02-020012; more than 5000 distinct | 3349 |
-| `faa_asn` | not yet written |  | text | for example 1987-AGL-900-OE, 1997-ACE-1545-OE, 1997-ACE-1546-OE; more than 5000 distinct | 3556 |
-| `usgs_project_id` | not yet written |  | integer | 1 to 49135; more than 5000 distinct | 41912 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 77839 |
+| `case_id` | The database's id of the turbine (the source's name: case_id) | none | integer | 3000001 to 3154451; more than 5000 distinct | 0 |
+| `eia_plant_id` | EIA's plant id (the source's name: eia_id) | none | integer | 90 to 69327; 1348 distinct | 5051: No EIA plant id given |
+| `project_name` | The project's name (the source's name: p_name) | none | text | for example 25 Mile Creek, 251 Wind, 30 MW Iowa DG Portfolio; 1805 distinct | 0 |
+| `project_year` | The project's year (not the turbine's) (the source's name: p_year) | none | integer | 1982 to 2026; 42 distinct | 842: USGS leaves it blank |
+| `project_turbines` | The number of turbines in the project (the source's name: p_tnum) | count | integer | 1 to 664; 190 distinct | 0 |
+| `project_capacity_mw` | The project's capacity (the source's name: p_cap) | MW | number | 0.05 to 1055.6; 845 distinct | 3857: USGS leaves it blank |
+| `state` | The turbine's state, postal code (the source's name: t_state) | none | text | for example AK, AR, AZ; 48 distinct | 0 |
+| `county` | The turbine's county (the source's name: t_county) | none | text | for example Adair County, Adams County, Addison County; 587 distinct | 0 |
+| `fips_county` | The county's five-digit FIPS code (the source's name: t_fips) | none | text | for example 02013, 02016, 02020; 722 distinct | 0 |
+| `manufacturer` | The turbine's manufacturer (the source's name: t_manu) | none | text | for example AAER, AOC, AWE; 62 distinct | 4866: USGS gives no maker |
+| `model` | The turbine's model (the source's name: t_model) | none | text | for example 1.5-70.5, 1.5-77, 1.5_74; 329 distinct | 4909: USGS gives no model |
+| `turbine_capacity_kw` | The turbine's rated capacity (the source's name: t_cap) | kW | integer | 50 to 14000; 109 distinct | 5056: USGS gives no rated capacity |
+| `hub_height_m` | The turbine's hub height (the source's name: t_hh) | m | number | 19.0 to 140.0; 104 distinct | 5450: USGS leaves it blank |
+| `rotor_diameter_m` | The rotor diameter (the source's name: t_rd) | m | number | 13.4 to 222.0; 108 distinct | 5140: USGS leaves it blank |
+| `rotor_swept_area_m2` | The rotor's swept area (the source's name: t_rsa) | m2 | number | 141.03 to 38707.56; 108 distinct | 5140: USGS leaves it blank |
+| `total_height_m` | The turbine's total height (the source's name: t_ttlh) | m | number | 30.5 to 247.5; 226 distinct | 5500: USGS leaves it blank |
+| `confidence_attributes` | USGS's confidence flag for the turbine's attributes (1 to 3), as published (the source's name: t_conf_atr) | none | integer | 1, 2, 3 | 0 |
+| `confidence_location` | USGS's confidence flag for the turbine's location (1 to 3), as published (the source's name: t_conf_loc) | none | integer | 1, 2, 3 | 0 |
+| `image_date` | The date of the image the turbine was located on (rewritten from M/D/YYYY to YYYY-MM-DD) (the source's name: t_img_date) | none | date | 2010-01-01 to 2026-08-21; 1597 distinct | 6467: USGS leaves it blank |
+| `image_source` | The image's source (Vantor, Planet, NAIP, Bing Maps Aerial, Google Earth) (the source's name: t_img_src) | none | text | Bing Maps Aerial, Google Earth, NAIP, Planet, Vantor | 0 |
+| `retrofit` | 1 where the turbine was retrofitted, else 0 (the source's name: t_retrofit) | none | integer | 0, 1 | 0 |
+| `retrofit_year` | The year of the retrofit (the source's name: t_retro_yr) | none | integer | 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | 69130: Not retrofitted |
+| `offshore` | 1 for an offshore turbine, else 0 (the source's name: t_offshore) | none | integer | 0, 1 | 0 |
+| `faa_ors` | not documented by the source (the source's name: faa_ors) | none | text | for example 02-000669, 02-020007, 02-020012; more than 5000 distinct | 3349: USGS leaves it blank |
+| `faa_asn` | not documented by the source (the source's name: faa_asn) | none | text | for example 1987-AGL-900-OE, 1997-ACE-1545-OE, 1997-ACE-1546-OE; more than 5000 distinct | 3556: USGS leaves it blank |
+| `usgs_project_id` | USGS's project id, as published (the source's name: usgs_pr_id) | none | integer | 1 to 49135; more than 5000 distinct | 41912: USGS leaves it blank |
+
+Waiting for a second look: confidence_attributes and confidence_location (1 to 3): the meaning of each level is not written in the connector, the method note or the header.; faa_ors and faa_asn: what the two FAA identifiers are is not written in the connector, the method note or the header..
 
 ### `wapa_energy_sales_annual`
 
-What a row is: not yet written.
+One WAPA project's (or WAPA's total) energy sold or power rate in one federal fiscal year, from WAPA's Rates and Sales Data.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 307.
 
+- **Time:** ts_utc is the fiscal year's first day (1 October of the year before) at 00:00:00Z; freq P1Y; FY 2008 to FY 2025.
+- **Revisions:** Rewritten whole as one snapshot by each run from WAPA's workbook; vintage is the workbook's Last-Modified.
 - **Source:** wapa:rates_and_sales_data Western Area Power Administration, Rates and Sales Data FY 2008-2025 (workbook, March 2026)
 - **Method note:** [`docs/methods/wapa_energy_sales_annual.md`](../methods/wapa_energy_sales_annual.md)
 - **Cite as:** Western Area Power Administration (WAPA). Rates and Sales Data FY 2008-2025: energy sold and power rate by project. Via the Energy Research Warehouse (ERW), table `wapa_energy_sales_annual`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | wapa_proj:boulder_canyon_project, wapa_proj:central_arizona_project, wapa_proj:central_valley_project, wapa_proj:falcon_amistad_project, wapa_proj:loveland_area_projects, wapa_proj:olmsted, wapa_proj:parker_davis_project, wapa_proj:pick_sloan_missouri_basin_program_eastern_division, wapa_proj:provo_river_project, wapa_proj:salt_lake_city_area_integrated_projects, wapa_proj:wapa_total, wapa_proj:washoe_project | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: wapa_proj:<project> or wapa_proj:wapa_total | none | text | wapa_proj:boulder_canyon_project, wapa_proj:central_arizona_project, wapa_proj:central_valley_project, wapa_proj:falcon_amistad_project, wapa_proj:loveland_area_projects, wapa_proj:olmsted, wapa_proj:parker_davis_project, wapa_proj:pick_sloan_missouri_basin_program_eastern_division, wapa_proj:provo_river_project, wapa_proj:salt_lake_city_area_integrated_projects, wapa_proj:wapa_total, wapa_proj:washoe_project | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2007-10-01T00:00:00Z, 2008-10-01T00:00:00Z, 2009-10-01T00:00:00Z, 2010-10-01T00:00:00Z, 2011-10-01T00:00:00Z, 2012-10-01T00:00:00Z, 2013-10-01T00:00:00Z, 2014-10-01T00:00:00Z, 2015-10-01T00:00:00Z, 2016-10-01T00:00:00Z, 2017-10-01T00:00:00Z, 2018-10-01T00:00:00Z, 2019-10-01T00:00:00Z, 2020-10-01T00:00:00Z, 2021-10-01T00:00:00Z, 2022-10-01T00:00:00Z, 2023-10-01T00:00:00Z, 2024-10-01T00:00:00Z | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 42428128.0; 271 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh, USD/MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 307 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | Boulder Canyon Project, Central Arizona Project, Central Valley Project, Falcon-Amistad Project, Loveland Area Projects, Olmsted, Parker-Davis Project, Pick-Sloan Missouri Basin Program - Eastern Division, Provo River Project, Salt Lake City Area/Integrated Projects, WAPA Total, Washoe Project | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US on every row | none | text | US | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 307 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The row's label (the project), not a pricing node | none | text | Boulder Canyon Project, Central Arizona Project, Central Valley Project, Falcon-Amistad Project, Loveland Area Projects, Olmsted, Parker-Davis Project, Pick-Sloan Missouri Basin Program - Eastern Division, Provo River Project, Salt Lake City Area/Integrated Projects, WAPA Total, Washoe Project | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | wapa:rates_and_sales_data | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.wapa.gov/wp-content/uploads/2026/03/3-Rates-and-Sales-Data-FY-2008-2025.xlsx | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-25T21:59:36Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-03-20T21:16:04Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's Last-Modified (UTC) | none | utc time | 2026-03-20T21:16:04Z | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `energy_sold` |  | MWh | 199 | 2007-10-01T00:00:00Z | 2024-10-01T00:00:00Z |
-| `power_rate` |  | USD/MWh | 108 | 2007-10-01T00:00:00Z | 2024-10-01T00:00:00Z |
+| `energy_sold` | Energy sold in the fiscal year | MWh | 199 | 2007-10-01T00:00:00Z | 2024-10-01T00:00:00Z |
+| `power_rate` | Power rate (WAPA's cents/kWh times 10); see the header for the surcharges a rate excludes | USD/MWh | 108 | 2007-10-01T00:00:00Z | 2024-10-01T00:00:00Z |
 
 ### `weather_forecast_hourly`
 
-What a row is: not yet written.
+One airport's forecast temperature or wind speed for one hour, from the National Weather Service's hourly forecast.
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 18538.
 
-- **Source:** nws:forecast_hourly National Weather Service API,  then its forecastHourly (units=si) (https://api.weather.gov/points/<lat,lon>)
+- **Time:** ts_utc is the forecast hour's start (UTC); freq PT1H; about 7 days ahead.
+- **Revisions:** Merged by (entity, variable, ts_utc): a newer run replaces the value for the same hour (the latest forecast); vintage is the forecast's updateTime.
+- **Source:** nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si) (https://api.weather.gov/points/<lat,lon>)
 - **Method note:** [`docs/methods/weather_forecast_hourly.md`](../methods/weather_forecast_hourly.md)
 - **Cite as:** National Weather Service (NWS, NOAA). Hourly gridpoint forecast (api.weather.gov). Via the Energy Research Warehouse (ERW), table `weather_forecast_hourly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | nws:KBOS, nws:KDFW, nws:KIND, nws:KLAX, nws:KLGA, nws:KOKC, nws:KPHL | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: nws:<station>, one airport per ISO load center | none | text | nws:KBOS, nws:KDFW, nws:KIND, nws:KLAX, nws:KLGA, nws:KOKC, nws:KPHL | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2026-09-28T09:00:00Z to 2026-11-23T01:00:00Z; 1327 distinct | 0 |
 | `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 102.2; 69 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | degF, mph | 0 |
 | `freq` | How long the interval of the row is | none | text | PT1H | 0 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US-CA, US-IN, US-MA, US-NY, US-OK, US-PA, US-TX | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 18538 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<the airport's state> | none | text | US-CA, US-IN, US-MA, US-NY, US-OK, US-PA, US-TX | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 18538 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The ISO whose load center the airport stands for, not a pricing node | none | text | CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | nws:forecast_hourly | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://api.weather.gov/gridpoints/BOX/73,101/forecast/hourly?units=si, https://api.weather.gov/gridpoints/FWD/81,109/forecast/hourly?units=si, https://api.weather.gov/gridpoints/IND/54,67/forecast/hourly?units=si, https://api.weather.gov/gridpoints/LOX/149,41/forecast/hourly?units=si, https://api.weather.gov/gridpoints/OKX/37,46/forecast/hourly?units=si, https://api.weather.gov/gridpoints/OUN/94,90/forecast/hourly?units=si, https://api.weather.gov/gridpoints/PHI/48,75/forecast/hourly?units=si | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-09-28T10:03:28Z to 2026-11-16T14:38:14Z; 249 distinct | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-09-28T06:26:20Z to 2026-11-16T14:15:32Z; 249 distinct | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The forecast's updateTime (UTC) | none | utc time | 2026-09-28T06:26:20Z to 2026-11-16T14:15:32Z; 249 distinct | 0 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `temperature_f` |  | degF | 9269 | 2026-09-28T09:00:00Z | 2026-11-23T01:00:00Z |
-| `wind_speed_mph` |  | mph | 9269 | 2026-09-28T09:00:00Z | 2026-11-23T01:00:00Z |
+| `temperature_f` | Forecast temperature for the hour | degF | 9269 | 2026-09-28T09:00:00Z | 2026-11-23T01:00:00Z |
+| `wind_speed_mph` | Forecast wind speed for the hour | mph | 9269 | 2026-09-28T09:00:00Z | 2026-11-23T01:00:00Z |
 
 ### `weather_obs_hourly`
 
@@ -3944,40 +4088,42 @@ Variables (2):
 
 ### `wfigs_wildfires`
 
-What a row is: not yet written.
+One wildfire of 1,000 acres or more discovered from 2015, from NIFC's WFIGS Incident Locations.
 
 Shape: events. Keys: `event_id`. License: public; tier: source. Rows read on 2026-11-20: 6222.
 
+- **Time:** event_date is the discovery's UTC day; x_discovered_utc, x_contained_utc and x_out_utc are UTC times.
+- **Revisions:** Rewritten whole as one snapshot by each run from the WFIGS feature service; vintage is the answer's Last-Modified.
 - **Source:** nifc:wfigs_incident_locations NIFC, WFIGS Incident Locations (https://data-nifc.opendata.arcgis.com/)
 - **Method note:** [`docs/methods/wfigs_wildfires.md`](../methods/wfigs_wildfires.md)
 - **Cite as:** National Interagency Fire Center (NIFC). Wildland Fire Interagency Geospatial Services (WFIGS): Incident Locations. Via the Energy Research Warehouse (ERW), table `wfigs_wildfires`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `event_id` | The identifier of the event, as namespace:native_id or a stable hash the connector documents | none | text | for example wfigs:000df40c-307f-4973-9171-bb269168b9f3, wfigs:0022a54b-5d87-4818-9bd2-78848568d249, wfigs:00295066-e99f-4f61-8fdc-dc06a97f7b52; more than 5000 distinct | 0 |
+| `event_id` | The identifier of the event, as namespace:native_id or a stable hash the connector documents. Here: wfigs:<IRWIN id, lower case, braces dropped> | none | text | for example wfigs:000df40c-307f-4973-9171-bb269168b9f3, wfigs:0022a54b-5d87-4818-9bd2-78848568d249, wfigs:00295066-e99f-4f61-8fdc-dc06a97f7b52; more than 5000 distinct | 0 |
 | `event_date` | The date the event happened or was announced (each table's file says which) | none | date | 2015-01-18 to 2026-10-21; 2135 distinct | 0 |
-| `event_type` | What kind of event the row is (ppa, interconnection_request, filing, announcement, acquisition, financing and others) | none | text | wildfire | 0 |
+| `event_type` | What kind of event the row is (ppa, interconnection_request, filing, announcement, acquisition, financing and others). Here: wildfire on every row | none | text | wildfire | 0 |
 | `parties` | The parties to the event, as the publisher names them, separated by semicolons | none | empty | no cell holds a value | 6222 |
 | `entity_ids` | The entity_id values of the things involved, separated by semicolons | none | empty | no cell holds a value | 6222 |
 | `mw` | The capacity involved, in megawatts | MW | empty | no cell holds a value | 6222 |
 | `price` | The price, in the row's currency per MWh unless the table's file says otherwise | the row's currency per MWh, unless the table's file says otherwise | empty | no cell holds a value | 6222 |
 | `currency` | The currency of the price, as an ISO 4217 code (USD) | none | empty | no cell holds a value | 6222 |
-| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended) | none | text | contained, out | 1239 |
+| `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: out or contained where those times are given, else empty | none | text | contained, out | 1239 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | nifc:wfigs_incident_locations | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations/FeatureServer/0 | 0 |
-| `x_name` | not yet written |  | text | for example  Black Mountain,  Bridger Foothills,  CASTLE; more than 5000 distinct | 0 |
-| `x_state` | not yet written |  | text | for example US-AK, US-AL, US-AR; 42 distinct | 0 |
-| `x_county` | not yet written |  | text | for example Ada, Adair, Adams; 730 distinct | 0 |
-| `x_latitude` | not yet written |  | number | 0.0 to 81.2877; 4996 distinct | 1136 |
-| `x_longitude` | not yet written |  | number | -231.667 to 102.53; 4739 distinct | 1136 |
-| `x_final_acres` | not yet written |  | number | 1000.0 to 318156.0; 446 distinct | 5729 |
-| `x_incident_size_acres` | not yet written |  | number | 918.0 to 1054150.0; 4492 distinct | 24 |
-| `x_cause_general` | not yet written |  | text | Arson, Camping, Cause and Origin Not Identified, Coal Seam, Debris and open burning, Debris/Open Burning, Equipment, Equipment and vehicle use, Firearms/Weapons, Incendiary, Investigated but Undetermined, Lightning, Misc/Other, Natural, Other Human Cause, Other Natural Cause, Other causes, Power generation/transmission/distribution, Railroad, Railroad operations and maintenance, Recreation and ceremony, Smoking, Undetermined, Undetermined (remarks required), Utilities | 5071 |
-| `x_cause` | not yet written |  | text | Human, Natural, Undetermined, Unknown | 147 |
-| `x_discovered_utc` | not yet written |  | utc time | 2015-01-18T19:03:00Z to 2026-10-21T19:40:00Z; more than 5000 distinct | 0 |
-| `x_contained_utc` | not yet written |  | utc time | 2015-01-19T18:00:00Z to 2026-10-22T19:58:00Z; 4133 distinct | 1640 |
-| `x_out_utc` | not yet written |  | utc time | 2015-01-23T02:00:00Z to 2026-10-23T22:17:00Z; 3808 distinct | 1709 |
-| `x_unique_fire_id` | not yet written |  | text | for example 2015-AKDAS-512313, 2015-AKDAS-512321, 2015-AKDAS-512396; more than 5000 distinct | 0 |
+| `x_name` | The incident's name, as published (the source's name: IncidentName) | none | text | for example  Black Mountain,  Bridger Foothills,  CASTLE; more than 5000 distinct | 0 |
+| `x_state` | The state of the point of origin (US-<state>) (the source's name: POOState) | none | text | for example US-AK, US-AL, US-AR; 42 distinct | 0 |
+| `x_county` | The county of the point of origin (the source's name: POOCounty) | none | text | for example Ada, Adair, Adams; 730 distinct | 0 |
+| `x_latitude` | The initial latitude of the point of origin, as published (the source's name: InitialLatitude) | degree | number | 0.0 to 81.2877; 4996 distinct | 1136: WFIGS gives none |
+| `x_longitude` | The initial longitude of the point of origin, as published (the source's name: InitialLongitude) | degree | number | -231.667 to 102.53; 4739 distinct | 1136: WFIGS gives none |
+| `x_final_acres` | The fire's final acres, as published (the source's name: FinalAcres) | acre | number | 1000.0 to 318156.0; 446 distinct | 5729: WFIGS gives no final acres |
+| `x_incident_size_acres` | The incident size, as published (the source's name: IncidentSize) | acre | number | 918.0 to 1054150.0; 4492 distinct | 24: WFIGS gives no incident size |
+| `x_cause_general` | The general fire cause (Lightning, Equipment, Arson and others) (the source's name: FireCauseGeneral) | none | text | Arson, Camping, Cause and Origin Not Identified, Coal Seam, Debris and open burning, Debris/Open Burning, Equipment, Equipment and vehicle use, Firearms/Weapons, Incendiary, Investigated but Undetermined, Lightning, Misc/Other, Natural, Other Human Cause, Other Natural Cause, Other causes, Power generation/transmission/distribution, Railroad, Railroad operations and maintenance, Recreation and ceremony, Smoking, Undetermined, Undetermined (remarks required), Utilities | 5071: WFIGS gives no general cause |
+| `x_cause` | The fire cause: Human, Natural, Undetermined or Unknown (the source's name: FireCause) | none | text | Human, Natural, Undetermined, Unknown | 147: WFIGS gives no cause |
+| `x_discovered_utc` | The discovery time, UTC (the source's name: FireDiscoveryDateTime) | none | utc time | 2015-01-18T19:03:00Z to 2026-10-21T19:40:00Z; more than 5000 distinct | 0 |
+| `x_contained_utc` | The containment time, UTC (the source's name: ContainmentDateTime) | none | utc time | 2015-01-19T18:00:00Z to 2026-10-22T19:58:00Z; 4133 distinct | 1640: WFIGS gives no containment time |
+| `x_out_utc` | The fire-out time, UTC (the source's name: FireOutDateTime) | none | utc time | 2015-01-23T02:00:00Z to 2026-10-23T22:17:00Z; 3808 distinct | 1709: WFIGS gives no fire-out time |
+| `x_unique_fire_id` | The unique fire identifier, as published (the source's name: UniqueFireIdentifier) | none | text | for example 2015-AKDAS-512313, 2015-AKDAS-512321, 2015-AKDAS-512396; more than 5000 distinct | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T23:10:00Z, 2026-10-23T23:10:03Z, 2026-10-23T23:10:05Z, 2026-10-23T23:10:08Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-10-23T23:06:52Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The answer's Last-Modified (UTC) | none | utc time | 2026-10-23T23:06:52Z | 0 |
 

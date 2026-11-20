@@ -5,9 +5,10 @@
 table: statai_anguilla_electricity_monthly
 family: other_sources
 shape: series
-row: null
-time: null
-vintage_rule: null
+row: One month's electricity generation in Anguilla, ANGLEC's figures, from the Anguilla Statistics Department's Energy Statistics
+  table 2.4.2-1.
+time: ts_utc is the month's first day at 00:00:00Z; freq P1M; whole years only.
+vintage_rule: Rewritten whole as one snapshot by each run (ip.write_snapshot); vintage is the workbook's Last-Modified time.
 keys:
 - entity
 - variable
@@ -33,6 +34,7 @@ read:
 columns:
 - name: entity
   shared: true
+  particular: One entity, the utility's generation
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -69,18 +71,21 @@ columns:
   missing_cells: 0
 - name: geo
   shared: true
+  particular: The territory's two-letter ISO 3166-1 code on every row
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 - name: market
   shared: true
+  particular: 'Not filled: no cell holds a value'
   type: empty
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 372
 - name: node
   shared: true
+  particular: The table's label, not a pricing node
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -105,13 +110,14 @@ columns:
   missing_cells: 0
 - name: vintage
   shared: true
+  particular: The workbook's Last-Modified time as the server sent it
   type: utc time
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 variables:
 - name: generation
-  label: null
+  label: Electricity generated in the month (the table's kWh divided by 1,000)
   unit: MWh
   rows: 372
   first: '1995-01-01T00:00:00Z'

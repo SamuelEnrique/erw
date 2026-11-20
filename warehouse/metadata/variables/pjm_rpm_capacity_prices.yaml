@@ -5,9 +5,11 @@
 table: pjm_rpm_capacity_prices
 family: other_sources
 shape: series
-row: null
-time: null
-vintage_rule: null
+row: One PJM locational deliverability area's (LDA's) Base Residual Auction clearing price for one delivery year, the headline
+  product only.
+time: ts_utc is the start of the delivery year, 1 June at 00:00:00Z; freq P1Y.
+vintage_rule: Merged by (entity, variable, ts_utc) (ip.write_csv); each run writes the whole table again from the workbook
+  as it stands, and a later auction adds a delivery year; vintage is not filled.
 keys:
 - entity
 - variable
@@ -33,6 +35,7 @@ read:
 columns:
 - name: entity
   shared: true
+  particular: pjm:<LDA as PJM names it>
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -69,18 +72,21 @@ columns:
   missing_cells: 0
 - name: geo
   shared: true
+  particular: The country's code (US) on every row, whatever the LDA
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 - name: market
   shared: true
+  particular: PJM's Base Residual Auction on every row (a different market name from the same prices in iso_all_capacity_prices)
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 - name: node
   shared: true
+  particular: The locational deliverability area as PJM names it (a zone of the capacity market)
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -105,13 +111,15 @@ columns:
   missing_cells: 0
 - name: vintage
   shared: true
+  particular: 'Not filled: no cell holds a value'
   type: empty
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 234
 variables:
 - name: capacity_price_usd_per_mw_day
-  label: null
+  label: 'The Base Residual Auction''s resource clearing price for the LDA, US dollars per MW of capacity a day: the single
+    product to 2013/14, Annual 2014/15 to 2017/18, Capacity Performance from 2018/19'
   unit: USD/MW-day
   rows: 234
   first: '2007-06-01T00:00:00Z'

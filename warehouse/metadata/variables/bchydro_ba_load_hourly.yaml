@@ -5,9 +5,10 @@
 table: bchydro_ba_load_hourly
 family: other_sources
 shape: series
-row: null
-time: null
-vintage_rule: null
+row: One hour's load of British Columbia's balancing authority (BC Hydro's control area, BCHA).
+time: ts_utc is the hour's start in UTC; the reports' hours are Pacific local hours ending, daylight saving kept, counted
+  from each day's local midnight; freq PT1H.
+vintage_rule: Rewritten whole as one snapshot by each run (ip.write_snapshot); vintage is each workbook's Last-Modified time.
 keys:
 - entity
 - variable
@@ -34,6 +35,7 @@ read:
 columns:
 - name: entity
   shared: true
+  particular: One entity, the balancing authority's load
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -70,18 +72,21 @@ columns:
   missing_cells: 0
 - name: geo
   shared: true
+  particular: The province's ISO 3166-2 code (Canada)
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 - name: market
   shared: true
+  particular: 'Not filled: no cell holds a value'
   type: empty
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 24095
 - name: node
   shared: true
+  particular: The balancing authority's code, not a pricing node
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -106,13 +111,14 @@ columns:
   missing_cells: 0
 - name: vintage
   shared: true
+  particular: The workbook's Last-Modified time as the server sent it
   type: utc time
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 variables:
 - name: load
-  label: null
+  label: The balancing authority's load in the hour (BC Hydro's Hourly Control Area Load Report)
   unit: MW
   rows: 24095
   first: '2024-01-01T08:00:00Z'

@@ -5,9 +5,11 @@
 table: nspower_ns_load_hourly
 family: other_sources
 shape: series
-row: null
-time: null
-vintage_rule: null
+row: One hour's total net in-province load of Nova Scotia, from Nova Scotia Power's OASIS Hourly Total Net Nova Scotia Load
+  files.
+time: ts_utc is the hour's start in UTC; the files' hours are Atlantic local hours ending, daylight saving kept, placed from
+  each day's local midnight; freq PT1H.
+vintage_rule: Rewritten whole as one snapshot by each run (ip.write_snapshot); vintage is each file's Last-Modified time.
 keys:
 - entity
 - variable
@@ -33,6 +35,7 @@ read:
 columns:
 - name: entity
   shared: true
+  particular: One entity, the province's load
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -69,18 +72,21 @@ columns:
   missing_cells: 0
 - name: geo
   shared: true
+  particular: The province's ISO 3166-2 code (Canada)
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 - name: market
   shared: true
+  particular: 'Not filled: no cell holds a value'
   type: empty
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 40308
 - name: node
   shared: true
+  particular: The file's title, not a pricing node
   type: text
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
@@ -105,13 +111,14 @@ columns:
   missing_cells: 0
 - name: vintage
   shared: true
+  particular: The file's Last-Modified time as the server sent it
   type: utc time
   values:
     note: 'not written: the table is internal (licensed for internal use only), so its values stay in the warehouse'
   missing_cells: 0
 variables:
 - name: load
-  label: null
+  label: Nova Scotia's total net in-province load in the hour, totalized over the hour
   unit: MW
   rows: 40308
   first: '2022-01-01T04:00:00Z'
