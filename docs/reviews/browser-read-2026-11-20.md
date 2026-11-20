@@ -58,7 +58,7 @@ Rows here are counted once; a page's section points at them.
 
 ## The fixes, and what has been seen of them
 
-Nine branches, each cut from origin/main with its test, pushed. **None has been seen in a build:** this laptop had 1.0 to 1.8 GB of memory free from 11:37 UTC on (Samuel's own Chrome and the Claude programs hold the rest), under the 2 GB the chain asks for a build, and the whole suite was not run for the same cause. So no landing is requested yet (`docs/state/landing_request_portable.md`, rows 44 to 52, state "ready, not requested"). What was seen without a build is said on each line.
+Ten branches, each cut from origin/main with its test, pushed. **None has been seen in a build:** this laptop had 1.0 to 1.8 GB of memory free from 11:37 UTC on (Samuel's own Chrome and the Claude programs hold the rest), under the 2 GB the chain asks for a build, and the whole suite was not run for the same cause. So no landing is requested yet (`docs/state/landing_request_portable.md`, rows 44 to 53, state "ready, not requested"). What was seen without a build is said on each line.
 
 | Branch | Head | What it mends | Its test | Seen so far |
 |---|---|---|---|---|
@@ -308,7 +308,7 @@ The map is the portable laptop's (chain 504); the Price color and the panel's "I
 
 | # | What was done | What was seen | What should be seen | State |
 |---:|---|---|---|---|
-| 1 | The mouse on any authority at the hour the map opens on, then the slider stepped back | "Demand: not held for this hour" from 2026-11-18 04:00 back to 2026-11-16 00:00 UTC, for every authority; ERCOT's last figure is 52,838 MW at 2026-11-15 22:00. The line under the map says "Demand of the seven ISOs: newest hour 2026-11-20 08:00 UTC". The live set's demand ends on 15 November 23:00 UTC (read at 11:18 UTC on 20 November) | Demand for the hour shown | filed (data request 565) |
+| 1 | The mouse on any authority at the hour the map opens on, then the slider stepped back | "Demand: not held for this hour" from 2026-11-18 04:00 back to 2026-11-16 00:00 UTC, for every authority; ERCOT's last figure is 52,838 MW at 2026-11-15 22:00. The line under the map says "Demand of the seven ISOs: newest hour 2026-11-20 08:00 UTC". The live set's demand ends on 15 November 23:00 UTC (read at 11:18 UTC on 20 November) | Demand for the hour shown | filed (data request 565). Read again at 16:31 UTC: the live set now holds demand to 19 November 23:00 UTC and carbon intensity to 17 November; `/grid?grid=ercot` heads its demand "Nov 19, 5:00 PM CST" and the network's panel for ERCOT at the opening hour reads "203 MW, 0.41 percent of its 49,812 MW demand". The map's hover still reads "not held for this hour" for the same hours: its hourly file was last refreshed at 12:05 UTC, before the load |
 | 2 | A press on Seminole Electric (SEC) | "Net imports met -592 percent of its demand." 26 of the 58 authorities' files hold a share below zero | A sentence about what it sent out | fixed on `wip/9601-authority-facts-words` |
 | 3 | TVA under the mouse, any hour | "Demand: not held for this hour": the map never holds demand for an authority outside the seven ISOs, at any hour | "for this hour" suggests another hour would hold it. The map's own words (chain 504) | ruling |
 
@@ -391,4 +391,81 @@ A first pass, the five tools Samuel calls sellable first (`runs/c620/e_phone.mjs
 - **Found in part D and belonging here:** the menu's Policy page (row D1) and six method pages at 390 px (item 4, row 1), both mended on branches.
 
 Pictures at 390 px: `docs/reviews/browser-read-2026-11-20/phone/cost-of-power_battery-390.png`, `cost-of-power_seller-390.png`, `cost-of-power-390.png`, `research-390.png`, `grid-390.png`.
+
+### Every page with a fixed address, at both widths
+
+`runs/c620/e_all_routes.mjs`: the 80 pages of `site/app/` whose address has no variable part, each opened at 390 and at 1280 px (13:40 UTC).
+
+| # | What was done | What was seen | What should be seen | State |
+|---:|---|---|---|---|
+| E1 | `/data/faults` at 390 px | 417 px wide: one long unbroken word in a list of terms | 390 px | fixed on `wip/9602-faults-page-phone` (`b7a9c6676`); with the style put on production's page, 390 px wide |
+| E2 | `/internal/waits` | 7.2 s to load at 390 px, 5.9 s at 1280 px | Under five seconds. An internal page | noted |
+| E3 | `/data/licenses`, the record of reads | "answered at https://lustat.statec.lu/undefined" in four rows | The publisher's own answer: its server sends a robots request to an address ending "undefined", and the record says so. Not a fault | noted |
+
+The other 77 show nothing wrong at either width; `/policy` and `/internal/findings` are the two already mended on branches.
+
+## Landed during the night: `/congestion` and `/conditions` (the data machine's chain 601, on main at 13:43 UTC)
+
+Read on production at about 13:50 UTC, once the deploy answered. Both are in review and in no menu; the tour gained a sixteenth stop for `/conditions`, and the tour's own check passes 95 of 102 (the same seven as before; the new stop passes). Neither page's code is edited here.
+
+### `/congestion`
+
+Read with `runs/c620/n_congestion.mjs`.
+
+**Five cases.**
+1. *A power trader.* Which SPP constraint cost most this year? Two tables as the page opens, by hours bound and by cost, 25 rows each, each constraint with its hours, mean and highest shadow price and cost. Answered. The names are SPP's own ("TMP128_29363 (contingency 333)").
+2. *A transmission planner.* When does a constraint bind? A press on its name draws its hours by month and hour of the day, and by month. Answered at 1280 px by resting the mouse on a cell; at 390 px the grid's figures are tooltips (row S2).
+3. *A battery developer in California.* Where does congestion add to the price? Chooses CAISO: the hubs and zones by mean congestion part, share of the price, hours it added and took off. Answered.
+4. *A datacenter's siting analyst.* Two places side by side over a year. Answered.
+5. *A student.* What about the other grids? "Not drawn: ERCOT (source needed), PJM, NYISO and ISO-NE (license needed), MISO (paused)". Answered.
+
+**Figures.** Every marked figure and every cell of the chosen constraint's grid, beside `site/data/conditions/congestion.json`, as the page opens and after six choices (CAISO; 2024; every year held; a second place; another place and year): 3,752 of 3,752 at 1280 px, 538 of 538 at 390 px. Each of the two ranked tables is in the file's own order.
+
+**What answers to the hand.** Six lists; a constraint's name (opens its grid); three charts under mouse and finger; three Chart and Table switches; an address naming nothing held opens on the defaults; the keyboard walks 75 stops with a focus mark each. The back button: row S1. 0.4 s to load; 390 px wide at 390.
+
+No fault of its own.
+
+Pictures: `docs/reviews/browser-read-2026-11-20/congestion/as-it-opens-1280.png` (SPP, 2026); `after-choices-1280.png` (CAISO, a constraint's grid over every year held).
+
+### `/conditions`
+
+Read with `runs/c620/n_conditions.mjs` and `runs/c620/n_conditions_file.py`.
+
+**Five cases.**
+1. *A trader on a tight day.* Is ERCOT running above its forecast? As the page opens: demand against the day-ahead forecast, hour by hour over the newest 35 days, then day by day. Answered; the chart runs to today.
+2. *A reliability analyst.* How much was out of service in CAISO, and how many constraints bound? Chooses CAISO: six charts, each with a line. Answered.
+3. *An event analyst.* ERCOT in Winter Storm Uri: the adder is drawn for February 2021. Answered.
+4. *A planner comparing two operators.* ERCOT beside CAISO on one time axis. Answered, with two empty charts on ERCOT's side (row 1).
+5. *A student.* What is not held? Each blank strip says why in a word (source needed, license needed, paused, not published, not read), and a table at the foot gives every operator's six strips. Answered.
+
+**Figures.** The demand chart's own table (500 rows, two figures a row) is the file's demand and forecast, every figure. The other strips were read as charts: which hold a line, which are said blank.
+
+**What answers to the hand.** Three lists and a day; the charts under mouse and finger (a card at four of four places on each of CAISO's six); the keyboard, 17 stops; 390 px wide at 390 for three views; 0.8 s to load. The back button: row S1.
+
+| # | What was done | What was seen | What should be seen | State |
+|---:|---|---|---|---|
+| 1 | The page as it opens (ERCOT, the newest 35 days) | Two charts with axes and nothing on them, their seven ticks all reading "01-01 00:00": "Online reserve price adder" and "Hours the adder was above zero". The file's note says ERCOT's adder ended on 4 December 2025; the window holds no value. The same for "megawatts out of service" with CAISO in the September 2022 heat and with SPP and CAISO in Elliott | A strip with no value in the window drawn blank with its reason | filed (data request 568) |
+| 2 | "Table" on the demand chart | 500 rows of the window's 841 hours, the oldest first | Withdrawn: my misread. The table pages 500 rows at a time and says "Rows 1 to 500 of 841" with Earlier and Later under it (the shared chart's own paging); the newest fourteen days are under Later. The data machine's answer to request 568 said so | not a fault |
+
+Pictures: `docs/reviews/browser-read-2026-11-20/conditions/as-it-opens-1280.png` (ERCOT, demand against the forecast); `ercot-beside-caiso-1280.png`.
+
+### The second landing (about 16:38 UTC), read on production at 17:05 to 17:25 UTC
+
+- **`/conditions`, the answer to request 568.** Read again in the same ten views at 1280 px and three at 390 px: no chart is drawn with nothing on it any more (21 of 21 and 9 of 9 checks). As the page opens ERCOT has two charts, and the adder's strip says in words that no figure is held in the window and gives the file's last day. Row 1 above is fixed on production.
+- **`/congestion`, its headings and labels changed.** The figures were set beside the file again: 3,752 of 3,752 at 1280 px, 538 of 538 at 390 px.
+- **The variables table on the method pages** (the desktop's second window, chain 630; `runs/c620/n_codebook.mjs`). The codebook file names 475 method pages, 589 tables and 10,557 variables. At 1280 px, on the 473 pages that exist, every table is drawn and each of 10,443 variables' five cells is the file's (`site/data/codebook_methods.json`); no page scrolls sideways; none takes five seconds. At 390 px the variables are drawn as blocks inside the screen on the 24 pages sampled. All 614 method pages were opened again at 390 px: the same six scroll sideways as before the landing (mended on `wip/9601-method-pages-phone`), and none new.
+- **Four method notes have no page** (`digest_scoring`, `forecast`, `roundup_selection`, `thesis_builder`: each answers "No page at this address"); none is linked from `/data`, so no reader is sent to them. Two of them have variables in the codebook file that are therefore never drawn. Noted.
+
+Picture: `docs/reviews/browser-read-2026-11-20/codebook/variables-table-1280.png` (a method page's variables).
+
+### The third landing (17:47 UTC), read on production at about 18:00 UTC
+
+- **`/conditions`, "the window at a glance"** (`runs/c620/n_glance.mjs`): under each operator, the day of each strip's highest figure in the window. Each line was recomputed here from the operator's file and the window the page names, for seven views (ERCOT as it opens; CAISO; SPP beside CAISO; ERCOT in Uri; CAISO in the September 2022 heat; PJM beside MISO; ERCOT on a chosen day): 23 of 23 checks at 1280 px, 30 of 30 at 390 px, no sideways scroll. As the page opens: "Highest peak demand: 65,888 MW, on 2026-11-02".
+- **`/congestion`**, whose table figures now carry keys into the page file: the figures set beside the file again, 3,752 of 3,752 at 1280 px and 538 of 538 at 390 px.
+
+Picture: `docs/reviews/browser-read-2026-11-20/conditions/at-a-glance-1280.png`.
+
+### `/states`, the answer to data request 563
+
+On production after the landing, Texas's last section reads "Not held for this place: S.B. 6 was found but is withheld: its text was not read on a host that allows this reader ...". The page no longer reads as "Texas has no law".
 
