@@ -31,7 +31,7 @@ HUB_DEMAND = {"ercot-houston": "ba-erco", "ercot-south": "ba-erco", "ercot-west"
 WHAT = ("the ERW forecast of the day-ahead price at more hubs of the three public grids (method note predict_price.md "
         "section 10): the same methods, hour of making, choice, band and scores as the place files' price series, each "
         "hub read with its grid's demand")
-WORDS = {"erw": "the ERW method the rule chose for the hub: the lowest mean absolute error of yesterday, week_ago and the regression over the last two years of the backtest",
+WORDS = {"erw": "the ERW method the rule chose for the hub: the lowest mean absolute error of yesterday, week_ago and the regression over the whole backtest",
          "yesterday": "the hub's day-ahead price at the same local hour of the day before the target day (published before the forecast is made)",
          "week_ago": "the hub's day-ahead price at the same local hour seven days before the target day",
          "regression": "the least-squares regression of predict_price.md section 3, one a local hour, refit for every target day on the 730 days before it"}

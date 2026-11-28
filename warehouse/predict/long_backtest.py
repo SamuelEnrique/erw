@@ -46,7 +46,7 @@ def place_long(place, dem, op, ref):
         warnings.simplefilter("ignore", RuntimeWarning)
         res = demand.place_forecasts(dem[place].dropna(), tz, h=2)
     hr = demand.hourly(res, o, first=FIRST)
-    choice, maes = score.choose(hr, demand.METHODS, extra=["operator"] if o is not None else [])
+    choice, maes = score.choose_on(hr, demand.METHODS, extra=["operator"] if o is not None else [])
     for suf in ("", "_lo", "_hi"):
         hr["erw" + suf] = hr[choice + suf]
     years = []
@@ -67,7 +67,7 @@ def place_long(place, dem, op, ref):
 
 def peak_long(hr, has_op):
     """The day's peak over the longer walk (section 25, session 10603): the peak's own choice as the place file makes it
-    (the candidate whose day peaks missed least over the last two years, on the days the operator also holds), then each
+    (the candidate whose day peaks missed least over the whole backtest, on the days the operator also holds), then each
     year scored on the days every ERW method holds every hour, and the operator beside it on the days it holds."""
     # a day whose highest hour is zero or below is a filing error in the early files, not a peak (region-ten, 2016 to 2018)
     pk = score.peaks(hr, METHODS)
@@ -77,7 +77,7 @@ def peak_long(hr, has_op):
     base = pko if pko is not None and len(pko) else pk
     if not len(base):
         return None
-    pm = score.peak_summary(base, demand.METHODS, days=score.CHOICE_DAYS)["methods"]
+    pm = score.peak_summary(base, demand.METHODS, days=score.CHOOSE_DAYS)["methods"]
     pchoice = min((v["mae"], m) for m, v in pm.items() if v)[1]
     for f in (pk, pko):
         if f is not None and len(f):

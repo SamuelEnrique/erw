@@ -48,7 +48,7 @@ def one(place, hub_col, demand_place, pp, dem, ref, gas):
         warnings.simplefilter("ignore", RuntimeWarning)
         res = price.place_forecasts(pp[hub_col], tz, dem[demand_place].dropna(), tz, gas, hp=1, hd=3)
     hr = demand.hourly(res, first=FIRST)
-    choice, maes = score.choose(hr, price.METHODS)
+    choice, maes = score.choose_on(hr, price.METHODS)
     for suf in ("", "_lo", "_hi"):
         hr["erw" + suf] = hr[choice + suf]
     years = []

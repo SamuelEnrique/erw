@@ -60,7 +60,7 @@ CORE_PLACES = [f"region-{r.lower()}" for r in data.REGIONS] + [f"ba-{b.lower()}"
 PLACES = CORE_PLACES + [f"ba-{b.lower()}" for b in MORE_BAS]
 SCORED = ["erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"]
 METHOD_WORDS = {
-    "erw": "the method chosen for the place by the rule of the method note (the lowest mean absolute error of the ERW's methods over the last two years of the backtest)",
+    "erw": "the method chosen for the place by the rule of the method note (the lowest mean absolute error of the ERW's methods over the whole walk-forward backtest)",
     "operator": "the operator's own day-ahead demand forecast, as filed on Form EIA-930 (eia930_forecast_error_hourly, the screened hours left out); for the price none is published, and its rows are held",
     "yesterday": "the same local hour of the latest whole day held when the forecast is made (two days before the target day, for the day-ahead forecast)",
     "week_ago": "the same local hour seven days before the target day",
@@ -309,7 +309,7 @@ def demand_place(place, dem, op, ref, made, evs, wx=None, wxf=None):
         res["lo"]["with_weather_known"], res["hi"]["with_weather_known"] = demand.band(res["M"], pw, 2)
         wk = region
     hr = demand.hourly(res, o)
-    choice, maes = score.choose(hr, demand.METHODS, extra=["operator"])
+    choice, maes = score.choose_on(hr, demand.METHODS, extra=["operator"])
     for suf in ("", "_lo", "_hi"):
         hr["erw" + suf] = hr[choice + suf]
     hr["made_utc"] = pd.to_datetime(hr["day"] - pd.Timedelta(days=1)).dt.tz_localize("UTC") + pd.Timedelta(hours=DEMAND_MADE_HOUR)
@@ -319,10 +319,10 @@ def demand_place(place, dem, op, ref, made, evs, wx=None, wxf=None):
     rows = score.rows(place, "demand", hr, SCORED, evs, sound=score.sound_months(filing) if filing else None)
     pk = score.peaks(hr, SCORED)
     # the peak's own choice, by the same rule on the peak's error (part F: "scored the same way"): the candidate whose
-    # day peaks missed least over the last two years; "erw" in the peak's record is that method's peak
+    # day peaks missed least over the whole backtest; "erw" in the peak's record is that method's peak
     peak_choice = choice
     if len(pk):
-        pm = score.peak_summary(pk, demand.METHODS, days=score.CHOICE_DAYS)["methods"]
+        pm = score.peak_summary(pk, demand.METHODS, days=score.CHOOSE_DAYS)["methods"]
         peak_choice = min((v["mae"], m) for m, v in pm.items() if v)[1]
         pk["erw"] = pk[peak_choice]
         pk["erw_hour"] = pk[peak_choice + "_hour"]
@@ -464,7 +464,7 @@ def demand_series(p, made, ledger):
         s["tomorrow_held"] = None
     # part F: the day's peak, tomorrow's and the record of past ones
     pk = p.get("peaks")
-    peak = {"what": "the day's highest hourly demand and its local hour; a method's peak is the highest of its own hourly forecasts for the day, and the hour of it; erw is the method chosen for the peak (method), the candidate whose day peaks missed least over the last two years",
+    peak = {"what": "the day's highest hourly demand and its local hour; a method's peak is the highest of its own hourly forecasts for the day, and the hour of it; erw is the method chosen for the peak (method), the candidate whose day peaks missed least over the whole backtest",
             "method": p.get("peak_choice", p["choice"]), "tomorrow": None, "last_2_years": None, "backtest": None}
     if tm is not None and len(tm):
         # session 10000 (done-line request 577): tomorrow drawn from the ledger holds the ledger's method only, so its
@@ -539,7 +539,7 @@ def price_place(place, grid, pp, dem, ref, gas, made, evs):
         warnings.simplefilter("ignore", RuntimeWarning)
         res = price.place_forecasts(s, tz, dem[place], tz, gas, hp=1, hd=3)
     hr = demand.hourly(res)
-    choice, maes = score.choose(hr, price.METHODS)
+    choice, maes = score.choose_on(hr, price.METHODS)
     for suf in ("", "_lo", "_hi"):
         hr["erw" + suf] = hr[choice + suf]
     hr["made_utc"] = pd.to_datetime(hr["day"] - pd.Timedelta(days=1)).dt.tz_localize("UTC") + pd.Timedelta(hours=price.PRICE_MADE_HOUR)
@@ -777,7 +777,7 @@ def main(argv=None):
     idx = dict(head(built), method_notes=NOTES,
                made_rule=f"The demand forecast for a place's day is made at {DEMAND_MADE_HOUR}:00 UTC the day before, from the demand the warehouse holds then (through 23:00 local two days before the day); the day-ahead price forecast is scored as made at {price.PRICE_MADE_HOUR}:00 UTC the day before, before any grid publishes its day-ahead prices for the day, from the prices of the day before (published two days before) and the demand through three days before. The daily run makes the live price forecast later, at about 19:00 UTC, when ERCOT has usually published its day-ahead prices for the day (the forecast does not read them) and the demand through two days before is held, which the live forecast reads (demand_horizon_days in each file); each file gives the hour it was made and the last hour it read.",
                band_rule="The band is the 10th and 90th percentile of the method's own past errors at the same local hour, over the last 365 days held: about eight hours in ten have fallen inside it, and each file prints the share that did.",
-               choice_rule="For each place, the ERW's method with the lowest mean absolute error over the last two years of the walk-forward backtest, on the hours where every method and the operator's forecast are held.",
+               choice_rule="For each place, the ERW's method with the lowest mean absolute error over the whole walk-forward backtest (not only the last two years, which it is also scored on), on the hours where every method and the operator's forecast are held.",
                places=index_places)
     write_json(os.path.join(a.site_dir, "index.json"), idx)
     span_first = min(r["hr"]["day"].min() for r in results)

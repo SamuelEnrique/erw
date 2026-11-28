@@ -9,6 +9,9 @@ import numpy as np
 import pandas as pd
 
 CHOICE_DAYS = 730
+# the window each place's method is chosen on (forecast audit of 28 November, finding 4): None, the whole backtest, so
+# that the choice is not made on the same 730 days the "last two years" figures are scored on
+CHOOSE_DAYS = None
 COLUMNS = ["place", "series", "method", "cut", "key", "hours", "mae", "mape", "held"]
 
 
@@ -31,13 +34,25 @@ def metric(x, m, mape_floor=None):
 
 
 def choose(hr, candidates, days=CHOICE_DAYS, extra=()):
-    """The candidate with the lowest mean absolute error over the last `days` target days, on the hours every candidate
-    and every name in `extra` (the operator) holds. Returns (method, {method: mae})."""
-    last = hr["day"].max()
-    x = hr[hr["day"] > last - pd.Timedelta(days=days)]
+    """The candidate with the lowest mean absolute error over the last `days` target days (every day of the backtest
+    when `days` is None), on the hours every candidate and every name in `extra` (the operator) holds. Returns (method,
+    {method: mae})."""
+    x = hr
+    if days is not None:
+        last = hr["day"].max()
+        x = hr[hr["day"] > last - pd.Timedelta(days=days)]
     c = common(x, list(candidates) + list(extra))
     maes = {m: metric(c, m)[1] for m in candidates}
     best = min((v, m) for m, v in maes.items() if v is not None)[1]
+    return best, maes
+
+
+def choose_on(hr, candidates, extra=()):
+    """The place's method chosen on the window CHOOSE_DAYS (the whole backtest), with each candidate's error over the
+    last two years beside it, so that the files' `method_mae_last_2_years` keeps its meaning. Returns (method,
+    {method: mae over the last two years})."""
+    best, _ = choose(hr, candidates, days=CHOOSE_DAYS, extra=extra)
+    _, maes = choose(hr, candidates, days=CHOICE_DAYS, extra=extra)
     return best, maes
 
 
