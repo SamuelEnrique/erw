@@ -339,7 +339,11 @@ function WeekTable({ file, grid, pick, onOpen, unfolded, fold }: { file: BoardFi
   const cell = (w: WeekRow, k: string) => {
     const m = w.means[k];
     if (!m) return <span className="text-xs text-muted" title="A week's mean needs the measure on all 7 days.">not held yet</span>;
-    return <span title={weekWords(k, m.end, m.ch !== null)}><span data-n={`week|${w.hub}|${k}`}>{two(m.v)}</span>{m.ch !== null ? <span className={`ml-1 text-xs ${m.ch > 0 ? "text-up" : m.ch < 0 ? "text-down" : "text-muted"}`}>{m.ch > 0 ? "+" : m.ch < 0 ? "−" : ""}{two(Math.abs(m.ch))}</span> : null}</span>;
+    // session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 3): a week whose end is past a market's 3 days
+    // is marked stale by the rule its volatility cell, the strip and the rows already follow (weekStale); the heat rate's
+    // week ended 7 days before the build on the file of 28 November, unmarked beside the spark group's stale heat rows
+    const st = weekStale(m.end, file.built);
+    return <span title={`${weekWords(k, m.end, m.ch !== null)}${st ? `. ${st}` : ""}`}><span data-n={`week|${w.hub}|${k}`}>{two(m.v)}</span>{m.ch !== null ? <span className={`ml-1 text-xs ${m.ch > 0 ? "text-up" : m.ch < 0 ? "text-down" : "text-muted"}`}>{m.ch > 0 ? "+" : m.ch < 0 ? "−" : ""}{two(Math.abs(m.ch))}</span> : null}{st ? <span className="ml-1 border border-accent px-0.5 text-xs text-accent" data-week-mean-stale={`${w.hub}|${k}`}>stale</span> : null}</span>;
   };
   return (
     <section id="week" className="scroll-mt-4" aria-label="The week, by hub" data-group="week">
