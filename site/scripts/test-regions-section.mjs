@@ -167,7 +167,7 @@ const headsOf = (html) => ((html.match(/<thead>[\s\S]*?<\/thead>/) ?? [""])[0].m
 ok(/<th[^>]*>MW<\/th>/.test(totalsOf(er)) && headsOf(totalsOf(er)) === 5 && totalsOf(er).includes('data-raw="12500"'), "a place whose stated requests carry megawatts: the column, each figure its file's");
 ok(totalsOf(texOpen).includes("12.5 GW of requests, as the made-up filing prints it") && !/<th[^>]*>MW<\/th>/.test(totalsOf(texOpen)) && headsOf(totalsOf(texOpen)) === 4, "a place whose stated requests carry none: no empty megawatt column, the phrase as printed");
 // a list's columns of long words and long names keep a least width on a phone (a row ten lines tall at 390 px)
-ok((er.match(/class="px-2 py-1 min-w-56 sm:min-w-0" data-sr-wide="1"/g) ?? []).length >= 4 && /class="px-2 py-1 text-left font-normal min-w-40 sm:min-w-0"/.test(er), "a list's columns of a document's words keep 14 rem on a phone, its names 10 rem");
+ok((er.match(/class="px-2 py-1 min-w-44 sm:min-w-0" data-sr-wide="1"/g) ?? []).length >= 4 && /<th scope="row" class="px-2 py-1 text-left font-normal" data-sr-row-head="1"><span class="block min-w-28 sm:min-w-0">/.test(er) && !/min-w-56/.test(er), "a list's columns of a document's words keep 11 rem on a phone and a row's long name 7 rem, set inside the row's header: the two fit a phone's frame together");
 // a row of a list keeps its name beside its figures: its first cell is the row's header, which the site keeps in place
 {
   const lists = [...er.matchAll(/data-sr-list="([a-z_.]+)"[\s\S]*?<\/table>/g)].map((m) => ({ mark: m[1], body: (m[0].match(/<tbody>([\s\S]*)<\/tbody>/) ?? ["", ""])[1] }));

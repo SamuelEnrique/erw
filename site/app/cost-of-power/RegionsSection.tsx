@@ -231,10 +231,14 @@ function AbPanel({ q, c, table, index }: { q: Q; c: Choice; table: TableFile; in
 
 const th = "px-2 py-1 font-normal", td = "px-2 py-1";
 /** A small table of one of a place's lists. `cols`: a head and what a row draws under it. */
-/** `wide`: a column of a document's words; `name`: a column of long names. On a phone each keeps a least width (14 and
- *  10 rem), so a row is a few lines tall and the list scrolls sideways inside its frame, as it already did: at the
- *  frame's 358 px a column of words was 75 px wide, a row ten lines tall, and PJM's panel 8,103 px (seen at 390 px). */
-const WIDE = "min-w-56 sm:min-w-0", NAME = "min-w-40 sm:min-w-0";
+/** `wide`: a column of a document's words; `name`: a column of long names. On a phone each keeps a least width, so a
+ *  row is a few lines tall and the list scrolls sideways inside its frame, as it already did: at the frame's 358 px a
+ *  column of words was 75 px wide, a row ten lines tall, and PJM's panel 8,103 px (seen at 390 px).
+ *  Since a row's first cell stays in place (below), the widths are those that fit a phone's frame together: the frame
+ *  is 326 px inside the panel; a name's cell 7 rem and its padding (128 px) leaves 198 px in view, and a column of
+ *  words 11 rem and its padding (192 px) is seen whole in it. The row header's own width is set on a block inside
+ *  it: the site's rule for a row header (5.5 em, app/tokens.css) outranks a width class on the cell itself. */
+const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block min-w-28 sm:min-w-0";
 function Rows({ caption, head, rows, mark, about: source }: { caption: string; head: { label: string; right?: boolean; tip?: ReactNode; wide?: boolean; name?: boolean }[]; rows: { key: string; cells: ReactNode[] }[]; mark: string; about?: ReactNode }) {
   if (!rows.length) return null;
   return (
@@ -248,7 +252,7 @@ function Rows({ caption, head, rows, mark, about: source }: { caption: string; h
             (app/tokens.css), so on a phone a row keeps its name beside its figures (seen at 390 px: with the frame
             scrolled to a hub's figures, the hub's name was out of view and only "day-ahead" told the rows apart) */}
         <tbody>{rows.map((r) => <tr key={r.key} className="border-b border-rule align-top">{r.cells.map((cell, i) => (i === 0
-          ? <th key={i} scope="row" className={[td, "text-left font-normal", head[0]?.name ? NAME : ""].filter(Boolean).join(" ")} data-sr-row-head="1">{cell}</th>
+          ? <th key={i} scope="row" className={`${td} text-left font-normal`} data-sr-row-head="1">{head[0]?.name ? <span className={HEAD_NAME}>{cell}</span> : cell}</th>
           : <td key={i} className={[td, head[i]?.right ? "whitespace-nowrap text-right" : "", head[i]?.wide ? WIDE : head[i]?.name ? NAME : ""].filter(Boolean).join(" ")} data-sr-wide={head[i]?.wide ? "1" : undefined}>{cell}</td>))}</tr>)}</tbody>
       </table>
     </div>
