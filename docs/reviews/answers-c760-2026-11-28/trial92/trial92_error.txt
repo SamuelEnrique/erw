@@ -1,0 +1,4 @@
+region-cent (spp:SPPNORTH_HUB): 24 hours; mean absolute error, the 14:00 making on the cut tables 7.83 USD/MWh, the ledger's 19:00 making 7.92 USD/MWh; the price that came averaged 22.95
+ba-swpp (spp:SPPNORTH_HUB): 24 hours; mean absolute error, the 14:00 making on the cut tables 7.83 USD/MWh, the ledger's 19:00 making 7.92 USD/MWh; the price that came averaged 22.95
+region-cal (caiso:TH_SP15_GEN-APND): 24 hours; mean absolute error, the 14:00 making on the cut tables 7.04 USD/MWh, the ledger's 19:00 making 8.55 USD/MWh; the price that came averaged 35.25
+ba-ciso (caiso:TH_SP15_GEN-APND): 24 hours; mean absolute error, the 14:00 making on the cut tables 6.94 USD/MWh, the ledger's 19:00 making 8.36 USD/MWh; the price that came averaged 35.25
