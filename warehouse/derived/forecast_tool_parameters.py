@@ -119,8 +119,9 @@ def build(folder=FOLDER):
             continue
         pj = json.load(open(fp, encoding="utf-8"))
         cs = pj["capacity_factor_source"]
-        out.append(row(f"forecast:{plant}:{plant}:us", "capacity_factor", pj["capacity_factor"], "ratio", SOURCES["jedi"][0],
-                       "https://www.nlr.gov/analysis/jedi/models", str(pj.get("written_at", "")), plant, "us", "",
+        # session 11416: a file whose figure is not JEDI's names its own source (coal.json, the US fleet's 2025 figure)
+        out.append(row(f"forecast:{plant}:{plant}:us", "capacity_factor", pj["capacity_factor"], "ratio", cs.get("source", SOURCES["jedi"][0]),
+                       cs.get("source_url", "https://www.nlr.gov/analysis/jedi/models"), str(pj.get("written_at", "")), plant, "us", "",
                        f"{cs.get('file', '')}: {cs.get('cells', '')}"))
     d = pd.DataFrame(out)
     d["retrieved_at"] = d["retrieved_at"].where(d["retrieved_at"] != "", gwhen)

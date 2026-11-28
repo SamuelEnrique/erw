@@ -24,9 +24,10 @@ class ThePlantsCapacityFactors(unittest.TestCase):
         d = load().build()[0]
         cf = d[d["variable"] == "capacity_factor"]
         got = {e: (float(v), s, det) for e, v, s, det in zip(cf["entity"], cf["value"], cf["source"], cf["x_detail"])}
-        self.assertEqual(got["forecast:coal:coal:us"][:2], (0.85, "nlr:jedi_models"))
+        # session 11416: coal takes the US fleet's 2025 figure and names EIA as its source
+        self.assertEqual(got["forecast:coal:coal:us"][:2], (0.46, "eia:electricity/electric-power-operational-data"))
         self.assertEqual(got["forecast:biopower:biopower:us"][:2], (0.8, "nlr:jedi_models"))
-        self.assertIn("ProjectData!B17", got["forecast:coal:coal:us"][2])
+        self.assertIn("734,928,492 MWh", got["forecast:coal:coal:us"][2])
         self.assertIn("forecast:gas:natural_gas:us", got)
         self.assertFalse(d.duplicated(["entity", "variable"]).any())
 

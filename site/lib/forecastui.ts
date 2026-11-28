@@ -136,7 +136,7 @@ export const FIELDS: FieldDef[] = [
     applies: (t) => t !== "geothermal",
     source: (t, s, P) => {
       if (t === "natural_gas") return "JEDI's default for its gas plant, 0.65. It sets the fuel the plant burns.";
-      if (t === "coal") return `JEDI's default for its coal plant, ${P.coal?.capacity_factor ?? "not held"} (its workbook's ProjectData). It sets the MWh a production or kWh tax falls on; the coal burned is not modelled.`;
+      if (t === "coal") return `The US coal fleet's in 2025, ${P.coal?.capacity_factor ?? "not held"}: EIA-923's coal net generation over EIA-860M's coal nameplate (JEDI's workbook default is 0.85). It sets the MWh a production or kWh tax falls on; the coal burned is not modelled.`;
       if (t === "biopower") return `JEDI's default for its biopower plant, ${P.biopower?.capacity_factor ?? "not held"} (its workbook's ProjectData). It sets the MWh a production or kWh tax falls on; the biomass burned is not modelled.`;
       if (t === "csp_trough") return `JEDI's default for its trough plant, ${P.csp_trough?.capacity_factor ?? "not held"} (its workbook's ProjectData, at 7.65 kWh a square metre a day of direct sun). It sets the MWh a production or kWh tax falls on.`;
       const d = cfDefault(P, t, s);

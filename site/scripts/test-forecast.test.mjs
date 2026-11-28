@@ -736,7 +736,7 @@ test("coal, the fifth plant type (session 10822): EIA's case 1 and JEDI's coal m
   assert.equal(d.life, 40);
   near(d.capex, F.round(e.states.wy.usd_per_kw * F.to2025(P, 2023), 2), 1e-12, "Wyoming's EIA cost in 2025 dollars");
   assert.equal(d.taxable, 45.6198);  // 828,000,000 / 1,815,000,000, the workbook's facility and equipment over its default cost
-  assert.equal(d.cf, 0.85);  // JEDI's coal default (coal.json), for the production taxes
+  assert.equal(d.cf, 0.46);  // the US coal fleet in 2025 (coal.json, session 11416; JEDI default 0.85), for the production taxes
   // JEDI's default cost a MW at Texas, the workbook's own: 1,815,000,000 / 600 MW, 2011 dollars
   assert.equal(P.jediCosts.technologies.coal.states.tx.cost_usd_per_mw, 3025000); assert.equal(P.jediCosts.technologies.coal.dollar_year, 2011);
   // the four other types keep their defaults

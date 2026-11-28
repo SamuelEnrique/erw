@@ -1,8 +1,9 @@
 {
- "about": "The coal plant's output (docs/methods/forecast.md, section 14): JEDI's default capacity factor for its coal plant, which sets the MWh a production or kWh tax falls on. The coal the plant burns is not modelled and no coal severance rule is held. Read by chain 740, session 10822, 27 November 2026, from the workbook window A kept on 26 November (warehouse/raw/nlr_jedi on the data machine).",
- "capacity_factor": 0.85,
- "capacity_factor_source": {"value": 0.85, "cells": "ProjectData!B17, Capacity Factor (Percentage), 0.85 (the saved 600 MW project in South Dakota)", "file": "01d-jedi-coal-model-rel-c12-23-16.xlsm"},
+ "about": "The coal plant's output (docs/methods/forecast.md, section 14): the capacity factor that sets the MWh a production or kWh tax falls on. Since session 11416 (the ready branch for the changed-since audit's /impact finding 5) it is the US coal fleet's 2025 figure, 0.46, in place of JEDI's workbook default, 0.85, kept below as jedi_default. The coal the plant burns is not modelled and no coal severance rule is held. JEDI's figure was read by chain 740, session 10822, 27 November 2026, from the workbook window A kept on 26 November (warehouse/raw/nlr_jedi on the data machine).",
+ "capacity_factor": 0.46,
+ "capacity_factor_source": {"value": 0.46, "cells": "US coal net generation in 2025, 734,928,492 MWh (EIA-923 by way of EIA's electric power operational data, eia_state_generation_monthly, eia:generation:US:COW), over the coal nameplate of EIA-860M (181,826.5 MW operating in September 2026, with the 2,626.0 MW retired from January 2025 184,452.5 MW) times 8,760 hours: 0.455 to 0.461, 0.46 to two places", "file": "eia_state_generation_monthly; eia860m_operating_generators; eia860m_retired_generators", "source": "eia:electricity/electric-power-operational-data", "source_url": "https://www.eia.gov/electricity/data/browser/", "measured_by": "the changed-since audit of 28 November 2026, docs/reviews/changed-since-audit-2026-11-28/impact/coal_cf.out"},
+ "jedi_default": {"value": 0.85, "cells": "ProjectData!B17, Capacity Factor (Percentage), 0.85 (the saved 600 MW project in South Dakota)", "file": "01d-jedi-coal-model-rel-c12-23-16.xlsm"},
  "notice": "NLR's data terms (https://www.nlr.gov/disclaimer): the user is granted the right, without any fee or cost, to use or copy the Data, provided that this entire notice appears in all copies of the Data; credit DOE/NLR/ALLIANCE; the Data are provided as is.",
- "written_at": "2026-11-27T03:35:00Z",
- "written_by": "chain 740, session 10822 (by hand from the workbook's cell)"
+ "written_at": "2026-11-28T17:30:00Z",
+ "written_by": "chain 740, session 10822 (JEDI's cell, by hand); session 11416, chain 770 (the fleet's 2025 figure, from the audit's measure)"
 }
