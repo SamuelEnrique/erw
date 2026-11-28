@@ -381,6 +381,25 @@ def first_filed_periods(ciks, raw=None):
     return out
 
 
+# Equities audit finding 2 (session 11403), readied by session 11416 for Samuel's ruling: a listing whose business another
+# listed company consolidates, so that one business is not counted twice in a segment. The consolidating company is kept
+# in the count (its statements hold the whole business); the other stays in the list, marked, and out of the count.
+CONSOLIDATED = {
+    "PAA": ("PAGP", "Plains GP Holdings consolidates Plains All American Pipeline: one revenue in every period both filed"),
+    "SUN": ("SUNC", "SunocoCorp consolidates Sunoco LP: one revenue in every period both filed"),
+    "CMS-PB": ("CMS", "CMS Energy owns Consumers Energy's common stock and consolidates it"),
+    "SCE-PG": ("EIX", "Edison International owns Southern California Edison's common stock and consolidates it"),
+    "PCG-PE": ("PCG", "PG&E Corp owns Pacific Gas and Electric's common stock and consolidates it"),
+}
+
+
+def counted_in(companies):
+    """{ticker: the consolidating company's ticker} for each listing of CONSOLIDATED whose consolidating company is listed
+    too; the segment counts leave such a listing out where both share the segment."""
+    have = {c["ticker"].upper(): c for c in companies}
+    return {tk: p for tk, (p, _) in CONSOLIDATED.items() if tk in have and p in have}
+
+
 def company_files(built, universe, fund, first=None):
     """index.json's companies and one series file a company (prices null with their reason, the statements as filed).
     first: {cik: first own 10-Q or 10-K period} (first_filed_periods), for the note of a company whose facts start lately."""
@@ -422,7 +441,14 @@ def build(built):
     fund = table_or_none("equity_fundamentals_quarterly")
     first = first_filed_periods(list(universe["cik"])) if universe is not None else None
     companies, cfiles = company_files(built, universe, fund, first) if universe is not None else ([], {})
-    n = {i: sum(1 for c in companies if i in c["segments"]) for i, _ in SEGMENTS}
+    once = counted_in(companies)
+    by_tk = {c["ticker"].upper(): c for c in companies}
+    for c in companies:
+        p = once.get(c["ticker"].upper())
+        c["counted_in"] = p
+        c["counted_why"] = (f"counted once, in {p}: {CONSOLIDATED[c['ticker'].upper()][1]}" if p else None)
+    n = {i: sum(1 for c in companies if i in c["segments"]
+                and not (c["counted_in"] and i in by_tk[c["counted_in"]]["segments"])) for i, _ in SEGMENTS}
     segs = []
     for i, l in SEGMENTS:
         if universe is None:

@@ -74,6 +74,13 @@ storage, and hydrogen and fuel cells hold no company: no code is any of them alo
 Cheniere and the other LNG exporters file under 4924 with the local gas distributors, so they are in midstream and in
 regulated utilities, with the note. A named list for the six would be judgment: for the owner's ruling.
 
+A business listed twice is counted once (equities audit finding 2, readied for the owner's ruling by session 11416). A
+listing whose business another listed company consolidates (Plains All American Pipeline in Plains GP Holdings, Sunoco
+LP in SunocoCorp, Consumers Energy in CMS Energy, Southern California Edison in Edison International, Pacific Gas and
+Electric in PG&E Corp: `CONSOLIDATED` in `warehouse/derived/equity_page_files.py`) stays in the list, marked
+`counted_in` with the reason in `counted_why`, and is left out of a segment's count where the consolidating company
+shares the segment; a segment's sum or line counts it once, by the consolidating company.
+
 The SIC of each listed company is read from its submissions file: once from the SEC's nightly bulk file of all of them
 (1.6 GB, one request on 27 November 2026), kept in `warehouse/raw/sec_edgar/sic_cache.csv`; afterwards only a listed
 company new to the cache is asked for. `directory_id` is the `company_directory` row of the same legal name, case,
