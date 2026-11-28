@@ -162,10 +162,18 @@ ok(congOf(er).includes("ERCOT Hub Average (HB_HUBAVG)") && congOf(er).includes("
 // the stated requests: a megawatt column only where a row holds a figure (the documents print sizes as phrases)
 const totalsOf = (html) => (html.match(/data-sr-list="large_load\.queue_totals"[\s\S]*?<\/table>/) ?? [""])[0];
 const texOpen = draw("view=allgrids&sropen=region-tex");
-ok(/<th[^>]*>MW<\/th>/.test(totalsOf(er)) && (totalsOf(er).match(/<th /g) ?? []).length === 5 && totalsOf(er).includes('data-raw="12500"'), "a place whose stated requests carry megawatts: the column, each figure its file's");
-ok(totalsOf(texOpen).includes("12.5 GW of requests, as the made-up filing prints it") && !/<th[^>]*>MW<\/th>/.test(totalsOf(texOpen)) && (totalsOf(texOpen).match(/<th /g) ?? []).length === 4, "a place whose stated requests carry none: no empty megawatt column, the phrase as printed");
+const headsOf = (html) => ((html.match(/<thead>[\s\S]*?<\/thead>/) ?? [""])[0].match(/<th /g) ?? []).length;
+ok(/<th[^>]*>MW<\/th>/.test(totalsOf(er)) && headsOf(totalsOf(er)) === 5 && totalsOf(er).includes('data-raw="12500"'), "a place whose stated requests carry megawatts: the column, each figure its file's");
+ok(totalsOf(texOpen).includes("12.5 GW of requests, as the made-up filing prints it") && !/<th[^>]*>MW<\/th>/.test(totalsOf(texOpen)) && headsOf(totalsOf(texOpen)) === 4, "a place whose stated requests carry none: no empty megawatt column, the phrase as printed");
 // a list's columns of long words and long names keep a least width on a phone (a row ten lines tall at 390 px)
-ok((er.match(/class="px-2 py-1 min-w-56 sm:min-w-0" data-sr-wide="1"/g) ?? []).length >= 4 && /class="px-2 py-1 min-w-40 sm:min-w-0"/.test(er), "a list's columns of a document's words keep 14 rem on a phone, its names 10 rem");
+ok((er.match(/class="px-2 py-1 min-w-56 sm:min-w-0" data-sr-wide="1"/g) ?? []).length >= 4 && /class="px-2 py-1 text-left font-normal min-w-40 sm:min-w-0"/.test(er), "a list's columns of a document's words keep 14 rem on a phone, its names 10 rem");
+// a row of a list keeps its name beside its figures: its first cell is the row's header, which the site keeps in place
+{
+  const lists = [...er.matchAll(/data-sr-list="([a-z_.]+)"[\s\S]*?<\/table>/g)].map((m) => ({ mark: m[1], body: (m[0].match(/<tbody>([\s\S]*)<\/tbody>/) ?? ["", ""])[1] }));
+  const bad = lists.filter((l) => { const rows = l.body.split("<tr").slice(1); return !rows.length || rows.some((r) => !/^[^>]*><th scope="row" class="px-2 py-1 text-left font-normal[^"]*" data-sr-row-head="1">/.test(r) || (r.match(/<th /g) ?? []).length !== 1); });
+  ok(lists.length >= 8 && bad.length === 0, `every row of a place's ${lists.length} lists begins with its header cell, one a row (${bad.map((l) => l.mark).join(", ")})`);
+  ok(/<th scope="row" class="px-2 py-1 text-left font-normal" data-sr-row-head="1">ERCOT Hub Average<\/th>/.test(er), "a hub's name is the header of its row of prices");
+}
 ok(tips(nyOpen).some((t) => t.startsWith("too few: fewer than 300 days")) && !/data-sr-trend="intensity_by_hour"[\s\S]{0,900}<svg/.test(nyOpen), "a trend the file holds too little of is said so, and no line is drawn");
 ok(tips(nyOpen).some((t) => t.startsWith("not held: no net generation by source is held")) && tips(nyOpen).some((t) => t === "license needed: the list is held with its tables (made-up words of the builder)"), "an empty list says why in the file's own words: the mix, and the datacenters there");
 const socoOpen = draw("view=allgrids&sropen=ba-soco");
