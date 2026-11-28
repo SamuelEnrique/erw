@@ -1,0 +1,29 @@
+built 2026-11-28T03:11:13Z
+DEFAULT (ERCOT): the newest 35 days 2026-10-24 to 2026-11-28 days 35 hours drawn 841
+   Highest peak demand 65,888 on 2026-11-02
+   alerts heading 0 rows drawn 0
+OPEN caiso 2026-10-24 2026-11-28 hours 841 [('demand_peak', '32,785', '2026-11-19'), ('out_max', '29,078', '2026-11-04'), ('cons_hours', '307', '2026-10-27')] alerts 0
+OPEN ercot 2026-10-24 2026-11-28 hours 841 [('demand_peak', '65,888', '2026-11-02')] alerts 0
+OPEN spp 2026-10-24 2026-11-28 hours 841 [('demand_peak', '41,698', '2026-11-26'), ('out_max', '30,514', '2026-11-05'), ('cons_hours', '740', '2026-11-20')] alerts None
+OPEN miso 2026-10-24 2026-11-28 hours 840 [('demand_peak', '82,559', '2026-11-25')] alerts None
+OPEN pjm 2026-10-24 2026-11-28 hours 840 [('demand_peak', '107,114', '2026-11-25')] alerts None
+OPEN nyiso 2026-10-24 2026-11-28 hours 841 [('demand_peak', '19,392', '2026-11-25')] alerts None
+OPEN isone 2026-10-24 2026-11-28 hours 841 [('demand_peak', '15,902', '2026-11-25')] alerts None
+CUT caiso caiso_heat_2020 79 drawn 40 last drawn 2020-08-17 last in window 2020-08-24
+CUT caiso caiso_heat_2022 44 drawn 40 last drawn 2022-09-08 last in window 2022-09-09
+DAILY caiso 2268 differ 9 {0: 252} [{'day': '2026-10-26', 'col': 'out_mean', 'file': 20794.0, 'restated': 20793.9}, {'day': '2026-11-09', 'col': 'out_mean', 'file': 23548.7, 'restated': 23548.6}, {'day': '2026-11-15', 'col': 'out_mean', 'file': 20817.7, 'restated': 20817.6}]
+DAILY ercot 2268 differ 143 {0: 252} [{'day': '2020-03-02', 'col': 'adder_hours', 'file': 11, 'restated': 6}, {'day': '2020-03-03', 'col': 'adder_hours', 'file': 12, 'restated': 3}, {'day': '2020-03-04', 'col': 'adder_hours', 'file': 2, 'restated': 0}]
+DAILY spp 2268 differ 63 {0: 252} [{'day': '2026-11-19', 'col': 'out_mean', 'file': 26828.1, 'restated': 26828.2}, {'day': '2026-11-22', 'col': 'out_mean', 'file': 21814.1, 'restated': 21814.2}, {'day': '2026-11-26', 'col': 'out_mean', 'file': 22089.9, 'restated': 22090.0}]
+DAILY miso 2259 differ 0 {0: 251, -1: 1} []
+DAILY pjm 2259 differ 0 {0: 251, -1: 1} []
+DAILY nyiso 2268 differ 0 {0: 252} []
+DAILY isone 2268 differ 0 {0: 252} []
+ALERTS_BY_DAY {'caiso': {'days': 3072, 'mismatch': [], 'n_mismatch': 0, 'alerts_on_days_not_in_daily': 1586}, 'ercot': {'days': 3071, 'mismatch': [], 'n_mismatch': 0, 'alerts_on_days_not_in_daily': 60}}
+RECENT caiso {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 841, 'first_hour': '2026-10-24T07:00:00Z', 'last_hour': '2026-11-28T07:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T07:00:00Z', 'last_forecast_hour': '2026-11-28T07:00:00Z', 'first_demand_day': '2026-10-24'}
+RECENT ercot {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 841, 'first_hour': '2026-10-24T05:00:00Z', 'last_hour': '2026-11-28T05:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T05:00:00Z', 'last_forecast_hour': '2026-11-28T05:00:00Z', 'first_demand_day': '2026-10-24'}
+RECENT spp {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 841, 'first_hour': '2026-10-24T05:00:00Z', 'last_hour': '2026-11-28T05:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T05:00:00Z', 'last_forecast_hour': '2026-11-27T05:00:00Z', 'first_demand_day': '2026-10-24'}
+RECENT miso {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 840, 'first_hour': '2026-10-24T05:00:00Z', 'last_hour': '2026-11-28T04:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T04:00:00Z', 'last_forecast_hour': '2026-11-28T04:00:00Z', 'first_demand_day': '2026-10-24'}
+RECENT pjm {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 840, 'first_hour': '2026-10-24T04:00:00Z', 'last_hour': '2026-11-28T04:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T04:00:00Z', 'last_forecast_hour': '2026-11-28T04:00:00Z', 'first_demand_day': '2026-10-24'}
+RECENT nyiso {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 841, 'first_hour': '2026-10-24T04:00:00Z', 'last_hour': '2026-11-28T04:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T04:00:00Z', 'last_forecast_hour': '2026-11-28T04:00:00Z', 'first_demand_day': '2026-10-24'}
+RECENT isone {'start': '2026-10-24', 'end': '2026-11-28', 'days_in_window': 36, 'hours_rows': 841, 'first_hour': '2026-10-24T04:00:00Z', 'last_hour': '2026-11-28T04:00:00Z', 'last_day_rows': 0, 'last_day_demand_hours': 0, 'last_day_forecast_hours': 0, 'last_demand_hour': '2026-11-27T04:00:00Z', 'last_forecast_hour': '2026-11-28T04:00:00Z', 'first_demand_day': '2026-10-24'}
+status {'caiso': ['shown', 'shown', 'shown', 'not published', 'shown', 'source needed'], 'ercot': ['shown', 'source needed', 'source needed', 'shown', 'shown', 'source needed'], 'spp': ['shown', 'shown', 'shown', 'not published', 'not read', 'source needed'], 'miso': ['shown', 'paused', 'paused', 'paused', 'paused', 'source needed'], 'pjm': ['shown', 'license needed', 'license needed', 'license needed', 'license needed', 'source needed'], 'nyiso': ['shown', 'license needed', 'license needed', 'license needed', 'license needed', 'source needed'], 'isone': ['shown', 'license needed', 'license needed', 'license needed', 'license needed', 'source needed']} index matches True
