@@ -51,6 +51,27 @@ class TheBacktestTables(unittest.TestCase):
         with self.assertRaises(ValueError):
             pbt.table([f], "demand", "2026-11-29T05:00:00Z")
 
+    def test_the_price_shape_keeps_a_place_and_its_hub(self):
+        # run.py write_price_table: entity the place (or a hub of price_hubs.json), x_hub its hub, no horizon column
+        cols = "entity,variable,ts_utc,value,unit,freq,source,x_place,x_hub,x_method,x_made_utc,x_lo,x_hi,x_kind\n"
+        ts = pd.date_range("2025-01-01", periods=48, freq="h", tz="UTC")
+        body = "".join(f"{ent},lmp_dam_forecast_regression,{t:%Y-%m-%dT%H:%M:%SZ},{30 + i % 5},USD/MWh,PT1H,erw:predict,{pl},"
+                       f"spp:SPPNORTH_HUB,regression,{(t - pd.Timedelta(hours=30)):%Y-%m-%dT%H:%M:%SZ},20,40,backtest\n"
+                       for ent, pl in (("eia930:CENT", "region-cent"), ("eia930:SWPP", "ba-swpp")) for i, t in enumerate(ts))
+        t, _ = pbt.table([self.frame(HEAD + cols + body)], "price", "2026-11-29T05:00:00Z")
+        self.assertEqual(len(t), 96)
+        self.assertEqual(set(t.x_hub), {"spp:SPPNORTH_HUB"})
+        self.assertEqual(set(t.x_horizon_days), {""})
+        self.assertEqual(set(t.unit), {"USD/MWh"})
+
+    def test_two_places_on_one_hub_as_the_entity_are_refused(self):
+        # the old shape's price file named the hub as the entity, so two places of one hub repeated a key
+        cols = "entity,variable,ts_utc,value,unit,freq,source,x_place,x_method,x_made_utc,x_lo,x_hi,x_kind\n"
+        body = "".join(f"spp:SPPNORTH_HUB,lmp_dam_forecast,2025-01-01T0{h}:00:00Z,30,USD/MWh,PT1H,erw:predict,{pl},regression,"
+                       f"2024-12-31T00:00:00Z,,,backtest\n" for pl in ("region-cent", "ba-swpp") for h in range(3))
+        with self.assertRaises(ValueError):
+            pbt.table([self.frame(HEAD + cols + body)], "price", "2026-11-29T05:00:00Z")
+
     def test_a_row_without_its_figure_is_refused(self):
         text = HEAD + COLS + rows("demand_forecast_regression_mw", "regression", 24)
         f = self.frame(text.replace(",1003,", ",,", 1))
