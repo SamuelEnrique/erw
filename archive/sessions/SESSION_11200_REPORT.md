@@ -35,6 +35,7 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 - Four CIK numbers first written from memory into the EDGAR script; replaced by `equity_universe`'s before any request.
 - The first trial of five-tools request 63 drew the ledger's own making; rerun with the ledger set aside.
 - Gate 3's first full run failed its site build for memory while a replication ran beside it; rerun.
+- Drive C filled (1 GB free at 14:14 UTC): the SPP South pull, run with `--out-dir warehouse/output`, put its 31 GB raw capture under `warehouse/output/raw/`. A scratch back-pull died on the full disk and gate 3's second run failed 165 tests on it. The capture was gzipped in place (SHA-256 checked, 25.7 GB freed) and moved to `warehouse/raw/`; a memory note written.
 
 ## Decisions made without you
 
