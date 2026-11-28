@@ -1,0 +1,11 @@
+index: 89057 bytes drawn; em dash none
+index_policy: 17651 bytes drawn; em dash none
+fpl: 214499 bytes drawn; em dash none
+google: 31546 bytes drawn; em dash none
+orsted: 31914 bytes drawn; em dash none
+ceg: 39774 bytes drawn; em dash none
+READ: ...EIA-860M's operating inventory here is of October 2026 and its planned inventory of September 2026, so a generator that began operating between the two is counted in both, in operating and in planned MW.
+(node:10892) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c770-s-cs/site/lib/cells.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c770-s-cs\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
