@@ -1,0 +1,52 @@
+rows: {'restated': 1114}
+rows whose series file ends on another day than the row's latest: 0
+--- Part 1, each row's figures from its own series file: 21801 figures compared, 17 differ (17 of them on public rows)
+  30-day high                     181 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  30-day low                      181 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  avg30: count                    181 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  avg30: mean                     181 compared,    4 differ (4 public), largest gap 5.66667e-05 (ercot-hb-hubavg-rt-offpeak)
+      ercot-lz-south-rt: mine 42.34095333333333 file 42.3409
+      ercot-hb-hubavg-rt-offpeak: mine 34.84194333333333 file 34.842
+      spp-sppsouth-hub-spark: mine 1.6696466666666667 file 1.6697
+      ercot-hb-busavg-da-minus-rt: mine 1.4105535714285715 file 1.4105
+  avg365: count                  1049 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  avg365: drawn or not              1 compared,    1 differ (1 public), largest gap 1 (eia-plant-fuel-cost-mt-ng-cost-per-mmbtu)
+      eia-plant-fuel-cost-mt-ng-cost-per-mmbtu: mine 1.0 file 0.0
+  avg365: latest less mean       1049 compared,    0 differ (0 public), largest gap 9.97245e-05 (ercot-hb-hubavg-da-offpeak)
+  avg365: mean                   1049 compared,    1 differ (1 public), largest gap 5.26882e-05 (spp-swpw-as-price-dam-regdn)
+      spp-swpw-as-price-dam-regdn: mine 12.837947311827957 file 12.838
+  avg7: count                     181 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  avg7: mean                      181 compared,    8 differ (8 public), largest gap 6e-05 (spp-sppsouth-hub-rt-battery)
+      ercot-hb-hubavg-rt: mine 25.507542857142855 file 25.5076
+      ercot-hb-south-rt: mine 26.167057142857143 file 26.167
+      ercot-hb-hubavg-heat: mine 9.637657142857142 file 9.6376
+      ercot-hb-busavg-spark: mine 7.611457142857143 file 7.6114
+  latest                         1114 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  move d: base date               181 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  move d: change                  181 compared,    0 differ (0 public), largest gap 0.0001 (ercot-hb-north-da)
+  move d: held or not             933 compared,    0 differ (0 public), largest gap 0 (ercot-nodes-all-basis-p50)
+  move d: percent shown            12 compared,    0 differ (0 public), largest gap 0.005 (eia-henry-hub-spot)
+  move m: base date               928 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  move m: change                  928 compared,    0 differ (0 public), largest gap 0.0001 (ercot-hb-west-rt)
+  move m: held or not             186 compared,    0 differ (0 public), largest gap 0 (eia-gas-price-pg1-saz)
+  move m: percent shown           497 compared,    0 differ (0 public), largest gap 0.005 (eia-gas-price-pg1-sms)
+  move w: base date               371 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  move w: change                  371 compared,    0 differ (0 public), largest gap 0.0001 (spp-sppsouth-hub-da)
+  move w: held or not             743 compared,    0 differ (0 public), largest gap 0 (ercot-nodes-all-basis-p50)
+  move w: percent shown           202 compared,    0 differ (0 public), largest gap 0.00496464 (eia-heating-price-w-epllpa-prs-sal-dpg)
+  move y: base date              1059 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  move y: change                 1059 compared,    0 differ (0 public), largest gap 0.0001 (imf-pcps-pnick)
+  move y: held or not              55 compared,    0 differ (0 public), largest gap 0 (spp-sppsouth-hub-rt)
+  move y: percent shown           640 compared,    0 differ (0 public), largest gap 0.00498465 (eia-gas-price-prs-swv)
+  move ytd: base date            1051 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  move ytd: change               1051 compared,    0 differ (0 public), largest gap 0.0001 (caiso-th-sp15-gen-apnd-da-battery)
+  move ytd: held or not            63 compared,    1 differ (1 public), largest gap 1 (eia-plant-fuel-cost-mt-ng-cost-per-mmbtu)
+      eia-plant-fuel-cost-mt-ng-cost-per-mmbtu: mine 1.0 file 0.0
+  move ytd: percent shown         632 compared,    0 differ (0 public), largest gap 0.005 (eia-emd-epd2d-pte-r20-dpg-retail)
+  range hi                       1050 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  range lo                       1050 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  range n                        1050 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  range position                 1046 compared,    1 differ (1 public), largest gap 5.0174e-05 (spp-sppsouth-hub-da)
+      spp-sppsouth-hub-da: mine 0.1282498259758889 file 0.1283
+  trend: points the same         1114 compared,    1 differ (1 public), largest gap 1 (eia-plant-fuel-cost-mt-ng-cost-per-mmbtu)
+      eia-plant-fuel-cost-mt-ng-cost-per-mmbtu: mine 0.0 file 1.0
