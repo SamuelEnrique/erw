@@ -290,15 +290,18 @@ REGION_TABLES="eia930_region_hourly eia930_ba_demand_hourly eia930_ba_supply_hou
 PAIR_SOURCE_TABLES="eia930_region_pair_hourly eia930_ba_interchange_hourly_$((y - 1)) eia930_ba_interchange_hourly_${y}"
 PAIR_TABLES="interchange_pair_daily interchange_pair_monthly ba_trade_partners interchange_event_pairs"
 declare -A was_t
-for t in $REGION_TABLES $PAIR_SOURCE_TABLES eia930_region_fuel_hourly $PAIR_TABLES; do was_t[$t]="$(sha_of "$t")"; done
+for t in $REGION_TABLES $PAIR_SOURCE_TABLES eia930_region_fuel_hourly eia930_ba_wind_solar_hourly $PAIR_TABLES; do was_t[$t]="$(sha_of "$t")"; done
 if grep -q "^dm_regions_download ok" "$status"; then
   soft_step dm_regions_tables "$PYTHON" warehouse/connectors/eia930_region_hourly.py --from-raw
   soft_step dm_regions_fuel "$PYTHON" warehouse/connectors/eia930_region_fuel_hourly.py --files "EIA930_BALANCE_${half_before}.csv" "EIA930_BALANCE_${half_now}.csv"
+  # session 10000 (chain 701, predict data request 10): wind and solar by balancing authority, rebuilt whole from the saved
+  # files (a few minutes; no request)
+  soft_step dm_ba_wind_solar "$PYTHON" warehouse/connectors/eia930_ba_wind_solar_hourly.py
 fi
 if grep -q "^dm_interchange_download ok" "$status"; then
   soft_step dm_interchange_tables "$PYTHON" warehouse/connectors/eia930_ba_interchange_hourly.py --from-raw
 fi
-for t in $REGION_TABLES $PAIR_SOURCE_TABLES eia930_region_fuel_hourly; do
+for t in $REGION_TABLES $PAIR_SOURCE_TABLES eia930_region_fuel_hourly eia930_ba_wind_solar_hourly; do
   if [ "$(sha_of "$t")" != "${was_t[$t]}" ]; then soft_step "dm_stores_$t" "$PYTHON" warehouse/table_stores.py "$t" --no-redivis; fi
 done
 soft_step dm_region_files "$PYTHON" warehouse/derived/region_files.py
@@ -313,10 +316,45 @@ soft_step dm_authority_facts "$PYTHON" warehouse/derived/authority_facts.py
 # Session 8012 (chain 505, part D1): the day-ahead demand forecast beside the demand that came (two tables and
 # site/data/regions/forecast/), from the six-month files saved above and eia930_ba_demand_hourly
 soft_step dm_forecast_error "$PYTHON" warehouse/derived/forecast_error.py
+# Session 10000 (chain 701, predict data request 14): EIA-930 demand by sub-region, the last 90 whole days
+# (eia930_subba_demand_hourly; EIA's API, 82 sub-regions), refreshed daily as the authority tables are; its stores when it
+# moved. On 26 and 27 November 2026 EIA's API answered 504: the step fails then and the table keeps its rows
+was_subba="$(sha_of eia930_subba_demand_hourly)"
+soft_step dm_subba "$PYTHON" warehouse/connectors/eia930_subba.py
+if [ "$(sha_of eia930_subba_demand_hourly)" != "$was_subba" ]; then soft_step dm_stores_subba "$PYTHON" warehouse/table_stores.py eia930_subba_demand_hourly --no-redivis; fi
 # Session 10000 (chain 701, data request 1 of docs/state/data_requests_predict.md, chain 730): the ERW's own demand
 # forecast, made once a day from the tables as they stand after the EIA-930 refresh; it appends tomorrow's forecast to
 # site/data/predict/ledger_demand.csv (never rewriting a row) and rewrites the page files there. No network, no model
 soft_step dm_predict "$PYTHON" warehouse/predict/run.py
+# Session 10000 (chain 701, predict data request 13): run.py forecasts 64 places since landing row 9 of window2 (about 70
+# minutes alone; kept whole, so index.json and scores.json list all 64: the desk's choice), and right after it the hub
+# prices' forecast (site/data/predict/price_hubs.json, and a row of ledger_price_hubs.csv a day; about 9 minutes). No network
+soft_step dm_predict_price_hubs "$PYTHON" warehouse/predict/price_hubs.py
+# Session 10000 (chain 701, data requests 2 and 5 of docs/state/data_requests_predict.md): the two ledgers as the tables
+# predict_demand_forecasts and predict_price_forecasts (warehouse/predict/predict_tables.py: every forecast as made, keyed
+# by the hour it was made), then each table's stores (the validator, its coverage row, the archive; no Redivis draft
+# while its storage is full). No network, no model
+soft_step dm_predict_tables "$PYTHON" warehouse/predict/predict_tables.py
+soft_step dm_predict_tables_stores_demand "$PYTHON" warehouse/table_stores.py predict_demand_forecasts --no-redivis
+soft_step dm_predict_tables_stores_price "$PYTHON" warehouse/table_stores.py predict_price_forecasts --no-redivis
+# Session 10000 (chain 701, data request 8 (a) of docs/state/data_requests_predict.md, chain 730): wind and solar by region
+# against ERCOT's and CAISO's own forecasts (site/data/predict/wind_solar.json, and a row of ledger_wind_solar.csv a day),
+# right after the day's forecast; about a minute. No network, no model
+soft_step dm_predict_wind_solar "$PYTHON" warehouse/predict/wind_solar.py
+# Session 10000 (chain 701, data request 6 of docs/state/data_requests_predict.md, chain 730): the demand forecast two to
+# seven days ahead (site/data/predict/ahead.json), each horizon refit and scored against the same hour a week ago; about
+# 25 minutes and 1 GB of memory, right after the day's forecast. No network, no model
+soft_step dm_predict_ahead "$PYTHON" warehouse/predict/ahead.py
+# Session 10000 (chain 701, the second data request 15 of docs/state/data_requests_predict.md, chain 730): the demand
+# forecast's longer backtest from 1 July 2016 (site/data/predict/long_backtest.json, 64 places, by year; about 70
+# minutes alone), once a week, on Sundays (UTC): a year's score moves only as new days come in. No ledger, no network
+if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" warehouse/predict/long_backtest.py; fi
+# the second data request 16 of the same file: the day-ahead price forecast's longer backtest from 2016 for the ten price
+# places (site/data/predict/long_price.json, by year; about 15 minutes), beside it on Sundays. No ledger, no network
+if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" warehouse/predict/long_price.py; fi
+# the data request 18 of the same file: the 35 authorities added two to seven days ahead (site/data/predict/ahead_more.json,
+# ahead.py --more; about 70 minutes alone), beside them on Sundays; the daily ahead.json is unchanged. No ledger, no network
+if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_ahead_more "$PYTHON" warehouse/predict/ahead.py --more; fi
 # Session 8013 (chain 505, part D2): the operators' wind and solar forecasts beside the output (site/data/regions/
 # renewables_forecast.json), from caiso_wind_solar_forecast and ercot_wind_solar_forecast; no table of its own
 soft_step dm_renewable_forecast_error "$PYTHON" warehouse/derived/renewable_forecast_error.py
@@ -377,6 +415,13 @@ else
   fi
 fi
 
+# Session 10000 (chain 701, predict data request 19): SPP's mid-term load forecast beside its actual load, the 09:00 central
+# file of each of the last 10 days (a file saved in warehouse/raw/spp_mtlf/ is reused; 11 requests at most), and the
+# table's stores when it moved
+was_spp="$(sha_of spp_mtlf_hourly)"
+soft_step dm_spp_mtlf "$PYTHON" warehouse/connectors/spp_mtlf.py
+table_stores dm_spp_mtlf_stores spp_mtlf_hourly "$was_spp"
+
 # ---- 3. the page files ------------------------------------------------------------------------------------------------
 echo "== the page files (each rebuilt from the tables here; a failed builder leaves its file as it was)"
 soft_step dm_datacenter_page "$PYTHON" warehouse/derived/datacenter_page.py
@@ -393,9 +438,22 @@ soft_step dm_curtailment_worth "$PYTHON" warehouse/derived/curtailment_worth.py
 # page_keep.py takes a row of either build only where it is no older and no shorter than the held one: so the runner's
 # rows of the fuels and the other grids stand, and ERCOT's are refreshed here (the runner's are a rolling window).
 soft_step dm_board_page "$PYTHON" warehouse/derived/page_keep.py board
+# Session 10000 (chain 701, part D, the owner's ruling of 26 November 2026 gave the SEC a contact address): the listed
+# energy companies and their filed statements from SEC EDGAR (warehouse/connectors/sec_edgar.py; the contact string from
+# .env, four requests a second at most): the tickers file and a submissions file for each company new to it, then the XBRL
+# facts of each company that filed a 10-Q or 10-K since the last run (EDGAR's daily form indexes); each table's stores
+# (the validator, its coverage row, the archive; no Redivis draft from the daily step)
+soft_step dm_sec_universe "$PYTHON" warehouse/connectors/sec_edgar.py universe
+soft_step dm_sec_universe_stores "$PYTHON" warehouse/table_stores.py equity_universe --no-redivis
+soft_step dm_sec_fundamentals "$PYTHON" warehouse/connectors/sec_edgar.py fundamentals
+soft_step dm_sec_fundamentals_stores "$PYTHON" warehouse/table_stores.py equity_fundamentals_quarterly --no-redivis
 # Session 10000 (chain 701, part D4): the equities page files (docs/state/page_files_equities.md), from the warehouse's own
-# tables; the equity side is held until a source a license allows is read (docs/reviews/equities-sources-2026-11-26.md)
+# tables: the segments, the companies and their statements from the SEC tables above; share prices and index levels stay
+# held until a source a license allows is read (docs/reviews/equities-sources-2026-11-26.md)
 soft_step dm_equity_pages "$PYTHON" warehouse/derived/equity_page_files.py
+# Session 11200 (chain 760, part B): where the next gigawatts can go, every count side by side for the 13 regions, the
+# seven operators and the authorities of 5,000 MW (docs/state/page_files_siting_regions.md), from the tables above
+soft_step dm_siting_regions "$PYTHON" warehouse/derived/siting_regions.py
 # Session 349: the project map's copy (site/data/map.json, and map_v2.json for /resources), rebuilt each day from the
 # energy_projects this machine holds after the sync, so the queue positions placed by a city or a town (session 349)
 # and the day's queues reach /map without waiting for the monthly run. The same builder the monthly run calls.
@@ -593,8 +651,16 @@ group dm_test_regions "dm_region_files dm_interchange_pairs dm_industry_page dm_
 group dm_test_states "dm_states_page" "tests.test_session8014_states tests.test_session9000_states_laws" -- site/data/states
 # Session 9000 (chain 601): the congestion and conditions files, held to their contract (docs/state/page_files_conditions.md)
 group dm_test_conditions "dm_congestion_page dm_conditions_page" "tests.test_session9000_congestion tests.test_session9000_conditions" -- site/data/conditions
+# Session 11200 (chain 760): the siting regions files, held to their contract; a refused build is put back whole
+group dm_test_siting_regions "dm_siting_regions" "tests.test_session11200_siting_regions" -- site/data/siting/regions
 group dm_test_where_when "dm_where_when" "tests.test_session8014_where_when" -- site/data/curtailment/where_when.json
 group dm_test_storage_places "dm_storage_places dm_queue_places" "tests.test_session8014_storage_places" -- site/data/storage/places.json site/data/queue_places.json
+
+# Session 10000 (chain 701, data request 8 (b), chain 730): the real-time hub price beside the day-ahead price
+# (site/data/predict/rt_price.json, and ledger_rt_price.csv), the run's last step so it runs as late as the run goes
+# (about 20:30 to 21:30 UTC). The request asks for 22:00 or later, when tomorrow's day-ahead prices are held; on a day they
+# are not held yet the script writes its file without tomorrow's forecast and says so, as the request allows. No network
+soft_step dm_predict_rt_price "$PYTHON" warehouse/predict/rt_price.py
 
 # ---- 4. the commit ----------------------------------------------------------------------------------------------------
 echo "== status"

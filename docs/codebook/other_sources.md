@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 101 public tables (9 entities, 7 events, 85 series; tiers: 2 derived, 99 source); 101 documented in full.
+**What the family holds.** 107 public tables (10 entities, 7 events, 90 series; tiers: 4 derived, 103 source); 107 documented in full.
 
 - [`abs_suriname_electricity_annual`](#abs_suriname_electricity_annual): One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics Publication.
 - [`aedg_alaska_generation_monthly`](#aedg_alaska_generation_monthly): One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway.
@@ -41,11 +41,14 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`egrid_subregions_annual`](#egrid_subregions_annual): One eGRID2023 subregion's value of one measure (capacity, net generation, CO2 emissions and rates, resource mix) for data year 2023.
 - [`eia411_capacity_margins_annual`](#eia411_capacity_margins_annual): One NERC assessment area's value of one supply and demand measure (peak load, net internal demand, capacity resources, capacity margin) for one summer or winter season, actual or projected.
 - [`eia861m_utility_sales_monthly`](#eia861m_utility_sales_monthly): One sampled utility's retail sales, revenue or customers in one state and sector in one month, from Form EIA-861M.
+- [`eia930_ba_wind_solar_hourly`](#eia930_ba_wind_solar_hourly): One balancing authority's net generation from wind, or from solar, for one UTC hour, as EIA-930's six-month file prints it (adjusted where EIA adjusts).
 - [`elexon_gb_demand_daily`](#elexon_gb_demand_daily): Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
 - [`emi_nz_generation_demand_monthly`](#emi_nz_generation_demand_monthly): New Zealand's, the North Island's or the South Island's grid generation or demand in one month, from the Electricity Authority's EMI reports.
 - [`energinet_dk_production_hourly`](#energinet_dk_production_hourly): One Danish price area's (DK1 or DK2) value of one production, consumption or exchange measure in one hour, from Energinet's settlement data.
 - [`epe_brazil_consumption_monthly`](#epe_brazil_consumption_monthly): One Brazilian state's electricity consumption or consumers in one market class (captive or free) and sector in one month, from EPE's Statistical Yearbook raw data.
 - [`epra_kenya_electricity_annual`](#epra_kenya_electricity_annual): One fiscal year's value of one Kenyan generation capacity (by grid kind and technology) or electricity consumption (by customer category) measure, from EPRA's Energy and Petroleum Statistics Reports.
+- [`equity_fundamentals_quarterly`](#equity_fundamentals_quarterly): One statement line of one company for one period as one filing reported it (a later filing that repeats the period is a row of its own).
+- [`equity_universe`](#equity_universe): One exchange-listed US company whose SEC industry code (SIC) is an energy code of the written rule (docs/methods/equities.md).
 - [`fbos_fiji_electricity_annual`](#fbos_fiji_electricity_annual): Energy Fiji Limited's units produced or sold (in total or to one consumer class) in one year, from the Fiji Bureau of Statistics.
 - [`fema_disaster_declarations`](#fema_disaster_declarations): One FEMA disaster declaration for one designated area (a county, a tribal area or a statewide area), declared on or after 2015-01-01, from OpenFEMA.
 - [`fhwa_motor_fuel_monthly`](#fhwa_motor_fuel_monthly): The gallons of gasoline or of special fuels one state reports taxed in one month, from FHWA's Monthly Motor Fuel source data.
@@ -74,6 +77,8 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`nve_norway_reservoirs_weekly`](#nve_norway_reservoirs_weekly): One Norwegian area's (the country, a price area or a water region) hydropower reservoir filling, stored energy or capacity in one week, from NVE's reservoir statistics.
 - [`ons_brazil_balance_hourly`](#ons_brazil_balance_hourly): One Brazilian subsystem's (or the national interconnected system's) generation by source, load or net interchange in one hour, from ONS's energy balance.
 - [`owid_ember_electricity_annual`](#owid_ember_electricity_annual): One country's or region's electricity demand or power sector greenhouse gas emissions in one year, the Ember columns of Our World in Data's energy dataset.
+- [`predict_demand_forecasts`](#predict_demand_forecasts): One place's ERW forecast of demand for one UTC hour of a target day, as the forecast was made on its day (a model's output, not a published figure).
+- [`predict_price_forecasts`](#predict_price_forecasts): One place's ERW forecast of its grid hub's day-ahead price for one UTC hour of a target day, as the forecast was made on its day (a model's output, not a published figure).
 - [`price_congestion_hourly`](#price_congestion_hourly): One part of the day-ahead price at one hub or load zone for one hour, as SPP or CAISO splits it.
 - [`price_congestion_monthly`](#price_congestion_monthly): One hub or load zone in one month, the means of its day-ahead price parts; derived from price_congestion_hourly.
 - [`ree_spain_balance_monthly`](#ree_spain_balance_monthly): One month's value of one series of Spain's electrical energy balance (generation by technology, storage, exchanges, demand at busbars), from Red Electrica's REData.
@@ -103,6 +108,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`uswtdb_wind_turbines`](#uswtdb_wind_turbines): One utility-scale land-based or offshore wind turbine in the USGS U.S. Wind Turbine Database.
 - [`wapa_energy_sales_annual`](#wapa_energy_sales_annual): One WAPA project's (or WAPA's total) energy sold or power rate in one federal fiscal year, from WAPA's Rates and Sales Data.
 - [`weather_forecast_hourly`](#weather_forecast_hourly): One airport's forecast temperature or wind speed for one hour, from the National Weather Service's hourly forecast.
+- [`weather_forecast_issued_hourly`](#weather_forecast_issued_hourly): One NWS hourly forecast value (temperature or wind) for one airport and one forecast hour, as one issue gave it; the variable names the lead in days (the hour's UTC date less the issue's).
 - [`weather_obs_hourly`](#weather_obs_hourly): One airport's mean observed temperature or wind speed in one hour, from the National Weather Service API.
 - [`wfigs_wildfires`](#wfigs_wildfires): One wildfire of 1,000 acres or more discovered from 2015, from NIFC's WFIGS Incident Locations.
 
@@ -1662,6 +1668,39 @@ Variables (15):
 | `transportation_revenue` | Revenue from transportation customers (EIA's thousand dollars times 1,000) | USD | 70145 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
 | `transportation_sales` | Retail sales to transportation customers | MWh | 70143 | 2017-01-01T00:00:00Z | 2026-07-01T00:00:00Z |
 
+### `eia930_ba_wind_solar_hourly`
+
+One balancing authority's net generation from wind, or from solar, for one UTC hour, as EIA-930's six-month file prints it (adjusted where EIA adjusts).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-27: 5061899.
+
+- **Time:** ts_utc is the hour's start (the file's UTC Time at End of Hour minus one hour).
+- **Revisions:** A snapshot, rebuilt whole from the saved six-month files each run; vintage is the file's Last-Modified.
+- **Source:** eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor) (https://www.eia.gov/electricity/gridmonitor/about)
+- **Cite as:** EIA. Via the Energy Research Warehouse (ERW), table `eia930_ba_wind_solar_hourly`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example eia930:AECI, eia930:AVA, eia930:AVRN; 49 distinct | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2018-07-01T04:00:00Z to 2026-11-26T07:00:00Z; more than 5000 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | integer | -391 to 40767; more than 5000 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | MW | 0 |
+| `freq` | How long the interval of the row is | none | text | PT1H | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:gridmonitor/sixMonthFiles | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2018_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2019_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2019_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2020_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2020_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jan_Jun.csv, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-18T00:22:46Z, 2026-11-18T00:25:21Z, 2026-11-18T00:25:25Z, 2026-11-18T00:25:34Z, 2026-11-18T00:25:43Z, 2026-11-18T00:25:49Z, 2026-11-18T00:25:56Z, 2026-11-18T00:26:01Z, 2026-11-18T00:26:06Z, 2026-11-18T00:26:12Z, 2026-11-18T00:26:19Z, 2026-11-18T00:26:20Z, 2026-11-18T00:26:29Z, 2026-11-26T18:41:27Z, 2026-11-26T18:41:28Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-11-17T15:39:25Z, 2026-11-17T15:39:32Z, 2026-11-17T15:39:38Z, 2026-11-17T15:39:44Z, 2026-11-17T15:39:51Z, 2026-11-17T15:39:57Z, 2026-11-17T15:40:04Z, 2026-11-17T15:40:10Z, 2026-11-17T15:40:16Z, 2026-11-17T15:40:22Z, 2026-11-17T15:40:28Z, 2026-11-17T15:40:34Z, 2026-11-17T15:40:41Z, 2026-11-17T15:40:47Z, 2026-11-17T15:40:53Z, 2026-11-26T15:41:38Z, 2026-11-26T15:41:44Z | 0 |
+| `ba` | The balancing authority (the grid operator of an area) in EIA's code, lowercase (ciso, erco, us48) | none | text | for example aeci, ava, avrn; 49 distinct | 0 |
+| `x_file` | The six-month file the hour was read from (2025_Jul_Dec and so on) | none | text | 2018_Jul_Dec, 2019_Jan_Jun, 2019_Jul_Dec, 2020_Jan_Jun, 2020_Jul_Dec, 2021_Jan_Jun, 2021_Jul_Dec, 2022_Jan_Jun, 2022_Jul_Dec, 2023_Jan_Jun, 2023_Jul_Dec, 2024_Jan_Jun, 2024_Jul_Dec, 2025_Jan_Jun, 2025_Jul_Dec, 2026_Jan_Jun, 2026_Jul_Dec | 0 |
+
+Variables (2):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `net_generation_solar_mw` |  | MW | 2961743 | 2018-07-01T04:00:00Z | 2026-11-26T07:00:00Z |
+| `net_generation_wind_mw` |  | MW | 2100156 | 2018-07-01T04:00:00Z | 2026-11-26T07:00:00Z |
+
 ### `elexon_gb_demand_daily`
 
 Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
@@ -1901,6 +1940,93 @@ Variables (43):
 | `consumption_small_commercial` | Electricity consumption by small commercial customers in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
 | `consumption_street_lighting` | Electricity consumption by street lighting in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
 | `consumption_total` | Electricity consumption, all categories, in the fiscal year | MWh | 3 | 2023-07-01T00:00:00Z | 2025-07-01T00:00:00Z |
+
+### `equity_fundamentals_quarterly`
+
+One statement line of one company for one period as one filing reported it (a later filing that repeats the period is a row of its own).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`, `vintage`. License: public; tier: source. Rows read on 2026-11-27: 146456.
+
+- **Time:** ts_utc is the period's end; x_period_start its start for a duration; vintage the filing date.
+- **Revisions:** Every filing kept, one row per vintage: the key is (entity, variable, ts_utc, vintage). A snapshot rebuilt each run from the companies' XBRL facts.
+- **Source:** sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: data.sec.gov/api/xbrl/companyfacts (https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
+- **Method note:** [`docs/methods/equities.md`](../methods/equities.md)
+- **Cite as:** U.S. Securities and Exchange Commission (SEC), EDGAR. Via the Energy Research Warehouse (ERW), table `equity_fundamentals_quarterly`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example sec:0000003570, sec:0000004904, sec:0000007323; 243 distinct | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2007-09-30T00:00:00Z to 2026-09-30T00:00:00Z; 287 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | -16998000000.0 to 513773072000000.0; more than 5000 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | USD, count | 0 |
+| `freq` | How long the interval of the row is | none | text | P12M, P3M, P6M, P9M | 32176 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | sec:edgar | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | for example https://www.sec.gov/Archives/edgar/data/1001614/000100161411000033/0001001614-11-000033-index.htm, https://www.sec.gov/Archives/edgar/data/1001614/000100161411000040/0001001614-11-000040-index.htm, https://www.sec.gov/Archives/edgar/data/1001614/000100161412000009/0001001614-12-000009-index.htm; more than 5000 distinct | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-27T02:35:12Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2009-05-07T00:00:00Z to 2026-11-23T00:00:00Z; 1900 distinct | 0 |
+| `x_period_start` | The first day of the period of a duration line (revenue, net income, capex) | none (a date) | date | 2006-10-01 to 2026-07-01; 263 distinct | 32176: blank for an instant (debt, shares outstanding) |
+| `x_months` | The months the duration covers as filed: 3, 6, 9 or 12 (a 10-Q's cash flow is often year to date) | month | integer | 3, 6, 9, 12 | 32176: blank for an instant |
+| `x_fy` | The fiscal year the filing gives the fact | year | integer | 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027 | 0 |
+| `x_fp` | The fiscal period the filing gives the fact (Q1, Q2, Q3, FY) | none | text | FY, Q1, Q2, Q3, Q4 | 0 |
+| `x_form` | The form of the filing (10-Q, 10-K or an amendment) | none | text | 10-K, 10-K/A, 10-Q, 10-Q/A | 0 |
+| `x_accession` | The filing's accession number on EDGAR | none | text | for example 0000003570-11-000066, 0000003570-11-000087, 0000003570-12-000023; more than 5000 distinct | 0 |
+| `x_concept` | The us-gaap concept read for the line (the first of the line's list the filing holds) | none | text | us-gaap:CommonStockSharesOutstanding, us-gaap:ElectricUtilityRevenue, us-gaap:LongTermDebt, us-gaap:LongTermDebtAndCapitalLeaseObligations, us-gaap:LongTermDebtNoncurrent, us-gaap:NetIncomeLoss, us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic, us-gaap:PaymentsToAcquireOilAndGasProperty, us-gaap:PaymentsToAcquireOilAndGasPropertyAndEquipment, us-gaap:PaymentsToAcquireProductiveAssets, us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, us-gaap:ProfitLoss, us-gaap:RegulatedAndUnregulatedOperatingRevenue, us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, us-gaap:Revenues, us-gaap:SalesRevenueGoodsNet, us-gaap:SalesRevenueNet | 0 |
+| `x_ticker` | The company's ticker in equity_universe | none | text | for example ACDC, AEE, AEP; 243 distinct | 0 |
+
+Variables (14):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `capex_12m_usd` |  | USD | 6862 | 2007-09-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `capex_3m_usd` |  | USD | 5619 | 2008-03-31T00:00:00Z | 2026-09-30T00:00:00Z |
+| `capex_6m_usd` |  | USD | 4834 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `capex_9m_usd` |  | USD | 4921 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `long_term_debt_usd` |  | USD | 18410 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `net_income_12m_usd` |  | USD | 7978 | 2007-09-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `net_income_3m_usd` |  | USD | 30663 | 2008-03-31T00:00:00Z | 2026-09-30T00:00:00Z |
+| `net_income_6m_usd` |  | USD | 5809 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `net_income_9m_usd` |  | USD | 5826 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `revenue_12m_usd` |  | USD | 7379 | 2007-09-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `revenue_3m_usd` |  | USD | 23700 | 2008-03-31T00:00:00Z | 2026-09-30T00:00:00Z |
+| `revenue_6m_usd` |  | USD | 5329 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `revenue_9m_usd` |  | USD | 5360 | 2008-06-30T00:00:00Z | 2026-09-30T00:00:00Z |
+| `shares_outstanding` |  | count | 13766 | 2007-09-30T00:00:00Z | 2026-09-30T00:00:00Z |
+
+### `equity_universe`
+
+One exchange-listed US company whose SEC industry code (SIC) is an energy code of the written rule (docs/methods/equities.md).
+
+Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-27: 307.
+
+- **Time:** retrieved_at is when the SEC's list of tickers was read; vintage is that day (YYYYMMDD).
+- **Revisions:** A snapshot, replaced whole by each run (a company that leaves the list or an exchange leaves the table).
+- **Source:** sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: company_tickers_exchange.json and each company's submissions file (https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
+- **Method note:** [`docs/methods/equities.md`](../methods/equities.md)
+- **Cite as:** U.S. Securities and Exchange Commission (SEC), EDGAR. Via the Energy Research Warehouse (ERW), table `equity_universe`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example sec:0000003570, sec:0000004904, sec:0000007323; 307 distinct | 0 |
+| `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists) | none | text | company | 0 |
+| `name` | The thing's name, as the publisher writes it | none | text | for example ABUNDIA GLOBAL IMPACT GROUP, INC., AES CORP, ALGONQUIN POWER & UTILITIES CORP.; 307 distinct | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US-AL, US-AR, US-AZ; 39 distinct | 64 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | sec:edgar | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | for example https://data.sec.gov/submissions/CIK0000003570.json, https://data.sec.gov/submissions/CIK0000004904.json, https://data.sec.gov/submissions/CIK0000007323.json; 307 distinct | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-27T02:35:05Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | integer | 20261127 | 0 |
+| `cik` | The SEC's ten-digit Central Index Key | none | integer | 3570 to 2155396; 307 distinct | 0 |
+| `ticker` | The first ticker the SEC's list gives the company (its main listing) | none | text | for example ACDC, AEE, AEP; 307 distinct | 0 |
+| `tickers` | Every ticker the SEC's list gives the company, separated by ; | none | text | for example ACDC, AEE, AEP; 307 distinct | 0 |
+| `exchange` | The exchange of the listing (NYSE, Nasdaq, CBOE or TXSE) | none | text | NYSE, Nasdaq, TXSE | 0 |
+| `sic` | The SEC's four-digit Standard Industrial Classification code of the company | none | integer | 1220, 1221, 1311, 1381, 1382, 1389, 2911, 3533, 3613, 4610, 4911, 4922, 4923, 4924, 4931, 4932, 4991 | 0 |
+| `sic_label` | The SEC's words for the code | none | text | Bituminous Coal & Lignite Surface Mining, Cogeneration Services & Small Power Producers, Crude Petroleum & Natural Gas, Drilling Oil & Gas Wells, Electric & Other Services Combined, Electric Services, Gas & Other Services Combined, Natural Gas Distribution, Natural Gas Transmisison & Distribution, Natural Gas Transmission, Oil & Gas Field Exploration Services, Oil & Gas Field Machinery & Equipment, Oil & Gas Field Services, NEC, Petroleum Refining, Pipe Lines (No Natural Gas), Silver Ores, Switchgear & Switchboard Apparatus | 0 |
+| `segments` | The segments the written rule puts the company in, separated by ; | none | text | coal, exploration_production, grid_equipment, independent_power, integrated_oil_gas;refining, midstream_pipelines, midstream_pipelines;regulated_utilities, oilfield_services, regulated_utilities, regulated_utilities;independent_power | 0 |
+| `segments_note` | Why a company is in two segments (its code names both) | none | text | SIC 2911 (petroleum refining) does not separate integrated companies from refiners: in both, SIC 4911 (electric services) does not separate regulated utilities from independent producers: in both, SIC 4923 (gas transmission and distribution) is pipelines and local distribution together: in both, SIC 4924 (natural gas distribution) holds local gas distributors and the LNG exporters alike; the code does not separate them: in both | 203: blank when in one segment |
+| `directory_id` | The company_directory row of the same legal name (case, commas and periods aside) | none | text | company:eia-11241, company:eia-12685, company:eia-13478, company:eia-14328, company:eia-17609, company:eia-18642, company:eia-20169, company:eia-5248, company:eia-54766, company:eia-5504, company:eia-55937, company:eia-57139, company:eia-61939, company:eia-67641, company:eia-7140, company:eia-814, company:nextera, company:sempra | 289: blank when no directory row has that exact name |
+| `state_of_incorporation` | The state or country of incorporation as the SEC writes it | none | text | for example A0, A1, A4; 54 distinct | 42: blank when the SEC gives none |
+| `fiscal_year_end` | The fiscal year's last month and day (MMDD) | none | integer | 0103, 0331, 0430, 0630, 0930, 1031, 1226, 1231 | 3: blank when the SEC gives none |
+| `filer_category` | The SEC's filer category (large accelerated filer and so on) | none | text | <br>Emerging growth company, Accelerated filer, Accelerated filer<br>Emerging growth company, Accelerated filer<br>Smaller reporting company, Accelerated filer<br>Smaller reporting company<br>Emerging growth company, Large Accelerated, Large accelerated filer, Non-accelerated filer, Non-accelerated filer<br>Emerging growth company, Non-accelerated filer<br>Smaller reporting company, Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company | 20: blank when the SEC gives none |
 
 ### `fbos_fiji_electricity_annual`
 
@@ -2300,7 +2426,7 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 | `x_voltage_kv` | The line's voltage as HIFLD prints it (the source's name: VOLTAGE) | kV | integer | 1000, 230, 232, 236, 238, 240, 245, 250, 273, 275, 287, 345, 348, 400, 450, 500, 765 | 0 |
 | `x_volt_class` | HIFLD's voltage class: a kV range (220-287, 345, 500, 735 AND ABOVE) or DC (the source's name: VOLT_CLASS) | none | text | 220-287, 345, 500, 735 AND ABOVE, DC | 0 |
 | `x_type` | HIFLD's line type: AC or DC, overhead or underground, as printed (the source's name: TYPE) | none | text | AC; OVERHEAD, AC; UNDERGROUND, DC; OVERHEAD, OVERHEAD | 2: HIFLD prints NOT AVAILABLE or nothing |
-| `x_inferred` | not documented by the source (the source's name: INFERRED) | none | text | N, Y | 0 |
+| `x_inferred` | HIFLD's INFERRED: whether the line's VOLTAGE and/or VOLT_CLASS were inferred (Y) or not (N); an inferred voltage was populated from an indirect source, by identifying substation bus connectivity from imagery, analysing the substation and transmission structures by algorithm, and/or applying expert or regional knowledge of transmission infrastructure (the dataset's ISO 19139 metadata, Oak Ridge National Laboratory, publication date 2024-09-30) (the source's name: INFERRED) | none | text | N, Y | 0 |
 | `x_status` | HIFLD's status word as printed (IN SERVICE, INACTIVE, UNDER CONSTRUCTION) (the source's name: STATUS) | none | text | IN SERVICE, INACTIVE, UNDER CONSTRUCTION | 2367: HIFLD prints NOT AVAILABLE or nothing |
 | `x_sub_1` | The substation HIFLD names at one end of the line (the source's name: SUB_1) | none | text | for example 11TH AVENUE, 137TH AVENUE, 230-KV WEST; 4622 distinct | 415: HIFLD prints NOT AVAILABLE or nothing |
 | `x_sub_2` | The substation HIFLD names at the other end of the line (the source's name: SUB_2) | none | text | for example 11TH AVENUE, 3 MILE KNOLL, 40TH STREET; 3955 distinct | 2355: HIFLD prints NOT AVAILABLE or nothing |
@@ -2309,8 +2435,6 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 | `x_source_date` | HIFLD's source date of the line (the source's name: SOURCEDATE) | none | date | 1996-01-01 to 2024-09-26; 752 distinct | 0 |
 | `x_val_date` | HIFLD's validation date of the line (the source's name: VAL_DATE) | none | date | 2014-06-06 to 2024-08-02; 635 distinct | 0 |
 | `x_raw_sha256` | The SHA-256 of the raw GeoJSON file the row was read from | none | text | ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10 | 0 |
-
-Waiting for a second look: x_inferred (HIFLD's INFERRED, Y or N): what it marks is not written in the connector, the method note or the header. Read again on 20 November 2026: PASDA's layer 178 (HIFLD_FEMA MapServer, f=json) gives the field only its name as alias and a layer description that is empty; still not documented by the source. Read again on 20 November 2026 in the saved GeoJSON, object id and request files under warehouse/raw/hifld_lines (features only): not found..
 
 ### `ieso_generation_fuel_hourly`
 
@@ -2339,7 +2463,7 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 | `source_url` | The address of the exact document the row was read from | none | text | https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2020.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2021.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2022.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2023.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2024.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2025.xml, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/PUB_GenOutputbyFuelHourly_2026.xml | 0 |
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T01:57:52Z, 2026-10-24T01:58:04Z, 2026-10-24T01:58:15Z, 2026-10-24T01:58:25Z, 2026-10-24T01:58:36Z, 2026-10-24T01:58:47Z, 2026-10-24T01:58:57Z | 0 |
 | `vintage` | When the publisher published the document the value came from, in UTC. Here: The year's file's CreatedAt (UTC) | none | utc time | 2021-01-01T11:50:49Z, 2022-01-01T11:50:44Z, 2023-01-01T11:50:41Z, 2024-01-01T11:50:48Z, 2025-01-01T11:50:47Z, 2026-01-01T11:50:43Z, 2026-10-23T11:50:49Z | 0 |
-| `x_quality` | The report's OutputQuality for the value, as published (codes not defined in the repository) (the source's name: OutputQuality) | none | integer | -1, -12, -2, -3, -30, -4, -5, -6, -7, -8, 0 | 0 |
+| `x_quality` | The report's OutputQuality for the value, as published: 0 when no generator behind it had a telemetry issue; below 0 when the value contains data from generators with telemetry issues (the IESO's help file for the report says such values are shown in red, and its stylesheet colours a value red exactly when OutputQuality is below 0). What each negative number, -1 to -30, counts is not stated (the source's name: OutputQuality) | none | integer | -1, -12, -2, -3, -30, -4, -5, -6, -7, -8, 0 | 0 |
 
 Variables (8):
 
@@ -2354,7 +2478,7 @@ Variables (8):
 | `generation_solar` | Solar generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
 | `generation_wind` | Wind generation in the hour | MWh | 59688 | 2020-01-01T05:00:00Z | 2026-10-23T04:00:00Z |
 
-Waiting for a second look: x_quality (the report's OutputQuality): the codes 0 and -1 to -30 are not defined in the repository (the IESO's schema was not read). Read again on 20 November 2026 in the connector, the method note and the saved XML reports under warehouse/raw/ieso_genfuel (they point to the IESO's schema and stylesheet by address only, neither saved): not found..
+Waiting for a second look: x_quality (the report's OutputQuality): what each negative value, -1 to -30, counts is not stated. Its sign is settled (27 November 2026) from the IESO's help file GenOutputbyFuelHourly_h1.pdf and its stylesheet GenOutputbyFuelHourly_HTML_t1-1.xsl (reports-public.ieso.ca, which has no robots file; fetched once each, 54,665 and 12,816 bytes): below 0 marks a value with data from generators with telemetry issues. The schema the reports name (docrefs/schema/GenOutputbyFuelHourly_r1.xsd) did not answer (no response in 60 s)..
 
 ### `ieso_ontario_demand_hourly`
 
@@ -2842,8 +2966,8 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 | `x_scale` | The ATB's scale: Utility, Commercial or Residential (the source's name: scale) | none | text | Commercial, Residential, Utility | 0 |
 | `x_scenario` | The ATB's scenario: Advanced, Moderate or Conservative (the source's name: scenario) | none | text | Advanced, Conservative, Moderate | 0 |
 | `x_display_name` | The ATB's display name of the technology case (the source's name: display_name) | none | text | for example Biopower - Dedicated, CSP - Class 2, CSP - Class 3; 183 distinct | 0 |
-| `x_default` | The ATB's default field, as published (1 or 0) (the source's name: default) | none | integer | 0, 1 | 0 |
-| `x_maturity` | The ATB's maturity field, as published (Y or N) (the source's name: maturity) | none | text | N, Y | 0 |
+| `x_default` | The ATB's default field, as published (1 or 0): whether the row's technology is the default technology or a subgroup technology (openEDI's ATB documentation; 1 read as the default, 0 as a subgroup) (the source's name: default) | none | integer | 0, 1 | 0 |
+| `x_maturity` | The ATB's maturity field, as published (Y or N): whether the technology is mature or nascent (openEDI's ATB documentation; Y read as mature, N as nascent) (the source's name: maturity) | none | text | N, Y | 0 |
 | `x_case` | The ATB's cost case: R&D (no tax credits), the default view | none | text | R&D | 0 |
 | `x_crp_years` | The cost recovery period, years (30, the default view) | year | integer | 30 | 0 |
 | `x_dollar_year` | The dollar year of the costs (2023) | none | integer | 2023 | 0 |
@@ -2860,8 +2984,6 @@ Variables (7):
 | `lcoe` | Levelized cost of energy, USD per MWh (R&D case, 30-year cost recovery period) | USD/MWh | 14496 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
 | `occ` | Overnight capital cost, USD per kW | USD/kW | 19844 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
 | `variable_om` | Variable operation and maintenance cost, USD per MWh | USD/MWh | 5399 | 2023-01-01T00:00:00Z | 2060-01-01T00:00:00Z |
-
-Waiting for a second look: x_default (the ATB's default field, 1 or 0) and x_maturity (the ATB's maturity field, Y or N): what each marks is not written in the connector, the method note or the header. Read again on 20 November 2026 in the saved ATB 2025 workbook under warehouse/raw/nlr_atb (sheets Preface and Contents and Financial Definitions): not found..
 
 ### `ntd_transit_energy_annual`
 
@@ -2894,7 +3016,7 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 | `x_agency` | The agency's name in the report year (it can differ between years) (the source's name: Agency) | none | text | for example Academy Lines, Inc., Academy Lines, Inc., dba: Academy, Access Services; 696 distinct | 0 |
 | `x_city` | The agency's city (the source's name: City) | none | text | for example Akron, Albany, Albuquerque; 425 distinct | 16: The FTA gives no city (four agencies) |
 | `x_mode` | The FTA's mode code (MB, DR, CB, VP and others; the mode's name is in node) (the source's name: Mode) | none | text | AR, CB, CC, CR, DR, FB, HR, IP, LR, MB, MG, PB, RB, SR, TB, TR, VP, YR | 0 |
-| `x_tos` | The type of service: DO directly operated, PT purchased transportation, and the FTA's other codes (the source's name: TOS) | none | text | DO, PT, TN, TX | 0 |
+| `x_tos` | The type of service: DO directly operated, PT purchased transportation, TX taxi (the dataset's own description on data.transportation.gov names the Demand Response Taxi, DR/TX, mode and type of service combination), and TN, a code of the FTA's not expanded in any document read (the source's name: TOS) | none | text | DO, PT, TN, TX | 0 |
 | `x_uza` | The urbanized area (the source's name: UZA Name) | none | text | for example Akron, OH, Albany, GA, Albany--Schenectady, NY; 302 distinct | 0 |
 | `x_mode_voms` | Vehicles operated in maximum service in the mode (the source's name: Mode VOMS) | count | integer | 0 to 5489; 466 distinct | 7: The FTA leaves it blank |
 | `x_reporter_type` | The agency's reporter type: Full Reporter or Reduced Reporter (the source's name: Reporter Type) | none | text | Full Reporter, Reduced Reporter | 0 |
@@ -2914,7 +3036,7 @@ Variables (9):
 | `lpg_gal_equivalent` | Liquefied petroleum gas used, gallon equivalents as the FTA reports them | gal | 222 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 | `other_fuel` | Other fuel used in the year | gal | 36 | 2022-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
-Waiting for a second look: x_tos: the type-of-service codes TN and TX are not defined in the connector or the method note (DO and PT are). Read again on 20 November 2026 in the headings of the saved NTD CSV under warehouse/raw/ntd_transit_energy (TOS as a heading only): not found..
+Waiting for a second look: x_tos: the type-of-service code TN is not defined in the connector, the method note or the dataset's own metadata (TX is: taxi, settled 27 November 2026 from the description of view 8ehq-7his on data.transportation.gov, robots read first, fetched once, 101,799 bytes, whose TOS column names only DO and PT). The FTA's own site (www.transit.dot.gov) refused its robots file to this reader (Access Denied): its glossary was not read..
 
 ### `nve_norway_reservoirs_weekly`
 
@@ -3029,6 +3151,88 @@ Variables (2):
 |---|---|---|---|---|---|
 | `electricity_demand` | Electricity demand in the year (Ember via Our World in Data; TWh times 1,000,000) | MWh | 6378 | 1990-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 | `electricity_emissions` | The power sector's greenhouse gas emissions in the year, CO2 equivalent (million tonnes times 1,000,000) | tCO2e | 6028 | 2000-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+
+### `predict_demand_forecasts`
+
+One place's ERW forecast of demand for one UTC hour of a target day, as the forecast was made on its day (a model's output, not a published figure).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-11-27: 696.
+
+- **Time:** ts_utc is the forecast hour's start (UTC); vintage is the hour the forecast was made; x_target_day is the place's local day.
+- **Revisions:** Every making kept, one row per vintage: the key is (entity, variable, ts_utc, vintage). The table is the whole ledger (site/data/predict/ledger_demand.csv), rewritten from it each run; a forecast once made is never replaced.
+- **Source:** erw:predict the ERW's own forecast, from eia930_ba_demand_hourly (U.S. Energy Information Administration, Form EIA-930, public) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md)
+- **Method note:** [`docs/methods/predict.md`](../methods/predict.md)
+- **Cite as:** ERW. Via the Energy Research Warehouse (ERW), table `predict_demand_forecasts`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | for example eia930:BPAT, eia930:CAL, eia930:CAR; 29 distinct | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2026-11-27T05:00:00Z to 2026-11-28T07:00:00Z; 27 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 3671.2 to 94014.9; 552 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | MW | 0 |
+| `freq` | How long the interval of the row is | none | text | PT1H | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 696 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | empty | no cell holds a value | 696 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | erw:predict | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-26T23:35:24Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-11-26T11:00:00Z | 0 |
+| `x_place` | The forecast's place on the page (region-<code> an EIA-930 region, ba-<code> a balancing authority) | none | text | for example ba-bpat, ba-ciso, ba-cple; 29 distinct | 0 |
+| `x_method` | The method that made the forecast (warehouse/predict/predict_demand.py; chosen by the backtest's rule) | none | text | regression | 0 |
+| `x_horizon_days` | Days from the last hour of demand the forecast read to the target day | days | integer | 3, 4 | 0 |
+| `x_inputs_through_utc` | The last hour of the place's demand the forecast read (UTC) | none (an ISO 8601 UTC time) | utc time | 2026-11-24T05:00:00Z, 2026-11-24T07:00:00Z, 2026-11-25T04:00:00Z, 2026-11-25T05:00:00Z, 2026-11-25T06:00:00Z, 2026-11-25T07:00:00Z | 0 |
+| `x_target_day` | The place's local day the forecast is for | none (a date) | date | 2026-11-27 | 0 |
+| `x_local_hour` | The hour of the place's local day, 0 to 23 | hour | integer | 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 | 0 |
+| `x_lo` | The low end of the forecast's range (the method's interval, docs/methods/predict.md) | MW | number | 3201.6 to 87206.0; 551 distinct | 0 |
+| `x_hi` | The high end of the forecast's range | MW | number | 4162.8 to 108127.6; 551 distinct | 0 |
+
+Variables (1):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `demand_forecast_mw` | The ERW's forecast of the place's hourly demand, MW | MW | 696 | 2026-11-27T05:00:00Z | 2026-11-28T07:00:00Z |
+
+### `predict_price_forecasts`
+
+One place's ERW forecast of its grid hub's day-ahead price for one UTC hour of a target day, as the forecast was made on its day (a model's output, not a published figure).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-11-27: 144.
+
+- **Time:** ts_utc is the forecast hour's start (UTC); vintage is the hour the forecast was made; x_target_day is the place's local day.
+- **Revisions:** Every making kept, one row per vintage: the key is (entity, variable, ts_utc, vintage). The table is the whole ledger (site/data/predict/ledger_price.csv), rewritten from it each run; a forecast once made is never replaced.
+- **Source:** erw:predict the ERW's own forecast, from the hubs' day-ahead prices (ERCOT, SPP, CAISO, public), eia930_ba_demand_hourly and eia_fuel_spot_prices (public) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md)
+- **Method note:** [`docs/methods/predict_price.md`](../methods/predict_price.md)
+- **Cite as:** ERW. Via the Energy Research Warehouse (ERW), table `predict_price_forecasts`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | eia930:CAL, eia930:CENT, eia930:CISO, eia930:ERCO, eia930:SWPP, eia930:TEX | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2026-11-27T06:00:00Z to 2026-11-28T07:00:00Z; 26 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 14.69 to 70.21; 108 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | USD/MWh | 0 |
+| `freq` | How long the interval of the row is | none | text | PT1H | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | text | caiso, ercot, spp | 0 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | HB_NORTH, SPPNORTH_HUB, TH_SP15_GEN-APND | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | erw:predict | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-26T23:35:24Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-11-26T11:00:00Z | 0 |
+| `x_place` | The forecast's place on the page (region-<code> an EIA-930 region, ba-<code> a balancing authority); market and node name its grid's hub | none | text | ba-ciso, ba-erco, ba-swpp, region-cal, region-cent, region-tex | 0 |
+| `x_method` | The method that made the forecast (warehouse/predict/predict_price.py; chosen by the backtest's rule) | none | text | regression, yesterday | 0 |
+| `x_horizon_days` | Days from the last hour of prices the forecast read to the target day | days | integer | 2 | 0 |
+| `x_inputs_through_utc` | The last hour of the hub's day-ahead price the forecast read (UTC) | none (an ISO 8601 UTC time) | utc time | 2026-11-26T05:00:00Z, 2026-11-26T07:00:00Z | 0 |
+| `x_target_day` | The place's local day the forecast is for | none (a date) | date | 2026-11-27 | 0 |
+| `x_local_hour` | The hour of the place's local day, 0 to 23 | hour | integer | 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 | 0 |
+| `x_lo` | The low end of the forecast's range (docs/methods/predict_price.md) | USD/MWh | number | -2.01 to 48.12; 108 distinct | 0 |
+| `x_hi` | The high end of the forecast's range | USD/MWh | number | 27.57 to 99.47; 115 distinct | 0 |
+
+Variables (1):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `lmp_dam_forecast` | The ERW's forecast of the hub's hourly day-ahead price, USD/MWh | USD/MWh | 144 | 2026-11-27T06:00:00Z | 2026-11-28T07:00:00Z |
 
 ### `price_congestion_hourly`
 
@@ -4321,6 +4525,52 @@ Variables (2):
 |---|---|---|---|---|---|
 | `temperature_f` | Forecast temperature for the hour | degF | 9269 | 2026-09-28T09:00:00Z | 2026-11-23T01:00:00Z |
 | `wind_speed_mph` | Forecast wind speed for the hour | mph | 9269 | 2026-09-28T09:00:00Z | 2026-11-23T01:00:00Z |
+
+### `weather_forecast_issued_hourly`
+
+One NWS hourly forecast value (temperature or wind) for one airport and one forecast hour, as one issue gave it; the variable names the lead in days (the hour's UTC date less the issue's).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-26: 2184.
+
+- **Time:** ts_utc is the forecast hour's start (UTC, freq PT1H); vintage is the issue's updateTime.
+- **Revisions:** Appended run to run and never replaced across leads: a later issue writes another variable (another lead); of two issues read on one UTC day for the same lead, the later is kept.
+- **Source:** nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si) (https://api.weather.gov/points/<lat,lon>)
+- **Cite as:** National Weather Service (NWS, NOAA). Hourly gridpoint forecast (api.weather.gov). Via the Energy Research Warehouse (ERW), table `weather_forecast_issued_hourly`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station) | none | text | nws:KBOS, nws:KDFW, nws:KIND, nws:KLAX, nws:KLGA, nws:KOKC, nws:KPHL | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2026-11-26T12:00:00Z to 2026-12-02T23:00:00Z; 156 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 82.4; 72 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | degF, mph | 0 |
+| `freq` | How long the interval of the row is | none | text | PT1H | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US-CA, US-IN, US-MA, US-NY, US-OK, US-PA, US-TX | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm) | none | empty | no cell holds a value | 2184 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH) | none | text | CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | nws:forecast_hourly | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://api.weather.gov/gridpoints/BOX/73,101/forecast/hourly?units=si, https://api.weather.gov/gridpoints/FWD/81,109/forecast/hourly?units=si, https://api.weather.gov/gridpoints/IND/54,67/forecast/hourly?units=si, https://api.weather.gov/gridpoints/LOX/149,41/forecast/hourly?units=si, https://api.weather.gov/gridpoints/OKX/37,46/forecast/hourly?units=si, https://api.weather.gov/gridpoints/OUN/94,90/forecast/hourly?units=si, https://api.weather.gov/gridpoints/PHI/48,75/forecast/hourly?units=si | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-26T12:04:36Z, 2026-11-26T12:04:37Z, 2026-11-26T12:04:39Z, 2026-11-26T12:04:41Z, 2026-11-26T12:04:43Z, 2026-11-26T12:04:45Z, 2026-11-26T12:04:47Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2026-11-26T06:26:58Z, 2026-11-26T09:07:45Z, 2026-11-26T09:14:54Z, 2026-11-26T09:37:47Z, 2026-11-26T11:11:43Z, 2026-11-26T11:21:09Z, 2026-11-26T11:45:22Z | 0 |
+
+Variables (14):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `temperature_f_lead0d` |  | degF | 84 | 2026-11-26T12:00:00Z | 2026-11-26T23:00:00Z |
+| `temperature_f_lead1d` |  | degF | 168 | 2026-11-27T00:00:00Z | 2026-11-27T23:00:00Z |
+| `temperature_f_lead2d` |  | degF | 168 | 2026-11-28T00:00:00Z | 2026-11-28T23:00:00Z |
+| `temperature_f_lead3d` |  | degF | 168 | 2026-11-29T00:00:00Z | 2026-11-29T23:00:00Z |
+| `temperature_f_lead4d` |  | degF | 168 | 2026-11-30T00:00:00Z | 2026-11-30T23:00:00Z |
+| `temperature_f_lead5d` |  | degF | 168 | 2026-12-01T00:00:00Z | 2026-12-01T23:00:00Z |
+| `temperature_f_lead6d` |  | degF | 168 | 2026-12-02T00:00:00Z | 2026-12-02T23:00:00Z |
+| `wind_speed_mph_lead0d` |  | mph | 84 | 2026-11-26T12:00:00Z | 2026-11-26T23:00:00Z |
+| `wind_speed_mph_lead1d` |  | mph | 168 | 2026-11-27T00:00:00Z | 2026-11-27T23:00:00Z |
+| `wind_speed_mph_lead2d` |  | mph | 168 | 2026-11-28T00:00:00Z | 2026-11-28T23:00:00Z |
+| `wind_speed_mph_lead3d` |  | mph | 168 | 2026-11-29T00:00:00Z | 2026-11-29T23:00:00Z |
+| `wind_speed_mph_lead4d` |  | mph | 168 | 2026-11-30T00:00:00Z | 2026-11-30T23:00:00Z |
+| `wind_speed_mph_lead5d` |  | mph | 168 | 2026-12-01T00:00:00Z | 2026-12-01T23:00:00Z |
+| `wind_speed_mph_lead6d` |  | mph | 168 | 2026-12-02T00:00:00Z | 2026-12-02T23:00:00Z |
 
 ### `weather_obs_hourly`
 

@@ -102,6 +102,7 @@ TIER_RULES = [
     ("derived", r"^grid_stress_days$"),  # session 306: ERW code over the hub prices and CAISO's notices
     ("derived", r"^eia_annual_crosscheck_ba$"),  # session 323: ERW code over EIA-923's sums and EIA-930's hours
     ("derived", r"^eia930_demand_growth$"),
+    ("derived", r"^predict_(demand|price)_forecasts$"),  # session 10000 (chain 701): the ERW forecast's ledgers (a model's output)
     ("derived", r"^ba_boundaries$"),
     ("derived", r"^resource_layer_features$"),  # session 8006: the ERW's reduction of each resource layer, and the USGS coal fields
     ("derived", r"^(interchange_pair_daily|interchange_pair_monthly|ba_trade_partners|interchange_event_pairs)$"),  # session 8002: who trades with whom, sums and means of EIA-930's two reports  # session 8000: HIFLD's polygons keyed to EIA-930 codes, with the ERW's centroid and area
@@ -175,6 +176,7 @@ SECTOR_RULES = [
     (r"^eia_nuclear_outages_daily$", "power;uranium"),  # session 513: EIA's U.S. nuclear outages, a day
     (r"^ferc714_respondents$", "power"),  # session 514: FERC Form 714's respondents, from PUDL
     (r"^ferc714_(planning_area_forecasts|forecast_growth)$", "power"),  # session 3758: FERC-714 Part 3 Schedule 2 forecasts (PUDL) and their revisions
+    (r"^predict_(demand|price)_forecasts$", "power"),  # session 10000 (chain 701): the ERW forecast of demand and day-ahead hub prices
     (r"^eia_nuclear_outages_facility_daily$", "power;uranium"),  # session 516: EIA's nuclear outages by plant, a day
     (r"^eia_gas_prices_state_monthly$", "gas"),  # session 517: EIA's natural gas prices by state, a month
     (r"^eia_gas_consumption_state_monthly$", "gas"),  # session 518: EIA's natural gas consumption by state, a month
@@ -638,6 +640,7 @@ SECTOR_RULES = [
     (r"^weather_(obs|forecast|forecast_issued)_hourly$", "power"),  # session 10000: every issue of the forecast
     # session 25: companies found by the Thesis Builder (tool 27), the seed of the company database (tool 10)
     (r"^energy_companies$", "deals"),
+    (r"^equity_(universe|fundamentals_quarterly)$", "power;gas;oil;coal"),  # session 10000 (chain 701, part D): SEC EDGAR's listed energy companies
     # session 3302: the company database (tool 10): every company the warehouse names, its names and its rows
     (r"^company_(directory|aliases|links)$", "power;deals"),
     (r"^eia_retail_sales_monthly$", "power"),
@@ -699,6 +702,7 @@ SECTOR_RULES = [
     (r"^ferc_eqr_(buyer_names|buyer_doubtful|party_totals)$", "power"),  # session 99: who is buying (internal)
     (r"^ferc_eqr_(contracts_history|contract_terms|party_mw|quarter_changes)$", "power"),  # session 125: earlier quarters and the terms read from them (internal)
     (r"^spp_as_quantities$", "power"),  # session 100: SPP reserve MW cleared day-ahead
+    (r"^spp_mtlf_hourly$", "power"),  # session 10000 (chain 701): SPP's mid-term load forecast beside its actual load
     (r"^known_data_faults$", "platform"),  # session 103: known faults in source data (every sector's sources)
     (r"^ercot_hub_prices_daily$", "power"),  # session 114: ERCOT hub prices by day (derived), for Ask ERCOT
     (r"^ercot_storage_dam_awards_monthly$", "power"),  # session 115: storage resources' day-ahead awards by month (derived)

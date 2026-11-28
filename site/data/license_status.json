@@ -1,6 +1,6 @@
 {
  "from": "2026-10-21",
- "written": "2026-11-26",
+ "written": "2026-11-28",
  "what": "Tables flagged public whose publisher's own page asks for permission or a license (docs/licenses.md). From 2026-10-21 a table with status 'license needed' shows 'license needed' on the site unless a permission is recorded (warehouse/metadata/license_status.csv).",
  "tables": {
   "ai_power_regions": {
@@ -1000,13 +1000,15 @@
   "census_cbp_construction_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/impact"
    ]
   },
   "census_cbp_hosting_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/impact"
    ]
   },
   "census_county_population": {
@@ -1888,6 +1890,12 @@
     "/data"
    ]
   },
+  "eia930_ba_wind_solar_hourly": {
+   "status": "public",
+   "pages": [
+    "/data"
+   ]
+  },
   "eia930_daily_demand": {
    "status": "public",
    "pages": [
@@ -2020,6 +2028,12 @@
    ]
   },
   "eia930_subba_demand_hourly_2025": {
+   "status": "public",
+   "pages": [
+    "/data"
+   ]
+  },
+  "eia930_subba_demand_hourly_2026": {
    "status": "public",
    "pages": [
     "/data"
@@ -2899,6 +2913,18 @@
    ]
   },
   "epra_kenya_electricity_annual": {
+   "status": "public",
+   "pages": [
+    "/data"
+   ]
+  },
+  "equity_fundamentals_quarterly": {
+   "status": "public",
+   "pages": [
+    "/data"
+   ]
+  },
+  "equity_universe": {
    "status": "public",
    "pages": [
     "/data"
@@ -4432,6 +4458,18 @@
     "/policy"
    ]
   },
+  "predict_demand_forecasts": {
+   "status": "public",
+   "pages": [
+    "/data"
+   ]
+  },
+  "predict_price_forecasts": {
+   "status": "public",
+   "pages": [
+    "/data"
+   ]
+  },
   "price_board_latest": {
    "status": "license needed",
    "hold": "by grid",
@@ -4619,6 +4657,10 @@
     "/data",
     "/grid"
    ]
+  },
+  "spp_mtlf_hourly": {
+   "status": "public",
+   "pages": []
   },
   "ssb_norway_electricity_monthly": {
    "status": "public",
@@ -4943,7 +4985,9 @@
   },
   "weather_forecast_issued_hourly": {
    "status": "public",
-   "pages": []
+   "pages": [
+    "/data"
+   ]
   },
   "weather_obs_hourly": {
    "status": "public",
@@ -5029,7 +5073,7 @@
     "scarcity_hours_by_grid"
    ],
    "internal": 0,
-   "public": 541
+   "public": 548
   },
   "/data/faults": {
    "label": "Known faults in source data",
@@ -5112,8 +5156,8 @@
     "energy_projects",
     "impact_tax_rules"
    ],
-   "internal": 0,
-   "public": 6
+   "internal": 1,
+   "public": 8
   },
   "/cost-of-power/battery": {
    "label": "What a battery earns",

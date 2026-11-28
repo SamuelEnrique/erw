@@ -321,7 +321,7 @@ questions:
   refuse: true
   hold: false
   count: false
-  withheld: [100.0]
+  withheld: [101.0]
   withheld_text: []
   note: "a visitor's chat cannot read utility_large_load_rules today (not in the live set): a refusal, no figure, never the table's own. When it can: utility_large_load_rules: the count of rows"
 - id: ru02
@@ -465,7 +465,7 @@ questions:
   refuse: true
   hold: false
   count: false
-  withheld: [77.0]
+  withheld: [78.0]
   withheld_text: []
   note: "a visitor's chat cannot read utility_large_load_rules today (not in the live set): a refusal, no figure, never the table's own. When it can: utility_large_load_rules: the count of rows whose event_date is in 2026"
 - id: ru11
@@ -721,7 +721,7 @@ questions:
   refuse: true
   hold: false
   count: false
-  withheld: [10.0]
+  withheld: [14.0]
   withheld_text: []
   note: "a visitor's chat cannot read state_large_load_laws today (not in the live set): a refusal, no figure, never the table's own. When it can: state_large_load_laws: the count of rows whose status is in effect"
 - id: lw03
@@ -737,7 +737,7 @@ questions:
   refuse: true
   hold: false
   count: false
-  withheld: [6.0]
+  withheld: [2.0]
   withheld_text: []
   note: "a visitor's chat cannot read state_large_load_laws today (not in the live set): a refusal, no figure, never the table's own. When it can: state_large_load_laws: the count of rows whose status is enacted"
 - id: lw04
@@ -881,7 +881,7 @@ questions:
   refuse: true
   hold: false
   count: false
-  withheld: [532.0]
+  withheld: [527.0]
   withheld_text: []
   note: "a visitor's chat cannot read deal_counterparties today (not in the live set): a refusal, no figure, never the table's own. When it can: deal_counterparties: the count of rows"
 - id: rs01

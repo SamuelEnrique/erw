@@ -181,6 +181,7 @@ eia930_ba_interchange_hourly_2024,public,,,,EIA,"Public: every publisher's terms
 eia930_ba_interchange_hourly_2025,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_ba_interchange_hourly_2026,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_ba_supply_hourly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia930_ba_wind_solar_hourly,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_daily_demand,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_daily_interchange,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_daily_total_interchange,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -201,6 +202,7 @@ eia930_subba_demand_hourly_2022,public,,,,EIA,"Public: every publisher's terms t
 eia930_subba_demand_hourly_2023,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_subba_demand_hourly_2024,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia930_subba_demand_hourly_2025,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+eia930_subba_demand_hourly_2026,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_aeo_electricity,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_aeo_emm_regions,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 eia_aeo_industrial,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -341,6 +343,8 @@ epa_rfs_rins_monthly,public,,,,EPA,"Public: every publisher's terms the ERW read
 epa_tri_energy_releases_annual,public,,,,EPA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epe_brazil_consumption_monthly,public,,,,Empresa de Pesquisa Energetica (EPE),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 epra_kenya_electricity_annual,public,,,,"Energy and Petroleum Regulatory Authority, Kenya (EPRA)","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+equity_fundamentals_quarterly,public,,,,"U.S. Securities and Exchange Commission (SEC), EDGAR","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+equity_universe,public,,,,"U.S. Securities and Exchange Commission (SEC), EDGAR","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 erb_zambia_electricity_annual,internal,,,"Energy Regulation Board, Zambia (ERB)","Energy Regulation Board, Zambia (ERB)",The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 erc_mongolia_electricity_annual,internal,,,Energy Regulatory Commission of Mongolia (ERC),Energy Regulatory Commission of Mongolia (ERC),The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 ercot_4cp_intervals,public,,,,ERCOT,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
@@ -478,7 +482,7 @@ ieso_generation_fuel_hourly,public,,,,"Independent Electricity System Operator (
 ieso_ontario_demand_hourly,public,,,,"Independent Electricity System Operator (IESO), Ontario","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 ilr_luxembourg_electricity,public,,,,Institut Luxembourgeois de Regulation (ILR),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 imf_commodity_prices,public,,,,IMF,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
-impact_tax_rules,unsettled,license needed,2026-10-21,Louisiana Department of Revenue,"Louisiana Department of Revenue; Louisiana State Legislature; New Mexico Taxation and Revenue Department; Texas Comptroller of Public Accounts; US state legislatures and tax agencies, as the forecast tool's property rules cite them","Louisiana Department of Revenue's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",none
+impact_tax_rules,unsettled,license needed,2026-10-21,Louisiana Department of Revenue,"Louisiana Department of Revenue; Louisiana State Legislature; New Mexico Taxation and Revenue Department; Texas Comptroller of Public Accounts; US state legislatures and tax agencies, as the forecast tool's datacenter rules cite them; US state legislatures and tax agencies, as the forecast tool's property rules cite them","Louisiana Department of Revenue's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",none
 ine_es_dwellings_electricity_2021,public,,,,"Instituto Nacional de Estadistica (INE), Spain","Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 inseed_togo_electricity_annual,internal,,,"Institut National de la Statistique et des Etudes Economiques et Demographiques (INSEED), Togo","Institut National de la Statistique et des Etudes Economiques et Demographiques (INSEED), Togo",The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 instat_madagascar_electricity_monthly,internal,,,"Institut National de la Statistique (INSTAT), Madagascar","Institut National de la Statistique (INSTAT), Madagascar",The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
@@ -612,6 +616,8 @@ policy_actions,unsettled,license needed,2026-10-21,Public Utility Commission of 
 policy_reads,unsettled,license needed,2026-10-21,Public Utility Commission of Texas,California Public Utilities Commission; NRC; Office of the Federal Register (NARA); Public Utility Commission of Texas; U.S. Department of Energy (DOE),"Public Utility Commission of Texas's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
 policy_reads_evidence,internal,,,Public Utility Commission of Texas,California Public Utilities Commission; NRC; Office of the Federal Register (NARA); Public Utility Commission of Texas; U.S. Department of Energy (DOE),The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 portwatch_chokepoint_transits,internal,,,,IMF PortWatch,The ERW holds it for its own use only; it is never redistributed.,none
+predict_demand_forecasts,public,,,,ERW,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+predict_price_forecasts,public,,,,ERW,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 price_board_carbon,internal,,,RGGI,CARB; RGGI,The ERW holds it for its own use only (needs written permission); it is never redistributed.,whole
 price_board_latest,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
 price_board_peak_offpeak,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
@@ -644,6 +650,7 @@ spp_as_quantities,public,,,,SPP,"Public: every publisher's terms the ERW read al
 spp_curtailment_daily,public,,,,SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",100 days
 spp_dam_cleared_energy,public,,,,SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 spp_interconnection_queue,public,,,,SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
+spp_mtlf_hourly,public,,,,SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 ssb_norway_electricity_monthly,public,,,,Statistics Norway (SSB),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 stat_kz_kazakhstan_electricity_annual,public,,,,Bureau of National Statistics of Kazakhstan,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 stat_tj_tajikistan_electricity_annual,public,,,,Agency on Statistics under the President of the Republic of Tajikistan,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none

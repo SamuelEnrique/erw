@@ -2,7 +2,7 @@
 """Replication of the ERW forecast's report card (site/data/predict/scores.json), demand rows (chain 730, part F).
 
 Written from docs/methods/predict.md and the contract (docs/state/page_files_predict.md), not from warehouse/predict/:
-it imports nothing of the builder. Two checks:
+it imports nothing of the builder. Three checks:
 
  1. Every demand figure of scores.json (hours, mean absolute error, mean absolute percent error, for every place,
     method and cut) is recomputed from the public tables: the demand (eia930_ba_demand_hourly, a region summed by the
@@ -13,7 +13,12 @@ it imports nothing of the builder. Two checks:
     squares on the window's own rows, numpy.linalg.lstsq; the builder solves running normal equations), and set beside
     the stored forecast.
 
-Prints N of N for each, names every difference, writes replication/predict/figures.csv.
+ 3. (session 10603) The rows demand_peak of scores.json, the day's peak of the note's section 11, recomputed from the same
+    hours, with the peak's own choice.
+
+Prints N of N for each, names every difference, writes replication/predict/figures.csv. The regressions' figures are
+allowed the bound of the backtest table's rounding (0.1 MW a forecast: 0.05 MW in the MAE, 5 over the demand in the
+MAPE), which shows only where the demand is a few dozen MW (session 10603); every other figure is held to the file's own.
 
     python replication/predict/replicate.py --tables DIR --backtest PATH [--file site/data/predict/scores.json]
 """
@@ -111,8 +116,9 @@ def score(x, m):
     return len(x), round(float(e.mean()), 2), round(float((e / x["actual"]).mean() * 100), 3)
 
 
-def refit(M, T, k):
-    """The note's regression for day T and hour k, fitted here on the window's own rows."""
+def refit(M, T, k, recent=False):
+    """The note's regression for day T and hour k, fitted here on the window's own rows; with recent, the regression
+    with the three recent regressors of the note's section 14 (the last hour of day A, the hour on A-1, the hour on T-14)."""
     raw = M.to_numpy(float)
     fil = raw.copy()
     for j in range(1, 23):
@@ -137,7 +143,8 @@ def refit(M, T, k):
     def row(D):
         i = pos.get(D)
         A, S = D - pd.Timedelta(days=H), D - pd.Timedelta(days=7)
-        if i is None or A not in pos or S not in pos:
+        A1, F = D - pd.Timedelta(days=H + 1), D - pd.Timedelta(days=14)
+        if i is None or A not in pos or S not in pos or (recent and (A1 not in pos or F not in pos)):
             return None
         a, s = pos[A], pos[S]
         x = [1.0, lf[a, k], np.log(dmean[a]), lf[s, k], np.log(week.iloc[a])]
@@ -145,6 +152,8 @@ def refit(M, T, k):
         x += [is_hol(D), is_bridge(D), is_hol(A), is_bridge(A), is_hol(S), is_bridge(S)]
         t = D.dayofyear / 365.25
         x += [np.sin(2 * np.pi * t), np.cos(2 * np.pi * t), np.sin(4 * np.pi * t), np.cos(4 * np.pi * t)]
+        if recent:
+            x += [lf[a, 23], lf[pos[A1], k], lf[pos[F], k]]
         return np.array(x)
 
     rows, ys = [], []
@@ -174,7 +183,7 @@ def main():
     dem, tz = demand_places(a.tables, places)
     ops = operator(a.tables)
     bt = read(a.backtest, ["ts_utc", "value", "x_place", "x_method"])
-    bt = bt[bt["x_method"] == "regression"]
+    bt = bt[bt["x_method"].isin(["regression", "regression_recent"])]
     events = {}
     for p in sorted(glob.glob(os.path.join(ROOT, "site", "data", "regions", "events", "*.json"))):
         e = json.load(open(p, encoding="utf-8"))
@@ -191,17 +200,18 @@ def main():
         x["yesterday"] = np.where(i >= H, raw[np.clip(i - H, 0, None), k], np.nan)
         x["week_ago"] = np.where(i >= 7, raw[np.clip(i - 7, 0, None), k], np.nan)
         x["operator"] = ops[p].reindex(pd.DatetimeIndex(x["ts"])).to_numpy() if p in ops else np.nan
-        b = bt[bt["x_place"] == p]
-        x["regression"] = pd.Series(b["value"].to_numpy(float), index=pd.DatetimeIndex(pd.to_datetime(b["ts_utc"], utc=True))).reindex(pd.DatetimeIndex(x["ts"])).to_numpy()
+        for meth in ("regression", "regression_recent"):
+            b = bt[(bt["x_place"] == p) & (bt["x_method"] == meth)]
+            x[meth] = pd.Series(b["value"].to_numpy(float), index=pd.DatetimeIndex(pd.to_datetime(b["ts_utc"], utc=True))).reindex(pd.DatetimeIndex(x["ts"])).to_numpy()
         maes = {}
         last = x["day"].max()
         recent = x[x["day"] > last - pd.Timedelta(days=730)]
-        c2 = recent.dropna(subset=["actual", "yesterday", "week_ago", "regression", "operator"])
-        for m in ("yesterday", "week_ago", "regression"):
+        c2 = recent.dropna(subset=["actual", "yesterday", "week_ago", "regression", "regression_recent", "operator"])
+        for m in ("yesterday", "week_ago", "regression", "regression_recent"):
             maes[m] = score(c2, m)[1]
-        chosen = min(maes, key=maes.get)
+        chosen = min((v, m) for m, v in maes.items())[1]
         x["erw"] = x[chosen]
-        c = x.dropna(subset=["actual", "erw", "operator", "yesterday", "week_ago", "regression"]).reset_index(drop=True)
+        c = x.dropna(subset=["actual", "erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"]).reset_index(drop=True)
         last = c["day"].max()
         rec = c["day"] > last - pd.Timedelta(days=730)
         cuts = {("all", ""): np.ones(len(c), bool), ("last_2_years", ""): rec.to_numpy()}
@@ -216,27 +226,78 @@ def main():
             msk = ((c["day"] >= s0) & (c["day"] <= s1)).to_numpy()
             if msk.any():
                 cuts[("event", eid)] = msk
+        # the operator's filing check (method note section 18): a month whose filed forecast sums more than 5 percent
+        # from the demand over the hours both hold is flagged; the cuts operator_sound(_last_2_years) take the rest
+        if p in ops:
+            y = x[(x["actual"] > 0) & x["operator"].notna()]
+            g = y.groupby(y["day"].dt.strftime("%Y-%m"))[["operator", "actual"]].sum()
+            sound = set(g.index[((g["operator"] / g["actual"] * 100) - 100).abs() <= 5.0])
+            ok_m = mo.isin(sorted(sound)).to_numpy()
+            cuts[("operator_sound", "")] = ok_m
+            cuts[("operator_sound_last_2_years", "")] = ok_m & rec.to_numpy()
         shown = {(r["method"], r["cut"], r["key"]): r for r in rows if r["place"] == p}
         for (cut, key), msk in cuts.items():
-            for m in ("erw", "operator", "yesterday", "week_ago", "regression"):
+            for m in ("erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"):
+                if not msk.any():
+                    # a cut with no hours (no sound month in the last two years): the file's row is present, empty
+                    n, mae, mape = 0, None, None
+                    r = shown.get((m, cut, key))
+                    ok = r is not None and r["hours"] == 0 and r["mae"] is None
+                    figs.append((f"{p}.{m}.{cut}.{key}", None if r is None else (r["hours"], r["mae"], r["mape"]), (n, mae, mape), ok))
+                    continue
                 n, mae, mape = score(c[msk], m)
                 r = shown.get((m, cut, key))
-                ok = r is not None and r["hours"] == n and abs(r["mae"] - mae) <= 0.011 and abs(r["mape"] - mape) <= 0.0011
+                # the regressions are read from the backtest table, which stores each forecast to 0.1 MW: their figures
+                # may differ by the bound of that rounding, 0.05 MW an hour (session 10603: it shows in the MAPE's third
+                # decimal only where the demand is a few dozen MW); every other method is held to the rounding of the file
+                st = m in ("regression", "regression_recent") or (m == "erw" and chosen in ("regression", "regression_recent"))
+                tol_mae = 0.011 + (0.05 if st else 0)
+                tol_mape = 0.0011 + (float((5.0 / c[msk]["actual"]).mean()) if st and n else 0)
+                ok = r is not None and r["hours"] == n and abs(r["mae"] - mae) <= tol_mae and abs(r["mape"] - mape) <= tol_mape
                 figs.append((f"{p}.{m}.{cut}.{key}", None if r is None else (r["hours"], r["mae"], r["mape"]), (n, mae, mape), ok))
-        extra = set(shown) - {(m, cu, ke) for (cu, ke) in cuts for m in ("erw", "operator", "yesterday", "week_ago", "regression")}
+        extra = set(shown) - {(m, cu, ke) for (cu, ke) in cuts for m in ("erw", "operator", "yesterday", "week_ago", "regression", "regression_recent")}
         for e in sorted(extra):
             figs.append((f"{p}.{e[0]}.{e[1]}.{e[2]}", shown[e]["hours"], None, False))
+        # the day's peak (method note section 11, session 10603): the days whose every hour held by the demand is held by
+        # every method; each method's peak the highest of its hourly forecasts; the peak's own choice, the candidate
+        # whose day peaks missed least over the last two years (its MAE to 0.1 MW, a tie by name); rows demand_peak
+        nx = x.groupby("day")["hour"].size()
+        nc = c.groupby("day")["hour"].size()
+        cp = c[c["day"].isin(nc.index[(nc == nx.reindex(nc.index)).to_numpy()])]
+        gp = cp.groupby("day")
+        pk = pd.DataFrame({"actual": gp["actual"].max()})
+        for m in ("erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"):
+            pk[m] = gp[m].max()
+        pk = pk.reset_index()
+
+        def pscore(z, m):
+            e = (z[m] - z["actual"]).abs()
+            return len(z), round(float(e.mean()), 1), round(float((e / z["actual"]).mean() * 100), 3)
+        rp = pk[pk["day"] > pk["day"].max() - pd.Timedelta(days=730)]
+        pchoice = min((pscore(rp, m)[1], m) for m in ("yesterday", "week_ago", "regression", "regression_recent"))[1]
+        pk["erw"] = pk[pchoice]
+        pshown = {(r[2], r[3]): dict(zip(cols, r)) for r in sc["rows"] if r[0] == p and r[1] == "demand_peak"}
+        for cut, z in (("all", pk), ("last_2_years", pk[pk["day"] > pk["day"].max() - pd.Timedelta(days=730)])):
+            for m in ("erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"):
+                n, mae, mape = pscore(z, m)
+                r = pshown.get((m, cut))
+                st = m in ("regression", "regression_recent") or (m == "erw" and pchoice in ("regression", "regression_recent"))
+                tol_mae = 0.051 + (0.05 if st else 0)
+                tol_mape = 0.0011 + (float((5.0 / z["actual"]).mean()) if st and n else 0)
+                ok = r is not None and r["hours"] == n and abs(r["mae"] - mae) <= tol_mae and abs(r["mape"] - mape) <= tol_mape
+                figs.append((f"{p}.peak.{m}.{cut}", None if r is None else (r["hours"], r["mae"], r["mape"]), (n, mae, mape), ok))
         # the regression refitted here on sample days
         for d in SAMPLE_DAYS:
             T = pd.Timestamp(d)
             if T not in M.index:
                 continue
             for hr in (3, 17):
-                mine = refit(M, T, hr)
-                ts = x.loc[(x["day"] == T) & (x["hour"] == hr), "regression"]
-                stored = float(ts.iloc[0]) if len(ts) and np.isfinite(ts.iloc[0]) else None
-                ok = (mine is None and stored is None) or (mine is not None and stored is not None and abs(mine - stored) <= 0.15)
-                refits.append((f"{p}.{d}.h{hr}", stored, mine, ok))
+                for meth in ("regression", "regression_recent"):
+                    mine = refit(M, T, hr, recent=meth == "regression_recent")
+                    ts = x.loc[(x["day"] == T) & (x["hour"] == hr), meth]
+                    stored = float(ts.iloc[0]) if len(ts) and np.isfinite(ts.iloc[0]) else None
+                    ok = (mine is None and stored is None) or (mine is not None and stored is not None and abs(mine - stored) <= 0.15)
+                    refits.append((f"{p}.{meth}.{d}.h{hr}", stored, mine, ok))
         print(f"{p}: chosen {chosen}, {sum(1 for f_ in figs if f_[0].startswith(p + '.') and f_[3])} of {sum(1 for f_ in figs if f_[0].startswith(p + '.'))} figures equal", flush=True)
     out = os.path.join(HERE, "figures.csv")
     with open(out, "w", encoding="utf-8", newline="\n") as fh:

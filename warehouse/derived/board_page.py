@@ -140,7 +140,8 @@ FORMULAS = {
     "crack_ny": "(2 x New York Harbor conventional gasoline + 1 x New York Harbor ultra-low sulfur diesel) x 42 / 3 - Brent: three barrels of crude as two of gasoline and one of diesel, per barrel, before any cost",
     "brent_wti": "Brent spot - WTI spot at Cushing, on trading days EIA publishes both",
     "da_rt": "day-ahead daily mean - real-time daily mean, same day and hub",
-    "battery": "the day's highest hourly price - its lowest hourly price at the hub, on complete operating days",
+    # session 10000 (chain 701, window D's data request 14): the board audit's finding 5, its ready text
+    "battery": "the day's highest hourly price - its lowest hourly price at the hub, on complete operating days, in either order, one hour each way and before losses: the top-bottom spread, not what a battery earns",
     "peak_less_off": "the day's on-peak mean - its off-peak mean (on-peak: hours ending 7 to 22 local, Monday to Friday, in CAISO Monday to Saturday; NERC holidays are off-peak)",
 }
 
@@ -1180,7 +1181,9 @@ def build_spreads(b, daily, fuels, us_coal):
     for r in b.rows:
         if r["group"] == "spark" and r["id"].endswith(("-spark", "-dark")):
             r["basis"] = heat_basis("dark" if r["id"].endswith("-dark") else "spark", ref)
-            if ref:
+            # session 10000 (chain 701, done-line request 580): a held row carries no figure, the fleet's heat rate either
+            # (the board's own check counts heat_ref among a row's figures: nyiso-spark and isone-spark failed it)
+            if ref and r.get("status") == "ok":
                 r["heat_ref"] = ref["coal" if r["id"].endswith("-dark") else "natural_gas"]
     for (entity, kind), d in sorted(daily.items()):
         iso, node = entity.split(":", 1)
