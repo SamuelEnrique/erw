@@ -28,11 +28,13 @@ export function wrapName(s: string, room: number, size = 12): string[] {
 
 /** The names placed top to bottom (each at its series' last value, `y` the middle of its first line): a name starts
  * below the lines of the one above it; when a name runs to more than one line, the last is kept above `bottom` and the
- * ones above it make room. Returns the new `y` of each, in the order given (sorted by `y` first). */
-export function stackNames<T extends { y: number; lines: string[] }>(names: T[], bottom: number): T[] {
+ * ones above it make room. Returns the new `y` of each, in the order given (sorted by `y` first). `always` (chain 780)
+ * keeps the last above `bottom` for one-line names too: the chart asks it when a date under the plot reaches the
+ * names' column, so that no name is printed on the date. */
+export function stackNames<T extends { y: number; lines: string[] }>(names: T[], bottom: number, always = false): T[] {
   names.sort((a, b) => a.y - b.y);
   for (let i = 1; i < names.length; i++) { const below = names[i - 1].y + LINE * names[i - 1].lines.length; if (names[i].y < below) names[i].y = below; }
-  if (names.some((e) => e.lines.length > 1)) {
+  if (always || names.some((e) => e.lines.length > 1)) {
     for (let i = names.length - 1; i >= 0; i--) {
       const floor = i === names.length - 1 ? bottom - LINE * (names[i].lines.length - 1) : names[i + 1].y - LINE * names[i].lines.length;
       if (names[i].y > floor) names[i].y = floor;
