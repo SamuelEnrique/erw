@@ -1,40 +1,40 @@
 # Chain 780, the portable laptop: the All grids tab's new section, and the browser read of 28 November (note for Samuel)
 
-Energy Research Warehouse (ERW). Kept current through the night; state at 15:57 UTC on 28 November 2026. Session 11600. The chain's first commit was at 10:37 UTC; it stops twelve hours after. Step by step: `docs/state/progress_c780.md`. The read: `docs/reviews/browser-read-2026-11-28.md`. The report: `archive/sessions/SESSION_11600_REPORT.md`.
+Energy Research Warehouse (ERW). Kept current through the night; state at 16:18 UTC on 28 November 2026. Session 11600. The chain's first commit was at 10:37 UTC; it stops twelve hours after. Step by step: `docs/state/progress_c780.md`. The read: `docs/reviews/browser-read-2026-11-28.md`. The report: `archive/sessions/SESSION_11600_REPORT.md`.
 
 ## 1. The new section: "Where the next gigawatts can go"
 
 **Where:** `https://erw-flame.vercel.app/cost-of-power?view=allgrids#regions`, on the All grids tab of "What a datacenter pays", under the hub table and above "Large-load rules by utility". The tab is in review, so you see it in the internal view.
 
-**It is not on production yet.** It lands at the desktop's desk (`docs/state/landing_request_portable.md`, rows 68 and 74: the section as first asked, and what the phone's read and the pictures mended in it). The desk's gate that pushes at 16:15 UTC held row 68 alone until 15:13 UTC, when it took row 74 too, at the head the row names (`925cc2ecf`), so the section should land whole. The desktop's regions files reached main at about 13:40 UTC, so the section draws the real table from the moment it lands. If only row 68 landed, you would see the first form: a held section as an empty line under its heading, the price column's hover naming CAISO alone, and no five years in a trend's hover.
+**It is not on production yet.** It lands at the desktop's desk (`docs/state/landing_request_portable.md`, rows 68 and 74: the section as first asked, and what the phone's read and the pictures mended in it). The desk pushed its gate at 16:16 UTC with the section whole (rows 68 and 74, at the head row 74 names, `925cc2ecf`) and the regions files built 14:10 UTC; GitHub's checks merge it, and the section draws the real table from the moment it lands.
 
-**What to click once it has landed** (the figures below are those of the desktop's files built 28 November 12:57 UTC; they move with each daily build, and its next files hold 37 places, one authority fewer):
+**What to click once it has landed** (the figures below are those of the desktop's files built 28 November 14:10 UTC, the ones the desk's gate lands with the section; they move with each daily build):
 
-- Open the address above. **You should see** "38 places side by side, a row a place and a column a count: 13 regions, 7 market operators and 18 balancing authorities", then "A blank cell is a count held for a license; a word in a cell is why a count is not shown. The reason is on its hover.", three lists ("Places listed", "A, side by side", "B, side by side"), a fold "Columns shown: 10 of 25", and a table of 38 rows and ten columns: one column from each of the ten subjects (price, congestion, how tight the grid runs, what waits to connect, large loads, carbon, neighbours, what is spare, the forecast, datacenters).
+- Open the address above. **You should see** "37 places side by side, a row a place and a column a count: 13 regions, 7 market operators and 17 balancing authorities", then "A blank cell is a count held for a license; a word in a cell is why a count is not shown. The reason is on its hover.", three lists ("Places listed", "A, side by side", "B, side by side"), a fold "Columns shown: 10 of 25", and a table of 37 rows and ten columns: one column from each of the ten subjects (price, congestion, how tight the grid runs, what waits to connect, large loads, carbon, neighbours, what is spare, the forecast, datacenters).
   - California's row: day-ahead price 30.27 USD/MWh, peak demand 61,700 MW, active requests 228,966 MW.
   - A blank cell is a count held for a license (Mid-Atlantic's price; every cell of the datacenter column). Put the mouse on it: "license needed" and why.
   - "not a market", "paused", "not held": a count not shown for another reason, in a word; the reason is on hover.
 - **Put the mouse on a column's unit** ("USD/MWh" under "Day-ahead price, mean"). You should see what the count is, the period it covers and where it comes from, and, where the file gives the publisher's address, a link "Open its source".
-- **Put the mouse (or a finger) on a small line beside a figure.** You should see its first and last month, its lowest and its highest month, how many of the 24 months are held and, once the desktop's next files land, its five whole years (2021 to 2025).
+- **Put the mouse (or a finger) on a small line beside a figure.** You should see its first and last month, its lowest and its highest month, how many of the 24 months are held, and its five whole years (2021 to 2025).
 - **Press "PJM".** Under "Price" and under "Congestion" you should read "license needed" (the reason on hover), and figures everywhere PJM's own data is not needed (its peak, its queue, its utilities' rules).
 - **Press a column's name** ("Peak demand"). You should see the table sorted by it, largest first, the column moved to the front, and the line above the table say so and add "The order is the column's, not a ranking of places." Press again: smallest first. A place with no figure there is last either way. The back button undoes each press.
 - **Open the fold "Columns shown"**, tick and untick, press "Show these columns". The table keeps your columns; the address carries them, so a link you copy opens the same table.
 - **Press a place's name** ("ERCOT"). You should see a panel above the table with everything its file holds:
   - its hubs' prices, each mean with a small line of its last 24 months (ERCOT Hub Average, day-ahead: 34.57 USD/MWh);
-  - how tight it runs: peak 91,075 MW, 8.90 percent above the year before, the hour of the peak, days with a notice, the planning reserve margin 11.40 percent for summer 2027;
+  - how tight it runs: peak 91,075 MW, 8.90 percent above the year before, the hour of the peak (22 July 2026, 22:00 UTC), the planning reserve margin 11.40 percent for summer 2027; a count the file does not hold says "not held";
   - what waits to connect: 408,002 MW in 1,796 active requests, 70.10 percent withdrawn historically, 3.80 years from request to operation, and the queue by fuel;
   - the large-load rules of its utilities, each utility's name opening its document, and the long words of a rule cut with the whole on hover;
   - carbon by hour of day as a small line with its lowest and highest hour; its partners; how well its demand is forecast (the operator's error 2.08 percent, the ERW forecast's 4.91);
   - "Datacenters already there": the words "license needed", the reason on hover.
   - "Close" puts the panel away.
 - **Press A on one row and B on another** (or use the two lists). You should see "A and B, side by side": all 25 counts, A beside B.
-- **Press "CSV of these 38 places and 10 columns".** A file of the rows and columns shown, with a Python and a Stata reader beside it.
+- **Press "CSV of these 37 places and 10 columns".** A file of the rows and columns shown, with a Python and a Stata reader beside it.
 - **On your phone:** the table scrolls sideways inside its own frame and its first column stays in place; the page itself does not scroll sideways; every mark opens on a tap; after you press a column's name the table comes back to its start, with that column first. In an opened place's lists (its hubs, its utilities' rules, its constraints) a row's name stays in place too while you scroll to its figures and its words.
 - **Near the top of the tab,** under "Hubs and zones / ERCOT nodes": one line, "Under the table: where the next gigawatts can go, every region side by side", which jumps to the section.
 
 **What is real and what is blank:**
 
-- **Real:** every figure, from the desktop's files, each with its key into its file. Set beside the files in a build: 1,255 figures at each width, and 10,802 with every one of the 38 places opened; none differs. The site's own value check passes the tab on that build.
+- **Real:** every figure, from the desktop's files, each with its key into its file. Set beside the files of 14:10 UTC in a build: 1,243 figures at each width, and 10,538 with every one of the 37 places opened; none differs. The site's own value check passes the tab on that build.
 - **Blank, license needed** (a count's cell is blank with the reason on hover; a whole section or list held says "license needed" in words): PJM's, NYISO's and ISO-NE's prices; every datacenter count and the list of datacenters (the site holds both datacenter tables since 21 October). The contract first called those two tables public; the desktop corrected it within the hour (data request 584), and the section itself blanks a count of any table the site holds, whatever a file carries.
 - **In a word, with the reason on hover:** MISO's prices ("paused"); a price for a place that is no market; carbon and curtailment where the warehouse holds none for the place.
 - **A link from a hover to the publisher's report** is drawn where the file gives an address: the place's own operator's for a table of several publishers. The first files gave one address a source, the wrong document for most places; the desktop corrected it at 12:10 UTC (data request 586). Where a file gives none, the source is in words.
@@ -42,7 +42,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 15:57 
 
 **Seen:** twelve builds, at 1280 px with a mouse and 390 px with a finger; the ninth on main's own regions files with nothing put in place, the last on the desktop's newest (37 places); every list of five places measured on a phone's width (each row's name stays in place and every column is seen whole beside it); the keyboard alone from the top of the tab to its foot; the five readers' cases taken on a phone's width with a picture at every step. An accessibility audit found no item in the section, and one of the tab's own that was there before (filed for the desk).
 
-**Two things the files on main say that you may notice until the desktop's next files land** (data request 590, answered in its files of 14:10 UTC): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source lists other operators' report codes beside its own.
+**Two things you would have met in the files of 12:10 UTC, mended in those of 14:10 UTC** (data request 590, which the desktop answered within the hour): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source listed other operators' report codes beside its own.
 
 **The tab is heavy, and the section adds to it.** The tab's page is 1.2 MB of markup with the section (95 KB as it travels): the section is 182 KB of that; the tab's own hub table is 855 KB, more than half of it the words of its hovers. Before the section, the tab's first load on production took 5.0 seconds and each load after it about one (15:32 UTC). It is measured again after the landing (the review, part C).
 
