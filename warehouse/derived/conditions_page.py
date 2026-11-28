@@ -150,6 +150,15 @@ def hourly_rows(w, start, end):
     return cols, rows
 
 
+def recent_window(cols, rows, today):
+    """(start, end) of "the newest RECENT_DAYS days": RECENT_DAYS local days ending on the last day whose demand peak is
+    held in the grid's daily rows; with none held, ending on the build's UTC day."""
+    i = cols.index("demand_peak")
+    held = [r[0] for r in rows if r[i] is not None]
+    end = pd.Timestamp(max(held)) if held else today
+    return str((end - pd.Timedelta(days=RECENT_DAYS - 1)).date()), str(end.date())
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW: grid conditions page files")
     ap.add_argument("--out-dir")
@@ -166,7 +175,6 @@ def main(argv=None):
     al = read("grid_all_alerts", ["event_id", "event_date", "x_grid", "x_kind", "x_start", "x_end", "source_url"])
     evs = events()
     today = pd.Timestamp.now(tz="UTC").tz_localize(None).normalize()
-    recent = (str((today - pd.Timedelta(days=RECENT_DAYS)).date()), str(today.date()))
     index = {"built": built, "method": METHOD, "contract": "docs/state/page_files_conditions.md", "license": "public",
              "events": evs, "recent_days": RECENT_DAYS, "operators": []}
     for op, o in OPS.items():
@@ -195,6 +203,10 @@ def main(argv=None):
             strips["alerts"] = {"status": st, "why": why}
         strips["reserves"] = {"status": "source needed",
                               "why": "No operator whose terms allow it publishes its reserves against the requirement over time in the files read: SPP's real-time reserves are 288 files a day with no requirement; ERCOT's plan is on paths its robots file disallows"}
+        # session 11416 (grid views' second audit, finding 6, branch wip/ready-conditions-window-demand): the newest
+        # 35 days end on the grid's last local day of demand, not on the build's UTC day (which EIA's demand reaches a
+        # day or two later); the build's day is the end only when no day of demand is held
+        recent = recent_window(cols, rows, today)
         windows = [{"id": "recent", "title": f"the newest {RECENT_DAYS} days", "start": recent[0], "end": recent[1]}] + \
                   [{"id": e["id"], "title": e["title"], "start": e["start"], "end": e["end"]} for e in evs]
         hourly = {}
