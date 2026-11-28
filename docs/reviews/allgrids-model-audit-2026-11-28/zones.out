@@ -1,0 +1,15 @@
+ERCOT day-ahead means, Nov 2025 to Oct 2026 (standard time), USD/MWh; hours held:
+  HB_WEST: 33.21 (8760 hours); against the Hub Average -1.38
+  HB_HUBAVG: 34.59 (8760 hours); against the Hub Average +0.00
+  HB_BUSAVG: 34.70 (8760 hours); against the Hub Average +0.11
+  HB_NORTH: 34.77 (8760 hours); against the Hub Average +0.18
+  HB_SOUTH: 34.77 (8760 hours); against the Hub Average +0.18
+  LZ_SOUTH: 34.87 (8760 hours); against the Hub Average +0.28
+  HB_HOUSTON: 35.61 (8760 hours); against the Hub Average +1.02
+  LZ_NORTH: 35.70 (8760 hours); against the Hub Average +1.11
+  LZ_HOUSTON: 35.91 (8760 hours); against the Hub Average +1.32
+  LZ_RAYBN: 35.98 (8760 hours); against the Hub Average +1.39
+  LZ_WEST: 37.21 (8760 hours); against the Hub Average +2.62
+  LZ_LCRA: 38.64 (8760 hours); against the Hub Average +4.05
+  LZ_CPS: 38.99 (8760 hours); against the Hub Average +4.40
+  LZ_AEN: 39.01 (8760 hours); against the Hub Average +4.42
