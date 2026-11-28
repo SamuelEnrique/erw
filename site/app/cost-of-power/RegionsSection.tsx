@@ -237,8 +237,11 @@ const th = "px-2 py-1 font-normal", td = "px-2 py-1";
  *  Since a row's first cell stays in place (below), the widths are those that fit a phone's frame together: the frame
  *  is 326 px inside the panel; a name's cell 7 rem and its padding (128 px) leaves 198 px in view, and a column of
  *  words 11 rem and its padding (192 px) is seen whole in it. The row header's own width is set on a block inside
- *  it: the site's rule for a row header (5.5 em, app/tokens.css) outranks a width class on the cell itself. */
-const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block min-w-28 sm:min-w-0";
+ *  it: the site's rule for a row header (5.5 em, app/tokens.css) outranks a width class on the cell itself.
+ *  A row's long name is 7 rem on a phone and breaks anywhere within it: a constraint's name is an operator's code
+ *  with no place to break ("22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1"), 304 px wide, and kept in place it
+ *  left 20 px of the frame for its figures (measured in the eleventh build). */
+const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block w-28 [overflow-wrap:anywhere] sm:w-auto sm:[overflow-wrap:normal]";
 function Rows({ caption, head, rows, mark, about: source }: { caption: string; head: { label: string; right?: boolean; tip?: ReactNode; wide?: boolean; name?: boolean }[]; rows: { key: string; cells: ReactNode[] }[]; mark: string; about?: ReactNode }) {
   if (!rows.length) return null;
   return (
@@ -324,7 +327,9 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
       : text(r.id) ? <SiteLink href={ruleHref(q, text(r.id))} gate="plain" className="inline-block py-0.5 underline decoration-dotted" data-sr-rule={text(r.id)}>{text(r.utility) || text(r.id)}</SiteLink> : words(r.utility));
     const threshold = (r: Record<string, unknown>, i: number): ReactNode => {
       const n = num(file, [...base, "rules", i, "threshold_mw"], r.threshold_mw), said = text(r.threshold_text);
-      return n && said ? <Tip tip={`As the rule's document prints it: ${said}`} plain data={{ "sr-threshold": "1" }}>{n}</Tip> : n ?? cut(said);
+      // a rule with no megawatt figure gives its document's words: they wrap in a width of their own (the figures'
+      // column keeps to one line, and the words stood on one line of up to 96 characters: the column was 814 px wide)
+      return n && said ? <Tip tip={`As the rule's document prints it: ${said}`} plain data={{ "sr-threshold": "1" }}>{n}</Tip> : n ?? (said ? <span className="inline-block w-44 whitespace-normal text-left font-sans sm:w-64" data-sr-threshold-words="1">{cut(said)}</span> : null);
     };
     extra = <>
       {states.length ? <p className="mt-1" data-sr-states={states.length}>The states it reaches: {states.join(", ")}.</p> : null}
