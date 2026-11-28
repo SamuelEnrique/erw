@@ -1,10 +1,10 @@
-# Note of 28 November 2026: chain 770 on the old laptop (sessions 11400 to 11418)
+# Note of 28 November 2026: chain 770 on the old laptop (sessions 11400 to 11420)
 
-Energy Research Warehouse (ERW). Chain file: `queue/done/770-weekend-28-november-oldlaptop-review-page-audits.md`. Progress: `docs/state/progress_c770.md`. Written at about 18:00 UTC by session 11400, and brought up to date as the chain goes on.
+Energy Research Warehouse (ERW). Chain file: `queue/done/770-weekend-28-november-oldlaptop-review-page-audits.md`. Progress: `docs/state/progress_c770.md`. Written at about 18:00 UTC by session 11400; last brought up to date at 20:55 UTC, the chain's last session.
 
 ## How the chain ran
 
-- Session 11400 took file 770 at 10:29 UTC, wrote resume file 771, and ran parts A to E with agents in their own worktrees (sessions 11401 to 11418). It numbered and wrote every shared row itself.
+- Session 11400 took file 770 at 10:29 UTC, wrote resume file 771, and ran parts A to E with agents in their own worktrees (sessions 11401 to 11420). It numbered and wrote every shared row itself.
 - No model API was called. No site build, no warehouse table, no data lock. Nothing landed from this machine: documents went to main, code went to `wip/` branches, and the desk landed the requested rows.
 
 ## The review page
@@ -45,7 +45,8 @@ Energy Research Warehouse (ERW). Chain file: `queue/done/770-weekend-28-november
 - **Pages changed since their 26 November audit** (`changed-since-audit-2026-11-28.md`, twice: at 15:41 UTC and after gate 3): every change's arithmetic right; no held figure entered.
   - For a ruling: coal, biopower and the trough get no state rule; coal's capacity factor of 0.85; `/companies` reads two months of EIA-860M; Rhode Island's order; three Northwest authorities not drawn.
   - Rows 150 to 156 and 160 requested.
-- In all: word fixes in rows 135 to 160 of `docs/state/landing_request_oldlaptop.md`, of which 135 to 149 landed by 16:47 UTC. Data requests 60 to 101 of `docs/state/data_requests_five_tools.md`; the desk answered 60 to 81 the same afternoon, and session 11414 folded the answers in.
+- **Gate 4 (18:30 UTC), read** (the section "Gate 4 of 28 November" of `changed-since-audit-2026-11-28.md`): no page changed; the replication matches to the digit; from December 27 places would print a carbon figure from 2.7 percent of their hours (ruling; `wip/ready-allgrids-carbon-80`, which also blanks SPP's figure, resting on 64.7 percent of its hours today). Row 161 requested.
+- In all: word fixes in rows 135 to 161 of `docs/state/landing_request_oldlaptop.md`, of which 135 to 149 landed by 16:47 UTC. Data requests 60 to 103 of `docs/state/data_requests_five_tools.md`; the desk answered 60 to 81 the same afternoon, and session 11414 folded the answers in.
 
 ## The ready branches (part C)
 
@@ -65,6 +66,8 @@ Energy Research Warehouse (ERW). Chain file: `queue/done/770-weekend-28-november
 - Documents (the page, the audits, the reports) were pushed to main without a before and after snapshot. They change no file a page reads, there is no freeze file, and this machine cannot build or read the live site (as chain 710 did).
 - Part D's three tools were read as second reads of `/congestion` with `/conditions` and of the board, because both had a first audit on 26 November; the All grids tab was audited on the desk's gate head before it landed, then checked equal to main.
 - Code fixes that move no figure (`wip/audit-allgrids-2`, a held count's sort; `wip/audit-allgrids-5`, chain 760's builder) were requested with the word fixes.
+- The page was kept current to gate 4 and checked at 20:52 UTC (no landing since). The chain then ran its last session at about 20:55 UTC, before the page's freeze at 22:00 PST (06:00 UTC), because part E had nothing left that did not wait on another machine's landing, and the owner's prompt for this run stops the run when the queue step finds no file. So the page's "Landed since you started" section is empty, and landings after 20:52 UTC are not on the page; the resume file is removed as the chain file's last session says.
+- Ten ready branches conflict with main since gate 3 or landing 2; the page marks each "At landing: conflicts with main".
 - Merged remote branches of this chain (the page and audit document branches, the part C report branches) were deleted once on main.
 
 ## For Samuel's ruling
