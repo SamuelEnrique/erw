@@ -211,6 +211,11 @@ The desk's second landing of 28 November put eight rows of the old laptop's audi
 ## For Samuel's ruling (each with the page left as it is)
 
 1. **Figures worked out from held grids' prices, in two public files** (row H3): a dated problem edition's data file and a finding's file. The same question as line 14 of the read of 26 November. Today: both left as they are.
-2. **What `/forecast` should call the day it draws when that day is not tomorrow** (row F3). Today: the heading says "Tomorrow" over Friday 27 November.
+2. **What `/forecast` should call the day it draws when that day is not tomorrow** (row F3). Today: the heading says "Tomorrow" over Friday 27 November at 10:46 UTC, and over Saturday 28 November, the day of the read, since the landing of 13:37 UTC.
 3. **`/equities` has 662 keyboard stops before its foot** (row EQ2), like the three pages of line 9 of the read of 26 November. Today: left as it is.
 4. **A small company's filed revenue reads "0" in whole USD million** (row EQ1): whether the table should write a decimal or thousands for a small figure. Today: whole USD million for every company.
+5. **The new section's name, its place on the tab and the columns it opens on.** Today: "Where the next gigawatts can go"; under the hub table, above the large-load rules, with one line near the top of the tab leading to it; the first column of each of the ten subjects.
+6. **How the new section says a part is held.** Today (row 74): a count's cell is blank with "license needed" on hover; a section or a list held whole says the words "license needed" under its heading (row P2), and the lead says once what a blank cell is. A blank under a heading read as nothing drawn.
+7. **A chart of twelve names or fewer on a phone, when two neighbouring names meet** (row CH2's mend, landing row 71). Today on production: printed over each other. On the branch: every second name written, the rest in the hover and the Table switch.
+8. **About 320 more keyboard stops on the All grids tab** with the new section (more than 500 before it: line 9 of the read of 26 November). Today: every hover and every blank is reached by the keyboard, as the tab's own are.
+9. **Five mends on pages this laptop does not own tonight** (landing rows 70 to 73: the Grid tool's width on a phone, two charts' labels, the bars' figures, the bar chart's width on a phone). The chain says such a fault is a row for its owner; each is that, and each also has a branch. Nothing of them is on main until the desk lands a row.
