@@ -14,7 +14,9 @@ variable, so no key repeats. This script writes them as two tables in the series
 
 Kept to the last 730 days before the newest hour (the backtest's cut that chooses the method, docs/methods/predict.md):
 the whole backtest from July 2019 is about 8 million rows of demand (1.2 GB), which neither the archive nor Redivis is
-asked to hold; the page files carry the scores of the whole span. Rewritten whole each run (iso_prices.write_snapshot).
+asked to hold; the page files carry the scores of the whole span. Rewritten whole each run (iso_prices.write_snapshot),
+a row already held with the same figure, band and making time keeping its earlier retrieved_at (keep_retrieved), so the
+archive stores each day's new rows, not the whole table again.
 Tier derived: a model's output, never a published or official figure. No request is made and no model is called.
 
     python warehouse/predict/predict_backtest_tables.py                       # the two tables, under the data lock
@@ -55,6 +57,18 @@ def read_file(path):
     return pd.read_csv(path, skiprows=ip.header_rows(path), dtype=str, keep_default_na=False)
 
 
+def read_recent(paths, days=DAYS, chunk=1_000_000):
+    """The files' rows of the last `days` days before their newest hour, read in chunks: the demand backtest is about
+    1.3 GB, so it is never held whole (a first pass reads only ts_utc for the newest hour)."""
+    newest = max(pd.read_csv(p, skiprows=ip.header_rows(p), usecols=["ts_utc"], dtype=str)["ts_utc"].max() for p in paths)
+    cut = (pd.Timestamp(newest) - pd.Timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = []
+    for p in paths:
+        for c in pd.read_csv(p, skiprows=ip.header_rows(p), dtype=str, keep_default_na=False, chunksize=chunk):
+            out.append(c[c["ts_utc"] > cut])
+    return out
+
+
 def table(frames, kind, retrieved):
     """The backtest files of one kind as the table's rows, kept to the last DAYS days before the newest hour."""
     x = pd.concat(frames, ignore_index=True)
@@ -79,6 +93,28 @@ def table(frames, kind, retrieved):
     if dup.any():
         raise ValueError(f"the {kind} backtest repeats {int(dup.sum())} keys (entity, variable, ts_utc): not the chosen shape")
     return out.sort_values(["entity", "variable", "ts_utc"]).reset_index(drop=True), cut
+
+
+KEEP_COLS = ["entity", "variable", "ts_utc", "value", "vintage", "x_lo", "x_hi", "retrieved_at"]
+
+
+def keep_retrieved(t, prev_path, chunk=1_000_000):
+    """A row the table already holds with the same figure, band and making time keeps its earlier retrieved_at, as the
+    ERCOT reserve rollup's rows do: the archive stores only new or changed rows, and a 2.2 million row table rewritten
+    with a new retrieved_at each day would be stored whole every day. Returns how many rows kept theirs."""
+    if not os.path.exists(prev_path):
+        return 0
+    parts = [c for c in pd.read_csv(prev_path, skiprows=ip.header_rows(prev_path), dtype=str, keep_default_na=False,
+                                    usecols=lambda c: c in KEEP_COLS, chunksize=chunk)]
+    if not parts:
+        return 0
+    prev = pd.concat(parts, ignore_index=True)
+    if set(prev.columns) != set(KEEP_COLS):
+        return 0
+    m = t[KEEP_COLS[:-1]].merge(prev, on=KEEP_COLS[:-1], how="left")["retrieved_at"]
+    same = m.notna().values
+    t.loc[same, "retrieved_at"] = m[same].values
+    return int(same.sum())
 
 
 def header(kind, t, cut, run_id, files):
@@ -123,7 +159,9 @@ def main(argv=None):
             files = [f for f in m["files"] if os.path.exists(os.path.join(args.src, f))]
             if not files:
                 raise FileNotFoundError(f"none of {m['files']} under {args.src}")
-            t, cut = table([read_file(os.path.join(args.src, f)) for f in files], kind, retrieved)
+            t, cut = table(read_recent([os.path.join(args.src, f) for f in files]), kind, retrieved)
+            kept = keep_retrieved(t, os.path.join(ip.OUT_DIR, m["name"] + ".csv"))
+            log(f"{m['name']}: {kept} of {len(t)} rows unchanged, their retrieved_at kept")
             ip.write_snapshot(t, m["name"], header(kind, t, cut, run_id, files), log, cols=COLS)
             written.append(m["name"])
             results.append(dict(table=m["name"], market="all", status="ok", detail=f"{len(t)} rows from {cut}"))

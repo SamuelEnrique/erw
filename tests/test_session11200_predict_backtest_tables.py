@@ -72,6 +72,24 @@ class TheBacktestTables(unittest.TestCase):
         with self.assertRaises(ValueError):
             pbt.table([self.frame(HEAD + cols + body)], "price", "2026-11-29T05:00:00Z")
 
+    def test_an_unchanged_row_keeps_its_retrieval(self):
+        f = self.frame(HEAD + COLS + rows("demand_forecast_regression_mw", "regression", 48))
+        t, _ = pbt.table([f], "demand", "2026-11-29T05:00:00Z")
+        prev = t.copy()
+        prev["retrieved_at"] = "2026-11-28T05:00:00Z"
+        prev.loc[0, "value"] = "1"                                      # one row's figure changed since
+        with tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False, encoding="utf-8", newline="") as fh:
+            fh.write("# the table as it stood\n")
+            prev.to_csv(fh, index=False)
+        try:
+            kept = pbt.keep_retrieved(t, fh.name)
+        finally:
+            os.remove(fh.name)
+        self.assertEqual(kept, 47)
+        self.assertEqual(t.loc[0, "retrieved_at"], "2026-11-29T05:00:00Z")
+        self.assertEqual(set(t.loc[1:, "retrieved_at"]), {"2026-11-28T05:00:00Z"})
+        self.assertEqual(pbt.keep_retrieved(t, os.path.join(ROOT, "no-such-file.csv")), 0)
+
     def test_a_row_without_its_figure_is_refused(self):
         text = HEAD + COLS + rows("demand_forecast_regression_mw", "regression", 24)
         f = self.frame(text.replace(",1003,", ",,", 1))
