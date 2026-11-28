@@ -27,6 +27,8 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 - Start: `c760-start-before`/`-after`, 0 differences. Contract: `c760-B1-before`/`c760-d1-after`, 0. Doc pushes: `c760-d1`, `c760-d3`, 0.
 - Landing 1: `c760-L1-before` (11:16) and `c760-L1-after` (12:01), 0 differences (expected: every page in review).
 - Landing 2: `c760-L2-before` (12:54) and `c760-L2-after` (13:44), 0 differences (expected).
+- Landing 3: `c760-L3-before` and `c760-L3-after`, 0 differences (expected).
+- Landing 4 (`4b009a27a`, merged 18:30 UTC, deployed 18:37): `c760-L4-before` (17:49) and `c760-L4-after` (18:37), 0 differences (expected); `c760-L3-after` against `c760-L4-before`, across the doc pushes between, 0.
 
 ## Faults of this session
 
@@ -44,6 +46,13 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 - A region's demand and interchange in the regions files are its members' sums; demand passes the warehouse's rule for impossible hours first (TVA's 44,377 MW hour of 20 October was one; BANC leaves the list).
 - The hub history adds SPP South and CAISO ZP26 under Samuel's order of 27 November for "more places"; test 49 names them.
 - ERCOT's Panhandle hub not added this weekend: six pages enumerate ERCOT's six hubs.
+- The forecast's backtests become tables kept to their last 730 days (the cut that chooses the method): the whole span from July 2019 is about 8 million rows of demand (1.2 GB), which neither the archive nor Redivis is asked to hold; the scores of the whole span stay in the page files.
+- The regions files' `retrieved` is the later of coverage's `last_run` and the rows' own newest `retrieved_at`, never earlier than the table's last write (five-tools 95).
+- The battery steps file takes the page's `settle()` rule (five-tools 82); the audit's test merged.
+- The impact study's default control is SPP South Hub's day-ahead price, the one other USD/MWh price on another grid that holds Winter Storm Uri's days (CAISO ZP26 starts in June 2023); SPP was hit by Uri too, so the default card measures ERCOT's change beyond its neighbour's (done-line 591).
+- The impact card's two pictures removed rather than redrawn: the renderer, stale since the charts became SVG, refuses on its own font check after the chart fix; three other cards already have none.
+- Gate 5 lands after tonight's data run has pushed (about 05:00 UTC on 29 November), not tonight: its regions files, findings cards and steps file are written by that run too, and a conflict on a page file stops the run's push of the whole day.
+- Five-tools 83 answered as a ruling's skip, not a failure: no allowed ERCOT path was sought (a source to choose is Samuel's).
 
 ## For Samuel's ruling (default taken)
 
