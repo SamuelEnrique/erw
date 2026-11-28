@@ -6,7 +6,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 14:24 
 
 **Where:** `https://erw-flame.vercel.app/cost-of-power?view=allgrids#regions`, on the All grids tab of "What a datacenter pays", under the hub table and above "Large-load rules by utility". The tab is in review, so you see it in the internal view.
 
-**It is not on production yet.** One thing must land first, at the desktop's desk: the section's code (landing row 68 of `docs/state/landing_request_portable.md`). The desktop's regions files reached main at about 13:40 UTC, so the section draws the real table from the moment it lands.
+**It is not on production yet.** It lands in two steps at the desktop's desk (`docs/state/landing_request_portable.md`): row 68, the section as first asked (in the desk's gate that pushes after 16:15 UTC), then row 74, what the phone's read and the pictures mended in it. The desktop's regions files reached main at about 13:40 UTC, so the section draws the real table from the moment row 68 lands. **Between the two steps you would see the first form:** a held section as an empty line under its heading, the price column's hover naming CAISO alone, and no five years in a trend's hover.
 
 **What to click once it has landed** (the figures below are those of the desktop's files built 28 November 12:57 UTC; they move with each daily build, and its next files hold 37 places, one authority fewer):
 
