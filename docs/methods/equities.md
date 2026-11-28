@@ -100,18 +100,23 @@ first. The section "The rules that wait for the SEC" above is the draft this sec
 
 ## Joint filings (27 November 2026, done-line request 579)
 
-Many utilities file one 10-Q for a parent and its subsidiaries, and the SEC keeps the facts of such a filing in one of the
-filers' company-facts files: NextEra Energy's June and September 2026 10-Qs sit in Florida Power & Light's file (CIK
-37634), which the SEC names NEXTERA ENERGY, INC. So eighteen utilities seemed to stop at March 2026. The rule: a company's
-own 10-Q or 10-K (marked XBRL in its submissions), for a period after the newest its own facts hold, that its facts lack,
-is read from a co-registrant's file (the filers named in the filing's EDGAR header, or in the day's form index) only when
-that file names the same entity as the company's own (equal but for case, commas, periods and Company, Corporation,
-Incorporated, Limited against their abbreviations), and only that filing's facts are taken, credited to the company.
-A parent's file, which holds the parent's consolidated figures, is never read for a subsidiary. On 27 November: 30 filings
-joined; twelve of the eighteen now reach September 2026 (NextEra, Duke, AEP, Exelon, FirstEnergy and others); Dominion,
-DTE, Entergy, PPL, Southern and GFUZ still stop at March 2026, because their later filings sit in a co-registrant's file
-under that co-registrant's own name. A header the SEC does not serve (404) and a filer with no company-facts file are kept
-as such and not asked again.
+Many utilities file one 10-Q for a parent and its subsidiaries, and the SEC keeps the facts of such a filing in one of
+the filers' company-facts files: NextEra Energy's June and September 2026 10-Qs sit in Florida Power & Light's file (CIK
+37634), which the SEC names NEXTERA ENERGY, INC. So eighteen utilities seemed to stop at March 2026. The rule: a
+company's own 10-Q or 10-K (marked XBRL in its submissions), for a period after the newest its own facts hold, that its
+facts lack, is read from a co-registrant's file (the filers named in the filing's EDGAR header, or in the day's form
+index) only when that file names the same entity as the company's own (equal but for case, commas, periods and Company,
+Corporation, Incorporated, Limited against their abbreviations), and only that filing's facts are taken, credited to the
+company. A parent's file holds the parent's consolidated figures (its facts without the legal-entity axis); the rule
+meant never to read one for a subsidiary, but it did for three: Consumers Energy, Southern California Edison and Pacific
+Gas and Electric's 30 September 2026 rows were read from CMS Energy's, Edison International's and PG&E Corporation's
+joint filings, so they are the parents' figures (the audit of 28 November 2026, finding 1; five-tools requests 65 and
+93; each subsidiary's own figures from those filings are in docs/reviews/answers-c760-2026-11-28/edgar_joint.txt).
+Whether the rows are mended is Samuel's ruling, left as it is until then. On 27 November: 30 filings joined; twelve of
+the eighteen now reach September 2026 (NextEra, Duke, AEP, Exelon, FirstEnergy and others); Dominion, DTE, Entergy, PPL,
+Southern and GFUZ still stop at March 2026, because their later filings sit in a co-registrant's file under that
+co-registrant's own name. A header the SEC does not serve (404) and a filer with no company-facts file are kept as such
+and not asked again.
 
 ## Two notes while statements are shown (done-line request 579)
 
