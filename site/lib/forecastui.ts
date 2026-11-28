@@ -98,7 +98,8 @@ export const FIELDS: FieldDef[] = [
   { key: "local", label: "Local content", unit: "% of JEDI's", min: 0, max: 200, whole: true, group: "spending",
     source: () => "JEDI's default share of each line of spending bought in the state. 100 is JEDI's own; a project's spending plan moves it." },
   { key: "om", label: "Operating spending", unit: "% of JEDI's", min: 0, max: 300, whole: true, group: "spending",
-    source: () => "JEDI's default operating and maintenance spending (costs of 2010 to 2017). 100 is JEDI's own." },
+    // session 11412 (changes since the audits, /impact finding 2): the years follow each model's dollars (the CSP trough's are 2009)
+    source: (t, _s, P) => `JEDI's default operating and maintenance spending, in this model's ${P.jediCosts.technologies[t]?.dollar_year ?? "own"} dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.` },
   { key: "sales", label: "Sales tax rate", unit: "%", min: 0, max: 15, whole: false, group: "taxes",
     source: () => "The state's rate plus its population-weighted average local rate, midyear 2026. Tax Foundation (CC BY-NC 4.0)." },
   { key: "taxable", label: "Taxable share of spending", unit: "%", min: 0, max: 100, whole: false, group: "taxes", nullable: true,
