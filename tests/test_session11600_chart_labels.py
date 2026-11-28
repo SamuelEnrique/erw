@@ -46,7 +46,7 @@ def every_k(labels, bw):
     n = len(labels)
     widest = max([1] + [text_width(s, 11) for s in labels])
     clash = any((text_width(labels[i - 1], 11) + text_width(labels[i], 11)) / 2 > bw * 1.15 for i in range(1, n))
-    return math.ceil(widest / bw) if n > 12 or clash else 1
+    return math.ceil((widest + 6) / bw) if n > 12 or clash else 1
 
 
 class TheCategoryChart(unittest.TestCase):
@@ -57,8 +57,20 @@ class TheCategoryChart(unittest.TestCase):
         self.assertIn("const textWidth = (s: string, size = 12) => s.length * size * 0.56;", self.chart)
         self.assertIn("const widestX = Math.max(1, ...x.map((s) => textWidth(s, 11)));", self.chart)
         self.assertIn("const clashX = x.some((s, i) => i > 0 && (textWidth(x[i - 1], 11) + textWidth(s, 11)) / 2 > bw * 1.15);", self.chart)
-        self.assertIn("const everyK = every ?? (n > 12 || clashX ? Math.ceil(widestX / bw) : 1);", self.chart)
+        self.assertIn("const everyK = every ?? (n > 12 || clashX ? Math.ceil((widestX + 6) / bw) : 1);", self.chart)
         self.assertNotIn("const everyK = every ?? (n > 12 ? ", self.chart)
+        self.assertNotIn("Math.ceil(widestX / bw)", self.chart)             # row CH9: no thinning without room between two
+
+    def test_dates_of_one_width_keep_room_between_them(self):
+        # row CH9: 28 days at 390 px, a column of about 4.74 px; every 13th date was written, 13 columns being 61.62 px
+        # and a date 61.6 px by the chart's estimate: end to end, and as drawn 3 px on each other
+        days = [f"2021-01-{d:02d}" for d in range(24, 32)] + [f"2021-02-{d:02d}" for d in range(1, 21)]
+        self.assertEqual(len(days), 28)
+        bw = 61.62 / 13
+        self.assertEqual(math.ceil(text_width(days[0], 11) / bw), 13)       # as it was
+        k = every_k(days, bw)
+        self.assertGreater(k, 13)
+        self.assertGreaterEqual(k * bw - text_width(days[0], 11), 5.9)      # 6 px between one date and the next written
 
     def test_twelve_years_on_a_phone_are_thinned(self):
         years = [str(y) for y in range(2015, 2027)]
@@ -83,10 +95,11 @@ class TheCategoryChart(unittest.TestCase):
         # two long names side by side do meet, and the chart writes every second
         self.assertEqual(every_k(["Natural gas", "Pumped hydro", "Wind"], 50), 2)
 
-    def test_thirteen_columns_and_more_thin_as_they_did(self):
+    def test_thirteen_columns_and_more_thin_by_the_widest_label_and_its_room(self):
         months = [f"2026-{m:02d}" for m in range(1, 13)] + ["2027-01"]
         for bw in (20, 45, 80):
-            self.assertEqual(every_k(months, bw), math.ceil(text_width("2026-01", 11) / bw))
+            self.assertEqual(every_k(months, bw), math.ceil((text_width("2026-01", 11) + 6) / bw))
+        self.assertEqual(every_k(months, 80), 1)                             # columns with room: every label, as before
 
 
 class TheHeatChart(unittest.TestCase):
