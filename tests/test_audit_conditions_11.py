@@ -35,10 +35,12 @@ class TheLineNamesEachClock(unittest.TestCase):
         self.assertTrue(f["time"].startswith("America/Chicago "))
         rec = [w for w in f["windows"] if w["id"] == "recent"][0]
         dc = f["daily_columns"]
-        i, j = dc.index("demand_peak"), dc.index("forecast_peak")
-        last = [r for r in f["daily"] if r[0] == rec["end"]][0]
-        self.assertIsNone(last[i], "the window's last day holds no demand")
-        self.assertIsNotNone(last[j], "but holds the forecast")
+        i = dc.index("demand_peak")
+        # session 11410: the window's last day may hold no row at all (the files of 28 November 2026), so the test reads
+        # the last day with demand, not the window's last row; tests/test_audit_gridviews_5.py holds the other cases
+        days = [r[0] for r in f["daily"] if rec["start"] <= r[0] <= rec["end"] and r[i] is not None]
+        self.assertTrue(days)
+        self.assertLess(days[-1], rec["end"], "the window ends after the last day of demand")
 
 
 if __name__ == "__main__":

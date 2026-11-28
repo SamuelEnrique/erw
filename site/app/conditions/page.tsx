@@ -129,11 +129,23 @@ function dailySeries(f: OperatorFile, rows: (string | number | null)[][], names:
 // and hours" (the file's own time line), where every hourly chart labels UTC instants (components/TimeChart.tsx); and the
 // newest window, counted from the build's UTC day, ends on a day that holds EIA's forecast but no demand yet. The line
 // now names the clock of each and, when the window's last days carry the forecast only, the last day of demand.
+// Session 11410 (the grid views' second audit, finding 5): on the files of 28 November 2026 the line's "the days after it
+// carry the forecast only" was false in two ways: SPP's forecast ends on the same day as its demand (2026-11-26), and
+// the window's last day (2026-11-28, the build's UTC day) holds no row at all on any grid. The line now names the last
+// day of each, and says when no demand or forecast is held after them.
 function demandEnds(f: OperatorFile, daily: OperatorFile["daily"], end: string): string {
   const i = col(f.daily_columns, "demand_peak");
+  const j = col(f.daily_columns, "forecast_peak");
   let last: string | null = null;
-  for (const r of daily) if (r[i] !== null) last = r[0] as string;
-  return last && last < end ? ` EIA's demand is held to ${last}; the days after it carry the forecast only.` : "";
+  let fc: string | null = null;
+  for (const r of daily) {
+    if (r[i] !== null) last = r[0] as string;
+    if (r[j] !== null) fc = r[0] as string;
+  }
+  if (!last || last >= end) return "";
+  if (fc && fc >= end) return ` EIA's demand is held to ${last}; the days after it carry the forecast only.`;
+  if (fc && fc > last) return ` EIA's demand is held to ${last} and its forecast to ${fc}; no demand or forecast is held after ${fc}.`;
+  return ` EIA's demand and forecast are held to ${last}; no demand or forecast is held after it.`;
 }
 
 function Operator({ f, event, day, tag }: { f: OperatorFile; event?: string; day?: string; tag: string }) {
