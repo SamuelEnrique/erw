@@ -83,6 +83,11 @@ function Heat({ cells, label, src, fmt, k, note }: { cells: (number | null)[][];
 
 // Session 10220 (congestion audit, finding 4): SPP's files name its western balancing area (SWPW) from 1 April 2026, the
 // day its market took in the west (docs/methods/spp_dam_cleared_energy.md), and the page set SPP's years side by side.
+// Session 11410 (the grid views' second audit, finding 2): a column h of the hour-by-month tables is the hour that starts
+// at h:00 (warehouse/connectors/grid_congestion.py takes SPP's GMTIntervalEnd less one hour, and CAISO's
+// INTERVALSTARTTIME_GMT; congestion_page.py's `hod` is the local hour of that start), while both operators' files and a
+// trader's sheet number the day's hours 1 to 24 by the hour's end. Unsaid, a reader of "hour 17" was an hour off.
+const HOUR_WORDS = "Hour 0 is the hour from midnight to 1:00, which the operators' files call hour ending 1; hour 17 is hour ending 18. On the day the clocks go back, hour 1 holds two hours; on the day they go forward, hour 2 holds none.";
 const SPP_WEST_WORDS = "SPP's market took in its western area on 1 April 2026 (SPP's files name the area SWPW from that day), so SPP's constraints and price parts from April 2026 may be those of a larger market than before. The page sets SPP's months and years side by side across that day with no mark, and whether SPP's hubs' congestion parts moved because of it is not known here.";
 
 // Session 10220 (congestion audit, finding 2): SPP's files until November 2021 name no contingency, and from then the same
@@ -91,6 +96,11 @@ function constraintLabel(c: Constraint) {
   if (!c.contingency) return `${c.name} (no contingency named)`;
   return c.contingency !== "BASE" ? `${c.name} (contingency ${c.contingency})` : c.name;
 }
+// Session 11410 (the grid views' second audit, finding 1): the four tables are held out of the live set
+// (warehouse/supabase/live_set.yaml, catalogue_hold) and out of Redivis version 1 (warehouse/redivis/release_v1.py), so
+// the downloads line sent a reader to Redivis for tables it does not hold. The page file is where the figures are.
+const PAGE_FILE_URL = "https://github.com/SamuelEnrique/erw/blob/main/site/data/conditions/congestion.json";
+const DOWNLOAD_WORDS = <>none yet. This page&apos;s four tables are in neither the site&apos;s live set nor Redivis: they were first written on 20 November 2026, after Redivis version 1 was prepared. Every figure the page draws is in its page file, <a href={PAGE_FILE_URL}>site/data/conditions/congestion.json</a>, in the ERW&apos;s public repository: each constraint&apos;s year and month figures for every constraint in any list (so each list can be ranked again from the file), and each place&apos;s months and years, but not the hours they are counted and averaged from</>;
 const ELEMENT_WORDS = "A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it: an element bound under two contingencies is two constraints and two rows, and an hour it bound under both counts as two constraint-hours. SPP's files until November 2021 name no contingency, so an element SPP listed before and after then stands on two rows of every year held, one marked \"no contingency named\".";
 
 export default async function CongestionPage({ searchParams }: { searchParams: Promise<Query> }) {
@@ -187,7 +197,7 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
           <>
             <p className="mb-1 text-sm" data-constraint={ck}><span className="font-medium break-all">{constraintLabel(C)}</span>{C.monitored ? <>: monitored element {C.monitored}</> : null}{C.type ? <>, type {C.type}</> : null}{C.nerc_id ? <>, NERC flowgate {C.nerc_id}</> : null}. Bound {whole(C.hours)} hours from {C.first.slice(0, 10)} to {C.last.slice(0, 10)} <span data-utc-days="1">(days in UTC, not the operator&apos;s clock)</span>. {" "}
               <Hint words="(source)" why={`${src.constraints}. ${F.sign_rule}`} /></p>
-            <Heat cells={C.hod_month} k="c" label={`${constraintLabel(C)}: hours bound, by month and hour of the day, every year held`} src={() => `Hours it bound in that hour of the day in that month, every year held summed. ${src.constraints}.`} fmt={whole} note={<>Hours of the day in {O.time}.</>} />
+            <Heat cells={C.hod_month} k="c" label={`${constraintLabel(C)}: hours bound, by month and hour of the day, every year held`} src={() => `Hours it bound in that hour of the day in that month, every year held summed. ${src.constraints}.`} fmt={whole} note={<>Hours of the day in {O.time}. {HOUR_WORDS}</>} />
             <ChartFrame title="Hours bound, by month" tip={<Hint words=" (source)" why={`${src.constraints}. A month with no point is a month it did not bind in the day-ahead market.`} />}>
               <LineChart lines={hoursLine} unit="hours" x="month" ariaLabel="Hours the constraint bound by month" />
             </ChartFrame>
@@ -223,13 +233,13 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
         </ChartFrame>
         {[A, ...(B ? [B] : [])].map((p, i) => {
           const g = p.hod_month_congestion_mean[py];
-          return g ? <Heat key={p.id} cells={g} k={i ? "pb" : "pa"} label={`${labelOf(p)}: mean congestion part by month and hour of the day, ${py} (USD/MWh)`} src={() => `${F.sources[p.id.split(":")[0]].prices}.`} fmt={usd} note={<>Hours of the day in {p.time}. Positive (adds to the price) in the accent color, negative (takes off) in the second color.</>} />
+          return g ? <Heat key={p.id} cells={g} k={i ? "pb" : "pa"} label={`${labelOf(p)}: mean congestion part by month and hour of the day, ${py} (USD/MWh)`} src={() => `${F.sources[p.id.split(":")[0]].prices}.`} fmt={usd} note={<>Hours of the day in {p.time}. {HOUR_WORDS} Positive (adds to the price) in the accent color, negative (takes off) in the second color.</>} />
             : <p key={p.id} className="text-sm text-muted">No hour of {p.name} is held in {py}.</p>;
         })}
       </ToolSection>
 
       <CongestionDecisions />
-      <TableDownloads tables={F.tables} />
+      <TableDownloads tables={F.tables} missing={DOWNLOAD_WORDS} />
       <SourceLine tables={F.tables} note={<>Method: <a href="/data/methods/grid_congestion">the page&apos;s method note</a>. The operators&apos; constraints, shadow prices and price parts as published; the page counts hours, sums and averages them, and computes only the shares it names.</>} />
       </div>
     </ToolPage>

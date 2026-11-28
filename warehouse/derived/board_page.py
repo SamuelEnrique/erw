@@ -65,6 +65,11 @@ STEP_BASIS = {"D": "A daily value as the publisher reports it, dated its trading
               "W": "A weekly value as the publisher reports it, dated the day the publisher gives the week.",
               "M": "A monthly value as the publisher reports it, dated the first day of its month.",
               "Q": "A quarterly value as the publisher reports it, dated the first day of its auction's month."}
+# session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 5): retail electricity's interval words. It took
+# STEP_BASIS["M"], "a monthly value as the publisher reports it", where EIA-861M reports cents per kilowatt-hour and the
+# table holds USD/MWh (eia_series.py, x 10, exact); every price on the board is in nominal dollars (the note says so)
+RETAIL_POWER_BASIS = ("A monthly value as EIA-861M reports it, dated the first day of its month, converted from EIA's cents per "
+                      "kilowatt-hour to USD/MWh (x 10, exact); nominal dollars, as every price on the board.")
 ISO = {"ercot": ("ERCOT", "America/Chicago"), "caiso": ("CAISO", "America/Los_Angeles"), "nyiso": ("NYISO", "America/New_York"),
        "isone": ("ISO-NE", "America/New_York"), "spp": ("SPP", "America/Chicago")}
 MAIN = {"ercot": "HB_HUBAVG", "caiso": "TH_SP15_GEN-APND", "nyiso": "N.Y.C.", "isone": ".H.INTERNAL_HUB", "spp": "SPPNORTH_HUB"}
@@ -144,6 +149,12 @@ FORMULAS = {
     "battery": "the day's highest hourly price - its lowest hourly price at the hub, on complete operating days, in either order, one hour each way and before losses: the top-bottom spread, not what a battery earns",
     "peak_less_off": "the day's on-peak mean - its off-peak mean (on-peak: hours ending 7 to 22 local, Monday to Friday, in CAISO Monday to Saturday; NERC holidays are off-peak)",
 }
+# session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 4): the implied heat rate's interval words. It took
+# STEP_BASIS["D"], "a daily value as the publisher reports it ... (a fuel or a rate has no weekend or holiday value)",
+# where it is the board's own ratio and has a value on every complete operating day, weekends and holidays included
+HEAT_BASIS = (f"A daily ratio the board computes, not a published value: the hub's day-ahead mean of a complete local operating day "
+              f"over Henry Hub's spot price of that day, else of the newest trading day up to {GAS_BACK} days before. So it has a value "
+              "on weekends and holidays, each on an earlier trading day's gas.")
 
 
 def slug(key):
@@ -745,7 +756,8 @@ def build_fuels(b, log):
     for key in sorted(keys, key=lambda k: (list(SECTORS).index(k[0].split(":")[3]), korder[loc_kind(k[0].split(":")[2])], names.get(k[0].split(":")[2], k[0].split(":")[2]))):
         loc, sec = key[0].split(":")[2], key[0].split(":")[3]
         b.add("retailpower", f"{key[0]}", "Retail electricity", "USD/MWh", "M", s[key], at=f"{names.get(loc, loc).replace('U.S. Total', 'United States')}, {SECTORS[sec].lower()}, monthly", code=f"{loc} {sec}",
-              tags=dict(sector=sec, area=loc_kind(loc)), source="EIA, Form EIA-861M, average retail price of electricity (eia_retail_electricity_prices)")
+              tags=dict(sector=sec, area=loc_kind(loc)), source="EIA, Form EIA-861M, average retail price of electricity (eia_retail_electricity_prices)",
+              extra=dict(basis=RETAIL_POWER_BASIS))   # session 11411: converted from EIA's cents per kWh, said
     # metals and uranium, monthly (IMF)
     s, meta = table_daily("imf_commodity_prices")
     for code in ("PURAN", "PLITH", "PCOBA", "PNICK", "PCOPP"):
@@ -1170,7 +1182,7 @@ def build_spreads(b, daily, fuels, us_coal):
         b.add("spark", f"{entity}|spark", f"{grid} {words}", "USD/MWh", "D", spark(da, gas), at="spark spread, indicative", code=MAIN[iso], tags=dict(grid=grid), formula=FORMULAS["spark"], source="the hub's day-ahead row and Henry Hub",
               extra=dict(inputs=si) if si else None)
         b.add("spark", f"{entity}|heat", f"{grid} {words}", "MMBtu/MWh", "D", implied_heat_rate(da, gas), at="implied heat rate", code=MAIN[iso], tags=dict(grid=grid), formula=FORMULAS["heat"], source="the hub's day-ahead row and Henry Hub",
-              extra=dict(inputs={k: v for k, v in si.items() if k != "heat_rate"}) if si else None)
+              extra=dict(basis=HEAT_BASIS, **({"inputs": {k: v for k, v in si.items() if k != "heat_rate"}} if si else {})))   # session 11411: HEAT_BASIS
         b.add("spark", f"{entity}|dark", f"{grid} {words}", "USD/MWh", "M", dark(da, us_coal), at="dark spread, indicative, monthly", code=MAIN[iso], tags=dict(grid=grid), formula=FORMULAS["dark"], source="the hub's day-ahead row and eia_power_plant_fuel_costs",
               extra=dict(inputs=di) if di else None)
     # session 1606 (chain 165): the spark spread at every other public hub (not the load zones), behind the group's Show
