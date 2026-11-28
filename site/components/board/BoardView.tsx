@@ -318,7 +318,7 @@ const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2,
 // trader_view.md's block, Monday to Friday in every grid (CAISO's Saturdays off-peak), not the on-peak group's CAISO
 // Monday to Saturday; the on-peak week is the latest 7 weekdays that hold one, so it can run over 9 calendar days
 const WEEK_HEAD_TITLES: Record<string, string> = {
-  da_onpeak_mean_usd: "The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off), so the 7 can run over 9 calendar days. Monday to Friday in every grid, CAISO included, where the group \"Power, on-peak and off-peak\" takes Monday to Saturday.",
+  da_onpeak_mean_usd: "The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off), so the 7 run over 9 calendar days, or 10 or more when a NERC holiday falls among them (Thanksgiving week: 18 to 27 November 2026). Monday to Friday in every grid, CAISO included, where the group \"Power, on-peak and off-peak\" takes Monday to Saturday.",
   da_offpeak_mean_usd: "The mean of the off-peak means of the latest 7 days: every hour outside the on-peak block, the whole day on weekends and NERC holidays. CAISO's Saturdays are off-peak here and on-peak in the group \"Power, on-peak and off-peak\".",
 };
 const weekWords = (k: string, end: string, ch: boolean) => k === "da_onpeak_mean_usd"
