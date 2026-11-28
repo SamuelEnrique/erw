@@ -25,11 +25,11 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 15:13 
   - what waits to connect: 408,002 MW in 1,796 active requests, 70.10 percent withdrawn historically, 3.80 years from request to operation, and the queue by fuel;
   - the large-load rules of its utilities, each utility's name opening its document, and the long words of a rule cut with the whole on hover;
   - carbon by hour of day as a small line with its lowest and highest hour; its partners; how well its demand is forecast (the operator's error 2.08 percent, the ERW forecast's 4.91);
-  - "Datacenters already there": one blank, license needed.
+  - "Datacenters already there": the words "license needed", the reason on hover.
   - "Close" puts the panel away.
 - **Press A on one row and B on another** (or use the two lists). You should see "A and B, side by side": all 25 counts, A beside B.
 - **Press "CSV of these 38 places and 10 columns".** A file of the rows and columns shown, with a Python and a Stata reader beside it.
-- **On your phone:** the table scrolls sideways inside its own frame and its first column stays in place; the page itself does not scroll sideways; every mark opens on a tap; after you press a column's name the table comes back to its start, with that column first.
+- **On your phone:** the table scrolls sideways inside its own frame and its first column stays in place; the page itself does not scroll sideways; every mark opens on a tap; after you press a column's name the table comes back to its start, with that column first. In an opened place's lists (its hubs, its utilities' rules, its constraints) a row's name stays in place too while you scroll to its figures and its words.
 - **Near the top of the tab,** under "Hubs and zones / ERCOT nodes": one line, "Under the table: where the next gigawatts can go, every region side by side", which jumps to the section.
 
 **What is real and what is blank:**
@@ -42,7 +42,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 15:13 
 
 **Seen:** twelve builds, at 1280 px with a mouse and 390 px with a finger; the ninth on main's own regions files with nothing put in place, the last on the desktop's newest (37 places); every list of five places measured on a phone's width (each row's name stays in place and every column is seen whole beside it); the keyboard alone from the top of the tab to its foot; the five readers' cases taken on a phone's width with a picture at every step. An accessibility audit found no item in the section, and one of the tab's own that was there before (filed for the desk).
 
-**Two things the files say that you may notice** (asked of the desktop, data request 590): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source lists other operators' report codes beside its own.
+**Two things the files on main say that you may notice until the desktop's next files land** (data request 590, answered in its files of 14:10 UTC): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source lists other operators' report codes beside its own.
 
 ## 2. A fault of the whole tab, found on the way and mended: the back button
 
@@ -71,6 +71,7 @@ Read on production at 1280 and 390 px. In full: `docs/reviews/browser-read-2026-
 - **The section's name.** Today: "Where the next gigawatts can go".
 - **Its place on the tab.** Today: under the hub table, above the large-load rules; one line near the top leads to it.
 - **The columns it opens on.** Today: the first of each of the ten subjects.
+- **How the section says a part is held.** Today: a count's cell is blank, "license needed" on hover; a whole section or list held says the words "license needed" under its heading, because a blank there read as nothing drawn; the lead says once what a blank cell is.
 - **Figures worked out from held grids' prices, in two public files** (a problem edition's data file of 15 October, and a finding's file): the same question as line 14 of the read of 26 November.
 - **What `/forecast` calls the day it draws when that day is not tomorrow.** Today: "Tomorrow".
 - **A small company's revenue on `/equities`** when it is under half a million dollars. Today: "0".
