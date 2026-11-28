@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-11-27T18:03Z",
+ "written": "2026-11-28T17:23Z",
  "green_days": 0,
- "counted_to": "2026-11-26",
+ "counted_to": "2026-11-27",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -4866,6 +4866,222 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 73 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-11-27": {
+   "rows": 715,
+   "failed": 24,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "daily prices": {
+     "ok": 16,
+     "skipped": 10,
+     "retried": 1,
+     "failed": 9,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 5,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 14,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 68,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 1,
+     "runs": 71
+    },
+    "local:portable-laptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-11-27T00:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edgesu"
+    },
+    {
+     "at": "2026-11-27T01:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T02:12",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edgesu"
+    },
+    {
+     "at": "2026-11-27T03:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edgesu"
+    },
+    {
+     "at": "2026-11-27T04:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edgesu"
+    },
+    {
+     "at": "2026-11-27T05:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edgesu"
+    },
+    {
+     "at": "2026-11-27T06:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T07:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T08:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T09:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T10:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T11:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T12:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edges"
+    },
+    {
+     "at": "2026-11-27T13:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "<P>https&#58;&#47;&#47;errors&#46;edgesu"
+    },
+    {
+     "at": "2026-11-27T14:53",
+     "workflow": "daily prices",
+     "step": "eia930",
+     "reason": "eia930 FAILED: RuntimeError: EIA electricity/rto/region-data offset 0 failed after 4 attempts: RuntimeError('EIA electricity/rto/region-data HTTP 504: <HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>\\nAn"
+    },
+    {
+     "at": "2026-11-27T14:58",
+     "workflow": "daily prices",
+     "step": "eia930_storage",
+     "reason": "eia930_all_storage: eia930_storage eia930_all_storage FAILED: RuntimeError: EIA electricity/rto/fuel-type-data offset 0 failed after 4 attempts: RuntimeError('EIA electricity/rto/fuel-type-data HTTP 5"
+    },
+    {
+     "at": "2026-11-27T15:05",
+     "workflow": "daily prices",
+     "step": "eia930_interchange",
+     "reason": "eia930_all_interchange: eia930_interchange eia930_all_interchange FAILED: RuntimeError: EIA electricity/rto/interchange-data count failed after 4 attempts: RuntimeError('EIA electricity/rto/interchang"
+    },
+    {
+     "at": "2026-11-27T15:06",
+     "workflow": "daily prices",
+     "step": "eia_fuels",
+     "reason": "eia_fuel_spot_prices: eia_fuels eia_fuel_spot_prices FAILED, no output file written: RuntimeError: RWTC: latest value 2026-11-03 is more than 10 days old; not writing a stale table"
+    },
+    {
+     "at": "2026-11-27T15:27",
+     "workflow": "daily prices",
+     "step": "price_board",
+     "reason": "price_board FAILED: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/erw/erw/warehouse/output/eia_fuel_spot_prices.csv'"
+    },
+    {
+     "at": "2026-11-27T15:59",
+     "workflow": "daily prices",
+     "step": "eia930_daily_interchange",
+     "reason": "eia930_daily_interchange FAILED: RuntimeError: EIA daily interchange 2026-11-22 offset 0 failed after 4 attempts: RuntimeError('EIA electricity/rto/daily-interchange-data HTTP 504: <HTML><HEAD><TITLE>"
+    },
+    {
+     "at": "2026-11-27T16:10",
+     "workflow": "daily prices",
+     "step": "eia930_daily_demand",
+     "reason": "eia930_daily_demand FAILED: RuntimeError: EIA daily demand 2026-11-22 offset 0 failed after 4 attempts: RuntimeError('EIA electricity/rto/daily-region-data HTTP 504: <HTML><HEAD><TITLE>Error</TITLE></"
+    },
+    {
+     "at": "2026-11-27T17:15",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "FAIL price_board_peak_offpeak: RuntimeError: refused: 5,427 rows would shrink the rolling-window table below the 5,436 rows last uploaded (2026-11-25T16:14:48Z); if that is intended, --allow-shrink pr"
+    },
+    {
+     "at": "2026-11-27T18:03",
+     "workflow": "daily prices",
+     "step": "package tests",
+     "reason": "FAILED package/tests/test_erw.py::test_events_table_types_subset_and_provenance[utility_large_load_rule_changes] - assert (True and None)"
+    },
+    {
+     "at": "2026-11-27T22:25",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_predict_tables",
+     "reason": "predict_demand_forecasts FAILED, no output file written: ValueError: the demand ledger has a row without its hour, its making time or its figure"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-11-27T15:32",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-11-27T15:44",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 74 days old (limit 28)"
+    },
+    {
+     "at": "2026-11-27T18:49",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 74 days old (limit 28)"
     }
    ]
   }
