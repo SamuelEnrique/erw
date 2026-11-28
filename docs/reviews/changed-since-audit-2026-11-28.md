@@ -3,7 +3,7 @@
 Energy Research Warehouse (ERW). Session 11412, chain 770 part E, the old laptop, 28 November 2026 (read on `origin/main` at `bf75bb46e`). For every page audited on 26 November (`docs/reviews/*-model-audit-2026-11-26.md`, `small-pages-audit-2026-11-26.md`), and for the battery and generator audits of 20 November and the impact tool's read of 16 November, what changed in the page's files since its audit's commit, and a hostile reread of each real change in the form of its audit. Left out, audited today by chain 770: `/forecast`, `/equities`, datacenters on `/impact`, `/congestion` with `/conditions`, and the price board (so also the trader audit, whose ground is the board).
 
 - No table written, no lock taken, no default moved, no model called, no live service asked, no build, no browser. Pages drawn to HTML with the site's own code where a word changed.
-- Findings are numbered by branch: 1 to 5 `/impact`, 11 to 14 the battery, 21 the policy monitor, 31 and 32 `/companies`, 41 `/states`, 51 to 53 this session's own, 60 to 62 gate 3's (session 11417, at the foot). Evidence: `docs/reviews/changed-since-audit-2026-11-28/` (one folder a page read; this session's own scripts, named below without a folder, in `session/`).
+- Findings are numbered by branch: 1 to 5 `/impact`, 11 to 14 the battery, 21 the policy monitor, 31 and 32 `/companies`, 41 `/states`, 51 to 53 this session's own, 60 to 62 gate 3's (session 11417, at the foot), 70 and 71 gate 4's (session 11419, at the foot). Evidence: `docs/reviews/changed-since-audit-2026-11-28/` (one folder a page read; this session's own scripts, named below without a folder, in `session/`).
 
 ## In short
 
@@ -16,6 +16,7 @@ Energy Research Warehouse (ERW). Session 11412, chain 770 part E, the old laptop
 - **No held or paused grid's figure entered with any change.** No public file on main carries NYISO or ISO-NE prices any more (`8fcf85de3`); 553 changed page files were swept. One held large-load row has no state, so the Kansas filter misses it (52, a data request); the research reader still does not bar evergy.com (53).
 - **Left:** `/map`'s October edition (not drawn: memory) and `/storage/places`' against EIA's October tables (not on this machine); the two waiting problem sets' answers; coal's Georgia and Iowa jobs; the daily replays' figures beyond the held-grid sweep. The generator page's model is still of 4 October (October 2025 to September 2026), a month behind the battery page beside it (a data request).
 - **(gate 3) Gate 3, landed at 16:47 UTC, read again (its section at the foot).** The arithmetic of what changed is right: the forecast's longer backtest (section 30 of its note) 301 of 320 and every median to the digit, the hubs' new `shown_for` agrees with the page's own rule at 11 of 11 hubs, the board's file holds no held grid's figure. Rows 144 to 149 landed as requested. No held or paused grid's figure entered. Three findings: the note's "four places" that start late are seven (60, words); the three generation-only wind and solar entries the new file says are shown beside the Northwest are drawn nowhere (61, for Samuel); a chart of twelve names now writes 6 of them at 760 px (62, structure). The dates under `/supply`'s storage charts did not land with gate 3.
+- **(gate 4) Gate 4, landed at 18:30 UTC, changed no page file (its section at the foot).** Its replication of the forecast's longer backtest equals `long_ahead.json` to the digit (7,980 of 7,980; 3,830 of 3,830 hour counts and errors re-read here). No held or paused grid's figure entered. None of rows 150 to 160 landed with it, and no ready branch conflicts because of it (10 conflict since gate 3 or landing 2). Two findings, both about its weekly CO2 pull: the regions section would print a 12-month carbon intensity from 240 of 8,760 hours from December (70, for Samuel and the desk); three sentences still say the table holds the seven ISOs only (71, words).
 
 ## Every audited page, and what changed since its audit
 
@@ -445,3 +446,71 @@ The old laptop's own audit rows 144 to 149, landed exactly as requested, are lef
 - Not for landing: `wip/audit-changed-61` (for Samuel), `wip/audit-changed-62` (a row for the portable laptop).
 - Data request (the desktop): is AVRN's, GRID's and GWA's wind and solar inside `eia930_region_fuel_hourly`'s Northwest total (the hourly sum of the three against the region less its other authorities, over the last two years)? It decides whether drawing them (finding 61) adds output or repeats it.
 - Not done here: the longer backtest's replication; the section's own files (audited at its gate head); each chart page drawn whole (the shared components were drawn with the policy monitor's data and the read's examples).
+
+## Gate 4 of 28 November (18:30 UTC)
+
+Session 11419, chain 770 part E, the old laptop, read on `origin/main` at `4b009a27a` ("Merge task/c760-g4", GitHub run 46172541162; the gate head `011c5dcde`) and again at `cec0c3a90` (18:45 UTC: after it only the desk's answers, notes and progress; no file under `site/`, `warehouse/`, `replication/` or `docs/methods/` changed). What landed after gate 3 (`e3dad43b7`): three branches, `wip/c760-hubs` (the 2018 hub table's note), `wip/c730-predict-v9` (only `replication/predict/figures_long_ahead.csv`: the rest of v9 came with gate 3) and `wip/c760-emis` (EIA's CO2 workbooks of 17 more authorities and 13 regions, weekly, held out of the live set), with the desk's and this chain's documents. The desk's own log (`docs/state/progress_c760.md`): every check passed, 0 snapshot differences in 25 pages, "none acts before tomorrow". Evidence: `docs/reviews/changed-since-audit-2026-11-28/gate4/`.
+
+- No table written, no lock taken, no default moved, no model called, no live service asked, no build, no browser.
+
+### Each page whose files changed, and what was read
+
+| Page | What changed | Read |
+|---|---|---|
+| Any page | No page file, component, page builder or file under `site/` changed | nothing to read |
+| `/forecast` (`https://erw-flame.vercel.app/forecast`) | Only the replication's output, `figures_long_ahead.csv` (7,980 rows); `long_ahead.json`, which no page reads, unchanged since gate 3 | read |
+| `/cost-of-power?view=allgrids#regions` (`https://erw-flame.vercel.app/cost-of-power?view=allgrids#regions`) | No file of the section. The data machine gains a Sunday step, `eia930_emissions.py --more --days 10`, whose rows gate 3's regions builder already reads for the carbon column: no figure moves until the first build in December (the section's period ends with the last whole month) | read (finding 70) |
+| The Grid tool's authority panel (`https://erw-flame.vercel.app/grid`) | No file. Its carbon line's "not held" reason names the table's coverage, which the weekly step widens | read (finding 71) |
+| No page | `hub_history_2018.py`'s note names SPP South Hub from January 2021 (the table, read by no page, is not rewritten yet); `live_set.yaml` keeps the eight workbooks the site reads | read |
+
+### The arithmetic of what changed, re-done
+
+- **The longer backtest's replication against the file the page would read** (`check_long_ahead.py`, `.out`). `figures_long_ahead.csv`'s "file" column equals `long_ahead.json` on main key by key: 4,150 of 4,150 methods, "beats" flags and year counts; 3,830 of 3,830 hour counts, mean absolute errors and percentage errors, to the digit. 64 places, 320 place-horizons, 301 beating the week-ago hour in every year shown, as section 30 says. Every row's "recomputed" equals its "file" (7,980 of 7,980 "True"). The refit itself (three hours on the desktop's tables) was not run here: memory.
+- **No figure of any page moved:** no page file changed, and the live set's rule for `eia930_all_emissions` keeps exactly the eight balancing authorities the site read before (`include: ba`, inside the 35-day window, `load.py` `filtered`).
+- **Who reads the new rows:** `carbon_intensity.py` (the connector's `FILE` only), `authority_facts.py` (`EMISSIONS_BAS`, the seven), `event_window.py` and `caiso_join.py` (by authority) do not; only `siting_regions.py`'s `build_mix_carbon` does, by design (finding 70).
+
+### Each new or changed sentence against the code
+
+- `eia930_emissions.py`'s new comment ("held out of the live set ... carbon_intensity.py reads FILE only, so neither the live set nor the hourly intensity table grows"): true (above). The table's own header, first line, still says "the seven ISO balancing authorities and the Lower 48" (finding 71).
+- `run_data_machine.sh`: the step runs on Sundays (`date -u +%u` = 7), after `dm_authority_facts` and before `dm_siting_regions`; true as its comment says.
+- `live_set.yaml`'s comment: true.
+- `hub_history_2018.py`'s note ("SPPSOUTH_HUB from January 2021"): the connector writes whatever its `--from` folder holds; the method note `docs/methods/hub_prices_history_2018.md` still names SPP North only, which is what the table holds today. A data request (below), not a fix: the note should change when the table is rewritten, not before.
+
+### Held and paused grids
+
+- **No held or paused grid's figure entered.** The replication file holds demand only (0 rows with a price); its NYIS, ISNE and MISO rows are EIA-930 demand, public as every audit has read them and already in `long_ahead.json`. The weekly workbooks include EIA's regions NY and NE: EIA's CO2 estimates, as for ISNE and NYIS since session 32, and the regions section takes New York's and New England's carbon from NYIS and ISNE (request 589), not from them. No changed file reads a datacenter table or MISO's prices.
+
+### Rows 150 to 160 of `docs/state/landing_request_oldlaptop.md`: none landed
+
+| Row | Branch, head | Landed |
+|---|---|---|
+| 150 | `wip/audit-changed-2` `e0a08c880` | no |
+| 151 | `wip/audit-changed-3` `f7cfaed0a` | no |
+| 152 | `wip/audit-changed-4` `3af51d294` | no |
+| 153 | `wip/audit-changed-12` `6f727b794` | no |
+| 154 | `wip/audit-changed-32` `b2b1e5ea0` | no |
+| 155 | `wip/audit-changed-41` `4f8f347e3` | no |
+| 156 | `wip/audit-changed-51` `1799c60ff` | no |
+| 157 | `wip/audit-allgrids-2` `3e9f6df0f` | no |
+| 158 | `wip/audit-allgrids-4` `18ae387c7` | no |
+| 159 | `wip/audit-allgrids-5` `20979423d` | no (the desk took its finding "as written" on `wip/c760-regions2`, for the next gate: data request 90) |
+| 160 | `wip/audit-changed-60` `0ffcbdf8d` | no |
+
+- No head is an ancestor of main, each equals its remote branch, and no file any branch changed equals main's copy (`rows_and_ready.sh`, `.out`): gate 4 took none of them, and none was asked of it (the gate was cut at 17:21 UTC from the desk's own three branches).
+
+### Ready branches and main
+
+- All 127 `wip/ready-*` branches trial-merged onto main (`git merge-tree`, at gate 3's commit and at main): **gate 4 made no branch conflict.** Ten conflict, the same ten at gate 3, unrecorded until now: since gate 3, `ready-board-week-calendar` (`docs/methods/price_board.md`, `BoardView.tsx`, `Workbench.tsx`), `ready-trader-offpeak` (`BoardView.tsx`), `ready-conditions-screen-hours` (`grid_conditions.md`), `ready-conditions-alerts-by-notice` and `ready-conditions-adder-one` (`grid_conditions.md`, `conditions/page.tsx`), `ready-congestion-places` (`grid_congestion.md`), `ready-congestion-keys` (`congestion/page.tsx`), `ready-congestion-operator-clock` (`grid_congestion.md`, `congestion/Decisions.tsx`); since landing 2 (13:37 UTC), `ready-equities-year-revenue` (`docs/state/page_files_equities.md`) and `ready-board-equities-one-line` (`docs/methods/equities.md`). Each is marked "At landing" on the weekend page.
+
+### Findings
+
+70. **The regions section would print a 12-month carbon intensity from 240 of 8,760 hours.** Severity: medium (a figure, on a page in review). Gate 4's step writes ten days of 17 authorities' and 13 regions' CO2 each Sunday, from 29 November (the UTC days 19 to 28 November first); gate 3's `build_mix_carbon` turns them into the carbon intensity of the 27 places blank today (the 17 authorities and 10 regions: CAL, CAR, CENT, FLA, MIDA, MIDW, NW, SE, SW, TEN) and prints it as the period's ("2025-12-01..2026-11-30" from the first December build) with no floor, while the five years beside it need 80 percent of their hours. From 1 December each of the 27 would rest on at most 240 hours (2.7 percent), all of them late November. Test `tests/test_audit_changed_70.py` on `wip/audit-changed-70` (`033fb7ae4`): the measure passes on main, the finding fails on main. **For Samuel's ruling:** give the figure only at 80 percent of its hours, or have the history pulled whole once (`--more` without `--days`) before 1 December? Default "left as it is": 27 figures appear in December resting on 2.7 percent of their period. A data request for the desk (the builder and the step are its).
+71. **Three sentences still say EIA's CO2 table holds the seven ISOs and the Lower 48 only.** Severity: low (words). The Grid tool's authority panel, on 78 authority files ("Carbon intensity not held: EIA's hourly CO2 estimates held by the ERW ... cover the seven ISOs and the Lower 48 only"), the table's header and `docs/methods/emissions.md`'s list of workbooks: each false once Sunday's pull has run. Fixed in words on `wip/audit-changed-71` (`b41f04348`), the desk's files (`authority_facts.py`, `eia930_emissions.py`, the method note); the panel now reads "this panel gives one for the seven ISOs only (...)", true before and after the pull, and no figure moves (`EMISSIONS_BAS` unchanged). Test `tests/test_audit_changed_71.py`: its words part fails on main (3 of 5), passes on the branch; the 15 test files that read the three files: 125 passed, 14 skipped. The panel is a client component that fetches its file, so it was not drawn; the sentence reaches the 78 files at the data machine's next build. For landing.
+
+### For the main session
+
+- Landing: `wip/audit-changed-71` `b41f04348` (words, the desk's files; reaches the authority files at the next build).
+- Not for landing: `wip/audit-changed-70` (for Samuel).
+- Data request (the desk, before 1 December): either pull `eia930_emissions.py --more` once over the whole history, or let `build_mix_carbon` give a period's figure only at 80 percent of its hours (finding 70); the effect on 1 December, otherwise, 27 places' figures from at most 240 of 8,760 hours.
+- Data request (the desk): when `iso_hub_prices_history_2018` is rewritten with SPP South Hub, `docs/methods/hub_prices_history_2018.md`'s operator table should name SPPSOUTH_HUB from January 2021, as the connector's note now does.
+- Not done here: the refit behind the replication (memory); the authority panel drawn (a client component).
