@@ -20,10 +20,10 @@ import { Blank, Tip } from "@/components/largeload/parts";
 import { licenseByGrid, licenseByRow, licenseHeldRow } from "@/lib/license";
 import { pfKey, type Segment } from "@/lib/pagefile";
 import { loadPlace, loadRegions, placePath } from "./regionsdata";
-import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS, LICENSE_NEEDED, NAME_SORT, PLACE_ANCHOR, TABLE_FILE, choiceOf, colIndex, colsDrawn, columnAbout, defaultCols, figure, heldKind, heldWhy,
-  monthWords, periodWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit,
+import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS, LICENSE_NEEDED, NAME_SORT, PLACE_ANCHOR, TABLE_FILE, choiceOf, colIndex, colsDrawn, columnAbout, columnSources, defaultCols, figure, heldKind, heldWhy,
+  monthWords, periodWords, publishersOf, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
   type About, type Cell, type Choice, type IndexFile, type Kind, type Place, type PlaceFile, type Source, type TableFile, type TableRow } from "./regions";
-import { RegionsChoices } from "./RegionsChoices";
+import { FrameToStart, RegionsChoices } from "./RegionsChoices";
 import { RegionsDownload } from "./RegionsDownload";
 
 export const REGIONS_TITLE = "Where the next gigawatts can go";
@@ -45,8 +45,13 @@ const text = (x: unknown): string => (typeof x === "string" ? x : typeof x === "
 const list = (x: unknown): Record<string, unknown>[] => (Array.isArray(x) ? x.filter((r): r is Record<string, unknown> => !!r && typeof r === "object") : []);
 
 /** A count that is not shown: blank with "license needed" on hover, or the reason's kind in a word with the reason on hover. */
-function Held({ held, what, table }: { held: string | null; what: string; table?: string | null }) {
+function Held({ held, what, table, said }: { held: string | null; what: string; table?: string | null; said?: boolean }) {
   const kind = heldKind(held);
+  // `said`: in a line of words (a section held whole, a list held) the words "license needed" are written, as the
+  // site writes them where a part of a page is held (components/NoData.tsx, Num's held figure): a blank after a
+  // heading read as nothing drawn (seen at 390 px: "Price", an empty line, "Congestion", an empty line). The mark the
+  // site's held figures carry stays, so the value check passes it by and a test counts it. A count's cell stays blank.
+  if (kind === LICENSE_NEEDED && said) return <Tip tip={heldWhy(held)} data={{ "license-held": table || "siting_regions", "sr-held": kind }}>{kind}</Tip>;
   if (kind === LICENSE_NEEDED) return <Blank tip={heldWhy(held)} table={table || "siting_regions"} what={what} />;
   return <Tip tip={heldWhy(held)} data={{ "sr-held": kind }}>{kind}</Tip>;
 }
@@ -64,11 +69,16 @@ function TrendLine({ c, what }: { c: Cell; what: string }) {
   const lo = pts.reduce((a, p) => (p.v < a.v ? p : a), first), hi = pts.reduce((a, p) => (p.v > a.v ? p : a), first);
   // the line answers the mouse a month at a time (the shared chart's own titles); a finger and the keyboard open
   // these words: the first and the last month and the lowest and the highest, each as the file holds it
-  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.`;
+  // the five whole calendar years the file carries beside the months (the contract's dated line of 28 November 2026,
+  // "five years"): each year's figure by the cell's own arithmetic; a year the file holds too little of is named as
+  // not held, never filled
+  const yrs = yearPoints(c.years);
+  const years = yrs.held.length ? ` Whole years: ${yrs.held.map((p) => `${figure(p.v, c.unit)} in ${p.y}`).join(", ")}${yrs.none.length ? ` (${yrs.none.join(", ")} not held)` : ""}.` : "";
+  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${years}`;
   return (
     // its own least width (the line's 96 px and its edge): the shared hover's wrapper is "no wider than its cell", which
     // a table reads as no width at all, and the line then ran over the next column's figure (seen at 390 px)
-    <span className="ml-2 inline-block min-w-[100px] align-middle" data-sr-trend="months" data-sr-trend-points={pts.length}>
+    <span className="ml-2 inline-block min-w-[100px] align-middle" data-sr-trend="months" data-sr-trend-points={pts.length} data-sr-years={yrs.held.length}>
       <Tip tip={said} plain>
         <span className="inline-block bg-white p-0.5">
           <InlineSpark values={pts} label={`${what} by month${u ? `, ${u}` : ""}, ${month(first)} to ${month(last)}`} width={96} height={22} />
@@ -98,6 +108,18 @@ const withLink = (said: string, sources: Sources, src: string | null | undefined
   return <>{said}{u ? <> <a href={u} rel="noopener" className="underline" data-sr-source-url={src ?? ""}>Open its source</a>.</> : null}{more ? <> {more}</> : null}</>;
 };
 
+/** What a count's hover says of its period and its source, in the table's head and in A and B. A column whose figures
+ *  come from one source says it, with its link. A column of several sources (a price: one operator a place) names no
+ *  one of them as its own: its hover lists the publishers, and every figure says its source in a hover of its own
+ *  (`of.src` null, so no cell's source is "the column's"). Seen at 390 px on the files of 28 November: the price
+ *  column's hover gave CAISO as the publisher, with a link to CAISO's report, over every operator's figures. */
+function colAbout(table: TableFile, ci: number): { of: About; srcs: string[]; tip: (more?: string) => ReactNode } {
+  const col = table.columns[ci], srcs = columnSources(table, ci), base = columnAbout(table, ci);
+  if (srcs.length <= 1) return { of: base, srcs, tip: (more) => withLink(about(col.label, col.unit, base.period, table.sources, base.src), table.sources, base.src, more) };
+  const who = publishersOf(table.sources, srcs);
+  return { of: { period: base.period, src: null }, srcs, tip: (more) => <>{about(col.label, col.unit, base.period, table.sources, null)} Sources: {who.length ? `${who.join(", ")}, ` : ""}one a place; each figure&apos;s own source is in its hover.{more ? <> {more}</> : null}</> };
+}
+
 // ---- the table of every place ---------------------------------------------------------------------------------------
 
 function TableCell({ table, row, ci, place, of }: { table: TableFile; row: TableRow; ci: number; place: Place | undefined; of: About }) {
@@ -115,7 +137,7 @@ function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile
   const rows = rowsShown(table, c), cols = colsDrawn(table, c);
   const sectionTitle = (id: string) => index.sections.find((s) => s.id === id)?.title ?? id;
   const placeOf = (id: string) => index.places.find((p) => p.id === id);
-  const ofCol = new Map(cols.map((col) => [col.key, columnAbout(table, colIndex(table, col.key))]));
+  const aboutOf = new Map(cols.map((col) => [col.key, colAbout(table, colIndex(table, col.key))]));
   return (
     <div className="overflow-x-auto" role="region" aria-label={`${REGIONS_TITLE}: every place`} tabIndex={0} data-sr-table={`${rows.length}|${cols.length}`}>
       <table className="w-full border-collapse text-left text-sm tabular-nums">
@@ -135,7 +157,7 @@ function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile
                   <SiteLink href={srHref(q, sortChange(c, col.key), null)} scroll={false} gate="plain" className="inline-block py-1 font-semibold underline decoration-dotted" data-sr-sort={col.key}>
                     {col.label}{on ? (c.dir === "desc" ? " (largest first)" : " (smallest first)") : ""}
                   </SiteLink>
-                  <span className="block"><Tip tip={withLink(about(col.label, col.unit, ofCol.get(col.key)?.period, table.sources, ofCol.get(col.key)?.src), table.sources, ofCol.get(col.key)?.src, "Press the column's name to sort by it; again to turn the order round.")} data={{ "sr-about": col.key }}>{unitWords(col.unit) || "count"}</Tip></span>
+                  <span className="block"><Tip tip={aboutOf.get(col.key)?.tip("Press the column's name to sort by it; again to turn the order round.")} data={{ "sr-about": col.key, "sr-sources": String(aboutOf.get(col.key)?.srcs.length ?? 0) }}>{unitWords(col.unit) || "count"}</Tip></span>
                 </th>
               );
             })}
@@ -157,7 +179,7 @@ function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile
                   </span>
                 </span>
               </th>
-              {cols.map((col) => <td key={col.key} className="px-2 py-1.5 text-right" data-sr-cell={col.key}><TableCell table={table} row={r} ci={colIndex(table, col.key)} place={placeOf(r.id)} of={ofCol.get(col.key) as About} /></td>)}
+              {cols.map((col) => <td key={col.key} className="px-2 py-1.5 text-right" data-sr-cell={col.key}><TableCell table={table} row={r} ci={colIndex(table, col.key)} place={placeOf(r.id)} of={aboutOf.get(col.key)?.of as About} /></td>)}
             </tr>
           ))}
         </tbody>
@@ -189,13 +211,13 @@ function AbPanel({ q, c, table, index }: { q: Q; c: Choice; table: TableFile; in
             </tr>
           </thead>
           <tbody>
-            {index.sections.flatMap((sec) => table.columns.map((col, ci) => ({ col, ci, of: columnAbout(table, ci) })).filter((x) => x.col.section === sec.id).map(({ col, ci, of }, i) => (
+            {index.sections.flatMap((sec) => table.columns.map((col, ci) => ({ col, ci, a: colAbout(table, ci) })).filter((x) => x.col.section === sec.id).map(({ col, ci, a }, i) => (
               <tr key={col.key} className="border-b border-rule align-top" data-sr-ab-row={col.key}>
                 <th scope="row" className="px-2 py-1.5 text-left font-normal">
                   {i === 0 ? <span className="block text-xs font-semibold">{sec.title}</span> : null}
-                  <Tip tip={withLink(about(col.label, col.unit, of.period, table.sources, of.src), table.sources, of.src)}>{withUnit(col.label, col.unit)}</Tip>
+                  <Tip tip={a.tip()}>{withUnit(col.label, col.unit)}</Tip>
                 </th>
-                {slots.map((s) => <td key={s.k} className="px-2 py-1.5 text-right" data-sr-ab-cell={s.k}>{s.row ? <TableCell table={table} row={s.row} ci={ci} place={s.place} of={of} /> : null}</td>)}
+                {slots.map((s) => <td key={s.k} className="px-2 py-1.5 text-right" data-sr-ab-cell={s.k}>{s.row ? <TableCell table={table} row={s.row} ci={ci} place={s.place} of={a.of} /> : null}</td>)}
               </tr>
             )))}
           </tbody>
@@ -209,7 +231,18 @@ function AbPanel({ q, c, table, index }: { q: Q; c: Choice; table: TableFile; in
 
 const th = "px-2 py-1 font-normal", td = "px-2 py-1";
 /** A small table of one of a place's lists. `cols`: a head and what a row draws under it. */
-function Rows({ caption, head, rows, mark, about: source }: { caption: string; head: { label: string; right?: boolean; tip?: ReactNode }[]; rows: { key: string; cells: ReactNode[] }[]; mark: string; about?: ReactNode }) {
+/** `wide`: a column of a document's words; `name`: a column of long names. On a phone each keeps a least width, so a
+ *  row is a few lines tall and the list scrolls sideways inside its frame, as it already did: at the frame's 358 px a
+ *  column of words was 75 px wide, a row ten lines tall, and PJM's panel 8,103 px (seen at 390 px).
+ *  Since a row's first cell stays in place (below), the widths are those that fit a phone's frame together: the frame
+ *  is 326 px inside the panel; a name's cell 7 rem and its padding (128 px) leaves 198 px in view, and a column of
+ *  words 11 rem and its padding (192 px) is seen whole in it. The row header's own width is set on a block inside
+ *  it: the site's rule for a row header (5.5 em, app/tokens.css) outranks a width class on the cell itself.
+ *  A row's long name is 7 rem on a phone and breaks anywhere within it: a constraint's name is an operator's code
+ *  with no place to break ("22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1"), 304 px wide, and kept in place it
+ *  left 20 px of the frame for its figures (measured in the eleventh build). */
+const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block w-28 [overflow-wrap:anywhere] sm:w-auto sm:[overflow-wrap:normal]";
+function Rows({ caption, head, rows, mark, about: source }: { caption: string; head: { label: string; right?: boolean; tip?: ReactNode; wide?: boolean; name?: boolean }[]; rows: { key: string; cells: ReactNode[] }[]; mark: string; about?: ReactNode }) {
   if (!rows.length) return null;
   return (
     <div className="mt-2 overflow-x-auto" role="region" aria-label={caption} tabIndex={0} data-sr-list={mark} data-sr-list-rows={rows.length}>
@@ -218,7 +251,12 @@ function Rows({ caption, head, rows, mark, about: source }: { caption: string; h
         <thead><tr className="border-b border-ink text-xs">{head.map((h) => <th key={h.label} scope="col" className={`${th} ${h.right ? "text-right" : ""}`}>{h.tip ? <Tip tip={h.tip}>{h.label}</Tip> : h.label}</th>)}</tr></thead>
         {/* a figure's cell keeps to one line, so a figure and its small trend stand side by side and the table scrolls
             inside its frame on a phone (seen at 390 px: a trend ran over the next column) */}
-        <tbody>{rows.map((r) => <tr key={r.key} className="border-b border-rule align-top">{r.cells.map((cell, i) => <td key={i} className={`${td} ${head[i]?.right ? "whitespace-nowrap text-right" : ""}`}>{cell}</td>)}</tr>)}</tbody>
+        {/* a row's first cell is its header: the site keeps a table's first column in place while the rest scrolls
+            (app/tokens.css), so on a phone a row keeps its name beside its figures (seen at 390 px: with the frame
+            scrolled to a hub's figures, the hub's name was out of view and only "day-ahead" told the rows apart) */}
+        <tbody>{rows.map((r) => <tr key={r.key} className="border-b border-rule align-top">{r.cells.map((cell, i) => (i === 0
+          ? <th key={i} scope="row" className={`${td} text-left font-normal`} data-sr-row-head="1">{head[0]?.name ? <span className={HEAD_NAME}>{cell}</span> : cell}</th>
+          : <td key={i} className={[td, head[i]?.right ? "whitespace-nowrap text-right" : "", head[i]?.wide ? WIDE : head[i]?.name ? NAME : ""].filter(Boolean).join(" ")} data-sr-wide={head[i]?.wide ? "1" : undefined}>{cell}</td>))}</tr>)}</tbody>
       </table>
     </div>
   );
@@ -238,7 +276,7 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
   if (!sec) return null;
   const head = <h4 className="font-semibold">{title}</h4>;
   if (sec.status && sec.status !== "shown") {
-    return <div className="border-t border-rule py-2" data-sr-section={id} data-sr-section-state="not-shown">{head}<p className="mt-1"><Held held={sec.status} what={title} /></p></div>;
+    return <div className="border-t border-rule py-2" data-sr-section={id} data-sr-section-state="not-shown">{head}<p className="mt-1"><Held held={sec.status} what={title} said /></p></div>;
   }
   const label = (key: string) => counts.find((x) => x.key === key)?.label ?? key.replace(/_/g, " ");
   // every count the section holds as a cell of its own, the index's counts first and in its order
@@ -257,16 +295,23 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
         ...(["mean", "p95", "hours_over_100", "hours_below_0", "hours"] as const).map((k) => cellAt(h[k], [...base, "hubs", i, k], `${text(h.hub) || "the hub"}, ${text(h.market)}, ${label(k)}`, false, why(h)))] }))} />;
   } else if (id === "congestion") {
     const hubs = list(sec.hubs);
+    // the files name a hub in words in the price list and by its code here (data request 590): where the same file's
+    // price list holds the hub under the same id, its name there is written, with the code beside it; else the code
+    const named = new Map(list(place.sections.price?.hubs).map((h) => [text(h.hub_id), text(h.hub)] as const).filter(([k, v]) => k && v));
+    const hubSaid = (h: Record<string, unknown>) => named.get(text(h.hub_id)) || text(h.hub) || text(h.hub_id);
+    // the files of 14:10 UTC (the answer to request 590) name the hub in words and carry its code beside (`code`); the
+    // code is that, or, in the earlier files, the hub's own words where they are the code
+    const hubName = (h: Record<string, unknown>): ReactNode => { const said = hubSaid(h), code = text(h.code) || text(h.hub); return said && code && said !== code ? <>{said} <span className="text-xs">({code})</span></> : words(said); };
     const top = (key: "top_by_hours" | "top_by_cost", caption: string) => {
       const rows = list(sec[key]);
       return <Rows mark={`congestion.${key}`} caption={caption}
-        head={[{ label: "Constraint, as the operator names it", tip: withLink([sec.top_period ? `Period: ${periodWords(text(sec.top_period))}.` : "", sourceWords(S, text(sec.top_src) || null)].filter(Boolean).join(" ") || "The operator's own name of the constraint.", S, text(sec.top_src) || null) }, { label: "Contingency" }, { label: "Hours bound", right: true }, { label: "Cost, USD/MWh times hours", right: true }, { label: "Mean, USD/MWh", right: true }]}
+        head={[{ label: "Constraint, as the operator names it", name: true, tip: withLink([sec.top_period ? `Period: ${periodWords(text(sec.top_period))}.` : "", sourceWords(S, text(sec.top_src) || null)].filter(Boolean).join(" ") || "The operator's own name of the constraint.", S, text(sec.top_src) || null) }, { label: "Contingency" }, { label: "Hours bound", right: true }, { label: "Cost, USD/MWh times hours", right: true }, { label: "Mean, USD/MWh", right: true }]}
         rows={rows.map((r, i) => ({ key: `${i}`, cells: [words(r.name), words(r.contingency), num(file, [...base, key, i, "hours"], r.hours, "hours"), num(file, [...base, key, i, "cost"], r.cost, "USD/MWh"), num(file, [...base, key, i, "abs_mean"], r.abs_mean, "USD/MWh")] }))} />;
     };
     extra = <>
       <Rows mark="congestion.hubs" caption="Congestion in each hub's price" head={[{ label: "Hub" }, { label: "Share of the price, %", right: true }, { label: "Mean congestion part, USD/MWh", right: true }]}
-        rows={hubs.map((h, i) => ({ key: `${text(h.hub_id)}|${i}`, cells: [words(h.hub) ?? words(h.hub_id), cellAt(h.congestion_share_pct, [...base, "hubs", i, "congestion_share_pct"], `${text(h.hub)}, share of the price that was congestion`, false), cellAt(h.congestion_mean, [...base, "hubs", i, "congestion_mean"], `${text(h.hub)}, mean congestion part of the price`, false)] }))} />
-      {typeof sec.top_held === "string" && sec.top_held ? <p className="mt-1">The constraints that bound most: <Held held={sec.top_held} what="The constraints that bound most" /></p> : <>{top("top_by_hours", "The ten constraints that bound for the most hours")}{top("top_by_cost", "The ten constraints with the highest cost")}</>}
+        rows={hubs.map((h, i) => ({ key: `${text(h.hub_id)}|${i}`, cells: [hubName(h), cellAt(h.congestion_share_pct, [...base, "hubs", i, "congestion_share_pct"], `${hubSaid(h)}, share of the price that was congestion`, false), cellAt(h.congestion_mean, [...base, "hubs", i, "congestion_mean"], `${hubSaid(h)}, mean congestion part of the price`, false)] }))} />
+      {typeof sec.top_held === "string" && sec.top_held ? <p className="mt-1">The constraints that bound most: <Held held={sec.top_held} what="The constraints that bound most" said /></p> : <>{top("top_by_hours", "The ten constraints that bound for the most hours")}{top("top_by_cost", "The ten constraints with the highest cost")}</>}
     </>;
   } else if (id === "queue") {
     const fuels = list(sec.by_fuel);
@@ -275,22 +320,28 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
   } else if (id === "large_load") {
     const rules = list(sec.rules), totals = list(sec.queue_totals), laws = list(sec.laws);
     const states = Array.isArray(sec.states) ? (sec.states as unknown[]).filter((s): s is string => typeof s === "string") : [];
+    const totalsMw = totals.some((r) => typeof r.mw === "number" && Number.isFinite(r.mw));
     // a rule opens its source: its own document where the row carries an address, else the tab's own rule of the same
     // id (the rules table under this section draws it whole, with its document and each value's cite)
     const ruleName = (r: Record<string, unknown>): ReactNode => (safeUrl(r.source_url) ? link(r.utility, r.source_url, "rule")
       : text(r.id) ? <SiteLink href={ruleHref(q, text(r.id))} gate="plain" className="inline-block py-0.5 underline decoration-dotted" data-sr-rule={text(r.id)}>{text(r.utility) || text(r.id)}</SiteLink> : words(r.utility));
     const threshold = (r: Record<string, unknown>, i: number): ReactNode => {
       const n = num(file, [...base, "rules", i, "threshold_mw"], r.threshold_mw), said = text(r.threshold_text);
-      return n && said ? <Tip tip={`As the rule's document prints it: ${said}`} plain data={{ "sr-threshold": "1" }}>{n}</Tip> : n ?? cut(said);
+      // a rule with no megawatt figure gives its document's words: they wrap in a width of their own (the figures'
+      // column keeps to one line, and the words stood on one line of up to 96 characters: the column was 814 px wide)
+      return n && said ? <Tip tip={`As the rule's document prints it: ${said}`} plain data={{ "sr-threshold": "1" }}>{n}</Tip> : n ?? (said ? <span className="inline-block w-44 whitespace-normal text-left font-sans sm:w-64" data-sr-threshold-words="1">{cut(said)}</span> : null);
     };
     extra = <>
       {states.length ? <p className="mt-1" data-sr-states={states.length}>The states it reaches: {states.join(", ")}.</p> : null}
       <Rows mark="large_load.rules" caption="The large-load rules of its utilities, each as its document prints it" about={srcOf("rules_src")}
-        head={[{ label: "Utility: opens its rule" }, { label: "State" }, { label: "Status" }, { label: "Smallest load, MW", right: true }, { label: "Contract term" }, { label: "Collateral" }, { label: "Exit fee" }, { label: "Study timeline" }]}
+        head={[{ label: "Utility: opens its rule", name: true }, { label: "State" }, { label: "Status" }, { label: "Smallest load, MW", right: true }, { label: "Contract term", wide: true }, { label: "Collateral", wide: true }, { label: "Exit fee", wide: true }, { label: "Study timeline", wide: true }]}
         rows={rules.map((r, i) => ({ key: `${text(r.id)}|${i}`, cells: [ruleName(r), words(r.state), words(r.status), threshold(r, i), cut(r.contract_term), cut(r.collateral), cut(r.exit_fee), cut(r.study_timeline)] }))} />
-      <Rows mark="large_load.queue_totals" caption="Large-load requests its utilities have stated, each as printed" about={srcOf("queue_totals_src")} head={[{ label: "Utility: opens its document" }, { label: "State" }, { label: "Date" }, { label: "MW", right: true }, { label: "As printed" }]}
-        rows={totals.map((r, i) => ({ key: `${i}`, cells: [link(r.utility, r.source_url, "queue-total"), words(r.state), words(r.date), num(file, [...base, "queue_totals", i, "mw"], r.mw), cut(r.figure)] }))} />
-      <Rows mark="large_load.laws" caption="State laws and bills on large loads, in the states it reaches" about={srcOf("laws_src")} head={[{ label: "State" }, { label: "Bill" }, { label: "Status" }, { label: "Title" }]}
+      {/* the megawatt column is drawn only where a row holds a figure: the documents print sizes as phrases, and the
+          files of 28 November carry none, so the column stood empty beside "As printed" */}
+      <Rows mark="large_load.queue_totals" caption="Large-load requests its utilities have stated, each as printed" about={srcOf("queue_totals_src")}
+        head={[{ label: "Utility: opens its document", name: true }, { label: "State" }, { label: "Date" }, ...(totalsMw ? [{ label: "MW", right: true }] : []), { label: "As printed", wide: true }]}
+        rows={totals.map((r, i) => ({ key: `${i}`, cells: [link(r.utility, r.source_url, "queue-total"), words(r.state), words(r.date), ...(totalsMw ? [num(file, [...base, "queue_totals", i, "mw"], r.mw)] : []), cut(r.figure)] }))} />
+      <Rows mark="large_load.laws" caption="State laws and bills on large loads, in the states it reaches" about={srcOf("laws_src")} head={[{ label: "State" }, { label: "Bill", name: true }, { label: "Status" }, { label: "Title", wide: true }]}
         rows={laws.map((r, i) => ({ key: `${i}`, cells: [words(r.state), words(r.bill), words(r.status), cut(r.title)] }))} />
     </>;
   } else if (id === "mix_carbon") {
@@ -301,10 +352,10 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
     const hourTip = ["Carbon intensity by hour of day in the place's own clock, kg CO2/MWh, the mean of each hour.", sec.intensity_by_hour_period ? `Period: ${periodWords(text(sec.intensity_by_hour_period))}.` : "", sourceWords(S, text(sec.intensity_by_hour_src) || null), "Put the mouse on the line for an hour's figure."].filter(Boolean).join(" ");
     extra = <>
       <p className="mt-1" data-sr-trend="intensity_by_hour"><Tip tip={withLink(hourTip, S, text(sec.intensity_by_hour_src) || null)}>By hour of day</Tip>:{" "}
-        {hourHeld ? <Held held={hourHeld} what="Carbon intensity by hour of day" /> : <span className="inline-block bg-white p-1 align-middle"><InlineSpark values={pts} label={`${place.name}: carbon intensity by hour of day, kg CO2/MWh`} width={168} height={32} /></span>}
+        {hourHeld ? <Held held={hourHeld} what="Carbon intensity by hour of day" said /> : <span className="inline-block bg-white p-1 align-middle"><InlineSpark values={pts} label={`${place.name}: carbon intensity by hour of day, kg CO2/MWh`} width={168} height={32} /></span>}
         {!hourHeld ? <span className="ml-2 text-xs">lowest <Fig file={file} path={[...base, "intensity_by_hour", pts.reduce((m, p, i) => (p.v < pts[m].v ? i : m), 0)]} v={Math.min(...pts.map((p) => p.v))} unit="kgCO2/MWh" /> at {pts.reduce((m, p) => (p.v < m.v ? p : m), pts[0]).t}, highest <Fig file={file} path={[...base, "intensity_by_hour", pts.reduce((m, p, i) => (p.v > pts[m].v ? i : m), 0)]} v={Math.max(...pts.map((p) => p.v))} unit="kgCO2/MWh" /> at {pts.reduce((m, p) => (p.v > m.v ? p : m), pts[0]).t}</span> : null}
       </p>
-      {!mix.length && typeof sec.mix_held === "string" && sec.mix_held ? <p className="mt-1">Each fuel&apos;s share of net generation: <Held held={sec.mix_held} what="Each fuel's share of net generation" /></p> : null}
+      {!mix.length && typeof sec.mix_held === "string" && sec.mix_held ? <p className="mt-1">Each fuel&apos;s share of net generation: <Held held={sec.mix_held} what="Each fuel's share of net generation" said /></p> : null}
       <Rows mark="mix_carbon.mix" caption="Each fuel's share of net generation" head={[{ label: "Fuel" }, { label: "Share, %", right: true, tip: isCell(mix[0]?.share_pct) ? tipOf(mix[0].share_pct as Cell, "Share of net generation") : undefined }]}
         rows={mix.map((m, i) => ({ key: `${text(m.fuel)}|${i}`, cells: [fuelWords(m.fuel), cellAt(m.share_pct, [...base, "mix", i, "share_pct"], `${text(m.fuel)}, share of net generation`, false)] }))} />
     </>;
@@ -317,7 +368,7 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
     const heldTable = ["datacenter_facilities", "datacenter_projects"].find((t) => siteHolds(t, null));
     // the file's own reason for an empty list first; then the site's own hold, whatever the file carries
     const listHeld = typeof sec.list_held === "string" && sec.list_held ? sec.list_held : heldTable && rows.length ? siteHoldWords(heldTable) : null;
-    extra = listHeld ? <p className="mt-1">The datacenters there: <Held held={listHeld} what="The datacenters there" table={heldTable ?? "datacenter_facilities"} /></p>
+    extra = listHeld ? <p className="mt-1">The datacenters there: <Held held={listHeld} what="The datacenters there" table={heldTable ?? "datacenter_facilities"} said /></p>
       : <Rows mark="datacenters.list" caption="The datacenters there, the largest stated first" head={[{ label: "Name: opens its source" }, { label: "Kind" }, { label: "Operator" }, { label: "State" }, { label: "County" }, { label: "MW stated", right: true }, { label: "Status" }]}
         rows={rows.map((r, i) => ({ key: `${i}`, cells: [link(r.name, r.source_url, "datacenter"), words(r.kind), words(r.operator), words(r.state), words(r.county), num(file, [...base, "list", i, "mw"], r.mw), words(r.status)] }))} />;
   }
@@ -402,16 +453,19 @@ export function RegionsSection({ q }: { q: Q }) {
       <p className="mb-3 max-w-4xl text-sm" data-sr-lead="1">
         {table.rows.length} places side by side, a row a place and a column a count: {KINDS.filter((k) => counts[k]).map((k, i, all) => <span key={k}>{i ? (i === all.length - 1 ? " and " : ", ") : ""}{counts[k]} <Tip tip={k === "ba" && index.ba_floor_mw ? `${KIND_TIP.ba} The floor: ${index.ba_floor_mw.toLocaleString("en-US")} MW${index.ba_floor_period ? `, over ${periodWords(index.ba_floor_period)}` : ""}.` : KIND_TIP[k]}>{KIND_PLURAL[k]}</Tip></span>)}.
         {" "}Each count is <Tip tip={`As its publisher printed it, or a plain arithmetic of it (a share, a sum, a mean, a percentile, a count of hours), from tables the warehouse already holds. A count's period and source are in its column's hover. Files built ${utcWords(table.built)}.`}>its publisher&apos;s own</Tip>; nothing is scored or ranked. Press a place&apos;s name for everything its file holds.
+        {/* a reader meets blank cells in the first rows (three operators' prices): what a blank is, said once */}
+        {" "}<span data-sr-blank-said="1">A blank cell is a count held for a license; a word in a cell is why a count is not shown. The reason is on its hover.</span>
       </p>
       <RegionsChoices key={`${c.cols.join(",")}|${c.kind}|${c.a}|${c.b}`} q={q} columns={table.columns} sections={index.sections.map((s) => ({ id: s.id, title: s.title }))} chosen={c.cols} defaults={defaultCols(table.columns)}
         kind={c.kind} a={c.a} b={c.b} places={table.rows.map((r) => ({ id: r.id, name: r.name, kind: r.kind }))} counts={counts} />
       {c.a || c.b ? <AbPanel q={q} c={c} table={table} index={index} /> : null}
       {c.open ? <PlacePanel q={q} index={index} id={c.open} /> : null}
       <p className="mb-2 text-sm" role="status" data-sr-shown={`${rows.length}|${table.rows.length}`} data-sr-sorted={`${c.sort}|${c.dir}`}>
-        {rows.length} of {table.rows.length} places shown{c.kind !== "all" ? ` (the ${KIND_PLURAL[c.kind]})` : ""}, {sortWords(c, table)}. The order is the column&apos;s, not a ranking of places.{" "}
+        {rows.length} of {table.rows.length} places shown{c.kind !== "all" ? ` (the ${KIND_PLURAL[c.kind]})` : ""}, {sortWords(c, table)}. The order is the {c.sort === NAME_SORT ? "file" : "column"}&apos;s, not a ranking of places.{" "}
         <RegionsDownload csv={tableCsv(table, rows, cols, address)} rows={rows.length} cols={cols.length} />
       </p>
       <PlacesTable q={q} c={c} table={table} index={index} />
+      <FrameToStart at={`${c.sort}|${c.dir}|${c.cols.join(",")}`} />
     </>
   ));
 }

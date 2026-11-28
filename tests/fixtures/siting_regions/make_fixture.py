@@ -55,10 +55,21 @@ def trend(first, step, missing=()):
     return {"months": MONTHS24, "period": P24, "v": [None if i in missing else round(first + step * i, 2) for i in range(24)]}
 
 
+YEARS5 = [str(y) for y in range(2021, 2026)]
+
+
+def years_of(months):
+    """Five made-up whole years beside the months (the contract's dated line of 28 November 2026, "five years"):
+    each a share of the months' first figure; 2024 is not held (null), as a year under 80 percent of its hours is."""
+    base = next(x for x in months["v"] if x is not None)
+    return {"years": YEARS5, "period": "2021-01-01..2025-12-31", "v": [round(base * 0.8, 2), round(base * 0.85, 2), round(base * 0.9, 2), None, round(base * 0.95, 2)]}
+
+
 def cell(v, unit, src, period=P12, held=None, months=None):
     c = {"v": None if held else v, "unit": unit, "period": period, "src": src, "held": held}
     if months is not None:
         c["trend"] = months
+        c["years"] = years_of(months)
     return c
 
 
@@ -163,7 +174,12 @@ def ercot():
         # the third hub is listed with a status of its own and no figures, as the builder lists an operator held whole
         "price": {"status": "shown", "hubs": [hub("day-ahead", 46.31, 118.7, 312, 41, 8760), hub("real-time", 44.02, 131.25, 298, 187, 8758),
                                               {"hub_id": "made-up:HELD", "hub": "A made-up hub held whole", "operator": "op-ercot", "market": "day-ahead", "status": "license needed: a made-up hub whose prices need a license"}]},
-        "congestion": {"status": "shown", "hubs": [{"hub_id": "ercot:HB_HUBAVG", "hub": "ERCOT Hub Average", "congestion_share_pct": cell(None, "pct", "congestion", held=NOT_PUBLISHED), "congestion_mean": cell(None, "USD/MWh", "congestion", held=NOT_PUBLISHED)}],
+        # as the files of 28 November do, the congestion list names a hub by its code; the first is also in the price
+        # list (under the same id, in words), the second is a made-up zone the price list does not hold
+        "congestion": {"status": "shown", "hubs": [{"hub_id": "ercot:HB_HUBAVG", "hub": "HB_HUBAVG", "congestion_share_pct": cell(None, "pct", "congestion", held=NOT_PUBLISHED), "congestion_mean": cell(None, "USD/MWh", "congestion", held=NOT_PUBLISHED)},
+                                                   {"hub_id": "ercot:LZ_MADEUP", "hub": "LZ_MADEUP", "congestion_share_pct": cell(None, "pct", "congestion", held=NOT_PUBLISHED), "congestion_mean": cell(None, "USD/MWh", "congestion", held=NOT_PUBLISHED)},
+                                                   # the later form (the answer to data request 590): the hub in words, its code in a field of its own
+                                                   {"hub_id": "ercot:LZ_OTHER", "hub": "Made-up other load zone", "code": "LZ_OTHER", "congestion_share_pct": cell(None, "pct", "congestion", held=NOT_PUBLISHED), "congestion_mean": cell(None, "USD/MWh", "congestion", held=NOT_PUBLISHED)}],
                        "top_by_hours": constraints, "top_by_cost": list(reversed(constraints)), "top_period": P12, "top_src": "constraints", "top_held": None},
         "tightness": {"status": "shown", "peak_mw": cell(85111.0, "MW", "eia930_demand", months=trend(61000, 1000)), "peak_prior_mw": cell(82296.5, "MW", "eia930_demand", "2024-11-01..2025-10-31"), "peak_growth_pct": cell(3.42, "pct", "eia930_demand", "2024-11-01..2025-10-31 to 2025-11-01..2026-10-31"),
                       "peak_hour": cell("2026-08-20T21:00:00Z", "UTC", "eia930_demand"), "alerts": cell(4, "days", "alerts"), "watches": cell(11, "days", "alerts"), "emergencies": cell(0, "days", "alerts"), "alert_days": cell(9, "days", "alerts"),
@@ -215,7 +231,12 @@ if __name__ == "__main__":
     write("table.json", table())
     e = ercot()
     write("op-ercot.json", e)
-    write("region-tex.json", {**e, "id": "region-tex", "kind": "region", "code": "TEX", "name": "Texas"})
+    tex = json.loads(json.dumps({**e, "id": "region-tex", "kind": "region", "code": "TEX", "name": "Texas"}))
+    # the region's stated requests carry no megawatt figure, only the printed phrase (as the files of 28 November do):
+    # the section then draws no megawatt column for them
+    for t in tex["sections"]["large_load"]["queue_totals"]:
+        t["mw"] = None
+    write("region-tex.json", tex)
     write("op-nyiso.json", nyiso())
     # ba-soco.json is left out on purpose: a place of the index with no file of its own
     print(f"written: index.json, table.json, op-ercot.json, region-tex.json, op-nyiso.json under {OUT}")

@@ -246,6 +246,23 @@
         47.0,
         47.75
        ]
+      },
+      "years": {
+       "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+       ],
+       "period": "2021-01-01..2025-12-31",
+       "v": [
+        24.4,
+        25.93,
+        27.45,
+        null,
+        28.97
+       ]
       }
      },
      "p95": {
@@ -342,6 +359,23 @@
         47.0,
         47.75
        ]
+      },
+      "years": {
+       "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+       ],
+       "period": "2021-01-01..2025-12-31",
+       "v": [
+        24.4,
+        25.93,
+        27.45,
+        null,
+        28.97
+       ]
       }
      },
      "p95": {
@@ -387,7 +421,44 @@
    "hubs": [
     {
      "hub_id": "ercot:HB_HUBAVG",
-     "hub": "ERCOT Hub Average",
+     "hub": "HB_HUBAVG",
+     "congestion_share_pct": {
+      "v": null,
+      "unit": "pct",
+      "period": "2025-11-01..2026-10-31",
+      "src": "congestion",
+      "held": "not published: the operator prints no such figure in the files read"
+     },
+     "congestion_mean": {
+      "v": null,
+      "unit": "USD/MWh",
+      "period": "2025-11-01..2026-10-31",
+      "src": "congestion",
+      "held": "not published: the operator prints no such figure in the files read"
+     }
+    },
+    {
+     "hub_id": "ercot:LZ_MADEUP",
+     "hub": "LZ_MADEUP",
+     "congestion_share_pct": {
+      "v": null,
+      "unit": "pct",
+      "period": "2025-11-01..2026-10-31",
+      "src": "congestion",
+      "held": "not published: the operator prints no such figure in the files read"
+     },
+     "congestion_mean": {
+      "v": null,
+      "unit": "USD/MWh",
+      "period": "2025-11-01..2026-10-31",
+      "src": "congestion",
+      "held": "not published: the operator prints no such figure in the files read"
+     }
+    },
+    {
+     "hub_id": "ercot:LZ_OTHER",
+     "hub": "Made-up other load zone",
+     "code": "LZ_OTHER",
      "congestion_share_pct": {
       "v": null,
       "unit": "pct",
@@ -614,6 +685,23 @@
       83000,
       84000
      ]
+    },
+    "years": {
+     "years": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "period": "2021-01-01..2025-12-31",
+     "v": [
+      48800.0,
+      51850.0,
+      54900.0,
+      null,
+      57950.0
+     ]
     }
    },
    "peak_prior_mw": {
@@ -832,7 +920,7 @@
      "utility": "Made-up Wires Company",
      "state": "TX",
      "date": "2026-09-30",
-     "mw": 12500,
+     "mw": null,
      "figure": "12.5 GW of requests, as the made-up filing prints it",
      "source_url": "https://example.org/made-up-queue-total"
     }
@@ -913,6 +1001,23 @@
       378.5,
       377.0,
       375.5
+     ]
+    },
+    "years": {
+     "years": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "period": "2021-01-01..2025-12-31",
+     "v": [
+      328.0,
+      348.5,
+      369.0,
+      null,
+      389.5
      ]
     }
    },
@@ -1060,6 +1165,23 @@
       0.7,
       0.75
      ]
+    },
+    "years": {
+     "years": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "period": "2021-01-01..2025-12-31",
+     "v": [
+      -0.32,
+      -0.34,
+      -0.36,
+      null,
+      -0.38
+     ]
     }
    },
    "net_import_share_peak_pct": {
@@ -1167,6 +1289,23 @@
       378000,
       387000
      ]
+    },
+    "years": {
+     "years": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "period": "2021-01-01..2025-12-31",
+     "v": [
+      230400.0,
+      244800.0,
+      259200.0,
+      null,
+      273600.0
+     ]
     }
    },
    "curtailed_solar_mwh": {
@@ -1228,6 +1367,23 @@
       null,
       null,
       200000
+     ]
+    },
+    "years": {
+     "years": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "period": "2021-01-01..2025-12-31",
+     "v": [
+      160000.0,
+      170000.0,
+      180000.0,
+      null,
+      190000.0
      ]
     }
    },

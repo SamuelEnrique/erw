@@ -5,6 +5,7 @@
 // every figure, blank, sort, choice and link is checked. No server, no network, no click.
 //   node --import ./scripts/tsx-register.mjs scripts/test-regions-section.mjs
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createElement as h } from "react";
@@ -59,7 +60,8 @@ ok(open.includes('data-sr-state="files"'), "on files that are not examples the s
 ok(JSON.stringify(rowIds(open)) === JSON.stringify(index.places.map((p) => p.id)), "as it opens: a row a place, in the file's order");
 const firstOfEach = L.defaultCols(table.columns);
 ok(firstOfEach.length === 10 && JSON.stringify(colKeys(open)) === JSON.stringify(firstOfEach), `as it opens: the first column of each of the ten sections (${colKeys(open).join(", ")})`);
-ok(open.includes('data-sr-shown="4|4"') && open.includes('data-sr-sorted="name|asc"') && words(open).includes("The order is the column's, not a ranking of places."), "the line above the table says how many places, the order, and that it is no ranking");
+ok(open.includes('data-sr-shown="4|4"') && open.includes('data-sr-sorted="name|asc"') && words(open).includes("The order is the file's, not a ranking of places.") && !words(open).includes("The order is the column's"), "the line above the table says how many places, the order (the file's, as it opens), and that it is no ranking");
+ok(words(draw("view=allgrids&srsort=tightness.peak_mw")).includes("The order is the column's, not a ranking of places."), "sorted by a column, the line says the order is the column's");
 // every figure: its key leads to the same value in its file, and its words are the value whole or to two decimals
 for (const [query, least] of [["view=allgrids", 20], ["view=allgrids&srcols=" + table.columns.map((c) => c.key).join(","), 60], ["view=allgrids&sropen=op-ercot", 120], ["view=allgrids&sra=op-ercot&srb=op-nyiso", 50], ["view=allgrids&sropen=op-nyiso", 30]]) {
   const f = figs(draw(query));
@@ -137,8 +139,8 @@ ok(er.includes('data-sr-list-source="large_load.rules"') && er.includes('data-sr
 const trends = [...er.matchAll(/data-sr-trend="months" data-sr-trend-points="(\d+)"/g)].map((m) => Number(m[1]));
 ok(JSON.stringify(trends) === JSON.stringify([24, 24, 24, 24, 24, 12]), `the counts that carry their months draw them: two hubs' mean price, the peak, carbon, net imports (24 months each) and wind curtailed (the 12 months held); one month alone draws no line (${trends.join(", ")})`);
 ok(er.includes('aria-label="ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh, Nov 2024 to Oct 2026"') && er.includes('aria-label="Wind curtailed, ERCOT by month, MWh, Nov 2025 to Oct 2026"'), "a trend says what it is, its unit and the months it runs over");
-ok(tips(er).some((t) => t === "ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh: 30.50 in Nov 2024, 47.75 in Oct 2026; the lowest month 30.50 (Nov 2024), the highest 47.75 (Oct 2026). 24 of 24 months held.")
-  && tips(er).some((t) => t.startsWith("Wind curtailed, ERCOT by month, MWh: 288,000 in Nov 2025, 387,000 in Oct 2026;") && t.endsWith("12 of 24 months held.")), "a trend's own hover, which a finger and the keyboard open: its first and last month, its lowest and highest, and how many months are held");
+ok(tips(er).some((t) => t.startsWith("ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh: 30.50 in Nov 2024, 47.75 in Oct 2026; the lowest month 30.50 (Nov 2024), the highest 47.75 (Oct 2026). 24 of 24 months held."))
+  && tips(er).some((t) => t.startsWith("Wind curtailed, ERCOT by month, MWh: 288,000 in Nov 2025, 387,000 in Oct 2026;") && t.includes("12 of 24 months held.")), "a trend's own hover, which a finger and the keyboard open: its first and last month, its lowest and highest, and how many months are held");
 // a hub the file lists with a status of its own and no figures
 const heldHub = (er.match(/<tr[^>]*>(?:(?!<\/tr>)[\s\S])*A made-up hub held whole[\s\S]*?<\/tr>/) ?? [""])[0];
 ok((heldHub.match(/data-license-held="siting_regions"/g) ?? []).length === 5 && tips(heldHub).every((t) => t === "license needed: a made-up hub whose prices need a license"), "a hub held whole is five blanks, each license needed with the hub's own reason");
@@ -149,6 +151,32 @@ const dc = (er.match(/data-sr-section="datacenters"[\s\S]*$/) ?? [""])[0];
 ok(!dc.includes("Made-up Campus One") && (dc.match(/data-license-held="datacenter_(facilities|projects)"/g) ?? []).length >= 5 && !/data-check="pf\|siting\/regions\/op-ercot\.json\|sections\/datacenters/.test(dc), "the datacenters there: every count and the list are blank, license needed (the site holds both tables)");
 const nyOpen = draw("view=allgrids&sropen=op-nyiso");
 ok(/data-sr-section="price" data-sr-section-state="not-shown"/.test(nyOpen) && nyOpen.includes('data-license-held="siting_regions"'), "NYISO opened: a section none of which can be shown is one blank, license needed");
+// the phone's read of 28 November: a blank after a heading read as nothing drawn, so a section held whole says the words
+const nyPrice2 = (nyOpen.match(/data-sr-section="price"[\s\S]*?data-sr-section="congestion"/) ?? [""])[0];
+ok(words(`<${nyPrice2}>`).startsWith("Price license needed") &&/data-license-held="siting_regions" data-sr-held="license needed"/.test(nyPrice2) && !/data-llr-blank/.test(nyPrice2), "a section held whole says license needed in words under its heading, with the site's mark for a held part");
+ok(/data-llr-blank="Day-ahead price, mean, NYISO"/.test(rowHtml(open, "op-nyiso")), "while a held count's cell in the table stays a blank");
+ok(/<span data-sr-blank-said="1">A blank cell is a count held for a license; a word in a cell is why a count is not shown\. The reason is on its hover\.<\/span>/.test(open), "the lead says once what a blank cell and a word in a cell are");
+// a rule with no megawatt figure: its document's words wrap in a width of their own (on one line the column was 814 px)
+ok(/<span class="inline-block w-44 whitespace-normal text-left font-sans sm:w-64" data-sr-threshold-words="1">no threshold printed in the made-up tariff<\/span>/.test(er), "a rule with no megawatt figure gives its document's words, wrapped in their own width");
+// a congestion hub the file names by its code is written by its name in the same file's price list, the code beside it
+const congOf = (html) => words((html.match(/data-sr-list="congestion\.hubs"[\s\S]*?<\/table>/) ?? [""])[0].replace(/^[^>]*>/, ""));
+ok(congOf(er).includes("ERCOT Hub Average (HB_HUBAVG)") && congOf(er).includes("LZ_MADEUP") && !congOf(er).includes("(LZ_MADEUP)") && er.includes('data-sr-list="congestion.hubs" data-sr-list-rows="3"'), `a hub's code is given its name from the price list where the file holds it there; a code it does not hold stays a code (${congOf(er).slice(0, 160)})`);
+ok(congOf(er).includes("Made-up other load zone (LZ_OTHER)"), "a hub the file names in words with its code in a field of its own (the files of 14:10 UTC) is written so: the name, the code beside it");
+// the stated requests: a megawatt column only where a row holds a figure (the documents print sizes as phrases)
+const totalsOf = (html) => (html.match(/data-sr-list="large_load\.queue_totals"[\s\S]*?<\/table>/) ?? [""])[0];
+const texOpen = draw("view=allgrids&sropen=region-tex");
+const headsOf = (html) => ((html.match(/<thead>[\s\S]*?<\/thead>/) ?? [""])[0].match(/<th /g) ?? []).length;
+ok(/<th[^>]*>MW<\/th>/.test(totalsOf(er)) && headsOf(totalsOf(er)) === 5 && totalsOf(er).includes('data-raw="12500"'), "a place whose stated requests carry megawatts: the column, each figure its file's");
+ok(totalsOf(texOpen).includes("12.5 GW of requests, as the made-up filing prints it") && !/<th[^>]*>MW<\/th>/.test(totalsOf(texOpen)) && headsOf(totalsOf(texOpen)) === 4, "a place whose stated requests carry none: no empty megawatt column, the phrase as printed");
+// a list's columns of long words and long names keep a least width on a phone (a row ten lines tall at 390 px)
+ok((er.match(/class="px-2 py-1 min-w-44 sm:min-w-0" data-sr-wide="1"/g) ?? []).length >= 4 && /<th scope="row" class="px-2 py-1 text-left font-normal" data-sr-row-head="1"><span class="block w-28 \[overflow-wrap:anywhere\] sm:w-auto sm:\[overflow-wrap:normal\]">/.test(er) && !/min-w-56/.test(er), "a list's columns of a document's words keep 11 rem on a phone and a row's long name is 7 rem and breaks within it, set inside the row's header: the two fit a phone's frame together");
+// a row of a list keeps its name beside its figures: its first cell is the row's header, which the site keeps in place
+{
+  const lists = [...er.matchAll(/data-sr-list="([a-z_.]+)"[\s\S]*?<\/table>/g)].map((m) => ({ mark: m[1], body: (m[0].match(/<tbody>([\s\S]*)<\/tbody>/) ?? ["", ""])[1] }));
+  const bad = lists.filter((l) => { const rows = l.body.split("<tr").slice(1); return !rows.length || rows.some((r) => !/^[^>]*><th scope="row" class="px-2 py-1 text-left font-normal[^"]*" data-sr-row-head="1">/.test(r) || (r.match(/<th /g) ?? []).length !== 1); });
+  ok(lists.length >= 8 && bad.length === 0, `every row of a place's ${lists.length} lists begins with its header cell, one a row (${bad.map((l) => l.mark).join(", ")})`);
+  ok(/<th scope="row" class="px-2 py-1 text-left font-normal" data-sr-row-head="1">ERCOT Hub Average<\/th>/.test(er), "a hub's name is the header of its row of prices");
+}
 ok(tips(nyOpen).some((t) => t.startsWith("too few: fewer than 300 days")) && !/data-sr-trend="intensity_by_hour"[\s\S]{0,900}<svg/.test(nyOpen), "a trend the file holds too little of is said so, and no line is drawn");
 ok(tips(nyOpen).some((t) => t.startsWith("not held: no net generation by source is held")) && tips(nyOpen).some((t) => t === "license needed: the list is held with its tables (made-up words of the builder)"), "an empty list says why in the file's own words: the mix, and the datacenters there");
 const socoOpen = draw("view=allgrids&sropen=ba-soco");
@@ -188,7 +216,33 @@ ok(L.periodWords("the 730 days to 2026-11-25") === "the 730 days to 25 Nov 2026"
   && L.periodWords("2024-11-01..2025-10-31 to 2025-11-01..2026-10-31") === "1 Nov 2024 to 31 Oct 2025 to 1 Nov 2025 to 31 Oct 2026", "a period the builder writes in words of its own is kept, its days written as the site writes a day");
 ok(L.ruleHref({ view: "allgrids", mw: "300", rule: "old" }, "texas-04") === "/cost-of-power?view=allgrids&mw=300&rule=texas-04#large-load-rules", "a rule's link: the tab's address with the tab's own name for a rule, at the tab's rules");
 ok(L.trendPoints({ months: ["2026-09", "2026-10"], period: "x", v: [1.5, null] }).length === 1 && L.trendPoints(null).length === 0 && L.monthWords("2026-10") === "Oct 2026", "a trend's months that hold a figure; a month in words");
+// the five whole years a cell carries beside its months (the contract's dated line of 28 November, "five years")
+ok(JSON.stringify(L.yearPoints({ years: ["2021", "2022"], period: "x", v: [1.5, null] })) === '{"held":[{"y":"2021","v":1.5}],"none":["2022"]}' && L.yearPoints(null).held.length === 0 && L.yearPoints({ years: "x", v: 3 }).held.length === 0, "a cell's whole years: those that hold a figure and the names of those that do not");
+const peakTrend = tips(er).find((t) => /^Peak demand[^:]* by month, MW:/.test(t)) ?? "";
+ok(peakTrend.endsWith("24 of 24 months held. Whole years: 48,800 in 2021, 51,850 in 2022, 54,900 in 2023, 57,950 in 2025 (2024 not held).") && /data-sr-trend="months" data-sr-trend-points="24" data-sr-years="4"/.test(er), `a trend's hover gives the whole years the file holds, and names the one it does not (${peakTrend.slice(-110)})`);
 ok(JSON.stringify(L.columnAbout(table, 6)) === JSON.stringify({ period: "2025-11-01..2026-10-31", src: "eia930_demand" }) && JSON.stringify(L.columnAbout(table, 0)) === JSON.stringify({ period: "2025-11-01..2026-10-31", src: "ercot_prices" }), "a column's period and source: its own, or what most of its shown cells share");
+// a column of several sources (a price: one operator a place) names no one of them as the column's
+const twoSrc = { columns: [{ key: "p", section: "price", label: "P", unit: "USD/MWh", period: "2026", src: "a" }], rows: [{ id: "x", kind: "region", name: "X", v: [1], cell: {} }, { id: "y", kind: "region", name: "Y", v: [2], cell: { 0: { period: "2026", src: "b", held: null } } }, { id: "z", kind: "region", name: "Z", v: [null], cell: { 0: { period: "2026", src: "c", held: "paused: made up" } } }], sources: { a: { publisher: "Operator A" }, b: { publisher: "Operator B; Operator A" }, c: { publisher: "Operator C" } } };
+ok(JSON.stringify(L.columnSources(twoSrc, 0)) === '["a","b"]' && JSON.stringify(L.publishersOf(twoSrc.sources, ["a", "b"])) === '["Operator A","Operator B"]' && L.columnSources(table, 6).length === 1, "a column's sources are those of its shown figures, a held cell's not among them; their publishers each once");
+{
+  // the fixture with one figure of the price column given a second source (made up, as the fixture is)
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "sr-two-sources-"));
+  fs.cpSync(FIXTURE, tmp, { recursive: true });
+  const tf = path.join(tmp, "siting", "regions", "table.json"), t2 = JSON.parse(fs.readFileSync(tf, "utf-8"));
+  const er2 = t2.rows.find((r) => r.id === "op-ercot");
+  er2.cell = { ...(er2.cell ?? {}), 0: { period: t2.columns[0].period ?? "2025-11-01..2026-10-31", src: "other_prices", held: null } };
+  t2.sources.other_prices = { table: "iso_hub_prices_history", publisher: "Made-up Operator B", license: "public", retrieved: "2026-11-27T00:00:00Z", report: "a made-up report", url: "https://example.org/made-up-b" };
+  fs.writeFileSync(tf, JSON.stringify(t2));
+  process.env.ERW_SITING_REGIONS_DIR = tmp;
+  const twoHtml = draw("view=allgrids");
+  process.env.ERW_SITING_REGIONS_DIR = FIXTURE;
+  fs.rmSync(tmp, { recursive: true, force: true });
+  const head = (twoHtml.match(/<th[^>]*data-sr-col="price\.mean_da"[^>]*>([\s\S]*?)<\/th>/) ?? ["", ""])[1];
+  ok(head.includes('data-sr-sources="2"') && tips(head)[0].includes("Made-up Operator B, one a place; each figure's own source is in its hover.") && !head.includes("data-sr-source-url") && !tips(head)[0].includes("Publisher:"), "a column of two sources names their publishers in its hover, gives no one of them as the publisher, and links none");
+  ok(cellHtml(rowHtml(twoHtml, "region-tex"), "price.mean_da").includes('data-sr-own="1"') && cellHtml(rowHtml(twoHtml, "op-ercot"), "price.mean_da").includes('data-sr-source-url="other_prices"') && tips(cellHtml(rowHtml(twoHtml, "op-ercot"), "price.mean_da"))[0].includes("Publisher: Made-up Operator B"), "and each of its figures says its own source in a hover of its own, with its link");
+  const oneHead = (open.match(/<th[^>]*data-sr-col="price\.mean_da"[^>]*>([\s\S]*?)<\/th>/) ?? ["", ""])[1];
+  ok(oneHead.includes('data-sr-sources="1"') && tips(oneHead)[0].includes("Publisher:"), "a column of one source says it in the column's hover, as before");
+}
 const csv = L.tableCsv(table, L.rowsShown(table, c0), L.colsDrawn(table, c0), "/cost-of-power?view=allgrids#regions");
 const lines = csv.trim().split("\n"), nHead = lines.findIndex((l) => !l.startsWith("#"));
 ok(nHead === 12 && lines[nHead].startsWith("place_id,kind,name,price.mean_da,price.mean_da.not_shown,") && lines.length === nHead + 5, "the CSV: what it is and a line a column above the header, then a row a place");
