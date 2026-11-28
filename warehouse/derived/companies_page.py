@@ -76,6 +76,25 @@ def source_line(path):
     return ""
 
 
+INVENTORY = re.compile(r"Inventory of (Operating|Planned) Generators as of ([A-Z][a-z]+ \d{4})")
+
+
+def source_months(sources):
+    """Session 11416 (chain 770, part C; the changed-since audit's /companies finding 31): the month of EIA-860M's
+    operating and planned inventories as the two tables' source lines state them; raises when they differ, so that no
+    page file counts a generator as operating and planned at once. A source line without the words is not checked."""
+    got = {}
+    for t, kind in (("eia860m_operating_generators", "Operating"), ("eia860m_planned_generators", "Planned")):
+        m = {k: mo for k, mo in INVENTORY.findall(sources.get(t) or "")}
+        if kind in m:
+            got[kind] = m[kind]
+    if len(got) == 2 and got["Operating"] != got["Planned"]:
+        raise RuntimeError(f"EIA-860M's operating inventory is of {got['Operating']} and its planned inventory of "
+                           f"{got['Planned']}: the company pages are built from one month of both; rebuild company_links "
+                           "from the same month (companies.py), then run again")
+    return got
+
+
 def figures(links):
     """A company's public figures from its public links (the rules of companies.build, on fewer rows)."""
     f = defaultdict(float)
@@ -168,6 +187,7 @@ def build(in_dir, out_dir, lic=None, now=None):
     lic = lic or C.licenses(tables)
     held_tables = sorted(t for t in tables if lic.get(t) != "public")
     sources = {t: source_line(os.path.join(in_dir, t + ".csv")) for t in tables}
+    source_months(sources)   # session 11416: the operating and planned inventories of one month, or no page files
     links_by = defaultdict(list)
     for r in l.to_dict("records"):
         links_by[r["company_id"]].append(r)

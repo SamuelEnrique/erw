@@ -28,6 +28,8 @@ A directory of the companies the warehouse already names, built from the tables 
 | `policy_actions` | agency (the parties field) | none |
 | `nrc_power_reactors` | licensee, operator, parent (the NRC's parent company field) | none |
 
+**One month of EIA-860M (session 11416, the changed-since audit's finding 31).** The operating and planned inventories are of the same month, or nothing is built: `companies.py` refuses when the two tables' `vintage` differ, and `companies_page.py` when their source lines name two months. The files of 26 November read October's operating and September's planned inventory, so 61 generators, 5,906.7 MW at 51 companies, were operating and planned MW at once.
+
 The CAISO, ISO-NE, MISO and SPP queues and Berkeley Lab's Queued Up file name no developer, so they add no company. The counterparty directory of chain 156 (`wip/3233-deals`) had not landed on 6 November 2026; three of its aliases are taken with their evidence.
 
 ## The rules

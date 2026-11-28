@@ -892,11 +892,28 @@ def build(mentions, rev_kind, rev_parent, nrc_pairs, lic, canon=None):
 
 # ---------------------------------------------------------------------------------------------------------------
 
+def inventory_months(op, pl):
+    """Session 11416 (chain 770, part C; the changed-since audit's /companies finding 31, for Samuel's ruling): the
+    operating and planned inventories of EIA-860M must be of one month, or a generator that began operating between the
+    two is a company's operating MW and its planned MW at once. Returns the one month (each table's `vintage`, as
+    "2026-09"); raises, naming both, when they differ. A table without the column (a test's small frame) is not checked."""
+    if "vintage" not in op.columns or "vintage" not in pl.columns or not len(op) or not len(pl):
+        return ""
+    vo = sorted(set(op["vintage"].astype(str).str.strip()) - {"", "nan"})
+    vp = sorted(set(pl["vintage"].astype(str).str.strip()) - {"", "nan"})
+    if vo != vp or len(vo) != 1:
+        raise RuntimeError(f"EIA-860M's operating inventory is of {', '.join(vo) or 'no month'} and its planned inventory "
+                           f"of {', '.join(vp) or 'no month'}: the company database is built from one month of both "
+                           "(docs/methods/companies.md); load the planned sheet of the same month, then run again")
+    return vo[0]
+
+
 def gather(out_dir=None):
     """(mentions, nrc_pairs, {table: (source_url, retrieved_at, vintage)}) from the held tables."""
     base = out_dir or ip.OUT_DIR
     t = {name: read_table(os.path.join(base, name + ".csv")) for name in INPUTS}
     op = t["eia860m_operating_generators"]
+    inventory_months(op, t["eia860m_planned_generators"])   # session 11416: one month of both, or no build
     nameplate = {(eia_id(r["plant_id"]), str(r["generator_id"]).strip()): num(r["nameplate_mw"])
                  for r in op[["plant_id", "generator_id", "nameplate_mw"]].to_dict("records")}
     ms = []
