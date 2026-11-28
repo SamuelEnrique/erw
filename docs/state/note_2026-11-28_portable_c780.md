@@ -1,6 +1,6 @@
 # Chain 780, the portable laptop: the All grids tab's new section, and the browser read of 28 November (note for Samuel)
 
-Energy Research Warehouse (ERW). Kept current through the night; state at 14:02 UTC on 28 November 2026. Session 11600. The chain's first commit was at 10:37 UTC; it stops twelve hours after. Step by step: `docs/state/progress_c780.md`. The read: `docs/reviews/browser-read-2026-11-28.md`. The report: `archive/sessions/SESSION_11600_REPORT.md`.
+Energy Research Warehouse (ERW). Kept current through the night; state at 14:24 UTC on 28 November 2026. Session 11600. The chain's first commit was at 10:37 UTC; it stops twelve hours after. Step by step: `docs/state/progress_c780.md`. The read: `docs/reviews/browser-read-2026-11-28.md`. The report: `archive/sessions/SESSION_11600_REPORT.md`.
 
 ## 1. The new section: "Where the next gigawatts can go"
 
@@ -10,7 +10,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 14:02 
 
 **What to click once it has landed** (the figures below are those of the desktop's files built 28 November 12:57 UTC; they move with each daily build, and its next files hold 37 places, one authority fewer):
 
-- Open the address above. **You should see** "38 places side by side, a row a place and a column a count: 13 regions, 7 market operators and 18 balancing authorities", three lists ("Places listed", "A, side by side", "B, side by side"), a fold "Columns shown: 10 of 25", and a table of 38 rows and ten columns: one column from each of the ten subjects (price, congestion, how tight the grid runs, what waits to connect, large loads, carbon, neighbours, what is spare, the forecast, datacenters).
+- Open the address above. **You should see** "38 places side by side, a row a place and a column a count: 13 regions, 7 market operators and 18 balancing authorities", then "A blank cell is a count held for a license; a word in a cell is why a count is not shown. The reason is on its hover.", three lists ("Places listed", "A, side by side", "B, side by side"), a fold "Columns shown: 10 of 25", and a table of 38 rows and ten columns: one column from each of the ten subjects (price, congestion, how tight the grid runs, what waits to connect, large loads, carbon, neighbours, what is spare, the forecast, datacenters).
   - California's row: day-ahead price 30.27 USD/MWh, peak demand 61,700 MW, active requests 228,966 MW.
   - A blank cell is a count held for a license (Mid-Atlantic's price; every cell of the datacenter column). Put the mouse on it: "license needed" and why.
   - "not a market", "paused", "not held": a count not shown for another reason, in a word; the reason is on hover.
@@ -40,7 +40,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 14:02 
 - **A link from a hover to the publisher's report** is drawn where the file gives an address: the place's own operator's for a table of several publishers. The first files gave one address a source, the wrong document for most places; the desktop corrected it at 12:10 UTC (data request 586). Where a file gives none, the source is in words.
 - **No score, no rank, no advice, no colour.** No map: the site has none of the regions to reuse.
 
-**Seen:** eight builds, at 1280 px with a mouse and 390 px with a finger, on a copy of the desktop's branch files kept on this laptop and never committed; the keyboard alone from the top of the tab to its foot; the five readers' cases taken on a phone's width with a picture at every step. An accessibility audit of the section found no violation.
+**Seen:** nine builds, at 1280 px with a mouse and 390 px with a finger; the last on main's own regions files with nothing put in place; the keyboard alone from the top of the tab to its foot; the five readers' cases taken on a phone's width with a picture at every step. An accessibility audit found no item in the section, and one of the tab's own that was there before (filed for the desk).
 
 **Two things the files say that you may notice** (asked of the desktop, data request 590): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source lists other operators' report codes beside its own.
 
@@ -54,7 +54,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 14:02 
 
 Read on production at 1280 and 390 px. In full: `docs/reviews/browser-read-2026-11-28.md`.
 
-- **`/forecast`** (79 addresses, all 64 places): 158,232 figures agree with the files at each width. **"Tomorrow" is Friday 27 November, a day past:** the place files were not rebuilt with the daily run. The desktop found the cause and says tonight's run (from 17:00 UTC) writes them (data request 582). One place marked shown holds no hour (583).
+- **`/forecast`** (79 addresses, all 64 places): 158,232 figures agree with the files at each width. **"Tomorrow" was Friday 27 November, a day past,** at 10:46 UTC: the place files had not been rebuilt with the daily run (data request 582, answered). Since the desk's landing of 13:37 UTC it is Saturday 28 November, the day of the read: still not the day after. One place marked shown held no hour (583).
 - **`/equities`** (45 addresses): 22,111 figures agree. Eight small companies' newest revenue reads "0", because the table writes whole USD million.
 - **`/impact`:** all 93 announced datacenters picked, each opening its document; coal, biopower and the trough clean at both widths. Where a document's figure is not taken, the page now says so and why.
 - **The held grids' price files:** all 44 answer "not found" to a visitor.
@@ -64,7 +64,7 @@ Read on production at 1280 and 390 px. In full: `docs/reviews/browser-read-2026-
 - **The site's own figure check, run whole:** 15,217 of 15,244 match; the rest were of the hour or are a floor to lower (`/policy`).
 - **The first minute:** every one of the 54 addresses of the menu, the home page, the foot and the tour answers.
 
-**Fixed here, each on its own branch with a test, each waiting for the desk to land it:** the tab's back button; the Grid tool's width on a phone; the years and the hours printed over each other; the bars' figures on each other; the bar chart's width on a phone. **Filed for the desktop:** data requests 582 to 590. **Filed for the old laptop's audits:** the heading "Tomorrow" over a past day, the small companies' "0", one doubled period on `/impact`. **Filed for the desk:** the floor of `/policy`; the first line under "Large-load rules by utility" on a phone, which breaks after "124".
+**Fixed here, each on its own branch with a test, each waiting for the desk to land it:** the tab's back button; the Grid tool's width on a phone; the years and the hours printed over each other; the bars' figures on each other; the bar chart's width on a phone. **Filed for the desktop:** data requests 582 to 590. **Filed for the old laptop's audits:** the heading "Tomorrow" over a past day, the small companies' "0", one doubled period on `/impact`. **Filed for the desk:** the floor of `/policy`; the first line under "Large-load rules by utility" on a phone, which breaks after "124"; two regions of that part that a screen reader hears under one name. **Read after it landed:** the old laptop's eight rows of words (the desk's landing of 13:37 UTC) are on production and read as their rows say, on `/equities` and `/impact`, at both widths.
 
 ## 4. What waits for you (each left as it is; nothing was decided for you)
 
