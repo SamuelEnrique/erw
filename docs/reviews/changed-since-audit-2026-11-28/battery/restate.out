@@ -1,0 +1,31 @@
+rows 26280 rows whose revenue differs from price x decision: 3289
+months 2023-11 to 2026-10 36 ; days 1095
+in_last_twelve months: 2025-11 to 2026-10 12
+  days in 2026-08 31
+  days in 2026-09 30
+  days in 2026-10 30
+unrounded per kW: 80.401608
+the same from the file's revenue column: 80.401613 per kW (price x decision less column: -0.005268 per MW)
+NPV for 100 MW from the revenue column: -70423260
+NPV for 100 MW: -70423264 ; IRR unrounded -9.2617 ; cover unrounded 2.5829
+bad month (rank 4 of 36): 2024-12, 475477 for 100 MW
+l12_kw_total           restated 80.4           page 80.4           same
+l12_total_usd          restated 8040161        page 8040161        same
+l12_energy_usd         restated 5351033        page 5351033        same
+l12_ancillary_usd      restated 2689128        page 2689128        same
+l12_regup_usd          restated 648994         page 648994         same
+l12_regdn_usd          restated 998020         page 998020         same
+l12_rrs_usd            restated 382598         page 382598         same
+l12_ecrs_usd           restated 200672         page 200672         same
+l12_nspin_usd          restated 458845         page 458845         same
+l12_share_ancillary    restated 33             page 33             same
+debt_service           restated 2261119        page 2261119        same
+cover                  restated 2.58           page 2.58           same
+npv_kw                 restated -704.23        page -704.23        same
+irr                    restated -9.3           page -9.3           same
+toll                   restated 4.19           page 4.19           same
+p10_36_usd             restated 475477         page 475477         same
+agree 16 of 16
+steps_before.json built 2026-11-15T18:36:09Z months 2023-11 2026-10 last twelve ['2025-11', '2026-10'] default cell's twelve months per kW 80.3432 months differing from the dispatch file: [('2026-10', 6207.925, 6266.386, 29, 30)]
+steps_bc6412977.json built 2026-11-26T11:14:37Z months 2023-11 2026-10 last twelve ['2025-11', '2026-10'] default cell's twelve months per kW 80.4016 months differing from the dispatch file: []
+steps_15511cb2e.json built 2026-11-28T04:54:10Z months 2023-11 2026-10 last twelve ['2025-11', '2026-10'] default cell's twelve months per kW 80.4016 months differing from the dispatch file: []
