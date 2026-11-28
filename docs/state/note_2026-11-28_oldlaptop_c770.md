@@ -49,7 +49,7 @@ Energy Research Warehouse (ERW). Chain file: `queue/done/770-weekend-28-november
 
 ## The ready branches (part C)
 
-- About 127 `wip/ready-*` branches, each with its test and measured figures, none requested. Reports: `archive/sessions/SESSION_11405_REPORT.md` to `11408`, `11416` and `11418`.
+- 124 `wip/ready-*` branches on origin (a few are parts of one choice, such as `wip/ready-held-out`'s two), each with its test and measured figures, none requested. Reports: `archive/sessions/SESSION_11405_REPORT.md` to `11408`, `11416` and `11418`.
 - By group: part 2's decisions (10, among them `wip/ready-held-out`, which takes 4,261 held values out of 15 places); 3.3's audits of 26 November (about 80); 3.4's battery and generator (14); 3.5's new tools (14); and today's own rulings (13).
 - At landing: a pull of `wip/ready-held-out` deletes the tracked deals files, so copy them aside first; `wip/ready-play-battery-full` needs migration `040_game_v6.sql` applied by a person; several groups clash if more than one is chosen. The page says which.
 
