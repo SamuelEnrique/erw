@@ -256,6 +256,13 @@ At 390 px (15:21 to 15:28 UTC): 1,365 of 1,436 agree (1,310 in the first sweep);
 
 **Added from the files, not a gap:** the desktop's files of 13:50 UTC carry five whole years beside a count's 24 months (the contract's dated line "five years"). A trend's hover now gives them, each as the file holds it, a year not held named (`476e4b860`). Drawn without a build on those files, every one of the 37 places opened: 10,538 figures beside their files, none differing.
 
+## The rows that name this machine's files, read again at 16:16 UTC (part C)
+
+- **The section's own files** (`site/app/cost-of-power/Regions*.tsx`, `regions.ts`, `regionsdata.ts`, the two lines of `AllGridsView.tsx`): rows P1 to P4 and P9 to P11, each mended with a check and seen in a build; all on `wip/c780-allgrids-regions` at `925cc2ecf`, landing rows 68 and 74, both in the desk's gate. One small thing is left as it is and said above (a rule's words in the figures' face). Nothing else in this read names them.
+- **The tab's other files, touched for the back button** (`LargeLoadRules.tsx`, `AllGridsNodes.tsx`): row CP2's cause, mended, landing row 69. Rows P7, P8 and P12 name the tab's large-load part and its shared hover, which this machine did not change: filed for the desk.
+- **Pages this machine built in chain 720 and does not own tonight** (`/forecast`, `/equities`): rows F1 to F5, EQ1 and EQ2. F1 and F2 were the files' and are answered (data requests 582 and 583; 583 seen mended on production); F3, F5 and EQ1 are for the old laptop's audit; EQ2 and the words of F3 are lines for Samuel's ruling. None is mended here, as the chain asks.
+- **Shared components mended on branches of their own** (`Conditions.tsx`, `svgchart.tsx`, `GroupedBars.tsx`, `tokens.css`): rows G2, CH1 to CH6 and CH8; landing rows 70 to 73 and 75. Not this machine's files; each is a row for its owner too.
+
 ## For Samuel's ruling (each with the page left as it is)
 
 1. **Figures worked out from held grids' prices, in two public files** (row H3): a dated problem edition's data file and a finding's file. The same question as line 14 of the read of 26 November. Today: both left as they are.
