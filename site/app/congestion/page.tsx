@@ -91,7 +91,12 @@ function constraintLabel(c: Constraint) {
   if (!c.contingency) return `${c.name} (no contingency named)`;
   return c.contingency !== "BASE" ? `${c.name} (contingency ${c.contingency})` : c.name;
 }
-const ELEMENT_WORDS = "A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it: an element bound under two contingencies is two constraints and two rows, and an hour it bound under both counts as two constraint-hours. SPP's files until November 2021 name no contingency, so an element SPP listed before and after then stands on two rows of every year held, one marked \"no contingency named\".";
+// Session 11410 (the grid views' second audit, finding 1): the four tables are held out of the live set
+// (warehouse/supabase/live_set.yaml, catalogue_hold) and out of Redivis version 1 (warehouse/redivis/release_v1.py), so
+// the downloads line sent a reader to Redivis for tables it does not hold. The page file is where the figures are.
+const PAGE_FILE_URL = "https://github.com/SamuelEnrique/erw/blob/main/site/data/conditions/congestion.json";
+const DOWNLOAD_WORDS = <>none yet. This page&apos;s four tables are in neither the site&apos;s live set nor Redivis: they were first written on 20 November 2026, after Redivis version 1 was prepared. Every figure the page draws is in its page file, <a href={PAGE_FILE_URL}>site/data/conditions/congestion.json</a>, in the ERW&apos;s public repository: each constraint&apos;s year and month figures for every constraint in any list (so each list can be ranked again from the file), and each place&apos;s months and years, but not the hours they are counted and averaged from</>;
+const ELEMENT_WORDS ="A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it: an element bound under two contingencies is two constraints and two rows, and an hour it bound under both counts as two constraint-hours. SPP's files until November 2021 name no contingency, so an element SPP listed before and after then stands on two rows of every year held, one marked \"no contingency named\".";
 
 export default async function CongestionPage({ searchParams }: { searchParams: Promise<Query> }) {
   const q = await searchParams;
@@ -229,7 +234,7 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
       </ToolSection>
 
       <CongestionDecisions />
-      <TableDownloads tables={F.tables} />
+      <TableDownloads tables={F.tables} missing={DOWNLOAD_WORDS} />
       <SourceLine tables={F.tables} note={<>Method: <a href="/data/methods/grid_congestion">the page&apos;s method note</a>. The operators&apos; constraints, shadow prices and price parts as published; the page counts hours, sums and averages them, and computes only the shares it names.</>} />
       </div>
     </ToolPage>
