@@ -323,7 +323,10 @@ const WEEK_HEAD_TITLES: Record<string, string> = {
 };
 const weekWords = (k: string, end: string, ch: boolean) => k === "da_onpeak_mean_usd"
   ? `the latest 7 weekdays with an on-peak mean, to ${dateWords(end)}${ch ? "; the change is on the 7 such weekdays before" : ""}`
-  : `the 7 days to ${dateWords(end)}${ch ? "; the change is on the 7 days before" : ""}`;
+  // session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 1): the 7 days are the latest 7 the grid's trader
+  // table holds the measure on (build_week, days_of), and the change is on the 7 such days before: a day missing there
+  // stretches either over more calendar days (ERCOT's 16 November on the file of 28 November: 12 to 19 November)
+  : `the latest 7 days the grid's trader table holds this measure on, to ${dateWords(end)} (more than 7 calendar days when a day is missing there)${ch ? "; the change is on the 7 such days before, not always the 7 calendar days before" : ""}`;
 
 /** The week by hub, as the markets page had it: the week's means with their change on the week before, the largest
  *  real-time premium, the hours real time ran 50 above day-ahead, and 30-day volatility. */
@@ -355,7 +358,7 @@ function WeekTable({ file, grid, pick, onOpen, unfolded, fold }: { file: BoardFi
               <th className="pr-3 text-right font-normal">Day-ahead, latest</th>
               {/* session 7538 (the board read, row 8): "RT minus DA" is real time less day-ahead, the opposite sign of the group
                   "Day-ahead minus real time, by hub" above, whose 7-day avg is this figure with its sign turned */}
-              {WEEK_COLS.map(([k, n]) => <th key={k} className="pr-3 text-right font-normal" {...(k === "da_rt_spread_mean_usd" ? { title: "Real time less day-ahead: the mean of the week's 7 daily differences, the real-time daily mean less the day-ahead daily mean. The group \"Day-ahead minus real time, by hub\" takes the other order, so its 7-day avg is this figure with its sign turned.", "data-week-sign": "1" } : WEEK_HEAD_TITLES[k] ? { title: WEEK_HEAD_TITLES[k], "data-week-peak": k } : {})}>{n}, week</th>)}
+              {WEEK_COLS.map(([k, n]) => <th key={k} className="pr-3 text-right font-normal" {...(k === "da_rt_spread_mean_usd" ? { title: "Real time less day-ahead: the mean of the week's 7 daily differences, the real-time daily mean less the day-ahead daily mean, on the latest 7 days the grid's trader table holds both (it reads the operator's current price tables only). The group \"Day-ahead minus real time, by hub\" takes the other order and the days its own rows hold in the 7 calendar days, so its 7-day avg is this figure with its sign turned only when the two hold the same 7 days.", "data-week-sign": "1" } : WEEK_HEAD_TITLES[k] ? { title: WEEK_HEAD_TITLES[k], "data-week-peak": k } : {})}>{n}, week</th>)}
               <th className="pr-3 text-right font-normal">Largest RT minus DA</th>
               <th className="pr-3 text-right font-normal" data-week-head="hours50" title="The week's hours in which the hour's real-time price ran more than 50 USD/MWh above its day-ahead price. A 15-minute market's hour is the mean of its four 15-minute prices, so a 15-minute spike the hour's mean hides is not counted.">Hours RT over DA + 50</th>
               {/* session 10209 (docs/reviews/trader-model-audit-2026-11-26.md, finding 4): what the two heads measure */}
