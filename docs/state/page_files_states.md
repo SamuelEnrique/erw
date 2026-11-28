@@ -30,7 +30,7 @@ Puerto Rico has no file: of the tables the page reads, only the generation table
 | `generation.hourly`, `.hourly_reason` | | always `null`, and why: no public source gives a state's generation by the hour |
 | `retail.months`, `.sales_mwh.<sector>`, `.price_usd_per_mwh.<sector>`, `.revenue_usd.<sector>` | MWh, USD per MWh, USD | sectors `residential`, `commercial`, `industrial`, `transportation`, `all`; a month since January 2001 |
 | `retail.years`, `.annual_sales_mwh`, `.annual_revenue_usd` | MWh, USD | whole years |
-| `retail.last12.by_sector.<sector>` | | `sales_mwh`, `revenue_usd`, `price_usd_per_mwh` (revenue over sales) for the newest twelve months |
+| `retail.last12.by_sector.<sector>` | | `sales_mwh`, `revenue_usd`, `price_usd_per_mwh` (revenue over sales) for the newest twelve months with sales in any of the page's sectors (`retail.last12.from` and `to`; `retail.vintage` is the later of the sales' and the prices' newest months) |
 | `retail.customers` | count | `month` and `by_sector` for the newest month |
 | `plants.capacity_by_technology.<group>` | MW, MWh | `nameplate_mw`, `net_summer_mw`, `generators` (and `energy_mwh` for storage) of the operating generators |
 | `plants.capacity_total_mw`, `.plants` | MW, count | the sum and the number of plants |
