@@ -1,0 +1,26 @@
+What a battery earns, the default case, from C:\Users\lossa\Documents\erw-c770-s\site\public\battery\erw_2026_battery_dispatch.csv
+months 2023-11 to 2026-10; the last twelve 2025-11 to 2026-10
+figure | key | replication | the page | difference | inside the tolerance
+last twelve months, all streams, USD per kW | bs|l12_kw:total | 80.4016 | 80.4 | +0.0016 | yes
+last twelve months, total, USD for 100 MW | bs|l12:total | 8,040,161 | 8,040,161 | +0.0000 | yes
+last twelve months, energy, USD for 100 MW | bs|l12:energy | 5,351,033 | 5,351,033 | +0.0000 | yes
+last twelve months, ancillary services, USD for 100 MW | bs|l12:ancillary | 2,689,128 | 2,689,128 | +0.0000 | yes
+last twelve months, Regulation Up, USD for 100 MW | bs|l12:regup | 648,994 | 648,994 | +0.0000 | yes
+last twelve months, Regulation Down, USD for 100 MW | bs|l12:regdn | 998,020 | 998,020 | +0.0000 | yes
+last twelve months, Responsive Reserve, USD for 100 MW | bs|l12:rrs | 382,598 | 382,598 | +0.0000 | yes
+last twelve months, ECRS, USD for 100 MW | bs|l12:ecrs | 200,672 | 200,672 | +0.0000 | yes
+last twelve months, Non-Spin, USD for 100 MW | bs|l12:nspin | 458,845 | 458,845 | +0.0000 | yes
+share from ancillary services, percent | bs|l12_share:ancillary | 33 | 33 | +0.0000 | yes
+annual debt payments, USD | scenario A's debt payment | 2,261,119 | 2,261,119 | +0.0000 | yes
+debt coverage, last twelve months, times | bs|cover | 2.5829 | 2.58 | +0.0029 | yes
+scenario A, NPV at the hurdle rate, USD per kW | scenario A's NPV | -704.2326 | -704.23 | -0.0026 | yes
+scenario A, IRR, percent a year | scenario A's IRR | -9.2617 | -9.3 | +0.0383 | yes
+scenario A, breakeven toll, USD per kW-month | scenario A's breakeven toll | 4.1887 | 4.19 | -0.0013 | yes
+scenario A, merchant tail, years | scenario A's merchant tail | 0 | 0 | +0.0000 | yes
+a bad month, USD for 100 MW | bs|p10_36 | 475,477 | 475,477 | +0.0000 | yes
+months held of the 36 | bs|n36 | 36 | 36 | +0.0000 | yes
+calendar year 2024, energy, USD per kW | bs|year:2024:energy | 62.6965 | 62.7 | -0.0035 | yes
+calendar year 2024, ancillary services, USD per kW | bs|year:2024:ancillary | 84.9783 | 84.98 | -0.0017 | yes
+calendar year 2025, energy, USD per kW | bs|year:2025:energy | 57.3891 | 57.39 | -0.0009 | yes
+calendar year 2025, ancillary services, USD per kW | bs|year:2025:ancillary | 30.0505 | 30.05 | +0.0005 | yes
+22 of 22 inside the tolerance; not replicated here: The figures that need months before November 2023 (the last three full years, every year held, the column without February 2021, the stress days, the sensitivity chart) are not in the public file: check-values.mjs recomputes them from battery_stack_monthly.
