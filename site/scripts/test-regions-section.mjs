@@ -176,6 +176,12 @@ ok((er.match(/class="px-2 py-1 min-w-44 sm:min-w-0" data-sr-wide="1"/g) ?? []).l
   const bad = lists.filter((l) => { const rows = l.body.split("<tr").slice(1); return !rows.length || rows.some((r) => !/^[^>]*><th scope="row" class="px-2 py-1 text-left font-normal[^"]*" data-sr-row-head="1">/.test(r) || (r.match(/<th /g) ?? []).length !== 1); });
   ok(lists.length >= 8 && bad.length === 0, `every row of a place's ${lists.length} lists begins with its header cell, one a row (${bad.map((l) => l.mark).join(", ")})`);
   ok(/<th scope="row" class="px-2 py-1 text-left font-normal" data-sr-row-head="1">ERCOT Hub Average<\/th>/.test(er), "a hub's name is the header of its row of prices");
+  // a list's caption on a phone (seen on production at 390 px): its words, and the "source" mark at their end, are a
+  // block no wider than the frame that stays in place while the list scrolls; one in every list, the mark inside it
+  const caps = [...er.matchAll(/<caption class="pb-1 text-left text-xs font-semibold">([\s\S]*?)<\/caption>/g)].map((m) => m[1]);
+  const whole = caps.filter((c) => c.startsWith('<span class="sticky left-0 inline-block max-w-[calc(100vw-4.5rem)] sm:max-w-none" data-sr-list-caption="1">') && c.endsWith("</span>"));
+  const marks = caps.filter((c) => c.includes("data-sr-list-source=")).length;
+  ok(caps.length === lists.length && whole.length === caps.length && marks >= 1, `each of a place's ${lists.length} lists has its caption's words in a block of the frame's width on a phone, the source mark inside it (${caps.length} captions, ${whole.length} so, ${marks} with a source mark)`);
 }
 ok(tips(nyOpen).some((t) => t.startsWith("too few: fewer than 300 days")) && !/data-sr-trend="intensity_by_hour"[\s\S]{0,900}<svg/.test(nyOpen), "a trend the file holds too little of is said so, and no line is drawn");
 ok(tips(nyOpen).some((t) => t.startsWith("not held: no net generation by source is held")) && tips(nyOpen).some((t) => t === "license needed: the list is held with its tables (made-up words of the builder)"), "an empty list says why in the file's own words: the mix, and the datacenters there");

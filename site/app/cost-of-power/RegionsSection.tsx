@@ -242,12 +242,19 @@ const th = "px-2 py-1 font-normal", td = "px-2 py-1";
  *  with no place to break ("22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1"), 304 px wide, and kept in place it
  *  left 20 px of the frame for its figures (measured in the eleventh build). */
 const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block w-28 [overflow-wrap:anywhere] sm:w-auto sm:[overflow-wrap:normal]";
+/** A list's caption on a phone (seen on production at 390 px, 28 November 17:17 UTC): a caption is laid over its
+ *  table's whole width, and a list wider than its frame (the rules, 1,144 px in a frame of 324) carried the end of a
+ *  long caption, and the "source" mark at its end, 41 to 77 px past the frame: the mark could not be reached until
+ *  the list was scrolled. The caption's words are a block no wider than the frame on a phone (the screen less the
+ *  page's and the panel's margins, 66 px at 390 px; 72 are kept), so they wrap inside it, and it stays in place
+ *  while the list scrolls, as a row's name does. */
+const CAPTION = "sticky left-0 inline-block max-w-[calc(100vw-4.5rem)] sm:max-w-none";
 function Rows({ caption, head, rows, mark, about: source }: { caption: string; head: { label: string; right?: boolean; tip?: ReactNode; wide?: boolean; name?: boolean }[]; rows: { key: string; cells: ReactNode[] }[]; mark: string; about?: ReactNode }) {
   if (!rows.length) return null;
   return (
     <div className="mt-2 overflow-x-auto" role="region" aria-label={caption} tabIndex={0} data-sr-list={mark} data-sr-list-rows={rows.length}>
       <table className="w-full border-collapse text-left text-sm tabular-nums">
-        <caption className="pb-1 text-left text-xs font-semibold">{caption}{source ? <span className="ml-2 font-normal"><Tip tip={source} data={{ "sr-list-source": mark }}>source</Tip></span> : null}</caption>
+        <caption className="pb-1 text-left text-xs font-semibold"><span className={CAPTION} data-sr-list-caption="1">{caption}{source ? <span className="ml-2 font-normal"><Tip tip={source} data={{ "sr-list-source": mark }}>source</Tip></span> : null}</span></caption>
         <thead><tr className="border-b border-ink text-xs">{head.map((h) => <th key={h.label} scope="col" className={`${th} ${h.right ? "text-right" : ""}`}>{h.tip ? <Tip tip={h.tip}>{h.label}</Tip> : h.label}</th>)}</tr></thead>
         {/* a figure's cell keeps to one line, so a figure and its small trend stand side by side and the table scrolls
             inside its frame on a phone (seen at 390 px: a trend ran over the next column) */}

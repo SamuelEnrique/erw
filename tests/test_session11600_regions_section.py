@@ -191,6 +191,15 @@ class ThePhonesGaps(unittest.TestCase):
                      '{ label: "As printed", wide: true }', '{ label: "Title", wide: true }', '{ label: "Utility: opens its rule", name: true }'):
             self.assertIn(head, self.section)
 
+    def test_a_lists_caption_keeps_inside_its_frame_on_a_phone(self):
+        # seen on production at 390 px (28 November, 17:17 UTC): the rules' caption ran 77 px past a frame of 324 px
+        # and its "source" mark could not be reached until the list was scrolled
+        self.assertIn('const CAPTION = "sticky left-0 inline-block max-w-[calc(100vw-4.5rem)] sm:max-w-none";', self.section)
+        self.assertIn('<caption className="pb-1 text-left text-xs font-semibold"><span className={CAPTION} data-sr-list-caption="1">{caption}{source ? ', self.section)
+        self.assertNotIn('<caption className="pb-1 text-left text-xs font-semibold">{caption}', self.section)
+        # the frame is the screen less 66 px at 390 px (measured: 324 px); the block keeps 72 px, so it fits
+        self.assertLessEqual(390 - 4.5 * 16, 324)
+
     def test_a_column_of_several_sources_names_no_one_of_them_as_its_own(self):
         self.assertIn("export function columnSources(table: TableFile, ci: number): string[] {", self.lib)
         self.assertIn("export function publishersOf(sources: Record<string, Source> | undefined, keys: string[]): string[] {", self.lib)
