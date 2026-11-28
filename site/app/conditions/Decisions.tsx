@@ -7,7 +7,7 @@ export type ConditionsDecision = { key: string; text: string; session: string; d
 
 export const CONDITIONS_DECISIONS: ConditionsDecision[] = [
   { key: "as-published", session: "session 9000",
-    text: "Every strip is a published figure: EIA's demand and day-ahead forecast, the operators' outages, binding constraints, adders and notices. The page takes a day's peak, mean, highest hour and count, and nothing else. It makes no estimate and gives no advice.",
+    text: "Every strip is a published figure: EIA's demand and day-ahead forecast, the operators' outages, binding constraints, adders and notices. The page takes a day's peak, mean, highest hour and count, and nothing else. It makes no estimate and gives no advice. Which edition: demand is EIA's adjusted series (after EIA's own checks, with the hours it imputes where a balancing authority's value is missing or fails those checks) wherever EIA prints one, else the value as reported, and each build reads EIA's newest files, so a past day can change when EIA revises it; the forecast is as reported. The operators' outages and constraints are read again on each run for about four days after each day, then kept as read, so a later correction is not taken. CAISO's notices are its grid emergencies history and ERCOT's its news releases, each as last read.",
     def: "Published figures only.",
     source: "site/data/conditions/*.json, built by warehouse/derived/conditions_page.py (docs/methods/grid_conditions.md)." },
   { key: "available", session: "session 9000",
@@ -27,7 +27,7 @@ export const CONDITIONS_DECISIONS: ConditionsDecision[] = [
     def: "The RTO balancing area.",
     source: "generation_outages_hourly." },
   { key: "scarcity", session: "session 9000",
-    text: "The scarcity strip is ERCOT's online reserve price adder, held from June 2014 until it ended on 4 December 2025. CAISO's alerts stand in its alerts strip; the other grids publish no adder of this kind in the files read.",
+    text: "The scarcity strip is ERCOT's online reserve price adder, held from June 2014 until it ended on 4 December 2025. It ended because ERCOT changed how it prices scarcity: since 5 December 2025 ERCOT clears energy and ancillary services together in real time, and scarcity is priced through the ancillary services' own demand curves, which the page does not draw. CAISO's alerts stand in its alerts strip; the other grids publish no adder of this kind in the files read.",
     def: "ERCOT's adder.",
     source: "ercot_rtm_price_adders; scarcity_hours_by_grid." },
   { key: "first", session: "session 9000",
