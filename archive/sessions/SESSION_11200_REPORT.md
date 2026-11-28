@@ -19,8 +19,8 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 
 - Landing 1 (`eaff80f63`): chain 701's `spp_mtlf_hourly`, window2 rows 12 to 14.
 - Landing 2 (`9306ba1c3`): the old laptop's rows 135 to 143, the regions builder, five-tools 68 and 69, the per-hub pull.
-- Gate 3 (to push after 16:15 UTC): chain 780's rows 68 to 73, the regions and desk branches' later commits, v9.
-- Data requests answered: done-line 582 to 589 (chain 780); five-tools 60 to 71 (61, 65, 66 and 71 in part; 62 after 27 December; 72 waits on an allowed host); predict 17 and 21 brought forward.
+- Landing 3 (pushed 16:16 UTC, gate 3 at `803a4501f`): chain 780's rows 68 to 74 (the regions section and its fixes), the old laptop's rows 144 to 149, the regions and desk branches' later commits (requests 586 to 590, the demand screen, five years, part E's repairs, the nightly commit's rebase), v9.
+- Data requests answered: done-line 582 to 590 (chain 780); five-tools 60 to 81 (61, 65, 66 and 71 in part; 62 after 27 December; 72 waits on an allowed host); predict 17 and 21 brought forward.
 
 ## Snapshots
 
