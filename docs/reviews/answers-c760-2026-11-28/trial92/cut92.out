@@ -1,0 +1,12 @@
+ercot_all_hub_prices_history: 3131136 rows, 1440 retrieved after the cut left out
+iso_hub_prices_history_2018: 219720 rows, 0 retrieved after the cut left out
+iso_hub_prices_history: 726779 rows, 96221 retrieved after the cut left out
+iso_dam_hub_prices: 32243 rows, 528 retrieved after the cut left out
+eia_fuel_spot_prices: 27841 rows, 15 retrieved after the cut left out
+eia930_all_history: copied as it is
+eia930_forecast_error_hourly: copied as it is
+region_weather_hourly: copied as it is
+archive (the seven authorities): 1028150 lines, 1027453 before the cut, 697 after
+eia930_ba_demand_hourly: 7857862 rows; the seven authorities after the cut: 672 new hours left out, 1 values set back to their last pre-cut value, 0 changed rows whose earlier value is in an earlier month (kept as now)
+done
+exit=0
