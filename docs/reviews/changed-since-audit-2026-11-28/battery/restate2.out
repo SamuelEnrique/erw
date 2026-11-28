@@ -1,0 +1,17 @@
+default revenue per kW 80.4016
+ERCOT 4h day-ahead: last twelve 72.59; coverage 2.24
+CAISO 4h foresight: last twelve 80.12
+CAISO 4h day-ahead (months 2025-11 to 2026-10 of the file): last twelve 65.96; coverage 1.94
+contract 50 at 10: coverage 3.46; NPV for 100 MW -51.46 million
+capex 620: NPV -23.77 million; IRR 1.8
+92 percent and 2 cycles: 87.18; 1.5 cycles: 82.54
+sensitivity cycles  down -10.93 up 1.37 million (size 10.93)
+sensitivity capex   down 9.52 up -9.52 million (size 9.52)
+sensitivity fom     down 3.73 up -3.73 million (size 3.73)
+sensitivity deg     down 2.98 up -2.73 million (size 2.98)
+sensitivity life    down -2.73 up 0.87 million (size 2.73)
+sensitivity share   down -2.66 up 2.66 million (size 2.66)
+sensitivity rate    down 1.24 up -1.28 million (size 1.28)
+sensitivity rte     down none up 1.06 million (size 1.06)
+sensitivity hurdle  down 0.89 up -0.82 million (size 0.89)
+sensitivity term    down -0.78 up 0.00 million (size 0.78)

@@ -1,0 +1,81 @@
+== site/data/curtailment/free_energy.json: 35242 leaves, 218 changed, 2 added, 0 gone
+   ~ .grids.caiso.locations[0].month.hours_held 720 -> 744
+   ~ .grids.caiso.locations[0].month.mean 48.97 -> 48.94
+   ~ .grids.caiso.locations[0].year.hours_held 8736 -> 8760
+   ~ .grids.caiso.locations[0].year.mean 33.16 -> 33.2
+   ~ .grids.caiso.locations[0].heat.hours_held 8736 -> 8760
+   + .grids.caiso.locations[2].tables.rt[1] 'iso_zone_prices_history'
+   + .grids.caiso.locations[2].tables.da[1] 'iso_zone_prices_history'
+== site/data/curtailment/shares.json: 2063 leaves, 0 changed, 0 added, 0 gone
+== site/data/curtailment/where_when.json: 101719 leaves, 536 changed, 0 added, 0 gone
+   ~ .curtailment[1].vintage '2026-11-19' -> '2026-11-26'
+   ~ .curtailment[1].monthly.curtailed_solar_economic_mwh.2026-11 11111.2 -> 15319.7
+   ~ .curtailment[1].monthly.curtailed_solar_mwh.2026-11 34163.1 -> 45574.3
+   ~ .curtailment[1].monthly.curtailed_solar_redispatch_mwh.2026-11 23051.9 -> 30254.6
+   ~ .curtailment[1].monthly.curtailed_wind_economic_mwh.2026-11 48232.8 -> 128865.5
+== site/data/curtailment/worth.json: 7630 leaves, 116 changed, 0 added, 0 gone
+   ~ .grids.caiso.battery.months.2026-10.fleet.fleet_charged_mwh 1668563.5 -> 1668553.8
+   ~ .grids.caiso.battery.months.2026-10.fleet.fleet_charged_in_curtailed_hours_mwh 1644483.8 -> 1644474.1
+   ~ .grids.caiso.battery.months.2026-10.fleet.fleet_charged_pct_of_absorbable.2 969.75 -> 969.74
+   ~ .grids.caiso.battery.months.2026-10.fleet.fleet_charged_pct_of_absorbable.4 901.26 -> 901.25
+   ~ .grids.caiso.battery.months.2026-10.fleet.fleet_charged_pct_of_absorbable.8 901.26 -> 901.25
+== site/data/curtailment/ercot.json: 10005 leaves, 159 changed, 322 added, 0 gone
+   ~ .last_hour '2026-11-25T13:00:00Z' -> '2026-11-27T13:00:00Z'
+   ~ .hours_held 1399 -> 1447
+   ~ .last_day '2026-11-24' -> '2026-11-26'
+   ~ .whole_days 57 -> 59
+   ~ .days.2026-11-25.hours_held 8 -> 24
+   + .hours[1399].ts '2026-11-25T14:00:00Z'
+   + .hours[1399].local '2026-11-25 08:00'
+   + .hours[1399].wind_gen 3973.55
+== site/data/storage/places.json: 2887 leaves, 249 changed, 24 added, 24 gone
+   ~ .vintage '2026-09' -> '2026-10'
+   ~ .us.operating_mw 56120.7 -> 56772.2
+   ~ .us.operating_units 1156 -> 1168
+   ~ .us.operating_mwh 154272.4 -> 156494.1
+   ~ .us.operating_mw_with_mwh 56103.2 -> 56749.8
+   + .authorities.BANC.planned_by_year.2026.mw 172.0
+   + .authorities.BANC.planned_by_year.2026.units 1
+   + .authorities.BANC.planned_by_year.2026.under_construction_mw 172.0
+   - .authorities.PSEI.planned_by_year.2026.mw 200.0
+   - .authorities.PSEI.planned_by_year.2026.units 1
+   - .authorities.PSEI.planned_by_year.2026.under_construction_mw 200.0
+== site/data/industry.json: 140959 leaves, 1 changed, 0 added, 0 gone
+   ~ .industries.note "EIA withholds or does not estimate some cells (codes *, D,  -> "EIA prints no figure for some cells (codes * for an estimat
+== site/data/map.json: 597141 leaves, 391231 changed, 627 added, 3 gone
+   ~ .vintage '2026-09' -> '2026-10'
+   ~ .vintages.operating '2026-09' -> '2026-10'
+   ~ .vintages.planned '2026-09' -> '2026-10'
+   ~ .vintages.datacenter '2026-11-15' -> '2026-11-27'
+   ~ .source_url 'https://www.eia.gov/electricity/data/eia860m/xls/september_ -> 'https://www.eia.gov/electricity/data/eia860m/xls/october_ge
+   + .names[19102] 'Zeus Scurry BESS'
+   + .names[19103] 'Zeus Scurry Solar'
+   + .names[19104] 'Zeus Spade BESS'
+   - .statuses[18].slug 'dc-none'
+   - .statuses[18].name 'Not stated'
+   - .statuses[18].kind 3
+== site/data/map_v2.json: 296495 leaves, 211331 changed, 347 added, 0 gone
+   ~ .vintage '2026-09' -> '2026-10'
+   ~ .source_url 'https://www.eia.gov/electricity/data/eia860m/xls/september_ -> 'https://www.eia.gov/electricity/data/eia860m/xls/october_ge
+   ~ .names[269] 'Abiquiu Dam' -> 'Abes Run Solar'
+   ~ .names[270] 'Ables Springs Solar & Storage' -> 'Abiquiu Dam'
+   ~ .names[271] 'Above Grid Montour Solar LLC' -> 'Ables Springs Solar & Storage'
+   + .names[16377] 'ZPD-PT Solar Project 2017-023 LLC Hybrid'
+   + .names[16378] 'ZPD-PT Solar Project 2017-038 Hybrid LLC'
+   + .names[16379] 'ZPD-PT Solar Project 2017-044 LLC CSG'
+== site/data/queue_places.json: 1538 leaves, 0 changed, 0 added, 0 gone
+== site/data/regions/prices_map.json: 458 leaves, 158 changed, 14 added, 0 gone
+   ~ .hubs[0].day '2026-11-16' -> '2026-11-26'
+   ~ .hubs[0].day_avg 56.28 -> 43.43
+   ~ .hubs[0].day_on_peak 56.98 -> None
+   ~ .hubs[0].day_off_peak 54.89 -> 43.43
+   ~ .hubs[0].day_spread_top4_bottom4 8.96 -> 8.54
+   + .hubs[0].day_on_peak_why 'the day has no on-peak hour (a weekend or a NERC holiday)'
+   + .hubs[1].day_on_peak_why 'the day has no on-peak hour (a weekend or a NERC holiday)'
+   + .hubs[2].day_on_peak_why 'the day has no on-peak hour (a weekend or a NERC holiday)'
+== site/data/grid_network.json: 27975 leaves, 28 changed, 0 added, 0 gone
+   ~ .nodes[11].demand_mw 26418.0 -> 26697.0
+   ~ .nodes[11].demand_ts '2026-11-23T23:00:00Z' -> '2026-11-24T23:00:00Z'
+   ~ .nodes[11].intensity 158.2843 -> 169.9455
+   ~ .nodes[11].intensity_ts '2026-11-22T23:00:00Z' -> '2026-11-24T23:00:00Z'
+   ~ .nodes[18].demand_mw 53277.0 -> 58034.0

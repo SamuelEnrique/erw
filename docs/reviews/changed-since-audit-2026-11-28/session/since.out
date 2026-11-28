@@ -1,0 +1,436 @@
+== ai-energy audit e12e72324 2026-11-26T06:21: 8 commits, 6 own fixes, 2 other; 16 paths
+   644f19843 2026-11-26 Chain 720 part D (s10402): the board's own lines kept as they were (the hold on the server, the column count, a row's name as a bu
+      site/lib/tour.ts
+   667cdf474 2026-11-26 Session 10401: /forecast in check-routes and the build's file trace; its tour stop written and held in a waiting list until the fo
+      site/lib/tour.ts
+== analysis audit ff0653502 2026-11-26T03:40: 9 commits, 2 own fixes, 7 other; 34 paths
+   f5e58aa16 2026-11-27 Chain 720 part E (s10411): a hub's day-ahead price forecast as a download (/forecast/hub-price, a CSV with a Python and a Stata re
+      site/next.config.ts
+   ca54540f6 2026-11-27 Chain 720 part E (s10410): downloads of the forecast's new lines (/forecast/net for a place's net demand, wind and solar; /forecas
+      site/next.config.ts
+   8fcf85de3 2026-11-26 Session 10000 (chain 701): no price file of a grid held for a license is served (done-line request 576)
+      docs/analysis/gallery/da_rt_spread_by_hour/hub=.H.INTERNAL_HUB_iso=isone_window=30.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.H.INTERNAL_HUB_iso=isone_window=7.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.Z.CONNECTICUT_iso=isone_window=30.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.Z.CONNECTICUT_iso=isone_window=7.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.Z.MAINE_iso=isone_window=30.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.Z.MAINE_iso=isone_window=7.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.Z.NEMASSBOST_iso=isone_window=30.json, docs/analysis/gallery/da_rt_spread_by_hour/hub=.Z.NEMASSBOST_iso=isone_window=7.json ...
+   3dffafbae 2026-11-26 Chain 720 part E (s10405): /forecast draws the day's peak (each method's error of its size and how often its hour was the day's) a
+      site/next.config.ts
+   1002da9c3 2026-11-26 Session 10401: /forecast on the forecast's real files (read from window B's branch before they land): a reason's first words in a 
+      site/next.config.ts
+   644f19843 2026-11-26 Chain 720 part D (s10402): the board's own lines kept as they were (the hold on the server, the column count, a row's name as a bu
+      site/next.config.ts
+   667cdf474 2026-11-26 Session 10401: /forecast in check-routes and the build's file trace; its tour stop written and held in a waiting list until the fo
+      site/next.config.ts
+== ask audit 0be0caf53 2026-11-26T08:46: 8 commits, 1 own fixes, 7 other; 42 paths
+   0ee862ad5 2026-11-27 Session 10000 (chain 701): the ask keys follow deal_counterparties (532 to 527 companies, the daily run of 27 November)
+      warehouse/chat/eval/keys_newtables.json, warehouse/chat/eval/questions_newtables.yaml, warehouse/chat/eval/questions_newtables_live.yaml
+   4a6ac11ce 2026-11-26 Session 10000 (chain 701): the ask evaluation's keys follow the laws table of 26 November (lw02 14 in effect, lw03 2 enacted)
+      warehouse/chat/eval/keys_newtables.json, warehouse/chat/eval/questions_newtables.yaml, warehouse/chat/eval/questions_newtables_live.yaml
+   ec48c699e 2026-11-26 Session 10238: /about says the Digest covers the news since the previous issue, up to 96 hours, and how the v2 Roundup opens (smal
+      site/app/about/page.tsx
+   420770019 2026-11-26 Session 10238: /about and /subscribe give the Roundup's hour as 23:00 UTC, 4 PM Pacific in summer time and 3 PM in winter (small p
+      site/app/about/page.tsx
+   43992c658 2026-11-26 Session 10238: /about names the model that scores the news, Claude Haiku 4.5 since 12 October 2026 (small pages audit, finding 3, 
+      site/app/about/page.tsx
+   dbc0de3a4 2026-11-26 Session 10000 (chain 701, gate 6): the visitors' question set withholds the rules table's new figures (ru01 101, ru10 78)
+      warehouse/chat/eval/questions_newtables_live.yaml
+   53a928860 2026-11-26 Session 10000 (chain 701, gate 6): the ask evaluation's keys follow the large-load rules table of 26 November (ru01 101 rules, ru1
+      warehouse/chat/eval/keys_newtables.json, warehouse/chat/eval/questions_newtables.yaml
+== companies audit a2f52c11a 2026-11-26T07:28: 14 commits, 8 own fixes, 6 other; 20 paths
+   76c3235e9 2026-11-27 Session 10822: the CSP trough as /impact's seventh plant type (NREL's parabolic trough reference plant, 2010: USD 9,861 a kW, 30 y
+      site/lib/pages.ts
+   0642e6132 2026-11-26 Session 10822: the lead and menu name the biomass plant
+      site/lib/pages.ts
+   9816b41a7 2026-11-26 Session 10822: the menu's line for /impact names coal and the datacenter
+      site/lib/pages.ts
+   8bfc0cc50 2026-11-26 Session 10000 (chain 701, desk): the company pages rebuilt from the tables of 26 November (window D's data request 52)
+      site/data/companies/c/00.json, site/data/companies/c/01.json, site/data/companies/c/03.json, site/data/companies/c/04.json, site/data/companies/c/07.json, site/data/companies/c/08.json, site/data/companies/c/09.json, site/data/companies/c/0b.json ...
+   d6dc93397 2026-11-26 Session 11000: /companies: each field has a name for a screen reader (the label named the tip's button before it) and the lists re
+      site/app/companies/page.tsx
+   aad80aaba 2026-11-26 Session 11000: the Grid tool's 'same day last week' is read whole while the loads are days behind (the demand read counted nine da
+      site/lib/data.ts
+== contracts audit 8f013ad4e 2026-11-26T07:11: 5 commits, 1 own fixes, 4 other; 19 paths
+   7a4601b50 2026-11-28 Session 10000 (chain 701, desk): predict data request 19, SPP's mid-term load forecast beside its actual load
+      warehouse/supabase/live_set.yaml
+   28f93bfb0 2026-11-28 Session 10000 (chain 701, desk): predict data request 14, the sub-regions' demand of 2026 as a year table; the 90-day table refres
+      warehouse/supabase/live_set.yaml
+   065ad8fa4 2026-11-27 Session 10000 (chain 701, repair): equity_universe registered as a public table
+      warehouse/supabase/live_set.yaml
+   eac4a66f6 2026-11-27 Session 10000 (chain 701, desk): predict data request 10, wind and solar net generation by balancing authority from July 2018
+      warehouse/supabase/live_set.yaml
+== curtailment audit b71774a57 2026-11-26T04:23: 16 commits, 5 own fixes, 11 other; 36 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/curtailment/free_energy.json, site/data/curtailment/shares.json, site/data/curtailment/where_when.json, site/data/curtailment/worth.json
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      site/data/curtailment/ercot.json
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/curtailment/where_when.json
+   a8315e714 2026-11-26 Session 11000: /curtailment and /play/ev, two links in running text underlined (each was told from its sentence by color alone)
+      site/app/curtailment/page.tsx
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+   aabbcbaba 2026-11-26 Session 10212: /storage says ISO-NE's and SPP's battery series carry no charging (decision 1, the discharged hover, both charts; s
+      site/lib/decisions.ts
+   5ce00f1d3 2026-11-26 Session 10213: queues audit finding 3, words only: recent years are not mostly open (US 2021 to 2024: 29 to 49 percent open), and 
+      site/lib/decisions.ts
+   0bd098f97 2026-11-26 Session 10213: queues audit finding 1, words only: a hybrid's MW is both parts only where the file gives the second part MW (CAISO
+      site/lib/decisions.ts
+   4f3247287 2026-11-20 Session 9203: /curtailment/where-when's trend by year names the fuel it sums (its table read 'curtailment' over solar alone); test
+      site/app/curtailment/where-when/page.tsx
+== data audit a6c8bdc18 2026-11-26T08:16: 15 commits, 5 own fixes, 10 other; 28 paths
+   d35cb1f74 2026-11-28 Session 10000 (chain 701): spp_mtlf_hourly registered as a public table
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   28f93bfb0 2026-11-28 Session 10000 (chain 701, desk): predict data request 14, the sub-regions' demand of 2026 as a year table; the 90-day table refres
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   065ad8fa4 2026-11-27 Session 10000 (chain 701, repair): equity_universe registered as a public table
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   eac4a66f6 2026-11-27 Session 10000 (chain 701, desk): predict data request 10, wind and solar net generation by balancing authority from July 2018
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   7e7266370 2026-11-27 Session 10000 (chain 701, desk): predict data request 9, EIA-930 from July 2015 for every authority with the forecast
+      docs/redivis/release-v1/tables.csv
+   00fb0dc6d 2026-11-27 Session 10000 (chain 701, desk): done-line requests 578 to 580 (the newest filing in the list, joint filings, the board's held row
+      docs/redivis/release-v1/tables.csv
+   555ff2d9b 2026-11-26 Session 10000 (chain 701, part D): the license document and release list after the statements table's rewrite
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   6535c7842 2026-11-26 Session 10000 (chain 701, part D): the SEC tables' registrations, the written rule in the method note
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   a08abbecb 2026-11-26 Session 10000 (chain 701, desk): the ERW forecast's ledgers as tables (predict data requests 2 and 5)
+      docs/licenses.md, docs/redivis/release-v1/tables.csv, site/data/license_status.json, site/data/table_verdicts.json
+   aad80aaba 2026-11-26 Session 11000: the Grid tool's 'same day last week' is read whole while the loads are days behind (the demand read counted nine da
+      site/lib/data.ts
+== datacenter audit f241121f8 2026-11-26T03:37: 13 commits, 6 own fixes, 7 other; 32 paths
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+   aabbcbaba 2026-11-26 Session 10212: /storage says ISO-NE's and SPP's battery series carry no charging (decision 1, the discharged hover, both charts; s
+      site/lib/decisions.ts
+   5ce00f1d3 2026-11-26 Session 10213: queues audit finding 3, words only: recent years are not mostly open (US 2021 to 2024: 29 to 49 percent open), and 
+      site/lib/decisions.ts
+   0bd098f97 2026-11-26 Session 10213: queues audit finding 1, words only: a hybrid's MW is both parts only where the file gives the second part MW (CAISO
+      site/lib/decisions.ts
+   ad090240b 2026-11-26 Session 10210: curtailment audit finding 5, decision 11 and the where-when hover say ISO-NE's undelivered energy is held internal 
+      site/lib/decisions.ts
+== deals audit 4e7b0c343 2026-11-26T05:15: 12 commits, 6 own fixes, 6 other; 37 paths
+   553185f5e 2026-11-26 Session 10228: companies audit finding 7, words: the companies tab's source note names both sources, the deals' parties and the re
+      site/app/companies/view.tsx
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+   aabbcbaba 2026-11-26 Session 10212: /storage says ISO-NE's and SPP's battery series carry no charging (decision 1, the discharged hover, both charts; s
+      site/lib/decisions.ts
+   5ce00f1d3 2026-11-26 Session 10213: queues audit finding 3, words only: recent years are not mostly open (US 2021 to 2024: 29 to 49 percent open), and 
+      site/lib/decisions.ts
+   0bd098f97 2026-11-26 Session 10213: queues audit finding 1, words only: a hybrid's MW is both parts only where the file gives the second part MW (CAISO
+      site/lib/decisions.ts
+   ad090240b 2026-11-26 Session 10210: curtailment audit finding 5, decision 11 and the where-when hover say ISO-NE's undelivered energy is held internal 
+      site/lib/decisions.ts
+== demand audit 9c457c689 2026-11-26T04:51: 12 commits, 5 own fixes, 7 other; 32 paths
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   aabbcbaba 2026-11-26 Session 10212: /storage says ISO-NE's and SPP's battery series carry no charging (decision 1, the discharged hover, both charts; s
+      site/lib/decisions.ts
+   5ce00f1d3 2026-11-26 Session 10213: queues audit finding 3, words only: recent years are not mostly open (US 2021 to 2024: 29 to 49 percent open), and 
+      site/lib/decisions.ts
+   0bd098f97 2026-11-26 Session 10213: queues audit finding 1, words only: a hybrid's MW is both parts only where the file gives the second part MW (CAISO
+      site/lib/decisions.ts
+   ad090240b 2026-11-26 Session 10210: curtailment audit finding 5, decision 11 and the where-when hover say ISO-NE's undelivered energy is held internal 
+      site/lib/decisions.ts
+   e6ed957b4 2026-11-26 Session 10203: audit of what a datacenter pays, finding 2: All grids' all-in names what it leaves out (words only)
+      site/lib/siting.ts
+== digest audit 658f0e163 2026-11-26T08:31: 9 commits, 2 own fixes, 7 other; 24 paths
+   d35cb1f74 2026-11-28 Session 10000 (chain 701): spp_mtlf_hourly registered as a public table
+      site/data/license_status.json
+   28f93bfb0 2026-11-28 Session 10000 (chain 701, desk): predict data request 14, the sub-regions' demand of 2026 as a year table; the 90-day table refres
+      site/data/license_status.json
+   065ad8fa4 2026-11-27 Session 10000 (chain 701, repair): equity_universe registered as a public table
+      site/data/license_status.json
+   eac4a66f6 2026-11-27 Session 10000 (chain 701, desk): predict data request 10, wind and solar net generation by balancing authority from July 2018
+      site/data/license_status.json
+   555ff2d9b 2026-11-26 Session 10000 (chain 701, part D): the license document and release list after the statements table's rewrite
+      site/data/license_status.json
+   6535c7842 2026-11-26 Session 10000 (chain 701, part D): the SEC tables' registrations, the written rule in the method note
+      site/data/license_status.json
+   a08abbecb 2026-11-26 Session 10000 (chain 701, desk): the ERW forecast's ledgers as tables (predict data requests 2 and 5)
+      site/data/license_status.json
+== events audit 1af0a945b 2026-11-26T06:53: 7 commits, 5 own fixes, 2 other; 19 paths
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      warehouse/output/datacenter_facilities.csv, warehouse/output/energy_companies.csv, warehouse/output/news_index.csv, warehouse/output/news_stories.csv
+   feba50f6d 2026-11-26 Session 11000: /events, the link The whole country is underlined (it was told from its sentence by color alone)
+      site/app/events/WholeCountry.tsx
+== explore audit a29de62ef 2026-11-26T08:00: 11 commits, 4 own fixes, 7 other; 28 paths
+   9eb8fbcbc 2026-11-26 Session 11000: after the back button the fields of /prices/compare and /conditions read what the page shows (the forms keep no sta
+      site/app/prices/compare/page.tsx
+   4300340c2 2026-11-26 Session 10218: prices audit finding 6, words: a hub page says its day-ahead runs to the newest hour published
+      site/app/prices/[entity]/page.tsx
+   8e23bb7cc 2026-11-26 Session 10218: prices audit finding 4, words: a held grid on /prices and its hub page is drawn held whatever latest_prices holds
+      site/app/prices/[entity]/page.tsx, site/app/prices/page.tsx
+   111a658f8 2026-11-26 Session 10218: prices audit finding 3, words: /prices/compare says its average counts each hour once, a flat load's price
+      site/app/prices/compare/page.tsx
+   7c97c6134 2026-11-26 Session 10218: prices audit finding 1, words: /prices/compare says ERCOT's load zones are compared and counts hubs and zones apart
+      site/app/prices/compare/page.tsx
+   0631f1ed9 2026-11-26 Session 10216: map audit finding 5, words only: nothing since the inventory's month is in the units (queue and datacenters are lat
+      docs/methods/energy_projects.md
+   188639c7b 2026-11-26 Session 10216: map audit finding 3, words only: Operating holds EIA's standby and out-of-service units (the totals' hover says so)
+      docs/methods/energy_projects.md
+== grid audit fed930ae3 2026-11-26T03:50: 5 commits, 1 own fixes, 4 other; 34 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/regions/authority/aec.json, site/data/regions/authority/aeci.json, site/data/regions/authority/ava.json, site/data/regions/authority/avrn.json, site/data/regions/authority/azps.json, site/data/regions/authority/banc.json, site/data/regions/authority/bhba.json, site/data/regions/authority/bpat.json ...
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      site/data/grid_network.json
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/regions/authority/aec.json, site/data/regions/authority/aeci.json, site/data/regions/authority/ava.json, site/data/regions/authority/avrn.json, site/data/regions/authority/azps.json, site/data/regions/authority/banc.json, site/data/regions/authority/bhba.json, site/data/regions/authority/bpat.json ...
+   4c3abc767 2026-11-26 Session 11000: the Network view draws no price of NYISO or ISO-NE, held for a license (the replay of a past day printed it and dre
+      docs/methods/grid_network.md
+== home audit c8e259897 2026-11-26T08:47: 16 commits, 1 own fixes, 15 other; 36 paths
+   76c3235e9 2026-11-27 Session 10822: the CSP trough as /impact's seventh plant type (NREL's parabolic trough reference plant, 2010: USD 9,861 a kW, 30 y
+      site/lib/pages.ts
+   0642e6132 2026-11-26 Session 10822: the lead and menu name the biomass plant
+      site/lib/pages.ts
+   9816b41a7 2026-11-26 Session 10822: the menu's line for /impact names coal and the datacenter
+      site/lib/pages.ts
+   ec48c699e 2026-11-26 Session 10238: /about says the Digest covers the news since the previous issue, up to 96 hours, and how the v2 Roundup opens (smal
+      site/app/about/page.tsx
+   420770019 2026-11-26 Session 10238: /about and /subscribe give the Roundup's hour as 23:00 UTC, 4 PM Pacific in summer time and 3 PM in winter (small p
+      site/app/about/page.tsx
+   43992c658 2026-11-26 Session 10238: /about names the model that scores the news, Claude Haiku 4.5 since 12 October 2026 (small pages audit, finding 3, 
+      site/app/about/page.tsx
+   deb85405e 2026-11-26 Session 10233: /data/licenses says what of a held table is shown (its name, row count and dates, the faults register's counts) and
+      site/app/data/licenses/page.tsx
+   767fbf0b1 2026-11-26 Session 10233: /data/faults says a failing value is left out in a table the rule is applied to, and that a table held for approval
+      site/app/data/faults/page.tsx
+   82d3a4fa4 2026-11-26 Session 10233: /data's citation line says the packages write datapages.erw, the Stanford copy, and that this page cites energy_res
+      site/app/data/page.tsx
+   a04c149b3 2026-11-26 Session 10233: /data says Redivis holds the tables version 1's list marks in version 1, not yet those it marks held, and where ERC
+      site/app/data/page.tsx
+   7bf0e781a 2026-11-26 Session 10233: /data's lead says it lists the public tables of the live catalogue, where a row's retrieval time is, and that a pub
+      site/app/data/page.tsx
+   15f65f3f3 2026-11-26 Session 10228: companies audit finding 1, words: policy actions are held, the lead, the column, the Has choice and the page list s
+      site/lib/pages.ts
+   aad80aaba 2026-11-26 Session 11000: the Grid tool's 'same day last week' is read whole while the loads are days behind (the demand read counted nine da
+      site/lib/data.ts
+   644f19843 2026-11-26 Chain 720 part D (s10402): the board's own lines kept as they were (the hold on the server, the column count, a row's name as a bu
+      site/lib/tour.ts
+   667cdf474 2026-11-26 Session 10401: /forecast in check-routes and the build's file trace; its tour stop written and held in a waiting list until the fo
+      site/lib/tour.ts
+== industry audit 0952a801b 2026-11-26T06:55: 8 commits, 6 own fixes, 2 other; 15 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/industry.json
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/industry.json
+== map audit c262d51de 2026-11-26T05:18: 6 commits, 5 own fixes, 1 other; 29 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/map.json
+== play audit c2c4e7718 2026-11-26T07:33: 6 commits, 5 own fixes, 1 other; 18 paths
+   a8315e714 2026-11-26 Session 11000: /curtailment and /play/ev, two links in running text underlined (each was told from its sentence by color alone)
+      site/app/play/ev/EvGame.tsx
+== policy audit 644f18423 2026-11-26T05:41: 7 commits, 6 own fixes, 1 other; 35 paths
+   002a964cf 2026-11-26 Session 10000 (chain 701, desk): the daily policy monitor rebuilds the large-load changes table from the archive (window D's data 
+      warehouse/policy/monitor_site.py
+== prices audit 9d3b84d58 2026-11-26T05:57: 10 commits, 5 own fixes, 5 other; 22 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/regions/prices_map.json
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/regions/prices_map.json
+   4c3abc767 2026-11-26 Session 11000: the Network view draws no price of NYISO or ISO-NE, held for a license (the replay of a past day printed it and dre
+      site/app/network/Network.tsx
+   9eb8fbcbc 2026-11-26 Session 11000: after the back button the fields of /prices/compare and /conditions read what the page shows (the forms keep no sta
+      site/app/prices/compare/page.tsx
+   aad80aaba 2026-11-26 Session 11000: the Grid tool's 'same day last week' is read whole while the loads are days behind (the demand read counted nine da
+      site/lib/data.ts
+== problems audit 9d26fdfdc 2026-11-26T07:35: 12 commits, 5 own fixes, 7 other; 40 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/regions/trade/ten.json
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      warehouse/output/datacenter_facilities.csv, warehouse/output/energy_companies.csv, warehouse/output/news_index.csv, warehouse/output/news_stories.csv
+   1116413df 2026-11-27 Chain 720 part E (s10412): a second waiting problem set, a producer beside the price of oil (six questions and a worked example fr
+      docs/methods/problem_sets.md, site/lib/problems.ts
+   4d285f28d 2026-11-26 Session 10822: Pennsylvania's property rule (53 Pa.C.S. 8811: buildings taxed, equipment not real estate)
+      replication/problem_sets/country_answers.csv, replication/problem_sets/country_inputs.csv
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/regions/trade/ten.json
+   455961567 2026-11-26 Session 11000: /learn/problems keeps to a 360 px phone (a set's line of facts lets a long table name or file path break)
+      site/app/learn/problems/page.tsx
+   9ebf17a24 2026-11-26 Chain 720 part E (s10404): a waiting problem set, the ERW forecast's report card (six questions and a worked example from site/dat
+      docs/methods/problem_sets.md, site/app/learn/problems/Decisions.tsx, site/app/learn/problems/[slug]/page.tsx, site/lib/problems.ts
+== queues audit e0bdcb24e 2026-11-26T05:03: 17 commits, 5 own fixes, 12 other; 29 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/queue_places.json
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/queue_places.json
+   0631f1ed9 2026-11-26 Session 10216: map audit finding 5, words only: nothing since the inventory's month is in the units (queue and datacenters are lat
+      site/app/map/Decisions.tsx, site/app/map/ProjectMap.tsx
+   b6845e95c 2026-11-26 Session 10216: map audit finding 4, words only: the transmission layer draws every line of 230 kV and above alike, whatever HIFLD'
+      site/app/map/ProjectMap.tsx
+   188639c7b 2026-11-26 Session 10216: map audit finding 3, words only: Operating holds EIA's standby and out-of-service units (the totals' hover says so)
+      site/app/map/ProjectMap.tsx
+   2bc19f476 2026-11-26 Session 10216: map audit finding 2, words only: where a point is (a datacenter at the operator's coordinates or a city's, town's o
+      site/app/map/Decisions.tsx, site/app/map/ProjectMap.tsx
+   039848841 2026-11-26 Session 10216: map audit finding 1, words only: ERCOT's Completed follows the copy's queue vintage (a signed agreement before 17 N
+      site/app/map/ProjectMap.tsx, site/app/map/QueuesView.tsx
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+   aabbcbaba 2026-11-26 Session 10212: /storage says ISO-NE's and SPP's battery series carry no charging (decision 1, the discharged hover, both charts; s
+      site/lib/decisions.ts
+   ad090240b 2026-11-26 Session 10210: curtailment audit finding 5, decision 11 and the where-when hover say ISO-NE's undelivered energy is held internal 
+      site/lib/decisions.ts
+== reports audit 0c8d7c4dd 2026-11-26T08:24: 25 commits, 5 own fixes, 20 other; 15 paths
+   57bb98009 2026-11-27 Chain 720 part E (s10414): /equities reads the list's newest filed period (data requests 578 and 579, met by the desk's landing 19
+      site/scripts/check-values.mjs
+   1116413df 2026-11-27 Chain 720 part E (s10412): a second waiting problem set, a producer beside the price of oil (six questions and a worked example fr
+      site/scripts/check-values.mjs
+   1c329cfa6 2026-11-27 Session 10822: check-values reads a CSP trough address (Arizona, B North Dakota), floor 10
+      site/scripts/check-values.mjs
+   76c3235e9 2026-11-27 Session 10822: the CSP trough as /impact's seventh plant type (NREL's parabolic trough reference plant, 2010: USD 9,861 a kW, 30 y
+      site/scripts/check-values.mjs
+   c06b76a8f 2026-11-27 Chain 720 part E (s10410): seen in a build: the value check parses a page file once a run (parsed again for each of /forecast's 2,
+      site/scripts/check-values.mjs
+   ca54540f6 2026-11-27 Chain 720 part E (s10410): downloads of the forecast's new lines (/forecast/net for a place's net demand, wind and solar; /forecas
+      site/scripts/check-values.mjs
+   c1215d56d 2026-11-27 Chain 720 part E (s10409): /forecast draws what the forecast's files gained on 27 November: net demand with wind and solar, wind a
+      site/scripts/check-values.mjs
+   3e0eb7832 2026-11-27 Session 10822: check-values reads a coal address (Georgia, B Iowa) and a biopower address (North Dakota, B Georgia), now that the 
+      site/scripts/check-values.mjs
+   11e42bd12 2026-11-26 Session 10822: biopower as /impact's sixth plant type (EIA's AEO2020 case 13, a 50 MW biomass plant without capture; JEDI's biopow
+      site/scripts/check-values.mjs
+   36b6ba8c4 2026-11-26 Session 10822: check-values reads a fourth datacenter address (Washington's rural exemption at the state's rate, B North Carolina'
+      site/scripts/check-values.mjs
+   9ab059bc2 2026-11-26 Session 10000 (chain 701, part D): check-values reads /equities' filed figures in the page's millions
+      site/scripts/check-values.mjs
+   02246be76 2026-11-26 Session 10822: coal's capacity factor (JEDI's 0.85, coal.json) for the production taxes, and coal in the plant rules whose words r
+      site/scripts/check-values.mjs
+   fe2915ba8 2026-11-26 Chain 720 part E (s10406): /forecast draws the separate line 'with the weather known' (not a forecast: a table of its own under th
+      site/scripts/check-values.mjs
+   3dffafbae 2026-11-26 Chain 720 part E (s10405): /forecast draws the day's peak (each method's error of its size and how often its hour was the day's) a
+      site/scripts/check-values.mjs
+   9ebf17a24 2026-11-26 Chain 720 part E (s10404): a waiting problem set, the ERW forecast's report card (six questions and a worked example from site/dat
+      site/scripts/check-values.mjs
+   fff526b1e 2026-11-26 Session 10816: check-values reads a third datacenter address (Arkansas's state rate with construction against Michigan's end year)
+      site/scripts/check-values.mjs
+   b06045762 2026-11-26 Chain 720 part E (s10404): the value check passes /equities' rises written with their sign (21 of 43 figures failed it on a build 
+      site/scripts/check-values.mjs
+   abdf999f2 2026-11-26 Chain 720 part E (s10404): the value check passes /forecast's megawatts written whole (70 of tomorrow's hours failed it on a build
+      site/scripts/check-values.mjs
+   7d1ffc26b 2026-11-26 Session 10402: the equities pages in the site's three lists the desk's suite holds (check-values' pages; the server files that rea
+      site/scripts/check-values.mjs
+   bf0430170 2026-11-26 Session 10401: /forecast in the site's three lists the desk's suite holds (the pages check-values reads; the server files that rea
+      site/scripts/check-values.mjs
+== severance audit 00d262806 2026-11-26T03:56: 5 commits, 4 own fixes, 1 other; 22 paths
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      warehouse/output/datacenter_facilities.csv, warehouse/output/energy_companies.csv, warehouse/output/news_index.csv, warehouse/output/news_stories.csv
+== small-pages audit 60a86d4eb 2026-11-26T09:21: 20 commits, 16 own fixes, 4 other; 58 paths
+   76c3235e9 2026-11-27 Session 10822: the CSP trough as /impact's seventh plant type (NREL's parabolic trough reference plant, 2010: USD 9,861 a kW, 30 y
+      site/lib/pages.ts
+   0642e6132 2026-11-26 Session 10822: the lead and menu name the biomass plant
+      site/lib/pages.ts
+   9816b41a7 2026-11-26 Session 10822: the menu's line for /impact names coal and the datacenter
+      site/lib/pages.ts
+   15f65f3f3 2026-11-26 Session 10228: companies audit finding 1, words: policy actions are held, the lead, the column, the Has choice and the page list s
+      site/lib/pages.ts
+== states audit a32da6d66 2026-11-26T06:30: 10 commits, 6 own fixes, 4 other; 14 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/states/index.json
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      warehouse/output/datacenter_facilities.csv, warehouse/output/energy_companies.csv, warehouse/output/news_index.csv, warehouse/output/news_stories.csv
+   f86b669e0 2026-11-26 Session 10000 (chain 701): a state's twelve-month retail figures end at the newest month with sales
+      site/data/states/index.json, warehouse/derived/states_page.py
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/states/index.json
+== storage audit 932dd17b1 2026-11-26T05:07: 15 commits, 6 own fixes, 9 other; 28 paths
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/storage/places.json
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/storage/places.json
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   aad80aaba 2026-11-26 Session 11000: the Grid tool's 'same day last week' is read whole while the loads are days behind (the demand read counted nine da
+      site/lib/data.ts
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+   5ce00f1d3 2026-11-26 Session 10213: queues audit finding 3, words only: recent years are not mostly open (US 2021 to 2024: 29 to 49 percent open), and 
+      site/lib/decisions.ts
+   0bd098f97 2026-11-26 Session 10213: queues audit finding 1, words only: a hybrid's MW is both parts only where the file gives the second part MW (CAISO
+      site/lib/decisions.ts
+   ad090240b 2026-11-26 Session 10210: curtailment audit finding 5, decision 11 and the where-when hover say ISO-NE's undelivered energy is held internal 
+      site/lib/decisions.ts
+== supply audit bb517930e 2026-11-26T06:29: 13 commits, 9 own fixes, 4 other; 17 paths
+   04cfbe935 2026-11-26 Session 10000 (chain 701, gate 7): the old laptop's rows 76, 77, 89, 90, 91 node tests guarded; row 119's join day from the one co
+      site/lib/supply.ts
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+== tracker audit ebb53bc7a 2026-11-26T04:29: 13 commits, 6 own fixes, 7 other; 32 paths
+   f819cf539 2026-11-26 Session 10215: deals audit finding 3, words only: the AI view's dollar sums by buyer, grid and quarter add every kind and stage of
+      site/lib/decisions.ts
+   cc0c32314 2026-11-26 Session 10215: deals audit finding 2, words only: decision 13 says the companies tab, not held, shows the held deals' parties with
+      site/lib/decisions.ts
+   46961e819 2026-11-26 Session 10214: /demand says EIA's Adjusted demand holds EIA's own estimates, MISO's 2025 peak among them (audit finding 1, words o
+      site/lib/decisions.ts
+   aabbcbaba 2026-11-26 Session 10212: /storage says ISO-NE's and SPP's battery series carry no charging (decision 1, the discharged hover, both charts; s
+      site/lib/decisions.ts
+   5ce00f1d3 2026-11-26 Session 10213: queues audit finding 3, words only: recent years are not mostly open (US 2021 to 2024: 29 to 49 percent open), and 
+      site/lib/decisions.ts
+   0bd098f97 2026-11-26 Session 10213: queues audit finding 1, words only: a hybrid's MW is both parts only where the file gives the second part MW (CAISO
+      site/lib/decisions.ts
+   ad090240b 2026-11-26 Session 10210: curtailment audit finding 5, decision 11 and the where-when hover say ISO-NE's undelivered energy is held internal 
+      site/lib/decisions.ts
+== trader audit 98c1c6a31 2026-11-26T04:41: 28 commits, 5 own fixes, 23 other; 20 paths
+   7a4601b50 2026-11-28 Session 10000 (chain 701, desk): predict data request 19, SPP's mid-term load forecast beside its actual load
+      warehouse/supabase/live_set.yaml
+   28f93bfb0 2026-11-28 Session 10000 (chain 701, desk): predict data request 14, the sub-regions' demand of 2026 as a year table; the 90-day table refres
+      warehouse/supabase/live_set.yaml
+   065ad8fa4 2026-11-27 Session 10000 (chain 701, repair): equity_universe registered as a public table
+      warehouse/supabase/live_set.yaml
+   15511cb2e 2026-11-27 Page files 2026-11-27 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/board.json
+   830eec3c6 2026-11-27 Daily prices 2026-11-27: ok: ercot caiso nyiso spp isone eia930_emissions caiso_fuel_supply carbon_intensity caiso_join grid_netwo
+      site/data/board.json
+   eac4a66f6 2026-11-27 Session 10000 (chain 701, desk): predict data request 10, wind and solar net generation by balancing authority from July 2018
+      warehouse/supabase/live_set.yaml
+   f5e58aa16 2026-11-27 Chain 720 part E (s10411): a hub's day-ahead price forecast as a download (/forecast/hub-price, a CSV with a Python and a Stata re
+      site/next.config.ts
+   ca54540f6 2026-11-27 Chain 720 part E (s10410): downloads of the forecast's new lines (/forecast/net for a place's net demand, wind and solar; /forecas
+      site/next.config.ts
+   00fb0dc6d 2026-11-27 Session 10000 (chain 701, desk): done-line requests 578 to 580 (the newest filing in the list, joint filings, the board's held row
+      warehouse/derived/board_page.py
+   4be47cfef 2026-11-26 Session 10000 (chain 701, desk): the board's battery spread says it is the top-bottom spread (window D's row 14)
+      warehouse/derived/board_page.py
+   26b00d06b 2026-11-26 Page files 2026-11-26 (the data machine's daily run), replayed on main by session 10000 (chain 701)
+      site/data/board.json
+   3dffafbae 2026-11-26 Chain 720 part E (s10405): /forecast draws the day's peak (each method's error of its size and how often its hour was the day's) a
+      site/next.config.ts
+   dbe485405 2026-11-26 Session 10000 (chain 701, desk): what gate 3's suite asked of this window's work
+      warehouse/derived/board_page.py
+   10b1890bf 2026-11-26 Session 10000 (chain 701, desk): no held grid's figure in the public board file (data requests 12 and 13 of the board audit)
+      site/data/board.json, warehouse/derived/board_page.py
+   1002da9c3 2026-11-26 Session 10401: /forecast on the forecast's real files (read from window B's branch before they land): a reason's first words in a 
+      site/next.config.ts
+   644f19843 2026-11-26 Chain 720 part D (s10402): the board's own lines kept as they were (the hold on the server, the column count, a row's name as a bu
+      site/app/board/page.tsx, site/app/board/rows/route.ts, site/components/board/BoardView.tsx, site/next.config.ts
+   8ebef3d7a 2026-11-26 Session 10000 (chain 701, desk): weather_forecast_issued_hourly, every NWS forecast issue kept (window B's data request 4)
+      warehouse/supabase/live_set.yaml
+   e46bc9da7 2026-11-26 Session 10402: chain 720 part D, energy equities: the group on the price board (the contract's rows in the board's own form, after
+      site/app/board/page.tsx, site/app/board/rows/route.ts, site/components/board/BoardView.tsx, site/components/board/Workbench.tsx, site/lib/board.ts
+   8fb73f0a3 2026-11-26 Session 10206: audit of the price board, finding 5: the battery spread is the top-bottom convention, in either order and before lo
+      docs/methods/price_board.md
+   2990df68e 2026-11-26 Session 10206: audit of the price board, finding 4: the headline strip's lowest and highest grid mark an old day stale, as the clo
+      docs/methods/price_board.md, site/components/board/BoardView.tsx
+   b7307258e 2026-11-26 Session 10206: audit of the price board, finding 3: the week table's on-peak and off-peak say their block (Monday to Friday in eve
+      docs/methods/price_board.md, docs/methods/trader_view.md, site/components/board/BoardView.tsx, site/components/board/Workbench.tsx
+   44a9b08bc 2026-11-26 Session 10000 (chain 701, desk): census_cbp_construction_annual and datacenter_announced, chain 740's data requests 7 and 6
+      warehouse/supabase/live_set.yaml
+   667cdf474 2026-11-26 Session 10401: /forecast in check-routes and the build's file trace; its tour stop written and held in a waiting list until the fo
+      site/next.config.ts

@@ -19,8 +19,8 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 
 - Landing 1 (`eaff80f63`): chain 701's `spp_mtlf_hourly`, window2 rows 12 to 14.
 - Landing 2 (`9306ba1c3`): the old laptop's rows 135 to 143, the regions builder, five-tools 68 and 69, the per-hub pull.
-- Gate 3 (to push after 16:15 UTC): chain 780's rows 68 to 73, the regions and desk branches' later commits, v9.
-- Data requests answered: done-line 582 to 589 (chain 780); five-tools 60 to 71 (61, 65, 66 and 71 in part; 62 after 27 December; 72 waits on an allowed host); predict 17 and 21 brought forward.
+- Landing 3 (pushed 16:16 UTC, gate 3 at `803a4501f`): chain 780's rows 68 to 74 (the regions section and its fixes), the old laptop's rows 144 to 149, the regions and desk branches' later commits (requests 586 to 590, the demand screen, five years, part E's repairs, the nightly commit's rebase), v9.
+- Data requests answered: done-line 582 to 590 (chain 780); five-tools 60 to 81 (61, 65, 66 and 71 in part; 62 after 27 December; 72 waits on an allowed host); predict 17 and 21 brought forward.
 
 ## Snapshots
 
@@ -35,6 +35,7 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 - Four CIK numbers first written from memory into the EDGAR script; replaced by `equity_universe`'s before any request.
 - The first trial of five-tools request 63 drew the ledger's own making; rerun with the ledger set aside.
 - Gate 3's first full run failed its site build for memory while a replication ran beside it; rerun.
+- Drive C filled (1 GB free at 14:14 UTC): the SPP South pull, run with `--out-dir warehouse/output`, put its 31 GB raw capture under `warehouse/output/raw/`. A scratch back-pull died on the full disk and gate 3's second run failed 165 tests on it. The capture was gzipped in place (SHA-256 checked, 25.7 GB freed) and moved to `warehouse/raw/`; a memory note written.
 
 ## Decisions made without you
 

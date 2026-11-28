@@ -1,0 +1,7 @@
+release list: eia930_ba_wind_solar_hourly | held | held: first written on 27 November 2026 (chain 701, session 10000), after the v1 package was prepared; not on Redivis (about 1.2 GB): in v1 when the o
+release list: eia930_subba_demand_hourly_2026 | held | held: first written on 28 November 2026 (chain 701, session 10000), after the v1 package was prepared; not on Redivis (its storage full): in v1 when t
+release list: equity_fundamentals_quarterly | yes | public, and public on the public day
+release list: equity_universe | held | held: registered on 28 November 2026 (chain 701, session 10000), after the v1 package was prepared; not on Redivis (its storage full): in v1 when the 
+release list: predict_demand_forecasts | yes | public, and public on the public day
+release list: predict_price_forecasts | yes | public, and public on the public day
+release list: spp_mtlf_hourly | held | held: first written on 28 November 2026 (chain 701, session 10000), after the v1 package was prepared; not on Redivis (its storage full): in v1 when t

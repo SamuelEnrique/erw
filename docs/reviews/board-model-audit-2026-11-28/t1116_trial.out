@@ -1,0 +1,7 @@
+ok 1 the grids held on the day are the status file's: ISO-NE, MISO and NYISO
+FAIL 2 every row of ISO-NE and NYISO is license needed in place, with no figure
+   0 rows that carried figures
+ok 3 MISO stays paused and PJM licensed; no grid held leaves the file as it is
+ok 4 a close's age and the stale thresholds
+ok 5 on the file: SPP's ancillary prices of 3 October and CARB's weekly credits are stale; none of the top twelve is
+4 of 5 passed

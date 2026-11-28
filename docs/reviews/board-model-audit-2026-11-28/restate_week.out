@@ -1,0 +1,78 @@
+  ercot-hb-hubavg: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  ercot-hb-hubavg da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  ercot-hb-busavg: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  ercot-hb-busavg da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  ercot-hb-houston: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  ercot-hb-houston da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  ercot-hb-north: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  ercot-hb-north da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  ercot-hb-south: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  ercot-hb-south da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  ercot-hb-west: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  ercot-hb-west da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  caiso-th-sp15-gen-apnd: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  caiso-th-sp15-gen-apnd da_onpeak_mean_usd: the 7 values run over 9 calendar days (2026-11-19 to 2026-11-27)
+  caiso-th-zp26-gen-apnd: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  caiso-th-zp26-gen-apnd da_onpeak_mean_usd: the 7 values run over 9 calendar days (2026-11-19 to 2026-11-27)
+  caiso-th-np15-gen-apnd: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  caiso-th-np15-gen-apnd da_onpeak_mean_usd: the 7 values run over 9 calendar days (2026-11-19 to 2026-11-27)
+  spp-sppnorth-hub: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  spp-sppnorth-hub da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  spp-sppsouth-hub: the hours' last complete day-ahead day 2026-11-27, real time 2026-11-26
+  spp-sppsouth-hub da_onpeak_mean_usd: the 7 values run over 10 calendar days (2026-11-18 to 2026-11-27)
+  (22 lines of words)
+--- Part 4, the week table from the hours: 188 figures compared, 45 differ (45 of them on public rows)
+  week 30-day volatility           11 compared,    0 differ (0 public), largest gap 0.000179192 (spp-sppsouth-hub)
+  week da_mean_usd: change on the 7 before     11 compared,    0 differ (0 public), largest gap 0.000435714 (spp-sppnorth-hub)
+  week da_mean_usd: mean, to 4 decimals     11 compared,    5 differ (5 public), largest gap 0.000264286 (spp-sppnorth-hub)
+      ercot-hb-busavg: mine 29.883928571428573 file 29.884
+      caiso-th-zp26-gen-apnd: mine 38.07119047619047 file 38.0711
+      caiso-th-np15-gen-apnd: mine 54.73833333333333 file 54.7384
+      spp-sppnorth-hub: mine 29.218035714285715 file 29.2183
+  week da_mean_usd: mean, to the cent     11 compared,    0 differ (0 public), largest gap 0.000264286 (spp-sppnorth-hub)
+  week da_offpeak_mean_usd: change on the 7 before     11 compared,    3 differ (3 public), largest gap 0.878055 (caiso-th-sp15-gen-apnd)
+      caiso-th-sp15-gen-apnd: mine 2.170654761904764 file 1.2926
+      caiso-th-zp26-gen-apnd: mine 3.2206547619047683 file 2.9043
+      caiso-th-np15-gen-apnd: mine 4.476071428571437 file 5.0745
+  week da_offpeak_mean_usd: mean, to 4 decimals     11 compared,    4 differ (4 public), largest gap 2.63688 (caiso-th-sp15-gen-apnd)
+      caiso-th-sp15-gen-apnd: mine 43.719880952380954 file 41.083
+      caiso-th-zp26-gen-apnd: mine 45.606726190476195 file 43.548
+      caiso-th-np15-gen-apnd: mine 53.28166666666667 file 53.5706
+      spp-sppsouth-hub: mine 21.644464285714285 file 21.6444
+  week da_offpeak_mean_usd: mean, to the cent     11 compared,    3 differ (3 public), largest gap 2.63688 (caiso-th-sp15-gen-apnd)
+      caiso-th-sp15-gen-apnd: mine 43.719880952380954 file 41.083
+      caiso-th-zp26-gen-apnd: mine 45.606726190476195 file 43.548
+      caiso-th-np15-gen-apnd: mine 53.28166666666667 file 53.5706
+  week da_onpeak_mean_usd: change on the 7 before     11 compared,    3 differ (3 public), largest gap 3.41675 (caiso-th-np15-gen-apnd)
+      caiso-th-sp15-gen-apnd: mine -2.96401785714286 file -3.2765
+      caiso-th-zp26-gen-apnd: mine -3.044910714285713 file -2.3656
+      caiso-th-np15-gen-apnd: mine 8.699553571428574 file 12.1163
+  week da_onpeak_mean_usd: mean, to 4 decimals     11 compared,    5 differ (5 public), largest gap 2.5443 (caiso-th-zp26-gen-apnd)
+      caiso-th-sp15-gen-apnd: mine 27.054642857142856 file 29.4742
+      caiso-th-zp26-gen-apnd: mine 30.42169642857143 file 32.966
+      caiso-th-np15-gen-apnd: mine 57.223214285714285 file 58.5941
+      spp-sppnorth-hub: mine 33.27089285714286 file 33.2711
+  week da_onpeak_mean_usd: mean, to the cent     11 compared,    3 differ (3 public), largest gap 2.5443 (caiso-th-zp26-gen-apnd)
+      caiso-th-sp15-gen-apnd: mine 27.054642857142856 file 29.4742
+      caiso-th-zp26-gen-apnd: mine 30.42169642857143 file 32.966
+      caiso-th-np15-gen-apnd: mine 57.223214285714285 file 58.5941
+  week da_rt_spread_mean_usd: change on the 7 before      9 compared,    7 differ (7 public), largest gap 3.25975 (ercot-hb-north)
+      ercot-hb-hubavg: mine 0.5897619047619038 file -1.6915
+      ercot-hb-busavg: mine 1.029523809523809 file -1.6241
+      ercot-hb-houston: mine 0.1663095238095229 file -1.7962
+      ercot-hb-north: mine 1.4884523809523804 file -1.7713
+  week da_rt_spread_mean_usd: mean, to 4 decimals      9 compared,    8 differ (8 public), largest gap 0.000416667 (ercot-hb-south)
+      ercot-hb-hubavg: mine -4.130297619047619 file -4.13
+      ercot-hb-houston: mine -3.502261904761905 file -3.5025
+      ercot-hb-north: mine -4.069583333333334 file -4.0697
+      ercot-hb-south: mine -3.637916666666667 file -3.6375
+  week da_rt_spread_mean_usd: mean, to the cent      9 compared,    0 differ (0 public), largest gap 0.000416667 (ercot-hb-south)
+  week hours RT over DA + 50        9 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg)
+  week implied_heat_rate: change on the 7 before     11 compared,    0 differ (0 public), largest gap 0.000135955 (spp-sppsouth-hub)
+  week implied_heat_rate: mean, to 4 decimals     11 compared,    4 differ (4 public), largest gap 0.000139885 (spp-sppsouth-hub)
+      ercot-hb-hubavg: mine 9.637647649940392 file 9.6377
+      ercot-hb-houston: mine 9.280651732263012 file 9.2806
+      ercot-hb-north: mine 8.898460618043972 file 8.8984
+      spp-sppsouth-hub: mine 3.7904601146007084 file 3.7906
+  week implied_heat_rate: mean, to the cent     11 compared,    0 differ (0 public), largest gap 0.000139885 (spp-sppsouth-hub)
+  week largest RT minus DA hour      9 compared,    0 differ (0 public), largest gap 0.0071 (caiso-th-zp26-gen-apnd)

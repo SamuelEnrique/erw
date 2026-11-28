@@ -1,0 +1,14 @@
+built 2026-11-28T04:54:10Z
+caiso|dayahead|2   file 2023-12..2026-11, last month 27 of 30 days solved; the page's window ends 2026-10; months it needs not in the file: ['2023-11'] -> steps NOT offered
+caiso|dayahead|4   file 2023-12..2026-11, last month 27 of 30 days solved; the page's window ends 2026-10; months it needs not in the file: ['2023-11'] -> steps NOT offered
+caiso|dayahead|8   file 2023-12..2026-11, last month 27 of 30 days solved; the page's window ends 2026-10; months it needs not in the file: ['2023-11'] -> steps NOT offered
+caiso|foresight|2  file 2023-11..2026-10, last month 31 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+caiso|foresight|4  file 2023-11..2026-10, last month 31 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+caiso|foresight|8  file 2023-11..2026-10, last month 31 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+ercot|dayahead|2   file 2023-11..2026-10, last month 30 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+ercot|dayahead|4   file 2023-11..2026-10, last month 30 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+ercot|dayahead|8   file 2023-11..2026-10, last month 30 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+ercot|foresight|2  file 2023-11..2026-10, last month 30 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+ercot|foresight|4  file 2023-11..2026-10, last month 30 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+ercot|foresight|8  file 2023-11..2026-10, last month 30 of 31 days solved; the page's window ends 2026-10; months it needs not in the file: [] -> steps offered
+cases whose steps the page would not offer: 3

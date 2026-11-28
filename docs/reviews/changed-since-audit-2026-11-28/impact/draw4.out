@@ -1,0 +1,6 @@
+== tech=csp_trough&state=nd: 144578 characters of HTML; the field's value 0.4175
+  cf: JEDI's default for its trough plant, 0.4175 (0.417478 in its workbook's ProjectData, for the saved project's California site at 7.65 kWh a square metre a day of direct sun). The same figure in every state: where the direct sun is weaker a trough makes fewer MWh than this. It sets the MWh a production or kWh tax falls on.
+== tech=csp_trough&state=az: 131637 characters of HTML; the field's value 0.4175
+  cf: JEDI's default for its trough plant, 0.4175 (0.417478 in its workbook's ProjectData, for the saved project's California site at 7.65 kWh a square metre a day of direct sun). The same figure in every state: where the direct sun is weaker a trough makes fewer MWh than this. It sets the MWh a production or kWh tax falls on.
+== tech=coal&state=wy: 144441 characters of HTML; the field's value 0.85
+  cf: JEDI's default for its coal plant, 0.85 (its workbook's ProjectData). It sets the MWh a production or kWh tax falls on; the coal burned is not modelled.

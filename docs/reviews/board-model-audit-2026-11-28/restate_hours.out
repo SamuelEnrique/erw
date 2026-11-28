@@ -1,0 +1,36 @@
+on-peak flags: 1147840 hours read, 0 differ from the rule written again
+--- Part 2, the power rows from the hours: 267491 figures compared, 44921 differ (44921 of them on public rows)
+  bat: day's figure, to the cent  80824 compared, 7275 differ (7275 public), largest gap 0.01 (ercot-hb-west-rt-battery)
+      ercot-hb-hubavg-rt-battery: mine 90.16 file 90.17
+      ercot-hb-hubavg-rt-battery: mine 13.79 file 13.7975
+      ercot-hb-hubavg-rt-battery: mine 15.16 file 15.1525
+      ercot-hb-hubavg-rt-battery: mine 10.05 file 10.0425
+  complete days the file lacks     34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  daily mean, to 4 decimals     80824 compared, 37644 differ (37644 public), largest gap 0.00236667 (ercot-hb-busavg-rt)
+      ercot-hb-hubavg-rt: mine 22.27541666666667 file 22.2758
+      ercot-hb-hubavg-rt: mine 38.915416666666665 file 38.9153
+      ercot-hb-hubavg-rt: mine 26.06041666666667 file 26.0602
+      ercot-hb-hubavg-rt: mine 20.077916666666667 file 20.0781
+  daily mean, to the cent       80824 compared,    0 differ (0 public), largest gap 0.00236667 (ercot-hb-busavg-rt)
+  ext m: complete days             34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext m: hours                     34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext m: hours above 100           34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext m: hours above 1000          34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext m: hours above 250           34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext m: peak hour                 34 compared,    1 differ (1 public), largest gap 0.005 (ercot-hb-houston-rt)
+      ercot-hb-houston-rt: mine 223.98 file 223.985
+  ext w: complete days             34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext w: hours                     34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext w: hours above 100           34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext w: hours above 1000          34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext w: hours above 250           34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext w: peak hour                 34 compared,    1 differ (1 public), largest gap 0.005 (ercot-lz-north-rt)
+      ercot-lz-north-rt: mine 60.74 file 60.735
+  ext: day's high                  34 compared,    0 differ (0 public), largest gap 0.0043 (caiso-th-zp26-gen-apnd-da)
+  ext: day's low                   34 compared,    0 differ (0 public), largest gap 0.005 (ercot-hb-hubavg-rt)
+  ext: high's local hour           34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  ext: hours                       34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  file days not complete in hours     34 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-da)
+  less: day's figure, to the cent   7263 compared,    0 differ (0 public), largest gap 0.0047 (ercot-hb-hubavg-rt-peak-less-off)
+  off: day's figure, to the cent   9881 compared,    0 differ (0 public), largest gap 0.0044 (ercot-hb-hubavg-rt-offpeak)
+  peak: day's figure, to the cent   7263 compared,    0 differ (0 public), largest gap 0.00285 (ercot-hb-hubavg-rt-peak)

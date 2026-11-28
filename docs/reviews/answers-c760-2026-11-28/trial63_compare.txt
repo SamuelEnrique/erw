@@ -1,0 +1,4 @@
+region-cent (spp:SPPNORTH_HUB): 24 hours of 2026-11-28; trial made 2026-11-27T14:00:00Z, ledger made 2026-11-27T19:00:00Z; mean trial 27.01, mean ledger 27.01, mean absolute difference 0.00 USD/MWh
+ba-swpp (spp:SPPNORTH_HUB): 24 hours of 2026-11-28; trial made 2026-11-27T14:00:00Z, ledger made 2026-11-27T19:00:00Z; mean trial 27.02, mean ledger 27.02, mean absolute difference 0.00 USD/MWh
+region-cal (caiso:TH_SP15_GEN-APND): 24 hours of 2026-11-28; trial made 2026-11-27T14:00:00Z, ledger made 2026-11-27T19:00:00Z; mean trial 26.74, mean ledger 26.74, mean absolute difference 0.00 USD/MWh
+ba-ciso (caiso:TH_SP15_GEN-APND): 24 hours of 2026-11-28; trial made 2026-11-27T14:00:00Z, ledger made 2026-11-27T19:00:00Z; mean trial 26.92, mean ledger 26.92, mean absolute difference 0.00 USD/MWh

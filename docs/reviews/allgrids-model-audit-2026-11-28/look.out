@@ -1,0 +1,59 @@
+region-nw peak 60319 2025-11-01..2026-10-31 trend [('2024-11', 45499.0), ('2024-12', 47625.0), ('2025-01', 51954.0), ('2025-02', 54210.0), ('2025-03', 44329.0), ('2025-04', 41423.0), ('2025-05', 46152.0), ('2025-06', 54648.0), ('2025-07', 56700.0), ('2025-08', 58784.0), ('2025-09', 51848.0), ('2025-10', 41691.0), ('2025-11', 44442.0), ('2025-12', 47651.0), ('2026-01', 51139.0), ('2026-02', 48696.0), ('2026-03', 43903.0), ('2026-04', 41891.0), ('2026-05', 47790.0), ('2026-06', 55992.0), ('2026-07', 60319.0), ('2026-08', 59308.0), ('2026-09', 49015.0), ('2026-10', 44457.0)]
+   years {'years': ['2021', '2022', '2023', '2024', '2025'], 'period': '2021-01-01..2025-12-31', 'v': [59395.0, 61549.0, 62326.0, 64852.0, 64107.0]}
+   prior {'v': 58784, 'unit': 'MW', 'period': '2024-11-01..2025-10-31', 'src': 'eia930_demand', 'held': None} growth {'v': 2.6, 'unit': 'pct', 'period': '2024-11-01..2025-10-31 to 2025-11-01..2026-10-31', 'src': 'eia930_demand', 'held': None} hour {'v': '2026-07-22T00:00:00Z', 'unit': 'UTC', 'period': '2025-11-01..2026-10-31', 'src': 'eia930_demand', 'held': None}
+op-ercot peak 91075 2025-11-01..2026-10-31 trend [('2024-11', 60150.0), ('2024-12', 60232.0), ('2025-01', 77426.0), ('2025-02', 80150.0), ('2025-03', 62827.0), ('2025-04', 65585.0), ('2025-05', 78327.0), ('2025-06', 77295.0), ('2025-07', 81707.0), ('2025-08', 83597.0), ('2025-09', 79872.0), ('2025-10', 75866.0), ('2025-11', 64759.0), ('2025-12', 63114.0), ('2026-01', 75599.0), ('2026-02', 69605.0), ('2026-03', 66476.0), ('2026-04', 74692.0), ('2026-05', 77793.0), ('2026-06', 82591.0), ('2026-07', 91075.0), ('2026-08', 90741.0), ('2026-09', 86489.0), ('2026-10', 81154.0)]
+   years {'years': ['2021', '2022', '2023', '2024', '2025'], 'period': '2021-01-01..2025-12-31', 'v': [73476.0, 79830.0, 85432.0, 85544.0, 83597.0]}
+   prior {'v': 83597, 'unit': 'MW', 'period': '2024-11-01..2025-10-31', 'src': 'eia930_demand', 'held': None} growth {'v': 8.9, 'unit': 'pct', 'period': '2024-11-01..2025-10-31 to 2025-11-01..2026-10-31', 'src': 'eia930_demand', 'held': None} hour {'v': '2026-07-22T22:00:00Z', 'unit': 'UTC', 'period': '2025-11-01..2026-10-31', 'src': 'eia930_demand', 'held': None}
+region-cal peak 61700 2025-11-01..2026-10-31 trend [('2024-11', 33893.0), ('2024-12', 35555.0), ('2025-01', 34633.0), ('2025-02', 35309.0), ('2025-03', 34239.0), ('2025-04', 34223.0), ('2025-05', 44931.0), ('2025-06', 45371.0), ('2025-07', 49174.0), ('2025-08', 54517.0), ('2025-09', 52635.0), ('2025-10', 37590.0), ('2025-11', 35930.0), ('2025-12', 37064.0), ('2026-01', 35422.0), ('2026-02', 36788.0), ('2026-03', 44406.0), ('2026-04', 35349.0), ('2026-05', 40855.0), ('2026-06', 48325.0), ('2026-07', 54147.0), ('2026-08', 58549.0), ('2026-09', 61700.0), ('2026-10', 57211.0)]
+   years {'years': ['2021', '2022', '2023', '2024', '2025'], 'period': '2021-01-01..2025-12-31', 'v': [54543.0, 63622.0, 54130.0, 58612.0, 54517.0]}
+   prior {'v': 54517, 'unit': 'MW', 'period': '2024-11-01..2025-10-31', 'src': 'eia930_demand', 'held': None} growth {'v': 13.2, 'unit': 'pct', 'period': '2024-11-01..2025-10-31 to 2025-11-01..2026-10-31', 'src': 'eia930_demand', 'held': None} hour {'v': '2026-09-10T00:00:00Z', 'unit': 'UTC', 'period': '2025-11-01..2026-10-31', 'src': 'eia930_demand', 'held': None}
+op-isone negative_price_hours {'v': None, 'unit': 'hours', 'period': '2025-11-01..2026-10-31', 'src': 'curtailment', 'held': "license needed: ISO-NE's terms ask written permission (docs/licenses.md)"} | wind {'v': None, 'src': 'curtailment', 'held': 'not held: the warehouse holds curtailment for CAISO and SPP only'}
+   sources.curtailment {'table': 'iso_curtailment_monthly', 'publisher': 'CAISO; SPP', 'license': 'public', 'retrieved': '2026-11-27T15:21:41Z', 'report': 'erw:iso_curtailment_monthly', 'url': 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md', 'held': None}
+op-pjm negative_price_hours {'v': None, 'unit': 'hours', 'period': '2025-11-01..2026-10-31', 'src': 'curtailment', 'held': "license needed: PJM's terms forbid non-members to republish its data (docs/licenses.md)"} | wind {'v': None, 'src': 'curtailment', 'held': 'not held: the warehouse holds curtailment for CAISO and SPP only'}
+   sources.curtailment {'table': 'iso_curtailment_monthly', 'publisher': 'CAISO; SPP', 'license': 'public', 'retrieved': '2026-11-27T15:21:41Z', 'report': 'erw:iso_curtailment_monthly', 'url': 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md', 'held': None}
+op-ercot negative_price_hours {'v': 54, 'unit': 'hours', 'period': '2025-11-01..2026-10-31', 'src': 'ercot_prices', 'held': None} | wind {'v': None, 'src': 'curtailment', 'held': 'not held: the warehouse holds curtailment for CAISO and SPP only'}
+   sources.curtailment {'table': 'iso_curtailment_monthly', 'publisher': 'CAISO; SPP', 'license': 'public', 'retrieved': '2026-11-27T15:21:41Z', 'report': 'erw:iso_curtailment_monthly', 'url': 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md', 'held': None}
+region-mida negative_price_hours {'v': None, 'unit': 'hours', 'period': '2025-11-01..2026-10-31', 'src': 'curtailment', 'held': "license needed: PJM's terms forbid non-members to republish its data (docs/licenses.md)"} | wind {'v': None, 'src': 'curtailment', 'held': 'not held: the warehouse holds curtailment for CAISO and SPP only'}
+   sources.curtailment {'table': 'iso_curtailment_monthly', 'publisher': 'CAISO; SPP', 'license': 'public', 'retrieved': '2026-11-27T15:21:41Z', 'report': 'erw:iso_curtailment_monthly', 'url': 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md', 'held': None}
+growth of the peak, every place:
+   region-cal: 13.2 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-car: 0.2 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-cent: 6.5 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-fla: 0.2 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-mida: 1.3 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-midw: 0.7 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-ne: -2.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-nw: 2.6 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-ny: -2.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-se: 2.8 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-sw: 0.3 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-ten: -5.7 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   region-tex: 8.9 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-caiso: 13.9 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-ercot: 8.9 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-spp: 6.5 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-miso: 1.0 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-pjm: 1.3 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-nyiso: -2.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   op-isone: -2.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-aeci: -3.8 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-azps: 5.7 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-bpat: -10.2 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-cple: 0.8 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-duk: 1.9 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-fpc: 3.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-fpl: 3.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-ldwp: 18.2 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-lgee: -3.5 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-nevp: 6.1 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-pace: 4.7 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-psco: 12.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-sc: 5.2 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-sceg: 1.4 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-soco: 2.8 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-srp: 2.3 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+   ba-tva: -5.7 period 2024-11-01..2025-10-31 to 2025-11-01..2026-10-31 held None
+index ref hubs: {'region-cal': 'caiso:TH_SP15_GEN-APND', 'region-cent': 'spp:SPPNORTH_HUB', 'region-tex': 'ercot:HB_HUBAVG', 'op-caiso': 'caiso:TH_SP15_GEN-APND', 'op-ercot': 'ercot:HB_HUBAVG', 'op-spp': 'spp:SPPNORTH_HUB'}
+region-cal members: ['BANC', 'CISO', 'IID', 'LDWP', 'TIDC']
+queue keys: ['status', 'active_mw', 'active_projects', 'withdrawn_share_pct', 'median_years_to_operation', 'by_fuel'] by_fuel: [('Battery', 120941), ('Solar+Battery', 112068), ('Solar', 82731), ('Gas', 44236), ('Wind', 42625), ('Wind+Battery', 3577), ('Other', 1432), ('Hydrogen', 230), ('Oil', 162)]
+index sections: [('price', 'Price', ['Mean price', '95th percentile price', 'Hours above USD 100', 'Hours below zero', 'Hours held']), ('congestion', 'Congestion', ['Share of the price that was congestion', 'Mean congestion part of the price']), ('tightness', 'How tight the grid runs', ['Peak demand', 'Peak demand, the 12 months before', 'Growth of the peak', 'Hour of the peak', 'Alerts', 'Watches', 'Emergencies', 'Days with any notice', 'Out of service at the peak hour', 'Planning reserve margin', 'Reserve margin target']), ('queue', 'What is waiting to connect', ['Active requests', 'Active requests', 'Share withdrawn, historically', 'Median years from request to operation']), ('large_load', 'Large loads', ['Large-load rules held', 'Smallest load a rule applies to']), ('mix_carbon', 'What the power is made of and what it emits', ['Carbon intensity, mean']), ('imports', 'What it leans on its neighbours for', ['Net imports as a share of demand', 'Net imports as a share of demand, 100 highest hours']), ('spare', 'What is spare', ['Wind curtailed', 'Solar curtailed', 'Hours of negative price']), ('forecast', 'How well its demand is forecast', ["Operator's forecast error", "ERW forecast's error", 'Hours scored']), ('datacenters', 'Datacenters already there', ['Facilities held', "Facilities' stated megawatts", 'Announced projects held', "Projects' stated megawatts"])]

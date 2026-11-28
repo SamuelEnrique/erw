@@ -1,0 +1,39 @@
+rows read: 999; hubs: caiso-th-np15-gen-apnd, caiso-th-sp15-gen-apnd, caiso-th-zp26-gen-apnd, ercot-hb-busavg, ercot-hb-houston, ercot-hb-hubavg, ercot-hb-north, ercot-hb-south, ercot-hb-west
+days absent inside the span (2026-11-14,2026-11-15,2026-11-21,2026-11-22): 9 series, e.g. caiso-th-np15-gen-apnd da_onpeak_mean_usd
+days absent inside the span (2026-11-16): 36 series, e.g. caiso-th-np15-gen-apnd da_rt_spread_max_usd
+caiso-th-zp26-gen-apnd rt_mean_usd: 16 November in the board's hours (55.6262), absent from the trader table
+caiso-th-zp26-gen-apnd da_rt_spread_mean_usd: 16 November in the board's hours (8.6463), absent from the trader table
+ercot-hb-busavg rt_mean_usd: 16 November in the board's hours (36.9671), absent from the trader table
+ercot-hb-busavg da_rt_spread_mean_usd: 16 November in the board's hours (-16.0217), absent from the trader table
+ercot-hb-houston rt_mean_usd: 16 November in the board's hours (33.8167), absent from the trader table
+ercot-hb-houston da_rt_spread_mean_usd: 16 November in the board's hours (-13.3354), absent from the trader table
+ercot-hb-hubavg rt_mean_usd: 16 November in the board's hours (39.5521), absent from the trader table
+ercot-hb-hubavg da_rt_spread_mean_usd: 16 November in the board's hours (-14.5350), absent from the trader table
+ercot-hb-north rt_mean_usd: 16 November in the board's hours (33.9629), absent from the trader table
+ercot-hb-north da_rt_spread_mean_usd: 16 November in the board's hours (-19.5787), absent from the trader table
+ercot-hb-south rt_mean_usd: 16 November in the board's hours (37.1463), absent from the trader table
+ercot-hb-south da_rt_spread_mean_usd: 16 November in the board's hours (-8.4733), absent from the trader table
+ercot-hb-west rt_mean_usd: 16 November in the board's hours (53.2850), absent from the trader table
+ercot-hb-west da_rt_spread_mean_usd: 16 November in the board's hours (-16.7479), absent from the trader table
+
+(1) the trader table's daily figures against the board's hours (to the cent; heat rate to 0.0005)
+  da_mean_usd: 135 of 135 equal; largest gap 0.0009 (caiso-th-np15-gen-apnd 2026-11-26)
+  da_offpeak_mean_usd: 135 of 135 equal; largest gap 0.0021 (caiso-th-sp15-gen-apnd 2026-11-12)
+  da_onpeak_mean_usd: 90 of 90 equal; largest gap 0.0013 (caiso-th-zp26-gen-apnd 2026-11-25)
+  da_rt_spread_max_usd: 118 of 126 equal; largest gap 0.0092 (caiso-th-np15-gen-apnd 2026-11-19)
+  da_rt_spread_mean_usd: 126 of 126 equal; largest gap 0.0019 (ercot-hb-north 2026-11-20)
+  hours_rt_over_da_50: 126 of 126 equal; largest gap 0.0000 (None)
+  implied_heat_rate: 90 of 90 equal; largest gap 0.0003 (caiso-th-sp15-gen-apnd 2026-11-18)
+  rt_mean_usd: 126 of 126 equal; largest gap 0.0019 (ercot-hb-north 2026-11-20)
+
+(2) the board's week table against the trader table's rows at full precision
+  ercot-hb-hubavg: week -4.1300 (file -4.13) over 2026-11-20 to 2026-11-26; change -1.6915 (file -1.6915) on 2026-11-12 to 2026-11-19, 7 days held
+  ercot-hb-busavg: week -4.0520 (file -4.052) over 2026-11-20 to 2026-11-26; change -1.6241 (file -1.6241) on 2026-11-12 to 2026-11-19, 7 days held
+  ercot-hb-houston: week -3.5025 (file -3.5025) over 2026-11-20 to 2026-11-26; change -1.7962 (file -1.7962) on 2026-11-12 to 2026-11-19, 7 days held
+  ercot-hb-north: week -4.0697 (file -4.0697) over 2026-11-20 to 2026-11-26; change -1.7713 (file -1.7713) on 2026-11-12 to 2026-11-19, 7 days held
+  ercot-hb-south: week -3.6375 (file -3.6375) over 2026-11-20 to 2026-11-26; change -0.8183 (file -0.8183) on 2026-11-12 to 2026-11-19, 7 days held
+  ercot-hb-west: week -5.3115 (file -5.3115) over 2026-11-20 to 2026-11-26; change -2.3815 (file -2.3815) on 2026-11-12 to 2026-11-19, 7 days held
+  caiso-th-sp15-gen-apnd: week -3.2318 (file -3.2318) over 2026-11-20 to 2026-11-26; change -3.2564 (file -3.2564) on 2026-11-12 to 2026-11-19, 7 days held
+  caiso-th-zp26-gen-apnd: week -5.1176 (file -5.1176) over 2026-11-20 to 2026-11-26; change -5.7780 (file -5.778) on 2026-11-12 to 2026-11-19, 7 days held
+  caiso-th-np15-gen-apnd: week -4.9069 (file -4.9069) over 2026-11-20 to 2026-11-26; change -15.2514 (file -15.2514) on 2026-11-12 to 2026-11-19, 7 days held
+  week figures equal: 36 of 36

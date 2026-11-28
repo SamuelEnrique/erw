@@ -1,0 +1,22 @@
+== at 644f18423 built 2026-11-16T17:10:29Z
+  rules with fields: 100  rows with a name only: 0
+  utilities with fields: 80
+  laws: 27 {'passed': 3, 'introduced': 3, 'in effect': 10, 'enacted': 6, 'passed one chamber': 3, 'vetoed': 1, 'died': 1}
+  changes: 94  dates ['2026-08-18'] to ['2026-11-13']
+   retrieved {"utility_large_load_rules": "20261116T164658Z", "utility_large_load_rule_changes": "20261116T164658Z", "state_large_load_laws": "20261116T164658Z"}
+   statewide {"texas-01": {"state": "TX", "grid": "ercot"}, "xcel_plains-02": {"state": "MN", "grid": null}, "entergy-03": {"state": "LA", "grid": null}, "entergy-04": {"state": "LA", "grid": null}}
+   counts {"rules": {"in effect": 52, "approved": 21, "proposed": 25, "ordered": 1, "denied": 1}, "laws": {"in effect": 10, "enacted": 6, "passed": 3, "passed one chamber": 3, "introduced": 3, "vetoed": 1, "died": 1}, "changes": 94, "held": {"rules": 22, "changes": 4, "laws": 1}}
+== origin/main built 2026-11-26T14:56:56Z
+  rules with fields: 101  rows with a name only: 0
+  utilities with fields: 81
+  laws: 27 {'passed': 3, 'introduced': 3, 'in effect': 14, 'passed one chamber': 3, 'enacted': 2, 'vetoed': 1, 'died': 1}
+  changes: 94  dates ['2026-08-18'] to ['2026-11-13']
+   retrieved {"utility_large_load_rules": "20261126T145654Z", "utility_large_load_rule_changes": "20261126T145654Z", "state_large_load_laws": "20261126T145654Z"}
+   statewide {"texas-01": {"state": "TX", "grid": "ercot"}, "xcel_plains-02": {"state": "MN", "grid": null}, "entergy-03": {"state": "LA", "grid": null}, "entergy-04": {"state": "LA", "grid": null}}
+   counts {"rules": {"in effect": 52, "approved": 21, "proposed": 25, "ordered": 2, "denied": 1}, "laws": {"in effect": 14, "enacted": 2, "passed": 3, "passed one chamber": 3, "introduced": 3, "vetoed": 1, "died": 1}, "changes": 94, "held": {"rules": 23, "changes": 4, "laws": 1}}
+rules added: ['c701_unreached-01']
+rules gone: []
+law status moved: laws_midwest_northeast-01 enacted -> in effect MN 2025-06-15
+law status moved: laws_midwest_northeast-07 enacted -> in effect KS 2025-07-01
+law status moved: laws_midwest_northeast-14 enacted -> in effect MD 2025-06-01
+law status moved: laws_midwest_northeast-15 enacted -> in effect MD 2026-07-01

@@ -718,10 +718,25 @@ echo "pull exit=$rc"
 # stopped the rebase on that file alone (12 November 2026: chain 215's landing at 18:03 UTC, this run's commit left here).
 # When it is the one file the rebase cannot merge, it is written again from the merged metadata and the rebase goes on;
 # any other conflict stops the push as before.
+# Session 11200 (chain 760, part E): from 21 to 28 November the rebase stopped nearly every night on the other generated
+# metadata too (coverage.csv, sources.csv, the archive manifest, the Redivis record, docs/coverage.md), and a session
+# replayed the day by hand. When every unmerged file is one of those (or llms.txt), scripts/resolve_metadata.py takes each
+# table's row from the side with the later run, as those replays did, and the rebase goes on; any other conflict stops
+# the push as before.
 if [ "$rc" -ne 0 ] && [ "$(git diff --name-only --diff-filter=U)" = "package/llms.txt" ]; then
   "$PYTHON" scripts/build_llms.py > /dev/null 2>&1 && git add package/llms.txt && GIT_EDITOR=true git rebase --continue > /dev/null 2>&1
   rc=$?
   echo "the catalogue's conflict written again from the merged metadata (scripts/build_llms.py): rebase exit=$rc"
+fi
+if [ "$rc" -ne 0 ] && [ -n "$(git diff --name-only --diff-filter=U)" ] && [ -f scripts/resolve_metadata.py ]; then
+  mkdir -p runs
+  if "$PYTHON" scripts/resolve_metadata.py > runs/data_machine_resolve_metadata.out 2>&1; then
+    GIT_EDITOR=true git rebase --continue > /dev/null 2>&1
+    rc=$?
+    echo "the generated metadata's conflicts resolved row by row (scripts/resolve_metadata.py): rebase exit=$rc"
+  else
+    echo "a conflict outside the generated metadata: $(tail -1 runs/data_machine_resolve_metadata.out)"
+  fi
 fi
 if [ "$rc" -ne 0 ]; then
   git rebase --abort 2>/dev/null || true

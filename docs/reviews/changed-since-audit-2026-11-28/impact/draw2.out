@@ -1,0 +1,15 @@
+== tech=coal&state=wy: 144505 characters of HTML
+  om: JEDI's default operating and maintenance spending, in this model's 2011 dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.
+  src: EIA's case size for this technology, 650 MW (capital cost study for AEO2025, case 1).
+  src: EIA's overnight cost in this state (Cheyenne), 2023 dollars converted to 2025 by the GDP price index. Capital cost study for AEO2025, Appendix A. Excludes sales tax and financing.
+== tech=csp_trough&state=nd: 144488 characters of HTML
+  om: JEDI's default operating and maintenance spending, in this model's 2009 dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.
+  src: NREL's parabolic trough reference plant (NREL/TP-550-47605, 2010): USD 9,861 a kW net, overnight, in second-quarter 2009 dollars, converted to 2025 by the GDP price index; one national figure, no state adjustment. Exclud
+== tech=biopower&state=ga: 169861 characters of HTML
+  om: JEDI's default operating and maintenance spending, in this model's 2012 dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.
+  src: EIA's case size for this technology, 50 MW (capital cost study for AEO2020, case 13).
+  src: EIA's overnight cost in this state (Atlanta), 2019 dollars converted to 2025 by the GDP price index. Capital cost study for AEO2020, Appendix A. Excludes sales tax and financing.
+== tech=land_based_wind&state=tx: 132934 characters of HTML
+  om: JEDI's default operating and maintenance spending, in this model's 2017 dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.
+  src: EIA's case size for this technology, 200 MW (capital cost study for AEO2025, case 13).
+  src: EIA's overnight cost in this state (Houston), 2023 dollars converted to 2025 by the GDP price index. Capital cost study for AEO2025, Appendix A. Excludes sales tax and financing.

@@ -318,12 +318,15 @@ const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2,
 // trader_view.md's block, Monday to Friday in every grid (CAISO's Saturdays off-peak), not the on-peak group's CAISO
 // Monday to Saturday; the on-peak week is the latest 7 weekdays that hold one, so it can run over 9 calendar days
 const WEEK_HEAD_TITLES: Record<string, string> = {
-  da_onpeak_mean_usd: "The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off), so the 7 can run over 9 calendar days. Monday to Friday in every grid, CAISO included, where the group \"Power, on-peak and off-peak\" takes Monday to Saturday.",
+  da_onpeak_mean_usd: "The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off), so the 7 run over 9 calendar days, or 10 or more when a NERC holiday falls among them (Thanksgiving week: 18 to 27 November 2026). Monday to Friday in every grid, CAISO included, where the group \"Power, on-peak and off-peak\" takes Monday to Saturday.",
   da_offpeak_mean_usd: "The mean of the off-peak means of the latest 7 days: every hour outside the on-peak block, the whole day on weekends and NERC holidays. CAISO's Saturdays are off-peak here and on-peak in the group \"Power, on-peak and off-peak\".",
 };
 const weekWords = (k: string, end: string, ch: boolean) => k === "da_onpeak_mean_usd"
   ? `the latest 7 weekdays with an on-peak mean, to ${dateWords(end)}${ch ? "; the change is on the 7 such weekdays before" : ""}`
-  : `the 7 days to ${dateWords(end)}${ch ? "; the change is on the 7 days before" : ""}`;
+  // session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 1): the 7 days are the latest 7 the grid's trader
+  // table holds the measure on (build_week, days_of), and the change is on the 7 such days before: a day missing there
+  // stretches either over more calendar days (ERCOT's 16 November on the file of 28 November: 12 to 19 November)
+  : `the latest 7 days the grid's trader table holds this measure on, to ${dateWords(end)} (more than 7 calendar days when a day is missing there)${ch ? "; the change is on the 7 such days before, not always the 7 calendar days before" : ""}`;
 
 /** The week by hub, as the markets page had it: the week's means with their change on the week before, the largest
  *  real-time premium, the hours real time ran 50 above day-ahead, and 30-day volatility. */
@@ -336,7 +339,11 @@ function WeekTable({ file, grid, pick, onOpen, unfolded, fold }: { file: BoardFi
   const cell = (w: WeekRow, k: string) => {
     const m = w.means[k];
     if (!m) return <span className="text-xs text-muted" title="A week's mean needs the measure on all 7 days.">not held yet</span>;
-    return <span title={weekWords(k, m.end, m.ch !== null)}><span data-n={`week|${w.hub}|${k}`}>{two(m.v)}</span>{m.ch !== null ? <span className={`ml-1 text-xs ${m.ch > 0 ? "text-up" : m.ch < 0 ? "text-down" : "text-muted"}`}>{m.ch > 0 ? "+" : m.ch < 0 ? "−" : ""}{two(Math.abs(m.ch))}</span> : null}</span>;
+    // session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 3): a week whose end is past a market's 3 days
+    // is marked stale by the rule its volatility cell, the strip and the rows already follow (weekStale); the heat rate's
+    // week ended 7 days before the build on the file of 28 November, unmarked beside the spark group's stale heat rows
+    const st = weekStale(m.end, file.built);
+    return <span title={`${weekWords(k, m.end, m.ch !== null)}${st ? `. ${st}` : ""}`}><span data-n={`week|${w.hub}|${k}`}>{two(m.v)}</span>{m.ch !== null ? <span className={`ml-1 text-xs ${m.ch > 0 ? "text-up" : m.ch < 0 ? "text-down" : "text-muted"}`}>{m.ch > 0 ? "+" : m.ch < 0 ? "−" : ""}{two(Math.abs(m.ch))}</span> : null}{st ? <span className="ml-1 border border-accent px-0.5 text-xs text-accent" data-week-mean-stale={`${w.hub}|${k}`}>stale</span> : null}</span>;
   };
   return (
     <section id="week" className="scroll-mt-4" aria-label="The week, by hub" data-group="week">
@@ -355,7 +362,7 @@ function WeekTable({ file, grid, pick, onOpen, unfolded, fold }: { file: BoardFi
               <th className="pr-3 text-right font-normal">Day-ahead, latest</th>
               {/* session 7538 (the board read, row 8): "RT minus DA" is real time less day-ahead, the opposite sign of the group
                   "Day-ahead minus real time, by hub" above, whose 7-day avg is this figure with its sign turned */}
-              {WEEK_COLS.map(([k, n]) => <th key={k} className="pr-3 text-right font-normal" {...(k === "da_rt_spread_mean_usd" ? { title: "Real time less day-ahead: the mean of the week's 7 daily differences, the real-time daily mean less the day-ahead daily mean. The group \"Day-ahead minus real time, by hub\" takes the other order, so its 7-day avg is this figure with its sign turned.", "data-week-sign": "1" } : WEEK_HEAD_TITLES[k] ? { title: WEEK_HEAD_TITLES[k], "data-week-peak": k } : {})}>{n}, week</th>)}
+              {WEEK_COLS.map(([k, n]) => <th key={k} className="pr-3 text-right font-normal" {...(k === "da_rt_spread_mean_usd" ? { title: "Real time less day-ahead: the mean of the week's 7 daily differences, the real-time daily mean less the day-ahead daily mean, on the latest 7 days the grid's trader table holds both (it reads the operator's current price tables only). The group \"Day-ahead minus real time, by hub\" takes the other order and the days its own rows hold in the 7 calendar days, so its 7-day avg is this figure with its sign turned only when the two hold the same 7 days.", "data-week-sign": "1" } : WEEK_HEAD_TITLES[k] ? { title: WEEK_HEAD_TITLES[k], "data-week-peak": k } : {})}>{n}, week</th>)}
               <th className="pr-3 text-right font-normal">Largest RT minus DA</th>
               <th className="pr-3 text-right font-normal" data-week-head="hours50" title="The week's hours in which the hour's real-time price ran more than 50 USD/MWh above its day-ahead price. A 15-minute market's hour is the mean of its four 15-minute prices, so a 15-minute spike the hour's mean hides is not counted.">Hours RT over DA + 50</th>
               {/* session 10209 (docs/reviews/trader-model-audit-2026-11-26.md, finding 4): what the two heads measure */}

@@ -1,0 +1,51 @@
+constraints detailed: 307 | gaps: {}
+lists of 2026 re-ranked from the detailed set equal the page's: {'by_hours': True, 'by_cost': True}
+places ranked by the months' hour-weighted congestion mean, same order as the page's: True
+figures drawn: 245; restated: 245; equal to the file's year figure: 245; equal to the months rebuilt: 206
+   ('c-0', 'page', '33,980', 'months give', '33,979')
+   ('c-1', 'page', '330,663', 'months give', '330,664')
+   ('c-2', 'page', '206,829', 'months give', '206,828')
+   ('c-3', 'page', '34,058', 'months give', '34,056')
+   ('c-4', 'page', '275,705', 'months give', '275,704')
+   ('c-8', 'page', '74,568', 'months give', '74,569')
+   ('c-9', 'page', '34,293', 'months give', '34,292')
+   ('c-10', 'page', '38,566', 'months give', '38,567')
+   ('c-12', 'page', '100,565', 'months give', '100,563')
+   ('c-14', 'page', '37,900', 'months give', '37,899')
+   ('c-15', 'page', '180,279', 'months give', '180,278')
+   ('c-16', 'page', '93,981', 'months give', '93,984')
+   ('c-17', 'page', '44,904', 'months give', '44,906')
+   ('c-18', 'page', '80,239', 'months give', '80,238')
+   ('c-19', 'page', '18,509', 'months give', '18,510')
+   ('c-21', 'page', '75,515', 'months give', '75,514')
+   ('c-22', 'page', '5,860', 'months give', '5,859')
+   ('c-23', 'page', '87,734', 'months give', '87,735')
+   ('c-24', 'page', '18,483', 'months give', '18,482')
+   ('c-0', 'page', '330,663', 'months give', '330,664')
+   ('c-1', 'page', '275,705', 'months give', '275,704')
+   ('c-4', 'page', '206,829', 'months give', '206,828')
+   ('c-5', 'page', '180,279', 'months give', '180,278')
+   ('c-6', 'page', '168,894', 'months give', '168,895')
+   ('c-9', 'page', '101,728', 'months give', '101,727')
+   ('c-10', 'page', '100,565', 'months give', '100,563')
+   ('c-11', 'page', '93,981', 'months give', '93,984')
+   ('c-12', 'page', '88,438', 'months give', '88,437')
+   ('c-13', 'page', '87,734', 'months give', '87,735')
+   ('m-14', 'page', '239.56 USD/MWh', 'months give', '239.57 USD/MWh')
+   ('c-14', 'page', '86,483', 'months give', '86,484')
+   ('c-16', 'page', '85,333', 'months give', '85,332')
+   ('c-17', 'page', '83,320', 'months give', '83,319')
+   ('c-19', 'page', '80,239', 'months give', '80,238')
+   ('c-20', 'page', '75,515', 'months give', '75,514')
+   ('c-21', 'page', '74,568', 'months give', '74,569')
+   ('c-22', 'page', '71,722', 'months give', '71,721')
+   ('pl-spp:SPPNORTH_HUB', 'page', '34.63 USD/MWh', 'months give', '34.62 USD/MWh')
+   ('pc-caiso:DLAP_PGAE-APND', 'page', '1.44 USD/MWh', 'months give', '1.45 USD/MWh')
+held line drawn as restated: False | 1,896 constraints bound in 123,193 constraint-hours over 331 days held in 2026.
+constraint line drawn as restated: False | Bound 7,072 hours from 2024-04-03 to 2026-11-24.
+chosen spp:TMP128_29363|333 | table sum 7072 line sum 7072 hours 7072 | darkest 62 drawn: True
+place table darkest 30.54 USD/MWh drawn: True
+place year mean from its hour-by-month table 2.172 page 2.17
+caiso: first and last dates printed as UTC dates; 125 of 480 differ from the operator's own date
+spp: first and last dates printed as UTC dates; 182 of 614 differ from the operator's own date
+chosen constraint: printed 2024-04-03 to 2026-11-24 | Central 2024-04-03 to 2026-11-24

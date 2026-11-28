@@ -1,0 +1,9 @@
+coal_wy_tx a (coal, wy): capex 4297.09, cf 0.85, sales 5.39, taxable 45.6198, exempt 0, levy None; y1 property 33517302.0, sum sales 68679946.56893368
+coal_wy_tx b (coal, tx): capex 3891.8, cf 0.85, sales 8.2, taxable 45.6198, exempt 0, levy None; y1 property None, sum sales 94630492.36212
+coal_ga_ia a (coal, ga): capex 4407.62, cf 0.85, sales 7.56, taxable 45.6198, exempt 0, levy 24.712; y1 property 26903513.04368, sum sales 98808128.64926639
+coal_ga_ia b (coal, ia): capex 4398.67, cf 0.85, sales 6.94, taxable 45.6198, exempt 0, levy None; y1 property 2903940.0, sum sales 90520633.63993262
+biopower_nd_ga a (biopower, nd): capex 5148.41, cf 0.8, sales 7.09, taxable 49.764, exempt 100, levy None; y1 property 375400.0, sum sales 0.0
+biopower_nd_ga b (biopower, ga): capex 4990.97, cf 0.8, sales 7.56, taxable 49.764, exempt 0, levy 24.712; y1 property 2343400.16216, sum sales 9388409.854824001
+csp_trough_nd_az a (csp_trough, nd): capex 14353.83, cf 0.4175, sales 7.09, taxable 72.832, exempt 100, levy None; y1 property 415730.0, sum sales 0.0
+csp_trough_nd_az b (csp_trough, az): capex 14353.83, cf 0.4175, sales 8.54, taxable 72.832, exempt 0, levy None; y1 property 14353830.0, sum sales 89278709.71622398
+restated 1162 figures and defaults; 0 differ

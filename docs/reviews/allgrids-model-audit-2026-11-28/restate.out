@@ -1,0 +1,126 @@
+== 1. the default view, restated from the place files
+lead: 37 places side by side, a row a place and a column a count: 13 regions , 7 market operators and 17 balancing authorities . Each count is its publisher's own ; nothing is scored or ranked. Press a plac
+restated lead counts: 37 {'region': 13, 'operator': 7, 'ba': 17} floor 5000 2025-11-01..2026-10-31
+drawn columns: True ['price.mean_da', 'congestion.share_pct', 'tightness.peak_mw', 'queue.active_mw', 'large_load.rules_n', 'mix_carbon.intensity', 'imports.net_import_share_pct', 'spare.curtailed_wind_mwh', 'forecast.operator_mape_pct', 'datacenters.facilities_n']
+drawn rows in the index's order: True ; table rows in the index's order: True
+cells: 207 figures, 114 words, 49 blanks; differing: 0
+  region-cal | 30.27 | -9.20 | 61,700 | 228,966 | 2 | not held | 17.30 | 363,010 | 7.62 | [blank]
+  region-car | not a market | not a market | 47,222 | 38,607 | 5 | not held | 2.30 | not held | 2.27 | [blank]
+  region-cent | 34.27 | 4.90 | 57,964 | 151,152 | 14 | not held | -2.30 | 13,113,126 | 8.05 | [blank]
+  region-fla | not a market | not a market | 54,679 | 21,967 | 3 | not held | 1.00 | not held | 5.50 | [blank]
+  region-mida | [blank] | [blank] | 162,648 | 130,611 | 18 | not held | -1.10 | not held | 3.48 | [blank]
+  region-midw | paused | paused | 132,818 | 354,626 | 28 | not held | 2.80 | not held | 1.97 | [blank]
+  region-ne | [blank] | [blank] | 25,289 | 14,623 | 1 | 229.60 | 4.60 | not held | 2.80 | [blank]
+  region-nw | not a market | not a market | 60,319 | 267,988 | 12 | not held | -4.70 | not held | 5.06 | [blank]
+  region-ny | [blank] | [blank] | 31,097 | 27,119 | 7 | 261.50 | 11.50 | not held | 2.74 | [blank]
+  region-se | not a market | not a market | 47,809 | 39,746 | 2 | not held | -5.70 | not held | 1.26 | [blank]
+  region-sw | not a market | not a market | 27,416 | 88,861 | 2 | not held | -11.60 | not held | 4.52 | [blank]
+  region-ten | not a market | not a market | 33,092 | 23,485 | 1 | not held | 4.00 | not held | 2.33 | [blank]
+  region-tex | 34.57 | not held | 91,075 | 408,002 | 6 | 304.20 | 0.10 | not held | 2.08 | [blank]
+  op-caiso | 30.27 | -9.20 | 49,959 | 190,717 | 2 | 138.40 | 17.50 | 363,010 | 8.51 | [blank]
+  op-ercot | 34.57 | not held | 91,075 | 408,002 | 6 | 304.20 | 0.10 | not held | 2.08 | [blank]
+  op-spp | 34.27 | 4.90 | 57,964 | 151,152 | 14 | 408.20 | -1.20 | 13,113,126 | 8.26 | [blank]
+  op-miso | paused | paused | 121,514 | 350,125 | 26 | 435.20 | 2.50 | not held | 2.42 | [blank]
+  op-pjm | [blank] | [blank] | 162,648 | 130,611 | 18 | 336.20 | -1.10 | not held | 3.48 | [blank]
+  op-nyiso | [blank] | [blank] | 31,097 | 27,119 | 7 | 261.50 | 11.50 | not held | 2.74 | [blank]
+  op-isone | [blank] | [blank] | 25,289 | 14,623 | 1 | 229.60 | 4.60 | not held | 2.80 | [blank]
+  ba-aeci | not a market | not a market | 5,538 | not held | 0 | not held | -4.30 | not held | 1.98 | [blank]
+  ba-azps | not a market | not a market | 8,982 | 48,372 | 1 | not held | 37.30 | not held | 9.53 | [blank]
+  ba-bpat | not a market | not a market | 10,365 | 129,878 | 2 | not held | -42.70 | not held | 1.88 | [blank]
+  ba-cple | not a market | not a market | 14,329 | not held | 1 | not held | -2.10 | not held | 4.04 | [blank]
+  ba-duk | not a market | not a market | 22,348 | 24,944 | 2 | not held | -0.90 | not held | 3.04 | [blank]
+  ba-fpc | not a market | not a market | 13,012 | 5,086 | 1 | not held | 19.80 | not held | 23.77 | [blank]
+  ba-fpl | not a market | not a market | 29,959 | 15,124 | 1 | not held | -2.50 | not held | 3.17 | [blank]
+  ba-ldwp | not a market | not a market | 6,331 | 30,134 | 0 | not held | 24.90 | not held | 10.17 | [blank]
+  ba-lgee | not a market | not a market | 7,581 | 6,176 | 2 | not held | 11.70 | not held | 7.88 | [blank]
+  ba-nevp | not a market | not a market | 9,806 | 34,715 | 1 | not held | 8.60 | not held | 7.77 | [blank]
+  ba-pace | not a market | not a market | 10,173 | 32,374 | 1 | not held | -14.10 | not held | 4.98 | [blank]
+  ba-psco | not a market | not a market | 10,201 | 24,132 | 1 | not held | -2.70 | not held | 13.69 | [blank]
+  ba-sc | not a market | not a market | 5,578 | 9,578 | 2 | not held | 32.00 | not held | 3.69 | [blank]
+  ba-sceg | not a market | not a market | 5,096 | 4,086 | 0 | not held | -5.50 | not held | 4.86 | [blank]
+  ba-soco | not a market | not a market | 47,809 | 31,408 | 2 | not held | -5.40 | not held | 1.26 | [blank]
+  ba-srp | not a market | not a market | 8,987 | 10,798 | 0 | not held | -72.00 | not held | 8.73 | [blank]
+  ba-tva | not a market | not a market | 33,092 | 23,485 | 1 | not held | 4.00 | not held | 2.33 | [blank]
+
+== 2. table.json against the place files, all columns
+925 cells, 0 differ (value, reason kind, or period and source)
+
+== 3. holds
+held cells carrying a figure, a month or a year: 4
+   ('region-cal', ['price', 'hubs', 4, 'mean'], 'trend', [49.81, 40.03, 47.36])
+   ('region-cal', ['price', 'hubs', 5, 'mean'], 'trend', [44.67, 36.96, 45.43])
+   ('op-caiso', ['price', 'hubs', 4, 'mean'], 'trend', [49.81, 40.03, 47.36])
+   ('op-caiso', ['price', 'hubs', 5, 'mean'], 'trend', [44.67, 36.96, 45.43])
+  op-isone: price status "license needed: ISO-NE's terms ask writt"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None), 'iso_prices_isone': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "license needed: ISO-NE's terms ask written pe"
+  op-nyiso: price status "license needed: NYISO's terms reserve it"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None), 'iso_prices_nyiso': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "license needed: NYISO's terms reserve its dat"
+  op-miso: price status "paused: MISO's terms forbid automated ac"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None), 'iso_prices_miso': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "paused: MISO's terms forbid automated access;"
+  op-pjm: price status "license needed: PJM's terms forbid non-m"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "license needed: PJM's terms forbid non-member"
+  region-ne: price status "license needed: ISO-NE's terms ask writt"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None), 'iso_prices_isone': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "license needed: ISO-NE's terms ask written pe"
+  region-ny: price status "license needed: NYISO's terms reserve it"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None), 'iso_prices_nyiso': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "license needed: NYISO's terms reserve its dat"
+  region-midw: price status "paused: MISO's terms forbid automated ac"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None), 'iso_prices_miso': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "paused: MISO's terms forbid automated access;"
+  region-mida: price status "license needed: PJM's terms forbid non-m"; figures in price hubs 0; price sources (license, held) {'ercot_prices': ('public', None)}; datacenter list 0, facilities None; spare.negative_price_hours "license needed: PJM's terms forbid non-member"
+  table.json sources with license public whose held is not null, or internal: {'dc_facilities': ('internal', 'license needed: the site holds datacente'), 'dc_projects': ('internal', 'license needed: the site holds datacente')}
+  sources said public with no hold, whose cells are held for a license or a pause: [('region-mida', 'curtailment'), ('region-midw', 'iso_prices_miso'), ('region-midw', 'curtailment'), ('region-ne', 'iso_prices_isone'), ('region-ne', 'curtailment'), ('region-ny', 'iso_prices_nyiso'), ('region-ny', 'curtailment'), ('op-miso', 'iso_prices_miso'), ('op-miso', 'curtailment'), ('op-pjm', 'curtailment'), ('op-nyiso', 'iso_prices_nyiso'), ('op-nyiso', 'curtailment'), ('op-isone', 'iso_prices_isone'), ('op-isone', 'curtailment')]
+
+== 4. the default columns' hovers
+  price.mean_da: Day-ahead price, mean, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Sources: CAISO, SPP, ERCOT, one a place; each figure's own source is in its hover. Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=price.mean_da']
+  congestion.share_pct: Share of the price that was congestion, %. Period: 1 Nov 2025 to 31 Oct 2026. Source: erw:price_congestion_monthly; Publisher: CAISO; SPP; ERW table price_congestion_monthly; retrieved 2026-11-28 03:09 UTC. Open its source . Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=congestion.share_pct', 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md']
+  tightness.peak_mw: Peak demand, MW. Period: 1 Nov 2025 to 31 Oct 2026. Source: eia:gridmonitor/sixMonthFiles; Publisher: EIA; ERW table eia930_ba_demand_hourly; retrieved 2026-11-27 19:16 UTC. Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=tightness.peak_mw']
+  queue.active_mw: Active requests, MW. Period: 31 Dec 2025. Source: Berkeley Lab, Queued Up, 2026 edition (through 2025); Publisher: Berkeley Lab; ERW table lbnl_interconnection_queue. Open its source . Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=queue.active_mw', 'https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx']
+  large_load.rules_n: Large-load rules held. Period: as read to 20 Nov 2026. Source: 1 outlets; Publisher: US utilities, commissions and legislatures (the ERW's research pass); ERW table utility_large_load_rules; retrieved 2026-11-26 21:57 UTC. Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=large_load.rules_n']
+  mix_carbon.intensity: Carbon intensity, mean, kg CO2/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: erw:carbon_intensity;erw:carbon_intensity_caiso; Publisher: EIA (ERW's derivation, docs/methods/emissions.md); ERW table carbon_intensity_hourly; retrieved 2026-11-27 15:01 UTC. Open its source . Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=mix_carbon.intensity', 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md']
+  imports.net_import_share_pct: Net imports as a share of demand, %. Period: 1 Nov 2025 to 31 Oct 2026. Source: eia:gridmonitor/sixMonthFiles; Publisher: EIA; ERW table eia930_ba_supply_hourly; retrieved 2026-11-27 19:16 UTC. Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=imports.net_import_share_pct']
+  spare.curtailed_wind_mwh: Wind curtailed, MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: erw:iso_curtailment_monthly; Publisher: CAISO; SPP; ERW table iso_curtailment_monthly; retrieved 2026-11-27 15:21 UTC. Open its source . Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=spare.curtailed_wind_mwh', 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md']
+  forecast.operator_mape_pct: Operator's forecast error, %. Period: the 730 days to 26 Nov 2026. Source: the ERW forecast's score file, cut last_2_years (docs/methods/predict.md); Publisher: ERW (from EIA-930); ERW table site/data/predict/scores.json. Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=forecast.operator_mape_pct']
+  datacenters.facilities_n: Facilities held. Press the column's name to sort by it; again to turn the order round. | links ['/cost-of-power?view=allgrids&srsort=datacenters.facilities_n']
+  figures with a hover of their own: 6
+    ('region-cal', 'price.mean_da', 'Day-ahead price, mean, California, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: caiso:PRC_INTVL_LMP;caiso:PRC_LMP; Publisher: CAISO; ERW table iso_hub_prices_history; retrieved 2026-11-17 05:04 UTC. Open its source .')
+    ('region-cent', 'price.mean_da', 'Day-ahead price, mean, Central, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: spp:DA-LMP-SL;spp:RTBM-LMP-SL; Publisher: SPP; ERW table iso_hub_prices_history; retrieved 2026-11-17 05:04 UTC. Open its source .')
+    ('region-tex', 'price.mean_da', 'Day-ahead price, mean, Texas, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: ercot:NP4-180-ER;ercot:NP4-190-CD;ercot:NP6-785-ER;ercot:NP6-905-CD; Publisher: ERCOT; ERW table ercot_all_hub_prices_history; retrieved 2026-09-26 00:09 UTC. Open its source .')
+    ('op-caiso', 'price.mean_da', 'Day-ahead price, mean, CAISO, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: caiso:PRC_INTVL_LMP;caiso:PRC_LMP; Publisher: CAISO; ERW table iso_hub_prices_history; retrieved 2026-11-17 05:04 UTC. Open its source .')
+    ('op-ercot', 'price.mean_da', 'Day-ahead price, mean, ERCOT, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: ercot:NP4-180-ER;ercot:NP4-190-CD;ercot:NP6-785-ER;ercot:NP6-905-CD; Publisher: ERCOT; ERW table ercot_all_hub_prices_history; retrieved 2026-09-26 00:09 UTC. Open its source .')
+    ('op-spp', 'price.mean_da', 'Day-ahead price, mean, SPP, USD/MWh. Period: 1 Nov 2025 to 31 Oct 2026. Source: spp:DA-LMP-SL;spp:RTBM-LMP-SL; Publisher: SPP; ERW table iso_hub_prices_history; retrieved 2026-11-17 05:04 UTC. Open its source .')
+  the word 'UTC' in the default view's words and hovers: True
+  the word 'nominal' in the default view's words and hovers: False
+  the word 'dollars' in the default view's words and hovers: False
+  the word "each hour's" in the default view's words and hovers: False
+  the word 'real dollars' in the default view's words and hovers: False
+  the word '2026 dollars' in the default view's words and hovers: False
+  the word 'inflation' in the default view's words and hovers: False
+  the word 'local time' in the default view's words and hovers: False
+  the word 'clock' in the default view's words and hovers: False
+
+== 5. trends and years
+cells with a trend: 136 ; held (all months null): 0
+own figure agrees with its last 12 months (peak: the highest; sum: the sum; mean: inside the months): 131 true, 0 false, 5 not testable
+2025 agrees with the months of 2025: 130 true, 1 false, 5 not testable
+   FALSE ('region-nw', 'tightness.peak_mw', 60319, 24, True, 64107.0, False, 38.12668878303373, 'peak')
+trends whose whole range is under 5 percent of their mean (drawn full height by the small chart): 0 of 136
+   region-cal price.hubs.5.mean: range 20.00 percent of the mean, 3 months
+   op-caiso price.hubs.5.mean: range 20.00 percent of the mean, 3 months
+   region-cal price.hubs.4.mean: range 21.38 percent of the mean, 3 months
+   op-caiso price.hubs.4.mean: range 21.38 percent of the mean, 3 months
+   op-pjm mix_carbon.intensity: range 30.16 percent of the mean, 24 months
+   op-miso mix_carbon.intensity: range 30.85 percent of the mean, 24 months
+   region-ny mix_carbon.intensity: range 33.67 percent of the mean, 24 months
+   op-nyiso mix_carbon.intensity: range 33.67 percent of the mean, 24 months
+
+== 6. the order, restated from the download
+orders restated from the CSV equal to the page's: 25 of 25
+the default CSV's first lines:
+    # Energy Research Warehouse (ERW): "Where the next gigawatts can go", the places side by side, the rows and columns shown on /cost-of-power?view=allgrids#regions
+    # Page files built 2026-11-28T14:10:23Z; contract docs/state/page_files_siting_regions.md; method docs/methods/siting_regions.md. Each count is as its publisher printed it, or a plain arithmetic of it; nothing is scored or ranked.
+    # price.mean_da: Day-ahead price, mean, USD/MWh; 1 Nov 2025 to 31 Oct 2026
+    # congestion.share_pct: Share of the price that was congestion, %; 1 Nov 2025 to 31 Oct 2026; ERW table price_congestion_monthly
+    # tightness.peak_mw: Peak demand, MW; 1 Nov 2025 to 31 Oct 2026; ERW table eia930_ba_demand_hourly
+    # queue.active_mw: Active requests, MW; 31 Dec 2025; ERW table lbnl_interconnection_queue
+    # large_load.rules_n: Large-load rules held; as read to 20 Nov 2026; ERW table utility_large_load_rules
+    # mix_carbon.intensity: Carbon intensity, mean, kg CO2/MWh; 1 Nov 2025 to 31 Oct 2026; ERW table carbon_intensity_hourly
+    # imports.net_import_share_pct: Net imports as a share of demand, %; 1 Nov 2025 to 31 Oct 2026; ERW table eia930_ba_supply_hourly
+    # spare.curtailed_wind_mwh: Wind curtailed, MWh; 1 Nov 2025 to 31 Oct 2026; ERW table iso_curtailment_monthly
+    # forecast.operator_mape_pct: Operator's forecast error, %; the 730 days to 26 Nov 2026; ERW table site/data/predict/scores.json
+    # datacenters.facilities_n: Facilities held
+    place_id,kind,name,price.mean_da,price.mean_da.not_shown,congestion.share_pct,congestion.share_pct.not_shown,tightness.peak_mw,tightness.peak_mw.not_shown,queue.active_mw,queue.active_mw.not_shown,large_load.rules_n,large_load.rul
+    region-cal,region,California,30.27,,-9.2,,61700,,228966,,2,,,not held,17.3,,363010,,7.62,,,license needed
+    region-car,region,Carolinas,,not a market,,not a market,47222,,38607,,5,,,not held,2.3,,,not held,2.27,,,license needed
+    region-cent,region,Central,34.27,,4.9,,57964,,151152,,14,,,not held,-2.3,,13113126,,8.05,,,license needed

@@ -1,0 +1,31 @@
+means held to the hour-weighted mean of their 12 months (every hour held): 45 ; agree to the file's rounding: 38
+   DIFFERS ('region-ny', 'mix_carbon.intensity', 261.5, 261.4501, False, None, 8760)
+   DIFFERS ('region-tex', 'mix_carbon.intensity', 304.2, 304.0855, False, None, 8760)
+   DIFFERS ('op-caiso', 'mix_carbon.intensity', 138.4, 138.7693, False, None, 8760)
+   DIFFERS ('op-ercot', 'mix_carbon.intensity', 304.2, 304.0855, False, None, 8760)
+   DIFFERS ('op-miso', 'mix_carbon.intensity', 435.2, 435.3365, False, None, 8760)
+   DIFFERS ('op-pjm', 'mix_carbon.intensity', 336.2, 335.7672, False, None, 8760)
+   DIFFERS ('op-nyiso', 'mix_carbon.intensity', 261.5, 261.4501, False, None, 8760)
+examples: [('region-cal', 'price.hubs.0.mean', 30.27, 30.2658, True, 8760, 8760), ('region-cal', 'price.hubs.1.mean', 29.7, 29.7037, True, 8760, 8760), ('region-cal', 'price.hubs.2.mean', 34.11, 34.1091, True, 8760, 8760)]
+
+trends whose hover endpoints (first month, last month) are compared: 132
+  the first-to-last change and the same-month change run opposite ways (each at least 1 percent): 18
+  the first-to-last change at least twice the same-month change and at least 10 percent: 61
+   region-car imports.net_import_share_pct: 2024-11 0.09 to 2026-10 2.24: +2388.9 percent; 2025-10 0.37 to 2026-10: +505.4 percent
+   region-cal spare.curtailed_wind_mwh: 2024-11 5328.38 to 2026-10 28197.53: +429.2 percent; 2025-10 20461.16 to 2026-10: +37.8 percent
+   op-caiso spare.curtailed_wind_mwh: 2024-11 5328.38 to 2026-10 28197.53: +429.2 percent; 2025-10 20461.16 to 2026-10: +37.8 percent
+   ba-pace imports.net_import_share_pct: 2024-11 -5.65 to 2026-10 -21.18: +274.9 percent; 2025-10 -25.58 to 2026-10: -17.2 percent
+   ba-duk imports.net_import_share_pct: 2024-11 -1.18 to 2026-10 -3.27: +177.1 percent; 2025-10 -6.19 to 2026-10: -47.2 percent
+   ba-ldwp imports.net_import_share_pct: 2024-11 8.03 to 2026-10 24.57: +206.0 percent; 2025-10 13.28 to 2026-10: +85.0 percent
+   ba-srp tightness.peak_mw: 2024-11 3733.0 to 2026-10 6539.0: +75.2 percent; 2025-10 6263.0 to 2026-10: +4.4 percent
+   ba-azps tightness.peak_mw: 2024-11 3973.0 to 2026-10 6963.0: +75.3 percent; 2025-10 6127.0 to 2026-10: +13.6 percent
+   ba-nevp imports.net_import_share_pct: 2024-11 6.68 to 2026-10 2.6: -61.1 percent; 2025-10 2.6 to 2026-10: +0.0 percent
+   region-ne imports.net_import_share_pct: 2024-11 5.82 to 2026-10 -0.58: -110.0 percent; 2025-10 -1.14 to 2026-10: -49.1 percent
+   op-isone imports.net_import_share_pct: 2024-11 5.82 to 2026-10 -0.58: -110.0 percent; 2025-10 -1.14 to 2026-10: -49.1 percent
+   region-tex price.hubs.8.mean: 2024-11 22.18 to 2026-10 36.89: +66.3 percent; 2025-10 34.51 to 2026-10: +6.9 percent
+   opposite: region-cal spare.curtailed_solar_mwh: first-to-last +8.6, same month -34.6
+   opposite: region-midw imports.net_import_share_pct: first-to-last -31.8, same month +28.6
+   opposite: region-nw tightness.peak_mw: first-to-last -2.3, same month +6.6
+   opposite: region-ny imports.net_import_share_pct: first-to-last +25.1, same month -2.0
+   opposite: region-se imports.net_import_share_pct: first-to-last +26.5, same month -1.6
+   opposite: region-sw imports.net_import_share_pct: first-to-last -16.2, same month +65.0

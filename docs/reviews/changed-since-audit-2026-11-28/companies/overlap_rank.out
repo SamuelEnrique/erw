@@ -1,0 +1,135 @@
+{
+ "companies": 51,
+ "mw": 5906.7,
+ "planned_mw_all_listed": 290264.2,
+ "companies_whose_planned_becomes_zero": 29,
+ "top10_changed_places": 0,
+ "top10_left": [],
+ "top50_changed_places": 7,
+ "top50_left": [],
+ "largest": [
+  [
+   "eia-55937",
+   "Entergy Texas Inc.",
+   [
+    "eia860:66621:1A",
+    "eia860:66621:1B",
+    "eia860:66621:1C"
+   ],
+   1306.0,
+   2527.3,
+   3615.8
+  ],
+  [
+   "eia-66027",
+   "Orsted Wind Power North America LLC",
+   [
+    "eia860:65500:REVWD"
+   ],
+   715.0,
+   1639.0,
+   845.0
+  ],
+  [
+   "eia-15466",
+   "Public Service Co of Colorado",
+   [
+    "eia860:69040:ARY1"
+   ],
+   335.0,
+   2312.0,
+   8474.5
+  ],
+  [
+   "eia-67218",
+   "ATLAS SOLAR IV, LLC",
+   [
+    "eia860:69055:ALTS4"
+   ],
+   300.0,
+   300.0,
+   300.0
+  ],
+  [
+   "eia-61222",
+   "174 Power Global Corp.",
+   [
+    "eia860:63798:ATL01"
+   ],
+   300.0,
+   756.0,
+   380.0
+  ],
+  [
+   "eia-68048",
+   "IPX Power USA, LLC",
+   [
+    "eia860:68758:IPEA1"
+   ],
+   290.0,
+   3175.6,
+   3378.8
+  ],
+  [
+   "eia-67192",
+   "RWE Americas, LLC",
+   [
+    "eia860:65338:UNIS1",
+    "eia860:69579:HMWT"
+   ],
+   288.5,
+   1393.5,
+   14240.2
+  ],
+  [
+   "eia-67811",
+   "Rumble Solar, LLC",
+   [
+    "eia860:69968:RUS"
+   ],
+   250.0,
+   250.0,
+   250.0
+  ],
+  [
+   "eia-64260",
+   "Nextera Energy Resources",
+   [
+    "eia860:69879:N3884"
+   ],
+   201.6,
+   201.6,
+   493.2
+  ],
+  [
+   "eia-67160",
+   "Padua 3",
+   [
+    "eia860:68914:12343"
+   ],
+   200.0,
+   200.0,
+   200.0
+  ],
+  [
+   "eia-66726",
+   "Nimbus Wind Farm LLC",
+   [
+    "eia860:68319:NIM"
+   ],
+   183.0,
+   183.0,
+   183.0
+  ],
+  [
+   "eia-67515",
+   "Rock Creek Solar LLC",
+   [
+    "eia860:69540:RCS01"
+   ],
+   150.0,
+   150.0,
+   150.0
+  ]
+ ]
+}

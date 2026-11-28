@@ -1,0 +1,49 @@
+boards/fe3da3d22.json built 2026-11-22T15:08:18Z: 9 hubs differ
+   ercot-hb-hubavg: week -0.2845 to 2026-11-21 (change -2.4829); row 7-day 4.7199 n 7 to 2026-11-19; gap 4.4354
+   ercot-hb-busavg: week -0.131 to 2026-11-21 (change -2.1495); row 7-day 5.0815 n 7 to 2026-11-19; gap 4.9505
+   ercot-hb-houston: week -0.2274 to 2026-11-21 (change 2.2523); row 7-day 3.6683 n 7 to 2026-11-19; gap 3.4409
+   ercot-hb-north: week 0.4727 to 2026-11-21 (change -0.9462); row 7-day 5.5584 n 7 to 2026-11-19; gap 6.0311
+   ercot-hb-south: week -1.8248 to 2026-11-21 (change -7.2894); row 7-day 5.0048 n 7 to 2026-11-19; gap 3.1800
+   ercot-hb-west: week 0.4402 to 2026-11-21 (change -3.9495); row 7-day 4.6483 n 7 to 2026-11-19; gap 5.0885
+   caiso-th-sp15-gen-apnd: week -2.2666 to 2026-11-21 (change 0.1531); row 7-day 2.7256 n 6 to 2026-11-21; gap 0.4590
+   caiso-th-zp26-gen-apnd: week -1.1292 to 2026-11-21 (change 1.1186); row 7-day -0.3953 n 6 to 2026-11-19; gap -1.5245
+   caiso-th-np15-gen-apnd: week 9.6882 to 2026-11-21 (change 9.1735); row 7-day -11.3103 n 6 to 2026-11-21; gap -1.6221
+boards/fa82b644b.json built 2026-11-23T15:21:14Z: 9 hubs differ
+   ercot-hb-hubavg: week -0.3523 to 2026-11-22 (change -2.8448); row 7-day 4.7199 n 7 to 2026-11-19; gap 4.3676
+   ercot-hb-busavg: week -0.0423 to 2026-11-22 (change -2.5238); row 7-day 5.0815 n 7 to 2026-11-19; gap 5.0392
+   ercot-hb-houston: week 0.198 to 2026-11-22 (change 1.4839); row 7-day 3.6683 n 7 to 2026-11-19; gap 3.8663
+   ercot-hb-north: week 0.8046 to 2026-11-22 (change -1.864); row 7-day 5.5584 n 7 to 2026-11-19; gap 6.3630
+   ercot-hb-south: week -2.0392 to 2026-11-22 (change -4.9989); row 7-day 5.0048 n 7 to 2026-11-19; gap 2.9656
+   ercot-hb-west: week -0.3742 to 2026-11-22 (change -6.0028); row 7-day 4.6483 n 7 to 2026-11-19; gap 4.2741
+   caiso-th-sp15-gen-apnd: week -1.9934 to 2026-11-22 (change -0.8778); row 7-day 2.5283 n 6 to 2026-11-22; gap 0.5349
+   caiso-th-zp26-gen-apnd: week -1.4048 to 2026-11-22 (change 0.3026); row 7-day -0.3953 n 6 to 2026-11-19; gap -1.8001
+   caiso-th-np15-gen-apnd: week 10.5147 to 2026-11-22 (change 9.4699); row 7-day -11.7068 n 6 to 2026-11-22; gap -1.1921
+boards/809204caa.json built 2026-11-24T02:45:05Z: 9 hubs differ
+   ercot-hb-hubavg: week -0.3523 to 2026-11-22 (change -2.8448); row 7-day 4.7199 n 7 to 2026-11-19; gap 4.3676
+   ercot-hb-busavg: week -0.0423 to 2026-11-22 (change -2.5238); row 7-day 5.0815 n 7 to 2026-11-19; gap 5.0392
+   ercot-hb-houston: week 0.198 to 2026-11-22 (change 1.4839); row 7-day 3.6683 n 7 to 2026-11-19; gap 3.8663
+   ercot-hb-north: week 0.8046 to 2026-11-22 (change -1.864); row 7-day 5.5584 n 7 to 2026-11-19; gap 6.3630
+   ercot-hb-south: week -2.0392 to 2026-11-22 (change -4.9989); row 7-day 5.0048 n 7 to 2026-11-19; gap 2.9656
+   ercot-hb-west: week -0.3742 to 2026-11-22 (change -6.0028); row 7-day 4.6483 n 7 to 2026-11-19; gap 4.2741
+   caiso-th-sp15-gen-apnd: week -1.9934 to 2026-11-22 (change -0.8778); row 7-day 2.5283 n 6 to 2026-11-22; gap 0.5349
+   caiso-th-zp26-gen-apnd: week -1.4048 to 2026-11-22 (change 0.3026); row 7-day -0.3953 n 6 to 2026-11-19; gap -1.8001
+   caiso-th-np15-gen-apnd: week 10.5147 to 2026-11-22 (change 9.4699); row 7-day -11.7068 n 6 to 2026-11-22; gap -1.1921
+boards/6faffe33a.json built 2026-11-25T15:23:51Z: 7 hubs differ
+   ercot-hb-hubavg: week -2.3627 to 2026-11-24 (change -6.954); row 7-day 4.7199 n 7 to 2026-11-19; gap 2.3572
+   ercot-hb-busavg: week -2.006 to 2026-11-24 (change -6.6954); row 7-day 5.0815 n 7 to 2026-11-19; gap 3.0755
+   ercot-hb-houston: week -1.8092 to 2026-11-24 (change -2.9451); row 7-day 3.6683 n 7 to 2026-11-19; gap 1.8591
+   ercot-hb-north: week -1.3386 to 2026-11-24 (change -6.4195); row 7-day 5.5584 n 7 to 2026-11-19; gap 4.2198
+   ercot-hb-south: week -2.9849 to 2026-11-24 (change -7.8184); row 7-day 5.0048 n 7 to 2026-11-19; gap 2.0199
+   ercot-hb-west: week -3.3192 to 2026-11-24 (change -10.6346); row 7-day 4.6483 n 7 to 2026-11-19; gap 1.3291
+   caiso-th-zp26-gen-apnd: week -2.5922 to 2026-11-24 (change -2.5431); row 7-day -0.3953 n 6 to 2026-11-19; gap -2.9875
+boards/10b1890bf.json built 2026-11-26T12:37:09Z: 0 hubs differ
+boards/26b00d06b.json built 2026-11-26T20:50:32Z: 0 hubs differ
+boards/830eec3c6.json built 2026-11-27T15:44:17Z: 7 hubs differ
+   ercot-hb-hubavg: week -4.13 to 2026-11-26 (change -1.6915); row 7-day 3.6396 n 7 to 2026-11-25; gap -0.4904
+   ercot-hb-busavg: week -4.052 to 2026-11-26 (change -1.6241); row 7-day 3.479 n 7 to 2026-11-25; gap -0.5730
+   ercot-hb-houston: week -3.5025 to 2026-11-26 (change -1.7962); row 7-day 3.1231 n 7 to 2026-11-25; gap -0.3794
+   ercot-hb-north: week -4.0697 to 2026-11-26 (change -1.7713); row 7-day 3.2876 n 7 to 2026-11-25; gap -0.7821
+   ercot-hb-south: week -3.6375 to 2026-11-26 (change -0.8183); row 7-day 3.4953 n 7 to 2026-11-25; gap -0.1422
+   ercot-hb-west: week -5.3115 to 2026-11-26 (change -2.3815); row 7-day 4.6535 n 7 to 2026-11-25; gap -0.6580
+   caiso-th-zp26-gen-apnd: week -5.1176 to 2026-11-26 (change -5.778); row 7-day 4.2021 n 7 to 2026-11-25; gap -0.9155
+boards/15511cb2e.json built 2026-11-28T03:44:37Z: 0 hubs differ

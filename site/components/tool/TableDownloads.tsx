@@ -9,15 +9,24 @@ import { SiteLink as Link } from "@/components/SiteLink";
 import { catalogue } from "@/lib/data";
 import { licenseNeeded } from "@/lib/license";
 import { attempt } from "@/lib/supabase";
+import type { ReactNode } from "react";
 import site from "@/data/site.json";
 
-export async function TableDownloads({ tables }: { tables: string[] }) {
+// Session 11410 (the grid views' second audit, finding 1): a page whose tables are in neither the live set nor Redivis
+// (/congestion and /conditions: first written after Redivis version 1 was prepared, so warehouse/redivis/release_v1.py
+// holds them out) passes `missing`, its own words for where its figures can be had, in place of the line that sends a
+// reader to Redivis or to /data, neither of which holds them. Once a table is in the catalogue the list below is drawn.
+export async function TableDownloads({ tables, missing }: { tables: string[]; missing?: ReactNode }) {
   const cat = await attempt(catalogue);
   const live = new Map(cat.ok ? cat.data.map((r) => [r.table_name, r.in_live_set]) : []);
   const shown = Array.from(new Set(tables)).filter((t) => live.has(t));
+  const own = Boolean(missing) && !shown.length;
   return (
     <p className="mt-3 text-xs leading-relaxed text-muted" data-downloads={cat.ok ? shown.length : "unread"}>
       Download the tables:{" "}
+      {own ? (
+        <span data-not-held="nowhere">{missing}</span>
+      ) : <>
       {!cat.ok ? (
         <>every public table is on <Link href="/data">Data and methods</Link></>
       ) : !shown.length ? (
@@ -44,6 +53,7 @@ export async function TableDownloads({ tables }: { tables: string[] }) {
           </span>
         ))
       )}
+      </>}
       .
     </p>
   );

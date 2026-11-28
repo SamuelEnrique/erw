@@ -1,0 +1,23 @@
+  erw-brent-minus-wti: Brent less WTI restated
+  erw-crack-321-gulf-coast: inputs eia-eer-epmru-pf4-rgc-dpg-spot, eia-eer-epd2dxl0-pf4-rgc-dpg-spot, eia-wti-cushing-spot
+  erw-crack-321-new-york: inputs eia-eer-epmru-pf4-y35ny-dpg-spot, eia-eer-epd2dxl0-pf4-y35ny-dpg-spot, eia-brent-spot
+  eia-eer-epmru-pf4-rgc-dpg-less-eia-wti-cushing: inputs eia-eer-epmru-pf4-rgc-dpg-spot, eia-wti-cushing-spot
+  eia-eer-epd2dxl0-pf4-rgc-dpg-less-eia-wti-cushing: inputs eia-eer-epd2dxl0-pf4-rgc-dpg-spot, eia-wti-cushing-spot
+  eia-eer-epjk-pf4-rgc-dpg-less-eia-wti-cushing: inputs eia-eer-epjk-pf4-rgc-dpg-spot, eia-wti-cushing-spot
+  eia-eer-epmru-pf4-y35ny-dpg-less-eia-brent: inputs eia-eer-epmru-pf4-y35ny-dpg-spot, eia-brent-spot
+  eia-eer-epd2dxl0-pf4-y35ny-dpg-less-eia-brent: inputs eia-eer-epd2dxl0-pf4-y35ny-dpg-spot, eia-brent-spot
+  eia-eer-epd2f-pf4-y35ny-dpg-less-eia-brent: inputs eia-eer-epd2f-pf4-y35ny-dpg-spot, eia-brent-spot
+  erw-wb-natural-gas-europe-less-natural-gas-us: formula the World Bank's monthly average price of natural gas europe - its natural gas us, the same month
+  erw-wb-liquefied-natural-gas-japan-less-natural-gas-us: formula the World Bank's monthly average price of liquefied natural gas japan - its natural gas us, the same month
+  erw-wb-liquefied-natural-gas-japan-less-natural-gas-europe: formula the World Bank's monthly average price of liquefied natural gas japan - its natural gas europe, the same month
+--- Part 3, the spreads from their inputs: 156901 figures compared, 0 differ (0 of them on public rows)
+  Brent less WTI                 9854 compared,    0 differ (0 public), largest gap 1.77636e-14 (erw-brent-minus-wti)
+  crack                         59474 compared,    0 differ (0 public), largest gap 4.9738e-14 (erw-crack-321-gulf-coast)
+  dark                            155 compared,    0 differ (0 public), largest gap 5.48387e-05 (ercot-hb-hubavg-dark)
+  day-ahead minus real time     33001 compared,    0 differ (0 public), largest gap 0.0001 (ercot-lz-houston-da-minus-rt)
+  heat                           4925 compared,    0 differ (0 public), largest gap 8.11321e-05 (ercot-hb-hubavg-heat)
+  heat: days it could hold and lacks      3 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-heat)
+  hub spread                    24778 compared,    0 differ (0 public), largest gap 0.0001 (ercot-hb-north-ercot-hb-houston-rt)
+  hub spread: input days it lacks     14 compared,    0 differ (0 public), largest gap 0 (ercot-hb-north-ercot-hb-houston-da)
+  spark                         24686 compared,    0 differ (0 public), largest gap 0.0001 (ercot-hb-houston-spark)
+  spark: days it could hold and lacks     11 compared,    0 differ (0 public), largest gap 0 (ercot-hb-hubavg-spark)

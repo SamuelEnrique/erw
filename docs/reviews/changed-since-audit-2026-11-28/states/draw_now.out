@@ -1,0 +1,8 @@
+[erw] SUPABASE_URL or SUPABASE_ANON_KEY is not set on the server
+/states?: 202 figures, 9 not held, 77 none, 312 titles -> ../runs/c10223/now/main_default.*
+[erw] SUPABASE_URL or SUPABASE_ANON_KEY is not set on the server
+/states?a=VT&b=US: 444 figures, 38 not held, 294 none, 816 titles -> ../runs/c10223/now/main_a_VT_b_US.*
+(node:7804) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c770-s-cs/site/lib/cells.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c770-s-cs\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
