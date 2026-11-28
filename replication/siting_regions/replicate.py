@@ -92,6 +92,34 @@ def period(built):
     return start.replace(year=start.year - 1).isoformat(), start.isoformat(), d.isoformat()
 
 
+def screened(series):
+    """docs/methods/impossible_hours.md: an hour of demand is used when held, above zero, within 25 percent of the median
+    of the four hours around it in the series (two before, two after, those held and above zero), and within 1/3 to 3
+    times the median of the hours passing those tests. series: {ts: v}; returns the hours used."""
+    ts = sorted(series)
+    vals = [series[t] if series[t] is not None and series[t] > 0 else None for t in ts]
+    kept = []
+    for i, v in enumerate(vals):
+        if v is None:
+            kept.append(None)
+            continue
+        around = [vals[j] for j in (i - 2, i - 1, i + 1, i + 2) if 0 <= j < len(vals) and vals[j] is not None]
+        if around:
+            s = sorted(around)
+            n = len(s)
+            med = s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2
+            if abs(v - med) > 0.25 * med:
+                kept.append(None)
+                continue
+        kept.append(v)
+    ok = sorted(v for v in kept if v is not None)
+    if not ok:
+        return {}
+    n = len(ok)
+    med = ok[n // 2] if n % 2 else (ok[n // 2 - 1] + ok[n // 2]) / 2
+    return {t: v for t, v in zip(ts, kept) if v is not None and med / 3 <= v <= 3 * med}
+
+
 def members_sum(series, members):
     """series: ba -> {ts: v}. The method note's region sum."""
     hours = set()
@@ -126,14 +154,21 @@ def main():
         print("the files are the contract's examples: nothing to replicate")
         return 2
     p0, p1, p2 = period(idx["built"])
+    pe = date.fromisoformat(p2)
+    y_end = pe.year if pe.month > 1 else pe.year - 1
+    years = [str(y) for y in range(y_end - 5, y_end)]
+    y0 = f"{years[0]}-01-01"
     C = Check()
     bas = {b["code"]: b for b in grid_index["bas"]}
 
     # demand and total interchange, two years
     dem = defaultdict(dict)
     for e, var, ts, v in rows(a.tables, "eia930_ba_demand_hourly", ["entity", "variable", "ts_utc", "value"]):
-        if var == "demand_mw" and p0 <= ts < p2 and f(v) is not None:
-            dem[e.replace("eia930:", "")][ts] = f(v)
+        if var == "demand_mw" and y0 <= ts < p2:
+            dem[e.replace("eia930:", "")][ts] = f(v)   # a blank kept as None: it is a place in the row order
+    # the screen runs over the whole read (the five years and the period), as the builder's does
+    dem_deep = {b: screened(s) for b, s in dem.items()}
+    dem = defaultdict(dict, {b: {t: v for t, v in s.items() if t >= p0} for b, s in dem_deep.items()})
     ti = defaultdict(dict)
     for e, var, ts, v in rows(a.tables, "eia930_ba_supply_hourly", ["entity", "variable", "ts_utc", "value"]):
         if var == "total_interchange_mw" and p1 <= ts < p2 and f(v) is not None:
@@ -257,11 +292,16 @@ def main():
     for pid, p in places.items():
         s = files[pid]["sections"]["mix_carbon"]
         c = p["code"] if p["kind"] != "operator" else p["members"][0]
-        tot = sum(fuel[c].values())
+        # the method note: a region whose one member is an operator's authority shares that grid's mix and carbon
+        one = {q["members"][0]: q["code"] for q in places.values() if q["kind"] == "region" and len(q["members"]) == 1}
+        mc = one.get(c, c) if p["kind"] == "operator" else c
+        cc = p["members"][0] if p["kind"] == "region" and len(p["members"]) == 1 else c
+        tot = sum(fuel[mc].values())
         for m in s["mix"]:
-            C.eq(f"{pid} mix {m['fuel']}", m["share_pct"]["v"], fuel[c][m["fuel"]] / tot * 100 if tot else None, 0.006)
+            k = m.get("key", m["fuel"])
+            C.eq(f"{pid} mix {k}", m["share_pct"]["v"], fuel[mc][k] / tot * 100 if tot else None, 0.006)
         if not s["intensity"]["held"]:
-            C.eq(f"{pid} intensity", s["intensity"]["v"], sum(carb[c]) / len(carb[c]), 0.051)
+            C.eq(f"{pid} intensity", s["intensity"]["v"], sum(carb[cc]) / len(carb[cc]), 0.051)
 
     # curtailment
     cu = defaultdict(float)
@@ -307,6 +347,20 @@ def main():
                 continue
             C.eq(f"{pid} {key_n}", s[key_n]["v"], len(mine), 0)
             C.eq(f"{pid} {key_mw}", s[key_mw]["v"], round(sum(f(r[1]) or 0 for r in mine)), 0.5)
+
+    # the peak by calendar year over the five whole years (a region: each year summed on its own); a year under 80
+    # percent of its hours is null
+    for pid, p in places.items():
+        yrs = files[pid]["sections"]["tightness"]["peak_mw"].get("years")
+        if not yrs:
+            continue
+        for y, v in zip(yrs["years"], yrs["v"]):
+            lo, hi = f"{y}-01-01", f"{int(y) + 1}-01-01"
+            src = {b: {t: x for t, x in dem_deep.get(b, {}).items() if lo <= t < hi} for b in p["members"]}
+            s = members_sum(src, p["members"]) if p["kind"] == "region" else src.get(p["members"][0], {})
+            need = 0.8 * (8784 if int(y) % 4 == 0 else 8760)
+            want = round(max(s.values()), 2) if len(s) >= need else None
+            C.eq(f"{pid} peak year {y}", v, want, 0.006)
 
     # the trend of the peak: each month's highest hour over the 24 months
     for pid, p in places.items():
