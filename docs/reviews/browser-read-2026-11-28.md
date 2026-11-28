@@ -166,6 +166,8 @@ Chain 750's script again (`runs/c780/b_first_minute.mjs`): a stranger with no co
 
 Pictures: `docs/reviews/browser-read-2026-11-28/first-minute/`.
 
+**Read again at 16:00 UTC, after the second landing:** unchanged. A stranger meets the in-review page; a reviewer's 54 addresses of the menu, the home page, the foot and the tour all answer, one moving on purpose (`/ask`).
+
 ## The All grids tab and the back button: the cause of row CP2 of 26 November
 
 Found while the new section was walked in a build (12:00 UTC), not on production; written here because the fault is production's.
