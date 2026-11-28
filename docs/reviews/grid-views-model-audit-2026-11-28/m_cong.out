@@ -1,0 +1,68 @@
+built 2026-11-28T03:09:45Z
+
+1. Days with any binding row against the calendar days of the span held
+  caiso 2015: 363 days held of 365 calendar days (2015-01-01 to 2015-12-31); 2 without a row
+  caiso 2017: 364 days held of 365 calendar days (2017-01-01 to 2017-12-31); 1 without a row
+  caiso 2018: 364 days held of 365 calendar days (2018-01-01 to 2018-12-31); 1 without a row
+  caiso 2022: 364 days held of 365 calendar days (2022-01-01 to 2022-12-31); 1 without a row
+  caiso: years 2015 to 2026, first 2015-01-01, last 2026-11-27
+  spp: years 2014 to 2026, first 2014-03-01, last 2026-11-27
+
+2. Places: hours held against the operator's clock hours of the span held
+  caiso:DLAP_PGAE-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  caiso:DLAP_SCE-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  caiso:DLAP_SDGE-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  caiso:DLAP_VEA-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  caiso:TH_NP15_GEN-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  caiso:TH_SP15_GEN-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  caiso:TH_ZP26_GEN-APND: years 2023 to 2026, 2023-08-10 to 2026-11-27
+  spp:SPPNORTH_HUB: years 2014 to 2026, 2014-03-01 to 2026-11-27
+  spp:SPPSOUTH_HUB: years 2014 to 2026, 2014-03-01 to 2026-11-27
+  place-years short of their span: 0
+
+3. The energy part within each operator, month by month
+  caiso: months 40, months whose energy part differs between places 0 []
+  spp: months 153, months whose energy part differs between places 0 []
+
+4. SPP 2026: the top ten by summed size and by hours, and their labels
+  by_cost 1. spp:TMP128_29363|333 | hours 2657 cost 330663.3 mean 124.45 max 1080.08
+  by_cost 2. spp:OSAWEBCLESOO|33380 | hours 1681 cost 275704.5 mean 164.01 max 1464.45
+  by_cost 3. spp:TEMP90_26027|17569 | hours 1627 cost 262384.0 mean 161.27 max 1275.15
+  by_cost 4. spp:TP1191_32124|17062 | hours 522 cost 215532.8 mean 412.9 max 1500.0
+  by_cost 5. spp:TMP336_31246|10196 | hours 2075 cost 206828.7 mean 99.68 max 1144.23
+  by_cost 6. spp:TP1214_32539|2909 | hours 1012 cost 180279.1 mean 178.14 max 1497.67
+  by_cost 7. spp:TMP815_32602|CON1057 | hours 669 cost 168894.3 mean 252.46 max 1488.83
+  by_cost 8. spp:TP1175_32775|714 | hours 631 cost 133931.3 mean 212.25 max 817.32
+  by_cost 9. spp:TP1134_32007|25918 | hours 1610 cost 109652.0 mean 68.11 max 556.94
+  by_cost 10. spp:TMP777_28815|25948 | hours 650 cost 101728.1 mean 156.5 max 1403.82
+  by_hours 1. spp:SOONER_SONR_SONR_PHSHFT_PS|BASE | hours 7110 cost 33980.3 mean 4.78 max 515.16
+  by_hours 2. spp:TMP128_29363|333 | hours 2657 cost 330663.3 mean 124.45 max 1080.08
+  by_hours 3. spp:TMP336_31246|10196 | hours 2075 cost 206828.7 mean 99.68 max 1144.23
+  by_hours 4. spp:Ozrk_B-xfmr_A|BASE | hours 1798 cost 34057.7 mean 18.94 max 232.4
+  by_hours 5. spp:OSAWEBCLESOO|33380 | hours 1681 cost 275704.5 mean 164.01 max 1464.45
+  by_hours 6. spp:TEMP90_26027|17569 | hours 1627 cost 262384.0 mean 161.27 max 1275.15
+  by_hours 7. spp:TP1134_32007|25918 | hours 1610 cost 109652.0 mean 68.11 max 556.94
+  by_hours 8. spp:TMP221_28668|22236 | hours 1488 cost 38241.5 mean 25.7 max 118.02
+  by_hours 9. spp:TMP796_28794|4870 | hours 1435 cost 74568.0 mean 51.96 max 485.81
+  by_hours 10. spp:TMP630_33215|26837 | hours 1395 cost 34293.1 mean 24.58 max 168.61
+
+5. Every year held, SPP and CAISO by hours: names on more than one row of the 25
+  spp TEXAS_CO_TXPS_TXCO_PHSHFT_PS: [(1, 'spp:TEXAS_CO_TXPS_TXCO_PHSHFT_PS', 60293), (2, 'spp:TEXAS_CO_TXPS_TXCO_PHSHFT_PS|BASE', 31835)]
+  spp TEMP89_22229: [(4, 'spp:TEMP89_22229|27405', 12845), (22, 'spp:TEMP89_22229', 5489)]
+  spp TMP109_22593: [(21, 'spp:TMP109_22593', 5513), (23, 'spp:TMP109_22593|714', 5440)]
+  caiso 22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1: [(8, 'caiso:22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1|SD1 LCOCHS-GR-MIGUEL 69', 7012), (20, 'caiso:22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1|SD1 MIGUEL-JMACHA_1 69', 3662)]
+  caiso 34112_EXCHEQUR_115_34116_LE GRAND_115_BR_1 _1: [(9, 'caiso:34112_EXCHEQUR_115_34116_LE GRAND_115_BR_1 _1|PG1 MERCED 115|70 BK2', 6830), (15, 'caiso:34112_EXCHEQUR_115_34116_LE GRAND_115_BR_1 _1|PG1 MERCED 115-70 BK2', 4698)]
+
+6. The page file of 20 November against this build: months before November 2026
+  build 2026-11-20T19:16:13Z (3b1ad41e8)
+    place-months compared 389, changed 0
+    constraint-years before 2026 compared 1902, changed 0
+    places' years then: {'caiso:DLAP_PGAE-APND': ('2023', '2026'), 'caiso:DLAP_SCE-APND': ('2023', '2026'), 'caiso:DLAP_SDGE-APND': ('2023', '2026'), 'caiso:DLAP_VEA-APND': ('2023', '2026'), 'caiso:TH_NP15_GEN-APND': ('2023', '2026'), 'caiso:TH_SP15_GEN-APND': ('2023', '2026'), 'caiso:TH_ZP26_GEN-APND': ('2023', '2026'), 'spp:SPPNORTH_HUB': ('2022', '2026'), 'spp:SPPSOUTH_HUB': ('2022', '2026')}
+  build 2026-11-26T20:31:27Z (26b00d06b)
+    place-months compared 577, changed 0
+    constraint-years before 2026 compared 1902, changed 0
+    places' years then: {'caiso:DLAP_PGAE-APND': ('2023', '2026'), 'caiso:DLAP_SCE-APND': ('2023', '2026'), 'caiso:DLAP_SDGE-APND': ('2023', '2026'), 'caiso:DLAP_VEA-APND': ('2023', '2026'), 'caiso:TH_NP15_GEN-APND': ('2023', '2026'), 'caiso:TH_SP15_GEN-APND': ('2023', '2026'), 'caiso:TH_ZP26_GEN-APND': ('2023', '2026'), 'spp:SPPNORTH_HUB': ('2014', '2026'), 'spp:SPPSOUTH_HUB': ('2014', '2026')}
+
+7. SP15 October 2026 now: [['2026-10', 744, 46.75, 45.93, -3.88, -2.03, 6.72, -8.3]]
+
+8. A constraint's hod_month cell h is the hour starting h:00 on the operator's clock; SPP's files stamp the end

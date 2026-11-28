@@ -1,0 +1,19 @@
+hub | board mean, change, implied prior | A calendar 7 before | B 7 held before | C 7 held before without 16 Nov | matches
+ercot-hb-hubavg | -4.13 -1.6915 -2.4385 | -4.7201 | -4.7201 | -2.4387 | ['C'] | change on A: 0.5901 | 16 Nov in the hours: True
+ercot-hb-busavg | -4.052 -1.6241 -2.4279 | -5.0815 | -5.0815 | -2.4278 | ['C'] | change on A: 1.0295 | 16 Nov in the hours: True
+ercot-hb-houston | -3.5025 -1.7962 -1.7063 | -3.6686 | -3.6686 | -1.7065 | ['C'] | change on A: 0.1661 | 16 Nov in the hours: True
+ercot-hb-north | -4.0697 -1.7713 -2.2984 | -5.558 | -5.5580 | -2.2983 | ['C'] | change on A: 1.4883 | 16 Nov in the hours: True
+ercot-hb-south | -3.6375 -0.8183 -2.8192 | -5.0048 | -5.0048 | -2.8193 | ['C'] | change on A: 1.3673 | 16 Nov in the hours: True
+ercot-hb-west | -5.3115 -2.3815 -2.9300 | -4.648 | -4.6480 | -2.9299 | ['C'] | change on A: -0.6635 | 16 Nov in the hours: True
+caiso-th-sp15-gen-apnd | -3.2318 -3.2564 0.0246 | None | 0.0246 | 0.0246 | ['B', 'C'] | change on A: None | 16 Nov in the hours: False
+caiso-th-zp26-gen-apnd | -5.1176 -5.778 0.6604 | 1.5743 | 1.5743 | 0.6607 | ['C'] | change on A: -6.6919 | 16 Nov in the hours: True
+caiso-th-np15-gen-apnd | -4.9069 -15.2514 10.3445 | None | 10.3445 | 10.3445 | ['B', 'C'] | change on A: None | 16 Nov in the hours: False
+sign of the change differs between the board and rule A at: ['ercot-hb-hubavg', 'ercot-hb-busavg', 'ercot-hb-houston', 'ercot-hb-north', 'ercot-hb-south']
+
+the week to 22 November: the trader table's 7 days (without 16 Nov) against the 7 calendar days the board's rows hold
+  ercot-hb-hubavg: week (table) -0.3521 over 2026-11-15 to 2026-11-22; the group's 7-day avg with its sign turned -2.6620; gap 2.3099
+  ercot-hb-busavg: week (table) -0.0421 over 2026-11-15 to 2026-11-22; the group's 7-day avg with its sign turned -2.5212; gap 2.4790
+  ercot-hb-houston: week (table) 0.1981 over 2026-11-15 to 2026-11-22; the group's 7-day avg with its sign turned -2.1565; gap 2.3546
+  ercot-hb-north: week (table) 0.8045 over 2026-11-15 to 2026-11-22; the group's 7-day avg with its sign turned -2.0954; gap 2.8998
+  ercot-hb-south: week (table) -2.0393 over 2026-11-15 to 2026-11-22; the group's 7-day avg with its sign turned -3.5374; gap 1.4982
+  ercot-hb-west: week (table) -0.3738 over 2026-11-15 to 2026-11-22; the group's 7-day avg with its sign turned -2.8593; gap 2.4855
