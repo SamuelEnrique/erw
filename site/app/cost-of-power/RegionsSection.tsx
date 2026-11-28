@@ -39,6 +39,28 @@ function siteHolds(table: string | null | undefined, entity: string | null): boo
   return licenseHeldRow(table, null);
 }
 const siteHoldWords = (table: string) => `${LICENSE_NEEDED}: the site holds ${table} for a license (docs/licenses.md), so the figure this file carries is not drawn`;
+/** The table as the section may use it: every cell whose source table the site holds for a license is made a held
+ *  cell, its figure taken out, before anything reads it. A cell's blank alone left its figure in the file the sort and
+ *  the CSV read: sorted by a held column, the rows took the held figures' order, and the CSV printed them (session
+ *  11415, the audit of 28 November 2026, finding 2). On the files of 28 November no cell is such a cell, so nothing a
+ *  reader sees moves. */
+export function shownTable(table: TableFile, index: IndexFile): TableFile {
+  const refOf = new Map(index.places.map((p) => [p.id, p.ref_hub ?? null] as const));
+  const rows = table.rows.map((row) => {
+    let cell: Record<string, { period: string | null; src: string | null; held: string | null }> | undefined;
+    const v = row.v.map((x, ci) => {
+      const own = row.cell?.[String(ci)];
+      if (own?.held || x === null) return x;
+      const src = own?.src ?? table.columns[ci]?.src ?? null;
+      const source = src ? table.sources[src]?.table ?? null : null;
+      if (!siteHolds(source, refOf.get(row.id) ?? null)) return x;
+      cell = { ...(cell ?? row.cell ?? {}), [String(ci)]: { period: own?.period ?? table.columns[ci]?.period ?? null, src, held: siteHoldWords(source as string) } };
+      return null;
+    });
+    return cell ? { ...row, v, cell } : row;
+  });
+  return { ...table, rows };
+}
 const isCell = (x: unknown): x is Cell => !!x && typeof x === "object" && !Array.isArray(x) && "v" in (x as object) && "held" in (x as object);
 const safeUrl = (u: unknown): string | null => (typeof u === "string" && /^https?:\/\/[^\s"<>]+$/.test(u) ? u : null);
 const text = (x: unknown): string => (typeof x === "string" ? x : typeof x === "number" ? String(x) : "");
@@ -443,7 +465,9 @@ export function RegionsSection({ q }: { q: Q }) {
       </p>
     ));
   }
-  const { index, table } = got;
+  const { index } = got;
+  // the site's own holds applied to the table before the sort, the CSV and the cells read it (finding 2 of the audit)
+  const table = shownTable(got.table, index);
   const c = choiceOf(q, table, index);
   const rows = rowsShown(table, c), cols = colsDrawn(table, c);
   const counts = Object.fromEntries(KINDS.map((k) => [k, table.rows.filter((r) => r.kind === k).length])) as Record<Kind, number>;
