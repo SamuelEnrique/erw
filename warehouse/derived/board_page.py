@@ -68,6 +68,12 @@ STEP_BASIS = {"D": "A daily value as the publisher reports it, dated its trading
 ISO = {"ercot": ("ERCOT", "America/Chicago"), "caiso": ("CAISO", "America/Los_Angeles"), "nyiso": ("NYISO", "America/New_York"),
        "isone": ("ISO-NE", "America/New_York"), "spp": ("SPP", "America/Chicago")}
 MAIN = {"ercot": "HB_HUBAVG", "caiso": "TH_SP15_GEN-APND", "nyiso": "N.Y.C.", "isone": ".H.INTERNAL_HUB", "spp": "SPPNORTH_HUB"}
+# session 11416 (branch wip/ready-board-week-calendar): the week's means whose change is on the 7 calendar days before,
+# from the board's own days (build_week), and the column of the day-ahead daily frame each reads; real time less
+# day-ahead is the real-time day's mean less the day-ahead day's. The on-peak and off-peak means (the trader table's block,
+# which is not the board's CAISO 6x16) and the implied heat
+# rate (the day's gas) keep the 7 days before that the trader table holds.
+CALENDAR_PREV = {"da_mean_usd": "mean", "da_rt_spread_mean_usd": "mean"}
 # the price tables, oldest reading first: a later table's hour replaces an earlier one's for the same hub and market.
 # Session 1601 (chain 165): ERCOT's load zones (ercot_zone_prices_history, public: 8 zones day-ahead, 4 in real time) and
 # the zone history (iso_zone_prices_history: CAISO ZP26 and SPP South from before the rolling tables began), first, so
@@ -1208,7 +1214,7 @@ def build_spreads(b, daily, fuels, us_coal):
           extra=dict(inputs=ci) if ci else None)
 
 
-def build_week(log):
+def build_week(log, daily=None):
     """The week's table and spikes the markets page showed, from iso_trader_daily and iso_rt_top_intervals (no MISO).
     Session 247: without either table on this machine no week is built (two empty lists), and page_keep.py keeps the
     held week and spikes."""
@@ -1241,6 +1247,31 @@ def build_week(log):
             vals = [by[(e, v, d)] for d in ds if (e, v, d) in by]
             need = 1 if v == "da_onpeak_mean_usd" else len(ds)
             return sum(vals) / len(vals) if len(ds) == 7 and len(vals) >= max(need, 1) else None
+
+        def calendar_prev(e, v):
+            # session 11416 (the board's second audit, finding 1, branch wip/ready-board-week-calendar): the change of
+            # the day-ahead mean and of real time less day-ahead is on the 7 calendar days before the
+            # week's last 7, from the board's own complete local days (the history tables too), not on the 7 days
+            # before that the trader table holds, which skip a day it lacks; None unless all 7 are held
+            if v not in CALENDAR_PREV or not week_of(v):
+                return None
+            end = dt.date.fromisoformat(week_of(v)[-1][:10])
+            want = [end - dt.timedelta(days=k) for k in range(13, 6, -1)]
+            da, rt = (daily or {}).get((e, "da")), (daily or {}).get((e, "rt"))
+            vals = []
+            for d in want:
+                if da is None or d not in da.index:
+                    return None
+                if v == "da_rt_spread_mean_usd":
+                    if rt is None or d not in rt.index:
+                        return None
+                    x = rt.at[d, "mean"] - da.at[d, "mean"]
+                else:
+                    x = da.at[d, CALENDAR_PREV[v]]
+                if pd.isna(x):
+                    return None
+                vals.append(float(x))
+            return sum(vals) / 7
         last = days[-1]
         for entity in sorted(set(rows["entity"]), key=lambda e: (e.split(":", 1)[1] != MAIN[iso], HUB_WORDS.get(e.split(":", 1)[1], e))):
             node = entity.split(":", 1)[1]
@@ -1248,7 +1279,8 @@ def build_week(log):
             if (entity, "da_mean_usd", last) in by:
                 item["last_da"] = dict(t=last[:10], v=round(by[(entity, "da_mean_usd", last)], 4))
             for v in means:
-                a, p = wmean(entity, v, week_of(v)), wmean(entity, v, prev_of(v))
+                a = wmean(entity, v, week_of(v))
+                p = calendar_prev(entity, v) if v in CALENDAR_PREV else wmean(entity, v, prev_of(v))
                 if a is not None:
                     item["means"][v] = dict(v=round(a, 4), ch=None if p is None else round(a - p, 4), end=week_of(v)[-1][:10])
             for v, fn, name in (("da_rt_spread_max_usd", max, "max_spread"), ("hours_rt_over_da_50", sum, "hours50")):
@@ -1353,7 +1385,7 @@ def build(log):
     build_heating(b, log)
     build_spreads(b, daily, fuels, us_coal)
     build_fuel_spreads(b, fuels, log)    # session 1607
-    week, spikes = build_week(log)
+    week, spikes = build_week(log, daily)
     return b, week, spikes
 
 

@@ -323,7 +323,9 @@ const WEEK_HEAD_TITLES: Record<string, string> = {
 };
 const weekWords = (k: string, end: string, ch: boolean) => k === "da_onpeak_mean_usd"
   ? `the latest 7 weekdays with an on-peak mean, to ${dateWords(end)}${ch ? "; the change is on the 7 such weekdays before" : ""}`
-  : `the 7 days to ${dateWords(end)}${ch ? "; the change is on the 7 days before" : ""}`;
+  : k === "implied_heat_rate" || k === "da_offpeak_mean_usd"
+    ? `the latest 7 days the grid's trader table holds this measure on, to ${dateWords(end)}${ch ? "; the change is on the 7 such days before" : ""}`
+    : `the latest 7 days the grid's trader table holds this measure on, to ${dateWords(end)}${ch ? "; the change is on the 7 calendar days before them, from the board's own hours" : ""}`;
 
 /** The week by hub, as the markets page had it: the week's means with their change on the week before, the largest
  *  real-time premium, the hours real time ran 50 above day-ahead, and 30-day volatility. */
