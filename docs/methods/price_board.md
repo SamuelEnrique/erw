@@ -270,7 +270,7 @@ Each formula is on hover on the page.
 | Spread | Formula |
 |---|---|
 | Spark spread, indicative | day-ahead daily mean at the grid's main hub - 7.0 MMBtu/MWh x Henry Hub. The gas price is the operating day's, else the newest trading day's up to 4 days before. 7.0 MMBtu/MWh is an assumed heat rate, about a combined-cycle plant. Henry Hub is in Louisiana, not the gas a plant in the grid burns: the spread is indicative |
-| Implied heat rate | day-ahead daily mean / Henry Hub, the same gas rule |
+| Implied heat rate | day-ahead daily mean / Henry Hub, the same gas rule. Its interval words (`HEAT_BASIS`, session 11411, `docs/reviews/board-model-audit-2026-11-28.md`, finding 4) say it is the board's own ratio with a value on weekends and holidays, each on an earlier trading day's gas; until then it took the fuels' words, "as the publisher reports it ... no weekend or holiday value" |
 | Dark spread, indicative, monthly | the month's mean of the hub's day-ahead daily means (every day of the month held) - 10.5 MMBtu/MWh x EIA's US average cost of coal delivered to power plants that month. 10.5 MMBtu/MWh is an assumed heat rate, about the US coal fleet's average; the coal cost is a national average, not the grid's |
 | 3-2-1 crack spread | (2 x gasoline + 1 x diesel) x 42 / 3 - crude, USD a barrel: Gulf Coast conventional gasoline and ultra-low sulfur diesel against WTI, and New York Harbor products against Brent. Yields: two barrels of gasoline and one of diesel from three of crude, before any cost |
 | Brent minus WTI | Brent spot - WTI spot at Cushing |
