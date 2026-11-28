@@ -1,0 +1,11 @@
+sectors before: 12 of 12 names written: Policy | Nuclear | Renewables | Gas | Generation | Oil | Other | LNG | Storage | Transmission | Transport | Grid conditions
+sectors after: 6 of 12 names written: Policy | Renewables | Generation | Other | Storage | Transport
+sector names: Policy | Nuclear | Renewables | Gas | Generation | Oil | Other | LNG | Storage | Transmission | Transport | Grid conditions
+years before: 12 of 12 written
+years after: 12 of 12 written
+bars before: 9 figures written, missing 0, pairs standing on each other 0; 30.82@124,161 37.54@170,142 36.35@216,145 21.82@356,187 30.80@402,161 46.56@448,116 62.93@588,69 70.05@634,48 68.11@680,54
+bars after: 9 figures written, missing 0, pairs standing on each other 0; 30.82@124,161 37.54@170,142 36.35@216,145 21.82@356,187 30.80@402,161 46.56@448,116 62.93@588,69 70.05@634,48 68.11@680,54
+(node:30004) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/lossa/Documents/erw-c770-x/site/lib/cells.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\lossa\Documents\erw-c770-x\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
