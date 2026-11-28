@@ -1,6 +1,6 @@
 {
  "version": "2026-11-13",
- "note": "The forecast tool's property tax rules for a generating project, each read from the state's own statute page on 13 November 2026 by chain 239 (lab-desktop window 4), with the statute's words quoted. A state not here has no rule held: the tool shows no property tax figure there unless the reader types one. Land under a project is not modeled anywhere (docs/methods/forecast.md, section 4). Request numbers are the rows of runs/w4/probe.csv on lab-desktop (the request log of chain 239). Session 10822 (chain 740): coal added to the rules whose words reach every generating plant, and to the general notes. Session 10822: biopower added to the same rules as coal, and to North Dakota's taxes on sources other than coal or wind. Session 10822: the CSP trough added to the same rules as biopower.",
+ "note": "The forecast tool's property tax rules for a generating project, each read from the state's own statute page on 13 November 2026 by chain 239 (lab-desktop window 4), with the statute's words quoted. A state not here has no rule held: the tool shows no property tax figure there unless the reader types one. Land under a project is not modeled anywhere (docs/methods/forecast.md, section 4). Request numbers are the rows of runs/w4/probe.csv on lab-desktop (the request log of chain 239). Session 10822 (chain 740): coal added to the rules whose words reach every generating plant, and to the general notes. Session 10822: biopower added to the same rules as coal, and to North Dakota's taxes on sources other than coal or wind. Session 10822: the CSP trough added to the same rules as biopower. Session 11416 (chain 770, part C, the ready branch for the changed-since audit's /impact finding 1): coal, biopower and the CSP trough added to the seven rules written for a gas plant whose words reach every generating plant (California's ca_prop13, Washington's wa_gas_property, West Virginia's wv_property and wv_bo_other, Tennessee's tn_utility, New Mexico's nm_thermal, Texas's tx_property).",
  "sources": {
   "mn_272_029": {
    "title": "Minnesota Statutes 2026, section 272.029, Wind energy production tax",
@@ -1336,7 +1336,10 @@
      "id": "wv_bo_other",
      "technologies": [
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "capacity",
      "usd_per_mw_year": 9112,
@@ -1366,7 +1369,10 @@
      "technologies": [
       "utility_pv",
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "valuation",
      "assessment_ratio": 0.6,
@@ -1534,7 +1540,10 @@
      "technologies": [
       "utility_pv",
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "valuation",
      "assessment_ratio": 1.0,
@@ -1600,7 +1609,10 @@
     {
      "id": "wa_gas_property",
      "technologies": [
-      "natural_gas"
+      "natural_gas",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "valuation",
      "assessment_ratio": 1.0,
@@ -1750,7 +1762,10 @@
      "id": "tn_utility",
      "technologies": [
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "valuation",
      "assessment_ratio": 0.55,
@@ -1848,7 +1863,10 @@
      "id": "nm_thermal",
      "technologies": [
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "valuation",
      "assessment_ratio": 0.3333,
@@ -1972,7 +1990,10 @@
      "technologies": [
       "land_based_wind",
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower",
+      "csp_trough"
      ],
      "kind": "valuation",
      "assessment_ratio": 1.0,
