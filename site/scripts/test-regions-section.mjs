@@ -91,12 +91,12 @@ ok(nyMargin.includes('data-sr-own="1"') && tips(nyMargin)[0].includes("Period: s
 // gives what its cells share, and a cell says its own only where it differs
 ok(table.columns.find((c) => c.key === "tightness.peak_mw").period === null && table.rows.every((r) => r.cell["6"]), "the fixture holds the builder's form for a column: no period on the column, one on every cell");
 const peakHead = (all.match(/<th[^>]*data-sr-col="tightness\.peak_mw"[^>]*>([\s\S]*?)<\/th>/) ?? ["", ""])[1];
-ok(tips(peakHead)[0].includes("Period: 1 Nov 2025 to 31 Oct 2026.") && tips(peakHead)[0].includes("ERW table eia930_ba_demand_hourly"), "such a column's hover gives the period and the source its cells share");
+ok(tips(peakHead)[0].includes("Period: 1 Nov 2025 to 31 Oct 2026, UTC days.") && tips(peakHead)[0].includes("ERW table eia930_ba_demand_hourly"), "such a column's hover gives the period and the source its cells share");
 ok(index.places.every((p) => !cellHtml(rowHtml(all, p.id), "tightness.peak_mw").includes("data-sr-own")) && (all.match(/data-sr-own="1"/g) ?? []).length === 1, "and no cell repeats them: one cell of the table has a period of its own");
 // a column's head: its section, its name as a link that sorts, its unit with the period and the source on hover
 const head = (open.match(/<th[^>]*data-sr-col="price\.mean_da"[^>]*>([\s\S]*?)<\/th>/) ?? ["", ""])[1];
 ok(words(head).startsWith("Price Day-ahead price, mean USD/MWh") && /href="\/cost-of-power\?view=allgrids&amp;srsort=price\.mean_da"/.test(head), `a column's head names its section, its count and its unit, and sorts by it (${words(head)})`);
-ok(tips(head)[0].includes("Period: 1 Nov 2025 to 31 Oct 2026.") && tips(head)[0].includes("ERW table ercot_all_hub_prices_history") && tips(head)[0].includes("retrieved 2026-11-28 06:10 UTC"), "the head's hover gives the period, the publisher's report, the table and its retrieval");
+ok(tips(head)[0].includes("Period: 1 Nov 2025 to 31 Oct 2026, UTC days.") && tips(head)[0].includes("ERW table ercot_all_hub_prices_history") && tips(head)[0].includes("retrieved 2026-11-28 06:10 UTC"), "the head's hover gives the period, the publisher's report, the table and its retrieval");
 // the way to a source: where the file gives the address of the publisher's report (one a source; the place's own
 // operator's for a table of several publishers: the contract's second dated line of 28 November), the hover opens it
 ok(/<a href="https:\/\/example\.org\/made-up-source\/ercot_prices" rel="noopener" class="underline" data-sr-source-url="ercot_prices">Open its source<\/a>/.test(head) && tips(head)[0].endsWith("Open its source . Press the column's name to sort by it; again to turn the order round."), "a column's hover opens its source, the publisher's report at the address the file gives");

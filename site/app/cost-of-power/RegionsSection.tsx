@@ -21,7 +21,7 @@ import { licenseByGrid, licenseByRow, licenseHeldRow } from "@/lib/license";
 import { pfKey, type Segment } from "@/lib/pagefile";
 import { loadPlace, loadRegions, placePath } from "./regionsdata";
 import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS, LICENSE_NEEDED, NAME_SORT, PLACE_ANCHOR, TABLE_FILE, choiceOf, colIndex, colsDrawn, columnAbout, columnSources, defaultCols, figure, heldKind, heldWhy,
-  monthWords, periodWords, publishersOf, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
+  monthWords, periodClock, periodWords, publishersOf, columnNote, refHubWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
   type About, type Cell, type Choice, type IndexFile, type Kind, type Place, type PlaceFile, type Source, type TableFile, type TableRow } from "./regions";
 import { FrameToStart, RegionsChoices } from "./RegionsChoices";
 import { RegionsDownload } from "./RegionsDownload";
@@ -73,7 +73,7 @@ function TrendLine({ c, what }: { c: Cell; what: string }) {
   // "five years"): each year's figure by the cell's own arithmetic; a year the file holds too little of is named as
   // not held, never filled
   const yrs = yearPoints(c.years);
-  const years = yrs.held.length ? ` Whole years: ${yrs.held.map((p) => `${figure(p.v, c.unit)} in ${p.y}`).join(", ")}${yrs.none.length ? ` (${yrs.none.join(", ")} not held)` : ""}.` : "";
+  const years = yrs.held.length ? ` Whole years: ${yrs.held.map((p) => `${figure(p.v, c.unit)} in ${p.y}`).join(", ")}${yrs.none.length ? ` (${yrs.none.join(", ")} not held)` : ""}${c.unit === "USD/MWh" ? "; each year's own dollars, not adjusted for inflation" : ""}.` : "";
   const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${years}`;
   return (
     // its own least width (the line's 96 px and its edge): the shared hover's wrapper is "no wider than its cell", which
@@ -100,7 +100,7 @@ function CellView({ c, file, path, what, sources, entity, unit = true, otherwise
 }
 /** The words of a count's hover: what it is, the span it covers, and where it comes from. */
 const about = (label: string, unit: string | null | undefined, period: string | null | undefined, sources: Sources, src: string | null | undefined): string =>
-  [`${withUnit(label, unit)}.`, period ? `Period: ${periodWords(period)}.` : "", sourceWords(sources, src)].filter(Boolean).join(" ");
+  [`${withUnit(label, unit)}.`, period ? `Period: ${periodWords(period)}${periodClock(period)}.` : "", sourceWords(sources, src)].filter(Boolean).join(" ");
 /** A hover's words with the way to their source: a link to the publisher's own report where the file gives its address
  *  (one a source; for a table of several publishers, the place's own operator's), then anything said after it. */
 const withLink = (said: string, sources: Sources, src: string | null | undefined, more?: string): ReactNode => {
@@ -115,9 +115,12 @@ const withLink = (said: string, sources: Sources, src: string | null | undefined
  *  column's hover gave CAISO as the publisher, with a link to CAISO's report, over every operator's figures. */
 function colAbout(table: TableFile, ci: number): { of: About; srcs: string[]; tip: (more?: string) => ReactNode } {
   const col = table.columns[ci], srcs = columnSources(table, ci), base = columnAbout(table, ci);
-  if (srcs.length <= 1) return { of: base, srcs, tip: (more) => withLink(about(col.label, col.unit, base.period, table.sources, base.src), table.sources, base.src, more) };
+  // where a price is read, its clock and its dollars; that the queue is of generators (finding 3 of the audit)
+  const note = columnNote(col);
+  const said = (s: string) => (note ? `${s} ${note}` : s);
+  if (srcs.length <= 1) return { of: base, srcs, tip: (more) => withLink(said(about(col.label, col.unit, base.period, table.sources, base.src)), table.sources, base.src, more) };
   const who = publishersOf(table.sources, srcs);
-  return { of: { period: base.period, src: null }, srcs, tip: (more) => <>{about(col.label, col.unit, base.period, table.sources, null)} Sources: {who.length ? `${who.join(", ")}, ` : ""}one a place; each figure&apos;s own source is in its hover.{more ? <> {more}</> : null}</> };
+  return { of: { period: base.period, src: null }, srcs, tip: (more) => <>{said(about(col.label, col.unit, base.period, table.sources, null))} Sources: {who.length ? `${who.join(", ")}, ` : ""}one a place; each figure&apos;s own source is in its hover.{more ? <> {more}</> : null}</> };
 }
 
 // ---- the table of every place ---------------------------------------------------------------------------------------
@@ -125,12 +128,14 @@ function colAbout(table: TableFile, ci: number): { of: About; srcs: string[]; ti
 function TableCell({ table, row, ci, place, of }: { table: TableFile; row: TableRow; ci: number; place: Place | undefined; of: About }) {
   const col = table.columns[ci], r = readCell(table, row, ci);
   const source = r.src ? table.sources[r.src]?.table ?? null : null;
-  const what = `${col.label}, ${row.name}`;
+  // a price's own hover names the hub it is read at (finding 3 of the audit): the table's row names a place, not a hub
+  const hub = col.section === "price" || col.section === "congestion" ? refHubWords(place?.ref_hub) : null;
+  const what = `${col.label}, ${row.name}`, whatAt = hub ? `${what}, at the ${hub}` : what;
   const held = r.held ?? (siteHolds(source, place?.ref_hub ?? null) ? siteHoldWords(source as string) : null);
   if (held) return <Held held={held} what={what} table={source} />;
   const body = r.v !== null ? <Fig file={TABLE_FILE} path={["rows", { id: row.id }, "v", ci]} v={r.v} unit={col.unit} /> : <span>{utcWords(r.words ?? "")}</span>;
   // a cell whose period or source is not the one its column's hover gives says its own in a hover of its own
-  return sameAbout({ period: r.period, src: r.src }, of) ? body : <Tip tip={withLink(about(what, col.unit, r.period, table.sources, r.src), table.sources, r.src)} plain data={{ "sr-own": "1" }}>{body}</Tip>;
+  return sameAbout({ period: r.period, src: r.src }, of) ? body : <Tip tip={withLink(about(whatAt, col.unit, r.period, table.sources, r.src), table.sources, r.src)} plain data={{ "sr-own": "1" }}>{body}</Tip>;
 }
 
 function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile; index: IndexFile }) {
