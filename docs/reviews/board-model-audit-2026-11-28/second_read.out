@@ -1,0 +1,183 @@
+board built 2026-11-28T03:44:37Z; rows 1225; with a value 1114
+status: {'ok': 1114, 'not_held': 4, 'licensed': 88, 'paused': 19}
+
+== 1. held grids in the public files (ids and counts only)
+rows of a held grid: 78; by status {'licensed': 59, 'paused': 19}
+held rows carrying any figure: 0
+week lines of a held grid: 0
+spikes of a held grid: 0
+series files named for a held grid: []
+hourly files named for a held grid: []
+series files with no row with a value: 0 []
+hourly files with no row drawing them: []
+hub spreads with a held leg, with a value: []
+rows with heat_ref: 14 ; of them not ok: 0
+   a held row's keys: nyiso-n-y-c-da ['at', 'code', 'freq', 'group', 'id', 'note', 'status', 'tags', 'unit']
+   a held row's keys: nyiso-n-y-c-rt ['at', 'code', 'freq', 'group', 'id', 'note', 'status', 'tags', 'unit']
+   a held row's keys: nyiso-capitl-da ['at', 'code', 'freq', 'group', 'id', 'note', 'status', 'tags', 'unit']
+
+== 2. stale marks
+   group as         freq D limit   3: 19 of 27 stale
+   group battery    freq D limit   3: 12 of 34 stale
+   group carbon     freq W limit  17: 2 of 2 stale
+   group costs      freq M limit 132: 2 of 2 stale
+   group crude      freq D limit  10: 3 of 3 stale
+   group crude      freq M limit 132: 10 of 42 stale
+   group da_rt      freq D limit   3: 4 of 15 stale
+   group gas        freq D limit  10: 1 of 1 stale
+   group gasprices  freq M limit 132: 255 of 255 stale
+   group heating    freq W limit  17: 140 of 140 stale
+   group oilspreads freq D limit  10: 8 of 8 stale
+   group plantfuel  freq M limit 132: 35 of 143 stale
+   group power      freq D limit   3: 13 of 35 stale
+   group products   freq D limit  10: 9 of 9 stale
+   group spark      freq D limit   3: 14 of 14 stale
+   daily rows stale: 83
+      ('as', 'ercot-ecrs-mcpc-dam', '2026-10-30', 29)
+      ('as', 'ercot-nspin-mcpc-dam', '2026-10-30', 29)
+      ('as', 'ercot-regdn-mcpc-dam', '2026-10-30', 29)
+      ('as', 'ercot-regup-mcpc-dam', '2026-10-30', 29)
+      ('as', 'ercot-rrs-mcpc-dam', '2026-10-30', 29)
+      ('as', 'spp-spp-as-price-dam-rampdn', '2026-10-03', 56)
+      ('as', 'spp-spp-as-price-dam-rampup', '2026-10-03', 56)
+      ('as', 'spp-spp-as-price-dam-regdn', '2026-10-03', 56)
+      ('as', 'spp-spp-as-price-dam-regup', '2026-10-03', 56)
+      ('as', 'spp-spp-as-price-dam-spin', '2026-10-03', 56)
+      ('as', 'spp-spp-as-price-dam-supp', '2026-10-03', 56)
+      ('as', 'spp-spp-as-price-dam-uncup', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-rampdn', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-rampup', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-regdn', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-regup', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-spin', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-supp', '2026-10-03', 56)
+      ('as', 'spp-swpw-as-price-dam-uncup', '2026-10-03', 56)
+      ('battery', 'ercot-lz-aen-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-cps-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-houston-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-houston-rt-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-lcra-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-north-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-north-rt-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-raybn-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-south-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-south-rt-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-west-da-battery', '2026-11-21', 7)
+      ('battery', 'ercot-lz-west-rt-battery', '2026-11-21', 7)
+      ('crude', 'eia-brent-spot', '2026-11-17', 11)
+      ('crude', 'eia-wti-cushing-spot', '2026-11-17', 11)
+      ('crude', 'erw-brent-minus-wti', '2026-11-17', 11)
+      ('da_rt', 'ercot-lz-houston-da-minus-rt', '2026-11-21', 7)
+      ('da_rt', 'ercot-lz-north-da-minus-rt', '2026-11-21', 7)
+      ('da_rt', 'ercot-lz-south-da-minus-rt', '2026-11-21', 7)
+      ('da_rt', 'ercot-lz-west-da-minus-rt', '2026-11-21', 7)
+      ('gas', 'eia-henry-hub-spot', '2026-11-17', 11)
+      ('oilspreads', 'eia-eer-epd2dxl0-pf4-rgc-dpg-less-eia-wti-cushing', '2026-11-17', 11)
+      ('oilspreads', 'eia-eer-epd2dxl0-pf4-y35ny-dpg-less-eia-brent', '2026-11-17', 11)
+      ('oilspreads', 'eia-eer-epd2f-pf4-y35ny-dpg-less-eia-brent', '2026-11-17', 11)
+      ('oilspreads', 'eia-eer-epjk-pf4-rgc-dpg-less-eia-wti-cushing', '2026-11-17', 11)
+      ('oilspreads', 'eia-eer-epmru-pf4-rgc-dpg-less-eia-wti-cushing', '2026-11-17', 11)
+      ('oilspreads', 'eia-eer-epmru-pf4-y35ny-dpg-less-eia-brent', '2026-11-17', 11)
+      ('oilspreads', 'erw-crack-321-gulf-coast', '2026-11-17', 11)
+      ('oilspreads', 'erw-crack-321-new-york', '2026-11-17', 11)
+      ('power', 'ercot-lz-aen-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-cps-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-houston-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-houston-rt', '2026-11-21', 7)
+      ('power', 'ercot-lz-lcra-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-north-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-north-rt', '2026-11-21', 7)
+      ('power', 'ercot-lz-raybn-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-south-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-south-rt', '2026-11-21', 7)
+      ('power', 'ercot-lz-west-da', '2026-11-21', 7)
+      ('power', 'ercot-lz-west-rt', '2026-11-21', 7)
+      ('power', 'ercot-system-rtrdpa', '2026-11-20', 8)
+   the week table's five means (no stale mark on the page): end and age by measure
+     da_mean_usd: [('2026-11-27', 1)]
+     da_onpeak_mean_usd: [('2026-11-27', 1)]
+     da_offpeak_mean_usd: [('2026-11-27', 1)]
+     da_rt_spread_mean_usd: [('2026-11-26', 2)]
+     implied_heat_rate: [('2026-11-21', 7)]
+     vol (marked past 3): [('2026-11-06', 22), ('2026-11-27', 1)]
+     max_spread: [('2026-11-26', 2)]
+   ercot-hb-hubavg-spark: group spark latest 2026-11-21 age 7 limit 3 stale True
+   ercot-hb-hubavg-heat: group spark latest 2026-11-21 age 7 limit 3 stale True
+   eia-henry-hub-spot: group gas latest 2026-11-17 age 11 limit 10 stale True
+   caiso-th-sp15-gen-apnd-heat: group spark latest 2026-11-21 age 7 limit 3 stale True
+   spp-sppnorth-hub-spark: group spark latest 2026-11-21 age 7 limit 3 stale True
+
+== 3. 7-day windows
+   avg7 count of values by group: [(('as', 7), 27), (('battery', 5), 2), (('battery', 7), 32), (('crude', 5), 3), (('da_rt', 5), 2), (('da_rt', 7), 13), (('gas', 5), 1), (('hubspread', 5), 2), (('hubspread', 7), 12), (('oilspreads', 5), 8), (('peak', 2), 2), (('peak', 4), 4), (('peak', 5), 5), (('peak', 6), 2), (('peak', 7), 5), (('power', 5), 2), (('power', 7), 33), (('products', 5), 9), (('rates', 5), 3), (('spark', 7), 14)]
+   the week's RT minus DA (hover: equal to the group's 7-day avg, sign turned):
+     ercot-hb-hubavg: week -4.13 to 2026-11-26; group 7-day avg 4.1301 (n 7) to 2026-11-26; sum 0.0001
+     ercot-hb-busavg: week -4.052 to 2026-11-26; group 7-day avg 4.052 (n 7) to 2026-11-26; sum 0.0
+     ercot-hb-houston: week -3.5025 to 2026-11-26; group 7-day avg 3.5025 (n 7) to 2026-11-26; sum 0.0
+     ercot-hb-north: week -4.0697 to 2026-11-26; group 7-day avg 4.0697 (n 7) to 2026-11-26; sum 0.0
+     ercot-hb-south: week -3.6375 to 2026-11-26; group 7-day avg 3.6375 (n 7) to 2026-11-26; sum 0.0
+     ercot-hb-west: week -5.3115 to 2026-11-26; group 7-day avg 5.3116 (n 7) to 2026-11-26; sum 0.0001
+     caiso-th-sp15-gen-apnd: week -3.2318 to 2026-11-26; group 7-day avg 3.2318 (n 7) to 2026-11-26; sum 0.0
+     caiso-th-zp26-gen-apnd: week -5.1176 to 2026-11-26; group 7-day avg 5.1176 (n 7) to 2026-11-26; sum 0.0
+     caiso-th-np15-gen-apnd: week -4.9069 to 2026-11-26; group 7-day avg 4.9069 (n 7) to 2026-11-26; sum 0.0
+   the week's day-ahead mean against the row's 7-day avg:
+     ercot-hb-hubavg: week 30.3791 to 2026-11-27; row 7-day 30.3791 (n 7) to 2026-11-27; gap 0.0
+     ercot-hb-busavg: week 29.884 to 2026-11-27; row 7-day 29.8839 (n 7) to 2026-11-27; gap 0.0001
+     ercot-hb-houston: week 28.7952 to 2026-11-27; row 7-day 28.7952 (n 7) to 2026-11-27; gap 0.0
+     ercot-hb-north: week 29.3486 to 2026-11-27; row 7-day 29.3486 (n 7) to 2026-11-27; gap 0.0
+     ercot-hb-south: week 29.9041 to 2026-11-27; row 7-day 29.9041 (n 7) to 2026-11-27; gap 0.0
+     ercot-hb-west: week 33.469 to 2026-11-27; row 7-day 33.469 (n 7) to 2026-11-27; gap 0.0
+     caiso-th-sp15-gen-apnd: week 34.4957 to 2026-11-27; row 7-day 34.4957 (n 7) to 2026-11-27; gap 0.0
+     caiso-th-zp26-gen-apnd: week 38.0711 to 2026-11-27; row 7-day 38.0711 (n 7) to 2026-11-27; gap 0.0
+     caiso-th-np15-gen-apnd: week 54.7384 to 2026-11-27; row 7-day 54.7384 (n 7) to 2026-11-27; gap 0.0
+     spp-sppnorth-hub: week 29.2183 to 2026-11-27; row 7-day 29.2183 (n 7) to 2026-11-27; gap 0.0
+     spp-sppsouth-hub: week 24.86 to 2026-11-27; row 7-day 24.86 (n 7) to 2026-11-27; gap 0.0
+
+== 4. the day move's base
+   (power group, days back): rows [((False, 1), 24), ((True, 1), 149), ((True, 2), 6), ((True, 5), 2)]
+   power rows whose 'Day' move is over more than one day: [('ercot-hb-hubavg-da-peak', '2026-11-25', '2026-11-27', 2), ('ercot-hb-hubavg-da-peak-less-off', '2026-11-25', '2026-11-27', 2), ('caiso-th-sp15-gen-apnd-da-peak', '2026-11-25', '2026-11-27', 2), ('caiso-th-sp15-gen-apnd-da-peak-less-off', '2026-11-25', '2026-11-27', 2), ('spp-sppnorth-hub-da-peak', '2026-11-25', '2026-11-27', 2), ('spp-sppnorth-hub-da-peak-less-off', '2026-11-25', '2026-11-27', 2), ('spp-sppnorth-hub-rt-peak', '2026-11-20', '2026-11-25', 5), ('spp-sppnorth-hub-rt-peak-less-off', '2026-11-20', '2026-11-25', 5)]
+   the week move's days back (daily rows): [(7, 172), (8, 9)]
+
+== 5. units by group
+   power: {'USD/MWh': 40}
+   peak: {'USD/MWh': 18}
+   spark: {'USD/MWh': 14, 'MMBtu/MWh': 3}
+   hubspread: {'USD/MWh': 14}
+   da_rt: {'USD/MWh': 15}
+   battery: {'USD/MWh': 34}
+   as: {'USD/MW-hour': 27}
+   gas: {'USD/MMBtu': 1}
+   gasflows: {'Bcf': 8, 'USD/Mcf': 8, 'MMcf': 13}
+   gasprices: {'USD/Mcf': 255}
+   crude: {'USD/bbl': 45}
+   products: {'USD/gal': 9}
+   oilspreads: {'USD/bbl': 8}
+   gasspreads: {'USD/MMBtu': 3}
+   world: {'USD/bbl': 4, 'USD/t': 2, 'USD/MMBtu': 3}
+   retailfuel: {'USD/gal': 41}
+   heating: {'USD/gal': 140}
+   retailpower: {'USD/MWh': 248}
+   plantfuel: {'USD/MMBtu': 98, 'USD/short ton': 45}
+   metals: {'USD/lb': 1, 'USD/t': 8}
+   rates: {'percent': 3}
+   carbon: {'USD/t CO2e': 4}
+   costs: {'MW': 1, 'USD/MWh': 1}
+   cents or kWh units: [('fred-dgs2', 'percent'), ('fred-dgs10', 'percent'), ('fred-dgs30', 'percent')]
+   sources naming real dollars: ['ERCOT, Historical Real-Time ORDC and Reliability Deployment Price Adders, report NP6-792-ER (ercot_rtm_price_adders)', 'ERCOT, settlement point prices at the load zones, day-ahead and real time (ercot_zone_prices_history)', "ERCOT, the hub average's real-time settlement point price (ercot_all_hub_prices_history, iso_rtm_hub_prices) at the 4CP intervals of ercot_4cp_intervals", 'the day-ahead and real-time rows above']
+
+== 6. each row's source
+      6 ('battery', 'CAISO', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+     12 ('battery', 'ERCOT', 'ERCOT, settlement point prices at the load zones, day-ahead and real time (ercot_zone_prices_history)')
+     12 ('battery', 'ERCOT', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      4 ('battery', 'SPP', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      3 ('da_rt', 'CAISO', 'the day-ahead and real-time rows above')
+     10 ('da_rt', 'ERCOT', 'the day-ahead and real-time rows above')
+      2 ('da_rt', 'SPP', 'the day-ahead and real-time rows above')
+      6 ('peak', 'CAISO', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      6 ('peak', 'ERCOT', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      6 ('peak', 'SPP', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      6 ('power', 'CAISO', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      1 ('power', 'ERCOT', 'ERCOT, Historical Real-Time ORDC and Reliability Deployment Price Adders, report NP6-792-ER (ercot_rtm_price_a')
+     12 ('power', 'ERCOT', 'ERCOT, settlement point prices at the load zones, day-ahead and real time (ercot_zone_prices_history)')
+      5 ('power', 'ERCOT', "ERW, ERCOT's nodes against the hub average by month, from ERCOT's day-ahead settlement point prices (node_basi")
+     12 ('power', 'ERCOT', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
+      4 ('power', 'SPP', "the grid operator's published prices (iso_hub_prices_history, ercot_all_hub_prices_history and the rolling hub")
