@@ -23,8 +23,8 @@ From chain 720 (the forecast and equities pages; its note `docs/state/note_2026-
 
 | Item | State | Session |
 |---|---|---|
-| Its landing rows 63 to 67 (`docs/state/landing_request_portable.md`) landed at 13:45 and 16:59 UTC on 27 November, after its last read of production (13:09 UTC): `/forecast`'s new views, more hubs, the second problem set, the phone's links and the newest period filed are not yet read on production | open: part B | 11600 |
-| The forecast's files of the desktop's second window (35 more places, the hubs' files, its landing row 9) and its request 15 (which place shows a hub): whether production lists 64 places and draws "More hubs" | open: part B | 11600 |
+| Its landing rows 63 to 67 (`docs/state/landing_request_portable.md`) landed at 13:45 and 16:59 UTC on 27 November, after its last read of production (13:09 UTC): `/forecast`'s new views, more hubs, the second problem set, the phone's links and the newest period filed are not yet read on production | done in part B: read on production at both widths (the review's sections on `/forecast`, `/equities`, the board's group and the problem sets) | 11600 |
+| The forecast's files of the desktop's second window (35 more places, the hubs' files, its landing row 9) and its request 15 (which place shows a hub): whether production lists 64 places and draws "More hubs" | done in part B: production lists 64 places and draws "More hubs" (the review's section on `/forecast`) | 11600 |
 | Data request 581 (a company's quarter that does not agree with its own six or nine months, 266 places): the desk's note landed at `e20f758cb`; the page files take it at the next daily build | open: seen in part B | 11600 |
 | Data request 573 (the board's older row "Energy equities" beside the new group) | waiting on the desk: on the first equity figure shown | 11600 |
 | The problem set "a segment beside an energy price" | waiting still: no segment has a line while share prices are held; the set on a producer's filed figures stands in its place (row 65, landed) | 11600 |
@@ -35,9 +35,9 @@ From chain 750 (the second window's browser read; its note `docs/state/note_2026
 
 | Item | State | Session |
 |---|---|---|
-| The sweep of the 616 method pages at 390 px, stopped for memory on 26 November and not run again | open: part B, if memory allows, in the foreground and in parts | 11600 |
-| The site's own figure check over its whole list on production, stopped the same way (run since on the five tools' addresses only) | open: part B, in parts | 11600 |
-| The first minute read once more with the new pages in the menu and the tour (`/forecast`, `/equities`, the board's group) | open: part B | 11600 |
+| The sweep of the 616 method pages at 390 px, stopped for memory on 26 November and not run again | done in part B, 12:20 to 12:27 UTC, and again after the second landing (the review, "Every method page at 390 px") | 11600 |
+| The site's own figure check over its whole list on production, stopped the same way (run since on the five tools' addresses only) | done in part B: run whole, 15,217 of 15,244 (the review, "The site's own figure check") | 11600 |
+| The first minute read once more with the new pages in the menu and the tour (`/forecast`, `/equities`, the board's group) | done in part B, 12:15 UTC, and again after the second landing | 11600 |
 | Rows CP1 and CP2 of `docs/reviews/browser-read-2026-11-26.md`, both on the datacenter page: the table of prices by hour 1,677 px wide at 390 px in the Grids view; the All grids tab not following the back button | filed for the old laptop and the desk; their state read in part A's ground (the All grids tab is where this chain builds) | 11600 |
 | Rows I1 to I5 (the datacenter view of `/impact`, the desktop's third window's) and R1 (`/research`'s small example charts) | filed for their owners; `/impact` is read again in part B and its faults filed, not fixed | 11600 |
 | The fourteen lines under "What waits for Samuel" in its note | for Samuel's ruling, each page left as it is; not copied here | 11600 |
@@ -73,7 +73,7 @@ From chain 750 (the second window's browser read; its note `docs/state/note_2026
 | `/impact` with coal, biopower, the trough and the 93 announced projects | done at 11:15 to 11:26 UTC: 93 of 93 projects picked and each opens its document; 353 of 354 checks on their figures (the one that differs is said by the page itself); each plant type clean at both widths, 72 of 72 at each; the hand 4 of 4. Row I4 of 26 November is mended on production; row I7 (two periods in one line), for the old laptop's audit | 11600 |
 | The sweep: the 173 addresses of the site's check list and ten more at 1280 and 390 px (183 addresses, 508 and 493 charts), each thing it marked looked at in a picture | done at 11:28 to 11:43 UTC. Rows G2 (the Grid tool's ten addresses are 506 px wide on a phone, under a note that prints a run's raw error; data request 587), CH1 to CH3 (chart labels over each other on `/datacenters?view=grids`, `/cost-of-power` at 390 px and `/emissions` at 390 px), L1 (an address with "undefined" on `/data/licenses`; data request 588). Pictures in the review's `sweep/` folder | 11600 |
 | The first minute with the new pages on production | done at 12:15 UTC: 54 of 54 addresses of the menu, the home page, the foot and the tour answer; unchanged since 26 November | 11600 |
-| The board's equities group; the problem set "A producer beside the price of oil"; the 616 method pages at 390 px; `/forecast` again after the daily run of 17:00 UTC (data requests 582 and 583) | open | 11600 |
+| The board's equities group; the problem set "A producer beside the price of oil"; the 616 method pages at 390 px; `/forecast` again after the daily run of 17:00 UTC (data requests 582 and 583) | done, each in the review; `/forecast` after the run of 17:00 UTC was read at 17:13 UTC (still Saturday under "Tomorrow") and is read once more before the stop | 11600 |
 
 ## Part C: after parts A and B
 
@@ -141,13 +141,14 @@ From chain 750 (the second window's browser read; its note `docs/state/note_2026
 | Part C, the rest of the read on production after the landing (17:01 to 17:11 UTC): the phone's five cases by a finger (31 pictures, the page 390 of 390 px in every state); every list of five places, 73 of 73; the keyboard's five cases, 24 of 24; the site's value check on the tab, 1,550 of 1,550 (a first run compared with this laptop's older files and gave 1,526: main merged into the look branch, then whole); the tab's load, a first 4.0 s on a phone then a median of 1.15 s, 0.95 s at 1280 px, the page 2,699 KB (2,245 before); rows 69 to 73 as their rows say (8 of 8, 15 of 15, 13 of 13); the old laptop's rows 144 to 147 on production. Written into the review ("The section and the mends on production"), with five pictures; the note says "on production since 16:57 UTC" | done | 11600 |
 | The landed regions files read for a figure under a part they mark held or paused (17:15 UTC, `runs/c780/regions_held_leaves.py`): 37 place files, 53 sections or lists marked "license needed" or "paused", none with a numeric leaf | done | 11600 |
 | `/forecast`'s day at 17:13 UTC: still Saturday 28 November under "Tomorrow" (data request 582 annotated) | read; again before the stop | 11600 |
+| Every JSON file under `site/public` (1,396) searched the same way (17:23 UTC, `runs/c780/public_json_held.py`): none holds a price figure on an entry named for a held or paused grid | done | 11600 |
 | Every CSV under `site/public` (163) searched for a price figure on a row named for a held or paused grid in a column (17:01 UTC, `runs/c780/public_csv_held.py`): one file, `findings/erw_2026_grids_spikes_batteries.csv`; with the event card's data file (the control in a column of its own), both in data request 591 | filed | 11600 |
 | GitHub's run for the gate (`code branch`, run 46164239007) began at 16:16 UTC; the desk's two earlier gates took 38 and 43 minutes there | read, 16:20 UTC | 11600 |
 | Part C, the review read again for the rows that name this machine's files (16:16 UTC): each named with its state at the review's foot | done | 11600 |
 | Part C, the review read again for rows that name this machine's files (13:21 UTC): row CP2's cause (mended, row 69); the old laptop's weekend page names the tab once (more than 500 keyboard stops, a line for Samuel already); no other machine's line since 10:37 UTC names the section's files but the desktop's answers to requests 584 to 586 and 589 | done; read again before the stop | 11600 |
 | Part C, the phone's width: every bar chart of that kind read on production at 390 px (13:19 UTC): seven charts on four pages, each 358 px wide, a figure's line 8 px, no sideways scroll of its frame; at 1280 px 798 to 1,120 px wide | done; the review's row CH4 | 11600 |
 | Part C, the desktop's newest regions files (`origin/wip/c760-regions` at `910503a55`, built 12:57 UTC; its answer to data request 589: a region that is one operator's grid and that operator share mix and carbon; a fuel in words with its key): the section drawn on them without a build, every one of the 38 places opened: 10,966 figures beside their files, none differing, no odd word; Texas and ERCOT each hold both halves | done, 13:17 UTC (`runs/c780/render_real_c.out`) | 11600 |
-| The section seen again on production after a landing of the regions files | waiting: neither the section nor the desktop's files have landed (main holds the three example files at 12:54 UTC) | 11600 |
+| The section seen again on production after a landing of the regions files | done at 16:57 to 17:11 UTC, after the desk's third landing (the rows above); again if newer regions files land before the stop | 11600 |
 
 ## Decisions made without you
 

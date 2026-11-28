@@ -1,0 +1,25 @@
+main: cec0c3a90
+== rows 150 to 160: head an ancestor of main; each file the branch changed equal on main
+row 150 wip/audit-changed-2 e0a08c880 ancestor=no files_equal_on_main=0/5 remote=e0a08c880
+row 151 wip/audit-changed-3 f7cfaed0a ancestor=no files_equal_on_main=0/4 remote=f7cfaed0a
+row 152 wip/audit-changed-4 3af51d294 ancestor=no files_equal_on_main=0/3 remote=3af51d294
+row 153 wip/audit-changed-12 6f727b794 ancestor=no files_equal_on_main=0/3 remote=6f727b794
+row 154 wip/audit-changed-32 b2b1e5ea0 ancestor=no files_equal_on_main=0/5 remote=b2b1e5ea0
+row 155 wip/audit-changed-41 4f8f347e3 ancestor=no files_equal_on_main=0/6 remote=4f8f347e3
+row 156 wip/audit-changed-51 1799c60ff ancestor=no files_equal_on_main=0/3 remote=1799c60ff
+row 157 wip/audit-allgrids-2 3e9f6df0f ancestor=no files_equal_on_main=0/3 remote=3e9f6df0f
+row 158 wip/audit-allgrids-4 18ae387c7 ancestor=no files_equal_on_main=0/7 remote=18ae387c7
+row 159 wip/audit-allgrids-5 20979423d ancestor=no files_equal_on_main=0/3 remote=20979423d
+row 160 wip/audit-changed-60 0ffcbdf8d ancestor=no files_equal_on_main=0/2 remote=0ffcbdf8d
+== wip/ready-* trial merges (conflict at gate 3 / at main)
+origin/wip/ready-board-equities-one-line gate3=conflict main=conflict files: docs/methods/equities.md 
+origin/wip/ready-board-week-calendar gate3=conflict main=conflict files: docs/methods/price_board.md site/components/board/BoardView.tsx site/components/board/Workbench.tsx 
+origin/wip/ready-conditions-adder-one gate3=conflict main=conflict files: docs/methods/grid_conditions.md site/app/conditions/page.tsx 
+origin/wip/ready-conditions-alerts-by-notice gate3=conflict main=conflict files: docs/methods/grid_conditions.md site/app/conditions/page.tsx 
+origin/wip/ready-conditions-screen-hours gate3=conflict main=conflict files: docs/methods/grid_conditions.md 
+origin/wip/ready-congestion-keys gate3=conflict main=conflict files: site/app/congestion/page.tsx 
+origin/wip/ready-congestion-operator-clock gate3=conflict main=conflict files: docs/methods/grid_congestion.md site/app/congestion/Decisions.tsx 
+origin/wip/ready-congestion-places gate3=conflict main=conflict files: docs/methods/grid_congestion.md 
+origin/wip/ready-equities-year-revenue gate3=conflict main=conflict files: docs/state/page_files_equities.md 
+origin/wip/ready-trader-offpeak gate3=conflict main=conflict files: site/components/board/BoardView.tsx 
+ready branches checked: 127; conflicting: 10

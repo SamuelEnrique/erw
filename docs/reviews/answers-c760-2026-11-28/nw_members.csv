@@ -1,0 +1,15 @@
+# Chain 760, five-tools data request 94: regions' figures under the 90 percent member rule (now) and each member over its own span (span). Period 2025-11-01..2026-10-31, prior 2024-11-01..2025-10-31. From eia930_ba_demand_hourly and eia930_ba_supply_hourly (EIA-930, public) as on this machine, 2026-11-28T18:13:58Z; runs/c760/nw_members.py with warehouse/derived/siting_regions.py's loaders and screen.
+region,members,dropped,peak_now,peak_span,prior_now,prior_span,growth_now,growth_span,import_share_now,import_share_span,import_hours_now,import_hours_span
+region-cal,5,,61700,61700,54517,54517,13.2,13.2,17.3,17.3,8350,8367
+region-car,6,YAD (0 of 17520 hours),47222,47222,47130,47130,0.2,0.2,2.3,2.3,8295,8315
+region-cent,2,SPA (10062 of 17520 hours),57964,58002,54411,54448,6.5,6.5,-2.3,-2.4,8736,5326
+region-fla,10,NSB (0 of 17520 hours),54679,54679,54587,54587,0.2,0.2,1.0,1.0,8110,8213
+region-mida,2,OVEC (0 of 17517 hours),162648,162648,160560,160560,1.3,1.3,-1.1,-1.1,8713,8713
+region-midw,6,EEI (0 of 17520 hours);GLHB (0 of 17520 hours);SIKE (0 of 17520 hours),132818,132818,131923,131923,0.7,0.7,2.8,2.8,8721,8721
+region-ne,1,,25289,25289,25898,25898,-2.4,-2.4,4.6,4.6,8757,8757
+region-nw,24,AVRN (0 of 17520 hours);BHBA (3666 of 17520 hours);GRID (0 of 17520 hours);GWA (0 of 17520 hours);SWPW (5131 of 17520 hours);WACM (12273 of 17520 hours);WAUE (0 of 17520 hours);WAUW (12380 of 17520 hours);WWA (0 of 17520 hours),60319,66146,58784,64107,2.6,3.2,-4.7,-3.6,8723,7024
+region-ny,1,,31097,31097,31857,31857,-2.4,-2.4,11.5,11.5,8754,8754
+region-se,3,AEC (0 of 17518 hours);SEPA (0 of 17518 hours),47809,47809,46490,46490,2.8,2.8,-5.7,-5.7,8687,8687
+region-sw,10,DEAA (0 of 17520 hours);GRIF (0 of 17520 hours);GRMA (0 of 17520 hours);HGMA (0 of 17520 hours),27416,27416,27330,27330,0.3,0.3,-11.6,-11.6,8454,8455
+region-ten,1,,33092,33092,35086,35086,-5.7,-5.7,4.0,4.0,8758,8758
+region-tex,1,,91075,91075,83597,83597,8.9,8.9,0.1,0.1,8712,8712

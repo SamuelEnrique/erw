@@ -1,0 +1,2 @@
+places with an own price hub: {'ba-ciso': 'caiso:TH_SP15_GEN-APND', 'ba-erco': 'ercot:HB_NORTH', 'ba-swpp': 'spp:SPPNORTH_HUB', 'region-cal': 'caiso:TH_SP15_GEN-APND', 'region-cent': 'spp:SPPNORTH_HUB', 'region-tex': 'ercot:HB_NORTH'}
+hubs where the page's grid rule and shown_for differ: 0 of 11
