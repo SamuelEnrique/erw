@@ -381,4 +381,11 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        code = main()
+    except OSError as e:
+        # five-tools data request 96 (the audit of the All grids tab, 28 November 2026): a table not on the machine is an
+        # input that cannot be read, exit 2 as the docstring says, not a difference (1)
+        print(f"cannot read the inputs: {e}")
+        code = 2
+    sys.exit(code)
