@@ -30,7 +30,7 @@ const TABLES = ["eia930_ba_demand_hourly", "generation_outages_hourly", "constra
 // reader to Redivis for tables it does not hold. The page files are where the figures are.
 const PAGE_FILES_URL = "https://github.com/SamuelEnrique/erw/tree/main/site/data/conditions";
 const DOWNLOAD_WORDS = <>none yet. Four of this page&apos;s five tables (EIA-930 demand, outages, constraints and alerts) are in neither the site&apos;s live set nor Redivis: they were first written after Redivis version 1 was prepared. The fifth, ERCOT&apos;s adders (ercot_rtm_price_adders), is in Redivis version 1, not yet released. Every figure the page draws is in its page files, <a href={PAGE_FILES_URL}>site/data/conditions</a>, one a grid, in the ERW&apos;s public repository: each day&apos;s figures since July 2018 and the hours of the windows kept hour by hour, but not every hour they are taken from</>;
-const STRIP_NAMES: Record<string, string> ={ demand: "Demand and forecast", out: "Out of service", constraints: "Constraints binding", scarcity: "Scarcity adder", alerts: "Alerts", reserves: "Reserves against the requirement" };
+const STRIP_NAMES: Record<string, string> = { demand: "Demand and forecast", out: "Out of service", constraints: "Constraints binding", scarcity: "Scarcity adder", alerts: "Alerts", reserves: "Reserves against the requirement" };
 
 /** Session 11000 (chain 750): the clock a file's days and hours run on, said once. The files write `time` as a whole
  *  phrase ("America/Chicago clock time for days and hours"); a file that gave the zone alone would still read right. */
