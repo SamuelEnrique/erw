@@ -905,6 +905,10 @@ def build_mix_carbon(place, P, S, fuel, carbon):
                            "EIA's 13 regions only" if place["kind"] != "region" else
                            "not held: no net generation by source held for this region in the period")
     ca = carbon[carbon.ba == carbon_code]
+    if "from_emissions" in ca.columns and ca.from_emissions.fillna(False).any():
+        csrc = S.key("emissions", "eia930_all_emissions", "EIA",
+                     "EIA's hourly CO2 estimates (Hourly Electric Grid Monitor workbooks); intensity = consumed CO2 over "
+                     "demand, docs/methods/emissions.md")
     c = ca[P.inside(ca.ts_utc)]
     if carbon_code != code and not c.empty:
         sec["intensity_from"] = carbon_code
@@ -1164,6 +1168,27 @@ def build(out_dir, today=None):
                   keep=lambda c: (c.variable == "intensity_demand") & P.deep(c.ts_utc))
     carbon["ba"] = carbon.entity.str.replace("eia930:", "", regex=False)
     carbon["v"] = num(carbon.value)
+    region_members = {p["code"]: p["members"] for p in places if p["kind"] == "region"}
+    # part F: where carbon_intensity_hourly holds no place, its intensity is EIA's consumed CO2 over the place's demand
+    # (docs/methods/emissions.md, intensity_demand), from eia930_all_emissions, which holds the 17 authorities and the
+    # 13 regions once eia930_emissions.py --more has run (weekly)
+    have = set(carbon.ba.unique())
+    emis = read("eia930_all_emissions", ["entity", "variable", "ts_utc", "value"],
+                keep=lambda c: (c.variable == "co2_emissions_consumed") & P.deep(c.ts_utc))
+    if emis is not None and not emis.empty:
+        emis["code"] = emis.entity.str.replace("eia930:", "", regex=False)
+        emis = emis[~emis.code.isin(have)]
+        emis["co2"] = num(emis.value)
+        extra = []
+        for code, g in emis.groupby("code"):
+            d = members_sum(dem, region_members.get(code, [code])) if code in region_members else \
+                dem[dem.ba == code][["ts_utc", "v"]]
+            j = g[["ts_utc", "co2"]].merge(d, on="ts_utc").dropna()
+            j = j[j.v > 0]
+            if len(j):
+                extra.append(pd.DataFrame({"ba": code, "ts_utc": j.ts_utc, "v": j.co2 * 1000 / j.v, "from_emissions": True}))
+        if extra:
+            carbon = pd.concat([carbon.assign(from_emissions=False)] + extra, ignore_index=True)
     print("EIA-930 read", flush=True)
 
     prices = {op: hourly_prices(op, P) for _pid, op, _ba, _n in OPERATORS if op not in HELD_OP}
