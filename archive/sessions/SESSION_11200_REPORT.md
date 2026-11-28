@@ -38,7 +38,6 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 - The first trial of five-tools request 63 drew the ledger's own making; rerun with the ledger set aside.
 - Gate 3's first full run failed its site build for memory while a replication ran beside it; rerun.
 - Drive C filled (1 GB free at 14:14 UTC): the SPP South pull, run with `--out-dir warehouse/output`, put its 31 GB raw capture under `warehouse/output/raw/`. A scratch back-pull died on the full disk and gate 3's second run failed 165 tests on it. The capture was gzipped in place (SHA-256 checked, 25.7 GB freed) and moved to `warehouse/raw/`; a memory note written.
-
 - Two gate runs failed tonight on tests I had not run first: gate 5 (`05d035d32`) on the research replication's do-file and held-callout count (tests 3701, 474, 5074), and gate 7 (`595ae3d5f`) on the brand block's selector text (tests 238, 267, 268). Each fixed and gated again; a grep of the tests for the files changed, before the gate, would have caught both.
 - Two sed edits misfired (a backslash in a pattern; a replacement that wrote a placeholder line into render-cards.mjs); both seen at once and redone with Edit.
 
