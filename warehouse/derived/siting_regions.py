@@ -723,7 +723,11 @@ def build_price(place, P, S, prices, names):
     for o in ops:
         held = HELD_OP.get(o)
         if held and not HUBS.get(o):
-            hubs.append({"hub_id": None, "hub": None, "operator": "op-" + o, "market": None, "status": held})
+            # the held market's price source, named and held (finding 5 of the audit of 28 November 2026), so the
+            # counts that would come from it (the hours of negative price) can name it
+            k = S.key(f"iso_prices_{o}", "iso_hub_prices_history", {"isone": "ISO-NE"}.get(o, o.upper()), match=("entity", o + ":"))
+            S.used[k].update(license="internal", held=held)
+            hubs.append({"hub_id": None, "hub": None, "operator": "op-" + o, "market": None, "status": held, "src": k})
             continue
         for ent, hname in HUBS[o]:
             if ref_hub is None and not held:
@@ -734,6 +738,10 @@ def build_price(place, P, S, prices, names):
                     f"iso_prices_{o}", "iso_hub_prices_history", {"isone": "ISO-NE"}.get(o, o.upper()),
                     match=("entity", o + ":"))   # one operator's rows: its own report's address (request 586)
                 if held:
+                    # data request 90 and the audit of 28 November 2026 (finding 5): the source of a held market's
+                    # prices says it is held, as each of its cells does; it was written "public" with no hold
+                    if src in S.used:
+                        S.used[src].update(license="internal", held=held)
                     for k, _l, u in SECTIONS[0][2]:
                         h[k] = cell(None, u, P.label, src, held)
                     hubs.append(h)
@@ -749,6 +757,12 @@ def build_price(place, P, S, prices, names):
                 h["mean"] = cell(rnd(x.v.mean(), 2) if n else None, "USD/MWh", per, src, why if n else "not held: no hour held")
                 h["mean"]["trend"] = trend(P, xa.hour, xa.v, "mean")
                 h["mean"]["years"] = years_of(P, xa.hour, xa.v, "mean")
+                if h["mean"]["held"]:
+                    # the contract's dated line of 28 November (2): a held cell's trend is all null (finding 5 of the
+                    # audit of 28 November 2026: a hub held "too few" carried its months)
+                    for part in ("trend", "years"):
+                        if isinstance(h["mean"].get(part), dict):
+                            h["mean"][part]["v"] = [None] * len(h["mean"][part]["v"])
                 h["p95"] = cell(rnd(x.v.quantile(0.95), 2) if n else None, "USD/MWh", per, src, why if n else "not held: no hour held")
                 h["hours_over_100"] = cell(int((x.v > 100).sum()), "hours", per, src, why if n else "not held: no hour held")
                 h["hours_below_0"] = cell(int((x.v < 0).sum()), "hours", per, src, why if n else "not held: no hour held")
@@ -979,7 +993,17 @@ def build_imports(place, P, S, dem, reg, ti, pairs, rpairs, names):
     return sec
 
 
-def build_spare(place, P, S, curt, neg_ref, price_status=None):
+def price_source(price):
+    """The source key of a place's price section: its first hub's, or the held market's (None: no price at all)."""
+    for h in price.get("hubs") or []:
+        if isinstance(h.get("mean"), dict) and h["mean"].get("src"):
+            return h["mean"]["src"]
+        if h.get("src"):
+            return h["src"]
+    return None
+
+
+def build_spare(place, P, S, curt, neg_ref, price_status=None, price_src=None):
     src = S.key("curtailment", "iso_curtailment_monthly", "CAISO; SPP")
     op = place.get("op")
     ops = [op] if op else [OP_OF_BA[b] for b in place["members"] if b in OP_OF_BA]
@@ -1006,7 +1030,9 @@ def build_spare(place, P, S, curt, neg_ref, price_status=None):
     else:
         # done-line request 590: a market whose price is held says why, as its price section does
         why = price_status if price_status and price_status != "shown" else "not a market: no public hub price for this place"
-        sec["negative_price_hours"] = cell(None, "hours", P.label, src, why)
+        # the source of a price count is the price's, not the curtailment's (finding 5 of the audit of 28 November
+        # 2026: ISO-NE's held hours named CAISO's and SPP's curtailment table as their source); none where no price is
+        sec["negative_price_hours"] = cell(None, "hours", P.label, price_src or src, why)
     return sec
 
 
@@ -1264,7 +1290,8 @@ def build(out_dir, today=None):
             "large_load": build_large_load(place, S, rules, totals, laws, pstates),
             "mix_carbon": build_mix_carbon(place, P, S, fuel, carbon),
             "imports": build_imports(place, P, S, dem, reg, ti, pairs, rp, names),
-            "spare": build_spare(place, P, S, curt, neg_ref, price["status"]),
+            "spare": build_spare(place, P, S, curt, neg_ref, price["status"],
+                                 price_source(price)),
             "forecast": build_forecast(place, S, scores),
             "datacenters": build_datacenters(place, S, fac, proj),
         }
