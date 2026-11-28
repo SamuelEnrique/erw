@@ -492,7 +492,12 @@ export function BandChart({ id, x, lo, hi, avg, last, cur, names, unit, label, h
   const line = (vs: (number | null)[]) => { let d = "", open = false; vs.forEach((v, i) => { if (v === null) { open = false; return; } d += `${open ? "L" : "M"}${px(i).toFixed(1)},${py(v).toFixed(1)} `; open = true; }); return d; };
   const heldBand = x.map((_, i) => (lo[i] !== null && hi[i] !== null ? i : -1)).filter((i) => i >= 0);
   const band = heldBand.length ? `M${px(heldBand[0]).toFixed(1)},${py(hi[heldBand[0]]!).toFixed(1)} ` + heldBand.map((i) => `L${px(i).toFixed(1)},${py(hi[i]!).toFixed(1)}`).join(" ") + " " + [...heldBand].reverse().map((i) => `L${px(i).toFixed(1)},${py(lo[i]!).toFixed(1)}`).join(" ") + " Z" : "";
-  const everyK = Math.max(1, Math.ceil((n * Math.max(1, ...x.map((s) => textWidth(s, 11)))) / (plotR - L)));
+  // chain 780 (session 11600, row CH8 of the read of 28 November): the labels under the band keep 6 px between one
+  // and the next, and the first has the room it takes: it is written from the left edge and the others about their
+  // middles, so the second stood on it (measured on /supply: 6 px over at 1280 px, 10 px at 390 px, "2 Jan27 Mar").
+  // The room a label needs is the widest's width, or the first's whole width and half the widest's, and 6 px
+  const widestB = Math.max(1, ...x.map((s) => textWidth(s, 11)));
+  const everyK = Math.max(1, Math.ceil((n * (Math.max(widestB, textWidth(x[0] ?? "", 11) + widestB / 2) + 6)) / (plotR - L)));
   const onMove = (e: React.MouseEvent<SVGSVGElement>) => { const r = e.currentTarget.getBoundingClientRect(); setHover(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - r.left - L) / (plotR - L)) * (n - 1))))); };
   const endOf = (vs: (number | null)[]) => { const i = vs.map((v, j) => (v === null ? -1 : j)).filter((j) => j >= 0).pop(); return i === undefined ? null : py(vs[i]!); };
   const ends = [{ name: names[3], y: endOf(cur), color: "var(--color-accent)" }, { name: names[2], y: endOf(last), color: "var(--color-fuel-gas)" }, { name: names[1], y: endOf(avg), color: "var(--color-muted)" },

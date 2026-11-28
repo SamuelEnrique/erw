@@ -109,5 +109,58 @@ class TheHeatChart(unittest.TestCase):
         self.assertNotIn(EM, self.chart)
 
 
+class TheBandChart(unittest.TestCase):
+    """Row CH8 of the read of 28 November: the dates under /supply's storage charts ran together ("2 Jan27 Mar").
+
+    The band chart writes its first label from the left edge and the others about their middles, with no room
+    between two: measured on production, the second stood 6 px on the first at 1280 px and 10 px at 390 px, and the
+    others had 0 to 6 px between them. A label now has the widest's width, or the first's whole width and half the
+    widest's, and 6 px.
+    """
+
+    def setUp(self):
+        self.chart = src("site", "components", "svgchart.tsx")
+
+    def every_k(self, labels, plot):
+        n = len(labels)
+        widest = max([1] + [text_width(s, 11) for s in labels])
+        need = max(widest, text_width(labels[0], 11) + widest / 2) + 6
+        return max(1, math.ceil(n * need / plot))
+
+    def gaps(self, labels, plot, k):
+        """The room between neighbouring labels as the chart places them: the first from the left, the rest centred."""
+        n = len(labels)
+        at = [i for i in range(n) if i % k == 0]
+        box = []
+        for i in at:
+            x = i / max(1, n - 1) * plot
+            w = text_width(labels[i], 11)
+            box.append((x, x + w) if i == 0 else (x - w / 2, x + w / 2))
+        return [round(box[j + 1][0] - box[j][1], 1) for j in range(len(box) - 1)]
+
+    def test_the_rule_as_written(self):
+        self.assertIn("const widestB = Math.max(1, ...x.map((s) => textWidth(s, 11)));", self.chart)
+        self.assertIn('const everyK = Math.max(1, Math.ceil((n * (Math.max(widestB, textWidth(x[0] ?? "", 11) + widestB / 2) + 6)) / (plotR - L)));', self.chart)
+        self.assertNotIn("const everyK = Math.max(1, Math.ceil((n * Math.max(1, ...x.map((s) => textWidth(s, 11)))) / (plotR - L)));", self.chart)
+        # the first label is still written from the left edge, the others about their middles
+        self.assertIn('textAnchor={i === 0 ? "start" : "middle"}', self.chart)
+
+    def test_fifty_two_weeks_on_a_phone_and_on_a_wide_screen(self):
+        weeks = ["2 Jan", "9 Jan", "16 Jan", "23 Jan", "30 Jan", "6 Feb", "13 Feb", "20 Feb", "27 Feb", "6 Mar", "13 Mar", "20 Mar", "27 Mar"] + [f"{d} Xxx" for d in range(10, 49)]
+        self.assertEqual(len(weeks), 52)
+        for plot, old_k in ((174, 12), (328, 6)):
+            # the rule as it was: neighbours had no room, and the second label stood on the first
+            widest = max(text_width(s, 11) for s in weeks)
+            was = max(1, math.ceil(len(weeks) * widest / plot))
+            self.assertEqual(was, old_k)
+            self.assertLess(min(self.gaps(weeks, plot, was)), 0)
+            k = self.every_k(weeks, plot)
+            self.assertGreater(k, was)
+            self.assertGreaterEqual(min(self.gaps(weeks, plot, k)), 5.9, (plot, k, self.gaps(weeks, plot, k)))
+
+    def test_few_labels_with_room_are_all_written(self):
+        self.assertEqual(self.every_k(["Jan", "Feb", "Mar", "Apr"], 400), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
