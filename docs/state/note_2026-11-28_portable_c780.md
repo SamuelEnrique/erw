@@ -1,6 +1,6 @@
 # Chain 780, the portable laptop: the All grids tab's new section, and the browser read of 28 November (note for Samuel)
 
-Energy Research Warehouse (ERW). Kept current through the night; state at 14:24 UTC on 28 November 2026. Session 11600. The chain's first commit was at 10:37 UTC; it stops twelve hours after. Step by step: `docs/state/progress_c780.md`. The read: `docs/reviews/browser-read-2026-11-28.md`. The report: `archive/sessions/SESSION_11600_REPORT.md`.
+Energy Research Warehouse (ERW). Kept current through the night; state at 15:13 UTC on 28 November 2026. Session 11600. The chain's first commit was at 10:37 UTC; it stops twelve hours after. Step by step: `docs/state/progress_c780.md`. The read: `docs/reviews/browser-read-2026-11-28.md`. The report: `archive/sessions/SESSION_11600_REPORT.md`.
 
 ## 1. The new section: "Where the next gigawatts can go"
 
@@ -40,7 +40,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 14:24 
 - **A link from a hover to the publisher's report** is drawn where the file gives an address: the place's own operator's for a table of several publishers. The first files gave one address a source, the wrong document for most places; the desktop corrected it at 12:10 UTC (data request 586). Where a file gives none, the source is in words.
 - **No score, no rank, no advice, no colour.** No map: the site has none of the regions to reuse.
 
-**Seen:** nine builds, at 1280 px with a mouse and 390 px with a finger; the last on main's own regions files with nothing put in place; the keyboard alone from the top of the tab to its foot; the five readers' cases taken on a phone's width with a picture at every step. An accessibility audit found no item in the section, and one of the tab's own that was there before (filed for the desk).
+**Seen:** twelve builds, at 1280 px with a mouse and 390 px with a finger; the ninth on main's own regions files with nothing put in place, the last on the desktop's newest (37 places); every list of five places measured on a phone's width (each row's name stays in place and every column is seen whole beside it); the keyboard alone from the top of the tab to its foot; the five readers' cases taken on a phone's width with a picture at every step. An accessibility audit found no item in the section, and one of the tab's own that was there before (filed for the desk).
 
 **Two things the files say that you may notice** (asked of the desktop, data request 590): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source lists other operators' report codes beside its own.
 
