@@ -44,6 +44,8 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 15:13 
 
 **Two things the files on main say that you may notice until the desktop's next files land** (data request 590, answered in its files of 14:10 UTC): PJM's, NYISO's, ISO-NE's and MISO's "Hours of negative price" read "not a market", where the reason is the license or the pause; and a figure's source lists other operators' report codes beside its own.
 
+**The tab is heavy, and the section adds to it.** The tab's page is 1.2 MB of markup with the section (95 KB as it travels): the section is 182 KB of that; the tab's own hub table is 855 KB, more than half of it the words of its hovers. The tab took 4.5 seconds to load on a phone before the section. Its load is measured on production before and after the landing (the review, part C).
+
 ## 2. A fault of the whole tab, found on the way and mended: the back button
 
 - **What you would have met** (row CP2 of the read of 26 November): on the All grids tab, change the Profile list to "flexible", press the browser's back button: the address goes back and the page does not.
