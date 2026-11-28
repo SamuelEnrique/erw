@@ -4711,7 +4711,7 @@
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-12",
+   "name": "the findings library's cards as computed by 2026-11-28",
    "claims_tested": 26,
    "claims_passing": 14,
    "alpha": 0.05,
@@ -4720,19 +4720,19 @@
    "claims_of_this_card": 15,
    "q_bh": {
     "ercot_reg_multiple_p": 4.0419933469286915e-05,
-    "ercot_reg_hours1000_p": 0.05825882598346922,
-    "ercot_reg_top1_p": 0.03760616262602431,
+    "ercot_reg_hours1000_p": 0.06311372814875833,
+    "ercot_reg_top1_p": 0.041024904682935605,
     "caiso_reg_multiple_p": 0.09360937263012424,
-    "caiso_reg_hours1000_p": 0.4008019534147946,
+    "caiso_reg_hours1000_p": 0.41902022402455796,
     "caiso_reg_top1_p": 0.09360937263012424,
-    "nyiso_reg_multiple_p": 0.07303249885922462,
+    "nyiso_reg_multiple_p": 0.07865038338685729,
     "nyiso_reg_hours1000_p": 0.21758516586573054,
     "nyiso_reg_top1_p": 0.006122688133020082,
-    "isone_reg_multiple_p": 0.6494242076076964,
-    "isone_reg_hours1000_p": 0.4180468198269988,
-    "isone_reg_top1_p": 0.5139333680988841,
+    "isone_reg_multiple_p": 0.6754011759120043,
+    "isone_reg_hours1000_p": 0.4362227685151292,
+    "isone_reg_top1_p": 0.5353472584363376,
     "spp_reg_multiple_p": 0.21758516586573054,
-    "spp_reg_hours1000_p": 0.23625678719228116,
+    "spp_reg_hours1000_p": 0.2475071103919136,
     "spp_reg_top1_p": 0.0898709552314038
    }
   },

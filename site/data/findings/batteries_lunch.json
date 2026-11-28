@@ -573,7 +573,7 @@
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-12",
+   "name": "the findings library's cards as computed by 2026-11-28",
    "claims_tested": 26,
    "claims_passing": 14,
    "alpha": 0.05,
@@ -582,8 +582,8 @@
    "claims_of_this_card": 3,
    "q_bh": {
     "reg_multiple_p": 4.0419933469286915e-05,
-    "reg_hours1000_p": 0.05825882598346922,
-    "reg_top1_p": 0.03760616262602431
+    "reg_hours1000_p": 0.06311372814875833,
+    "reg_top1_p": 0.041024904682935605
    }
   },
   "newey_west": {

@@ -448,7 +448,7 @@ class TheDraftCards(unittest.TestCase):
             full = d["card"]["scanner"]["full_card"]
             self.assertTrue(full is None or (full["finding"] == "impact_study" and full["params"]["series"] in impact_study.SERIES and full["params"]["event"] == "date"))
         fl = {"table": "ercot_hub_prices_daily", "series": {"entity": "ercot:HB_NORTH", "variable": "rt_mean"}, "date": "2026-10-07"}
-        self.assertEqual(scanner.full_card_for(fl), {"finding": "impact_study", "params": {"series": "ercot_north_rt", "control": "nyiso_nyc_rt", "event": "date", "year": 2026, "month": 10, "day": 7, "window": 14}})
+        self.assertEqual(scanner.full_card_for(fl), {"finding": "impact_study", "params": {"series": "ercot_north_rt", "control": "spp_south_da", "event": "date", "year": 2026, "month": 10, "day": 7, "window": 14}})
         self.assertIsNone(scanner.full_card_for({"table": "eia_fuel_spot_prices", "series": {"entity": "eia:henry_hub", "variable": "spot_price"}, "date": "2026-10-07"}))   # no control in its unit
         self.assertIsNone(scanner.full_card_for({"table": "caiso_as_prices", "series": {"entity": "caiso:AS_CAISO_EXP", "variable": "as_price_dam_nr"}, "date": "2026-10-06"}))
 
@@ -505,10 +505,10 @@ def series_days(first, n, f):
 
 
 class TheImpactStudy(unittest.TestCase):
-    P = {"series": "ercot_north_rt", "control": "nyiso_nyc_rt", "event": "date", "year": 2024, "month": 5, "day": 15, "window": 14}
+    P = {"series": "ercot_north_rt", "control": "spp_south_da", "event": "date", "year": 2024, "month": 5, "day": 15, "window": 14}
 
     def compute(self, y, c, **over):
-        with mock.patch.object(impact_study, "daily", made_up_daily({"ercot_north_rt": y, "nyiso_nyc_rt": c, "henry_hub": c, "ercot_north_da": c})):
+        with mock.patch.object(impact_study, "daily", made_up_daily({"ercot_north_rt": y, "spp_south_da": c, "henry_hub": c, "ercot_north_da": c})):
             p = {**self.P, **over}
             rows, meta = impact_study.compute(p)
             return rows, meta, impact_study.card(rows, p, meta)

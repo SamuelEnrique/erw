@@ -65,7 +65,9 @@ export async function render(base, ids, outDir, log = console.log) {
       for (const [w, h] of SIZES) {
         await send("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: false });
         await go(`${base}/research/card/${id}?render=1`);
-        await wait('!!document.querySelector("[data-render=\\"1\\"] canvas")', 30000, "the card's chart");
+        // session 11200 (done-line request 591): the cards' charts are drawn as SVG since the charts left the canvas
+        // library, so the frame is ready when its chart is either; waiting for a canvas alone timed out on every card
+        await wait('!!document.querySelector("[data-render=\\"1\\"] canvas, [data-render=\\"1\\"] [data-chart] svg")', 30000, "the card's chart");
         await sleep(800);
         const r = await send("Runtime.evaluate", { expression: FONT_CHECK, awaitPromise: true, returnByValue: true });
         const v = r.result?.value ?? {};
