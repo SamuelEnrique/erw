@@ -41,7 +41,7 @@ From main's log since 26 November 19:28 UTC (11:28 PST), when chains 720 and 750
 
 - **44 files were removed, in one commit** (`8fcf85de3`, data request 576): 36 under `site/public/board/h/` (NYISO 27, ISO-NE 9) and 8 under `site/public/seller/prices/` (NYISO 2019 to 2025, ISO-NE 2025). None is back on main.
 - **All 44 answer 404 to a visitor** (the in-review page as the 404's body, 22,532 bytes, no figure). A file of a grid that is not held still answers: `/board/h/ercot-hb-north.json`, 200.
-- **Nothing under `site/public` on main is named for NYISO, ISO-NE, PJM or MISO.** `site/public/board/h/` now holds ERCOT 19, SPP 16, CAISO 11.
+- **Nothing under `site/public` on main is named for NYISO, ISO-NE, PJM or MISO.** `site/public/board/h/` now holds ERCOT 19, SPP 16, CAISO 11. That is by file name only: rows H3 and H4 below name files whose contents hold such a grid's prices or figures worked out from them (H4 found at 16:36 UTC, after this line was first written).
 
 | # | Done | Seen | Should be seen | Whose, and state |
 |---|---|---|---|---|
