@@ -185,7 +185,7 @@ class ThePhonesGaps(unittest.TestCase):
 
     def test_a_lists_long_words_keep_a_least_width_on_a_phone_only(self):
         # the widths that fit a phone's frame together with a row's name kept in place: words 11 rem, a row's name 7 rem
-        self.assertIn('const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block min-w-28 sm:min-w-0";', self.section)
+        self.assertIn('const WIDE = "min-w-44 sm:min-w-0", NAME = "min-w-40 sm:min-w-0", HEAD_NAME = "block w-28 [overflow-wrap:anywhere] sm:w-auto sm:[overflow-wrap:normal]";', self.section)
         self.assertIn('<th key={i} scope="row" className={`${td} text-left font-normal`} data-sr-row-head="1">{head[0]?.name ? <span className={HEAD_NAME}>{cell}</span> : cell}</th>', self.section)
         for head in ('{ label: "Contract term", wide: true }', '{ label: "Collateral", wide: true }', '{ label: "Exit fee", wide: true }', '{ label: "Study timeline", wide: true }',
                      '{ label: "As printed", wide: true }', '{ label: "Title", wide: true }', '{ label: "Utility: opens its rule", name: true }'):
