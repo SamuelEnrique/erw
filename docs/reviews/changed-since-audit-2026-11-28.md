@@ -3,7 +3,7 @@
 Energy Research Warehouse (ERW). Session 11412, chain 770 part E, the old laptop, 28 November 2026 (read on `origin/main` at `bf75bb46e`). For every page audited on 26 November (`docs/reviews/*-model-audit-2026-11-26.md`, `small-pages-audit-2026-11-26.md`), and for the battery and generator audits of 20 November and the impact tool's read of 16 November, what changed in the page's files since its audit's commit, and a hostile reread of each real change in the form of its audit. Left out, audited today by chain 770: `/forecast`, `/equities`, datacenters on `/impact`, `/congestion` with `/conditions`, and the price board (so also the trader audit, whose ground is the board).
 
 - No table written, no lock taken, no default moved, no model called, no live service asked, no build, no browser. Pages drawn to HTML with the site's own code where a word changed.
-- Findings are numbered by branch: 1 to 5 `/impact`, 11 to 14 the battery, 21 the policy monitor, 31 and 32 `/companies`, 41 `/states`, 51 to 53 this session's own. Evidence: `docs/reviews/changed-since-audit-2026-11-28/` (one folder a page read; this session's own scripts, named below without a folder, in `session/`).
+- Findings are numbered by branch: 1 to 5 `/impact`, 11 to 14 the battery, 21 the policy monitor, 31 and 32 `/companies`, 41 `/states`, 51 to 53 this session's own, 60 to 62 gate 3's (session 11417, at the foot). Evidence: `docs/reviews/changed-since-audit-2026-11-28/` (one folder a page read; this session's own scripts, named below without a folder, in `session/`).
 
 ## In short
 
@@ -15,6 +15,7 @@ Energy Research Warehouse (ERW). Session 11412, chain 770 part E, the old laptop
 - **Seven word fixes, each with a test and its page drawn:** biopower's hovers named the wrong EIA study (2), the impact note and a replication case (3), the trough's capacity factor hover (4), the battery do-files' date (12), `/companies`' two months (32), `/states`' retail hovers named the prices' month for the sales table (41), and the Network view's note still said its files carry NYISO's and ISO-NE's prices (51).
 - **No held or paused grid's figure entered with any change.** No public file on main carries NYISO or ISO-NE prices any more (`8fcf85de3`); 553 changed page files were swept. One held large-load row has no state, so the Kansas filter misses it (52, a data request); the research reader still does not bar evergy.com (53).
 - **Left:** `/map`'s October edition (not drawn: memory) and `/storage/places`' against EIA's October tables (not on this machine); the two waiting problem sets' answers; coal's Georgia and Iowa jobs; the daily replays' figures beyond the held-grid sweep. The generator page's model is still of 4 October (October 2025 to September 2026), a month behind the battery page beside it (a data request).
+- **(gate 3) Gate 3, landed at 16:47 UTC, read again (its section at the foot).** The arithmetic of what changed is right: the forecast's longer backtest (section 30 of its note) 301 of 320 and every median to the digit, the hubs' new `shown_for` agrees with the page's own rule at 11 of 11 hubs, the board's file holds no held grid's figure. Rows 144 to 149 landed as requested. No held or paused grid's figure entered. Three findings: the note's "four places" that start late are seven (60, words); the three generation-only wind and solar entries the new file says are shown beside the Northwest are drawn nowhere (61, for Samuel); a chart of twelve names now writes 6 of them at 760 px (62, structure). The dates under `/supply`'s storage charts did not land with gate 3.
 
 ## Every audited page, and what changed since its audit
 
@@ -374,3 +375,73 @@ Audit: the problem sets' (`9d26fdfdc`). What changed: two sets built and waiting
 - **The report card's words on its cuts are the file's.** "The cut hour ... over the last two years" and "the last 730 days of the backtest" are `scores.json`'s own definitions (`cuts`); every figure is a cell of the file, read by place, method, cut and key, with a difference or a ratio.
 - **The producer set's rule picks what it says** (`producer_check.py`, `producer_check.out`, from the page files alone): of the 87 companies of "Exploration and production", all with a file, EOG has the largest revenue for the three months to 30 September 2026 (USD 8,549 million; Devon 6,860, Occidental 6,567) and holds every period the set reads. WTI on its three days: USD 97.18, 70.56 and 63.17 a barrel (EIA's spot series, public).
 - **Not re-done:** each question's answer end to end (left). The other changes are the phone width (`455961567`) and Pennsylvania's property rule in the replication's inputs (`4d285f28d`, the impact tool's).
+
+## Gate 3 of 28 November (16:47 UTC)
+
+Session 11417, chain 770 part E, the old laptop, read on `origin/main` at `a58515f77` (17:13 UTC). What landed after `8965d8b93` (15:44 UTC): one landing, gate 3 (`e3dad43b7`, "Merge task/c760-g3", the gate head `803a4501f`), and after it only notes, reports and progress files (no file under `site/`, `warehouse/`, `replication/` or `docs/methods/` changed after `e3dad43b7`). Gate 3 brought chain 780's All grids regions section and its six mends (the portable laptop's landing rows 68 to 74), chain 730's forecast files of version 9 (`wip/c730-predict-v9`), the desk's own fixes (`wip/c760-desk1`) and the old laptop's rows 144 to 149. Left out, audited at its gate head: the regions section (`docs/reviews/allgrids-model-audit-2026-11-28.md`); its files on main equal `803a4501f` (checked). Evidence: `docs/reviews/changed-since-audit-2026-11-28/gate3/`.
+
+- No table written, no lock taken, no default moved, no model called, no live service asked, no build, no browser. Charts drawn to HTML with the site's own code.
+- **Not landed:** the dates under `/supply`'s storage charts (the portable laptop's row 75, `ada0c9604`, still requested, not an ancestor of main). Nothing of `/supply` changed.
+
+### Each page whose files changed, and what was read
+
+The old laptop's own audit rows 144 to 149, landed exactly as requested, are left out of the table (their landing is checked below).
+
+| Page | What changed | Read |
+|---|---|---|
+| `/forecast` (`https://erw-flame.vercel.app/forecast`) | Chain 730's version 9 files: `wind_solar.json` from 49 to 52 entries (three generation-only authorities of the Northwest), `shown_for` on every wind and solar entry and on every hub of `price_hubs.json` and `rt_price.json`; `long_ahead.json`, new, which no page reads; the method note's section 30 and its replication | read |
+| `/board` (`https://erw-flame.vercel.app/board`) | The desk's: `test-board-1116.mjs` now passes on a file that carries no held grid's figure at all; `price_board.py` carries the spreads from the last run when EIA's fuel prices were not written (the builder only, named in the table's header) | read |
+| `/congestion`, `/conditions` | Row 144 only (row 114 inside it) | nothing to read beyond the landing check |
+| `/cost-of-power?view=allgrids` (`https://erw-flame.vercel.app/cost-of-power?view=allgrids`) | The back button: two effects hand the entry's own history state back, not null (row 69); the link to the section (part of the section) | nothing to read (no word or figure) |
+| The Grid tool (`https://erw-flame.vercel.app/grid`, `/mix`) | The dashed note under a day it does not hold breaks anywhere, its column may shrink (row 70) | nothing to read (layout) |
+| Every category chart of twelve columns or fewer (the policy monitor's two, `/cost-of-power`'s cost by year and rank, the seller tab's, and those of `/curtailment`, the board's workbench, the mix and the thesis charts when they hold twelve or fewer) | Names thinned to every k-th where two neighbours would stand on each other (row 71); `/forecast`'s charts pass their own step and do not move | read (drawn) |
+| The heat charts (`/cost-of-power`, `/curtailment`, the Grid tool's Clean view) | Column labels 6 px apart, placed under the cells (row 71) | nothing to read (place only) |
+| The grouped bars (`/companies/<id>`, the seller tab, `/datacenters?view=grids`, `/deals/capital`, `/explore/demand-growth`) | Each figure raised clear of a figure it would stand on (row 72); on a phone the chart keeps 600 px and scrolls (row 73, `tokens.css`) | read (drawn) |
+| No page (the data machine) | A run's reason without a publisher's HTML error page (`iso_prices.py`, `health.py`), the nightly commit's metadata merge (`scripts/resolve_metadata.py`), the large-load research tables' run log in their header, `run_data_machine.sh` | nothing to read |
+
+### The arithmetic of what changed, re-done
+
+- **The longer backtest, section 30, from `long_ahead.json` alone** (`forecast_v9.py`, `long_ahead_detail.py`). 64 places, 320 place-horizons; the chosen method beats the week-ago hour in every year at **301**; the 19 that miss are PSCO at all five horizons (10 of 11 years) and 14 others each one year short (CHPD at 6 and 7 days, GCPD 7, GVL 7, LDWP 6, PACW 6 and 7, PSEI 4 to 7 with 9 of 10, SEC 5 to 7). Median mean absolute percentage error over the span: 7.10 against 9.80 at three days, 7.70 against 9.81 at five, 7.76 against 9.81 at seven; the band holds 76.6 to 80.4 percent, median 78.7. All to the digit. Each year's "beats" flag and count is the file's own comparison; the chosen method has the lower two-year error at 314 of 320, and the 6 others are ties at two decimals where the regression is taken; the ERW line equals the chosen method in every year. The late starts are finding 60. The replication (`replicate_long_ahead.py`, a refit of every window) was not run here: memory.
+- **Wind and solar, version 9:** of the 64 places the page draws, **0** changed the entry it shows (the page's `windSolarFor`, rewritten in `forecast_v9.py`); the three new entries reach none (finding 61). AVRN, GRID and GWA carry EIA-930 output only.
+- **The hubs:** `price_hubs.json` (4 hubs) and `rt_price.json` (7) hold the same hubs as before, of ERCOT, CAISO and SPP only. The new `shown_for` names exactly the places the page offers each hub on by its own rule (the grid in the hub's id): **11 of 11** (`hubs_shown_for.py`). The comment over `moreHubs` ("neither file says which places a hub is shown for") is now out of date; it is a comment, not a reader's word.
+- **The board's file** (`board.json`, built 03:44 UTC): 65 rows name NYISO or ISO-NE, every one "licensed" with no value; the week (11 rows) and the spikes (20) hold none of them; no series file under `site/public/board/s/` is named for a held grid (`board_held.py`). So the desk's new reading of test 1116 ("the file carries none") is true of today's file.
+- **The shared charts, drawn at 760 px** (the width a page is first drawn at; `draw_charts.mjs` with the copies of `8965d8b93` beside main's): twelve years, 12 of 12 written before and after; the grouped bars of the read's example (30.82, 37.54, 36.35 and two more groups), 9 of 9 figures, the same text at the same place before and after (the new rule moves a figure only where bars are narrow); the policy monitor's sectors, 12 of 12 names before and 6 of 12 after (finding 62). No figure of any chart is computed by the changed lines: they place names and figures only.
+
+### Each new or changed sentence against the code
+
+- Section 30 of `docs/methods/predict.md`: every count above holds; "Four places begin scoring later in 2016" does not (finding 60). "Nothing in `ahead.json` or `ahead_more.json` changes": neither file changed.
+- `wind_solar.json`'s `generation_only` words, "shown on its region's place file beside the region's own entry": no page shows them (finding 61).
+- The desk's `price_board.py`: the carried spreads are named in `price_board_spreads`' header through `carried`, as the ERCOT history's rows are; it stops with an error when there is nothing to carry. True as written.
+- Chain 780's comments in `Conditions.tsx`, `svgchart.tsx`, `GroupedBars.tsx` and `tokens.css` say what their lines do. One edge the comment of `figureYs` does not name: a raised figure is held at the line under the series' names, so in a group of near-top bars two figures can still meet there (not met in the example).
+
+### Held and paused grids
+
+- **No held or paused grid's figure entered with gate 3 outside the section.** The lines gate 3 added outside the section and the forecast's files name no NYISO, ISO-NE or MISO price (0 hits). The forecast's price files hold ERCOT's, CAISO's and SPP's hubs only. `wind_solar.json` (its MISO entry was there before) and `long_ahead.json` (MISO's, NYISO's and ISO-NE's areas' demand) carry EIA-930's figures, public as every audit has read them. No changed file outside the section reads a datacenter table. Known, not new: the research card's NYISO control (the portable laptop's data request 591).
+
+### Rows 144 to 149 of `docs/state/landing_request_oldlaptop.md`: landed as requested
+
+| Row | Branch, head | Landed |
+|---|---|---|
+| 144 | `wip/audit-gridviews-words-all` `5f5ea7ec0` (row 114's `f52a015ed` inside) | yes |
+| 145 | `wip/audit-board2-1` `ec3d0d0cf` | yes |
+| 146 | `wip/audit-board2-2` `bb6c941b0` | yes |
+| 147 | `wip/audit-board2-3` `0e4650e09` | yes |
+| 148 | `wip/audit-board2-4` `f1806c8c2` | yes, in the builder; on the page at the next board build |
+| 149 | `wip/audit-board2-5` `86590b834` | yes, in the builder; on the page at the next board build |
+
+- Each head is an ancestor of `e3dad43b7` and equals its remote branch; every line each branch added is on main and no line it removed stands (`rows_landed.py`). Their 21 test files: 54 passed, 3 skipped (`pytest_rows.out`).
+- Rows 148 and 149 change `board_page.py`: `board.json` on main was built at 03:44 UTC, before the landing, so the site's heat rate and retail electricity hovers keep the old words until the data machine builds the board again.
+- **Still true:** the board's words (rows 145 to 147) describe `build_week`, `days_of`, `prev_of` and `weekStale`, none changed since; the grid views' words (row 144) read files of `/congestion` and `/conditions` that gate 3 did not touch.
+
+### Findings
+
+60. **Section 30 says four places start their longer backtest late; the file has seven.** Severity: low (the method note). GVL (24 August), the Northwest (7 September), Florida (23 September at six days ahead, 24 September at three) and the Mid-Atlantic (24 October) start by weeks; the Southwest (17 to 25 July), TEPC (5 to 8 July at three to six days ahead) and HST (2 July at seven days ahead) by days, and the section names none of them. Fixed in words, the desktop's note, on `wip/audit-changed-60` (`0ffcbdf8d`); test `tests/test_audit_changed_60.py` (its words part fails on main); the 10 test files that read the note pass (81 passed, 4 skipped). For landing.
+61. **The three generation-only wind and solar entries are drawn by no page.** Severity: low. `wind_solar.json` gives AVRN, GRID and GWA `shown_for` `["region-nw"]` and says each is "shown on its region's place file beside the region's own entry"; the page's `windSolarFor` takes the first entry naming a place, the Northwest's own, so neither the Northwest's view nor its CSV holds them. Mean output over the file's history: AVRN wind 254.6 MW, GRID wind 213.6 MW and solar 31.4 MW, GWA wind 34.4 MW, beside the Northwest's 6,036.2 MW of wind and 2,354.0 MW of solar (whether EIA's Northwest total already holds the three was not checked here). Test `tests/test_audit_changed_61.py` on `wip/audit-changed-61` (`66cf4222c`), passes on main. **For Samuel's ruling:** draw the three on the Northwest's view of `/forecast`? Default "left as it is" (the three are in the file and drawn nowhere); the effect is three more wind lines and one solar line on that view, no figure of the Northwest's own moves. A row for the page's owner (the personal laptop) and the file's (the desktop): if left as it is, the file's words should say the page does not draw them.
+62. **A chart of twelve names now writes every k-th name when any two neighbours clash.** Severity: low (structure, no word or figure). Row 71's rule takes k from the widest name and applies it along the whole axis: the policy monitor's "Records by the scorer's sector", at 760 px, wrote all 12 names before (Transmission, Transport and Grid conditions on each other) and writes 6 after (Policy, Renewables, Generation, Other, Storage, Transport); Nuclear, Gas, Oil, LNG, Transmission and Grid conditions are on hover and in the Table only. At 1,100 px all 12 are written, as before. Test `tests/test_audit_changed_62.py` on `wip/audit-changed-62` (`ec2626ab4`), passes on main. A row for the chart's mend (the portable laptop, row 71): on a names axis, thin only where names clash, or break a long name onto two lines. Not requested.
+
+### For the main session
+
+- Landing: `wip/audit-changed-60` `0ffcbdf8d` (words, `docs/methods/predict.md`, the desktop's note; no page reads the file).
+- Not for landing: `wip/audit-changed-61` (for Samuel), `wip/audit-changed-62` (a row for the portable laptop).
+- Data request (the desktop): is AVRN's, GRID's and GWA's wind and solar inside `eia930_region_fuel_hourly`'s Northwest total (the hourly sum of the three against the region less its other authorities, over the last two years)? It decides whether drawing them (finding 61) adds output or repeats it.
+- Not done here: the longer backtest's replication; the section's own files (audited at its gate head); each chart page drawn whole (the shared components were drawn with the policy monitor's data and the read's examples).

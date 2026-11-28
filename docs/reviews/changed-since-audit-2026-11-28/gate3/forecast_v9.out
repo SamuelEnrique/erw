@@ -1,0 +1,48 @@
+== 1. wind_solar.json
+built 2026-11-28T08:04:14Z -> 2026-11-28T10:04:23Z | places 49 -> 52
+added ['ba-avrn', 'ba-grid', 'ba-gwa'] removed []
+generation_only ['ba-avrn', 'ba-grid', 'ba-gwa']
+   ba-avrn shown_for ['region-nw'] fuels ['solar', 'wind'] name Avangrid Renewables, LLC
+   ba-grid shown_for ['region-nw'] fuels ['solar', 'wind'] name Gridforce Energy Management, LLC
+   ba-gwa shown_for ['region-nw'] fuels ['solar', 'wind'] name NaturEner Power Watch, LLC
+held-grid-named entries ['ba-miso']
+places whose wind and solar entry changed: 0 of 64
+== 2. price_hubs.json, rt_price.json
+price_hubs.json built 2026-11-28T07:51:57Z -> 2026-11-28T10:06:14Z hubs 4 -> 4 same list: True
+  grids ['caiso-np15', 'ercot-houston', 'ercot-south', 'ercot-west'] statuses ['shown']
+  keys added ['shown_for'] removed []
+  shown_for sample [('ercot:HB_HOUSTON', ['region-tex', 'ba-erco']), ('ercot:HB_SOUTH', ['region-tex', 'ba-erco']), ('ercot:HB_WEST', ['region-tex', 'ba-erco']), ('caiso:TH_NP15_GEN-APND', ['region-cal', 'ba-ciso'])]
+  rows 1668 rows place values ['hub-caiso-np15', 'hub-ercot-houston', 'hub-ercot-south', 'hub-ercot-west']
+rt_price.json built 2026-11-28T05:21:21Z -> 2026-11-28T10:21:36Z hubs 7 -> 7 same list: True
+  grids ['caiso', 'caiso-np15', 'ercot', 'ercot-houston', 'ercot-south', 'ercot-west', 'spp'] statuses ['shown']
+  keys added ['shown_for'] removed []
+  shown_for sample [('ercot:HB_NORTH', ['region-tex', 'ba-erco']), ('spp:SPPNORTH_HUB', ['region-cent', 'ba-swpp']), ('caiso:TH_SP15_GEN-APND', ['region-cal', 'ba-ciso']), ('ercot:HB_HOUSTON', ['region-tex', 'ba-erco'])]
+  rows 2760 rows place values ['hub-caiso', 'hub-caiso-np15', 'hub-ercot', 'hub-ercot-houston', 'hub-ercot-south', 'hub-ercot-west', 'hub-spp']
+== 3. long_ahead.json, section 30
+places 64 place-horizons 320
+beat week-ago every year: 301 | miss: 19 | flag mismatches: 0 | method not the lower 2-year MAE or erw not the method: 6
+   ('ba-psco', 3, 10, 11)
+   ('ba-psco', 4, 10, 11)
+   ('ba-psco', 5, 10, 11)
+   ('ba-psco', 6, 10, 11)
+   ('ba-psco', 7, 10, 11)
+   ('ba-chpd', 6, 10, 11)
+   ('ba-chpd', 7, 10, 11)
+   ('ba-gcpd', 7, 10, 11)
+   ('ba-gvl', 7, 10, 11)
+   ('ba-ldwp', 6, 10, 11)
+   ('ba-pacw', 6, 10, 11)
+   ('ba-pacw', 7, 10, 11)
+   ('ba-psei', 4, 9, 10)
+   ('ba-psei', 5, 9, 10)
+   ('ba-psei', 6, 9, 10)
+   ('ba-psei', 7, 9, 10)
+   ('ba-sec', 5, 10, 11)
+   ('ba-sec', 6, 10, 11)
+   ('ba-sec', 7, 10, 11)
+h=3: median MAPE erw 7.10 week_ago 9.80 (n=64)
+h=5: median MAPE erw 7.70 week_ago 9.81 (n=64)
+h=7: median MAPE erw 7.76 week_ago 9.81 (n=64)
+band coverage min 76.6 max 80.4 median 78.7
+late starts [('region-fla', '2016-09-24', '2016-07-01'), ('region-mida', '2016-10-24', '2016-07-01'), ('region-nw', '2016-09-07', '2016-07-01'), ('region-sw', '2016-07-17', '2016-07-01'), ('ba-gvl', '2016-08-24', '2016-07-01'), ('ba-hst', '2016-07-01', '2016-07-01'), ('ba-tepc', '2016-07-05', '2016-07-01')]
+places named for held grids: ['ba-isne', 'ba-miso', 'ba-nyis']
