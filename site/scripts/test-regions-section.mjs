@@ -139,7 +139,7 @@ ok(er.includes('data-sr-list-source="large_load.rules"') && er.includes('data-sr
 const trends = [...er.matchAll(/data-sr-trend="months" data-sr-trend-points="(\d+)"/g)].map((m) => Number(m[1]));
 ok(JSON.stringify(trends) === JSON.stringify([24, 24, 24, 24, 24, 12]), `the counts that carry their months draw them: two hubs' mean price, the peak, carbon, net imports (24 months each) and wind curtailed (the 12 months held); one month alone draws no line (${trends.join(", ")})`);
 ok(er.includes('aria-label="ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh, Nov 2024 to Oct 2026"') && er.includes('aria-label="Wind curtailed, ERCOT by month, MWh, Nov 2025 to Oct 2026"'), "a trend says what it is, its unit and the months it runs over");
-ok(tips(er).some((t) => t.startsWith("ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh: 30.50 in Nov 2024, 47.75 in Oct 2026; the lowest month 30.50 (Nov 2024), the highest 47.75 (Oct 2026). 24 of 24 months held."))
+ok(tips(er).some((t) => t.startsWith("ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh: 30.50 in Nov 2024, 47.75 in Oct 2026 (38.75 in Oct 2025, the same month a year before); the lowest month 30.50 (Nov 2024), the highest 47.75 (Oct 2026). 24 of 24 months held."))
   && tips(er).some((t) => t.startsWith("Wind curtailed, ERCOT by month, MWh: 288,000 in Nov 2025, 387,000 in Oct 2026;") && t.includes("12 of 24 months held.")), "a trend's own hover, which a finger and the keyboard open: its first and last month, its lowest and highest, and how many months are held");
 // a hub the file lists with a status of its own and no figures
 const heldHub = (er.match(/<tr[^>]*>(?:(?!<\/tr>)[\s\S])*A made-up hub held whole[\s\S]*?<\/tr>/) ?? [""])[0];
@@ -216,6 +216,8 @@ ok(L.periodWords("the 730 days to 2026-11-25") === "the 730 days to 25 Nov 2026"
   && L.periodWords("2024-11-01..2025-10-31 to 2025-11-01..2026-10-31") === "1 Nov 2024 to 31 Oct 2025 to 1 Nov 2025 to 31 Oct 2026", "a period the builder writes in words of its own is kept, its days written as the site writes a day");
 ok(L.ruleHref({ view: "allgrids", mw: "300", rule: "old" }, "texas-04") === "/cost-of-power?view=allgrids&mw=300&rule=texas-04#large-load-rules", "a rule's link: the tab's address with the tab's own name for a rule, at the tab's rules");
 ok(L.trendPoints({ months: ["2026-09", "2026-10"], period: "x", v: [1.5, null] }).length === 1 && L.trendPoints(null).length === 0 && L.monthWords("2026-10") === "Oct 2026", "a trend's months that hold a figure; a month in words");
+// session 11416 (branch wip/ready-allgrids-trend-year-before): the month a year before the last held, when held
+ok(JSON.stringify(L.yearBefore([{ t: "2025-10-01", v: 2 }, { t: "2026-09-01", v: 3 }, { t: "2026-10-01", v: 4 }])) === '{"t":"2025-10-01","v":2}' && L.yearBefore([{ t: "2025-11-01", v: 2 }, { t: "2026-10-01", v: 4 }]) === null && L.yearBefore([]) === null, "a trend's same month a year before: held, or none");
 // the five whole years a cell carries beside its months (the contract's dated line of 28 November, "five years")
 ok(JSON.stringify(L.yearPoints({ years: ["2021", "2022"], period: "x", v: [1.5, null] })) === '{"held":[{"y":"2021","v":1.5}],"none":["2022"]}' && L.yearPoints(null).held.length === 0 && L.yearPoints({ years: "x", v: 3 }).held.length === 0, "a cell's whole years: those that hold a figure and the names of those that do not");
 const peakTrend = tips(er).find((t) => /^Peak demand[^:]* by month, MW:/.test(t)) ?? "";

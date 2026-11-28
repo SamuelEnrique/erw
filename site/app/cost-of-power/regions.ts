@@ -180,6 +180,14 @@ export function trendPoints(t: Trend | null | undefined): { t: string; v: number
   if (!t || !Array.isArray(t.months) || !Array.isArray(t.v)) return [];
   return t.months.map((m, i) => ({ t: `${m}-01`, v: t.v[i] })).filter((p): p is { t: string; v: number } => typeof p.v === "number" && Number.isFinite(p.v));
 }
+/** Session 11416 (the All grids audit of 28 November, finding 4, branch wip/ready-allgrids-trend-year-before): the
+ *  month a year before a trend's last held month, when the file holds a figure for it; null otherwise. */
+export function yearBefore(pts: { t: string; v: number }[]): { t: string; v: number } | null {
+  if (pts.length < 2) return null;
+  const last = pts[pts.length - 1].t;
+  const want = `${Number(last.slice(0, 4)) - 1}${last.slice(4, 7)}`;
+  return pts.find((p) => p.t.slice(0, 7) === want) ?? null;
+}
 
 /** The reasons the contract lets a count be held by, each the first words of `held`. */
 export const HELD_KINDS = ["license needed", "paused", "not published", "not held", "not a market", "too few"] as const;
