@@ -7,7 +7,7 @@ export type ConditionsDecision = { key: string; text: string; session: string; d
 
 export const CONDITIONS_DECISIONS: ConditionsDecision[] = [
   { key: "as-published", session: "session 9000",
-    text: "Every strip is a published figure: EIA's demand and day-ahead forecast, the operators' outages, binding constraints, adders and notices. The page takes a day's peak, mean, highest hour and count, and nothing else. It makes no estimate and gives no advice.",
+    text: "Every strip is a published figure: EIA's demand and day-ahead forecast, the operators' outages, binding constraints, adders and notices. The page takes a day's peak, mean, highest hour and count, and nothing else. It makes no estimate and gives no advice. Which edition: demand is EIA's adjusted series (after EIA's own checks, with the hours it imputes where a balancing authority's value is missing or fails those checks) wherever EIA prints one, else the value as reported, and each build reads EIA's newest files, so a past day can change when EIA revises it; the forecast is as reported. The operators' outages and constraints are read again on each run for about four days after each day, then kept as read, so a later correction is not taken. CAISO's notices are its grid emergencies history and ERCOT's its news releases, each as last read.",
     def: "Published figures only.",
     source: "site/data/conditions/*.json, built by warehouse/derived/conditions_page.py (docs/methods/grid_conditions.md)." },
   { key: "available", session: "session 9000",

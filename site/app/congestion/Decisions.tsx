@@ -7,7 +7,7 @@ export type CongestionDecision = { key: string; text: string; session: string; d
 
 export const CONGESTION_DECISIONS: CongestionDecision[] = [
   { key: "as-published", session: "session 9000",
-    text: "The constraints, their shadow prices and the parts of the price are the operators' own, as published. The page counts hours, sums and averages them, and computes only the shares it names. It makes no estimate and gives no advice.",
+    text: "The constraints, their shadow prices and the parts of the price are the operators' own, as published. The page counts hours, sums and averages them, and computes only the shares it names. It makes no estimate and gives no advice. Which edition: each operating day is read again on each run for about four days after it, then kept as read, so a correction an operator posts later is not taken; the day-ahead prices SPP reposted after Winter Storm Uri (from 13 February 2021) are not read, and those days stand as SPP first published them.",
     def: "The operators' figures as published.",
     source: "site/data/conditions/congestion.json, built by warehouse/derived/congestion_page.py (docs/methods/grid_congestion.md)." },
   { key: "operators", session: "session 9000",
