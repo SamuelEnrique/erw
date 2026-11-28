@@ -113,6 +113,15 @@ DTE, Entergy, PPL, Southern and GFUZ still stop at March 2026, because their lat
 under that co-registrant's own name. A header the SEC does not serve (404) and a filer with no company-facts file are kept
 as such and not asked again.
 
+The page files' rule for a parent's figures (equities audit finding 1, readied for the owner's ruling by session 11416):
+the rule above let three subsidiaries' 30 September 2026 rows through with their parent's consolidated figures
+(Consumers Energy carried CMS Energy's, Southern California Edison Edison International's, Pacific Gas and Electric PG&E
+Corp's; the data machine's answer to request 65). So the page builder (`warehouse/derived/equity_page_files.py`
+`parents_rows`) leaves out of the rows of a company listed only by a preferred share (its common stock held by a parent)
+every filing submitted under another listed company's SEC number (an accession's first ten digits): such a filing's
+facts are the submitting parent's consolidated statements. The company's note says so; its newest period is its newest
+own one, and a company with no own period shows no statements. A filing an agent submitted is kept.
+
 ## Two notes while statements are shown (done-line request 579)
 
 `fundamentals_why` carries a note, the status staying `shown`, by two written rules: the newest filing is more than

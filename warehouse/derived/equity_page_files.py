@@ -38,6 +38,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 
 import pandas as pd
@@ -381,23 +382,58 @@ def first_filed_periods(ciks, raw=None):
     return out
 
 
+PREFERRED_ONLY = re.compile(r"-P[A-Z]?$")   # a listing by a preferred share (CMS-PB, SCE-PG, PCG-PE, ETI-P, PHXE-P)
+PARENT_WHY = ("the joint 10-Qs and 10-Ks this company files with its listed parent, submitted under the parent's SEC number, "
+              "carry the parent's consolidated figures, not the company's own: those periods are left out "
+              "(docs/methods/equities.md, \"Joint filings\")")
+
+
+def parents_rows(qs, tickers, ciks):
+    """Equities audit finding 1 (session 11403), readied by session 11416 for Samuel's ruling: {ticker: accessions left
+    out}. A company listed only by a preferred share (its common stock held by a parent) does not take a filing whose
+    accession was submitted under another listed company's SEC number (the accession's first ten digits): such a joint
+    filing's facts without the legal-entity axis are the submitting parent's consolidated statements (the data machine's
+    answer to request 65). A filing an agent submitted (another prefix) and a company listed by its common are kept."""
+    listed = {str(c).zfill(10): tk for tk, c in ciks.items()}
+    i_acc = QCOLS.index("accession")
+    out = {}
+    for tk, q in qs.items():
+        if not PREFERRED_ONLY.search(tickers[tk]):
+            continue
+        own = str(ciks[tk]).zfill(10)
+        for r in q:
+            pre = (r[i_acc] or "")[:10]
+            if pre != own and pre in listed:
+                out.setdefault(tk, set()).add(r[i_acc])
+    return out
+
+
 def company_files(built, universe, fund, first=None):
     """index.json's companies and one series file a company (prices null with their reason, the statements as filed).
     first: {cik: first own 10-Q or 10-K period} (first_filed_periods), for the note of a company whose facts start lately."""
     companies, files = [], {}
     by_cik = {k: g for k, g in fund.groupby("entity")} if fund is not None and len(fund) else {}
     held_cols = {c: PRICE_WHY for c in ("close", "adj_close", "volume", "market_value")}
+    built_q = {r["ticker"].upper(): quarterly(by_cik.get(r["entity_id"])) for _, r in universe.iterrows()}
+    out_acc = parents_rows({tk: q for tk, (q, _) in built_q.items()}, {tk: tk for tk in built_q},
+                           {r["ticker"].upper(): r["cik"] for _, r in universe.iterrows()})
+    i_acc = QCOLS.index("accession")
     for _, r in universe.sort_values("ticker").iterrows():
         tk = r["ticker"].upper()
-        q, concepts = quarterly(by_cik.get(r["entity_id"]))
+        q, concepts = built_q[tk]
+        if tk in out_acc:
+            q = [row for row in q if row[i_acc] not in out_acc[tk]]
         ff = None if first is None else first.get(r["cik"], "")
+        why = shown_why(q, built, ff) if q else FUND_WHY
+        if tk in out_acc:
+            why = PARENT_WHY if (why is None or not q) else f"{why}; and {PARENT_WHY}"
         fpath = f"series/{tk}.json"
         companies.append({"id": tk, "cik": r["cik"], "name": r["name"], "ticker": r["ticker"], "exchange": r["exchange"],
                           "sic": r["sic"], "sic_label": r["sic_label"], "segments": r["segments"].split(";"),
                           "segments_note": r["segments_note"] or None, "directory_id": r["directory_id"] or None,
                           "price_status": "license needed", "price_why": PRICE_WHY,
                           "fundamentals_status": "shown" if q else "source needed",
-                          "fundamentals_why": shown_why(q, built, ff) if q else FUND_WHY, "newest_filed": newest_filed(q),
+                          "fundamentals_why": why, "newest_filed": newest_filed(q),
                           "first": None, "last": None, "file": fpath})
         files[fpath] = {"built": built, "example": False, "method": METHOD, "contract": CONTRACT, "license": "public",
                         "id": tk, "kind": "company", "name": r["name"], "cik": r["cik"], "ticker": r["ticker"],
@@ -410,7 +446,7 @@ def company_files(built, universe, fund, first=None):
                         "last": None, "last_value_weight": None,
                         "moves": {"d": None, "w": None, "m": None, "ytd": None, "y": None},
                         "quarterly_columns": QCOLS, "quarterly": q, "concepts": concepts,
-                        "fundamentals_why": shown_why(q, built, ff) if q else FUND_WHY}
+                        "fundamentals_why": why}
     return companies, files
 
 
