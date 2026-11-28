@@ -6,7 +6,7 @@ Energy Research Warehouse (ERW). Writes three events tables:
 
     warehouse/output/utility_large_load_rules.csv         one row a utility's (or a state commission's) large-load rule
     warehouse/output/utility_large_load_rule_changes.csv  one row a filing, order, effective date, amendment, denial,
-                                                          suspension or hearing on such a rule, 15 August to 13 November 2026
+                                                          suspension or hearing on such a rule, 15 August to 13 November 2026 and those read since (the Window line)
     warehouse/output/state_large_load_laws.csv            one row a state law or bill of the 2025 and 2026 sessions
 
 What it is made from. Window P4 of the portable laptop (sessions 5300 to 5304) read each document a row names through
@@ -50,8 +50,21 @@ import iso_prices as ip  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 RESEARCH = os.path.join(ROOT, "docs", "research", "large_load")
-FILES = {"rules": "utilities_2026-11-26.csv", "changes": "changes_2026-11-13.csv", "laws": "legislation_2026-11-26.csv",  # session 10000: the rules of 26 November; the changes stay at 13 November while the pages word their window so
+FILES = {"rules": "utilities_2026-11-26.csv", "changes": "changes_2026-11-26.csv", "laws": "legislation_2026-11-26.csv",  # session 10000: the rules of 26 November; session 11416: the changes of 26 November, their window read from the file (window_of)
          "totals": "utilities_2026-11-26.csv"}
+WINDOW_START = "2026-08-15"   # the research pass's 90 days to its end (the file's header names the end)
+
+
+def window_of(folder, name):
+    """Session 11416 (the changed-since audit's policy finding 21): the changes' window as the research file states it:
+    (start, the 90 days' end its header names, the day its name carries, to which later changes were read)."""
+    with open(os.path.join(folder, name), encoding="utf-8") as fh:
+        head = "".join(ln for ln in fh if ln.startswith("#"))
+    m = re.search(r"in the 90 days to (\d{4}-\d{2}-\d{2})", head)
+    if not m:
+        raise ValueError(f"{name}: its header names no end of the 90 days")
+    d = re.search(r"(\d{4}-\d{2}-\d{2})\.csv$", name)
+    return WINDOW_START, m.group(1), d.group(1) if d else m.group(1)
 NAMES = {"rules": "utility_large_load_rules", "changes": "utility_large_load_rule_changes", "laws": "state_large_load_laws",
          "totals": "utility_large_load_queue_totals"}
 SOURCE = "research:large_load_2026-11-13"
@@ -219,7 +232,7 @@ def totals_rows(d):
 BUILD = {"rules": rules_rows, "changes": changes_rows, "laws": laws_rows, "totals": totals_rows}
 WHAT = {
     "rules": "US utilities' (and two state commissions') large-load connection rules, one row a rule (session 3937, chain 267)",
-    "changes": "changes to US utilities' large-load rules, 15 August to 13 November 2026, one row a filing, order or event (session 3937, chain 267)",
+    "changes": "changes to US utilities' large-load rules from 15 August 2026 (the Window line gives the end), one row a filing, order or event (session 3937, chain 267)",
     "laws": "US states' large-load laws and bills of the 2025 and 2026 sessions, one row a law or bill (session 3937, chain 267)",
     "totals": "US utilities' large-load queues as each publisher prints them: a dated total of requested or committed load, or a count of requests, one row a publisher (session 7008, chain 301)",
 }
@@ -286,7 +299,11 @@ def main(argv=None):
             path = os.path.join(ip.OUT_DIR, NAMES[kind] + ".csv")
             if os.path.exists(path):
                 os.remove(path)   # written whole from the research file each run
-            ip.write_csv(rows[cols], NAMES[kind], header(kind, rows, held, run_id), log, cols=cols, key=["event_id"], time_col="event_date")
+            head = header(kind, rows, held, run_id)
+            if kind == "changes":   # session 11416: the window the pages word, read from the research file
+                start, end, read_to = window_of(a.folder, FILES[kind])
+                head.insert(1, f"Window: {start} to {end}, the research pass's 90 days; changes read since, to {read_to}")
+            ip.write_csv(rows[cols], NAMES[kind], head, log, cols=cols, key=["event_id"], time_col="event_date")
         if not a.out_dir:
             ip.update_sources([dict(source=SOURCE, publisher="US utilities, state commissions and legislatures, read by the ERW's research pass",
                                     report="Large-load rules, their changes and the states' laws (docs/research/large_load, 13 and 14 November 2026)",

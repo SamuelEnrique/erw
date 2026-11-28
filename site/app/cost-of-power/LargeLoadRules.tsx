@@ -15,7 +15,7 @@ import { Download } from "@/components/largeload/Download";
 import { SiteLink } from "@/components/SiteLink";
 import {
   CHANGES_ANCHOR, CHANGES_CSV_NAME, CHANGE_CSV_COLS, CHANGE_GROUPS, CHANGE_KIND_WORDS, FIELDS, FIELD_HEAD, FIELD_TIP, GRID_WORDS, HELD_STATUS, LICENSE_NEEDED,
-  RULES_CSV_NAME, RULE_CSV_COLS, RULE_SORTS, STATUS_TIP, CHANGES_TABLE, affectsOf, changesCsv, dateWords, filterChanges, filterLines, groupWords,
+  RULES_CSV_NAME, RULE_CSV_COLS, RULE_SORTS, STATUS_TIP, CHANGES_TABLE, affectsOf, changesCsv, changesInWords, changesWindowWords, dateWords, filterChanges, filterLines, groupWords,
   lawStates, lawsHref, lineOf, lines, orderChanges, pythonReader, ruleOptions, rulesCsv, sortLines, stataReader, statesOf, statusTip, statusWords,
   type Change, type Line, type RuleSort, type RulesFile,
 } from "@/lib/largeloadrules";
@@ -208,14 +208,14 @@ export function LargeLoadRules({ opened, address }: { opened: Opened; address: s
         })}
       </div>
       <p className="mb-2 text-sm" role="status" data-llr-changes-shown={changes.length}>
-        {changes.length} of {FILE.changes.length} changes{region ? `, ${groupWords(region)}` : ""}{heldChanges.length ? <>, and <span data-llr-changes-held={heldChanges.length}>{heldChanges.length}</span> <Tip tip={`${LICENSE_NEEDED}: read in a document whose publisher's terms ask permission before it is shown. Each is a row under the others: its utility is named and every other cell is blank. They are not among the ${FILE.changes.length}.`}>held</Tip></> : null}{st ? <>, {st} (the State filter above; <button type="button" className="underline" onClick={() => { setSt(""); setLimit(PAGE); }} data-llr-changes-all="1">every state</button>)</> : null}, newest first: <Tip tip={`Filings, orders, effective dates, amendments, denials, suspensions and hearings from 15 August to 13 November 2026, each read in its own document (${CHANGES_TABLE}). A change dated to a month is drawn as that month.`}>15 August to 13 November 2026</Tip>.
+        {changes.length} of {FILE.changes.length} changes{region ? `, ${groupWords(region)}` : ""}{heldChanges.length ? <>, and <span data-llr-changes-held={heldChanges.length}>{heldChanges.length}</span> <Tip tip={`${LICENSE_NEEDED}: read in a document whose publisher's terms ask permission before it is shown. Each is a row under the others: its utility is named and every other cell is blank. They are not among the ${FILE.changes.length}.`}>held</Tip></> : null}{st ? <>, {st} (the State filter above; <button type="button" className="underline" onClick={() => { setSt(""); setLimit(PAGE); }} data-llr-changes-all="1">every state</button>)</> : null}, newest first: <Tip tip={`Filings, orders, effective dates, amendments, denials, suspensions and hearings from ${changesWindowWords(FILE)}, each read in its own document (${CHANGES_TABLE}). A change dated to a month is drawn as that month.`}>{changesWindowWords(FILE)}</Tip>.
         {" "}<Download make={() => changesCsv(changes, FILE, address, heldChanges)} name={CHANGES_CSV_NAME} mark={{ "data-llr-csv": "changes" }}>CSV of these</Download>,{" "}
         <Download make={() => pythonReader(CHANGES_CSV_NAME, CHANGE_CSV_COLS, "the changes to large-load rules as filtered on /cost-of-power?view=allgrids")} name="erw-large-load-rule-changes.py" type="text/x-python" mark={{ "data-download": "python" }}>Python</Download>,{" "}
         <Download make={() => stataReader(CHANGES_CSV_NAME, CHANGE_CSV_COLS, "the changes to large-load rules as filtered on /cost-of-power?view=allgrids")} name="erw-large-load-rule-changes.do" type="text/plain" mark={{ "data-download": "stata" }}>Stata</Download>
       </p>
       <div className="overflow-x-auto" role="region" aria-label="Changes to large-load rules" tabIndex={0}>
         <table className="w-full border-collapse text-left text-sm" style={{ minWidth: 760 }} data-llr-changes="1">
-          <caption className="sr-only">Changes to US utilities&apos; large-load rules in the 90 days to 13 November 2026, newest first: the date, the region, the utility, what happened, and the rule it changed</caption>
+          <caption className="sr-only">Changes to US utilities&apos; large-load rules {changesInWords(FILE)}, newest first: the date, the region, the utility, what happened, and the rule it changed</caption>
           <thead><tr className="border-b border-ink text-xs">{["Date", "Region", "Utility", "What happened", "Rule it changed"].map((h) => <th key={h} scope="col" className="px-2 py-1.5 font-normal">{h}</th>)}</tr></thead>
           <tbody>
             {changes.slice(0, changeLimit).map((c) => <ChangeRow key={c.id} c={c} openRule={openRule} />)}
