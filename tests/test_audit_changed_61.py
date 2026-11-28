@@ -8,7 +8,11 @@ draws the three, and the Northwest's net demand, wind and solar CSV (netCsv) car
 over the file's history: AVRN wind 254.6 MW, GRID wind 213.6 MW and solar 31.4 MW, GWA wind 34.4 MW (the Northwest's
 own wind 6,036.2 MW, solar 2,354.0 MW; whether EIA's Northwest total already holds the three was not checked here).
 
-Passes on main: it shows the finding. Drawing the three would add figures a reader sees, so nothing is changed here."""
+Passes on main: it shows the finding. Drawing the three would add figures a reader sees, so nothing is changed here.
+
+Session 11418 (wip/ready-forecast-nw-genonly, the other choice readied): windSolarFor still takes the region's own entry
+(the Northwest's own lines do not move), and windSolarBeside now gives the three beside it; the test asserts that.
+What a reader sees is tested in tests/test_ready_forecast_nw_genonly.py."""
 import json
 import os
 import re
@@ -43,7 +47,8 @@ class GenerationOnlyEntries(unittest.TestCase):
             self.assertIn("beside the region's own entry", by[k].get("generation_only", ""), k)
             self.assertEqual(by[k]["fuels"]["wind"]["status"], "shown", k)
 
-    def test_no_place_shows_them(self):
+    def test_the_own_entry_is_still_the_regions(self):
+        # session 11418: the place's own entry is unchanged; the three are not it, they are drawn beside it
         places = self.ws["places"]
         named = {p for e in places for p in (e.get("shown_for") or [])}
         shown = {wind_solar_for(places, p) for p in named}
@@ -51,12 +56,18 @@ class GenerationOnlyEntries(unittest.TestCase):
         for k in GEN_ONLY:
             self.assertNotIn(k, shown, k)
 
-    def test_the_page_takes_one_entry_a_place(self):
+    def test_the_page_takes_one_entry_a_place_and_draws_the_three_beside_it(self):
         with open(LIB, encoding="utf-8") as f:
             src = f.read()
         body = re.search(r"export function windSolarFor\(.*?\n}\n", src, re.S).group(0)
         self.assertIn("findIndex((p) => (p.shown_for ?? []).includes(place))", body)
         self.assertNotIn("filter(", body)
+        beside = re.search(r"export function windSolarBeside\(.*?\n}\n", src, re.S).group(0)
+        self.assertIn("pi !== own?.pi && !!p.generation_only && (p.shown_for ?? []).includes(place)", beside)
+        csv = re.search(r"export function netCsv\(.*?\n}\n", src, re.S).group(0)
+        self.assertIn("windSolarBeside(file, place.place)", csv)
+        with open(os.path.join(ROOT, "site", "app", "forecast", "lines.tsx"), encoding="utf-8") as f:
+            self.assertIn("windSolarBeside(ws, slot.place.place)", f.read())
 
 
 if __name__ == "__main__":

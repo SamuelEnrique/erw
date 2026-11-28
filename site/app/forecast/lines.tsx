@@ -23,8 +23,8 @@ import {
 } from "@/lib/predict";
 import {
   BAND_SHARES, FUELS, FUEL_METHODS, FUEL_WORDS, LINE_METHOD_SHORT, LINE_METHOD_WORDS, MW_SPANS, WEATHER_FORECAST_LABEL, WEATHER_FORECAST_METHODS, WEATHER_FORECAST_WORDS,
-  bandMonths, filingMonths, filingShift, fuelShown, hourValues, lineDays, lineDefaultDay, lineHours, lineScores, mwMetricOf, rtHubOf, shareWords, tooFewDays, windSolarFor, wordsOfMethod,
-  type BandCoverage, type FuelKey, type FuelSeries, type LineHour, type MwPart, type RtPriceFile, type WindSolarFile,
+  bandMonths, filingMonths, filingShift, fuelShown, hourValues, lineDays, lineDefaultDay, lineHours, lineScores, mwMetricOf, rtHubOf, shareWords, tooFewDays, windSolarBeside, windSolarFor, wordsOfMethod,
+  type BandCoverage, type FuelKey, type FuelSeries, type LineHour, type MwPart, type RtPriceFile, type WindSolarFile, type WindSolarPlace,
 } from "@/lib/predictlines";
 
 export type Slot = { mark: "a" | "b"; place: IndexPlace; file: PlaceFile | null };
@@ -222,12 +222,46 @@ export function WindSolarDay({ slot, ws, asked }: { slot: Slot; ws: WindSolarFil
     ...(of[i].some((h) => h.actual !== null) ? [{ name: `${FUEL_WORDS[f.fuel]}, ${ACTUAL}`, color: FUEL_COLOR[f.fuel], kind: "line" as const, dash: "dashed" as const, values: of[i].map((h) => h.actual) }] : []),
   ]);
   const notes = x.map((h, j) => `Hour beginning ${localWords(h.ts, tz)}.${fuels.map((f, i) => { const r = of[i][j]; return r && r.lo !== null && r.hi !== null ? ` ${FUEL_WORDS[f.fuel]}, band: ${valueWords(r.lo, unit)} to ${valueWords(r.hi, unit)} ${unit}${r.other !== null ? `; the operator's forecast ${valueWords(r.other, unit)} ${unit}` : ""}.` : ""; }).join("")}`);
+  // session 11418: each generation-only authority the file names for this place, beside the place's own entry
+  const beside = windSolarBeside(ws, slot.place.place).map((b) => <BesideDay key={b.place.place} slot={slot} ws={ws} entry={b} day={day} />);
   return (
     <div className="min-w-0" data-fc-wsday={k} data-fc-wsday-of={day} data-fc-hours={x.length}>
       <ChartFrame title={`${dayWords(day)}: ${LABEL} of wind and solar, and what happened`}
         tip={<> <Hint words="source" why={`${LABEL}: a model's output (tier derived), not a published figure; ${ws?.made_rule ?? "the hour it is made is not in the file"}. ${fuels.map((f) => `${FUEL_WORDS[f.fuel]}: ${f.f.target_series ?? "the place's output"}, method ${lineWords(f.f.method ?? "not said")}`).join(". ")}. What happened is drawn dashed. The file holds ${days[days.length - 1]} to ${days[0]} of this place's clock${asked && asked !== day ? `; ${asked} is not among them, so the newest day held is drawn` : ""}. site/data/${WS_FILE}.`} /></>}>
         <CategoryChart id={`fc-wsday-${k}`} x={x.map((h) => hourWords(h.hour))} series={series} unit={unit} height={260} every={6} notes={notes}
           label={`${LABEL} of wind and solar output for ${placeWords(slot.place)} on ${dayWords(day)}, beside what happened, by the hour of the place's clock (${tz})`} />
+      </ChartFrame>
+      {beside.length ? <div data-fc-beside-block={k}>{beside}</div> : null}
+    </div>
+  );
+}
+
+/** Session 11418: one generation-only authority's wind and solar on the day the place's own chart draws (else the newest
+ *  day the authority holds), the ERW forecast beside what happened, under the place's own chart. The file says the
+ *  authority serves no demand of its own and is shown on its region's place; it does not say whether the region's own
+ *  total counts its output, and the chart says so. */
+function BesideDay({ slot, ws, entry, day: placeDay }: { slot: Slot; ws: WindSolarFile | null; entry: { pi: number; place: WindSolarPlace }; day: string }) {
+  const unit = slot.file?.series?.demand?.unit ?? "MW", k = slot.mark, id = entry.place.place, tz = entry.place.time ?? slot.place.time;
+  const fuels = FUELS.map((fuel) => ({ fuel, f: entry.place.fuels?.[fuel] ?? null })).filter((x): x is { fuel: FuelKey; f: FuelSeries } => fuelShown(x.f)).map((x) => ({ ...x, hours: lineHours(x.f.history_columns, x.f.history, "operator") }));
+  const all = fuels.flatMap((x) => x.hours);
+  const days = lineDays(all);
+  const day = days.includes(placeDay) ? placeDay : lineDefaultDay(all);
+  if (!fuels.length || !day) return null;
+  const of = fuels.map((x) => x.hours.filter((h) => h.day === day));
+  const x = of.find((hs) => hs.length) ?? [];
+  const name = entry.place.name ? `${entry.place.name} (${id})` : id;
+  const series: CatSeries[] = fuels.flatMap((f, i): CatSeries[] => [
+    { name: FUEL_WORDS[f.fuel], color: FUEL_COLOR[f.fuel], kind: "line", values: of[i].map((h) => h.erw) },
+    ...(of[i].some((h) => h.actual !== null) ? [{ name: `${FUEL_WORDS[f.fuel]}, ${ACTUAL}`, color: FUEL_COLOR[f.fuel], kind: "line" as const, dash: "dashed" as const, values: of[i].map((h) => h.actual) }] : []),
+  ]);
+  const notes = x.map((h, j) => `Hour beginning ${localWords(h.ts, tz)}.${fuels.map((f, i) => { const r = of[i][j]; return r && r.lo !== null && r.hi !== null ? ` ${FUEL_WORDS[f.fuel]}, band: ${valueWords(r.lo, unit)} to ${valueWords(r.hi, unit)} ${unit}.` : ""; }).join("")}`);
+  const fuelNames = fuels.map((f) => f.fuel).join(" and ");
+  return (
+    <div className="mt-3 min-w-0" data-fc-beside={id} data-fc-beside-of={day} data-fc-beside-hours={x.length} data-fc-beside-key={pfKey(WS_FILE, ["places", entry.pi])}>
+      <ChartFrame title={`${dayWords(day)}: ${LABEL} of ${fuelNames} at ${name}, beside ${placeWords(slot.place)}, and what happened`}
+        tip={<> <Hint words="source" why={`${LABEL}: a model's output (tier derived), not a published figure; ${ws?.made_rule ?? "the hour it is made is not in the file"}. The file's words for ${id}: ${entry.place.generation_only ?? "a generation-only authority"}. ${fuels.map((f) => `${FUEL_WORDS[f.fuel]}: ${f.f.target_series ?? "the authority's output"}, method ${lineWords(f.f.method ?? "not said")}`).join(". ")}. Whether ${placeWords(slot.place)}'s own total counts this output the file does not say. What happened is drawn dashed. The file holds ${days[days.length - 1]} to ${days[0]} of this authority's clock${day !== placeDay ? `; ${placeDay} is not among them, so the newest day held is drawn` : ""}. site/data/${WS_FILE}, places[${entry.pi}].`} /></>}>
+        <CategoryChart id={`fc-wsday-${k}-${id}`} x={x.map((h) => hourWords(h.hour))} series={series} unit={unit} height={200} every={6} notes={notes}
+          label={`${LABEL} of ${fuelNames} output for ${name}, a generation-only authority shown beside ${placeWords(slot.place)}, on ${dayWords(day)}, beside what happened, by the hour of its clock (${tz})`} />
       </ChartFrame>
     </div>
   );
