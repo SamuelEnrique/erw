@@ -158,7 +158,8 @@ ok(/data-llr-blank="Day-ahead price, mean, NYISO"/.test(rowHtml(open, "op-nyiso"
 ok(/<span data-sr-blank-said="1">A blank cell is a count held for a license; a word in a cell is why a count is not shown\. The reason is on its hover\.<\/span>/.test(open), "the lead says once what a blank cell and a word in a cell are");
 // a congestion hub the file names by its code is written by its name in the same file's price list, the code beside it
 const congOf = (html) => words((html.match(/data-sr-list="congestion\.hubs"[\s\S]*?<\/table>/) ?? [""])[0].replace(/^[^>]*>/, ""));
-ok(congOf(er).includes("ERCOT Hub Average (HB_HUBAVG)") && congOf(er).includes("LZ_MADEUP") && !congOf(er).includes("(LZ_MADEUP)") && er.includes('data-sr-list="congestion.hubs" data-sr-list-rows="2"'), `a hub's code is given its name from the price list where the file holds it there; a code it does not hold stays a code (${congOf(er).slice(0, 160)})`);
+ok(congOf(er).includes("ERCOT Hub Average (HB_HUBAVG)") && congOf(er).includes("LZ_MADEUP") && !congOf(er).includes("(LZ_MADEUP)") && er.includes('data-sr-list="congestion.hubs" data-sr-list-rows="3"'), `a hub's code is given its name from the price list where the file holds it there; a code it does not hold stays a code (${congOf(er).slice(0, 160)})`);
+ok(congOf(er).includes("Made-up other load zone (LZ_OTHER)"), "a hub the file names in words with its code in a field of its own (the files of 14:10 UTC) is written so: the name, the code beside it");
 // the stated requests: a megawatt column only where a row holds a figure (the documents print sizes as phrases)
 const totalsOf = (html) => (html.match(/data-sr-list="large_load\.queue_totals"[\s\S]*?<\/table>/) ?? [""])[0];
 const texOpen = draw("view=allgrids&sropen=region-tex");

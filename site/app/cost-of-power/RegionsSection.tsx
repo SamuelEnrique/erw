@@ -292,7 +292,9 @@ function PlaceSection({ q, id, title, place, file, counts, entity }: { q: Q; id:
     // price list holds the hub under the same id, its name there is written, with the code beside it; else the code
     const named = new Map(list(place.sections.price?.hubs).map((h) => [text(h.hub_id), text(h.hub)] as const).filter(([k, v]) => k && v));
     const hubSaid = (h: Record<string, unknown>) => named.get(text(h.hub_id)) || text(h.hub) || text(h.hub_id);
-    const hubName = (h: Record<string, unknown>): ReactNode => { const said = hubSaid(h), code = text(h.hub); return said && code && said !== code ? <>{said} <span className="text-xs">({code})</span></> : words(said); };
+    // the files of 14:10 UTC (the answer to request 590) name the hub in words and carry its code beside (`code`); the
+    // code is that, or, in the earlier files, the hub's own words where they are the code
+    const hubName = (h: Record<string, unknown>): ReactNode => { const said = hubSaid(h), code = text(h.code) || text(h.hub); return said && code && said !== code ? <>{said} <span className="text-xs">({code})</span></> : words(said); };
     const top = (key: "top_by_hours" | "top_by_cost", caption: string) => {
       const rows = list(sec[key]);
       return <Rows mark={`congestion.${key}`} caption={caption}
