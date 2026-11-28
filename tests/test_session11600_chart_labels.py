@@ -20,8 +20,11 @@ Three lines of site/components/svgchart.tsx:
 
     python -m pytest tests/test_session11600_chart_labels.py
 """
+import json
 import math
 import os
+import shutil
+import subprocess
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -160,6 +163,63 @@ class TheBandChart(unittest.TestCase):
 
     def test_few_labels_with_room_are_all_written(self):
         self.assertEqual(self.every_k(["Jan", "Feb", "Mar", "Apr"], 400), 1)
+
+
+def node(js):
+    exe = shutil.which("node")
+    if not exe:
+        raise unittest.SkipTest("node is not on this machine")
+    r = subprocess.run([exe, "--input-type=module", "-e", js], cwd=os.path.join(ROOT, "site"), capture_output=True, text=True, timeout=120)
+    if r.returncode != 0:
+        if "ERR_UNKNOWN_FILE_EXTENSION" in r.stderr:
+            raise unittest.SkipTest("this node does not read TypeScript files")
+        raise AssertionError(r.stderr[-800:])
+    return json.loads(r.stdout.strip().splitlines()[-1])
+
+
+class TheNamesAtTheFoot(unittest.TestCase):
+    """Row CH9 of the read of 28 November: /research, the card "Impact of an event on a series". Both lines end near
+    zero, so both names stand at the plot's foot; the last date under the plot is centred on its column and runs
+    past the plot's right edge, and the lower name was printed on it. The names keep above the dates' band when the
+    last date reaches their column."""
+    HEIGHT, BOT, TOP = 340, 30, 24
+
+    def setUp(self):
+        self.chart = src("site", "components", "svgchart.tsx")
+        self.lib = src("site", "lib", "chartwrap.ts")
+
+    def test_the_rule_as_written(self):
+        self.assertIn("stackNames(ends, height - 6);", self.chart)                 # the first placing, as it was
+        self.assertIn("const namesFoot = height - BOT - 3;", self.chart)
+        self.assertIn("if (!small && lastRight > endX - 2 && ends.some((e) => e.y + 13 * (e.lines.length - 1) > namesFoot)", self.chart)
+        self.assertIn("&& ends.reduce((a, e) => a + e.lines.length, 0) * 13 <= namesFoot - TOP) stackNames(ends, namesFoot, true);", self.chart)
+        self.assertIn("export function stackNames<T extends { y: number; lines: string[] }>(names: T[], bottom: number, always = false): T[] {", self.lib)
+        self.assertIn("if (always || names.some((e) => e.lines.length > 1)) {", self.lib)
+
+    def placed(self, names, bottom, always):
+        return node("const w = await import('./lib/chartwrap.ts'); const e = " + json.dumps(names) + ";"
+                    f"console.log(JSON.stringify(w.stackNames(e, {bottom}, {'true' if always else 'false'}).map((x) => [x.k, x.y, x.lines.length])));")
+
+    def test_two_names_at_zero_keep_above_the_dates(self):
+        foot = self.HEIGHT - self.BOT - 3
+        zero = self.HEIGHT - self.BOT                       # where a line that ends at zero has its name
+        dates_top = self.HEIGHT - self.BOT + 16 - 9         # the top of the dates' glyphs
+        for names in ([{"k": 0, "y": zero, "lines": ["a"]}, {"k": 1, "y": zero - 1, "lines": ["b"]}],
+                      [{"k": 0, "y": zero, "lines": ["a", "b"]}, {"k": 1, "y": zero - 1, "lines": ["c", "d"]}]):
+            was = self.placed(names, self.HEIGHT - 6, False)
+            self.assertTrue(any(y + 13 * (lines - 1) + 4 > dates_top for _, y, lines in was), was)   # the fault: a name's baseline in the dates' band
+            now = self.placed(names, foot, True)
+            for _, y, lines in now:
+                self.assertLessEqual(y + 13 * (lines - 1) + 4, dates_top - 1, now)                 # each name's last baseline is above the dates
+            ys = sorted((y, lines) for _, y, lines in now)
+            for (y0, l0), (y1, _) in zip(ys, ys[1:]):
+                self.assertGreaterEqual(y1 - y0, 13 * l0, now)                                     # and no name stands on another
+
+    def test_names_clear_of_the_dates_are_placed_as_before(self):
+        names = [{"k": 0, "y": 60, "lines": ["a"]}, {"k": 1, "y": 120, "lines": ["b"]}]
+        self.assertEqual(self.placed(names, self.HEIGHT - self.BOT - 3, True), [[0, 60, 1], [1, 120, 1]])
+        low = [{"k": 0, "y": 300, "lines": ["a"]}, {"k": 1, "y": 305, "lines": ["b"]}]
+        self.assertEqual(self.placed(low, self.HEIGHT - 6, False), [[0, 300, 1], [1, 313, 1]])    # one-line names without `always`: untouched by the foot
 
 
 if __name__ == "__main__":

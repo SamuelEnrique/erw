@@ -208,6 +208,18 @@ export function CategoryChart({ id, x, series, unit, unit2 = "", label, height =
   const endX = plotR + (two ? 50 : 6);
   for (const e of ends) e.lines = wrapName(series[e.k].name, W - endX - 2);
   stackNames(ends, height - 6);
+  // chain 780 (session 11600; the read of 28 November, row CH9): the last date written under the plot is centred on
+  // its column, so half of it runs past the plot's right edge into the names' column; a line that ends at zero has
+  // its name at the foot, and a second such name, or a name of two lines, was printed on that date (/research, the
+  // event card: "2021-02-19" under "ERCOT North Hub real-time price", 20 px by 10 at 390 px, 16 px at 1280). When the
+  // last date reaches the names' column and a name stands in the dates' band, the names keep above the band, the ones
+  // above making room, if the plot's height holds them; a chart whose names are clear of the dates is drawn as before
+  const lastX = (() => { for (let i = n - 1; i >= 0; i--) if (labelled(i)) return i; return -1; })();
+  const lastW = lastX < 0 ? 0 : textWidth(x[lastX], 11);
+  const lastRight = lastX < 0 ? 0 : Math.max(Math.min(cx(lastX), W - 1 - lastW * 0.55), lastW * 0.55 + 1) + lastW / 2;
+  const namesFoot = height - BOT - 3;
+  if (!small && lastRight > endX - 2 && ends.some((e) => e.y + 13 * (e.lines.length - 1) > namesFoot)
+    && ends.reduce((a, e) => a + e.lines.length, 0) * 13 <= namesFoot - TOP) stackNames(ends, namesFoot, true);
   const rows = x.map((c, i) => ({ key: `${c}-${i}`, cells: [nameOf ? nameOf(i) : c, ...series.map((s) => (s.values[i] === null || s.values[i] === undefined ? <NotHeld key={s.name} /> : num(s.values[i] as number, s.digits)))] }));
   return (
     <div ref={wrap} className="relative w-full min-w-0" data-chart={id} data-svg-chart="category" data-chart-width={W}>
