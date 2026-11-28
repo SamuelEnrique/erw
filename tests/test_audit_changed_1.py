@@ -68,10 +68,12 @@ class GasRulesNotGiven(unittest.TestCase):
             for t in NEW:
                 self.assertFalse([r for r in self.P["states"][st]["rules"] if t in r["technologies"]], (st, t))
 
-    def test_the_note_names_four_states_and_north_dakota_only(self):
+    def test_the_note_leaves_the_states_out_by_choice(self):
+        # finding 3's words fix (wip/audit-changed-3) names Washington and West Virginia too; either text holds the choice
         with open(os.path.join(ROOT, "docs", "methods", "forecast.md"), encoding="utf-8") as f:
             note = f.read()
-        self.assertIn("Not Texas, California, Tennessee or New Mexico, whose rules' words name the kinds of plant they were read for", note)
+        self.assertIn("Not Texas, California, Tennessee", note)
+        self.assertIn("name the kinds of plant they were read for", note)
 
 
 class MachineryExemptionsNotGiven(unittest.TestCase):
