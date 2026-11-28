@@ -150,6 +150,18 @@ export function yearOfMonths(months: string[] | null, a: Arr | null | undefined,
   return n === 12 ? s : null;
 }
 
+/** Session 11412 (changed since the states audit, finding 1): the newest month with a figure in any sector, of the
+ * retail part's sales and of its prices apart (the two tables' newest months can differ). */
+export function retailNewest(r: Pick<Retail, "months" | "sales_mwh" | "price_usd_per_mwh">): { sales: string | null; price: string | null } {
+  const newest = (by: Record<string, Arr> | undefined): string | null => {
+    if (!r.months || !by) return null;
+    let i = -1;
+    for (const arr of Object.values(by)) arr.forEach((x, j) => { if (x !== null && x !== undefined && j > i) i = j; });
+    return i >= 0 ? r.months[i] : null;
+  };
+  return { sales: newest(r.sales_mwh), price: newest(r.price_usd_per_mwh) };
+}
+
 /** The newest whole calendar year of a monthly part. */
 export function lastWholeYear(months: string[] | null): string | null {
   if (!months || !months.length) return null;

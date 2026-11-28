@@ -29,7 +29,7 @@ Net interstate trade (session 10223, the states audit, finding 1) is a line of E
 
 ## Arithmetic
 
-- A twelve-month window is the newest twelve months the part holds, summed. A source with no figure in any of the twelve months is null, never zero.
+- A twelve-month window is the newest twelve months the part holds, summed. A source with no figure in any of the twelve months is null, never zero. The retail part's window ends at the newest month with sales in any of the page's sectors (session 10000, chain 701): its two tables can end in different months, and on 26 November 2026 EIA's prices reached September 2026 while its sales ended in August, so the twelve months are September 2025 to August 2026 and September's prices are on the price chart only. The part's `vintage` is the later of the two months; the page's retail hovers name each table with its own newest month (session 11412, changed since the states audit, finding 1).
 - A whole year is the sum of its twelve months, and is null when any month is missing.
 - A share is the source's sum over the sum of every source's for the same months. A source can be below zero (pumped storage uses more than it makes), so a share can be below zero, as EIA's figures make it.
 - What the groups hold (session 10223, the states audit, finding 3): pumped storage is in "Oil and other" (EIA's code HPS, `docs/methods/generation_mix.md`), the line that falls below zero (132 whole state-years, Virginia's 2024 -906,229 MWh); solar is utility-scale only, small-scale solar is not in EIA's state figures. In the capacity table pumped storage is in "Batteries and pumped storage".
@@ -65,7 +65,7 @@ The replication also reads the page for four choices of place (Texas alone, Cali
 | `as-published` | The publishers' figures as the files hold them; only the sums, shares, revenue and population shares named above. The ERW fills nothing; EIA's monthly figures hold EIA's own estimates and its newest months are revised (session 10223, the states audit, finding 5) | as published |
 | `not-held` | A figure a source does not print is "not held" with the reason, never zero | "not held" |
 | `first-place` | The page opens on Texas, the largest generator of the fifty states, with no second place | Texas; no second place |
-| `twelve-months` | Headlines and the sector table are the newest twelve months; a year only when all twelve months are held | newest twelve months |
+| `twelve-months` | Headlines and the sector table are the newest twelve months (the sector table's, the newest twelve with sales); a year only when all twelve months are held | newest twelve months |
 | `revenue` | What a sector paid is sales times EIA's average price | sales times price |
 | `who-operates` | Primary authority by county, weighted by county population | by population |
 | `monthly` | Monthly, said once, with the link to the Grid tool | monthly |
