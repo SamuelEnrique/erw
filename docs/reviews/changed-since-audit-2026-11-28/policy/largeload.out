@@ -1,0 +1,19 @@
+== llr_at_audit.json built 2026-11-16T17:10:29Z retrieved {'utility_large_load_rules': '20261116T164658Z', 'utility_large_load_rule_changes': '20261116T164658Z', 'state_large_load_laws': '20261116T164658Z'}
+rules 100 held 22 | changes 94 held 4 | laws 27 held 1
+laws by status {'passed': 3, 'introduced': 3, 'in effect': 10, 'enacted': 6, 'passed one chamber': 3, 'vetoed': 1, 'died': 1}
+changes: first 2026-08-18 last 2026-11-13 | after 13 November: []
+changes by state {'AL': 1, 'AR': 7, 'AZ': 3, 'CA': 2, 'CO': 1, 'CO, NM, WY, NE': 1, 'DE': 1, 'FL': 8, 'GA': 1, 'IA': 1, 'ID': 2, 'IL': 1, 'IN': 1, 'KS': 1, 'KY': 1, 'LA': 1, 'MD': 2, 'MI': 3, 'MO': 3, 'NC': 2, 'NJ': 1, 'NM': 2, 'NV': 1, 'NY': 1, 'OK': 2, 'OR': 5, 'PA': 16, 'SC': 1, 'TN': 2, 'TX': 13, 'UT': 1, 'WA': 3, 'WI': 2, 'WY': 1}
+changes by group {'west_changes': 19, 'midwest_changes': 14, 'east_changes': 17, 'south_changes': 29, 'operators_federal': 15}
+== llr_now.json built 2026-11-26T14:56:56Z retrieved {'utility_large_load_rules': '20261126T145654Z', 'utility_large_load_rule_changes': '20261126T145654Z', 'state_large_load_laws': '20261126T145654Z'}
+rules 101 held 23 | changes 94 held 4 | laws 27 held 1
+laws by status {'passed': 3, 'introduced': 3, 'in effect': 14, 'passed one chamber': 3, 'enacted': 2, 'vetoed': 1, 'died': 1}
+changes: first 2026-08-18 last 2026-11-13 | after 13 November: []
+changes by state {'AL': 1, 'AR': 7, 'AZ': 3, 'CA': 2, 'CO': 1, 'CO, NM, WY, NE': 1, 'DE': 1, 'FL': 8, 'GA': 1, 'IA': 1, 'ID': 2, 'IL': 1, 'IN': 1, 'KS': 1, 'KY': 1, 'LA': 1, 'MD': 2, 'MI': 3, 'MO': 3, 'NC': 2, 'NJ': 1, 'NM': 2, 'NV': 1, 'NY': 1, 'OK': 2, 'OR': 5, 'PA': 16, 'SC': 1, 'TN': 2, 'TX': 13, 'UT': 1, 'WA': 3, 'WI': 2, 'WY': 1}
+changes by group {'west_changes': 19, 'midwest_changes': 14, 'east_changes': 17, 'south_changes': 29, 'operators_federal': 15}
+== changes_2026-11-13.csv 100 rows; date columns []
+== changes_2026-11-26.csv 102 rows; date columns []
+Traceback (most recent call last):
+  File "C:\Users\lossa\Documents\erw-c770-s\docs\reviews\changed-since-audit-2026-11-28\policy\largeload.py", line 36, in <module>
+    a = {tuple(sorted(r.items())) for r in csv.DictReader(open(os.path.join(ROOT, "docs", "research", "large_load", "changes_2026-11-13.csv"), encoding="utf-8"))}
+               ~~~~~~^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'NoneType' and 'str'
