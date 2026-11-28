@@ -12,7 +12,11 @@ Energy Research Warehouse (ERW). Chain 780 (`queue/done/780-night-28-november-po
 - **`/equities` read at 11:10 to 11:15 UTC** (45 addresses at each width): 22,111 marked figures agree with the page files at each width; 661 of 662 checks at 1280 px and 652 of 653 at 390 px. Two rows: eight small companies' revenue is written "0" (EQ1); 662 keyboard stops before the foot (EQ2).
 - **`/impact` read at 11:15 to 11:26 UTC:** all 93 announced projects picked, each opening its document; 353 of 354 checks on their figures, the one that differs said by the page itself; each plant type clean at both widths (72 of 72 at each). Row I4 of 26 November is mended on production. One small row (I7).
 - **The site's own figure check, whole, 10:51 to 10:58 UTC:** 15,217 of 15,244 match. Three of its four groups of failures were of the hour (gone at 11:20 UTC); `/policy` fails the check's floor while the page is as it should be (row V1, for the desk).
-- **Rows filed so far:** for the desktop, data requests 582 and 583 (the forecast's files) and row V1; for the old laptop's audits, F3, EQ1 and I7; for Samuel's ruling, H3, the words of F3, and EQ2. No fault was found on a page this laptop owns tonight.
+- **The sweep of 183 addresses at each width, 11:28 to 11:42 UTC,** every method page at 390 px and the first minute: rows G2, CH1 to CH4 and L1.
+- **The desk's second landing (13:37 UTC) read on production at 14:11 UTC:** the old laptop's words on `/equities` and `/impact` read as their rows say; `/forecast`'s "Tomorrow" is now Saturday 28 November, the day of the read (rows L2a to L2d; F1 moved).
+- **The new section through its five cases at 390 px by a finger, 13:36 to 14:21 UTC** (three builds, a picture at every step): rows P1 to P8.
+- **Rows filed, as of 14:26 UTC.** For the desktop: data requests 582 to 590 (582 to 589 answered). For the old laptop's audits: F3, EQ1 and I7. For the desk: V1 (the floor of `/policy`), P7 and P8 (the tab's own large-load part). For Samuel's ruling: H3, the words of F3, EQ2, and the lines at the foot.
+- **Mended by this laptop, each on a branch of its own with a test, each a landing row marked requested** (`docs/state/landing_request_portable.md`): the tab and the back button (CP2 of 26 November; row 69); G2 (row 70); CH2 and CH3 (row 71); CH1 (row 72); CH4 (row 73); and, on the section's own branch (row 68), P1 to P4 and the three smaller ones under them. Nothing of these is on production yet.
 
 ## The list (written 28 November about 10:45 UTC, from main at `ea43cad39`)
 
