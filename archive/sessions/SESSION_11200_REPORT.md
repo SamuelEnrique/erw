@@ -50,7 +50,8 @@ Chain: `queue/done/760-weekend-28-november-desktop-desk-regions-forecast.md`. Pr
 - The regions files' `retrieved` is the later of coverage's `last_run` and the rows' own newest `retrieved_at`, never earlier than the table's last write (five-tools 95).
 - The battery steps file takes the page's `settle()` rule (five-tools 82); the audit's test merged.
 - The impact study's default control is SPP South Hub's day-ahead price, the one other USD/MWh price on another grid that holds Winter Storm Uri's days (CAISO ZP26 starts in June 2023); SPP was hit by Uri too, so the default card measures ERCOT's change beyond its neighbour's (done-line 591).
-- The impact card's two pictures removed rather than redrawn: the renderer, stale since the charts became SVG, refuses on its own font check after the chart fix; three other cards already have none.
+- The impact card's two pictures removed rather than redrawn: the renderer's font check was mended (it counted unloaded subset faces), but its frame draws charts without their lines or colours, so a redraw would misdraw the card; three other cards already have none.
+- The five-grid and gas cards' October pictures left: they print statistics from held prices, line 14, Samuel's (not the raw held prices the impact card printed).
 - Gate 5 lands after tonight's data run has pushed (about 05:00 UTC on 29 November), not tonight: its regions files, findings cards and steps file are written by that run too, and a conflict on a page file stops the run's push of the whole day.
 - Five-tools 83 answered as a ruling's skip, not a failure: no allowed ERCOT path was sought (a source to choose is Samuel's).
 
