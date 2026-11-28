@@ -1,0 +1,5 @@
+October 2026 (UTC hours), EIA-930 as on this machine: 744 hours where the region and every member reporting generation have a value; members' hours held: {'AVA': 744, 'AVRN': 744, 'BHBA': 744, 'BPAT': 744, 'CHPD': 744, 'DOPD': 744, 'GCPD': 744, 'GRID': 744, 'GWA': 744, 'IPCO': 744, 'NEVP': 744, 'NWMT': 744, 'PACE': 744, 'PACW': 744, 'PGE': 744, 'PSCO': 744, 'PSEI': 744, 'SCL': 744, 'SWPW': 744, 'TPWR': 744, 'WACM': 0, 'WAUE': 0, 'WAUW': 0, 'WWA': 0}
+the three generation-only authorities' mean output: AVRN 777.8 MW, GRID 1921.1 MW, GWA 75.3 MW
+region total (fuels summed) mean 38754.4 MW
+members summed with the three: mean 38685.7 MW; region minus it: mean 68.7, mean absolute 68.7 MW
+members summed without the three: mean 35911.4 MW; region minus it: mean 2843.0, mean absolute 2843.0 MW
