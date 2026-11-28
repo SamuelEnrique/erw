@@ -69,6 +69,16 @@ NAME = "eia930_all_emissions"
 BASE = "https://www.eia.gov/electricity/gridmonitor/knownissues/xls/"
 FILE = {"ciso": "CISO", "erco": "ERCO", "isne": "ISNE", "miso": "MISO", "nyis": "NYIS", "pjm": "PJM", "swpp": "SWPP",
         "us48": "Region_US48"}
+# Session 11200 (chain 760, part F): the authorities of at least 5,000 MW outside the seven markets and EIA's 13 regions,
+# for the regions files' carbon intensity. Pulled only with --more (a weekly step: thirty workbooks a day would add about
+# a gigabyte of downloads and raw files to every daily run); held out of the live set (live_set.yaml, select), and
+# carbon_intensity.py reads FILE only, so neither the live set nor the hourly intensity table grows.
+MORE_BAS = ["AECI", "AZPS", "BPAT", "CPLE", "DUK", "FPC", "FPL", "LDWP", "LGEE", "NEVP", "PACE", "PSCO", "SC", "SCEG",
+            "SOCO", "SRP", "TVA"]
+MORE_REGIONS = ["CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX"]
+FILE_MORE = {**{b.lower(): b for b in MORE_BAS}, **{"r_" + r.lower(): "Region_" + r for r in MORE_REGIONS}}
+ALL_FILES = {**FILE, **FILE_MORE}
+BAS_ALL = {**eia930.BAS, **{b.lower(): (b, "US") for b in MORE_BAS}, **{"r_" + r.lower(): (r, "US") for r in MORE_REGIONS}}
 SHEET = "Published Hourly Data"
 # EIA's column -> the ERW variable. GROUPS[0] is the core: a day is written only when both have all 24 hours
 COLUMNS = {"CO2 Emissions Generated": "co2_emissions_generated", "CO2 Emissions Consumed": "co2_emissions_consumed",
@@ -111,7 +121,7 @@ def saved_copy(url, last_modified):
 
 def workbook(code, log):
     """(path, url, last_modified) of the newest workbook of a BA, downloaded unless a saved copy is current."""
-    url = BASE + FILE[code] + ".xlsx"
+    url = BASE + ALL_FILES[code] + ".xlsx"
     head = ip.with_retries(f"HEAD {url}", lambda: requests.head(url, headers=UA, timeout=60), log)
     lm = head.headers.get("Last-Modified", "")
     path = saved_copy(url, lm) if lm else None
@@ -136,7 +146,7 @@ def workbook(code, log):
 def newest_saved(code, log):
     """Session 34: (path, url, last_modified, retrieved_at) of the newest workbook of a BA saved by any earlier run,
     from the manifests, checked against its sha256; no request is made."""
-    url = BASE + FILE[code] + ".xlsx"
+    url = BASE + ALL_FILES[code] + ".xlsx"
     best = None
     for man in glob.glob(os.path.join(ip.RAW_DIR, "eia930_emissions", "*", "manifest.csv")):
         with open(man, encoding="utf-8") as f:
@@ -173,7 +183,7 @@ def extract(path, code, start, end, log, url="", lm="", retrieved=""):
         raise RuntimeError(f"{path}: columns {missing} not in {SHEET}; EIA changed the layout")
     ir, it = hdr.index(who), hdr.index("UTC time")
     iv = [hdr.index(c) for c in [*DENOMS, *COLUMNS]]
-    want = eia930.BAS[code][0]
+    want = BAS_ALL[code][0]
     out_path = os.path.join(ip.RAW.dir, f"{code}_hours.csv")
     n, other = 0, 0
     with open(out_path, "w", encoding="utf-8", newline="") as f:
@@ -229,7 +239,7 @@ def complete_rows(code, x, variables, url, retrieved, gaps):
     (generated, consumed) must have all 24 hours for a day to be written at all; each of session 34's six (by fuel,
     imported, exported) is then written for that day only when it too has all 24 hours, and is otherwise left out for
     that day alone, as a per-fuel series is. Nothing is filled."""
-    respondent, geo = eia930.BAS[code]
+    respondent, geo = BAS_ALL[code]
     entity = f"eia930:{respondent}"
     x = x.assign(day=x["ts_utc"].str[:10])
     first = x["day"].min() if len(x) else None
@@ -316,7 +326,8 @@ def merge_write(chunks, header, log):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW EIA-930 CO2 emissions connector (session 32)")
     ap.add_argument("--days", type=int, help="keep only the last N complete UTC days (the daily run)")
-    ap.add_argument("--ba", action="append", choices=sorted(FILE))
+    ap.add_argument("--ba", action="append", choices=sorted(ALL_FILES))
+    ap.add_argument("--more", action="store_true", help="session 11200: the authorities and regions of FILE_MORE (weekly)")
     ap.add_argument("--from-raw", action="store_true",
                     help="session 34: read the newest saved workbook of each BA, no request of any kind")
     ap.add_argument("--from-extract", action="store_true",
@@ -338,7 +349,7 @@ def main(argv=None):
     ip.RAW.open("eia930_emissions", run_id)
     end = pd.Timestamp.now(tz="UTC").normalize()
     start = end - pd.Timedelta(days=args.days) if args.days else HISTORY_START
-    codes = args.ba or list(FILE)
+    codes = args.ba or (list(FILE_MORE) if args.more else list(FILE))
     results, gaps, chunks, used = [], [], [], []
     n_new = 0
     log(f"ERW eia930_emissions run {run_id}; window [{ip.utc_iso(start)}, {ip.utc_iso(end)}); BAs {codes}; "

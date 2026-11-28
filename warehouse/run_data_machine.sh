@@ -453,6 +453,13 @@ soft_step dm_sec_fundamentals_stores "$PYTHON" warehouse/table_stores.py equity_
 soft_step dm_equity_pages "$PYTHON" warehouse/derived/equity_page_files.py
 # Session 11200 (chain 760, part B): where the next gigawatts can go, every count side by side for the 13 regions, the
 # seven operators and the authorities of 5,000 MW (docs/state/page_files_siting_regions.md), from the tables above
+# Session 11200 (chain 760, part F): EIA's hourly CO2 workbooks of the authorities of at least 5,000 MW outside the seven
+# markets and of the 13 regions (eia930_emissions.py --more), once a week on Sundays, for the regions files' carbon
+# intensity; held out of the live set (live_set.yaml) and out of carbon_intensity_hourly
+if [ "$(date -u +%u)" = "7" ]; then
+  soft_step dm_emissions_more "$PYTHON" warehouse/connectors/eia930_emissions.py --more --days 10
+  soft_step dm_stores_eia930_all_emissions "$PYTHON" warehouse/table_stores.py eia930_all_emissions --no-redivis
+fi
 soft_step dm_siting_regions "$PYTHON" warehouse/derived/siting_regions.py
 # Session 349: the project map's copy (site/data/map.json, and map_v2.json for /resources), rebuilt each day from the
 # energy_projects this machine holds after the sync, so the queue positions placed by a city or a town (session 349)
