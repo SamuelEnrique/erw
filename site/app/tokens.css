@@ -65,9 +65,9 @@
 /* session 11200 (chain 760): the renderer's frame (app/research/card, ?render=1) takes the brand's colour tokens and not
    its fonts (session 238 kept the frame in its own bundled faces); without them the charts' var(--chart-*) resolved to
    nothing there, and every card's picture lost its lines and series colours */
+.finding-render,
 .brand-a,
-body:has(.brand-a),
-.finding-render {
+body:has(.brand-a) {
   --color-paper: #F7F3EA;    /* fog: a panel, a hover card, a highlighted row */
   --color-rule: #E3DED1;     /* row rules, grid lines, a panel's edge */
   --color-muted: #6B675F;    /* captions, notes, axis text, a field's edge */
