@@ -565,18 +565,40 @@ def load_places(P, cov):
     return places, bas, dem, reg
 
 
+MIN_SPAN_HOURS = 720   # session 11416: a member's own span shorter than 30 days is not counted (members_sum)
+
+
 def members_sum(frame, members):
-    """A region's hourly series: its member authorities summed. A member is counted when it reports in at least
-    90 percent of the span's hours (a member that has stopped or barely files is left out, and said so in the
-    method note); an hour is kept only when every counted member has a value in it."""
+    """A region's hourly series: its member authorities summed, each member over the hours it reports (session 11416,
+    the All grids audit of 28 November, finding 1, branch wip/ready-allgrids-nw-members). A member's own span runs
+    from its first hour held in the frame to its last (an authority that began or retired inside the span, as WACM,
+    WAUW, BHBA and SWPW did on 1 April 2026, has a shorter one); it is counted when it reports in at least 90 percent
+    of its own span's hours, and only inside that span. An hour is kept only when every counted member whose span
+    holds it has a value in it. A member whose own span is shorter than MIN_SPAN_HOURS (or than half the frame's hours,
+    in a shorter frame) is left out, as one that barely files was before. Until this branch a member was counted only
+    when it reported in 90 percent of the whole span's hours, so the four authorities that changed on 1 April 2026
+    left the Northwest's sum altogether."""
     import pandas as pd
     x = frame[frame.ba.isin(members) & frame.v.notna()]
     if x.empty:
         return pd.DataFrame(columns=["ts_utc", "v"])
-    w = x.pivot_table(index="ts_utc", columns="ba", values="v", aggfunc="first")
-    keep = [c for c in w.columns if w[c].notna().sum() >= 0.9 * len(w)]
-    w = w[keep].dropna()
-    return pd.DataFrame({"ts_utc": w.index, "v": w.sum(axis=1).values})
+    w = x.pivot_table(index="ts_utc", columns="ba", values="v", aggfunc="first").sort_index()
+    held = w.notna()
+    pos = pd.Series(range(len(w)), index=w.index)
+    active = pd.DataFrame(False, index=w.index, columns=w.columns)
+    keep = []
+    for c in w.columns:
+        first, last = w[c].first_valid_index(), w[c].last_valid_index()
+        span = pos[last] - pos[first] + 1
+        if span >= min(MIN_SPAN_HOURS, len(w) / 2) and held[c].sum() >= 0.9 * span:
+            keep.append(c)
+            active.loc[first:last, c] = True
+    if not keep:
+        return pd.DataFrame(columns=["ts_utc", "v"])
+    act = active[keep]
+    ok = ((held[keep] | ~act).all(axis=1)) & act.any(axis=1)
+    v = w[keep].where(act).sum(axis=1)[ok]
+    return pd.DataFrame({"ts_utc": v.index, "v": v.values})
 
 
 def region_years(frame, members, P):
