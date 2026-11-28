@@ -65,6 +65,11 @@ STEP_BASIS = {"D": "A daily value as the publisher reports it, dated its trading
               "W": "A weekly value as the publisher reports it, dated the day the publisher gives the week.",
               "M": "A monthly value as the publisher reports it, dated the first day of its month.",
               "Q": "A quarterly value as the publisher reports it, dated the first day of its auction's month."}
+# session 11411 (docs/reviews/board-model-audit-2026-11-28.md, finding 5): retail electricity's interval words. It took
+# STEP_BASIS["M"], "a monthly value as the publisher reports it", where EIA-861M reports cents per kilowatt-hour and the
+# table holds USD/MWh (eia_series.py, x 10, exact); every price on the board is in nominal dollars (the note says so)
+RETAIL_POWER_BASIS = ("A monthly value as EIA-861M reports it, dated the first day of its month, converted from EIA's cents per "
+                      "kilowatt-hour to USD/MWh (x 10, exact); nominal dollars, as every price on the board.")
 ISO = {"ercot": ("ERCOT", "America/Chicago"), "caiso": ("CAISO", "America/Los_Angeles"), "nyiso": ("NYISO", "America/New_York"),
        "isone": ("ISO-NE", "America/New_York"), "spp": ("SPP", "America/Chicago")}
 MAIN = {"ercot": "HB_HUBAVG", "caiso": "TH_SP15_GEN-APND", "nyiso": "N.Y.C.", "isone": ".H.INTERNAL_HUB", "spp": "SPPNORTH_HUB"}
@@ -751,7 +756,8 @@ def build_fuels(b, log):
     for key in sorted(keys, key=lambda k: (list(SECTORS).index(k[0].split(":")[3]), korder[loc_kind(k[0].split(":")[2])], names.get(k[0].split(":")[2], k[0].split(":")[2]))):
         loc, sec = key[0].split(":")[2], key[0].split(":")[3]
         b.add("retailpower", f"{key[0]}", "Retail electricity", "USD/MWh", "M", s[key], at=f"{names.get(loc, loc).replace('U.S. Total', 'United States')}, {SECTORS[sec].lower()}, monthly", code=f"{loc} {sec}",
-              tags=dict(sector=sec, area=loc_kind(loc)), source="EIA, Form EIA-861M, average retail price of electricity (eia_retail_electricity_prices)")
+              tags=dict(sector=sec, area=loc_kind(loc)), source="EIA, Form EIA-861M, average retail price of electricity (eia_retail_electricity_prices)",
+              extra=dict(basis=RETAIL_POWER_BASIS))   # session 11411: converted from EIA's cents per kWh, said
     # metals and uranium, monthly (IMF)
     s, meta = table_daily("imf_commodity_prices")
     for code in ("PURAN", "PLITH", "PCOBA", "PNICK", "PCOPP"):

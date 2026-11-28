@@ -118,6 +118,7 @@ Built in session 30 (Part A) for the site's `/board` (platform tool 2, the real-
   - Carbon: `carb_auction_allowance_prices`, `rggi_auction_allowance_prices`.
 - **Keys.** A hub is the same entity in both markets, so the variable carries the market: `da_` for day-ahead, `rt_` for real-time.
 - **Rounding.** Values are stored to 4 decimals, half up; the page shows 2.
+- **Dollars (session 11411, `docs/reviews/board-model-audit-2026-11-28.md`, finding 5).** Every price on the board is in US dollars of its own day, week or month, as published (nominal): none is adjusted for inflation, so the one-year range, the 12-month mean and the year move compare nominal dollars. Each row prints its unit; one series is converted from its publisher's unit: retail electricity, which EIA-861M reports in cents per kilowatt-hour, is shown in USD/MWh (x 10, exact; `eia_retail_electricity_prices`, its header's "Conversion" line), and its interval words say so.
 - **Main hubs** (as in `site/data/markets.json`): ERCOT HB_HUBAVG, CAISO TH_SP15_GEN-APND, NYISO N.Y.C., MISO INDIANA.HUB, SPP SPPNORTH_HUB, ISO-NE .H.INTERNAL_HUB.
 
 ## price_board_latest
