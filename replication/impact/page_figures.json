@@ -308,7 +308,7 @@
   },
   {
    "id": "biopower_nd_ga",
-   "what": "biopower in North Dakota (its power plant exemption, capacity and production taxes), B in Georgia at the reader's 1.2 percent over 30 years",
+   "what": "biopower in North Dakota (its power plant exemption, capacity and production taxes), B in Georgia (its 40 percent valuation, so the reader's 1.2 percent over 30 years in the address is not offered and not used)",
    "address": "/impact?tech=biopower&state=nd&btech=biopower&bstate=ga&bown=1.2&bownyears=30",
    "query": {
     "tech": "biopower",
