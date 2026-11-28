@@ -578,16 +578,20 @@ summed over the years, `pair_days_rule`, `pair_days_confirmed_both_sides`, `pair
 ### From version 3's page, fold "Prices, and what the ring does not say"
 
 - **The outer ring's weight follows the real-time price at the grid's main hub.** It is drawn only where a public
-  price is held for the moment shown: in the replay, for CISO, ERCO, ISNE, MISO, NYIS, SWPP, and for most of them
-  only from September 2024; ERCOT from 2019.
+  price is held for the moment shown: in the replay, for CISO, ERCO and SWPP, CISO and SWPP from 2 September 2024
+  and ERCOT from 2019. The files also carry MISO's prices, which no view draws (MISO is paused, below); they no
+  longer carry NYISO's or ISO-NE's (below). (Session 11412: this line named ISNE, MISO and NYIS among the rings
+  drawn.)
 - **PJM has no ring:** its prices are licensed and not shown.
 - **NYISO and ISO-NE have no ring: their prices are held for a license** (session 11000, 26 November 2026). Their
   terms ask for written permission, which the ERW has not recorded (`warehouse/metadata/license_verdicts.csv`), and
   their prices are held since 21 October 2026. The live week reads the live set, which holds them back; the files of a
   past day and of the June 2025 story still carried them, and until this session the replay printed the day's price
   and drew its ring. Now no view draws a ring or prints a figure of either: the panel reads "license needed" where
-  the price would stand, with the reason on hover (`HELD_PRICE` in `site/lib/networkV3.ts`). That the files themselves
-  still carry the prices is data request 576.
+  the price would stand, with the reason on hover (`HELD_PRICE` in `site/lib/networkV3.ts`). Since the same day the
+  files no longer carry them either (data request 576: `network_daily.py` and `network_stories.py` skip a held
+  grid; the files' hub prices are CISO's, ERCO's, MISO's and SWPP's). (Session 11412: this line said the files still
+  carried them.)
 - **MISO has no ring: it is paused.** MISO's own files are paused since 4 October 2026 while a person reviews its
   terms. Its flows, demand and carbon here are EIA's, which are not paused. So this page shows no figure of MISO's
   price, in the live week, the stories or the replay. (Since session 168 the panel reads "paused while terms are
