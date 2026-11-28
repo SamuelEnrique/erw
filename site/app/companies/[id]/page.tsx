@@ -10,7 +10,7 @@ import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { ChartFrame, HeadlineNumber, InputPanel, SourceLine, Tip, ToolHeader, ToolPage, ToolSection } from "@/components/tool/ToolPage";
 import { GroupedBars } from "@/components/tool/GroupedBars";
-import { ROLE_WORDS, TABLE_WORDS, basisOf, count, leadRows, linksOf, liveSeries, mw, plural, ruleWords, seenLast, shareTitle, showDeals, yearGroups, type Company, type CompanyIndex, type Link as Row } from "@/lib/companydb";
+import { ROLE_WORDS, TABLE_WORDS, basisOf, count, leadRows, linksOf, liveSeries, mw, plural, ruleWords, seenLast, shareTitle, showDeals, vintageWords, yearGroups, type Company, type CompanyIndex, type Link as Row } from "@/lib/companydb";
 import { company, companyIndex } from "@/lib/companydata";
 
 export const dynamic = "force-dynamic";
@@ -121,7 +121,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
   const dealsHeld = ix.held_tables.includes("energy_deals");
   const heads: { label: string; col: string; v: number; unit?: string; t: string; tip: string }[] = [
     { label: "Operating", col: "plants_mw", v: f.plants_mw, unit: "MW", t: "eia860m_operating_generators", tip: `Nameplate MW of the ${plural(f.n_generators, "operating generator", "operating generators")} at ${plural(f.n_plants, "plant", "plants")} it operates (EIA-860M).` },
-    { label: "Planned", col: "planned_mw", v: f.planned_mw, unit: "MW", t: "eia860m_planned_generators", tip: `Nameplate MW of planned generators at ${plural(f.n_planned_plants, "plant", "plants")} it would operate (EIA-860M).` },
+    { label: "Planned", col: "planned_mw", v: f.planned_mw, unit: "MW", t: "eia860m_planned_generators", tip: `Nameplate MW of planned generators at ${plural(f.n_planned_plants, "plant", "plants")} it would operate (EIA-860M).${vintageWords(ix.sources) ? ` ${vintageWords(ix.sources)}` : ""}` },
     { label: "Owned share", col: "owned_mw", v: f.owned_mw, unit: "MW", t: "eia860_generator_owners", tip: `Nameplate MW times the percent owned, of ${plural(f.n_owned_generators, "jointly owned generator", "jointly owned generators")} (EIA-860 schedule 4 lists only those). A generator EIA-860M's operating list does not hold (retired, or not matched) is counted here and adds no MW. This is not the company's share of every plant: a plant it wholly owns is in its operating MW only if it also operates it.` },
     { label: "ERCOT queue", col: "queue_mw", v: f.queue_mw, unit: "MW", t: "ercot_interconnection_queue", tip: `MW of ${plural(f.n_queue, "ERCOT queue position", "ERCOT queue positions")} neither withdrawn nor completed, as the queue states them.` },
     { label: "Reactors", col: "n_reactors", v: f.n_reactors, t: "nrc_power_reactors", tip: `NRC power reactors it is the licensee or operator of: ${mw(f.reactors_mw)} MW as the NRC states them.` },

@@ -37,6 +37,17 @@ export type Link = {
 
 export const KIND_ORDER = ["regulator", "lab or hyperscaler", "OEM", "utility", "IPP", "lender or investor", "developer", "operator", "other"];
 export const PAGE_SIZE = 50;
+/** Session 11412 (changed since the companies audit, finding 2): EIA-860M's operating and planned inventories may be
+ * of different months (the files rebuilt on 26 November read October's operating and September's planned), and a
+ * generator that began operating between the two is then in both. The sentence that says so, from the index's own
+ * source lines; empty while the two are of one month. */
+export function vintageWords(sources: Record<string, string>): string {
+  const monthOf = (t: string) => /as of ([A-Z][a-z]+ \d{4})/.exec(sources[t] ?? "")?.[1] ?? "";
+  const op = monthOf("eia860m_operating_generators"), pl = monthOf("eia860m_planned_generators");
+  return op && pl && op !== pl
+    ? `EIA-860M's operating inventory here is of ${op} and its planned inventory of ${pl}, so a generator that began operating between the two is counted in both, in operating and in planned MW.`
+    : "";
+}
 /** The tables' names as a reader knows them. */
 export const TABLE_WORDS: Record<string, string> = {
   energy_deals: "Deals (energy_deals)", datacenter_projects: "Datacenter projects", datacenter_facilities: "Datacenter facilities",
