@@ -44,7 +44,10 @@ test("every row of ISO-NE and NYISO is license needed in place, with no figure",
     } else assert.equal(r, was, r.id);               // every other row is the same object, untouched
   }
   assert.equal(made, file.rows.filter((r) => ["ISO-NE", "NYISO"].includes(b.gridOfRow(r)) && r.status === "ok").length);
-  assert.ok(made >= 90, `${made} rows that carried figures`);   // 94 on the file of 23 October 2026
+  // 94 rows carried figures on the file of 23 October 2026; since session 10000 (chain 701, 26 November) the board's builder
+  // writes no held grid's figure at all, so the hold has nothing left to drop. Either way no held grid's figure reaches
+  // the page: the file carries none, or the hold dropped every one (five-tools data request 81, session 11200)
+  assert.ok(made === 0 || made >= 90, `${made} rows that carried figures`);
   assert.ok(!held.week.some((w) => w.grid === "ISO-NE" || w.grid === "NYISO") && !held.spikes.some((s) => s.grid === "ISO-NE" || s.grid === "NYISO"));
   assert.ok(held.week.length > 0 && held.week.length === file.week.filter((w) => !["ISO-NE", "NYISO"].includes(w.grid)).length);
 });
