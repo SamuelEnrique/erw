@@ -21,7 +21,7 @@ import { licenseByGrid, licenseByRow, licenseHeldRow } from "@/lib/license";
 import { pfKey, type Segment } from "@/lib/pagefile";
 import { loadPlace, loadRegions, placePath } from "./regionsdata";
 import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS, LICENSE_NEEDED, NAME_SORT, PLACE_ANCHOR, TABLE_FILE, choiceOf, colIndex, colsDrawn, columnAbout, columnSources, defaultCols, figure, heldKind, heldWhy,
-  monthWords, periodClock, periodWords, publishersOf, columnNote, refHubWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
+  monthWords, periodClock, periodWords, publishersOf, columnNote, refHubWords, seasonWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
   type About, type Cell, type Choice, type IndexFile, type Kind, type Place, type PlaceFile, type Source, type TableFile, type TableRow } from "./regions";
 import { FrameToStart, RegionsChoices } from "./RegionsChoices";
 import { RegionsDownload } from "./RegionsDownload";
@@ -74,7 +74,11 @@ function TrendLine({ c, what }: { c: Cell; what: string }) {
   // not held, never filled
   const yrs = yearPoints(c.years);
   const years = yrs.held.length ? ` Whole years: ${yrs.held.map((p) => `${figure(p.v, c.unit)} in ${p.y}`).join(", ")}${yrs.none.length ? ` (${yrs.none.join(", ")} not held)` : ""}${c.unit === "USD/MWh" ? "; each year's own dollars, not adjusted for inflation" : ""}.` : "";
-  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${years}`;
+  // the first and the last month are 23 months apart and so different months of the year: their gap holds the season,
+  // which a reader would take for a trend (finding 4 of the audit of 28 November 2026: in 61 of the 132 trends of the
+  // files of 28 November the gap is at least twice the change over the same month a year before)
+  const season = seasonWords(first.t, last.t);
+  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${season}${years}`;
   return (
     // its own least width (the line's 96 px and its edge): the shared hover's wrapper is "no wider than its cell", which
     // a table reads as no width at all, and the line then ran over the next column's figure (seen at 390 px)

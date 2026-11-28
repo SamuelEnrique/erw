@@ -183,6 +183,13 @@ export function columnNote(col: Pick<Column, "key" | "section" | "unit">): strin
   if (col.section === "queue") return "Berkeley Lab's queue holds generators and storage asking to connect to the grid, not loads: a large load's own wait is not in it.";
   return "";
 }
+/** Words for a trend's first and last month when they are different months of the year (finding 4 of the audit of
+ *  28 November 2026): their gap holds the season, not only a change. Takes "YYYY-MM-01" or "YYYY-MM". */
+export function seasonWords(first: string, last: string): string {
+  const a = first.slice(5, 7), b = last.slice(5, 7);
+  if (!/^\d{2}$/.test(a) || !/^\d{2}$/.test(b) || a === b) return "";
+  return ` ${monthWords(first.slice(0, 7))} and ${monthWords(last.slice(0, 7))} are different months of the year, so the gap between them holds the season, not only a change.`;
+}
 /** A month the file names ("2026-10") as words. */
 export const monthWords = (m: string): string => { const x = m.match(/^(\d{4})-(\d{2})$/); return x ? `${MONTHS[Number(x[2]) - 1] ?? x[2]} ${x[1]}` : m; };
 /** A trend's months that hold a figure, in order: what the small chart draws. Fewer than two: no line. */
