@@ -244,7 +244,12 @@ function Rows({ caption, head, rows, mark, about: source }: { caption: string; h
         <thead><tr className="border-b border-ink text-xs">{head.map((h) => <th key={h.label} scope="col" className={`${th} ${h.right ? "text-right" : ""}`}>{h.tip ? <Tip tip={h.tip}>{h.label}</Tip> : h.label}</th>)}</tr></thead>
         {/* a figure's cell keeps to one line, so a figure and its small trend stand side by side and the table scrolls
             inside its frame on a phone (seen at 390 px: a trend ran over the next column) */}
-        <tbody>{rows.map((r) => <tr key={r.key} className="border-b border-rule align-top">{r.cells.map((cell, i) => <td key={i} className={[td, head[i]?.right ? "whitespace-nowrap text-right" : "", head[i]?.wide ? WIDE : head[i]?.name ? NAME : ""].filter(Boolean).join(" ")} data-sr-wide={head[i]?.wide ? "1" : undefined}>{cell}</td>)}</tr>)}</tbody>
+        {/* a row's first cell is its header: the site keeps a table's first column in place while the rest scrolls
+            (app/tokens.css), so on a phone a row keeps its name beside its figures (seen at 390 px: with the frame
+            scrolled to a hub's figures, the hub's name was out of view and only "day-ahead" told the rows apart) */}
+        <tbody>{rows.map((r) => <tr key={r.key} className="border-b border-rule align-top">{r.cells.map((cell, i) => (i === 0
+          ? <th key={i} scope="row" className={[td, "text-left font-normal", head[0]?.name ? NAME : ""].filter(Boolean).join(" ")} data-sr-row-head="1">{cell}</th>
+          : <td key={i} className={[td, head[i]?.right ? "whitespace-nowrap text-right" : "", head[i]?.wide ? WIDE : head[i]?.name ? NAME : ""].filter(Boolean).join(" ")} data-sr-wide={head[i]?.wide ? "1" : undefined}>{cell}</td>))}</tr>)}</tbody>
       </table>
     </div>
   );
