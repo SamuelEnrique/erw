@@ -54,7 +54,7 @@ Energy Research Warehouse (ERW). Kept current through the night; state at 14:24 
 
 Read on production at 1280 and 390 px. In full: `docs/reviews/browser-read-2026-11-28.md`.
 
-- **`/forecast`** (79 addresses, all 64 places): 158,232 figures agree with the files at each width. **"Tomorrow" was Friday 27 November, a day past,** at 10:46 UTC: the place files had not been rebuilt with the daily run (data request 582, answered). Since the desk's landing of 13:37 UTC it is Saturday 28 November, the day of the read: still not the day after. One place marked shown held no hour (583).
+- **`/forecast`** (79 addresses, all 64 places): 158,232 figures agree with the files at each width. **"Tomorrow" was Friday 27 November, a day past,** at 10:46 UTC: the place files had not been rebuilt with the daily run (data request 582, answered). Since the desk's landing of 13:37 UTC it is Saturday 28 November, the day of the read: still not the day after. Read whole again on the new files at 14:24 UTC: 158,405 figures agree at each width. The place that held no hour (583) now says "no forecast", and its file says why; on a phone the reason cannot be opened (it stands in a title), filed for the old laptop's audit.
 - **`/equities`** (45 addresses): 22,111 figures agree. Eight small companies' newest revenue reads "0", because the table writes whole USD million.
 - **`/impact`:** all 93 announced datacenters picked, each opening its document; coal, biopower and the trough clean at both widths. Where a document's figure is not taken, the page now says so and why.
 - **The held grids' price files:** all 44 answer "not found" to a visitor.
