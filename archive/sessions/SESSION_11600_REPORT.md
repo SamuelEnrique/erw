@@ -81,6 +81,13 @@ Energy Research Warehouse (ERW). Chain 780 (`queue/done/780-night-28-november-po
 - **A slip of the no-build draw, caught at 14:30 UTC.** The script that draws every place without a build loaded the main folder's code whatever folder it was run from, so its runs of 14:00 and 14:07 UTC, said to be "on the new head", drew the head the main folder then held (the section at `7d4046492`). The script now loads the folder it is run from and prints the head it draws. Run again on each worktree's own code, on the files of 13:50 UTC: `e867881d4` (what gate 3 lands) 10,538 figures beside their files, none differing; `2b2701b19` the same count, none differing. The figure written in rows 68 and 74 stands; how it was first got did not.
 - **The older tests** ran three times on look heads that hold the section and the mends (345 files each): 8 failed each time, the eight that fail on main's own tree on this laptop.
 
+## What this session left on the laptop
+
+- **Two more worktrees beside the main folder and the documents folder:** `erw-c780-code` (on `wip/c780-allgrids-regions`) and `erw-c780-fix` (where the five mends' branches were cut and tested). Each has a link to the main folder's `site/node_modules`, as the documents folder now has, so a test can draw a page there. Nothing in them is uncommitted; nothing was discarded.
+- **Two local branches, never pushed:** `local/c780-see-1`, in the main folder (the merges made for the twelve builds), and `local/c780-on-main` (the section merged with main once, to run its tests on the real files).
+- **In `runs/c780/` (not in git):** the read scripts and their outputs, the pictures, and five copies of the desktop's regions files as they stood on its branch at 11:18, 12:10, 12:57, 13:50 and 14:10 UTC, used for the local looks and never committed.
+- **No browser, no server and no build lock** are left behind a step: each look stopped its server by its process id and released the lock.
+
 ## Needs the key
 
 - Nothing in this session needed a model call.
