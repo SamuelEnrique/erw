@@ -336,7 +336,7 @@ export async function companies(): Promise<Company[]> {
   // warehouse/companies/seed_from_deals.py seeded from its parties (source "erw:energy_deals": 541 of 562 on 27 November
   // 2026) are not read: they carried each held deal's types, technologies, place and story links to the companies tab
   // (the deals audit's finding 2). The Thesis Builder's own rows stay
-  const held = licenseNeeded("energy_deals") ? { source: `neq.${DEAL_SEED_SOURCE}` } : {};
+  const held: Record<string, string> = licenseNeeded("energy_deals") ? { source: `neq.${DEAL_SEED_SOURCE}` } : {};
   return rest<Company>(
     "entities",
     { select: ["entity_id", "name", "source_url", ...f.map((k) => `${k}:extra->>${k}`)].join(","), table_name: "eq.energy_companies", ...held, order: "name" },
