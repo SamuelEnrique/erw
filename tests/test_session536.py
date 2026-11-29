@@ -213,9 +213,9 @@ if sys.argv[1] == "block":
     sys.modules["pyarrow"] = None  # import pyarrow raises ImportError, as in a new venv
 import erw
 from erw import api
-s = api._local_columns("energy_deals")
+s = api._local_columns("datacenter_projects")
 print(json.dumps({"none": s is None, "cols": sorted(s) if s else [], "n": {k: len(v) for k, v in (s or {}).items()},
-                  "types": sorted(s["event_type"]) if s else []}))
+                  "types": sorted(s["entity_type"]) if s else []}))
 '''
 
     def run_one(self, mode, cache):
@@ -230,9 +230,9 @@ print(json.dumps({"none": s is None, "cols": sorted(s) if s else [], "n": {k: le
         with tempfile.TemporaryDirectory() as d:
             out = self.run_one("block", Path(d) / "a")
             self.assertFalse(out["none"])
-            self.assertIn("event_type", out["cols"])
+            self.assertIn("entity_type", out["cols"])
             self.assertTrue(out["types"])
-            self.assertEqual(len(list((Path(d) / "a" / "facts").glob("energy_deals_*.json"))), 1)
+            self.assertEqual(len(list((Path(d) / "a" / "facts").glob("datacenter_projects_*.json"))), 1)
             again = self.run_one("block", Path(d) / "a")  # read from the cache
             self.assertEqual(again, out)
 

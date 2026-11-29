@@ -53,9 +53,9 @@ class EachFailure(unittest.TestCase):
 
     def test_a_table_not_found(self):
         with self.assertRaises(erw.ERWDataNotFound) as e:
-            erw.fetch("energy_deal")
-        self.assertEqual(str(e.exception), "No ERW table named energy_deal. erw.tables() lists every table; with a close "
-                                           "name: energy_deals, energy_deals_evidence.")
+            erw.fetch("energy_companie")
+        self.assertTrue(str(e.exception).startswith("No ERW table named energy_companie. erw.tables() lists every table; with "
+                                                    "a close name: energy_companies"), str(e.exception))
 
     def test_a_held_table(self):
         class Served(erw.LocalBackend):
@@ -70,11 +70,11 @@ class EachFailure(unittest.TestCase):
     def test_an_empty_window(self):
         with warnings.catch_warnings(record=True) as w:
             warnings.simplefilter("always")
-            df = erw.fetch("energy_deals", start="1900-01-01", end="1900-02-01")
+            df = erw.fetch("datacenter_projects_evidence", start="1900-01-01", end="1900-02-01")
         self.assertTrue(df.empty)
         said = [str(x.message) for x in w if x.category.__name__ == "ERWEmptyWindow"]
         self.assertEqual(len(said), 1)
-        self.assertTrue(said[0].startswith("No rows of energy_deals start in [1900-01-01T00:00:00Z, 1900-02-01T00:00:00Z); "
+        self.assertTrue(said[0].startswith("No rows of datacenter_projects_evidence start in [1900-01-01T00:00:00Z, 1900-02-01T00:00:00Z); "
                                            "its rows run from "))
 
     def test_no_network(self):
