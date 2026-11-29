@@ -1,0 +1,11 @@
+built 2026-11-28T03:44:37Z rows 1225
+rows naming a held grid: 65 with a value: 0
+   ('nyiso-n-y-c-da', 'licensed', False)
+   ('nyiso-n-y-c-rt', 'licensed', False)
+   ('nyiso-capitl-da', 'licensed', False)
+   ('nyiso-capitl-rt', 'licensed', False)
+   ('nyiso-centrl-da', 'licensed', False)
+   ('nyiso-centrl-rt', 'licensed', False)
+week 11 held: 0
+spikes 20 held: 0
+public series files named for a held grid: 0 []

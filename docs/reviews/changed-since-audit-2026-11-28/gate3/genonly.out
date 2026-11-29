@@ -1,0 +1,12 @@
+region-nw: shows region-nw; never shown: ['ba-avrn', 'ba-grid', 'ba-gwa']
+entries no place shows: ['ba-avrn', 'ba-grid', 'ba-gwa']
+history columns ['ts_utc', 'local_day', 'local_hour', 'erw', 'lo', 'hi', 'operator', 'actual', 'yesterday']
+region-nw wind: status shown, mean actual 6036.2 MW over 809 history rows
+region-nw solar: status shown, mean actual 2354.0 MW over 809 history rows
+ba-avrn wind: status shown, mean actual 254.6 MW over 841 history rows
+ba-avrn solar: status not held, mean actual None MW over 0 history rows
+ba-grid wind: status shown, mean actual 213.6 MW over 841 history rows
+ba-grid solar: status shown, mean actual 31.4 MW over 841 history rows
+ba-gwa wind: status shown, mean actual 34.4 MW over 841 history rows
+ba-gwa solar: status not held, mean actual None MW over 0 history rows
+generation_only words: a generation-only authority (EIA's reference): it serves no demand of its own, so it has no place file and no net demand; shown on its region's place file beside the region's own entry
