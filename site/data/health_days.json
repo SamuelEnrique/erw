@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-11-27T18:03Z",
+ "written": "2026-11-29T17:12Z",
  "green_days": 0,
- "counted_to": "2026-11-26",
+ "counted_to": "2026-11-28",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -4866,6 +4866,109 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 73 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-11-28": {
+   "rows": 786,
+   "failed": 4,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "daily prices": {
+     "ok": 35,
+     "skipped": 7,
+     "retried": 1,
+     "failed": 2,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 21,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 128,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 2,
+     "runs": 132
+    },
+    "local:lab-desktop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "local:samueloldlaptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-11-28T05:21",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_replication",
+     "reason": "its tests exited 1 (tests.test_session190_replication tests.test_session1491 tests.test_session538 tests.test_session720 tests.test_session3701 tests.test_session5074.Datacenter tests.test_session5074"
+    },
+    {
+     "at": "2026-11-28T05:23",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    },
+    {
+     "at": "2026-11-28T17:19",
+     "workflow": "daily prices",
+     "step": "commit",
+     "reason": "push to main refused: 5 failing tests: test_session190_replication.TheCsvAndThePagesFilesAgree.test_every_hour_and_every_month_agrees, test_session190_replication.TheExport.test_a_run_that_changes_no_"
+    },
+    {
+     "at": "2026-11-28T17:42",
+     "workflow": "daily prices",
+     "step": "health summary commit",
+     "reason": "push to main refused: 5 failing tests: test_session190_replication.TheCsvAndThePagesFilesAgree.test_every_hour_and_every_month_agrees, test_session190_replication.TheExport.test_a_run_that_changes_no_"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-11-28T15:21",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-11-28T15:25",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 75 days old (limit 28)"
+    },
+    {
+     "at": "2026-11-28T18:23",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 75 days old (limit 28)"
     }
    ]
   }
