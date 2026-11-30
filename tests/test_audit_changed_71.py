@@ -38,15 +38,14 @@ class Finding71(unittest.TestCase):
 
     def test_the_header_names_the_weekly_pull(self):
         src = read("warehouse", "connectors", "eia930_emissions.py")
-        first = re.search(r'header = \[\s*"([^"]+)"\s*"([^"]+)"', src)
-        self.assertIsNotNone(first)
-        self.assertIn("17 authorities and EIA's 13 regions", first.group(1) + first.group(2))
+        first = " ".join(re.findall(r'"([^"]+)"', src[src.index("header = ["):src.index('"Shape: series')]))
+        self.assertIn("17 authorities and EIA's 13 regions", first)        # session 11808: the --more table's own header
 
     def test_the_note_names_the_weekly_workbooks(self):
         note = read("docs", "methods", "emissions.md")
         self.assertIn("eia930_emissions.py --more --days 10", note)
         self.assertIn("SOCO, SRP, TVA", note)
-        self.assertIn("builds the history from its first Sunday forward", note)
+        self.assertIn("would build the history from its first Sunday forward; with the history held it does not", note)
 
     def test_no_em_dash(self):
         for p in [("warehouse", "derived", "authority_facts.py"), ("warehouse", "connectors", "eia930_emissions.py"),
