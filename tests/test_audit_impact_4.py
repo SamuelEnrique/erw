@@ -12,7 +12,8 @@ and the split JLARC's.
    split (site/lib/dcui.ts, dcProjects); Arizona's default wage is 98,701.
 2. The fix on this branch, words only (fails on main): the picker's hover says a stated wage or split is not taken, with
    Pima County's example. Taking them would move figures (for Beale: operating earnings -35.2 percent, income tax -17.4
-   percent over the life): Samuel's ruling."""
+   percent over the life). Decided by chain 795 on 29 November 2026: a stated annual wage and a stated split are taken
+   (docs/methods/forecast.md, decision 28), so both tests below now check that."""
 import json
 import os
 import re
@@ -40,17 +41,21 @@ class StatedWages(unittest.TestCase):
         self.assertTrue(any(r.get("wage") for r in A["rows"]))
         ui = read("site", "lib", "dcui.ts")
         proj = re.search(r"export type DcProject = \{(.*?)\};", ui, re.S).group(1)
-        self.assertNotIn("wage", proj)
+        # decided by chain 795 on 29 November 2026 (decision 28): the pick takes the stated wage and split
+        self.assertIn("opwage: number | null", proj)
+        self.assertIn("split:", proj)
         W = json.loads(read("site", "data", "forecast", "datacenter_wages.json"))
         idx = json.loads(read("site", "data", "forecast", "deflator.json"))["index"]
         az = W["states"]["az"]["operations"]["per_job_usd"] * idx["2025"] / idx[str(W["year"])]
         self.assertEqual(round(az), 98701)
         self.assertGreater(az / 64000, 1.5)
 
-    def test_the_hover_says_a_stated_wage_is_not_taken(self):
+    def test_the_hover_says_a_stated_wage_is_taken(self):
+        # decision 28: the words of landing row 143 give way to the taken wage and split
         d = read("site", "app", "impact", "Datacenter.tsx")
-        self.assertIn("A wage or a split of the spending that a document states is not taken", d)
-        self.assertIn("USD 64,000", d)
+        self.assertNotIn("A wage or a split of the spending that a document states is not taken", d)
+        self.assertIn("the average annual wage (as the earnings per permanent job) and the split of the spending the document states", d)
+        self.assertIn("A wage stated by the hour is not taken", d)
 
 
 if __name__ == "__main__":
