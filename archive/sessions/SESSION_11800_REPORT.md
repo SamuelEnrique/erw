@@ -10,7 +10,7 @@ Prompt: `queue/done/790-evening-29-november-desktop-demos-poster-pitch.md`, and 
 - **D (11802, 11807).** `motion/demos/shots.mjs`; seven pictures with their headline, period, table and source.
 - **E (11803).** `/demos` and `/demos/<tool>`, the films behind the curtain (`/demos/media/<tool>`), QR codes read back.
 - **G (11806).** The three pages taken through their beats at 1280 and 390 px; three faults that move no figure fixed with tests.
-- **H.** Redivis storage (11804), the three utilities and a fourth, Entergy Arkansas (11805), the held-data check (11810).
+- **H.** Redivis storage (11804), the three utilities and a fourth, Entergy Arkansas (11805), the held-data check (11810). The desk (11808): landings 3 and 4, the night's push replayed, SPP South and ZP26 in the hub history and SPP South in the 2018 table, ERCOT's 16 November, the rebuilds owed by gate 6 (data request 110), the generator group (five-tools 87), data requests 102, 105, 106, 107 and 108.
 
 ## Decisions made without you
 
@@ -25,12 +25,21 @@ Prompt: `queue/done/790-evening-29-november-desktop-demos-poster-pitch.md`, and 
 - The Digest's chart is made by a step of its own while the Digest is off (it had not been drawn since 12 November, because the Digest's step was skipped).
 - The held-data check counts a run of eight consecutive figures (five coincided by chance 8,670 times in 3,626 files); it does not look for the figures of FERC Form 714's demand and ERCOT's node prices, which another table makes public; what main holds today stands in `warehouse/metadata/held_public_known.csv` until Samuel rules, so the check stops only what is added.
 - The list for Samuel prints no held figure.
+- Request 102's second way (the 80 percent rule) was taken after its first way had been tried: the pull of 16,368,984 rows made a table the archive refused and GitHub's run could not have restored. The rows were taken back out and the weekly step with them, before it had ever run.
+- The generator's hub files carry CAISO's carbon cost (session 298's ruling 1a, which the main hub has followed since October): without it a hub's peaker earned up to 28 times the snapshot's own rule in a poor month.
+- The generator's method note keeps its dated worked example and says what the new build reads.
+- Iowa's statute was read and the answer filed; the code (a rule that gives way to the ordinance's option) is left to the window that holds the impact branches.
+- The attention files were built again with the stories held today (29,880), not with those of 16 November.
+- The replay's push took three runs of the push guard (04:00, 05:12, 05:57 UTC): each test that failed had pinned a month or a count of a file that is built every night.
 
 ## Errors, and how they were met
 
 - Gate 1 (`bf29b2562`): ten tests read the held deals from git (the old laptop has the file on disk). Gate 3 (`c694eadeb`): four tests (markup outside the renderer, `release.ts`, the list of files that read the disk). Both mended and gated again.
 - The card renderer waited for a canvas; the charts are SVG since November.
 - A build failed on a type of the held-out branch (`site/lib/data.ts`), mended.
+- The CO2 pull's archive step failed with HTTP 413 at 04:54 UTC, twenty-nine minutes in: this machine's copy of the table lacked the days GitHub's run had archived, so the archive stored an exact copy, which at 20.8 million rows passed the bucket's limit. Nothing had been written to the saved state; the run's own 13 objects and its lines were removed and the table put back. The lesson: a rolling table is restored before a hand pull adds to it, and the size of what the daily run must restore is read first.
+- A merge of main left a conflict in `package/llms.txt` (a generated file) between gate 7b's head and the replay's push: the file built again, the merged head pushed as a new task branch.
+- `merchant_hubs` was run before the capture file it reads, which gave SPP South Hub the other market: run again after it.
 - Three shell commands with a long here-document were refused by the shell and were not used again (the chain forbids them).
 
 ## Open questions
