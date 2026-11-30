@@ -30,7 +30,7 @@ class TheBlock(unittest.TestCase):
         self.assertRegex(self.page, r'<div className="grid gap-6 md:grid-cols-2">\s*\{GRIDS\.map')
 
     def test_the_figures_are_unchanged(self):
-        self.assertIn("Deepest weekly drop against the baseline: <N r={deep} u="%" /> in the week of {day(deep)}", self.page)
+        self.assertIn('Deepest weekly drop against the baseline: <N r={deep} u="%" /> in the week of {day(deep)}', self.page)
 
     def test_no_em_dash(self):
         self.assertNotIn(chr(0x2014), self.page)
