@@ -71,6 +71,15 @@
   "table": "eurostat_gas_balance_monthly",
   "value": 0.0
  },
+ "scan-record-3fcd8574141e": {
+  "fact": "Net generation from wind in Rhode Island: 166,608 MWh in September 2026, the highest monthly value held since January 2010. The record until now was 25,293 MWh, in December 2022.",
+  "held_on": "2026-11-30",
+  "jump_pct": 558.7,
+  "old_record": 25293.21,
+  "series_key": "entity=eia:generation:RI:WND|variable=net_generation|market=|node=|freq=P1M",
+  "table": "eia_state_generation_monthly",
+  "value": 166608.18
+ },
  "scan-record-4591f022577a": {
   "fact": "eia_petroleum_snd:MO1NR_R10-Z0P_2 net_receipts_per_day: 40.00 kbbl/d in July 2026, the lowest monthly value held since January 2015. The record until now was 167.0 kbbl/d, in March 2021.",
   "held_on": "2026-10-22",
@@ -403,6 +412,15 @@
   "series_key": "entity=onrr_revenue:federal:onshore:39155_trumbull:royalties:oil_gas:gas:unprocessed_gas|variable=revenue|market=|node=Trumbull, Ohio: Royalties, Gas, Unprocessed Gas|freq=P1M",
   "table": "onrr_revenue_monthly",
   "value": 65332.43
+ },
+ "scan-record-e49d75a2bb61": {
+  "fact": "eia930:MISO-SWPP interchange_mwh: 2,071,080 MWh in October 2026, the highest monthly value held since July 2018. The record until now was 948,997 MWh, in July 2026. Before the months new in this scan, the record was 810,776 MWh, in February 2021.",
+  "held_on": "2026-11-30",
+  "jump_pct": 118.2,
+  "old_record": 948997.0,
+  "series_key": "entity=eia930:MISO-SWPP|variable=interchange_mwh|freq=P1M",
+  "table": "interchange_pair_monthly",
+  "value": 2071080.0
  },
  "scan-record-e6c68a515379": {
   "fact": "Net generation from natural gas in Wyoming: 1,060,504 MWh in August 2026, the highest monthly value held since January 2001. The record until now was 765,381 MWh, in July 2024.",
