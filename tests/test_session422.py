@@ -41,7 +41,7 @@ MIRRORS = {
     "datacenter": ("erw_2026_datacenter_replication.py", [], [
         ("market energy, a flat load, last twelve months, USD per MWh:", "33.73"),
         ("a bad month, nearest rank 4: 2026-08, USD per MWh:", "37.88"),
-        ("power per GPU-hour, USD:", "0.0684"),
+        ("power per GPU-hour, USD:", "0.0671"),   # chain 795: at 1.275 kW a GPU (0.0684 at 1.3)
     ]),
 }
 PACK_OF = {"battery": "battery", "seller": "generator", "datacenter": "datacenter"}
