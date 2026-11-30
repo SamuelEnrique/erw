@@ -133,7 +133,9 @@ class TheWorkflows(unittest.TestCase):
 CLIENT_DATA = {"data/license_status.json": "the license status of each table: public words, printed on the pages",
                # session 7009 (chain 301's desk, the old laptop's row 15): the large-load rules panel's file, read: the public
                # rows of the research tables and the held rows' ids and utilities, as the tables' headers name them
-               "data/siting/large_load_rules.json": "the large-load rules, laws and changes the All grids tab and the monitor draw: public rows"}
+               "data/siting/large_load_rules.json": "the large-load rules, laws and changes the All grids tab and the monitor draw: public rows",
+               # chain 795 (30 November 2026): the Comptroller's and EIA's published totals the hover on /severance gives, public
+               "data/severance_collections.json": "Texas's oil tax collections beside the base rate: published totals"}
 IMPORT = re.compile(r"""(?:^|\n)\s*(?:import|export)\s+(?!type\b)(?:[^'";]*?\sfrom\s+)?['"]([^'"]+)['"]|\bimport\(\s*['"]([^'"]+)['"]\s*\)""")
 
 
