@@ -217,10 +217,11 @@ none, so its figures name no table.
 
 `replication/problem_sets/replicate_country.py` reads the page files with Python's `json` alone and recomputes every
 figure of every answer by the rules above, writing `country_inputs.csv` (every figure read, with its file and path) and
-`country_answers.csv` (every figure, read, derived or a series' highest). With `--compare` it checks them against the
+`country_answers.csv` (every figure, read, derived, or a series' highest or lowest). With `--compare` it checks them against the
 figures the site's code builds (`site/scripts/problem-sets-country-figures.mjs`): every answer's figure recomputed, every
 recomputed figure shown, each to a relative 1e-9. `replicate_country.do` reads the two CSVs (Stata reads no JSON) and
-recomputes each derived figure and each highest hour. Tests: `tests/test_session8901_problem_sets_country.py`,
+recomputes each derived figure and each highest and lowest hour. The ERW forecast's report card is replicated there too
+(session 12005, 30 November 2026). Tests: `tests/test_session8901_problem_sets_country.py`,
 `site/scripts/test-problem-sets-country.mjs` and `site/scripts/test-pagefile.mjs`.
 
 ## A waiting set (chain 720, session 10404, 26 November 2026)
@@ -257,8 +258,11 @@ decisions, and its figures into the replication. Until then its choices are draw
   are scored on the same hours, as the file is built.
 - **Tests:** `site/scripts/test-problem-set-forecast.mjs` (every figure recomputed from the file by its key, and found
   again by the row its question names; the page drawn) and `tests/test_session10404_problem_set_forecast.py`.
-- **Not done:** no replication in Python and Stata yet (the listed sets have one). It is written when the set is
-  approved.
+- **Its replication** (session 12005, chain 795, 30 November 2026): `replication/problem_sets/replicate_country.py`
+  recomputes the worked example and the six questions from `scores.json` with Python's `json` alone, finding each row by
+  its place, series, method, cut and key and the two hours of the day again from the 24 rows;
+  `replicate_country.do` recomputes the derived figures and the two hours in Stata. The do-file has not been run in
+  Stata since its part 2b was added (Samuel runs it).
 ### A producer beside the price of oil (`/learn/problems/a-producer-beside-the-price-of-oil`)
 Chain 720, session 10412, 27 November 2026. The second waiting set.
 - **Why a company and not a segment.** The chain asked for a set of the equities page on a segment beside an energy
