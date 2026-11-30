@@ -1,5 +1,5 @@
 """wip/ready-analysis-chance (session 11406, chain 770, part C): the other choice of the Automated Analysis audit of
-26 November, finding 10 (docs/reviews/analysis-model-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+26 November, finding 10 (docs/reviews/analysis-model-audit-2026-11-26.md), decided by chain 795, not requested.
 
 On main the scanner raises its flags (17 on the first run, across 6,797 series) and nothing says how many chance alone
 would raise. On this branch each run's scan_summary.json holds flags_expected_by_chance: for 6,797 series about 4.5 if
