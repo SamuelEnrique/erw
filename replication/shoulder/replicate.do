@@ -16,7 +16,7 @@
 
 *   4. hours the fleet would need to deliver all of it: 3.35
 
-*   5. the same on the ten worst days of 2026, their mean: 6.76 (9 days)
+*   5. the same on the ten days of 2026 with the most energy above the day's mean, their mean: 6.76 (9 days)
 
 * On the copy of 4 October 2026 (27,201 rows, the fleet as held on 3 October 2026) (the test's small fixture, tests/fixtures/session7503, prints the same lines), ERCOT, August 2026, the month the page opened on then:
 
@@ -28,7 +28,7 @@
 
 *   4. hours the fleet would need to deliver all of it: 3.66
 
-*   5. the same on the ten worst days of 2026, their mean: 6.58 (10 days)
+*   5. the same on the ten days of 2026 with the most energy above the day's mean, their mean: 6.58 (10 days)
 
 * The figures move when the table is rebuilt (a newer month, a fleet EIA has since published): after a new copy, compare with python replicate.py --headline, not with the lines above.
 
@@ -158,7 +158,7 @@ display "3. the fleet's hours at full power (MWh over MW), and the hours of the 
 
 display "4. hours the fleet would need to deliver all of it: " %4.2f needed[1]
 
-* ---- The ten worst days of the month's year: each ranked day's energy above its own mean over the fleet's MW of the day's month, and their mean.
+* ---- The ten days of the month's year with the most energy above the day's mean: each ranked day's energy above its own mean over the fleet's MW of the day's month, and their mean.
 
 * The page gives the mean only when all ten days have a fleet: when the count below is under ten, the page says the figure is not held.
 
@@ -186,4 +186,4 @@ local days = r(N)
 
 quietly summarize needed
 
-display "5. the same on the ten worst days of " substr("$month", 1, 4) ", their mean: " %4.2f r(mean) " (`days' days)"
+display "5. the same on the ten days of " substr("$month", 1, 4) " with the most energy above the day's mean, their mean: " %4.2f r(mean) " (`days' days)"

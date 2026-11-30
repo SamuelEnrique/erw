@@ -26,7 +26,7 @@ export function shown(v: number): string {
 export const checkKey = (r: Row) => `series|${TABLE}|${r.entity}|${r.variable}|${tsOf(monthOf(r.ts_utc))}`;
 export const monthName = (m: string) => new Date(`${m}-15T12:00:00Z`).toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 export const hourName = (h: number) => (h >= 24 ? "midnight" : `${String(h).padStart(2, "0")}:00`);
-/** Session 80: a worst day's rows are dated the day itself, so their check key carries the day. */
+/** Session 80: a ranked day's rows are dated the day itself, so their check key carries the day. */
 export const dayOf = (ts: string) => ts.slice(0, 10);
 export const dayKey = (r: Row) => `series|${TABLE}|${r.entity}|${r.variable}|${dayOf(r.ts_utc)}T00:00:00Z`;
 export const dayName = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleString("en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -104,6 +104,20 @@ export function bothHold(rows: Row[], a: Grid, b: Grid): string[] {
   return [...of(a)].filter((m) => inB.has(m)).sort();
 }
 
+/** Decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md; entry 6 of the ranked list): a
+ * month's midday surplus is given only when net load's lowest hour is in the middle of the day as Texas's market monitor
+ * prints it, "between 9 a.m. and 2 p.m.", the hours when solar production peaks (Potomac Economics, 2025 State of the Market
+ * Report for the ERCOT Electricity Markets, June 2026, page 6). An hour is named by its start, both ends included: every
+ * California month and every Texas month since July 2024 is inside. */
+export const MIDDAY: readonly [number, number] = [9, 14];
+export const MIDDAY_SOURCE = "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, page 6";
+export const inMidday = (hour: number) => hour >= MIDDAY[0] && hour <= MIDDAY[1];
+
+/** The months of a grid's year whose lowest hour of net load falls outside the middle of the day. */
+export function nightMonths(rows: Row[], grid: Grid, year: string): string[] {
+  return rows.filter((r) => r.entity === grid.entity && r.variable === "midday_low_hour" && r.ts_utc.startsWith(year) && !inMidday(r.value)).map((r) => monthOf(r.ts_utc)).sort();
+}
+
 export type Series = "demand" | "solar" | "wind" | "net_load" | "battery";
 export type View = {
   grid: Grid; month: string; months: string[];
@@ -112,7 +126,7 @@ export type View = {
   hasBattery: boolean;
   monthly: { month: string; shoulder?: Row; covered?: Row; needed?: Row; fleetHours?: Row }[];
   years: { year: string; get: (v: string) => Row | undefined }[];
-  /** session 80: the ten worst days of the selected month's year, in rank order; empty when the table holds none */
+  /** session 80: the ten days of the selected month's year with the most energy above the day's mean, in rank order; empty when the table holds none */
   worst: { day: string; get: (v: string) => Row | undefined }[];
   /** the selected month's year: its yearly rows */
   year: { year: string; get: (v: string) => Row | undefined };
