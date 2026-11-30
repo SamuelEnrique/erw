@@ -248,7 +248,7 @@ class TheMenuAndTheKeys(unittest.TestCase):
         # nothing else of the menu changed: the other groups hold what they held
         # session 239: seven pages became tabs and left the menu; session 288 (ruling 14): the bill moved from Economics to
         # Games, whose four problem sets became one entry, their index
-        # session 347: /impact joined Economics. Session 11405 (decision 4, readied): /equities to Economics, five to Grid,
+        # session 347: /impact joined Economics. Session 11405 and chain 795: /equities to Economics, five to Grid,
         # /ai-energy to Analysis (and three to Infrastructure's sub-group, not counted here)
         self.assertEqual(d["groups"], [["Economics", 7], ["Grid", 8], ["Infrastructure", 6], ["Analysis", 6], ["Games", 5], ["About", 3], ["News", 3]])
         # no Related line points at a page that left the list

@@ -21,6 +21,7 @@ TEN = {
     "/states": "Infrastructure", "/queues/places": "Infrastructure", "/storage/places": "Infrastructure",
     "/ai-energy": "Analysis",
 }
+MENU = {"/equities": "Energy equities", "/conditions": "Grid conditions", "/congestion": "Congestion", "/forecast": "Forecast", "/industry": "Industry", "/curtailment/where-when": "Spare power", "/states": "States", "/queues/places": "Queues by place", "/storage/places": "Batteries by place", "/ai-energy": "AI energy use"}
 # where the page's own title is held, when not in its page.tsx (the two tools whose title is a constant)
 TITLE_AT = {"/forecast": (("site", "lib", "predict.ts"), r'export const LABEL = "([^"]+)"'),
             "/equities": (("site", "app", "equities", "view.tsx"), r'const TITLE = "([^"]+)"')}
@@ -56,11 +57,12 @@ class TheMenu(unittest.TestCase):
                     return g["label"], p
         return None, None
 
-    def test_every_one_of_the_ten_is_in_the_menu_under_its_own_name(self):
+    def test_every_one_of_the_ten_is_in_the_menu_under_a_plain_noun(self):
         for href, group in TEN.items():
             g, p = self.where(href)
             self.assertEqual(g, group, href)
-            self.assertEqual(p[1], own_title(href), href)     # the name the menu shows
+            self.assertEqual(p[1], MENU[href], href)     # the name the menu shows
+            self.assertNotIn("What a", p[1])
             self.assertEqual(p[2], own_title(href), href)     # and the page's own name everywhere else
 
     def test_impact_keeps_local_impact(self):
@@ -80,18 +82,20 @@ class TheMenu(unittest.TestCase):
 
     def test_the_sub_group_of_infrastructure(self):
         g = next(x for x in self.groups if x["label"] == "Infrastructure")
-        self.assertEqual(g["sub"]["label"], "Every authority and state")
+        self.assertEqual(g["sub"]["label"], "States and authorities")
         self.assertEqual([p[0] for p in g["sub"]["pages"]], ["/states", "/queues/places", "/storage/places"])
 
 
 class TheGate(unittest.TestCase):
-    def test_each_is_in_review_and_has_a_line_or_a_parent_line(self):
+    def test_each_is_in_review_and_the_gate_gains_no_line(self):
+        # a path with no entry is in review (site/lib/release.ts); this branch does not touch the file
         rel = dict(re.findall(r'^\s*"(/[^"]*)": "(live|review)"', src("site", "lib", "release.ts"), flags=re.M))
         for href in TEN:
             k = href
             while k not in rel and "/" in k[1:]:
                 k = k[:k.rfind("/")]
-            self.assertEqual(rel.get(k), "review", href)
+            self.assertEqual(rel.get(k, "review"), "review", href)
+            self.assertNotIn(href, rel)
 
     def test_the_inventory_names_each(self):
         tools = src("docs", "tools.md")
