@@ -168,6 +168,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
   - Oil and condensate use WTI Cushing.
   - Gas uses Henry Hub, quoted per MMBtu and applied per Mcf as if one Mcf held one MMBtu.
   - A hub price is not the value at the well.
+  - With a Texas low-producing credit ticked, the box holds the mean of the report period's own month (the latest period held until another is chosen), as the Lease tab prices the month, so the tax and the credit are of one month; a month the warehouse does not hold leaves the default. It follows the period only while it holds a price the page put there: a price the reader typed, an emptied box included, is never replaced by the period, nor by a new state; a change between oil and gas, or Reset, brings the page's price back. Decided by chain 795 on 29 November 2026; until then the box kept the latest complete month whatever the period (August 2026's 1,860 Mcf of Texas gas at the base rate: USD 417.11 on the calculator, 389.21 on the Lease tab). The page as it opens does not move.
 - **Tests:** `site/scripts/test-severance.mjs` checks 26 hand-computed cases, run by `tests/test_session40.py`: 19 from session 40 and 7 from session 41 (the per-barrel floor, high-cost gas by cost ratio, the certified tiers and New Mexico's 2026 rates). Session 41 replaced one case, since high-cost gas now takes a cost ratio.
 
 ## The lease tool (session 45, v0.2)
@@ -361,7 +362,7 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 | One Mcf is priced as one MMBtu | 1 to 1 | a choice of session 40 | the price box |
 | Texas oil's floor of 4.6 cents a barrel; none for condensate | the greater of the two for oil | Tax Code Sec. 202.052(a); Sec. 201.055(b) | not a setting |
 | One reduced rate a well and month; the oil credit stacks | none ticked | the Comptroller's pages | the list of rules |
-| A low-producing credit follows the certified price (2005 dollars) | the latest period held, August 2026 | the Comptroller's certified prices; Secs. 201.059(b), 202.058(c) | the report period list |
+| A low-producing credit follows the certified price (2005 dollars) | the latest period held, August 2026 | the Comptroller's certified prices; Secs. 201.059(b), 202.058(c) | the report period list, which the price box follows unless a price was typed |
 | High-cost gas by cost ratio; the 50 percent cap not tracked | ratio 1.0, so 3.75 percent | Sec. 201.057(c) | the ratio box; `hcg_cost_ratio` |
 | Louisiana oil by completion date | before July 1, 2025: 12.5 percent | La. R.S. 47:633 | the completion list; `completion_date` |
 | Louisiana gas by volume at the year's rate | 15.14 cents per Mcf, fiscal 2027 | RIB No. 26-013, RIB No. 26-014 | not a setting |

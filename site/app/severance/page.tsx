@@ -5,7 +5,8 @@ import { Cite } from "@/components/Cite";
 import { Section } from "@/components/Section";
 import rulesJson from "@/data/severance_rules.json";
 import { latestMonthMean } from "@/lib/leaseprices";
-import type { Rules } from "@/lib/severance";
+import { gasMonthMeans, monthMeans } from "@/lib/leaseprices";  // the report period's own month in the price box (chain 795)
+import type { MonthPrice, Rules } from "@/lib/severance";
 import { attempt } from "@/lib/supabase";
 import { Tabs } from "@/components/tool/Tabs";
 import { ToolPage } from "@/components/tool/ToolPage";
@@ -57,6 +58,12 @@ export default async function Severance({ searchParams }: { searchParams: Promis
 /** The first tab: the calculator and every rule with its source (what /severance drew before session 239). */
 async function CalculatorView() {
   const [wti, hh] = await Promise.all([attempt(() => monthMean("eia:wti_cushing")), attempt(() => monthMean("eia:henry_hub"))]);
+  // every month's mean the Lease tab prices with, for the price box when a report period is in force (decided by chain 795
+  // on 29 November 2026); only the months the rules file holds a certified price for are sent
+  const [wm, hm] = await Promise.all([attempt(() => monthMeans("eia:wti_cushing", "WTI Cushing", "per barrel", "")), attempt(gasMonthMeans)]);
+  const periods = new Set(Object.values(rules.states).flatMap((st) => Object.values(st.products)).flatMap((p) => p.options).flatMap((o) => o.certified?.prices.map((c) => c.period) ?? []));
+  const held = (b: Record<string, MonthPrice>) => Object.fromEntries(Object.entries(b).filter(([m]) => periods.has(m)).map(([m, p]) => [m, { value: p.value, label: p.label }]));
+  const means = { oil: wm.ok ? held(wm.data) : {}, gas: hm.ok ? held(hm.data) : {} };
   const w = wti.ok ? wti.data : null, h = hh.ok ? hh.data : null;
   const prices = {
     oil: w?.value ?? null, gas: h?.value ?? null,
@@ -86,7 +93,7 @@ async function CalculatorView() {
         </p>
       </div>
       <Section title="Calculator">
-        <Calculator rules={rules} prices={prices} />
+        <Calculator rules={rules} prices={prices} means={means} />
         <Cite tables={[T]} note="Default prices only: EIA daily spot prices (WTI Cushing, Henry Hub). The tax rules are site/data/severance_rules.json, each with its statute or agency citation" />
         <p className="text-xs text-muted">Rules version {rules.version}.</p>
       </Section>

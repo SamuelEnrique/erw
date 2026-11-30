@@ -13,7 +13,7 @@ export type SeveranceDecision = { key: string; text: string; def: string; source
 export const SEVERANCE_DECISIONS: SeveranceDecision[] = [
   { key: "hub-price",
     text: "The price a month opens on is a hub price, not the value at the well, which is what the states tax. Type the lease's own price in the price box, or in the price columns of a lease file.",
-    def: "The mean of EIA's daily spot price over the latest complete calendar month: WTI Cushing for oil and condensate, Henry Hub for gas. In a lease file, a blank price is the mean of the production month.",
+    def: "The mean of EIA's daily spot price over the latest complete calendar month: WTI Cushing for oil and condensate, Henry Hub for gas. With a Texas low-producing credit ticked, the mean of its report period's month, unless a price was typed. In a lease file, a blank price is the mean of the production month.",
     source: "EIA daily spot prices, the table eia_fuel_spot_prices (series RWTC and RNGWHHD), offered as a CSV under both tabs." },
   { key: "mcf-mmbtu",
     text: "Gas is priced per Mcf with Henry Hub's price per MMBtu, as if one Mcf held one MMBtu. A richer or leaner gas is worth more or less: type its price per Mcf.",
@@ -28,7 +28,7 @@ export const SEVERANCE_DECISIONS: SeveranceDecision[] = [
     def: "None ticked: the tax at the base rate.",
     source: "The Comptroller's Natural Gas Production Tax page (one incentive per well per report period) and its Low-Producing Oil Leases page (the credit combines with Types 05 and 14)." },
   { key: "certified-price",
-    text: "A Texas low-producing credit is 0, 25, 50 or 100 percent by the Comptroller's certified price of the report period, which is in 2005 dollars, never by the price typed. Choose the report period under the rule.",
+    text: "A Texas low-producing credit is 0, 25, 50 or 100 percent by the Comptroller's certified price of the report period, which is in 2005 dollars, never by the price typed. Choose the report period under the rule: the price box follows it while it holds a price the page put there, and a price the reader typed is never replaced.",
     def: "The latest report period the rules file holds, August 2026: gas USD 1.36 per Mcf (100 percent credit), oil USD 53.55 per barrel (no credit). In a lease file, the production month's; a month not held earns no credit.",
     source: "Texas Comptroller, the certified average taxable prices on its low-producing wells and leases pages, read 30 September 2026; Tax Code Secs. 201.059(b) and 202.058(c)." },
   { key: "high-cost-gas",
