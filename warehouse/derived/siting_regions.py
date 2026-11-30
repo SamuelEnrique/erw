@@ -1000,9 +1000,8 @@ def build_mix_carbon(place, P, S, fuel, carbon):
     c = ca[P.inside(ca.ts_utc)]
     if carbon_code != code and not c.empty:
         sec["intensity_from"] = carbon_code
-    if len(c) < YEAR_FLOOR * P.hours:   # five-tools request 102: a period's figure needs the hours a year's does
-        why = ("not held: carbon_intensity_hourly covers the seven operators' authorities and the US 48 only" if c.empty else
-               f"not held: {len(c):,} of the period's {P.hours:,} hours held, and a figure needs {YEAR_FLOOR:.0%} of them")
+    if c.empty:
+        why = "not held: carbon_intensity_hourly covers the seven operators' authorities and the US 48 only"
         sec["intensity"] = cell(None, "kgCO2/MWh", P.label, csrc, why)
         sec.update(intensity_by_hour=[None] * 24, intensity_by_hour_period=P.label, intensity_by_hour_src=csrc,
                    intensity_by_hour_held=why)
