@@ -16,7 +16,7 @@ import { LAWS_ANCHOR, LAWS_CSV_NAME, LAWS_TABLE, LAW_CSV_COLS, LAW_STATUSES, LAW
 
 // session 7204: `searches` is what the research records for a state with no law in the table; `rules` and `changes`
 // count the utilities' rules and their changes by state (the All grids tab's table), for the line that links them
-export type LawsProp = { laws: Law[]; held: HeldLaw[]; built: string; retrieved: Record<string, string>; searches?: LawSearch[]; rules?: Record<string, number>; changes?: Record<string, number> };
+export type LawsProp = { laws: Law[]; held: HeldLaw[]; built: string; retrieved: Record<string, string>; searches?: LawSearch[]; rules?: Record<string, number>; changes?: Record<string, number>; window?: string };
 const HELD_TIP = (bill: string) => `${LICENSE_NEEDED}: the ERW read ${bill} on a site whose terms ask permission before it is shown. The bill is counted and its values are not printed.`;
 const WHAT = "the states' large-load laws as filtered on /policy?view=monitor";
 
@@ -57,7 +57,7 @@ export function StateLaws({ file, states, clearStates }: { file: LawsProp; state
       ) : null}
       {ruleStates.length ? (
         <p className="mb-2 text-sm" data-laws-rules="1">
-          The utilities&apos; own large-load rules: {ruleStates.map((s, i) => <span key={s}>{i ? ", " : ""}<SiteLink href={rulesHref(s)} gate="plain" data-laws-rules-state={s}>{file.rules![s]} in {s}</SiteLink>{file.changes?.[s] ? ` (${file.changes[s]} ${file.changes[s] === 1 ? "change" : "changes"} in the 90 days to 13 November 2026)` : ""}</span>)}, on What a datacenter pays.
+          The utilities&apos; own large-load rules: {ruleStates.map((s, i) => <span key={s}>{i ? ", " : ""}<SiteLink href={rulesHref(s)} gate="plain" data-laws-rules-state={s}>{file.rules![s]} in {s}</SiteLink>{file.changes?.[s] ? ` (${file.changes[s]} ${file.changes[s] === 1 ? "change" : "changes"} ${file.window ?? "in the 90 days to 13 November 2026"})` : ""}</span>)}, on What a datacenter pays.
         </p>
       ) : null}
       {!states.length && file.rules ? (
