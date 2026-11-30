@@ -91,7 +91,7 @@ class Licenses(Base):
                                            "in_live", "title"])
         self.assertTrue(set(t["shape"]) <= {"series", "entities", "events"})
         self.assertEqual(t.set_index("table").loc["energy_deals", "shape"], "events")
-        self.assertTrue(t.set_index("table").loc["energy_deals", "title"])
+        self.assertTrue(t.set_index("table").loc["datacenter_projects_evidence", "title"])
         self.assertEqual(erw.coverage("energy_deals")["table"].tolist(), ["energy_deals"])
         with self.assertRaises(erw.ERWDataNotFound) as e:
             erw.coverage("energy_deal")
@@ -129,20 +129,20 @@ class Citation(Base):
 
 class Fetch(Base):
     def test_entity_variable_and_the_version_line(self):
-        df = erw.fetch("energy_deals")
+        df = erw.fetch("datacenter_projects_evidence")
         kind = df["event_type"].iloc[0]
-        sub = erw.fetch("energy_deals", variable=kind)
+        sub = erw.fetch("datacenter_projects_evidence", variable=kind)
         self.assertEqual(set(sub["event_type"]), {kind})
         self.assertEqual(len(sub), int((df["event_type"] == kind).sum()))
         outlet = df["source"].iloc[0]
-        self.assertEqual(set(erw.fetch("energy_deals", entity=outlet)["source"]), {outlet})
+        self.assertEqual(set(erw.fetch("datacenter_projects_evidence", entity=outlet)["source"]), {outlet})
         line = sub.attrs["erw"]["version_line"]
-        self.assertRegex(line, r"^ERW energy_deals: local files; ERW commit ([0-9a-f]{12}|unknown); "
+        self.assertRegex(line, r"^ERW datacenter_projects_evidence: local files; ERW commit ([0-9a-f]{12}|unknown); "
                                r"fetched \d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ; \d+ rows$")
-        self.assertEqual(sub.attrs["erw"]["license"]["table"], "energy_deals")
-        self.assertEqual(erw.fetch("energy_deals", backend="local").shape, df.shape)
+        self.assertEqual(sub.attrs["erw"]["license"]["table"], "datacenter_projects_evidence")
+        self.assertEqual(erw.fetch("datacenter_projects_evidence", backend="local").shape, df.shape)
         with self.assertRaises(ValueError):
-            erw.fetch("energy_deals", backend="nowhere")
+            erw.fetch("datacenter_projects_evidence", backend="nowhere")
 
     def test_a_table_not_public_is_refused_where_the_erw_serves_it(self):
         held = next(t for t in erw.list_tables() if erw.license(t)["verdict"] != "public")
@@ -169,7 +169,7 @@ class Fetch(Base):
 
 class Standard(Base):
     def test_columns_types_and_key(self):
-        s = erw.standard("energy_deals")
+        s = erw.standard("datacenter_projects_evidence")   # session 11800: energy_deals left git
         self.assertEqual(s["shape"], "events")
         self.assertEqual(s["key"], ["event_id"])
         by = {c["name"]: c for c in s["columns"]}
