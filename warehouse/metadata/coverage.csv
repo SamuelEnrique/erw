@@ -16,8 +16,8 @@ ask_kosovo_electricity_monthly,ask,,13,P1M,2022-01-01T00:00:00Z,2026-07-01T00:00
 asli_liechtenstein_electricity_annual,asli,,4,P1Y,1985-01-01T00:00:00Z,2025-01-01T00:00:00Z,164,asli_li:energie_2025_tabelle5,2026-10-25T06:52:01Z,pass,public,power,no,source
 asub_aland_electricity_annual,asub,,7,P1Y,1994-01-01T00:00:00Z,2025-01-01T00:00:00Z,190,asub_ax:MI009,2026-10-25T08:56:07Z,pass,public,power,no,source
 asub_aland_electricity_sales_annual,asub,,18,P1Y,1980-01-01T00:00:00Z,2025-01-01T00:00:00Z,603,asub_ax:MI010,2026-10-25T10:47:43Z,pass,public,power,no,source
-attention_index_weekly,attention,,185,P1W,2024-12-30T00:00:00Z,2026-11-09T00:00:00Z,1775,erw:attention,2026-11-16T09:24:19Z,pass,public,news;datacenters,no,model_extracted
-attention_story_links,none,,48,event,2026-10-05T17:03:00Z,2026-11-17T12:00:00Z,8120,48 outlets,2026-11-16T09:24:19Z,pass,public,news;datacenters,no,model_extracted
+attention_index_weekly,attention,,185,P1W,2024-12-30T00:00:00Z,2026-11-23T00:00:00Z,1783,erw:attention,2026-11-30T05:54:27Z,pass,public,news;datacenters,no,model_extracted
+attention_story_links,none,,48,event,2026-10-05T17:03:00Z,2026-11-17T12:00:00Z,8120,48 outlets,2026-11-30T05:54:27Z,pass,public,news;datacenters,no,model_extracted
 ba_boundaries,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,71,snapshot,2026-11-19T10:37:55Z,2026-11-19T10:37:55Z,71,hifld:control_areas,2026-11-19T10:37:55Z,pass,public,power,no,derived
 ba_supply_monthly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,473,P1M,2019-01-01T00:00:00Z,2026-09-01T00:00:00Z,158503,erw:ba_supply,2026-10-02T23:03:48Z,pass,public,power,yes,derived
 ba_trade_partners,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,406,P1Y,2018-01-01T00:00:00Z,2026-01-01T00:00:00Z,5987,erw:interchange_pairs,2026-11-29T18:52:46Z,pass,public,power,yes,derived
@@ -83,7 +83,7 @@ company_aliases,none,,25990,snapshot,2026-11-26T22:05:40Z,2026-11-26T22:05:40Z,2
 company_directory,none,,14017,snapshot,2026-11-26T22:05:40Z,2026-11-26T22:05:40Z,14017,erw:companies,2026-11-26T22:05:40Z,pass,public,power;deals,no,model_extracted
 company_links,none,,97346,snapshot,2026-11-26T22:05:40Z,2026-11-26T22:05:40Z,97346,erw:companies,2026-11-26T22:05:40Z,pass,public,power;deals,no,model_extracted
 constraints_binding_hourly,constraints,caiso_dam;spp_dam,16387,PT1H,2014-03-01T06:00:00Z,2026-11-30T07:00:00Z,1811563,caiso:PRC_NOMOGRAM;spp:DA-BC,2026-11-30T01:02:08Z,pass,public,power,no,source
-constraints_binding_monthly,constraints,caiso_dam;spp_dam,16387,P1M,2014-03-01T00:00:00Z,2026-11-01T00:00:00Z,227232,erw:constraints_binding_monthly,2026-11-30T01:06:31Z,pass,public,power,yes,derived
+constraints_binding_monthly,constraints,caiso_dam;spp_dam,16387,P1M,2014-03-01T00:00:00Z,2026-11-01T00:00:00Z,227232,erw:constraints_binding_monthly,2026-11-30T05:46:03Z,pass,public,power,yes,derived
 cosit_iraq_electricity_annual,cosit,,14,P1Y,2021-01-01T00:00:00Z,2024-01-01T00:00:00Z,56,cosit_iq:electricity_projects_2024_tables_1_3,2026-10-25T10:20:43Z,pass,internal,power,no,source
 cost_of_power_carbon,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_rtm;ercot_rtm;isone_rtm;miso_rtm;nyiso_rtm;spp_rtm,9,P1M,2018-07-01T00:00:00Z,2026-11-01T00:00:00Z,1393,erw:cost_of_power,2026-11-29T18:17:32Z,pass,public,power;carbon,yes,derived
 cost_of_power_hourly_profile,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_rtm;ercot_rtm;isone_rtm;miso_rtm;nyiso_rtm;spp_rtm,9,P1M,2025-10-01T00:00:00Z,2026-11-01T00:00:00Z,5808,erw:cost_of_power,2026-11-29T18:17:32Z,pass,public,power,yes,derived
@@ -185,7 +185,7 @@ eia930_ba_wind_solar_hourly,BA,,49,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00
 eia930_daily_demand,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,71,P1D,2019-01-01T00:00:00Z,2026-11-28T00:00:00Z,194051,eia930:daily_demand,2026-11-29T15:09:37Z,pass,public,power,no,source
 eia930_daily_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,390,P1D,2019-01-01T00:00:00Z,2026-11-27T00:00:00Z,963184,eia930:daily_interchange,2026-11-29T15:09:19Z,pass,public,power,no,source
 eia930_daily_total_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,83,P1D,2019-01-01T00:00:00Z,2026-11-28T00:00:00Z,217898,eia930:daily_total_interchange;eia:gridmonitor/sixMonthFiles,2026-11-29T17:56:49Z,pass,public,power,no,source
-eia930_demand_growth,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48,,8,P1Y,2019-01-01T00:00:00Z,2026-01-01T00:00:00Z,24116,erw:demand_growth,2026-11-06T00:25:59Z,pass,public,power,no,derived
+eia930_demand_growth,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48,,8,P1Y,2019-01-01T00:00:00Z,2026-01-01T00:00:00Z,24139,erw:demand_growth,2026-11-30T05:51:04Z,pass,public,power,no,derived
 eia930_demand_weather,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,7,P1Y,2019-01-01T00:00:00Z,2026-01-01T00:00:00Z,1057,erw:demand_weather,2026-11-17T04:00:27Z,pass,public,power,yes,derived
 eia930_event_hourly_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,424,PT1H,2021-02-07T06:00:00Z,2025-06-29T03:00:00Z,266833,eia:electricity/rto/interchange-data;eia:electricity/rto/region-data,2026-10-02T22:56:19Z,pass,public,power,no,source
 eia930_forecast_error_daily,FORECAST,,71,P1D,2018-07-01T00:00:00Z,2026-11-28T00:00:00Z,196518,erw:forecast_error,,pass,public,power,yes,derived
@@ -453,12 +453,12 @@ ferc_eqr_party_mw,ferc,,812,snapshot,2026-11-16T16:46:07Z,2026-11-16T16:46:07Z,8
 ferc_eqr_party_totals,ferc,,12290,snapshot,2026-10-04T17:29:30Z,2026-10-04T17:29:30Z,12290,erw:eqr_buyers,2026-10-04T17:29:30Z,pass,internal,power,no,source
 ferc_eqr_quarter_changes,ferc,,4,P3M,2025-07-01T00:00:00Z,2026-04-01T00:00:00Z,68,erw:eqr_terms,2026-11-16T16:46:07Z,pass,internal,power,yes,derived
 fhwa_motor_fuel_monthly,fhwa,,52,P1M,2020-01-01T00:00:00Z,2026-05-01T00:00:00Z,7998,fhwa:monthly_motor_fuel,2026-10-23T19:44:40Z,pass,public,products,no,source
-flex_alert_effects,flex,,1,P1D;P1Y;PT1H,2018-01-01T00:00:00Z,2024-07-25T06:00:00Z,3429,erw:flex_alert_scorecard,2026-11-17T07:24:23Z,pass,public,power,yes,derived
-flex_alert_model,flex,,1,;P1D,2018-07-01T00:00:00Z,2025-08-24T00:00:00Z,881,erw:flex_alert_scorecard,2026-11-17T07:24:23Z,pass,public,power,yes,derived
+flex_alert_effects,flex,,1,P1D;P1Y;PT1H,2018-01-01T00:00:00Z,2024-07-25T06:00:00Z,3429,erw:flex_alert_scorecard,2026-11-30T05:52:45Z,pass,public,power,yes,derived
+flex_alert_model,flex,,1,;P1D,2018-07-01T00:00:00Z,2025-08-24T00:00:00Z,881,erw:flex_alert_scorecard,2026-11-30T05:52:45Z,pass,public,power,yes,derived
 forecast_tool_parameters,forecast,,946,,2009-01-01T00:00:00Z,2026-01-01T00:00:00Z,1289,eia:capital_cost_aeo2025;erw:forecast_gas;nlr:jedi_models,2026-11-28T05:38:04Z,pass,public,power;gas,no,derived
 frb_treasury_yields,frb,,3,P1D,2019-01-02T00:00:00Z,2026-11-25T00:00:00Z,5928,frb:h15_treasury_yields,2026-11-29T15:04:07Z,pass,public,equities,no,source
 frb_utility_output_monthly,frb,,19,P1M,1919-01-01T00:00:00Z,2026-09-01T00:00:00Z,15365,frb:g17,2026-10-23T05:34:53Z,pass,public,power,no,source
-friction_index_weekly,friction,,184,P1W,2026-10-05T00:00:00Z,2026-11-02T00:00:00Z,4610,erw:attention,2026-11-16T09:24:19Z,pass,public,news;datacenters,no,model_extracted
+friction_index_weekly,friction,,184,P1W,2026-10-05T00:00:00Z,2026-11-02T00:00:00Z,4610,erw:attention,2026-11-30T05:54:27Z,pass,public,news;datacenters,no,model_extracted
 gas_balance_weekly,gas,,9,P1M;P1W,2001-01-01T00:00:00Z,2026-10-16T00:00:00Z,40507,erw:gas_balance_weekly,2026-11-06T08:28:34Z,pass,public,gas,yes,derived
 gastat_saudi_electricity_annual,gastat,,30,P1Y,2010-01-01T00:00:00Z,2024-01-01T00:00:00Z,177,gastat:electrical_energy_statistics_2024,2026-10-24T23:16:34Z,pass,internal,power,no,source
 generation_mix_hourly_profile,generation,,7,P1M,2019-01-01T00:00:00Z,2026-10-01T00:00:00Z,167573,erw:generation_mix_hourly;erw:generation_mix_hourly_caiso,2026-11-16T18:22:33Z,pass,public,power;carbon,yes,derived
@@ -502,7 +502,7 @@ iso_dam_hub_prices,CAISO;ERCOT;MISO;SPP,caiso_dam;ercot_dam;miso_dam;spp_dam,19,
 iso_hub_prices_history,CAISO;ISO-NE;MISO;NYISO;SPP,caiso_dam;caiso_rtm;isone_dam;isone_rtm;miso_dam;miso_rtm;nyiso_dam;nyiso_rtm;spp_dam;spp_rtm,8,PT15M;PT1H,2023-07-06T05:00:00Z,2026-11-30T07:00:00Z,909179,caiso:PRC_INTVL_LMP;caiso:PRC_LMP;isone:da_lmp_hourly;isone:rt_lmp_5min;miso:da_expost_lmp;miso:rt_lmp_final;miso:rt_lmp_prelim;nyiso:damlbmp;nyiso:realtime;spp:DA-LMP-SL;spp:RTBM-LMP-SL,2026-11-30T04:00:30Z,pass,public,power,no,source
 iso_hub_prices_history_2018,SPP,spp_dam;spp_rtm,1,PT15M;PT1H,2018-07-01T05:00:00Z,2023-07-06T04:45:00Z,219720,spp:DA-LMP-SL;spp:RTBM-LMP-SL,2026-11-18T01:26:01Z,pass,public,power,no,source
 iso_queue_snapshot_summary,iso,,29,;P1Y,1999-01-01T00:00:00Z,2026-10-26T00:00:00Z,570,erw:iso_queue_snapshot_summary,2026-11-06T08:35:33Z,"pass, 1 warnings",public,power,yes,derived
-iso_queue_statistics,iso,caiso_queue;ercot_queue;isone_queue;miso_queue;nyiso_queue;spp_queue,741,P1Y,1989-01-01T00:00:00Z,2026-01-01T00:00:00Z,8990,erw:iso_queue_statistics,2026-11-16T20:48:44Z,pass,public,power,yes,derived
+iso_queue_statistics,iso,caiso_queue;ercot_queue;isone_queue;miso_queue;nyiso_queue;spp_queue,741,P1Y,1989-01-01T00:00:00Z,2026-01-01T00:00:00Z,8994,erw:iso_queue_statistics,2026-11-30T05:45:46Z,pass,public,power,yes,derived
 iso_reserve_margin_reports,iso,,1,,2026-06-01T00:00:00Z,2026-06-01T00:00:00Z,5,caiso:summer_loads_and_resources_assessment,2026-11-12T16:55:29Z,pass,public,power,no,source
 iso_rt_top_intervals,iso,caiso;ercot;isone;miso;nyiso,31,PT15M;PT1H,2026-09-28T22:00:00Z,2026-11-29T04:45:00Z,50,erw:trader_view,2026-11-29T14:43:20Z,pass,public,power,yes,derived
 iso_rtm_hub_prices,CAISO;ERCOT;MISO;SPP,caiso_rtm;ercot_rtm;miso_rtm;spp_rtm,19,PT15M;PT1H,2026-08-26T05:00:00Z,2026-11-29T07:45:00Z,97484,caiso:PRC_INTVL_LMP;ercot:NP6-785-ER;ercot:NP6-905-CD;miso:rt_lmp_final;miso:rt_lmp_prelim;spp:RTBM-LMP-SL,2026-11-29T14:25:31Z,pass,public,power,no,source
@@ -623,7 +623,7 @@ price_board_latest,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_dam;caiso_rtm;ercot_d
 price_board_peak_offpeak,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_dam;caiso_rtm;ercot_dam;ercot_rtm;isone_dam;isone_rtm;miso_dam;miso_rtm;nyiso_dam;nyiso_rtm;spp_dam;spp_rtm,6,P1D;P1Y,2015-01-01T00:00:00Z,2026-11-29T00:00:00Z,5454,erw:price_board,2026-11-29T14:57:43Z,pass,public,power,yes,derived
 price_board_spreads,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_dam;ercot_dam;isone_dam;miso_dam;nyiso_dam;spp_dam,6,P1D,2025-09-29T00:00:00Z,2026-11-28T00:00:00Z,3008,erw:price_board,2026-11-29T14:57:43Z,pass,public,power;gas;oil,yes,derived
 price_congestion_hourly,price,caiso_dam;spp_dam,9,PT1H,2014-03-01T06:00:00Z,2026-11-30T07:00:00Z,1908899,caiso:PRC_LMP;spp:DA-LMP-SL,2026-11-30T01:02:08Z,pass,public,power,no,source
-price_congestion_monthly,price,caiso_dam;spp_dam,9,P1M,2014-03-01T00:00:00Z,2026-11-01T00:00:00Z,3796,erw:price_congestion_monthly,2026-11-30T01:06:31Z,pass,public,power,yes,derived
+price_congestion_monthly,price,caiso_dam;spp_dam,9,P1M,2014-03-01T00:00:00Z,2026-11-01T00:00:00Z,3796,erw:price_congestion_monthly,2026-11-30T05:46:03Z,pass,public,power,yes,derived
 price_years_by_window,CAISO;ERCOT;SPP,caiso;ercot;spp,19,P106M;P10M;P12M;P142M;P25M;P26M;P36M;P39M;P40M;P4M;P5M;P6M;P84M;P94M;P9M,2015-01-01T00:00:00Z,2026-01-01T00:00:00Z,2754,erw:price_years,2026-11-27T02:03:30Z,pass,public,power,yes,derived
 pse_poland_balance_15min,pse,,1,PT15M,2024-06-13T21:45:00Z,2026-10-23T21:45:00Z,909219,pse:his-wlk-cal,2026-10-24T03:42:09Z,pass,internal,power,no,source
 ree_spain_balance_monthly,ree,,1,P1M,2020-01-01T00:00:00Z,2026-09-01T00:00:00Z,1890,ree:redata_balance_electrico,2026-10-24T04:09:31Z,pass,public,power,no,source
