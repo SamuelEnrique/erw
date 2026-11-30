@@ -331,6 +331,16 @@ def grid_weather(rows: Rows, event, ba):
     return {d: (sum(h[d]) / len(h[d]), sum(c[d]) / len(c[d])) for d in h if d in c}
 
 
+def outside_baseline(rows: Rows, event, entity, variable):
+    """The event days colder (heating degree days) or hotter (cooling) than every baseline day, among the days of the
+    temperature-controlled fit (event_study.md, "No share outside the baseline's temperatures")."""
+    lo, hi = WINDOWS[event]
+    w = grid_weather(rows, event, ENTITY_BA(entity))
+    ds = [r["d"] for r in rows.of(event, entity, variable) if r["freq"] in ("", "P1D") and r["d"] in w]
+    base = [w[d] for d in ds if not lo <= d <= hi]
+    return [d for d in ds if lo <= d <= hi and (w[d][0] > max(b[0] for b in base) or w[d][1] > max(b[1] for b in base))]
+
+
 # ------------------------------------------------------------------------------------------------- the pages' figures
 class Expect:
     """The figures one page should print, in its reading order: (key, value)."""
@@ -360,7 +370,8 @@ def expect_study(x: Expect, rows: Rows, event, grids, primary, price, counts):
     x.es(event, e, v, "pooled", "pct", s["est"] / s["cf"] * 100); x.es(event, e, v, "pooled", "cf", s["cf"])
     if t:
         x.es(event, e, v, "pooled_temp", "est", t["est"]); x.es(event, e, v, "pooled_temp", "lo", t["lo"]); x.es(event, e, v, "pooled_temp", "hi", t["hi"])
-        if math.copysign(1, t["est"]) == math.copysign(1, s["est"]) and abs(t["est"]) <= abs(s["est"]):
+        # chain 795, 29 November 2026: no share where an event day is colder or hotter than every baseline day
+        if math.copysign(1, t["est"]) == math.copysign(1, s["est"]) and abs(t["est"]) <= abs(s["est"]) and not outside_baseline(rows, event, e, v):
             x.es(event, e, v, "weather_share", "pct", (1 - t["est"] / s["est"]) * 100)
     for entity, variable, s2, t2 in res:
         x.es(event, entity, variable, "pooled", "est", s2["est"]); x.es(event, entity, variable, "pooled", "lo", s2["lo"]); x.es(event, entity, variable, "pooled", "hi", s2["hi"])

@@ -152,11 +152,6 @@
      "shown": "89,530.26"
     },
     {
-     "check": "es|uri_2021|eia930:ERCO|demand_mwh|weather_share|pct",
-     "raw": 80.56184758332547,
-     "shown": "80.56"
-    },
-    {
      "check": "es|uri_2021|eia930:ERCO|demand_mwh|pooled|est",
      "raw": 155794.96284131182,
      "shown": "155,794.96"
@@ -2478,11 +2473,6 @@
      "shown": "48,593.49"
     },
     {
-     "check": "es|caiso_heat_2020|eia930:CISO|demand_mwh|weather_share|pct",
-     "raw": 70.47346618907127,
-     "shown": "70.47"
-    },
-    {
      "check": "es|caiso_heat_2020|eia930:CISO|demand_mwh|pooled|est",
      "raw": 83812.35208497226,
      "shown": "83,812.35"
@@ -3258,11 +3248,6 @@
      "shown": "243,913.35"
     },
     {
-     "check": "es|elliott_2022|eia930:PJM|demand_mwh|weather_share|pct",
-     "raw": 65.33050406299003,
-     "shown": "65.33"
-    },
-    {
      "check": "es|elliott_2022|eia930:PJM|demand_mwh|pooled|est",
      "raw": 386999.9545454541,
      "shown": "386,999.95"
@@ -3841,11 +3826,6 @@
      "check": "es|ercot_heat_2023|eia930:ERCO|demand_mwh|pooled_temp|hi",
      "raw": 154453.64028204698,
      "shown": "154,453.64"
-    },
-    {
-     "check": "es|ercot_heat_2023|eia930:ERCO|demand_mwh|weather_share|pct",
-     "raw": 50.700174435756736,
-     "shown": "50.70"
     },
     {
      "check": "es|ercot_heat_2023|eia930:ERCO|demand_mwh|pooled|est",
