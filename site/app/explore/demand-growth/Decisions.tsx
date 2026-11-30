@@ -4,7 +4,7 @@ import { Tip } from "@/components/tool/ToolPage";
 // done line (components/tool/DecisionsBlock.tsx, with the default and the source on hover that chains 303 and 304 gave
 // it): one line a choice, its default and its source in a tip, no grey text. The list is this page's own file, not
 // lib/decisions.ts or a file of components/explore/, which other tools share. Words only: the page does no arithmetic
-// (every number is one row of eia930_demand_growth), so no choice is editable in place; each is a choice of the table's
+// (every number is one row of eia930_demand_growth, but California's growth without the batteries' charging), so no choice is editable in place; each is a choice of the table's
 // builder or of which row the page reads. docs/methods/demand_growth.md, "The tool as a reader meets it", lists the
 // same keys, and tests/test_session7508_demand_growth.py holds the two to one list.
 export type DemandGrowthDecision = { key: string; text: string; def: string; source: string };
@@ -20,7 +20,7 @@ export const DEMAND_GROWTH_DECISIONS: DemandGrowthDecision[] = [
     source: "Session 97; docs/methods/demand_growth.md, and docs/methods/demand_weather.md for the adjustment." },
   { key: "demand-series",
     text: "Demand is EIA's hourly demand of the grid operator's balancing authority: its adjusted demand, and for the Lower 48 its demand.",
-    def: "EIA's \"Adjusted demand\" for the seven operators; \"Demand\" for the Lower 48, whose file has no adjusted column. It is demand as the grid sees it: power made behind a customer's meter (rooftop solar) is not in it. In California it counts the power the grid's batteries take to charge (the line on sales below gives the figures).",
+    def: "EIA's \"Adjusted demand\" for the seven operators; \"Demand\" for the Lower 48, whose file has no adjusted column. It is demand as the grid sees it: power made behind a customer's meter (rooftop solar) is not in it. In California it counts the power the grid's batteries take to charge; the CAISO view gives growth with and without that charging, beside each other, for the months CAISO's own data holds (decided by chain 795 on 29 November 2026; the line on sales below gives the figures).",
     source: "EIA Form EIA-930, Hourly Electric Grid Monitor, the per-area workbooks; public domain." },
   { key: "hours-used",
     text: "An hour is used when it is held, above zero, within 25 percent of the median of the four hours around it, and between a third of and three times the area's median hour. Nothing is filled.",
@@ -72,7 +72,7 @@ export const DEMAND_GROWTH_DECISIONS: DemandGrowthDecision[] = [
     source: "Session 404." },
   { key: "as-written",
     text: "Every figure is one row of the table, written as the table holds it: MW whole, percent to two decimals, a growth with its sign.",
-    def: "No arithmetic on the page. A figure the table does not hold reads \"not held\", with no unit.",
+    def: "No arithmetic on the page, but California's growth without the batteries' charging, which the CAISO view computes from two tables' monthly rows and says how. A figure the table does not hold reads \"not held\", with no unit.",
     source: "Sessions 404 and 7508; site/scripts/check-values.mjs reads each figure again from the live set." },
 ];
 
