@@ -12,8 +12,17 @@ Prompt: `queue/done/790-evening-29-november-desktop-demos-poster-pitch.md`, and 
 - **G (11806).** The three pages taken through their beats at 1280 and 390 px; three faults that move no figure fixed with tests.
 - **H.** Redivis storage (11804), the three utilities and a fourth, Entergy Arkansas (11805), the held-data check (11810). The desk (11808): landings 3 to 6, the night's push replayed, SPP South and ZP26 in the hub history and SPP South in the 2018 table, ERCOT's 16 November, the rebuilds owed by gate 6 (data request 110), the generator group (five-tools 87, kept whole on `wip/c790-g8gen` for after the poster), data requests 101, 102, 105 to 108, 110 and 111, the forecast with its method chosen walk-forward (row 209) and its backtests as tables.
 
+## The films of 30 November (11808, Samuel's rulings of that day)
+
+Form B for all three, retaken and framed for a phone; `/demos` and its three single pages opened to visitors, they and no other; landing 8, `dd2be15c3`, 13:07 UTC, deployed 13:11. Snapshots `c790-L8x-before` and `c790-L8x-after`: 38 differences, all on the four (each was the in-review page and is now itself), 0 on the other 25. The stranger's check, the QR codes and the figures are in `docs/state/progress_c790.md` and `docs/reviews/demos-2026-11-29.md`.
+
 ## Decisions made without you
 
+- The films' two assumptions are the battery's duration (4 hours to 2) and its strategy (to the day-ahead schedule); the datacenter's are how it runs (off in the 100 most expensive hours) and its size (500 MW).
+- The result of a change comes on the screen about a second after the click, the page's own time, held back by the recorder so that it arrives while the result is in view. The network's hour is dragged or set before it is played, since a day does not fit in five seconds at the page's speed.
+- The three films' own addresses (`/demos/media/battery` and the two others) are open with their pages, or the films could not play. An unknown address under `/demos` stays in review.
+- Every test that held that no page is live (24 of them) names the four now; `tests/test_session469.py` asked that `release.ts` be main's byte for byte and holds the list instead.
+- The sign-in door counts 30 openings an hour; the tries used them up at 11:29 UTC and it was waited out, not gone round.
 - The held-out branch's two conflicts (`monitor.json`, `daily_2026.json`): main's newer file with the branch's own rule applied, not the branch's older file.
 - The impact card takes the branch's refusal in part A (its control was NYISO's price); chain 760's branch gives it SPP South Hub's public price after the freeze.
 - Five battery and generator audit tests pinned the figures of 20 November, which move every day: the pins were loosened (365 days to at least 360, USD 81.4022 to a floor), and the one measured ratio (the reset costs four times the note's bound) to three and a half times, since the month moved on (3.99 today).
