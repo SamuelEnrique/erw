@@ -112,5 +112,29 @@ const spp = words((await draw(rowsOf, NOW, "spp:SPPNORTH_HUB")).html);
 ok(!spp.includes("the ERW has no SPP real-time series table") && !spp.includes("no real-time series table for this ISO") && spp.includes("site/data/markets.json names no real-time table for SPP"),
   "row 7: the SPP hub's page says that markets.json names no real-time table for SPP, not that the warehouse has none");
 
+// ---- two hubs compared, A less B (ranked entry 113, decided by chain 795 on 29 November 2026)
+const P = await import("../lib/hubpair.ts");
+ok(JSON.stringify(P.otherHubs("ercot:HB_HUBAVG", byTable.get("latest_prices"), byTable.get("iso_dam_hub_prices"))) === JSON.stringify(["ercot:HB_BUSAVG", "ercot:HB_HOUSTON", "ercot:HB_NORTH", "ercot:HB_SOUTH", "ercot:HB_WEST"]),
+  "A less B: the chooser's list is the grid's other hubs, in order");
+ok(/<select[^>]*name="b"/.test(hub.html) && (hub.html.match(/<option/g) ?? []).length === 6 && hub.html.includes('data-ab="none"') && !hub.html.includes("data-ab-table") && !/<input/.test(hub.html),
+  "A less B: a hub's page has a list of the grid's hubs, no typed box, and no table until one is chosen");
+// two grids' rows stand in for two hubs of one grid (the file's own real rows; a pair the page itself cannot draw)
+const sp = byTable.get("iso_rtm_hub_prices").filter((r) => r.entity === "caiso:TH_SP15_GEN-APND").map((r) => ({ ...r, value: Number(r.value) }));
+const byHour = (rows) => { const m = new Map(); for (const r of rows) { const h = r.ts_utc.slice(0, 13); m.set(h, [...(m.get(h) ?? []), r.value]); } return m; };
+const [ha, hb] = [byHour(rt), byHour(sp)];
+const want = [...ha].filter(([h, v]) => v.length === 4 && (hb.get(h) ?? []).length === 4).map(([h, v]) => (v[0] + v[1] + v[2] + v[3] - hb.get(h).reduce((x, y) => x + y, 0)) / 4);
+const got = P.hubLessHub(rt, sp, "PT15M");
+ok(got.n === want.length && got.n > 500 && Math.abs(got.mean - want.reduce((x, y) => x + y, 0) / want.length) < 1e-9 && Math.abs(got.max - Math.max(...want)) < 1e-9 && Math.abs(got.min - Math.min(...want)) < 1e-9 && got.below === want.filter((v) => v < 0).length,
+  `A less B: over the ${got.n} hours both hold whole, the mean, the low, the high and the hours below zero recomputed here`);
+const back = P.hubLessHub(sp, rt, "PT15M");
+ok(Math.abs(back.mean + got.mean) < 1e-9 && Math.abs(back.median + got.median) < 1e-9 && Math.abs(back.max + got.min) < 1e-9, "A less B: B less A is its negative");
+ok(P.hubLessHub(rt, [], "PT15M") === null && P.hubLessHub(rt.filter((r) => !r.ts_utc.endsWith(":15:00+00:00")), sp, "PT15M") === null, "A less B: none with no row, and no hour taken with an interval missing");
+// on the page: no row of HB_WEST is committed, so each market says so; the table stands in a frame that scrolls sideways
+const withB = (await draw(rowsOf, NOW, "ercot:HB_HUBAVG", "ercot:HB_WEST")).html;
+ok(/<div class="overflow-x-auto"><table[^>]*data-ab-table="ercot:HB_WEST"/.test(withB) && (withB.match(/data-ab-row=/g) ?? []).length === 2 && words(withB).includes("no data: no hour held whole by both"),
+  "A less B: the table is drawn inside a frame that scrolls sideways, with its two rows");
+ok((withB.match(/<table\b/g) ?? []).length === 2 && (withB.match(/overflow-x-auto"><table\b/g) ?? []).length === 2, "A less B: no table of a hub's page stands outside a scrolling frame");
+for (const bad of ["caiso:TH_SP15_GEN-APND", "ercot:HB_HUBAVG", "ercot:NOT_A_HUB"]) ok(!(await draw(rowsOf, NOW, "ercot:HB_HUBAVG", bad)).html.includes("data-ab-table"), `A less B: ${bad} as the second hub draws no table`);
+
 console.log(`\n${n - failed} of ${n} passed`);
 if (failed) process.exitCode = 1;

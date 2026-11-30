@@ -94,6 +94,17 @@ anywhere else:
   2026; `markets.json` names no real-time table for SPP, so the SPP hubs' pages draw none and say why. Whether to name it
   is the read's ruling (row 14).
 
+### Two hubs compared, A less B
+
+Ranked entry 113, decided by chain 795 on 29 November 2026 (`docs/reviews/rulings-decided-2026-11-29.md`). Under its table
+a hub's page has a list of the grid's other hubs and zones, those the first tab lists (`latest_prices` and the last day of
+the grid's day-ahead table). Choosing one, B (the address's `?b=`), draws a row for real time and one for day-ahead: each
+hour's price at the page's hub, A, less the same hour's at B, over the hours of the last 30 days both hold whole (an hour
+is the mean of its intervals and is taken only when every interval is held), with the count of hours, the low, the mean,
+the median, the high and the hours in which A was below B (`site/lib/hubpair.ts`). The differences are rounded once, when
+printed, to a cent. No other figure of the page moves. A held grid has no list. Because the choice is in the address the
+page is drawn at each request, as `/prices` is; its reads are cached an hour.
+
 On the first tab a grid whose tables are held (NYISO, ISO-NE, and MISO's rows) shows its main hub or zone with each price
 cell "license needed", the publisher's words on hover.
 
