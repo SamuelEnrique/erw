@@ -20,6 +20,8 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 - Rows whose words are false until the desk rebuilds a file in the same landing: 166 (storage), 168 (conditions), 169 (demand), 172 (companies, its test fails until then), 186 (states), 187 (congestion), 188 (board), 189 (interconnection), 191 (peak premium).
 - Conflicts with gate 7: 172, 186, 197, and 193 and 196 only as main itself conflicts.
 
+- On top of gate 5 (`wip/c790-g5`): rows 192 to 202 together, every test file naming a changed file, 5,692 passed, 353 skipped, 0 failed; with the six frozen branches as well, 2,109 passed and 1 failed (`test_audit_changed_12`, mended on `wip/c795-tax-g5`). 03:40 UTC.
+
 ## Waits for the poster
 
 - The after-tax NPV on the battery and generator pages (with an editable rate), the GPU at 1.275 kW, the trend's same month a year before, the regions' carbon floor, the queue sums rounded once, Rhode Island's order. Branches `wip/c795-tax`, `-datacenter`, `-allgrids`, `-queuesround`, `-policyri`: requested when the desktop's progress file says the freeze is over.
