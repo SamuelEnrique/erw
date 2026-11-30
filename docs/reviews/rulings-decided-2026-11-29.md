@@ -254,7 +254,7 @@ In the order a fund or a lab would open them.
 - **Blank hours counted only to the newest hour used?** Yes. Step 4: an hour EIA has not filled yet is not a blank hour of the record. ERCOT today 48; after 24; every area 24 lower. Branch `wip/ready-demand-blank-hours`; the desk rebuilds the file. Undo: `git revert a71aab0ef`.
 - **MISO's 2025 peak as MISO reported it?** No. Step 2: EIA publishes the adjusted series as its corrected one, every demand page stands on it, and the page says this peak is EIA's estimate. 120,343 MW stays (118,106 reported).
 - **A second base year, 2018?** No. Step 3: the note defines the base as 2019.
-- **California's growth without its batteries' charging, a row beside?** Yes. Step 1: two cases side by side, nothing dropped. June to December 2025: +2.81 percent with it, -3.60 without; January to August 2026 the other way, both printed. From `wip/switch-demand-growth`; the desk rebuilds the table. Undo: `written with its row`.
+- **California's growth without its batteries' charging, a row beside?** Yes. Step 1: two cases side by side, nothing dropped. June to December 2025: +2.81 percent with it, -3.60 without; January to August 2026 the other way, both printed. From `wip/switch-demand-growth`; no rebuild. Undo: `git revert -m 1 3543407e6`.
 - **A month's growth from the newest year?** No. Step 3: the note reads a month at the last whole year. Texas September stays +17.85 percent (+34.94).
 - **Texas's growth by zone; a site's share of growth?** No to both. Step 5 and step 3 (the page computes nothing).
 - **California's 2019 base weeks from CAISO's load?** No. Step 1: your ruling keeps EIA before the break. 1,089.3 MW stays.
@@ -282,9 +282,9 @@ In the order a fund or a lab would open them.
 
 - **A flat load only in hours with at least 100 MWh curtailed?** No. Step 1: 100 MWh has no source, and the level decides the answer (22.26 at 1 MWh, 16.38 at 10). 2026 stays USD 26.99 per MWh.
 - **Texas's one share below the limit; the battery page's revenue on the curtailment page?** No to both. Step 1 (drops nothing) and step 4 (two different battery rules called one battery).
-- **An average and the traded block beside the peak premium's medians?** Yes, added. Step 2: no published figure can be set beside a median. 2024: the median 27.20, with an average of 51.01 and the traded block beside it; no match with the monitor's 31.91 is claimed (like for like ours is 28.88). From `wip/switch-ercot-peak-premium`; the desk rebuilds the table. Undo: `written with its row`.
+- **An average and the traded block beside the peak premium's medians?** Yes, added. Step 2: no published figure can be set beside a median. 2024: the median 27.20, with an average of 51.01 and the traded block beside it; no match with the monitor's 31.91 is claimed (like for like ours is 28.88). From `wip/switch-ercot-peak-premium`; the desk rebuilds the table. Undo: `git revert -m 1 16a414d24`.
 - **The premium's earlier years in 2025 dollars?** No. Step 3: the note says no adjustment, and the page says so. 2015 stays 7.64 USD per MWh (10.12 restated).
-- **The queue explorer, Texas: plants approved to run, not agreements signed?** Yes. Step 2: Berkeley Lab's file, held, counts 17 operating for 2022; ERCOT's approvals give 15 and the page says 115. 2025: 55 to 0. From `wip/switch-interconnection`; the desk rebuilds the table. Undo: `written with its row`.
+- **The queue explorer, Texas: plants approved to run, not agreements signed?** Yes. Step 2: Berkeley Lab's file, held, counts 17 operating for 2022; ERCOT's approvals give 15 and the page says 115. 2025: 55 to 0. From `wip/switch-interconnection`; the desk rebuilds the table. Undo: `git revert -m 1 7ef6b138c`.
 - **The opening year; withdrawn by megawatts?** No to both. Step 3. California opens on 2023 (4 projects).
 - **Two thin months of 2025 in the table of daily exchange from EIA's six-month file?** Kept, as today. Step 5.
 
