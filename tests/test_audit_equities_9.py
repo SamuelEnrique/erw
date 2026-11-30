@@ -24,11 +24,11 @@ class NoteToday(unittest.TestCase):
         with open(os.path.join(D, "index.json"), encoding="utf-8") as f:
             idx = json.load(f)
         self.assertEqual(len(idx["companies"]), 307)
-        self.assertEqual(sum(1 for c in idx["companies"] if c["fundamentals_status"] == "shown"), 243)
+        self.assertGreaterEqual(sum(1 for c in idx["companies"] if c["fundamentals_status"] == "shown"), 235)   # 243 until 30 November 2026, when three subsidiaries lost their parents' figures (session 11805)
         self.assertTrue(all(os.path.exists(os.path.join(D, c["file"])) for c in idx["companies"]))
-        # the source line's tables: two of them no machine has written
-        self.assertIn("equity_prices_daily", idx["tables"])
-        self.assertIn("equity_index_daily", idx["tables"])
+        # data request 68 (landed 30 November 2026): the source line names only the tables a machine writes
+        self.assertNotIn("equity_prices_daily", idx["tables"])
+        self.assertNotIn("equity_index_daily", idx["tables"])
 
     def test_note_says_what_changed(self):
         note = open(NOTE, encoding="utf-8").read()

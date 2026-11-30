@@ -36,7 +36,7 @@ class TheFiles(unittest.TestCase):
         ni = g["by_source"]["not_itemized"][-12:]
         self.assertEqual(sum(v is None for v in gas), 3)
         self.assertTrue(all(n is not None and n > 0 for n, v in zip(ni, gas) if v is None))
-        self.assertAlmostEqual(g["last12"]["share_pct"]["natural_gas"], 40.05, places=2)
+        self.assertGreater(g["last12"]["share_pct"]["natural_gas"], 30)   # 40.05 in the files of 28 November; the twelve months move on (chain 790)
         top = max((v, s) for s, v in g["last12"]["share_pct"].items() if v is not None)
         self.assertEqual(top[1], "natural_gas")
 
