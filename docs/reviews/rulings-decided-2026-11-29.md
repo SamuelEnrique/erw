@@ -100,9 +100,9 @@ In the order a fund or a lab would open them.
 
 ### What a generator earns, https://erw-flame.vercel.app/cost-of-power/seller
 
-- **A contract paid only on the energy the plant still makes?** Yes. Step 1: your ruling of 18 October has solar lose 0.7 percent of its output a year, and the page says a contract is "paid as generated". Breakeven contract price today USD 58.36 per MWh; after 61.51. Branch `wip/ready-seller-ppa-volume`. Undo: `written with its row`.
-- **The 30 percent tax credit at year 0, as on the battery page?** Yes. Step 1: your chain prompt of 20 October says the credit comes at year 0 against equity, as the battery's. Nothing moves at the default (no credit); with a 30 percent credit the default solar plant's USD 368.30 per kW becomes 412.50. Branch `wip/ready-seller-credit-year0`. Undo: `written with its row`.
-- **An after-tax NPV here too?** Yes, together with the battery page, after the poster. Step 2 and step 4, the same reasons; the two pages share one block and one test holds them equal. Today USD -766.62 per kW; after -526.10; the breakeven contract price, after the first line above, 61.51 to about 56.47. Branch `wip/ready-seller-tax`, with the same mend. Undo: its one commit is written here when it lands.
+- **A contract paid only on the energy the plant still makes?** Yes. Step 1: your ruling of 18 October has solar lose 0.7 percent of its output a year, and the page says a contract is "paid as generated". Breakeven contract price today USD 58.36 per MWh; after 61.50. Branch `wip/ready-seller-ppa-volume`. Undo: `git revert -m 1 ce1d8c02b`.
+- **The 30 percent tax credit at year 0, as on the battery page?** Yes. Step 1: your chain prompt of 20 October says the credit comes at year 0 against equity, as the battery's. Nothing moves at the default (no credit); with a 30 percent credit the default solar plant's USD 368.30 per kW becomes 412.50. Branch `wip/ready-seller-credit-year0`. Undo: `git revert -m 1 01c714e93`.
+- **An after-tax NPV here too?** Yes, together with the battery page, after the poster. Step 2 and step 4, the same reasons; the two pages share one block and one test holds them equal. Today USD -766.62 per kW; after -526.10; the breakeven contract price, after the first line above, 61.50 to about 56.47. Branch `wip/ready-seller-tax`, with the same mend. Undo: its one commit is written here when it lands.
 - **Every dollar at 2 percent inflation?** No. Step 1: no source for the 2 percent. Today -766.62; it would have been -706.90.
 - **A start cost of USD 50 for the gas peaker?** No. Step 1: every number traces to a source, and this one has none. The published basis (the California monitor's start terms) is noted for a later build. Margin today USD 48.15 per kW; it would have been 37.14.
 - **The merchant plant stops below zero?** No. Step 3: the note says the plant sells every hour, three times, and the branch also takes energy away from contracts that are paid for it. 59.85 stays (60.26). What the page must still say, and will (words, to be built): in California the plant sells 32 percent of its energy below zero, and stopping would add 20.5 percent.
@@ -164,7 +164,7 @@ In the order a fund or a lab would open them.
 
 ### The Grid, https://erw-flame.vercel.app/grid (the network view is frozen)
 
-- **The Mix tab's demand from the hourly snapshot?** Yes. Step 3: the tab says "the latest EIA has published", and the daily table is about a day behind. The newest hour takes the place of one about 31 hours older (ERCOT 54,008 in the late afternoon, 46,760 at midnight, on 17 November's files); where both hold an hour they are equal. Branch `wip/switch-grid`. Undo: `written with its row`.
+- **The Mix tab's demand from the hourly snapshot?** Yes. Step 3: the tab says "the latest EIA has published", and the daily table is about a day behind. The newest hour takes the place of one about 31 hours older (ERCOT 54,008 in the late afternoon, 46,760 at midnight, on 17 November's files); where both hold an hour they are equal. Branch `wip/switch-grid`. Undo: `git revert -m 1 b2fd61f11`.
 - **The tab's three figures at one hour?** No. Step 2: EIA and California each show a figure at its own newest hour.
 - **One netting rule, the mean of both reports; a screen at 20,000 MW?** No to both. Step 2: each pair equals the report EIA publishes to 1 MW; the 20,000 has no source.
 - **A grid's net export from its own report?** Yes, beside the sum of the pairs, to be built after the poster. Step 2: EIA publishes each authority's own total, and it is what a trader compares (PJM 82 MW filed, 811 on the page, in the hour cross-checked; opposite signs in 370 of 1,152 hours).
@@ -263,7 +263,7 @@ In the order a fund or a lab would open them.
 ### Supply and trade, https://erw-flame.vercel.app/supply
 
 - **California's gas burn from CAISO's own data before December 2025?** To your page (item 3): your ruling of October covers it, and the page reads -22.8 percent on the year where like for like is +0.8.
-- **Two grids' fuel burn side by side over common weeks?** Yes. Step 1: your page standard, two cases side by side wherever a reader would compare. Adds a box (PJM against the Midwest, 6.08 and 4.92 Bcf a day of gas); nothing moves. Branch `wip/switch-supply`. Undo: `written with its row`.
+- **Two grids' fuel burn side by side over common weeks?** Yes. Step 1: your page standard, two cases side by side wherever a reader would compare. Adds a box (PJM against the Midwest, 6.08 and 4.92 Bcf a day of gas); nothing moves. Branch `wip/switch-supply`. Undo: `git revert -m 1 d65bcd584`.
 - **Each grid's net imports on this page; leave near-zero series out of the range list?** No to both ("not now"). Step 5.
 
 ### Events and California's alerts, https://erw-flame.vercel.app/events and https://erw-flame.vercel.app/grid/caiso/alerts
