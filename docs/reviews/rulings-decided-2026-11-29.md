@@ -9,17 +9,17 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 - **Questions gathered:** 129 of the ranked list of 17 November, 227 of the defaults list, and about 195 more from parts 2 to 5 of the review page and the audits of 20, 26 and 28 November (a question asked in two places counted once).
 - **Argued:** 322, in seven batches, by two agents each (one for the change, one for the page as it is, five lines at most, from the evidence only); then decided by the order below; then read cold by three agents that saw none of the argument. The cold read marked about 55 lines: some 20 decisions were changed, most of the others had their reason or figure corrected, and three that stayed split went to Samuel's page.
 - **The answers, 196 lines** (a line may settle several like questions):
-  - **77 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
+  - **78 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
   - **10 changes decided that land after the poster** (the three frozen pages), listed at the foot;
   - **1 changes decided that must first be built**, listed at the foot;
-  - **95 kept as they are**, each with its reason;
+  - **94 kept as they are**, each with its reason;
   - **13 that are Samuel's** (his page, or a license put off).
 - **The defaults list:** of its 227 lines, 166 by page stand at their defaults (step 5: no evidence moves one), 17 on security are put off by Samuel, and 44 wait on a license, a publisher or the key and are put off with the licenses.
 - **Already ruled by him, not reopened:** the held prices out of the public files; the 18 word-only branches (both in the desktop's landing of tonight); the newsletters stop; licenses, security and the Stata run are for later.
 
 ## What has landed
 
-- **67 of the 77 at 30 November, 04:20 UTC** (gate 6, `d63e71a03`, and the menu before it); each such line says "Landed". Ten are left, in rows 193, 197, 198, 200 (a rebuild or a load at landing) and 209 (the forecast, whose files are rebuilt after).
+- **67 of the 78 at 30 November, 04:20 UTC** (gate 6, `d63e71a03`, and the menu before it); each such line says "Landed". Ten are left, in rows 193, 197, 198, 200 (a rebuild or a load at landing) and 209 (the forecast, whose files are rebuilt after).
 - **The rebuilds:** the desktop ran six of the eight files that a sentence of a landed page waited on (`60ce51225`, 06:00 UTC: the queue explorer, congestion, the board's week, the states, demand growth and the conditions pages; checked: the Texas phase shifter reads 92,128 hours). Two are left: the peak premium and storage's build-out (data request 110). All pages are in review.
 
 ## The order that decided
@@ -225,7 +225,7 @@ In the order a fund or a lab would open them.
 - **Nevada: the 20 abated years counted from operation?** Yes. Step 2: the tax department's own note counts so and prints USD 15,034,766; the page's first 20 years go from 16.24 to 14.76 million. Branch `wip/alt-impact-21`. **Landed.** Undo: `git revert c7b42ff54`.
 - **"Not held" where no tax of a case is held, in place of USD 0?** Yes. Step 1: real numbers only, never a placeholder. 11 of the 202 default cases of wind, solar, gas and geothermal (the three newer plants were not counted). Branch `wip/alt-impact-23`. **Landed.** Undo: `git revert 4f4606c63`.
 - **The on-site jobs in their own rows?** Yes. Step 2: the model's own results page prints them. Adds 72 of 515 construction job-years and 9.1 of 44.7 operating jobs; nothing moves. Branch `wip/alt-impact-24`. **Landed.** Undo: `git revert dd91bc352`.
-- **Iowa wind without the ordinance, at full cost?** No. Step 2: the statute's words held put such a farm under the generation tax (about USD 0.55 million a year), not a full levy (11.85). It stays "not held", and reading the two sections is filed.
+- **Iowa wind without the ordinance?** It pays the state's replacement generation tax, not a full levy. Step 2: the statute's words, read on 30 November (437A.6 excepts only wind under an ordinance or a credit; the credit's chapter was not read, and the hover says so). "Not held" becomes USD 440,243 a year for 200 MW; its taxes' present value USD 1.84 to 6.97 million. Branch `wip/c795-iowa` (row 210). Undo: `git revert 162dec64c`.
 - **Sales tax in its state and local parts?** Yes. Step 2: the sources print them so. USD 15.18 and 4.74 million; the total, 19.92, does not move. Branch `wip/alt-impact-25`. **Landed.** Undo: `git revert 839b26346`.
 - **Texas: a sales tax exemption share for generating equipment (ruled alone)?** No. Step 3: the note's recorded default is an upper bound and says so; the statute's text was not read. The opening headline stays USD 19.92 million (6.58 the other way).
 - **Washington geothermal on the state's steam schedule?** Yes, its hover saying the column is read through the Department's flow chart. Step 2: the Department's guidelines send an unlisted plant to a like industry's trend, and carry no class at full cost. USD 25.20 to 15.48 million. Undo: `git revert 2c5ceb528`.
