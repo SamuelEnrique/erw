@@ -32,7 +32,7 @@ class TheLimit(unittest.TestCase):
         self.assertEqual(self.f["limit"], 1)
 
     def test_every_published_case_is_read_and_does_not_move(self):
-        for cid, year in (("seattle-md-city-tou", 12795.06), ("austin-sv2", 8931.16), ("sce-tou-gs-2-b-2013-summer", 44123.70), ("srp-e32-summer-peak", 13376.42)):
+        for cid, year in (("seattle-md-city-tou", 11830.26), ("austin-sv2", 8931.16), ("sce-tou-gs-2-b-2013-summer", 38698.50), ("srp-e32-summer-peak", 13376.42)):
             self.assertEqual(round(self.f[cid]["year"], 2), year, cid)
 
     def test_rates_typed_in_cents_are_refused(self):

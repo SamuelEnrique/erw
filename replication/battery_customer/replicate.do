@@ -4,16 +4,16 @@
 * The page reads no table, so this file reads none: each case's nine numbers are typed below, as cases.json holds them
 * (the rates are the publisher's, as its document prints them; the customer's peak and the battery are the case).
 *
-* Not run: Stata is not on the machine that wrote this file. Its Python mirror printed these lines on 16 November 2026
+* Not run: Stata is not on the machine that wrote this file. Its Python mirror printed these lines on 29 November 2026
 * (python replication/battery_customer/replicate.py --headline):
 *
-*   Seattle City Light, medium, City of Seattle, time of use: saved a year (USD): 12795.06
-*   Seattle City Light, medium, Downtown Network, time of use: saved a year (USD): 21732.89
+*   Seattle City Light, medium, City of Seattle, time of use: saved a year (USD): 11830.26
+*   Seattle City Light, medium, Downtown Network, time of use: saved a year (USD): 19538.69
 *   Salt River Project E-32, summer peak: saved a month (USD): 1114.70
 *   Austin Energy, secondary voltage 10 to under 300 kW: saved a year (USD): 8931.16
-*   Southern California Edison TOU-GS-2 B, summer 2013, as NREL prints it: saved a month (USD): 3676.97
+*   Southern California Edison TOU-GS-2 B, summer 2013, as NREL prints it: saved a month (USD): 3224.87
 *
-* The page shows each to the whole dollar: $12,795, $21,733, $1,115, $8,931 and $3,677.
+* The page shows each to the whole dollar: $11,830, $19,539, $1,115, $8,931 and $3,225.
 
 clear all
 
@@ -22,8 +22,8 @@ clear all
 capture program drop saving
 program define saving, rclass
     args peak dcharge prate orate bkw bkwh hours days rt
-    * what comes off the peak: the smallest of the battery's power, its energy over the peak's hours, and the peak
-    scalar shaved = min(`bkw', `bkwh' / `hours', `peak')
+    * what comes off the peak: the smallest of the battery's power (85 percent of it when it holds 4 hours or more), its energy over the peak's hours, and the peak
+    scalar shaved = min(cond(`bkwh' >= 4 * `bkw', 0.85, 1) * `bkw', `bkwh' / `hours', `peak')
     scalar demand = shaved * `dcharge'
     * one cycle a day, no more than the peak through its hours: out at the peak rate, that over the round trip in at the off-peak rate
     scalar eta = `rt' / 100

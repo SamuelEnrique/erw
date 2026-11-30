@@ -1,6 +1,6 @@
 {
  "about": "ERW, What a battery saves a customer (/battery/customer): every number the page's calculator prints for each case of cases.json, read off the calculator drawn to HTML by site/scripts/battery-customer-figures.mjs. 'shown' is the page's text; 'tolerance' is half of its last shown digit. Written by session 7504; rewrite with the script, never by hand.",
- "figures": 331,
+ "figures": 339,
  "cases": [
   {
    "id": "opens",
@@ -93,22 +93,22 @@
     {
      "key": "sum_month",
      "name": "The summary: saved a month (USD)",
-     "shown": "$5,608",
-     "value": 5608,
+     "shown": "$5,068",
+     "value": 5068,
      "tolerance": 0.5
     },
     {
      "key": "sum_year",
      "name": "The summary: saved a year (USD)",
-     "shown": "$67,302",
-     "value": 67302,
+     "shown": "$60,822",
+     "value": 60822,
      "tolerance": 0.5
     },
     {
      "key": "sum_demand",
      "name": "The summary: a month from a lower peak (USD)",
-     "shown": "$3,600",
-     "value": 3600,
+     "shown": "$3,060",
+     "value": 3060,
      "tolerance": 0.5
     },
     {
@@ -121,29 +121,29 @@
     {
      "key": "tile_year",
      "name": "Saved a year (USD)",
-     "shown": "$67,302",
-     "value": 67302,
+     "shown": "$60,822",
+     "value": 60822,
      "tolerance": 0.5
     },
     {
      "key": "tile_month",
      "name": "Saved a year: its line, a month (USD)",
-     "shown": "$5,608",
-     "value": 5608,
+     "shown": "$5,068",
+     "value": 5068,
      "tolerance": 0.5
     },
     {
      "key": "tile_demand",
      "name": "From shaving the peak (USD a month)",
-     "shown": "$3,600",
-     "value": 3600,
+     "shown": "$3,060",
+     "value": 3060,
      "tolerance": 0.5
     },
     {
      "key": "tile_shaved_kw",
      "name": "From shaving the peak: kW off the peak",
-     "shown": "200.0",
-     "value": 200,
+     "shown": "170.0",
+     "value": 170,
      "tolerance": 0.05
     },
     {
@@ -198,6 +198,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "170.0",
+     "value": 170,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "200",
      "value": 200,
      "tolerance": 0.5
@@ -219,8 +226,8 @@
     {
      "key": "how_shaved_kw",
      "name": "The peak: what comes off (kW)",
-     "shown": "200.0",
-     "value": 200,
+     "shown": "170.0",
+     "value": 170,
      "tolerance": 0.05
     },
     {
@@ -240,8 +247,8 @@
     {
      "key": "how_demand",
      "name": "The peak: saved a month (USD)",
-     "shown": "$3,600",
-     "value": 3600,
+     "shown": "$3,060",
+     "value": 3060,
      "tolerance": 0.5
     },
     {
@@ -320,22 +327,22 @@
     {
      "key": "sum_month",
      "name": "The summary: saved a month (USD)",
-     "shown": "$1,066",
-     "value": 1066,
+     "shown": "$986",
+     "value": 986,
      "tolerance": 0.5
     },
     {
      "key": "sum_year",
      "name": "The summary: saved a year (USD)",
-     "shown": "$12,795",
-     "value": 12795,
+     "shown": "$11,830",
+     "value": 11830,
      "tolerance": 0.5
     },
     {
      "key": "sum_demand",
      "name": "The summary: a month from a lower peak (USD)",
-     "shown": "$536",
-     "value": 536,
+     "shown": "$456",
+     "value": 456,
      "tolerance": 0.5
     },
     {
@@ -348,29 +355,29 @@
     {
      "key": "tile_year",
      "name": "Saved a year (USD)",
-     "shown": "$12,795",
-     "value": 12795,
+     "shown": "$11,830",
+     "value": 11830,
      "tolerance": 0.5
     },
     {
      "key": "tile_month",
      "name": "Saved a year: its line, a month (USD)",
-     "shown": "$1,066",
-     "value": 1066,
+     "shown": "$986",
+     "value": 986,
      "tolerance": 0.5
     },
     {
      "key": "tile_demand",
      "name": "From shaving the peak (USD a month)",
-     "shown": "$536",
-     "value": 536,
+     "shown": "$456",
+     "value": 456,
      "tolerance": 0.5
     },
     {
      "key": "tile_shaved_kw",
      "name": "From shaving the peak: kW off the peak",
-     "shown": "100.0",
-     "value": 100,
+     "shown": "85.0",
+     "value": 85,
      "tolerance": 0.05
     },
     {
@@ -425,6 +432,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "85.0",
+     "value": 85,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "100",
      "value": 100,
      "tolerance": 0.5
@@ -446,8 +460,8 @@
     {
      "key": "how_shaved_kw",
      "name": "The peak: what comes off (kW)",
-     "shown": "100.0",
-     "value": 100,
+     "shown": "85.0",
+     "value": 85,
      "tolerance": 0.05
     },
     {
@@ -467,8 +481,8 @@
     {
      "key": "how_demand",
      "name": "The peak: saved a month (USD)",
-     "shown": "$536",
-     "value": 536,
+     "shown": "$456",
+     "value": 456,
      "tolerance": 0.5
     },
     {
@@ -547,22 +561,22 @@
     {
      "key": "sum_month",
      "name": "The summary: saved a month (USD)",
-     "shown": "$1,811",
-     "value": 1811,
+     "shown": "$1,628",
+     "value": 1628,
      "tolerance": 0.5
     },
     {
      "key": "sum_year",
      "name": "The summary: saved a year (USD)",
-     "shown": "$21,733",
-     "value": 21733,
+     "shown": "$19,539",
+     "value": 19539,
      "tolerance": 0.5
     },
     {
      "key": "sum_demand",
      "name": "The summary: a month from a lower peak (USD)",
-     "shown": "$1,219",
-     "value": 1219,
+     "shown": "$1,036",
+     "value": 1036,
      "tolerance": 0.5
     },
     {
@@ -575,29 +589,29 @@
     {
      "key": "tile_year",
      "name": "Saved a year (USD)",
-     "shown": "$21,733",
-     "value": 21733,
+     "shown": "$19,539",
+     "value": 19539,
      "tolerance": 0.5
     },
     {
      "key": "tile_month",
      "name": "Saved a year: its line, a month (USD)",
-     "shown": "$1,811",
-     "value": 1811,
+     "shown": "$1,628",
+     "value": 1628,
      "tolerance": 0.5
     },
     {
      "key": "tile_demand",
      "name": "From shaving the peak (USD a month)",
-     "shown": "$1,219",
-     "value": 1219,
+     "shown": "$1,036",
+     "value": 1036,
      "tolerance": 0.5
     },
     {
      "key": "tile_shaved_kw",
      "name": "From shaving the peak: kW off the peak",
-     "shown": "100.0",
-     "value": 100,
+     "shown": "85.0",
+     "value": 85,
      "tolerance": 0.05
     },
     {
@@ -652,6 +666,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "85.0",
+     "value": 85,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "100",
      "value": 100,
      "tolerance": 0.5
@@ -673,8 +694,8 @@
     {
      "key": "how_shaved_kw",
      "name": "The peak: what comes off (kW)",
-     "shown": "100.0",
-     "value": 100,
+     "shown": "85.0",
+     "value": 85,
      "tolerance": 0.05
     },
     {
@@ -694,8 +715,8 @@
     {
      "key": "how_demand",
      "name": "The peak: saved a month (USD)",
-     "shown": "$1,219",
-     "value": 1219,
+     "shown": "$1,036",
+     "value": 1036,
      "tolerance": 0.5
     },
     {
@@ -774,22 +795,22 @@
     {
      "key": "sum_month",
      "name": "The summary: saved a month (USD)",
-     "shown": "$5,172",
-     "value": 5172,
+     "shown": "$4,783",
+     "value": 4783,
      "tolerance": 0.5
     },
     {
      "key": "sum_year",
      "name": "The summary: saved a year (USD)",
-     "shown": "$62,059",
-     "value": 62059,
+     "shown": "$57,397",
+     "value": 57397,
      "tolerance": 0.5
     },
     {
      "key": "sum_demand",
      "name": "The summary: a month from a lower peak (USD)",
-     "shown": "$2,590",
-     "value": 2590,
+     "shown": "$2,202",
+     "value": 2202,
      "tolerance": 0.5
     },
     {
@@ -802,29 +823,29 @@
     {
      "key": "tile_year",
      "name": "Saved a year (USD)",
-     "shown": "$62,059",
-     "value": 62059,
+     "shown": "$57,397",
+     "value": 57397,
      "tolerance": 0.5
     },
     {
      "key": "tile_month",
      "name": "Saved a year: its line, a month (USD)",
-     "shown": "$5,172",
-     "value": 5172,
+     "shown": "$4,783",
+     "value": 4783,
      "tolerance": 0.5
     },
     {
      "key": "tile_demand",
      "name": "From shaving the peak (USD a month)",
-     "shown": "$2,590",
-     "value": 2590,
+     "shown": "$2,202",
+     "value": 2202,
      "tolerance": 0.5
     },
     {
      "key": "tile_shaved_kw",
      "name": "From shaving the peak: kW off the peak",
-     "shown": "500.0",
-     "value": 500,
+     "shown": "425.0",
+     "value": 425,
      "tolerance": 0.05
     },
     {
@@ -879,6 +900,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "425.0",
+     "value": 425,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "500",
      "value": 500,
      "tolerance": 0.5
@@ -900,8 +928,8 @@
     {
      "key": "how_shaved_kw",
      "name": "The peak: what comes off (kW)",
-     "shown": "500.0",
-     "value": 500,
+     "shown": "425.0",
+     "value": 425,
      "tolerance": 0.05
     },
     {
@@ -921,8 +949,8 @@
     {
      "key": "how_demand",
      "name": "The peak: saved a month (USD)",
-     "shown": "$2,590",
-     "value": 2590,
+     "shown": "$2,202",
+     "value": 2202,
      "tolerance": 0.5
     },
     {
@@ -1106,6 +1134,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "85.0",
+     "value": 85,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "100",
      "value": 100,
      "tolerance": 0.5
@@ -1333,6 +1368,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "85.0",
+     "value": 85,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "100",
      "value": 100,
      "tolerance": 0.5
@@ -1560,6 +1602,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "85.0",
+     "value": 85,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "100",
      "value": 100,
      "tolerance": 0.5
@@ -2108,22 +2157,22 @@
     {
      "key": "sum_month",
      "name": "The summary: saved a month (USD)",
-     "shown": "$3,677",
-     "value": 3677,
+     "shown": "$3,225",
+     "value": 3225,
      "tolerance": 0.5
     },
     {
      "key": "sum_year",
      "name": "The summary: saved a year (USD)",
-     "shown": "$44,124",
-     "value": 44124,
+     "shown": "$38,698",
+     "value": 38698,
      "tolerance": 0.5
     },
     {
      "key": "sum_demand",
      "name": "The summary: a month from a lower peak (USD)",
-     "shown": "$3,014",
-     "value": 3014,
+     "shown": "$2,562",
+     "value": 2562,
      "tolerance": 0.5
     },
     {
@@ -2136,29 +2185,29 @@
     {
      "key": "tile_year",
      "name": "Saved a year (USD)",
-     "shown": "$44,124",
-     "value": 44124,
+     "shown": "$38,698",
+     "value": 38698,
      "tolerance": 0.5
     },
     {
      "key": "tile_month",
      "name": "Saved a year: its line, a month (USD)",
-     "shown": "$3,677",
-     "value": 3677,
+     "shown": "$3,225",
+     "value": 3225,
      "tolerance": 0.5
     },
     {
      "key": "tile_demand",
      "name": "From shaving the peak (USD a month)",
-     "shown": "$3,014",
-     "value": 3014,
+     "shown": "$2,562",
+     "value": 2562,
      "tolerance": 0.5
     },
     {
      "key": "tile_shaved_kw",
      "name": "From shaving the peak: kW off the peak",
-     "shown": "100.0",
-     "value": 100,
+     "shown": "85.0",
+     "value": 85,
      "tolerance": 0.05
     },
     {
@@ -2213,6 +2262,13 @@
     {
      "key": "how_power_kw",
      "name": "The peak: what the battery's power allows (kW)",
+     "shown": "85.0",
+     "value": 85,
+     "tolerance": 0.05
+    },
+    {
+     "key": "how_rated_kw",
+     "name": "The peak: the battery's power, as typed (kW), 85 percent of it counted",
      "shown": "100",
      "value": 100,
      "tolerance": 0.5
@@ -2234,8 +2290,8 @@
     {
      "key": "how_shaved_kw",
      "name": "The peak: what comes off (kW)",
-     "shown": "100.0",
-     "value": 100,
+     "shown": "85.0",
+     "value": 85,
      "tolerance": 0.05
     },
     {
@@ -2255,8 +2311,8 @@
     {
      "key": "how_demand",
      "name": "The peak: saved a month (USD)",
-     "shown": "$3,014",
-     "value": 3014,
+     "shown": "$2,562",
+     "value": 2562,
      "tolerance": 0.5
     },
     {

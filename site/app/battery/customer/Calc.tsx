@@ -6,7 +6,7 @@
 // Session 7504: a typed number is printed back as typed (typed, rate), and a refused one is told its range in words.
 import { useState } from "react";
 // Session 7513: a refused rate is told that the field takes dollars (inDollars), not its range alone.
-import { FIELDS, SEASON_FIELDS, inDollars, qty, range, rate, readAll, readSeason, saving, typed, usd, yearBySeasons, type Season } from "@/lib/customerbattery";
+import { FIELDS, SEASON_FIELDS, inDollars, qty, range, rate, readAll, readSeason, saving, shaveWords, typed, usd, yearBySeasons, type Season } from "@/lib/customerbattery";
 
 const field = "w-full border border-rule bg-white px-2 py-1 text-sm";
 
@@ -84,7 +84,7 @@ export function Calc() {
               <div className="border-t-2 border-accent pt-2">
                 <div className="text-xs uppercase tracking-wide text-muted">From shaving the peak</div>
                 <div className="font-serif text-3xl">{usd(s.demandSaved)}<span className="text-base text-muted"> a month</span></div>
-                <div className="text-xs text-muted">{qty(s.shavedKw, 1)} kW off a {typed(x.peakKw)} kW peak; the demand charge was {usd(s.demandBefore)} a month.</div>
+                <div className="text-xs text-muted"><span className="cursor-help" title={shaveWords(s)} data-shave-share={s.long ? "85" : "100"}>{qty(s.shavedKw, 1)} kW</span> off a {typed(x.peakKw)} kW peak; the demand charge was {usd(s.demandBefore)} a month.</div>
               </div>
               <div className="border-t-2 border-accent pt-2">
                 <div className="text-xs uppercase tracking-wide text-muted">From shifting energy</div>
@@ -97,7 +97,7 @@ export function Calc() {
               <h2 className="mb-3 border-b border-rule pb-1 font-serif text-xl text-accent">How the two numbers are made</h2>
               <ul className="max-w-3xl list-disc space-y-2 pl-5 text-sm">
                 <li>
-                  <strong>The peak.</strong> To lower your peak the battery must discharge through all {typed(x.peakHours)} hours of it. Its power allows {typed(x.batteryKw)} kW;
+                  <strong>The peak.</strong> To lower your peak the battery must discharge through all {typed(x.peakHours)} hours of it. Its power allows <span className="cursor-help" title={shaveWords(s)}>{s.long ? <>{qty(s.powerKw, 1)} kW (85 percent of its {typed(x.batteryKw)} kW)</> : <>{typed(x.batteryKw)} kW</>}</span>;
                   its energy allows {qty(x.batteryKwh / x.peakHours, 1)} kW for that long; your peak is {typed(x.peakKw)} kW. The smallest of the three is what comes off:{" "}
                   <strong>{qty(s.shavedKw, 1)} kW</strong>, set by {s.limit === "power" ? "the battery's power" : s.limit === "energy" ? "the battery's energy" : "your peak itself"}.
                   At {rate(x.demandCharge)} per kW that is {usd(s.demandSaved)} a month.

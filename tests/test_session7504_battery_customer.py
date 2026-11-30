@@ -61,14 +61,14 @@ class ThePageDrawn(unittest.TestCase):
         self.assertTrue(m and m.group(1) == m.group(2) and int(m.group(2)) >= 30, self.page.stdout[-500:])
 
     def test_a_typed_number_is_printed_as_typed(self):
-        self.assertRegex(self.page.stdout, r"(?m)^ok   a demand charge of 5\.36 is printed as \$5\.36 beside the \$536 it makes")
+        self.assertRegex(self.page.stdout, r"(?m)^ok   a demand charge of 5\.36 is printed as \$5\.36 beside the \$456 it makes")
         self.assertRegex(self.page.stdout, r"(?m)^ok   a 13\.5 kWh battery is printed as 13\.5 kWh")
         self.assertRegex(self.page.stdout, r"(?m)^ok   whole numbers read as they did")
 
     def test_the_pages_figures_are_the_committed_ones(self):
-        # the calculator drawn again gives the same 331 numbers as replication/battery_customer/page_figures.json
+        # the calculator drawn again gives the same 339 numbers as replication/battery_customer/page_figures.json
         self.assertEqual(self.figures.returncode, 0, self.figures.stdout[-3000:] + self.figures.stderr[-1500:])
-        self.assertIn("page_figures: 331 figures, as committed", self.figures.stdout)
+        self.assertIn("page_figures: 339 figures, as committed", self.figures.stdout)
         self.assertNotIn("NOT READ", self.figures.stdout)
 
 
@@ -124,12 +124,12 @@ class TheReplication(unittest.TestCase):
     def test_every_figure_is_inside_its_tolerance(self):
         code, out = replicate()
         self.assertEqual(code, 0, out[-2000:])
-        self.assertIn("331 of 331 inside the tolerance, 12 cases; computed here and not shown by the page: 0; not replicated here: nothing", out)
+        self.assertIn("339 of 339 inside the tolerance, 12 cases; computed here and not shown by the page: 0; not replicated here: nothing", out)
         self.assertNotRegex(out, r"(?m) NO$")
         page = json.loads(src("replication", "battery_customer", "page_figures.json"))
         self.assertEqual(page["figures"], sum(len(c["figures"]) for c in page["cases"]))
-        self.assertEqual(page["figures"], 331)
-        self.assertEqual(len(src("replication", "battery_customer", "page_figures.csv").strip().splitlines()), 332)
+        self.assertEqual(page["figures"], 339)
+        self.assertEqual(len(src("replication", "battery_customer", "page_figures.csv").strip().splitlines()), 340)
 
     def test_a_wrong_figure_would_be_caught(self):
         # the comparison is not a formality: a page figure moved by one unit of its last digit is outside the tolerance
@@ -145,17 +145,17 @@ class TheReplication(unittest.TestCase):
         base = {"peakKw": 500.0, "demandCharge": 18.0, "peakRate": 0.22, "offPeakRate": 0.09, "batteryKw": 200.0, "batteryKwh": 800.0, "peakHours": 4.0, "days": 22.0, "roundTrip": 85.0}
         s = m.saving(base)
         per_day = 800 * 0.22 - 800 / 0.85 * 0.09
-        self.assertEqual((s["shaved"], s["limit"], s["demand"], s["demand_before"]), (200.0, "the battery's power", 3600.0, 9000.0))
-        self.assertAlmostEqual(s["month"], 3600 + per_day * 22, places=9)
-        self.assertAlmostEqual(s["year"], 12 * (3600 + per_day * 22), places=9)
+        self.assertEqual((s["shaved"], s["limit"], s["demand"], s["demand_before"]), (170.0, "the battery's power", 3060.0, 9000.0))
+        self.assertAlmostEqual(s["month"], 3060 + per_day * 22, places=9)
+        self.assertAlmostEqual(s["year"], 12 * (3060 + per_day * 22), places=9)
         s = m.saving({**base, "batteryKwh": 400.0})
         self.assertEqual((s["shaved"], s["limit"]), (100.0, "the battery's energy"))
         s = m.saving({**base, "peakKw": 50.0})
         self.assertEqual((s["shaved"], s["limit"]), (50.0, "your peak itself"))
         s = m.saving({**base, "peakRate": 0.10, "batteryKwh": 1600.0})                     # moving energy does not pay
         self.assertFalse(s["shifts"])
-        self.assertEqual(s["for_peak"], 800.0)
-        self.assertAlmostEqual(s["energy"], (800 * 0.10 - 800 / 0.85 * 0.09) * 22, places=9)
+        self.assertEqual(s["for_peak"], 680.0)
+        self.assertAlmostEqual(s["energy"], (680 * 0.10 - 680 / 0.85 * 0.09) * 22, places=9)
         self.assertLess(s["energy"], 0)
         # a typed value is a number or it is nothing
         f = {k: (lo, hi, z) for k, lo, hi, z, _s in m.FIELDS}
@@ -234,7 +234,7 @@ class TheNote(unittest.TestCase):
 
     def test_the_notes_figures_are_the_replications(self):
         note = src("docs", "methods", "battery_customer.md")
-        self.assertIn("`331 of 331 inside the tolerance, 12 cases; computed here and not shown by the page: 0; not replicated here: nothing`", note)
+        self.assertIn("`339 of 339 inside the tolerance, 12 cases; computed here and not shown by the page: 0; not replicated here: nothing`", note)
         code, out = replicate("--seasons")
         self.assertEqual(code, 0)
         self.assertIn("the year by the plan's seasons: 8783.57", out)
@@ -245,12 +245,12 @@ class TheNote(unittest.TestCase):
         self.assertIn("52 percent more than the year added by season", src("site", "app", "battery", "customer", "Decisions.tsx"))
         code, out = replicate("--crosscheck")
         self.assertEqual(code, 0)
-        self.assertIn("demand saving 2561.90 against the tool's 3014.00", out)
-        self.assertIn("sce-tou-gs-2-b-2013-summer: demand charge 30.14 USD per kW; shaved over battery power 1.00; demand saving 3014.00, energy saving 662.97, demand over energy 4.55", out)
-        for words in ("USD 3,014.00", "USD 2,561.90", "USD 662.97", "0.94 to 2.06", "USD 23.24", "USD 767.50", "USD 114.52", "USD 4,555.00", "NREL/TP-5400-63162", "NREL/BR-6A20-68963"):
+        self.assertIn("demand saving 3014.00 against the tool's 2561.90", out)
+        self.assertIn("sce-tou-gs-2-b-2013-summer: demand charge 30.14 USD per kW; shaved over battery power 0.85; demand saving 2561.90, energy saving 662.97, demand over energy 3.86", out)
+        for words in ("USD 3,014.00", "USD 2,561.90", "USD 662.97", "0.85 to 1.75", "USD 23.24", "USD 767.50", "USD 114.52", "USD 4,555.00", "NREL/TP-5400-63162", "NREL/BR-6A20-68963"):
             self.assertIn(words, note)
         ratios = [float(x) for x in re.findall(r"demand over energy (\d+\.\d+)", out)]
-        self.assertEqual((min(ratios), sorted(ratios)[-2], max(ratios)), (0.94, 2.06, 4.55))
+        self.assertEqual((min(ratios), sorted(ratios)[-2], max(ratios)), (0.85, 1.75, 3.86))
 
     def test_no_long_dash_in_what_the_session_wrote(self):
         for parts in (("docs", "methods", "battery_customer.md"), ("docs", "reviews", "battery-customer-faults-2026-11-16.md"),
