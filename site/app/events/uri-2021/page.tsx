@@ -13,6 +13,8 @@ import { Section } from "@/components/Section";
 import { series, type SeriesRow } from "@/lib/data";
 import { shown } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
+import { Tip } from "@/components/tool/ToolPage";
+import { URI_NEAR_CAP } from "@/lib/eventstudy";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 
 // Session 36B: Historical Event Analyzer v0, Winter Storm Uri in ERCOT. Every number is a row of event_window_daily
@@ -28,8 +30,9 @@ const EIA_URL = "https://www.eia.gov/todayinenergy/detail.php?id=46836";
 // price stood within 0.6 percent of the day's highest 15-minute price (8,970.14 against 9,000.85; 9,002.04 against
 // 9,051.55; 8,989.10 against 9,006.13): the price sat at the market's ceiling, so its figures and the event study's
 // price estimate (+2,293.84 USD/MWh a day) measure the ceiling as much as scarcity. Words only; no figure moves
-// (docs/reviews/events-model-audit-2026-11-26.md; the count of intervals near the ceiling is wip/alt-events-4's).
-const CEILING_WORDS = "On 16 to 18 February the hub's daily mean real-time price stood within one percent of the day's highest 15-minute price: the price hardly moved for three days, held at the market's ceiling (ERCOT's offer cap, whose document the warehouse does not hold). A price at a ceiling is set by the ceiling, not by what buyers would have paid, so the price figures here, and the price's estimate further down, measure the ceiling's reach as much as the scarcity.";
+// (docs/reviews/events-model-audit-2026-11-26.md). The count of intervals at the cap, and the cap with EIA's document:
+// entry 122, decided by chain 795 on 29 November 2026 (URI_NEAR_CAP in lib/eventstudy.ts).
+const CEILING_WORDS = "On 16 to 18 February the hub's daily mean real-time price stood within one percent of the day's highest 15-minute price: the price hardly moved for three days, held at the market's ceiling (the price cap of USD 9,000 per MWh, below). A price at a ceiling is set by the ceiling, not by what buyers would have paid, so the price figures here, and the price's estimate further down, measure the ceiling's reach as much as the scarcity.";
 const YEARS = [
   { y: "2021", label: "2021 (Uri)", color: "accent" },
   { y: "2020", label: "2020", color: "var(--color-fuel-gas)" },
@@ -105,6 +108,15 @@ export default async function Uri({ searchParams }: PageProps = {}) {
             <p className="mt-1 text-sm">
               Highest 15-minute real-time price: <N r={rtPeak} u=" USD/MWh" /> on {day(rtPeak)}; the highest on the same days of 2019 and 2020 was{" "}
               <N r={rtBase} u=" USD/MWh" /> ({day(rtBase)}).
+            </p>
+            {/* entry 122, decided by chain 795 on 29 November 2026: the price held at its cap, with EIA's document */}
+            <p className="mt-1 text-sm" data-uri-near-cap={URI_NEAR_CAP.intervals}>
+              The hub average stood at or above USD {URI_NEAR_CAP.threshold.toLocaleString("en-US")} per MWh in {URI_NEAR_CAP.intervals} fifteen-minute intervals, about{" "}
+              {Math.round(URI_NEAR_CAP.hours)} hours, from 15 to 19 February; EIA says prices were &quot;at or near the ${URI_NEAR_CAP.cap.toLocaleString("en-US")}/MWh ERCOT price cap for approximately {URI_NEAR_CAP.eiaHours} hours&quot;{" "}
+              (<a href={URI_NEAR_CAP.eiaUrl}>EIA, Today in Energy, 7 May 2021</a>)<Tip id="uri-near-cap" label="the intervals at the cap"><span data-uri-near-cap-tip="1">Counted in
+              ercot_all_hub_prices_history, ERCOT&apos;s 15-minute real-time settlement point price at HB_HUBAVG, by UTC day: {Object.entries(URI_NEAR_CAP.byDay).map(([d, n]) => `${Number(d.slice(8))} February ${n}`).join(", ")}.
+              The cap was USD {URI_NEAR_CAP.cap.toLocaleString("en-US")} per MWh (the same EIA document). EIA&apos;s hours and this count differ with the series and the line drawn: this
+              one counts every interval in which the hub average stood at or above USD {URI_NEAR_CAP.threshold.toLocaleString("en-US")}. Sources: ERCOT, real-time settlement point prices, as the warehouse holds them; EIA.</span></Tip>.
             </p>
             <Cite tables={[T]} note="Daily mean of ERCOT's 15-minute real-time settlement point price at the hub average (HB_HUBAVG), from ercot_all_hub_prices_history" />
           </Section>

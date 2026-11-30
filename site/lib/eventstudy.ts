@@ -173,3 +173,10 @@ export function gridWeather(rows: { ts_utc: string; value: number; variable: str
   for (const [d, a] of acc) if (a.h.length && a.c.length) out.set(d, { hdd: mean(a.h), cdd: mean(a.c) });
   return out;
 }
+
+/** Entry 122 of the rulings, decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md): the
+ *  15-minute intervals of 15 to 19 February 2021 (UTC days) in which HB_HUBAVG's real-time price stood at or above USD 8,900
+ *  per MWh, counted in ercot_all_hub_prices_history (spp_rtm), which the site's database does not hold;
+ *  tests/test_c795_uri_cap.py counts them again in that table where it is on the machine. The cap (USD 9,000 per MWh) and
+ *  EIA's approximate 77 hours at or near it are EIA's, Today in Energy, 7 May 2021 (the page links it). */
+export const URI_NEAR_CAP = { threshold: 8900, intervals: 345, hours: 86.25, byDay: { "2021-02-15": 15, "2021-02-16": 80, "2021-02-17": 94, "2021-02-18": 96, "2021-02-19": 60 } as Record<string, number>, cap: 9000, eiaHours: 77, eiaUrl: "https://www.eia.gov/todayinenergy/detail.php?id=47876" };
