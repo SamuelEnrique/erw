@@ -1,7 +1,7 @@
 # For Samuel, 30 November 2026: ten yes or no questions, fifteen minutes
 
 - The machine decided 183 of tonight's 196 lines itself (322 questions argued, and 166 more left at their defaults).
-- Landed: all 78 requested changes, the menu among them; two pages wait on a rebuild of their files.
+- Landed: all 78 requested changes, the menu among them; two pages wait on a rebuild of their files: the peak premium's (the data machine's daily run) and storage's (row 220 first: GitHub's run builds it without the list of retired batteries).
 - Waiting for the poster: 10 changes, all built (rows 203 to 208, from 1 December 08:00 UTC). Still to be built: 1, a data request.
 - Your ten answers: rows 211 to 214 requested now; 215 to 218 from 1 December 08:00 UTC; the rest need no landing.
 - Every decision and its reason: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
