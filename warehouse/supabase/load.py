@@ -118,6 +118,53 @@ def env(name):
     return v
 
 
+# the owner's yes of 30 November 2026, item 2: the rows of a table marked "license needed" that the ERW does not
+# hold a license to show are stored with this license, which row-level security (migration 002) serves to nobody, so the
+# public key reads the table's other rows and none of these. The warehouse and the live set keep them.
+HELD_ROW_LICENSE = "internal"
+# The grids held (docs/licenses.md) and PJM, whose prices were never public: the id a row is a grid's own by
+HELD_GRID = re.compile(r"(?i)(?<![a-z])(nyiso|isone|iso-ne|miso|pjm)(?![a-z])")
+HELD_PREFIX = re.compile(r"(?i)^(nyiso|isone|iso-ne|miso|pjm)[_:]")
+# Rows of a held grid that rest on EIA's public data alone (item 4 of the same page): the variables that stay public
+EIA_VARIABLES = {"clean_energy_summary": re.compile(r"^(?!.*cost)"), "hub_price_comparison": re.compile(r"^grid_carbon_")}
+_HELD = {}
+
+
+def held_rule(name):
+    """How a table's rows are held today: None (not held for a license), ("whole", ()) or ("rows", its deciding publishers).
+    Held by row when every publisher that decides it is a grid operator, or one whose rows are known by their ids
+    (held_public.PUBLISHER_ROWS); else whole, as the site holds it (site/lib/license.ts, licenseByGrid)."""
+    if not _HELD:
+        sys.path.insert(0, os.path.join(ROOT, "warehouse"))
+        import held_public as hp
+        _HELD.update(tables=hp.held_tables(ROOT), pubs=hp.publishers(ROOT), by_id=hp.PUBLISHER_ROWS, grids=hp.HELD_GRID_WORDS)
+    if _HELD["tables"].get(name) != "license needed":
+        return None
+    pubs = tuple(_HELD["pubs"].get(name) or ())
+    by_row = bool(pubs) and all(_HELD["grids"].match(p) or p in _HELD["by_id"] for p in pubs)
+    return ("rows" if by_row else "whole", pubs)
+
+
+def held_mask(name, rows):
+    """For each row (a dict of the table's own columns, or of the live set's), whether it is held for a license."""
+    rule = held_rule(name)
+    if rule is None:
+        return [False] * len(rows)
+    if rule[0] == "whole":
+        return [True] * len(rows)
+    ids = [_HELD["by_id"][p] for p in rule[1] if p in _HELD["by_id"]]
+    eia = EIA_VARIABLES.get(name)
+
+    def one(r):
+        own = [str(r.get(c) or "") for c in ("entity", "entity_id", "event_id")]
+        if own[0].startswith("eia930:") or (eia and eia.search(str(r.get("variable") or ""))):
+            return False
+        if any(HELD_GRID.search(v) for v in own) or any(HELD_PREFIX.match(str(r.get(c) or "")) for c in ("market", "source")):
+            return True
+        return any(p.search(str(r.get(c) or "")) for p in ids for c in ("entity_id", "event_id", "source", "source_url", "operator"))
+    return [one(r) for r in rows]
+
+
 def read_table(name):
     path = os.path.join(OUT, name + ".csv")
     with open(path, encoding="utf-8") as f:
@@ -477,8 +524,9 @@ def records(name, df, shape, license_, loaded_at):
     cols, _ = SHAPES[shape]
     extra_cols = [c for c in df.columns if c not in cols]
     out = []
-    for row in df.to_dict("records"):
-        r = {"table_name": name, "license": license_, "loaded_at": loaded_at}
+    rows = df.to_dict("records")
+    for row, is_held in zip(rows, held_mask(name, rows)):
+        r = {"table_name": name, "license": HELD_ROW_LICENSE if is_held else license_, "loaded_at": loaded_at}
         for c in cols:
             v = row.get(c, "")
             if v == "":
@@ -728,6 +776,47 @@ def rows_sha256(df, license_):
     return h.hexdigest()
 
 
+def digest_of(name, df, license_):
+    """What a load's hash stands for: the rows with their license, and which of them are held (the owner's yes of 30 November 2026, item 2):
+    a hold that begins or ends is a change, so the table is compared again. A table with no held row keeps its old hash."""
+    digest, mask = rows_sha256(df, license_), held_mask(name, df.to_dict("records")) if held_rule(name) else []
+    if not any(mask):
+        return digest
+    return hashlib.sha256((digest + "|held=" + "".join("1" if x else "0" for x in mask)).encode("utf-8")).hexdigest()
+
+
+def relicense(client, shape, name, license_, conn=None):
+    """Give the live rows of a table the license held_mask says, writing no other column: for a table the loader refuses
+    to write because the copy here is older (held_reason), whose live rows must not stay public. Returns the rows changed."""
+    if held_rule(name) is None:
+        return 0
+    rows = existing_rows(client, shape, name, conn)
+    flat = [dict(r.get("extra") or {}, **r) if shape != "series" else r for r in rows]
+    moves = {}
+    for r, is_held in zip(rows, held_mask(name, flat)):
+        want = HELD_ROW_LICENSE if is_held else license_
+        if r["license"] != want:
+            moves.setdefault(want, []).append(r)
+    n = 0
+    for want, part in moves.items():
+        if shape == "series":
+            groups = {}
+            for r in part:
+                groups.setdefault((r["entity"], r["variable"]), []).append(r)
+            for (ent, var), g in groups.items():
+                ts = sorted({_ts(r["ts_utc"]) for r in g})
+                for i in range(0, len(ts), 100):
+                    client.table(shape).update({"license": want}).eq("table_name", name).eq("entity", ent).eq("variable", var) \
+                        .in_("ts_utc", ts[i:i + 100]).execute()
+        else:
+            key = SHAPES[shape][1][1]
+            ids = [r[key] for r in part]
+            for i in range(0, len(ids), 100):
+                client.table(shape).update({"license": want}).eq("table_name", name).in_(key, ids[i:i + 100]).execute()
+        n += len(part)
+    return n
+
+
 def db_size_mb(client):
     return int(client.rpc("erw_db_size").execute().data) / 1024 / 1024
 
@@ -829,7 +918,10 @@ def main(argv=None):
     for name, rule, days in plan:
         df, shape = filtered(name, days, now)
         selected[name] = (df, shape)
-        print(f"  {name}: {shape}, {rule}, {len(df):,} rows, license {lic.get(name)}")
+        rule_held = held_rule(name)
+        kept_back = sum(held_mask(name, df.to_dict("records"))) if rule_held else 0
+        print(f"  {name}: {shape}, {rule}, {len(df):,} rows, license {lic.get(name)}"
+              + (f"; {kept_back:,} held for a license, not served to the public key" if rule_held else ""))
     total = sum(len(df) for df, _ in selected.values())
     print(f"rows selected: {total:,}")
     if args.dry_run:
@@ -879,7 +971,7 @@ def main(argv=None):
         try:
             if name not in lic:
                 raise RuntimeError("not in coverage.csv")
-            digest = rows_sha256(df, lic[name])
+            digest = digest_of(name, df, lic[name])
             unchanged = prev.get(name) == digest
             union = union_table(name)  # session 206: the ledger is added to, never replaced, so no copy is "older"
             stale = None if unchanged or union or name in args.allow_older else older_than_live(client, name, df, shape, conn)
@@ -917,6 +1009,14 @@ def main(argv=None):
         except Exception as exc:
             why_held = held_reason(name, exc, tiers.get(name))
             if why_held:  # session 10000: the guard is right and stands; a hold, not a failure
+                try:  # the owner's yes of 30 November 2026, item 2: the live rows are kept, and the held ones of them are not served
+                    moved = relicense(client, shape, name, lic[name], conn)
+                    print(f"         {name}: {moved:,} live rows given the license the hold says, nothing else of them written")
+                except Exception as again:
+                    failed.append(name)
+                    recon.append((name, shape, len(df), None, f"FAILED {type(again).__name__}", None, None, False))
+                    print(f"FAILED {name}: its held rows' license could not be set: {type(again).__name__}: {str(again)[:300]}")
+                    continue
                 held.append(why_held)
                 recon.append((name, shape, len(df), None, "HELD", None, None, False))
                 print(f"HELD   {name}: {str(exc)[:300]}")
