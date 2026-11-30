@@ -3,8 +3,8 @@ hunt, the engine of every draft in docs/findings/ and of all forty of the sheet,
 
 docs/methods/automated_analysis_findings.md now has a section "The deep hunt (chains 164 and 502)" that says what
 warehouse/analysis/findings/deep/builder.py does. Held to the code: the two caps the section names are the builder's
-own constants, the tests are hunt.test_claim's, the held-grid check is by the region's name, and no statistics block is
-built. Words only: no figure moves. Fails on main, passes on the branch.
+own constants, the tests are hunt.test_claim's and the held-grid check is by the region's name. Words only: no figure moves.
+Since chain 795 the drafts carry the statistics block over the whole hunt, and the section says so.
 
 No table, no request, no model call; the environment is read, never set."""
 import os
@@ -29,7 +29,7 @@ class DeepHuntHasItsNote(unittest.TestCase):
     def test_section_names_the_code(self):
         s = self.section()
         for words in ("warehouse/analysis/findings/deep/builder.py", "hunt.test_claim", "scan-deep-", "hunt.grid_of(region)",
-                      "No `statistics` block", "not a test against chance"):
+                      "The statistics block, over the whole hunt", "whole_hunt.py", "not a test against chance"):
             self.assertIn(words, s)
 
     def test_caps_are_the_builders(self):
@@ -41,8 +41,8 @@ class DeepHuntHasItsNote(unittest.TestCase):
         self.assertIn(f"at most {words[per]} regions of one candidate (`MAX_PER_CANDIDATE`)", s)
         self.assertIn(f"{words[most]} drafts a family's session (`MAX_DRAFTS`)", s)
         self.assertIn("hunt.grid_of(region) in blocked", b)
-        for name in ("step_or_trend", "trend_p", "q_bh"):
-            self.assertNotIn(name, b)
+        for name in ("whole_hunt.read", "whole_hunt.block", "whole_hunt.footnote"):   # chain 795: the block is built
+            self.assertIn(name, b)
 
     def test_no_em_dash(self):
         for p in (("docs", "methods", "automated_analysis_findings.md"), ("tests", "test_audit_analysis_5.py")):

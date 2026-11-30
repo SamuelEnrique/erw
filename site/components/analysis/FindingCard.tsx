@@ -76,10 +76,13 @@ function Statistics({ st }: { st: NonNullable<Card["statistics"]> }) {
           {st.newey_west?.words ? <p className="mt-1 text-muted">{st.newey_west.words} Lags: {st.newey_west.rule}.</p> : null}
         </div>
       ) : null}
-      {rd ? (
+      {rd?.not_held ? (
+        <p className="mt-2 text-muted" data-multiple-comparisons="not held">How many claims {rd.name ?? "this round"} tested is not held: {rd.not_held}.</p>
+      ) : rd ? (
         <p className="mt-2 text-muted" data-multiple-comparisons={rd.claims_tested}>
-          {rd.name ? `In ${rd.name}, ` : "In this round, "}{rd.claims_tested} claims were tested and {rd.claims_passing} passed{rd.alpha ? ` at ${Math.round(rd.alpha * 100)} percent` : ""}.
+          {rd.name ? `In ${rd.name}, ` : "In this round, "}{rd.claims_tested} claims were tested{rd.families ? ` over its ${rd.families} families` : ""} and {rd.claims_passing} passed{rd.alpha ? ` at ${Math.round(rd.alpha * 100)} percent` : ""}.
           {qs.length ? <> The q-value{qs.length > 1 ? "s" : ""} over the round: {qs.map(([k, v], i) => <span key={k}>{i ? "; " : ""}{label(k)} {fmtP(v)}</span>)}.</> : null}
+          {!qs.length && rd.q_not_held ? <> The q-value is not held: {rd.q_not_held}.</> : null}
           {rd.caveat ? <> {rd.caveat}</> : null}
         </p>
       ) : null}

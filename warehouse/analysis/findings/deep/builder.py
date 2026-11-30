@@ -36,8 +36,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FINDINGS = os.path.abspath(os.path.join(HERE, ".."))
 ROOT = os.path.abspath(os.path.join(FINDINGS, "..", "..", ".."))
 sys.path.insert(0, FINDINGS)
+sys.path.insert(0, HERE)
 import findings_common as common  # noqa: E402
 import hunt  # noqa: E402
+import whole_hunt  # noqa: E402  (chain 795: the statistics block, its claims counted over the whole hunt)
 
 VERSION = "1.0.0"                  # session 3001
 OUT = os.path.join(ROOT, "runs", "deep")
@@ -73,6 +75,8 @@ def sentence(P, words, c):
     s = P["subject"](words)
     text = (f"{s[0].upper()}{s[1:]} was {val(c['last'], P)} in {c['last_year']}, against {val(c['first'], P)} in {c['first_year']}, "
             f"{P.get('first_words', 'the first full year the ERW holds')}.")
+    if P.get("period"):                # chain 795: an hour of the day: the move round the clock, the shorter way between years
+        text += f" Round the clock that is {val(abs(c['change']), {**P, 'unit': 'hours'})} {'later' if c['change'] > 0 else 'earlier'}."
     # session 3015: a finding from a held table says so before its figure, and names the table (the chain file's rule)
     return f"{P['license_note']} {text}" if P.get("license_note") else text
 
@@ -96,11 +100,27 @@ def csv_text(P, region, words, series, c, tables):
     return "\n".join(lines) + "\n"
 
 
+# chain 795: an hour of the day wraps at midnight. Each full year's value becomes the one nearest the year before's (24.5 is
+# half past midnight), so a year moving from 23.5 to 0.5 moves by one hour.
+PY_LINE = 'full = [r["year"] for r in rows if r["full_year"] == "1"]\n'
+PY_CLOCK = ("# hours of the day on one line: each full year's is the one nearest the year before's (24.5 is half past midnight)\n"
+            "for a, b in zip(full, full[1:]):\n"
+            "    series[b] = (series[b][0] - {p} * ((0.5 - (series[a][0] - series[b][0]) / {p}) // 1), series[b][1])\n")
+DO_LINE = "list year value n_observations full_year, noobs\n"
+DO_CLOCK = ("* Hours of the day on one line: each full year's is the one nearest the year before's (24.5 is half past midnight).\n"
+            "sort full_year year\n"
+            "by full_year: replace value = value + {p} * ceil((value[_n - 1] - value) / {p} - 0.5) if _n > 1 & full_year == 1\n"
+            "sort year\n")
+
+
 def mirrors(P, region, c, csv_name, py_name):
     """The weekly hunt's Stata and Python mirrors of the claim, read from the draft's CSV, with this chain's name."""
     do = hunt.do_text(P, region, csv_name, c).replace("ERW weekly hunt, pattern", f"ERW findings hunt (chain {CHAIN}), candidate")
     py = hunt.PY_MIRROR.format(py_name=py_name, csv_name=csv_name, name=P["name"], region=region, n_floor=P["n_floor"], full_share=hunt.FULL_SHARE)
     py = py.replace("ERW weekly hunt: the Python mirror", f"ERW findings hunt (chain {CHAIN}): the Python mirror")
+    if P.get("period"):                # chain 795: the mirrors read the hours of the day on one line, as the tests do
+        py = py.replace(PY_LINE, PY_LINE + PY_CLOCK.format(p=P["period"]))
+        do = do.replace(DO_LINE, DO_LINE + DO_CLOCK.format(p=P["period"]))
     return do, py
 
 
@@ -146,6 +166,9 @@ def build(P, region, words, series, c, tables, out_dir, why, docs_root=None, did
     caption = "\n".join([fact, "", f"Checked five ways before it was drafted: {tests_words}", "", f"Limits: {P['limits']}", "", source_line,
                          "Computed by the Energy Research Warehouse (ERW). A draft: not reviewed."])
     card["hunt"]["caption"] = caption
+    if c.get("statistics"):  # chain 795: session 361's block, its claims counted over the whole hunt, beside the claim
+        card["statistics"] = c["statistics"]
+        card["footnote"] += whole_hunt.footnote(c["statistics"])
     rep = P["reproduce"](region)
     do_m, py_m = mirrors(P, region, c, files[0], files[2])
     texts = {files[0]: csv_text(P, region, words, series, c, tables), files[1]: do_m, files[2]: py_m,
@@ -283,12 +306,18 @@ def run(family, candidates, in_dir=None, dry_run=True, load=None, log=print, now
             else:
                 row.update({k: c[k] for k in ("first_year", "last_year", "first", "last", "change", "strength", "passed")})
                 row["tests"] = c["tests"]
+                row["p_trend"] = c.get("p_trend")     # chain 795: kept for the q-value over the whole hunt
                 if c["passed"]:
                     passing.append((P, region, words, series, c, tables, row))
                 else:
                     row["reason"] = "failed: " + "; ".join(t["name"] for t in c["tests"] if not t["passed"])
             results.append(row)
         log(f"  {P['name']}: {len(rows)} rows, {len({r['region'] for r in rows})} regions, {sum(1 for x in passing if x[0] is P)} pass")
+    # chain 795 (the Automated Analysis audit of 26 November, finding 6): the claims over the whole hunt, every family's own
+    # file with this run in the place of its own; not held while a family's file is not here, and the footnote says so
+    whole = whole_hunt.read(CHAIN, out_root or OUT, instead={family: results})
+    for P, region, words, series, c, tables, row in passing:
+        c["statistics"] = whole_hunt.block(whole, family, P["name"], region, c.get("p_trend"), c.get("shape"))
     # session 3004: a candidate may rank its passing regions by the size of the change (a MW or GWh measure) instead
     # of by strength, so that a large region's change is kept before a small region's steadier one
     # session 3005: and a candidate may put a region first by its name (rank_region: the United States before its states)
