@@ -1548,13 +1548,16 @@ async function main() {
       // outstanding to one decimal, position 11), the exact figure in the hover. Found by gate 18's run on the first real
       // company files: 110 cells failed on "1,459" against 1458800000
       const qm = /^pf\|equities\/series\/[^|]+\.json\|quarterly\/\d+\/(7|8|9|10|11)$/.exec(check);
+      // chain 795 (29 November 2026): a filed figure under one million dollars to the thousand, under 500 dollars to the dollar
+      const smallUsd = Number(raw) !== 0 && Math.abs(Number(raw)) < 1e6
+        ? { minimumFractionDigits: 3, maximumFractionDigits: Math.abs(Number(raw)) < 500 ? 6 : 3 } : { minimumFractionDigits: 0, maximumFractionDigits: 0 };
       const equitiesFiled = qm !== null && text === (Number(raw) / 1e6).toLocaleString("en-US", qm[1] === "11"
-        ? { minimumFractionDigits: 1, maximumFractionDigits: 1 } : { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+        ? { minimumFractionDigits: 1, maximumFractionDigits: 1 } : smallUsd);
       if (!pass && equitiesFiled && t !== undefined && t !== null && same) pass = true;
       // session 10414 (chain 720, part E): the table of every company writes the revenue of a company's newest filed
       // period in millions too, whole, from the list's own field (index.json, companies/<i>/newest_filed/revenue/v)
       const equitiesNewest = /^pf\|equities\/index\.json\|companies\/\d+\/newest_filed\/revenue\/v$/.test(check)
-        && text === (Number(raw) / 1e6).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+        && text === (Number(raw) / 1e6).toLocaleString("en-US", smallUsd);
       if (!pass && equitiesNewest && t !== undefined && t !== null && same) pass = true;
       // session 369 (todo 008): on an event page, the date the figure belongs to is named on its line; a series figure
       // is compared with the row of that date among its entity's rows (never another day's), an estimate of a day with

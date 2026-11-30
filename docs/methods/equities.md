@@ -139,3 +139,12 @@ A utility analyst setting Southern Company beside Duke Energy found Southern's s
 ## A joint filer is not a new registrant (27 November 2026, a reader's case of part F)
 
 The second rule of `fundamentals_why` named every company whose own XBRL facts start within two years "a new registrant". Three of the 23 are not: Consumers Energy (10-Qs and 10-Ks under its own SEC number since the period to 30 June 2010), Entergy Arkansas (since 30 September 2009) and Pacific Gas and Electric (since 30 June 2011) file jointly with their parents, and until lately their statements were tagged under the parent's number. The builder now reads each company's first 10-Q or 10-K marked XBRL from the SEC's bulk submissions file the connector keeps (no request; the connector's own rule, `own_filings`), and where that is older than two years the note says the company has filed since then and its own facts start lately. Where the bulk file is not on the machine the note names both possibilities. The 20 others keep the new-registrant note (ExxonMobil Holdings Corp, CIK 2115436, now holds the ticker XOM: Exxon Mobil Corporation's history under CIK 34088 is a predecessor's, not read).
+
+## Small filed figures (decided by chain 795 on 29 November 2026)
+
+The page writes a filed dollar figure in whole USD million. One under one million dollars is written to the thousand, from
+the exact dollars the files hold (Clean Energy Technologies' 371,936 dollars read "0" and reads "0.372"; CKX Lands' 314,073
+"0.314"), and one under 500 dollars to the dollar, so that no filed figure reads "0"; a filed zero is "0". The eight companies
+are the browser read's of 28 November, row EQ1. Shares keep one decimal of a million. `millions` in `site/lib/equities.ts`;
+the value check (`site/scripts/check-values.mjs`) holds the same rule. The download and the hover give the exact dollars, as
+before.
