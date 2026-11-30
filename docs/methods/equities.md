@@ -111,7 +111,9 @@ A parent's file, which holds the parent's consolidated figures, is never read fo
 (30 November 2026), are the filings of a subsidiary's own file that are the parent's: the SEC's files of Consumers Energy,
 Southern California Edison, Pacific Gas and Electric and Entergy Arkansas are named for the parent and hold the parent's
 joint filings, so the filings sent under another listed company's number are left out and no later filing is joined
-(until then the three utilities carried their parents' figures of 2026 as their own, the audit's finding 1). On 27 November: 30 filings
+(until then the three utilities carried their parents' figures of 2026 as their own, the audit's finding 1). A joint filing
+sent under the subsidiary's own number whose balance sheet counts other shares than its cover (Southern California Edison's
+of June 2014, with Edison International's) is left out the same way. On 27 November: 30 filings
 joined; twelve of the eighteen now reach September 2026 (NextEra, Duke, AEP, Exelon, FirstEnergy and others); Dominion,
 DTE, Entergy, PPL, Southern and GFUZ still stop at March 2026, because their later filings sit in a co-registrant's file
 under that co-registrant's own name. A header the SEC does not serve (404) and a filer with no company-facts file are kept

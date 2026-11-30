@@ -285,7 +285,18 @@ def parents_filings(cik, name, facts, listed):
     file names it. `listed`: the CIKs of the list."""
     if same_entity(facts.get("entityName", ""), name):
         return set()
-    return {a for a in accns_and_newest(facts)[0] if a and a[:10] != cik and a[:10] in listed}
+    out = {a for a in accns_and_newest(facts)[0] if a and a[:10] != cik and a[:10] in listed}
+    # a joint filing sent under the subsidiary's own number holds the parent's statements too (Southern California Edison's
+    # 10-Q of June 2014): its balance sheet counts the parent's shares, and its cover the subsidiary's. Where the two differ
+    # by more than 2 percent the statements are not this company's
+    def shares(ns, concept):
+        return ((((facts.get("facts") or {}).get(ns) or {}).get(concept) or {}).get("units") or {}).get("shares", [])
+    cover = {f.get("accn"): f["val"] for f in shares("dei", "EntityCommonStockSharesOutstanding") if f.get("val")}
+    newest = {}
+    for f in shares("us-gaap", "CommonStockSharesOutstanding"):
+        if f.get("val") and f.get("end", "") >= newest.get(f.get("accn"), ("", 0))[0]:
+            newest[f.get("accn")] = (f.get("end", ""), f["val"])
+    return out | {a for a, (_, v) in newest.items() if a in cover and abs(v / cover[a] - 1) > 0.02}
 
 
 def directory_ids():
