@@ -8,7 +8,7 @@ Samuel's changes for this window (29 November 2026, pasted to it):
 - It writes no warehouse table, takes no data lock and makes no site build tonight. It does not land; its rows go in docs/state/landing_request_oldlaptop.md.
 - Evidence for part B: an outside review of 29 November (ChatGPT, read only, of the public repository) raised on its own two points the audits hold: the forecast's method is chosen on the window it is scored on (the forecast audit's finding 4), and the battery's NPV leaves out tax, depreciation and the credit (the battery audit's finding 8). Weighed as a hostile expert's view under step 4 of the order.
 
-- Part B: the open rulings split into seven batches; for each, one agent argues the switch and one the keep (session 12001, running); the congestion branch `wip/c795-congestion` built and its 15 test files pass. started, 12001
+- Part B: the open rulings split into seven batches, argued by fourteen agents (one for the switch, one for the keep, each batch; `runs/c795/args` in this folder), every ruling decided in draft (session 12001, 01:00 UTC); the branches, one a tool, being built (session 12002). started, 12001
 - Part D: `docs/reviews/README.md`, the standing form of a review. done, 12000
 - Part A: the menu, `wip/ready-nav-menu` `5f6eb147c` (ten pages placed under plain nouns, `site/lib/release.ts` untouched, 638 tests pass), landing row 162 requested. done, 12000
 - The start: the folder was clean at origin/main `011877479`, nothing stray to save; file 795 moved to queue/done by hand (`f9de59c9c`); resume file 796; freeze: none (no REVIEW_FREEZE file); drive C 53 GB free. The precheck was not run: from a worktree its daily cap check fails and it writes an idle row, and the main folder is the first window's. done, 12000
