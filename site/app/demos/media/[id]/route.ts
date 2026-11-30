@@ -1,16 +1,14 @@
 // Session 11803 (chain 790, part E): a demo's recording, for the pages under /demos. Its address has no file extension, so the
 // release gate's curtain (proxy.ts) answers for it as for its page: a visitor is not given it while /demos is in review.
 // A range of bytes is answered as one (a phone asks for the first two bytes, then for the rest).
-import fs from "node:fs";
-import { demoFile } from "@/lib/demos";
+import { demoBytes } from "@/lib/demos";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
 export async function GET(req: Request, { params }: { params: Promise<{ id: string }> }) {
-  const f = demoFile((await params).id);
-  if (!f) return new Response("Not found", { status: 404 });
-  const all = fs.readFileSync(f);
+  const all = demoBytes((await params).id);
+  if (!all) return new Response("Not found", { status: 404 });
   const headers: Record<string, string> = { "Content-Type": "video/mp4", "Accept-Ranges": "bytes", "Cache-Control": "private, max-age=3600", "X-Robots-Tag": "noindex" };
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get("range") ?? "");
   if (!m || (m[1] === "" && m[2] === "")) return new Response(new Uint8Array(all), { headers: { ...headers, "Content-Length": String(all.length) } });

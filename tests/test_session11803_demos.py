@@ -16,8 +16,8 @@ def src(*parts):
 
 class Demos(unittest.TestCase):
     def test_in_review_and_in_no_menu(self):
-        self.assertIn('"/demos": "review"', src("site", "lib", "release.ts"))
-        self.assertNotRegex(src("site", "lib", "release.ts"), r'"/demos[^"]*": "live"')
+        # a path with no entry is in review (site/lib/release.ts); tests/test_session469.py holds that file as main has it
+        self.assertNotIn('"/demos', src("site", "lib", "release.ts"))
         self.assertNotIn('"/demos', src("site", "lib", "pages.ts"))
 
     def test_a_recording_is_behind_the_curtain(self):
@@ -32,9 +32,9 @@ class Demos(unittest.TestCase):
         self.assertEqual(re.findall(r'\{ id: "([a-z]+)", title: ', lib), ["battery", "network", "datacenter"])
         for href in ("/cost-of-power/battery", "/network", "/cost-of-power"):
             self.assertIn(f'href: "{href}"', lib)
-        video = src("site", "app", "demos", "DemoVideo.tsx")
-        self.assertIn("autoplay muted loop playsinline", video)
-        self.assertIn("Not recorded yet.", video)
+        self.assertIn("autoPlay muted loop playsInline", src("site", "app", "demos", "Film.tsx"))
+        self.assertIn("v.muted = true;", src("site", "app", "demos", "Film.tsx"))
+        self.assertIn("Not recorded yet.", src("site", "app", "demos", "DemoVideo.tsx"))
 
     def test_a_recording_held_is_small_enough_to_be_served_and_dated(self):
         d = os.path.join(ROOT, "site", "data", "demos")
