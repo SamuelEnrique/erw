@@ -48,6 +48,8 @@ export type Params = {
 export type IncomeState = {
   name: string; none?: boolean; brackets: { over_usd: number; rate: number }[];
   standard_deduction_single: number | null; personal_exemption_single: number | null; personal_credit_single: number | null;
+  /** words for the income tax row's hover, where the state's figure is not the table's (Arizona) */
+  tip?: string;
 };
 export type PropertyRule = {
   id: string; technologies: TechKey[]; kind: "capacity" | "production" | "valuation" | "exempt_years" | "capacity_option" | "own_exempt" | "note";

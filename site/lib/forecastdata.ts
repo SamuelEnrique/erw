@@ -36,7 +36,7 @@ export function params(): Params {
     states: Object.fromEntries(Object.entries(v.states).map(([s, x]) => [s, { cost_usd_per_mw: x.cost_usd_per_mw }])) }]));
   const inc = income.states as unknown as Params["income"]["states"];
   const slimInc = Object.fromEntries(Object.entries(inc).map(([s, v]) => [s, { name: v.name, none: v.none, brackets: v.brackets.map((b) => ({ over_usd: b.over_usd, rate: b.rate })),
-    standard_deduction_single: v.standard_deduction_single, personal_exemption_single: v.personal_exemption_single, personal_credit_single: v.personal_credit_single }]));
+    standard_deduction_single: v.standard_deduction_single, personal_exemption_single: v.personal_exemption_single, personal_credit_single: v.personal_credit_single, tip: v.tip }]));
   const prop = property.states as unknown as Params["property"]["states"];
   const slimProp = Object.fromEntries(Object.entries(prop).map(([s, v]) => [s, { name: v.name, rules: v.rules.map((r) => ({
     id: r.id, technologies: r.technologies, kind: r.kind, usd_per_mw_year: r.usd_per_mw_year, usd_per_mwh: r.usd_per_mwh, min_mw: r.min_mw,
