@@ -188,6 +188,18 @@ save("ahead.json", ahead);
   check(every.includes("a made-up reason") && !every.includes(`rows/${at - 1}/`) && count(every, /<tbody/g) === 1, "Every place's peak: a score not held says the file's reason, and the backtest's row is not drawn");
   check(/data-fc-all-peak-blank="|No score of the day&#x27;s peak over the last two years is in the score file for this place/.test(every), "Every place's peak: a place with no score of it is a row that says so");
   check(!/outperform|undefined|NaN/.test(text(every)) && !every.includes(dash), "Every place's peak: its words");
+  // the method chosen day by day (chain 795, lib/predict.ts Chosen): the words follow the files' chosen_rule, and a file
+  // without it reads as it did
+  check(every.includes("the method whose peaks missed least in those days") && !every.includes("over the two years before it"), "a score file without chosen_rule: the peak's words are the earlier rule's");
+  const before = draw(FIX, { a: "region-tex" }), NOW = "for the day forecast now (each past day&#x27;s method was chosen before it";
+  check(!before.includes(NOW), "a place file without chosen_rule: the method's words are as they were");
+  const texFile = load("region-tex.json");
+  save("scores.json", { ...scores, rows, chosen_rule: P.WALK_FORWARD });
+  save("region-tex.json", { ...texFile, series: { ...texFile.series, demand: { ...texFile.series.demand, chosen_rule: P.WALK_FORWARD, method_runs_columns: ["first_day", "last_day", "method", "by"], method_runs: [["2019-07-01", "2026-11-25", "regression", "rule"]] } } });
+  const after = draw(FIX, { a: "region-tex" }), everyAfter = between(after, "data-fc-all-peak=", 'id="downloads"');
+  check(everyAfter.includes("each day by the method whose peaks missed least over the two years before it") && !everyAfter.includes("missed least in those days"), "a score file with chosen_rule: the peak's words are the walk's");
+  check(after.includes(NOW) && !/undefined|NaN/.test(text(after)) && P.rowsCsv(load("region-tex.json"), "u").includes("for the day forecast now"), "a place file with chosen_rule: the method is named for the day forecast now, on the page and in the download");
+  save("region-tex.json", texFile);
   save("scores.json", scores);
 }
 

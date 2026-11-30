@@ -31,7 +31,7 @@ HUB_DEMAND = {"ercot-houston": "ba-erco", "ercot-south": "ba-erco", "ercot-west"
 WHAT = ("the ERW forecast of the day-ahead price at more hubs of the three public grids (method note predict_price.md "
         "section 10): the same methods, hour of making, choice, band and scores as the place files' price series, each "
         "hub read with its grid's demand")
-WORDS = {"erw": "the ERW method the rule chose for the hub: the lowest mean absolute error of yesterday, week_ago and the regression over the last two years of the backtest",
+WORDS = {"erw": "the ERW method the rule chose for the hub: for each day, the lowest mean absolute error of yesterday, week_ago and the regression over the two years that end the day before it",
          "yesterday": "the hub's day-ahead price at the same local hour of the day before the target day (published before the forecast is made)",
          "week_ago": "the hub's day-ahead price at the same local hour seven days before the target day",
          "regression": "the least-squares regression of predict_price.md section 3, one a local hour, refit for every target day on the 730 days before it"}
@@ -80,14 +80,14 @@ def main(argv=None):
         rows += q["rows"]
         qs[q["place"]] = q
         new += lg
-        print(f"  {hub} ({rtm.MORE_HUBS[hub]}): method {q['choice']} (MAE last two years {q['maes']}); target {run.day_str(q['target'])}", flush=True)
+        print(f"  {hub} ({rtm.MORE_HUBS[hub]}): method {q['choice']} (MAE over the two years before it {q['maes']}); target {run.day_str(q['target'])}", flush=True)
     added = 0 if a.no_ledger else run.append_ledger(a.site_dir, new, "price_hubs")
     if added:
         ledger = run.read_ledger(a.site_dir, "price_hubs")
     doc = dict(run.head(built), what=WHAT, method_note=NOTE + ", section 10",
                made_rule=f"made at {price.PRICE_MADE_HOUR}:00 UTC the day before the target local day, before any grid publishes its day-ahead prices for the day, as in the place files",
                methods=[{"id": m, "what": w} for m, w in WORDS.items()],
-               cuts=run.PRICE_CUT_WORDS, hubs=hubs, rows_columns=run.score.COLUMNS, rows=rows)
+               cuts=run.PRICE_CUT_WORDS, chosen_rule=run.score.CHOSEN_RULE, hubs=hubs, rows_columns=run.score.COLUMNS, rows=rows)
     size = run.write_json(os.path.join(a.site_dir, "price_hubs.json"), doc)
     bt = run.write_price_table(a.out_dir, qs, built, "predict_price_hubs_backtest.csv")
     print(f"{run.now_utc()} wrote price_hubs.json ({len(hubs)} hubs, {len(rows)} score rows, {size:,} bytes), {bt}; ledger: {added} rows added", flush=True)

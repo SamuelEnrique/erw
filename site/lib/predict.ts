@@ -27,7 +27,17 @@ export type IndexPlace = { place: string; name: string; kind: "region" | "ba"; e
 export type PredictIndex = {
   example?: boolean; contract?: string; built: string | null; tier?: string; label?: string; method_notes?: Record<string, string>;
   made_rule: string | null; band_rule: string | null; choice_rule: string | null; places: IndexPlace[];
-};
+} & Chosen;
+/** Chain 795 (29 November 2026): how each day's method was chosen, in a file rebuilt since then: `chosen_rule` names the
+ *  rule (WALK_FORWARD: each day's method is the one with the lowest error over the two years that end the day before it)
+ *  and `method_runs` gives the method of each scored day, as runs of days. Absent in a file built before: there one
+ *  method is chosen on the last two years and used for every day. */
+export type Chosen = { chosen_rule?: string | null; chosen_rule_words?: string | null; method_runs_columns?: string[]; method_runs?: Cell[][] | null };
+export const WALK_FORWARD = "walk_forward_730";
+export const walkForward = (x: Chosen | null | undefined): boolean => x?.chosen_rule === WALK_FORWARD;
+/** What follows a method's name in a hover or a download's header: in a file whose methods are chosen day by day the
+ *  name is the day forecast's alone, and the words say so; in a file built before they are nothing. */
+export const methodDayWords = (x: Chosen | null | undefined): string => (walkForward(x) ? " for the day forecast now (each past day's method was chosen before it, from the two years that end the day before)" : "");
 export type Scored = Record<string, number | null>;
 export type SummaryPart = { first_day: string | null; last_day: string | null; hours: number | null; mae: Scored; mape: Scored };
 export type PlaceSeries = IndexSeries & {
@@ -52,7 +62,7 @@ export type PlaceSeries = IndexSeries & {
   // day, so that the forecast drawn is the one first made for it
   operator_filing?: OperatorFiling | null; with_weather_forecast?: WeatherForecast | null; net_demand?: NetDemand | null; band_coverage?: BandCoverage | null;
   tomorrow_from?: string | null;
-};
+} & Chosen;
 /** Session 10406 (chain 720, part E): the separate line "with the weather known" (the contract's change of session
  *  10601): the regression with the region's observed temperature of the target day itself added. It reads the day's
  *  own weather, so it is not a forecast, is never the ERW forecast, and is in no chart of one; a page that shows it
@@ -73,7 +83,7 @@ export type Peak = {
   what?: string;
   tomorrow?: { local_hour: number; ts_utc: string; erw: number | null; lo: number | null; hi: number | null } | null;
   last_2_years?: PeakSpan | null; backtest?: PeakSpan | null;
-};
+} & Chosen;
 export type PlaceFile = {
   example?: boolean; contract?: string; built: string | null; tier?: string; label?: string;
   place: string; name: string; kind: "region" | "ba"; eia930: string; time: string; tables: string[];
@@ -87,7 +97,7 @@ export type ScoresFile = {
   /** session 10411 (the contract's line of session 10603): the words of the cuts of the price rows, whose `top10` is
    *  the ten days with the highest price hour and whose `spike` is the price's own; `cuts` names them by demand */
   cuts_price?: Record<string, string> | null;
-};
+} & Chosen;
 
 // ---- What a reader is shown, and what is blank ----------------------------------------------------------------------
 
@@ -320,7 +330,8 @@ export function scoresByPlace(scores: ScoresFile | null, series: string, cut: st
   return out.size ? out : null;
 }
 /** The cuts that are one row each (or one row an event), in the order the page lists them under the month and hour
- *  tables. `last_2_years` came with the contract's change of 26 November: the 730 days a place's method is chosen on. */
+ *  tables. `last_2_years` came with the contract's change of 26 November: the last 730 days of the backtest (until chain 795 the
+ *  days a place's method was chosen on). */
 export const OTHER_CUTS = ["all", "last_2_years", "operator_sound", "operator_sound_last_2_years", "top10", "spike", "event"] as const;
 export const CUT_WORDS: Record<string, string> = {
   all: "Every hour scored", last_2_years: "The last two years", top10: "The ten highest-demand days", spike: "Price spikes (hours above the grid's 99th percentile)",
@@ -420,7 +431,7 @@ export function rowsCsv(file: PlaceFile, url: string): string {
   for (const k of SERIES) {
     const s = file.series?.[k];
     if (!isShown(file, s)) { head.push(`# ${k}: no line. ${blankWhy(s, file.example === true)}`); continue; }
-    head.push(`# ${k}: ${s.unit}; made ${s.made_utc ?? "not said"}; method ${s.method ?? "not said"}; band: ${s.band ?? "not said"}${k === "price" && s.hub ? `; hub ${s.hub}, ${s.market ?? ""}` : ""}`);
+    head.push(`# ${k}: ${s.unit}; made ${s.made_utc ?? "not said"}; method ${s.method ?? "not said"}${methodDayWords(s)}; band: ${s.band ?? "not said"}${k === "price" && s.hub ? `; hub ${s.hub}, ${s.market ?? ""}` : ""}`);
     for (const h of tomorrowOf(s)) rows.push([file.place, k, s.unit, "tomorrow", h.ts, s.target_day, h.hour, s.made_utc, "live", h.erw, h.lo, h.hi, h.operator, null, null, null]);
     for (const h of historyOf(s)) rows.push([file.place, k, s.unit, "history", h.ts, h.day, h.hour, h.made, h.kind, h.erw, h.lo, h.hi, h.operator, h.actual, h.yesterday, h.week_ago]);
   }

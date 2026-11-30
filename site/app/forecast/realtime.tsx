@@ -18,7 +18,7 @@ import { SiteLink } from "@/components/SiteLink";
 import { CategoryChart, type CatSeries } from "@/components/svgchart";
 import { ChartFrame, HeadlineNumber, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { pfKey } from "@/lib/pagefile";
-import { LABEL, METRIC_WORDS, dayWords, eventHref, hourWords, isShown, localWords, methodShort, methodWords, metricUnit, monthWords, orderedKeys, placeWords, scoreWords, shortHeld, utcWords, valueWords, type Cell, type Metric, type ScoresFile, type SummaryPart } from "@/lib/predict";
+import { LABEL, METRIC_WORDS, dayWords, eventHref, hourWords, isShown, localWords, methodShort, methodWords, metricUnit, monthWords, orderedKeys, placeWords, scoreWords, shortHeld, utcWords, valueWords, methodDayWords, type Cell, type Chosen, type Metric, type ScoresFile, type SummaryPart } from "@/lib/predict";
 import {
   HUB_METHODS, HUB_SPANS, LINE_METHOD_SHORT, LINE_METHOD_WORDS, PRICE_CUT_WORDS, RT_LABEL, RT_METHODS, RT_SPANS, gridOfHub, lineDays, lineDefaultDay, lineHours, lineScores, moreHubs, priceHubOf, rtHubOf, shareWords, wordsOfMethod,
   type BandCoverage, type LineHour, type LineScore, type LongBacktest, type MethodWords, type PriceHubsFile, type RtPriceFile,
@@ -59,7 +59,7 @@ type HubShape = {
   tomorrow_columns?: string[]; tomorrow?: Cell[][] | null; tomorrow_held?: string | null;
   history_columns?: string[]; history?: Cell[][] | null; summary?: Record<string, SummaryPart | null | undefined> | null;
   long_backtest?: LongBacktest | null;
-};
+} & Chosen;
 /** `rt`: the real-time price, beside the hub's day-ahead price. `dah`: the day-ahead price at one more hub. The word is
  *  also the block's mark in the page's data attributes. */
 type Market = "rt" | "dah";
@@ -89,7 +89,7 @@ function PriceBlock({ market, k, title, h, file, hi, rowsColumns, rows, rowsPlac
   const key = (...rest: (string | number)[]) => pfKey(file, ["hubs", hi, ...rest]);
   const mu = metricUnit(metric, UNIT);
   const otherWords = M.other ? `${M.otherName}: ${wordsOfMethod(methods, M.other) || "the hub's day-ahead price for the hour, the market's own forecast of the real-time price"}. ` : "";
-  const made = `${LABEL}: a model's output (tier derived), not a published figure${h.made_utc ? `; made ${localWords(h.made_utc, tz)} (${utcWords(h.made_utc)})` : ""}; method: ${lineWords(h.method ?? "not said")}. ${madeRule ? `The rule: ${madeRule}. ` : ""}${otherWords}Method note ${methodNote ?? "docs/methods/predict_price.md"}; site/data/${file}.`;
+  const made = `${LABEL}: a model's output (tier derived), not a published figure${h.made_utc ? `; made ${localWords(h.made_utc, tz)} (${utcWords(h.made_utc)})` : ""}; method: ${lineWords(h.method ?? "not said")}${methodDayWords(h)}. ${madeRule ? `The rule: ${madeRule}. ` : ""}${otherWords}Method note ${methodNote ?? "docs/methods/predict_price.md"}; site/data/${file}.`;
   const tomorrow = lineHours(h.tomorrow_columns, h.tomorrow, M.other ?? "operator");
   const tcol = (n: string) => (h.tomorrow_columns ?? []).indexOf(n);
   const fig = (x: LineHour, c: string, v: number, name: string, what: string) => <Num check={key("tomorrow", x.i, tcol(c))} raw={v} source={`${what} ${made}`}><span data-n={`fc|${k}|${market}|${name}`}>{valueWords(v, UNIT)}</span></Num>;

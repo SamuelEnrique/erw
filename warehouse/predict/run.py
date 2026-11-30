@@ -60,7 +60,7 @@ CORE_PLACES = [f"region-{r.lower()}" for r in data.REGIONS] + [f"ba-{b.lower()}"
 PLACES = CORE_PLACES + [f"ba-{b.lower()}" for b in MORE_BAS]
 SCORED = ["erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"]
 METHOD_WORDS = {
-    "erw": "the method chosen for the place by the rule of the method note (the lowest mean absolute error of the ERW's methods over the last two years of the backtest)",
+    "erw": "the method chosen for the place by the rule of the method note (for each day, the lowest mean absolute error of the ERW's methods over the two years that end the day before it)",
     "operator": "the operator's own day-ahead demand forecast, as filed on Form EIA-930 (eia930_forecast_error_hourly, the screened hours left out); for the price none is published, and its rows are held",
     "yesterday": "the same local hour of the latest whole day held when the forecast is made (two days before the target day, for the day-ahead forecast)",
     "week_ago": "the same local hour seven days before the target day",
@@ -309,23 +309,21 @@ def demand_place(place, dem, op, ref, made, evs, wx=None, wxf=None):
         res["lo"]["with_weather_known"], res["hi"]["with_weather_known"] = demand.band(res["M"], pw, 2)
         wk = region
     hr = demand.hourly(res, o)
-    choice, maes = score.choose(hr, demand.METHODS, extra=["operator"])
-    for suf in ("", "_lo", "_hi"):
-        hr["erw" + suf] = hr[choice + suf]
+    # the place's next local day after the hour of the run; its method, and each past day's, by the walk-forward rule
+    target = (pd.Timestamp(made).tz_convert(tz).tz_localize(None).normalize() + pd.Timedelta(days=1))
+    choice, maes, walk = score.choose_walk(hr, demand.METHODS, res["h"], target, extra=["operator"])
     hr["made_utc"] = pd.to_datetime(hr["day"] - pd.Timedelta(days=1)).dt.tz_localize("UTC") + pd.Timedelta(hours=DEMAND_MADE_HOUR)
     # part F: the operator's filing checked against the demand it forecasts (method note section 18); judges the
     # comparator only, never the choice above
     filing = score.filing_check(hr) if o is not None else None
     rows = score.rows(place, "demand", hr, SCORED, evs, sound=score.sound_months(filing) if filing else None)
     pk = score.peaks(hr, SCORED)
-    # the peak's own choice, by the same rule on the peak's error (part F: "scored the same way"): the candidate whose
-    # day peaks missed least over the last two years; "erw" in the peak's record is that method's peak
-    peak_choice = choice
+    # the peak's own choice, by the same rule on the peak's error (part F: "scored the same way"): for each day, the
+    # candidate whose day peaks missed least over the two years that end the day before it; "erw" in the peak's record
+    # is each day's own method's peak
+    peak_choice, peak_walk = score.choose_walk_peak(hr, pk, demand.METHODS, res["h"], target, walk, extra=["operator"])
     if len(pk):
-        pm = score.peak_summary(pk, demand.METHODS, days=score.CHOICE_DAYS)["methods"]
-        peak_choice = min((v["mae"], m) for m, v in pm.items() if v)[1]
-        pk["erw"] = pk[peak_choice]
-        pk["erw_hour"] = pk[peak_choice + "_hour"]
+        score.take_peak(pk, peak_walk, demand.METHODS)
     rows += peak_rows(place, pk)
     weather = None
     if wk is not None:
@@ -342,7 +340,6 @@ def demand_place(place, dem, op, ref, made, evs, wx=None, wxf=None):
     # tomorrow: the place's next local day after the hour of the run
     frame = res["frame"]
     last = demand.last_whole_day(frame, tz)
-    target = (pd.Timestamp(made).tz_convert(tz).tz_localize(None).normalize() + pd.Timedelta(days=1))
     wfl = None
     if wxf is not None and place in wxmod.PLACE_AIRPORT:
         wfl, wrows = weather_forecast_line(place, res, hr, tz, wxf, target)
@@ -377,7 +374,7 @@ def demand_place(place, dem, op, ref, made, evs, wx=None, wxf=None):
         tm_held = f"no data: the last whole day held ({day_str(last)}) is {h} days before the target day; the forecast reads at most 7"
     return {"place": place, "tz": tz, "hr": hr, "choice": choice, "maes": maes, "rows": rows, "tomorrow": tm, "tomorrow_held": tm_held,
             "target": target, "h": h, "inputs_through": inputs_through, "last_whole_day": last, "res": res, "peaks": pk, "weather": weather, "peak_choice": peak_choice,
-            "filing": filing, "weather_forecast": wfl}
+            "filing": filing, "weather_forecast": wfl, "walk": walk, "peak_walk": peak_walk}
 
 
 def history_rows(p, ledger, nd=None):
@@ -450,6 +447,7 @@ def demand_series(p, made, ledger):
          "summary": {"last_30_days": score.summary(hr, ["erw", "operator", "yesterday", "week_ago"], days=30, also=SCORED),
                      "backtest": score.summary(hr, ["erw", "operator", "yesterday", "week_ago"], also=SCORED)},
          "method_mae_last_2_years": {m: num(v, 2) for m, v in p["maes"].items()}}
+    s.update(walk_fields(p))
     if made_first is not None:
         s["made_utc"] = made_first
         s["fit_day"] = str(made_first)[:10]   # session 11402: the making's day, not the build's
@@ -464,8 +462,12 @@ def demand_series(p, made, ledger):
         s["tomorrow_held"] = None
     # part F: the day's peak, tomorrow's and the record of past ones
     pk = p.get("peaks")
-    peak = {"what": "the day's highest hourly demand and its local hour; a method's peak is the highest of its own hourly forecasts for the day, and the hour of it; erw is the method chosen for the peak (method), the candidate whose day peaks missed least over the last two years",
+    peak = {"what": "the day's highest hourly demand and its local hour; a method's peak is the highest of its own hourly forecasts for the day, and the hour of it; erw is the method chosen for the peak, day by day: the candidate whose day peaks missed least over the two years that end the day before (method: the one for the day forecast now)",
             "method": p.get("peak_choice", p["choice"]), "tomorrow": None, "last_2_years": None, "backtest": None}
+    if p.get("peak_walk") is not None and pk is not None and len(pk):
+        peak["chosen_rule"] = score.CHOSEN_RULE
+        peak["method_runs_columns"] = score.RUNS_COLUMNS
+        peak["method_runs"] = score.method_runs(p["peak_walk"], pk["day"])
     if tm is not None and len(tm):
         # session 10000 (done-line request 577): tomorrow drawn from the ledger holds the ledger's method only, so its
         # peak is that making's highest hour, and says so
@@ -485,6 +487,15 @@ def demand_series(p, made, ledger):
     s["operator_filing"] = operator_filing(p)
     s["with_weather_forecast"] = p.get("weather_forecast")
     return s
+
+
+def walk_fields(p):
+    """The fields that say how each day's method was chosen (chain 795; optional in the contract): the rule's name and
+    words, and each scored day's method as runs of days. Absent for a forecast not chosen by the walk."""
+    if p.get("walk") is None:
+        return {}
+    return {"chosen_rule": score.CHOSEN_RULE, "chosen_rule_words": score.CHOICE_WORDS, "method_runs_columns": score.RUNS_COLUMNS,
+            "method_runs": score.method_runs(p["walk"], p["hr"]["day"])}
 
 
 def operator_filing(p):
@@ -524,7 +535,7 @@ FILING_WHAT = ("the operator's day-ahead forecast as filed on Form EIA-930, set 
 PRICE_SCORED = ["erw", "yesterday", "week_ago", "regression"]
 # session 10603 (data request 12 of chain 720): the cuts' words for the price rows, whose top10 and spike are the price's
 # own (scores.json's cuts name top10 by demand)
-PRICE_CUT_WORDS = {"all": "every hour of the backtest held by every method", "last_2_years": "the last 730 days of the backtest (the days the method is chosen on)",
+PRICE_CUT_WORDS = {"all": "every hour of the backtest held by every method", "last_2_years": "the last 730 days of the backtest",
                    "month": "key YYYY-MM", "hour": "key 0 to 23, the place's clock, over the last two years",
                    "top10": "the ten days of the backtest with the highest hourly price (by the day's highest hour)",
                    "event": "key: the event's address on /events",
@@ -539,9 +550,8 @@ def price_place(place, grid, pp, dem, ref, gas, made, evs):
         warnings.simplefilter("ignore", RuntimeWarning)
         res = price.place_forecasts(s, tz, dem[place], tz, gas, hp=1, hd=3)
     hr = demand.hourly(res)
-    choice, maes = score.choose(hr, price.METHODS)
-    for suf in ("", "_lo", "_hi"):
-        hr["erw" + suf] = hr[choice + suf]
+    target = pd.Timestamp(made).tz_convert(tz).tz_localize(None).normalize() + pd.Timedelta(days=1)
+    choice, maes, walk = score.choose_walk(hr, price.METHODS, 1, target)   # made with the prices of the day before (hp=1)
     hr["made_utc"] = pd.to_datetime(hr["day"] - pd.Timedelta(days=1)).dt.tz_localize("UTC") + pd.Timedelta(hours=price.PRICE_MADE_HOUR)
     rows = score.rows(place, "price", hr, PRICE_SCORED, evs, mape_floor=price.MAPE_FLOOR, spike_q=price.SPIKE_Q)
     rows += [[place, "price", "operator", "all", "", None, None, None, "not published: no operator publishes a forecast of its day-ahead price"]]
@@ -549,7 +559,6 @@ def price_place(place, grid, pp, dem, ref, gas, made, evs):
     last_p = demand.last_whole_day(frame, tz)
     dframe = demand.local_frame(dem[place], tz)
     last_d = demand.last_whole_day(dframe, tz)
-    target = pd.Timestamp(made).tz_convert(tz).tz_localize(None).normalize() + pd.Timedelta(days=1)
     hp, hd = int((target - last_p).days), int((target - last_d).days)
     tm, tm_held = None, None
     if 1 <= hp <= 7 and 1 <= hd <= 7:
@@ -563,7 +572,8 @@ def price_place(place, grid, pp, dem, ref, gas, made, evs):
     else:
         tm_held = f"no data: the last whole day of prices held ({day_str(last_p)}) or of demand ({day_str(last_d)}) is more than 7 days before the target day"
     return {"place": place, "series": "price", "grid": grid, "tz": tz, "hr": hr, "choice": choice, "maes": maes, "rows": rows, "tomorrow": tm,
-            "tomorrow_held": tm_held, "target": target, "h": hp, "hd": hd, "inputs_through": frame.loc[frame["day"] <= last_p, "ts"].max()}
+            "tomorrow_held": tm_held, "target": target, "h": hp, "hd": hd, "inputs_through": frame.loc[frame["day"] <= last_p, "ts"].max(),
+            "walk": walk}
 
 
 def price_shown(p, made, ledger):
@@ -587,6 +597,7 @@ def price_shown(p, made, ledger):
          "history_columns": ["ts_utc", "local_day", "local_hour", "made_utc", "kind", "erw", "lo", "hi", "operator", "actual", "yesterday", "week_ago"],
          "history": history_rows(p, ledger), "summary": summ,
          "method_mae_last_2_years": {m: num(v, 2) for m, v in p["maes"].items()}}
+    s.update(walk_fields(p))
     if made_first is not None:
         s["made_utc"] = made_first
         s["fit_day"] = str(made_first)[:10]   # session 11402: the making's day, not the build's
@@ -722,7 +733,7 @@ def main(argv=None):
                 new_ledger.append({"series": "demand", "place": place, "target_day": day_str(p["target"]), "ts_utc": iso(r["ts"]),
                                    "local_hour": int(r["hour"]), "made_utc": iso(made), "inputs_through_utc": iso(p["inputs_through"]),
                                    "horizon_days": p["h"], "method": c, "erw": num(r[c]), "lo": num(r[c + "_lo"]), "hi": num(r[c + "_hi"])})
-        print(f"  {place}: method {p['choice']} (MAE last two years {p['maes']}); target {day_str(p['target'])}, horizon {p['h']} days", flush=True)
+        print(f"  {place}: method {p['choice']} (MAE over the two years before it {p['maes']}); target {day_str(p['target'])}, horizon {p['h']} days", flush=True)
     # the price, for the places whose grid's hub prices are public and current (part E)
     pp = data.price_panel()
     gas = data.gas_series()
@@ -742,7 +753,7 @@ def main(argv=None):
                 new_price_ledger.append({"series": "price", "place": place, "target_day": day_str(q["target"]), "ts_utc": iso(r["ts"]),
                                          "local_hour": int(r["hour"]), "made_utc": iso(made), "inputs_through_utc": iso(q["inputs_through"]),
                                          "horizon_days": q["h"], "method": c, "erw": num(r[c], 2), "lo": num(r[c + "_lo"], 2), "hi": num(r[c + "_hi"], 2)})
-        print(f"  {place} price ({data.HUBS[q['grid']]}): method {q['choice']} (MAE last two years {q['maes']}); target {day_str(q['target'])}, horizons {q['h']} and {q['hd']} days", flush=True)
+        print(f"  {place} price ({data.HUBS[q['grid']]}): method {q['choice']} (MAE over the two years before it {q['maes']}); target {day_str(q['target'])}, horizons {q['h']} and {q['hd']} days", flush=True)
     added = 0 if a.no_ledger else append_ledger(a.site_dir, new_ledger)
     added_p = 0 if a.no_ledger else append_ledger(a.site_dir, new_price_ledger, "price")
     ledger = read_ledger(a.site_dir)
@@ -777,7 +788,8 @@ def main(argv=None):
     idx = dict(head(built), method_notes=NOTES,
                made_rule=f"The demand forecast for a place's day is made at {DEMAND_MADE_HOUR}:00 UTC the day before, from the demand the warehouse holds then (through 23:00 local two days before the day); the day-ahead price forecast is scored as made at {price.PRICE_MADE_HOUR}:00 UTC the day before, before any grid publishes its day-ahead prices for the day, from the prices of the day before (published two days before) and the demand through three days before. The daily run makes the live price forecast later, at about 19:00 UTC, when ERCOT has usually published its day-ahead prices for the day (the forecast does not read them) and the demand through two days before is held, which the live forecast reads (demand_horizon_days in each file); each file gives the hour it was made and the last hour it read.",
                band_rule="The band is the 10th and 90th percentile of the method's own past errors at the same local hour, over the last 365 days held: about eight hours in ten have fallen inside it, and each file prints the share that did.",
-               choice_rule="For each place, the ERW's method with the lowest mean absolute error over the last two years of the walk-forward backtest, on the hours where every method and the operator's forecast are held.",
+               choice_rule="Each day's method is chosen before that day, place by place: " + score.CHOICE_WORDS + ". The hours counted are those where every method is held and, from the first day it is held, the operator's forecast. The day's peak is chosen the same way on the error of its size (with too few days, the hourly forecast's method). So no day is scored by a method chosen on it.",
+               chosen_rule=score.CHOSEN_RULE,
                places=index_places)
     write_json(os.path.join(a.site_dir, "index.json"), idx)
     span_first = min(r["hr"]["day"].min() for r in results)
@@ -795,11 +807,11 @@ def main(argv=None):
                           "with_operator": "net demand: the hours where the operator's demand, wind and solar forecasts are all held"},
               metrics={"mae": "mean absolute error, in the series' unit", "mape": "mean absolute percent error, in percent"},
               mape_rule="Demand: every hour scored (demand is always above zero). Price: only hours whose actual price is at least 5 USD/MWh in size; a percent of a price near zero means nothing, and the cell is null when no hour qualifies.",
-              cuts={"all": "every hour of the backtest held by every method", "last_2_years": "the last 730 days of the backtest (the days the method is chosen on)",
+              cuts={"all": "every hour of the backtest held by every method", "last_2_years": "the last 730 days of the backtest",
                     "month": "key YYYY-MM", "hour": "key 0 to 23, the place's clock, over the last two years",
                     "top10": "the place's ten highest-demand days of the backtest (by the day's peak hour)", "event": "key: the event's address on /events",
                     "spike": "price only: the hours above the grid's 99th percentile"},
-              cuts_price=PRICE_CUT_WORDS,
+              cuts_price=PRICE_CUT_WORDS, chosen_rule=score.CHOSEN_RULE,
               rows_columns=score.COLUMNS, rows=srows)
     write_json(os.path.join(a.site_dir, "scores.json"), sc)
     p, q = write_tables(a.out_dir, results, srows, built)

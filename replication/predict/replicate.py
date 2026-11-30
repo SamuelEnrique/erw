@@ -16,6 +16,12 @@ it imports nothing of the builder. Three checks:
  3. (session 10603) The rows demand_peak of scores.json, the day's peak of the note's section 11, recomputed from the same
     hours, with the peak's own choice.
 
+ 4. (chain 795) Where the place files say chosen_rule walk_forward_730 (docs/methods/predict.md section 5), each day's
+    method is chosen here again, from the days before it, and set beside the file's method_runs; the erw row is then
+    scored on the file's runs. The regressions are read to 0.1 MW, so a day whose two methods' errors lie within that
+    rounding may name either. A file without the field is checked by the rule of its time (one method, chosen on the
+    last two years).
+
 Prints N of N for each, names every difference, writes replication/predict/figures.csv. The regressions' figures are
 allowed the bound of the backtest table's rounding (0.1 MW a forecast: 0.05 MW in the MAE, 5 over the demand in the
 MAPE), which shows only where the demand is a few dozen MW (session 10603); every other figure is held to the file's own.
@@ -109,6 +115,83 @@ def local(s, tz):
 def mat(f):
     M = f.groupby(["day", "hour"])["actual"].mean().unstack("hour").reindex(columns=range(24))
     return M.reindex(pd.date_range(M.index.min(), M.index.max(), freq="D"))
+
+
+RULE = "walk_forward_730"
+
+
+def walk(tab, days, cands, lag, nd=2, default="yesterday"):
+    """Section 5's choice for each of `days`: tab holds one row a scored day (n, and each candidate's summed absolute
+    error). The two years that end the day before T, less the days not held when T's forecast is made (lag days before
+    T is the last held); fewer than 60 scored days: the default (a method, or a dict by day)."""
+    out = {}
+    for T in days:
+        z = tab[(tab.index >= T - pd.Timedelta(days=730)) & (tab.index <= T - pd.Timedelta(days=lag))]
+        if len(z) < 60:
+            out[T] = (default if isinstance(default, str) else default[T], "default", {})
+            continue
+        err = {m: round(float(z[m].sum() / z["n"].sum()), nd) for m in cands}
+        out[T] = (sorted(cands, key=lambda m: (err[m], m))[0], "rule", err)
+    return out
+
+
+def first_op(x):
+    h = x[x["operator"].notna()] if "operator" in x else x.iloc[0:0]
+    return h["day"].min() if len(h) else None
+
+
+def hour_table(x, cands):
+    """The day sums of section 5: the hours the actual and every candidate hold, the operator too from its first day."""
+    c = x.dropna(subset=["actual"] + cands)
+    f = first_op(x)
+    if f is not None:
+        c = c[(c["day"] < f) | c["operator"].notna()]
+    t = pd.DataFrame({m: (c[m] - c["actual"]).abs() for m in cands}).assign(n=1.0)
+    return t.groupby(c["day"]).sum()
+
+
+def peak_table(x, cands):
+    """The same for the day's peak: one row a day whose every hour the candidates hold (the operator too from its first day)."""
+    f = first_op(x)
+    c = x.dropna(subset=["actual"] + cands)
+    if f is not None:
+        c = c[(c["day"] < f) | c["operator"].notna()]
+    whole = c.groupby("day")["hour"].size()
+    whole = whole[whole == x.groupby("day")["hour"].size().reindex(whole.index)].index
+    g = c[c["day"].isin(whole)].groupby("day")
+    top = g["actual"].max()
+    t = pd.DataFrame({m: (g[m].max() - top).abs() for m in cands}).assign(n=1.0)
+    return t[top > 0]
+
+
+def runs_by_day(runs, days):
+    """The file's method of each day: its runs [first_day, last_day, method, by] spread over the days."""
+    out = {}
+    for a, b, m, by in runs:
+        for d in days:
+            if pd.Timestamp(a) <= d <= pd.Timestamp(b):
+                out[d] = (m, by)
+    return out
+
+
+def runs_check(mine, theirs, tol):
+    """(days, days that differ by more than the rounding of the stored forecasts can explain)."""
+    bad = 0
+    for d, (m, by) in theirs.items():
+        w, wby, err = mine[d]
+        if m != w and not (wby == "rule" and by == "rule" and abs(err[m] - err[w]) <= tol):
+            bad += 1
+    return len(theirs), bad
+
+
+def pick(x, by_day, suf=""):
+    """The column of each row's own method."""
+    out = np.full(len(x), np.nan)
+    ms = x["day"].map({d: v[0] for d, v in by_day.items()})
+    for m in ms.dropna().unique():
+        k = (ms == m).to_numpy()
+        out[k] = x[m + suf].to_numpy(float)[k]
+    return out
 
 
 def score(x, m):
@@ -211,6 +294,17 @@ def main():
             maes[m] = score(c2, m)[1]
         chosen = min((v, m) for m, v in maes.items())[1]
         x["erw"] = x[chosen]
+        cands = ["yesterday", "week_ago", "regression", "regression_recent"]
+        pf = json.load(open(os.path.join(os.path.dirname(a.file), p + ".json"), encoding="utf-8"))["series"]["demand"]
+        walked = pf.get("chosen_rule") == RULE
+        if walked:
+            days = sorted(x["day"].unique())
+            theirs = runs_by_day(pf["method_runs"], days)
+            mine = walk(hour_table(x, cands), days, cands, H)
+            nd_, bad = runs_check(mine, theirs, 0.11)
+            figs.append((f"{p}.method_runs", len(days), (nd_, bad), bad == 0 and nd_ == len(days)))
+            x["erw"] = pick(x, theirs)
+            chosen = "regression"   # the stored forecasts' rounding is allowed for the erw row
         c = x.dropna(subset=["actual", "erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"]).reset_index(drop=True)
         last = c["day"].max()
         rec = c["day"] > last - pd.Timedelta(days=730)
@@ -276,6 +370,13 @@ def main():
         rp = pk[pk["day"] > pk["day"].max() - pd.Timedelta(days=730)]
         pchoice = min((pscore(rp, m)[1], m) for m in ("yesterday", "week_ago", "regression", "regression_recent"))[1]
         pk["erw"] = pk[pchoice]
+        if walked:
+            ptheirs = runs_by_day(pf["peak"]["method_runs"], list(pk["day"]))
+            pmine = walk(peak_table(x, cands), list(pk["day"]), cands, H, nd=1, default={d: theirs[d][0] for d in theirs})
+            nd_, bad = runs_check(pmine, ptheirs, 0.21)
+            figs.append((f"{p}.peak.method_runs", len(pk), (nd_, bad), bad == 0 and nd_ == len(pk)))
+            pk["erw"] = pick(pk, ptheirs)
+            pchoice = "regression"
         pshown = {(r[2], r[3]): dict(zip(cols, r)) for r in sc["rows"] if r[0] == p and r[1] == "demand_peak"}
         for cut, z in (("all", pk), ("last_2_years", pk[pk["day"] > pk["day"].max() - pd.Timedelta(days=730)])):
             for m in ("erw", "operator", "yesterday", "week_ago", "regression", "regression_recent"):
@@ -298,7 +399,7 @@ def main():
                     stored = float(ts.iloc[0]) if len(ts) and np.isfinite(ts.iloc[0]) else None
                     ok = (mine is None and stored is None) or (mine is not None and stored is not None and abs(mine - stored) <= 0.15)
                     refits.append((f"{p}.{meth}.{d}.h{hr}", stored, mine, ok))
-        print(f"{p}: chosen {chosen}, {sum(1 for f_ in figs if f_[0].startswith(p + '.') and f_[3])} of {sum(1 for f_ in figs if f_[0].startswith(p + '.'))} figures equal", flush=True)
+        print(f"{p}: chosen {'day by day' if walked else chosen}, {sum(1 for f_ in figs if f_[0].startswith(p + '.') and f_[3])} of {sum(1 for f_ in figs if f_[0].startswith(p + '.'))} figures equal", flush=True)
     out = os.path.join(HERE, "figures.csv")
     with open(out, "w", encoding="utf-8", newline="\n") as fh:
         w = csv.writer(fh, lineterminator="\n")
