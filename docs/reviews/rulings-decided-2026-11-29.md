@@ -9,9 +9,9 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 - **Questions gathered:** 129 of the ranked list of 17 November, 227 of the defaults list, and about 195 more from parts 2 to 5 of the review page and the audits of 20, 26 and 28 November (a question asked in two places counted once).
 - **Argued:** 322, in seven batches, by two agents each (one for the change, one for the page as it is, five lines at most, from the evidence only); then decided by the order below; then read cold by three agents that saw none of the argument. The cold read marked about 55 lines: some 20 decisions were changed, most of the others had their reason or figure corrected, and three that stayed split went to Samuel's page.
 - **The answers, 196 lines** (a line may settle several like questions):
-  - **57 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
+  - **70 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
   - **7 changes decided that land after the poster** (the three frozen pages), listed at the foot;
-  - **24 changes decided that must first be built**, listed at the foot;
+  - **11 changes decided that must first be built**, listed at the foot;
   - **95 kept as they are**, each with its reason;
   - **13 that are Samuel's** (his page, or a license put off).
 - **The defaults list:** of its 227 lines, 166 by page stand at their defaults (step 5: no evidence moves one), 17 on security are put off by Samuel, and 44 wait on a license, a publisher or the key and are put off with the licenses.
@@ -123,13 +123,13 @@ In the order a fund or a lab would open them.
 - **Cap the energy shifted at what the building can use?** Yes. Step 3: the note says the battery could not discharge it all. Published cases do not move; the oversized example USD 34,901.65 to 16,825.41. Same branch. Undo: `git revert f53a23a8c` (4 hours), `382d94dfe` (the cap), `393e1a9c6` (seasons) or `b612e8d3d` (the rate limit).
 - **"Saved a year" by the plan's seasons?** Yes, as optional fields. Step 3: the note works the figure out. Nothing moves unless a season is typed; the E-32 example USD 13,376.42 to 8,783.57. Same branch. Undo: `git revert f53a23a8c` (4 hours), `382d94dfe` (the cap), `393e1a9c6` (seasons) or `b612e8d3d` (the rate limit).
 - **The energy rate limit at USD 1 per kWh, not 5?** Yes. Step 3: the limit exists to stop a rate typed in cents, and 5 lets 4.9 cents pass. The highest published rate is 0.1924. Nothing moves. Same branch. Undo: `git revert f53a23a8c` (4 hours), `382d94dfe` (the cap), `393e1a9c6` (seasons) or `b612e8d3d` (the rate limit).
-- **Peak shaving at 85 percent of power?** Yes for a battery of 4 hours or more, to be built; below that the whole power, the hover saying the laboratory finds less. Step 2: the laboratory prints 85 percent at 4 hours. Seattle USD 12,795.06 to 11,830.26; Edison 44,123.70 to 38,698.50. The ready branch takes 85 for every battery, so it does not land.
+- **Peak shaving at 85 percent of power?** Yes for a battery of 4 hours or more; below that the whole power, the hover saying the laboratory finds less. Branch `wip/c795-shave85`. Step 2: the laboratory prints 85 percent at 4 hours. Seattle USD 12,795.06 to 11,830.26; Edison 44,123.70 to 38,698.50. The ready branch takes 85 for every battery, so it does not land. Undo: `git revert 02b725e5f`.
 
 ### The shoulder hours and battery storage, https://erw-flame.vercel.app/shoulder and https://erw-flame.vercel.app/storage
 
-- **Look for the midday low only in daylight?** Yes, in a form with no unsourced number, to be built. Step 2: EIA and both market monitors mean solar hours by midday. A month whose lowest hour falls outside the monitor's printed 9 a.m. to 2 p.m. gets a blank cell, "lowest at night" on its hover. 22 older Texas months; the opening page does not move.
+- **Look for the midday low only in daylight?** Yes, in a form with no unsourced number. Step 2: EIA and both market monitors mean solar hours by midday. A month whose lowest hour falls outside the monitor's printed 9 a.m. to 2 p.m. gets a blank cell, "lowest at night" on its hover. 60 Texas months blank that one cell, none since July 2024; the yearly means and the opening page do not move. Branch `wip/c795-shoulder`. Undo: `git revert 6d5d0068a`.
 - **Which shoulder measure leads?** The one that leads today, against the day's average (Texas, August 2026: 3.66 hours). Step 3: the note's default; no publisher measures either.
-- **The ten worst days by the tightest evening?** The ranking stays (step 3: it ranks by the energy a battery must carry, this page's question). Its name changes to what it is, "the ten days with the most energy above the day's mean", to be built (words): Texas's ten are mild evenings, and no expert calls them the worst.
+- **The ten worst days by the tightest evening?** The ranking stays (step 3: it ranks by the energy a battery must carry, this page's question). Its name changes to what it is, "the ten days with the most energy above the day's mean": Texas's ten are mild evenings, and no expert calls them the worst. Words only. Branch `wip/c795-shoulder`. Undo: `git revert 738409258`.
 - **Whose battery fleet, EIA's or the monitors'?** EIA's. Step 3: one source for both grids, monthly.
 - **Megawatts needed for 2, 4 and 8 hour batteries?** No. Step 4: the arithmetic is not the published method and cannot be checked.
 - **Batteries retired before 2025 counted in the history?** Yes. Step 2: EIA's own list of retired units, held and public. 2015's year end 250.2 to 362.9 MW; 2019's 1,004.0 to 1,115.4; 2024 on unchanged. Their MWh are not reported and stay blank. Branch `wip/ready-storage-retired`; the desk rebuilds the table at landing. Undo: `git revert a6460104a`.
@@ -193,7 +193,7 @@ In the order a fund or a lab would open them.
 - **The days after tomorrow weekly, not nightly?** No. Step 3: the page asks for a daily forecast; 29 places stay nightly, 35 are weekly already. Filed for the desk: the Sunday steps read the day after a step that can end past midnight, so fix the day once at the run's start.
 - **Take out the days after tomorrow; take out the line with the weather known?** No to both. Step 1: your own chain of 26 November asked for each in this form.
 - **The day's peak table in "Every place"?** Yes, built from one file instead of 64. Step 1: that chain's rule that the score table shows every place and every method. 64 rows added. Not requested tonight: the ready branch reads 64 files a view.
-- **"Tomorrow" over a day that is not tomorrow?** The heading will name the day. Step 4: the first thing a reader meets is wrong when the files are a day behind. To be built (words).
+- **"Tomorrow" over a day that is not tomorrow?** The heading will name the day. Step 4: the first thing a reader meets is wrong when the files are a day behind. Words only. Branch `wip/c795-forecastday`. Undo: `git revert f5d014c16`.
 - **Lead with the sound months; a sentence where no month is flagged; another flag line than 5 percent; opens on Texas; the blocks' places; "More hubs" a page of its own; EIA-930 from 2015?** Left as built. Step 1 for the first (nothing is hidden) and the last (your order of 27 November), step 3 or 5 for the rest.
 
 ### Energy equities, https://erw-flame.vercel.app/equities
@@ -206,14 +206,14 @@ In the order a fund or a lab would open them.
 - **Capital spending on one definition; the cover's share count; six utilities credited to a parent?** Not now. Step 3: each figure is the filing's own; the first two are worth a build, filed for the desk.
 - **A fourth quarter as the year less nine months; a year's revenue beside the quarter's?** No. Step 3: the contract says a value not filed is blank, and the page warns against comparing periods of different lengths.
 - **Opens on the first company by ticker; the board's 30 blank rows as one line; the board's older row?** Left. Step 1: nothing the board has is dropped.
-- **Eight small companies' revenue that reads "0"?** It will show decimals below one million. Step 1: real numbers only. To be built.
+- **Eight small companies' revenue that reads "0"?** It will show decimals below one million. Step 1: real numbers only. CETY's revenue reads 0.372, not 0. Branch `wip/c795-equitiesdec`. Undo: `git revert 1d6d6150a`.
 
 ### Local impact, https://erw-flame.vercel.app/impact
 
 - **Do Meta's seven announcement posts enter the datacenter medians (decision 7 of the review page)?** No, they come out. Step 4: with them the default campus needs 10,000 builders a year, more than any of the 45 documents states (8,000 the most), and campuses its size state 1,000 to 5,000; without them it needs 4,800. The rule: announcements of campuses of which the list also holds the figures to date. 833.3 workers per USD billion (25 projects) becomes 400 (18); Virginia's construction jobs over the build 33,635 to 16,145, its taxes' present value 10.4 percent lower. Branch `wip/ready-impact-meta-out`. Undo: `git revert bb49783c1` then `git revert -m 1 ca026b993`.
 - **Cap one company at two rows; or count workers per MW?** No to both. Step 4: the cap is a choice with no source and goes below what stood before Meta; per MW rests on nine projects of mixed measures.
 - **A picked project takes its document's own wage and spending split?** Yes. Step 2: the document's own figure; the desk checked every quote on 28 November. Three projects. Project Blue's operating earnings USD 17.8 to 11.5 million a year, its income tax over the life 17.4 percent lower. Branch `wip/ready-impact-project-split`. Undo: `git revert -m 1 75e55d296`.
-- **State property rules for coal and biopower?** Yes for those two, to be built without the solar trough and with the sixteen states' sales tax exemptions of the same ground. Step 2: the departments' own words reach every generating plant; for the trough it is an inference. Coal's first-year property and generating-capacity taxes, none today: USD 38.34 million in California, 26.46 in Washington, 38.39 in West Virginia.
+- **State property rules for coal and biopower?** Yes for those two, without the solar trough. Ten states' sales tax exemptions whose words reach both are named and held at 0 until the machinery's share is read. Step 2: the departments' own words reach every generating plant; for the trough it is an inference. Coal's first-year property and generating-capacity taxes, none today: USD 38.34 million in California, 26.46 in Washington, 38.39 in West Virginia. Undo: `git revert 92914493c`.
 - **Coal's capacity factor at the fleet's 0.46?** No. Step 3: 0.85 is the model's own default, as for gas and biopower, and the plant is a new one. Iowa's generation tax stays USD 2,903,940 (1,571,544).
 - **Georgia's exemption to 2033?** No. Step 2: the act as signed ends it in 2031. Nothing moves at the default.
 - **New York: only the machinery's share exempt?** Yes. Step 3: the note's rule for the other states with the same kind of exemption. Taxes in present value: wind USD 4.17 to 12.83 million; solar 7.08 to 11.89; gas 23.55 to 52.14. Geothermal's share becomes 0, no figure moved. Branch `wip/alt-impact-2`. Undo: `git revert 5bc2534a0`.
@@ -223,9 +223,9 @@ In the order a fund or a lab would open them.
 - **Iowa wind without the ordinance, at full cost?** No. Step 2: the statute's words held put such a farm under the generation tax (about USD 0.55 million a year), not a full levy (11.85). It stays "not held", and reading the two sections is filed.
 - **Sales tax in its state and local parts?** Yes. Step 2: the sources print them so. USD 15.18 and 4.74 million; the total, 19.92, does not move. Branch `wip/alt-impact-25`. Undo: `git revert 839b26346`.
 - **Texas: a sales tax exemption share for generating equipment (ruled alone)?** No. Step 3: the note's recorded default is an upper bound and says so; the statute's text was not read. The opening headline stays USD 19.92 million (6.58 the other way).
-- **Washington geothermal on the state's steam schedule?** Yes, to be built with the line on coal and biopower, its hover saying the column is read through the Department's flow chart. Step 2: the Department's guidelines send an unlisted plant to a like industry's trend, and carry no class at full cost. USD 25.20 to 15.48 million.
-- **New Mexico gas: the district production tax?** Yes, at the Legislative Finance Committee's printed 0.88 percent with its document, to be built (the branch uses 1.249, a median). Step 2. USD 12.26 to about 13.62 million a year.
-- **Arizona's standard deduction?** Yes, the statute's 15,750 before its yearly adjustment, said in the hover, to be built. Step 2: today's 8,350 is below the statute's own base. Project Blue's income tax 9.9 percent lower.
+- **Washington geothermal on the state's steam schedule?** Yes, its hover saying the column is read through the Department's flow chart. Step 2: the Department's guidelines send an unlisted plant to a like industry's trend, and carry no class at full cost. USD 25.20 to 15.48 million. Undo: `git revert 2c5ceb528`.
+- **New Mexico gas: the district production tax?** Yes, at the Legislative Finance Committee's printed 0.88 percent with its document (the ready branch used 1.249, a median). Step 2. USD 12.26 to about 13.62 million a year. Undo: `git revert 2159fc959`.
+- **Arizona's standard deduction?** Yes, the statute's 15,750 before its yearly adjustment, said in the hover. Step 2: today's 8,350 is below the statute's own base. Project Blue's income tax over the life USD 14.79 to 13.01 million. Undo: `git revert e0888be12`.
 - **Kansas, Wisconsin, Missouri, California's foundations, South Carolina, Iowa solar, Virginia solar, New Mexico solar, Oregon, Texas solar, Texas's share for generating equipment aside; gas plant equipment in 12 states; geothermal's share; a "B less A" column; Idaho's sale price?** Left. Step 2 for the states (the statute or department read is what the page does), step 3 or 5 for the rest.
 - **20 operating years; decisions 19 to 26; the four smaller rules; the shared chart's crowded labels; small counties' thresholds?** Left as built. Step 3. A county population table is now held, so small counties can be built later.
 - **Comptroller rows, Tax Foundation tables, Louisiana's held rate?** A license question each: deferred with the licenses, at their defaults.
@@ -234,8 +234,8 @@ In the order a fund or a lab would open them.
 
 - **Louisiana condensate on its gross value?** Yes. Step 2: the statute's words (12.5 percent of gross value); the transport deduction names oil only. 1,000 barrels with USD 2 of transport: 12,508.75 to 12,758.75; nothing at the default. Branch `wip/ready-severance-la-condensate`. Undo: `git revert -m 1 eda5c50be^`.
 - **Say on the page that the base rate runs 22 to 25 percent above Texas's collections?** Yes, in a hover. Step 2: the Comptroller's own collections. No figure moves. From `wip/switch-severance`. Undo: `git revert eda5c50be`.
-- **The price box follows the report period?** Yes, to be built so that a price the reader typed is never replaced. Step 2: a month's production is taxed on that month's value, as the Lease tab already does; one page gives two taxes for one month today (417.11 and 389.21 in August).
-- **A thousand cubic feet at 1,034 Btu?** Yes, on the calculator, the Lease tab and the refund finder together, with the year named; to be built (the ready branch moves one of the three). Step 2: EIA's figure. USD 10,427.63 to 10,782.16.
+- **The price box follows the report period?** Yes, and a price the reader typed is never replaced. Step 2: a month's production is taxed on that month's value, as the Lease tab already does; one page gives two taxes for one month today (417.11 and 389.21 in August). Undo: `git revert de5f04dca`.
+- **A thousand cubic feet at 1,034 Btu?** Yes, on the calculator, the Lease tab and the refund finder together, with the year named (2024). The finder's files wait on the desk's rebuild. Step 2: EIA's figure. USD 10,427.63 to 10,782.16. Undo: `git revert c19cebcec`.
 
 ### Grid conditions and congestion, https://erw-flame.vercel.app/conditions and https://erw-flame.vercel.app/congestion
 
@@ -270,10 +270,10 @@ In the order a fund or a lab would open them.
 
 - **A held figure reads "license needed", without the unit left after it?** Yes. Step 1: your page standard's words. 187 places today; 0 after. No figure is shown or hidden. Branch `wip/ready-events-mw-mend`. Undo: `git revert 1aa2fe961`.
 - **More decimals kept so two cells round once (the Flex Alert scorecard)?** Yes. Step 2: EIA computes a percent before it rounds; the note names the two cells. -0.18 to -0.17 percent. Branch `wip/switch-caiso-alerts`; the cells move at the builder's next run. Undo: `git revert a717abda4`.
-- **The weather's share from the baseline's own fit?** Not as branched. Decided instead, to be built: no share is printed where an event day lies outside every baseline day (Uri, Elliott in PJM, California 2020: none). Step 4: a share fitted on days of load shed, or beyond the days it was fitted on, is not one an expert accepts. Until then Uri's 80.56 percent stays, of the rise in demand served, with its caution.
+- **The weather's share from the baseline's own fit?** Not as branched. Decided instead: no share is printed where an event day lies outside every baseline day (Uri, Elliott in PJM, California 2020 and Texas 2023: none; California 2022 keeps 84.09 percent). Step 4: a share fitted on days of load shed, or beyond the days it was fitted on, is not one an expert accepts. Uri's 80.56 percent, of the rise in demand served, goes. Branch `wip/c795-events2`. Undo: `git revert e52353089`.
 - **Net demand on the August 2020 page?** No. Step 4: the figure is EIA's California region, not CAISO's, and the page's words already say what its figures do not show.
 - **Uri on a weekday baseline?** No. Step 3: the note takes calendar days by design, and the branch leaves the charts on them. -186,530.50 MWh stays.
-- **Uri's price cap, with EIA's document?** Yes, to be built: the 345 intervals at the cap beside EIA's "approximately 77 hours" (Today in Energy, 7 May 2021). Step 2.
+- **Uri's price cap, with EIA's document?** Yes: the 345 intervals at the cap beside EIA's "approximately 77 hours" (Today in Energy, 7 May 2021). Step 2. Undo: `git revert 36e5728a5`.
 - **California's hydro gap on the event pages (14 days of 2020, 92 of COVID-19)?** To your page with the impossible-values rule (item 8): the note says a person approves it.
 - **Temperature for the three newest events; a temperature column for Elliott; each airport's hottest day?** No to each. Step 2 and 3: each version is defined on its own airports, and NOAA's daily record gives other values.
 - **The federal inquiry's 47,157 MW; alert days at a daily index?** No to both. Step 5: the first could not be opened; the second rests on a held index.
@@ -370,25 +370,12 @@ Each is decided as the line above says; no branch that stands ready does it as d
 
 - What a battery earns: A cap at 500 MW, or a line that warns?
 - What a generator earns: The merchant plant stops below zero?
-- What a battery saves a customer: Peak shaving at 85 percent of power?
-- The shoulder hours and battery storage: Look for the midday low only in daylight?
-- The shoulder hours and battery storage: The ten worst days by the tightest evening?
 - What a datacenter pays and All grids: The Northwest's members counted over their own hours?
 - The Grid: A grid's net export from its own report?
 - Power prices: Two hubs compared, A less B?
 - Power prices: On-peak and off-peak on a hub's page?
 - The ERW forecast: Choose each place's method on days other than the ones it is scored on?
 - The ERW forecast: The day's peak table in "Every place"?
-- The ERW forecast: "Tomorrow" over a day that is not tomorrow?
-- Energy equities: Eight small companies' revenue that reads "0"?
-- Local impact: State property rules for coal and biopower?
-- Local impact: Washington geothermal on the state's steam schedule?
-- Local impact: New Mexico gas: the district production tax?
-- Local impact: Arizona's standard deduction?
-- Severance tax: The price box follows the report period?
-- Severance tax: A thousand cubic feet at 1,034 Btu?
-- Events and California's alerts: The weather's share from the baseline's own fit?
-- Events and California's alerts: Uri's price cap, with EIA's document?
 - Companies: Each quarter of contracts from its own file?
 - Automated Analysis: The statistics block on the deep drafts, with the count of claims?
 - Automated Analysis: The cheapest hour by a circular mean?
