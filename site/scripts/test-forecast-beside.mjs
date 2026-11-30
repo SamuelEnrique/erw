@@ -32,7 +32,10 @@ for (let i = 0; i < blocks.length; i++) {
   blocks[i].title = (part.match(/ERW forecast of [^<]*? and what happened/) ?? [""])[0].replace(/&#x27;/g, "'");
 }
 // the page with the generation-only blocks taken out, to compare with the page as it was
-const own = at >= 0 ? html.slice(0, at) + html.slice(end) : html;
+const without = at >= 0 ? html.slice(0, at) + html.slice(end) : html;
+// chain 795: the day's peak table of "Every place", the last of its section, is taken out too: what is left is the page as it was
+const peakAt = without.indexOf('<div class="mt-5" data-fc-all-peak='), peakEnd = peakAt >= 0 ? without.indexOf("</section>", peakAt) : -1;
+const own = peakAt >= 0 && peakEnd > peakAt ? without.slice(0, peakAt) + without.slice(peakEnd) : without;
 const res = GET(new Request("https://erw-flame.vercel.app/forecast/net?place=region-nw"));
 const csv = await res.text();
 const lines = csv.split("\n");

@@ -127,6 +127,8 @@ save("ahead.json", ahead);
   check(html.includes('data-fc-download="ahead"') && html.includes('href="/forecast/ahead"') && html.includes('href="/forecast/ahead/python"') && html.includes('href="/forecast/ahead/stata"'), "the days ahead: the download, with its two readers");
   check(html.indexOf('data-fc-ahead-block="1"') > html.indexOf('data-fc-tomorrow="a"') && html.indexOf('data-fc-ahead-block="1"') < html.indexOf('id="record"'), "the days ahead stand under Tomorrow, before the record");
   check(html.indexOf('data-fc-peak="1"') > html.indexOf('data-fc-summary="1"') && html.indexOf('data-fc-peak="1"') < html.indexOf('data-fc-cut="month"'), "the peak stands after the summary, before the months");
+  // chain 795: the day's peak in "Every place", from the score file alone; the fixture's holds no row of it
+  check(html.includes('data-fc-all-peak="0"') && /The day&#x27;s peak, every place: [\s\S]{0,400}not built yet/.test(html) && html.indexOf("data-fc-all-peak=") > html.indexOf('id="places"'), "Every place's peak: a score file with no row of it must read not built yet");
   quiet(html, "demand, one place");
 }
 
@@ -142,6 +144,7 @@ save("ahead.json", ahead);
   check(between(two, 'data-fc-peak="1"', "data-fc-cut=").includes('data-fc-group="b"'), "two places: the peak's table has both places' columns");
   quiet(two, "demand, two places");
   const price = draw(FIX, { a: "region-tex", s: "price" });
+  check(!price.includes("data-fc-all-peak"), "price draws Every place's peak");
   check(!price.includes("data-fc-peak") && !price.includes("data-fc-ahead") && !price.includes('data-fc-download="ahead"'), "price draws the peak or the days ahead of demand");
 }
 
@@ -173,6 +176,19 @@ save("ahead.json", ahead);
   const sc = scores.rows_columns.indexOf("series");
   const withPeak = { ...scores, rows: [...scores.rows, scores.rows[0].map((v, i) => (i === sc ? "demand_peak" : v))] };
   check(!P.scoresCsv(scores, url).includes("demand_peak") && P.scoresCsv(withPeak, url).includes("# series demand_peak:") && P.scoresCsv(withPeak, url).includes("holds the count of days"), "the report card's CSV says what a row of the peak counts, only when it has one");
+  // chain 795: "Every place", the day's peak, from the score file's rows of it; each figure keyed to its row
+  const cols = scores.rows_columns, mk = (o) => cols.map((c) => o[c] ?? null);
+  const row = (method, cut, mae, mape, held = null) => mk({ place: "region-tex", series: "demand_peak", method, cut, key: "", hours: 1463, mae, mape, held });
+  const rows = [...scores.rows, row("erw", "all", 1, 1), row("erw", "last_2_years", 1234.5, 2.345), row("operator", "last_2_years", 1111.1, 2.111), row("yesterday", "last_2_years", 2222.2, 4.222), row("week_ago", "last_2_years", null, null, "not held: a made-up reason")];
+  save("scores.json", { ...scores, rows });
+  const at = scores.rows.length + 1;
+  const every = between(draw(FIX, { a: "region-tex" }), "data-fc-all-peak=", 'id="downloads"');
+  const all = scores.rows_columns.indexOf("mape"), hrs = scores.rows_columns.indexOf("hours");
+  check(every.startsWith(`data-fc-all-peak="${load("index.json").places.length}"`) && every.includes(`pf|predict/scores.json|rows/${at}/${all}" data-raw="2.345"`) && every.includes(`pf|predict/scores.json|rows/${at + 1}/${all}" data-raw="2.111"`) && every.includes(`pf|predict/scores.json|rows/${at}/${hrs}" data-raw="1463"`), "Every place's peak: Texas's figures, each keyed to its row of the score file, the operator's lower one included");
+  check(every.includes("a made-up reason") && !every.includes(`rows/${at - 1}/`) && count(every, /<tbody/g) === 1, "Every place's peak: a score not held says the file's reason, and the backtest's row is not drawn");
+  check(/data-fc-all-peak-blank="|No score of the day&#x27;s peak over the last two years is in the score file for this place/.test(every), "Every place's peak: a place with no score of it is a row that says so");
+  check(!/outperform|undefined|NaN/.test(text(every)) && !every.includes(dash), "Every place's peak: its words");
+  save("scores.json", scores);
 }
 
 // ---- 7. The hour a forecast was made, beside the rule's hour (the browser read of 26 November, row F2) ---------------

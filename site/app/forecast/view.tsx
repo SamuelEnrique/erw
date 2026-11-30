@@ -25,7 +25,7 @@ import { scrollRegion } from "@/lib/cells";
 import { pfKey } from "@/lib/pagefile";
 import {
   CUT_WORDS, FOUR, LABEL, METRIC_WORDS, NONE, OTHER_CUTS, SERIES, SERIES_WORDS, blankWhy, blankWords, dayHeading, dayScore, dayWords, daysOf, defaultDay, eventHref, extreme, historyOf, hourWords, hrefOf, isShown,
-  localWords, methodShort, methodWhat, methodWords, methodsOf, metricDefault, metricOf, metricUnit, monthWords, orderedKeys, placeWords, queryOf, rowHours, scoreWords, scoresOf, shortHeld, tomorrowOf, utcWords, valueWords,
+  localWords, methodShort, methodWhat, methodWords, methodsOf, metricDefault, metricOf, metricUnit, monthWords, orderedKeys, placeWords, queryOf, rowHours, scoreWords, scoresByPlace, scoresOf, shortHeld, tomorrowOf, utcWords, valueWords,
   type Hour, type IndexPlace, type Metric, type PlaceFile, type PlaceSeries, type PredictIndex, type Query, type Score, type ScoresFile, type SeriesKey,
 } from "@/lib/predict";
 // session 10405 (chain 720, part E): the day's peak and the days after tomorrow (the contract's changes of session 10601)
@@ -546,6 +546,37 @@ function AllPlaces({ index, scores, s, metric, chosen }: { index: PredictIndex; 
   );
 }
 
+/** The day's peak for every place, under the table of every place (decided by chain 795 on 29 November 2026): one row a
+ *  place, the error of each method's highest hour of a day against the day's highest hour of demand over the last two
+ *  years. Read from one file, the score file's rows of series demand_peak; a file with none reads "not built yet". */
+function AllPlacesPeak({ index, scores, metric, chosen }: { index: PredictIndex; scores: ScoresFile | null; metric: Metric; chosen: string[] }) {
+  const peaks = index.example === true ? null : scoresByPlace(scores, "demand_peak", "last_2_years");
+  if (!peaks) return <p className="mt-5 text-sm" data-fc-all-peak="0">The day&apos;s peak, every place: <NotHeld words="not built yet" why="The score file (site/data/predict/scores.json) holds no row of the day's peak over the last two years." /></p>;
+  const hcol = scores!.rows_columns.indexOf("hours"), mcol = scores!.rows_columns.indexOf(metric);
+  const unit = "MW", mu = metricUnit(metric, unit);
+  return (
+    <div className="mt-5" data-fc-all-peak={index.places.length}>
+      <ToolTable minWidth={560} caption={`Every place, the day's peak over the last two years: ${METRIC_WORDS[metric].toLowerCase()} of each method's own highest hour of a day against the day's highest hour of demand, ${mu}`}
+        head={[`Place (${mu})`, "Days", ...FOUR.map((m) => <MethodHead key={m} m={m} scores={scores} />)]}
+        rows={index.places.map((p) => {
+          const ix = p.series?.demand, key = p.place, highlight = chosen.includes(p.place);
+          const name = <SiteLink key="n" href={hrefOf({ a: p.place, b: null, s: "demand", day: null, m: null })} className="inline-block py-1 -my-1">{placeWords(p)}</SiteLink>;
+          if (!ix || ix.status !== "shown") return { key, highlight, cells: [name], wide: <span className="cursor-help" title={blankWhy(ix, false)} data-fc-all-peak-blank={p.place}>{blankWords(ix?.status, false)}</span> };
+          const g = peaks.get(p.place);
+          if (!g) return { key, highlight, cells: [name], wide: <NotHeld why="No score of the day's peak over the last two years is in the score file for this place." /> };
+          const d = g.get("erw");
+          return { key, highlight, cells: [name,
+            d && d.hours !== null ? <Num key="d" check={pfKey("predict/scores.json", ["rows", d.i, hcol])} raw={d.hours} source="The days scored: those whose every hour is held by every method.">{d.hours.toLocaleString("en-US")}</Num> : <NotHeld key="d" why="No count of days is in the file." />,
+            ...FOUR.map((m) => {
+              const c = g.get(m), v = c ? c[metric] : null;
+              return !c || v === null ? <NotHeld key={m} words={shortHeld(c?.held ?? null)} why={c?.held ? `${methodWords(m)}: ${c.held}.` : "No score of the peak is in the file for this method."} />
+                : <Num key={m} check={pfKey("predict/scores.json", ["rows", c.i, mcol])} raw={v} source={`${methodWords(m)}, ${placeWords(p)}, the day's peak over the last two years: ${METRIC_WORDS[metric].toLowerCase()} of the method's highest hour of a day, ${mu}${m === "erw" ? "; the method whose peaks missed least in those days, chosen as the place's own table says" : ""}. site/data/predict/scores.json, row ${c.i}.`}>{scoreWords(v, metric, unit)}</Num>;
+            })] };
+        })} />
+    </div>
+  );
+}
+
 /** How /demand's country view writes a place in its address: a region by its code, an authority as "ba-<code>". */
 const demandKey = (p: IndexPlace) => (p.kind === "ba" ? `ba-${p.eia930.toLowerCase()}` : p.eia930.toLowerCase());
 
@@ -657,6 +688,7 @@ export function ForecastView({ query }: { query: Raw }) {
           {q.s === "price" ? <MoreHubsSection slots={slots} hubs={priceHubs} rt={rtPrice} scores={scores} metric={metric} asked={q.day} chosen={q.hub ?? null} hrefOf={(hub) => hrefOf(q, { hub }, "#hubs")} /> : null}
           <ToolSection title="Every place" id="places">
             <AllPlaces index={index} scores={scores} s={q.s} metric={metric} chosen={slots.map((x) => x.place.place)} />
+            {q.s === "demand" ? <AllPlacesPeak index={index} scores={scores} metric={metric} chosen={slots.map((x) => x.place.place)} /> : null}
           </ToolSection>
           <ToolSection title="Downloads" id="downloads">
             <ul className="list-none space-y-1 p-0 text-sm" data-fc-downloads="1">
