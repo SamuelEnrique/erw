@@ -7,7 +7,8 @@ Written from docs/methods/predict_price.md and docs/methods/predict.md, not from
 of the builder (the demand readers and the last-whole-day rule are replication/predict/replicate.py's). Everything is
 rebuilt from the public tables: the hub's day-ahead prices (later tables win for the same hour), the place's demand,
 Henry Hub; the demand regression made with demand through T-3 (predict.md section 3, refitted here for every target
-day), the price regression of section 3 refitted for every target day, the two simple methods, the choice by the rule,
+day), the price regression of section 3 refitted for every target day, the two simple methods, the choice by the rule
+(day by day where the file says chosen_rule walk_forward_730, chain 795; else one method, on the last two years),
 and every score of every cut. Ordinary least squares on each window's own rows (numpy.linalg.lstsq).
 
     python replication/predict/replicate_price.py --tables DIR [--scores site/data/predict/scores.json] [--hubs site/data/predict/price_hubs.json]
@@ -168,10 +169,13 @@ def metric(x, m, floor=None):
     return int(len(x)), round(float(e.mean()), 2), (round(float((e[keep] / a[keep]).mean() * 100), 3) if keep.any() else None)
 
 
-def figures(place, x, shown, events):
+def figures(place, x, shown, events, walked=False):
     rec = x[x["day"] > x["day"].max() - pd.Timedelta(days=CHOICE)].dropna(subset=["actual", "yesterday", "week_ago", "regression"])
     maes = {m: metric(rec, m)[1] for m in ("yesterday", "week_ago", "regression")}
     x["erw"] = x[min((v, m) for m, v in maes.items() if v is not None)[1]]
+    if walked:
+        cands = ["yesterday", "week_ago", "regression"]
+        x["erw"] = rep.pick(x, rep.walk(rep.hour_table(x, cands), sorted(x["day"].unique()), cands, HP))
     c = x.dropna(subset=["actual"] + METHODS).reset_index(drop=True)
     r2 = (c["day"] > c["day"].max() - pd.Timedelta(days=CHOICE)).to_numpy()
     cuts = {("all", ""): np.ones(len(c), bool), ("last_2_years", ""): r2}
@@ -207,9 +211,10 @@ def main():
     ap.add_argument("--scores", default=os.path.join(ROOT, "site", "data", "predict", "scores.json"))
     ap.add_argument("--hubs", default=os.path.join(ROOT, "site", "data", "predict", "price_hubs.json"))
     a = ap.parse_args()
-    shown = {}
+    shown, walked = {}, {}
     for path in (a.scores, a.hubs):
         doc = json.load(open(path, encoding="utf-8"))
+        walked[path] = doc.get("chosen_rule") == rep.RULE
         cols = doc["rows_columns"]
         for r in doc["rows"]:
             d = dict(zip(cols, r))
@@ -228,7 +233,7 @@ def main():
     jobs = [(p, hub, p) for p, hub in PLACE_HUB.items()] + [(p, hub, dp) for p, (hub, dp) in HUB_PLACES.items()]
     for place, hub, dp in jobs:
         x = price_place(prices[hub], tz[dp], dem[dp], tz[dp], gas)
-        got = figures(place, x, shown, events)
+        got = figures(place, x, shown, events, walked[a.scores if place in PLACE_HUB else a.hubs])
         figs += got
         print(f"{place} ({hub}, demand {dp}): {sum(1 for g in got if g[3])} of {len(got)} figures equal", flush=True)
     with open(os.path.join(HERE, "figures_price.csv"), "w", encoding="utf-8", newline="\n") as fh:

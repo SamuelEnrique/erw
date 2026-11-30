@@ -3,7 +3,8 @@
 Written from docs/methods/predict_price.md sections 1 to 4, 10 and 11; it imports nothing of the builder, only the
 replication's own scripts: the longer demand of replicate_long.py (eia930_all_history before the hourly table) and the
 price walk of replicate_price.py (the demand regression made with demand through T-3 and the price regression, refitted
-for every target day), from 1 July 2016. The method: the lowest MAE over the last two years (a tie by name). Every
+for every target day), from 1 July 2016. The method: the lowest MAE over the last two years (a tie by name), or, where a place says
+chosen_rule walk_forward_730 (chain 795), each day's by the walk of predict.md section 5. Every
 figure of the file (each year and the whole span: hours, MAE, MAPE over hours of at least 5 USD/MWh, every method) is
 recomputed. Prints N of N and writes replication/predict/figures_long_price.csv.
     python replication/predict/replicate_long_price.py --tables DIR [--file site/data/predict/long_price.json]
@@ -19,6 +20,7 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
+import replicate as rep  # noqa: E402
 import replicate_long as rl  # noqa: E402
 import replicate_price as rpp  # noqa: E402
 
@@ -51,6 +53,14 @@ def main():
         maes = {m: rpp.metric(rec, m)[1] for m in ("yesterday", "week_ago", "regression")}
         chosen = min((v, m) for m, v in maes.items() if v is not None)[1]
         x["erw"] = x[chosen]
+        if p.get("chosen_rule") == rep.RULE:
+            cands = ["yesterday", "week_ago", "regression"]
+            days = sorted(x["day"].unique()) + [x["day"].max() + pd.Timedelta(days=rpp.HP)]
+            mine = rep.walk(rep.hour_table(x, cands), days, cands, rpp.HP)
+            chosen = mine[days[-1]][0]
+            x["erw"] = rep.pick(x, mine)
+            nd_, bad = rep.runs_check(mine, rep.runs_by_day(p["method_runs"], days[:-1]), 0.011)
+            figs.append((f"{p['place']}.method_runs", len(days) - 1, (nd_, bad), bad == 0 and nd_ == len(days) - 1))
         figs.append((f"{p['place']}.method", p["method"], chosen, p["method"] == chosen))
         shown = {str(y["year"]): y for y in p["by_year"]}
         shown["all"] = p["all"]

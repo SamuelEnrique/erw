@@ -51,7 +51,7 @@ def place_ahead(place, dem, op, ref, made):
         mae = {m: score.metric(recent, m)[1] for m in meths}
         mape = {m: score.metric(recent, m)[2] for m in meths}
         oc = recent.dropna(subset=["operator"]) if "operator" in recent else recent.iloc[0:0]
-        # the method of the horizon: the lower error of the two regressions over the last two years (the place files' rule)
+        # the method of the horizon: the lower error of the two regressions over the last two years (the place files' rule until chain 795)
         cands = [m for m in ("regression", "regression_recent") if mae[m] is not None]
         method = min(cands, key=lambda m: mae[m]) if cands else "regression"
         shown = mae[method] is not None and mae["week_ago"] is not None and mae[method] < mae["week_ago"]

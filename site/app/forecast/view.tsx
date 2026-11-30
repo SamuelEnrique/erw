@@ -35,7 +35,7 @@ import { WEATHER_LABEL, WEATHER_METHODS, WEATHER_SPANS } from "@/lib/predict";
 import { predictAhead, predictIndex, predictLedger, predictPlace, predictScores } from "@/lib/predictfiles";
 // session 10409 (chain 720, part E): the views of what the files gained on 27 November 2026 (app/forecast/lines.tsx)
 import { predictRtPrice, predictWindSolar } from "@/lib/predictfiles";
-import { plainMethods } from "@/lib/predict";
+import { methodDayWords, plainMethods, walkForward } from "@/lib/predict";
 import { RealTimeSection } from "./realtime";
 import { BandCheck, FilingCheck, NetDemand, WeatherForecastLine, WindSolarDay } from "./lines";
 // session 10410: wind and solar by month and hour, and the downloads of the new lines
@@ -86,7 +86,7 @@ const MethodHead = ({ m, scores }: { m: string; scores: ScoresFile | null }) => 
 function sourceWords(slot: Slot, ser: PlaceSeries, s: SeriesKey, scores: ScoresFile | null): string {
   const made = ser.made_utc ? `made ${localWords(ser.made_utc, slot.place.time)} (${utcWords(ser.made_utc)})` : "the hour it was made is not in the file";
   const op = s === "price" ? "No operator publishes a price forecast." : `${OPERATOR}: ${methodWhat(scores, "operator") || "the operator's own day-ahead forecast, as the warehouse holds it"}.`;
-  return `${LABEL}: a model's output (tier derived), not a published figure; ${made}; method: ${methodWords(ser.method ?? "not said")}. ${op} Built from the ERW's tables ${(slot.file?.tables ?? []).join(", ") || "(none named)"}; method note ${ser.method_note}.`;
+  return `${LABEL}: a model's output (tier derived), not a published figure; ${made}; method: ${methodWords(ser.method ?? "not said")}${methodDayWords(ser)}. ${op} Built from the ERW's tables ${(slot.file?.tables ?? []).join(", ") || "(none named)"}; method note ${ser.method_note}.`;
 }
 
 /** The place's heading: its name, and on hover the hour the forecast was made and the method the place uses. */
@@ -570,7 +570,7 @@ function AllPlacesPeak({ index, scores, metric, chosen }: { index: PredictIndex;
             ...FOUR.map((m) => {
               const c = g.get(m), v = c ? c[metric] : null;
               return !c || v === null ? <NotHeld key={m} words={shortHeld(c?.held ?? null)} why={c?.held ? `${methodWords(m)}: ${c.held}.` : "No score of the peak is in the file for this method."} />
-                : <Num key={m} check={pfKey("predict/scores.json", ["rows", c.i, mcol])} raw={v} source={`${methodWords(m)}, ${placeWords(p)}, the day's peak over the last two years: ${METRIC_WORDS[metric].toLowerCase()} of the method's highest hour of a day, ${mu}${m === "erw" ? "; the method whose peaks missed least in those days, chosen as the place's own table says" : ""}. site/data/predict/scores.json, row ${c.i}.`}>{scoreWords(v, metric, unit)}</Num>;
+                : <Num key={m} check={pfKey("predict/scores.json", ["rows", c.i, mcol])} raw={v} source={`${methodWords(m)}, ${placeWords(p)}, the day's peak over the last two years: ${METRIC_WORDS[metric].toLowerCase()} of the method's highest hour of a day, ${mu}${m === "erw" ? walkForward(scores) ? "; each day by the method whose peaks missed least over the two years before it, as the place's own table says" : "; the method whose peaks missed least in those days, chosen as the place's own table says" : ""}. site/data/predict/scores.json, row ${c.i}.`}>{scoreWords(v, metric, unit)}</Num>;
             })] };
         })} />
     </div>

@@ -9,7 +9,8 @@ can start earlier wherever the hub's prices are held earlier: ERCOT's from Janua
 1 July 2016 on predict_data.demand_panel_long, for the six places of the place files and the four hubs of
 price_hubs.json, with the same methods, fits, hour of making and horizons, and scores it by calendar year. SPP's and
 CAISO's prices begin in 2018 and 2023, so their places start where they did. Nothing in the place files or in
-price_hubs.json changes; the method in every year is the one chosen now on the last two years.
+price_hubs.json changes; the method of each day is chosen walking forward, on the two years that end the day before it
+(chain 795; predict_score.walk_choice), and `method` is the one for the first day still to come.
 
 Writes site/data/predict/long_price.json. Reads only warehouse tables; writes no table.
 
@@ -37,7 +38,9 @@ METHODS = ["erw", "yesterday", "week_ago", "regression"]
 WHAT = ("the day-ahead price forecast's walk-forward backtest from 1 July 2016, on the demand of EIA's six-month files "
         "before July 2018 (eia930_all_history) and the hourly table after: the same methods, fits, hour of making and "
         "horizons as the place files and price_hubs.json, scored by the calendar year of the target day on the hours "
-        "every method holds (MAPE over hours of at least 5 USD/MWh); erw is the method chosen now in every year. Where a "
+        "every method holds (MAPE over hours of at least 5 USD/MWh); erw is, day by day, the method with the lowest error over the "
+        "two years that end the day before it (yesterday's same hour while fewer than 60 scored days are held), so no day is "
+        "scored by a method chosen on it. Where a "
         "hub's prices begin after 2016 (SPP 2018, CAISO 2023) the span starts where its prices allow. The place files' and "
         "price_hubs.json's backtests are unchanged")
 
@@ -48,9 +51,7 @@ def one(place, hub_col, demand_place, pp, dem, ref, gas):
         warnings.simplefilter("ignore", RuntimeWarning)
         res = price.place_forecasts(pp[hub_col], tz, dem[demand_place].dropna(), tz, gas, hp=1, hd=3)
     hr = demand.hourly(res, first=FIRST)
-    choice, maes = score.choose(hr, price.METHODS)
-    for suf in ("", "_lo", "_hi"):
-        hr["erw" + suf] = hr[choice + suf]
+    choice, maes, walk = score.choose_walk(hr, price.METHODS, 1, hr["day"].max() + pd.Timedelta(days=1))   # hp=1
     years = []
     for y in sorted(hr["day"].dt.year.unique()):
         sm = score.summary(hr[hr["day"].dt.year == y], METHODS, mape_floor=price.MAPE_FLOOR)
@@ -61,7 +62,8 @@ def one(place, hub_col, demand_place, pp, dem, ref, gas):
             "method_mae_last_2_years": {m: run.num(v, 2) for m, v in maes.items()}, "first_target": FIRST.strftime("%Y-%m-%d"),
             "first_scored_day": run.day_str(first) if pd.notna(first) else None,
             "all": score.summary(hr, METHODS, mape_floor=price.MAPE_FLOOR), "band_coverage_pct": score.coverage(hr, "erw", days=100000),
-            "by_year": years}
+            "by_year": years, "chosen_rule": score.CHOSEN_RULE, "method_runs_columns": score.RUNS_COLUMNS,
+            "method_runs": score.method_runs(walk, hr["day"])}
 
 
 def main(argv=None):

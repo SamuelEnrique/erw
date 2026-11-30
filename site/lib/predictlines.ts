@@ -9,7 +9,7 @@
 //
 // This module holds those shapes and the pure functions the page and its tests share. Nothing is filled or worked out
 // beyond what a file holds: a value a file holds as null is a blank with the file's own reason, never a zero.
-import type { Cell, Scored, SummaryPart } from "@/lib/predict";
+import { methodDayWords, type Cell, type Chosen, type Scored, type SummaryPart } from "@/lib/predict";
 
 const numOf = (v: Cell | undefined): number | null => (typeof v === "number" && Number.isFinite(v) ? v : null);
 const strOf = (v: Cell | undefined): string | null => (typeof v === "string" && v ? v : null);
@@ -168,7 +168,8 @@ export type RtHub = {
   long_backtest?: LongBacktest | null;
 };
 /** The backtest as far back as a hub's prices allow, scored over the whole span and year by year. The method is the
- *  one chosen now, so the earlier years test the rule and do not choose. */
+ *  one chosen now, so the earlier years test the rule and do not choose (the real-time price; the day-ahead price's and
+ *  demand's longer files choose each day's method before it since chain 795). */
 export type LongBacktest = {
   what?: string; first_target?: string | null; method?: string | null; all?: SummaryPart | null; band_coverage_pct?: number | null;
   by_year?: (SummaryPart & { year: number })[] | null;
@@ -191,7 +192,7 @@ export type PriceHub = {
   tomorrow_columns?: string[]; tomorrow?: Cell[][] | null; tomorrow_held?: string | null; operator_held?: string | null;
   history_columns?: string[]; history?: Cell[][] | null; summary?: Record<string, SummaryPart | null | undefined> | null;
   method_mae_last_2_years?: Record<string, number | null>;
-};
+} & Chosen;
 export type PriceHubsFile = {
   example?: boolean; contract?: string; built: string | null; tier?: string; label?: string; what?: string | null; method_note?: string; made_rule?: string | null;
   methods?: MethodWords[]; hubs: PriceHub[]; rows_columns?: string[]; rows?: Cell[][]; cuts?: Record<string, string> | null;
@@ -338,7 +339,7 @@ export function hubCsv(hub: PriceHub, file: PriceHubsFile, url: string): string 
   const head = [
     `# Energy Research Warehouse (ERW): the ERW forecast of the day-ahead price at ${hub.hub}, hour by hour (site/lib/predictlines.ts hubCsv)`,
     "# ERW forecast: a model's output (tier derived), never a published or official figure. No operator publishes a forecast of its day-ahead price. USD/MWh.",
-    `# Built: ${file.built ?? "not built"} (site/data/predict/price_hubs.json); made ${hub.made_utc ?? "not said"}; method ${hub.method ?? "not said"}; band: ${hub.band ?? "not said"}`,
+    `# Built: ${file.built ?? "not built"} (site/data/predict/price_hubs.json); made ${hub.made_utc ?? "not said"}; method ${hub.method ?? "not said"}${methodDayWords(hub)}; band: ${hub.band ?? "not said"}`,
     `# Rule: ${file.made_rule ?? "not said"}. Method: ${file.method_note ?? "docs/methods/predict_price.md"}. Contract: docs/state/page_files_predict.md`,
     `# part: tomorrow (the day forecast now) or history (a past day, with what happened). ts_utc is the start of an hour, UTC; local_day and local_hour are in the hub's clock (${hub.time}). kind: live (made on the day) or backtest`,
     ...(hub.tomorrow_held ? [`# tomorrow: no row. ${hub.tomorrow_held}`] : []),

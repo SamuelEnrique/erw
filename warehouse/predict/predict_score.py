@@ -9,6 +9,14 @@ import numpy as np
 import pandas as pd
 
 CHOICE_DAYS = 730
+# the walk-forward choice (chain 795; method note predict.md, section 5): the fewest scored days a choice is made from
+# (the band's own minimum, predict_demand.BAND_MIN), the method of a day with fewer, and the rule's name in the files
+CHOICE_MIN_DAYS = 60
+CHOICE_DEFAULT = "yesterday"
+CHOSEN_RULE = "walk_forward_730"
+CHOICE_WORDS = (f"for each target day, the method with the lowest mean absolute error over the two years ({CHOICE_DAYS} days) that end the "
+                "day before it, counting only the scored days whose outcome was held when that day's forecast was made; with "
+                f"fewer than {CHOICE_MIN_DAYS} such days, yesterday's same hour")
 COLUMNS = ["place", "series", "method", "cut", "key", "hours", "mae", "mape", "held"]
 
 
@@ -39,6 +47,126 @@ def choose(hr, candidates, days=CHOICE_DAYS, extra=()):
     maes = {m: metric(c, m)[1] for m in candidates}
     best = min((v, m) for m, v in maes.items() if v is not None)[1]
     return best, maes
+
+
+# ---- the walk-forward choice (chain 795, 29 November 2026) ------------------------------------------------------------
+#
+# The rule, once, for hourly demand, the day's peak and the day-ahead price: the method of target day T is the candidate
+# with the lowest mean absolute error over the scored days D with T - 730 days <= D <= T - lag, where lag is the days
+# between the last day held and the target day when the forecast is made (demand 2, the day-ahead price 1), so T itself
+# and every later day are never read, and neither is a day whose outcome was not held yet. Errors are compared to the
+# decimals the files print and a tie goes to the first name in the alphabet, as `choose` does. Fewer than
+# CHOICE_MIN_DAYS scored days in the window: CHOICE_DEFAULT, the note's naive line, which needs no fit and is not
+# picked by what came later.
+
+
+def first_held(hr, name):
+    """The first day `name` (the operator) is held on, or None when it is not."""
+    if name not in hr.columns or not hr[name].notna().any():
+        return None
+    return hr.loc[hr[name].notna(), "day"].min()
+
+
+def day_errors(hr, candidates, extra=()):
+    """One row a scored day: `n` the hours counted and each candidate's summed absolute error over them. An hour counts
+    when the actual and every candidate are held and, from the first day a name in `extra` (the operator) is held, that
+    name too: before that day no operator's forecast was there to hold an hour to."""
+    c = common(hr, candidates)
+    for e in extra:
+        first = first_held(hr, e)
+        if first is not None:
+            c = c[c[e].notna() | (c["day"] < first)]
+    g = pd.DataFrame({m: (c[m] - c["actual"]).abs() for m in candidates})
+    g["n"] = 1
+    return g.groupby(c["day"]).sum().sort_index()
+
+
+def walk_choice(errors, targets, candidates, lag, default=CHOICE_DEFAULT, days=CHOICE_DAYS, min_days=CHOICE_MIN_DAYS, nd=2):
+    """The method of each day of `targets`, by the rule above, from the rows of `day_errors`. `default`: a method, or a
+    Series of methods by day. Returns a DataFrame by target day: `method`, `by` ("rule" or "default"), `days` (the scored
+    days in its window) and mae_<candidate> (the error over the window, None when the window holds no scored day)."""
+    targets = pd.DatetimeIndex(sorted(set(pd.DatetimeIndex(targets))))
+    held = pd.DatetimeIndex(errors.index)
+    lo = held.searchsorted(targets - pd.Timedelta(days=days), side="left")
+    hi = held.searchsorted(targets - pd.Timedelta(days=lag), side="right")
+    E = errors[list(candidates)].to_numpy(dtype=float)
+    n = errors["n"].to_numpy(dtype=float)
+    rows = []
+    for t, a, b in zip(targets, lo, hi):
+        k = max(0, int(b) - int(a))
+        maes = {m: None for m in candidates}
+        if k:
+            mean = E[a:b].sum(axis=0) / n[a:b].sum()
+            maes = {m: round(float(v), nd) for m, v in zip(candidates, mean)}
+        if k < min_days:
+            method, by = (default if isinstance(default, str) else default[t]), "default"
+        else:
+            method, by = min((v, m) for m, v in maes.items())[1], "rule"
+        rows.append(dict({"method": method, "by": by, "days": k}, **{"mae_" + m: v for m, v in maes.items()}))
+    return pd.DataFrame(rows, index=targets)
+
+
+def choose_walk(hr, candidates, lag, target, extra=()):
+    """The hourly forecast chosen day by day: sets hr's `erw`, `erw_lo` and `erw_hi` to each day's method (the candidate
+    `walk_choice` gives that day) and returns (the method for `target`, its window's {method: mae}, the walk)."""
+    target = pd.Timestamp(target)
+    w = walk_choice(day_errors(hr, candidates, extra), list(hr["day"].unique()) + [target], candidates, lag)
+    m = hr["day"].map(w["method"])
+    for suf in ("", "_lo", "_hi"):
+        if all(c + suf in hr.columns for c in candidates):
+            hr["erw" + suf] = np.select([m == c for c in candidates], [hr[c + suf] for c in candidates], default=np.nan)
+    return w.loc[target, "method"], {c: none_or(w.loc[target, "mae_" + c]) for c in candidates}, w
+
+
+def none_or(v):
+    return None if v is None or pd.isna(v) else float(v)
+
+
+def choose_walk_peak(hr, pk, candidates, lag, target, hourly, extra=()):
+    """The day's peak's own choice, the same rule on the error of the day's highest hour. `pk`: the peak table (`peaks`) of
+    the days every candidate and every name in `extra` hold; the days before the operator's first are added from the
+    candidates alone. A day with too little history takes the hourly forecast's method of that day (`hourly`, the walk of
+    `choose_walk`). Returns (the method for `target`, the walk); the caller sets `erw` with `take_peak`."""
+    target = pd.Timestamp(target)
+    parts = [pk] if len(pk) else []
+    firsts = [d for d in (first_held(hr, e) for e in extra) if d is not None]
+    early = hr[hr["day"] < max(firsts)] if firsts else (hr if extra else hr.iloc[0:0])
+    if len(early):
+        pe = peaks(early, candidates)
+        if len(pe):
+            parts.insert(0, pe[~pe["day"].isin(pk["day"])] if len(pk) else pe)
+    if parts:
+        b = pd.concat(parts, ignore_index=True)
+        b = b[b["actual"] > 0]
+        e = pd.DataFrame({m: (b[m] - b["actual"]).abs().to_numpy() for m in candidates}, index=pd.DatetimeIndex(b["day"])).sort_index()
+    else:
+        e = pd.DataFrame({m: [] for m in candidates}, index=pd.DatetimeIndex([]))
+    e["n"] = 1
+    w = walk_choice(e, list(hourly.index) + [target], candidates, lag, default=hourly["method"], nd=1)
+    return w.loc[target, "method"], w
+
+
+def take_peak(pk, w, candidates):
+    """Set a peak table's `erw` and `erw_hour` to each day's method of the walk `w`."""
+    m = pk["day"].map(w["method"])
+    for suf in ("", "_hour"):
+        pk["erw" + suf] = np.select([m == c for c in candidates], [pk[c + suf] for c in candidates], default=0 if suf else np.nan)
+
+
+RUNS_COLUMNS = ["first_day", "last_day", "method", "by"]
+
+
+def method_runs(w, days):
+    """The walk as runs: [[first_day, last_day, method, by]] over `days`, in order, each run the days that follow one
+    another in `days` with the same method chosen the same way."""
+    out = []
+    for d in sorted(set(pd.DatetimeIndex(days))):
+        s, m, by = d.strftime("%Y-%m-%d"), w.loc[d, "method"], w.loc[d, "by"]
+        if out and out[-1][2] == m and out[-1][3] == by:
+            out[-1][1] = s
+        else:
+            out.append([s, s, m, by])
+    return out
 
 
 def cuts(hr, events, top_n=10, choice_days=CHOICE_DAYS, spike_q=None):

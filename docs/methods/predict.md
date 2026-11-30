@@ -35,7 +35,18 @@ Walking forward one day at a time from **1 July 2019** (a year after the first d
 
 ## 5. The choice, by rule
 
-For each place, the ERW's method (a, b or c) with the **lowest mean absolute error over the last two years of the backtest** (25 November 2024 to 24 November 2026), on the hours where every method and the operator's forecast are held, is the one the page shows as "ERW forecast" (`erw` in the files). On 26 November 2026 the regression is chosen in all 29 places. Because the choice is made on the same two years that are scored, the ERW's row in those two years is the best of three methods there; each method's own row is beside it, unchosen.
+**The walk-forward choice** (decided by chain 795 on 29 November 2026, `docs/reviews/rulings-decided-2026-11-29.md`; the audit of 28 November, finding 4: the method was chosen on the two years it was also scored on). Each day's method is chosen before that day, place by place: **for each target day, the method with the lowest mean absolute error over the two years (730 days) that end the day before it, counting only the scored days whose outcome was held when that day's forecast was made; with fewer than 60 such days, yesterday's same hour.** So no day is scored by a method chosen on it, in the scores or in the live forecast.
+
+- **What is read for day T:** the scored days from T-730 to the last day held when T's forecast is made, T-2 for demand and T-1 for the day-ahead price (its day T-1 is published on T-2). A live forecast made from older figures reads to the last day held.
+- **An hour counts** when the actual and every candidate are held and, from the first day it is held, the operator's forecast too (before that day there is no operator's forecast to hold an hour to; the longer backtest of section 25 starts two years earlier). The price has no operator.
+- **Each place chooses for itself,** and each price hub; the day's peak chooses apart from the hours, on the error of the day's highest hour in MW (section 11).
+- **A tie** at the decimals the files print (0.01 MW or USD/MWh; 0.1 MW for the peak) goes to the first name in the alphabet, as before.
+- **Too little history:** fewer than 60 scored days in the window (the band's own minimum, section 6) is the naive line, yesterday's same hour: it needs no fit, and naming a regression for the first days because it did well later would be choosing on what came after. The day's peak then takes that day's hourly method, as it did when no peak day was held. It covers the first weeks of each place's backtest.
+- **The code:** one function, `walk_choice` in `warehouse/predict/predict_score.py`, for the place files, the price hubs (`price_hubs.json`) and the two longer backtests (`long_backtest.json`, `long_price.json`). The files say `chosen_rule` `walk_forward_730` and give each scored day's method as runs of days (`method_runs`); `method` is the one for the day forecast now, and the ledger holds each live day's. A file without `chosen_rule` was built before the desk's rebuild, by the rule below; every table of this note is of such a build, until it says otherwise.
+- **What keeps its own rule:** the days after tomorrow (section 12), the wind and solar lines, the real-time price (`predict_price.md` section 7).
+- **Not chosen:** one choice on the whole backtest (branch `wip/ready-forecast-whole-backtest`): it is scored on the days it is made on as well.
+
+**Until then, one method a place:** for each place, the ERW's method (a, b or c) with the **lowest mean absolute error over the last two years of the backtest** (25 November 2024 to 24 November 2026), on the hours where every method and the operator's forecast are held, is the one the page shows as "ERW forecast" (`erw` in the files). On 26 November 2026 the regression is chosen in all 29 places. Because the choice is made on the same two years that are scored, the ERW's row in those two years is the best of three methods there; each method's own row is beside it, unchosen.
 
 ## 6. The band
 
@@ -141,7 +152,7 @@ For each place and day, the peak is the highest hourly demand and its local hour
 
 The ERW's peak is closer than the operator's in 5 of 29 places (CENT, NW, FPC, PSCO, SWPP); it names the peak hour exactly more often than the operator in 8 (CAL, MIDA, NW, SW, CISO, FPL, PJM, PSCO), most strikingly in MIDA and PJM, where the operator names the hour on 11.8 percent of days and the ERW on 47.8 percent. The CENT row covers 319 days: the operator's region forecast is missing on many SPP days, and a day enters only when every method holds every hour.
 
-**On the page, every place** (decided by chain 795 on 29 November 2026, `docs/reviews/rulings-decided-2026-11-29.md`). Under the table of every place, with demand, a second table gives the day's peak for every place: one row a place, the days scored and each method's error of its highest hour over the last two years (`AllPlacesPeak` in `site/app/forecast/view.tsx`). It reads one file, the rows of series `demand_peak` and cut `last_2_years` of `scores.json`, which `warehouse/predict/run.py` writes from the same days as the place files' `peak.last_2_years`; a score file with no such row reads "not built yet".
+**On the page, every place** (decided by chain 795 on 29 November 2026, `docs/reviews/rulings-decided-2026-11-29.md`). Under the table of every place, with demand, a second table gives the day's peak for every place: one row a place, the days scored and each method's error of its highest hour over the last two years (`AllPlacesPeak` in `site/app/forecast/view.tsx`). Its ERW column is, since the rebuild of section 5's rule, each day by the peak's method of that day, and its hover says so from the score file's `chosen_rule`. It reads one file, the rows of series `demand_peak` and cut `last_2_years` of `scores.json`, which `warehouse/predict/run.py` writes from the same days as the place files' `peak.last_2_years`; a score file with no such row reads "not built yet".
 
 ## 12. Further ahead (session 10601)
 
@@ -271,6 +282,8 @@ What it says: from February 2026 the two agree to 0.02 point every month, so the
 Session 10601, 19:00 UTC, after section 14: with `regression_recent` chosen in 28 places, the peak's record moved (the files of 16:27 UTC; `runs/c730/table_f.py`). The ERW's peak error falls in most places (TEX from 6.30 to 6.10 percent, SE from 8.11 to 7.80), but rises in CENT from 6.02 to 7.35, where it now trails the operator's 6.61: the method chosen on hourly error is not always the better one for the day's peak. The ERW's peak beats the operator's in 4 places (NW, FPC, PSCO, SWPP), not 5, and it still names the peak hour exactly more often in 8. The table above is the build of 12:27 UTC, kept as it was.
 
 Session 10601, 19:25 UTC: the peak now chooses its own method by the same rule on the peak's error (the candidate whose day peaks missed least over the last two years; `peak.method` in each file). `regression_recent` is the peak's method in 23 places and the regression in 6. CENT goes back to 6.02 percent against the operator's 6.61, and the ERW's peak again beats the operator's in 5 places (CENT, NW, FPC, PSCO, SWPP).
+
+Chain 795 (29 November 2026): that choice is made day by day, before the day (section 5).
 
 ## 16. A day forecast more than once (session 10000, chain 701)
 
@@ -542,7 +555,8 @@ What stays as it was: the place files' backtest, its cuts and the choice. The lo
 fits of 2019 and 2020 (they now see up to 730 days before them where they saw only what was held since July 2018), so
 the longer walk is a file of its own rather than a change to the published one. The ERW's method in every year is the
 one chosen now on the last two years, and the longer walk leaves that choice unchanged at every place (the test holds
-it). The operator is set beside the ERW only on the hours its screened filing holds (`eia930_forecast_error_hourly`,
+it). Since chain 795 each day of the longer walk has the method section 5 gives it, and `method` is the one for the first
+day to come, the same as the place file's when both read to the same day. The operator is set beside the ERW only on the hours its screened filing holds (`eia930_forecast_error_hourly`,
 from July 2018): the history's filed forecasts are not screened for filing errors and are not used.
 
 A caution on the early years: the history's demand is EIA's published series as filed, before the warehouse's own
@@ -797,7 +811,8 @@ contortion (data request 17).
 
 `long_backtest.json` now carries, for each place, the day's peak of section 11 over the longer walk (`peak`): the peak's
 own choice as the place file makes it (the candidate whose day peaks missed least over the last two years, on the days
-the operator also holds), then each year from 2016 scored on the days every ERW method holds every hour, and the
+the operator also holds; since chain 795, day by day, on the two years that end the day before, section 5), then each
+year from 2016 scored on the days every ERW method holds every hour, and the
 operator beside it on the days its screened filing holds (from July 2018). A day whose highest hour is zero or below is
 left out: one such day in the Tennessee region's early files is a filing error, and its percent error would be
 infinite. Built on the tables as window A's daily run refreshed them at 19:20 UTC on 27 November (through 26 November);
