@@ -775,7 +775,7 @@ docs/guide.md, the reader's guide.
 
 ## 10. Every table: the catalogue (generated)
 
-Generated: 2026-11-30T03:12:58Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-11-30T03:07:51Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
+Generated: 2026-11-30T03:56:28Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-11-30T03:55:45Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
 
 715 tables: 540 public, 175 held. Spans and rows move daily: erw.coverage() gives today's.
 
@@ -1523,6 +1523,7 @@ The tools' pages, Economics:
 - /contracts (Power contracts): Where bilateral power contracts are being signed: seller, buyer, product, term, price as filed and delivery point, by the quarter of signing, from the contracts sellers file with FERC.
 - /severance (Severance tax): State production taxes on a month of oil, gas or condensate in Texas, Louisiana and New Mexico: the base rate, the reduced rates and exemptions, and the savings, each rule cited; and, on the Lease tab, the same calculator for every well and month of a lease file, computed in the browser: nothing is sent.
 - /impact (Local impact): Jobs, earnings and state and local taxes of a wind, solar (photovoltaic or concentrating), gas, geothermal, coal or biomass plant or a datacenter, year by year from its construction to the end of its operation, with their present value: two scenarios side by side.
+- /equities (Energy equities): The listed energy companies by segment, the energy indices, and the energy prices beside them: a line over any window, a company's filed figures, two side by side.
 
 The tools' pages, Infrastructure Economics:
 - /cost-of-power/battery (What a battery earns): What a grid battery of your size and duration earned in ERCOT and CAISO from energy and ancillary services together, by year and by stream, and whether it covers its debt, with and without a contract.
@@ -1533,8 +1534,13 @@ The tools' pages, Infrastructure Economics:
 
 The tools' pages, Grid:
 - /grid (The grid): One grid at a time (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP or the Lower 48): what it is doing now, the network of balancing authorities and the power they trade, the energy mix now and since 2001, how much CO2 the power carries, its exchange with its neighbours, and a question box.
+- /conditions (Grid conditions): Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts in force, each a strip on one time axis.
+- /congestion (Congestion): Where the wires were full: the transmission constraints that bound in each operator's day-ahead market, with the shadow price the operator published, and the part of each hub's and zone's price the operator puts down to congestion.
 - /demand (Demand growth): How much more power each grid uses than in 2019, by year, month and hour of the day, and the same growth with the weather taken out; and, on the Consumption tab, electricity sold by state and sector, and where industrial and commercial load grows fastest.
+- /forecast (ERW forecast): The ERW's own day-ahead forecast of demand and price for each region and balancing authority, the operator's own forecast beside it, and how each has scored against what happened.
+- /industry (Energy use by industry): How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects.
 - /curtailment (Curtailment): Wind and solar output curtailed, by grid, by day, month and hour, as a share of available output; where power is priced under USD 5 per MWh, by hub and zone; and what the curtailed energy was worth to a load or a battery.
+- /curtailment/where-when (Where and when power is spare): Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held.
 
 The tools' pages, Infrastructure:
 - /map (Project map): Every EIA generator and ISO queue position on one US map, with filters; and, on the Resources tab, the natural resource itself: wind, sun, geothermal heat, oil and gas basins and plays, hydropower, biomass and offshore wind areas, each from its publisher at its own grain, with the plants, the queue and the datacenters laid over it.
@@ -1544,11 +1550,17 @@ The tools' pages, Infrastructure:
 - /companies (Companies): Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's queue and the NRC's licensees (the policy agencies are held for a license), each with its plants, plans, queue positions and the rows that name it.
 - /deals/capital (Capital flows): Project finance, acquisitions, debt and equity raises in the deal tracker, by quarter, segment and the kind of company that brings the money, with the share that discloses its size.
 
+The tools' pages, States and authorities:
+- /states (Every state): What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who operates its grid, and its emissions: one state, or two side by side.
+- /queues/places (Queues outside the seven grids): The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and every state with people outside the seven grids, with what its queues hold.
+- /storage/places (Batteries in every authority and state): Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned.
+
 The tools' pages, Analysis:
 - /research (Research): Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data, its Stata do-file and its Python file.
 - /events (Events): What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids, the August 2020 heat in CAISO, Winter Storm Elliott and the summer 2023 heat in ERCOT.
 - /policy (Policy): Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones.
 - /thesis (Thesis Builder): Type a niche and get a sourced investment map of it: scope and definitions, trends, the company landscape, the deal funnel, the pipeline, capital, incumbents, risks and policy, every figure with its source.
+- /ai-energy (Energy per AI query, as published): Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own words, with its date and what it measures; nothing averaged, summed or ranked.
 
 The tools' pages, Games:
 - /play/battery (Home battery game): Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have earned.
