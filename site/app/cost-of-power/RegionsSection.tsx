@@ -437,7 +437,11 @@ function PlacePanel({ q, index, id }: { q: Q; index: IndexFile; id: string }) {
       <p className="mt-1 text-xs" data-sr-place-about="1">
         <Tip tip={KIND_TIP[p.kind]}>{KIND_WORDS[p.kind]}</Tip>
         {p.code ? <>, EIA code {p.code}</> : null}
-        {p.members.length > 1 ? <>; its authorities: {p.members.join(", ")}</> : null}
+        {/* chain 795 (the All grids audit of 28 November, finding 1): a region's file names the members its sum counts and
+            those it leaves out; a file built before that names none, and the index's members are listed as they were */}
+        {p.members.length > 1 ? place?.members_counted?.length && place.members_left_out
+          ? <span data-sr-members="counted">; the authorities its demand sums: {place.members_counted.join(", ")}{place.members_left_out.length ? <>; <Tip tip="An authority is counted when it reports at least 90 percent of the hours of the period and the 12 months before it. These are in the region and are in neither its peak, the growth of the peak nor its imports over demand; a year's figure counts an authority that reports 90 percent of that year.">left out of the sum</Tip>: {place.members_left_out.join(", ")}</> : null}</span>
+          : <>; its authorities: {p.members.join(", ")}</> : null}
         {p.ref_hub ? <>; the hub its prices are read at: {p.ref_hub}</> : null}
         ; its clock: {p.tz}
       </p>

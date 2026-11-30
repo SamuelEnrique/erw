@@ -55,7 +55,7 @@ One row a place, one value a column; every value is a count of the place's own f
 | `period` | The last 12 whole calendar months in UTC, the 12 before for growth | 2025-11-01 to 2026-10-31 |
 | `hub-floor` | A hub's price figures need 80 percent of the period's hours | SPP South and CAISO ZP26 held `too few:` until August 2027 |
 | `ref-hub` | The operator's first hub in the builder's list: ERCOT Hub Average, CAISO SP15, SPP North | as listed |
-| `region-sum` | A region's demand and interchange are its members' sums (members reporting 90 percent of hours), not EIA's own region series, which the warehouse holds with gaps for five regions | members' sum |
+| `region-sum` | A region's demand and interchange are its members' sums (members reporting 90 percent of hours), not EIA's own region series, which the warehouse holds with gaps for five regions. The rule stays (decided by chain 795 on 29 November 2026); a region's file names the members its demand sums and those left out (`members_counted`, `members_left_out`), and the panel of an opened region says both: on 28 November 2026 the Northwest's sum leaves out BHBA, SWPW, WACM and WAUW, which reported about 7 and 17 of the 24 months (two retired and two began on 1 April 2026) | members' sum |
 | `notices` | Days with a notice of each group, the groups written above from each operator's own kinds | CAISO and ERCOT only |
 | `threshold` | The first figure in MW or kW in the first 80 characters of the printed threshold, shown beside its text | as written above |
 | `states` | 10 percent of either side's retail sales reaches a state; 85 percent puts a state wholly in one authority | EIA-861, newest year |

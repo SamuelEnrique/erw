@@ -41,6 +41,9 @@ export type TableFile = { built: string; example?: boolean; method?: string; sou
 /** A place's file. A section's own shape is the contract's; the section's drawer reads each by name. */
 export type PlaceFile = {
   built: string; example?: boolean; method?: string; id: string; kind: Kind; code: string; name: string; tz: string; members: string[];
+  /** chain 795: a region's members whose demand is summed, and those left out of the sum (under 90 percent of the two
+   *  years' hours); absent in a file built before them, and for a place of one authority */
+  members_counted?: string[]; members_left_out?: string[];
   sources: Record<string, Source>; sections: Record<string, Record<string, unknown> & { status?: string }>;
 };
 

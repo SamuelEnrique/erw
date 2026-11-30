@@ -615,6 +615,16 @@ def load_places(P, cov):
     return places, bas, dem, reg
 
 
+def members_kept(frame, members):
+    """The members members_sum counts: those that report in at least 90 percent of the span's hours, in the order given
+    (chain 795, 29 November 2026: written in a region's file, so the panel names them and those left out)."""
+    x = frame[frame.ba.isin(members) & frame.v.notna()]
+    if x.empty:
+        return []
+    n = x.groupby("ba").ts_utc.nunique()
+    return [m for m in members if m in n.index and n[m] >= 0.9 * x.ts_utc.nunique()]
+
+
 def members_sum(frame, members):
     """A region's hourly series: its member authorities summed. A member is counted when it reports in at least
     90 percent of the span's hours (a member that has stopped or barely files is left out, and said so in the
@@ -1361,6 +1371,10 @@ def build(out_dir, today=None):
         doc = {"built": built, "example": False, "contract": CONTRACT, "method": METHOD, "license": "public",
                "id": place["id"], "kind": place["kind"], "code": place["code"], "name": place["name"],
                "tz": place["tz"], "members": place["members"], "sources": S.used, "sections": secs}
+        if place["kind"] == "region":      # chain 795: the members its demand sums, and those left out of the sum
+            kept = members_kept(dem[P.wide(dem.ts_utc)], place["members"])
+            doc["members_counted"] = kept
+            doc["members_left_out"] = [m for m in place["members"] if m not in kept]
         write_json(os.path.join(out_dir, place["id"] + ".json"), doc)
         all_sources.update(S.used)
         pk = tight["peak_mw"]["v"]
