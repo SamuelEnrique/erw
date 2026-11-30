@@ -515,6 +515,20 @@ else
   run_other archive "$PYTHON" warehouse/archive/archive.py write
 fi
 
+# Session 11810 (chain 790, Samuel's order of 29 November 2026): held data stays out of public files. A figure of a table
+# that is held, internal or paused, found in a file a visitor can reach or download or in the live set's rules and not in
+# warehouse/metadata/held_public_known.csv, stops the run before the load and before the commit.
+echo "== held data stays out of public files (session 11810)"
+if ! "$PYTHON" warehouse/held_public.py > runs/daily_held_public.out 2>&1; then
+  tail -20 runs/daily_held_public.out
+  health_row held_public failed "$(tail -1 runs/daily_held_public.out | cut -c1-300)"
+  echo "held_public failed: $(tail -1 runs/daily_held_public.out | cut -c1-300)" >> "$status"
+  echo "held data in a public file: the run stops before the live set, the commit and the Redivis draft"
+  exit 1
+fi
+tail -1 runs/daily_held_public.out
+echo "held_public ok" >> "$status"
+
 echo "== Supabase live set (session 10; warehouse/supabase/live_set.yaml)"
 # Session 166 (9 October 2026): the load runs under warehouse/health.py, so a failed load is a row of erw_health, a line
 # of the day's health summary and one line by email the same day (the workflow's "Tell a person what failed" step reads

@@ -321,6 +321,21 @@ export function shedRank(x: Flex, held: number): number {
   return Math.min(held, Math.max(1, Math.round(q * held)));
 }
 
+/** The k-th dearest of a list of prices. Session 11806 (chain 790, part G): the page ran this once for each of 4,000 days and
+ * sorted 720 prices each time, half a second of every request of /cost-of-power; a small k keeps the k dearest in order and
+ * passes over the list once. The same number as sorting the list and reading its k-th (scripts/test-kth-dearest.mjs). */
+export function kthDearest(prices: number[], k: number): number {
+  if (k > 64) return [...prices].sort((a, b) => b - a)[k - 1];
+  const top: number[] = [];
+  for (const v of prices) {
+    if (top.length === k && v <= top[k - 1]) continue;
+    let i = top.length === k ? k - 1 : top.length;
+    while (i > 0 && top[i - 1] < v) { top[i] = top[i - 1]; i -= 1; }
+    top[i] = v;
+  }
+  return top[k - 1];
+}
+
 /** The threshold of each day of consecutive years of day-ahead prices, for a load that turns off: the k-th dearest
  * hourly day-ahead price of the PRIOR_DAYS days before the day; null for a day that is not decided (its prior days
  * are not held, or the load sheds nothing). A day's threshold reads no price of that day or of any later day. */
@@ -340,8 +355,7 @@ export function ruleThresholds(da: (number | null)[][], x: Flex): (number | null
       if (g < span30 || prior.length < NEAR * span30) { out.push(null); continue; }
       const k = shedRank(x, prior.length);
       if (k === 0) { out.push(null); continue; }
-      prior.sort((a, b) => b - a);
-      out.push(prior[k - 1]);
+      out.push(kthDearest(prior, k));
     }
     return out;
   });

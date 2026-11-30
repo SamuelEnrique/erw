@@ -31,7 +31,7 @@ class ThePage(unittest.TestCase):
         self.assertNotIn("supabase", self.page)
 
     def test_it_is_in_no_menu_and_in_review(self):
-        self.assertNotIn('"/industry"', src("site", "lib", "pages.ts"))
+        self.assertIn('{ href: "/industry", label: "Energy use by industry"', src("site", "lib", "pages.ts"))   # session 11405 and chain 795: in the menu
         self.assertNotIn('"/industry"', src("site", "lib", "release.ts"))   # a path with no line is in review
 
     def test_two_of_each_side_by_side(self):

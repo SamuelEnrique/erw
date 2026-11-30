@@ -106,7 +106,7 @@ class ThePage(unittest.TestCase):
         self.assertIn("license needed", src("warehouse", "derived", "congestion_page.py"))
 
     def test_page_is_in_no_menu(self):
-        self.assertNotIn('"/congestion"', src("site", "lib", "release.ts"))
+        self.assertNotIn('"/congestion"', src("site", "lib", "release.ts"))   # in review without a line of its own
 
     def test_page_is_in_the_route_check(self):
         self.assertIn('"/congestion"', src("site", "scripts", "check-routes.mjs"))
