@@ -9,9 +9,9 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 - **Questions gathered:** 129 of the ranked list of 17 November, 227 of the defaults list, and about 195 more from parts 2 to 5 of the review page and the audits of 20, 26 and 28 November (a question asked in two places counted once).
 - **Argued:** 322, in seven batches, by two agents each (one for the change, one for the page as it is, five lines at most, from the evidence only); then decided by the order below; then read cold by three agents that saw none of the argument. The cold read marked about 55 lines: some 20 decisions were changed, most of the others had their reason or figure corrected, and three that stayed split went to Samuel's page.
 - **The answers, 196 lines** (a line may settle several like questions):
-  - **70 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
-  - **7 changes decided that land after the poster** (the three frozen pages), listed at the foot;
-  - **11 changes decided that must first be built**, listed at the foot;
+  - **76 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
+  - **10 changes decided that land after the poster** (the three frozen pages), listed at the foot;
+  - **2 changes decided that must first be built**, listed at the foot;
   - **95 kept as they are**, each with its reason;
   - **13 that are Samuel's** (his page, or a license put off).
 - **The defaults list:** of its 227 lines, 166 by page stand at their defaults (step 5: no evidence moves one), 17 on security are put off by Samuel, and 44 wait on a license, a publisher or the key and are put off with the licenses.
@@ -86,7 +86,7 @@ In the order a fund or a lab would open them.
 
 ### What a battery earns, https://erw-flame.vercel.app/cost-of-power/battery (frozen for the poster)
 
-- **An after-tax NPV (federal income tax and five-year depreciation)?** Yes, after the poster. Step 2, with step 4: the 12 percent hurdle is Lazard's cost of equity, and Lazard's own figures are after tax; the audit and the outside review of 29 November both say a pre-tax NPV at that rate is wrong in kind. The branch is mended first: a tax rate field in grey with its source (21 percent, the federal statute alone; Lazard's structure implies about 40), the "Cash to equity" chart after tax too, and the sentence on the credit. NPV per kW today USD -704.23; after -583.94. With a 30 percent credit: -371.23 before tax today, -276.74 after. NPV, IRR and payback move. Branch `wip/ready-battery-tax`. Undo: its one commit is written here when it lands.
+- **An after-tax NPV (federal income tax and five-year depreciation)?** Yes, after the poster. Step 2, with step 4: the 12 percent hurdle is Lazard's cost of equity, and Lazard's own figures are after tax; the audit and the outside review of 29 November both say a pre-tax NPV at that rate is wrong in kind. The branch is mended first: a tax rate field in grey with its source (21 percent, the federal statute alone; Lazard's structure implies about 40), the "Cash to equity" chart after tax too, and the sentence on the credit. NPV per kW today USD -704.23; after -583.94. With a 30 percent credit: -371.23 before tax today, -276.74 after. NPV, IRR and payback move. Branch `wip/ready-battery-tax`. Ready: `wip/c795-tax` (the rate a field, 21 in grey; at 0 today's figures to the digit; the IRR reads "no single rate"). Undo, when landed: `git revert 7ee819034`.
 - **The battery's credit, at 30 percent by default?** No, the default stays 0. Step 1: your 12 October ruling makes it a field; whether a plant earns it is the plant's own fact. No figure moves.
 - **Degradation at the model's own 1.1 percent a year instead of Lazard's 2.6?** No. Step 3: the note's default and Lazard's printed rate. The measured other case goes on the field's hover, after the poster (words). Today -704.23; it would have been -658.47.
 - **Every dollar at 2 percent inflation?** No. Step 1: no source prints the 2 percent, and your ruling wants each assumption sourced and editable. Today -704.23; it would have been -665.32.
@@ -94,18 +94,18 @@ In the order a fund or a lab would open them.
 - **Carry the charge over midnight?** Not alone, for the same reason; the branch also foresees a whole month of prices where the note says "within the day". Today 80.40; alone 85.90.
 - **Settle energy on 15-minute prices?** Not alone, so that the three move together, though alone it would land near the three (83.64 on the audit's window); it is not built (the desktop's work). Today 80.40.
 - **"4 hours at rated power" as 4.31 MWh stored?** No. Step 2: the page prices Lazard's battery, which delivers about 3.6 MWh per MW, close to the model's 3.71; the hover's words are mended in the desktop's landing tonight (the 18 word-only branches). Today 80.40; it would have been 82.98.
-- **A cap at 500 MW, or a line that warns?** A line that warns, after the poster. Step 1: an upgrade drops nothing the page had, and 500 has no source; step 3: the note already says large sizes are overstated. No figure moves. To be built.
+- **A cap at 500 MW, or a line that warns?** A line that warns, after the poster. Step 1: an upgrade drops nothing the page had, and 500 has no source; step 3: the note already says large sizes are overstated. No figure moves. Ready: `wip/c795-batterywords`, undo `7e551c566`.
 - **The signed note follows the newest months?** Already so on main since 26 November (USD 80.40, November 2025 to October 2026); the ready branch holds an older figure and does not land.
 - **The monthly fold of the storage points: page or download only?** Kept on the page. Step 1: the newer of two page rules of yours drops nothing the page had (16 November); the older one (12 October) named another fold.
 
 ### What a generator earns, https://erw-flame.vercel.app/cost-of-power/seller
 
-- **A contract paid only on the energy the plant still makes?** Yes. Step 1: your ruling of 18 October has solar lose 0.7 percent of its output a year, and the page says a contract is "paid as generated". Breakeven contract price today USD 58.36 per MWh; after 61.50. Branch `wip/ready-seller-ppa-volume`. Undo: `git revert -m 1 ce1d8c02b`.
-- **The 30 percent tax credit at year 0, as on the battery page?** Yes. Step 1: your chain prompt of 20 October says the credit comes at year 0 against equity, as the battery's. Nothing moves at the default (no credit); with a 30 percent credit the default solar plant's USD 368.30 per kW becomes 412.50. Branch `wip/ready-seller-credit-year0`. Undo: `git revert -m 1 01c714e93`.
-- **An after-tax NPV here too?** Yes, together with the battery page, after the poster. Step 2 and step 4, the same reasons; the two pages share one block and one test holds them equal. Today USD -766.62 per kW; after -526.10; the breakeven contract price, after the first line above, 61.50 to about 56.47. Branch `wip/ready-seller-tax`, with the same mend. Undo: its one commit is written here when it lands.
+- **A contract paid only on the energy the plant still makes?** Yes. Step 1: your ruling of 18 October has solar lose 0.7 percent of its output a year, and the page says a contract is "paid as generated". Breakeven contract price today USD 58.36 per MWh; after 61.50. Branch `wip/ready-seller-ppa-volume`. Undo: `git revert -m 1 ce1d8c02b`, with `tests/test_audit_generator_4.py` as main had it.
+- **The 30 percent tax credit at year 0, as on the battery page?** Yes. Step 1: your chain prompt of 20 October says the credit comes at year 0 against equity, as the battery's. Nothing moves at the default (no credit); with a 30 percent credit the default solar plant's USD 368.30 per kW becomes 412.50. Branch `wip/ready-seller-credit-year0`. Undo: `git revert -m 1 01c714e93`, with `tests/test_audit_generator_3.py` as main had it.
+- **An after-tax NPV here too?** Yes, together with the battery page, after the poster. Step 2 and step 4, the same reasons; the two pages share one block and one test holds them equal. Today USD -766.62 per kW; after -526.10; the breakeven contract price, after the first line above, 61.50 to about 56.47. Branch `wip/ready-seller-tax`, with the same mend. Ready: the same commit of `wip/c795-tax`.
 - **Every dollar at 2 percent inflation?** No. Step 1: no source for the 2 percent. Today -766.62; it would have been -706.90.
 - **A start cost of USD 50 for the gas peaker?** No. Step 1: every number traces to a source, and this one has none. The published basis (the California monitor's start terms) is noted for a later build. Margin today USD 48.15 per kW; it would have been 37.14.
-- **The merchant plant stops below zero?** No. Step 3: the note says the plant sells every hour, three times, and the branch also takes energy away from contracts that are paid for it. 59.85 stays (60.26). What the page must still say, and will (words, to be built): in California the plant sells 32 percent of its energy below zero, and stopping would add 20.5 percent.
+- **The merchant plant stops below zero?** No. Step 3: the note says the plant sells every hour, three times, and the branch also takes energy away from contracts that are paid for it. 59.85 stays (60.26). What the page must still say, and will (words, ready on `wip/c795-batterywords`, undo `714453aa3`): in California the plant sells 32 percent of its energy below zero, and stopping would add 20.5 percent.
 - **Output per MW at mid-month capacity?** No. Step 3: the note fixes the month's first day. 59.85; it would have been 59.51.
 - **The worst month over every year held, or the last three?** Every year held. Step 3, and it is the more cautious figure: for a contracted 200 MW plant, December 2018, USD 750,064 (the other choice, December 2025, 1,016,595). The page as it opens does not move.
 - **Drop the degradation bar for a gas peaker?** No. Step 1: an upgrade drops nothing the page had.
@@ -147,13 +147,13 @@ In the order a fund or a lab would open them.
 
 ### What a datacenter pays and All grids, https://erw-flame.vercel.app/cost-of-power and https://erw-flame.vercel.app/cost-of-power?view=allgrids (frozen for the poster)
 
-- **A GPU at the datasheet's 1.275 kW, not "about 1.3"?** Yes, after the poster. Step 2: the page's own source gives 10.2 kW for 8 GPUs. USD 0.0691 a GPU-hour becomes 0.0678; 49,310 GPUs for 100 MW becomes 50,277. Branch `wip/ready-datacenter-gpu`, its two notes mended first. Undo: its one commit is written here when it lands.
+- **A GPU at the datasheet's 1.275 kW, not "about 1.3"?** Yes, after the poster. Step 2: the page's own source gives 10.2 kW for 8 GPUs. USD 0.0691 a GPU-hour becomes 0.0678; 49,310 GPUs for 100 MW becomes 50,277. Branch `wip/ready-datacenter-gpu`, its two notes mended first. Ready: `wip/c795-datacenter`, undo `240e4ce14`.
 - **The overhead ratio at 1.09 instead of 1.56?** No. Step 2: 1.56 is the Uptime survey's published industry average; 1.09 is one company's own fleet, and the hover names it. 0.0691 stays (0.0483 the other way).
 - **Prices rising 2 percent a year in the 20-year scenarios?** No. Step 3: the note says no cited figure is held for power, and the battery and generator pages stay flat too. USD 261.19 million stays (299.42 the other way).
 - **California at the load's own price point?** Not yet. Step 3: the note says a hub stands for the site; no real-time table of the three points is held. A data request, not a landing.
-- **Each trend's hover also names the same month a year before?** Yes, after the poster. Step 1: your page standard, two cases side by side; today November 2024 stands beside October 2026. 0 of 132 hovers today; 132 after; no value moves. Branch `wip/ready-allgrids-trend-year-before`. Undo: its one commit is written here when it lands.
-- **The regions' carbon figure only at 80 percent of its hours?** Yes, after the poster. Step 3: the note asks the same 80 percent of prices and of each year. 10 places print today; 9 after (SPP goes blank: 408.2 rests on 64.7 percent of hours), and no December figure rests on 240 hours. Branch `wip/ready-allgrids-carbon-80`. Undo: its one commit is written here when it lands.
-- **The Northwest's members counted over their own hours?** No. Step 3: the note and the replication ask 90 percent of hours, and the branch would move Central's import share onto 61 percent of its hours (`docs/reviews` data request 94). 60,319 MW stays (66,146). The panel will name the members counted and the four left out (words, after the poster, to be built).
+- **Each trend's hover also names the same month a year before?** Yes, after the poster. Step 1: your page standard, two cases side by side; today November 2024 stands beside October 2026. 0 of 132 hovers today; 132 after; no value moves. Branch `wip/ready-allgrids-trend-year-before`. Ready: `wip/c795-allgrids`, undo `3176ef0ad`.
+- **The regions' carbon figure only at 80 percent of its hours?** Yes, after the poster. Step 3: the note asks the same 80 percent of prices and of each year. 10 places print today; 9 after (SPP goes blank: 408.2 rests on 64.7 percent of hours), and no December figure rests on 240 hours. Branch `wip/ready-allgrids-carbon-80`. Ready: `wip/c795-allgrids`, undo `49046fb0c`.
+- **The Northwest's members counted over their own hours?** No. Step 3: the note and the replication ask 90 percent of hours, and the branch would move Central's import share onto 61 percent of its hours (`docs/reviews` data request 94). 60,319 MW stays (66,146). The panel will name the members counted and the four left out (words, after the poster: `wip/c795-allgrids`, undo `8c2be2cec`).
 - **The word "held" in three column names; the section's name, place and opening columns; ERCOT's Panhandle hub; the keyboard stops?** Left. Step 1 for the section (your ruling of 22 October put the question on this tab), step 5 for the rest.
 - **The headline with delivery added?** No. Step 3: the note never adds delivery to the market cost, and a reader can type it. USD 34.07 stays (42.87).
 - **Texas rows at each utility's own rate?** No. Step 4: the branch gives Austin's row Oncor's rate where the page names Austin Energy. USD 8.62 per MWh on every row stays (Houston 6.92).
@@ -179,8 +179,8 @@ In the order a fund or a lab would open them.
 
 ### Power prices, https://erw-flame.vercel.app/prices and https://erw-flame.vercel.app/prices/compare
 
-- **Two hubs compared, A less B?** Yes, to be built with a chooser in place of the branch's typed box. Step 1: your page standard. No figure moves. Not requested tonight.
-- **On-peak and off-peak on a hub's page?** Not as built. Step 2: the published block takes holidays and California's Saturday, and the branch does neither. To be built right.
+- **Two hubs compared, A less B?** Yes, with a chooser in place of the branch's typed box. Step 1: your page standard. No figure moves. Branch `wip/c795-prices`. Undo: `git revert 7a34db960`.
+- **On-peak and off-peak on a hub's page?** Yes, as the published block and the price board count it (holidays off-peak, California's Saturday on-peak), which the ready branch did not. Step 2. SPP North 30.29 all hours; its on-peak and off-peak beside it. Branch `wip/c795-prices`. Undo: `git revert 448a171b0`.
 - **A load-weighted average beside the simple one; any months the reader chooses; the newest whole month on a hub's page?** No to each. Step 3: the note says what a flat load pays, over two fixed windows; the newest month is one link away. SP15 stays 30.27 alone.
 - **Rebuild the comparison so October's SPP hubs are drawn?** Yes: a rerun on the desk, filed as a data request. 34.35 and 25.30 USD per MWh in place of "not held".
 - **The held grids' carbon intensity on the hub comparison?** To your page with the hold's reach (item 4).
@@ -192,7 +192,7 @@ In the order a fund or a lab would open them.
 - **Draw the Northwest's three generation-only authorities?** Yes, each marked as inside the Northwest's total. Step 1: your order of 28 November ("more places") and the note, which says each is shown beside its region's own entry; nothing is added together. Three charts, eight lines. Branch `wip/ready-forecast-nw-genonly`, its words mended. Undo: `git revert b3d975f09`.
 - **The days after tomorrow weekly, not nightly?** No. Step 3: the page asks for a daily forecast; 29 places stay nightly, 35 are weekly already. Filed for the desk: the Sunday steps read the day after a step that can end past midnight, so fix the day once at the run's start.
 - **Take out the days after tomorrow; take out the line with the weather known?** No to both. Step 1: your own chain of 26 November asked for each in this form.
-- **The day's peak table in "Every place"?** Yes, built from one file instead of 64. Step 1: that chain's rule that the score table shows every place and every method. 64 rows added. Not requested tonight: the ready branch reads 64 files a view.
+- **The day's peak table in "Every place"?** Yes, read from one file instead of 64. Step 1: that chain's rule that the score table shows every place and every method. 64 rows, 320 figures added. Branch `wip/c795-forecastpeak`. Undo: `git revert 35835fcdb`.
 - **"Tomorrow" over a day that is not tomorrow?** The heading will name the day. Step 4: the first thing a reader meets is wrong when the files are a day behind. Words only. Branch `wip/c795-forecastday`. Undo: `git revert f5d014c16`.
 - **Lead with the sound months; a sentence where no month is flagged; another flag line than 5 percent; opens on Texas; the blocks' places; "More hubs" a page of its own; EIA-930 from 2015?** Left as built. Step 1 for the first (nothing is hidden) and the last (your order of 27 November), step 3 or 5 for the rest.
 
@@ -295,7 +295,7 @@ In the order a fund or a lab would open them.
 - **Operating and planned inventories of one month?** Yes by a rebuild (the desk's data request 84), no to the guard that would stop the build in any month EIA is late. Step 4. 61 generators, 5,906.7 MW, stop counting twice.
 - **A parent's page sums its subsidiaries?** No. Step 3: the note keeps the parent as a second field, and the ERW holds only part of each family. Duke stays 0 MW operated in its own name (38,147.3 summed).
 - **The filer's own words beside a contract's price?** Yes. Step 2: FERC has the filer state them beside the rate, and the page dropped them. 1,110 cells gain words; no figure moves. Branch `wip/ready-contracts-descriptions`. Undo: `git revert e18df6d31`.
-- **Each quarter of contracts from its own file?** Yes, with the late filers kept (the quarter's own file, and the rows of the newest file signed in that quarter and first filed later), to be built: the ready branch drops 122 late contracts. Step 2: FERC files each quarter in its own file. 2025 Q3 today 273 of 2,129 power rows.
+- **Each quarter of contracts from its own file?** Yes, with the late filers kept (the quarter's own file, and the rows of the newest file signed in that quarter and first filed later); the ready branch dropped 122 of them. Branch `wip/c795-contractsq`; the desk loads the table (22,087 to 27,209 rows). Step 2: FERC files each quarter in its own file. 2025 Q3 today 273 of 2,129 power rows. Undo: `git revert 9ce3e6706`.
 - **Market operators out of "rows signed"; a rate filed as 0; the 6,809 MW ceiling on "MW filed"; merged buyer names; capacity prices converted?** Left. Step 2 (FERC's own dictionary) for the first two, step 3 (the note rules on that column by name) for the third, step 5 for the rest.
 - **The deal tracker: dollars only by kind; a median needs five; a confidence floor; a folded deal's figure carried; the story's grid first?** Left. The page is held and no visitor sees a figure; the last two stay in the note's list for you.
 
@@ -311,10 +311,10 @@ In the order a fund or a lab would open them.
 
 ### Queues, map, tracker and policy, https://erw-flame.vercel.app/queues, https://erw-flame.vercel.app/map, https://erw-flame.vercel.app/datacenters, https://erw-flame.vercel.app/policy
 
-- **Round the queue's sums once, a negative capacity as zero?** Yes, after the poster: a total it moves by 1 MW is also in the datacenter page's download. Step 3: the note's decision 4. Branch `wip/ready-queues-round-once`. Undo: its one commit is written here when it lands.
+- **Round the queue's sums once, a negative capacity as zero?** Yes, after the poster: a total it moves by 1 MW is also in the datacenter page's download. Step 3: the note's decision 4. Branch `wip/ready-queues-round-once`. Ready: `wip/c795-queuesround`, undo its one commit `7365a6c25`.
 - **A hybrid at its largest part; statuses set back to 31 December?** No to both. Step 2: Berkeley Lab counts every part and gives each status. California stays 190,717 MW (129,435).
 - **Berkeley Lab's 749 GW of storage beside the file's 552.7; the recent wait beside the all-years median?** Yes to both. Step 2 for the first (Berkeley Lab prints it, with its link now); step 1 for the second (two cases side by side: PJM 3.15 years, all years, with 5.94 for 2023 to 2025, the All grids tab's own figure). Branch `wip/switch-queues`. Undo: `git revert d3943edc4` (the 749 GW) or `5e739da9c` (the recent wait).
-- **Rhode Island's large-load order of 20 November?** Yes, after the poster, since it adds a row to the datacenter page too. Step 2: the commission's own order. Public changes 94 to 95. Branch `wip/ready-policy-ri-order`. Undo: its one commit is written here when it lands.
+- **Rhode Island's large-load order of 20 November?** Yes, after the poster, since it adds a row to the datacenter page too. Step 2: the commission's own order. Public changes 94 to 95. Branch `wip/ready-policy-ri-order`. Ready: `wip/c795-policyri`, undo its one commit `fae027e8f`.
 - **Records with no score shown as the view opens; a status as of today?** No to both. Step 3 for the first; step 4 for the second: the branch would call postponed rules "In effect".
 - **PJM-wide actions under each state; Michigan's exemption; how long the monitor stays held?** Left. Step 3; the hold is a license question.
 - **Far units at their county's point; planned plants matched with queue requests?** No to both. Step 2 and 3: EIA's own point; megawatts are never added across kinds.
@@ -326,9 +326,9 @@ In the order a fund or a lab would open them.
 - **Say how many flags chance alone would give, in the scanner's own summary?** Yes, for whoever reviews the drafts; no page changes. Step 4. Across 6,797 series: 4.5 if days are independent, 29.5 if they persist, 36.3 if tails are fat. Branch `wip/ready-analysis-chance`. Undo: `git revert 21fee98b2`.
 - **The stored chart of 12 November corrected by one dated line?** Yes. Step 3: the scanner's note names the chart wrong. The line carries its date and EIA's table as read on 17 November (1,034,451 MWh). Branch `wip/switch-research`. Undo: `git revert c56efda13`.
 - **"Hover reads them" under six small charts that give no value?** The words come out. Step 4: they promise what the charts do not do. On the same branch. Undo: `git revert c56efda13` (with the correction).
-- **The statistics block on the deep drafts, with the count of claims?** Not as built. Step 4: its count is one family's, so "this hunt tested" would understate what was tried. To be built over the whole hunt.
+- **The statistics block on the deep drafts, with the count of claims?** Yes, over the whole hunt (2,277 claims over 26 families in chain 502's), where the hunt's files hold it; else "not held". Step 4. No draft's state changes. Branch `wip/c795-analysis2`. Undo: `git revert 261d194d9`.
 - **Tight hours by demand?** No. Step 3: the note defines them by net load. Draft finding 3 stays a draft, shown wrong.
-- **The cheapest hour by a circular mean?** To be built with a trend test that survives midnight; the branch's does not. Step 4. Draft 6 stays a draft.
+- **The cheapest hour by a circular mean?** Yes, with a trend test that survives midnight. Step 4. The drafts move when the hunt next runs. Branch `wip/c795-analysis2`. Draft 6 stays a draft. Undo: `git revert 36eb6ce6f`.
 - **A floor of eight years?** No. Step 1: your rulings of 19 and 20 October set the floors, and eight has no source.
 - **Lags and weekly clusters?** No. Step 3: the note's Newey-West rule stands.
 - **Which test against chance?** Left. Step 5: the audit measures neither.
@@ -357,10 +357,13 @@ In the order a fund or a lab would open them.
 The three demo pages (what a battery earns, what a datacenter pays with its All grids tab, and the network view) are frozen while the demos are recorded. These are decided; their landing is not requested until the desktop says the freeze is over.
 
 - What a battery earns: An after-tax NPV (federal income tax and five-year depreciation)?
+- What a battery earns: A cap at 500 MW, or a line that warns?
 - What a generator earns: An after-tax NPV here too?
+- What a generator earns: The merchant plant stops below zero?
 - What a datacenter pays and All grids: A GPU at the datasheet's 1.275 kW, not "about 1.3"?
 - What a datacenter pays and All grids: Each trend's hover also names the same month a year before?
 - What a datacenter pays and All grids: The regions' carbon figure only at 80 percent of its hours?
+- What a datacenter pays and All grids: The Northwest's members counted over their own hours?
 - Queues: Round the queue's sums once, a negative capacity as zero?
 - Queues: Rhode Island's large-load order of 20 November?
 
@@ -368,17 +371,8 @@ The three demo pages (what a battery earns, what a datacenter pays with its All 
 
 Each is decided as the line above says; no branch that stands ready does it as decided. They are this chain's part E, and what is left of them goes to the next chain.
 
-- What a battery earns: A cap at 500 MW, or a line that warns?
-- What a generator earns: The merchant plant stops below zero?
-- What a datacenter pays and All grids: The Northwest's members counted over their own hours?
 - The Grid: A grid's net export from its own report?
-- Power prices: Two hubs compared, A less B?
-- Power prices: On-peak and off-peak on a hub's page?
 - The ERW forecast: Choose each place's method on days other than the ones it is scored on?
-- The ERW forecast: The day's peak table in "Every place"?
-- Companies: Each quarter of contracts from its own file?
-- Automated Analysis: The statistics block on the deep drafts, with the count of claims?
-- Automated Analysis: The cheapest hour by a circular mean?
 
 ## The defaults list, closed
 
