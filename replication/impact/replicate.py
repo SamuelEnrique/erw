@@ -243,6 +243,8 @@ def property_tax(P, x, i):
         elif kind == "valuation":
             if r.get("requires") == "option" and not option:
                 continue
+            if r.get("requires") == "no_option" and (option or x["levy"] is None):   # Iowa wind with no ordinance: a typed levy only
+                continue
             if x["levy"] is None:
                 return None, None, [r]            # the levy is the reader's and is not given
             base = mw * r["usd_per_mw_value"] if "usd_per_mw_value" in r else spend
@@ -455,7 +457,7 @@ def state_figures(P, jedi, tech, state, given):
 def default_figures(P, tech, state):
     d = defaults(P, tech, state)
     rules = P.rules(tech, state)
-    held = any(r["kind"] not in ("note", "exempt_years", "capacity_option", "own_exempt") and not (r["kind"] == "valuation" and r.get("requires") == "option")
+    held = any(r["kind"] not in ("note", "exempt_years", "capacity_option", "own_exempt") and not (r["kind"] == "valuation" and r.get("requires") in ("option", "no_option"))
                and not r.get("adds_to_property") for r in rules)
     shown = ["mw", "capex", "start", "build", "life", "local", "om", "sales", "taxable", "exempt", "rate"]
     if any(r.get("requires") == "option" for r in rules):

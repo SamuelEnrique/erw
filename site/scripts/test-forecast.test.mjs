@@ -214,6 +214,8 @@ test("the run's Python script recomputes every total of the tool", async () => {
   const sev = (state, v, p) => { const st = state.toUpperCase(); if (!rules.states[st]?.products?.gas) return null; const r = S.compute(rules, { state: st, product: "gas", volume: v, price: p }); return r.baseTotal + r.fees.reduce((a, f) => a + f.amount, 0); };
   const cases = [
     [{ ...F.defaults(P, "land_based_wind", "ia"), iaval: true, levy: 28 }, { ...F.defaults(P, "utility_pv", "mn"), mw: 80 }],
+    // chain 795: Iowa wind without the ordinance, a levy typed, and the reader's own rate with no levy
+    [{ ...F.defaults(P, "land_based_wind", "ia"), levy: 30 }, { ...F.defaults(P, "land_based_wind", "ia"), own: 1, ownyears: 25 }],
     [{ ...F.defaults(P, "natural_gas", "tx"), instate: 60 }, { ...F.defaults(P, "land_based_wind", "sd"), own: null }],
     [{ ...F.defaults(P, "geothermal", "ca") }, { ...F.defaults(P, "land_based_wind", "tx"), own: 1.2, ownyears: 20 }],
     [{ ...F.defaults(P, "land_based_wind", "ks") }, { ...F.defaults(P, "utility_pv", "ks"), own: 0.8, ownyears: 25 }],
@@ -488,7 +490,12 @@ test("a state's own assessment (valuation without the option): applies without t
   near(F.propertyTax(P2, x, 9).tax, 150e6 * 0.03 * 0.060, 1e-12, "the floor");
   assert.equal(F.propertyTax(P2, { ...x, levy: null }, 0).tax, null, "no levy, no figure");
   assert.equal(F.defaults(P, "land_based_wind", "ia").levy, null, "Iowa: no statewide levy held");
-  assert.equal(F.propertyTax(P, { ...F.defaults(P, "land_based_wind", "ia"), levy: 30 }, 3).tax, null, "Iowa still needs its ordinance");
+  // without the ordinance the levy typed is applied to the whole cost (decided by chain 795 on 29 November 2026; no figure until then)
+  near(F.propertyTax(P, { ...F.defaults(P, "land_based_wind", "ia"), levy: 30 }, 3).tax, F.defaults(P, "land_based_wind", "ia").capex * F.defaults(P, "land_based_wind", "ia").mw * 1000 * 0.030, 1e-12, "Iowa without its ordinance: the levy on the whole cost");
+  assert.equal(F.propertyTax(P, F.defaults(P, "land_based_wind", "ia"), 3).tax, null, "no levy, no figure");
+  const iaOwn = { ...F.defaults(P, "land_based_wind", "ia"), mw: 100, capex: 1500, own: 1, ownyears: 25 };
+  near(F.propertyTax(P, iaOwn, 0).tax, 150e6 * 0.01, 1e-12, "no levy: the reader's own rate stands");
+  near(F.propertyTax(P, { ...iaOwn, levy: 30 }, 5).tax, 150e6 * 0.03, 1e-12, "a levy typed: the levy on the whole cost, not the own rate");
 });
 
 test("fault 22: every property rule carries its hover words with a citation, and the own rate's words where it acts on one", () => {

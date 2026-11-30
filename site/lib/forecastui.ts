@@ -66,10 +66,10 @@ const EXEMPT_WORDS: Record<string, string> = {
   "ia:utility_pv": "Iowa Code 423.3(90) exempts solar energy equipment, equipment primarily used to collect and convert solar radiation or carry it to a point of use: the modules and inverters, 67.2 percent of the tax on JEDI's materials and equipment. Racking and wiring are not named.",
 };
 
-/** fault 7: a statute's capacity or production tax is held for this technology and state (Iowa's valuation is optional, so
- *  the reader's own rate stays offered there) */
+/** fault 7: a statute's capacity or production tax is held for this technology and state (Iowa's valuation is optional, and
+ *  its rule without the ordinance needs a typed levy, so the reader's own rate stays offered there) */
 export const statuteHeld = (t: TechKey, s: string, P: Params) =>
-  (P.property.states[s]?.rules ?? []).some((r) => r.technologies.includes(t) && r.kind !== "note" && !(r.kind === "valuation" && r.requires === "option") && r.kind !== "exempt_years" && r.kind !== "capacity_option" && r.kind !== "own_exempt" && !r.adds_to_property);
+  (P.property.states[s]?.rules ?? []).some((r) => r.technologies.includes(t) && r.kind !== "note" && !(r.kind === "valuation" && r.requires === "option") && !(r.kind === "valuation" && r.requires === "no_option") && r.kind !== "exempt_years" && r.kind !== "capacity_option" && r.kind !== "own_exempt" && !r.adds_to_property);
 
 export const FIELDS: FieldDef[] = [
   { key: "tech", label: "Technology", unit: "", min: 0, max: DC_IX, whole: true, group: "project",

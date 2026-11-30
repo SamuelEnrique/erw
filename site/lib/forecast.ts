@@ -252,6 +252,9 @@ export function propertyTax(P: Params, x: Inputs, i: number): { tax: number | nu
       else if (r.kind === "valuation") {
         // Iowa's special valuation needs the county's ordinance (the local option); a state's own assessment does not
         if (r.requires === "option" && !x.iaval) continue;
+        // Iowa wind with no ordinance: only with the option off and a levy typed (decided by chain 795 on 29 November 2026);
+        // with no levy the reader's own rate, if any, stands as before
+        if (r.requires === "no_option" && (x.iaval || x.levy === null)) continue;
         if (x.levy === null) return { tax: null, rule: r.id };
         const base = r.usd_per_mw_value !== undefined ? x.mw * r.usd_per_mw_value : spend;
         const pct = r.schedule_pct ? (i < r.schedule_pct.length ? r.schedule_pct[i] : (r.then_pct ?? 0))
@@ -368,7 +371,7 @@ export function run(x: Inputs, rows: Row[], P: Params, sev?: Severance | null): 
   const exempt = rules.find((r) => r.kind === "exempt_years") ?? (x.iaval ? rules.find((r) => r.kind === "capacity_option") : undefined);
   const propNote = propHeld && propGap && exempt ? `exempt for its first ${exempt.years} years; no rule held after them (the reader's own rate fills them)`
     : propHeld ? (propRule === "own" ? "the reader's own rate" : "the state's statute")
-    : rules.some((r) => r.kind === "valuation") ? (x.iaval || !rules.some((r) => r.kind === "valuation" && r.requires === "option") ? "the local levy is not given" : "the county's special valuation is off and no other rule is held")
+    : rules.some((r) => r.kind === "valuation") ? (x.iaval || !rules.some((r) => r.kind === "valuation" && r.requires === "option") || rules.some((r) => r.kind === "valuation" && r.requires === "no_option") ? "the local levy is not given" : "the county's special valuation is off and no other rule is held")
     : rules.some((r) => r.kind === "capacity_option") ? "the local option is off and no other rule is held"
     : "no rule held for this state and technology";
   return {
