@@ -233,7 +233,6 @@ export const MODEL_GAP_VARIABLES = GAP_MODEL.map((v) => MODEL_PREFIX + v);
 /** Decided by chain 795 on 29 November 2026 (entry 85): the same model for a 4-hour battery, beside the 2-hour. */
 export const MODEL_PREFIX_4H = "dayahead_4h_";
 export const MODEL_VARIABLES_4H = MODEL_VARIABLES.map((v) => MODEL_PREFIX_4H + v.slice(MODEL_PREFIX.length));
-export const MODEL_GAP_VARIABLES_4H = GAP_MODEL.map((v) => MODEL_PREFIX_4H + v);
 
 export type Band = {
   /** the price, USD per MWh; null is "at any price" */

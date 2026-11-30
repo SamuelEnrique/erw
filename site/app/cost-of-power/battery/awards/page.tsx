@@ -3,7 +3,7 @@ import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { ChartFrame, InputPanel, SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import {
-  ENTITY, INVENTORY_ENTITY, INVENTORY_TABLE, INVENTORY_VARIABLES, MODEL_ENTITY, MODEL_GAP_VARIABLES, MODEL_GAP_VARIABLES_4H, MODEL_PREFIX_4H, MODEL_TABLE, MODEL_VARIABLES, MODEL_VARIABLES_4H, OFFERS_TABLE, OFFER_VARIABLES, TABLE, VARIABLES, MODEL_PREFIX, energyAwardShare, gapOf,
+  ENTITY, INVENTORY_ENTITY, INVENTORY_TABLE, INVENTORY_VARIABLES, MODEL_ENTITY, MODEL_GAP_VARIABLES, MODEL_PREFIX_4H, MODEL_TABLE, MODEL_VARIABLES, MODEL_VARIABLES_4H, OFFERS_TABLE, OFFER_VARIABLES, TABLE, VARIABLES, MODEL_PREFIX, energyAwardShare, gapOf,
   inventoryOf, kw, monthName, monthsOf, newestComplete, perKw, servicesOf,
   shortMonth, span, summary, whole, years,
   type Month, type Row,
@@ -65,7 +65,7 @@ async function inventoryRows(): Promise<Row[]> {
 /** The model's rows the offers section sets beside the offers: from the offers table's first month on. */
 async function modelGapRows(from: string): Promise<Row[]> {
   return rest<Row>("series", { select: "variable,ts_utc,value", table_name: `eq.${MODEL_TABLE}`, entity: `eq.${MODEL_ENTITY}`,
-    variable: `in.(${[...MODEL_GAP_VARIABLES, ...MODEL_GAP_VARIABLES_4H].join(",")})`, ts_utc: `gte.${from}`, order: "variable,ts_utc" }, HOURLY);   // 4H: the 4-hour battery's column (entry 85)
+    variable: `in.(${MODEL_GAP_VARIABLES.join(",")})`, ts_utc: `gte.${from}`, order: "variable,ts_utc" }, HOURLY);
 }
 
 /** Day-ahead awards by month, USD per kW, stacked: energy net of charging, then ancillary services. A month whose days
@@ -136,7 +136,6 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
   const readGapModel = firstOffer ? await attempt(() => modelGapRows(firstOffer)) : null;
   const gap = read.ok && readOffers.ok && readGapModel?.ok ? gapOf(read.data, offers, readGapModel.data) : null;
   // decided by chain 795 on 29 November 2026 (entry 85): the same model for a 4-hour battery, beside the 2-hour
-  const gap4 = read.ok && readOffers.ok && readGapModel?.ok ? gapOf(read.data, offers, readGapModel.data, MODEL_PREFIX_4H) : null;
   const offersUnread = !readOffers.ok ? readOffers.reason : readGapModel && !readGapModel.ok ? `the model's rows for the same months: ${readGapModel.reason}` : null;
   const ms = monthsOf(read.ok ? read.data : [], readModel.ok ? readModel.data : []);
   const ys = years(ms);
@@ -234,9 +233,7 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
                     <>Awarded over them<span className="mt-0.5 block text-xs opacity-80">USD per kW</span></>,
                     <>The model&apos;s, same months<span className="mt-0.5 block text-xs opacity-80">2-hour battery, day-ahead schedule, USD per kW</span></>,
                     "Awards as a share of the model's",
-                    <span key="y4">The model&apos;s 4-hour, same months<Tip id="awards-model-4h-year" label="the 4-hour battery's year"><span data-awards-4h-year-head="1">The same model for a 4-hour battery over the same months held
-                    whole, and the awards as a share of it. Source: battery_stack_monthly, dayahead_4h rows.</span></Tip></span>,
-                    "Awards as a share of the 4-hour"]}
+                    <span key="y4">The model&apos;s 4-hour, same months<Tip id="awards-model-4h-year" label="the 4-hour battery's year"><span data-awards-4h-year-head="1">The same model for a 4-hour battery over the same months held whole. The awards are a 1.83-hour fleet's, so no share of it is drawn. Source: battery_stack_monthly, dayahead_4h rows.</span></Tip></span>]}
                   rows={ys.map((r) => ({
                     key: r.y,
                     cells: [
@@ -248,7 +245,6 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
                       r.modelComplete === null ? <span key="x" className="text-muted">not set beside it: {r.noModel}</span> : <span key="x" data-awards-model-year={r.y} data-awards-raw={r.modelComplete}>{kw(r.modelComplete)}</span>,
                       r.modelComplete === null || r.awardsComplete === null || r.modelComplete <= 0 ? "" : `${Math.round((r.awardsComplete / r.modelComplete) * 100)}%`,
                       ((y4) => y4?.modelComplete == null ? <span key="x4" className="text-muted">not set beside it{y4?.noModel ? `: ${y4.noModel}` : ""}</span> : <span key="x4" data-awards-model-4h-year={r.y} data-awards-raw={y4.modelComplete}>{kw(y4.modelComplete)}</span>)(ys4.get(r.y)),
-                      ((y4) => y4?.modelComplete == null || y4.awardsComplete === null || y4.modelComplete <= 0 ? "" : `${Math.round((y4.awardsComplete / y4.modelComplete) * 100)}%`)(ys4.get(r.y)),
                     ],
                   }))} />
               </ToolSection>
@@ -270,7 +266,7 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
                 </div>
               </ToolSection>
 
-              <OffersSection gap={gap} gap4={gap4} unread={offersUnread} loaded={offers.length > 0} />
+              <OffersSection gap={gap} unread={offersUnread} loaded={offers.length > 0} />
 
               <RealTimeSection months={rtMonths} basis={readBasis.ok ? basisOf(readBasis.data) : null} unread={readRt.ok ? null : readRt.reason} basisUnread={readBasis.ok ? null : readBasis.reason}
                 points={points} a={q.a} b={q.b} pointA={pointNamed(points, q.a)} pointB={pointNamed(points, q.b)} pointsUnread={readPoints.ok ? null : readPoints.reason} />

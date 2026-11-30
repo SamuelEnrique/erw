@@ -2,15 +2,12 @@
 // chain 795's decision of 29 November 2026, entry 85). The page's own library (lib/storageawards.ts) run on
 // the public tables as the warehouse writes them, cut as the page's reads cut them, so that the figures are
 // pinned with the site's code: the 2-hour and the 4-hour model beside the awards,
-// by month and by year, and the gap in three parts under each; the offers section drawn with both.
+// by month and by year, and the 2-hour model's gap in three parts.
 //   node --import ./scripts/tsx-register.mjs scripts/alt-battery-awards-figures.mjs <tables dir>
 import fs from "node:fs";
 import path from "node:path";
-import { createElement } from "react";
-import { renderToStaticMarkup } from "react-dom/server";
 
 const A = await import("../lib/storageawards.ts");
-const { OffersSection } = await import("../app/cost-of-power/battery/awards/Offers.tsx");
 const dir = process.argv[2];
 function read(table, entity, variables, from = "") {
   const want = new Set(variables), rows = [];
@@ -28,16 +25,14 @@ const fleet = read(A.TABLE, A.ENTITY, A.VARIABLES);
 const model = read(A.MODEL_TABLE, A.MODEL_ENTITY, [...A.MODEL_VARIABLES, ...A.MODEL_VARIABLES_4H]);
 const offers = read(A.OFFERS_TABLE, A.ENTITY, A.OFFER_VARIABLES);
 const firstOffer = offers.reduce((a, r) => (a === "" || r.ts_utc < a ? r.ts_utc : a), "");
-const gapModel = read(A.MODEL_TABLE, A.MODEL_ENTITY, [...A.MODEL_GAP_VARIABLES, ...A.MODEL_GAP_VARIABLES_4H], firstOffer);
+const gapModel = read(A.MODEL_TABLE, A.MODEL_ENTITY, A.MODEL_GAP_VARIABLES, firstOffer);
 const ms2 = A.monthsOf(fleet, model), ms4 = A.monthsOf(fleet, model, A.MODEL_PREFIX_4H);
 const y2 = A.years(ms2).find((y) => y.y === "2026"), y4 = A.years(ms4).find((y) => y.y === "2026");
-const g2 = A.gapOf(fleet, offers, gapModel), g4 = A.gapOf(fleet, offers, gapModel, A.MODEL_PREFIX_4H);
+const g2 = A.gapOf(fleet, offers, gapModel);
 const month = (ms, m) => ms.find((r) => r.m === m)?.model?.total ?? null;
 const parts = (g) => g && { months: g.months, model: g.modelKw, awards: g.awardsKw, gap: g.gapKw, never: g.neverOfferedKw, unawarded: g.offeredNotAwardedKw, price: g.priceKw };
-const html = renderToStaticMarkup(createElement(OffersSection, { gap: g2, gap4: g4, unread: null, loaded: true }));
 process.stdout.write(JSON.stringify({
   july: [month(ms2, "2026-07"), month(ms4, "2026-07")], january: [month(ms2, "2026-01"), month(ms4, "2026-01")],
   year2026: { months: y2.completeMonths, awards: y2.awardsComplete, model2: y2.modelComplete, model4: y4.modelComplete },
-  gap2: parts(g2), gap4: parts(g4),
-  drawn: { cells4h: (html.match(/data-offers-part-4h="/g) ?? []).length, sentence: /data-offers-4h="1"/.test(html) },
+  gap2: parts(g2),
 }));

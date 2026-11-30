@@ -52,9 +52,10 @@ schedule).
   by the same rules; a month the table does not hold for it reads "not held".
 - **By year:** the sum of the year's months per kW (every month held, partial ones with the days they hold); the
   months held whole; the awards over those months; the model over the same months, shown only when the model holds
-  every one of them whole; and the awards as a share of the model, a whole percent. The last two columns are the same
-  two for the 4-hour battery. The seven whole months of 2026 (January to July), in USD per kW: 30.14 for the 2-hour
-  model, which the awards of 6.53 are 22 percent of, and 42.60 for the 4-hour, 15 percent.
+  every one of them whole; and the awards as a share of the model, a whole percent. The last column is the
+  4-hour battery's figure over the same months, with no share: the awards are those of a fleet of 1.83 hours, so a share
+  of a 4-hour model would mostly measure duration. The seven whole months of 2026 (January to July), in USD per kW: 30.14
+  for the 2-hour model, which the awards of 6.53 are 22 percent of, and 42.60 for the 4-hour.
 - **"Why the two differ":** the share of resource-hours that hold a day-ahead energy award is
   `sum(resource_hours_energy_award) / sum(resource_hours)` over every month held, with one decimal; and for the
   newest whole month, `resources_with_award` of `resources`.
@@ -77,10 +78,8 @@ applies them:
   `Pm = sum(model energy revenue per MW) / sum(dayahead_2h_discharged_mwh_per_mw)` and
   `Pa = sum(awards energy revenue per MW) / S`.
 - **Offered and not awarded** = the gap less the other two. Each part's share of the gap is a whole percent.
-- **The same for the 4-hour battery** (the sentence's end and the last two columns of the three-part table; decided by
-  chain 795 on 29 November 2026, entry 85): the same arithmetic on the `dayahead_4h_` variables, drawn only when it
-  covers the same months. January to July 2026, USD per kW: gap 36.07 against 23.61; never offered 13.72 against 9.70;
-  offered and not awarded 23.14 against 14.53; price -0.78 against -0.62. The ancillary table keeps the 2-hour model.
+- **Not split for the 4-hour battery** (decided by chain 795 on 29 November 2026, entry 85, after its second read): the
+  gap between a fleet under two hours long and a 4-hour model is mostly duration, so the three parts are the 2-hour's alone.
 - **Energy:** the share of limit-hours whose curve offers to sell (`limit_mwh_energy_offer / limit_mwh`); MWh per MW
   per day offered at any price, at each price band, at the hour's own price, and sold: each the sum over the months
   of the month's MWh over the month's `mw`, over the sum of `days_held`; a band's share is its MWh over

@@ -2,13 +2,11 @@
 decided by chain 795 on 29 November 2026).
 
 Energy Research Warehouse (ERW). The question (docs/reviews/ruling-impact-battery-awards-2026-11-17.md, line 1): add a
-second column for a 4-hour battery beside the 2-hour, day-ahead model? It is added: "By month", "By year" and the gap in
-three parts carry the 4-hour model's figures beside the 2-hour's (site/lib/storageawards.ts MODEL_PREFIX_4H, monthsOf and
-gapOf with a prefix; the page reads the dayahead_4h rows of battery_stack_monthly). Pinned with the page's own library on
+second column for a 4-hour battery beside the 2-hour, day-ahead model? It is added: "By month" and "By year" carry the
+4-hour model's figures beside the 2-hour's (site/lib/storageawards.ts MODEL_PREFIX_4H, monthsOf with a prefix; the page reads the dayahead_4h rows of battery_stack_monthly). Pinned with the page's own library on
 the public tables (site/scripts/alt-battery-awards-figures.mjs), where they are on the machine (warehouse/output, or the
 folder ERW_TABLES_DIR names): July 2026 USD 2.87 to 4.45 per kW (+54.7 percent); January 2026 11.33 to 14.83; 2026's
-whole months 30.14 to 42.60 (+41.3 percent) against awards of 6.53; the gap 23.61 to 36.07, never offered 9.70 to 13.72,
-offered and not awarded 14.53 to 23.14.
+whole months 30.14 to 42.60 (+41.3 percent) against awards of 6.53.
 
     python -m unittest tests.test_alt_battery_awards_1 -v
 """
@@ -45,14 +43,17 @@ class TheFourHourColumn(unittest.TestCase):
         self.assertEqual(len(y["months"]), 7)
         self.assertEqual((self.kw(y["awards"]), self.kw(y["model2"]), self.kw(y["model4"])), (6.53, 30.14, 42.60))
 
-    def test_the_gap_in_three_parts(self):
-        g2, g4 = self.f["gap2"], self.f["gap4"]
-        self.assertEqual(g2["months"], g4["months"])
+    def test_the_gap_is_the_2_hour_models_alone(self):
+        # the fleet holds under two hours: a 4-hour model's gap, its parts and its share are not drawn (chain 795's second read)
+        g2 = self.f["gap2"]
         self.assertEqual([round(g2[k], 2) for k in ("gap", "never", "unawarded", "price")], [23.61, 9.70, 14.53, -0.62])
-        self.assertEqual([round(g4[k], 2) for k in ("gap", "never", "unawarded", "price")], [36.07, 13.72, 23.14, -0.78])
 
-    def test_the_offers_section_draws_the_columns(self):
-        self.assertEqual(self.f["drawn"], {"cells4h": 4, "sentence": True})
+
+class TheOffersSection(unittest.TestCase):
+    def test_no_4_hour_gap_is_drawn(self):
+        for parts in (("awards", "Offers.tsx"), ("awards", "page.tsx")):
+            with open(os.path.join(SITE, "app", "cost-of-power", "battery", *parts), encoding="utf-8") as f:
+                self.assertNotIn("gap4", f.read())
 
 
 if __name__ == "__main__":
