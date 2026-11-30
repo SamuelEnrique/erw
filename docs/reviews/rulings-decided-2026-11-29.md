@@ -29,7 +29,7 @@ Each landed change names the one commit that reverses it: `git revert <commit>`,
 
 ## Part A: the menu
 
-Ten pages were in no menu. Each has its place now, in the groups of the ruling of 12 October, under a plain noun; the page's own title stays its title everywhere else. One sub-group is new, "States and authorities". `site/lib/release.ts` is not touched: a page with no line of its own is in review. Requested as row 162 (`wip/ready-nav-menu`). Undo: `git revert 5f6eb147c 1b254ff78`. What a stranger sees: the in-review page of those ten addresses heads by name, and the menu lists them greyed. The three grey buttons (Digest, Roundup, Email) are left: Samuel's page, item 9.
+Ten pages were in no menu. Each has its place now, in the groups of the ruling of 12 October, under a plain noun; the page's own title stays its title everywhere else. One sub-group is new, "States and authorities". `site/lib/release.ts` is not touched: a page with no line of its own is in review. Landed at 03:20 UTC on 30 November (row 162, `wip/ready-nav-menu`, in `f36925027`). Undo: `git revert 5f6eb147c 1b254ff78`. What a stranger sees: the in-review page of those ten addresses heads by name, and the menu lists them greyed. The three grey buttons (Digest, Roundup, Email) are left: Samuel's page, item 9.
 
 | Group | Menu name today | Menu name after | Address |
 |---|---|---|---|
