@@ -1222,7 +1222,7 @@ def build_spreads(b, daily, fuels, us_coal):
 
 
 def off_hours(d, tz):
-    """wip/ready-trader-offpeak: the off-peak hours of a local day as trader_view.py counts them: every hour of a weekend
+    """The off-peak hours of a local day as trader_view.py counts them: every hour of a weekend
     day or NERC holiday (23 or 25 on the days the clocks change), the day less its 16 on-peak hours otherwise."""
     day = dt.date.fromisoformat(d[:10])
     a = dt.datetime(day.year, day.month, day.day, tzinfo=ZoneInfo(tz))
@@ -1267,8 +1267,8 @@ def build_week(log):
             if not (len(ds) == 7 and len(vals) >= max(need, 1)):
                 return None
             if v == "da_offpeak_mean_usd":
-                # wip/ready-trader-offpeak (the trader view audit of 26 November, finding 3, for Samuel's ruling): the off-peak
-                # week weighs each off-peak hour once (a weekend day's 24 hours count three times a weekday's 8), not each day
+                # the trader view audit of 26 November, finding 3, decided by chain 795 on 29 November 2026: the off-peak week
+                # is the mean of its hours (a weekend day's 24 hours count three times a weekday's 8), not of its daily means
                 w = [off_hours(d, tz) for d in ds]
                 return sum(x * k for x, k in zip(vals, w)) / sum(w)
             return sum(vals) / len(vals)

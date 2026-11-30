@@ -1,13 +1,12 @@
-"""wip/ready-trader-offpeak (session 11406, chain 770, part C): the other choice of the trader view audit of
-26 November, finding 3 (docs/reviews/trader-model-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+"""The trader view audit of 26 November, finding 3 (docs/reviews/trader-model-audit-2026-11-26.md), decided by chain 795
+on 29 November 2026 (the branch of session 11406): the board's off-peak week is the mean of its hours.
 
-On main the board's week "Off-peak DA" is the mean of 7 daily off-peak means, so a weekend day's 24 off-peak hours
-count as much as a weekday's 8. On this branch warehouse/derived/board_page.py (build_week) weighs each day's mean by
-its off-peak hours (off_hours), which is the mean of every off-peak hour of the week. Measured on the page's own hourly
-files for the week the board of 25 November 2026 shows (19 to 25 November): SP15 42.72 to 39.36, NP15 57.22 to 58.74,
-SPP North 19.08 to 16.61. The site file is rebuilt at landing by the desk (iso_trader_daily on this machine stops on
-22 October). The audit's test (tests/test_audit_trader_3.py on wip/audit-trader-3) is carried: the hour-weighted mean
-it measures is now what build_week's rule gives from the same days."""
+The week's "Off-peak DA" was the mean of 7 daily off-peak means, so a weekend day's 24 off-peak hours counted as much as
+a weekday's 8. warehouse/derived/board_page.py (build_week) weighs each day's mean by its off-peak hours (off_hours),
+which is the mean of every off-peak hour of the week. Measured on the page's own hourly files: the week to 25 November
+2026, SP15 42.72 to 39.36, NP15 57.22 to 58.74, SPP North 19.08 to 16.61; the board of 28 November, SP15 41.08 to 36.95,
+SPP North 24.70 to 21.35; the board of 29 November, SP15 40.71 to 36.34. The site file is rebuilt at landing by the desk:
+a board built before shows the mean of the daily means, one built after the mean of the hours, at every hub alike."""
 import collections
 import datetime as dt
 import json
@@ -43,12 +42,13 @@ def week(hid, end, bp):
     for d in days:
         work = d.weekday() < 5 and d not in bp.pb.nerc_holidays([d.year])
         off = [v for loc, v in by[d] if not (work and 6 <= loc.hour <= 21)]
+        if not off:
+            raise unittest.SkipTest(f"{hid}: the page's hourly file holds no hour of {d}")
         daily.append(sum(off) / len(off))
         weights.append(bp.off_hours(d.isoformat() + "T00:00:00Z", hf["tz"]))
-        self_count = len(off)
-        assert self_count == weights[-1], (d, self_count, weights[-1])
+        assert len(off) == weights[-1], (d, len(off), weights[-1])
         hours += off
-    rule = sum(x * w for x, w in zip(daily, weights)) / sum(weights)   # build_week's rule on this branch
+    rule = sum(x * w for x, w in zip(daily, weights)) / sum(weights)   # build_week's rule
     return sum(daily) / 7, rule, sum(hours) / len(hours)
 
 
@@ -68,22 +68,41 @@ class OffPeakWeekWeighsHours(unittest.TestCase):
         self.assertIn("w = [off_hours(d, tz) for d in ds]", src)
         self.assertIn("return sum(x * k for x, k in zip(vals, w)) / sum(w)", src)
 
-    def test_the_figures_of_the_board_of_25_november(self):
+    PINNED = {("2026-11-25", "caiso-th-sp15-gen-apnd"): (42.72, 39.36), ("2026-11-25", "caiso-th-np15-gen-apnd"): (57.22, 58.74),
+              ("2026-11-25", "spp-sppnorth-hub"): (19.08, 16.61), ("2026-11-28", "caiso-th-sp15-gen-apnd"): (41.08, 36.95),
+              ("2026-11-28", "spp-sppnorth-hub"): (24.70, 21.35), ("2026-11-29", "caiso-th-sp15-gen-apnd"): (40.71, 36.34),
+              ("2026-11-29", "caiso-th-np15-gen-apnd"): (49.12, 47.22), ("2026-11-29", "spp-sppnorth-hub"): (27.53, 25.93)}
+
+    def test_the_figures_of_the_board(self):
         bp = board()
         with open(os.path.join(SITE, "data", "board.json"), encoding="utf-8") as f:
             b = json.load(f)
-        pinned = b["built"].startswith("2026-11-25")   # the audit measured the board of 25 November; another file is measured and printed
         rows = {w["hub"]: w for w in b["week"]}
-        for hid, before, after in (("caiso-th-sp15-gen-apnd", 42.72, 39.36), ("caiso-th-np15-gen-apnd", 57.22, 58.74), ("spp-sppnorth-hub", 19.08, 16.61)):
+        forms = set()
+        for hid in ("caiso-th-sp15-gen-apnd", "caiso-th-np15-gen-apnd", "spp-sppnorth-hub"):
             m = rows[hid]["means"]["da_offpeak_mean_usd"]
             days_mean, rule, hourly = week(hid, dt.date.fromisoformat(m["end"]), bp)
-            self.assertAlmostEqual(days_mean, m["v"], delta=0.005)          # the page's figure on main
-            print(f"{b['built'][:10]} {hid} week to {m['end']}: before {days_mean:.2f}, after {rule:.2f}")
-            if pinned:
-                self.assertEqual(round(days_mean, 2), before)
-            self.assertAlmostEqual(rule, hourly, places=9)                  # the branch's rule is the hour-weighted mean
-            if pinned:
-                self.assertEqual(round(rule, 2), after)
+            self.assertAlmostEqual(rule, hourly, places=9)                  # build_week's rule is the hour-weighted mean
+            pin = self.PINNED.get((b["built"][:10], hid))
+            if pin:
+                self.assertEqual((round(days_mean, 2), round(rule, 2)), pin)
+            was, now = abs(days_mean - m["v"]) < 0.005, abs(rule - m["v"]) < 0.005
+            self.assertTrue(was or now, (hid, m, days_mean, rule))
+            if was != now:
+                forms.add("before" if was else "after")
+        self.assertLessEqual(len(forms), 1, "one rule at every hub: a board built before the change, or after it")
+
+    def test_the_words(self):
+        with open(os.path.join(SITE, "components", "board", "BoardView.tsx"), encoding="utf-8") as f:
+            s = f.read()
+        self.assertIn('da_offpeak_mean_usd: "The mean of every off-peak hour of the latest 7 days, each hour counted once', s)
+        self.assertIn("or 10 or more when a NERC holiday falls among them", s)   # main's words of session 11411, kept
+        for name, words in (("price_board.md", "**The off-peak week is the mean of its hours"), ("price_board.md", "all 24 hours of a CAISO Saturday are off-peak"),
+                            ("trader_view.md", "weighs each day by its off-peak hours, so each hour counts once"), ("trader_view.md", "all of a CAISO Saturday is off-peak")):
+            with open(os.path.join(ROOT, "docs", "methods", name), encoding="utf-8") as f:
+                t = f.read()
+            self.assertIn(words, t)
+            self.assertNotIn(chr(0x2014), t)
 
 
 if __name__ == "__main__":
