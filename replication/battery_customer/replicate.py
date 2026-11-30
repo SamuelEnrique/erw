@@ -30,11 +30,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FIELDS = [
     ("peakKw", 0, 1e6, False, None),
     ("demandCharge", 0, 500, True, None),
-    ("peakRate", 0, 5, True, None),
-    ("offPeakRate", 0, 5, True, None),
+    ("peakRate", 0, 1, True, None),   # USD 1 a kWh (entry 115)
+    ("offPeakRate", 0, 1, True, None),
     ("batteryKw", 0, 1e6, False, None),
     ("batteryKwh", 0, 1e7, False, None),
-    ("peakHours", 0, 24, False, "2"),
+    ("peakHours", 0, 24, False, "4"),   # Seattle City Light's peak-rate hours (entry 10)
     ("days", 0, 31, True, "21"),
     ("roundTrip", 1, 100, False, "86"),
 ]
@@ -71,7 +71,8 @@ def saving(x):
     # a tie is named in this order: the peak itself, then the power, then the energy
     limit = "your peak itself" if shaved == by_peak else "the battery's power" if shaved == by_power else "the battery's energy"
     demand = shaved * x["demandCharge"]
-    out_full, in_full = x["batteryKwh"], x["batteryKwh"] / eta
+    out_full = min(x["batteryKwh"], x["peakKw"] * x["peakHours"])   # no more than the peak through its hours (rule 4)
+    in_full = out_full / eta
     per_day = out_full * x["peakRate"] - in_full * x["offPeakRate"]
     shifts = per_day > 0
     for_peak = shaved * x["peakHours"]
@@ -166,7 +167,7 @@ def headline(cases):
 
 
 def seasons(cases):
-    """The note, section 6: the page's year is twelve of the month typed. Salt River Project's E-32 prices three
+    """The note, section 6: the page's year is twelve of the month typed, or the sum over the seasons typed. Salt River Project's E-32 prices three
     seasons (two summer peak months, four summer, six winter), so the same battery's year by the plan's own seasons
     is set beside twelve of each month."""
     months = [("srp-e32-summer-peak", 2), ("srp-e32-summer", 4), ("srp-e32-winter", 6)]
