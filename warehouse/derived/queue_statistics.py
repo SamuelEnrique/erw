@@ -20,8 +20,8 @@ What counts, in each ISO's own words (the queue connector's STATUS_MAP, warehous
   EXECUTED/COMMERCIAL OPERATION.
   Session 7022: ERCOT's "Completed" was gridstatus's word for a filled "IA Signed" day, a signed agreement; from the
   queue connector's next pull ERCOT is operating only with its day of approval to synchronize (iso_status "Approved for
-  Synchronization"), and a signed agreement alone is waiting ("IA Signed"). The pulls before it still count the
-  agreements as operating; the statistics follow the queue table as pulled.
+  Synchronization"), and a signed agreement alone is waiting ("IA Signed"). Decided by chain 795 on 29 November 2026:
+  the same reading for every pull (OPERATION_BY_DAY): a completed ERCOT position without that day is waiting.
 - still waiting: every other status of the map (active or suspended): ERCOT and CAISO and NYISO and ISO-NE Active; MISO
   Active, Pending Revision Approval, Pending Transfer; SPP's study stages, IA PENDING, IA FULLY EXECUTED/ON SCHEDULE and
   ON SUSPENSION.
@@ -52,6 +52,7 @@ ISOS = ["ercot", "caiso", "nyiso", "miso", "spp", "isone"]
 LABEL = {"ercot": "ERCOT", "caiso": "CAISO", "nyiso": "NYISO", "miso": "MISO", "spp": "SPP", "isone": "ISO-NE"}
 NO_WITHDRAWN = {"ercot"}               # the GIS report lists active and completed positions only
 NO_IN_SERVICE = {"miso", "isone"}      # their tables hold no in-service date
+OPERATION_BY_DAY = {"ercot"}           # chain 795: operating only with a day of approval to synchronize
 REQUESTED_COD = {"spp"}                # the date may be requested rather than achieved
 METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/energy_projects.md"  # no fragment: a "#" in a row ends it for a reader that skips comments
 X_COLS = ["x_iso", "x_entry_year", "x_rule", "x_input_run"]
@@ -60,6 +61,14 @@ X_COLS = ["x_iso", "x_entry_year", "x_rule", "x_input_run"]
 def stats(q, iso):
     """{variable: (value, unit)} for one ISO's positions of one entry year."""
     s = q["status"].fillna("")
+    if iso in OPERATION_BY_DAY and "actual_in_service_date" in q.columns:
+        # decided by chain 795 on 29 November 2026 (docs/methods/interconnection_explorer.md, "ERCOT's two statuses"): an
+        # ERCOT position has reached operation only with a day of approval to synchronize, which the queue connector
+        # writes as actual_in_service_date. The connector reads it so from its pull after session 7022; this
+        # applies the same reading to the pulls before it, where "completed" was a signed agreement. A completed position
+        # without that day is waiting.
+        day = q["actual_in_service_date"].fillna("").astype(str).str.strip()
+        s = s.where(~((s == "completed") & (day == "")), "active")
     mw = pd.to_numeric(q["capacity_mw"], errors="coerce")
     out = {}
     groups = {"entered": pd.Series(True, index=s.index), "operating": s == "completed", "waiting": s.isin(["active", "suspended"]),
@@ -239,7 +248,7 @@ def main(argv=None):
             "gas, other or not_stated (the queue gives no technology), from the queue's fuel_technology; a group with no position in a "
             "year has no row",
             "Rules: docs/methods/energy_projects.md, Queue statistics: each ISO's own status words as warehouse/connectors/iso_queues.py "
-            "maps them; the entry year is the year of the queue date; the wait runs from the queue date to the in-service date",
+            "maps them, and ERCOT operating only with a day of approval to synchronize; the entry year is the year of the queue date; the wait runs from the queue date to the in-service date",
             "Not held: ERCOT's withdrawn positions (its GIS report lists active and completed only), so no ERCOT withdrawal rate; "
             "MISO's and ISO-NE's in-service dates, so no wait for them; SPP's wait reads its Commercial Operation Date, which may be requested, not achieved",
             "Positions with no queue date, counted in no year: " + ", ".join(f"{LABEL[k]} {v}" for k, v in undated.items()),

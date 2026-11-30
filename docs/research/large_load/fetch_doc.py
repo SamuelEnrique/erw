@@ -58,6 +58,9 @@ REFUSED = {
     "conedison.com": "barred: Con Edison's terms bar automated reading (session 2921)",
     "eversource.com": "barred: Eversource's terms bar automated reading (session 2921)",
     "duquesnelight.com": "barred: Duquesne Light answers with a bot challenge (session 2921)",
+    # five-tools request 86 (changed-since-audit finding 53): Evergy's Terms and Conditions bar robots, bots, spiders and
+    # scrapers without written permission (docs/research/large_load/notes/kansas_gas_and_electric.md, read 26 November)
+    "evergy.com": "barred: Evergy's Terms and Conditions bar robots, spiders and scrapers (session 11200)",
     # session 5300: hosts whose terms bar robots or automated access, read once by this pass's subagents
     "entergy.com": "barred: the Entergy Corporation Site Terms bar robots, spiders and scrapers (session 5300)",
     "entergylouisiana.com": "barred: Entergy's Site Terms (session 5300)",

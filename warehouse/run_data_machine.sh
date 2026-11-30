@@ -676,6 +676,15 @@ if [ "${COMMIT:-1}" = "0" ]; then
   echo "COMMIT=0: nothing committed"
   exit 0
 fi
+# Session 11810 (chain 790, Samuel's order of 29 November 2026): held data stays out of public files. This machine holds
+# the tables, so the held rows' own figures are looked for; anything new stops the commit, and the files stay uncommitted.
+if ! "$PYTHON" warehouse/held_public.py > runs/daily_held_public.out 2>&1; then
+  tail -20 runs/daily_held_public.out
+  "$PYTHON" warehouse/health.py record --step "dm_held_public" --status failed --reason "$(tail -1 runs/daily_held_public.out | cut -c1-300)"
+  echo "held data in a public file: nothing is committed (runs/daily_held_public.out names each file)"
+  exit 0
+fi
+tail -1 runs/daily_held_public.out
 branch="$(git rev-parse --abbrev-ref HEAD)"
 if [ "$branch" != "main" ]; then
   echo "this checkout is on $branch, not main: the files are built and left uncommitted" | tee -a "$status"

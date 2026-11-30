@@ -56,7 +56,7 @@ The page prints `carbon_intensity_*` figures by hour and by month. No publisher 
 
 | Headline figure | Ours | Published figure | Source | Gap | Reason |
 |---|---|---|---|---|---|
-| The latest hour's demand, net generation and each source's MW (`series\|eia930_all_*`) | EIA's own rows | No other publisher states the hour | ours only: EIA-930's rows as the page reads them (`eia930_all_demand`, `eia930_all_generation`) | none | A reproduction, not a check: the page prints EIA's rows as EIA publishes them |
+| The latest hour's demand, net generation and each source's MW (`series\|eia930_all_*`) | EIA's own rows | No other publisher states the hour | ours only: EIA-930's rows as the page reads them (`eia930_all_demand`, or the hourly snapshot's demand where its hour is newer; `eia930_all_generation`) | none | A reproduction, not a check: the page prints EIA's rows as EIA publishes them |
 | California's generation, EIA-930's | 22,618 MW, the mean of 888 hours from 2026-08-26 to 2026-10-02 | CAISO's own supply figure: 24,358 MW | [CAISO, Today's Outlook, supply](https://www.caiso.com/todays-outlook/supply), as held (`grid_network.md`) | -1,740 MW | EIA's solar reads 944 MW lower and its wind 473 MW lower than CAISO's own; the page draws CAISO's supply from 2025-12-16 (the one join) |
 
 ## The Ask panel's stored answers

@@ -40,7 +40,7 @@ export type Input = {
   choice?: number;                          // New Mexico oil: the conservation rate chosen
   adval?: number;                           // New Mexico: the unit's ad valorem production rate, percent (its district's)
   royaltyPct?: number; trucking?: number;   // New Mexico: royalties (percent of value) and trucking (USD per unit)
-  transport?: number;                       // Louisiana oil and condensate: trucking, barging and pipeline, USD per bbl
+  transport?: number;                       // Louisiana oil: trucking, barging and pipeline, USD per bbl
   option?: { id: string; param?: number; tierPct?: number; period?: string };  // one rate-group option
   credit?: { id: string; tierPct?: number; period?: string };                   // one credit-group option (Texas oil)
 };
@@ -79,7 +79,7 @@ export function compute(rules: Rules, x: Input): Result {
   const p = st?.products[x.product];
   if (!p) throw new Error(`no rules for ${x.state} ${x.product}`);
   const gross = x.volume * x.price;
-  // the deductions each state's rule states: Louisiana's transport on oil and condensate, New Mexico's royalties and trucking
+  // the deductions each state's rule states: Louisiana's transport on oil, New Mexico's royalties and trucking
   let taxable = gross;
   const vd = st.value_deduction;
   if (vd && vd.products.includes(x.product)) {

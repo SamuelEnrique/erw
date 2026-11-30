@@ -34,11 +34,12 @@ import datetime as dt
 import math
 import os
 import re
+import sys
 
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table
+from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, held_grid_codes, now_iso, read_table
 
 NAME = "impact_study"
 TITLE = "IMPACT OF AN EVENT ON A SERIES"
@@ -93,7 +94,9 @@ EVENTS = {
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 INPUTS = {
     "series": {"label": "Series", "default": "ercot_north_rt", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
-    "control": {"label": "Control series", "default": "nyiso_nyc_rt", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
+    # done-line request 591: the default control was NYISO's New York City real-time price, held for a license; SPP South
+    # Hub's day-ahead price is the one other price in USD/MWh on another grid that holds the default event's days
+    "control": {"label": "Control series", "default": "spp_south_da", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
     "event": {"label": "Event, or a date", "default": "uri_2021", "choices": list(EVENTS) + ["date"],
               "words": {**{k: f"{v[0]} (from {v[1]})" for k, v in EVENTS.items()}, "date": "A date I pick (year, month, day)"}},
     "year": {"label": "Year (when a date is picked)", "default": 2024, "choices": list(range(2015, 2027))},
@@ -101,6 +104,31 @@ INPUTS = {
     "day": {"label": "Day", "default": 15, "choices": list(range(1, 32))},
     "window": {"label": "Window: days before and after", "default": 14, "choices": [7, 14, 28, 56], "words": {"7": "7 days", "14": "14 days", "28": "28 days", "56": "56 days"}},
 }
+
+
+# Done-line request 591 (28 November 2026): a grid operator's own prices held for a license (warehouse/metadata/
+# license_status.py, held_grids) are not computed with: the card's default control was NYISO's New York City price, and its
+# 28 daily values, its averages and its line reached the page file, two pictures and the CSV any visitor could open. A
+# series read from a held grid's own price table is refused, the hold its reason, as done-line request 576 has every
+# builder skip a held grid. The EIA-930 demand of the same regions is EIA's and is not held.
+GRID_OF_PREFIX = {"nyiso": "NYISO", "isone": "ISO-NE", "miso": "MISO", "pjm": "PJM", "ercot": "ERCOT", "caiso": "CAISO", "spp": "SPP"}
+
+
+def held_reason(key, held=None):
+    """'license needed: ...' when the series is a grid operator's own price and that grid is held; '' otherwise."""
+    v = SERIES[key]
+    grid = GRID_OF_PREFIX.get(v["entity"].split(":", 1)[0])
+    if not grid:
+        return ""
+    if held is None:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "metadata"))
+        import license_status
+        held = license_status.held_grids()
+    if grid not in held:
+        return ""
+    return (f"license needed: {grid}'s own terms ask for written permission to republish its data, and none is recorded "
+            f"(warehouse/metadata/license_status.csv), so {v['words']} is not computed with. Pick a series of a grid whose "
+            "prices the ERW may show.")
 
 
 def series_for(table, entity, variable):
@@ -116,7 +144,8 @@ def default_control(key):
     unit on another grid (the entity's own name differs), the same variable where one exists. None when none fits."""
     s = SERIES[key]
     grid = lambda v: v["entity"].split(":")[-1][:4] if v["entity"].startswith("eia930:") else v["entity"].split(":")[0]  # noqa: E731
-    others = [k for k, v in SERIES.items() if k != key and v["unit"] == s["unit"] and grid(v) != grid(s)]
+    others = [k for k, v in SERIES.items() if k != key and v["unit"] == s["unit"] and grid(v) != grid(s)
+              and not held_reason(k)]   # done-line request 591: never a held grid's prices
     same = [k for k in others if SERIES[k]["variable"].split("_")[-1][:2] == s["variable"].split("_")[-1][:2]]
     return (same or others or [None])[0]
 
@@ -201,6 +230,11 @@ def compute(params, in_dir=None):
             "series_table": s["table"], "control_table": c["table"], "refusal": why_not, "min_obs": MIN_OBS}
     if why_not:
         return [], meta
+    for k in (sk, ck):
+        held = held_reason(k)
+        if held:
+            meta["refusal"] = held     # done-line request 591: nothing is read from a held grid's prices
+            return [], meta
     if sk == ck:
         meta["refusal"] = f"The control is the series itself ({s['words']}): the difference is zero by construction. Pick another control."
         return [], meta
@@ -208,6 +242,16 @@ def compute(params, in_dir=None):
         meta["refusal"] = (f"The series is in {s['unit']} and the control in {c['unit']}: a difference between them is not a quantity. "
                            "Pick a control in the same unit.")
         return [], meta
+    # session 11405 (wip/ready-held-out, on Samuel's ruling only): a price series of a grid held for a license
+    # (findings_common.held_grid_codes: NYISO, ISO-NE, MISO) is not read. The default control, NYISO New York City,
+    # put 56 of NYISO's daily prices in the public download and a difference computed from them on the card.
+    # EIA's own rows (eia930:...) are not a grid's prices and are not held here
+    held = held_grid_codes()
+    for role, spec in (("series", s), ("control", c)):
+        if spec["entity"].split(":", 1)[0] in held:
+            meta["refusal"] = (f"The {role}, {spec['words']}, is a price of a grid held for a license: its publisher's terms ask for "
+                               "written permission, and none is recorded (license needed). Pick another.")
+            return [], meta
     ys, cs = daily(s, in_dir), daily(c, in_dir)
     meta.update({"series_first": min(ys), "series_last": max(ys), "control_first": min(cs), "control_last": max(cs), "series_days_held": len(ys), "control_days_held": len(cs)})
     d0 = dt.date.fromisoformat(date)

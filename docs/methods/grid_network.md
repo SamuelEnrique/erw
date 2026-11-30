@@ -109,7 +109,7 @@ Measured on 13 October 2026 at 07:57 UTC, with three reads of EIA (`runs/session
 - **The lag is EIA's, and both of its public routes have it.** The page's file was current to the publisher within the hour. There is no fresher public copy of EIA-930 interchange to read.
 - **Why two days.** The hours after 04:00 UTC on 11 October are the first hours of that day in Eastern time, then Central, Mountain and Pacific. On the morning of 12 October EIA published each balancing authority's interchange through the end of its local day of 10 October, and not 11 October. So a local day's interchange is public on the second morning after it: between about 35 hours behind (just after EIA's morning update, about 14:30 UTC) and about 59 hours behind (just before the next).
 - **What the builder adds to that: nothing but the partial hours.** It shows the newest hour in which at least 90 percent as many pairs reported as in the window's median hour. The three hours after it had 129, 97 and 88 of 157 pairs; showing them would draw a network with a third of its lines missing.
-- **Demand is not behind.** EIA publishes demand one to two hours after the hour, and the page shows each grid's demand at its own newest hour.
+- **Demand is not behind.** EIA publishes demand one to two hours after the hour, and the page shows each grid's demand at its own newest hour. The Mix tab's first sentence and its Demand number read the same hourly snapshot (decided by chain 795 on 29 November 2026, ranked entry 24): where the hourly refresh's demand (`demand_src` "hourly", the hour in `demand_recent`, the Network tab's own rule) is of a newer hour than the daily table's newest (`eia930_all_demand`), the snapshot's is drawn, under its key `netsnap|<BA>|demand_mw|<hour>`, and the sentence says so; otherwise the table's, as it was in every case until then. The same hour a week earlier, the Lower 48's demand and the block "Right now: demand" (which says it draws the daily table) stay on the daily table (`site/lib/griddemand.ts`, `site/components/grid/NowView.tsx`). Figures of 17 November: ERCOT 54,008 MW (15 November 23:00 UTC) became 46,760 (17 November 06:00 UTC), PJM 98,443 became 90,018, SPP 33,770 became 30,799, CAISO 23,294 became 23,425; the hour of the day is most of each change.
 - **What would close it:** another source of interchange (each operator's own real-time tie flows), which is seven connectors and, for four of the grids, a license or a ruling. Not built.
 
 ## Who supplies a grid (session 68)
@@ -578,16 +578,20 @@ summed over the years, `pair_days_rule`, `pair_days_confirmed_both_sides`, `pair
 ### From version 3's page, fold "Prices, and what the ring does not say"
 
 - **The outer ring's weight follows the real-time price at the grid's main hub.** It is drawn only where a public
-  price is held for the moment shown: in the replay, for CISO, ERCO, ISNE, MISO, NYIS, SWPP, and for most of them
-  only from September 2024; ERCOT from 2019.
+  price is held for the moment shown: in the replay, for CISO, ERCO and SWPP, CISO and SWPP from 2 September 2024
+  and ERCOT from 2019. The files also carry MISO's prices, which no view draws (MISO is paused, below); they no
+  longer carry NYISO's or ISO-NE's (below). (Session 11412: this line named ISNE, MISO and NYIS among the rings
+  drawn.)
 - **PJM has no ring:** its prices are licensed and not shown.
 - **NYISO and ISO-NE have no ring: their prices are held for a license** (session 11000, 26 November 2026). Their
   terms ask for written permission, which the ERW has not recorded (`warehouse/metadata/license_verdicts.csv`), and
   their prices are held since 21 October 2026. The live week reads the live set, which holds them back; the files of a
   past day and of the June 2025 story still carried them, and until this session the replay printed the day's price
   and drew its ring. Now no view draws a ring or prints a figure of either: the panel reads "license needed" where
-  the price would stand, with the reason on hover (`HELD_PRICE` in `site/lib/networkV3.ts`). That the files themselves
-  still carry the prices is data request 576.
+  the price would stand, with the reason on hover (`HELD_PRICE` in `site/lib/networkV3.ts`). Since the same day the
+  files no longer carry them either (data request 576: `network_daily.py` and `network_stories.py` skip a held
+  grid; the files' hub prices are CISO's, ERCO's, MISO's and SWPP's). (Session 11412: this line said the files still
+  carried them.)
 - **MISO has no ring: it is paused.** MISO's own files are paused since 4 October 2026 while a person reviews its
   terms. Its flows, demand and carbon here are EIA's, which are not paused. So this page shows no figure of MISO's
   price, in the live week, the stories or the replay. (Since session 168 the panel reads "paused while terms are
@@ -745,7 +749,7 @@ Since session 5005 (13 November 2026) `figures_of_the_page.py` keeps the snapsho
 - **Ask: 48 of 59 met; 11 a known difference.** Each of the 11 is an answer asked on 14 or 19 October of the live set, against a copy of its table made on 26 or 30 September or 2 October. The CAISO answers moved with the California join's rebuild; SPP's queue gained a project. One answer's table (`ercot_hub_prices_daily`) is not on the machine.
 - **22 "license needed":** the stored answers of ISO-NE, MISO and NYISO whose tables are held for those grids.
 - **Not replicated:**
-  - the Mix tab's and the Clean tab's latest hours. These are live reads; the package's `mix_now()` applies the rules to rows a reader reads with the site's public key, and this chain read no row of the live set.
+  - the Mix tab's and the Clean tab's latest hours. These are live reads; the package's `mix_now()` applies the rules to rows a reader reads with the site's public key (and, for demand, to the hourly snapshot when it is given), and this chain read no row of the live set.
   - the hourly carbon intensity itself. Its denominators are EIA's per-BA workbooks, which no table holds.
   - the Mix tab's other views, built from EIA's workbooks on the data machine.
 - **The test:** `tests/test_session3703.py`. It runs both computations of the network on the committed snapshot, so the daily run's new snapshot never turns it red. The carbon and Ask checks run where the tables are, and skip in a clean checkout. It also checks the Mix tab's rules on a fixture, the license hold against the site's, the query rules on a fixture, the imports, and both do-files' rules.

@@ -72,8 +72,10 @@ class TheSpecs(unittest.TestCase):
             if fam not in seen:
                 seen.add(fam)
                 top.append(i)
-        self.assertEqual(top[:4], ["batteries_curtailment_hourly", "batteries_curtailment", "batteries_lunch", "impact_study"])
-        self.assertLessEqual(set(top[:4]), set(self.s))
+        # chain 790 (the desk): the impact study prints again, with SPP South Hub's public price as its control (session 11200)
+        self.assertEqual(top[:3], ["batteries_curtailment_hourly", "batteries_curtailment", "batteries_lunch"])
+        self.assertEqual(top[3], "impact_study")
+        self.assertLessEqual(set(top[:3]), set(self.s))
 
     def test_every_number_is_the_charts(self):
         with open(os.path.join(ROOT, "docs", "analysis", "2026-W41", "chart_of_the_week.json"), encoding="utf-8") as f:

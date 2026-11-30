@@ -165,9 +165,9 @@ class TheGate(unittest.TestCase):
         self.assertIn("could not be read", line)
 
     def test_the_command_exits_with_the_skip_code(self):
-        with mock.patch.object(health, "budget", lambda step, day, instead="": (health.SKIP, "x")):
+        with mock.patch.object(health, "model_steps_off", lambda step, instead="": None), mock.patch.object(health, "budget", lambda step, day, instead="": (health.SKIP, "x")):
             self.assertEqual(health.main(["budget", "--step", "roundup"]), 75)
-        with mock.patch.object(health, "budget", lambda step, day, instead="": (0, "x")):
+        with mock.patch.object(health, "model_steps_off", lambda step, instead="": None), mock.patch.object(health, "budget", lambda step, day, instead="": (0, "x")):
             self.assertEqual(health.main(["budget", "--step", "roundup", "--day", DAY]), 0)
 
 

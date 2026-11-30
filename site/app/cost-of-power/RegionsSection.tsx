@@ -21,7 +21,7 @@ import { licenseByGrid, licenseByRow, licenseHeldRow } from "@/lib/license";
 import { pfKey, type Segment } from "@/lib/pagefile";
 import { loadPlace, loadRegions, placePath } from "./regionsdata";
 import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS, LICENSE_NEEDED, NAME_SORT, PLACE_ANCHOR, TABLE_FILE, choiceOf, colIndex, colsDrawn, columnAbout, columnSources, defaultCols, figure, heldKind, heldWhy,
-  monthWords, periodWords, publishersOf, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
+  monthWords, periodClock, periodWords, publishersOf, columnNote, refHubWords, seasonWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
   type About, type Cell, type Choice, type IndexFile, type Kind, type Place, type PlaceFile, type Source, type TableFile, type TableRow } from "./regions";
 import { FrameToStart, RegionsChoices } from "./RegionsChoices";
 import { RegionsDownload } from "./RegionsDownload";
@@ -39,6 +39,28 @@ function siteHolds(table: string | null | undefined, entity: string | null): boo
   return licenseHeldRow(table, null);
 }
 const siteHoldWords = (table: string) => `${LICENSE_NEEDED}: the site holds ${table} for a license (docs/licenses.md), so the figure this file carries is not drawn`;
+/** The table as the section may use it: every cell whose source table the site holds for a license is made a held
+ *  cell, its figure taken out, before anything reads it. A cell's blank alone left its figure in the file the sort and
+ *  the CSV read: sorted by a held column, the rows took the held figures' order, and the CSV printed them (session
+ *  11415, the audit of 28 November 2026, finding 2). On the files of 28 November no cell is such a cell, so nothing a
+ *  reader sees moves. */
+export function shownTable(table: TableFile, index: IndexFile): TableFile {
+  const refOf = new Map(index.places.map((p) => [p.id, p.ref_hub ?? null] as const));
+  const rows = table.rows.map((row) => {
+    let cell: Record<string, { period: string | null; src: string | null; held: string | null }> | undefined;
+    const v = row.v.map((x, ci) => {
+      const own = row.cell?.[String(ci)];
+      if (own?.held || x === null) return x;
+      const src = own?.src ?? table.columns[ci]?.src ?? null;
+      const source = src ? table.sources[src]?.table ?? null : null;
+      if (!siteHolds(source, refOf.get(row.id) ?? null)) return x;
+      cell = { ...(cell ?? row.cell ?? {}), [String(ci)]: { period: own?.period ?? table.columns[ci]?.period ?? null, src, held: siteHoldWords(source as string) } };
+      return null;
+    });
+    return cell ? { ...row, v, cell } : row;
+  });
+  return { ...table, rows };
+}
 const isCell = (x: unknown): x is Cell => !!x && typeof x === "object" && !Array.isArray(x) && "v" in (x as object) && "held" in (x as object);
 const safeUrl = (u: unknown): string | null => (typeof u === "string" && /^https?:\/\/[^\s"<>]+$/.test(u) ? u : null);
 const text = (x: unknown): string => (typeof x === "string" ? x : typeof x === "number" ? String(x) : "");
@@ -73,8 +95,12 @@ function TrendLine({ c, what }: { c: Cell; what: string }) {
   // "five years"): each year's figure by the cell's own arithmetic; a year the file holds too little of is named as
   // not held, never filled
   const yrs = yearPoints(c.years);
-  const years = yrs.held.length ? ` Whole years: ${yrs.held.map((p) => `${figure(p.v, c.unit)} in ${p.y}`).join(", ")}${yrs.none.length ? ` (${yrs.none.join(", ")} not held)` : ""}.` : "";
-  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${years}`;
+  const years = yrs.held.length ? ` Whole years: ${yrs.held.map((p) => `${figure(p.v, c.unit)} in ${p.y}`).join(", ")}${yrs.none.length ? ` (${yrs.none.join(", ")} not held)` : ""}${c.unit === "USD/MWh" ? "; each year's own dollars, not adjusted for inflation" : ""}.` : "";
+  // the first and the last month are 23 months apart and so different months of the year: their gap holds the season,
+  // which a reader would take for a trend (finding 4 of the audit of 28 November 2026: in 61 of the 132 trends of the
+  // files of 28 November the gap is at least twice the change over the same month a year before)
+  const season = seasonWords(first.t, last.t);
+  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${season}${years}`;
   return (
     // its own least width (the line's 96 px and its edge): the shared hover's wrapper is "no wider than its cell", which
     // a table reads as no width at all, and the line then ran over the next column's figure (seen at 390 px)
@@ -100,7 +126,7 @@ function CellView({ c, file, path, what, sources, entity, unit = true, otherwise
 }
 /** The words of a count's hover: what it is, the span it covers, and where it comes from. */
 const about = (label: string, unit: string | null | undefined, period: string | null | undefined, sources: Sources, src: string | null | undefined): string =>
-  [`${withUnit(label, unit)}.`, period ? `Period: ${periodWords(period)}.` : "", sourceWords(sources, src)].filter(Boolean).join(" ");
+  [`${withUnit(label, unit)}.`, period ? `Period: ${periodWords(period)}${periodClock(period)}.` : "", sourceWords(sources, src)].filter(Boolean).join(" ");
 /** A hover's words with the way to their source: a link to the publisher's own report where the file gives its address
  *  (one a source; for a table of several publishers, the place's own operator's), then anything said after it. */
 const withLink = (said: string, sources: Sources, src: string | null | undefined, more?: string): ReactNode => {
@@ -115,9 +141,12 @@ const withLink = (said: string, sources: Sources, src: string | null | undefined
  *  column's hover gave CAISO as the publisher, with a link to CAISO's report, over every operator's figures. */
 function colAbout(table: TableFile, ci: number): { of: About; srcs: string[]; tip: (more?: string) => ReactNode } {
   const col = table.columns[ci], srcs = columnSources(table, ci), base = columnAbout(table, ci);
-  if (srcs.length <= 1) return { of: base, srcs, tip: (more) => withLink(about(col.label, col.unit, base.period, table.sources, base.src), table.sources, base.src, more) };
+  // where a price is read, its clock and its dollars; that the queue is of generators (finding 3 of the audit)
+  const note = columnNote(col);
+  const said = (s: string) => (note ? `${s} ${note}` : s);
+  if (srcs.length <= 1) return { of: base, srcs, tip: (more) => withLink(said(about(col.label, col.unit, base.period, table.sources, base.src)), table.sources, base.src, more) };
   const who = publishersOf(table.sources, srcs);
-  return { of: { period: base.period, src: null }, srcs, tip: (more) => <>{about(col.label, col.unit, base.period, table.sources, null)} Sources: {who.length ? `${who.join(", ")}, ` : ""}one a place; each figure&apos;s own source is in its hover.{more ? <> {more}</> : null}</> };
+  return { of: { period: base.period, src: null }, srcs, tip: (more) => <>{said(about(col.label, col.unit, base.period, table.sources, null))} Sources: {who.length ? `${who.join(", ")}, ` : ""}one a place; each figure&apos;s own source is in its hover.{more ? <> {more}</> : null}</> };
 }
 
 // ---- the table of every place ---------------------------------------------------------------------------------------
@@ -125,12 +154,14 @@ function colAbout(table: TableFile, ci: number): { of: About; srcs: string[]; ti
 function TableCell({ table, row, ci, place, of }: { table: TableFile; row: TableRow; ci: number; place: Place | undefined; of: About }) {
   const col = table.columns[ci], r = readCell(table, row, ci);
   const source = r.src ? table.sources[r.src]?.table ?? null : null;
-  const what = `${col.label}, ${row.name}`;
+  // a price's own hover names the hub it is read at (finding 3 of the audit): the table's row names a place, not a hub
+  const hub = col.section === "price" || col.section === "congestion" ? refHubWords(place?.ref_hub) : null;
+  const what = `${col.label}, ${row.name}`, whatAt = hub ? `${what}, at the ${hub}` : what;
   const held = r.held ?? (siteHolds(source, place?.ref_hub ?? null) ? siteHoldWords(source as string) : null);
   if (held) return <Held held={held} what={what} table={source} />;
   const body = r.v !== null ? <Fig file={TABLE_FILE} path={["rows", { id: row.id }, "v", ci]} v={r.v} unit={col.unit} /> : <span>{utcWords(r.words ?? "")}</span>;
   // a cell whose period or source is not the one its column's hover gives says its own in a hover of its own
-  return sameAbout({ period: r.period, src: r.src }, of) ? body : <Tip tip={withLink(about(what, col.unit, r.period, table.sources, r.src), table.sources, r.src)} plain data={{ "sr-own": "1" }}>{body}</Tip>;
+  return sameAbout({ period: r.period, src: r.src }, of) ? body : <Tip tip={withLink(about(whatAt, col.unit, r.period, table.sources, r.src), table.sources, r.src)} plain data={{ "sr-own": "1" }}>{body}</Tip>;
 }
 
 function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile; index: IndexFile }) {
@@ -443,7 +474,9 @@ export function RegionsSection({ q }: { q: Q }) {
       </p>
     ));
   }
-  const { index, table } = got;
+  const { index } = got;
+  // the site's own holds applied to the table before the sort, the CSV and the cells read it (finding 2 of the audit)
+  const table = shownTable(got.table, index);
   const c = choiceOf(q, table, index);
   const rows = rowsShown(table, c), cols = colsDrawn(table, c);
   const counts = Object.fromEntries(KINDS.map((k) => [k, table.rows.filter((r) => r.kind === k).length])) as Record<Kind, number>;

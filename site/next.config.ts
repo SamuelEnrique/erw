@@ -204,4 +204,7 @@ const nextConfig: NextConfig = {
 const traced = (nextConfig.outputFileTracingIncludes ??= {});
 traced["/cost-of-power"] = [...(traced["/cost-of-power"] ?? []), "./data/siting/regions/*.json"];
 
+// session 11803 (chain 790): the demos' recordings are read by a name of the address at request time (lib/demos.ts)
+for (const p of ["/demos", "/demos/*", "/demos/media/*"]) traced[p] = ["./data/demos/*"];
+
 export default nextConfig;

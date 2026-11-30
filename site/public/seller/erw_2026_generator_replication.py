@@ -28,7 +28,8 @@ MW, FOM_USD_KW_YEAR, CAPEX_USD_KW, DEBT_SHARE, DEBT_RATE, DEBT_YEARS = 100, 12.5
 # (the eleventh assumption) the asset's life, 35 years, no degradation
 HURDLE, LIFE_YEARS, PPA_YEARS = 0.12, 35, 35
 # Session 304: solar's degradation default is 0.7 percent a year since session 298 (NREL ATB 2025; the owner's ruling 7a of 18
-# October 2026): the market revenue of year t is the last twelve months' times (1 - DEG) ** (t - 1); the contract's share is not cut
+# October 2026): the market revenue of year t is the last twelve months' times (1 - DEG) ** (t - 1); chain 795 (29 November 2026): a contract
+# as generated is paid on the energy the plant still makes, which falls the same way
 DEG = 0.007
 
 
@@ -143,8 +144,11 @@ def numbers(rows):
     # session 304: the sum of each year's flow to equity at the hurdle rate, the market revenue falling by DEG a year (as the site's finance.ts flows and npv)
     npv_kw = -CAPEX_USD_KW * (1 - DEBT_SHARE) + sum((out["l12_kw"] * (1 - DEG) ** (t - 1) - FOM_USD_KW_YEAR - debt_kw) / (1 + HURDLE) ** t for t in range(1, LIFE_YEARS + 1))
     out["npv_million"] = npv_kw * 1000 * MW / 1e6
-    npv0 = -CAPEX_USD_KW * (1 - DEBT_SHARE) + (-FOM_USD_KW_YEAR - debt_kw) * ppa_annuity + (out["l12_kw"] - FOM_USD_KW_YEAR) * (annuity - ppa_annuity)
-    out["breakeven_ppa"] = -npv0 / (out["l12_energy"] / 1000 * ppa_annuity)
+    # the annuity factors of a quantity that falls by DEG a year, over the PPA term and over the life
+    ppa_falling = (1 - ((1 - DEG) / (1 + HURDLE)) ** PPA_YEARS) / (HURDLE + DEG)
+    life_falling = (1 - ((1 - DEG) / (1 + HURDLE)) ** LIFE_YEARS) / (HURDLE + DEG)
+    npv0 = -CAPEX_USD_KW * (1 - DEBT_SHARE) - FOM_USD_KW_YEAR * annuity - debt_kw * ppa_annuity + out["l12_kw"] * (life_falling - ppa_falling)
+    out["breakeven_ppa"] = -npv0 / (out["l12_energy"] / 1000 * ppa_falling)
     # trailing twelve months
     cum = 0.0
     for i, m in enumerate(table):

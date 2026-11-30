@@ -158,7 +158,10 @@ class CleanInstall(unittest.TestCase):
         self.assertEqual(out["old"], ["iso_dam_hub_prices", {"market": "ercot_dam"}])
 
     def test_a_committed_table_reads_and_cites(self):
-        # energy_deals is one of the tables kept in git (warehouse/output, CLAUDE.md), with coverage.csv and sources.csv
+        # energy_deals was one of the tables kept in git (warehouse/output, CLAUDE.md), with coverage.csv and sources.csv;
+        # session 11405 (decision 1): held, it leaves git, so a clean checkout skips this
+        if not (ROOT / "warehouse" / "output" / "energy_deals.csv").exists():
+            self.skipTest("energy_deals is not on this machine")
         p = self.run_py("import erw\ndf = erw.fetch('energy_deals')\nprint(len(df) > 0, erw.tier('energy_deals'))\n"
                         "print(erw.cite('energy_deals'))\n",
                         {"ERW_DATA_DIR": str(ROOT / "warehouse" / "output")})
@@ -210,9 +213,9 @@ if sys.argv[1] == "block":
     sys.modules["pyarrow"] = None  # import pyarrow raises ImportError, as in a new venv
 import erw
 from erw import api
-s = api._local_columns("energy_deals")
+s = api._local_columns("datacenter_projects")
 print(json.dumps({"none": s is None, "cols": sorted(s) if s else [], "n": {k: len(v) for k, v in (s or {}).items()},
-                  "types": sorted(s["event_type"]) if s else []}))
+                  "types": sorted(s["entity_type"]) if s else []}))
 '''
 
     def run_one(self, mode, cache):
@@ -227,9 +230,9 @@ print(json.dumps({"none": s is None, "cols": sorted(s) if s else [], "n": {k: le
         with tempfile.TemporaryDirectory() as d:
             out = self.run_one("block", Path(d) / "a")
             self.assertFalse(out["none"])
-            self.assertIn("event_type", out["cols"])
+            self.assertIn("entity_type", out["cols"])
             self.assertTrue(out["types"])
-            self.assertEqual(len(list((Path(d) / "a" / "facts").glob("energy_deals_*.json"))), 1)
+            self.assertEqual(len(list((Path(d) / "a" / "facts").glob("datacenter_projects_*.json"))), 1)
             again = self.run_one("block", Path(d) / "a")  # read from the cache
             self.assertEqual(again, out)
 

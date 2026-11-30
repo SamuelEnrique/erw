@@ -19,9 +19,10 @@ export const NOT_HELD: Record<string, string> = {
   caiso: "CAISO's public queue report lists only a few of the requests that entered in 2023 and none that entered later, so its counts for 2023 are the report's rows, far fewer than the requests made that year; Berkeley Lab's Queued Up, on the interconnection queue page, counts them.",
   // session 7518 (chain 304, part B): what ERCOT's "completed" is. The library the queue connector reads ERCOT's report
   // through (gridstatus 0.36.0, ercot.py) writes "Completed" when the report's "IA Signed" date is filled, so the table's
-  // positions_operating for ERCOT is the positions with a signed agreement: on the pull of 30 September 2026 all 44 such
-  // positions of entry year 2025 have a projected operation date still to come and none a date of approval to synchronize
-  ercot: "ERCOT's report lists active and completed positions only, so no withdrawn count and no withdrawal rate are held, and \"Entered\" counts the positions of an entry year that are still in the report, not every request made that year. For ERCOT the count other queues call \"Reached operation\" is the positions whose interconnection agreement is signed, most of a recent year's not yet built, so it is headed \"Agreement signed\" here, and \"No agreement yet\" is the rest; \"Waits counted\" is the positions the report gives a day of approval to synchronize, and the wait runs from the day the screening study started to that day.",
+  // positions_operating for ERCOT was the positions with a signed agreement: on the pull of 30 September 2026 all 44 such
+  // positions of entry year 2025 have a projected operation date still to come and none a date of approval to synchronize.
+  // Decided by chain 795 on 29 November 2026: the builder counts ERCOT by that day of approval, in every pull
+  ercot: "ERCOT's report lists active and completed positions only, so no withdrawn count and no withdrawal rate are held, and \"Entered\" counts the positions of an entry year that are still in the report, not every request made that year. For ERCOT the count other queues call \"Reached operation\" is the positions the report gives a day of approval to synchronize, so it is headed \"Approved to synchronize\" here: ERCOT has approved them to run on its grid, which is not yet commercial operation. A position whose interconnection agreement is signed and that has no such day is still waiting. \"Waits counted\" is the positions the report gives a day of approval to synchronize, and the wait runs from the day the screening study started to that day.",
   miso: "MISO's queue holds no in-service date, so no wait is held.",
   isone: "ISO-NE's queue holds no in-service date, so no wait is held.",
   spp: "SPP's wait reads its Commercial Operation Date, which its queue fills for active and withdrawn positions too: for an operating position it may be the date requested, not achieved.",
@@ -40,15 +41,18 @@ export const STATUSES = [
 export type StatusKey = (typeof STATUSES)[number]["key"];
 
 /** Session 7518 (chain 304, part B): a queue whose status is not what the common word says is headed by what it is.
- *  ERCOT's report has no word for a plant in operation: the table's `operating` group is the positions with a signed
- *  interconnection agreement, and its `waiting` group those with none (NOT_HELD.ercot; the method note, "What a queue
- *  does not hold"). The variables keep their names (positions_operating, mw_waiting): only the words drawn change. */
+ *  ERCOT's report has no word for a plant in operation: the table's `operating` group is the positions with a day of
+ *  approval to synchronize, and its `waiting` group the rest, a signed agreement without that day among them (decided by
+ *  chain 795 on 29 November 2026; NOT_HELD.ercot; the method note, "ERCOT's two statuses"). The variables keep their
+ *  names (positions_operating, mw_operating): only the words drawn change. */
 export const STATUS_WORDS: Record<string, Partial<Record<StatusKey, { label: string; short: string }>>> = {
-  ercot: { operating: { label: "Agreement signed", short: "Signed" }, waiting: { label: "No agreement yet", short: "No agreement" } },
+  ercot: { operating: { label: "Approved to synchronize", short: "Approved" } },
 };
-/** Why a queue has words of its own, for the tip beside its name in the six queues' table (whose columns keep the common words). */
+/** Why a queue has words of its own, for the tip beside the headline number it names and the tip beside its name in the
+ *  six queues' table (whose columns keep the common words). Berkeley Lab's 17 is lbnl_interconnection_queue's count as
+ *  site/data/queues.json holds it (ercot|all, entry year 2022, requests_operating; tests/test_alt_interconnection_1.py). */
 export const STATUS_WHY: Record<string, string> = {
-  ercot: "ERCOT's report has no word for a plant in operation. A position is counted in the first when the report gives a day its interconnection agreement was signed, most of a recent year's not yet built, and in the second when it gives none.",
+  ercot: "ERCOT's report has no word for a plant in operation. A position is counted here when the report gives a day ERCOT approved it to synchronize, by ERCOT's own date; a signed interconnection agreement without that day is still waiting. Approval to synchronize is not yet commercial operation. Berkeley Lab's Queued Up 2026, which the ERW holds (lbnl_interconnection_queue), counts 17 requests of entry year 2022 in operation at the end of 2025.",
 };
 /** The words one queue's status is drawn with: its own where it has them, else the common ones. */
 export function statusWords(iso: string, key: StatusKey): { label: string; short: string } {

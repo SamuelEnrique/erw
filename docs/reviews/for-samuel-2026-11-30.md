@@ -1,0 +1,87 @@
+# For Samuel, 30 November 2026: ten yes or no questions, fifteen minutes
+
+- The machine decided 183 of tonight's 196 lines itself (322 questions argued, and 166 more left at their defaults).
+- Landed so far: 0. Requested: 76 changes (rows 162 to 202); the desktop lands them after its demos.
+- Waiting for the poster: 10 changes, all built (rows 203 to 208). Still to be built: 2, both data requests.
+- Every decision and its reason: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
+- To undo one: its line gives one commit. Tell Claude in chat "undo" and the line's first words.
+
+## 1. Open the four demo addresses to strangers, for the poster's QR codes?
+
+- The codes lead to https://erw-flame.vercel.app/demos and its three films, in review today.
+- Yes: whoever scans sees the films; no other page opens. No: a code opens "in review", and you use a video site.
+- The machine: yes, once you have watched the films. The poster is due today.
+- ![The code](demos-2026-11-29/qr/qr_demos.png)
+
+## 2. Take the held prices out of two more places?
+
+- The desktop found them tonight: 14 page files in the public repository (New York, New England, MISO) and 34 licensed tables the site's public key can read. Your yes of 29 November did not count them.
+- Yes: the held grids' rows leave both, after the poster; the warehouse keeps them; figures built on them read "license needed". No: they stay.
+- The machine: yes, it is the same ruling. 14 files and 34 tables today; 0 and 0 after.
+- The list: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/held-public-2026-11-30.md
+
+## 3. California's gas burned for power: the operator's own data on both sides?
+
+- The supply page says it fell 22.8 percent on the year, because the source changes in December 2025 (your October ruling).
+- Yes: the operator's data throughout this one comparison. No: as today, explained on hover.
+- The machine: yes, the sign is wrong. -22.8 percent today; +0.8 after.
+
+## 4. Draw EIA's own public figures for New York, New England and the Midwest?
+
+- Your hold covers those grids' own prices. EIA publishes their demand, generation and carbon free of any license.
+- Yes: the pages keep drawing them, and the hub comparison gains their carbon. No: they read "license needed".
+- The machine: yes, EIA is in the public domain. On the event pages 2,439 figures with yes; 1,785 with no.
+
+## 5. Read the Southwest Power Pool's real-time prices where its day-ahead ones are read?
+
+- Your 12 October line holds its tables until the license is answered. The answer since is "may be public" unless the ERW sells something, and the board already draws some.
+- Yes: the trader week and the hub pages fill in. No: blank.
+- The machine: yes, with the letter sent before anything is sold. Two blanks today; -3.17 and -5.95 USD per MWh after.
+
+## 6. Keep the two forecast lines that rest on ERCOT's old download path?
+
+- You reserved that path's review on 6 November. The lines are real-time prices, and the operator's wind and solar.
+- Yes: they stay. No: they go.
+- The machine: yes, nothing new is requested and they show the ERW losing. 7 Texas hubs with yes; 3 with no.
+
+## 7. List the new problem set "A forecast's report card"?
+
+- It is built, and in no list until you say: https://erw-flame.vercel.app/learn/problems/a-forecasts-report-card
+- Yes: listed, once its replication is written. No: reached by its address only.
+- The machine: yes, its subject is the ERW losing to the operator. 10 sets today; 11 after.
+
+## 8. Apply the impossible-values rule to the nine tables that wait for a person's yes?
+
+- Hours that cannot have happened are blank everywhere else.
+- Yes, after the poster: blank there too, and August 2020 in California loses 14 days of carbon known to be too high. No: they stay, named on the faults page.
+- The machine: yes, real numbers only. A demand of 4,165,722,983 MWh today; 55,904,508 after.
+
+## 9. Take off the grey Digest, Roundup and Email buttons while the newsletters are stopped?
+
+- They lead to pages whose newest issue is of 12 November.
+- Yes: they leave the menu and the two pages say "paused"; one line puts them back. No: they stay.
+- The machine: yes. 3 buttons today; 0 after.
+
+## 10. Make this page the standing form?
+
+- One line for the roadmap's rulings: "29 November 2026: a session decides whatever one commit can undo, argues it from both sides, has it read cold and logs it; Samuel is asked at most ten yes or no questions, fifteen minutes (docs/reviews/README.md)."
+- Yes: it goes in. No: reviews keep the older form.
+- The machine: yes. 405 minutes asked on Saturday; 15 today.
+
+The rest that is yours, 18 lines, keeps its default: nothing bought, sent, licensed, approved, signed, released or opened; the terms and privacy words, the security choices, the page names and the captions as they are.
+
+## Paste this to Claude in chat
+
+```
+Rulings of 30 November 2026 (yes or no):
+1 demo addresses open ___
+2 held prices out of the two places ___
+3 California's gas, operator's data ___
+4 EIA's public figures drawn ___
+5 Southwest Power Pool real time ___
+6 two forecast lines kept ___
+7 problem set listed ___
+8 impossible-values rule ___
+9 grey buttons off ___
+10 roadmap line ___
+```

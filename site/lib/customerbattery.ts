@@ -10,7 +10,7 @@
 //   shaves the peak   it discharges through the customer's peak, so the meter's highest demand is lower
 //   shifts energy     it charges in the off-peak hours and discharges in the peak hours
 // What it assumes, stated on the page: the customer's peak falls in the peak-rate hours; the battery knows when the
-// peak comes and is full when it does; one full cycle on each day it runs; the demand charge is set by one monthly
+// peak comes and is full when it does; one cycle on each day it runs, no more than the peak kW times the peak hours; the demand charge is set by one monthly
 // peak. A real bill has ratchets, seasons and riders this does not know.
 
 export type Field = { key: keyof Inputs; label: string; unit: string; hint: string; start?: string; min: number; max: number; zero?: boolean };
@@ -24,11 +24,13 @@ export type Inputs = {
 export const FIELDS: Field[] = [
   { key: "peakKw", label: "Your peak demand", unit: "kW", hint: "The highest demand on your bill in a month.", min: 0, max: 1e6 },
   { key: "demandCharge", label: "Demand charge", unit: "USD per kW a month", hint: "What your tariff charges for each kW of that peak.", min: 0, max: 500, zero: true },
-  { key: "peakRate", label: "Energy rate, peak hours", unit: "USD per kWh", hint: "In dollars: 0.25 is 25 cents.", min: 0, max: 5, zero: true },
-  { key: "offPeakRate", label: "Energy rate, off-peak hours", unit: "USD per kWh", hint: "The rate in the hours the battery would charge, in dollars.", min: 0, max: 5, zero: true },
+  // entry 115, decided by chain 795 on 29 November 2026: the energy rates' limit is USD 1 per kWh, so a rate typed in cents
+  // above 1 cent is refused, not read as dollars
+  { key: "peakRate", label: "Energy rate, peak hours", unit: "USD per kWh", hint: "In dollars: 0.25 is 25 cents.", min: 0, max: 1, zero: true },
+  { key: "offPeakRate", label: "Energy rate, off-peak hours", unit: "USD per kWh", hint: "The rate in the hours the battery would charge, in dollars.", min: 0, max: 1, zero: true },
   { key: "batteryKw", label: "Battery power", unit: "kW", hint: "How fast it can discharge.", min: 0, max: 1e6 },
   { key: "batteryKwh", label: "Battery energy", unit: "kWh", hint: "How much it holds. Energy over power is its duration.", min: 0, max: 1e7 },
-  { key: "peakHours", label: "How long your peak lasts", unit: "hours", hint: "How long your own demand stays near its highest, in the hours your demand charge counts. The battery must hold its discharge this long to lower the peak.", start: "2", min: 0, max: 24 },
+  { key: "peakHours", label: "How long your peak lasts", unit: "hours", hint: "How long your own demand stays near its highest, in the hours your demand charge counts. The battery must hold its discharge this long to lower the peak.", start: "4", min: 0, max: 24 },   // Seattle City Light's peak-rate hours (entry 10, decided by chain 795 on 29 November 2026)
   { key: "days", label: "Days a month it runs", unit: "days", hint: "The days with peak-rate hours: about 21 if weekends are off-peak.", start: "21", min: 0, max: 31, zero: true },
   { key: "roundTrip", label: "Round trip", unit: "percent", hint: "Of each kWh put in, how much comes back out.", start: "86", min: 1, max: 100 },
 ];
@@ -68,6 +70,8 @@ export type Result = {
   demandBefore: number;        // USD a month, the demand charge without the battery
   hours: number;               // the battery's duration
   breakEvenRate: number;       // the peak rate at which shifting just pays, USD per kWh
+  capped: boolean;             // the energy moved was capped (entry 13) at the peak kW times the peak hours
+  capKwh: number;              // that cap, kWh a day
 };
 
 /** The saving. A pure function of what was typed. */
@@ -77,9 +81,12 @@ export function saving(x: Inputs): Result {
   const shavedKw = Math.min(x.batteryKw, byEnergy, x.peakKw);
   const limit: Result["limit"] = shavedKw === x.peakKw ? "peak" : shavedKw === x.batteryKw ? "power" : "energy";
   const demandSaved = shavedKw * x.demandCharge;
-  // one cycle a day: the whole battery out in the peak hours, and that much over the round trip back in off-peak
-  const dischargedKwh = x.batteryKwh;
-  const chargedKwh = x.batteryKwh / eta;
+  // one cycle a day: the battery out in the peak hours, and that much over the round trip back in off-peak
+  // entry 13, decided by chain 795 on 29 November 2026: the energy moved each day is capped at the peak kW times the peak
+  // hours, the most a building that never draws over its peak can take in those hours
+  const capKwh = x.peakKw * x.peakHours, capped = x.batteryKwh > capKwh;
+  const dischargedKwh = Math.min(x.batteryKwh, capKwh);
+  const chargedKwh = dischargedKwh / eta;
   const shiftPerDay = dischargedKwh * x.peakRate - chargedKwh * x.offPeakRate;
   const shifts = shiftPerDay > 0;
   // when shifting does not pay, the battery still cycles for the peak: the energy it loses on the round trip is a cost
@@ -90,7 +97,7 @@ export function saving(x: Inputs): Result {
   return {
     shavedKw, limit, demandSaved, dischargedKwh: shifts ? dischargedKwh : cyclesForPeak, chargedKwh: shifts ? chargedKwh : cyclesForPeak / eta,
     shiftPerDay, shifts, energySaved, cyclesForPeak, monthSaved, yearSaved: monthSaved * 12,
-    demandBefore: x.peakKw * x.demandCharge, hours: x.batteryKwh / x.batteryKw, breakEvenRate: x.offPeakRate / eta,
+    demandBefore: x.peakKw * x.demandCharge, hours: x.batteryKwh / x.batteryKw, breakEvenRate: x.offPeakRate / eta, capped, capKwh,
   };
 }
 
@@ -122,9 +129,39 @@ export function range(f: Field): string {
 
 // Session 7513 (chain 304, part B): the line under a field whose typed value is refused. A tariff sheet can print its
 // energy rates in cents (Southern California Edison's, as NREL/TP-5400-63162 prints it: 14.66 cents per kWh). Typed so,
-// 14.66 is over the field's limit and was refused with "(0 to 5)" alone, in the place of the one hint that said the
+// 14.66 is over the field's limit and was refused with its range alone (then 0 to 5), in the place of the one hint that said the
 // field takes dollars; the off-peak field never said it. A refused rate is now told the unit as well as the range.
 /** What a refused rate per kWh is told after its range: that the field takes dollars. Nothing for another field. */
 export function inDollars(f: Field): string {
   return f.unit === "USD per kWh" ? " The rate is typed in dollars: 12 cents is 0.12." : "";
+}
+
+// Entry 19 (session 7704; decided by chain 795 on 29 November 2026):
+// "Saved a year" by the plan's own seasons. A tariff with seasons (Salt River Project E-32: 2 summer peak months, 4
+// summer, 6 winter) charges a different demand charge and different energy rates in each; twelve of one month's saving
+// is then not the year. The reader may type up to two more seasons, each its months and its three rates; the rates in
+// the fields above hold for the months left. With no other season typed the year is twelve of the month.
+export type Season = { months: number; demandCharge: number; peakRate: number; offPeakRate: number };
+/** The fields of one more season: its months, then the three rates of the fields above with their limits. */
+export const SEASON_FIELDS: Field[] = [
+  { key: "days", label: "Months of this season", unit: "months",   // key: a Field needs one; the season's inputs are named by their place, not by it
+    hint: "How many months of the year these rates hold.", min: 1, max: 11 },
+  ...FIELDS.filter((f) => f.key === "demandCharge" || f.key === "peakRate" || f.key === "offPeakRate"),
+];
+/** One more season read from its four typed values: the season, "empty" when nothing is typed, or null when it is typed
+ * only in part or a value cannot be read (never a guess). */
+export function readSeason(text: string[]): Season | "empty" | null {
+  if (text.every((t) => t.trim() === "")) return "empty";
+  const v = SEASON_FIELDS.map((f, i) => read(text[i] ?? "", f));
+  if (v.some((n) => n === null)) return null;
+  return { months: v[0] as number, demandCharge: v[1] as number, peakRate: v[2] as number, offPeakRate: v[3] as number };
+}
+/** The year by seasons: the months left at the fields' own rates, and each season's months at its own. Null when the
+ * seasons typed take twelve months or more (no month is left for the rates above). */
+export function yearBySeasons(x: Inputs, seasons: Season[]): { year: number; firstMonths: number; parts: { months: number; month: number }[] } | null {
+  const taken = seasons.reduce((a, s) => a + s.months, 0);
+  if (taken >= 12) return null;
+  const parts = [{ months: 12 - taken, month: saving(x).monthSaved },
+    ...seasons.map((s) => ({ months: s.months, month: saving({ ...x, demandCharge: s.demandCharge, peakRate: s.peakRate, offPeakRate: s.offPeakRate }).monthSaved }))];
+  return { year: parts.reduce((a, p) => a + p.months * p.month, 0), firstMonths: 12 - taken, parts };
 }

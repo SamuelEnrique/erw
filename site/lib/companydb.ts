@@ -35,8 +35,21 @@ export type Link = {
   usd: string; date: string; fuel: string; state: string; grid: string; detail: string;
 };
 
-export const KIND_ORDER = ["regulator", "lab or hyperscaler", "OEM", "utility", "IPP", "lender or investor", "developer", "operator", "other"];
+// session 11407 (companies audit, finding 5, decided by chain 795): "power marketer" offered, after "operator" as in the
+// builder's KIND_ORDER (warehouse/derived/companies.py); until then the 439 power marketers could not be chosen
+export const KIND_ORDER = ["regulator", "lab or hyperscaler", "OEM", "utility", "IPP", "lender or investor", "developer", "operator", "power marketer", "other"];
 export const PAGE_SIZE = 50;
+/** Session 11412 (changed since the companies audit, finding 2): EIA-860M's operating and planned inventories may be
+ * of different months (the files rebuilt on 26 November read October's operating and September's planned), and a
+ * generator that began operating between the two is then in both. The sentence that says so, from the index's own
+ * source lines; empty while the two are of one month. */
+export function vintageWords(sources: Record<string, string>): string {
+  const monthOf = (t: string) => /as of ([A-Z][a-z]+ \d{4})/.exec(sources[t] ?? "")?.[1] ?? "";
+  const op = monthOf("eia860m_operating_generators"), pl = monthOf("eia860m_planned_generators");
+  return op && pl && op !== pl
+    ? `EIA-860M's operating inventory here is of ${op} and its planned inventory of ${pl}, so a generator that began operating between the two is counted in both, in operating and in planned MW.`
+    : "";
+}
 /** The tables' names as a reader knows them. */
 export const TABLE_WORDS: Record<string, string> = {
   energy_deals: "Deals (energy_deals)", datacenter_projects: "Datacenter projects", datacenter_facilities: "Datacenter facilities",
@@ -294,7 +307,7 @@ export function indexCsv(rows: IndexRow[], ix: Pick<CompanyIndex, "built" | "col
     `# From ${url}, built ${ix.built} by warehouse/derived/companies_page.py; method docs/methods/companies.md.`,
     `# Filters: ${(["q", "kind", "segment", "state", "grid", "has"] as const).map((k) => `${k}=${q[k] || "(any)"}`).join(", ")}.`,
     `# Order: sort=${q.sort ?? "footprint"}, ${SORTS[q.sort ?? "footprint"].words}.`,
-    "# Every figure is from public rows alone; MW are nameplate (EIA-860M) or as the queue states them; footprint_mw is a sort key (plants, owned, planned and queue MW summed; a jointly owned generator the company also operates counts twice, whole in plants_mw and for its share in owned_mw).",
+    "# Every figure is from public rows alone; MW are nameplate (EIA-860M) or as the queue states them; footprint_mw is a sort key (plants, owned, planned and queue MW summed; a jointly owned generator the company also operates counts once, whole in plants_mw, its share in owned_mw left out of the sum).",
     ix.held_tables.length
       ? `# Held (license needed): ${ix.held_tables.join(", ")}; ${plural(ix.held_only, "company", "companies")} named only in them ${ix.held_only === 1 ? "is" : "are"} not listed, and their rows add nothing here.`
       : "# No table is held.",
