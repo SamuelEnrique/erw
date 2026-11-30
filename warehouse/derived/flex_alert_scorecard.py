@@ -50,9 +50,9 @@ import iso_prices as ip  # noqa: E402
 import eia930_emissions as em  # noqa: E402
 import impossible_hours  # noqa: E402  (session 118: the one rule for impossible values)
 
-# Ruling alternative 2 of /grid/caiso/alerts (session 7714, branch wip/alt-caiso-alerts-2; not a default on main): a figure
+# Session 7714, decided by chain 795 on 29 November 2026 (ranked list, entry 62): a figure
 # is stored to six decimals, so that a cell the page rounds to two is not rounded twice (2021-07-29: -0.174972 percent was
-# stored as -0.175 and drawn -0.18; it is -0.17). main: four decimals.
+# stored as -0.175 and drawn -0.18; it is -0.17). Until then: four decimals.
 DECIMALS = 6
 
 EFFECTS, MODEL = "flex_alert_effects", "flex_alert_model"
@@ -537,7 +537,7 @@ def main():
         def add(table, ent, var, ts, v, unit, freq):
             if v is None or (isinstance(v, float) and not np.isfinite(v)):
                 return
-            rows.append((table, ent, var, ts, round(float(v), DECIMALS), unit, freq))   # DECIMALS: wip/alt-caiso-alerts-2
+            rows.append((table, ent, var, ts, round(float(v), DECIMALS), unit, freq))
         E, M = "eia930:CISO", "erw:flex_alert_model"
         A = alerts.set_index("day")
         for r in D.itertuples():

@@ -1,6 +1,6 @@
-// Energy Research Warehouse (ERW) site, ruling alternative 2 of /grid/caiso/alerts (session 7714, 17 November 2026; branch
-// wip/alt-caiso-alerts-2, not a default on main). The cells the page draws with its own rule (app/grid/caiso/alerts/page.tsx,
-// `t`: toLocaleString en-US, at most two decimals) from a figure stored to four decimals (main) and to six (the branch).
+// Energy Research Warehouse (ERW) site, the stored decimals of /grid/caiso/alerts (session 7714, decided by chain 795 on
+// 29 November 2026). The cells the page draws with its own rule (app/grid/caiso/alerts/page.tsx,
+// `t`: toLocaleString en-US, at most two decimals) from a figure stored to four decimals (until then) and to six.
 //   node scripts/alt-caiso-alerts-figures.mjs
 const t = (x) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
 const stored = (v, d) => Number(v.toFixed(d));
