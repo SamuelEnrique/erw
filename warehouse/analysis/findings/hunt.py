@@ -292,6 +292,15 @@ def spread(values):
 STRENGTH_FLOOR = 1.0   # session 316: a draft's change is at least one typical yearly move (the Research pack's ruling 2a)
 
 
+def unwrapped(values, period):
+    """Yearly values on a clock of `period` hours put on one line: each year's is the one nearest the year before's, so a
+    year moving from 23.5 to 0.5 moves by one hour (chain 795; docs/methods/automated_analysis_findings.md)."""
+    out = []
+    for v in values:
+        out.append(v if not out else v + period * math.ceil((out[-1] - v) / period - 0.5))   # whole turns only
+    return out
+
+
 def test_claim(series, P, this_year):
     """The claim for one region and its five tests (three until session 316). None when there is no claim to test (fewer than two full years,
     or no change). Returns {first_year, last_year, first, last, change, direction, tests: [{name, passed, words}],
@@ -300,6 +309,9 @@ def test_claim(series, P, this_year):
     if len(full) < 2:
         return None
     y0, y1 = full[0], full[-1]
+    clock = series                                       # what is printed: the years' values as measured
+    if P.get("period"):                                  # chain 795: an hour of the day wraps at midnight; the tests read a line
+        series = {y: (v, series[y][1]) for y, v in zip(full, unwrapped([series[y][0] for y in full], P["period"]))}
     v0, v1 = series[y0][0], series[y1][0]
     change = v1 - v0
     if change == 0:
@@ -336,8 +348,8 @@ def test_claim(series, P, this_year):
     t5 = {"name": "at least one typical yearly move", "passed": strength >= STRENGTH_FLOOR,
           "words": f"the change is {common.fmt(strength, 2)} typical yearly moves ({val(sp, P)} a year, the median move between full years); the floor is {common.fmt(STRENGTH_FLOOR, 0)}"}
     tests = [t1, t2, t3, t4, t5]
-    return {"first_year": y0, "last_year": y1, "first": v0, "last": v1, "change": change, "direction": "up" if s > 0 else "down",
-            "tests": tests, "passed": all(t["passed"] for t in tests), "years": full, "values": vals,
+    return {"first_year": y0, "last_year": y1, "first": v0, "last": clock[y1][0], "change": change, "direction": "up" if s > 0 else "down",
+            "tests": tests, "passed": all(t["passed"] for t in tests), "years": full, "values": [clock[y][0] for y in full],
             "n_first": n0, "n_last": n1, "years_held": len(held), "years_after": len(later), "typical_move": sp,
             "strength": strength, "remains_without_first": round(remains, 4) if len(full) >= 3 else None,
             # session 361: beside the tests, never one of them: the straight-line trend's p-value (for the round's
