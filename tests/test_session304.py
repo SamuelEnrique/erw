@@ -45,8 +45,8 @@ class TheReplicationPackages(unittest.TestCase):
             head = do[:3000]
             self.assertIn("* Expected values (session 304, 19 October 2026): what this file displays at the page's defaults, equal to the page value by value;", head, folder)
             self.assertGreaterEqual(len(re.findall(r"^\*   .+(?:: | = ).*\d", head, flags=re.M)), 9, folder)
-        self.assertIn("*   NPV at the hurdle rate, USD million for 100 MW: -52.61", src("site", "public", "seller", "erw_2026_generator_replication.do"))
-        self.assertIn("*   revenue, last twelve months, USD per kW: 59.85", src("site", "public", "seller", "erw_2026_generator_replication.do"))
+        self.assertIn("*   NPV at the hurdle rate, USD million for 100 MW: -53.41", src("site", "public", "seller", "erw_2026_generator_replication.do"))
+        self.assertIn("*   revenue, last twelve months, USD per kW: 58.54", src("site", "public", "seller", "erw_2026_generator_replication.do"))
         self.assertIn("*   market energy, a flat load, last twelve months, USD per MWh: 33.73", src("site", "public", "datacenter", "erw_2026_datacenter_replication.do"))
         # session 10000 (chain 701): the public do-file states the window November 2025 to October 2026 (80.40, before 81.40)
         self.assertIn("*   last twelve months, all streams, USD per kW: 80.40", src("site", "public", "battery", "erw_2026_battery_replication.do"))
