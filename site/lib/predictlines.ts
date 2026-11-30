@@ -320,7 +320,8 @@ export function netCsv(place: { place: string; name: string }, demand: { target_
     head.push(`# beside: ${id}${b.place.name ? ` (${b.place.name})` : ""}, the file's words: ${b.place.generation_only}. Its rows carry its own id in the column place; ${place.name}'s own total, as EIA publishes it, already counts its output, so the two are never added`);
     for (const fuel of FUELS) {
       const f = b.place.fuels?.[fuel];
-      if (!fuelShown(f)) { head.push(`# ${id} ${fuel}: no line. ${f?.status ? `The file's status: ${f.status}` : "The wind and solar file holds no such line for this authority"}`); continue; }
+      const status = f?.status;   // read before the guard, which narrows f to nothing
+      if (!fuelShown(f)) { head.push(`# ${id} ${fuel}: no line. ${status ? `The file's status: ${status}` : "The wind and solar file holds no such line for this authority"}`); continue; }
       head.push(`# ${id} ${fuel}: ${f.target_series ?? "the authority's output"}; method ${f.method ?? "not said"}; made ${f.made_utc ?? "not said"}; band: ${f.band ?? "not said"}${f.operator ? `; operator_forecast: ${f.operator}` : ""}`);
       for (const h of lineHours(f.tomorrow_columns, f.tomorrow, "operator")) rows.push([id, fuel, "tomorrow", h.ts, f.target_day ?? null, h.hour, h.erw, h.lo, h.hi, h.other, null, null]);
       for (const h of lineHours(f.history_columns, f.history, "operator")) rows.push([id, fuel, "history", h.ts, h.day, h.hour, h.erw, h.lo, h.hi, h.other, h.actual, h.yesterday]);
