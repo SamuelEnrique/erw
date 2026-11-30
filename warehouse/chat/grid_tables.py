@@ -169,9 +169,12 @@ def main(argv=None):
     ap.add_argument("--out", default=OUT)
     ap.add_argument("--check", action="store_true", help="exit 1 when a hand-listed table is not found or a probe failed")
     args = ap.parse_args(argv)
-    url, key = env("SUPABASE_URL"), env("SUPABASE_ANON_KEY")
+    # chain 795, 30 November 2026: a held grid's rows are no longer served to the public key (docs/methods/held_rows_live_set.md),
+    # and this asks whether a table holds a row of a grid, not what the row says: the service key where the machine holds it,
+    # so that a held grid's tables stay in its list and its chat refuses them by name ("license needed")
+    url, key = env("SUPABASE_URL"), env("SUPABASE_SERVICE_KEY") or env("SUPABASE_ANON_KEY")
     if not url or not key:
-        print("SUPABASE_URL and SUPABASE_ANON_KEY are needed", file=sys.stderr)
+        print("SUPABASE_URL and SUPABASE_SERVICE_KEY (or SUPABASE_ANON_KEY) are needed", file=sys.stderr)
         return 2
     reader = Reader(url, key)
     grids = json.load(open(GRIDS, encoding="utf-8"))["grids"]

@@ -122,26 +122,41 @@ def env(name):
 # hold a license to show are stored with this license, which row-level security (migration 002) serves to nobody, so the
 # public key reads the table's other rows and none of these. The warehouse and the live set keep them.
 HELD_ROW_LICENSE = "internal"
-# The grids held (docs/licenses.md) and PJM, whose prices were never public: the id a row is a grid's own by
-HELD_GRID = re.compile(r"(?i)(?<![a-z])(nyiso|isone|iso-ne|miso|pjm)(?![a-z])")
-HELD_PREFIX = re.compile(r"(?i)^(nyiso|isone|iso-ne|miso|pjm)[_:]")
+# A grid publisher's prefix, as the site has it (site/lib/license.ts, GRID_PREFIX)
+GRID_PREFIX = {"ISO-NE": "isone", "MISO": "miso", "NYISO": "nyiso", "PJM": "pjm", "SPP": "spp", "CAISO": "caiso", "ERCOT": "ercot"}
 # Rows of a held grid that rest on EIA's public data alone (item 4 of the same page): the variables that stay public
 EIA_VARIABLES = {"clean_energy_summary": re.compile(r"^(?!.*cost)"), "hub_price_comparison": re.compile(r"^grid_carbon_")}
 _HELD = {}
 
 
+def grid_of(entity):
+    """The grid an id is a grid's own by, or "": what site/lib/license.ts gridOfEntity answers ("nyiso:N.Y.C.", "iso:nyiso",
+    "nyiso_queue:1630", "nyiso_load_queue:1"), so a row the site draws today is a row the public key still reads."""
+    got = re.match(r"^([A-Za-z0-9_-]+):(.*)$", str(entity or ""))
+    if not got:
+        return ""
+    head, rest, names = got.group(1).lower(), got.group(2).lower(), set(GRID_PREFIX.values())
+    queue = re.match(r"^([a-z]+)_(?:load_)?queue$", head)
+    if head in names:
+        return head
+    if queue and queue.group(1) in names:
+        return queue.group(1)
+    return rest if head == "iso" and rest in names else ""
+
+
 def held_rule(name):
     """How a table's rows are held today: None (not held for a license), ("whole", ()) or ("rows", its deciding publishers).
     Held by row when every publisher that decides it is a grid operator, or one whose rows are known by their ids
-    (held_public.PUBLISHER_ROWS); else whole, as the site holds it (site/lib/license.ts, licenseByGrid)."""
+    (held_public.PUBLISHER_ROWS); else whole, as the site holds it (site/lib/license.ts, licenseByGrid). A table is held for
+    the grids that decide it and no other: PJM's rows of a table ISO-NE, MISO and NYISO decide are EIA's, and are drawn."""
     if not _HELD:
         sys.path.insert(0, os.path.join(ROOT, "warehouse"))
         import held_public as hp
-        _HELD.update(tables=hp.held_tables(ROOT), pubs=hp.publishers(ROOT), by_id=hp.PUBLISHER_ROWS, grids=hp.HELD_GRID_WORDS)
+        _HELD.update(tables=hp.held_tables(ROOT), pubs=hp.publishers(ROOT), by_id=hp.PUBLISHER_ROWS)
     if _HELD["tables"].get(name) != "license needed":
         return None
     pubs = tuple(_HELD["pubs"].get(name) or ())
-    by_row = bool(pubs) and all(_HELD["grids"].match(p) or p in _HELD["by_id"] for p in pubs)
+    by_row = bool(pubs) and all(p in GRID_PREFIX or p in _HELD["by_id"] for p in pubs)
     return ("rows" if by_row else "whole", pubs)
 
 
@@ -153,13 +168,13 @@ def held_mask(name, rows):
     if rule[0] == "whole":
         return [True] * len(rows)
     ids = [_HELD["by_id"][p] for p in rule[1] if p in _HELD["by_id"]]
+    grids = {GRID_PREFIX[p] for p in rule[1] if p in GRID_PREFIX}
     eia = EIA_VARIABLES.get(name)
 
     def one(r):
-        own = [str(r.get(c) or "") for c in ("entity", "entity_id", "event_id")]
-        if own[0].startswith("eia930:") or (eia and eia.search(str(r.get("variable") or ""))):
+        if eia and eia.search(str(r.get("variable") or "")):
             return False
-        if any(HELD_GRID.search(v) for v in own) or any(HELD_PREFIX.match(str(r.get(c) or "")) for c in ("market", "source")):
+        if any(grid_of(r.get(c)) in grids for c in ("entity", "entity_id", "event_id")) or str(r.get("market") or "").split("_")[0] in grids:
             return True
         return any(p.search(str(r.get(c) or "")) for p in ids for c in ("entity_id", "event_id", "source", "source_url", "operator"))
     return [one(r) for r in rows]

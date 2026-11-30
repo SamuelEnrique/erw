@@ -7,7 +7,7 @@ Written by chain 795 on 30 November 2026, on the owner's yes to item 2 of `docs/
 - A table marked "license needed" in `warehouse/metadata/license_status.csv` keeps its rows in the live set (Supabase). A row the ERW has no license to show is stored with license `internal`. Row-level security (migration 002) serves only `public` rows, so the public key reads none of them. No migration is needed: `internal` is one of the two values the column takes (migration 001), as `ferc_eqr_contracts` uses it.
 - The warehouse, the archive and Redivis's drafts are as they were. `coverage.csv` still says the table is public, and the catalogue and the headers still list it: a name and a row count are not a figure of the publisher's.
 - Which rows (`warehouse/supabase/load.py`, `held_rule` and `held_mask`):
-  - A table every deciding publisher of which is a grid operator (or the Public Utility Commission of Texas, or the Louisiana Department of Revenue): its held grids' and those two publishers' rows, by the row's own id (`entity`, `entity_id`, `event_id`), or by its `market` or `source`.
+  - A table every deciding publisher of which is a grid operator (or the Public Utility Commission of Texas, or the Louisiana Department of Revenue): the rows of the grids that decide it, by the row's own id (`entity`, `entity_id`, `event_id`; the site's own rule, `gridOfEntity`) or its `market`, and those two publishers' rows by their ids and sources. PJM decides none of these tables: its rows in them are EIA's or its own public ones and stay.
   - Any other table (news, deals, datacenters): every row, as the site holds it.
   - Never held: a row of EIA's own (`eia930:...`), a plant of EIA's list inside a held grid, and the variables that rest on EIA's data alone (`clean_energy_summary` without its costs, `hub_price_comparison`'s `grid_carbon_*`).
 - A hold that ends (a permission in `license_status.csv`) makes the rows public again at the next load: the table's hash changes with the mask.
@@ -26,6 +26,16 @@ Written by chain 795 on 30 November 2026, on the owner's yes to item 2 of `docs/
 ## The 34
 
 `ai_power_regions`, `clean_energy_summary`, `cost_of_power_carbon`, `cost_of_power_hourly_profile`, `cost_of_power_monthly`, `datacenter_facilities`, `datacenter_projects`, `energy_deals`, `energy_projects`, `event_window_daily`, `grid_stress_days`, `hub_price_comparison`, `impact_tax_rules`, `iso_dam_hub_prices`, `iso_queue_statistics`, `iso_rt_top_intervals`, `iso_rtm_hub_prices`, `iso_trader_daily`, `isone_dam_zone_prices`, `isone_interconnection_queue`, `isone_rtm_zone_prices`, `isone_rtm_zone_prices_hourly`, `merchant_revenue_monthly`, `miso_interconnection_queue`, `news_index`, `nyiso_dam_zone_prices`, `nyiso_interconnection_queue`, `nyiso_rtm_zone_prices`, `policy_actions`, `policy_reads`, `price_board_latest`, `price_board_peak_offpeak`, `price_board_spreads`, `scarcity_hours_by_grid`.
+
+## What a reader loses
+
+Nothing that is drawn today (read in the code, 30 November 2026). Every page, the question tools and the signed-in view read through `site/lib/supabase.ts`, which asks nothing of a table held whole and leaves a held grid's rows out of the others, with no exception for the internal view; `/api/download` refuses a held table by name. What moves:
+
+- `describe_table` of the question tools counts a mixed table's rows with the public key, so its `rows_in_live_set` becomes the public rows' count.
+- The count of unplaced queue positions on `/map` is asked of the mixed `energy_projects`; the page draws "Some" in its place.
+- `warehouse/chat/grid_tables.py` (the data machine, daily) asks one row a table: it uses the service key now, so a held grid's list stays as it is.
+- Run by hand, with the public key, and empty for held rows after the load: `replication/deals/fetch_rows.py`, `replication/datacenter_tracker/fetch_rows.py`, `replication/map/fetch_rows.py`, `scripts/check_digest.py` (says "not here"), `scripts/ask_eval/*_questions.py` (a Louisiana severance rate of `impact_tax_rules`), `replication/problem_sets` (a held hub's `cost_of_power_monthly`). `replication/prices` already expects no held row.
+- No scheduled job reads a held row back: health, alerts, duty, the loader, the archive and `live_check` use the service key; the database probe and the vacuum use the direct connection; `price_years` and the network read public rows.
 
 ## Not covered
 

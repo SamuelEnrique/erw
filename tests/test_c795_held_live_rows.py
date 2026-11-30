@@ -76,6 +76,28 @@ class TheRule(unittest.TestCase):
         # a plant of EIA's list inside a held grid is EIA's row; a position of the grid's own queue is the grid's
         self.assertEqual(licenses("energy_projects", things(["eia860m:1234", "miso_queue:J1", "isone_queue:22"]), "entities"), ["public", "internal", "internal"])
 
+    def test_pjm_decides_none_of_these_tables_and_its_rows_stay(self):
+        df = series(dict(entity="iso:pjm", variable="carbon_free_share_pct"), dict(entity="iso:pjm", variable="x"), dict(entity="iso:miso", variable="x"))
+        self.assertEqual(licenses("ai_power_regions", df, "series"), ["public", "public", "internal"])
+        self.assertEqual(licenses("iso_queue_statistics", series(dict(entity="pjm:2020"), dict(entity="nyiso:2020")), "series"), ["public", "internal"])
+        self.assertEqual(licenses("grid_stress_days", series(dict(entity="iso:pjm")), "series"), ["public"])
+
+    def test_the_rule_by_grid_is_the_sites(self):
+        import json
+        import shutil
+        import subprocess
+        if not shutil.which("node"):
+            self.skipTest("node is not on this machine")
+        ids = ["nyiso:N.Y.C.", "iso:nyiso", "iso:pjm", "pjm:x", "eia930:NYIS", "eia930:MISO", "noaa:KNYC", "miso_queue:J1", "isone_load_queue:3", "eia860m:12", "us:total", "isone:.H.INTERNAL_HUB", "spp:SPPNORTH_HUB", ""]
+        tables = ["iso_rtm_hub_prices", "event_window_daily", "energy_projects", "ai_power_regions", "iso_queue_statistics", "isone_dam_zone_prices", "price_board_latest"]
+        js = ("import { licenseHeldRow } from './lib/license.ts'; const a = " + json.dumps([tables, ids]) +
+              "; console.log(JSON.stringify(Object.fromEntries(a[0].map((t) => [t, a[1].map((i) => licenseHeldRow(t, i))]))));")
+        r = subprocess.run(["node", "--import", "./scripts/alias-register.mjs", "--input-type=module", "-e", js], cwd=os.path.join(ROOT, "site"), capture_output=True, text=True, timeout=120)
+        self.assertEqual(r.returncode, 0, r.stderr[-1500:])
+        site = json.loads(r.stdout.strip().splitlines()[-1])
+        for t in tables:
+            self.assertEqual([held for held in load.held_mask(t, [dict(entity=i) for i in ids])], site[t], t)
+
     def test_a_table_decided_by_the_press_is_held_whole(self):
         self.assertEqual(licenses("energy_deals", events([dict(event_id="deal:abc")]), "events"), ["internal"])
         self.assertEqual(licenses("news_index", events([dict(event_id="news:abc")]), "events"), ["internal"])
