@@ -235,6 +235,9 @@ type Line = { key: string; label: string; tip: string; tipFor?: (x: Record<View,
 const LINES: Line[] = [
   { key: "cjobs", label: "Construction jobs", tip: "Job-years over the build (one is a full-time job for a year): on site, in the state's supply chain and induced by the wages' spending. JEDI's per-MW construction figures, scaled by the spending.", figure: "c:jobs:total", fmt: jobs },
   { key: "ojobs", label: "Operating jobs, each year", tip: "Full-time jobs in each year the plant runs, all three effects. JEDI's per-MW operating figures; for solar, JEDI's 2010 operating costs give an upper reading.", figure: "o:jobs:total", fmt: jobs },
+  // the on-site jobs beside the three effects together (decided by chain 795 on 29 November 2026)
+  { key: "cjobsite", label: "Construction jobs on site", tip: "Of the construction job-years, those on site: JEDI's on-site effect alone, without the supply chain and the induced jobs. Source: NLR's JEDI models.", figure: "c:jobs:onsite", fmt: jobs },
+  { key: "ojobsite", label: "Operating jobs on site, each year", tip: "Of the operating jobs, those on site: JEDI's on-site effect alone. Source: NLR's JEDI models.", figure: "o:jobs:onsite", fmt: jobs },
   { key: "cearn", label: "Construction earnings", tip: "Wages, salaries and benefits of those jobs over the build, in 2025 dollars.", figure: "c:earnings:total", fmt: usd },
   { key: "oearn", label: "Operating earnings, each year", tip: "Wages, salaries and benefits of the operating jobs each year, in 2025 dollars.", figure: "o:earnings:total", fmt: usd },
   { key: "cout", label: "Construction output", tip: "The value of all the goods and services produced in the state because of the build: JEDI's widest measure, in 2025 dollars.", figure: "c:output:total", fmt: usd },
@@ -263,12 +266,14 @@ function scenarioWords(x: Inputs): string {
 
 // ---- chain 740: the datacenter's cells of the A and B table ----------------------------------------------------------
 /** Each plant line's figure for a datacenter (null: the line does not apply to a datacenter, said in the cell's hover) */
-const DC_FIGURE: Record<string, string | null> = { cjobs: "c:jobs:total", ojobs: "o:jobs:total", cearn: "c:earnings:total", oearn: "o:earnings:total",
+const DC_FIGURE: Record<string, string | null> = { cjobs: "c:jobs:total", ojobs: "o:jobs:total", cjobsite: "c:jobs:onsite", ojobsite: "o:jobs:onsite", cearn: "c:earnings:total", oearn: "o:earnings:total",
   cout: null, oout: null, prop1: "y1:property", propl: "sum:property", sales: "sum:sales", income: "sum:income", sev: null, pvtax: "pv:taxes", pvearn: "pv:earnings" };
 /** The words added to a plant line's hover when a scenario is a datacenter */
 const DC_TIP: Record<string, string> = {
   cjobs: "For a datacenter: the construction workers on site each construction year times the years (an announced peak held in every year, an upper reading), and in Virginia, Georgia and Minnesota the supply chain and induced ratios of the state's own published study (JLARC, 2024; the Carl Vinson Institute for Georgia's auditor and Minnesota's Legislative Budget Office, 2025); elsewhere on site only.",
   ojobs: "For a datacenter: the permanent jobs on site, and in Virginia, Georgia and Minnesota the supply chain and induced ratios of the state's own published study (JLARC, 2024; the Carl Vinson Institute for Georgia's auditor and Minnesota's Legislative Budget Office, 2025); elsewhere on site only.",
+  cjobsite: "For a datacenter: the construction workers on site each construction year times the years (an announced peak held in every year, an upper reading), without any supply chain or induced jobs.",
+  ojobsite: "For a datacenter: the permanent jobs on site, without any supply chain or induced jobs.",
   cearn: "For a datacenter: the construction workers times Census CBP's payroll per job of nonresidential building and specialty trades in the state.",
   oearn: "For a datacenter: the permanent jobs times Census CBP's payroll per job of NAICS 518210 in the state.",
   cout: "Not computed for a datacenter: no public model gives its output.", oout: "Not computed for a datacenter.",
