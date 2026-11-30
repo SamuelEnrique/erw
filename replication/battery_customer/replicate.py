@@ -167,7 +167,7 @@ def headline(cases):
 
 
 def seasons(cases):
-    """The note, section 6: the page's year is twelve of the month typed. Salt River Project's E-32 prices three
+    """The note, section 6: the page's year is twelve of the month typed, or the sum over the seasons typed. Salt River Project's E-32 prices three
     seasons (two summer peak months, four summer, six winter), so the same battery's year by the plan's own seasons
     is set beside twelve of each month."""
     months = [("srp-e32-summer-peak", 2), ("srp-e32-summer", 4), ("srp-e32-winter", 6)]

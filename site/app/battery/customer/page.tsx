@@ -34,7 +34,7 @@ export default function CustomerBattery() {
             <li><strong>The battery knows when the peak comes</strong> and is full when it does. A battery that misses the peak once in a month saves no demand charge that month.</li>
             <li><strong>One cycle on each day it runs,</strong> no larger than your building can take in the hours your peak lasts (your peak times those hours). It charges only in off-peak hours, and charging does not set a new peak.</li>
             <li><strong>One demand charge on one monthly peak.</strong> Many tariffs have several (a peak-period charge and an all-hours charge), a ratchet that remembers last summer, or seasons. Use the charge that applies to the hours of your peak.</li>
-            <li><strong>Every month alike.</strong> The year is twelve of the month you typed.</li>
+            <li><strong>Every month alike, unless you type your plan&apos;s other seasons.</strong> With none typed the year is twelve of the month you typed; with them each season&apos;s months are at its own rates, with the same peak, battery and days.</li>
           </ul>
         </Fold>
         <Fold title="What it leaves out">
