@@ -3,8 +3,10 @@
 public services is netted. A county's fiscal analyst needs the county's own part: the property tax is all local, the
 income tax all the state's, the sales tax both. For Google's Virginia investment as the picker sets it, with Loudoun
 County's 2026 rates and computer equipment schedule typed, a building's taxable share of 40 percent and 300 MW bought
-all year, about 69 percent of the present value is local (property and the local part of the sales tax) and 29 percent
-the state's (income and the state's part of the sales tax); the electricity tax's shares are not read.
+all year, about 71 percent of the present value is local (property and the local part of the sales tax) and 27 percent
+the state's (income and the state's part of the sales tax); the electricity tax's shares are not read. (69 and 29 until
+chain 795 took Meta's seven announcement posts out of the construction workers' median, decision 27: fewer builders,
+less income tax.)
 
 1. Against the page's own files and model (passes on main): through site/lib/dcimpact.ts (run by Node), that case's
    taxes split as above; the model holds no cost of public services.
@@ -42,8 +44,8 @@ class CountyShare(unittest.TestCase):
         local = r["property"] + r["sales"] * r["localShare"]
         state = r["income"] + r["sales"] * (1 - r["localShare"])
         self.assertAlmostEqual(r["taxes"], r["property"] + r["sales"] + r["income"] + r["elec"], delta=1e-6 * r["taxes"])
-        self.assertAlmostEqual(local / r["taxes"], 0.692, places=2)
-        self.assertAlmostEqual(state / r["taxes"], 0.292, places=2)
+        self.assertAlmostEqual(local / r["taxes"], 0.712, places=2)
+        self.assertAlmostEqual(state / r["taxes"], 0.272, places=2)
         self.assertNotIn("cost", " ".join(r["keys"]))
 
     def test_the_hover_says_whose_taxes_and_that_no_cost_is_netted(self):
