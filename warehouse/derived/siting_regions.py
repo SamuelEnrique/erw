@@ -983,9 +983,21 @@ def build_mix_carbon(place, P, S, fuel, carbon):
                    intensity_by_hour_held=why)
         return sec
     import pandas as pd
-    sec["intensity"] = cell(rnd(c.v.mean(), 1), "kgCO2/MWh", P.label, csrc)
+    # chain 795, 29 November 2026 (finding 70 of docs/reviews/changed-since-audit-2026-11-28.md, gate 4): the period's figure and
+    # its hour-of-day profile need 80 percent of the period's hours, as a hub's statistic and each of the five years
+    # already do; under it both are null with the reason, the hours held said (the weekly CO2 pull of ten days would
+    # otherwise give a "last 12 months" figure from 240 of 8,760 hours)
+    n = int(c.ts_utc.nunique())
+    low = n < COVER_FLOOR * P.hours
+    why = f"too few: {n:,} of the period's {P.hours:,} hours held (the floor is 80 percent)" if low else None
+    per = P.label if not low else f"{c.ts_utc.min()[:10]}..{c.ts_utc.max()[:10]}"
+    sec["intensity"] = cell(rnd(c.v.mean(), 1), "kgCO2/MWh", per, csrc, why)
     sec["intensity"]["trend"] = trend(P, ca.ts_utc, ca.v, "mean")
     sec["intensity"]["years"] = years_of(P, ca.ts_utc, ca.v, "mean")
+    if low:
+        sec.update(intensity_by_hour=[None] * 24, intensity_by_hour_period=per, intensity_by_hour_src=csrc,
+                   intensity_by_hour_held=why)
+        return sec
     hrs = pd.to_datetime(c.ts_utc, utc=True).dt.tz_convert(place["tz"]).dt.hour
     byh = c.v.groupby(hrs.values).mean()
     sec.update(intensity_by_hour=[rnd(byh.get(h), 1) for h in range(24)], intensity_by_hour_period=P.label,
