@@ -38,9 +38,9 @@ import { InterconnectionDecisions } from "@/app/explore/interconnection/Decision
 // years as the page reads them (the earlier first) when the address names them the other way round; and the choices
 // that move the figures are a decisions block at the foot (./Decisions.tsx), under a held queue's line too.
 // Session 7518 (chain 304, part B: the page read as a developer deciding where to file,
-// docs/reviews/interconnection-read-2026-11-16.md): ERCOT's two statuses are headed by what they are ("Agreement signed",
-// "No agreement yet": lib/explore/interconnection.ts, STATUS_WORDS), in the headlines, the chart and the table of years,
-// and ERCOT's row of the six queues carries the same words in a tip; the six queues' table, in positions, also draws the
+// docs/reviews/interconnection-read-2026-11-16.md): ERCOT's status is headed by what it is ("Approved to synchronize"
+// since chain 795: lib/explore/interconnection.ts, STATUS_WORDS), in the headlines, the chart and the table of years,
+// and the headline and ERCOT's row of the six queues carry the same words in a tip; the six queues' table, in positions, also draws the
 // withdrawn share, the median wait and the waits counted of the one entry year, queue beside queue; the wait's chart
 // says in a tip whose waits a point counts and which two pages count a wait another way; a held queue's line and an
 // address that asks for PJM point to Berkeley Lab's Queued Up on /queues; and one line says a large load's request is in
@@ -167,10 +167,10 @@ export default async function InterconnectionExplorer({ searchParams }: { search
     return x === undefined ? <span className="text-muted">not held</span> : <Num check={key(q, y, v)} raw={x} source={sourceWords(q, y, v)}>{figureText(v, x)}</Num>;
   };
   // the tip beside a headline's label: the figure's source, in the brand's keyboard-reachable tip
-  const tipOf = (v: string, label: string) => <Tip id={`source-${v}`} label={`where ${label.toLowerCase()} comes from`}>{sourceWords(iso, hi, v)}</Tip>;
+  const tipOf = (v: string, label: string) => <Tip id={`source-${v}`} label={`where ${label.toLowerCase()} comes from`}>{sourceWords(iso, hi, v)}{v === `${prefix}_operating` && STATUS_WHY[iso] ? <> {STATUS_WHY[iso]}</> : null}</Tip>;
   const has = (v: string) => rows.some((r) => r.variable === v);
   const prefix = measure === "mw" ? "mw" : "positions";
-  // session 7518: a queue's own words for a status where it has them (ERCOT: "Agreement signed", "No agreement yet")
+  // session 7518: a queue's own words for a status where it has them (ERCOT: "Approved to synchronize")
   const words = (key: (typeof STATUSES)[number]["key"]) => statusWords(iso, key);
   const third: [string, string] = has("withdrawal_rate") ? ["withdrawal_rate", "Withdrawn, share of positions entered"] : [`${prefix}_waiting`, `${words("waiting").label}, ${unit}`];
   const along = (v: string): Line["points"] => span
