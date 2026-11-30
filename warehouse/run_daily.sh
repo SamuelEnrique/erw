@@ -158,10 +158,10 @@ model_step() {
   if [ "$budget_rc" -ne 75 ]; then
     run_other "$@"
   elif [ -n "${NO_MODEL_FLAG:-}" ]; then
-    echo "$1: the daily model cap is reached; written without the model-written parts ($NO_MODEL_FLAG)"
+    echo "$1: no model call today (the daily cap, or MODEL_STEPS off); written without the model-written parts ($NO_MODEL_FLAG)"
     run_other "$@" "$NO_MODEL_FLAG"
   else
-    echo "$1 skipped: $(grep -m1 -o 'daily model cap reached.*' "runs/daily_${1}_budget.out" | cut -c1-300)" >> "$status"
+    echo "$1 skipped: $(grep -m1 -o -E 'daily model cap reached.*|the model steps are switched off.*' "runs/daily_${1}_budget.out" | cut -c1-300)" >> "$status"
   fi
 }
 run_other() {
@@ -323,12 +323,24 @@ run_other news_index "$PYTHON" warehouse/news/index.py   # public companion tabl
 pull policy_sources "$PYTHON" warehouse/connectors/policy_sources.py
 model_step policy_score "$PYTHON" warehouse/policy/score.py
 model_step policy_reads "$PYTHON" warehouse/policy/reads.py
+# Session 11405 (decision 1 of the weekend page of 28 November 2026, on Samuel's ruling only): energy_deals and its
+# evidence are held and no longer in git, so a runner (RESTORE_FROM_REDIVIS=1) restores them from the archive here.
+# If they cannot be restored, the three deal steps are skipped: an extraction into an empty table would write a
+# table of the new deals alone over the full one.
+if [ "${RESTORE_FROM_REDIVIS:-0}" = "1" ]; then
+  echo "== restore the held deals' tables (session 11405): the archive"
+  "$PYTHON" warehouse/restore_tables.py energy_deals energy_deals_evidence --no-redivis || echo "the held deals' tables were not restored"
+fi
+if [ -e warehouse/output/energy_deals.csv ] && [ -e warehouse/output/energy_deals_evidence.csv ]; then
 # Session 15: deals from the newly scored stories (warehouse/deals/extract.py, tool 6)
 model_step deals "$PYTHON" warehouse/deals/extract.py
 # Session 27: every party of energy_deals is a row of energy_companies (tool 10), merged with the Thesis Builder's rows
 run_other companies_from_deals "$PYTHON" warehouse/companies/seed_from_deals.py
 # Session 2234: the deals' counterparties, one row a canonical name (warehouse/deals/counterparties.py, no model)
 run_other deal_counterparties "$PYTHON" warehouse/deals/counterparties.py
+else
+  echo "== deals, companies_from_deals, deal_counterparties skipped: energy_deals is not on this machine (session 11405)"
+fi
 # Session 16: datacenter facilities from the newly scored datacenter_power stories (tool 4)
 model_step datacenters "$PYTHON" warehouse/datacenters/extract.py
 # Session 22: the tracker's one table: the news facilities, the operator sites and the queue rows that
@@ -521,11 +533,31 @@ echo "== Energy Digest (docs/digest/), Monday to Friday"
 # Sunday's Energy Roundup (.github/workflows/roundup.yml, Sundays 23:00 UTC), which also sends it.
 # Session 23: the fun fact engine adds one verified fact to warehouse/news/facts/bank.csv and writes the day's
 # item (warehouse/news/facts/items/<date>.json); brief.py re-verifies it and prints it as the digest's last section
+# Session 11802 (chain 790, Samuel's ruling of 28 and 29 November 2026): while NEWSLETTERS is off in
+# warehouse/config/switches.env the Digest is neither written nor sent, its fun fact is not made and its shadow is not
+# written. The daily chart, which code chooses and draws with no model (warehouse/analysis/findings/daily_chart.py, what
+# brief.py runs for its section), is made by itself so that it stays on the site. One line of that file turns it back on.
+newsletters=on
+"$PYTHON" warehouse/switches.py NEWSLETTERS > runs/daily_newsletters_switch.out 2>&1 || newsletters=off
+cat runs/daily_newsletters_switch.out
+if [ "$newsletters" = "on" ]; then
 model_step news_funfact "$PYTHON" warehouse/news/funfact.py
 NO_MODEL_FLAG=--no-model model_step news_brief "$PYTHON" warehouse/news/brief.py
+else
+  for s in news_funfact news_brief news_email news_digest_shadow; do
+    echo "$s skipped: $(tail -1 runs/daily_newsletters_switch.out | cut -c1-300)" >> "$status"
+  done
+  if [ "$(date -u +%u)" -le 5 ]; then
+    run_other daily_chart "$PYTHON" warehouse/analysis/findings/daily_chart.py --section --date "$(date -u +%F)"
+  else
+    echo "daily_chart skipped: no daily chart on a weekend day" >> "$status"
+  fi
+fi
 # Session 19: the digest by email (tool 25). Rendered to docs/digest/email/ always; sent through
 # Resend only when RESEND_API_KEY and DIGEST_RECIPIENTS are set
-if [ "${SEND_EMAIL:-1}" = "0" ]; then
+if [ "$newsletters" != "on" ]; then
+  echo "news_email: skipped, NEWSLETTERS is off"
+elif [ "${SEND_EMAIL:-1}" = "0" ]; then
   # session 28: a local test run sends no email to anyone; CI never sets it
   echo "news_email skipped: SEND_EMAIL=0 (nothing sent)" >> "$status"
   echo "news_email: skipped, SEND_EMAIL=0"
@@ -534,7 +566,7 @@ else
 fi
 # Session 30 (B4): the shadow Digest from the shadow scores, to the shadow recipient only, subject "SHADOW HAIKU"
 # (weekdays, until the expiry in warehouse/config/shadow.yaml, while SHADOW_MODEL is set); SEND_EMAIL=0 writes it only
-model_step news_digest_shadow "$PYTHON" warehouse/news/shadow.py digest $([ "${SEND_EMAIL:-1}" = "0" ] && echo --no-send)
+[ "$newsletters" = "on" ] && model_step news_digest_shadow "$PYTHON" warehouse/news/shadow.py digest $([ "${SEND_EMAIL:-1}" = "0" ] && echo --no-send)
 "$PYTHON" warehouse/metadata/run_status.py record || exit 1
 
 echo "== STATUS.md (session 14): tables, last runs, open gaps"
