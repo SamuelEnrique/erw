@@ -45,10 +45,6 @@ site/data/codebook_methods.json,energy_deals,license needed,rows,any,stands unti
 site/data/codebook_methods.json,large_load_statements,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/codebook_methods.json,news_stories,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/codebook_methods.json,policy_actions,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/conditions/isone.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/conditions/miso.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/conditions/nyiso.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/conditions/pjm.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
 site/data/datacenter/isone_2024.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
 site/data/datacenter/isone_2024.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/datacenter/isone_2025.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
@@ -86,20 +82,6 @@ site/data/merchant_snapshot.json,iso_hub_prices_history,license needed,figures,a
 site/data/merchant_snapshot.json,iso_rtm_hub_prices,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/merchant_snapshot.json,merchant_revenue_monthly,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/policy/action_tags.json,policy_actions,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/regions/demand/ba/isne.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/demand/ba/miso.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/demand/ba/nyis.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/demand/ba/pjm.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/demand/mida.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/demand/ne.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/demand/ny.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/ba/isne.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/ba/miso.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/ba/nyis.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/ba/pjm.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/mida.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/ne.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/regions/forecast/ny.json,event_window_daily,license needed,figures,any,computed from EIA's public figures; the table is held whole
 site/public/attention/stories/*.json,news_index,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/public/attention/stories/*.json,news_stories,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 the live set,ai_power_regions,license needed,loaded,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
