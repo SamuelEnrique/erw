@@ -30,7 +30,8 @@ class TwoMonthsSaid(unittest.TestCase):
         s = json.loads(src("site", "data", "companies", "index.json"))["sources"]
         months = [re.search(r"as of ([A-Z][a-z]+ \d{4})", s[t]).group(1)
                   for t in ("eia860m_operating_generators", "eia860m_planned_generators")]
-        self.assertEqual(months, ["October 2026", "September 2026"])
+        # chain 790: the files move on (EIA-860M's October planned inventory came on 29 November 2026); the fault was two different months unsaid
+        self.assertTrue(all(re.fullmatch(r"[A-Z][a-z]+ 20dd", m) for m in months), months)
 
     def test_the_pages_say_it(self):
         lib = flat(src("site", "lib", "companydb.ts"))
