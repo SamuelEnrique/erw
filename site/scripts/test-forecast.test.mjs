@@ -446,13 +446,13 @@ test("Wisconsin's payments to the municipality and county, USD 5,000 per MW a ye
   assert.equal(F.propertyTax(P, { ...F.defaults(P, "natural_gas", "wi"), mw: 500 }, 0).tax, null, "gas: no rule held");
 });
 
-test("Nevada's abatement: off by default; where approved 55 percent off the reader's own rate for 20 years from the first construction year", () => {
+test("Nevada's abatement: off by default; where approved 55 percent off the reader's own rate for 20 years from the first operating year (decided by chain 795 on 29 November 2026)", () => {
   const nv = { ...F.defaults(P, "utility_pv", "nv"), mw: 100, capex: 1500, start: 2027, build: 1, own: 1, ownyears: 30 };
   near(F.propertyTax(P, nv, 0).tax, 150e6 * 0.01, 1e-12, "off: the whole rate");
   const on = { ...nv, iaval: true };
   near(F.propertyTax(P, on, 0).tax, 150e6 * 0.45 * 0.01);
-  near(F.propertyTax(P, on, 18).tax, 150e6 * (1 - 18 / 30) * 0.45 * 0.01, 1e-12, "the 20th year from 2027");
-  near(F.propertyTax(P, on, 19).tax, 150e6 * (1 - 19 / 30) * 0.01, 1e-12, "after the 20 years");
+  near(F.propertyTax(P, on, 19).tax, 150e6 * (1 - 19 / 30) * 0.45 * 0.01, 1e-12, "the 20th operating year");
+  near(F.propertyTax(P, on, 20).tax, 150e6 * (1 - 20 / 30) * 0.01, 1e-12, "after the 20 years");
   assert.equal(F.propertyTax(P, { ...on, own: null }, 0).tax, null, "no rate, no figure");
 });
 
