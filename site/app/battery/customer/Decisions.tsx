@@ -18,14 +18,15 @@ export type CustomerBatteryDecision = { key: string; text: string; def: string; 
 
 export const CUSTOMER_BATTERY_DECISIONS: CustomerBatteryDecision[] = [
   { key: "peak-hours",
-    text: "The battery must hold its discharge through the whole of your peak. What comes off the peak is the smallest of three: the battery's power, its energy divided by the hours the peak lasts, and the peak itself. Change the hours in the field \"How long your peak lasts\".",
+    text: "The battery must hold its discharge through the whole of your peak. What comes off the peak is the smallest of three: the battery's power (85 percent of it for a battery of 4 hours or more, below), its energy divided by the hours the peak lasts, and the peak itself. Change the hours in the field \"How long your peak lasts\".",
     // entry 10, decided by chain 795 on 29 November 2026: the field starts at 4 hours, a published window (it started at 2, with no source)
     def: "4 hours.",
     source: "Seattle City Light's peak-rate hours, 5 p.m. to 9 p.m., the shortest of the peak-rate windows of the tariffs read for the replication; Salt River Project's are 5 (5 p.m. to 10 p.m.). The hours a demand charge counts can be longer still: Seattle City Light's peak demand charge counts 6 a.m. to midnight, Monday to Saturday. The hours to type are those your own demand stays near its highest inside them." },
   { key: "knows-the-peak",
-    text: "The battery knows when the peak comes and is full when it does, in every month: all of the smallest of the three comes off the meter's peak, and the load outside the peak's hours is taken to be lower than the peak by at least that much.",
-    def: "All of it: a battery of 4 hours takes its whole power off a peak of 4 hours or less.",
-    source: "A choice of session 88. On the measured loads of 98 buildings, the National Renewable Energy Laboratory found about 85 percent of a 4 hour battery's power a reasonable expectation, and less for a shorter battery (Neubauer and Simpson, Deployment of Behind-The-Meter Energy Storage for Demand Charge Reduction, NREL/TP-5400-63162, January 2015, page 16)." },
+    text: "The battery knows when the peak comes and is full when it does, in every month: the smallest of the three comes off the meter's peak, the battery's power counted at 85 percent when the battery holds 4 hours or more at its rated power and whole when it holds less, and the load outside the peak's hours is taken to be lower than the peak by at least that much.",
+    // entry 27, decided by chain 795 on 29 November 2026: 85 percent where the laboratory prints it, the whole power below (all of it for every battery until then)
+    def: "85 percent of the battery's power at 4 hours or more; the whole of it below 4 hours, an upper bound.",
+    source: "On the measured loads of 98 buildings, the National Renewable Energy Laboratory found about 85 percent of a 4 hour battery's power a reasonable expectation, and less for a shorter battery, with no figure at most lengths (about 60 percent at 30 minutes, page 9) (Neubauer and Simpson, Deployment of Behind-The-Meter Energy Storage for Demand Charge Reduction, NREL/TP-5400-63162, January 2015, page 16). Below 4 hours the whole power is a choice of session 88." },
   { key: "one-demand-charge",
     text: "One demand charge on one monthly peak. Where a tariff charges each kW of the same peak twice, type the sum; where it has a second charge on another peak (the highest demand of the other hours, a ratchet), that charge is not lowered here.",
     def: "The one number typed in \"Demand charge\".",

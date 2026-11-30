@@ -38,7 +38,7 @@ class TheStartingValue(unittest.TestCase):
         self.assertEqual((round(self.f["austin-sv3"]["typed"]), round(self.f["austin-sv3"]["at_start"])), (53286, 25956))
 
     def test_a_four_hour_battery_does_not_move(self):
-        for cid, year in (("seattle-md-city-tou", 12795), ("seattle-lg-city", 62059), ("sce-tou-gs-2-b-2013-summer", 44124)):
+        for cid, year in (("seattle-md-city-tou", 11830), ("seattle-lg-city", 57397), ("sce-tou-gs-2-b-2013-summer", 38698)):
             self.assertEqual(round(self.f[cid]["at_start"]), year, cid)
 
     def test_the_decision_names_its_source(self):

@@ -7,7 +7,8 @@
 //   a demand charge   USD per kW of the month's highest demand
 //   energy rates      USD per kWh, one for the peak hours and one for the off-peak hours
 // The battery does two things with one discharge a day:
-//   shaves the peak   it discharges through the customer's peak, so the meter's highest demand is lower
+//   shaves the peak   it discharges through the customer's peak, so the meter's highest demand is lower (by 85 percent of
+//                     its power at most when it holds 4 hours or more)
 //   shifts energy     it charges in the off-peak hours and discharges in the peak hours
 // What it assumes, stated on the page: the customer's peak falls in the peak-rate hours; the battery knows when the
 // peak comes and is full when it does; one cycle on each day it runs, no more than the peak kW times the peak hours; the demand charge is set by one monthly
@@ -58,6 +59,8 @@ export function readAll(text: Record<string, string>): { ok: true; x: Inputs } |
 
 export type Result = {
   shavedKw: number;            // kW taken off the monthly peak
+  powerKw: number;             // what the battery's power allows off the peak: 85 percent of it for a battery of 4 hours or more
+  long: boolean;               // the battery holds 4 hours or more at its rated power
   limit: "power" | "energy" | "peak";  // what set it: the battery's power, its energy over the peak's hours, or the peak itself
   demandSaved: number;         // USD a month
   dischargedKwh: number;       // kWh a day out of the battery, in the peak hours
@@ -74,12 +77,27 @@ export type Result = {
   capKwh: number;              // that cap, kWh a day
 };
 
+/** Entry 27, decided by chain 795 on 29 November 2026: peak shaving is counted at 85 percent of the battery's power when the
+ * battery holds 4 hours or more at its rated power ("85% of the rated system power is a more reasonable expectation when
+ * the rated power duration is 4 hours", Neubauer and Simpson, NREL/TP-5400-63162, January 2015, page 16). The report finds
+ * less for a shorter battery and prints no figure at its length, so below 4 hours the whole power is counted, as before. */
+export const SHAVE_SHARE = 0.85;
+export const SHAVE_HOURS = 4;
+/** The hover's words for the battery typed. The report prints one figure below 4 hours: about 60 percent at 30 minutes. */
+export function shaveWords(s: { long: boolean; hours: number }): string {
+  if (s.long) return "The battery holds 4 hours or more, so 85 percent of its power is counted off the peak: on the measured loads of 98 buildings the National Renewable Energy Laboratory says \"85% of the rated system power is a more reasonable expectation when the rated power duration is 4 hours\" (Neubauer and Simpson, NREL/TP-5400-63162, January 2015, page 16).";
+  const h = s.hours.toLocaleString("en-US", { maximumFractionDigits: 1 });
+  return `The whole of the battery's power is counted, the most it could take off. The National Renewable Energy Laboratory finds less for a battery that holds less than 4 hours (Neubauer and Simpson, NREL/TP-5400-63162, January 2015, page 16)${s.hours === 0.5 ? " and, at 30 minutes, about 60 percent under about 25 kW and lower above (page 9)" : `, and prints no figure for one of ${h} hours`}.`;
+}
+
 /** The saving. A pure function of what was typed. */
 export function saving(x: Inputs): Result {
   const eta = x.roundTrip / 100;
   const byEnergy = x.batteryKwh / x.peakHours;
-  const shavedKw = Math.min(x.batteryKw, byEnergy, x.peakKw);
-  const limit: Result["limit"] = shavedKw === x.peakKw ? "peak" : shavedKw === x.batteryKw ? "power" : "energy";
+  const long = x.batteryKwh >= SHAVE_HOURS * x.batteryKw;
+  const powerKw = long ? SHAVE_SHARE * x.batteryKw : x.batteryKw;
+  const shavedKw = Math.min(powerKw, byEnergy, x.peakKw);
+  const limit: Result["limit"] = shavedKw === x.peakKw ? "peak" : shavedKw === powerKw ? "power" : "energy";
   const demandSaved = shavedKw * x.demandCharge;
   // one cycle a day: the battery out in the peak hours, and that much over the round trip back in off-peak
   // entry 13, decided by chain 795 on 29 November 2026: the energy moved each day is capped at the peak kW times the peak
@@ -95,7 +113,7 @@ export function saving(x: Inputs): Result {
   const energySaved = (shifts ? shiftPerDay : peakOnlyPerDay) * x.days;
   const monthSaved = demandSaved + energySaved;
   return {
-    shavedKw, limit, demandSaved, dischargedKwh: shifts ? dischargedKwh : cyclesForPeak, chargedKwh: shifts ? chargedKwh : cyclesForPeak / eta,
+    shavedKw, powerKw, long, limit, demandSaved, dischargedKwh: shifts ? dischargedKwh : cyclesForPeak, chargedKwh: shifts ? chargedKwh : cyclesForPeak / eta,
     shiftPerDay, shifts, energySaved, cyclesForPeak, monthSaved, yearSaved: monthSaved * 12,
     demandBefore: x.peakKw * x.demandCharge, hours: x.batteryKwh / x.batteryKw, breakEvenRate: x.offPeakRate / eta, capped, capKwh,
   };

@@ -38,7 +38,7 @@ class TheCap(unittest.TestCase):
         for cid, c in self.f.items():
             if cid != "oversized" and c is not None:
                 self.assertFalse(c["capped"], cid)
-        self.assertEqual(round(self.f["seattle-md-city-tou"]["year"], 2), 12795.06)
+        self.assertEqual(round(self.f["seattle-md-city-tou"]["year"], 2), 11830.26)
 
 
 if __name__ == "__main__":
