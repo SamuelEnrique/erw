@@ -79,7 +79,7 @@ class StatedWagesTaken(unittest.TestCase):
         self.assertEqual((b["opwage"], a["opwage"]), (98701, 64000))
         self.assertEqual((round(b["earn"]), round(a["earn"])), (17766180, 11520000))
         self.assertAlmostEqual(a["earn"] / b["earn"] - 1, -0.352, places=3)
-        self.assertAlmostEqual(a["income"] / b["income"] - 1, -0.174, places=3)
+        self.assertAlmostEqual(a["income"] / b["income"] - 1, -0.194, places=3)   # -0.174 at the deduction of 8,350 (chain 795, Arizona)
         self.assertAlmostEqual(a["sales"] / b["sales"] - 1, -0.0225, places=4)
         self.assertAlmostEqual(a["pvtax"] / b["pvtax"] - 1, -0.030, places=3)
 

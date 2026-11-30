@@ -3,6 +3,10 @@ default,a,c:jobs:total,515.1282405340074,515,0.5
 default,b,c:jobs:total,515.1282405340074,515,0.5
 default,a,o:jobs:total,44.7358,44.7,0.05
 default,b,o:jobs:total,44.7358,44.7,0.05
+default,a,c:jobs:onsite,72.32606653157563,72.3,0.05
+default,b,c:jobs:onsite,72.32606653157563,72.3,0.05
+default,a,o:jobs:onsite,9.0666,9.1,0.05
+default,b,o:jobs:onsite,9.0666,9.1,0.05
 default,a,c:earnings:total,41045772.33587822,USD 41 million,50000
 default,b,c:earnings:total,41045772.33587822,USD 41 million,50000
 default,a,o:earnings:total,3650966.6777063785,USD 3.7 million,50000
@@ -13,6 +17,10 @@ default,a,o:output:total,12406021.949817536,USD 12.4 million,50000
 default,b,o:output:total,12406021.949817536,USD 12.4 million,50000
 default,a,sum:sales,19915038.036312,USD 19.9 million,50000
 default,b,sum:sales,19915038.036312,USD 19.9 million,50000
+default,a,split:state,15179144.844750002,USD 15.2 million,50000
+default,b,split:state,15179144.844750002,USD 15.2 million,50000
+default,a,split:local,4735893.191561997,USD 4.7 million,50000
+default,b,split:local,4735893.191561997,USD 4.7 million,50000
 default,a,sum:income,0,USD 0,0.5
 default,b,sum:income,0,USD 0,0.5
 default,a,pv:taxes,19915038.036312,USD 19.9 million,50000
@@ -176,11 +184,11 @@ default,a,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 default,a,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 default,a,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 default,a,states:taxes:11:tx,19915038.036312,USD 19.9 million,50000
-default,a,states:taxes:12:ny,4169876.661522226,USD 4.2 million,50000
+default,a,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
 default,a,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
 default,a,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
 default,a,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
-default,a,states:taxes:16:nh,0,USD 0,0.5
+default,a,states:taxes:16:nh,,not held,
 default,a,states:rank,38,38,0
 default,a,states:count,51,51,0
 default,b,year:2027:jobs,515.1282405340074,515,0.5
@@ -334,17 +342,21 @@ default,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 default,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 default,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 default,b,states:taxes:11:tx,19915038.036312,USD 19.9 million,50000
-default,b,states:taxes:12:ny,4169876.661522226,USD 4.2 million,50000
+default,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
 default,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
 default,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
 default,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
-default,b,states:taxes:16:nh,0,USD 0,0.5
+default,b,states:taxes:16:nh,,not held,
 default,b,states:rank,38,38,0
 default,b,states:count,51,51,0
 project_62437-land_based_wind,a,c:jobs:total,688.9626962835922,689,0.5
 project_62437-land_based_wind,b,c:jobs:total,604.3532423540281,604,0.5
 project_62437-land_based_wind,a,o:jobs:total,42.27462,42.3,0.05
 project_62437-land_based_wind,b,o:jobs:total,37.083,37.1,0.05
+project_62437-land_based_wind,a,c:jobs:onsite,92.6678858120452,92.7,0.05
+project_62437-land_based_wind,b,c:jobs:onsite,81.28761913337297,81.3,0.05
+project_62437-land_based_wind,a,o:jobs:onsite,10.335924,10.3,0.05
+project_62437-land_based_wind,b,o:jobs:onsite,9.0666,9.1,0.05
 project_62437-land_based_wind,a,c:earnings:total,54689828.89151478,USD 54.7 million,50000
 project_62437-land_based_wind,b,c:earnings:total,47973534.11536384,USD 48 million,50000
 project_62437-land_based_wind,a,o:earnings:total,3463244.0219535627,USD 3.5 million,50000
@@ -359,6 +371,10 @@ project_62437-land_based_wind,a,sum:property,25147752.479999986,USD 25.1 million
 project_62437-land_based_wind,b,sum:property,22059432,USD 22.1 million,50000
 project_62437-land_based_wind,a,sum:sales,0,USD 0,0.5
 project_62437-land_based_wind,b,sum:sales,0,USD 0,0.5
+project_62437-land_based_wind,a,split:state,0,USD 0,0.5
+project_62437-land_based_wind,b,split:state,0,USD 0,0.5
+project_62437-land_based_wind,a,split:local,0,USD 0,0.5
+project_62437-land_based_wind,b,split:local,0,USD 0,0.5
 project_62437-land_based_wind,a,sum:income,6946837.256866613,USD 6.9 million,50000
 project_62437-land_based_wind,b,sum:income,6093716.891988264,USD 6.1 million,50000
 project_62437-land_based_wind,a,pv:taxes,16385727.037361387,USD 16.4 million,50000
@@ -564,11 +580,11 @@ project_62437-land_based_wind,a,states:taxes:8:ne,31869914.571969487,USD 31.9 mi
 project_62437-land_based_wind,a,states:taxes:9:al,30819576.35943201,USD 30.8 million,50000
 project_62437-land_based_wind,a,states:taxes:10:sd,30426544.479291856,USD 30.4 million,50000
 project_62437-land_based_wind,a,states:taxes:11:mn,16385727.037361387,USD 16.4 million,50000
-project_62437-land_based_wind,a,states:taxes:12:ny,4753659.394135339,USD 4.8 million,50000
+project_62437-land_based_wind,a,states:taxes:12:ak,5328882.142732512,USD 5.3 million,50000
 project_62437-land_based_wind,a,states:taxes:13:de,4598743.292087673,USD 4.6 million,50000
 project_62437-land_based_wind,a,states:taxes:14:mt,2697062.1025692755,USD 2.7 million,50000
 project_62437-land_based_wind,a,states:taxes:15:ia,2093740.8706037386,USD 2.1 million,50000
-project_62437-land_based_wind,a,states:taxes:16:nh,0,USD 0,0.5
+project_62437-land_based_wind,a,states:taxes:16:nh,,not held,
 project_62437-land_based_wind,a,states:rank,4,4,0
 project_62437-land_based_wind,a,states:count,51,51,0
 project_62437-land_based_wind,b,year:2027:jobs,604.3532423540281,604,0.5
@@ -768,17 +784,21 @@ project_62437-land_based_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 mill
 project_62437-land_based_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 project_62437-land_based_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 project_62437-land_based_wind,b,states:taxes:11:mn,14373444.769615246,USD 14.4 million,50000
-project_62437-land_based_wind,b,states:taxes:12:ny,4169876.661522226,USD 4.2 million,50000
+project_62437-land_based_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
 project_62437-land_based_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
 project_62437-land_based_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
 project_62437-land_based_wind,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
-project_62437-land_based_wind,b,states:taxes:16:nh,0,USD 0,0.5
+project_62437-land_based_wind,b,states:taxes:16:nh,,not held,
 project_62437-land_based_wind,b,states:rank,4,4,0
 project_62437-land_based_wind,b,states:count,51,51,0
 project_64847-land_based_wind,a,c:jobs:total,1069.5723944625952,"1,070",0.5
 project_64847-land_based_wind,b,c:jobs:total,424.43348986610914,424,0.5
 project_64847-land_based_wind,a,o:jobs:total,84.60647999999999,84.6,0.05
 project_64847-land_based_wind,b,o:jobs:total,33.574,33.6,0.05
+project_64847-land_based_wind,a,c:jobs:onsite,197.91302897691858,198,0.5
+project_64847-land_based_wind,b,c:jobs:onsite,78.53691626068198,78.5,0.05
+project_64847-land_based_wind,a,o:jobs:onsite,22.847832,22.8,0.05
+project_64847-land_based_wind,b,o:jobs:onsite,9.0666,9.1,0.05
 project_64847-land_based_wind,a,c:earnings:total,72021083.9567214,USD 72 million,50000
 project_64847-land_based_wind,b,c:earnings:total,28579795.22092118,USD 28.6 million,50000
 project_64847-land_based_wind,a,o:earnings:total,5726949.89776445,USD 5.7 million,50000
@@ -793,6 +813,10 @@ project_64847-land_based_wind,a,sum:property,36171539.71200001,USD 36.2 million,
 project_64847-land_based_wind,b,sum:property,14353785.600000005,USD 14.4 million,50000
 project_64847-land_based_wind,a,sum:sales,34276685.19860693,USD 34.3 million,50000
 project_64847-land_based_wind,b,sum:sales,13601859.2057964,USD 13.6 million,50000
+project_64847-land_based_wind,a,split:state,25437243.1900608,USD 25.4 million,50000
+project_64847-land_based_wind,b,split:state,10094144.123040002,USD 10.1 million,50000
+project_64847-land_based_wind,a,split:local,8839442.008546129,USD 8.8 million,50000
+project_64847-land_based_wind,b,split:local,3507715.0827563982,USD 3.5 million,50000
 project_64847-land_based_wind,a,sum:income,0,USD 0,0.5
 project_64847-land_based_wind,b,sum:income,0,USD 0,0.5
 project_64847-land_based_wind,a,pv:taxes,49122253.13960024,USD 49.1 million,50000
@@ -1000,11 +1024,11 @@ project_64847-land_based_wind,a,states:taxes:8:ne,70449284.84330098,USD 70.4 mil
 project_64847-land_based_wind,a,states:taxes:9:al,68127484.58400762,USD 68.1 million,50000
 project_64847-land_based_wind,a,states:taxes:10:sd,67258677.27001357,USD 67.3 million,50000
 project_64847-land_based_wind,a,states:taxes:11:wy,49122253.13960024,USD 49.1 million,50000
-project_64847-land_based_wind,a,states:taxes:12:ny,10508089.187036011,USD 10.5 million,50000
+project_64847-land_based_wind,a,states:taxes:12:ak,11779634.210250817,USD 11.8 million,50000
 project_64847-land_based_wind,a,states:taxes:13:de,10165643.066720117,USD 10.2 million,50000
 project_64847-land_based_wind,a,states:taxes:14:mt,5961926.753047874,USD 6 million,50000
 project_64847-land_based_wind,a,states:taxes:15:ia,4628269.292913527,USD 4.6 million,50000
-project_64847-land_based_wind,a,states:taxes:16:nh,0,USD 0,0.5
+project_64847-land_based_wind,a,states:taxes:16:nh,,not held,
 project_64847-land_based_wind,a,states:rank,50,50,0
 project_64847-land_based_wind,a,states:count,51,51,0
 project_64847-land_based_wind,b,year:2027:jobs,424.43348986610914,424,0.5
@@ -1206,17 +1230,21 @@ project_64847-land_based_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 mill
 project_64847-land_based_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 project_64847-land_based_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 project_64847-land_based_wind,b,states:taxes:11:wy,19492957.59507946,USD 19.5 million,50000
-project_64847-land_based_wind,b,states:taxes:12:ny,4169876.661522226,USD 4.2 million,50000
+project_64847-land_based_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
 project_64847-land_based_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
 project_64847-land_based_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
 project_64847-land_based_wind,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
-project_64847-land_based_wind,b,states:taxes:16:nh,0,USD 0,0.5
+project_64847-land_based_wind,b,states:taxes:16:nh,,not held,
 project_64847-land_based_wind,b,states:rank,50,50,0
 project_64847-land_based_wind,b,states:count,51,51,0
 project_64835-land_based_wind,a,c:jobs:total,655.4738758404388,655,0.5
 project_64835-land_based_wind,b,c:jobs:total,520.217361778126,520,0.5
 project_64835-land_based_wind,a,o:jobs:total,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,b,o:jobs:total,36.6978,36.7,0.05
+project_64835-land_based_wind,a,c:jobs:onsite,97.84171454823361,97.8,0.05
+project_64835-land_based_wind,b,c:jobs:onsite,77.65215440336,77.7,0.05
+project_64835-land_based_wind,a,o:jobs:onsite,11.423916,11.4,0.05
+project_64835-land_based_wind,b,o:jobs:onsite,9.0666,9.1,0.05
 project_64835-land_based_wind,a,c:earnings:total,44200512.27395511,USD 44.2 million,50000
 project_64835-land_based_wind,b,c:earnings:total,35079771.645996116,USD 35.1 million,50000
 project_64835-land_based_wind,a,o:earnings:total,3190744.9313299176,USD 3.2 million,50000
@@ -1227,6 +1255,10 @@ project_64835-land_based_wind,a,o:output:total,10139203.74577548,USD 10.1 millio
 project_64835-land_based_wind,b,o:output:total,8046987.099821809,USD 8 million,50000
 project_64835-land_based_wind,a,sum:sales,0,USD 0,0.5
 project_64835-land_based_wind,b,sum:sales,0,USD 0,0.5
+project_64835-land_based_wind,a,split:state,0,USD 0,0.5
+project_64835-land_based_wind,b,split:state,0,USD 0,0.5
+project_64835-land_based_wind,a,split:local,0,USD 0,0.5
+project_64835-land_based_wind,b,split:local,0,USD 0,0.5
 project_64835-land_based_wind,a,sum:income,3530121.0586409178,USD 3.5 million,50000
 project_64835-land_based_wind,b,sum:income,2801683.379873744,USD 2.8 million,50000
 project_64835-land_based_wind,a,pv:taxes,2314134.6464567636,USD 2.3 million,50000
@@ -1392,11 +1424,11 @@ project_64835-land_based_wind,a,states:taxes:7:la,35678417.117396474,USD 35.7 mi
 project_64835-land_based_wind,a,states:taxes:8:ne,35224642.42165049,USD 35.2 million,50000
 project_64835-land_based_wind,a,states:taxes:9:al,34063742.29200381,USD 34.1 million,50000
 project_64835-land_based_wind,a,states:taxes:10:sd,33629338.635006785,USD 33.6 million,50000
-project_64835-land_based_wind,a,states:taxes:11:ny,5254044.593518006,USD 5.3 million,50000
+project_64835-land_based_wind,a,states:taxes:11:ak,5889817.105125409,USD 5.9 million,50000
 project_64835-land_based_wind,a,states:taxes:12:de,5082821.533360058,USD 5.1 million,50000
 project_64835-land_based_wind,a,states:taxes:13:mt,2980963.376523937,USD 3 million,50000
 project_64835-land_based_wind,a,states:taxes:14:ia,2314134.6464567636,USD 2.3 million,50000
-project_64835-land_based_wind,a,states:taxes:15:nh,0,USD 0,0.5
+project_64835-land_based_wind,a,states:taxes:15:nh,,not held,
 project_64835-land_based_wind,a,states:rank,33,33,0
 project_64835-land_based_wind,a,states:count,51,51,0
 project_64835-land_based_wind,b,year:2027:jobs,520.217361778126,520,0.5
@@ -1552,17 +1584,21 @@ project_64835-land_based_wind,b,states:taxes:7:la,28316204.061425775,USD 28.3 mi
 project_64835-land_based_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 project_64835-land_based_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 project_64835-land_based_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
-project_64835-land_based_wind,b,states:taxes:11:ny,4169876.661522226,USD 4.2 million,50000
+project_64835-land_based_wind,b,states:taxes:11:ak,4674458.019940801,USD 4.7 million,50000
 project_64835-land_based_wind,b,states:taxes:12:de,4033985.3439365546,USD 4 million,50000
 project_64835-land_based_wind,b,states:taxes:13:mt,2365843.9496221724,USD 2.4 million,50000
 project_64835-land_based_wind,b,states:taxes:14:ia,1836614.7987752089,USD 1.8 million,50000
-project_64835-land_based_wind,b,states:taxes:15:nh,0,USD 0,0.5
+project_64835-land_based_wind,b,states:taxes:15:nh,,not held,
 project_64835-land_based_wind,b,states:rank,33,33,0
 project_64835-land_based_wind,b,states:count,51,51,0
 project_68076-utility_pv,a,c:jobs:total,1971.4151092172438,"1,971",0.5
 project_68076-utility_pv,b,c:jobs:total,985.7075546086219,986,0.5
 project_68076-utility_pv,a,o:jobs:total,108.55533,109,0.5
 project_68076-utility_pv,b,o:jobs:total,54.277665,54.3,0.05
+project_68076-utility_pv,a,c:jobs:onsite,917.9079583186959,918,0.5
+project_68076-utility_pv,b,c:jobs:onsite,458.95397915934797,459,0.5
+project_68076-utility_pv,a,o:jobs:onsite,72.00726,72,0.05
+project_68076-utility_pv,b,o:jobs:onsite,36.00363,36,0.05
 project_68076-utility_pv,a,c:earnings:total,163760220.3825503,USD 163.8 million,50000
 project_68076-utility_pv,b,c:earnings:total,81880110.19127515,USD 81.9 million,50000
 project_68076-utility_pv,a,o:earnings:total,8971727.207946358,USD 9 million,50000
@@ -1573,6 +1609,10 @@ project_68076-utility_pv,a,o:output:total,15786448.85652463,USD 15.8 million,500
 project_68076-utility_pv,b,o:output:total,7893224.428262315,USD 7.9 million,50000
 project_68076-utility_pv,a,sum:sales,17533211.641622994,USD 17.5 million,50000
 project_68076-utility_pv,b,sum:sales,8766605.820811497,USD 8.8 million,50000
+project_68076-utility_pv,a,split:state,16105029.757469997,USD 16.1 million,50000
+project_68076-utility_pv,b,split:state,8052514.878734998,USD 8.1 million,50000
+project_68076-utility_pv,a,split:local,1428181.8841529973,USD 1.4 million,50000
+project_68076-utility_pv,b,split:local,714090.9420764986,"USD 714,091",0.5
 project_68076-utility_pv,a,sum:income,22773763.3422199,USD 22.8 million,50000
 project_68076-utility_pv,b,sum:income,11386881.67110995,USD 11.4 million,50000
 project_68076-utility_pv,a,pv:taxes,30879617.67592517,USD 30.9 million,50000
@@ -1772,7 +1812,7 @@ project_68076-utility_pv,a,states:taxes:12:ct,10259671.264314463,USD 10.3 millio
 project_68076-utility_pv,a,states:taxes:13:nd,10222780.334061807,USD 10.2 million,50000
 project_68076-utility_pv,a,states:taxes:14:mt,9390950.670152633,USD 9.4 million,50000
 project_68076-utility_pv,a,states:taxes:15:ak,5543308.132362001,USD 5.5 million,50000
-project_68076-utility_pv,a,states:taxes:16:nh,0,USD 0,0.5
+project_68076-utility_pv,a,states:taxes:16:nh,,not held,
 project_68076-utility_pv,a,states:rank,43,43,0
 project_68076-utility_pv,a,states:count,51,51,0
 project_68076-utility_pv,b,year:2027:jobs,985.7075546086219,986,0.5
@@ -1962,13 +2002,17 @@ project_68076-utility_pv,b,states:taxes:12:ct,5129835.632157232,USD 5.1 million,
 project_68076-utility_pv,b,states:taxes:13:nd,5111390.1670309035,USD 5.1 million,50000
 project_68076-utility_pv,b,states:taxes:14:mt,4695475.335076316,USD 4.7 million,50000
 project_68076-utility_pv,b,states:taxes:15:ak,2771654.0661810003,USD 2.8 million,50000
-project_68076-utility_pv,b,states:taxes:16:nh,0,USD 0,0.5
+project_68076-utility_pv,b,states:taxes:16:nh,,not held,
 project_68076-utility_pv,b,states:rank,43,43,0
 project_68076-utility_pv,b,states:count,51,51,0
 project_69981-utility_pv,a,c:jobs:total,780.5494324198245,781,0.5
 project_69981-utility_pv,b,c:jobs:total,1182.6506551815523,"1,183",0.5
 project_69981-utility_pv,a,o:jobs:total,39.772435130999995,39.8,0.05
 project_69981-utility_pv,b,o:jobs:total,60.261265349999995,60.3,0.05
+project_69981-utility_pv,a,c:jobs:onsite,347.83178790107706,348,0.5
+project_69981-utility_pv,b,c:jobs:onsite,527.0178604561773,527,0.5
+project_69981-utility_pv,a,o:jobs:onsite,24.2138813202,24.2,0.05
+project_69981-utility_pv,b,o:jobs:onsite,36.68769896999999,36.7,0.05
 project_69981-utility_pv,a,c:earnings:total,50870287.66335222,USD 50.9 million,50000
 project_69981-utility_pv,b,c:earnings:total,77076193.42932156,USD 77.1 million,50000
 project_69981-utility_pv,a,o:earnings:total,2971443.186747091,USD 3 million,50000
@@ -1983,6 +2027,10 @@ project_69981-utility_pv,a,sum:property,16432291.260000007,USD 16.4 million,5000
 project_69981-utility_pv,b,sum:property,24897411.00000001,USD 24.9 million,50000
 project_69981-utility_pv,a,sum:sales,6124841.747681084,USD 6.1 million,50000
 project_69981-utility_pv,b,sum:sales,9280063.254062248,USD 9.3 million,50000
+project_69981-utility_pv,a,split:state,4210202.1833486995,USD 4.2 million,50000
+project_69981-utility_pv,b,split:state,6379094.217195,USD 6.4 million,50000
+project_69981-utility_pv,a,split:local,1914639.5643323846,USD 1.9 million,50000
+project_69981-utility_pv,b,split:local,2900969.036867249,USD 2.9 million,50000
 project_69981-utility_pv,a,sum:income,0,USD 0,0.5
 project_69981-utility_pv,b,sum:income,0,USD 0,0.5
 project_69981-utility_pv,a,pv:taxes,12203696.672815807,USD 12.2 million,50000
@@ -2242,7 +2290,7 @@ project_69981-utility_pv,a,states:taxes:11:ct,3385691.517223772,USD 3.4 million,
 project_69981-utility_pv,a,states:taxes:12:nd,3373517.510240396,USD 3.4 million,50000
 project_69981-utility_pv,a,states:taxes:13:mt,3099013.7211503685,USD 3.1 million,50000
 project_69981-utility_pv,a,states:taxes:14:ak,1829291.6836794603,USD 1.8 million,50000
-project_69981-utility_pv,a,states:taxes:15:nh,0,USD 0,0.5
+project_69981-utility_pv,a,states:taxes:15:nh,,not held,
 project_69981-utility_pv,a,states:rank,7,7,0
 project_69981-utility_pv,a,states:count,51,51,0
 project_69981-utility_pv,b,year:2027:jobs,1182.6506551815523,"1,183",0.5
@@ -2496,13 +2544,17 @@ project_69981-utility_pv,b,states:taxes:11:ct,5129835.632157232,USD 5.1 million,
 project_69981-utility_pv,b,states:taxes:12:nd,5111390.1670309035,USD 5.1 million,50000
 project_69981-utility_pv,b,states:taxes:13:mt,4695475.335076316,USD 4.7 million,50000
 project_69981-utility_pv,b,states:taxes:14:ak,2771654.0661810003,USD 2.8 million,50000
-project_69981-utility_pv,b,states:taxes:15:nh,0,USD 0,0.5
+project_69981-utility_pv,b,states:taxes:15:nh,,not held,
 project_69981-utility_pv,b,states:rank,7,7,0
 project_69981-utility_pv,b,states:count,51,51,0
 project_68305-utility_pv,a,c:jobs:total,5539.180538632808,"5,539",0.5
 project_68305-utility_pv,b,c:jobs:total,1074.873325737285,"1,075",0.5
 project_68305-utility_pv,a,o:jobs:total,304.41412386319996,304,0.5
 project_68305-utility_pv,b,o:jobs:total,59.07130475999999,59.1,0.05
+project_68305-utility_pv,a,c:jobs:onsite,2401.005438490202,"2,401",0.5
+project_68305-utility_pv,b,c:jobs:onsite,465.91308638231607,466,0.5
+project_68305-utility_pv,a,o:jobs:onsite,186.83747754619998,187,0.5
+project_68305-utility_pv,b,o:jobs:onsite,36.255655409999996,36.3,0.05
 project_68305-utility_pv,a,c:earnings:total,421435179.09748197,USD 421.4 million,50000
 project_68305-utility_pv,b,c:earnings:total,81779142.12758385,USD 81.8 million,50000
 project_68305-utility_pv,a,o:earnings:total,24314397.227096915,USD 24.3 million,50000
@@ -2513,6 +2565,10 @@ project_68305-utility_pv,a,o:output:total,46772350.80283746,USD 46.8 million,500
 project_68305-utility_pv,b,o:output:total,9076135.343370788,USD 9.1 million,50000
 project_68305-utility_pv,a,sum:sales,61868373.687677674,USD 61.9 million,50000
 project_68305-utility_pv,b,sum:sales,12005505.890234997,USD 12 million,50000
+project_68305-utility_pv,a,split:state,47155772.62780311,USD 47.2 million,50000
+project_68305-utility_pv,b,split:state,9150538.02609375,USD 9.2 million,50000
+project_68305-utility_pv,a,split:local,14712601.059874564,USD 14.7 million,50000
+project_68305-utility_pv,b,split:local,2854967.864141248,USD 2.9 million,50000
 project_68305-utility_pv,a,sum:income,0,USD 0,0.5
 project_68305-utility_pv,b,sum:income,0,USD 0,0.5
 project_68305-utility_pv,a,pv:taxes,61868373.687677674,USD 61.9 million,50000
@@ -2711,7 +2767,7 @@ project_68305-utility_pv,a,states:taxes:12:ct,26435752.957716938,USD 26.4 millio
 project_68305-utility_pv,a,states:taxes:13:nd,26340697.327432588,USD 26.3 million,50000
 project_68305-utility_pv,a,states:taxes:14:mt,24197349.56009329,USD 24.2 million,50000
 project_68305-utility_pv,a,states:taxes:15:ak,14283257.28771942,USD 14.3 million,50000
-project_68305-utility_pv,a,states:taxes:16:nh,0,USD 0,0.5
+project_68305-utility_pv,a,states:taxes:16:nh,,not held,
 project_68305-utility_pv,a,states:rank,27,27,0
 project_68305-utility_pv,a,states:count,51,51,0
 project_68305-utility_pv,b,year:2027:jobs,1074.873325737285,"1,075",0.5
@@ -2900,13 +2956,17 @@ project_68305-utility_pv,b,states:taxes:12:ct,5129835.632157232,USD 5.1 million,
 project_68305-utility_pv,b,states:taxes:13:nd,5111390.1670309035,USD 5.1 million,50000
 project_68305-utility_pv,b,states:taxes:14:mt,4695475.335076316,USD 4.7 million,50000
 project_68305-utility_pv,b,states:taxes:15:ak,2771654.0661810003,USD 2.8 million,50000
-project_68305-utility_pv,b,states:taxes:16:nh,0,USD 0,0.5
+project_68305-utility_pv,b,states:taxes:16:nh,,not held,
 project_68305-utility_pv,b,states:rank,27,27,0
 project_68305-utility_pv,b,states:count,51,51,0
 project_69566-natural_gas,a,c:jobs:total,2357.748310650937,"2,358",0.5
 project_69566-natural_gas,b,c:jobs:total,2002.0464893901037,"2,002",0.5
 project_69566-natural_gas,a,o:jobs:total,232.507725,233,0.5
 project_69566-natural_gas,b,o:jobs:total,197.430435,197,0.5
+project_69566-natural_gas,a,c:jobs:onsite,747.2558250759205,747,0.5
+project_69566-natural_gas,b,c:jobs:onsite,634.5210362409373,635,0.5
+project_69566-natural_gas,a,o:jobs:onsite,73.18636,73.2,0.05
+project_69566-natural_gas,b,o:jobs:onsite,62.145095999999995,62.1,0.05
 project_69566-natural_gas,a,c:earnings:total,257156908.99138448,USD 257.2 million,50000
 project_69566-natural_gas,b,c:earnings:total,218360918.56915483,USD 218.4 million,50000
 project_69566-natural_gas,a,o:earnings:total,18914131.332031015,USD 18.9 million,50000
@@ -2917,6 +2977,10 @@ project_69566-natural_gas,a,o:output:total,45142108.940283105,USD 45.1 million,5
 project_69566-natural_gas,b,o:output:total,38331742.331991255,USD 38.3 million,50000
 project_69566-natural_gas,a,sum:sales,60987854.7930736,USD 61 million,50000
 project_69566-natural_gas,b,sum:sales,51786918.91425695,USD 51.8 million,50000
+project_69566-natural_gas,a,split:state,46484645.421550006,USD 46.5 million,50000
+project_69566-natural_gas,b,split:state,39471736.97733,USD 39.5 million,50000
+project_69566-natural_gas,a,split:local,14503209.371523596,USD 14.5 million,50000
+project_69566-natural_gas,b,split:local,12315181.936926953,USD 12.3 million,50000
 project_69566-natural_gas,a,sum:income,0,USD 0,0.5
 project_69566-natural_gas,b,sum:income,0,USD 0,0.5
 project_69566-natural_gas,a,pv:taxes,58992924.96339363,USD 59 million,50000
@@ -3132,11 +3196,11 @@ project_69566-natural_gas,a,states:taxes:8:mn,97072384.05400611,USD 97.1 million
 project_69566-natural_gas,a,states:taxes:9:al,90856865.17819908,USD 90.9 million,50000
 project_69566-natural_gas,a,states:taxes:10:la,88659732.35718618,USD 88.7 million,50000
 project_69566-natural_gas,a,states:taxes:11:tx,58992924.96339363,USD 59 million,50000
-project_69566-natural_gas,a,states:taxes:12:ny,27733587.968613524,USD 27.7 million,50000
+project_69566-natural_gas,a,states:taxes:12:oh,31947976.260740735,USD 31.9 million,50000
 project_69566-natural_gas,a,states:taxes:13:de,24870154.339969486,USD 24.9 million,50000
 project_69566-natural_gas,a,states:taxes:14:mt,16017047.496848423,USD 16 million,50000
 project_69566-natural_gas,a,states:taxes:15:ak,14083366.929447297,USD 14.1 million,50000
-project_69566-natural_gas,a,states:taxes:16:nh,0,USD 0,0.5
+project_69566-natural_gas,a,states:taxes:16:nh,,not held,
 project_69566-natural_gas,a,states:rank,33,33,0
 project_69566-natural_gas,a,states:count,49,49,0
 project_69566-natural_gas,b,year:2027:jobs,1001.0232446950519,"1,001",0.5
@@ -3342,17 +3406,21 @@ project_69566-natural_gas,b,states:taxes:8:mn,82427553.79533944,USD 82.4 million
 project_69566-natural_gas,b,states:taxes:9:al,77149739.49733582,USD 77.1 million,50000
 project_69566-natural_gas,b,states:taxes:10:la,75284077.23340309,USD 75.3 million,50000
 project_69566-natural_gas,b,states:taxes:11:tx,50092954.27687472,USD 50.1 million,50000
-project_69566-natural_gas,b,states:taxes:12:ny,23549558.78026906,USD 23.5 million,50000
+project_69566-natural_gas,b,states:taxes:12:oh,27128143.163964618,USD 27.1 million,50000
 project_69566-natural_gas,b,states:taxes:13:de,21118117.21463154,USD 21.1 million,50000
 project_69566-natural_gas,b,states:taxes:14:mt,13600634.794901747,USD 13.6 million,50000
 project_69566-natural_gas,b,states:taxes:15:ak,11958679.046665628,USD 12 million,50000
-project_69566-natural_gas,b,states:taxes:16:nh,0,USD 0,0.5
+project_69566-natural_gas,b,states:taxes:16:nh,,not held,
 project_69566-natural_gas,b,states:rank,33,33,0
 project_69566-natural_gas,b,states:count,49,49,0
 project_68214-natural_gas,a,c:jobs:total,2441.9002847161178,"2,442",0.5
 project_68214-natural_gas,b,c:jobs:total,1919.9100662223993,"1,920",0.5
 project_68214-natural_gas,a,o:jobs:total,234.144621,234,0.5
 project_68214-natural_gas,b,o:jobs:total,184.09294500000001,184,0.5
+project_68214-natural_gas,a,c:jobs:onsite,907.96139683275,908,0.5
+project_68214-natural_gas,b,c:jobs:onsite,713.8719940495861,714,0.5
+project_68214-natural_gas,a,o:jobs:onsite,79.0412688,79,0.05
+project_68214-natural_gas,b,o:jobs:onsite,62.145095999999995,62.1,0.05
 project_68214-natural_gas,a,c:earnings:total,253097955.96607506,USD 253.1 million,50000
 project_68214-natural_gas,b,c:earnings:total,198994740.4654454,USD 199 million,50000
 project_68214-natural_gas,a,o:earnings:total,17314345.28142274,USD 17.3 million,50000
@@ -3363,6 +3431,10 @@ project_68214-natural_gas,a,o:output:total,41545821.777610645,USD 41.5 million,5
 project_68214-natural_gas,b,o:output:total,32664823.350716565,USD 32.7 million,50000
 project_68214-natural_gas,a,sum:sales,86814970.22488324,USD 86.8 million,50000
 project_68214-natural_gas,b,sum:sales,68257060.40364714,USD 68.3 million,50000
+project_68214-natural_gas,a,split:state,42850429.528570205,USD 42.9 million,50000
+project_68214-natural_gas,b,split:state,33690553.012659006,USD 33.7 million,50000
+project_68214-natural_gas,a,split:local,43964540.69631304,USD 44 million,50000
+project_68214-natural_gas,b,split:local,34566507.390988134,USD 34.6 million,50000
 project_68214-natural_gas,a,sum:income,23809434.637267925,USD 23.8 million,50000
 project_68214-natural_gas,b,sum:income,18719836.152715445,USD 18.7 million,50000
 project_68214-natural_gas,a,pv:taxes,95752510.94576108,USD 95.8 million,50000
@@ -3578,11 +3650,11 @@ project_68214-natural_gas,a,states:taxes:7:il,121434918.24905564,USD 121.4 milli
 project_68214-natural_gas,a,states:taxes:8:mn,104838174.77832659,USD 104.8 million,50000
 project_68214-natural_gas,a,states:taxes:9:al,98125414.39245501,USD 98.1 million,50000
 project_68214-natural_gas,a,states:taxes:10:la,95752510.94576108,USD 95.8 million,50000
-project_68214-natural_gas,a,states:taxes:11:ny,29952275.006102584,USD 30 million,50000
+project_68214-natural_gas,a,states:taxes:11:oh,34503814.36159998,USD 34.5 million,50000
 project_68214-natural_gas,a,states:taxes:12:de,26859766.687167045,USD 26.9 million,50000
 project_68214-natural_gas,a,states:taxes:13:mt,17298411.296596296,USD 17.3 million,50000
 project_68214-natural_gas,a,states:taxes:14:ak,15210036.283803077,USD 15.2 million,50000
-project_68214-natural_gas,a,states:taxes:15:nh,0,USD 0,0.5
+project_68214-natural_gas,a,states:taxes:15:nh,,not held,
 project_68214-natural_gas,a,states:rank,42,42,0
 project_68214-natural_gas,a,states:count,49,49,0
 project_68214-natural_gas,b,year:2027:jobs,959.9550331111997,960,0.5
@@ -3788,17 +3860,21 @@ project_68214-natural_gas,b,states:taxes:7:il,95476512.04126061,USD 95.5 million
 project_68214-natural_gas,b,states:taxes:8:mn,82427553.79533944,USD 82.4 million,50000
 project_68214-natural_gas,b,states:taxes:9:al,77149739.49733582,USD 77.1 million,50000
 project_68214-natural_gas,b,states:taxes:10:la,75284077.23340309,USD 75.3 million,50000
-project_68214-natural_gas,b,states:taxes:11:ny,23549558.78026906,USD 23.5 million,50000
+project_68214-natural_gas,b,states:taxes:11:oh,27128143.163964618,USD 27.1 million,50000
 project_68214-natural_gas,b,states:taxes:12:de,21118117.21463154,USD 21.1 million,50000
 project_68214-natural_gas,b,states:taxes:13:mt,13600634.794901747,USD 13.6 million,50000
 project_68214-natural_gas,b,states:taxes:14:ak,11958679.046665628,USD 12 million,50000
-project_68214-natural_gas,b,states:taxes:15:nh,0,USD 0,0.5
+project_68214-natural_gas,b,states:taxes:15:nh,,not held,
 project_68214-natural_gas,b,states:rank,42,42,0
 project_68214-natural_gas,b,states:count,49,49,0
 project_68068-geothermal,a,c:jobs:total,1218.8993969994367,"1,219",0.5
 project_68068-geothermal,b,c:jobs:total,708.6624401159517,709,0.5
 project_68068-geothermal,a,o:jobs:total,104.933072,105,0.5
 project_68068-geothermal,b,o:jobs:total,61.0076,61,0.05
+project_68068-geothermal,a,c:jobs:onsite,521.6313971072709,522,0.5
+project_68068-geothermal,b,c:jobs:onsite,303.2740680856226,303,0.5
+project_68068-geothermal,a,o:jobs:onsite,55.262826000000004,55.3,0.05
+project_68068-geothermal,b,o:jobs:onsite,32.12955,32.1,0.05
 project_68068-geothermal,a,c:earnings:total,93781949.31855778,USD 93.8 million,50000
 project_68068-geothermal,b,c:earnings:total,54524389.13869639,USD 54.5 million,50000
 project_68068-geothermal,a,o:earnings:total,13766244.948741026,USD 13.8 million,50000
@@ -3945,6 +4021,10 @@ project_68068-geothermal,a,cell:propl,,not held (no rule held for this state and
 project_68068-geothermal,b,cell:propl,,not held (no rule held for this state and technology),
 project_68068-geothermal,a,cell:sales,,not held (no taxable share held for this technology),
 project_68068-geothermal,b,cell:sales,,not held (no taxable share held for this technology),
+project_68068-geothermal,a,cell:salesst,,not held (no taxable share held for this technology),
+project_68068-geothermal,b,cell:salesst,,not held (no taxable share held for this technology),
+project_68068-geothermal,a,cell:saleslo,,not held (no taxable share held for this technology),
+project_68068-geothermal,b,cell:saleslo,,not held (no taxable share held for this technology),
 project_68068-geothermal,a,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
 project_68068-geothermal,b,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
 project_68068-geothermal,a,default:mw,50,50,0.5
@@ -4007,8 +4087,8 @@ project_68068-geothermal,a,states:jobs:15:dc:supply_chain,182.25508442409736,182
 project_68068-geothermal,a,states:jobs:15:dc:induced,29.876823569436265,29.9,0.05
 project_68068-geothermal,a,states:taxes:1:ca,71305005.23392433,USD 71.3 million,50000
 project_68068-geothermal,a,states:taxes:2:wv,53593775.59585643,USD 53.6 million,50000
-project_68068-geothermal,a,states:taxes:3:wa,43337543.00472184,USD 43.3 million,50000
-project_68068-geothermal,a,states:taxes:4:ga,33404502.819252614,USD 33.4 million,50000
+project_68068-geothermal,a,states:taxes:3:ga,33404502.819252614,USD 33.4 million,50000
+project_68068-geothermal,a,states:taxes:4:wa,26632420.175837114,USD 26.6 million,50000
 project_68068-geothermal,a,states:taxes:5:or,17352581.1660724,USD 17.4 million,50000
 project_68068-geothermal,a,states:taxes:6:wi,13994762.221712489,USD 14 million,50000
 project_68068-geothermal,a,states:taxes:7:ri,12955014.400368972,USD 13 million,50000
@@ -4016,11 +4096,11 @@ project_68068-geothermal,a,states:taxes:8:mn,12726689.191652263,USD 12.7 million
 project_68068-geothermal,a,states:taxes:9:hi,12483825.775699884,USD 12.5 million,50000
 project_68068-geothermal,a,states:taxes:10:dc,12257410.09941782,USD 12.3 million,50000
 project_68068-geothermal,a,states:taxes:11:ut,9267568.100617165,USD 9.3 million,50000
-project_68068-geothermal,a,states:taxes:12:nh,0,USD 0,0.5
-project_68068-geothermal,a,states:taxes:13:tn,0,USD 0,0.5
-project_68068-geothermal,a,states:taxes:14:sd,0,USD 0,0.5
-project_68068-geothermal,a,states:taxes:15:ak,0,USD 0,0.5
-project_68068-geothermal,a,states:taxes:16:wy,0,USD 0,0.5
+project_68068-geothermal,a,states:taxes:12:nh,,not held,
+project_68068-geothermal,a,states:taxes:13:tn,,not held,
+project_68068-geothermal,a,states:taxes:14:sd,,not held,
+project_68068-geothermal,a,states:taxes:15:ak,,not held,
+project_68068-geothermal,a,states:taxes:16:wy,,not held,
 project_68068-geothermal,a,states:rank,5,5,0
 project_68068-geothermal,a,states:count,51,51,0
 project_68068-geothermal,b,year:2027:jobs,354.3312200579758,354,0.5
@@ -4209,8 +4289,8 @@ project_68068-geothermal,b,states:jobs:15:dc:supply_chain,105.96225838610313,106
 project_68068-geothermal,b,states:jobs:15:dc:induced,17.370246261300156,17.4,0.05
 project_68068-geothermal,b,states:taxes:1:ca,41456398.39181647,USD 41.5 million,50000
 project_68068-geothermal,b,states:taxes:2:wv,31159171.858056057,USD 31.2 million,50000
-project_68068-geothermal,b,states:taxes:3:wa,25196245.93297781,USD 25.2 million,50000
-project_68068-geothermal,b,states:taxes:4:ga,19421222.569332916,USD 19.4 million,50000
+project_68068-geothermal,b,states:taxes:3:ga,19421222.569332916,USD 19.4 million,50000
+project_68068-geothermal,b,states:taxes:4:wa,15483965.21850995,USD 15.5 million,50000
 project_68068-geothermal,b,states:taxes:5:or,10088709.980274659,USD 10.1 million,50000
 project_68068-geothermal,b,states:taxes:6:wi,8136489.663786331,USD 8.1 million,50000
 project_68068-geothermal,b,states:taxes:7:ri,7531985.116493593,USD 7.5 million,50000
@@ -4218,17 +4298,21 @@ project_68068-geothermal,b,states:taxes:8:mn,7399237.90212341,USD 7.4 million,50
 project_68068-geothermal,b,states:taxes:9:hi,7258038.241685978,USD 7.3 million,50000
 project_68068-geothermal,b,states:taxes:10:dc,7126401.220591756,USD 7.1 million,50000
 project_68068-geothermal,b,states:taxes:11:ut,5388120.988730911,USD 5.4 million,50000
-project_68068-geothermal,b,states:taxes:12:nh,0,USD 0,0.5
-project_68068-geothermal,b,states:taxes:13:tn,0,USD 0,0.5
-project_68068-geothermal,b,states:taxes:14:sd,0,USD 0,0.5
-project_68068-geothermal,b,states:taxes:15:ak,0,USD 0,0.5
-project_68068-geothermal,b,states:taxes:16:wy,0,USD 0,0.5
+project_68068-geothermal,b,states:taxes:12:nh,,not held,
+project_68068-geothermal,b,states:taxes:13:tn,,not held,
+project_68068-geothermal,b,states:taxes:14:sd,,not held,
+project_68068-geothermal,b,states:taxes:15:ak,,not held,
+project_68068-geothermal,b,states:taxes:16:wy,,not held,
 project_68068-geothermal,b,states:rank,5,5,0
 project_68068-geothermal,b,states:count,51,51,0
 project_66618-geothermal,a,c:jobs:total,412.26520626484097,412,0.5
 project_66618-geothermal,b,c:jobs:total,777.858879744983,778,0.5
 project_66618-geothermal,a,o:jobs:total,23.588445,23.6,0.05
 project_66618-geothermal,b,o:jobs:total,44.506499999999996,44.5,0.05
+project_66618-geothermal,a,c:jobs:onsite,176.75592016792953,177,0.5
+project_66618-geothermal,b,c:jobs:onsite,333.50173616590484,334,0.5
+project_66618-geothermal,a,o:jobs:onsite,17.028661500000002,17,0.05
+project_66618-geothermal,b,o:jobs:onsite,32.12955,32.1,0.05
 project_66618-geothermal,a,c:earnings:total,34846792.87584313,USD 34.8 million,50000
 project_66618-geothermal,b,c:earnings:total,65748665.803477615,USD 65.7 million,50000
 project_66618-geothermal,a,o:earnings:total,3700299.110098591,USD 3.7 million,50000
@@ -4239,8 +4323,6 @@ project_66618-geothermal,a,o:output:total,7721454.078077347,USD 7.7 million,5000
 project_66618-geothermal,b,o:output:total,14568781.279391222,USD 14.6 million,50000
 project_66618-geothermal,a,sum:income,0,USD 0,0.5
 project_66618-geothermal,b,sum:income,0,USD 0,0.5
-project_66618-geothermal,a,pv:taxes,0,USD 0,0.5
-project_66618-geothermal,b,pv:taxes,0,USD 0,0.5
 project_66618-geothermal,a,pv:earnings,79810972.89065973,USD 79.8 million,50000
 project_66618-geothermal,b,pv:earnings,150586741.30313152,USD 150.6 million,50000
 project_66618-geothermal,a,year:2026:jobs,206.13260313242048,206,0.5
@@ -4375,8 +4457,14 @@ project_66618-geothermal,a,cell:propl,,not held (no rule held for this state and
 project_66618-geothermal,b,cell:propl,,not held (no rule held for this state and technology),
 project_66618-geothermal,a,cell:sales,,not held (no taxable share held for this technology),
 project_66618-geothermal,b,cell:sales,,not held (no taxable share held for this technology),
+project_66618-geothermal,a,cell:salesst,,not held (no taxable share held for this technology),
+project_66618-geothermal,b,cell:salesst,,not held (no taxable share held for this technology),
+project_66618-geothermal,a,cell:saleslo,,not held (no taxable share held for this technology),
+project_66618-geothermal,b,cell:saleslo,,not held (no taxable share held for this technology),
 project_66618-geothermal,a,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
 project_66618-geothermal,b,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
+project_66618-geothermal,a,cell:pvtax,,"not held (not held: every tax of this case is either not held or a true zero, so no sum is given)",
+project_66618-geothermal,b,cell:pvtax,,"not held (not held: every tax of this case is either not held or a true zero, so no sum is given)",
 project_66618-geothermal,a,default:mw,50,50,0.5
 project_66618-geothermal,a,default:capex,4587.63,"4,588",0.5
 project_66618-geothermal,a,default:start,2027,2027,
@@ -4438,20 +4526,20 @@ project_66618-geothermal,a,states:jobs:15:dc:supply_chain,56.15999694463466,56.2
 project_66618-geothermal,a,states:jobs:15:dc:induced,9.206230518489082,9.2,0.05
 project_66618-geothermal,a,states:taxes:1:ca,21971891.147662725,USD 22 million,50000
 project_66618-geothermal,a,states:taxes:2:wv,16514361.08476971,USD 16.5 million,50000
-project_66618-geothermal,a,states:taxes:3:wa,13354010.344478246,USD 13.4 million,50000
-project_66618-geothermal,a,states:taxes:4:ga,10293247.961746447,USD 10.3 million,50000
+project_66618-geothermal,a,states:taxes:3:ga,10293247.961746447,USD 10.3 million,50000
+project_66618-geothermal,a,states:taxes:4:wa,8206501.565810276,USD 8.2 million,50000
 project_66618-geothermal,a,states:taxes:5:or,5347016.289545566,USD 5.3 million,50000
 project_66618-geothermal,a,states:taxes:6:wi,4312339.521806756,USD 4.3 million,50000
 project_66618-geothermal,a,states:taxes:7:ri,3991952.1117416024,USD 4 million,50000
 project_66618-geothermal,a,states:taxes:8:mn,3921596.0881254063,USD 3.9 million,50000
 project_66618-geothermal,a,states:taxes:9:hi,3846760.2680935683,USD 3.8 million,50000
 project_66618-geothermal,a,states:taxes:10:dc,3776992.646913629,USD 3.8 million,50000
-project_66618-geothermal,a,states:taxes:11:nv,0,USD 0,0.5
-project_66618-geothermal,a,states:taxes:12:nh,0,USD 0,0.5
-project_66618-geothermal,a,states:taxes:13:tn,0,USD 0,0.5
-project_66618-geothermal,a,states:taxes:14:sd,0,USD 0,0.5
-project_66618-geothermal,a,states:taxes:15:ak,0,USD 0,0.5
-project_66618-geothermal,a,states:taxes:16:wy,0,USD 0,0.5
+project_66618-geothermal,a,states:taxes:11:nv,,not held,
+project_66618-geothermal,a,states:taxes:12:nh,,not held,
+project_66618-geothermal,a,states:taxes:13:tn,,not held,
+project_66618-geothermal,a,states:taxes:14:sd,,not held,
+project_66618-geothermal,a,states:taxes:15:ak,,not held,
+project_66618-geothermal,a,states:taxes:16:wy,,not held,
 project_66618-geothermal,a,states:rank,3,3,0
 project_66618-geothermal,a,states:count,51,51,0
 project_66618-geothermal,b,year:2027:jobs,388.9294398724915,389,0.5
@@ -4641,26 +4729,30 @@ project_66618-geothermal,b,states:jobs:15:dc:supply_chain,105.96225838610313,106
 project_66618-geothermal,b,states:jobs:15:dc:induced,17.370246261300156,17.4,0.05
 project_66618-geothermal,b,states:taxes:1:ca,41456398.39181647,USD 41.5 million,50000
 project_66618-geothermal,b,states:taxes:2:wv,31159171.858056057,USD 31.2 million,50000
-project_66618-geothermal,b,states:taxes:3:wa,25196245.93297781,USD 25.2 million,50000
-project_66618-geothermal,b,states:taxes:4:ga,19421222.569332916,USD 19.4 million,50000
+project_66618-geothermal,b,states:taxes:3:ga,19421222.569332916,USD 19.4 million,50000
+project_66618-geothermal,b,states:taxes:4:wa,15483965.21850995,USD 15.5 million,50000
 project_66618-geothermal,b,states:taxes:5:or,10088709.980274659,USD 10.1 million,50000
 project_66618-geothermal,b,states:taxes:6:wi,8136489.663786331,USD 8.1 million,50000
 project_66618-geothermal,b,states:taxes:7:ri,7531985.116493593,USD 7.5 million,50000
 project_66618-geothermal,b,states:taxes:8:mn,7399237.90212341,USD 7.4 million,50000
 project_66618-geothermal,b,states:taxes:9:hi,7258038.241685978,USD 7.3 million,50000
 project_66618-geothermal,b,states:taxes:10:dc,7126401.220591756,USD 7.1 million,50000
-project_66618-geothermal,b,states:taxes:11:nv,0,USD 0,0.5
-project_66618-geothermal,b,states:taxes:12:nh,0,USD 0,0.5
-project_66618-geothermal,b,states:taxes:13:tn,0,USD 0,0.5
-project_66618-geothermal,b,states:taxes:14:sd,0,USD 0,0.5
-project_66618-geothermal,b,states:taxes:15:ak,0,USD 0,0.5
-project_66618-geothermal,b,states:taxes:16:wy,0,USD 0,0.5
+project_66618-geothermal,b,states:taxes:11:nv,,not held,
+project_66618-geothermal,b,states:taxes:12:nh,,not held,
+project_66618-geothermal,b,states:taxes:13:tn,,not held,
+project_66618-geothermal,b,states:taxes:14:sd,,not held,
+project_66618-geothermal,b,states:taxes:15:ak,,not held,
+project_66618-geothermal,b,states:taxes:16:wy,,not held,
 project_66618-geothermal,b,states:rank,3,3,0
 project_66618-geothermal,b,states:count,51,51,0
 address_mn_sd_pv,a,c:jobs:total,1142.2331130153525,"1,142",0.5
 address_mn_sd_pv,b,c:jobs:total,1182.6506551815523,"1,183",0.5
 address_mn_sd_pv,a,o:jobs:total,51.49274686500001,51.5,0.05
 address_mn_sd_pv,b,o:jobs:total,60.261265349999995,60.3,0.05
+address_mn_sd_pv,a,c:jobs:onsite,531.6963760119073,532,0.5
+address_mn_sd_pv,b,c:jobs:onsite,527.0178604561773,527,0.5
+address_mn_sd_pv,a,o:jobs:onsite,31.037898570000003,31,0.05
+address_mn_sd_pv,b,o:jobs:onsite,36.68769896999999,36.7,0.05
 address_mn_sd_pv,a,c:earnings:total,88462546.91533813,USD 88.5 million,50000
 address_mn_sd_pv,b,c:earnings:total,77076193.42932156,USD 77.1 million,50000
 address_mn_sd_pv,a,o:earnings:total,4199701.106744303,USD 4.2 million,50000
@@ -4675,6 +4767,10 @@ address_mn_sd_pv,a,sum:property,10314637.2,USD 10.3 million,50000
 address_mn_sd_pv,b,sum:property,24897411.00000001,USD 24.9 million,50000
 address_mn_sd_pv,a,sum:sales,0,USD 0,0.5
 address_mn_sd_pv,b,sum:sales,9280063.254062248,USD 9.3 million,50000
+address_mn_sd_pv,a,split:state,0,USD 0,0.5
+address_mn_sd_pv,b,split:state,6379094.217195,USD 6.4 million,50000
+address_mn_sd_pv,a,split:local,0,USD 0,0.5
+address_mn_sd_pv,b,split:local,2900969.036867249,USD 2.9 million,50000
 address_mn_sd_pv,a,sum:income,11525136.852228189,USD 11.5 million,50000
 address_mn_sd_pv,b,sum:income,0,USD 0,0.5
 address_mn_sd_pv,a,pv:taxes,10773038.282569036,USD 10.8 million,50000
@@ -4938,7 +5034,7 @@ address_mn_sd_pv,a,states:taxes:12:ct,5129835.632157232,USD 5.1 million,50000
 address_mn_sd_pv,a,states:taxes:13:nd,5111390.1670309035,USD 5.1 million,50000
 address_mn_sd_pv,a,states:taxes:14:mt,4695475.335076316,USD 4.7 million,50000
 address_mn_sd_pv,a,states:taxes:15:ak,2771654.0661810003,USD 2.8 million,50000
-address_mn_sd_pv,a,states:taxes:16:nh,0,USD 0,0.5
+address_mn_sd_pv,a,states:taxes:16:nh,,not held,
 address_mn_sd_pv,a,states:rank,15,15,0
 address_mn_sd_pv,a,states:count,51,51,0
 address_mn_sd_pv,b,year:2027:jobs,1182.6506551815523,"1,183",0.5
@@ -5192,13 +5288,17 @@ address_mn_sd_pv,b,states:taxes:11:ct,5129835.632157232,USD 5.1 million,50000
 address_mn_sd_pv,b,states:taxes:12:nd,5111390.1670309035,USD 5.1 million,50000
 address_mn_sd_pv,b,states:taxes:13:mt,4695475.335076316,USD 4.7 million,50000
 address_mn_sd_pv,b,states:taxes:14:ak,2771654.0661810003,USD 2.8 million,50000
-address_mn_sd_pv,b,states:taxes:15:nh,0,USD 0,0.5
+address_mn_sd_pv,b,states:taxes:15:nh,,not held,
 address_mn_sd_pv,b,states:rank,7,7,0
 address_mn_sd_pv,b,states:count,51,51,0
 address_tx_gas_ca_geo,a,c:jobs:total,2002.0464893901037,"2,002",0.5
 address_tx_gas_ca_geo,b,c:jobs:total,1046.4880005370385,"1,046",0.5
 address_tx_gas_ca_geo,a,o:jobs:total,197.430435,197,0.5
 address_tx_gas_ca_geo,b,o:jobs:total,55.470699999999994,55.5,0.05
+address_tx_gas_ca_geo,a,c:jobs:onsite,634.5210362409373,635,0.5
+address_tx_gas_ca_geo,b,c:jobs:onsite,354.63878619121175,355,0.5
+address_tx_gas_ca_geo,a,o:jobs:onsite,62.145095999999995,62.1,0.05
+address_tx_gas_ca_geo,b,o:jobs:onsite,32.12955,32.1,0.05
 address_tx_gas_ca_geo,a,c:earnings:total,218360918.56915483,USD 218.4 million,50000
 address_tx_gas_ca_geo,b,c:earnings:total,97300181.65643862,USD 97.3 million,50000
 address_tx_gas_ca_geo,a,o:earnings:total,16060649.926921837,USD 16.1 million,50000
@@ -5210,6 +5310,8 @@ address_tx_gas_ca_geo,b,o:output:total,18077164.719444554,USD 18.1 million,50000
 address_tx_gas_ca_geo,b,y1:property,2439195.0000000005,USD 2.4 million,50000
 address_tx_gas_ca_geo,b,sum:property,97567800.00000001,USD 97.6 million,50000
 address_tx_gas_ca_geo,a,sum:sales,51786918.91425695,USD 51.8 million,50000
+address_tx_gas_ca_geo,a,split:state,39471736.97733,USD 39.5 million,50000
+address_tx_gas_ca_geo,a,split:local,12315181.936926953,USD 12.3 million,50000
 address_tx_gas_ca_geo,a,sum:income,0,USD 0,0.5
 address_tx_gas_ca_geo,b,sum:income,25790900.5247855,USD 25.8 million,50000
 address_tx_gas_ca_geo,a,y1:severance,5803768.325119465,USD 5.8 million,50000
@@ -5388,6 +5490,8 @@ address_tx_gas_ca_geo,a,year:2068:severance,5803768.325119465,USD 5.8 million,50
 address_tx_gas_ca_geo,a,cell:prop1,,not held (the local levy is not given),
 address_tx_gas_ca_geo,a,cell:propl,,not held (the local levy is not given),
 address_tx_gas_ca_geo,b,cell:sales,,not held (no taxable share held for this technology),
+address_tx_gas_ca_geo,b,cell:salesst,,not held (no taxable share held for this technology),
+address_tx_gas_ca_geo,b,cell:saleslo,,not held (no taxable share held for this technology),
 address_tx_gas_ca_geo,b,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
 address_tx_gas_ca_geo,a,default:mw,1227,"1,227",0.5
 address_tx_gas_ca_geo,a,default:capex,849.52,850,0.5
@@ -5456,18 +5560,18 @@ address_tx_gas_ca_geo,a,states:jobs:16:nv:induced,358.46680861693187,358.5,0.05
 address_tx_gas_ca_geo,a,states:taxes:1:wv,285562518.0779734,USD 285.6 million,50000
 address_tx_gas_ca_geo,a,states:taxes:2:ca,245620728.22407183,USD 245.6 million,50000
 address_tx_gas_ca_geo,a,states:taxes:3:wa,153407871.1670887,USD 153.4 million,50000
-address_tx_gas_ca_geo,a,states:taxes:4:nm,138403663.2204984,USD 138.4 million,50000
+address_tx_gas_ca_geo,a,states:taxes:4:nm,146867663.188345,USD 146.9 million,50000
 address_tx_gas_ca_geo,a,states:taxes:5:tx,122405243.52979024,USD 122.4 million,50000
 address_tx_gas_ca_geo,a,states:taxes:6:la,115216880.58398211,USD 115.2 million,50000
 address_tx_gas_ca_geo,a,states:taxes:7:ga,112825039.4828855,USD 112.8 million,50000
 address_tx_gas_ca_geo,a,states:taxes:8:ia,109064842.83463155,USD 109.1 million,50000
 address_tx_gas_ca_geo,a,states:taxes:9:nd,96974876.92771676,USD 97 million,50000
 address_tx_gas_ca_geo,a,states:taxes:10:il,95476512.04126061,USD 95.5 million,50000
-address_tx_gas_ca_geo,a,states:taxes:11:ny,23549558.78026906,USD 23.5 million,50000
+address_tx_gas_ca_geo,a,states:taxes:11:oh,27128143.163964618,USD 27.1 million,50000
 address_tx_gas_ca_geo,a,states:taxes:12:de,21118117.21463154,USD 21.1 million,50000
 address_tx_gas_ca_geo,a,states:taxes:13:mt,13600634.794901747,USD 13.6 million,50000
 address_tx_gas_ca_geo,a,states:taxes:14:ak,11958679.046665628,USD 12 million,50000
-address_tx_gas_ca_geo,a,states:taxes:15:nh,0,USD 0,0.5
+address_tx_gas_ca_geo,a,states:taxes:15:nh,,not held,
 address_tx_gas_ca_geo,a,states:rank,33,33,0
 address_tx_gas_ca_geo,a,states:count,49,49,0
 address_tx_gas_ca_geo,b,year:2027:jobs,523.2440002685192,523,0.5
@@ -5735,25 +5839,29 @@ address_tx_gas_ca_geo,b,states:jobs:15:dc:supply_chain,105.96225838610313,106.0,
 address_tx_gas_ca_geo,b,states:jobs:15:dc:induced,17.370246261300156,17.4,0.05
 address_tx_gas_ca_geo,b,states:taxes:1:ca,41456398.39181647,USD 41.5 million,50000
 address_tx_gas_ca_geo,b,states:taxes:2:wv,31159171.858056057,USD 31.2 million,50000
-address_tx_gas_ca_geo,b,states:taxes:3:wa,25196245.93297781,USD 25.2 million,50000
-address_tx_gas_ca_geo,b,states:taxes:4:ga,19421222.569332916,USD 19.4 million,50000
+address_tx_gas_ca_geo,b,states:taxes:3:ga,19421222.569332916,USD 19.4 million,50000
+address_tx_gas_ca_geo,b,states:taxes:4:wa,15483965.21850995,USD 15.5 million,50000
 address_tx_gas_ca_geo,b,states:taxes:5:or,10088709.980274659,USD 10.1 million,50000
 address_tx_gas_ca_geo,b,states:taxes:6:wi,8136489.663786331,USD 8.1 million,50000
 address_tx_gas_ca_geo,b,states:taxes:7:ri,7531985.116493593,USD 7.5 million,50000
 address_tx_gas_ca_geo,b,states:taxes:8:mn,7399237.90212341,USD 7.4 million,50000
 address_tx_gas_ca_geo,b,states:taxes:9:hi,7258038.241685978,USD 7.3 million,50000
 address_tx_gas_ca_geo,b,states:taxes:10:dc,7126401.220591756,USD 7.1 million,50000
-address_tx_gas_ca_geo,b,states:taxes:11:nh,0,USD 0,0.5
-address_tx_gas_ca_geo,b,states:taxes:12:tn,0,USD 0,0.5
-address_tx_gas_ca_geo,b,states:taxes:13:sd,0,USD 0,0.5
-address_tx_gas_ca_geo,b,states:taxes:14:ak,0,USD 0,0.5
-address_tx_gas_ca_geo,b,states:taxes:15:wy,0,USD 0,0.5
+address_tx_gas_ca_geo,b,states:taxes:11:nh,,not held,
+address_tx_gas_ca_geo,b,states:taxes:12:tn,,not held,
+address_tx_gas_ca_geo,b,states:taxes:13:sd,,not held,
+address_tx_gas_ca_geo,b,states:taxes:14:ak,,not held,
+address_tx_gas_ca_geo,b,states:taxes:15:wy,,not held,
 address_tx_gas_ca_geo,b,states:rank,1,1,0
 address_tx_gas_ca_geo,b,states:count,51,51,0
 address_ia_ne_wind,a,c:jobs:total,520.217361778126,520,0.5
 address_ia_ne_wind,b,c:jobs:total,545.3219982853088,545,0.5
 address_ia_ne_wind,a,o:jobs:total,36.6978,36.7,0.05
 address_ia_ne_wind,b,o:jobs:total,33.4702,33.5,0.05
+address_ia_ne_wind,a,c:jobs:onsite,77.65215440336,77.7,0.05
+address_ia_ne_wind,b,c:jobs:onsite,76.38114061295767,76.4,0.05
+address_ia_ne_wind,a,o:jobs:onsite,9.0666,9.1,0.05
+address_ia_ne_wind,b,o:jobs:onsite,9.0666,9.1,0.05
 address_ia_ne_wind,a,c:earnings:total,35079771.645996116,USD 35.1 million,50000
 address_ia_ne_wind,b,c:earnings:total,37054806.25721649,USD 37.1 million,50000
 address_ia_ne_wind,a,o:earnings:total,2532337.247087236,USD 2.5 million,50000
@@ -5768,6 +5876,10 @@ address_ia_ne_wind,a,sum:property,60660702,USD 60.7 million,50000
 address_ia_ne_wind,b,sum:property,17590000,USD 17.6 million,50000
 address_ia_ne_wind,a,sum:sales,0,USD 0,0.5
 address_ia_ne_wind,b,sum:sales,17614281.4947048,USD 17.6 million,50000
+address_ia_ne_wind,a,split:state,0,USD 0,0.5
+address_ia_ne_wind,b,split:state,13879448.169180002,USD 13.9 million,50000
+address_ia_ne_wind,a,split:local,0,USD 0,0.5
+address_ia_ne_wind,b,split:local,3734833.3255247995,USD 3.7 million,50000
 address_ia_ne_wind,a,sum:income,2801683.379873744,USD 2.8 million,50000
 address_ia_ne_wind,b,sum:income,3214247.4418668565,USD 3.2 million,50000
 address_ia_ne_wind,a,pv:taxes,26430361.77148856,USD 26.4 million,50000
@@ -5980,11 +6092,11 @@ address_ia_ne_wind,a,states:taxes:8:ga,36180449.469651535,USD 36.2 million,50000
 address_ia_ne_wind,a,states:taxes:9:vt,31284940.385390636,USD 31.3 million,50000
 address_ia_ne_wind,a,states:taxes:10:wv,30259822.68991076,USD 30.3 million,50000
 address_ia_ne_wind,a,states:taxes:11:ia,26430361.77148856,USD 26.4 million,50000
-address_ia_ne_wind,a,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
-address_ia_ne_wind,a,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
-address_ia_ne_wind,a,states:taxes:14:ny,4169876.661522226,USD 4.2 million,50000
+address_ia_ne_wind,a,states:taxes:12:mt,6052256.764239835,USD 6.1 million,50000
+address_ia_ne_wind,a,states:taxes:13:or,5393000.044988861,USD 5.4 million,50000
+address_ia_ne_wind,a,states:taxes:14:ak,4674458.019940801,USD 4.7 million,50000
 address_ia_ne_wind,a,states:taxes:15:de,4033985.3439365546,USD 4 million,50000
-address_ia_ne_wind,a,states:taxes:16:nh,0,USD 0,0.5
+address_ia_ne_wind,a,states:taxes:16:nh,,not held,
 address_ia_ne_wind,a,states:rank,33,33,0
 address_ia_ne_wind,a,states:count,51,51,0
 address_ia_ne_wind,b,year:2027:jobs,545.3219982853088,545,0.5
@@ -6161,17 +6273,21 @@ address_ia_ne_wind,b,states:taxes:7:la,28316204.061425775,USD 28.3 million,50000
 address_ia_ne_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 address_ia_ne_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 address_ia_ne_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
-address_ia_ne_wind,b,states:taxes:11:ny,4169876.661522226,USD 4.2 million,50000
+address_ia_ne_wind,b,states:taxes:11:ak,4674458.019940801,USD 4.7 million,50000
 address_ia_ne_wind,b,states:taxes:12:de,4033985.3439365546,USD 4 million,50000
 address_ia_ne_wind,b,states:taxes:13:mt,2365843.9496221724,USD 2.4 million,50000
 address_ia_ne_wind,b,states:taxes:14:ia,1836614.7987752089,USD 1.8 million,50000
-address_ia_ne_wind,b,states:taxes:15:nh,0,USD 0,0.5
+address_ia_ne_wind,b,states:taxes:15:nh,,not held,
 address_ia_ne_wind,b,states:rank,22,22,0
 address_ia_ne_wind,b,states:count,51,51,0
 address_or_nd_pv,a,c:jobs:total,1125.0569363409988,"1,125",0.5
 address_or_nd_pv,b,c:jobs:total,1095.8521869025085,"1,096",0.5
 address_or_nd_pv,a,o:jobs:total,65.332098,65.3,0.05
 address_or_nd_pv,b,o:jobs:total,57.55728770999999,57.6,0.05
+address_or_nd_pv,a,c:jobs:onsite,557.145959905434,557,0.5
+address_or_nd_pv,b,c:jobs:onsite,521.9295939393509,522,0.5
+address_or_nd_pv,a,o:jobs:onsite,40.545626399999996,40.5,0.05
+address_or_nd_pv,b,o:jobs:onsite,36.68769896999999,36.7,0.05
 address_or_nd_pv,a,c:earnings:total,80214041.30091603,USD 80.2 million,50000
 address_or_nd_pv,b,c:earnings:total,79897817.22652863,USD 79.9 million,50000
 address_or_nd_pv,a,o:earnings:total,5151209.632831052,USD 5.2 million,50000
@@ -6185,6 +6301,10 @@ address_or_nd_pv,b,y1:property,365394,"USD 365,394",0.5
 address_or_nd_pv,b,sum:property,12788790,USD 12.8 million,50000
 address_or_nd_pv,a,sum:sales,0,USD 0,0.5
 address_or_nd_pv,b,sum:sales,0,USD 0,0.5
+address_or_nd_pv,a,split:state,0,USD 0,0.5
+address_or_nd_pv,b,split:state,0,USD 0,0.5
+address_or_nd_pv,a,split:local,0,USD 0,0.5
+address_or_nd_pv,b,split:local,0,USD 0,0.5
 address_or_nd_pv,a,sum:income,19963892.79044959,USD 20 million,50000
 address_or_nd_pv,b,sum:income,724929.3612127453,"USD 724,929",0.5
 address_or_nd_pv,a,pv:taxes,11219489.87985355,USD 11.2 million,50000
@@ -6403,7 +6523,7 @@ address_or_nd_pv,a,states:taxes:12:ct,5129835.632157232,USD 5.1 million,50000
 address_or_nd_pv,a,states:taxes:13:nd,5111390.1670309035,USD 5.1 million,50000
 address_or_nd_pv,a,states:taxes:14:mt,4695475.335076316,USD 4.7 million,50000
 address_or_nd_pv,a,states:taxes:15:ak,2771654.0661810003,USD 2.8 million,50000
-address_or_nd_pv,a,states:taxes:16:nh,0,USD 0,0.5
+address_or_nd_pv,a,states:taxes:16:nh,,not held,
 address_or_nd_pv,a,states:rank,19,19,0
 address_or_nd_pv,a,states:count,51,51,0
 address_or_nd_pv,b,year:2027:jobs,1095.8521869025085,"1,096",0.5
@@ -6660,13 +6780,17 @@ address_or_nd_pv,b,states:taxes:11:ct,5129835.632157232,USD 5.1 million,50000
 address_or_nd_pv,b,states:taxes:12:nd,5111390.1670309035,USD 5.1 million,50000
 address_or_nd_pv,b,states:taxes:13:mt,4695475.335076316,USD 4.7 million,50000
 address_or_nd_pv,b,states:taxes:14:ak,2771654.0661810003,USD 2.8 million,50000
-address_or_nd_pv,b,states:taxes:15:nh,0,USD 0,0.5
+address_or_nd_pv,b,states:taxes:15:nh,,not held,
 address_or_nd_pv,b,states:rank,23,23,0
 address_or_nd_pv,b,states:count,51,51,0
 address_mi_vt_pv,a,c:jobs:total,1173.41253841276,"1,173",0.5
 address_mi_vt_pv,b,c:jobs:total,1167.0089136796719,"1,167",0.5
 address_mi_vt_pv,a,o:jobs:total,61.545249000000005,61.5,0.05
 address_mi_vt_pv,b,o:jobs:total,60.638208735,60.6,0.05
+address_mi_vt_pv,a,c:jobs:onsite,508.0398034184301,508,0.5
+address_mi_vt_pv,b,c:jobs:onsite,527.7564592830819,528,0.5
+address_mi_vt_pv,a,o:jobs:onsite,37.59609825,37.6,0.05
+address_mi_vt_pv,b,o:jobs:onsite,36.68769896999999,36.7,0.05
 address_mi_vt_pv,a,c:earnings:total,87809474.8079856,USD 87.8 million,50000
 address_mi_vt_pv,b,c:earnings:total,78120695.07531819,USD 78.1 million,50000
 address_mi_vt_pv,a,o:earnings:total,4826597.396833999,USD 4.8 million,50000
@@ -6680,6 +6804,10 @@ address_mi_vt_pv,b,y1:property,4011029.9999999995,USD 4 million,50000
 address_mi_vt_pv,b,sum:property,65343390,USD 65.3 million,50000
 address_mi_vt_pv,a,sum:sales,3064651.8285074793,USD 3.1 million,50000
 address_mi_vt_pv,b,sum:sales,3298173.9677475193,USD 3.3 million,50000
+address_mi_vt_pv,a,split:state,3064651.8285074793,USD 3.1 million,50000
+address_mi_vt_pv,b,split:state,3077611.789500018,USD 3.1 million,50000
+address_mi_vt_pv,a,split:local,0,USD 0,0.5
+address_mi_vt_pv,b,split:local,220562.17824750114,"USD 220,562",0.5
 address_mi_vt_pv,a,sum:income,10077096.621586714,USD 10.1 million,50000
 address_mi_vt_pv,b,sum:income,7589723.205985338,USD 7.6 million,50000
 address_mi_vt_pv,a,pv:taxes,8958467.794491569,USD 9 million,50000
@@ -6895,7 +7023,7 @@ address_mi_vt_pv,a,states:taxes:12:ct,5129835.632157232,USD 5.1 million,50000
 address_mi_vt_pv,a,states:taxes:13:nd,5111390.1670309035,USD 5.1 million,50000
 address_mi_vt_pv,a,states:taxes:14:mt,4695475.335076316,USD 4.7 million,50000
 address_mi_vt_pv,a,states:taxes:15:ak,2771654.0661810003,USD 2.8 million,50000
-address_mi_vt_pv,a,states:taxes:16:nh,0,USD 0,0.5
+address_mi_vt_pv,a,states:taxes:16:nh,,not held,
 address_mi_vt_pv,a,states:rank,10,10,0
 address_mi_vt_pv,a,states:count,51,51,0
 address_mi_vt_pv,b,year:2027:jobs,1167.0089136796719,"1,167",0.5
@@ -7150,7 +7278,7 @@ address_mi_vt_pv,b,states:taxes:7:me,41288935.09323124,USD 41.3 million,50000
 address_mi_vt_pv,b,states:taxes:8:va,40703935.25352084,USD 40.7 million,50000
 address_mi_vt_pv,b,states:taxes:9:ut,40675629.919985086,USD 40.7 million,50000
 address_mi_vt_pv,b,states:taxes:10:nv,40418480.53799662,USD 40.4 million,50000
-address_mi_vt_pv,b,states:taxes:11:ny,9390052.885176107,USD 9.4 million,50000
+address_mi_vt_pv,b,states:taxes:11:mn,10773038.282569036,USD 10.8 million,50000
 address_mi_vt_pv,b,states:taxes:12:sc,7270219.92282223,USD 7.3 million,50000
 address_mi_vt_pv,b,states:taxes:13:oh,5881052.7702717325,USD 5.9 million,50000
 address_mi_vt_pv,b,states:taxes:14:nd,5111390.1670309035,USD 5.1 million,50000
@@ -7161,6 +7289,10 @@ address_il_wv_wind,a,c:jobs:total,631.8275552079785,632,0.5
 address_il_wv_wind,b,c:jobs:total,461.3124264636258,461,0.5
 address_il_wv_wind,a,o:jobs:total,40.4572,40.5,0.05
 address_il_wv_wind,b,o:jobs:total,31.9128,31.9,0.05
+address_il_wv_wind,a,c:jobs:onsite,91.08206648129104,91.1,0.05
+address_il_wv_wind,b,c:jobs:onsite,77.78535200398247,77.8,0.05
+address_il_wv_wind,a,o:jobs:onsite,9.0666,9.1,0.05
+address_il_wv_wind,b,o:jobs:onsite,9.0666,9.1,0.05
 address_il_wv_wind,a,c:earnings:total,50736755.52670445,USD 50.7 million,50000
 address_il_wv_wind,b,c:earnings:total,30510062.730138853,USD 30.5 million,50000
 address_il_wv_wind,a,o:earnings:total,3402362.4375034343,USD 3.4 million,50000
@@ -7175,6 +7307,10 @@ address_il_wv_wind,a,sum:property,41047030.886399984,USD 41 million,50000
 address_il_wv_wind,b,sum:property,36284963.42399998,USD 36.3 million,50000
 address_il_wv_wind,a,sum:sales,27772955.872905605,USD 27.8 million,50000
 address_il_wv_wind,b,sum:sales,5627384.967286843,USD 5.6 million,50000
+address_il_wv_wind,a,split:state,19329729.867000002,USD 19.3 million,50000
+address_il_wv_wind,b,split:state,5115804.51571531,USD 5.1 million,50000
+address_il_wv_wind,a,split:local,8443226.005905602,USD 8.4 million,50000
+address_il_wv_wind,b,split:local,511580.4515715325,"USD 511,580",0.5
 address_il_wv_wind,a,sum:income,6483969.761707699,USD 6.5 million,50000
 address_il_wv_wind,b,sum:income,2705437.4635978597,USD 2.7 million,50000
 address_il_wv_wind,a,pv:taxes,55071551.86000273,USD 55.1 million,50000
@@ -7380,11 +7516,11 @@ address_il_wv_wind,a,states:taxes:7:tn,79472735.43910569,USD 79.5 million,50000
 address_il_wv_wind,a,states:taxes:8:wv,57714891.90877596,USD 57.7 million,50000
 address_il_wv_wind,a,states:taxes:9:il,55071551.86000273,USD 55.1 million,50000
 address_il_wv_wind,a,states:taxes:10:sc,43978456.90836994,USD 44 million,50000
-address_il_wv_wind,a,states:taxes:11:ak,4674458.019940801,USD 4.7 million,50000
-address_il_wv_wind,a,states:taxes:12:ny,4169876.661522226,USD 4.2 million,50000
+address_il_wv_wind,a,states:taxes:11:or,5393000.044988861,USD 5.4 million,50000
+address_il_wv_wind,a,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
 address_il_wv_wind,a,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
 address_il_wv_wind,a,states:taxes:14:ia,1836614.7987752089,USD 1.8 million,50000
-address_il_wv_wind,a,states:taxes:15:nh,0,USD 0,0.5
+address_il_wv_wind,a,states:taxes:15:nh,,not held,
 address_il_wv_wind,a,states:rank,1,1,0
 address_il_wv_wind,a,states:count,51,51,0
 address_il_wv_wind,b,year:2027:jobs,461.3124264636258,461,0.5
@@ -7585,17 +7721,21 @@ address_il_wv_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 address_il_wv_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 address_il_wv_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 address_il_wv_wind,b,states:taxes:11:wv,24329527.738635875,USD 24.3 million,50000
-address_il_wv_wind,b,states:taxes:12:ny,4169876.661522226,USD 4.2 million,50000
+address_il_wv_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
 address_il_wv_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
 address_il_wv_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
 address_il_wv_wind,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
-address_il_wv_wind,b,states:taxes:16:nh,0,USD 0,0.5
+address_il_wv_wind,b,states:taxes:16:nh,,not held,
 address_il_wv_wind,b,states:rank,47,47,0
 address_il_wv_wind,b,states:count,51,51,0
 coal_wy_tx,a,c:jobs:total,5702.877168657725,"5,703",0.5
 coal_wy_tx,b,c:jobs:total,6397.143317020222,"6,397",0.5
 coal_wy_tx,a,o:jobs:total,262.1463,262,0.5
 coal_wy_tx,b,o:jobs:total,335.9798,336,0.5
+coal_wy_tx,a,c:jobs:onsite,3786.4663336376457,"3,786",0.5
+coal_wy_tx,b,c:jobs:onsite,3303.4875923235695,"3,303",0.5
+coal_wy_tx,a,o:jobs:onsite,93.2724,93.3,0.05
+coal_wy_tx,b,o:jobs:onsite,93.2724,93.3,0.05
 coal_wy_tx,a,c:earnings:total,609493952.722606,USD 609.5 million,50000
 coal_wy_tx,b,c:earnings:total,698651389.4985678,USD 698.7 million,50000
 coal_wy_tx,a,o:earnings:total,24095138.649943706,USD 24.1 million,50000
@@ -7608,6 +7748,10 @@ coal_wy_tx,a,y1:property,33517302,USD 33.5 million,50000
 coal_wy_tx,a,sum:property,519518181,USD 519.5 million,50000
 coal_wy_tx,a,sum:sales,68679946.5689337,USD 68.7 million,50000
 coal_wy_tx,b,sum:sales,94630492.36211999,USD 94.6 million,50000
+coal_wy_tx,a,split:state,50968420.45932,USD 51 million,50000
+coal_wy_tx,b,split:state,72126899.66625,USD 72.1 million,50000
+coal_wy_tx,a,split:local,17711526.109613694,USD 17.7 million,50000
+coal_wy_tx,b,split:local,22503592.695869982,USD 22.5 million,50000
 coal_wy_tx,a,sum:income,0,USD 0,0.5
 coal_wy_tx,b,sum:income,0,USD 0,0.5
 coal_wy_tx,a,pv:taxes,309513782.14737904,USD 309.5 million,50000
@@ -7826,8 +7970,8 @@ coal_wy_tx,a,year:2069:earnings,24095138.649943706,USD 24.1 million,50000
 coal_wy_tx,a,year:2069:value,0,USD 0,0.5
 coal_wy_tx,a,year:2069:property,0,USD 0,0.5
 coal_wy_tx,a,year:2069:income,0,USD 0,0.5
-coal_wy_tx,b,cell:prop1,,not held (no rule held for this state and technology),
-coal_wy_tx,b,cell:propl,,not held (no rule held for this state and technology),
+coal_wy_tx,b,cell:prop1,,not held (the local levy is not given),
+coal_wy_tx,b,cell:propl,,not held (the local levy is not given),
 coal_wy_tx,a,cell:sev,,"none (the coal the plant burns is not modelled, and no coal severance rule is held)",
 coal_wy_tx,b,cell:sev,,"none (the coal the plant burns is not modelled, and no coal severance rule is held)",
 coal_wy_tx,a,default:mw,650,650,0.5
@@ -7889,21 +8033,21 @@ coal_wy_tx,a,states:jobs:14:ak:induced,1122.2919107778398,"1,122.3",0.05
 coal_wy_tx,a,states:jobs:15:dc:onsite,3756.064011689404,"3,756.1",0.05
 coal_wy_tx,a,states:jobs:15:dc:supply_chain,867.7115208715173,867.7,0.05
 coal_wy_tx,a,states:jobs:15:dc:induced,458.2054930252226,458.2,0.05
-coal_wy_tx,a,states:taxes:1:ny,564977466.404868,USD 565 million,50000
-coal_wy_tx,a,states:taxes:2:ca,561302507.977625,USD 561.3 million,50000
+coal_wy_tx,a,states:taxes:1:ca,671120876.0725869,USD 671.1 million,50000
+coal_wy_tx,a,states:taxes:2:ny,564977466.404868,USD 565 million,50000
 coal_wy_tx,a,states:taxes:3:il,547182730.3746494,USD 547.2 million,50000
 coal_wy_tx,a,states:taxes:4:ma,507744949.8574301,USD 507.7 million,50000
 coal_wy_tx,a,states:taxes:5:nj,485933914.12896,USD 485.9 million,50000
 coal_wy_tx,a,states:taxes:6:ct,464663253.712766,USD 464.7 million,50000
-coal_wy_tx,a,states:taxes:7:mn,453056450.3895832,USD 453.1 million,50000
-coal_wy_tx,a,states:taxes:8:ri,444007388.3833611,USD 444 million,50000
-coal_wy_tx,a,states:taxes:9:pa,440105278.2458811,USD 440.1 million,50000
-coal_wy_tx,a,states:taxes:10:mo,424353008.55452466,USD 424.4 million,50000
+coal_wy_tx,a,states:taxes:7:wv,458091737.944332,USD 458.1 million,50000
+coal_wy_tx,a,states:taxes:8:mn,453056450.3895832,USD 453.1 million,50000
+coal_wy_tx,a,states:taxes:9:ri,444007388.3833611,USD 444 million,50000
+coal_wy_tx,a,states:taxes:10:pa,440105278.2458811,USD 440.1 million,50000
 coal_wy_tx,a,states:taxes:11:wy,309513782.14737904,USD 309.5 million,50000
-coal_wy_tx,a,states:taxes:12:ak,268308982.2121422,USD 268.3 million,50000
-coal_wy_tx,a,states:taxes:13:md,247160512.8265188,USD 247.2 million,50000
-coal_wy_tx,a,states:taxes:14:sc,114865040.4013806,USD 114.9 million,50000
-coal_wy_tx,a,states:taxes:15:oh,105621747.83185765,USD 105.6 million,50000
+coal_wy_tx,a,states:taxes:12:sc,114865040.4013806,USD 114.9 million,50000
+coal_wy_tx,a,states:taxes:13:tn,113688853.93381958,USD 113.7 million,50000
+coal_wy_tx,a,states:taxes:14:oh,105621747.83185765,USD 105.6 million,50000
+coal_wy_tx,a,states:taxes:15:tx,88574713.91824017,USD 88.6 million,50000
 coal_wy_tx,a,states:taxes:16:mt,49426596.448830366,USD 49.4 million,50000
 coal_wy_tx,a,states:rank,49,49,0
 coal_wy_tx,a,states:count,51,51,0
@@ -8049,8 +8193,7 @@ coal_wy_tx,b,default:om,100,100,0.5
 coal_wy_tx,b,default:sales,8.2,8.2,0.05
 coal_wy_tx,b,default:taxable,45.6198,45.62,0.005
 coal_wy_tx,b,default:exempt,0,0,0.5
-coal_wy_tx,b,default:own,,not given,
-coal_wy_tx,b,default:ownyears,,not given,
+coal_wy_tx,b,default:levy,,not given,
 coal_wy_tx,b,default:cf,0.85,0.85,0.005
 coal_wy_tx,b,default:rate,7,7,0.5
 coal_wy_tx,b,states:jobs:1:il:onsite,4889.907315092938,"4,889.9",0.05
@@ -8101,28 +8244,32 @@ coal_wy_tx,b,states:jobs:15:ak:induced,1122.2919107778398,"1,122.3",0.05
 coal_wy_tx,b,states:jobs:16:dc:onsite,3756.064011689404,"3,756.1",0.05
 coal_wy_tx,b,states:jobs:16:dc:supply_chain,867.7115208715173,867.7,0.05
 coal_wy_tx,b,states:jobs:16:dc:induced,458.2054930252226,458.2,0.05
-coal_wy_tx,b,states:taxes:1:ga,316369888.130247,USD 316.4 million,50000
-coal_wy_tx,b,states:taxes:2:ca,224722712.70477664,USD 224.7 million,50000
-coal_wy_tx,b,states:taxes:3:ny,215607455.15074,USD 215.6 million,50000
-coal_wy_tx,b,states:taxes:4:il,212621451.69674078,USD 212.6 million,50000
-coal_wy_tx,b,states:taxes:5:mn,174665517.8732588,USD 174.7 million,50000
-coal_wy_tx,b,states:taxes:6:ma,171802040.22776878,USD 171.8 million,50000
-coal_wy_tx,b,states:taxes:7:nj,164408817.1242785,USD 164.4 million,50000
-coal_wy_tx,b,states:taxes:8:al,153886130.5620022,USD 153.9 million,50000
-coal_wy_tx,b,states:taxes:9:mo,152901047.8442139,USD 152.9 million,50000
-coal_wy_tx,b,states:taxes:10:ct,151909601.45341152,USD 151.9 million,50000
+coal_wy_tx,b,states:taxes:1:ca,671120876.0725869,USD 671.1 million,50000
+coal_wy_tx,b,states:taxes:2:wv,458091737.944332,USD 458.1 million,50000
+coal_wy_tx,b,states:taxes:3:wa,335210611.13027996,USD 335.2 million,50000
+coal_wy_tx,b,states:taxes:4:ga,316369888.130247,USD 316.4 million,50000
+coal_wy_tx,b,states:taxes:5:ny,215607455.15074,USD 215.6 million,50000
+coal_wy_tx,b,states:taxes:6:il,212621451.69674078,USD 212.6 million,50000
+coal_wy_tx,b,states:taxes:7:mn,174665517.8732588,USD 174.7 million,50000
+coal_wy_tx,b,states:taxes:8:ma,171802040.22776878,USD 171.8 million,50000
+coal_wy_tx,b,states:taxes:9:nj,164408817.1242785,USD 164.4 million,50000
+coal_wy_tx,b,states:taxes:10:al,153886130.5620022,USD 153.9 million,50000
 coal_wy_tx,b,states:taxes:11:tx,88574713.91824017,USD 88.6 million,50000
 coal_wy_tx,b,states:taxes:12:wy,64284845.903416574,USD 64.3 million,50000
 coal_wy_tx,b,states:taxes:13:de,63865166.18210074,USD 63.9 million,50000
 coal_wy_tx,b,states:taxes:14:mt,49426596.448830366,USD 49.4 million,50000
 coal_wy_tx,b,states:taxes:15:ak,21818259.08906991,USD 21.8 million,50000
-coal_wy_tx,b,states:taxes:16:nh,0,USD 0,0.5
+coal_wy_tx,b,states:taxes:16:nh,,not held,
 coal_wy_tx,b,states:rank,46,46,0
 coal_wy_tx,b,states:count,51,51,0
 coal_ga_ia,a,c:jobs:total,7612.1243940524555,"7,612",0.5
 coal_ga_ia,b,c:jobs:total,7327.779393735604,"7,328",0.5
 coal_ga_ia,a,o:jobs:total,331.74635,332,0.5
 coal_ga_ia,b,o:jobs:total,314.6494,315,0.5
+coal_ga_ia,a,c:jobs:onsite,3924.50670574707,"3,925",0.5
+coal_ga_ia,b,c:jobs:onsite,4149.517961320475,"4,150",0.5
+coal_ga_ia,a,o:jobs:onsite,93.2724,93.3,0.05
+coal_ga_ia,b,o:jobs:onsite,93.2724,93.3,0.05
 coal_ga_ia,a,c:earnings:total,748607498.4604263,USD 748.6 million,50000
 coal_ga_ia,b,c:earnings:total,707119603.593144,USD 707.1 million,50000
 coal_ga_ia,a,o:earnings:total,29857698.136075526,USD 29.9 million,50000
@@ -8137,6 +8284,10 @@ coal_ga_ia,a,sum:property,388543367.3255687,USD 388.5 million,50000
 coal_ga_ia,b,sum:property,116157600,USD 116.2 million,50000
 coal_ga_ia,a,sum:sales,98808128.6492664,USD 98.8 million,50000
 coal_ga_ia,b,sum:sales,90520633.6399326,USD 90.5 million,50000
+coal_ga_ia,a,split:state,52279433.147760004,USD 52.3 million,50000
+coal_ga_ia,b,split:state,78259913.80973999,USD 78.3 million,50000
+coal_ga_ia,a,split:local,46528695.5015064,USD 46.5 million,50000
+coal_ga_ia,b,split:local,12260719.83019261,USD 12.3 million,50000
 coal_ga_ia,a,sum:income,81321318.82483388,USD 81.3 million,50000
 coal_ga_ia,b,sum:income,55314982.70152631,USD 55.3 million,50000
 coal_ga_ia,a,pv:taxes,316369888.130247,USD 316.4 million,50000
@@ -8418,21 +8569,21 @@ coal_ga_ia,a,states:jobs:15:ak:induced,1122.2919107778398,"1,122.3",0.05
 coal_ga_ia,a,states:jobs:16:dc:onsite,3756.064011689404,"3,756.1",0.05
 coal_ga_ia,a,states:jobs:16:dc:supply_chain,867.7115208715173,867.7,0.05
 coal_ga_ia,a,states:jobs:16:dc:induced,458.2054930252226,458.2,0.05
-coal_ga_ia,a,states:taxes:1:ga,316369888.130247,USD 316.4 million,50000
-coal_ga_ia,a,states:taxes:2:ca,224722712.70477664,USD 224.7 million,50000
-coal_ga_ia,a,states:taxes:3:ny,215607455.15074,USD 215.6 million,50000
-coal_ga_ia,a,states:taxes:4:il,212621451.69674078,USD 212.6 million,50000
-coal_ga_ia,a,states:taxes:5:mn,174665517.8732588,USD 174.7 million,50000
-coal_ga_ia,a,states:taxes:6:ma,171802040.22776878,USD 171.8 million,50000
-coal_ga_ia,a,states:taxes:7:nj,164408817.1242785,USD 164.4 million,50000
-coal_ga_ia,a,states:taxes:8:al,153886130.5620022,USD 153.9 million,50000
-coal_ga_ia,a,states:taxes:9:mo,152901047.8442139,USD 152.9 million,50000
-coal_ga_ia,a,states:taxes:10:ct,151909601.45341152,USD 151.9 million,50000
+coal_ga_ia,a,states:taxes:1:ca,671120876.0725869,USD 671.1 million,50000
+coal_ga_ia,a,states:taxes:2:wv,458091737.944332,USD 458.1 million,50000
+coal_ga_ia,a,states:taxes:3:wa,335210611.13027996,USD 335.2 million,50000
+coal_ga_ia,a,states:taxes:4:ga,316369888.130247,USD 316.4 million,50000
+coal_ga_ia,a,states:taxes:5:ny,215607455.15074,USD 215.6 million,50000
+coal_ga_ia,a,states:taxes:6:il,212621451.69674078,USD 212.6 million,50000
+coal_ga_ia,a,states:taxes:7:mn,174665517.8732588,USD 174.7 million,50000
+coal_ga_ia,a,states:taxes:8:ma,171802040.22776878,USD 171.8 million,50000
+coal_ga_ia,a,states:taxes:9:nj,164408817.1242785,USD 164.4 million,50000
+coal_ga_ia,a,states:taxes:10:al,153886130.5620022,USD 153.9 million,50000
 coal_ga_ia,a,states:taxes:11:wy,64284845.903416574,USD 64.3 million,50000
 coal_ga_ia,a,states:taxes:12:de,63865166.18210074,USD 63.9 million,50000
 coal_ga_ia,a,states:taxes:13:mt,49426596.448830366,USD 49.4 million,50000
 coal_ga_ia,a,states:taxes:14:ak,21818259.08906991,USD 21.8 million,50000
-coal_ga_ia,a,states:taxes:15:nh,0,USD 0,0.5
+coal_ga_ia,a,states:taxes:15:nh,,not held,
 coal_ga_ia,a,states:rank,24,24,0
 coal_ga_ia,a,states:count,51,51,0
 coal_ga_ia,b,year:2027:jobs,2442.593131245201,"2,443",0.5
@@ -8709,28 +8860,32 @@ coal_ga_ia,b,states:jobs:15:ak:induced,1122.2919107778398,"1,122.3",0.05
 coal_ga_ia,b,states:jobs:16:dc:onsite,3756.064011689404,"3,756.1",0.05
 coal_ga_ia,b,states:jobs:16:dc:supply_chain,867.7115208715173,867.7,0.05
 coal_ga_ia,b,states:jobs:16:dc:induced,458.2054930252226,458.2,0.05
-coal_ga_ia,b,states:taxes:1:ga,316369888.130247,USD 316.4 million,50000
-coal_ga_ia,b,states:taxes:2:ca,224722712.70477664,USD 224.7 million,50000
-coal_ga_ia,b,states:taxes:3:ny,215607455.15074,USD 215.6 million,50000
-coal_ga_ia,b,states:taxes:4:il,212621451.69674078,USD 212.6 million,50000
-coal_ga_ia,b,states:taxes:5:mn,174665517.8732588,USD 174.7 million,50000
-coal_ga_ia,b,states:taxes:6:ma,171802040.22776878,USD 171.8 million,50000
-coal_ga_ia,b,states:taxes:7:nj,164408817.1242785,USD 164.4 million,50000
-coal_ga_ia,b,states:taxes:8:al,153886130.5620022,USD 153.9 million,50000
-coal_ga_ia,b,states:taxes:9:mo,152901047.8442139,USD 152.9 million,50000
-coal_ga_ia,b,states:taxes:10:ct,151909601.45341152,USD 151.9 million,50000
+coal_ga_ia,b,states:taxes:1:ca,671120876.0725869,USD 671.1 million,50000
+coal_ga_ia,b,states:taxes:2:wv,458091737.944332,USD 458.1 million,50000
+coal_ga_ia,b,states:taxes:3:wa,335210611.13027996,USD 335.2 million,50000
+coal_ga_ia,b,states:taxes:4:ga,316369888.130247,USD 316.4 million,50000
+coal_ga_ia,b,states:taxes:5:ny,215607455.15074,USD 215.6 million,50000
+coal_ga_ia,b,states:taxes:6:il,212621451.69674078,USD 212.6 million,50000
+coal_ga_ia,b,states:taxes:7:mn,174665517.8732588,USD 174.7 million,50000
+coal_ga_ia,b,states:taxes:8:ma,171802040.22776878,USD 171.8 million,50000
+coal_ga_ia,b,states:taxes:9:nj,164408817.1242785,USD 164.4 million,50000
+coal_ga_ia,b,states:taxes:10:al,153886130.5620022,USD 153.9 million,50000
 coal_ga_ia,b,states:taxes:11:ia,148893885.74958494,USD 148.9 million,50000
 coal_ga_ia,b,states:taxes:12:wy,64284845.903416574,USD 64.3 million,50000
 coal_ga_ia,b,states:taxes:13:de,63865166.18210074,USD 63.9 million,50000
 coal_ga_ia,b,states:taxes:14:mt,49426596.448830366,USD 49.4 million,50000
 coal_ga_ia,b,states:taxes:15:ak,21818259.08906991,USD 21.8 million,50000
-coal_ga_ia,b,states:taxes:16:nh,0,USD 0,0.5
+coal_ga_ia,b,states:taxes:16:nh,,not held,
 coal_ga_ia,b,states:rank,29,29,0
 coal_ga_ia,b,states:count,51,51,0
 biopower_nd_ga,a,c:jobs:total,245.40897743455395,245,0.5
 biopower_nd_ga,b,c:jobs:total,265.7015873132936,266,0.5
 biopower_nd_ga,a,o:jobs:total,109.4522,109,0.5
 biopower_nd_ga,b,o:jobs:total,149.6737,150,0.5
+biopower_nd_ga,a,c:jobs:onsite,165.80383724478983,166,0.5
+biopower_nd_ga,b,c:jobs:onsite,158.2118071170307,158,0.5
+biopower_nd_ga,a,o:jobs:onsite,25.213150000000002,25.2,0.05
+biopower_nd_ga,b,o:jobs:onsite,25.213150000000002,25.2,0.05
 biopower_nd_ga,a,c:earnings:total,25953397.187494684,USD 26 million,50000
 biopower_nd_ga,b,c:earnings:total,26981470.931251254,USD 27 million,50000
 biopower_nd_ga,a,o:earnings:total,7869629.466197487,USD 7.9 million,50000
@@ -8745,6 +8900,10 @@ biopower_nd_ga,a,sum:property,15016000,USD 15 million,50000
 biopower_nd_ga,b,sum:property,33843631.81561601,USD 33.8 million,50000
 biopower_nd_ga,a,sum:sales,0,USD 0,0.5
 biopower_nd_ga,b,sum:sales,9388409.854824001,USD 9.4 million,50000
+biopower_nd_ga,a,split:state,0,USD 0,0.5
+biopower_nd_ga,b,split:state,4967412.6216,USD 5 million,50000
+biopower_nd_ga,a,split:local,0,USD 0,0.5
+biopower_nd_ga,b,split:local,4420997.233224001,USD 4.4 million,50000
 biopower_nd_ga,a,sum:income,822437.0410923775,"USD 822,437",0.5
 biopower_nd_ga,b,sum:income,21464252.517206635,USD 21.5 million,50000
 biopower_nd_ga,a,pv:taxes,4737828.603016088,USD 4.7 million,50000
@@ -9025,21 +9184,21 @@ biopower_nd_ga,a,states:jobs:15:wy:induced,23.09701325804488,23.1,0.05
 biopower_nd_ga,a,states:jobs:16:dc:onsite,180.30454946722466,180.3,0.05
 biopower_nd_ga,a,states:jobs:16:dc:supply_chain,28.035036905208003,28.0,0.05
 biopower_nd_ga,a,states:jobs:16:dc:induced,14.86172233093504,14.9,0.05
-biopower_nd_ga,a,states:taxes:1:ga,31436973.12748924,USD 31.4 million,50000
-biopower_nd_ga,a,states:taxes:2:ca,23156658.7524286,USD 23.2 million,50000
-biopower_nd_ga,a,states:taxes:3:il,23104241.308876008,USD 23.1 million,50000
-biopower_nd_ga,a,states:taxes:4:ny,21866739.391568504,USD 21.9 million,50000
-biopower_nd_ga,a,states:taxes:5:ma,18560036.55405356,USD 18.6 million,50000
-biopower_nd_ga,a,states:taxes:6:mn,18164880.217946075,USD 18.2 million,50000
-biopower_nd_ga,a,states:taxes:7:al,16929665.21319874,USD 16.9 million,50000
-biopower_nd_ga,a,states:taxes:8:ks,16153257.04276215,USD 16.2 million,50000
-biopower_nd_ga,a,states:taxes:9:nj,15622760.976061638,USD 15.6 million,50000
-biopower_nd_ga,a,states:taxes:10:ar,15461997.463440496,USD 15.5 million,50000
+biopower_nd_ga,a,states:taxes:1:ca,62963785.94479962,USD 63 million,50000
+biopower_nd_ga,a,states:taxes:2:wv,40588426.57016359,USD 40.6 million,50000
+biopower_nd_ga,a,states:taxes:3:ga,31436973.12748924,USD 31.4 million,50000
+biopower_nd_ga,a,states:taxes:4:wa,29913512.449733574,USD 29.9 million,50000
+biopower_nd_ga,a,states:taxes:5:il,23104241.308876008,USD 23.1 million,50000
+biopower_nd_ga,a,states:taxes:6:ny,21866739.391568504,USD 21.9 million,50000
+biopower_nd_ga,a,states:taxes:7:ma,18560036.55405356,USD 18.6 million,50000
+biopower_nd_ga,a,states:taxes:8:mn,18164880.217946075,USD 18.2 million,50000
+biopower_nd_ga,a,states:taxes:9:al,16929665.21319874,USD 16.9 million,50000
+biopower_nd_ga,a,states:taxes:10:ks,16153257.04276215,USD 16.2 million,50000
 biopower_nd_ga,a,states:taxes:11:wy,6366392.659080292,USD 6.4 million,50000
 biopower_nd_ga,a,states:taxes:12:mt,4809310.04814383,USD 4.8 million,50000
 biopower_nd_ga,a,states:taxes:13:nd,4737828.603016088,USD 4.7 million,50000
 biopower_nd_ga,a,states:taxes:14:ak,2152844.639802088,USD 2.2 million,50000
-biopower_nd_ga,a,states:taxes:15:nh,0,USD 0,0.5
+biopower_nd_ga,a,states:taxes:15:nh,,not held,
 biopower_nd_ga,a,states:rank,44,44,0
 biopower_nd_ga,a,states:count,51,51,0
 biopower_nd_ga,b,year:2027:jobs,88.56719577109786,88.6,0.05
@@ -9315,7 +9474,7 @@ biopower_nd_ga,b,states:jobs:15:wy:induced,23.09701325804488,23.1,0.05
 biopower_nd_ga,b,states:jobs:16:dc:onsite,180.30454946722466,180.3,0.05
 biopower_nd_ga,b,states:jobs:16:dc:supply_chain,28.035036905208003,28.0,0.05
 biopower_nd_ga,b,states:jobs:16:dc:induced,14.86172233093504,14.9,0.05
-biopower_nd_ga,b,states:taxes:1:ca,53170838.51456383,USD 53.2 million,50000
+biopower_nd_ga,b,states:taxes:1:ca,62963785.94479962,USD 63 million,50000
 biopower_nd_ga,b,states:taxes:2:ny,53107016.20458698,USD 53.1 million,50000
 biopower_nd_ga,b,states:taxes:3:il,50170432.47971108,USD 50.2 million,50000
 biopower_nd_ga,b,states:taxes:4:ma,48491466.83745928,USD 48.5 million,50000
@@ -9324,11 +9483,11 @@ biopower_nd_ga,b,states:taxes:6:pa,42944550.39482146,USD 42.9 million,50000
 biopower_nd_ga,b,states:taxes:7:nj,42767882.418915614,USD 42.8 million,50000
 biopower_nd_ga,b,states:taxes:8:mn,42556309.723535284,USD 42.6 million,50000
 biopower_nd_ga,b,states:taxes:9:ri,42396074.96700376,USD 42.4 million,50000
-biopower_nd_ga,b,states:taxes:10:mo,39658089.75699587,USD 39.7 million,50000
+biopower_nd_ga,b,states:taxes:10:wv,40588426.57016359,USD 40.6 million,50000
 biopower_nd_ga,b,states:taxes:11:ga,31436973.12748924,USD 31.4 million,50000
-biopower_nd_ga,b,states:taxes:12:md,24262247.21901529,USD 24.3 million,50000
-biopower_nd_ga,b,states:taxes:13:sc,11374169.112827212,USD 11.4 million,50000
-biopower_nd_ga,b,states:taxes:14:oh,10156096.832560148,USD 10.2 million,50000
+biopower_nd_ga,b,states:taxes:12:tn,11023445.904278912,USD 11 million,50000
+biopower_nd_ga,b,states:taxes:13:oh,10156096.832560148,USD 10.2 million,50000
+biopower_nd_ga,b,states:taxes:14:tx,8998844.871096835,USD 9 million,50000
 biopower_nd_ga,b,states:taxes:15:mt,4809310.04814383,USD 4.8 million,50000
 biopower_nd_ga,b,states:taxes:16:nd,4737828.603016088,USD 4.7 million,50000
 biopower_nd_ga,b,states:rank,28,28,0
@@ -9337,6 +9496,10 @@ csp_trough_nd_az,a,c:jobs:total,3424.8104358734217,"3,425",0.5
 csp_trough_nd_az,b,c:jobs:total,4146.83177533103,"4,147",0.5
 csp_trough_nd_az,a,o:jobs:total,88.4174,88.4,0.05
 csp_trough_nd_az,b,o:jobs:total,105.2644,105,0.5
+csp_trough_nd_az,a,c:jobs:onsite,1529.1695321504058,"1,529",0.5
+csp_trough_nd_az,b,c:jobs:onsite,1527.3622101714707,"1,527",0.5
+csp_trough_nd_az,a,o:jobs:onsite,44.5746,44.6,0.05
+csp_trough_nd_az,b,o:jobs:onsite,44.5746,44.6,0.05
 csp_trough_nd_az,a,c:earnings:total,386699772.710306,USD 386.7 million,50000
 csp_trough_nd_az,b,c:earnings:total,428090917.1692975,USD 428.1 million,50000
 csp_trough_nd_az,a,o:earnings:total,7315798.385887778,USD 7.3 million,50000
@@ -9351,10 +9514,14 @@ csp_trough_nd_az,a,sum:property,12471900,USD 12.5 million,50000
 csp_trough_nd_az,b,sum:property,222484365,USD 222.5 million,50000
 csp_trough_nd_az,a,sum:sales,0,USD 0,0.5
 csp_trough_nd_az,b,sum:sales,89278709.71622398,USD 89.3 million,50000
+csp_trough_nd_az,a,split:state,0,USD 0,0.5
+csp_trough_nd_az,b,split:state,58543416.20736001,USD 58.5 million,50000
+csp_trough_nd_az,a,split:local,0,USD 0,0.5
+csp_trough_nd_az,b,split:local,30735293.508863978,USD 30.7 million,50000
 csp_trough_nd_az,a,sum:income,4167734.653688056,USD 4.2 million,50000
-csp_trough_nd_az,b,sum:income,15334314.398539254,USD 15.3 million,50000
+csp_trough_nd_az,b,sum:income,13982933.100102989,USD 14 million,50000
 csp_trough_nd_az,a,pv:taxes,8775565.322005736,USD 8.8 million,50000
-csp_trough_nd_az,b,pv:taxes,221626335.7805393,USD 221.6 million,50000
+csp_trough_nd_az,b,pv:taxes,220617519.30127302,USD 220.6 million,50000
 csp_trough_nd_az,a,pv:earnings,477481816.17101306,USD 477.5 million,50000
 csp_trough_nd_az,b,pv:earnings,529959398.5202198,USD 530 million,50000
 csp_trough_nd_az,a,year:2027:jobs,3424.8104358734217,"3,425",0.5
@@ -9587,163 +9754,163 @@ csp_trough_nd_az,a,states:taxes:11:de,27319359.47330134,USD 27.3 million,50000
 csp_trough_nd_az,a,states:taxes:12:mt,20250437.36119437,USD 20.3 million,50000
 csp_trough_nd_az,a,states:taxes:13:ak,19026610.267392,USD 19 million,50000
 csp_trough_nd_az,a,states:taxes:14:nd,8775565.322005736,USD 8.8 million,50000
-csp_trough_nd_az,a,states:taxes:15:nh,0,USD 0,0.5
+csp_trough_nd_az,a,states:taxes:15:nh,,not held,
 csp_trough_nd_az,a,states:rank,45,45,0
 csp_trough_nd_az,a,states:count,51,51,0
 csp_trough_nd_az,b,year:2027:jobs,4146.83177533103,"4,147",0.5
 csp_trough_nd_az,b,year:2027:earnings,428090917.1692975,USD 428.1 million,50000
 csp_trough_nd_az,b,year:2027:sales,89278709.71622398,USD 89.3 million,50000
-csp_trough_nd_az,b,year:2027:income,9836621.796132086,USD 9.8 million,50000
+csp_trough_nd_az,b,year:2027:income,9069457.917695845,USD 9.1 million,50000
 csp_trough_nd_az,b,year:2028:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2028:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2028:value,1435383000,USD 1.44 billion,5000000
 csp_trough_nd_az,b,year:2028:property,14353830,USD 14.4 million,50000
-csp_trough_nd_az,b,year:2028:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2028:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2029:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2029:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2029:value,1387536900,USD 1.39 billion,5000000
 csp_trough_nd_az,b,year:2029:property,13875369,USD 13.9 million,50000
-csp_trough_nd_az,b,year:2029:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2029:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2030:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2030:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2030:value,1339690800,USD 1.34 billion,5000000
 csp_trough_nd_az,b,year:2030:property,13396908,USD 13.4 million,50000
-csp_trough_nd_az,b,year:2030:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2030:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2031:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2031:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2031:value,1291844700,USD 1.29 billion,5000000
 csp_trough_nd_az,b,year:2031:property,12918447,USD 12.9 million,50000
-csp_trough_nd_az,b,year:2031:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2031:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2032:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2032:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2032:value,1243998600,USD 1.24 billion,5000000
 csp_trough_nd_az,b,year:2032:property,12439986,USD 12.4 million,50000
-csp_trough_nd_az,b,year:2032:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2032:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2033:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2033:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2033:value,1196152500,USD 1.2 billion,5000000
 csp_trough_nd_az,b,year:2033:property,11961525,USD 12 million,50000
-csp_trough_nd_az,b,year:2033:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2033:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2034:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2034:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2034:value,1148306400,USD 1.15 billion,5000000
 csp_trough_nd_az,b,year:2034:property,11483064,USD 11.5 million,50000
-csp_trough_nd_az,b,year:2034:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2034:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2035:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2035:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2035:value,1100460300,USD 1.1 billion,5000000
 csp_trough_nd_az,b,year:2035:property,11004603,USD 11 million,50000
-csp_trough_nd_az,b,year:2035:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2035:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2036:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2036:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2036:value,1052614200.0000001,USD 1.05 billion,5000000
 csp_trough_nd_az,b,year:2036:property,10526142.000000002,USD 10.5 million,50000
-csp_trough_nd_az,b,year:2036:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2036:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2037:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2037:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2037:value,1004768099.9999999,USD 1 billion,5000000
 csp_trough_nd_az,b,year:2037:property,10047680.999999998,USD 10 million,50000
-csp_trough_nd_az,b,year:2037:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2037:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2038:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2038:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2038:value,956922000.0000001,USD 956.9 million,50000
 csp_trough_nd_az,b,year:2038:property,9569220.000000002,USD 9.6 million,50000
-csp_trough_nd_az,b,year:2038:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2038:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2039:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2039:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2039:value,909075900,USD 909.1 million,50000
 csp_trough_nd_az,b,year:2039:property,9090759,USD 9.1 million,50000
-csp_trough_nd_az,b,year:2039:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2039:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2040:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2040:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2040:value,861229800,USD 861.2 million,50000
 csp_trough_nd_az,b,year:2040:property,8612298,USD 8.6 million,50000
-csp_trough_nd_az,b,year:2040:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2040:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2041:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2041:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2041:value,813383700,USD 813.4 million,50000
 csp_trough_nd_az,b,year:2041:property,8133837,USD 8.1 million,50000
-csp_trough_nd_az,b,year:2041:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2041:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2042:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2042:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2042:value,765537600,USD 765.5 million,50000
 csp_trough_nd_az,b,year:2042:property,7655376,USD 7.7 million,50000
-csp_trough_nd_az,b,year:2042:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2042:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2043:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2043:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2043:value,717691500,USD 717.7 million,50000
 csp_trough_nd_az,b,year:2043:property,7176915,USD 7.2 million,50000
-csp_trough_nd_az,b,year:2043:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2043:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2044:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2044:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2044:value,669845400,USD 669.8 million,50000
 csp_trough_nd_az,b,year:2044:property,6698454,USD 6.7 million,50000
-csp_trough_nd_az,b,year:2044:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2044:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2045:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2045:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2045:value,621999300,USD 622 million,50000
 csp_trough_nd_az,b,year:2045:property,6219993,USD 6.2 million,50000
-csp_trough_nd_az,b,year:2045:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2045:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2046:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2046:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2046:value,574153200,USD 574.2 million,50000
 csp_trough_nd_az,b,year:2046:property,5741532,USD 5.7 million,50000
-csp_trough_nd_az,b,year:2046:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2046:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2047:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2047:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2047:value,526307100.00000006,USD 526.3 million,50000
 csp_trough_nd_az,b,year:2047:property,5263071.000000001,USD 5.3 million,50000
-csp_trough_nd_az,b,year:2047:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2047:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2048:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2048:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2048:value,478461000.00000006,USD 478.5 million,50000
 csp_trough_nd_az,b,year:2048:property,4784610.000000001,USD 4.8 million,50000
-csp_trough_nd_az,b,year:2048:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2048:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2049:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2049:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2049:value,430614900.00000006,USD 430.6 million,50000
 csp_trough_nd_az,b,year:2049:property,4306149.000000001,USD 4.3 million,50000
-csp_trough_nd_az,b,year:2049:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2049:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2050:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2050:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2050:value,382768800.00000006,USD 382.8 million,50000
 csp_trough_nd_az,b,year:2050:property,3827688.0000000005,USD 3.8 million,50000
-csp_trough_nd_az,b,year:2050:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2050:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2051:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2051:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2051:value,334922699.99999994,USD 334.9 million,50000
 csp_trough_nd_az,b,year:2051:property,3349226.9999999995,USD 3.3 million,50000
-csp_trough_nd_az,b,year:2051:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2051:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2052:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2052:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2052:value,287076599.99999994,USD 287.1 million,50000
 csp_trough_nd_az,b,year:2052:property,2870765.9999999995,USD 2.9 million,50000
-csp_trough_nd_az,b,year:2052:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2052:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2053:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2053:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2053:value,239230499.99999994,USD 239.2 million,50000
 csp_trough_nd_az,b,year:2053:property,2392304.9999999995,USD 2.4 million,50000
-csp_trough_nd_az,b,year:2053:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2053:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2054:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2054:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2054:value,191384399.99999997,USD 191.4 million,50000
 csp_trough_nd_az,b,year:2054:property,1913843.9999999998,USD 1.9 million,50000
-csp_trough_nd_az,b,year:2054:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2054:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2055:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2055:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2055:value,143538299.99999997,USD 143.5 million,50000
 csp_trough_nd_az,b,year:2055:property,1435382.9999999998,USD 1.4 million,50000
-csp_trough_nd_az,b,year:2055:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2055:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2056:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2056:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2056:value,95692199.99999999,USD 95.7 million,50000
 csp_trough_nd_az,b,year:2056:property,956921.9999999999,"USD 956,922",0.5
-csp_trough_nd_az,b,year:2056:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2056:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,year:2057:jobs,105.2644,105,0.5
 csp_trough_nd_az,b,year:2057:earnings,8209214.543209537,USD 8.2 million,50000
 csp_trough_nd_az,b,year:2057:value,47846099.99999999,USD 47.8 million,50000
 csp_trough_nd_az,b,year:2057:property,478460.99999999994,"USD 478,461",0.5
-csp_trough_nd_az,b,year:2057:income,183256.42008023843,"USD 183,256",0.5
+csp_trough_nd_az,b,year:2057:income,163782.50608023844,"USD 163,783",0.5
 csp_trough_nd_az,b,default:mw,100,100,0.5
 csp_trough_nd_az,b,default:capex,14353.83,"14,354",0.5
 csp_trough_nd_az,b,default:start,2027,2027,
@@ -9813,7 +9980,7 @@ csp_trough_nd_az,b,states:taxes:7:mn,235531740.33672482,USD 235.5 million,50000
 csp_trough_nd_az,b,states:taxes:8:ok,234620519.23225492,USD 234.6 million,50000
 csp_trough_nd_az,b,states:taxes:9:ks,234429635.42834353,USD 234.4 million,50000
 csp_trough_nd_az,b,states:taxes:10:mo,227933645.26860672,USD 227.9 million,50000
-csp_trough_nd_az,b,states:taxes:11:az,221626335.7805393,USD 221.6 million,50000
+csp_trough_nd_az,b,states:taxes:11:az,220617519.30127302,USD 220.6 million,50000
 csp_trough_nd_az,b,states:taxes:12:nh,120236967.80426571,USD 120.2 million,50000
 csp_trough_nd_az,b,states:taxes:13:sc,94258034.3516741,USD 94.3 million,50000
 csp_trough_nd_az,b,states:taxes:14:oh,86656469.56647111,USD 86.7 million,50000

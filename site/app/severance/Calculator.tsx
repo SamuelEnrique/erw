@@ -2,6 +2,7 @@
 // Session 40: the severance tax calculator. The rules (data/severance_rules.json) each cite the page that states them;
 // the arithmetic is lib/severance.ts. An estimate for education and planning, not tax advice.
 import { useMemo, useState } from "react";
+import { boxPrice, type MonthPrice } from "@/lib/severance";
 import { Tip } from "@/components/tool/ToolPage";
 import { compute, type Input, type Option, type Rules } from "@/lib/severance";
 import collections from "@/data/severance_collections.json";
@@ -17,14 +18,15 @@ const usd = (v: number) => `$${v.toLocaleString("en-US", { minimumFractionDigits
 const pct = (r: number) => `${(r * 100).toLocaleString("en-US", { maximumFractionDigits: 4 })}%`;
 const field = "w-full border border-rule bg-panel px-2 py-1 text-sm";
 
-export function Calculator({ rules, prices }: { rules: Rules; prices: { oil: number | null; gas: number | null; label: { oil: string; gas: string } } }) {
+export function Calculator({ rules, prices, means }: { rules: Rules; prices: { oil: number | null; gas: number | null; label: { oil: string; gas: string } }; means?: { oil: Record<string, MonthPrice>; gas: Record<string, MonthPrice> } }) {
   const [state, setState] = useState("TX");
   const products = Object.keys(rules.states[state].products);
   const [product, setProduct] = useState("oil");
   const prod = rules.states[state].products[product] ?? rules.states[state].products[products[0]];
   const kind = product === "gas" ? "gas" : "oil";
   const [volume, setVolume] = useState(1000);
-  const [price, setPrice] = useState<number | "">(prices.oil ?? "");
+  // the price the reader typed; null while the box holds a price the page put there (decided by chain 795, 29 November 2026)
+  const [typed, setTyped] = useState<number | "" | null>(null);
   const [variant, setVariant] = useState("la_oil_pre2025");
   const choice = 0.0024;
   // session 7502: the district chosen is kept by its label, not by its rate: three pairs of TRD's 35 districts share a
@@ -47,6 +49,12 @@ export function Calculator({ rules, prices }: { rules: Rules; prices: { oil: num
     const o = Object.values(rules.states).flatMap((st) => Object.values(st.products)).flatMap((pr) => pr.options).find((q) => q.id === id);
     return o?.certified?.prices[0]?.period;
   }
+  // the report period in force: the one under a ticked low-producing credit. While no price is typed, the box holds that
+  // month's own mean, as the Lease tab prices the month; with none ticked, the price the page opened on
+  const certified = prod.options.find((o) => o.certified && (o.id === option || o.id === credit));
+  const inForce = certified ? period[certified.id] ?? latest(certified.id) : undefined;
+  const box = boxPrice(typed, inForce, means?.[kind], kind === "gas" ? prices.gas : prices.oil);
+  const price = box.price;
   // session 7511 (docs/reviews/severance-read-2026-11-16.md, rows 1 and 3): a certified price is drawn to the cent
   // ("$1.20", not "$1.2"); and the list's own tip says the period is the production month, which month's mean the price
   // box opened on, and that choosing a period does not change the price: until then a reader saw August's certified
@@ -56,7 +64,8 @@ export function Calculator({ rules, prices }: { rules: Rules; prices: { oil: num
       <span className="text-xs">Report period (the production month)
         <Tip id={`sev-period-${o.id}`} label="the report period and the price">
           <span className="block">The credit follows the Comptroller&apos;s certified price of the month chosen here. The latest month this page holds is {o.certified.as_of}.</span>
-          <span className="block">The price box is not changed by this list. It opened on: {kind === "gas" ? prices.label.gas : prices.label.oil}. For another month, type that month&apos;s price; the Lease tab prices each month of a file at its own mean.</span>
+          <span className="block" data-period-price="1">The price box follows this list while it holds a price the page put there: the mean of the month chosen, as the Lease tab prices each month of a file, so the tax and the credit are of one month. A price you typed is never replaced (a change between oil and gas, or Reset, brings the page&apos;s price back). The page opened on: {kind === "gas" ? prices.label.gas : prices.label.oil}.</span>
+          <span className="block">Source: EIA daily spot prices (eia_fuel_spot_prices); the Comptroller&apos;s certified prices.</span>
         </Tip>
       </span>
       <select value={period[o.id] ?? o.certified.prices[0].period} onChange={(e) => setPeriod({ ...period, [o.id]: e.target.value })} className={field + " text-xs"} aria-label={`Report period, ${o.name}`}>
@@ -72,7 +81,7 @@ export function Calculator({ rules, prices }: { rules: Rules; prices: { oil: num
     const ps = Object.keys(rules.states[s].products);
     const np = ps.includes(p) ? p : ps[0];
     setState(s); setProduct(np); setOption(""); setCredit("");
-    setPrice((np === "gas" ? prices.gas : prices.oil) ?? "");
+    if ((np === "gas") !== (kind === "gas")) setTyped(null);   // a price typed per barrel is not one per Mcf; otherwise it is kept
   };
   const x: Input = {
     state, product, volume, price: typeof price === "number" ? price : 0, variant, choice, adval, royaltyPct, trucking, transport,
@@ -87,7 +96,7 @@ export function Calculator({ rules, prices }: { rules: Rules; prices: { oil: num
   }, [JSON.stringify(x)]);
   // session 282: every input back to what the page opens on
   const reset = () => {
-    setState("TX"); setProduct("oil"); setVolume(1000); setPrice(prices.oil ?? ""); setVariant("la_oil_pre2025");
+    setState("TX"); setProduct("oil"); setVolume(1000); setTyped(null); setVariant("la_oil_pre2025");
     setDistrict(""); setRoyaltyPct(0); setTrucking(0); setTransport(0); setOption(""); setParam({}); setTier({}); setPeriod({}); setCredit("");
   };
   const src = (id: string) => rules.sources[id];
@@ -125,10 +134,10 @@ export function Calculator({ rules, prices }: { rules: Rules; prices: { oil: num
             <input id="sev-volume" type="number" min={0} value={volume} onChange={(e) => setVolume(Math.max(0, Number(e.target.value)))} className={field} />
           </div>
           <label className="flex flex-col">Price, USD per {prod.unit}
-            <input type="number" min={0} step="0.01" value={price} onChange={(e) => setPrice(e.target.value === "" ? "" : Number(e.target.value))} className={field} />
+            <input type="number" min={0} step="0.01" value={price} onChange={(e) => setTyped(e.target.value === "" ? "" : Number(e.target.value))} className={field} data-price-from={box.from} />
           </label>
         </div>
-        <p className="text-xs text-muted">Default price (an assumption, edit it): {kind === "gas" ? prices.label.gas : prices.label.oil}. A hub price is not the value at the well, which is what the states tax.</p>
+        <p className="text-xs text-muted" data-price-label={box.from}>{box.from === "period" ? `The report period's price (an assumption, edit it): ${means![kind][inForce!].label}` : `Default price (an assumption, edit it): ${kind === "gas" ? prices.label.gas : prices.label.oil}`}. A hub price is not the value at the well, which is what the states tax.</p>
         {la && product === "oil" ? (
           <label className="flex flex-col">Well completion
             <select value={variant} onChange={(e) => setVariant(e.target.value)} className={field}>

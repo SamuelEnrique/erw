@@ -40,9 +40,11 @@ function means(entity) {
   }
   return Object.fromEntries(Object.entries(by).map(([m, xs]) => [m, { value: xs.reduce((a, x) => a + x, 0) / xs.length, n: xs.length, label: `${entity} ${m}` }]));
 }
-const prices = { oil: means("eia:wti_cushing"), gas: means("eia:henry_hub") };
-
 const text = zlib.gunzipSync(fs.readFileSync(path.join(OUT, "severance_screen_flags.csv.gz"))).toString("utf-8");
+// chain 795: a finder built since 29 November 2026 prices an Mcf as 1.034 MMBtu and its header says so; an older build, as one
+const heat = text.split(/\r?\n/).some((l) => l.startsWith("#") && l.includes("1.034 MMBtu per Mcf")) ? JSON.parse(fs.readFileSync(path.join(here, "..", "data", "forecast", "gas.json"), "utf-8")).btu_per_cf / 1000 : 1;
+const prices = { oil: means("eia:wti_cushing"), gas: Object.fromEntries(Object.entries(means("eia:henry_hub")).map(([m, p]) => [m, { ...p, value: p.value * heat }])) };
+
 const body = text.split(/\r?\n/).filter((l) => l && !l.startsWith("#"));
 const cols = splitCsv(body[0]);
 const flags = body.slice(1).map((l) => Object.fromEntries(splitCsv(l).map((v, i) => [cols[i], v])));

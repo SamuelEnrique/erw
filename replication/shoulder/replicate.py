@@ -345,7 +345,7 @@ def headline(T, out=print):
     out(f"2. net load above its daily mean in the shoulder, MWh: {m['shoulder_mwh_above_mean']:,.2f}")
     out(f"3. the fleet's hours at full power (MWh over MW), and the hours of the shoulder it covers: {m['fleet_hours']:.2f} and {m['shoulder_hours_covered']:.2f}")
     out(f"4. hours the fleet would need to deliver all of it: {m['shoulder_hours_needed']:.2f}")
-    out(f"5. the same on the ten worst days of {year}, their mean: {sum(needed) / len(needed):.2f} ({len(needed)} days)")
+    out(f"5. the same on the ten days of {year} with the most energy above the day's mean, their mean: {sum(needed) / len(needed):.2f} ({len(needed)} days)")
 
 
 def main(argv):

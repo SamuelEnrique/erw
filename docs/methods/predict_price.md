@@ -38,7 +38,7 @@ The band is the forecast plus the 10th and 90th percentile of the method's own o
 
 ## 4. The backtest, the choice and the scores
 
-Walking forward a day at a time to 25 November 2026, from the first day each method can be made: the regression needs 300 days of its own inputs, so its backtest begins on 5 March 2020 for ERCOT (the demand regression it reads begins in July 2019), 4 March 2020 for SPP and 10 May 2024 for CAISO. All methods of a grid are scored on the same hours (where the actual price and every method's forecast are held). The choice is the demand forecast's rule: the lowest mean absolute error over the last two years. The percent error counts only hours whose actual price is at least 5 USD/MWh in size. **Spikes are scored apart:** the hours above the grid's own 99th percentile of the backtest's actual prices (cut `spike`).
+Walking forward a day at a time to 25 November 2026, from the first day each method can be made: the regression needs 300 days of its own inputs, so its backtest begins on 5 March 2020 for ERCOT (the demand regression it reads begins in July 2019), 4 March 2020 for SPP and 10 May 2024 for CAISO. All methods of a grid are scored on the same hours (where the actual price and every method's forecast are held). The choice is the demand forecast's rule (`predict.md` section 5). The walk-forward choice (chain 795): each day's method is the one with the lowest mean absolute error over the two years that end the day before it, read through the day before (its prices are published by then), with fewer than 60 scored days yesterday's price; until that rebuild, and in the tables below, one method a hub, the lowest mean absolute error over the last two years. The percent error counts only hours whose actual price is at least 5 USD/MWh in size. **Spikes are scored apart:** the hours above the grid's own 99th percentile of the backtest's actual prices (cut `spike`).
 
 **The last two years (built 26 November 2026 at 11:37 UTC; `runs/c730/table_price.py` prints it from `scores.json`):**
 
@@ -185,8 +185,8 @@ the entities.
 Samuel's order of 27 November 2026 ("more places"). The place files carry the day-ahead price at one hub a grid (section
 1). The same four hubs as section 9 (ERCOT Houston, South and West; CAISO NP15) now have the day-ahead forecast too, in a
 file of their own, `site/data/predict/price_hubs.json` (code `warehouse/predict/price_hubs.py`, which calls the place
-files' own functions: the same methods, the same hour of making, 14:00 UTC the day before, the same choice, band and
-scores, the same `series.price` shape a place file has, with `place` `hub-<grid>`, `grid`, `demand_place` and `time`
+files' own functions: the same methods, the same hour of making, 14:00 UTC the day before, the same choice (each hub its
+own, day by day since chain 795, section 4), band and scores, the same `series.price` shape a place file has, with `place` `hub-<grid>`, `grid`, `demand_place` and `time`
 added). Each hub reads its grid's demand forecast, as the grid's first hub does: ERCO's for ERCOT's hubs, CISO's for NP15.
 Every forecast as made is appended to `ledger_price_hubs.csv`, never rewritten; the regression's backtest is written as a
 file (`predict_price_hubs_backtest.csv`, in the run's `--out-dir`, not a warehouse table). Nothing in the place files
@@ -226,7 +226,9 @@ section 10, with the same methods, fits, hour of making and horizons, and writes
 every calendar year scored on the hours every method holds, and the whole span. The first scored day is where the
 regression first has its 300 days: 1 March 2017 at ERCOT's hubs; 6 May 2019 at SPP's (its prices begin in July 2018;
 the published backtest starts in March 2020 because its demand regression started a year later); May 2024 at CAISO's,
-as before. The place files and `price_hubs.json` are unchanged; the method in every year is the one chosen now.
+as before. The place files and `price_hubs.json` are unchanged; the method in every year is the one chosen now (until
+chain 795; since its rebuild each day's method is chosen before that day, section 4, so a year's row is of the methods
+a reader would have been shown in it).
 
 From the build of 27 November 2026 (`runs/c730/table_long_price.py`), mean absolute error, USD/MWh:
 
@@ -250,7 +252,8 @@ yesterday's price, is the
 right one by this record too. At SPP the regression wins five years of eight, but its three losses (2021 to 2023) are
 large enough that over the whole span yesterday's price is far ahead (17.05 against 29.76); the rule, which looks only at
 the last two years, chooses the regression there. That is the rule working as written, not a fault: it is said here so
-that a reader of the last two years knows what the longer record shows.
+that a reader of the last two years knows what the longer record shows. (Chain 795: the choice is now made day by day,
+section 4; this paragraph is of the build of 27 November.)
 
 Replication (`replication/predict/replicate_long_price.py`, from this section's words, with the longer demand of
 `replicate_long.py` and the price walk of `replicate_price.py`): its count is in the progress file and the next landing

@@ -6,7 +6,8 @@ authority's demand_mw of eia930_all_history (EIA's six-month files, July 2015 to
 eia930_ba_demand_hourly, the hourly table winning an hour both hold; a region summed by the demand pages' rule
 (warehouse/derived/region_files.py). The regression and regression_recent refitted for every target day (730 days
 before it, at least 300, horizon two days), yesterday and the week-ago hour; from 1 July 2016. The method: the lowest
-MAE over the last two years on the hours every candidate and the operator hold (a tie by name). Every figure of the
+MAE over the last two years on the hours every candidate and the operator hold (a tie by name); in a file whose places
+say chosen_rule walk_forward_730 (chain 795), each day's method is chosen by section 5's walk. Every figure of the
 file (each year and the whole span: hours, MAE, MAPE of every method; the operator beside the ERW on its own hours) is
 recomputed. Prints N of N and writes replication/predict/figures_long.csv.
     python replication/predict/replicate_long.py --tables DIR [--file site/data/predict/long_backtest.json]
@@ -160,6 +161,14 @@ def main():
         maes = {m: score(c2, m)[1] for m in CANDS}
         chosen = min((v, m) for m, v in maes.items() if v is not None)[1]
         x["erw"] = x[chosen]
+        walked = p.get("chosen_rule") == rep.RULE
+        if walked:
+            days = sorted(x["day"].unique()) + [x["day"].max() + pd.Timedelta(days=H)]
+            mine = rep.walk(rep.hour_table(x if name in ops else x.drop(columns="operator"), CANDS), days, CANDS, H)
+            chosen = mine[days[-1]][0]
+            x["erw"] = rep.pick(x, mine)
+            nd_, bad = rep.runs_check(mine, rep.runs_by_day(p["method_runs"], days[:-1]), 0.011)
+            figs.append((f"{name}.method_runs", len(days) - 1, (nd_, bad), bad == 0 and nd_ == len(days) - 1))
         figs.append((f"{name}.method", p["method"], chosen, p["method"] == chosen))
         check(f"{name}.all", p["all"], summary(x, METHODS), figs)
         shown_years = {y["year"]: y for y in p["by_year"]}
@@ -185,10 +194,13 @@ def main():
             base = pko if pko is not None and len(pko) else pk
             rb = base[base["day"] > base["day"].max() - pd.Timedelta(days=CHOICE)]
             pchoice = min((peak_summary(rb, CANDS)[1][m][0], m) for m in CANDS)[1]
+            if walked:
+                pmine = rep.walk(rep.peak_table(x if name in ops else x.drop(columns="operator"), CANDS), days, CANDS, H, nd=1, default={d: v[0] for d, v in mine.items()})
+                pchoice = pmine[days[-1]][0]
             figs.append((f"{name}.peak.method", p["peak"]["method"], pchoice, p["peak"]["method"] == pchoice))
             for f_ in (pk, pko):
                 if f_ is not None and len(f_):
-                    f_["erw"], f_["erw_hour"] = f_[pchoice], f_[pchoice + "_hour"]
+                    f_["erw"], f_["erw_hour"] = (rep.pick(f_, pmine), rep.pick(f_, pmine, "_hour")) if walked else (f_[pchoice], f_[pchoice + "_hour"])
             check_peak(f"{name}.peak.all", p["peak"]["all"], peak_summary(pk, METHODS), figs)
             sy = {y["year"]: y for y in p["peak"]["by_year"]}
             for yr in sorted(pk["day"].dt.year.unique()):

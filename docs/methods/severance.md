@@ -166,15 +166,16 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 - **Savings** is the difference. Fees are shown apart.
 - **Default prices:** the mean of the latest complete calendar month of the warehouse's EIA daily spot prices (`eia_fuel_spot_prices`), labelled as an assumption and editable.
   - Oil and condensate use WTI Cushing.
-  - Gas uses Henry Hub, quoted per MMBtu and applied per Mcf as if one Mcf held one MMBtu.
+  - Gas uses Henry Hub, quoted per MMBtu, times 1.034 MMBtu per Mcf: EIA's heat content of natural gas delivered to electric power in 2024, 1,034 Btu a cubic foot ("Heat Content of Natural Gas Consumed", https://www.eia.gov/dnav/ng/ng_cons_heat_dcu_nus_a.htm, read 13 November 2026; `site/data/forecast/gas.json`, `btu_per_cf`, the one place, which `/impact` reads too). Decided by chain 795 on 29 November 2026 for the calculator, the Lease tab and the lease finder together; one Mcf was priced as one MMBtu until then. One well's 46,500 Mcf of Texas gas at Henry Hub's USD 2.99: tax USD 10,427.63 before, 10,782.16 after; New Mexico's three taxes on it 11,039.38 before, 11,414.72 after; Louisiana's, per Mcf, 7,040.10 both ways. The box, and a price a reader or a file gives, are per Mcf (USD 2.99 per MMBtu reads 3.09166).
   - A hub price is not the value at the well.
+  - With a Texas low-producing credit ticked, the box holds the mean of the report period's own month (the latest period held until another is chosen), as the Lease tab prices the month, so the tax and the credit are of one month; a month the warehouse does not hold leaves the default. It follows the period only while it holds a price the page put there: a price the reader typed, an emptied box included, is never replaced by the period, nor by a new state; a change between oil and gas, or Reset, brings the page's price back. Decided by chain 795 on 29 November 2026; until then the box kept the latest complete month whatever the period (August 2026's 1,860 Mcf of Texas gas at the base rate: USD 417.11 on the calculator, 389.21 on the Lease tab). The page as it opens does not move.
 - **Tests:** `site/scripts/test-severance.mjs` checks 26 hand-computed cases, run by `tests/test_session40.py`: 19 from session 40 and 7 from session 41 (the per-barrel floor, high-cost gas by cost ratio, the certified tiers and New Mexico's 2026 rates). Session 41 replaced one case, since high-cost gas now takes a cost ratio.
 
 ## The lease tool (session 45, v0.2)
 
 `/severance/lease` (since session 239 the Lease tab of `/severance`, `/severance?tab=lease`; the old address redirects) takes a lease file: one row per well and month, with `state`, `well_id`, `month` and the month's oil (bbl), gas (Mcf) and condensate (bbl), and optional prices and well facts (the template lists each column and the rule that uses it). The file is read with the browser's File API and computed in the page (`site/lib/lease.ts` on `site/lib/severance.ts`); it is never sent to the server, and the results download is made in the page. A sample of clearly fictional wells shows each flag.
 
-**Prices.** A blank price is the month's mean of the warehouse's EIA daily spot prices (`eia_fuel_spot_prices`): WTI Cushing for oil and condensate, Henry Hub for gas (USD per MMBtu, applied per Mcf as if one Mcf held one MMBtu), each labeled with the number of days averaged. A hub price is not the value at the well. A month the warehouse does not hold is not computed until a price is entered.
+**Prices.** A blank price is the month's mean of the warehouse's EIA daily spot prices (`eia_fuel_spot_prices`): WTI Cushing for oil and condensate, Henry Hub for gas (USD per MMBtu, times 1.034 MMBtu per Mcf, as the calculator), each labeled with the number of days averaged. A hub price is not the value at the well. A month the warehouse does not hold is not computed until a price is entered.
 
 **Per well, month and product:** the base tax (Louisiana's oil rate from the completion date: 6.5 percent on or after July 1, 2025, else 12.5 percent, and 12.5 percent when no date is given; New Mexico's ad valorem rate from the district), the tax with the rules the reader ticks (one reduced rate per well and product, and the Texas low-producing oil credit beside it, as the calculator allows), and the regulatory fees apart.
 
@@ -223,7 +224,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 
 A lease whose first RRC month falls inside the gap is new, not inactive. The first run flagged such leases (new Permian leases report zeros before their first well produces) and was corrected.
 
-**Prices.** Monthly means of EIA's daily spot prices: WTI Cushing per barrel for oil and condensate, and Henry Hub per MMBtu for gas, applied per Mcf as if one Mcf held one MMBtu. These are labeled, and they are not the operator's prices. Base rates: 4.6 percent of value for oil and condensate, 7.5 percent for gas.
+**Prices.** Monthly means of EIA's daily spot prices: WTI Cushing per barrel for oil and condensate, and Henry Hub per MMBtu for gas, times 1.034 MMBtu per Mcf (as the calculator and the Lease tab; `severance_screen.py` reads the same `gas.json`). These are labeled, and they are not the operator's prices. Base rates: 4.6 percent of value for oil and condensate, 7.5 percent for gas.
 
 **How the finder differs from the lease tool:**
 - The oil test divides by the RRC's well count, where the lease tool reads a real lease as one well.
@@ -358,10 +359,10 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 | Choice | Default | Source | Changed where |
 |---|---|---|---|
 | A hub price stands for the value at the well | the latest complete month's mean: WTI Cushing, Henry Hub | EIA daily spot prices | the price box; a file's price columns |
-| One Mcf is priced as one MMBtu | 1 to 1 | a choice of session 40 | the price box |
+| One Mcf is priced as 1.034 MMBtu | 1,034 Btu a cubic foot, 2024 | EIA, Heat Content of Natural Gas Consumed, U.S., Electric Power, 2024 (`site/data/forecast/gas.json`) | the price box |
 | Texas oil's floor of 4.6 cents a barrel; none for condensate | the greater of the two for oil | Tax Code Sec. 202.052(a); Sec. 201.055(b) | not a setting |
 | One reduced rate a well and month; the oil credit stacks | none ticked | the Comptroller's pages | the list of rules |
-| A low-producing credit follows the certified price (2005 dollars) | the latest period held, August 2026 | the Comptroller's certified prices; Secs. 201.059(b), 202.058(c) | the report period list |
+| A low-producing credit follows the certified price (2005 dollars) | the latest period held, August 2026 | the Comptroller's certified prices; Secs. 201.059(b), 202.058(c) | the report period list, which the price box follows unless a price was typed |
 | High-cost gas by cost ratio; the 50 percent cap not tracked | ratio 1.0, so 3.75 percent | Sec. 201.057(c) | the ratio box; `hcg_cost_ratio` |
 | Louisiana oil by completion date | before July 1, 2025: 12.5 percent | La. R.S. 47:633 | the completion list; `completion_date` |
 | Louisiana gas by volume at the year's rate | 15.14 cents per Mcf, fiscal 2027 | RIB No. 26-013, RIB No. 26-014 | not a setting |
@@ -388,5 +389,7 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 | Texas natural gas production tax | USD 2,749,852,795 (2025); 3,531,268,715 (2026): 7.5 percent of EIA's marketed production at Henry Hub | USD 2,479,282,624; 2,434,406,070 | Texas Comptroller, the same workbook; EIA, Texas Natural Gas Marketed Production (released 30 October 2026) | 11 and 45 percent above. Not measured here: Henry Hub is not the price at a Texas well, high-cost gas and the low-producing credit, marketing costs; theirs also holds the condensate tax |
 | New Mexico's rates | TRD's table | none to stand against | TRD's page states no rate in words; the table is the only source read | said so |
 | Louisiana collections, New Mexico collections | not computed | not read | | no published production and collections were set side by side for these two states in this session |
+
+**The gas line since 29 November 2026.** The lines above are those of 16 November, with one Mcf priced as one MMBtu; at 1.034 MMBtu per Mcf (chain 795) the two gas figures are 3.4 percent higher: USD 2,843,347,790 (2025) and 3,651,331,851 (2026), 15 and 50 percent above the Comptroller's. `crosscheck.py` computes them so; `crosscheck.json` is the run of 16 November until it is run again.
 
 **What the collections lines say.** The base rule on a hub or first purchase price gives a ceiling, not a forecast of what a state collects: 22 to 25 percent above for Texas oil in two fiscal years. A reader estimating a state's revenue from this tool should expect that gap.

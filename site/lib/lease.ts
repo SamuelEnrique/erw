@@ -27,7 +27,7 @@ export const COLUMN_HELP: Record<(typeof COLUMNS)[number], string> = {
   gas_mcf: "gas produced in the month, Mcf",
   condensate_bbl: "condensate produced in the month, barrels (TX, LA)",
   oil_price: "USD per bbl; blank: the month's WTI Cushing mean from the warehouse",
-  gas_price: "USD per Mcf; blank: the month's Henry Hub mean (USD per MMBtu, applied per Mcf)",
+  gas_price: "USD per Mcf; blank: the month's Henry Hub mean (USD per MMBtu, times 1.034 MMBtu per Mcf)",
   condensate_price: "USD per bbl; blank: the month's WTI Cushing mean",
   completion_date: "YYYY-MM-DD; Louisiana's oil rate, and the windows of the horizontal, deep and high-cost gas rules",
   depth_ft: "true vertical depth, feet (Louisiana deep wells)",

@@ -30,7 +30,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`region_weather_hourly`](#region_weather_hourly): One EIA region's population-weighted mean temperature in one hour, written only for an hour every one of its stations holds.
 - [`resource_layer_features`](#resource_layer_features): One grid cell, site or area of one layer of the natural resource map (wind, solar, geothermal, hydropower, biomass, oil and gas basins and plays, coal fields), with its value.
 - [`scarcity_hours_by_grid`](#scarcity_hours_by_grid): One grid's (ERCOT's or CAISO's) value of one scarcity measure in one hour: the USD 1,000 price counts and the grid's own scarcity signal.
-- [`shoulder_hours_monthly`](#shoulder_hours_monthly): One grid's (ERCOT's or CAISO's) value of one shoulder-hours measure: for a local month's average day (P1M), one of a year's ten worst days (P1D), or a year (P1Y).
+- [`shoulder_hours_monthly`](#shoulder_hours_monthly): One grid's (ERCOT's or CAISO's) value of one shoulder-hours measure: for a local month's average day (P1M), one of a year's ten days with the most energy above the day's mean (P1D), or a year (P1Y).
 - [`state_generation_mix_monthly`](#state_generation_mix_monthly): One state's (or the nation's) net generation from one group of energy sources in one month.
 - [`state_large_load_laws`](#state_large_load_laws): One US state law or bill of the 2025 and 2026 sessions that sets terms for large loads (data centers and others) or tells the utilities or the commission to set them.
 - [`subregion_demand_growth`](#subregion_demand_growth): One EIA-930 sub-region's value of one demand measure (peak, average, energy, hours, growth) for one UTC calendar year.
@@ -2072,7 +2072,7 @@ Variables (4):
 
 ### `shoulder_hours_monthly`
 
-One grid's (ERCOT's or CAISO's) value of one shoulder-hours measure: for a local month's average day (P1M), one of a year's ten worst days (P1D), or a year (P1Y).
+One grid's (ERCOT's or CAISO's) value of one shoulder-hours measure: for a local month's average day (P1M), one of a year's ten days with the most energy above the day's mean (P1D), or a year (P1Y).
 
 Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-11-20: 27489.
 
@@ -2223,22 +2223,22 @@ Variables (192):
 | `avg_wind_mw_h22` | The month's average day: mean wind output in local hour 22 over the complete days | MW | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `avg_wind_mw_h23` | The month's average day: mean wind output in local hour 23 over the complete days | MW | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `curtailed_mwh_per_day` | CAISO: the month's curtailed solar plus curtailed wind over the days of the month held | MWh | 97 | 2019-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `day_battery_discharge_mwh` | Worst day: the batteries' output in the shoulder's hours, discharging only | MWh | 49 | 2024-11-13T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_battery_hours` | Worst day: that discharge over the fleet's MW (hours at rated power) | hour | 43 | 2024-11-13T00:00:00Z | 2026-09-26T00:00:00Z |
-| `day_battery_peak_mw` | Worst day: the batteries' highest output in the shoulder's hours | MW | 49 | 2024-11-13T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_evening_peak_mw` | Worst day: net load's highest hour from the shoulder's start to midnight | MW | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_fleet_mw` | Worst day: the month's battery fleet, MW | MW | 164 | 2019-01-01T00:00:00Z | 2026-09-26T00:00:00Z |
-| `day_net_load_mean_mw` | Worst day: net load's mean over the day | MW | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder2_end_hour` | Worst day: the second measure's last hour | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder2_hours` | Worst day: the second measure's length | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder2_hours_needed` | Worst day: the second measure's energy over the month's fleet MW | hour | 164 | 2019-01-01T00:00:00Z | 2026-09-26T00:00:00Z |
-| `day_shoulder2_mwh_above_midpoint` | Worst day: the second measure's energy above the midpoint | MWh | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder2_start_hour` | Worst day: the second measure's first hour | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder_hours` | Worst day: the shoulder's length | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder_hours_needed` | Worst day: its shoulder energy above the mean over the month's fleet MW | hour | 164 | 2019-01-01T00:00:00Z | 2026-09-26T00:00:00Z |
-| `day_shoulder_mwh_above_mean` | Worst day: the shoulder's energy above the day's own mean | MWh | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder_runs_to_midnight` | Worst day: 1 when the shoulder runs to midnight, else 0 | count | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
-| `day_shoulder_start_hour` | Worst day: the shoulder's first hour | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_battery_discharge_mwh` | Ranked day: the batteries' output in the shoulder's hours, discharging only | MWh | 49 | 2024-11-13T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_battery_hours` | Ranked day: that discharge over the fleet's MW (hours at rated power) | hour | 43 | 2024-11-13T00:00:00Z | 2026-09-26T00:00:00Z |
+| `day_battery_peak_mw` | Ranked day: the batteries' highest output in the shoulder's hours | MW | 49 | 2024-11-13T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_evening_peak_mw` | Ranked day: net load's highest hour from the shoulder's start to midnight | MW | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_fleet_mw` | Ranked day: the month's battery fleet, MW | MW | 164 | 2019-01-01T00:00:00Z | 2026-09-26T00:00:00Z |
+| `day_net_load_mean_mw` | Ranked day: net load's mean over the day | MW | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder2_end_hour` | Ranked day: the second measure's last hour | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder2_hours` | Ranked day: the second measure's length | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder2_hours_needed` | Ranked day: the second measure's energy over the month's fleet MW | hour | 164 | 2019-01-01T00:00:00Z | 2026-09-26T00:00:00Z |
+| `day_shoulder2_mwh_above_midpoint` | Ranked day: the second measure's energy above the midpoint | MWh | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder2_start_hour` | Ranked day: the second measure's first hour | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder_hours` | Ranked day: the shoulder's length | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder_hours_needed` | Ranked day: its shoulder energy above the mean over the month's fleet MW | hour | 164 | 2019-01-01T00:00:00Z | 2026-09-26T00:00:00Z |
+| `day_shoulder_mwh_above_mean` | Ranked day: the shoulder's energy above the day's own mean | MWh | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder_runs_to_midnight` | Ranked day: 1 when the shoulder runs to midnight, else 0 | count | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `day_shoulder_start_hour` | Ranked day: the shoulder's first hour | hour | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
 | `days_held` | The month's complete days (every hour of demand, solar and wind held) | count | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `days_in_month` | The days of the month | count | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `evening_peak_hour` | The average day's evening peak: net load's highest hour from the shoulder's start to midnight, local hour | hour | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
@@ -2265,7 +2265,7 @@ Variables (192):
 | `shoulder_mwh_above_mean` | The shoulder's energy: net load less its daily mean, summed over the shoulder's hours in which net load is above the mean | MWh | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `shoulder_runs_to_midnight` | 1 when net load stays above its mean to midnight and the shoulder ends there, else 0 | count | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `shoulder_start_hour` | The evening shoulder's start: the first hour after solar's highest hour in which solar is below half of that value | hour | 192 | 2019-01-01T00:00:00Z | 2026-10-01T00:00:00Z |
-| `worst_rank` | The day's rank among the year's ten complete days with the most shoulder energy above the day's own mean (1 the worst) | count | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
+| `worst_rank` | The day's rank among the year's ten complete days with the most shoulder energy above the day's own mean (1 the most) | count | 170 | 2019-01-01T00:00:00Z | 2026-10-17T00:00:00Z |
 | `year_days_ranked` | Year: complete days of 24 local hours with a shoulder of at least one hour, the days that could be ranked | count | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `year_end_fleet_hours` | Year, at its last month held that has a fleet: the battery fleet's average duration: its MWh over its MW | hour | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `year_end_fleet_mw` | Year, at its last month held that has a fleet: the grid's operating battery fleet, power (EIA-860M, storage_buildout_monthly) | MW | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
@@ -2285,15 +2285,15 @@ Variables (192):
 | `year_mean_shoulder_runs_to_midnight` | Year, mean over its months held: 1 when net load stays above its mean to midnight and the shoulder ends there, else 0 | ratio | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `year_mean_shoulder_start_hour` | Year, mean over its months held: the evening shoulder's start: the first hour after solar's highest hour in which solar is below half of that value | hour | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `year_months_held` | Year: months held | count | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
-| `year_worst10_days` | Year: worst days ranked (up to ten) | count | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
-| `year_worst10_days_with_battery` | Year: of the ten worst days, those whose every hour holds a battery output | count | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
-| `year_worst10_max_shoulder_hours_needed` | Year: the largest shoulder hours needed among the ten worst days | hour | 15 | 2019-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `year_worst10_mean_battery_hours` | Year: mean over the ten worst days of the hours the batteries ran at rated power in the shoulder | hour | 2 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `year_worst10_mean_shoulder2_hours` | Year: mean length of the second measure over the ten worst days | hour | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
-| `year_worst10_mean_shoulder2_hours_needed` | Year: mean hours needed by the second measure over the ten worst days | hour | 15 | 2019-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `year_worst10_mean_shoulder_hours` | Year: mean shoulder length over the ten worst days | hour | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
-| `year_worst10_mean_shoulder_hours_needed` | Year: mean shoulder hours needed over the ten worst days | hour | 15 | 2019-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
-| `year_worst10_mean_shoulder_mwh_above_mean` | Year: mean shoulder energy above the day's mean over the ten worst days | MWh | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
+| `year_worst10_days` | Year: days ranked by energy above the day's mean (up to ten) | count | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
+| `year_worst10_days_with_battery` | Year: of the ten days with the most energy above the day's mean, those whose every hour holds a battery output | count | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
+| `year_worst10_max_shoulder_hours_needed` | Year: the largest shoulder hours needed among the ten days with the most energy above the day's mean | hour | 15 | 2019-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `year_worst10_mean_battery_hours` | Year: mean over the ten days with the most energy above the day's mean of the hours the batteries ran at rated power in the shoulder | hour | 2 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `year_worst10_mean_shoulder2_hours` | Year: mean length of the second measure over the ten days with the most energy above the day's mean | hour | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
+| `year_worst10_mean_shoulder2_hours_needed` | Year: mean hours needed by the second measure over the ten days with the most energy above the day's mean | hour | 15 | 2019-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `year_worst10_mean_shoulder_hours` | Year: mean shoulder length over the ten days with the most energy above the day's mean | hour | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
+| `year_worst10_mean_shoulder_hours_needed` | Year: mean shoulder hours needed over the ten days with the most energy above the day's mean | hour | 15 | 2019-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `year_worst10_mean_shoulder_mwh_above_mean` | Year: mean shoulder energy above the day's mean over the ten days with the most energy above the day's mean | MWh | 17 | 2019-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 
 ### `state_generation_mix_monthly`
 

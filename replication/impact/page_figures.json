@@ -379,6 +379,38 @@
   {
    "case": "default",
    "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 72.32606653157563,
+   "shown": "72.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "default",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 72.32606653157563,
+   "shown": "72.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "default",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "default",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "default",
+   "scenario": "a",
    "figure": "c:earnings:total",
    "page": 41045772.33587822,
    "shown": "USD 41 million",
@@ -454,6 +486,38 @@
    "figure": "sum:sales",
    "page": 19915038.036312,
    "shown": "USD 19.9 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "default",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 15179144.844750002,
+   "shown": "USD 15.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "default",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 15179144.844750002,
+   "shown": "USD 15.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "default",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 4735893.191561997,
+   "shown": "USD 4.7 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "default",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 4735893.191561997,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -1763,9 +1827,9 @@
   {
    "case": "default",
    "scenario": "a",
-   "figure": "states:taxes:12:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:12:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -1796,9 +1860,9 @@
    "case": "default",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "default",
@@ -3027,9 +3091,9 @@
   {
    "case": "default",
    "scenario": "b",
-   "figure": "states:taxes:12:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:12:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -3060,9 +3124,9 @@
    "case": "default",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "default",
@@ -3110,6 +3174,38 @@
    "figure": "o:jobs:total",
    "page": 37.083,
    "shown": "37.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 92.6678858120452,
+   "shown": "92.7",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 81.28761913337297,
+   "shown": "81.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 10.335924,
+   "shown": "10.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
    "tolerance": 0.05
   },
   {
@@ -3220,6 +3316,38 @@
    "case": "project_62437-land_based_wind",
    "scenario": "b",
    "figure": "sum:sales",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_62437-land_based_wind",
+   "scenario": "b",
+   "figure": "split:local",
    "page": 0,
    "shown": "USD 0",
    "tolerance": 0.5
@@ -4867,9 +4995,9 @@
   {
    "case": "project_62437-land_based_wind",
    "scenario": "a",
-   "figure": "states:taxes:12:ny",
-   "page": 4753659.394135339,
-   "shown": "USD 4.8 million",
+   "figure": "states:taxes:12:ak",
+   "page": 5328882.142732512,
+   "shown": "USD 5.3 million",
    "tolerance": 50000
   },
   {
@@ -4900,9 +5028,9 @@
    "case": "project_62437-land_based_wind",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_62437-land_based_wind",
@@ -6499,9 +6627,9 @@
   {
    "case": "project_62437-land_based_wind",
    "scenario": "b",
-   "figure": "states:taxes:12:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:12:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -6532,9 +6660,9 @@
    "case": "project_62437-land_based_wind",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_62437-land_based_wind",
@@ -6582,6 +6710,38 @@
    "figure": "o:jobs:total",
    "page": 33.574,
    "shown": "33.6",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 197.91302897691858,
+   "shown": "198",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 78.53691626068198,
+   "shown": "78.5",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 22.847832,
+   "shown": "22.8",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
    "tolerance": 0.05
   },
   {
@@ -6694,6 +6854,38 @@
    "figure": "sum:sales",
    "page": 13601859.2057964,
    "shown": "USD 13.6 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 25437243.1900608,
+   "shown": "USD 25.4 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 10094144.123040002,
+   "shown": "USD 10.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 8839442.008546129,
+   "shown": "USD 8.8 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_64847-land_based_wind",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 3507715.0827563982,
+   "shown": "USD 3.5 million",
    "tolerance": 50000
   },
   {
@@ -8355,9 +8547,9 @@
   {
    "case": "project_64847-land_based_wind",
    "scenario": "a",
-   "figure": "states:taxes:12:ny",
-   "page": 10508089.187036011,
-   "shown": "USD 10.5 million",
+   "figure": "states:taxes:12:ak",
+   "page": 11779634.210250817,
+   "shown": "USD 11.8 million",
    "tolerance": 50000
   },
   {
@@ -8388,9 +8580,9 @@
    "case": "project_64847-land_based_wind",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_64847-land_based_wind",
@@ -10003,9 +10195,9 @@
   {
    "case": "project_64847-land_based_wind",
    "scenario": "b",
-   "figure": "states:taxes:12:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:12:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -10036,9 +10228,9 @@
    "case": "project_64847-land_based_wind",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_64847-land_based_wind",
@@ -10086,6 +10278,38 @@
    "figure": "o:jobs:total",
    "page": 36.6978,
    "shown": "36.7",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 97.84171454823361,
+   "shown": "97.8",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 77.65215440336,
+   "shown": "77.7",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 11.423916,
+   "shown": "11.4",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
    "tolerance": 0.05
   },
   {
@@ -10164,6 +10388,38 @@
    "case": "project_64835-land_based_wind",
    "scenario": "b",
    "figure": "sum:sales",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_64835-land_based_wind",
+   "scenario": "b",
+   "figure": "split:local",
    "page": 0,
    "shown": "USD 0",
    "tolerance": 0.5
@@ -11491,9 +11747,9 @@
   {
    "case": "project_64835-land_based_wind",
    "scenario": "a",
-   "figure": "states:taxes:11:ny",
-   "page": 5254044.593518006,
-   "shown": "USD 5.3 million",
+   "figure": "states:taxes:11:ak",
+   "page": 5889817.105125409,
+   "shown": "USD 5.9 million",
    "tolerance": 50000
   },
   {
@@ -11524,9 +11780,9 @@
    "case": "project_64835-land_based_wind",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_64835-land_based_wind",
@@ -12771,9 +13027,9 @@
   {
    "case": "project_64835-land_based_wind",
    "scenario": "b",
-   "figure": "states:taxes:11:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:11:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -12804,9 +13060,9 @@
    "case": "project_64835-land_based_wind",
    "scenario": "b",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_64835-land_based_wind",
@@ -12854,6 +13110,38 @@
    "figure": "o:jobs:total",
    "page": 54.277665,
    "shown": "54.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 917.9079583186959,
+   "shown": "918",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 458.95397915934797,
+   "shown": "459",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 72.00726,
+   "shown": "72",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 36.00363,
+   "shown": "36",
    "tolerance": 0.05
   },
   {
@@ -12935,6 +13223,38 @@
    "page": 8766605.820811497,
    "shown": "USD 8.8 million",
    "tolerance": 50000
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 16105029.757469997,
+   "shown": "USD 16.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 8052514.878734998,
+   "shown": "USD 8.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 1428181.8841529973,
+   "shown": "USD 1.4 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68076-utility_pv",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 714090.9420764986,
+   "shown": "USD 714,091",
+   "tolerance": 0.5
   },
   {
    "case": "project_68076-utility_pv",
@@ -14532,9 +14852,9 @@
    "case": "project_68076-utility_pv",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68076-utility_pv",
@@ -16052,9 +16372,9 @@
    "case": "project_68076-utility_pv",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68076-utility_pv",
@@ -16102,6 +16422,38 @@
    "figure": "o:jobs:total",
    "page": 60.261265349999995,
    "shown": "60.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 347.83178790107706,
+   "shown": "348",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 527.0178604561773,
+   "shown": "527",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 24.2138813202,
+   "shown": "24.2",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 36.68769896999999,
+   "shown": "36.7",
    "tolerance": 0.05
   },
   {
@@ -16214,6 +16566,38 @@
    "figure": "sum:sales",
    "page": 9280063.254062248,
    "shown": "USD 9.3 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 4210202.1833486995,
+   "shown": "USD 4.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 6379094.217195,
+   "shown": "USD 6.4 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 1914639.5643323846,
+   "shown": "USD 1.9 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69981-utility_pv",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 2900969.036867249,
+   "shown": "USD 2.9 million",
    "tolerance": 50000
   },
   {
@@ -18292,9 +18676,9 @@
    "case": "project_69981-utility_pv",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_69981-utility_pv",
@@ -20324,9 +20708,9 @@
    "case": "project_69981-utility_pv",
    "scenario": "b",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_69981-utility_pv",
@@ -20374,6 +20758,38 @@
    "figure": "o:jobs:total",
    "page": 59.07130475999999,
    "shown": "59.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 2401.005438490202,
+   "shown": "2,401",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 465.91308638231607,
+   "shown": "466",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 186.83747754619998,
+   "shown": "187",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 36.255655409999996,
+   "shown": "36.3",
    "tolerance": 0.05
   },
   {
@@ -20454,6 +20870,38 @@
    "figure": "sum:sales",
    "page": 12005505.890234997,
    "shown": "USD 12 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 47155772.62780311,
+   "shown": "USD 47.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 9150538.02609375,
+   "shown": "USD 9.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 14712601.059874564,
+   "shown": "USD 14.7 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68305-utility_pv",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 2854967.864141248,
+   "shown": "USD 2.9 million",
    "tolerance": 50000
   },
   {
@@ -22044,9 +22492,9 @@
    "case": "project_68305-utility_pv",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68305-utility_pv",
@@ -23556,9 +24004,9 @@
    "case": "project_68305-utility_pv",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68305-utility_pv",
@@ -23607,6 +24055,38 @@
    "page": 197.430435,
    "shown": "197",
    "tolerance": 0.5
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 747.2558250759205,
+   "shown": "747",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 634.5210362409373,
+   "shown": "635",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 73.18636,
+   "shown": "73.2",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 62.145095999999995,
+   "shown": "62.1",
+   "tolerance": 0.05
   },
   {
    "case": "project_69566-natural_gas",
@@ -23686,6 +24166,38 @@
    "figure": "sum:sales",
    "page": 51786918.91425695,
    "shown": "USD 51.8 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 46484645.421550006,
+   "shown": "USD 46.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 39471736.97733,
+   "shown": "USD 39.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 14503209.371523596,
+   "shown": "USD 14.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_69566-natural_gas",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 12315181.936926953,
+   "shown": "USD 12.3 million",
    "tolerance": 50000
   },
   {
@@ -25411,9 +25923,9 @@
   {
    "case": "project_69566-natural_gas",
    "scenario": "a",
-   "figure": "states:taxes:12:ny",
-   "page": 27733587.968613524,
-   "shown": "USD 27.7 million",
+   "figure": "states:taxes:12:oh",
+   "page": 31947976.260740735,
+   "shown": "USD 31.9 million",
    "tolerance": 50000
   },
   {
@@ -25444,9 +25956,9 @@
    "case": "project_69566-natural_gas",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_69566-natural_gas",
@@ -27091,9 +27603,9 @@
   {
    "case": "project_69566-natural_gas",
    "scenario": "b",
-   "figure": "states:taxes:12:ny",
-   "page": 23549558.78026906,
-   "shown": "USD 23.5 million",
+   "figure": "states:taxes:12:oh",
+   "page": 27128143.163964618,
+   "shown": "USD 27.1 million",
    "tolerance": 50000
   },
   {
@@ -27124,9 +27636,9 @@
    "case": "project_69566-natural_gas",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_69566-natural_gas",
@@ -27175,6 +27687,38 @@
    "page": 184.09294500000001,
    "shown": "184",
    "tolerance": 0.5
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 907.96139683275,
+   "shown": "908",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 713.8719940495861,
+   "shown": "714",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 79.0412688,
+   "shown": "79",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 62.145095999999995,
+   "shown": "62.1",
+   "tolerance": 0.05
   },
   {
    "case": "project_68214-natural_gas",
@@ -27254,6 +27798,38 @@
    "figure": "sum:sales",
    "page": 68257060.40364714,
    "shown": "USD 68.3 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 42850429.528570205,
+   "shown": "USD 42.9 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 33690553.012659006,
+   "shown": "USD 33.7 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 43964540.69631304,
+   "shown": "USD 44 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "project_68214-natural_gas",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 34566507.390988134,
+   "shown": "USD 34.6 million",
    "tolerance": 50000
   },
   {
@@ -28979,9 +29555,9 @@
   {
    "case": "project_68214-natural_gas",
    "scenario": "a",
-   "figure": "states:taxes:11:ny",
-   "page": 29952275.006102584,
-   "shown": "USD 30 million",
+   "figure": "states:taxes:11:oh",
+   "page": 34503814.36159998,
+   "shown": "USD 34.5 million",
    "tolerance": 50000
   },
   {
@@ -29012,9 +29588,9 @@
    "case": "project_68214-natural_gas",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68214-natural_gas",
@@ -30659,9 +31235,9 @@
   {
    "case": "project_68214-natural_gas",
    "scenario": "b",
-   "figure": "states:taxes:11:ny",
-   "page": 23549558.78026906,
-   "shown": "USD 23.5 million",
+   "figure": "states:taxes:11:oh",
+   "page": 27128143.163964618,
+   "shown": "USD 27.1 million",
    "tolerance": 50000
   },
   {
@@ -30692,9 +31268,9 @@
    "case": "project_68214-natural_gas",
    "scenario": "b",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68214-natural_gas",
@@ -30742,6 +31318,38 @@
    "figure": "o:jobs:total",
    "page": 61.0076,
    "shown": "61",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 521.6313971072709,
+   "shown": "522",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 303.2740680856226,
+   "shown": "303",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 55.262826000000004,
+   "shown": "55.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 32.12955,
+   "shown": "32.1",
    "tolerance": 0.05
   },
   {
@@ -31915,6 +32523,38 @@
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
+   "figure": "cell:salesst",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "b",
+   "figure": "cell:salesst",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "a",
+   "figure": "cell:saleslo",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "b",
+   "figure": "cell:saleslo",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_68068-geothermal",
+   "scenario": "a",
    "figure": "cell:sev",
    "page": null,
    "shown": "none (a wind, solar or geothermal plant burns no gas)",
@@ -32411,17 +33051,17 @@
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
-   "figure": "states:taxes:3:wa",
-   "page": 43337543.00472184,
-   "shown": "USD 43.3 million",
+   "figure": "states:taxes:3:ga",
+   "page": 33404502.819252614,
+   "shown": "USD 33.4 million",
    "tolerance": 50000
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
-   "figure": "states:taxes:4:ga",
-   "page": 33404502.819252614,
-   "shown": "USD 33.4 million",
+   "figure": "states:taxes:4:wa",
+   "page": 26632420.175837114,
+   "shown": "USD 26.6 million",
    "tolerance": 50000
   },
   {
@@ -32484,41 +33124,41 @@
    "case": "project_68068-geothermal",
    "scenario": "a",
    "figure": "states:taxes:12:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
    "figure": "states:taxes:13:tn",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
    "figure": "states:taxes:14:sd",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
    "figure": "states:taxes:15:ak",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "a",
    "figure": "states:taxes:16:wy",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
@@ -34027,17 +34667,17 @@
   {
    "case": "project_68068-geothermal",
    "scenario": "b",
-   "figure": "states:taxes:3:wa",
-   "page": 25196245.93297781,
-   "shown": "USD 25.2 million",
+   "figure": "states:taxes:3:ga",
+   "page": 19421222.569332916,
+   "shown": "USD 19.4 million",
    "tolerance": 50000
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "b",
-   "figure": "states:taxes:4:ga",
-   "page": 19421222.569332916,
-   "shown": "USD 19.4 million",
+   "figure": "states:taxes:4:wa",
+   "page": 15483965.21850995,
+   "shown": "USD 15.5 million",
    "tolerance": 50000
   },
   {
@@ -34100,41 +34740,41 @@
    "case": "project_68068-geothermal",
    "scenario": "b",
    "figure": "states:taxes:12:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "b",
    "figure": "states:taxes:13:tn",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "b",
    "figure": "states:taxes:14:sd",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "b",
    "figure": "states:taxes:15:ak",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
    "scenario": "b",
    "figure": "states:taxes:16:wy",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_68068-geothermal",
@@ -34182,6 +34822,38 @@
    "figure": "o:jobs:total",
    "page": 44.506499999999996,
    "shown": "44.5",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 176.75592016792953,
+   "shown": "177",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 333.50173616590484,
+   "shown": "334",
+   "tolerance": 0.5
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 17.028661500000002,
+   "shown": "17",
+   "tolerance": 0.05
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 32.12955,
+   "shown": "32.1",
    "tolerance": 0.05
   },
   {
@@ -34260,22 +34932,6 @@
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "sum:income",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
-  },
-  {
-   "case": "project_66618-geothermal",
-   "scenario": "a",
-   "figure": "pv:taxes",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
-  },
-  {
-   "case": "project_66618-geothermal",
-   "scenario": "b",
-   "figure": "pv:taxes",
    "page": 0,
    "shown": "USD 0",
    "tolerance": 0.5
@@ -35355,6 +36011,38 @@
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
+   "figure": "cell:salesst",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "b",
+   "figure": "cell:salesst",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "a",
+   "figure": "cell:saleslo",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "b",
+   "figure": "cell:saleslo",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "a",
    "figure": "cell:sev",
    "page": null,
    "shown": "none (a wind, solar or geothermal plant burns no gas)",
@@ -35366,6 +36054,22 @@
    "figure": "cell:sev",
    "page": null,
    "shown": "none (a wind, solar or geothermal plant burns no gas)",
+   "tolerance": null
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "a",
+   "figure": "cell:pvtax",
+   "page": null,
+   "shown": "not held (not held: every tax of this case is either not held or a true zero, so no sum is given)",
+   "tolerance": null
+  },
+  {
+   "case": "project_66618-geothermal",
+   "scenario": "b",
+   "figure": "cell:pvtax",
+   "page": null,
+   "shown": "not held (not held: every tax of this case is either not held or a true zero, so no sum is given)",
    "tolerance": null
   },
   {
@@ -35859,17 +36563,17 @@
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
-   "figure": "states:taxes:3:wa",
-   "page": 13354010.344478246,
-   "shown": "USD 13.4 million",
+   "figure": "states:taxes:3:ga",
+   "page": 10293247.961746447,
+   "shown": "USD 10.3 million",
    "tolerance": 50000
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
-   "figure": "states:taxes:4:ga",
-   "page": 10293247.961746447,
-   "shown": "USD 10.3 million",
+   "figure": "states:taxes:4:wa",
+   "page": 8206501.565810276,
+   "shown": "USD 8.2 million",
    "tolerance": 50000
   },
   {
@@ -35924,49 +36628,49 @@
    "case": "project_66618-geothermal",
    "scenario": "a",
    "figure": "states:taxes:11:nv",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
    "figure": "states:taxes:12:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
    "figure": "states:taxes:13:tn",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
    "figure": "states:taxes:14:sd",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
    "figure": "states:taxes:15:ak",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "a",
    "figure": "states:taxes:16:wy",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
@@ -37483,17 +38187,17 @@
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
-   "figure": "states:taxes:3:wa",
-   "page": 25196245.93297781,
-   "shown": "USD 25.2 million",
+   "figure": "states:taxes:3:ga",
+   "page": 19421222.569332916,
+   "shown": "USD 19.4 million",
    "tolerance": 50000
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
-   "figure": "states:taxes:4:ga",
-   "page": 19421222.569332916,
-   "shown": "USD 19.4 million",
+   "figure": "states:taxes:4:wa",
+   "page": 15483965.21850995,
+   "shown": "USD 15.5 million",
    "tolerance": 50000
   },
   {
@@ -37548,49 +38252,49 @@
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "states:taxes:11:nv",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "states:taxes:12:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "states:taxes:13:tn",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "states:taxes:14:sd",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "states:taxes:15:ak",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
    "scenario": "b",
    "figure": "states:taxes:16:wy",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "project_66618-geothermal",
@@ -37638,6 +38342,38 @@
    "figure": "o:jobs:total",
    "page": 60.261265349999995,
    "shown": "60.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 531.6963760119073,
+   "shown": "532",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 527.0178604561773,
+   "shown": "527",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 31.037898570000003,
+   "shown": "31",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 36.68769896999999,
+   "shown": "36.7",
    "tolerance": 0.05
   },
   {
@@ -37750,6 +38486,38 @@
    "figure": "sum:sales",
    "page": 9280063.254062248,
    "shown": "USD 9.3 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 6379094.217195,
+   "shown": "USD 6.4 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mn_sd_pv",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 2900969.036867249,
+   "shown": "USD 2.9 million",
    "tolerance": 50000
   },
   {
@@ -39860,9 +40628,9 @@
    "case": "address_mn_sd_pv",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_mn_sd_pv",
@@ -41892,9 +42660,9 @@
    "case": "address_mn_sd_pv",
    "scenario": "b",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_mn_sd_pv",
@@ -41942,6 +42710,38 @@
    "figure": "o:jobs:total",
    "page": 55.470699999999994,
    "shown": "55.5",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 634.5210362409373,
+   "shown": "635",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 354.63878619121175,
+   "shown": "355",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 62.145095999999995,
+   "shown": "62.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 32.12955,
+   "shown": "32.1",
    "tolerance": 0.05
   },
   {
@@ -42030,6 +42830,22 @@
    "figure": "sum:sales",
    "page": 51786918.91425695,
    "shown": "USD 51.8 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 39471736.97733,
+   "shown": "USD 39.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 12315181.936926953,
+   "shown": "USD 12.3 million",
    "tolerance": 50000
   },
   {
@@ -43459,6 +44275,22 @@
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
+   "figure": "cell:salesst",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "b",
+   "figure": "cell:saleslo",
+   "page": null,
+   "shown": "not held (no taxable share held for this technology)",
+   "tolerance": null
+  },
+  {
+   "case": "address_tx_gas_ca_geo",
+   "scenario": "b",
    "figure": "cell:sev",
    "page": null,
    "shown": "none (a wind, solar or geothermal plant burns no gas)",
@@ -44004,8 +44836,8 @@
    "case": "address_tx_gas_ca_geo",
    "scenario": "a",
    "figure": "states:taxes:4:nm",
-   "page": 138403663.2204984,
-   "shown": "USD 138.4 million",
+   "page": 146867663.188345,
+   "shown": "USD 146.9 million",
    "tolerance": 50000
   },
   {
@@ -44059,9 +44891,9 @@
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "a",
-   "figure": "states:taxes:11:ny",
-   "page": 23549558.78026906,
-   "shown": "USD 23.5 million",
+   "figure": "states:taxes:11:oh",
+   "page": 27128143.163964618,
+   "shown": "USD 27.1 million",
    "tolerance": 50000
   },
   {
@@ -44092,9 +44924,9 @@
    "case": "address_tx_gas_ca_geo",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_tx_gas_ca_geo",
@@ -46235,17 +47067,17 @@
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
-   "figure": "states:taxes:3:wa",
-   "page": 25196245.93297781,
-   "shown": "USD 25.2 million",
+   "figure": "states:taxes:3:ga",
+   "page": 19421222.569332916,
+   "shown": "USD 19.4 million",
    "tolerance": 50000
   },
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
-   "figure": "states:taxes:4:ga",
-   "page": 19421222.569332916,
-   "shown": "USD 19.4 million",
+   "figure": "states:taxes:4:wa",
+   "page": 15483965.21850995,
+   "shown": "USD 15.5 million",
    "tolerance": 50000
   },
   {
@@ -46300,41 +47132,41 @@
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
    "figure": "states:taxes:11:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
    "figure": "states:taxes:12:tn",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
    "figure": "states:taxes:13:sd",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
    "figure": "states:taxes:14:ak",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_tx_gas_ca_geo",
    "scenario": "b",
    "figure": "states:taxes:15:wy",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_tx_gas_ca_geo",
@@ -46382,6 +47214,38 @@
    "figure": "o:jobs:total",
    "page": 33.4702,
    "shown": "33.5",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 77.65215440336,
+   "shown": "77.7",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 76.38114061295767,
+   "shown": "76.4",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
    "tolerance": 0.05
   },
   {
@@ -46494,6 +47358,38 @@
    "figure": "sum:sales",
    "page": 17614281.4947048,
    "shown": "USD 17.6 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 13879448.169180002,
+   "shown": "USD 13.9 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 3734833.3255247995,
+   "shown": "USD 3.7 million",
    "tolerance": 50000
   },
   {
@@ -48195,7 +49091,15 @@
   {
    "case": "address_ia_ne_wind",
    "scenario": "a",
-   "figure": "states:taxes:12:or",
+   "figure": "states:taxes:12:mt",
+   "page": 6052256.764239835,
+   "shown": "USD 6.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_ia_ne_wind",
+   "scenario": "a",
+   "figure": "states:taxes:13:or",
    "page": 5393000.044988861,
    "shown": "USD 5.4 million",
    "tolerance": 50000
@@ -48203,17 +49107,9 @@
   {
    "case": "address_ia_ne_wind",
    "scenario": "a",
-   "figure": "states:taxes:13:ak",
+   "figure": "states:taxes:14:ak",
    "page": 4674458.019940801,
    "shown": "USD 4.7 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "address_ia_ne_wind",
-   "scenario": "a",
-   "figure": "states:taxes:14:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
    "tolerance": 50000
   },
   {
@@ -48228,9 +49124,9 @@
    "case": "address_ia_ne_wind",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_ia_ne_wind",
@@ -49643,9 +50539,9 @@
   {
    "case": "address_ia_ne_wind",
    "scenario": "b",
-   "figure": "states:taxes:11:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:11:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -49676,9 +50572,9 @@
    "case": "address_ia_ne_wind",
    "scenario": "b",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_ia_ne_wind",
@@ -49726,6 +50622,38 @@
    "figure": "o:jobs:total",
    "page": 57.55728770999999,
    "shown": "57.6",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 557.145959905434,
+   "shown": "557",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 521.9295939393509,
+   "shown": "522",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 40.545626399999996,
+   "shown": "40.5",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 36.68769896999999,
+   "shown": "36.7",
    "tolerance": 0.05
   },
   {
@@ -49828,6 +50756,38 @@
    "case": "address_or_nd_pv",
    "scenario": "b",
    "figure": "sum:sales",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_or_nd_pv",
+   "scenario": "b",
+   "figure": "split:local",
    "page": 0,
    "shown": "USD 0",
    "tolerance": 0.5
@@ -51580,9 +52540,9 @@
    "case": "address_or_nd_pv",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_or_nd_pv",
@@ -53636,9 +54596,9 @@
    "case": "address_or_nd_pv",
    "scenario": "b",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_or_nd_pv",
@@ -53686,6 +54646,38 @@
    "figure": "o:jobs:total",
    "page": 60.638208735,
    "shown": "60.6",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 508.0398034184301,
+   "shown": "508",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 527.7564592830819,
+   "shown": "528",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 37.59609825,
+   "shown": "37.6",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 36.68769896999999,
+   "shown": "36.7",
    "tolerance": 0.05
   },
   {
@@ -53791,6 +54783,38 @@
    "page": 3298173.9677475193,
    "shown": "USD 3.3 million",
    "tolerance": 50000
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 3064651.8285074793,
+   "shown": "USD 3.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 3077611.789500018,
+   "shown": "USD 3.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "address_mi_vt_pv",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 220562.17824750114,
+   "shown": "USD 220,562",
+   "tolerance": 0.5
   },
   {
    "case": "address_mi_vt_pv",
@@ -55516,9 +56540,9 @@
    "case": "address_mi_vt_pv",
    "scenario": "a",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_mi_vt_pv",
@@ -57555,9 +58579,9 @@
   {
    "case": "address_mi_vt_pv",
    "scenario": "b",
-   "figure": "states:taxes:11:ny",
-   "page": 9390052.885176107,
-   "shown": "USD 9.4 million",
+   "figure": "states:taxes:11:mn",
+   "page": 10773038.282569036,
+   "shown": "USD 10.8 million",
    "tolerance": 50000
   },
   {
@@ -57638,6 +58662,38 @@
    "figure": "o:jobs:total",
    "page": 31.9128,
    "shown": "31.9",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 91.08206648129104,
+   "shown": "91.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 77.78535200398247,
+   "shown": "77.8",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
+   "tolerance": 0.05
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 9.0666,
+   "shown": "9.1",
    "tolerance": 0.05
   },
   {
@@ -57751,6 +58807,38 @@
    "page": 5627384.967286843,
    "shown": "USD 5.6 million",
    "tolerance": 50000
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 19329729.867000002,
+   "shown": "USD 19.3 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 5115804.51571531,
+   "shown": "USD 5.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 8443226.005905602,
+   "shown": "USD 8.4 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "address_il_wv_wind",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 511580.4515715325,
+   "shown": "USD 511,580",
+   "tolerance": 0.5
   },
   {
    "case": "address_il_wv_wind",
@@ -59395,17 +60483,17 @@
   {
    "case": "address_il_wv_wind",
    "scenario": "a",
-   "figure": "states:taxes:11:ak",
-   "page": 4674458.019940801,
-   "shown": "USD 4.7 million",
+   "figure": "states:taxes:11:or",
+   "page": 5393000.044988861,
+   "shown": "USD 5.4 million",
    "tolerance": 50000
   },
   {
    "case": "address_il_wv_wind",
    "scenario": "a",
-   "figure": "states:taxes:12:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:12:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -59428,9 +60516,9 @@
    "case": "address_il_wv_wind",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_il_wv_wind",
@@ -61035,9 +62123,9 @@
   {
    "case": "address_il_wv_wind",
    "scenario": "b",
-   "figure": "states:taxes:12:ny",
-   "page": 4169876.661522226,
-   "shown": "USD 4.2 million",
+   "figure": "states:taxes:12:ak",
+   "page": 4674458.019940801,
+   "shown": "USD 4.7 million",
    "tolerance": 50000
   },
   {
@@ -61068,9 +62156,9 @@
    "case": "address_il_wv_wind",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "address_il_wv_wind",
@@ -61119,6 +62207,38 @@
    "page": 335.9798,
    "shown": "336",
    "tolerance": 0.5
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 3786.4663336376457,
+   "shown": "3,786",
+   "tolerance": 0.5
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 3303.4875923235695,
+   "shown": "3,303",
+   "tolerance": 0.5
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 93.2724,
+   "shown": "93.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 93.2724,
+   "shown": "93.3",
+   "tolerance": 0.05
   },
   {
    "case": "coal_wy_tx",
@@ -61214,6 +62334,38 @@
    "figure": "sum:sales",
    "page": 94630492.36211999,
    "shown": "USD 94.6 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 50968420.45932,
+   "shown": "USD 51 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 72126899.66625,
+   "shown": "USD 72.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 17711526.109613694,
+   "shown": "USD 17.7 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 22503592.695869982,
+   "shown": "USD 22.5 million",
    "tolerance": 50000
   },
   {
@@ -62965,7 +64117,7 @@
    "scenario": "b",
    "figure": "cell:prop1",
    "page": null,
-   "shown": "not held (no rule held for this state and technology)",
+   "shown": "not held (the local levy is not given)",
    "tolerance": null
   },
   {
@@ -62973,7 +64125,7 @@
    "scenario": "b",
    "figure": "cell:propl",
    "page": null,
-   "shown": "not held (no rule held for this state and technology)",
+   "shown": "not held (the local levy is not given)",
    "tolerance": null
   },
   {
@@ -63467,17 +64619,17 @@
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:1:ny",
-   "page": 564977466.404868,
-   "shown": "USD 565 million",
+   "figure": "states:taxes:1:ca",
+   "page": 671120876.0725869,
+   "shown": "USD 671.1 million",
    "tolerance": 50000
   },
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:2:ca",
-   "page": 561302507.977625,
-   "shown": "USD 561.3 million",
+   "figure": "states:taxes:2:ny",
+   "page": 564977466.404868,
+   "shown": "USD 565 million",
    "tolerance": 50000
   },
   {
@@ -63515,7 +64667,15 @@
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:7:mn",
+   "figure": "states:taxes:7:wv",
+   "page": 458091737.944332,
+   "shown": "USD 458.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "states:taxes:8:mn",
    "page": 453056450.3895832,
    "shown": "USD 453.1 million",
    "tolerance": 50000
@@ -63523,7 +64683,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:8:ri",
+   "figure": "states:taxes:9:ri",
    "page": 444007388.3833611,
    "shown": "USD 444 million",
    "tolerance": 50000
@@ -63531,17 +64691,9 @@
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:9:pa",
+   "figure": "states:taxes:10:pa",
    "page": 440105278.2458811,
    "shown": "USD 440.1 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "a",
-   "figure": "states:taxes:10:mo",
-   "page": 424353008.55452466,
-   "shown": "USD 424.4 million",
    "tolerance": 50000
   },
   {
@@ -63555,23 +64707,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:12:ak",
-   "page": 268308982.2121422,
-   "shown": "USD 268.3 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "a",
-   "figure": "states:taxes:13:md",
-   "page": 247160512.8265188,
-   "shown": "USD 247.2 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "a",
-   "figure": "states:taxes:14:sc",
+   "figure": "states:taxes:12:sc",
    "page": 114865040.4013806,
    "shown": "USD 114.9 million",
    "tolerance": 50000
@@ -63579,9 +64715,25 @@
   {
    "case": "coal_wy_tx",
    "scenario": "a",
-   "figure": "states:taxes:15:oh",
+   "figure": "states:taxes:13:tn",
+   "page": 113688853.93381958,
+   "shown": "USD 113.7 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "states:taxes:14:oh",
    "page": 105621747.83185765,
    "shown": "USD 105.6 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "a",
+   "figure": "states:taxes:15:tx",
+   "page": 88574713.91824017,
+   "shown": "USD 88.6 million",
    "tolerance": 50000
   },
   {
@@ -64747,15 +65899,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "default:own",
-   "page": null,
-   "shown": "not given",
-   "tolerance": null
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "b",
-   "figure": "default:ownyears",
+   "figure": "default:levy",
    "page": null,
    "shown": "not given",
    "tolerance": null
@@ -65163,7 +66307,31 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:1:ga",
+   "figure": "states:taxes:1:ca",
+   "page": 671120876.0725869,
+   "shown": "USD 671.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "states:taxes:2:wv",
+   "page": 458091737.944332,
+   "shown": "USD 458.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "states:taxes:3:wa",
+   "page": 335210611.13027996,
+   "shown": "USD 335.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_wy_tx",
+   "scenario": "b",
+   "figure": "states:taxes:4:ga",
    "page": 316369888.130247,
    "shown": "USD 316.4 million",
    "tolerance": 50000
@@ -65171,15 +66339,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:2:ca",
-   "page": 224722712.70477664,
-   "shown": "USD 224.7 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "b",
-   "figure": "states:taxes:3:ny",
+   "figure": "states:taxes:5:ny",
    "page": 215607455.15074,
    "shown": "USD 215.6 million",
    "tolerance": 50000
@@ -65187,7 +66347,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:4:il",
+   "figure": "states:taxes:6:il",
    "page": 212621451.69674078,
    "shown": "USD 212.6 million",
    "tolerance": 50000
@@ -65195,7 +66355,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:5:mn",
+   "figure": "states:taxes:7:mn",
    "page": 174665517.8732588,
    "shown": "USD 174.7 million",
    "tolerance": 50000
@@ -65203,7 +66363,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:6:ma",
+   "figure": "states:taxes:8:ma",
    "page": 171802040.22776878,
    "shown": "USD 171.8 million",
    "tolerance": 50000
@@ -65211,7 +66371,7 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:7:nj",
+   "figure": "states:taxes:9:nj",
    "page": 164408817.1242785,
    "shown": "USD 164.4 million",
    "tolerance": 50000
@@ -65219,25 +66379,9 @@
   {
    "case": "coal_wy_tx",
    "scenario": "b",
-   "figure": "states:taxes:8:al",
+   "figure": "states:taxes:10:al",
    "page": 153886130.5620022,
    "shown": "USD 153.9 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "b",
-   "figure": "states:taxes:9:mo",
-   "page": 152901047.8442139,
-   "shown": "USD 152.9 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_wy_tx",
-   "scenario": "b",
-   "figure": "states:taxes:10:ct",
-   "page": 151909601.45341152,
-   "shown": "USD 151.9 million",
    "tolerance": 50000
   },
   {
@@ -65284,9 +66428,9 @@
    "case": "coal_wy_tx",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "coal_wy_tx",
@@ -65335,6 +66479,38 @@
    "page": 314.6494,
    "shown": "315",
    "tolerance": 0.5
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 3924.50670574707,
+   "shown": "3,925",
+   "tolerance": 0.5
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 4149.517961320475,
+   "shown": "4,150",
+   "tolerance": 0.5
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 93.2724,
+   "shown": "93.3",
+   "tolerance": 0.05
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 93.2724,
+   "shown": "93.3",
+   "tolerance": 0.05
   },
   {
    "case": "coal_ga_ia",
@@ -65446,6 +66622,38 @@
    "figure": "sum:sales",
    "page": 90520633.6399326,
    "shown": "USD 90.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 52279433.147760004,
+   "shown": "USD 52.3 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 78259913.80973999,
+   "shown": "USD 78.3 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 46528695.5015064,
+   "shown": "USD 46.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 12260719.83019261,
+   "shown": "USD 12.3 million",
    "tolerance": 50000
   },
   {
@@ -67699,7 +68907,31 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:1:ga",
+   "figure": "states:taxes:1:ca",
+   "page": 671120876.0725869,
+   "shown": "USD 671.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "states:taxes:2:wv",
+   "page": 458091737.944332,
+   "shown": "USD 458.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "states:taxes:3:wa",
+   "page": 335210611.13027996,
+   "shown": "USD 335.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "a",
+   "figure": "states:taxes:4:ga",
    "page": 316369888.130247,
    "shown": "USD 316.4 million",
    "tolerance": 50000
@@ -67707,15 +68939,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:2:ca",
-   "page": 224722712.70477664,
-   "shown": "USD 224.7 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_ga_ia",
-   "scenario": "a",
-   "figure": "states:taxes:3:ny",
+   "figure": "states:taxes:5:ny",
    "page": 215607455.15074,
    "shown": "USD 215.6 million",
    "tolerance": 50000
@@ -67723,7 +68947,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:4:il",
+   "figure": "states:taxes:6:il",
    "page": 212621451.69674078,
    "shown": "USD 212.6 million",
    "tolerance": 50000
@@ -67731,7 +68955,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:5:mn",
+   "figure": "states:taxes:7:mn",
    "page": 174665517.8732588,
    "shown": "USD 174.7 million",
    "tolerance": 50000
@@ -67739,7 +68963,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:6:ma",
+   "figure": "states:taxes:8:ma",
    "page": 171802040.22776878,
    "shown": "USD 171.8 million",
    "tolerance": 50000
@@ -67747,7 +68971,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:7:nj",
+   "figure": "states:taxes:9:nj",
    "page": 164408817.1242785,
    "shown": "USD 164.4 million",
    "tolerance": 50000
@@ -67755,25 +68979,9 @@
   {
    "case": "coal_ga_ia",
    "scenario": "a",
-   "figure": "states:taxes:8:al",
+   "figure": "states:taxes:10:al",
    "page": 153886130.5620022,
    "shown": "USD 153.9 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_ga_ia",
-   "scenario": "a",
-   "figure": "states:taxes:9:mo",
-   "page": 152901047.8442139,
-   "shown": "USD 152.9 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_ga_ia",
-   "scenario": "a",
-   "figure": "states:taxes:10:ct",
-   "page": 151909601.45341152,
-   "shown": "USD 151.9 million",
    "tolerance": 50000
   },
   {
@@ -67812,9 +69020,9 @@
    "case": "coal_ga_ia",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "coal_ga_ia",
@@ -70027,7 +71235,31 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:1:ga",
+   "figure": "states:taxes:1:ca",
+   "page": 671120876.0725869,
+   "shown": "USD 671.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "states:taxes:2:wv",
+   "page": 458091737.944332,
+   "shown": "USD 458.1 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "states:taxes:3:wa",
+   "page": 335210611.13027996,
+   "shown": "USD 335.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "coal_ga_ia",
+   "scenario": "b",
+   "figure": "states:taxes:4:ga",
    "page": 316369888.130247,
    "shown": "USD 316.4 million",
    "tolerance": 50000
@@ -70035,15 +71267,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:2:ca",
-   "page": 224722712.70477664,
-   "shown": "USD 224.7 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_ga_ia",
-   "scenario": "b",
-   "figure": "states:taxes:3:ny",
+   "figure": "states:taxes:5:ny",
    "page": 215607455.15074,
    "shown": "USD 215.6 million",
    "tolerance": 50000
@@ -70051,7 +71275,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:4:il",
+   "figure": "states:taxes:6:il",
    "page": 212621451.69674078,
    "shown": "USD 212.6 million",
    "tolerance": 50000
@@ -70059,7 +71283,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:5:mn",
+   "figure": "states:taxes:7:mn",
    "page": 174665517.8732588,
    "shown": "USD 174.7 million",
    "tolerance": 50000
@@ -70067,7 +71291,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:6:ma",
+   "figure": "states:taxes:8:ma",
    "page": 171802040.22776878,
    "shown": "USD 171.8 million",
    "tolerance": 50000
@@ -70075,7 +71299,7 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:7:nj",
+   "figure": "states:taxes:9:nj",
    "page": 164408817.1242785,
    "shown": "USD 164.4 million",
    "tolerance": 50000
@@ -70083,25 +71307,9 @@
   {
    "case": "coal_ga_ia",
    "scenario": "b",
-   "figure": "states:taxes:8:al",
+   "figure": "states:taxes:10:al",
    "page": 153886130.5620022,
    "shown": "USD 153.9 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_ga_ia",
-   "scenario": "b",
-   "figure": "states:taxes:9:mo",
-   "page": 152901047.8442139,
-   "shown": "USD 152.9 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "coal_ga_ia",
-   "scenario": "b",
-   "figure": "states:taxes:10:ct",
-   "page": 151909601.45341152,
-   "shown": "USD 151.9 million",
    "tolerance": 50000
   },
   {
@@ -70148,9 +71356,9 @@
    "case": "coal_ga_ia",
    "scenario": "b",
    "figure": "states:taxes:16:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "coal_ga_ia",
@@ -70199,6 +71407,38 @@
    "page": 149.6737,
    "shown": "150",
    "tolerance": 0.5
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 165.80383724478983,
+   "shown": "166",
+   "tolerance": 0.5
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 158.2118071170307,
+   "shown": "158",
+   "tolerance": 0.5
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 25.213150000000002,
+   "shown": "25.2",
+   "tolerance": 0.05
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 25.213150000000002,
+   "shown": "25.2",
+   "tolerance": 0.05
   },
   {
    "case": "biopower_nd_ga",
@@ -70310,6 +71550,38 @@
    "figure": "sum:sales",
    "page": 9388409.854824001,
    "shown": "USD 9.4 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 4967412.6216,
+   "shown": "USD 5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 4420997.233224001,
+   "shown": "USD 4.4 million",
    "tolerance": 50000
   },
   {
@@ -72555,7 +73827,23 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:1:ga",
+   "figure": "states:taxes:1:ca",
+   "page": 62963785.94479962,
+   "shown": "USD 63 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "a",
+   "figure": "states:taxes:2:wv",
+   "page": 40588426.57016359,
+   "shown": "USD 40.6 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "a",
+   "figure": "states:taxes:3:ga",
    "page": 31436973.12748924,
    "shown": "USD 31.4 million",
    "tolerance": 50000
@@ -72563,15 +73851,15 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:2:ca",
-   "page": 23156658.7524286,
-   "shown": "USD 23.2 million",
+   "figure": "states:taxes:4:wa",
+   "page": 29913512.449733574,
+   "shown": "USD 29.9 million",
    "tolerance": 50000
   },
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:3:il",
+   "figure": "states:taxes:5:il",
    "page": 23104241.308876008,
    "shown": "USD 23.1 million",
    "tolerance": 50000
@@ -72579,7 +73867,7 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:4:ny",
+   "figure": "states:taxes:6:ny",
    "page": 21866739.391568504,
    "shown": "USD 21.9 million",
    "tolerance": 50000
@@ -72587,7 +73875,7 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:5:ma",
+   "figure": "states:taxes:7:ma",
    "page": 18560036.55405356,
    "shown": "USD 18.6 million",
    "tolerance": 50000
@@ -72595,7 +73883,7 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:6:mn",
+   "figure": "states:taxes:8:mn",
    "page": 18164880.217946075,
    "shown": "USD 18.2 million",
    "tolerance": 50000
@@ -72603,7 +73891,7 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:7:al",
+   "figure": "states:taxes:9:al",
    "page": 16929665.21319874,
    "shown": "USD 16.9 million",
    "tolerance": 50000
@@ -72611,25 +73899,9 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "a",
-   "figure": "states:taxes:8:ks",
+   "figure": "states:taxes:10:ks",
    "page": 16153257.04276215,
    "shown": "USD 16.2 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "biopower_nd_ga",
-   "scenario": "a",
-   "figure": "states:taxes:9:nj",
-   "page": 15622760.976061638,
-   "shown": "USD 15.6 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "biopower_nd_ga",
-   "scenario": "a",
-   "figure": "states:taxes:10:ar",
-   "page": 15461997.463440496,
-   "shown": "USD 15.5 million",
    "tolerance": 50000
   },
   {
@@ -72668,9 +73940,9 @@
    "case": "biopower_nd_ga",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "biopower_nd_ga",
@@ -74876,8 +76148,8 @@
    "case": "biopower_nd_ga",
    "scenario": "b",
    "figure": "states:taxes:1:ca",
-   "page": 53170838.51456383,
-   "shown": "USD 53.2 million",
+   "page": 62963785.94479962,
+   "shown": "USD 63 million",
    "tolerance": 50000
   },
   {
@@ -74947,9 +76219,9 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "b",
-   "figure": "states:taxes:10:mo",
-   "page": 39658089.75699587,
-   "shown": "USD 39.7 million",
+   "figure": "states:taxes:10:wv",
+   "page": 40588426.57016359,
+   "shown": "USD 40.6 million",
    "tolerance": 50000
   },
   {
@@ -74963,25 +76235,25 @@
   {
    "case": "biopower_nd_ga",
    "scenario": "b",
-   "figure": "states:taxes:12:md",
-   "page": 24262247.21901529,
-   "shown": "USD 24.3 million",
+   "figure": "states:taxes:12:tn",
+   "page": 11023445.904278912,
+   "shown": "USD 11 million",
    "tolerance": 50000
   },
   {
    "case": "biopower_nd_ga",
    "scenario": "b",
-   "figure": "states:taxes:13:sc",
-   "page": 11374169.112827212,
-   "shown": "USD 11.4 million",
-   "tolerance": 50000
-  },
-  {
-   "case": "biopower_nd_ga",
-   "scenario": "b",
-   "figure": "states:taxes:14:oh",
+   "figure": "states:taxes:13:oh",
    "page": 10156096.832560148,
    "shown": "USD 10.2 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "biopower_nd_ga",
+   "scenario": "b",
+   "figure": "states:taxes:14:tx",
+   "page": 8998844.871096835,
+   "shown": "USD 9 million",
    "tolerance": 50000
   },
   {
@@ -75047,6 +76319,38 @@
    "page": 105.2644,
    "shown": "105",
    "tolerance": 0.5
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "a",
+   "figure": "c:jobs:onsite",
+   "page": 1529.1695321504058,
+   "shown": "1,529",
+   "tolerance": 0.5
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "b",
+   "figure": "c:jobs:onsite",
+   "page": 1527.3622101714707,
+   "shown": "1,527",
+   "tolerance": 0.5
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "a",
+   "figure": "o:jobs:onsite",
+   "page": 44.5746,
+   "shown": "44.6",
+   "tolerance": 0.05
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "b",
+   "figure": "o:jobs:onsite",
+   "page": 44.5746,
+   "shown": "44.6",
+   "tolerance": 0.05
   },
   {
    "case": "csp_trough_nd_az",
@@ -75163,6 +76467,38 @@
   {
    "case": "csp_trough_nd_az",
    "scenario": "a",
+   "figure": "split:state",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "b",
+   "figure": "split:state",
+   "page": 58543416.20736001,
+   "shown": "USD 58.5 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "a",
+   "figure": "split:local",
+   "page": 0,
+   "shown": "USD 0",
+   "tolerance": 0.5
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "b",
+   "figure": "split:local",
+   "page": 30735293.508863978,
+   "shown": "USD 30.7 million",
+   "tolerance": 50000
+  },
+  {
+   "case": "csp_trough_nd_az",
+   "scenario": "a",
    "figure": "sum:income",
    "page": 4167734.653688056,
    "shown": "USD 4.2 million",
@@ -75172,8 +76508,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "sum:income",
-   "page": 15334314.398539254,
-   "shown": "USD 15.3 million",
+   "page": 13982933.100102989,
+   "shown": "USD 14 million",
    "tolerance": 50000
   },
   {
@@ -75188,8 +76524,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "pv:taxes",
-   "page": 221626335.7805393,
-   "shown": "USD 221.6 million",
+   "page": 220617519.30127302,
+   "shown": "USD 220.6 million",
    "tolerance": 50000
   },
   {
@@ -77052,9 +78388,9 @@
    "case": "csp_trough_nd_az",
    "scenario": "a",
    "figure": "states:taxes:15:nh",
-   "page": 0,
-   "shown": "USD 0",
-   "tolerance": 0.5
+   "page": null,
+   "shown": "not held",
+   "tolerance": null
   },
   {
    "case": "csp_trough_nd_az",
@@ -77100,8 +78436,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2027:income",
-   "page": 9836621.796132086,
-   "shown": "USD 9.8 million",
+   "page": 9069457.917695845,
+   "shown": "USD 9.1 million",
    "tolerance": 50000
   },
   {
@@ -77140,8 +78476,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2028:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77180,8 +78516,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2029:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77220,8 +78556,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2030:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77260,8 +78596,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2031:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77300,8 +78636,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2032:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77340,8 +78676,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2033:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77380,8 +78716,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2034:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77420,8 +78756,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2035:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77460,8 +78796,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2036:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77500,8 +78836,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2037:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77540,8 +78876,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2038:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77580,8 +78916,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2039:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77620,8 +78956,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2040:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77660,8 +78996,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2041:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77700,8 +79036,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2042:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77740,8 +79076,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2043:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77780,8 +79116,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2044:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77820,8 +79156,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2045:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77860,8 +79196,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2046:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77900,8 +79236,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2047:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77940,8 +79276,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2048:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -77980,8 +79316,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2049:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78020,8 +79356,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2050:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78060,8 +79396,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2051:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78100,8 +79436,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2052:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78140,8 +79476,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2053:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78180,8 +79516,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2054:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78220,8 +79556,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2055:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78260,8 +79596,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2056:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78300,8 +79636,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "year:2057:income",
-   "page": 183256.42008023843,
-   "shown": "USD 183,256",
+   "page": 163782.50608023844,
+   "shown": "USD 163,783",
    "tolerance": 0.5
   },
   {
@@ -78860,8 +80196,8 @@
    "case": "csp_trough_nd_az",
    "scenario": "b",
    "figure": "states:taxes:11:az",
-   "page": 221626335.7805393,
-   "shown": "USD 221.6 million",
+   "page": 220617519.30127302,
+   "shown": "USD 220.6 million",
    "tolerance": 50000
   },
   {

@@ -209,6 +209,9 @@ def public_files(root=ROOT, only=None):
     for top in PUBLIC:
         for base, dirs, files in os.walk(os.path.join(root, *top.split("/"))):
             dirs[:] = [d for d in dirs if d not in ("node_modules", "__pycache__", ".venv", "tests", "dist", "build") and not d.endswith(".egg-info")]
+            # the build copies these two from docs/ (site/.gitignore), which is read here itself; a machine's copy can be old
+            if top == "site/public" and os.path.relpath(base, os.path.join(root, "site", "public")).split(os.sep)[0] in ("analysis-files", "digest-charts"):
+                continue
             for f in files:
                 low = f.lower()
                 if top in ("docs", "package", "exports"):

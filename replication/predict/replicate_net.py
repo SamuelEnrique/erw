@@ -27,7 +27,7 @@ import replicate_ws as rw  # noqa: E402
 CHOICE = 730
 
 
-def demand_erw(p, dem, tz, ops, bt):
+def demand_erw(p, dem, tz, ops, bt, site=os.path.join(rd.ROOT, "site", "data", "predict")):
     f = rd.local(dem[p], tz[p])
     M = rd.mat(f)
     pos = pd.Series(np.arange(len(M)), index=M.index)
@@ -45,6 +45,10 @@ def demand_erw(p, dem, tz, ops, bt):
     rec = x[x["day"] > last - pd.Timedelta(days=CHOICE)].dropna(subset=["actual", "yesterday", "week_ago", "regression", "regression_recent", "operator"])
     maes = {m: rd.score(rec, m)[1] for m in ("yesterday", "week_ago", "regression", "regression_recent")}
     x["erw"] = x[min((v, m) for m, v in maes.items())[1]]
+    # chain 795: a place file whose method is chosen day by day names each day's (replicate.py checks those runs)
+    pf = json.load(open(os.path.join(site, p + ".json"), encoding="utf-8"))["series"]["demand"]
+    if pf.get("chosen_rule") == rd.RULE:
+        x["erw"] = rd.pick(x, rd.runs_by_day(pf["method_runs"], sorted(x["day"].unique())))
     return x.set_index("ts")
 
 
@@ -103,7 +107,7 @@ def main():
     figs = []
     for p in places:
         wsp = TWIN.get(p, p)
-        d = demand_erw(p, dem, tz, ops, bt)
+        d = demand_erw(p, dem, tz, ops, bt, os.path.dirname(a.file))
         parts = {}
         for fuel in ("wind", "solar"):
             g = ws_erw(wsp, fuel, rf, e, (wbt, cai, tzs))

@@ -279,7 +279,10 @@ class TheLongerBacktest(unittest.TestCase):
         for p in doc["places"]:
             pf = load(p["place"] + ".json")["series"]["demand"]
             same_days = p["all"]["last_day"] == pf["summary"]["backtest"]["last_day"]
-            if same_days and not pf.get("tomorrow_from"):
+            # chain 795: `method` is the method of the first day to come, so the place file's day must be that day too (two
+            # days after the last held), and the two files built by one rule
+            same_rule = p.get("chosen_rule") == pf.get("chosen_rule") and (not p.get("chosen_rule") or pf.get("horizon_days") == 2)
+            if same_days and same_rule and not pf.get("tomorrow_from"):
                 self.assertEqual(p["method"], pf["method"], p["place"])
             ys = p["by_year"]
             self.assertEqual(sum(y["hours"] for y in ys), p["all"]["hours"], p["place"])
@@ -391,7 +394,8 @@ class ThePriceHubsFile(unittest.TestCase):
                 r = rows[(h["place"], m, "all", "")]
                 self.assertEqual(r["hours"], h["summary"]["backtest"]["hours"], (h["grid"], m))
                 self.assertAlmostEqual(r["mae"], h["summary"]["backtest"]["mae"][m], places=2)
-            self.assertAlmostEqual(rows[(h["place"], "erw", "last_2_years", "")]["mae"], maes[h["method"]], places=2)
+            if not h.get("chosen_rule"):   # chain 795: chosen day by day, the ERW's row is no longer one method's
+                self.assertAlmostEqual(rows[(h["place"], "erw", "last_2_years", "")]["mae"], maes[h["method"]], places=2)
             for t in h["tomorrow"] or []:
                 self.assertLessEqual(t[3], t[4])
             self.assertTrue(0 <= h["band_coverage_pct"] <= 100)

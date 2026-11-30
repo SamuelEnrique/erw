@@ -310,12 +310,25 @@ def ranked(parties, order):
     return sorted(parties, key=order)
 
 
-def compute(rows, history, ceiling, load_day, today, near=True):
+def served(newest, own, cutoff):
+    """The rows the live set holds (the note, section 3, "Each quarter from its own file, with the late filers"): `own`,
+    the earlier files' rows signed in the quarter they were filed for, inside the window, and the newest file's rows but
+    those whose contract and product the own file of their quarter holds as signed in it."""
+    mine = {(quarter_of(r.day), r.contract, r.product) for r in own}
+    return [r for r in newest if (quarter_of(r.day), r.contract, r.product) not in mine] + [r for r in own if r.day >= cutoff]
+
+
+def read_own(path, newest):
+    """The history's rows signed in the quarter their file was filed for, the newest quarter's aside."""
+    return [Row(r) for r in rows_of(path) if r["x_quarter"] != newest and quarter_of(r["event_date"][:10]).replace("-", "_") == r["x_quarter"]]
+
+
+def compute(rows, history, ceiling, load_day, today, near=True, own=None):
     """Every figure of the four views, by its key, and the words (names, quarters) by theirs."""
     F, W = {}, {}
     cutoff = (dt.date.fromisoformat(load_day) - dt.timedelta(days=EVENT_DAYS)).isoformat()
     filed_for = sorted({r.filed_for for r in rows})[-1].replace("_", "-")          # the quarter the filings were made for
-    live = [r for r in rows if r.day >= cutoff]
+    live = served([r for r in rows if r.day >= cutoff], own or [], cutoff)
 
     # ---- view 1: the contracts by the quarter signed (the note, section 3)
     by_q = defaultdict(list)
@@ -324,7 +337,7 @@ def compute(rows, history, ceiling, load_day, today, near=True):
     listed = sorted((q for q in by_q if q <= filed_for), reverse=True)[:QUARTERS_LISTED]
     later = sorted((q for q in by_q if q > filed_for), reverse=True)
     W["quarter|listed"], W["quarter|default"] = " ".join(listed), listed[0].replace("-", " ")
-    W["panel|later_last"], W["panel|filed_for"] = later[0].replace("-", " ") if later else "", filed_for.replace("-", " ")
+    W["panel|later_last"], W["panel|filed_for"] = later[0].replace("-", " ") if later else "", ", ".join(sorted({r.filed_for.replace("_", " ") for r in live}))
     W["panel|first"], W["panel|last"] = min(r.day for r in live), max(r.day for r in live)
     W["odd_address|quarter"] = W["quarter|default"]
     for q in listed:
@@ -612,6 +625,7 @@ def main(argv):
         with open(os.path.join(a.rows, "retrieved.json"), encoding="utf-8") as f:
             stamp = json.load(f)
         history = read_history(os.path.join(d, "ferc_eqr_contracts_history.csv"))
+        own = read_own(os.path.join(d, "ferc_eqr_contracts_history.csv"), max(r.filed_for for r in rows))
         if a.page:
             with open(a.page, encoding="utf-8") as f:
                 shown = json.load(f)
@@ -627,7 +641,7 @@ def main(argv):
         print(f"the inputs could not be read: {exc}")
         return 2
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-    mine, words, facts = compute(rows, history, ceiling, stamp["load_day"], today, near=not a.no_near)
+    mine, words, facts = compute(rows, history, ceiling, stamp["load_day"], today, near=not a.no_near, own=own)
     theirs, their_words = shown["figures"], shown["words"]
     checks = {k: v for k, v in mine.items() if k.startswith("check|") or k.startswith("panel|oldest_quarter")}
     mine = {k: v for k, v in mine.items() if k not in checks}
@@ -661,7 +675,7 @@ def main(argv):
     word_bad = [k for k in word_keys if words.get(k) != their_words.get(k)]
     party_words = sum(1 for k in word_keys if "|party|" in k)
     print(f"/contracts, {len(rows):,} rows of ferc_eqr_contracts filed for {facts['filed_for']} ({stamp['retrieved']['ferc_eqr_contracts']}); "
-          f"the live set of a load on {stamp['load_day']}: the {facts['live']:,} rows executed on or after {facts['cutoff']}; the page drawn on {today}")
+          f"the live set of a load on {stamp['load_day']}: {facts['live']:,} rows, those executed on or after {facts['cutoff']}, the earlier quarters from their own files; the page drawn on {today}")
     print("figure | replication | the page | difference | inside the tolerance")
     fmt = lambda v: "none" if v is None else (f"{v:,.3f}" if isinstance(v, float) and not float(v).is_integer() else f"{int(v):,}")
     for key, got, want, diff, state in lines:

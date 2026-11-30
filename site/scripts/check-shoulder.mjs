@@ -46,12 +46,12 @@ for (const page of ["/shoulder", "/shoulder?grid=ercot&month=2019-07", "/shoulde
   check(text.includes("The evening shoulder") && text.includes("Hours the battery fleet covers") && text.includes("The midday surplus"), `${page}: three headline numbers`);
   check((html.match(/<svg /g) ?? []).length >= 2, `${page}: both charts`);
   check(text.includes("The shoulder hours by year") || /By year/.test(text), `${page}: the table by year`);
-  // session 80: the second section, and the summary's average day and worst days together
-  check(text.includes("A shoulder that ends inside the evening, and the worst days") && text.includes("The shoulder, second measure"), `${page}: the second section`);
-  check(/on the average day/.test(text) && (/on the ten worst days of \d{4}/.test(text) || /the worst days of \d{4} are not held/.test(text)), `${page}: the summary names the average day and the worst days`);
+  // session 80: the second section, and the summary's average day and ten ranked days together
+  check(text.includes("A shoulder that ends inside the evening, and the ten days with the most energy above the day's mean") && text.includes("The shoulder, second measure"), `${page}: the second section`);
+  check(/on the average day/.test(text) && (/on the ten days of \d{4} with the most energy above the day's mean/.test(text) || /the ten days of \d{4} with the most energy above the day's mean are not held/.test(text)), `${page}: the summary names the average day and the ten days`);
   const ranked = spans.filter((m) => decode(m[1]).includes("|worst_rank|")).length;
   check(ranked === 10 || (ranked === 0 && /data-worst="none"/.test(html)), `${page}: ten ranked days, or the page says none are held (${ranked})`);
-  if (page.includes("caiso-own")) check(ranked === 10, `${page}: California's own data has its ten worst days`);
+  if (page.includes("caiso-own")) check(ranked === 10, `${page}: California's own data has its ten ranked days`);
 }
 console.log(`/shoulder as rendered: ${n - bad} of ${n} checks pass, ${values} numbers against the table's rows`);
 process.exit(bad ? 1 : 0);

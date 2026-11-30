@@ -246,6 +246,14 @@ def cf(folder):
 HEAT_CONTENT = {"btu_per_cf": 1034, "year": 2024, "series": "Electric Power", "url": "https://www.eia.gov/dnav/ng/ng_cons_heat_dcu_nus_a.htm",
                 "read": "2026-11-13, chain 239 session 4202 (runs/w4/probe.csv request 43)",
                 "words": "Heat Content of Natural Gas Consumed (Btu per Cubic Foot), U.S., Electric Power, 2024: 1,034"}
+# New Mexico's ad valorem production tax is by district; the forecast names no district and takes the Legislative Finance
+# Committee's statewide average (entry 51 of docs/reviews/rulings-ranked-2026-11-17.md, decided by chain 795 on 29 November
+# 2026). The record is kept in gas.json itself, which a rebuild reads back.
+def district_production_tax():
+    with open(os.path.join(DATA, "gas.json"), encoding="utf-8") as f:
+        return json.load(f).get("district_production_tax")
+
+
 JEDI_GAS_CF = {"value": 0.65, "cells": "ProjectData, Capacity Factor (Percentage), 0.65 (SummaryResults!C5 of the saved project)",
                "file": "01d-jedi-ngas-model_rel-ng4-17-17.xlsm"}
 
@@ -272,6 +280,7 @@ def gas(folder):
         "price_source": "EIA Short-Term Energy Outlook, series NGHHUUS (Henry Hub spot, USD/MMBtu), the mean of its 12 history months of 2025, from eia_steo_forecasts",
         "price_months": {r["ts_utc"][:7]: float(r["value"]) for r in hh},
         "btu_per_cf": HEAT_CONTENT["btu_per_cf"], "btu_per_cf_source": HEAT_CONTENT,
+        "district_production_tax": district_production_tax(),
     }, None
 
 

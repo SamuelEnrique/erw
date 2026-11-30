@@ -7,7 +7,8 @@ walk can start on 1 July 2016. This run walks it, with the same methods, the sam
 at least 300) and the same horizon (two days), on the demand of predict_data.demand_panel_long, and scores it by the
 calendar year of the target day. Nothing in the place files changes: the backtest there, its cuts and the choice stay
 as run.py writes them (the longer window changes the fits of 2019 and 2020, which is why this is a file of its own).
-The ERW's method in every year is the one chosen now on the last two years, which the longer walk leaves unchanged.
+The ERW's method of each day is chosen walking forward, on the two years that end the day before it (chain 795;
+predict_score.walk_choice), and `method` is the one for the first day still to come.
 
 The operator's forecast is scored only where the screened table holds it (eia930_forecast_error_hourly, from July 2018):
 the history table's filed forecasts before then are not screened for filing errors, and are not used.
@@ -34,8 +35,9 @@ FIRST = pd.Timestamp("2016-07-01")
 METHODS = ["erw", "yesterday", "week_ago", "regression", "regression_recent"]
 WHAT = ("the demand forecast's walk-forward backtest from 1 July 2016, on the authorities' demand of EIA's six-month files "
         "before July 2018 (eia930_all_history) and the hourly table after: the same methods, fits and horizon as the place "
-        "files, scored by the calendar year of the target day on the hours every ERW method holds; erw is the method chosen "
-        "now in every year (the earlier years test the choice, they do not make it); the operator beside it on the hours "
+        "files, scored by the calendar year of the target day on the hours every ERW method holds; erw is, day by day, "
+        "the method with the lowest error over the two years that end the day before it (yesterday's same hour while fewer "
+        "than 60 scored days are held), so no day is scored by a method chosen on it; the operator beside it on the hours "
         "its screened filing holds (from July 2018). The place files' backtest is unchanged")
 
 
@@ -46,9 +48,8 @@ def place_long(place, dem, op, ref):
         warnings.simplefilter("ignore", RuntimeWarning)
         res = demand.place_forecasts(dem[place].dropna(), tz, h=2)
     hr = demand.hourly(res, o, first=FIRST)
-    choice, maes = score.choose(hr, demand.METHODS, extra=["operator"] if o is not None else [])
-    for suf in ("", "_lo", "_hi"):
-        hr["erw" + suf] = hr[choice + suf]
+    ahead = hr["day"].max() + pd.Timedelta(days=res["h"])   # the first day still to come
+    choice, maes, walk = score.choose_walk(hr, demand.METHODS, res["h"], ahead, extra=["operator"] if o is not None else [])
     years = []
     for y in sorted(hr["day"].dt.year.unique()):
         g = hr[hr["day"].dt.year == y]
@@ -60,15 +61,17 @@ def place_long(place, dem, op, ref):
     first = score.common(hr, METHODS)["day"].min()
     out = {"place": place, "time": tz, "method": choice, "method_mae_last_2_years": {m: run.num(v, 2) for m, v in maes.items()},
            "first_target": FIRST.strftime("%Y-%m-%d"), "first_scored_day": run.day_str(first) if pd.notna(first) else None,
-           "all": score.summary(hr, METHODS), "band_coverage_pct": score.coverage(hr, "erw", days=100000), "by_year": years}
-    out["peak"] = peak_long(hr, o is not None)
+           "all": score.summary(hr, METHODS), "band_coverage_pct": score.coverage(hr, "erw", days=100000), "by_year": years,
+           "chosen_rule": score.CHOSEN_RULE, "method_runs_columns": score.RUNS_COLUMNS, "method_runs": score.method_runs(walk, hr["day"])}
+    out["peak"] = peak_long(hr, o is not None, walk, ahead, res["h"])
     return out
 
 
-def peak_long(hr, has_op):
+def peak_long(hr, has_op, walk, ahead, lag):
     """The day's peak over the longer walk (section 25, session 10603): the peak's own choice as the place file makes it
-    (the candidate whose day peaks missed least over the last two years, on the days the operator also holds), then each
-    year scored on the days every ERW method holds every hour, and the operator beside it on the days it holds."""
+    (for each day, the candidate whose day peaks missed least over the two years that end the day before it, on the days
+    the operator also holds once its filing begins), then each year scored on the days every ERW method holds every
+    hour, and the operator beside it on the days it holds."""
     # a day whose highest hour is zero or below is a filing error in the early files, not a peak (region-ten, 2016 to 2018)
     pk = score.peaks(hr, METHODS)
     pk = pk[pk["actual"] > 0].reset_index(drop=True) if len(pk) else pk
@@ -77,12 +80,10 @@ def peak_long(hr, has_op):
     base = pko if pko is not None and len(pko) else pk
     if not len(base):
         return None
-    pm = score.peak_summary(base, demand.METHODS, days=score.CHOICE_DAYS)["methods"]
-    pchoice = min((v["mae"], m) for m, v in pm.items() if v)[1]
+    pchoice, pwalk = score.choose_walk_peak(hr, base, demand.METHODS, lag, ahead, walk, extra=["operator"] if has_op else [])
     for f in (pk, pko):
         if f is not None and len(f):
-            f["erw"] = f[pchoice]
-            f["erw_hour"] = f[pchoice + "_hour"]
+            score.take_peak(f, pwalk, demand.METHODS)
     years = []
     for y in sorted(pk["day"].dt.year.unique()):
         s = score.peak_summary(pk[pk["day"].dt.year == y], METHODS)
@@ -91,7 +92,8 @@ def peak_long(hr, has_op):
             g = pko[pko["day"].dt.year == y]
             so = score.peak_summary(g, ["erw", "operator"]) if len(g) else None
         years.append(dict(year=int(y), **s, operator_same_days=so))
-    return {"what": "the day's highest hourly demand: each method's peak the highest of its hourly forecasts for the day; erw the peak's own choice", "method": pchoice,
+    return {"what": "the day's highest hourly demand: each method's peak the highest of its hourly forecasts for the day; erw the peak's own choice, day by day", "method": pchoice,
+            "chosen_rule": score.CHOSEN_RULE, "method_runs_columns": score.RUNS_COLUMNS, "method_runs": score.method_runs(pwalk, pk["day"]),
             "all": score.peak_summary(pk, METHODS), "by_year": years}
 
 
