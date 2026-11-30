@@ -1,5 +1,5 @@
 """wip/ready-reports-whole-month (session 11406, chain 770, part C): the other choice of the reports audit of
-26 November, finding 2 (docs/reviews/reports-model-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+26 November, finding 2 (docs/reviews/reports-model-audit-2026-11-26.md), decided by chain 795, not requested.
 
 On main /reports/draft/shape-premium ranks its hubs on the newest month every open hub holds with any day-ahead hours,
 and draws its hour profiles on the profile table's newest month, whole or not (on the copy of 4 October 2026: October
