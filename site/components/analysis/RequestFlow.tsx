@@ -150,8 +150,8 @@ export function RequestFlow({ catalogue, templates, gallery, computedAt, cards, 
   const field = "mt-1 w-full max-w-full border border-rule bg-panel px-2 py-2 text-sm text-ink";
   const key = "min-h-[44px] border border-rule bg-panel px-3 py-1 text-sm text-ink hover:border-ink disabled:opacity-60";
   const caption = isTpl
-    ? `Each example is this template's own chart for the chosen inputs, as the weekly run computed it${cur?.chart ? ` (${cur.chart.computed_at.slice(0, 10)})` : ""}, drawn small. Hover reads the values.`
-    : card ? `Each example is this analysis's committed card with its default inputs (computed ${card.computed_at.slice(0, 10)}), drawn small: real values, hover reads them. A request with other inputs has its own numbers, which arrive with its card.` : "";
+    ? `Each example is this template's own chart for the chosen inputs, as the weekly run computed it${cur?.chart ? ` (${cur.chart.computed_at.slice(0, 10)})` : ""}, drawn small.`
+    : card ? `Each example is this analysis's committed card with its default inputs (computed ${card.computed_at.slice(0, 10)}), drawn small: real values. A request with other inputs has its own numbers, which arrive with its card.` : "";
   const stepTwo = (
     <div className="mt-6" data-flow-step="2">
       <h3 className="mb-2 text-base font-semibold">Step 2: how to show it</h3>
