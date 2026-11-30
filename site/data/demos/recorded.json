@@ -1,1 +1,5 @@
-{"battery": {"recorded": "29 November 2026", "frames": 300, "page": "/cost-of-power/battery?bi=30"}}
+{
+ "battery": {"recorded": "29 November 2026", "frames": 300, "page": "/cost-of-power/battery?bi=30"},
+ "network": {"recorded": "29 November 2026", "frames": 300, "page": "/grid?grid=us48&view=network&shape=map"},
+ "datacenter": {"recorded": "29 November 2026", "frames": 300, "page": "/cost-of-power"}
+}

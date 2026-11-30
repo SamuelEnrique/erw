@@ -28,6 +28,7 @@ const SHOTS = [
     { js: `${find("button", "California's evening")}.click()`, wait: 4000 },
     { js: `(() => { const e = ${HOUR}; const b = ${find("button", "Pause")}; if (b) b.click(); const want = Number(e.min) + 18; Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(e, String(want)); e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); })()`, wait: 2500 },
     { js: top(find("button", "Map"), 30) }] },
+  { tool: "network", name: "map-live", url: "/grid?grid=us48&view=network&shape=map", ready: "!!document.querySelector('.erw-flow-dash')", settle: 5000, steps: [{ js: top(find("button", "Map"), 30) }] },
   { tool: "datacenter", name: "opens", url: "/cost-of-power", ready: `!!(${find("h2", "What will it pay")})`, steps: [] },
   { tool: "datacenter", name: "large-load-rules", url: "/cost-of-power?view=allgrids&grid=ercot,caiso&rgrid=ercot", ready: `!!(${find("h2", "Large-load rules")})`, steps: [{ js: top(find("h2", "Large-load rules"), 30) }] },
 ];
