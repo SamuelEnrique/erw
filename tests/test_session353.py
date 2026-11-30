@@ -45,7 +45,7 @@ const itc = { ...d, itc: 30 }, ptc = { ...d, ptc: 25 };
 console.log(JSON.stringify({
   same: JSON.stringify(F.flows(d, R, c)) === JSON.stringify(F.flows(old, R, c)),
   sameGen: JSON.stringify(F.flows(k, R, c)) === JSON.stringify(F.flows(k, R, gen)),
-  itcGain: npv(itc) - npv(d), itcYear1: F.flows(itc, R, c)[1] - F.flows(d, R, c)[1],
+  itcGain: npv(itc) - npv(d), itcYear0: F.flows(itc, R, c)[0] - F.flows(d, R, c)[0], itcYear1: F.flows(itc, R, c)[1] - F.flows(d, R, c)[1],
   ptcY1: F.flows(ptc, R, c)[1] - F.flows(d, R, c)[1], ptcY2: F.flows(ptc, R, c)[2] - F.flows(d, R, c)[2],
   ptcY11: F.flows(ptc, R, c)[11] - F.flows(d, R, c)[11],
   cov: [F.coverage(itc, R, c), F.coverage(d, R, c)],
@@ -63,7 +63,9 @@ console.log(JSON.stringify({
         self.assertEqual(sorted(self.out["bars0"]), sorted(["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle"]))   # no credit's row at none
 
     def test_the_credits(self):
-        self.assertAlmostEqual(self.out["itcYear1"], 0.3 * 1375, places=9)   # the ITC in year 1
+        self.assertAlmostEqual(self.out["itcYear0"], 0.3 * 1375, places=9)   # the ITC at year 0 (chain 795; year 1 until then)
+        self.assertAlmostEqual(self.out["itcYear1"], 0, places=9)
+        self.assertAlmostEqual(self.out["itcGain"], 0.3 * 1375, places=6)
         self.assertAlmostEqual(self.out["ptcY1"], 25 * 2.58, places=9)
         self.assertAlmostEqual(self.out["ptcY2"], 25 * 2.58 * 0.993, places=9)  # falling with the degradation
         self.assertAlmostEqual(self.out["ptcY11"], 0, places=9)              # ten years only
