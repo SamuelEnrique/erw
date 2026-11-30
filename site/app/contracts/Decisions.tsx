@@ -87,10 +87,6 @@ export const CONTRACTS_DECISIONS: ContractDecision[] = [
     text: "The table and its seven sister tables are internal: the page is read only in the internal view, offers no download, and a server without the internal token draws no figure and no row.",
     def: "Internal, until a person has read the Commission's own statement of terms.",
     source: "docs/methods/ferc_eqr_contracts.md, \"License\": ferc.gov answered this project's requests with HTTP 403 on 5 October 2026, which was not worked around." },
-  { key: "own-quarter", session: "session 12003",
-    text: "A quarter whose own file is held is read from that file, as first filed, with the newest file's rows signed in that quarter and first filed later: those whose contract and product the quarter's own file does not hold as signed in it. Every other quarter is read from the newest file, which holds only the contracts in effect in the newest quarter.",
-    def: "Own files: 2025 Q3, 2025 Q4 and 2026 Q1. When a load finds no such file on its machine, every quarter is read from the newest file, and the page says so.",
-    source: "FERC files each quarter's contracts in that quarter's file; docs/reviews/contracts-model-audit-2026-11-26.md, finding 1; decided by chain 795 on 29 November 2026." },
 ];
 
 export function ContractsDecisions() {

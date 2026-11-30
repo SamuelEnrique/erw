@@ -70,8 +70,6 @@ And three things the sample did not show:
 
 The live set holds the rows executed in the last 1,000 days (`live_set.yaml`, `event_days: 1000`): 19,009 rows on 2026-10-04. Row-level security hides them from the public key, as it hides every internal table; the page reads them through `internal_eqr_contracts` and `internal_eqr_summary`, which answer only with the internal token. Since session 90 the summary (the counts by month, product and balancing authority) is computed once by the loader, from the rows it loads, and stored (`load.py` `eqr_summary`, migration 021); the page's function reads that one row. Before that it counted the table on every request, which took 4.8 seconds against the public key's limit of 3, and production cancelled it. The page is in review and stays behind the internal view while the table is internal.
 
-**Earlier quarters from their own files** (decided by chain 795 on 29 November 2026; in the live set from the first load after it): the loader reads 2025 Q3, 2025 Q4 and 2026 Q1 from `ferc_eqr_contracts_history`, with the rows of this table signed in them and first filed later ([`contracts.md`](contracts.md), section 3). This table and the history table are not changed.
-
 ## License
 
 Internal. The filings are public: FERC publishes them to make the data available to the public (its notice of 17 February 2026, 91 FR 7279). But FERC's own statement of terms on `ferc.gov` could not be read by this machine (the site answers automated requests with HTTP 403, which was not worked around), and the instruction of session 83 is an internal table. A person who reads FERC's terms can open it.
