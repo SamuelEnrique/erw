@@ -27,7 +27,7 @@ class TheCorrectionLine(unittest.TestCase):
     def test_the_page(self):
         with open(os.path.join(ROOT, "site", "app", "research", "page.tsx"), encoding="utf-8") as f:
             s = f.read()
-        self.assertIn('"2026-11-12": "Correction: the record until now was 1,034,451 MWh, in July 2026, not July 2024\'s 765,381 MWh, so August 2026 was above it by 26,053 MWh (2.5 percent)', s)
+        self.assertIn('"2026-11-12": "Corrected 29 November 2026 (EIA, the table eia_state_generation_monthly, as read on 17 November 2026): the record until now was 1,034,451 MWh, in July 2026, not July 2024\'s 765,381 MWh, so August 2026 was above it by 26,053 MWh (2.5 percent)', s)
         self.assertIn("{CORRECTIONS[today.date] ? <p className=\"text-sm\" data-today-correction={today.date}>", s)
         self.assertIn('<p className="lead-fact" data-today-fact="1">{today.fact}</p>', s)
         self.assertNotIn(chr(0x2014), s)

@@ -26,7 +26,7 @@ import { figureText, figureWords } from "@/lib/researchrules";   // session 5501
 // 12 November record named July 2024 as the record until then, where July 2026 broke it first (eia_state_generation_monthly,
 // the data machine's copy: 1,034,451 MWh; docs/reviews/ruling-impact-research-2026-11-17.md, line 2).
 const CORRECTIONS: Record<string, string> = {
-  "2026-11-12": "Correction: the record until now was 1,034,451 MWh, in July 2026, not July 2024's 765,381 MWh, so August 2026 was above it by 26,053 MWh (2.5 percent), not by 295,122. It is still the highest monthly value held since January 2001.",
+  "2026-11-12": "Corrected 29 November 2026 (EIA, the table eia_state_generation_monthly, as read on 17 November 2026): the record until now was 1,034,451 MWh, in July 2026, not July 2024's 765,381 MWh, so August 2026 was above it by 26,053 MWh (2.5 percent), not by 295,122. It is still the highest monthly value held since January 2001.",
 };
 const TODAY_NOTE = "Chosen and drawn by code with each Digest: the scanner's strongest new flag of the day, or else the watch list's largest change. No person chooses it. A day with no Digest, or nothing new, has none, so the newest is shown with its date.";
 const WEEK_NOTE = "Chosen and drawn by code every Sunday at 23:00 UTC, by the rule in the method note: the week's most notable real change among the measures. No person chooses it.";
