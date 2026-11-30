@@ -1,7 +1,7 @@
 # For Samuel, 30 November 2026: ten yes or no questions, fifteen minutes
 
 - The machine decided 183 of tonight's 196 lines itself (322 questions argued, and 166 more left at their defaults).
-- Landed so far: the menu, and the demos' page in review. Requested: 75 more (rows 163 to 202); the desktop lands them after its demos.
+- Landed: 67 changes, the menu among them; eight pages wait on a rebuild of their files. Requested, not yet landed: 9 (rows 193, 197, 198 and 200).
 - Waiting for the poster: 10 changes, all built (rows 203 to 208, from 1 December 08:00 UTC). Still to be built: 2, both data requests.
 - Every decision and its reason: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
 - To undo one: its line gives one commit. Tell Claude in chat "undo" and the line's first words.
