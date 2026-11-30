@@ -1569,7 +1569,7 @@ The tools' pages, Games:
 - /play/battery (Home battery game): Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have earned.
 - /tour (The tour): Twelve stops for a first visit, about eight minutes, one page each with Back and Next: the three tools, the grid, research, the price board and the digest, then the whole country: its regions, a storm across it, demand, trade and the resource map.
 - /learn/bill (What is on a bill): Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of each is the wholesale price of energy.
-- /learn/problems (Problem sets): Five sets of five questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money. Each answer is worked from the warehouse's tables.
+- /learn/problems (Problem sets): Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the whole country; and the ERW forecast's report card. Each answer is worked from the warehouse's tables or the page files built from them.
 - /play/ev (Should your family get an EV?): For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every number with its source, ready to print.
 
 The tools' pages, About:
