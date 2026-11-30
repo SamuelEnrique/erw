@@ -56,5 +56,10 @@
   "value": 0.007,
   "unit": "a year",
   "source": "NREL ATB 2025, utility-scale PV (the owner's ruling 7a of 18 October 2026)"
+ },
+ "tax_rate": {
+  "value": 0.21,
+  "unit": "share of taxable income",
+  "source": "Internal Revenue Code section 11, the federal corporate rate (decided by chain 795 on 29 November 2026)"
  }
 }

@@ -35,11 +35,12 @@
 // hour and settled against the hub's average of every hour, so the plant keeps all of its market revenue and pays the
 // hub's flat price on the block. An older set of assumptions without the two keys reads as no credit.
 
-export type Key = "capex" | "share" | "rate" | "term" | "fom" | "deg" | "life" | "hurdle" | "cshare" | "cprice" | "ppa" | "itc" | "ptc";
+export type Key = "capex" | "share" | "rate" | "term" | "fom" | "deg" | "life" | "hurdle" | "tax" | "cshare" | "cprice" | "ppa" | "itc" | "ptc";
 export type Assumptions = Record<Key, number>;
-/** The thirteen, in the order the page lists them (session 212: the contract's share and price; session 264: the PPA
- * term; session 353: the two tax credits last). */
-export const KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle", "cshare", "cprice", "ppa", "itc", "ptc"];
+/** The fourteen, in the order the page lists them (session 212: the contract's share and price; session 264: the PPA
+ * term; session 353: the two tax credits last; chain 795, 29 November 2026: the federal income tax rate, 21 by default,
+ * after the hurdle rate). */
+export const KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle", "tax", "cshare", "cprice", "ppa", "itc", "ptc"];
 /** The eight of session 186: the ones every asset's arithmetic reads the same way. */
 export const FINANCE_KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle"];
 /** Session 353: the contract's three, and the two tax credits. */
@@ -66,6 +67,8 @@ export type Spec = {
   short: (v: number) => string; words: (v: number) => string; plain: (v: number) => string;
   /** the source of the default, as the page prints it (the page adds the asset's own range to the two costs) */
   source: string;
+  /** what the default's hover says, when it has one */
+  hover?: string;
 };
 const n = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
 export const LAZARD = "Lazard, Levelized Cost of Energy+, June 2025";
@@ -102,6 +105,10 @@ export const SPECS: Record<Key, Spec> = {
     short: (v) => `life ${n(v)} years`, words: (v) => `project life ${n(v)} years`, plain: n, source: `${LAZARD}: the life of this asset` },
   hurdle: { key: "hurdle", letter: "h", label: "Hurdle rate", unit: "percent a year", min: 0, max: 40, whole: false, swing: 1, swingWords: "1 point",
     short: (v) => `hurdle ${n(v)}%`, words: (v) => `hurdle rate ${n(v)} percent`, plain: n, source: `${LAZARD}: "60% debt at an 8% interest rate and 40% equity at a 12% cost". The default is that cost of equity, ${HURDLE} percent: the NPV is to equity, after the debt payments` },
+  // chain 795 (29 November 2026): the federal income tax, the fourteenth assumption
+  tax: { key: "tax", letter: "w", label: "Federal income tax rate", unit: "percent of taxable income", min: 0, max: 60, whole: false, swing: 5, swingWords: "5 points",
+    short: (v) => `tax ${n(v)}%`, words: (v) => `federal income tax ${n(v)} percent`, plain: n, source: "The federal corporate rate, 21 percent of taxable income (Internal Revenue Code section 11)",
+    hover: "21 percent is the federal statute alone: no state income tax. Lazard's own after-tax figure for 60 percent debt at 8 percent and 40 percent equity at 12 percent, 7.7 percent (Levelized Cost of Energy+, June 2025, pages 9 and 12), implies a combined rate of about 40 percent. The tax is on income less fixed O&M, the debt's interest and depreciation; the credits are not income. Depreciation is the 5-year table, half-year convention (IRS Publication 946, table A-1), on the capital cost less half the investment tax credit (section 50(c)); the same table is used for a gas peaker, which the law writes off over more years, so a peaker's early tax is too low. A year's loss is used as it arises (a negative tax). Bonus depreciation, and which plants the law since 2025 still counts as five-year property, are not read. At 0 every figure is the one before tax." },
   // session 212: the contract. The unit's words depend on the asset (the page sets them from Contract.kind)
   cshare: { key: "cshare", letter: "n", label: "Contract share", unit: "percent", min: 0, max: 100, whole: false, swing: 10, swingWords: "10 points",
     short: (v) => `contract ${n(v)}%`, words: (v) => `contract share ${n(v)} percent`, plain: n, source: "No contract: the default is fully merchant. A contracted share is paid the contract price every month of the PPA term and earns nothing from the market. A solar or wind contract as generated is paid on the energy the plant still makes, which falls with the degradation; a block and a toll do not fall" },
@@ -126,7 +133,7 @@ export function contractUnits(kind: Contract["kind"]): { shareUnit: string; pric
 /** The defaults for an asset: its Lazard capital cost, fixed O&M and life (lib/merchant.ts, DEFAULTS), Lazard's
  * financing (60 percent debt at 8 percent, repaid over the life), and the two that no source in the repository gives. */
 export function defaultsOf(costs: { capex: number; fom: number; life: number; deg?: number }): Assumptions {
-  return { capex: costs.capex, share: 60, rate: 8, term: costs.life, fom: costs.fom, deg: costs.deg ?? 0, life: costs.life, hurdle: HURDLE, cshare: 0, cprice: 0, ppa: costs.life, itc: 0, ptc: 0 };
+  return { capex: costs.capex, share: 60, rate: 8, term: costs.life, fom: costs.fom, deg: costs.deg ?? 0, life: costs.life, hurdle: HURDLE, tax: TAX_RATE, cshare: 0, cprice: 0, ppa: costs.life, itc: 0, ptc: 0 };
 }
 
 /** One value brought inside its bounds, or to the default when it cannot be read. */
@@ -172,7 +179,7 @@ export function scenarioQuery(s: Scenarios, d: Assumptions): [string, string][] 
   return out;
 }
 /** Whether a parameter name is one of the scenarios' (so that the page's other links can carry or drop it). */
-export const isScenarioParam = (name: string) => name === "v" || /^[ab][csrtfdlhnpyix]$/.test(name);
+export const isScenarioParam = (name: string) => name === "v" || /^[ab][csrtfdlhnpyixw]$/.test(name);  // chain 795: w
 /** The scenarios' parameters of a query string, to append to another address of the page. A change of asset (or of a
  * battery's duration) drops the capital cost, the fixed O&M, the term, the life and (session 264) the PPA term, whose
  * defaults are the asset's. */
@@ -242,14 +249,39 @@ export const incomeInYear = (a: Assumptions, revKw: number, t: number, c: Contra
  * in the first PTC_YEARS years. 0 with neither (an older set of assumptions, without the keys, is read as none). */
 export const creditInYear = (a: Assumptions, t: number, c: Contract = NO_CONTRACT) =>
   (t === 0 ? ((a.itc ?? 0) / 100) * a.capex : 0) + (t >= 1 && t <= PTC_YEARS && (a.ptc ?? 0) > 0 ? (a.ptc ?? 0) * c.energyKw * (1 - a.deg / 100) ** (t - 1) : 0);
+/** Session 11408, decided by chain 795 on 29 November 2026 (the generator audit's finding 1,
+ * docs/reviews/generator-model-audit-2026-11-20.md): federal income tax at the scenario's rate (21 percent by default,
+ * Internal Revenue Code section 11), on income less fixed O&M, the debt's interest and depreciation (the credits
+ * are not income);
+ * depreciation by the 5-year MACRS table with the half-year convention (IRS Publication 946, table A-1), on a basis cut
+ * by half the investment tax credit (section 50(c)). A year's loss is used as it arises (a negative tax). The 12 percent
+ * hurdle is a cost of equity, a return after tax, so the flows it discounts are after tax. An older set of assumptions
+ * without the key is read as no tax, and at a rate of 0 every figure is the one before tax, to the last digit. */
+export const TAX_RATE = 21;
+export const MACRS5 = [0.2, 0.32, 0.192, 0.1152, 0.1152, 0.0576];
+/** The debt's interest in year t, USD per kW: the level loan's opening balance that year times the rate; 0 after the
+ * debt's years. */
+export function interestInYear(a: Assumptions, t: number): number {
+  const dy = debtYears(a), r = a.rate / 100, ds = debtService(a);
+  if (t > dy) return 0;
+  let bal = a.capex * (a.share / 100);
+  for (let k = 1; k < t; k++) bal -= ds - bal * r;
+  return bal * r;
+}
+/** Depreciation in year t, USD per kW: the basis (the capital cost less half the credit) times the MACRS share. */
+export const depreciationInYear = (a: Assumptions, t: number) => (t >= 1 && t <= MACRS5.length ? a.capex * (1 - (a.itc ?? 0) / 200) * MACRS5[t - 1] : 0);
+/** The federal income tax in year t, USD per kW (negative in a year of loss, used as it arises); 0 at a rate of 0. */
+export const taxInYear = (a: Assumptions, revKw: number, t: number, c: Contract = NO_CONTRACT) =>
+  (a.tax ?? 0) === 0 ? 0 : (a.tax / 100) * (incomeInYear(a, revKw, t, c) - a.fom - interestInYear(a, t) - depreciationInYear(a, t));
 /** The cash flows to equity, USD per kW, years 0 to the project life: the equity paid in at year 0, then each year's
  * income less fixed O&M less the debt payment while the debt lasts (session 353: plus the year's tax credits, when the
- * scenario holds one; with none the flows are what they were, to the last digit). */
+ * scenario holds one; with none the flows are what they were, to the last digit), less the year's federal income tax
+ * (chain 795, taxInYear). */
 export function flows(a: Assumptions, revKw: number, c: Contract = NO_CONTRACT): number[] {
   const ds = debtService(a), dy = debtYears(a);
   const credits = (a.itc ?? 0) > 0 || (a.ptc ?? 0) > 0;
   const out = [-a.capex * (1 - a.share / 100) + (credits ? creditInYear(a, 0, c) : 0)];  // session 11408, chain 795: the ITC at year 0, as on the battery page
-  for (let t = 1; t <= a.life; t++) out.push(incomeInYear(a, revKw, t, c) - a.fom - (t <= dy ? ds : 0) + (credits ? creditInYear(a, t, c) : 0));
+  for (let t = 1; t <= a.life; t++) out.push(incomeInYear(a, revKw, t, c) - a.fom - (t <= dy ? ds : 0) + (credits ? creditInYear(a, t, c) : 0) - taxInYear(a, revKw, t, c));
   return out;
 }
 /** Net present value of yearly cash flows at `ratePct` percent: the sum of flow t over (1 + rate)^t. */
@@ -261,8 +293,8 @@ export function npv(ratePct: number, fl: number[]): number {
 }
 export const IRR_LOW = -99, IRR_HIGH = 1000;   // the bracket, percent a year
 /** The internal rate of return, percent a year, by bisection between -99 and 1,000 percent. Null when the net present
- * value has the same sign at both ends of the bracket (no rate in it sets the value to zero: for example when no year's
- * cash flow is positive). Where the flows change sign more than once there can be several such rates; this returns the
+ * value has the same sign at both ends of the bracket (no one rate sets the value to zero: for example when no year's
+ * cash flow is positive, or, chain 795, when the last year's flow after tax is negative and two rates do). Where the flows change sign more than once there can be several such rates; this returns the
  * one the bisection reaches. */
 export function irr(fl: number[]): number | null {
   let lo = IRR_LOW, hi = IRR_HIGH;
@@ -315,7 +347,8 @@ export function breakevenToll(a: Assumptions, target = TARGET): number | null {
  * runs for the debt's years (session 264: for the PPA term), as every contract of this page does, and the uncontracted share earns the market's
  * revenue. NPV is a straight line in the price, so the price is exact: -NPV at a price of 0, over the present value of
  * one dollar of price on the contracted share through the contract's years (volumeFactor: as generated, on the energy
- * the plant still makes each year). It does not read the scenario's own contract
+ * the plant still makes each year; chain 795: a dollar of price is taxed like any income, so it is worth 1 less the tax
+ * rate). It does not read the scenario's own contract
  * price. Null when nothing is contracted or the contract has no energy to price; a value at or below 0 says NPV is
  * already at or above zero with the contracted share paid nothing. */
 export const ppaShare = (a: Assumptions) => ((a.cshare ?? 0) > 0 ? a.cshare : 100);
@@ -325,7 +358,7 @@ export function breakevenPpa(a: Assumptions, revKw: number, c: Contract = NO_CON
   const at0 = npv(a.hurdle, flows({ ...a, cshare: share, cprice: 0 }, revKw, c));
   const r = a.hurdle / 100, dy = contractYears(a);  // session 264: the PPA term's years
   let perDollar = 0;
-  for (let t = 1; t <= dy; t++) perDollar += ((share / 100) * unit * volumeFactor(a, c, t)) / (1 + r) ** t;  // session 11408, chain 795
+  for (let t = 1; t <= dy; t++) perDollar += ((share / 100) * unit * volumeFactor(a, c, t) * (1 - (a.tax ?? 0) / 100)) / (1 + r) ** t;  // session 11408, chain 795
   return perDollar > 0 ? -at0 / perDollar : null;
 }
 /** Session 235, "Make B a PPA": the scenario with the whole plant under contract at its breakeven PPA price, rounded up
@@ -356,7 +389,8 @@ export function sensitivity(a: Assumptions, revKw: number, c: Contract = NO_CONT
   const base = at(a);
   // session 212 (as session 211 on the battery): the contract's two rows only when the scenario holds a contract;
   // session 353: a tax credit's row only when the scenario holds that credit
-  const keys = [...FINANCE_KEYS, ...((a.cshare ?? 0) > 0 ? CONTRACT_KEYS : []), ...CREDIT_KEYS.filter((k) => (a[k] ?? 0) > 0)];
+  // chain 795: the tax rate's row only with a tax
+  const keys: Key[] = [...FINANCE_KEYS, ...((a.tax ?? 0) > 0 ? ["tax" as Key] : []), ...((a.cshare ?? 0) > 0 ? CONTRACT_KEYS : []), ...CREDIT_KEYS.filter((k) => (a[k] ?? 0) > 0)];
   const bars = keys.map((k): Bar => {
     const s = SPECS[k];
     const side = (dir: -1 | 1): Side | null => {

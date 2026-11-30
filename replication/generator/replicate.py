@@ -28,7 +28,7 @@ SITE_URL = "https://erw-flame.vercel.app/seller/erw_2026_generator_hourly.csv"
 # the mirror's module constants and the assumptions that set them
 CONSTANTS = {"MW": "mw", "FOM_USD_KW_YEAR": "fom_usd_kw_year", "CAPEX_USD_KW": "capex_usd_kw", "DEBT_SHARE": "debt_share",
              "DEBT_RATE": "debt_rate", "DEBT_YEARS": "debt_years", "HURDLE": "hurdle", "LIFE_YEARS": "life_years",
-             "PPA_YEARS": "ppa_years", "DEG": "degradation"}
+             "PPA_YEARS": "ppa_years", "DEG": "degradation", "TAX_RATE": "tax_rate"}
 
 
 def load(path):

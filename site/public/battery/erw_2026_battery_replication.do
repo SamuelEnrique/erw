@@ -18,9 +18,13 @@
 
 *   debt coverage, last twelve months, times: 2.58
 
-*   scenario A, NPV at the hurdle rate, USD for 100 MW: -70,423,260
+*   scenario A, NPV at the hurdle rate, USD per kW: -583.94
 
-*   scenario A, IRR, percent a year: -9.3
+*   scenario A, NPV at the hurdle rate, USD for 100 MW: -58,393,606
+
+*   scenario A, IRR, percent a year: none
+
+* (chain 795, 29 November 2026: after federal income tax at 21 percent, two rates set the NPV to zero, so no IRR; -70,423,260 and -9.3 before tax)
 
 *   scenario A, breakeven toll, USD per kW-month: 4.19
 
@@ -112,7 +116,7 @@ replace revenue_ecrs_usd = . if revenue_ecrs_usd == -999
 
 replace revenue_nspin_usd = . if revenue_nspin_usd == -999
 
-* The reader's inputs at their defaults: size, fixed O&M, and the debt (Lazard LCOE+ June 2025, its storage cases: 1110 USD per kW, 20 percent debt at 8 percent over 20 years; equity's cost of 12 percent is the hurdle rate; degradation 2.6 percent a year; a life of 20 years).
+* The reader's inputs at their defaults: size, fixed O&M, and the debt (Lazard LCOE+ June 2025, its storage cases: 1110 USD per kW, 20 percent debt at 8 percent over 20 years; equity's cost of 12 percent is the hurdle rate; degradation 2.6 percent a year; a life of 20 years; the federal income tax, 21 percent, Internal Revenue Code section 11).
 
 scalar s_mw = 100
 
@@ -134,6 +138,8 @@ scalar s_hurdle_pct = 12
 
 scalar s_toll_target = 1.25
 
+scalar s_tax_rate = 0.21
+
 * The term of the debt, cut to the project life; the level payment per dollar borrowed; the payments in USD for the size and per kW.
 
 scalar s_debt_years_used = min(s_debt_years, s_life_years)
@@ -144,7 +150,9 @@ scalar s_debt_service = round(s_capex_usd_kw * 1000 * s_debt_share * s_crf * s_m
 
 scalar s_debt_kw = s_capex_usd_kw * s_debt_share * s_crf
 
-* The NPV to equity, USD per kW, at the rate in s_rate_pct: equity paid in at year 0, then each year's revenue (cut by the degradation each year after the first) less fixed O&M less the debt payment while the debt lasts (finance.ts, flows and npv; no contract).
+* The NPV to equity, USD per kW, at the rate in s_rate_pct: equity paid in at year 0, then each year's revenue (cut by the degradation each year after the first) less fixed O&M less the debt payment while the debt lasts less the federal income tax (finance.ts, flows and npv; no contract).
+
+* Chain 795 (29 November 2026): the tax is s_tax_rate of revenue less fixed O&M, the debt's interest (the level loan's opening balance times the rate) and depreciation (the 5-year MACRS shares, half-year convention, of the capital cost; no credit); a year's loss is used as it arises (a negative tax).
 
 capture program drop erw_npv
 
@@ -152,8 +160,15 @@ program define erw_npv
 
     scalar s_npv = -s_capex_usd_kw * (1 - s_debt_share)
 
+    scalar s_balance = s_capex_usd_kw * s_debt_share
+
     forvalues t = 1/`=s_life_years' {
-        scalar s_npv = s_npv + (s_rev_kw * (1 - s_degradation)^(`t' - 1) - s_fom_usd_kw_year - cond(`t' <= s_debt_years_used, s_debt_kw, 0)) / (1 + s_rate_pct / 100)^`t'
+        scalar s_interest = cond(`t' <= s_debt_years_used, s_balance * s_debt_rate, 0)
+        scalar s_macrs = cond(`t' == 1, 0.2, cond(`t' == 2, 0.32, cond(`t' == 3, 0.192, cond(`t' == 4 | `t' == 5, 0.1152, cond(`t' == 6, 0.0576, 0)))))
+        scalar s_before = s_rev_kw * (1 - s_degradation)^(`t' - 1) - s_fom_usd_kw_year
+        scalar s_tax_t = s_tax_rate * (s_before - s_interest - s_capex_usd_kw * s_macrs)
+        scalar s_npv = s_npv + (s_before - cond(`t' <= s_debt_years_used, s_debt_kw, 0) - s_tax_t) / (1 + s_rate_pct / 100)^`t'
+        scalar s_balance = s_balance - cond(`t' <= s_debt_years_used, s_debt_kw - s_interest, 0)
     }
 
 end
@@ -284,14 +299,16 @@ if s_irr != . display "scenario A, IRR, percent a year: " %9.1f s_irr
 
 display "scenario A, breakeven toll, USD per kW-month: " %9.2f (s_toll_target * s_debt_kw + s_fom_usd_kw_year) / 12
 
-* The merchant tail: the years of the life after the debt's, and the present value at the hurdle rate of their revenue less fixed O&M.
+* The merchant tail: the years of the life after the debt's, and the present value at the hurdle rate of their revenue less fixed O&M, after the federal income tax (no debt is left; the depreciation of years 1 to 6 counts only where the tail begins before year 7).
 
 scalar s_tail_years = max(0, s_life_years - s_debt_years_used)
 
 scalar s_tail = 0
 
 forvalues t = 1/`=s_life_years' {
-    if `t' > s_debt_years_used scalar s_tail = s_tail + (s_rev_kw * (1 - s_degradation)^(`t' - 1) - s_fom_usd_kw_year) / (1 + s_hurdle_pct / 100)^`t'
+    scalar s_macrs = cond(`t' == 1, 0.2, cond(`t' == 2, 0.32, cond(`t' == 3, 0.192, cond(`t' == 4 | `t' == 5, 0.1152, cond(`t' == 6, 0.0576, 0)))))
+    scalar s_before = s_rev_kw * (1 - s_degradation)^(`t' - 1) - s_fom_usd_kw_year
+    if `t' > s_debt_years_used scalar s_tail = s_tail + (s_before - s_tax_rate * (s_before - s_capex_usd_kw * s_macrs)) / (1 + s_hurdle_pct / 100)^`t'
 }
 
 display "scenario A, merchant tail, years: " s_tail_years ", USD for 100 MW: " %15.0fc round(s_tail * 1000 * s_mw)

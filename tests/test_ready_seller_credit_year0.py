@@ -4,7 +4,7 @@ for the investment tax credit on both pages, year 0 against the equity paid in, 
 
 Both libraries (run by Node), the same 4-hour battery at USD 1,110 and a 30 percent credit: each adds 333 to year 0
 and nothing to year 1, so both raise NPV by 333.00 (the generator page gave 297.32). The default solar plant's credit is
-worth 412.50 (it was 368.30). A production credit still starts in year 1. The decision and the note say year 0."""
+worth 412.50 (it was 368.30). Before tax (a rate of 0), since the credit also cuts the depreciation that the tax counts. A production credit still starts in year 1. The decision and the note say year 0."""
 import json
 import os
 import subprocess
@@ -18,9 +18,9 @@ BATTERY = "file:///" + os.path.join(ROOT, "site", "lib", "battery", "finance.ts"
 class OneCreditYear(unittest.TestCase):
     def test_both_pages_take_the_credit_at_year_0(self):
         js = ("const S = await import(process.argv[1]); const B = await import(process.argv[2]);"
-              "const s = S.defaultsOf({ capex: 1110, fom: 22, life: 20, deg: 2.6 });"
-              "const b = B.defaultsOf({ capex: 1110, fom: 22 });"
-              "const so = S.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 });"
+              "const s = { ...S.defaultsOf({ capex: 1110, fom: 22, life: 20, deg: 2.6 }), tax: 0 };"
+              "const b = { ...B.defaultsOf({ capex: 1110, fom: 22 }), tax: 0 };"
+              "const so = { ...S.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 }), tax: 0 };"
               "const c = { kind: 'energy', energyKw: 2.5799, shape: 'generated', flat: null };"
               "const R = 81.4022;"
               "const sd = S.flows({ ...s, itc: 30 }, R).map((v, i) => v - S.flows(s, R)[i]);"
