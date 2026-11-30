@@ -14,9 +14,9 @@
 
 *   energy for 100 MW, MWh: 876,000
 
-*   power per GPU-hour, USD: 0.0684
+*   power per GPU-hour, USD: 0.0671
 
-*   GPUs that 100 MW powers: 49,310
+*   GPUs that 100 MW powers: 50,277
 
 *   the hub beside it, a flat load, USD per MWh: 32.51
 
@@ -54,7 +54,7 @@ replace hub_rt_usd_mwh = . if hub_rt_usd_mwh == -99999
 
 scalar s_mw = 100
 
-scalar s_gpu_kw = 1.3
+scalar s_gpu_kw = 1.275
 
 scalar s_pue = 1.56
 

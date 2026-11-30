@@ -122,7 +122,7 @@ The mirror: **13 of 13 inside the tolerance.**
 |---|---|---|
 | The load | flat, 100 MW, at `LZ_NORTH`, buying every hour at the real-time price with no hedge | the page's default |
 | What is counted | market energy alone: no delivery, transmission, capacity or ancillary charge (Texas's delivery charges in their own table, never added) | the page's rule, said under the figure |
-| Power per GPU | 1.3 kW | NVIDIA DGX H100 datasheet: 8 GPUs, 10.2 kW maximum system power |
+| Power per GPU | 1.275 kW (1.3 until chain 795, 29 November 2026) | NVIDIA DGX H100 datasheet: 8 GPUs, 10.2 kW maximum system power |
 | Facility overhead ratio (PUE) | 1.56 | Uptime Institute, Global Data Center Survey 2024 |
 | Present value | 20 years at 9.6 percent, prices unchanged | Lazard's WACC (0.6 x 8 + 0.4 x 12); no cited term or forecast is held, so the plain defaults |
 
@@ -149,7 +149,7 @@ log close
 **Expected:**
 
 - the last twelve months: 2025-11 to 2026-10; market energy, a flat load: 34.07 USD per MWh (34.0714)
-- cost for 100 MW: USD 29,846,522; power per GPU-hour: 0.0691; GPUs that 100 MW powers: 49,310
+- cost for 100 MW: USD 29,846,522; power per GPU-hour: 0.0678; GPUs that 100 MW powers: 50,277 (at 1.275 kW a GPU since chain 795, 29 November 2026; 0.0691 and 49,310 before)
 - bought day-ahead, the same twelve months: 35.70
 - a bad month: 2026-08, 37.88 USD per MWh
 - hours at or above USD 1,000: 4; a flat 100 MW load paid USD 446,175 in them
