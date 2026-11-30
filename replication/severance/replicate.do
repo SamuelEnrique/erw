@@ -12,7 +12,8 @@
 *   default oil price, WTI Cushing, mean of 2026-10 (USD per bbl): 102.07
 *   default gas price, Henry Hub, mean of 2026-10 (USD per MMBtu): 2.99
 *   Texas oil, 1,000 bbl, tax at the base rate (USD): 4695.22
-*   Texas gas, 10,000 Mcf, tax at the base rate (USD): 2242.50
+*   Texas gas, 10,000 Mcf, tax at the base rate (USD): 2242.50 with one Mcf priced as one MMBtu, as it was then;
+*     since 29 November 2026, at 1.034 MMBtu per Mcf (EIA, 2024): 2318.74 (2318.745, half a cent on the line)
 *   Louisiana oil, 1,000 bbl, well completed before July 1, 2025 (USD): 12758.75
 *   New Mexico oil, 1,000 bbl, no district chosen (USD): 7287.80
 *
@@ -35,8 +36,8 @@ display "default gas price, Henry Hub, mean of `month' (USD per MMBtu): " %9.2f 
 * 3: Texas oil, 4.6 percent of market value or 4.6 cents a barrel, whichever is greater (Tax Code Sec. 202.052(a))
 display "Texas oil, 1,000 bbl, tax at the base rate (USD): " %12.2f max(1000 * oil * 0.046, 1000 * 0.046)
 
-* 4: Texas gas, 7.5 percent of market value (Sec. 201.052(a)); one Mcf priced as one MMBtu
-display "Texas gas, 10,000 Mcf, tax at the base rate (USD): " %12.2f 10000 * gas * 0.075
+* 4: Texas gas, 7.5 percent of market value (Sec. 201.052(a)); one Mcf priced as 1.034 MMBtu (EIA's heat content, 2024)
+display "Texas gas, 10,000 Mcf, tax at the base rate (USD): " %12.2f 10000 * gas * 1.034 * 0.075
 
 * 5: Louisiana oil from a well completed before July 1, 2025, 12.5 percent of value (La. R.S. 47:633)
 display "Louisiana oil, 1,000 bbl, well completed before July 1, 2025 (USD): " %12.2f 1000 * oil * 0.125

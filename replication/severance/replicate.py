@@ -89,6 +89,17 @@ def daily_prices(tables):
     return out
 
 
+def mmbtu_per_mcf():
+    """The note, "Default prices": one Mcf is EIA's heat content of natural gas, 1,034 Btu a cubic foot (2024), 1.034 MMBtu,
+    the one figure of site/data/forecast/gas.json."""
+    with open(os.path.join(SITE, "data", "forecast", "gas.json"), encoding="utf-8") as f:
+        return json.load(f)["btu_per_cf"] / 1000
+
+
+def per_mcf(usd_per_mmbtu):
+    return round(usd_per_mmbtu * mmbtu_per_mcf(), 5)
+
+
 def month_means(by_month, since="2023-01"):
     return {m: (round2(sum(xs) / len(xs)), len(xs)) for m, xs in by_month.items() if m >= since}
 
@@ -217,7 +228,7 @@ def calculator(rules, cases, defaults, out):
         if price == "default":
             if defaults[kind] is None:
                 continue
-            price = defaults[kind]["value"]
+            price = per_mcf(defaults[kind]["value"]) if kind == "gas" else defaults[kind]["value"]
         rate = 0.0
         if c.get("district"):
             rate = next(d["rate"] for d in rules.districts(c["product"]) if d["label"] == c["district"])
@@ -642,7 +653,7 @@ def main():
             o = rules.option("TX", p, o_id)
             if o:
                 words["rules|%s|latest_period" % o_id] = o["certified"]["as_of"]
-    book = {"oil": month_means(wti), "gas": month_means(hh)}
+    book = {"oil": month_means(wti), "gas": {m: (per_mcf(v), n) for m, (v, n) in month_means(hh).items()}}
     out["lease|prices|oil_months"], out["lease|prices|gas_months"] = len(book["oil"]), len(book["gas"])
     sample_lease(rules, book, out, words)
     real_leases(rules, a.tables, book, out, words)

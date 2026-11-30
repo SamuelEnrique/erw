@@ -81,7 +81,7 @@ async function main() {
   const latest = (id) => Object.values(rules.states).flatMap((st) => Object.values(st.products)).flatMap((pr) => pr.options).find((o) => o.id === id)?.certified?.prices[0]?.period;
   for (const c of cases) {
     const prod = rules.states[c.state].products[c.product];
-    const price = c.price === "default" ? (c.product === "gas" ? hh?.value : wti?.value) : c.price;
+    const price = c.price === "default" ? (c.product === "gas" ? (hh ? P.perMcf(hh.value) : undefined) : wti?.value) : c.price;
     if (price === undefined) { words[`calc|${c.id}`] = "no default price held"; continue; }
     const d = c.district ? prod.base.find((b) => b.rate === "district").districts.list.find((q) => q.label === c.district) : null;
     const x = {

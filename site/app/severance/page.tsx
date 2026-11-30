@@ -4,6 +4,7 @@ import { Brand } from "@/components/Brand";
 import { Cite } from "@/components/Cite";
 import { Section } from "@/components/Section";
 import rulesJson from "@/data/severance_rules.json";
+import { perMcf, perMcfWords } from "@/lib/leaseprices";
 import { latestMonthMean } from "@/lib/leaseprices";
 import { gasMonthMeans, monthMeans } from "@/lib/leaseprices";  // the report period's own month in the price box (chain 795)
 import type { MonthPrice, Rules } from "@/lib/severance";
@@ -66,10 +67,10 @@ async function CalculatorView() {
   const means = { oil: wm.ok ? held(wm.data) : {}, gas: hm.ok ? held(hm.data) : {} };
   const w = wti.ok ? wti.data : null, h = hh.ok ? hh.data : null;
   const prices = {
-    oil: w?.value ?? null, gas: h?.value ?? null,
+    oil: w?.value ?? null, gas: h ? perMcf(h.value) : null,
     label: {
       oil: w ? `WTI Cushing, the mean of ${w.n} daily EIA spot prices in ${w.month}, $${w.value.toFixed(2)} per barrel` : "not held: enter a price",
-      gas: h ? `Henry Hub, the mean of ${h.n} daily EIA spot prices in ${h.month}, $${h.value.toFixed(2)} per MMBtu, applied per Mcf as if one Mcf held one MMBtu` : "not held: enter a price",
+      gas: h ? `Henry Hub, the mean of ${h.n} daily EIA spot prices in ${h.month}, $${h.value.toFixed(2)} per MMBtu${perMcfWords(h.value)}` : "not held: enter a price",
     },
   };
   return (

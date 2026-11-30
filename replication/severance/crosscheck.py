@@ -184,7 +184,9 @@ def main():
                              "with refunds and late reports"
                              % ((ours / got["Oil Production Tax"] - 1) * 100)))
         if hh and all(m in gasp and m in hh for m in gas_months):
-            ours = sum(gasp[m] * 1000 * hh[m] * 0.075 for m in gas_months)       # MMcf to Mcf; one Mcf priced as one MMBtu
+            with open(os.path.join(HERE, "..", "..", "site", "data", "forecast", "gas.json"), encoding="utf-8") as f:
+                heat = json.load(f)["btu_per_cf"] / 1000                            # one Mcf priced as 1.034 MMBtu (EIA, 2024)
+            ours = sum(gasp[m] * 1000 * hh[m] * heat * 0.075 for m in gas_months)  # MMcf to Mcf
             rows.append(("Texas natural gas production tax, fiscal %d: 7.5 percent of EIA's marketed production at the Henry Hub monthly mean, USD" % fy, round(ours),
                          round(got["Natural Gas Production Tax"]), doc, round(ours - got["Natural Gas Production Tax"]),
                          "ours is %.0f percent %s. What moves it, none of it measured here: Henry Hub is not the price at a Texas well; high-cost gas pays a reduced rate and "

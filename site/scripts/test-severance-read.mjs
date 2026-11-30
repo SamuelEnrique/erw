@@ -30,7 +30,7 @@ const { compute } = await import("../lib/severance.ts");
 const L = await import("../lib/lease.ts");
 
 // the default prices as the page gave them on 16 November 2026 (October 2026's means of eia_fuel_spot_prices)
-const prices = { oil: 102.07, gas: 2.99, label: { oil: "WTI Cushing, the mean of 22 daily EIA spot prices in 2026-10, $102.07 per barrel", gas: "Henry Hub, the mean of 22 daily EIA spot prices in 2026-10, $2.99 per MMBtu, applied per Mcf as if one Mcf held one MMBtu" } };
+const prices = { oil: 102.07, gas: 2.99, label: { oil: "WTI Cushing, the mean of 22 daily EIA spot prices in 2026-10, $102.07 per barrel", gas: "Henry Hub, the mean of 22 daily EIA spot prices in 2026-10, $2.99 per MMBtu, times 1.034 MMBtu per Mcf (EIA's heat content of natural gas, 1,034 Btu a cubic foot, 2024): $3.09166 per Mcf" } };
 const ORDER = ["state", "product", "volume", "price", "variant", "district", "royaltyPct", "trucking", "transport", "option", "param", "tier", "period", "credit"];
 const calc = (o) => {
   first = {}; at = 0;

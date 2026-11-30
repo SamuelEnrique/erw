@@ -2,9 +2,20 @@
 // the lease page, unchanged): the monthly means of the warehouse's EIA daily spot prices since 2023.
 import { series } from "@/lib/data";
 import type { PricePoint } from "@/lib/lease";
+import gasData from "@/data/forecast/gas.json";
 
 const T = "eia_fuel_spot_prices";
 const SINCE = "2023-01-01T00:00:00Z";
+
+/** Henry Hub is quoted per MMBtu and gas is taxed per Mcf: one Mcf is 1.034 MMBtu, EIA's heat content of natural gas in 2024
+ * (1,034 Btu a cubic foot), the figure /impact prices with. One constant in one place, site/data/forecast/gas.json
+ * (btu_per_cf), for the calculator, the Lease tab and the lease finder (decided by chain 795 on 29 November 2026; one Mcf
+ * was priced as one MMBtu until then). */
+export const MMBTU_PER_MCF = gasData.btu_per_cf / 1000;
+/** A price per MMBtu as a price per Mcf; a price in cents keeps every digit (2.99 reads 3.09166) */
+export const perMcf = (perMmbtu: number) => Math.round(perMmbtu * gasData.btu_per_cf * 100) / 1e5;
+/** The words beside a Henry Hub price: how it becomes a price per Mcf, with the year of the heat content */
+export const perMcfWords = (perMmbtu: number) => `, times ${MMBTU_PER_MCF} MMBtu per Mcf (EIA's heat content of natural gas, ${gasData.btu_per_cf.toLocaleString("en-US")} Btu a cubic foot, ${gasData.btu_per_cf_source.year}): $${perMcf(perMmbtu)} per Mcf`;
 
 /** The mean of each calendar month of an EIA daily spot series since 2023; the latest month is labeled as partial. */
 export async function monthMeans(entity: string, name: string, unit: string, per: string): Promise<Record<string, PricePoint>> {
@@ -29,10 +40,11 @@ export async function monthMeans(entity: string, name: string, unit: string, per
   return out;
 }
 
-/** The gas prices of the Lease tab and the lease finder: the monthly means of Henry Hub, as prices per Mcf (chain 795: one
- * name for what the three places asked for, word for word) */
+/** The gas prices of the Lease tab and the lease finder: the monthly means of Henry Hub, as prices per Mcf at the one
+ * heat content (MMBTU_PER_MCF); the three places ask for them by this name */
 export async function gasMonthMeans(): Promise<Record<string, PricePoint>> {
-  return monthMeans("eia:henry_hub", "Henry Hub", "per MMBtu", ", applied per Mcf as if one Mcf held one MMBtu");
+  const book = await monthMeans("eia:henry_hub", "Henry Hub", "per MMBtu", "");
+  return Object.fromEntries(Object.entries(book).map(([m, p]) => [m, { ...p, value: perMcf(p.value), label: p.label + perMcfWords(p.value) }]));
 }
 
 /** Session 7502 (chain 304): the first instant the calculator's default price asks the table from: the first day (UTC)
