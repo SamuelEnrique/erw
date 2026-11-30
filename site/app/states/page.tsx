@@ -9,7 +9,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { FUEL_COLOR, FUEL_WORDS } from "@/lib/mixpage";
 import {
   CO2_WORDS, GAS_WORDS, GEN_SOURCES, SECTORS, SEDS_WORDS, TECH_WORDS, atYear, byYearTable, genShare, gridRegion, lastCo2, lastWholeYear, monthPoints,
-  readIndex, readState, sharePoints, wholeGenYears, yearOfMonths, yearPoints, type Arr, type StateFile,
+  readIndex, readState, retailNewest, sharePoints, wholeGenYears, yearOfMonths, yearPoints, type Arr, type Retail, type StateFile,
 } from "@/lib/states";
 import { StatesDecisions } from "./Decisions";
 
@@ -50,6 +50,13 @@ function Fig({ v, src, k, fmt, reason }: { v: number | null | undefined; src: st
 /** The words of a part's source with its ERW table and vintage, for a hover. */
 const srcOf = (p: { source?: string; table: string; vintage?: string }, more?: string) =>
   `${p.source ?? ""}, as the ERW's table ${p.table} holds it${p.vintage ? ` (newest: ${p.vintage})` : ""}.${more ? ` ${more}` : ""}`;
+/** Session 11412 (changed since the states audit, finding 1): the retail part reads two tables whose newest months can
+ * differ (on 26 November EIA's prices reached September 2026 and the sales August), and the file's one vintage is the
+ * later of the two; each table is named with its own newest month, read from the file's monthly arrays. */
+const retailSrcOf = (r: Retail, more?: string) => {
+  const { sales, price } = retailNewest(r);
+  return `${r.source ?? ""}, as the ERW's tables ${r.table} (sales${sales ? `, newest: ${sales}` : ""}) and ${r.price_table} (prices${price ? `, newest: ${price}` : ""}) hold them.${more ? ` ${more}` : ""}`;
+};
 
 function Form({ children, anchor, keep }: { children: ReactNode; anchor: string; keep: Record<string, string> }) {
   return (
@@ -121,7 +128,7 @@ function Changed({ f }: { f: StateFile }) {
 function Buys({ f }: { f: StateFile }) {
   const r = f.retail;
   if (!r.months) return <Missing what="retail" reason={r.reason} />;
-  const src = srcOf(r, `EIA's average price as the ERW's table ${r.price_table} holds it. ${r.revenue_note}`);
+  const src = retailSrcOf(r, r.revenue_note);
   return (
     <ToolTable
       minWidth={640}
@@ -291,7 +298,7 @@ function Side({ a, b }: { a: StateFile; b: StateFile }) {
       rows={[
         row("Net generation, last twelve months (TWh)", "gen", a.generation.last12?.total_mwh, b.generation.last12?.total_mwh, srcOf(a.generation), twh),
         ...GEN_SOURCES.slice(0, 6).map((s) => row(`${FUEL_WORDS[s]} share, last twelve months`, `sh-${s}`, a.generation.last12?.share_pct[s], b.generation.last12?.share_pct[s], srcOf(a.generation), pct)),
-        ...SECTORS.filter((s) => s.key !== "transportation").map((s) => row(`Average price, ${s.label.toLowerCase()} (cents a kWh)`, `p-${s.key}`, a.retail.last12?.by_sector[s.key].price_usd_per_mwh, b.retail.last12?.by_sector[s.key].price_usd_per_mwh, srcOf(a.retail), cents)),
+        ...SECTORS.filter((s) => s.key !== "transportation").map((s) => row(`Average price, ${s.label.toLowerCase()} (cents a kWh)`, `p-${s.key}`, a.retail.last12?.by_sector[s.key].price_usd_per_mwh, b.retail.last12?.by_sector[s.key].price_usd_per_mwh, retailSrcOf(a.retail), cents)),
         row("Operating capacity (GW)", "cap", a.plants.capacity_total_mw, b.plants.capacity_total_mw, srcOf(a.plants), gw),
         row(`CO2 from power, ${ca?.year ?? ""} / ${cb?.year ?? ""} (million t)`, "co2", ca?.tons, cb?.tons, srcOf(a.co2), mt),
         row("CO2 per MWh generated (kg)", "rate", ca?.rate, cb?.rate, srcOf(a.co2), one1),
@@ -350,7 +357,7 @@ export default async function StatesPage({ searchParams }: { searchParams: Promi
       <HeadlineRow>
         <HeadlineNumber label="Net generation, last twelve months" value={<Fig v={g12?.total_mwh} src={srcOf(A.generation)} k="h-gen" fmt={twh} reason={A.generation.reason} />} unit="TWh" note={g12 ? span(g12.from, g12.to) : undefined} />
         <HeadlineNumber label="Largest source" value={<Fig v={topSrc && g12 ? g12.share_pct[topSrc] : null} src={srcOf(A.generation)} k="h-top" fmt={pct} reason={A.generation.reason} />} note={topSrc ? `${FUEL_WORDS[topSrc]}, of the twelve months' generation` : undefined} />
-        <HeadlineNumber label="Average retail price, all sectors" value={<Fig v={priceAll} src={srcOf(A.retail, A.retail.revenue_note)} k="h-price" fmt={cents} reason={A.retail.reason} />} unit="cents a kWh" note="the last twelve months" />
+        <HeadlineNumber label="Average retail price, all sectors" value={<Fig v={priceAll} src={retailSrcOf(A.retail, A.retail.revenue_note)} k="h-price" fmt={cents} reason={A.retail.reason} />} unit="cents a kWh" note="the last twelve months" />
         <HeadlineNumber label={`CO2 from power, ${co2?.year ?? ""}`} value={<Fig v={co2?.tons} src={srcOf(A.co2)} k="h-co2" fmt={mt} reason={A.co2.reason} />} unit="million t" note={co2?.rate ? `${one1(co2.rate)} kg per MWh generated` : undefined} />
       </HeadlineRow>
 
@@ -387,10 +394,10 @@ export default async function StatesPage({ searchParams }: { searchParams: Promi
         <Form anchor="buys" keep={keep([])}>
           <AutoSubmitSelect name="sector" value={priceSector} options={SECTORS.map((s) => ({ value: s.key, label: s.label }))} label="Price of" />
         </Form>
-        <ChartFrame title={`Average retail price, ${SECTORS.find((s) => s.key === priceSector)?.label.toLowerCase()}, cents a kWh`} tip={<Hint words=" (source)" why={srcOf(A.retail)} />}>
+        <ChartFrame title={`Average retail price, ${SECTORS.find((s) => s.key === priceSector)?.label.toLowerCase()}, cents a kWh`} tip={<Hint words=" (source)" why={retailSrcOf(A.retail)} />}>
           <LineChart lines={priceLines} unit="cents/kWh" x="month" ariaLabel={`Average retail price by month, ${places.map((p) => p.name).join(" and ")}`} />
         </ChartFrame>
-        <ChartFrame title={`${A.name}: electricity sold by sector, GWh a month`} tip={<Hint words=" (source)" why={srcOf(A.retail)} />}>
+        <ChartFrame title={`${A.name}: electricity sold by sector, GWh a month`} tip={<Hint words=" (source)" why={retailSrcOf(A.retail)} />}>
           <LineChart lines={salesLines} unit="GWh" x="month" ariaLabel={`Electricity sold by sector by month, ${A.name}`} />
         </ChartFrame>
       </ToolSection>

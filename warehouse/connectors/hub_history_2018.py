@@ -12,7 +12,7 @@ The rows, columns, markets and rules are hub_history.py's (its completeness per 
 5-minute real-time prices), unchanged; this step names the table, says which operators it holds and why the others are
 not in it, and registers the sources for it. Operators (docs/methods/hub_prices_history_2018.md):
   SPP      pulled: SPPNORTH_HUB, day-ahead hourly and real-time 15-minute means, from SPP's portal file browser;
-           SPPSOUTH_HUB from 1 January 2021 the same way (session 11200, chain 760: predict data request 21)
+           SPPSOUTH_HUB from 1 July 2018 the same way (session 11200, chain 760: predict data request 21)
   CAISO    not in it: OASIS keeps about 39 months, so its own archive holds nothing before July 2023
   NYISO    not pulled: license needed under the hold of 21 October 2026 (docs/licenses.md)
   ISO-NE   not pulled: license needed under the same hold
@@ -31,7 +31,7 @@ import iso_prices as ip  # noqa: E402
 
 NAME = "iso_hub_prices_history_2018"
 SRC = "iso_hub_prices_history"
-NOTE = ("Operators: SPP only (SPPNORTH_HUB from July 2018; SPPSOUTH_HUB from January 2021, session 11200). Not in it: CAISO (OASIS keeps about 39 months: nothing before July 2023), "
+NOTE = ("Operators: SPP only (SPPNORTH_HUB from July 2018; SPPSOUTH_HUB from July 2018 too, session 11200). Not in it: CAISO (OASIS keeps about 39 months: nothing before July 2023), "
         "NYISO and ISO-NE (license needed under the hold of 21 October 2026), MISO (paused since 4 October 2026), PJM (not "
         "pulled). Method: docs/methods/hub_prices_history_2018.md.")
 

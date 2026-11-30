@@ -4,7 +4,7 @@
  "kind": "econometric",
  "params": {
   "series": "ercot_north_rt",
-  "control": "nyiso_nyc_rt",
+  "control": "spp_south_da",
   "event": "uri_2021",
   "year": 2024,
   "month": 5,
@@ -13,7 +13,7 @@
  },
  "inputs_words": {
   "series": "ERCOT North Hub real-time price",
-  "control": "NYISO New York City real-time price",
+  "control": "SPP South Hub day-ahead price",
   "date": "7 February 2021, the first day of Winter Storm Uri",
   "window": "14 days before and after"
  },
@@ -21,33 +21,929 @@
   "ercot_hub_prices_daily",
   "iso_zone_prices_history"
  ],
- "computed_at": "2026-11-28T12:37:27Z",
+ "computed_at": "2026-11-28T18:39:14Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): analysis impact_study: IMPACT OF AN EVENT ON A SERIES",
-  "Computed 2026-11-28T12:37:27Z by warehouse/analysis/findings/impact_study.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-11-28T18:39:14Z by warehouse/analysis/findings/impact_study.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
   "Rows: one per day from 3 windows before the date to the window's last day: t (days from the date); period (lead or before or after); after; in_window; series_value; control_value; diff (series minus control)",
-  "Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: NYISO New York City real-time price (iso_zone_prices_history); date 2021-02-07; window 14 days"
+  "Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: SPP South Hub day-ahead price (iso_zone_prices_history); date 2021-02-07; window 14 days"
  ],
  "source_line": "Source: ERW tables ercot_hub_prices_daily and iso_zone_prices_history.",
- "subtitle": "Not computed: the request cannot be answered as asked",
- "refusal": "The control, NYISO New York City real-time price, is a price of a grid held for a license: its publisher's terms ask for written permission, and none is recorded (license needed). Pick another.",
+ "subtitle": "ERCOT North Hub real-time price: a rise of USD 3,025.91 per MWh around 7 February 2021; the control: a rise of USD 1,006.23 per MWh",
  "chart": {
-  "kind": "none",
-  "x": [],
-  "x_label": "",
-  "series": []
+  "kind": "flag_line",
+  "x": [
+   "2021-01-24",
+   "2021-01-25",
+   "2021-01-26",
+   "2021-01-27",
+   "2021-01-28",
+   "2021-01-29",
+   "2021-01-30",
+   "2021-01-31",
+   "2021-02-01",
+   "2021-02-02",
+   "2021-02-03",
+   "2021-02-04",
+   "2021-02-05",
+   "2021-02-06",
+   "2021-02-07",
+   "2021-02-08",
+   "2021-02-09",
+   "2021-02-10",
+   "2021-02-11",
+   "2021-02-12",
+   "2021-02-13",
+   "2021-02-14",
+   "2021-02-15",
+   "2021-02-16",
+   "2021-02-17",
+   "2021-02-18",
+   "2021-02-19",
+   "2021-02-20"
+  ],
+  "x_label": "day; the 14 days from 7 February 2021 are marked",
+  "series": [
+   {
+    "name": "ERCOT North Hub real-time price",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     18.2329,
+     15.249,
+     26.4328,
+     18.5569,
+     18.6545,
+     15.8463,
+     9.4781,
+     18.6783,
+     21.3591,
+     18.5969,
+     21.4506,
+     16.5309,
+     19.4675,
+     61.9589,
+     18.2116,
+     18.4652,
+     73.2311,
+     82.8428,
+     473.6683,
+     383.8127,
+     1931.4656,
+     2435.5375,
+     6807.3285,
+     8993.5153,
+     9025.9716,
+     9000.4368,
+     3409.2944,
+     9.4069
+    ]
+   },
+   {
+    "name": "control: SPP South Hub day-ahead price",
+    "type": "line",
+    "unit": "USD/MWh",
+    "values": [
+     19.83642083333333,
+     19.79777916666667,
+     27.859099999999998,
+     27.737395833333334,
+     27.766787499999996,
+     18.898062499999998,
+     7.026116666666667,
+     13.386754166666668,
+     28.1808625,
+     18.349529166666667,
+     22.89323333333333,
+     6.471391666666666,
+     27.948700000000002,
+     25.809970833333335,
+     31.741879166666667,
+     34.325404166666665,
+     49.5718625,
+     54.460762499999994,
+     72.96812916666667,
+     139.1929875,
+     150.60097916666666,
+     249.3443583333333,
+     2382.3979125,
+     3060.0811541666667,
+     2392.5840791666665,
+     3489.3108708333334,
+     2147.5969125,
+     125.0076375
+    ]
+   }
+  ],
+  "mark_area": {
+   "from": "2021-02-07",
+   "to": "2021-02-20",
+   "label": "after"
+  },
+  "y_left_label": "USD/MWh",
+  "decimals": 2
  },
- "callouts": [],
- "why": "",
- "footnote": "Nothing was drawn and no number was computed. The rule: at least 5 days held by both series on each side of the date, a control that is another series in the same unit, a date inside what both hold. Method: docs/methods/automated_analysis_findings.md, the impact study. NYISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
- "numbers": {},
+ "more_charts": [
+  {
+   "title": "Before the date: did the two move in parallel?",
+   "spec": {
+    "kind": "flag_line",
+    "x": [
+     "2020-12-27",
+     "2020-12-28",
+     "2020-12-29",
+     "2020-12-30",
+     "2020-12-31",
+     "2021-01-01",
+     "2021-01-02",
+     "2021-01-03",
+     "2021-01-04",
+     "2021-01-05",
+     "2021-01-06",
+     "2021-01-07",
+     "2021-01-08",
+     "2021-01-09",
+     "2021-01-10",
+     "2021-01-11",
+     "2021-01-12",
+     "2021-01-13",
+     "2021-01-14",
+     "2021-01-15",
+     "2021-01-16",
+     "2021-01-17",
+     "2021-01-18",
+     "2021-01-19",
+     "2021-01-20",
+     "2021-01-21",
+     "2021-01-22",
+     "2021-01-23",
+     "2021-01-24",
+     "2021-01-25",
+     "2021-01-26",
+     "2021-01-27",
+     "2021-01-28",
+     "2021-01-29",
+     "2021-01-30",
+     "2021-01-31",
+     "2021-02-01",
+     "2021-02-02",
+     "2021-02-03",
+     "2021-02-04",
+     "2021-02-05",
+     "2021-02-06"
+    ],
+    "x_label": "the 42 days before 7 February 2021: the series minus the control",
+    "series": [
+     {
+      "name": "ERCOT North Hub real-time price minus SPP South Hub day-ahead price",
+      "type": "line",
+      "unit": "USD/MWh",
+      "values": [
+       3.3038875,
+       -6.974208333333337,
+       -9.471854166666665,
+       -0.4472250000000013,
+       -6.8594333333333335,
+       0.11410416666666734,
+       -9.276941666666668,
+       -7.640441666666666,
+       -6.631129166666669,
+       -7.638529166666666,
+       -8.876070833333333,
+       4.3895583333333335,
+       -10.121795833333334,
+       3.5025958333333342,
+       -3.428595833333336,
+       -5.709016666666663,
+       -9.592712499999998,
+       -5.495329166666664,
+       -4.387079166666666,
+       8.251299999999999,
+       13.575166666666664,
+       7.733720833333333,
+       -6.513650000000002,
+       -5.0255750000000035,
+       5.241879166666667,
+       10.757450000000002,
+       -4.6840125000000015,
+       1.4773625000000017,
+       -1.6035208333333308,
+       -4.548779166666668,
+       -1.4262999999999977,
+       -9.180495833333335,
+       -9.112287499999997,
+       -3.051762499999999,
+       2.4519833333333327,
+       5.291545833333332,
+       -6.821762499999998,
+       0.24737083333333487,
+       -1.4426333333333297,
+       10.059508333333333,
+       -8.481200000000001,
+       36.14892916666666
+      ]
+     }
+    ],
+    "ref_lines": [
+     {
+      "name": "mean of the 14 days before",
+      "value": 0.609328
+     }
+    ],
+    "y_left_label": "USD/MWh",
+    "decimals": 2
+   }
+  }
+ ],
+ "callouts": [
+  {
+   "label": "ERCOT North Hub real-time price, USD/MWh",
+   "before": {
+    "period": "14 days before",
+    "text": "21.46"
+   },
+   "after": {
+    "period": "14 days from 2021-02-07",
+    "text": "3,047.37"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Control: SPP South Hub day-ahead price, USD/MWh",
+   "before": {
+    "period": "14 days before",
+    "text": "20.85"
+   },
+   "after": {
+    "period": "14 days from 2021-02-07",
+    "text": "1,027.08"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Difference against the control, USD/MWh",
+   "before": {
+    "period": "difference in differences",
+    "text": "2,019.68 higher"
+   },
+   "after": {
+    "period": "standard error (Newey-West)",
+    "text": "1,059.69"
+   },
+   "unit": ""
+  }
+ ],
+ "why": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). That difference is within 1.96 standard errors of zero: no difference beyond the error. This is the difference between two changes over these days and its error; it does not say what produced it.",
+ "effect_table": {
+  "columns": [
+   "Term",
+   "Coefficient, USD/MWh",
+   "SE (Newey-West)",
+   "p",
+   "Days",
+   "R2"
+  ],
+  "rows": [
+   {
+    "measure": "After the date: the difference in differences (b)",
+    "coef_per_gw": 2019.6766267857142,
+    "se": 1059.6896518459719,
+    "p": 0.0677740618578322,
+    "n": 28,
+    "r2": 0.25875070176758497
+   },
+   {
+    "measure": "Constant: series minus control before the date (a)",
+    "coef_per_gw": 0.609328273809524,
+    "se": 3.060142533562313,
+    "p": 0.8437197148716833,
+    "n": 28,
+    "r2": 0.25875070176758497
+   },
+   {
+    "measure": "Before the date only: the gap's slope per day over 42 days",
+    "coef_per_gw": 0.23718240924560408,
+    "se": 0.11447218985086388,
+    "p": 0.04475877315736448,
+    "n": 42,
+    "r2": 0.11235885651682964
+   }
+  ],
+  "in_words": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). That difference is within 1.96 standard errors of zero: no difference beyond the error. This is the difference between two changes over these days and its error; it does not say what produced it."
+ },
+ "footnote": "Data: ERCOT North Hub real-time price from ercot_hub_prices_daily and SPP South Hub day-ahead price from iso_zone_prices_history, daily (a daily table's own days; an hourly table's UTC days with at least 20 hours, as their mean). Window: the 14 days before 2021-02-07 and the 14 days from it; 14 and 14 days are held by both series. Before and after are means over those days. The difference against the control is a difference in differences: the series' change minus the control's. Regression, on the 28 days: (series minus control) = a + b * after + e, by least squares; b = 2,019.6766, standard error 1,059.6897, Newey-West (heteroskedasticity- and autocorrelation-consistent, Bartlett kernel) with L = floor(4 * (n / 100)^(2/9)) = 3 lags over the days in their order and the factor n / (n - 2), as Stata's newey; p = 0.0678 from Student's t on 26 degrees of freedom; 95 percent interval -57.32 to 4,096.67. Before the date, over the 42 days before it (the card's second chart on the site), the gap between the two moved by 0.2372 USD/MWh a day (Newey-West standard error 0.1145, 3 lags): the chart shows whether they moved in parallel, the card does not assert it. The design carries a difference and its error over these days, not a cause: anything else that changed for one series and not the other in the window is inside b.",
+ "numbers": {
+  "n_pre": 14,
+  "n_post": 14,
+  "n": 28,
+  "series_pre": 21.463764285714287,
+  "series_post": 3047.3705928571426,
+  "control_pre": 20.854436011904763,
+  "control_post": 1027.084637797619,
+  "series_change": 3025.9068285714284,
+  "control_change": 1006.2302017857143,
+  "did": 2019.6766267857142,
+  "reg_const": 0.609328273809524,
+  "reg_const_se": 3.060142533562313,
+  "reg_const_p": 0.8437197148716833,
+  "reg_did": 2019.6766267857142,
+  "reg_did_se": 1059.6896518459719,
+  "reg_did_p": 0.0677740618578322,
+  "reg_n": 28,
+  "reg_lags": 3,
+  "reg_r2": 0.25875070176758497,
+  "did_low": -57.315090832390524,
+  "did_high": 4096.668344403819,
+  "n_lead": 42,
+  "pre_slope": 0.23718240924560408,
+  "pre_slope_se": 0.11447218985086388,
+  "pre_slope_p": 0.04475877315736448,
+  "pre_lags": 3,
+  "pre_r2": 0.11235885651682964,
+  "series_pre_abs": 21.463764285714287,
+  "series_post_abs": 3047.3705928571426,
+  "control_pre_abs": 20.854436011904763,
+  "control_post_abs": 1027.084637797619,
+  "series_change_abs": 3025.9068285714284,
+  "control_change_abs": 1006.2302017857143,
+  "did_abs": 2019.6766267857142,
+  "reg_did_abs": 2019.6766267857142,
+  "reg_const_abs": 0.609328273809524,
+  "pre_slope_abs": 0.23718240924560408,
+  "did_low_abs": 57.315090832390524,
+  "did_high_abs": 4096.668344403819
+ },
+ "rows": [
+  {
+   "day": "2020-12-27",
+   "t": -42,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 14.617,
+   "control_value": 11.3131125,
+   "diff": 3.3038875
+  },
+  {
+   "day": "2020-12-28",
+   "t": -41,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 17.0566,
+   "control_value": 24.030808333333336,
+   "diff": -6.974208333333337
+  },
+  {
+   "day": "2020-12-29",
+   "t": -40,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 10.5874,
+   "control_value": 20.059254166666665,
+   "diff": -9.471854166666665
+  },
+  {
+   "day": "2020-12-30",
+   "t": -39,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 10.8446,
+   "control_value": 11.291825000000001,
+   "diff": -0.4472250000000013
+  },
+  {
+   "day": "2020-12-31",
+   "t": -38,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 15.9441,
+   "control_value": 22.803533333333334,
+   "diff": -6.8594333333333335
+  },
+  {
+   "day": "2021-01-01",
+   "t": -37,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 18.5278,
+   "control_value": 18.413695833333332,
+   "diff": 0.11410416666666734
+  },
+  {
+   "day": "2021-01-02",
+   "t": -36,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 15.827,
+   "control_value": 25.103941666666667,
+   "diff": -9.276941666666668
+  },
+  {
+   "day": "2021-01-03",
+   "t": -35,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 15.8344,
+   "control_value": 23.474841666666666,
+   "diff": -7.640441666666666
+  },
+  {
+   "day": "2021-01-04",
+   "t": -34,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 15.7219,
+   "control_value": 22.35302916666667,
+   "diff": -6.631129166666669
+  },
+  {
+   "day": "2021-01-05",
+   "t": -33,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 15.8698,
+   "control_value": 23.508329166666666,
+   "diff": -7.638529166666666
+  },
+  {
+   "day": "2021-01-06",
+   "t": -32,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 10.9389,
+   "control_value": 19.814970833333334,
+   "diff": -8.876070833333333
+  },
+  {
+   "day": "2021-01-07",
+   "t": -31,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 25.9528,
+   "control_value": 21.563241666666666,
+   "diff": 4.3895583333333335
+  },
+  {
+   "day": "2021-01-08",
+   "t": -30,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 20.8589,
+   "control_value": 30.980695833333332,
+   "diff": -10.121795833333334
+  },
+  {
+   "day": "2021-01-09",
+   "t": -29,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 33.3144,
+   "control_value": 29.811804166666665,
+   "diff": 3.5025958333333342
+  },
+  {
+   "day": "2021-01-10",
+   "t": -28,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 24.4283,
+   "control_value": 27.856895833333336,
+   "diff": -3.428595833333336
+  },
+  {
+   "day": "2021-01-11",
+   "t": -27,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 24.7356,
+   "control_value": 30.444616666666665,
+   "diff": -5.709016666666663
+  },
+  {
+   "day": "2021-01-12",
+   "t": -26,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 21.2257,
+   "control_value": 30.818412499999997,
+   "diff": -9.592712499999998
+  },
+  {
+   "day": "2021-01-13",
+   "t": -25,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 21.4114,
+   "control_value": 26.906729166666665,
+   "diff": -5.495329166666664
+  },
+  {
+   "day": "2021-01-14",
+   "t": -24,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 19.1784,
+   "control_value": 23.565479166666666,
+   "diff": -4.387079166666666
+  },
+  {
+   "day": "2021-01-15",
+   "t": -23,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 23.2214,
+   "control_value": 14.9701,
+   "diff": 8.251299999999999
+  },
+  {
+   "day": "2021-01-16",
+   "t": -22,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 39.6797,
+   "control_value": 26.104533333333332,
+   "diff": 13.575166666666664
+  },
+  {
+   "day": "2021-01-17",
+   "t": -21,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 26.4482,
+   "control_value": 18.714479166666667,
+   "diff": 7.733720833333333
+  },
+  {
+   "day": "2021-01-18",
+   "t": -20,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 16.6304,
+   "control_value": 23.144050000000004,
+   "diff": -6.513650000000002
+  },
+  {
+   "day": "2021-01-19",
+   "t": -19,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 16.6575,
+   "control_value": 21.683075000000002,
+   "diff": -5.0255750000000035
+  },
+  {
+   "day": "2021-01-20",
+   "t": -18,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 29.6206,
+   "control_value": 24.378720833333333,
+   "diff": 5.241879166666667
+  },
+  {
+   "day": "2021-01-21",
+   "t": -17,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 34.1176,
+   "control_value": 23.36015,
+   "diff": 10.757450000000002
+  },
+  {
+   "day": "2021-01-22",
+   "t": -16,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 19.2108,
+   "control_value": 23.8948125,
+   "diff": -4.6840125000000015
+  },
+  {
+   "day": "2021-01-23",
+   "t": -15,
+   "period": "lead",
+   "after": 0,
+   "in_window": 0,
+   "series_value": 19.5077,
+   "control_value": 18.030337499999998,
+   "diff": 1.4773625000000017
+  },
+  {
+   "day": "2021-01-24",
+   "t": -14,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 18.2329,
+   "control_value": 19.83642083333333,
+   "diff": -1.6035208333333308
+  },
+  {
+   "day": "2021-01-25",
+   "t": -13,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 15.249,
+   "control_value": 19.79777916666667,
+   "diff": -4.548779166666668
+  },
+  {
+   "day": "2021-01-26",
+   "t": -12,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 26.4328,
+   "control_value": 27.859099999999998,
+   "diff": -1.4262999999999977
+  },
+  {
+   "day": "2021-01-27",
+   "t": -11,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 18.5569,
+   "control_value": 27.737395833333334,
+   "diff": -9.180495833333335
+  },
+  {
+   "day": "2021-01-28",
+   "t": -10,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 18.6545,
+   "control_value": 27.766787499999996,
+   "diff": -9.112287499999997
+  },
+  {
+   "day": "2021-01-29",
+   "t": -9,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 15.8463,
+   "control_value": 18.898062499999998,
+   "diff": -3.051762499999999
+  },
+  {
+   "day": "2021-01-30",
+   "t": -8,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 9.4781,
+   "control_value": 7.026116666666667,
+   "diff": 2.4519833333333327
+  },
+  {
+   "day": "2021-01-31",
+   "t": -7,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 18.6783,
+   "control_value": 13.386754166666668,
+   "diff": 5.291545833333332
+  },
+  {
+   "day": "2021-02-01",
+   "t": -6,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 21.3591,
+   "control_value": 28.1808625,
+   "diff": -6.821762499999998
+  },
+  {
+   "day": "2021-02-02",
+   "t": -5,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 18.5969,
+   "control_value": 18.349529166666667,
+   "diff": 0.24737083333333487
+  },
+  {
+   "day": "2021-02-03",
+   "t": -4,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 21.4506,
+   "control_value": 22.89323333333333,
+   "diff": -1.4426333333333297
+  },
+  {
+   "day": "2021-02-04",
+   "t": -3,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 16.5309,
+   "control_value": 6.471391666666666,
+   "diff": 10.059508333333333
+  },
+  {
+   "day": "2021-02-05",
+   "t": -2,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 19.4675,
+   "control_value": 27.948700000000002,
+   "diff": -8.481200000000001
+  },
+  {
+   "day": "2021-02-06",
+   "t": -1,
+   "period": "before",
+   "after": 0,
+   "in_window": 1,
+   "series_value": 61.9589,
+   "control_value": 25.809970833333335,
+   "diff": 36.14892916666666
+  },
+  {
+   "day": "2021-02-07",
+   "t": 0,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 18.2116,
+   "control_value": 31.741879166666667,
+   "diff": -13.530279166666666
+  },
+  {
+   "day": "2021-02-08",
+   "t": 1,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 18.4652,
+   "control_value": 34.325404166666665,
+   "diff": -15.860204166666666
+  },
+  {
+   "day": "2021-02-09",
+   "t": 2,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 73.2311,
+   "control_value": 49.5718625,
+   "diff": 23.659237499999996
+  },
+  {
+   "day": "2021-02-10",
+   "t": 3,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 82.8428,
+   "control_value": 54.460762499999994,
+   "diff": 28.382037500000003
+  },
+  {
+   "day": "2021-02-11",
+   "t": 4,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 473.6683,
+   "control_value": 72.96812916666667,
+   "diff": 400.70017083333335
+  },
+  {
+   "day": "2021-02-12",
+   "t": 5,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 383.8127,
+   "control_value": 139.1929875,
+   "diff": 244.61971250000002
+  },
+  {
+   "day": "2021-02-13",
+   "t": 6,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 1931.4656,
+   "control_value": 150.60097916666666,
+   "diff": 1780.8646208333334
+  },
+  {
+   "day": "2021-02-14",
+   "t": 7,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 2435.5375,
+   "control_value": 249.3443583333333,
+   "diff": 2186.1931416666666
+  },
+  {
+   "day": "2021-02-15",
+   "t": 8,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 6807.3285,
+   "control_value": 2382.3979125,
+   "diff": 4424.930587499999
+  },
+  {
+   "day": "2021-02-16",
+   "t": 9,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 8993.5153,
+   "control_value": 3060.0811541666667,
+   "diff": 5933.434145833333
+  },
+  {
+   "day": "2021-02-17",
+   "t": 10,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 9025.9716,
+   "control_value": 2392.5840791666665,
+   "diff": 6633.387520833334
+  },
+  {
+   "day": "2021-02-18",
+   "t": 11,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 9000.4368,
+   "control_value": 3489.3108708333334,
+   "diff": 5511.1259291666665
+  },
+  {
+   "day": "2021-02-19",
+   "t": 12,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 3409.2944,
+   "control_value": 2147.5969125,
+   "diff": 1261.6974875
+  },
+  {
+   "day": "2021-02-20",
+   "t": 13,
+   "period": "after",
+   "after": 1,
+   "in_window": 1,
+   "series_value": 9.4069,
+   "control_value": 125.0076375,
+   "diff": -115.60073750000001
+  }
+ ],
+ "csv_name": "erw_2026_impact_event_control.csv",
+ "do_file": "* ERW analysis impact_study: IMPACT OF AN EVENT ON A SERIES. Reproduces the card's means and its regression from the CSV.\n\n* The CSV begins with four comment lines: the names are read from line 5 and the data from line 6.\n\nclear all\n\nimport delimited \"erw_2026_impact_event_control.csv\", varnames(5) rowrange(6) stringcols(_all) clear\n\ndestring t, replace force\n\ndestring after, replace force\n\ndestring in_window, replace force\n\ndestring series_value, replace force\n\ndestring control_value, replace force\n\ndestring diff, replace force\n\nreplace t = . if t == -999\n\nreplace after = . if after == -999\n\nreplace in_window = . if in_window == -999\n\nreplace series_value = . if series_value == -999\n\nreplace control_value = . if control_value == -999\n\nreplace diff = . if diff == -999\n\nkeep if in_window == 1 & diff < .\n\ntabstat series_value control_value diff, by(after) statistics(mean n) format(%12.4f)\n\ngenerate obs = _n\n\ntsset obs\n\nlocal lags = floor(4 * (_N / 100)^(2 / 9))\n\nnewey diff after, lag(`lags')\n",
  "card_id": "impact_study",
  "meta": {
   "series": "ercot_north_rt",
-  "control": "nyiso_nyc_rt",
+  "control": "spp_south_da",
   "series_words": "ERCOT North Hub real-time price",
-  "control_words": "NYISO New York City real-time price",
+  "control_words": "SPP South Hub day-ahead price",
   "unit": "USD/MWh",
   "control_unit": "USD/MWh",
   "event": "uri_2021",
@@ -56,13 +952,36 @@
   "window": 14,
   "series_table": "ercot_hub_prices_daily",
   "control_table": "iso_zone_prices_history",
-  "refusal": "The control, NYISO New York City real-time price, is a price of a grid held for a license: its publisher's terms ask for written permission, and none is recorded (license needed). Pick another.",
-  "min_obs": 5
+  "refusal": "",
+  "min_obs": 5,
+  "series_first": "2015-01-01",
+  "series_last": "2026-11-27",
+  "control_first": "2019-01-02",
+  "control_last": "2026-11-16",
+  "series_days_held": 4343,
+  "control_days_held": 2847
  },
  "downloads": {
   "csv": "erw_2026_impact_event_control.csv",
   "python": "impact_study.py",
   "stata": "impact_study.do"
  },
- "csv_sha256": "c9983f4492e1b8f25d3280132ed656a011a96d569c685acbd5e986555031ced2"
+ "csv_sha256": "5f5f06760ab396a3c335657bfc88d411343ffe63325da54b6761ecf80bf9f24d",
+ "statistics": {
+  "session": 361,
+  "round": {
+   "name": "the findings library's cards as computed by 2026-11-28",
+   "claims_tested": 26,
+   "claims_passing": 14,
+   "alpha": 0.05,
+   "method": "Benjamini-Hochberg over the round's distinct p-values",
+   "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
+   "claims_of_this_card": 3,
+   "q_bh": {
+    "reg_const_p": 0.8437197148716833,
+    "reg_did_p": 0.09789586712797986,
+    "pre_slope_p": 0.08312343586367689
+   }
+  }
+ }
 }

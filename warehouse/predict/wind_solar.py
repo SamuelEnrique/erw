@@ -268,7 +268,9 @@ def main(argv=None):
                  "shown_for": SHOWN_FOR.get(place, [place]), "fuels": {}}
         if place in GEN_ONLY_PLACES:
             entry["generation_only"] = ("a generation-only authority (EIA's reference): it serves no demand of its own, so it has no place "
-                                        "file and no net demand; shown on its region's place file beside the region's own entry")
+                                        "file and no net demand; its output is inside EIA's Northwest total (five-tools data request "
+                                        "99: October 2026's members summed with it match the region within 0.2 percent), and no page "
+                                        "draws it (the audit's finding 61, left as it is until Samuel rules)")
         for fuel in ws.FUELS:
             got = one(place, fuel, df, made, curt)
             if got is None:

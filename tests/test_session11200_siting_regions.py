@@ -67,6 +67,34 @@ class TheRules(unittest.TestCase):
         want = {t: 11.0 * i for i, t in enumerate(hours) if t != "t5"}        # B misses t5: t5 dropped
         self.assertEqual(dict(zip(s.ts_utc, s.v)), want)
 
+    def test_an_events_tables_source_count_is_written_as_words(self):
+        # five-tools request 97 (done-line request 586 (3)): coverage's "1 outlets" names no report
+        self.assertEqual(sr.own_reports("1 outlets", None),
+                         "1 source, each row naming its own report (its source and source_url)")
+        self.assertTrue(sr.own_reports("4 outlets", ("x_grid", "ercot")).startswith("4 sources,"))
+        self.assertEqual(sr.own_reports("caiso:a;ercot:b", ("entity", "ercot:")), "ercot:b")
+
+    def test_retrieved_is_the_later_of_the_last_run_and_the_rows(self):
+        # five-tools request 95: a consolidated table's last_run stays at its first build while runs add rows
+        import tempfile
+        old = sr.TABLES_DIR
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "t_prices.csv"), "w", encoding="utf-8", newline="") as fh:
+                fh.write("# Retrieved: 20260926T000958Z\nentity,ts_utc,value,retrieved_at\n"
+                         "ercot:HB_NORTH,2026-10-30T00:00:00Z,1,2026-11-27T14:36:37Z\n"
+                         "caiso:SP15,2026-10-30T00:00:00Z,1,2026-11-28T01:00:00Z\n")
+            sr.TABLES_DIR, sr._RETRIEVED = d, {}
+            try:
+                self.assertEqual(sr.table_retrieved("t_prices", ("entity", "ercot:")), "2026-11-27T14:36:37Z")
+                S = sr.Sources({"t_prices": {"last_run": "2026-09-26T00:09:58Z"},
+                                "t_other": {"last_run": "2026-11-20T00:00:00Z"}})
+                S.key("p", "t_prices", "ERCOT", match=("entity", "ercot:"))
+                S.key("o", "t_other", "EIA")                       # no file: the last run stands
+                self.assertEqual(S.used["p"]["retrieved"], "2026-11-27T14:36:37Z")
+                self.assertEqual(S.used["o"]["retrieved"], "2026-11-20T00:00:00Z")
+            finally:
+                sr.TABLES_DIR, sr._RETRIEVED = old, {}
+
     def test_no_score_or_rank_anywhere(self):
         import re
         words = json.dumps([sr.SECTIONS, sr.TABLE_COLUMNS]).lower()

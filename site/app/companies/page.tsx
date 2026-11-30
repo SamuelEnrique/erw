@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { InputPanel, SourceLine, Tip, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
-import { KIND_ORDER, PAGE_SIZE, SORTS, filterRows, hrefOf, idTag, indexRows, mw, count, pageOf, plural, queryOf, sharedNames, stateLabel, statesCell, type CompanyIndex, type IndexRow, type Query, type Sort } from "@/lib/companydb";
+import { KIND_ORDER, PAGE_SIZE, SORTS, filterRows, hrefOf, idTag, indexRows, mw, count, pageOf, plural, queryOf, sharedNames, stateLabel, statesCell, vintageWords, type CompanyIndex, type IndexRow, type Query, type Sort } from "@/lib/companydb";
 import { companyIndex } from "@/lib/companydata";
 
 export const metadata: Metadata = { title: "Companies", robots: { index: false, follow: false } };
@@ -177,7 +177,7 @@ export default async function Companies({ searchParams }: { searchParams: Promis
               {page < pages ? <Link href={hrefOf("/companies", q, { page: page + 1 })} rel="next">Next {PAGE_SIZE}</Link> : null}
             </nav>
           ) : null}
-          <SourceLine tables={["company_directory", "company_aliases", "company_links"]} note={<>Built {ix.built.slice(0, 10)} from the public rows of {ix.tables.length - held.length} of the {ix.tables.length} tables it reads ({held.length} held for a license add nothing), each input as the warehouse held it that day, so a figure is as of its input&apos;s own date and the dates differ (EIA-860M&apos;s monthly inventory, EIA-860 and EIA-861&apos;s annual files, the ERCOT queue and the NRC&apos;s list as last read); the method is <Link href="/data/methods/companies">docs/methods/companies.md</Link>.</>} />
+          <SourceLine tables={["company_directory", "company_aliases", "company_links"]} note={<>Built {ix.built.slice(0, 10)} from the public rows of {ix.tables.length - held.length} of the {ix.tables.length} tables it reads ({held.length} held for a license add nothing), each input as the warehouse held it that day, so a figure is as of its input&apos;s own date and the dates differ (EIA-860M&apos;s monthly inventory, EIA-860 and EIA-861&apos;s annual files, the ERCOT queue and the NRC&apos;s list as last read); the method is <Link href="/data/methods/companies">docs/methods/companies.md</Link>.{vintageWords(ix.sources) ? ` ${vintageWords(ix.sources)}` : ""}</>} />
         </div>
       </div>
     </ToolPage>

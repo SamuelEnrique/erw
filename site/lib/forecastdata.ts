@@ -29,6 +29,8 @@ export function params(): Params {
   const slimEc = Object.fromEntries(Object.entries(ec).map(([t, v]) => [t, {
     base_usd_per_kw: v.base_usd_per_kw, case_mw: v.case_mw, dollar_year: v.dollar_year, construction_months: v.construction_months,
     operating_life_years: v.operating_life_years, case: (v as unknown as { case: number }).case,
+    // session 11412 (changes since the audits, /impact finding 2): forecastui's aeo() reads the study's address, so it is kept
+    source_url: (v as unknown as { source_url?: string }).source_url,
     states: Object.fromEntries(Object.entries(v.states).map(([s, x]) => [s, { usd_per_kw: x.usd_per_kw, cities: x.cities.map((c) => ({ city: c.city, usd_per_kw: c.usd_per_kw })) }])),
   }]));
   const jc = jediCosts.technologies as unknown as Params["jediCosts"]["technologies"];

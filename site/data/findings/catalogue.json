@@ -395,7 +395,7 @@
    },
    "control": {
     "label": "Control series",
-    "default": "nyiso_nyc_rt",
+    "default": "spp_south_da",
     "choices": [
      "ercot_north_rt",
      "ercot_north_da",
