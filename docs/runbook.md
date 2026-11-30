@@ -237,3 +237,12 @@ python scripts/live_check.py usage       # POST /api/usage, today's count goes u
 ```
 
 Both run against `SITE_URL` as a browser asks (same origin, a browser's user agent) and read the database with the service key; neither prints a secret. The subscribe check uses Resend's test address `delivered+erw276@resend.dev`, which stays in `subscribers` as unsubscribed and in `email_suppressions`.
+
+## The newsletters and the model steps: two switches (session 11802)
+
+Since 29 November 2026 (Samuel's rulings of 16, 28 and 29 November) `warehouse/config/switches.env` holds two lines that every scheduled job reads (`warehouse/switches.py`; `python warehouse/switches.py` prints both):
+
+- `NEWSLETTERS=off`: `warehouse/run_daily.sh` writes and sends no Digest and makes no fun fact; `.github/workflows/roundup.yml` writes and sends no Roundup. The daily chart (code, no model) is made by its own step, and the chart of the week is still computed on Sundays.
+- `MODEL_STEPS=off`: `warehouse/health.py budget`, which every scheduled step that calls a model asks first, skips the step and records the reason.
+
+To turn one back on, change its line to `on` and land it. Samuel approves an amount in chat first for `MODEL_STEPS`; the daily cap (`DAILY_MODEL_USD`, USD 1.50) then holds as before. A lost line or a lost file reads as off. What a person starts (the site's `/ask`, the Thesis Builder, an evaluation by hand) is not switched by this file. What each step cost: `docs/reviews/api-spend-2026-11-29.md`.

@@ -265,6 +265,11 @@ def suite_env(environ):
     env = {k: v for k, v in environ.items() if not SECRET_NAME.search(k)}
     env["ERW_LOCK_EXEMPT"] = "1"
     env.update(ONE_THREAD)
+    # session 11810: the held tables' own figures are looked for in the public files (tests/test_session11810_held_public.py)
+    # where this machine holds the warehouse: the clean copy holds no table, so the test is told where they are
+    tables = os.path.join(main_checkout(), "warehouse", "output")
+    if os.path.exists(os.path.join(tables, "iso_hub_prices_history.csv")):
+        env["ERW_HELD_TABLES"] = tables
     return env
 
 
