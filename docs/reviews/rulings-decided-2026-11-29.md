@@ -20,7 +20,7 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 ## What has landed
 
 - **67 of the 77 at 30 November, 04:20 UTC** (gate 6, `d63e71a03`, and the menu before it); each such line says "Landed". Ten are left, in rows 193, 197, 198, 200 (a rebuild or a load at landing) and 209 (the forecast, whose files are rebuilt after).
-- **Eight landed pages carry a sentence ahead of its figure** until the desktop rebuilds a file (data request 110, in order): the queue explorer, congestion, the board's week, the states, demand growth, the peak premium, storage's build-out and the conditions pages. All are in review.
+- **The rebuilds:** the desktop ran six of the eight files that a sentence of a landed page waited on (`60ce51225`, 06:00 UTC: the queue explorer, congestion, the board's week, the states, demand growth and the conditions pages; checked: the Texas phase shifter reads 92,128 hours). Two are left: the peak premium and storage's build-out (data request 110). All pages are in review.
 
 ## The order that decided
 

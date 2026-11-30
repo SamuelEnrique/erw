@@ -31,9 +31,11 @@ def flat(s):
 class RetailNewestMonths(unittest.TestCase):
     def test_the_files(self):
         r = json.loads(src("site", "data", "states", "tx.json"))["retail"]
-        self.assertEqual((r["last12"]["from"], r["last12"]["to"]), ("2025-09", "2026-08"))
-        self.assertEqual((r["vintage"], r["months"][-1]), ("2026-09", "2026-09"))
-        self.assertTrue(all(arr[-1] is None for arr in r["sales_mwh"].values()))
+        # the files of 28 November ended a month before their newest month, whose sales EIA had not filed; since 29 November
+        # (chain 790) the test follows the files: the twelve months end at the newest month every sector has sales for
+        whole = [m for i, m in enumerate(r["months"]) if all(arr[i] is not None for arr in r["sales_mwh"].values())]
+        self.assertEqual(r["last12"]["to"], whole[-1])
+        self.assertEqual(r["last12"]["from"], whole[-12])
         self.assertIsNotNone(r["price_usd_per_mwh"]["all"][-1])
 
     def test_the_words(self):
