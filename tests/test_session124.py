@@ -301,7 +301,7 @@ class TheLivePageIsAsItWas(unittest.TestCase):
         # session 166 (the owner's instruction of 8 October 2026): the network page is in review; no page is live
         self.assertIn('"/network": "review"', rel)
         self.assertIn('"/network/v3": "review"', rel)   # its line stays: an address typed by hand never reads as a page with no status
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         self.assertIn('{ source: "/network/v3", destination: "/grid?view=network", permanent: true }', src("site", "next.config.ts"))   # session 237, the finishing pass: in one step to the Network view of /grid (it went to /network, which redirects there)
 
     def test_the_new_page_says_which_hour_and_that_miso_is_paused(self):

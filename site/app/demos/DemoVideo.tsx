@@ -5,7 +5,7 @@ import { Film } from "./Film";
 export function DemoVideo({ demo }: { demo: Demo }) {
   if (!demoFile(demo.id)) {
     return (
-      <p className="flex aspect-square w-full items-center justify-center border border-rule bg-panel px-4 text-center text-sm text-muted" data-demo-missing={demo.id}>
+      <p className="flex aspect-[4/5] w-full items-center justify-center border border-rule bg-panel px-4 text-center text-sm text-muted" data-demo-missing={demo.id}>
         Not recorded yet.
       </p>
     );

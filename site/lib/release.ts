@@ -122,7 +122,14 @@ export const RELEASE: Record<string, Status> = {
   "/ask/ercot": "review",  // session 92: Ask ERCOT, the reference version
   "/reports": "review",
   "/home/v2": "review",  // session 110: the home page and menu by audience, a draft
+  // session 11808 (the owner's instruction of 30 November 2026): these four, and no other page, are open to visitors
+  "/demos": "live",
+  "/demos/battery": "live",
+  "/demos/network": "live",
+  "/demos/datacenter": "live",
 };
+/** An open page that opens nothing under it: an address under /demos that is not one of its own three is in review. */
+const ONLY_ITSELF = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"];
 
 /** Never behind the curtain: the API and route handlers (the scheduled jobs and the game read them), the internal
  * routes (each has its own token), the in-review page itself, Next's own files and anything with a file extension. */
@@ -136,8 +143,10 @@ export function statusOf(path: string): Status {
   let p = path.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
   try { p = decodeURIComponent(p); } catch { /* a malformed escape stays as it is */ }
   if (exempt(p)) return "live";
+  p = p.replace(/^\/demos\/media\/([a-z]+)$/, "/demos/$1");  // a film has its page's status (app/demos/media/[id]/route.ts)
+  const asked = p;
   for (;;) {
-    if (p in RELEASE) return RELEASE[p];
+    if (p in RELEASE && (p === asked || !ONLY_ITSELF.includes(p))) return RELEASE[p];
     const i = p.lastIndexOf("/");
     if (i <= 0) return "review";  // "/" is not a parent: only the home page itself is "/"
     p = p.slice(0, i);

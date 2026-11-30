@@ -330,7 +330,7 @@ class ThePageAndTheHolds(unittest.TestCase):
         self.assertIn('"/cost-of-power/battery/awards": "review"', rel)
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
         self.assertIn('"/cost-of-power/battery": "review"', rel)
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         page = src("site", "app", "cost-of-power", "battery", "awards", "RealTime.tsx")
         self.assertIn("data-rt-not", page)
         self.assertLess(page.index("data-rt-not"), page.index("data-rt-table"), "what it leaves out is stated first")

@@ -261,7 +261,7 @@ class Site(unittest.TestCase):
     # session 126 (the owner's instruction, 5 October 2026): the home page, About, Terms, the seller's tab and the four
     # methods notes went to review; three pages stayed open. Session 166 (the owner's instruction of 8 October 2026):
     # those three went to review too; no page is live
-    LIVE = []
+    LIVE = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"]   # the owner's instruction of 30 November 2026 (session 11808)
     # chain 795: the menu pages in review by default, with no line of their own: site/lib/release.ts is changed on
     # Samuel's word only. statusOf answers "review" for a path with no entry
     BY_DEFAULT = ("/ai-energy", "/conditions", "/congestion", "/equities", "/forecast", "/industry", "/states")

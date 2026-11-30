@@ -1,9 +1,12 @@
-"""Session 11803 (chain 790, part E): /demos, the three demos and their recordings, stays in review and in no menu, and a
-recording is reachable only through it; the QR codes' addresses are the pages'."""
+"""Session 11803 (chain 790, part E) and session 11808 (the owner's instruction of 30 November 2026): /demos and its three
+single pages are open to visitors, they and no other page, in no menu, and show a visitor no link into a tool; a recording has
+its page's status."""
 
 import json
 import os
 import re
+import shutil
+import subprocess
 import unittest
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -15,10 +18,30 @@ def src(*parts):
 
 
 class Demos(unittest.TestCase):
-    def test_in_review_and_in_no_menu(self):
-        # a path with no entry is in review (site/lib/release.ts); tests/test_session469.py holds that file as main has it
-        self.assertNotIn('"/demos', src("site", "lib", "release.ts"))
+    def test_the_four_are_open_and_no_other_and_in_no_menu(self):
+        rel = src("site", "lib", "release.ts")
+        live = re.findall(r'"(/[^"]*)": "live"', rel)
+        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertIn('const ONLY_ITSELF = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"];', rel)
         self.assertNotIn('"/demos', src("site", "lib", "pages.ts"))
+
+    @unittest.skipUnless(shutil.which("node"), "node is not on this machine")
+    def test_the_status_of_every_address_under_demos(self):
+        js = ("import { statusOf } from './lib/release.ts'; const a = " + json.dumps(
+            ["/demos", "/demos/", "/demos?x=1", "/demos/battery", "/demos/network", "/demos/datacenter", "/demos/media/battery", "/demos/media/network", "/demos/media/datacenter",
+             "/demos/media", "/demos/media/other", "/demos/other", "/demos/battery/x", "/", "/network", "/cost-of-power", "/cost-of-power/battery", "/about"])
+              + "; console.log(JSON.stringify(a.map((p) => [p, statusOf(p)])));")
+        r = subprocess.run([shutil.which("node"), "--import", "./scripts/alias-register.mjs", "--input-type=module", "-e", js], cwd=os.path.join(ROOT, "site"), capture_output=True, text=True, timeout=120)
+        self.assertEqual(r.returncode, 0, r.stderr[-800:])
+        got = json.loads(r.stdout)
+        self.assertEqual([s for _, s in got], ["live"] * 9 + ["review"] * 9, got)
+
+    def test_a_visitor_is_shown_no_link_into_a_tool(self):
+        for page in (("page.tsx",), ("[id]", "page.tsx")):
+            t = src("site", "app", "demos", *page)
+            self.assertNotIn("<Link href={d.href}>", t)          # the one way to a tool is ToolLink, which a visitor is not shown
+            self.assertIn("ToolLink", t)
+        self.assertIn("if (!useInternal()) return", src("site", "app", "demos", "ToolLink.tsx"))
 
     def test_a_recording_is_behind_the_curtain(self):
         # no file under public/, which a visitor reads whatever the page's status; the route's address has no extension

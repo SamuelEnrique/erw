@@ -171,8 +171,9 @@ class SPP(unittest.TestCase):
 
 class NoPageLive(unittest.TestCase):
     def test_release_has_no_live_page(self):
+        # but the owner's four of 30 November 2026 (session 11808)
         src = open(os.path.join(ROOT, "site", "lib", "release.ts"), encoding="utf-8").read()
-        self.assertEqual(re.findall(r'^\s*"/[^"]*":\s*"live"', src, re.M), [])
+        self.assertEqual(re.findall(r'^\s*"(/[^"]*)":\s*"live"', src, re.M), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
 
 
 if __name__ == "__main__":

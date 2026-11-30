@@ -68,7 +68,7 @@ class Release(unittest.TestCase):
         self.assertRegex(release, r'"/cost-of-power/battery/awards": "review"')
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
         self.assertRegex(release, r'"/cost-of-power/battery": "review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         got = node("const r = await import('./lib/release.ts'); console.log(JSON.stringify({a: r.statusOf('/cost-of-power/battery/awards'), "
                    "b: r.statusOf('/cost-of-power/battery'), m: r.statusOf('/data/methods/ercot_storage_dam_awards')}));")
         self.assertEqual(got, {"a": "review", "b": "review", "m": "review"})

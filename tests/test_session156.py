@@ -284,7 +284,7 @@ class TheSwitchesAndTheLayers(unittest.TestCase):
         # session 166 (the owner's instruction of 8 October 2026): the three pages that were open are in review; no page is live
         for path in ("/cost-of-power/battery", "/network", "/storage"):
             self.assertIn(f'"{path}": "review"', release)
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         # the three forms were made with the database's existing interface: the tool sends reads of its tables and nothing else
         tools = src("site", "lib", "chat", "tools.ts")
         self.assertNotIn("rpc(", tools)

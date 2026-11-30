@@ -253,7 +253,7 @@ class OnePage(unittest.TestCase):
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
         self.assertRegex(rel, r'"/cost-of-power/battery":\s*"review"')
         import re
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_page_has_every_part(self):
         # session 212 (the owner's chain prompt of 12 October 2026): the page asks the battery page's three questions. What it
@@ -317,7 +317,7 @@ class OnePage(unittest.TestCase):
         rel = src("site", "lib", "release.ts")
         for path in ("/cost-of-power/battery", "/network", "/storage"):
             self.assertRegex(rel, rf'"{path}":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         for f in ("page.tsx", "SellerForm.tsx", "SellerContract.tsx", "SellerCharts.tsx"):
             imports = "\n".join(l for l in src("site", "app", "cost-of-power", "seller", f).splitlines() if l.startswith("import "))
             for other in ("cost-of-power/battery", "app/network", "app/storage"):

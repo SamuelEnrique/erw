@@ -143,7 +143,8 @@ class TheHeader(unittest.TestCase):
 
     def test_the_release_gate_is_as_it_was(self):
         r = src("site", "lib", "release.ts")
-        self.assertNotIn('"live",', r.split("export const RELEASE")[1])                      # every page stays in review
+        # every page stays in review but the four the owner opened on 30 November 2026 (session 11808)
+        self.assertEqual([x.split('"')[1] for x in r.split("export const RELEASE")[1].split("\n") if '": "live",' in x], ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
         self.assertNotIn("session 203", r)
 
 

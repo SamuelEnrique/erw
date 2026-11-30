@@ -50,7 +50,8 @@ class TheThreeWaysIn(unittest.TestCase):
         # 5 October 2026 three pages were open, and the students' list held none of them; the draft is in review itself.
         # Session 166 (the owner's instruction of 8 October 2026): no page is live, so no way in opens on an open page;
         # what still must hold: every listed status is the gate's, and the gate holds no live page.
-        self.assertEqual(self.out["live"], [])
+        # (session 11808: but the four demo pages of 30 November 2026, which are no tool of any audience)
+        self.assertEqual(self.out["live"], ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
         self.assertTrue(all(s == "review" for a in self.out["audiences"] for _, s, _ in a["listed"]))
 
     def test_every_tool_has_a_page_and_a_question(self):
@@ -67,7 +68,7 @@ class TheThreeWaysIn(unittest.TestCase):
     def test_every_live_tool_of_the_site_is_listed_under_some_audience(self):
         listed = {h for a in self.out["audiences"] for h in a["written"]}
         for path in self.out["live"]:
-            if path in ("/", "/terms") or path.startswith("/data/methods/"):
+            if path in ("/", "/terms") or path.startswith(("/data/methods/", "/demos")):
                 continue                                                                       # the home page itself, the terms and the methods notes are not tools
             self.assertIn(path, listed, path)
 

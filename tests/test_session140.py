@@ -238,7 +238,7 @@ class Page(unittest.TestCase):
         # files; a test asserts on file contents, never on what a branch changed, so it now pins their status instead.
         for path in ("/cost-of-power/battery", "/network", "/storage"):
             self.assertRegex(release, rf'"{path}":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         imports = "\n".join(l for l in src("site", "app", "cost-of-power", "page.tsx").splitlines() if l.startswith("import "))
         for other in ("app/network", "app/storage", "cost-of-power/battery"):
             self.assertNotIn(other, imports)   # the datacenter tab imports nothing from the three pages' files

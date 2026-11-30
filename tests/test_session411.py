@@ -42,7 +42,7 @@ class TheRunner(unittest.TestCase):
                   "/data/methods/storage", "/cost-of-power/battery?grid=caiso&dur=8&strat=dayahead",
                   "/cost-of-power", "/research", "/grid"]:
             self.assertIn(p, pages)
-        self.assertEqual(len(pages), 28)
+        self.assertEqual(len(pages), 32)   # 28 until session 11808 (30 November 2026): the four demo pages
         self.assertEqual(got["cats"], ["performance", "accessibility", "best-practices", "seo"])
         self.assertEqual(sorted(got["forms"]), ["1280", "390"])
 
@@ -72,6 +72,7 @@ class TheReview(unittest.TestCase):
             self.assertIn(head, d)
         pages = node_pages()["pages"] if shutil.which("node") else []
         before = d.split("## Scores before", 1)[1].split("## ", 1)[0]
+        pages = [p for p in pages if not p.startswith("/demos")]   # open since 30 November 2026, after this review's scores
         for p in pages:
             self.assertIn(f"`{p}`", before, p)
         rows = [r for r in before.splitlines() if r.startswith("| `")]
