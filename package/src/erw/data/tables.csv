@@ -617,7 +617,9 @@ policy_actions,unsettled,license needed,2026-10-21,Public Utility Commission of 
 policy_reads,unsettled,license needed,2026-10-21,Public Utility Commission of Texas,California Public Utilities Commission; NRC; Office of the Federal Register (NARA); Public Utility Commission of Texas; U.S. Department of Energy (DOE),"Public Utility Commission of Texas's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole
 policy_reads_evidence,internal,,,Public Utility Commission of Texas,California Public Utilities Commission; NRC; Office of the Federal Register (NARA); Public Utility Commission of Texas; U.S. Department of Energy (DOE),The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 portwatch_chokepoint_transits,internal,,,,IMF PortWatch,The ERW holds it for its own use only; it is never redistributed.,none
+predict_demand_backtest,public,,,,ERW,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 predict_demand_forecasts,public,,,,ERW,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+predict_price_backtest,public,,,,ERW,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 predict_price_forecasts,public,,,,ERW,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 price_board_carbon,internal,,,RGGI,CARB; RGGI,The ERW holds it for its own use only (needs written permission); it is never redistributed.,whole
 price_board_latest,unsettled,license needed,2026-10-21,ISO-NE; MISO; NYISO,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"ISO-NE; MISO; NYISO's terms ask for written permission, which the ERW has not recorded (license needed since 2026-10-21).",whole

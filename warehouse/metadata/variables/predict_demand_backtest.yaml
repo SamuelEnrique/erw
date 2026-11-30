@@ -1,0 +1,198 @@
+# The codebook's metadata of table predict_demand_backtest (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: predict_demand_backtest
+family: predict
+shape: series
+row: 'One place''s ERW forecast of demand for one UTC hour, by one method, as the walk-forward backtest makes it: nothing known after the making time is read (a model''s output, not a published figure).'
+time: ts_utc is the forecast hour's start (UTC); vintage is the hour the forecast is taken as made.
+vintage_rule: One row per place, variable and hour; vintage is the walk-forward's making time. Rewritten whole each run, the last 730 days before the newest hour.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: PT1H
+source:
+- name: erw:predict the ERW's own forecast, from public EIA-930 demand and the operators' public hub prices
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md
+cite: Energy Research Warehouse (ERW), derived. The ERW forecast of hourly demand and of day-ahead hub prices (warehouse/predict/).
+  Via the Energy Research Warehouse (ERW), table `predict_demand_backtest`.
+method: docs/methods/predict.md
+header_title: 'the ERW forecast of the hourly demand of each EIA-930 region and large balancing authority, the walk-forward
+  backtest of the two regressions (tier derived: a model''s output, not a published or official figure). Session 11200 (chain
+  760), data requests 3, 5 and 17.'
+header_shape: 'Shape: series (docs/datastandard.md v0). entity eia930:<code> of the place (a hub''s own entity for a hub of
+  price_hubs.json); variable the method''s forecast; ts_utc the forecast hour''s start (UTC); vintage the hour the forecast
+  is taken as made in the walk-forward (nothing known later); x_lo and x_hi the band. Key: entity, variable, ts_utc.'
+read:
+  date: '2026-11-30'
+  rows: 2224009
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    distinct: 64
+    examples:
+    - eia930:AECI
+    - eia930:AVA
+    - eia930:AZPS
+    - eia930:BANC
+    - eia930:BPAT
+  missing_cells: 0
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: more than 5000
+    earliest: '2024-11-29T08:00:00Z'
+    latest: '2026-11-29T07:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: 7.2
+    highest: 270403.6
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      MW: 2224009
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      PT1H: 2224009
+  missing_cells: 0
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:predict: 2224009
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md: 2224009
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-11-30T08:29:23Z': 2224009
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    distinct: 730
+    earliest: '2024-11-28T20:00:00Z'
+    latest: '2026-11-27T20:00:00Z'
+  missing_cells: 0
+- name: x_place
+  label: 'The forecast''s place on the page (region-<code> an EIA-930 region, ba-<code> a balancing authority)'
+  unit: none
+  type: text
+  values:
+    distinct: 64
+    examples:
+    - ba-aeci
+    - ba-ava
+    - ba-azps
+    - ba-banc
+    - ba-bpat
+  missing_cells: 0
+  missing_meaning: never blank
+  source_name: null
+  documented_by: null
+- name: x_hub
+  label: 'The hub whose price is forecast, when the row is a hub''s; the place''s main hub''s rows leave it blank'
+  unit: none
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 2224009
+  missing_meaning: blank for a place's main hub
+  source_name: null
+  documented_by: null
+- name: x_method
+  label: The method that made the forecast (docs/methods/predict.md); the walk-forward backtest runs each
+  unit: none
+  type: text
+  values:
+    list:
+      regression: 1113120
+      regression_recent: 1110889
+  missing_cells: 0
+  missing_meaning: never blank
+  source_name: null
+  documented_by: null
+- name: x_horizon_days
+  label: Days from the last hour the forecast read to the target day
+  unit: days
+  type: integer
+  values:
+    list:
+      '2': 2224009
+  missing_cells: 0
+  missing_meaning: never blank
+  source_name: null
+  documented_by: null
+- name: x_lo
+  label: 'The low end of the forecast''s range (docs/methods/predict.md)'
+  unit: MW
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: 6.5
+    highest: 255562.6
+  missing_cells: 0
+  missing_meaning: blank when the method gives no range
+  source_name: null
+  documented_by: null
+- name: x_hi
+  label: 'The high end of the forecast''s range'
+  unit: MW
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: 8.2
+    highest: 291351.2
+  missing_cells: 0
+  missing_meaning: blank when the method gives no range
+  source_name: null
+  documented_by: null
+variables:
+- name: demand_forecast_regression_mw
+  label: 'The ERW''s walk-forward forecast of hourly demand, MW, by the method the variable names'
+  unit: MW
+  rows: 1113120
+  first: '2024-11-29T08:00:00Z'
+  last: '2026-11-29T07:00:00Z'
+- name: demand_forecast_regression_recent_mw
+  label: 'The ERW''s walk-forward forecast of hourly demand, MW, by the method the variable names'
+  unit: MW
+  rows: 1110889
+  first: '2024-11-29T08:00:00Z'
+  last: '2026-11-29T07:00:00Z'
+second_look: null

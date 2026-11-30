@@ -2,24 +2,24 @@
  "tool": "/contracts",
  "tables_retrieved": {
   "ferc_eqr_contracts": "# Retrieved: 20261004T035009Z (UTC) by warehouse/connectors/ferc_eqr_contracts.py; the quarter's file Last-Modified Sat, 03 Oct 2026 07:19:42 GMT; 2 requests, 8,404,311 bytes",
-  "ferc_eqr_contract_terms": "# Retrieved: 20261005T165901Z (UTC) by warehouse/derived/eqr_terms.py",
+  "ferc_eqr_contract_terms": "# Retrieved: 20261116T164607Z (UTC) by warehouse/derived/eqr_terms.py",
   "ferc_eqr_party_totals": "# Retrieved: 20261004T172930Z (UTC) by warehouse/derived/eqr_buyers.py",
-  "ferc_eqr_party_mw": "# Retrieved: 20261005T165901Z (UTC) by warehouse/derived/eqr_terms.py",
+  "ferc_eqr_party_mw": "# Retrieved: 20261116T164607Z (UTC) by warehouse/derived/eqr_terms.py",
   "ferc_eqr_buyer_names": "# Retrieved: 20261004T172930Z (UTC) by warehouse/derived/eqr_buyers.py",
   "ferc_eqr_buyer_doubtful": "# Retrieved: 20261004T172930Z (UTC) by warehouse/derived/eqr_buyers.py",
-  "ferc_eqr_quarter_changes": "# Retrieved: 20261005T165901Z (UTC) by warehouse/derived/eqr_terms.py",
+  "ferc_eqr_quarter_changes": "# Retrieved: 20261116T164607Z (UTC) by warehouse/derived/eqr_terms.py",
   "ferc_eqr_contracts_history": "# Retrieved: 20261005T165835Z (UTC) by warehouse/connectors/ferc_eqr_contracts.py; the quarter's file Last-Modified Mon, 05 Oct 2026 06:52:52 GMT; 2 requests, 8,623,555 bytes"
  },
- "load_day": "2026-10-05",
- "window_from": "2024-01-09",
+ "load_day": "2026-11-30",
+ "window_from": "2024-03-05",
  "filed_for": "2026-Q2",
  "rows": 186873,
- "rows_in_live_window": 18989,
- "drawn_on": "2026-11-16",
+ "rows_in_live_window": 24119,
+ "drawn_on": "2026-11-30",
  "source": "ferc_eqr_contracts and ferc_eqr_contracts_history as CSV in warehouse/output (internal tables: FERC Electric Quarterly Reports, eqrreportviewer.ferc.gov)",
  "note": "the page's figure is what its own code draws (site/scripts/contracts-figures.mjs) when it is served the stored summary the loader's own function computes on these tables; the page is in review and its table is internal, so a visitor is drawn none of them. A party's name and a party's own figure are compared and not written.",
- "result": "2728 of 2804 inside the tolerance; 76 named; 0 not explained",
- "words": "785 of 785 the same",
+ "result": "2789 of 2789 inside the tolerance; 0 named; 0 not explained",
+ "words": "770 of 770 the same",
  "checks": {
   "check|companies_with_a_contract_row|2025_Q3": 3025,
   "check|companies_with_a_contract_row|2025_Q4": 3070,
@@ -28,10 +28,10 @@
   "check|largest|capacity|cells_with_a_row_over_the_ceiling": 0,
   "check|largest|energy|cells_with_a_row_over_the_ceiling": 2,
   "check|largest|tolling|cells_with_a_row_over_the_ceiling": 0,
-  "check|limits|rows_that_file_words_and_no_number": 10907,
+  "check|limits|rows_that_file_words_and_no_number": 11333,
   "check|place_by_contracts|cells_of_the_megawatts_view": 105,
-  "check|place_by_contracts|cells_the_same_as_a_rank_by_contracts_then_name": 105,
-  "check|place_by_contracts|cells_the_same_as_the_largest_view": 29,
+  "check|place_by_contracts|cells_the_same_as_a_rank_by_contracts_then_name": 29,
+  "check|place_by_contracts|cells_the_same_as_the_largest_view": 105,
   "check|rows_stating_megawatts": 11579,
   "check|tolling_contracts_in_force": 216,
   "panel|oldest_quarter_whole_rows": 1546,
@@ -51,8 +51,8 @@
   },
   {
    "key": "cannot_see|rows_held",
-   "page": 18989,
-   "replication": 18989,
+   "page": 24119,
+   "replication": 24119,
    "tolerance": 0.5
   },
   {
@@ -3552,14 +3552,14 @@
   },
   {
    "key": "limits|rows_held",
-   "page": 18989,
-   "replication": 18989,
+   "page": 24119,
+   "replication": 24119,
    "tolerance": 0.5
   },
   {
    "key": "limits|unpriced",
-   "page": 10956,
-   "replication": 10956,
+   "page": 11378,
+   "replication": 11378,
    "tolerance": 0.5
   },
   {
@@ -3593,8 +3593,7 @@
   {
    "key": "mw|capacity|mw|buyer|10|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|10|with",
@@ -3614,8 +3613,7 @@
   {
    "key": "mw|capacity|mw|buyer|11|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|11|with",
@@ -3635,8 +3633,7 @@
   {
    "key": "mw|capacity|mw|buyer|12|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|12|with",
@@ -3676,8 +3673,7 @@
   {
    "key": "mw|capacity|mw|buyer|14|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|14|with",
@@ -3697,8 +3693,7 @@
   {
    "key": "mw|capacity|mw|buyer|15|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|15|with",
@@ -3718,8 +3713,7 @@
   {
    "key": "mw|capacity|mw|buyer|16|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|16|with",
@@ -3739,8 +3733,7 @@
   {
    "key": "mw|capacity|mw|buyer|17|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|17|with",
@@ -3780,8 +3773,7 @@
   {
    "key": "mw|capacity|mw|buyer|19|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|19|with",
@@ -3801,8 +3793,7 @@
   {
    "key": "mw|capacity|mw|buyer|1|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|1|with",
@@ -3822,8 +3813,7 @@
   {
    "key": "mw|capacity|mw|buyer|20|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|20|with",
@@ -3843,8 +3833,7 @@
   {
    "key": "mw|capacity|mw|buyer|21|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|21|with",
@@ -3864,8 +3853,7 @@
   {
    "key": "mw|capacity|mw|buyer|22|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|22|with",
@@ -3885,8 +3873,7 @@
   {
    "key": "mw|capacity|mw|buyer|23|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|23|with",
@@ -3906,8 +3893,7 @@
   {
    "key": "mw|capacity|mw|buyer|24|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|24|with",
@@ -3927,8 +3913,7 @@
   {
    "key": "mw|capacity|mw|buyer|25|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|25|with",
@@ -4008,8 +3993,7 @@
   {
    "key": "mw|capacity|mw|buyer|5|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|5|with",
@@ -4049,8 +4033,7 @@
   {
    "key": "mw|capacity|mw|buyer|7|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|7|with",
@@ -4070,8 +4053,7 @@
   {
    "key": "mw|capacity|mw|buyer|8|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|8|with",
@@ -4091,8 +4073,7 @@
   {
    "key": "mw|capacity|mw|buyer|9|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|buyer|9|with",
@@ -4130,8 +4111,7 @@
   {
    "key": "mw|capacity|mw|seller|10|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|10|with",
@@ -4171,8 +4151,7 @@
   {
    "key": "mw|capacity|mw|seller|12|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|12|with",
@@ -4192,8 +4171,7 @@
   {
    "key": "mw|capacity|mw|seller|13|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|13|with",
@@ -4213,8 +4191,7 @@
   {
    "key": "mw|capacity|mw|seller|14|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|14|with",
@@ -4234,8 +4211,7 @@
   {
    "key": "mw|capacity|mw|seller|15|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|15|with",
@@ -4315,8 +4291,7 @@
   {
    "key": "mw|capacity|mw|seller|19|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|19|with",
@@ -4336,8 +4311,7 @@
   {
    "key": "mw|capacity|mw|seller|1|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|1|with",
@@ -4357,8 +4331,7 @@
   {
    "key": "mw|capacity|mw|seller|20|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|20|with",
@@ -4378,8 +4351,7 @@
   {
    "key": "mw|capacity|mw|seller|21|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|21|with",
@@ -4419,8 +4391,7 @@
   {
    "key": "mw|capacity|mw|seller|23|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|23|with",
@@ -4440,8 +4411,7 @@
   {
    "key": "mw|capacity|mw|seller|24|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|24|with",
@@ -4461,8 +4431,7 @@
   {
    "key": "mw|capacity|mw|seller|25|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|25|with",
@@ -4482,8 +4451,7 @@
   {
    "key": "mw|capacity|mw|seller|2|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|2|with",
@@ -4543,8 +4511,7 @@
   {
    "key": "mw|capacity|mw|seller|5|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|5|with",
@@ -4604,8 +4571,7 @@
   {
    "key": "mw|capacity|mw|seller|8|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|8|with",
@@ -4625,8 +4591,7 @@
   {
    "key": "mw|capacity|mw|seller|9|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|capacity|mw|seller|9|with",
@@ -4702,8 +4667,7 @@
   {
    "key": "mw|energy|mw|buyer|11|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|11|with",
@@ -4723,8 +4687,7 @@
   {
    "key": "mw|energy|mw|buyer|12|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|12|with",
@@ -4764,8 +4727,7 @@
   {
    "key": "mw|energy|mw|buyer|14|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|14|with",
@@ -4845,8 +4807,7 @@
   {
    "key": "mw|energy|mw|buyer|18|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|18|with",
@@ -4946,8 +4907,7 @@
   {
    "key": "mw|energy|mw|buyer|22|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|22|with",
@@ -4987,8 +4947,7 @@
   {
    "key": "mw|energy|mw|buyer|24|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|24|with",
@@ -5008,8 +4967,7 @@
   {
    "key": "mw|energy|mw|buyer|25|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|25|with",
@@ -5049,8 +5007,7 @@
   {
    "key": "mw|energy|mw|buyer|3|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|3|with",
@@ -5070,8 +5027,7 @@
   {
    "key": "mw|energy|mw|buyer|4|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|4|with",
@@ -5091,8 +5047,7 @@
   {
    "key": "mw|energy|mw|buyer|5|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|5|with",
@@ -5112,8 +5067,7 @@
   {
    "key": "mw|energy|mw|buyer|6|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|6|with",
@@ -5133,8 +5087,7 @@
   {
    "key": "mw|energy|mw|buyer|7|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|7|with",
@@ -5154,8 +5107,7 @@
   {
    "key": "mw|energy|mw|buyer|8|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|8|with",
@@ -5175,8 +5127,7 @@
   {
    "key": "mw|energy|mw|buyer|9|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|buyer|9|with",
@@ -5214,8 +5165,7 @@
   {
    "key": "mw|energy|mw|seller|10|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|10|with",
@@ -5235,8 +5185,7 @@
   {
    "key": "mw|energy|mw|seller|11|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|11|with",
@@ -5256,8 +5205,7 @@
   {
    "key": "mw|energy|mw|seller|12|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|12|with",
@@ -5277,8 +5225,7 @@
   {
    "key": "mw|energy|mw|seller|13|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|13|with",
@@ -5298,8 +5245,7 @@
   {
    "key": "mw|energy|mw|seller|14|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|14|with",
@@ -5319,8 +5265,7 @@
   {
    "key": "mw|energy|mw|seller|15|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|15|with",
@@ -5340,8 +5285,7 @@
   {
    "key": "mw|energy|mw|seller|16|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|16|with",
@@ -5361,8 +5305,7 @@
   {
    "key": "mw|energy|mw|seller|17|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|17|with",
@@ -5382,8 +5325,7 @@
   {
    "key": "mw|energy|mw|seller|18|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|18|with",
@@ -5403,8 +5345,7 @@
   {
    "key": "mw|energy|mw|seller|19|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|19|with",
@@ -5424,8 +5365,7 @@
   {
    "key": "mw|energy|mw|seller|1|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|1|with",
@@ -5445,8 +5385,7 @@
   {
    "key": "mw|energy|mw|seller|20|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|20|with",
@@ -5466,8 +5405,7 @@
   {
    "key": "mw|energy|mw|seller|21|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|21|with",
@@ -5487,8 +5425,7 @@
   {
    "key": "mw|energy|mw|seller|22|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|22|with",
@@ -5508,8 +5445,7 @@
   {
    "key": "mw|energy|mw|seller|23|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|23|with",
@@ -5529,8 +5465,7 @@
   {
    "key": "mw|energy|mw|seller|24|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|24|with",
@@ -5550,8 +5485,7 @@
   {
    "key": "mw|energy|mw|seller|25|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|25|with",
@@ -5571,8 +5505,7 @@
   {
    "key": "mw|energy|mw|seller|2|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|2|with",
@@ -5592,8 +5525,7 @@
   {
    "key": "mw|energy|mw|seller|3|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|3|with",
@@ -5613,8 +5545,7 @@
   {
    "key": "mw|energy|mw|seller|4|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|4|with",
@@ -5634,8 +5565,7 @@
   {
    "key": "mw|energy|mw|seller|5|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|5|with",
@@ -5655,8 +5585,7 @@
   {
    "key": "mw|energy|mw|seller|6|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|6|with",
@@ -5696,8 +5625,7 @@
   {
    "key": "mw|energy|mw|seller|8|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|energy|mw|seller|8|with",
@@ -5773,8 +5701,7 @@
   {
    "key": "mw|tolling|mw|buyer|1|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|tolling|mw|buyer|1|with",
@@ -5794,8 +5721,7 @@
   {
    "key": "mw|tolling|mw|buyer|2|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|tolling|mw|buyer|2|with",
@@ -5815,8 +5741,7 @@
   {
    "key": "mw|tolling|mw|buyer|3|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|tolling|mw|buyer|3|with",
@@ -5854,8 +5779,7 @@
   {
    "key": "mw|tolling|mw|seller|1|place",
    "internal": "one party's own figure: compared, not written",
-   "agrees": false,
-   "named": "the megawatts view's 'Place by contracts' is ranked by contracts then name; the view it points to ranks by contracts, then rows, then name. Parties tied on contracts stand at different places in the two (faults row 7, the data machine's builder)."
+   "agrees": true
   },
   {
    "key": "mw|tolling|mw|seller|1|with",
@@ -5920,20 +5844,20 @@
   },
   {
    "key": "panel|ba_listed|2024-Q1|capacity",
-   "page": 8,
-   "replication": 8,
+   "page": 4,
+   "replication": 4,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_listed|2024-Q1|energy",
-   "page": 12,
-   "replication": 12,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_listed|2024-Q1|power",
-   "page": 13,
-   "replication": 13,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
@@ -6100,14 +6024,14 @@
   },
   {
    "key": "panel|ba_listed|2025-Q3|capacity",
-   "page": 8,
-   "replication": 8,
+   "page": 9,
+   "replication": 9,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_listed|2025-Q3|energy",
-   "page": 13,
-   "replication": 13,
+   "page": 14,
+   "replication": 14,
    "tolerance": 0.5
   },
   {
@@ -6214,284 +6138,182 @@
   },
   {
    "key": "panel|ba_rows|2024-Q1|all|1",
-   "page": 1020,
-   "replication": 1020,
+   "page": 202,
+   "replication": 202,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2024-Q1|all|10",
-   "page": 8,
-   "replication": 8,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|11",
-   "page": 8,
-   "replication": 8,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|12",
-   "page": 7,
-   "replication": 7,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|13",
-   "page": 6,
-   "replication": 6,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|14",
-   "page": 6,
-   "replication": 6,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|2",
-   "page": 121,
-   "replication": 121,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|3",
-   "page": 89,
-   "replication": 89,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|4",
-   "page": 32,
-   "replication": 32,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|5",
-   "page": 26,
-   "replication": 26,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|6",
-   "page": 18,
-   "replication": 18,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|7",
-   "page": 16,
-   "replication": 16,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|8",
-   "page": 11,
-   "replication": 11,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|all|9",
-   "page": 8,
-   "replication": 8,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|capacity|1",
-   "page": 71,
-   "replication": 71,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|capacity|2",
-   "page": 39,
-   "replication": 39,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|capacity|3",
-   "page": 18,
-   "replication": 18,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|capacity|4",
-   "page": 4,
-   "replication": 4,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|capacity|5",
-   "page": 3,
-   "replication": 3,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|capacity|6",
    "page": 2,
    "replication": 2,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2024-Q1|capacity|7",
+   "key": "panel|ba_rows|2024-Q1|all|11",
+   "page": 2,
+   "replication": 2,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|12",
    "page": 1,
    "replication": 1,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2024-Q1|capacity|8",
+   "key": "panel|ba_rows|2024-Q1|all|13",
+   "page": 1,
+   "replication": 1,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|14",
+   "page": 1,
+   "replication": 1,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|2",
+   "page": 30,
+   "replication": 30,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|3",
+   "page": 20,
+   "replication": 20,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|4",
+   "page": 20,
+   "replication": 20,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|5",
+   "page": 16,
+   "replication": 16,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|6",
+   "page": 16,
+   "replication": 16,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|7",
+   "page": 10,
+   "replication": 10,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|8",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|all|9",
+   "page": 3,
+   "replication": 3,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|capacity|1",
+   "page": 14,
+   "replication": 14,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|capacity|2",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|capacity|3",
+   "page": 2,
+   "replication": 2,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|capacity|4",
    "page": 1,
    "replication": 1,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2024-Q1|energy|1",
-   "page": 102,
-   "replication": 102,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|10",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|11",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|12",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|2",
-   "page": 32,
-   "replication": 32,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|3",
    "page": 30,
    "replication": 30,
    "tolerance": 0.5
   },
   {
+   "key": "panel|ba_rows|2024-Q1|energy|2",
+   "page": 23,
+   "replication": 23,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|energy|3",
+   "page": 2,
+   "replication": 2,
+   "tolerance": 0.5
+  },
+  {
    "key": "panel|ba_rows|2024-Q1|energy|4",
-   "page": 15,
-   "replication": 15,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2024-Q1|energy|5",
+   "page": 1,
+   "replication": 1,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|energy|6",
+   "page": 1,
+   "replication": 1,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|power|1",
+   "page": 37,
+   "replication": 37,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|power|2",
+   "page": 30,
+   "replication": 30,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2024-Q1|power|3",
    "page": 6,
    "replication": 6,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2024-Q1|energy|6",
+   "key": "panel|ba_rows|2024-Q1|power|4",
    "page": 4,
    "replication": 4,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2024-Q1|energy|7",
-   "page": 3,
-   "replication": 3,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|8",
-   "page": 2,
-   "replication": 2,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|energy|9",
-   "page": 2,
-   "replication": 2,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|1",
-   "page": 173,
-   "replication": 173,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|10",
-   "page": 2,
-   "replication": 2,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|11",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|12",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|13",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|2",
-   "page": 69,
-   "replication": 69,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|3",
-   "page": 33,
-   "replication": 33,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|4",
-   "page": 32,
-   "replication": 32,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2024-Q1|power|5",
-   "page": 10,
-   "replication": 10,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2024-Q1|power|6",
-   "page": 6,
-   "replication": 6,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|7",
-   "page": 5,
-   "replication": 5,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|8",
-   "page": 3,
-   "replication": 3,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2024-Q1|power|9",
-   "page": 2,
-   "replication": 2,
+   "page": 1,
+   "replication": 1,
    "tolerance": 0.5
   },
   {
@@ -8104,98 +7926,98 @@
   },
   {
    "key": "panel|ba_rows|2025-Q3|all|1",
-   "page": 996,
-   "replication": 996,
+   "page": 1966,
+   "replication": 1966,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|all|10",
-   "page": 10,
-   "replication": 10,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|11",
-   "page": 8,
-   "replication": 8,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|12",
-   "page": 7,
-   "replication": 7,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|13",
-   "page": 4,
-   "replication": 4,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|14",
-   "page": 4,
-   "replication": 4,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|2",
-   "page": 147,
-   "replication": 147,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|3",
-   "page": 78,
-   "replication": 78,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|4",
-   "page": 42,
-   "replication": 42,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|5",
-   "page": 36,
-   "replication": 36,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|all|6",
    "page": 14,
    "replication": 14,
    "tolerance": 0.5
   },
   {
+   "key": "panel|ba_rows|2025-Q3|all|11",
+   "page": 11,
+   "replication": 11,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|12",
+   "page": 11,
+   "replication": 11,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|13",
+   "page": 9,
+   "replication": 9,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|14",
+   "page": 8,
+   "replication": 8,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|2",
+   "page": 1325,
+   "replication": 1325,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|3",
+   "page": 247,
+   "replication": 247,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|4",
+   "page": 81,
+   "replication": 81,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|5",
+   "page": 71,
+   "replication": 71,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|all|6",
+   "page": 43,
+   "replication": 43,
+   "tolerance": 0.5
+  },
+  {
    "key": "panel|ba_rows|2025-Q3|all|7",
-   "page": 12,
-   "replication": 12,
+   "page": 21,
+   "replication": 21,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|all|8",
-   "page": 11,
-   "replication": 11,
+   "page": 20,
+   "replication": 20,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|all|9",
-   "page": 11,
-   "replication": 11,
+   "page": 19,
+   "replication": 19,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|capacity|1",
-   "page": 60,
-   "replication": 60,
+   "page": 92,
+   "replication": 92,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|capacity|2",
-   "page": 27,
-   "replication": 27,
+   "page": 32,
+   "replication": 32,
    "tolerance": 0.5
   },
   {
@@ -8206,8 +8028,8 @@
   },
   {
    "key": "panel|ba_rows|2025-Q3|capacity|4",
-   "page": 3,
-   "replication": 3,
+   "page": 4,
+   "replication": 4,
    "tolerance": 0.5
   },
   {
@@ -8218,8 +8040,8 @@
   },
   {
    "key": "panel|ba_rows|2025-Q3|capacity|6",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
@@ -8235,21 +8057,27 @@
    "tolerance": 0.5
   },
   {
+   "key": "panel|ba_rows|2025-Q3|capacity|9",
+   "page": 1,
+   "replication": 1,
+   "tolerance": 0.5
+  },
+  {
    "key": "panel|ba_rows|2025-Q3|energy|1",
-   "page": 132,
-   "replication": 132,
+   "page": 1907,
+   "replication": 1907,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|energy|10",
-   "page": 1,
-   "replication": 1,
+   "page": 3,
+   "replication": 3,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|energy|11",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
@@ -8265,81 +8093,87 @@
    "tolerance": 0.5
   },
   {
+   "key": "panel|ba_rows|2025-Q3|energy|14",
+   "page": 1,
+   "replication": 1,
+   "tolerance": 0.5
+  },
+  {
    "key": "panel|ba_rows|2025-Q3|energy|2",
-   "page": 10,
-   "replication": 10,
+   "page": 173,
+   "replication": 173,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|energy|3",
+   "page": 71,
+   "replication": 71,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|energy|4",
+   "page": 11,
+   "replication": 11,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|energy|5",
    "page": 8,
    "replication": 8,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q3|energy|4",
-   "page": 4,
-   "replication": 4,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|energy|5",
-   "page": 4,
-   "replication": 4,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2025-Q3|energy|6",
-   "page": 4,
-   "replication": 4,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|energy|7",
-   "page": 3,
-   "replication": 3,
+   "page": 4,
+   "replication": 4,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|energy|8",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|energy|9",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|power|1",
+   "page": 1911,
+   "replication": 1911,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|power|10",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|power|11",
    "page": 3,
    "replication": 3,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q3|energy|9",
-   "page": 2,
-   "replication": 2,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|power|1",
-   "page": 192,
-   "replication": 192,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|power|10",
-   "page": 2,
-   "replication": 2,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q3|power|11",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2025-Q3|power|12",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|power|13",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
@@ -8350,170 +8184,170 @@
   },
   {
    "key": "panel|ba_rows|2025-Q3|power|2",
-   "page": 37,
-   "replication": 37,
+   "page": 265,
+   "replication": 265,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|power|3",
-   "page": 9,
-   "replication": 9,
+   "page": 71,
+   "replication": 71,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|power|4",
+   "page": 43,
+   "replication": 43,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|power|5",
    "page": 8,
    "replication": 8,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q3|power|5",
-   "page": 6,
-   "replication": 6,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2025-Q3|power|6",
-   "page": 6,
-   "replication": 6,
+   "page": 8,
+   "replication": 8,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q3|power|7",
+   "page": 8,
+   "replication": 8,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q3|power|8",
    "page": 4,
    "replication": 4,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q3|power|8",
-   "page": 3,
-   "replication": 3,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2025-Q3|power|9",
-   "page": 2,
-   "replication": 2,
+   "page": 4,
+   "replication": 4,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|all|1",
-   "page": 1224,
-   "replication": 1224,
+   "page": 2128,
+   "replication": 2128,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|all|10",
-   "page": 15,
-   "replication": 15,
+   "page": 22,
+   "replication": 22,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|all|11",
-   "page": 14,
-   "replication": 14,
+   "page": 20,
+   "replication": 20,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|all|12",
-   "page": 10,
-   "replication": 10,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|13",
-   "page": 10,
-   "replication": 10,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|14",
-   "page": 10,
-   "replication": 10,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|2",
-   "page": 140,
-   "replication": 140,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|3",
-   "page": 109,
-   "replication": 109,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|4",
-   "page": 105,
-   "replication": 105,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|5",
-   "page": 57,
-   "replication": 57,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|6",
-   "page": 29,
-   "replication": 29,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|all|7",
    "page": 19,
    "replication": 19,
    "tolerance": 0.5
   },
   {
+   "key": "panel|ba_rows|2025-Q4|all|13",
+   "page": 19,
+   "replication": 19,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|14",
+   "page": 12,
+   "replication": 12,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|2",
+   "page": 1540,
+   "replication": 1540,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|3",
+   "page": 234,
+   "replication": 234,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|4",
+   "page": 137,
+   "replication": 137,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|5",
+   "page": 64,
+   "replication": 64,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|6",
+   "page": 60,
+   "replication": 60,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|all|7",
+   "page": 33,
+   "replication": 33,
+   "tolerance": 0.5
+  },
+  {
    "key": "panel|ba_rows|2025-Q4|all|8",
-   "page": 16,
-   "replication": 16,
+   "page": 30,
+   "replication": 30,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|all|9",
-   "page": 15,
-   "replication": 15,
+   "page": 23,
+   "replication": 23,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|capacity|1",
-   "page": 62,
-   "replication": 62,
+   "page": 89,
+   "replication": 89,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|capacity|2",
-   "page": 16,
-   "replication": 16,
+   "page": 25,
+   "replication": 25,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|capacity|3",
-   "page": 8,
-   "replication": 8,
+   "page": 20,
+   "replication": 20,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|capacity|4",
+   "page": 11,
+   "replication": 11,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|capacity|5",
    "page": 8,
    "replication": 8,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|capacity|5",
+   "key": "panel|ba_rows|2025-Q4|capacity|6",
    "page": 4,
    "replication": 4,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|capacity|6",
-   "page": 3,
-   "replication": 3,
    "tolerance": 0.5
   },
   {
@@ -8530,26 +8364,26 @@
   },
   {
    "key": "panel|ba_rows|2025-Q4|energy|1",
-   "page": 133,
-   "replication": 133,
+   "page": 1975,
+   "replication": 1975,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|energy|10",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|energy|11",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|energy|12",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
@@ -8566,80 +8400,80 @@
   },
   {
    "key": "panel|ba_rows|2025-Q4|energy|2",
-   "page": 27,
-   "replication": 27,
+   "page": 159,
+   "replication": 159,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|energy|3",
+   "page": 60,
+   "replication": 60,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|energy|4",
+   "page": 31,
+   "replication": 31,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|energy|5",
+   "page": 12,
+   "replication": 12,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|energy|6",
    "page": 10,
    "replication": 10,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|energy|4",
-   "page": 8,
-   "replication": 8,
+   "key": "panel|ba_rows|2025-Q4|energy|7",
+   "page": 10,
+   "replication": 10,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|energy|5",
+   "key": "panel|ba_rows|2025-Q4|energy|8",
    "page": 6,
    "replication": 6,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|energy|6",
-   "page": 5,
-   "replication": 5,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|energy|7",
-   "page": 5,
-   "replication": 5,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|energy|8",
+   "key": "panel|ba_rows|2025-Q4|energy|9",
    "page": 4,
    "replication": 4,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|energy|9",
-   "page": 2,
-   "replication": 2,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2025-Q4|power|1",
-   "page": 195,
-   "replication": 195,
+   "page": 1979,
+   "replication": 1979,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|power|10",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|power|11",
    "page": 2,
    "replication": 2,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|power|11",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2025-Q4|power|12",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|power|13",
-   "page": 1,
-   "replication": 1,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
@@ -8650,50 +8484,50 @@
   },
   {
    "key": "panel|ba_rows|2025-Q4|power|2",
-   "page": 44,
-   "replication": 44,
+   "page": 248,
+   "replication": 248,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2025-Q4|power|3",
+   "page": 60,
+   "replication": 60,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|power|4",
+   "page": 57,
+   "replication": 57,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|power|5",
+   "page": 32,
+   "replication": 32,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2025-Q4|power|6",
    "page": 18,
    "replication": 18,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|power|4",
-   "page": 11,
-   "replication": 11,
+   "key": "panel|ba_rows|2025-Q4|power|7",
+   "page": 13,
+   "replication": 13,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|power|5",
+   "key": "panel|ba_rows|2025-Q4|power|8",
    "page": 10,
    "replication": 10,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2025-Q4|power|6",
-   "page": 9,
-   "replication": 9,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|power|7",
+   "key": "panel|ba_rows|2025-Q4|power|9",
    "page": 6,
    "replication": 6,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|power|8",
-   "page": 5,
-   "replication": 5,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2025-Q4|power|9",
-   "page": 4,
-   "replication": 4,
    "tolerance": 0.5
   },
   {
@@ -8704,92 +8538,92 @@
   },
   {
    "key": "panel|ba_rows|2026-Q1|all|1",
-   "page": 1389,
-   "replication": 1389,
+   "page": 1913,
+   "replication": 1913,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|all|10",
-   "page": 12,
-   "replication": 12,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|11",
-   "page": 9,
-   "replication": 9,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|12",
-   "page": 8,
-   "replication": 8,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|13",
-   "page": 6,
-   "replication": 6,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|14",
-   "page": 6,
-   "replication": 6,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|2",
-   "page": 92,
-   "replication": 92,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|3",
-   "page": 87,
-   "replication": 87,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|4",
-   "page": 66,
-   "replication": 66,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|5",
-   "page": 53,
-   "replication": 53,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|6",
-   "page": 52,
-   "replication": 52,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|7",
-   "page": 51,
-   "replication": 51,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|all|8",
    "page": 17,
    "replication": 17,
    "tolerance": 0.5
   },
   {
+   "key": "panel|ba_rows|2026-Q1|all|11",
+   "page": 16,
+   "replication": 16,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|12",
+   "page": 13,
+   "replication": 13,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|13",
+   "page": 12,
+   "replication": 12,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|14",
+   "page": 8,
+   "replication": 8,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|2",
+   "page": 415,
+   "replication": 415,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|3",
+   "page": 163,
+   "replication": 163,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|4",
+   "page": 122,
+   "replication": 122,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|5",
+   "page": 97,
+   "replication": 97,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|6",
+   "page": 71,
+   "replication": 71,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|7",
+   "page": 61,
+   "replication": 61,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|all|8",
+   "page": 51,
+   "replication": 51,
+   "tolerance": 0.5
+  },
+  {
    "key": "panel|ba_rows|2026-Q1|all|9",
-   "page": 15,
-   "replication": 15,
+   "page": 18,
+   "replication": 18,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|1",
-   "page": 103,
-   "replication": 103,
+   "page": 167,
+   "replication": 167,
    "tolerance": 0.5
   },
   {
@@ -8800,8 +8634,8 @@
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|11",
-   "page": 2,
-   "replication": 2,
+   "page": 1,
+   "replication": 1,
    "tolerance": 0.5
   },
   {
@@ -8824,26 +8658,26 @@
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|2",
-   "page": 39,
-   "replication": 39,
+   "page": 47,
+   "replication": 47,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|3",
-   "page": 16,
-   "replication": 16,
+   "page": 43,
+   "replication": 43,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|4",
-   "page": 12,
-   "replication": 12,
+   "page": 19,
+   "replication": 19,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|5",
-   "page": 9,
-   "replication": 9,
+   "page": 13,
+   "replication": 13,
    "tolerance": 0.5
   },
   {
@@ -8866,14 +8700,14 @@
   },
   {
    "key": "panel|ba_rows|2026-Q1|capacity|9",
-   "page": 2,
-   "replication": 2,
+   "page": 3,
+   "replication": 3,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|energy|1",
-   "page": 109,
-   "replication": 109,
+   "page": 332,
+   "replication": 332,
    "tolerance": 0.5
   },
   {
@@ -8890,68 +8724,68 @@
   },
   {
    "key": "panel|ba_rows|2026-Q1|energy|2",
+   "page": 155,
+   "replication": 155,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|energy|3",
+   "page": 65,
+   "replication": 65,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|energy|4",
    "page": 48,
    "replication": 48,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|energy|3",
+   "key": "panel|ba_rows|2026-Q1|energy|5",
    "page": 12,
    "replication": 12,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|energy|4",
+   "key": "panel|ba_rows|2026-Q1|energy|6",
    "page": 6,
    "replication": 6,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|energy|5",
+   "key": "panel|ba_rows|2026-Q1|energy|7",
    "page": 5,
    "replication": 5,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|energy|6",
+   "key": "panel|ba_rows|2026-Q1|energy|8",
    "page": 4,
    "replication": 4,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|energy|7",
-   "page": 3,
-   "replication": 3,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|energy|8",
+   "key": "panel|ba_rows|2026-Q1|energy|9",
    "page": 2,
    "replication": 2,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|energy|9",
-   "page": 1,
-   "replication": 1,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2026-Q1|power|1",
-   "page": 212,
-   "replication": 212,
+   "page": 345,
+   "replication": 345,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|power|10",
-   "page": 3,
-   "replication": 3,
+   "page": 5,
+   "replication": 5,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|power|11",
-   "page": 3,
-   "replication": 3,
+   "page": 4,
+   "replication": 4,
    "tolerance": 0.5
   },
   {
@@ -8974,50 +8808,50 @@
   },
   {
    "key": "panel|ba_rows|2026-Q1|power|2",
+   "page": 322,
+   "replication": 322,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|power|3",
+   "page": 65,
+   "replication": 65,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|power|4",
+   "page": 53,
+   "replication": 53,
+   "tolerance": 0.5
+  },
+  {
+   "key": "panel|ba_rows|2026-Q1|power|5",
    "page": 49,
    "replication": 49,
    "tolerance": 0.5
   },
   {
-   "key": "panel|ba_rows|2026-Q1|power|3",
-   "page": 43,
-   "replication": 43,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|power|4",
-   "page": 28,
-   "replication": 28,
-   "tolerance": 0.5
-  },
-  {
-   "key": "panel|ba_rows|2026-Q1|power|5",
-   "page": 17,
-   "replication": 17,
-   "tolerance": 0.5
-  },
-  {
    "key": "panel|ba_rows|2026-Q1|power|6",
-   "page": 15,
-   "replication": 15,
+   "page": 48,
+   "replication": 48,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|power|7",
-   "page": 7,
-   "replication": 7,
+   "page": 31,
+   "replication": 31,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|power|8",
-   "page": 6,
-   "replication": 6,
+   "page": 8,
+   "replication": 8,
    "tolerance": 0.5
   },
   {
    "key": "panel|ba_rows|2026-Q1|power|9",
-   "page": 5,
-   "replication": 5,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
@@ -9310,8 +9144,8 @@
   },
   {
    "key": "panel|quarter_rows|2024-Q1",
-   "page": 1404,
-   "replication": 1404,
+   "page": 330,
+   "replication": 330,
    "tolerance": 0.5
   },
   {
@@ -9346,20 +9180,20 @@
   },
   {
    "key": "panel|quarter_rows|2025-Q3",
-   "page": 1393,
-   "replication": 1393,
+   "page": 3882,
+   "replication": 3882,
    "tolerance": 0.5
   },
   {
    "key": "panel|quarter_rows|2025-Q4",
-   "page": 1817,
-   "replication": 1817,
+   "page": 4402,
+   "replication": 4402,
    "tolerance": 0.5
   },
   {
    "key": "panel|quarter_rows|2026-Q1",
-   "page": 1912,
-   "replication": 1912,
+   "page": 3042,
+   "replication": 3042,
    "tolerance": 0.5
   },
   {
@@ -9370,8 +9204,8 @@
   },
   {
    "key": "quarter|2024-Q1|all|every|agreements",
-   "page": 621,
-   "replication": 621,
+   "page": 169,
+   "replication": 169,
    "tolerance": 0.5
   },
   {
@@ -9382,32 +9216,32 @@
   },
   {
    "key": "quarter|2024-Q1|all|every|buyers",
-   "page": 465,
-   "replication": 465,
+   "page": 152,
+   "replication": 152,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|headline_affiliate",
-   "page": 106,
-   "replication": 106,
+   "page": 12,
+   "replication": 12,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|headline_priced",
-   "page": 572,
-   "replication": 572,
+   "page": 118,
+   "replication": 118,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|headline_rows",
-   "page": 1404,
-   "replication": 1404,
+   "page": 330,
+   "replication": 330,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|headline_unpriced",
-   "page": 832,
-   "replication": 832,
+   "page": 212,
+   "replication": 212,
    "tolerance": 0.5
   },
   {
@@ -9418,56 +9252,56 @@
   },
   {
    "key": "quarter|2024-Q1|all|every|no_unit_marks",
-   "page": 43,
-   "replication": 43,
+   "page": 42,
+   "replication": 42,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|priced",
-   "page": 572,
-   "replication": 572,
+   "page": 118,
+   "replication": 118,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|priced_zero",
-   "page": 183,
-   "replication": 183,
+   "page": 61,
+   "replication": 61,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|rows",
-   "page": 1404,
-   "replication": 1404,
+   "page": 330,
+   "replication": 330,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|sellers",
-   "page": 181,
-   "replication": 181,
+   "page": 81,
+   "replication": 81,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|table_rows_drawn",
-   "page": 400,
-   "replication": 400,
+   "page": 330,
+   "replication": 330,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|terms_in_days_drawn",
-   "page": 8,
-   "replication": 8,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|all|every|terms_in_years_drawn",
-   "page": 193,
-   "replication": 193,
+   "page": 186,
+   "replication": 186,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|capacity|every|agreements",
-   "page": 109,
-   "replication": 109,
+   "page": 21,
+   "replication": 21,
    "tolerance": 0.5
   },
   {
@@ -9478,92 +9312,92 @@
   },
   {
    "key": "quarter|2024-Q1|capacity|every|buyers",
-   "page": 82,
-   "replication": 82,
+   "page": 17,
+   "replication": 17,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|capacity|every|headline_affiliate",
-   "page": 14,
-   "replication": 14,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|headline_priced",
-   "page": 51,
-   "replication": 51,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|headline_rows",
-   "page": 139,
-   "replication": 139,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|headline_unpriced",
-   "page": 88,
-   "replication": 88,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|longest_term_years_drawn",
-   "page": 75.9,
-   "replication": 75.91238877481177,
-   "tolerance": 0.05
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|no_unit_marks",
    "page": 1,
    "replication": 1,
    "tolerance": 0.5
   },
   {
-   "key": "quarter|2024-Q1|capacity|every|priced",
-   "page": 51,
-   "replication": 51,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|priced_zero",
+   "key": "quarter|2024-Q1|capacity|every|headline_priced",
    "page": 8,
    "replication": 8,
    "tolerance": 0.5
   },
   {
+   "key": "quarter|2024-Q1|capacity|every|headline_rows",
+   "page": 21,
+   "replication": 21,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2024-Q1|capacity|every|headline_unpriced",
+   "page": 13,
+   "replication": 13,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2024-Q1|capacity|every|longest_term_years_drawn",
+   "page": 16.7,
+   "replication": 16.744695414099933,
+   "tolerance": 0.05
+  },
+  {
+   "key": "quarter|2024-Q1|capacity|every|no_unit_marks",
+   "page": 0,
+   "replication": 0,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2024-Q1|capacity|every|priced",
+   "page": 8,
+   "replication": 8,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2024-Q1|capacity|every|priced_zero",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
    "key": "quarter|2024-Q1|capacity|every|rows",
-   "page": 139,
-   "replication": 139,
+   "page": 21,
+   "replication": 21,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|capacity|every|sellers",
-   "page": 64,
-   "replication": 64,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|table_rows_drawn",
-   "page": 139,
-   "replication": 139,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2024-Q1|capacity|every|terms_in_days_drawn",
    "page": 19,
    "replication": 19,
    "tolerance": 0.5
   },
   {
+   "key": "quarter|2024-Q1|capacity|every|table_rows_drawn",
+   "page": 21,
+   "replication": 21,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2024-Q1|capacity|every|terms_in_days_drawn",
+   "page": 4,
+   "replication": 4,
+   "tolerance": 0.5
+  },
+  {
    "key": "quarter|2024-Q1|capacity|every|terms_in_years_drawn",
-   "page": 79,
-   "replication": 79,
+   "page": 10,
+   "replication": 10,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|agreements",
-   "page": 129,
-   "replication": 129,
+   "page": 32,
+   "replication": 32,
    "tolerance": 0.5
   },
   {
@@ -9574,92 +9408,92 @@
   },
   {
    "key": "quarter|2024-Q1|energy|every|buyers",
-   "page": 101,
-   "replication": 101,
+   "page": 26,
+   "replication": 26,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|headline_affiliate",
-   "page": 12,
-   "replication": 12,
+   "page": 0,
+   "replication": 0,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|headline_priced",
-   "page": 51,
-   "replication": 51,
+   "page": 26,
+   "replication": 26,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|headline_rows",
-   "page": 199,
-   "replication": 199,
+   "page": 59,
+   "replication": 59,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|headline_unpriced",
-   "page": 148,
-   "replication": 148,
+   "page": 33,
+   "replication": 33,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|longest_term_years_drawn",
    "page": 75.8,
-   "replication": 75.8384668035592,
+   "replication": 75.76180698151951,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2024-Q1|energy|every|no_unit_marks",
-   "page": 4,
-   "replication": 4,
+   "page": 3,
+   "replication": 3,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|priced",
-   "page": 51,
-   "replication": 51,
+   "page": 26,
+   "replication": 26,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|priced_zero",
-   "page": 11,
-   "replication": 11,
+   "page": 3,
+   "replication": 3,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|rows",
-   "page": 199,
-   "replication": 199,
+   "page": 59,
+   "replication": 59,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|sellers",
-   "page": 92,
-   "replication": 92,
+   "page": 30,
+   "replication": 30,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|table_rows_drawn",
-   "page": 199,
-   "replication": 199,
+   "page": 59,
+   "replication": 59,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|terms_in_days_drawn",
-   "page": 8,
-   "replication": 8,
+   "page": 2,
+   "replication": 2,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|energy|every|terms_in_years_drawn",
-   "page": 109,
-   "replication": 109,
+   "page": 35,
+   "replication": 35,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|agreements",
-   "page": 187,
-   "replication": 187,
+   "page": 46,
+   "replication": 46,
    "tolerance": 0.5
   },
   {
@@ -9670,86 +9504,86 @@
   },
   {
    "key": "quarter|2024-Q1|power|every|buyers",
-   "page": 137,
-   "replication": 137,
+   "page": 38,
+   "replication": 38,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|headline_affiliate",
-   "page": 26,
-   "replication": 26,
+   "page": 1,
+   "replication": 1,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|headline_priced",
-   "page": 102,
-   "replication": 102,
+   "page": 34,
+   "replication": 34,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|headline_rows",
-   "page": 338,
-   "replication": 338,
+   "page": 80,
+   "replication": 80,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|headline_unpriced",
-   "page": 236,
-   "replication": 236,
+   "page": 46,
+   "replication": 46,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|longest_term_years_drawn",
-   "page": 75.9,
-   "replication": 75.91238877481177,
+   "page": 75.8,
+   "replication": 75.76180698151951,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2024-Q1|power|every|no_unit_marks",
-   "page": 5,
-   "replication": 5,
+   "page": 3,
+   "replication": 3,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|priced",
-   "page": 102,
-   "replication": 102,
+   "page": 34,
+   "replication": 34,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|priced_zero",
-   "page": 19,
-   "replication": 19,
+   "page": 7,
+   "replication": 7,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|rows",
-   "page": 338,
-   "replication": 338,
+   "page": 80,
+   "replication": 80,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|sellers",
-   "page": 115,
-   "replication": 115,
+   "page": 40,
+   "replication": 40,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|table_rows_drawn",
-   "page": 338,
-   "replication": 338,
+   "page": 80,
+   "replication": 80,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|terms_in_days_drawn",
-   "page": 27,
-   "replication": 27,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2024-Q1|power|every|terms_in_years_drawn",
-   "page": 188,
-   "replication": 188,
+   "page": 45,
+   "replication": 45,
    "tolerance": 0.5
   },
   {
@@ -12232,8 +12066,8 @@
   },
   {
    "key": "quarter|2025-Q3|all|every|agreements",
-   "page": 819,
-   "replication": 819,
+   "page": 2840,
+   "replication": 2840,
    "tolerance": 0.5
   },
   {
@@ -12244,32 +12078,32 @@
   },
   {
    "key": "quarter|2025-Q3|all|every|buyers",
-   "page": 558,
-   "replication": 558,
+   "page": 597,
+   "replication": 597,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|headline_affiliate",
-   "page": 87,
-   "replication": 87,
+   "page": 129,
+   "replication": 129,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|headline_priced",
-   "page": 457,
-   "replication": 457,
+   "page": 2618,
+   "replication": 2618,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|headline_rows",
-   "page": 1393,
-   "replication": 1393,
+   "page": 3882,
+   "replication": 3882,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|headline_unpriced",
-   "page": 936,
-   "replication": 936,
+   "page": 1264,
+   "replication": 1264,
    "tolerance": 0.5
   },
   {
@@ -12280,32 +12114,32 @@
   },
   {
    "key": "quarter|2025-Q3|all|every|no_unit_marks",
-   "page": 71,
-   "replication": 71,
+   "page": 34,
+   "replication": 34,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|priced",
-   "page": 457,
-   "replication": 457,
+   "page": 2618,
+   "replication": 2618,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|priced_zero",
-   "page": 300,
-   "replication": 300,
+   "page": 380,
+   "replication": 380,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|rows",
-   "page": 1393,
-   "replication": 1393,
+   "page": 3882,
+   "replication": 3882,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|sellers",
-   "page": 152,
-   "replication": 152,
+   "page": 161,
+   "replication": 161,
    "tolerance": 0.5
   },
   {
@@ -12316,20 +12150,20 @@
   },
   {
    "key": "quarter|2025-Q3|all|every|terms_in_days_drawn",
-   "page": 10,
-   "replication": 10,
+   "page": 160,
+   "replication": 160,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|all|every|terms_in_years_drawn",
-   "page": 146,
-   "replication": 146,
+   "page": 254,
+   "replication": 254,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|agreements",
-   "page": 77,
-   "replication": 77,
+   "page": 97,
+   "replication": 97,
    "tolerance": 0.5
   },
   {
@@ -12340,32 +12174,32 @@
   },
   {
    "key": "quarter|2025-Q3|capacity|every|buyers",
-   "page": 66,
-   "replication": 66,
+   "page": 82,
+   "replication": 82,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|headline_affiliate",
-   "page": 17,
-   "replication": 17,
+   "page": 19,
+   "replication": 19,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|headline_priced",
-   "page": 34,
-   "replication": 34,
+   "page": 52,
+   "replication": 52,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|headline_rows",
-   "page": 99,
-   "replication": 99,
+   "page": 139,
+   "replication": 139,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|headline_unpriced",
-   "page": 65,
-   "replication": 65,
+   "page": 87,
+   "replication": 87,
    "tolerance": 0.5
   },
   {
@@ -12376,56 +12210,56 @@
   },
   {
    "key": "quarter|2025-Q3|capacity|every|no_unit_marks",
-   "page": 2,
-   "replication": 2,
+   "page": 10,
+   "replication": 10,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|priced",
-   "page": 34,
-   "replication": 34,
+   "page": 52,
+   "replication": 52,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|priced_zero",
-   "page": 5,
-   "replication": 5,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|rows",
-   "page": 99,
-   "replication": 99,
+   "page": 139,
+   "replication": 139,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|sellers",
-   "page": 49,
-   "replication": 49,
+   "page": 54,
+   "replication": 54,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|table_rows_drawn",
-   "page": 99,
-   "replication": 99,
+   "page": 139,
+   "replication": 139,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|terms_in_days_drawn",
-   "page": 14,
-   "replication": 14,
+   "page": 25,
+   "replication": 25,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|capacity|every|terms_in_years_drawn",
-   "page": 41,
-   "replication": 41,
+   "page": 67,
+   "replication": 67,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|agreements",
-   "page": 132,
-   "replication": 132,
+   "page": 2100,
+   "replication": 2100,
    "tolerance": 0.5
   },
   {
@@ -12436,92 +12270,92 @@
   },
   {
    "key": "quarter|2025-Q3|energy|every|buyers",
-   "page": 112,
-   "replication": 112,
+   "page": 125,
+   "replication": 125,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|headline_affiliate",
-   "page": 10,
-   "replication": 10,
+   "page": 12,
+   "replication": 12,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|headline_priced",
-   "page": 50,
-   "replication": 50,
+   "page": 2040,
+   "replication": 2040,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|headline_rows",
-   "page": 174,
-   "replication": 174,
+   "page": 2199,
+   "replication": 2199,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|headline_unpriced",
-   "page": 124,
-   "replication": 124,
+   "page": 159,
+   "replication": 159,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|longest_term_years_drawn",
-   "page": 30.4,
-   "replication": 30.412046543463383,
+   "page": 30.2,
+   "replication": 30.16563997262149,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2025-Q3|energy|every|no_unit_marks",
-   "page": 14,
-   "replication": 14,
+   "page": 5,
+   "replication": 5,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|priced",
-   "page": 50,
-   "replication": 50,
+   "page": 2040,
+   "replication": 2040,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|priced_zero",
-   "page": 9,
-   "replication": 9,
+   "page": 12,
+   "replication": 12,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|rows",
-   "page": 174,
-   "replication": 174,
+   "page": 2199,
+   "replication": 2199,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|sellers",
-   "page": 75,
-   "replication": 75,
+   "page": 82,
+   "replication": 82,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|table_rows_drawn",
-   "page": 174,
-   "replication": 174,
+   "page": 400,
+   "replication": 400,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|terms_in_days_drawn",
-   "page": 15,
-   "replication": 15,
+   "page": 329,
+   "replication": 329,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|energy|every|terms_in_years_drawn",
-   "page": 75,
-   "replication": 75,
+   "page": 343,
+   "replication": 343,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|agreements",
-   "page": 167,
-   "replication": 167,
+   "page": 2147,
+   "replication": 2147,
    "tolerance": 0.5
   },
   {
@@ -12532,86 +12366,86 @@
   },
   {
    "key": "quarter|2025-Q3|power|every|buyers",
-   "page": 136,
-   "replication": 136,
+   "page": 158,
+   "replication": 158,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|headline_affiliate",
-   "page": 27,
-   "replication": 27,
+   "page": 31,
+   "replication": 31,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|headline_priced",
-   "page": 84,
-   "replication": 84,
+   "page": 2092,
+   "replication": 2092,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|headline_rows",
-   "page": 273,
-   "replication": 273,
+   "page": 2338,
+   "replication": 2338,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|headline_unpriced",
-   "page": 189,
-   "replication": 189,
+   "page": 246,
+   "replication": 246,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|longest_term_years_drawn",
-   "page": 30.4,
-   "replication": 30.412046543463383,
+   "page": 30.2,
+   "replication": 30.16563997262149,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2025-Q3|power|every|no_unit_marks",
-   "page": 16,
-   "replication": 16,
+   "page": 5,
+   "replication": 5,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|priced",
-   "page": 84,
-   "replication": 84,
+   "page": 2092,
+   "replication": 2092,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|priced_zero",
-   "page": 14,
-   "replication": 14,
+   "page": 18,
+   "replication": 18,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|rows",
-   "page": 273,
-   "replication": 273,
+   "page": 2338,
+   "replication": 2338,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|sellers",
-   "page": 94,
-   "replication": 94,
+   "page": 103,
+   "replication": 103,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|table_rows_drawn",
-   "page": 273,
-   "replication": 273,
+   "page": 400,
+   "replication": 400,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|terms_in_days_drawn",
-   "page": 29,
-   "replication": 29,
+   "page": 302,
+   "replication": 302,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q3|power|every|terms_in_years_drawn",
-   "page": 116,
-   "replication": 116,
+   "page": 324,
+   "replication": 324,
    "tolerance": 0.5
   },
   {
@@ -12706,8 +12540,8 @@
   },
   {
    "key": "quarter|2025-Q4|all|every|agreements",
-   "page": 1022,
-   "replication": 1022,
+   "page": 3096,
+   "replication": 3096,
    "tolerance": 0.5
   },
   {
@@ -12718,68 +12552,68 @@
   },
   {
    "key": "quarter|2025-Q4|all|every|buyers",
-   "page": 692,
-   "replication": 692,
+   "page": 718,
+   "replication": 718,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|headline_affiliate",
-   "page": 275,
-   "replication": 275,
+   "page": 362,
+   "replication": 362,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|headline_priced",
-   "page": 627,
-   "replication": 627,
+   "page": 2904,
+   "replication": 2904,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|headline_rows",
-   "page": 1817,
-   "replication": 1817,
+   "page": 4402,
+   "replication": 4402,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|headline_unpriced",
-   "page": 1190,
-   "replication": 1190,
+   "page": 1498,
+   "replication": 1498,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|longest_term_years_drawn",
-   "page": 74,
-   "replication": 74.04243668720055,
+   "page": 40,
+   "replication": 40.0,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2025-Q4|all|every|no_unit_marks",
-   "page": 42,
-   "replication": 42,
+   "page": 22,
+   "replication": 22,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|priced",
-   "page": 627,
-   "replication": 627,
+   "page": 2904,
+   "replication": 2904,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|priced_zero",
-   "page": 401,
-   "replication": 401,
+   "page": 505,
+   "replication": 505,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|rows",
-   "page": 1817,
-   "replication": 1817,
+   "page": 4402,
+   "replication": 4402,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|sellers",
-   "page": 211,
-   "replication": 211,
+   "page": 220,
+   "replication": 220,
    "tolerance": 0.5
   },
   {
@@ -12790,20 +12624,20 @@
   },
   {
    "key": "quarter|2025-Q4|all|every|terms_in_days_drawn",
-   "page": 9,
-   "replication": 9,
+   "page": 222,
+   "replication": 222,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|all|every|terms_in_years_drawn",
-   "page": 182,
-   "replication": 182,
+   "page": 275,
+   "replication": 275,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|agreements",
-   "page": 96,
-   "replication": 96,
+   "page": 133,
+   "replication": 133,
    "tolerance": 0.5
   },
   {
@@ -12814,32 +12648,32 @@
   },
   {
    "key": "quarter|2025-Q4|capacity|every|buyers",
-   "page": 69,
-   "replication": 69,
+   "page": 87,
+   "replication": 87,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|headline_affiliate",
-   "page": 18,
-   "replication": 18,
+   "page": 25,
+   "replication": 25,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|headline_priced",
-   "page": 42,
-   "replication": 42,
+   "page": 77,
+   "replication": 77,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|headline_rows",
-   "page": 104,
-   "replication": 104,
+   "page": 160,
+   "replication": 160,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|headline_unpriced",
-   "page": 62,
-   "replication": 62,
+   "page": 83,
+   "replication": 83,
    "tolerance": 0.5
   },
   {
@@ -12850,56 +12684,56 @@
   },
   {
    "key": "quarter|2025-Q4|capacity|every|no_unit_marks",
-   "page": 10,
-   "replication": 10,
+   "page": 12,
+   "replication": 12,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|priced",
-   "page": 42,
-   "replication": 42,
+   "page": 77,
+   "replication": 77,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|capacity|every|priced_zero",
-   "page": 17,
-   "replication": 17,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|capacity|every|rows",
-   "page": 104,
-   "replication": 104,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|capacity|every|sellers",
-   "page": 66,
-   "replication": 66,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|capacity|every|table_rows_drawn",
-   "page": 104,
-   "replication": 104,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|capacity|every|terms_in_days_drawn",
    "page": 22,
    "replication": 22,
    "tolerance": 0.5
   },
   {
+   "key": "quarter|2025-Q4|capacity|every|rows",
+   "page": 160,
+   "replication": 160,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|capacity|every|sellers",
+   "page": 71,
+   "replication": 71,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|capacity|every|table_rows_drawn",
+   "page": 160,
+   "replication": 160,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|capacity|every|terms_in_days_drawn",
+   "page": 54,
+   "replication": 54,
+   "tolerance": 0.5
+  },
+  {
    "key": "quarter|2025-Q4|capacity|every|terms_in_years_drawn",
-   "page": 52,
-   "replication": 52,
+   "page": 88,
+   "replication": 88,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|agreements",
-   "page": 172,
-   "replication": 172,
+   "page": 2194,
+   "replication": 2194,
    "tolerance": 0.5
   },
   {
@@ -12910,92 +12744,92 @@
   },
   {
    "key": "quarter|2025-Q4|energy|every|buyers",
-   "page": 114,
-   "replication": 114,
+   "page": 122,
+   "replication": 122,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|headline_affiliate",
-   "page": 22,
-   "replication": 22,
+   "page": 27,
+   "replication": 27,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|headline_priced",
-   "page": 61,
-   "replication": 61,
+   "page": 2101,
+   "replication": 2101,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|headline_rows",
-   "page": 206,
-   "replication": 206,
+   "page": 2278,
+   "replication": 2278,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|headline_unpriced",
-   "page": 145,
-   "replication": 145,
+   "page": 177,
+   "replication": 177,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|longest_term_years_drawn",
-   "page": 74.2,
-   "replication": 74.19028062970568,
+   "page": 10,
+   "replication": 10.012320328542094,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2025-Q4|energy|every|no_unit_marks",
-   "page": 22,
-   "replication": 22,
+   "page": 0,
+   "replication": 0,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|priced",
-   "page": 61,
-   "replication": 61,
+   "page": 2101,
+   "replication": 2101,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|priced_zero",
-   "page": 22,
-   "replication": 22,
+   "page": 24,
+   "replication": 24,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|rows",
-   "page": 206,
-   "replication": 206,
+   "page": 2278,
+   "replication": 2278,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|sellers",
-   "page": 114,
-   "replication": 114,
+   "page": 120,
+   "replication": 120,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|table_rows_drawn",
-   "page": 206,
-   "replication": 206,
+   "page": 400,
+   "replication": 400,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|terms_in_days_drawn",
-   "page": 11,
-   "replication": 11,
+   "page": 381,
+   "replication": 381,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|energy|every|terms_in_years_drawn",
-   "page": 82,
-   "replication": 82,
+   "page": 386,
+   "replication": 386,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|power|every|agreements",
-   "page": 213,
-   "replication": 213,
+   "page": 2265,
+   "replication": 2265,
    "tolerance": 0.5
   },
   {
@@ -13006,86 +12840,86 @@
   },
   {
    "key": "quarter|2025-Q4|power|every|buyers",
+   "page": 163,
+   "replication": 163,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|headline_affiliate",
+   "page": 52,
+   "replication": 52,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|headline_priced",
+   "page": 2179,
+   "replication": 2179,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|headline_rows",
+   "page": 2439,
+   "replication": 2439,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|headline_unpriced",
+   "page": 260,
+   "replication": 260,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|longest_term_years_drawn",
+   "page": 10,
+   "replication": 10.012320328542094,
+   "tolerance": 0.05
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|no_unit_marks",
+   "page": 0,
+   "replication": 0,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|priced",
+   "page": 2179,
+   "replication": 2179,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|priced_zero",
+   "page": 46,
+   "replication": 46,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|rows",
+   "page": 2439,
+   "replication": 2439,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2025-Q4|power|every|sellers",
    "page": 143,
    "replication": 143,
    "tolerance": 0.5
   },
   {
-   "key": "quarter|2025-Q4|power|every|headline_affiliate",
-   "page": 40,
-   "replication": 40,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|headline_priced",
-   "page": 104,
-   "replication": 104,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|headline_rows",
-   "page": 311,
-   "replication": 311,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|headline_unpriced",
-   "page": 207,
-   "replication": 207,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|longest_term_years_drawn",
-   "page": 74.2,
-   "replication": 74.19028062970568,
-   "tolerance": 0.05
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|no_unit_marks",
-   "page": 32,
-   "replication": 32,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|priced",
-   "page": 104,
-   "replication": 104,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|priced_zero",
-   "page": 39,
-   "replication": 39,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|rows",
-   "page": 311,
-   "replication": 311,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2025-Q4|power|every|sellers",
-   "page": 134,
-   "replication": 134,
-   "tolerance": 0.5
-  },
-  {
    "key": "quarter|2025-Q4|power|every|table_rows_drawn",
-   "page": 311,
-   "replication": 311,
+   "page": 400,
+   "replication": 400,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|power|every|terms_in_days_drawn",
-   "page": 33,
-   "replication": 33,
+   "page": 371,
+   "replication": 371,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2025-Q4|power|every|terms_in_years_drawn",
-   "page": 135,
-   "replication": 135,
+   "page": 382,
+   "replication": 382,
    "tolerance": 0.5
   },
   {
@@ -13186,8 +13020,8 @@
   },
   {
    "key": "quarter|2026-Q1|all|every|agreements",
-   "page": 1161,
-   "replication": 1161,
+   "page": 1594,
+   "replication": 1594,
    "tolerance": 0.5
   },
   {
@@ -13198,32 +13032,32 @@
   },
   {
    "key": "quarter|2026-Q1|all|every|buyers",
-   "page": 677,
-   "replication": 677,
+   "page": 702,
+   "replication": 702,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|headline_affiliate",
-   "page": 71,
-   "replication": 71,
+   "page": 100,
+   "replication": 100,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|headline_priced",
-   "page": 856,
-   "replication": 856,
+   "page": 1580,
+   "replication": 1580,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|headline_rows",
-   "page": 1912,
-   "replication": 1912,
+   "page": 3042,
+   "replication": 3042,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|headline_unpriced",
-   "page": 1056,
-   "replication": 1056,
+   "page": 1462,
+   "replication": 1462,
    "tolerance": 0.5
   },
   {
@@ -13234,32 +13068,32 @@
   },
   {
    "key": "quarter|2026-Q1|all|every|no_unit_marks",
-   "page": 59,
-   "replication": 59,
+   "page": 42,
+   "replication": 42,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|priced",
-   "page": 856,
-   "replication": 856,
+   "page": 1580,
+   "replication": 1580,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|priced_zero",
-   "page": 607,
-   "replication": 607,
+   "page": 860,
+   "replication": 860,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|rows",
-   "page": 1912,
-   "replication": 1912,
+   "page": 3042,
+   "replication": 3042,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|sellers",
-   "page": 160,
-   "replication": 160,
+   "page": 169,
+   "replication": 169,
    "tolerance": 0.5
   },
   {
@@ -13270,20 +13104,20 @@
   },
   {
    "key": "quarter|2026-Q1|all|every|terms_in_days_drawn",
-   "page": 19,
-   "replication": 19,
+   "page": 9,
+   "replication": 9,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|all|every|terms_in_years_drawn",
-   "page": 185,
-   "replication": 185,
+   "page": 197,
+   "replication": 197,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|agreements",
-   "page": 178,
-   "replication": 178,
+   "page": 226,
+   "replication": 226,
    "tolerance": 0.5
   },
   {
@@ -13294,32 +13128,32 @@
   },
   {
    "key": "quarter|2026-Q1|capacity|every|buyers",
-   "page": 113,
-   "replication": 113,
+   "page": 129,
+   "replication": 129,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|headline_affiliate",
-   "page": 4,
-   "replication": 4,
+   "page": 5,
+   "replication": 5,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|headline_priced",
-   "page": 102,
-   "replication": 102,
+   "page": 151,
+   "replication": 151,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|headline_rows",
-   "page": 203,
-   "replication": 203,
+   "page": 312,
+   "replication": 312,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|headline_unpriced",
-   "page": 101,
-   "replication": 101,
+   "page": 161,
+   "replication": 161,
    "tolerance": 0.5
   },
   {
@@ -13330,56 +13164,56 @@
   },
   {
    "key": "quarter|2026-Q1|capacity|every|no_unit_marks",
-   "page": 3,
-   "replication": 3,
+   "page": 4,
+   "replication": 4,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|priced",
-   "page": 102,
-   "replication": 102,
+   "page": 151,
+   "replication": 151,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|priced_zero",
-   "page": 9,
-   "replication": 9,
+   "page": 23,
+   "replication": 23,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|rows",
-   "page": 203,
-   "replication": 203,
+   "page": 312,
+   "replication": 312,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|sellers",
-   "page": 61,
-   "replication": 61,
+   "page": 66,
+   "replication": 66,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|table_rows_drawn",
-   "page": 203,
-   "replication": 203,
+   "page": 312,
+   "replication": 312,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|terms_in_days_drawn",
-   "page": 63,
-   "replication": 63,
+   "page": 91,
+   "replication": 91,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|capacity|every|terms_in_years_drawn",
-   "page": 133,
-   "replication": 133,
+   "page": 193,
+   "replication": 193,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|agreements",
-   "page": 117,
-   "replication": 117,
+   "page": 496,
+   "replication": 496,
    "tolerance": 0.5
   },
   {
@@ -13390,92 +13224,92 @@
   },
   {
    "key": "quarter|2026-Q1|energy|every|buyers",
-   "page": 92,
-   "replication": 92,
+   "page": 100,
+   "replication": 100,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|headline_affiliate",
-   "page": 3,
-   "replication": 3,
+   "page": 5,
+   "replication": 5,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|headline_priced",
-   "page": 63,
-   "replication": 63,
+   "page": 454,
+   "replication": 454,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|headline_rows",
-   "page": 192,
-   "replication": 192,
+   "page": 631,
+   "replication": 631,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|headline_unpriced",
-   "page": 129,
-   "replication": 129,
+   "page": 177,
+   "replication": 177,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|longest_term_years_drawn",
-   "page": 74,
-   "replication": 73.99589322381931,
+   "page": 27,
+   "replication": 27.0362765229295,
    "tolerance": 0.05
   },
   {
    "key": "quarter|2026-Q1|energy|every|no_unit_marks",
-   "page": 5,
-   "replication": 5,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|priced",
-   "page": 63,
-   "replication": 63,
+   "page": 454,
+   "replication": 454,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|priced_zero",
-   "page": 5,
-   "replication": 5,
+   "page": 6,
+   "replication": 6,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|rows",
-   "page": 192,
-   "replication": 192,
+   "page": 631,
+   "replication": 631,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|sellers",
-   "page": 72,
-   "replication": 72,
+   "page": 79,
+   "replication": 79,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|table_rows_drawn",
-   "page": 192,
-   "replication": 192,
+   "page": 400,
+   "replication": 400,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|terms_in_days_drawn",
-   "page": 8,
-   "replication": 8,
+   "page": 145,
+   "replication": 145,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|energy|every|terms_in_years_drawn",
-   "page": 93,
-   "replication": 93,
+   "page": 229,
+   "replication": 229,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|agreements",
-   "page": 243,
-   "replication": 243,
+   "page": 669,
+   "replication": 669,
    "tolerance": 0.5
   },
   {
@@ -13486,86 +13320,86 @@
   },
   {
    "key": "quarter|2026-Q1|power|every|buyers",
-   "page": 161,
-   "replication": 161,
+   "page": 183,
+   "replication": 183,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|headline_affiliate",
+   "page": 10,
+   "replication": 10,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2026-Q1|power|every|headline_priced",
+   "page": 605,
+   "replication": 605,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2026-Q1|power|every|headline_rows",
+   "page": 944,
+   "replication": 944,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2026-Q1|power|every|headline_unpriced",
+   "page": 339,
+   "replication": 339,
+   "tolerance": 0.5
+  },
+  {
+   "key": "quarter|2026-Q1|power|every|longest_term_years_drawn",
+   "page": 27,
+   "replication": 27.0362765229295,
+   "tolerance": 0.05
+  },
+  {
+   "key": "quarter|2026-Q1|power|every|no_unit_marks",
    "page": 7,
    "replication": 7,
    "tolerance": 0.5
   },
   {
-   "key": "quarter|2026-Q1|power|every|headline_priced",
-   "page": 165,
-   "replication": 165,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2026-Q1|power|every|headline_rows",
-   "page": 396,
-   "replication": 396,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2026-Q1|power|every|headline_unpriced",
-   "page": 231,
-   "replication": 231,
-   "tolerance": 0.5
-  },
-  {
-   "key": "quarter|2026-Q1|power|every|longest_term_years_drawn",
-   "page": 74,
-   "replication": 73.99589322381931,
-   "tolerance": 0.05
-  },
-  {
-   "key": "quarter|2026-Q1|power|every|no_unit_marks",
-   "page": 8,
-   "replication": 8,
-   "tolerance": 0.5
-  },
-  {
    "key": "quarter|2026-Q1|power|every|priced",
-   "page": 165,
-   "replication": 165,
+   "page": 605,
+   "replication": 605,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|priced_zero",
-   "page": 14,
-   "replication": 14,
+   "page": 29,
+   "replication": 29,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|rows",
-   "page": 396,
-   "replication": 396,
+   "page": 944,
+   "replication": 944,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|sellers",
-   "page": 102,
-   "replication": 102,
+   "page": 112,
+   "replication": 112,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|table_rows_drawn",
-   "page": 396,
-   "replication": 396,
+   "page": 400,
+   "replication": 400,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|terms_in_days_drawn",
-   "page": 71,
-   "replication": 71,
+   "page": 74,
+   "replication": 74,
    "tolerance": 0.5
   },
   {
    "key": "quarter|2026-Q1|power|every|terms_in_years_drawn",
-   "page": 227,
-   "replication": 227,
+   "page": 220,
+   "replication": 220,
    "tolerance": 0.5
   },
   {
