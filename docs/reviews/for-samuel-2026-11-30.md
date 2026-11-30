@@ -1,8 +1,8 @@
 # For Samuel, 30 November 2026: ten yes or no questions, fifteen minutes
 
 - The machine decided 183 of tonight's 196 lines itself (322 questions argued, and 166 more left at their defaults).
-- Landed so far: 0. Requested: 57 changes (rows 162 on); the desktop lands them after its demos.
-- Waiting for the poster: 7 changes on the three demo pages. Decided, still to be built: 24.
+- Landed so far: 0. Requested: 70 changes (rows 162 to 198); the desktop lands them after its demos.
+- Waiting for the poster: 7 changes on the three demo pages. Decided, still to be built: 11.
 - Every decision and its reason: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
 - To undo one: its line gives one commit. Tell Claude in chat "undo" and the line's first words.
 
@@ -18,7 +18,7 @@
 - The desktop found them tonight: 14 page files in the public repository (New York, New England, MISO) and 34 licensed tables the site's public key can read. Your yes of 29 November did not count them.
 - Yes: the held grids' rows leave both, after the poster; the warehouse keeps them; figures built on them read "license needed". No: they stay.
 - The machine: yes, it is the same ruling. 14 files and 34 tables today; 0 and 0 after.
-- The list: https://github.com/SamuelEnrique/erw/blob/wip/c790-held-check/docs/reviews/held-public-2026-11-30.md
+- The list: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/held-public-2026-11-30.md
 
 ## 3. California's gas burned for power: the operator's own data on both sides?
 

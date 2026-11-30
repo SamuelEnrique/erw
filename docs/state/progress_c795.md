@@ -8,6 +8,7 @@ Samuel's changes for this window (29 November 2026, pasted to it):
 - It writes no warehouse table, takes no data lock and makes no site build tonight. It does not land; its rows go in docs/state/landing_request_oldlaptop.md.
 - Evidence for part B: an outside review of 29 November (ChatGPT, read only, of the public repository) raised on its own two points the audits hold: the forecast's method is chosen on the window it is scored on (the forecast audit's finding 4), and the battery's NPV leaves out tax, depreciation and the credit (the battery audit's finding 8). Weighed as a hostile expert's view under step 4 of the order.
 
+- Part E: 13 of the decided changes that had no branch built and requested (rows 192 to 198); the suite run on the union of all of it (every chunk; two failures that are by design or mended, one a test-order artefact), the type check clean but for files Next writes; the after-poster branches and four more being built (session 12004). started, 12004
 - Part C: `docs/reviews/for-samuel-2026-11-30.md`, ten yes or no items, 908 words, about 14 and a half minutes. done, 12003
 - Part B: 322 questions in seven batches argued by fourteen agents, decided, read cold by three; `docs/reviews/rulings-decided-2026-11-29.md` (196 lines: 57 requested, 7 after the poster, 24 to be built, 95 kept, 13 Samuel's); 24 tools requested (rows 163 to 186), four more being finished (congestion, board, explorers). done but for those, 12002
 - Part D: `docs/reviews/README.md`, the standing form of a review. done, 12000
