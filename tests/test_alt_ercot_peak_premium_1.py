@@ -1,17 +1,17 @@
-"""Ruling alternative 1 of /explore/ercot-peak-premium (session 7708, 17 November 2026, branch
-wip/alt-ercot-peak-premium-1; not a default on main).
+"""/explore/ercot-peak-premium: an average and the traded block beside the medians (built as an alternative by session
+7708, 17 November 2026; decided by chain 795 on 29 November 2026, ranked entry 96).
 
 Energy Research Warehouse (ERW). The question (docs/reviews/ruling-impact-ercot-peak-premium-2026-11-17.md, line 1): build
 a mean, or the traded 06:00 to 22:00 weekday block, beside the medians of the 16:00 to 21:00 block, so the page can be held
-to published figures? On this branch the builder (warehouse/derived/ercot_peak_premium.py, metrics, metrics_of,
+to published figures? The builder (warehouse/derived/ercot_peak_premium.py, metrics, metrics_of,
 with_load) writes <block>_mean, all_mean, traded_median, traded_mean and all_mean_load_weighted beside the medians, and the
 page draws them in a section of their own (site/lib/explore/peakpremium.ts MEANS). The medians stand as they were.
 
 Pinned on made-up intervals, and, where the tables are on the machine (warehouse/output, or the folder ERW_TABLES_DIR
 names), on HB_HUBAVG's real-time prices with the builder's own functions: 2024, peak median USD 27.20 against its mean
-51.01; all intervals median 19.60, mean 26.83, load-weighted 28.88 (Potomac Economics publishes 31.91, weighting load zones
-by zone load); the traded block median 20.81, mean 31.68; 2025 traded block 27.09 and 36.16. The 700 MB price history is
-streamed for the one hub; only its rows and ERCOT's system load go into a temporary folder.
+51.01; all intervals median 19.60, mean 26.83, load-weighted 28.88 (about 9 percent below
+the 31.91 Potomac Economics publishes, which weights load zones by zone load); the traded block median 20.81, mean 31.68,
+another measure, set against nothing published; 2025 traded block 27.09 and 36.16. The 700 MB price history is streamed for the one hub; only its rows and ERCOT's system load go into a temporary folder.
 
     python -m unittest tests.test_alt_ercot_peak_premium_1 -v
 """
@@ -55,9 +55,56 @@ class TheRule(unittest.TestCase):
         self.assertEqual(m["peak_median"][0], 100.0)   # the medians stand
 
     def test_without_weekdays_or_loads_main_figures_only(self):
-        m = pp.metrics(np.array([1.0, 2.0, 3.0]), np.array([1, 13, 17]))   # main's call: no weekdays, no loads
-        self.assertNotIn("traded_mean", m)
-        self.assertNotIn("all_mean_load_weighted", m)
+        m = pp.metrics(np.array([1.0, 2.0, 3.0]), np.array([1, 13, 17]))   # the node table's call: no weekdays, no loads
+        for v in ("traded_mean", "all_mean_load_weighted", "all_mean", "peak_mean"):
+            self.assertNotIn(v, m)
+
+    def test_the_replication_written_from_the_note_gives_the_builders_means(self):
+        """replication/ercot_peak_premium/from_hourly.py against the builder, on two months of real 15-minute prices (each
+        with a clock change) and made-up loads for every second hour."""
+        import importlib.util
+        import shutil
+        spec = importlib.util.spec_from_file_location("fh_c795", os.path.join(ROOT, "replication", "ercot_peak_premium", "from_hourly.py"))
+        fh = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(fh)
+        fixture = os.path.join(ROOT, "tests", "fixtures", "session7507")
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in INPUTS:
+                shutil.copy(os.path.join(fixture, name + ".csv"), tmp)
+            d = pd.read_csv(os.path.join(tmp, INPUTS[0] + ".csv"), comment="#")
+            d = d[(d["variable"] == "spp_rtm") & (d["market"] == "ercot_rtm")].copy()
+            d["ts"] = pd.to_datetime(d["ts_utc"], utc=True)
+            d["local"] = d["ts"].dt.tz_convert(pp.TZ)
+            hours = sorted(set(d["ts_utc"].str.slice(0, 13)))[::2]
+            path = os.path.join(tmp, "ercot_zone_load_hourly.csv")
+            with open(path, "w", encoding="utf-8", newline="") as f:
+                f.write(chr(10).join(["entity,variable,ts_utc,value"] + [f"ercot:system,load_mw,{h}:00:00Z,{40000 + 7 * i}" for i, h in enumerate(hours)]) + chr(10))
+            by, used, _, _ = fh.read_prices(tmp, None)
+            monthly, _, _ = fh.recompute(by)
+            loads = {h: 40000.0 + 7 * i for i, h in enumerate(hours)}
+            d["load"] = d["ts_utc"].str.slice(0, 13).map(loads).astype(float)
+        checked = 0
+        for month in (3, 11):
+            mine = pp.metrics_of(d[(d["entity"] == "ercot:HB_HUBAVG") & (d["local"].dt.month == month)])
+            for v in fh.MEAN_VARIABLES:
+                self.assertAlmostEqual(monthly[("ercot:HB_HUBAVG", v, f"2025-{month:02d}-01T00:00:00Z")], mine[v][0], places=6, msg=(month, v))
+                checked += 1
+        self.assertEqual((used, checked), (5856, 16))
+
+    def test_the_page_claims_no_match(self):
+        def src(*p):
+            with open(os.path.join(ROOT, *p), encoding="utf-8") as f:
+                return f.read()
+        page = src("site", "app", "explore", "ercot-peak-premium", "page.tsx")
+        decisions = src("site", "app", "explore", "ercot-peak-premium", "Decisions.tsx")
+        note = src("docs", "methods", "ercot_peak_premium.md")
+        self.assertIn("28.88 USD/MWh against its 31.91, about 9 percent lower", page)
+        for text in (page, decisions):
+            self.assertNotIn("31.68", text)
+            for old in ("ruling alternative", "wip/alt-", "Default on the site", "No mean is on this page"):
+                self.assertNotIn(old, text)
+        self.assertIn("ours 3.03 lower (about 9 percent)", note)
+        self.assertIn("not a match of the monitor's 31.91", note)
 
 
 @unittest.skipUnless(all(os.path.exists(os.path.join(TABLES, f"{t}.csv")) for t in NEED), "the price and load tables are not on this machine")
@@ -106,7 +153,7 @@ class OnTheTables(unittest.TestCase):
 
     @unittest.skipUnless(all(os.path.exists(os.path.join(TABLES, f"ercot_peak_premium_{p}.csv")) for p in ("annual", "monthly")), "the page's tables are not on this machine")
     def test_the_page_draws_the_means_beside_the_medians(self):
-        """The annual table as it stands, with the rows the branch's builder adds for HB_HUBAVG in 2024 and 2025 (computed
+        """The annual table as it stands, with the rows the builder adds for HB_HUBAVG in 2024 and 2025 (computed
         above with its own functions), drawn by the page's own function: the section shows them beside the medians."""
         import json
         import subprocess

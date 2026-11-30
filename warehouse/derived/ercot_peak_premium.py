@@ -68,8 +68,9 @@ def five(v):
             "max": float(v.max())}
 
 
-def metrics(prices, hours, weekdays=None, loads=None):   # weekdays, loads: wip/alt-ercot-peak-premium-1
-    """{variable: (value, unit)} for one hub and one period."""
+def metrics(prices, hours, weekdays=None, loads=None):
+    """{variable: (value, unit)} for one hub and one period. With the intervals' weekdays, the means and the traded block
+    too; with their loads, the load-weighted mean (chain 795). ercot_node_peak_premium.py gives neither."""
     out = {}
     for b, rule in BLOCKS.items():
         v = prices[rule(hours)]
@@ -91,15 +92,15 @@ def metrics(prices, hours, weekdays=None, loads=None):   # weekdays, loads: wip/
     out["n_scarcity"] = (float((prices >= SCARCITY).sum()), "count")
     out["n_negative"] = (float((prices <= 0).sum()), "count")
     out["n_intervals"] = (float(len(prices)), "count")
-    # ruling alternative 1 of /explore/ercot-peak-premium (session 7708, branch wip/alt-ercot-peak-premium-1; not a default
-    # on main): beside the medians, the figures a published source can be held to: each block's plain mean and the whole
-    # period's, the traded 06:00 to 22:00 weekday block (local hour of interval start, Monday to Friday), and the mean
+    # decided by chain 795 on 29 November 2026 (ranked entry 96; built by session 7708): beside the medians, each block's
+    # plain mean and the whole period's, the traded 06:00 to 22:00 weekday block (local hour of interval start, Monday to
+    # Friday, holidays included), and the mean
     # weighted by ERCOT's system load of the interval's UTC hour (ercot_zone_load_hourly, entity ercot:system) over the
     # intervals whose hour has a load.
-    for b, rule in BLOCKS.items():
-        out[f"{b}_mean"] = (float(prices[rule(hours)].mean()), USD)
-    out["all_mean"] = (float(prices.mean()), USD)
     if weekdays is not None:
+        for b, rule in BLOCKS.items():
+            out[f"{b}_mean"] = (float(prices[rule(hours)].mean()), USD)
+        out["all_mean"] = (float(prices.mean()), USD)
         traded = prices[(weekdays < 5) & (hours >= 6) & (hours < 22)]
         if len(traded):
             out["traded_median"] = (pct(traded, 50), USD)
@@ -162,12 +163,12 @@ def ytd_cut(last_local, year):
 
 def metrics_of(g):
     """metrics() of a frame of intervals: its prices, local hours and weekdays, and its system load where load() read it
-    (ruling alternative 1, wip/alt-ercot-peak-premium-1)."""
+    (chain 795)."""
     loads = g["load"].to_numpy(float) if "load" in g.columns else None
     return metrics(g["value"].to_numpy(float), g["local"].dt.hour.to_numpy(), g["local"].dt.weekday.to_numpy(), loads)
 
 
-LOAD = "ercot_zone_load_hourly"   # ruling alternative 1 (wip/alt-ercot-peak-premium-1): ERCOT's system load, entity ercot:system
+LOAD = "ercot_zone_load_hourly"   # chain 795: ERCOT's system load, entity ercot:system
 
 
 def with_load(d, log, path=None):
@@ -309,7 +310,7 @@ def main():
     try:
         log(f"ERW ercot_peak_premium {run_id}: method {METHOD}")
         d, names = load(log)
-        d = with_load(d, log)   # wip/alt-ercot-peak-premium-1
+        d = with_load(d, log)   # chain 795
         if "load" in d.columns:
             names = names + [LOAD]
         license_, srcs = derived_license(names, log)
@@ -328,7 +329,7 @@ def main():
                 "  input sources: " + "; ".join(srcs),
                 "Method: blocks by local hour of interval start: overnight h>=21 or h<12, midday 12<=h<16, "
                 "peak 16<=h<21; percentiles numpy default (linear); no cap or exclusion.",
-                "Means (ruling alternative 1 of /explore/ercot-peak-premium, branch wip/alt-ercot-peak-premium-1): <block>_mean and "
+                "Means (decided by chain 795 on 29 November 2026): <block>_mean and "
                 "all_mean, plain means; traded_median and traded_mean, the 06:00 to 22:00 local weekday block (Monday to Friday); "
                 "all_mean_load_weighted, weighted by ERCOT's system load of the interval's UTC hour (ercot_zone_load_hourly, "
                 "ercot:system) over the n_load_weighted intervals whose hour has a load.",

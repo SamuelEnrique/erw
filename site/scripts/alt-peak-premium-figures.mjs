@@ -1,6 +1,6 @@
-// Energy Research Warehouse (ERW) site, ruling alternative 1 of /explore/ercot-peak-premium (session 7708, 17 November
-// 2026; branch wip/alt-ercot-peak-premium-1, not a default on main). The page drawn to HTML by its own function on two
-// table files (the annual table with the branch builder's means added by the test, and the monthly table), its reads
+// Energy Research Warehouse (ERW) site, the means and the traded block of /explore/ercot-peak-premium (session 7708, 17
+// November 2026; decided by chain 795 on 29 November 2026). The page drawn to HTML by its own function on two
+// table files (the annual table with the builder's means added by the test, and the monthly table), its reads
 // answered from them as scripts/peak-premium-figures.mjs answers them, for one view: HB_HUBAVG, 2024 against 2025.
 // Prints whether the means section is drawn and the figures in it, by their check keys.
 //   node --import ./scripts/tsx-register.mjs scripts/alt-peak-premium-figures.mjs <annual.csv> <monthly.csv>

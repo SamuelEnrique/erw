@@ -31,9 +31,9 @@ export const FIGURES = [
   { v: "n_intervals", label: "15-minute intervals in the period", unit: "count" },
 ] as const;
 
-/** Ruling alternative 1 (session 7708, branch wip/alt-ercot-peak-premium-1; not a default on main): the means and the
- *  traded block beside the medians, the figures a published source can be held to. Each is a row of the table, written
- *  by the branch's builder (warehouse/derived/ercot_peak_premium.py); a table built before it holds none of them. */
+/** Decided by chain 795 on 29 November 2026 (ranked entry 96; built by session 7708): the means and the traded block
+ *  beside the medians. Each is a row of the table, written by the builder (warehouse/derived/ercot_peak_premium.py); a
+ *  table built before the decision holds none of them, and the section is not drawn. */
 export const MEANS = [
   { v: "peak_median", label: "Peak median (16:00 to 21:00), as on the page", unit: "USD/MWh" },
   { v: "peak_mean", label: "Peak mean (16:00 to 21:00)", unit: "USD/MWh" },

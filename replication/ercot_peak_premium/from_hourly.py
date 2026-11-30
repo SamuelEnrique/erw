@@ -19,8 +19,11 @@ intervals (--cutoff changes it).
 
     python replication/ercot_peak_premium/from_hourly.py [--in-dir DIR] [--cutoff 2026-09-28T04:45:00Z] [--means]
 
---means also prints, for the cross-check of the note (section "Beside published figures"), figures the tables do not
-hold: each hub's plain mean of all intervals of each year, and of its peak block. They are printed, never written to a
+Since chain 795 (29 November 2026) the tables also hold the plain means, the traded block and the mean weighted by
+ERCOT's system load (the note, section 11); they are recomputed where the tables hold them, the weighted mean only where
+ercot_zone_load_hourly.csv is in the folder too.
+
+--means also prints, for the cross-check of the note (section "Beside published figures"), each hub's plain mean of all intervals of each year, and of its peak block. They are printed, never written to a
 table. Exit 0 when every row of both tables equals its recomputed value at six decimals, 1 when one does not or a row
 is on one side only, 2 when an input cannot be read. Standard library only (zoneinfo needs the tzdata package on Windows).
 """
@@ -95,6 +98,63 @@ def percentile(x, p):
     return x[lo] + (x[hi] - x[lo]) * (pos - lo)
 
 
+LOAD = "ercot_zone_load_hourly"
+WEIGHTED = ("all_mean_load_weighted", "n_load_weighted")
+MEAN_VARIABLES = tuple(f"{b}_mean" for b in BLOCKS + ("all",)) + ("traded_median", "traded_mean") + WEIGHTED
+EXTRA, YTD_EXTRA = {}, {}   # chain 795: (hub, year, month), and (hub, year) to date -> what the means need beside the blocks
+
+
+def traded_of(ts, cache={}):
+    """The note, section 11: whether the interval starts Monday to Friday from 06:00 to 22:00 local, holidays included."""
+    key = ts[:13]
+    got = cache.get(key)
+    if got is None:
+        t = datetime.datetime(int(ts[0:4]), int(ts[5:7]), int(ts[8:10]), int(ts[11:13]), tzinfo=UTC).astimezone(CHICAGO)
+        got = cache[key] = t.weekday() < 5 and 6 <= t.hour < 22
+    return got
+
+
+def read_load(in_dir):
+    """{UTC hour: ERCOT's system load, MW}, or nothing when the table is not in the folder."""
+    path = os.path.join(in_dir, LOAD + ".csv")
+    if not os.path.exists(path):
+        return {}
+    rd = csv.reader(data_lines(path))
+    ix = {k: i for i, k in enumerate(next(rd))}
+    return {r[ix["ts_utc"]][:13]: float(r[ix["value"]]) for r in rd if r[ix["entity"]] == "ercot:system" and r[ix["value"]] != ""}
+
+
+def add_extra(x, ts, price, load):
+    if traded_of(ts):
+        x["traded"].append(price)
+    mw = load.get(ts[:13])
+    if mw is not None and mw > 0:
+        x["cost"] += price * mw
+        x["mw"] += mw
+        x["n"] += 1
+
+
+def new_extra():
+    return {"traded": array.array("d"), "cost": 0.0, "mw": 0.0, "n": 0}
+
+
+def means(blocks, x):
+    """The note, section 11: the plain means, the traded block and the load-weighted mean of one hub and one period."""
+    out = {}
+    if x is None:
+        return out
+    for i, name in enumerate(BLOCKS):
+        if len(blocks[i]):
+            out[f"{name}_mean"] = math.fsum(blocks[i]) / len(blocks[i])
+    out["all_mean"] = math.fsum(v for b in blocks for v in b) / sum(len(b) for b in blocks)
+    if len(x["traded"]):
+        s = sorted(x["traded"])
+        out["traded_median"], out["traded_mean"] = percentile(s, 50), math.fsum(s) / len(s)
+    if x["n"]:
+        out["all_mean_load_weighted"], out["n_load_weighted"] = x["cost"] / x["mw"], x["n"]
+    return out
+
+
 def metrics(blocks):
     """The note's "Metrics" for one hub and one period, from the prices of its three blocks."""
     sets = {name: sorted(blocks[i]) for i, name in enumerate(BLOCKS)}
@@ -137,6 +197,9 @@ def read_prices(in_dir, cutoff):
     seen = set()
     used = after = twice = 0
     YTD.clear()
+    EXTRA.clear()
+    YTD_EXTRA.clear()
+    load = read_load(in_dir)
     cut = None
     if cutoff:
         c = datetime.datetime(int(cutoff[0:4]), int(cutoff[5:7]), int(cutoff[8:10]), int(cutoff[11:13]), int(cutoff[14:16]), tzinfo=UTC).astimezone(CHICAGO)
@@ -164,6 +227,7 @@ def read_prices(in_dir, cutoff):
             if g is None:
                 g = by[(r[e], y, m)] = [array.array("d"), array.array("d"), array.array("d")]
             g[b].append(float(r[val]))
+            add_extra(EXTRA.setdefault((r[e], y, m), new_extra()), ts, float(r[val]), load)
             used += 1
             if cut:   # the year to date: the note's "The year to date" (session 7019)
                 lt = datetime.datetime(int(ts[0:4]), int(ts[5:7]), int(ts[8:10]), int(ts[11:13]), int(ts[14:16]), tzinfo=UTC).astimezone(CHICAGO)
@@ -172,6 +236,7 @@ def read_prices(in_dir, cutoff):
                     if gy is None:
                         gy = YTD[(r[e], lt.year)] = [array.array("d"), array.array("d"), array.array("d")]
                     gy[b].append(float(r[val]))
+                    add_extra(YTD_EXTRA.setdefault((r[e], lt.year), new_extra()), ts, float(r[val]), load)
     return by, used, after, twice
 
 
@@ -187,21 +252,40 @@ def read_table(path):
 def recompute(by):
     """The two tables' rows, recomputed: {(hub, variable, label)} -> value, for the months and for the years."""
     monthly, annual = {}, {}
-    years = {}
+    years, extras = {}, {}
     for (hub, y, m), blocks in by.items():
-        for k, x in metrics(blocks).items():
+        mx = EXTRA.get((hub, y, m))
+        if mx is not None:
+            yx = extras.setdefault((hub, y), new_extra())
+            yx["traded"].extend(mx["traded"])
+            for k in ("cost", "mw", "n"):
+                yx[k] += mx[k]
+        for k, x in {**metrics(blocks), **means(blocks, mx)}.items():
             monthly[(hub, k, f"{y}-{m:02d}-01T00:00:00Z")] = x
         g = years.setdefault((hub, y), [array.array("d"), array.array("d"), array.array("d")])
         for i in range(3):
             g[i].extend(blocks[i])
     for (hub, y), blocks in years.items():
-        for k, x in metrics(blocks).items():
+        for k, x in {**metrics(blocks), **means(blocks, extras.get((hub, y)))}.items():
             annual[(hub, k, f"{y}-01-01T00:00:00Z")] = x
     for (hub, y), blocks in YTD.items():
         if any(len(b) for b in blocks):
-            for k, x in metrics(blocks).items():
+            for k, x in {**metrics(blocks), **means(blocks, YTD_EXTRA.get((hub, y)))}.items():
                 annual[(hub, f"ytd_{k}", f"{y}-01-01T00:00:00Z")] = x
     return monthly, annual, years
+
+
+def comparable(table, mine):
+    """The rows both sides can hold: a table built before chain 795 has no means, and a folder without ERCOT's load gives
+    no weighted mean; those rows are left out of the comparison, and said."""
+    base = lambda k: k[1][4:] if k[1].startswith("ytd_") else k[1]
+    if not any(base(k) in MEAN_VARIABLES for k in table):
+        mine = {k: x for k, x in mine.items() if base(k) not in MEAN_VARIABLES}
+        print("the table holds no mean (built before chain 795): the means are not compared")
+    elif not any(base(k) in WEIGHTED for k in mine):
+        table = {k: x for k, x in table.items() if base(k) not in WEIGHTED}
+        print(f"{LOAD} is not in the folder: the load-weighted mean is not compared")
+    return table, mine
 
 
 def compare(name, table, mine):
@@ -245,12 +329,14 @@ def main(argv):
     print(f"ERCOT peak premium, the derived tables from the 15-minute hub prices in {a.in_dir}")
     print(f"intervals used: {used:,} (hub and interval), up to and including {cutoff}; {after:,} later ones left out; {twice} held twice")
     monthly, annual, years = recompute(by)
+    t_annual, annual = comparable(t_annual, annual)
+    t_monthly, monthly = comparable(t_monthly, monthly)
     ra = compare(ANNUAL, t_annual, annual)
     rm = compare(MONTHLY, t_monthly, monthly)
     total = len(t_annual) + len(t_monthly)
     print(f"{ra[0] + rm[0]} of {total} rows of the two tables recomputed from the 15-minute prices")
     if a.means:
-        print("For the cross-check only (not in a table): hub | year | intervals | mean of all intervals | mean of the peak block | intervals at or above 1,000 | maximum")
+        print("For the cross-check only: hub | year | intervals | mean of all intervals | mean of the peak block | intervals at or above 1,000 | maximum")
         for (hub, y) in sorted(years):
             b = years[(hub, y)]
             n = sum(len(x) for x in b)
