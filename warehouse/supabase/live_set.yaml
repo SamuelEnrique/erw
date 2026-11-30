@@ -240,6 +240,11 @@ select:
   # session 36A: all eight CO2 variables again (the by-fuel and trade six for /ask and the grid pages' chat), the table's
   # recent window (90 days in session 36A at 376.3 MB; 35 days since session 36C)
   carbon_intensity_daily: {days: 100}
+  # session 11200 (chain 760): the authorities and regions added to eia930_all_emissions for the regions files (FILE_MORE,
+  # weekly) stay out of the live set: only the eight the site reads go to Supabase, so the table's live size is unchanged
+  eia930_all_emissions:
+    include:
+      ba: [ciso, erco, isne, miso, nyis, pjm, swpp, us48]
   # session 245: at least 13 months of the hourly intensity (see "full" above). Every row of the window: no hour, no
   # balancing authority and neither variable is left out
   carbon_intensity_hourly: {days: 430}
@@ -302,6 +307,9 @@ catalogue_hold:
   # session 10000 (chain 701, predict data request 10): wind and solar net generation by balancing authority, July 2018 on
   # (about 1.2 GB), read by the forecast on the data machine, not by the live set; not on Redivis: not in the live catalogue
   - eia930_ba_wind_solar_hourly
+  # session 10000 (chain 701, predict data request 19): SPP's mid-term load forecast beside its actual load, read by the
+  # forecast on the data machine, not by the live set; not on Redivis: not in the live catalogue
+  - spp_mtlf_hourly
   # session 10000 (chain 701, part D): the listed energy companies (SEC EDGAR), read by /equities from site/data/equities/,
   # not by the live set; not on Redivis (its storage full): not in the live catalogue
   - equity_universe

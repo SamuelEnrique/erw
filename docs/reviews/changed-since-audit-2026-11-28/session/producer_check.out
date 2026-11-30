@@ -1,0 +1,15 @@
+segment companies: 87 with a file: 87
+EOG    revenue Q3 2026 (3 months) 8549000000  holds every period: True
+DVN    revenue Q3 2026 (3 months) 6860000000  holds every period: True
+OXY    revenue Q3 2026 (3 months) 6567000000  holds every period: True
+FANG   revenue Q3 2026 (3 months) 5431000000  holds every period: True
+EXE    revenue Q3 2026 (3 months) 3286000000  holds every period: True
+PARR   revenue Q3 2026 (3 months) 3052435000  holds every period: True
+OVV    revenue Q3 2026 (3 months) 2602000000  holds every period: True
+SM     revenue Q3 2026 (3 months) 2170000000  holds every period: True
+wti 2026-09-30 97.18
+wti 2026-06-30 70.56
+wti 2025-09-30 63.17
+wti Q3/Q2 percent 137.7
+wti year apart percent 153.8
+wti series label: [{'id': 'wti', 'label': 'WTI crude oil, Cushing, spot', 'unit': 'USD/bbl', 'freq': 'D', 'table': 'eia_fuel_spot_prices', 'entity': 'eia:wti_cushing', 'variable': 'spot_price', 'source': "EIA's daily spot prices (eia_fuel_spot_prices; EIA names Refinitiv, an LSEG business, as their source), https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm", 'license': 'public', 'status': 'shown', 'why': None, 'first': '2016-01-01', 'last': '2026-11-17', 'last_value': {'t': '2026-11-17', 'v': 89.53}, 'moves': {'d': {'t': '2026-11-16', 'v': 89.24, 'ch': 0.29, 'pct': 0.32}, 'w': {'t': '2026-11-10', 'v': 89.62, 'ch': -0.09, 'pct': -0.1}, 'm': {'t': '2026-10-16', 'v': 108.21, 'ch': -18.68, 'pct': -17.26}, 'ytd': {'t': '2025-12-31', 'v': 57.26, 'ch': 32.27, 'pct': 56.36}, 'y': {'t': '2025-11-17', 'v': 60.66, 'ch': 28.87, 'pct': 47.59}}}]

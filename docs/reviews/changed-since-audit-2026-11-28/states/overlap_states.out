@@ -1,0 +1,275 @@
+{
+ "generators": 61,
+ "mw": 5906.7,
+ "by_state_year": {
+  "AR 2026": 187.8,
+  "AZ 2026": 600.0,
+  "CA 2026": 394.4,
+  "CO 2026": 413.9,
+  "GA 2026": 57.5,
+  "IA 2026": 150.0,
+  "IL 2026": 168.0,
+  "KS 2026": 201.6,
+  "MA 2026": 5.0,
+  "ME 2026": 1.0,
+  "MI 2026": 170.0,
+  "MO 2026": 7.0,
+  "MS 2026": 4.8,
+  "NC 2026": 183.0,
+  "NJ 2026": 13.2,
+  "NM 2026": 150.0,
+  "NY 2026": 10.4,
+  "OH 2026": 123.6,
+  "OK 2026": 250.0,
+  "PA 2026": 23.5,
+  "RI 2026": 715.0,
+  "SC 2026": 74.9,
+  "SD 2026": 4.9,
+  "TX 2026": 1997.2
+ },
+ "states": {
+  "AR 2026": {
+   "overlap_mw": 187.8,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "AZ 2026": {
+   "overlap_mw": 600.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "CA 2026": {
+   "overlap_mw": 394.4,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "CO 2026": {
+   "overlap_mw": 413.9,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "GA 2026": {
+   "overlap_mw": 57.5,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "IA 2026": {
+   "overlap_mw": 150.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "IL 2026": {
+   "overlap_mw": 168.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "KS 2026": {
+   "overlap_mw": 201.6,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "MA 2026": {
+   "overlap_mw": 5.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "ME 2026": {
+   "overlap_mw": 1.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "MI 2026": {
+   "overlap_mw": 170.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "MO 2026": {
+   "overlap_mw": 7.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "MS 2026": {
+   "overlap_mw": 4.8,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "NC 2026": {
+   "overlap_mw": 183.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "NJ 2026": {
+   "overlap_mw": 13.2,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "NM 2026": {
+   "overlap_mw": 150.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "NY 2026": {
+   "overlap_mw": 10.4,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "OH 2026": {
+   "overlap_mw": 123.6,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "OK 2026": {
+   "overlap_mw": 250.0,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "PA 2026": {
+   "overlap_mw": 23.5,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "RI 2026": {
+   "overlap_mw": 715.0,
+   "file_coming_that_year_mw": null,
+   "file_vintage": "2026-10"
+  },
+  "SC 2026": {
+   "overlap_mw": 74.9,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "SD 2026": {
+   "overlap_mw": 4.9,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  },
+  "TX 2026": {
+   "overlap_mw": 1997.2,
+   "file_coming_that_year_mw": 0,
+   "file_vintage": "2026-10"
+  }
+ },
+ "sample": [
+  [
+   "eia860:60434:PV1",
+   "NC",
+   "2026",
+   "solar",
+   30.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:63677:STURB",
+   "MA",
+   "2026",
+   "solar",
+   5.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:63798:ATL01",
+   "AZ",
+   "2026",
+   "solar",
+   300.0,
+   "2026-09-01"
+  ],
+  [
+   "eia860:64167:GEN",
+   "NC",
+   "2026",
+   "solar",
+   73.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:65045:VCP14",
+   "ME",
+   "2026",
+   "solar",
+   1.0,
+   "2026-09-01"
+  ],
+  [
+   "eia860:65338:UNIS1",
+   "OH",
+   "2026",
+   "solar",
+   108.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:65500:REVWD",
+   "RI",
+   "2026",
+   "wind",
+   715.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:66621:1A",
+   "TX",
+   "2026",
+   "gas",
+   453.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:66621:1B",
+   "TX",
+   "2026",
+   "gas",
+   453.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:66621:1C",
+   "TX",
+   "2026",
+   "gas",
+   400.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:66778:HS1",
+   "MI",
+   "2026",
+   "solar",
+   120.0,
+   "2026-10-01"
+  ],
+  [
+   "eia860:67134:MARSH",
+   "MS",
+   "2026",
+   "solar",
+   4.8,
+   "2026-10-01"
+  ],
+  [
+   "eia860:67666:SUNDN",
+   "CO",
+   "2026",
+   "solar",
+   74.9,
+   "2026-10-01"
+  ],
+  [
+   "eia860:67723:SOLAR",
+   "SC",
+   "2026",
+   "solar",
+   74.9,
+   "2026-10-01"
+  ],
+  [
+   "eia860:68118:CH404",
+   "IL",
+   "2026",
+   "solar",
+   1.6,
+   "2026-10-01"
+  ]
+ ],
+ "coming_by_year_shape": "{'2026': {'natural_gas': {'nameplate_mw': 9.9, 'generators': 3, 'under_construction_mw': 9.9}, 'other': {'nameplate_mw': 9.9, 'generators': 1, 'under_construction_mw': 9.9}, 'solar': {'nameplate_mw': 9190.7, 'generators': 36, 'under_construction_mw': 9190.7}, 'storage': {'nameplate_mw': 3007.2, 'gen"
+}

@@ -1,0 +1,2 @@
+spread rows with a gas input: 14; differ: 0
+example: ercot-hb-hubavg-heat {'t': '2026-11-21', 'v': 6.0511} {'t': '2026-11-21', 'hub': 18.7583, 'gas': 3.1, 'gas_t': '2026-11-17'} power day Saturday gas day Tuesday

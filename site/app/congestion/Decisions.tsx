@@ -7,7 +7,7 @@ export type CongestionDecision = { key: string; text: string; session: string; d
 
 export const CONGESTION_DECISIONS: CongestionDecision[] = [
   { key: "as-published", session: "session 9000",
-    text: "The constraints, their shadow prices and the parts of the price are the operators' own, as published. The page counts hours, sums and averages them, and computes only the shares it names. It makes no estimate and gives no advice.",
+    text: "The constraints, their shadow prices and the parts of the price are the operators' own, as published. The page counts hours, sums and averages them, and computes only the shares it names. It makes no estimate and gives no advice. Which edition: each operating day is read again on each run for about four days after it, then kept as read, so a correction an operator posts later is not taken; the day-ahead prices SPP reposted after Winter Storm Uri (from 13 February 2021) are not read, and those days stand as SPP first published them.",
     def: "The operators' figures as published.",
     source: "site/data/conditions/congestion.json, built by warehouse/derived/congestion_page.py (docs/methods/grid_congestion.md)." },
   { key: "operators", session: "session 9000",
@@ -35,7 +35,7 @@ export const CONGESTION_DECISIONS: CongestionDecision[] = [
     def: "SPP, the newest year.",
     source: "The page's own choice." },
   { key: "clock", session: "session 9000",
-    text: "Hours of the day, months and years are each operator's own clock: Central for SPP, Pacific for CAISO. The dates a constraint first and last bound are UTC days, as the file stamps them: an SPP hour from 18:00 Central (19:00 in summer time), or a CAISO hour from 16:00 Pacific (17:00 in summer time), falls on the next UTC day. The newest year is not whole: it ends on the newest day held, which the page names.",
+    text: "Hours of the day, months and years are each operator's own clock: Central for SPP, Pacific for CAISO. The dates a constraint first and last bound are UTC days, as the file stamps them: an SPP hour from 18:00 Central (19:00 in summer time), or a CAISO hour from 16:00 Pacific (17:00 in summer time), falls on the next UTC day. The newest year is not whole: it ends on the newest day held, which the page names. An hour of the day is numbered by its start, 0 to 23: hour 0 is the hour from midnight to 1:00, which the operators' files call hour ending 1.",
     def: "As each operator keeps time.",
     source: "The operating day of each file." },
 ];

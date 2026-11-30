@@ -1,0 +1,256 @@
+{
+ "tables": {
+  "sales_newest": "2026-08",
+  "price_newest": "2026-08"
+ },
+ "places": {
+  "TX": {
+   "window_restated": [
+    "2025-09",
+    "2026-08"
+   ],
+   "window_file": [
+    "2025-09",
+    "2026-08"
+   ],
+   "file_newest_month_drawn": "2026-09",
+   "file_vintage": "2026-09",
+   "sectors": {
+    "residential": {
+     "restated": {
+      "sales_mwh": 172185845.7,
+      "revenue_usd": 27524066569.0,
+      "price_usd_per_mwh": 159.85
+     },
+     "file": {
+      "sales_mwh": 172185845.7,
+      "revenue_usd": 27524066569.0,
+      "price_usd_per_mwh": 159.85
+     },
+     "equal": true
+    },
+    "commercial": {
+     "restated": {
+      "sales_mwh": 184239866.6,
+      "revenue_usd": 15794461029.0,
+      "price_usd_per_mwh": 85.73
+     },
+     "file": {
+      "sales_mwh": 184239866.6,
+      "revenue_usd": 15794461029.0,
+      "price_usd_per_mwh": 85.73
+     },
+     "equal": true
+    },
+    "industrial": {
+     "restated": {
+      "sales_mwh": 177720583.1,
+      "revenue_usd": 11824220862.0,
+      "price_usd_per_mwh": 66.53
+     },
+     "file": {
+      "sales_mwh": 177720583.1,
+      "revenue_usd": 11824220862.0,
+      "price_usd_per_mwh": 66.53
+     },
+     "equal": true
+    },
+    "transportation": {
+     "restated": {
+      "sales_mwh": 4676.6,
+      "revenue_usd": 181244.0,
+      "price_usd_per_mwh": 38.76
+     },
+     "file": {
+      "sales_mwh": 4676.6,
+      "revenue_usd": 181244.0,
+      "price_usd_per_mwh": 38.76
+     },
+     "equal": true
+    },
+    "all": {
+     "restated": {
+      "sales_mwh": 534150972.0,
+      "revenue_usd": 55138655664.0,
+      "price_usd_per_mwh": 103.23
+     },
+     "file": {
+      "sales_mwh": 534150972.0,
+      "revenue_usd": 55138655664.0,
+      "price_usd_per_mwh": 103.23
+     },
+     "equal": true
+    }
+   },
+   "index_price_all": 103.23,
+   "file_price_all": 103.23
+  },
+  "VT": {
+   "window_restated": [
+    "2025-09",
+    "2026-08"
+   ],
+   "window_file": [
+    "2025-09",
+    "2026-08"
+   ],
+   "file_newest_month_drawn": "2026-09",
+   "file_vintage": "2026-09",
+   "sectors": {
+    "residential": {
+     "restated": {
+      "sales_mwh": 2223156.1,
+      "revenue_usd": 531262676.0,
+      "price_usd_per_mwh": 238.97
+     },
+     "file": {
+      "sales_mwh": 2223156.1,
+      "revenue_usd": 531262676.0,
+      "price_usd_per_mwh": 238.97
+     },
+     "equal": true
+    },
+    "commercial": {
+     "restated": {
+      "sales_mwh": 1987516.6,
+      "revenue_usd": 412946353.0,
+      "price_usd_per_mwh": 207.77
+     },
+     "file": {
+      "sales_mwh": 1987516.6,
+      "revenue_usd": 412946353.0,
+      "price_usd_per_mwh": 207.77
+     },
+     "equal": true
+    },
+    "industrial": {
+     "restated": {
+      "sales_mwh": 1275334.9,
+      "revenue_usd": 162868822.0,
+      "price_usd_per_mwh": 127.71
+     },
+     "file": {
+      "sales_mwh": 1275334.9,
+      "revenue_usd": 162868822.0,
+      "price_usd_per_mwh": 127.71
+     },
+     "equal": true
+    },
+    "transportation": {
+     "restated": {
+      "sales_mwh": 0.0,
+      "revenue_usd": 0.0,
+      "price_usd_per_mwh": null
+     },
+     "file": {
+      "sales_mwh": 0.0,
+      "revenue_usd": 0.0,
+      "price_usd_per_mwh": null
+     },
+     "equal": true
+    },
+    "all": {
+     "restated": {
+      "sales_mwh": 5486007.8,
+      "revenue_usd": 1107208882.0,
+      "price_usd_per_mwh": 201.82
+     },
+     "file": {
+      "sales_mwh": 5486007.8,
+      "revenue_usd": 1107208882.0,
+      "price_usd_per_mwh": 201.82
+     },
+     "equal": true
+    }
+   },
+   "index_price_all": 201.82,
+   "file_price_all": 201.82
+  },
+  "US": {
+   "window_restated": [
+    "2025-09",
+    "2026-08"
+   ],
+   "window_file": [
+    "2025-09",
+    "2026-08"
+   ],
+   "file_newest_month_drawn": "2026-09",
+   "file_vintage": "2026-09",
+   "sectors": {
+    "residential": {
+     "restated": {
+      "sales_mwh": 1526363299.9,
+      "revenue_usd": 275349186255.0,
+      "price_usd_per_mwh": 180.4
+     },
+     "file": {
+      "sales_mwh": 1526363299.9,
+      "revenue_usd": 275349186255.0,
+      "price_usd_per_mwh": 180.4
+     },
+     "equal": true
+    },
+    "commercial": {
+     "restated": {
+      "sales_mwh": 1536916998.7,
+      "revenue_usd": 213221705041.0,
+      "price_usd_per_mwh": 138.73
+     },
+     "file": {
+      "sales_mwh": 1536916998.7,
+      "revenue_usd": 213221705041.0,
+      "price_usd_per_mwh": 138.73
+     },
+     "equal": true
+    },
+    "industrial": {
+     "restated": {
+      "sales_mwh": 1052423032.6,
+      "revenue_usd": 93764138648.0,
+      "price_usd_per_mwh": 89.09
+     },
+     "file": {
+      "sales_mwh": 1052423032.6,
+      "revenue_usd": 93764138648.0,
+      "price_usd_per_mwh": 89.09
+     },
+     "equal": true
+    },
+    "transportation": {
+     "restated": {
+      "sales_mwh": 7208800.7,
+      "revenue_usd": 1092454038.0,
+      "price_usd_per_mwh": 151.54
+     },
+     "file": {
+      "sales_mwh": 7208800.7,
+      "revenue_usd": 1092454038.0,
+      "price_usd_per_mwh": 151.54
+     },
+     "equal": true
+    },
+    "all": {
+     "restated": {
+      "sales_mwh": 4122912131.8,
+      "revenue_usd": 583407481081.0,
+      "price_usd_per_mwh": 141.5
+     },
+     "file": {
+      "sales_mwh": 4122912131.8,
+      "revenue_usd": 583407481081.0,
+      "price_usd_per_mwh": 141.5
+     },
+     "equal": true
+    }
+   },
+   "index_price_all": 141.5,
+   "file_price_all": 141.5
+  }
+ },
+ "index_all_52_equal_to_files": 52,
+ "index_rows": 52,
+ "index_price_null": 0,
+ "checked_sectors": 15,
+ "gaps": 0
+}
