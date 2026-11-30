@@ -99,7 +99,7 @@ class TheSourcedRanges(unittest.TestCase):
         # capital cost and fixed O&M (session 296 drew the lines through Lazard's 2- and 4-hour cases, 1180 to 3040)
         self.assertEqual(sorted(r8), ["deg", "life", "rte", "share"])
         # session 297: its six keys have no published range either
-        self.assertEqual(sorted(none), ["aug", "augcost", "cprice", "cshare", "cycles", "fade", "hurdle", "itc", "method", "rate", "stress", "term"])
+        self.assertEqual(sorted(none), ["aug", "augcost", "cprice", "cshare", "cycles", "fade", "hurdle", "itc", "method", "rate", "stress", "tax", "term"])   # chain 795: the tax rate
 
     def test_the_finance_hand_cases_pass(self):
         try:

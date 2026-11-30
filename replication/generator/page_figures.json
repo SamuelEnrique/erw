@@ -74,14 +74,14 @@
   {
    "name": "NPV at the hurdle rate, USD million for 100 MW",
    "key": "scenario A's NPV",
-   "page": -76.66,
+   "page": -52.61,
    "tolerance": 0.005,
    "field": "npv_million"
   },
   {
    "name": "breakeven PPA price over the PPA term, USD per MWh",
    "key": "scenario A's breakeven PPA price",
-   "page": 61.5,
+   "page": 56.47,
    "tolerance": 0.005,
    "field": "breakeven_ppa"
   },

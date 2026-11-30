@@ -2,7 +2,7 @@
 docs/reviews/generator-model-audit-2026-11-20.md): an as-generated PPA is paid only on the energy the plant makes, which falls by the degradation rate each year.
 
 Through site/lib/seller/finance.ts (run by Node) at the default solar case (ERCOT, USD 59.8522646 per kW, 2.5799186
-MWh per kW, the page's own twelve months): the breakeven PPA price is 61.50 per MWh (it was 58.36), NPV at it is zero, and the contract pays in year 35
+MWh per kW, the page's own twelve months), before tax: the breakeven PPA price is 61.50 per MWh (it was 58.36), NPV at it is zero, and the contract pays in year 35
 0.993^34 of year 1; an independent bisection on degrading flows gives the same price; a block contract does not fall."""
 import json
 import os
@@ -17,7 +17,7 @@ R, E = 59.8522646, 2.5799185974
 class ContractPaysTheEnergyMade(unittest.TestCase):
     def test_breakeven_on_the_energy_made(self):
         js = ("const F = await import(process.argv[1]);"
-              "const a = F.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 });"
+              "const a = { ...F.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 }), tax: 0 };"
               f"const R = {R}, E = {E};"
               "const c = { kind: 'energy', energyKw: E, shape: 'generated', flat: null };"
               "const blk = { kind: 'energy', energyKw: E, shape: 'block', flat: 20 };"

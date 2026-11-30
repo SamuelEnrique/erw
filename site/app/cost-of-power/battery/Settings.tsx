@@ -105,7 +105,7 @@ export function Settings({ x, internal, gridName, costs, defaultDs, stepMeta, ye
       <OpenFoldOnHash />
       <div id="financing">
         <SettingsFold id="financing" title="Financing" open={false}
-          summary={`Scenario ${s.view.toUpperCase()}: ${plain(a.share)}% debt at ${plain(a.rate)}%, ${plain(a.hurdle)}% hurdle, ${contract}${more}`}>
+          summary={`Scenario ${s.view.toUpperCase()}: ${plain(a.share)}% debt at ${plain(a.rate)}%, ${plain(a.hurdle)}% hurdle, ${(a.tax ?? 0) > 0 ? `${plain(a.tax)}% tax, ` : ""}${contract}${more}`}>
           <BatteryFinancing x={x} costs={costs} gridName={gridName} stepMeta={stepMeta} />
         </SettingsFold>
       </div>
@@ -126,7 +126,7 @@ export function Settings({ x, internal, gridName, costs, defaultDs, stepMeta, ye
             </label>
           ) : null}
           <div className="flex flex-wrap items-center gap-2" data-measure={v.measure}>
-            <span className="font-semibold">Measured in<Tip id="measure" label="the sensitivity's measure">NPV to equity at the hurdle rate, or the IRR to equity. A move that leaves no rate of return (NPV of one sign at every rate) draws no bar on that side.</Tip></span>
+            <span className="font-semibold">Measured in<Tip id="measure" label="the sensitivity's measure">NPV to equity at the hurdle rate, or the IRR to equity, both after the federal income tax. A move that leaves no single rate of return (none, or two) draws no bar on that side.</Tip></span>
             <Seg id="measure" label="Sensitivity measure" value={v.measure} onChange={(measure) => set({ measure })} items={[{ key: "npv", label: "NPV" }, { key: "irr", label: "IRR" }]} />
           </div>
         </div>

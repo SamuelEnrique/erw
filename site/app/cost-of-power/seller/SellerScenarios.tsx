@@ -38,9 +38,12 @@
 // Session 353 (the chain of 20 October 2026, night): Financing holds the two tax credits (lib/seller/finance.ts, 0 by
 // default), each only for an asset it is offered for (model.ts, CREDITS_OF; one not offered is held at 0), and the
 // contract has a shape, as generated or a flat block (Facts.shape, chosen under "Your plant"). No default figure moves.
+//
+// Chain 795 (29 November 2026, the generator audit's finding 1): the federal income tax rate is an assumption, 21 by
+// default, so NPV, IRR and the breakeven PPA price are after tax; at 0 each is what it was (lib/seller/finance.ts, taxInYear).
 import { useCallback, useMemo, type ReactNode } from "react";
 import { ScenarioBlock, ScenarioState, Sensitivity, useScenarios, type Bar as ChartBar, type Cell, type Chart, type Field, type Row, type Side, type Values, type View } from "@/components/decisions/ScenarioBlock";
-import { HeadlineNumber } from "@/components/tool/ToolPage";
+import { HeadlineNumber, Tip } from "@/components/tool/ToolPage";
 import { usdShort } from "@/lib/batterystack";
 import { ttm, type Month } from "@/lib/merchant";
 import {
@@ -52,6 +55,8 @@ import { Hint, Missing, U, V, count, longMonth } from "./nums";
 
 const num = (v: number, d = 2) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const plain = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
+/** The words "after federal income tax at 21 percent" where a figure is after tax; nothing at a rate of 0. */
+const afterTax = (a: Assumptions, pre = "", post = "") => ((a.tax ?? 0) > 0 ? `${pre}after federal income tax at ${plain(a.tax)} percent${post}` : "");
 const usd = (v: number) => `USD ${usdShort(Math.round(v))}`;
 
 /** What the page hands the block: figures it already shows, for the grid, hub, asset and size chosen. A figure that is
@@ -209,7 +214,7 @@ export function SellerScenarios({ facts: f }: { facts: Facts }) {
     const sp = SPECS[k];
     // session 212: the contract's units are the asset's (a share of the energy at a price per MWh; a toll on the capacity)
     const unit = k === "cshare" ? u.shareUnit : k === "cprice" ? u.priceUnit : sp.unit;
-    return { key: k, label: sp.label, unit, min: sp.min, max: sp.max, whole: sp.whole, note: <>Default {plain(d[k])}. {sourceOf(k)}.</> };
+    return { key: k, label: sp.label, unit, min: sp.min, max: sp.max, whole: sp.whole, note: <>Default {plain(d[k])}. {sourceOf(k)}.{sp.hover ? <Tip id={`default-${k}`} label={sp.label.toLowerCase()}>{sp.hover}</Tip> : null}</> };
   });
   const none = (why: string, v = "not held"): Cell => ({ v, raw: null, why });
   const noDebt: Cell = { v: "no debt", raw: null };
@@ -242,9 +247,9 @@ export function SellerScenarios({ facts: f }: { facts: Facts }) {
     row("coverage", "Debt coverage", "last twelve months: the contract plus the market on the rest, less fixed O&M, over debt payments",
       (c) => (c.r ? (c.r.coverage === null ? noDebt : { v: `${num(c.r.coverage)} times`, raw: c.r.coverage, note: `${contractNote(c)}debt payments ${usd(c.r.debt * scale)} a year${creditWords(c.y) ? "; tax credits not counted" : ""}` }) : none(f.twelveWhy))),
     row("npv", "NPV at the hurdle rate", `to equity, for ${f.size}`,
-      (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent${creditWords(c.y) ? `, with the ${creditWords(c.y)}` : ""}` } : none(f.twelveWhy))),
+      (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent${afterTax(c.y, ", ")}${creditWords(c.y) ? `, with the ${creditWords(c.y)}` : ""}` } : none(f.twelveWhy))),
     row("irr", "IRR", "to equity, percent a year",
-      (c) => (c.r ? (c.r.irr === null ? { v: "none", raw: null, note: "no rate from -99 to 1,000 percent sets NPV to zero" } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr }) : none(f.twelveWhy))),
+      (c) => (c.r ? (c.r.irr === null ? { v: "none", raw: null, note: `no single rate from -99 to 1,000 percent sets NPV${afterTax(c.y, ", ", ",")} to zero` } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr, note: afterTax(c.y) || undefined }) : none(f.twelveWhy))),
     row("contract", `Contract price at which coverage reaches ${TARGET} times`,
       f.contract === "energy" ? "a contract for the whole of the energy, USD per MWh" : "a toll on the whole of the capacity, USD per kW-month",
       (c) => {
@@ -255,7 +260,7 @@ export function SellerScenarios({ facts: f }: { facts: Facts }) {
       }),
     // session 235: the breakeven PPA price, the contract price at which NPV is zero (lib/seller/finance.ts, breakevenPpa)
     row("ppa", f.contract === "energy" ? "Breakeven PPA price" : "Breakeven toll, NPV at zero",
-      `the contract price at which NPV at the hurdle rate is zero, ${u.priceUnit}`,
+      `the contract price at which NPV at the hurdle rate, after the federal income tax, is zero, ${u.priceUnit}`,
       (c) => {
         if (!f.twelve) return none(f.twelveWhy);
         const share = ppaShare(c.y), p = breakevenPpa(c.y, f.twelve.revenueKw, contractOf(f));
@@ -272,11 +277,11 @@ export function SellerScenarios({ facts: f }: { facts: Facts }) {
     <ScenarioBlock
       fields={fields} defaults={d} bound={(k, v) => bound(k as Key, v, d)} head={`For ${f.size}`} rows={rows}
       // session 298: the panel in a section that opens and closes, as the battery page's Financing (session 296); open to start
-      fold={{ id: "financing", title: "Financing", summary: (a, view) => `Scenario ${view.toUpperCase()}: ${plain(a.share)}% debt at ${plain(a.rate)}%, ${plain(a.hurdle)}% hurdle, ${a.cshare > 0 ? `${SPECS.cshare.short(a.cshare)}, ${SPECS.cprice.short(a.cprice)}` : "no contract"}${a.itc > 0 ? `, ${SPECS.itc.short(a.itc)}` : ""}${a.ptc > 0 ? `, ${SPECS.ptc.short(a.ptc)}` : ""}` }}
+      fold={{ id: "financing", title: "Financing", summary: (a, view) => `Scenario ${view.toUpperCase()}: ${plain(a.share)}% debt at ${plain(a.rate)}%, ${plain(a.hurdle)}% hurdle, ${(a.tax ?? 0) > 0 ? `${plain(a.tax)}% tax, ` : ""}${a.cshare > 0 ? `${SPECS.cshare.short(a.cshare)}, ${SPECS.cprice.short(a.cprice)}` : "no contract"}${a.itc > 0 ? `, ${SPECS.itc.short(a.itc)}` : ""}${a.ptc > 0 ? `, ${SPECS.ptc.short(a.ptc)}` : ""}` }}
       differing={differing(s.a, s.b)} short={(k, v) => SPECS[k as Key].short(v)} differs={differenceWords(s.a, s.b)}
       sentence={cols.a.r ? (
         <p className="mt-3 max-w-3xl text-sm" data-npv-sentence="a">
-          Scenario A, {f.size}: at a hurdle rate of {plain(s.a.hurdle)} percent, NPV is {usd(cols.a.r.npv * scale)}.
+          Scenario A, {f.size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}.
         </p>
       ) : null}
       chart={null}

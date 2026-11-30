@@ -30,9 +30,9 @@
 
 *   contract price at which coverage reaches 1.25 times, USD per MWh: 39.14
 
-*   NPV at the hurdle rate, USD million for 100 MW: -76.66
+*   NPV at the hurdle rate, USD million for 100 MW: -52.61
 
-*   breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 61.50
+*   breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 56.47
 
 *   months held: 99, 2018-07 to 2026-09
 
@@ -198,7 +198,7 @@ display "annual debt payments, USD: " %15.0fc s_debt_service
 
 display "debt coverage, last twelve months, times: " %9.2f (s_l12_usd_per_mw * s_mw - s_fom_usd_kw_year * 1000 * s_mw) / s_debt_service
 
-* Chain 795 (29 November 2026): a contract as generated is paid on the energy the plant still makes, falling by the degradation; the breakeven PPA price (61.50) was run again by the Python mirror that day (58.36 until then, on the first year's energy in every year).
+* Chain 795 (29 November 2026): a contract as generated is paid on the energy the plant still makes, falling by the degradation; the breakeven PPA price (61.50 before tax) was run again by the Python mirror that day (58.36 until then, on the first year's energy in every year).
 
 * Session 264: is it worth building, scenario A at the defaults, per kW of nameplate (site/lib/seller/finance.ts). The debt's term, the PPA term and the life are all 35 years and there is no degradation, so each year's flow is the same and a sum over the years is the annuity factor (1 - (1 + r)^-n) / r.
 
@@ -218,10 +218,22 @@ display "contract price at which coverage reaches 1.25 times, USD per MWh: " %9.
 
 * Session 304: solar's degradation default is 0.7 percent a year since session 298 (NREL ATB 2025; the owner's ruling 7a of 18 October 2026): the market revenue of year t is the last twelve months' times (1 - s_deg)^(t - 1), summed at the hurdle rate (the site's finance.ts, flows and npv)
 
+* Chain 795 (29 November 2026): the flows are after federal income tax (finance.ts, taxInYear): s_tax_rate of income less fixed O&M, the debt's interest (the level loan's opening balance times the rate) and depreciation (the 5-year MACRS shares, half-year convention, of the capital cost; no credit); a year's loss is used as it arises. s_shield is the present value of the tax the interest and the depreciation save, which no price moves; -76.66 million and 61.50 before tax.
+
 scalar s_npv_kw = -s_capex_usd_kw * (1 - s_debt_share)
 
+scalar s_shield = 0
+
+scalar s_balance = s_capex_usd_kw * s_debt_share
+
 forvalues t = 1/35 {
-    scalar s_npv_kw = s_npv_kw + (s_l12_usd_per_mw / 1000 * (1 - s_deg)^(`t' - 1) - s_fom_usd_kw_year - s_debt_kw) / (1 + s_hurdle)^`t'
+    scalar s_interest = s_balance * s_debt_rate
+    scalar s_macrs = cond(`t' == 1, 0.2, cond(`t' == 2, 0.32, cond(`t' == 3, 0.192, cond(`t' == 4 | `t' == 5, 0.1152, cond(`t' == 6, 0.0576, 0)))))
+    scalar s_before = s_l12_usd_per_mw / 1000 * (1 - s_deg)^(`t' - 1) - s_fom_usd_kw_year
+    scalar s_saved = s_tax_rate * (s_interest + s_capex_usd_kw * s_macrs)
+    scalar s_npv_kw = s_npv_kw + (s_before * (1 - s_tax_rate) + s_saved - s_debt_kw) / (1 + s_hurdle)^`t'
+    scalar s_shield = s_shield + s_saved / (1 + s_hurdle)^`t'
+    scalar s_balance = s_balance - (s_debt_kw - s_interest)
 }
 
 display "NPV at the hurdle rate, USD million for 100 MW: " %9.2f s_npv_kw * 1000 * s_mw / 1000000
@@ -232,9 +244,9 @@ scalar s_ppa_falling = (1 - ((1 - s_deg) / (1 + s_hurdle))^s_ppa_years) / (s_hur
 
 scalar s_life_falling = (1 - ((1 - s_deg) / (1 + s_hurdle))^s_life_years) / (s_hurdle + s_deg)
 
-scalar s_npv0_kw = -s_capex_usd_kw * (1 - s_debt_share) - s_fom_usd_kw_year * s_annuity - s_debt_kw * s_ppa_annuity + s_l12_usd_per_mw / 1000 * (s_life_falling - s_ppa_falling)
+scalar s_npv0_kw = -s_capex_usd_kw * (1 - s_debt_share) - s_debt_kw * s_ppa_annuity + s_shield + (1 - s_tax_rate) * (s_l12_usd_per_mw / 1000 * (s_life_falling - s_ppa_falling) - s_fom_usd_kw_year * s_annuity)
 
-display "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: " %9.2f -s_npv0_kw / (s_l12_energy / 1000 * s_ppa_falling)
+display "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: " %9.2f -s_npv0_kw / (s_l12_energy / 1000 * s_ppa_falling * (1 - s_tax_rate))
 
 * Trailing twelve months: a window ends at each held month whose eleven months before it are all held.
 
@@ -306,7 +318,7 @@ forvalues i = 1/3 {
     display "worst month `i': " %tmCCYY-NN ym[`i'] ", USD for 100 MW: " %15.2fc revenue_usd[`i']
 }
 
-* Not in this file: the capture price at the other hubs and by year, the other rows of the spans table, the IRR (none at the defaults: every year's flow is below zero), the sensitivity chart, a contract other than the breakeven one, the battery beside the plant and the stress days.
+* Not in this file: the capture price at the other hubs and by year, the other rows of the spans table, the IRR (none at the defaults: no single rate sets the NPV to zero), the sensitivity chart, a contract other than the breakeven one, the battery beside the plant and the stress days.
 
 * Sessions 1490 and 1492: each headline figure the page shows for these months (page_figures.csv) beside the replication, with the difference.
 
@@ -318,6 +330,6 @@ display "price received, USD per MWh: replication " %9.2f s_price_received ", th
 
 display "annual debt payments, USD: replication " %15.0fc s_debt_service ", the page 7,078,769, difference " %9.0f s_debt_service - 7078769
 
-display "NPV at the hurdle rate, USD million for 100 MW: replication " %9.2f s_npv_kw * 1000 * s_mw / 1000000 ", the page -76.66, difference " %9.4f s_npv_kw * 1000 * s_mw / 1000000 - (-76.66)
+display "NPV at the hurdle rate, USD million for 100 MW: replication " %9.2f s_npv_kw * 1000 * s_mw / 1000000 ", the page -52.61, difference " %9.4f s_npv_kw * 1000 * s_mw / 1000000 - (-52.61)
 
 display "the other figures of page_figures.csv are displayed above in the page's own words; replicate.py compares every one"

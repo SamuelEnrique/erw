@@ -87,13 +87,13 @@ class ThePpaTerm(unittest.TestCase):
 
     def test_the_eleventh_assumption(self):
         hit = re.search(r"export const KEYS: Key\[\] = \[(.*?)\];", self.lib)
-        self.assertEqual(re.findall(r'"(\w+)"', hit.group(1)), ["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle", "cshare", "cprice", "ppa", "itc", "ptc"])   # session 353: the two tax credits after it
+        self.assertEqual(re.findall(r'"(\w+)"', hit.group(1)), ["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle", "tax", "cshare", "cprice", "ppa", "itc", "ptc"])   # session 353: the two tax credits after it
         self.assertIn('ppa: { key: "ppa", letter: "y", label: "PPA term", unit: "years", min: 1, max: 40, whole: true, swing: 5, swingWords: "5 years",', self.lib)
-        self.assertIn("hurdle: HURDLE, cshare: 0, cprice: 0, ppa: costs.life, itc: 0, ptc: 0 };", self.lib)
+        self.assertIn("hurdle: HURDLE, tax: TAX_RATE, cshare: 0, cprice: 0, ppa: costs.life, itc: 0, ptc: 0 };", self.lib)
         self.assertIn("export const contractYears = (a: Assumptions) => Math.min(a.ppa ?? debtYears(a), a.life);", self.lib)
         self.assertIn("t <= contractYears(a) ?", self.lib)
         self.assertIn("dy = contractYears(a);  // session 264: the PPA term's years", self.lib)
-        self.assertIn('/^[ab][csrtfdlhnpyix]$/', self.lib)   # session 353: the two tax credits, i and x
+        self.assertIn('/^[ab][csrtfdlhnpyixw]$/', self.lib)   # session 353: the two tax credits, i and x; chain 795: the tax rate, w
         self.assertIn('/^[ab][cftly]$/', self.lib)
         self.assertNotIn("out.ppa = out.term", self.lib)                            # never inferred from the debt's term
 
@@ -185,10 +185,17 @@ class TheReplication(unittest.TestCase):
         n, m = self.n, self.m
         ds = m.CAPEX_USD_KW * m.DEBT_SHARE * m.DEBT_RATE / (1 - (1 + m.DEBT_RATE) ** (-m.DEBT_YEARS))
         e = n["l12_energy"] / 1000
-        flows = lambda price: [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [price * e * (1 - m.DEG) ** k - m.FOM_USD_KW_YEAR - ds for k in range(m.LIFE_YEARS)]   # chain 795: the contract is paid on the energy still made
+        # chain 795: each year less the federal income tax on income less fixed O&M, the debt's interest and the 5-year depreciation
+        owed = m.CAPEX_USD_KW * m.DEBT_SHARE
+        saved = []
+        for k in range(m.LIFE_YEARS):
+            saved.append(m.TAX_RATE * (owed * m.DEBT_RATE + m.CAPEX_USD_KW * (m.MACRS5[k] if k < 6 else 0)))
+            owed -= ds - owed * m.DEBT_RATE
+        year = lambda income, k: (income - m.FOM_USD_KW_YEAR) * (1 - m.TAX_RATE) + saved[k] - ds
+        flows = lambda price: [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [year(price * e * (1 - m.DEG) ** k, k) for k in range(m.LIFE_YEARS)]   # chain 795: the contract is paid on the energy still made
         npv = lambda fl: sum(v / (1 + m.HURDLE) ** t for t, v in enumerate(fl))
         # session 304: the market revenue falls by the degradation each year after the first (the page's default since session 298)
-        merchant = [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [n["l12_kw"] * (1 - m.DEG) ** k - m.FOM_USD_KW_YEAR - ds for k in range(m.LIFE_YEARS)]
+        merchant = [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [year(n["l12_kw"] * (1 - m.DEG) ** k, k) for k in range(m.LIFE_YEARS)]
         self.assertAlmostEqual(npv(merchant) * 1000 * m.MW / 1e6, n["npv_million"], places=9)
         self.assertAlmostEqual(npv(flows(n["breakeven_ppa"])), 0, places=6)
         self.assertAlmostEqual((n["contract_price"] * e - m.FOM_USD_KW_YEAR) / ds, 1.25, places=9)

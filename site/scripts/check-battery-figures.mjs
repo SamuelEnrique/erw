@@ -35,8 +35,8 @@ export const EXPECTED = [
   ["ercot 4h foresight: every year held, a year, USD per kW", 613.27, 2],
   ["ercot 4h foresight: without February 2021, a year, USD per kW", 268.38, 2],
   ["ercot 4h foresight: the one month's share of everything held, percent", 57, 0],
-  ["ercot 4h foresight: NPV at the hurdle rate, USD million for 100 MW", -70.42, 2],
-  ["ercot 4h foresight: IRR, percent a year", -9.3, 1],
+  ["ercot 4h foresight: NPV at the hurdle rate, USD million for 100 MW", -58.39, 2],   // chain 795: after federal income tax at 21 percent, here and below (-70.42 before tax)
+  ["ercot 4h foresight: IRR, percent a year", "none", null],   // none: two rates set NPV to zero, the last year's flow after tax being negative (-9.3 before tax)
   ["ercot 4h foresight: breakeven toll, USD per kW-month", 4.19, 2],
   ["ercot 4h dayahead: last twelve months, USD per kW", 72.59, 2],
   ["ercot 4h dayahead: share from ancillary services, percent", 36, 0],
@@ -47,16 +47,16 @@ export const EXPECTED = [
   ["caiso 4h dayahead: debt coverage, times", 1.94, 2],
   // scenario A moved, the default case's revenue held
   ["contract 50 percent at USD 10: debt coverage, times", 3.46, 2],
-  ["contract 50 percent at USD 10: NPV, USD million for 100 MW", -51.46, 2],
-  ["capital cost 620: NPV, USD million for 100 MW", -23.77, 2],
-  ["capital cost 620: IRR, percent a year", 1.8, 1],
+  ["contract 50 percent at USD 10: NPV, USD million for 100 MW", -43.41, 2],
+  ["capital cost 620: NPV, USD million for 100 MW", -20.32, 2],
+  ["capital cost 620: IRR, percent a year", 1.7, 1],
   // the sensitivity chart at the defaults (data/battery_scenario_steps.json for efficiency and cycles)
   ["sensitivity: first row", "Cycles a day, at most", null],
   ["sensitivity: second row", "Capital cost", null],
-  ["sensitivity: cycles, the move down to 0.5, USD million", 10.93, 2],
-  ["sensitivity: cycles, the move up to 1.5, USD million", 1.37, 2],
-  ["sensitivity: capital cost, the larger move, USD million", 9.52, 2],
-  ["sensitivity: degradation, the larger move, USD million", 2.98, 2],
+  ["sensitivity: cycles, the move down to 0.5, USD million", 8.64, 2],
+  ["sensitivity: cycles, the move up to 1.5, USD million", 1.09, 2],
+  ["sensitivity: capital cost, the larger move, USD million", 7.77, 2],
+  ["sensitivity: degradation, the larger move, USD million", 2.36, 2],
   ["scenario B at 92 percent and 2 cycles: last twelve months, USD per kW", 87.18, 2],
   ["1.5 cycles: last twelve months, USD per kW", 82.54, 2],
 ];

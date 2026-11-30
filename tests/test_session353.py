@@ -35,7 +35,7 @@ class TheArithmetic(unittest.TestCase):
     def setUpClass(cls):
         cls.out = node("""
 const F = await import('./lib/seller/finance.ts');
-const d = F.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 });
+const t21 = F.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 }), d = { ...t21, tax: 0 };   // chain 795: by hand, before tax
 const R = 59.85, E = 2.58, c = { kind: 'energy', energyKw: E };
 const old = { ...d }; delete old.itc; delete old.ptc;
 const npv = (a, cc = c) => F.npv(a.hurdle, F.flows(a, R, cc));
@@ -53,6 +53,7 @@ console.log(JSON.stringify({
   toll: F.incomeInYear(k, R, 1, { kind: 'toll', energyKw: E, shape: 'block', flat: 30 }) === F.incomeInYear(k, R, 1, { kind: 'toll', energyKw: E }),
   beZero: F.npv(itc.hurdle, F.flows({ ...itc, cshare: 100, cprice: F.breakevenPpa(itc, R, c) }, R, c)),
   bars0: F.sensitivity(d, R, c).map((b) => b.key), barsItc: F.sensitivity(itc, R, c).map((b) => b.key),
+  itcTaxed: npv({ ...t21, itc: 30 }) - npv(t21), beTaxed: F.npv(t21.hurdle, F.flows({ ...t21, itc: 30, cshare: 100, cprice: F.breakevenPpa({ ...t21, itc: 30 }, R, c) }, R, c)),
   params: ['ai', 'bx', 'az'].map(F.isScenarioParam),
 }));
 """)
@@ -72,6 +73,10 @@ console.log(JSON.stringify({
         self.assertAlmostEqual(self.out["cov"][0], self.out["cov"][1], places=12)   # not counted in coverage
         self.assertAlmostEqual(self.out["beZero"], 0, places=6)              # the breakeven PPA price reads the credit
         self.assertIn("itc", self.out["barsItc"])
+        # chain 795: after tax at 21 percent the credit is worth less, half of it coming off the capital cost depreciated
+        shield = sum(m / 1.12 ** k for k, m in enumerate([0.2, 0.32, 0.192, 0.1152, 0.1152, 0.0576], 1))
+        self.assertAlmostEqual(self.out["itcTaxed"], 412.5 * (1 - 0.21 * 0.5 * shield), places=6)
+        self.assertAlmostEqual(self.out["beTaxed"], 0, places=6)
         self.assertGreater(self.out["itcGain"], 0)
         self.assertEqual(self.out["params"], [True, True, False])
 
