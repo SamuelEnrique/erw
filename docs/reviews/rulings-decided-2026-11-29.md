@@ -9,9 +9,9 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 - **Questions gathered:** 129 of the ranked list of 17 November, 227 of the defaults list, and about 195 more from parts 2 to 5 of the review page and the audits of 20, 26 and 28 November (a question asked in two places counted once).
 - **Argued:** 322, in seven batches, by two agents each (one for the change, one for the page as it is, five lines at most, from the evidence only); then decided by the order below; then read cold by three agents that saw none of the argument. The cold read marked about 55 lines: some 20 decisions were changed, most of the others had their reason or figure corrected, and three that stayed split went to Samuel's page.
 - **The answers, 196 lines** (a line may settle several like questions):
-  - **76 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
+  - **77 changes whose landing is requested** (rows 162 on of [the landing file](https://github.com/SamuelEnrique/erw/blob/main/docs/state/landing_request_oldlaptop.md));
   - **10 changes decided that land after the poster** (the three frozen pages), listed at the foot;
-  - **2 changes decided that must first be built**, listed at the foot;
+  - **1 changes decided that must first be built**, listed at the foot;
   - **95 kept as they are**, each with its reason;
   - **13 that are Samuel's** (his page, or a license put off).
 - **The defaults list:** of its 227 lines, 166 by page stand at their defaults (step 5: no evidence moves one), 17 on security are put off by Samuel, and 44 wait on a license, a publisher or the key and are put off with the licenses.
@@ -19,7 +19,7 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 
 ## What has landed
 
-- **67 of the 76 at 30 November, 04:20 UTC** (gate 6, `d63e71a03`, and the menu before it); each such line says "Landed". Nine are left, in four rows that need a rebuild or a load at landing (193, 197, 198, 200).
+- **67 of the 77 at 30 November, 04:20 UTC** (gate 6, `d63e71a03`, and the menu before it); each such line says "Landed". Ten are left, in rows 193, 197, 198, 200 (a rebuild or a load at landing) and 209 (the forecast, whose files are rebuilt after).
 - **Eight landed pages carry a sentence ahead of its figure** until the desktop rebuilds a file (data request 110, in order): the queue explorer, congestion, the board's week, the states, demand growth, the peak premium, storage's build-out and the conditions pages. All are in review.
 
 ## The order that decided
@@ -192,7 +192,7 @@ In the order a fund or a lab would open them.
 
 ### The ERW forecast, https://erw-flame.vercel.app/forecast
 
-- **Choose each place's method on days other than the ones it is scored on?** Yes, day by day: each day's method is the one with the lowest error over the two years that end before that day. Step 4: the audit says it, and the outside review of 29 November says the same on its own; the note gives the fault in its own words and no reason for it. The ready branch (`wip/ready-forecast-whole-backtest`) chooses on the whole backtest and scores on it, so it only moves the fault: SPP's price error 34.62 to 18.72 USD per MWh there, but 14.51 to 16.51 over the last two years. A rebuild of the forecast's files: a data request, not a landing tonight.
+- **Choose each place's method on days other than the ones it is scored on?** Yes, day by day: each day's method is the one with the lowest error over the two years that end before that day. Step 4: the audit says it, and the outside review of 29 November says the same on its own; the note gives the fault in its own words and no reason for it. The ready branch (`wip/ready-forecast-whole-backtest`) chooses on the whole backtest and scores on it, so it only moves the fault: SPP's price error 34.62 to 18.72 USD per MWh there, but 14.51 to 16.51 over the last two years. Built: `wip/c795-walkforward` (row 209); the figures move when the desktop rebuilds the files (about 2 hours 45 minutes), and the page's words follow the file, true before and after. Undo: `git revert b2e7fd56c`.
 - **The live price forecast made earlier in the day?** No. Step 5: no branch, and its size could not be measured. The page says the hour.
 - **Draw the Northwest's three generation-only authorities?** Yes, each marked as inside the Northwest's total. Step 1: your order of 28 November ("more places") and the note, which says each is shown beside its region's own entry; nothing is added together. Three charts, eight lines. Branch `wip/ready-forecast-nw-genonly`, its words mended. **Landed.** Undo: `git revert b3d975f09`.
 - **The days after tomorrow weekly, not nightly?** No. Step 3: the page asks for a daily forecast; 29 places stay nightly, 35 are weekly already. Filed for the desk: the Sunday steps read the day after a step that can end past midnight, so fix the day once at the run's start.
@@ -377,7 +377,6 @@ The three demo pages (what a battery earns, what a datacenter pays with its All 
 Each is decided as the line above says; no branch that stands ready does it as decided. They are this chain's part E, and what is left of them goes to the next chain.
 
 - The Grid: A grid's net export from its own report?
-- The ERW forecast: Choose each place's method on days other than the ones it is scored on?
 
 ## The defaults list, closed
 
