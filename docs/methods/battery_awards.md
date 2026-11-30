@@ -33,7 +33,9 @@ ancillary money, the settlement statement's charges and the meter are in no figu
 ## 2. The head of the page: the awards by month and by year
 
 All from `ercot_storage_dam_awards_monthly`, entity `ercot:esr_fleet`, and from `battery_stack_monthly`, entity
-`ercot:HB_HUBAVG`, the variables that begin `dayahead_2h_` (one 2-hour battery on the day-ahead schedule).
+`ercot:HB_HUBAVG`, the variables that begin `dayahead_2h_` (one 2-hour battery on the day-ahead schedule) and, since
+chain 795's decision of 29 November 2026 (entry 85), those that begin `dayahead_4h_` (one 4-hour battery, the same
+schedule).
 
 - **A month** is the first seven characters of `ts_utc` (the Central month). It is shown when the table holds its
   `days_held`, `days_in_month`, `revenue_energy_usd_per_mw`, `revenue_ancillary_usd_per_mw` and
@@ -46,10 +48,13 @@ All from `ercot_storage_dam_awards_monthly`, entity `ercot:esr_fleet`, and from 
 - **By month:** days held of the month's days, `resources`, `mw` (whole numbers), energy, ancillary and total per kW,
   and the model's `dayahead_2h_revenue_total_usd_per_mw` over 1,000 for the same month. The model's month is whole when
   `dayahead_2h_days_held = dayahead_2h_days_in_month`. Beside a partial month the model's figure is its whole month
-  and is labeled so.
+  and is labeled so. The last column is the same for the 4-hour battery (`dayahead_4h_revenue_total_usd_per_mw` over 1,000),
+  by the same rules; a month the table does not hold for it reads "not held".
 - **By year:** the sum of the year's months per kW (every month held, partial ones with the days they hold); the
   months held whole; the awards over those months; the model over the same months, shown only when the model holds
-  every one of them whole; and the awards as a share of the model, a whole percent.
+  every one of them whole; and the awards as a share of the model, a whole percent. The last two columns are the same
+  two for the 4-hour battery. The seven whole months of 2026 (January to July), in USD per kW: 30.14 for the 2-hour
+  model, which the awards of 6.53 are 22 percent of, and 42.60 for the 4-hour, 15 percent.
 - **"Why the two differ":** the share of resource-hours that hold a day-ahead energy award is
   `sum(resource_hours_energy_award) / sum(resource_hours)` over every month held, with one decimal; and for the
   newest whole month, `resources_with_award` of `resources`.
@@ -72,6 +77,10 @@ applies them:
   `Pm = sum(model energy revenue per MW) / sum(dayahead_2h_discharged_mwh_per_mw)` and
   `Pa = sum(awards energy revenue per MW) / S`.
 - **Offered and not awarded** = the gap less the other two. Each part's share of the gap is a whole percent.
+- **The same for the 4-hour battery** (the sentence's end and the last two columns of the three-part table; decided by
+  chain 795 on 29 November 2026, entry 85): the same arithmetic on the `dayahead_4h_` variables, drawn only when it
+  covers the same months. January to July 2026, USD per kW: gap 36.07 against 23.61; never offered 13.72 against 9.70;
+  offered and not awarded 23.14 against 14.53; price -0.78 against -0.62. The ancillary table keeps the 2-hour model.
 - **Energy:** the share of limit-hours whose curve offers to sell (`limit_mwh_energy_offer / limit_mwh`); MWh per MW
   per day offered at any price, at each price band, at the hour's own price, and sold: each the sum over the months
   of the month's MWh over the month's `mw`, over the sum of `days_held`; a band's share is its MWh over
@@ -88,6 +97,7 @@ As the page applies them, from `ercot_storage_rt_monthly` (`ercot:esr_fleet`):
 - A month is shown when it holds `days_held`, `days_in_month`, `revenue_da_usd_per_mw`,
   `revenue_rt_deviation_hub_usd_per_mw` and `revenue_market_hub_usd_per_mw`; whole as above. Its days are the
   operating days both disclosures hold.
+- **The 2-hour model only:** the model beside the real-time side is the 2-hour battery alone.
 - **The summary and the table:** over the whole months, the day-ahead awards, the real-time deviations at the hub
   average's price and the two together, per kW; the model's figure over the same months when it holds each whole; by
   month, the two together as a whole percent of the model's.
@@ -176,7 +186,7 @@ of the page with its default and its source on hover (`site/app/cost-of-power/ba
 | 4 | `ancillary-price` | An ancillary award at the service's day-ahead clearing price; Responsive Reserve's three kinds at one price | the day-ahead clearing price | ERCOT Nodal Protocols 4.6.4.1 |
 | 5 | `month` | The Central month; nothing filled; a partial month never scaled | no filling, no scaling | ERCOT's Delivery Date |
 | 6 | `year` | A year is the sum of its months per kW, each over its own MW | the months added up | `ercot_storage_dam_awards.md`, "Rules" |
-| 7 | `model` | The model beside the awards: one 2-hour battery, the day-ahead schedule, the hub average; whole months of both only | 2 hours, day-ahead, `HB_HUBAVG` | `battery_stack.md`; the market monitor's 17,000 MW and 31,500 MWh (the report of section 5, page ii) and its own 1.83 hours (pages 13 and 21, as `shoulder.md` quotes it); the EIA's 1.55 hours (December 2025, 0.28 under it) and 1.65 (July 2026, 0.18 under it), `storage_buildout_monthly` |
+| 7 | `model` | The model beside the awards: one 2-hour battery, and one 4-hour battery beside it, the day-ahead schedule, the hub average; whole months of both only | 2 hours and 4 hours, day-ahead, `HB_HUBAVG` (decided by chain 795 on 29 November 2026) | `battery_stack.md`; the market monitor's 17,000 MW and 31,500 MWh (the report of section 5, page ii) and its own 1.83 hours (pages 13 and 21, as `shoulder.md` quotes it); the EIA's 1.55 hours (December 2025, 0.28 under it) and 1.65 (July 2026, 0.18 under it), `storage_buildout_monthly` |
 | 8 | `never-offered` | "Never offered" is the model's figure times the share of limit-hours with no day-ahead offer: an allocation | the model's average | `ercot_storage_dam_offers.md` |
 | 9 | `price-part` | "Price" is energy only; "offered and not awarded" is the remainder | energy only | `ercot_storage_dam_offers.md` |
 | 10 | `offers-counted` | An offer counts at any price, as power; a block priced for several services counts under each | as printed, not capped | ERCOT's two offer files |
@@ -199,6 +209,9 @@ of the page with its default and its source on hover (`site/app/cost-of-power/ba
   file, row 4).
 - **The weeks from 6 December 2025 to 31 January 2026 in real time** (the pull's ceiling).
 - **The fleet's share of what ERCOT bought of each service** for these months (section 5).
+- **The 4-hour columns in the replication** (sections 2 and 3; decided by chain 795 on 29 November 2026): they are not
+  among its 373 figures, since the public rows beside it do not hold the 4-hour model's totals. They are pinned with the
+  page's own library on the public tables, where those are on the machine (`tests/test_alt_battery_awards_1.py`).
 
 ## 8. Added by the read of 16 November 2026 (session 7514)
 
