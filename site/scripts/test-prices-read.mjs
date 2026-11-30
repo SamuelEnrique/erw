@@ -125,10 +125,10 @@ ok(ht.some((t) => t.startsWith("Hours ending 7 to 22 local (06:00 to 22:00), Mon
 ok(hw.includes("ERCOT, Hub Average , entity ercot:HB_HUBAVG") && hw.includes("Day-ahead, hourly settlement point price") && hw.includes("Real time, 15-minute settlement point price") && !/\((spp_rtm|spp_dam)\)/.test(hw),
   "row 6: the hub by name under its code, and the chart's legend in words");
 
-// row 7: SPP's real time is not said to be absent from the warehouse
+// row 7: SPP's real time is not said to be absent; since Samuel's ruling of 30 November 2026 its table is named and drawn
 const spp = words((await draw(rowsOf, NOW, "spp:SPPNORTH_HUB")).html);
-ok(!spp.includes("the ERW has no SPP real-time series table") && !spp.includes("no real-time series table for this ISO") && spp.includes("site/data/markets.json names no real-time table for SPP"),
-  "row 7: the SPP hub's page says that markets.json names no real-time table for SPP, not that the warehouse has none");
+ok(!spp.includes("the ERW has no SPP real-time series table") && !spp.includes("no real-time series table for this ISO") && !spp.includes("names no real-time table for SPP"),
+  "row 7: the SPP hub's page no longer says that no real-time table is named for SPP");
 
 // ---- two hubs compared, A less B (ranked entry 113, decided by chain 795 on 29 November 2026)
 const P = await import("../lib/hubpair.ts");

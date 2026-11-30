@@ -68,7 +68,12 @@
     {
       "iso": "SPP",
       "main": "spp:SPPNORTH_HUB",
-      "rt": null,
+      "rt": {
+        "table": "iso_rtm_hub_prices",
+        "variable": "lmp_rtm_15m_mean",
+        "freq": "PT15M",
+        "market": "spp_rtm"
+      },
       "da": {
         "table": "iso_dam_hub_prices",
         "variable": "lmp_dam",
