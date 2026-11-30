@@ -31,7 +31,7 @@ A complete day holds every hour of demand, solar and wind. A month with fewer th
 
 ## On the average day
 
-- **Midday surplus:** the run of hours around net load's lowest hour in which net load is below its daily mean (the mean of the 24 hourly values). Its MWh are the sum, over those hours, of the mean less net load.
+- **Midday surplus:** the run of hours around net load's lowest hour in which net load is below its daily mean (the mean of the 24 hourly values). Its MWh are the sum, over those hours, of the mean less net load. The page (`shoulder.md`, rule 2) leaves the cell blank in a month whose lowest hour is outside 9 a.m. to 2 p.m.; the table keeps the rows.
 - **Evening shoulder:** from the first hour after solar's highest hour in which solar is below half of that highest value, to the first hour, after net load has risen above its daily mean, in which net load is back at or below that mean.
   - If net load stays above the mean to midnight, the shoulder ends at midnight (`shoulder_runs_to_midnight` 1).
   - If net load does not rise above its mean after the start, the shoulder is 0 hours.

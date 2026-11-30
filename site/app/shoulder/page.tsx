@@ -7,7 +7,7 @@ import { SiteLink } from "@/components/SiteLink";
 import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { attempt } from "@/lib/supabase";
 import { GRIDS as BATTERY_GRIDS, DURATIONS } from "@/lib/batterystack";
-import { GRIDS, OTHER_SOURCE, TABLE, bothHold, checkKey, choices, completeMonths, dayKey, dayName, hourName, index, monthName, monthOf, notShown, opening, shown, sourceName, view, type Row, type View } from "@/lib/shoulder";
+import { GRIDS, MIDDAY_SOURCE, OTHER_SOURCE, TABLE, bothHold, checkKey, choices, completeMonths, dayKey, dayName, hourName, inMidday, index, monthName, monthOf, nightMonths, notShown, opening, shown, sourceName, view, type Row, type View } from "@/lib/shoulder";
 import { ShoulderDecisions } from "./Decisions";
 import { shoulderRows } from "./read";
 
@@ -118,8 +118,17 @@ export default async function Shoulder({ searchParams }: { searchParams: Promise
   const toMidnight = v?.get("shoulder_runs_to_midnight")?.value === 1;
   const toMidnight2 = v?.get("shoulder2_runs_to_midnight")?.value === 1;
   const worstNeeded = v?.year.get("year_worst10_mean_shoulder_hours_needed");
-  const nightLow = (v?.get("midday_low_hour")?.value ?? 12) < 8;   // session 7503: the day's lowest hour of net load falls before 08:00
+  // entry 6, decided by chain 795 on 29 November 2026: no midday surplus where the day's lowest hour of net load falls outside
+  // the middle of the day (lib/shoulder.ts, MIDDAY); the cell is blank and its hover says why (session 7503's tip before)
+  const lowHour = v?.get("midday_low_hour")?.value;
+  const noMidday = lowHour !== undefined && !inMidday(lowHour);
+  const noMiddayWords = noMidday ? `${lowHour < 8 || lowHour >= 20 ? "Lowest at night" : "Lowest outside midday"}: in this month net load is lowest at ${hourName(lowHour)}, outside the middle of the day as Texas's market monitor gives it, 9 a.m. to 2 p.m., the hours when solar production peaks (${MIDDAY_SOURCE}). No midday surplus is given.` : "";
   const neededRow = v?.get("shoulder_hours_needed"), fleetHoursRow = v?.get("fleet_hours");
+  // a year's midday surplus is the table's mean over its months held; the hover says how many of them are lowest outside midday
+  const yearSurplus = (y: { year: string; get: (variable: string) => Row | undefined }) => {
+    const n = nightMonths(rows, grid, y.year).length, row = y.get("year_mean_midday_surplus_mwh");
+    return n && row ? <span key="ms" title={`The table's mean over the year's months, ${n} of them lowest outside the middle of the day (9 a.m. to 2 p.m.), whose own midday surplus this page does not give.`} data-year-night={n}><V row={row} /></span> : <V key="ms" row={row} />;
+  };
   const href = (g: string, m: string) => `/shoulder?grid=${g}&month=${m}`;
   const item = (on: boolean) => `no-underline ${on ? "font-semibold text-accent" : "text-ink hover:text-accent"}`;
   const years = [...new Set((months[grid.slug] ?? []).map((m) => m.slice(0, 4)))];
@@ -191,10 +200,10 @@ export default async function Shoulder({ searchParams }: { searchParams: Promise
                   note={<><V row={v.get("fleet_mw")} unit="MW" /> holding <V row={v.get("fleet_mwh")} unit="MWh" />. At that power, all of the shoulder&apos;s MWh above the mean would take <V row={v.get("shoulder_hours_needed")} unit="hours" />{neededRow && fleetHoursRow
                     // session 7512: the two figures set against each other in words, since "covers 3.43 of 6 hours" beside "would need 3.27 hours" left the reader to work out which way it fell
                     ? <span data-needed-against-held={neededRow.value < fleetHoursRow.value ? "less" : neededRow.value > fleetHoursRow.value ? "more" : "same"}>, {neededRow.value < fleetHoursRow.value ? "less than" : neededRow.value > fleetHoursRow.value ? "more than" : "the same as"} the <V row={fleetHoursRow} /> hours it holds</span> : null}.</>} />
-                {/* session 7503: the run is around net load's lowest hour of the whole day; in most Texas months that hour is before dawn, and the tip says so */}
-                <HeadlineNumber label="The midday surplus" value={<V row={v.get("midday_surplus_mwh")} />} unit="MWh"
-                  tip={nightLow ? <Tip id="shoulder-night-low" label="when this month's lowest hour falls"><span data-night-low={v.month}>In this month net load is lowest at {hourName(v.get("midday_low_hour")!.value)}, before the sun is up: the hours counted here run around that hour, so they are mostly the night&apos;s and the morning&apos;s, not only the midday&apos;s.</span></Tip> : undefined}
-                  note={<>Net load below its daily mean for <V row={v.get("midday_surplus_hours")} /> hours around its low at <Hr row={v.get("midday_low_hour")} />.{v.get("curtailed_mwh_per_day") ? <> Curtailed: <V row={v.get("curtailed_mwh_per_day")} unit="MWh a day" /> (CAISO&apos;s own count).</> : <> Curtailment is not held for {grid.name}.</>}</>} />
+                {/* the run is around net load's lowest hour of the whole day; in most Texas months before mid-2024 that hour is before dawn, and the cell is then blank */}
+                <HeadlineNumber label="The midday surplus" value={noMidday ? <span title={noMiddayWords} aria-label={noMiddayWords} data-midday-blank={v.month}>{"\u00a0"}</span> : <V row={v.get("midday_surplus_mwh")} />} unit={noMidday ? undefined : "MWh"}
+                  tip={noMidday ? <Tip id="shoulder-night-low" label="why no midday surplus is given"><span data-night-low={v.month}>{noMiddayWords}</span></Tip> : undefined}
+                  note={<>{noMidday ? <>Net load is lowest at <Hr row={v.get("midday_low_hour")} />.</> : <>Net load below its daily mean for <V row={v.get("midday_surplus_hours")} /> hours around its low at <Hr row={v.get("midday_low_hour")} />.</>}{v.get("curtailed_mwh_per_day") ? <> Curtailed: <V row={v.get("curtailed_mwh_per_day")} unit="MWh a day" /> (CAISO&apos;s own count).</> : <> Curtailment is not held for {grid.name}.</>}</>} />
               </HeadlineRow>
 
               <ToolSection title="The average day">
@@ -248,7 +257,7 @@ export default async function Shoulder({ searchParams }: { searchParams: Promise
                   rows={v.years.map((y) => ({
                     key: y.year,
                     cells: [y.year, <V key="m" row={y.get("year_months_held")} />, <V key="s" row={y.get("year_mean_shoulder_hours")} />,
-                      <V key="e" row={y.get("year_mean_shoulder_mwh_above_mean")} />, <V key="ms" row={y.get("year_mean_midday_surplus_mwh")} />, <V key="f" row={y.get("year_end_fleet_mw")} />,
+                      <V key="e" row={y.get("year_mean_shoulder_mwh_above_mean")} />, yearSurplus(y), <V key="f" row={y.get("year_end_fleet_mw")} />,
                       <V key="fh" row={y.get("year_end_fleet_hours")} />, <V key="c" row={y.get("year_mean_shoulder_hours_covered")} />, <V key="n" row={y.get("year_mean_shoulder_hours_needed")} />],
                   }))} />
                 <div className="mt-6">
@@ -289,7 +298,7 @@ export default async function Shoulder({ searchParams }: { searchParams: Promise
                   <ul className="max-w-3xl list-disc space-y-1.5 pl-5">
                     <li><strong>The average day:</strong> for each local hour, the mean over the month&apos;s complete days (every hour of demand, solar and wind held) of EIA-930&apos;s hourly demand, solar (SUN and SNB), wind (WND and WNB) and battery output. A month with fewer than 90 percent of its days complete is not shown.</li>
                     <li><strong>Net load:</strong> demand less solar and wind.</li>
-                    <li><strong>The midday surplus:</strong> the run of hours around net load&apos;s lowest hour in which net load is below its daily mean; its MWh are the sum, over those hours, of the mean less net load.</li>
+                    <li><strong>The midday surplus:</strong> the run of hours around net load&apos;s lowest hour in which net load is below its daily mean; its MWh are the sum, over those hours, of the mean less net load. A month whose lowest hour is outside 9 a.m. to 2 p.m., the middle of the day as Texas&apos;s market monitor gives it ({MIDDAY_SOURCE}), has no midday surplus here: its cell is blank. A year&apos;s figure is the table&apos;s mean over every month held.</li>
                     <li><strong>The evening shoulder:</strong> from the first hour after solar&apos;s highest hour in which solar is below half of that highest value, to the first hour, after net load has risen above its daily mean, in which net load is back at or below that mean. If net load stays above the mean to midnight, the shoulder ends at midnight and the page says so. Its MWh are the sum, over its hours, of net load less the mean, counting only the hours in which net load is above the mean; its length counts every hour from its start.</li>
                     <li><strong>The fleet:</strong> the batteries operating that month in EIA&apos;s monthly generator inventory (EIA-860M), their MW and MWh. Its hours are its MWh over its MW. <em>Hours covered</em> is the smaller of the shoulder&apos;s length and the fleet&apos;s hours; <em>hours needed</em> is the shoulder&apos;s MWh above the mean over the fleet&apos;s MW.</li>
                     <li><strong>The second measure:</strong> the run of hours around the evening&apos;s highest net load (the highest from the shoulder&apos;s start to midnight) in which net load is above the midpoint between its daily mean and that peak; its MWh are the sum, over those hours, of net load less the midpoint. Hours covered and hours needed are computed against it as against the first.</li>

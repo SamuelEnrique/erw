@@ -160,7 +160,8 @@ class ThePageDrawnAndReplicated(unittest.TestCase):
             self.assertIn("discharge only from 23 October 2024 to 15 December 2025", t)
 
     def test_a_night_low_is_said_beside_the_midday_surplus(self):
-        """In Texas net load's lowest hour is often before dawn: the page says so in a tip, and only then."""
+        """In Texas net load's lowest hour is often before dawn: the month's midday surplus is blank, and its hover says why
+        (entry 6, decided by chain 795 on 29 November 2026; the tip beside a drawn figure before)."""
         rep = replication()
         T = rep.Tables(FIXTURE)
         said = 0
@@ -171,12 +172,17 @@ class ThePageDrawnAndReplicated(unittest.TestCase):
             low = T.t[(entity, "midday_low_hour", v["asked"] + "-01")]
             with open(os.path.join(self.tmp, f"shoulder_{v['grid']}_{v['asked']}.html"), encoding="utf-8") as f:
                 h = f.read()
-            self.assertEqual(f'data-night-low="{v["asked"]}"' in h, low < 8, f"{v['grid']} {v['asked']} low {low}")
-            if low < 8:
+            outside = not 9 <= low <= 14
+            self.assertEqual(f'data-night-low="{v["asked"]}"' in h, outside, f"{v['grid']} {v['asked']} low {low}")
+            self.assertEqual(f'data-midday-blank="{v["asked"]}"' in h, outside)
+            for figure in ("midday_surplus_mwh", "midday_surplus_hours"):
+                self.assertEqual(f"|{figure}|" in h, not outside, f"{v['grid']} {v['asked']} {figure}")
+            self.assertIn("|midday_low_hour|", h)
+            if outside:
                 said += 1
-                self.assertIn(f"net load is lowest at {int(low):02d}:00, before the sun is up", text_of(h))
+                self.assertIn(f"Lowest at night: in this month net load is lowest at {int(low):02d}:00, outside the middle of the day", text_of(h))
                 self.assertEqual(h.count('id="tip-shoulder-night-low"'), 1)
-            self.assertNotEqual(v["grid"] != "ercot" and low < 8, True)          # California's low is in the day, every month
+            self.assertNotEqual(v["grid"] != "ercot" and outside, True)          # California's low is in the day, every month
         self.assertEqual(said, 1)                                              # the fixture's one such month: ERCOT, May 2024
 
     def test_nothing_the_page_had_is_dropped(self):

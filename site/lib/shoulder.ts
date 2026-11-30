@@ -104,6 +104,20 @@ export function bothHold(rows: Row[], a: Grid, b: Grid): string[] {
   return [...of(a)].filter((m) => inB.has(m)).sort();
 }
 
+/** Decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md; entry 6 of the ranked list): a
+ * month's midday surplus is given only when net load's lowest hour is in the middle of the day as Texas's market monitor
+ * prints it, "between 9 a.m. and 2 p.m.", the hours when solar production peaks (Potomac Economics, 2025 State of the Market
+ * Report for the ERCOT Electricity Markets, June 2026, page 6). An hour is named by its start, both ends included: every
+ * California month and every Texas month since July 2024 is inside. */
+export const MIDDAY: readonly [number, number] = [9, 14];
+export const MIDDAY_SOURCE = "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, page 6";
+export const inMidday = (hour: number) => hour >= MIDDAY[0] && hour <= MIDDAY[1];
+
+/** The months of a grid's year whose lowest hour of net load falls outside the middle of the day. */
+export function nightMonths(rows: Row[], grid: Grid, year: string): string[] {
+  return rows.filter((r) => r.entity === grid.entity && r.variable === "midday_low_hour" && r.ts_utc.startsWith(year) && !inMidday(r.value)).map((r) => monthOf(r.ts_utc)).sort();
+}
+
 export type Series = "demand" | "solar" | "wind" | "net_load" | "battery";
 export type View = {
   grid: Grid; month: string; months: string[];

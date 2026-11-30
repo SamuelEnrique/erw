@@ -146,7 +146,8 @@ for (const [name, html] of [["ERCOT, August 2025", e25], ["ERCOT, August 2023", 
     "By year: the second measure and the ten worst days", "The definitions, exactly as computed", "What this cannot see", "Decisions on this page"].every((w) => t.includes(w))
     && (html.match(/<svg /g) ?? []).length === 2 && !dash.test(html) && !/\bundefined\b|\bNaN\b/.test(t), `${name}: every block the page had is there, two charts, no dash, no "undefined"`);
 }
-ok(e23.includes('data-night-low="2023-08"') && !e25.includes("data-night-low"), "case 4: August 2023, lowest before dawn, keeps part A's tip beside the midday surplus; August 2025 has none");
+// chain 795 (29 November 2026, entry 6): the month's midday surplus is blank and its hover says why; the tip stood beside a drawn figure before
+ok(e23.includes('data-night-low="2023-08"') && e23.includes('data-midday-blank="2023-08"') && !e23.includes("|midday_surplus_mwh|") && !e25.includes("data-night-low") && e25.includes("|midday_surplus_mwh|"), "case 4: August 2023, lowest before dawn, has a blank midday surplus whose hover says so; August 2025 is drawn");
 
 console.log(`${n - failed} of ${n} passed`);
 if (failed) process.exitCode = 1;
