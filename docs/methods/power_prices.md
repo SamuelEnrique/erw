@@ -88,6 +88,15 @@ anywhere else:
   hours, min, mean, max. The two markets' means in the rows above are over different hours, so their difference is not
   this figure (on 16 November 2026 at 23:20 UTC, ERCOT's Hub Average: 0.55 over 607 hours, against -0.01 from the two
   means).
+- **On-peak and off-peak** (ranked entry 98, decided by chain 795 on 29 November 2026,
+  `docs/reviews/rulings-decided-2026-11-29.md`). Each market's row is followed by two, the same intervals split by the start
+  of each in the grid's own clock: on-peak, the hours ending 7 to 22 on Monday to Friday (CAISO: Monday to Saturday) that are
+  not one of NERC's six holidays, and off-peak, every other; each with its count, low, mean and high, and the two counts add
+  to the market's. The rule is the price board's (`docs/methods/price_board.md`, decision 2) and is written nowhere else:
+  `warehouse/derived/price_board.py --peak-calendar` writes its hours, days and holidays to `site/data/peak_calendar.json`
+  (2024 to 2035), which the page reads (`site/lib/peakblock.ts`); a test holds the file equal to the code and the page's
+  split equal to the code's. The board's own on-peak means are of complete operating days and these are of the intervals
+  held, so a day part held is in these and not in those. SPP has no real time on this page, so its day-ahead alone is split.
 - **Words.** The hub by name beside its code ("ERCOT, West hub", the names of `site/lib/pricecompare.ts`), and each
   variable in words with its code on hover (`site/lib/pricehub.ts`, `VARIABLE_WORDS`).
 - **SPP's real time.** The live set holds SPP's 15-minute real-time hub prices in `iso_rtm_hub_prices` since 24 September

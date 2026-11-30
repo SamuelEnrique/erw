@@ -20,6 +20,7 @@ docs/methods/price_board.md:
                            License internal, as its inputs (CARB and RGGI terms are unconfirmed).
 
     python warehouse/derived/price_board.py
+    python warehouse/derived/price_board.py --peak-calendar    # write site/data/peak_calendar.json alone, no table read
 
 Local operating days: ERCOT and SPP America/Chicago, CAISO America/Los_Angeles, NYISO and ISO-NE America/New_York, MISO
 EST (fixed UTC-5, as MISO publishes). A day counts only when every interval of it is present (24 hours, 23 or 25 on
@@ -28,6 +29,7 @@ history (ercot_all_hub_prices_history, 3 million rows) is streamed once with pya
 """
 
 import datetime as dt
+import json
 import os
 import sys
 import traceback
@@ -87,6 +89,31 @@ def nerc_holidays(years):
         for d in days:
             out.add(d + dt.timedelta(days=1) if d.weekday() == 6 else d)
     return out
+
+
+CALENDAR_PATH = os.path.join(ROOT, "site", "data", "peak_calendar.json")
+CALENDAR_YEARS = range(2024, 2036)
+
+
+def peak_calendar():
+    """The on-peak block of this file as data, for a page that splits prices it reads itself (a hub's page, /prices/<hub>,
+    site/lib/peakblock.ts): the hours beginning, each grid's time zone and peak days (Monday 0), and the NERC holidays of
+    CALENDAR_YEARS. One rule, written down, never a second one."""
+    return dict(
+        _about="Energy Research Warehouse (ERW) site data: the price board's on-peak block (warehouse/derived/price_board.py: "
+               "PEAK_HOURS, PEAK_DAYS, nerc_holidays; docs/methods/price_board.md, decision 2). Written by "
+               "python warehouse/derived/price_board.py --peak-calendar; never edited by hand. peak_hours are hours beginning, "
+               "local; peak_days count Monday as 0.",
+        first_year=min(CALENDAR_YEARS), last_year=max(CALENDAR_YEARS), peak_hours=list(PEAK_HOURS),
+        grids={LABEL[i]: dict(tz=TZ[i], peak_days=sorted(PEAK_DAYS.get(i, PEAK_DAYS_DEFAULT))) for i in AI},
+        holidays=sorted(d.isoformat() for d in nerc_holidays(CALENDAR_YEARS)))
+
+
+def write_peak_calendar(path=CALENDAR_PATH):
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(peak_calendar(), f, indent=1)
+        f.write("\n")
+    return path
 
 
 def read_table(name, market=None, node=None, since=None):
@@ -533,4 +560,7 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--peak-calendar" in sys.argv[1:]:
+        print(write_peak_calendar())
+        sys.exit(0)
     sys.exit(main())

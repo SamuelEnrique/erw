@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { notFound } from "next/navigation";
@@ -14,6 +15,7 @@ import { heldOf, realLessDayAhead, variableWords, whenWords } from "@/lib/priceh
 import { hubLessHub, otherHubs } from "@/lib/hubpair";   // two hubs compared, A less B
 import { label } from "@/lib/pricecompare";
 import { LICENSE_NEEDED, isLicenseReason, licenseGridTitle, licenseHeldGrid } from "@/lib/license";
+import { blockWords, splitPeak } from "@/lib/peakblock";   // on-peak and off-peak
 
 export const revalidate = 3600;
 
@@ -70,8 +72,8 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
   const refused = { rt: !!rt && !rt.ok && isLicenseReason(rt.reason), da: !da.ok && isLicenseReason(da.reason) };
   const heldGrid = licenseHeldGrid(m.iso);
   const summary = [
-    { name: "Real time", src: m.rt, s: stats(rtRows), held: heldOf(rtRows, m.rt?.freq), refused: refused.rt },
-    { name: "Day-ahead", src: m.da, s: stats(daRows), held: heldOf(daRows, m.da.freq), refused: refused.da },
+    { name: "Real time", src: m.rt, s: stats(rtRows), held: heldOf(rtRows, m.rt?.freq), refused: refused.rt, pk: splitPeak(rtRows, m.iso) },
+    { name: "Day-ahead", src: m.da, s: stats(daRows), held: heldOf(daRows, m.da.freq), refused: refused.da, pk: splitPeak(daRows, m.iso) },
   ];
   // session 7539 (the read, row 5): real time less day-ahead over the hours both hold
   const dart = m.rt ? realLessDayAhead(rtRows, daRows, m.rt.freq) : null;
@@ -138,8 +140,9 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
             </tr>
           </thead>
           <tbody>
-            {summary.map(({ name: market, src, s, held, refused: isRefused }) => (
-              <tr key={market} className="border-b border-rule/60">
+            {summary.map(({ name: market, src, s, held, refused: isRefused, pk }) => (
+              <Fragment key={market}>
+              <tr className="border-b border-rule/60">
                 <td className="py-1 pr-4"><span title={src ? `${src.variable}: ${variableWords(src.variable)}` : undefined}>{market}</span></td>
                 <td className="py-1 pr-4 font-mono text-xs">{src ? src.table : ""}</td>
                 {s ? (
@@ -169,6 +172,24 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
                   )
                 )}
               </tr>
+              {/* on-peak and off-peak (ranked entry 98, decided by chain 795 on 29 November 2026): the same intervals, split
+                  as the price board splits them (lib/peakblock.ts) */}
+              {s && pk ? ([["on-peak", pk.on], ["off-peak", pk.off]] as const).map(([part, rows]) => {
+                const p = stats(rows);
+                return p ? (
+                  <tr key={part} className="border-b border-rule/60" data-peak={`${market}|${part}`}>
+                    <td className="py-1 pr-4 pl-4"><span title={blockWords(m.iso, part)}>{market}, {part}</span></td>
+                    <td className="py-1 pr-4" />
+                    <td className="py-1 pr-4 text-right tabular-nums">{count(p.n)}</td>
+                    <td className="py-1 pr-4 text-right tabular-nums" title={`The lowest interval starts ${whenWords(p.minAt, m.iso)}`}>{price(p.min)}</td>
+                    <td className="py-1 pr-4 text-right tabular-nums" data-peak-mean={`${market}|${part}`}>{price(p.mean)}</td>
+                    <td className="py-1 pr-4 text-right tabular-nums" title={`The highest interval starts ${whenWords(p.maxAt, m.iso)}`}>{price(p.max)}</td>
+                    <td className="py-1 pr-4 text-xs">{utc(p.first)}</td>
+                    <td className="py-1 pr-4 text-xs">{utc(p.last)}</td>
+                  </tr>
+                ) : null;
+              }) : null}
+              </Fragment>
             ))}
             {dart ? (
               <tr className="border-b border-rule/60" data-dart={entity}>
