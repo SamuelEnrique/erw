@@ -25,7 +25,7 @@ An outside review of 29 November (ChatGPT, read only, of the public repository) 
 
 ## How to undo one
 
-Each landed change names the one commit that reverses it: `git revert <commit>`, then the same landing as any other. Where a change waits for a rebuild of its files, the rebuild runs again after the revert. A branch not landed is undone by leaving its row.
+Each landed change names the one commit that reverses it: `git revert <commit>`, then the same landing as any other. Where a change waits for a rebuild of its files, the rebuild runs again after the revert. A branch not landed is undone by leaving its row. Each undo was tried alone at its branch's head. Eight stop at one shared line, settled by hand in a minute: the seller's two (the generator note), the weather share (its pin file, rewritten with `test-events-pin.mjs --write`), the peak table (an import line), the three Northwest charts (revert `58de3d29b` first), the twelve months of industry and the AI digits (revert the line beside each first), and the sign-up button (revert the address rule first).
 
 ## Part A: the menu
 
