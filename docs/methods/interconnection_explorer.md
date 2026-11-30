@@ -144,7 +144,8 @@ that count a wait another way, both from Berkeley Lab's Queued Up and both by th
 (the median over all years, and by operation year) and the "Time to connect" column of `/cost-of-power?view=allgrids`
 (the plants that came online in the last three whole years). For one queue the three do not give one number, and are
 not meant to: SPP, entry year 2018, 4.40 years over 2 positions here; 4.06 years over 272 requests of every year on
-`/queues`; 84.6 months (7.05 years) over the 30 that came online from 2023 to 2025 on the All grids tab.
+`/queues`; 84.6 months (7.05 years) over the 30 that came online from 2023 to 2025 on the All grids tab. Since 29 November 2026
+`/queues` prints that second figure too, beside its own and named as the All grids tab's.
 
 ### Where the other queues and the load side are (session 7518)
 
