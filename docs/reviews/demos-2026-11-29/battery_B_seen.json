@@ -1,0 +1,39 @@
+{
+ "demo": "battery",
+ "url": "https://erw-flame.vercel.app/cost-of-power/battery",
+ "at": "2026-11-30T12:01:47.487Z",
+ "loaded_ms": 2029,
+ "frames": 300,
+ "errors": [],
+ "last_click": {
+  "f": 138,
+  "ms": 6
+ },
+ "seen": [
+  {
+   "f": 10,
+   "what": "the page as it opens (4 hours, perfect foresight)",
+   "words": "What did it earn?\n\nOver the last twelve months a 100 MW, 4-hour battery in ERCOT earned USD 80.40 per kW, 33 percent of it from ancillary services, and covered its debt 2.58 times.\n\nLast twelve months, all streams\nUSD 80.40per kW\nUSD 8.04 million for 100 MW, 4-hour, November 2025 to October 2026.\nA bad month: the 10th percentile, last 36 months\nUSD 475,477\nDecember 2024. One month in ten of the 36 months held from November 2023 to October 2026 earned this or less.\nDebt coverage, last twelve months\n2.58times\nNovember 2025 to October 2026: revenue less fixed O&M, over debt payments of USD 2.26 million a year.\nRevenue by year, USD per kWi\nChart\nTable\n0\n200\n400\n600\nUSD per kW\nEnergy\nAncillary services\nIncomplete year: hatched\n244\n2018\n402\n2019\n187\n2020\n3,431\n2021\n393\n2022\n530\n2023\n148\n2024\n87\n2025\n66\n2026\n10 months\nIncome by streami\nTable\nChart\nYour window\nFrom\n2018\n2019\n2020\n2021\n2022\n2023\n"
+  },
+  {
+   "f": 130,
+   "what": "2 hours, perfect foresight",
+   "words": "What did it earn?\n\nOver the last twelve months a 100 MW, 2-hour battery in ERCOT earned USD 57.90 per kW, 47 percent of it from ancillary services, and covered its debt 3.76 times.\n\nLast twelve months, all streams\nUSD 57.90per kW\nUSD 5.79 million for 100 MW, 2-hour, November 2025 to October 2026.\nA bad month: the 10th percentile, last 36 months\nUSD 364,767\nDecember 2024. One month in ten of the 36 months held from November 2023 to October 2026 earned this or less.\nDebt coverage, last twelve months\n3.76times\nNovember 2025 to October 2026: revenue less fixed O&M, over debt payments of USD 1.24 million a year.\nRevenue by year, USD per kWi\nChart\nTable\n0\n200\n400\nUSD per kW\nEnergy\nAncillary services\nIncomplete year: hatched\n233\n2018\n375\n2019\n178\n2020\n3,404\n2021\n353\n2022\n451\n2023\n122\n2024\n64\n2025\n48\n2026\n10 months\nIncome by streami\nTable\nChart\nYour window\nFrom\n2018\n2019\n2020\n2021\n2022\n2023\n2024"
+  },
+  {
+   "f": 290,
+   "what": "2 hours, day-ahead schedule",
+   "words": "What did it earn?\n\nOver the last twelve months a 100 MW, 2-hour battery in ERCOT earned USD 50.45 per kW, 52 percent of it from ancillary services, and covered its debt 3.16 times.\n\nLast twelve months, all streams\nUSD 50.45per kW\nUSD 5.05 million for 100 MW, 2-hour, November 2025 to October 2026.\nA bad month: the 10th percentile, last 36 months\nUSD 287,431\nJuly 2026. One month in ten of the 36 months held from November 2023 to October 2026 earned this or less.\nDebt coverage, last twelve months\n3.16times\nNovember 2025 to October 2026: revenue less fixed O&M, over debt payments of USD 1.24 million a year.\nRevenue by year, USD per kWi\nChart\nTable\n0\n200\n400\nUSD per kW\nEnergy\nAncillary services\nIncomplete year: hatched\n209\n2018\n323\n2019\n163\n2020\n3,384\n2021\n301\n2022\n417\n2023\n105\n2024\n56\n2025\n41\n2026\n10 months\nIncome by streami\nTable\nChart\nYour window\nFrom\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n202"
+  },
+  {
+   "f": 292,
+   "what": "the revenue by year on the chart",
+   "words": "What did it earn?\n\nOver the last twelve months a 100 MW, 2-hour battery in ERCOT earned USD 50.45 per kW, 52 percent of it from ancillary services, and covered its debt 3.16 times.\n\nLast twelve months, all streams\nUSD 50.45per kW\nUSD 5.05 million for 100 MW, 2-hour, November 2025 to October 2026.\nA bad month: the 10th percentile, last 36 months\nUSD 287,431\nJuly 2026. One month in ten of the 36 months held from November 2023 to October 2026 earned this or less.\nDebt coverage, last twelve months\n3.16times\nNovember 2025 to October 2026: revenue less fixed O&M, over debt payments of USD 1.24 million a year.\nRevenue by year, USD per kWi\nChart\nTable\n0\n200\n400\nUSD per kW\nEnergy\nAncillary services\nI"
+  },
+  {
+   "f": 294,
+   "what": "the table",
+   "words": "Income by stream\nStream\tLast twelve months, USD\nNov 2025 to Oct 2026\n\t2018, USD\ncalendar year\n\t2019, USD\ncalendar year\n\t2020, USD\ncalendar year\n\t2021, USD\ncalendar year\n\t2022, USD\ncalendar year\n\t2023, USD\ncalendar year\n\t2024, USD\ncalendar year\n\t2025, USD\ncalendar year\n\t2026, USD\n10 months\n\tYour window, a year, USD\n2018 to 2026: the average year\n\nEnergy (charge low, sell high)i\t2.42 million\t-49,666\t-47,796\t-23,366\t-4.51 million\t932,161\t5.26 million\t3.09 million\t2.99 million\t2.06 million\t1.09 million\nAncillary services\t2.63 million\t20.93 million\t32.35 million\t16.29 million\t342.96 million\t29.2 million\t36.43 million\t7.44 million\t2.61 million\t2.07 million\t54.74 million\nRegulation Up\t763,162\t748,058\t1.76 million\t3.05 million\t10.89 million\t6.24 million\t9.82 million\t1.5 million\t792,431\t580,734\t3.98 million\nRegulation Down\t1.01 million\t3.63 million\t6.71 million\t6.07 million\t80.75 million\t7.14 million\t10.14 million\t2.27 million\t984,119\t779,992\t13.24 million\nResponsive Reserve\t455,702\t14.52 million\t22.79 million\t7.07 million\t248.32 million\t5.25 million\t6.74 million\t1.78 million\t657,955\t350,370\t34.28 million\nECRS (from June 2023)\t169,094\t0\t0\t0\t0\t0\t9.47 million\t1.77 million\t29,545\t167,324\t1.27 "
+  }
+ ]
+}

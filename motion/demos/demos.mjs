@@ -82,7 +82,7 @@ export const DEMOS = {
     title: "The power grid as a network",
     address: "erw-flame.vercel.app/network",
     source: "Source: EIA-930 hourly interchange (ERW tables eia930_all_interchange, eia930_event_hourly_interchange) and demand; "
-      + "carbon_intensity_hourly; CAISO's and ERCOT's hub prices. All public. The days and hours are on the screen.",
+      + "carbon_intensity_daily; ercot_all_hub_prices_history. All public. The days and hours are on the screen.",
     url: "/grid?grid=us48&view=network&shape=map",
     ready: `!!(${MAPSVG})`,
     viewport: [480, 500, 2.5],

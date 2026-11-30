@@ -1,0 +1,39 @@
+{
+ "demo": "datacenter",
+ "url": "https://erw-flame.vercel.app/cost-of-power",
+ "at": "2026-11-30T12:05:30.030Z",
+ "loaded_ms": 3666,
+ "frames": 300,
+ "errors": [],
+ "last_click": {
+  "f": 164,
+  "ms": 4
+ },
+ "seen": [
+  {
+   "f": 6,
+   "what": "the load and what it pays, as the page opens",
+   "words": "What will it pay?\n\nA flat 100 MW load at LZ_NORTH in ERCOT, buying real time, paid USD 34.07 per MWh over the last twelve months, USD 29.85 million in all: USD 0.0691 per GPU-hour for power alone.\n\nLast twelve months, market energy\nUSD 34.07per MWh\nUSD 29.85 million for 876,000 MWh, Nov 2025 to Oct 2026.\nA bad month: the worst tenth of the last 36\nUSD 37.88per MWh\nAugust 2026. One month in ten of the 36 held from November 2023 to October 2026 cost this or more.\nPower per GPU-hour\nUSD 0.0691\nAt 1.3 kW per GPU and an overhead ratio of 1.56: 100 MW powers 49,310 GPUs.\nCost by year, USD per MWh, LZ_NORTH, real time\nFlat load\nIncomplete year\nChart\nTable\n0\n50\n100\n150\nUSD/MWh\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nFlat load\nWhat will it cost\nWhat will it cost\n\tUSD per MWh\tUSD, 100 MW\t\nMarket energy, a flat load, last twelve months\t34.07\tUSD 29.85 million\t\nNov 2025 to Oct 20"
+  },
+  {
+   "f": 110,
+   "what": "off in the 100 most expensive hours",
+   "words": "What will it pay?\n\nA 100 MW load that turns off in the 100 most expensive hours of each year at LZ_NORTH in ERCOT, buying real time, paid USD 31.80 per MWh over the last twelve months, USD 27.54 million in all, USD 2.27 per MWh less than a flat load (USD 4.37 if perfectly foreseen): USD 0.0645 per GPU-hour for power alone.\n\nLast twelve months, market energy\nUSD 31.80per MWh\nUSD 27.54 million for 866,000 MWh, Nov 2025 to Oct 2026. USD 29.70 if perfectly foreseen.\nA bad month: the worst tenth of the last 36\nUSD 35.43per MWh\nAugust 2024. One month in ten of the 36 held from November 2023 to October 2026 cost this or more.\nPower per GPU-hour\nUSD 0.0645\nAt 1.3 kW per GPU and an overhead ratio of 1.56: 100 MW powers 49,310 GPUs.\nCost by year, USD per MWh, LZ_NORTH, real time\nFlat load\nThis load\nIf perfectly foreseen\nIncomplete year\nChart\nTable\n0\n50\n100\n150\nUSD/MWh\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nIf perfectly foreseen\nFlat load\nThis load\nWhat will it cost\nWhat will"
+  },
+  {
+   "f": 220,
+   "what": "500 MW, off in the 100 most expensive hours",
+   "words": "What will it pay?\n\nA 500 MW load that turns off in the 100 most expensive hours of each year at LZ_NORTH in ERCOT, buying real time, paid USD 31.80 per MWh over the last twelve months, USD 137.71 million in all, USD 2.27 per MWh less than a flat load (USD 4.37 if perfectly foreseen): USD 0.0645 per GPU-hour for power alone.\n\nLast twelve months, market energy\nUSD 31.80per MWh\nUSD 137.71 million for 4,330,000 MWh, Nov 2025 to Oct 2026. USD 29.70 if perfectly foreseen.\nA bad month: the worst tenth of the last 36\nUSD 35.43per MWh\nAugust 2024. One month in ten of the 36 held from November 2023 to October 2026 cost this or more.\nPower per GPU-hour\nUSD 0.0645\nAt 1.3 kW per GPU and an overhead ratio of 1.56: 500 MW powers 246,548 GPUs.\nCost by year, USD per MWh, LZ_NORTH, real time\nFlat load\nThis load\nIf perfectly foreseen\nIncomplete year\nChart\nTable\n0\n50\n100\n150\nUSD/MWh\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026\nIf perfectly foreseen\nFlat load\nThis load\nWhat will it cost\nWhat"
+  },
+  {
+   "f": 222,
+   "what": "the chart",
+   "words": "What will it pay?\n\nA 500 MW load that turns off in the 100 most expensive hours of each year at LZ_NORTH in ERCOT, buying real time, paid USD 31.80 per MWh over the last twelve months, USD 137.71 million in all, USD 2.27 per MWh less than a flat load (USD 4.37 if perfectly foreseen): USD 0.0645 per GPU-hour for power alone.\n\nLast twelve months, market energy\nUSD 31.80per MWh\nUSD 137.71 million for 4,330,000 MWh, Nov 2025 to Oct 2026. USD 29.70 if perfectly foreseen.\nA bad month: the worst tenth "
+  },
+  {
+   "f": 296,
+   "what": "the All grids rows",
+   "words": "What a datacenter load pays, when it connects and how clean the power is, at every hub and zone\nGrid and region\tEnergy\tTransmission and 4CP\tCapacity\tTime to connect\tHeadroom\tCarbon\tUtility\tAll-in\nCAISO TH_NP15_GEN-APND (hub)\tda34.11rt 33.16\tlicensed source needed\tno capacity market\t100.00 mo\nload: rule 2026-06, filed steps\nutility: its rule, no timed step printed\n\t+5.18 %\n8,276 MW coming, capacity 106% above peak\nreserve margin 30.8%, summer 2026\n94,096 MW signed\n2030 peak forecast -2,442 MW since the 2024 filing\n73,848 MW in queue\n\t194.35 kg\n428.46 lb\n\t\nPacific Gas & Electric Co.\n325.37\n-8.61 %\nlarge-load rule\n\tnot held\nCAISO TH_SP15_GEN-APND (hub)\tda30.27rt 29.72\tnot held\tno capacity market\t100.00 mo\nload: rule 2026-06, filed steps\nutility: no large-load rule found\n\t+5.18 %\n8,276 MW coming, capacity 106% above peak\nreserve margin 30.8%, summer 2026\n94,096 MW signed\n2030 peak forecast -2,442 MW since the 2024 filing\n73,848 MW in queue\n\t194.35 kg\n428.46 lb\n\t\nSouthern California Edison Co and 6 more\n204.28\n+0.19 %\nno large-load rule found, 2 in CA\n\tnot held\nCAISO TH_ZP26_GEN-APND (hub)\tda30.30rt 28.98\tlicensed source needed\tno capacity market\t100.00 mo\nload: rule 2026-06, filed steps\nutility: its rule, no timed step printed\n\t+5.18 %\n8,276 MW coming, capacity 106% above peak\nreserve margin 30.8%, summer 2026\n94,096 MW signed\n2030 peak forecast -2,442 MW since the 2024 filing\n73,848 MW in queue\n\t194.35 kg\n428.46 lb\n\t\nPacific Gas & Electric Co.\n325.37\n-8.61 %\nlarge-load rule\n\tnot held\nERCOT HB_BUSAVG (hub)\tda34.70rt 32.66\t8.62firm 8.62off 0.00\tno capacity market\t45.80 mo\nload: rule 2026-09, 8,927 MW approved, filed steps\nstate: its rule's timed steps\n\t+5.21 %\n24,269 MW coming, capacity 97% above peak\nreserve margin 11.43%, summer 2027\n132,566 MW signed\n2030 peak forecast +0"
+  }
+ ]
+}

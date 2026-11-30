@@ -1,0 +1,34 @@
+{
+ "demo": "network",
+ "url": "https://erw-flame.vercel.app/grid?grid=us48&view=network&shape=map",
+ "at": "2026-11-30T12:03:26.575Z",
+ "loaded_ms": 1118,
+ "frames": 300,
+ "errors": [],
+ "last_click": {
+  "f": 227,
+  "ms": 5
+ },
+ "seen": [
+  {
+   "f": 60,
+   "what": "the map, the first hours",
+   "words": "\n\nGrid\nERCOT\nCAISO\nPJM\nMISO\nNYISO\nISO-NE\nSPP\nUS48\nEIA region\nCalifornia\nCarolinas\nCentral\nFlorida\nMid-Atlantic\nMidwest\nNew England\nNorthwest\nNew York\nSoutheast\nSouthwest\nTennessee\nTexas\nNetwork\nMix\nClean\nGravity\n\nThe 70 balancing authorities that report to EIA-930 and the power they exchange. Watch a story, replay any day since 2019, or click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.\n\nMap\nNetwork\nGravity\nWatch:\nLive now\nCalifornia's evening\nTexas during Uri\nThe June 2025 heat\nA day since 2019:\nPlay the year\nPlay\n2026-11-26 10:00 UTC, Nov 26, 05:00 Eastern\nBatteries: on\nPrices: off\nShowing: California's evening, 2026-11-26 (Pacific).\nColor the areas by:\nCarbon\nPrice\n+\n−\nReset\nNot on the map: no bou"
+  },
+  {
+   "f": 140,
+   "what": "California's panel",
+   "words": "California Independent System Operator\nCISO · CAISO's grid page\nEIA region: California\nClose"
+  },
+  {
+   "f": 200,
+   "what": "Texas during Uri, the first hours",
+   "words": "\n\nGrid\nERCOT\nCAISO\nPJM\nMISO\nNYISO\nISO-NE\nSPP\nUS48\nEIA region\nCalifornia\nCarolinas\nCentral\nFlorida\nMid-Atlantic\nMidwest\nNew England\nNorthwest\nNew York\nSoutheast\nSouthwest\nTennessee\nTexas\nNetwork\nMix\nClean\nGravity\n\nThe 70 balancing authorities that report to EIA-930 and the power they exchange. Watch a story, replay any day since 2019, or click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.\n\nMap\nNetwork\nGravity\nWatch:\nLive now\nCalifornia's evening\nTexas during Uri\nThe June 2025 heat\nA day since 2019:\nPlay the year\nPause\n2021-02-07 11:00 UTC, Feb 7, 06:00 Eastern\nBatteries: off\nPrices: off\nShowing: Texas during Uri, 2021-02-07 to 2021-02-24. 0 pair-hours not reported by either side (left blank); 3,898 read from the other side's report; 191 hours of demand not reported. Batteries reported for this period: none. Not drawn (no place in today's network): AEC, GLHB, GRIF, HGMA, SPC, WACM.\nLeft-click: rotat"
+  },
+  {
+   "f": 296,
+   "what": "ERCOT's panel",
+   "words": "Electric Reliability Council of Texas, Inc.\nERCO · ERCOT's grid page\nEIA region: Texas\nClose"
+  }
+ ]
+}
