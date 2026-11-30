@@ -297,6 +297,21 @@ export function scoresOf(scores: ScoresFile | null, place: string, series: Serie
   }
   return out;
 }
+/** Chain 795: the rows of one series and one cut for every place, in one pass over the score file: place, then method. For
+ *  the day's peak (series "demand_peak") the file's `hours` is the count of days. Null when the file holds no such row. */
+export function scoresByPlace(scores: ScoresFile | null, series: string, cut: string): Map<string, Map<string, Score>> | null {
+  if (!scores || scores.example === true) return null;
+  const col = (n: string) => scores.rows_columns.indexOf(n);
+  const c = { place: col("place"), series: col("series"), method: col("method"), cut: col("cut"), hours: col("hours"), mae: col("mae"), mape: col("mape"), held: col("held") };
+  const out = new Map<string, Map<string, Score>>();
+  scores.rows.forEach((r, i) => {
+    if (r[c.series] !== series || r[c.cut] !== cut) return;
+    const place = String(r[c.place]);
+    if (!out.has(place)) out.set(place, new Map());
+    out.get(place)!.set(String(r[c.method] ?? ""), { i, hours: numOf(r[c.hours]), mae: numOf(r[c.mae]), mape: numOf(r[c.mape]), held: strOf(r[c.held]) });
+  });
+  return out.size ? out : null;
+}
 /** The cuts that are one row each (or one row an event), in the order the page lists them under the month and hour
  *  tables. `last_2_years` came with the contract's change of 26 November: the 730 days a place's method is chosen on. */
 export const OTHER_CUTS = ["all", "last_2_years", "operator_sound", "operator_sound_last_2_years", "top10", "spike", "event"] as const;
