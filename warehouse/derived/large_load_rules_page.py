@@ -14,7 +14,8 @@ What it writes, and what it does not:
 - Every public row, each field as the table prints it with its cite. Nothing is shortened, summed or converted.
 - A row held for a license (the tables' headers name them) is written as its id, its utility or bill and its state only,
   so the page can draw the row with "license needed" in every cell. Its state and ISO or region are read from the
-  research file as committed (`docs/research/large_load/utilities_2026-11-13.csv`): a classification, not a cited value.
+  research files as committed (`docs/research/large_load/utilities_2026-11-13.csv` and `utilities_2026-11-26.csv`, a
+  row in the later winning; session 11200): a classification, not a cited value.
   No other column of a held row is read.
 - A public row's withheld field (`x_withheld`) is written as withheld, no value and no cite.
 - A field the ERW's own registry holds (`x_held`, a pointer to `warehouse/sources/large_load_tariffs/<file>.yaml`) is
@@ -54,6 +55,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 OUTPUT = os.path.join(ROOT, "warehouse", "output")
 SITE_FILE = os.path.join(ROOT, "site", "data", "siting", "large_load_rules.json")
 RESEARCH = os.path.join(ROOT, "docs", "research", "large_load")
+RESEARCH_SHEETS = ("utilities_2026-11-13.csv", "utilities_2026-11-26.csv")   # in order: a row in a later sheet wins
 REGISTRY = os.path.join(ROOT, "warehouse", "sources")
 
 RULES, CHANGES, LAWS = "utility_large_load_rules", "utility_large_load_rule_changes", "state_large_load_laws"
@@ -281,7 +283,12 @@ def build(in_dir=OUTPUT):
         if r["status"] not in LAW_STATUSES:
             raise ValueError(f"{LAWS}: status {r['status']!r} of {r['x_law_id']}")
 
-    research = {r["row_id"]: r for r in rows_of(os.path.join(RESEARCH, "utilities_2026-11-13.csv"))}
+    # five-tools request 85 (changed-since-audit finding 52, 28 November 2026): the rules table is written from the
+    # research of 26 November since session 10000 (large_load_research.py FILES), so a held row added then (Kansas Gas
+    # and Electric, c701_unreached-02) had no state or region here. Both sheets are read; a row in the later wins.
+    research = {}
+    for sheet in RESEARCH_SHEETS:
+        research.update({r["row_id"]: r for r in rows_of(os.path.join(RESEARCH, sheet))})
     by_name = {"*": rules_raw, "held": [r for r in research.values() if r.get("license") == "internal"]}
 
     rules = []

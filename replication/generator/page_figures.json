@@ -81,7 +81,7 @@
   {
    "name": "breakeven PPA price over the PPA term, USD per MWh",
    "key": "scenario A's breakeven PPA price",
-   "page": 58.36,
+   "page": 61.5,
    "tolerance": 0.005,
    "field": "breakeven_ppa"
   },

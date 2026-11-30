@@ -317,8 +317,14 @@ export const secUrl = (url: string | null | undefined): string | null => (url &&
 const fixed = (v: number, d: number) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 /** A level or a price: two decimals. */
 export const levelWords = (v: number) => fixed(v, 2);
-/** A statement line in millions, whole; shares in millions with one decimal. The exact figure is in the hover. */
-export const millions = (v: number, shares = false) => fixed(v / 1e6, shares ? 1 : 0);
+/** A statement line in millions, whole; shares in millions with one decimal. The exact figure is in the hover. A filed
+ *  figure under one million dollars, of either sign, is written to the thousand ("0.372"), and one under 500 dollars to the
+ *  dollar, so no filed figure reads "0" (decided by chain 795 on 29 November 2026; eight small companies' revenue did). */
+export const millions = (v: number, shares = false) => {
+  const a = Math.abs(v);
+  if (shares || a === 0 || a >= 1e6) return fixed(v / 1e6, shares ? 1 : 0);
+  return (v / 1e6).toLocaleString("en-US", { minimumFractionDigits: 3, maximumFractionDigits: a < 500 ? 6 : 3 });
+};
 export const exact = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
 export const signedPct = (v: number) => `${v > 0 ? "+" : v < 0 ? "-" : ""}${fixed(Math.abs(v), 2)}%`;
 export const signedLevel = (v: number) => `${v > 0 ? "+" : v < 0 ? "-" : ""}${fixed(Math.abs(v), 2)}`;

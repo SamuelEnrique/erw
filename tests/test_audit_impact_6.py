@@ -3,7 +3,8 @@ the method note's decisions quote medians the file no longer holds. docs/methods
 median investment a MW as 10.0 and the mean as 17.11 "(54 rows)"; decision 2 gave "the 1,100 MW default (USD 11
 billion) would be 550 jobs instead of 337"; 13.5's Illinois row gave "the default's 51.2 permanent jobs a 2025 USD
 billion". The file (datacenter_announced.json, computed 27 November 2026, 72 rows in its medians) gives 12.0 and 17.00,
-1,000 MW and USD 12 billion with 800 jobs by investment against 322.5 by MW, and 66.7 jobs a billion. And 13.1's
+1,000 MW and USD 12 billion with 800 jobs by investment against 322.5 by MW, and 66.7 jobs a billion (648 and 54.0 since
+chain 795 took Meta's seven announcement posts out of the medians, decision 27, 29 November 2026). And 13.1's
 "operating years 5, 10, 15" reads as the fifth, tenth and fifteenth operating years; the model buys the equipment again
 5, 10 and 15 years after the first operating year (the 6th, 11th and 16th), three purchases in 20 years, not four.
 
@@ -52,11 +53,11 @@ class StaleDecisions(unittest.TestCase):
         self.assertAlmostEqual(statistics.mean(v), 17.0041, places=3)
         self.assertEqual(sum(1 for r in A["rows"] if not r.get("to_date")), 72)
         self.assertEqual((d["mw_stated"]["median"], d["investment_per_mw"]["median"]), (1000.0, 12.0))
-        self.assertAlmostEqual(12 * d["permanent_jobs_per_billion"]["median"], 800.0, places=3)
+        self.assertAlmostEqual(12 * d["permanent_jobs_per_billion"]["median"], 647.949, places=3)
         self.assertAlmostEqual(1000 * d["permanent_jobs_per_mw"]["median"], 322.5)
-        self.assertEqual(round(d["permanent_jobs_per_billion"]["median"], 1), 66.7)
+        self.assertEqual(round(d["permanent_jobs_per_billion"]["median"], 1), 54.0)
         self.assertEqual(min(x["n"] for x in d.values()), 11)
-        self.assertEqual(max(x["n"] for x in d.values()), 51)
+        self.assertEqual(max(x["n"] for x in d.values()), 44)
 
     def test_refresh_years(self):
         out = subprocess.run(["node", "--input-type=module", "-e", JS, URL, DATA], capture_output=True, text=True, timeout=300)
@@ -70,8 +71,8 @@ class StaleDecisions(unittest.TestCase):
         self.assertIn("the median, 12.0, keeps", t)
         self.assertIn("USD 17.00 million a MW", t)
         self.assertNotIn("would be 550 jobs instead of 337", t)
-        self.assertIn("would be 800 jobs instead of 322.5", t)
-        self.assertIn("the default's 66.7 permanent jobs a 2025 USD billion", t)
+        self.assertIn("would be 648 jobs instead of 322.5", t)
+        self.assertIn("the default's 54.0 permanent jobs a 2025 USD billion", t)
         self.assertNotIn("(operating years 5, 10, 15, ... at the default cycle)", t)
         self.assertIn("the 6th, 11th and 16th operating years", t)
 

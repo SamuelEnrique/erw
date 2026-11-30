@@ -163,7 +163,8 @@ def flows(a, rev, unit):
     out = [-a["capex"] * (1 - a["share"] / 100)]
     for t in range(1, a["life"] + 1):
         market = rev * (1 - a["deg"] / 100) ** (t - 1)
-        income = contract + (1 - a["cshare"] / 100) * market if t <= dy else market
+        falling = (1 - a["deg"] / 100) ** (t - 1) if unit != 12 else 1   # chain 795: an energy contract is paid on the energy still made; a toll (12 months) does not fall
+        income = contract * falling + (1 - a["cshare"] / 100) * market if t <= dy else market
         out.append(income - a["fom"] - (ds if t <= dy else 0))
     return out
 
@@ -177,7 +178,7 @@ def breakeven_ppa(a, rev, unit):
     share = a["cshare"] if a["cshare"] > 0 else 100
     at0 = npv(a["hurdle"], flows({**a, "cshare": share, "cprice": 0}, rev, unit))
     dy = min(a["term"], a["life"])
-    per = sum(share / 100 * unit / (1 + a["hurdle"] / 100) ** t for t in range(1, dy + 1))
+    per = sum(share / 100 * unit * ((1 - a["deg"] / 100) ** (t - 1) if unit != 12 else 1) / (1 + a["hurdle"] / 100) ** t for t in range(1, dy + 1))
     return -at0 / per if per > 0 else None
 
 
@@ -186,6 +187,7 @@ CASES = [
     ({"capex": 2100, "share": 60, "rate": 8, "term": 30, "fom": 32.25, "deg": 0, "life": 30, "hurdle": 12, "cshare": 40, "cprice": 25}, 110.0, 3.4),
     ({"capex": 1110, "share": 20, "rate": 8, "term": 10, "fom": 22, "deg": 2.6, "life": 20, "hurdle": 9.6, "cshare": 75, "cprice": 9}, 80.0, None),
     ({"capex": 1300, "share": 0, "rate": 8, "term": 30, "fom": 13.5, "deg": 0, "life": 30, "hurdle": 0, "cshare": 0, "cprice": 0}, 40.0, None),
+    ({"capex": 1375, "share": 60, "rate": 8, "term": 35, "fom": 12.5, "deg": 0.7, "life": 35, "hurdle": 12, "cshare": 0, "cprice": 0}, 59.8522646, 2.5799185974),   # chain 795: the page's default solar, 61.50
 ]
 
 

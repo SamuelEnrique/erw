@@ -143,6 +143,20 @@ export function studyOf(event: string, rows: { ts_utc: string; value: number; fr
   return estimate(r.map((x) => x.d), r.map((x) => x.v), r.map((x) => x.d >= s && x.d <= e), Z);
 }
 
+/** Decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md; the events audit's finding 2,
+ *  docs/reviews/events-model-audit-2026-11-26.md): the event days whose degree days lie outside every baseline day's, in
+ *  the days the temperature-controlled study fits (a value and weather both held). Colder: more heating degree days than
+ *  any baseline day. Hotter: more cooling degree days than any. Where there is one, the page gives no weather share. */
+export type Outside = { colder: string[]; hotter: string[]; days: number; hdd: [number, number]; cdd: [number, number] };
+export function outsideBaseline(event: string, rows: { ts_utc: string; value: number; freq?: string | null }[], weather: Map<string, { hdd: number; cdd: number }>): Outside {
+  const [s, e] = WINDOWS[event];
+  const ds = rows.filter((x) => !x.freq || x.freq === "P1D").map((x) => x.ts_utc.slice(0, 10)).filter((d) => weather.has(d)).sort();
+  const ev = ds.filter((d) => d >= s && d <= e), base = ds.filter((d) => d < s || d > e);
+  const top = (xs: string[], k: "hdd" | "cdd") => Math.max(...xs.map((d) => weather.get(d)![k]));
+  const hb = top(base, "hdd"), cb = top(base, "cdd");
+  return { colder: ev.filter((d) => weather.get(d)!.hdd > hb), hotter: ev.filter((d) => weather.get(d)!.cdd > cb), days: ev.length, hdd: [top(ev, "hdd"), hb], cdd: [top(ev, "cdd"), cb] };
+}
+
 /** Session 49: the grid's daily degree days from event_window_daily's station rows (hdd_65f, cdd_65f of the stations
  * whose ba is the grid's), the mean over its stations, as event_study.py's weather_of. */
 export function gridWeather(rows: { ts_utc: string; value: number; variable: string; entity: string }[]): Map<string, { hdd: number; cdd: number }> {
@@ -159,3 +173,10 @@ export function gridWeather(rows: { ts_utc: string; value: number; variable: str
   for (const [d, a] of acc) if (a.h.length && a.c.length) out.set(d, { hdd: mean(a.h), cdd: mean(a.c) });
   return out;
 }
+
+/** Entry 122 of the rulings, decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md): the
+ *  15-minute intervals of 15 to 19 February 2021 (UTC days) in which HB_HUBAVG's real-time price stood at or above USD 8,900
+ *  per MWh, counted in ercot_all_hub_prices_history (spp_rtm), which the site's database does not hold;
+ *  tests/test_c795_uri_cap.py counts them again in that table where it is on the machine. The cap (USD 9,000 per MWh) and
+ *  EIA's approximate 77 hours at or near it are EIA's, Today in Energy, 7 May 2021 (the page links it). */
+export const URI_NEAR_CAP = { threshold: 8900, intervals: 345, hours: 86.25, byDay: { "2021-02-15": 15, "2021-02-16": 80, "2021-02-17": 94, "2021-02-18": 96, "2021-02-19": 60 } as Record<string, number>, cap: 9000, eiaHours: 77, eiaUrl: "https://www.eia.gov/todayinenergy/detail.php?id=47876" };

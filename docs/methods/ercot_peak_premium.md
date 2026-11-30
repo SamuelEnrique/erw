@@ -62,6 +62,9 @@ For each hub and each period (year or month), with `A` = all intervals, `O` = ov
 | `n_scarcity` | number of intervals in A with price >= 1,000 USD/MWh | count |
 | `n_negative` | number of intervals in A with price <= 0 USD/MWh (zero counts) | count |
 | `n_intervals` | number of intervals in A | count |
+| `overnight_mean`, `midday_mean`, `peak_mean`, `all_mean` (chain 795) | the plain mean of O, M, K and A | USD/MWh |
+| `traded_median`, `traded_mean` (chain 795) | P_50 and the plain mean of the intervals of A that start Monday to Friday from 06:00 to 22:00 local, holidays included | USD/MWh |
+| `all_mean_load_weighted`, `n_load_weighted` (chain 795) | the mean of A weighted by ERCOT's system load of the interval's UTC hour (`ercot_zone_load_hourly`, `ercot:system`), over the intervals whose hour has a load; and how many those are | USD/MWh; count |
 
 Values are rounded to 6 decimals when written. The thesis quotes two decimals.
 
@@ -189,9 +192,9 @@ A view of two years draws 64 figures (6 headline, 40 block, 18 thesis); a view o
 
 ### 4. What the tool does not hold
 
-- No mean: every central figure is a median. No load-weighted price.
+- No price weighted by each load zone's own load. (Until chain 795: no mean, and no load-weighted price. The means now stand beside the medians, section 11; every central figure of the headline numbers and the chart is still a median.)
 - No day-ahead price, no forward or traded on-peak price, no ancillary service price, no load zone and no resource node (those are on `/prices` and on the battery pages).
-- No hour-by-hour profile: three blocks only, the same hours on every day of the week. The industry's on-peak block (06:00 to 22:00 on weekdays) is not computed.
+- No hour-by-hour profile: three blocks only, the same hours on every day of the week. The industry's on-peak block (06:00 to 22:00 on weekdays) is computed since chain 795 (section 11), its holidays not taken out.
 - No year before 2015. No adjustment for inflation or for the price of gas.
 - No cause: the page shows that the evening runs higher and wider than midday, not why.
 
@@ -202,10 +205,10 @@ The page carries them in a fold, "Decisions on this page", each with its default
 | Key | The choice | Default | Source |
 |---|---|---|---|
 | `blocks` | Three blocks by the local hour an interval starts | Overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00, every day of the year | The thesis; "Time-of-day blocks" above |
-| `premium` | The premium is the peak median less the midday median, and the peak block's IQR | Medians and quartiles, never a mean | "Metrics" above |
+| `premium` | The premium is the peak median less the midday median, and the peak block's IQR | Medians and quartiles; the means stand beside them in a section of their own (chain 795) | "Metrics" above |
 | `percentile` | Linear interpolation at position (n - 1) * p / 100 | numpy's default | "Notation" above |
 | `no-cap` | Every interval is used | No cap, floor or exclusion; February 2021 is in 2021 | "Notation" and "Completeness" above |
-| `price` | ERCOT's real-time settlement point price, every 15 minutes, each interval counted once | Real time, time-weighted; not day-ahead, not load-weighted | NP6-785-ER, NP6-905-CD |
+| `price` | ERCOT's real-time settlement point price, every 15 minutes, each interval counted once | Real time, time-weighted; not day-ahead; one mean weighted by system load beside the medians (chain 795) | NP6-785-ER, NP6-905-CD |
 | `hub` | The hub the page opens on | HB_HUBAVG; six hubs offered | Session 403 |
 | `local-time` | Years and months are local (America/Chicago), daylight saving included | Central time | "Input" above |
 | `years` | The two years a view opens on, and what is partial | The first year held against the newest complete one | Session 403; the month's exact count since session 7507 |
@@ -217,11 +220,12 @@ The page carries them in a fold, "Decisions on this page", each with its default
 
 Robots files and terms read first. `potomaceconomics.com`: its robots file disallows only `/wp-admin/`; its ERCOT page carries a copyright line and no terms; the two reports were read from its own `/wp-content/uploads/`. `eia.gov`: its robots file allows `/todayinenergy/` and `/electricity/` (it disallows `/archive/`, `/reports/` and others not asked). `ercot.com` was not asked for a document: its robots file disallows the paths its documents are served from. No figure of ours was adjusted.
 
-"Ours, plain mean" is not a figure of the page or of a table: it is the mean of all 15-minute prices of the year at HB_HUBAVG, printed by `from_hourly.py --means` from the same prices, so that a published average has something of the same kind beside it. The page's own figure for the year is its median.
+"Ours, plain mean" was not a figure of the page or of a table until chain 795, whose `all_mean` it now is: it is the mean of all 15-minute prices of the year at HB_HUBAVG, printed by `from_hourly.py --means` from the same prices, so that a published average has something of the same kind beside it. The page's own figure for the year is its median.
 
 | What | Ours | Theirs | Publisher, document, date | Difference | Why |
 |---|---|---|---|---|---|
 | Real-time energy price, 2024, USD/MWh | plain mean 26.83 (the page's median: 19.60) | 31.91, ERCOT-wide, load-weighted | Potomac Economics (ERCOT's Independent Market Monitor), *2024 State of the Market Report for the ERCOT Electricity Markets*, May 2025, Table 1, page 5 | ours 5.08 lower (16 percent) | Theirs weights each interval by load, and load is highest when the price is; theirs is the load zones, ours the average of the four hubs, each interval counted once |
+| The same, 2024, weighted by load (chain 795) | load-weighted mean 28.88 (`all_mean_load_weighted`) | 31.91 | the same table | ours 3.03 lower (about 9 percent) | Ours weights the hub average by ERCOT's system load; theirs weights each load zone's price by that zone's load. The traded block's mean of 2024, 31.68, is another measure and is not a match of the monitor's 31.91: the two are near by chance |
 | The same, 2023 | 48.36 (median 21.37) | 65.13 | the same table | ours 16.77 lower (26 percent) | The same; the widest gap of the five years. 2023 has 236 intervals at or above 1,000 USD/MWh, more than any year held but 2021 |
 | The same, 2022 | 62.30 (median 44.02) | 74.92 | the same table | ours 12.62 lower (17 percent) | The same |
 | The same, 2021 | 148.19 (median 24.60) | 167.88 | the same table | ours 19.69 lower (12 percent) | The same; February 2021 is in both |
@@ -249,7 +253,7 @@ The warehouse's copy of the two tables is newer than that machine's (last comput
 1. **The page's one-line definition** says the price runs "how much higher and how much wider" from 16:00 to 21:00 "than at midday". Higher is measured against midday (the two medians). Wider is the peak block's own IQR: no midday IQR is in the tables or on the page (it can be read from the midday Q1 and Q3 in the table). Default: the sentence stays.
 2. **Grey text.** The notes under the charts and the sections, the freshness detail, the block hours in the table and "not held" are grey, drawn by the frame every tool shares. The page standard asks for hover tips. Default: not changed here.
 3. **The chart's own number format.** The thesis chart's median labels, its hover card and its table view write a value with at most two decimals and none at or above 100 (19.1 for 19.10, 3,553 for 3,553.10), by the shared chart set's rule. The page's tables write two decimals. Default: not changed (the chart set is every page's).
-4. **A mean beside the median,** or the industry's on-peak block, so that a published average or a traded on-peak price could be set beside the page. Default: not built.
+4. **A mean beside the median,** or the industry's on-peak block, so that a published average or a traded on-peak price could be set beside the page. Default: not built. Decided by chain 795 on 29 November 2026 (ranked entry 96): built, section 11.
 5. **How often the tables are computed.** They are stale 26 days on the day of this note. Default: a request to the data machine, no change to a schedule.
 
 ### 9. Since the read as a reader (session 7516, chain 304, part B, 16 November 2026)
@@ -298,3 +302,13 @@ For each variable, in that order, the cells run by period (the first year, then 
 - `12172 of 12172 periods that head a figure are written as the note says (the headline numbers, the first table's period cells, the tables' heads, the two-hub line; '(partial)' where the period is not over)`
 
 The 674 views are section 7's 550 and 124 with `vs` in the address: every ordered pair of the six hubs for the view a reader opens on (30); HB_WEST beside HB_NORTH for each of the twelve months with no year named (12) and for the whole year and each month with every pair of years (78); and the same hub twice, a hub the tables do not hold, one year alone, and a month the newest year does not hold yet (4, two of them with no section). The distinct figures stay 24,786: the section draws rows that the hub's own views already draw, and the page writes each the same way wherever it draws it (0 drawn two ways).
+
+### 11. The means and the traded block beside the medians (decided by chain 795 on 29 November 2026, ranked entry 96)
+
+A section after "The thesis's figures" and before "Two hubs side by side", titled "Means and the traded block beside the medians, H" for the hub H, drawn when the table holds at least one of its new rows for a period of the view (a table built before the decision holds none, and the section is not drawn). Its table has one row a figure and one column a period, in this order, each figure one row of the view's table with its check key (`MEANS` in `site/lib/explore/peakpremium.ts`): `peak_median`, `peak_mean`, `all_median`, `all_mean`, `all_mean_load_weighted`, `traded_median`, `traded_mean`. So a view of two years draws 14 more figures. The medians, the headline numbers and the chart do not move, and the page still computes nothing.
+
+- **Why.** A median cannot be set against a published average. The reading is in section 6: for 2024 at HB_HUBAVG the like figure is the load-weighted mean, 28.88 USD/MWh, about 9 percent below the market monitor's 31.91, and no figure of the section is claimed as a match.
+- **2024 at HB_HUBAVG:** all intervals, median 19.60, mean 26.83, load-weighted 28.88; peak block, median 27.20, mean 51.01; traded block, median 20.81, mean 31.68. An average stands above the median because a few hours of scarcity move it.
+- **What the load-weighted mean leaves out.** ERCOT's system load is held by the month, so the newest weeks of a period not over have no load and are in no weight; `n_load_weighted` counts the intervals that are.
+- **What the traded block is not.** Real-time prices over the hours of the traded on-peak block, holidays left in: not a forward price and not the exact settlement block.
+- **Where the rows are.** `warehouse/derived/ercot_peak_premium.py` writes them for the annual table, its year to date (`ytd_` before each name) and the monthly table. `ercot_peak_premium_node_monthly` does not hold them.

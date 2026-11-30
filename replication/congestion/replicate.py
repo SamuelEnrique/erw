@@ -55,6 +55,17 @@ def main():
     for op, d in c.groupby("op"):
         loc = pd.to_datetime(d["ts_utc"], utc=True).dt.tz_convert(TZ[op]).dt.tz_localize(None)
         d = d.assign(year=loc.dt.year.astype(str), month=loc.dt.strftime("%Y-%m"))
+        if op == "spp":
+            # the note's decision 2: a name listed with no contingency is joined to the same name under BASE when its last
+            # hour with none (November 2021 or earlier) is before its first hour under BASE (November 2021 or later)
+            none, base = d[d["x_contingency"] == ""], d[d["x_contingency"] == "BASE"]
+            last, start = none.groupby("x_constraint")["ts_utc"].max(), base.groupby("x_constraint")["ts_utc"].min()
+            lastm, startm = none.groupby("x_constraint")["month"].max(), base.groupby("x_constraint")["month"].min()
+            join = {n for n in last.index.intersection(start.index)
+                    if last[n] < start[n] and lastm[n] <= "2021-11" <= startm[n]}
+            m = (d["x_contingency"] == "") & d["x_constraint"].isin(join)
+            d.loc[m, "entity"] = "spp:" + d.loc[m, "x_constraint"] + "|BASE"
+        check(f"{op}.one_row_a_constraint_and_hour", 0, int(d.duplicated(["entity", "ts_utc"]).sum()), 0)
         P = page["constraints"][op]
         for y, g in d.groupby("year"):
             check(f"{op}.hours_by_year.{y}", P["hours_by_year"].get(y), len(g), 0)

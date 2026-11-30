@@ -47,17 +47,17 @@ class Arithmetic(unittest.TestCase):
         d = node(f"import * as c from './lib/customerbattery.ts'; const s = c.saving({BASE});"
                  "console.log(JSON.stringify({ s, usd: [c.usd(s.monthSaved), c.usd(-12.6), c.usd(0.4)], qty: [c.qty(1234.56, 1), c.qty(800)] }));")
         s = d["s"]
-        self.assertEqual((s["shavedKw"], s["limit"], s["demandSaved"], s["demandBefore"]), (200, "power", 3600, 9000))
+        self.assertEqual((s["shavedKw"], s["limit"], s["demandSaved"], s["demandBefore"]), (170, "power", 3060, 9000))   # 85 percent of 200 kW (entry 27, decided by chain 795 on 29 November 2026)
         self.assertEqual(s["dischargedKwh"], 800)
         self.assertAlmostEqual(s["chargedKwh"], 800 / 0.85, places=6)
         per_day = 800 * 0.22 - 800 / 0.85 * 0.09
         self.assertAlmostEqual(s["shiftPerDay"], per_day, places=6)
         self.assertTrue(s["shifts"])
         self.assertAlmostEqual(s["energySaved"], per_day * 22, places=6)
-        self.assertAlmostEqual(s["monthSaved"], 3600 + per_day * 22, places=6)
-        self.assertAlmostEqual(s["yearSaved"], 12 * (3600 + per_day * 22), places=6)
+        self.assertAlmostEqual(s["monthSaved"], 3060 + per_day * 22, places=6)
+        self.assertAlmostEqual(s["yearSaved"], 12 * (3060 + per_day * 22), places=6)
         self.assertEqual(s["hours"], 4)
-        self.assertEqual(d["usd"], ["$5,608", "-$13", "$0"])
+        self.assertEqual(d["usd"], ["$5,068", "-$13", "$0"])
         self.assertEqual(d["qty"], ["1,234.6", "800"])
 
     def test_what_limits_the_peak_shaved(self):
@@ -65,18 +65,18 @@ class Arithmetic(unittest.TestCase):
                  f"const b = {BASE};"
                  "console.log(JSON.stringify([c.saving({ ...b, batteryKwh: 400 }), c.saving({ ...b, peakKw: 50 }), c.saving({ ...b, peakHours: 1 })]"
                  ".map((s) => [s.shavedKw, s.limit, s.demandSaved])));")
-        self.assertEqual(d, [[100, "energy", 1800], [50, "peak", 900], [200, "power", 3600]])
+        self.assertEqual(d, [[100, "energy", 1800], [50, "peak", 900], [170, "power", 3060]])
 
     def test_when_shifting_does_not_pay_the_battery_runs_for_the_peak_only_and_the_loss_is_counted(self):
         d = node("import * as c from './lib/customerbattery.ts';"
                  f"console.log(JSON.stringify(c.saving({{ ...{BASE}, peakRate: 0.10, batteryKwh: 1600 }})));")
         self.assertFalse(d["shifts"])
         self.assertLess(d["shiftPerDay"], 0)
-        self.assertEqual(d["cyclesForPeak"], 800)                          # 200 kW through a 4 hour peak, not the whole 1,600 kWh
-        cost = (800 * 0.10 - 800 / 0.85 * 0.09) * 22
+        self.assertEqual(d["cyclesForPeak"], 680)                          # 170 kW (85 percent of 200) through a 4 hour peak, not the whole 1,600 kWh
+        cost = (680 * 0.10 - 680 / 0.85 * 0.09) * 22
         self.assertAlmostEqual(d["energySaved"], cost, places=6)
         self.assertLess(d["energySaved"], 0)                               # a cost, shown as one: never rounded up to nothing
-        self.assertAlmostEqual(d["monthSaved"], 3600 + cost, places=6)
+        self.assertAlmostEqual(d["monthSaved"], 3060 + cost, places=6)
         self.assertAlmostEqual(d["breakEvenRate"], 0.09 / 0.85, places=9)
 
     def test_a_field_is_a_number_or_it_is_nothing(self):
@@ -94,7 +94,7 @@ class Arithmetic(unittest.TestCase):
         self.assertEqual(d["none"], {"ok": False, "missing": ["peakKw", "demandCharge", "peakRate", "offPeakRate", "batteryKw", "batteryKwh", "peakHours", "days", "roundTrip"]})
         self.assertEqual(d["some"]["missing"], ["demandCharge", "peakRate", "offPeakRate", "batteryKw", "batteryKwh"])
         # the six fields that are the reader's bill and battery start empty: no number is assumed for them
-        self.assertEqual(d["starts"], {"peakHours": "2", "days": "21", "roundTrip": "86"})
+        self.assertEqual(d["starts"], {"peakHours": "4", "days": "21", "roundTrip": "86"})   # peakHours 4 since 29 November 2026 (entry 10, chain 795), 2 before
 
 
 SENDERS = ["fetch(", "XMLHttpRequest", "sendBeacon", "WebSocket", "EventSource", "localStorage", "sessionStorage", "indexedDB", "document.cookie",

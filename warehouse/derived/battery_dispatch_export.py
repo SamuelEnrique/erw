@@ -76,21 +76,39 @@ def held(v):
             and v.get("days_held", 0) / v["days_in_month"] >= NEAR - 1e-9)
 
 
+def whole(v):
+    """Every day of the month solved or left out (lib/batterystack.ts, monthsOf, whole)."""
+    dim = v.get("days_in_month", 0)
+    return dim > 0 and v.get("days_held", 0) + v.get("days_left_out", 0) >= dim
+
+
+def counts(months):
+    """The months that count, as the page's settle() finds them (session 1892): a held month, except one that is not
+    whole and is newer than every whole month (the running month at 90 percent of its days, which the page leaves out
+    until it ends). Five-tools request 82 (changed-since-audit finding 11, 28 November 2026): without this rule the
+    steps file took CAISO's running November, 27 of 30 days, while the page's window ended at October, and the page
+    held its efficiency and cycle steps."""
+    last_whole = max((m for m, v in months.items() if whole(v)), default="")
+    return {m for m, v in months.items() if held(v) and (whole(v) or m <= last_whole)}
+
+
 def last_twelve(months):
-    """The page's last twelve months: the newest held month whose eleven months before it are all held; else None."""
+    """The page's last twelve months: the newest month that counts whose eleven months before it all count; else None."""
+    ok = counts(months)
     for m in sorted(months, reverse=True):
-        if not held(months[m]):
+        if m not in ok:
             continue
         twelve = [prev_month(m, k) for k in range(12)]
-        if all(t in months and held(months[t]) for t in twelve):
+        if all(t in ok for t in twelve):
             return twelve[::-1]
     return None
 
 
 def last_36(months):
-    """The page's 36-month window: (first month, last month, the held months in it)."""
+    """The page's 36-month window: (first month, last month, the months that count in it)."""
     l12 = last_twelve(months)
-    hs = [m for m in months if held(months[m])]
+    ok = counts(months)
+    hs = [m for m in months if m in ok]
     if not hs:
         return None
     to = l12[-1] if l12 else hs[-1]

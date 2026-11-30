@@ -72,10 +72,9 @@ class TheSpecs(unittest.TestCase):
             if fam not in seen:
                 seen.add(fam)
                 top.append(i)
-        # session 11405 (wip/ready-held-out): the impact study's default card is the refusal (its control is a held
-        # grid's price), so it has no estimate and is not ranked; the three before it stand
+        # chain 790 (the desk): the impact study prints again, with SPP South Hub's public price as its control (session 11200)
         self.assertEqual(top[:3], ["batteries_curtailment_hourly", "batteries_curtailment", "batteries_lunch"])
-        self.assertNotIn("impact_study", top)
+        self.assertEqual(top[3], "impact_study")
         self.assertLessEqual(set(top[:3]), set(self.s))
 
     def test_every_number_is_the_charts(self):

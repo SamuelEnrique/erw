@@ -56,7 +56,7 @@ y_d = ... (as above) + h1 HDD_d + h2 HDD_d^2 + k1 CDD_d + k2 CDD_d^2 + e_d
 - **Days without weather** are left out of this specification only. The Lower 48 has no station: no temperature-controlled estimate.
 - **Variables:** `<outcome>_effect_day_temp`, `<outcome>_effect_pooled_temp`, `<outcome>_counterfactual_mean_temp`, `x_spec` `dow_year_temp_v1`.
 - **Dependent columns** (a degree-day term that is zero on every day, such as HDD in an August window): both estimators drop a column whose part not explained by the columns before it is below 1e-9 of its length (greedy Gram-Schmidt), in the same order in Python, TypeScript and the notebook.
-- **What the pages say:** each `/events` page gives both pooled estimates for the lead grid. When the two have the same sign and the temperature-controlled one is no larger in size, the page says the weather terms account for 1 - (controlled / original) of the original, in percent. Otherwise it says no share can be put down to weather, and gives no percent.
+- **What the pages say:** each `/events` page gives both pooled estimates for the lead grid. When the two have the same sign and the temperature-controlled one is no larger in size, and no event day lies outside every baseline day in temperature (below), the page says the weather terms account for 1 - (controlled / original) of the original, in percent. Otherwise it gives no share and no percent.
 
 ### Where the weather terms are fitted (session 10225, 26 November 2026)
 
@@ -70,7 +70,21 @@ The temperature-controlled pooled estimate is one regression over every day with
 | Elliott, PJM demand | +134,171 | 65.33 | +742,712 | none (larger than without weather) |
 | Elliott, MISO, ERCOT, SPP, ISO-NE, NYISO | | 46.92, 73.11, 67.97, 62.97, 76.13 (not printed) | | 1.16, 25.25, 42.90, 25.58, 63.87 |
 
-Neither rule is the weather's share. With the event days in, the curve bends to the event; with them out, it is carried beyond the days it was fitted on: 9 of Uri's 18 days were colder than any baseline day (heating degree days to 50.0 against at most 30.0), 6 of Elliott's 11 in PJM (55.2 against 38.2), and 8 of CAISO 2020's 14 hotter than any (cooling degree days to 22.0 against 13.8). The page says so beside the share. Scripts and figures: `docs/reviews/events-model-audit-2026-11-26/`.
+Neither rule is the weather's share. With the event days in, the curve bends to the event; with them out, it is carried beyond the days it was fitted on: 9 of Uri's 18 days were colder than any baseline day (heating degree days to 50.0 against at most 30.0), 6 of Elliott's 11 in PJM (55.2 against 38.2), and 8 of CAISO 2020's 14 hotter than any (cooling degree days to 22.0 against 13.8). The page says so, and gives no share in these three windows (next section). Scripts and figures: `docs/reviews/events-model-audit-2026-11-26/`.
+
+### No share outside the baseline's temperatures (chain 795, decided on 29 November 2026)
+
+A share is printed only where every event day lies inside the baseline days in temperature: no event day of the fit (a value and weather both held) has more heating degree days than every baseline day, and none more cooling degree days. Decided by chain 795 (`docs/reviews/rulings-decided-2026-11-29.md`) on finding 2 of `docs/reviews/events-model-audit-2026-11-26.md`: a share fitted on days of load shed, or beyond the days it was fitted on, is not one an expert accepts. The page counts the days itself (`outsideBaseline` in `site/lib/eventstudy.ts`), from the stations' degree days it already reads, and gives the count on hover. On `event_window_daily` (run 20261019T094329Z), the lead grid of each page with weather:
+
+| Event, grid | Event days in the fit | Colder than any baseline day | Hotter than any | Share before the rule | Share now |
+|---|---|---|---|---|---|
+| Uri, ERCOT | 18 | 9 | 0 | 80.56 percent | none |
+| CAISO 2020 | 14 | 1 | 8 | 70.47 | none |
+| Elliott, PJM | 11 | 6 | 0 | 65.33 | none |
+| ERCOT 2023 | 41 | 0 | 22 | 50.70 | none |
+| CAISO 2022 | 10 | 0 | 0 | 84.09 | 84.09 |
+
+The audit's three windows and ERCOT 2023, which it did not read, print none. No estimate moves. What the builder should write later: for each event and grid with weather, `warehouse/derived/event_study.py` should write the two counts (event days colder, and hotter, than any baseline day) to `event_study_estimates` as rows of `dow_year_temp_v1`, so that the page and a reader of the table take them from one place.
 
 ## Linear-trend robustness row (`dow_trend_v1`, session 49)
 

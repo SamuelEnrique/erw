@@ -6,7 +6,7 @@ What it does. The page draws site/data/states/<st>.json (contract: docs/state/pa
 docs/methods/states_page.md). This script reads the page as a reader's browser receives it, for a few choices of
 place, takes every figure marked on it (each carries data-fig="<key>"), and computes each again from the files with its
 own arithmetic, written from the method note and not from the page's code (site/lib/states.ts): the twelve months'
-generation by source and its shares, each source's share of a whole year, a sector's twelve months of sales, revenue
+generation by source and its shares (the prices and shares of the twelve months from their parts, rounded once), each source's share of a whole year, a sector's twelve months of sales, revenue
 and price, the capacity by source, the ten largest plants, who operates the grid, the state profile's figures, a year
 of natural gas, SEDS, CO2, and the side-by-side table. A figure the page writes as "not held" must have no figure in
 the file. Then a cross-check sets one EIA publication beside another, for five states:
@@ -97,6 +97,27 @@ def year_of_months(months, arr, y):
     return sum(vals) if len(vals) == 12 and all(v is not None for v in vals) else None
 
 
+def price12(b):
+    """The twelve months' price: revenue over sales, rounded only as printed (the note, "Rounded once"); the file's own
+    figure where a part is not held."""
+    if not b:
+        return None
+    if b["revenue_usd"] is not None and b["sales_mwh"]:
+        return b["revenue_usd"] / b["sales_mwh"]
+    return b["price_usd_per_mwh"]
+
+
+def share12(l12, s):
+    """A source's share of the twelve months: its MWh over every source's, rounded only as printed."""
+    v, held = (l12.get("mwh") or {}).get(s), (l12.get("share_pct") or {}).get(s)
+    return held if v is None or held is None or not l12["total_mwh"] else 100 * v / l12["total_mwh"]
+
+
+def people_share(sv, a):
+    """An authority's share of the state's people, rounded only as printed."""
+    return a["share_pct"] if a["population"] is None or a["share_pct"] is None or not sv.get("population") else 100 * a["population"] / sv["population"]
+
+
 def expect(f, side=None):
     """Every figure of one place the page may print, keyed as the page keys it, with its unit factor and digits."""
     st, w = f["state"], {}
@@ -105,7 +126,7 @@ def expect(f, side=None):
         l12 = g["last12"]
         for s in SOURCES:
             w[f"g12-{st}-{s}"] = (l12["mwh"][s], 1e-6, 1)
-            w[f"g12s-{st}-{s}"] = (l12["share_pct"][s], 1, 1)
+            w[f"g12s-{st}-{s}"] = (share12(l12, s), 1, 1)
         w[f"g12t-{st}"] = (l12["total_mwh"], 1e-6, 1)
         whole = [y for y, t in zip(g["years"], g["annual"]["total"]) if t is not None]
         for y in whole:
@@ -120,7 +141,7 @@ def expect(f, side=None):
             b = r["last12"]["by_sector"][s]
             w[f"r-{st}-{s}-s"] = (b["sales_mwh"], 1e-6, 1)
             w[f"r-{st}-{s}-r"] = (b["revenue_usd"], 1e-9, 2)
-            w[f"r-{st}-{s}-p"] = (b["price_usd_per_mwh"], 0.1, 2)
+            w[f"r-{st}-{s}-p"] = (price12(b), 0.1, 2)
             w[f"r-{st}-{s}-c"] = (r["customers"]["by_sector"][s], 1, 0)
     p = f["plants"]
     if p.get("largest"):
@@ -132,7 +153,7 @@ def expect(f, side=None):
             w[f"pl-{st}-{i}"] = (row["nameplate_mw"], 1, 0)
     sv = f["serving"]
     for a in sv.get("by_authority") or []:
-        w[f"sv-{st}-{a['code'] or 'none'}"] = (a["share_pct"], 1, 1)
+        w[f"sv-{st}-{a['code'] or 'none'}"] = (people_share(sv, a), 1, 1)
     d = f["disposition"]
     if d.get("years"):
         for k in ["total_net_generation", "full_service_providers", "energy_only_providers", "net_interstate_trade", "estimated_losses"]:
@@ -171,8 +192,8 @@ def headline_and_side(a, b):
     if l12:
         w["h-gen"] = (l12["total_mwh"], 1e-6, 1)
         top = max(SOURCES, key=lambda s: l12["share_pct"][s] if l12["share_pct"][s] is not None else -1)
-        w["h-top"] = (l12["share_pct"][top], 1, 1)
-    w["h-price"] = ((a["retail"].get("last12") or {}).get("by_sector", {}).get("all", {}).get("price_usd_per_mwh"), 0.1, 2)
+        w["h-top"] = (share12(l12, top), 1, 1)
+    w["h-price"] = (price12((a["retail"].get("last12") or {}).get("by_sector", {}).get("all")), 0.1, 2)
     t, _ = co2_last(a)
     w["h-co2"] = (t, 1e-6, 1)
     if b:
@@ -180,9 +201,9 @@ def headline_and_side(a, b):
             l = f["generation"].get("last12") or {}
             w[f"sd-{tag}-gen"] = (l.get("total_mwh"), 1e-6, 1)
             for s in SOURCES[:6]:
-                w[f"sd-{tag}-sh-{s}"] = ((l.get("share_pct") or {}).get(s), 1, 1)
+                w[f"sd-{tag}-sh-{s}"] = (share12(l, s), 1, 1)
             for s in ["residential", "commercial", "industrial", "all"]:
-                w[f"sd-{tag}-p-{s}"] = ((f["retail"].get("last12") or {}).get("by_sector", {}).get(s, {}).get("price_usd_per_mwh"), 0.1, 2)
+                w[f"sd-{tag}-p-{s}"] = (price12((f["retail"].get("last12") or {}).get("by_sector", {}).get(s)), 0.1, 2)
             w[f"sd-{tag}-cap"] = (f["plants"].get("capacity_total_mw"), 1e-3, 1)
             tons, rate = co2_last(f)
             w[f"sd-{tag}-co2"] = (tons, 1e-6, 1)

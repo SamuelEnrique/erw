@@ -147,7 +147,9 @@ def burns_of(gen, bas, months, co2):
         out["net_generation_mwh"] = none_if_nan(g["ng"].sum(min_count=1), 0)
     if co2 is None:
         out["co2"] = {"tco2_generated": None, "intensity_kg_per_mwh": None,
-                      "why": "EIA's hourly CO2 estimates held by the ERW (eia930_all_emissions, from EIA's Grid Monitor workbooks) cover the seven ISOs and the Lower 48 only"}
+                      # session 11419 (changed since audit, gate 4, finding 71): eia930_all_emissions holds 17 more
+                      # authorities and EIA's 13 regions once the weekly --more pull has run; this panel reads the seven
+                      "why": "this panel gives one for the seven ISOs only (EIA's hourly CO2 estimates, eia930_all_emissions, from EIA's Grid Monitor workbooks, read here for CISO, ERCO, ISNE, MISO, NYIS, PJM and SWPP)"}
     else:
         out["co2"] = co2
     return out

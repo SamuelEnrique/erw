@@ -9,7 +9,7 @@ export type StatesDecision = { key: string; text: string; session: string; def: 
 
 export const STATES_DECISIONS: StatesDecision[] = [
   { key: "as-published", session: "session 8014",
-    text: "Every figure is EIA's or the Census Bureau's own as the files hold it. The page sums months into years and twelve-month windows, and computes only the shares, the revenue and the population shares it names. The ERW fills, scales and estimates nothing. EIA's monthly figures hold EIA's own estimates (Form EIA-861M's sales include its estimate for the utilities it does not survey each month: Texas's 2024 months sum to 2.07 percent more than the annual form's sales), and EIA revises its newest months.",
+    text: "Every figure is EIA's or the Census Bureau's own as the files hold it. The page sums months into years and twelve-month windows, and computes only the shares, the revenue and the population shares it names, each rounded once, as it is printed. The ERW fills, scales and estimates nothing. EIA's monthly figures hold EIA's own estimates (Form EIA-861M's sales include its estimate for the utilities it does not survey each month: Texas's 2024 months sum to 2.07 percent more than the annual form's sales), and EIA revises its newest months.",
     def: "The publishers' figures as published.",
     source: "site/data/states/, built by warehouse/derived/states_page.py from sixteen ERW tables (docs/methods/states_page.md)." },
   { key: "not-held", session: "session 8014",
@@ -21,7 +21,7 @@ export const STATES_DECISIONS: StatesDecision[] = [
     def: "Texas; no second place.",
     source: "The page's own choice, on the index's twelve-month generation." },
   { key: "twelve-months", session: "session 8014",
-    text: "The headline figures and the sector table are the newest twelve months the file holds, summed; a year is shown only when all twelve of its months are held.",
+    text: "The headline figures and the sector table are the newest twelve months the file holds, summed; what each sector bought and paid ends at the newest month with sales, so a price EIA has published for a later month is drawn on the price chart and is not in those twelve months; a year is shown only when all twelve of its months are held.",
     def: "The newest twelve months; whole years only.",
     source: "last12 and annual in each place's file." },
   { key: "revenue", session: "session 8014",
@@ -45,7 +45,7 @@ export const STATES_DECISIONS: StatesDecision[] = [
     def: "Nominal; cents a kWh.",
     source: "Form EIA-861M." },
   { key: "places", session: "session 8014",
-    text: "The fifty states, the District of Columbia and the United States as a whole. Puerto Rico has no file: of the tables the page reads, only the generation table and EIA-860M hold it. The United States' capacity, plants, planned and retiring generators are EIA-860M's whole, with Puerto Rico's 6,474 MW in them; its generation and sales are EIA's national totals, without Puerto Rico.",
+    text: "The fifty states, the District of Columbia and the United States as a whole. Puerto Rico has no file: of the tables the page reads, only the generation table and EIA-860M hold it. The United States' capacity, plants, planned and retiring generators are the fifty states' and the District's in EIA-860M, without Puerto Rico's 6,474 MW, as its generation and sales, EIA's national totals, are without Puerto Rico.",
     def: "52 places.",
     source: "site/data/states/index.json." },
 ];

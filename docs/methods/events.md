@@ -17,7 +17,7 @@ Built in session 36B for the Historical Event Analyzer (`/events`). One derived 
 - **Window:** 2021-02-07 to 2021-02-24, eighteen days: the week before the storm, the storm, and the week after.
 - **Baseline:** the same calendar days of 2019 and 2020. For the comparison variables, the baseline of a day is the mean of those two years' values for the same calendar day.
 - **The date the page cites:** EIA writes that "ERCOT began implementing rotating outages at midnight on February 15" (https://www.eia.gov/todayinenergy/detail.php?id=46836).
-- **The price sat at the ceiling (session 10225, 26 November 2026).** On 16, 17 and 18 February the hub's daily mean real-time price was 8,970.14, 9,002.04 and 8,989.10 USD/MWh against highest 15-minute prices of 9,000.85, 9,051.55 and 9,006.13: within 0.6 percent, so the price hardly moved for three days. A price at the market's ceiling (ERCOT's offer cap, whose document the warehouse does not hold) is set by the ceiling, not by bids, so the page's price figures and the event study's price estimate (+2,293.84 USD/MWh a day) measure the ceiling as much as the scarcity. The page says so in words (`docs/reviews/events-model-audit-2026-11-26.md`, finding 8); the count of intervals near the ceiling is the ruling alternative `wip/alt-events-4`.
+- **The price sat at the ceiling (session 10225, 26 November 2026).** On 16, 17 and 18 February the hub's daily mean real-time price was 8,970.14, 9,002.04 and 8,989.10 USD/MWh against highest 15-minute prices of 9,000.85, 9,051.55 and 9,006.13: within 0.6 percent, so the price hardly moved for three days. A price at the market's ceiling (the price cap of USD 9,000 per MWh) is set by the ceiling, not by bids, so the page's price figures and the event study's price estimate (+2,293.84 USD/MWh a day) measure the ceiling as much as the scarcity. The page says so in words (`docs/reviews/events-model-audit-2026-11-26.md`, finding 8); the count of intervals at the cap, with EIA's document, is on the page since chain 795 ("Uri's price at its cap", below).
 
 ## The second event: COVID-19, spring 2020 (`covid_2020`)
 
@@ -256,7 +256,9 @@ two equal values the earlier day is taken.
 | ERCOT 2023 | the highest hour on 2023-09-06; the window's highest hour; the highest 15-minute price | `eia930:ERCO`, `demand_max_mw`; `ercot:HB_HUBAVG`, `rt_max` | the named day; the highest |
 | Jan. 2025 and Jan. 2026 colds | PJM's highest hour, MISO's (2025) or ERCOT's (2026), PJM's peak against the baseline | `demand_max_mw`, `demand_max_pct_vs_baseline` | the highest |
 | June 2025 heat | PJM's highest hour; NYISO's and ISO-NE's peak against the baseline | `demand_max_mw`, `demand_max_pct_vs_baseline` | the highest |
-| Every event page | the event study block: the lead grid's pooled effect, its interval, its percent of the expected and the MWh a day expected; with temperature where a station is held, and the weather share under its condition; a row a grid (and the hub price where the page shows ERCOT's hub); each event day's effect | `demand_mwh` (`rt_mean` for the hub), daily rows | `event_study.md`, `dow_year_mean_v1` and `dow_year_temp_v1` |
+| Every event page | the event study block: the lead grid's pooled effect, its interval, its percent of the expected and the MWh a day expected; with temperature where a station is held, and the weather share under its conditions; a row a grid (and the hub price where the page shows ERCOT's hub); each event day's effect | `demand_mwh` (`rt_mean` for the hub), daily rows | `event_study.md`, `dow_year_mean_v1` and `dow_year_temp_v1` |
+
+**Uri's price at its cap (entry 122, decided by chain 795 on 29 November 2026).** `/events/uri-2021` says the hub average (`ercot:HB_HUBAVG`, `spp_rtm`) stood at or above USD 8,900 per MWh in 345 fifteen-minute intervals, 86.25 hours, of 15 to 19 February 2021 (UTC days: 15, 80, 94, 96 and 60), counted in `ercot_all_hub_prices_history`, which the site's database does not hold: the count stands in `URI_NEAR_CAP` (`site/lib/eventstudy.ts`) and `tests/test_c795_uri_cap.py` counts it again. Beside it stands EIA's own count: prices "at or near the $9,000/MWh ERCOT price cap for approximately 77 hours" (EIA, Today in Energy, 7 May 2021, https://www.eia.gov/todayinenergy/detail.php?id=47876), which is also the document for the cap. The two differ with the series and the line drawn. No figure that stood moves.
 
 ### Assumptions, with their defaults and sources
 
@@ -326,7 +328,7 @@ have no input, and every figure is fixed when the table is built or the page is 
 | 10 | `spec` | weekday and year effects, the event year the average baseline year | `dow_year_mean_v1` | `event_study.md` |
 | 11 | `inference` | 95 percent normal intervals, HC1 | z = 1.96 | `event_study.md`, "Inference" |
 | 12 | `temperature` | degree days at 65 F and their squares at the grid's airports | the stations listed in `event_study.md` | `event_study.md` |
-| 13 | `weather-share` | the share printed only when the two estimates share a sign and the second is no larger | under that condition | `event_study.md`, "What the pages say" |
+| 13 | `weather-share` | the share printed only when the two estimates share a sign, the second is no larger, and no event day was colder or hotter than every baseline day (the last decided by chain 795 on 29 November 2026) | under those conditions | `event_study.md`, "What the pages say" |
 | 14 | `after-order` | COVID-19: the deepest week from the week of 2020-03-22 | 2020-03-22 | Executive Order N-33-20 |
 | 15 | `weeks` | COVID-19: Sunday to Saturday weeks, all fourteen days complete | thirteen weeks | "Weeks" |
 
@@ -334,7 +336,7 @@ have no input, and every figure is fixed when the table is built or the page is 
 
 - **`replication/events/replicate.py`**, written from this note and `event_study.md` and the public table alone,
   standard library only. On the table retrieved 19 October 2026: every figure the ten pages print that is not held,
-  1,149 of 1,149 (1,100 numbers and the event study tables' day counts) inside half the page's last shown digit, each
+  1,145 of 1,145 (1,096 numbers and the event study tables' day counts) inside half the page's last shown digit, each
   pick the same row; the table's comparison rows recomputed from its level rows, 2,890 of 2,890; the 62 pooled
   estimates not held and their intervals against the builder's `event_study_estimates`, 186 of 186; fifteen sentences
   of the pages that state a fact of the rows, all true. The pages' figures come from the pages drawn with the site's

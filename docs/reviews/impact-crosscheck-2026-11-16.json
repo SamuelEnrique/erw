@@ -262,11 +262,11 @@
   {
    "document": "Nevada, application 26-0814G",
    "figure": "property tax paid after abatement, the first 20 operating years, USD",
-   "ours": 16238775.876082566,
+   "ours": 14756620.285273464,
    "theirs": 15034766,
-   "ours_over_theirs": 1.08,
+   "ours_over_theirs": 0.98,
    "quote": "Total Taxes Available to Local Governments after abatement: $ 15,034,766 (20 years)",
-   "why": "the tool counts the abatement's 20 years from the first construction year, so operating years 19 and 20 are taxed in full; the Department abates 20 fiscal years from 2028-29"
+   "why": "both count 20 years from the first operating year (the tool since chain 795, 29 November 2026; from the first construction year until then, USD 16.2 million); the rest is the depreciation, as in the line above"
   },
   {
    "document": "Nevada, application 26-0814G",

@@ -4,11 +4,11 @@
 "utility_large_load_rule_changes",
 "state_large_load_laws"
 ],
-"built":"2026-11-26T14:56:56Z",
+"built":"2026-11-28T18:18:28Z",
 "retrieved":{
-"utility_large_load_rules":"20261126T145654Z",
-"utility_large_load_rule_changes":"20261126T145654Z",
-"state_large_load_laws":"20261126T145654Z"
+"utility_large_load_rules":"20261128T132803Z",
+"utility_large_load_rule_changes":"20261128T132803Z",
+"state_large_load_laws":"20261128T132803Z"
 },
 "method":"docs/methods/large_load_research.md",
 "fields":[
@@ -6183,9 +6183,9 @@
 {
 "id":"c701_unreached-02",
 "utility":"Kansas Gas and Electric Company (Evergy Kansas South, Inc.)",
-"state":"",
-"region":"",
-"grid":"other"
+"state":"KS",
+"region":"SPP",
+"grid":"spp"
 }
 ],
 "changes":[

@@ -3,7 +3,8 @@ was worded for one copy of the queue. The list said "Agreement signed, built or 
 "Completed" is a signed agreement, built or not: true of gridstatus's word, which the connector kept until session 7022
 (landed 16 November 2026). From a pull after that, ERCOT is "completed" only with its day of approval to synchronize.
 The page's copy (queue of 2026-11-05) still carries gridstatus's word: 544 of ERCOT's 577 "completed" positions plan to
-operate after November 2026. The Queues tab's ERCOT "Operating" follows the queue as pulled. No figure moves.
+operate after November 2026. The Queues tab's ERCOT "Operating" followed the queue as pulled, and since chain 795 (29 November
+2026) is the day of approval to synchronize in every pull.
 
 1. Through the page's file and the connector: the copy's ERCOT words are the ones its vintage predicts, and the
    connector writes ERCOT's milestones. Passes on main.
@@ -47,8 +48,8 @@ class ErcotCompletedFollowsTheCopy(unittest.TestCase):
         self.assertIn("this copy of the queue predates the connector's reading of ERCOT's own milestones", page)
         self.assertIn("\\\"Completed\\\" is a position ERCOT approved to synchronize", page)
         q = src("site", "app", "map", "QueuesView.tsx")
-        self.assertIn("from a pull before 17 November 2026 it counts every position with a signed interconnection agreement, built or not; "
-                      "from later pulls, the positions ERCOT approved to synchronize.", q)
+        self.assertIn("is the positions ERCOT approved to synchronize, by the day its report gives; a position with a signed "
+                      "interconnection agreement and no such day is still waiting.", q)   # chain 795: in every pull
         self.assertIn("Session 10216 (the map audit, finding 1)", src("docs", "methods", "map.md"))
         for text in (lib, page, q):
             self.assertNotIn(chr(0x2014), text)

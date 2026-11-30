@@ -313,12 +313,14 @@
   "co": {
    "utility_pv": {
     "exempt_pct": 36.76,
+    "exempt_of": "state",
     "cite": "co_sutt_renewable",
     "tip": "Colorado exempts components used to produce electricity from a renewable source from the state's 2.9 percent sales and use tax, not from city or county taxes unless adopted locally (C.R.S. 39-26-724): the state's part of the rate, 36.76 percent of the tax. Energy storage is not exempt.",
     "quote": "the exemption does not apply to any city or county sales tax administered by the Department, unless the city or county has adopted the exemption by ordinance or resolution"
    },
    "land_based_wind": {
     "exempt_pct": 36.76,
+    "exempt_of": "state",
     "cite": "co_sutt_renewable",
     "tip": "Colorado exempts components used to produce electricity from a renewable source from the state's 2.9 percent sales and use tax, not from city or county taxes unless adopted locally (C.R.S. 39-26-724): the state's part of the rate, 36.76 percent of the tax. Energy storage is not exempt.",
     "quote": "the exemption does not apply to any city or county sales tax administered by the Department, unless the city or county has adopted the exemption by ordinance or resolution"
@@ -340,27 +342,27 @@
   },
   "ny": {
    "land_based_wind": {
-    "exempt_pct": 100,
+    "exempt_pct": 66.9358,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the tool holds the turbines and blades, (193,738,619 + 45,356,867) / 357,201,093 = 66.9 percent of JEDI's taxable purchases; towers are not counted, so the tax shown is an upper bound. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    },
    "utility_pv": {
-    "exempt_pct": 100,
+    "exempt_pct": 67.2132,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the tool holds the modules and inverters, (0.368421 + 0.063158) / 0.642105 = 67.2 percent of JEDI's taxable purchases, so the tax shown is an upper bound. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    },
    "natural_gas": {
-    "exempt_pct": 100,
+    "exempt_pct": 58.2524,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the tool holds JEDI's power generation equipment, 220,588,235 / 378,676,471 = 58.3 percent of its taxable purchases; plant equipment and general facilities are not counted, so the tax shown is an upper bound. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    },
    "geothermal": {
-    "exempt_pct": 100,
+    "exempt_pct": 0,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    }
   },
@@ -842,12 +844,14 @@
   "ca": {
    "utility_pv": {
     "exempt_pct": 29.3081,
+    "exempt_of": "state",
     "cite": "ca_reg_1525_4",
     "tip": "California exempts 3.9375 points of the state rate on property used primarily in generating electric power, through 30 June 2030 and up to USD 200 million of purchases a year a buyer (Revenue and Taxation Code 6377.1, Regulation 1525.4(a)(4)): 3.9375 / (7.25 + 1.78) = 43.6 percent of the tax, on the modules and inverters, (0.368421 + 0.063158) / 0.642105 = 67.2 percent: 29.3 percent; foundations and special purpose buildings qualify too, so the tax shown is an upper bound.",
     "quote": "(4) Qualified tangible personal property purchased for use by a qualified person to be used primarily in the generation or production, storage, or distribution of electric power."
    },
    "land_based_wind": {
     "exempt_pct": 29.1871,
+    "exempt_of": "state",
     "cite": "ca_reg_1525_4",
     "tip": "California exempts 3.9375 points of the state rate on property used primarily in generating electric power, through 30 June 2030 and up to USD 200 million of purchases a year a buyer (Revenue and Taxation Code 6377.1, Regulation 1525.4(a)(4)): 3.9375 / (7.25 + 1.78) = 43.6 percent of the tax; JEDI's taxable purchases are its balance of plant materials, turbines, blades and towers (their sum times its 6.35 percent equals its sales tax line), and the tool holds the turbines and blades, (193,738,619 + 45,356,867) / 357,201,093 = 66.9 percent of JEDI's taxable purchases, times 43.6 percent of the tax: 29.2 percent; towers, like a solar plant's mounting, are not counted, so the tax shown is an upper bound.",
     "quote": "(4) Qualified tangible personal property purchased for use by a qualified person to be used primarily in the generation or production, storage, or distribution of electric power.",
@@ -855,6 +859,7 @@
    },
    "natural_gas": {
     "exempt_pct": 25.4008,
+    "exempt_of": "state",
     "cite": "ca_reg_1525_4",
     "tip": "California exempts 3.9375 points of the state rate on property used primarily in generating electric power, through 30 June 2030 and up to USD 200 million of purchases a year a buyer (Revenue and Taxation Code 6377.1, Regulation 1525.4(a)(4)): 3.9375 / (7.25 + 1.78) = 43.6 percent of the tax; JEDI's taxable purchases are its facility and equipment and spare parts (their sum times its 4 percent equals its sales tax line), and the tool holds its power generation equipment, 220,588,235 / 378,676,471 = 58.3 percent of JEDI's taxable purchases, times 43.6 percent of the tax: 25.4 percent; plant equipment and general facilities are not counted, so the tax shown is an upper bound.",
     "quote": "(4) Qualified tangible personal property purchased for use by a qualified person to be used primarily in the generation or production, storage, or distribution of electric power.",
@@ -1029,6 +1034,7 @@
   "ms": {
    "land_based_wind": {
     "exempt_pct": 52.1455,
+    "exempt_of": "state",
     "cite": "ms_35_iv_7_03",
     "tip": "Mississippi taxes manufacturing machinery used directly in manufacturing at 1.5 percent rather than 7, and manufacturing includes the generation of electricity (Administrative Code Title 35, Part IV, 7.03.101 and 7.03.202); construction materials and the rest of a contract pay the contractor's tax: (7 - 1.5) / 7.06 = 77.9 percent of the tax on the machinery; the tool holds the turbines and blades, (193,738,619 + 45,356,867) / 357,201,093 = 66.9 percent of JEDI's taxable purchases: 52.1 percent, so the tax shown is an upper bound.",
     "machinery_cite": "nlr_jedi_wind_defaultdata",
@@ -1036,12 +1042,14 @@
    },
    "utility_pv": {
     "exempt_pct": 52.3615,
+    "exempt_of": "state",
     "cite": "ms_35_iv_7_03",
     "tip": "Mississippi taxes manufacturing machinery used directly in manufacturing at 1.5 percent rather than 7, and manufacturing includes the generation of electricity (Administrative Code Title 35, Part IV, 7.03.101 and 7.03.202); construction materials and the rest of a contract pay the contractor's tax: (7 - 1.5) / 7.06 = 77.9 percent of the tax on the machinery; the tool holds the modules and inverters, (0.368421 + 0.063158) / 0.642105 = 67.2 percent of JEDI's taxable purchases: 52.4 percent, so the tax shown is an upper bound.",
     "quote": "\"Manufacturing\" refines, improves, changes the condition of raw materials, or converts the form of the materials into new, different, or more useful property and includes the fabrication or production of special made-to-order articles and the generation of electricity."
    },
    "natural_gas": {
     "exempt_pct": 45.3808,
+    "exempt_of": "state",
     "cite": "ms_35_iv_7_03",
     "tip": "Mississippi taxes manufacturing machinery used directly in manufacturing at 1.5 percent rather than 7, and manufacturing includes the generation of electricity (Administrative Code Title 35, Part IV, 7.03.101 and 7.03.202); construction materials and the rest of a contract pay the contractor's tax: (7 - 1.5) / 7.06 = 77.9 percent of the tax on the machinery; the tool holds JEDI's power generation equipment, 220,588,235 / 378,676,471 = 58.3 percent of its taxable purchases: 45.4 percent, so the tax shown is an upper bound.",
     "machinery_cite": "nlr_jedi_ngas_projectdata",

@@ -339,6 +339,8 @@ def scan_table(path, whole, pub, pubs=(), ids=True):
                 x[2] = words
     for df in chunks(path):
         df = held_rows(df, whole, pubs)
+        if "entity" in df and len(df):   # EIA's own public figures (event_window_daily's demand of a held grid) are not held
+            df = df[~df["entity"].str.startswith("eia930:")]
         if not len(df):
             continue
         for c in ("event_id", "entity_id") if ids else ():

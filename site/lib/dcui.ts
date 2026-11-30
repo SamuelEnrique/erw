@@ -48,6 +48,9 @@ const range = (P: DcParams, k: keyof DcParams["announced"]["defaults"], d = 3) =
   return `the median of ${s.n} announced projects (${n(s.low!, d)} to ${n(s.high!, d)}${P.announced.computed ? `; computed ${P.announced.computed}` : ""})`;
 };
 
+/** decision 28: a picked project's own split, said in the hover of each share */
+const SPLIT_PICKED = " A picked announced project whose document states the split sets it instead.";
+
 export const DC_FIELDS: DcField[] = [
   { name: "dmw", input: "mw", label: "Size", unit: "MW", min: 1, max: 20000, whole: false, group: "project",
     source: (_s, P) => `The MW the reader's project states. Default: ${range(P, "mw_stated", 0)}, each in its document's own measure (IT capacity, critical IT, critical grid capacity, or the power required): a size, not a load. Announced projects are listed above.` },
@@ -60,11 +63,11 @@ export const DC_FIELDS: DcField[] = [
   { name: "dlife", input: "life", label: "Operation", unit: "years", min: 1, max: 60, whole: true, group: "project",
     source: (_s, P) => P.rules.life.words },
   { name: "bld", input: "bld", label: "Building and site", unit: "% of investment", min: 0, max: 100, whole: false, group: "spending",
-    source: (_s, P) => P.rules.split.words },
+    source: (_s, P) => `${P.rules.split.words}${SPLIT_PICKED}` },
   { name: "eq", input: "eq", label: "Equipment", unit: "% of investment", min: 0, max: 100, whole: false, group: "spending",
-    source: (_s, P) => `${P.rules.split.words} Servers, network, storage, power and cooling equipment: what a datacenter exemption covers.` },
+    source: (_s, P) => `${P.rules.split.words} Servers, network, storage, power and cooling equipment: what a datacenter exemption covers.${SPLIT_PICKED}` },
   { name: "land", input: "land", label: "Land", unit: "% of investment", min: 0, max: 100, whole: false, group: "spending",
-    source: (_s, P) => `${P.rules.split.words} Land bears no sales tax and is not in the property tax base here (land is not modeled for a plant either).` },
+    source: (_s, P) => `${P.rules.split.words} Land bears no sales tax and is not in the property tax base here (land is not modeled for a plant either).${SPLIT_PICKED}` },
   { name: "refresh", input: "refresh", label: "Equipment bought again every", unit: "years", min: 0, max: 30, whole: true, group: "spending",
     source: (_s, P) => `${P.rules.refresh.words} 0: bought once.` },
   { name: "perm", input: "perm", label: "Permanent jobs on site", unit: "jobs", min: 0, max: 50000, whole: false, group: "jobs",
@@ -72,7 +75,7 @@ export const DC_FIELDS: DcField[] = [
   { name: "cons", input: "cons", label: "Construction workers on site", unit: "each construction year", min: 0, max: 100000, whole: false, group: "jobs",
     source: (_s, P) => `Default: the investment times ${range(P, "construction_jobs_per_billion", 0)} construction jobs a USD billion, as announced: a headcount at peak where the document says so, held in every construction year, so an upper reading of the average year.` },
   { name: "opwage", input: "opwage", label: "Earnings per permanent job", unit: "USD a year, 2025", min: 0, max: 1000000, whole: true, group: "jobs",
-    source: (s, P) => `Census County Business Patterns ${P.wages.year}, NAICS 518210 in this state: annual payroll over employment, in 2025 dollars. 518210 is wider than datacenters (JLARC: 15 percent of Virginia's 518210 jobs were datacenter jobs in 2016).${dcWage(P, s, "operations") === null ? " No figure for this state: type one." : ""}` },
+    source: (s, P) => `Default: Census County Business Patterns ${P.wages.year}, NAICS 518210 in this state: annual payroll over employment, in 2025 dollars. 518210 is wider than datacenters (JLARC: 15 percent of Virginia's 518210 jobs were datacenter jobs in 2016).${dcWage(P, s, "operations") === null ? " No figure for this state: type one." : ""} A picked announced project whose document states an average annual wage sets it instead.` },
   { name: "conswage", input: "conswage", label: "Earnings per construction job", unit: "USD a year, 2025", min: 0, max: 1000000, whole: true, group: "jobs",
     source: (_s, P) => `Census County Business Patterns ${P.wages.year}, NAICS 2362 (nonresidential building construction) and 238 (specialty trade contractors) in this state together: annual payroll over employment, in 2025 dollars.` },
   { name: "dsales", input: "sales", label: "Sales tax rate", unit: "%", min: 0, max: 15, whole: false, group: "taxes",
@@ -140,11 +143,20 @@ export type DcProject = { id: string; name: string; state: string; where: string
   /** session 10821 (window F's I4): a figure the document states that the pick does not take, and why (the row's note) */
   skipped: string | null;
   /** session 10822: a campus's figures to date (Meta's info sheets), offered here and in no median */
-  toDate?: boolean };
+  toDate?: boolean;
+  /** decision 28: the annual wage the document states (USD a year, 2025), taken as the earnings per permanent job */
+  opwage: number | null;
+  /** decision 28: the split the document states (percent of its investment: building and site, equipment, land) */
+  split: { bld: number; eq: number; land: number } | null };
 type Fig = { value: number; measure?: string; year?: number } | null;
 export function dcProjects(rows: { id: string; name: string; state: string; county: string | null; place?: string; doc: { date: string; publisher: string; url: string };
   mw: Fig; investment: Fig; permanent_jobs: Fig; construction_jobs: Fig; investment_includes_generation?: boolean; investment_partial?: string;
+  wage?: Fig; construction_cost?: Fig; equipment_cost?: Fig;
   note?: string; to_date?: boolean }[], index: Record<string, number>): DcProject[] {
+  const to2025 = (f: Fig) => {  // a 2026 figure taken as 2025 dollars
+    const y = f?.year ?? 2025;
+    return index[String(y)] ? index["2025"] / index[String(y)] : 1;
+  };
   return rows.map((r) => {
     const notTaken: string[] = [];
     if (r.investment && (r.investment_includes_generation || r.investment_partial)) notTaken.push("its investment");
@@ -160,6 +172,13 @@ export function dcProjects(rows: { id: string; name: string; state: string; coun
       perm: r.permanent_jobs && !String(r.permanent_jobs.measure).includes("kind not stated") ? r.permanent_jobs.value : null,
       cons: r.construction_jobs?.value ?? null, consMeasure: r.construction_jobs?.measure ?? null,
       skipped, ...(r.to_date ? { toDate: true } : {}),
+      // decision 28: a stated annual wage, and a split stated as amounts of the whole investment (land the rest; each rounded down, so the three never pass 100)
+      opwage: r.wage ? Math.round(r.wage.value * to2025(r.wage)) : null,
+      split: r.investment && r.construction_cost && r.equipment_cost && !r.investment_includes_generation && !r.investment_partial
+        && r.construction_cost.value + r.equipment_cost.value <= r.investment.value
+        ? { bld: Math.floor((r.construction_cost.value / r.investment.value) * 1e6) / 1e4, eq: Math.floor((r.equipment_cost.value / r.investment.value) * 1e6) / 1e4,
+            land: Math.floor((1 - (r.construction_cost.value + r.equipment_cost.value) / r.investment.value) * 1e6) / 1e4 }
+        : null,
     };
   });
 }

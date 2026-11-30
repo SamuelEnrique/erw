@@ -277,7 +277,7 @@ export function NetworkMap({ nodes, flows, maxMw, colorOf, pick, neighbours, onP
       data-map-derived={derived ? "1" : "0"} data-map-zoom={t.k} data-map-source={held.file.provenance.source}>
       <div>
       {/* the map keeps its own proportions; a derived file's label stands under it, inside the frame, and covers no region */}
-      <div className="relative" style={style}>
+      <div className="relative mb-[60px] sm:mb-0" style={style}>
       {/* session 8609 (the accessibility read): a group, not an image. An image's children are hidden from assistive
           technology, and each region here is a button a keyboard reaches (Enter or Space opens its panel, focus shows its figures) */}
       <svg ref={svg} viewBox={`0 0 ${W} ${H}`} className="h-full w-full" role="group" preserveAspectRatio="xMidYMid meet" style={{ touchAction: t.k > MAP_ZOOM[0] ? "none" : "pan-y", cursor: t.k > MAP_ZOOM[0] ? "grab" : undefined }}
@@ -341,7 +341,7 @@ export function NetworkMap({ nodes, flows, maxMw, colorOf, pick, neighbours, onP
         ) : null}
         </g>
       </svg>
-      <div className="flex justify-end gap-1 p-2 text-sm sm:absolute sm:right-2 sm:top-2 sm:p-0" role="group" aria-label="Zoom the map" data-map-zoom-buttons="1">
+      <div className="absolute right-2 top-full mt-2 flex gap-1 text-sm sm:top-2 sm:mt-0" role="group" aria-label="Zoom the map" data-map-zoom-buttons="1">
         {/* session 8611 (docs/brand.md, section 3): 44 px on a phone, 32 px on a wider screen */}
         <button type="button" onClick={() => zoomBy(1.6)} disabled={t.k >= MAP_ZOOM[1]} className="h-11 w-11 border border-rule bg-panel text-ink disabled:text-muted sm:h-8 sm:w-8" aria-label="Zoom in" title="Zoom in" data-zoom="in">+</button>
         <button type="button" onClick={() => zoomBy(1 / 1.6)} disabled={t.k <= MAP_ZOOM[0]} className="h-11 w-11 border border-rule bg-panel text-ink disabled:text-muted sm:h-8 sm:w-8" aria-label="Zoom out" title="Zoom out" data-zoom="out">&minus;</button>

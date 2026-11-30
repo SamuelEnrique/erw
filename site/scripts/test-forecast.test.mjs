@@ -227,6 +227,8 @@ test("the run's Python script recomputes every total of the tool", async () => {
     [{ ...F.defaults(P, "land_based_wind", "il"), levy: 80 }, { ...F.defaults(P, "natural_gas", "wv") }],
     [{ ...F.defaults(P, "land_based_wind", "wv") }, { ...F.defaults(P, "utility_pv", "il"), levy: 75, life: 30 }],
     [{ ...F.defaults(P, "utility_pv", "ny"), own: 1.5, ownyears: 30 }, { ...F.defaults(P, "utility_pv", "dc"), own: 2, ownyears: 20 }],
+    // chain 795: no tax is held (Nevada, Texas: no income tax, no rate typed, no taxable share): the total is not held in the files too
+    [{ ...F.defaults(P, "geothermal", "nv") }, { ...F.defaults(P, "geothermal", "tx") }],
     // session 10822: coal, the fifth type (its rows for Wyoming and Texas in the fixture)
     [{ ...F.defaults(P, "coal", "wy"), own: 1.2, ownyears: 30 }, { ...F.defaults(P, "coal", "tx") }],
     [{ ...F.defaults(P, "biopower", "nd") }, { ...F.defaults(P, "biopower", "ga"), own: 1.2, ownyears: 30 }],
@@ -446,13 +448,13 @@ test("Wisconsin's payments to the municipality and county, USD 5,000 per MW a ye
   assert.equal(F.propertyTax(P, { ...F.defaults(P, "natural_gas", "wi"), mw: 500 }, 0).tax, null, "gas: no rule held");
 });
 
-test("Nevada's abatement: off by default; where approved 55 percent off the reader's own rate for 20 years from the first construction year", () => {
+test("Nevada's abatement: off by default; where approved 55 percent off the reader's own rate for 20 years from the first operating year (decided by chain 795 on 29 November 2026)", () => {
   const nv = { ...F.defaults(P, "utility_pv", "nv"), mw: 100, capex: 1500, start: 2027, build: 1, own: 1, ownyears: 30 };
   near(F.propertyTax(P, nv, 0).tax, 150e6 * 0.01, 1e-12, "off: the whole rate");
   const on = { ...nv, iaval: true };
   near(F.propertyTax(P, on, 0).tax, 150e6 * 0.45 * 0.01);
-  near(F.propertyTax(P, on, 18).tax, 150e6 * (1 - 18 / 30) * 0.45 * 0.01, 1e-12, "the 20th year from 2027");
-  near(F.propertyTax(P, on, 19).tax, 150e6 * (1 - 19 / 30) * 0.01, 1e-12, "after the 20 years");
+  near(F.propertyTax(P, on, 19).tax, 150e6 * (1 - 19 / 30) * 0.45 * 0.01, 1e-12, "the 20th operating year");
+  near(F.propertyTax(P, on, 20).tax, 150e6 * (1 - 20 / 30) * 0.01, 1e-12, "after the 20 years");
   assert.equal(F.propertyTax(P, { ...on, own: null }, 0).tax, null, "no rate, no figure");
 });
 
@@ -570,13 +572,31 @@ test("session 4296: each state's rule reproduces a hand-worked example from its 
   // sales: Colorado's state share, Washington's refund, New York, New Jersey, Maryland, Kentucky, Rhode Island
   assert.equal(F.defaults(P, "utility_pv", "co").exempt, Math.round(10000 * 0.029 / (0.029 + 0.0499)) / 100, "the state rate over state and local: 36.76");
   assert.equal(F.defaults(P, "land_based_wind", "wa").exempt, 50);
-  assert.equal(F.defaults(P, "natural_gas", "ny").exempt, 100);
+  assert.equal(F.defaults(P, "natural_gas", "ny").exempt, 58.2524);   // the machinery's share (decided by chain 795 on 29 November 2026; 100 until then)
   assert.equal(F.defaults(P, "utility_pv", "nj").exempt, 100);
   assert.equal(F.defaults(P, "utility_pv", "md").exempt, 100);
   assert.equal(F.defaults(P, "utility_pv", "ky").exempt, 67.2);
   assert.equal(F.defaults(P, "land_based_wind", "ri").exempt, 100);
   assert.equal(F.defaults(P, "utility_pv", "fl").exempt, 0);
   assert.equal(Object.keys(P.property.states).length, 51, "every state and DC");
+});
+
+test("chain 795: the sales and use tax in the state's part and the average local part, the total unmoved", () => {
+  const jr = (t, s) => ROWS.filter((r) => r.entity.includes(`:${t}:${s}:`));
+  const tx = F.defaults(P, "land_based_wind", "tx"), r = F.run(tx, jr("land_based_wind", "tx"), P);
+  near(r.sales.state, r.sums.sales * 6.25 / 8.2, 1e-9, "Texas: 6.25 points of 8.2");
+  near(r.sales.state + r.sales.local, r.sums.sales);
+  assert.equal(F.stat(r, "split:state"), r.sales.state); assert.equal(F.stat(r, "split:local"), r.sales.local);
+  const low = F.run({ ...tx, sales: 5 }, jr("land_based_wind", "tx"), P);
+  near(low.sales.local, 0, 1e-6, "a rate typed under the state's: all the state's");
+  // the exemption of a state that reaches its own rate only comes off its own part (Colorado, California, Mississippi)
+  const only = Object.entries(P.exemptions.states).flatMap(([s, v]) => Object.entries(v).filter(([, e]) => e.exempt_of === "state").map(([t]) => `${s}:${t}`)).sort();
+  assert.deepEqual(only, ["ca:land_based_wind", "ca:natural_gas", "ca:utility_pv", "co:land_based_wind", "co:utility_pv", "ms:land_based_wind", "ms:natural_gas", "ms:utility_pv"]);
+  const ca = F.defaults(P, "utility_pv", "ca"), c = F.run(ca, jr("utility_pv", "ca"), P);
+  const base = ca.capex * ca.mw * 1000 * ca.taxable / 100;
+  near(c.sales.local, base * 0.0178, 1e-3, "California: the local part is whole");
+  near(c.sales.state, base * (0.0725 - 0.0903 * ca.exempt / 100), 1e-3);
+  assert.equal(F.run(F.defaults(P, "geothermal", "tx"), jr("geothermal", "tx"), P).sales.state, null, "no taxable share: not held");
 });
 
 test("session 4299: the states' own 2026 income tax where they changed it after the table (Georgia, Utah, South Carolina, West Virginia)", () => {

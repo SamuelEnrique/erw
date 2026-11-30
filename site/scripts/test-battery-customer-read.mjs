@@ -43,10 +43,11 @@ const c1 = draw(T(P, ...rates("seattle-md-city-tou"), 55, 110, 4, 26, 86));
 ok(c1.includes("a 55 kW battery holding 110 kWh (2.0 hours) lowers the bill by $293 a month, $3,519 a year: $147 a month from a lower peak and $146 a month from moving energy.")
   && c1.includes("27.5 kW off a 247 kW peak; the demand charge was $1,324 a month."), "case 1, Seattle City Light, medium, City: 55 kW and 110 kWh, $3,519 a year");
 const c1b = draw(T(P, ...rates("seattle-md-city-tou"), 100, 400, 4, 26, 86));
-ok(c1b.includes("lowers the bill by $1,066 a month, $12,795 a year"), "case 1, the 100 kW and 400 kWh unit: $12,795 a year");
+// entry 27, decided by chain 795 on 29 November 2026: 85 percent of the 4 hour unit's power; the read's own figures, $12,795 a year and $21,733 a year, are at the whole of it
+ok(c1b.includes("lowers the bill by $986 a month, $11,830 a year"), "case 1, the 100 kW and 400 kWh unit: $11,830 a year");
 const c2 = draw(T(P, ...rates("seattle-md-downtown-tou"), 55, 110, 4, 26, 86));
 const c2b = draw(T(P, ...rates("seattle-md-downtown-tou"), 100, 400, 4, 26, 86));
-ok(c2.includes("$498 a month, $5,977 a year") && c2b.includes("$1,811 a month, $21,733 a year") && c2.includes("At $12.19 per kW that is $335 a month."), "case 2, the Downtown Network: $5,977 and $21,733 a year");
+ok(c2.includes("$498 a month, $5,977 a year") && c2b.includes("$1,628 a month, $19,539 a year") && c2.includes("At $12.19 per kW that is $335 a month."), "case 2, the Downtown Network: $5,977 and $19,539 a year");
 const srp = ["srp-e32-summer-peak", "srp-e32-summer", "srp-e32-winter"].map((id) => T(P, ...rates(id), 100, 400, 5, 22, 86));
 const srpDrawn = srp.map(draw), srpMonth = srp.map((t) => exact(t).monthSaved);
 const srpYear = 2 * srpMonth[0] + 4 * srpMonth[1] + 6 * srpMonth[2];
@@ -65,9 +66,9 @@ ok(c5[0].includes("$1,840 a month, $22,080 a year") && c5[0].includes("that is $
 const sceWinter = exact(T(P, 13.94, 0.0859, 0.0547, 55, 110, 2, 21, 86)).monthSaved, sceSummer = exact(sce(2)).monthSaved;
 ok(cents(4 * sceSummer + 8 * sceWinter) === 13905.69 && cents(12 * sceSummer) === 22080.22, "case 5, the year by the sheet's seasons (4 summer, 8 winter months) is $13,905.69 against twelve summer months, $22,080.22");
 // part A's ruling 6 (the demand saving is an upper bound): 85 percent of a 4 hour battery's power, in dollars a year
-const upper = (t) => cents(exact(t).demandSaved * 0.15 * 12);
+const upper = (t) => cents((Number(t.batteryKw) * Number(t.demandCharge) - exact(t).demandSaved) * 12);
 ok(upper(T(P, ...rates("seattle-md-city-tou"), 100, 400, 4, 26, 86)) === 964.8 && upper(T(P, ...rates("seattle-md-downtown-tou"), 100, 400, 4, 26, 86)) === 2194.2,
-  "part A, row 6, on the 4 hour unit: at NREL's 85 percent the year is $964.80 lower in the City and $2,194.20 lower Downtown");
+  "part A, row 6, on the 4 hour unit: at NREL's 85 percent, the page's since 29 November 2026, the year is $964.80 lower in the City and $2,194.20 lower Downtown");
 
 // the read's two smaller figures: the days left at the starting 21, and the mid-peak rate when the peak is outside 5 to 9 p.m.
 const yearOf = (...v) => exact(T(P, ...v)).yearSaved;
@@ -77,11 +78,12 @@ ok(Math.round(yearOf(...city, 55, 110, 4, 26, 86) - yearOf(city[0], mid, city[2]
   "row 6: discharged at the mid-peak rate the year is $522 lower for the small battery and $1,897 lower for the unit");
 ok(lib.usd(247 * 6.75) === "$1,667" && (247 - 5) * 6.75 === 1633.5, "row 5: the page's demand charge before, $1,667, against the plan's own (all kW over 5 kW), $1,633.50");
 const cent = draw(T(P, ...[city[0]], 4.9, 2.5, 55, 110, 4, 26, 86));
-ok(cent.includes("$5,847 a month, $70,169 a year"), "row 4 (a ruling, not changed): 4.9 and 2.5 typed for cents are taken as dollars, $70,169 a year");
+// entry 115 (decided by chain 795 on 29 November 2026): under the limit of USD 1 the two rates typed for cents are refused; under 5 they were read as dollars, $70,169 a year
+ok(!cent.includes("Saved a year") && cent.split("Not a number this page can use (0 to 1).").length === 3, "row 4: 4.9 and 2.5 typed for cents are refused, and no figure is shown");
 
 // 2. a rate typed in cents
 const asPrinted = draw(T(P, 30.14, 14.66, 5.82, 55, 110, 2, 21, 86));
-const said = "Not a number this page can use (0 to 5). The rate is typed in dollars: 12 cents is 0.12.";
+const said = "Not a number this page can use (0 to 1). The rate is typed in dollars: 12 cents is 0.12.";   // 0 to 5 until 29 November 2026 (entry 115)
 ok(asPrinted.split(said).length === 3 && asPrinted.includes("2 of 9 still needed.") && !asPrinted.includes("Saved a year"), "row 1: 14.66 and 5.82 (cents, as the sheet prints them) are each refused with the unit as well as the range, and no figure is shown");
 const kw = draw(T(0, 30.14, 0.1466, 0.0582, 55, 110, 2, 21, 86));
 ok(kw.includes("Not a number this page can use (more than 0, up to 1,000,000).") && !kw.includes("typed in dollars"), "a refused size is told its range alone, as it was");
