@@ -15,6 +15,7 @@ One address, one view. From the top:
 | The lead | What the tool is for, and a link to What a battery earns (`/cost-of-power/battery`), which is the other question: a battery selling to the grid |
 | The box "This page uses your own numbers, not ERW data" | The two promises: no ERW data, nothing typed sent or stored |
 | "Your numbers" | Nine fields (section 2) |
+| "Other seasons" | Up to two more seasons of the reader's plan, four fields each, all empty and none needed (section 2; decided by chain 795 on 29 November 2026) |
 | The result | Nothing until all nine fields hold a number: "Fill in every field to see what the battery saves. N of 9 still needed. No number is assumed for you." Then the summary sentence, three headline figures and "How the two numbers are made" (section 4) |
 | "What this assumes", "What it leaves out" | Two folds of words |
 | "Decisions on this page" | Session 7504: the ten choices of section 5, each with its default and its source on hover, tap or focus |
@@ -37,6 +38,7 @@ One address, one view. From the top:
 - **A typed value is a number or it is nothing.** Spaces at the ends and commas are taken out. What is left must be digits with at most one decimal point (`1,200`, `0.25`, `.5`, `5.`). A sign, an exponent, a letter, a value outside the field's limits, or a zero where the field refuses it: the field counts as not filled, and the line under it says so with its range. No number is guessed.
 - **The limits are not data.** They only keep a typing slip from giving a result: a rate typed in cents (25 for 0.25) is over 5 and is refused.
 - **Six fields start empty**: they are the reader's bill and the reader's battery. Three have a starting value the reader can change (section 5, rows 1, 5 and 6).
+- **Other seasons, if the plan has them.** Each of the two takes its months (1 to 11) and its demand charge, peak rate and off-peak rate, with the limits above. A season typed in part, or with a value that cannot be read, is said to be not whole and is not counted. Seasons that take twelve months or more are not counted either, and the page says so: no month would be left for the rates above.
 
 ## 3. The arithmetic
 
@@ -48,7 +50,8 @@ Write P for the peak (kW), D for the demand charge (USD per kW a month), p and q
 4. **One cycle, a day**: O kWh out in the peak-rate hours and O / r kWh in at the off-peak rate, where O is the smaller of E and P x H, the most a building that never draws over its peak can take in those hours (decided by chain 795 on 29 November 2026; until then O was E, whatever the building used). Its worth a day is O x p less (O / r) x q.
 5. **Moving energy pays** when that worth is above zero, which is when p is above q / r. Then the saving from energy, a month, is the day's worth times n, and the page shows O out and O / r in. When O is below E the page also says what the battery holds and what the building takes.
 6. **When it does not pay**, the battery is run only for the peak: (what comes off the peak) x H kWh out on each day it runs, that over r in. The saving from energy is then that out times p, less that in times q, times n: zero or a cost, shown with its minus sign. The page prints the peak rate at which moving energy would begin to pay, q / r.
-7. **Saved a month** is the demand saving plus the energy saving. **Saved a year** is twelve times the month, before rounding (so the year shown can differ by a few dollars from twelve times the month shown: USD 5,608 a month and USD 67,302 a year in the browser proof's case, where twelve times 5,608 is 67,296).
+7. **Saved a month** is the demand saving plus the energy saving. **Saved a year** is the sum over the plan's seasons (rule 8) when the reader types any; otherwise it is twelve times the month, before rounding (so the year shown can differ by a few dollars from twelve times the month shown: USD 5,608 a month and USD 67,302 a year in the browser proof's case, where twelve times 5,608 is 67,296).
+8. **The year by seasons**: the months left at the fields' own rates, each at rule 7's month, and each typed season's months at the month rules 1 to 7 give with that season's three rates and the same peak, battery, hours, days and round trip. "Saved a month" stays the month of the fields' rates.
 
 **Rounding, as printed.** Dollars to the whole dollar. The kW off the peak and the kW the energy allows to one decimal. The kWh a day to the whole kWh. The duration to one decimal. The rate at which moving energy would pay to three decimals. **A number the reader typed is printed back as typed** (section 9, fault row 1).
 
@@ -84,14 +87,14 @@ The page lists these 10 in its "Decisions on this page" block (`site/app/battery
 | The days a month the battery runs | 21 days, changed in the field | The calendar: 2026 has 261 weekdays, 21.75 a month, about 21 less a tariff's holidays. Salt River Project counts Monday to Friday; Seattle City Light Monday to Saturday, 25.6 a month in 2026 |
 | One cycle on each day it runs when moving energy pays, the battery's energy or the building's peak through the peak's hours, whichever is smaller | One cycle a day, capped at the peak kW times the peak hours (decided by chain 795 on 29 November 2026) | The cap needs no field the page does not ask for; it is an upper bound on what the building can take in those hours. A choice of session 88 without the cap. NREL calls a cycle every day a worst case for the energy used (section 7) |
 | Moving energy is counted only when it pays (p above q / r); when it does not, the battery cycles for the peak alone and the loss is a cost | Decided by the two rates | Arithmetic. Austin Energy's secondary voltage rates have one price for every hour |
-| The year is the month typed, twelve times | Twelve months alike | A choice of session 88. Section 6 measures it on a tariff with seasons |
+| The year is the month typed, twelve times, or the sum over the plan's seasons when the reader types up to two others (rule 8) | Twelve months alike until another season is typed (decided by chain 795 on 29 November 2026) | Twelve months alike is a choice of session 88. Section 6 measures it on a tariff with seasons |
 | The saving on the bill only: no price of the battery, upkeep, wear, taxes, riders, fixed charges, solar or program payment | Left out | A choice of session 88, on the page under "What it leaves out" |
 
 ## 6. What the choices do on real tariffs
 
 The replication's nine tariff cases (section 8) were typed from four utilities' published rates. What they show about the choices, each printed by `replicate.py`:
 
-- **The year.** Salt River Project's E-32 has three seasons. The same customer and battery (a 400 kW peak; 100 kW, 400 kWh) save USD 1,114.70 in a summer peak month, USD 743.05 in a summer month and USD 597.00 in a winter month. The year by the plan's own seasons (two, four and six months) is USD 8,783.57. A reader who types July's rates is shown twelve Julys, USD 13,376.42: 52.3 percent more. One who types a winter month is shown USD 7,163.97: 18.4 percent less (`--seasons`).
+- **The year.** Salt River Project's E-32 has three seasons. The same customer and battery (a 400 kW peak; 100 kW, 400 kWh) save USD 1,114.70 in a summer peak month, USD 743.05 in a summer month and USD 597.00 in a winter month. The year by the plan's own seasons (two, four and six months) is USD 8,783.57. A reader who types July's rates and no other season is shown twelve Julys, USD 13,376.42: 52.3 percent more. One who types a winter month alone is shown USD 7,163.97: 18.4 percent less (`--seasons`). With the plan's other two seasons typed beside any one of the three the page shows the plan's own year, USD 8,783.57 (`tests/test_alt_battery_customer_2.py`).
 - **The hours.** The same battery takes 100 kW off a 4 hour peak (Seattle) and 80 kW off a 5 hour peak (Salt River Project): its energy, not its power, sets it. For a reader who leaves the field as it opens, a 2 hour battery saves half as much as it did at 2 hours: Austin Energy's smaller case reads USD 4,326 a year at 4 hours and 8,931 at the 2 the case types, its larger 25,956 and 53,286; a 4 hour battery's year does not move (`tests/test_alt_battery_customer_1.py`).
 - **A second demand charge.** E-32 also charges USD 1.02 for each kW of the highest demand outside the on-peak hours, and Seattle City Light USD 0.31 for each off-peak kW above the peak-hours demand. The tool lowers neither, and it takes charging to set no new peak. A battery charging at 100 kW in hours that already hold the customer's highest off-peak demand would add up to USD 102 a month at Salt River Project. That figure is not in the tool.
 - **Two charges on one kW.** Austin Energy bills USD 10.32 and USD 5.03 on each billed kW; the case types USD 15.35.
@@ -157,7 +160,7 @@ As printed on 16 November 2026: `331 of 331 inside the tolerance, 12 cases; comp
 ## 10. What the tool does not hold
 
 - No tariff, no bill and no load: it cannot check that a typed rate is a real one, or that a peak lasts the hours typed.
-- No season, no ratchet, no second demand charge, no third energy rate, no block prices (section 6).
+- No ratchet, no second demand charge, no season but the two others a reader may type (the peak, the battery and the days are the same in each), no third energy rate, no block prices (section 6).
 - No cost of the battery, so no payback and no return.
 - No solar on the same meter, no export, no program payment.
 - No two cases side by side: a reader compares two batteries by typing each in turn.
