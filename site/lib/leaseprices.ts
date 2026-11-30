@@ -29,6 +29,12 @@ export async function monthMeans(entity: string, name: string, unit: string, per
   return out;
 }
 
+/** The gas prices of the Lease tab and the lease finder: the monthly means of Henry Hub, as prices per Mcf (chain 795: one
+ * name for what the three places asked for, word for word) */
+export async function gasMonthMeans(): Promise<Record<string, PricePoint>> {
+  return monthMeans("eia:henry_hub", "Henry Hub", "per MMBtu", ", applied per Mcf as if one Mcf held one MMBtu");
+}
+
 /** Session 7502 (chain 304): the first instant the calculator's default price asks the table from: the first day (UTC)
  * of the month three months before the month of `now`. A month boundary, so every month read is read whole. */
 export function latestMonthSince(now: number = Date.now()): string {

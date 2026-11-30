@@ -8,7 +8,7 @@ import { Cite } from "@/components/Cite";
 import { Section } from "@/components/Section";
 import rulesJson from "@/data/severance_rules.json";
 import { COLUMNS, type PriceBook } from "@/lib/lease";
-import { monthMeans } from "@/lib/leaseprices";
+import { gasMonthMeans, monthMeans } from "@/lib/leaseprices";
 import { leaseCsv, parseRrc, parseStatewideLease, type RrcLease } from "@/lib/rrclease";
 import type { Rules } from "@/lib/severance";
 import { internalOpen } from "@/lib/finder";
@@ -73,7 +73,7 @@ export default async function RealLease({ searchParams }: { searchParams: Promis
     const [wti, hh] = l
       ? await Promise.all([
         attempt(() => monthMeans("eia:wti_cushing", "WTI Cushing", "per barrel", "")),
-        attempt(() => monthMeans("eia:henry_hub", "Henry Hub", "per MMBtu", ", applied per Mcf as if one Mcf held one MMBtu")),
+        attempt(gasMonthMeans),
       ])
       : [null, null];
     const book: PriceBook = { oil: wti?.ok ? wti.data : {}, gas: hh?.ok ? hh.data : {} };
@@ -135,7 +135,7 @@ export default async function RealLease({ searchParams }: { searchParams: Promis
   const [wti, hh] = pick
     ? await Promise.all([
       attempt(() => monthMeans("eia:wti_cushing", "WTI Cushing", "per barrel", "")),
-      attempt(() => monthMeans("eia:henry_hub", "Henry Hub", "per MMBtu", ", applied per Mcf as if one Mcf held one MMBtu")),
+      attempt(gasMonthMeans),
     ])
     : [null, null];
   const prices: PriceBook = { oil: wti?.ok ? wti.data : {}, gas: hh?.ok ? hh.data : {} };
