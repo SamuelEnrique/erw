@@ -56,13 +56,13 @@ Net interstate trade (session 10223, the states audit, finding 1) is a line of E
 
 Generation agrees to the MWh in all five. Sales differ by up to 2.1 percent: Form EIA-861M's monthly figures hold EIA's estimates for the utilities it does not survey each month, which the annual Form EIA-861 behind the profile replaces with their reported sales. The page shows the monthly figures and says which form they come from.
 
-The replication also reads the page for four choices of place (Texas alone, California with West Virginia, Vermont with the United States, the District of Columbia with New York) and computes every marked figure again from the files: 1,196 of 1,196 reproduced on the local build of 20 November 2026.
+The replication also reads the page for four choices of place (Texas alone, California with West Virginia, Vermont with the United States, the District of Columbia with New York) and computes every marked figure again from the files: 1,196 of 1,196 reproduced on the local build of 20 November 2026 (the page and the replication then both read the files' rounded prices and shares; since chain 795 both compute them from the parts and round once).
 
 ### Decisions (session 8014)
 
 | Key | Decision | Default |
 |---|---|---|
-| `as-published` | The publishers' figures as the files hold them; only the sums, shares, revenue and population shares named above. The ERW fills nothing; EIA's monthly figures hold EIA's own estimates and its newest months are revised (session 10223, the states audit, finding 5) | as published |
+| `as-published` | The publishers' figures as the files hold them; only the sums, shares, revenue and population shares named above, each rounded once, as it is printed. The ERW fills nothing; EIA's monthly figures hold EIA's own estimates and its newest months are revised (session 10223, the states audit, finding 5) | as published |
 | `not-held` | A figure a source does not print is "not held" with the reason, never zero | "not held" |
 | `first-place` | The page opens on Texas, the largest generator of the fifty states, with no second place | Texas; no second place |
 | `twelve-months` | Headlines and the sector table are the newest twelve months; a year only when all twelve months are held | newest twelve months |
@@ -71,4 +71,4 @@ The replication also reads the page for four choices of place (Texas alone, Cali
 | `monthly` | Monthly, said once, with the link to the Grid tool | monthly |
 | `opening-views` | Yearly generation from 2001; monthly charts from 2015; share chart on natural gas; price chart on homes | as listed |
 | `nominal` | Nominal dollars; cents a kWh on the page | nominal |
-| `places` | The fifty states, DC and the United States; Puerto Rico has no file. The United States' plants are EIA-860M's whole, Puerto Rico's 6,474 MW in them; its generation and sales leave Puerto Rico out (session 10223, the states audit, finding 7) | 52 places |
+| `places` | The fifty states, DC and the United States; Puerto Rico has no file. The United States' plants are the fifty states' and DC's in EIA-860M, without Puerto Rico's 6,474 MW, as its generation and sales are (session 11407, the states audit's finding 7, decided by chain 795: until then EIA-860M's whole, Puerto Rico in it; the nation's capacity 1,423,491.7 MW became 1,417,017.4 on EIA-860M of 2026-09, -0.45 percent) | 52 places |
