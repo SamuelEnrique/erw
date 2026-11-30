@@ -146,7 +146,7 @@ const GROUP_LINES: Record<string, string> = {
   Grid: "The grid as it runs: one grid at a time, the network of balancing authorities and the power they trade, demand growth and curtailment.",
   Infrastructure: "What is built, where and by whom: the project map, the datacenter tracker, the battery fleet and the deals.",
   Analysis: "Research on demand, a warehouse you can ask, the events, policy and the Thesis Builder, every answer from the tables.",
-  Games: "The battery game and the EV game, the tour, a bill built line by line, and five problem sets for a class.",
+  Games: "The battery game and the EV game, the tour, a bill built line by line, and the problem sets for a class.",
 };
 const HOME_GROUPS = ["Economics", "Grid", "Infrastructure", "Analysis", "Games"];
 
