@@ -78,7 +78,7 @@ class TheBuilderScreensImpossibleHours(unittest.TestCase):
         self.assertEqual((top[0], top[i]), ("2020-05-26", 108513.0))
 
     def test_the_method_notes_say_so(self):
-        self.assertIn("8. **Impossible hours.**", src("docs", "methods", "grid_conditions.md"))
+        self.assertIn("9. **Impossible hours.**", src("docs", "methods", "grid_conditions.md"))
         self.assertIn("the grid conditions page files", src("docs", "methods", "impossible_hours.md"))
 
 
