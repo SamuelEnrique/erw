@@ -340,27 +340,27 @@
   },
   "ny": {
    "land_based_wind": {
-    "exempt_pct": 100,
+    "exempt_pct": 66.9358,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the tool holds the turbines and blades, (193,738,619 + 45,356,867) / 357,201,093 = 66.9 percent of JEDI's taxable purchases; towers are not counted, so the tax shown is an upper bound. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    },
    "utility_pv": {
-    "exempt_pct": 100,
+    "exempt_pct": 67.2132,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the tool holds the modules and inverters, (0.368421 + 0.063158) / 0.642105 = 67.2 percent of JEDI's taxable purchases, so the tax shown is an upper bound. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    },
    "natural_gas": {
-    "exempt_pct": 100,
+    "exempt_pct": 58.2524,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the tool holds JEDI's power generation equipment, 220,588,235 / 378,676,471 = 58.3 percent of its taxable purchases; plant equipment and general facilities are not counted, so the tax shown is an upper bound. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    },
    "geothermal": {
-    "exempt_pct": 100,
+    "exempt_pct": 0,
     "cite": "ny_tax_1115",
-    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)): 100 percent, an upper bound of the exemption, as materials that become real property are not machinery.",
+    "tip": "New York exempts machinery and equipment used directly and predominantly to produce electricity for sale (Tax Law 1115(a)(12)), as the other states' machinery exemptions do; the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share. Materials that become real property are not machinery and are taxed.",
     "quote": "parts with a useful life of one year or less ... tools or supplies used in connection with such machinery or equipment"
    }
   },
