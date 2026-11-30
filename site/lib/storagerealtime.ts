@@ -198,7 +198,7 @@ export function basisOf(rows: Row[]): Basis | null {
     spreadP10: get("spread_node_p10"), spreadP90: get("spread_node_p90"), aboveHub: get("nodes_spread_above_hub"), meanAbsDifference: get("mean_abs_difference_median") };
 }
 
-// Ruling alternative 4 (session 7705, branch wip/alt-battery-awards-4; not a default on main): an A and B of two
+// Session 7705, decided by chain 795 on 29 November 2026 (entry 108): an A and B of two
 // settlement points by name. Each point's own real-time spread over the days measured (the variable spread_node of
 // ercot_storage_node_basis, one row a point, entity "ercot:<point>") and its place among the points, widest first.
 export const POINT_VARIABLE = "spread_node";

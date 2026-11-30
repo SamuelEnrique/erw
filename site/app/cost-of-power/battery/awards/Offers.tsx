@@ -19,7 +19,7 @@ const one = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 1,
 const points = (v: number) => (v * 100).toFixed(1);
 
 export function OffersSection({ gap, gap4 = null, unread, loaded }: {
-  /** ruling alternative 1 (wip/alt-battery-awards-1, not a default on main): the same arithmetic on the 4-hour battery's model */
+  /** the same arithmetic on the 4-hour battery's model (decided by chain 795 on 29 November 2026, entry 85) */
   gap4?: Gap | null;
   /** the arithmetic's result; null when no month is held whole by all three tables */
   gap: Gap | null;
@@ -60,7 +60,7 @@ export function OffersSection({ gap, gap4 = null, unread, loaded }: {
       <div className="space-y-6" data-offers-gap="1" data-offers-months={g.months.join(",")}>
         <div className="max-w-3xl space-y-2 text-sm">
           <p>Over {months}, the model&apos;s 2-hour battery makes USD {usd(g.modelKw)} per kW on its day-ahead schedule and the fleet&apos;s day-ahead awards come to USD {usd(g.awardsKw)} per kW:
-            a gap of USD {usd(g.gapKw)}. The offers ERCOT discloses split it in three.{g4 ? <span data-offers-4h="1"> The same model's 4-hour battery makes USD {usd(g4.modelKw)} per kW: a gap of USD {usd(g4.gapKw)}, split the same way in the last two columns.</span> : null}</p>
+            a gap of USD {usd(g.gapKw)}. The offers ERCOT discloses split it in three.{g4 ? <span data-offers-4h="1"> The same model&apos;s 4-hour battery makes USD {usd(g4.modelKw)} per kW: a gap of USD {usd(g4.gapKw)}, split the same way in the last two columns.</span> : null}</p>
         </div>
         <ToolTable caption="The gap between the model's figure and the awards, in three parts" minWidth={520}
           head={["Of the gap", "USD per kW", "Share of the gap", ...(g4 ? ["4-hour battery, USD per kW", "Share of its gap"] : [])]}

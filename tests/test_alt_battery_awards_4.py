@@ -1,8 +1,8 @@
-"""Ruling alternative 4 of /cost-of-power/battery/awards (session 7705, 17 November 2026, branch wip/alt-battery-awards-4;
-not a default on main).
+"""Two settlement points by name on /cost-of-power/battery/awards (session 7705, 17 November 2026; entry 108, decided by
+chain 795 on 29 November 2026).
 
 Energy Research Warehouse (ERW). The question (docs/reviews/ruling-impact-battery-awards-2026-11-17.md, line 4): an A and
-B of two settlement points by name? On this branch the real-time section has a box "Two points side by side": two lists
+B of two settlement points by name? The real-time section has a box "Two points side by side": two lists
 of the storage settlement points and, for each point chosen (?a= and ?b= in the address), its own spread over the days
 measured and its place, widest first (site/lib/storagerealtime.ts pointsOf, pointNamed; the page reads the variable
 spread_node of ercot_storage_node_basis). No figure that stands moves; two cells are added. Pinned with the page's own

@@ -1,8 +1,8 @@
-"""Ruling alternative 1 of /cost-of-power/battery/awards (session 7705, 17 November 2026, branch wip/alt-battery-awards-1;
-not a default on main).
+"""The 4-hour battery beside the 2-hour on /cost-of-power/battery/awards (session 7705, 17 November 2026; entry 85,
+decided by chain 795 on 29 November 2026).
 
 Energy Research Warehouse (ERW). The question (docs/reviews/ruling-impact-battery-awards-2026-11-17.md, line 1): add a
-second column for a 4-hour battery beside the 2-hour, day-ahead model? On this branch "By month", "By year" and the gap in
+second column for a 4-hour battery beside the 2-hour, day-ahead model? It is added: "By month", "By year" and the gap in
 three parts carry the 4-hour model's figures beside the 2-hour's (site/lib/storageawards.ts MODEL_PREFIX_4H, monthsOf and
 gapOf with a prefix; the page reads the dayahead_4h rows of battery_stack_monthly). Pinned with the page's own library on
 the public tables (site/scripts/alt-battery-awards-figures.mjs), where they are on the machine (warehouse/output, or the

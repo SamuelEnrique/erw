@@ -22,7 +22,7 @@ const mwh = (v: number) => Math.round(v).toLocaleString("en-US");
 const notHeld = <span className="text-muted">not held</span>;
 
 export function RealTimeSection({ months, basis, unread, basisUnread, points = [], a, b, pointA = null, pointB = null, pointsUnread = null }: {
-  /** ruling alternative 4 (wip/alt-battery-awards-4, not a default on main): every point's own spread, the two names asked for and the two points found */
+  /** decided by chain 795 on 29 November 2026 (entry 108): every point's own spread, the two names asked for and the two points found */
   points?: Point[]; a?: string; b?: string; pointA?: Point | null; pointB?: Point | null; pointsUnread?: string | null;
   /** the months of the real-time table, oldest first; empty when it is not loaded */
   months: RtMonth[];
@@ -184,14 +184,14 @@ export function RealTimeSection({ months, basis, unread, basisUnread, points = [
                   : <>It is {nodeDays} days of one autumn. It says which way the stand-in errs and roughly by how much over those days;</>} it is not applied to any figure above, and nothing above is adjusted by it.
                 To value a disclosed day at its own node, the node prices have to be kept from the day they are posted, before the list drops them.</p>
               {/* session 7514 (the read of 16 November 2026, row 4): where the page stops for a reader with two nodes in hand, and where the site goes on */}
-              <p data-rt-nodes-further="1">No settlement point is named on this page: the figures above are the {whole(basis.nodes)} points&apos; median and middle eight tenths. Each point by ERCOT&apos;s name, with its day-ahead price against
+              <p data-rt-nodes-further="1">No settlement point is named in the figures above: they are the {whole(basis.nodes)} points&apos; median and middle eight tenths. Each point by ERCOT&apos;s name, with its day-ahead price against
                 the hub and its four-hour swing over twelve months, is a row of <Link href="/cost-of-power?view=allgrids&rows=nodes">the ERCOT node list on the All grids tab</Link>, which can be searched by name. The storage
                 points&apos; day-ahead spread against the hub, month by month, is on <Link href="/cost-of-power/battery">the battery page</Link> under &quot;At its own node&quot;. Each point&apos;s own real-time spread over
                 the{nodeDays ? ` ${nodeDays}` : ""} days measured here is a row of the table <code className="font-mono">{BASIS_TABLE}</code> (the variable spread_node), drawn by point in the box below.</p>
-              {/* ruling alternative 4 (wip/alt-battery-awards-4, not a default on main): two settlement points by name, side by side */}
+              {/* decided by chain 795 on 29 November 2026 (entry 108): two settlement points by name, side by side */}
               <div id="ab" className="border border-rule bg-paper px-3 py-3 text-sm" data-rt-ab="1">
                 <h4 className="mb-2 font-semibold">Two points side by side<Tip id="rt-ab-tip" label="the two points"><span data-rt-ab-tip="1">Each point&apos;s own spread over the{nodeDays ? ` ${nodeDays}` : ""} whole days measured:
-                  its four dearest hours a day of real-time prices less its four cheapest, averaged, and its place among the {points.length} points with a spread, widest first. Default on the site: no point named.
+                  its four dearest hours a day of real-time prices less its four cheapest, averaged, and its place among the {points.length} points with a spread, widest first. No point is named until a reader chooses one.
                   Source: {BASIS_TABLE}, the variable spread_node, from ERCOT&apos;s real-time settlement point prices.</span></Tip></h4>
                 {pointsUnread !== null ? <p role="status">The points could not be read, so none is shown: {pointsUnread}</p> : (
                   <form method="get" action="/cost-of-power/battery/awards#ab" className="mb-3 grid gap-2 sm:grid-cols-[1fr_1fr_auto]">

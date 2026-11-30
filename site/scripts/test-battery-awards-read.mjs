@@ -30,7 +30,7 @@ const { html, asked } = await drawPage(rowsOf);
 const text = pageText(html);
 const lines = text.split("\n");
 
-// ruling alternative 4 (wip/alt-battery-awards-4): an eighth read, every point's spread, which the committed rows do not hold (0 rows: the box says no point is chosen)
+// entry 108 (decided by chain 795 on 29 November 2026): an eighth read, every point's spread, which the committed rows do not hold (0 rows: the box says no point is chosen)
 const pointsRead = asked.filter((a) => a.startsWith("ercot_storage_node_basis :"));
 ok(asked.length === 8 && pointsRead.length === 1 && asked.filter((a) => !pointsRead.includes(a)).every((a) => !a.endsWith(": 0 rows") && !a.endsWith("not answered")), `the page makes its eight reads and each of the seven is answered from the committed rows (${asked.length})`);
 ok(text.includes("In July 2026, ERCOT's disclosure lists 332 storage resources with 21,365 MW between them; their day-ahead awards came to USD 0.68 per kW for the month, 0.53 from energy net of charging and 0.15 from ancillary services."),
@@ -66,8 +66,8 @@ ok((html.match(/<abbr title="ERCOT Contingency Reserve Service">ECRS<\/abbr>/g) 
 
 // ---- row 4 (case 3): where the page stops for a reader with two nodes in hand, and where the site goes on
 const further = ent((html.match(/<p data-rt-nodes-further="1">([\s\S]*?)<\/p>/) ?? ["", ""])[1]);
-ok(further.includes("No settlement point is named on this page") && further.includes("the 293 points") && further.includes("21 days measured here") && further.includes("ercot_storage_node_basis"),
-  "row 4: the node part says it names no point, and names the table that holds each point's own 21 days");
+ok(further.includes("No settlement point is named in the figures above") && further.includes("drawn by point in the box below") && further.includes("the 293 points") && further.includes("21 days measured here") && further.includes("ercot_storage_node_basis"),
+  "row 4: the node part says its figures name no point, and names the table that holds each point's own 21 days and the box that draws them");
 ok(further.includes('href="/cost-of-power?view=allgrids&rows=nodes"') && further.includes('href="/cost-of-power/battery"'), "row 4: it links the ERCOT node list of the All grids tab and the battery page");
 const nodes = JSON.parse(file("data", "siting", "nodes.json"));
 const names = JSON.stringify(nodes);

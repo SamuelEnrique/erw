@@ -1,9 +1,9 @@
-// Energy Research Warehouse (ERW) site, ruling alternatives of /cost-of-power/battery/awards (session 7705, 17 November
-// 2026; wip/alt-battery-awards-* branches, not a default on main). The page's own library run on the public tables as the
-// warehouse writes them, so that the figures under the other choice are pinned with the site's code. On
-// wip/alt-battery-awards-4: every storage settlement point's own spread (ercot_storage_node_basis, spread_node), and the
+// Energy Research Warehouse (ERW) site, /cost-of-power/battery/awards (session 7705, 17 November 2026; on the page by
+// chain 795's decision of 29 November 2026, entry 108). The page's own library run on the public tables as the
+// warehouse writes them, so that the figures are pinned with the site's code:
+// every storage settlement point's own spread (ercot_storage_node_basis, spread_node), and the
 // real-time section drawn with two points by name side by side.
-//   node --import ./scripts/tsx-register.mjs scripts/alt-battery-awards-figures.mjs <tables dir> <point A> <point B>
+//   node --import ./scripts/tsx-register.mjs scripts/alt-battery-awards-figures-4.mjs <tables dir> <point A> <point B>
 import fs from "node:fs";
 import path from "node:path";
 import { createElement } from "react";

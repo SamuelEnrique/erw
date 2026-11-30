@@ -22,8 +22,9 @@ This note carries no tables line of its own: each table's note above stays the o
 ## 1. What the tool is, and what it is not
 
 It sets what ERCOT's storage fleet was really awarded (day-ahead energy and ancillary services, then real-time
-dispatch) beside what the ERW's battery model takes from the same markets. It is one page with no input: a reader
-chooses nothing, and every figure is computed from the five tables each time the page is drawn.
+dispatch) beside what the ERW's battery model takes from the same markets. It is one page with one input: in the
+real-time section a reader may name two storage settlement points (section 4). Every other figure takes no input and is
+computed from the five tables each time the page is drawn.
 
 It is not what any battery earned. The first part is day-ahead awards only, a floor on market revenue. The last part
 adds real-time energy at the hub average's price, a stand-in for each battery's own node. Contracts, real-time
@@ -32,7 +33,9 @@ ancillary money, the settlement statement's charges and the meter are in no figu
 ## 2. The head of the page: the awards by month and by year
 
 All from `ercot_storage_dam_awards_monthly`, entity `ercot:esr_fleet`, and from `battery_stack_monthly`, entity
-`ercot:HB_HUBAVG`, the variables that begin `dayahead_2h_` (one 2-hour battery on the day-ahead schedule).
+`ercot:HB_HUBAVG`, the variables that begin `dayahead_2h_` (one 2-hour battery on the day-ahead schedule) and, since
+chain 795's decision of 29 November 2026 (entry 85), those that begin `dayahead_4h_` (one 4-hour battery, the same
+schedule).
 
 - **A month** is the first seven characters of `ts_utc` (the Central month). It is shown when the table holds its
   `days_held`, `days_in_month`, `revenue_energy_usd_per_mw`, `revenue_ancillary_usd_per_mw` and
@@ -45,10 +48,13 @@ All from `ercot_storage_dam_awards_monthly`, entity `ercot:esr_fleet`, and from 
 - **By month:** days held of the month's days, `resources`, `mw` (whole numbers), energy, ancillary and total per kW,
   and the model's `dayahead_2h_revenue_total_usd_per_mw` over 1,000 for the same month. The model's month is whole when
   `dayahead_2h_days_held = dayahead_2h_days_in_month`. Beside a partial month the model's figure is its whole month
-  and is labeled so.
+  and is labeled so. The last column is the same for the 4-hour battery (`dayahead_4h_revenue_total_usd_per_mw` over 1,000),
+  by the same rules; a month the table does not hold for it reads "not held".
 - **By year:** the sum of the year's months per kW (every month held, partial ones with the days they hold); the
   months held whole; the awards over those months; the model over the same months, shown only when the model holds
-  every one of them whole; and the awards as a share of the model, a whole percent.
+  every one of them whole; and the awards as a share of the model, a whole percent. The last two columns are the same
+  two for the 4-hour battery. The seven whole months of 2026 (January to July), in USD per kW: 30.14 for the 2-hour
+  model, which the awards of 6.53 are 22 percent of, and 42.60 for the 4-hour, 15 percent.
 - **"Why the two differ":** the share of resource-hours that hold a day-ahead energy award is
   `sum(resource_hours_energy_award) / sum(resource_hours)` over every month held, with one decimal; and for the
   newest whole month, `resources_with_award` of `resources`.
@@ -71,6 +77,10 @@ applies them:
   `Pm = sum(model energy revenue per MW) / sum(dayahead_2h_discharged_mwh_per_mw)` and
   `Pa = sum(awards energy revenue per MW) / S`.
 - **Offered and not awarded** = the gap less the other two. Each part's share of the gap is a whole percent.
+- **The same for the 4-hour battery** (the sentence's end and the last two columns of the three-part table; decided by
+  chain 795 on 29 November 2026, entry 85): the same arithmetic on the `dayahead_4h_` variables, drawn only when it
+  covers the same months. January to July 2026, USD per kW: gap 36.07 against 23.61; never offered 13.72 against 9.70;
+  offered and not awarded 23.14 against 14.53; price -0.78 against -0.62. The ancillary table keeps the 2-hour model.
 - **Energy:** the share of limit-hours whose curve offers to sell (`limit_mwh_energy_offer / limit_mwh`); MWh per MW
   per day offered at any price, at each price band, at the hour's own price, and sold: each the sum over the months
   of the month's MWh over the month's `mw`, over the sum of `days_held`; a band's share is its MWh over
@@ -99,6 +109,14 @@ As the page applies them, from `ercot_storage_rt_monthly` (`ercot:esr_fleet`):
   `spread_node_median`, `spread_node_p10`, `spread_node_p90`, `nodes_spread_above_hub` of `nodes_with_spread`, and
   `mean_abs_difference_median`. Since session 7505 the words follow `whole_days`: seven or fewer is "one real week",
   more is said as its days (the table held 21 whole days from 28 September 2026 while the page still said one week).
+- **Two points side by side** (decided by chain 795 on 29 November 2026, entry 108): two lists of the storage
+  settlement points and, for each point a reader names (`?a=` and `?b=` in the address, by ERCOT's name, in any case),
+  its own `spread_node` (entity `ercot:<point>`), USD per MWh with two decimals, and its place among the points with a
+  spread, widest first, ties by name, beside `spread_hub`. A name the list does not hold is said so and draws no
+  figure. None is named until a reader chooses. Week of 28 September 2026: 293 points, `KNAPP_RN` the widest at 354.96,
+  the narrowest 47.60, the median 68.22; `AMAD_ESS_RN` 54.48, 259th. One place's spread over a few weeks is not a
+  forecast of it, and no other figure of the page reads it.
+- **No 4-hour column here:** the model beside the real-time side is the 2-hour battery alone.
 
 ## 5. Replication and cross-check
 
@@ -155,7 +173,8 @@ battery tool's cross-check and were not read again.
 
 ## 6. The decisions on the page
 
-The page has no input, so no choice is editable. Each choice below is fixed, moves a figure, and is drawn at the foot
+The page's one input (two points by name, section 4) moves none of its other figures, and no choice below is editable.
+Each is fixed, moves a figure, and is drawn at the foot
 of the page with its default and its source on hover (`site/app/cost-of-power/battery/awards/Decisions.tsx`;
 `site/scripts/test-battery-awards-render.mjs` holds this table and that list to the same keys in the same order).
 
@@ -167,7 +186,7 @@ of the page with its default and its source on hover (`site/app/cost-of-power/ba
 | 4 | `ancillary-price` | An ancillary award at the service's day-ahead clearing price; Responsive Reserve's three kinds at one price | the day-ahead clearing price | ERCOT Nodal Protocols 4.6.4.1 |
 | 5 | `month` | The Central month; nothing filled; a partial month never scaled | no filling, no scaling | ERCOT's Delivery Date |
 | 6 | `year` | A year is the sum of its months per kW, each over its own MW | the months added up | `ercot_storage_dam_awards.md`, "Rules" |
-| 7 | `model` | The model beside the awards: one 2-hour battery, the day-ahead schedule, the hub average; whole months of both only | 2 hours, day-ahead, `HB_HUBAVG` | `battery_stack.md`; the market monitor's 17,000 MW and 31,500 MWh (1.85 hours); the EIA's 1.55 hours (December 2025) and 1.65 (July 2026), `storage_buildout_monthly` (ruling alternative 3, branch wip/alt-battery-awards-3) |
+| 7 | `model` | The model beside the awards: one 2-hour battery, and one 4-hour battery beside it, the day-ahead schedule, the hub average; whole months of both only | 2 hours and 4 hours, day-ahead, `HB_HUBAVG` (decided by chain 795 on 29 November 2026) | `battery_stack.md`; the market monitor's 17,000 MW and 31,500 MWh (the report of section 5, page ii) and its own 1.83 hours (pages 13 and 21, as `shoulder.md` quotes it); the EIA's 1.55 hours (December 2025, 0.28 under it) and 1.65 (July 2026, 0.18 under it), `storage_buildout_monthly` |
 | 8 | `never-offered` | "Never offered" is the model's figure times the share of limit-hours with no day-ahead offer: an allocation | the model's average | `ercot_storage_dam_offers.md` |
 | 9 | `price-part` | "Price" is energy only; "offered and not awarded" is the remainder | energy only | `ercot_storage_dam_offers.md` |
 | 10 | `offers-counted` | An offer counts at any price, as power; a block priced for several services counts under each | as printed, not capped | ERCOT's two offer files |
@@ -175,7 +194,7 @@ of the page with its default and its source on hover (`site/app/cost-of-power/ba
 | 12 | `deviation` | Real time values the deviation from the day-ahead position: output less a quarter of the hour's award | output less position | ERCOT Nodal Protocols 6.6.3.1; `60d_ESR_Data_in_SCED` |
 | 13 | `telemetry` | Real-time energy is telemetry between dispatch runs, not the meter | telemetry | `ercot_storage_realtime.md` |
 | 14 | `rt-ancillary` | Real-time ancillary awards are quantities, not valued; the statement's charges are left out | no dollar figure | ERCOT Nodal Protocols 6.7.2.1 to 6.7.2.6, 6.6.5.5 |
-| 15 | `node-days` | The nodes' distance from the hub is measured on the days of node prices held and applied to nothing | 16 intervals each side, whole days | NP6-905-CD, `ercot_storage_node_basis` |
+| 15 | `node-days` | The nodes' distance from the hub is measured on the days of node prices held and applied to nothing; a reader may name two points | 16 intervals each side, whole days; no point named until a reader chooses (decided by chain 795 on 29 November 2026) | NP6-905-CD, `ercot_storage_node_basis` |
 
 ## 7. What the tool does not hold
 
@@ -238,6 +257,9 @@ added to the page; none changes a figure it had.
   decimals). The difference is the awards table's `mw` of the month less the EIA's MW, as an absolute whole number of
   MW with "more" or "less". The percent is `mw` over the EIA's MW, less one, times 100, absolute, whole. No figure is
   drawn when the EIA's row for the month is missing or its MW is not above zero.
+- **The 4-hour columns and the two points by name** (sections 2 to 4; decided by chain 795 on 29 November 2026) are not
+  among the 373: the public rows beside the replication do not hold their rows. They are pinned with the page's own library on
+  the public tables, where those are on the machine (`tests/test_alt_battery_awards_1.py` and `_4.py`).
 - **The MWh sentence and the node paragraph** draw no figure of their own (the node paragraph repeats `nodes` and
   `whole_days`, section 4).
 

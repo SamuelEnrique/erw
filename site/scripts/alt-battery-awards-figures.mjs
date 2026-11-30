@@ -1,7 +1,7 @@
-// Energy Research Warehouse (ERW) site, ruling alternatives of /cost-of-power/battery/awards (session 7705, 17 November
-// 2026; wip/alt-battery-awards-* branches, not a default on main). The page's own library (lib/storageawards.ts) run on
-// the public tables as the warehouse writes them, cut as the page's reads cut them, so that the figures under the other
-// choice are pinned with the site's code. On wip/alt-battery-awards-1: the 2-hour and the 4-hour model beside the awards,
+// Energy Research Warehouse (ERW) site, /cost-of-power/battery/awards (session 7705, 17 November 2026; on the page by
+// chain 795's decision of 29 November 2026, entry 85). The page's own library (lib/storageawards.ts) run on
+// the public tables as the warehouse writes them, cut as the page's reads cut them, so that the figures are
+// pinned with the site's code: the 2-hour and the 4-hour model beside the awards,
 // by month and by year, and the gap in three parts under each; the offers section drawn with both.
 //   node --import ./scripts/tsx-register.mjs scripts/alt-battery-awards-figures.mjs <tables dir>
 import fs from "node:fs";

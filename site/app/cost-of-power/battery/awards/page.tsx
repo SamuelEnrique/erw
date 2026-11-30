@@ -41,7 +41,7 @@ async function fleetRows(): Promise<Row[]> {
 }
 async function modelRows(): Promise<Row[]> {
   return rest<Row>("series", { select: "variable,ts_utc,value", table_name: `eq.${MODEL_TABLE}`, entity: `eq.${MODEL_ENTITY}`,
-    variable: `in.(${[...MODEL_VARIABLES, ...MODEL_VARIABLES_4H].join(",")})`, order: "variable,ts_utc" }, HOURLY);   // 4H: wip/alt-battery-awards-1
+    variable: `in.(${[...MODEL_VARIABLES, ...MODEL_VARIABLES_4H].join(",")})`, order: "variable,ts_utc" }, HOURLY);   // 4H: the 4-hour battery's column (entry 85)
 }
 async function offerRows(): Promise<Row[]> {
   return rest<Row>("series", { select: "variable,ts_utc,value", table_name: `eq.${OFFERS_TABLE}`, entity: `eq.${ENTITY}`,
@@ -65,7 +65,7 @@ async function inventoryRows(): Promise<Row[]> {
 /** The model's rows the offers section sets beside the offers: from the offers table's first month on. */
 async function modelGapRows(from: string): Promise<Row[]> {
   return rest<Row>("series", { select: "variable,ts_utc,value", table_name: `eq.${MODEL_TABLE}`, entity: `eq.${MODEL_ENTITY}`,
-    variable: `in.(${[...MODEL_GAP_VARIABLES, ...MODEL_GAP_VARIABLES_4H].join(",")})`, ts_utc: `gte.${from}`, order: "variable,ts_utc" }, HOURLY);   // 4H: wip/alt-battery-awards-1
+    variable: `in.(${[...MODEL_GAP_VARIABLES, ...MODEL_GAP_VARIABLES_4H].join(",")})`, ts_utc: `gte.${from}`, order: "variable,ts_utc" }, HOURLY);   // 4H: the 4-hour battery's column (entry 85)
 }
 
 /** Day-ahead awards by month, USD per kW, stacked: energy net of charging, then ancillary services. A month whose days
@@ -120,13 +120,13 @@ function MonthBars({ ms }: { ms: Month[] }) {
 
 const notHeld = <span className="text-muted">not held</span>;
 
-/** Ruling alternative 4 (wip/alt-battery-awards-4, not a default on main): each storage point's own spread, for an A and B. */
+/** Decided by chain 795 on 29 November 2026 (entry 108): each storage point's own spread, for an A and B. */
 async function pointRows(): Promise<PointRow[]> {
   return rest<PointRow>("series", { select: "entity,ts_utc,value", table_name: `eq.${BASIS_TABLE}`, variable: `eq.${POINT_VARIABLE}`, order: "entity" }, HOURLY);
 }
 
 export default async function Awards({ searchParams }: { searchParams?: Promise<Record<string, string | undefined>> } = {}) {
-  const q = (await searchParams) ?? {};   // a and b: wip/alt-battery-awards-4
+  const q = (await searchParams) ?? {};   // a and b: the two points a reader names (entry 108)
   const readPoints = await attempt(pointRows);
   const points = readPoints.ok ? pointsOf(readPoints.data) : [];
   const [read, readModel, readOffers, readRt, readBasis, readInventory] = await Promise.all([attempt(fleetRows), attempt(modelRows), attempt(offerRows), attempt(realTimeRows), attempt(basisRows), attempt(inventoryRows)]);
@@ -135,7 +135,7 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
   const firstOffer = offers.reduce((a, r) => (a === "" || r.ts_utc < a ? r.ts_utc : a), "");
   const readGapModel = firstOffer ? await attempt(() => modelGapRows(firstOffer)) : null;
   const gap = read.ok && readOffers.ok && readGapModel?.ok ? gapOf(read.data, offers, readGapModel.data) : null;
-  // ruling alternative 1 (wip/alt-battery-awards-1, not a default on main): the same model for a 4-hour battery, beside the 2-hour
+  // decided by chain 795 on 29 November 2026 (entry 85): the same model for a 4-hour battery, beside the 2-hour
   const gap4 = read.ok && readOffers.ok && readGapModel?.ok ? gapOf(read.data, offers, readGapModel.data, MODEL_PREFIX_4H) : null;
   const offersUnread = !readOffers.ok ? readOffers.reason : readGapModel && !readGapModel.ok ? `the model's rows for the same months: ${readGapModel.reason}` : null;
   const ms = monthsOf(read.ok ? read.data : [], readModel.ok ? readModel.data : []);
@@ -201,14 +201,14 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
                 <MonthBars ms={ms} />
               </ChartFrame>
 
-              <ToolSection title="By month" note={<>The last column is the model&apos;s, not ERCOT&apos;s: the battery page&apos;s day-ahead schedule for one 2-hour battery at the hub average, for the whole month.
-                Beside a partial month it covers more days than the awards do, and the two are not to be compared.{readModel.ok ? "" : ` The model's table could not be read: ${readModel.reason}`}</>}>
+              <ToolSection title="By month" note={<>The last two columns are the model&apos;s, not ERCOT&apos;s: the battery page&apos;s day-ahead schedule for one 2-hour battery, and for one 4-hour battery, at the hub average, for the whole month.
+                Beside a partial month they cover more days than the awards do, and the two are not to be compared.{readModel.ok ? "" : ` The model's table could not be read: ${readModel.reason}`}</>}>
                 <ToolTable caption="Day-ahead awards by month" minWidth={880}
                   head={["Month", "Days held", "Resources", "MW", "Energy, USD per kW", "Ancillary services, USD per kW", "Total awarded, USD per kW",
                     <>The model&apos;s<span className="mt-0.5 block text-xs opacity-80">2-hour battery, day-ahead schedule, USD per kW</span></>,
                     <span key="h4">The model&apos;s, 4-hour<Tip id="awards-model-4h-month" label="the 4-hour battery's column"><span data-awards-4h-head="1">The same model for a 4-hour battery, beside the 2-hour: the
-                    battery page&apos;s day-ahead schedule at the hub average, for the whole month. ERCOT&apos;s fleet holds about 1.9 hours of energy per MW of power (Potomac Economics, 2025 State of the Market Report, June 2026).
-                    Default on the site: the 2-hour battery only. Source: battery_stack_monthly, dayahead_4h rows.</span></Tip></span>]}
+                    battery page&apos;s day-ahead schedule at the hub average, for the whole month. A 4-hour battery holds about twice the energy per MW of ERCOT&apos;s fleet: 1.83 hours at the end of 2025
+                    (Potomac Economics, 2025 State of the Market Report, June 2026, pages 13 and 21). Source: battery_stack_monthly, dayahead_4h rows.</span></Tip></span>]}
                   rows={[...ms].reverse().map((r) => ({
                     key: r.m, muted: !r.complete,
                     cells: [
@@ -228,14 +228,14 @@ export default async function Awards({ searchParams }: { searchParams?: Promise<
               </ToolSection>
 
               <ToolSection title="By year" note={<>A year&apos;s figure is the sum of its months&apos; figures per kW, over the days held; no partial month is scaled up. The model&apos;s figure stands beside the awards only over the
-                months held whole, the same months for both. It is the model&apos;s: one 2-hour battery scheduled against day-ahead prices, on <Link href="/cost-of-power/battery">the battery page</Link>.</>}>
+                months held whole, the same months for both. It is the model&apos;s: one 2-hour battery, and one 4-hour battery, scheduled against day-ahead prices, on <Link href="/cost-of-power/battery">the battery page</Link>.</>}>
                 <ToolTable caption="Day-ahead awards by year" minWidth={1040}
                   head={["Year", "Days held", "Energy, USD per kW", "Ancillary services, USD per kW", "Total awarded, USD per kW", "Months held whole",
                     <>Awarded over them<span className="mt-0.5 block text-xs opacity-80">USD per kW</span></>,
                     <>The model&apos;s, same months<span className="mt-0.5 block text-xs opacity-80">2-hour battery, day-ahead schedule, USD per kW</span></>,
                     "Awards as a share of the model's",
                     <span key="y4">The model&apos;s 4-hour, same months<Tip id="awards-model-4h-year" label="the 4-hour battery's year"><span data-awards-4h-year-head="1">The same model for a 4-hour battery over the same months held
-                    whole, and the awards as a share of it. Default on the site: the 2-hour battery only. Source: battery_stack_monthly, dayahead_4h rows.</span></Tip></span>,
+                    whole, and the awards as a share of it. Source: battery_stack_monthly, dayahead_4h rows.</span></Tip></span>,
                     "Awards as a share of the 4-hour"]}
                   rows={ys.map((r) => ({
                     key: r.y,
