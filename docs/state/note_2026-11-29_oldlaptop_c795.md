@@ -8,7 +8,7 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 - Every decision: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
 - The standing form: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/README.md
 
-## The counts (02:50 UTC)
+## The counts (03:18 UTC)
 
 - 322 questions argued by fourteen agents (one for the change and one for the page as it is, in each of seven batches), then read cold by three more; 196 lines decided: 76 requested, 10 after the poster (all built), 2 to be built (data requests), 95 kept, 13 Samuel's. 166 defaults stand; 17 security and 44 license, publisher or key lines are put off.
 - The cold read marked about 55 lines. About 20 decisions changed. Three went to Samuel's page.
@@ -19,6 +19,8 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 - Rows that stack on another: 192 on 170, 194 on 164, 195 on 180, 197 on 185, 198 on 179.
 - Rows whose words are false until the desk rebuilds a file in the same landing: 166 (storage), 168 (conditions), 169 (demand), 172 (companies, its test fails until then), 186 (states), 187 (congestion), 188 (board), 189 (interconnection), 191 (peak premium).
 - Conflicts with gate 7: 172, 186, 197, and 193 and 196 only as main itself conflicts.
+
+- On top of gate 5 (`wip/c790-g5`): rows 192 to 202 together, every test file naming a changed file, 5,692 passed, 353 skipped, 0 failed; with the six frozen branches as well, 2,109 passed and 1 failed (`test_audit_changed_12`, mended on `wip/c795-tax-g5`). 03:18 UTC.
 
 ## Waits for the poster
 

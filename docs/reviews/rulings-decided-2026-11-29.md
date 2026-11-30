@@ -25,11 +25,11 @@ An outside review of 29 November (ChatGPT, read only, of the public repository) 
 
 ## How to undo one
 
-Each landed change names the one commit that reverses it: `git revert <commit>`, then the same landing as any other. Where a change waits for a rebuild of its files, the rebuild runs again after the revert. A branch not landed is undone by leaving its row.
+Each landed change names the one commit that reverses it: `git revert <commit>`, then the same landing as any other. Where a change waits for a rebuild of its files, the rebuild runs again after the revert. A branch not landed is undone by leaving its row. Each undo was tried alone at its branch's head. Eight stop at one shared line, settled by hand in a minute: the seller's two (the generator note), the weather share (its pin file, rewritten with `test-events-pin.mjs --write`), the peak table (an import line), the three Northwest charts (revert `58de3d29b` first), the twelve months of industry and the AI digits (revert the line beside each first), and the sign-up button (revert the address rule first).
 
 ## Part A: the menu
 
-Ten pages were in no menu. Each has its place now, in the groups of the ruling of 12 October, under a plain noun; the page's own title stays its title everywhere else. One sub-group is new, "States and authorities". `site/lib/release.ts` is not touched: a page with no line of its own is in review. Requested as row 162 (`wip/ready-nav-menu`). Undo: `git revert 5f6eb147c 1b254ff78`. What a stranger sees: the in-review page of those ten addresses heads by name, and the menu lists them greyed. The three grey buttons (Digest, Roundup, Email) are left: Samuel's page, item 9.
+Ten pages were in no menu. Each has its place now, in the groups of the ruling of 12 October, under a plain noun; the page's own title stays its title everywhere else. One sub-group is new, "States and authorities". `site/lib/release.ts` is not touched: a page with no line of its own is in review. Landed at 03:20 UTC on 30 November (row 162, `wip/ready-nav-menu`, in `f36925027`). Undo: `git revert 5f6eb147c 1b254ff78`. What a stranger sees: the in-review page of those ten addresses heads by name, and the menu lists them greyed. The three grey buttons (Digest, Roundup, Email) are left: Samuel's page, item 9.
 
 | Group | Menu name today | Menu name after | Address |
 |---|---|---|---|
