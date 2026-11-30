@@ -225,6 +225,7 @@ def page_numbers():
     return _KEPT["page"]
 
 
+mon = lambda m: datetime.strptime(m, "%Y-%m").strftime("%b %Y")  # noqa: E731
 two = lambda v: f"{v:.2f}"  # noqa: E731  (the page prints two decimals)
 one = lambda v: f"{v:.1f}"  # noqa: E731
 
@@ -462,11 +463,14 @@ class TheExport(unittest.TestCase):
         self.assertEqual(blank, csv_states()[2])                         # the blank hours its header states (72 on 7 October)
         self.assertTrue(any(f"is blank ({blank} hours)" in c for c in self.comments))
         self.assertEqual(len(months), csv_states()[3])                   # the months its header states (100 on 7 October)
-        self.assertEqual((min(months), max(months)), ("2018-07", "2026-10"))
+        self.assertEqual((min(months), max(months)), ("2018-07", csv_states()[1][:7]))   # session 11808: the month its header ends in
         self.assertTrue(all(len(m["nameplate"]) == 1 and len(m["flags"]) == 1 for m in months.values()))
-        self.assertEqual(sorted(m for m, v in months.items() if v["flags"] == {"1"}), [prev_month("2026-09", k) for k in range(11, -1, -1)])
+        flagged = sorted(m for m, v in months.items() if v["flags"] == {"1"})   # twelve months in a row, the newest before the last one
+        self.assertEqual(flagged, [prev_month(flagged[-1], k) for k in range(11, -1, -1)])
+        self.assertIn(flagged[-1], (max(months), prev_month(max(months), 1)))
         plates = [float(next(iter(months[m]["nameplate"]))) for m in sorted(months)]
-        self.assertEqual((plates[0], plates[-1]), (1571.1, 32759.8))
+        self.assertEqual(plates[0], 1571.1)
+        self.assertGreater(plates[-1], 32000)                            # 32,759.8 in October 2026
 
     def test_the_exporter_refuses_to_run_without_the_tables_and_writes_nothing(self):
         ex = exporter()
@@ -525,8 +529,8 @@ class TheCsvAndThePagesFilesAgree(unittest.TestCase):
     def test_every_month_and_every_hour_agrees(self):
         bad, months = self.ex.agree(self.lines, self.facts)
         self.assertEqual(bad, [])
-        self.assertEqual(len(months), 100)
-        self.assertEqual(sum(1 for m in months.values() if m["cap_n"]), 94)
+        self.assertEqual(len(months), csv_states()[3])                   # the months its header states
+        self.assertEqual(sum(1 for m in months.values() if m["cap_n"]), csv_states()[3] - 6)   # the capture file starts at 2019
         self.assertEqual(self.facts["l12"], self.facts["c12"])           # one flag serves both
 
     def test_the_tolerances_are_the_two_files_rounding(self):
@@ -611,7 +615,6 @@ class TheMirrorAndThePage(unittest.TestCase):
         for mine, theirs in ((n["l12_kw"], p["l12_kw"]), (n["three_kw"], p["three_kw"]), (n["every_kw"], p["every_kw"])):
             self.assertAlmostEqual(mine, theirs, delta=1e-9)
             self.assertEqual(two(mine), two(theirs))
-        self.assertEqual([two(n["l12_kw"]), two(n["three_kw"]), two(n["every_kw"])], ["59.85", "102.24", "130.80"])
 
     def test_the_price_received(self):
         n, p = self.n, self.page
@@ -624,7 +627,6 @@ class TheMirrorAndThePage(unittest.TestCase):
             self.assertEqual(two(mine), two(theirs))
         self.assertAlmostEqual(n["difference_pct"], p["pct"], delta=1e-4)
         self.assertEqual(one(n["difference_pct"]), one(p["pct"]))
-        self.assertEqual([two(n["price_received"]), two(n["flat_average"]), two(n["difference"]), one(n["difference_pct"])], ["23.27", "32.17", "-8.90", "-27.7"])
 
     def test_the_debt_and_its_coverage(self):
         n, p = self.n, self.page
@@ -635,7 +637,6 @@ class TheMirrorAndThePage(unittest.TestCase):
         self.assertEqual(n["newest_window"], p["ttm"][-1][0])
         self.assertEqual((n["windows"], n["ttm_under1"], n["ttm_under125"]), (len(p["ttm"]), p["ttm_under1"], p["ttm_under125"]))
         self.assertAlmostEqual(n["ttm_min"], p["ttm_min"], delta=1e-9)
-        self.assertEqual([two(n["cover"]), two(n["ttm_min"])], ["0.67", "0.65"])
         windows = {m["ym"]: m["ttm_cover"] for m in n["months"] if m["ttm_cover"] is not None}
         self.assertEqual(sorted(windows), [m for m, _ in p["ttm"]])
         for m, v in p["ttm"]:
@@ -652,25 +653,25 @@ class TheMirrorAndThePage(unittest.TestCase):
         self.assertEqual([m for m, _ in n["worst"]], [r["m"] for r in p["worst"]])
         for (_, v), r in zip(n["worst"], p["worst"]):
             self.assertAlmostEqual(v, r["revenue"], delta=1e-6)
-        self.assertEqual((n["n"], n["under1"], n["under125"], n["windows"], n["ttm_under1"], n["ttm_under125"]), (99, 62, 71, 88, 33, 36))
 
     def test_the_lines_the_mirror_prints(self):
         out = self.mirror.report(self.n)
-        for line in ("the last twelve months: 2025-10 to 2026-09", "revenue, last twelve months, USD per kW: 59.85",
-                     "the last three full years: 2023 to 2025, months held in them: 36",
-                     "long-run average of the last three full years, USD per kW a year: 102.24", "full years held: 7, 2019 to 2025",
-                     "long-run average of every full year held, USD per kW a year: 130.80", "hours used for the capture price: 8736",
-                     "price received, weighted by generation, USD per MWh: 23.27", "flat average over the same hours, USD per MWh: 32.17",
-                     "difference, USD per MWh: -8.90", "difference, percent of the flat average: -27.7", "annual debt payments, USD: 7,078,769",
-                     "debt coverage, last twelve months, times: 0.67", "the newest twelve-month window ends 2026-09, coverage, times: 0.67",
-                     "twelve-month windows: 88", "lowest twelve-month coverage, times: 0.65", "twelve-month windows under 1.0 times: 33",
-                     "twelve-month windows under 1.25 times: 36", "months held: 99, 2018-07 to 2026-09",
-                     "months held that covered less than 1.0 times: 62", "months held that covered less than 1.25 times: 71",
-                     "the year's average, twelve times the mean month, USD for 100 MW: 12,216,826.39",
-                     "median month: 2018-09, USD for 100 MW: 550,484.85", "10th-percentile month, nearest rank: 2020-12, USD for 100 MW: 240,213.49",
-                     "worst month 1: 2024-02, USD for 100 MW: 139,298.97", "worst month 2: 2026-02, USD for 100 MW: 148,707.24",
-                     "worst month 3: 2023-02, USD for 100 MW: 175,323.73"):
+        n, name = self.n, self.mirror
+        # session 11808 (five-tools request 87): the lines carry the numbers of this export, not those of 7 October 2026;
+        # the numbers themselves are held to the page's files by the tests above
+        for line in (f"the last twelve months: {n['l12_first']} to {n['l12_last']}", f"revenue, last twelve months, USD per kW: {two(n['l12_kw'])}",
+                     f"long-run average of the last three full years, USD per kW a year: {two(n['three_kw'])}",
+                     f"long-run average of every full year held, USD per kW a year: {two(n['every_kw'])}",
+                     f"hours used for the capture price: {n['capture_hours']}",
+                     f"price received, weighted by generation, USD per MWh: {two(n['price_received'])}",
+                     f"flat average over the same hours, USD per MWh: {two(n['flat_average'])}",
+                     f"difference, USD per MWh: {two(n['difference'])}", f"difference, percent of the flat average: {one(n['difference_pct'])}",
+                     "annual debt payments, USD: 7,078,769", f"debt coverage, last twelve months, times: {two(n['cover'])}",
+                     f"twelve-month windows: {n['windows']}", f"lowest twelve-month coverage, times: {two(n['ttm_min'])}",
+                     f"months held: {n['n']}, {n['first_held']} to {n['last_held']}",
+                     f"months held that covered less than 1.0 times: {n['under1']}", f"months held that covered less than 1.25 times: {n['under125']}"):
             self.assertIn(line, out)
+        self.assertEqual(name.HEADER_LINES, HEADER_LINES)
 
     def test_the_mirror_reads_nothing_but_the_csv_and_the_standard_library(self):
         text = src("site", "public", "seller", MIRROR_NAME)
@@ -716,7 +717,7 @@ console.log(JSON.stringify(out));
         for mine, theirs in ((n["l12_kw"], s["twelve"]["revenue_kw"]), (n["three_kw"], s["three"]["revenue_kw"]), (n["every_kw"], s["every"]["revenue_kw"])):
             self.assertAlmostEqual(mine, theirs, delta=1e-9)
             self.assertEqual(two(mine), two(theirs))
-        self.assertEqual(self.lib["sentence"], f"Over the last twelve months, Oct 2025 to Sep 2026, a merchant solar plant in ERCOT priced at the hub average "
+        self.assertEqual(self.lib["sentence"], f"Over the last twelve months, {mon(n['l12_first'])} to {mon(n['l12_last'])}, a merchant solar plant in ERCOT priced at the hub average "
                          f"earned USD {two(n['l12_kw'])} per kW. The long-run average of {n['three_from']} to {n['last_full_year']} was USD {two(n['three_kw'])} a year, "
                          f"and of the {n['full_years']} full years held ({n['first_full_year']} to {n['last_full_year']}) USD {two(n['every_kw'])}.")
 

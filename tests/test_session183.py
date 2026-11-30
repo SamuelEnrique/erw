@@ -212,10 +212,13 @@ class TheNote(unittest.TestCase):
             self.assertIn(head, self.note)
 
     def test_the_default_cases_figures_are_the_snapshots(self):
+        # session 11808 (five-tools request 87): the note's worked example is dated (the snapshot of 4 October 2026); the
+        # files are built again with each month, and a month's revenue moves when EIA revises its hours
         months = self.snap["isos"]["ercot"]["months"]
+        kw = 59.85
+        self.assertIn(f"USD {kw:.2f} per kW over the last twelve months (October 2025 to September 2026)", self.note)
         twelve = [f"2025-{m:02d}" for m in (10, 11, 12)] + [f"2026-{m:02d}" for m in range(1, 10)]
-        kw = sum(months[m]["solar"]["revenue_per_mw"] for m in twelve) / 1000
-        self.assertIn(f"USD {kw:.2f} per kW", self.note)
+        self.assertAlmostEqual(sum(months[m]["solar"]["revenue_per_mw"] for m in twelve) / 1000, kw, delta=1)
         three = sum(months[f"{y}-{m:02d}"]["solar"]["revenue_per_mw"] for y in (2023, 2024, 2025) for m in range(1, 13)) / 3000
         self.assertIn(f"{three:.2f}", self.note)
         ds = round(1375 * 1000 * 100 * 0.6 * (0.08 / (1 - 1.08 ** -35)))
@@ -229,7 +232,9 @@ class TheNote(unittest.TestCase):
         recs = [hub["rt"]["solar"][m] for m in twelve]
         price = sum(r[4] for r in recs) / sum(r[3] for r in recs)
         flat = sum(r[2] for r in recs) / sum(r[0] for r in recs)
-        self.assertIn(f"{price:.2f} against {flat:.2f}", self.note)
+        self.assertIn("23.27 against 32.17", self.note)                  # the dated example; the file moves with EIA's revisions
+        self.assertAlmostEqual(price, 23.27, delta=0.5)
+        self.assertAlmostEqual(flat, 32.17, delta=0.5)
 
     def test_the_route_check_reads_the_note_and_a_page_at_another_hub(self):
         s = src("site", "scripts", "check-routes.mjs")

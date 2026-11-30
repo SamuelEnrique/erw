@@ -18,7 +18,9 @@ export type HubIndex = {
   grids: Record<string, { name: string; tz: string; main: string; workbook: string; file: string; check: HubCheck | null; hubs: Record<string, HubEntry> }>;
 };
 /** A grid's hourly index: its first hour, Henry Hub by hour, and each local month's [first index, last index + 1, hours in the month]. */
-export type GridFile = { iso: string; tz: string; start: string; hours: number; months: Record<string, [number, number, number]>; hh: (number | null)[] };
+export type GridFile = { iso: string; tz: string; start: string; hours: number; months: Record<string, [number, number, number]>; hh: (number | null)[];
+  /** the carbon cost of the fuel by hour (CAISO; session 11808), as the snapshot's record of the grid carries it */
+  co2?: (number | null)[]; co2_source?: string };
 export type HubFile = { id: string; entity: string; market: HubMarket; months: Record<string, Omit<SnapMonth, "him" | "i0" | "i1">>; price: (number | null)[]; stress?: SnapIso["stress"] };
 
 /** The grid's record with one hub's months, prices and stress days in place of the main hub's. The fleet's hours above
@@ -30,7 +32,7 @@ export function hubIso(base: SnapIso, grid: GridFile, hub: HubFile): SnapIso {
     if (!ix) continue;
     months[m] = { ...r, him: ix[2], i0: ix[0], i1: ix[1] } as SnapMonth;
   }
-  return { iso: base.iso, hub: hub.id, ba: base.ba, tz: base.tz, start: grid.start, months, price: hub.price, hh: grid.hh, stress: hub.stress, over_nameplate: base.over_nameplate, negative: base.negative };
+  return { iso: base.iso, hub: hub.id, ba: base.ba, tz: base.tz, start: grid.start, months, price: hub.price, hh: grid.hh, ...(grid.co2 ? { co2: grid.co2, co2_source: grid.co2_source } : {}), stress: hub.stress, over_nameplate: base.over_nameplate, negative: base.negative };
 }
 
 /** The snapshot with one grid's record replaced: what lib/merchant.ts and lib/seller2.ts then read. */

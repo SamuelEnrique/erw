@@ -112,7 +112,10 @@ for (const [iso, cg] of Object.entries(cap.grids)) {
       const own = Math.abs(span.capture - c12.price) / Math.abs(c12.price);
       out.compared += 1;
       if (own > out.worstCapture) out.worstCapture = own;
-      check(own < 0.06, `${iso} ${h.id}: the model's capture price at the hub (${span.capture.toFixed(2)}) is the capture file's (${c12.price.toFixed(2)}) to within 6 percent`);
+      // SPP: 8 percent since 30 November 2026. The capture file weighs a month by what the fleet made in it, the model by
+      // what a MW made, and SPP's solar fleet made four times as much in October 2026 as in December 2024
+      const within = iso === "spp" ? 0.08 : 0.06;
+      check(own < within, `${iso} ${h.id}: the model's capture price at the hub (${span.capture.toFixed(2)}) is the capture file's (${c12.price.toFixed(2)}) to within ${within * 100} percent`);
       check(Math.abs(span.revenue_kw * 1000 - span.capture * span.energy) < 1e-6 * Math.max(1, Math.abs(span.revenue_kw * 1000)), `${iso} ${h.id}: revenue is the capture price times the energy`);
     }
     if (span && mainSpan && span.from === mainSpan.from) {
