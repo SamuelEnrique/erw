@@ -40,7 +40,7 @@ export const COLUMN_HELP: Record<(typeof COLUMNS)[number], string> = {
   nm_district: "New Mexico: the TRD suffix (e.g. 2510) or the county, district and suffix label",
   royalty_pct: "New Mexico: royalties to the US, the state or a tribe, percent of value",
   trucking_per_unit: "New Mexico: trucking, USD per bbl or Mcf",
-  transport_per_bbl: "Louisiana oil and condensate: trucking, barging and pipeline fees, USD per bbl",
+  transport_per_bbl: "Louisiana oil: trucking, barging and pipeline fees, USD per bbl (condensate is taxed on its gross value)",
   exemptions: "rule ids you claim, separated by ';' (e.g. tx_eor;tx_lp_oil); you can also tick them on the page",
 };
 
