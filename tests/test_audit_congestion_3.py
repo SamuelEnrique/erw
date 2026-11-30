@@ -68,7 +68,7 @@ class TheWordsSayIt(unittest.TestCase):
         s = src("site", "app", "congestion", "page.tsx")
         self.assertIn('data-window-line="1"', s)
         self.assertIn("the newest day held; the year is not whole", s)
-        # Session 11407: on Samuel's ruling of finding 3 the page prints the operator's days (tests/test_ready_congestion_operator_clock.py).
+        # Session 11407: finding 3, decided by chain 795 on 29 November 2026 the page prints the operator's days (tests/test_ready_congestion_operator_clock.py).
         self.assertIn("(days on the operator&apos;s clock)", s)
         self.assertIn('data-months-line="1"', s)
         self.assertIn("the days held differ by place", s)
