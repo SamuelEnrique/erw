@@ -8,7 +8,7 @@ Samuel's changes for this window (29 November 2026, pasted to it):
 - It writes no warehouse table, takes no data lock and makes no site build tonight. It does not land; its rows go in docs/state/landing_request_oldlaptop.md.
 - Evidence for part B: an outside review of 29 November (ChatGPT, read only, of the public repository) raised on its own two points the audits hold: the forecast's method is chosen on the window it is scored on (the forecast audit's finding 4), and the battery's NPV leaves out tax, depreciation and the credit (the battery audit's finding 8). Weighed as a hostile expert's view under step 4 of the order.
 
-- Samuel answered the ten (30 November, 02:30 PST): the page, the roadmap, rows 211 to 214 requested, 215 to 217 not before 1 December 08:00 UTC; item 2 (held prices) being built on `wip/c795-heldout2`. 12005
+- Samuel answered the ten (30 November, 02:30 PST): the page, the roadmap, rows 211 to 214 requested, 215 to 217 not before 1 December 08:00 UTC; item 2 is row 218 (`wip/c795-heldout2`), the same. done, 12005
 - All 78 landed (`bd975d0e4`, 07:50 UTC). Left: rows 203 to 208 from 1 December 08:00 UTC; two rebuilds at 14:00 UTC; the forecast files. done, 12004
 - Gate 7 landed ten more (`0afdb4a50`, 07:20 UTC): 77 of 78. done, 12004
 - Gate 6 landed 67 of the 76 (`d63e71a03`, 04:20 UTC); the list marks each; the rebuilds owed filed as data request 110. done, 12004

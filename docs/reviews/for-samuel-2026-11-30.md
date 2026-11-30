@@ -3,6 +3,7 @@
 - The machine decided 183 of tonight's 196 lines itself (322 questions argued, and 166 more left at their defaults).
 - Landed: all 78 requested changes, the menu among them; two pages wait on a rebuild of their files.
 - Waiting for the poster: 10 changes, all built (rows 203 to 208, from 1 December 08:00 UTC). Still to be built: 1, a data request.
+- Your ten answers: rows 211 to 214 requested now; 215 to 218 from 1 December 08:00 UTC; the rest need no landing.
 - Every decision and its reason: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
 - To undo one: its line gives one commit. Tell Claude in chat "undo" and the line's first words.
 
@@ -18,7 +19,7 @@
 ## 2. Take the held prices out of two more places?
 
 - **Samuel's answer (30 November, 02:30 PST): yes, take the held prices out of both places.**
-- Where it stands: being built, after the poster.
+- Where it stands: built, row 218, after the poster as the question said: 14 files to 0, 34 tables to 0. Undo: `git revert c87c954b6` (the files); `git revert 6f558ed1f e5b0e5746 cf8e8e461` and a load (the tables). Found on the way and not touched: `latest_prices`, outside the 34, still gives the public key each held grid's newest price.
 - The desktop found them tonight: 14 page files in the public repository (New York, New England, MISO) and 34 licensed tables the site's public key can read. Your yes of 29 November did not count them.
 - Yes: the held grids' rows leave both, after the poster; the warehouse keeps them; figures built on them read "license needed". No: they stay.
 - The machine: yes, it is the same ruling. 14 files and 34 tables today; 0 and 0 after.
