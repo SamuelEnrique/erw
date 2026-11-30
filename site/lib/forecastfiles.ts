@@ -168,6 +168,9 @@ def run(d):
     op = [y["property"] for y in years[x["build"]:]]
     prop_total = tot("property") if all(v is not None for v in op) else None  # a year not held: no total (Kansas after its exemption)
     pv = sum((y[k] or 0) * disc(y["year"]) for y in years for k in (("property",) if prop_total is not None else ()) + ("sales", "income", "severance"))
+    missing = [prop_total, tot("sales")] + ([tot("severance")] if x["tech"] == "natural_gas" else [])
+    if pv == 0 and any(v is None for v in missing):
+        pv = None  # a sum of 0 with a tax not held: the tool says "not held", not 0
     return dict(jobs=tot("jobs"), earnings=tot("earnings"), property=prop_total, sales=tot("sales"), income=tot("income"), severance=tot("severance"), pv_taxes=pv)
 
 
@@ -263,6 +266,7 @@ export function stataOf(P: Params, x: Record<View, Inputs>, rows: Record<View, R
       "egen double t_prop = total(property), missing", "count if !build & missing(property)", "if r(N) > 0 replace t_prop = .", "egen double t_sales = total(sales), missing", "egen double t_sev = total(severance), missing",
       "gen double pvt = (cond(missing(t_prop), 0, cond(missing(property), 0, property)) + cond(missing(sales), 0, sales) + income + cond(missing(severance), 0, severance)) * disc",
       "egen double t_pv = total(pvt)",
+      `if t_pv == 0 & (missing(t_prop) | missing(t_sales)${xi.tech === "natural_gas" ? " | missing(t_sev)" : ""}) replace t_pv = .`,
       `display "Scenario ${P_}"`,
       `display "  jobs       tool ${q(d.totals.jobs)}   do-file " t_jobs[1]`,
       `display "  earnings   tool ${q(d.totals.earnings)}   do-file " t_earn[1]`,

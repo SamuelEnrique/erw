@@ -252,7 +252,8 @@ const LINES: Line[] = [
   { key: "income", label: "State income tax over the life", tip: "Each job taxed as one single filer on the average earnings, by the state's 2026 brackets, every year of the build and the operation.", figure: "sum:income", fmt: usd },
   { key: "sev", label: "Severance, each year", tip: "On the gas a gas plant burns that is produced in the state, by /severance's rules (Texas, Louisiana, New Mexico).", figure: "y1:severance", fmt: usd,
     why: (r) => (r.severance.held ? null : r.severance.note) },
-  { key: "pvtax", label: "Taxes, present value", tip: "Property, sales, income and severance taxes, each year discounted to the first construction year at the scenario's real rate.", figure: "pv:taxes", fmt: usd },
+  { key: "pvtax", label: "Taxes, present value", tip: "Property, sales, income and severance taxes, each year discounted to the first construction year at the scenario's real rate. A tax not held adds nothing; where nothing but zeros is left, the cell reads not held.", figure: "pv:taxes", fmt: usd,
+    why: (r) => (r.pv.taxes === null ? "not held: every tax of this case is either not held or a true zero, so no sum is given" : null) },
   { key: "pvearn", label: "Earnings, present value", tip: "Every year's earnings discounted the same way.", figure: "pv:earnings", fmt: usd },
 ];
 
@@ -476,12 +477,12 @@ function OtherStates({ P, jedi, x, v, view, sev }: { P: Params; jedi: Packed; x:
     const st = k.split(":")[1];
     const ix = STATE_LIST.findIndex(([s]) => s === st);
     const res = run(resolve(P, { ...v, state: ix, proj: NaN }), unpack(jedi, x.tech, st), P, sev);
-    return { k: st, name: stateName(st), ok: res.ok, c: res.construction.jobs, taxes: res.pv.taxes, prop: res.property.held };
+    return { k: st, name: stateName(st), ok: res.ok, c: res.construction.jobs, taxes: res.pv.taxes, prop: res.property.held };   // null: the taxes of the case are not held, as in the A and B table
   }).filter((v) => v.ok).sort((a, b) => b.c.total - a.c.total);
   if (per.length < 2) return null;
   const shown = per.filter((v, i) => i < 10 || i >= per.length - 5 || v.k === x.state);
   const rank = per.findIndex((v) => v.k === x.state) + 1;
-  const taxSorted = [...per].sort((a, b) => b.taxes - a.taxes);
+  const taxSorted = [...per].sort((a, b) => (b.taxes ?? 0) - (a.taxes ?? 0));
   const byTax = taxSorted.filter((v, i) => i < 10 || i >= taxSorted.length - 5 || v.k === x.state);
   return (
     <section data-state-chart={view}>
@@ -494,9 +495,10 @@ function OtherStates({ P, jedi, x, v, view, sev }: { P: Params; jedi: Packed; x:
           fmt={(v) => usd(v).replace(/^USD /, "")}
           categories={byTax.map((v) => ({ label: v.name, sub: v.k === x.state ? "yours" : undefined }))}
           series={[{ name: "Taxes, present value", color: "var(--color-accent)", values: byTax.map((v) => v.taxes) }]}
+          nullFigure="not held"
           saysOnCard
-          says={(i) => `${byTax[i].name}: ${usd(byTax[i].taxes)}${byTax[i].prop ? " (a property tax statute is held)" : " (no property tax rule held: sales and income tax only)"}`}
-          tip={<Tip id={`state-taxes-${view}`} label="taxes in other states">The scenario&apos;s property, sales and use, income and severance taxes in each state, discounted at its rate: every input the scenario sets, and each state&apos;s own rules, rates, exemptions and default cost for the rest. A state without a held property tax statute shows its sales and income taxes only, so the bars are not like for like there: the hover says which. The ten states with the most, the scenario&apos;s own and the five with the fewest.</Tip>} />
+          says={(i) => `${byTax[i].name}: ${byTax[i].taxes === null ? "not held, every tax is either not held or a true zero" : usd(byTax[i].taxes!)}${byTax[i].prop ? " (a property tax statute is held)" : " (no property tax rule held: sales and income tax only)"}`}
+          tip={<Tip id={`state-taxes-${view}`} label="taxes in other states">The scenario&apos;s property, sales and use, income and severance taxes in each state, discounted at its rate: every input the scenario sets, and each state&apos;s own rules, rates, exemptions and default cost for the rest. A state without a held property tax statute shows its sales and income taxes only, so the bars are not like for like there: the hover says which. A state where nothing but zeros is left reads not held and has no bar. The ten states with the most, the scenario&apos;s own and the five with the fewest.</Tip>} />
       </div>
     </section>
   );

@@ -227,6 +227,8 @@ test("the run's Python script recomputes every total of the tool", async () => {
     [{ ...F.defaults(P, "land_based_wind", "il"), levy: 80 }, { ...F.defaults(P, "natural_gas", "wv") }],
     [{ ...F.defaults(P, "land_based_wind", "wv") }, { ...F.defaults(P, "utility_pv", "il"), levy: 75, life: 30 }],
     [{ ...F.defaults(P, "utility_pv", "ny"), own: 1.5, ownyears: 30 }, { ...F.defaults(P, "utility_pv", "dc"), own: 2, ownyears: 20 }],
+    // chain 795: no tax is held (Nevada, Texas: no income tax, no rate typed, no taxable share): the total is not held in the files too
+    [{ ...F.defaults(P, "geothermal", "nv") }, { ...F.defaults(P, "geothermal", "tx") }],
     // session 10822: coal, the fifth type (its rows for Wyoming and Texas in the fixture)
     [{ ...F.defaults(P, "coal", "wy"), own: 1.2, ownyears: 30 }, { ...F.defaults(P, "coal", "tx") }],
     [{ ...F.defaults(P, "biopower", "nd") }, { ...F.defaults(P, "biopower", "ga"), own: 1.2, ownyears: 30 }],

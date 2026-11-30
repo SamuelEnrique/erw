@@ -152,10 +152,10 @@ function main() {
         const st = k.split(":")[1];
         const ix = U.STATE_LIST.findIndex(([s]) => s === st);
         const res = F.run(U.resolve(P, { ...start[view], state: ix, proj: NaN }), F.unpack(jedi, x.tech, st), P, sev);
-        return { k: st, name: I.stateName(st), ok: res.ok, c: res.construction.jobs, taxes: res.pv.taxes };
+        return { k: st, name: I.stateName(st), ok: res.ok, c: res.construction.jobs, taxes: res.pv.taxes };   // null: not held, as the page's chart draws it
       }).filter((v) => v.ok).sort((a, b) => b.c.total - a.c.total);
       const shown = per.filter((v, i) => i < 10 || i >= per.length - 5 || v.k === x.state);
-      const taxSorted = [...per].sort((a, b) => b.taxes - a.taxes);
+      const taxSorted = [...per].sort((a, b) => (b.taxes ?? 0) - (a.taxes ?? 0));
       const byTax = taxSorted.filter((v, i) => i < 10 || i >= taxSorted.length - 5 || v.k === x.state);
       const one = (v) => v.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
       const chart = html.slice(html.indexOf("data-state-chart="));
@@ -166,7 +166,7 @@ function main() {
       });
       byTax.forEach((v, i) => {
         if (!text(taxChart).includes(v.name)) { bad++; console.log(`FAIL ${c.id} ${view}: ${v.name} is not in the drawn taxes chart`); }
-        add(c, view, `states:taxes:${i + 1}:${v.k}`, v.taxes, F.usdText(v.taxes), tolerance("pv:taxes", v.taxes));
+        add(c, view, `states:taxes:${i + 1}:${v.k}`, v.taxes, v.taxes === null ? "not held" : F.usdText(v.taxes), v.taxes === null ? null : tolerance("pv:taxes", v.taxes));
       });
       const rank = new RegExp(`${I.stateName(x.state)} is (\\d+) of (\\d+)\\.`).exec(text(html));
       if (!rank) { bad++; console.log(`FAIL ${c.id} ${view}: the scenario's place among the states is not in the page`); }
