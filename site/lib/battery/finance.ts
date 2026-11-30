@@ -15,13 +15,14 @@
 // battery is merchant (the tail). The standalone contract panel the page held until this session (Contract.tsx) is
 // gone: the contract is a scenario's assumption, in the address like the others.
 
-export type Key = "capex" | "share" | "rate" | "term" | "fom" | "rte" | "cycles" | "deg" | "life" | "hurdle" | "itc" | "method" | "fade" | "aug" | "augcost" | "stress" | "cshare" | "cprice";
+export type Key = "capex" | "share" | "rate" | "term" | "fom" | "rte" | "cycles" | "deg" | "life" | "hurdle" | "tax" | "itc" | "method" | "fade" | "aug" | "augcost" | "stress" | "cshare" | "cprice";
 export type Assumptions = Record<Key, number>;
-/** The eighteen, in the order the page lists them: the ten of session 179, then (session 297) the investment tax
+/** The nineteen, in the order the page lists them: the ten of session 179, then (chain 795, 29 November 2026) the federal
+ * income tax rate, 21 by default, then (session 297) the investment tax
  * credit, the degradation method with its fade, augmentation and augmentation cost, the stress repeats, then the
  * contract (session 208). An older set of assumptions without the six of session 297 is read at their defaults, which
  * move nothing. */
-export const KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "rte", "cycles", "deg", "life", "hurdle", "itc", "method", "fade", "aug", "augcost", "stress", "cshare", "cprice"];
+export const KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "rte", "cycles", "deg", "life", "hurdle", "tax", "itc", "method", "fade", "aug", "augcost", "stress", "cshare", "cprice"];
 /** The assumptions that take one of a few values: the degradation method (0 the revenue cut, 1 capacity fade with
  * augmentation) and the augmentation period (0 none, or every 3, 5, 7 or 10 years). */
 export const OPTIONS: Partial<Record<Key, number[]>> = { method: [0, 1], aug: [0, 3, 5, 7, 10] };
@@ -36,6 +37,8 @@ export type Spec = {
   short: (v: number) => string; words: (v: number) => string; plain: (v: number) => string;
   /** the source of the default, as the page prints it */
   source: string;
+  /** what the default's hover says, when it has one */
+  hover?: string;
 };
 const n = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
 export const LAZARD = "Lazard, Levelized Cost of Energy+, June 2025";
@@ -74,9 +77,13 @@ export const SPECS: Record<Key, Spec> = {
     short: (v) => `life ${n(v)} years`, words: (v) => `project life ${n(v)} years`, plain: n, source: `${LAZARD}: 20 years for storage` },
   hurdle: { key: "hurdle", letter: "h", label: "Hurdle rate", unit: "percent a year", min: 0, max: 40, whole: false, swing: 1, swingWords: "1 point",
     short: (v) => `hurdle ${n(v)}%`, words: (v) => `hurdle rate ${n(v)} percent`, plain: n, source: `${LAZARD}: "80% equity at a 12% cost" in its storage cases. The default is that cost of equity, ${HURDLE} percent: the NPV is to equity, after the debt payments` },
+  // chain 795 (29 November 2026): the federal income tax, the nineteenth assumption
+  tax: { key: "tax", letter: "w", label: "Federal income tax rate", unit: "percent of taxable income", min: 0, max: 60, whole: false, swing: 5, swingWords: "5 points",
+    short: (v) => `tax ${n(v)}%`, words: (v) => `federal income tax ${n(v)} percent`, plain: n, source: "The federal corporate rate, 21 percent of taxable income (Internal Revenue Code section 11)",
+    hover: "21 percent is the federal statute alone: no state income tax. Lazard's own after-tax figure for 60 percent debt at 8 percent and 40 percent equity at 12 percent, 7.7 percent (Levelized Cost of Energy+, June 2025, pages 9 and 12), implies a combined rate of about 40 percent. The tax is on income less fixed O&M, augmentation, the debt's interest and depreciation; depreciation is the 5-year table, half-year convention (IRS Publication 946, table A-1), on the capital cost less half the investment tax credit (section 50(c)). A year's loss is used as it arises (a negative tax). Bonus depreciation, and which plants the law since 2025 still counts as five-year property, are not read. At 0 every figure is the one before tax." },
   // session 297 (the owner's chain prompt of 19 October 2026, items 1, 2 and 4): the credit, the fade method and the stress repeats
   itc: { key: "itc", letter: "i", label: "Investment tax credit", unit: "percent of capital cost", min: 0, max: 70, whole: false, swing: 10, swingWords: "10 points",
-    short: (v) => `tax credit ${n(v)}%`, words: (v) => `investment tax credit ${n(v)} percent`, plain: n, source: "No credit by default. The federal investment tax credit for energy storage (the IRS's credit under Internal Revenue Code section 48E, 30 percent for a qualifying project before bonuses) is taken here at year 0 against the equity paid in; confirm the credit, its rate and the project's eligibility before use" },
+    short: (v) => `tax credit ${n(v)}%`, words: (v) => `investment tax credit ${n(v)} percent`, plain: n, source: "No credit by default. The federal investment tax credit for energy storage (the IRS's credit under Internal Revenue Code section 48E, 30 percent for a qualifying project before bonuses) is taken here at year 0 against the equity paid in, and half of it comes off the capital cost that is depreciated; confirm the credit, its rate and the project's eligibility before use" },
   method: { key: "method", letter: "o", label: "Degradation method", unit: "revenue cut, or capacity fade", min: 0, max: 1, whole: true, swing: 0, swingWords: "no step",
     short: (v) => METHOD_WORDS[v] ?? n(v), words: (v) => `degradation method ${METHOD_WORDS[v] ?? n(v)}`, plain: (v) => METHOD_WORDS[v] ?? n(v), source: "The page's own method, a yearly cut to revenue by the degradation rate above (session 196). The alternative: the battery's capacity fades by the rate below each year, revenue follows it, and augmentation restores it at the cost below" },
   fade: { key: "fade", letter: "g", label: "Capacity fade", unit: "percent a year", min: 0, max: 20, whole: false, swing: 1, swingWords: "1 point",
@@ -100,7 +107,7 @@ export const ONLY_DEFAULT: Steps = { rte: [MODEL.rte], cycles: [MODEL.cycles] };
 /** The defaults for a duration: its Lazard capital cost and fixed O&M (lib/batterystack.ts, COSTS), and the rest. */
 export function defaultsOf(costs: { capex: number; fom: number }): Assumptions {
   // session 297: no credit, the revenue cut, Lazard's fade, no augmentation at the ATB's energy cost, no stress repeat
-  return { capex: costs.capex, share: SHARE, rate: 8, term: 20, fom: costs.fom, rte: MODEL.rte, cycles: MODEL.cycles, deg: DEG, life: 20, hurdle: HURDLE,
+  return { capex: costs.capex, share: SHARE, rate: 8, term: 20, fom: costs.fom, rte: MODEL.rte, cycles: MODEL.cycles, deg: DEG, life: 20, hurdle: HURDLE, tax: TAX_RATE,
     itc: 0, method: 0, fade: DEG, aug: 0, augcost: 241, stress: 0, cshare: 0, cprice: 0 };
 }
 
@@ -174,7 +181,7 @@ export function scenarioQuery(s: Scenarios, d: Assumptions): [string, string][] 
   return out;
 }
 /** Whether a parameter name is one of the scenarios' (so that the page's other links can carry or drop it). */
-export const isScenarioParam = (name: string) => name === "v" || /^[ab][csrtfeydlhiogmkxnp]$/.test(name);  // session 297: i, o, g, m, k, x
+export const isScenarioParam = (name: string) => name === "v" || /^[ab][csrtfeydlhiogmkxnpw]$/.test(name);  // session 297: i, o, g, m, k, x; chain 795: w
 /** The scenarios' parameters of a query string, to append to another link of the page. A change of duration drops the
  * capital cost and the fixed O&M (their defaults scale with the duration), as the page drops its own typed costs. */
 export function carry(search: string, sameDuration: boolean): string {
@@ -237,13 +244,37 @@ export const merchantShare = (a: Assumptions) => 1 - (a.cshare ?? 0) / 100;
  * after them the whole battery in the market. At a contract share of 0 this is the market revenue in every year. */
 export const incomeInYear = (a: Assumptions, revKw: number, t: number, ctx: Ctx = {}) =>
   t <= debtYears(a) ? contractYear(a) + merchantShare(a) * revenueInYear(a, revKw, t, ctx) : revenueInYear(a, revKw, t, ctx);
+/** Session 11408, decided by chain 795 on 29 November 2026 (the battery audit's finding 8,
+ * docs/reviews/battery-model-audit-2026-11-20.md): federal income tax at the scenario's rate (21 percent by default,
+ * Internal Revenue Code section 11), on income less fixed O&M, augmentation, the debt's interest and depreciation;
+ * depreciation by the 5-year MACRS table with the half-year convention (IRS Publication 946, table A-1), on a basis cut
+ * by half the investment tax credit (section 50(c)). A year's loss is used as it arises (a negative tax). The 12 percent
+ * hurdle is a cost of equity, a return after tax, so the flows it discounts are after tax. An older set of assumptions
+ * without the key is read as no tax, and at a rate of 0 every figure is the one before tax, to the last digit. */
+export const TAX_RATE = 21;
+export const MACRS5 = [0.2, 0.32, 0.192, 0.1152, 0.1152, 0.0576];
+/** The debt's interest in year t, USD per kW: the level loan's opening balance that year times the rate; 0 after the
+ * debt's years. */
+export function interestInYear(a: Assumptions, t: number): number {
+  const dy = debtYears(a), r = a.rate / 100, ds = debtService(a);
+  if (t > dy) return 0;
+  let bal = a.capex * (a.share / 100);
+  for (let k = 1; k < t; k++) bal -= ds - bal * r;
+  return bal * r;
+}
+/** Depreciation in year t, USD per kW: the basis (the capital cost less half the credit) times the MACRS share. */
+export const depreciationInYear = (a: Assumptions, t: number) => (t >= 1 && t <= MACRS5.length ? a.capex * (1 - (a.itc ?? 0) / 200) * MACRS5[t - 1] : 0);
+/** The federal income tax in year t, USD per kW (negative in a year of loss, used as it arises); 0 at a rate of 0. */
+export const taxInYear = (a: Assumptions, revKw: number, t: number, ctx: Ctx = {}) =>
+  (a.tax ?? 0) === 0 ? 0 : (a.tax / 100) * (incomeInYear(a, revKw, t, ctx) - a.fom - augmentationCost(a, t, ctx) - interestInYear(a, t) - depreciationInYear(a, t));
 /** The cash flows to equity, USD per kW, years 0 to the project life: the equity paid in at year 0 (session 297: less
  * the investment tax credit, a share of the capital cost taken at year 0), then each year's income less fixed O&M less
- * the debt payment while the debt lasts, less the augmentation paid that year (session 297, the fade method). */
+ * the debt payment while the debt lasts, less the augmentation paid that year (session 297, the fade method), less the
+ * year's federal income tax (chain 795, taxInYear). */
 export function flows(a: Assumptions, revKw: number, ctx: Ctx = {}): number[] {
   const ds = debtService(a), dy = debtYears(a);
   const out = [-a.capex * (1 - a.share / 100) + a.capex * ((a.itc ?? 0) / 100)];
-  for (let t = 1; t <= a.life; t++) out.push(incomeInYear(a, revKw, t, ctx) - a.fom - (t <= dy ? ds : 0) - augmentationCost(a, t, ctx));
+  for (let t = 1; t <= a.life; t++) out.push(incomeInYear(a, revKw, t, ctx) - a.fom - (t <= dy ? ds : 0) - augmentationCost(a, t, ctx) - taxInYear(a, revKw, t, ctx));
   return out;
 }
 /** Net present value of yearly cash flows at `ratePct` percent: the sum of flow t over (1 + rate)^t. */
@@ -255,8 +286,8 @@ export function npv(ratePct: number, fl: number[]): number {
 }
 export const IRR_LOW = -99, IRR_HIGH = 1000;   // the bracket, percent a year
 /** The internal rate of return, percent a year, by bisection between -99 and 1,000 percent. Null when the net present
- * value has the same sign at both ends of the bracket (no rate in it sets the value to zero: for example when no year's
- * cash flow is positive). Where the flows change sign more than once there can be several such rates; this returns the
+ * value has the same sign at both ends of the bracket (no one rate sets the value to zero: for example when no year's
+ * cash flow is positive, or, chain 795, when the last year's flow after tax is negative and two rates do). Where the flows change sign more than once there can be several such rates; this returns the
  * one the bisection reaches. */
 export function irr(fl: number[]): number | null {
   let lo = IRR_LOW, hi = IRR_HIGH;
@@ -288,11 +319,12 @@ export function breakevenToll(a: Assumptions, target = TARGET): number | null {
   return ds > 0 ? (target * ds + a.fom) / 12 : null;
 }
 /** The merchant tail: the years of the project life after the debt's years (the toll is taken to run as long as the
- * debt), and the present value at the hurdle rate, at year 0, of those years' revenue less fixed O&M. */
+ * debt), and the present value at the hurdle rate, at year 0, of those years' revenue less fixed O&M (chain 795: and less
+ * their federal income tax, as the flows). */
 export function merchantTail(a: Assumptions, revKw: number, ctx: Ctx = {}): { years: number; from: number; to: number; pv: number } {
   const dy = debtYears(a);
   let pv = 0;
-  for (let t = dy + 1; t <= a.life; t++) pv += (revenueInYear(a, revKw, t, ctx) - a.fom - augmentationCost(a, t, ctx)) / (1 + a.hurdle / 100) ** t;
+  for (let t = dy + 1; t <= a.life; t++) pv += (revenueInYear(a, revKw, t, ctx) - a.fom - augmentationCost(a, t, ctx) - taxInYear(a, revKw, t, ctx)) / (1 + a.hurdle / 100) ** t;
   return { years: Math.max(0, a.life - dy), from: dy + 1, to: a.life, pv };
 }
 
@@ -305,10 +337,11 @@ export function resultOf(a: Assumptions, revKw: number, ctx: Ctx = {}): Result {
 
 /** The assumptions the sensitivity draws for a scenario: the contract's two only with a contract (session 211);
  * session 297: the credit's row only with a credit, the stress row only with a repeat, the fade's three only under
- * the fade method, and the method itself never. At the defaults the ten rows of session 208. */
+ * the fade method, and the method itself never; chain 795: the tax rate's row only with a tax. At the defaults the ten
+ * rows of session 208 and the tax rate's. */
 export const sensitivityKeys = (a: Assumptions): Key[] => KEYS
   .filter((k) => !(k === "cshare" || k === "cprice") || (a.cshare ?? 0) > 0)
-  .filter((k) => k !== "method" && (k !== "itc" || (a.itc ?? 0) > 0) && (k !== "stress" || (a.stress ?? 0) > 0) && (!["fade", "aug", "augcost"].includes(k) || (a.method ?? 0) === 1));
+  .filter((k) => k !== "method" && (k !== "tax" || (a.tax ?? 0) > 0) && (k !== "itc" || (a.itc ?? 0) > 0) && (k !== "stress" || (a.stress ?? 0) > 0) && (!["fade", "aug", "augcost"].includes(k) || (a.method ?? 0) === 1));
 export type Side = { value: number; npv: number };
 export type Bar = { key: Key; label: string; step: string; base: number; down: Side | null; up: Side | null; size: number };
 /** The sensitivity of the net present value: each assumption moved by its stated step down and up, the others held
@@ -417,9 +450,10 @@ export function paybackYear(fl: number[]): number | null {
 /** NPV per dollar of equity paid in: the NPV over the equity; null when no equity is paid in. */
 export const npvPerEquity = (a: Assumptions, v: number): number | null => (equityIn(a) > 0 ? v / equityIn(a) : null);
 
-export type YearRow = { t: number; income: number; afterCosts: number; debt: number; afterDebt: number; balance: number };
+export type YearRow = { t: number; income: number; afterCosts: number; debt: number; tax: number; afterDebt: number; balance: number };
 /** The years of a scenario, 1 to the life, USD per kW: the income (the contract and the market), the income less
- * fixed O&M, the debt payment, what is left after it (the cash flow to equity of that year), and the debt still owed at
+ * fixed O&M, the debt payment, the federal income tax (chain 795; negative in a year of loss), what is left after both
+ * (the cash flow to equity of that year, the one flows() holds), and the debt still owed at
  * the end of the year (level payments: each pays the year's interest and the rest repays). */
 export function projection(a: Assumptions, revKw: number, ctx: Ctx = {}): YearRow[] {
   const ds = debtService(a), dy = debtYears(a), r = a.rate / 100;
@@ -428,9 +462,9 @@ export function projection(a: Assumptions, revKw: number, ctx: Ctx = {}): YearRo
   for (let t = 1; t <= a.life; t++) {
     const income = incomeInYear(a, revKw, t, ctx);
     const costs = a.fom + augmentationCost(a, t, ctx);  // session 297: the augmentation paid that year counts as a cost
-    const debt = t <= dy ? ds : 0;
+    const debt = t <= dy ? ds : 0, tax = taxInYear(a, revKw, t, ctx);
     balance = t <= dy ? Math.max(0, balance * (1 + r) - ds) : 0;
-    out.push({ t, income, afterCosts: income - costs, debt, afterDebt: income - costs - debt, balance });
+    out.push({ t, income, afterCosts: income - costs, debt, tax, afterDebt: income - costs - debt - tax, balance });
   }
   return out;
 }
@@ -544,6 +578,8 @@ export const NO_RANGE: Partial<Record<Key, string>> = {
   cycles: "the model's rule, one a day; the other steps are the reader's",
   // session 314 (the owner's ruling of 19 October 2026): the contract takes no sourced range; the percent step moves it
   cshare: "the reader's own term, no published case; the percent step moves it", cprice: "the reader's own term, no published case; the percent step moves it",
+  // chain 795
+  tax: "the federal statute's one rate, 21 percent; the percent step moves it",
   // session 297
   itc: "the project's own credit, none published as a range", method: "a choice, not a figure", fade: "Lazard's 2.6 percent; the ATB states no rate", aug: "a choice, not a figure",
   augcost: "the ATB's one figure, USD 241 per kWh", stress: "the reader's own number of repeats",

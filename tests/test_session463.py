@@ -108,7 +108,7 @@ class TheReplication(unittest.TestCase):
         out = r.stdout
         for line in ("revenue, last twelve months, USD per kW: 59.85", "price received, weighted by generation, USD per MWh: 23.27",
                      "capture rate, percent of the flat average: 72", "debt coverage, last twelve months, times: 0.67",
-                     "NPV at the hurdle rate, USD million for 100 MW: -76.66", "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 61.50"):
+                     "NPV at the hurdle rate, USD million for 100 MW: -52.61", "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 56.47"):
             self.assertIn(line, out)
 
 
@@ -116,7 +116,7 @@ class NothingMoved(unittest.TestCase):
     def test_the_defaults_are_as_they_were(self):
         fin = src("site", "lib", "seller", "finance.ts")
         self.assertIn("export const HURDLE = 12;", fin)
-        self.assertIn("hurdle: HURDLE, cshare: 0, cprice: 0, ppa: costs.life, itc: 0, ptc: 0 };", fin)
+        self.assertIn("hurdle: HURDLE, tax: TAX_RATE, cshare: 0, cprice: 0, ppa: costs.life, itc: 0, ptc: 0 };", fin)
         self.assertIn("export const BATTERY_DEG = 2.6;", fin)
 
     def test_no_dash(self):
