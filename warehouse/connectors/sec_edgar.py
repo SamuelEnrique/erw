@@ -274,6 +274,20 @@ def same_entity(a, b):
     return bool(a) and n(a) == n(b)
 
 
+def parents_filings(cik, name, facts, listed):
+    """Session 11805 (chain 790, the equities audit's finding 1 of 28 November 2026): the filings of a company's own
+    companyfacts file that are another listed company's. The SEC keeps a joint 10-Q or 10-K in the file of one of its
+    filers, and for a subsidiary listed by a preferred share that file can be named for the parent and hold the parent's
+    consolidated figures (Consumers Energy's file is named CMS ENERGY CORPORATION and holds CMS's 10-Q of September 2026,
+    Southern California Edison's Edison International's, Pacific Gas and Electric's PG&E Corp's, Entergy Arkansas's
+    Entergy's). When the file does not name this company, a filing sent under another listed company's number (an accession
+    number's first ten digits) is that company's, and none of its figures is this one's. An empty set for a company whose
+    file names it. `listed`: the CIKs of the list."""
+    if same_entity(facts.get("entityName", ""), name):
+        return set()
+    return {a for a in accns_and_newest(facts)[0] if a and a[:10] != cik and a[:10] in listed}
+
+
 def directory_ids():
     p = os.path.join(ip.OUT_DIR, "company_directory.csv")
     if not os.path.exists(p):
@@ -537,7 +551,8 @@ def run_fundamentals(client, log, run_id, retrieved, limit=None):
     zf = zipfile.ZipFile(os.path.join(RAW, zips[-1])) if zips else None
     frames, asked, failed, joined = [], 0, [], []
     co_fresh = set()   # co-registrants' files asked again this run (once each)
-    for cik, ticker in zip(u["cik"], u["ticker"]):
+    listed, parents = set(u["cik"]), []
+    for cik, ticker, name in zip(u["cik"], u["ticker"], u["name"]):
         try:
             n0 = client.n
             facts = facts_of(client, cik, fdir, cik in refresh, log)
@@ -546,6 +561,13 @@ def run_fundamentals(client, log, run_id, retrieved, limit=None):
             failed.append(str(e))
             continue
         if facts is None:
+            continue
+        theirs = parents_filings(cik, name, facts, listed)
+        if theirs:   # session 11805: the parent's figures are not the subsidiary's; its own later filings are not read
+            parents.append(f"{ticker}: {len(theirs)} of the file's filings are another listed company's")
+            rows = fundamentals_rows(cik, ticker, facts, retrieved, only_accns=accns_and_newest(facts)[0] - theirs)
+            if len(rows):
+                frames.append(rows)
             continue
         frames.append(fundamentals_rows(cik, ticker, facts, retrieved))
         # docs/methods/equities.md, "Joint filings" (done-line request 579): a 10-Q or 10-K of the company's own, for a
@@ -576,6 +598,8 @@ def run_fundamentals(client, log, run_id, retrieved, limit=None):
                     frames.append(rows)
                     joined.append(f"{ticker} {accn} from {other}")
                     break
+    if parents:
+        log(f"  files that hold a parent's filings, left out: {'; '.join(parents)}")
     if joined:
         log(f"  joint filings read from a co-registrant's file: {len(joined)} ({'; '.join(joined[:8])})")
     if failed:
