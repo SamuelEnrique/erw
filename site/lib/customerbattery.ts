@@ -10,7 +10,7 @@
 //   shaves the peak   it discharges through the customer's peak, so the meter's highest demand is lower
 //   shifts energy     it charges in the off-peak hours and discharges in the peak hours
 // What it assumes, stated on the page: the customer's peak falls in the peak-rate hours; the battery knows when the
-// peak comes and is full when it does; one full cycle on each day it runs; the demand charge is set by one monthly
+// peak comes and is full when it does; one cycle on each day it runs, no more than the peak kW times the peak hours; the demand charge is set by one monthly
 // peak. A real bill has ratchets, seasons and riders this does not know.
 
 export type Field = { key: keyof Inputs; label: string; unit: string; hint: string; start?: string; min: number; max: number; zero?: boolean };
@@ -68,6 +68,8 @@ export type Result = {
   demandBefore: number;        // USD a month, the demand charge without the battery
   hours: number;               // the battery's duration
   breakEvenRate: number;       // the peak rate at which shifting just pays, USD per kWh
+  capped: boolean;             // the energy moved was capped (entry 13) at the peak kW times the peak hours
+  capKwh: number;              // that cap, kWh a day
 };
 
 /** The saving. A pure function of what was typed. */
@@ -77,9 +79,12 @@ export function saving(x: Inputs): Result {
   const shavedKw = Math.min(x.batteryKw, byEnergy, x.peakKw);
   const limit: Result["limit"] = shavedKw === x.peakKw ? "peak" : shavedKw === x.batteryKw ? "power" : "energy";
   const demandSaved = shavedKw * x.demandCharge;
-  // one cycle a day: the whole battery out in the peak hours, and that much over the round trip back in off-peak
-  const dischargedKwh = x.batteryKwh;
-  const chargedKwh = x.batteryKwh / eta;
+  // one cycle a day: the battery out in the peak hours, and that much over the round trip back in off-peak
+  // entry 13, decided by chain 795 on 29 November 2026: the energy moved each day is capped at the peak kW times the peak
+  // hours, the most a building that never draws over its peak can take in those hours
+  const capKwh = x.peakKw * x.peakHours, capped = x.batteryKwh > capKwh;
+  const dischargedKwh = Math.min(x.batteryKwh, capKwh);
+  const chargedKwh = dischargedKwh / eta;
   const shiftPerDay = dischargedKwh * x.peakRate - chargedKwh * x.offPeakRate;
   const shifts = shiftPerDay > 0;
   // when shifting does not pay, the battery still cycles for the peak: the energy it loses on the round trip is a cost
@@ -90,7 +95,7 @@ export function saving(x: Inputs): Result {
   return {
     shavedKw, limit, demandSaved, dischargedKwh: shifts ? dischargedKwh : cyclesForPeak, chargedKwh: shifts ? chargedKwh : cyclesForPeak / eta,
     shiftPerDay, shifts, energySaved, cyclesForPeak, monthSaved, yearSaved: monthSaved * 12,
-    demandBefore: x.peakKw * x.demandCharge, hours: x.batteryKwh / x.batteryKw, breakEvenRate: x.offPeakRate / eta,
+    demandBefore: x.peakKw * x.demandCharge, hours: x.batteryKwh / x.batteryKw, breakEvenRate: x.offPeakRate / eta, capped, capKwh,
   };
 }
 

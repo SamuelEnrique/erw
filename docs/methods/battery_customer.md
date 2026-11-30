@@ -45,8 +45,8 @@ Write P for the peak (kW), D for the demand charge (USD per kW a month), p and q
 1. **What comes off the peak** is the smallest of three: K (the battery's power), E / H (its energy spread over the peak's hours) and P (the peak itself). The page names which one set it. On a tie the peak itself is named first, then the power, then the energy.
 2. **Saved on the demand charge, a month**: that many kW times D. The demand charge before the battery is P times D.
 3. **The battery's duration** is E / K hours.
-4. **One full cycle, a day**: E kWh out in the peak-rate hours and E / r kWh in at the off-peak rate. Its worth a day is E x p less (E / r) x q.
-5. **Moving energy pays** when that worth is above zero, which is when p is above q / r. Then the saving from energy, a month, is the day's worth times n, and the page shows E out and E / r in.
+4. **One cycle, a day**: O kWh out in the peak-rate hours and O / r kWh in at the off-peak rate, where O is the smaller of E and P x H, the most a building that never draws over its peak can take in those hours (decided by chain 795 on 29 November 2026; until then O was E, whatever the building used). Its worth a day is O x p less (O / r) x q.
+5. **Moving energy pays** when that worth is above zero, which is when p is above q / r. Then the saving from energy, a month, is the day's worth times n, and the page shows O out and O / r in. When O is below E the page also says what the battery holds and what the building takes.
 6. **When it does not pay**, the battery is run only for the peak: (what comes off the peak) x H kWh out on each day it runs, that over r in. The saving from energy is then that out times p, less that in times q, times n: zero or a cost, shown with its minus sign. The page prints the peak rate at which moving energy would begin to pay, q / r.
 7. **Saved a month** is the demand saving plus the energy saving. **Saved a year** is twelve times the month, before rounding (so the year shown can differ by a few dollars from twelve times the month shown: USD 5,608 a month and USD 67,302 a year in the browser proof's case, where twelve times 5,608 is 67,296).
 
@@ -54,7 +54,7 @@ Write P for the peak (kW), D for the demand charge (USD per kW a month), p and q
 
 ## 4. Every figure the page prints
 
-For a case with all nine fields filled, the page prints 30 numbers when moving energy pays and 28 when it does not. The keys are those of `replication/battery_customer/page_figures.json`.
+For a case with all nine fields filled, the page prints 30 numbers when moving energy pays and 28 when it does not (and, when rule 4's cap holds, the battery's energy, the cap, the peak and its hours once more, which are in no case of the replication). The keys are those of `replication/battery_customer/page_figures.json`.
 
 | Where | Key | Figure | Rule (section 3) |
 |---|---|---|---|
@@ -82,7 +82,7 @@ The page lists these 10 in its "Decisions on this page" block (`site/app/battery
 | Two energy rates; the battery discharges at the peak rate and charges at the off-peak rate; charging sets no new peak | The two numbers typed | Seattle City Light and Salt River Project each price three periods |
 | The round trip | 86 percent, changed in the field | Lazard, *Levelized Cost of Energy+*, June 2025, page 43 (86 percent is the low end of its range); the Annual Technology Baseline 2025 gives 85. Both are figures for batteries on the grid, the same 86 percent as What a battery earns (`battery_earns_algorithm.md`). The home battery game (`/play/battery`) starts at 90 percent, inside the 88 to 91 percent the same Lazard report gives for a home battery standing alone (`site/lib/battery.ts`); no figure for a commercial customer's battery was read (session 7513) |
 | The days a month the battery runs | 21 days, changed in the field | The calendar: 2026 has 261 weekdays, 21.75 a month, about 21 less a tariff's holidays. Salt River Project counts Monday to Friday; Seattle City Light Monday to Saturday, 25.6 a month in 2026 |
-| One full cycle on each day it runs when moving energy pays, whatever the building uses in the peak-rate hours | One cycle a day | A choice of session 88. NREL calls a cycle every day a worst case for the energy used (section 7) |
+| One cycle on each day it runs when moving energy pays, the battery's energy or the building's peak through the peak's hours, whichever is smaller | One cycle a day, capped at the peak kW times the peak hours (decided by chain 795 on 29 November 2026) | The cap needs no field the page does not ask for; it is an upper bound on what the building can take in those hours. A choice of session 88 without the cap. NREL calls a cycle every day a worst case for the energy used (section 7) |
 | Moving energy is counted only when it pays (p above q / r); when it does not, the battery cycles for the peak alone and the loss is a cost | Decided by the two rates | Arithmetic. Austin Energy's secondary voltage rates have one price for every hour |
 | The year is the month typed, twelve times | Twelve months alike | A choice of session 88. Section 6 measures it on a tariff with seasons |
 | The saving on the bill only: no price of the battery, upkeep, wear, taxes, riders, fixed charges, solar or program payment | Left out | A choice of session 88, on the page under "What it leaves out" |
@@ -97,7 +97,7 @@ The replication's nine tariff cases (section 8) were typed from four utilities' 
 - **Two charges on one kW.** Austin Energy bills USD 10.32 and USD 5.03 on each billed kW; the case types USD 15.35.
 - **The starting hours.** For a reader who leaves the field as it opens, a 2 hour battery saves half as much as it did at 2 hours: Austin Energy's smaller case reads USD 4,326 a year at 4 hours and 8,931 at the 2 the case types, its larger 25,956 and 53,286; a 4 hour battery's year does not move (`tests/test_alt_battery_customer_1.py`).
 - **One price for every hour.** At Austin Energy the energy saving is a cost: USD 23.24 a month against USD 767.50 from the peak in the smaller case (3 percent), USD 114.52 against USD 4,555.00 in the larger.
-- **A battery larger than the load.** Rule 4 moves the whole battery every day whatever the building uses in the peak-rate hours. A battery that holds more than the building uses in those hours could not discharge it all behind the meter. The tool does not know the building's use, so it cannot cap it (fault row 4).
+- **A battery larger than the load.** A battery that holds more than the building uses in the peak-rate hours could not discharge it all behind the meter (fault row 4). The tool does not know the building's use, so rule 4 caps it at the most the building could take: its peak through the hours the peak lasts. None of the published cases moves. The oversized example (a 50 kW peak, a 200 kW and 800 kWh battery, the browser proof's rates) saves USD 16,825.41 a year where it read USD 34,901.65, and USD 502.12 a month from energy where it read 2,008.47 (`tests/test_alt_battery_customer_4.py`). A building that draws less than its peak in those hours takes less still.
 
 ## 7. The cross-check (16 November 2026)
 
