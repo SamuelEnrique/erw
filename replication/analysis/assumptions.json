@@ -61,9 +61,9 @@
   "change": "a person picks another choice in /research's request flow (\"Or choose a finding and its inputs\"); the data machine runs the card again"
  },
  "impact_study_control": {
-  "value": "nyiso_nyc_rt",
+  "value": "spp_south_da",
   "unit": "",
-  "source": "site/data/findings/catalogue.json, the card's default input (NYISO New York City, real time; held under NYISO's terms since 21 October 2026, so the control's figures print \"license needed\")",
+  "source": "site/data/findings/catalogue.json, the card's default input (SPP South Hub, day ahead; from 28 November 2026, done-line request 591: it was NYISO New York City's real-time price, held under NYISO's terms since 21 October 2026, and a held grid's prices are not computed with)",
   "change": "a person picks another choice in /research's request flow (\"Or choose a finding and its inputs\"); the data machine runs the card again"
  },
  "impact_study_event": {

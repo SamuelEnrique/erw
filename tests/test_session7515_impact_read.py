@@ -54,16 +54,17 @@ class TheTaxableValue(unittest.TestCase):
         on = self.scenario({**NEVADA, "iaval": "1"})
         off = self.scenario(NEVADA)
         cost = 4956.83 * 36 * 1000
-        for i in (0, 10, 17):
+        for i in (0, 10, 19):
             tax_on, value_on, _ = self.m.property_tax(self.P, on, i)
             tax_off, value_off, _ = self.m.property_tax(self.P, off, i)
             share = 1 - i / 60
             self.assertAlmostEqual(value_on, cost * share, delta=1e-3)
             self.assertAlmostEqual(value_on, value_off, delta=1e-6)
             self.assertAlmostEqual(tax_on, 0.45 * tax_off, delta=1e-6)
-        # the nineteenth and later operating years are past the 20 years counted from the first construction year
-        tax_on, value_on, _ = self.m.property_tax(self.P, on, 18)
-        tax_off, value_off, _ = self.m.property_tax(self.P, off, 18)
+        # the 21st and later operating years are past the 20 years, counted from the first operating year (decided by
+        # chain 795 on 29 November 2026; from the first construction year until then)
+        tax_on, value_on, _ = self.m.property_tax(self.P, on, 20)
+        tax_off, value_off, _ = self.m.property_tax(self.P, off, 20)
         self.assertAlmostEqual(tax_on, tax_off, delta=1e-6)
         self.assertAlmostEqual(value_on, value_off, delta=1e-6)
 

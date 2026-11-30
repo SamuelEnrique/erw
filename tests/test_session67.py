@@ -262,6 +262,9 @@ class Site(unittest.TestCase):
     # methods notes went to review; three pages stayed open. Session 166 (the owner's instruction of 8 October 2026):
     # those three went to review too; no page is live
     LIVE = []
+    # chain 795: the menu pages in review by default, with no line of their own: site/lib/release.ts is changed on
+    # Samuel's word only. statusOf answers "review" for a path with no entry
+    BY_DEFAULT = ("/ai-energy", "/conditions", "/congestion", "/equities", "/forecast", "/industry", "/states")
     LOCKED = ["/cost-of-power/battery", "/network", "/storage"]   # the three that were open until session 166: each keeps its own line
 
     def release(self):
@@ -285,6 +288,9 @@ class Site(unittest.TestCase):
                 path = path[:i]
         for h in sorted(hrefs):
             self.assertEqual(status(h), "live" if h in self.LIVE else "review", h)
+            if h in self.BY_DEFAULT:
+                self.assertFalse(any(h == k or h.startswith(k + "/") for k in rel), h)
+                continue
             self.assertTrue(any(h == k or h.startswith(k + "/") for k in rel), f"{h} has no line in the release list")
         self.assertEqual(rel["/board"], "review")  # the price board included
         for g in ("ercot", "caiso", "pjm", "nyiso", "isone", "miso", "spp"):

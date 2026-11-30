@@ -108,7 +108,7 @@ class ThePage(unittest.TestCase):
         for op in OPS:
             self.assertIn(f"@/data/conditions/{op}.json", s)
         self.assertIn("index: false", src("site", "app", "conditions", "page.tsx"))
-        self.assertNotIn('"/conditions"', src("site", "lib", "release.ts"))
+        self.assertNotIn('"/conditions"', src("site", "lib", "release.ts"))   # in review without a line of its own
         self.assertIn('"/conditions"', src("site", "scripts", "check-routes.mjs"))
 
 

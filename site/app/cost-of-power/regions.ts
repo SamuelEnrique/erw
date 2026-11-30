@@ -55,7 +55,7 @@ export const KIND_PLURAL: Record<Kind, string> = { region: "regions", operator: 
 /** A row's kind in a word, beside its name. */
 export const KIND_SHORT: Record<Kind, string> = { region: "region", operator: "operator", ba: "authority" };
 export const KIND_TIP: Record<Kind, string> = {
-  region: "One of the 13 regions the Energy Information Administration (EIA) groups the balancing authorities into; its counts are its member authorities', summed where a count is a sum.",
+  region: "One of the 13 regions the Energy Information Administration (EIA) groups the balancing authorities into; its counts are its member authorities', summed where a count is a sum; its prices are those of the reference hub of the market among its members.",
   operator: "One of the seven market operators (CAISO, ERCOT, SPP, MISO, PJM, NYISO, ISO-NE), by its own authority and its own published tables.",
   ba: "A balancing authority that is not itself a market operator and whose highest hourly demand in the last 12 whole months is at least the floor the file names.",
 };
@@ -165,6 +165,30 @@ export function periodWords(period: string | null | undefined): string {
     .replace(/(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})/g, (_m, a: string, b: string) => `${dayWords(a)} to ${dayWords(b)}`)
     .replace(/\b(\d{4})\.\.(\d{4})\b/g, "$1 to $2")
     .replace(/(^|[^\d-])(\d{4}-\d{2}-\d{2})(?![\d-])/g, (_m, pre: string, d: string) => `${pre}${dayWords(d)}`);
+}
+/** The clock of a period of days: the builder's periods are UTC days (the method note, "The period"), and a reader's
+ *  own clock would put each end some hours away (session 11415, the audit of 28 November 2026, finding 3). */
+export const periodClock = (period: string | null | undefined): string => (period && /\d{4}-\d{2}-\d{2}\.\.\d{4}-\d{2}-\d{2}/.test(period) ? ", UTC days" : "");
+/** The words of the three reference hubs the table's prices are read at (the builder's HUBS, the first of each). */
+export const REF_HUB_WORDS: Record<string, string> = {
+  "ercot:HB_HUBAVG": "ERCOT Hub Average", "caiso:TH_SP15_GEN-APND": "CAISO SP15 trading hub", "spp:SPPNORTH_HUB": "SPP North Hub",
+};
+export const refHubWords = (ref: string | null | undefined): string | null => (ref ? REF_HUB_WORDS[ref] ?? ref : null);
+/** What a column's hover adds to its name, period and source, where the figure would be misread without it (finding 3
+ *  of the audit of 28 November 2026): where a price is read, the clock of its hours and the dollars it is in; that the
+ *  queue is of generators, not of loads. */
+export function columnNote(col: Pick<Column, "key" | "section" | "unit">): string {
+  if (col.section === "price") return "Each place's figure is at its reference hub (ERCOT Hub Average, CAISO SP15 trading hub, SPP North Hub; a region takes its market's): a trading hub, not the price where a load settles. Hours in UTC; each hour's own dollars, not adjusted for inflation.";
+  if (col.section === "congestion") return "At each place's reference hub (ERCOT Hub Average, CAISO SP15 trading hub, SPP North Hub).";
+  if (col.section === "queue") return "Berkeley Lab's queue holds generators and storage asking to connect to the grid, not loads: a large load's own wait is not in it.";
+  return "";
+}
+/** Words for a trend's first and last month when they are different months of the year (finding 4 of the audit of
+ *  28 November 2026): their gap holds the season, not only a change. Takes "YYYY-MM-01" or "YYYY-MM". */
+export function seasonWords(first: string, last: string): string {
+  const a = first.slice(5, 7), b = last.slice(5, 7);
+  if (!/^\d{2}$/.test(a) || !/^\d{2}$/.test(b) || a === b) return "";
+  return ` ${monthWords(first.slice(0, 7))} and ${monthWords(last.slice(0, 7))} are different months of the year, so the gap between them holds the season, not only a change.`;
 }
 /** A month the file names ("2026-10") as words. */
 export const monthWords = (m: string): string => { const x = m.match(/^(\d{4})-(\d{2})$/); return x ? `${MONTHS[Number(x[2]) - 1] ?? x[2]} ${x[1]}` : m; };
@@ -293,7 +317,7 @@ export function tableCsv(table: TableFile, rows: TableRow[], cols: Column[], add
   const head = [
     `# Energy Research Warehouse (ERW): "Where the next gigawatts can go", the places side by side, the rows and columns shown on ${address}`,
     `# Page files built ${table.built}; contract docs/state/page_files_siting_regions.md${table.method ? `; method ${table.method}` : ""}. Each count is as its publisher printed it, or a plain arithmetic of it; nothing is scored or ranked.`,
-    ...cols.map((c) => { const a = columnAbout(table, colIndex(table, c.key)); return `# ${c.key}: ${c.label}${unitWords(c.unit) ? `, ${unitWords(c.unit)}` : ""}${a.period ? `; ${periodWords(a.period)}` : ""}${a.src && table.sources[a.src]?.table ? `; ERW table ${table.sources[a.src].table}` : ""}`; }),
+    ...cols.map((c) => { const a = columnAbout(table, colIndex(table, c.key)), note = columnNote(c); return `# ${c.key}: ${c.label}${unitWords(c.unit) ? `, ${unitWords(c.unit)}` : ""}${a.period ? `; ${periodWords(a.period)}${periodClock(a.period)}` : ""}${a.src && table.sources[a.src]?.table ? `; ERW table ${table.sources[a.src].table}` : ""}${note ? `. ${note}` : ""}`; }),
   ];
   const body = rows.map((r) => [r.id, r.kind, r.name, ...cols.flatMap((c) => {
     const x = readCell(table, r, colIndex(table, c.key));

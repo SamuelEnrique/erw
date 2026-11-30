@@ -54,6 +54,8 @@ type Props = {
   tableFirst?: boolean;
   /** session 1880: write says(i) on the hover card under the values */
   saysOnCard?: boolean;
+  /** the word over a stacked category that holds no value at all (chain 795); without it the sum of none, 0, is written */
+  nullFigure?: string;
 };
 
 const PLOT = 228, L0 = 60, R = 12, TOP = 34, LINE = 12;
@@ -79,7 +81,7 @@ export function wrapLabel(label: string, width: number, size = 11): string[] {
   return lines.length ? lines : [label];
 }
 
-export function SeriesChart({ id, title, unit, categories, series, kind, scale, fmt = plain, note, tip, says, partialWords = "Incomplete period", tableFirst = false, saysOnCard = false }: Props) {
+export function SeriesChart({ id, title, unit, categories, series, kind, scale, fmt = plain, note, tip, says, partialWords = "Incomplete period", tableFirst = false, nullFigure, saysOnCard = false }: Props) {
   const [table, setTable] = useState(tableFirst);
   const [hover, setHover] = useState<number | null>(null);
   const wrap = useRef<HTMLElement>(null);
@@ -137,10 +139,11 @@ export function SeriesChart({ id, title, unit, categories, series, kind, scale, 
     const up = series.reduce((a, s) => a + Math.max(0, s.values[i] ?? 0), 0);
     return (broken && totals[i] > hi ? TOP : y(capped(Math.max(up, useLog ? lo : 0)))) - 6;
   });
+  const figureOf = (i: number) => (nullFigure !== undefined && series.every((s) => s.values[i] === null) ? nullFigure : fmt(totals[i]));
   const figureShown: boolean[] = [];
   categories.forEach((_c, i) => {
-    const tw = textWidth(fmt(totals[i]));
-    const prev = i > 0 && figureShown[i - 1] ? textWidth(fmt(totals[i - 1])) : 0;
+    const tw = textWidth(figureOf(i));
+    const prev = i > 0 && figureShown[i - 1] ? textWidth(figureOf(i - 1)) : 0;
     const meets = prev > 0 && Math.abs(figureY[i] - figureY[i - 1]) < LINE && (tw + prev) / 2 > bw - 2;
     figureShown.push(tw <= bw * 1.5 && !meets);  // a figure too wide to write is not a neighbour to give way to
   });
@@ -239,7 +242,7 @@ export function SeriesChart({ id, title, unit, categories, series, kind, scale, 
               if (v >= 0) { segs.push({ v0: up, v1: up + v, k }); up += v; }
               else { segs.push({ v0: down + v, v1: down, k }); down += v; }
             });
-            const figure = fmt(totals[i]);
+            const figure = figureOf(i);
             const sub = subOf(c);
             return (
               <g key={c.label}>

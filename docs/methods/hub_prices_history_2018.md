@@ -10,7 +10,7 @@ Day-ahead hourly and real-time prices at the main hubs `iso_hub_prices_history` 
 
 | Operator | In it | Why |
 |---|---|---|
-| SPP | yes: SPPNORTH_HUB, `spp_dam` and `spp_rtm` | its portal's file browser keeps the daily files back past 2018 |
+| SPP | yes: SPPNORTH_HUB and, from session 11200, SPPSOUTH_HUB, `spp_dam` and `spp_rtm` | its portal's file browser keeps the daily files back past 2018; South Hub was pulled for the same span on 28 November 2026 (predict data request 21: every day of both markets, as North) |
 | CAISO | no | OASIS keeps about 39 months: asked for 1 July 2018 it answers "No data found" (session 7803's trial), the reason `iso_hub_prices_history` starts on 6 July 2023 |
 | NYISO | not pulled | license needed under the hold of 21 October 2026 (`docs/licenses.md`) |
 | ISO-NE | not pulled | license needed under the same hold |
@@ -25,3 +25,5 @@ The four left out are under "For Samuel's ruling" in session 7801's report, defa
     python warehouse/lock.py run --task <task> -- <python> warehouse/connectors/hub_history_2018.py --from runs/c401/hub2018
 
 The backfill writes to its own folder (its raw files under it), never to `warehouse/output`; the second step writes the table under the data lock. Not in the daily run: the span is closed.
+
+Session 11200 (chain 760, five-tools data request 103): SPP South Hub added the same way, `hub_history.py backfill --iso spp --hub SPPSOUTH_HUB --start 2018-07-01 --until 2023-07-06 --out-dir runs/c760/spp_south_2018` into a folder seeded with this table (so North was not asked again), then `hub_history_2018.py --from runs/c760/spp_south_2018` under the lock.

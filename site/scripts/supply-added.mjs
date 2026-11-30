@@ -5,9 +5,13 @@
 // are the two stand-ins a draw of the whole page needs to be the same on any day: a clock that stands still, and an
 // answer for the one read the page makes of the live set (the catalogue, for its line of downloads).
 
-/** The page without what session 8430 added. */
+/** The page without what session 8430 added, and without what chain 795 added (the box of two grids side by side under the
+ *  burn table, inside its own marks, and its line of the decisions block, with the block's count). */
 export function withoutSupplyAdded(html) {
-  return html.replace(/<section data-whole-country="supply"[\s\S]*?<span data-whole-country-end="1"><\/span>/g, "");
+  return html.replace(/<section data-whole-country="supply"[\s\S]*?<span data-whole-country-end="1"><\/span>/g, "")
+    .replace(/<div id="ab" [\s\S]*?<span data-burn-ab-end="1"><\/span>/g, "")
+    .replace(/<li data-decision="burn-pair">[\s\S]*?<\/li>/g, "")
+    .replace(/data-decision-count="12"/, 'data-decision-count="11"');
 }
 
 /** The section alone, or "" when the page has none. */

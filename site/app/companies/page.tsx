@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { InputPanel, SourceLine, Tip, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
-import { KIND_ORDER, PAGE_SIZE, SORTS, filterRows, hrefOf, idTag, indexRows, mw, count, pageOf, plural, queryOf, sharedNames, stateLabel, statesCell, type CompanyIndex, type IndexRow, type Query, type Sort } from "@/lib/companydb";
+import { KIND_ORDER, PAGE_SIZE, SORTS, filterRows, hrefOf, idTag, indexRows, mw, count, pageOf, plural, queryOf, sharedNames, stateLabel, statesCell, vintageWords, type CompanyIndex, type IndexRow, type Query, type Sort } from "@/lib/companydb";
 import { companyIndex } from "@/lib/companydata";
 
 export const metadata: Metadata = { title: "Companies", robots: { index: false, follow: false } };
@@ -163,7 +163,7 @@ export default async function Companies({ searchParams }: { searchParams: Promis
                     <td className="px-3 py-1.5 text-right">{figureCell(r, "planned_mw", sourceOf("planned_mw: EIA-860M planned generators' nameplate"))}</td>
                     <td className="px-3 py-1.5 text-right">{figureCell(r, "queue_mw", sourceOf("queue_mw: ERCOT queue positions neither withdrawn nor completed"))}</td>
                     <td className="px-3 py-1.5 text-right">{r.n_policy_actions ? <Key id={r.id} col="n_policy_actions" raw={r.n_policy_actions} source={sourceOf("n_policy_actions: policy_actions rows")}>{count(r.n_policy_actions)}</Key> : <span className="text-muted">0</span>}</td>
-                    <td className="px-3 py-1.5 text-right">{figureCell(r, "footprint_mw", sourceOf("footprint_mw: operating, owned, planned and queue MW summed, a sort key; a jointly owned generator the company also operates counts twice, whole in operating MW and for its share in owned MW"))}</td>
+                    <td className="px-3 py-1.5 text-right">{figureCell(r, "footprint_mw", sourceOf("footprint_mw: operating, owned, planned and queue MW summed, a sort key; a jointly owned generator the company also operates counts once, whole in operating MW, its share in owned MW left out of the sum"))}</td>
                   </tr>
                 ))}
               </tbody>
@@ -177,7 +177,7 @@ export default async function Companies({ searchParams }: { searchParams: Promis
               {page < pages ? <Link href={hrefOf("/companies", q, { page: page + 1 })} rel="next">Next {PAGE_SIZE}</Link> : null}
             </nav>
           ) : null}
-          <SourceLine tables={["company_directory", "company_aliases", "company_links"]} note={<>Built {ix.built.slice(0, 10)} from the public rows of {ix.tables.length - held.length} of the {ix.tables.length} tables it reads ({held.length} held for a license add nothing), each input as the warehouse held it that day, so a figure is as of its input&apos;s own date and the dates differ (EIA-860M&apos;s monthly inventory, EIA-860 and EIA-861&apos;s annual files, the ERCOT queue and the NRC&apos;s list as last read); the method is <Link href="/data/methods/companies">docs/methods/companies.md</Link>.</>} />
+          <SourceLine tables={["company_directory", "company_aliases", "company_links"]} note={<>Built {ix.built.slice(0, 10)} from the public rows of {ix.tables.length - held.length} of the {ix.tables.length} tables it reads ({held.length} held for a license add nothing), each input as the warehouse held it that day, so a figure is as of its input&apos;s own date and the dates differ (EIA-860M&apos;s monthly inventory, EIA-860 and EIA-861&apos;s annual files, the ERCOT queue and the NRC&apos;s list as last read); the method is <Link href="/data/methods/companies">docs/methods/companies.md</Link>.{vintageWords(ix.sources) ? ` ${vintageWords(ix.sources)}` : ""}</>} />
         </div>
       </div>
     </ToolPage>

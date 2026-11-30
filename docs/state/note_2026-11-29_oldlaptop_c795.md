@@ -1,0 +1,35 @@
+# Note of chain 795 (29 and 30 November 2026), run on the desktop's second window
+
+Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-decided-menu.md`; progress: `docs/state/progress_c795.md`.
+
+## The two pages
+
+- Samuel's ten: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/for-samuel-2026-11-30.md
+- Every decision: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
+- The standing form: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/README.md
+
+## The counts (02:50 UTC)
+
+- 322 questions argued by fourteen agents (one for the change and one for the page as it is, in each of seven batches), then read cold by three more; 196 lines decided: 76 requested, 10 after the poster (all built), 2 to be built (data requests), 95 kept, 13 Samuel's. 166 defaults stand; 17 security and 44 license, publisher or key lines are put off.
+- The cold read marked about 55 lines. About 20 decisions changed. Three went to Samuel's page.
+
+## Requested (rows 162 to 202; 203 to 208 stand ready, frozen of `docs/state/landing_request_oldlaptop.md`)
+
+- The menu (row 162), then one row a tool. All of them merged together without a conflict (`erw-c795b`, 02:18 UTC, main `e8cf2a3f2`'s parents); the type check is clean but for files Next writes; every changed test passes with the node packages linked (702 passed, 47 skipped).
+- Rows that stack on another: 192 on 170, 194 on 164, 195 on 180, 197 on 185, 198 on 179.
+- Rows whose words are false until the desk rebuilds a file in the same landing: 166 (storage), 168 (conditions), 169 (demand), 172 (companies, its test fails until then), 186 (states), 187 (congestion), 188 (board), 189 (interconnection), 191 (peak premium).
+- Conflicts with gate 7: 172, 186, 197, and 193 and 196 only as main itself conflicts.
+
+## Waits for the poster
+
+- The after-tax NPV on the battery and generator pages (with an editable rate), the GPU at 1.275 kW, the trend's same month a year before, the regions' carbon floor, the queue sums rounded once, Rhode Island's order. Branches `wip/c795-tax`, `-datacenter`, `-allgrids`, `-queuesround`, `-policyri`: requested when the desktop's progress file says the freeze is over.
+
+## Found on the way
+
+- Several readied branches said "Samuel's ruling" where none was given, or "default on the site" where landing makes it false; every one requested is mended.
+- `wip/ready-forecast-nw-genonly` failed the type check; mended in row 180's head.
+- The wrong reason was the commonest fault the cold read found: a ruling of Samuel's cited for what it does not cover.
+
+## For Samuel
+
+- The ten items. Nothing else waits.

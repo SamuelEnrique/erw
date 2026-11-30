@@ -433,6 +433,10 @@ export const SUPPLY_DECISIONS: Decision[] = [
     text: "Weekly natural gas production is not shown: EIA publishes none of its own, and the weekly supply figures in its Natural Gas Weekly Update are S&P Global's, so the row reads \"licensed source needed\".",
     def: "The row greyed, licensed source needed.",
     source: "EIA's Natural Gas Weekly Update credits S&P Global for its weekly supply figures." },
+  { key: "burn-pair", session: "session 7726",
+    text: "Two grids' fuel burn can be set side by side over the weeks both hold, in a box under the burn table: the newest common week, A less B, and each grid's mean over the common weeks; the table keeps each grid's own newest week.",
+    def: "No pair chosen; the box draws none.",
+    source: "docs/methods/supply_and_trade.md, \"Fuel burned for power\"; decided by chain 795 on 29 November 2026 (ranked entry 103)." },
 ];
 
 /** /storage, battery storage (docs/methods/storage.md); its three tabs share the block. */
@@ -593,10 +597,10 @@ export const QUEUES_DECISIONS: Decision[] = [
     text: "A share is written only from at least 20 past requests and a median only from at least 5 dated ones; below that the cell reads \"not held\", since one project would move a smaller share by five points or more.",
     def: "20 requests for a share; 5 for a median.",
     source: "docs/methods/interconnection_queue_summary.md, \"When a figure is not written\"." },
-  { key: "years-to-operation", session: "session 95",
-    text: "Years to operation are the days from the request to the operation date over 365.25, for requests that reached operation with both dates in order; a request dated the other way round is left out, and ISO-NE, whose operating requests carry no date, has no median.",
-    def: "Dated requests only, both dates in order.",
-    source: "The data file's request and operation dates." },
+  { key: "years-to-operation", session: "session 95; the recent wait decided by chain 795 on 29 November 2026",
+    text: "Years to operation are the days from the request to the operation date over 365.25, for requests that reached operation with both dates in order; a request dated the other way round is left out, and ISO-NE, whose operating requests carry no date, has no median. Beside it, for a grid's every-technology view, stands the median of the requests that reached operation in the last three operation years, the figure the All grids tab draws, where at least 5 are dated.",
+    def: "Dated requests only, both dates in order; the recent wait (2023 to 2025 in the 2026 edition) beside the median of every year.",
+    source: "The data file's request and operation dates; docs/methods/siting.md, \"Time to connect\"." },
   { key: "what-not", session: "session 95",
     text: "The figures are of what the queues record: operators keep finished and withdrawn requests for different lengths of time, and the file holds no cost, developer, network upgrade or reason for a withdrawal, and no forecast of what will be built.",
     def: "What the queues record, nothing inferred.",

@@ -149,6 +149,13 @@ class TheRules(unittest.TestCase):
         self.assertEqual(out[f"series|eia930_all_demand|{e}|demand_mw|2026-11-08T10:00:00Z"], 42000)
         self.assertEqual(out[f"series|eia930_all_demand|{e}|demand_mw|2026-11-01T10:00:00Z"], 40000)
         self.assertEqual(out[f"series|eia930_all_generation|{e}|net_generation_mw|2026-11-08T09:00:00Z"], 41500)
+        # chain 795 (ranked entry 24): the hourly snapshot's demand where its hour is newer, the week before from the table
+        node = {"id": "ERCO", "demand_mw": 43000.0, "demand_ts": "2026-11-08T11:00:00Z", "demand_src": "hourly", "demand_recent": {"2026-11-08T11:00:00Z": 43000.0}}
+        hourly, _ = self.r.mix_now(demand, gen, ci, "ERCO", {"nodes": [node]})
+        self.assertEqual(hourly["netsnap|ERCO|demand_mw|2026-11-08T11:00:00Z"], 43000)
+        self.assertNotIn(f"series|eia930_all_demand|{e}|demand_mw|2026-11-08T10:00:00Z", hourly)
+        for other in ({**node, "demand_src": None}, {**node, "demand_ts": "2026-11-08T10:00:00Z", "demand_recent": {"2026-11-08T10:00:00Z": 43000.0}}):
+            self.assertEqual(self.r.mix_now(demand, gen, ci, "ERCO", {"nodes": [other]})[0], out)   # not the refresh's, or not newer: the table's
         self.assertEqual(top, "net_generation_natural_gas_mw")
         self.assertNotIn(f"series|eia930_all_generation|{e}|net_generation_wind_mw|2026-11-08T10:00:00Z", out)
         self.assertEqual(out[f"series|carbon_intensity_hourly|{e}|intensity_demand|2026-11-08T07:00:00Z"], 310.25)

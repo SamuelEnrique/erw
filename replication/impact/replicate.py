@@ -269,7 +269,7 @@ def property_tax(P, x, i):
                 continue
             if r.get("requires") == "option" and not option:
                 continue
-            if "years" in r and not x["build"] + i < r["years"]:
+            if "years" in r and not (i if r.get("years_from") == "operation" else x["build"] + i) < r["years"]:   # years_from: Nevada's years, from the first operating year
                 continue
             if "above_mw" in r and not mw > r["above_mw"]:
                 continue
@@ -332,6 +332,15 @@ def run(P, jedi, x):
             c[(m, e)] = rows[("construction", e, m)] / cost * spend_jedi * local * k
             o[(m, e)] = rows[("operations", e, m)] * basis_mw * local * (x["om"] / 100) * k
     sales_total = None if x["taxable"] is None else spend * (x["taxable"] / 100) * (x["sales"] / 100) * (1 - x["exempt"] / 100)
+    # the state's part at its own rate (no more than the rate typed), the rest local; an exemption that reaches the
+    # state's rate only (exempt_of) comes off the state's part alone
+    taxed = 0 if x["taxable"] is None else spend * (x["taxable"] / 100)
+    state_before = taxed * (min(x["sales"], P.sales.get(state, {}).get("state_rate", 0) * 100) / 100)
+    if P.exempt.get(state, {}).get(tech, {}).get("exempt_of") == "state":
+        sales_state = max(0, state_before - taxed * (x["sales"] / 100) * (x["exempt"] / 100))
+    else:
+        sales_state = state_before * (1 - x["exempt"] / 100)
+    split = {"state": None, "local": None} if sales_total is None else {"state": sales_state, "local": sales_total - sales_state}
     sev_year = None
     if tech == "natural_gas" and x["instate"] > 0 and x["gasprice"] is not None:
         mmbtu = x["mw"] * 8760 * x["cf"] * x["heat"] / 1000
@@ -373,15 +382,21 @@ def run(P, jedi, x):
     whole = held_any and not gap          # a life with a year not held has no property tax total
     sums = {"property": total("property", False) if whole else None, "sales": total("sales", False),
             "income": total("income", False), "severance": None if sev_year is None else total("severance", False)}
+    sums["split"] = split
     pv = {"earnings": total("earnings", True), "property": total("property", True) if whole else None, "sales": total("sales", True),
           "income": total("income", True), "severance": None if sev_year is None else total("severance", True)}
     pv["taxes"] = (pv["property"] or 0) + (pv["sales"] or 0) + pv["income"] + (pv["severance"] or 0)
+    # the note, section 12.1: a sum of 0 with a tax not held is not held, never 0
+    if pv["taxes"] == 0 and (pv["property"] is None or pv["sales"] is None or (tech == "natural_gas" and pv["severance"] is None)):
+        pv["taxes"] = None
     return {"c": c, "o": o, "years": years, "sums": sums, "pv": pv, "production": production}
 
 
-ROW_FIGURE = {"cjobs": "c:jobs:total", "ojobs": "o:jobs:total", "cearn": "c:earnings:total", "oearn": "o:earnings:total",
+ROW_FIGURE = {"cjobs": "c:jobs:total", "ojobs": "o:jobs:total", "cjobsite": "c:jobs:onsite", "ojobsite": "o:jobs:onsite",
+              "cearn": "c:earnings:total", "oearn": "o:earnings:total",
               "cout": "c:output:total", "oout": "o:output:total", "prop1": "y1:property", "propl": "sum:property",
-              "sales": "sum:sales", "income": "sum:income", "sev": "y1:severance", "pvtax": "pv:taxes", "pvearn": "pv:earnings"}
+              "sales": "sum:sales", "income": "sum:income", "sev": "y1:severance", "pvtax": "pv:taxes", "pvearn": "pv:earnings",
+              "salesst": "split:state", "saleslo": "split:local"}
 
 
 def table_figures(x, r):
@@ -391,9 +406,11 @@ def table_figures(x, r):
     for m in MEASURES:
         out[f"c:{m}:total"] = r["c"][(m, "total")]
         out[f"o:{m}:total"] = r["o"][(m, "total")]
+    out["c:jobs:onsite"], out["o:jobs:onsite"] = r["c"][("jobs", "onsite")], r["o"][("jobs", "onsite")]
     out["y1:property"] = first["property"]
     out["sum:property"] = r["sums"]["property"]
     out["sum:sales"] = r["sums"]["sales"]
+    out["split:state"], out["split:local"] = r["sums"]["split"]["state"], r["sums"]["split"]["local"]
     out["sum:income"] = r["sums"]["income"]
     out["y1:severance"] = first["severance"]
     out["pv:taxes"] = r["pv"]["taxes"]
@@ -436,12 +453,12 @@ def state_figures(P, jedi, tech, state, given):
             place += 1
             for e in ("onsite", "supply_chain", "induced"):
                 out[f"states:jobs:{place}:{st}:{e}"] = r["c"][("jobs", e)]
-    by_tax = sorted(per, key=lambda v: -v[1]["pv"]["taxes"])
+    by_tax = sorted(per, key=lambda v: -(v[1]["pv"]["taxes"] or 0))
     place = 0
     for i, (st, r) in enumerate(by_tax):
         if i < 10 or i >= n - 5 or st == state:
             place += 1
-            out[f"states:taxes:{place}:{st}"] = r["pv"]["taxes"]
+            out[f"states:taxes:{place}:{st}"] = r["pv"]["taxes"]   # None: not held, no bar
     out["states:rank"] = next(i for i, (st, _) in enumerate(per) if st == state) + 1
     out["states:count"] = n
     return out

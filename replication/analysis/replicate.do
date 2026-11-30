@@ -271,13 +271,13 @@ scalar imp_series_post = r(mean)
 
 summarize control_value if after == 0
 
-scalar c_pre = r(mean)
+scalar imp_control_pre = r(mean)
 
 summarize control_value if after == 1
 
-scalar c_post = r(mean)
+scalar imp_control_post = r(mean)
 
-scalar imp_did = (scalar(imp_series_post) - scalar(imp_series_pre)) - (scalar(c_post) - scalar(c_pre))
+scalar imp_did = (scalar(imp_series_post) - scalar(imp_series_pre)) - (scalar(imp_control_post) - scalar(imp_control_pre))
 
 gen tt = _n
 
@@ -648,6 +648,10 @@ replace replication = scalar(gsp_ercot_last_hr8) if card == "gas_sets_price" & f
 replace replication = scalar(imp_series_pre) if card == "impact_study" & field == "series_pre"
 
 replace replication = scalar(imp_series_post) if card == "impact_study" & field == "series_post"
+
+replace replication = scalar(imp_control_pre) if card == "impact_study" & field == "control_pre"
+
+replace replication = scalar(imp_control_post) if card == "impact_study" & field == "control_post"
 
 replace replication = scalar(imp_did) if card == "impact_study" & field == "did"
 

@@ -4,6 +4,7 @@ import { Brand } from "@/components/Brand";
 import { SiteLink } from "@/components/SiteLink";
 import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import fileJson from "@/data/queues.json";
+import connectJson from "@/data/siting/connect.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { QUEUES_DECISIONS } from "@/lib/decisions";
 import { GRIDS, TABLE, TECHS, choices, href, noneWithdrawn, onYears, outcome, peakActive, queueOf, two, viewOf, whole, withdrawnOf, yearsOf, type Grid, type QueueFile, type Tech, type View } from "@/lib/queues";
@@ -21,7 +22,17 @@ import { GRIDS, TABLE, TECHS, choices, href, noneWithdrawn, onYears, outcome, pe
 export const metadata: Metadata = { title: "The interconnection queue", robots: { index: false, follow: false } };
 
 const file = fileJson as unknown as QueueFile;
+// Session 7630 (entry 114, decided by chain 795 on 29 November 2026): Berkeley Lab's own summary of the 2026 edition,
+// "approximately 749 GW of storage", read at its publisher's address on 16 November 2026; and the active requests whose
+// battery part the file gives no MW (session 10213). Both are the 2026 edition's: no other edition draws them
+// (docs/methods/interconnection_queue_summary.md, "The cross-checks").
+const STORAGE_SUMMARY = { gw: 749, edition: "2026", url: "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics", read: "16 November 2026", unsized: { requests: 1507, gw: 326.2 } };
 const METHOD = "/data/methods/interconnection_queue_summary";
+// Session 7630 (entry 92, decided by chain 795 on 29 November 2026): the All grids tab's own file of waits, the requests that reached operation
+// in its operation years (Berkeley Lab's file by the same rules), each grid's median in months and its count; a second
+// wait beside the median over every year, for a grid's every-technology view, where the file holds a median
+const CONNECT = connectJson as unknown as { from: number; to: number; min_n: number; grids: Record<string, { n: number; median: number | null }> };
+const recentWait = (grid: string, tech: string) => { const g = CONNECT.grids[grid]; return tech === "all" && g && g.median !== null && g.n >= CONNECT.min_n ? { n: g.n, median: g.median } : null; };
 const COLOR = { operating: "var(--color-fuel-nuclear)", withdrawn: "var(--color-rule)", open: "var(--color-accent)", active: "var(--color-accent)", line: "var(--color-ink)" };
 const N = ({ k, children }: { k: string; children: string }) => <span data-n={k}>{children}</span>;
 const NOT = <span className="text-muted">not held</span>;
@@ -218,7 +229,10 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
                 <HeadlineNumber label="Withdrawn" value={<Withdrawn v={view} k="head|withdrawn" grid={grid} tech={tech} />} unit={w.past_withdrawn_share_pct !== undefined ? "percent" : undefined}
                   note={w.past_withdrawn_share_pct !== undefined ? <>By capacity: {share(w.past_mw_withdrawn_share_pct, "head|withdrawn_mw")} percent. Still active or suspended: {share(w.past_open_share_pct, "head|open")} percent of the requests.</> : null} />
                 <HeadlineNumber label="Request to operation" value={w.median_years_to_operation === undefined ? notMedian(grid.slug) : share(w.median_years_to_operation, "head|median")} unit={w.median_years_to_operation !== undefined ? "years, median" : undefined}
-                  note={<>Over <N k="head|dated">{whole(w.years_to_operation_n)}</N> of the <N k="head|operating_requests">{whole(w.operating_requests)}</N> requests that reached operation: the ones with both dates.</>} />
+                  note={<>Over <N k="head|dated">{whole(w.years_to_operation_n)}</N> of the <N k="head|operating_requests">{whole(w.operating_requests)}</N> requests that reached operation: the ones with both dates.
+                    {/* session 7630 (entry 92, decided by chain 795 on 29 November 2026): the requests that reached operation in the last three
+                        operation years, as the All grids tab counts them (data/siting/connect.json) */}
+                    {(() => { const r = recentWait(grid.slug, tech.slug); return r ? <span data-recent-wait={grid.slug}> Of those that reached operation in {CONNECT.from} to {CONNECT.to}: <strong>{(r.median / 12).toFixed(2)}</strong> years, median, over {whole(r.n)} requests, the figure the All grids tab draws ({r.median.toFixed(1)} months).</span> : null; })()}</>} />
               </HeadlineRow>
 
               <ToolSection title="Active capacity, by the year it entered">
@@ -257,6 +271,15 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
                 share(v.whole.past_operating_share_pct, `kind|${t.slug}|past_operating_share_pct`), <Withdrawn key="w" v={v} k={`kind|${t.slug}|past_withdrawn_share_pct`} grid={grid} tech={t} />,
                 v.whole.median_years_to_operation === undefined ? notMedian(grid.slug) : share(v.whole.median_years_to_operation, `kind|${t.slug}|median_years_to_operation`),
               ] : [t.name, "none", "none", NOT, NOT, NOT] }))} />
+            {/* session 7630 (entry 114, decided by chain 795 on 29 November 2026): Berkeley Lab's own US storage total beside what the
+                file's parts sum to, each with its document; the summary gives no split by grid or year, so only the US has it */}
+            {grid.slug === "us" && file.vintage.startsWith(STORAGE_SUMMARY.edition) && viewOf(file, "us", "all") ? (() => {
+              const x = viewOf(file, "us", "all")!.whole as unknown as Record<string, number>, parts = (x.active_mw_parts_battery ?? 0) + (x.active_mw_parts_other_storage ?? 0);
+              return <p className="mt-2 max-w-3xl text-sm" data-storage-summary={STORAGE_SUMMARY.gw}>Storage in the queue, every part: <strong>about {STORAGE_SUMMARY.gw} GW</strong> in Berkeley Lab&apos;s own summary of the {STORAGE_SUMMARY.edition} edition
+                (<a href={STORAGE_SUMMARY.url} className="underline" rel="noopener">Queued Up: {STORAGE_SUMMARY.edition} Edition, Characteristics of Power Plants Seeking Transmission Interconnection</a>, read {STORAGE_SUMMARY.read}), and {(parts / 1000).toFixed(1)} GW
+                in the data file&apos;s active parts (batteries alone, and the storage part of each hybrid). The summary does not say how its figure is built, and the two are not reconciled. A likely part of the difference, not an established one:
+                {" "}{whole(STORAGE_SUMMARY.unsized.requests)} active requests have a battery part that carries no MW in the file, {STORAGE_SUMMARY.unsized.gw} GW of capacity in all, the other part&apos;s. The summary gives no split by grid or by year.</p>;
+            })() : null}
           </ToolSection>
 
           {/* row 1: the chosen technology in every grid, side by side, for a reader choosing where to file */}

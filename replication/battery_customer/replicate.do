@@ -25,9 +25,10 @@ program define saving, rclass
     * what comes off the peak: the smallest of the battery's power, its energy over the peak's hours, and the peak
     scalar shaved = min(`bkw', `bkwh' / `hours', `peak')
     scalar demand = shaved * `dcharge'
-    * one full cycle a day: the battery out at the peak rate, that over the round trip in at the off-peak rate
+    * one cycle a day, no more than the peak through its hours: out at the peak rate, that over the round trip in at the off-peak rate
     scalar eta = `rt' / 100
-    scalar perday = `bkwh' * `prate' - (`bkwh' / eta) * `orate'
+    scalar outkwh = min(`bkwh', `peak' * `hours')
+    scalar perday = outkwh * `prate' - (outkwh / eta) * `orate'
     * when moving energy does not pay, the battery cycles for the peak alone and the loss is a cost
     scalar forpeak = shaved * `hours'
     scalar energy = cond(perday > 0, perday, forpeak * `prate' - (forpeak / eta) * `orate') * `days'

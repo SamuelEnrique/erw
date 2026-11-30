@@ -105,7 +105,10 @@ export type FuelSeries = {
 };
 /** `shown_for` (session 10411; the contract's line of session 10603, in answer to this window's request 11): the place
  *  files that show the entry (`grid-caiso` for `ba-ciso`; `region-tex` for itself and `ba-erco`). */
-export type WindSolarPlace = { place: string; name?: string; time?: string; shown_for?: string[] | null; fuels?: Partial<Record<FuelKey, FuelSeries>> };
+export type WindSolarPlace = { place: string; name?: string; time?: string; shown_for?: string[] | null; fuels?: Partial<Record<FuelKey, FuelSeries>>;
+  /** session 11418: the file's words for a generation-only authority (no demand, no place file of its own), shown beside
+   *  the region's own entry on the region's place (windSolarBeside) */
+  generation_only?: string | null };
 /** A method's own words in a file: `words` in the wind and solar and the real-time files, `what` in the others. */
 export type MethodWords = { id: string; words?: string; what?: string };
 export type WindSolarFile = {
@@ -123,6 +126,18 @@ export function windSolarFor(file: WindSolarFile | null, place: string, named?: 
   const lists = places.some((p) => Array.isArray(p.shown_for));
   const pi = lists ? places.findIndex((p) => (p.shown_for ?? []).includes(place)) : places.findIndex((p) => p.place === (named ?? place));
   return pi < 0 ? null : { pi, place: places[pi] };
+}
+/** Session 11418 (chain 770, finding 61 of gate 3's read): the generation-only entries a place shows beside its own, each
+ *  with its position. The file names them for the region (`shown_for`) and says each is "shown on its region's place
+ *  file beside the region's own entry"; windSolarFor takes the region's own entry, so these are the others the file names
+ *  for the place that carry `generation_only`, in the file's order. An example file, or a file with no `shown_for`, shows
+ *  none. */
+export function windSolarBeside(file: WindSolarFile | null, place: string): { pi: number; place: WindSolarPlace }[] {
+  if (!file || file.example === true) return [];
+  const own = windSolarFor(file, place);
+  const places = file.places ?? [];
+  if (!places.some((p) => Array.isArray(p.shown_for))) return [];
+  return places.flatMap((p, pi) => (pi !== own?.pi && !!p.generation_only && (p.shown_for ?? []).includes(place) ? [{ pi, place: p }] : []));
 }
 /** A place's entry in the wind and solar file with its position there (a figure's key names it), or null. An example
  *  file shows nothing. */
@@ -297,6 +312,20 @@ export function netCsv(place: { place: string; name: string }, demand: { target_
     head.push(`# ${fuel}: ${f.target_series ?? "the place's output"}; method ${f.method ?? "not said"}; made ${f.made_utc ?? "not said"}; band: ${f.band ?? "not said"}${f.operator ? `; operator_forecast: ${f.operator}` : ""}`);
     for (const h of lineHours(f.tomorrow_columns, f.tomorrow, "operator")) rows.push([place.place, fuel, "tomorrow", h.ts, f.target_day ?? null, h.hour, h.erw, h.lo, h.hi, h.other, null, null]);
     for (const h of lineHours(f.history_columns, f.history, "operator")) rows.push([place.place, fuel, "history", h.ts, h.day, h.hour, h.erw, h.lo, h.hi, h.other, h.actual, h.yesterday]);
+  }
+  // session 11418: each generation-only authority the file names for this place, beside the place's own lines, its rows
+  // under its own id in the column place (EIA's total of the place already counts its output: data request 99)
+  for (const b of entry ? windSolarBeside(file, place.place) : []) {
+    const id = b.place.place;
+    head.push(`# beside: ${id}${b.place.name ? ` (${b.place.name})` : ""}, the file's words: ${b.place.generation_only}. Its rows carry its own id in the column place; ${place.name}'s own total, as EIA publishes it, already counts its output, so the two are never added`);
+    for (const fuel of FUELS) {
+      const f = b.place.fuels?.[fuel];
+      const status = f?.status;   // read before the guard, which narrows f to nothing
+      if (!fuelShown(f)) { head.push(`# ${id} ${fuel}: no line. ${status ? `The file's status: ${status}` : "The wind and solar file holds no such line for this authority"}`); continue; }
+      head.push(`# ${id} ${fuel}: ${f.target_series ?? "the authority's output"}; method ${f.method ?? "not said"}; made ${f.made_utc ?? "not said"}; band: ${f.band ?? "not said"}${f.operator ? `; operator_forecast: ${f.operator}` : ""}`);
+      for (const h of lineHours(f.tomorrow_columns, f.tomorrow, "operator")) rows.push([id, fuel, "tomorrow", h.ts, f.target_day ?? null, h.hour, h.erw, h.lo, h.hi, h.other, null, null]);
+      for (const h of lineHours(f.history_columns, f.history, "operator")) rows.push([id, fuel, "history", h.ts, h.day, h.hour, h.erw, h.lo, h.hi, h.other, h.actual, h.yesterday]);
+    }
   }
   return `${head.join("\n")}\n${csvLines(NET_HEAD, rows)}`;
 }

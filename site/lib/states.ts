@@ -112,6 +112,26 @@ export function genShare(f: StateFile, src: string, y: string): number | null {
   return v === null || t === null || !t ? null : (100 * v) / t;
 }
 
+// Session 11407 (the states audit of 26 November 2026, finding 6; decided by chain 795 on 29 November 2026): round once. The files
+// carry the twelve months' price and shares already rounded (to 0.01), and until then the page rounded them again, one in the
+// last digit off in 34 cells. These compute each from the figures the file holds unrounded enough (revenue and sales, MWh,
+// people), so the page rounds once; where the parts are not held, the file's own figure (null stays null).
+/** The twelve months' price, USD a MWh: revenue over sales. */
+export function price12(b: { sales_mwh: number | null; revenue_usd: number | null; price_usd_per_mwh: number | null } | null | undefined): number | null {
+  if (!b) return null;
+  return b.revenue_usd !== null && b.sales_mwh !== null && b.sales_mwh ? b.revenue_usd / b.sales_mwh : b.price_usd_per_mwh;
+}
+/** A source's share of the twelve months, percent: its MWh over the total's. */
+export function share12(l: Generation["last12"] | null | undefined, src: string): number | null {
+  if (!l) return null;
+  const v = l.mwh[src];
+  return v !== null && v !== undefined && l.share_pct[src] !== null && l.total_mwh ? (100 * v) / l.total_mwh : l.share_pct[src] ?? null;
+}
+/** An authority's share of the state's people, percent: its people over the state's. */
+export function peopleShare(s: Serving, a: Authority): number | null {
+  return a.population !== null && a.share_pct !== null && s.population ? (100 * a.population) / s.population : a.share_pct;
+}
+
 /** A source's share of each whole year, as points. */
 export function sharePoints(f: StateFile, src: string): { t: number; v: number }[] {
   return wholeGenYears(f).map((y) => ({ y, v: genShare(f, src, y) })).filter((p) => p.v !== null).map((p) => ({ t: yearT(p.y), v: p.v as number }));
@@ -148,6 +168,18 @@ export function yearOfMonths(months: string[] | null, a: Arr | null | undefined,
   let s = 0, n = 0;
   months.forEach((m, i) => { if (m.slice(0, 4) === y) { const v = a[i]; if (v !== null && v !== undefined) { s += v; n++; } } });
   return n === 12 ? s : null;
+}
+
+/** Session 11412 (changed since the states audit, finding 1): the newest month with a figure in any sector, of the
+ * retail part's sales and of its prices apart (the two tables' newest months can differ). */
+export function retailNewest(r: Pick<Retail, "months" | "sales_mwh" | "price_usd_per_mwh">): { sales: string | null; price: string | null } {
+  const newest = (by: Record<string, Arr> | undefined): string | null => {
+    if (!r.months || !by) return null;
+    let i = -1;
+    for (const arr of Object.values(by)) arr.forEach((x, j) => { if (x !== null && x !== undefined && j > i) i = j; });
+    return i >= 0 ? r.months[i] : null;
+  };
+  return { sales: newest(r.sales_mwh), price: newest(r.price_usd_per_mwh) };
 }
 
 /** The newest whole calendar year of a monthly part. */
