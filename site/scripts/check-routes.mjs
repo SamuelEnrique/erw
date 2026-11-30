@@ -91,6 +91,7 @@ const PAGES = [
   "/cost-of-power/battery?grid=nyiso&dur=4&strat=dayahead", "/cost-of-power/battery?grid=spp&dur=2&strat=foresight",
   "/play/battery", "/play/battery?mode=hard",  // session 63: the simple page and the full game; session 289: one page, three modes (?more=1 redirects)
   "/play/ev",  // session 294: the EV game
+  "/demos", "/demos/battery", "/demos/network", "/demos/datacenter",  // session 11803: the three demos, in review and in no menu
   "/tour", "/tour/1", "/tour/7",  // session 53: the guided tour; session 292: its stops, the first and the last
   "/data/methods/battery_game",  // session 50
   "/severance", "/severance/lease", "/data/methods/severance",
