@@ -191,6 +191,7 @@ eia930_event_hourly_interchange,EIA,the source registry
 eia930_forecast_error_daily,EIA,EIA-930 (its name; the registry lists no row for it)
 eia930_forecast_error_hourly,EIA,EIA-930 (its name; the registry lists no row for it)
 eia930_generation_latest,EIA,the source registry
+eia930_more_emissions,EIA,the source registry
 eia930_region_fuel_hourly,EIA,the source registry
 eia930_region_hourly,EIA,the source registry
 eia930_region_pair_hourly,EIA,the source registry

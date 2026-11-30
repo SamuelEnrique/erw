@@ -475,6 +475,10 @@ STORAGE_HELD["spp_mtlf_hourly"] = ("held: first written on 28 November 2026 (cha
 # public, written on 28 November 2026 when the Redivis storage was full: held the same way
 STORAGE_HELD["eia930_subba_demand_hourly_2026"] = ("held: first written on 28 November 2026 (chain 701, session 10000), after "
                                                    "the v1 package was prepared; not on Redivis (its storage full): in v1 when the owner adds it to the package's list")
+# Session 11808 (chain 790, data request 111): the hourly CO2 of the authorities outside the markets and of EIA's 13
+# regions, public, written on 30 November 2026 when the Redivis storage was full: held the same way
+STORAGE_HELD["eia930_more_emissions"] = ("held: first written on 30 November 2026 (chain 790, session 11808), after the v1 package "
+                                         "was prepared; not on Redivis (its storage full): in v1 when the owner adds it to the package's list")
 # Session 10000 (chain 701, part D): the listed energy companies from SEC EDGAR, public; registered on 28 November 2026,
 # when the Redivis storage was full (the upload of 27 November skipped): held the same way
 STORAGE_HELD["equity_universe"] = ("held: registered on 28 November 2026 (chain 701, session 10000), after the v1 package was "

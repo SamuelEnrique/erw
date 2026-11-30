@@ -191,6 +191,7 @@ eia930_event_hourly_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,424,PT1H,
 eia930_forecast_error_daily,FORECAST,,71,P1D,2018-07-01T00:00:00Z,2026-11-28T00:00:00Z,196518,erw:forecast_error,,pass,public,power,yes,derived
 eia930_forecast_error_hourly,FORECAST,,71,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,4813416,erw:forecast_error,,pass,public,power,yes,derived
 eia930_generation_latest,GENERATION,,8,PT1H,2026-11-27T14:00:00Z,2026-11-29T06:00:00Z,3076,eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data,2026-11-29T14:37:40Z,pass,public,power,no,source
+eia930_more_emissions,none,,30,PT1H,2018-07-02T00:00:00Z,2026-11-27T23:00:00Z,4401840,eia:gridmonitor/knownissues/xls,2026-11-30T06:31:59Z,pass,public,power;carbon,no,source
 eia930_region_fuel_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,6759515,eia:gridmonitor/sixMonthFiles,2026-11-29T18:26:04Z,pass,public,power,no,derived
 eia930_region_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-11-30T07:00:00Z,3075915,eia:gridmonitor/sixMonthFiles,2026-11-29T18:23:22Z,pass,public,power,no,derived
 eia930_region_pair_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,25,PT1H,2018-07-01T04:00:00Z,2026-11-28T07:00:00Z,1827334,erw:eia930_ba_interchange_hourly,2026-11-29T18:28:39Z,pass,public,power,no,derived

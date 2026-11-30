@@ -146,7 +146,7 @@ SECTOR_RULES = [
     (r"^iso_(dam|rtm)_hub_prices$", "power"),
     (r"^ercot_all_hub_prices_history$", "power"),
     (r"^pjm_(dam|rtm)_", "power"),
-    (r"^eia930_all_emissions$", "power;carbon"),  # session 32: EIA-930 CO2 estimates
+    (r"^eia930_(all|more)_emissions$", "power;carbon"),  # session 32: EIA-930 CO2 estimates
     (r"^eia930_", "power"),
     (r"^ferc714_area_demand_\d{4}$", "power"),  # session 484: FERC Form 714 hourly demand by planning area (PUDL)
     (r"^eia861_utility_sales$", "power"),  # session 485: EIA-861 retail sales, revenue and customers by utility
@@ -796,6 +796,8 @@ def iso_of(table):
         return "CAISO;ERCOT;ISO-NE;MISO;SPP;US48"
     if table == "eia930_all_storage":  # session 31: the BAs with an EIA-930 BAT series
         return "ERCOT;ISO-NE;MISO;SPP;US48"
+    if table == "eia930_more_emissions":  # session 11808: the authorities outside the markets and EIA's 13 regions
+        return "none"
     if table in ("eia930_all_emissions", "carbon_intensity_hourly", "carbon_intensity_daily",
                  "carbon_intensity_monthly"):  # session 32; monthly session 34
         return "CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP;US48"

@@ -1,6 +1,6 @@
 {
  "from": "2026-10-21",
- "written": "2026-11-28",
+ "written": "2026-11-30",
  "what": "Tables flagged public whose publisher's own page asks for permission or a license (docs/licenses.md). From 2026-10-21 a table with status 'license needed' shows 'license needed' on the site unless a permission is recorded (warehouse/metadata/license_status.csv).",
  "tables": {
   "ai_power_regions": {
@@ -626,6 +626,7 @@
   "ai_energy_published": {
    "status": "public",
    "pages": [
+    "/ai-energy",
     "/data"
    ]
   },
@@ -843,6 +844,7 @@
    "pages": [
     "/",
     "/curtailment",
+    "/curtailment/where-when",
     "/data"
    ]
   },
@@ -850,6 +852,7 @@
    "status": "public",
    "pages": [
     "/curtailment",
+    "/curtailment/where-when",
     "/data"
    ]
   },
@@ -1014,7 +1017,8 @@
   "census_county_population": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/queues/places"
    ]
   },
   "census_metro_population": {
@@ -1222,12 +1226,15 @@
   "constraints_binding_hourly": {
    "status": "public",
    "pages": [
+    "/conditions",
+    "/congestion",
     "/data"
    ]
   },
   "constraints_binding_monthly": {
    "status": "public",
    "pages": [
+    "/congestion",
     "/data"
    ]
   },
@@ -1632,22 +1639,26 @@
    "status": "public",
    "pages": [
     "/",
+    "/companies",
     "/cost-of-power/seller",
     "/data",
     "/learn/problems",
-    "/map"
+    "/map",
+    "/storage/places"
    ]
   },
   "eia860m_planned_generators": {
    "status": "public",
    "pages": [
+    "/companies",
     "/cost-of-power",
     "/data",
     "/datacenters",
     "/impact",
     "/learn/problems",
     "/map",
-    "/policy"
+    "/policy",
+    "/storage/places"
    ]
   },
   "eia860m_retired_generators": {
@@ -1826,6 +1837,7 @@
   "eia930_ba_demand_hourly": {
    "status": "public",
    "pages": [
+    "/conditions",
     "/data",
     "/learn/problems"
    ]
@@ -1960,6 +1972,10 @@
     "/grid"
    ]
   },
+  "eia930_more_emissions": {
+   "status": "public",
+   "pages": []
+  },
   "eia930_region_fuel_hourly": {
    "status": "public",
    "pages": [
@@ -2054,7 +2070,8 @@
   "eia_aeo_industrial": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/industry"
    ]
   },
   "eia_annual_crosscheck_ba": {
@@ -2158,7 +2175,8 @@
   "eia_county_region": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/queues/places"
    ]
   },
   "eia_crude_first_purchase_prices": {
@@ -2414,6 +2432,7 @@
    "status": "public",
    "pages": [
     "/data",
+    "/industry",
     "/learn/problems"
    ]
   },
@@ -2629,7 +2648,8 @@
    "status": "public",
    "pages": [
     "/data",
-    "/demand"
+    "/demand",
+    "/industry"
    ]
   },
   "eia_sector_energy_consumption_monthly": {
@@ -2637,6 +2657,7 @@
    "pages": [
     "/data",
     "/demand",
+    "/industry",
     "/learn/problems"
    ]
   },
@@ -2644,6 +2665,7 @@
    "status": "public",
    "pages": [
     "/data",
+    "/industry",
     "/learn/problems"
    ]
   },
@@ -2656,7 +2678,8 @@
   "eia_seds_state_energy": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/industry"
    ]
   },
   "eia_shale_gas_reserves_annual": {
@@ -2676,7 +2699,8 @@
   "eia_state_generation_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "eia_state_source_disposition_annual": {
@@ -2695,7 +2719,8 @@
    "status": "public",
    "pages": [
     "/data",
-    "/impact"
+    "/impact",
+    "/severance"
    ]
   },
   "eia_uranium_facilities": {
@@ -2948,6 +2973,7 @@
     "/cost-of-power/battery",
     "/cost-of-power/seller",
     "/curtailment",
+    "/curtailment/where-when",
     "/data",
     "/datacenters",
     "/play/battery"
@@ -3089,6 +3115,7 @@
    "status": "public",
    "pages": [
     "/board",
+    "/conditions",
     "/cost-of-power",
     "/data"
    ]
@@ -3193,6 +3220,7 @@
     "/cost-of-power",
     "/cost-of-power/seller",
     "/curtailment",
+    "/curtailment/where-when",
     "/data",
     "/datacenters"
    ]
@@ -3479,6 +3507,7 @@
   "generation_outages_hourly": {
    "status": "public",
    "pages": [
+    "/conditions",
     "/data"
    ]
   },
@@ -3497,6 +3526,7 @@
   "grid_all_alerts": {
    "status": "public",
    "pages": [
+    "/conditions",
     "/data"
    ]
   },
@@ -3715,6 +3745,7 @@
     "/cost-of-power/battery",
     "/cost-of-power/seller",
     "/curtailment",
+    "/curtailment/where-when",
     "/data",
     "/datacenters",
     "/play/battery"
@@ -3778,7 +3809,6 @@
     "/cost-of-power",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
-    "/curtailment",
     "/data",
     "/datacenters",
     "/play/battery",
@@ -3809,6 +3839,7 @@
     "/cost-of-power",
     "/cost-of-power/seller",
     "/curtailment",
+    "/curtailment/where-when",
     "/data",
     "/datacenters"
    ]
@@ -3821,7 +3852,6 @@
    ],
    "pages": [
     "/cost-of-power",
-    "/cost-of-power/seller",
     "/curtailment",
     "/data",
     "/datacenters",
@@ -3847,8 +3877,6 @@
    ],
    "pages": [
     "/cost-of-power",
-    "/cost-of-power/seller",
-    "/curtailment",
     "/data",
     "/datacenters"
    ]
@@ -3861,8 +3889,6 @@
    ],
    "pages": [
     "/cost-of-power",
-    "/cost-of-power/seller",
-    "/curtailment",
     "/data",
     "/datacenters",
     "/prices"
@@ -3920,7 +3946,8 @@
    "pages": [
     "/",
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/queues/places"
    ]
   },
   "lbnl_ppa_prices": {
@@ -4304,7 +4331,6 @@
    "pages": [
     "/cost-of-power",
     "/cost-of-power/battery",
-    "/cost-of-power/seller",
     "/curtailment",
     "/data",
     "/datacenters",
@@ -4343,8 +4369,6 @@
     "/",
     "/cost-of-power",
     "/cost-of-power/battery",
-    "/cost-of-power/seller",
-    "/curtailment",
     "/data",
     "/datacenters",
     "/prices"
@@ -4511,12 +4535,14 @@
   "price_congestion_hourly": {
    "status": "public",
    "pages": [
+    "/congestion",
     "/data"
    ]
   },
   "price_congestion_monthly": {
    "status": "public",
    "pages": [
+    "/congestion",
     "/data"
    ]
   },
@@ -4641,6 +4667,7 @@
    "status": "public",
    "pages": [
     "/curtailment",
+    "/curtailment/where-when",
     "/data",
     "/grid"
    ]
@@ -4660,7 +4687,9 @@
   },
   "spp_mtlf_hourly": {
    "status": "public",
-   "pages": []
+   "pages": [
+    "/data"
+   ]
   },
   "ssb_norway_electricity_monthly": {
    "status": "public",
@@ -5073,7 +5102,7 @@
     "scarcity_hours_by_grid"
    ],
    "internal": 0,
-   "public": 548
+   "public": 549
   },
   "/data/faults": {
    "label": "Known faults in source data",
@@ -5147,7 +5176,7 @@
    "dark": "none",
    "license_needed": [],
    "internal": 0,
-   "public": 1
+   "public": 2
   },
   "/impact": {
    "label": "Local impact",
@@ -5183,12 +5212,7 @@
     "iso_hub_prices_history",
     "iso_rtm_hub_prices",
     "iso_zone_prices_history",
-    "isone_dam_zone_prices",
-    "isone_rtm_zone_prices",
-    "isone_rtm_zone_prices_hourly",
-    "merchant_revenue_monthly",
-    "nyiso_dam_zone_prices",
-    "nyiso_rtm_zone_prices"
+    "merchant_revenue_monthly"
    ],
    "internal": 0,
    "public": 9
@@ -5243,6 +5267,20 @@
    "internal": 0,
    "public": 32
   },
+  "/conditions": {
+   "label": "Grid conditions",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 5
+  },
+  "/congestion": {
+   "label": "Congestion",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 4
+  },
   "/demand": {
    "label": "Demand growth",
    "dark": "none",
@@ -5250,22 +5288,35 @@
    "internal": 0,
    "public": 9
   },
+  "/industry": {
+   "label": "Energy use by industry",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 6
+  },
   "/curtailment": {
    "label": "Curtailment",
    "dark": "part",
    "license_needed": [
     "iso_dam_hub_prices",
     "iso_hub_prices_history",
-    "iso_rtm_hub_prices",
     "iso_zone_prices_history",
     "isone_dam_zone_prices",
-    "isone_rtm_zone_prices",
-    "isone_rtm_zone_prices_hourly",
-    "nyiso_dam_zone_prices",
-    "nyiso_rtm_zone_prices"
+    "nyiso_dam_zone_prices"
    ],
    "internal": 0,
    "public": 14
+  },
+  "/curtailment/where-when": {
+   "label": "Where and when power is spare",
+   "dark": "part",
+   "license_needed": [
+    "iso_hub_prices_history",
+    "iso_zone_prices_history"
+   ],
+   "internal": 0,
+   "public": 5
   },
   "/map": {
    "label": "Project map",
@@ -5317,7 +5368,7 @@
   },
   "/companies": {
    "label": "Companies",
-   "dark": "all",
+   "dark": "part",
    "license_needed": [
     "company_aliases",
     "company_directory",
@@ -5327,7 +5378,7 @@
     "policy_actions"
    ],
    "internal": 0,
-   "public": 0
+   "public": 2
   },
   "/deals/capital": {
    "label": "Capital flows",
@@ -5339,6 +5390,27 @@
    ],
    "internal": 0,
    "public": 0
+  },
+  "/queues/places": {
+   "label": "Queues outside the seven grids",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 3
+  },
+  "/storage/places": {
+   "label": "Batteries in every authority and state",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 2
+  },
+  "/research": {
+   "label": "Research",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 1
   },
   "/events": {
    "label": "Events",
@@ -5360,6 +5432,13 @@
    ],
    "internal": 1,
    "public": 25
+  },
+  "/ai-energy": {
+   "label": "Energy per AI query, as published",
+   "dark": "none",
+   "license_needed": [],
+   "internal": 0,
+   "public": 1
   },
   "/play/battery": {
    "label": "Home battery game",

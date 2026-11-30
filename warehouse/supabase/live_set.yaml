@@ -271,6 +271,9 @@ catalogue_hold:
   # Redivis draft; not loaded, not in the live catalogue
   - caiso_curtailment_intervals
   - spp_as_quantities
+  # session 11808 (data request 111): the hourly CO2 of the authorities outside the markets and of EIA's 13 regions, read
+  # by siting_regions.py on the data machine; no page reads it from Supabase
+  - eia930_more_emissions
   # session 483: node_basis_daily, out of the live set (no reader in Supabase) and held for Redivis's storage: not in the
   # live catalogue either, so /data does not name a table it cannot link
   - node_basis_daily
