@@ -434,6 +434,23 @@ def budget(step, day=None, rec=record, spend=model_spend, cap=None, instead=""):
     return 0, line
 
 
+def model_steps_off(step, instead="", rec=record, is_on=None):
+    """Session 11802 (chain 790, Samuel's rule of 16 November 2026): while MODEL_STEPS is off in warehouse/config/switches.env
+    no scheduled model step runs, whatever the day's spend: a skipped row of erw_health with the reason, as at the cap.
+    The reason, or None when the steps may run (the cap then decides)."""
+    if is_on is None:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import switches
+        is_on = switches.is_on
+    if is_on("MODEL_STEPS"):
+        return None
+    why = ("the model steps are switched off (MODEL_STEPS in warehouse/config/switches.env) until the owner approves an "
+           f"amount; {step} " + (instead or "not run"))
+    print(f"::notice title={step} switched off::{why}")
+    rec(step, "skipped", why, 0)
+    return why
+
+
 def dedupe(workflow_file, minutes, rec=record, get=requests.get, dispatch_minutes=5):
     """skip=1 for a duplicate start (see the module's docstring). Only runs that are running, queued or succeeded count."""
     me = os.environ.get("GITHUB_RUN_ID")
@@ -792,6 +809,8 @@ def main(argv=None):
                    "reason (the digest: 'written without the model-written parts'); default 'not run'")
     a, rest_ = ap.parse_known_args(argv)
     if a.cmd == "budget":
+        if model_steps_off(a.step, a.instead):   # session 11802 (chain 790): before the day's spend is read
+            return SKIP
         code, _ = budget(a.step, None if a.day == "today" else a.day, instead=a.instead)
         return code
     if a.cmd == "alert":  # session 119: never raises: an alert that cannot be sent must not fail the job it reports on

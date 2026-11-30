@@ -34,10 +34,15 @@ export const FONT_CHECK = `(async () => {
   const t = document.querySelector(".finding-render .finding-title");
   const s = document.querySelector(".finding-render .finding-subtitle");
   const fam = (el) => (el ? getComputedStyle(el).fontFamily : "");
-  const ok = (el, w) => el && fam(el).includes(w) && document.fonts.check(getComputedStyle(el).font || "16px " + JSON.stringify(w), el.textContent || "a");
+  // session 11200 (done-line request 591): document.fonts.check() answered false on every card once the site's font
+  // loader registered more faces under the same family names (unicode-range subsets, unloaded until a page needs them),
+  // so the renderer refused every card. The element's first family must be the wanted face, and a face of that family in
+  // the element's own style must be loaded: a font file taken away still fails (scripts/test-render-fonts.mjs)
+  const first = (el) => fam(el).split(",")[0].trim().replace(/^"|"$/g, "");
+  const ok = (el, w) => el && first(el) === w && [...document.fonts].some((f) => f.family.replace(/^"|"$/g, "") === w && f.status === "loaded" && f.style === getComputedStyle(el).fontStyle);
   const fallback = [];
   if (!ok(t, "Source Serif 4")) fallback.push("title");
-  if (!ok(s, "Source Serif 4")) fallback.push("subtitle");
+  if ((s?.textContent ?? "").trim() && !ok(s, "Source Serif 4")) fallback.push("subtitle");  // session 11800: a card whose whole subtitle names a held grid has none
   return { missing, fallback, faces, title: t ? t.textContent : null };
 })()`;
 
@@ -65,8 +70,9 @@ export async function render(base, ids, outDir, log = console.log) {
       for (const [w, h] of SIZES) {
         await send("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: false });
         await go(`${base}/research/card/${id}?render=1`);
-        await wait('!!document.querySelector("[data-render=\\"1\\"] canvas")', 30000, "the card's chart");
-        await sleep(800);
+        // session 11800: the charts are drawn as SVG now (a canvas before); a refused card draws no chart, only its words
+        await wait('!!document.querySelector("[data-render=\\"1\\"] canvas, [data-render=\\"1\\"] svg") || /Nothing was drawn/.test(document.querySelector("[data-render=\\"1\\"]")?.textContent ?? "")', 30000, "the card's chart");
+        await sleep(1500);
         const r = await send("Runtime.evaluate", { expression: FONT_CHECK, awaitPromise: true, returnByValue: true });
         const v = r.result?.value ?? {};
         if ((v.missing ?? ["unknown"]).length || (v.fallback ?? ["unknown"]).length) {
