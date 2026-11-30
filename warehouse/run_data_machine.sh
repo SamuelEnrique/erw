@@ -84,6 +84,9 @@ if [ -z "${PYTHON:-}" ]; then
   if [ -x "$ROOT/.venv/Scripts/python.exe" ]; then PYTHON="$ROOT/.venv/Scripts/python.exe"
   elif [ -x "$ROOT/.venv/bin/python" ]; then PYTHON="$ROOT/.venv/bin/python"
   else PYTHON=python; fi
+# The day of the week the run started on (data request 106): a step after midnight UTC, or after a step that ends past it, still
+# knows it belongs to a Sunday run
+RUN_WEEKDAY="$(date -u +%u)"
 fi
 export PYTHON
 CHECK=0
@@ -348,13 +351,13 @@ soft_step dm_predict_ahead "$PYTHON" warehouse/predict/ahead.py
 # Session 10000 (chain 701, the second data request 15 of docs/state/data_requests_predict.md, chain 730): the demand
 # forecast's longer backtest from 1 July 2016 (site/data/predict/long_backtest.json, 64 places, by year; about 70
 # minutes alone), once a week, on Sundays (UTC): a year's score moves only as new days come in. No ledger, no network
-if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" warehouse/predict/long_backtest.py; fi
+if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" warehouse/predict/long_backtest.py; fi
 # the second data request 16 of the same file: the day-ahead price forecast's longer backtest from 2016 for the ten price
 # places (site/data/predict/long_price.json, by year; about 15 minutes), beside it on Sundays. No ledger, no network
-if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" warehouse/predict/long_price.py; fi
+if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" warehouse/predict/long_price.py; fi
 # the data request 18 of the same file: the 35 authorities added two to seven days ahead (site/data/predict/ahead_more.json,
 # ahead.py --more; about 70 minutes alone), beside them on Sundays; the daily ahead.json is unchanged. No ledger, no network
-if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_ahead_more "$PYTHON" warehouse/predict/ahead.py --more; fi
+if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_ahead_more "$PYTHON" warehouse/predict/ahead.py --more; fi
 # Session 8013 (chain 505, part D2): the operators' wind and solar forecasts beside the output (site/data/regions/
 # renewables_forecast.json), from caiso_wind_solar_forecast and ercot_wind_solar_forecast; no table of its own
 soft_step dm_renewable_forecast_error "$PYTHON" warehouse/derived/renewable_forecast_error.py
@@ -453,13 +456,11 @@ soft_step dm_sec_fundamentals_stores "$PYTHON" warehouse/table_stores.py equity_
 soft_step dm_equity_pages "$PYTHON" warehouse/derived/equity_page_files.py
 # Session 11200 (chain 760, part B): where the next gigawatts can go, every count side by side for the 13 regions, the
 # seven operators and the authorities of 5,000 MW (docs/state/page_files_siting_regions.md), from the tables above
-# Session 11200 (chain 760, part F): EIA's hourly CO2 workbooks of the authorities of at least 5,000 MW outside the seven
-# markets and of the 13 regions (eia930_emissions.py --more), once a week on Sundays, for the regions files' carbon
-# intensity; held out of the live set (live_set.yaml) and out of carbon_intensity_hourly
-if [ "$(date -u +%u)" = "7" ]; then
-  soft_step dm_emissions_more "$PYTHON" warehouse/connectors/eia930_emissions.py --more --days 10
-  soft_step dm_stores_eia930_all_emissions "$PYTHON" warehouse/table_stores.py eia930_all_emissions --no-redivis
-fi
+# Session 11808 (chain 790): the weekly step of eia930_emissions.py --more (EIA's hourly CO2 workbooks of the larger
+# authorities and the 13 regions) is out until those rows have a table of their own. eia930_all_emissions is kept from
+# day to day by GitHub's run, so this machine's copy is days behind it: the archive then has to store an exact copy of
+# the whole table, which the bucket refuses (413, 30 November 2026), and the whole history would be five times the
+# table GitHub's run restores each morning. A period's intensity needs 80 percent of its hours (siting_regions.py).
 soft_step dm_siting_regions "$PYTHON" warehouse/derived/siting_regions.py
 # Session 349: the project map's copy (site/data/map.json, and map_v2.json for /resources), rebuilt each day from the
 # energy_projects this machine holds after the sync, so the queue positions placed by a city or a town (session 349)

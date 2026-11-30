@@ -35,17 +35,17 @@ class TheTwoSteps(unittest.TestCase):
     def test_the_longer_backtest_on_sundays(self):
         # the second predict data request 15: long_backtest.py once a week, after the forecasts two to seven days ahead
         s = self.s
-        self.assertIn('if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" '
+        self.assertIn('if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" '
                       'warehouse/predict/long_backtest.py; fi', s)
         self.assertLess(s.index("soft_step dm_predict_ahead "), s.index("soft_step dm_predict_long_backtest "))
         self.assertTrue(os.path.exists(os.path.join(ROOT, "warehouse", "predict", "long_backtest.py")))
         # predict data request 16: long_price.py beside it
-        self.assertIn('if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" '
+        self.assertIn('if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" '
                       'warehouse/predict/long_price.py; fi', s)
         self.assertLess(s.index("soft_step dm_predict_long_backtest "), s.index("soft_step dm_predict_long_price "))
         self.assertTrue(os.path.exists(os.path.join(ROOT, "warehouse", "predict", "long_price.py")))
         # predict data request 18: ahead.py --more beside them
-        self.assertIn('if [ "$(date -u +%u)" = "7" ]; then soft_step dm_predict_ahead_more "$PYTHON" '
+        self.assertIn('if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_ahead_more "$PYTHON" '
                       'warehouse/predict/ahead.py --more; fi', s)
         self.assertLess(s.index("soft_step dm_predict_long_price "), s.index("soft_step dm_predict_ahead_more "))
 
