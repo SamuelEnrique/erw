@@ -19,7 +19,7 @@ import severanceRules from "@/data/severance_rules.json";
 import announced from "@/data/forecast/datacenter_announced.json";
 import dcRules from "@/data/forecast/datacenter_rules.json";
 import wages from "@/data/forecast/datacenter_wages.json";
-import { type Params } from "./forecast";
+import { withDistrictAverage, type Params } from "./forecast";
 import type { DcParams } from "./dcimpact";
 import { dcProjects, type DcProject } from "./dcui";
 export { pack, unpack, PACK, groupPlanned, type Packed, type Planned } from "./forecast";
@@ -55,7 +55,7 @@ export function params(): Params {
     income: { states: slimInc } as Params["income"],
     property: { states: slimProp } as Params["property"],
     taxable: { technologies: Object.fromEntries(Object.entries(taxable.technologies).map(([t, v]) => [t, { taxable_share: v.taxable_share }])) } as Params["taxable"],
-    gas: { heat_rate_btu_per_kwh: gas.heat_rate_btu_per_kwh, capacity_factor: gas.capacity_factor, price_usd_per_mmbtu: gas.price_usd_per_mmbtu, btu_per_cf: gas.btu_per_cf },
+    gas: { heat_rate_btu_per_kwh: gas.heat_rate_btu_per_kwh, capacity_factor: gas.capacity_factor, price_usd_per_mmbtu: gas.price_usd_per_mmbtu, btu_per_cf: gas.btu_per_cf, district_production_tax: gas.district_production_tax },
     coal: { capacity_factor: coal.capacity_factor },
     biopower: { capacity_factor: biopower.capacity_factor },
     csp_trough: { capacity_factor: cspTrough.capacity_factor },
@@ -86,8 +86,9 @@ export function dcProjectList(): DcProject[] {
   return dcProjects(A.rows, deflator.index as Record<string, number>);
 }
 
-/** The gas rules of the three states /severance holds (the only part of its rules the forecast reads) */
+/** The gas rules of the three states /severance holds (the only part of its rules the forecast reads), New Mexico's district
+ *  tax at its published average (withDistrictAverage) */
 export function gasSeverance(): unknown {
   const r = severanceRules as unknown as { version: string; sources: Record<string, unknown>; states: Record<string, { name: string; products: Record<string, unknown>; value_deduction?: unknown }> };
-  return { version: r.version, sources: {}, states: Object.fromEntries(Object.entries(r.states).map(([k, v]) => [k, { name: v.name, value_deduction: v.value_deduction, products: { gas: v.products.gas } }])) };
+  return withDistrictAverage({ version: r.version, sources: {}, states: Object.fromEntries(Object.entries(r.states).map(([k, v]) => [k, { name: v.name, value_deduction: v.value_deduction, products: { gas: v.products.gas } }])) }, gas);
 }

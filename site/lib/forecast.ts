@@ -33,7 +33,9 @@ export type Params = {
   income: { states: Record<string, IncomeState> };
   property: { states: Record<string, { name: string; rules: PropertyRule[]; in_lieu?: { quote: string } }> };
   taxable: { technologies: Record<TechKey, { taxable_share: number | null }> };
-  gas: { heat_rate_btu_per_kwh: number; capacity_factor: number; price_usd_per_mmbtu: number | null; btu_per_cf: number };
+  gas: { heat_rate_btu_per_kwh: number; capacity_factor: number; price_usd_per_mmbtu: number | null; btu_per_cf: number;
+    /** a production tax levied by district, where no district is given: the state's published average, percent of value (New Mexico; decided by chain 795 on 29 November 2026) */
+    district_production_tax?: Record<string, { rate_pct: number }> };
   /** session 10822: the coal plant's capacity factor (coal.json, JEDI's coal model); absent in older callers */
   coal?: { capacity_factor: number };
   /** session 10822: the biopower plant's capacity factor (biopower.json, JEDI's biopower model); absent in older callers */
@@ -144,6 +146,19 @@ export type Result = {
   sales: { held: boolean; note: string; state: number | null; local: number | null };
 };
 export type Severance = (state: string, volumeMcf: number, priceUsdPerMcf: number) => number | null;
+
+/** The gas rules the forecast uses: /severance's own, with a tax levied by district (New Mexico's ad valorem production tax)
+ *  at the state's published average, because the forecast gives no district. /severance itself keeps the reader's district. */
+export function withDistrictAverage<T>(rules: T, gas: Params["gas"]): T {
+  type Line = { rate: unknown; input?: { default?: number } };
+  type Shape = { states: Record<string, { products: { gas?: { base: Line[] } } }> };
+  const r = rules as unknown as Shape;
+  return { ...r, states: Object.fromEntries(Object.entries(r.states).map(([k, v]) => {
+    const pct = gas.district_production_tax?.[k.toLowerCase()]?.rate_pct, p = v.products.gas;
+    if (pct === undefined || !p) return [k, v];
+    return [k, { ...v, products: { ...v.products, gas: { ...p, base: p.base.map((b) => (b.rate === "district" ? { ...b, input: { ...b.input, default: pct } } : b)) } } }];
+  })) } as unknown as T;
+}
 
 // ---- small helpers -------------------------------------------------------------------------------------------------
 const ZERO = (): Record<Effect, number> => ({ onsite: 0, supply_chain: 0, induced: 0, total: 0 });

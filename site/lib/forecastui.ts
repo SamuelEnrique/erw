@@ -153,7 +153,7 @@ export const FIELDS: FieldDef[] = [
     source: () => "EIA's combined cycle (2x2x1) heat rate, higher heating value. Capital cost study for AEO2025, case 5." },
   { key: "instate", label: "Fuel produced in the state", unit: "%", min: 0, max: 100, whole: false, group: "output",
     applies: (t) => t === "natural_gas",
-    source: () => "JEDI's gas model saves 0. Severance is the wells' tax: it applies only to the share produced in the state, where the state's rule is held (Texas, Louisiana, New Mexico)." },
+    source: () => "JEDI's gas model saves 0. Severance is the wells' tax: it applies only to the share produced in the state, where the state's rule is held (Texas, Louisiana, New Mexico). New Mexico's is with its district production tax (ad valorem) at the statewide average, 0.88 percent of value: Legislative Finance Committee, Severance Taxes and the Permanent Fund, 6 October 2022, page 3." },
   { key: "gasprice", label: "Gas price", unit: "USD/MMBtu, 2025", min: 0.5, max: 30, whole: false, group: "output", nullable: true,
     applies: (t) => t === "natural_gas",
     source: () => "The mean Henry Hub spot price of 2025's twelve months, EIA's Short-Term Energy Outlook." },

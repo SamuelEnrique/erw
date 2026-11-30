@@ -590,7 +590,7 @@ async function truth(check) {
       forecastParams = { jediCosts: d("jedi_costs.json"), eiaCapex: d("eia_capex.json"), deflator: d("deflator.json"), capacity: d("capacity_factors.json"), sales: d("sales_tax.json"),
         income: d("income_tax.json"), property: d("property_rules.json"), taxable: d("jedi_taxable.json"), gas: d("gas.json"), coal: d("coal.json"), biopower: d("biopower.json"), csp_trough: d("csp_trough.json"), exemptions: d("sales_exemptions.json") };
       const S = await import("../lib/severance.ts");
-      const rules = JSON.parse(fs.readFileSync(path.join(here, "..", "data", "severance_rules.json"), "utf-8"));
+      const rules = F.withDistrictAverage(JSON.parse(fs.readFileSync(path.join(here, "..", "data", "severance_rules.json"), "utf-8")), forecastParams.gas);   // New Mexico's district tax at its published average
       forecastSev = (state, volume, price) => {
         const st = state.toUpperCase();
         if (!rules.states[st]?.products?.gas) return null;
