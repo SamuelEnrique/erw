@@ -38,7 +38,7 @@ class Finding71(unittest.TestCase):
 
     def test_the_header_names_the_weekly_pull(self):
         src = read("warehouse", "connectors", "eia930_emissions.py")
-        first = " ".join(re.findall(r'"([^"]+)"', src[src.index("header = ["):src.index('"Shape: series')]))
+        first = "".join(re.findall(r'"([^"]+)"', src[src.index("header = ["):src.index('"Shape: series')]))
         self.assertIn("17 authorities and EIA's 13 regions", first)        # session 11808: the --more table's own header
 
     def test_the_note_names_the_weekly_workbooks(self):
