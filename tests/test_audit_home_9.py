@@ -27,10 +27,10 @@ class TheTourCount(unittest.TestCase):
         t = src("site", "lib", "tour.ts")
         ruled = STOP.findall(t[t.index("export const RULED_STOPS"):t.index("export const NEW_STOPS")])
         later = [x for x in STOP.findall(t[t.index("export const NEW_STOPS"):t.index("export const STOPS")]) if x[3] != "false"]
-        self.assertEqual((len(ruled), len(later)), (7, 9))
+        self.assertEqual((len(ruled), len(later)), (7, 11))   # nine on 26 November; the forecast and the equities since (session 11808)
         secs = sum(int(x[2]) for x in ruled + later)
-        self.assertEqual(secs, 595)
-        self.assertEqual(round(secs / 60), 10)
+        self.assertEqual(secs, 675)
+        self.assertEqual(round(secs / 60), 11)
 
     def test_the_words_name_every_later_stop(self):
         line = re.search(r'href: "/tour", label: "The tour", line: "([^"]+)"', src("site", "lib", "pages.ts")).group(1)
@@ -38,7 +38,7 @@ class TheTourCount(unittest.TestCase):
         self.assertNotIn("Twelve stops", line)
         self.assertNotIn("eight minutes", line)
         for words in (line, lead):
-            self.assertIn("its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state and grid conditions", words)
+            self.assertIn("its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state, grid conditions, the ERW forecast and energy equities", words)
 
 
 if __name__ == "__main__":

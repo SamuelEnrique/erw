@@ -29,7 +29,7 @@ class TheAiStop(unittest.TestCase):
     def test_the_stop_says_so(self):
         t = src("site", "lib", "tour.ts")
         self.assertNotIn("The energy a query to an AI model uses", t)
-        self.assertIn("The energy of AI as each publisher printed it, for a query, a training run or a company's whole fleet in a year, with who measured it and how.", t)
+        self.assertIn("Energy figures as each publisher printed them: an AI query, a training run, or a company's whole fleet with AI among the rest, with who measured it and how.", t)
 
 
 if __name__ == "__main__":
