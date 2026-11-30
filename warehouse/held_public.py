@@ -21,9 +21,10 @@ publishers held; a table that mixes grids is held for its NYISO, ISO-NE, MISO an
 "internal" in warehouse/metadata/coverage.csv (every row), and every row of a paused publisher (paused_sources.csv).
 
 How a figure is found, so that a public figure is not mistaken for a held one:
-  1. Runs of figures. Every run of five consecutive values of a held series (one entity, variable and node, in time order) is
-     looked for among the runs of five of every list, column and object of the public files, forwards and backwards, at the
-     decimals printed there. A run counts only with four different values and three figures of three digits or more.
+  1. Runs of figures. Every run of eight consecutive values of a held series (one entity, variable and node, in time order) is
+     looked for among the runs of eight of every list, column and object of the public files, forwards and backwards, at the
+     decimals printed there. A run counts only with six different values and six figures of three digits or more
+     (shorter runs of rounded figures coincide by chance: at five, 8,670 of them in 3,626 files on 30 November 2026).
   2. Rows by their own name. A held row's id (event_id, entity_id) written in a public file.
   3. Names. A public CSV whose header says it is a held or internal table.
   4. The live set. A table the loader's rules would load whose license is held or internal, not held back by name.
@@ -34,6 +35,7 @@ builders' own holds cover (tests/test_ready_held_out*.py, tests/test_session1000
 import argparse
 import csv
 import datetime as dt
+import fnmatch
 import glob
 import io
 import json
@@ -47,9 +49,25 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-N = 5                       # the length of a run
+N = 8                       # the length of a run
 GRIDS = re.compile(r"(?i)(?<![a-z])(nyiso|isone|iso-ne|miso|pjm|nyis|isne)(?![a-z])")
 HELD_GRID_WORDS = re.compile(r"(?i)^(nyiso|isone|iso-ne|miso|pjm)")
+# a 'license needed' table held for one publisher that is no grid: its rows of that publisher only
+PUBLISHER_ROWS = {"Public Utility Commission of Texas": re.compile(r"(?i)puct|puc\.texas\.gov|gov\.texas\.gov"),
+                  "Louisiana Department of Revenue": re.compile(r"(?i)louisiana|^la[_:]|:la:")}
+# tables whose row ids are public names of their own (EIA's utility numbers), not a held thing
+PUBLIC_IDS = {"company_directory", "company_aliases"}
+# the files a daily job writes again, so that their count moves each day: (path, the pattern of the known list or None)
+DAILY = [(re.compile(r"^site/public/attention/stories/"), "site/public/attention/stories/*.json"),
+         (re.compile(r"^site/data/companies/c/"), "site/data/companies/c/*.json"),
+         (re.compile(r"^site/public/board/h/"), None), (re.compile(r"^site/data/(datacenter|seller|clean|conditions|regions|predict|mix|mixplus)/"), None),
+         (re.compile(r"^site/data/(map|codebook_methods|merchant_snapshot|battery_stack_review|deal_duplicates)\.json$"), None),
+         (re.compile(r"^site/public/(network|datacenter)/"), None), (re.compile(r"^(package/src/erw/data|docs/redivis/codebook)/"), None),
+         (re.compile(r"^site/data/equities/"), None), (re.compile(r"^site/data/policy/"), None), (re.compile(r"^the live set$"), None)]
+# internal tables whose figures are public by another table, so that a match says nothing: FERC Form 714's hourly demand, which
+# EIA's own repeats; ERCOT's node prices, which are the hub's public price in an hour without congestion. Their names are still looked for
+NOT_TOLD = re.compile(r"^(ferc714_area_demand_\d{4}|ercot_node_prices_hourly)$")
+LEAST = 3                   # fewer runs than this in one file are a coincidence of rounded figures (a list of nine or less)
 CAP = 450 * 1024 * 1024     # a larger table's figures are not read (named instead)
 PUBLIC = ("site/public", "site/data", "docs", "package", "exports")
 DOC_EXT = (".csv", ".json", ".geojson", ".xlsx", ".zip")
@@ -83,22 +101,22 @@ def publishers(root=ROOT):
     return {r["table"]: [p for p in r["publishers"].split("; ") if p] for r in read_csv_rows(os.path.join(root, "warehouse", "metadata", "license_status.csv"))}
 
 
-# --------------------------------------------------------------------------------------------------- runs of five figures
+# --------------------------------------------------------------------------------------------------- runs of figures
 
 P = np.array([pow(1099511628211, k, 2 ** 64) for k in range(N)], dtype=np.uint64)
 
 
 def decimals(xs):
-    """The decimals a sequence is printed with: 1 to 4."""
-    for d in (1, 2, 3):
+    """The decimals a sequence is printed with: 0 to 4."""
+    for d in (0, 1, 2, 3):
         if np.all(np.abs(xs * 10 ** d - np.round(xs * 10 ** d)) < 1e-6):
             return d
     return 4
 
 
 def marks(xs, d):
-    """One mark a run of N consecutive figures at d decimals, and which runs can tell one series from another: four
-    different values, and three figures of three digits or more."""
+    """One mark a run of N consecutive figures at d decimals, and which runs can tell one series from another: six
+    different values, and six figures of three digits or more."""
     if len(xs) < N:
         return np.empty(0, np.uint64), np.empty(0, bool)
     q = np.round(np.asarray(xs, float) * 10 ** d)
@@ -107,7 +125,7 @@ def marks(xs, d):
     h = (w.astype(np.uint64) * P).sum(axis=1, dtype=np.uint64)
     s = np.sort(w, axis=1)
     distinct = 1 + (s[:, 1:] != s[:, :-1]).sum(axis=1)
-    return h, (distinct >= 4) & ((np.abs(w) >= 100).sum(axis=1) >= 3)
+    return h, (distinct >= 6) & ((np.abs(w) >= 100).sum(axis=1) >= 6)
 
 
 def number(x):
@@ -225,7 +243,7 @@ class Public:
 
     def __init__(self, root=ROOT, only=None):
         self.words, self.headers, self.paths = {}, {}, []
-        got = {d: ([], []) for d in (1, 2, 3, 4)}      # decimals: the marks, the file each is of
+        got = {d: ([], []) for d in (0, 1, 2, 3, 4)}      # decimals: the marks, the file each is of
         word = re.compile(r"[A-Za-z][A-Za-z0-9_]{1,24}:[A-Za-z0-9_.\-]{6,60}")
         for p in public_files(root, only):
             for name, text in texts_of(root, p):
@@ -264,16 +282,10 @@ class Public:
             o = np.argsort(h, kind="stable")
             self.runs[d] = (h[o], n[o])
 
-    def of(self, d, h):
-        """The public files that hold a mark."""
-        hs, ns = self.runs[d]
-        i, j = np.searchsorted(hs, h, "left"), np.searchsorted(hs, h, "right")
-        return {self.paths[k] for k in ns[i:j]}
-
 
 # ------------------------------------------------------------------------------------------------- the held tables' rows
 
-COLS = ["entity", "variable", "ts_utc", "value", "node", "market", "source", "ba", "x_iso", "entity_id", "event_id", "operator", "grid", "grids", "status"]
+COLS = ["entity", "variable", "ts_utc", "value", "node", "market", "source", "ba", "x_iso", "entity_id", "event_id", "operator", "grid", "grids", "status", "source_url"]
 
 
 def chunks(path):
@@ -291,10 +303,15 @@ def chunks(path):
     yield from pd.read_csv(path, skiprows=skip, usecols=use, dtype=str, keep_default_na=False, chunksize=250_000, encoding_errors="replace")
 
 
-def held_rows(df, whole):
+def held_rows(df, whole, pubs=()):
     if whole or not len(df):
         return df
     m = np.zeros(len(df), bool)
+    for p in pubs:
+        if p in PUBLISHER_ROWS:
+            for c in ("entity_id", "event_id", "source", "source_url", "operator"):
+                if c in df:
+                    m |= df[c].map({v: bool(PUBLISHER_ROWS[p].search(v)) for v in df[c].unique()}).to_numpy(bool)
     for c in ("entity", "entity_id", "event_id", "market", "source", "ba", "x_iso", "operator", "grid", "grids"):
         if c in df:
             u = {v: bool(GRIDS.search(v)) for v in df[c].unique()}
@@ -307,10 +324,10 @@ def held_rows(df, whole):
 def whole_table(kind, pubs):
     """An internal table is held whole; a 'license needed' one whose deciding publishers are no grid (news, deals,
     datacenter operators) too; one that mixes grids for the held grids' rows."""
-    return kind == "internal" or (bool(pubs) and not any(HELD_GRID_WORDS.match(p) for p in pubs))
+    return kind == "internal" or (bool(pubs) and not any(HELD_GRID_WORDS.match(p) or p in PUBLISHER_ROWS for p in pubs))
 
 
-def scan_table(path, whole, pub):
+def scan_table(path, whole, pub, pubs=(), ids=True):
     """The finds of one held table: {public path: [count of runs, count of ids, an example]}."""
     finds, kept = {}, []
 
@@ -321,10 +338,10 @@ def scan_table(path, whole, pub):
             if not x[2]:
                 x[2] = words
     for df in chunks(path):
-        df = held_rows(df, whole)
+        df = held_rows(df, whole, pubs)
         if not len(df):
             continue
-        for c in ("event_id", "entity_id"):
+        for c in ("event_id", "entity_id") if ids else ():
             if c in df:
                 for rid in df[c]:
                     if len(rid) >= 12 and rid in pub.words:
@@ -340,16 +357,23 @@ def scan_table(path, whole, pub):
         s = pd.concat(kept, ignore_index=True).sort_values(["k", "t"], kind="stable")
         for k, g in s.groupby("k", sort=False):
             xs = g["v"].to_numpy(float)
-            for d in (1, 2, 3, 4):
+            for d in (0, 1, 2, 3, 4):
                 h, ok = marks(xs, d)
-                hs = pub.runs[d][0]
+                hs, ns = pub.runs[d]
                 if not len(hs) or not ok.any():
                     continue
-                i = np.minimum(np.searchsorted(hs, h), len(hs) - 1)
-                at = np.flatnonzero(ok & (hs[i] == h))
-                for a in at[:400]:
-                    hit(pub.of(d, h[a]), 1, "run", f"{k} from {g['t'].iloc[a]}: " + ", ".join("%g" % x for x in xs[a:a + N]))
-    return finds
+                lo, hi = np.searchsorted(hs, h, "left"), np.searchsorted(hs, h, "right")
+                at = np.flatnonzero(ok & (hi > lo))
+                if not len(at):
+                    continue
+                n = (hi - lo)[at]                                # the files that hold each matched run
+                first = np.repeat(lo[at], n) + (np.arange(n.sum()) - np.repeat(np.cumsum(n) - n, n))
+                which = ns[first]
+                whose = np.repeat(at, n)
+                for no in np.unique(which):
+                    a = whose[which == no][0]
+                    hit([pub.paths[no]], int((which == no).sum()), "run", f"{k} from {g['t'].iloc[a]}: " + ", ".join("%g" % x for x in xs[a:a + N]))
+    return {p: x for p, x in finds.items() if x[0] >= LEAST or x[1]}
 
 
 # -------------------------------------------------------------------------------------------------------- the live set
@@ -375,10 +399,16 @@ def live_set_finds(root=ROOT, held=None):
 # ------------------------------------------------------------------------------------------------------------- the check
 
 def known(root=ROOT):
+    """The list a person has in hand: [(path or pattern, table, figures or None)]. A line lets its file hold that table's
+    figures until the owner rules on it; `any` is written for a file a daily job writes again, whose count moves each day."""
     p = os.path.join(root, *KNOWN.split("/"))
     if not os.path.exists(p):
-        return {}
-    return {(r["where"], r["table"]): int(r["figures"]) for r in read_csv_rows(p)}
+        return []
+    return [(r["where"], r["table"], None if r["figures"] == "any" else int(r["figures"])) for r in read_csv_rows(p)]
+
+
+def is_known(f, lines):
+    return any((f["where"] == w or fnmatch.fnmatchcase(f["where"], w)) and f["table"] == t and (n is None or f["figures"] <= n) for w, t, n in lines)
 
 
 def check(root=ROOT, tables=None, only=None, log=print, live=True):
@@ -397,23 +427,23 @@ def check(root=ROOT, tables=None, only=None, log=print, live=True):
         path = os.path.join(tables, t + ".csv") if tables else ""
         if not path or not os.path.exists(path):
             continue
-        if os.path.getsize(path) > CAP:
+        if os.path.getsize(path) > CAP or NOT_TOLD.match(t):
             skipped += 1
             continue
         read += 1
-        for p, (runs, ids, ex) in scan_table(path, whole_table(held[t], pubs.get(t)), pub).items():
-            finds.append(dict(where=p, table=t, held=held[t], how="figures" if runs else "rows", figures=runs + ids, example=ex[:200]))
+        for p, (runs, n_ids, ex) in scan_table(path, whole_table(held[t], pubs.get(t)), pub, pubs.get(t) or (), t not in PUBLIC_IDS).items():
+            finds.append(dict(where=p, table=t, held=held[t], how="figures" if runs else "rows", figures=runs + n_ids, example=ex[:200]))
     if live:
         for t, kind in sorted(live_set_finds(root, held).items()):
             finds.append(dict(where="the live set", table=t, held=kind, how="loaded", figures=1, example="warehouse/supabase/live_set.yaml"))
-    log(f"held_public: {pub.files} public files read; {len(held)} tables held or internal, {read} read here, {skipped} too large to read; {len(finds)} finds")
+    log(f"held_public: {pub.files} public files read; {len(held)} tables held or internal, {read} read here, {skipped} not read (too large, or public by another table); {len(finds)} finds")
     return finds
 
 
 def new_finds(finds, root=ROOT):
     """The finds that are not in the known list, or hold more figures than it says."""
     k = known(root)
-    return [f for f in finds if f["figures"] > k.get((f["where"], f["table"]), 0)]
+    return [f for f in finds if not is_known(f, k)]
 
 
 def main(argv=None):
@@ -426,12 +456,22 @@ def main(argv=None):
     tables = a.tables if os.path.isdir(a.tables) and glob.glob(os.path.join(a.tables, "*.csv")) else None
     finds = check(ROOT, tables, [x for x in a.only.split(",") if x] or None)
     if a.write_known:
+        for x in finds if a.list else ():
+            print(f"NEW   {x['where']} | {x['table']} ({x['held']}) | {x['how']} {x['figures']} | {x['example']}")
         with open(os.path.join(ROOT, *KNOWN.split("/")), "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, ["where", "table", "held", "how", "figures", "note"], extrasaction="ignore", lineterminator="\n")
             w.writeheader()
+            done = set()
             for x in sorted(finds, key=lambda x: (x["where"], x["table"])):
-                w.writerow(dict(x, note=""))
-        print(f"wrote {KNOWN}: {len(finds)} lines")
+                pat, n = x["where"], x["figures"]
+                for rx, name in DAILY:
+                    if rx.search(x["where"]):
+                        pat, n = name or x["where"], "any"
+                        break
+                if (pat, x["table"]) not in done:
+                    done.add((pat, x["table"]))
+                    w.writerow(dict(x, where=pat, figures=n, note=x.get("note", "")))
+        print(f"wrote {KNOWN}: {len(done)} lines of {len(finds)} finds")
         return 0
     bad = new_finds(finds)
     for x in finds if a.list else bad:

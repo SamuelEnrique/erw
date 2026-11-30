@@ -124,12 +124,16 @@ class Trying(unittest.TestCase):
         self.assertEqual(got, {"ours_internal": "internal", "iso_hub_prices_history": "license needed"})
 
     def test_the_known_list_lets_what_was_read_stand_and_no_more(self):
-        self.write("site/data/p.json", json.dumps({"p": self.ny[:8]}))
+        self.write("site/data/p.json", json.dumps({"p": self.ny[:12]}))
         n = [f for f in self.finds()][0]["figures"]
         self.write(hp.KNOWN, f"where,table,held,how,figures,note\nsite/data/p.json,iso_hub_prices_history,license needed,figures,{n},left\n")
         self.assertEqual(hp.new_finds(self.finds(), self.root), [])
         self.write("site/data/p.json", json.dumps({"p": self.ny}))
         self.assertEqual(len(hp.new_finds(self.finds(), self.root)), 1)
+        self.write(hp.KNOWN, "where,table,held,how,figures,note\nsite/data/*.json,iso_hub_prices_history,license needed,figures,any,a daily file\n")
+        self.assertEqual(hp.new_finds(self.finds(), self.root), [])
+        self.write("site/public/p.json", json.dumps({"p": self.ny}))
+        self.assertEqual([f["where"] for f in hp.new_finds(self.finds(), self.root)], ["site/public/p.json"])
 
     def test_a_permission_recorded_opens_the_table(self):
         self.write("warehouse/metadata/license_status.csv", "table,status,from,publishers,verdict,permission,permission_ref,note\n"
