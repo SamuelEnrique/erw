@@ -221,6 +221,8 @@ def property_tax(P, x, i):
     for r in rules:
         if "min_mw" in r and mw < r["min_mw"]:
             continue
+        if "gives_way_to" in r and option and any(q["id"] == r["gives_way_to"] for q in rules):
+            continue                                  # Iowa's generation tax excepts wind under the county's ordinance
         kind = r["kind"]
         if kind == "capacity":
             tax += mw * r.get("usd_per_mw_year", 0)

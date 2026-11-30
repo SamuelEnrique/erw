@@ -84,6 +84,8 @@ def property_tax(d, i):
     for r in d["property"]:
         if r.get("min_mw") is not None and mw < r["min_mw"]:
             continue
+        if r.get("gives_way_to") and x["iaval"] and any(q["id"] == r["gives_way_to"] for q in d["property"]):
+            continue  # Iowa's generation tax excepts wind under the county's ordinance
         if r["kind"] == "capacity":
             total += mw * r["usd_per_mw_year"]; used = True
             adds = r.get("adds_to_property", False) if not used_rules else adds and r.get("adds_to_property", False)
@@ -226,6 +228,7 @@ export function stataOf(P: Params, x: Record<View, Inputs>, rows: Record<View, R
     const addsFlags: boolean[] = [];  // Wyoming's excise and Vermont's capacity tax add to the reader's own property tax
     for (const rl of d.property) {
       if (rl.min_mw !== undefined && xi.mw < rl.min_mw) continue;
+      if (rl.gives_way_to !== undefined && xi.iaval && d.property.some((q) => q.id === rl.gives_way_to)) continue;  // Iowa's ordinance
       if (rl.kind === "capacity") { parts.push(`${xi.mw} * ${rl.usd_per_mw_year}`); addsFlags.push(!!rl.adds_to_property); }
       else if (rl.kind === "production") {
         let rate = rl.usd_per_mwh ?? 0;
