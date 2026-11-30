@@ -433,6 +433,10 @@ export const SUPPLY_DECISIONS: Decision[] = [
     text: "Weekly natural gas production is not shown: EIA publishes none of its own, and the weekly supply figures in its Natural Gas Weekly Update are S&P Global's, so the row reads \"licensed source needed\".",
     def: "The row greyed, licensed source needed.",
     source: "EIA's Natural Gas Weekly Update credits S&P Global for its weekly supply figures." },
+  { key: "burn-pair", session: "session 7726",
+    text: "Two grids' fuel burn can be set side by side over the weeks both hold, in a box under the burn table: the newest common week, A less B, and each grid's mean over the common weeks; the table keeps each grid's own newest week.",
+    def: "No pair chosen; the box draws none.",
+    source: "docs/methods/supply_and_trade.md, \"Fuel burned for power\"; decided by chain 795 on 29 November 2026 (ranked entry 103)." },
 ];
 
 /** /storage, battery storage (docs/methods/storage.md); its three tabs share the block. */
