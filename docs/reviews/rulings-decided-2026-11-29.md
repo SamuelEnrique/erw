@@ -19,7 +19,7 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 
 ## What has landed
 
-- **All 78 at 30 November, 07:50 UTC** (the desktop's landings 2 to 5; each such line says "Landed"). The forecast's files are still to be rebuilt after row 209's code (about 2 hours 45 minutes); its words are true before and after.
+- **All 78 at 30 November, 07:50 UTC** (the desktop's landings 2 to 5; each such line says "Landed"). The forecast's files were rebuilt after row 209's code (10:27 UTC): over the last two years the error is higher in 31 of 189 series and the same in 158, the honest cost of not choosing a method on the window it is scored on (`docs/reviews/forecast-walk-forward-2026-11-30.md`). Samuel's ten answers of 30 November are on his page, with their rows (211 to 217).
 - **The rebuilds:** the desktop ran six of the eight files that a sentence of a landed page waited on (`60ce51225`, 06:00 UTC: the queue explorer, congestion, the board's week, the states, demand growth and the conditions pages; checked: the Texas phase shifter reads 92,128 hours). Two are left: the peak premium and storage's build-out (data request 110). All pages are in review.
 
 ## The order that decided
