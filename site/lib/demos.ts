@@ -21,6 +21,11 @@ export function demoFile(id: string): string | null {
   const f = path.join(DIR, `${d.id}.mp4`);
   return fs.existsSync(f) ? f : null;
 }
+/** The recording itself. */
+export function demoBytes(id: string): Buffer | null {
+  const f = demoFile(id);
+  return f ? fs.readFileSync(f) : null;
+}
 export type Recorded = { recorded: string; frames: number; page: string };
 /** What the recording's own note says (site/data/demos/recorded.json): the day it was taken. */
 export function recordedOf(id: string): Recorded | null {

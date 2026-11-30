@@ -111,7 +111,6 @@ export const RELEASE: Record<string, Status> = {
   "/digest": "review",
   "/roundup": "review",
   "/subscribe": "review",
-  "/demos": "review",  // session 11803: the three ten-second demos, side by side and one by one, and their recordings (/demos/media); in no menu
   "/data": "review",
   "/data/standard": "review",
   "/data/methods": "review",

@@ -1,8 +1,7 @@
 import { demoFile, recordedOf, type Demo } from "@/lib/demos";
+import { Film } from "./Film";
 
-/** One demo, playing by itself, muted and looping; its place says so plainly while the recording does not exist.
- * The element is written as markup: React's server rendering leaves the `muted` attribute out, and a browser refuses to
- * play a video by itself that is not muted. No value of a reader's is in the markup (the id is one of three). */
+/** One demo, playing by itself, muted and looping; its place says so plainly while the recording does not exist. */
 export function DemoVideo({ demo }: { demo: Demo }) {
   if (!demoFile(demo.id)) {
     return (
@@ -12,10 +11,9 @@ export function DemoVideo({ demo }: { demo: Demo }) {
     );
   }
   const r = recordedOf(demo.id);
-  const html = `<video src="/demos/media/${demo.id}" autoplay muted loop playsinline preload="auto" width="1080" height="1080" style="display:block;width:100%;height:auto" aria-label="${demo.title}: a ten-second recording of the page, no sound"></video>`;
   return (
     <div>
-      <div className="border border-rule" data-demo={demo.id} dangerouslySetInnerHTML={{ __html: html }} />
+      <div className="border border-rule" data-demo={demo.id}><Film id={demo.id} title={demo.title} /></div>
       {r ? <p className="mt-1 text-xs text-muted">Recorded from the page on {r.recorded}; its figures are that day&apos;s.</p> : null}
     </div>
   );

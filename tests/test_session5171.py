@@ -107,6 +107,8 @@ READS_THE_DISK = {
     # session 10401 (chain 720): the ERW forecast's page files under data/predict/. A place's file is the one the index
     # names for a place the address names (the place is looked up in the index, never used as a path), the two ledgers
     # are two fixed names, and a name that is not a plain .json file name is refused
+    # session 11803: a demo's film, by one of three names of the list in the same file; recorded.json is a fixed name
+    "lib/demos.ts": "const d = demoOf(id);",
     "lib/predictfiles.ts": r"if (!/^[a-z0-9][a-z0-9_-]*\.json$/.test(name)) return null;",
     "lib/problemEditions.ts": r"if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !editions().includes(date)) return null;",
     "lib/problems.ts": 'path.join(process.cwd(), "data", "merchant_snapshot.json")',
