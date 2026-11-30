@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 6 public tables (1 entities, 5 series; tiers: 6 source); 5 documented in full.
+**What the family holds.** 6 public tables (1 entities, 5 series; tiers: 6 source); 6 documented in full.
 
 - [`spp_as_prices`](#spp_as_prices): The day-ahead market clearing price of one operating reserve product, for one of SPP's two named reserve regions, for one hour.
 - [`spp_as_quantities`](#spp_as_quantities): The MW of one operating reserve product cleared in SPP's day-ahead market for one hour, for one of the regions the file's BAA column names.
@@ -235,8 +235,8 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`, `vintage`. License: public;
 | `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-28T09:10:37Z, 2026-11-28T10:09:44Z | 0 |
 | `vintage` | When the publisher published the document the value came from, in UTC | none | utc time | 2013-06-29T14:00:00Z to 2026-11-27T15:00:00Z; 4887 distinct | 0 |
 | `x_horizon_hours` | Hours from the file's publication to the hour's start; negative for an hour already past (an actual) | h | integer | -25 to 167; 193 distinct | 0 |
-| `x_interval_end_cpt` | SPP's own label of the hour: its hour ending in central prevailing time, as printed |  | text | for example 01/01/2014 00:00:00, 01/01/2014 01:00:00, 01/01/2014 02:00:00; more than 5000 distinct | 0 |
-| `x_file` | The file read, OP-MTLF-<YYYYMMDDHH00>.csv (the publication's hour in central prevailing time) |  | text | for example OP-MTLF-201306290900.csv, OP-MTLF-201306300900.csv, OP-MTLF-201307010900.csv; 4887 distinct | 0 |
+| `x_interval_end_cpt` | SPP's own label of the hour: its hour ending in central prevailing time, as printed | none | text | for example 01/01/2014 00:00:00, 01/01/2014 01:00:00, 01/01/2014 02:00:00; more than 5000 distinct | 0 |
+| `x_file` | The file read, OP-MTLF-<YYYYMMDDHH00>.csv (the publication's hour in central prevailing time) | none | text | for example OP-MTLF-201306290900.csv, OP-MTLF-201306300900.csv, OP-MTLF-201307010900.csv; 4887 distinct | 0 |
 
 Variables (2):
 
