@@ -41,8 +41,8 @@ class NoteSaysWhatTheCodeDoes(unittest.TestCase):
         P = json.loads(read("site", "data", "forecast", "property_rules.json"))["states"]
         gas = {s for s, v in P.items() for r in v["rules"] if "natural_gas" in r["technologies"] and r["kind"] != "note"}
         coal = {s for s, v in P.items() for r in v["rules"] if "coal" in r["technologies"] and r["kind"] != "note"}
-        self.assertEqual(sorted(gas - coal), ["ca", "nd", "nm", "tn", "tx", "wa", "wv"])
-        self.assertIn("Not Texas, California, Tennessee, New Mexico, Washington or West Virginia, whose gas plant's rules are not given to coal", self.note)
+        self.assertEqual(sorted(gas - coal), ["nd"])   # since chain 795 (29 November 2026) the other six' words are read to reach coal
+        self.assertIn('North Dakota, whose capacity and production taxes are for sources "other than coal or wind"', self.note)
         self.assertIn("technology (land-based wind, utility PV, natural gas combined cycle, geothermal; since session 10822 also coal, biopower and the CSP trough", self.note)
 
     def test_the_georgia_case_is_described_as_drawn(self):
