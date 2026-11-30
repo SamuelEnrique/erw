@@ -36,8 +36,8 @@ export const AWARDS_DECISIONS: AwardsDecision[] = [
     text: "A year's figure is the sum of its months' figures per kW, each month over its own MW, over the days held.",
     def: "The months added up. The fleet grew from 17,180 MW in January 2026 to 21,365 MW in July, so one MW for the year would give another figure.",
     source: "docs/methods/ercot_storage_dam_awards.md, \"Rules\"." },
-  { key: "model", session: "sessions 115 and 116", ruling: "both durations decided by chain 795 on 29 November 2026",
-    text: "The model's figure beside the awards is the battery page's day-ahead schedule for one 2-hour battery at the hub average, and stands beside the awards only over months both hold whole.",
+  { key: "model", session: "sessions 115 and 116", ruling: "both durations, and the 4-hour battery, decided by chain 795 on 29 November 2026",
+    text: "The model's figure beside the awards is the battery page's day-ahead schedule for one 2-hour battery at the hub average, and stands beside the awards only over months both hold whole. The same model for a 4-hour battery stands beside it by month and by year; the gap and its three parts, and the real-time section, set the 2-hour model alone beside the awards, since the fleet holds under two hours.",
     // decided by chain 795 on 29 November 2026 (entry 107): both published durations of the fleet, the monitor's and the EIA's
     def: "2 hours, the day-ahead schedule, HB_HUBAVG. ERCOT's market monitor puts the fleet at more than 17,000 MW and 31,500 MWh at the end of 2025 and states its duration as 1.83 hours. The EIA's monthly inventory, the figure /storage draws, gives 1.55 hours in December 2025, 0.28 under the monitor's, and 1.65 in July 2026, 0.18 under it.",
     source: "The model: docs/methods/battery_stack.md. The fleet's size: Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, page ii, and its duration, pages 13 and 21; Form EIA-860M as the table storage_buildout_monthly holds it (MWh per MW of the batteries operating in ERCOT)." },
