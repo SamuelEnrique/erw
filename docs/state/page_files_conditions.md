@@ -15,7 +15,7 @@ Builder: `warehouse/derived/congestion_page.py`. Method: `docs/methods/grid_cong
 | `constraints.<op>.time`, `.years`, `.first`, `.last` | | the clock of the hours, the years held, the first and last hour held (UTC) |
 | `constraints.<op>.days_held.<year>`, `.constraints_by_year.<year>`, `.hours_by_year.<year>` | days, count, constraint-hours | days with any binding row; constraints that bound; rows |
 | `constraints.<op>.top.<year or all>` | | `by_hours`, `by_cost`: the 25 constraint keys that bound most hours, and whose shadow price summed highest |
-| `constraints.<op>.constraints.<key>` | | every constraint in any top list: `name`, `contingency`, `monitored`, `type`, `nerc_id` (the operator's columns, `null` where it prints none), `first`, `last`, `hours`, `abs_mean`, `abs_max` (USD/MWh), `cost` (USD/MWh times hours) |
+| `constraints.<op>.constraints.<key>` | | every constraint in any top list: `name`, `contingency`, `contingencies` (29 November 2026, chain 795: `["", "BASE"]` for an SPP element listed with no contingency until November 2021 and under BASE after, the two joined under the BASE key; `null` for any other), `monitored`, `type`, `nerc_id` (the operator's columns, `null` where it prints none), `first`, `last`, `hours`, `abs_mean`, `abs_max` (USD/MWh), `cost` (USD/MWh times hours) |
 | `...constraints.<key>.by_year.<year>` | | `hours`, `abs_mean`, `abs_max`, `cost` |
 | `...constraints.<key>.monthly[]` | | `[month YYYY-MM, hours bound, mean size of the price, highest size, mean signed price]`, a month only when it bound |
 | `...constraints.<key>.hod_month` | hours | twelve rows (January to December) of 24 counts (hours of the day in the operator's clock), every year held summed |
