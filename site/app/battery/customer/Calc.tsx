@@ -44,8 +44,7 @@ export function Calc() {
           </div>
         </section>
         <section className="mb-4 bg-paper px-4 py-4" aria-label="Other seasons" data-seasons="1">
-          <h2 className="mb-1 font-serif text-lg text-accent">Other seasons</h2>
-          <p className="mb-3 text-xs text-muted">If your plan charges other rates in some months, type each season&apos;s months and rates. The rates above hold for the months left.</p>
+          <h2 className="mb-1 cursor-help font-serif text-lg text-accent" title="If your plan charges other rates in some months, type each season&#39;s months and rates. The rates above hold for the months left.">Other seasons</h2>
           {seasons.map((t, i) => (
             <fieldset key={i} className="mb-3 space-y-2 text-sm" data-season={i + 1}>
               <legend className="font-semibold">Season {i + 2}</legend>
