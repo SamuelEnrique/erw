@@ -140,7 +140,7 @@ test("property tax: Minnesota's production tiers", () => {
 
 test("property tax: Iowa's special valuation by assessment year, only with the ordinance and a levy", () => {
   const x = { ...F.defaults(P, "land_based_wind", "ia"), mw: 100, capex: 1500 };
-  assert.equal(F.propertyTax(P, x, 3).tax, null, "off by default");
+  assert.equal(F.propertyTax(P, x, 3).rule, "ia_generation_tax", "off by default: the generation tax, not the valuation");
   assert.equal(F.propertyTax(P, { ...x, iaval: true }, 3).tax, null, "no levy given");
   const v = { ...x, iaval: true, levy: 30 };
   const pct = [0, 5, 10, 15, 20, 25, 30, 30, 30];
@@ -207,6 +207,35 @@ test("a check key carries every input and gives the figure back", () => {
   assert.equal(F.parseKey("impact|x"), null);
 });
 
+test("Iowa wind: the generation tax with the ordinance's option off, the special valuation alone with it on (437A.6(1)(c); decided by chain 795)", () => {
+  const x = { ...F.defaults(P, "land_based_wind", "ia"), mw: 252 };
+  const year = 252 * 8760 * 0.4188 * 0.6;
+  assert.equal(x.cf, 0.4188); assert.equal(x.iaval, false);
+  const off = F.run(x, ROWS, P);
+  assert.equal(off.property.held, true); assert.equal(off.property.rule, "ia_generation_tax"); assert.equal(off.property.production, true);
+  off.years.filter((y) => y.phase === "operations").forEach((y) => near(y.property, year));
+  near(off.sums.property, year * x.life);
+  // a rate the reader types is added to the generation tax, as for Iowa's other plants
+  const own = { ...x, own: 1, ownyears: 25 }, spend = x.capex * 252 * 1000;
+  for (const i of [0, 10, 24]) near(F.propertyTax(P, own, i).tax, year + spend * (1 - i / 25) * 0.01);
+  assert.equal(F.propertyTax(P, own, 0).rule, "ia_generation_tax+own");
+  const pv = { ...F.defaults(P, "utility_pv", "ia"), own: 1, ownyears: 25 };
+  assert.equal(F.propertyTax(P, pv, 0).rule, F.propertyTax(P, own, 0).rule, "the same behaviour as solar's");
+  // the option on: the valuation and no generation tax, whatever else is typed, as before
+  const on = { ...x, iaval: true, levy: 30 };
+  near(F.propertyTax(P, on, 6).tax, spend * 0.30 * 0.030);
+  assert.equal(F.propertyTax(P, on, 0).tax, 0); assert.equal(F.propertyTax(P, on, 6).rule, "ia_wind_valuation");
+  near(F.propertyTax(P, { ...on, own: 1, ownyears: 25 }, 6).tax, spend * 0.30 * 0.030);
+  assert.equal(F.run({ ...on, levy: null }, ROWS, P).property.held, false, "no levy typed: not held, and no generation tax");
+  // the switch, set in an address, takes nothing off a plant the ordinance does not reach
+  for (const t of ["utility_pv", "natural_gas", "coal", "biopower", "csp_trough"]) {
+    const d = F.defaults(P, t, "ia");
+    if (Number.isFinite(d.cf)) assert.equal(F.propertyTax(P, { ...d, iaval: true }, 0).tax, F.propertyTax(P, d, 0).tax, t);
+  }
+  const r = P.property.states.ia.rules.find((q) => q.id === "ia_generation_tax");
+  for (const w of ["Wind energy conversion property subject to section 427B.26 or eligible for a tax credit under chapter 476B", "437A.3(17)", "20 percent or less", "which is not read", "in place of the property tax"]) assert.ok(r.tip.includes(w), w);
+});
+
 test("the run's Python script recomputes every total of the tool", async () => {
   const { pythonOf, csvOf, stataOf } = await import("../lib/forecastfiles.ts");
   const S = await import("../lib/severance.ts");
@@ -227,6 +256,8 @@ test("the run's Python script recomputes every total of the tool", async () => {
     [{ ...F.defaults(P, "land_based_wind", "il"), levy: 80 }, { ...F.defaults(P, "natural_gas", "wv") }],
     [{ ...F.defaults(P, "land_based_wind", "wv") }, { ...F.defaults(P, "utility_pv", "il"), levy: 75, life: 30 }],
     [{ ...F.defaults(P, "utility_pv", "ny"), own: 1.5, ownyears: 30 }, { ...F.defaults(P, "utility_pv", "dc"), own: 2, ownyears: 20 }],
+    // chain 795: Iowa wind without the ordinance, its generation tax alone and beside the reader's own rate
+    [{ ...F.defaults(P, "land_based_wind", "ia"), mw: 252 }, { ...F.defaults(P, "land_based_wind", "ia"), own: 1, ownyears: 25 }],
     // chain 795: no tax is held (Nevada, Texas: no income tax, no rate typed, no taxable share): the total is not held in the files too
     [{ ...F.defaults(P, "geothermal", "nv") }, { ...F.defaults(P, "geothermal", "tx") }],
     // session 10822: coal, the fifth type (its rows for Wyoming and Texas in the fixture)
@@ -488,7 +519,9 @@ test("a state's own assessment (valuation without the option): applies without t
   near(F.propertyTax(P2, x, 9).tax, 150e6 * 0.03 * 0.060, 1e-12, "the floor");
   assert.equal(F.propertyTax(P2, { ...x, levy: null }, 0).tax, null, "no levy, no figure");
   assert.equal(F.defaults(P, "land_based_wind", "ia").levy, null, "Iowa: no statewide levy held");
-  assert.equal(F.propertyTax(P, { ...F.defaults(P, "land_based_wind", "ia"), levy: 30 }, 3).tax, null, "Iowa still needs its ordinance");
+  const iaLevy = { ...F.defaults(P, "land_based_wind", "ia"), levy: 30 };
+  assert.equal(F.propertyTax(P, iaLevy, 3).rule, "ia_generation_tax", "Iowa's valuation still needs its ordinance: a levy typed alone moves nothing");
+  assert.equal(F.propertyTax(P, iaLevy, 3).tax, F.propertyTax(P, { ...iaLevy, levy: null }, 3).tax);
 });
 
 test("fault 22: every property rule carries its hover words with a citation, and the own rate's words where it acts on one", () => {
@@ -621,7 +654,7 @@ test("session 4301: Vermont's wind education tax, Iowa's generation tax, Nevada'
   near(F.propertyTax(P, b("land_based_wind", "vt"), 0).tax, MWH * 3);
   near(F.propertyTax(P, b("land_based_wind", "vt", { own: 1, ownyears: 25 }), 0).tax, MWH * 3 + 150e6 * 0.01, 1e-12, "the town's rate added");
   near(F.propertyTax(P, b("utility_pv", "ia"), 0).tax, MWH * 0.6);
-  assert.equal(F.propertyTax(P, b("land_based_wind", "ia"), 0).tax, null, "Iowa wind: the special valuation, off by default");
+  near(F.propertyTax(P, b("land_based_wind", "ia"), 0).tax, MWH * 0.6, 1e-12, "Iowa wind without the ordinance pays the generation tax");
   near(F.propertyTax(P, b("utility_pv", "nv", { iaval: true, own: 1, ownyears: 30 }), 0).tax, 150e6 * 0.45 * 0.01);
   near(F.propertyTax(P, b("utility_pv", "nv", { iaval: true, own: 1, ownyears: 30, mw: 8, capex: 18750 }), 0).tax, 150e6 * 0.01, 1e-12, "under 10 MW: no abatement");
   assert.equal(F.defaults(P, "utility_pv", "mn").exempt, 100);
