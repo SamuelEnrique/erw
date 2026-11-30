@@ -103,6 +103,24 @@ ok(/Real time less day-ahead the hours both hold 607 hours -100\.24 0\.55 281\.9
 ok(ht.some((t) => t.startsWith("Each hour's real-time price (the mean of its intervals, taken only when every interval of the hour is held) less the same hour's day-ahead price.")), "row 5: the row says on hover what it is and why the two means' difference is not it");
 ok(H.realLessDayAhead(rt, [], "PT15M") === null && H.realLessDayAhead(rt.filter((r) => !r.ts_utc.endsWith(":15:00+00:00")), da, "PT15M") === null, "row 5: no row with no day-ahead, and no hour taken with an interval missing");
 
+// ---- on-peak and off-peak (ranked entry 98, decided by chain 795 on 29 November 2026); tests/test_c795_prices_peak.py holds
+// the split against the price board's own is_peak, row by row
+const K = await import("../lib/peakblock.ts");
+for (const [grid, rows, name] of [["ERCOT", rt, "Real time"], ["ERCOT", da, "Day-ahead"]]) {
+  const s = K.splitPeak(rows, grid);
+  const avg = (r) => r.reduce((a, x) => a + x.value, 0) / r.length;
+  const cell = (part) => Number((hub.html.match(new RegExp(`data-peak-mean="${name}\\|${part}">(-?[\\d.,]+)<`)) ?? ["", "NaN"])[1].replace(/,/g, ""));
+  ok(s.on.length + s.off.length === rows.length && s.on.length > 0 && Math.abs(cell("on-peak") - avg(s.on)) <= 0.005 + 1e-9 && Math.abs(cell("off-peak") - avg(s.off)) <= 0.005 + 1e-9,
+    `on-peak and off-peak: ${name}, ${s.on.length} and ${s.off.length} intervals of ${rows.length}, means ${cell("on-peak")} and ${cell("off-peak")}`);
+}
+const at = (grid, t) => (K.splitPeak([{ ts_utc: t, value: 0 }], grid).on.length ? "on" : "off");
+ok(at("ERCOT", "2026-11-26T18:00:00Z") === "off" && at("ERCOT", "2026-11-25T18:00:00Z") === "on", "on-peak: Thanksgiving, 26 November 2026, is off-peak all day, the day before is not");
+ok(at("ERCOT", "2026-11-11T18:00:00Z") === "on" && at("ERCOT", "2034-01-02T18:00:00Z") === "off", "on-peak: Veterans Day is no NERC holiday; New Year's Day 2034, a Sunday, moves to the Monday");
+ok(at("CAISO", "2026-11-28T20:00:00Z") === "on" && at("ERCOT", "2026-11-28T20:00:00Z") === "off" && at("CAISO", "2026-11-29T20:00:00Z") === "off", "on-peak: CAISO's Saturday is on-peak, the others' is not, and no Sunday is");
+ok(at("ERCOT", "2026-11-25T11:59:00Z") === "off" && at("ERCOT", "2026-11-25T12:00:00Z") === "on" && at("ERCOT", "2026-11-26T03:45:00Z") === "on" && at("ERCOT", "2026-11-26T04:00:00Z") === "off", "on-peak: 06:00 to 22:00 local, the hours ending 7 to 22");
+ok(K.splitPeak([{ ts_utc: "2040-01-03T18:00:00Z", value: 0 }], "ERCOT") === null && K.splitPeak([], "PJM") === null, "on-peak: no split outside the calendar's years or for a grid it does not name");
+ok(ht.some((t) => t.startsWith("Hours ending 7 to 22 local (06:00 to 22:00), Monday to Friday, NERC's six holidays left out")), "on-peak: the row says its block on hover");
+
 // row 6: the hub's name and the legend in words
 ok(hw.includes("ERCOT, Hub Average , entity ercot:HB_HUBAVG") && hw.includes("Day-ahead, hourly settlement point price") && hw.includes("Real time, 15-minute settlement point price") && !/\((spp_rtm|spp_dam)\)/.test(hw),
   "row 6: the hub by name under its code, and the chart's legend in words");
@@ -111,6 +129,30 @@ ok(hw.includes("ERCOT, Hub Average , entity ercot:HB_HUBAVG") && hw.includes("Da
 const spp = words((await draw(rowsOf, NOW, "spp:SPPNORTH_HUB")).html);
 ok(!spp.includes("the ERW has no SPP real-time series table") && !spp.includes("no real-time series table for this ISO") && spp.includes("site/data/markets.json names no real-time table for SPP"),
   "row 7: the SPP hub's page says that markets.json names no real-time table for SPP, not that the warehouse has none");
+
+// ---- two hubs compared, A less B (ranked entry 113, decided by chain 795 on 29 November 2026)
+const P = await import("../lib/hubpair.ts");
+ok(JSON.stringify(P.otherHubs("ercot:HB_HUBAVG", byTable.get("latest_prices"), byTable.get("iso_dam_hub_prices"))) === JSON.stringify(["ercot:HB_BUSAVG", "ercot:HB_HOUSTON", "ercot:HB_NORTH", "ercot:HB_SOUTH", "ercot:HB_WEST"]),
+  "A less B: the chooser's list is the grid's other hubs, in order");
+ok(/<select[^>]*name="b"/.test(hub.html) && (hub.html.match(/<option/g) ?? []).length === 6 && hub.html.includes('data-ab="none"') && !hub.html.includes("data-ab-table") && !/<input/.test(hub.html),
+  "A less B: a hub's page has a list of the grid's hubs, no typed box, and no table until one is chosen");
+// two grids' rows stand in for two hubs of one grid (the file's own real rows; a pair the page itself cannot draw)
+const sp = byTable.get("iso_rtm_hub_prices").filter((r) => r.entity === "caiso:TH_SP15_GEN-APND").map((r) => ({ ...r, value: Number(r.value) }));
+const byHour = (rows) => { const m = new Map(); for (const r of rows) { const h = r.ts_utc.slice(0, 13); m.set(h, [...(m.get(h) ?? []), r.value]); } return m; };
+const [ha, hb] = [byHour(rt), byHour(sp)];
+const want = [...ha].filter(([h, v]) => v.length === 4 && (hb.get(h) ?? []).length === 4).map(([h, v]) => (v[0] + v[1] + v[2] + v[3] - hb.get(h).reduce((x, y) => x + y, 0)) / 4);
+const got = P.hubLessHub(rt, sp, "PT15M");
+ok(got.n === want.length && got.n > 500 && Math.abs(got.mean - want.reduce((x, y) => x + y, 0) / want.length) < 1e-9 && Math.abs(got.max - Math.max(...want)) < 1e-9 && Math.abs(got.min - Math.min(...want)) < 1e-9 && got.below === want.filter((v) => v < 0).length,
+  `A less B: over the ${got.n} hours both hold whole, the mean, the low, the high and the hours below zero recomputed here`);
+const back = P.hubLessHub(sp, rt, "PT15M");
+ok(Math.abs(back.mean + got.mean) < 1e-9 && Math.abs(back.median + got.median) < 1e-9 && Math.abs(back.max + got.min) < 1e-9, "A less B: B less A is its negative");
+ok(P.hubLessHub(rt, [], "PT15M") === null && P.hubLessHub(rt.filter((r) => !r.ts_utc.endsWith(":15:00+00:00")), sp, "PT15M") === null, "A less B: none with no row, and no hour taken with an interval missing");
+// on the page: no row of HB_WEST is committed, so each market says so; the table stands in a frame that scrolls sideways
+const withB = (await draw(rowsOf, NOW, "ercot:HB_HUBAVG", "ercot:HB_WEST")).html;
+ok(/<div class="overflow-x-auto"><table[^>]*data-ab-table="ercot:HB_WEST"/.test(withB) && (withB.match(/data-ab-row=/g) ?? []).length === 2 && words(withB).includes("no data: no hour held whole by both"),
+  "A less B: the table is drawn inside a frame that scrolls sideways, with its two rows");
+ok((withB.match(/<table\b/g) ?? []).length === 2 && (withB.match(/overflow-x-auto"><table\b/g) ?? []).length === 2, "A less B: no table of a hub's page stands outside a scrolling frame");
+for (const bad of ["caiso:TH_SP15_GEN-APND", "ercot:HB_HUBAVG", "ercot:NOT_A_HUB"]) ok(!(await draw(rowsOf, NOW, "ercot:HB_HUBAVG", bad)).html.includes("data-ab-table"), `A less B: ${bad} as the second hub draws no table`);
 
 console.log(`\n${n - failed} of ${n} passed`);
 if (failed) process.exitCode = 1;
