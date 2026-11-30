@@ -129,8 +129,8 @@ class TheMirrors(unittest.TestCase):
     def test_the_research_mirror_equals_the_cards(self):
         r = run_mirror("findings", "erw_2026_research_replication.py", ["--json", "../../data/findings"])
         self.assertEqual(r.returncode, 0, r.stderr[-800:])
-        # session 582: 363 since the mirror rebuilds a tenth card, peak_hour_moved (59 figures more than 304)
-        self.assertIn("363 figures compared with the cards' JSON, 0 different", r.stdout)
+        # session 11405: the held grids' figures left three cards (282); chain 790: the impact card prints its 20 again (SPP South Hub's control)
+        self.assertIn("302 figures compared with the cards' JSON, 0 different", r.stdout)
 
 
 class TheAnalysisFailures(unittest.TestCase):
