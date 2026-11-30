@@ -60,11 +60,11 @@ export const DEMOS = {
       { f: 160, ...recent }, { f: 186, ...recent }, { f: 202, ...stream }, { f: 224, ...stream }, { f: 240, ...cards(EARN) }, { f: 256, ...cards(EARN) }, { f: 270, ...results(EARN) }, { f: 300, ...results(EARN) },
     ],
     pointer: [
-      { f: 0, at: [520, 330] }, { f: 24, el: link("2 hours"), dx: 0.9, dy: 1.6 }, { f: 36, el: link("2 hours"), dx: 0.55, dy: 0.6 }, { f: 48, el: link("2 hours"), dx: 0.55, dy: 0.6 },
+      { f: 0, at: [520, 330] }, { f: 24, el: link("2 hours"), dx: 0.3, dy: 3 }, { f: 36, el: link("2 hours"), dx: 0.55, dy: 0.6 }, { f: 48, el: link("2 hours"), dx: 0.55, dy: 0.6 },
       { f: 66, el: EARN, dx: 0.9, dy: 0.5 }, { f: 104, el: EARN, dx: 0.9, dy: 0.5 },
       { f: 120, el: radio("strat", "dayahead"), dx: 0.5, dy: 0.5 }, { f: 126, el: radio("strat", "dayahead"), dx: 0.5, dy: 0.5 },
       { f: 134, el: button("Show"), dx: 0.5, dy: 0.5 }, { f: 144, el: button("Show"), dx: 0.5, dy: 0.5 },
-      { f: 162, el: yearBars, dx: 0.7, dy: 1.04 }, { f: 186, el: yearBars, dx: 0.7, dy: 1.04 }, { f: 204, el: STREAM, dx: 0.5, dy: 0.36 }, { f: 224, el: STREAM, dx: 0.5, dy: 0.36 },
+      { f: 154, el: yearBars, dx: -0.03, dy: 1.06 }, { f: 164, el: yearBars, dx: 0.7, dy: 1.06 }, { f: 186, el: yearBars, dx: 0.7, dy: 1.06 }, { f: 204, el: STREAM, dx: 0.5, dy: 0.36 }, { f: 224, el: STREAM, dx: 0.5, dy: 0.36 },
       { f: 230, at: [322, 420] }, { f: 240, at: [322, 300] }, { f: 256, el: EARN, dx: 0.9, dy: 0.5 }, { f: 300, el: EARN, dx: 0.9, dy: 0.5 },
     ],
     clicks: [{ f: 40, settle: 300 }, { f: 122, settle: 300 }, { f: 138, settle: 300 }],
