@@ -131,7 +131,7 @@ def figures(links):
                deals_mw=r1(f["deals_mw"]), deals_usd=round(f["deals_usd"]), n_facilities=len(fac),
                facilities_mw=r1(f["facilities_mw"]), n_reactors=len(reactors), reactors_mw=r1(f["reactors_mw"]),
                n_policy_actions=len(policy), n_counties=len(counties))
-    # session 11407 (companies audit, finding 2, the owner's other choice): the footprint leaves out the owned share of a
+    # session 11407 (companies audit, finding 2, decided by chain 795): the footprint leaves out the owned share of a
     # generator the company already counts whole in its operating MW (the same plant and generator id in its
     # eia860m_operating_generators and eia860_generator_owners rows); until then such a generator counted twice (360
     # generators at 106 companies, 62,736 MW in the files of 16 November 2026). owned_mw itself is unchanged.
