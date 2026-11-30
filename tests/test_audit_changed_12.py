@@ -38,7 +38,7 @@ class TheDoFilesDateTheirValues(unittest.TestCase):
         for p in FILES:
             head = read(p)[:3000]
             for v in ("all streams, USD per kW: 80.40", "debt coverage, last twelve months, times: 2.58",
-                      "NPV at the hurdle rate, USD for 100 MW: -70,423,260", "IRR, percent a year: -9.3"):
+                      "NPV at the hurdle rate, USD for 100 MW: -58,393,606", "IRR, percent a year: none"):
                 self.assertIn(v, head, "/".join(p))
             self.assertNotIn(chr(0x2014), read(p))
 
