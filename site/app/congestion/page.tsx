@@ -92,7 +92,9 @@ const SPP_WEST_WORDS = "SPP's market took in its western area on 1 April 2026 (S
 
 // Session 10220 (congestion audit, finding 2): SPP's files until November 2021 name no contingency, and from then the same
 // element is listed under BASE, so one element stood on two rows with one label; a row with no contingency now says so.
+// Chain 795 (that finding, decided on 29 November 2026): the two listings are one row, which says so. No other listings are joined.
 function constraintLabel(c: Constraint) {
+  if (c.contingencies) return `${c.name} (listed with no contingency before November 2021 and as BASE after)`;
   if (!c.contingency) return `${c.name} (no contingency named)`;
   return c.contingency !== "BASE" ? `${c.name} (contingency ${c.contingency})` : c.name;
 }
@@ -101,7 +103,7 @@ function constraintLabel(c: Constraint) {
 // the downloads line sent a reader to Redivis for tables it does not hold. The page file is where the figures are.
 const PAGE_FILE_URL = "https://github.com/SamuelEnrique/erw/blob/main/site/data/conditions/congestion.json";
 const DOWNLOAD_WORDS = <>none yet. This page&apos;s four tables are in neither the site&apos;s live set nor Redivis: they were first written on 20 November 2026, after Redivis version 1 was prepared. Every figure the page draws is in its page file, <a href={PAGE_FILE_URL}>site/data/conditions/congestion.json</a>, in the ERW&apos;s public repository: each constraint&apos;s year and month figures for every constraint in any list (so each list can be ranked again from the file), and each place&apos;s months and years, but not the hours they are counted and averaged from</>;
-const ELEMENT_WORDS = "A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it: an element bound under two contingencies is two constraints and two rows, and an hour it bound under both counts as two constraint-hours. SPP's files until November 2021 name no contingency, so an element SPP listed before and after then stands on two rows of every year held, one marked \"no contingency named\".";
+const ELEMENT_WORDS = "A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it: an element bound under two contingencies is two constraints and two rows, and an hour it bound under both counts as two constraint-hours. SPP's files until November 2021 name no contingency (they name one from the operating day 10 November 2021). An element SPP listed with no contingency until then and under BASE after is one row, so marked: the two listings share no hour, so no two shadow prices are summed in one hour. An element SPP listed under another contingency after then still stands on two rows of every year held, the earlier marked \"no contingency named\".";
 
 export default async function CongestionPage({ searchParams }: { searchParams: Promise<Query> }) {
   const q = await searchParams;
@@ -111,7 +113,9 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
   const year = one(q, "year") === ALL || years.includes(one(q, "year") ?? "") ? (one(q, "year") as string) : (years[years.length - 1] ?? ALL);
   const top = O?.top[year] ?? O?.top[ALL] ?? { by_hours: [], by_cost: [] };
   const keys = O ? Object.keys(O.constraints) : [];
-  const ck = keys.includes(one(q, "c") ?? "") ? (one(q, "c") as string) : (top.by_cost[0] ?? keys[0] ?? "");
+  // chain 795: a link to SPP's listing with no contingency opens the row it was joined to
+  const asked = one(q, "c") ?? "";
+  const ck = keys.includes(asked) ? asked : O?.constraints[`${asked}|BASE`]?.contingencies ? `${asked}|BASE` : (top.by_cost[0] ?? keys[0] ?? "");
   const C = O?.constraints[ck];
   const placeIds = PLACES.map((p) => p.id);
   const a = placeIds.includes(one(q, "a") ?? "") ? (one(q, "a") as string) : (placeIds.find((p) => p.startsWith(`${op}:`)) ?? placeIds[0]);
