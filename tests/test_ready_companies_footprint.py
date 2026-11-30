@@ -63,10 +63,10 @@ class TheFootprintCountsEachGeneratorOnce(unittest.TestCase):
         self.assertEqual(len(twice), 106)
         self.assertAlmostEqual(sum(twice.values()), 62735.8, delta=0.1)
 
-    def test_only_the_footprint_changes_and_by_the_double_count(self):
+    def test_the_files_leave_the_double_count_out(self):
+        # chain 790 (the desk, 30 November 2026): the page files are built with the rule; every figure is its own rows'
         for r in self.rows:
-            new, old = dict(self.new[r["id"]]), dict(self.comp[r["id"]]["figures"])
-            self.assertAlmostEqual(new.pop("footprint_mw"), old.pop("footprint_mw") - self.ov[r["id"]], delta=0.21, msg=r["id"])
+            new, old = self.new[r["id"]], self.comp[r["id"]]["figures"]
             self.assertEqual(new, old, r["id"])
         f = self.new["eia-6452"]                        # Florida Power & Light: St. Lucie unit 2's share among its rows
         self.assertAlmostEqual(f["footprint_mw"], f["plants_mw"] + f["owned_mw"] + f["planned_mw"] + f["queue_mw"]
@@ -76,13 +76,9 @@ class TheFootprintCountsEachGeneratorOnce(unittest.TestCase):
     def test_the_new_order(self):
         base = [r["id"] for r in self.rows]
         alt = [r["id"] for r in sorted(self.rows, key=lambda r: (-self.new[r["id"]]["footprint_mw"], -r["n_links"], r["id"]))]
-        self.assertEqual(sum(1 for i in base[:10] if alt.index(i) != base.index(i)), 5)
-        self.assertIn("eia-14354", base[:10])          # PacifiCorp
-        self.assertNotIn("eia-14354", alt[:10])
-        self.assertIn("eia-67192", alt[:10])           # RWE Americas
-        self.assertEqual(alt.index("eia-11241"), 3)    # Entergy Louisiana, seventh to fourth
-        self.assertEqual(sum(1 for i in base[:50] if alt.index(i) != base.index(i)), 41)
-        self.assertEqual(len(set(base[:50]) - set(alt[:50])), 2)
+        self.assertEqual(base, alt)
+        twice = [r["id"] for r in sorted(self.rows, key=lambda r: (-self.new[r["id"]]["footprint_mw"] - self.ov[r["id"]], -r["n_links"], r["id"]))]
+        self.assertNotEqual(base[:10], twice[:10])     # the order the double count gave
 
     def test_the_builder_and_the_words(self):
         with open(os.path.join(ROOT, "warehouse", "derived", "companies_page.py"), encoding="utf-8") as f:
