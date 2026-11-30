@@ -4,7 +4,8 @@
 * every figure of the page's file is replicate.py beside this file (17,254 of 17,254 equal on 16 November 2026).
 *
 * This do-file has not been run: Stata is not installed on the machine that wrote it. Samuel runs it.
-* Expected values (site/data/queues.json built 4 October 2026):
+* Expected values (site/data/queues.json built 4 October 2026, whose MW sums are written to a tenth; since chain 795 of
+* 29 November 2026 the file writes them to two decimals, as this do-file displays them, and the page rounds once):
 *   1. requests in the file:                                           38,201
 *   2. MW requested (positive capacities only):                      7,098,748.5
 *   3. active requests, and their MW:                                  8,513 and 1,864,963.3
@@ -30,11 +31,11 @@ destring capacity_mw q_year, replace force
 count
 display "1. requests: " r(N)
 quietly summarize capacity_mw if capacity_mw > 0
-display "2. MW requested: " %12.1f r(sum)
+display "2. MW requested: " %12.2f r(sum)
 quietly summarize capacity_mw if q_status == "active" & capacity_mw > 0
 local mw = r(sum)
 count if q_status == "active"
-display "3. active: " r(N) " requests, " %12.1f `mw' " MW"
+display "3. active: " r(N) " requests, " %12.2f `mw' " MW"
 gen known = inlist(q_status, "active", "suspended", "operational", "withdrawn")
 count if known & q_year >= 2000 & q_year <= 2020
 local past = r(N)
