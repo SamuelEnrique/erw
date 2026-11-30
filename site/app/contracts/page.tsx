@@ -5,8 +5,8 @@ import { SiteLink } from "@/components/SiteLink";
 import { Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { attempt } from "@/lib/supabase";
 import { GRID_CHOICES } from "@/lib/gridtool";
-import { LARGEST_PRODUCTS, PRODUCTS, STORAGE_FIELDS, TABLE, UNREAD, baName, baOf, byBa, changesOf, choices, counts, fercDate, filedQuarter, filesOf, filter, heldFrom, inForce, largestHref, listed, mwHref, quarterDates, quarterNotListed, quarters,
-  ownQuarters, rateText, some, termDays, termYears, viewOf, zeroPriced, type Contract, type LargestProduct, type MwParty, type Party, type Summary } from "@/lib/contracts";
+import { LARGEST_PRODUCTS, PRODUCTS, STORAGE_FIELDS, TABLE, UNREAD, baName, baOf, byBa, changesOf, choices, counts, fercDate, filedQuarter, filter, heldFrom, inForce, largestHref, listed, mwHref, quarterDates, quarterNotListed, quarters,
+  rateText, some, termDays, termYears, viewOf, zeroPriced, type Contract, type LargestProduct, type MwParty, type Party, type Summary } from "@/lib/contracts";
 import { ContractsDecisions } from "./Decisions";
 import { contractRows, contractSummary } from "./read";
 
@@ -49,9 +49,6 @@ export default async function Contracts({ searchParams }: { searchParams: Promis
   const every = summary.ok ? quarters(summary.data) : [];
   const { upTo: held, laterRows, laterLast } = listed(every, summary.ok ? filedQuarter(summary.data) : null);
   const { quarter, product, ba } = choices(q, held.map((h) => h.quarter));
-  // chain 795: the quarters read from their own filings ("" until a load that holds them; the words below follow)
-  const own = summary.ok ? ownQuarters(summary.data, held.slice(0, 12).map((h) => h.quarter)) : "";
-  const ownMany = own.includes(" and ");
   // session 7510 (the page read as its reader, docs/reviews/contracts-read-2026-11-16.md): an address that names a quarter the page does not list says so
   const notListed = v.view === "quarter" ? quarterNotListed(q.q, held.map((h) => h.quarter)) : null;
   const read = quarter && v.view === "quarter" ? await attempt(() => { const d = quarterDates(quarter); return contractRows(d.from, d.to); }) : null;
@@ -67,9 +64,8 @@ export default async function Contracts({ searchParams }: { searchParams: Promis
     <ToolPage>
       <ToolHeader title="Where power contracts are being struck"
         lead={<>Sellers of wholesale power file their contracts with the Federal Energy Regulatory Commission every quarter: who sells to whom, which product,
-          for how long, at what price and delivered where. This lists the contracts by the quarter they were signed{own
-            ? <span data-own-quarters={own}>: {own} from {ownMany ? "their" : "its"} own filings, with the contracts signed then and first filed later, and every other quarter from the newest quarter&apos;s
-              filings: such</span> : <>, all read from the newest quarter&apos;s filings:</>} an earlier quarter shows only the contracts still in effect in the newest one, not every contract signed in it. It hardly covers Texas: sales inside
+          for how long, at what price and delivered where. This lists the contracts by the quarter they were signed, all read from the newest quarter&apos;s
+          filings: an earlier quarter shows only the contracts still in effect in the newest one, not every contract signed in it. It hardly covers Texas: sales inside
           ERCOT are outside the Commission&apos;s jurisdiction. See also <SiteLink href="/deals">deals from the news</SiteLink>.</>} />
       <div className="mb-8 border-l-2 border-accent bg-paper px-4 py-3">
         <div className="mb-2 text-xs uppercase tracking-wide text-muted">Three limits of this record</div>
@@ -95,14 +91,11 @@ export default async function Contracts({ searchParams }: { searchParams: Promis
                 {/* session 7510: the count beside a quarter is every product's and every authority's, and says so; a quarter's link keeps the balancing authority chosen, so one region is followed quarter by quarter */}
                 <div className="mb-1 text-xs uppercase tracking-wide text-muted">Quarter signed<Tip id="contracts-quarter-rows" label="the rows beside each quarter"><span className="normal-case tracking-normal" data-quarter-rows="1">The rows beside
                   each quarter are every product&apos;s, delivered anywhere: the count does not follow the product or the balancing authority chosen. The sentence beside the panel counts the rows of the choice.
-                  {own ? <>{own} {ownMany ? "are" : "is"} read from {ownMany ? "their" : "its"} own filings, with the rows of the newest filings signed then and first filed later. Every other quarter</> : <>Every quarter</>} is read from the newest quarter&apos;s filings, which hold the contracts in effect in it: a contract signed in an earlier quarter that has since
-                  ended, as most short strips have, is not here{own ? " for such a quarter" : ""}, and the newest quarter lacks the contracts its filers report a quarter late. The counts are not a series of signings.</span></Tip></div>
+                  Every quarter is read from the newest quarter&apos;s filings, which hold the contracts in effect in it: a contract signed in an earlier quarter that has since
+                  ended, as most short strips have, is not here, and the newest quarter lacks the contracts its filers report a quarter late. The counts are not a series of signings.</span></Tip></div>
                 {held.slice(0, 12).map((h) => (
                   <div key={h.quarter}><Link href={href(h.quarter, product.slug, ba)} aria-current={h.quarter === quarter ? "true" : undefined} className={item(h.quarter === quarter)}>{h.quarter.replace("-", " ")}</Link>{" "}
                     <span className="text-xs text-muted">{count(h.rows)} rows</span>
-                    {/* chain 795: a quarter read from its own filings says so, with its rows by file */}
-                    {((f) => (f ? <Tip id={`contracts-file-${h.quarter}`} label={`${h.quarter.replace("-", " ")}, which filings`}><span data-own-file={h.quarter}>{count(f.own)} rows from {h.quarter.replace("-", " ")}&apos;s own
-                      filings{f.late ? <>, and {count(f.late)} from {filedQuarter(summary.data)?.replace("-", " ")}&apos;s, signed then and first filed later</> : null}.</span></Tip> : null))(filesOf(summary.data, h.quarter))}
                     {/* session 7501: the oldest quarter listed is held in part (the 1,000 days end inside it), and says so on hover */}
                     {heldFrom(h.quarter, summary.data.first) ? <Tip id={`contracts-part-${h.quarter}`} label={`${h.quarter.replace("-", " ")}, held in part`}><span data-held-from={h.quarter}>Held
                       from {heldFrom(h.quarter, summary.data.first)}, not from the quarter&apos;s first day: the list keeps the contracts signed in the 1,000 days before the table was last loaded. The
@@ -201,7 +194,7 @@ export default async function Contracts({ searchParams }: { searchParams: Promis
       )}
       <ContractsDecisions />
       <SourceLine tables={[TABLE]}
-        note={<>Federal Energy Regulatory Commission, Electric Quarterly Reports, the contract files of {own ? <>the newest quarter&apos;s filings and of {own}&apos;s</> : <>one quarter&apos;s filings</>} (eqrreportviewer.ferc.gov). An internal table: this page is read only in the internal view. Methods: <Link href="/data/methods/contracts">this page, view by view</Link>, <Link href="/data/methods/ferc_eqr_contracts">the contracts</Link>, <Link href="/data/methods/eqr_buyers">the buyers</Link>, <Link href="/data/methods/eqr_terms">the terms</Link>.</>} />
+        note={<>Federal Energy Regulatory Commission, Electric Quarterly Reports, the contract files of one quarter&apos;s filings (eqrreportviewer.ferc.gov). An internal table: this page is read only in the internal view. Methods: <Link href="/data/methods/contracts">this page, view by view</Link>, <Link href="/data/methods/ferc_eqr_contracts">the contracts</Link>, <Link href="/data/methods/eqr_buyers">the buyers</Link>, <Link href="/data/methods/eqr_terms">the terms</Link>.</>} />
     </ToolPage>
     </Brand>
   );

@@ -52,8 +52,7 @@ The page's figures read these columns and no other:
 
 ## 3. View 1: the contracts by the quarter signed
 
-**The rows.** The live set holds the rows whose execution date is on or after the day 1,000 days before the load (and, for three
-quarters, the rows of their own files: below). The
+**The rows.** The live set holds the rows whose execution date is on or after the day 1,000 days before the load. The
 last load the notes record was on 5 October 2026: 18,989 rows, executed on or after 9 January 2024. The loader stores
 one summary of those rows with them (`load.py`, `eqr_summary`): rows, rows with a rate filed (`x_rate` not empty), the
 first and last execution date, the quarters filed for, and rows by month, by product and by balancing authority. The
@@ -68,8 +67,8 @@ balancing authorities of the quarter and product chosen, most rows first, ties b
 its code trimmed and in capitals, and "not stated" for a row that files none (since session 7501: before, "PSCO" and
 "PSCo" were two entries, and "not stated" opened no row).
 
-**What an earlier quarter holds** (session 10226, `docs/reviews/contracts-model-audit-2026-11-26.md`, finding 1). A
-quarter listed whose own file is not held (below) is read from the newest quarter's file, and a quarter's file holds the contracts in effect in that
+**What an earlier quarter holds** (session 10226, `docs/reviews/contracts-model-audit-2026-11-26.md`, finding 1). Every
+quarter listed is read from the newest quarter's file, and a quarter's file holds the contracts in effect in that
 quarter: a contract that ended is filed in the quarter it ends and not after. So an earlier quarter lists only the
 contracts signed then and still in effect in the newest quarter. Of the 2,052 contracts of energy, capacity and tolling
 that 2025 Q3's own file holds as signed in 2025 Q3 (2,129 rows, 1,946 of them for a term under a year), 46 are in 2026
@@ -78,24 +77,6 @@ The other way, the newest quarter lacks the contracts its filers report a quarte
 contracts signed in it, and 2026 Q2's file 159 more (+28.6 percent; +3.2 percent for 2025 Q3, +5.9 percent for 2025
 Q4). The counts beside the quarters are not a series of signings, and the prices of an earlier quarter are those of its
 longer contracts. The lead and the hover on "Quarter signed" say so.
-
-**Each quarter from its own file, with the late filers** (finding 1 of the same audit, decided by chain 795 on 29 November
-2026, `docs/reviews/rulings-decided-2026-11-29.md`; in the live set from the first load after it). The loader
-(`warehouse/supabase/load.py`, `own_quarters`; `live_set.yaml`, `own_quarter_from: ferc_eqr_contracts_history`) reads a
-quarter of execution that `ferc_eqr_contracts_history` holds a file for (2025 Q3, 2025 Q4 and 2026 Q1) from that file: its
-rows filed for the quarter they were signed in, the strips that have since ended included. To them it adds the rows of the
-newest file signed in that quarter and first filed later: those whose contract and product (filer's company identifier,
-contract identifier, product name in capitals) the quarter's own file does not hold as signed in it, so none of the
-contracts its filers reported late is lost (of energy, capacity and tolling, 122 contracts of 2025 Q3 and 159 of 2026 Q1).
-The quarters before 2025 Q3, whose files are not held, the newest quarter and the rows dated after it are the newest
-file's. Own files alone, for the load of 5 October 2026: energy, capacity and tolling rows 2025 Q3 273 to 2,129, 2025 Q4
-311 to 2,209, 2026 Q1 396 to 701; every product 1,393 to 2,976, 1,817 to 3,290, 1,912 to 1,954; rows held 18,989 to 22,087,
-to which the late rows are added. The default view (2026 Q2) does not move. A contract whose filer changed its execution date
-can stand in two quarters, once as each file dates it. The stored summary gives each quarter's rows by file
-(`by_quarter_file`); the lead, the hover on "Quarter signed" and a hover beside each such quarter say which quarters rest on
-which file, and say nothing of it until a load has written it. A machine that does not hold the history reads every quarter
-from the newest file and prints a line that says so; if the live rows came from a load that had it, they are kept and the
-table is reported held, not failed. `replication/contracts/` follows the same rule in its own words.
 
 **The sentence and the three headline cells**, for the rows of the quarter, product and authority chosen:
 
@@ -300,9 +281,6 @@ together).
 19. **internal** (session 83; the owner's instruction of session 83). The table and its seven sister tables are internal: the page is read only in the internal view, offers no download, and a server without the internal token draws no figure and no row.
    - Default: Internal, until a person has read the Commission's own statement of terms.
    - Source: docs/methods/ferc_eqr_contracts.md, "License": ferc.gov answered this project's requests with HTTP 403 on 5 October 2026, which was not worked around.
-20. **own-quarter** (session 12003). A quarter whose own file is held is read from that file, as first filed, with the newest file's rows signed in that quarter and first filed later: those whose contract and product the quarter's own file does not hold as signed in it. Every other quarter is read from the newest file, which holds only the contracts in effect in the newest quarter.
-   - Default: Own files: 2025 Q3, 2025 Q4 and 2026 Q1. When a load finds no such file on its machine, every quarter is read from the newest file, and the page says so.
-   - Source: FERC files each quarter's contracts in that quarter's file; docs/reviews/contracts-model-audit-2026-11-26.md, finding 1; decided by chain 795 on 29 November 2026.
 
 ## 10. What the tool does not hold
 
@@ -313,7 +291,7 @@ together).
 - A total of megawatts for the market: most contracts state none.
 - A price for the rows that give words: 104,929 rows are left unread, never estimated.
 - Any choice a reader can edit: the page counts and lists, and computes nothing a reader sets. Its decisions are the
-  twenty above.
+  nineteen above.
 
 ## 11. The replication, and the faults found
 

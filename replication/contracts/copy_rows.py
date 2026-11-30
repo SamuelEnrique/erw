@@ -8,9 +8,7 @@ reads the tables as CSV in warehouse/output (read only) and writes, into this fo
 
     rows/summary.json            the stored summary the page reads (internal_eqr_summary): the loader's own function,
                                  warehouse/supabase/load.py eqr_summary, run on the rows the live set holds on the day
-                                 of a load (the rows executed in the 1,000 days before it, live_set.yaml event_days; since
-                                 chain 795 a quarter whose own file the history holds from that file, with the newest
-                                 file's rows signed then and first filed later: load.py own_quarters)
+                                 of a load (the rows executed in the 1,000 days before it, live_set.yaml event_days)
     rows/quarters/<quarter>.json the rows internal_eqr_contracts answers for each quarter of execution: the columns of
                                  migration 020, the newest 5,000 of the quarter
     rows/contracts_slim.csv      for the do-file: one line a row of the newest quarter's file, the columns the five
@@ -113,10 +111,7 @@ def main(argv):
     import pandas as pd
     import load
     load.OUT = d
-    newest_only = len(live)
-    frame = load.own_quarters(pd.DataFrame(live, dtype=str), os.path.join(d, "ferc_eqr_contracts_history.csv"), cutoff)
-    summary = load.eqr_summary(frame)
-    live = frame.to_dict("records")
+    summary = load.eqr_summary(pd.DataFrame(live, dtype=str))
 
     # the rows the database function answers for a quarter: event_date desc, then event_id; the newest 5,000
     by_q = {}
@@ -142,13 +137,13 @@ def main(argv):
         w = csv.writer(f, lineterminator="\n")
         w.writerow(SLIM)
         w.writerows(slim)
-    stamp = {"tables": d.replace("\\", "/"), "load_day": a.load_day, "window_from": cutoff, "rows_in_file": total, "rows_in_live_window": len(live), "rows_of_the_newest_file_in_the_window": newest_only,
+    stamp = {"tables": d.replace("\\", "/"), "load_day": a.load_day, "window_from": cutoff, "rows_in_file": total, "rows_in_live_window": len(live),
              "quarters_written": sorted(by_q), "quarters_over_5000": over,
              "retrieved": {t: next((h for h in header(os.path.join(d, t + ".csv")) if h.startswith("# Retrieved")), "") for t in TABLES},
              "written_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     with open(os.path.join(ROWS, "retrieved.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(stamp, f, indent=1)
-    print(f"{total:,} rows in the quarter's file; {newest_only:,} executed on or after {cutoff}, {len(live):,} with the earlier quarters from their own files (the live set of a load on {a.load_day}); "
+    print(f"{total:,} rows in the quarter's file; {len(live):,} executed on or after {cutoff} (the live set of a load on {a.load_day}); "
           f"{len(by_q)} quarters of execution written; over 5,000 rows: {over or 'none'}")
     return 0
 

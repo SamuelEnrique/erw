@@ -66,9 +66,9 @@ class ThePageAndTheLibrary(unittest.TestCase):
             self.assertTrue(words in page or words.replace("'", "&apos;") in page, words)
         self.assertNotIn("TableDownloads", page)                                # internal: no download
         decisions = src("site", "app", "contracts", "Decisions.tsx")
-        self.assertEqual(len(re.findall(r'\{ key: "', decisions)), 20)
-        self.assertEqual(len(re.findall(r"\n    def: \"", decisions)), 20)
-        self.assertEqual(len(re.findall(r"\n    source: \"", decisions)), 20)
+        self.assertEqual(len(re.findall(r'\{ key: "', decisions)), 19)
+        self.assertEqual(len(re.findall(r"\n    def: \"", decisions)), 19)
+        self.assertEqual(len(re.findall(r"\n    source: \"", decisions)), 19)
 
 
 class TheReplication(unittest.TestCase):
