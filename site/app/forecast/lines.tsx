@@ -3,7 +3,7 @@
 // docs/state/page_files_predict.md). Each is one plain component the page places (app/forecast/view.tsx), so that a
 // test can draw it to HTML without a build:
 //
-//   under "Tomorrow" (demand):        wind, solar and what is left of demand after them, net demand, by the hour;
+//   under the day forecast (demand):        wind, solar and what is left of demand after them, net demand, by the hour;
 //   under "How it has done" (demand): wind and solar on a past day beside what happened; the operator's filed forecast
 //                                     checked by month; the separate line "with the weather forecast";
 //   under "How it has done" (both):   the band, how often what happened fell inside it.

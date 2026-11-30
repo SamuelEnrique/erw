@@ -209,7 +209,9 @@ try {
   check(html.includes('href="/forecast/scores"') && html.includes('href="/forecast/scores/python"') && html.includes('href="/forecast/scores/stata"'), "downloads: the report card as CSV, Python and Stata");
   check(html.includes('href="/demand?view=country&amp;a=tex#forecast"'), "a link to the operator's long record on /demand");
   check(html.includes('href="/data/methods/predict"') && html.includes('href="/data/methods/predict_price"'), "the two method notes are linked");
-  check(count(html, /<h1/g) === 1 && ["Tomorrow", "How it has done", "Every place", "Downloads"].every((x) => t.includes(x)), "one title and the four sections");
+  check(count(html, /<h1/g) === 1 && ["Forecast for Friday 27 Nov 2026", "How it has done", "Every place", "Downloads"].every((x) => t.includes(x)) && !t.includes(" Tomorrow "), "one title and the four sections, the first named by the day drawn");
+  // chain 795 (29 November 2026): the heading names the day from the files, never the clock
+  check(P.dayHeading(["2026-11-27"]) === "Forecast for Friday 27 Nov 2026" && P.dayHeading(["2026-11-27", "2026-11-27", null]) === "Forecast for Friday 27 Nov 2026" && P.dayHeading(["2026-11-27", "2026-11-28"]) === "Forecast for Friday 27 Nov 2026 and Saturday 28 Nov 2026" && P.dayHeading([null, "soon"]) === "The day forecast", "the heading's words for one day, two places' two days and no day");
   check(!/impact/i.test(html), "nothing of the Economic impact tool is on the page");
   quiet(html, "as it opens");
 
