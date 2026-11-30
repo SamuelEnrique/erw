@@ -1,4 +1,4 @@
-"""Session 11407 (chain 770, part C): the states audit's finding 7 readied for Samuel's ruling, the nation without Puerto Rico.
+"""Session 11407 (chain 770, part C): the states audit's finding 7, decided by chain 795, the nation without Puerto Rico.
 
 Carried over from session 10223's tests/test_audit_states_9.py (branch wip/audit-states-9), which showed that the United
 States' plants part took EIA-860M whole, so the nation's capacity held Puerto Rico's 6,474.3 MW while its generation and

@@ -183,7 +183,7 @@ def build_retail(sales, price, cust, st):
 
 
 def build_plants(op, planned, retired, st):
-    # session 11407 (the states audit of 26 November 2026, finding 7, readied for Samuel's ruling): the United States'
+    # session 11407 (the states audit of 26 November 2026, finding 7, decided by chain 795): the United States'
     # plants are the fifty states' and the District's, as its generation and sales are; EIA-860M's Puerto Rico rows
     # (6,474 MW operating) are left out of the nation
     if st == "US":
