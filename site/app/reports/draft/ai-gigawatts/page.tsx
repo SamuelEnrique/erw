@@ -55,7 +55,7 @@ const Usd = ({ x }: { x?: V }) => (x ? <span data-format="usd"><Num check={x.k} 
 /** Horizontal bars, one measure per region; the best region in green, the rest cardinal. */
 function Bars({ items, unit, best, fmt }: { items: { label: string; v: number }[]; unit: string; best: "low" | "high"; fmt?: (v: number) => string }) {
   const W = 640, row = 28, L = 80, R = 110, H = items.length * row + 24;
-  // wip/ready-reports-exporters (the reports audit of 26 November, finding 9, for Samuel's ruling): a value below zero is
+  // wip/ready-reports-exporters (the reports audit of 26 November, finding 9, decided by chain 795): a value below zero is
   // drawn below zero, left of the axis, so a net exporter's bar reads as what the table says (PJM -3.00, not "0.0")
   const lo = Math.min(0, ...items.map((i) => i.v)), hi = Math.max(0, ...items.map((i) => i.v));
   const span = Math.max(hi - lo, 1e-9);

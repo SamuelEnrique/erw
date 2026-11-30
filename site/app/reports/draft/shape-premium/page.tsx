@@ -132,7 +132,7 @@ export default async function ShapePremium({ searchParams }: { searchParams: Pro
   // 1. the six hubs, day-ahead, the latest month every hub holds with its day-ahead hours
   const latest = [...new Set(all.filter((r) => r.variable === "da_shape_premium").map((r) => r.ts_utc.slice(0, 10)))].sort()
     .reverse().find((ts) => OPEN.every((h) => all.some((r) => r.entity === h.e && r.variable === "da_shape_premium" && r.ts_utc.slice(0, 10) === ts)
-      // wip/ready-reports-whole-month (the reports audit of 26 November, finding 2, for Samuel's ruling): and whole at every hub
+      // wip/ready-reports-whole-month (the reports audit of 26 November, finding 2, decided by chain 795): and whole at every hub
       && all.some((r) => r.entity === h.e && r.variable === "da_hours" && r.ts_utc.slice(0, 10) === ts
         && all.some((x) => x.entity === h.e && x.variable === "hours_in_month" && x.ts_utc.slice(0, 10) === ts && x.value === r.value))))!;
   const six = OPEN.map((h) => {
