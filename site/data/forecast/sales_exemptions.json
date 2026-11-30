@@ -1,5 +1,5 @@
 {
- "about": "Sales and use tax exemptions for a generating project's construction purchases, read from each state's statute, quoted. The exemption becomes the tool's default exemption for that state and technology (docs/methods/forecast.md, section 5); a state and technology not here has none read, and the tool's sales tax is before exemptions. Request numbers are rows of runs/w4/probe.csv on lab-desktop (chain 239).",
+ "about": "Sales and use tax exemptions for a generating project's construction purchases, read from each state's statute, quoted. The exemption becomes the tool's default exemption for that state and technology (docs/methods/forecast.md, section 5); a state and technology not here has none read, and the tool's sales tax is before exemptions. Request numbers are rows of runs/w4/probe.csv on lab-desktop (chain 239). Chain 795 (decided on 29 November 2026; the changed-since audit of 28 November, /impact finding 1): the machinery exemptions whose quoted words reach every generating plant are named for coal and biopower in ten states (Kansas, West Virginia, Massachusetts, Michigan, South Carolina, Indiana, Ohio, California, Georgia, Mississippi), at 0, as geothermal's are, because the machinery's share of JEDI's purchases is not held for those two. Of the sixteen states with an exemption held for gas, six are not extended: Vermont's and Pennsylvania's quoted words are a renewable and a photovoltaic plant's, New York's, Missouri's and Wisconsin's reads quote no words on generating, and North Dakota's leave coal out (biopower has it already).",
  "sources": {
   "mn_297a_68": {
    "title": "Minnesota Statutes 2026, section 297A.68, Business and agricultural exemptions",
@@ -565,6 +565,18 @@
     "cite": "ks_79_3606",
     "tip": "Kansas exempts machinery and equipment used as an integral or essential part of an integrated production operation, electricity power generation among them (Statutes 79-3606(kk)); buildings and real property materials are taxed: the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "Industrial manufacturing or processing operations include, by way of illustration but not of limitation, the fabrication of automobiles, airplanes, machinery or transportation equipment, the fabrication of metal, plastic, wood or paper products, electricity power generation, water treatment, petroleum refining"
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "ks_79_3606",
+    "tip": "Kansas exempts machinery and equipment used as an integral or essential part of an integrated production operation, electricity power generation among them (Statutes 79-3606(kk)); buildings and real property materials are taxed. The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Industrial manufacturing or processing operations include, by way of illustration but not of limitation, the fabrication of automobiles, airplanes, machinery or transportation equipment, the fabrication of metal, plastic, wood or paper products, electricity power generation, water treatment, petroleum refining"
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "ks_79_3606",
+    "tip": "Kansas exempts machinery and equipment used as an integral or essential part of an integrated production operation, electricity power generation among them (Statutes 79-3606(kk)); buildings and real property materials are taxed. The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Industrial manufacturing or processing operations include, by way of illustration but not of limitation, the fabrication of automobiles, airplanes, machinery or transportation equipment, the fabrication of metal, plastic, wood or paper products, electricity power generation, water treatment, petroleum refining"
    }
   },
   "wv": {
@@ -592,6 +604,18 @@
     "exempt_pct": 0,
     "cite": "wv_11_15_9",
     "tip": "West Virginia exempts machinery, supplies and materials directly used or consumed in the generation or production of electric power, by refund or a direct pay permit (Code 11-15-9(b)(2)): the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "generation or production or selling electric power"
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "wv_11_15_9",
+    "tip": "West Virginia exempts machinery, supplies and materials directly used or consumed in the generation or production of electric power, by refund or a direct pay permit (Code 11-15-9(b)(2)). The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "generation or production or selling electric power"
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "wv_11_15_9",
+    "tip": "West Virginia exempts machinery, supplies and materials directly used or consumed in the generation or production of electric power, by refund or a direct pay permit (Code 11-15-9(b)(2)). The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "generation or production or selling electric power"
    }
   },
@@ -621,6 +645,18 @@
     "cite": "ma_64h_6",
     "tip": "Massachusetts exempts machinery used directly and exclusively in furnishing electricity delivered through lines (General Laws c. 64H, s. 6(s)); the solar and wind exemption of s. 6(dd) is a home's: the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "in the furnishing of gas, water, steam or electricity when delivered to consumers through mains, lines or pipes"
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "ma_64h_6",
+    "tip": "Massachusetts exempts machinery used directly and exclusively in furnishing electricity delivered through lines (General Laws c. 64H, s. 6(s)); the solar and wind exemption of s. 6(dd) is a home's. The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "in the furnishing of gas, water, steam or electricity when delivered to consumers through mains, lines or pipes"
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "ma_64h_6",
+    "tip": "Massachusetts exempts machinery used directly and exclusively in furnishing electricity delivered through lines (General Laws c. 64H, s. 6(s)); the solar and wind exemption of s. 6(dd) is a home's. The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "in the furnishing of gas, water, steam or electricity when delivered to consumers through mains, lines or pipes"
    }
   },
   "mi": {
@@ -649,6 +685,18 @@
     "cite": "mi_205_54t",
     "tip": "Michigan's industrial processing exemption reaches property used to produce electricity, which the Act counts as tangible personal property (MCL 205.54t, 205.51a(r)), apportioned by exempt use: the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "includes electricity, water, gas, steam, and prewritten computer software"
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "mi_205_54t",
+    "tip": "Michigan's industrial processing exemption reaches property used to produce electricity, which the Act counts as tangible personal property (MCL 205.54t, 205.51a(r)), apportioned by exempt use. The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "includes electricity, water, gas, steam, and prewritten computer software"
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "mi_205_54t",
+    "tip": "Michigan's industrial processing exemption reaches property used to produce electricity, which the Act counts as tangible personal property (MCL 205.54t, 205.51a(r)), apportioned by exempt use. The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "includes electricity, water, gas, steam, and prewritten computer software"
    }
   },
   "sc": {
@@ -676,6 +724,18 @@
     "exempt_pct": 0,
     "cite": "sc_il06_3",
     "tip": "South Carolina exempts machines used in manufacturing (Code 12-36-2120(17)), and its regulation names machines used for the generation of electricity (Regulation 117-302.5): the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Machines used for the generation of electricity, such as boilers, engines, condensers, generators, and transformers and their attachments."
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "sc_il06_3",
+    "tip": "South Carolina exempts machines used in manufacturing (Code 12-36-2120(17)), and its regulation names machines used for the generation of electricity (Regulation 117-302.5). The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Machines used for the generation of electricity, such as boilers, engines, condensers, generators, and transformers and their attachments."
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "sc_il06_3",
+    "tip": "South Carolina exempts machines used in manufacturing (Code 12-36-2120(17)), and its regulation names machines used for the generation of electricity (Regulation 117-302.5). The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "Machines used for the generation of electricity, such as boilers, engines, condensers, generators, and transformers and their attachments."
    }
   },
@@ -761,6 +821,18 @@
     "cite": "in_sib51",
     "tip": "Indiana exempts a utility's production plant (Information Bulletin 51) and an independent producer's direct production machinery under the manufacturing exemption (Bulletin 64): the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "Property purchased that constitutes \"production plant\" or \"power production\" expenses as classified pursuant to the \"Uniform System of Accounts,\" which was adopted and prescribed for the utility by the Indiana Utility Regulatory Commission, are exempt from sales and use tax."
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "in_sib51",
+    "tip": "Indiana exempts a utility's production plant (Information Bulletin 51) and an independent producer's direct production machinery under the manufacturing exemption (Bulletin 64). The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Property purchased that constitutes \"production plant\" or \"power production\" expenses as classified pursuant to the \"Uniform System of Accounts,\" which was adopted and prescribed for the utility by the Indiana Utility Regulatory Commission, are exempt from sales and use tax."
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "in_sib51",
+    "tip": "Indiana exempts a utility's production plant (Information Bulletin 51) and an independent producer's direct production machinery under the manufacturing exemption (Bulletin 64). The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Property purchased that constitutes \"production plant\" or \"power production\" expenses as classified pursuant to the \"Uniform System of Accounts,\" which was adopted and prescribed for the utility by the Indiana Utility Regulatory Commission, are exempt from sales and use tax."
    }
   },
   "oh": {
@@ -788,6 +860,18 @@
     "exempt_pct": 0,
     "cite": "oh_5739_02_b40",
     "tip": "Ohio exempts property and services sold to a provider of electricity and used directly and primarily in generating electricity for others (Revised Code 5739.02(B)(40)): the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Sales of tangible personal property and services to a provider of electricity used or consumed directly and primarily in generating, transmitting, or distributing electricity for use by others"
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "oh_5739_02_b40",
+    "tip": "Ohio exempts property and services sold to a provider of electricity and used directly and primarily in generating electricity for others (Revised Code 5739.02(B)(40)). The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "Sales of tangible personal property and services to a provider of electricity used or consumed directly and primarily in generating, transmitting, or distributing electricity for use by others"
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "oh_5739_02_b40",
+    "tip": "Ohio exempts property and services sold to a provider of electricity and used directly and primarily in generating electricity for others (Revised Code 5739.02(B)(40)). The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
     "quote": "Sales of tangible personal property and services to a provider of electricity used or consumed directly and primarily in generating, transmitting, or distributing electricity for use by others"
    }
   },
@@ -869,6 +953,18 @@
     "exempt_pct": 0,
     "cite": "ca_reg_1525_4",
     "tip": "California exempts 3.9375 points of the state rate on property used primarily in generating electric power, through 30 June 2030 and up to USD 200 million of purchases a year a buyer (Revenue and Taxation Code 6377.1, Regulation 1525.4(a)(4)): 3.9375 / (7.25 + 1.78) = 43.6 percent of the tax: the share of JEDI's purchases that is generating machinery is not held for this technology, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "(4) Qualified tangible personal property purchased for use by a qualified person to be used primarily in the generation or production, storage, or distribution of electric power."
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "ca_reg_1525_4",
+    "tip": "California exempts 3.9375 points of the state rate on property used primarily in generating electric power, through 30 June 2030 and up to USD 200 million of purchases a year a buyer (Revenue and Taxation Code 6377.1, Regulation 1525.4(a)(4)): 3.9375 / (7.25 + 1.78) = 43.6 percent of the tax. The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share. A share typed comes off the state's and the local part of the tax alike.",
+    "quote": "(4) Qualified tangible personal property purchased for use by a qualified person to be used primarily in the generation or production, storage, or distribution of electric power."
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "ca_reg_1525_4",
+    "tip": "California exempts 3.9375 points of the state rate on property used primarily in generating electric power, through 30 June 2030 and up to USD 200 million of purchases a year a buyer (Revenue and Taxation Code 6377.1, Regulation 1525.4(a)(4)): 3.9375 / (7.25 + 1.78) = 43.6 percent of the tax. The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share. A share typed comes off the state's and the local part of the tax alike.",
     "quote": "(4) Qualified tangible personal property purchased for use by a qualified person to be used primarily in the generation or production, storage, or distribution of electric power."
    }
   },
@@ -1029,6 +1125,18 @@
     "cite": "ga_lr_sut_2015_16",
     "tip": "Georgia exempts machinery and equipment necessary and integral to manufacturing in a manufacturing plant (Code 48-8-3.2), and a manufacturer includes NAICS industry code 22111, electric power generation (Letter Ruling LR SUT-2015-16); construction materials are taxed; JEDI's geothermal model has no sales tax line, so 0 is held; type the share.",
     "quote": "To be considered a manufacturer, the person or business, or the location of a person or business, must be classified as a manufacturer under the 2007 North American Industrial Classification System (\"NAICS\") Sectors 21, 31, 32, or 33; or NAICS industry code 22111 or specific code 511110 or generally regarded as a manufacturer."
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "ga_lr_sut_2015_16",
+    "tip": "Georgia exempts machinery and equipment necessary and integral to manufacturing in a manufacturing plant (Code 48-8-3.2), and a manufacturer includes NAICS industry code 22111, electric power generation (Letter Ruling LR SUT-2015-16); construction materials are taxed. The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "To be considered a manufacturer, the person or business, or the location of a person or business, must be classified as a manufacturer under the 2007 North American Industrial Classification System (\"NAICS\") Sectors 21, 31, 32, or 33; or NAICS industry code 22111 or specific code 511110 or generally regarded as a manufacturer."
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "ga_lr_sut_2015_16",
+    "tip": "Georgia exempts machinery and equipment necessary and integral to manufacturing in a manufacturing plant (Code 48-8-3.2), and a manufacturer includes NAICS industry code 22111, electric power generation (Letter Ruling LR SUT-2015-16); construction materials are taxed. The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share.",
+    "quote": "To be considered a manufacturer, the person or business, or the location of a person or business, must be classified as a manufacturer under the 2007 North American Industrial Classification System (\"NAICS\") Sectors 21, 31, 32, or 33; or NAICS industry code 22111 or specific code 511110 or generally regarded as a manufacturer."
    }
   },
   "ms": {
@@ -1059,6 +1167,18 @@
     "exempt_pct": 0,
     "cite": "ms_35_iv_7_03",
     "tip": "Mississippi taxes manufacturing machinery used directly in manufacturing at 1.5 percent rather than 7, and manufacturing includes the generation of electricity (Administrative Code Title 35, Part IV, 7.03.101 and 7.03.202); construction materials and the rest of a contract pay the contractor's tax: (7 - 1.5) / 7.06 = 77.9 percent of the tax on the machinery; JEDI's geothermal model has no sales tax line, so 0 is held; type the share.",
+    "quote": "\"Manufacturing\" refines, improves, changes the condition of raw materials, or converts the form of the materials into new, different, or more useful property and includes the fabrication or production of special made-to-order articles and the generation of electricity."
+   },
+   "coal": {
+    "exempt_pct": 0,
+    "cite": "ms_35_iv_7_03",
+    "tip": "Mississippi taxes manufacturing machinery used directly in manufacturing at 1.5 percent rather than 7, and manufacturing includes the generation of electricity (Administrative Code Title 35, Part IV, 7.03.101 and 7.03.202); construction materials and the rest of a contract pay the contractor's tax: (7 - 1.5) / 7.06 = 77.9 percent of the tax on the machinery. The words reach a coal plant as they do a gas plant; the share of the facility and equipment purchases of JEDI's coal model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share. A share typed comes off the state's and the local part of the tax alike.",
+    "quote": "\"Manufacturing\" refines, improves, changes the condition of raw materials, or converts the form of the materials into new, different, or more useful property and includes the fabrication or production of special made-to-order articles and the generation of electricity."
+   },
+   "biopower": {
+    "exempt_pct": 0,
+    "cite": "ms_35_iv_7_03",
+    "tip": "Mississippi taxes manufacturing machinery used directly in manufacturing at 1.5 percent rather than 7, and manufacturing includes the generation of electricity (Administrative Code Title 35, Part IV, 7.03.101 and 7.03.202); construction materials and the rest of a contract pay the contractor's tax: (7 - 1.5) / 7.06 = 77.9 percent of the tax on the machinery. The words reach a biomass plant as they do a gas plant; the share of the equipment purchases of JEDI's biopower model that is generating machinery is not held, so 0 is held and the tax shown is an upper bound before this exemption; type the share. A share typed comes off the state's and the local part of the tax alike.",
     "quote": "\"Manufacturing\" refines, improves, changes the condition of raw materials, or converts the form of the materials into new, different, or more useful property and includes the fabrication or production of special made-to-order articles and the generation of electricity."
    }
   },
