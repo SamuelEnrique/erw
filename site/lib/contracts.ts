@@ -204,7 +204,7 @@ export function quarterNotListed(q: string | undefined, held: string[]): string 
 }
 
 /** What the filer wrote for the price: the number with its units, or the words. Never both invented. Session 11407
- * (docs/reviews/contracts-model-audit-2026-11-26.md, finding 2, the owner's other choice readied): when a number is
+ * (docs/reviews/contracts-model-audit-2026-11-26.md, finding 2, decided by chain 795): when a number is
  * filed with a description, the description comes back as `words`, drawn beside the number, since it can say that the
  * number is an adder to an index or one term of a formula. */
 export function rateText(r: Contract): { text: string; numeric: boolean; words?: string } {
