@@ -41,6 +41,6 @@ is of that kind; none here is larger.
 
 **What none stands against.** The estimates of the event study block (no operator publishes a regression of this
 form); the carbon intensity of each day; the hub prices beyond ERCOT's; the peak hour against the baseline in percent.
-Each is recomputed from the table by the replication (`replication/events/replicate.py`, 1,149 of 1,149), which is
+Each is recomputed from the table by the replication (`replication/events/replicate.py`, 1,145 of 1,145 since chain 795 took out four weather shares, 1,149 before), which is
 the check they have; the hub prices of ISO-NE, MISO and NYISO are held by grid and counted there, not recomputed
 (1,176 of 1,176 before session 7531's held-row fix).

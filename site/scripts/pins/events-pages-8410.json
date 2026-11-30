@@ -4,105 +4,105 @@
  "modes": {
   "visitor": {
    "index": {
-    "sha256": "26ac0389ae3ccf0d0abcdce1e05db38bfe992192873150cba6a399d599a358b3",
-    "bytes": 26191,
+    "sha256": "ff43cbbb7816d791e200f01c4ea28655eb7b83702cbc6d19bca3d7934d62c6c7",
+    "bytes": 26386,
     "figures": 2
    },
    "uri-2021": {
-    "sha256": "c2c1be029d6bed02b0e760874ed1b371c31f56ab3b2205a24d8f7b9c5d326fd8",
-    "bytes": 74602,
+    "sha256": "fccaf538f206464c025636ef55799e0edff2ca1734bfc12c0d74a537fa382346",
+    "bytes": 75620,
     "figures": 9
    },
    "covid-2020": {
-    "sha256": "f7d6ace6f942a4136d914add15a2b6d72cc00f715b074f80bd7ed94f5a99a278",
-    "bytes": 271980,
+    "sha256": "9bba30da53696612630ab5bd21b5d6fb49907ca7bb26f6f0fa85ffed557cfcd0",
+    "bytes": 272175,
     "figures": 7
    },
    "caiso-heat-2020": {
-    "sha256": "6576610dba7df68df2cbf69b206ecd03a14ffffdba526a384d65f170bbee006a",
-    "bytes": 60198,
+    "sha256": "81cba057c3401da1b6d701d0c4e8d6a0755ba9aa8d4fbde3a65eacbd1c4ed1ee",
+    "bytes": 61370,
     "figures": 0
    },
    "caiso-heat-2022": {
-    "sha256": "9ee4c9747bb882e31c1205e55cc33f6bef1b2f35394d12a4bc2fa7205c2d4906",
-    "bytes": 56176,
+    "sha256": "97f89f5ad2782f688e97474798c20fb759b783b561bfab39d91dc0f1b45fb183",
+    "bytes": 56396,
     "figures": 0
    },
    "elliott-2022": {
-    "sha256": "bebb3ab2466b30e6f8abad65ece37e23e5f4bfa93a20c80e5f9813e5eec11171",
-    "bytes": 109761,
+    "sha256": "0ca9223351b07b65397b6bd272627fc28bbe3bc25683a31f3c9885ea9ea69c4d",
+    "bytes": 110791,
     "figures": 10
    },
    "ercot-heat-2023": {
-    "sha256": "0a340b7fbb1318037a408240aa94107b9b07e290371b3ac3f4b532d7bfce3a2e",
-    "bytes": 105847,
+    "sha256": "9b2f179b5c07d18d43bbe6e7b3a3b6a339fe0e463070dd5ca4d6b24651334e59",
+    "bytes": 106888,
     "figures": 11
    },
    "cold-2025": {
-    "sha256": "7c7fc7dbc1019b7347ec931fd6ab008d90b60f8b2cec0f61c1977943dbe7c091",
-    "bytes": 105297,
+    "sha256": "f73a154b7a3a918216a07528b6f32944fccd9a1763e819cb4cf6c90cce752075",
+    "bytes": 105492,
     "figures": 10
    },
    "east-heat-2025": {
-    "sha256": "824a0bc167cae008dbc549ffe3ca479ba8e08a7b757c88dae09ca28f7f3ad5b3",
-    "bytes": 81098,
+    "sha256": "d0e9a3b8414a23bda083f26903b9a0a76b67134e9901babca21d94d1168d4829",
+    "bytes": 81293,
     "figures": 0
    },
    "cold-2026": {
-    "sha256": "7b0a7b31b0d55e7a880c35f5c307eede5f2a715d7194939a7bd08293697f8273",
-    "bytes": 109143,
+    "sha256": "86e599c6fb6526e32b65dddfbb7c0bc4582bead3a8de25f86ecd0524926c1268",
+    "bytes": 109338,
     "figures": 10
    }
   },
   "unheld": {
    "index": {
-    "sha256": "568a1d741f7d942b952a6597c4d17cf2847a18d0d3befd15053db0e6f11b8679",
-    "bytes": 25938,
+    "sha256": "faf22efc0d4675ae6118f5dc2fc61e657513fe4784b2acc946f627993eab27ba",
+    "bytes": 26133,
     "figures": 9
    },
    "uri-2021": {
-    "sha256": "982b72d9e4656f6d1972299fdb33c89861987c74cee09f9285525326886afd64",
-    "bytes": 69546,
-    "figures": 84
+    "sha256": "3c3f2da34b9ac3ae0ac5a8ed42f872bade7ba9482a867f7d6f20cb1645bdb4d5",
+    "bytes": 70629,
+    "figures": 83
    },
    "covid-2020": {
-    "sha256": "fb38bd918a3470323a401c9108b3c4138f04c795a79f8443f3924e26e8a0d7b3",
-    "bytes": 250158,
+    "sha256": "e68b9973d248437ebe9852f4359009297b0fda63ea09d18a1257a48df568e632",
+    "bytes": 250353,
     "figures": 350
    },
    "caiso-heat-2020": {
-    "sha256": "3d3285fc6ded48f3ca0d2c5ce0a73216674e89202c6622f7a051234f630784e1",
-    "bytes": 56340,
-    "figures": 65
+    "sha256": "ddce416ee2eb519b492084c8a4d05536390e5168ee5946abd7b31dd316dbabab",
+    "bytes": 57570,
+    "figures": 64
    },
    "caiso-heat-2022": {
-    "sha256": "b7abaa4d2ff7a3304fce9289f585378d921a1fed819b38a1ef5e576b3f1ded3c",
-    "bytes": 53066,
+    "sha256": "a2673a251898bcba53817cfb56f6712dbed2d699b02d51721ecdb5e475d6226d",
+    "bytes": 53286,
     "figures": 53
    },
    "elliott-2022": {
-    "sha256": "d0414c00c8f5aa04cdcd4ff25f513ab47543024fd84cfde90831e93b7edee52d",
-    "bytes": 102943,
-    "figures": 122
+    "sha256": "a04b3566ad17f663b244d75aef42d4d784972368b17fb6a649fc31fc7fa1e309",
+    "bytes": 104035,
+    "figures": 121
    },
    "ercot-heat-2023": {
-    "sha256": "c7def12ed98838ee833feb9c9b93542ce2607896d58216be41ce61111ee7c714",
-    "bytes": 97131,
-    "figures": 156
+    "sha256": "bb48c283f17f5e54d585ab8272b92daad5905d14a7e5893384ffda14a43c5ece",
+    "bytes": 98229,
+    "figures": 155
    },
    "cold-2025": {
-    "sha256": "a57cc945c6b783b46f897c9ccc30ee3f51ab9582b2bda6926e20e5fc304ddb7f",
-    "bytes": 99858,
+    "sha256": "c440d505c929a3573983cb413b2f5b33b8d1528bec20a067b0ea36abacdd0263",
+    "bytes": 100053,
     "figures": 96
    },
    "east-heat-2025": {
-    "sha256": "0c018cf3267f1f19b86c9576cbe5404527e1c99740e315c46934dc87cd256092",
-    "bytes": 77186,
+    "sha256": "d6f515341214ff4ec97de44535f792d92f9fcae4142fdaf7bbe5e4a8d78e6bdc",
+    "bytes": 77381,
     "figures": 67
    },
    "cold-2026": {
-    "sha256": "af4cf3dd1cc46aea4946d7816f84a268c91da9c7724a4bf248f54eac18699b9f",
-    "bytes": 103608,
+    "sha256": "e428b1bc098f084607b835bd94729de85532723452a6646f30c5fed97ab7a9c5",
+    "bytes": 103803,
     "figures": 98
    }
   }

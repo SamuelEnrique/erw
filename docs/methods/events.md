@@ -256,7 +256,7 @@ two equal values the earlier day is taken.
 | ERCOT 2023 | the highest hour on 2023-09-06; the window's highest hour; the highest 15-minute price | `eia930:ERCO`, `demand_max_mw`; `ercot:HB_HUBAVG`, `rt_max` | the named day; the highest |
 | Jan. 2025 and Jan. 2026 colds | PJM's highest hour, MISO's (2025) or ERCOT's (2026), PJM's peak against the baseline | `demand_max_mw`, `demand_max_pct_vs_baseline` | the highest |
 | June 2025 heat | PJM's highest hour; NYISO's and ISO-NE's peak against the baseline | `demand_max_mw`, `demand_max_pct_vs_baseline` | the highest |
-| Every event page | the event study block: the lead grid's pooled effect, its interval, its percent of the expected and the MWh a day expected; with temperature where a station is held, and the weather share under its condition; a row a grid (and the hub price where the page shows ERCOT's hub); each event day's effect | `demand_mwh` (`rt_mean` for the hub), daily rows | `event_study.md`, `dow_year_mean_v1` and `dow_year_temp_v1` |
+| Every event page | the event study block: the lead grid's pooled effect, its interval, its percent of the expected and the MWh a day expected; with temperature where a station is held, and the weather share under its conditions; a row a grid (and the hub price where the page shows ERCOT's hub); each event day's effect | `demand_mwh` (`rt_mean` for the hub), daily rows | `event_study.md`, `dow_year_mean_v1` and `dow_year_temp_v1` |
 
 ### Assumptions, with their defaults and sources
 
@@ -326,7 +326,7 @@ have no input, and every figure is fixed when the table is built or the page is 
 | 10 | `spec` | weekday and year effects, the event year the average baseline year | `dow_year_mean_v1` | `event_study.md` |
 | 11 | `inference` | 95 percent normal intervals, HC1 | z = 1.96 | `event_study.md`, "Inference" |
 | 12 | `temperature` | degree days at 65 F and their squares at the grid's airports | the stations listed in `event_study.md` | `event_study.md` |
-| 13 | `weather-share` | the share printed only when the two estimates share a sign and the second is no larger | under that condition | `event_study.md`, "What the pages say" |
+| 13 | `weather-share` | the share printed only when the two estimates share a sign, the second is no larger, and no event day was colder or hotter than every baseline day (the last decided by chain 795 on 29 November 2026) | under those conditions | `event_study.md`, "What the pages say" |
 | 14 | `after-order` | COVID-19: the deepest week from the week of 2020-03-22 | 2020-03-22 | Executive Order N-33-20 |
 | 15 | `weeks` | COVID-19: Sunday to Saturday weeks, all fourteen days complete | thirteen weeks | "Weeks" |
 
@@ -334,7 +334,7 @@ have no input, and every figure is fixed when the table is built or the page is 
 
 - **`replication/events/replicate.py`**, written from this note and `event_study.md` and the public table alone,
   standard library only. On the table retrieved 19 October 2026: every figure the ten pages print that is not held,
-  1,149 of 1,149 (1,100 numbers and the event study tables' day counts) inside half the page's last shown digit, each
+  1,145 of 1,145 (1,096 numbers and the event study tables' day counts) inside half the page's last shown digit, each
   pick the same row; the table's comparison rows recomputed from its level rows, 2,890 of 2,890; the 62 pooled
   estimates not held and their intervals against the builder's `event_study_estimates`, 186 of 186; fifteen sentences
   of the pages that state a fact of the rows, all true. The pages' figures come from the pages drawn with the site's
