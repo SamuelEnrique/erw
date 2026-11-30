@@ -314,7 +314,7 @@ export function BatteryFinancing({ x, costs, gridName, stepMeta }: { x: Inputs; 
     const sp = SPECS[k];
     const options = k === "rte" || k === "cycles" ? steps[k].map((v) => ({ value: v, label: plain(v) })) : OPTIONS[k] ? OPTIONS[k]!.map((v) => ({ value: v, label: sp.plain(v) })) : undefined;
     return { key: k, label: sp.label, unit: sp.unit, min: sp.min, max: sp.max, whole: sp.whole, options,
-      note: <>Default {sp.plain(d[k])}. {sourceOf(k)}.</>, clamp: (t: number, u: number) => clampWords(k, t, u) };
+      note: <>Default {sp.plain(d[k])}. {sourceOf(k)}.{sp.hover ? <Tip id={`default-${k}`} label={sp.label.toLowerCase()}>{sp.hover}</Tip> : null}</>, clamp: (t: number, u: number) => clampWords(k, t, u) };
   });
   return (
     <ScenarioPanel fields={fields} defaults={d} bound={(k, v) => bound(k as Key, v, d, steps)} columns={1}
