@@ -27,8 +27,8 @@ One address, one view. From the top:
 |---|---|---|---|---|
 | Your peak demand | kW | empty | more than 0, up to 1,000,000 | refused |
 | Demand charge | USD per kW a month | empty | 0 to 500 | taken |
-| Energy rate, peak hours | USD per kWh | empty | 0 to 5 | taken |
-| Energy rate, off-peak hours | USD per kWh | empty | 0 to 5 | taken |
+| Energy rate, peak hours | USD per kWh | empty | 0 to 1 | taken |
+| Energy rate, off-peak hours | USD per kWh | empty | 0 to 1 | taken |
 | Battery power | kW | empty | more than 0, up to 1,000,000 | refused |
 | Battery energy | kWh | empty | more than 0, up to 10,000,000 | refused |
 | How long your peak lasts | hours | 4 | more than 0, up to 24 | refused |
@@ -36,7 +36,7 @@ One address, one view. From the top:
 | Round trip | percent | 86 | 1 to 100 | refused |
 
 - **A typed value is a number or it is nothing.** Spaces at the ends and commas are taken out. What is left must be digits with at most one decimal point (`1,200`, `0.25`, `.5`, `5.`). A sign, an exponent, a letter, a value outside the field's limits, or a zero where the field refuses it: the field counts as not filled, and the line under it says so with its range. No number is guessed.
-- **The limits are not data.** They only keep a typing slip from giving a result: a rate typed in cents (25 for 0.25) is over 5 and is refused.
+- **The limits are not data.** They only keep a typing slip from giving a result: a rate typed in cents (25 for 0.25, or 4.9 for 0.049) is over 1 and is refused (decided by chain 795 on 29 November 2026; the limit was 5 until then, and 4.9 passed as dollars). The highest energy rate of the published tariffs of section 8 is USD 0.1924 per kWh. A plan's price above USD 1 per kWh, if it has one for a few hours, cannot be typed.
 - **Six fields start empty**: they are the reader's bill and the reader's battery. Three have a starting value the reader can change (section 5, rows 1, 5 and 6).
 - **Other seasons, if the plan has them.** Each of the two takes its months (1 to 11) and its demand charge, peak rate and off-peak rate, with the limits above. A season typed in part, or with a value that cannot be read, is said to be not whole and is not counted. Seasons that take twelve months or more are not counted either, and the page says so: no month would be left for the rates above.
 
@@ -177,7 +177,7 @@ As printed on 16 November 2026: `331 of 331 inside the tolerance, 12 cases; comp
 
 `docs/reviews/battery-customer-read-2026-11-16.md`: the energy manager of a grocery chain brings five cases, each a published rate of section 8 with one real store (27,625 square feet, a peak of about 247 kW in 2012: EnerNOC facility 384 in NREL/TP-6A20-64987, page 7) and a battery of a published size (55 kW and 110 kWh, the size that report found best for the store; 100 kW and 400 kWh, a 4 hour commercial unit). What the read changed on the page:
 
-- **A refused rate is told its unit.** A rate typed as a sheet prints it in cents (14.66 for 14.66 cents per kWh) is over the field's limit. The line under the field read "Not a number this page can use (0 to 5)." in the place of the one hint that said dollars. It now adds "The rate is typed in dollars: 12 cents is 0.12." (`inDollars` in `site/lib/customerbattery.ts`), and the off-peak field's own line says dollars.
+- **A refused rate is told its unit.** A rate typed as a sheet prints it in cents (14.66 for 14.66 cents per kWh) is over the field's limit. The line under the field read "Not a number this page can use (0 to 5)." (0 to 1 since 29 November 2026) in the place of the one hint that said dollars. It now adds "The rate is typed in dollars: 12 cents is 0.12." (`inDollars` in `site/lib/customerbattery.ts`), and the off-peak field's own line says dollars.
 - **The line under "How long your peak lasts"** says whose hours: "How long your own demand stays near its highest, in the hours your demand charge counts." On Seattle City Light's medium rate the word peak names three spans (the customer's own, the 4 peak-rate hours, the 18 hours the peak demand charge counts), and the same battery takes USD 295, USD 147 or USD 33 a month off the demand charge at 2, 4 and 18 hours typed.
 - **The round trip's source** sets the site's three battery pages side by side (the table above).
 

@@ -30,8 +30,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FIELDS = [
     ("peakKw", 0, 1e6, False, None),
     ("demandCharge", 0, 500, True, None),
-    ("peakRate", 0, 5, True, None),
-    ("offPeakRate", 0, 5, True, None),
+    ("peakRate", 0, 1, True, None),   # USD 1 a kWh (entry 115)
+    ("offPeakRate", 0, 1, True, None),
     ("batteryKw", 0, 1e6, False, None),
     ("batteryKwh", 0, 1e7, False, None),
     ("peakHours", 0, 24, False, "4"),   # Seattle City Light's peak-rate hours (entry 10)

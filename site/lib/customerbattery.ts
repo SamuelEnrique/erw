@@ -24,8 +24,10 @@ export type Inputs = {
 export const FIELDS: Field[] = [
   { key: "peakKw", label: "Your peak demand", unit: "kW", hint: "The highest demand on your bill in a month.", min: 0, max: 1e6 },
   { key: "demandCharge", label: "Demand charge", unit: "USD per kW a month", hint: "What your tariff charges for each kW of that peak.", min: 0, max: 500, zero: true },
-  { key: "peakRate", label: "Energy rate, peak hours", unit: "USD per kWh", hint: "In dollars: 0.25 is 25 cents.", min: 0, max: 5, zero: true },
-  { key: "offPeakRate", label: "Energy rate, off-peak hours", unit: "USD per kWh", hint: "The rate in the hours the battery would charge, in dollars.", min: 0, max: 5, zero: true },
+  // entry 115, decided by chain 795 on 29 November 2026: the energy rates' limit is USD 1 per kWh, so a rate typed in cents
+  // above 1 cent is refused, not read as dollars
+  { key: "peakRate", label: "Energy rate, peak hours", unit: "USD per kWh", hint: "In dollars: 0.25 is 25 cents.", min: 0, max: 1, zero: true },
+  { key: "offPeakRate", label: "Energy rate, off-peak hours", unit: "USD per kWh", hint: "The rate in the hours the battery would charge, in dollars.", min: 0, max: 1, zero: true },
   { key: "batteryKw", label: "Battery power", unit: "kW", hint: "How fast it can discharge.", min: 0, max: 1e6 },
   { key: "batteryKwh", label: "Battery energy", unit: "kWh", hint: "How much it holds. Energy over power is its duration.", min: 0, max: 1e7 },
   { key: "peakHours", label: "How long your peak lasts", unit: "hours", hint: "How long your own demand stays near its highest, in the hours your demand charge counts. The battery must hold its discharge this long to lower the peak.", start: "4", min: 0, max: 24 },   // Seattle City Light's peak-rate hours (entry 10, decided by chain 795 on 29 November 2026)
@@ -127,7 +129,7 @@ export function range(f: Field): string {
 
 // Session 7513 (chain 304, part B): the line under a field whose typed value is refused. A tariff sheet can print its
 // energy rates in cents (Southern California Edison's, as NREL/TP-5400-63162 prints it: 14.66 cents per kWh). Typed so,
-// 14.66 is over the field's limit and was refused with "(0 to 5)" alone, in the place of the one hint that said the
+// 14.66 is over the field's limit and was refused with its range alone (then 0 to 5), in the place of the one hint that said the
 // field takes dollars; the off-peak field never said it. A refused rate is now told the unit as well as the range.
 /** What a refused rate per kWh is told after its range: that the field takes dollars. Nothing for another field. */
 export function inDollars(f: Field): string {
