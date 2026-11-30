@@ -177,5 +177,5 @@ Scores 49,280 of 49,280 (the regression refitted 1,024 of 1,024); net demand 229
 ## Read beside this
 
 - The error is higher nearly everywhere because the method of each day is now chosen on the two years that end before it, not on the days it is scored on: the old figure was a little flattering, the new one is what a reader would have had.
-- SPP and the Central region are the exception in the long price backtest (29.75 to 21.00 USD per MWh): a day by day choice leaves the regression for the weeks after February 2021, which the one method for the whole span did not.
+- SPP and the Central region are the exception in the long price backtest (SPP 29.76 to 20.98 USD per MWh, the Central region 29.75 to 21.00). SPP by year: 2021 from 112.83 to 67.89, 2022 from 29.77 to 19.09, 2023 from 12.41 to 11.24, because the choice of those days is yesterday's price, and 2024 from 12.27 to 14.19, where it stayed there too long; 2019, 2020, 2025 and 2026 move by 0.04 or less.
 - The method chosen for tomorrow is the same at every place in the long files.
