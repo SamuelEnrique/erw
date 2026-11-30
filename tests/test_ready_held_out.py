@@ -89,7 +89,7 @@ class NoHeldValueLeft(unittest.TestCase):
 
     def test_the_runner_restores_the_deals_or_skips_their_steps(self):
         sh = src("warehouse", "run_daily.sh")
-        self.assertIn("restore_tables.py energy_deals energy_deals_evidence --no-redivis", sh)
+        self.assertIn("restore_tables.py eia860m_retired_generators_all energy_deals energy_deals_evidence --no-redivis", sh)
         guard = sh.index("if [ -e warehouse/output/energy_deals.csv ]")
         self.assertLess(guard, sh.index('model_step deals "$PYTHON" warehouse/deals/extract.py'))
         self.assertLess(sh.index("seed_from_deals.py"), sh.index("deal_counterparties skipped"))
