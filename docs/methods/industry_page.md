@@ -43,7 +43,7 @@ The page "Energy use by industry" (`/industry`, in review, in no menu) draws thi
 - **States, year by year**: every state and the District of Columbia by a chosen source in a chosen year, with the total, the average price and the expenditures (nominal dollars); two states side by side, by year, with the change of the total since 2019 and electricity sold to industry by month (Form EIA-861M).
 - **EIA's outlook**: any series of any of the eleven industries of the Annual Energy Outlook 2026, two cases drawn, every case in the table. They are EIA's projections, not the ERW's.
 
-Every figure carries its source on hover. The page computes only a year's twelve months summed, the shares and the percent changes it names.
+Every figure carries its source on hover. The page computes only a year's twelve months summed, the newest twelve months summed beside the twelve before them, the shares and the percent changes it names.
 
 The states' "Average price" is the State Energy Data System's industrial total average price (TEICD): all fuels together, not a tariff and not the price of electricity. It is per a smaller quantity than the total beside it, so the expenditures are not the total times the price: in 2024 the expenditures over the price are below the total in all 52 rows (21.8 to 93.5 percent of it, the nation 63.8) and below 99 percent of the end use in 48 (Texas: $51.5 bn over $9.11 is 5,650 TBtu, against a total of 8,113 TBtu, or $6.34 per MMBtu of the total). Electricity alone, the electricity expenditures over the electricity sold at 3,412 Btu a kWh, is $57.14 a MWh in Texas in 2024 and $78.10 in the nation; the page does not show it. The hover says so (session 10224).
 
@@ -55,7 +55,7 @@ The states' "Average price" is the State Energy Data System's industrial total a
 
 | Key | Choice | Default |
 |---|---|---|
-| `as-published` | Every figure is EIA's own; the page sums only a year's twelve months and computes only the shares and changes it names | EIA's figures as published |
+| `as-published` | Every figure is EIA's own; the page sums only twelve months (a year's, or the newest twelve beside the twelve before) and computes only the shares and changes it names | EIA's figures as published |
 | `withheld` | A cell the survey prints no figure for (* an estimate under 0.5, D, NA or Q) is "not held", never zero; the file keeps no code, so the hover gives all four (session 10224) | "not held" with the four codes |
 | `whole-year` | A year's figure from a monthly series is written only when all twelve months are held | twelve months or no figure |
 | `first-two` | Industries A and B open on the two largest three-digit industries; states A and B on the two largest by total in the newest year | Chemicals and Petroleum and Coal Products; Texas and Louisiana in 2024 |
