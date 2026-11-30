@@ -41,7 +41,7 @@ export type Params = {
   /** session 10822: the CSP trough's capacity factor (csp_trough.json, JEDI's CSP trough model); absent in older callers */
   csp_trough?: { capacity_factor: number };
   /** session 4218: sales tax exemptions read from statutes (sales_exemptions.json); absent in older callers */
-  exemptions?: { states: Record<string, Partial<Record<TechKey, { exempt_pct: number; tip?: string }>>> };
+  exemptions?: { states: Record<string, Partial<Record<TechKey, { exempt_pct: number; tip?: string; exempt_of?: string }>>> };
 };
 export type IncomeState = {
   name: string; none?: boolean; brackets: { over_usd: number; rate: number }[];
@@ -55,8 +55,10 @@ export type PropertyRule = {
    *  property tax instead of standing in for it (the reader's own property tax rate is added to it) */
   exempt_years?: number; adds_to_property?: boolean;
   /** own_exempt (session 4257, Florida's device exemption): the share of the reader's own rate's base exempt, through a calendar year;
-   *  with requires "option" and years (session 4262, Nevada's abatement) only when the option is on, for that many years from the first construction year */
+   *  with requires "option" and years (session 4262, Nevada's abatement) only when the option is on, for that many years (counted as years_from says) */
   exempt_share?: number; until_year?: number;
+  /** "operation" counts own_exempt's years from the first operating year (Nevada, decided by chain 795 on 29 November 2026); without it, from the first construction year */
+  years_from?: "operation";
   /** own_exempt (session 7515, Nevada): the statute abates a share of the tax, not of the value (NRS 701A.370: "55 percent
    *  of the taxes"), so the year's taxable value stays whole while the tax is the taxed share's */
   abates?: "tax";
@@ -131,13 +133,15 @@ export type Result = {
   ok: boolean; why?: string;
   years: Year[];
   sums: Streams;
-  pv: Streams & { taxes: number };
+  /** taxes: null when the sum is 0 and a tax of the case is not held (decided by chain 795 on 29 November 2026) */
+  pv: Streams & { taxes: number | null };
   construction: { jobs: Record<Effect, number>; earnings: Record<Effect, number>; output: Record<Effect, number> };
   operations: { jobs: Record<Effect, number>; earnings: Record<Effect, number>; output: Record<Effect, number> };
   /** production: a tax on MWh was applied in some year (fault 20: the page's MWh column asks this, not a rule's id) */
   property: { held: boolean; rule: string | null; note: string; production: boolean };
   severance: { held: boolean; note: string };
-  sales: { held: boolean; note: string };
+  /** state, local: the sales and use tax in the state's part and the average local part, null where not held (decided by chain 795 on 29 November 2026) */
+  sales: { held: boolean; note: string; state: number | null; local: number | null };
 };
 export type Severance = (state: string, volumeMcf: number, priceUsdPerMcf: number) => number | null;
 
@@ -269,7 +273,7 @@ export function propertyTax(P: Params, x: Inputs, i: number): { tax: number | nu
     const share = Math.max(0, 1 - i / x.ownyears);
     // an exemption of part of the base (Florida's 80 percent of a renewable device's value, through 2037) acts on the own rate
     const ex = rules.find((r) => r.kind === "own_exempt" && x.start + x.build + i <= (r.until_year ?? Infinity)
-      && (r.requires !== "option" || x.iaval) && (r.years === undefined || x.build + i < r.years)
+      && (r.requires !== "option" || x.iaval) && (r.years === undefined || (r.years_from === "operation" ? i : x.build + i) < r.years)   /* years_from: Nevada's years from the first operating year */
       && (r.above_mw === undefined || x.mw > r.above_mw) && (r.below_mw === undefined || x.mw < r.below_mw)
       && (r.op_years === undefined || i < r.op_years) && (r.built_before === undefined || x.start + x.build <= r.built_before)
       && (r.min_mw === undefined || x.mw >= r.min_mw));
@@ -287,7 +291,7 @@ export function run(x: Inputs, rows: Row[], P: Params, sev?: Severance | null): 
     ok: false, years: [], sums: { jobs: 0, earnings: 0, output: 0, property: null, sales: null, income: 0, severance: null },
     pv: { jobs: 0, earnings: 0, output: 0, property: null, sales: null, income: 0, severance: null, taxes: 0 },
     construction: { jobs: ZERO(), earnings: ZERO(), output: ZERO() }, operations: { jobs: ZERO(), earnings: ZERO(), output: ZERO() },
-    property: { held: false, rule: null, note: "", production: false }, severance: { held: false, note: "" }, sales: { held: false, note: "" },
+    property: { held: false, rule: null, note: "", production: false }, severance: { held: false, note: "" }, sales: { held: false, note: "", state: null, local: null },
   };
   const jc = P.jediCosts.technologies[x.tech];
   const cost = jc?.states[x.state]?.cost_usd_per_mw;
@@ -311,6 +315,13 @@ export function run(x: Inputs, rows: Row[], P: Params, sev?: Severance | null): 
   // sales tax (section 5)
   const salesHeld = x.taxable !== null;
   const salesTotal = salesHeld ? S * (x.taxable! / 100) * (x.sales / 100) * (1 - x.exempt / 100) : null;
+  // the state's part at its own rate (no more than the rate typed), the rest local; an exemption comes off both parts
+  // alike, but off the state's part alone where the statute reaches only the state's rate (exempt_of: "state")
+  const stateRate = Math.min(x.sales, (P.sales.states[x.state]?.state_rate ?? 0) * 100);
+  const stateBefore = S * ((x.taxable ?? 0) / 100) * (stateRate / 100);
+  const salesState = salesTotal === null ? null : P.exemptions?.states[x.state]?.[x.tech]?.exempt_of === "state"
+    ? Math.max(0, stateBefore - S * ((x.taxable ?? 0) / 100) * (x.sales / 100) * (x.exempt / 100)) : stateBefore * (1 - x.exempt / 100);
+  const salesLocal = salesTotal === null || salesState === null ? null : salesTotal - salesState;
   // severance (section 7)
   let sevYear: number | null = null, sevNote = "";
   if (x.tech === "natural_gas") {
@@ -356,7 +367,11 @@ export function run(x: Inputs, rows: Row[], P: Params, sev?: Severance | null): 
     property: propHeld && !propGap ? sum((y) => y.property, true) : null, sales: sum((y) => y.sales, true), income: sum((y) => y.income, true)!,
     severance: sevYear === null ? null : sum((y) => y.severance, true),
   };
-  const taxes = (pvS.property ?? 0) + (pvS.sales ?? 0) + pvS.income + (pvS.severance ?? 0);
+  const taxSum = (pvS.property ?? 0) + (pvS.sales ?? 0) + pvS.income + (pvS.severance ?? 0);
+  // a sum of 0 with a tax not held reads "not held", never USD 0 (decided by chain 795 on 29 November 2026); a tax is
+  // missing when its figure is null (severance only for a gas plant)
+  const anyMissing = pvS.property === null || pvS.sales === null || (x.tech === "natural_gas" && pvS.severance === null);
+  const taxes = taxSum === 0 && anyMissing ? null : taxSum;
   const rules = propertyRules(P, x);
   const exempt = rules.find((r) => r.kind === "exempt_years") ?? (x.iaval ? rules.find((r) => r.kind === "capacity_option") : undefined);
   const propNote = propHeld && propGap && exempt ? `exempt for its first ${exempt.years} years; no rule held after them (the reader's own rate fills them)`
@@ -369,7 +384,7 @@ export function run(x: Inputs, rows: Row[], P: Params, sev?: Severance | null): 
     property: { held: propHeld && !propGap, rule: propRule, note: propNote,
       production: rules.some((r) => r.kind === "production" && (propRule ?? "").split("+").includes(r.id)) },
     severance: { held: sevYear !== null, note: sevNote },
-    sales: { held: salesHeld, note: salesHeld ? (x.exempt > 0 ? "after the exemption" : "before exemptions") : "no taxable share held for this technology" },
+    sales: { held: salesHeld, note: salesHeld ? (x.exempt > 0 ? "after the exemption" : "before exemptions") : "no taxable share held for this technology", state: salesState, local: salesLocal },
   };
 }
 function scale(r: Record<Effect, number>, f: number): Record<Effect, number> {
@@ -397,6 +412,7 @@ export function parseKey(key: string): { x: Inputs; figure: string } | null {
 /** One figure of a run, by its name:
  *   c:<measure>:<effect>, o:<measure>:<effect>   construction (over the build) and each operating year (JEDI's lines)
  *   sum:<stream>, pv:<stream>, pv:taxes            over the whole life, and its present value
+ *   split:state, split:local                       the sales and use tax's two parts
  *   y1:<stream>                                     the first operating year (property, severance, income)
  *   year:<yyyy>:<stream>                            one year of the table (jobs, earnings, output, property, sales, income, severance) */
 export function stat(r: Result, figure: string): number | null {
@@ -419,6 +435,7 @@ export function stat(r: Result, figure: string): number | null {
     const v = (y as unknown as Record<string, number | null>)[s];
     return v === undefined ? null : v;
   };
+  if (p[0] === "split") return p[1] === "state" ? r.sales.state : p[1] === "local" ? r.sales.local : null;
   if (p[0] === "y1") return pick(r.years.find((y) => y.phase === "operations"), p[1]);
   if (p[0] === "year") return pick(r.years.find((y) => y.year === Number(p[1])), p[2]);
   return null;
