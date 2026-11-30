@@ -340,6 +340,12 @@ soft_step dm_predict_price_hubs "$PYTHON" warehouse/predict/price_hubs.py
 soft_step dm_predict_tables "$PYTHON" warehouse/predict/predict_tables.py
 soft_step dm_predict_tables_stores_demand "$PYTHON" warehouse/table_stores.py predict_demand_forecasts --no-redivis
 soft_step dm_predict_tables_stores_price "$PYTHON" warehouse/table_stores.py predict_price_forecasts --no-redivis
+# Session 11200 (chain 760, part D; predict data requests 3, 5 and 17): the walk-forward backtests the run above wrote to
+# runs/predict_out as the tables predict_demand_backtest and predict_price_backtest, kept to their last 730 days
+# (warehouse/predict/predict_backtest_tables.py), each with its stores (no Redivis from the daily step)
+soft_step dm_predict_backtest_tables "$PYTHON" warehouse/predict/predict_backtest_tables.py
+soft_step dm_predict_backtest_stores_demand "$PYTHON" warehouse/table_stores.py predict_demand_backtest --no-redivis
+soft_step dm_predict_backtest_stores_price "$PYTHON" warehouse/table_stores.py predict_price_backtest --no-redivis
 # Session 10000 (chain 701, data request 8 (a) of docs/state/data_requests_predict.md, chain 730): wind and solar by region
 # against ERCOT's and CAISO's own forecasts (site/data/predict/wind_solar.json, and a row of ledger_wind_solar.csv a day),
 # right after the day's forecast; about a minute. No network, no model

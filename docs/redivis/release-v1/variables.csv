@@ -7739,7 +7739,10 @@ ornl_npd_potential,capacity_factor_pct,column,
 ornl_npd_potential,coordinates_from,column,
 owid_ember_electricity_annual,electricity_demand,series variable,MWh
 owid_ember_electricity_annual,electricity_emissions,series variable,tCO2e
+predict_demand_backtest,demand_forecast_regression_mw,series variable,MW
+predict_demand_backtest,demand_forecast_regression_recent_mw,series variable,MW
 predict_demand_forecasts,demand_forecast_mw,series variable,MW
+predict_price_backtest,lmp_dam_forecast_regression,series variable,USD/MWh
 predict_price_forecasts,lmp_dam_forecast,series variable,USD/MWh
 price_congestion_hourly,congestion_dam,series variable,USD/MWh
 price_congestion_hourly,energy_dam,series variable,USD/MWh

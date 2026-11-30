@@ -1,0 +1,205 @@
+# The codebook's metadata of table predict_price_backtest (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: predict_price_backtest
+family: predict
+shape: series
+row: 'One hub''s ERW forecast of the hourly day-ahead price for one UTC hour, as the walk-forward backtest makes it: nothing known after the making time is read (a model''s output, not a published figure).'
+time: ts_utc is the forecast hour's start (UTC); vintage is the hour the forecast is taken as made.
+vintage_rule: One row per place, variable and hour; vintage is the walk-forward's making time. Rewritten whole each run, the last 730 days before the newest hour.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: PT1H
+source:
+- name: erw:predict the ERW's own forecast, from public EIA-930 demand and the operators' public hub prices
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md
+cite: Energy Research Warehouse (ERW), derived. The ERW forecast of hourly demand and of day-ahead hub prices (warehouse/predict/).
+  Via the Energy Research Warehouse (ERW), table `predict_price_backtest`.
+method: docs/methods/predict_price.md
+header_title: 'the ERW forecast of the day-ahead price at each price place''s hub and at the hubs of price_hubs.json, the
+  walk-forward backtest of the regression (tier derived: a model''s output, not a published or official figure). Session 11200
+  (chain 760), data requests 3, 5 and 17.'
+header_shape: 'Shape: series (docs/datastandard.md v0). entity eia930:<code> of the place (a hub''s own entity for a hub of
+  price_hubs.json); variable the method''s forecast; ts_utc the forecast hour''s start (UTC); vintage the hour the forecast
+  is taken as made in the walk-forward (nothing known later); x_lo and x_hi the band. Key: entity, variable, ts_utc.'
+read:
+  date: '2026-11-30'
+  rows: 173576
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      caiso:TH_NP15_GEN-APND: 17520
+      eia930:CAL: 17472
+      eia930:CENT: 17157
+      eia930:CISO: 17520
+      eia930:ERCO: 17350
+      eia930:SWPP: 17157
+      eia930:TEX: 17350
+      ercot:HB_HOUSTON: 17350
+      ercot:HB_SOUTH: 17350
+      ercot:HB_WEST: 17350
+  missing_cells: 0
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    distinct: more than 5000
+    earliest: '2024-11-30T08:00:00Z'
+    latest: '2026-11-30T07:00:00Z'
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: -203.91
+    highest: 5917.64
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      USD/MWh: 173576
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      PT1H: 173576
+  missing_cells: 0
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:predict: 173576
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md: 173576
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-11-30T08:29:23Z': 173576
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: utc time
+  values:
+    distinct: 730
+    earliest: '2024-11-29T14:00:00Z'
+    latest: '2026-11-28T14:00:00Z'
+  missing_cells: 0
+- name: x_place
+  label: 'The forecast''s place on the page (region-<code> an EIA-930 region, ba-<code> a balancing authority)'
+  unit: none
+  type: text
+  values:
+    list:
+      ba-ciso: 17520
+      ba-erco: 17350
+      ba-swpp: 17157
+      hub-caiso-np15: 17520
+      hub-ercot-houston: 17350
+      hub-ercot-south: 17350
+      hub-ercot-west: 17350
+      region-cal: 17472
+      region-cent: 17157
+      region-tex: 17350
+  missing_cells: 0
+  missing_meaning: never blank
+  source_name: null
+  documented_by: null
+- name: x_hub
+  label: 'The hub whose price is forecast, when the row is a hub''s; the place''s main hub''s rows leave it blank'
+  unit: none
+  type: text
+  values:
+    list:
+      caiso:TH_NP15_GEN-APND: 17520
+      caiso:TH_SP15_GEN-APND: 34992
+      ercot:HB_HOUSTON: 17350
+      ercot:HB_NORTH: 34700
+      ercot:HB_SOUTH: 17350
+      ercot:HB_WEST: 17350
+      spp:SPPNORTH_HUB: 34314
+  missing_cells: 0
+  missing_meaning: blank for a place's main hub
+  source_name: null
+  documented_by: null
+- name: x_method
+  label: The method that made the forecast (docs/methods/predict.md); the walk-forward backtest runs each
+  unit: none
+  type: text
+  values:
+    list:
+      regression: 173576
+  missing_cells: 0
+  missing_meaning: never blank
+  source_name: null
+  documented_by: null
+- name: x_horizon_days
+  label: Days from the last hour the forecast read to the target day
+  unit: days
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 173576
+  missing_meaning: never blank
+  source_name: null
+  documented_by: null
+- name: x_lo
+  label: 'The low end of the forecast''s range (docs/methods/predict.md)'
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: -287.96
+    highest: 5899.16
+  missing_cells: 120
+  missing_meaning: blank when the method gives no range
+  source_name: null
+  documented_by: null
+- name: x_hi
+  label: 'The high end of the forecast''s range'
+  unit: USD/MWh
+  type: number
+  values:
+    distinct: more than 5000
+    lowest: -150.83
+    highest: 5935.76
+  missing_cells: 120
+  missing_meaning: blank when the method gives no range
+  source_name: null
+  documented_by: null
+variables:
+- name: lmp_dam_forecast_regression
+  label: 'The ERW''s walk-forward forecast of the hub''s hourly day-ahead price, USD/MWh'
+  unit: USD/MWh
+  rows: 173576
+  first: '2024-11-30T08:00:00Z'
+  last: '2026-11-30T07:00:00Z'
+second_look: null

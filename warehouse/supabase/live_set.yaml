@@ -271,6 +271,10 @@ catalogue_hold:
   # Redivis draft; not loaded, not in the live catalogue
   - caiso_curtailment_intervals
   - spp_as_quantities
+  # session 11808 (predict data requests 3, 5 and 17): the forecast's walk-forward backtests, two years of hours, a file
+  # for a reader; no page reads them from Supabase
+  - predict_demand_backtest
+  - predict_price_backtest
   # session 11808 (data request 111): the hourly CO2 of the authorities outside the markets and of EIA's 13 regions, read
   # by siting_regions.py on the data machine; no page reads it from Supabase
   - eia930_more_emissions

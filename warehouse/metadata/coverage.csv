@@ -483,7 +483,7 @@ ieso_generation_fuel_hourly,ieso,,8,PT1H,2020-01-01T05:00:00Z,2026-10-23T04:00:0
 ieso_ontario_demand_hourly,ieso,,1,PT1H,2025-01-01T05:00:00Z,2026-10-23T05:00:00Z,31680,ieso:demand,2026-10-23T20:06:39Z,pass,public,power,no,source
 ilr_luxembourg_electricity,ilr,,15,P1M;P1Y,2017-01-01T00:00:00Z,2026-06-01T00:00:00Z,668,ilr:donnees-statistiques-electricite,2026-10-24T09:51:43Z,pass,public,power,no,source
 imf_commodity_prices,imf,,8,P1M,2019-01-01T00:00:00Z,2026-10-01T00:00:00Z,752,imf:pcps,2026-11-29T15:04:11Z,pass,public,uranium;metals,no,source
-impact_tax_rules,none,,12,event,1951-09-01T00:00:00Z,2026-11-27T00:00:00Z,208,12 outlets,2026-11-28T05:38:06Z,pass,public,power;oil;gas,no,source
+impact_tax_rules,none,,12,event,1951-09-01T00:00:00Z,2026-11-27T00:00:00Z,208,12 outlets,2026-11-30T07:54:20Z,pass,public,power;oil;gas,no,source
 ine_es_dwellings_electricity_2021,ine,,58626,P1Y,2021-01-01T00:00:00Z,2021-01-01T00:00:00Z,58626,ine_es:jaxi_tpx_59531,2026-10-25T23:50:36Z,pass,public,power,no,source
 inseed_togo_electricity_annual,inseed,,12,P1Y,2020-01-01T00:00:00Z,2024-01-01T00:00:00Z,55,inseed_tg:annuaire_2024_ch25,2026-10-24T21:13:20Z,pass,internal,power,no,source
 instat_madagascar_electricity_monthly,instat,,7,P1M,2024-07-01T00:00:00Z,2026-06-01T00:00:00Z,168,instat_mg:tbe63_table21,2026-10-24T20:42:03Z,pass,internal,power,no,source
@@ -617,7 +617,9 @@ policy_actions,none,,5,event,2025-10-01T00:00:00Z,2026-11-30T00:00:00Z,2147,5 ou
 policy_reads,none,,1,event,2025-10-01T00:00:00Z,2026-11-12T00:00:00Z,412,1 outlets,2026-11-12T22:08:25Z,pass,public,news,no,model_extracted
 policy_reads_evidence,none,,1,event,2025-10-01T00:00:00Z,2026-11-12T00:00:00Z,3592,1 outlets,2026-11-12T22:08:25Z,pass,internal,news,no,model_extracted
 portwatch_chokepoint_transits,none,,3,P1D,2019-01-01T00:00:00Z,2026-11-22T00:00:00Z,121086,imf:portwatch-daily-chokepoints,2026-11-29T14:51:24Z,pass,internal,oil;lng,no,source
+predict_demand_backtest,predict,,64,PT1H,2024-11-29T08:00:00Z,2026-11-29T07:00:00Z,2224009,erw:predict,2026-11-30T08:29:23Z,pass,public,power,no,derived
 predict_demand_forecasts,predict,,63,PT1H,2026-11-27T05:00:00Z,2026-12-01T07:00:00Z,3720,erw:predict,2026-11-29T21:21:02Z,pass,public,power,no,derived
+predict_price_backtest,predict,,10,PT1H,2024-11-30T08:00:00Z,2026-11-30T07:00:00Z,173576,erw:predict,2026-11-30T08:29:23Z,pass,public,power,no,derived
 predict_price_forecasts,predict,caiso;ercot;spp,3,PT1H,2026-11-27T06:00:00Z,2026-12-01T07:00:00Z,432,erw:predict,2026-11-29T21:21:02Z,pass,public,power,no,derived
 price_board_carbon,none,,4,P3M,2026-06-03T00:00:00Z,2026-11-01T00:00:00Z,15,erw:price_board,2026-11-29T14:57:43Z,pass,internal,carbon,yes,derived
 price_board_latest,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_dam;caiso_rtm;ercot_dam;ercot_rtm;isone_dam;isone_rtm;miso_dam;miso_rtm;nyiso_dam;nyiso_rtm;spp_dam;spp_rtm,39,P1D;PT15M;PT1H,2026-09-03T00:00:00Z,2026-11-30T07:00:00Z,3100,erw:price_board,2026-11-29T14:57:43Z,pass,public,power,yes,derived

@@ -46,9 +46,30 @@ def every_k(labels, bw):
     return math.ceil(widest / bw) if n > 12 or clash else 1
 
 
+def kept(labels, bw):
+    """Session 11808 (five-tools request 101): of twelve labels or fewer, the ones written where two would meet."""
+    out = []
+    for i, s in enumerate(labels):
+        if not out or (text_width(labels[out[-1]], 11) + text_width(s, 11)) / 2 <= (i - out[-1]) * bw * 1.15:
+            out.append(i)
+    return [labels[i] for i in out]
+
+
 class TheCategoryChart(unittest.TestCase):
     def setUp(self):
         self.chart = src("site", "components", "svgchart.tsx")
+
+    def test_only_the_names_that_meet_are_left_out(self):
+        self.assertIn("const kept = every === undefined && n <= 12 && clashX ?", self.chart)
+        self.assertIn("(textWidth(x[j], 11) + textWidth(s, 11)) / 2 <= (i - j) * bw * 1.15", self.chart)
+        self.assertIn("const labelled = (i: number) => (kept ? kept.includes(i) : i % Math.max(1, everyK) === 0);", self.chart)
+        # the policy monitor's twelve sectors at 760 px: one name of twelve, where the rule of session 11600 left out six
+        sectors = ["Policy", "Nuclear", "Renewables", "Gas", "Generation", "Oil", "Other", "LNG", "Storage", "Transmission", "Transport", "Grid conditions"]
+        bw = (760 - 12 - 60 - 58) / 12
+        self.assertEqual([s for s in sectors if s not in kept(sectors, bw)], ["Transport"])
+        # years of one width still come out every second
+        years = [str(y) for y in range(2015, 2027)]
+        self.assertEqual(kept(years, 19), years[::2])
 
     def test_the_rule_as_written(self):
         self.assertIn("const textWidth = (s: string, size = 12) => s.length * size * 0.56;", self.chart)

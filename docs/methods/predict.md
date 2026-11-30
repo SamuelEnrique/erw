@@ -307,10 +307,11 @@ revisions: the key is entity, variable, hour and vintage, so a second forecast o
 row, never a replacement. Each table is the whole ledger, rewritten from it each run; the ledger itself only grows
 (section 16). First written 26 November 2026 at 23:35 UTC: 696 and 144 rows, one making (11:00 UTC) for 27 November.
 
-The backtests and the scores (`predict_demand_backtest`, `predict_scores`, `predict_price_backtest`) are not
-tables yet: as `run.py` writes them, the two regressions share every place, hour and making time (and in the price,
-places of one grid share a hub), so the validator refuses them as duplicate keys, and the scores file is not in a
-standard shape. Their shape is this method's choice to make first.
+The backtests are tables since 30 November 2026 (session 11808, chain 790): `warehouse/predict/predict_backtest_tables.py`
+writes `predict_demand_backtest` (2,224,009 rows, 64 places) and `predict_price_backtest` (173,576 rows, the hubs of 10
+entities) from the files `run.py` and `price_hubs.py` leave, the method in the variable or in `x_method`, so no key
+repeats; the last 730 days before the newest hour, rewritten whole each run, `vintage` the walk-forward's making time.
+They are held out of the live set and are not on Redivis. The scores (`predict_scores`) stay a page file.
 
 ## 18. The operator's forecast as filed: a check of the comparator (session 10602)
 
