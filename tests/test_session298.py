@@ -52,7 +52,8 @@ class TheCarbonCost(unittest.TestCase):
         self.assertNotIn("co2", ercot)
         self.assertEqual(len(caiso["co2"]), len(caiso["price"]))
         held = [v for v in caiso["co2"] if v is not None]
-        self.assertEqual(len(held), len(caiso["co2"]))                       # every hour held is after the first auction
+        # every priced hour but a day's is after the first auction (one day of November 2026 holds no CAISO price, so no hour of it is priced)
+        self.assertGreaterEqual(len(held), len(caiso["co2"]) - 24)
         self.assertTrue(all(1.0 < v < 3.0 for v in held), (min(held), max(held)))   # USD per MMBtu: 20 to 55 per tonne times 0.05306
         self.assertIn("53.06 kg CO2 per MMBtu", caiso["co2_source"])
         self.assertIn("carb_auction_allowance_prices", caiso["co2_source"])

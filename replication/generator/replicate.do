@@ -6,9 +6,9 @@
 
 * Expected values (session 304, 19 October 2026): what this file displays at the page's defaults, equal to the page value by value;
 
-* the Python mirror beside it printed these lines on 19 October 2026:
+* the Python mirror beside it printed these lines on 30 November 2026 (session 11808):
 
-*   revenue, last twelve months, USD per kW: 59.85
+*   revenue, last twelve months, USD per kW: 58.54
 
 *   long-run average of the last three full years, USD per kW a year: 102.24
 
@@ -16,25 +16,25 @@
 
 *   hours used for the capture price: 8736
 
-*   price received, weighted by generation, USD per MWh: 23.27
+*   price received, weighted by generation, USD per MWh: 23.22
 
-*   flat average over the same hours, USD per MWh: 32.17
+*   flat average over the same hours, USD per MWh: 32.49
 
-*   capture rate, percent of the flat average: 72
+*   capture rate, percent of the flat average: 71
 
 *   annual debt payments, USD: 7,078,769
 
-*   debt coverage, last twelve months, times: 0.67
+*   debt coverage, last twelve months, times: 0.65
 
-*   energy sold, last twelve months, MWh per MW: 2,580
+*   energy sold, last twelve months, MWh per MW: 2,538
 
-*   contract price at which coverage reaches 1.25 times, USD per MWh: 39.14
+*   contract price at which coverage reaches 1.25 times, USD per MWh: 39.78
 
-*   NPV at the hurdle rate, USD million for 100 MW: -52.61
+*   NPV at the hurdle rate, USD million for 100 MW: -53.41
 
-*   breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 56.47
+*   breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 57.40
 
-*   months held: 99, 2018-07 to 2026-09
+*   months held: 100, 2018-07 to 2026-10
 
 *   worst month 1: 2024-02, USD for 100 MW: 139,298.97
 
@@ -324,12 +324,12 @@ forvalues i = 1/3 {
 
 display "the page shows, for the months of the public file:"
 
-display "revenue, last twelve months, USD per kW: replication " %9.2f s_l12_usd_per_mw / 1000 ", the page 59.85, difference " %9.4f s_l12_usd_per_mw / 1000 - 59.85
+display "revenue, last twelve months, USD per kW: replication " %9.2f s_l12_usd_per_mw / 1000 ", the page 58.54, difference " %9.4f s_l12_usd_per_mw / 1000 - 58.54
 
-display "price received, USD per MWh: replication " %9.2f s_price_received ", the page 23.27, difference " %9.4f s_price_received - 23.27
+display "price received, USD per MWh: replication " %9.2f s_price_received ", the page 23.22, difference " %9.4f s_price_received - 23.22
 
 display "annual debt payments, USD: replication " %15.0fc s_debt_service ", the page 7,078,769, difference " %9.0f s_debt_service - 7078769
 
-display "NPV at the hurdle rate, USD million for 100 MW: replication " %9.2f s_npv_kw * 1000 * s_mw / 1000000 ", the page -52.61, difference " %9.4f s_npv_kw * 1000 * s_mw / 1000000 - (-52.61)
+display "NPV at the hurdle rate, USD million for 100 MW: replication " %9.2f s_npv_kw * 1000 * s_mw / 1000000 ", the page -53.41, difference " %9.4f s_npv_kw * 1000 * s_mw / 1000000 - (-53.41)
 
 display "the other figures of page_figures.csv are displayed above in the page's own words; replicate.py compares every one"

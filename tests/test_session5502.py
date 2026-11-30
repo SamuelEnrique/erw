@@ -61,7 +61,8 @@ class TheExpectedValues(unittest.TestCase):
                 # revises an hour (USD 6 in 29.8 million on 29 November put the datacenter page's whole night back); a
                 # figure whose window has passed is the pack's record, and the pack is read again before it is signed.
                 moved = json.loads(read("replication", tool, "page_figures.json"))["_about"]
-                if "the last twelve 2025-11 to 2026-10" not in moved and "the last twelve months 2025-11 to 2026-10" not in moved:
+                packs = "2025-10 to 2026-09" if tool == "generator" else "2025-11 to 2026-10"   # the pack's own twelve months
+                if f"the last twelve {packs}" not in moved and f"the last twelve months {packs}" not in moved:
                     continue
                 said = [float(x.replace(",", "")) for x in re.findall(r"-?[0-9][0-9,]*(?:[.][0-9]+)?", text)]
                 self.assertTrue(any(abs(x - page) <= 1e-4 * abs(page) for x in said), (tool, key, page, forms))

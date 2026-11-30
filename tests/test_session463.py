@@ -106,9 +106,9 @@ class TheReplication(unittest.TestCase):
         r = subprocess.run([sys.executable, "-I", "erw_2026_generator_replication.py"], cwd=folder, capture_output=True, text=True, timeout=300)
         self.assertEqual(r.returncode, 0, r.stderr[-1500:])
         out = r.stdout
-        for line in ("revenue, last twelve months, USD per kW: 59.85", "price received, weighted by generation, USD per MWh: 23.27",
-                     "capture rate, percent of the flat average: 72", "debt coverage, last twelve months, times: 0.67",
-                     "NPV at the hurdle rate, USD million for 100 MW: -52.61", "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 56.47"):
+        for line in ("revenue, last twelve months, USD per kW: 58.54", "price received, weighted by generation, USD per MWh: 23.22",
+                     "capture rate, percent of the flat average: 71", "debt coverage, last twelve months, times: 0.65",
+                     "NPV at the hurdle rate, USD million for 100 MW: -53.41", "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 57.40"):
             self.assertIn(line, out)
 
 
