@@ -56,9 +56,9 @@ HELD_FROM = "2026-10-21"
 # "What it draws": the four statuses, in the page's order, and the two counts.
 STATUSES = ["operating", "withdrawn", "waiting", "status_not_stated"]
 STATUS_HEAD = ["Reached operation", "Withdrawn", "Still waiting", "Status not stated"]
-# "What a queue does not hold" (session 7518): ERCOT's first and third groups are headed by what they are, in its own
-# view (the headlines, the chart, the table of years); the six queues' table keeps the common words and says so in a tip
-OWN_HEAD = {"ercot": {"operating": "Agreement signed", "waiting": "No agreement yet"}}
+# "ERCOT's two statuses" (session 7518; chain 795): ERCOT's first group is headed by what it is, in its own view (the
+# headlines, the chart, the table of years); the six queues' table keeps the common words and says so in a tip
+OWN_HEAD = {"ercot": {"operating": "Approved to synchronize"}}
 # "What it draws", 5 (session 7518): in positions the six queues' table also draws these three rows of the entry year
 QUEUE_COLUMNS = [("withdrawal_rate", "Withdrawn, share of entered"), ("wait_years_median", "Median wait, years"), ("wait_positions", "Waits counted")]
 # "Where the other queues are counted" (session 7518): the queues Berkeley Lab's Queued Up counts on /queues that this page does not show
@@ -68,6 +68,16 @@ MEASURES = {"positions": "positions", "mw": "MW"}
 GROUPS = {"operating": {"completed"}, "withdrawn": {"withdrawn"}, "waiting": {"active", "suspended"}, "status_not_stated": {""}}
 NO_WITHDRAWN = {"ercot"}          # its report lists active and completed positions only
 NO_IN_SERVICE = {"miso", "isone"}  # their tables hold no in-service date
+# "ERCOT's two statuses" (chain 795): a completed position without its day of approval to synchronize is waiting
+OPERATION_BY_DAY = {"ercot"}
+
+
+def status_of(r, q):
+    s = (r.get("status") or "").strip()
+    if q in OPERATION_BY_DAY and s == "completed" and not (r.get("actual_in_service_date") or "").strip():
+        return "active"
+    return s
+
 
 # A difference this file names instead of failing on: the key (or its start), and why the two sides differ.
 NAMED = {}
@@ -334,7 +344,7 @@ def part_b(S, rows_dir, held):
             for g, words in GROUPS.items():
                 if g == "withdrawn" and q in NO_WITHDRAWN:
                     continue
-                groups[g] = [r for r in rs if (r.get("status") or "").strip() in words]
+                groups[g] = [r for r in rs if status_of(r, q) in words]
             for g, members in groups.items():
                 mine[(y, f"positions_{g}")] = float(len(members))
                 mws = [float(r["capacity_mw"]) for r in members if (r.get("capacity_mw") or "").strip() != ""]
