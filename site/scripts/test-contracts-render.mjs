@@ -127,6 +127,20 @@ for (const view of ["largest", "mw"]) {
   sound(html, `the ${view} view`);
 }
 
+// ---- each quarter from its own file (decided by chain 795 on 29 November 2026): said only when the stored summary says it
+ok(!/data-own-quarters=|data-own-file=/.test(open) && /all read from the newest quarter's filings: an earlier quarter shows only the contracts still in effect in the newest one/.test(text(open)) && /Every quarter is read from the newest quarter's filings/.test(text(open)),
+  "own files: a summary with no rows by file says every quarter is read from the newest quarter's filings");
+summary.by_quarter_file = [{ quarter: "2024_Q1", file: "2024_Q1", rows: 2 }, { quarter: "2024_Q1", file: "2026_Q2", rows: 1 }, { quarter: "2026_Q2", file: "2026_Q2", rows: 9 }];
+summary.quarters = ["2024_Q1", "2026_Q2"];
+const withOwn = await draw({});
+const tw = text(withOwn);
+ok(withOwn.includes('data-own-quarters="2024 Q1"') && /signed\s*: 2024 Q1 from its own filings, with the contracts signed then and first filed later, and every other quarter from the newest quarter's\s+filings: such\s+an earlier quarter shows only/.test(tw), "own files: the lead names the quarter read from its own filings");
+ok((withOwn.match(/data-own-file="/g) ?? []).length === 1 && /2 rows from 2024 Q1's own\s+filings, and 1 from 2026 Q2's, signed then and first filed later\./.test(tw) && /2024 Q1 is read from its own filings, with the rows of the newest filings signed then and first filed later\. Every other quarter is read/.test(tw) && /Filed for 2024 Q1, 2026 Q2\./.test(tw),
+  "own files: the panel says the rows of each file beside the quarter, and the newest quarter carries none");
+sound(withOwn, "own files: the list");
+ok(C.filesOf(summary, "2026-Q2") === null && C.filesOf(summary, "2025-Q1") === null && C.filesOf({ ...summary, by_quarter_file: undefined }, "2024-Q1") === null && C.ownQuarters({ ...summary, by_quarter_file: ["2025_Q3", "2025_Q4", "2026_Q1"].map((q) => ({ quarter: q, file: q, rows: 1 })) }, ["2026-Q1", "2025-Q4", "2025-Q3"]) === "2025 Q3, 2025 Q4 and 2026 Q1",
+  "own files: the newest quarter, a quarter with no file of its own and a summary that says nothing are read as before");
+
 // ---- the decisions
 const D = CONTRACTS_DECISIONS;
 ok(D.length >= 15 && new Set(D.map((d) => d.key)).size === D.length && D.every((d) => d.text && d.session && d.def && d.source), `${D.length} decisions, each with its own key, its session, its default and its source`);

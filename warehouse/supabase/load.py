@@ -258,6 +258,11 @@ def eqr_summary(df):
     t = q.groupby(["quarter", "group", "ba"], sort=True).agg(rows=("priced", "size"), priced=("priced", "sum")).reset_index()
     out["by_quarter_group_ba"] = [{"quarter": r["quarter"], "group": r["group"], "ba": r["ba"], "rows": int(r["rows"]), "priced": int(r["priced"])}
                                   for r in t.to_dict("records")]
+    # chain 795: which quarter's filings the rows of each quarter of execution come from, so the page says it
+    if "x_quarter" in df.columns and len(df):
+        f = pd.DataFrame({"quarter": execution_quarter(df["event_date"]), "file": df["x_quarter"]})
+        f = f[(f["quarter"] != "") & (f["file"] != "")].groupby(["quarter", "file"], sort=True).size()
+        out["by_quarter_file"] = [{"quarter": a, "file": b, "rows": int(n)} for (a, b), n in f.items()]
     largest = eqr_largest()
     if largest:
         out["largest"] = largest  # session 99: the largest buyers and sellers, from the whole quarter's file
@@ -375,6 +380,67 @@ def eqr_largest(top=EQR_TOP, out_dir=None):
             "lists": lists}
 
 
+def execution_quarter(dates):
+    """The quarter of each execution date (YYYY-MM-DD or a UTC time) as YYYY_Qn, the form of x_quarter; "" when the
+    date cannot be read."""
+    d = dates.str[:10]
+    month = pd.to_numeric(d.str[5:7], errors="coerce")
+    q = ((month - 1) // 3 + 1).astype("Int64").astype(str)
+    return (d.str[:4] + "_Q" + q).where(month.notna(), "")
+
+
+OWN_QUARTERS_NOT_READ = {}  # {table: why} of this run: own_quarters fell back to the newest file alone
+
+
+def eqr_key(df):
+    """A contract row's contract and product: the filer's company identifier, its contract identifier and the product name
+    trimmed and in capitals."""
+    return df["x_company_id"] + "|" + df["x_contract_unique_id"] + "|" + df["x_product_name"].str.strip().str.upper()
+
+
+def own_quarters(df, history_path, cut=None, chunksize=20000, name=EQR):
+    """Decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md; the contracts audit's finding
+    1): a quarter of execution whose own file the history table holds is read from that file (its rows filed for the
+    quarter they were signed in, the strips that have since ended included), plus the rows of the newest file signed in
+    that quarter and first filed later: those whose contract and product the quarter's own file does not hold as signed in
+    it. The quarters with no file of their own, the newest quarter and the rows dated after it are the newest file's, as
+    they were. The history is read in chunks (347 MB). A history that is not on this machine fails nothing: the rows stay
+    the newest file's, and a line says so (held_reason keeps the live rows when they came from a load that had it)."""
+    why = None
+    if not os.path.exists(history_path):
+        why = f"{os.path.basename(history_path)} is not on this machine"
+    else:
+        with open(history_path, encoding="utf-8") as f:
+            skip = sum(1 for line in f if line.startswith("#"))
+        newest = set(q for q in df["x_quarter"].unique() if q)
+        held, parts, keys = set(), [], {}
+        for chunk in pd.read_csv(history_path, skiprows=skip, dtype=str, keep_default_na=False, na_values=[], chunksize=chunksize):
+            held.update(q for q in chunk["x_quarter"].unique() if q and q not in newest)
+            own = chunk[(execution_quarter(chunk["event_date"]) == chunk["x_quarter"]) & ~chunk["x_quarter"].isin(newest)]
+            for q, part in own.groupby("x_quarter"):
+                keys.setdefault(q, set()).update(eqr_key(part))
+            if cut is not None:
+                own = own[own["event_date"].str[:10] >= cut]
+            if len(own):
+                parts.append(own)
+        if not held:
+            why = f"{os.path.basename(history_path)} holds no quarter before the newest"
+    if why:
+        OWN_QUARTERS_NOT_READ[name] = why
+        print(f"  {name}: NOTE {why}: every quarter is read from the newest quarter's file alone, as before")
+        return df
+    q = execution_quarter(df["event_date"])
+    k = eqr_key(df)
+    replaced = pd.Series([a in held and b in keys.get(a, ()) for a, b in zip(q, k)], index=df.index, dtype=bool)
+    late = int((q.isin(held) & ~replaced).sum())
+    out = pd.concat([df[~replaced]] + parts, ignore_index=True)[list(df.columns)].fillna("")
+    if out["event_id"].duplicated().any():
+        raise RuntimeError(f"own_quarter_from: {int(out['event_id'].duplicated().sum())} duplicate event ids; the table is not loaded")
+    print(f"  {name}: {', '.join(x.replace('_', ' ') for x in sorted(held))} read from their own files ({sum(len(p) for p in parts):,} rows) "
+          f"with {late:,} rows of the newest file signed then and first filed later; {int(replaced.sum()):,} rows of the newest file not read twice")
+    return out
+
+
 def filtered(name, days, now):
     df = read_table(name)
     shape = shape_of(df)
@@ -390,8 +456,12 @@ def filtered(name, days, now):
             df = df[df["ts_utc"] >= sel["since"]]
         if sel.get("days"):  # session 18: series rows of the last N days only (a table's own window)
             df = df[df["ts_utc"] >= (now - pd.Timedelta(days=int(sel["days"]))).strftime(TS_FMT)]
+        cut = None
         if sel.get("event_days"):  # session 83: events rows dated in the last N days (event_date, YYYY-MM-DD or a UTC time)
-            df = df[df["event_date"].str[:10] >= (now - pd.Timedelta(days=int(sel["event_days"]))).strftime("%Y-%m-%d")]
+            cut = (now - pd.Timedelta(days=int(sel["event_days"]))).strftime("%Y-%m-%d")
+            df = df[df["event_date"].str[:10] >= cut]
+        if sel.get("own_quarter_from"):  # chain 795: a quarter of execution read from the file filed for it
+            df = own_quarters(df, os.path.join(OUT, sel["own_quarter_from"] + ".csv"), cut, name=name)
         if sel.get("columns") is not None:
             std = SHAPES[shape][0]
             df = df[[c for c in df.columns if c in std or c in sel["columns"]]]
@@ -562,6 +632,9 @@ def held_reason(name, exc, tier):
     if tier == "model_extracted" and str(exc).startswith(REFUSED_OLDER):
         return (f"{name}: older here than the live copy and model-extracted (rebuilt only with a model call); "
                 "the guard stands and the live rows are kept")
+    if name in OWN_QUARTERS_NOT_READ and str(exc).startswith(REFUSED_OLDER):  # chain 795: the history is elsewhere
+        return (f"{name}: {OWN_QUARTERS_NOT_READ[name]}, and the live copy holds more rows than the newest file alone gives; "
+                "the live rows are kept (load it on the machine that holds the history)")
     return None
 
 

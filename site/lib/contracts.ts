@@ -21,6 +21,8 @@ export type Summary = {
   by_ba: { ba: string; rows: number }[];
   /** Session 7019 (chain 301, done-line request 20): rows and priced rows by quarter of execution, product group and delivery authority (absent until a load after session 7019). */
   by_quarter_group_ba?: { quarter: string; group: string; ba: string; rows: number; priced: number }[];
+  /** Chain 795: the rows of each quarter of execution by the quarter whose filings they come from, "2025_Q3" (absent until a load after it). */
+  by_quarter_file?: { quarter: string; file: string; rows: number }[];
   /** Session 99: the largest buyers and sellers, from the whole quarter's file (the loader stores it with the summary; absent until a load after session 99). */
   largest?: Largest;
   /** Session 125: megawatts, prices read from the words, tags and changes by quarter (warehouse/derived/eqr_terms.py; absent until a load after session 125). */
@@ -115,6 +117,22 @@ export function quarters(s: Summary): { quarter: string; rows: number; priced: n
 export function filedQuarter(s: Summary): string | null {
   const q = s.quarters.filter((x) => /^\d{4}_Q[1-4]$/.test(x)).sort().at(-1);
   return q ? q.replace("_", "-") : null;
+}
+
+/** Chain 795: where the rows of a quarter of execution ("2025-Q3") come from. `own`: the rows of the quarter's own filings,
+ * when it is not the newest; `late`: the rows of the newest filings beside them, signed then and first filed later.
+ * Null for a quarter read from the newest filings alone, the newest itself among them, and until a load that says. */
+export function filesOf(s: Summary, quarter: string): { own: number; late: number } | null {
+  const newest = filedQuarter(s), q = quarter.replace("-", "_");
+  if (!newest || quarter === newest) return null;
+  const rows = (s.by_quarter_file ?? []).filter((r) => r.quarter === q);
+  const own = rows.filter((r) => r.file === q).reduce((a, r) => a + r.rows, 0);
+  return own > 0 ? { own, late: rows.filter((r) => r.file !== q).reduce((a, r) => a + r.rows, 0) } : null;
+}
+/** Chain 795: the quarters listed that rest on their own filings, oldest first, as words: "2025 Q3, 2025 Q4 and 2026 Q1". */
+export function ownQuarters(s: Summary, held: string[]): string {
+  const own = held.filter((q) => filesOf(s, q)).sort().map((q) => q.replace("-", " "));
+  return own.length < 2 ? own.join("") : `${own.slice(0, -1).join(", ")} and ${own[own.length - 1]}`;
 }
 
 /** The quarters a reader can pick: those up to the quarter filed for. A filer's execution date after it (a contract
