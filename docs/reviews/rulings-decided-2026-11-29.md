@@ -19,7 +19,7 @@ Energy Research Warehouse (ERW). Every open question that can be undone, decided
 
 ## What has landed
 
-- **All 78 at 30 November, 07:50 UTC** (the desktop's landings 2 to 5; each such line says "Landed"). The forecast's files are still to be rebuilt after row 209's code (about 2 hours 45 minutes); its words are true before and after.
+- **All 78 at 30 November, 07:50 UTC** (the desktop's landings 2 to 5; each such line says "Landed"). The forecast's files were rebuilt after row 209's code (10:27 UTC): over the last two years the error is higher in 31 of 189 series and the same in 158, the honest cost of not choosing a method on the window it is scored on (`docs/reviews/forecast-walk-forward-2026-11-30.md`). Samuel's ten answers of 30 November are on his page, with their rows (211 to 218).
 - **The rebuilds:** the desktop ran six of the eight files that a sentence of a landed page waited on (`60ce51225`, 06:00 UTC: the queue explorer, congestion, the board's week, the states, demand growth and the conditions pages; checked: the Texas phase shifter reads 92,128 hours). Two are left: the peak premium and storage's build-out (data request 110). All pages are in review.
 
 ## The order that decided
@@ -178,7 +178,7 @@ In the order a fund or a lab would open them.
 
 - **The off-peak week by its hours?** Yes. Step 2: the published off-peak is the mean of its hours; today a Saturday's 24 hours weigh as a weekday night's 8. SP15 USD 41.08 to 36.95, SPP North 24.70 to 21.35 (28 November's board). Branch `wip/ready-trader-offpeak`; the desk rebuilds the week. **Landed.** Undo: `git revert c52be7fb7`.
 - **The week's change on calendar days; the gas of the trading day before?** No to both. Step 3: the note gives one rule for each, said on hover. ERCOT's real time less day-ahead for the week turns sign at 5 of 6 hubs on 28 November's file because one day is missing; the cure is the desk's refill of 16 November.
-- **SPP's real-time week, and its table named on the hub pages?** To your page: it is about a hold (item 5).
+- **SPP's real-time week, and its table named on the hub pages?** To your page: it is about a hold (item 5). Samuel's answer of 30 November: yes; the trader week is row 213, the hub pages row 215 (it moves the network page, so after the poster).
 - **The strip from daily series only; blanking a stale row's 7-day and 30-day figures?** No to both. Step 5: nothing read settles either; your ruling of 18 October says when a row is stale, not which rows the strip may pick.
 - **98 stale rows?** A rerun, not a ruling: the board was rebuilt on 29 November.
 
@@ -188,7 +188,7 @@ In the order a fund or a lab would open them.
 - **On-peak and off-peak on a hub's page?** Yes, as the published block and the price board count it (holidays off-peak, California's Saturday on-peak), which the ready branch did not. Step 2. SPP North 30.29 all hours; its on-peak and off-peak beside it. Branch `wip/c795-prices`. **Landed.** Undo: `git revert 448a171b0`.
 - **A load-weighted average beside the simple one; any months the reader chooses; the newest whole month on a hub's page?** No to each. Step 3: the note says what a flat load pays, over two fixed windows; the newest month is one link away. SP15 stays 30.27 alone.
 - **Rebuild the comparison so October's SPP hubs are drawn?** Yes: a rerun on the desk, filed as a data request. 34.35 and 25.30 USD per MWh in place of "not held".
-- **The held grids' carbon intensity on the hub comparison?** To your page with the hold's reach (item 4).
+- **The held grids' carbon intensity on the hub comparison?** To your page with the hold's reach (item 4). Samuel's answer of 30 November: yes (row 212); the pages that draw EIA's figures stay as they are.
 
 ### The ERW forecast, https://erw-flame.vercel.app/forecast
 
@@ -207,7 +207,7 @@ In the order a fund or a lab would open them.
 - **Count a business listed twice once?** Not now. Step 5: no sum or line is drawn over a segment. It is counted once before any is.
 - **Rename the segments; named lists for six segments?** No. Step 1: chain 701's rule that no company is placed by judgment; the lists are yours if you want them.
 - **The weightings' rule?** Waits: no share price is held (a license question).
-- **The two lines read through ERCOT's legacy pulls; listing the two waiting problem sets?** To your page (items 6 and 7): you reserved both.
+- **The two lines read through ERCOT's legacy pulls; listing the two waiting problem sets?** To your page (items 6 and 7): you reserved both. Samuel's answer of 30 November: both lines stay, nothing changes; the set is listed (row 214).
 - **Capital spending on one definition; the cover's share count; six utilities credited to a parent?** Not now. Step 3: each figure is the filing's own; the first two are worth a build, filed for the desk.
 - **A fourth quarter as the year less nine months; a year's revenue beside the quarter's?** No. Step 3: the contract says a value not filed is blank, and the page warns against comparing periods of different lengths.
 - **Opens on the first company by ticker; the board's 30 blank rows as one line; the board's older row?** Left. Step 1: nothing the board has is dropped.
@@ -267,7 +267,7 @@ In the order a fund or a lab would open them.
 
 ### Supply and trade, https://erw-flame.vercel.app/supply
 
-- **California's gas burn from CAISO's own data before December 2025?** To your page (item 3): your ruling of October covers it, and the page reads -22.8 percent on the year where like for like is +0.8.
+- **California's gas burn from CAISO's own data before December 2025?** To your page (item 3): your ruling of October covers it, and the page reads -22.8 percent on the year where like for like is +0.8. Samuel's answer of 30 November: yes (row 211).
 - **Two grids' fuel burn side by side over common weeks?** Yes. Step 1: your page standard, two cases side by side wherever a reader would compare. Adds a box (PJM against the Midwest, 6.08 and 4.92 Bcf a day of gas); nothing moves. Branch `wip/switch-supply`. **Landed.** Undo: `git revert -m 1 d65bcd584`.
 - **Each grid's net imports on this page; leave near-zero series out of the range list?** No to both ("not now"). Step 5.
 
@@ -279,7 +279,7 @@ In the order a fund or a lab would open them.
 - **Net demand on the August 2020 page?** No. Step 4: the figure is EIA's California region, not CAISO's, and the page's words already say what its figures do not show.
 - **Uri on a weekday baseline?** No. Step 3: the note takes calendar days by design, and the branch leaves the charts on them. -186,530.50 MWh stays.
 - **Uri's price cap, with EIA's document?** Yes: the 345 intervals at the cap beside EIA's "approximately 77 hours" (Today in Energy, 7 May 2021). Step 2. **Landed.** Undo: `git revert 36e5728a5`.
-- **California's hydro gap on the event pages (14 days of 2020, 92 of COVID-19)?** To your page with the impossible-values rule (item 8): the note says a person approves it.
+- **California's hydro gap on the event pages (14 days of 2020, 92 of COVID-19)?** To your page with the impossible-values rule (item 8): the note says a person approves it. Samuel's answer of 30 November: yes, after the poster (row 216).
 - **Temperature for the three newest events; a temperature column for Elliott; each airport's hottest day?** No to each. Step 2 and 3: each version is defined on its own airports, and NOAA's daily record gives other values.
 - **The federal inquiry's 47,157 MW; alert days at a daily index?** No to both. Step 5: the first could not be opened; the second rests on a held index.
 
