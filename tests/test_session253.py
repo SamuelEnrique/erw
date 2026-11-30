@@ -79,7 +79,9 @@ class TheFinance(unittest.TestCase):
         self.assertAlmostEqual(r["debt_payment_per_kw"], 70.78769, places=3)
         self.assertAlmostEqual(r["coverage"], 0.67, delta=0.005)
         self.assertAlmostEqual(r["price_for_coverage_1_25"], 39.14, delta=0.02)
-        self.assertAlmostEqual(r["breakeven_ppa"], 58.36, delta=0.03)
+        self.assertAlmostEqual(r["breakeven_ppa"], 58.36, delta=0.03)   # no degradation here; the page's, at 0.7 percent, is 61.50 (chain 795)
+        a = dict(capex=1375, share=60, rate=8, term=35, fom=12.5, deg=0.7, life=35, hurdle=12, cshare=0, cprice=0)
+        self.assertAlmostEqual(G.breakeven_ppa(a, 59.8522646, 2.5799185974, True), 61.5046, places=4)   # the page's own, by this mirror
         self.assertAlmostEqual(r["npv_per_kw"], -741.60, delta=0.5)
 
     def test_a_peakers_toll_is_a_fixed_charge(self):

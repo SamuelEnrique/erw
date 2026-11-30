@@ -185,7 +185,7 @@ class TheReplication(unittest.TestCase):
         n, m = self.n, self.m
         ds = m.CAPEX_USD_KW * m.DEBT_SHARE * m.DEBT_RATE / (1 - (1 + m.DEBT_RATE) ** (-m.DEBT_YEARS))
         e = n["l12_energy"] / 1000
-        flows = lambda price: [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [price * e - m.FOM_USD_KW_YEAR - ds for _ in range(m.LIFE_YEARS)]
+        flows = lambda price: [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [price * e * (1 - m.DEG) ** k - m.FOM_USD_KW_YEAR - ds for k in range(m.LIFE_YEARS)]   # chain 795: the contract is paid on the energy still made
         npv = lambda fl: sum(v / (1 + m.HURDLE) ** t for t, v in enumerate(fl))
         # session 304: the market revenue falls by the degradation each year after the first (the page's default since session 298)
         merchant = [-m.CAPEX_USD_KW * (1 - m.DEBT_SHARE)] + [n["l12_kw"] * (1 - m.DEG) ** k - m.FOM_USD_KW_YEAR - ds for k in range(m.LIFE_YEARS)]

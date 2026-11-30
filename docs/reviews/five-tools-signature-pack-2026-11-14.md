@@ -87,7 +87,7 @@ The mirror (`python replication/battery/replicate.py`): **22 of 22 inside the to
 | Debt coverage 0.67 | the ATB's lender coverage for PV, 1.275 | ATB 2025, financial cases | -0.605 | a merchant plant's twelve months do not pay a lender's coverage on 60 percent debt; the contract price below would |
 | Energy sold, 2,580 MWh per MW (29.5 percent) | Lazard's ERCOT solar, 24 percent; the monitor's 23.8 percent | Lazard June 2025; Potomac 2025 | +5.5 and +5.7 points | the fleet's own output over EIA-860M's nameplate, against an assumed plant and a year with 6 percent curtailed |
 | Contract price for 1.25 times coverage, USD 39.14 | Lazard's solar LCOE, USD 38 to 78 | Lazard June 2025, LCOE v18.0 | inside the range, at its low end | the contract pays debt and O&M only |
-| Breakeven PPA price, USD 58.36 | the same, USD 38 to 78 | the same | inside the range | the PPA pays a 12 percent return as Lazard's cost does |
+| Breakeven PPA price, USD 61.50 (58.36 until chain 795, 29 November 2026) | the same, USD 38 to 78 | the same | inside the range | the PPA pays a 12 percent return as Lazard's cost does |
 | Gas peaker, 2025, USD 50.42 per kW | a combustion turbine's net revenue, USD 52.59 | Potomac 2025 | -2.17 | energy alone at the hub under the page's run rule, against energy and services at nodal prices |
 
 **Run it in Stata:**
@@ -105,7 +105,7 @@ log close
 - hours used for the capture price: 8736; price received 23.27; flat average 32.17; capture rate 72
 - annual debt payments, USD: 7,078,769; debt coverage: 0.67 (0.6689)
 - energy sold: 2,580 MWh per MW; contract price at 1.25 times: 39.14
-- NPV at the hurdle rate: -76.66 USD million for 100 MW; breakeven PPA price: 58.36
+- NPV at the hurdle rate: -76.66 USD million for 100 MW; breakeven PPA price: 61.50 (58.36 until chain 795, 29 November 2026: the contract is paid on the energy the plant still makes)
 - the worst month: 2024-02, USD 139,298.97 for 100 MW
 
 The mirror: **13 of 13 inside the tolerance.**

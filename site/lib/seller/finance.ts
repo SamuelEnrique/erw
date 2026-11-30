@@ -103,7 +103,7 @@ export const SPECS: Record<Key, Spec> = {
     short: (v) => `hurdle ${n(v)}%`, words: (v) => `hurdle rate ${n(v)} percent`, plain: n, source: `${LAZARD}: "60% debt at an 8% interest rate and 40% equity at a 12% cost". The default is that cost of equity, ${HURDLE} percent: the NPV is to equity, after the debt payments` },
   // session 212: the contract. The unit's words depend on the asset (the page sets them from Contract.kind)
   cshare: { key: "cshare", letter: "n", label: "Contract share", unit: "percent", min: 0, max: 100, whole: false, swing: 10, swingWords: "10 points",
-    short: (v) => `contract ${n(v)}%`, words: (v) => `contract share ${n(v)} percent`, plain: n, source: "No contract: the default is fully merchant. A contracted share is paid the contract price every month of the debt's years and earns nothing from the market" },
+    short: (v) => `contract ${n(v)}%`, words: (v) => `contract share ${n(v)} percent`, plain: n, source: "No contract: the default is fully merchant. A contracted share is paid the contract price every month of the PPA term and earns nothing from the market. A solar or wind contract as generated is paid on the energy the plant still makes, which falls with the degradation; a block and a toll do not fall" },
   cprice: { key: "cprice", letter: "p", label: "Contract price", unit: "USD", min: 0, max: 1000, whole: false, swing: 1, swingWords: "USD 1",
     short: (v) => `contract USD ${n(v)}`, words: (v) => `contract price USD ${n(v)}`, plain: n, source: "No contract: the default is fully merchant. The price is the reader's own term; no published price is held" },
   // session 264: the contract's length, the eleventh
@@ -213,10 +213,15 @@ export const debtUsd = (a: Assumptions, mw: number) => Math.round(a.capex * 1000
  * rate each year after the first. */
 export const revenueInYear = (a: Assumptions, revKw: number, t: number) => revKw * (1 - a.deg / 100) ** (t - 1);
 /** Session 212: the contract's income a year, USD per kW of nameplate: for an energy contract the contracted share of
- * the last twelve months' energy at the contract price; for a toll the contracted share of the capacity at the price,
+ * the year's energy (the last twelve months' energy times volumeFactor) at the contract price; for a toll the contracted share of the capacity at the price,
  * twelve months. 0 with no contract (an older set of assumptions, without the two keys, is read as none). */
-export const contractYear = (a: Assumptions, c: Contract = NO_CONTRACT) =>
-  ((a.cshare ?? 0) / 100) * (a.cprice ?? 0) * (c.kind === "energy" ? c.energyKw : 12);
+export const contractYear = (a: Assumptions, c: Contract = NO_CONTRACT, t = 1) =>
+  ((a.cshare ?? 0) / 100) * (a.cprice ?? 0) * (c.kind === "energy" ? c.energyKw * volumeFactor(a, c, t) : 12);
+/** Session 11408, decided by chain 795 on 29 November 2026 (the generator audit's finding 4): an energy contract of the shape
+ * "generated" buys the plant's output, so in year t it is paid on the energy the plant then makes, the last twelve
+ * months' energy falling by the degradation rate; a block (a fixed volume) and a toll do not fall. 1 in year 1. */
+export const volumeFactor = (a: Assumptions, c: Contract = NO_CONTRACT, t = 1) =>
+  c.kind === "energy" && c.shape !== "block" ? (1 - a.deg / 100) ** (t - 1) : 1;
 /** The uncontracted share of the plant, a fraction: 1 with no contract. */
 export const merchantShare = (a: Assumptions) => 1 - (a.cshare ?? 0) / 100;
 /** Session 353: what the market pays a plant under contract in a year of the contract, USD per kW, on that year's market
@@ -229,7 +234,7 @@ export const contractedMarket = (a: Assumptions, rev: number, c: Contract = NO_C
  * for a block, contractedMarket); after them the whole plant in the market. At a contract share of 0 this is the market
  * revenue in every year. */
 export const incomeInYear = (a: Assumptions, revKw: number, t: number, c: Contract = NO_CONTRACT) =>
-  t <= contractYears(a) ? contractYear(a, c) + contractedMarket(a, revenueInYear(a, revKw, t), c) : revenueInYear(a, revKw, t);
+  t <= contractYears(a) ? contractYear(a, c, t) + contractedMarket(a, revenueInYear(a, revKw, t), c) : revenueInYear(a, revKw, t);
 /** Session 353: the tax credits in year t, USD per kW: the investment tax credit, a percent of the capital cost, in year
  * 1; the production tax credit on the year's energy (the last twelve months' energy, falling by the degradation rate)
  * in the first PTC_YEARS years. 0 with neither (an older set of assumptions, without the keys, is read as none). */
@@ -307,7 +312,8 @@ export function breakevenToll(a: Assumptions, target = TARGET): number | null {
  * `share` percent of the plant: the scenario's own contract share when it holds one, else the whole plant (100). It
  * runs for the debt's years (session 264: for the PPA term), as every contract of this page does, and the uncontracted share earns the market's
  * revenue. NPV is a straight line in the price, so the price is exact: -NPV at a price of 0, over the present value of
- * one dollar of price on the contracted share through the debt's years. It does not read the scenario's own contract
+ * one dollar of price on the contracted share through the contract's years (volumeFactor: as generated, on the energy
+ * the plant still makes each year). It does not read the scenario's own contract
  * price. Null when nothing is contracted or the contract has no energy to price; a value at or below 0 says NPV is
  * already at or above zero with the contracted share paid nothing. */
 export const ppaShare = (a: Assumptions) => ((a.cshare ?? 0) > 0 ? a.cshare : 100);
@@ -317,7 +323,7 @@ export function breakevenPpa(a: Assumptions, revKw: number, c: Contract = NO_CON
   const at0 = npv(a.hurdle, flows({ ...a, cshare: share, cprice: 0 }, revKw, c));
   const r = a.hurdle / 100, dy = contractYears(a);  // session 264: the PPA term's years
   let perDollar = 0;
-  for (let t = 1; t <= dy; t++) perDollar += ((share / 100) * unit) / (1 + r) ** t;
+  for (let t = 1; t <= dy; t++) perDollar += ((share / 100) * unit * volumeFactor(a, c, t)) / (1 + r) ** t;  // session 11408, chain 795
   return perDollar > 0 ? -at0 / perDollar : null;
 }
 /** Session 235, "Make B a PPA": the scenario with the whole plant under contract at its breakeven PPA price, rounded up
