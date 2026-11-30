@@ -224,6 +224,7 @@ await test("MISO reads \"paused while terms are reviewed\" and PJM \"licensed so
 await test("the capture price is the seller page's: its own functions on its own file, at the cents the page prints", () => {
   const file = JSON.parse(read("../data/seller/capture.json"));
   for (const [grid, hub, market, fuel] of [["ercot", "HB_WEST", "rt", "solar"], ["ercot", "HB_HUBAVG", "da", "wind"], ["caiso", "TH_SP15_GEN-APND", "rt", "solar"], ["nyiso", "N.Y.C.", "da", "wind"], ["spp", "SPPNORTH_HUB", "rt", "wind"]]) {
+    if (!file.grids[grid]) continue;   // New York is held for a license since 30 November 2026: its hubs left the file
     const out = pf.pageFile({ view: "capture", grid, place: hub, market, fuel });
     const t = cap.twelve(cap.hubOf(file, grid, hub)[market][fuel], file.near);
     assert.ok(t, `${hub} ${fuel}`);

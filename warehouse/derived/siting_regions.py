@@ -365,6 +365,20 @@ class Periods:
         return (ts >= self.deep_start) & (ts < self.end)
 
 
+# Session 11808: the workbooks print an hour now and then that no fuel can make (the Tennessee Valley, 12 September 2026,
+# 01:00 UTC: 715,055 tCO2 against a median of 5,521; the Central region, 4 October 2026: 1,014,738). EIA's own factor for
+# coal is about 1,040 kg per MWh and for oil about 1,120, so an hour below 0 or above 2,000 kg per MWh of demand is left
+# out: it is an hour not held, under the 80 percent floor.
+INTENSITY_MAX_KG = 2000.0
+
+
+def possible_intensity(j):
+    """Rows of ts_utc, co2 (tCO2 consumed) and v (demand, MWh) with kg (kgCO2 per MWh), the impossible hours left out."""
+    j = j[j.v > 0].copy()
+    j["kg"] = j.co2 * 1000 / j.v
+    return j[(j.kg >= 0) & (j.kg <= INTENSITY_MAX_KG)]
+
+
 YEAR_FLOOR = 0.8   # a year's figure needs 80 percent of the year's hours (twelve months for a monthly table)
 
 
@@ -970,7 +984,7 @@ def build_mix_carbon(place, P, S, fuel, carbon):
                            "not held: no net generation by source held for this region in the period")
     ca = carbon[carbon.ba == carbon_code]
     if "from_emissions" in ca.columns and ca.from_emissions.fillna(False).any():
-        csrc = S.key("emissions", "eia930_all_emissions", "EIA",
+        csrc = S.key("emissions", "eia930_more_emissions", "EIA",
                      "EIA's hourly CO2 estimates (Hourly Electric Grid Monitor workbooks); intensity = consumed CO2 over "
                      "demand, docs/methods/emissions.md")
     c = ca[P.inside(ca.ts_utc)]
@@ -1247,10 +1261,10 @@ def build(out_dir, today=None):
     carbon["v"] = num(carbon.value)
     region_members = {p["code"]: p["members"] for p in places if p["kind"] == "region"}
     # part F: where carbon_intensity_hourly holds no place, its intensity is EIA's consumed CO2 over the place's demand
-    # (docs/methods/emissions.md, intensity_demand), from eia930_all_emissions, which holds the 17 authorities and the
-    # 13 regions once eia930_emissions.py --more has run (weekly)
+    # (docs/methods/emissions.md, intensity_demand), from eia930_more_emissions (session 11808), which holds the 17
+    # authorities and the 13 regions; a machine without that table draws those places as not held
     have = set(carbon.ba.unique())
-    emis = read("eia930_all_emissions", ["entity", "variable", "ts_utc", "value"],
+    emis = read("eia930_more_emissions", ["entity", "variable", "ts_utc", "value"],
                 keep=lambda c: (c.variable == "co2_emissions_consumed") & P.deep(c.ts_utc))
     if emis is not None and not emis.empty:
         emis["code"] = emis.entity.str.replace("eia930:", "", regex=False)
@@ -1261,9 +1275,9 @@ def build(out_dir, today=None):
             d = members_sum(dem, region_members.get(code, [code])) if code in region_members else \
                 dem[dem.ba == code][["ts_utc", "v"]]
             j = g[["ts_utc", "co2"]].merge(d, on="ts_utc").dropna()
-            j = j[j.v > 0]
+            j = possible_intensity(j)
             if len(j):
-                extra.append(pd.DataFrame({"ba": code, "ts_utc": j.ts_utc, "v": j.co2 * 1000 / j.v, "from_emissions": True}))
+                extra.append(pd.DataFrame({"ba": code, "ts_utc": j.ts_utc, "v": j.kg, "from_emissions": True}))
         if extra:
             carbon = pd.concat([carbon.assign(from_emissions=False)] + extra, ignore_index=True)
     print("EIA-930 read", flush=True)

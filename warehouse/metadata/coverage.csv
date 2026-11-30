@@ -191,6 +191,7 @@ eia930_event_hourly_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,424,PT1H,
 eia930_forecast_error_daily,FORECAST,,71,P1D,2018-07-01T00:00:00Z,2026-11-28T00:00:00Z,196518,erw:forecast_error,,pass,public,power,yes,derived
 eia930_forecast_error_hourly,FORECAST,,71,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,4813416,erw:forecast_error,,pass,public,power,yes,derived
 eia930_generation_latest,GENERATION,,8,PT1H,2026-11-27T14:00:00Z,2026-11-29T06:00:00Z,3076,eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data,2026-11-29T14:37:40Z,pass,public,power,no,source
+eia930_more_emissions,none,,30,PT1H,2018-07-02T00:00:00Z,2026-11-27T23:00:00Z,4401840,eia:gridmonitor/knownissues/xls,2026-11-30T06:31:59Z,pass,public,power;carbon,no,source
 eia930_region_fuel_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,6759515,eia:gridmonitor/sixMonthFiles,2026-11-29T18:26:04Z,pass,public,power,no,derived
 eia930_region_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-11-30T07:00:00Z,3075915,eia:gridmonitor/sixMonthFiles,2026-11-29T18:23:22Z,pass,public,power,no,derived
 eia930_region_pair_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,25,PT1H,2018-07-01T04:00:00Z,2026-11-28T07:00:00Z,1827334,erw:eia930_ba_interchange_hourly,2026-11-29T18:28:39Z,pass,public,power,no,derived
@@ -477,7 +478,7 @@ hagstofa_iceland_power_annual,hagstofa,,2,P1Y,1976-01-01T00:00:00Z,2019-01-01T00
 hagstova_faroe_electricity_annual,hagstova,,16,P1Y,1990-01-01T00:00:00Z,2025-01-01T00:00:00Z,421,hagstova:UO03,2026-10-24T16:30:10Z,pass,public,power,no,source
 hifld_transmission_lines,none,,10692,snapshot,2026-11-20T02:48:53Z,2026-11-20T02:48:53Z,10692,hifld:transmission_lines,2026-11-20T02:48:53Z,pass,public,power,no,source
 hops_croatia_annual,hops,,14,P1Y,2017-01-01T00:00:00Z,2025-01-01T00:00:00Z,126,hops:elektroenergetski_podaci,2026-10-26T06:50:52Z,pass,internal,power,no,source
-hub_price_comparison,hub,,39,P1M;P1Y,2025-11-01T00:00:00Z,2026-10-01T00:00:00Z,880,erw:hub_price_comparison,2026-11-17T07:41:45Z,pass,public,power;carbon,yes,derived
+hub_price_comparison,hub,,39,P1M;P1Y,2025-11-01T00:00:00Z,2026-10-01T00:00:00Z,934,erw:hub_price_comparison,2026-11-30T06:26:13Z,pass,public,power;carbon,yes,derived
 ieso_generation_fuel_hourly,ieso,,8,PT1H,2020-01-01T05:00:00Z,2026-10-23T04:00:00Z,371781,ieso:gen_output_by_fuel_hourly,2026-10-24T02:01:32Z,pass,public,power,no,source
 ieso_ontario_demand_hourly,ieso,,1,PT1H,2025-01-01T05:00:00Z,2026-10-23T05:00:00Z,31680,ieso:demand,2026-10-23T20:06:39Z,pass,public,power,no,source
 ilr_luxembourg_electricity,ilr,,15,P1M;P1Y,2017-01-01T00:00:00Z,2026-06-01T00:00:00Z,668,ilr:donnees-statistiques-electricite,2026-10-24T09:51:43Z,pass,public,power,no,source
@@ -500,7 +501,7 @@ iso_all_capacity_prices,ISO-NE;MISO;NYISO;PJM,isone_fca;miso_pra;nyiso_icap_spot
 iso_curtailment_monthly,iso,,2,P1M,2014-03-01T00:00:00Z,2026-10-01T00:00:00Z,3256,erw:iso_curtailment_monthly,2026-11-29T14:51:55Z,pass,public,power,yes,derived
 iso_dam_hub_prices,CAISO;ERCOT;MISO;SPP,caiso_dam;ercot_dam;miso_dam;spp_dam,19,PT1H,2026-08-26T05:00:00Z,2026-11-30T07:00:00Z,32507,caiso:PRC_LMP;ercot:NP4-190-CD;miso:da_expost_lmp;spp:DA-LMP-SL,2026-11-29T14:25:31Z,pass,public,power,no,source
 iso_hub_prices_history,CAISO;ISO-NE;MISO;NYISO;SPP,caiso_dam;caiso_rtm;isone_dam;isone_rtm;miso_dam;miso_rtm;nyiso_dam;nyiso_rtm;spp_dam;spp_rtm,8,PT15M;PT1H,2023-07-06T05:00:00Z,2026-11-30T07:00:00Z,909179,caiso:PRC_INTVL_LMP;caiso:PRC_LMP;isone:da_lmp_hourly;isone:rt_lmp_5min;miso:da_expost_lmp;miso:rt_lmp_final;miso:rt_lmp_prelim;nyiso:damlbmp;nyiso:realtime;spp:DA-LMP-SL;spp:RTBM-LMP-SL,2026-11-30T04:00:30Z,pass,public,power,no,source
-iso_hub_prices_history_2018,SPP,spp_dam;spp_rtm,1,PT15M;PT1H,2018-07-01T05:00:00Z,2023-07-06T04:45:00Z,219720,spp:DA-LMP-SL;spp:RTBM-LMP-SL,2026-11-18T01:26:01Z,pass,public,power,no,source
+iso_hub_prices_history_2018,SPP,spp_dam;spp_rtm,2,PT15M;PT1H,2018-07-01T05:00:00Z,2023-07-06T04:45:00Z,439440,spp:DA-LMP-SL;spp:RTBM-LMP-SL,2026-11-28T18:58:49Z,pass,public,power,no,source
 iso_queue_snapshot_summary,iso,,29,;P1Y,1999-01-01T00:00:00Z,2026-10-26T00:00:00Z,570,erw:iso_queue_snapshot_summary,2026-11-06T08:35:33Z,"pass, 1 warnings",public,power,yes,derived
 iso_queue_statistics,iso,caiso_queue;ercot_queue;isone_queue;miso_queue;nyiso_queue;spp_queue,741,P1Y,1989-01-01T00:00:00Z,2026-01-01T00:00:00Z,8994,erw:iso_queue_statistics,2026-11-30T05:45:46Z,pass,public,power,yes,derived
 iso_reserve_margin_reports,iso,,1,,2026-06-01T00:00:00Z,2026-06-01T00:00:00Z,5,caiso:summer_loads_and_resources_assessment,2026-11-12T16:55:29Z,pass,public,power,no,source
@@ -540,7 +541,7 @@ lbnl_wind_capacity_factors,lbnl,,1210,P1Y,2025-01-01T00:00:00Z,2025-01-01T00:00:
 lbnl_wind_costs,lbnl,,35,P1Y,1983-01-01T00:00:00Z,2025-06-30T00:00:00Z,119,lbnl:wind_costs,2026-10-23T12:23:01Z,pass,public,power,no,source
 lbnl_wind_turbine_orders,none,,1,event,1997-02-01T00:00:00Z,2016-07-01T00:00:00Z,122,1 outlets,2026-10-23T12:23:12Z,pass,public,power,no,source
 makstat_macedonia_electricity_monthly,makstat,,15,P1M,2012-01-01T00:00:00Z,2026-07-01T00:00:00Z,3669,makstat:125_Ene_Mk_EEmes_ml,2026-10-24T09:23:02Z,pass,internal,power,no,source
-merchant_revenue_monthly,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_rtm;ercot_rtm;isone_rtm;miso_rtm;nyiso_rtm;spp_rtm,6,P1M,2018-06-01T00:00:00Z,2026-10-01T00:00:00Z,8853,erw:merchant_revenue,2026-10-19T22:20:44Z,pass,public,power;gas,yes,derived
+merchant_revenue_monthly,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_rtm;ercot_rtm;isone_rtm;miso_rtm;nyiso_rtm;spp_rtm,6,P1M,2018-06-01T00:00:00Z,2026-11-01T00:00:00Z,9031,erw:merchant_revenue,2026-11-30T05:58:30Z,pass,public,power;gas,yes,derived
 miso_as_prices,MISO,miso_dam,1,PT1H,2024-09-01T05:00:00Z,2026-10-04T04:00:00Z,54936,miso:asm_expost_damcp,2026-10-04T04:19:52Z,pass,internal,power,no,source
 miso_interconnection_queue,MISO,,3881,snapshot,2026-09-30T23:33:22Z,2026-09-30T23:33:22Z,3881,miso:interconnection_queue,2026-09-26T00:06:45Z,pass,public,power,no,source
 msha_coal_mines,msha,,35736,snapshot,2026-10-23T19:29:29Z,2026-10-23T19:29:29Z,35736,msha:open_government_data,2026-10-23T19:34:41Z,pass,public,coal,no,source

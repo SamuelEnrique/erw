@@ -66,13 +66,15 @@ import eia930  # noqa: E402  (BAS: respondent codes and geo)
 import iso_prices as ip  # noqa: E402
 
 NAME = "eia930_all_emissions"
+MORE_NAME = "eia930_more_emissions"   # session 11808: --more writes a table of its own, the data machine's
 BASE = "https://www.eia.gov/electricity/gridmonitor/knownissues/xls/"
 FILE = {"ciso": "CISO", "erco": "ERCO", "isne": "ISNE", "miso": "MISO", "nyis": "NYIS", "pjm": "PJM", "swpp": "SWPP",
         "us48": "Region_US48"}
 # Session 11200 (chain 760, part F): the authorities of at least 5,000 MW outside the seven markets and EIA's 13 regions,
 # for the regions files' carbon intensity. Pulled only with --more (a weekly step: thirty workbooks a day would add about
-# a gigabyte of downloads and raw files to every daily run); held out of the live set (live_set.yaml, select), and
-# carbon_intensity.py reads FILE only, so neither the live set nor the hourly intensity table grows.
+# a gigabyte of downloads and raw files to every daily run). Session 11808 (data request 111): they go into a table of
+# their own, eia930_more_emissions, with the two core variables; eia930_all_emissions holds FILE only, is restored by
+# the daily run every morning, and would be five times its size with them. Held out of the live set (catalogue_hold).
 MORE_BAS = ["AECI", "AZPS", "BPAT", "CPLE", "DUK", "FPC", "FPL", "LDWP", "LGEE", "NEVP", "PACE", "PSCO", "SC", "SCEG",
             "SOCO", "SRP", "TVA"]
 MORE_REGIONS = ["CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX"]
@@ -337,9 +339,13 @@ def main(argv=None):
     ap.add_argument("--max-new-rows", type=int, help="session 34: fail before writing if more new rows than this")
     ap.add_argument("--out-dir")
     args = ap.parse_args(argv)
+    global NAME
+    NAME = MORE_NAME if args.more else "eia930_all_emissions"
+    if args.more and args.ba:
+        ap.error("--more and --ba: one or the other")
     if args.out_dir:
         ip.set_out_dir(args.out_dir)
-    variables = args.variables.split(",") if args.variables else list(COLUMNS.values())
+    variables = args.variables.split(",") if args.variables else list(GROUPS[0] if args.more else COLUMNS.values())
     unknown = sorted(set(variables) - set(COLUMNS.values()))
     if unknown:
         ap.error(f"unknown variables {unknown}")
@@ -398,9 +404,10 @@ def main(argv=None):
             log.close()
             return 0
         header = [
-            "Energy Research Warehouse (ERW): EIA-930 hourly CO2 emissions estimates, the seven ISO balancing authorities and the Lower 48 "
-            "(the daily run), and since session 11200 the 17 authorities and EIA's 13 regions of FILE_MORE (the weekly --more pull, "
-            "ba r_<region> for a region)",
+            "Energy Research Warehouse (ERW): EIA-930 hourly CO2 emissions estimates, the seven ISO balancing authorities and the Lower 48"
+            if not args.more else
+            "Energy Research Warehouse (ERW): EIA-930 hourly CO2 emissions estimates, generated and consumed, the 17 authorities and "
+            "EIA's 13 regions of FILE_MORE (ba r_<region> for a region)",
             "Shape: series (docs/datastandard.md v0), partition column ba. tCO2 = metric tons of CO2, as EIA states "
             "them. co2_emissions_generated: EIA's CO2 Emissions Generated (all sources in the BA); co2_emissions_consumed: "
             "EIA's CO2 Emissions Consumed (generated plus imported minus exported); since session 34 co2_emissions_coal, "

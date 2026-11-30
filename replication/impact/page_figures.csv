@@ -184,10 +184,10 @@ default,a,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 default,a,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 default,a,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 default,a,states:taxes:11:tx,19915038.036312,USD 19.9 million,50000
-default,a,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
-default,a,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
-default,a,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
-default,a,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
+default,a,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+default,a,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+default,a,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
+default,a,states:taxes:15:mt,2365843.9496221724,USD 2.4 million,50000
 default,a,states:taxes:16:nh,,not held,
 default,a,states:rank,38,38,0
 default,a,states:count,51,51,0
@@ -342,10 +342,10 @@ default,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 default,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 default,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 default,b,states:taxes:11:tx,19915038.036312,USD 19.9 million,50000
-default,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
-default,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
-default,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
-default,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
+default,b,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+default,b,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+default,b,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
+default,b,states:taxes:15:mt,2365843.9496221724,USD 2.4 million,50000
 default,b,states:taxes:16:nh,,not held,
 default,b,states:rank,38,38,0
 default,b,states:count,51,51,0
@@ -580,10 +580,10 @@ project_62437-land_based_wind,a,states:taxes:8:ne,31869914.571969487,USD 31.9 mi
 project_62437-land_based_wind,a,states:taxes:9:al,30819576.35943201,USD 30.8 million,50000
 project_62437-land_based_wind,a,states:taxes:10:sd,30426544.479291856,USD 30.4 million,50000
 project_62437-land_based_wind,a,states:taxes:11:mn,16385727.037361387,USD 16.4 million,50000
-project_62437-land_based_wind,a,states:taxes:12:ak,5328882.142732512,USD 5.3 million,50000
-project_62437-land_based_wind,a,states:taxes:13:de,4598743.292087673,USD 4.6 million,50000
-project_62437-land_based_wind,a,states:taxes:14:mt,2697062.1025692755,USD 2.7 million,50000
-project_62437-land_based_wind,a,states:taxes:15:ia,2093740.8706037386,USD 2.1 million,50000
+project_62437-land_based_wind,a,states:taxes:12:or,6148020.0512873,USD 6.1 million,50000
+project_62437-land_based_wind,a,states:taxes:13:ak,5328882.142732512,USD 5.3 million,50000
+project_62437-land_based_wind,a,states:taxes:14:de,4598743.292087673,USD 4.6 million,50000
+project_62437-land_based_wind,a,states:taxes:15:mt,2697062.1025692755,USD 2.7 million,50000
 project_62437-land_based_wind,a,states:taxes:16:nh,,not held,
 project_62437-land_based_wind,a,states:rank,4,4,0
 project_62437-land_based_wind,a,states:count,51,51,0
@@ -784,10 +784,10 @@ project_62437-land_based_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 mill
 project_62437-land_based_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 project_62437-land_based_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 project_62437-land_based_wind,b,states:taxes:11:mn,14373444.769615246,USD 14.4 million,50000
-project_62437-land_based_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
-project_62437-land_based_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
-project_62437-land_based_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
-project_62437-land_based_wind,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
+project_62437-land_based_wind,b,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+project_62437-land_based_wind,b,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+project_62437-land_based_wind,b,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
+project_62437-land_based_wind,b,states:taxes:15:mt,2365843.9496221724,USD 2.4 million,50000
 project_62437-land_based_wind,b,states:taxes:16:nh,,not held,
 project_62437-land_based_wind,b,states:rank,4,4,0
 project_62437-land_based_wind,b,states:count,51,51,0
@@ -1024,10 +1024,10 @@ project_64847-land_based_wind,a,states:taxes:8:ne,70449284.84330098,USD 70.4 mil
 project_64847-land_based_wind,a,states:taxes:9:al,68127484.58400762,USD 68.1 million,50000
 project_64847-land_based_wind,a,states:taxes:10:sd,67258677.27001357,USD 67.3 million,50000
 project_64847-land_based_wind,a,states:taxes:11:wy,49122253.13960024,USD 49.1 million,50000
-project_64847-land_based_wind,a,states:taxes:12:ak,11779634.210250817,USD 11.8 million,50000
-project_64847-land_based_wind,a,states:taxes:13:de,10165643.066720117,USD 10.2 million,50000
-project_64847-land_based_wind,a,states:taxes:14:mt,5961926.753047874,USD 6 million,50000
-project_64847-land_based_wind,a,states:taxes:15:ia,4628269.292913527,USD 4.6 million,50000
+project_64847-land_based_wind,a,states:taxes:12:or,13590360.113371931,USD 13.6 million,50000
+project_64847-land_based_wind,a,states:taxes:13:ak,11779634.210250817,USD 11.8 million,50000
+project_64847-land_based_wind,a,states:taxes:14:de,10165643.066720117,USD 10.2 million,50000
+project_64847-land_based_wind,a,states:taxes:15:mt,5961926.753047874,USD 6 million,50000
 project_64847-land_based_wind,a,states:taxes:16:nh,,not held,
 project_64847-land_based_wind,a,states:rank,50,50,0
 project_64847-land_based_wind,a,states:count,51,51,0
@@ -1230,10 +1230,10 @@ project_64847-land_based_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 mill
 project_64847-land_based_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 project_64847-land_based_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 project_64847-land_based_wind,b,states:taxes:11:wy,19492957.59507946,USD 19.5 million,50000
-project_64847-land_based_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
-project_64847-land_based_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
-project_64847-land_based_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
-project_64847-land_based_wind,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
+project_64847-land_based_wind,b,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+project_64847-land_based_wind,b,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+project_64847-land_based_wind,b,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
+project_64847-land_based_wind,b,states:taxes:15:mt,2365843.9496221724,USD 2.4 million,50000
 project_64847-land_based_wind,b,states:taxes:16:nh,,not held,
 project_64847-land_based_wind,b,states:rank,50,50,0
 project_64847-land_based_wind,b,states:count,51,51,0
@@ -1253,6 +1253,10 @@ project_64835-land_based_wind,a,c:output:total,120333015.34679641,USD 120.3 mill
 project_64835-land_based_wind,b,c:output:total,95502393.1323781,USD 95.5 million,50000
 project_64835-land_based_wind,a,o:output:total,10139203.74577548,USD 10.1 million,50000
 project_64835-land_based_wind,b,o:output:total,8046987.099821809,USD 8 million,50000
+project_64835-land_based_wind,a,y1:property,554705.6256,"USD 554,706",0.5
+project_64835-land_based_wind,b,y1:property,440242.56,"USD 440,243",0.5
+project_64835-land_based_wind,a,sum:property,13867640.640000008,USD 13.9 million,50000
+project_64835-land_based_wind,b,sum:property,11006063.999999998,USD 11 million,50000
 project_64835-land_based_wind,a,sum:sales,0,USD 0,0.5
 project_64835-land_based_wind,b,sum:sales,0,USD 0,0.5
 project_64835-land_based_wind,a,split:state,0,USD 0,0.5
@@ -1261,8 +1265,8 @@ project_64835-land_based_wind,a,split:local,0,USD 0,0.5
 project_64835-land_based_wind,b,split:local,0,USD 0,0.5
 project_64835-land_based_wind,a,sum:income,3530121.0586409178,USD 3.5 million,50000
 project_64835-land_based_wind,b,sum:income,2801683.379873744,USD 2.8 million,50000
-project_64835-land_based_wind,a,pv:taxes,2314134.6464567636,USD 2.3 million,50000
-project_64835-land_based_wind,b,pv:taxes,1836614.7987752089,USD 1.8 million,50000
+project_64835-land_based_wind,a,pv:taxes,8778442.793831626,USD 8.8 million,50000
+project_64835-land_based_wind,b,pv:taxes,6967018.090342561,USD 7 million,50000
 project_64835-land_based_wind,a,pv:earnings,81384123.73179972,USD 81.4 million,50000
 project_64835-land_based_wind,b,pv:earnings,64590574.39031725,USD 64.6 million,50000
 project_64835-land_based_wind,a,year:2027:jobs,655.4738758404388,655,0.5
@@ -1271,83 +1275,129 @@ project_64835-land_based_wind,a,year:2027:sales,0,USD 0,0.5
 project_64835-land_based_wind,a,year:2027:income,1252381.5941374958,USD 1.3 million,50000
 project_64835-land_based_wind,a,year:2028:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2028:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2028:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2028:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2028:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2029:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2029:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2029:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2029:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2029:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2030:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2030:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2030:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2030:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2030:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2031:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2031:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2031:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2031:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2031:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2032:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2032:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2032:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2032:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2032:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2033:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2033:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2033:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2033:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2033:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2034:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2034:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2034:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2034:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2034:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2035:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2035:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2035:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2035:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2035:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2036:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2036:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2036:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2036:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2036:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2037:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2037:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2037:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2037:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2037:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2038:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2038:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2038:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2038:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2038:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2039:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2039:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2039:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2039:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2039:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2040:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2040:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2040:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2040:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2040:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2041:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2041:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2041:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2041:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2041:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2042:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2042:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2042:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2042:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2042:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2043:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2043:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2043:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2043:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2043:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2044:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2044:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2044:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2044:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2044:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2045:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2045:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2045:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2045:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2045:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2046:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2046:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2046:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2046:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2046:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2047:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2047:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2047:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2047:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2047:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2048:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2048:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2048:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2048:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2048:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2049:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2049:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2049:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2049:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2049:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2050:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2050:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2050:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2050:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2050:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2051:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2051:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2051:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2051:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2051:income,91109.57858013686,"USD 91,110",0.5
 project_64835-land_based_wind,a,year:2052:jobs,46.239228000000004,46.2,0.05
 project_64835-land_based_wind,a,year:2052:earnings,3190744.9313299176,USD 3.2 million,50000
+project_64835-land_based_wind,a,year:2052:mwh,924509.376,"924,509",0.5
+project_64835-land_based_wind,a,year:2052:property,554705.6256,"USD 554,706",0.5
 project_64835-land_based_wind,a,year:2052:income,91109.57858013686,"USD 91,110",0.5
-project_64835-land_based_wind,a,cell:prop1,,not held (the county's special valuation is off and no other rule is held),
-project_64835-land_based_wind,b,cell:prop1,,not held (the county's special valuation is off and no other rule is held),
-project_64835-land_based_wind,a,cell:propl,,not held (the county's special valuation is off and no other rule is held),
-project_64835-land_based_wind,b,cell:propl,,not held (the county's special valuation is off and no other rule is held),
 project_64835-land_based_wind,a,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
 project_64835-land_based_wind,b,cell:sev,,"none (a wind, solar or geothermal plant burns no gas)",
 project_64835-land_based_wind,a,default:mw,200,200,0.5
@@ -1424,11 +1474,12 @@ project_64835-land_based_wind,a,states:taxes:7:la,35678417.117396474,USD 35.7 mi
 project_64835-land_based_wind,a,states:taxes:8:ne,35224642.42165049,USD 35.2 million,50000
 project_64835-land_based_wind,a,states:taxes:9:al,34063742.29200381,USD 34.1 million,50000
 project_64835-land_based_wind,a,states:taxes:10:sd,33629338.635006785,USD 33.6 million,50000
-project_64835-land_based_wind,a,states:taxes:11:ak,5889817.105125409,USD 5.9 million,50000
-project_64835-land_based_wind,a,states:taxes:12:de,5082821.533360058,USD 5.1 million,50000
-project_64835-land_based_wind,a,states:taxes:13:mt,2980963.376523937,USD 3 million,50000
-project_64835-land_based_wind,a,states:taxes:14:ia,2314134.6464567636,USD 2.3 million,50000
-project_64835-land_based_wind,a,states:taxes:15:nh,,not held,
+project_64835-land_based_wind,a,states:taxes:11:ia,8778442.793831626,USD 8.8 million,50000
+project_64835-land_based_wind,a,states:taxes:12:or,6795180.0566859655,USD 6.8 million,50000
+project_64835-land_based_wind,a,states:taxes:13:ak,5889817.105125409,USD 5.9 million,50000
+project_64835-land_based_wind,a,states:taxes:14:de,5082821.533360058,USD 5.1 million,50000
+project_64835-land_based_wind,a,states:taxes:15:mt,2980963.376523937,USD 3 million,50000
+project_64835-land_based_wind,a,states:taxes:16:nh,,not held,
 project_64835-land_based_wind,a,states:rank,33,33,0
 project_64835-land_based_wind,a,states:count,51,51,0
 project_64835-land_based_wind,b,year:2027:jobs,520.217361778126,520,0.5
@@ -1437,78 +1488,128 @@ project_64835-land_based_wind,b,year:2027:sales,0,USD 0,0.5
 project_64835-land_based_wind,b,year:2027:income,993953.6461408697,"USD 993,954",0.5
 project_64835-land_based_wind,b,year:2028:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2028:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2028:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2028:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2028:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2029:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2029:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2029:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2029:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2029:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2030:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2030:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2030:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2030:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2030:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2031:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2031:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2031:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2031:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2031:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2032:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2032:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2032:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2032:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2032:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2033:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2033:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2033:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2033:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2033:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2034:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2034:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2034:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2034:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2034:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2035:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2035:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2035:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2035:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2035:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2036:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2036:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2036:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2036:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2036:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2037:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2037:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2037:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2037:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2037:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2038:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2038:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2038:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2038:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2038:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2039:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2039:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2039:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2039:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2039:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2040:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2040:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2040:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2040:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2040:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2041:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2041:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2041:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2041:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2041:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2042:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2042:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2042:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2042:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2042:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2043:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2043:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2043:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2043:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2043:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2044:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2044:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2044:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2044:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2044:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2045:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2045:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2045:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2045:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2045:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2046:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2046:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2046:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2046:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2046:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2047:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2047:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2047:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2047:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2047:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2048:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2048:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2048:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2048:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2048:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2049:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2049:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2049:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2049:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2049:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2050:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2050:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2050:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2050:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2050:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2051:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2051:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2051:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2051:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2051:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,year:2052:jobs,36.6978,36.7,0.05
 project_64835-land_based_wind,b,year:2052:earnings,2532337.247087236,USD 2.5 million,50000
+project_64835-land_based_wind,b,year:2052:mwh,733737.6,"733,738",0.5
+project_64835-land_based_wind,b,year:2052:property,440242.56,"USD 440,243",0.5
 project_64835-land_based_wind,b,year:2052:income,72309.18934931497,"USD 72,309",0.5
 project_64835-land_based_wind,b,default:mw,200,200,0.5
 project_64835-land_based_wind,b,default:capex,1567.46,"1,567",0.5
@@ -1584,11 +1685,12 @@ project_64835-land_based_wind,b,states:taxes:7:la,28316204.061425775,USD 28.3 mi
 project_64835-land_based_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 project_64835-land_based_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 project_64835-land_based_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
-project_64835-land_based_wind,b,states:taxes:11:ak,4674458.019940801,USD 4.7 million,50000
-project_64835-land_based_wind,b,states:taxes:12:de,4033985.3439365546,USD 4 million,50000
-project_64835-land_based_wind,b,states:taxes:13:mt,2365843.9496221724,USD 2.4 million,50000
-project_64835-land_based_wind,b,states:taxes:14:ia,1836614.7987752089,USD 1.8 million,50000
-project_64835-land_based_wind,b,states:taxes:15:nh,,not held,
+project_64835-land_based_wind,b,states:taxes:11:ia,6967018.090342561,USD 7 million,50000
+project_64835-land_based_wind,b,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+project_64835-land_based_wind,b,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+project_64835-land_based_wind,b,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
+project_64835-land_based_wind,b,states:taxes:15:mt,2365843.9496221724,USD 2.4 million,50000
+project_64835-land_based_wind,b,states:taxes:16:nh,,not held,
 project_64835-land_based_wind,b,states:rank,33,33,0
 project_64835-land_based_wind,b,states:count,51,51,0
 project_68076-utility_pv,a,c:jobs:total,1971.4151092172438,"1,971",0.5
@@ -6273,10 +6375,10 @@ address_ia_ne_wind,b,states:taxes:7:la,28316204.061425775,USD 28.3 million,50000
 address_ia_ne_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 address_ia_ne_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 address_ia_ne_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
-address_ia_ne_wind,b,states:taxes:11:ak,4674458.019940801,USD 4.7 million,50000
-address_ia_ne_wind,b,states:taxes:12:de,4033985.3439365546,USD 4 million,50000
-address_ia_ne_wind,b,states:taxes:13:mt,2365843.9496221724,USD 2.4 million,50000
-address_ia_ne_wind,b,states:taxes:14:ia,1836614.7987752089,USD 1.8 million,50000
+address_ia_ne_wind,b,states:taxes:11:or,5393000.044988861,USD 5.4 million,50000
+address_ia_ne_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
+address_ia_ne_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
+address_ia_ne_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
 address_ia_ne_wind,b,states:taxes:15:nh,,not held,
 address_ia_ne_wind,b,states:rank,22,22,0
 address_ia_ne_wind,b,states:count,51,51,0
@@ -7516,10 +7618,10 @@ address_il_wv_wind,a,states:taxes:7:tn,79472735.43910569,USD 79.5 million,50000
 address_il_wv_wind,a,states:taxes:8:wv,57714891.90877596,USD 57.7 million,50000
 address_il_wv_wind,a,states:taxes:9:il,55071551.86000273,USD 55.1 million,50000
 address_il_wv_wind,a,states:taxes:10:sc,43978456.90836994,USD 44 million,50000
-address_il_wv_wind,a,states:taxes:11:or,5393000.044988861,USD 5.4 million,50000
-address_il_wv_wind,a,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
-address_il_wv_wind,a,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
-address_il_wv_wind,a,states:taxes:14:ia,1836614.7987752089,USD 1.8 million,50000
+address_il_wv_wind,a,states:taxes:11:ia,6967018.090342561,USD 7 million,50000
+address_il_wv_wind,a,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+address_il_wv_wind,a,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+address_il_wv_wind,a,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
 address_il_wv_wind,a,states:taxes:15:nh,,not held,
 address_il_wv_wind,a,states:rank,1,1,0
 address_il_wv_wind,a,states:count,51,51,0
@@ -7721,10 +7823,10 @@ address_il_wv_wind,b,states:taxes:8:ne,27956065.414008323,USD 28 million,50000
 address_il_wv_wind,b,states:taxes:9:al,27034716.104764927,USD 27 million,50000
 address_il_wv_wind,b,states:taxes:10:sd,26689951.29762443,USD 26.7 million,50000
 address_il_wv_wind,b,states:taxes:11:wv,24329527.738635875,USD 24.3 million,50000
-address_il_wv_wind,b,states:taxes:12:ak,4674458.019940801,USD 4.7 million,50000
-address_il_wv_wind,b,states:taxes:13:de,4033985.3439365546,USD 4 million,50000
-address_il_wv_wind,b,states:taxes:14:mt,2365843.9496221724,USD 2.4 million,50000
-address_il_wv_wind,b,states:taxes:15:ia,1836614.7987752089,USD 1.8 million,50000
+address_il_wv_wind,b,states:taxes:12:or,5393000.044988861,USD 5.4 million,50000
+address_il_wv_wind,b,states:taxes:13:ak,4674458.019940801,USD 4.7 million,50000
+address_il_wv_wind,b,states:taxes:14:de,4033985.3439365546,USD 4 million,50000
+address_il_wv_wind,b,states:taxes:15:mt,2365843.9496221724,USD 2.4 million,50000
 address_il_wv_wind,b,states:taxes:16:nh,,not held,
 address_il_wv_wind,b,states:rank,47,47,0
 address_il_wv_wind,b,states:count,51,51,0

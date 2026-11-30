@@ -267,6 +267,14 @@ def main(argv=None):
         hhd = hh.reindex(hh.index.union(days)).sort_index().ffill().reindex(days)
         by_day = dict(zip(days.strftime("%Y-%m-%d"), hhd.values))
         hh_hours = [None if pd.isna(by_day[d]) else round(float(by_day[d]), 3) for d in gd]
+        # session 11808: the carbon cost of the fuel by hour, as the snapshot carries it (session 298's ruling 1a), so the
+        # peaker at a hub of a grid that has one (CAISO) runs on the same rule as at the main hub, at any heat rate
+        carbon = {}
+        allow = mr.allowance(log) if iso in mr.CO2_GRIDS else None
+        if allow is not None:
+            c = allow.reindex(allow.index.union(days)).sort_index().ffill().reindex(days)
+            c_day = dict(zip(days.strftime("%Y-%m-%d"), c.values))
+            carbon = {"co2": [None if pd.isna(c_day[d]) else round(float(c_day[d]), 4) for d in gd], "co2_source": mr.CO2_SOURCE}
         month_index = {}
         for m in sorted(set(gm)):
             ix = np.flatnonzero(gm == m)
@@ -278,7 +286,7 @@ def main(argv=None):
             day_index = {d: [int(lo[d]), int(hi[d]) + 1] for d in lo.index}
         os.makedirs(os.path.join(out_dir, iso), exist_ok=True)
         with open(os.path.join(out_dir, iso, "_grid.json"), "w", encoding="utf-8", newline="\n") as f:
-            json.dump({"iso": iso, "tz": tz, "start": first.strftime("%Y-%m-%dT%H:%M:%SZ"), "hours": len(grid), "months": month_index, "hh": hh_hours}, f, separators=(",", ":"), allow_nan=False)
+            json.dump({"iso": iso, "tz": tz, "start": first.strftime("%Y-%m-%dT%H:%M:%SZ"), "hours": len(grid), "months": month_index, "hh": hh_hours, **carbon}, f, separators=(",", ":"), allow_nan=False)
         hubs, names = {}, set()
         for node, s in solved.items():
             name = slug(node)

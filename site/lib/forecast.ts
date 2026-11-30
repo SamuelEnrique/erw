@@ -74,6 +74,9 @@ export type PropertyRule = {
   usd_per_mw_year?: number; usd_per_mwh?: number; min_mw?: number;
   tiers?: { min_mw_exclusive?: number; min_mw_ac_exclusive?: number; max_mw?: number; usd_per_mwh: number }[];
   schedule_pct?: number[]; then_pct?: number; requires?: string;
+  /** the id of the optional rule of the same technology that this one gives way to when the local option is on (Iowa's
+   *  generation tax excepts wind under 427B.26: decided by chain 795 on 29 November 2026, the statute read on 30 November) */
+  gives_way_to?: string;
   /** valuation (session 4291): a statewide levy, USD per 1,000 of taxable value, published by the state (the default of the
    *  levy input; the reader's county may differ), and the words of its source for the tip */
   default_levy?: number; levy_words?: string;
@@ -250,6 +253,9 @@ export function propertyTax(P: Params, x: Inputs, i: number): { tax: number | nu
     let tax = 0, value: number | null = null, used: string[] = [];
     for (const r of rules) {
       if (r.min_mw !== undefined && x.mw < r.min_mw) continue;
+      // Iowa's generation tax excepts wind under the county's ordinance (the option on); `rules` holds this technology's
+      // rules only, so a plant the optional rule does not reach keeps the tax whatever the switch says
+      if (r.gives_way_to !== undefined && x.iaval && rules.some((q) => q.id === r.gives_way_to)) continue;
       if (r.kind === "capacity") { tax += x.mw * (r.usd_per_mw_year ?? 0); used.push(r.id); }
       else if (r.kind === "production") {
         // a scenario with no capacity factor (geothermal) has no production tax: the Python and Stata files do the same

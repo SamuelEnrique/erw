@@ -4,9 +4,9 @@ What every public table of the Energy Research Warehouse holds: what a row is, a
 
 ## The counts
 
-- Public tables with a metadata file: 598; documented in full (what a row is, and every column's label and unit): 598.
-- Columns: 10706; documented: 10706 (a shared column is documented once, below).
-- Variables of the series tables (values of `variable`): 6993; labelled: 6960.
+- Public tables with a metadata file: 599; documented in full (what a row is, and every column's label and unit): 599.
+- Columns: 10720; documented: 10720 (a shared column is documented once, below).
+- Variables of the series tables (values of `variable`): 6995; labelled: 6962.
 - Entries that read "not documented by the source": 1.
 - Column names that two or more tables label differently (names that may mean two things): 313.
 
@@ -32,7 +32,7 @@ What every public table of the Energy Research Warehouse holds: what a row is, a
 | [eia860m](eia860m.md) | 4 | 4 |
 | [eia861](eia861.md) | 13 | 13 |
 | [eia923](eia923.md) | 3 | 3 |
-| [eia930](eia930.md) | 38 | 38 |
+| [eia930](eia930.md) | 39 | 39 |
 | [energy](energy.md) | 8 | 8 |
 | [epa](epa.md) | 8 | 8 |
 | [ercot](ercot.md) | 38 | 38 |

@@ -60,7 +60,7 @@ class TheTable(unittest.TestCase):
 
     def test_six_isos_and_entities_led_by_the_grid(self):
         self.assertEqual(sorted(self.d.x_iso.unique()), ["CAISO", "ERCOT", "ISO-NE", "MISO", "NYISO", "SPP"])
-        self.assertTrue(self.d.entity.str.match(r"^(ercot|caiso|nyiso|miso|spp|isone):queue_\d{4}$").all())
+        self.assertTrue(self.d.entity.str.match(r"^(ercot|caiso|nyiso|miso|spp|isone):(tech_[a-z]+:)?queue_\d{4}$").all())
 
     def test_the_parts_add_up(self):
         w = self.d.pivot_table(index="entity", columns="variable", values="value", aggfunc="first").fillna(0)
