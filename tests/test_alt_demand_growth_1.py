@@ -1,8 +1,8 @@
-"""Ruling alternative 1 of /explore/demand-growth (session 7709, 17 November 2026, branch wip/alt-demand-growth-1; not a
-default on main).
+"""/explore/demand-growth: California's growth without the batteries' charging, beside the table's own (built as an
+alternative by session 7709, 17 November 2026; decided by chain 795 on 29 November 2026, ranked entry 101).
 
 Energy Research Warehouse (ERW). The question (docs/reviews/ruling-impact-demand-growth-2026-11-17.md, line 1):
-California's growth counts the batteries' charging; add a second row, demand less the charging? On this branch the CAISO
+California's growth counts the batteries' charging; add a second figure, demand less the charging? The CAISO
 view adds a section with both rows for the windows CAISO's own data holds (site/lib/explore/demandgrowth.ts
 chargingWindow and chargingWindows, the method note's rule; site/app/explore/demand-growth/Charging.tsx). Pinned with
 the page's own library and component on replication/demand_growth/california_rows.csv (public rows copied unchanged
@@ -16,6 +16,7 @@ to +2.05 (charging 2,114 MW), as the impact file has them; the page's own second
 
 import json
 import os
+import shutil
 import subprocess
 import unittest
 
@@ -23,6 +24,23 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 
 
+class TheWords(unittest.TestCase):
+    def test_retail_sales_agree_with_the_first_window_and_not_the_second(self):
+        with open(os.path.join(SITE, "app", "explore", "demand-growth", "Charging.tsx"), encoding="utf-8") as f:
+            c = f.read()
+        with open(os.path.join(ROOT, "docs", "methods", "demand_growth.md"), encoding="utf-8") as f:
+            note = f.read()
+        self.assertIn("retail sales agree with the first window and not with the second", c)
+        self.assertIn("they fell 2.28 percent on the same months of {BASE}, as demand less the charging fell (-3.60 percent)", c)
+        self.assertIn("they fell 2.90 percent, while demand less the charging rose 2.05 percent", c)
+        self.assertIn("| June to December 2025 | +2.81 percent (26,383 to 27,124 MW) | 1,690 | -3.60 percent | -3.25 percent | -2.28 percent |", note)
+        self.assertIn("| January to August 2026 | +10.75 percent (24,282 to 26,893 MW) | 2,114 | +2.05 percent | +2.13 percent | -2.90 percent |", note)
+        self.assertIn("Retail sales agree with the first window and not with the second", note)
+        for old in ("ruling alternative", "wip/alt-demand-growth", "Default on the site"):
+            self.assertNotIn(old, c)
+
+
+@unittest.skipUnless(shutil.which("node") and os.path.isdir(os.path.join(SITE, "node_modules")), "node or site/node_modules is not on this copy")
 class TheSecondRow(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

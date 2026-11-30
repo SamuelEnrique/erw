@@ -1,6 +1,6 @@
-// Energy Research Warehouse (ERW) site, ruling alternatives of /explore/demand-growth (session 7709, 17 November 2026;
-// wip/alt-demand-growth-* branches, not a default on main). The page's own library and component run on public rows, so
-// that the figures under the other choice are pinned with the site's code. On wip/alt-demand-growth-1: California's
+// Energy Research Warehouse (ERW) site, /explore/demand-growth (session 7709, 17 November 2026; decided by chain 795 on
+// 29 November 2026, ranked entry 101). The page's own library and component run on public rows, so that the figures are
+// pinned with the site's code: California's
 // growth with and without the batteries' charging, on replication/demand_growth/california_rows.csv (rows copied
 // unchanged from eia930_demand_growth and shoulder_hours_monthly), for the impact file's two windows and for the windows
 // the page chooses; and the section drawn.

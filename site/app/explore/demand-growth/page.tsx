@@ -16,7 +16,7 @@ import {
 import { sourceOf } from "@/lib/explore/source";
 import { HOURLY, attempt, rest } from "@/lib/supabase";
 import { DemandGrowthDecisions } from "@/app/explore/demand-growth/Decisions";
-import { CaliforniaCharging } from "@/app/explore/demand-growth/Charging";   // ruling alternative 1 (wip/alt-demand-growth-1)
+import { CaliforniaCharging } from "@/app/explore/demand-growth/Charging";
 
 // Session 404: the demand growth explorer (platform tool 5, the second signature explorer), in review. Growth since
 // 2019 by grid and by window of the year, from eia930_demand_growth as it stands in the live set: for any of the seven
@@ -24,7 +24,8 @@ import { CaliforniaCharging } from "@/app/explore/demand-growth/Charging";   // 
 // month or one local hour of the day. The ERW's documents name no "thesis chart" for demand growth; the first chart is
 // the table's own headline figure, growth since 2019, for every grid, in the window chosen. The filters are a GET form,
 // so every figure is drawn on the server from one row of the table and carries that row's check key
-// (scripts/check-values.mjs reads it again). Nothing is computed here. The same table is drawn on /demand (as metered),
+// (scripts/check-values.mjs reads it again). Nothing is computed here but California's growth without the
+// batteries' charging (chain 795, ./Charging.tsx). The same table is drawn on /demand (as metered),
 // with its month-and-hour map and its ranking; that page is left as it is.
 // Session 2201 (chain 086): every figure carries its source in its hover (Num's `source`, the words of
 // lib/explore/source.ts read from the figure's own key: the table, the grid, the variable, the year and EIA-930), each
@@ -99,8 +100,8 @@ export default async function DemandGrowthExplorer({ searchParams }: { searchPar
 
   const rows = read.data;
   const e = entityOf(grid.ba);
-  // ruling alternative 1 (wip/alt-demand-growth-1, not a default on main): on the CAISO view, the months of EIA's demand
-  // and CAISO's own batteries by hour, for a second row without the charging
+  // decided by chain 795 (ranked entry 101): on the CAISO view, the months of EIA's demand and
+  // CAISO's own batteries by hour, for growth without the charging beside it (./Charging.tsx)
   const [readMonths, readOwn] = grid.ba === "CISO" ? await Promise.all([
     attempt(() => rest<Row>("series", { select: SELECT, table_name: `eq.${TABLE}`, entity: `eq.${e}`, variable: `in.(${MONTH_VARIABLES.join(",")})`, order: "variable,ts_utc" }, HOURLY)),
     attempt(() => rest<Row>("series", { select: SELECT, table_name: `eq.${SHOULDER_TABLE}`, entity: `eq.${OWN_ENTITY}`, variable: `in.(${CHARGING_VARIABLES.join(",")})`, order: "variable,ts_utc" }, HOURLY)),

@@ -1,6 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 404: the demand growth explorer's own parts (/explore/demand-growth;
 // the frame is components/explore/Explore.tsx). It reads eia930_demand_growth (docs/methods/demand_growth.md) as it
-// stands in the live set and computes nothing: every figure it shows is one row of the table, with that row's check key.
+// stands in the live set and computes nothing: every figure it shows is one row of the table, with that row's check key
+// (but California's growth without the batteries' charging, chargingWindows below: chain 795).
 // No read here, so the tests can run it in Node.
 import { SLUGS } from "@/lib/demandgrowth";
 
@@ -83,8 +84,8 @@ export function ytdThrough(header: string[]): { month: number; year: number } | 
 }
 export const monthName = (m: number) => MONTH_NAMES[m - 1];
 
-// Ruling alternative 1 (session 7709, branch wip/alt-demand-growth-1; not a default on main): California's growth with
-// and without the batteries' charging, a second row beside the table's own. The rule is the method note's
+// Decided by chain 795 (ranked entry 101; built by session 7709): California's growth with and
+// without the batteries' charging, beside the table's own figure. The rule is the method note's
 // (docs/methods/demand_growth.md, "California: the batteries' charging inside EIA's demand"; replication/demand_growth/
 // california_charging.py): a month's charging is, on that month's average day by CAISO's own data (shoulder_hours_monthly,
 // iso:caiso_own, avg_battery_mw_hHH), the sum of the hours below zero, sign turned, over 24; a window is the mean of its
