@@ -258,12 +258,17 @@ const LINES: Line[] = [
   { key: "saleslo", label: "Sales and use tax, at the average local rate", tip: "The rest of the sales and use tax: at the state's population-weighted average local rate, a statewide average and no county's own rate; the project's locality may charge another. Source: Tax Foundation, State and Local Sales Tax Rates, Midyear 2026.", figure: "split:local", fmt: usd,
     why: (r) => (r.sales.held ? null : r.sales.note) },
   { key: "income", label: "State income tax over the life", tip: "Each job taxed as one single filer on the average earnings, by the state's 2026 brackets, every year of the build and the operation.", figure: "sum:income", fmt: usd },
-  { key: "sev", label: "Severance, each year", tip: "On the gas a gas plant burns that is produced in the state, by /severance's rules (Texas, Louisiana, New Mexico).", figure: "y1:severance", fmt: usd,
+  { key: "sev", label: "Severance, each year", tip: "On the gas a gas plant burns that is produced in the state, by /severance's rules (Texas, Louisiana, New Mexico). New Mexico's ad valorem production tax is by district and no district is given here: it is counted at the statewide average the Legislative Finance Committee prints, 0.88 percent of value (Severance Taxes and the Permanent Fund, 6 October 2022, page 3); on /severance the district is the reader's to pick.", figure: "y1:severance", fmt: usd,
     why: (r) => (r.severance.held ? null : r.severance.note) },
   { key: "pvtax", label: "Taxes, present value", tip: "Property, sales, income and severance taxes, each year discounted to the first construction year at the scenario's real rate. A tax not held adds nothing; where nothing but zeros is left, the cell reads not held.", figure: "pv:taxes", fmt: usd,
     why: (r) => (r.pv.taxes === null ? "not held: every tax of this case is either not held or a true zero, so no sum is given" : null) },
   { key: "pvearn", label: "Earnings, present value", tip: "Every year's earnings discounted the same way.", figure: "pv:earnings", fmt: usd },
 ];
+
+/** The income tax row's words for a state whose figure is not the table's (Arizona's standard deduction), each state once */
+function incomeWords(states: string[], P: Params): string {
+  return [...new Set(states)].map((s) => P.income.states[s]?.tip).filter(Boolean).map((t) => ` ${t}`).join("");
+}
 
 function scenarioWords(x: Inputs): string {
   return `${TECHS.find((t) => t.key === x.tech)?.label}, ${stateName(x.state)}, ${plain(x.mw, 1)} MW`;
@@ -381,7 +386,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                 <th scope="row" className="col-span-2 px-3 pb-0 pt-1.5 font-normal sm:table-cell sm:pb-1.5">{l.label}<Tip id={`l-${l.key}`} label={l.label}>{
                   !anyDc ? (l.tipFor ? `${l.tip} ${l.tipFor(x, P)}` : l.tip)
                     : `${l.tip}${l.key === "prop1" ? ` ${views.map((p) => dcPropTip(p) ?? (l.tipFor ? l.tipFor({ a: x[p], b: x[p] }, P).split(" B: ")[0].replace(/^A: /, `${p.toUpperCase()}: `) : "")).join(" ")}` : ""}${DC_TIP[l.key] ? ` ${DC_TIP[l.key]}` : ""}${l.key === "pvtax" ? views.map((p) => { const s = sc[p]; if (!s.dc || !s.r.ok) return ""; const left = dcLeftOut(s.r, s.x as DcInputs); return left.length ? ` ${p.toUpperCase()} leaves out ${left.map((l) => l.words).join(" and ")} (not held in this run).` : ""; }).join("") : ""}`
-                }</Tip></th>
+                }{l.key === "income" ? incomeWords(views.map((p) => sc[p].x.state), P) : ""}</Tip></th>
                 {views.map((p) => {
                   const res = r[p];
                   const cls = "px-3 py-1.5 text-right sm:table-cell";

@@ -33,6 +33,18 @@
   "read": "2026-11-13, chain 239 session 4202 (runs/w4/probe.csv request 43)",
   "words": "Heat Content of Natural Gas Consumed (Btu per Cubic Foot), U.S., Electric Power, 2024: 1,034"
  },
+ "district_production_tax": {
+  "nm": {
+   "rate_pct": 0.88,
+   "name": "Oil and Gas Ad Valorem Production Tax, the statewide average",
+   "source": "New Mexico Legislative Finance Committee, \"Severance Taxes and the Permanent Fund\", presentation of 6 October 2022, page 3 (the table of taxes on natural gas over USD 1.35 per Mcf)",
+   "url": "https://www.nmlegis.gov/handouts/RSTP%20100622%20Item%205%20LFC%20Severance%20Taxes%20and%20the%20Permanent%20Fund.pdf",
+   "words": "emergency school 4.00 percent, severance 3.75, conservation 0.19, production ad valorem 0.88, production equipment ad valorem 0.15, total 8.97 percent (the table's rates as read)",
+   "also": "The Taxation and Revenue Department's analysis of House Bill 548 (26 February 2025, https://www.nmlegis.gov/sessions/25%20Regular/AgencyAnalysis/HB0548_333.pdf, pages 2 and 3) gives the same 8.97 percent and says under its table that the ad valorem rates shown \"are statewide averages\".",
+   "read": "2026-11-19 (docs/reviews/rulings-ranked-2026-11-17.md, entry 51)",
+   "decided": "chain 795, 29 November 2026; not counted until then"
+  }
+ },
  "written_at": "2026-11-13T10:45:00Z",
  "written_by": "warehouse/forecast/params.py"
 }

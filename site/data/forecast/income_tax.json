@@ -67,11 +67,19 @@
      "rate": 0.025
     }
    ],
-   "standard_deduction_single": 8350.0,
+   "standard_deduction_single": 15750.0,
    "standard_deduction_text": "$8,350",
    "personal_exemption_single": null,
    "personal_credit_single": null,
-   "personal_exemption_text": "n.a."
+   "personal_exemption_text": "n.a.",
+   "official": {
+    "source": "Arizona Revised Statutes 43-1041, Optional standard deduction, subsection A.1",
+    "url": "https://www.azleg.gov/ars/43/01041.htm",
+    "read": "2026-11-28, session 11200 (docs/reviews/answers-c760-2026-11-28/ars_43_1041.htm)",
+    "quote": "In the case of a single person or a married person filing separately, the standard deduction is $15,750, subject to subsection H of this section.",
+    "note": "Before subsection H's yearly adjustment for inflation: the 2026 amount is the Department of Revenue's, whose site refuses this reader. Decided by chain 795 on 29 November 2026 (data request 71); Tax Foundation's table prints 8,350, below the statute's own base."
+   },
+   "tip": "Arizona's standard deduction is the statute's USD 15,750 for a single filer (Arizona Revised Statutes 43-1041, read 28 November 2026), before its yearly adjustment for inflation (the 2026 amount was not read), so the tax shown is an upper reading."
   },
   "ca": {
    "name": "California",
@@ -1232,5 +1240,5 @@
  },
  "written_at": "2026-11-13T10:37:36Z",
  "written_by": "warehouse/forecast/params.py",
- "official_note": "Session 4299: where a state changed its 2026 income tax after Tax Foundation's February table, the state's own figures replace the table's (each state's `official` field names the revenue department's page): Georgia, Utah, South Carolina, West Virginia."
+ "official_note": "Session 4299: where a state changed its 2026 income tax after Tax Foundation's February table, the state's own figures replace the table's (each state's `official` field names the revenue department's page): Georgia, Utah, South Carolina, West Virginia. Chain 795 (29 November 2026): Arizona's standard deduction is the statute's, before its yearly adjustment."
 }

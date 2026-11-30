@@ -1,6 +1,6 @@
 {
  "version": "2026-11-13",
- "note": "The forecast tool's property tax rules for a generating project, each read from the state's own statute page on 13 November 2026 by chain 239 (lab-desktop window 4), with the statute's words quoted. A state not here has no rule held: the tool shows no property tax figure there unless the reader types one. Land under a project is not modeled anywhere (docs/methods/forecast.md, section 4). Request numbers are the rows of runs/w4/probe.csv on lab-desktop (the request log of chain 239). Session 10822 (chain 740): coal added to the rules whose words reach every generating plant, and to the general notes. Session 10822: biopower added to the same rules as coal, and to North Dakota's taxes on sources other than coal or wind. Session 10822: the CSP trough added to the same rules as biopower.",
+ "note": "The forecast tool's property tax rules for a generating project, each read from the state's own statute page on 13 November 2026 by chain 239 (lab-desktop window 4), with the statute's words quoted. A state not here has no rule held: the tool shows no property tax figure there unless the reader types one. Land under a project is not modeled anywhere (docs/methods/forecast.md, section 4). Request numbers are the rows of runs/w4/probe.csv on lab-desktop (the request log of chain 239). Session 10822 (chain 740): coal added to the rules whose words reach every generating plant, and to the general notes. Session 10822: biopower added to the same rules as coal, and to North Dakota's taxes on sources other than coal or wind. Session 10822: the CSP trough added to the same rules as biopower. Chain 795 (decided on 29 November 2026; the changed-since audit of 28 November, /impact finding 1): coal and biopower added to the seven rules first read for a gas plant whose words reach every generating plant (California's ca_prop13, Washington's wa_gas_property, West Virginia's wv_property and wv_bo_other, Tennessee's tn_utility, New Mexico's nm_thermal, Texas's tx_property); the CSP trough is not added, its place in those words being an inference.",
  "sources": {
   "mn_272_029": {
    "title": "Minnesota Statutes 2026, section 272.029, Wind energy production tax",
@@ -1337,12 +1337,14 @@
      "id": "wv_bo_other",
      "technologies": [
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower"
      ],
      "kind": "capacity",
      "usd_per_mw_year": 9112,
      "cite": "wv_tax_expenditure_2024",
-     "tip": "West Virginia: business and occupation tax on generating capacity, USD 22.78 per kW of taxable capacity, a new unit's 40 percent of its capability: USD 9,112 per MW a year (Code 11-13-2o, rates of 1 January 2023); the credit of up to half for ten years (11-13D-3a) is not modeled.",
+     "tip": "West Virginia: business and occupation tax on generating capacity, USD 22.78 per kW of taxable capacity, a new unit's 40 percent of its capability: USD 9,112 per MW a year (Code 11-13-2o, rates of 1 January 2023); the credit of up to half for ten years (11-13D-3a) is not modeled. Coal and biomass units are held the same way: the rule's words, as the Tax Department's study quotes them, name no fuel. With this tax in them, the two property tax rows hold property and generating-capacity taxes.",
      "quote": "the generating unit's taxable generating capacity shall equal forty percent of the official capability of the unit"
     },
     {
@@ -1367,7 +1369,9 @@
      "technologies": [
       "utility_pv",
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower"
      ],
      "kind": "valuation",
      "assessment_ratio": 0.6,
@@ -1406,7 +1410,7 @@
      ],
      "then_pct": 20,
      "cite": "wv_tax_expenditure_2024",
-     "tip": "West Virginia: the Tax Commissioner values public utility and industrial property; assessed at 60 percent (the Tax Department's Tax Expenditure Study, January 2024). The Tax Division's 2026 tables for county assessors put electric power generation (NAICS 2211) on percent good table 9, a 30-year life: 98 percent at age 1 to 20 percent from age 32, every column's last figure (letter of 11 June 2026); the trend table's factors are not applied (constant dollars). A utility's own plant is valued instead as a unit, the income approach first, with no table (Rule 110CSR1M, 2026), and whether a merchant plant is assessed centrally was not found: neither is modeled.",
+     "tip": "West Virginia: the Tax Commissioner values public utility and industrial property; assessed at 60 percent (the Tax Department's Tax Expenditure Study, January 2024). The Tax Division's 2026 tables for county assessors put electric power generation (NAICS 2211) on percent good table 9, a 30-year life: 98 percent at age 1 to 20 percent from age 32, every column's last figure (letter of 11 June 2026); the trend table's factors are not applied (constant dollars). The tables are the Tax Division's, not a statute's, and 2211 names no fuel, so coal and biomass plants are held the same way. A utility's own plant is valued instead as a unit, the income approach first, with no table (Rule 110CSR1M, 2026), and whether a merchant plant is assessed centrally was not found: neither is modeled.",
      "quote": "The State Tax Commissioner is required to determine the market value of all industrial and natural resource properties in the State. [...] an assumed equalization rate of 60 percent",
      "default_levy": 19.2,
      "levy_words": "West Virginia: statewide, the average rate for all property was USD 1.92 per 100 of assessed value in tax year 2022 (Tax Department, Tax Expenditure Study, January 2024): USD 19.20 per 1,000. Type your county's.",
@@ -1535,7 +1539,9 @@
      "technologies": [
       "utility_pv",
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower"
      ],
      "kind": "valuation",
      "assessment_ratio": 1.0,
@@ -1547,7 +1553,7 @@
       100
      ],
      "then_pct": 100,
-     "tip": "California: property is taxed at 1 percent of its base year value plus voter-approved debt rates (Constitution article XIII A, as Board of Equalization Publication 306 states it); the value is held at the capital cost in constant dollars (the base year value rises at most 2 percent a year). Fixtures are enrolled at the lower of that value and market value (Assessors' Handbook 504), but no Board document assigns a service life to solar, gas or geothermal generating equipment (Handbook 581's Table 4 is by life, not by equipment), so no fall in market value is held: an upper bound. The solar new construction exclusion (Revenue and Taxation Code 73) is inoperative from 1 January 2027 (SB 710, Letter to Assessors 2026/034). A plant the Board assesses (50 MW or more of an electrical corporation, Rule 905) is valued yearly at market and is not modeled.",
+     "tip": "California: property is taxed at 1 percent of its base year value plus voter-approved debt rates (Constitution article XIII A, as Board of Equalization Publication 306 states it); the value is held at the capital cost in constant dollars (the base year value rises at most 2 percent a year). Fixtures are enrolled at the lower of that value and market value (Assessors' Handbook 504), but no Board document assigns a service life to solar, gas or geothermal generating equipment (Handbook 581's Table 4 is by life, not by equipment), so no fall in market value is held: an upper bound. The solar new construction exclusion (Revenue and Taxation Code 73) is inoperative from 1 January 2027 (SB 710, Letter to Assessors 2026/034). Coal and biomass plants are held the same way: the words are the Constitution's, as the Board's publication states them, and reach every property; no life for their equipment was looked up. A plant the Board assesses (50 MW or more of an electrical corporation, Rule 905) is valued yearly at market and is not modeled.",
      "not_modeled": "A plant of 50 MW or more owned or used by an electrical corporation or another state assessee is assessed by the Board each year at market value, outside article XIII A (Rule 905; State Assessment Manual, chapter 2); personal property is assessed yearly; neither is modeled. The solar exclusion applies only to systems qualifying before 1 January 2027."
     }
    ]
@@ -1601,7 +1607,9 @@
     {
      "id": "wa_gas_property",
      "technologies": [
-      "natural_gas"
+      "natural_gas",
+      "coal",
+      "biopower"
      ],
      "kind": "valuation",
      "assessment_ratio": 1.0,
@@ -1647,7 +1655,7 @@
      "then_pct": 15,
      "cite2": "wa_valuation_2026_gas",
      "quote2": "Use Trend I from Combined Table unless Trend II, Trend III, Supplemental A, or Supplemental B indicated. [...] Power & Generation M&E [...] Steam & Gas fired (fixed equipment) 7.5 [...] 0.075 21 0.925 0.882 0.847 [...] 0.166 0.153 0.15",
-     "tip": "Washington: a gas plant pays ordinary property tax at local levy rates; the Department of Revenue values intercounty electric companies, counties the rest (chapter 84.12 RCW, as the Department states it). Its value falls by the Department's 2026 guidelines for 'Steam & Gas fired (fixed equipment)', Trend I column 7.5, a 21-year life: 0.925 at age 1 to 0.153 at age 33, then the 15 percent minimum. The factors include a price trend (1.000 at age 1 to 1.547 at age 15), applied here to constant dollars as column RG is. The public utility tax on gross income (3.8734 percent, chapter 82.16 RCW) needs a sale price and is not held."
+     "tip": "Washington: a gas, coal or biomass plant pays ordinary property tax at local levy rates; the Department of Revenue values intercounty electric companies, counties the rest (chapter 84.12 RCW, as the Department states it). Its value falls by the Department of Revenue's 2026 guidelines (the Department's words, not a statute's) for 'Steam & Gas fired (fixed equipment)', Trend I column 7.5, a 21-year life, whose words reach any plant that raises steam by fire: 0.925 at age 1 to 0.153 at age 33, then the 15 percent minimum. The factors include a price trend (1.000 at age 1 to 1.547 at age 15), applied here to constant dollars as column RG is. The public utility tax on gross income (3.8734 percent, chapter 82.16 RCW) needs a sale price and is not held."
     },
     {
      "id": "wa_geothermal_property",
@@ -1661,10 +1669,45 @@
      "default_levy": 8.96,
      "levy_words": "Washington: the statewide average levy was USD 8.96 per 1,000 of assessed value for taxes due in 2025 (Department of Revenue). Type your district's.",
      "schedule_pct": [
-      100
+      92.5,
+      88.2,
+      84.7,
+      83.8,
+      85.9,
+      83.6,
+      78.7,
+      74.8,
+      70.8,
+      66.3,
+      61.3,
+      57.4,
+      53.7,
+      50.6,
+      48.0,
+      45.2,
+      42.1,
+      40.2,
+      38.4,
+      37.0,
+      35.7,
+      34.6,
+      32.6,
+      30.5,
+      28.4,
+      26.5,
+      24.5,
+      22.7,
+      21.0,
+      19.4,
+      17.9,
+      16.6,
+      15.3
      ],
-     "then_pct": 100,
-     "tip": "Washington: a geothermal plant pays ordinary property tax at local levy rates (chapter 84.12 RCW, as the Department of Revenue states it). The Department's 2026 guidelines name no geothermal equipment (their index sends unlisted assets to a flow chart printed as an image); the nearest listed class, steam and gas fired plant (column 7.5), is not the Department's assignment. The value is held at the capital cost, without depreciation: an upper bound. The public utility tax on gross income (3.8734 percent, chapter 82.16 RCW) needs a sale price and is not held."
+     "then_pct": 15,
+     "tip": "Washington: a geothermal plant pays ordinary property tax at local levy rates (chapter 84.12 RCW, as the Department of Revenue states it). The Department's 2026 guidelines (the Department's words, not a statute's) name no geothermal equipment. The column is read through their Decision Flow Chart: an asset the index does not list takes the trend of its industry or of a similar industry that uses the same equipment, and the one fixed plant the index lists for generating by steam is 'Steam & Gas fired (fixed equipment)', Trend I column 7.5: 0.925 at age 1 to the 15 percent minimum, below which no asset in use falls. That a geothermal plant uses the same equipment is a reading, not the Department's words; no class is carried at full cost. The factors include a price trend, applied here to constant dollars. The public utility tax on gross income (3.8734 percent, chapter 82.16 RCW) needs a sale price and is not held.",
+     "cite2": "wa_valuation_2026_gas",
+     "quote2": "Use Trend I from Combined Table unless Trend II, Trend III, Supplemental A, or Supplemental B indicated. [...] Power & Generation M&E [...] Steam & Gas fired (fixed equipment) 7.5 [...] 0.075 21 0.925 0.882 0.847 [...] 0.166 0.153 0.15",
+     "decided": "chain 795, 29 November 2026 (entry 17 of docs/reviews/rulings-ranked-2026-11-17.md; the flow chart, a picture in the Word file, was read on 19 November 2026); at the capital cost until then"
     }
    ]
   },
@@ -1751,7 +1794,9 @@
      "id": "tn_utility",
      "technologies": [
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower"
      ],
      "kind": "valuation",
      "assessment_ratio": 0.55,
@@ -1761,7 +1806,7 @@
       100
      ],
      "then_pct": 100,
-     "tip": "Tennessee: power companies are assessed by the Comptroller as public utilities, at 55 percent of value (the Comptroller's FAQ and assessment glossary). The Comptroller's Office of State Assessed Properties sets the value from each company's reported gross and net investment and appraisals, and publishes no depreciation or valuation table for a gas plant; geothermal's ceiling is a capacity factor the State Board of Equalization sets (67-5-601(e), as Attorney General Opinion 13-28 quotes it), not found. The value is held at the capital cost, without depreciation: an upper bound."
+     "tip": "Tennessee: power companies are assessed by the Comptroller as public utilities, at 55 percent of value (the Comptroller's FAQ and assessment glossary, whose words are \"Power companies, including hydroelectric, steam, and atomic power\", so a coal or biomass steam plant too). The Comptroller's Office of State Assessed Properties sets the value from each company's reported gross and net investment and appraisals, and publishes no depreciation or valuation table for a gas, coal or biomass plant; geothermal's ceiling is a capacity factor the State Board of Equalization sets (67-5-601(e), as Attorney General Opinion 13-28 quotes it), not found. The value is held at the capital cost, without depreciation: an upper bound."
     }
    ]
   },
@@ -1849,7 +1894,9 @@
      "id": "nm_thermal",
      "technologies": [
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower"
      ],
      "kind": "valuation",
      "assessment_ratio": 0.3333,
@@ -1888,7 +1935,7 @@
      "then_pct": 20,
      "cite2": "nm_trd_electric_2021",
      "quote2": "UNREGULATED ELECTRIC 2021 Percent Good Tables [...] Assets in this industry are subject to 20% floor. [...] ASSET CLASS 00.3 Land Improvements, ASSET CLASS 49.15 Solar Panels: Table 20; ASSET CLASS 49.15 Wind Turbines: Table 25; ASSET CLASS 49.13 Geothermal Energy: Table 28 [...] 2020 98.0% 98.4% 98.6%",
-     "tip": "New Mexico: taxable value is one third of full value (NMSA 7-37-3); electric plant is valued by the Department at cost less straight-line depreciation over its useful life, not below 20 percent of cost (7-36-29, as 2016 SB 47 amends it); a plant outside a regulator's jurisdiction takes its class life under section 167 of the Internal Revenue Code (3.6.5.36(B)(2) NMAC). The Department's tables put geothermal plant (asset class 49.13) on Table 28: 98.6 percent at age 1 to the 20 percent floor from age 29 (2021 edition). They name no gas plant; a combined cycle plant is in the same class 49.13, class life 28 years (IRS Publication 946, Table B-2), so Table 28 is applied to it too. Industrial revenue bonds may exempt a plant by local approval (not modeled)."
+     "tip": "New Mexico: taxable value is one third of full value (NMSA 7-37-3); electric plant is valued by the Department at cost less straight-line depreciation over its useful life, not below 20 percent of cost (7-36-29, as 2016 SB 47 amends it); a plant outside a regulator's jurisdiction takes its class life under section 167 of the Internal Revenue Code (3.6.5.36(B)(2) NMAC). The Department's tables put geothermal plant (asset class 49.13) on Table 28: 98.6 percent at age 1 to the 20 percent floor from age 29 (2021 edition). They name no gas, coal or biomass plant; a combined cycle plant and a steam plant are in the same class 49.13, class life 28 years (IRS Publication 946, Table B-2: the Internal Revenue Service's class), so Table 28 is applied to them too. Industrial revenue bonds may exempt a plant by local approval (not modeled)."
     }
    ]
   },
@@ -1973,7 +2020,9 @@
      "technologies": [
       "land_based_wind",
       "natural_gas",
-      "geothermal"
+      "geothermal",
+      "coal",
+      "biopower"
      ],
      "kind": "valuation",
      "assessment_ratio": 1.0,
@@ -1983,7 +2032,7 @@
       100
      ],
      "then_pct": 100,
-     "tip": "Texas: appraisal districts value property at market value as of 1 January (Tax Code 23.01, as the Comptroller states it); a plant inside ERCOT is industrial property (categories F2 and L2, the Comptroller's classification guide 96-313), valued by the district or its contracted firm, which publishes no wind, gas or geothermal schedule, and the Comptroller's value study does not sample it. Local abatements (chapter 312) and school value limitations (JETI) are negotiated and not modeled. The value is held at the capital cost, without depreciation: an upper bound."
+     "tip": "Texas: appraisal districts value property at market value as of 1 January (Tax Code 23.01, as the Comptroller states it); a plant inside ERCOT is industrial property (categories F2 and L2, the Comptroller's classification guide 96-313), valued by the district or its contracted firm, which publishes no wind, gas or geothermal schedule, and the Comptroller's value study does not sample it. Coal and biomass plants are held the same way: Tax Code 23.01, as the Comptroller states it, reaches all taxable property. Local abatements (chapter 312) and school value limitations (JETI) are negotiated and not modeled. The value is held at the capital cost, without depreciation: an upper bound."
     }
    ]
   },

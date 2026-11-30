@@ -6885,7 +6885,7 @@
      "salesbefore": 2912139.9999999995,
      "forgone": 2912139.9999999995,
      "sales": 0,
-     "income": 65197.00000000001,
+     "income": 57797.00000000001,
      "elec": null
     },
     {
@@ -6899,7 +6899,7 @@
      "salesbefore": 2912139.9999999995,
      "forgone": 2912139.9999999995,
      "sales": 0,
-     "income": 65197.00000000001,
+     "income": 57797.00000000001,
      "elec": null
     },
     {
@@ -6913,7 +6913,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -6927,7 +6927,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -6941,7 +6941,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -6955,7 +6955,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -6969,7 +6969,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -6983,7 +6983,7 @@
      "salesbefore": 5824279.999999999,
      "forgone": 5824279.999999999,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -6997,7 +6997,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7011,7 +7011,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7025,7 +7025,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7039,7 +7039,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7053,7 +7053,7 @@
      "salesbefore": 5824279.999999999,
      "forgone": 0,
      "sales": 5824279.999999999,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7067,7 +7067,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7081,7 +7081,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7095,7 +7095,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7109,7 +7109,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7123,7 +7123,7 @@
      "salesbefore": 5824279.999999999,
      "forgone": 0,
      "sales": 5824279.999999999,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7137,7 +7137,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7151,7 +7151,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7165,7 +7165,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     },
     {
@@ -7179,7 +7179,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 11293.875,
+     "income": 10368.875,
      "elec": null
     }
    ],
@@ -7192,7 +7192,7 @@
     "salesbefore": 23297119.999999996,
     "forgone": 11648559.999999998,
     "sales": 11648559.999999998,
-    "income": 356271.5,
+    "income": 322971.5,
     "elec": null
    },
    "pv": {
@@ -7203,9 +7203,9 @@
     "salesbefore": 13690702.899746817,
     "forgone": 9260835.034887882,
     "sales": 4429867.864858934,
-    "income": 237948.84358605498,
+    "income": 214474.57893455733,
     "elec": null,
-    "taxes": 4667816.708444988
+    "taxes": 4644342.443793491
    }
   },
   {
@@ -16320,7 +16320,7 @@
      "salesbefore": 104837039.99999999,
      "forgone": 104837039.99999999,
      "sales": 0,
-     "income": 2347092.0000000005,
+     "income": 2080692.0000000002,
      "elec": null
     },
     {
@@ -16334,7 +16334,7 @@
      "salesbefore": 104837039.99999999,
      "forgone": 104837039.99999999,
      "sales": 0,
-     "income": 2347092.0000000005,
+     "income": 2080692.0000000002,
      "elec": null
     },
     {
@@ -16348,7 +16348,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16362,7 +16362,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16376,7 +16376,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16390,7 +16390,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16404,7 +16404,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16418,7 +16418,7 @@
      "salesbefore": 209674079.99999997,
      "forgone": 209674079.99999997,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16432,7 +16432,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16446,7 +16446,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16460,7 +16460,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16474,7 +16474,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16488,7 +16488,7 @@
      "salesbefore": 209674079.99999997,
      "forgone": 0,
      "sales": 209674079.99999997,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16502,7 +16502,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16516,7 +16516,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16530,7 +16530,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16544,7 +16544,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16558,7 +16558,7 @@
      "salesbefore": 209674079.99999997,
      "forgone": 0,
      "sales": 209674079.99999997,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16572,7 +16572,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16586,7 +16586,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16600,7 +16600,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     },
     {
@@ -16614,7 +16614,7 @@
      "salesbefore": 0,
      "forgone": 0,
      "sales": 0,
-     "income": 406579.5,
+     "income": 373279.5,
      "elec": null
     }
    ],
@@ -16627,7 +16627,7 @@
     "salesbefore": 838696319.9999999,
     "forgone": 419348159.99999994,
     "sales": 419348159.99999994,
-    "income": 12825774,
+    "income": 11626974,
     "elec": null
    },
    "pv": {
@@ -16638,9 +16638,9 @@
     "salesbefore": 492865304.3908854,
     "forgone": 333390061.2559638,
     "sales": 159475243.1349216,
-    "income": 8566158.369097978,
+    "income": 7721084.841644066,
     "elec": null,
-    "taxes": 590522768.8568895
+    "taxes": 589677695.3294356
    }
   },
   {

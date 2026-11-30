@@ -306,7 +306,9 @@ def severance(P, state, volume_mcf, price_per_mcf):
     value = volume_mcf * price_per_mcf        # no royalty, trucking or transport is deducted (none is given)
     total = 0.0
     for b in gas["base"]:
-        rate = b["rate"] if isinstance(b["rate"], (int, float)) else 0.0   # New Mexico's district ad valorem: no district given
+        rate = b["rate"] if isinstance(b["rate"], (int, float)) else 0.0
+        if b["rate"] == "district":   # New Mexico's ad valorem production tax: no district is given, so the statewide average (the note, section 12.1)
+            rate = P.gas.get("district_production_tax", {}).get(state, {}).get("rate_pct", 0.0) / 100
         total += volume_mcf * rate if b["basis"] == "per_unit" else value * rate
     for f in gas.get("fees", []):
         total += volume_mcf * f["per_unit"]
