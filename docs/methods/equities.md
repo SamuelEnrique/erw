@@ -107,7 +107,11 @@ own 10-Q or 10-K (marked XBRL in its submissions), for a period after the newest
 is read from a co-registrant's file (the filers named in the filing's EDGAR header, or in the day's form index) only when
 that file names the same entity as the company's own (equal but for case, commas, periods and Company, Corporation,
 Incorporated, Limited against their abbreviations), and only that filing's facts are taken, credited to the company.
-A parent's file, which holds the parent's consolidated figures, is never read for a subsidiary. On 27 November: 30 filings
+A parent's file, which holds the parent's consolidated figures, is never read for a subsidiary; nor, since session 11805
+(30 November 2026), are the filings of a subsidiary's own file that are the parent's: the SEC's files of Consumers Energy,
+Southern California Edison, Pacific Gas and Electric and Entergy Arkansas are named for the parent and hold the parent's
+joint filings, so the filings sent under another listed company's number are left out and no later filing is joined
+(until then the three utilities carried their parents' figures of 2026 as their own, the audit's finding 1). On 27 November: 30 filings
 joined; twelve of the eighteen now reach September 2026 (NextEra, Duke, AEP, Exelon, FirstEnergy and others); Dominion,
 DTE, Entergy, PPL, Southern and GFUZ still stop at March 2026, because their later filings sit in a co-registrant's file
 under that co-registrant's own name. A header the SEC does not serve (404) and a filer with no company-facts file are kept
