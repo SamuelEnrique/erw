@@ -159,7 +159,7 @@ export default async function IndustryPage({ searchParams }: { searchParams: Pro
             head={["Source", monthWords(last), monthWords(yearAgo), "Change", `Twelve months to ${monthWords(last)}, change`]}
             rows={MONTHLY_KEYS.map((k) => {
               const a = monthValue(F, k, last), b = monthValue(F, k, yearAgo);
-              // Session 11407 (the audit of 26 November 2026, finding 7, readied for Samuel's ruling): one month carries its
+              // Session 11407 (the audit of 26 November 2026, finding 7, decided by chain 795): one month carries its
               // weather and working days; the twelve months to it against the twelve before are drawn beside it.
               const ta = twelveMonthSum(F, k, last), tb = twelveMonthSum(F, k, yearAgo);
               return { key: k, highlight: k === "total", cells: [F.monthly.labels[k] ?? k, <Fig key="a" v={a} src={SRC.monthly} k={`m-${k}`} />, <Fig key="b" v={b} src={SRC.monthly} k={`m1-${k}`} />,

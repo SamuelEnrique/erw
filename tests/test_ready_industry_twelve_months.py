@@ -1,4 +1,4 @@
-"""Session 11407 (chain 770, part C): the industry page's finding 7 readied for Samuel's ruling, twelve months beside one.
+"""Session 11407 (chain 770, part C): the industry page's finding 7, decided by chain 795, twelve months beside one.
 
 Carried over from session 10224's tests/test_audit_industry_7.py (branch wip/audit-industry-7), which showed that
 /industry's only change figure for the sector was the newest month against the same month a year before. On this

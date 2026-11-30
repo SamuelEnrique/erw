@@ -101,7 +101,7 @@ export function yearSum(f: IndustryFile, key: string, year: number): number | nu
   return s;
 }
 /** The sum of the twelve months ending with a month ("YYYY-MM"), or null unless all twelve are held. Session 11407
- * (the audit of 26 November 2026, finding 7, readied for Samuel's ruling): the twelve months beside the one month. */
+ * (the audit of 26 November 2026, finding 7, decided by chain 795): the twelve months beside the one month. */
 export function twelveMonthSum(f: IndustryFile, key: string, month: string): number | null {
   let y = Number(month.slice(0, 4)), m = Number(month.slice(5, 7)), s = 0;
   for (let k = 0; k < 12; k += 1) {
@@ -152,7 +152,7 @@ export function industryChoices(f: IndustryFile): { value: string; label: string
 /** An industry's share of the three-digit industries' sum in a region, percent. Where a three-digit total is withheld
  * in the region, the share is of the survey's own all-manufacturing total for the region (the file's industry "total"),
  * the withheld industries' part left unassigned; null when that total is not held either. Session 11407 (the audit of
- * 26 November 2026, finding 8, readied for Samuel's ruling): a total is withheld in every census region, so the sum of
+ * 26 November 2026, finding 8, decided by chain 795): a total is withheld in every census region, so the sum of
  * the 21 drew no share in any region. */
 export function shareOfSum(f: IndustryFile, naics: string, region: string): number | null {
   const rows = rankedIndustries(f, region);

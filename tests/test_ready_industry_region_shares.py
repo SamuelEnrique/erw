@@ -1,4 +1,4 @@
-"""Session 11407 (chain 770, part C): the industry page's finding 8 readied for Samuel's ruling, each region's shares.
+"""Session 11407 (chain 770, part C): the industry page's finding 8, decided by chain 795, each region's shares.
 
 Carried over from session 10224's tests/test_audit_industry_8.py (branch wip/audit-industry-8), which showed that
 /industry's "Share" was "not held" for every industry in every census region, one three-digit total being withheld in
