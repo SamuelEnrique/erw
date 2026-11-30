@@ -29,13 +29,13 @@ scenario, and the folds are the two CSV downloads.
 | Size | megawatts of load at the meter | 100 |
 | How it runs | flat; off in a number of the most expensive hours of each year; off in a share of hours; or a share of each day's energy moved to the day's cheapest hours. A load that is not flat is judged on a rule it could follow (below), with the same load "if perfectly foreseen" beside it | flat |
 | How it buys | real time, or day-ahead; and, in the browser only, a contract for a share of the energy at a typed price | real time |
-| Power per GPU | kW | 1.3 |
+| Power per GPU | kW | 1.275 |
 | Facility overhead ratio | facility power over IT power (PUE) | 1.56 |
 
 The inputs live in the page's address, except the contract.
 
-**The two stated defaults.** Power per GPU, 1.3 kW: NVIDIA's DGX H100 system holds 8 H100 GPUs and draws at most
-10.2 kW, so about 1.3 kW per GPU with its share of the server; a GPU alone is rated up to 700 W. Overhead ratio, 1.56:
+**The two stated defaults.** Power per GPU, 1.275 kW: NVIDIA's DGX H100 system holds 8 H100 GPUs and draws at most
+10.2 kW, so 1.275 kW per GPU with its share of the server (1.3, rounded up, until chain 795, 29 November 2026); a GPU alone is rated up to 700 W. Overhead ratio, 1.56:
 the industry average power usage effectiveness in the Uptime Institute's Global Data Center Survey 2024; large
 operators report lower (Google reports 1.09 for its fleet over twelve months). Both are assumptions a reader should
 replace with their own.
@@ -215,7 +215,7 @@ generator page (session 186) do. Every formula is in
 **Eight assumptions**, each with its default, the default's source and a Reset: how the load runs (flat, or flexible
 under the rule above), power per GPU, the facility overhead ratio, delivery and other charges per MWh, the yearly
 change of prices, an upfront cost per kW of the load's size, the years counted and the hurdle rate. The first
-defaults to "Your load"; power per GPU and the overhead ratio default to the two the page cites, 1.3 kW and 1.56
+defaults to "Your load"; power per GPU and the overhead ratio default to the two the page cites, 1.275 kW and 1.56
 (session 195: "Your load" no longer holds those two fields, scenario A does, and scenario A sets the page's three
 headline numbers; an older link's `gpu` and `pue` are read as the scenarios'). A scenario at its defaults shows the
 page's own headline numbers. Three defaults have no
@@ -819,6 +819,6 @@ Every published figure below is one the page's own file holds with its document,
 | AEP Texas, transmission: USD 8.16 per MWh | `dcd\|100\|aep_texas:transmission` | The same rate, 7.83 per MWh | the same | +0.33 | The same |
 | Texas-New Mexico Power, transmission: USD 7.06 per MWh | `dcd\|100\|texas_new_mexico_power:transmission` | The same rate, 7.83 per MWh | the same | -0.77 | The same; the oldest factor of the four (effective 1 September 2025) |
 
-- Not compared: power per GPU (1.3 kW) and the facility overhead ratio (1.56). `site/lib/datacenter.ts` names their sources (NVIDIA's DGX H100 datasheet, 10.2 kW for 8 GPUs; the Uptime Institute's Global Data Center Survey 2024, 1.56) but the repository holds neither document's address or page, and this session read neither. A later session that reads them can add two rows: 1.3 against 10.2 / 8 = 1.275 (+0.025), and 1.56 against 1.56 (0).
+- Not compared: power per GPU (1.275 kW) and the facility overhead ratio (1.56). `site/lib/datacenter.ts` names their sources (NVIDIA's DGX H100 datasheet, 10.2 kW for 8 GPUs; the Uptime Institute's Global Data Center Survey 2024, 1.56) but the repository holds neither document's address or page, and this session read neither. A later session that reads them can add two rows: 1.3 against 10.2 / 8 = 1.275 (+0.025), and 1.56 against 1.56 (0).
 - Not compared, as session 381 found: a price stated by a datacenter's own filing or press release (none held); ERCOT's hubs and zones against ICE (EIA's 2026 file holds no ERCOT hub); a datacenter owner's own cost of capital (none held). The Commission's 2026 rate is filed but not approved (session 354), so the 2025 rate is the newest compared.
 - Distribution and the other riders are not compared: each is the tariff's own line converted the same way, and no published figure for the same quantity is held beside it.
