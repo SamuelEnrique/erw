@@ -184,7 +184,15 @@ export function CategoryChart({ id, x, series, unit, unit2 = "", label, height =
   const widestX = Math.max(1, ...x.map((s) => textWidth(s, 11)));
   const clashX = x.some((s, i) => i > 0 && (textWidth(x[i - 1], 11) + textWidth(s, 11)) / 2 > bw * 1.15);
   const everyK = every ?? (n > 12 || clashX ? Math.ceil(widestX / bw) : 1);
-  const labelled = (i: number) => i % Math.max(1, everyK) === 0;
+  // session 11808 (five-tools request 101): of twelve names or fewer, only a name that would stand on the last one
+  // written is left out, so a nominal axis (twelve sectors) keeps every name that has room; labels all of one width
+  // (years) come out every k-th, as before. Every name is on hover and in the chart's Table
+  const kept = every === undefined && n <= 12 && clashX ? x.reduce<number[]>((w, s, i) => {
+    const j = w[w.length - 1];
+    if (j === undefined || (textWidth(x[j], 11) + textWidth(s, 11)) / 2 <= (i - j) * bw * 1.15) w.push(i);
+    return w;
+  }, []) : null;
+  const labelled = (i: number) => (kept ? kept.includes(i) : i % Math.max(1, everyK) === 0);
   const dimAt = (i: number) => (dim?.[i] ? 0.4 : 1);
   const unitOf = (s: CatSeries) => s.unit ?? (s.axis === 1 ? unit2 : unit);
   const onMove = (e: React.MouseEvent<SVGSVGElement>) => {
