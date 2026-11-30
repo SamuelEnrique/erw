@@ -59,7 +59,7 @@ export function params(): Params {
     coal: { capacity_factor: coal.capacity_factor },
     biopower: { capacity_factor: biopower.capacity_factor },
     csp_trough: { capacity_factor: cspTrough.capacity_factor },
-    exemptions: { states: Object.fromEntries(Object.entries(exemptions.states).map(([s, v]) => [s, Object.fromEntries(Object.entries(v).map(([t, e]) => [t, { exempt_pct: e.exempt_pct, tip: (e as { tip?: string }).tip }]))])) } as Params["exemptions"],
+    exemptions: { states: Object.fromEntries(Object.entries(exemptions.states).map(([s, v]) => [s, Object.fromEntries(Object.entries(v).map(([t, e]) => [t, { exempt_pct: e.exempt_pct, tip: (e as { tip?: string }).tip, exempt_of: (e as { exempt_of?: string }).exempt_of }]))])) } as Params["exemptions"],
   };
 }
 

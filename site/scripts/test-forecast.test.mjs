@@ -588,6 +588,24 @@ test("session 4296: each state's rule reproduces a hand-worked example from its 
   assert.equal(Object.keys(P.property.states).length, 51, "every state and DC");
 });
 
+test("chain 795: the sales and use tax in the state's part and the average local part, the total unmoved", () => {
+  const jr = (t, s) => ROWS.filter((r) => r.entity.includes(`:${t}:${s}:`));
+  const tx = F.defaults(P, "land_based_wind", "tx"), r = F.run(tx, jr("land_based_wind", "tx"), P);
+  near(r.sales.state, r.sums.sales * 6.25 / 8.2, 1e-9, "Texas: 6.25 points of 8.2");
+  near(r.sales.state + r.sales.local, r.sums.sales);
+  assert.equal(F.stat(r, "split:state"), r.sales.state); assert.equal(F.stat(r, "split:local"), r.sales.local);
+  const low = F.run({ ...tx, sales: 5 }, jr("land_based_wind", "tx"), P);
+  near(low.sales.local, 0, 1e-6, "a rate typed under the state's: all the state's");
+  // the exemption of a state that reaches its own rate only comes off its own part (Colorado, California, Mississippi)
+  const only = Object.entries(P.exemptions.states).flatMap(([s, v]) => Object.entries(v).filter(([, e]) => e.exempt_of === "state").map(([t]) => `${s}:${t}`)).sort();
+  assert.deepEqual(only, ["ca:land_based_wind", "ca:natural_gas", "ca:utility_pv", "co:land_based_wind", "co:utility_pv", "ms:land_based_wind", "ms:natural_gas", "ms:utility_pv"]);
+  const ca = F.defaults(P, "utility_pv", "ca"), c = F.run(ca, jr("utility_pv", "ca"), P);
+  const base = ca.capex * ca.mw * 1000 * ca.taxable / 100;
+  near(c.sales.local, base * 0.0178, 1e-3, "California: the local part is whole");
+  near(c.sales.state, base * (0.0725 - 0.0903 * ca.exempt / 100), 1e-3);
+  assert.equal(F.run(F.defaults(P, "geothermal", "tx"), jr("geothermal", "tx"), P).sales.state, null, "no taxable share: not held");
+});
+
 test("session 4299: the states' own 2026 income tax where they changed it after the table (Georgia, Utah, South Carolina, West Virginia)", () => {
   assert.equal(P.income.states.ga.brackets[0].rate, 0.0499); assert.equal(P.income.states.ga.standard_deduction_single, 15000);
   assert.equal(P.income.states.ut.brackets[0].rate, 0.0445);
