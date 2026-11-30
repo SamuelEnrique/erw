@@ -3,7 +3,7 @@ import { Cite } from "@/components/Cite";
 import { Section } from "@/components/Section";
 import rulesJson from "@/data/severance_rules.json";
 import type { PriceBook, PricePoint } from "@/lib/lease";
-import { monthMeans } from "@/lib/leaseprices";
+import { gasMonthMeans, monthMeans } from "@/lib/leaseprices";
 import type { Rules } from "@/lib/severance";
 import { attempt } from "@/lib/supabase";
 import { LeaseTool } from "./LeaseTool";
@@ -24,7 +24,7 @@ const T = "eia_fuel_spot_prices";
 export async function LeaseView() {
   const [wti, hh] = await Promise.all([
     attempt(() => monthMeans("eia:wti_cushing", "WTI Cushing", "per barrel", "")),
-    attempt(() => monthMeans("eia:henry_hub", "Henry Hub", "per MMBtu", ", applied per Mcf as if one Mcf held one MMBtu")),
+    attempt(gasMonthMeans),
   ]);
   const prices: PriceBook = { oil: wti.ok ? wti.data : {}, gas: hh.ok ? hh.data : {} };
   const span = (b: Record<string, PricePoint>) => {

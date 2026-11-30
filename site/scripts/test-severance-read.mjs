@@ -30,7 +30,7 @@ const { compute } = await import("../lib/severance.ts");
 const L = await import("../lib/lease.ts");
 
 // the default prices as the page gave them on 16 November 2026 (October 2026's means of eia_fuel_spot_prices)
-const prices = { oil: 102.07, gas: 2.99, label: { oil: "WTI Cushing, the mean of 22 daily EIA spot prices in 2026-10, $102.07 per barrel", gas: "Henry Hub, the mean of 22 daily EIA spot prices in 2026-10, $2.99 per MMBtu, applied per Mcf as if one Mcf held one MMBtu" } };
+const prices = { oil: 102.07, gas: 2.99, label: { oil: "WTI Cushing, the mean of 22 daily EIA spot prices in 2026-10, $102.07 per barrel", gas: "Henry Hub, the mean of 22 daily EIA spot prices in 2026-10, $2.99 per MMBtu, times 1.034 MMBtu per Mcf (EIA's heat content of natural gas, 1,034 Btu a cubic foot, 2024): $3.09166 per Mcf" } };
 const ORDER = ["state", "product", "volume", "price", "variant", "district", "royaltyPct", "trucking", "transport", "option", "param", "tier", "period", "credit"];
 const calc = (o) => {
   first = {}; at = 0;
@@ -63,9 +63,25 @@ ok(short && periods.some(([m, p]) => m === short.period && p === short.price.toF
 const r10 = compute(rules, { state: "TX", product: "gas", volume: 1860, price: 2.99, option: { id: "tx_lp_gas", period: short.period } });
 ok(r10.applied[0].effect.includes(`certified price $${short.price.toFixed(2)} for ${short.period}`) && r10.withTotal === 0, "row 1: the line a credit draws states the certified price to the cent; the credit itself is unchanged");
 const tip3 = tipOf(gas, "sev-period-tx_lp_gas");
-ok(tip3 && tip3.includes(`The latest month this page holds is ${cert.as_of}.`) && tip3.includes("The price box is not changed by this list.") && tip3.includes("in 2026-10"), "row 3: the report period's tip names the latest month held and the month the price box opened on");
+ok(tip3 && tip3.includes(`The latest month this page holds is ${cert.as_of}.`) && tip3.includes("The price box follows this list while it holds a price the page put there") && tip3.includes("A price you typed is never replaced") && tip3.includes("in 2026-10"), "row 3: the report period's tip names the latest month held, the month the page opened on, and that the box follows the period unless a price was typed");
 ok(/<select[^>]*aria-label="Report period, Low-producing gas well credit"/.test(gas) && words(gas).includes("Report period (the production month)"), "row 3: the list is named, and says the period is the production month");
 ok(words(gas).includes("$417.11") && words(gas).includes("a 100 percent credit (certified price $1.36 for 2026-08, 2005 dollars)"), "case 1: 1,860 Mcf at $2.99: tax $417.11, a 100 percent credit for 2026-08");
+
+// chain 795, 29 November 2026 (entry 54): the box holds the report period's own mean while no price is typed; the figures are
+// the Lease tab's, and a typed price (the empty box too) is kept
+const boxed = (o) => { first = {}; at = 0; for (const [k, v] of Object.entries(o)) first[ORDER.indexOf(k)] = v; const html = renderToStaticMarkup(h(Calculator, { rules, prices, means: { oil: book.oil, gas: book.gas } })); first = null; return html; };
+const followed = boxed({ state: "TX", product: "gas", volume: 1860, option: "tx_lp_gas" });
+ok(words(followed).includes("$389.21") && followed.includes('data-price-from="period"') && words(followed).includes("The report period's price (an assumption, edit it): Henry Hub, the mean of 21 daily EIA spot prices in 2026-08"), "entry 54: the credit ticked, August 2026 in force: the box holds August's $2.79 and the tax is the Lease tab's $389.21");
+const july = boxed({ state: "TX", product: "gas", volume: 1860, option: "tx_lp_gas", period: { tx_lp_gas: "2026-07" } });
+ok(words(july).includes("$405.95") && july.includes('data-price-from="period"'), "entry 54: July 2026 chosen: the box follows to July's $2.91, tax $405.95");
+const keptTyped = boxed({ state: "TX", product: "gas", volume: 1860, price: 2.99, option: "tx_lp_gas", period: { tx_lp_gas: "2026-07" } });
+ok(words(keptTyped).includes("$417.11") && keptTyped.includes('data-price-from="typed"'), "entry 54: a typed $2.99 is kept whatever the period: $417.11");
+const emptied = boxed({ state: "TX", product: "gas", volume: 1860, price: "", option: "tx_lp_gas" });
+ok(words(emptied).includes("Enter a volume and a price.") && emptied.includes('data-price-from="typed"'), "entry 54: a box the reader emptied is not filled");
+const unticked = boxed({ state: "TX", product: "gas", volume: 1860 });
+ok(words(unticked).includes("$417.11") && unticked.includes('data-price-from="start"'), "entry 54: with nothing ticked the box holds the price the page opened on");
+const oilBox = boxed({ state: "TX", product: "oil", volume: 1000, credit: "tx_lp_oil" });
+ok(words(oilBox).includes("$3,859.40") && oilBox.includes('data-price-from="period"'), "entry 54: the oil lease credit, August 2026: $83.90, tax $3,859.40");
 
 const months = ["2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"];
 const panhandle = lease(file(months.map((m) => ({ state: "TX", well_id: "GAS-60", month: m, gas_mcf: 60 * days(m), well_type: "gas" }))));

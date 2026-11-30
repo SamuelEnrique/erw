@@ -34,7 +34,7 @@ filed months, so an unfiled month ends its run).
 
 For every flag: the months, the test each month met, and the estimated tax at the base rate against the tax with the
 credit or exemption, at the warehouse's monthly prices (WTI Cushing for oil and condensate, Henry Hub for gas, applied
-per Mcf as if one Mcf held one MMBtu; monthly means of EIA's daily spot prices, eia_fuel_spot_prices), labeled as such.
+per Mcf at EIA's heat content of natural gas, 1.034 MMBtu per Mcf; monthly means of EIA's daily spot prices, eia_fuel_spot_prices), labeled as such.
 A month whose certified price is not in the rules file gives no credit and no saving. "May qualify", never "qualifies":
 each flag states what the data cannot see (certification and the Comptroller's and the Commission's forms, filings
 already made, per-well volumes, water, the operator's own prices), and none of it is tax advice.
@@ -68,6 +68,7 @@ import iso_prices as ip  # noqa: E402
 import rrc_statewide as rs  # noqa: E402
 
 RULES = os.path.join(ROOT, "site", "data", "severance_rules.json")
+GAS_JSON = os.path.join(ROOT, "site", "data", "forecast", "gas.json")
 FLAGS = "severance_screen_flags"
 SUMMARY = "severance_screen_summary"
 WINDOW, HISTORY = 24, 48
@@ -111,14 +112,17 @@ def credit_pct(option, period):
 
 
 def prices_of():
-    """Monthly means of EIA's daily spot prices: WTI Cushing (USD/bbl) and Henry Hub (USD/MMBtu)."""
+    """Monthly means of EIA's daily spot prices: WTI Cushing (USD/bbl), and Henry Hub as USD/Mcf: per MMBtu times the one
+    heat content of site/data/forecast/gas.json (1,034 Btu a cubic foot; chain 795, 29 November 2026), as the pages do."""
     path = os.path.join(ip.OUT_DIR, "eia_fuel_spot_prices.csv")
     n = sum(1 for ln in open(path, encoding="utf-8") if ln.startswith("#"))
     d = pd.read_csv(path, skiprows=n, usecols=["entity", "variable", "ts_utc", "value"])
     d = d[d["entity"].isin(["eia:wti_cushing", "eia:henry_hub"]) & (d["variable"] == "spot_price")]
     d["m"] = d["ts_utc"].str[:7]
     g = d.groupby(["entity", "m"])["value"].mean()
-    return g.loc["eia:wti_cushing"].to_dict(), g.loc["eia:henry_hub"].to_dict()
+    with open(GAS_JSON, encoding="utf-8") as f:
+        heat = json.load(f)["btu_per_cf"] / 1000
+    return g.loc["eia:wti_cushing"].to_dict(), (g.loc["eia:henry_hub"] * heat).to_dict()
 
 
 def shift(m, k):
@@ -343,7 +347,7 @@ def main():
             "Rules: tx_lp_oil, tx_lp_gas and tx_inactive (oil Sec. 202.056(b), gas Type 16) from site/data/severance_rules.json "
             f"(version {R['version']}), each with its citation there. May qualify, never qualifies; not tax advice.",
             "Money: estimated tax at the base rate (oil and condensate 4.6 percent, gas and casinghead gas 7.5 percent of value) against the tax with "
-            "the credit or exemption, at monthly means of EIA's daily spot prices (WTI Cushing per barrel; Henry Hub per MMBtu applied per Mcf), "
+            "the credit or exemption, at monthly means of EIA's daily spot prices (WTI Cushing per barrel; Henry Hub per MMBtu times 1.034 MMBtu per Mcf), "
             "not the operator's prices.",
             f"Retrieved: {run_id} (UTC) by warehouse/derived/severance_screen.py",
             f"Run log: warehouse/output/logs/severance_screen_{run_id}.log",
@@ -399,7 +403,7 @@ def summarize(fl, months, R, n_leases, n_counties, rng, run_id):
                for r, k in (("tx_lp_oil", "lp_oil"), ("tx_lp_gas", "lp_gas"), ("tx_inactive_oil", "inactive_oil"), ("tx_inactive_gas", "inactive_gas"))},
         not_seen=NOT_SEEN,
         prices="Monthly means of EIA's daily spot prices (eia_fuel_spot_prices): WTI Cushing per barrel for oil and condensate; Henry Hub per MMBtu, "
-               "applied per Mcf as if one Mcf held one MMBtu, for gas and casinghead gas. Not the operator's prices.",
+               "times 1.034 MMBtu per Mcf (EIA's heat content of natural gas, 1,034 Btu a cubic foot, 2024), for gas and casinghead gas. Not the operator's prices.",
     )
 
 

@@ -54,7 +54,10 @@ def hh_means():
     n = sum(1 for ln in open(path, encoding="utf-8") if ln.startswith("#"))
     d = pd.read_csv(path, skiprows=n, usecols=["entity", "variable", "ts_utc", "value"])
     d = d[(d["entity"] == "eia:henry_hub") & (d["variable"] == "spot_price")]
-    return d.groupby(d["ts_utc"].str[:7])["value"].mean().to_dict()
+    # chain 795: a finder built since 29 November 2026 prices an Mcf as 1.034 MMBtu and its header says so; an older build, as one
+    with gzip.open(FLAGS, "rt", encoding="utf-8") as f:
+        heat = 1.034 if any("1.034 MMBtu per Mcf" in ln for ln in f if ln.startswith("#")) else 1.0
+    return (d.groupby(d["ts_utc"].str[:7])["value"].mean() * heat).to_dict()
 
 
 class Internal(unittest.TestCase):

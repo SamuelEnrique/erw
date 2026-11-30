@@ -52,6 +52,16 @@ export type Result = {
   fees: { id: string; name: string; amount: number; cite: string }[];
 };
 
+/** The price the calculator taxes and the box shows (decided by chain 795 on 29 November 2026): a price the reader typed (the
+ * empty box included) is never replaced; while none is typed, the mean of the report period's own month where a certified
+ * credit is ticked and the month is held, else the price the page opened on. */
+export type MonthPrice = { value: number; label: string };
+export function boxPrice(typed: number | "" | null, period: string | undefined, means: Record<string, MonthPrice> | undefined, start: number | null): { price: number | ""; from: "typed" | "period" | "start" } {
+  if (typed !== null) return { price: typed, from: "typed" };
+  const m = period ? means?.[period] : undefined;
+  return m ? { price: m.value, from: "period" } : { price: start ?? "", from: "start" };
+}
+
 function baseRate(b: Base, p: Product, x: Input): number {
   if (typeof b.rate === "number") return b.rate;
   if (b.rate === "variant") {
