@@ -2,7 +2,7 @@
 // confirmation email. The database checks the signed token (subscribe_confirm, migration 007) and marks the address
 // confirmed; only then does the sender include it. Redirects to /subscribe with the outcome.
 //
-// wip/ready-subscribe-confirm (the small pages audit of 26 November, finding 4, for Samuel's ruling): a GET no longer
+// wip/ready-subscribe-confirm (the small pages audit of 26 November, finding 4, decided by chain 795): a GET no longer
 // confirms, as session 59 did for the unsubscribe link, so a mail scanner or link prefetcher that follows the link cannot
 // confirm an address that never asked. Now:
 //   GET   (a click, or a scanner)       redirects to /subscribe?confirmsub=1, which asks; nothing changes

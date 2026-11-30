@@ -53,7 +53,7 @@ async function RightNow() {
       <div className="grid gap-px border border-rule bg-rule sm:grid-cols-3">
         {MARKETS.map((m) => {
           const p = latest.ok ? latest.data.find((r) => r.entity === m.main) : undefined;
-          // wip/ready-home-held-strip (the home page audit of 26 November, finding 6, for Samuel's ruling): a held grid's figure
+          // wip/ready-home-held-strip (the home page audit of 26 November, finding 6, decided by chain 795): a held grid's figure
           // reads "license needed" with no unit and no interval time, so nothing of the held row is described
           const held = p ? heldBy(`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`) !== null : false;
           return (

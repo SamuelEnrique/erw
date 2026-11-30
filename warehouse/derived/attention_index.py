@@ -311,7 +311,7 @@ def main(argv=None):
         links, att, fri, weeks, c = build(stories, classified, now)
         models = ", ".join(sorted(c["model_id"].unique()))
         first, last = c["week"].min()[:10], c["week"].max()[:10]
-        # wip/ready-attention-count (the small pages audit of 26 November, finding 14, for Samuel's ruling): the stories held are
+        # wip/ready-attention-count (the small pages audit of 26 November, finding 14, decided by chain 795): the stories held are
         # the weeks' stories, counted after build() leaves out those dated more than a day after they were read (session 7003)
         held = int(weeks["stories_week"].sum())
         share = f"{len(c)} of the {held} stories held are classified ({100.0 * len(c) / held:.1f} percent), weeks {first} to {last}"
