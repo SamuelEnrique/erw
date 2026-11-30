@@ -41,6 +41,7 @@ METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_c
 TZ = {"spp": "America/Chicago", "caiso": "America/Los_Angeles"}
 TIME_WORDS = {"spp": "Central clock time (SPP's operating day)", "caiso": "Pacific clock time (CAISO's operating day)"}
 TOP = 25
+SPP_SWITCH = "2021-11"  # the local month in which SPP's files start naming a contingency (the operating day 10 November 2021)
 OPERATORS = [
     dict(id="spp", name="SPP", status="shown"),
     dict(id="caiso", name="CAISO", status="shown"),
@@ -131,9 +132,38 @@ def monthly_prices(p, run_at):
         "retrieved_at": run_at, "vintage": ""})[ip.SERIES_COLS]
 
 
+def join_elements(d):
+    """One operator's rows, SPP's listing with no contingency joined to the same name under BASE (chain 795, the
+    congestion audit's finding 2, decided on 29 November 2026).
+
+    SPP's files name no contingency until inside November 2021 and from then list the same element under BASE, so one
+    element stood on two rows. Only that is joined: a name whose last hour with no contingency is before its first hour
+    under BASE, the two meeting in SPP_SWITCH (the first not after it, the second not before it). The joined rows take
+    the BASE key; `listed` keeps the contingency as the operator printed it. The two listings share no hour, so no two
+    shadow prices are ever summed in one hour. Two true contingencies are never joined, at SPP or at CAISO, and a name
+    that does not meet the rule stays on the rows it has.
+    """
+    d = d.assign(listed=d["x_contingency"])
+    if not (d["op"] == "spp").all():
+        return d
+    none = d[d["x_contingency"] == ""].groupby("x_constraint").agg(last=("ts_utc", "max"), month_none=("month", "max"))
+    base = d[d["x_contingency"] == "BASE"].groupby("x_constraint").agg(
+        key=("entity", "first"), keys=("entity", "nunique"), start=("ts_utc", "min"), month_base=("month", "min"))
+    both = none.join(base, how="inner")
+    both = both[(both["keys"] == 1) & (both["last"] < both["start"]) & (both["month_none"] <= SPP_SWITCH)
+                & (both["month_base"] >= SPP_SWITCH)]
+    m = (d["x_contingency"] == "") & d["x_constraint"].isin(both.index)
+    d.loc[m, "entity"] = d.loc[m, "x_constraint"].map(both["key"])
+    d.loc[m, "x_contingency"] = "BASE"
+    return d
+
+
 def constraint_page(c):
     out = {}
     for op, d in c.groupby("op"):
+        d = join_elements(d)
+        if d.duplicated(["entity", "ts_utc"]).any():
+            raise ValueError(f"{op}: two rows of one constraint in one hour")
         years = sorted(d["year"].unique())
         days = d.groupby("year")["local"].apply(lambda s: s.dt.normalize().nunique()).to_dict()
         ent = d.groupby("entity")
@@ -151,7 +181,8 @@ def constraint_page(c):
         detail = {}
         for e in sorted(chosen):
             x = d[d["entity"] == e]
-            first = x.iloc[0]
+            listed = sorted(set(x["listed"]))
+            first = x[x["listed"] != ""].iloc[0] if len(listed) > 1 else x.iloc[0]
             mon = x.groupby("month")["abs"].agg(["count", "mean", "max"])
             sm = x.groupby("month")["value"].mean()
             grid = np.zeros((12, 24), dtype=int)
@@ -160,6 +191,7 @@ def constraint_page(c):
             yr = by_year[by_year["entity"] == e].set_index("year")
             detail[e] = {
                 "name": first["x_constraint"], "contingency": first["x_contingency"] or None,
+                "contingencies": listed if len(listed) > 1 else None,
                 "monitored": first["x_monitored"] or None, "type": first["x_constraint_type"] or None,
                 "nerc_id": first["x_nerc_id"] or None, "first": x["ts_utc"].min(), "last": x["ts_utc"].max(),
                 "hours": int(len(x)), "abs_mean": r(x["abs"].mean()), "abs_max": r(x["abs"].max()),

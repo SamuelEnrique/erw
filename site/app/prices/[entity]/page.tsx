@@ -1,7 +1,9 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";  // session 242: the page takes the brand (plain markup; it carried no wrapper)
+import { AutoSubmitSelect } from "@/components/AutoSubmit";
 import { Cite } from "@/components/Cite";
 import { LineChart, type Line } from "@/components/LineChart";
 import { NoData } from "@/components/NoData";
@@ -10,15 +12,15 @@ import { MARKETS, daysAgo, latestPrices, series, type SeriesRow } from "@/lib/da
 import { count, node, price, utc } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
 import { heldOf, realLessDayAhead, variableWords, whenWords } from "@/lib/pricehub";
+import { hubLessHub, otherHubs } from "@/lib/hubpair";   // two hubs compared, A less B
 import { label } from "@/lib/pricecompare";
 import { LICENSE_NEEDED, isLicenseReason, licenseGridTitle, licenseHeldGrid } from "@/lib/license";
+import { blockWords, splitPeak } from "@/lib/peakblock";   // on-peak and off-peak
 
 export const revalidate = 3600;
 
-// no paths at build time: each hub or zone page renders on its first request and is then cached
-export function generateStaticParams() {
-  return [];
-}
+// chain 795: the second hub is in the address (?b=), so the page is drawn at each request, as /prices is; its reads of the
+// live set are cached an hour (lib/data.ts, daysAgo). Until then a hub's page was itself cached after its first request.
 
 function decode(s: string): string {
   try {
@@ -42,16 +44,18 @@ function stats(rows: SeriesRow[]) {
   return { n: v.length, min: Math.min(...v), max: Math.max(...v), mean: v.reduce((a, b) => a + b, 0) / v.length, first: rows[0].ts_utc, last: rows.at(-1)!.ts_utc, minAt: lo.ts_utc, maxAt: hi.ts_utc };
 }
 
-export default async function EntityPrices({ params }: PageProps<"/prices/[entity]">) {
+export default async function EntityPrices({ params, searchParams }: PageProps<"/prices/[entity]">) {
   const entity = decode((await params).entity);
   const m = MARKETS.find((x) => x.main.split(":")[0] === entity.split(":")[0]);
   if (!m || !/^[a-z]+:[\w .\-]+$/.test(entity)) notFound();
 
   const since = daysAgo(30);
-  const [rt, da, latest] = await Promise.all([
+  const [rt, da, latest, grid] = await Promise.all([
     m.rt ? attempt(() => series(m.rt!.table, { entity, variable: m.rt!.variable, since })) : Promise.resolve(null),
     attempt(() => series(m.da.table, { entity, variable: m.da.variable, since })),
     attempt(latestPrices),
+    // the day-ahead table's last day for the whole grid, the read the first tab makes: with latest_prices, the hubs it lists
+    attempt(() => series(m.da.table, { variable: m.da.variable, since: daysAgo(1), market: m.da.market })),
   ]);
   const rtRows = rt && rt.ok ? rt.data : [];
   const daRows = da.ok ? da.data : [];
@@ -68,12 +72,26 @@ export default async function EntityPrices({ params }: PageProps<"/prices/[entit
   const refused = { rt: !!rt && !rt.ok && isLicenseReason(rt.reason), da: !da.ok && isLicenseReason(da.reason) };
   const heldGrid = licenseHeldGrid(m.iso);
   const summary = [
-    { name: "Real time", src: m.rt, s: stats(rtRows), held: heldOf(rtRows, m.rt?.freq), refused: refused.rt },
-    { name: "Day-ahead", src: m.da, s: stats(daRows), held: heldOf(daRows, m.da.freq), refused: refused.da },
+    { name: "Real time", src: m.rt, s: stats(rtRows), held: heldOf(rtRows, m.rt?.freq), refused: refused.rt, pk: splitPeak(rtRows, m.iso) },
+    { name: "Day-ahead", src: m.da, s: stats(daRows), held: heldOf(daRows, m.da.freq), refused: refused.da, pk: splitPeak(daRows, m.iso) },
   ];
   // session 7539 (the read, row 5): real time less day-ahead over the hours both hold
   const dart = m.rt ? realLessDayAhead(rtRows, daRows, m.rt.freq) : null;
   const name = label({ entity, grid: m.iso, node: node(entity) });
+  // a second hub of the same grid, B, chosen from the hubs the first tab lists, and A less B over the hours both hold whole.
+  // A held grid's day-ahead is refused, so it has no list and no chooser
+  const hubs = da.ok ? otherHubs(entity, latest.ok ? latest.data : [], grid.ok ? grid.data : []) : [];
+  const bAsked = (await searchParams)?.b;
+  const b = typeof bAsked === "string" && hubs.includes(bAsked) ? bAsked : "";
+  const [bRt, bDa] = b ? await Promise.all([
+    m.rt ? attempt(() => series(m.rt!.table, { entity: b, variable: m.rt!.variable, since })) : Promise.resolve(null),
+    attempt(() => series(m.da.table, { entity: b, variable: m.da.variable, since })),
+  ]) : [null, null];
+  const pair = b ? [
+    { market: "Real time", d: m.rt && bRt?.ok ? hubLessHub(rtRows, bRt.data, m.rt.freq) : null, why: !m.rt ? `this page draws no ${m.iso} real time` : bRt && !bRt.ok ? bRt.reason : null },
+    { market: "Day-ahead", d: bDa?.ok ? hubLessHub(daRows, bDa.data, m.da.freq) : null, why: bDa && !bDa.ok ? bDa.reason : null },
+  ] : [];
+  const hubWords = (e: string) => label({ entity: e, grid: m.iso, node: node(e) });
 
   return (
     <Brand>
@@ -122,8 +140,9 @@ export default async function EntityPrices({ params }: PageProps<"/prices/[entit
             </tr>
           </thead>
           <tbody>
-            {summary.map(({ name: market, src, s, held, refused: isRefused }) => (
-              <tr key={market} className="border-b border-rule/60">
+            {summary.map(({ name: market, src, s, held, refused: isRefused, pk }) => (
+              <Fragment key={market}>
+              <tr className="border-b border-rule/60">
                 <td className="py-1 pr-4"><span title={src ? `${src.variable}: ${variableWords(src.variable)}` : undefined}>{market}</span></td>
                 <td className="py-1 pr-4 font-mono text-xs">{src ? src.table : ""}</td>
                 {s ? (
@@ -153,6 +172,24 @@ export default async function EntityPrices({ params }: PageProps<"/prices/[entit
                   )
                 )}
               </tr>
+              {/* on-peak and off-peak (ranked entry 98, decided by chain 795 on 29 November 2026): the same intervals, split
+                  as the price board splits them (lib/peakblock.ts) */}
+              {s && pk ? ([["on-peak", pk.on], ["off-peak", pk.off]] as const).map(([part, rows]) => {
+                const p = stats(rows);
+                return p ? (
+                  <tr key={part} className="border-b border-rule/60" data-peak={`${market}|${part}`}>
+                    <td className="py-1 pr-4 pl-4"><span title={blockWords(m.iso, part)}>{market}, {part}</span></td>
+                    <td className="py-1 pr-4" />
+                    <td className="py-1 pr-4 text-right tabular-nums">{count(p.n)}</td>
+                    <td className="py-1 pr-4 text-right tabular-nums" title={`The lowest interval starts ${whenWords(p.minAt, m.iso)}`}>{price(p.min)}</td>
+                    <td className="py-1 pr-4 text-right tabular-nums" data-peak-mean={`${market}|${part}`}>{price(p.mean)}</td>
+                    <td className="py-1 pr-4 text-right tabular-nums" title={`The highest interval starts ${whenWords(p.maxAt, m.iso)}`}>{price(p.max)}</td>
+                    <td className="py-1 pr-4 text-xs">{utc(p.first)}</td>
+                    <td className="py-1 pr-4 text-xs">{utc(p.last)}</td>
+                  </tr>
+                ) : null;
+              }) : null}
+              </Fragment>
             ))}
             {dart ? (
               <tr className="border-b border-rule/60" data-dart={entity}>
@@ -174,6 +211,51 @@ export default async function EntityPrices({ params }: PageProps<"/prices/[entit
             published, which can be the next day's; its window then ends up to 36 hours after the real time's */}
         <p className="mt-1 text-xs text-muted" data-window-said="1">Min, mean and max of every interval held from 30 days before the page was drawn, USD/MWh, computed on this page from the rows charted above. The day-ahead runs to the newest hour published, which can be tomorrow&apos;s, so its window can end with tomorrow&apos;s last hour, up to 36 hours after the real time&apos;s: the From and To columns give each.</p>
       </div>
+
+      {/* two hubs compared, A less B (ranked entry 113, decided by chain 795 on 29 November 2026): the chooser is a list of
+          the grid's hubs and zones; the table scrolls inside its own frame, so the page has no sideways scroll at 390 px */}
+      {hubs.length ? (
+        <section className="mt-6" id="ab" data-ab={b || "none"}>
+          <form method="get" action={`/prices/${encodeURIComponent(entity)}#ab`} className="mb-2 flex flex-wrap items-end gap-3 text-sm [&_label]:max-w-full [&_select]:max-w-full">
+            <AutoSubmitSelect name="b" value={b} label={`${name} less`} options={[{ value: "", label: "No second hub" }, ...hubs.map((e) => ({ value: e, label: hubWords(e) }))]} />
+            <button type="submit" className="border border-rule bg-white px-3 py-1 text-sm">Compare</button>
+          </form>
+          {b ? (
+            <div className="overflow-x-auto">
+              <table className="border-collapse text-sm" data-ab-table={b}>
+                <thead>
+                  <tr className="border-b border-rule text-left text-xs text-muted">
+                    <th className="py-1 pr-4 font-normal"><span title={`A is ${hubWords(entity)}, B is ${hubWords(b)}. Each hour's price at A less the same hour's at B, USD/MWh, over the hours of the last 30 days both hold whole. A real-time hour is the mean of its intervals, taken only when every interval of it is held.`}>A less B, USD/MWh</span></th>
+                    <th className="py-1 pr-4 text-right font-normal">Hours</th>
+                    <th className="py-1 pr-4 text-right font-normal">Min</th>
+                    <th className="py-1 pr-4 text-right font-normal">Mean</th>
+                    <th className="py-1 pr-4 text-right font-normal">Median</th>
+                    <th className="py-1 pr-4 text-right font-normal">Max</th>
+                    <th className="py-1 pr-4 text-right font-normal"><span title="Hours in which A was below B">Hours below zero</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {pair.map(({ market, d, why }) => (
+                    <tr key={market} className="border-b border-rule/60" data-ab-row={market}>
+                      <td className="py-1 pr-4">{market}, {node(entity)} less {node(b)}</td>
+                      {d ? (
+                        <>
+                          <td className="py-1 pr-4 text-right tabular-nums" title={`From ${utc(d.first)} to ${utc(d.last)}`}>{count(d.n)}</td>
+                          <td className="py-1 pr-4 text-right tabular-nums" title={`The hour starting ${whenWords(d.minAt, m.iso)}`}>{price(d.min)}</td>
+                          <td className="py-1 pr-4 text-right tabular-nums" data-ab-mean={market}>{price(d.mean)}</td>
+                          <td className="py-1 pr-4 text-right tabular-nums">{price(d.median)}</td>
+                          <td className="py-1 pr-4 text-right tabular-nums" title={`The hour starting ${whenWords(d.maxAt, m.iso)}`}>{price(d.max)}</td>
+                          <td className="py-1 pr-4 text-right tabular-nums">{count(d.below)}</td>
+                        </>
+                      ) : <td colSpan={6} className="py-1 pr-4 text-xs text-muted">no data: {why ?? "no hour held whole by both"}</td>}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
+        </section>
+      ) : null}
     </Brand>
   );
 }

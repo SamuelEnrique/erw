@@ -192,6 +192,13 @@ export function dayWords(day: string | null | undefined): string {
   const d = new Date(`${day}T12:00:00Z`);
   return `${DOW[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
 }
+/** Decided by chain 795 on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md): the heading of the day forecast names
+ * the day drawn, from the files' own target days and never from the clock (it read "Tomorrow", which is wrong when the
+ * files are a day behind). Two places with two days name both; no file that says its day leaves the words alone. */
+export function dayHeading(targetDays: (string | null | undefined)[]): string {
+  const days = [...new Set(targetDays.filter((d): d is string => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d)))];
+  return days.length ? `Forecast for ${days.map(dayWords).join(" and ")}` : "The day forecast";
+}
 /** "Nov 2026" from "2026-11". */
 export const monthWords = (key: string) => (/^\d{4}-\d{2}$/.test(key) ? `${MON[Number(key.slice(5, 7)) - 1]} ${key.slice(0, 4)}` : key);
 /** "17:00" from 17. */
@@ -296,6 +303,21 @@ export function scoresOf(scores: ScoresFile | null, place: string, series: Serie
     out.set(cut, g);
   }
   return out;
+}
+/** Chain 795: the rows of one series and one cut for every place, in one pass over the score file: place, then method. For
+ *  the day's peak (series "demand_peak") the file's `hours` is the count of days. Null when the file holds no such row. */
+export function scoresByPlace(scores: ScoresFile | null, series: string, cut: string): Map<string, Map<string, Score>> | null {
+  if (!scores || scores.example === true) return null;
+  const col = (n: string) => scores.rows_columns.indexOf(n);
+  const c = { place: col("place"), series: col("series"), method: col("method"), cut: col("cut"), hours: col("hours"), mae: col("mae"), mape: col("mape"), held: col("held") };
+  const out = new Map<string, Map<string, Score>>();
+  scores.rows.forEach((r, i) => {
+    if (r[c.series] !== series || r[c.cut] !== cut) return;
+    const place = String(r[c.place]);
+    if (!out.has(place)) out.set(place, new Map());
+    out.get(place)!.set(String(r[c.method] ?? ""), { i, hours: numOf(r[c.hours]), mae: numOf(r[c.mae]), mape: numOf(r[c.mape]), held: strOf(r[c.held]) });
+  });
+  return out.size ? out : null;
 }
 /** The cuts that are one row each (or one row an event), in the order the page lists them under the month and hour
  *  tables. `last_2_years` came with the contract's change of 26 November: the 730 days a place's method is chosen on. */

@@ -88,11 +88,31 @@ anywhere else:
   hours, min, mean, max. The two markets' means in the rows above are over different hours, so their difference is not
   this figure (on 16 November 2026 at 23:20 UTC, ERCOT's Hub Average: 0.55 over 607 hours, against -0.01 from the two
   means).
+- **On-peak and off-peak** (ranked entry 98, decided by chain 795 on 29 November 2026,
+  `docs/reviews/rulings-decided-2026-11-29.md`). Each market's row is followed by two, the same intervals split by the start
+  of each in the grid's own clock: on-peak, the hours ending 7 to 22 on Monday to Friday (CAISO: Monday to Saturday) that are
+  not one of NERC's six holidays, and off-peak, every other; each with its count, low, mean and high, and the two counts add
+  to the market's. The rule is the price board's (`docs/methods/price_board.md`, decision 2) and is written nowhere else:
+  `warehouse/derived/price_board.py --peak-calendar` writes its hours, days and holidays to `site/data/peak_calendar.json`
+  (2024 to 2035), which the page reads (`site/lib/peakblock.ts`); a test holds the file equal to the code and the page's
+  split equal to the code's. The board's own on-peak means are of complete operating days and these are of the intervals
+  held, so a day part held is in these and not in those. SPP has no real time on this page, so its day-ahead alone is split.
 - **Words.** The hub by name beside its code ("ERCOT, West hub", the names of `site/lib/pricecompare.ts`), and each
   variable in words with its code on hover (`site/lib/pricehub.ts`, `VARIABLE_WORDS`).
 - **SPP's real time.** The live set holds SPP's 15-minute real-time hub prices in `iso_rtm_hub_prices` since 24 September
   2026; `markets.json` names no real-time table for SPP, so the SPP hubs' pages draw none and say why. Whether to name it
   is the read's ruling (row 14).
+
+### Two hubs compared, A less B
+
+Ranked entry 113, decided by chain 795 on 29 November 2026 (`docs/reviews/rulings-decided-2026-11-29.md`). Under its table
+a hub's page has a list of the grid's other hubs and zones, those the first tab lists (`latest_prices` and the last day of
+the grid's day-ahead table). Choosing one, B (the address's `?b=`), draws a row for real time and one for day-ahead: each
+hour's price at the page's hub, A, less the same hour's at B, over the hours of the last 30 days both hold whole (an hour
+is the mean of its intervals and is taken only when every interval is held), with the count of hours, the low, the mean,
+the median, the high and the hours in which A was below B (`site/lib/hubpair.ts`). The differences are rounded once, when
+printed, to a cent. No other figure of the page moves. A held grid has no list. Because the choice is in the address the
+page is drawn at each request, as `/prices` is; its reads are cached an hour.
 
 On the first tab a grid whose tables are held (NYISO, ISO-NE, and MISO's rows) shows its main hub or zone with each price
 cell "license needed", the publisher's words on hover.

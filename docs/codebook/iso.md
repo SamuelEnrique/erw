@@ -280,7 +280,7 @@ Variables (14):
 | `mw_waiting` | MW of the positions still waiting | MW | 741 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `mw_withdrawn` | MW of the positions withdrawn | MW | 662 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `positions_entered` | Positions that entered the queue in the year | count | 741 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
-| `positions_operating` | Of those, positions that reached operation (completed; for ERCOT a signed interconnection agreement) | count | 741 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
+| `positions_operating` | Of those, positions that reached operation (completed; for ERCOT a day of approval to synchronize) | count | 741 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `positions_status_not_stated` | Of those, positions the ISO lists with no status | count | 741 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `positions_waiting` | Of those, positions still waiting (active or suspended) | count | 741 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |
 | `positions_withdrawn` | Of those, positions withdrawn (none held for ERCOT) | count | 677 | 1989-01-01T00:00:00Z | 2026-01-01T00:00:00Z |

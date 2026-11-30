@@ -128,6 +128,18 @@ def csv_capture_build():
     return m.group(1), m.group(2)
 
 
+def csv_states():
+    """What the CSV's own header says of it: (rows, last hour, blank hours, months). Session 11200 (chain 760, five-tools
+    data request 87): the rows are held to their own header, not to the export of 7 October 2026 (72,384 rows to
+    2026-10-03T04:00:00Z, 72 blank hours, 100 months), so an export of another day passes and the generator group can run."""
+    text = " ".join(csv_text()[0])
+    found = [re.search(p, text) for p in (r"\((\d+) rows\)", r"its last hour (\d{4}-\d\d-\d\dT\d\d:00:00Z)",
+                                          r"is blank \((\d+) hours\)", r"each of (\d+) months")]
+    if not all(found):
+        raise AssertionError("the CSV's header does not state its rows, its last hour, its blank hours and its months")
+    return int(found[0].group(1)), found[1].group(1), int(found[2].group(1)), int(found[3].group(1))
+
+
 def frozen_path():
     return os.path.join(FIGURES, csv_capture_build()[0][:10], "generator_capture_months.json")
 
@@ -363,7 +375,7 @@ class TheExport(unittest.TestCase):
         self.assertLess(len(raw), 5 * 1024 * 1024)
         self.assertEqual(self.columns, COLUMNS)
         self.assertEqual(len(self.comments), HEADER_LINES)
-        self.assertEqual(len(self.rows), ROWS)
+        self.assertEqual(len(self.rows), csv_states()[0])                   # the count its own header states
         self.assertTrue(all(len(r) == len(COLUMNS) for r in self.rows))
         for c in self.comments:
             self.assertTrue(c.startswith("# "))
@@ -373,7 +385,7 @@ class TheExport(unittest.TestCase):
         text = "\n".join(self.comments)
         for words in ("iso_rtm_hub_prices", "ercot_all_hub_prices_history", "eia860m_operating_generators", "eia860m_retired_generators", "_ERCO.xlsx",
                       "Retrieved (UTC)", "sha256", "Exported:", "HB_HUBAVG", "Adjusted SUN Gen", "merchant_snapshot.json", "capture.json", "one flag is kept",
-                      "one column of each is kept", f"({ROWS} rows)", "License: public"):
+                      "one column of each is kept", f"({len(self.rows)} rows)", "License: public"):
             self.assertIn(words, text)
 
     def test_the_gitattributes_keep_the_three_files_lf(self):
@@ -391,13 +403,16 @@ class TheExport(unittest.TestCase):
 
     def test_the_hours_run_unbroken_from_the_first_to_the_last(self):
         first = datetime(2018, 7, 1, 5, tzinfo=timezone.utc)
-        for i in (0, 1, 1000, ROWS // 2, ROWS - 2, ROWS - 1):
+        n, last, _, _ = csv_states()
+        for i in (0, 1, 1000, n // 2, n - 2, n - 1):
             self.assertEqual(self.rows[i][0], (first + timedelta(hours=i)).strftime("%Y-%m-%dT%H:%M:%SZ"))
-        self.assertEqual(self.rows[-1][0], "2026-10-03T04:00:00Z")
+        self.assertEqual(self.rows[-1][0], last)                         # the last hour its header states
+        self.assertTrue(last[11:13] in ("04", "05"))                     # a local day's last hour starts at 04 or 05 UTC
         hours = [r[0] for r in self.rows]
         self.assertEqual(hours, sorted(hours))
-        self.assertEqual(len(set(hours)), ROWS)                          # sorted, distinct, and as many as the span holds: no hour is missing
-        self.assertEqual(int((datetime(2026, 10, 3, 4, tzinfo=timezone.utc) - first).total_seconds() // 3600) + 1, ROWS)
+        self.assertEqual(len(set(hours)), n)                             # sorted, distinct, and as many as the span holds: no hour is missing
+        end = datetime.strptime(last, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        self.assertEqual(int((end - first).total_seconds() // 3600) + 1, n)
 
     def test_the_local_day_and_month_are_central_time(self):
         try:
@@ -412,12 +427,21 @@ class TheExport(unittest.TestCase):
         for r in self.rows:
             self.assertEqual(r[1][:7], r[2])
             days[r[1]] = days.get(r[1], 0) + 1
-        self.assertEqual(sorted(d for d, n in days.items() if n == 23), [f"{y}-03-{d:02d}" for y, d in
-                         ((2019, 10), (2020, 8), (2021, 14), (2022, 13), (2023, 12), (2024, 10), (2025, 9), (2026, 8))])
-        self.assertEqual(sorted(d for d, n in days.items() if n == 25), [f"{y}-11-{d:02d}" for y, d in
-                         ((2018, 4), (2019, 3), (2020, 1), (2021, 7), (2022, 6), (2023, 5), (2024, 3), (2025, 2))])
+        # session 11200 (five-tools request 87): the short and long days are Chicago's own clock changes in the span the
+        # rows cover (from 10 March 2019 and 4 November 2018 on), worked out from the time zone, not listed for one export
+        def length(day):
+            d0 = datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=tz)
+            return int(((d0 + timedelta(days=1)).replace(tzinfo=tz).astimezone(timezone.utc) - d0.astimezone(timezone.utc)).total_seconds() // 3600)
+        span = [(datetime(2018, 7, 1) + timedelta(days=k)).strftime("%Y-%m-%d") for k in range(
+            (datetime.strptime(max(days), "%Y-%m-%d") - datetime(2018, 7, 1)).days + 1)]
+        self.assertEqual(sorted(d for d, n in days.items() if n == 23), [d for d in span if length(d) == 23])
+        self.assertEqual(sorted(d for d, n in days.items() if n == 25), [d for d in span if length(d) == 25])
+        self.assertIn("2019-03-10", days)                                # the first short day and the first long day are in it
+        self.assertEqual(days["2019-03-10"], 23)
+        self.assertEqual(days["2018-11-04"], 25)
         self.assertEqual(set(days.values()), {23, 24, 25})               # the first and the last local day are whole too
-        self.assertEqual((min(days), max(days)), ("2018-07-01", "2026-10-02"))
+        last = datetime.strptime(csv_states()[1], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(tz)
+        self.assertEqual((min(days), max(days)), ("2018-07-01", last.strftime("%Y-%m-%d")))
 
     def test_the_values(self):
         months, blank = {}, 0
@@ -435,9 +459,9 @@ class TheExport(unittest.TestCase):
             m = months.setdefault(month, dict(nameplate=set(), flags=set()))
             m["nameplate"].add(nameplate)
             m["flags"].add(flag)
-        self.assertEqual(blank, 72)
+        self.assertEqual(blank, csv_states()[2])                         # the blank hours its header states (72 on 7 October)
         self.assertTrue(any(f"is blank ({blank} hours)" in c for c in self.comments))
-        self.assertEqual(len(months), 100)
+        self.assertEqual(len(months), csv_states()[3])                   # the months its header states (100 on 7 October)
         self.assertEqual((min(months), max(months)), ("2018-07", "2026-10"))
         self.assertTrue(all(len(m["nameplate"]) == 1 and len(m["flags"]) == 1 for m in months.values()))
         self.assertEqual(sorted(m for m, v in months.items() if v["flags"] == {"1"}), [prev_month("2026-09", k) for k in range(11, -1, -1)])

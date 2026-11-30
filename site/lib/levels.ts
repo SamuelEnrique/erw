@@ -40,7 +40,15 @@ function localMidnight(day: string): number {
   throw new Error(`no local midnight for ${day}`);
 }
 
-export const FAMOUS: Level[] = (famous.levels as Level[]).map((l) => l);
+/** Session 7718, decided by chain 795 on 29 November 2026: the August 2023 heat day's
+ *  line says it held ERCOT's highest hour of 2023, from the warehouse's own row: ercot_zone_load_hourly, entity
+ *  ercot:system (ERCOT's Hourly Load Data Archives), 85,464.12 MW in the hour from 2023-08-10T22:00:00Z, the highest of
+ *  2023's 8,760 hours held. Potomac Economics' 2023 State of the Market Report, page 8, gives
+ *  85.7 GW for the same day; the warehouse's own figure is used. The rest of the line is the builder's. */
+export const DAY_RECORDS: Record<string, string> = {
+  heat: " It held ERCOT's highest hour of 2023: 85,464 MW in the hour from 5 p.m. Central (ERCOT's hourly load archive).",
+};
+export const FAMOUS: Level[] = (famous.levels as Level[]).map((l) => (DAY_RECORDS[l.slug] ? { ...l, why: l.why + DAY_RECORDS[l.slug] } : l));
 
 type Row = { ts_utc: string; value: number; retrieved_at?: string; source?: string; source_url?: string };
 

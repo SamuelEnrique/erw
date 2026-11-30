@@ -30,11 +30,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FIELDS = [
     ("peakKw", 0, 1e6, False, None),
     ("demandCharge", 0, 500, True, None),
-    ("peakRate", 0, 5, True, None),
-    ("offPeakRate", 0, 5, True, None),
+    ("peakRate", 0, 1, True, None),   # USD 1 a kWh (entry 115)
+    ("offPeakRate", 0, 1, True, None),
     ("batteryKw", 0, 1e6, False, None),
     ("batteryKwh", 0, 1e7, False, None),
-    ("peakHours", 0, 24, False, "2"),
+    ("peakHours", 0, 24, False, "4"),   # Seattle City Light's peak-rate hours (entry 10)
     ("days", 0, 31, True, "21"),
     ("roundTrip", 1, 100, False, "86"),
 ]
@@ -66,12 +66,15 @@ def read_all(typed):
 def saving(x):
     """The note, section 3: the nine numbers to every figure of the page."""
     eta = x["roundTrip"] / 100.0
-    by_power, by_energy, by_peak = x["batteryKw"], x["batteryKwh"] / x["peakHours"], x["peakKw"]
+    # rule 1: a battery of 4 hours or more is counted at 85 percent of its power, a shorter one at all of it
+    long = x["batteryKwh"] >= 4 * x["batteryKw"]
+    by_power, by_energy, by_peak = (0.85 if long else 1.0) * x["batteryKw"], x["batteryKwh"] / x["peakHours"], x["peakKw"]
     shaved = min(by_power, by_energy, by_peak)
     # a tie is named in this order: the peak itself, then the power, then the energy
     limit = "your peak itself" if shaved == by_peak else "the battery's power" if shaved == by_power else "the battery's energy"
     demand = shaved * x["demandCharge"]
-    out_full, in_full = x["batteryKwh"], x["batteryKwh"] / eta
+    out_full = min(x["batteryKwh"], x["peakKw"] * x["peakHours"])   # no more than the peak through its hours (rule 4)
+    in_full = out_full / eta
     per_day = out_full * x["peakRate"] - in_full * x["offPeakRate"]
     shifts = per_day > 0
     for_peak = shaved * x["peakHours"]
@@ -82,7 +85,7 @@ def saving(x):
         energy = (out_kwh * x["peakRate"] - in_kwh * x["offPeakRate"]) * x["days"]
     month = demand + energy
     return {
-        "shaved": shaved, "limit": limit, "by_energy": by_energy, "demand": demand, "demand_before": x["peakKw"] * x["demandCharge"],
+        "shaved": shaved, "by_power": by_power, "long": long, "limit": limit, "by_energy": by_energy, "demand": demand, "demand_before": x["peakKw"] * x["demandCharge"],
         "hours": x["batteryKwh"] / x["batteryKw"], "shifts": shifts, "per_day": per_day, "out_kwh": out_kwh, "in_kwh": in_kwh,
         "energy": energy, "month": month, "year": 12 * month, "break_even": x["offPeakRate"] / eta, "for_peak": for_peak,
     }
@@ -104,9 +107,11 @@ def figures(typed):
         "tile_year": s["year"], "tile_month": s["month"],
         "tile_demand": s["demand"], "tile_shaved_kw": s["shaved"], "tile_peak_kw": x["peakKw"], "tile_demand_before": s["demand_before"],
         "tile_energy": s["energy"], "tile_out_kwh": s["out_kwh"], "tile_in_kwh": s["in_kwh"], "tile_days": x["days"],
-        "how_peak_hours": x["peakHours"], "how_power_kw": x["batteryKw"], "how_energy_kw": s["by_energy"], "how_peak_kw": x["peakKw"],
+        "how_peak_hours": x["peakHours"], "how_power_kw": s["by_power"], "how_energy_kw": s["by_energy"], "how_peak_kw": x["peakKw"],
         "how_shaved_kw": s["shaved"], "how_limit": s["limit"], "how_demand_charge": x["demandCharge"], "how_demand": s["demand"],
     }
+    if s["long"]:
+        f["how_rated_kw"] = x["batteryKw"]
     if s["shifts"]:
         f.update({"shift_out_kwh": s["out_kwh"], "shift_in_kwh": s["in_kwh"], "shift_per_day": s["per_day"], "shift_month": s["energy"], "shift_days": x["days"]})
     else:
@@ -166,7 +171,7 @@ def headline(cases):
 
 
 def seasons(cases):
-    """The note, section 6: the page's year is twelve of the month typed. Salt River Project's E-32 prices three
+    """The note, section 6: the page's year is twelve of the month typed, or the sum over the seasons typed. Salt River Project's E-32 prices three
     seasons (two summer peak months, four summer, six winter), so the same battery's year by the plan's own seasons
     is set beside twelve of each month."""
     months = [("srp-e32-summer-peak", 2), ("srp-e32-summer", 4), ("srp-e32-winter", 6)]
@@ -195,8 +200,8 @@ def crosscheck(cases):
               f"demand saving {s['demand']:.2f}, energy saving {s['energy']:.2f}, demand over energy {over}; "
               f"demand charge {'at or above' if x['demandCharge'] >= 15 else 'below'} USD 15 per kW")
     _c, x, s = case(cases, "sce-tou-gs-2-b-2013-summer")
-    print(f"sce-tou-gs-2-b-2013-summer at 85 percent of the battery's power (NREL's expectation for four hours): "
-          f"demand saving {0.85 * x['batteryKw'] * x['demandCharge']:.2f} against the tool's {s['demand']:.2f}")
+    print(f"sce-tou-gs-2-b-2013-summer at the whole of the battery's power, as the tool counted it until 29 November 2026: "
+          f"demand saving {x['batteryKw'] * x['demandCharge']:.2f} against the tool's {s['demand']:.2f} (85 percent, NREL's expectation for four hours)")
     return 0
 
 

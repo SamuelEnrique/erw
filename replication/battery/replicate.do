@@ -8,7 +8,7 @@
 
 * Expected values (session 304, 19 October 2026): what this file displays at the page's defaults, equal to the page value by value;
 
-* the Python mirror beside it printed these lines on 19 October 2026:
+* the Python mirror beside it printed these lines for the window November 2025 to October 2026, as written on 26 November 2026 (session 10000; the lines of 19 October 2026 were those of the window October 2025 to September 2026):
 
 *   last twelve months, all streams, USD per kW: 80.40
 

@@ -9,7 +9,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { SUPPLY_DECISIONS } from "@/lib/decisions";
 import fileJson from "@/data/supply.json";
-import { HEADLINE, PLACEHOLDER, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
+import { HEADLINE, PLACEHOLDER, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, burnPair, type BurnPair, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
 import { licenseGridTitle, licenseHeldGrids } from "@/lib/license";
 import { GRID_CHOICES, gridHref } from "@/lib/gridtool";
 
@@ -27,6 +27,9 @@ const file = holdRows(withPlaceWords(withUnitWords(fileJson as unknown as Supply
 // session 7541: the grids of the fuel burned for power, each with the Grid page's Mix (generation by every source) and
 // Network (what it takes from and sends to each neighbour, the last twelve months) views
 const BURN_GRIDS = GRID_CHOICES.filter((g) => g.slug !== "us48");
+const burnLabel = (slug: string) => BURN_GRIDS.find((g) => g.slug === slug)?.label ?? slug;
+/** The change of source a mean over the common weeks crosses (California's), in the words of the rows above; null when none. */
+const pairJoin = (ab: { a: string; b: string }, p: BurnPair) => [ab.a, ab.b].map((g) => { const r = file.rows.find((x) => x.id === `burn-${g}-${p.fuel}`); return r ? joinWords(r, p.from) : null; }).find((w) => w) ?? null;
 const LAST_YEAR = "The value 52 weeks before for a weekly series (364 days, the same weekday, or the nearest within 3 days), as EIA's storage report sets a week beside the same week a year before; the same month a year before for a monthly series. The price board's Year takes the newest value at least 365 days before, so for a weekly series its base can be a week older: the date of each base is on hover in both";
 const LAST_52 = "The last 52 values held: 52 weeks for a weekly series, 52 months (over four years) for a monthly one. A week or month not held is left out and the line closes over it, so a line can span more than 52 steps; each point's date is on hover";
 // session 10222 (the supply audit, finding 3): what the five-year average is, and where it is not the season
@@ -72,7 +75,7 @@ function Surprise({ row }: { row: Row }) {
   );
 }
 
-function Table({ group, c }: { group: Group; c: Choice }) {
+function Table({ group, c, ab = null }: { group: Group; c: Choice; ab?: { a: string; b: string; rows: BurnPair[] } | null }) {
   const rows = rowsOf(file, group.id);
   const pos = group.id === "position";
   return (
@@ -142,12 +145,66 @@ function Table({ group, c }: { group: Group; c: Choice }) {
           </tbody>
         </table>
       </div>
+      {/* two grids side by side over the weeks both hold (decided by chain 795 on 29 November 2026, ranked entry 103) */}
+      {group.id === "burn" ? (
+        <div id="ab" className="mt-3 border border-rule bg-paper px-3 py-2 text-sm" data-burn-ab={ab ? `${ab.a}|${ab.b}` : "none"}>
+          <form method="get" action="/supply#ab" className="mb-2 flex flex-wrap items-end gap-2" title="Two grids' fuel burned for power set side by side over the weeks both hold. The table above sets each grid's own newest week in one column, and two grids' newest weeks can differ">
+            {c.groups.length ? <input type="hidden" name="g" value={c.groups.join(",")} /> : null}
+            {c.s ? <input type="hidden" name="s" value={c.s} /> : null}
+            {(["a", "b"] as const).map((k) => (
+              <label key={k} className="block">
+                <span className="font-semibold">Grid {k.toUpperCase()}</span>{" "}
+                <select name={`burn${k}`} defaultValue={ab ? ab[k] : ""} className="border border-rule bg-white px-2 py-1">
+                  <option value="">Choose</option>
+                  {BURN_GRIDS.map((g) => <option key={g.slug} value={g.slug}>{g.label}</option>)}
+                </select>
+              </label>
+            ))}
+            <button type="submit" className="border border-rule bg-white px-2 py-1">Side by side</button>
+          </form>
+          {/* session 8401 (browser row 366): the table scrolls inside its own frame, as the burn table above does; without
+              one its six cells a row, each figure on one line, made the page 490 px wide on a 390 px phone. The frame's
+              fade is on the box's own colour (app/tokens.css, [data-burn-ab]) */}
+          {ab ? (ab.rows.length ? (
+            <div className="overflow-x-auto">
+            <table className="border-collapse text-sm tabular-nums">
+              <thead><tr className="text-[10px] uppercase tracking-wide text-muted">
+                <th className="py-1 pr-3 text-left font-normal">Fuel</th>
+                <th className="pr-3 text-right font-normal" title="The newest week both grids hold">Common week</th>
+                <th className="pr-3 text-right font-normal">{burnLabel(ab.a)}</th><th className="pr-3 text-right font-normal">{burnLabel(ab.b)}</th>
+                <th className="pr-3 text-right font-normal">A less B</th>
+                <th className="pr-3 text-right font-normal" title="The means over every week both grids hold, in the rows' last 52 weeks">Means over the common weeks</th>
+              </tr></thead>
+              <tbody>
+                {ab.rows.map((p) => (
+                  <tr key={p.fuel} className="border-t border-rule" data-burn-ab-row={p.fuel}>
+                    <td className="py-1 pr-3"><span title={`Fuel burned for power, ${p.unit}, derived from EIA-930's hourly generation at stated heat rates, as the rows above, which set each grid's own newest week in one column.`}>{p.fuel.replace("-", " ")}</span></td>
+                    <td className="pr-3 text-right">{dateWords(p.week)}</td>
+                    <td className="pr-3 text-right" data-burn-ab-a={p.fuel}>{fmt(p.a, p.unit)}</td>
+                    <td className="pr-3 text-right" data-burn-ab-b={p.fuel}>{fmt(p.b, p.unit)}</td>
+                    <td className="pr-3 text-right">{signed(p.a - p.b, p.unit, p.a)}</td>
+                    <td className="pr-3 text-right" title={`over ${p.weeks} weeks, from the week ending ${dateWords(p.from)}${pairJoin(ab, p) ? `. ${pairJoin(ab, p)}` : ""}`}>{fmt(p.meanA, p.unit)} and {fmt(p.meanB, p.unit)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            </div>
+          ) : <p>The two grids hold no common week of any fuel.</p>) : null}
+        </div>
+      ) : null}
+      {group.id === "burn" ? <span data-burn-ab-end="1"></span> : null}
     </section>
   );
 }
 
 export default async function Supply({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const c = choiceOf(await searchParams, file);
+  const q = await searchParams;
+  // two grids' burn rows over the weeks both hold (chain 795). `burna` and `burnb`, not `a` and `b`: the section "The
+  // whole country" below reads `b` as its second region
+  const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
+  const slugs: string[] = BURN_GRIDS.map((g) => g.slug), ga = one(q.burna), gb = one(q.burnb);
+  const ab = ga && gb && ga !== gb && slugs.includes(ga) && slugs.includes(gb) ? { a: ga, b: gb, rows: burnPair(file, ga, gb) } : null;
   const shown = file.groups.filter((g) => !c.groups.length || c.groups.includes(g.id));
   const open = c.s ? file.rows.find((r) => r.id === c.s) ?? null : null;
   const head = HEADLINE.map((id) => file.rows.find((r) => r.id === id && r.status === "ok")).filter((r): r is Row => !!r);
@@ -236,7 +293,7 @@ export default async function Supply({ searchParams }: { searchParams: Promise<R
         </section>
       ) : null}
 
-      {shown.map((g) => <Table key={g.id} group={g} c={c} />)}
+      {shown.map((g) => <Table key={g.id} group={g} c={c} ab={g.id === "burn" ? ab : null} />)}
       {/* session 8430 (chain 503): EIA's thirteen regions, from the data machine's files of the whole country; it stands
           between its own marks, reads its own choices of the address (region, b, year) and carries this page's (g, s) */}
       <SupplyCountry searchParams={searchParams} keep={{ g: c.groups.join(","), s: c.s ?? "" }} />

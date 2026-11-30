@@ -29,6 +29,8 @@ export function params(): Params {
   const slimEc = Object.fromEntries(Object.entries(ec).map(([t, v]) => [t, {
     base_usd_per_kw: v.base_usd_per_kw, case_mw: v.case_mw, dollar_year: v.dollar_year, construction_months: v.construction_months,
     operating_life_years: v.operating_life_years, case: (v as unknown as { case: number }).case,
+    // session 11412 (changes since the audits, /impact finding 2): forecastui's aeo() reads the study's address, so it is kept
+    source_url: (v as unknown as { source_url?: string }).source_url,
     states: Object.fromEntries(Object.entries(v.states).map(([s, x]) => [s, { usd_per_kw: x.usd_per_kw, cities: x.cities.map((c) => ({ city: c.city, usd_per_kw: c.usd_per_kw })) }])),
   }]));
   const jc = jediCosts.technologies as unknown as Params["jediCosts"]["technologies"];
@@ -45,7 +47,7 @@ export function params(): Params {
     op_years: r.op_years, built_before: r.built_before,
     years: r.years, usd_per_mw_min: r.usd_per_mw_min, usd_per_mw_max: r.usd_per_mw_max, default_usd_per_mw: r.default_usd_per_mw,
     exempt_years: r.exempt_years, adds_to_property: r.adds_to_property, exempt_share: r.exempt_share, until_year: r.until_year,
-    above_mw: r.above_mw, below_mw: r.below_mw, exempt_steps: r.exempt_steps, abates: r.abates })) }]));  // fault 15: every field of PropertyRule kept (Kansas's years were dropped)
+    above_mw: r.above_mw, below_mw: r.below_mw, exempt_steps: r.exempt_steps, abates: r.abates, years_from: (r as { years_from?: "operation" }).years_from })) }]));  // fault 15: every field of PropertyRule kept (Kansas's years were dropped)
   return {
     jediCosts: { technologies: slimJc } as Params["jediCosts"],
     eiaCapex: { technologies: slimEc } as unknown as Params["eiaCapex"],
@@ -59,7 +61,7 @@ export function params(): Params {
     coal: { capacity_factor: coal.capacity_factor },
     biopower: { capacity_factor: biopower.capacity_factor },
     csp_trough: { capacity_factor: cspTrough.capacity_factor },
-    exemptions: { states: Object.fromEntries(Object.entries(exemptions.states).map(([s, v]) => [s, Object.fromEntries(Object.entries(v).map(([t, e]) => [t, { exempt_pct: e.exempt_pct, tip: (e as { tip?: string }).tip }]))])) } as Params["exemptions"],
+    exemptions: { states: Object.fromEntries(Object.entries(exemptions.states).map(([s, v]) => [s, Object.fromEntries(Object.entries(v).map(([t, e]) => [t, { exempt_pct: e.exempt_pct, tip: (e as { tip?: string }).tip, exempt_of: (e as { exempt_of?: string }).exempt_of }]))])) } as Params["exemptions"],
   };
 }
 
@@ -71,7 +73,8 @@ export function dcParams(): DcParams {
   const A = announced as unknown as { defaults: DcParams["announced"]["defaults"] };
   const W = wages as unknown as { year: number; states: Record<string, { operations?: { per_job_usd: number }; construction?: { per_job_usd: number } }> };
   return {
-    announced: { defaults: A.defaults, computed: (announced as unknown as { computed?: string }).computed },
+    announced: { defaults: A.defaults, computed: (announced as unknown as { computed?: string }).computed,
+      left_out: (announced as unknown as { left_out?: { rows: string[]; why: string } }).left_out },
     rules: dcRules as unknown as DcParams["rules"],
     wages: { year: W.year, states: Object.fromEntries(Object.entries(W.states).map(([s, v]) => [s, {
       ...(v.operations ? { operations: { per_job_usd: v.operations.per_job_usd } } : {}),

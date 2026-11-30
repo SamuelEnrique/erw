@@ -33,7 +33,8 @@ export type Card = {
 };
 export type CardStatistics = {
   session?: number;
-  round?: { name?: string; claims_tested: number; claims_passing: number; alpha?: number; method?: string; caveat?: string; claims_of_this_card?: number;
+  // chain 795: a deep hunt's draft counts the whole hunt; not_held says why the count is not held, q_not_held why its q-value is not
+  round?: { name?: string; not_held?: string; q_not_held?: string; families?: number; claims_tested: number | null; claims_passing: number | null; alpha?: number; method?: string; caveat?: string; claims_of_this_card?: number;
     q_bh?: Record<string, number> | number | null; p_trend?: number | null };
   newey_west?: { rows: { spec: string; label: string; numbers_key: string; coef: number; se_hc1: number; p_hc1: number; se_nw: number; p_nw: number; nw_lag: number; n: number }[]; rule?: string; words?: string };
   shape?: { step_better: boolean; break_year: number | string; before: number; after: number; words: string } | null;

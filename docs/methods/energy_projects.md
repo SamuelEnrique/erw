@@ -154,14 +154,14 @@ The status is the queue connector's (`STATUS_MAP` of `warehouse/connectors/iso_q
 
 | ISO | Withdrawn | Operating | Still waiting |
 |---|---|---|---|
-| ERCOT | none held: its GIS report lists active and completed positions only | Completed | Active |
+| ERCOT | none held: its GIS report lists active and completed positions only | a day of approval to synchronize (Approved for Synchronization; below) | Active, IA Signed |
 | CAISO | WITHDRAWN | COMPLETED | ACTIVE |
 | NYISO | Withdrawn | Completed | Active |
 | MISO | Withdrawn | Done, LEGACY: Done | Active, Pending Revision Approval, Pending Transfer |
 | SPP | WITHDRAWN, TERMINATED | IA FULLY EXECUTED/COMMERCIAL OPERATION | IA FULLY EXECUTED/ON SCHEDULE, IA PENDING, DISIS STAGE, FACILITY STUDY STAGE, SPECIAL STUDY, ERAS, ICS; and IA FULLY EXECUTED/ON SUSPENSION (suspended) |
 | ISO-NE | Withdrawn | Completed | Active |
 
-- **ERCOT's "Completed" is not ERCOT's word (session 7518, 16 November 2026).** ERCOT's report has no status column. The library the connector reads it through (gridstatus 0.36.0, `ercot.py`) writes "Completed" when the report's "IA Signed" day is filled and "Active" when it is empty, and takes the actual in-service date from "Approved for Synchronization". So ERCOT's operating group in `iso_queue_statistics` is the positions with a signed interconnection agreement, built or not (on the pull of 30 September 2026, all 44 of entry year 2025 have a projected operation day still to come), and its waiting group those with none. The table is unchanged; `/explore/interconnection` heads the two "Agreement signed" and "No agreement yet" for ERCOT, and a request to the data machine asks for the group to be read from the day of approval to synchronize ([`interconnection_explorer.md`](interconnection_explorer.md), "ERCOT's two statuses"). What the library's "Completed" stands on for NYISO and ISO-NE was not read.
+- **ERCOT's "Completed" is not ERCOT's word (session 7518, 16 November 2026).** ERCOT's report has no status column. The library the connector reads it through (gridstatus 0.36.0, `ercot.py`) writes "Completed" when the report's "IA Signed" day is filled and "Active" when it is empty, and takes the actual in-service date from "Approved for Synchronization". So until chain 795 ERCOT's operating group in `iso_queue_statistics` was the positions with a signed interconnection agreement, built or not (on the pull of 30 September 2026, all 44 of entry year 2025 have a projected operation day still to come), and its waiting group those with none. Decided by chain 795 on 29 November 2026: the operating group is the positions the report gives a day of approval to synchronize, in every pull, and a signed agreement without that day is waiting (entry year 2022, 115 positions to 15; 2025, 55 to 0); `/explore/interconnection` heads it "Approved to synchronize" ([`interconnection_explorer.md`](interconnection_explorer.md), "ERCOT's two statuses"). What the library's "Completed" stands on for NYISO and ISO-NE was not read.
 - **Status not stated.** A position the ISO lists with no status (SPP's affected-system requests, and rows of other ISOs whose status cell is blank) is counted as `positions_status_not_stated`, in none of the three.
 - **The entry year** is the year of the ISO's queue date. A position with no queue date is in no year and is counted in the table's header: ERCOT 1, CAISO 0, NYISO 0, MISO 6, SPP 48, ISO-NE 0 (the rebuild of 21 October 2026, below).
 - **The withdrawal rate** is withdrawn positions over positions entered, by count. ERCOT has none (above).
@@ -231,7 +231,7 @@ Since session 7022 (chain 301, the data machine, done-line request 41) the table
 Each number `/map` shows carries its key (`site/components/Num.tsx`), which `site/scripts/check-values.mjs` checks against the live set and `site/scripts/check-methods.mjs` against this note (session 409). The keys the sections above do not name:
 
 - `projects|count|queue|none`: under the map, the queue positions the ERW holds (withdrawn ones among them) that are not on the map, because their county words name no county, city or town of their state, or they state no county or no state.
-- `iso_queue_statistics`, `positions_operating`, `positions_withdrawn`, `positions_waiting`: on the Queues tab, in the table "Every entry year", the positions of the entry year that reached operation, were withdrawn and are still waiting (the columns Operating, Withdrawn and Still waiting).
+- `iso_queue_statistics`, `positions_operating`, `positions_withdrawn`, `positions_waiting`: on the Queues tab, in the table "Every entry year", the positions of the entry year that reached operation, were withdrawn and are still waiting (the columns Operating, Withdrawn and Still waiting); for ERCOT, operating is a day of approval to synchronize (chain 795).
 - `iso_queue_statistics`, `wait_years_median`: the column "Median wait, years", the median years from entry to operation of the year's positions that reached it.
 - `iso_queue_statistics`, `mw_entered`: the column "MW entered", the MW of the positions that entered the queue that year.
 

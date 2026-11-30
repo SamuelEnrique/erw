@@ -55,6 +55,8 @@ HEADLINES = ["peak_iqr", "peak_minus_midday_median", "all_median"]
 BLOCKS = ["overnight", "midday", "peak", "all"]
 STATS = ["min", "q1", "median", "q3", "max"]
 FIGURES = ["all_median", "all_p999", "worst_interval_multiple", "peak_iqr", "peak_minus_midday_median", "midday_min", "n_scarcity", "n_negative", "n_intervals"]
+# The note, section 11 (chain 795): the figures of the section "Means and the traded block beside the medians", in order.
+MEANS = ["peak_median", "peak_mean", "all_median", "all_mean", "all_mean_load_weighted", "traded_median", "traded_mean"]
 # The note, section 10 (session 7516): the 13 figures of the section "Two hubs side by side", in the order drawn.
 SIDE = ["peak_median", "peak_q1", "peak_q3", "peak_iqr", "midday_median", "peak_minus_midday_median", "overnight_median",
         "all_median", "all_p999", "all_max", "n_scarcity", "n_negative", "n_intervals"]
@@ -196,6 +198,10 @@ def view(t, q):
             keys.extend((f"{b}_{s}", y) for s in STATS)
     for v in FIGURES:
         keys.extend((v, y) for y in pair)
+    means = any(t.row(hub, v, y, month) is not None for v in MEANS if v not in ("peak_median", "all_median") for y in pair)
+    if means:
+        for v in MEANS:
+            keys.extend((v, y) for y in pair)
     drawn = [(v, y) for (v, y) in keys if t.row(hub, v, y, month) is not None]
     marks = [f"{y} ({'not held' if not t.held(hub, y, month) else 'partial'})" for y in years if not t.held(hub, y, month) or t.partial(hub, y, month)]
     lo, hi = min(first, second), max(first, second)
@@ -209,6 +215,7 @@ def view(t, q):
         "under": [f"{mark(first)}:"] * 3 if first != second else [],       # the first year under each headline number
         "cells": [mark(y) for _ in BLOCKS for y in pair],                  # the "Period" cell of each block and year
         "thesis_head": ["Figure"] + [mark(y) for y in pair],
+        "means": means,
     }
     # The note, section 10: the second hub (`vs`). None by default; the same hub twice is none; one the annual table
     # does not hold is none and the page says so. The section is drawn when the table holds a row of the second hub for
@@ -365,8 +372,11 @@ def main(argv):
         lists = [(pv.get("headline_first", []), p["under"]),
                  (tables[0]["first_cells"] if tables else None, p["cells"]),
                  (tables[1]["head"] if len(tables) > 1 else None, p["thesis_head"])]
+        at = 2 + (1 if p["means"] else 0)   # the means' table stands between the thesis's figures and the two hubs
+        if p["means"]:
+            lists.append((tables[2]["head"] if len(tables) > 2 else None, p["thesis_head"]))
         if sec is not None and sec["table"]:
-            lists.append((tables[2]["head"] if len(tables) > 2 else None, sec["head"]))
+            lists.append((tables[at]["head"] if len(tables) > at else None, sec["head"]))
         if sec is not None:
             lists.append(([drawn_sec["line"]] if drawn_sec else None, [sec["line"]]))
         for got, want in lists:
@@ -378,7 +388,7 @@ def main(argv):
         bad_marks += len(wrong)
         if wrong:
             why.append(f"{len(wrong)} periods that head a figure are not written as the note says, the first drawn {wrong[0][0]!r} for {wrong[0][1]!r}")
-        if len(tables) != 2 + (1 if sec is not None and sec["table"] else 0):
+        if len(tables) != at + (1 if sec is not None and sec["table"] else 0):
             why.append(f"{len(tables)} tables drawn")
         if (drawn_sec is None) != (sec is None):
             why.append(f"the two-hub section is {'not ' if drawn_sec is None else ''}drawn; by the note it is {'not ' if sec is None else ''}")

@@ -128,7 +128,7 @@ def property_tax(d, i):
         taxed = 1.0
         for r in d["property"]:
             if (r["kind"] == "own_exempt" and x["start"] + x["build"] + i <= r.get("until_year", 9999)
-                    and (r.get("requires") != "option" or x["iaval"]) and (r.get("years") is None or x["build"] + i < r["years"])
+                    and (r.get("requires") != "option" or x["iaval"]) and (r.get("years") is None or (i if r.get("years_from") == "operation" else x["build"] + i) < r["years"])
                     and (r.get("above_mw") is None or mw > r["above_mw"]) and (r.get("below_mw") is None or mw < r["below_mw"])
                     and (r.get("op_years") is None or i < r["op_years"])
                     and (r.get("built_before") is None or x["start"] + x["build"] <= r["built_before"])
@@ -168,6 +168,9 @@ def run(d):
     op = [y["property"] for y in years[x["build"]:]]
     prop_total = tot("property") if all(v is not None for v in op) else None  # a year not held: no total (Kansas after its exemption)
     pv = sum((y[k] or 0) * disc(y["year"]) for y in years for k in (("property",) if prop_total is not None else ()) + ("sales", "income", "severance"))
+    missing = [prop_total, tot("sales")] + ([tot("severance")] if x["tech"] == "natural_gas" else [])
+    if pv == 0 and any(v is None for v in missing):
+        pv = None  # a sum of 0 with a tax not held: the tool says "not held", not 0
     return dict(jobs=tot("jobs"), earnings=tot("earnings"), property=prop_total, sales=tot("sales"), income=tot("income"), severance=tot("severance"), pv_taxes=pv)
 
 
@@ -246,14 +249,14 @@ export function stataOf(P: Params, x: Record<View, Inputs>, rows: Record<View, R
     else {
       if (exemptYears !== null) out.push(`replace property = 0 if !build & i < ${exemptYears}`);
       const fx = d.property.find((rl) => rl.kind === "own_exempt");
-      // Nevada's abatement only with the option on, for its years from the first construction year
+      // Nevada's abatement only with the option on, for its years from the first operating year (years_from)
       const fxOn = fx && (fx.requires !== "option" || xi.iaval) && (fx.above_mw === undefined || xi.mw > fx.above_mw) && (fx.below_mw === undefined || xi.mw < fx.below_mw)
         && (fx.built_before === undefined || xi.start + xi.build <= fx.built_before) && (fx.min_mw === undefined || xi.mw >= fx.min_mw);
       const steps = (st: { until?: number; share: number }[]): string => st.length === 1 || st[0].until === undefined ? `${1 - st[0].share}` : `cond(i < ${st[0].until}, ${1 - st[0].share}, ${steps(st.slice(1))})`;
       const taxedShare = !fx || !fxOn ? "1"
         : fx.exempt_steps ? steps(fx.exempt_steps)
         : fx.op_years !== undefined ? `cond(i < ${fx.op_years}, ${1 - (fx.exempt_share ?? 0)}, 1)`
-        : fx.years !== undefined ? `cond(i < ${fx.years - xi.build}, ${1 - (fx.exempt_share ?? 0)}, 1)`
+        : fx.years !== undefined ? `cond(i < ${fx.years_from === "operation" ? fx.years : fx.years - xi.build}, ${1 - (fx.exempt_share ?? 0)}, 1)`
         : fx.until_year === undefined ? `${1 - (fx.exempt_share ?? 0)}` : `cond(year <= ${fx.until_year}, ${1 - (fx.exempt_share ?? 0)}, 1)`;
       if (xi.own !== null && xi.ownyears) out.push(`replace property = ${spend} * max(0, 1 - i / ${xi.ownyears}) * ${taxedShare} * ${xi.own} / 100 if !build${exemptYears !== null ? ` & i >= ${exemptYears}` : ""}`);
     }
@@ -263,6 +266,7 @@ export function stataOf(P: Params, x: Record<View, Inputs>, rows: Record<View, R
       "egen double t_prop = total(property), missing", "count if !build & missing(property)", "if r(N) > 0 replace t_prop = .", "egen double t_sales = total(sales), missing", "egen double t_sev = total(severance), missing",
       "gen double pvt = (cond(missing(t_prop), 0, cond(missing(property), 0, property)) + cond(missing(sales), 0, sales) + income + cond(missing(severance), 0, severance)) * disc",
       "egen double t_pv = total(pvt)",
+      `if t_pv == 0 & (missing(t_prop) | missing(t_sales)${xi.tech === "natural_gas" ? " | missing(t_sev)" : ""}) replace t_pv = .`,
       `display "Scenario ${P_}"`,
       `display "  jobs       tool ${q(d.totals.jobs)}   do-file " t_jobs[1]`,
       `display "  earnings   tool ${q(d.totals.earnings)}   do-file " t_earn[1]`,

@@ -177,7 +177,8 @@ A second page reads this table: `/explore/demand-growth`, in review and not in t
 explorers (platform tool 5, on the frame session 403 built for `/explore/ercot-peak-premium`). `/demand` stays as it
 was. Where `/demand` reads the site's copy (`data/demand_growth.json`), the explorer reads the table's rows in the live
 set, so every figure it shows is one row, with that row's check key (`series|eia930_demand_growth|<entity>|<variable>|<year>`),
-and `scripts/check-values.mjs` reads it again on five views. It computes nothing.
+and `scripts/check-values.mjs` reads it again on five views. It computes nothing, but for one section of the CAISO view
+since chain 795 ("California: the batteries' charging inside EIA's demand", below).
 
 Two filters, kept in the address:
 
@@ -235,7 +236,7 @@ The choices made on `/explore/demand-growth`, one line each with its session; se
 
 ## The replication (session 7014, chain 301)
 
-`replication/demand/replicate.py` rebuilds every figure of `site/data/demand_growth.json` from EIA-930's nine workbooks by this note alone (the hour dated by its start, California's late hours set back, the screen, the 95 and 90 percent rules, the year to date, the change from 2019 on the last whole year's row) and the counts of hours left out. On the workbooks saved on 2 November 2026: 24,241 of 24,245 equal. The four others are the Lower 48's: one more hour apart from its neighbours (the workbook's last hour, 2026-11-02 04:00 UTC, partly summed on the day of the fetch) and the means of September and October 2026 and the year to date, which move with each day's workbook while EIA fills in the balancing authorities' late hours (October: 460,798.6 MW on 2 November, 460,894.6 in the page built from the fetch of 6 November, 461,062.9 on 9 November). Three rules the note leaves implicit and the replication found: an hour's four neighbours are the nearest hours held and above zero; the hours left out are counted from 2019 to the workbook's last row, EIA's blank last day included (so every area counts 24 blank hours more than its record holds); California's emptied hour of 2 December 2025 has no row and is not counted. The change of a month, hour or cell from 2019 is the change of the two printed means (one decimal). `replicate.do` rebuilds five figures of ERCOT in Stata, its expected values at its top.
+`replication/demand/replicate.py` rebuilds every figure of `site/data/demand_growth.json` from EIA-930's nine workbooks by this note alone (the hour dated by its start, California's late hours set back, the screen, the 95 and 90 percent rules, the year to date, the change from 2019 on the last whole year's row) and the counts of hours left out. On the workbooks saved on 2 November 2026: 24,241 of 24,245 equal. The four others are the Lower 48's: one more hour apart from its neighbours (the workbook's last hour, 2026-11-02 04:00 UTC, partly summed on the day of the fetch) and the means of September and October 2026 and the year to date, which move with each day's workbook while EIA fills in the balancing authorities' late hours (October: 460,798.6 MW on 2 November, 460,894.6 in the page built from the fetch of 6 November, 461,062.9 on 9 November). Three rules the note leaves implicit and the replication found: an hour's four neighbours are the nearest hours held and above zero; the hours left out are counted from 2019 to the newest hour used (since session 11408, the demand audit's finding 5; before, to the workbook's last row, EIA's blank last day included, so every area counted 24 blank hours more than its record holds); California's emptied hour of 2 December 2025 has no row and is not counted. The change of a month, hour or cell from 2019 is the change of the two printed means (one decimal). `replicate.do` rebuilds five figures of ERCOT in Stata, its expected values at its top.
 
 ## The cross-checks (session 7018, chain 301)
 
@@ -287,7 +288,7 @@ This section is the explorer `/explore/demand-growth` as a reader meets it: ever
 
 ### What the page reads
 
-One table, `eia930_demand_growth`, as it stands in the live set (held for review there, license public), and its header lines, for the end of the year-to-date window. It does not read `site/data/demand_growth.json` (that is `/demand`'s copy), the subregion table (`subregion_demand_growth.md`), the FERC Form 714 forecast table (`ferc714_forecast_growth.md`) or the weather-adjusted table. It holds no forecast. It computes nothing: every figure is one row, drawn with that row's check key.
+One table, `eia930_demand_growth`, as it stands in the live set (held for review there, license public), and its header lines, for the end of the year-to-date window. It does not read `site/data/demand_growth.json` (that is `/demand`'s copy), the subregion table (`subregion_demand_growth.md`), the FERC Form 714 forecast table (`ferc714_forecast_growth.md`) or the weather-adjusted table. It holds no forecast. It computes nothing: every figure is one row, drawn with that row's check key. Since chain 795 (29 November 2026) the CAISO view also reads `shoulder_hours_monthly` (`iso:caiso_own`, the batteries' average output by local hour) and draws one section computed from its rows and this table's months: growth with and without the batteries' charging.
 
 ### The views: 8 grids by 39 windows
 
@@ -373,7 +374,7 @@ What "What the table does not hold" above lists, and: any forecast; the subregio
 
 ### The decisions on the page
 
-`site/app/explore/demand-growth/Decisions.tsx`, drawn at the foot of every view: 16 choices, each with its default and its source on hover. The page computes nothing, so none is editable in place.
+`site/app/explore/demand-growth/Decisions.tsx`, drawn at the foot of every view: 16 choices, each with its default and its source on hover. The page computes nothing (but the CAISO view's section on the batteries' charging), so none is editable in place.
 
 | Key | The choice | Default |
 |---|---|---|
@@ -397,7 +398,7 @@ What "What the table does not hold" above lists, and: any forecast; the subregio
 ### For the owner's ruling (each with the default taken)
 
 1. A month the newest year already holds (March 2026) shows its MW and no growth, because the table writes a month's growth on the last whole year's row only. Default: left as it is, and said in the decisions.
-2. California: CAISO's demand grew 4.45 percent from 2019 to 2025 while California's retail sales fell 2.96 percent. Default: both are stated in the decisions block; no figure changed; the data machine is asked to look at EIA's California demand series.
+2. California: CAISO's demand grew 4.45 percent from 2019 to 2025 while California's retail sales fell 2.96 percent. Default: both are stated in the decisions block; no figure changed; the data machine is asked to look at EIA's California demand series. Decided by chain 795 on 29 November 2026 (ranked entry 101): the CAISO view adds growth without the batteries' charging beside the table's, for the windows held; the headline does not move.
 3. The grey lines under the charts, the sections and the headline numbers, and the freshness line's second sentence, are drawn grey by files every tool or every explorer shares. Default: not changed here.
 4. The page compares grids in its table and chart; it has no second window beside the first. Default: not built.
 5. PJM's Load Forecast Report is printed "For Public Use" on every page and linked from PJM's public page, while the file's own properties carry a label "Confidential - PJM Personnel Only". Default: its figures are cited.
@@ -444,7 +445,9 @@ Session 7508 found that CAISO's demand here grew 4.45 percent from 2019 to 2025 
 
 EIA's demand less CAISO's own is the charging to within 300 MW in 14 of the 16 months held. So: in the second half of 2025 the charging is more than all of the growth, and demand without it fell, as sales did, the two 1.3 points apart. In 2026 the charging is 81 percent of the growth and does not close the gap: 5 points are left. Two months carry most of what is left: March (EIA's March 2019 is 19,536 MW, under every later March the table holds by 9.6 percent or more and 11 percent under February and April of 2019, so March 2026 reads +26.56 percent, +15.55 without the charging; a data request of session 7517) and August 2026 (+12.63 percent, +5.10 without the charging). The whole year 2025 cannot be split this way: the charging of January to May 2025 is not held. The page's own hour windows show the same thing from the other side: from 2019 to 2025 CAISO's demand grew 11 to 14 percent at 08:00 to 11:00, when the fleet charges, and fell at 15:00 to 20:00.
 
-The page's figure stays the table's (+4.45 percent): the decisions' line on sales states the charging beside it, with these figures, and the line on the demand series says that California's counts the charging. Which demand California's growth should stand on is the owner's to rule.
+The page's figure stays the table's (+4.45 percent): the decisions' line on sales states the charging beside it, with these figures, and the line on the demand series says that California's counts the charging.
+
+**Both figures on the page (decided by chain 795 on 29 November 2026, ranked entry 101).** The CAISO view carries a section, "California: growth with and without the batteries' charging", drawn by `chargingWindows` in `site/lib/explore/demandgrowth.ts` by rules 1 to 3 above: for each of the two newest years, the first run of months that both this table and CAISO's own data hold, with 2019's demand, the year's, the charging, the growth and the growth less the charging. On the rows as held on 16 November 2026 the two windows are June to December 2025 (+2.81 percent, -3.60 without the charging) and January to September 2026 (+10.23, +1.69); the second gains a month as both tables do. No whole year is given without the charging, and the page's headline stays +4.45 percent. Retail sales agree with the first window and not with the second: -2.28 percent beside -3.60, and for January to August 2026 (the months sales are held) -2.90 beside +2.05. So sales support the figure without the charging for 2025 and neither figure for 2026, and the section says so under its table. Which demand the headline should stand on stays the owner's.
 
 ### The replication after this session
 

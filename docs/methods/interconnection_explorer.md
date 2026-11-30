@@ -48,8 +48,8 @@ For the queue and the count chosen, with `lo` and `hi` the earlier and later of 
 1. **Three headline numbers, for entry year `hi`,** each with entry year `lo`'s figure under it when the two differ:
    `positions_entered` (or `mw_entered`), `positions_operating` (or `mw_operating`), and `withdrawal_rate`. A queue
    with no `withdrawal_rate` row at all (ERCOT) shows `positions_waiting` (or `mw_waiting`) third. The share is by
-   count in both counts. The second number is labelled "Reached operation" and, for ERCOT, "Agreement signed"; ERCOT's
-   third is labelled "No agreement yet" ("ERCOT's two statuses", below; session 7518).
+   count in both counts. The second number is labelled "Reached operation" and, for ERCOT, "Approved to synchronize",
+   with the reason in its tip ("ERCOT's two statuses", below; session 7518, chain 795); ERCOT's third is "Still waiting".
 2. **The stacked bars:** one bar an entry year from `lo` to `hi`, its four parts the rows `<count>_operating`,
    `<count>_withdrawn`, `<count>_waiting` and `<count>_status_not_stated`. A part with no row has no part.
 3. **Two lines, where the queue holds them:** `withdrawal_rate` by entry year, and `wait_years_median` by entry year.
@@ -59,7 +59,7 @@ For the queue and the count chosen, with `lo` and `hi` the earlier and later of 
 5. **The table "The six queues":** entry year `hi` for each queue, entered and the four statuses; and, in positions
    (since session 7518), the same year's `withdrawal_rate`, `wait_years_median` and `wait_positions`, so that the three
    queues shown stand side by side on the share and the wait of one entry year. Its columns keep the common words
-   ("Reached operation", "Still waiting"); ERCOT's name in it carries a tip that says what the two are for ERCOT.
+   ("Reached operation", "Still waiting"); ERCOT's name in it carries a tip that says what the first is for ERCOT.
 6. **One line on what the queue does not hold** (below), the freshness lines, the decisions block, the method link,
    the downloads and the source line.
 7. **Since session 7518:** a tip beside the wait chart's title ("Whose wait", below); two lines above the decisions
@@ -115,24 +115,44 @@ One line above the figures, for the queue chosen (`NOT_HELD` in `site/lib/explor
 ERCOT's report has no status word. The queue connector reads it through the library gridstatus (0.36.0, `ercot.py`),
 which writes "Completed" for a position whose "IA Signed" day is filled and "Active" for one whose day is empty, takes
 the queue date from "Screening Study Started", the proposed in-service date from "Projected COD" and the actual one
-from "Approved for Synchronization". So for ERCOT:
+from "Approved for Synchronization". Decided by chain 795 on 29 November 2026 (ranked entry 4): the builder counts ERCOT's positions by ERCOT's
+own day of approval to synchronize, in every pull (`OPERATION_BY_DAY` in `warehouse/derived/queue_statistics.py`), as the
+queue connector has read each pull since session 7022. So for ERCOT:
 
-- `positions_operating` and `mw_operating` are the positions **whose interconnection agreement is signed**, built or
-  not. On this machine's copy of ERCOT's queue (the pull of 30 September 2026, 1,778 rows, 580 of them "Completed"),
+- `positions_operating` and `mw_operating` are the positions **the report gives a day of approval to synchronize**.
+  Approval to synchronize is not commercial operation; the report has no day for that.
+- `positions_waiting` and `mw_waiting` are the rest, a position with a signed agreement and no such day among them.
+- `wait_positions` is the positions with a day of approval to synchronize on or after the day the screening study
+  started, and the wait runs from the one to the other. No wait moves with the decision.
+
+| Entry year | 2018 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|
+| Agreement signed, the count until chain 795 (positions; the table of 21 October 2026) | 31 | 115 | 118 | 92 | 55 |
+| Approved to synchronize, the count since (positions; the builder's rule on ERCOT's queue as held on 17 November 2026) | 21 | 15 | 7 | 9 | 0 |
+
+In MW, 2022 moves from 23,750 to 2,407 and 2025 from 20,949 to 0. The rebuilt table reads a later pull, so its figures
+can stand a few positions from these. Berkeley Lab's Queued Up 2026, which the ERW holds
+(`lbnl_interconnection_queue`; `/queues`), counts 17 requests of entry year 2022 in operation at the end of 2025.
+
+**Until chain 795** the two groups were the positions whose interconnection agreement was signed, built or not, and those
+with none. On this machine's copy of ERCOT's queue (the pull of 30 September 2026, 1,778 rows, 580 of them "Completed"),
   the 44 such positions of entry year 2025 all have a projected operation day still to come and none a day of approval
   to synchronize; of the 116 of entry year 2022, 107 have a projected day still to come and 15 a day of approval.
-  Berkeley Lab's Queued Up counts 17 requests of entry year 2022 in operation at the end of 2025, where the table holds
-  115 "operating".
-- `positions_waiting` and `mw_waiting` are the positions with no signed agreement.
-- `wait_positions` is the positions with a signed agreement and a day of approval to synchronize, and the wait runs
-  from the day the screening study started to that day.
+  Berkeley Lab's Queued Up counts 17 requests of entry year 2022 in operation at the end of 2025, where the table held
+115 "operating". The page headed the two "Agreement signed" and "No agreement yet" (session 7518), and a row for the data
+machine asked for the reading above (`docs/reviews/interconnection-read-2026-11-16.md`, row 1). Until session 7518 the
+page, this note and the table's note called the group "Reached operation" and gave "Completed" as ERCOT's own word.
 
-The page therefore heads the two "Agreement signed" and "No agreement yet" for ERCOT (`STATUS_WORDS` in
+The page heads the first group "Approved to synchronize" for ERCOT (`STATUS_WORDS` in
 `site/lib/explore/interconnection.ts`), in the headline numbers, the stacked chart and the table of years, and says so
-in ERCOT's line; the variables keep their names. The table itself is not changed here: a row for the data machine asks
-that ERCOT's operating group be read from the report's own day of approval to synchronize
-(`docs/reviews/interconnection-read-2026-11-16.md`, row 1). Until session 7518 the page, this note and the table's
-note called the group "Reached operation" and gave "Completed" as ERCOT's own word.
+in ERCOT's line and in the headline's tip; the variables keep their names.
+
+**What else reads it.** The table is also drawn on the project map's Queues tab (`/map?tab=queues&iso=ercot`, its
+"Operating" and "Still waiting" columns and its chart's line "Operating"), whose ERCOT line says the same, and the chat
+(`/ask`) and the Python package answer from its rows; the ERCOT rows by technology group move with the rows for all. The
+project map's points, `energy_projects` and `iso_queue_snapshot_summary` read the queue tables themselves and do not
+move. Nothing on `/cost-of-power` reads it: its queue figures are Berkeley Lab's (`site/data/queues.json`, where
+`total_active_mw` is) and `iso_queue_snapshot_summary`'s.
 
 ### Whose wait (session 7518)
 
@@ -144,7 +164,8 @@ that count a wait another way, both from Berkeley Lab's Queued Up and both by th
 (the median over all years, and by operation year) and the "Time to connect" column of `/cost-of-power?view=allgrids`
 (the plants that came online in the last three whole years). For one queue the three do not give one number, and are
 not meant to: SPP, entry year 2018, 4.40 years over 2 positions here; 4.06 years over 272 requests of every year on
-`/queues`; 84.6 months (7.05 years) over the 30 that came online from 2023 to 2025 on the All grids tab.
+`/queues`; 84.6 months (7.05 years) over the 30 that came online from 2023 to 2025 on the All grids tab. Since 29 November 2026
+`/queues` prints that second figure too, beside its own and named as the All grids tab's.
 
 ### Where the other queues and the load side are (session 7518)
 
@@ -164,7 +185,7 @@ The list the page carries as its decisions block; the table's note has the rule 
 | Assumption | Default | Source |
 |---|---|---|
 | A queue is one pull of the operator's report, not a history | the pull the table was last built from (19 October 2026 for CAISO, ERCOT, SPP and ISO-NE; 26 September 2026 for NYISO and MISO) | the header's "Inputs read" line |
-| Status groups | operating: completed; withdrawn: withdrawn (SPP also TERMINATED); waiting: active and suspended; else status not stated. For ERCOT "completed" is a signed interconnection agreement, and the page heads it so ("ERCOT's two statuses", above) | `energy_projects.md`, "What counts"; gridstatus 0.36.0, `ercot.py` |
+| Status groups | operating: completed; withdrawn: withdrawn (SPP also TERMINATED); waiting: active and suspended; else status not stated. For ERCOT operating is a day of approval to synchronize, and the page heads it so ("ERCOT's two statuses", above) | `energy_projects.md`, "What counts"; gridstatus 0.36.0, `ercot.py` |
 | Entry year | the year of the queue date; no date, no year (the header counts them) | the same |
 | Withdrawn share | withdrawn over entered, by count | the same |
 | Wait | days from `queue_date` to `actual_in_service_date` over 365.25, operating positions with both dates in order; the median | the same |
@@ -227,6 +248,8 @@ the ERW last pulled them"; session 7509 changed it to the pull the table was bui
   of 19 October (ERCOT 1,778 rows here, 1,758 read; SPP 3,076 and 3,078; CAISO 2,278 both, one position of 2019
   withdrawn between the pulls). Whether the four agree on the pull the table read cannot be shown on this machine: a
   row for the data machine (fault 8).
+- Since chain 795 part B reads ERCOT's operating group by the day of approval to synchronize, as the builder does; the
+  counts above are of the table of 21 October 2026, before it, and are run again after the table's rebuild.
 - Since session 7518 part A also holds, view by view: ERCOT's own words in its headlines and its table of years; the
   six queues' columns (three more in positions) and the tip on ERCOT's row; the wait chart's tip; the line on the load
   side with its two links; the link to `/queues` on a held queue's line and at an address that asks for PJM. The
@@ -256,8 +279,8 @@ side is each operator's own report as pulled on 19 October 2026. No figure is ad
 | CAISO | entered 2023, requests | 4 | 594 | -590 | CAISO's public report does not list them (fault 1) |
 | CAISO | still waiting, every entry year, MW | 73,848 | 190,717 | -116,869 | the same 2023 requests; the sum is the cross-check's, never the page's |
 | ERCOT | entered 2000 to 2020, requests | 198 | 1,553 | -1,355 | ERCOT's report lists no withdrawn position (795 in Queued Up) and 136 of the 459 that reached operation (fault 2) |
-| ERCOT | entered 2022: `positions_operating` against requests in operation | 115 | 17 | +98 | the table's group is a signed agreement, not operation ("ERCOT's two statuses"; session 7518) |
-| ERCOT | entered 2020: the same | 46 | 60 | -14 | the same, and ERCOT's report no longer lists most plants that operate |
+| ERCOT | entered 2022: `positions_operating` against requests in operation | 115 | 17 | +98 | the table's group was then a signed agreement, not operation ("ERCOT's two statuses"; since chain 795 the count is 15 against 17, -2: a day of approval to synchronize is not Berkeley Lab's date of operation) |
+| ERCOT | entered 2020: the same | 46 | 60 | -14 | the same (since chain 795 the table counts 12), and ERCOT's report no longer lists most plants that operate |
 | ERCOT | entered 2025, requests | 354 | 387 | -33 | the same, less so for a recent year |
 | ERCOT | entered 2025, MW | 104,175 | 106,525 | -2,350 | |
 | ERCOT | still waiting, every entry year, MW | 298,304 | 408,108 | -109,803 | not established here: the pulls are ten months apart |

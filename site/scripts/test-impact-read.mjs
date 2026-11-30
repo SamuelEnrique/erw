@@ -2,7 +2,8 @@
 // view drawn to HTML (docs/reviews/impact-read-2026-11-16.md, row 1). Nevada's abatement (NRS 701A.370) takes 55 percent
 // off the tax, not off the value: the table by year's "Taxable value" must stay the whole value in an abated year, and
 // the tax must stay what it was. A state whose statute exempts value (Florida, 80 percent of a device's assessed value)
-// must keep its taxable value at the taxed share. No server, no network, no click.
+// must keep its taxable value at the taxed share. Since chain 795 (29 November 2026) the 20 abated years are counted from
+// the first operating year, so the last two of them, 2046 and 2047, are abated too. No server, no network, no click.
 //
 //   cd site; node --import ./scripts/tsx-register.mjs scripts/test-impact-read.mjs <nlr_jedi_multipliers.csv>
 import fs from "node:fs";
@@ -58,9 +59,9 @@ if (!jediFile || !fs.existsSync(jediFile)) {
   let same = 0, years = 0;
   for (let y = 2028; y <= 2067; y++) { years++; if (Math.abs(a[`year:${y}:value`].raw - b[`year:${y}:value`].raw) < 1e-6) same++; }
   ok(same === years && years === 40, `the abated and the unabated scenario show one taxable value in every operating year (${same} of ${years})`);
-  ok(Math.abs(a["year:2045:property"].raw / b["year:2045:property"].raw - 0.45) < 1e-9 && Math.abs(a["year:2046:property"].raw / b["year:2046:property"].raw - 1) < 1e-9, "the tax is 45 percent of the unabated through 2045 and equal from 2046 (20 years from the first construction year, as before)");
-  ok(a["year:2046:value"].raw < a["year:2045:value"].raw, `the taxable value falls from 2045 to 2046 (${a["year:2045:value"].text} to ${a["year:2046:value"].text}); it rose there before`);
-  ok(Math.abs(a["sum:property"].raw - 36044603.1654399) < 1 && Math.abs(a["pv:taxes"].raw - 10706988.897748992) < 1, `the life's property tax and the taxes' present value are what they were (${a["sum:property"].text}, ${a["pv:taxes"].text})`);
+  ok(Math.abs(a["year:2047:property"].raw / b["year:2047:property"].raw - 0.45) < 1e-9 && Math.abs(a["year:2048:property"].raw / b["year:2048:property"].raw - 1) < 1e-9, "the tax is 45 percent of the unabated through 2047 and equal from 2048 (20 years from the first operating year)");
+  ok(a["year:2048:value"].raw < a["year:2047:value"].raw, `the taxable value falls from 2047 to 2048 (${a["year:2047:value"].text} to ${a["year:2048:value"].text}); before session 7515 it rose where the abatement ends`);
+  ok(Math.abs(a["sum:property"].raw - 34562428.563356996) < 1 && Math.abs(a["pv:taxes"].raw - 10336344.625883859) < 1, `the life's property tax and the taxes' present value with the 20 years from operation (${a["sum:property"].text}, ${a["pv:taxes"].text})`);
 
   // a statute that exempts value keeps the taxed share as the taxable value: Florida solar, 80 percent exempt through 2037
   const fl = draw("tech=utility_pv&state=fl&mw=100&cost=1500&start=2027&own=1&ownyears=30", "a");

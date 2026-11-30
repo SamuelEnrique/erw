@@ -108,15 +108,16 @@ class TheSource(unittest.TestCase):
         self.assertNotIn('"/forecast"', new)
         self.assertIn('href: "/forecast", title: "ERW forecast"', waiting)
         self.assertIn("waits: \"the ERW forecast's page files (site/data/predict/)", waiting)
-        self.assertIn('headings: ["Tomorrow", "How it has done", "Every place"]', waiting)
+        self.assertIn('headings: ["How it has done", "Every place"]', waiting)   # chain 795: the first heading names the day drawn
         self.assertNotIn("WAITING_STOPS", tour[tour.index("/** The guided path"):])   # the path does not read it
         # when it moves into the path it must pass the tour's own rule: what `look` quotes is among its headings
         look = re.search(r'look: "((?:[^"\\]|\\.)*)"', waiting).group(1)
         for quoted in re.findall(r'\\"([^"\\]+)\\"', look):
-            self.assertIn(quoted, ["Tomorrow", "How it has done", "Every place"])
+            self.assertIn(quoted, ["How it has done", "Every place"])
         view = src("site", "app", "forecast", "view.tsx")
-        for heading in ("Tomorrow", "How it has done", "Every place"):
+        for heading in ("How it has done", "Every place"):
             self.assertIn(f'<ToolSection title="{heading}"', view)
+        self.assertIn('<ToolSection title={dayTitle} id="tomorrow">', view)
 
     def test_the_addresses_are_checked_and_the_files_traced(self):
         routes = src("site", "scripts", "check-routes.mjs")

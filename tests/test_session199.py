@@ -23,6 +23,18 @@ EM = chr(0x2014)
 FROZEN = {"2026-10-07/generator_capture_months.json": 40000, "2026-10-09/ask_ercot_pages_inputs.json": 150000, "2026-10-10/datacenter_pays_inputs.json": 300000}
 
 
+GEN, GEN_CEILING = "generator_capture_months.json", 40000
+
+
+def csv_capture_day():
+    """The day of the capture build the hourly CSV's own header says it was checked against (session 11200)."""
+    with open(os.path.join(ROOT, "site", "public", "seller", "erw_2026_generator_hourly.csv"), encoding="utf-8") as f:
+        m = re.search(r"site/data/seller/capture\.json \(built (\d{4}-\d\d-\d\d)", f.read(8000))
+    if not m:
+        raise AssertionError("the CSV's header does not state capture.json's build")
+    return m.group(1)
+
+
 def src(*parts):
     with open(os.path.join(ROOT, *parts), encoding="utf-8") as f:
         return f.read()
@@ -32,8 +44,12 @@ class TheFrozenFiles(unittest.TestCase):
     def test_each_is_small_dated_and_listed_with_its_writer_and_its_reader(self):
         readme = src("docs", "methods", "figures", "README.md")
         found = sorted(f"{day}/{name}" for day in os.listdir(FIGURES) if os.path.isdir(os.path.join(FIGURES, day)) for name in os.listdir(os.path.join(FIGURES, day)))
-        self.assertEqual(found, sorted(FROZEN))                                   # a new frozen file is added to this list and to the README
-        for rel, ceiling in FROZEN.items():
+        # session 11200 (chain 760, five-tools data request 87): the hourly export writes its capture record under the day
+        # of the build it was checked against, so each export may add one; every such record is held to the same rules
+        gen = [r for r in found if r.endswith("/" + GEN)]
+        self.assertIn(f"{csv_capture_day()}/{GEN}", gen)                          # the record of the build the CSV quotes
+        self.assertEqual([r for r in found if r not in gen], sorted(r for r in FROZEN if not r.endswith("/" + GEN)))
+        for rel, ceiling in {**{r: v for r, v in FROZEN.items() if not r.endswith("/" + GEN)}, **{r: GEN_CEILING for r in gen}}.items():
             day, name = rel.split("/")
             self.assertRegex(day, r"^\d{4}-\d{2}-\d{2}$")
             text = src("docs", "methods", "figures", day, name)
@@ -41,7 +57,9 @@ class TheFrozenFiles(unittest.TestCase):
             self.assertNotIn(EM, text, rel)
             z = json.loads(text)
             self.assertIn("not edited by hand", z["_about"], rel)
-            self.assertIn(f"| `{rel}` |", readme, rel)
+            if not rel.endswith("/" + GEN):
+                self.assertIn(f"| `{rel}` |", readme, rel)
+        self.assertIn(f"| `2026-10-07/{GEN}` |", readme)                         # the README names the kind by its first record
         self.assertNotIn(EM, readme)
         for words in ("A test that a landing must pass never compares a committed figure with the day's data files.", "The pages go on showing the day's data.",
                       "warehouse/derived/generator_hourly_export.py", "warehouse/chat/eval/ercot_pages_expected.py --write", "site/scripts/freeze-datacenter-note.mjs",
@@ -49,8 +67,9 @@ class TheFrozenFiles(unittest.TestCase):
             self.assertIn(words, readme, words)
 
     def test_each_is_dated_by_the_files_it_quotes_and_named_by_its_document(self):
-        cap = json.loads(src("docs", "methods", "figures", "2026-10-07", "generator_capture_months.json"))
-        self.assertEqual(cap["capture_built"][:10], "2026-10-07")
+        day = csv_capture_day()                                                   # 2026-10-07 for the export of 7 October
+        cap = json.loads(src("docs", "methods", "figures", day, GEN))
+        self.assertEqual(cap["capture_built"][:10], day)
         with open(os.path.join(ROOT, "site", "public", "seller", "erw_2026_generator_hourly.csv"), encoding="utf-8") as f:
             head = f.read(8000)
         self.assertIn(f"site/data/seller/capture.json (built {cap['capture_built']}; sha256 {cap['capture_sha256']})", head)

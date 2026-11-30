@@ -108,7 +108,7 @@ class TheReplication(unittest.TestCase):
         out = r.stdout
         for line in ("revenue, last twelve months, USD per kW: 59.85", "price received, weighted by generation, USD per MWh: 23.27",
                      "capture rate, percent of the flat average: 72", "debt coverage, last twelve months, times: 0.67",
-                     "NPV at the hurdle rate, USD million for 100 MW: -76.66", "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 58.36"):
+                     "NPV at the hurdle rate, USD million for 100 MW: -76.66", "breakeven PPA price, the whole of the energy for the PPA term, USD per MWh: 61.50"):
             self.assertIn(line, out)
 
 

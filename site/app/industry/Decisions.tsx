@@ -9,7 +9,7 @@ export type IndustryDecision = { key: string; text: string; session: string; def
 
 export const INDUSTRY_DECISIONS: IndustryDecision[] = [
   { key: "as-published", session: "session 8012",
-    text: "Every figure is EIA's own as the file holds it. The page sums only a year's twelve months, and computes only the shares and changes it names. Nothing is filled, scaled or estimated.",
+    text: "Every figure is EIA's own as the file holds it. The page sums only twelve months (a year's, or the newest twelve beside the twelve before), and computes only the shares and changes it names. Nothing is filled, scaled or estimated.",
     def: "EIA's figures as published.",
     source: "site/data/industry.json, built by warehouse/derived/industry_page.py from six ERW tables (docs/methods/industry_page.md)." },
   { key: "withheld", session: "session 8012",

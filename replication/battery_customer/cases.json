@@ -7,7 +7,7 @@
       "id": "opens",
       "kind": "the page as it opens",
       "name": "The page as it opens: three starting values, six fields empty",
-      "typed": { "peakKw": "", "demandCharge": "", "peakRate": "", "offPeakRate": "", "batteryKw": "", "batteryKwh": "", "peakHours": "2", "days": "21", "roundTrip": "86" }
+      "typed": { "peakKw": "", "demandCharge": "", "peakRate": "", "offPeakRate": "", "batteryKw": "", "batteryKwh": "", "peakHours": "4", "days": "21", "roundTrip": "86" }
     },
     {
       "id": "browser-proof",
@@ -110,7 +110,7 @@
       "effective": "All usage on bills rendered on or after October 1, 2026",
       "read_utc": "2026-11-16T11:06:40Z",
       "printed": { "demand_usd_per_billed_kw": 10.32, "regulatory_usd_per_billed_kw": 5.03, "energy_usd_per_kwh": 0.02029, "power_supply_adjustment_usd_per_kwh": 0.03912, "customer_assistance_usd_per_kwh": 0.00174, "service_area_lighting_usd_per_kwh": 0.00272, "energy_efficiency_services_usd_per_kwh": 0.00410, "billed_kw": "the metered kilowatt demand during the 15-minute interval of greatest use during the billing month, adjusted for power factor" },
-      "how_typed": "Demand charge 15.35: the demand charge and the regulatory charge, both on each billed kW (10.32 + 5.03). Both energy rates 0.06797: the tariff has one price for every hour, the sum of the five charges per kWh (0.02029 + 0.03912 + 0.00174 + 0.00272 + 0.00410). Peak 2 hours and days 21: the page's starting values. The customer (a 200 kW peak) and the battery (50 kW, 100 kWh) are the case, not data.",
+      "how_typed": "Demand charge 15.35: the demand charge and the regulatory charge, both on each billed kW (10.32 + 5.03). Both energy rates 0.06797: the tariff has one price for every hour, the sum of the five charges per kWh (0.02029 + 0.03912 + 0.00174 + 0.00272 + 0.00410). Peak 2 hours: the page's starting value when the case was typed (4 since 29 November 2026). Days 21: its starting value. The customer (a 200 kW peak) and the battery (50 kW, 100 kWh) are the case, not data.",
       "typed": { "peakKw": "200", "demandCharge": "15.35", "peakRate": "0.06797", "offPeakRate": "0.06797", "batteryKw": "50", "batteryKwh": "100", "peakHours": "2", "days": "21", "roundTrip": "86" }
     },
     {
@@ -124,7 +124,7 @@
       "effective": "All usage on bills rendered on or after October 1, 2026",
       "read_utc": "2026-11-16T11:06:40Z",
       "printed": { "demand_usd_per_billed_kw": 13.19, "regulatory_usd_per_billed_kw": 5.03, "energy_usd_per_kwh": 0.01932, "power_supply_adjustment_usd_per_kwh": 0.03912, "customer_assistance_usd_per_kwh": 0.00174, "service_area_lighting_usd_per_kwh": 0.00272, "energy_efficiency_services_usd_per_kwh": 0.00410 },
-      "how_typed": "Demand charge 18.22 (13.19 + 5.03). Both energy rates 0.067 (0.01932 + 0.03912 + 0.00174 + 0.00272 + 0.00410). Peak 2 hours and days 21: the page's starting values. The customer (a 1,000 kW peak) and the battery (250 kW, 500 kWh) are the case, not data.",
+      "how_typed": "Demand charge 18.22 (13.19 + 5.03). Both energy rates 0.067 (0.01932 + 0.03912 + 0.00174 + 0.00272 + 0.00410). Peak 2 hours: the page's starting value when the case was typed (4 since 29 November 2026). Days 21: its starting value. The customer (a 1,000 kW peak) and the battery (250 kW, 500 kWh) are the case, not data.",
       "typed": { "peakKw": "1000", "demandCharge": "18.22", "peakRate": "0.067", "offPeakRate": "0.067", "batteryKw": "250", "batteryKwh": "500", "peakHours": "2", "days": "21", "roundTrip": "86" }
     },
     {

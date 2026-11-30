@@ -398,7 +398,9 @@ def main(argv=None):
             log.close()
             return 0
         header = [
-            "Energy Research Warehouse (ERW): EIA-930 hourly CO2 emissions estimates, the seven ISO balancing authorities and the Lower 48",
+            "Energy Research Warehouse (ERW): EIA-930 hourly CO2 emissions estimates, the seven ISO balancing authorities and the Lower 48 "
+            "(the daily run), and since session 11200 the 17 authorities and EIA's 13 regions of FILE_MORE (the weekly --more pull, "
+            "ba r_<region> for a region)",
             "Shape: series (docs/datastandard.md v0), partition column ba. tCO2 = metric tons of CO2, as EIA states "
             "them. co2_emissions_generated: EIA's CO2 Emissions Generated (all sources in the BA); co2_emissions_consumed: "
             "EIA's CO2 Emissions Consumed (generated plus imported minus exported); since session 34 co2_emissions_coal, "

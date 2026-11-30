@@ -1,7 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 7505 (chain 304): the decisions of /cost-of-power/battery/awards, in the
 // form the five tools and the trackers carry (components/tool/DecisionsBlock.tsx): one fold at the foot of the page, one
 // line a choice that moves a figure of the page, and on hover, tap or focus its default, its source and the session
-// that made it. The page has no input: every choice here is fixed, and the line says what the figure would do under
+// that made it. The page's one input (two settlement points by name, the real-time section) moves no figure of it: every choice here is fixed, and the line says what the figure would do under
 // the other choice where the tables can say. The list lives here, in the tool's own folder (the shared list,
 // lib/decisions.ts, is being edited on other branches), and is drawn with the same marks, so a test reads it as it
 // reads the others. Words only: no figure of the page reads it, and it is drawn whether or not the tables could be
@@ -36,10 +36,11 @@ export const AWARDS_DECISIONS: AwardsDecision[] = [
     text: "A year's figure is the sum of its months' figures per kW, each month over its own MW, over the days held.",
     def: "The months added up. The fleet grew from 17,180 MW in January 2026 to 21,365 MW in July, so one MW for the year would give another figure.",
     source: "docs/methods/ercot_storage_dam_awards.md, \"Rules\"." },
-  { key: "model", session: "sessions 115 and 116",
-    text: "The model's figure beside the awards is the battery page's day-ahead schedule for one 2-hour battery at the hub average, and stands beside the awards only over months both hold whole.",
-    def: "2 hours, the day-ahead schedule, HB_HUBAVG. ERCOT's market monitor puts the fleet at more than 17,000 MW and 31,500 MWh at the end of 2025, about 1.9 hours.",
-    source: "The model: docs/methods/battery_stack.md. The fleet's size: Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, page ii." },
+  { key: "model", session: "sessions 115 and 116", ruling: "both durations, and the 4-hour battery, decided by chain 795 on 29 November 2026",
+    text: "The model's figure beside the awards is the battery page's day-ahead schedule for one 2-hour battery at the hub average, and stands beside the awards only over months both hold whole. The same model for a 4-hour battery stands beside it by month and by year; the gap and its three parts, and the real-time section, set the 2-hour model alone beside the awards, since the fleet holds under two hours.",
+    // decided by chain 795 on 29 November 2026 (entry 107): both published durations of the fleet, the monitor's and the EIA's
+    def: "2 hours, the day-ahead schedule, HB_HUBAVG. ERCOT's market monitor puts the fleet at more than 17,000 MW and 31,500 MWh at the end of 2025 and states its duration as 1.83 hours. The EIA's monthly inventory, the figure /storage draws, gives 1.55 hours in December 2025, 0.28 under the monitor's, and 1.65 in July 2026, 0.18 under it.",
+    source: "The model: docs/methods/battery_stack.md. The fleet's size: Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, page ii, and its duration, pages 13 and 21; Form EIA-860M as the table storage_buildout_monthly holds it (MWh per MW of the batteries operating in ERCOT)." },
   { key: "never-offered", session: "session 116",
     text: "Of the gap between the model and the awards, the part \"never offered\" is the model's figure times the share of the fleet's limit-hours that carried no day-ahead offer of any kind. It is an allocation, not a measurement.",
     def: "The model's average on every limit-hour that offered nothing. January to July 2026: 32.2 percent of limit-hours, 6.5 points of them resources on outage.",
@@ -68,9 +69,9 @@ export const AWARDS_DECISIONS: AwardsDecision[] = [
     text: "Real-time ancillary awards are shown as quantities and are not valued: their real-time prices are in neither file.",
     def: "No dollar figure. The set point deviation charges, make-whole payments and fees of the settlement statement are left out too.",
     source: "ERCOT Nodal Protocols, sections 6.7.2.1 to 6.7.2.6 and 6.6.5.5; docs/methods/ercot_storage_realtime.md, \"What it still leaves out\"." },
-  { key: "node-days", session: "sessions 120 and 7505",
+  { key: "node-days", session: "sessions 120 and 7505", ruling: "two points by name decided by chain 795 on 29 November 2026",
     text: "The distance of the batteries' own nodes from the hub is measured on the days of node prices held and is applied to no figure: a day's four dearest hours of real-time prices less its four cheapest, at each storage settlement point and at the hub average.",
-    def: "Sixteen 15-minute intervals each side, whole days only, the points' median beside the hub.",
+    def: "Sixteen 15-minute intervals each side, whole days only, the points' median beside the hub. A reader may name two points and read each one's own spread; none is named until then.",
     source: "ERCOT, Settlement Point Prices at Resource Nodes, Hubs and Load Zones (NP6-905-CD), as the table ercot_storage_node_basis holds them." },
 ];
 

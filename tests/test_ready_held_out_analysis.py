@@ -189,7 +189,7 @@ class NoHeldValueLeft(unittest.TestCase):
     def test_impact_study_refuses_a_held_control(self):
         sys.path.insert(0, os.path.join(ROOT, "warehouse", "analysis", "findings"))
         import impact_study
-        rows, meta = impact_study.compute({}, in_dir=os.path.join(ROOT, "no-such-folder"))
+        rows, meta = impact_study.compute({"control": "nyiso_nyc_rt"}, in_dir=os.path.join(ROOT, "no-such-folder"))
         self.assertEqual(rows, [])
         self.assertIn("license needed", meta["refusal"])
 

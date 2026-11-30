@@ -103,14 +103,21 @@ def crf(rate, years):
     return 1 / years if rate == 0 else rate / (1 - (1 + rate) ** -years)
 
 
-def flows(a, rev, unit):
+def falling(a, t, energy):
+    """Chain 795 (site/lib/seller/finance.ts, volumeFactor): an energy contract as generated is paid on the energy the
+    plant still makes in year t; a toll does not fall. `finance` below holds no degradation, so its figures (session
+    253's, 13 October 2026, before solar's default of 0.7 percent) are what they were."""
+    return (1 - a["deg"] / 100) ** (t - 1) if energy else 1
+
+
+def flows(a, rev, unit, energy=False):
     dy = min(a["term"], a["life"])
     ds = a["capex"] * a["share"] / 100 * crf(a["rate"] / 100, dy)
     contract = a["cshare"] / 100 * a["cprice"] * unit
     out = [-a["capex"] * (1 - a["share"] / 100)]
     for t in range(1, a["life"] + 1):
         market = rev * (1 - a["deg"] / 100) ** (t - 1)
-        income = contract + (1 - a["cshare"] / 100) * market if t <= dy else market
+        income = contract * falling(a, t, energy) + (1 - a["cshare"] / 100) * market if t <= dy else market
         out.append(income - a["fom"] - (ds if t <= dy else 0))
     return out
 
@@ -119,11 +126,11 @@ def npv(rate_pct, fl):
     return sum(v / (1 + rate_pct / 100) ** t for t, v in enumerate(fl))
 
 
-def breakeven_ppa(a, rev, unit):
+def breakeven_ppa(a, rev, unit, energy=False):
     share = a["cshare"] if a["cshare"] > 0 else 100
-    at0 = npv(a["hurdle"], flows({**a, "cshare": share, "cprice": 0}, rev, unit))
+    at0 = npv(a["hurdle"], flows({**a, "cshare": share, "cprice": 0}, rev, unit, energy))
     dy = min(a["term"], a["life"])
-    per = sum(share / 100 * unit / (1 + a["hurdle"] / 100) ** t for t in range(1, dy + 1))
+    per = sum(share / 100 * unit * falling(a, t, energy) / (1 + a["hurdle"] / 100) ** t for t in range(1, dy + 1))
     return -at0 / per if per > 0 else None
 
 
@@ -135,7 +142,7 @@ def finance(asset, rev_kw, energy_kw):
     ds = a["capex"] * SHARE / 100 * crf(RATE / 100, d["life"])
     unit = 12 if asset == "peaker" else energy_kw
     return {"debt_payment_per_kw": ds, "coverage": (rev_kw - a["fom"]) / ds, "price_for_coverage_1_25": (TARGET * ds + a["fom"]) / unit,
-            "npv_per_kw": npv(HURDLE, flows(a, rev_kw, unit)), "breakeven_ppa": breakeven_ppa(a, rev_kw, unit), "unit": "USD/kW-month" if asset == "peaker" else "USD/MWh"}
+            "npv_per_kw": npv(HURDLE, flows(a, rev_kw, unit, asset != "peaker")), "breakeven_ppa": breakeven_ppa(a, rev_kw, unit, asset != "peaker"), "unit": "USD/kW-month" if asset == "peaker" else "USD/MWh"}
 
 
 # ---------------------------------------------------------------------------------------------------------------------

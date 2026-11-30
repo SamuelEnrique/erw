@@ -379,18 +379,29 @@ def ask_numbers(folder, source):
 
 
 # ---------------------------------------------------------------- the Mix tab's latest hour, as components/grid/NowView.tsx
-def mix_now(demand, generation, intensity, ba):
+def mix_now(demand, generation, intensity, ba, snapshot=None):
     """The Mix tab's latest-hour figures from rows of eia930_all_demand (demand_mw), eia930_all_generation and
     carbon_intensity_hourly (frames of entity, variable, ts_utc, value, as the live set returns them): {check key: value}
-    and the largest source's name. The latest demand hour and the same hour a week earlier; the latest hour that holds
+    and the largest source's name. The latest demand hour and the same hour a week earlier (with the hourly
+    snapshot given, its demand where the hourly refresh wrote it and its hour is newer than the table's: chain 795, ranked
+    entry 24; the Lower 48 stays on the table); the latest hour that holds
     the total net generation, its sources largest first; each intensity variable's latest hour."""
     e = f"eia930:{ba}"
     out, top = {}, None
     d = demand[(demand["entity"] == e) & (demand["variable"] == "demand_mw")].sort_values("ts_utc")
-    if len(d):
-        r = d.iloc[-1]
-        out[f"series|eia930_all_demand|{e}|demand_mw|{r['ts_utc']}"] = float(r["value"])
-        week = (iso_time(r["ts_utc"]) - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    node = next((n for n in (snapshot or {}).get("nodes", []) if n["id"] == ba), {}) if ba != "US48" else {}
+    ts = node.get("demand_ts")
+    hourly = (ts and node.get("demand_src") == "hourly" and node.get("demand_mw") is not None
+              and node.get("demand_recent", {}).get(ts) == node["demand_mw"] and (not len(d) or iso_time(ts) > iso_time(d.iloc[-1]["ts_utc"])))
+    if hourly:
+        out[f"netsnap|{ba}|demand_mw|{ts}"] = float(node["demand_mw"])
+    elif len(d):
+        ts = d.iloc[-1]["ts_utc"]
+        out[f"series|eia930_all_demand|{e}|demand_mw|{ts}"] = float(d.iloc[-1]["value"])
+    else:
+        ts = None
+    if ts:
+        week = (iso_time(ts) - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
         w = d[d["ts_utc"] == week]
         if len(w):
             out[f"series|eia930_all_demand|{e}|demand_mw|{week}"] = float(w.iloc[0]["value"])
