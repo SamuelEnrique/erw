@@ -30,7 +30,8 @@ UNITS = {"billion": 1e9, "million": 1e6, "gigawatts": 1000.0, "gigawatt": 1000.0
          "b": 1e9, "m": 1e6}  # session 10822: Meta's info sheets write "$1.5B+" and "$2.6M+"
 # Decision 27 (docs/methods/forecast.md 13.4): Meta's seven announcement posts on its own data center site, each beside
 # the same campus's figures to date (requests 545 to 551, session 10822), are offered in the picker and enter no median.
-# With them the construction workers default was 833.3 a USD billion, from campuses of USD 0.8 to 1 billion.
+# With them the construction workers default was 833.3 a USD billion, from campuses of USD 0.8 to 1 billion. A list, not a
+# test of each row: Tulsa's announcement (request 544), whose campus also has its figures to date, is not named and stays.
 META_POSTS = ("in_meta_jeffersonville_announce_2024", "wi_meta_beaverdam_announce_2025", "tx_meta_temple_announce_2022",
               "id_meta_kuna_announce_2022", "mo_meta_kansascity_announce_2022", "az_meta_mesa_announce_2021",
               "tn_meta_gallatin_announce_2020")

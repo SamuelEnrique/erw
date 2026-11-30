@@ -55,6 +55,9 @@ class MetaPostsOut(unittest.TestCase):
             self.assertFalse(SEVEN & set(s.get("rows", [])), k)
         med = self.A["defaults"]["construction_jobs_per_billion"]
         self.assertEqual((med["n"], med["median"]), (18, 400.0))
+        # Tulsa's announcement is not one of the seven: it stays, and the note names it
+        self.assertIn("ok_meta_tulsa_announce_2026", med["rows"])
+        self.assertIn("`ok_meta_tulsa_announce_2026`", load("docs", "methods", "forecast.md"))
         perm = self.A["defaults"]["permanent_jobs_per_billion"]
         self.assertEqual((perm["n"], perm["median"]), (44, 53.995782))
         # the medians dcDefaults reads other than construction do not move
@@ -90,7 +93,7 @@ class MetaPostsOut(unittest.TestCase):
         note = load("docs", "methods", "forecast.md")
         self.assertIn("| Construction workers each year | investment times 400 a USD billion | the median of 18 projects'", note)
         self.assertNotIn("investment times 833.3 a USD billion", note)
-        self.assertIn("enters no median (session 10822; decided by chain 795 on 29 November 2026)", note)
+        self.assertIn("of which the list also holds the figures to date enters no median (session 10822; decided by chain 795 on 29 November 2026)", note)
 
 
 if __name__ == "__main__":

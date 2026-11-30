@@ -1731,7 +1731,7 @@
    "permanent_jobs": {"value": 100, "measure": "jobs", "says": "approximately 100 jobs", "qualifier": "approximately", "quote": "will represent an investment of more than $800 million and support approximately 100 jobs."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus (25 January 2024), beside its locations page entry (in_meta_jeffersonville_2026, figures to date); this one enters the ranges."
+   "note": "Meta's announcement of the campus (25 January 2024), beside its locations page entry (in_meta_jeffersonville_2026, figures to date); offered in the picker, in no median (decision 27)."
   },
   {
    "id": "wi_meta_beaverdam_announce_2025",
@@ -1747,7 +1747,7 @@
    "permanent_jobs": {"value": 100, "measure": "operational jobs", "says": "over 100 operational jobs", "qualifier": "over", "quote": "Once completed, the Beaver Dam Data Center will represent an investment of $1 billion dollars and support approximately 1,000 construction jobs and over 100 operational jobs in Beaver Dam."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus (12 November 2025), beside its info sheet (wi_meta_beaverdam_2026, figures to date); this one enters the ranges."
+   "note": "Meta's announcement of the campus (12 November 2025), beside its info sheet (wi_meta_beaverdam_2026, figures to date); offered in the picker, in no median (decision 27)."
   },
   {
    "id": "tx_meta_temple_announce_2022",
@@ -1763,7 +1763,7 @@
    "permanent_jobs": {"value": 100, "measure": "operational jobs", "says": "approximately 100 operational jobs", "qualifier": "approximately", "quote": "Once completed, the data center will represent an investment of more than $800 million and will support approximately 100 operational jobs."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus (31 March 2022), beside its locations page entry (tx_meta_temple_2026, figures to date: USD 1.2 billion); this one enters the ranges."
+   "note": "Meta's announcement of the campus (31 March 2022), beside its locations page entry (tx_meta_temple_2026, figures to date: USD 1.2 billion); offered in the picker, in no median (decision 27)."
   },
   {
    "id": "id_meta_kuna_announce_2022",
@@ -1779,7 +1779,7 @@
    "permanent_jobs": {"value": 100, "measure": "jobs", "says": "approximately 100 jobs", "qualifier": "approximately", "quote": "will represent an investment of more than $800 million and will support approximately 100 jobs."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus (16 February 2022), beside its info sheet (id_meta_kuna_2026, figures to date); this one enters the ranges."
+   "note": "Meta's announcement of the campus (16 February 2022), beside its info sheet (id_meta_kuna_2026, figures to date); offered in the picker, in no median (decision 27)."
   },
   {
    "id": "az_meta_mesa_announce_2021",
@@ -1795,7 +1795,7 @@
    "permanent_jobs": {"value": 100, "measure": "jobs", "says": "approximately 100 jobs", "qualifier": "approximately", "quote": "Once completed, the data center will represent an investment of more than $800 million and will support approximately 100 jobs."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus when it broke ground (12 August 2021), beside its info sheet (az_meta_mesa_2026, figures to date); this one enters the ranges."
+   "note": "Meta's announcement of the campus when it broke ground (12 August 2021), beside its info sheet (az_meta_mesa_2026, figures to date); offered in the picker, in no median (decision 27)."
   },
   {
    "id": "tn_meta_gallatin_announce_2020",
@@ -1811,7 +1811,7 @@
    "permanent_jobs": {"value": 100, "measure": "jobs", "says": "approximately 100 jobs", "qualifier": "approximately", "quote": "Once completed, this facility will represent an investment of more than $800 million and support approximately 100 jobs."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus (12 August 2020), beside its info sheet (tn_meta_gallatin_2026, figures to date); this one enters the ranges (decision 27)."
+   "note": "Meta's announcement of the campus (12 August 2020), beside its info sheet (tn_meta_gallatin_2026, figures to date); offered in the picker, in no median (decision 27)."
   },
   {
    "id": "mo_meta_kansascity_announce_2022",
@@ -1827,7 +1827,7 @@
    "permanent_jobs": {"value": 100, "measure": "jobs", "says": "approximately 100 jobs", "qualifier": "approximately", "quote": "Upon completion, the data center will represent an investment of more than $800 million and will support approximately 100 jobs."},
    "incentive": "",
    "years": "",
-   "note": "Meta's announcement of the campus (24 March 2022), beside its info sheet (mo_meta_kansascity_2026, figures to date); this one enters the ranges (decision 27)."
+   "note": "Meta's announcement of the campus (24 March 2022), beside its info sheet (mo_meta_kansascity_2026, figures to date); offered in the picker, in no median (decision 27)."
   }
  ]
 }
