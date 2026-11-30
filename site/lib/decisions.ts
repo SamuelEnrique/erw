@@ -142,7 +142,7 @@ export const BATTERY_DECISIONS: Decision[] = [
   { key: "credits", session: "session 297",
     text: "The investment tax credit and the stress repeats are scenario assumptions, 0 by default." },
   { key: "grids", session: "sessions 86 and 89",
-    text: "ERCOT and CAISO are open; NYISO and SPP are built and held in review until their licenses are answered; PJM, ISO-NE and MISO are not built, their prices needing a license." },
+    text: "ERCOT and CAISO are open; SPP is built and held in review until its license is answered; NYISO is built and not shown, PJM, ISO-NE and MISO are not built, their prices needing a license." },
 ];
 
 // Session 7402 (chain 303): the two trackers' decisions, in the same form, with two fields more: the default the page

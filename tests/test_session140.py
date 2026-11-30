@@ -53,7 +53,7 @@ class Prices(unittest.TestCase):
             self.assertTrue(z["da"]["first"].startswith("2015-01-01"))
         self.assertEqual(index["grids"]["ercot"]["main"], "LZ_NORTH")
         self.assertIn("ercot_zone_prices_history", index["tables"])
-        self.assertEqual(sorted(index["blank"]), ["miso", "pjm"])      # MISO paused, PJM licensed: named, no number
+        self.assertEqual(sorted(index["blank"]), ["isone", "miso", "nyiso", "pjm"])      # MISO paused, PJM licensed, New York and New England held (chain 795, 30 November 2026): named, no number
         f = json.loads(src("site", "data", "datacenter", "ercot_2025.json"))
         z, h = f["regions"]["LZ_NORTH"]["rt"], f["regions"]["HB_NORTH"]["rt"]
         self.assertEqual((z["s"], len(z["v"])), (0, 8760))

@@ -258,7 +258,7 @@ export function CleanView({ c }: { c: Choice }) {
               <Table caption="Moving load into the cleanest hours" head={["Year", "Flat load, kg CO2/MWh", ...f.shifts.map((s) => `${s}% moved: carbon`), "Days", "Flat load, USD/MWh", ...f.shifts.map((s) => `${s}% moved: cost`), "Days priced"]}
                 rows={clean.yearsOf(f).reverse().map((y) => { const w = clean.yearView(f, y); const noPrice = f.no_price ?? "No hub price is held for this grid in this year.";
                   return { key: y, on: y === year, cells: [y, val(w.carbon.flat, n1), ...f.shifts.map((s) => val(w.carbon.change[s], (x) => `${x > 0 ? "+" : ""}${n1(x)}%`)), val(w.carbon.days, n0),
-                    w.cost.flat === null ? <NH key="c" why={noPrice} words={/paused/.test(noPrice) ? "paused while terms are reviewed" : /PJM/.test(noPrice) ? "licensed source needed" : "not held yet"} /> : n2(w.cost.flat),
+                    w.cost.flat === null ? <NH key="c" why={noPrice} words={/^license needed/.test(noPrice) ? "license needed" : /paused/.test(noPrice) ? "paused while terms are reviewed" : /PJM/.test(noPrice) ? "licensed source needed" : "not held yet"} /> : n2(w.cost.flat),
                     ...f.shifts.map((s) => val(w.cost.change[s], (x) => `${x > 0 ? "+" : ""}${n1(x)}%`, noPrice)), val(w.cost.days, n0, noPrice)] }; })} />
             </Block>
           </div>
@@ -270,7 +270,7 @@ export function CleanView({ c }: { c: Choice }) {
             const v = clean.yearView(f, year); const noPrice = f.no_price ?? "No hub price is held for this grid in this year.";
             return { key: g, on: c.grids.includes(g), cells: [nameOf(g), `${v.months ?? 0} of ${v.due ?? 12}`, val(v.share, (x) => `${n1(x)}%`), val(v.ge[50], (x) => `${n1(x)}%`), val(v.match.mix?.[100]?.energy, (x) => `${n1(x)}%`),
               val(v.carbon.change[20], (x) => `${x > 0 ? "+" : ""}${n1(x)}%`), v.cost.change[20] === null || v.cost.change[20] === undefined
-                ? <NH key="p" why={noPrice} words={/paused/.test(noPrice) ? "paused while terms are reviewed" : /PJM/.test(noPrice) ? "licensed source needed" : "not held yet"} /> : `${v.cost.change[20]! > 0 ? "+" : ""}${n1(v.cost.change[20]!)}%`] }; })} />
+                ? <NH key="p" why={noPrice} words={/^license needed/.test(noPrice) ? "license needed" : /paused/.test(noPrice) ? "paused while terms are reviewed" : /PJM/.test(noPrice) ? "licensed source needed" : "not held yet"} /> : `${v.cost.change[20]! > 0 ? "+" : ""}${n1(v.cost.change[20]!)}%`] }; })} />
       </Block>
     </>
   );

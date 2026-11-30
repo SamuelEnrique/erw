@@ -104,12 +104,12 @@ console.log(JSON.stringify({
         self.assertEqual(self.got["mw1"], [])
         self.assertEqual(self.got["mw1000"], [])
         self.assertEqual(self.got["scenOk"], [])
-        self.assertEqual(self.got["nyisoInternal"], [])  # a grid in review opens in the internal view as asked
+        self.assertEqual(self.got["nyisoInternal"], self.got["nyiso"])  # chain 795, 30 November 2026: New York opens to nobody; until then it opened in the internal view as asked
 
     def test_a_grid_the_tool_does_not_show_is_said(self):
         self.assertEqual(self.got["pjm"], ["PJM is not built for this tool (license needed): ERCOT is shown."])
         self.assertEqual(self.got["xyz"], ["The grid asked for is not a grid this tool holds: ERCOT is shown."])
-        self.assertEqual(self.got["nyiso"], ["NYISO is in review and opens in the internal view only: ERCOT is shown."])
+        self.assertEqual(self.got["nyiso"], ["NYISO is not shown on this tool (held, not shown: license needed): ERCOT is shown."])
         self.assertEqual(self.got["dur3"], ["The model is run at 2, 4 and 8 hours: 4 hours is shown."])
         self.assertEqual(self.got["strat"], ["The strategy asked for is not one of the two: perfect foresight is shown."])
 

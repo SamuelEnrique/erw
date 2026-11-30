@@ -139,6 +139,7 @@ It is the same page and the same model. The rows are "Your load"'s own index. Ea
 
 - **Hubs and zones** (the default row set): every region of `site/data/datacenter/index.json`, the index "Your load" reads. `datacenter_page.py` builds it from the hub and zone price tables (`ercot_all_hub_prices_history`, `ercot_zone_prices_history`, `iso_dam_hub_prices`, `iso_rtm_hub_prices`, `iso_hub_prices_history`, `iso_zone_prices_history`, the ISO-NE and NYISO zone tables).
   - On 22 October 2026: ERCOT 14 (6 hubs, 8 load zones), CAISO 3, NYISO 11, ISO-NE 9, SPP 2.
+  - Since 30 November 2026 (the owner's yes of 30 November 2026, item 2 of `docs/reviews/for-samuel-2026-11-30.md`) NYISO's and ISO-NE's rows carry no price: "license needed" in the energy column and in every figure computed from it. Their other columns (connection, carbon, tariffs, headroom) are as they were.
   - Then MISO's 8 hubs, which the index names and does not price ("paused while terms are reviewed", `docs/methods/miso_pause.md`).
   - Then PJM as one row of its own, since no PJM hub or zone price is held: its columns held without a price (queues, carbon, capacity) have a row.
   - 48 rows. The default order is alphabetical by the grid's name, then by the row's name.

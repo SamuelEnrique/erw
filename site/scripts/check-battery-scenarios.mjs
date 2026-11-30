@@ -453,10 +453,10 @@ try {
     `CAISO, 2 hours: the block opens at that duration's defaults, steps ${want ? want.state : "(months.csv not read)"} as the file of steps and the live months say`,
     s ? `${s.cells["a|revenue"].text}; steps ${s.steps}` : "no block");
   if (want && want.state !== "held") console.log(`note CAISO, 2 hours: the file of steps (built ${STEPS.built}) no longer describes the live table (${want.differ.join("; ")}): the data machine's battery_scenario_steps, run on tables that hold the live months, brings the steps back`);
-  await go("/cost-of-power/battery?grid=nyiso&dur=4&strat=foresight");
+  await go("/cost-of-power/battery?grid=spp&dur=4&strat=foresight");   // chain 795: New York's figures are held for a license (30 November 2026)
   s = await ev(STATE);
-  if (s) check(s.steps === "none" && s.fields.find((f) => f.key === "rte").options.length === 1 && /only the model's own step is held for NYISO/.test(s.stepsText), "a grid in review offers the default step alone and says so", s.stepsText);
-  else console.log("note NYISO: no block (no month held in the review snapshot)");
+  if (s) check(s.steps === "none" && s.fields.find((f) => f.key === "rte").options.length === 1 && /only the model's own step is held for SPP/.test(s.stepsText), "a grid in review offers the default step alone and says so", s.stepsText);
+  else console.log("note SPP: no block (no month held in the review snapshot)");
 
   // 10: phone width
   for (const q of ["", "?ac=1300&bt=10&be=92&by=2&bh=10&v=b"]) {

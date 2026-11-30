@@ -26,7 +26,7 @@ Until session 195 all six were in the address, each bounded and defaulted by `in
 
 | Input | Default | Bounds | What it changes |
 |---|---|---|---|
-| `grid` | `ercot` | `ercot`, `caiso`; `nyiso` and `spp` only in the internal view | which hub's rows are read |
+| `grid` | `ercot` | `ercot`, `caiso`; `spp` only in the internal view (`nyiso` too until 30 November 2026) | which hub's rows are read |
 | `dur` | 4 | 2, 4 or 8 hours | which rows; the defaults of `fom` and `ds` |
 | `strat` | `foresight` | `foresight` or `dayahead` | which rows |
 | `mw` | 100 | 1 to 5,000 | every US dollar figure is the per-MW figure times `mw`; per-kW figures do not move. In ERCOT above 500 MW one line under the field says the size sells more regulation than ERCOT buys, with the audit's figures on hover (section 5; decided by chain 795 on 29 November 2026: a line that warns, not a cap; no figure moves) |
@@ -538,7 +538,7 @@ Session 5001, 13 November 2026 (chain 233). The page lists, at its foot, every m
 14. The NPV is to equity, after the debt payments and federal income tax, discounted at 12 percent, Lazard's cost of equity. The tax rate is an assumption, 21 percent by default (the federal statute, no state tax), with 5-year depreciation on the capital cost less half the investment credit, and a loss used as it arises. (session 208; chain 795, 29 November 2026; the owner's ruling of 12 October 2026)
 15. Revenue falls by 2.6 percent a year for degradation (Lazard's storage cases), as a yearly cut to revenue by default; capacity fade with augmentation is the other method a scenario may choose. (sessions 196 and 297)
 16. The investment tax credit and the stress repeats are scenario assumptions, 0 by default. (session 297)
-17. ERCOT and CAISO are open; NYISO and SPP are built and held in review until their licenses are answered; PJM, ISO-NE and MISO are not built, their prices needing a license. (sessions 86 and 89)
+17. ERCOT and CAISO are open; SPP is built and held in review until its license is answered; NYISO is built and not shown, PJM, ISO-NE and MISO are not built, their prices needing a license. (sessions 86 and 89)
 
 ## Sign-off
 

@@ -37,7 +37,7 @@ class Energy(unittest.TestCase):
         cls.e = node("scripts/siting-files.mjs", "energy")
 
     def test_each_main_region_equals_your_load_bought_day_ahead(self):
-        self.assertEqual(len(self.e["page"]), 5)
+        self.assertEqual(len(self.e["page"]), 3)   # chain 795, 30 November 2026: ERCOT, CAISO and SPP; New York and New England held for a license
         for rid, per in self.e["page"].items():
             self.assertIsNotNone(per, rid)
             self.assertEqual(self.e["rows"][rid]["da"], per, rid)
@@ -52,7 +52,7 @@ class Energy(unittest.TestCase):
 
     def test_unpriced_rows_have_no_figure(self):
         for rid, v in self.e["rows"].items():
-            if rid.startswith(("miso:", "pjm:")):
+            if rid.startswith(("miso:", "pjm:", "nyiso:", "isone:")):
                 self.assertEqual(v, {"da": None, "rt": None}, rid)
 
     def test_most_nodes_are_drawn_and_none_in_real_time(self):

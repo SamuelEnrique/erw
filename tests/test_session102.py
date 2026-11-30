@@ -140,7 +140,7 @@ class BatteryPage(unittest.TestCase):
         for g in ("nyiso", "spp"):
             m = re.search(r'\{[^{}]*id: "%s"[^{}]*\}' % g, lib)
             self.assertIsNotNone(m, g)
-            self.assertIn("review: true", m.group(0), g)
+            self.assertEqual("review: true" in m.group(0), g == "spp", g)   # chain 795, 30 November 2026: New York opens to nobody, its prices held for a license
             self.assertNotRegex(m.group(0), r"ready: true", g)
 
 

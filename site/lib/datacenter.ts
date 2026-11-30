@@ -23,7 +23,7 @@ export type GridIndex = {
 };
 export type Index = {
   built: string; method: string; first: string; tight: number; tables: string[];
-  grids: Record<string, GridIndex>; blank: Record<string, { name: string; words: string; regions: string[] }>;
+  grids: Record<string, GridIndex>; blank: Record<string, { name: string; words: string; regions: string[]; main?: string; std_hours_behind_utc?: number }>;
 };
 
 export const NEAR = 0.95;

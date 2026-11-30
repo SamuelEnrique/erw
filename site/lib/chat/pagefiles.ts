@@ -109,12 +109,14 @@ const PUCT_NOTICE = 'The Public Utility Commission of Texas\'s link policy says:
 export const HELD: Held[] = [
   { table: "isone_zone_prices_history", what: "ISO-NE's load zone prices, the history from 2019 to August 2026", names: /isone_zone_prices_history|zone_prices_history_isone/i,
     reason: `${ISONE_NOTICE} The owner ruled on 7 October 2026 that they stay internal.`, nearest: PAGE_FILES.cost,
-    say: "What is held and shown of ISO-NE: its internal hub since September 2024 and each load zone since 26 August 2026, from its public reports." },
+    say: "No hub or zone price of ISO-NE is shown: license needed." },
   { table: "isone_ddg_undelivered_monthly", what: "ISO-NE's monthly undelivered energy of its dispatchable wind and solar plants (its curtailment figure)", names: /isone_ddg_undelivered_monthly|ddg_undelivered/i,
     reason: `${ISONE_NOTICE} The owner ruled on 7 October 2026: pulled and held internal, not shown.`, nearest: "iso_curtailment_monthly",
     say: "No curtailment figure of ISO-NE is shown. Curtailment is shown for CAISO and SPP, and as the ERW's estimate for Texas." },
   { table: "isone_zone_load_hourly", what: "ISO-NE's hourly demand by zone", names: /isone_zone_load_hourly/i,
     reason: ISONE_NOTICE, nearest: PAGE_FILES.cost, say: "No demand by zone of ISO-NE is shown." },
+  { table: "nyiso_zone_load_hourly", what: "New York's hourly demand by zone", names: /nyiso_zone_load_hourly/i,
+    reason: NYISO_NOTICE, nearest: PAGE_FILES.cost, say: "No demand by zone of New York is shown from the operator's own report; EIA's public figure of the grid's demand is on /demand." },
   { table: "nyiso_load_queue", what: "New York's load in line (NYISO's load interconnection requests)", names: /nyiso_load_queue/i,
     reason: `${NYISO_NOTICE} The owner ruled on 7 October 2026 that the rows are shown only if NYISO's terms allow it; by their words they do not.`, nearest: PAGE_FILES.cost,
     say: "No megawatt, request or zone of New York's load in line is shown." },
@@ -210,9 +212,15 @@ function costMonths(grid: string, region: string, market: Buy) {
   const l12 = lastTwelve(ms);
   return { ms, l12, s12: l12 ? span(l12) : null };
 }
+/** the owner's yes of 30 November 2026, item 2: a grid the page names and does not price because its prices are held for a license. */
+function heldGrid(grid: string): Json | null {
+  const b = INDEX.blank[grid];
+  if (INDEX.grids[grid] || b?.words !== "license needed") return null;
+  return { table: PAGE_FILES.cost, grid: b.name, words: b.words, note: `No hub or zone price of ${b.name}, and no figure computed from one, is shown on this site: ${b.words}. Answer with not_in_warehouse true, give those words, and state no price of it.` };
+}
 function cost(a: Json): Json {
   const grid = gridOf(a);
-  const words = paused(grid, PAGE_FILES.cost);
+  const words = paused(grid, PAGE_FILES.cost) ?? heldGrid(grid);
   if (words) return words;
   const g = INDEX.grids[grid];
   if (!g) return fail(`no grid ${JSON.stringify(a.grid)} on /cost-of-power; grids: ${Object.keys(INDEX.grids).join(", ")}`);
@@ -248,7 +256,7 @@ function cost(a: Json): Json {
 }
 function regions(a: Json): Json {
   const grid = gridOf(a);
-  const words = paused(grid, PAGE_FILES.cost);
+  const words = paused(grid, PAGE_FILES.cost) ?? heldGrid(grid);
   if (words) return words;
   const g = INDEX.grids[grid];
   if (!g) return fail(`no grid ${JSON.stringify(a.grid)} on /cost-of-power; grids: ${Object.keys(INDEX.grids).join(", ")}`);
@@ -267,7 +275,8 @@ function regions(a: Json): Json {
 const DEMAND_NOT = "An hour is counted tight when the grid's demand was at or above 95 percent of that year's highest hour: a count of hours near the year's own peak, not a measure of scarcity, of reserves or of any emergency. It is the operator's own hourly demand; a year is whole when at least 95 percent of its hours are held, and the year now running is not. Demand by region is the operator's own zones or areas, which are not the price hubs and zones.";
 function demand(a: Json): Json {
   const grid = gridOf(a);
-  const words = paused(grid, PAGE_FILES.cost);
+  const held = HELD.find((h) => h.table === `${grid}_zone_load_hourly`);
+  const words = paused(grid, PAGE_FILES.cost) ?? (held && heldGrid(grid) ? heldRefusal(held) : heldGrid(grid));
   if (words) return words;
   const g = INDEX.grids[grid];
   if (!g) return fail(`no grid ${JSON.stringify(a.grid)} on /cost-of-power; grids: ${Object.keys(INDEX.grids).join(", ")}`);

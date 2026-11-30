@@ -24,7 +24,7 @@ scenario, and the folds are the two CSV downloads.
 
 | Input | Choices | Default |
 |---|---|---|
-| Grid | ERCOT, CAISO, NYISO, ISO-NE, SPP. MISO is shown and blank ("paused while terms are reviewed"); PJM is shown and blank ("licensed source needed") | ERCOT |
+| Grid | ERCOT, CAISO, SPP. NYISO and ISO-NE are shown and blank ("license needed", next paragraph); MISO is shown and blank ("paused while terms are reviewed"); PJM is shown and blank ("licensed source needed") | ERCOT |
 | Region | every hub and zone of that grid whose public price the warehouse holds; in ERCOT the load zones first, then the trading hubs | the grid's main hub; in ERCOT the North load zone |
 | Size | megawatts of load at the meter | 100 |
 | How it runs | flat; off in a number of the most expensive hours of each year; off in a share of hours; or a share of each day's energy moved to the day's cheapest hours. A load that is not flat is judged on a rule it could follow (below), with the same load "if perfectly foreseen" beside it | flat |
@@ -33,6 +33,13 @@ scenario, and the folds are the two CSV downloads.
 | Facility overhead ratio | facility power over IT power (PUE) | 1.56 |
 
 The inputs live in the page's address, except the contract.
+
+**NYISO and ISO-NE are blank since 30 November 2026** (the owner's yes of 30 November 2026, item 2 of `docs/reviews/for-samuel-2026-11-30.md`): until then their hourly hub and zone prices, and NYISO's
+own hourly demand, were in this page's files in the public repository. `datacenter_page.py` now writes no file, price or
+demand of a grid held for a license (`warehouse/metadata/license_status.py`, `held_grids`), takes away a file left from
+before, and lists the grid's regions by name with the words "license needed". The warehouse keeps every table, so a
+recorded permission brings the grid back on the next build. Passages below that describe NYISO's and ISO-NE's files
+describe the page before. The grids' own figures from EIA (mix, demand, carbon) stay on their pages and on the All grids tab.
 
 **The two stated defaults.** Power per GPU, 1.275 kW: NVIDIA's DGX H100 system holds 8 H100 GPUs and draws at most
 10.2 kW, so 1.275 kW per GPU with its share of the server (1.3, rounded up, until chain 795, 29 November 2026); a GPU alone is rated up to 700 W. Overhead ratio, 1.56:

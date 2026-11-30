@@ -298,10 +298,11 @@ UNIT = {"revenue_per_mw": "USD/MW", "sales_per_mw": "USD/MW", "energy_per_mw": "
 
 
 def held_snapshot_isos():
-    """Session 11405: the isos held for a license (license_status.held_grids), MISO aside (its pause keeps its files)."""
+    """Session 11405: the isos held for a license (license_status.held_grids). MISO's too since the owner's yes of 30 November 2026, item 2
+    (until then its pause kept its place in the snapshot)."""
     sys.path.insert(0, os.path.join(ROOT, "warehouse", "metadata"))
     import license_status as lstat
-    code = {"NYISO": "nyiso", "ISO-NE": "isone", "ERCOT": "ercot", "CAISO": "caiso", "SPP": "spp"}
+    code = {"NYISO": "nyiso", "ISO-NE": "isone", "ERCOT": "ercot", "CAISO": "caiso", "SPP": "spp", "MISO": "miso"}
     return {code[g] for g in lstat.held_grids() if g in code}
 
 

@@ -60,8 +60,8 @@ export function BatteryForm({ x, internal = false }: { x: Inputs; internal?: boo
         </ul>
         {/* session 208: the "Other grids" table is this one line */}
         <p className="mt-2 text-xs leading-snug text-muted" data-other-grids="1">
-          The other five grids, in words only: PJM&apos;s prices are licensed and not held; NYISO and SPP are built and in review; ISO-NE&apos;s and MISO&apos;s reserve prices are held, not shown
-          (license needed). Their energy prices are on <Link href="/cost-of-power/seller?asset=battery">the seller tab</Link>. No number from a licensed table is shown on this site.
+          The other five grids, in words only: PJM&apos;s prices are licensed and not held; SPP is built and in review; NYISO&apos;s, ISO-NE&apos;s and MISO&apos;s prices are held, not shown
+          (license needed). SPP&apos;s energy prices are on <Link href="/cost-of-power/seller?asset=battery">the seller tab</Link>. No number from a licensed table is shown on this site.
         </p>
       </fieldset>
 

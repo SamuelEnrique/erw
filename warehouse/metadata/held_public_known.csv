@@ -32,11 +32,9 @@ package/src/erw/data/codebook.json,energy_deals,license needed,rows,any,stands u
 package/src/erw/data/codebook.json,large_load_statements,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 package/src/erw/data/codebook.json,news_stories,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 package/src/erw/data/codebook.json,policy_actions,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/battery_stack_review.json,battery_stack_review_monthly,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/clean/isone.json,clean_energy_summary,license needed,figures,any,computed from EIA's public figures; the table is held whole
 site/data/clean/miso.json,clean_energy_summary,license needed,figures,any,computed from EIA's public figures; the table is held whole
 site/data/clean/nyiso.json,clean_energy_summary,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/clean/nyiso.json,cost_of_power_monthly,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/clean/pjm.json,clean_energy_summary,license needed,figures,any,computed from EIA's public figures; the table is held whole
 site/data/codebook_methods.json,datacenter_facilities,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/codebook_methods.json,datacenter_operator_sites,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
@@ -45,42 +43,9 @@ site/data/codebook_methods.json,energy_deals,license needed,rows,any,stands unti
 site/data/codebook_methods.json,large_load_statements,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/codebook_methods.json,news_stories,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/codebook_methods.json,policy_actions,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/isone_2024.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/isone_2024.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/isone_2025.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/isone_2025.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/isone_2026.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/isone_2026.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/isone_2026.json,isone_dam_zone_prices,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/isone_2026.json,isone_rtm_zone_prices_hourly,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/isone_2026.json,isone_zone_prices_history,internal,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2019.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2019.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2020.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2020.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2021.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2021.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2022.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2022.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2023.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2023.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2024.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2024.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2024.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2025.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2025.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2025.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2026.json,clean_energy_hourly,license needed,figures,any,computed from EIA's public figures; the table is held whole
-site/data/datacenter/nyiso_2026.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2026.json,iso_zone_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/datacenter/nyiso_2026.json,nyiso_dam_zone_prices,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/deal_duplicates.json,energy_deals,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/map.json,datacenter_facilities,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/map.json,datacenter_projects,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/merchant_snapshot.json,cost_of_power_monthly,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/merchant_snapshot.json,iso_hub_prices_history,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/merchant_snapshot.json,iso_rtm_hub_prices,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
-site/data/merchant_snapshot.json,merchant_revenue_monthly,license needed,figures,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/data/policy/action_tags.json,policy_actions,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/public/attention/stories/*.json,news_index,license needed,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)
 site/public/attention/stories/*.json,news_stories,internal,rows,any,stands until Samuel rules (docs/reviews/held-public-2026-11-30.md)

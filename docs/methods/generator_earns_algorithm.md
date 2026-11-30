@@ -357,7 +357,7 @@ Elsewhere: CAISO solar earns USD 28.45 per kW at SP15 and 49.43 at NP15; SPP sol
 12. **A battery longer than four hours** on this page is priced as a 4-hour battery: the model holds two durations, and `mwh / mw` at or under 3 takes the 2-hour figures, above 3 the 4-hour figures. The field accepts up to 8 hours, so a 100 MW, 800 MWh battery shows the 4-hour battery's revenue with the 4-hour battery's cost defaults. The panel's note says "Priced as a 4-hour battery". Section 10, item 7.
 13. **The battery's month** is held by days: 90 percent of the month's days solved.
 14. **New York's solar** has no figure anywhere: EIA-930 itemizes none.
-15. **MISO** is in the snapshot (built before the pause was applied to this page) and is shown nowhere; an address that names it opens ERCOT.
+15. **MISO** was in the snapshot (built before the pause was applied to this page) until 30 November 2026 (the owner's yes of 30 November 2026, item 2 of `docs/reviews/for-samuel-2026-11-30.md`), and was shown nowhere; `merchant_revenue.py` writes no held grid into it now, and an address that names MISO opens ERCOT.
 16. **The median and the 10th percentile** are real months (nearest rank), not interpolated values.
 17. **The contract's energy** needs all twelve of the capture price's months held in the model; otherwise the section reads "not held yet" with the reason.
 18. **The battery beside the plant, row 2,** needs the plant's months held over the battery page's twelve months, which can differ from the plant's own last twelve months when one of the two tables is newer.
