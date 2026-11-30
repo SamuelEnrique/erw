@@ -143,7 +143,7 @@ ok(ready.length === 2 && priceWords.includes("ERCOT at its hub average from 2018
 for (const [name, html] of [["ERCOT, August 2025", e25], ["ERCOT, August 2023", e23], ["CAISO by EIA-930, August 2025", c25], ["CAISO's own data, April 2026", o26]]) {
   const t = words(html);
   ok(["The evening shoulder", "Hours the battery fleet covers", "The midday surplus", "The average day", "The shoulder, second measure", "Hours needed, second measure", "The shoulder hours by year",
-    "By year: the second measure and the ten worst days", "The definitions, exactly as computed", "What this cannot see", "Decisions on this page"].every((w) => t.includes(w))
+    "By year: the second measure and the ten days with the most energy above the day's mean", "The definitions, exactly as computed", "What this cannot see", "Decisions on this page"].every((w) => t.includes(w))
     && (html.match(/<svg /g) ?? []).length === 2 && !dash.test(html) && !/\bundefined\b|\bNaN\b/.test(t), `${name}: every block the page had is there, two charts, no dash, no "undefined"`);
 }
 // chain 795 (29 November 2026, entry 6): the month's midday surplus is blank and its hover says why; the tip stood beside a drawn figure before

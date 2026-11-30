@@ -26,7 +26,7 @@ export function shown(v: number): string {
 export const checkKey = (r: Row) => `series|${TABLE}|${r.entity}|${r.variable}|${tsOf(monthOf(r.ts_utc))}`;
 export const monthName = (m: string) => new Date(`${m}-15T12:00:00Z`).toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 export const hourName = (h: number) => (h >= 24 ? "midnight" : `${String(h).padStart(2, "0")}:00`);
-/** Session 80: a worst day's rows are dated the day itself, so their check key carries the day. */
+/** Session 80: a ranked day's rows are dated the day itself, so their check key carries the day. */
 export const dayOf = (ts: string) => ts.slice(0, 10);
 export const dayKey = (r: Row) => `series|${TABLE}|${r.entity}|${r.variable}|${dayOf(r.ts_utc)}T00:00:00Z`;
 export const dayName = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleString("en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -126,7 +126,7 @@ export type View = {
   hasBattery: boolean;
   monthly: { month: string; shoulder?: Row; covered?: Row; needed?: Row; fleetHours?: Row }[];
   years: { year: string; get: (v: string) => Row | undefined }[];
-  /** session 80: the ten worst days of the selected month's year, in rank order; empty when the table holds none */
+  /** session 80: the ten days of the selected month's year with the most energy above the day's mean, in rank order; empty when the table holds none */
   worst: { day: string; get: (v: string) => Row | undefined }[];
   /** the selected month's year: its yearly rows */
   year: { year: string; get: (v: string) => Row | undefined };

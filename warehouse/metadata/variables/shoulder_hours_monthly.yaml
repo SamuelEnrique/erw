@@ -6,7 +6,7 @@ table: shoulder_hours_monthly
 family: erw_derived
 shape: series
 row: 'One grid''s (ERCOT''s or CAISO''s) value of one shoulder-hours measure: for a local month''s average day (P1M), one
-  of a year''s ten worst days (P1D), or a year (P1Y).'
+  of a year''s ten days with the most energy above the day''s mean (P1D), or a year (P1Y).'
 time: P1M rows at the first day of the local month at 00:00:00Z; P1D rows at the local day; P1Y rows at the year's first day.
 vintage_rule: Rewritten whole by each run (the old file removed first); vintage is not filled.
 keys:
@@ -869,97 +869,97 @@ variables:
   first: '2019-01-01T00:00:00Z'
   last: '2026-09-01T00:00:00Z'
 - name: day_battery_discharge_mwh
-  label: 'Worst day: the batteries'' output in the shoulder''s hours, discharging only'
+  label: 'Ranked day: the batteries'' output in the shoulder''s hours, discharging only'
   unit: MWh
   rows: 49
   first: '2024-11-13T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_battery_hours
-  label: 'Worst day: that discharge over the fleet''s MW (hours at rated power)'
+  label: 'Ranked day: that discharge over the fleet''s MW (hours at rated power)'
   unit: hour
   rows: 43
   first: '2024-11-13T00:00:00Z'
   last: '2026-09-26T00:00:00Z'
 - name: day_battery_peak_mw
-  label: 'Worst day: the batteries'' highest output in the shoulder''s hours'
+  label: 'Ranked day: the batteries'' highest output in the shoulder''s hours'
   unit: MW
   rows: 49
   first: '2024-11-13T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_evening_peak_mw
-  label: 'Worst day: net load''s highest hour from the shoulder''s start to midnight'
+  label: 'Ranked day: net load''s highest hour from the shoulder''s start to midnight'
   unit: MW
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_fleet_mw
-  label: 'Worst day: the month''s battery fleet, MW'
+  label: 'Ranked day: the month''s battery fleet, MW'
   unit: MW
   rows: 164
   first: '2019-01-01T00:00:00Z'
   last: '2026-09-26T00:00:00Z'
 - name: day_net_load_mean_mw
-  label: 'Worst day: net load''s mean over the day'
+  label: 'Ranked day: net load''s mean over the day'
   unit: MW
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder2_end_hour
-  label: 'Worst day: the second measure''s last hour'
+  label: 'Ranked day: the second measure''s last hour'
   unit: hour
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder2_hours
-  label: 'Worst day: the second measure''s length'
+  label: 'Ranked day: the second measure''s length'
   unit: hour
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder2_hours_needed
-  label: 'Worst day: the second measure''s energy over the month''s fleet MW'
+  label: 'Ranked day: the second measure''s energy over the month''s fleet MW'
   unit: hour
   rows: 164
   first: '2019-01-01T00:00:00Z'
   last: '2026-09-26T00:00:00Z'
 - name: day_shoulder2_mwh_above_midpoint
-  label: 'Worst day: the second measure''s energy above the midpoint'
+  label: 'Ranked day: the second measure''s energy above the midpoint'
   unit: MWh
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder2_start_hour
-  label: 'Worst day: the second measure''s first hour'
+  label: 'Ranked day: the second measure''s first hour'
   unit: hour
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder_hours
-  label: 'Worst day: the shoulder''s length'
+  label: 'Ranked day: the shoulder''s length'
   unit: hour
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder_hours_needed
-  label: 'Worst day: its shoulder energy above the mean over the month''s fleet MW'
+  label: 'Ranked day: its shoulder energy above the mean over the month''s fleet MW'
   unit: hour
   rows: 164
   first: '2019-01-01T00:00:00Z'
   last: '2026-09-26T00:00:00Z'
 - name: day_shoulder_mwh_above_mean
-  label: 'Worst day: the shoulder''s energy above the day''s own mean'
+  label: 'Ranked day: the shoulder''s energy above the day''s own mean'
   unit: MWh
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder_runs_to_midnight
-  label: 'Worst day: 1 when the shoulder runs to midnight, else 0'
+  label: 'Ranked day: 1 when the shoulder runs to midnight, else 0'
   unit: count
   rows: 170
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-17T00:00:00Z'
 - name: day_shoulder_start_hour
-  label: 'Worst day: the shoulder''s first hour'
+  label: 'Ranked day: the shoulder''s first hour'
   unit: hour
   rows: 170
   first: '2019-01-01T00:00:00Z'
@@ -1127,7 +1127,7 @@ variables:
   first: '2019-01-01T00:00:00Z'
   last: '2026-10-01T00:00:00Z'
 - name: worst_rank
-  label: The day's rank among the year's ten complete days with the most shoulder energy above the day's own mean (1 the worst)
+  label: The day's rank among the year's ten complete days with the most shoulder energy above the day's own mean (1 the most)
   unit: count
   rows: 170
   first: '2019-01-01T00:00:00Z'
@@ -1255,55 +1255,55 @@ variables:
   first: '2019-01-01T00:00:00Z'
   last: '2026-01-01T00:00:00Z'
 - name: year_worst10_days
-  label: 'Year: worst days ranked (up to ten)'
+  label: 'Year: days ranked by energy above the day''s mean (up to ten)'
   unit: count
   rows: 17
   first: '2019-01-01T00:00:00Z'
   last: '2026-01-01T00:00:00Z'
 - name: year_worst10_days_with_battery
-  label: 'Year: of the ten worst days, those whose every hour holds a battery output'
+  label: 'Year: of the ten days with the most energy above the day''s mean, those whose every hour holds a battery output'
   unit: count
   rows: 17
   first: '2019-01-01T00:00:00Z'
   last: '2026-01-01T00:00:00Z'
 - name: year_worst10_max_shoulder_hours_needed
-  label: 'Year: the largest shoulder hours needed among the ten worst days'
+  label: 'Year: the largest shoulder hours needed among the ten days with the most energy above the day''s mean'
   unit: hour
   rows: 15
   first: '2019-01-01T00:00:00Z'
   last: '2025-01-01T00:00:00Z'
 - name: year_worst10_mean_battery_hours
-  label: 'Year: mean over the ten worst days of the hours the batteries ran at rated power in the shoulder'
+  label: 'Year: mean over the ten days with the most energy above the day''s mean of the hours the batteries ran at rated power in the shoulder'
   unit: hour
   rows: 2
   first: '2025-01-01T00:00:00Z'
   last: '2025-01-01T00:00:00Z'
 - name: year_worst10_mean_shoulder2_hours
-  label: 'Year: mean length of the second measure over the ten worst days'
+  label: 'Year: mean length of the second measure over the ten days with the most energy above the day''s mean'
   unit: hour
   rows: 17
   first: '2019-01-01T00:00:00Z'
   last: '2026-01-01T00:00:00Z'
 - name: year_worst10_mean_shoulder2_hours_needed
-  label: 'Year: mean hours needed by the second measure over the ten worst days'
+  label: 'Year: mean hours needed by the second measure over the ten days with the most energy above the day''s mean'
   unit: hour
   rows: 15
   first: '2019-01-01T00:00:00Z'
   last: '2025-01-01T00:00:00Z'
 - name: year_worst10_mean_shoulder_hours
-  label: 'Year: mean shoulder length over the ten worst days'
+  label: 'Year: mean shoulder length over the ten days with the most energy above the day''s mean'
   unit: hour
   rows: 17
   first: '2019-01-01T00:00:00Z'
   last: '2026-01-01T00:00:00Z'
 - name: year_worst10_mean_shoulder_hours_needed
-  label: 'Year: mean shoulder hours needed over the ten worst days'
+  label: 'Year: mean shoulder hours needed over the ten days with the most energy above the day''s mean'
   unit: hour
   rows: 15
   first: '2019-01-01T00:00:00Z'
   last: '2025-01-01T00:00:00Z'
 - name: year_worst10_mean_shoulder_mwh_above_mean
-  label: 'Year: mean shoulder energy above the day''s mean over the ten worst days'
+  label: 'Year: mean shoulder energy above the day''s mean over the ten days with the most energy above the day''s mean'
   unit: MWh
   rows: 17
   first: '2019-01-01T00:00:00Z'

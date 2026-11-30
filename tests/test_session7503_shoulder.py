@@ -150,7 +150,7 @@ class ThePageDrawnAndReplicated(unittest.TestCase):
         # 3. a figure not held carries no unit after "not held"
         self.assertIn("not held", text_of(own))
         self.assertNotIn("not held hours needed", text_of(own))
-        self.assertRegex(text_of(ercot), r"The ten worst days of 2026 [\d.]+ hours needed")
+        self.assertRegex(text_of(ercot), r"The ten days of 2026 with the most energy above the day's mean [\d.]+ hours needed")
         # 4. the definitions say what the table computes
         for h in (own, ercot):
             t = text_of(h)
@@ -188,7 +188,7 @@ class ThePageDrawnAndReplicated(unittest.TestCase):
     def test_nothing_the_page_had_is_dropped(self):
         t = text_of(self.html("ercot"))
         for words in ("The evening shoulder", "Hours the battery fleet covers", "The midday surplus", "The average day", "The shoulder, second measure",
-                      "Hours needed, second measure", "The ten worst days of 2026", "The shoulder hours by year", "By year: the second measure and the ten worst days",
+                      "Hours needed, second measure", "The ten days of 2026 with the most energy above the day's mean", "The shoulder hours by year", "By year: the second measure and the ten days with the most energy above the day's mean",
                       "The definitions, exactly as computed", "What this cannot see"):
             self.assertIn(words, t)
         self.assertEqual(len(re.findall(r"<svg ", self.html("ercot"))), 2)

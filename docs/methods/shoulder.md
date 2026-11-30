@@ -35,7 +35,7 @@ The page does no arithmetic. Every number it draws is one row of `shoulder_hours
 
 | Block | Figures (variable) |
 |---|---|
-| The summary sentence | the shoulder's length (`shoulder_hours`), from (`shoulder_start_hour`) to (`shoulder_end_hour`); the fleet's hours at full power (`fleet_hours`); the hours of the shoulder it covers (`shoulder_hours_covered`); the hours needed on the average day (`shoulder_hours_needed`); the same on the ten worst days of `y` (`year_worst10_mean_shoulder_hours_needed`), or the words that it is not given |
+| The summary sentence | the shoulder's length (`shoulder_hours`), from (`shoulder_start_hour`) to (`shoulder_end_hour`); the fleet's hours at full power (`fleet_hours`); the hours of the shoulder it covers (`shoulder_hours_covered`); the hours needed on the average day (`shoulder_hours_needed`); the same on the ten days of `y` with the most energy above the day's mean (`year_worst10_mean_shoulder_hours_needed`), or the words that it is not given |
 | Headline 1, "The evening shoulder" | `shoulder_hours`; its start and end; `shoulder_mwh_above_mean` |
 | Headline 2, "Hours the battery fleet covers" | `shoulder_hours_covered`; `fleet_mw`, `fleet_mwh`; `shoulder_hours_needed` |
 | Headline 3, "The midday surplus" | `midday_surplus_mwh`; `midday_surplus_hours`; `midday_low_hour`; California only: `curtailed_mwh_per_day`. Since chain 795 the first two are blank when `midday_low_hour` is outside 9 to 14 (rule 2 below); the low hour and the curtailment stay |
@@ -43,12 +43,12 @@ The page does no arithmetic. Every number it draws is one row of `shoulder_hours
 | Chart, "By month since" the grid's first month | for every month the grid holds: `shoulder_hours` and `shoulder_hours_covered`, on hover; since session 7512 `shoulder_hours_needed` too |
 | Headline 4, "The shoulder, second measure" | `shoulder2_hours`; `shoulder2_start_hour`, `shoulder2_end_hour`; `shoulder2_mwh_above_midpoint` |
 | Headline 5, "Hours needed, second measure" | `shoulder2_hours_needed`; `evening_peak_mw`, `evening_peak_hour` |
-| Headline 6, "The ten worst days of `y`" | `year_worst10_mean_shoulder_hours_needed`; `year_mean_shoulder_hours_needed`; `year_days_ranked`; `year_worst10_mean_battery_hours` |
+| Headline 6, "The ten days of `y` with the most energy above the day's mean" | `year_worst10_mean_shoulder_hours_needed`; `year_mean_shoulder_hours_needed`; `year_days_ranked`; `year_worst10_mean_battery_hours` |
 | Table, the ten days of `y` | for each ranked day: `worst_rank`, the day, `day_shoulder_mwh_above_mean`, `day_shoulder_hours`, `day_shoulder_start_hour`, `day_shoulder_hours_needed`, `day_shoulder2_hours`, `day_shoulder2_hours_needed`, `day_battery_discharge_mwh`, `day_battery_hours`; since session 7512 the day's own mean and its evening peak (`day_net_load_mean_mw`, `day_evening_peak_mw`) |
 | Table, "California's two sources, side by side" (session 7512; the two California grids only) | for each of the months both sources hold (June to November 2025), and each source (`iso:caiso`, `iso:caiso_own`): `shoulder_hours`, `shoulder_start_hour`, `shoulder_mwh_above_mean`, `net_load_mean_mw`, `evening_peak_mw`, `shoulder_hours_needed`, `shoulder2_hours_needed`. Nothing is computed; the row of the view drawn is marked |
 | The line above the summary (session 7512) | no figure: when the address names a grid the page does not hold, or a month the grid does not hold, the line says so and which view is shown; for California it links the other source when that one holds the month (`site/lib/shoulder.ts`, `notShown`) |
 | Table, "The shoulder hours by year" | for each year held: `year_months_held`, `year_mean_shoulder_hours`, `year_mean_shoulder_mwh_above_mean`, `year_mean_midday_surplus_mwh`, `year_end_fleet_mw`, `year_end_fleet_hours`, `year_mean_shoulder_hours_covered`, `year_mean_shoulder_hours_needed` |
-| Table, "By year: the second measure and the ten worst days" | `year_mean_shoulder2_hours`, `year_mean_shoulder2_hours_needed`, `year_days_ranked`, `year_worst10_mean_shoulder_mwh_above_mean`, `year_worst10_mean_shoulder_hours_needed`, `year_worst10_mean_shoulder2_hours_needed`, `year_worst10_mean_battery_hours` |
+| Table, "By year: the second measure and the ten days with the most energy above the day's mean" | `year_mean_shoulder2_hours`, `year_mean_shoulder2_hours_needed`, `year_days_ranked`, `year_worst10_mean_shoulder_mwh_above_mean`, `year_worst10_mean_shoulder_hours_needed`, `year_worst10_mean_shoulder2_hours_needed`, `year_worst10_mean_battery_hours` |
 
 The three opening views on the copy read:
 
@@ -58,11 +58,11 @@ The three opening views on the copy read:
 | The fleet's hours at full power | 1.65 | 3.42 | 3.46 |
 | Hours of the shoulder it covers | 1.65 | 3.42 | 3.46 |
 | Hours needed, the average day | 3.66 | 2.38 | 4.06 |
-| Hours needed, the ten worst days of the year | 6.58 | 4.53 | not given: six of the ten days are in months whose fleet EIA has not published |
+| Hours needed, the ten days of the year with the most energy above the day's mean | 6.58 | 4.53 | not given: six of the ten days are in months whose fleet EIA has not published |
 
 ## 4. The rules, in one place
 
-The full statement is `shoulder_hours.md` ("The average day", "On the average day", "The second measure and the worst days", "Rules stated in full"). In short, on a day of 24 local hours:
+The full statement is `shoulder_hours.md` ("The average day", "On the average day", "The second measure and the ten days with the most energy above the day's mean", "Rules stated in full"). In short, on a day of 24 local hours:
 
 1. Net load is demand less solar and wind. Its daily mean is the mean of the 24 values.
 2. The midday surplus is the run of hours around net load's lowest hour in which net load is below the mean; its MWh are the mean less net load, summed over the run. The page gives it for a month only when that lowest hour starts between 09:00 and 14:00, both included: the middle of the day as Texas's market monitor prints it, the hours when solar production peaks, "between 9 a.m. and 2 p.m." (Potomac Economics, *2025 State of the Market Report for the ERCOT Electricity Markets*, June 2026, page 6). Otherwise the month's cell is blank, "lowest at night" on hover (decided by chain 795 on 29 November 2026, `docs/reviews/rulings-decided-2026-11-29.md`; entry 6 of the ranked list). The table keeps its rows. A year's figure is still the table's mean over every month held, and its hover counts the months outside; a yearly mean over the midday months alone would be the builder's to write.
@@ -88,7 +88,7 @@ These are the lines of the page's block "Decisions on this page" (`site/app/shou
 | `surplus` | The midday surplus is the run around net load's lowest hour of the whole day | the lowest hour of the day, given when it is between 09:00 and 14:00 and blank otherwise: inside in every California month; 01:00 to 04:00 in 60 of Texas's 93 months (the last of them May 2024), blank | session 75; counted by session 7503; the window decided by chain 795 |
 | `fleet` | The fleet is the batteries operating that month in EIA's inventory | EIA-860M operating units; a grid operator's own count is larger (section 9) | `storage_buildout_monthly` |
 | `covered-needed` | Hours covered and hours needed, as rule 5 | the batteries alone, at rated power, full at the start, no losses, no transmission limit | session 75 |
-| `worst-days` | The ten days of each year with the most shoulder energy above the day's own mean | ten; among complete days of 24 hours with a shoulder | session 80 |
+| `worst-days` | The ten days of each year with the most shoulder energy above the day's own mean | ten; among complete days of 24 hours with a shoulder; called the ten worst days until chain 795, which kept the ranking and changed the name (29 November 2026): the ranking is by energy, not by how high demand or net load stood | session 80 |
 | `california` | California from two sources, never mixed | EIA-930 to November 2025; CAISO's own supply by fuel from June 2025 | session 80; `eia930_caiso_break.md` |
 | `late-hours` | California's EIA-930 values of 1 November 2023 to 2 December 2025 are read one hour earlier | one hour, that period only | session 82 |
 | `impossible-hours` | An impossible hour of demand is a blank and its day is not complete | rule A of `impossible_hours.md` | sessions 103 and 118 |
