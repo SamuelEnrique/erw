@@ -300,6 +300,15 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                       <Num check={capKey("flat")} raw={mine.flat}>{two(mine.flat)}</Num> for every hour.
                     </p>
                   ) : null}
+                  {/* chain 795 (29 November 2026, the generator audit's finding 6): the merchant plant sells every hour, and in California
+                      that is a fifth of its revenue; the audit's figures, their window named. No figure of the page reads them */}
+                  {iso === "caiso" && x.asset === "solar" ? (
+                    <p className="mt-2 max-w-3xl text-sm" data-sells-below-zero="caiso">
+                      In California the modeled solar plant sells 32 percent of its energy below zero, and stopping would add 20.5 percent: over November 2025 to September 2026, at SP15 in
+                      real time, it earned USD 26.82 per kW, USD -5.49 of it from 611 MWh per MW sold at prices below zero; a plant that stopped in those hours would have earned 32.32.
+                      The plant here sells every hour. <Link href="/data/methods/generator_earns_algorithm#below-zero">How this was measured</Link>.
+                    </p>
+                  ) : null}
                   {x.asset === "battery" ? <p className="mt-2 text-sm">Energy alone. Energy and ancillary services together, at 2, 4 and 8 hours: <Link href="/cost-of-power/battery">What a battery earns</Link>.</p> : null}
                 </>
               ) : null}
