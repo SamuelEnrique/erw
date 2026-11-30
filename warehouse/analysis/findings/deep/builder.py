@@ -75,8 +75,6 @@ def sentence(P, words, c):
     s = P["subject"](words)
     text = (f"{s[0].upper()}{s[1:]} was {val(c['last'], P)} in {c['last_year']}, against {val(c['first'], P)} in {c['first_year']}, "
             f"{P.get('first_words', 'the first full year the ERW holds')}.")
-    if P.get("period"):                # chain 795: an hour of the day: the move round the clock, the shorter way between years
-        text += f" Round the clock that is {val(abs(c['change']), {**P, 'unit': 'hours'})} {'later' if c['change'] > 0 else 'earlier'}."
     # session 3015: a finding from a held table says so before its figure, and names the table (the chain file's rule)
     return f"{P['license_note']} {text}" if P.get("license_note") else text
 
@@ -100,27 +98,11 @@ def csv_text(P, region, words, series, c, tables):
     return "\n".join(lines) + "\n"
 
 
-# chain 795: an hour of the day wraps at midnight. Each full year's value becomes the one nearest the year before's (24.5 is
-# half past midnight), so a year moving from 23.5 to 0.5 moves by one hour.
-PY_LINE = 'full = [r["year"] for r in rows if r["full_year"] == "1"]\n'
-PY_CLOCK = ("# hours of the day on one line: each full year's is the one nearest the year before's (24.5 is half past midnight)\n"
-            "for a, b in zip(full, full[1:]):\n"
-            "    series[b] = (series[b][0] - {p} * ((0.5 - (series[a][0] - series[b][0]) / {p}) // 1), series[b][1])\n")
-DO_LINE = "list year value n_observations full_year, noobs\n"
-DO_CLOCK = ("* Hours of the day on one line: each full year's is the one nearest the year before's (24.5 is half past midnight).\n"
-            "sort full_year year\n"
-            "by full_year: replace value = value + {p} * ceil((value[_n - 1] - value) / {p} - 0.5) if _n > 1 & full_year == 1\n"
-            "sort year\n")
-
-
 def mirrors(P, region, c, csv_name, py_name):
     """The weekly hunt's Stata and Python mirrors of the claim, read from the draft's CSV, with this chain's name."""
     do = hunt.do_text(P, region, csv_name, c).replace("ERW weekly hunt, pattern", f"ERW findings hunt (chain {CHAIN}), candidate")
     py = hunt.PY_MIRROR.format(py_name=py_name, csv_name=csv_name, name=P["name"], region=region, n_floor=P["n_floor"], full_share=hunt.FULL_SHARE)
     py = py.replace("ERW weekly hunt: the Python mirror", f"ERW findings hunt (chain {CHAIN}): the Python mirror")
-    if P.get("period"):                # chain 795: the mirrors read the hours of the day on one line, as the tests do
-        py = py.replace(PY_LINE, PY_LINE + PY_CLOCK.format(p=P["period"]))
-        do = do.replace(DO_LINE, DO_LINE + DO_CLOCK.format(p=P["period"]))
     return do, py
 
 
