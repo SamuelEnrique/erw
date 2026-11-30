@@ -1,7 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 7505 (chain 304): the decisions of /cost-of-power/battery/awards, in the
 // form the five tools and the trackers carry (components/tool/DecisionsBlock.tsx): one fold at the foot of the page, one
 // line a choice that moves a figure of the page, and on hover, tap or focus its default, its source and the session
-// that made it. The page has no input: every choice here is fixed, and the line says what the figure would do under
+// that made it. The page's one input (two settlement points by name, the real-time section) moves no figure of it: every choice here is fixed, and the line says what the figure would do under
 // the other choice where the tables can say. The list lives here, in the tool's own folder (the shared list,
 // lib/decisions.ts, is being edited on other branches), and is drawn with the same marks, so a test reads it as it
 // reads the others. Words only: no figure of the page reads it, and it is drawn whether or not the tables could be
@@ -69,9 +69,9 @@ export const AWARDS_DECISIONS: AwardsDecision[] = [
     text: "Real-time ancillary awards are shown as quantities and are not valued: their real-time prices are in neither file.",
     def: "No dollar figure. The set point deviation charges, make-whole payments and fees of the settlement statement are left out too.",
     source: "ERCOT Nodal Protocols, sections 6.7.2.1 to 6.7.2.6 and 6.6.5.5; docs/methods/ercot_storage_realtime.md, \"What it still leaves out\"." },
-  { key: "node-days", session: "sessions 120 and 7505",
+  { key: "node-days", session: "sessions 120 and 7505", ruling: "two points by name decided by chain 795 on 29 November 2026",
     text: "The distance of the batteries' own nodes from the hub is measured on the days of node prices held and is applied to no figure: a day's four dearest hours of real-time prices less its four cheapest, at each storage settlement point and at the hub average.",
-    def: "Sixteen 15-minute intervals each side, whole days only, the points' median beside the hub.",
+    def: "Sixteen 15-minute intervals each side, whole days only, the points' median beside the hub. A reader may name two points and read each one's own spread; none is named until then.",
     source: "ERCOT, Settlement Point Prices at Resource Nodes, Hubs and Load Zones (NP6-905-CD), as the table ercot_storage_node_basis holds them." },
 ];
 
