@@ -314,10 +314,10 @@ export function netCsv(place: { place: string; name: string }, demand: { target_
     for (const h of lineHours(f.history_columns, f.history, "operator")) rows.push([place.place, fuel, "history", h.ts, h.day, h.hour, h.erw, h.lo, h.hi, h.other, h.actual, h.yesterday]);
   }
   // session 11418: each generation-only authority the file names for this place, beside the place's own lines, its rows
-  // under its own id in the column place (the file does not say whether the place's own total counts its output)
+  // under its own id in the column place (EIA's total of the place already counts its output: data request 99)
   for (const b of entry ? windSolarBeside(file, place.place) : []) {
     const id = b.place.place;
-    head.push(`# beside: ${id}${b.place.name ? ` (${b.place.name})` : ""}, the file's words: ${b.place.generation_only}. Its rows carry its own id in the column place; whether ${place.name}'s own total counts its output the file does not say`);
+    head.push(`# beside: ${id}${b.place.name ? ` (${b.place.name})` : ""}, the file's words: ${b.place.generation_only}. Its rows carry its own id in the column place; ${place.name}'s own total, as EIA publishes it, already counts its output, so the two are never added`);
     for (const fuel of FUELS) {
       const f = b.place.fuels?.[fuel];
       if (!fuelShown(f)) { head.push(`# ${id} ${fuel}: no line. ${f?.status ? `The file's status: ${f.status}` : "The wind and solar file holds no such line for this authority"}`); continue; }

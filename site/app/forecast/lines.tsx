@@ -238,8 +238,8 @@ export function WindSolarDay({ slot, ws, asked }: { slot: Slot; ws: WindSolarFil
 
 /** Session 11418: one generation-only authority's wind and solar on the day the place's own chart draws (else the newest
  *  day the authority holds), the ERW forecast beside what happened, under the place's own chart. The file says the
- *  authority serves no demand of its own and is shown on its region's place; it does not say whether the region's own
- *  total counts its output, and the chart says so. */
+ *  authority serves no demand of its own and is shown on its region's place; EIA's total of the region
+ *  already counts its output (data request 99), and the chart says so. */
 function BesideDay({ slot, ws, entry, day: placeDay }: { slot: Slot; ws: WindSolarFile | null; entry: { pi: number; place: WindSolarPlace }; day: string }) {
   const unit = slot.file?.series?.demand?.unit ?? "MW", k = slot.mark, id = entry.place.place, tz = entry.place.time ?? slot.place.time;
   const fuels = FUELS.map((fuel) => ({ fuel, f: entry.place.fuels?.[fuel] ?? null })).filter((x): x is { fuel: FuelKey; f: FuelSeries } => fuelShown(x.f)).map((x) => ({ ...x, hours: lineHours(x.f.history_columns, x.f.history, "operator") }));
@@ -259,7 +259,7 @@ function BesideDay({ slot, ws, entry, day: placeDay }: { slot: Slot; ws: WindSol
   return (
     <div className="mt-3 min-w-0" data-fc-beside={id} data-fc-beside-of={day} data-fc-beside-hours={x.length} data-fc-beside-key={pfKey(WS_FILE, ["places", entry.pi])}>
       <ChartFrame title={`${dayWords(day)}: ${LABEL} of ${fuelNames} at ${name}, beside ${placeWords(slot.place)}, and what happened`}
-        tip={<> <Hint words="source" why={`${LABEL}: a model's output (tier derived), not a published figure; ${ws?.made_rule ?? "the hour it is made is not in the file"}. The file's words for ${id}: ${entry.place.generation_only ?? "a generation-only authority"}. ${fuels.map((f) => `${FUEL_WORDS[f.fuel]}: ${f.f.target_series ?? "the authority's output"}, method ${lineWords(f.f.method ?? "not said")}`).join(". ")}. Whether ${placeWords(slot.place)}'s own total counts this output the file does not say. What happened is drawn dashed. The file holds ${days[days.length - 1]} to ${days[0]} of this authority's clock${day !== placeDay ? `; ${placeDay} is not among them, so the newest day held is drawn` : ""}. site/data/${WS_FILE}, places[${entry.pi}].`} /></>}>
+        tip={<> <Hint words="source" why={`${LABEL}: a model's output (tier derived), not a published figure; ${ws?.made_rule ?? "the hour it is made is not in the file"}. The file's words for ${id}: ${entry.place.generation_only ?? "a generation-only authority"}. ${fuels.map((f) => `${FUEL_WORDS[f.fuel]}: ${f.f.target_series ?? "the authority's output"}, method ${lineWords(f.f.method ?? "not said")}`).join(". ")}. Whether ${placeWords(slot.place)}'s own total, as EIA publishes it, already counts this output (checked on October 2026: the members with it come to EIA's figure), so the two are never added. What happened is drawn dashed. The file holds ${days[days.length - 1]} to ${days[0]} of this authority's clock${day !== placeDay ? `; ${placeDay} is not among them, so the newest day held is drawn` : ""}. site/data/${WS_FILE}, places[${entry.pi}].`} /></>}>
         <CategoryChart id={`fc-wsday-${k}-${id}`} x={x.map((h) => hourWords(h.hour))} series={series} unit={unit} height={200} every={6} notes={notes}
           label={`${LABEL} of ${fuelNames} output for ${name}, a generation-only authority shown beside ${placeWords(slot.place)}, on ${dayWords(day)}, beside what happened, by the hour of its clock (${tz})`} />
       </ChartFrame>

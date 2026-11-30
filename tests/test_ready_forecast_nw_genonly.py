@@ -59,8 +59,8 @@ class TheFile(unittest.TestCase):
         lines = src("site", "app", "forecast", "lines.tsx")
         self.assertIn("windSolarBeside(ws, slot.place.place)", lines)
         self.assertIn("function BesideDay(", lines)
-        # the chart says the file does not say whether the region's total counts the authority's output
-        self.assertIn("own total counts this output the file does not say", lines)
+        # the chart says EIA's total of the region already counts the authority's output (data request 99)
+        self.assertIn("own total, as EIA publishes it, already counts this output", lines)
 
 
 @unittest.skipUnless(NODE and REACT, "node or the site's packages are not installed")
