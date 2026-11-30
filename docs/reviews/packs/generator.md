@@ -237,7 +237,7 @@ The do-file and its Python mirror are at the page's defaults (session 264 checke
 | Energy sold, MWh per MW | 2,580 | `energy sold, last twelve months, MWh per MW:` |
 | Contract price for coverage of 1.25 | 39.14 | `contract price at which coverage reaches 1.25 times, USD per MWh:` |
 | NPV at 12 percent, USD million | -74.16 | `NPV at the hurdle rate, USD million for 100 MW:` |
-| Breakeven PPA price, 35 years | 58.36 | `breakeven PPA price, the whole of the energy for the PPA term, USD per MWh:` |
+| Breakeven PPA price, 35 years | 61.50 (58.36 until chain 795, 29 November 2026) | `breakeven PPA price, the whole of the energy for the PPA term, USD per MWh:` |
 | Months held | 99, 2018-07 to 2026-09 | `months held:` |
 | The worst month | 2024-02, USD 139,298.97 (the page: 139,299) | `worst month 1:` |
 

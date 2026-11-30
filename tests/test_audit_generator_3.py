@@ -6,7 +6,8 @@ against the equity paid in (site/lib/battery/finance.ts, flows). At 12 percent a
 1. Both libraries (run by Node) with a 30 percent credit on the same 4-hour battery (capital USD 1,110 per kW): the
    battery page adds USD 333.00 to the year-0 flow; the generator page adds 333.00 to the year-1 flow.
 2. Discounted at 12 percent the generator page's credit is worth 297.32 per kW, 35.68 less than the battery page's.
-It passes on main: it shows the fault. Nothing is written."""
+Until 29 November 2026 it showed the fault. Since chain 795 (wip/ready-seller-credit-year0) both pages take the credit at
+year 0 and it holds the two equal. Nothing is written."""
 import json
 import os
 import subprocess
@@ -32,10 +33,10 @@ class CreditYear(unittest.TestCase):
         r = json.loads(out.stdout.strip().splitlines()[-1])
         self.assertAlmostEqual(r["bd"][0], 333.0, places=6)      # the battery page: at year 0
         self.assertAlmostEqual(r["bd"][1], 0.0, places=6)
-        self.assertAlmostEqual(r["sd"][0], 0.0, places=6)        # the generator page: in year 1
-        self.assertAlmostEqual(r["sd"][1], 333.0, places=6)
+        self.assertAlmostEqual(r["sd"][0], 333.0, places=6)      # the generator page: at year 0 too
+        self.assertAlmostEqual(r["sd"][1], 0.0, places=6)
         self.assertAlmostEqual(r["bNpv"], 333.0, places=6)
-        self.assertAlmostEqual(r["sNpv"], 297.32, places=2)
+        self.assertAlmostEqual(r["sNpv"], 333.0, places=6)
 
 
 if __name__ == "__main__":
