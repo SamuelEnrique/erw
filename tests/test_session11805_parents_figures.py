@@ -34,11 +34,12 @@ class Parents(unittest.TestCase):
         self.assertEqual(se.parents_filings("0000092103", "SOUTHERN CALIFORNIA EDISON Co", f, {"0000092103", "0000827052"}), {"0000827052-26-000059"})
 
     def test_a_joint_filing_under_the_subsidiarys_own_number_that_counts_the_parents_shares(self):
-        f = facts("EDISON INTERNATIONAL", ("Revenues", "0000092103-14-000032", "2014-09-30", 3016000000), ("Revenues", "0000092103-12-000032", "2012-09-30", 1.0))
+        f = facts("EDISON INTERNATIONAL", ("Revenues", "0000092103-14-000032", "2014-09-30", 3016000000), ("Revenues", "0000092103-12-000032", "2012-09-30", 1.0),
+                  ("Revenues", "0000827052-26-000059", "2026-06-30", 4357000000))
         n = lambda a, e, v: {"end": e, "val": v, "accn": a, "form": "10-Q", "filed": "2014-10-29"}  # noqa: E731
         f["facts"]["dei"] = {"EntityCommonStockSharesOutstanding": {"units": {"shares": [n("0000092103-14-000032", "2014-07-29", 434888104), n("0000092103-12-000032", "2012-07-27", 434888104)]}}}
         f["facts"]["us-gaap"]["CommonStockSharesOutstanding"] = {"units": {"shares": [n("0000092103-14-000032", "2014-06-30", 325811206), n("0000092103-12-000032", "2012-06-30", 434888104)]}}
-        self.assertEqual(se.parents_filings("0000092103", "SOUTHERN CALIFORNIA EDISON Co", f, {"0000092103", "0000827052"}), {"0000092103-14-000032"})
+        self.assertEqual(se.parents_filings("0000092103", "SOUTHERN CALIFORNIA EDISON Co", f, {"0000092103", "0000827052"}), {"0000092103-14-000032", "0000827052-26-000059"})
 
     def test_a_file_that_names_the_company_is_whole(self):
         f = facts("CMS ENERGY CORP", ("Revenues", CMS + "-26-000028", "2026-06-30", 1829000000))

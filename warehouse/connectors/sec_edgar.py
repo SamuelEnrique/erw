@@ -286,6 +286,8 @@ def parents_filings(cik, name, facts, listed):
     if same_entity(facts.get("entityName", ""), name):
         return set()
     out = {a for a in accns_and_newest(facts)[0] if a and a[:10] != cik and a[:10] in listed}
+    if not out:
+        return out
     # a joint filing sent under the subsidiary's own number holds the parent's statements too (Southern California Edison's
     # 10-Q of June 2014): its balance sheet counts the parent's shares, and its cover the subsidiary's. Where the two differ
     # by more than 2 percent the statements are not this company's
