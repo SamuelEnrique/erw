@@ -1,5 +1,5 @@
 // Session 11803 (chain 790, part E): a demo's recording, for the pages under /demos. Its address has no file extension, so the
-// release gate's curtain (proxy.ts) answers for it as for its page: a visitor is not given it while /demos is in review.
+// release gate's curtain (proxy.ts) answers for it as for its page (lib/release.ts): a film is open when its page is.
 // A range of bytes is answered as one (a phone asks for the first two bytes, then for the rest).
 import { demoBytes } from "@/lib/demos";
 

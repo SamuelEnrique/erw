@@ -1,15 +1,15 @@
 // Energy Research Warehouse (ERW) site, session 11803 (chain 790, part E): the ten-second demos of three tools. A demo is a
-// scripted recording of the real page (motion/demos), kept in site/data/demos/ and not under public/, so that a visitor
-// reaches it only through /demos, which is in review like every page (lib/release.ts). Read on the server.
+// scripted recording of the real page (motion/demos), kept in site/data/demos/ and not under public/, so that a film has its
+// page's status (lib/release.ts; open to visitors since 30 November 2026, session 11808). Read on the server.
 import fs from "node:fs";
 import path from "node:path";
 
 export type Demo = { id: "battery" | "network" | "datacenter"; title: string; line: string; href: string };
 
 export const DEMOS: Demo[] = [
-  { id: "battery", title: "What a battery earns", line: "What a grid battery earned by year, whether it is worth building, and what moves the answer most.", href: "/cost-of-power/battery" },
-  { id: "network", title: "The power grid as a network", line: "Who sends power to whom, hour by hour: the map, a day played, and one grid opened.", href: "/network" },
-  { id: "datacenter", title: "What a datacenter pays", line: "A load described, what it pays grid by grid, and the rules a large load meets.", href: "/cost-of-power" },
+  { id: "battery", title: "What a battery earns", line: "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.", href: "/cost-of-power/battery" },
+  { id: "network", title: "The power grid as a network", line: "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.", href: "/network" },
+  { id: "datacenter", title: "What a datacenter pays", line: "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.", href: "/cost-of-power" },
 ];
 export const demoOf = (id: string): Demo | null => DEMOS.find((d) => d.id === id) ?? null;
 

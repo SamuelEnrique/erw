@@ -247,7 +247,7 @@ class ThePage(unittest.TestCase):
         rel = src("site", "lib", "release.ts")
         self.assertIn('"/cost-of-power": "review",', rel)
         self.assertIn('"/data/methods/datacenter_pays_algorithm": "review"', rel)
-        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', rel), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
         self.assertIn('"/data/methods/datacenter_pays_algorithm"', src("site", "scripts", "check-routes.mjs"))
 
     def test_the_three_tabs_read_alike(self):

@@ -170,7 +170,8 @@ class TheAddresses(unittest.TestCase):
 
     def test_every_page_is_still_in_review(self):
         r = src("site", "lib", "release.ts")
-        self.assertNotRegex(code(r).split("export function exempt")[0], r'"\s*:\s*"live"')
+        # but the owner's four of 30 November 2026 (session 11808)
+        self.assertEqual(re.findall(r'"(/[^"]*)"\s*:\s*"live"', code(r).split("export function exempt")[0]), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
         for old in MERGED:
             self.assertRegex(r, r'"%s":\s*"review"' % re.escape(old), f"{old}: an address typed by hand still has a status")
 

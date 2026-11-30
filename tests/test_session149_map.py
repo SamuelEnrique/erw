@@ -263,7 +263,7 @@ class ThePage(unittest.TestCase):
         # session 166 (the owner's instruction of 8 October 2026): the three pages that were open are in review; no page is live
         for path in ("/cost-of-power/battery", "/network", "/storage"):
             self.assertRegex(r, rf'"{path}": "review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', r), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', r), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_method_note_states_the_rule_and_quotes_the_terms(self):
         m = src("docs", "methods", "curtailment.md")

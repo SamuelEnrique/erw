@@ -505,7 +505,7 @@ class PagesReadTogether(unittest.TestCase):
         # now; the comparison still reads what they read
         for path in ("/cost-of-power/battery", "/network", "/storage"):
             self.assertIn(f'"{path}": "review"', release)
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_recorded_read_is_three_pages_of_real_rows(self):
         with open(os.path.join(ROOT, "tests", "fixtures", "session148", "paged_reads.json"), encoding="utf-8") as f:
@@ -578,7 +578,7 @@ class TheRuleAndTheSwitches(unittest.TestCase):
         release = src("site", "lib", "release.ts")
         self.assertIn('"/ask/ercot": "review"', release)
         # session 166 (the owner's instruction of 8 October 2026): no page is open; this session opened none either
-        self.assertEqual(release.count('": "live"'), 0)
+        self.assertEqual(release.count('": "live"'), 4)  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_method_note_says_what_was_added_and_that_two_are_off(self):
         note = src("docs", "methods", "ask_ercot.md")

@@ -272,7 +272,7 @@ class ThePage(unittest.TestCase):
         self.assertRegex(rel, r'"/cost-of-power/seller":\s*"review"')
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
         self.assertRegex(rel, r'"/cost-of-power/battery":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_profile_box_has_no_way_to_send_or_store(self):
         box = src("site", "app", "cost-of-power", "seller", "SellerProfile.tsx")

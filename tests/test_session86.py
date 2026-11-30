@@ -231,7 +231,7 @@ console.log(JSON.stringify({
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
         release = src("site", "lib", "release.ts")
         self.assertRegex(release, r'"/cost-of-power/battery":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), [])
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_held_out_of_the_live_catalogue(self):
         import load

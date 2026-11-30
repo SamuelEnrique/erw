@@ -30,7 +30,7 @@ class TheVisit(unittest.TestCase):
 
     def test_the_list_of_pages_is_as_it_was(self):
         s = src("site", "scripts", "snapshot-live.mjs")
-        self.assertIn('export const LIVE_PAGES = ["/", "/about", "/storage", "/cost-of-power/seller", "/network", "/cost-of-power/battery", ...BATTERY, ...SELLER, ...WORDS];', s)
+        self.assertIn('export const LIVE_PAGES = ["/", "/about", "/storage", "/cost-of-power/seller", "/network", "/cost-of-power/battery", ...BATTERY, ...SELLER, ...WORDS, ...DEMOS];', s)
 
     def test_the_warm_up_follows_it_too(self):
         w = src("site", "scripts", "warm-live.mjs")

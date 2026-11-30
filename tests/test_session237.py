@@ -158,7 +158,8 @@ class TheRedirects(unittest.TestCase):
         rel = src("site", "lib", "release.ts")
         for h in ("/grid", "/network", "/mix", "/emissions", "/mix/clean", "/mix/stress", "/grid/ercot", "/grid/spp"):
             self.assertIn(f'  "{h}": "review",', rel, h)
-        self.assertNotIn('"live",', rel.split("export const RELEASE")[1].split("};")[0])
+        # but the four the owner opened on 30 November 2026 (session 11808)
+        self.assertEqual([x.split('"')[1] for x in rel.split("export const RELEASE")[1].split("};")[0].split("\n") if '": "live",' in x], ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
 
 
 class ThePage(unittest.TestCase):

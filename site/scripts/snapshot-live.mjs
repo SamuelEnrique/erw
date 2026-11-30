@@ -40,7 +40,9 @@ const REQUEST_MS = Number(process.env.SNAPSHOT_REQUEST_S ?? 60) * 1000;
 const BATTERY = ["ercot", "caiso"].flatMap((g) => [2, 4, 8].flatMap((d) => ["foresight", "dayahead"].map((s) => `/cost-of-power/battery?grid=${g}&dur=${d}&strat=${s}`)));
 const SELLER = ["/cost-of-power/seller?iso=caiso&asset=solar", "/cost-of-power/seller?iso=caiso&asset=wind"];
 const WORDS = ["/terms", "/data/methods/battery_stack", "/data/methods/cost_of_power", "/data/methods/grid_network", "/data/methods/storage"];
-export const LIVE_PAGES = ["/", "/about", "/storage", "/cost-of-power/seller", "/network", "/cost-of-power/battery", ...BATTERY, ...SELLER, ...WORDS];
+// Session 11808 (30 November 2026): the four pages open to visitors since the owner's instruction of that day: 29 pages.
+const DEMOS = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"];
+export const LIVE_PAGES = ["/", "/about", "/storage", "/cost-of-power/seller", "/network", "/cost-of-power/battery", ...BATTERY, ...SELLER, ...WORDS, ...DEMOS];
 
 // Session 237 (13 October 2026): a listed page may redirect inside the site (/network is a view of the Grid tool at
 // /grid since that session). A visitor's browser follows the redirect, so the snapshot and the warm-up do too: the

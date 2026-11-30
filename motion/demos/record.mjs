@@ -9,7 +9,10 @@
 // waiting time is not shown: that is the one thing a recording leaves out, and the review page says it.
 // Drawn on top: the pointer, and nothing else. No text of the page is changed, hidden or typed over.
 //
-// The viewport is 720 x 720 at 1.5 (1080 x 1080 px), so that the page's own words can be read on a phone.
+// The viewport is 720 x 720 at 1.5 (1080 x 1080 px), so that the page's own words can be read on a phone. A demo with a
+// camera (demo.cam, session 11808, Samuel's ruling of 30 November) is taken at its own viewport and a higher pixel ratio,
+// whole, and each frame's square of the page is written in cams.json: compose.mjs cuts it out of the recording, so a zoom
+// is a real zoom of the recording and nothing is drawn again.
 // Writes <frames folder>/f0000.png ... and <frames folder>/seen.json: the words the page showed at each beat.
 import fs from "node:fs";
 import path from "node:path";
@@ -54,10 +57,25 @@ const CLOCK = `(() => {
       for (const a of document.getAnimations()) { if (a.__erw === undefined) { a.__erw = Number(a.currentTime) || 0; a.pause(); } a.__erw += ms; a.currentTime = a.__erw; } } };
 })()`;
 
+// The page asks the server for its new figures when an assumption changes, and answers in about a second. The recorder takes
+// about a second for three pictures, so without care the answer would be on the screen a tenth of a second of the film after
+// the click. HOLD keeps the page's own question back from the frame demo.hold names (from) to the frame it names (release),
+// about the second it takes; the answer is the server's, nothing of it is changed.
+const HOLD = `(() => { const rf = window.fetch; window.__erwHold = null; window.fetch = (...a) => { const u = String(a[0] && a[0].url || a[0]);
+  return window.__erwHold && u.includes('_rsc=') ? window.__erwHold.then(() => rf(...a)) : rf(...a); }; })()`;
+
 await withBrowser(async (b) => {
-  await b.unlock(base);
+  // --session FILE: the internal view is opened once and its cookies kept in FILE (outside the repository), as a reader's browser
+  // keeps them, so that one take after another does not open the door again (it counts openings, lib/guard.ts)
+  const kept = more.includes("--session") ? more[more.indexOf("--session") + 1] : null;
+  if (kept && fs.existsSync(kept)) await b.send("Network.setCookies", { cookies: JSON.parse(fs.readFileSync(kept, "utf-8")) });
+  else {
+    await b.unlock(base);
+    if (kept) fs.writeFileSync(kept, JSON.stringify((await b.send("Network.getAllCookies")).cookies.filter((c) => c.name.startsWith("erw_")).map(({ name, value, domain, path: at, expires, httpOnly, secure, sameSite }) => ({ name, value, domain, path: at, expires, httpOnly, secure, sameSite }))));
+  }
   if (demo.clock) await b.send("Page.addScriptToEvaluateOnNewDocument", { source: CLOCK });
-  await b.send("Emulation.setDeviceMetricsOverride", { width: 720, height: 720, deviceScaleFactor: 1.5, mobile: false });
+  const [VW, VH, DSF] = demo.viewport ?? [720, 720, 1.5];
+  await b.send("Emulation.setDeviceMetricsOverride", { width: VW, height: VH, deviceScaleFactor: DSF, mobile: false });
   await b.send("Emulation.setScrollbarsHidden", { hidden: true });
   const t0 = Date.now();
   await b.go(base + demo.url);
@@ -67,6 +85,7 @@ await withBrowser(async (b) => {
   await b.evaluate("document.fonts.ready.then(() => true)");
   for (const js of demo.before ?? []) { await b.evaluate(js); await sleep(1500); }
   await b.evaluate(POINTER);
+  if (demo.hold) await b.evaluate(HOLD);
   if (demo.clock) await b.evaluate("new Promise((r) => requestAnimationFrame(() => { window.__erwClock.start(); r(true); }))");
 
   // where a key frame points: { at: [x, y] } in the viewport, or { el: "js expression of an element", dx, dy } (a
@@ -85,17 +104,34 @@ await withBrowser(async (b) => {
     const t = c.f === a.f ? 1 : Math.min(1, Math.max(0, (f - a.f) / (c.f - a.f)));
     return [a, c, ease(t)];
   };
+  // the camera: key frames of a square of the page, { f, w, x, y } in document pixels, x and y a number or { el, off } (the
+  // element's left or top edge less off)
+  const edge = async (v, side) => (typeof v === "number" ? v : await b.evaluate(`(() => { const e = ${v.el}; if (!e) return null; const r = e.getBoundingClientRect(); return ${side === "x" ? "r.left + scrollX" : "r.top + scrollY"} - ${v.off ?? 0}; })()`));
+  const square = async (k) => { const x = await edge(k.x, "x"), y = await edge(k.y, "y"); if (x === null || y === null) throw new Error(`the camera at frame ${k.f} has no element`); return [x, y, k.w]; };
+  const cams = [];
   const seen = [];
   let last = null, down = null;
   for (let f = 0; f < FRAMES; f += 1) {
     for (const j of demo.run ?? []) if (j.f === f) {
       if (j.go) { await b.go(base + j.go); if (j.ready) await b.wait(j.ready, 60000, j.go); await b.evaluate("document.fonts.ready.then(() => true)"); await b.evaluate(POINTER); }
       if (j.js) await b.evaluate(j.js);
+      if (j.then) await b.wait(j.then, 60000, j.then);
       await sleep(j.settle ?? 300);
+      if (j.go && demo.hold) await b.evaluate(HOLD);
+      if (j.go && demo.clock) await b.evaluate("new Promise((r) => requestAnimationFrame(() => { window.__erwClock.start(); r(true); }))");
     }
-    const [sa, sb, st] = between(demo.scroll, f);
-    const y0 = await yOf(sa.y), y1 = await yOf(sb.y);
-    await b.evaluate(`window.scrollTo({ top: ${Math.round((y0 + (y1 - y0) * st) * 2) / 2}, behavior: 'instant' })`);
+    if (demo.cam) {
+      const [ca, cb, ct] = between(demo.cam, f);
+      const s0 = await square(ca), s1 = await square(cb);
+      const w = s0[2] * Math.pow(s1[2] / s0[2], ct), q = s1[2] === s0[2] ? ct : (w - s0[2]) / (s1[2] - s0[2]);
+      const x = s0[0] + (s1[0] - s0[0]) * q, y = s0[1] + (s1[1] - s0[1]) * q;
+      const at = await b.evaluate(`(window.scrollTo({ top: ${Math.max(0, Math.floor(y))}, behavior: 'instant' }), scrollY)`);
+      cams.push([x, y - at, w]);
+    } else {
+      const [sa, sb, st] = between(demo.scroll, f);
+      const y0 = await yOf(sa.y), y1 = await yOf(sb.y);
+      await b.evaluate(`window.scrollTo({ top: ${Math.round((y0 + (y1 - y0) * st) * 2) / 2}, behavior: 'instant' })`);
+    }
     const [pa, pb, pt] = between(demo.pointer, f);
     const p0 = await place(pa), p1 = await place(pb);
     const x = p0[0] + (p1[0] - p0[0]) * pt, y = p0[1] + (p1[1] - p0[1]) * pt;
@@ -107,9 +143,17 @@ await withBrowser(async (b) => {
     }
     await b.evaluate(`document.getElementById('erw-demo-pointer') || (${POINTER}); document.getElementById('erw-demo-pointer').style.transform = 'translate(${(x - 2).toFixed(2)}px, ${(y - 2).toFixed(2)}px)'`);
     last = [x, y];
+    for (const k of demo.skip ?? []) if (k.f === f) for (let ms = 0; ms < k.ms; ms += 1000 / 30) await b.evaluate("(window.__erwClock.tick(1000 / 30), new Promise((r) => window.__erwClock.real.raf(() => r(true))))");
+    for (const h of demo.hold ?? []) {
+      if (f === h.from) await b.evaluate("(window.__erwHold = new Promise((r) => { window.__erwRelease = r; }), true)");
+      if (f === h.release) { await b.evaluate("(window.__erwRelease && window.__erwRelease(), window.__erwHold = null, true)"); await b.wait(h.wait, 30000, h.wait); await sleep(h.settle ?? 1500); }
+    }
+    for (const t of demo.types ?? []) if (t.f === f) await b.send("Input.insertText", { text: t.text });
     for (const c of demo.clicks ?? []) if (c.f === f) {
-      await b.send("Input.dispatchMouseEvent", { type: "mousePressed", x, y, button: "left", clickCount: 1 });
-      await b.send("Input.dispatchMouseEvent", { type: "mouseReleased", x, y, button: "left", clickCount: 1 });
+      for (let k = 1; k <= (c.times ?? 1); k += 1) {
+        await b.send("Input.dispatchMouseEvent", { type: "mousePressed", x, y, button: "left", clickCount: k });
+        await b.send("Input.dispatchMouseEvent", { type: "mouseReleased", x, y, button: "left", clickCount: k });
+      }
       const c0 = Date.now();
       if (c.wait) await b.wait(c.wait, 30000, c.wait);
       await sleep(c.settle ?? 600);
@@ -128,8 +172,9 @@ await withBrowser(async (b) => {
   }
   // no held figure: every number the page shows of a grid that is held must read "license needed" (the check is the page's
   // own words, read whole, kept beside the frames for a person to read)
+  if (demo.cam) fs.writeFileSync(path.join(outDir, "cams.json"), JSON.stringify({ dsf: DSF, cams }));
   const text = await b.evaluate("document.body.innerText");
   fs.writeFileSync(path.join(outDir, "page.txt"), text);
   fs.writeFileSync(path.join(outDir, "seen.json"), JSON.stringify({ demo: name, url: base + demo.url, at: new Date().toISOString(), loaded_ms: loaded, frames: FRAMES, errors: b.errors, last_click: down, seen }, null, 1));
   console.log(`${name}: ${FRAMES} frames of ${base + demo.url}, loaded in ${loaded} ms, page errors ${b.errors.length}`);
-}, { width: 720, height: 720 });
+}, { width: (demo.viewport ?? [720])[0], height: (demo.viewport ?? [720, 720])[1] });
