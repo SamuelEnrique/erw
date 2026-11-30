@@ -81,7 +81,7 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
     <>
       <div className="grid gap-6 lg:grid-cols-[18rem_1fr]">
         <div className="text-sm">
-          <div className="text-xs text-muted">Demand in the latest hour EIA has published ({local(last.ts_utc, g.tz)})</div>
+          <div className="text-xs text-muted">Demand in the latest hour the daily table holds ({local(last.ts_utc, g.tz)})</div>
           <div className="mb-2 text-3xl tabular-nums"><N t={T} r={last} /> <span className="text-sm text-muted">MW</span></div>
           <div className="text-xs text-muted">The same hour a week earlier</div>
           <div className="mb-2 tabular-nums">{sameHour ? <><N t={T} r={sameHour} /> MW</> : <span className="text-muted">not held</span>}</div>
@@ -95,8 +95,8 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
         </div>
       </div>
       <p className="mt-1 text-xs text-muted">
-        Demand is how much power customers use each hour. EIA publishes each grid&apos;s hourly demand an hour or so after the hour, so &quot;right now&quot;
-        is the latest hour it has published. Last week&apos;s line is moved forward seven days so the two days line up.
+        Demand is how much power customers use each hour. EIA publishes each grid&apos;s hourly demand an hour or so after the hour; this block draws
+        the daily table, whose newest hour can be a day or more older than the hourly snapshot&apos;s above. Last week&apos;s line is moved forward seven days so the two days line up.
       </p>
       <Cite tables={[T]} note="EIA-930 hourly demand, MW; hour starts" />
     </>
