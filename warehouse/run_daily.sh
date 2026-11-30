@@ -158,10 +158,10 @@ model_step() {
   if [ "$budget_rc" -ne 75 ]; then
     run_other "$@"
   elif [ -n "${NO_MODEL_FLAG:-}" ]; then
-    echo "$1: the daily model cap is reached; written without the model-written parts ($NO_MODEL_FLAG)"
+    echo "$1: no model call today (the daily cap, or MODEL_STEPS off); written without the model-written parts ($NO_MODEL_FLAG)"
     run_other "$@" "$NO_MODEL_FLAG"
   else
-    echo "$1 skipped: $(grep -m1 -o 'daily model cap reached.*' "runs/daily_${1}_budget.out" | cut -c1-300)" >> "$status"
+    echo "$1 skipped: $(grep -m1 -o -E 'daily model cap reached.*|the model steps are switched off.*' "runs/daily_${1}_budget.out" | cut -c1-300)" >> "$status"
   fi
 }
 run_other() {
@@ -533,11 +533,31 @@ echo "== Energy Digest (docs/digest/), Monday to Friday"
 # Sunday's Energy Roundup (.github/workflows/roundup.yml, Sundays 23:00 UTC), which also sends it.
 # Session 23: the fun fact engine adds one verified fact to warehouse/news/facts/bank.csv and writes the day's
 # item (warehouse/news/facts/items/<date>.json); brief.py re-verifies it and prints it as the digest's last section
+# Session 11802 (chain 790, Samuel's ruling of 28 and 29 November 2026): while NEWSLETTERS is off in
+# warehouse/config/switches.env the Digest is neither written nor sent, its fun fact is not made and its shadow is not
+# written. The daily chart, which code chooses and draws with no model (warehouse/analysis/findings/daily_chart.py, what
+# brief.py runs for its section), is made by itself so that it stays on the site. One line of that file turns it back on.
+newsletters=on
+"$PYTHON" warehouse/switches.py NEWSLETTERS > runs/daily_newsletters_switch.out 2>&1 || newsletters=off
+cat runs/daily_newsletters_switch.out
+if [ "$newsletters" = "on" ]; then
 model_step news_funfact "$PYTHON" warehouse/news/funfact.py
 NO_MODEL_FLAG=--no-model model_step news_brief "$PYTHON" warehouse/news/brief.py
+else
+  for s in news_funfact news_brief news_email news_digest_shadow; do
+    echo "$s skipped: $(tail -1 runs/daily_newsletters_switch.out | cut -c1-300)" >> "$status"
+  done
+  if [ "$(date -u +%u)" -le 5 ]; then
+    run_other daily_chart "$PYTHON" warehouse/analysis/findings/daily_chart.py --section --date "$(date -u +%F)"
+  else
+    echo "daily_chart skipped: no daily chart on a weekend day" >> "$status"
+  fi
+fi
 # Session 19: the digest by email (tool 25). Rendered to docs/digest/email/ always; sent through
 # Resend only when RESEND_API_KEY and DIGEST_RECIPIENTS are set
-if [ "${SEND_EMAIL:-1}" = "0" ]; then
+if [ "$newsletters" != "on" ]; then
+  echo "news_email: skipped, NEWSLETTERS is off"
+elif [ "${SEND_EMAIL:-1}" = "0" ]; then
   # session 28: a local test run sends no email to anyone; CI never sets it
   echo "news_email skipped: SEND_EMAIL=0 (nothing sent)" >> "$status"
   echo "news_email: skipped, SEND_EMAIL=0"
@@ -546,7 +566,7 @@ else
 fi
 # Session 30 (B4): the shadow Digest from the shadow scores, to the shadow recipient only, subject "SHADOW HAIKU"
 # (weekdays, until the expiry in warehouse/config/shadow.yaml, while SHADOW_MODEL is set); SEND_EMAIL=0 writes it only
-model_step news_digest_shadow "$PYTHON" warehouse/news/shadow.py digest $([ "${SEND_EMAIL:-1}" = "0" ] && echo --no-send)
+[ "$newsletters" = "on" ] && model_step news_digest_shadow "$PYTHON" warehouse/news/shadow.py digest $([ "${SEND_EMAIL:-1}" = "0" ] && echo --no-send)
 "$PYTHON" warehouse/metadata/run_status.py record || exit 1
 
 echo "== STATUS.md (session 14): tables, last runs, open gaps"
