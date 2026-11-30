@@ -15,7 +15,7 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 
 ## Requested (rows 162 to 202; 203 to 208 stand ready, frozen of `docs/state/landing_request_oldlaptop.md`)
 
-- 04:20 UTC: 67 of the 76 landed (gate 6, `d63e71a03`); rows 193, 197, 198 and 200 wait for a rebuild or a load; the rebuilds the landed ones are owed are one ordered data request (110 of the five tools).
+- 07:20 UTC: 77 of the 78 landed (gates 4, 6 and 7); row 210 (Iowa wind) is in the next gate; rows 203 to 208 from 1 December 08:00 UTC. The rebuilds: request 110, two left to GitHub's run of 14:00 UTC (the peak premium, storage).
 - The menu (row 162), then one row a tool. All of them merged together without a conflict (`erw-c795b`, 02:18 UTC, main `e8cf2a3f2`'s parents); the type check is clean but for files Next writes; every changed test passes with the node packages linked (702 passed, 47 skipped).
 - Rows that stack on another: 192 on 170, 194 on 164, 195 on 180, 197 on 185, 198 on 179.
 - Rows whose words are false until the desk rebuilds a file in the same landing: 166 (storage), 168 (conditions), 169 (demand), 172 (companies, its test fails until then), 186 (states), 187 (congestion), 188 (board), 189 (interconnection), 191 (peak premium).
