@@ -33,7 +33,7 @@ Nothing that is drawn today (read in the code, 30 November 2026). Every page, th
 
 - `describe_table` of the question tools counts a mixed table's rows with the public key, so its `rows_in_live_set` becomes the public rows' count.
 - The count of unplaced queue positions on `/map` is asked of the mixed `energy_projects`; the page draws "Some" in its place.
-- `warehouse/chat/grid_tables.py` (the data machine, daily) asks one row a table: it uses the service key now, so a held grid's list stays as it is.
+- `warehouse/chat/grid_tables.py` (the data machine, daily) asks one row a table with the public key and would find none of a held grid's: a held table the file already names for a grid keeps its place in that grid's list (`held_before`).
 - Run by hand, with the public key, and empty for held rows after the load: `replication/deals/fetch_rows.py`, `replication/datacenter_tracker/fetch_rows.py`, `replication/map/fetch_rows.py`, `scripts/check_digest.py` (says "not here"), `scripts/ask_eval/*_questions.py` (a Louisiana severance rate of `impact_tax_rules`), `replication/problem_sets` (a held hub's `cost_of_power_monthly`). `replication/prices` already expects no held row.
 - No scheduled job reads a held row back: health, alerts, duty, the loader, the archive and `live_check` use the service key; the database probe and the vacuum use the direct connection; `price_years` and the network read public rows.
 

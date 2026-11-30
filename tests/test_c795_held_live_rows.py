@@ -195,6 +195,26 @@ class ARefusedTable(unittest.TestCase):
         self.assertEqual((load.relicense(self.client, "series", "t_table", "public", self.conn([])), self.log), (0, []))
 
 
+class TheGridsLists(unittest.TestCase):
+    def test_a_held_table_keeps_its_place_when_the_public_key_reads_no_row(self):
+        sys.path.insert(0, os.path.join(ROOT, "warehouse", "chat"))
+        import grid_tables as gt
+        kept = gt.held_before()
+        self.assertEqual(kept["nyiso"]["nyiso_dam_zone_prices"], "name")
+        self.assertIn("iso_trader_daily", kept["isone"])
+        self.assertNotIn("eia930_all_demand", kept["nyiso"])      # not held: the probe alone says
+
+        class Nothing:
+            def prefixed(self, *a):
+                return False
+
+            def one(self, *a, **k):
+                return False
+        cat = [dict(table_name=t, in_live_set="yes", license="public", columns='["entity","variable","ts_utc","value"]') for t in ("iso_trader_daily", "eia930_all_demand")]
+        out, _ = gt.build(Nothing(), [dict(slug="nyiso", ba="NYIS", iso="NYISO", tables=[])], cat, log=lambda *a: None, kept=kept)
+        self.assertEqual(out["grids"]["nyiso"]["tables"], ["iso_trader_daily"])
+
+
 class TheCheck(unittest.TestCase):
     def test_the_live_set_holds_no_table_of_a_held_license_to_a_reader(self):
         self.assertEqual({t for t, k in hp.live_set_finds(ROOT).items() if k == "license needed"}, set())
