@@ -145,6 +145,8 @@ Berkeley Lab's own summary of the same edition, "Queued Up: 2026 Edition, Charac
 
 Solar, gas and wind agree within 0.4 GW. Storage does not: the summary does not say on that page how its storage figure is built, and the difference (about 196 GW) is not reconciled here. Measured since (session 10213): 1,507 active requests have a battery part that carries no MW in the file (539 in ERCOT, 451 in the West, 206 in MISO, 146 in PJM, the rest elsewhere), 326.2 GW of capacity in all, the other part's; a battery the file sizes at nothing is in none of the 552.7 GW. That is a likely part of the difference, not an established one. The page's own technology groups count a request once by its cleaned type (a solar and storage hybrid is "solar with storage"), so its figures by group are not the summary's figures by part. The count of active requests is 4 percent above the summary's approximate count of projects.
 
+The page prints both storage figures for the United States, side by side and not reconciled (session 7630, entry 114; decided by chain 795 on 29 November 2026): about 749 GW with the link above, 552.7 GW from the file's parts (`active_mw_parts_battery` and `active_mw_parts_other_storage`), and the 1,507 requests whose battery part has no MW. The 749, the 1,507 and the 326.2 are the 2026 edition's and are drawn for no other edition; a new edition's are typed again from its own documents. The page replaces no figure with the summary's.
+
 **Active MW by part type (session 7051, done-line request 190).** Each grid's `all` row also holds `active_mw_parts_battery`, `_solar`, `_wind` (onshore and offshore), `_gas` and `_other_storage`: over the active requests, the MW of every part (`type_1` to `type_3` with `mw_1` to `mw_3`) of that type, so a hybrid's battery counts beside a battery standing alone. In the 2026 edition the United States' battery parts are 544,128 MW, the cross-check's 544.1 GW above (ERCOT 165,315; CAISO 109,820; the West outside CAISO 118,927). `replication/queues/replicate.py` recomputes them.
 
 The replication recomputes every figure of the page's file from the table (17,254 of 17,254).
@@ -195,7 +197,7 @@ Solar and Battery views take those requests in, so their withdrawn shares read h
 
 ## What waits for the owner (session 7018)
 
-- The storage difference against Berkeley Lab's summary (552.7 GW in the file's parts, approximately 749 GW in the summary): a question for Berkeley Lab, or a reading of its slide deck.
+- The storage difference against Berkeley Lab's summary (552.7 GW in the file's parts, approximately 749 GW in the summary): a question for Berkeley Lab, or a reading of its slide deck. The page prints both since 29 November 2026 and gives the one measured likely part of the difference.
 
 ## Sign-off
 
