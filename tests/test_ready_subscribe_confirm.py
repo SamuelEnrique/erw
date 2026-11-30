@@ -1,5 +1,5 @@
 """wip/ready-subscribe-confirm (session 11406, chain 770, part C): the other choice of the small pages audit of
-26 November, finding 4 (docs/reviews/small-pages-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+26 November, finding 4 (docs/reviews/small-pages-audit-2026-11-26.md), decided by chain 795, not requested.
 
 On main the confirmation email's link confirms on a GET, so a mail scanner or link prefetcher that follows it confirms
 an address that may never have asked (session 59 moved the unsubscribe link off a GET for this reason). On this branch

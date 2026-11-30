@@ -1,5 +1,5 @@
 """wip/ready-attention-count (session 11406, chain 770, part C): the other choice of the small pages audit of
-26 November, finding 14 (docs/reviews/small-pages-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+26 November, finding 14 (docs/reviews/small-pages-audit-2026-11-26.md), decided by chain 795, not requested.
 
 On main /attention's note says "8119 of the 27419 stories held are classified (29.6 percent)": the stories are counted
 before warehouse/derived/attention_index.py leaves out those dated more than a day after they were read (session 7003),

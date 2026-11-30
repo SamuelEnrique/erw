@@ -1,5 +1,5 @@
 """wip/ready-home-held-strip (session 11406, chain 770, part C): the other choice of the home page audit of
-26 November, finding 6 (docs/reviews/home-model-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+26 November, finding 6 (docs/reviews/home-model-audit-2026-11-26.md), decided by chain 795, not requested.
 
 On main the home page's "Right now" strip draws a held grid's price "license needed" but its unit and its line "real
 time, the interval from <time>" from the held row all the same (MISO "license needed USD/MWh real time, the interval

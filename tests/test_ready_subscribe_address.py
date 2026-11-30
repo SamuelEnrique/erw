@@ -1,5 +1,5 @@
 """wip/ready-subscribe-address (session 11406, chain 770, part C): the other choice of the small pages audit of
-26 November, finding 13 (docs/reviews/small-pages-audit-2026-11-26.md), readied for Samuel's ruling, not requested.
+26 November, finding 13 (docs/reviews/small-pages-audit-2026-11-26.md), decided by chain 795, not requested.
 
 On main /subscribe?confirm=1&e=<text>&t=<64 hex digits> draws "Stop every ERW email to <text>?" for any text of any
 length. On this branch the form is drawn only for an address of the form the unsubscribe route accepts, 254 characters
