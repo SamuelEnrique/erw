@@ -1,7 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 10401 (chain 720, part C): what /forecast draws, as one plain component
 // so that a test can draw it to HTML without a build (the page adds the brand's frame and the table downloads).
 //
-// Tomorrow: for a chosen place, the ERW forecast by hour with its band, and the operator's own forecast for the same
+// The day forecast (its heading names the day drawn, dayHeading): for a chosen place, the ERW forecast by hour with its band, and the operator's own forecast for the same
 // hours where the file holds one; a tab for price. How it has done: any past day beside what happened, and the report
 // card (the ERW, the operator, the same hour yesterday, the same hour a week ago) by month, by hour of day and for all
 // places at once. Two places side by side: their charts in two columns, their scores as columns of one table. The hours
@@ -24,7 +24,7 @@ import { Tip } from "@/components/tool/ToolPage";
 import { scrollRegion } from "@/lib/cells";
 import { pfKey } from "@/lib/pagefile";
 import {
-  CUT_WORDS, FOUR, LABEL, METRIC_WORDS, NONE, OTHER_CUTS, SERIES, SERIES_WORDS, blankWhy, blankWords, dayScore, dayWords, daysOf, defaultDay, eventHref, extreme, historyOf, hourWords, hrefOf, isShown,
+  CUT_WORDS, FOUR, LABEL, METRIC_WORDS, NONE, OTHER_CUTS, SERIES, SERIES_WORDS, blankWhy, blankWords, dayHeading, dayScore, dayWords, daysOf, defaultDay, eventHref, extreme, historyOf, hourWords, hrefOf, isShown,
   localWords, methodShort, methodWhat, methodWords, methodsOf, metricDefault, metricOf, metricUnit, monthWords, orderedKeys, placeWords, queryOf, rowHours, scoreWords, scoresByPlace, scoresOf, shortHeld, tomorrowOf, utcWords, valueWords,
   type Hour, type IndexPlace, type Metric, type PlaceFile, type PlaceSeries, type PredictIndex, type Query, type Score, type ScoresFile, type SeriesKey,
 } from "@/lib/predict";
@@ -63,7 +63,7 @@ function Blank({ what, words, why, k }: { what: string; words: string; why: stri
 }
 /** Session 11402 (audit of /forecast, finding 2): the newest target day the ledger of a series holds for a place, or
  *  null. When it is later than the place file's own day, the files are behind the forecasts already made, and the day
- *  drawn under "Tomorrow" may be one that has passed: the page says so rather than draw it as tomorrow unremarked. */
+ *  drawn may be one that has passed: the heading names the day, and the page says the files are behind. */
 function ledgerNewest(series: SeriesKey, place: string): string | null {
   const text = predictLedger(series);
   if (!text) return null;
@@ -122,7 +122,7 @@ function chartSeries(hours: Hour[], withActual: boolean): CatSeries[] {
  *  line's own, which runs through the band's middle): the chart's legend names it. */
 const bandOf = (hours: Hour[]) => (hours.some((h) => h.lo !== null && h.hi !== null) ? { lo: hours.map((h) => h.lo), hi: hours.map((h) => h.hi), name: "" } : undefined);
 
-/** Tomorrow for one place: three figures, the chart with its band, and the hours as a table. */
+/** The day forecast for one place: three figures, the chart with its band, and the hours as a table. */
 function Tomorrow({ slot, s, index, scores }: { slot: Slot; s: SeriesKey; index: PredictIndex; scores: ScoresFile | null }) {
   const ser = slot.file?.series?.[s];
   const k = `${slot.mark}|${s}`;
@@ -624,6 +624,8 @@ export function ForecastView({ query }: { query: Raw }) {
     );
   }
   const first = slots[0];
+  // decided by chain 795 on 29 November 2026: the heading names the day drawn, from the files (an example file names none)
+  const dayTitle = dayHeading(slots.map((x) => (x.file && x.file.example !== true && index.example !== true ? x.file.series?.[q.s]?.target_day : null)));
   const serA = first.file?.series?.[q.s];
   const days = isShown(first.file, serA) && serA ? daysOf(serA) : [];
   const options = places.map((p) => ({ value: p.place, label: placeWords(p) }));
@@ -649,7 +651,7 @@ export function ForecastView({ query }: { query: Raw }) {
         </div>
         <div className="min-w-0">
           <ToolTabs label="Forecast of" items={SERIES.map((x) => ({ key: x, label: SERIES_WORDS[x], href: hrefOf(q, { s: x, m: null, day: null }), on: q.s === x }))} />
-          <ToolSection title="Tomorrow" id="tomorrow">
+          <ToolSection title={dayTitle} id="tomorrow">
             <div className={two}>{slots.map((x) => <Tomorrow key={x.mark} slot={x} s={q.s} index={index} scores={scores} />)}</div>
             {/* session 10405: the days after tomorrow, demand only, once the file of them is on the site */}
             {q.s === "demand" && ahead ? (

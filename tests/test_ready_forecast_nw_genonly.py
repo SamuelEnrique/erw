@@ -25,7 +25,8 @@ REACT = os.path.isdir(os.path.join(SITE, "node_modules", "react"))
 BUILT = "2026-11-28T10:04:23Z"
 GEN_ONLY = ["ba-avrn", "ba-grid", "ba-gwa"]
 # origin/main's page for the Northwest and its CSV (the Northwest's own rows and header), drawn by the same script
-OWN_HTML_SHA, OWN_HTML_LEN, OWN_CSV_SHA = "40eb953283445f24", 893228, "5db43b9719d2c01d"
+# chain 795: the heading reads "Forecast for Saturday 28 Nov 2026" where it read "Tomorrow" (25 characters more; 40eb953283445f24, 893228 before)
+OWN_HTML_SHA, OWN_HTML_LEN, OWN_CSV_SHA = "5c076bcbafea0bc5", 893253, "5db43b9719d2c01d"
 
 
 def src(*p):
