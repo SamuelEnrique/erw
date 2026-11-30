@@ -354,7 +354,7 @@ In the order a fund or a lab would open them.
 
 ## Decided, lands after the poster
 
-The three demo pages (what a battery earns, what a datacenter pays with its All grids tab, and the network view) are frozen while the demos are recorded. These are decided; their landing is not requested until the desktop says the freeze is over.
+The three demo pages (what a battery earns, what a datacenter pays with its All grids tab, and the network view) were frozen while the demos were recorded (the freeze ended at 03:19 UTC on 30 November). The films, the pictures and the poster show the figures of today, so these are requested to land after the poster is due, from 1 December 08:00 UTC (rows 203 to 208).
 
 - What a battery earns: An after-tax NPV (federal income tax and five-year depreciation)?
 - What a battery earns: A cap at 500 MW, or a line that warns?

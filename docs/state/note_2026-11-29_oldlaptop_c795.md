@@ -24,7 +24,7 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 
 ## Waits for the poster
 
-- The after-tax NPV on the battery and generator pages (with an editable rate), the GPU at 1.275 kW, the trend's same month a year before, the regions' carbon floor, the queue sums rounded once, Rhode Island's order. Branches `wip/c795-tax`, `-datacenter`, `-allgrids`, `-queuesround`, `-policyri`: requested when the desktop's progress file says the freeze is over.
+- The after-tax NPV on the battery and generator pages (with an editable rate), the GPU at 1.275 kW, the trend's same month a year before, the regions' carbon floor, the queue sums rounded once, Rhode Island's order. Branches `wip/c795-tax`, `-datacenter`, `-allgrids`, `-queuesround`, `-policyri`: rows 203 to 208, requested to land from 1 December 08:00 UTC, after the poster is due (the freeze itself ended at 03:19 UTC).
 
 ## Found on the way
 
