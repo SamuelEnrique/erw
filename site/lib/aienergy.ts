@@ -39,7 +39,7 @@ export function ordered(rows: AiRow[], order: Order): AiRow[] {
 }
 
 /** A measure's words before its parenthesis: "energy of a fleet in a year (electricity, data centers)" is "energy of a
- *  fleet in a year". Session 11407 (chain 770, the ruling readied for finding 7 of
+ *  fleet in a year". Session 11407 (chain 770, finding 7, decided by chain 795 on 29 November 2026 of
  *  docs/reviews/ai-energy-model-audit-2026-11-26.md): the filter groups on these words; the row keeps its qualifier. */
 export function measureGroup(m: string): string {
   return m.split(" (")[0].trim();
@@ -59,7 +59,7 @@ export function publishers(rows: AiRow[]): string[] {
 }
 
 /** A figure as the publication's number, in its own unit: digits as given, grouped, never converted. Session 11407
- *  (chain 770, the ruling readied for finding 6 of docs/reviews/ai-energy-model-audit-2026-11-26.md): when the row's
+ *  (chain 770, finding 6, decided by chain 795 on 29 November 2026 of docs/reviews/ai-energy-model-audit-2026-11-26.md): when the row's
  *  printed words are given, the number is written with the digits they print ("0.10", not 0.1; "1.0×10−4", not
  *  0.0001), found as the first number of the words equal to the value; a value whose float is written with an
  *  exponent is never shown as 0. */

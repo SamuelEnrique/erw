@@ -1,4 +1,4 @@
-// Session 11407 (chain 770, part C), the ruling readied for finding 6 of docs/reviews/ai-energy-model-audit-2026-11-26.md:
+// Session 11407 (chain 770, part C), finding 6, decided by chain 795 on 29 November 2026 of docs/reviews/ai-energy-model-audit-2026-11-26.md:
 // the page's own figure() (site/lib/aienergy.ts, no import, so Node runs it as it is) on every row of the page's file,
 // as the page calls it (the value and the row's printed words), and on values a later row could hold. One JSON line.
 //   node tests/ready_ai_energy_digits_figure.mjs [path to aienergy.ts]

@@ -1,4 +1,4 @@
-// Session 11407 (chain 770, part C), the ruling readied for finding 7 of docs/reviews/ai-energy-model-audit-2026-11-26.md:
+// Session 11407 (chain 770, part C), finding 7, decided by chain 795 on 29 November 2026 of docs/reviews/ai-energy-model-audit-2026-11-26.md:
 // the page's own measures() and the rows each choice of "What is measured" shows (ofMeasure when the module has it, as
 // the page calls it; x_measures equal to the choice otherwise, as origin/main's page filters). Prints one JSON line.
 //   node tests/ready_ai_energy_filter_groups_measures.mjs [path to aienergy.ts]
