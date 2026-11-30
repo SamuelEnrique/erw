@@ -108,7 +108,7 @@ class TheViewsAreAdditions(unittest.TestCase):
                      "<BandCheck key={x.mark} slot={x} s={q.s} ws={windSolar} rt={rtPrice} />"):
             self.assertIn(call, view)
         # what the page drew before stands in the order it had
-        order = [view.index(s) for s in ('<ToolSection title="Tomorrow" id="tomorrow">', "<Tomorrow key={x.mark}", 'data-fc-ahead-block="1"', '<ToolSection title="How it has done" id="record">',
+        order = [view.index(s) for s in ('<ToolSection title={dayTitle} id="tomorrow">', "<Tomorrow key={x.mark}", 'data-fc-ahead-block="1"', '<ToolSection title="How it has done" id="record">',
                                          "<PastDay key={x.mark}", "<ReportCard slots={slots}", '<ToolSection title="Every place" id="places">', '<ToolSection title="Downloads" id="downloads">')]
         self.assertEqual(order, sorted(order))
 

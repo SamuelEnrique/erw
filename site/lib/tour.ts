@@ -139,8 +139,8 @@ export const WAITING_STOPS: (Stop & { waits: string })[] = [
   {
     href: "/forecast", title: "ERW forecast", seconds: 40, waits: "the ERW forecast's page files (site/data/predict/), written by the data machine's forecast build",
     line: "The ERW's own forecast of tomorrow's demand and price for a region or a balancing authority, with the operator's own forecast beside it, and the record of how each has done against what happened.",
-    look: "Read \"Tomorrow\" for Texas, then \"How it has done\": the months and hours where the ERW forecast lost stand in the same table as the ones where it won. Then read \"Every place\".",
-    headings: ["Tomorrow", "How it has done", "Every place"],
+    look: "Read the first section, the forecast for the day its heading names, for Texas, then \"How it has done\": the months and hours where the ERW forecast lost stand in the same table as the ones where it won. Then read \"Every place\".",
+    headings: ["How it has done", "Every place"],   // the first section's heading names the day drawn, so it is not one string (chain 795)
   },
   // Session 10402 (chain 720, part D): energy equities. It waits for the data machine's equities files: until they hold
   // figures the page is its title and one blank.

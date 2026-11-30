@@ -41,7 +41,9 @@ class TheNodeTest(unittest.TestCase):
 class ThePageAddsAndMovesNothing(unittest.TestCase):
     def test_the_sections_and_the_four_methods_are_as_they_were(self):
         view = src("site", "app", "forecast", "view.tsx")
-        for heading in ("Tomorrow", "How it has done", "Every place", "Downloads"):
+        # chain 795 (29 November 2026): the first section's heading names the day drawn (it read "Tomorrow")
+        self.assertIn('<ToolSection title={dayTitle} id="tomorrow">', view)
+        for heading in ("How it has done", "Every place", "Downloads"):
             self.assertIn(f'<ToolSection title="{heading}"', view)
         self.assertEqual(len(re.findall(r"<ToolSection title=", view)), 4)
         self.assertIn('export const FOUR = ["erw", "operator", "yesterday", "week_ago"] as const;', src("site", "lib", "predict.ts"))
