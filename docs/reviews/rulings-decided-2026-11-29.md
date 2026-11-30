@@ -167,7 +167,7 @@ In the order a fund or a lab would open them.
 - **The Mix tab's demand from the hourly snapshot?** Yes. Step 3: the tab says "the latest EIA has published", and the daily table is about a day behind. The newest hour takes the place of one about 31 hours older (ERCOT 54,008 in the late afternoon, 46,760 at midnight, on 17 November's files); where both hold an hour they are equal. Branch `wip/switch-grid`. Undo: `git revert -m 1 b2fd61f11`.
 - **The tab's three figures at one hour?** No. Step 2: EIA and California each show a figure at its own newest hour.
 - **One netting rule, the mean of both reports; a screen at 20,000 MW?** No to both. Step 2: each pair equals the report EIA publishes to 1 MW; the 20,000 has no source.
-- **A grid's net export from its own report?** Yes, beside the sum of the pairs, to be built after the poster. Step 2: EIA publishes each authority's own total, and it is what a trader compares (PJM 82 MW filed, 811 on the page, in the hour cross-checked; opposite signs in 370 of 1,152 hours).
+- **A grid's net export from its own report?** Yes, beside the sum of the pairs, to be built after the poster (data request 109: the snapshot does not hold the hourly total). Step 2: EIA publishes each authority's own total, and it is what a trader compares (PJM 82 MW filed, 811 on the page, in the hour cross-checked; opposite signs in 370 of 1,152 hours).
 
 ### The price board and trader view, https://erw-flame.vercel.app/board
 
