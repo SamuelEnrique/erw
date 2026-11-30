@@ -42,7 +42,7 @@ const placeLabel = (op: string | undefined, name: string) => (op && !name.starts
 const labelOf = (p: Place) => placeLabel(opOf(p.id)?.name, p.name);
 // Session 10220 (congestion audit, finding 1): each operator splits its price against its own reference (the energy part
 // is the same at every place of one operator in every hour), so a congestion part compares places of one operator only.
-const REFERENCE_WORDS ="Each operator splits its price against its own reference: the energy part is the same at every place of one operator, so a congestion part says how far congestion put a place above or below that operator's reference price, not what the place's price would have been with no congestion. Places of one operator compare with each other; SPP's and CAISO's places are ranked in one table here, but each is measured against its own operator's reference, so a rank across the two operators means nothing. For two places of one operator, the difference of their congestion parts, with the difference of their loss parts (in the file, not drawn), is their day-ahead price spread.";
+const REFERENCE_WORDS ="Each operator splits its price against its own reference: the energy part is the same at every place of one operator, so a congestion part says how far congestion put a place above or below that operator's reference price, not what the place's price would have been with no congestion. Places of one operator compare with each other, so each operator's places are ranked in a table of their own, the chosen operator's first: a rank across the two operators means nothing. For two places of one operator, the difference of their congestion parts, with the difference of their loss parts (in the file, not drawn), is their day-ahead price spread.";
 
 // Session 9001 (part H): a figure given its page-file key (lib/pagefile.ts) renders through Num, so check-values reads
 // it again from site/data/conditions/congestion.json on its own.
@@ -137,14 +137,21 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
     ] };
   };
   const head = ["Constraint, as the operator names it", "Hours bound", "Mean shadow price", "Highest", "Summed (USD/MWh x hours)"];
-  const ranked = PLACES.filter((p) => p.by_year[py]).map((p) => ({ p, y: p.by_year[py] })).sort((x, z) => (z.y.congestion_mean ?? 0) - (x.y.congestion_mean ?? 0));
-  // Session 10220 (congestion audit, finding 3): the days the places' year holds, so a year that is not whole says so.
-  const spans = ranked.map(({ p }) => {
-    const o = p.id.split(":")[0], a = localDay(p.first, o), z = localDay(p.last, o);
-    return [a > `${py}-01-01` ? a : `${py}-01-01`, z < `${py}-12-31` ? z : `${py}-12-31`];
+  // Chain 795 (the congestion audit's finding 1, decided on 29 November 2026): each operator's places are ranked in a
+  // table of their own, the chosen operator's first, since each congestion part is measured against its own operator's
+  // reference. No place is dropped.
+  const placeLists = [op, ...Object.keys(F.places).filter((o) => o !== op)].filter((o) => F.places[o]).map((o) => {
+    const ranked = F.places[o].filter((p) => p.by_year[py]).map((p) => ({ p, y: p.by_year[py] })).sort((x, z) => (z.y.congestion_mean ?? 0) - (x.y.congestion_mean ?? 0));
+    // Session 10220 (congestion audit, finding 3): the days the places' year holds, so a year that is not whole says so.
+    const spans = ranked.map(({ p }) => {
+      const a = localDay(p.first, o), z = localDay(p.last, o);
+      return [a > `${py}-01-01` ? a : `${py}-01-01`, z < `${py}-12-31` ? z : `${py}-12-31`];
+    });
+    const pwin = spans.length && spans.every((s) => s[0] === spans[0][0] && s[1] === spans[0][1]) ? spans[0] : null;
+    const spanOf = (id: string) => spans[ranked.findIndex(({ p }) => p.id === id)];
+    const first = F.places[o].map((p) => localDay(p.first, o)).sort()[0];
+    return { o, name: F.operators.find((x) => x.id === o)?.name ?? o, ranked, pwin, spanOf, first };
   });
-  const pwin = spans.length && spans.every((s) => s[0] === spans[0][0] && s[1] === spans[0][1]) ? spans[0] : null;
-  const spanOf = (id: string) => spans[ranked.findIndex(({ p }) => p.id === id)];
   const congLines: Line[] = [A, ...(B ? [B] : [])].map((p, i) => ({ label: labelOf(p), color: i ? "series-3" : "accent",
     points: p.monthly.filter((m) => m[4] !== null).map((m) => ({ t: monthT(m[0]), v: m[4] as number })) }));
   const shareLines: Line[] = [A, ...(B ? [B] : [])].map((p, i) => ({ label: labelOf(p), color: i ? "series-3" : "accent",
@@ -206,7 +213,10 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
       </ToolSection>
 
       <ToolSection title="Where congestion adds to the price and where it takes off" id="places">
-        <ToolTable minWidth={680} caption={`Hubs and zones by their mean congestion part, ${py}${pwin ? ` (the hours held from ${pwin[0]} to ${pwin[1]})` : " (the days held differ by place: each place's on the hover of its mean LMP)"}, the largest addition first`} head={["Place", "Mean LMP", "Mean congestion part", "Share of the price", "Hours it added", "Hours it took off"]}
+        {placeLists.map(({ o, name, ranked, pwin, spanOf, first }, i) => (
+        <div key={o} data-places-operator={o}>
+        <h3 className={`mb-1 ${i ? "mt-5" : "mt-1"} font-serif text-base text-accent`} data-places-heading={o}>{name}&apos;s hubs and zones</h3>
+        {ranked.length ? <ToolTable minWidth={680} caption={`${name}: hubs and zones by their mean congestion part, ${py}${pwin ? ` (the hours held from ${pwin[0]} to ${pwin[1]})` : " (the days held differ by place: each place's on the hover of its mean LMP)"}, the largest addition first`} head={["Place", "Mean LMP", "Mean congestion part", "Share of the price", "Hours it added", "Hours it took off"]}
           rows={ranked.map(({ p, y }) => {
             const s = `${F.sources[p.id.split(":")[0]].prices}. ${p.time}.`;
             const at = (f: string) => pfKey(PF, ["places", p.id.split(":")[0], { id: p.id }, "by_year", py, f]);
@@ -218,7 +228,9 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
               <Fig key="u" v={y.hours_congestion_up} src={`Hours whose congestion part was above zero. ${s}`} k={`pu-${p.id}`} check={at("hours_congestion_up")} fmt={whole} />,
               <Fig key="d" v={y.hours_congestion_down} src={`Hours whose congestion part was below zero. ${s}`} k={`pd-${p.id}`} check={at("hours_congestion_down")} fmt={whole} />,
             ] };
-          })} />
+          })} /> : <p className="text-sm text-muted" data-places-none={o}>No hour of {name}&apos;s places is held in {py}: they are held from {first}.</p>}
+        </div>
+        ))}
         {/* Session 10220 (congestion audit, finding 1): what a congestion part is measured against. */}
         <p className="mt-2 max-w-3xl text-xs text-muted" data-reference-line="1">{REFERENCE_WORDS}</p>
       </ToolSection>
