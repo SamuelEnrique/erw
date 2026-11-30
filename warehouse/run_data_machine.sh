@@ -84,11 +84,11 @@ if [ -z "${PYTHON:-}" ]; then
   if [ -x "$ROOT/.venv/Scripts/python.exe" ]; then PYTHON="$ROOT/.venv/Scripts/python.exe"
   elif [ -x "$ROOT/.venv/bin/python" ]; then PYTHON="$ROOT/.venv/bin/python"
   else PYTHON=python; fi
-# The day of the week the run started on (data request 106): a step after midnight UTC, or after a step that ends past it, still
-# knows it belongs to a Sunday run
-RUN_WEEKDAY="$(date -u +%u)"
 fi
 export PYTHON
+# The day of the week the run started on (data request 106): a Sunday step that starts after midnight UTC, behind a
+# step that ended late, still belongs to the Sunday run
+RUN_WEEKDAY="$(date -u +%u)"
 CHECK=0
 [ "${1:-}" = "--check" ] && CHECK=1
 HISTORIES="ercot_all_hub_prices_history ercot_zone_prices_history iso_zone_prices_history"

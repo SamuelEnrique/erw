@@ -56,8 +56,8 @@ class Measure(unittest.TestCase):
         self.assertEqual(sec["intensity"]["period"], P.label)
         self.assertIsNone(sec["intensity"]["v"])
         self.assertIn("240 of the period's 8,760 hours held", sec["intensity"]["held"])
-        # the five years beside it are each null: they need 80 percent of their hours
-        self.assertTrue(all(v is None for v in sec["intensity"]["years"]["v"]))
+        # held, as the five years beside it would be: no years line is printed
+        self.assertNotIn("years", sec["intensity"])
 
 
 class Finding70(unittest.TestCase):
