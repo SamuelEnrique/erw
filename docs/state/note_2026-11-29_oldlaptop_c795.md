@@ -8,12 +8,12 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 - Every decision: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/rulings-decided-2026-11-29.md
 - The standing form: https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/README.md
 
-## The counts (02:20 UTC)
+## The counts (02:50 UTC)
 
-- 322 questions argued by fourteen agents (one for the change and one for the page as it is, in each of seven batches), then read cold by three more; 196 lines decided: 70 requested, 7 after the poster, 11 to be built, 95 kept, 13 Samuel's. 166 defaults stand; 17 security and 44 license, publisher or key lines are put off.
+- 322 questions argued by fourteen agents (one for the change and one for the page as it is, in each of seven batches), then read cold by three more; 196 lines decided: 76 requested, 10 after the poster (all built), 2 to be built (data requests), 95 kept, 13 Samuel's. 166 defaults stand; 17 security and 44 license, publisher or key lines are put off.
 - The cold read marked about 55 lines. About 20 decisions changed. Three went to Samuel's page.
 
-## Requested (rows 162 to 198 of `docs/state/landing_request_oldlaptop.md`)
+## Requested (rows 162 to 202; 203 to 208 stand ready, frozen of `docs/state/landing_request_oldlaptop.md`)
 
 - The menu (row 162), then one row a tool. All of them merged together without a conflict (`erw-c795b`, 02:18 UTC, main `e8cf2a3f2`'s parents); the type check is clean but for files Next writes; every changed test passes with the node packages linked (702 passed, 47 skipped).
 - Rows that stack on another: 192 on 170, 194 on 164, 195 on 180, 197 on 185, 198 on 179.
