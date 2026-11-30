@@ -10,7 +10,7 @@ Prompt: `queue/done/790-evening-29-november-desktop-demos-poster-pitch.md`, and 
 - **D (11802, 11807).** `motion/demos/shots.mjs`; seven pictures with their headline, period, table and source.
 - **E (11803).** `/demos` and `/demos/<tool>`, the films behind the curtain (`/demos/media/<tool>`), QR codes read back.
 - **G (11806).** The three pages taken through their beats at 1280 and 390 px; three faults that move no figure fixed with tests.
-- **H.** Redivis storage (11804), the three utilities and a fourth, Entergy Arkansas (11805), the held-data check (11810). The desk (11808): landings 3 and 4, the night's push replayed, SPP South and ZP26 in the hub history and SPP South in the 2018 table, ERCOT's 16 November, the rebuilds owed by gate 6 (data request 110), the generator group (five-tools 87), data requests 102, 105, 106, 107 and 108.
+- **H.** Redivis storage (11804), the three utilities and a fourth, Entergy Arkansas (11805), the held-data check (11810). The desk (11808): landings 3 to 6, the night's push replayed, SPP South and ZP26 in the hub history and SPP South in the 2018 table, ERCOT's 16 November, the rebuilds owed by gate 6 (data request 110), the generator group (five-tools 87, kept whole on `wip/c790-g8gen` for after the poster), data requests 101, 102, 105 to 108, 110 and 111, the forecast with its method chosen walk-forward (row 209) and its backtests as tables.
 
 ## Decisions made without you
 

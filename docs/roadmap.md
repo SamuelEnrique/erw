@@ -111,6 +111,16 @@ What goes here: what Samuel has decided, one dated line each. The planner pastes
 - 12 October 2026, night (the chain prompt of sessions 231 to 233): the public launch moves to 21 October 2026; the gate is unchanged, seven green days.
 - 12 October 2026, night (the same prompt): the daily chart in the Digest is fully automatic: a fact and its chart, chosen and drawn by code, no approval.
 - 12 October 2026, night (the same prompt): deeper findings are hunted automatically and published only after Samuel approves them at /internal/findings (he runs the Stata first). Nothing posts to LinkedIn: the tool prepares the image and the caption for him.
+- 30 November 2026: the four demo addresses (`/demos` and its three films) open to strangers; the first window opens them.
+- 30 November 2026: the held prices leave the two other places, the 14 page files of the public repository and the 34 licensed tables the site's public key can read; after the poster; the warehouse keeps them, and what is built on them reads "license needed".
+- 30 November 2026: the supply page's comparison of California's gas burned for power uses the operator's own data on both sides.
+- 30 November 2026: the pages keep drawing EIA's own public figures for New York, New England and the Midwest, and the hub comparison gains their carbon.
+- 30 November 2026: the Southwest Power Pool's real-time prices are read where its day-ahead ones are; its letter is sent before anything is sold (this relaxes the line of 12 October on its tables).
+- 30 November 2026: the two forecast lines that rest on ERCOT's old download path stay; nothing new is requested from it.
+- 30 November 2026: the problem set "A forecast's report card" is listed once its replication is written.
+- 30 November 2026: the impossible-values rule applies to the nine tables that waited for a person's yes, after the poster.
+- 30 November 2026: the Digest, Roundup and Email buttons leave the menu while the newsletters are stopped, and their pages say "paused".
+- 29 November 2026 (Samuel's yes of 30 November): a session decides whatever one commit can undo, argues it from both sides, has it read cold and logs it; Samuel is asked at most ten yes or no questions, fifteen minutes (docs/reviews/README.md).
 
 ## Holds
 
