@@ -1,10 +1,11 @@
 """Session 7518 (chain 304, part B, 16 November 2026): the interconnection queue explorer, /explore/interconnection,
 read as a developer deciding where to file (docs/reviews/interconnection-read-2026-11-16.md). What is held here:
 
-- ERCOT's two statuses are headed by what they are ("Agreement signed", "No agreement yet") in its headline numbers and
-  its table of years, the six queues' table keeps the common words and ERCOT's row says so in a tip, and the reason
-  stands on the queue table itself where it is on the machine (a "completed" position with a projected operation day
-  after the pull and no day of approval to synchronize);
+- ERCOT's status is headed by what it is ("Approved to synchronize" since chain 795, which counts it by that day in every
+  pull; "Agreement signed" and "No agreement yet" until then) in its headline numbers and its table of years, the six
+  queues' table keeps the common words and ERCOT's row says so in a tip, and the reason stands on the queue table itself
+  where it is on the machine (a "completed" position with a projected operation day after the pull and no day of
+  approval to synchronize, in a pull before the connector read ERCOT's own milestones);
 - the six queues' table, in positions, draws the withdrawn share, the median wait and the waits counted of the one entry
   year, queue beside queue, and in MW does not;
 - the wait's chart says in a tip whose waits a point counts;
@@ -39,13 +40,12 @@ def src(*parts):
 
 
 class TheWords(unittest.TestCase):
-    @unittest.skip("ruling alternative 1 (wip/alt-interconnection-1): ERCOT's statuses take the common words again, as the builder reads its operation by the day of approval to synchronize; the other choice is pinned in tests/test_alt_interconnection_1.py")
     def test_ercots_statuses_have_words_of_their_own_and_no_other_queue_has(self):
         lib = src("site", "lib", "explore", "interconnection.ts")
-        self.assertIn('ercot: { operating: { label: "Agreement signed", short: "Signed" }, waiting: { label: "No agreement yet", short: "No agreement" } },', lib)
+        self.assertIn('ercot: { operating: { label: "Approved to synchronize", short: "Approved" } },', lib)
         block = lib[lib.index("export const STATUS_WORDS"):lib.index("/** Why a queue has words of its own")]
-        self.assertEqual(block.count('label: "'), 2, "ERCOT's two and no other")
-        self.assertIn("interconnection agreement is signed", lib)
+        self.assertEqual(block.count('label: "'), 1, "ERCOT's one and no other")
+        self.assertIn("A position whose interconnection agreement is signed and that has no such day is still waiting.", lib)
         page = src("site", "app", "explore", "interconnection", "page.tsx")
         self.assertNotIn("`Reached operation, ${unit}`", page)
         self.assertNotIn("`Still waiting, ${unit}`", page)
@@ -54,7 +54,7 @@ class TheWords(unittest.TestCase):
     def test_the_note_the_replication_and_the_page_say_the_same_words(self):
         note = src("docs", "methods", "interconnection_explorer.md")
         rep = src("replication", "interconnection", "replicate.py")
-        for w in ("Agreement signed", "No agreement yet"):
+        for w in ("Approved to synchronize",):
             self.assertIn(w, note)
             self.assertIn(w, rep)
         self.assertIn("### ERCOT's two statuses (session 7518)", note)
@@ -85,8 +85,8 @@ class TheWords(unittest.TestCase):
 @unittest.skipUnless(os.path.exists(ERCOT), "ERCOT's queue table is not in replication/interconnection/rows (fetch_rows.py)")
 class WhyErcotsWordsChanged(unittest.TestCase):
     def test_a_completed_position_of_ercot_is_not_a_plant_in_operation(self):
-        # When this fails the connector has changed what "completed" is for ERCOT: read the table again, and if the group
-        # is now the plants in operation, take ERCOT out of STATUS_WORDS and out of the note's "ERCOT's two statuses".
+        # When this fails the connector has changed what "completed" is for ERCOT: read the table again, and the note's
+        # "ERCOT's two statuses".
         with open(ERCOT, encoding="utf-8", newline="") as f:
             lines = f.read().split("\n")
         n = 0
@@ -96,6 +96,9 @@ class WhyErcotsWordsChanged(unittest.TestCase):
         pulled = max(r["retrieved_at"][:10] for r in rows)
         done = [r for r in rows if r["status"] == "completed"]
         self.assertGreater(len(done), 100)
+        if {r["iso_status"] for r in done} == {"Approved for Synchronization"}:   # a pull after session 7022: the connector's own reading
+            self.assertTrue(all(r["actual_in_service_date"] for r in done), "completed only with a day of approval to synchronize")
+            return
         self.assertEqual({r["iso_status"] for r in done}, {"Completed"})
         not_built = [r for r in done if not r["actual_in_service_date"] and r["proposed_in_service_date"][:10] > pulled]
         self.assertGreater(len(not_built), len(done) // 2, "most completed positions have a projected day after the pull and no day of approval to synchronize")
@@ -123,12 +126,12 @@ class ThePageAsDrawn(unittest.TestCase):
     def test_ercots_view_is_headed_by_what_its_statuses_are(self):
         v = self.by["queue=ercot"]
         labels = [h["label"] for h in v["headlines"]]
-        self.assertEqual(labels, ["Entered, positions, ERCOT, entered 2025", "Agreement signed, positions, ERCOT, entered 2025", "No agreement yet, positions, ERCOT, entered 2025"])
+        self.assertEqual(labels, ["Entered, positions, ERCOT, entered 2025", "Approved to synchronize, positions, ERCOT, entered 2025", "Still waiting, positions, ERCOT, entered 2025"])
         self.assertEqual(v["headlines"][1]["key"], KEY.format(q="ercot", y=2025, v="positions_operating"))
-        self.assertEqual(v["years_table"]["head"][:6], ["Entry year", "Entered", "Agreement signed", "Withdrawn", "No agreement yet", "Status not stated"])
+        self.assertEqual(v["years_table"]["head"][:6], ["Entry year", "Entered", "Approved to synchronize", "Withdrawn", "Still waiting", "Status not stated"])
         mw = self.by["queue=ercot&measure=mw"]
-        self.assertEqual([h["label"] for h in mw["headlines"]][1:], ["Agreement signed, MW, ERCOT, entered 2025", "No agreement yet, MW, ERCOT, entered 2025"])
-        self.assertEqual(mw["years_table"]["head"], ["Entry year", "Entered", "Agreement signed", "Withdrawn", "No agreement yet", "Status not stated"])
+        self.assertEqual([h["label"] for h in mw["headlines"]][1:], ["Approved to synchronize, MW, ERCOT, entered 2025", "Still waiting, MW, ERCOT, entered 2025"])
+        self.assertEqual(mw["years_table"]["head"], ["Entry year", "Entered", "Approved to synchronize", "Withdrawn", "Still waiting", "Status not stated"])
 
     def test_another_queue_keeps_the_common_words(self):
         v = self.by["queue=spp&from=2018&to=2018"]
@@ -145,7 +148,7 @@ class ThePageAsDrawn(unittest.TestCase):
             self.assertEqual(rows[name]["cells"][5:], [KEY.format(q=q, y=2018, v=x) for x in ("withdrawal_rate", "wait_years_median", "wait_positions")])
         # ERCOT holds no withdrawn share; its wait and its count are rows of the table
         self.assertEqual(rows["ERCOT"]["cells"][5:], ["not held", KEY.format(q="ercot", y=2018, v="wait_years_median"), KEY.format(q="ercot", y=2018, v="wait_positions")])
-        self.assertIn('"Reached operation" is "Agreement signed" and "Still waiting" is "No agreement yet"', rows["ERCOT"]["label_tip"])
+        self.assertIn('"Reached operation" is "Approved to synchronize"', rows["ERCOT"]["label_tip"])
         self.assertIsNone(rows["SPP"]["label_tip"])
         for held in ("NYISO", "MISO", "ISO-NE"):
             self.assertEqual(rows[held]["cells"], ["license needed"])

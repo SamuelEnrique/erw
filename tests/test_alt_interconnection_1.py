@@ -1,12 +1,13 @@
-"""Ruling alternative 1 of /explore/interconnection (session 7710, 17 November 2026, branch wip/alt-interconnection-1; not a
-default on main).
+"""/explore/interconnection: ERCOT's operating group by the day of approval to synchronize (built as an alternative by
+session 7710, 17 November 2026; decided by chain 795 on 29 November 2026, ranked entry 4).
 
 Energy Research Warehouse (ERW). The question (docs/reviews/ruling-impact-interconnection-2026-11-17.md, line 1): ERCOT's
 "Reached operation" is an agreement signed, not a plant running; keep the fix in words on the page, or read operation from
 an in-service day? The queue connector on main reads it from the day of approval to synchronize (actual_in_service_date)
-from its pull after session 7022; the statistics of the pulls held still count the agreements. On this branch the
+from its pull after session 7022; the statistics of the earlier pulls counted the agreements. The
 builder (warehouse/derived/queue_statistics.py stats, OPERATION_BY_DAY) applies the same reading to every pull: a
-completed ERCOT position without that day is waiting; and the page takes the common words again ("Reached operation").
+completed ERCOT position without that day is waiting; and the page heads the group "Approved to synchronize", with
+Berkeley Lab's count of entry year 2022 in its tip, pinned here to the page file it is read from.
 Pinned with the builder's own function on made-up rows and on the local queue table where it is on the machine
 (warehouse/output, or the folder ERW_TABLES_DIR names; the pull of 19 October 2026): positions operating by entry year
 2018 32 to 21 (6,514 to 4,474 MW), 2020 48 to 12, 2021 73 to 15, 2022 116 to 15 (24,127 to 2,407 MW), 2023 117 to 7,
@@ -15,6 +16,7 @@ Pinned with the builder's own function on made-up rows and on the local queue ta
     python -m unittest tests.test_alt_interconnection_1 -v
 """
 
+import json
 import os
 import sys
 import unittest
@@ -28,6 +30,22 @@ import queue_statistics as qs  # noqa: E402
 
 TABLES = os.environ.get("ERW_TABLES_DIR") or os.path.join(ROOT, "warehouse", "output")
 CSV = os.path.join(TABLES, "ercot_interconnection_queue.csv")
+
+
+class TheWords(unittest.TestCase):
+    def test_the_heading_says_what_is_counted_and_its_tip_gives_berkeley_labs_count(self):
+        with open(os.path.join(ROOT, "site", "data", "queues.json"), encoding="utf-8") as f:
+            held = json.load(f)["views"]["ercot|all"]["years"]["2022"]["requests_operating"]
+        with open(os.path.join(ROOT, "site", "lib", "explore", "interconnection.ts"), encoding="utf-8") as f:
+            lib = f.read()
+        with open(os.path.join(ROOT, "site", "app", "explore", "interconnection", "page.tsx"), encoding="utf-8") as f:
+            page = f.read()
+        self.assertIn('label: "Approved to synchronize"', lib)
+        self.assertIn(f"counts {held} requests of entry year 2022 in operation at the end of 2025", lib)
+        self.assertIn("v === `${prefix}_operating` && STATUS_WHY[iso]", page)
+        for old in ("ruling alternative", "wip/alt-interconnection"):
+            self.assertNotIn(old, lib)
+
 
 
 class TheRule(unittest.TestCase):

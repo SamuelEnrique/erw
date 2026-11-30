@@ -241,7 +241,7 @@ variables:
   first: '1989-01-01T00:00:00Z'
   last: '2026-01-01T00:00:00Z'
 - name: positions_operating
-  label: Of those, positions that reached operation (completed; for ERCOT a signed interconnection agreement)
+  label: Of those, positions that reached operation (completed; for ERCOT a day of approval to synchronize)
   unit: count
   rows: 741
   first: '1989-01-01T00:00:00Z'
