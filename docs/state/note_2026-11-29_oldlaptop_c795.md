@@ -23,6 +23,23 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 
 - On top of gate 5 (`wip/c790-g5`): rows 192 to 202 together, every test file naming a changed file, 5,692 passed, 353 skipped, 0 failed; with the six frozen branches as well, 2,109 passed and 1 failed (`test_audit_changed_12`, mended on `wip/c795-tax-g5`). 03:18 UTC.
 
+## Samuel's answers (30 November, 02:30 PST), session 12005
+
+- Recorded on his page and in `docs/roadmap.md`'s Rulings, one dated line each (`5da23ec98`).
+- Requested: rows 211 (California's gas), 212 (the held grids' carbon on the hub comparison), 213 (the trader week's SPP real time), 214 (the report card listed, with its replication).
+- Not before 1 December 08:00 UTC: rows 215 (SPP's hub pages), 216 (the impossible-values rule), 217 (the three buttons); 218 (item 2, the held prices; its method note `docs/methods/held_rows_live_set.md` on the branch).
+- Nothing to land: items 1 (the first window's), 6 (the two lines stay) and 10 (the roadmap's line).
+
+Decisions made without you, session 12005:
+
+- Item 5 was split: naming SPP's real-time table for its hub pages also moves the network page's SPP price from day-ahead to real time, so that half waits for the poster.
+- Item 9 waits for the poster: the header is on the battery, network and datacenter pages, and the order was every word on those three. It is one merge after 08:00 UTC.
+- Item 8 carries the eight entries of the faults list that read "held for approval" and the 2020 heat page's words, which the readied branch left as they were.
+- Item 4: one row and, by carbon, one bar a grid, not one a hub: carbon is the grid's, and no held hub's price is read for it. A held hub picked as A or B reads "license needed" again (since the file names held hubs only, it read "not in this period").
+- The page's own test of `/prices/compare` failed on main since the rebuild of 06:26 UTC (13 checks stated the copy of 16 November; the gates skip it, having no node_modules): mended with row 212.
+- Item 2: the 34 tables leave by a license the public rule does not serve (`internal`), no migration. Left for Samuel, a hold and not one of the 34: `latest_prices` still gives the public key each held grid's newest price.
+- Item 10's roadmap line keeps the date it was approved with on the page, 29 November, with the day of the yes beside it.
+
 ## Waits for the poster
 
 - The after-tax NPV on the battery and generator pages (with an editable rate), the GPU at 1.275 kW, the trend's same month a year before, the regions' carbon floor, the queue sums rounded once, Rhode Island's order. Branches `wip/c795-tax`, `-datacenter`, `-allgrids`, `-queuesround`, `-policyri`: rows 203 to 208, requested to land from 1 December 08:00 UTC, after the poster is due (the freeze itself ended at 03:19 UTC).
