@@ -831,7 +831,7 @@ def scan(in_dir, cfg, scan_date=None, meta_dir=None, tables=None, log=print, ext
     return [clean(f) for f in raised], [clean(f) for f in suppressed], drafts, summary
 
 
-# wip/ready-analysis-chance (the Automated Analysis audit of 26 November, finding 10, for Samuel's ruling): the share of
+# wip/ready-analysis-chance (the Automated Analysis audit of 26 November, finding 10, decided by chain 795): the share of
 # series the three single-series rules flag in one scan when nothing is in them, measured on 3,000 simulated daily series
 # of each kind through the engine's own rules (the audit's a6): independent lognormal days, persistent days (log AR(1),
 # rho 0.9) and fat-tailed days (t, 3 degrees of freedom)
