@@ -172,7 +172,7 @@ jobs:
         # (the template's own sentences, the publishers' own titles, no written summary of the numbers) and still
         # publish; the skip is a row of erw_health and a line of the same-day email.
         run: |
-          python warehouse/health.py run --step "write the Roundup" --retries 0 -- bash -c "set -o pipefail; { python warehouse/restore_tables.py --rolling --cache \"${{ runner.temp }}/erw-rolling\" && { python scripts/sync.py --no-git --tables \"$(python warehouse/analysis/watch.py --tables)\" || echo 'the watch list, not every table could be restored, so the lines that read a missing table are skipped and named'; } && { python scripts/sync.py --no-git --tables \"$(python warehouse/analysis/findings/run_finding.py --tables)\" || echo 'the findings, not every table could be restored, so a finding that reads a missing table is not computed and named'; } && { python scripts/sync.py --no-git --tables \"$(python warehouse/analysis/run.py --tables)\" || echo 'the templates, not every table could be restored, so a template that reads a missing table is skipped and named'; } && python warehouse/connectors/eia_fuels.py && { if python warehouse/health.py budget --step analysis_note --instead 'written without the model (--no-model)'; then python warehouse/analysis/run.py; else python warehouse/analysis/run.py --no-model; fi; } && { if python warehouse/health.py budget --step roundup --instead 'written without the model-written parts (--no-model)'; then python warehouse/news/roundup.py; else python warehouse/news/roundup.py --no-model; fi; }; } 2>&1 | tee roundup.log"
+          python warehouse/health.py run --step "write the Roundup" --retries 0 -- bash -c "set -o pipefail; { python warehouse/restore_tables.py --rolling --cache \"${{ runner.temp }}/erw-rolling\" && { python scripts/sync.py --no-git --tables \"$(python warehouse/analysis/watch.py --tables)\" || echo 'the watch list, not every table could be restored, so the lines that read a missing table are skipped and named'; } && { python scripts/sync.py --no-git --tables \"$(python warehouse/analysis/findings/run_finding.py --tables)\" || echo 'the findings, not every table could be restored, so a finding that reads a missing table is not computed and named'; } && { python scripts/sync.py --no-git --tables \"$(python warehouse/analysis/run.py --tables)\" || echo 'the templates, not every table could be restored, so a template that reads a missing table is skipped and named'; } && python warehouse/connectors/eia_fuels.py && { if python warehouse/health.py budget --step analysis_note --instead 'written without the model (--no-model)'; then python warehouse/analysis/run.py; else python warehouse/analysis/run.py --no-model; fi; } && { if ! python warehouse/switches.py NEWSLETTERS; then echo 'the Roundup is not written'; elif python warehouse/health.py budget --step roundup --instead 'written without the model-written parts (--no-model)'; then python warehouse/news/roundup.py; else python warehouse/news/roundup.py --no-model; fi; }; } 2>&1 | tee roundup.log"
 
       - name: Keep the log
         if: always()
@@ -216,8 +216,17 @@ jobs:
                      -m "Automated run of .github/workflows/roundup.yml (warehouse/analysis/run.py, warehouse/news/roundup.py)."
           git push origin HEAD:main
 
-      - name: Send the Roundup by email
+      # Session 11802 (chain 790, Samuel's ruling of 28 and 29 November 2026): while NEWSLETTERS is off in
+      # warehouse/config/switches.env the Roundup is neither written (above) nor sent. The chart of the week is still
+      # computed and committed by the steps above, its note the template's own words while MODEL_STEPS is off.
+      - name: Is the Roundup switched on
+        id: newsletters
         if: steps.commit.outcome == 'success'
+        run: |
+          if python warehouse/switches.py NEWSLETTERS; then echo "state=on" >> "$GITHUB_OUTPUT"; else echo "state=off" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Send the Roundup by email
+        if: steps.commit.outcome == 'success' && steps.newsletters.outputs.state == 'on'
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           DIGEST_RECIPIENTS: ${{ secrets.DIGEST_RECIPIENTS }}
