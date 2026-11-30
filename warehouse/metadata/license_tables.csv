@@ -617,7 +617,9 @@ policy_actions,California Public Utilities Commission; NRC; Office of the Federa
 policy_reads,California Public Utilities Commission; NRC; Office of the Federal Register (NARA); Public Utility Commission of Texas; U.S. Department of Energy (DOE),by hand: its header: read from policy_actions
 policy_reads_evidence,California Public Utilities Commission; NRC; Office of the Federal Register (NARA); Public Utility Commission of Texas; U.S. Department of Energy (DOE),by hand: its header: spans of the actions of policy_actions
 portwatch_chokepoint_transits,IMF PortWatch,the source registry
+predict_demand_backtest,ERW,the source registry
 predict_demand_forecasts,ERW,the source registry
+predict_price_backtest,ERW,the source registry
 predict_price_forecasts,ERW,the source registry
 price_board_carbon,CARB; RGGI,"the source registry and the tables its header derives it from: carb_auction_allowance_prices, rggi_auction_allowance_prices"
 price_board_latest,CAISO; ERCOT; ISO-NE; MISO; NYISO; SPP,"the source registry and the tables its header derives it from: iso_dam_hub_prices, iso_rtm_hub_prices, isone_dam_zone_prices, isone_rtm_zone_prices_hourly, nyiso_dam_zone_prices, nyiso_rtm_zone_prices"

@@ -1974,7 +1974,9 @@
   },
   "eia930_more_emissions": {
    "status": "public",
-   "pages": []
+   "pages": [
+    "/data"
+   ]
   },
   "eia930_region_fuel_hourly": {
    "status": "public",
@@ -4482,11 +4484,19 @@
     "/policy"
    ]
   },
+  "predict_demand_backtest": {
+   "status": "public",
+   "pages": []
+  },
   "predict_demand_forecasts": {
    "status": "public",
    "pages": [
     "/data"
    ]
+  },
+  "predict_price_backtest": {
+   "status": "public",
+   "pages": []
   },
   "predict_price_forecasts": {
    "status": "public",
@@ -5102,7 +5112,7 @@
     "scarcity_hours_by_grid"
    ],
    "internal": 0,
-   "public": 549
+   "public": 550
   },
   "/data/faults": {
    "label": "Known faults in source data",

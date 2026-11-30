@@ -475,6 +475,11 @@ STORAGE_HELD["spp_mtlf_hourly"] = ("held: first written on 28 November 2026 (cha
 # public, written on 28 November 2026 when the Redivis storage was full: held the same way
 STORAGE_HELD["eia930_subba_demand_hourly_2026"] = ("held: first written on 28 November 2026 (chain 701, session 10000), after "
                                                    "the v1 package was prepared; not on Redivis (its storage full): in v1 when the owner adds it to the package's list")
+# Session 11808 (chain 790, the predict list 3, 5 and 17): the forecast's backtests, public, derived, written on 30
+# November 2026 when the Redivis storage was full: held the same way
+for _t in ("predict_demand_backtest", "predict_price_backtest"):
+    STORAGE_HELD[_t] = ("held: first written on 30 November 2026 (chain 790, session 11808), after the v1 package was prepared; "
+                        "not on Redivis (its storage full): in v1 when the owner adds it to the package's list")
 # Session 11808 (chain 790, data request 111): the hourly CO2 of the authorities outside the markets and of EIA's 13
 # regions, public, written on 30 November 2026 when the Redivis storage was full: held the same way
 STORAGE_HELD["eia930_more_emissions"] = ("held: first written on 30 November 2026 (chain 790, session 11808), after the v1 package "
