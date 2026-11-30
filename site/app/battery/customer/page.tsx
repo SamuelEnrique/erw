@@ -32,7 +32,7 @@ export default function CustomerBattery() {
           <ul className="max-w-3xl list-disc space-y-1.5 pl-5">
             <li><strong>Your peak falls in the peak-rate hours,</strong> so one discharge a day both lowers the peak and avoids peak-rate energy.</li>
             <li><strong>The battery knows when the peak comes</strong> and is full when it does. A battery that misses the peak once in a month saves no demand charge that month.</li>
-            <li><strong>One full cycle on each day it runs.</strong> It charges only in off-peak hours, and charging does not set a new peak.</li>
+            <li><strong>One cycle on each day it runs,</strong> no larger than your building can take in the hours your peak lasts (your peak times those hours). It charges only in off-peak hours, and charging does not set a new peak.</li>
             <li><strong>One demand charge on one monthly peak.</strong> Many tariffs have several (a peak-period charge and an all-hours charge), a ratchet that remembers last summer, or seasons. Use the charge that applies to the hours of your peak.</li>
             <li><strong>Every month alike.</strong> The year is twelve of the month you typed.</li>
           </ul>
