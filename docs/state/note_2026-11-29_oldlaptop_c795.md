@@ -15,7 +15,7 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 
 ## Requested (rows 162 to 202; 203 to 208 stand ready, frozen of `docs/state/landing_request_oldlaptop.md`)
 
-- 07:50 UTC: all 78 landed (the desktop's landings 2 to 5); rows 203 to 208 from 1 December 08:00 UTC. The rebuilds: request 110, two left (the peak premium, storage), and neither is GitHub's as it stands: see session 12006 below.
+- 07:50 UTC: all 78 landed (the desktop's landings 2 to 5); rows 203 to 208 from 1 December 08:00 UTC. The rebuilds: request 110, one left, storage (row 220); the peak premium was loaded at 20:23 UTC on 30 November: see session 12006 below.
 - The menu (row 162), then one row a tool. All of them merged together without a conflict (`erw-c795b`, 02:18 UTC, main `e8cf2a3f2`'s parents); the type check is clean but for files Next writes; every changed test passes with the node packages linked (702 passed, 47 skipped).
 - Rows that stack on another: 192 on 170, 194 on 164, 195 on 180, 197 on 185, 198 on 179.
 - Rows whose words are false until the desk rebuilds a file in the same landing: 166 (storage), 168 (conditions), 169 (demand), 172 (companies, its test fails until then), 186 (states), 187 (congestion), 188 (board), 189 (interconnection), 191 (peak premium).
@@ -29,7 +29,18 @@ Kept current. Chain file: `queue/done/795-evening-29-november-oldlaptop-rulings-
 - The peak premium: `warehouse/run_daily.sh` skips it on GitHub (no history there); `dm_peak_premium` of the data machine's daily run builds and loads it.
 - Storage: GitHub's run builds `storage_buildout_monthly` and never held `eia860m_retired_generators_all`, so the decided batteries were never added, and a rebuild on the desktop would be undone the next day. Row 220 restores the list from the archive in that run (in the call that restores the held deals, so the archive's run log is read once; it took about 4 minutes on this machine) and builds nothing without it. Trial on October's inventory: with the list 362.9 and 1,115.4 MW (2015 and 2019), without it 250.2 and 1,004.0.
 
+## 1 December, 10:45 UTC, session 12006
+
+- The desktop has landed nothing since 13:05 UTC on 30 November: rows 203 to 208, 211 to 220 read "requested". All eleven branches and `wip/c790-g8gen` merge with main. Its last gate (`wip/c790-films2`, 13:46 UTC) passed and was not pushed.
+- The data machine's daily run of 30 November was refused at its push (3 of 12,189 tests; `wip/red-dm-2026-11-30`, `b96a9b937`). Two are mended in row 221 (`wip/c795-dec1tests`): the companies' list holds 306 (NorthWestern Energy Group is not in it that day), and one forecast, the Carolinas' third day, has no hours to read. The third is SPP South's model, in day-ahead on main while the page now shows real time (it holds twelve months since the desk filled November's days): `wip/c790-g8gen` already holds it in real time. Tried: that batch, the refused commit (its copy of `site/data/seller/capture.json` kept) and row 221 together, the three test files pass. So: the batch and row 221, then the refused commit.
+- Do not rebuild that model alone: built on the workbook of 30 November, SPP's main hub differs from the frozen snapshot by up to USD 1,365 per MW in solar's September 2026 (EIA's revision), so the snapshot and the hubs go together, as in the batch.
+- EIA reports New York's solar since 23 November 2026, 12:00 UTC (2 to 593 MW in daylight; zero in every hour before). It stopped the mix's monthly files (`dm_monthly_profiles`, test_session94); row 221 mends the test and the words. A month counts from December on.
+- Not mended here, the desk's: `dm_test_replication` (test_session5502: the signature pack of 14 November quotes the datacenter bill of its day) and `dm_nuclear_outages_gen` (EIA's first new day is 27 November, so 26 November is missing after the held table).
+
 Decisions made without you, session 12006:
+
+- The companies' count is held to a band (290 to 330), as the directory's list moves by the day.
+- The words on New York's solar say "before 23 November 2026"; item 14 of `generator_earns_algorithm.md` keeps its old line until row 218 lands (it sits beside a line that row changes).
 
 - The list is restored, not downloaded again: no request is added to EIA. It is of August 2026 and is to be read again before January 2028.
 - Without the list the table is left as it is, not built: a build without it contradicts the page's words.
