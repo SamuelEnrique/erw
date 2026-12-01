@@ -69,7 +69,7 @@ The model's window begins at the later of the hub's first price and 1 July 2018 
   - flat price = the mean price over the same hours;
   - capture rate = capture price over flat price, percent;
   - hours = the count of those hours.
-- A month whose energy sums to zero or less writes no row (NYISO's solar: EIA-930 itemizes none).
+- A month whose energy sums to zero or less writes no row (NYISO's solar: EIA-930 itemized none before 23 November 2026).
 
 ### 3.3 The battery (energy only)
 
@@ -356,7 +356,7 @@ Elsewhere: CAISO solar earns USD 28.45 per kW at SP15 and 49.43 at NP15; SPP sol
 11. **The peaker runs strictly above its cost.** At a price equal to cost it does not run.
 12. **A battery longer than four hours** on this page is priced as a 4-hour battery: the model holds two durations, and `mwh / mw` at or under 3 takes the 2-hour figures, above 3 the 4-hour figures. The field accepts up to 8 hours, so a 100 MW, 800 MWh battery shows the 4-hour battery's revenue with the 4-hour battery's cost defaults. The panel's note says "Priced as a 4-hour battery". Section 10, item 7.
 13. **The battery's month** is held by days: 90 percent of the month's days solved.
-14. **New York's solar** has no figure anywhere: EIA-930 itemizes none.
+14. **New York's solar** has no figure anywhere: EIA-930 itemized none before 23 November 2026, and no month counts yet.
 15. **MISO** is in the snapshot (built before the pause was applied to this page) and is shown nowhere; an address that names it opens ERCOT.
 16. **The median and the 10th percentile** are real months (nearest rank), not interpolated values.
 17. **The contract's energy** needs all twelve of the capture price's months held in the model; otherwise the section reads "not held yet" with the reason.
