@@ -69,7 +69,7 @@ The model's window begins at the later of the hub's first price and 1 July 2018 
   - flat price = the mean price over the same hours;
   - capture rate = capture price over flat price, percent;
   - hours = the count of those hours.
-- A month whose energy sums to zero or less writes no row (NYISO's solar: EIA-930 itemizes none).
+- A month whose energy sums to zero or less writes no row (NYISO's solar: EIA-930 itemized none before 23 November 2026).
 
 ### 3.3 The battery (energy only)
 
