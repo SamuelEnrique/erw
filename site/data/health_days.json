@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-11-30T17:46Z",
+ "written": "2026-12-01T05:43Z",
  "green_days": 0,
- "counted_to": "2026-11-29",
+ "counted_to": "2026-11-30",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -5060,6 +5060,127 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 76 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "rows": 806,
+   "failed": 7,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "daily prices": {
+     "ok": 19,
+     "skipped": 11,
+     "retried": 0,
+     "failed": 2,
+     "runs": 1
+    },
+    "energy roundup": {
+     "ok": 0,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 6,
+     "retried": 0,
+     "failed": 0,
+     "runs": 25
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 158,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 5,
+     "runs": 168
+    },
+    "local:lab-desktop": {
+     "ok": 2,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-11-30T03:40",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_replication",
+     "reason": "its tests exited 1 (tests.test_session190_replication tests.test_session1491 tests.test_session538 tests.test_session720 tests.test_session3701 tests.test_session5074.Datacenter tests.test_session5074"
+    },
+    {
+     "at": "2026-11-30T03:41",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    },
+    {
+     "at": "2026-11-30T04:17",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 3 failing tests: test_audit_equities_9.NoteToday.test_files_hold_companies, test_audit_states_3.TheFiles.test_dc_natural_gas_is_nine_months, test_session183.TheHubFiles.test_the_"
+    },
+    {
+     "at": "2026-11-30T05:31",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 1 failing tests: test_audit_changed_41.RetailNewestMonths.test_the_files"
+    },
+    {
+     "at": "2026-11-30T15:12",
+     "workflow": "daily prices",
+     "step": "portwatch",
+     "reason": "portwatch_chokepoint_transits: portwatch portwatch_chokepoint_transits FAILED, no output file written: RuntimeError: PortWatch chokepoint6 offset 0 failed after 4 attempts: RuntimeError(\"PortWatch err"
+    },
+    {
+     "at": "2026-11-30T16:15",
+     "workflow": "daily prices",
+     "step": "policy_monitor_refresh",
+     "reason": "policy_monitor_refresh: FAILED for txpuc (recorded; the others ran): txpuc: not asked again today: HTTP 503"
+    },
+    {
+     "at": "2026-11-30T20:11",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_nuclear_outages_gen",
+     "reason": "eia_nuclear_outages_generator FAILED, no output file written: RuntimeError: --new-days: EIA's first new day is 2026-11-27, not 2026-11-26: a day is missing after the held table"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-11-30T15:35",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-11-30T15:41",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 77 days old (limit 28)"
+    },
+    {
+     "at": "2026-11-30T18:35",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 77 days old (limit 28)"
     }
    ]
   }
