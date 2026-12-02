@@ -1,6 +1,6 @@
 {
  "first": "2019-01-01",
- "last": "2026-11-29",
+ "last": "2026-11-30",
  "tz": "America/New_York",
  "frame": "day",
  "rule": "Each pair is counted once: its flow is read from the BA whose code sorts first, as that BA reported it (positive = it exported to the other); in an hour it did not report, from the other BA's report with the sign flipped.",
@@ -199,9 +199,9 @@
   },
   "2026": {
    "file": "/network/daily_2026.json",
-   "days": 333,
+   "days": 334,
    "first": "2026-01-01",
-   "last": "2026-11-29",
+   "last": "2026-11-30",
    "links": 160,
    "priced": [
     "CISO",
@@ -218,11 +218,11 @@
     "SWPP"
    ],
    "with_demand": 54,
-   "pair_days": 3532,
-   "pair_days_from_other_side": 4443,
+   "pair_days": 3534,
+   "pair_days_from_other_side": 4464,
    "pair_days_screened": 23,
-   "demand_days_held": 17270,
-   "pair_days_confirmed": 244,
+   "demand_days_held": 17323,
+   "pair_days_confirmed": 245,
    "thin_days": 5,
    "hub_price_days_kept": 238
   }
@@ -237,14 +237,14 @@
   "NSB",
   "WACM"
  ],
- "built": "2026-12-01T16:13:52Z",
+ "built": "2026-12-02T14:26:46Z",
  "source": "eia930_daily_interchange",
  "demand_source": "eia930_daily_demand",
  "demand_band": [
   0.5,
   2.0
  ],
- "demand_days_screened": 109,
+ "demand_days_screened": 110,
  "demand_bas": [
   "AECI",
   "AVA",
@@ -301,9 +301,9 @@
   "WALC",
   "WAUW"
  ],
- "pair_days_rule": 2793,
- "pair_days_confirmed_both_sides": 1955,
+ "pair_days_rule": 2794,
+ "pair_days_confirmed_both_sides": 1956,
  "pair_days_confirmed_by_hours": 0,
  "agree": 0.05,
- "last_complete": "2026-11-29"
+ "last_complete": "2026-11-30"
 }
