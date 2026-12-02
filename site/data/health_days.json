@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-01T18:08Z",
+ "written": "2026-12-02T16:19Z",
  "green_days": 0,
- "counted_to": "2026-11-30",
+ "counted_to": "2026-12-01",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -5181,6 +5181,89 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 77 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-01": {
+   "rows": 705,
+   "failed": 4,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 485,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 12,
+     "retried": 1,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 17,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 59,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 3,
+     "runs": 63
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-01T05:53",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_replication",
+     "reason": "its tests exited 1 (tests.test_session190_replication tests.test_session1491 tests.test_session538 tests.test_session720 tests.test_session3701 tests.test_session5074.Datacenter tests.test_session5074"
+    },
+    {
+     "at": "2026-12-01T05:53",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_monthly_profiles",
+     "reason": "its tests exited 1 (tests.test_session94 tests.test_session98 tests.test_session133 tests.test_session144_page); the group was put back as committed"
+    },
+    {
+     "at": "2026-12-01T06:27",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 3 failing tests: test_audit_equities_9.NoteToday.test_files_hold_companies, test_session10405_forecast_peak.TheListsAndTheChecks.test_the_files_on_the_site_hold_what_the_page_rea"
+    },
+    {
+     "at": "2026-12-01T16:43",
+     "workflow": "daily prices",
+     "step": "policy_monitor_refresh",
+     "reason": "policy_monitor_refresh: FAILED for iurc (recorded; the others ran): iurc: not asked again today: the request failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.in.gov', port=443"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-01T15:43",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-01T16:03",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 78 days old (limit 28)"
     }
    ]
   }
