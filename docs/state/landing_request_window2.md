@@ -98,3 +98,13 @@ branch, requests that branch as a row above, and marks the fault here with the c
 | P9 | `/terms`, Other parties | the list | Resend, GitHub, Anthropic for Thesis missing | Add them | to mend |
 | P11 | `/terms` | "The data are shown as their sources publish them" | Not true of derived and model-written text | Say which are which | to mend |
 | P12 | `/terms` | (missing) | No contact, date, liability or governing law | For Samuel: contact and date | for Samuel |
+| M1 | `/data` list | links to `pjm_rpm_capacity_prices`, nyiso, isone, miso notes | Held figures one click away (window 1 blocks the addresses) | Drop the four grids' notes from the list | to mend |
+| M2 | `datacenter_pays_algorithm.md` 550, `events.md` 129, 138 | "NYISO, the New York City zone, day-ahead, July 2026: USD 77.45 per MWh" | Held prices in open notes | Cut the held lines | to mend |
+| M3 | `/data` | "Every public table"; "114 public tables" | 78 public, 32 license needed, 4 unsettled | "114 tables: 78 public, 36 held or unsettled" | to mend |
+| M4 | `/data`, large-load rows | "public" and "Not public (unsettled)" | Both on one row; Redivis link outside v1 | One status; no link | to mend |
+| M5 | `/data`, Sources | NYISO "public"; Amazon, Google, Microsoft, Equinix "public" | Held publishers called public | Label from the verdicts | to mend |
+| M6 | `packages.md` 210, 211; `datacenter_cost.md` 6; `datacenter_pays_algorithm.md`; `grid_network.md` 661, 693, 728; `ask_ercot.md` 127 | `/cost-of-power/battery`; "What a battery earns"; "the battery page" | Battery and seller tools named on open notes | Cut the clauses (or window 1 blocks the notes) | to mend |
+| M8 | every open method note | "Version 14, session 7203 ... (chain 302)" | Work logs, not methods, to a reviewer | Short public summaries, or shut the list | to mend |
+| M9 | `/data` | "Every method note (593), one for each table and tool" | The list `window2.md` says goes is still drawn | Remove for a reviewer | to mend |
+| M11 | `/data` | 36 rows "Redivis" | Link to a closed dataset | Drop until released | to mend |
+| M12 | `/data`, methods index | 22 of 27 tool groups | Closed tools | Only open tools | to mend |
