@@ -1,0 +1,28 @@
+# Research: seven more daily findings, 18 to 24 December, for your yes or no
+
+Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 1 of the seven are written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
+
+**To say yes:** write `yes` beside a finding's number below.
+
+- **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.
+- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 56 of 56 figures agree.
+- None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.
+- **Each takes a chart form the first fourteen do not have** (and window 2's seven do not have). The cost: the page's motion frame has no part for these seven forms yet. A yes to any of them means a chart part must be built first, in files window 2 owns.
+- The pictures are each finding's last frame, drawn without a browser by `stills2.py` in this machine's fonts, to the first set's frame measures.
+- Two shortlisted drafts could not be used: the large-load tariffs' minimum bill and Texas's cooling degree days. Their tables (`utility_large_load_tariffs`, `region_weather_hourly`) are not in Redivis's draft, so no figure of theirs could be read here.
+- Builder and checks, on `wip/c810-queue2`: `docs/reviews/scv-2026-12-04/research-queue/build_queue2.py`, `findings2.json`, `checks2.json`.
+
+| # | Day | Finding | Chart | Yes or no |
+|---|---|---|---|---|
+| 15 | 2026-12-18 | Wind's share of power in EU countries, 2016 and 2025 | scatter | no (default) |
+
+## 15. 2026-12-18: Wind's share of power in EU countries, 2016 and 2025
+
+![Wind's share of power in EU countries, 2016 and 2025](research-queue-2-stills/eu_wind_share_by_country_wide.png)
+
+- **The figure:** Wind generated 27.9 percent of Finland's electricity in 2025, against 4.6 percent in 2016, the largest rise in percentage points among the European Union's 27 countries.
+- **Its test, in plain words:** Not a series over time, so no test against chance applies. The test is of the ranking: the builder stops if Finland's rise is not the largest of the countries drawn, and Finland's two shares must match the draft's own script.
+- **Checked:** 56 of 56 figures agree two ways.
+- **Table:** `eurostat_electricity_monthly`. **Publisher:** Eurostat. **Read:** 2026-12-04. **Shortlist draft:** `world_power/eu-share-wind-eu-fi`.
+- On a phone: [the tall frame](research-queue-2-stills/eu_wind_share_by_country_tall.png).
+- **Yes or no:** no (default)
