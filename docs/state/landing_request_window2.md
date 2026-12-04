@@ -28,3 +28,13 @@ Energy Research Warehouse (ERW). Written by chain 502 (`queue/done/502-day-19-no
 <!-- A note of 26 November 2026, 12:05 UTC, from this window (chain 730, session 10601), on row 4: window F (chain 750, docs/reviews/browser-read-2026-11-26.md, L1) found that row 4 landed at its head 1d7b451a6, and that the two commits after it, 4f3247287 and 923d4cb4f, never reached main (checked here: 923d4cb4f is not an ancestor of origin/main). Their landing is a row of docs/state/landing_request_portable_w2.md; row 4 is left as written. -->
 
 <!-- A note of 26 November 2026, 16:40 UTC, from this window (chain 730, session 10601), on row 5: window A's gate 7 (wip/c701-tax) holds 739e54e70; the row's newest head ad838cc1c adds one fix on top (each place file's summary counts exactly the score file's hours: a price summary had counted hours before the regression's first fit) and the test that catches it (tests/test_predict.py, 17 pass). It changes warehouse/predict/predict_score.py, warehouse/predict/run.py, tests/test_predict.py and site/data/predict/ only, and merges onto 739e54e70 without conflict. If the gate is already running, land 739e54e70 and take ad838cc1c next. -->
+
+## Faults to mend from the hostile read
+
+Added by desktop window 3 on 4 December 2026 (Samuel's word of 12:00 PST): faults on window 2's pages (Thesis, Ask,
+About, Research) found reading as a hostile venture investor (`docs/reviews/scv-2026-12-04/hostile-read.md`), each
+confirmed by a second agent that tried to refute it. These are not landing rows: window 2 mends each on its own
+branch, requests that branch as a row above, and marks the fault here with the commit.
+
+| # | Page | The exact words | What is wrong | The fix | State |
+|---:|---|---|---|---|---|
