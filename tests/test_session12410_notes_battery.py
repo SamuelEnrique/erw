@@ -73,7 +73,9 @@ class TheOpenNotesNameNoBatteryPage(unittest.TestCase):
     def test_these_notes_are_open_to_a_reviewer(self):
         never = ts_regex(src("site", "lib", "reviewer.ts"), "NEVER")
         data = src("site", "lib", "datasources.ts")
-        not_listed = ts_regex(data, "NOTE_NOT_LISTED")
+        # chain 800 (4 December): NOTE_NOT_LISTED is NOTE_WORDS on the slug or NEVER on the note's path; NEVER is tested above
+        w = re.search(r"const NOTE_WORDS = /(.+)/([a-z]*);", data)
+        not_listed = re.compile(w.group(1), re.I if "i" in w.group(2) else 0) if w else ts_regex(data, "NOTE_NOT_LISTED")
         for slug in OPEN_NOTES:
             self.assertFalse(never.search("/data/methods/" + slug), slug)
             self.assertFalse(not_listed.search(slug), slug)
