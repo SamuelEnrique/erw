@@ -224,10 +224,11 @@ Once each, on a local build of main after the landing:
 | Emissions | 391.15 kg CO2 per MWh, October | equal |
 | Across grids | SP15 USD 41.98 against Houston USD 26.83 | equal |
 
-**One fault, found and not yet explained.** The first answer to the prices question read only 6 days (USD 25.17) and
-said 3 December was not held. Those rows had been loaded at 16:20 UTC. Asked again after the local server restarted,
-it read all 7 days and gave USD 27.11, the right figure. A cached read on the local server is the likeliest cause. I
-have not seen it on the live site, which I do not test.
+**One fault, found and mended (row 18).** The first answer to the prices question read only 6 days (USD 25.17) and
+said 3 December was not held. Those rows had been loaded at 16:20 UTC. Asked again, it read all 7 days and gave USD
+27.11, the right figure. The cause: Ask read the tables through the site's data cache, which serves a stale copy first
+and refreshes it behind, for up to an hour. Ask now reads the rows it computes from live (`wip/c805-ask-fresh`,
+requested as row 18). This touches the live site's Ask too, once it lands.
 
 ## The brand read
 
