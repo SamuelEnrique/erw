@@ -3,7 +3,9 @@
 // YearBars: one bar a year. Every bar ink; exactly one in cardinal, the highlighted series (the last full year unless the
 // page names another); a year short of twelve months hatched and named in words on its bar ("2026, to date"). Each
 // value written above its bar in mono. No legend box, no frame, no grid: the figures are written, so no scale is drawn,
-// only the zero line in ink. One optional short note, placed where no bar or figure reaches; where no such place
+// only the zero line in ink. A year far above the rest (more than twice the next highest, as Texas's 2021) is broken
+// and written, as the battery page's 2021 is (docs/brand.md, section 6): its bar stops at the top of the scale with a
+// white break across it, its figure written whole. One optional short note, placed where no bar or figure reaches; where no such place
 // exists it is written under the chart. The source line under it. Hover or the arrow keys show a year's card (fog, a
 // rule-colored edge); a table of the same figures is there for a screen reader. Plain SVG; colors are tokens.
 import { useState, type KeyboardEvent, type ReactNode } from "react";
@@ -37,11 +39,13 @@ export type YearBarsProps = {
   source?: ReactNode;
   /** how a figure is written; two decimals by default */
   fmt?: (v: number) => string;
+  /** break a year far above the rest (true by default) */
+  breaks?: boolean;
   /** the words on an incomplete year's bar */
   partialWords?: (b: YearBar) => string;
 };
 
-export const W = 760, H = 280, PAD_X = 8, TOP = 26, BOTTOM = 30, CHAR = 6.6, NOTE_MAX = 60;
+export const W = 760, H = 280, PAD_X = 8, TOP = 26, BOTTOM = 30, CHAR = 6.6, NOTE_MAX = 60, BREAK_RATIO = 2;
 const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 export const isPartial = (b: YearBar) => b.partial === true || (b.months !== undefined && b.months < 12);
 export const toDate = (b: YearBar) => `${b.year}, to date`;
@@ -57,14 +61,24 @@ export function highlighted(bars: YearBar[], named?: string): number {
 
 export type Geometry = {
   y: (v: number) => number; gw: number; bw: number; x0: (i: number) => number;
+  /** the top of the scale when a year is broken, else null; a bar above it stops there */
+  cap: number | null;
   /** for each bar, the highest point a mark of it reaches (its figure's top, or its words' when they stand above) */
   reach: number[];
   words: { kind: "across" | "up" | "above"; x: number; y: number }[];
 };
 
-export function geometry(bars: YearBar[], fmt: (v: number) => string, partialWords: (b: YearBar) => string): Geometry {
+/** The top of the scale when one year stands far above the rest: 1.25 times the next highest; else null. */
+export function capOf(vals: number[]): number | null {
+  const up = vals.filter((v) => v > 0).sort((a, b) => b - a);
+  if (up.length < 3 || up[0] <= BREAK_RATIO * up[1]) return null;
+  return up[1] * 1.25;
+}
+
+export function geometry(bars: YearBar[], fmt: (v: number) => string, partialWords: (b: YearBar) => string, breaks = true): Geometry {
   const vals = bars.map((b) => b.value).filter((v): v is number => v !== null);
-  const hi = Math.max(0, ...vals) || 1, lo = Math.min(0, ...vals);
+  const cap = breaks ? capOf(vals) : null;
+  const hi = cap ?? (Math.max(0, ...vals) || 1), lo = Math.min(0, ...vals);
   const y = (v: number) => TOP + 18 + ((hi - v) / (hi - lo || 1)) * (H - TOP - 18 - BOTTOM);
   const gw = (W - 2 * PAD_X) / Math.max(1, bars.length);
   const bw = Math.min(64, gw * 0.62);
@@ -72,7 +86,7 @@ export function geometry(bars: YearBar[], fmt: (v: number) => string, partialWor
   const reach: number[] = [], words: Geometry["words"] = [];
   bars.forEach((b, i) => {
     if (b.value === null) { reach.push(y(0) - 18); words.push({ kind: "above", x: 0, y: 0 }); return; }
-    const top = y(Math.max(0, b.value)), base = y(Math.min(0, b.value));
+    const top = y(Math.min(cap ?? Infinity, Math.max(0, b.value))), base = y(Math.min(0, b.value));
     let r = top - 6 - 12;  // the figure's top, 12 px text standing 6 over the bar
     const cx = x0(i) + bw / 2, tw = partialWords(b).length * CHAR;
     if (isPartial(b)) {
@@ -82,7 +96,7 @@ export function geometry(bars: YearBar[], fmt: (v: number) => string, partialWor
     } else words.push({ kind: "above", x: 0, y: 0 });
     reach.push(r);
   });
-  return { y, gw, bw, x0, reach, words };
+  return { y, gw, bw, x0, cap, reach, words };
 }
 
 /** Where the note goes: the left edge of the first span, from the left, where a line of the note clears every bar's
@@ -101,9 +115,9 @@ export function notePlace(note: string, g: Geometry, n: number): number | null {
   return null;
 }
 
-export function YearBars({ id, bars, unit, label, title, highlight, note, source, fmt = two, partialWords = toDate }: YearBarsProps) {
+export function YearBars({ id, bars, unit, label, title, highlight, note, source, fmt = two, breaks = true, partialWords = toDate }: YearBarsProps) {
   const [on, setOn] = useState<number | null>(null);
-  const g = geometry(bars, fmt, partialWords);
+  const g = geometry(bars, fmt, partialWords, breaks);
   const hk = highlighted(bars, highlight);
   const nx = note ? notePlace(note, g, bars.length) : null;
   const hatch = `${id}-hatch`;
@@ -138,13 +152,14 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
                 </g>
               );
             }
-            const top = g.y(Math.max(0, b.value)), base = g.y(Math.min(0, b.value));
-            const part = isPartial(b), hl = i === hk;
+            const top = g.y(Math.min(g.cap ?? Infinity, Math.max(0, b.value))), base = g.y(Math.min(0, b.value));
+            const part = isPartial(b), hl = i === hk, broken = g.cap !== null && b.value > g.cap;
             const bar = part ? "hatched" : hl ? "highlight" : "ink";
             return (
-              <g key={b.year} data-year={b.year} data-bar={bar}>
+              <g key={b.year} data-year={b.year} data-bar={bar} data-broken={broken ? "1" : undefined}>
                 <rect x={x} y={top} width={g.bw} height={Math.max(0.5, base - top)} stroke="none"
                   fill={part ? `url(#${hatch})` : undefined} style={part ? { stroke: "var(--color-ink)", strokeWidth: 1 } : { fill: hl ? "var(--color-accent)" : "var(--color-ink)" }} />
+                {broken ? <path data-break="1" d={`M${x - 2} ${top + 22} L${x + g.bw + 2} ${top + 14} M${x - 2} ${top + 28} L${x + g.bw + 2} ${top + 20}`} style={{ stroke: "var(--color-surface)", strokeWidth: 3, fill: "none" }} /> : null}
                 <text data-value="1" x={cx} y={top - 6} textAnchor="middle" style={{ fill: hl ? "var(--color-accent)" : "var(--color-ink)", fontFamily: "var(--font-mono)" }}>{fmt(b.value)}</text>
                 {part ? (
                   <text data-partial-words="1" x={w.x} y={w.y} textAnchor="middle" transform={w.kind === "up" ? `rotate(-90 ${w.x} ${w.y})` : undefined}

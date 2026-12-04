@@ -80,6 +80,20 @@ test("values reachable by keyboard and hover, and as a table for a screen reader
   assert.match(html, /<svg[^>]*role="img"[^>]*aria-label="Test cost by year"/);
 });
 
+test("a year far above the rest is broken and written whole; the others keep their height", () => {
+  const uri = [{ year: "2019", value: 36.35 }, { year: "2020", value: 21.82 }, { year: "2021", value: 150.61 }, { year: "2022", value: 62.93 }, { year: "2023", value: 48.69 }];
+  const html = render(h(Y.YearBars, { id: "b", bars: uri, unit: "USD/MWh", label: "L" }));
+  assert.match(html, /data-year="2021" data-bar="ink" data-broken="1"><rect[^>]*><\/rect><path data-break="1"/);
+  assert.match(html, /data-value="1"[^>]*>150.61<\/text>/);
+  assert.equal((html.match(/data-broken="1"/g) ?? []).length, 1);
+  const g = Y.geometry(uri, (v) => v.toFixed(2), Y.toDate);
+  assert.ok(Math.abs(g.cap - 62.93 * 1.25) < 1e-9);
+  const h2022 = g.y(0) - g.y(62.93), full = g.y(0) - g.y(g.cap);
+  assert.ok(h2022 / full > 0.75, "the next highest keeps most of the height");
+  assert.equal(Y.capOf([10, 12, 14]), null);
+  assert.ok(!/data-broken/.test(render(h(Y.YearBars, { id: "c", bars: uri, unit: "USD/MWh", label: "L", breaks: false }))));
+});
+
 test("a year not held is written so, never drawn as zero", () => {
   const html = render(h(Y.YearBars, { id: "n", bars: [{ year: "2024", value: null }, { year: "2025", value: 5 }], unit: "USD/MWh", label: "L" }));
   assert.match(html, /data-bar="none"><text[^>]*>not held<\/text>/);
