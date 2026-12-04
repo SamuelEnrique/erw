@@ -134,9 +134,102 @@ class D7NoProcessWords(unittest.TestCase):
         self.assertIn('const PROMPT = "an assumption the ERW\'s owner set on 22 October 2026, not a measured figure";', s)
 
 
+class D3NoOtherPageInTheDecisions(unittest.TestCase):
+    def test_the_two_clauses_are_gone_from_the_list_and_the_note(self):
+        d = src("site", "lib", "decisions.ts")
+        part = d[d.index("export const DATACENTER_DECISIONS"):d.index("export const GENERATOR_DECISIONS")]
+        self.assertNotIn("battery", part.split("];")[0].split("*/", 1)[-1])
+        self.assertIn('text: "A bad month is the top tenth of the 36 months that end with the last twelve, by nearest rank." },', part)
+        self.assertIn('text: "One page: what it will pay, how often power was scarce, how clean it is', part)
+        note = src("docs", "methods", "datacenter_pays_algorithm.md")
+        sec = note[note.index("\n## 12. The decisions on the page (session 462)\n"):note.index("\n## Sign-off\n")]
+        self.assertNotIn("battery page", sec)
+
+
+class D6WaitsInTheFilings(unittest.TestCase):
+    def test_the_line_no_longer_says_none_is_published(self):
+        a = src("site", "app", "cost-of-power", "LoadAnswers.tsx")
+        self.assertNotIn("No wait is estimated: {f.gridName} publishes none.", a)
+        self.assertIn("&apos;s report gives no wait{sd && waits ? <>; the public documents below state <Num check={`dcll|${sd.grid}|waits`} raw={waits}>", a)
+        self.assertIn('const waits = sd ? statedStat(sd.s, "waits") : undefined;', a)
+        # the documents' list stands below the line it points to
+        how = a[a.index("export function HowSoon("):]
+        self.assertLess(how.index("report gives no wait"), how.index("<StatedLine stated={stated}", how.index("report gives no wait")))
+
+
+class D8SourceUnderTheCardsAndChart(unittest.TestCase):
+    def test_the_chart_note_names_the_prices_and_tables(self):
+        p = src(*PAGE)
+        frame = p[p.index("<ChartFrame title={`Cost by year, USD per MWh, ${x.region}, ${market}`}"):]
+        frame = frame[:frame.index("</ChartFrame>")]
+        self.assertIn('note={side ? <span data-cards-source="1">Source of the figures above and of this chart:', frame)
+        self.assertIn('{side.tables.join(" and ")}, held from {day(side.first)} to {day(side.last)}', frame)
+        self.assertLess(p.index("<LoadHeadline facts={facts}"), p.index('data-cards-source="1"'))
+
+    def test_every_region_names_its_tables(self):
+        idx = json.loads(src("site", "data", "datacenter", "index.json"))
+        for g, v in idx["grids"].items():
+            for r in v["regions"]:
+                for side in ("da", "rt"):
+                    if side in r:
+                        self.assertTrue(r[side]["tables"], f"{g} {r['id']} {side}")
+
+
+class D13PowerPerGpu(unittest.TestCase):
+    def test_the_kw_is_printed_as_divided(self):
+        s = src("site", "app", "cost-of-power", "LoadScenarios.tsx")
+        self.assertIn('const kw = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 3 });', s)
+        self.assertIn("GPUs at ${kw(c.y.gpu)} kW and", s)
+        self.assertNotIn("GPUs at ${plain(c.y.gpu)} kW", s)
+        f = src("site", "lib", "datacenter", "finance.ts")
+        self.assertIn("short: (v) => `${n3(v)} kW per GPU`, words: (v) => `${n3(v)} kW per GPU`, plain: n3,", f)
+        self.assertIn('gpu: { value: 1.275, unit: "kW per GPU"', src("site", "lib", "datacenter.ts"))
+        # 1.275 to three decimals is itself; the GPUs printed beside it are the size over it and the overhead ratio
+        self.assertEqual(f"{1.275:.3f}", "1.275")
+        self.assertEqual(round(100 * 1000 / (1.275 * 1.56)), 50277)
+
+
+class D14HubRowIsData(unittest.TestCase):
+    """D14 is the data, not the page: on this build HB_NORTH's real-time file holds 720 of October 2026's 744 hours, so
+    the hub's twelve months hold 8,736 hours to the zone's 8,760; the page prices the hours held over the zone's own
+    twelve months, as written below, and a month counts at 95 percent. The hub's price files need a rebuild from the
+    table (left to the data machine: this session touches no data). The test holds the page's rule as it is."""
+
+    def test_the_hub_row_reads_the_zones_own_months(self):
+        m = src("site", "app", "cost-of-power", "model.ts")
+        self.assertIn("const refFrom = l12 ? l12[0].m : \"\", refTo = l12 ? l12[11].m : \"\";", m)
+        self.assertIn("const ref12 = refMonths.length === 12 ? span(refMonths) : null;", m)
+
+
+class D15BadMonthCounted(unittest.TestCase):
+    def test_the_count_is_computed_not_one_in_ten(self):
+        lib = src("site", "lib", "datacenter.ts")
+        self.assertIn("export function atOrAbove(ms: Month[], bad: Month): number {", lib)
+        self.assertIn("perOf(r) >= perOf(bad)", lib)
+        h = src("site", "app", "cost-of-power", "LoadHeadline.tsx")
+        self.assertIn("{bad.n} of the {bad.of} months held from", h)
+        self.assertNotIn("One month in ten of the", h)
+        s = src("site", "app", "cost-of-power", "LoadScenarios.tsx")
+        self.assertIn("${c.w.bad.n} of ${c.w.of} months cost this or more", s)
+        self.assertNotIn("one month in ten of the last 36", s)
+        m = src("site", "app", "cost-of-power", "model.ts")
+        self.assertEqual(m.count("n: atOrAbove("), 3)
+        self.assertIn("n: L.atOrAbove(", src("site", "scripts", "datacenter-ways.mjs"))
+        self.assertNotIn("one month in ten", src("site", "app", "cost-of-power", "tables.csv", "route.ts"))
+
+    def test_nearest_rank_of_36_is_four(self):
+        # badMonth takes rank ceil(0.1 x n) from the top: of 36 distinct months, the fourth dearest, so 4 cost it or more
+        n = 36
+        k = max(1, -(-n // 10))
+        self.assertEqual(k, 4)
+
+
 class NoDashes(unittest.TestCase):
     def test_no_em_or_en_dash_in_what_the_session_wrote(self):
-        for p in (VIEW, NODES, FORM, SITING, PAGE, VALUES, ("tests", "test_session12211_dc.py")):
+        for p in (VIEW, NODES, FORM, SITING, PAGE, VALUES, ("tests", "test_session12211_dc.py"), ("site", "lib", "decisions.ts"),
+                  ("site", "app", "cost-of-power", "LoadAnswers.tsx"), ("site", "app", "cost-of-power", "LoadScenarios.tsx"),
+                  ("site", "app", "cost-of-power", "LoadHeadline.tsx"), ("site", "app", "cost-of-power", "model.ts"),
+                  ("site", "lib", "datacenter.ts"), ("site", "lib", "datacenter", "finance.ts"), ("docs", "methods", "datacenter_pays_algorithm.md")):
             t = src(*p)
             for d in DASHES:
                 self.assertNotIn(d, t, p)

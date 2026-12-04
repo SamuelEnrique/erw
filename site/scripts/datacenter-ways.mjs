@@ -25,7 +25,7 @@ export function wayOf(ms) {
   if (!l) return null;
   const s = L.span(l), w = L.last36(ms), b = L.badMonth(w?.months ?? []);
   if (s.per === null) return null;
-  return { per: s.per, cost: s.cost, energy: s.energy, held: s.held, flatCost: s.flatCost, down: s.down, bad: b ? { m: b.m, per: b.cost / b.energy, cost: b.cost } : null, of: w?.months.length ?? 0 };
+  return { per: s.per, cost: s.cost, energy: s.energy, held: s.held, flatCost: s.flatCost, down: s.down, bad: b ? { m: b.m, per: b.cost / b.energy, cost: b.cost, n: L.atOrAbove(w?.months ?? [], b) } : null, of: w?.months.length ?? 0 };   // chain 800, hostile read D15: as model.ts
 }
 /** The page for an address (its query as an object): the inputs in force, the months of the load, its last twelve
  * months, its bad month, and the two ways of running the scenarios compare. */

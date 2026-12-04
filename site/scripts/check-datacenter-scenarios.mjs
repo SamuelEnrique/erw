@@ -300,7 +300,7 @@ const code = await withBrowser(async ({ go, evaluate, unlock, send, requests, sl
     s = await open("/cost-of-power");
     let h = await evaluate(HEAD);
     check(!h.fields.includes("gpu") && !h.fields.includes("pue") && /scenario A gives the headline/.test(h.where), "\"Your load\" holds no power per GPU and no overhead ratio, and says scenario A gives the headline", [...new Set(h.fields)].join(", "));
-    check(h.row.includes(`USD ${s.cells["a|gpu"].raw.toFixed(4)}`) && h.row.includes(`USD ${s.cells["a|price"].raw.toFixed(2)}`) && h.row.includes(`USD ${s.cells["a|bad"].raw.toFixed(2)}`) && h.gpu === s.cells["a|gpu"].raw.toFixed(4) && /At 1\.3 kW per GPU and an overhead ratio of 1\.56/.test(h.row),
+    check(h.row.includes(`USD ${s.cells["a|gpu"].raw.toFixed(4)}`) && h.row.includes(`USD ${s.cells["a|price"].raw.toFixed(2)}`) && h.row.includes(`USD ${s.cells["a|bad"].raw.toFixed(2)}`) && h.gpu === s.cells["a|gpu"].raw.toFixed(4) && /At 1\.275 kW per GPU and an overhead ratio of 1\.56/.test(h.row),   // chain 800, hostile read D13: the default since chain 795
       "at the defaults the three headline numbers are scenario A's rows, and the page's own of before this session", h.row.replace(/\s+/g, " ").slice(0, 160));
     await noRequest("typing an overhead ratio into A, for the headline", () => type("pue", "1.2"));
     h = await evaluate(HEAD); s = await evaluate(STATE);

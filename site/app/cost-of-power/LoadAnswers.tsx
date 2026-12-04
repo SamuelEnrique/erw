@@ -296,13 +296,18 @@ export function HowSoon({ a, f, rules, b, stated = null, lists = null }: { a: An
   const t = l.latest, ya = l.yearAgo;
   const day = (d: string) => `${Number(d.slice(8, 10))} ${monthName(d.slice(0, 7))}`;
   const newest = l.reports.filter((r) => r.submissions !== null).at(-1);
+  // the public documents' waits for the grid (large_load_public), counted as StatedLine counts them; none when not read
+  const sd = stated && "s" in stated && stated.s.statements ? stated : null;
+  const waits = sd ? statedStat(sd.s, "waits") : undefined;
   return (
     <>
       <p className="mb-6 max-w-3xl font-serif text-xl leading-snug" data-answer="soon">
         By {f.gridName}&apos;s own report of {day(t.day)}, <N pre={f.pre} stat={`ll:report:${t.day}:approved`} a={a} /> MW of large load was approved to energize and <N pre={f.pre} stat={`ll:report:${t.day}:running`} a={a} /> MW was observed running at the non-simultaneous peak
         {ya && l.approvedChange !== null ? <>; the approved figure {l.approvedChange >= 0 ? "grew" : "fell"} by <N pre={f.pre} stat="ll:approved_change" a={a} /> MW since the {Date.parse(t.day) - Date.parse(ya.day) >= 365 * 86400_000 ? "report of" : "earliest report held, of"} {day(ya.day)}</> : null}.
         {newest && newest.submissions !== null ? <> New submissions by {day(newest.day)}: <N pre={f.pre} stat={`ll:report:${newest.day}:submissions`} a={a} /> requests{newest.submissionsMw !== null ? <>, <N pre={f.pre} stat={`ll:report:${newest.day}:submissionsMw`} a={a} /> MW</> : null}.</> : null}
-        {" "}No wait is estimated: {f.gridName} publishes none.
+        {/* chain 800, hostile read D6, Samuel's word of 4 December 2026: the report gives no wait, but the public
+            documents listed below do; the line says so, with their count of waits, and no longer that none is published */}
+        {" "}{f.gridName}&apos;s report gives no wait{sd && waits ? <>; the public documents below state <Num check={`dcll|${sd.grid}|waits`} raw={waits}>{whole(waits)}</Num> {waits === 1 ? "wait" : "waits"}, each with its document</> : ", and the ERW estimates none"}.
       </p>
       <StatedLine stated={stated} gridName={f.gridName} />
         <StatedList lists={lists} gridName={f.gridName} />
