@@ -95,7 +95,9 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
 
 - **/start** (`app/start/page.tsx`)
   - The four boxed counts (`dl` with `data-start-count`): one sentence under the title (no part needed), or
-    HeadlineFigure with the tables count as the figure and rows and publishers as its two secondary figures.
+    HeadlineFigure with the tables count as the figure and rows and publishers as its two secondary figures. The
+    hostile read's eighth worst (S1, S2, M3) finds two counts for one warehouse (114 here and on `/data`, 107 on
+    `/about`): a larger figure makes that worse, so the one shared count comes first, with held tables out.
   - The six cards with "Try this" in capitals: no card part. The Grid and Datacenters doors wide, each with its own
     YearBars or HeadlineFigure as the picture; the other four as a list ruled between rows. The "Try this" steps go
     into a Fold each ("Try this: three steps").
@@ -138,7 +140,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - The report cards in a grid of boxes: a list ruled between rows, or CostTable when the counts are columns.
 - **About** (`app/about/page.tsx`)
   - The bordered `article` frame (`data-about`): removed; no part needed.
-  - The boxed counts (`data-about-counts`): one sentence, or HeadlineFigure as on /start.
+  - The boxed counts (`data-about-counts`): one sentence, or HeadlineFigure as on /start, from the same shared count.
   - The tables edged in cardinal or in boxes: CostTable (its edge is ink rules only, so the cardinal edge goes).
   - "How data gets in", five columns each with a cardinal top rule: a numbered list, or one line of five verbs.
 - **Data** (`app/data/page.tsx`)
@@ -211,7 +213,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
 `hostile-read.md`, section 5 (on main since 12:26 PST), names three faults in what the patches redraw. Both patches fix
 them, so the faults are not wired back in:
 
-- **D1** (the headline never says wholesale energy only): the sentence now ends "wholesale energy only, before
+- **D1** (the headline never says wholesale energy only; seventh of the hostile read's ten worst): the sentence now ends "wholesale energy only, before
   delivery and fees", in both looks, and the figure's screen-reader label begins "Wholesale energy only".
 - **D8** (no source beside the headline figures or the chart): a source line under each, naming the case's price
   table.
