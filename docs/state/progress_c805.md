@@ -9,6 +9,7 @@ Chain file: queue/done/805-night-4-december-window2-thesis-ask-about.md. One lin
 
 ## Steps
 
+- Row 18 requested (wip/c805-ask-fresh, 970a1d43f): Ask reads a table's rows live; the cause of the stale read found and mended. 12408
 - Part D: the eight asked again on main, every figure equal to the live set; one stale read on the local server found and recorded (f1's first answer). Spend USD 15.35. 12408
 - Part D's brand read done by this window (chain 810 wrote none): no breach of docs/brand.md on Thesis, Ask, About, Data or Terms; one question for Samuel on the measure. 12408
 - Rows 15 to 17 landed (9e0b15a37, 16:44 UTC); Part D re-check on a local build of main: every page as on the branch, read as a reviewer. 12407
