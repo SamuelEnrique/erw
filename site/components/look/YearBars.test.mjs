@@ -110,6 +110,13 @@ test("a year far above the rest is broken and written whole; the others keep the
 test("a year not held is written so, never drawn as zero", () => {
   const html = render(h(Y.YearBars, { id: "n", bars: [{ year: "2024", value: null }, { year: "2025", value: 5 }], unit: "USD/MWh", label: "L" }));
   assert.match(html, /data-bar="none"><text[^>]*>not held<\/text>/);
+  assert.match(html, /<th scope="row">2024<\/th><td>not held<\/td><td>not held<\/td>/, "no months claimed for a year not held");
+});
+
+test("a finger's tap opens a year's card as a mouse does", () => {
+  const hit = SRC.split("\n").find((l) => l.includes('data-hit="1"'));
+  assert.match(hit, /onMouseEnter=\{\(\) => setOn\(i\)\}/);
+  assert.match(hit, /onClick=\{\(\) => setOn\(i\)\}/, "a tap");
 });
 
 test("sentence case, the source under it, no dash in the markup or the file", () => {

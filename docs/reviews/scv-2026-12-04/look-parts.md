@@ -14,7 +14,7 @@ these parts. The desktop windows wire them into pages on Saturday.
 
 ## How to check them
 
-- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (62 tests, all
+- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (63 tests, all
   pass: one file a part, and `edges.test.mjs` for awkward inputs: no years, every year not held, one
   year, a negative year, zeros, an empty table; none throws or writes NaN). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
   `tests/test_session10802_datacenter.py` does for its node tests.
@@ -43,7 +43,7 @@ file checks these as well as the part's own rules below.
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
      border, no fill. A screen reader hears the label before the figure (screen-reader text, not an aria-label on
      a paragraph).
-2. **YearBars** (`YearBars.tsx`, client, 11 tests)
+2. **YearBars** (`YearBars.tsx`, client, 12 tests)
    - Props: `id`, `bars: { year: string; value: number | null; months?: number; partial?: boolean }[]`, `unit`, `label`, `title?`, `highlight?` (a year), `note?` (60 characters at most), `source?`, `fmt?`, `breaks?` (default true), `partialWords?` (default "2026, to date").
    - Every bar ink; exactly one cardinal, the last full year with a figure unless `highlight` names another full one.
      An incomplete year hatched, its words written on the bar (across it, up it, or above its figure when the bar
@@ -52,8 +52,9 @@ file checks these as well as the part's own rules below.
    - A year more than twice the next highest is broken: its bar stops at 1.25 times the next highest with a white
      break across it, and its figure is written whole (ERCOT's 2021, USD 150.61, is broken on the Datacenters page).
    - The note goes in the first span, from the left, where no bar or figure reaches; with none it goes under the chart.
-   - Hover and the arrow keys (Home, End, Escape) show a year's card (fog, a rule-colored edge: year, value, months
-     held), and a live region says it to a screen reader. A hidden table holds the same figures.
+   - Hover, a tap and the arrow keys (Home, End, Escape) show a year's card (fog, a rule-colored edge: year, value, months
+     held; a year not held claims no months), and a live region says it to a screen reader. A hidden table holds the
+     same figures.
 3. **CostTable** (`CostTable.tsx`, 9 tests)
    - Props: `columns: { key; label; numeric? }[]`, `rows: { key; cells: Record<string, ReactNode | number | null>; highlight?; wide? }[]`, `caption`, `total?`, `fmt?`, `source?`.
    - Rows 34 px. One ink rule under the header, rule-colored lines between rows, none after the last, no outer border,

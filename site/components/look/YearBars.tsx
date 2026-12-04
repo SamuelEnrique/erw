@@ -137,7 +137,8 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
   const nx = note ? notePlace(note, g, bars.length) : null;
   const hatch = `${id}-hatch`;
   const cardWords = (b: YearBar) => (b.value === null ? "not held" : `${fmt(b.value)} ${unit}`);
-  const held = (b: YearBar) => (isPartial(b) ? `${b.months ?? "some"} of 12 months held` : "12 months held");
+  // a year not held claims no months (session 12815: it said "12 months held")
+  const held = (b: YearBar) => (b.value === null ? "" : isPartial(b) ? `${b.months ?? "some"} of 12 months held` : "12 months held");
   const key = (e: KeyboardEvent<HTMLDivElement>) => {
     const last = bars.length - 1;
     const next = e.key === "ArrowRight" ? Math.min(last, (on ?? -1) + 1) : e.key === "ArrowLeft" ? Math.max(0, (on ?? bars.length) - 1)
@@ -189,7 +190,7 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
           <line x1={PAD_X} x2={W - PAD_X} y1={g.y(0)} y2={g.y(0)} style={{ stroke: "var(--color-ink)" }} strokeWidth={1} />
           {note && nx !== null ? <text data-note="chart" x={nx} y={TOP} style={{ fill: "var(--color-muted)" }}>{note}</text> : null}
           {bars.map((b, i) => (
-            <rect key={`hit-${b.year}`} data-hit="1" x={PAD_X + i * g.gw} y={0} width={g.gw} height={H} fill="transparent" onMouseEnter={() => setOn(i)} />
+            <rect key={`hit-${b.year}`} data-hit="1" x={PAD_X + i * g.gw} y={0} width={g.gw} height={H} fill="transparent" onMouseEnter={() => setOn(i)} onClick={() => setOn(i)} />
           ))}
         </svg>
         {on !== null && bars[on] ? (
@@ -197,10 +198,10 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
             style={{ left: `${((g.x0(on) + g.bw / 2) / W) * 100}%`, transform: on > bars.length / 2 ? "translateX(-100%)" : undefined }}>
             <div className="text-xs text-ink">{bars[on].year}</div>
             <div className="font-mono text-ink">{cardWords(bars[on])}</div>
-            <div className="text-xs text-muted">{held(bars[on])}</div>
+            {held(bars[on]) ? <div className="text-xs text-muted">{held(bars[on])}</div> : null}
           </div>
         ) : null}
-        <p className="sr-only" aria-live="polite">{on !== null && bars[on] ? `${bars[on].year}: ${cardWords(bars[on])}, ${held(bars[on])}` : ""}</p>
+        <p className="sr-only" aria-live="polite">{on !== null && bars[on] ? [`${bars[on].year}: ${cardWords(bars[on])}`, held(bars[on])].filter(Boolean).join(", ") : ""}</p>
       </div>
       {note && nx === null ? <p data-note="below" className="mb-0 mt-1 max-w-[68ch] text-xs text-muted">{note}</p> : null}
       <table className="sr-only" data-sr-table="1">
@@ -208,7 +209,7 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
         <thead><tr><th scope="col">Year</th><th scope="col">{unit}</th><th scope="col">Months held</th></tr></thead>
         <tbody>
           {bars.map((b) => (
-            <tr key={b.year}><th scope="row">{b.year}</th><td>{b.value === null ? "not held" : fmt(b.value)}</td><td>{isPartial(b) ? (b.months ?? "some") : 12}</td></tr>
+            <tr key={b.year}><th scope="row">{b.year}</th><td>{b.value === null ? "not held" : fmt(b.value)}</td><td>{b.value === null ? "not held" : isPartial(b) ? (b.months ?? "some") : 12}</td></tr>
           ))}
         </tbody>
       </table>

@@ -24,7 +24,7 @@ test("YearBars: no years at all", () => {
 test("YearBars: every year not held draws no bar and no cardinal", () => {
   const html = yb([{ year: "2024", value: null }, { year: "2025", value: null }]);
   clean(html, "none held");
-  assert.equal((html.match(/>not held</g) ?? []).length, 2 + 2, "on the chart and in the table");
+  assert.equal((html.match(/>not held</g) ?? []).length, 2 + 2 * 2, "on the chart, and twice in the table: no months claimed");
   assert.ok(!/data-bar="(ink|highlight|hatched)"/.test(html));
 });
 
