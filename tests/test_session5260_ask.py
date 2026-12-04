@@ -133,7 +133,7 @@ class TheOwnTable(unittest.TestCase):
         with open(os.path.join(SITE, "lib", "chat", "tools.ts"), encoding="utf-8") as f:
             src = f.read()
         self.assertIn("if (ownGrid(name)) throw new ToolError(ownTableWords(name));", src)
-        self.assertIn("}, HOURLY, max).then(thingsKept);", src)
+        self.assertIn("}, LIVE, max).then(thingsKept);", src)   # chain 805: read live, not from the data cache
         self.assertIn("if (rows.length && !k.kept.length && (k.held || k.paused)) throw new ToolError(k.held ? heldRowsWords(a.table) : MISO_PAUSED);", src)
         # the lines sessions 215, 502 and 267 pin are still there, word for word
         self.assertIn("if (licenseNeeded(name) && !licenseByGrid(name)) throw new ToolError", src)
