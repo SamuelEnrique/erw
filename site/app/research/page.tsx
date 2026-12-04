@@ -20,6 +20,8 @@ import { METHOD, SUPERSEDED, loadCards, loadCatalogue } from "@/lib/findings";
 import { GRIDS, NO_GRID, OTHER_TOPIC, TOPIC_RULES, filesHeld, gridLabel, gridsOf, newestChartWeek, roundupChart, topicLabel, topicsOf } from "@/lib/research";
 import { ChartOfWeekView } from "./view";
 import { figureText, figureWords } from "@/lib/researchrules";   // session 5501: the record's figures written as the chart-maker rounds them; session 7605: their keys in plain words
+import { analysisForReader, cardShown, digestShown, tableShown } from "@/lib/researchhide";   // chain 805 (R1): no battery card, table or chart for a reviewer
+import { internalView } from "@/lib/researchviewer";
 
 // Session 5503 (chain 269): what makes each chart, and when, in the words of the method note's "Final form"
 // Session 7629 (ranked list, entry 48, decided by chain 795 on 29 November 2026): a stored chart's correction, by its date, drawn under its record. The
@@ -66,6 +68,14 @@ export const metadata: Metadata = { title: "Research" };
 const day = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export default async function ResearchPage() {
+  // Chain 805 (session 12410, window 3's hostile read, row R1; Samuel's ruling of 4 December 2026 and his order "no
+  // battery card, table or menu item on /research for a reviewer, filtered on the server"): only the internal view reads
+  // the battery cards, tables, templates and charts. For any other reader (a reviewer let in by the reviewer link) they
+  // are left out here, before anything is drawn, so no title of theirs reaches the HTML or the browser's data
+  // (lib/researchhide.ts, the test lib/reviewer.ts NEVER). Not for everyone: the internal view asks for findings through
+  // the request flow, battery ones among them, and the page drops nothing it showed the internal view. Reading the cookie
+  // renders the page on each request (lib/researchviewer.ts).
+  const inside = await internalView();
   // session 315: the public tables of the live set, for the reader's form (optional there: a failed read leaves the
   // list empty and the form says so; the page is not held back for it)
   let tables: string[] = [];
@@ -73,25 +83,31 @@ export default async function ResearchPage() {
   // energy_deals, datacenter_facilities, news_index among them) is not offered, so the list is what its legend says,
   // public tables; one held by grid or by row keeps its public rows and stays
   try { tables = (await liveCatalogue()).map((r) => r.table_name).filter((t) => !(licenseNeeded(t) && !licenseByGrid(t) && !licenseByRow(t))).sort(); } catch { tables = []; }
-  const weeks = analysisWeeks();
-  const a = DOCS.analysis;
-  const all = loadCards();
+  if (!inside) tables = tables.filter(tableShown);                              // chain 805 (R1): battery_stack_monthly, caiso_battery_storage and the like
+  const a = inside ? DOCS.analysis : analysisForReader(DOCS.analysis);          // chain 805 (R1, L1): no battery template or week, no week's note
+  const weeks = analysisWeeks().filter((w) => w in a.weeks);
+  const all = loadCards().filter((c) => inside || cardShown(c));                 // chain 805 (R1): no battery card, current or superseded
   const cards = all.filter((c) => !(c.id in SUPERSEDED));                       // the current cards; a superseded one is linked under its successor
   const earlier = (id: string) => all.filter((c) => SUPERSEDED[c.id] === id);
-  const catalogue = loadCatalogue();
+  const catalogue = loadCatalogue().filter((e) => inside || cardShown(e));       // chain 805 (R1): the request flow offers no battery finding
   const impact = catalogue.find((c) => c.id === "impact_study");
   const defaults = Object.fromEntries(all.filter((c) => c.card_id === c.id && catalogue.some((e) => e.id === c.id)).map((c) => [c.id, c]));
 
   // today's chart: the newest day's record and picture the Digest's chart-maker left
-  const days = digestChartDays();
   const charts = DOCS.digest_charts ?? {};
+  const days = digestChartDays().filter((d) => inside || digestShown(charts[d]));  // chain 805 (R1): no battery chart of the Digest
   const today = days.length ? charts[days[0]] : null;
   const digests = new Set(digestDates());
 
   // this week's chart: the newest Roundup's
   const week = newestChartWeek();
-  const wk = week ? roundupChart(week) : null;
+  const carried = week ? roundupChart(week) : null;
+  // chain 805 (R1): for a reader who is not the internal view, a battery card the Roundup chose and a battery chart of
+  // the rule are not drawn (`a` holds no battery week for them); the section then says only that this week's chart is
+  // drawn in the internal view, and the week's results by the rule keep their other rows
+  const wk = carried?.card && !inside && !cardShown(carried.card) ? null : carried;
   const ruleChart = week ? a.weeks[week] : undefined;
+  const withheld = Boolean(week) && !inside && (wk !== carried || (!carried?.card && !ruleChart && week! in DOCS.analysis.weeks));
   const res = week ? a.results[week] : undefined;
   const roundups = new Set(weeklyWeeks());
 
@@ -205,7 +221,7 @@ export default async function ResearchPage() {
               </div>
             ) : (
               <p className="text-sm text-muted" data-week-chart="none">
-                {wk?.chosen ? "The Roundup of this week chose a finding whose card is not held here." : "No chart of the week is held yet (docs/analysis/ is empty)."}
+                {withheld ? "This week's chart is drawn in the internal view only." : wk?.chosen ? "The Roundup of this week chose a finding whose card is not held here." : "No chart of the week is held yet (docs/analysis/ is empty)."}
               </p>
             )}
             {res ? (
@@ -297,7 +313,7 @@ export default async function ResearchPage() {
                     <li key={w}>
                       <Link href={`/research/${w}`}><span className="archive-date">{w}</span><span className="archive-title">{a.weeks[w].title}</span></Link>
                       {chosen.card
-                        ? <span className="archive-fact">The Roundup carried a finding: <Link href={`/research/card/${chosen.card.card_id}`}>{chosen.card.title}</Link></span>
+                        ? (inside || cardShown(chosen.card) ? <span className="archive-fact">The Roundup carried a finding: <Link href={`/research/card/${chosen.card.card_id}`}>{chosen.card.title}</Link></span> : null)
                         : <span className="archive-fact">The rule&apos;s pick of the week</span>}
                     </li>
                   );

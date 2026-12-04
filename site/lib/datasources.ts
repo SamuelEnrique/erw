@@ -5,19 +5,48 @@
 // grouped by tool (data/tool_methods.json, written by scripts/write-tool-methods.mjs), less the battery and generator
 // tools and every note about them (Samuel's ruling of 4 December 2026: not listed in a reviewer's view).
 import type { CatalogueRow } from "@/lib/data";
-import { NEVER } from "@/lib/reviewer";
+import { NEVER, reviewerMay } from "@/lib/reviewer";
+import { isLive } from "@/lib/release";
+import { LICENSE_NEEDED, licenseNeeded } from "@/lib/license";
+import { verdictOf } from "@/lib/packages";
 import toolMethods from "@/data/tool_methods.json";
 
 export type Publisher = { publisher: string; reports: string[]; licenses: string[]; tables: number; newest: string | null };
+export type PublisherVerdict = { key: string; verdict: string };
 
-export function publishers(sources: readonly { publisher: string; report: string; license: string; tables: string }[], cat: readonly CatalogueRow[]): Publisher[] {
+/** The one verdict that lets a publisher's data be public (warehouse/metadata/license_verdicts.csv). */
+export const MAY_BE_PUBLIC = "may be public";
+
+/** Session 12410 (window 3's hostile read M5): the publisher's verdict row, by its key as the registry writes the name
+ * ("NYISO") or as the name's closing bracket gives it ("New York Independent System Operator (NYISO)"). */
+export function verdictKey(publisher: string, verdicts: readonly PublisherVerdict[]): PublisherVerdict | null {
+  return verdicts.find((v) => v.key === publisher) ?? verdicts.find((v) => v.key && publisher.includes(`(${v.key})`)) ?? null;
+}
+
+/** Session 12410 (M5): the license a source shows, from the license record, never "public" for a held publisher. A
+ * publisher whose verdict is not "may be public" (needs written permission, a paid license) shows "license needed"; a
+ * publisher with no verdict whose every table the record has reached is held shows "license needed", or the tables'
+ * verdict ("unsettled"); any other shows the registry's license as before. */
+export function sourceLicense(s: { publisher: string; license: string; tables: string }, verdicts: readonly PublisherVerdict[], now: Date = new Date()): string {
+  if (s.license !== "public") return s.license;
+  const v = verdictKey(s.publisher, verdicts);
+  if (v) return v.verdict === MAY_BE_PUBLIC ? s.license : LICENSE_NEEDED;
+  const ts = (s.tables ?? "").split(";").map((x) => x.trim()).filter(Boolean);
+  const known = ts.filter((t) => verdictOf(t) !== "" || licenseNeeded(t, now));
+  const held = known.filter((t) => licenseNeeded(t, now));
+  const unsettled = known.filter((t) => !licenseNeeded(t, now) && verdictOf(t) !== "public");
+  if (known.length === 0 || held.length + unsettled.length < known.length) return s.license;
+  return held.length ? LICENSE_NEEDED : verdictOf(unsettled[0]);
+}
+
+export function publishers(sources: readonly { publisher: string; report: string; license: string; tables: string }[], cat: readonly CatalogueRow[], verdicts: readonly PublisherVerdict[] = []): Publisher[] {
   const last = new Map(cat.map((r) => [r.table_name, r.last_run]));
   const by = new Map<string, { reports: Set<string>; licenses: Set<string>; tables: Set<string> }>();
   for (const s of sources) {
     if (s.report.startsWith("news stories")) continue;
     const e = by.get(s.publisher) ?? { reports: new Set(), licenses: new Set(), tables: new Set() };
     e.reports.add(s.report);
-    if (s.license) e.licenses.add(s.license);
+    if (s.license) e.licenses.add(sourceLicense(s, verdicts));
     for (const t of (s.tables ?? "").split(";").map((x) => x.trim()).filter(Boolean)) e.tables.add(t);
     by.set(s.publisher, e);
   }
@@ -41,10 +70,19 @@ export function noteListed(slug: string): boolean {
 
 export type ToolNotes = { href: string; label: string; methods: string[] };
 
-/** The method notes each tool links, its own first, less the tools and notes not listed. */
+/** Session 12410 (window 3's hostile read M12): an open tool, one a reviewer may open (lib/reviewer.ts reviewerMay, which
+ * applies NEVER) or one open to every visitor (lib/release.ts). */
+export function toolOpen(href: string): boolean {
+  return reviewerMay(href) || isLive(href);
+}
+
+/** The method notes each tool links, its own first, less the tools and notes not listed: only open tools, and only the
+ * notes a reviewer may open (session 12410, M12). */
 export function notesByTool(): ToolNotes[] {
   return (toolMethods as { tools: ToolNotes[] }).tools
     .filter((t) => !NEVER.test(t.href) && !NEVER.test(t.label) && !["/about", "/data"].includes(t.href))
+    .filter((t) => toolOpen(t.href))
     .map((t) => ({ ...t, methods: t.methods.filter(noteListed) }))
+    .map((t) => ({ ...t, methods: t.methods.filter((m) => reviewerMay(`/data/methods/${m}`)) }))
     .filter((t) => t.methods.length > 0);
 }

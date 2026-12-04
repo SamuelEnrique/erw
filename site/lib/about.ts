@@ -7,6 +7,7 @@ import type { CatalogueRow } from "@/lib/data";
 import type { Page } from "@/lib/pages";
 import { NEVER, reviewerMay } from "@/lib/reviewer";
 import { gridPrefix, licenseByGrid, licenseByRow, licenseHeldGrids, licenseNeeded } from "@/lib/license";
+import { verdictOf } from "@/lib/packages";
 
 /** A table the page may count as public: the catalogue's public tables less those held whole as "license needed" (lib/license.ts);
  * a table held only for some grids or rows (cost_of_power_monthly: ISO-NE, MISO, NYISO) shows its other rows, so it counts.
@@ -15,6 +16,7 @@ import { gridPrefix, licenseByGrid, licenseByRow, licenseHeldGrids, licenseNeede
 export const open = (cat: readonly CatalogueRow[], now: Date = new Date()) => {
   const held = new Set(licenseHeldGrids(now));
   return cat.filter((r) => {
+    if (!licenseNeeded(r.table_name, now) && verdictOf(r.table_name) === "unsettled") return false;  // session 12410 (M4): /data's rows say "unsettled"
     if (!licenseNeeded(r.table_name, now) || licenseByRow(r.table_name)) return true;
     if (!licenseByGrid(r.table_name)) return false;
     const grids = (r.iso ?? "").split(";").map((g) => gridPrefix(g.trim())).filter(Boolean);

@@ -14,7 +14,7 @@ import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
 import { Tip } from "@/components/tool/ToolPage";
-import { noteListed, notesByTool, publishers } from "@/lib/datasources";
+import { notesByTool, publishers } from "@/lib/datasources";
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { PACKAGES_CITATION, PACKAGES_HELD, PACKAGES_LEAD, PANELS, oneLineCalls, refusal, shapeOf, verdictOf } from "@/lib/packages";  // sessions 1007, 1008
@@ -34,11 +34,22 @@ function dictionary(md: string): string {
   return a < 0 ? "" : md.slice(a, b < 0 ? undefined : b).replace(/^## /gm, "### ");
 }
 
+/** Session 12410 (window 3's hostile read M4): a table's one status on its row, from the license record: "license needed"
+ * (lib/license.ts), else the packages' verdict for a table that is not public ("unsettled", lib/packages.ts), else the
+ * catalogue's license. The License, Download and In your tools columns all say it. */
+function rowStatus(r: { table_name: string; license: string }): string {
+  if (licenseNeeded(r.table_name)) return LICENSE_NEEDED;
+  if (refusal(r.table_name)) return verdictOf(r.table_name);
+  return r.license;
+}
+
 export default async function Data() {
   const cat = await attempt(catalogue);
-  const pubs = publishers(DOCS.sources, cat.ok ? cat.data : []);
+  // session 12410 (window 3's hostile read M5): each source's license from the license record (lib/datasources.ts sourceLicense)
+  const pubs = publishers(DOCS.sources, cat.ok ? cat.data : [], DOCS.license_verdicts ?? []);
   const byTool = notesByTool();
-  const notes = Object.entries(DOCS.methods).filter(([slug]) => noteListed(slug));  // session 12410 (M1, M2): the held grids' notes too
+  // session 12410 (M9): the list of every method note is gone, for every reader, as window2.md planned: the page is
+  // static (revalidate) and reading the reviewer's cookie here would make it dynamic; the notes by tool stay
   return (
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
@@ -98,16 +109,6 @@ export default async function Data() {
             </div>
           ))}
         </dl>
-        <details className="mt-5 text-sm">
-          <summary className="cursor-pointer">Every method note ({count(notes.length)}), one for each table and tool</summary>
-          <ul className="mt-2 columns-1 gap-8 sm:columns-2 lg:columns-3">
-            {notes.map(([slug, md]) => (
-              <li key={slug} className="break-inside-avoid py-0.5">
-                <Link href={`/data/methods/${slug}`}>{title(md) || slug}</Link>
-              </li>
-            ))}
-          </ul>
-        </details>
       </Section>
 
       {/* session 12410 (window 3's hostile read M3 and S1): one count with About and Start (lib/about.ts open): the tables with
@@ -161,6 +162,8 @@ export default async function Data() {
                     <td className="py-1 pr-3 text-xs">
                       {licenseNeeded(r.table_name) ? (
                         <span title={`${licensePublishers(r.table_name).join("; ")}: the publisher's own page asks for permission; none is recorded yet`}>{LICENSE_NEEDED}</span>
+                      ) : refusal(r.table_name) ? (
+                        <span title="The license record has not settled this table's terms; it is not public until it does">{rowStatus(r)}</span>
                       ) : (
                         r.license
                       )}
@@ -169,21 +172,23 @@ export default async function Data() {
                       {r.tier ? (isModelExtracted(r.tier) ? <strong className="font-semibold">{TIER_LABEL[r.tier]}</strong> : TIER_LABEL[r.tier] ?? r.tier) : ""}
                     </td>
                     <td className="py-1 pr-3 text-xs whitespace-nowrap">
+                      {/* session 12410 (window 3's hostile read M4, M11): a table not public is held, never linked; no row links
+                          Redivis until version 1 is released */}
                       {licenseNeeded(r.table_name) ? (
                         <span className="text-muted">Held: license needed</span>
+                      ) : refusal(r.table_name) ? (
+                        <span className="text-muted">Held: {rowStatus(r)}</span>
                       ) : r.in_live_set === "yes" ? (
                         <a href={`/api/download?table=${r.table_name}`}>Download CSV</a>
                       ) : (
-                        <a href={site.redivis.url} title="On Redivis where version 1's list marks the table in version 1, not yet where it marks it held; version 1 is pending release">
-                          Redivis
-                        </a>
+                        <span className="text-muted" title="Not in the site's live set; Redivis version 1 is pending release">Not yet released</span>
                       )}
                     </td>
                     {/* session 1008: the three one-line calls (lib/packages.ts), or the packages' refusal of a table not public */}
                     <td className="py-1 pr-3 text-xs whitespace-nowrap" data-tool-lines={r.table_name}>
                       {refusal(r.table_name) ? (
                         <details>
-                          <summary className="cursor-pointer text-muted">Not public ({verdictOf(r.table_name)})</summary>
+                          <summary className="cursor-pointer text-muted">Not public ({rowStatus(r)})</summary>
                           <p className="mt-1 w-64 whitespace-normal break-words">{refusal(r.table_name)}</p>
                         </details>
                       ) : (
