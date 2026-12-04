@@ -28,7 +28,8 @@ these parts. The desktop windows wire them into pages on Saturday.
   `@tailwindcss/oxide`.
 - The repository's Python tests that walk `site/components` (37 modules, 505 tests) were run: 3 failures and 9 errors,
   every one of them the same with `components/look` moved away (the `/supply` and `/ask` page tests, and modules that
-  need numpy or requests, which this laptop lacks). None comes from these files.
+  need numpy or requests, which this laptop lacks). None comes from these files. Run again at 12:49 PST on the
+  final parts: the same 3 and 9.
 
 ## The parts
 
@@ -181,6 +182,12 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     no database, so the large-load reads fail as they would with Supabase down): both draw with no error. One
     cardinal bar (2025), one hatched (2026, "2026, to date"), one broken (2021). The check keys `l12_per`, `l12_cost`
     and `gpu_hour` are present in both, as in the page today.
+  - Grey paragraphs still shown (outside a closed Fold, 12 words or more): 18 today, 14 in each look. What goes:
+    the two lines under the inputs (the contract share, the scenario A note), the price years' default line, and the
+    four "i" notes under the cost table (now in "Notes and downloads"). What stays: the large-load counts note, the
+    node basis line, and the scenarios' "Default ..." lines under each assumption (the scenarios are not touched by
+    either patch; they are the next place to fold, for their owner). The source line is drawn twice, under the
+    headline and under the chart, as the hostile read's D8 asks for both.
   - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 353 in
     look A, 326 in look B**. On the whole Your load view: 1,791, 1,596 and 1,573. Most of what remains is the cost
     table.
