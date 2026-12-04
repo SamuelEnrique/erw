@@ -43,11 +43,11 @@ Every color is a token class (`text-accent`, `text-ink`, `text-muted`, `border-r
 file checks these as well as the part's own rules below.
 
 1. **HeadlineFigure** (`HeadlineFigure.tsx`, 8 tests)
-   - Props: `value: string`, `unit: string`, `label: string` (for a screen reader), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key), `source?: ReactNode` (the source line under it).
+   - Props: `value: string`, `unit: string`, `label: string` (one line over the figure), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key), `source?: ReactNode` (the source line under it).
    - The figure in the serif, cardinal, 64 px (44 on a phone); its unit beside it in ink. At most two secondary
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
-     border, no fill. A screen reader hears the label before the figure (screen-reader text, not an aria-label on
-     a paragraph).
+     border, no fill. The label is one line over the figure in the captions grey, as each secondary figure's is, so
+     no figure stands bare; a screen reader hears it first.
 2. **YearBars** (`YearBars.tsx`, client, 12 tests)
    - Props: `id`, `bars: { year: string; value: number | null; months?: number; partial?: boolean }[]`, `unit`, `label`, `title?`, `highlight?` (a year), `note?` (60 characters at most), `source?`, `fmt?`, `breaks?` (default true), `partialWords?` (default "2026, to date").
    - Every bar ink; exactly one cardinal, the last full year with a figure unless `highlight` names another full one.
@@ -215,8 +215,9 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     node basis line, and the scenarios' "Default ..." lines under each assumption (the scenarios are not touched by
     either patch; they are the next place to fold, for their owner). The source line is drawn twice, under the
     headline and under the chart, as the hostile read's D8 asks for both.
-  - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 353 in
-    look A, 326 in look B**. On the whole Your load view: 1,791, 1,596 and 1,575. Most of what remains is the cost
+  - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 362 in
+    look A, 335 in look B** (the figure's label, now shown, is 9 of them). On the whole Your load view: 1,791, 1,605
+    and 1,584. Most of what remains is the cost
     table.
 - **Static previews to open on the desktop:** `look-preview/today.html`, `look-preview/look-a.html` and
   `look-preview/look-b.html`, in this folder. Each is the Your load view as the server draws it first, on the files in
@@ -249,7 +250,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
 them, so the faults are not wired back in:
 
 - **D1** (the headline never says wholesale energy only; seventh of the hostile read's ten worst): the sentence now ends "wholesale energy only, before
-  delivery and fees", in both looks, and the figure's screen-reader label begins "Wholesale energy only".
+  delivery and fees", in both looks, and the label shown over the figure reads "Wholesale energy only, last twelve months, LZ_NORTH in ERCOT".
 - **D8** (no source beside the headline figures or the chart): a source line under each, naming the case's price
   table.
 - **D15** ("one month in ten of the 36", where it is 4 of 36): the bad month's label is "A bad month, August 2026"
