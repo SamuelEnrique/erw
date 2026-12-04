@@ -59,6 +59,10 @@ test("a screen reader hears the figure whole; without secondaries or sentence no
   assert.ok(!html.includes("<dl") && !html.includes("data-headline-sentence"));
 });
 
+test("the figure carries the page's check key when given", () => {
+  assert.match(draw({ stat: "l12_per" }), /<span data-headline-value="1" data-stat="l12_per" class="[^"]*">47.80<\/span>/);
+});
+
 test("no dash in the markup or the file, no hex color", () => {
   noDashes(draw(), "markup");
   noDashes(SRC, "HeadlineFigure.tsx");

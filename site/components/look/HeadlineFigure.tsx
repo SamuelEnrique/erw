@@ -25,17 +25,19 @@ export type HeadlineFigureProps = {
   secondary?: SecondaryFigure[];
   /** one sentence under the figures */
   sentence?: ReactNode;
+  /** the page's check key for the figure (data-stat), which scripts/check-values.mjs reads */
+  stat?: string;
 };
 
 export const MAX_SECONDARY = 2;
 
-export function HeadlineFigure({ value, unit, label, secondary = [], sentence }: HeadlineFigureProps) {
+export function HeadlineFigure({ value, unit, label, secondary = [], sentence, stat }: HeadlineFigureProps) {
   const two = secondary.slice(0, MAX_SECONDARY);
   return (
     <div data-look="headline-figure">
       <div className="flex flex-wrap items-end gap-x-12 gap-y-4">
         <p className="m-0" aria-label={`${label}: ${value} ${unit}`}>
-          <span data-headline-value="1" className="font-serif text-[44px] font-semibold leading-none text-accent sm:text-[64px]">{value}</span>
+          <span data-headline-value="1" data-stat={stat} className="font-serif text-[44px] font-semibold leading-none text-accent sm:text-[64px]">{value}</span>
           <span data-headline-unit="1" className="ml-2 font-serif text-[20px] font-semibold text-ink sm:text-[24px]">{unit}</span>
         </p>
         {two.length ? (
