@@ -9,6 +9,7 @@ Chain file: queue/done/805-night-4-december-window2-thesis-ask-about.md. One lin
 
 ## Steps
 
+- Rows 15 to 17 landed (9e0b15a37, 16:44 UTC); Part D re-check on a local build of main: every page as on the branch, read as a reviewer. 12407
 - Rows 15 to 17 gated by window 1 at 13:47 UTC on 05fb22a17: every check passed; landing at 16:15 UTC. 12407
 - Parts A to C requested (13:05 UTC): rows 15 to 17 of landing_request_window2.md, one head b20ddcf59 (Thesis; Ask; About, Data and Terms); review page docs/reviews/scv-2026-12-04/window2.md. Part D: the 4th and 5th reports (nuclear life extension, gas turbines) on the showcase. Spend USD 14.49. queue/next/806-resume-chain-805.md removed. 12407
 - Parts B and C on the branch (11:40 UTC): Ask's eight starters vetted (14 tried, each five times) and twenty hard cases; About rewritten, Data one index, Terms summarized, /data/methods; the third showcase report (solar monitoring); migration 042 for the page's day of Thesis runs (Samuel's to apply). Spend USD 13.87 of 20. The local build b3 waits on the build lock. 12406

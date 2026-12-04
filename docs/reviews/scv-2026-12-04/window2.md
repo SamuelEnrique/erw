@@ -1,7 +1,7 @@
 # Window 2 (chain 805), 4 December 2026: Thesis Builder, Ask, About, Data and Terms
 
-For Samuel. Kept current through the night. Branch: `wip/c805-thesis` at `b20ddcf59`, gated at 13:47 UTC (rows 15 to 17
-of `docs/state/landing_request_window2.md`, every check passed; it lands at 16:15 UTC). Every page below is still
+For Samuel. Kept current through the night. Branch: `wip/c805-thesis` at `b20ddcf59`, landed at 16:44 UTC as `9e0b15a37` (rows 15 to 17
+of `docs/state/landing_request_window2.md`). Every page below is still
 `review`; nothing here is live.
 
 ## Spend
@@ -199,6 +199,12 @@ No page is wider than its screen at 390 px. Wide tables scroll inside their boxe
   menu, with those pages marked "in review", until the browser learns it is a reviewer's (window 1's design).
 - `/data` keeps its download links for the battery and storage tables. `/terms` keeps its method links for them. Both
   list data, not tools. See question 6.
+
+## After the landing
+
+Rows 15 to 17 landed at 16:44 UTC (`9e0b15a37`), 0 snapshot differences. A local build of main, read with a reviewer's
+link, gave the same pages as the branch: the words above, five Thesis cards, no battery, storage, game or seller name
+in a menu. A visitor without the link sees each page as in review.
 
 ## Questions (yes or no, each with a default)
 
