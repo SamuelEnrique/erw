@@ -46,8 +46,8 @@ const req = (a, jar = {}) => ({
 const asReviewer = (label = "reviewer-1") => ({ [rv.REVIEWER_COOKIE]: DIGESTS[label] });
 
 const LISTED = ["/start", "/grid", "/grid/caiso/alerts", "/cost-of-power", "/ask", "/ask/ercot", "/research", "/research/2026-w48", "/thesis",
-  "/about", "/data", "/data/methods", "/terms", "/privacy"];
-const UNLISTED = ["/", "/board", "/cost-of-power/battery", "/cost-of-power/seller", "/storage", "/data/methods/cost_of_power", "/map"];
+  "/about", "/data", "/data/methods/cost_of_power", "/data/methods/grid_network", "/terms", "/privacy"];
+const UNLISTED = ["/", "/board", "/cost-of-power/battery", "/cost-of-power/seller", "/storage", "/data/methods/battery_stack", "/data/methods/storage", "/map"];
 const FORBIDDEN = ["/cost-of-power/battery", "/cost-of-power/seller", "/battery", "/battery/customer", "/storage", "/storage/buildout", "/shoulder",
   "/play", "/play/battery", "/play/ev", "/demos/battery", "/cost-of-power/battery/awards", "/research/card/battery_revenue", "/grid/pjm", "/grid/miso",
   "/ask/../cost-of-power/battery", "/grid/%62attery"];

@@ -13,6 +13,12 @@ export function GateRestore() {
   const internal = useInternal();
   const reviewer = useReviewer() && !internal;
   const path = usePathname();
+  // session 12206 (chain 800): a reviewer's page carries data-reviewer on <html>, so app/globals.css hides the held grids'
+  // choices (the Grid tool's picker, the Datacenters page's grid list): PJM stays internal, and MISO, NYISO and ISO-NE too
+  useEffect(() => {
+    if (reviewer) document.documentElement.dataset.reviewer = "1";
+    else delete document.documentElement.dataset.reviewer;
+  }, [reviewer]);
   useEffect(() => {
     if (!internal && !reviewer) return;
     document.querySelectorAll<HTMLElement>("span[data-gate-href]").forEach((s) => {
