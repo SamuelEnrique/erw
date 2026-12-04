@@ -172,7 +172,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   The patches are stored with plain line endings. On Windows with `core.autocrlf` true, `git apply` reports
   trailing whitespace on the new files' lines (the checkout's carriage returns) and applies them all the same.
 - Both change `site/app/cost-of-power/page.tsx` and add one client file: `LoadPanel.tsx` (A) or `LoadSentence.tsx`
-  (B). `LoadForm.tsx`, `LoadHeadline.tsx` and `LoadCharts.tsx` stay on disk, undrawn, so one revert restores the page.
+  (B). Both also change one line or two in `tests/test_session195.py`, `test_session236.py` and `test_session317.py`,
+  which pin the old parts (see the checks below). `LoadForm.tsx`, `LoadHeadline.tsx` and `LoadCharts.tsx` stay on disk, undrawn, so one revert restores the page.
 - What both do:
   - The views (`ViewNav`): ViewTabs, in place of three boxed links with a cardinal fill.
   - The summary sentence and the three boxed headline numbers: HeadlineFigure. Market energy over the last twelve
@@ -233,10 +234,12 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     holds in both looks.
   - `test_session236` line 60: looks for the old legend's token strings in the page (`color: "var(--color-muted)"`).
   - `test_session317` line 91: counts one `<YearCost` in the page.
-  Each pins a part the patch removes on purpose, so the window that applies a patch updates those three lines in
-  the same commit: one `<HeadlineFigure ` in place of `<LoadHeadline `, one `<YearBars` in place of `<YearCost`, and
+  Each pins a part the patch removes on purpose. **Both patches now carry the three updates** (the last three files
+  of each patch), so a page and its tests land together: one `<HeadlineFigure ` in place of `<LoadHeadline `, one `<YearBars` in place of `<YearCost`, and
   the token strings of the view switch and the legend, which the patch removes, out of line 59. A module that fails here at setup could hide a
   fourth: the gate's own run, with every package, is the one to trust.
+  With the updates, the three pass with either look (the whole of `ScenarioASetsTheHeadline` too), and fail on
+  today's page, so they test the new parts and not nothing.
 - Not checked: how either looks on a screen (the previews are made, not seen); `scripts/check-values.mjs` on a served build; the suite. A desktop window
   runs those before a landing.
 

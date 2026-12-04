@@ -263,3 +263,48 @@ index e427f50..629f602 100644
                </ToolSection>
                </div>
  
+diff --git a/tests/test_session195.py b/tests/test_session195.py
+index 6089f9c01..258451c27 100644
+--- a/tests/test_session195.py
++++ b/tests/test_session195.py
+@@ -163,7 +163,9 @@ class ScenarioASetsTheHeadline(unittest.TestCase):
+             self.assertEqual(battery.count(words), 1, words)
+         for words in ("<SellerDecisions ", "<CoverHeadline ", "<SellerScenarios ", "<SellerSensitivity "):   # session 212: the months and "Debt coverage" are the CSV
+             self.assertEqual(seller.count(words), 1, words)
+-        for words in ("<LoadDecisions ", "<LoadHeadline "):
++        # chain 820 (the look parts): the headline is HeadlineFigure, the load as "Your load" describes it; scenario A's
++        # figures stay in its own section, and the power per GPU-hour still follows A's power per GPU (GpuHourOfA)
++        for words in ("<LoadDecisions ", "<HeadlineFigure "):
+             self.assertEqual(dc.count(words), 1, words)
+         self.assertEqual(dc.count("<GpuHourOfA "), 2)                                      # the summary sentence and "What will it cost"
+ 
+diff --git a/tests/test_session236.py b/tests/test_session236.py
+index 7dfc25d9e..72684d329 100644
+--- a/tests/test_session236.py
++++ b/tests/test_session236.py
+@@ -56,8 +56,10 @@ class TheBrand(unittest.TestCase):
+             self.assertNotRegex(text, r"rgba?\(|hsl\(", "/".join(name))
+             self.assertNotRegex(text, r"fontFamily|font-family", "/".join(name))
+         page = src(*PAGE)
+-        for token in ('color: "var(--color-muted)"', 'color: "var(--color-accent)"', 'color: "var(--color-ink)"', '"var(--color-surface)"'):
+-            self.assertIn(token, page)                                                         # the legend and the view switch name tokens
++        # chain 820: the legend is gone and the view switch is the look parts' ViewTabs, which name the tokens by class
++        # (text-ink, text-muted, border-accent); the page writes no color of its own
++        self.assertIn('from "@/components/look"', page)
++        self.assertNotRegex(page, r'color: "(?!var\(--color-)')
+ 
+     def test_the_chart_reads_the_tokens_at_its_own_box(self):
+         chart = src("site", "app", "cost-of-power", "LoadCharts.tsx")
+diff --git a/tests/test_session317.py b/tests/test_session317.py
+index 6f668fae9..ea58ac14a 100644
+--- a/tests/test_session317.py
++++ b/tests/test_session317.py
+@@ -88,7 +88,7 @@ class ThePagesDrawThroughIt(unittest.TestCase):
+         gv = src("site", "app", "cost-of-power", "GridsView.tsx")
+         for name in ("<RankBars", "<HeatGrid", "<CostCarbon"):
+             self.assertEqual(gv.count(name), 1, name)
+-        self.assertEqual(src("site", "app", "cost-of-power", "page.tsx").count("<YearCost"), 1)
++        self.assertEqual(src("site", "app", "cost-of-power", "page.tsx").count("<YearBars"), 1)   # chain 820: the year chart is the look parts' YearBars
+ 
+     def test_the_canvas_library_stays_for_what_is_not_moved_yet(self):
+         # the maps still draw on it; the finding cards moved in session 318; the library itself is untouched
