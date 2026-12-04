@@ -5,54 +5,63 @@
   model API called.
 - Each figure recomputed from its warehouse table (CSV on the data machine, or the live set read only).
 - Each fault found by one agent and kept only if a second agent could not refute it.
-- Owners: window 1 is chain 800 (Grid, Datacenters, `/start`); window 2 is chains 805 and 810 (Thesis, Ask, About,
+- Owners: window 1 is chain 800 (Grid, Datacenters, `/start`, the reviewer link and its gate, `/privacy`'s
+  drafts, every warehouse table); window 2 is chains 805 and 810 (Thesis, Ask, About, Data and methods, Terms,
   Research).
 - Each confirmed fault is also a row in its owner's file: window 1 in `docs/state/landing_request_window1.md`,
   window 2 in `docs/state/landing_request_window2.md` (section "Faults to mend from the hostile read").
 
 ## The ten worst
 
-- Totals: 87 confirmed faults (Thesis 16, Ask 15, Research 10, About and Start 16, Datacenters 15, Grid 15).
-  Window 1 has 41 rows in its file (with two warehouse rows from Ask and the menu row); window 2 has 52.
-- Of about 600 figures recomputed, almost all match. The faults are words that claim more than the figure,
-  sources a VC will not accept, and batteries still on reviewer pages.
+- Totals: 111 confirmed faults. Thesis 16, Ask 15, Research 10, About and Start 16, Datacenters 15, Grid 15;
+  beyond the six: Terms, Privacy and entry 12, Data and methods 12. Window 1 has 53 rows in its file, window 2
+  has 68 (a fault owned by both is a row in each).
+- Of about 600 figures recomputed, almost all match their tables. The faults are words that claim more than the
+  figure, sources a VC will not accept, held figures and batteries still reachable, and an unsaid record.
 
-1. **G1, Grid (window 1): a "Batteries" section on the Mix tab** of ERCOT, CAISO and SPP, shown to a reviewer
+1. **M1 and M2, Data and methods (window 1's `NEVER`, window 2's list): held PJM, NYISO and ISO-NE figures open
+   to a reviewer.** `/data/methods/pjm_rpm_capacity_prices` shows the row "2026/27, 329.17"; `nyiso_dam_zone_prices`
+   the row "N.Y.C., 45.21, 17.1, 119.6"; 21 held-grid notes in all, linked from `/data`'s list; and "NYISO ... July
+   2026: USD 77.45 per MWh" in `datacenter_pays_algorithm`. Breaks the rule "no held figure on any page a reviewer
+   reaches". Fix: block the four grids under `/data/methods`; drop them from the list.
+2. **G1, Grid (window 1): a "Batteries" section on the Mix tab** of ERCOT, CAISO and SPP, shown to a reviewer
    ("Battery units in SPP's footprint", CAISO's "Batteries at the evening peak"). Battery prose too (G2, G3, G5).
    Breaks Samuel's ruling, said twice. Fix: hide when `useReviewer`, as `Network.tsx` does.
-2. **R1, Research (window 2): four battery cards on `/research` today** ("BATTERIES ATE THEIR OWN LUNCH? FIVE
+3. **R1, Research (window 2): four battery cards on `/research` today** ("BATTERIES ATE THEIR OWN LUNCH? FIVE
    GRIDS") and battery tables in its picker. Row 19 hides them, but has not landed, and hides them only in the
    browser. Fix: land row 19 at `867cef54b`; filter on the server.
-3. **T1, Thesis R3 (window 2): "a 150 USD million Series C for SolarEdge in 2025".** SolarEdge is public
+4. **T1, Thesis R3 (window 2): "a 150 USD million Series C for SolarEdge in 2025".** SolarEdge is public
    (the same report lists it as SEDG). One such line makes a VC distrust every report. Fix: drop the row, or take
    R3 off the showcase.
-4. **T2, Thesis R1 (window 2): 2016 forecasts drawn as data.** EIA-411 rows 2017 to 2027 are projections; the text
+5. **T2, Thesis R1 (window 2): 2016 forecasts drawn as data.** EIA-411 rows 2017 to 2027 are projections; the text
    says the series "rises to 822,751 MW in 2027" and the hover calls them "the latest values". Fix: drop or dash
    `x_projected` rows.
-5. **D1, Datacenters (window 1): "What a datacenter pays ... USD 29.85 million in all".** It is wholesale energy
+6. **P1 and P2, Privacy (window 1 drafts, Samuel's yes): a reviewer cookie and a per-link record `/privacy` denies.**
+   "Two cookies exist ... not used to count or follow anyone"; but `/r/<token>` sets `erw_reviewer` until 20
+   December, and each visit is stored as "reviewer-N: <tool>", the daily totals kept 730 days. An investor who
+   reads the policy and then the source code finds the site recording him by link. Fix: chain 800's draft line,
+   with the two years, before the switch goes on.
+7. **D1, Datacenters (window 1): "What a datacenter pays ... USD 29.85 million in all".** It is wholesale energy
    only; the page's own delivery line adds 8.81 per MWh and TXU's industrial revenue is 73.57. Fix: "wholesale
    energy only, before delivery and fees" in the sentence. D2 ("Checked against: 8 published figures", 5 of which
    do not agree or are not figures) makes it worse.
-6. **S1 and S2, Start and About (both windows): two counts for one warehouse,** 114 tables on `/start` and `/data`,
-   107 on `/about`; and `/about` calls 25 "license needed" tables public ("A table is public only when every one
-   of its sources allows republication"). The warehouse itself has 601 public tables. Fix: one shared count, held
-   tables out.
-7. **T3 and T4, Thesis R2 (window 2): a market size from a report mill and a PitchBook source.** "valued at 148
+8. **S1, S2 and M3, Start, About and Data (both windows): two counts for one warehouse,** 114 tables on `/start`
+   and `/data`, 107 on `/about`; and both call "license needed" tables public (`/about`: 25 of 107; `/data`: 32
+   of 114, with 4 unsettled). The warehouse itself has 601 public tables. Fix: one shared count, held tables out.
+9. **T3 and T4, Thesis R2 (window 2): a market size from a report mill and a PitchBook source.** "valued at 148
    million USD in 2025 ... 1.02 billion USD by 2034" (marketintelo.com); "66 million USD USD" cited to
    pitchbook.com, which the project's own fetcher refuses. Fix: blocked domains in the search; re-run or drop R2.
-8. **A2 and D3, Ask and Datacenters (both windows): the battery page named in prose a reviewer can open,**
-   `/data/methods/ask` ("the battery page `battery_stack_monthly`", a 329-line session log) and the Decisions fold
-   ("One page in the battery page's layout"). Fix: close the note to reviewers; delete the clauses.
-9. **D4 and R1-menu (window 1): "Home battery game", "The EV game", "What a battery earns" in the HTML every
-   reviewer is sent;** the reviewer's menu is swapped in only once scripts run. A reviewer who views the source,
-   or whose browser is slow, sees them. Fix: decide reviewer status on the server.
-10. **A1 and A3, Ask (window 2, with window 1's table): two prices for one hub and week** (Central 27.11 against
-    UTC 26.83 for "the last 7 days"), and a "complete month" starter answered from a November that is partial for
-    every grid (691 of 721 hours, because `cost_of_power.py` keeps only hours with EIA demand). Fix: local days in
-    the prompt; rebuild `cost_of_power_monthly` from every price hour.
+10. **Battery and seller tools named where a reviewer can reach them (both windows):** the method notes (A2
+    `/data/methods/ask`, M6 `packages`, `datacenter_cost`, `ask_ercot`, M7 the seller's whole method, M10 its
+    downloads open to anyone), the Decisions fold (D3), the HTML before scripts run (D4, R1-menu: "Home battery
+    game", "The EV game") and the in-review page's headings (P6: "What a battery earns"). Fix: decide reviewer
+    status on the server; block `generator` and `cost_of_power` notes; gate `site/public/seller/`; one generic
+    in-review heading.
 
-Close behind: T8 (a reviewer's own Thesis run has no warehouse table, unsaid); D7 and G11 (session numbers, file
-paths and "the data machine" in hovers and Decisions blocks); G8 ("Live now" over a 38-hour-old hour).
+Close behind: A1 and A3 (two Ask prices for one hub and week; a "complete month" that is partial for every grid);
+T8 (a reviewer's own Thesis run has no warehouse table, unsaid); P3 (`/terms` labels MISO, NYISO, ISO-NE rows
+"public"); M8, D7 and G11 (session numbers, file paths and "the data machine" in method notes, hovers and
+Decisions blocks); G8 ("Live now" over a 38-hour-old hour).
 
 ## 1. Thesis Builder: the five showcase reports
 
@@ -277,7 +286,7 @@ paths and "the data machine" in hovers and Decisions blocks); G8 ("Live now" ove
 
 | # | Page | The exact words | What is wrong | The fix | Owner |
 |---|---|---|---|---|---|
-| M1 | `/data/methods/pjm_rpm_capacity_prices`, `nyiso_dam_zone_prices`, `isone_rtm_zone_prices` and 18 more held-grid notes, all linked from `/data`'s list | "\| 2026/27 \| 329.17 \|"; "\| N.Y.C. \| 45.21 \| 17.1 \| 119.6 \|" | Held PJM, NYISO and ISO-NE figures open to a reviewer (PJM "needs a paid license"; NYISO, ISO-NE, MISO "needs written permission") | Add the four grids' names to `NEVER` under `/data/methods` and to the list's filter | window 1 (`NEVER`), window 2 (the list) |
+| M1 | `/data/methods/pjm_rpm_capacity_prices`, `nyiso_dam_zone_prices`, `isone_rtm_zone_prices` and 18 more held-grid notes, all linked from `/data`'s list | the row "2026/27, 329.17"; the row "N.Y.C., 45.21, 17.1, 119.6" | Held PJM, NYISO and ISO-NE figures open to a reviewer (PJM "needs a paid license"; NYISO, ISO-NE, MISO "needs written permission") | Add the four grids' names to `NEVER` under `/data/methods` and to the list's filter | window 1 (`NEVER`), window 2 (the list) |
 | M2 | `/data/methods/datacenter_pays_algorithm` (under Cost of power), `events` | "NYISO, the New York City zone, day-ahead, July 2026: USD 77.45 per MWh" (line 550); NYISO, MISO, ISO-NE prices in `events.md` 129, 138 | Held prices inside open notes | Cut the held lines, or shut the notes to reviewers | window 2 (words), window 1 (`NEVER`) |
 | M3 | `/data`, lead and box | "Every public table"; "114 public tables" | By the license record 78 are public, 32 need a license, 4 are unsettled (the 32 rows do say "Held") | "114 tables: 78 public, 36 held or unsettled" | window 2 |
 | M4 | `/data`, four large-load rows | "public" (License column) and "Not public (unsettled)" (tools column) | One row says both, and links to Redivis though release v1 leaves them out | One status from the license record; no Redivis link | window 2 |

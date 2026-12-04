@@ -58,7 +58,7 @@ marks the row with the commit.
 | P7 | in-review page | heading echoes any path, a token too | Made-up text as a heading on the domain | As P6 | to mend |
 | P9 | `/privacy`, Other parties | the list | Resend, GitHub, Anthropic for Thesis missing | Draft for Samuel | for Samuel |
 | P10 | `/start` | (missing) | End date and Ask cap told nowhere | One line with the end date and caps | to mend |
-| M1 | `reviewer.ts` `NEVER` | `/data/methods/pjm_rpm_capacity_prices` "\| 2026/27 \| 329.17 \|", nyiso, isone, miso notes | Held figures open to a reviewer: `NEVER`'s held-grid branch matches only `/grid/` | Block pjm, miso, nyiso, isone under `/data/methods` | to mend |
+| M1 | `reviewer.ts` `NEVER` | `/data/methods/pjm_rpm_capacity_prices` the row "2026/27, 329.17", nyiso, isone, miso notes | Held figures open to a reviewer: `NEVER`'s held-grid branch matches only `/grid/` | Block pjm, miso, nyiso, isone under `/data/methods` | to mend |
 | M2 | `reviewer.ts` `NEVER` | `datacenter_pays_algorithm` "USD 77.45" (NYISO), `events` | Held prices in open notes | Block, unless window 2 cuts the lines first | to mend |
 | M6 | `reviewer.ts` `NEVER` | `packages` `/cost-of-power/battery`; `datacenter_cost`; `ask_ercot` seller link | Battery and seller tools named on open notes | Block the notes or agree cuts with window 2 | to mend |
 | M7 | `reviewer.ts` `NEVER` | `generator_earns_algorithm`, `cost_of_power` | Seller method open | Add `generator` and `cost_of_power` | to mend |
