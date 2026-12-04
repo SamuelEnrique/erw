@@ -104,6 +104,7 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 | Step | State | Session |
 |---|---|---|
 | Seven more findings for 18 to 24 December, by the same rules | done 19:39 UTC: `build_more.py` on the data machine's own tables (copied read-only by `runs/c810w2/cache_tables.py`), 207 of 207 figures two ways, `wip/c810-research` at `30a676bf6`; stills and `research-queue.md` (21 findings); row 22 requested 19:48 | 12602 |
+| The fourteen read again from the data machine's tables (`runs/c810w2/recheck14.py`, the builder unchanged) | done 19:51 UTC: three moved (generation mix, the ten states' gas shares, commercial sales), taken into findings.json, stills redrawn, noted in `research-queue.md`; `wip/c810-research` at `f08265748`, row 22 moved to it 19:53 | 12602 |
 | The stairs chart for a falling series | done: the base label above the first step (`charts-a.tsx`); the fourteen's stairs chart, which rises, unchanged | 12602 |
 | Chain 805's brand fixes (W1 to W4, W6) built and read | done 19:40: built (exit 0), read as a reviewer at 1280 and 390 px, no 11 or 18 px left; row 21 requested 19:48 | 12602 |
 | Research seen again after each landing | waits for rows 19, 20 and 22 | |

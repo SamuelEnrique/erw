@@ -8,6 +8,7 @@ Energy Research Warehouse (ERW). Kept current through the night; the newest stat
 - **Research and the new mark are in window 1's gate together** (rows 19 and 20 of `docs/state/landing_request_window2.md`), results about 19:36 UTC.
 - **A reviewer sees no daily finding until you say yes.** Your yes or no for each of the 21: `docs/reviews/scv-2026-12-04/research-queue.md`.
 - **Seven more findings for 18 to 24 December** (part D), read from this machine's own warehouse tables, each figure two ways (207 of 207 agree); row 22 asks for their landing, still `approved: false`.
+- **The fourteen read again from this machine's tables** (19:51 UTC; Redivis's draft was behind): three moved and are noted in the review document. Gas made 40.9 percent of US power in 2025 (not 40.8); Virginia's commercial sales were 87 TWh of 1,503 (not 84 of 1,493); the ten states' gas shares moved by at most 1.0 point.
 
 ## 1. Research (`/research`)
 
