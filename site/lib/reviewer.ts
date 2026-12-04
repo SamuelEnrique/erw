@@ -44,8 +44,10 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
 ];
 
 /** Never open to a reviewer, whatever the list says: batteries, storage, the games, the seller's tab, the demos, and the
- * grids whose figures are held (PJM stays internal). */
-export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)/i;
+ * grids whose figures are held (PJM stays internal). Session 12410 (chain 805, window 3's hostile read A2): the two
+ * build records of Ask, /data/methods/ask and /data/methods/ask_ercot, which name the battery page; /ask links the short
+ * note /data/methods/ask_answers. */
+export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?$/i;
 
 /** Session 12205 (chain 800, part E): the same grids named in the address's query (the Grid tool's and the Datacenters
  * page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */

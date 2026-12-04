@@ -224,6 +224,19 @@ class AskPage(unittest.TestCase):
         for words in ("What did power cost", "latest complete month", "curtail last month"):
             self.assertNotIn(words, st)
 
+    def test_ask_links_a_short_note_and_the_build_records_are_closed_to_a_reviewer(self):
+        """Session 12410, hostile read A2: /ask links docs/methods/ask_answers.md, which names no battery; the two build
+        records of Ask are in NEVER, the short note is not."""
+        self.assertIn('<Link href="/data/methods/ask_answers">Method note</Link>', src("site", "app", "ask", "page.tsx"))
+        note = src("docs", "methods", "ask_answers.md")
+        self.assertNotRegex(note.lower(), r"batter|storage|/board")
+        self.assertNotIn(chr(0x2014), note)
+        never = re.compile(re.search(r"export const NEVER = /(.*)/i;", src("site", "lib", "reviewer.ts")).group(1), re.I)
+        for p in ("/data/methods/ask", "/data/methods/ask_ercot"):
+            self.assertIsNotNone(never.search(p), p)
+        for p in ("/data/methods/ask_answers", "/ask", "/data/methods/ask_limits"):
+            self.assertIsNone(never.search(p), p)
+
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")
         self.assertIn(".filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))", about)

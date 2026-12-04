@@ -43,7 +43,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
             </p>
           ) : null}
           <p className="mt-3 text-sm">
-            <Link href="/data/methods/ask">Method note</Link>
+            <Link href="/data/methods/ask_answers">Method note</Link>
             {g ? <>{" | "}<Link href="/ask">Ask about the whole warehouse</Link></> : null}
           </p>
         </header>

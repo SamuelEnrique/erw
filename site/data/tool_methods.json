@@ -226,7 +226,7 @@
    "href": "/ask",
    "label": "Ask",
    "methods": [
-    "ask",
+    "ask_answers",
     "ask_ercot"
    ]
   },
@@ -283,9 +283,7 @@
    "href": "/about",
    "label": "About",
    "methods": [
-    "periodicals",
-    "automated_analysis_scanner",
-    "ask"
+    "periodicals"
    ]
   }
  ]
