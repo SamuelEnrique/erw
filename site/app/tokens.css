@@ -1356,3 +1356,7 @@ body:has(.brand-a) > footer :focus-visible {
    rule lines under Utility) show when the row is hovered or holds the focus, so each is still reached as before. */
 [data-allgrids] tbody tr:not(:hover):not(:focus-within) :is(td[data-cell="connect"], td[data-cell="headroom"], td[data-cell="carbon"]) > span > :not(:first-child),
 [data-allgrids] tbody tr:not(:hover):not(:focus-within) td[data-cell="utility"] > span > :nth-child(n+3) { display: none; }
+/* chain 830: the grid and the region on one line, and the utility's name beside its figure, so a row is one line */
+[data-allgrids] tbody td:first-child { white-space: nowrap; }
+[data-allgrids] tbody td:first-child > .text-xs { display: inline; margin-right: 0.25rem; }
+[data-allgrids] tbody td[data-cell="utility"] [data-util-name] { display: inline-block; vertical-align: bottom; margin-right: 0.5rem; }
