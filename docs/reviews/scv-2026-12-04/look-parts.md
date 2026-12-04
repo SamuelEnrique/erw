@@ -429,6 +429,9 @@ Each is one constant or one line to change.
   the part does not know which grids are held, so it names none itself.
 - Look B shows a region by its name where the index holds one.
 - The previews write a long dash in the data as a colon.
+- Where a brand rule outranks a class: markup new in a part or a patch carries `!` so that it draws as designed (the
+  parts, the /start list's door titles); markup carried over from today is left to draw as it does today (the Thesis
+  report links, the internal "Runs" heading).
 
 ## For Samuel's ruling (defaults hold if you say nothing)
 
