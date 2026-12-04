@@ -1,0 +1,23 @@
+{
+  "extends": "../../../erw-c810-research/site/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "incremental": false,
+    "plugins": [],
+    "baseUrl": "../../../erw-c810-research/site",
+    "paths": { "@/*": ["./*"], "*": ["../../erw/site/node_modules/@types/*", "../../erw/site/node_modules/*"] },
+    "typeRoots": ["../../site/node_modules/@types"],
+    "types": ["node", "react", "react-dom"]
+  },
+  "include": [
+    "../../../erw-c810-research/site/app/research/page.tsx",
+    "../../../erw-c810-research/site/app/internal/research/queue/route.ts",
+    "../../../erw-c810-research/site/components/research/**/*.ts",
+    "../../../erw-c810-research/site/components/research/**/*.tsx",
+    "../../../erw-c810-research/site/lib/daily.ts",
+    "../../../erw-c810-research/site/lib/dailyrules.ts",
+    "../../../erw-c810-research/site/next-env.d.ts",
+    "../../../erw-c810-research/site/**/*.d.ts"
+  ],
+  "exclude": ["../../../erw-c810-research/site/node_modules"]
+}
