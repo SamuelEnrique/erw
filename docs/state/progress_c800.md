@@ -34,6 +34,7 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 ## Part A, gate 1 (continued)
 
 - Gate 1 at `421246fdc` failed its suite at 09:45 UTC (12277 tests, 2 failures): test 6111 (deal_counterparties holds 532 companies on this machine, the keys said 527; forecast_tool_parameters gained three technologies) and `test_ready_data_impossible` (row 213's test expected no live page; the four demo pages are live since session 11808). Mended in `wip/c800-g1` (keys recomputed, cp01's withheld line moved, the test names the four pages); 34 tests pass. Gate 1b at `5ca5f5497` in its gate since 09:47 UTC (port 3851).
+- Gate 1b: suite passed (12277 tests, 10:07 UTC), build, check-values passed (floors met with "license needed"); check-routes failed at 10:15 UTC on one line: the menu no longer names the Digest, Roundup and Email (row 217 takes the header's three buttons out while the newsletters are paused). check-routes mended (`7456bc621`: the paused aside group is not asked for); 504 tests pass. Gate 1c at `864f39ba7` since 10:17 UTC (port 3852). On gate 1b's server, the words before part D (1280 px): `/cost-of-power` 4,227 words, All grids 6,947, the Network view 1,511, the Mix view 3,245; at 390 px 4,221 and 1,504 (`runs/c800/words_before/`, screenshots there).
 
 ## Part C: the Grid tool
 
