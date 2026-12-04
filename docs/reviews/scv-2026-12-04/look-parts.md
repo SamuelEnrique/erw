@@ -10,8 +10,9 @@ these parts. The desktop windows wire them into pages on Saturday.
 - **Seen since, elsewhere:** window 3 (chain 830) built Samuel's look B, inputs left, on `wip/c830-lookb` with these
   parts and took pictures at 1280 and 390 px before and after (`lookb/README.md`, on main at 13:14 PST). Its wiring
   is its own; this folder's `datacenters-look-a-inputs-left.patch` is the same layout, not the same lines.
-  Its pictures showed four faults in the parts, fixed here from 13:22 PST (CostTable's first column and its "not
-  held"; ViewTabs' colors, underline and button edge): a branch built on the parts before then merges
+  Its pictures showed two faults in the parts (CostTable's first column narrow and not bold; every ViewTabs tab
+  cardinal), and the search of the brand's stylesheet they started found three more (CostTable's "not held" in
+  mono; ViewTabs' underline and button edge), all fixed here from 13:22 PST: a branch built on the parts before then merges
   `wip/c820-look` again to take them, and its pictures are of the parts before the fixes.
 - **Branch:** `wip/c820-look`, merged with origin/main at 12:33, 12:44, 12:57 and 13:19 PST. Nothing landed. This file is meant for main and
   reaches it when the branch lands.
