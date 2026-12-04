@@ -12,7 +12,47 @@
 
 ## The ten worst
 
-(filled in as the items finish)
+- Totals: 87 confirmed faults (Thesis 16, Ask 15, Research 10, About and Start 16, Datacenters 15, Grid 15).
+  Window 1 has 41 rows in its file (with two warehouse rows from Ask and the menu row); window 2 has 52.
+- Of about 600 figures recomputed, almost all match. The faults are words that claim more than the figure,
+  sources a VC will not accept, and batteries still on reviewer pages.
+
+1. **G1, Grid (window 1): a "Batteries" section on the Mix tab** of ERCOT, CAISO and SPP, shown to a reviewer
+   ("Battery units in SPP's footprint", CAISO's "Batteries at the evening peak"). Battery prose too (G2, G3, G5).
+   Breaks Samuel's ruling, said twice. Fix: hide when `useReviewer`, as `Network.tsx` does.
+2. **R1, Research (window 2): four battery cards on `/research` today** ("BATTERIES ATE THEIR OWN LUNCH? FIVE
+   GRIDS") and battery tables in its picker. Row 19 hides them, but has not landed, and hides them only in the
+   browser. Fix: land row 19 at `867cef54b`; filter on the server.
+3. **T1, Thesis R3 (window 2): "a 150 USD million Series C for SolarEdge in 2025".** SolarEdge is public
+   (the same report lists it as SEDG). One such line makes a VC distrust every report. Fix: drop the row, or take
+   R3 off the showcase.
+4. **T2, Thesis R1 (window 2): 2016 forecasts drawn as data.** EIA-411 rows 2017 to 2027 are projections; the text
+   says the series "rises to 822,751 MW in 2027" and the hover calls them "the latest values". Fix: drop or dash
+   `x_projected` rows.
+5. **D1, Datacenters (window 1): "What a datacenter pays ... USD 29.85 million in all".** It is wholesale energy
+   only; the page's own delivery line adds 8.81 per MWh and TXU's industrial revenue is 73.57. Fix: "wholesale
+   energy only, before delivery and fees" in the sentence. D2 ("Checked against: 8 published figures", 5 of which
+   do not agree or are not figures) makes it worse.
+6. **S1 and S2, Start and About (both windows): two counts for one warehouse,** 114 tables on `/start` and `/data`,
+   107 on `/about`; and `/about` calls 25 "license needed" tables public ("A table is public only when every one
+   of its sources allows republication"). The warehouse itself has 601 public tables. Fix: one shared count, held
+   tables out.
+7. **T3 and T4, Thesis R2 (window 2): a market size from a report mill and a PitchBook source.** "valued at 148
+   million USD in 2025 ... 1.02 billion USD by 2034" (marketintelo.com); "66 million USD USD" cited to
+   pitchbook.com, which the project's own fetcher refuses. Fix: blocked domains in the search; re-run or drop R2.
+8. **A2 and D3, Ask and Datacenters (both windows): the battery page named in prose a reviewer can open,**
+   `/data/methods/ask` ("the battery page `battery_stack_monthly`", a 329-line session log) and the Decisions fold
+   ("One page in the battery page's layout"). Fix: close the note to reviewers; delete the clauses.
+9. **D4 and R1-menu (window 1): "Home battery game", "The EV game", "What a battery earns" in the HTML every
+   reviewer is sent;** the reviewer's menu is swapped in only once scripts run. A reviewer who views the source,
+   or whose browser is slow, sees them. Fix: decide reviewer status on the server.
+10. **A1 and A3, Ask (window 2, with window 1's table): two prices for one hub and week** (Central 27.11 against
+    UTC 26.83 for "the last 7 days"), and a "complete month" starter answered from a November that is partial for
+    every grid (691 of 721 hours, because `cost_of_power.py` keeps only hours with EIA demand). Fix: local days in
+    the prompt; rebuild `cost_of_power_monthly` from every price hour.
+
+Close behind: T8 (a reviewer's own Thesis run has no warehouse table, unsaid); D7 and G11 (session numbers, file
+paths and "the data machine" in hovers and Decisions blocks); G8 ("Live now" over a 38-hour-old hour).
 
 ## 1. Thesis Builder: the five showcase reports
 
