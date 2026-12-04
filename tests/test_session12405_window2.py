@@ -237,6 +237,35 @@ class AskPage(unittest.TestCase):
         for p in ("/data/methods/ask_answers", "/data/methods/ask_answers#limits", "/ask", "/data/methods/ask_limits", "/data/methods/asking"):
             self.assertIsNone(never.search(p), p)
 
+    def test_the_held_grids_method_notes_are_not_listed_on_data(self):
+        """Session 12410, hostile read M1 and M2 (runs/c805/m1_notes.md): /data's two lists of method notes (by tool, and
+        every note) leave out every note whose slug names PJM, MISO, NYISO or ISO-NE as a word part, and
+        datacenter_pays_algorithm, events and generator_earns_algorithm, which print those grids' prices. Opening them is
+        NEVER's part (lib/reviewer.ts, window 1's)."""
+        ds = src("site", "lib", "datasources.ts")
+        held_re = re.compile(re.search(r"export const NOTE_HELD_GRID = /(.*)/i;", ds).group(1), re.I)
+        not_listed = re.compile(re.search(r"export const NOTE_NOT_LISTED = /(.*)/i;", ds).group(1), re.I)
+        listed = lambda s: not not_listed.search(s) and not held_re.search(s)
+        slugs = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "docs", "methods")) if f.endswith(".md"))
+        held = [s for s in slugs if re.search(r"(^|_)(pjm|miso|nyiso|isone)(_|$)", s)]
+        self.assertGreaterEqual(len(held), 21)
+        held += ["datacenter_pays_algorithm", "events", "generator_earns_algorithm"]
+        for s in ("pjm_rpm_capacity_prices", "nyiso_dam_zone_prices", "isone_rtm_zone_prices", "miso_as_prices", "reserve_quantities_nyiso_spp"):
+            self.assertIn(s, held)
+        for s in held:
+            self.assertFalse(listed(s), s)
+        self.assertEqual(sorted(s for s in slugs if held_re.search(s)), sorted(held))  # no other note is caught
+        for s in ("ask_answers", "price_board", "cost_of_power", "grid_network", "event_study", "iso_dam_hub_prices", "datacenter_cost",
+                  "caiso_as_prices", "ercot_zone_prices_history", "eia930_balance", "promiso", "eventsx", "my_events_list", "datacenter_pays"):
+            self.assertFalse(held_re.search(s), s)
+        for s in ("ask_answers", "price_board", "cost_of_power", "grid_network"):
+            self.assertTrue(listed(s), s)
+        self.assertIn("return !NOTE_NOT_LISTED.test(slug) && !NOTE_HELD_GRID.test(slug);", ds)
+        self.assertIn(".map((t) => ({ ...t, methods: t.methods.filter(noteListed) }))", ds)
+        page = src("site", "app", "data", "page.tsx")
+        self.assertIn("const notes = Object.entries(DOCS.methods).filter(([slug]) => noteListed(slug));", page)
+        self.assertNotIn("NOTE_NOT_LISTED", page)
+
     def test_the_thesis_page_mends_what_a_stored_report_gets_wrong(self):
         """Session 12410, hostile read T1, T4, T8, T12, T14, T16: R2 and R3 off the showcase; the cards say where the five
         ran; an ERW table's chart names its publishers; one currency, one sentence; no empty Read column; nothing at 11 px."""
@@ -251,6 +280,14 @@ class AskPage(unittest.TestCase):
             self.assertIn(words, rep)
         self.assertNotIn("text-[11px]", rep)
         self.assertIn("table_publishers: tablePublishers(),", src("site", "scripts", "build-content.mjs"))
+
+    def test_data_counts_its_tables_as_about_does_and_calls_no_held_table_public(self):
+        """Session 12410, hostile read M3 and S1: /data's count is About's (lib/about.ts open), held tables counted apart."""
+        page = src("site", "app", "data", "page.tsx")
+        self.assertIn('import { open } from "@/lib/about";', page)
+        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held for a license", page)
+        self.assertNotIn("public tables</>", page)
+        self.assertNotIn("Every public table, the publisher", page)
 
     def test_the_builder_writes_the_next_runs_right(self):
         """Session 12410, hostile read T2, T3, T4, T11, T12, T14, in warehouse/thesis (no model, no request)."""
@@ -268,6 +305,32 @@ class AskPage(unittest.TestCase):
         self.assertIn("SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)", build)
         self.assertIn('if bad and pool and "fact" in where and', build)
         self.assertIn('part = part[part["x_projected"].astype(str).str.lower() != "projected"]', src("warehouse", "thesis", "series.py"))
+
+    def test_a_listed_company_has_no_series_round(self):
+        """Session 12410, hostile read T1: R3 wrote a Series C for SolarEdge, which its own Incumbents tab gives as public.
+        A venture round for a company the report's incumbents (a ticker, or a kind that says public) or the SEC's list of
+        tickers give as listed is dropped and logged; a private company's Series A stays, and so does a listed company's loan."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("thesis_run_12410_t1", os.path.join(ROOT, "warehouse", "thesis", "run.py"))
+        R = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(R)
+        players = [{"name": "SunEdge Technologies, Inc.", "kind": "public", "ticker": "SUNE"},
+                   {"name": "Panel Watch", "kind": "private", "ticker": "not disclosed"},
+                   {"name": "Grid Listed Co", "kind": "publicly listed company", "ticker": "not disclosed"}]
+        rounds = [{"company": "SunEdge", "kind": "Series C", "amount": "150 million", "currency": "USD", "sources": ["S1"]},
+                  {"company": "Panel Watch", "kind": "Series A", "amount": "12 million", "currency": "USD", "sources": ["S2"]},
+                  {"company": "Grid Listed", "kind": "Seed", "amount": "2 million", "currency": "USD", "sources": ["S3"]},
+                  {"company": "SunEdge", "kind": "federal loan", "amount": "40 million", "currency": "USD", "sources": ["S4"]},
+                  {"company": "Fermi", "kind": "Series B", "amount": "90 million", "currency": "USD", "sources": ["S5"]}]
+        logs = []
+        kept = R.tb.listed_rounds(rounds, players, logs.append, sec={"fermi": "FRMI on Nasdaq, SEC list of tickers 20261203"})
+        self.assertEqual([(x["company"], x["kind"]) for x in kept], [("Panel Watch", "Series A"), ("SunEdge", "federal loan")])
+        self.assertEqual(len(logs), 3)
+        self.assertIn("SunEdge: a Series C round for a listed company (ticker SUNE in the report's Incumbents); dropped", logs[0])
+        self.assertIn("FRMI on Nasdaq", logs[2])
+        self.assertIn("Capital: a company listed on an exchange has no Seed, Series or other venture round",
+                      src("warehouse", "thesis", "build.py"))
+        self.assertEqual(src("warehouse", "thesis", "run.py").count("tb.listed_rounds(cap[\"rounds\"], "), 2)
 
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")

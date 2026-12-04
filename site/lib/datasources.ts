@@ -30,12 +30,21 @@ export function publishers(sources: readonly { publisher: string; report: string
 /** A note about a battery or a generator's earnings, not listed (the tools themselves are left out by lib/reviewer.ts NEVER). */
 export const NOTE_NOT_LISTED = /batter|generator_earns|storage|shoulder|game/i;
 
+/** Session 12410 (window 3's hostile read M1 and M2, runs/c805/m1_notes.md): the held grids' notes, not listed. A slug that
+ * names PJM, MISO, NYISO or ISO-NE as a word part, and the three notes that print those grids' prices. */
+export const NOTE_HELD_GRID = /^(([\w-]*_)?(pjm|miso|nyiso|isone)(_[\w-]*)?|datacenter_pays_algorithm|events|generator_earns_algorithm)$/i;
+
+/** Is this method note listed on /data (both lists, by tool and every note)? */
+export function noteListed(slug: string): boolean {
+  return !NOTE_NOT_LISTED.test(slug) && !NOTE_HELD_GRID.test(slug);
+}
+
 export type ToolNotes = { href: string; label: string; methods: string[] };
 
 /** The method notes each tool links, its own first, less the tools and notes not listed. */
 export function notesByTool(): ToolNotes[] {
   return (toolMethods as { tools: ToolNotes[] }).tools
     .filter((t) => !NEVER.test(t.href) && !NEVER.test(t.label) && !["/about", "/data"].includes(t.href))
-    .map((t) => ({ ...t, methods: t.methods.filter((m) => !NOTE_NOT_LISTED.test(m)) }))
+    .map((t) => ({ ...t, methods: t.methods.filter(noteListed) }))
     .filter((t) => t.methods.length > 0);
 }

@@ -7,13 +7,14 @@ import { NoData } from "@/components/NoData";
 import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { catalogue } from "@/lib/data";
+import { open } from "@/lib/about";  // session 12410 (M3, S1): the one count of tables with public rows
 import { count, day, utc } from "@/lib/format";
 import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
 import { Tip } from "@/components/tool/ToolPage";
-import { NOTE_NOT_LISTED, notesByTool, publishers } from "@/lib/datasources";
+import { noteListed, notesByTool, publishers } from "@/lib/datasources";
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { PACKAGES_CITATION, PACKAGES_HELD, PACKAGES_LEAD, PANELS, oneLineCalls, refusal, shapeOf, verdictOf } from "@/lib/packages";  // sessions 1007, 1008
@@ -37,14 +38,14 @@ export default async function Data() {
   const cat = await attempt(catalogue);
   const pubs = publishers(DOCS.sources, cat.ok ? cat.data : []);
   const byTool = notesByTool();
-  const notes = Object.entries(DOCS.methods).filter(([slug]) => !NOTE_NOT_LISTED.test(slug));
+  const notes = Object.entries(DOCS.methods).filter(([slug]) => noteListed(slug));  // session 12410 (M1, M2): the held grids' notes too
   return (
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
           grey under the title are in the tip, unchanged */}
       <h1 className="mb-1 font-serif text-3xl text-accent">Data and methods</h1>
       <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug">
-        Every public table, the publisher it comes from, and how each tool computes what it shows.
+        Every table in the site&apos;s catalogue, the publisher it comes from, and how each tool computes what it shows.
         <Tip label="what is listed" id="data-listed">
           The public tables in the site&apos;s live catalogue. Each table is one of three shapes (series, entities, events), in UTC, with the
           source report and retrieval time in its header lines, and on each row where the table has the columns{" "}
@@ -109,7 +110,9 @@ export default async function Data() {
         </details>
       </Section>
 
-      <Section title="Tables" id="coverage" aside={cat.ok ? <>{count(cat.data.length)} public tables</> : null}>
+      {/* session 12410 (window 3's hostile read M3 and S1): one count with About and Start (lib/about.ts open): the tables with
+          public rows, and the rest held whole for a license, not called public */}
+      <Section title="Tables" id="coverage" aside={cat.ok ? <span data-data-counts="1">{count(cat.data.length)} tables: {count(open(cat.data).length)} with public rows, {count(cat.data.length - open(cat.data).length)} held for a license</span> : null}>
         {!cat.ok ? (
           <NoData what="the coverage table" reason={cat.reason} />
         ) : (
