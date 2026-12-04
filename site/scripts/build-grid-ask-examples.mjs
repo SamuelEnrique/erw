@@ -13,6 +13,7 @@
 //     unverified), on the tool results only. A year (1990 to 2100), a list marker and a number the question itself
 //     holds are not figures. Each figure is written with the call it came from: the table, the filter, the run's date;
 //   - a question about one grid (a comparison of two grids is left out), once (the newest asking of the same words);
+//   - not about batteries or storage (chain 800, hostile read G3: Samuel's word of 4 December 2026, NOT_SHOWN below);
 //   - at most five: the route the panel itself sends first (ERCOT: the panel's profile; the Lower 48: the general chat;
 //     the other grids: the grid's own chat), then the newest run, then answers with figures before refusals, then id.
 // The hold of a license is not applied here: lib/gridask.ts applies it on the day the page is drawn (lib/license.ts).
@@ -142,6 +143,11 @@ export function traceFigures(answer, question, trace) {
 
 const gradedRight = (q) => q.verdict === "right" && q.grade && q.grade.ok === true && (q.status === "answered" || q.status === "not_in_warehouse");
 const words = (s) => String(s).toLowerCase().replace(/\s+/g, " ").trim();
+// Chain 800, hostile read G3, Samuel's word of 4 December 2026: batteries are out of the review, and the panel stands on
+// every grid a reviewer opens, so a question or an answer that names batteries or storage is not stored. The grid's
+// next answer in the file's order takes its place (CAISO's 4-hour battery question gave way to its solar curtailment).
+export const NOT_SHOWN = { question: /batter|storage/i, answer: /batter|storage/i };
+export const namesBatteries = (q) => NOT_SHOWN.question.test(String(q.question ?? "")) || NOT_SHOWN.answer.test(String(q.answer ?? ""));
 
 /** One run's usable examples and what was left out, with why. `run` is a RUNS entry, `data` the file read. */
 export function examplesOfRun(run, data) {
@@ -152,6 +158,7 @@ export function examplesOfRun(run, data) {
     const why = (w) => left.push({ question_id: q.id, why: w });
     if (!labels.has(q.grid)) { why(`not one grid (${q.grid})`); continue; }
     if (!gradedRight(q)) { why(`graded ${q.verdict ?? "without a verdict"}`); continue; }
+    if (namesBatteries(q)) { why("about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"); continue; }
     if (!Array.isArray(q.trace)) { why("the run recorded no tool results for it"); continue; }
     const { traced, untraced } = traceFigures(q.answer, q.question, q.trace);
     if (untraced.length) { why(`a figure no tool returned: ${untraced.join(", ")}`); continue; }

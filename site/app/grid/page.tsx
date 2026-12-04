@@ -22,6 +22,11 @@ import { RegionPicker } from "@/components/grid/RegionViews";
 import { regionBy } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
+import { ReviewerSwitch } from "@/components/grid/ReviewerSafe";
+
+/** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
+const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
+const forReviewer = (tables: readonly string[]) => tables.filter((t) => !NOT_FOR_REVIEWER_TABLE.test(t));
 
 // Session 237 (the owner's task of 12 October 2026; the roadmap's item 2): the Grid tool. One page, one address. A
 // picker of eight (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP and the Lower 48) and the views of the grid chosen. The
@@ -109,7 +114,10 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
     <Brand>
       <ToolPage>
         <div data-grid-tool={grid.slug} data-grid-tool-view={view} data-grid-ask={p.ask ? "open" : "panel"}>
-          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]} under={<TableLicenses tables={GRID_VIEW_TABLES[view]} />} />
+          {/* chain 800, hostile read G4, Samuel's word of 4 December 2026: a reviewer is not drawn the battery blocks, so
+              the license line drawn for a reviewer names only the tables the view draws for one, no battery or storage table */}
+          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]}
+            under={<ReviewerSwitch reviewer={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></ReviewerSwitch>} />
           <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
           {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
           <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />

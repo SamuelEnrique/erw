@@ -17,6 +17,14 @@ import { shownHour } from "@/lib/gridKeys";
 import { BaRegions } from "@/components/grid/BaRegions";
 import { regionOfBa } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
+import { ReviewerSwitch } from "@/components/grid/ReviewerSafe";
+
+const NET_TABLES = ["eia930_all_interchange", "eia930_daily_interchange", "eia930_daily_demand", "eia930_all_demand", "carbon_intensity_hourly", "carbon_intensity_daily", SUPPLY_TABLE,
+  "eia930_event_hourly_interchange", "eia930_all_storage", "caiso_battery_storage"];
+const sourceLine = (tables: string[]) => (
+  <SourceLine tables={tables}
+    note={<>Public domain (EIA) and CAISO; hub prices as each ISO publishes them. <Link href="/data/methods/grid_network">Method</Link>.</>} />
+);
 
 // Session 168 (the owner's instruction of 8 October 2026): version 3 is the network page. This file is version 3's page
 // (app/network/v3/page.tsx, sessions 93, 109 and 124), moved to the tool's own address; /network/v3 redirects here
@@ -98,9 +106,9 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
         {demandTs ? <> Demand of the seven ISOs: newest hour {both(demandTs)}.</> : null}
       </p>
       {bad && !bad.ok ? <p className="mt-2 text-sm text-muted" role="status">The last twelve months could not be read, so the panel shows none: {bad.reason}</p> : null}
-      <SourceLine tables={["eia930_all_interchange", "eia930_daily_interchange", "eia930_daily_demand", "eia930_all_demand", "carbon_intensity_hourly", "carbon_intensity_daily", SUPPLY_TABLE,
-        "eia930_event_hourly_interchange", "eia930_all_storage", "caiso_battery_storage"]}
-        note={<>Public domain (EIA) and CAISO; hub prices as each ISO publishes them. <Link href="/data/methods/grid_network">Method</Link>.</>} />
+      {/* chain 800, hostile read G4 (the sweep), Samuel's word of 4 December 2026: a reviewer is drawn no battery ring,
+          so the source line drawn for a reviewer leaves out the two battery tables */}
+      <ReviewerSwitch reviewer={sourceLine(NET_TABLES.filter((t) => t !== "eia930_all_storage" && t !== "caiso_battery_storage"))}>{sourceLine(NET_TABLES)}</ReviewerSwitch>
     </div>
   );
 }

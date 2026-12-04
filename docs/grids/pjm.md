@@ -8,7 +8,7 @@ Sources: https://www.pjm.com/about-pjm ; https://www.pjm.com/about-pjm/who-we-ar
 
 ## How its market sets prices
 
-Like the other large grids, PJM runs a day-ahead market, where power for each hour of tomorrow is bought and sold today, and a real-time market, where plants are dispatched every few minutes. Prices are set at each location on the grid (locational marginal prices), so power costs more where lines are congested. PJM also pays power plants, batteries and customers who can cut their use to be available years ahead, through its capacity market (next section).
+Like the other large grids, PJM runs a day-ahead market, where power for each hour of tomorrow is bought and sold today, and a real-time market, where plants are dispatched every few minutes. Prices are set at each location on the grid (locational marginal prices), so power costs more where lines are congested. PJM also pays power plants and customers who can cut their use to be available years ahead, through its capacity market (next section).
 
 Sources: https://www.pjm.com/markets-and-operations/energy ; https://www.eia.gov/electricity/wholesale/
 

@@ -17,6 +17,8 @@ import { ALIKE, regionHref, type Alike, type IndexRegion, type RegionIndex } fro
 import { GRID_CHOICES, GRID_VIEWS, gridHref, type GridView } from "@/lib/gridtool";
 import { licenseNeededTables } from "@/lib/license";
 import { regionAlike, regionMix, regionTrade } from "@/lib/regionsdata";
+// chain 800, hostile read G1 and G4 (the sweep), Samuel's word of 4 December 2026: a reviewer is drawn no battery decision and no battery table
+import { NotForReviewer, ReviewerSwitch } from "@/components/grid/ReviewerSafe";
 
 type Query = Record<string, string | string[] | undefined>;
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
@@ -47,10 +49,11 @@ function RegionDecisions({ region }: { region: IndexRegion }) {
         <li>Trade between two regions is shown from both sides&apos; reports with their gap; neither is adjusted to the other.</li>
         <li>The Ask panel is not changed: it answers from the warehouse&apos;s tables, as for the Lower 48, and does not read a region&apos;s page file.</li>
         {/* session 8606, the done line: the choices of sessions 8605 and 8606, and what the cross-check found */}
-        <li data-decision="hours">Hour by hour, a source above zero is stacked up from zero and a source below zero (batteries charging, pumped storage pumping) down from zero; an hour a source does not hold is a gap. Net generation is the sum of the eight sources.</li>
+        <li data-decision="hours">Hour by hour, a source above zero is stacked up from zero and a source below zero (storage or pumped hydro taking in power) down from zero; an hour a source does not hold is a gap. Net generation is the sum of the eight sources.</li>
         <li data-decision="months">A month is in a region&apos;s file when at least 90 percent of its days hold every hour of every source (the data machine&apos;s rule). A month short of that is absent, never zero; the page counts the absent months and names them on hover.</li>
         <li data-decision="part-month">The newest month of trade is usually a part of a month. Its figures are shown as held, with the hours they cover, and are not scaled up to a whole month.</li>
-        <li data-decision="storage">Storage is what EIA&apos;s form holds as battery and other energy storage. CAISO, NYISO and PJM file no battery series; the Storage row says so on hover for their regions and the figure is not changed.</li>
+        {/* chain 800, hostile read G1 (the sweep), Samuel's word of 4 December 2026: a decision about batteries is not drawn for a reviewer */}
+        <NotForReviewer><li data-decision="storage">Storage is what EIA&apos;s form holds as battery and other energy storage. CAISO, NYISO and PJM file no battery series; the Storage row says so on hover for their regions and the figure is not changed.</li></NotForReviewer>
         <li data-decision="never-printed">A source no balancing authority of the region has ever reported to EIA is blank, never zero, and its hover says so. Net load is demand less wind and solar; where one of the two has never been reported there is none of it to take away, and the page says which.</li>
         <li data-decision="crosscheck">The files are summed from the balancing authorities&apos; rows of EIA&apos;s six-month files. Set beside EIA&apos;s own regional series for three hours of each region on 19 November 2026, 388 of 439 figures are the same to 1 MW; the rows that differ are in <code className="font-mono">replication/grid/crosscheck_regions.csv</code>.</li>
       </ul>
@@ -72,7 +75,7 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
         <div data-grid-tool="region" data-grid-region={code} data-grid-tool-view={view}>
           <ToolHeader crumb="The grid" title={`${region.name}: an EIA region`}
             lead={<>{LEAD[view](region)}{fresh ? <> <span title="Until the whole country's files (19 November 2026) the site drew the seven grids and the Lower 48. None of the seven grids is among this region's balancing authorities." className="cursor-help border-b border-dotted border-muted" data-region-new="1">None of the seven grids is among its balancing authorities.</span></> : null}</>}
-            under={tables.length ? <TableLicenses tables={tables} /> : undefined} />
+            under={tables.length ? <ReviewerSwitch reviewer={<TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} />}><TableLicenses tables={tables} /></ReviewerSwitch> : undefined} />
           <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: false, title: g.name }))} />
           <RegionPicker index={index} on={code} view={view} alike={alikeOf(index)} />
           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: regionHref(code, k), on: k === view }))} />

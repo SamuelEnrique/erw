@@ -15,6 +15,7 @@ import { gridHref, zoneWords } from "@/lib/gridtool";
 import { DOCS, render, type GridConfig } from "@/lib/markdown";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { Reliability } from "./Reliability";
+import { NotForReviewer } from "./ReviewerSafe";   // chain 800, hostile read G1
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { carbonLeftOut, carbonLeftOutMonths, monthRuns } from "@/lib/carbonLeftOut";  // session 118
@@ -157,7 +158,8 @@ function Power({ g, d }: { g: GridConfig; d: GridData }) {
         </table>
       </div>
       <p className="mt-1 text-xs text-muted">
-        Net generation: what the plants produce minus what they use themselves. Storage can be negative: batteries take power in when they charge.
+        {/* chain 800, hostile read G1 (the sweep), Samuel's word of 4 December 2026: the sentence names no battery */}
+        Net generation: what the plants produce minus what they use themselves. Storage can be negative: it takes power in when it charges.
         A fuel with fewer hours than the others is one EIA did not report for every hour.
       </p>
       <Cite tables={[T]} note="EIA-930 hourly net generation by fuel, MW; a day's hourly MW add up to its MWh" />
@@ -431,7 +433,9 @@ export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
       <Section title="Who runs this grid" aside={<Chip tier="written" />}>
         <Written md={first.replace(/^## [^\n]*\n/, "")} slug={g.slug} />
       </Section>
-      <Section title="Batteries" aside={<><Chip tier="derived" /></>}><Batteries g={g} d={d} /></Section>
+      {/* chain 800, hostile read G1, Samuel's word of 4 December 2026: batteries are out of the review, so a reviewer's
+          browser is not drawn this section (components/grid/ReviewerSafe.tsx) */}
+      <NotForReviewer><Section title="Batteries" aside={<><Chip tier="derived" /></>}><Batteries g={g} d={d} /></Section></NotForReviewer>
       <Section title="What it costs" aside={<Chip tier="derived" />}>
         <Cost g={g} d={d} />
         {/* session 37: the cost-of-power model (PJM's prices are internal, so it has no PJM row) */}
