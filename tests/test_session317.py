@@ -88,7 +88,7 @@ class ThePagesDrawThroughIt(unittest.TestCase):
         gv = src("site", "app", "cost-of-power", "GridsView.tsx")
         for name in ("<RankBars", "<HeatGrid", "<CostCarbon"):
             self.assertEqual(gv.count(name), 1, name)
-        self.assertEqual(src("site", "app", "cost-of-power", "page.tsx").count("<YearCost"), 1)
+        self.assertEqual(src("site", "app", "cost-of-power", "page.tsx").count("<YearBars"), 1)   # chain 820: the year chart is the look parts' YearBars
 
     def test_the_canvas_library_stays_for_what_is_not_moved_yet(self):
         # the maps still draw on it; the finding cards moved in session 318; the library itself is untouched

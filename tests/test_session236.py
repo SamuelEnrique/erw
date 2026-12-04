@@ -56,8 +56,10 @@ class TheBrand(unittest.TestCase):
             self.assertNotRegex(text, r"rgba?\(|hsl\(", "/".join(name))
             self.assertNotRegex(text, r"fontFamily|font-family", "/".join(name))
         page = src(*PAGE)
-        for token in ('color: "var(--color-muted)"', 'color: "var(--color-accent)"', 'color: "var(--color-ink)"', '"var(--color-surface)"'):
-            self.assertIn(token, page)                                                         # the legend and the view switch name tokens
+        # chain 820: the legend is gone and the view switch is the look parts' ViewTabs, which name the tokens by class
+        # (text-ink, text-muted, border-accent); the page writes no color of its own
+        self.assertIn('from "@/components/look"', page)
+        self.assertNotRegex(page, r'color: "(?!var\(--color-)')
 
     def test_the_chart_reads_the_tokens_at_its_own_box(self):
         chart = src("site", "app", "cost-of-power", "LoadCharts.tsx")

@@ -219,7 +219,7 @@ class Page(unittest.TestCase):
         self.assertIn('{tab("/cost-of-power", LABEL, active === "buy")}', tabs)
         self.assertNotIn("FROZEN_LABEL =", tabs)
         self.assertNotIn('"What power costs to buy"', tabs.split("const LABEL", 1)[1])
-        self.assertIn('title="What a datacenter pays"', self.page)
+        self.assertIn('title="Datacenters"', self.page)
 
     def test_the_page_is_locked_for_visitors(self):
         release = src("site", "lib", "release.ts")
