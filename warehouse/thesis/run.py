@@ -668,7 +668,7 @@ def build_report(niche, stage, geography, r, a, land, rest, pol, plan, log):
         x = dict(x, sources=ids)
         date, investors = tb.capital_checked(r, x, log)
         rounds.append({"date": cell(date, r, ids, log, "capital date"), "company": clean(x["company"]), "kind": clean(x["kind"]),
-                       "amount": cell(f"{x['amount']} {x['currency']}".strip() if x["amount"] else "", r, ids, log, f"capital {x['company']}"),
+                       "amount": cell(amount_words(x["amount"], x["currency"]), r, ids, log, f"capital {x['company']}"),
                        "investors": cell(investors, r, ids, log, "capital investors"), "sources": ids})
     inc = rest.get("incumbents", {"fact": "", "fact_sources": [], "players": []})
     players = [{"name": clean(p["name"]), "kind": clean(p["kind"]), "ticker": clean(p["ticker"]), "metric": clean(p["metric"]),
@@ -1249,7 +1249,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         x = dict(x, sources=ids)
         date, investors = tb.capital_checked(r, x, log)
         rounds.append({"date": cell(date, r, ids, log, "capital date"), "company": clean(x["company"]), "kind": clean(x["kind"]),
-                       "amount": cell(f"{x['amount']} {x['currency']}".strip() if x["amount"] else "", r, ids, log, f"capital {x['company']}"),
+                       "amount": cell(amount_words(x["amount"], x["currency"]), r, ids, log, f"capital {x['company']}"),
                        "investors": cell(investors, r, ids, log, "capital investors"), "sources": ids})
     cap_ids = sorted({i for x in rounds for i in x["sources"]})
     players = [{"name": clean(p["name"]), "kind": clean(p["kind"]), "ticker": clean(p["ticker"]), "metric": clean(p["metric"]) or "Role in the niche",
@@ -1292,10 +1292,36 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     return report
 
 
+def amount_words(amount, currency):
+    """Session 12410 (window 3's hostile read T14): a round's amount with its currency once ("66 million USD", never
+    "66 million USD USD"), and nothing for an amount with no figure in it ("not disclosed"), which the cell then marks."""
+    a, c = (amount or "").strip(), (currency or "").strip()
+    if not re.search(r"\d", a):
+        return ""
+    return a if not c or re.search(rf"\b{re.escape(c)}\b", a) else f"{a} {c}"
+
+
+def table_publishers(table):
+    """Session 12410 (T12): a table's publishers as the license record resolves them, through the tables a derived table
+    is computed from (warehouse/metadata/license_tables.csv, written by scripts/licenses.py); [] when it names none."""
+    import csv
+    path = os.path.join(ROOT, "warehouse", "metadata", "license_tables.csv")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            if row.get("table") == table:
+                return [p.strip() for p in (row.get("publishers") or "").split(";") if p.strip() and not p.strip().startswith(("ERW", "Energy Research Warehouse"))]
+    return []
+
+
 def series_line(s):
     """The source line under a trend's chart, in the words each publisher's terms ask for."""
     if s["source"] == "ERW":
-        return f"Source: ERW table {s['url'][4:]}" + (f", retrieved {day_words(s['retrieved'])}" if s.get("retrieved") else "") + "."
+        # session 12410 (T12): the table's own publishers first, as their licenses ask (Berkeley Lab's CC BY 4.0)
+        who = table_publishers(s["url"][4:])
+        by = (who[0] if len(who) == 1 else ", ".join(who[:-1]) + " and " + who[-1]) + ", via " if who else ""
+        return f"Source: {by}ERW table {s['url'][4:]}" + (f", retrieved {day_words(s['retrieved'])}" if s.get("retrieved") else "") + "."
     if s["source"] == "EIA":
         return f"Source: U.S. Energy Information Administration ({day_words(s['retrieved'])}), {s['title']}."
     if s["source"] == "FRED":        # session 175: the form FRED's "Cite" tab gives

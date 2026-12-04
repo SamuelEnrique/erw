@@ -563,6 +563,10 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
             path = _restore(entry["table"], os.path.join(ROOT, "runs", "thesis_tables"), log)      # never into warehouse/output
         df, head = _read(path)
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
+        # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
+        # not an observation, and is not drawn as one
+        if "x_projected" in part.columns:
+            part = part[part["x_projected"].astype(str).str.lower() != "projected"]
         if entry.get("unit") and "unit" in df.columns:
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())

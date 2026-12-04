@@ -252,6 +252,23 @@ class AskPage(unittest.TestCase):
         self.assertNotIn("text-[11px]", rep)
         self.assertIn("table_publishers: tablePublishers(),", src("site", "scripts", "build-content.mjs"))
 
+    def test_the_builder_writes_the_next_runs_right(self):
+        """Session 12410, hostile read T2, T3, T4, T11, T12, T14, in warehouse/thesis (no model, no request)."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("thesis_run_12410", os.path.join(ROOT, "warehouse", "thesis", "run.py"))
+        R = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(R)
+        self.assertEqual(R.amount_words("66 million USD", "USD"), "66 million USD")
+        self.assertEqual(R.amount_words("12.5 million", "USD"), "12.5 million USD")
+        self.assertEqual(R.amount_words("not disclosed", "USD"), "")
+        self.assertEqual(R.series_line({"source": "ERW", "url": "erw:interconnection_durations_summary", "retrieved": "2026-12-04"}),
+                         "Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved 4 December 2026.")
+        build = src("warehouse", "thesis", "build.py")
+        self.assertIn('"blocked_domains": SEARCH_BLOCKED}]', build)
+        self.assertIn("SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)", build)
+        self.assertIn('if bad and pool and "fact" in where and', build)
+        self.assertIn('part = part[part["x_projected"].astype(str).str.lower() != "projected"]', src("warehouse", "thesis", "series.py"))
+
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")
         self.assertIn(".filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))", about)

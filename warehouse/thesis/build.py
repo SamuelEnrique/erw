@@ -53,6 +53,15 @@ for p in ("warehouse/connectors", "warehouse/news", "warehouse/chat", "warehouse
     sys.path.insert(0, os.path.join(ROOT, p))
 import iso_prices as ip  # noqa: E402
 from voice import VOICE_NOTE  # noqa: E402
+from pages import LICENSED_HOSTS  # noqa: E402
+
+# Session 12410 (window 3's hostile read T3 and T4): hosts the web search never returns. The licensed databases the
+# fetcher already refuses (pages.py LICENSED_HOSTS: their figures come only through the user's own account), and the
+# report mills whose market sizes the five runs of 4 December cited (marketintelo.com's in R2; verifiedmarketreports.com
+# behind R3's Series C for a public company). A data vendor's public page stays readable and labeled (the owner's
+# ruling of 8 October 2026, pages.py VENDORS).
+REPORT_MILLS = ("marketintelo.com", "dataintelo.com", "verifiedmarketreports.com", "market.us")
+SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 
 SEARCH_USD = 10 / 1000
 # Session 30 (Part B5): the bill toward USD 1. One automatic retry per call (the SDK's default is two); at most
@@ -137,7 +146,8 @@ class Researcher:
         import tools as erw_tools_mod
         m = model or self.model
         small = "haiku" in m
-        tools = [{"type": "web_search_20250305" if small else "web_search_20260209", "name": "web_search", "max_uses": max_searches}]
+        tools = [{"type": "web_search_20250305" if small else "web_search_20260209", "name": "web_search", "max_uses": max_searches,
+                  "blocked_domains": SEARCH_BLOCKED}]
         if erw_tools:
             tools = [dict(t) for t in erw_tools_mod.TOOLS] + tools
         msgs = [{"role": "user", "content": prompt}]
@@ -342,6 +352,15 @@ def check_numbers(r, text, ids, log, where):
         return text
     pool = r.texts_of(ids)
     bad = chat_ask.unverified(text, pool) if pool else re.findall(r"\d[\d,.]*", text)
+    # session 12410 (window 3's hostile read T11): a number inside an identifier (CVE-2022-29303, a docket number) is a
+    # name, not a figure; and a fact (a trend's, or the sentence at the head of a tab: "fact" in `where`) none of whose
+    # figures a cited source holds is not kept with its figures tagged
+    ident = {n for m in re.findall(r"\b[A-Z][A-Za-z]*-\d+(?:-\d+)+\b", text) for n in re.findall(r"\d+", m)}
+    bad = [b for b in bad if b.replace(",", "") not in ident]
+    figures = [n for n in re.findall(r"\d[\d,.]*", text) if n.rstrip(".,").replace(",", "") not in ident]
+    if bad and pool and "fact" in where and len({b.rstrip(".,") for b in bad}) >= len({f.rstrip(".,") for f in figures}):
+        log(f"    {where}: no number in it is in the cited sources {bad[:6]}; written as not confirmed")
+        return "not confirmed"
     if bad:
         log(f"    {where}: numbers not in the cited sources {bad[:6]}; written as not confirmed")
         return "not confirmed" if len(text) < 40 or not pool else text + f" (not confirmed: {', '.join(bad[:4])})"
