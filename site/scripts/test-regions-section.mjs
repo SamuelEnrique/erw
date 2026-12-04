@@ -71,16 +71,16 @@ for (const [query, least] of [["view=allgrids", 20], ["view=allgrids&srcols=" + 
 const tex = rowHtml(open, "region-tex");
 ok(cellHtml(tex, "price.mean_da").includes('data-check="pf|siting/regions/table.json|rows/@id=region-tex/v/0" data-raw="46.31"') && words(cellHtml(tex, "price.mean_da")) === "46.31", "Texas: the day-ahead mean price is the table's value under its key");
 ok(words(cellHtml(tex, "tightness.peak_mw")) === "85,111" && words(cellHtml(tex, "queue.active_mw")) === "204,512.50", "a whole value is written whole with commas, any other to two decimals");
-// a count held for a license: blank, "license needed" on hover and to a screen reader, no digit
+// a count held for a license: "license needed" in the cell (session 12206, Samuel's rule of 4 December 2026), on hover and to a screen reader, no digit
 const ny = rowHtml(open, "op-nyiso"), nyPrice = cellHtml(ny, "price.mean_da");
-ok(nyPrice.includes('data-license-held="iso_hub_prices_history"') && /aria-label="Day-ahead price, mean, NYISO: license needed"/.test(nyPrice) && words(nyPrice) === "" && tips(nyPrice)[0].startsWith("license needed: NYISO's prices need a paid data license"), "NYISO's price is a blank with license needed on hover, and no figure");
+ok(nyPrice.includes('data-license-held="iso_hub_prices_history"') && /aria-label="Day-ahead price, mean, NYISO: license needed"/.test(nyPrice) && words(nyPrice) === "license needed" && tips(nyPrice)[0].startsWith("license needed: NYISO's prices need a paid data license"), "NYISO's price reads license needed, on hover too, and no figure");
 // a count not shown for another reason: the reason's kind in a word, the reason on hover
 const soco = rowHtml(open, "ba-soco"), socoPrice = cellHtml(soco, "price.mean_da");
 ok(words(socoPrice) === "not a market" && socoPrice.includes('data-sr-held="not a market"') && tips(socoPrice)[0].startsWith("not a market: Southern Company's area"), "an authority that is no market says so in a word, with the reason on hover");
 ok(words(cellHtml(tex, "congestion.share_pct")) === "not published", "a count the operator does not print says not published");
 // the site's own hold wins over the file: the fixture carries the held datacenter tables' counts as if shown
 const dcCells = index.places.map((p) => cellHtml(rowHtml(open, p.id), "datacenters.facilities_n"));
-ok(dcCells.every((c) => c.includes('data-license-held="datacenter_facilities"') && words(c) === "") && !figs(open).some((f) => /\/v\/2[34]$/.test(f.key)), "a count of a table the site holds for a license is a blank whatever the file carries (datacenter_facilities)");
+ok(dcCells.every((c) => c.includes('data-license-held="datacenter_facilities"') && words(c) === "license needed") && !figs(open).some((f) => /\/v\/2[34]$/.test(f.key)), "a count of a table the site holds for a license reads license needed whatever the file carries (datacenter_facilities)");
 ok(tips(dcCells[0])[0].startsWith("license needed: the site holds datacenter_facilities for a license"), "its hover says the site holds the table");
 // a cell whose period and source are its own says so in a hover of its own
 const all = draw("view=allgrids&srcols=" + table.columns.map((c) => c.key).join(","));
