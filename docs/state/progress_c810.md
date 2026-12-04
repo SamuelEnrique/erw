@@ -2,6 +2,10 @@
 
 Energy Research Warehouse (ERW). The chain's file: `queue/done/810-night-4-december-portable-research-mark-brand.md`. Sessions 12600 to 12799. One line a step, its state and session. States: `done` with the commit, `waiting` with what for, `ruling` with the default taken, `not built` with the free memory read.
 
+## Continued in desktop window 2 from 18:16 UTC on 4 December 2026
+
+Samuel's word at 10:15 PST: the laptop is closed and chain 810 moves to desktop window 2 (chain 805's window, folder `C:\Users\Shared\Documents\erw-w2`, worktrees beside it). Its rules hold, except: that window's folder and Python; it does not land, its rows go in `docs/state/landing_request_window2.md`; sessions stay 12600 to 12799, each checked free (12602 on). Research first, then the brand read. No model API is called. Samuel also ruled that every question on `docs/reviews/scv-2026-12-04.md` takes its default. Code is on `wip/c810-research` in `C:\Users\Shared\Documents\erw-c810`; the laptop's table cache (`runs/c810/cache/`) is not on this machine, so the builder is not run here.
+
 ## Stopped at about 18:30 UTC on 4 December 2026, on Samuel's word (he closed the laptop). Where it stands
 
 **Finished and pushed**
@@ -72,6 +76,11 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 |---|---|---|
 | 1. Read as it stands: the page (`site/app/research/page.tsx`, its 15 test files), the audit's thirteen findings, the forty of `site/data/findings_audit.json`, the 15 cards of the library, the motion layout (`motion/src/Post.tsx` on main; the blocks and the nine posts' chart parts on `origin/wip/linkedin-posts-2026-11-25`, with the format's rules in that branch's session 9901 prompt) | done, 09:31 UTC | 12600 |
 | 1. The warehouse's tables for the queue's figures: read from Redivis's draft into `runs/c810/cache/` (this laptop holds 11 tables). 8 read before the sleep; the rest pulled again from 17:31 UTC | in hand | 12600 |
+| Taken over in desktop window 2: worktree erw-c810 on wip/c810-research, origin/main merged (7 commits behind) | done, 18:17 UTC | 12602 |
+| Research's tests at the laptop's head with main merged: the 45 files of runs/c810/tests1.txt, 508 passed, 6 skipped; the render test passes; the type check is clean (runs/c810/tsconfig.window2.json, this folder's paths) | done, 18:18 to 18:34 UTC | 12602 |
+| Research built for the first time (exit 0) and opened on a local server (port 4810): the internal view at 1280 and 390 px with no console error and no overflow; the reviewer's view shows no battery in the menu and says no finding is approved yet | done, 18:26 UTC | 12602 |
+| The daily findings in the house style (docs/voice.md): datacenter as one word, USD before the figure, never a dollar sign; findings 1 and 11 carry the unit in their titles; the builder changed the same way | done, ee578d1d2 on wip/c810-research | 12602 |
+| docs/reviews/scv-2026-12-04/research-queue.md: the fourteen findings with their stills, sentences, tests and checks, default no; four stills redrawn | done, committed; pushed after window 1's merge of row 18 | 12602 |
 
 ## Part B: the mark
 
