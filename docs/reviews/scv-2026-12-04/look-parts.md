@@ -417,7 +417,8 @@ Each is one constant or one line to change.
   ERCOT's 2021 (2.39 times its 2022) was not broken and flattened every other year.
 - YearBars' note is 60 characters at most (`NOTE_MAX`); a longer one goes under the chart.
 - The default highlight is the last full year with a figure; a page names another with `highlight`.
-- CostTable's first column is 12 to 32 characters wide; figures never wrap, words do.
+- CostTable's first column is at least 12 characters wide on a phone and 24 wider (since 13:22 PST, from window 3's
+  pictures), 32 at most; figures never wrap, words do.
 - The hostile read's D1, D8 and D15 fixes are in both patches (they redraw those lines anyway); its other rows are
   left to their owner.
 - A picker of grids on ViewTabs hides the held grids from a reviewer only when the page passes `reviewerHides`;
