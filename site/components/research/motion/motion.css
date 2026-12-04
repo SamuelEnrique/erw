@@ -1,0 +1,84 @@
+/*
+ * Energy Research Warehouse (ERW) site, session 12600 (chain 810): the motion frame of /research.
+ * The frame of the posts (motion/src/Post.tsx, approved 17 November 2026), drawn in the page: a fog ground, the header
+ * "ERW Research" (ERW in the cardinal serif, Research in the ink sans), the title in the serif, the chart, a rule and
+ * the source line. Its sizes are the post's, as shares of the frame's width (the post is 1080 wide, the wide frame
+ * 1920): a phone's frame is the tall post, a desk's the wide one. Nothing on the site is smaller than 12 px
+ * (docs/brand.md), so the source line and the header stop there.
+ * Colours are the brand's tokens (app/tokens.css, .brand-a). The one value written here is the post's neutral mark,
+ * which the brand's tokens do not hold.
+ */
+.mo-wrap { container-type: inline-size; }
+.mo-frame, .mo-bare {
+  --mo-fog: var(--color-paper);
+  --mo-rule: var(--color-rule);
+  --mo-cap: var(--color-muted);
+  --mo-ink: var(--color-ink);
+  --mo-card: var(--color-accent);
+  --mo-mark: #9A958B;            /* the post's neutral mark (motion/src/Post.tsx, P.bar) */
+}
+/* a card's picture: the chart's marks alone, its words left out (the card names the finding in the page's own type) */
+.mo-bare { display: block; background: var(--mo-fog); padding: 6%; box-sizing: border-box; aspect-ratio: 16 / 9; height: auto; }
+.mo-bare text { display: none; }
+.mo-frame {
+  margin: 0;
+  background: var(--mo-fog);
+  color: var(--mo-ink);
+  padding: 6.67cqw;              /* the tall post: 72 of 1080 */
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-brand-sans), system-ui, "Segoe UI", sans-serif;
+}
+.mo-kicker { margin: 0; line-height: 1; display: flex; align-items: baseline; gap: 0.3em; font-size: max(13px, 3.15cqw); }
+.mo-erw { font-family: var(--font-brand-serif), Georgia, "Times New Roman", serif; font-weight: 600; color: var(--mo-card); }
+.mo-research { font-weight: 400; color: var(--mo-ink); font-size: 0.956em; position: relative; top: -0.07em; }
+.mo-title {
+  margin: 2.6cqw 0 0; font-family: var(--font-brand-serif), Georgia, "Times New Roman", serif; font-weight: 600;
+  font-size: max(18px, 5.74cqw); line-height: 1.1; color: var(--mo-ink); font-variant-numeric: lining-nums tabular-nums;
+  border: 0; padding: 0;
+}
+.mo-chart { position: relative; margin-top: 4cqw; aspect-ratio: 1 / 1.02; }
+.mo-chart svg { display: block; overflow: visible; touch-action: pan-y; }
+.mo-source {
+  margin: 4cqw 0 0; padding-top: 2.8cqw; border-top: 2px solid var(--mo-rule); color: var(--mo-cap);
+  font-size: max(12px, 1.95cqw); line-height: 1.42; opacity: 0; transform: translateY(8px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}
+.mo-source[data-motion-source="shown"] { opacity: 1; transform: none; }
+
+/* the wide frame, on a desk: the post at 1920 wide */
+@container (min-width: 700px) {
+  .mo-frame { padding: 3.75cqw; }
+  .mo-kicker { font-size: max(13px, 1.77cqw); }
+  .mo-title { margin-top: 1.25cqw; font-size: max(22px, 3.23cqw); }
+  .mo-chart { margin-top: 2cqw; aspect-ratio: 2.55 / 1; }
+  .mo-source { margin-top: 1.6cqw; padding-top: 1.2cqw; font-size: max(12px, 1.09cqw); }
+}
+
+/* the chart's marks: fills, strokes, text */
+.mo-f-ink { fill: var(--mo-ink); } .mo-f-cap { fill: var(--mo-cap); } .mo-f-card { fill: var(--mo-card); }
+.mo-f-mark { fill: var(--mo-mark); } .mo-f-rule { fill: var(--mo-rule); } .mo-f-fog { fill: var(--mo-fog); }
+.mo-s-ink { stroke: var(--mo-ink); } .mo-s-cap { stroke: var(--mo-cap); } .mo-s-card { stroke: var(--mo-card); }
+.mo-s-rule { stroke: var(--mo-rule); } .mo-s-fog { stroke: var(--mo-fog); }
+.mo-t { font-family: var(--font-brand-sans), system-ui, "Segoe UI", sans-serif; }
+.mo-n { font-family: var(--font-brand-mono), ui-monospace, Consolas, monospace; font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+.mo-hit { fill: transparent; stroke: none; }
+.mo-hit-line { stroke: transparent; fill: none; }
+
+/* the hover card (docs/brand.md, section 6): a rule-coloured edge, the period in the text face, each figure in the mono.
+   The frame is fog, so the card is the page's white. */
+.mo-tip {
+  position: absolute; transform: translate(-50%, calc(-100% - 12px)); pointer-events: none; z-index: 2;
+  background: var(--color-surface, #FFFFFF); border: 1px solid var(--mo-rule); padding: 6px 8px;
+  display: flex; flex-direction: column; gap: 2px; font-size: 12px; line-height: 1.4; color: var(--mo-ink); white-space: nowrap;
+}
+.mo-tip-head { color: var(--mo-cap); }
+.mo-tip-fig { font-family: var(--font-brand-mono), ui-monospace, Consolas, monospace; font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+
+.mo-controls { margin: 8px 0 0; display: flex; justify-content: flex-end; }
+.mo-controls button {
+  font: inherit; font-size: 14px; color: var(--color-ink); background: transparent; border: 1px solid var(--color-muted);
+  padding: 4px 12px; min-height: 32px; cursor: pointer; border-radius: 0;
+}
+@media (max-width: 640px) { .mo-controls button { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .mo-source { transition: none; } }
