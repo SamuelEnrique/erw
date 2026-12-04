@@ -12,7 +12,47 @@
 
 ## The ten worst
 
-(filled in as the items finish)
+- Totals: 87 confirmed faults (Thesis 16, Ask 15, Research 10, About and Start 16, Datacenters 15, Grid 15).
+  Window 1 has 41 rows in its file (with two warehouse rows from Ask and the menu row); window 2 has 52.
+- Of about 600 figures recomputed, almost all match. The faults are words that claim more than the figure,
+  sources a VC will not accept, and batteries still on reviewer pages.
+
+1. **G1, Grid (window 1): a "Batteries" section on the Mix tab** of ERCOT, CAISO and SPP, shown to a reviewer
+   ("Battery units in SPP's footprint", CAISO's "Batteries at the evening peak"). Battery prose too (G2, G3, G5).
+   Breaks Samuel's ruling, said twice. Fix: hide when `useReviewer`, as `Network.tsx` does.
+2. **R1, Research (window 2): four battery cards on `/research` today** ("BATTERIES ATE THEIR OWN LUNCH? FIVE
+   GRIDS") and battery tables in its picker. Row 19 hides them, but has not landed, and hides them only in the
+   browser. Fix: land row 19 at `867cef54b`; filter on the server.
+3. **T1, Thesis R3 (window 2): "a 150 USD million Series C for SolarEdge in 2025".** SolarEdge is public
+   (the same report lists it as SEDG). One such line makes a VC distrust every report. Fix: drop the row, or take
+   R3 off the showcase.
+4. **T2, Thesis R1 (window 2): 2016 forecasts drawn as data.** EIA-411 rows 2017 to 2027 are projections; the text
+   says the series "rises to 822,751 MW in 2027" and the hover calls them "the latest values". Fix: drop or dash
+   `x_projected` rows.
+5. **D1, Datacenters (window 1): "What a datacenter pays ... USD 29.85 million in all".** It is wholesale energy
+   only; the page's own delivery line adds 8.81 per MWh and TXU's industrial revenue is 73.57. Fix: "wholesale
+   energy only, before delivery and fees" in the sentence. D2 ("Checked against: 8 published figures", 5 of which
+   do not agree or are not figures) makes it worse.
+6. **S1 and S2, Start and About (both windows): two counts for one warehouse,** 114 tables on `/start` and `/data`,
+   107 on `/about`; and `/about` calls 25 "license needed" tables public ("A table is public only when every one
+   of its sources allows republication"). The warehouse itself has 601 public tables. Fix: one shared count, held
+   tables out.
+7. **T3 and T4, Thesis R2 (window 2): a market size from a report mill and a PitchBook source.** "valued at 148
+   million USD in 2025 ... 1.02 billion USD by 2034" (marketintelo.com); "66 million USD USD" cited to
+   pitchbook.com, which the project's own fetcher refuses. Fix: blocked domains in the search; re-run or drop R2.
+8. **A2 and D3, Ask and Datacenters (both windows): the battery page named in prose a reviewer can open,**
+   `/data/methods/ask` ("the battery page `battery_stack_monthly`", a 329-line session log) and the Decisions fold
+   ("One page in the battery page's layout"). Fix: close the note to reviewers; delete the clauses.
+9. **D4 and R1-menu (window 1): "Home battery game", "The EV game", "What a battery earns" in the HTML every
+   reviewer is sent;** the reviewer's menu is swapped in only once scripts run. A reviewer who views the source,
+   or whose browser is slow, sees them. Fix: decide reviewer status on the server.
+10. **A1 and A3, Ask (window 2, with window 1's table): two prices for one hub and week** (Central 27.11 against
+    UTC 26.83 for "the last 7 days"), and a "complete month" starter answered from a November that is partial for
+    every grid (691 of 721 hours, because `cost_of_power.py` keeps only hours with EIA demand). Fix: local days in
+    the prompt; rebuild `cost_of_power_monthly` from every price hour.
+
+Close behind: T8 (a reviewer's own Thesis run has no warehouse table, unsaid); D7 and G11 (session numbers, file
+paths and "the data machine" in hovers and Decisions blocks); G8 ("Live now" over a 38-hour-old hour).
 
 ## 1. Thesis Builder: the five showcase reports
 
@@ -131,7 +171,36 @@
 
 ## 5. Datacenters and its All grids view
 
-(in progress)
+- Read 20:00 to 20:25 UTC from the code (origin/main), the warehouse CSVs, the live set (read only), and the
+  text of a local reviewer build already running for chain 800 (port 3863, `75514f686`, styling apart the same
+  as main). Production was not opened.
+- Figures: the default case recomputes exactly from `ercot_zone_prices_history` (LZ_NORTH real time, Nov 2025 to
+  Oct 2026): 34.07, USD 29.85 million, 876,000 MWh, bad month 37.88 (Aug 2026), USD 0.0678 per GPU-hour. So do
+  transmission 7.83 and 8.62, the 4 hours at USD 1,000 and up (USD 446,175), carbon 301.82 kg, the large-load
+  status (8,927, 3,900, 3,675 MW) and every All grids day-ahead row for ERCOT, CAISO and SPP North.
+- Mismatches, small: SPP South day-ahead 28.97 (table 28.95); hub real-time rows short by a day (HB_NORTH 32.79
+  over 8,736 hours, USD 28.65 million, where the full 8,760 hours give 32.7796, USD 28.71 million).
+- No held figure leaks. Storage appears in the headroom hover (allowed: mix).
+- Refuter: 7 confirmed, 17 partly, 1 refuted in part (the Texas delivery licence: the owner ruled it shown).
+  Owner of every row: window 1 (chain 800).
+
+| # | Page | The exact words | What is wrong | The fix |
+|---|---|---|---|---|
+| D1 | `/cost-of-power`, headline | "What a datacenter pays"; "paid USD 34.07 per MWh over the last twelve months, USD 29.85 million in all: USD 0.0678 per GPU-hour for power alone." | The heading and sentence never say wholesale energy only. The page's own figures: Oncor delivery adds 8.81 per MWh; TXU's industrial revenue is 73.57. A VC who has built a datacenter calls this half the bill. The tip "What the figure leaves out" sits below | Add "wholesale energy only, before delivery and fees" to the sentence |
+| D2 | `/cost-of-power`, foot | "Checked against: 8 published figures (EIA, Lazard, the Annual Technology Baseline)." | 3 of 8 agree within USD 1 (ICE traded prices); 3 are retail prices with gaps of -40.11, -211.63, -30.65; 2 are assumptions, not figures | "Compared with 8 published figures: 3 agree within USD 1, 3 are retail prices that add delivery" |
+| D3 | `/cost-of-power`, Decisions fold | "One page in the battery page's layout"; "the mirror of the battery page's 10th percentile month" | Battery named in prose; closed by default but one click opens it (`site/lib/decisions.ts` 20, 30) | Delete the two battery clauses |
+| D4 | every reviewer page, HTML before scripts run | "What a battery earns", "Home battery game", "The EV game", "Batteries by place" | The server renders the visitor's menu and tabs; the reviewer's view appears only once scripts run (known gap, `progress_c800.md` line 70) | Decide reviewer status on the server (same row as R1-menu) |
+| D5 | All grids, "Time to connect" | "100.00" (CAISO), "45.80" (ERCOT), "84.60" (SPP) | A generator's queue months under a datacenter heading, two decimals of false precision; a stray "moload:" token | Head it "Generator queue, median months"; whole months |
+| D6 | `/cost-of-power` | "No wait is estimated: ERCOT publishes none." | Printed whatever the data (`LoadAnswers.tsx` 305); the table below lists ERCOT's "13 to 16 weeks, expected", "approximately 220 days, measured" and the commission's 60 days | "ERCOT's monthly report gives no wait; filings below state 13 to 16 weeks of study and 60 days" |
+| D7 | All grids, hovers; Decisions fold | "the data machine found" (108 times); "(session 681)"; "queue/done/050-night-23-october-code-allgrids.md"; "(lib/datacenter.ts, DEFAULTS.mw)"; "not read (document budget)" | Process words a reviewer reads as a log, not a product | Strip session, file and process words from public hovers |
+| D8 | `/cost-of-power`, headline cards and chart | "USD 34.07", "USD 37.88", "USD 0.0678" | No source beside them; the only attribution is the table list at the foot | A source line under the cards and the chart |
+| D9 | All grids | "Every hub and load zone ... 48 rows" | 19 rows are priced (ERCOT 14, CAISO 3, SPP 2), never said | "19 priced rows in 3 of 7 grids" up front |
+| D10 | All grids, header | "All-in" (44.32 at LZ_NORTH) | Its own hover says it is not the whole bill | "Energy + transmission + capacity" |
+| D11 | All grids | "capacity 97% above peak" (ERCOT) | Nameplate, solar and wind at full rating, against peak; ERCOT's reserve margin in the same cell is 11.43% (the hover says "Not a reserve margin") | Rename the column; lead with the reserve margin |
+| D12 | `/cost-of-power` | "Will the power be there?" | Answered with a count of price spikes, not whether 100 MW can connect or be served | "How often was power scarce?" |
+| D13 | `/cost-of-power`, scenarios | "50,277 GPUs at 1.28 kW" | 1.28 kW gives 50,080; the headline uses 1.275 | Print 1.275 kW |
+| D14 | `/cost-of-power`, hub row | "a flat load 32.79 / USD 28.65 million / the load zone is 1.28 per MWh above its hub" | Hub file one day short (8,736 h); full year 32.7796, USD 28.71 million, gap 1.29 | Rebuild the hub price files from the table |
+| D15 | `/cost-of-power` | "One month in ten of the 36 ... cost this or more" | 4 of 36 | "4 of the 36 months" |
 
 ## 6. The Grid tool
 

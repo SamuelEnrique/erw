@@ -36,3 +36,18 @@ marks the row with the commit.
 | G13 | every grid | "the curtailment tracker on this site shows it" | Dead references as plain text for a reviewer | Cut or repoint | to mend |
 | G14 | `/grid` Lower 48 | "502,978 MW generated" | Rows add to 505,022 | Reconcile or say why | to mend |
 | G15 | `/grid?view=clean` | "now and since 2018" | "now" is 68 hours old | "in the latest hour EIA has estimated" | to mend |
+| D1 | `/cost-of-power`, headline | "paid USD 34.07 per MWh over the last twelve months, USD 29.85 million in all" | Never says wholesale energy only; delivery adds 8.81, TXU industrial 73.57 | Add "wholesale energy only, before delivery and fees" | to mend |
+| D2 | `/cost-of-power`, foot | "Checked against: 8 published figures" | 3 agree, 3 retail gaps (-40.11, -211.63, -30.65), 2 assumptions | "Compared with 8 published figures: 3 agree within USD 1 ..." | to mend |
+| D3 | `/cost-of-power`, Decisions fold | "One page in the battery page's layout"; "the battery page's 10th percentile month" | Battery prose (`decisions.ts` 20, 30) | Delete the clauses | to mend |
+| D4 | every reviewer page, HTML | "What a battery earns", "Home battery game", "The EV game" | Visitor's menu and tabs in the HTML before scripts run | Reviewer status on the server (with R1-menu) | to mend |
+| D5 | All grids | "Time to connect" "100.00" | Generator queue months, false precision, stray "moload:" | "Generator queue, median months"; whole months | to mend |
+| D6 | `/cost-of-power` | "No wait is estimated: ERCOT publishes none." | Contradicted by the table below (13 to 16 weeks; 220 days) | Reword from the filings | to mend |
+| D7 | All grids hovers, Decisions | "the data machine found" (108); "(session 681)"; "document budget" | Process words | Strip them | to mend |
+| D8 | `/cost-of-power`, cards and chart | "USD 34.07", "USD 37.88" | No source beside them | Source line under them | to mend |
+| D9 | All grids | "48 rows" | 19 priced | Say so | to mend |
+| D10 | All grids | "All-in" | Not all-in | "Energy + transmission + capacity" | to mend |
+| D11 | All grids | "capacity 97% above peak" | Nameplate against peak; reserve margin 11.43% | Rename; lead with reserve margin | to mend |
+| D12 | `/cost-of-power` | "Will the power be there?" | Price spikes, not service | "How often was power scarce?" | to mend |
+| D13 | `/cost-of-power` | "50,277 GPUs at 1.28 kW" | 1.28 gives 50,080 | Print 1.275 | to mend |
+| D14 | `/cost-of-power`, hub row | "32.79 / USD 28.65 million" | One day short; 32.7796, 28.71 | Rebuild hub files | to mend |
+| D15 | `/cost-of-power` | "One month in ten of the 36" | 4 of 36 | "4 of the 36 months" | to mend |
