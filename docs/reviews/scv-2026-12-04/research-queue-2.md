@@ -1,11 +1,11 @@
 # Research: seven more daily findings, 18 to 24 December, for your yes or no
 
-Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 2 of the seven are written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
+Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 3 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
 
 **To say yes:** write `yes` beside a finding's number below.
 
 - **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.
-- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 78 of 78 figures agree.
+- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 86 of 86 figures agree.
 - None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.
 - **Each takes a chart form the first fourteen do not have** (and window 2's seven do not have). The cost: the page's motion frame has no part for these seven forms yet. A yes to any of them means a chart part must be built first, in files window 2 owns.
 - The pictures are each finding's last frame, drawn without a browser by `stills2.py` in this machine's fonts, to the first set's frame measures.
@@ -16,6 +16,7 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 |---|---|---|---|---|
 | 15 | 2026-12-18 | Wind's share of power in EU countries, 2016 and 2025 | scatter | no (default) |
 | 16 | 2026-12-19 | Omaha Public Power District sales by class, 2017-2025 | waterfall | no (default) |
+| 17 | 2026-12-20 | World coal exports by country, 2024 | ring of shares | no (default) |
 
 ## 15. 2026-12-18: Wind's share of power in EU countries, 2016 and 2025
 
@@ -23,7 +24,7 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 
 - **The figure:** Wind generated 27.9 percent of Finland's electricity in 2025, against 4.6 percent in 2016, the largest rise in percentage points among the European Union's 27 countries.
 - **Its test, in plain words:** Not a series over time, so no test against chance applies. The test is of the ranking: the builder stops if Finland's rise is not the largest of the countries drawn, and Finland's two shares must match the draft's own script.
-- **Checked:** 56 of 56 figures agree two ways.
+- **Checked:** 56 of 56 figures agree two ways (the draft's reproduce script (Finland) against this file; this file: the year's rows summed, one country at a time against this file: a pivot by country and year).
 - **Table:** `eurostat_electricity_monthly`. **Publisher:** Eurostat. **Read:** 2026-12-04. **Shortlist draft:** `world_power/eu-share-wind-eu-fi`.
 - On a phone: [the tall frame](research-queue-2-stills/eu_wind_share_by_country_tall.png).
 - **Yes or no:** no (default)
@@ -34,8 +35,20 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 
 - **The figure:** Omaha Public Power District sold 15.2 TWh of electricity in 2025, against 10.6 TWh in 2017; its sales to commercial customers were 7.9 TWh in 2025, against 3.7 TWh in 2017.
 - **Its test, in plain words:** if each of the 8 yearly changes (7 were up) were as likely to be up as down, a total change as large as this one would come up in about 1.6 of 100 tries (sign-flip, exact): unlikely to be chance alone. The words state the two figures only.
-- **Checked:** 22 of 22 figures agree two ways.
+- **Checked:** 22 of 22 figures agree two ways (the draft's reproduce script against this file: a pivot by class and year; this file: the four classes summed against this file: the utility's own total; this file: the two years' rows summed and subtracted against this file: a pivot by class and year).
 - **Table:** `eia861m_utility_sales_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `other_us/util-commercial-u861-14127-ne`.
 - **Note:** In 2024 the utility's commercial sales changed by +2.64 TWh and its industrial sales by -1.47 TWh in the same year: part of the commercial rise may be customers counted in another class from that year. The finding names no cause.
 - On a phone: [the tall frame](research-queue-2-stills/omaha_utility_sales_by_class_tall.png).
+- **Yes or no:** no (default)
+
+## 17. 2026-12-20: World coal exports by country, 2024
+
+![World coal exports by country, 2024](research-queue-2-stills/world_coal_exports_by_country_wide.png)
+
+- **The figure:** Indonesia exported 615 million short tons of coal in 2024, 36.4 percent of the world's coal exports and the most of any country.
+- **Its test, in plain words:** Not a series over time, so no test against chance applies. The test is of the total and the ranking: every country's exports summed must equal the table's own world row, and the builder stops if Indonesia is not first.
+- **Checked:** 8 of 8 figures agree two ways (the draft's figure over the countries summed against this file: over the world row; the draft's reproduce script (Indonesia) against this file; this file: every country's exports summed against the table's own world row; this file: the country's one row against this file: a grouped sum).
+- **Table:** `eia_world_coal_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `coal_uranium_metals/wc-exports-wc-idn`.
+- **Repeats:** Coal is also finding 14's subject (consumption by country); this one is trade.
+- On a phone: [the tall frame](research-queue-2-stills/world_coal_exports_by_country_tall.png).
 - **Yes or no:** no (default)
