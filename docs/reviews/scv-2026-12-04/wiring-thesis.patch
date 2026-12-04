@@ -1,0 +1,249 @@
+diff --git a/site/app/thesis/page.tsx b/site/app/thesis/page.tsx
+index a24e98d..5892b18 100644
+--- a/site/app/thesis/page.tsx
++++ b/site/app/thesis/page.tsx
+@@ -9,10 +9,11 @@ import { ReportTabs } from "@/components/thesis/Report";
+ import { RunForm } from "@/components/thesis/RunForm";
+ import { RunWatch } from "@/components/thesis/RunWatch";
+ import { HowItWorks } from "@/components/thesis/HowItWorks";
++import { CostTable, Fold, InputsAndResults, type CostColumn, type CostRow } from "@/components/look";
+ import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
+ import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
+ import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
+-import { EXPECT_MIN, tell } from "@/lib/thesis/progress";
++import { EXPECT_MIN, STAGES, tell } from "@/lib/thesis/progress";
+ import { SHOWCASE, isShowcase } from "@/lib/thesis/showcase";
+ import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
+ import { getProviderResults, getRun, listRuns, runBy, usedBy } from "@/lib/thesis/server";
+@@ -33,6 +34,10 @@ export const dynamic = "force-dynamic";
+ 
+ const STATUS: Record<string, string> = { queued: "Queued", running: "Running", done: "Done", failed: "Failed" };
+ const PB: Record<string, string> = { received: "received", pending: "pending", none: "not asked" };
++// chain 820 (look parts): the line under the title names the stages from the strip's own list (lib/thesis/progress.ts),
++// and the Fold's summary counts them in words
++const STAGE_LINE = `${STAGES.map((s, i) => (i ? s.label.toLowerCase() : s.label)).join(", ")}, each cited.`;
++const STAGE_COUNT = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][STAGES.length] ?? String(STAGES.length);
+ const GAP = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted";
+ 
+ function Runs({ runs, selected }: { runs: RunRow[]; selected: string | null }) {
+@@ -109,27 +114,41 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
+   );
+ }
+ 
+-/** The finished reports a reviewer is shown, as cards (lib/thesis/showcase.ts). */
++/** The finished reports a reviewer is shown (lib/thesis/showcase.ts). */
++// chain 820 (look parts): the five bordered cards are one CostTable, ruled between rows: the niche in serif as the row's
++// link, its counts as columns beside it; the open report's row on fog. The figures are the showcase's own.
++const CARD_COLUMNS: CostColumn[] = [
++  { key: "niche", label: "Report" },
++  { key: "drawn", label: "Trends drawn from a real series", numeric: true },
++  { key: "sources", label: "Sources cited", numeric: true },
++  { key: "minutes", label: "Minutes", numeric: true },
++  { key: "usd", label: "Cost, USD", numeric: true },
++];
++const cardFmt = (v: number, column: string) => (column === "sources" ? String(v) : column === "minutes" ? v.toFixed(1) : v.toFixed(2));
++
+ function Cards({ selected }: { selected: string | null }) {
+   if (!SHOWCASE.length) return null;
++  const rows: CostRow[] = SHOWCASE.map((c) => {
++    const on = c.run_id === selected;
++    return {
++      key: c.run_id,
++      highlight: on,
++      cells: {
++        niche: (
++          <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
++            className="font-serif text-base font-normal leading-snug text-ink underline decoration-rule underline-offset-2 hover:text-accent">{c.niche}</Link>
++        ),
++        drawn: `${c.drawn} of 5`,
++        sources: c.sources,
++        minutes: c.minutes,
++        usd: c.usd,
++      },
++    };
++  });
+   return (
+     <section aria-label="Finished reports" data-thesis-cards={SHOWCASE.length}>
+       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
+-      <ul className="grid gap-3 sm:grid-cols-2">
+-        {SHOWCASE.map((c) => {
+-          const on = c.run_id === selected;
+-          return (
+-            <li key={c.run_id}>
+-              <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
+-                className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
+-                <span className="block font-serif text-lg leading-snug text-ink">{c.niche}</span>
+-                <span className="mt-2 block text-xs">{c.drawn} of 5 trends drawn from a real series, {c.sources} sources cited</span>
+-                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
+-              </Link>
+-            </li>
+-          );
+-        })}
+-      </ul>
++      <CostTable caption="Finished reports" columns={CARD_COLUMNS} rows={rows} fmt={cardFmt} source="Each report was run on 4 December 2026." />
+     </section>
+   );
+ }
+@@ -195,27 +214,34 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
+         <div>
+           <h1 className="font-serif text-3xl text-accent">Thesis Builder</h1>
+           <p className="mt-1 max-w-[68ch] font-serif text-xl leading-snug">A market report on one energy niche, from cited sources and the warehouse&apos;s own series, in about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes.</p>
++          {/* chain 820 (look parts): the stages in one line under the title; the seven themselves wait in the Fold below */}
++          <p className="mt-1 text-sm" data-thesis-stages-line="1">{STAGE_LINE}</p>
+         </div>
+         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method note</SiteLink>{internal ? <>{" | "}<span>internal</span></> : viewer.preview ? <>{" | "}<span data-thesis-preview="1">preview of a reviewer&apos;s page</span></> : null}</p>
+       </header>
+ 
+-      <HowItWorks />
++      {/* chain 820 (look parts): the seven stages behind a Fold, under the method note's line; the inputs left and the
++          answer right (InputsAndResults), the Run box drawn as the InputPanel is: fog, one rule, the title in serif */}
++      <div className="mb-6">
++        <Fold label="How a run works" value={`${STAGE_COUNT} stages, each cited`}>
++          <HowItWorks />
++        </Fold>
++      </div>
+ 
+-      <div className="grid gap-6 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
+-        <section aria-label="Ask for a run" className="border border-rule bg-paper px-4 py-4">
+-          <h2 className="mb-3 text-sm font-semibold">Run a niche</h2>
++      <InputsAndResults inputs={
++        <section aria-label="Ask for a run" className="flex flex-col gap-4 border border-rule bg-paper p-4">
++          <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Run a niche</h2>
+           <RunForm reviewer={reviewer} />
+         </section>
+-        <div className="min-w-0">
+-          <Cards selected={choice.run} />
+-          {internal ? (
+-            <section aria-label="Runs" className="mt-6">
+-              <h2 className="mb-1 text-sm font-semibold">Runs</h2>
+-              {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
+-            </section>
+-          ) : null}
+-        </div>
+-      </div>
++      }>
++        <Cards selected={choice.run} />
++        {internal ? (
++          <section aria-label="Runs">
++            <h2 className="mb-1 text-sm font-semibold">Runs</h2>
++            {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
++          </section>
++        ) : null}
++      </InputsAndResults>
+ 
+       {run ? <Selected run={run} choice={choice} viewer={viewer} />
+         : choice.run ? <p className="mt-6 text-sm" role="alert" data-thesis-norun="1">{unread ? "This run could not be read." : "No run is held under this address."}</p>
+diff --git a/site/components/thesis/HowItWorks.tsx b/site/components/thesis/HowItWorks.tsx
+index de31fcc..898de08 100644
+--- a/site/components/thesis/HowItWorks.tsx
++++ b/site/components/thesis/HowItWorks.tsx
+@@ -5,6 +5,25 @@
+ import { STAGES } from "@/lib/thesis/progress";
+ 
+ export function HowItWorks({ at = null, compact = false }: { at?: number | null; compact?: boolean }) {
++  // chain 820 (look parts): the page's strip is a plain numbered list ruled between rows, drawn inside the page's Fold
++  // "How a run works" (the Fold carries the heading); the numbered boxes stay only in the compact strip of a running run.
++  if (!compact) {
++    return (
++      <section aria-label="How a run works" data-thesis-how="1">
++        <ol className="m-0 list-none p-0">
++          {STAGES.map((s, i) => (
++            <li key={s.id} className="grid grid-cols-[2ch_minmax(0,1fr)] gap-x-2 border-b border-rule py-2 last:border-b-0" data-thesis-stage={s.id} aria-current={at === i ? "step" : undefined}>
++              <span className="font-mono text-sm tabular-nums text-muted" aria-hidden="true">{i + 1}</span>
++              <div className="min-w-0">
++                <p className="m-0 text-sm leading-snug"><span className="font-semibold">{s.label}</span>{". "}{s.line}</p>
++                <p className="m-0 mt-0.5 text-xs leading-snug text-muted">{s.reads}</p>
++              </div>
++            </li>
++          ))}
++        </ol>
++      </section>
++    );
++  }
+   return (
+     <section aria-label="How a run works" className={compact ? "" : "mb-6"} data-thesis-how="1">
+       {compact ? null : <h2 className="mb-3 text-sm font-semibold">How a run works</h2>}
+diff --git a/site/components/thesis/RunForm.tsx b/site/components/thesis/RunForm.tsx
+index a2c56c2..81a0ed4 100644
+--- a/site/components/thesis/RunForm.tsx
++++ b/site/components/thesis/RunForm.tsx
+@@ -9,7 +9,8 @@
+ // answers is shown at once, with no request; any other input goes to the route, which decides and answers the same
+ // way. The box is unticked whenever the niche's words change, so it only ever speaks for the input it was ticked on.
+ import { useRouter } from "next/navigation";
+-import { useRef, useState, type FormEvent } from "react";
++import { Fragment, useRef, useState, type FormEvent } from "react";
++import { CONTROL, Field } from "@/components/look";
+ import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, RUN_ANYWAY, gate, refusalWords } from "@/lib/thesis/niche";
+ 
+ type Refusal = { message: string; suggestions: string[] };
+@@ -78,29 +79,39 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
+     }
+   }
+ 
+-  const input = "w-full border border-muted bg-white px-2 py-1.5 text-base text-ink focus:border-accent focus:outline-none sm:text-sm";
+-  const chip = "border border-rule bg-white px-2 py-1 text-left text-xs text-ink hover:border-accent";
++  // chain 820 (look parts): the box is drawn as the InputPanel is (components/look/InputPanel.tsx): each input a
++  // labelled Field with the shared CONTROL, the one cardinal button. The form keeps its own submit (busy, closed, the
++  // gate), so InputPanel's form is not used. The examples and the refusal's suggestions are one line of plain underlined
++  // words ("Try: ..."); each is still a button: it fills the field and goes nowhere.
++  const input = `${CONTROL} focus:border-accent focus:outline-none`;
++  const chip = "inline cursor-pointer border-0 bg-transparent p-0 text-left text-ink underline decoration-rule underline-offset-2 hover:text-accent";
++  const words = (list: readonly string[], kind: "example" | "suggestion") =>
++    list.map((x, i) => (
++      <Fragment key={x}>
++        {i ? ", " : null}
++        <button type="button" onClick={() => pick(x)} className={chip}
++          data-thesis-example={kind === "example" ? x : undefined} data-thesis-suggestion={kind === "suggestion" ? x : undefined}>{x}</button>
++      </Fragment>
++    ));
+   const left = reviewer && reviewer.used !== null ? Math.max(0, reviewer.cap - reviewer.used) : null;
+   const closed = !!reviewer && (reviewer.preview || left === 0);
+   return (
+-    <form onSubmit={send} className="grid gap-3" data-thesis-form="1" data-thesis-form-for={reviewer ? "reviewer" : "internal"}>
+-      <label className="block min-w-0 text-sm font-medium">{NICHE_LABEL}
+-        <input ref={box} name="niche" type="text" required minLength={8} maxLength={400} autoComplete="off" placeholder={NICHE_PLACEHOLDER} value={niche}
+-          onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={`mt-1 ${input}`} />
+-      </label>
+-      <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
+-      <p className="flex flex-wrap items-center gap-1.5" data-thesis-examples="1">
+-        {NICHE_EXAMPLES.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-example={x}>{x}</button>)}
+-      </p>
+-      <div className="grid grid-cols-2 gap-3">
+-        <label className="block min-w-0 text-sm font-medium">Stage
+-          <input name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={`mt-1 ${input}`} />
+-        </label>
+-        <label className="block min-w-0 text-sm font-medium">Geography
+-          <input name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={`mt-1 ${input}`} />
+-        </label>
++    <form onSubmit={send} className="flex flex-col gap-4" data-thesis-form="1" data-thesis-form-for={reviewer ? "reviewer" : "internal"}>
++      <div className="flex flex-col gap-1.5">
++        <Field id="thesis-niche" label={NICHE_LABEL}>
++          <input ref={box} id="thesis-niche" name="niche" type="text" required minLength={8} maxLength={400} autoComplete="off" placeholder={NICHE_PLACEHOLDER} value={niche}
++            onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={input} />
++        </Field>
++        <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
++        <p className="m-0 text-sm leading-snug" data-thesis-examples="1">Try: {words(NICHE_EXAMPLES, "example")}</p>
+       </div>
+-      <button type="submit" disabled={busy || closed} className="min-h-11 border border-accent bg-accent px-4 py-2 text-sm font-semibold text-white disabled:opacity-60" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
++      <Field id="thesis-stage" label="Stage">
++        <input id="thesis-stage" name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={input} />
++      </Field>
++      <Field id="thesis-geography" label="Geography">
++        <input id="thesis-geography" name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={input} />
++      </Field>
++      <button type="submit" disabled={busy || closed} className="min-h-[44px] w-full cursor-pointer border-0 bg-accent px-4 text-sm font-medium text-white disabled:cursor-default disabled:opacity-60" data-primary="1" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
+       {reviewer ? (
+         <p className="text-xs" data-thesis-left={left === null ? "day" : left}>
+           {reviewer.preview ? "Preview: this box starts no run."
+@@ -113,9 +124,7 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
+       {refusal ? (
+         <div role="alert" className="border border-accent bg-white px-3 py-2 text-sm" data-thesis-refused="1">
+           <p>{refusal.message}</p>
+-          <p className="mt-1.5 flex flex-wrap items-center gap-1.5" data-thesis-suggestions={refusal.suggestions.length}>
+-            {refusal.suggestions.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-suggestion={x}>{x}</button>)}
+-          </p>
++          <p className="mt-1.5 leading-snug" data-thesis-suggestions={refusal.suggestions.length}>{words(refusal.suggestions, "suggestion")}</p>
+           {reviewer ? null : (
+             <label className="mt-2 flex w-fit items-center gap-1.5 text-xs text-muted">
+               <input type="checkbox" checked={anyway} onChange={(e) => setAnyway(e.target.checked)} data-thesis-anyway="1" />{RUN_ANYWAY}
