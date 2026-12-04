@@ -113,7 +113,9 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - `ToolTabs` (the views): already plain text tabs with a cardinal underline, as ViewTabs draws; swap it only for
     one look across tools.
   - `TableLicenses` under the title (the grey list of tables and licenses): a Fold at the foot, its summary
-    "Tables and licenses" with the count the view reads (not typed here: read it from `GRID_VIEW_TABLES`).
+    "Tables and licenses" with the count the view reads (not typed here: read it from `GRID_VIEW_TABLES`). The hostile
+    read's G4 asks for this Fold too, and for the battery tables' names to leave it for a reviewer: the Fold moves
+    the list, it does not filter it.
   - The three figures with a grey paragraph each: HeadlineFigure (one figure, two secondary), the paragraphs into the
     hover card or cut.
   - Any table of figures on a view: CostTable.
