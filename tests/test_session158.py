@@ -639,12 +639,14 @@ class Crunchbase(unittest.TestCase):
         names = sorted(n for n in os.listdir(os.path.join(ROOT, "warehouse", "supabase", "migrations")) if "thesis" in n)
         # no migration of this session: no stored row is rewritten or removed. Session 169's 026 adds a column (null on every
         # stored run) and a function, and replaces nothing of 024 or 025 (site/scripts/test-thesis-niche.mjs checks it)
-        self.assertEqual(names, ["024_thesis.sql", "025_thesis_providers.sql", "026_thesis_gate.sql"])
+        self.assertEqual(names, ["024_thesis.sql", "025_thesis_providers.sql", "026_thesis_gate.sql", "041_thesis_reviewer_runs.sql",
+                                 "042_thesis_day_counts_page_runs.sql"])      # chain 805: a reviewer's runs; the page's day counts the page's runs (no row rewritten)
         for name in ("tie.py", "pages.py", "store.py", "providers.py"):
             self.assertNotIn("thesis_runs set", src("warehouse", "thesis", name), name)     # only run.py writes the runs table, and only the run it was given
         code = src("warehouse", "thesis", "run.py")
-        self.assertEqual(code.count("update public.thesis_runs set"), 3)                    # claim, finish, fail: each "where run_id = %s"
-        self.assertEqual(code.count("where run_id = %s"), 4)      # session 169: the fourth is gate_of's select, which writes nothing
+        # chain 805: the fourth update is the stage note of a running run (Careful.on_stage), "and status = 'running'"
+        self.assertEqual(code.count("update public.thesis_runs set"), 4)                    # claim, finish, fail, stage: each "where run_id = %s"
+        self.assertEqual(code.count("where run_id = %s"), 5)      # session 169: the fifth is gate_of's select, which writes nothing
 
     def test_no_connector_of_a_licensed_database_is_called_by_the_run(self):
         for name in ("run.py", "tie.py", "pages.py", "store.py", "providers.py"):

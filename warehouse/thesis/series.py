@@ -52,6 +52,7 @@ import datetime as dt
 import json
 import os
 import re
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -257,6 +258,13 @@ OUTSIDE = [
      "params": {"frequency": "annual", "data[0]": "price", "facets[stateid][]": "US", "facets[sectorid][]": "IND"}, "field": "price", "check": {"stateid": "US", "sectorid": "IND"}, "title_from": None},
     {"id": "eia:retail-sales:COM", "source": "EIA", "title": "US retail sales of electricity, commercial sector", "unit": "million kWh", "freq": "annual", "route": EIA_RETAIL,
      "params": {"frequency": "annual", "data[0]": "sales", "facets[stateid][]": "US", "facets[sectorid][]": "COM"}, "field": "sales", "check": {"stateid": "US", "sectorid": "COM"}, "title_from": None},
+]
+# Chain 805 (session 12401): FRED is set aside. The warehouse's license verdict on FRED (warehouse/metadata/
+# license_verdicts.csv, verdict 12) quotes its terms: without the Bank's prior written consent no one may "Store, cache,
+# or archive any portion of the FRED Services or FRED Content" or "incorporate any FRED Content in any database"; a
+# run's report keeps its series in the internal table thesis_runs, which is that. The warehouse's own FRED tables were
+# retired on the same verdict. The entries stay here, unused, for the day written consent is held.
+FRED_SET_ASIDE = [
     # FRED (session 175): monthly series of the Federal Reserve Bank of St. Louis's database, each by its id, the title
     # as FRED lists it (fredgraph.csv carries none)
     _fred("MCOILWTICO", "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma", "dollars per barrel"),
@@ -307,6 +315,37 @@ def _read(path):
     return pd.read_csv(path, skiprows=len(head), dtype=str, keep_default_na=False), "".join(head)
 
 
+# The ERW's own summaries a run may draw (chain 805), each by the variables that read plainly year by year, with the
+# words a chart's title needs. Left out: the cohort tables (a queue's requests by the year they entered, whose "active"
+# or "withdrawn" counts are the status now of that year's entrants, not a backlog), the forecasts' revisions and the
+# pipeline's snapshot cells: read by their column names alone they were misread (the runs of 4 December 2026).
+DERIVED_OK = {
+    "interconnection_queue_summary": {"mw_entered": "MW of requests entering the interconnection queue in the year",
+                                      "requests_entered": "requests entering the interconnection queue in the year",
+                                      "on_median_years_to_operation": "median years from request to operation, projects that began operating in the year"},
+    "interconnection_durations_summary": {"median_months": "median months from queue entry to operation, projects that began operating in the year",
+                                          "projects": "projects that began operating in the year, from the queue",
+                                          "mw": "MW that began operating in the year, from the queue"},
+    "interconnection_agreements_by_grid": {"mw_signed_in_year": "MW of interconnection agreements signed in the year",
+                                           "projects_signed_in_year": "interconnection agreements signed in the year"},
+    "grid_peak_vs_capacity": {"peak_demand_mw": "the year's peak hourly demand", "capacity_mw": "generating capacity online at the end of the year"},
+    "nuclear_fleet_status": {"capacity_mw": "nuclear capacity", "reactors": "reactors operating"},
+    "carbon_intensity_monthly": None,
+    "state_generation_mix_monthly": None,
+    "iso_curtailment_monthly": None,
+}
+
+
+def title_of(table, entity, variable):
+    """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
+    words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
+    what = words or variable.replace("_", " ")
+    where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
+    where = where.replace(":", ", ").replace("_", " ")
+    where = {"us": "United States", "US": "United States", "us, all": "United States, all technologies", "nus": "United States"}.get(where, where)
+    return f"{what}, {where}"
+
+
 def warehouse_catalog(table_dir, log=None):
     """[entry] for each entity and variable of the warehouse's public series tables of a monthly, weekly or annual
     interval held on this machine. An entry's id is erw:<table>|<entity>|<variable>."""
@@ -315,9 +354,11 @@ def warehouse_catalog(table_dir, log=None):
     if not table_dir or not os.path.exists(cov_path):
         return []
     cov = pd.read_csv(cov_path, dtype=str, keep_default_na=False)
-    # the source tables only: a derived table's rows are the ERW's own computations, read on their own pages
-    keep = cov[(cov["license"] == "public") & cov["interval"].isin(["P1M", "P1Y", "P1W"]) & (cov["derived"] == "no")
-               & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)]
+    # the source tables, and (chain 805) the ERW's own yearly and monthly summaries of the interconnection queues, the
+    # generator pipeline, demand growth, peak against capacity, carbon intensity and the nuclear fleet, each computed by
+    # a method note from public tables and read on its own page; their source line names the ERW table
+    keep = cov[(cov["license"] == "public") & cov["interval"].isin(["P1M", "P1Y", "P1W"])
+               & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(list(DERIVED_OK)))]
     out = []
     for _, c in keep.iterrows():
         path = os.path.join(table_dir, c["table"] + ".csv")
@@ -337,16 +378,158 @@ def warehouse_catalog(table_dir, log=None):
             if len(part) < MIN_POINTS:
                 continue
             ent, var = key[0], key[1]
+            allowed = DERIVED_OK.get(c["table"], None) if c["table"] in DERIVED_OK else None
+            if isinstance(allowed, dict) and var not in allowed:
+                continue
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
-                        "unit": key[2] if unit else "", "freq": c["interval"], "title": f"{var.replace('_', ' ')}, {ent}",
+                        "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
                         "span": f"{part['ts_utc'].min()[:10]} to {part['ts_utc'].max()[:10]}", "n": int(len(part))})
     if log:
         log(f"    warehouse catalog: {len(out)} series in {len(keep)} tables of the coverage file")
     return out
 
 
+# Chain 805 (session 12401): the runner of thesis.yml holds none of the warehouse's tables, so on it every trend was
+# drawn from the EIA alone (the run of 4 December 2026 at 09:23 UTC drew none of its five). The catalog of the
+# warehouse's series is therefore kept in this file, written on the data machine by build_catalog_file(); a runner
+# reads it, and a series it picks is pulled from the table restored from the archive bucket (pull(), _restore()).
+CATALOG_FILE = os.path.join(HERE, "warehouse_catalog.csv.gz")      # gzip: about 300 KB, not 3 MB of text in git
+CATALOG_COLUMNS = ["table", "entity", "variable", "unit", "freq", "span", "n"]      # the id is erw:<table>|<entity>|<variable>
+NARROW_TO = 150                 # the entries of the catalog one classification call reads (the whole is about 15,000)
+
+
+def build_catalog_file(table_dir, path=CATALOG_FILE, log=None):
+    """Write the warehouse's catalog, read from the tables in table_dir, to the file a runner reads. Returns its rows."""
+    import csv
+    import gzip
+    cat = warehouse_catalog(table_dir, log)
+    with gzip.open(path, "wt", encoding="utf-8", newline="") as f:
+        f.write("# Energy Research Warehouse (ERW), Thesis Builder: the warehouse's series a trend may be drawn with "
+                "(warehouse/thesis/series.py, build_catalog_file). One row a series of a public source table of a monthly, "
+                f"weekly or annual interval. Written {dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%M:%SZ} from the tables "
+                "on the data machine and docs coverage.csv; the values are read from the table itself when a run draws one.\n")
+        w = csv.DictWriter(f, fieldnames=CATALOG_COLUMNS, extrasaction="ignore")
+        w.writeheader()
+        for e in cat:
+            w.writerow(e)
+    return cat
+
+
+def file_catalog(path=CATALOG_FILE):
+    """The catalog as the file holds it ([] when there is no file)."""
+    import gzip
+    import pandas as pd
+    if not os.path.exists(path):
+        return []
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        df = pd.read_csv(f, skiprows=1, dtype=str, keep_default_na=False)      # one comment line, by count (a '#' may be in a name)
+    out = []
+    for r in df.to_dict("records"):
+        out.append({"id": f"erw:{r['table']}|{r['entity']}|{r['variable']}", "source": "ERW", "table": r["table"], "entity": r["entity"], "variable": r["variable"], "unit": r["unit"],
+                    "freq": r["freq"], "title": title_of(r["table"], r["entity"], r["variable"]), "span": r["span"], "n": int(r["n"] or 0)})
+    return out
+
+
+# The tables of US publishers, by the first word of the table's name (the coverage file holds no country). A table not
+# named here is offered after them when the run's geography is the United States or not given.
+US_PREFIXES = {"eia", "eia930", "eia861", "eia860", "eia860m", "eia923", "eia411", "eia861m", "ercot", "caiso", "nyiso", "isone", "spp", "pjm",
+               "miso", "ferc", "ferc714", "epa", "egrid", "lbnl", "nrc", "census", "ornl", "doe", "usgs", "usbr", "onrr", "boem", "bsee", "afdc",
+               "frb", "wapa", "bpa", "cftc", "msha", "blm", "carb", "cec", "noaa", "nrel", "nlr", "usace", "usaspending", "uswtdb", "uspvdb",
+               "usdm", "treasury", "fhwa", "fema", "irs", "hifld", "rggi", "rrc", "texas", "nhc", "ntd", "wfigs", "nrcs", "dbedt"}
+
+
+def is_us(table):
+    return str(table).split("_", 1)[0] in US_PREFIXES
+
+
+WORD = re.compile(r"[a-z][a-z0-9]{2,}")
+STOP = {"the", "and", "for", "with", "from", "that", "this", "into", "over", "are", "its", "per", "all", "not", "new", "use", "used",
+        "market", "markets", "growth", "share", "trend", "trends", "rising", "increase", "increasing", "demand", "year", "years", "total"}
+
+
+def _words(text):
+    out = set()
+    for w in WORD.findall(str(text).lower().replace("_", " ")):
+        if w in STOP:
+            continue
+        out.add(w[:-1] if len(w) > 4 and w.endswith("s") else w)
+    return out
+
+
+# Words of a niche that no series' name holds, and the words of the series that measure its subject (chain 805: the
+# datacenter niche of 4 December 2026 was offered only capacity factors). Added after the stop words are taken out.
+SYN = {
+    "datacenter": {"peak", "load", "interconnection", "queue", "commercial", "retail"},
+    "interconnection": {"queue", "agreement", "durations"},
+    "access": {"interconnection", "queue"},
+    "geothermal": {"geothermal"},
+}
+
+
+PLACE_WORDS = {"us", "u", "s", "united", "state", "states", "america", "american", "national", "all", "nation", "country", "eia", "erw"}
+
+
+def shares_subject(title, entry):
+    """Does the series name the trend's subject? At least one word of the trend's title (less the stop and place words)
+    in the series' title, table, entity or variable. Chain 805: a trend "Projects and wells in development" was drawn
+    with geothermal capacity in operation (the second geothermal run of 4 December 2026); such a pair is not drawn."""
+    want = _words(title) - PLACE_WORDS
+    have = _words(f"{entry.get('title', '')} {entry.get('table', '')} {entry.get('entity', '')} {entry.get('variable', '')}") - PLACE_WORDS
+    return bool(want & have)
+
+
+def narrow(cat, text, n=NARROW_TO, us_first=True, primary=""):
+    """The n entries of the catalog that share the most words with the primary text (the niche: each of its words counts
+    ten) and with the text (the notes or the trends), the outside entries always kept. us_first: a US publisher's table,
+    or a US-wide entity, ranks first. A long catalog cannot be read by one small call; nothing is picked here, only
+    fewer lines are offered."""
+    want, first = _words(text), _words(primary)
+    for w in list(first):
+        first |= SYN.get(w, set())
+    outside =[e for e in cat if e.get("source") != "ERW"]
+    scored = []
+    for e in cat:
+        if e.get("source") != "ERW":
+            continue
+        have = _words(f"{e.get('table', '')} {e.get('entity', '')} {e.get('variable', '')} {e.get('title', '')}")
+        hit = 10 * len(first & have) + len(want & have)
+        if not hit:
+            continue
+        us = 0
+        if us_first:
+            us = (2 if is_us(e.get("table")) else 0) + (1 if re.search(r"(^|[^a-z])(us|usa|nus|us-total|lower 48|us48|national)([^a-z]|$)", str(e.get("entity", "")).lower()) else 0)
+        scored.append((us > 0, hit, us, e.get("n", 0), e))
+    scored.sort(key=lambda x: (-int(x[0]), -x[1], -x[2], -x[3], x[4]["id"]))
+    return [s[4] for s in scored[:max(0, n - len(outside))]] + outside
+
+
 def catalog(table_dir, log=None):
-    return warehouse_catalog(table_dir, log) + [dict(e) for e in OUTSIDE]
+    here = warehouse_catalog(table_dir, log)
+    # With no table on the machine (the runner), the file's catalog is offered only when THESIS_CATALOG_FILE=1: a table
+    # is then rebuilt from the archive bucket, which took 12 minutes for a table of 374 rows on 4 December 2026, so five
+    # picks could pass the job's 40 minutes. Off, the runner offers the outside series alone, as before chain 805.
+    if not here and os.environ.get("THESIS_CATALOG_FILE") == "1":
+        here = file_catalog()
+        if log:
+            log(f"    warehouse catalog: no table on this machine; {len(here)} series from {os.path.relpath(CATALOG_FILE, ROOT)}")
+    elif not here and log:
+        log("    warehouse catalog: no table on this machine; the outside series alone are offered")
+    return here + [dict(e) for e in OUTSIDE]
+
+
+def _restore(table, table_dir, log=None):
+    """A table the runner does not hold, rebuilt from the archive bucket into table_dir (warehouse/archive/restore.py,
+    --from-bucket, the service key the runner holds). Raises when it cannot be rebuilt."""
+    import subprocess
+    os.makedirs(table_dir, exist_ok=True)
+    out = os.path.join(table_dir, table + ".csv")
+    p = subprocess.run([sys.executable, os.path.join(ROOT, "warehouse", "archive", "restore.py"), table, "--from-bucket", "--out", out],
+                       capture_output=True, text=True, timeout=600)
+    if p.returncode != 0 or not os.path.exists(out):
+        raise RuntimeError(f"the table {table} could not be rebuilt from the archive: {(p.stderr or p.stdout).strip()[-200:]}")
+    if log:
+        log(f"    {table}: rebuilt from the archive bucket for this run")
+    return out
 
 
 def lines(cat):
@@ -375,7 +558,10 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     src = entry["source"]
     if src == "ERW":
-        df, head = _read(os.path.join(table_dir, entry["table"] + ".csv"))
+        path = os.path.join(table_dir, entry["table"] + ".csv")
+        if not os.path.exists(path):
+            path = _restore(entry["table"], os.path.join(ROOT, "runs", "thesis_tables"), log)      # never into warehouse/output
+        df, head = _read(path)
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         if entry.get("unit") and "unit" in df.columns:
             part = part[part["unit"] == entry["unit"]]

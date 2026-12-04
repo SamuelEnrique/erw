@@ -1,0 +1,179 @@
+"""Chain 805 (lab-desktop window 2, sessions 12400 to 12599): Thesis Builder made ready for a reviewer, Ask on a page of
+its own, and the About, Data and Terms pages. What can be read without a model, a network or a build:
+
+- Thesis Builder: the reviewer's page and route (site/lib/thesis/access.ts, the route), the progress box and the showcase
+  (site/scripts/test-thesis-progress.mjs, run when the site's node_modules are there), the runner's subject check
+  (warehouse/thesis/series.py shares_subject) and the catalogue's plain titles.
+- Ask: /ask a page, not a redirect; the eight starters, none about a battery; a question in the address placed, never sent;
+  a reviewer's cap counted on the route.
+"""
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, "site")
+sys.path.insert(0, os.path.join(ROOT, "warehouse", "thesis"))
+
+
+def src(*p):
+    with open(os.path.join(ROOT, *p), encoding="utf-8") as f:
+        return f.read()
+
+
+class ThesisRunner(unittest.TestCase):
+    def test_a_series_is_drawn_only_beside_a_trend_that_names_its_subject(self):
+        import series as sr
+        cap = {"title": "time adjusted capacity, geothermal, all", "table": "eia_capacity_factors_annual", "entity": "eia_epa_cf:geothermal:all", "variable": "time_adjusted_capacity"}
+        self.assertTrue(sr.shares_subject("US geothermal capacity grew faster in 2020 to 2024", cap))
+        self.assertFalse(sr.shares_subject("Projects and wells in development", cap))     # the second geothermal run of 4 December
+        self.assertFalse(sr.shares_subject("United States national trends", cap))          # place words alone are no subject
+        run = src("warehouse", "thesis", "run.py")
+        self.assertIn("if e is not None and not sr.shares_subject(m1[\"trends\"][n - 1][\"title\"], e):", run)
+        # the house style is asked of every writer prompt that writes the report's own sentences (session 12407)
+        self.assertEqual(run.count("+ NEUTRAL + HOUSE"), 3)
+        self.assertIn('write \\"datacenter\\" as one word, and money as USD before the figure', run)
+
+    def test_the_queue_cohort_tables_are_offered_by_plain_variables_with_plain_titles(self):
+        import series as sr
+        self.assertNotIn("mw_active", sr.DERIVED_OK["interconnection_queue_summary"])        # a cohort's status now, not a backlog
+        self.assertNotIn("mw_withdrawn", sr.DERIVED_OK["interconnection_queue_summary"])
+        self.assertEqual(sr.title_of("interconnection_queue_summary", "queue:us:all", "mw_entered"),
+                         "MW of requests entering the interconnection queue in the year, United States, all technologies")
+
+    def test_fred_is_set_aside(self):
+        import series as sr
+        self.assertFalse(any(e.get("source") == "FRED" for e in sr.OUTSIDE))
+        self.assertTrue(all(e.get("source") == "FRED" for e in sr.FRED_SET_ASIDE))
+
+
+class ThesisInterrupted(unittest.TestCase):
+    """Chain 805, A2: a run interrupted halfway (a cancelled GitHub job sends SIGINT, then SIGTERM) is recorded as failed,
+    never left "running"; nothing is requested and no model is called."""
+
+    def test_an_interrupted_run_is_caught_and_a_signal_ends_as_a_failure(self):
+        import argparse
+        import importlib.util
+        import signal
+        import tempfile
+        old = os.environ.get("ERW_LEDGER")
+        os.environ["ERW_LEDGER"] = "0"
+        try:
+            name = "erw_thesis_run"
+            if name in sys.modules:
+                R = sys.modules[name]
+            else:
+                spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "warehouse", "thesis", "run.py"))
+                R = importlib.util.module_from_spec(spec)
+                sys.modules[name] = R
+                spec.loader.exec_module(R)
+            seen = []
+            real = R.execute_market
+            for boom in (KeyboardInterrupt, lambda: SystemExit("stopped by signal 15")):
+                def stub(*a, **k):
+                    raise boom()
+                R.execute_market = stub
+                try:
+                    with tempfile.TemporaryDirectory() as d:
+                        args = argparse.Namespace(max_usd=1.0, spent_file=None, landscape_from=None, landscape_only=False, state_dir=d, no_evidence=True)
+                        R.one(None, "20261204T000000Z-000000", "Interconnection software", "", "United States", args, seen.append)
+                finally:
+                    R.execute_market = real
+            self.assertEqual(sum(1 for line in seen if "FAILED" in line), 2)
+            with self.assertRaises(SystemExit):
+                R.stopped(signal.SIGTERM, None)
+        finally:
+            if old is None:
+                os.environ.pop("ERW_LEDGER", None)
+            else:
+                os.environ["ERW_LEDGER"] = old
+
+
+class ThesisDay(unittest.TestCase):
+    def test_the_pages_day_counts_the_pages_runs_only(self):
+        """Migration 042: a run stored by hand (run.py --store, inserted running, its two times one now()) does not use
+        the page's six runs a day; on 4 December sixteen such runs had closed the page to reviewers."""
+        m = src("warehouse", "supabase", "migrations", "042_thesis_day_counts_page_runs.sql")
+        self.assertIn("where (requested_at at time zone 'utc')::date = today and started_at is distinct from requested_at;", m)
+        self.assertIn("if n >= greatest(1, least(coalesce(p_per_day, 6), 24)) then", m)
+        self.assertIn("perform public.erw_dispatch('thesis.yml'", m)
+        run = src("warehouse", "thesis", "run.py")
+        self.assertIn("insert into public.thesis_runs (run_id, niche, stage, geography, status, started_at) values (%s, %s, %s, %s, 'running', now())", run)
+        self.assertNotIn(chr(0x2014), m)
+
+
+class ThesisPage(unittest.TestCase):
+    def test_a_reviewer_is_let_in_by_chain_800s_link_and_the_internal_view_as_before(self):
+        access = src("site", "lib", "thesis", "access.ts")
+        self.assertIn("return reviewerOf(jar.get(REVIEWER_COOKIE)?.value, process.env, new Date());", access)
+        self.assertIn("export const RUN_CAP_DEFAULT = THESIS_RUNS_PER_TOKEN;", access)
+        page = src("site", "app", "thesis", "page.tsx")
+        self.assertIn("if (!viewer) notFound();", page)
+        self.assertIn('{status === "done" && viewer.kind === "internal" ? <PitchbookPanel', page)   # no provider panel for a reviewer
+        self.assertIn("{internal ? (", page)                                                          # the runs table is the internal view's
+        route = src("site", "app", "api", "thesis", "run", "route.ts")
+        self.assertLess(route.index("if (!sameOrigin(req)) return hidden();"), route.index("internalOk(req.cookies.get(COOKIE)?.value)"))
+        self.assertLess(route.index('const rc = await reviewerCap(req, "thesis");'), route.index("submitBy(viewer.label"))
+
+    def test_the_node_tests(self):
+        node = shutil.which("node")
+        if not node or not os.path.isdir(os.path.join(SITE, "node_modules")):
+            self.skipTest("node or the site's node_modules is not here")
+        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs"):
+            r = subprocess.run([node, "--import", "./scripts/alias-register.mjs", f"scripts/{f}"], cwd=SITE, capture_output=True, text=True, timeout=180)
+            self.assertEqual(r.returncode, 0, f + "\n" + r.stdout[-2000:] + r.stderr[-2000:])
+
+
+class AskPage(unittest.TestCase):
+    def test_ask_is_a_page_and_carries_the_grid_and_the_question_without_sending_it(self):
+        page = src("site", "app", "ask", "page.tsx")
+        self.assertNotIn("redirect(", page)
+        self.assertIn("const g = asked && !held && asked.slug !== \"us48\" ? asked : null;", page)
+        form = src("site", "app", "ask", "AskWarehouse.tsx")
+        self.assertIn("const [q, setQ] = useState(initial);", form)
+        self.assertEqual(form.count('fetch("/api/ask"'), 1)
+        self.assertLess(form.index("async function send(e: React.FormEvent)"), form.index('fetch("/api/ask"'))   # only on Ask
+        self.assertIn("onClick={() => { setQ(x); box.current?.focus(); }}", form)                                # a starter is placed, not sent
+
+    def test_eight_starters_across_the_system_none_about_a_battery(self):
+        s = src("site", "lib", "chat", "starters.ts")
+        topics = re.findall(r'topic: "([^"]+)"', s)
+        self.assertEqual(topics, ["prices", "demand", "generation mix", "curtailment", "queues", "datacenters", "emissions", "across grids"])
+        for q in re.findall(r'question: "([^"]+)"', s):
+            self.assertNotRegex(q.lower(), r"batter|storage")
+
+    def test_every_answer_shows_its_tables_with_source_and_read_day(self):
+        form = src("site", "app", "ask", "AskWarehouse.tsx")
+        for words in ("data-ask-sources={citations.length}", "data-ask-read-day=", "<td className=\"py-1.5 pr-3\">{c.source_report || \"Not stated\"}</td>"):
+            self.assertIn(words, form)
+
+    def test_a_reviewers_questions_are_capped_on_the_route(self):
+        route = src("site", "app", "api", "ask", "route.ts")
+        self.assertIn('const rc = await reviewerCap(req, "ask");', route)
+        self.assertLess(route.index("site_ask_admit"), route.index('reviewerCap(req, "ask")'))
+        self.assertLess(route.index('reviewerCap(req, "ask")'), route.index("const qid = questionId();"))
+
+    def test_about_names_only_tools_a_reviewer_may_open(self):
+        about = src("site", "lib", "about.ts")
+        self.assertIn(".filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))", about)
+        # a table held whole (news_index) is neither counted nor named; one held for some grids only still is
+        self.assertIn("cat.filter((r) => !licenseNeeded(r.table_name) || licenseByGrid(r.table_name) || licenseByRow(r.table_name));", about)
+        self.assertIn("const names = new Set(open(cat).map((r) => r.table_name).filter((n) => !NEVER.test(n)));", about)
+        page = src("site", "app", "about", "page.tsx")
+        for words in ("Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.", 'id="glossary"', 'id="digest"', "/data/methods/periodicals"):
+            self.assertIn(words, page)
+        code = " ".join(l for l in page.splitlines() if not l.lstrip().startswith("//"))
+        self.assertNotRegex(code, r"(?i)batter")
+
+    def test_no_em_dash_in_the_files_of_this_chain(self):
+        for parts in (("site", "app", "ask", "page.tsx"), ("site", "app", "ask", "AskWarehouse.tsx"), ("site", "lib", "chat", "starters.ts"),
+                      ("site", "lib", "thesis", "access.ts"), ("site", "lib", "thesis", "progress.ts"), ("site", "lib", "thesis", "showcase.ts"),
+                      ("site", "scripts", "test-thesis-progress.mjs")):
+            self.assertNotIn(chr(0x2014), src(*parts), parts)
+
+
+if __name__ == "__main__":
+    unittest.main()

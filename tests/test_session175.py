@@ -24,15 +24,18 @@ def src(*parts):
 
 
 class TheCatalog(unittest.TestCase):
-    def test_fred_entries_are_in_the_outside_catalog(self):
-        fred = [e for e in SR.OUTSIDE if e["source"] == "FRED"]
+    def test_fred_entries_are_set_aside_and_not_offered(self):
+        # chain 805: the license verdict on FRED (warehouse/metadata/license_verdicts.csv, verdict 12) forbids storing its
+        # content without the Bank's written consent, and a run's report is stored; the entries are kept, unused
+        self.assertFalse([e for e in SR.OUTSIDE if e["source"] == "FRED"])
+        fred = SR.FRED_SET_ASIDE
         self.assertGreaterEqual(len(fred), 15)
         for e in fred:
             self.assertEqual(e["id"], "fred:" + e["series"])
             self.assertTrue(e["title"] and e["unit"] and e["freq"] == "monthly", e["id"])
-        ids = [e["id"] for e in SR.OUTSIDE]
+        ids = [e["id"] for e in SR.OUTSIDE + SR.FRED_SET_ASIDE]
         self.assertEqual(len(ids), len(set(ids)), "an id is used twice")
-        self.assertIn("fred:MHHNGSP", SR.BY_ID)
+        self.assertNotIn("fred:MHHNGSP", SR.BY_ID)
 
     def test_census_and_bls_stay_left_and_fred_does_not(self):
         self.assertEqual(set(SR.LEFT), {"BLS", "Census"})
