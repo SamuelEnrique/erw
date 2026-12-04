@@ -1,20 +1,23 @@
-"""Energy Research Warehouse (ERW), session 8901 (chain 507, part C): the four problem sets of the whole country, recomputed.
+"""Energy Research Warehouse (ERW), session 8901 (chain 507, part C): the problem sets that read committed page files,
+recomputed: the four of the whole country, your own balancing authority (session 8905) and the ERW forecast's report card
+(session 12005, chain 795).
 
 Run from the repository's root:
 
     python replication/problem_sets/replicate_country.py [--compare figures.json]
 
 It reads the committed page files the sets read (site/data/regions/trade/ten.json, site/data/regions/trade_matrix.json,
-site/data/regions/events/elliott_2022.json and uri_2021.json, site/data/resources/manifest.json, site/data/industry.json)
+site/data/regions/events/elliott_2022.json and uri_2021.json, site/data/resources/manifest.json, site/data/industry.json,
+site/data/regions/authority/*.json, site/data/predict/scores.json)
 with Python's json module alone, none of the site's code, and recomputes every figure of every answer by the sets' rules
 (the month, the years, the peak hour, the layer and the industries are found again here). It writes:
 
     replication/problem_sets/country_inputs.csv    every figure read from a file, as the JSON gives it (pos: a position of an
                                                    hourly series, for the peak hours), with its file and path
     replication/problem_sets/country_answers.csv   every figure of every question: read (equal to an input), calc (op of two
-                                                   figures) or max (the largest of a series), with its value
+                                                   figures), max or min (the largest or the smallest of a series), with its value
 
-replicate_country.do recomputes the calc and max rows from the inputs in Stata. With --compare, it reads the figures the
+replicate_country.do recomputes the calc, max and min rows from the inputs in Stata. With --compare, it reads the figures the
 site's own code builds (site/scripts/problem-sets-country-figures.mjs) and checks that every figure of every answer the
 site shows is one recomputed here, and every figure recomputed here is one the site shows in that question, each to a
 relative 1e-9. Exit 0 when all hold, 1 otherwise. No network, no model; no number typed.
@@ -58,6 +61,11 @@ class Sheet:
     def peak(self, s, q, name, series_name, values):
         best = max((i for i, v in enumerate(values) if isinstance(v, (int, float))), key=lambda i: (values[i], -i))
         self.answers.append({"set": s, "question": q, "figure": name, "kind": "max", "op": "", "a": series_name, "b": "", "value": values[best]})
+        return best
+
+    def trough(self, s, q, name, series_name, values):
+        best = min((i for i, v in enumerate(values) if isinstance(v, (int, float))), key=lambda i: (values[i], i))
+        self.answers.append({"set": s, "question": q, "figure": name, "kind": "min", "op": "", "a": series_name, "b": "", "value": values[best]})
         return best
 
     def calc(self, s, q, name, op, a, b):
@@ -272,6 +280,42 @@ def authority(sh):
     sh.read(S, "b7", "ll_tva", A, "large_loads/count", a["large_loads"]["count"]); sh.read(S, "b7", "ll_ercot", E, "large_loads/count", e["large_loads"]["count"])
 
 
+def card(sh):
+    """Session 12005 (chain 795, part E): the ERW forecast's report card (site/lib/problemsets/a-forecasts-report-card.ts),
+    from the score file /forecast draws. A row is found by its place, series, method, cut and key."""
+    S, F = "a-forecasts-report-card", "predict/scores.json"
+    d = load(F)
+    cols = d["rows_columns"]
+    rows = [dict(zip(cols, r)) for r in d["rows"] if r[cols.index("place")] in ("region-tex", "region-cal") and r[cols.index("series")] == "demand"]
+    TX, CA = "region-tex", "region-cal"
+
+    def row(place, method, cut, key=""):
+        hits = [r for r in rows if r["place"] == place and r["method"] == method and r["cut"] == cut and str("" if r["key"] is None else r["key"]) == key]
+        assert len(hits) == 1, (place, method, cut, key, len(hits))
+        return hits[0]
+
+    def where_of(place, method, cut, key, col):
+        return f"rows/@place={place}+series=demand+method={method}+cut={cut}+key={key}/{col}"
+
+    def at(q, name, place, method, cut, col="mape", key=""):
+        return sh.read(S, q, name, F, where_of(place, method, cut, key, col), row(place, method, cut, key)[col])
+
+    at("fx", "erw", TX, "erw", "all"); at("fx", "operator", TX, "operator", "all"); sh.calc(S, "fx", "diff", "diff", "erw", "operator")
+    at("f1", "erw", TX, "erw", "last_2_years", "mae"); at("f1", "operator", TX, "operator", "last_2_years", "mae"); sh.calc(S, "f1", "ratio", "ratio", "erw", "operator")
+    at("f2", "yesterday", TX, "yesterday", "all"); at("f2", "week_ago", TX, "week_ago", "all"); sh.calc(S, "f2", "diff", "diff", "week_ago", "yesterday")
+    # the hour of the day: 24 rows, key 0 to 23; the largest and the smallest, the first on a tie
+    hours = [row(TX, "erw", "hour", str(h))["mape"] for h in range(24)]
+    sh.series(S, "f3", "hour_series", F, where_of(TX, "erw", "hour", "0 to 23", "mape"), hours)
+    hi = sh.peak(S, "f3", "largest_of_24", "hour_series", hours)
+    lo = sh.trough(S, "f3", "smallest_of_24", "hour_series", hours)
+    at("f3", "largest", TX, "erw", "hour", key=str(hi)); at("f3", "smallest", TX, "erw", "hour", key=str(lo)); sh.calc(S, "f3", "ratio", "ratio", "largest", "smallest")
+    at("f4", "erw", TX, "erw", "top10"); at("f4", "operator", TX, "operator", "top10"); sh.calc(S, "f4", "diff", "diff", "erw", "operator")
+    at("f4", "erw_all", TX, "erw", "all")
+    at("f5", "erw_ca", CA, "erw", "all"); at("f5", "operator_ca", CA, "operator", "all"); sh.calc(S, "f5", "diff_ca", "diff", "erw_ca", "operator_ca")
+    at("f5", "erw_tx", TX, "erw", "all"); at("f5", "operator_tx", TX, "operator", "all"); sh.calc(S, "f5", "diff_tx", "diff", "erw_tx", "operator_tx")
+    at("f6", "all", TX, "erw", "all", "hours"); at("f6", "two_years", TX, "erw", "last_2_years", "hours"); sh.calc(S, "f6", "pct", "pct", "two_years", "all")
+
+
 def write(path, rows, cols, head):
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(head)
@@ -287,7 +331,7 @@ def close(a, b):
 
 def main(argv):
     sh = Sheet()
-    trade(sh); storm(sh); ground(sh); where(sh); authority(sh)  # session 8905: the fifth set
+    trade(sh); storm(sh); ground(sh); where(sh); authority(sh); card(sh)  # session 8905: the fifth set; session 12005: the report card
     note = "# Energy Research Warehouse (ERW), session 8901: written by replication/problem_sets/replicate_country.py from the committed page files under site/data (each row names its file and path); no number typed.\n"
     write(os.path.join(OUT, "country_inputs.csv"), sh.inputs, ["set", "question", "name", "pos", "value", "file", "path"], note)
     write(os.path.join(OUT, "country_answers.csv"), sh.answers, ["set", "question", "figure", "kind", "op", "a", "b", "value"], note)

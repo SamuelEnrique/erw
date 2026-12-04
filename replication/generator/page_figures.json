@@ -1,10 +1,10 @@
 {
- "_about": "What a generator earns: the figures the page shows for the months of the public hourly file (site/public/seller/erw_2026_generator_hourly.csv: ERCOT solar at HB_HUBAVG in real time, 2018-07 to 2026-10-03; the last twelve months 2025-10 to 2026-09), each with its check key (the page's check-values key, or the scenario's named cell) and the tolerance to which the replication must meet it (half of the page's last shown digit). Read from a built page's data cells by session 582 (docs/reviews/replications-2026-10-22.md); the NPV is at solar's 0.7 percent degradation (since session 298).",
+ "_about": "What a generator earns: the figures the page shows for the months of the public hourly file (site/public/seller/erw_2026_generator_hourly.csv: ERCOT solar at HB_HUBAVG in real time, 2018-07 to 2026-11-28; the last twelve months 2025-11 to 2026-10), each with its check key (the page's check-values key, or the scenario's named cell) and the tolerance to which the replication must meet it (half of the page's last shown digit). Written again by session 11808 (chain 790, 30 November 2026) from the replication mirror's numbers, which tests/test_session183_replication.py holds equal to the page's own library on the same files; first read from a built page's data cells by session 582 (docs/reviews/replications-2026-10-22.md); the NPV is at solar's 0.7 percent degradation (since session 298).",
  "figures": [
   {
    "name": "revenue, last twelve months, USD per kW",
    "key": "ms|G|twelve|revenue",
-   "page": 59.85,
+   "page": 58.54,
    "tolerance": 0.005,
    "field": "l12_kw"
   },
@@ -25,21 +25,21 @@
   {
    "name": "price received, USD per MWh",
    "key": "cap|ercot|HB_HUBAVG|rt|solar|l12|price",
-   "page": 23.27,
+   "page": 23.22,
    "tolerance": 0.005,
    "field": "price_received"
   },
   {
    "name": "flat average over the same hours, USD per MWh",
    "key": "cap|ercot|HB_HUBAVG|rt|solar|l12|flat",
-   "page": 32.17,
+   "page": 32.49,
    "tolerance": 0.005,
    "field": "flat_average"
   },
   {
    "name": "capture rate, percent of the flat average",
    "key": "cap|ercot|HB_HUBAVG|rt|solar|l12|rate",
-   "page": 72,
+   "page": 71,
    "tolerance": 0.5,
    "field": "capture_rate"
   },
@@ -53,35 +53,35 @@
   {
    "name": "debt coverage, last twelve months, times",
    "key": "mr|G|ttm_last",
-   "page": 0.67,
+   "page": 0.65,
    "tolerance": 0.005,
    "field": "cover"
   },
   {
    "name": "energy sold, last twelve months, MWh per MW",
    "key": "ms|G|twelve|energy",
-   "page": 2580,
+   "page": 2538,
    "tolerance": 0.5,
    "field": "l12_energy"
   },
   {
    "name": "contract price at which coverage reaches 1.25 times, USD per MWh",
    "key": "scenario A's contract price",
-   "page": 39.14,
+   "page": 39.78,
    "tolerance": 0.005,
    "field": "contract_price"
   },
   {
    "name": "NPV at the hurdle rate, USD million for 100 MW",
    "key": "scenario A's NPV",
-   "page": -76.66,
+   "page": -53.41,
    "tolerance": 0.005,
    "field": "npv_million"
   },
   {
    "name": "breakeven PPA price over the PPA term, USD per MWh",
    "key": "scenario A's breakeven PPA price",
-   "page": 61.5,
+   "page": 57.4,
    "tolerance": 0.005,
    "field": "breakeven_ppa"
   },

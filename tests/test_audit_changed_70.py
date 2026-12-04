@@ -53,11 +53,11 @@ class Measure(unittest.TestCase):
         self.assertEqual(held, 240)
         self.assertAlmostEqual(100 * held / P.hours, 2.74, places=2)
         # 240 hours do not make the whole 12 months' figure (session 11808, five-tools request 102: the floor)
-        self.assertEqual(sec["intensity"]["period"], P.label)
+        self.assertEqual(sec["intensity"]["period"], "2026-11-19..2026-11-28")   # row 206: the span held
         self.assertIsNone(sec["intensity"]["v"])
         self.assertIn("240 of the period's 8,760 hours held", sec["intensity"]["held"])
-        # held, as the five years beside it would be: no years line is printed
-        self.assertNotIn("years", sec["intensity"])
+        # the five years beside it are each null: they need 80 percent of their hours
+        self.assertTrue(all(v is None for v in sec["intensity"]["years"]["v"]))
 
 
 class Finding70(unittest.TestCase):

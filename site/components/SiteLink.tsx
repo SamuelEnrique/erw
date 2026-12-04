@@ -12,6 +12,8 @@ import { usePathname } from "next/navigation";
 import type { ComponentProps } from "react";
 import { useInternal } from "@/components/Internal";
 import { gated } from "@/lib/release";
+import { useReviewer } from "@/components/Reviewer";
+import { reviewerMay } from "@/lib/reviewer";
 
 // Session 88: /battery/customer promises that nothing typed is sent. The browser proof (scripts/check-no-request.mjs)
 // caught the footer's links prefetching when the result made the page taller; on that page too the shared links do not.
@@ -34,6 +36,11 @@ export function SiteLink({ gate = "label", ...props }: ComponentProps<typeof Lin
   const path = usePathname();
   const internal = useInternal();
   const href = typeof props.href === "string" ? props.href : (props.href.pathname ?? "");
+  // session 12201 (chain 800, part B): for a reviewer a listed page is a link and any other is plain text, unlabelled
+  const reviewer = useReviewer() && !internal;
+  if (reviewer && href === "/") return <Link {...props} href="/start" />;  // the mark goes to the start page
+  if (reviewer && gated(href) && reviewerMay(href)) return <Link {...props} prefetch={noPrefetch(path) ? false : props.prefetch} />;
+  if (reviewer && gated(href)) return <span className={`${props.className ?? ""} gate-plain`}>{props.children}</span>;
   if (!internal && gated(href)) {
     return (
       <span className={`${props.className ?? ""} ${gate === "plain" ? "gate-plain" : "gate-review"}`} aria-disabled="true" title={typeof props.title === "string" ? props.title : undefined}>

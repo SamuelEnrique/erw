@@ -11,8 +11,8 @@
 // The set states what was forecast and how it scored. Where the ERW forecast scored worse it is written as it is: the
 // rules below choose the places, the cuts and the hours, and none of them looks at who scored better.
 //
-// A waiting set (lib/problems.ts, WAITING_SETS): it has its page, and is in no index and no dated edition until the
-// owner approves it.
+// Listed with the others (lib/problems.ts, SETS): decided by Samuel, 30 November 2026. A waiting set until then. Its replication:
+// replication/problem_sets/replicate_country.py and replicate_country.do.
 import type { Question } from "@/lib/problems";
 import { calc, fig, open, type Built, type Meta, type SetGuide } from "./common";
 

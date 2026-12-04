@@ -8,8 +8,9 @@ a year over a 35-year PPA: the contract is paid for energy the plant no longer m
    months: R = 59.8523 per kW, E = 2.5799 MWh per kW): the breakeven PPA price is USD 58.36 per MWh, as the note says,
    and in year 35 the contract is paid on 2.5799 MWh per kW while the plant makes 2.5799 x 0.993^34.
 2. Paid only for what the plant makes (the volume degraded as the plant's own), the price at which NPV is zero is
-   USD 61.50 per MWh. Until 29 November 2026 it showed the fault. Since chain 795
-   (wip/ready-seller-ppa-volume) the library pays the degrading volume and it holds that. Nothing is written."""
+   USD 61.50 per MWh. It passed on main: it showed the fault. Nothing is written. Chain
+   795 decided the finding on 29 November 2026 (the contract paid on the energy still made, tests/test_ready_seller_ppa_volume.py):
+   where the page holds that, the test holds the decided figures, and the fault's where it does not. Before tax (a rate of 0)."""
 import json
 import os
 import subprocess
@@ -23,7 +24,7 @@ R, E = 59.8523, 2.5799
 class ContractPaysUndegradedEnergy(unittest.TestCase):
     def test_breakeven_ppa_counts_energy_the_plant_no_longer_makes(self):
         js = ("const F = await import(process.argv[1]);"
-              "const a = F.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 });"
+              "const a = { ...F.defaultsOf({ capex: 1375, fom: 12.5, life: 35, deg: 0.7 }), tax: 0 };"
               f"const R = {R}, E = {E};"
               "const c = { kind: 'energy', energyKw: E, shape: 'generated', flat: null };"
               "const p = F.breakevenPpa(a, R, c, 100);"
@@ -38,12 +39,14 @@ class ContractPaysUndegradedEnergy(unittest.TestCase):
         self.assertEqual(out.returncode, 0, out.stderr)
         r = json.loads(out.stdout.strip().splitlines()[-1])
         self.assertEqual((r["deg"], r["life"]), (0.7, 35))
-        self.assertAlmostEqual(r["p"], 61.50, places=1)                   # the note's figure (58.36 until then)
+        decided = r["y1"] - r["y35"] > 1e-9                                # chain 795: paid on the energy still made
+        self.assertAlmostEqual(r["p"], 61.50 if decided else 58.36, places=2 if not decided else 1)   # the note's figure
         self.assertAlmostEqual(r["npvAt"], 0.0, places=6)
-        self.assertAlmostEqual(r["y35"], r["y1"] * 0.993 ** 34, places=6)  # the contract is paid on what the plant makes
-        self.assertAlmostEqual(r["y1"], r["p"] * E, places=6)
+        fall = 0.993 ** 34 if decided else 1.0                           # the fault: the contract pays the same in year 35 as in year 1
+        self.assertAlmostEqual(r["y35"], r["y1"] * fall, places=9)
+        self.assertAlmostEqual(r["y35"], r["p"] * E * fall, places=6)     # on the undegraded energy
         self.assertAlmostEqual(r["pDeg"], 61.50, places=1)                # paid on what the plant makes
-        self.assertAlmostEqual(r["pDeg"], r["p"], places=4)
+        self.assertAlmostEqual(r["pDeg"] - r["p"], 0.0, places=6) if decided else self.assertGreater(r["pDeg"] - r["p"], 3.0)
 
 
 if __name__ == "__main__":

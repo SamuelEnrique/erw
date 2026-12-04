@@ -44,6 +44,14 @@ class RetiredBeforeTheWindow(unittest.TestCase):
         self.assertEqual((added["energy_capacity_mwh"], added["vintage"]), ("", "2026-09"))
         self.assertIs(sb.earlier_batteries(None, op, rt), rt)
 
+    def test_no_build_without_the_list(self):
+        # session 12006: GitHub's daily run builds this table and no step of it builds the list, so the run restores the
+        # list, and the builder without it leaves the table as it is (until then it built one without these batteries)
+        d = read("warehouse", "run_daily.sh")
+        self.assertIn("restore_tables.py eia860m_retired_generators_all energy_deals energy_deals_evidence --no-redivis", d)
+        self.assertLess(d.index("restore_tables.py eia860m_retired_generators_all"), d.index("run_other storage_buildout "))
+        self.assertIn("missing = [t for t in [*INPUTS.values(), RETIRED_ALL] if not", read("warehouse", "derived", "storage_buildout.py"))
+
     def test_the_builder_and_the_words(self):
         b = read("warehouse", "derived", "storage_buildout.py")
         self.assertIn('RETIRED_ALL = "eia860m_retired_generators_all"', b)

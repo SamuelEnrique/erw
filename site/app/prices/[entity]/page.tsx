@@ -118,8 +118,8 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
         <LineChart lines={lines} unit="USD/MWh" ariaLabel={`${entity} real-time and day-ahead prices, last 30 days`} />
       ) : null}
       {/* session 7539 (the read, row 7): the words were "the ERW has no SPP real-time series table", untrue since the live
-          set has held SPP's 15-minute real-time hub prices in iso_rtm_hub_prices (24 September 2026); site/data/markets.json
-          still names none for SPP, so this page draws none (the read's ruling, row 14) */}
+          set has held SPP's 15-minute real-time hub prices in iso_rtm_hub_prices (24 September 2026). Samuel's ruling of 30
+          November 2026 (row 14 of that read): site/data/markets.json names the table, so SPP's hub pages draw it */}
       {!m.rt ? <NoData what="real time" reason={`this page draws no ${m.iso} real-time series: site/data/markets.json names no real-time table for ${m.iso}, so only the latest interval (above, from latest_prices) is shown`} /> : null}
       {rt && !rt.ok ? <NoData what="real time" reason={rt.reason} /> : null}
       {!da.ok ? <NoData what="day-ahead" reason={da.reason} /> : null}

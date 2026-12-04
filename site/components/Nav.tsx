@@ -7,7 +7,7 @@
 // Session 203 (the roadmap's ruling of 12 October 2026): the menus are Economics, Grid, Infrastructure, Analysis, Games
 // and About. A menu may end with a sub-group: a short list under its own name (Economics: "Infrastructure Economics"),
 // or a line of short links (Grid: "Your grid"). The group marked aside (Energy Digest, Roundup, Email) is not a menu:
-// its three links stand at the right of the header, in grey. A page's name here is its short menu name where it has
+// its three links stand at the right of the header, in grey, and not at all while NEWSLETTERS_PAUSED (lib/pages.ts). A page's name here is its short menu name where it has
 // one (lib/pages.ts, menu). On a phone the header wraps: the menus on their lines, the three grey links on their own.
 // Session 412 (the accessibility pass): the page in view is marked aria-current="page" in the menus too, where only its
 // color said so (WCAG 1.3.1); the grey links at the right carried it already.
@@ -15,15 +15,24 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 46: no pre
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useInternal } from "@/components/Internal";
-import { GROUPS, type Page } from "@/lib/pages";
+import { useReviewer } from "@/components/Reviewer";
+import { reviewerMay } from "@/lib/reviewer";
+import { GROUPS, NEWSLETTERS_PAUSED, type Page } from "@/lib/pages";
 
 const name = (p: Page) => p.menu ?? p.label;
 const MENUS = GROUPS.filter((g) => !g.aside);
 const ASIDE = GROUPS.filter((g) => g.aside).flatMap((g) => g.pages);
+// session 12201 (chain 800, part B): a reviewer's menu holds only the pages the reviewer link opens (lib/reviewer.ts): no
+// greyed entry, no empty menu, and none of the three grey links at the right
+const REVIEWER_MENUS = MENUS.map((g) => {
+  const sub = g.sub ? { ...g.sub, pages: g.sub.pages.filter((p) => reviewerMay(p.href)) } : undefined;
+  return { ...g, pages: g.pages.filter((p) => reviewerMay(p.href)), sub: sub && sub.pages.length > 0 ? sub : undefined };
+}).filter((g) => g.pages.length + (g.sub?.pages.length ?? 0) > 0);
 
 export function Nav() {
   const path = usePathname();
   const internal = useInternal();  // session 67: the release gate's internal view (lib/release.ts)
+  const reviewer = useReviewer() && !internal;  // session 12201: the reviewer link's view
   const box = useRef<HTMLElement>(null);
   useEffect(() => {
     box.current?.querySelectorAll("details[open]").forEach((d) => d.removeAttribute("open"));
@@ -36,7 +45,7 @@ export function Nav() {
   };
   return (
     <nav ref={box} className="relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Site">
-      {MENUS.map((g, gi) => {
+      {(reviewer ? REVIEWER_MENUS : MENUS).map((g, gi) => {
         const here = [...g.pages, ...(g.sub?.pages ?? [])].some((p) => path === p.href || path.startsWith(p.href + "/"));
         if (g.pages.length === 1) {
           const p = g.pages[0];
@@ -91,8 +100,8 @@ export function Nav() {
           </details>
         );
       })}
-      {ASIDE.length ? (
-        <span className="nav-aside ml-auto flex flex-wrap gap-x-4" data-nav-aside="1">
+      {ASIDE.length && !NEWSLETTERS_PAUSED ? (
+        <span hidden={reviewer} className="nav-aside ml-auto flex flex-wrap gap-x-4" data-nav-aside="1">
           {/* session 423: 24 px tall (WCAG 2.2, 2.5.8): at 390 px the aside wraps to a row of its own between the menus and
               the internal line, and its 20 px links' circles met theirs (scripts/check-targets.mjs) */}
           {ASIDE.map((p) => (

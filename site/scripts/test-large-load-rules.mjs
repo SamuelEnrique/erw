@@ -18,7 +18,7 @@ ok(L.dateWords("2026-10-08") === "2026-10-08" && L.dateWords("2026-10") === "202
 
 // the file and its counts
 ok(file.rules.length === 101 && file.held_rules.length === 23 && all.length === 124, "101 public rules and 23 held: 124 lines");
-ok(file.changes.length === 94 && file.held_changes.length === 4 && file.laws.length === 27 && file.held_laws.length === 1, "94 changes and 4 held; 27 laws and 1 held");
+ok(file.changes.length === 95 && file.held_changes.length === 4 && file.laws.length === 27 && file.held_laws.length === 1, "95 changes and 4 held (94 before session 11416 loaded Rhode Island's order of 20 November); 27 laws and 1 held");
 ok(L.FIELDS.length === 8 && L.FIELDS.every((f) => file.fields.includes(f)) && file.fields.every((f) => L.FIELDS.includes(f)), "the eight fields are the file's");
 ok(file.rules.every((r) => L.RULE_STATUSES.includes(r.status)) && file.laws.every((l) => L.LAW_STATUSES.includes(l.status)), "every status is one the page words");
 ok(file.rules.every((r) => L.GRID_KEYS.includes(r.grid)) && file.held_rules.every((r) => L.GRID_KEYS.includes(r.grid)), "every grid is one the filter names");
@@ -26,8 +26,8 @@ ok(file.changes.every((c) => L.CHANGE_GROUPS.some(([k]) => k === c.group)) && fi
 for (const s of L.RULE_STATUSES) ok(L.largeLoadStat(file, `largeload|rules|status|${s}`) === (file.counts.rules[s] ?? 0), `the count of rules ${s} is the file's (${file.counts.rules[s] ?? 0})`);
 for (const s of L.LAW_STATUSES) ok(L.largeLoadStat(file, `largeload|laws|status|${s}`) === (file.counts.laws[s] ?? 0), `the count of laws ${s} is the file's (${file.counts.laws[s] ?? 0})`);
 ok(L.largeLoadStat(file, "largeload|rules|all") === 124 && L.largeLoadStat(file, "largeload|rules|public") === 101 && L.largeLoadStat(file, "largeload|rules|held") === 23, "the rule counts: all, public, held");
-ok(L.largeLoadStat(file, "largeload|changes|public") === 94 && L.largeLoadStat(file, "largeload|changes|held") === 4 && L.largeLoadStat(file, "largeload|laws|public") === 27 && L.largeLoadStat(file, "largeload|laws|held") === 1, "the change and law counts");
-ok(L.CHANGE_GROUPS.reduce((s, [k]) => s + L.largeLoadStat(file, `largeload|changes|group|${k}`), 0) === 94, "the changes by region sum to 94");
+ok(L.largeLoadStat(file, "largeload|changes|public") === 95 && L.largeLoadStat(file, "largeload|changes|held") === 4 && L.largeLoadStat(file, "largeload|laws|public") === 27 && L.largeLoadStat(file, "largeload|laws|held") === 1, "the change and law counts");
+ok(L.CHANGE_GROUPS.reduce((s, [k]) => s + L.largeLoadStat(file, `largeload|changes|group|${k}`), 0) === 95, "the changes by region sum to 95");
 ok(L.largeLoadStat(file, "largeload|rules|state|TX") === all.filter((r) => /\bTX\b/.test(r.state)).length && L.largeLoadStat(file, "largeload|rules|state|TX") >= 8, "the rules of a state count public and held");
 ok(L.largeLoadStat(file, "allgrids|x") === undefined && L.largeLoadStat(file, "largeload|rules|nothing") === undefined, "a key that is not the section's is no figure");
 
@@ -88,7 +88,7 @@ const aff = {};
 for (const c of file.changes) { const a = L.affectsOf(file, c); aff[a.kind] = (aff[a.kind] ?? 0) + 1; }
 ok(aff.rule > 40 && aff.registry >= 5 && aff.new >= 1 && !aff.none, `every change names a rule, a registry file or a new rule: ${JSON.stringify(aff)}`);
 ok(file.changes.every((c, i) => i === 0 || file.changes[i - 1].date >= c.date), "the changes are newest first");
-ok(L.filterChanges(file.changes, ["south_changes"]).length === L.largeLoadStat(file, "largeload|changes|group|south_changes") && L.filterChanges(file.changes, []).length === 94, "the changes by region");
+ok(L.filterChanges(file.changes, ["south_changes"]).length === L.largeLoadStat(file, "largeload|changes|group|south_changes") && L.filterChanges(file.changes, []).length === 95, "the changes by region");
 ok(L.filterChanges(file.changes, [], ["TX"]).every((c) => L.statesOf(c.state).includes("TX")), "the changes of a state");
 ok(file.held_changes.every((h) => L.CHANGE_GROUPS.some(([k]) => h.id.startsWith(`${k}-`))), "a held change's region is read from its id");
 
@@ -133,7 +133,7 @@ const heldLines = rows.filter((x) => x[col("license")] === "internal");
 ok(heldLines.length === 23 && heldLines.every((x) => L.FIELDS.every((f) => x[col(f)] === L.LICENSE_NEEDED && x[col(`${f}_cite`)] === "") && x[col("source_url")] === "" && x[col("notes")] === "" && x[col("rule")] === L.LICENSE_NEEDED), "a held row's CSV line is its id, utility and place; every other cell license needed or empty");
 ok(L.rulesCsv(tx, file, "x").split("\n").length === tx.length + 3, "the CSV holds the rows shown");
 const ccsv = parse(L.changesCsv(file.changes, file, "x").replace(/^[^\n]*\n/, ""));
-ok(ccsv[0].join() === L.CHANGE_CSV_COLS.join() && ccsv.length === 95 && ccsv.every((r) => r.length === L.CHANGE_CSV_COLS.length) && ccsv[1][L.CHANGE_CSV_COLS.indexOf("what")] === file.changes[0].what, "the changes' CSV");
+ok(ccsv[0].join() === L.CHANGE_CSV_COLS.join() &&  ccsv.length === 96 && ccsv.every((r) => r.length === L.CHANGE_CSV_COLS.length) && ccsv[1][L.CHANGE_CSV_COLS.indexOf("what")] === file.changes[0].what, "the changes' CSV");
 const lcsv = parse(L.lawsCsv(file.laws, file.held_laws, file, "x").replace(/^[^\n]*\n/, ""));
 ok(lcsv[0].join() === L.LAW_CSV_COLS.join() && lcsv.length === 29 && lcsv.every((r) => r.length === L.LAW_CSV_COLS.length) && lcsv[28][L.LAW_CSV_COLS.indexOf("requirements")] === L.LICENSE_NEEDED, "the laws' CSV, the held law license needed");
 ok(L.pythonReader("x.csv", L.RULE_CSV_COLS, "w").includes('pd.read_csv("x.csv", comment="#"') && L.stataReader("x.csv", L.RULE_CSV_COLS, "w").includes("varnames(2) rowrange(3)") && L.pythonReader("x.csv", L.RULE_CSV_COLS, "w").includes("collateral_cite"), "the readers skip the provenance line and name the columns");

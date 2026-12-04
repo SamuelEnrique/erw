@@ -99,7 +99,9 @@ check(page.html.includes("/data/methods/datacenter_pays_algorithm") && page.html
   "the page names its Method note (datacenter_pays_algorithm) and its one line of what the model cannot see links the note's list; no other method prose on its face");
 check(/data-grid="miso"[^>]*data-open="0"[\s\S]{0,400}?paused while terms are reviewed/.test(html) && /data-grid="pjm"[^>]*data-open="0"[\s\S]{0,400}?licensed source needed/.test(html)
   && /<input[^>]*disabled=""[^>]*value="miso"|value="miso"[^>]*disabled=""/.test(html), 'MISO reads "paused while terms are reviewed" and PJM "licensed source needed"; neither can be chosen');
-check(["ercot", "caiso", "nyiso", "isone", "spp"].every((g) => new RegExp(`data-grid="${g}"[^>]*data-open="1"`).test(html)), "the five public grids can each be chosen");
+check(["ercot", "caiso", "spp"].every((g) => new RegExp(`data-grid="${g}"[^>]*data-open="1"`).test(html)), "the three public grids can each be chosen");
+// chain 795, 30 November 2026: New York's and New England's prices are held for a license
+check(["nyiso", "isone"].every((g) => new RegExp(`data-grid="${g}"[^>]*data-open="0"[\\s\\S]{0,400}?license needed`).test(html) && !(g in index.grids)), 'New York and New England read "license needed" and neither can be chosen');
 {
   // session 163's two lines, in the download since session 213
   const inLine = cell(T, "how_soon", "large_load_in_line", "mw"), waits = cell(T, "waits", "state", "words");
@@ -141,9 +143,7 @@ for (const [q, grid, region, buy, x] of [
     // words they do not). Since session 213 the placeholder is the download's row, with the reason beside it, and the
     // waits New York's own copies measure are there too
     const TN = await tablesOf("?grid=nyiso");
-    const line = cell(TN, "how_soon", "large_load_in_line", "mw");
-    check(!!line && line.value === "" && line.note.startsWith(`${q.words}: ${q.why.slice(0, 60)}`) && TN.some((r) => r.table === "waits" && r.column === "measured_here" && r.value),
-      `New York's load in line reads "${q.words}", with the reason beside it, and its waits are measured (the download, tables.csv)`);
+    check(TN.some((r) => r.table === "waits" && r.column === "measured_here" && r.value), "New York's waits are measured (the download, tables.csv); its load in line is drawn nowhere (the grid is blank since 30 November 2026)");
     check(!("rows" in q) && !("zones" in q) && !("total" in q) && !/New York(&#x27;|')s load in line, request by request/.test(nyh) && !/data-nyload-zone=/.test(nyh),
       "no request, zone or megawatt of NYISO's load queue is on the page or in its file");
   } else check(false, "data/nyiso_load_queue.json says NYISO's rows may be shown: this check describes the page that does not show them (session 149)");
@@ -200,10 +200,6 @@ for (const [q, grid, region, buy, x] of [
   const lib = cf ? cleanShare(expandSeries(cf.clean, cf.hours), ruled.prices.get(cyear), ruled.weights.get(cyear)) : null;
   check(!!lib && own.value === two(lib.load) && own.note.includes(`a flat load over the same hours ${two(lib.flat)}`),
     `this load's own hours met ${lib ? two(lib.load) : "?"} percent carbon-free generation in ${cyear} (a flat load over the same hours: ${lib ? two(lib.flat) : "?"}), in the download${lib && own.value !== two(lib.load) ? ` (the download says ${own.value})` : ""}`);
-  const TI = await tablesOf("?grid=isone&buy=da");
-  const neT = cell(TI, "power_there", "hours_tight", "hours"), neD = cell(TI, "power_there", "demand_by_region", "average_mw");
-  check(!!neT && !!neD && neT.value === "" && neD.value === "" && [neT, neD].every((r) => /held internally and nothing of it is shown/.test(r.note)) && !("demand" in index.grids.isone && Object.keys(index.grids.isone.demand).length),
-    "ISO-NE's demand is held internally: the download's rows say so and state no figure, and the site's files hold none of it");
   const TS = await tablesOf("?grid=spp");
   const spT = cell(TS, "power_there", "hours_tight", "hours");
   check(!!spT && spT.value === "" && /not held for SPP/.test(spT.note), "SPP, whose hourly demand was not pulled: its tight hours are not counted, and the download says so");

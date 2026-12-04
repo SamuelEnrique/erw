@@ -111,3 +111,7 @@ by the buyer. Prices at a load's own node or zone. PJM's and MISO's cost.
   Texas, 3.6 in California, 2.0 in SPP, 1.4 in New England, 1.1 in MISO, 1.0 in PJM, 0.8 in New York. Cost at the
   day-ahead hub price down 11.5 percent in California, 9.8 in SPP, 8.2 in Texas, 3.7 in New York, 3.5 in New
   England.
+
+**New York's and New England's costs are not in the site's copy since 30 November 2026** (the owner's yes of 30 November 2026, item 2 of `docs/reviews/for-samuel-2026-11-30.md`): they are computed from
+prices held for a license. `mix_clean.py` writes their months and years without any cost figure and with the words "license
+needed" in place (`held_cost`, `without_cost`); their carbon figures rest on EIA's public data and stay. The table keeps both.

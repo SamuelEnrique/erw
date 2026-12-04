@@ -93,11 +93,11 @@ class Carbon(unittest.TestCase):
             self.assertIsNone(r["hourly"])   # a datacenter runs every hour: the annual rate
 
     def test_the_electrolyzer_gets_the_hourly_rate_where_held(self):
-        for rid in ("ercot:HB_HUBAVG", "caiso:TH_SP15_GEN-APND", "nyiso:N.Y.C."):
+        for rid in ("ercot:HB_HUBAVG", "caiso:TH_SP15_GEN-APND"):
             h = self.o[f"electrolyzer|{rid}"]["hourly"]
             self.assertIsNotNone(h, rid)
             self.assertGreaterEqual(h["hours"], 0.9 * h["of"])
-        for rid in ("pjm:grid", "miso:INDIANA.HUB"):
+        for rid in ("pjm:grid", "miso:INDIANA.HUB", "nyiso:N.Y.C."):   # chain 795, 30 November 2026: no price of New York's, so no hours run
             self.assertIsNone(self.o[f"electrolyzer|{rid}"]["hourly"], rid)
 
     def test_the_tab_draws_the_keys(self):

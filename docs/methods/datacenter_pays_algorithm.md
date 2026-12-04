@@ -4,7 +4,7 @@ Energy Research Warehouse (ERW), session 190, 11 October 2026. Written for sign-
 
 Downloads, the default case hour by hour: [erw_2026_datacenter_hourly.csv](/datacenter/erw_2026_datacenter_hourly.csv), [the Stata do-file](/datacenter/erw_2026_datacenter_replication.do) and [its Python mirror](/datacenter/erw_2026_datacenter_replication.py). Section 8.
 
-**The default case**, used for every example below: ERCOT, the North load zone (`LZ_NORTH`), a flat load of 100 MW, bought in real time, 1.3 kW per GPU, an overhead ratio of 1.56. With the page's files built on 10 October 2026 the page shows: USD 33.73 per MWh over the last twelve months (October 2025 to September 2026), USD 29.55 million for 876,000 MWh; a bad month of USD 37.88 per MWh (August 2026, of 36 months); USD 0.0684 per GPU-hour, 49,310 GPUs; the hub beside the zone (`HB_NORTH`) at USD 32.51, so the zone is 1.22 above its hub.
+**The default case**, used for every example below: ERCOT, the North load zone (`LZ_NORTH`), a flat load of 100 MW, bought in real time, 1.275 kW per GPU, an overhead ratio of 1.56. With the page's files built on 10 October 2026 the page shows: USD 33.73 per MWh over the last twelve months (October 2025 to September 2026), USD 29.55 million for 876,000 MWh; a bad month of USD 37.88 per MWh (August 2026, of 36 months); USD 0.0671 per GPU-hour, 50,277 GPUs; the hub beside the zone (`HB_NORTH`) at USD 32.51, so the zone is 1.22 above its hub.
 
 **The files these figures are of** (session 199). The page's files are rebuilt every day and the page shows the day's; the figures quoted in this note are those of the build of 10 October 2026 and stay so. What they need of that build is kept in `docs/methods/figures/2026-10-10/datacenter_pays_inputs.json` (the default case's months, and the hours of 2025 and 2026 that a flexible load's figures need), and `tests/test_session190.py` recomputes them from that file with the page's own library.
 
@@ -33,7 +33,7 @@ All are in the address, each bounded and defaulted (`inputsOf`). The contract's 
 | `pct` (with `share`) | 5 | 0 to 100 | percent of hours the load may be off |
 | `shift` (with `shift`) | 20 | 0 to 50 | percent of each day's energy moved |
 | `buy` | `rt` | `rt`, `da` | the market the load pays. When the address names no market and real time holds no twelve counted months but day-ahead does, day-ahead is shown |
-| `gpu` | 1.3 kW | 0.05 to 20 | the GPU-hour figure and the GPU count only |
+| `gpu` | 1.275 kW | 0.05 to 20 | the GPU-hour figure and the GPU count only |
 | `pue` | 1.56 | 1 to 3 | the same two |
 
 Anything outside its bounds is clipped; anything unreadable takes the default.
@@ -91,7 +91,7 @@ For each calendar month of standard time (`monthsOfYear`), over the hours whose 
 
 ### 4.2 The summary sentence
 
-"A flat 100 MW load at LZ_NORTH in ERCOT, buying real time, paid USD 33.73 per MWh over the last twelve months, USD 29.55 million in all: USD 0.0684 per GPU-hour for power alone."
+"A flat 100 MW load at LZ_NORTH in ERCOT, buying real time, paid USD 33.73 per MWh over the last twelve months, USD 29.55 million in all: USD 0.0671 per GPU-hour for power alone."
 
 - **Per MWh** = the last twelve months' sum of `cost` / sum of `energy`.
 - **In all** = sum of `cost` x MW, printed in millions or billions with at most two decimals.
@@ -132,11 +132,11 @@ As 4.2. The note under it: the cost in USD, the energy in MWh (sum of `energy` x
 
 ### 4.5 Headline 3: power per GPU-hour
 
-- **USD per GPU-hour** = price per MWh x kW per GPU x overhead ratio / 1,000. The price is the last twelve months' price of the load (4.2). Default: 33.7289 x 1.3 x 1.56 / 1,000 = 0.068402, shown 0.0684.
-- **GPUs** = MW x 1,000 / (kW per GPU x overhead ratio). Default: 100,000 / 2.028 = 49,310.
+- **USD per GPU-hour** = price per MWh x kW per GPU x overhead ratio / 1,000. The price is the last twelve months' price of the load (4.2). Default: 33.7289 x 1.275 x 1.56 / 1,000 = 0.067087, shown 0.0671.
+- **GPUs** = MW x 1,000 / (kW per GPU x overhead ratio). Default: 100,000 / 1.989 = 50,277.
 - Energy at the market price and nothing else: no delivery, no demand or capacity charge, no hardware. For a load that turns off it is the price of the hours it runs.
 
-**Session 195: the three headline numbers are scenario A's rows** (4.14), computed in the browser as A is changed (`site/app/cost-of-power/LoadHeadline.tsx`). Headline 1 is the market energy of the way scenario A runs; headline 2 is that way's bad month; headline 3 is A's row "Power per GPU-hour", at A's power per GPU and overhead ratio, with A's other charges when it has any. At the defaults A runs as "Your load" describes and has no other charge, so the three are what they were (33.73, 37.88, 0.0684). When A runs the other way, the first number's note says so, and that the sections below are the load as "Your load" describes it; when A has other charges, the third number's note states them. The power per GPU-hour of the summary sentence (4.2) and of "What will it cost" (4.6) prices the load as "Your load" describes it, at A's power per GPU and overhead ratio.
+**Session 195: the three headline numbers are scenario A's rows** (4.14), computed in the browser as A is changed (`site/app/cost-of-power/LoadHeadline.tsx`). Headline 1 is the market energy of the way scenario A runs; headline 2 is that way's bad month; headline 3 is A's row "Power per GPU-hour", at A's power per GPU and overhead ratio, with A's other charges when it has any. At the defaults A runs as "Your load" describes and has no other charge, so the three are what they were (33.73, 37.88, 0.0684); since chain 795, at 1.275 kW a GPU, the third is 0.0671. When A runs the other way, the first number's note says so, and that the sections below are the load as "Your load" describes it; when A has other charges, the third number's note states them. The power per GPU-hour of the summary sentence (4.2) and of "What will it cost" (4.6) prices the load as "Your load" describes it, at A's power per GPU and overhead ratio.
 
 ### 4.6 The chart and the table "What will it cost"
 
@@ -258,7 +258,7 @@ The tables the index names, the day the price files were built, the two stated d
 
 On the page this block stands after "With your contract" (4.10) and before "Will the power be there" (4.7). It is computed in the browser by `site/lib/datacenter/finance.ts` from figures the server already computed for the page; a change sends no request and rewrites the address in place (`history.replaceState`). It adds no number to the page above it and changes none. Worked figures are the default case as the files stood on 11 October 2026.
 
-**Session 195: the block is the one the three decision pages share**, described once in `battery_earns_algorithm.md`, section 11.1, "The block the three pages share": the panel, the two columns, the rows in words, the chart, where the scenarios are held, the old names, and that nothing is sent. On this page scenario A sets the three headline numbers (4.3 to 4.5); the power per GPU and the overhead ratio are scenario A's and no longer fields of "Your load", so their defaults are the two the page cites, 1.3 kW and 1.56, whatever an older link held; the sentence under the table states scenario A, whichever scenario is in view. Default case, before and after: 33.73 USD per MWh, 37.88 in a bad month, USD 0.0684 per GPU-hour. No number moved. Checks: `site/scripts/check-decisions-face.mjs`; `site/scripts/check-datacenter-scenarios.mjs`, part 8b; `tests/test_session195.py`.
+**Session 195: the block is the one the three decision pages share**, described once in `battery_earns_algorithm.md`, section 11.1, "The block the three pages share": the panel, the two columns, the rows in words, the chart, where the scenarios are held, the old names, and that nothing is sent. On this page scenario A sets the three headline numbers (4.3 to 4.5); the power per GPU and the overhead ratio are scenario A's and no longer fields of "Your load", so their defaults are the two the page cites, 1.275 kW (1.3 until chain 795) and 1.56, whatever an older link held; the sentence under the table states scenario A, whichever scenario is in view. Default case, before and after: 33.73 USD per MWh, 37.88 in a bad month, USD 0.0684 per GPU-hour. No number moved. Checks: `site/scripts/check-decisions-face.mjs`; `site/scripts/check-datacenter-scenarios.mjs`, part 8b; `tests/test_session195.py`.
 
 **What a scenario reads from the page.** Two ways of running the same load over the same last twelve months (4.1), per MW:
 
@@ -274,7 +274,7 @@ On the page this block stands after "With your contract" (4.10) and before "Will
 | Assumption | Address | Default | Source of the default | Bounds | Chart step |
 |---|---|---|---|---|---|
 | How the load runs | `aw`, `bw` (0 flat, 1 flexible) | as "Your load" | the reader's own input | the ways held | the other way |
-| Power per GPU, kW | `ag`, `bg` | 1.3 (until session 195: as "Your load") | NVIDIA DGX H100 datasheet (section 7) | 0.05 to 20 | 0.1 |
+| Power per GPU, kW | `ag`, `bg` | 1.275 (1.3 until chain 795, 29 November 2026; until session 195: as "Your load") | NVIDIA DGX H100 datasheet (section 7) | 0.05 to 20 | 0.1 |
 | Facility overhead ratio | `ap`, `bp` | 1.56 (until session 195: as "Your load") | Uptime Institute, Global Data Center Survey 2024 (section 7) | 1 to 3 | 0.1 |
 | Delivery and other charges, USD per MWh | `ad`, `bd` | 0 | the page's figure is market energy alone | 0 to 500 | 5 |
 | Change of prices, percent a year | `ae`, `be` | 0 | **none held**: the last twelve months are repeated | -20 to 20 | 1 point |
@@ -288,8 +288,8 @@ On the page this block stands after "With your contract" (4.10) and before "Will
 
 - price = cost / energy + d. Row 1 shows cost / energy alone (market energy).
 - bill = cost + d x energy. Default: USD 295,465.05 a MW, USD 29,546,505 for 100 MW, the page's first headline.
-- per GPU-hour = price x kW per GPU x overhead ratio / 1,000 (4.5). GPUs a MW = 1,000 / (kW per GPU x overhead ratio). GPU-hours a year a MW = energy x GPUs a MW. Default: 0.0684; 49,310 GPUs and 431,952,663 GPU-hours for 100 MW.
-- hours off = `down`; energy not bought = held - energy; **breakeven value of a GPU-hour** = ((flatCost - cost) / (held - energy) + d) x kW per GPU x overhead ratio / 1,000. `flatCost` is what a flat MW paid over the same hours, so flatCost - cost is what the hours off would have cost. Default flexible way: (295,465.05 - 272,428.84) / 100 = USD 230.36 per MWh not bought, USD 0.4672 per GPU-hour not run. An hour off saves more than it gives up when a GPU-hour earns less than that. "none" for a flat load and for a load that shifts within the day.
+- per GPU-hour = price x kW per GPU x overhead ratio / 1,000 (4.5). GPUs a MW = 1,000 / (kW per GPU x overhead ratio). GPU-hours a year a MW = energy x GPUs a MW. Default: 0.0671; 50,277 GPUs and 440,422,323 GPU-hours for 100 MW.
+- hours off = `down`; energy not bought = held - energy; **breakeven value of a GPU-hour** = ((flatCost - cost) / (held - energy) + d) x kW per GPU x overhead ratio / 1,000. `flatCost` is what a flat MW paid over the same hours, so flatCost - cost is what the hours off would have cost. Default flexible way: (295,465.05 - 272,428.84) / 100 = USD 230.36 per MWh not bought, USD 0.4582 per GPU-hour not run. An hour off saves more than it gives up when a GPU-hour earns less than that. "none" for a flat load and for a load that shifts within the day.
 - C_0 = 1,000 x U; C_t = bill x (1 + g)^(t - 1) for t = 1 to N. All costs, all positive.
 - **present value of the cost** = sum over t = 0 to N of C_t / (1 + r)^t. Default: 295,465.05 x 8.751270 = USD 2,585,694 a MW, USD 258.57 million for 100 MW. 8.751270 = sum of 1 / 1.096^t over 20 years. (Until session 196, at 8 percent: 9.818147 and USD 290.09 million.)
 - **fixed price with the same present value** = (cost / energy) x [sum of (1 + g)^(t - 1) / (1 + r)^t] / [sum of 1 / (1 + r)^t], both sums over t = 1 to N. Market energy only: the other charges and the upfront cost are paid either way. With g = 0 it is the last twelve months' price, 33.73. With prices rising 2 percent a year it is 38.66 (39.00 at 8 percent).
@@ -300,7 +300,7 @@ On the page this block stands after "With your contract" (4.10) and before "Will
 - the year's cost: bill_B - bill_A; the GPU-hours a year: B's less A's; the present value: pv_B - pv_A, each scenario over its own years and at its own hurdle rate.
 - **the upfront cost of B at which the two present values are equal** = (pv_A - (pv_B - 1,000 x U_B)) / 1,000, USD per kW. Below zero: no upfront cost of B does, and the row says so.
 - **the rate the dearer upfront cost returns**, when one scenario costs more upfront and both count the same years: the rate that sets -1,000 x (U_more - U_other) + sum of (C_t of the other - C_t of the dearer) / (1 + rate)^t to zero, by bisection between -99 and 1,000 percent (the code of the generator page, section 11.3 of `generator_earns_algorithm.md`). The row states it beside that scenario's hurdle rate. Not stated when the two count different years; "no rate" when none in the bracket does.
-- Example, A the default and B flexible with USD 50 per kW upfront: B's year is USD 2.3 million lower (27.24 against 29.55 million); B runs 4,930,966 fewer GPU-hours a year; B's present value is USD 15.16 million lower over 20 years at 9.6 percent; the two are equal when B's upfront cost is USD 201.60 per kW; B's USD 50 per kW returns 46.0 percent a year.
+- Example, A the default and B flexible with USD 50 per kW upfront: B's year is USD 2.3 million lower (27.24 against 29.55 million); B runs 5,027,652 fewer GPU-hours a year; B's present value is USD 15.16 million lower over 20 years at 9.6 percent; the two are equal when B's upfront cost is USD 201.60 per kW; B's USD 50 per kW returns 46.0 percent a year.
 
 **The chart.** For the scenario in view, each assumption moved by its step down and up with the others held, and the levelized power per GPU-hour recomputed: two thin bars from the scenario's own figure, largest move first. The way of running has one step, the other way. A step that leaves the bounds is not drawn. Pointing at a row, or tabbing to it, states the two values; "The chart as a table" holds the same figures. A move smaller than one part in 10^12 of the figure counts as none: at the defaults the years counted and the hurdle rate move nothing, because the same rate discounts the cost and the GPU-hours.
 
@@ -380,7 +380,7 @@ The same load with its hours chosen knowing every price of the market it buys in
 
 | Assumption | Default | Source |
 |---|---|---|
-| Power per GPU | 1.3 kW | NVIDIA DGX H100 system: 8 H100 GPUs, maximum system power 10.2 kW (10.2 / 8 = 1.275, stated as about 1.3). The reader can change it |
+| Power per GPU | 1.275 kW | NVIDIA DGX H100 system: 8 H100 GPUs, maximum system power 10.2 kW (10.2 / 8 = 1.275; 1.3, that figure rounded up, until chain 795 on 29 November 2026, which decided it on the audit of 26 November, finding 7). The reader can change it |
 | Facility overhead ratio | 1.56 | Uptime Institute, Global Data Center Survey 2024, the industry average. The reader can change it |
 | A month counts | 95 percent of its hours | the ERW's rule (`NEAR`); the comparison page uses the same. No outside source |
 | A bad month | the top tenth of the last 36 months, nearest rank | the ERW's choice, the mirror of the battery page's 10th-percentile month. No outside source |
@@ -412,7 +412,7 @@ The same load with its hours chosen knowing every price of the market it buys in
 | Last twelve months; months that count; hours | Oct 2025 to Sep 2026; 12; 8,760 | the same |
 | Market energy, USD per MWh | 33.73 | 33.73 |
 | Cost and energy for 100 MW | USD 29.55 million; 876,000 MWh | 29,546,505; 876,000 |
-| Power per GPU-hour; GPUs | 0.0684; 49,310 | the same |
+| Power per GPU-hour; GPUs | 0.0671; 50,277 | the same |
 | The hub beside it; the zone less its hub | 32.51; 1.22 above | 32.51; 1.22 |
 | Bought day-ahead, the same twelve months (the page at `buy=da`) | 35.33 | 35.33 |
 | By year, 2015 to 2026 | 24.04, 21.68, 23.88, 30.82, 36.35, 21.82, 150.61, 62.93, 48.69, 26.41, 32.66, 34.02 | the same |
@@ -432,7 +432,7 @@ The do-file and the page add the same cents in the same months, so they agree to
 
 The package a reader runs is `replication/datacenter/` in the repository:
 
-- `replicate.py` (Python, standard library): `python replication/datacenter/replicate.py [the hourly CSV's path or its address; the carbon file is read beside it]`. It reads only the two public files (`site/public/datacenter/erw_2026_datacenter_hourly.csv` and `erw_2026_datacenter_carbon.csv`, or the page's links) and `assumptions.json` (size, 1.3 kW a GPU, an overhead ratio of 1.56, with their sources). It recomputes the figures with the mirror above and prints each beside the figure the page shows for the same months (`page_figures.json`, read by session 1491 from a local build of main), with the difference and the tolerance. On 6 November 2026: **14 of 14** (session 1523). The one figure session 1491 left open, a flat load's carbon over the hourly window, read 311.68 kg CO2 per MWh on a local build and 309.84 from the file. The page's own code run on the file's rows (`site/scripts/datacenter-window-on-file.mjs`) gives 309.84 over the same 10,160 hours, so the two codes agree. The 311.68 was the live set at the moment of that build: its hourly window moves each day (the paragraph above), and on the afternoon of 6 November it gave 309.55 over 10,108 hours. The page figure in `page_figures.json` for that line is therefore the page's code on the file, and `tests/test_session1523.py` holds the two codes to each other.
+- `replicate.py` (Python, standard library): `python replication/datacenter/replicate.py [the hourly CSV's path or its address; the carbon file is read beside it]`. It reads only the two public files (`site/public/datacenter/erw_2026_datacenter_hourly.csv` and `erw_2026_datacenter_carbon.csv`, or the page's links) and `assumptions.json` (size, 1.275 kW a GPU, an overhead ratio of 1.56, with their sources). It recomputes the figures with the mirror above and prints each beside the figure the page shows for the same months (`page_figures.json`, read by session 1491 from a local build of main), with the difference and the tolerance. On 6 November 2026: **14 of 14** (session 1523). The one figure session 1491 left open, a flat load's carbon over the hourly window, read 311.68 kg CO2 per MWh on a local build and 309.84 from the file. The page's own code run on the file's rows (`site/scripts/datacenter-window-on-file.mjs`) gives 309.84 over the same 10,160 hours, so the two codes agree. The 311.68 was the live set at the moment of that build: its hourly window moves each day (the paragraph above), and on the afternoon of 6 November it gave 309.55 over 10,108 hours. The page figure in `page_figures.json` for that line is therefore the page's code on the file, and `tests/test_session1523.py` holds the two codes to each other.
 - `replicate.do` (Stata): `cd replication/datacenter` then `do replicate.do`. The do-file of this section, reading the same two public files and `assumptions.csv`, and ending with the headline figures beside the page's. Stata is not on the machine that wrote it, so the do-file has not been run; `tests/test_session1492.py` holds it to the house rules and to its inputs.
 - The cross-check table against published figures is the section "Cross-checks" below; the decisions block is section 12.
 
@@ -494,7 +494,7 @@ Session 462, 21 October 2026 (chain 019). The page lists, at its foot, every mod
 5. Months and years are counted in the grid's standard time, with no daylight saving shift. (session 138)
 6. A flexible load follows a rule decided before each hour from the prior 30 days of day-ahead prices, within a budget of hours each calendar year; it turns off whole and at once, with no minimum run. (session 140; the owner's ruling of 7 October 2026)
 7. "If perfectly foreseen" chooses the rule's budget of hours knowing the year's prices, in a year held in part as in a whole one, never more than the hours held. (sessions 138 and 5003; the owner's ruling of 12 October 2026)
-8. Power per GPU defaults to 1.3 kW (NVIDIA's DGX H100) and the overhead ratio to 1.56 (Uptime Institute, 2024); both are scenario A's assumptions since session 195. (sessions 138 and 195)
+8. Power per GPU defaults to 1.275 kW (NVIDIA's DGX H100, 10.2 kW for 8 GPUs; 1.3 until chain 795, 29 November 2026, on the audit of 26 November, finding 7) and the overhead ratio to 1.56 (Uptime Institute, 2024); both are scenario A's assumptions since session 195. (sessions 138 and 195)
 9. One page in the battery page's layout: what it will pay, whether the power is there, how clean it is and how soon it can be had, each computed for the load described, then the two scenarios and what matters most. (sessions 213 and 228)
 10. Scenarios A and B are the block the three economics pages share; scenario A sets the headline. The contract's share and price are two of each scenario's assumptions, 0 by default, so the default load is fully merchant. (sessions 194, 195 and 213)
 11. The cost of capital defaults to 9.6 percent, Lazard's weighted cost of a power plant's builder (60 percent debt at 8 percent, 40 percent equity at 12), labelled as a generator's, since no datacenter owner's rate is held. (sessions 196 and 265; the owner's rulings of 11 October 2026, and 7a of 18 October 2026)

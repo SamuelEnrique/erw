@@ -6,7 +6,7 @@ import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, 
 import fileJson from "@/data/price_compare.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { COMPARE_DECISIONS } from "@/lib/decisions";
-import { MARKETS, MEASURES, NAME_WORDS, TABLE, choices, heldGrids, hold, href, label, lacking, monthName, ordered, pairOf, periodName, two, valueOf, type CompareFile, type HeldRow, type Row } from "@/lib/pricecompare";
+import { MARKETS, MEASURES, NAME_WORDS, TABLE, choices, gridCarbons, heldGrids, hold, href, label, lacking, monthName, ordered, pairOf, periodName, two, valueOf, type CompareFile, type HeldRow, type Row } from "@/lib/pricecompare";
 import { LICENSE_FROM, LICENSE_TITLE_SUFFIX, licenseHeldRow, licensePublishers, licenseTitle } from "@/lib/license";
 
 // Session 96: "Where power is cheap", in review (lib/release.ts), in the battery page's layout: every public hub and
@@ -30,13 +30,13 @@ const NOT = <span title="Fewer than 95 percent of the period's hours are held (9
 const HELD = <span data-license-held={TABLE} title={licenseTitle(TABLE)}>license needed</span>;
 
 /** The measure sorted by, one bar per hub or zone, in the table's order; a held row last, with no bar. */
-function Bars({ rows, held = [], pick, unit, what }: { rows: Row[]; held?: HeldRow[]; pick: (r: Row) => number | undefined; unit: string; what: string }) {
+function Bars({ rows, held = [], grids = [], pick, unit, what }: { rows: Row[]; held?: HeldRow[]; grids?: { name: string; v: number }[]; pick: (r: Row) => number | undefined; unit: string; what: string }) {
   const W = 760, L = 292, R = 70, top = 8, bar = 16, gap = 5;
   const vals = rows.map(pick);
-  const hi = Math.max(0, ...vals.map((v) => v ?? 0)), lo = Math.min(0, ...vals.map((v) => v ?? 0));
+  const hi = Math.max(0, ...vals.map((v) => v ?? 0), ...grids.map((g) => g.v)), lo = Math.min(0, ...vals.map((v) => v ?? 0));
   const span = hi - lo || 1;
   const x = (v: number) => L + ((v - lo) / span) * (W - L - R);
-  const H = top + (rows.length + held.length) * (bar + gap) + 8;
+  const H = top + (rows.length + held.length + grids.length) * (bar + gap) + 8;
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-chart="bars" aria-label={`${what}, one bar per hub or zone, ${unit}`}>
       <line x1={x(0)} x2={x(0)} y1={top - 4} y2={H - 4} stroke="var(--color-rule)" strokeWidth="1.5" />
@@ -63,6 +63,17 @@ function Bars({ rows, held = [], pick, unit, what }: { rows: Row[]; held?: HeldR
           </g>
         );
       })}
+      {/* item 4 of 30 November 2026: a held grid's carbon is EIA's and public; one bar a grid, its hubs' prices stay held */}
+      {grids.map((g, j) => {
+        const y = top + (rows.length + held.length + j) * (bar + gap);
+        return (
+          <g key={g.name} data-bar-grid={g.name}>
+            <text x={L - 8} y={y + bar - 4} textAnchor="end" fontSize="11" fill="var(--color-ink)">{g.name}, the grid</text>
+            <rect x={Math.min(x(0), x(g.v))} y={y} width={Math.max(1, Math.abs(x(g.v) - x(0)))} height={bar} fill="var(--color-accent)"><title>{`${g.name}: ${two(g.v)} ${unit}`}</title></rect>
+            <text x={Math.max(x(0), x(g.v)) + 5} y={y + bar - 4} fontSize="11" fill="var(--color-muted)">{two(g.v)}</text>
+          </g>
+        );
+      })}
     </svg>
   );
 }
@@ -78,7 +89,8 @@ function AandB({ file, c, shown, held, a, b }: { file: CompareFile; c: ReturnTyp
     if (!e) return { kind: "none" };
     const r = shown.find((x) => x.entity === e);
     if (r) return { kind: "row", r };
-    const h = held.find((x) => x.entity === e);
+    // a held grid's hub is in the site's copy by name only (session 7050): its pick is held, not absent
+    const h = held.find((x) => x.entity === e) ?? file.held_not_shown.find((x) => x.entity === e);
     return h ? { kind: "held", h } : { kind: "absent", e };
   };
   const pa = find(a), pb = find(b);
@@ -166,6 +178,7 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
   const w = file.windows[c.period];
   const noCarbon = [...new Set(rows.filter((r) => r.grid_carbon_intensity === undefined).map((r) => r.grid))];
   const heldWho = heldGrids(held);
+  const carbons = gridCarbons(file, c.period);   // item 4 of 30 November 2026: the held grids' carbon, EIA's own
   const nameCell = (r: { entity: string; grid: string; node: string }) => (NAME_WORDS[r.entity] ? <span title={NAME_WORDS[r.entity]} data-name-words={r.entity}>{label(r)}</span> : label(r));
   // session 10218 (docs/reviews/prices-model-audit-2026-11-26.md, finding 1): ERCOT's load zones are in both periods
   // since session 7052, so the words count hubs and zones apart and name the grids shown, as the file holds them
@@ -228,7 +241,7 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
               <ToolSection title={`${c.sort.name}, ${c.dir === "asc" ? "lowest first" : "highest first"}`}>
                 <ChartFrame title={`${market.name}, ${when}: ${c.sort.unit}`}
                   note={c.sort.slug === "carbon" ? <>The carbon intensity is the grid&apos;s, so every hub of a grid has the same bar.</> : <>One bar per hub or zone, in the order of the table below.</>}>
-                  <Bars rows={rows} held={held} pick={(r) => valueOf(r, c.market, c.sort)} unit={c.sort.unit} what={`${c.sort.name}, ${market.name.toLowerCase()}, ${when}`} />
+                  <Bars rows={rows} held={held} grids={c.sort.slug === "carbon" ? carbons.filter(([, g]) => g.intensity !== undefined).map(([name, g]) => ({ name, v: g.intensity! })) : []} pick={(r) => valueOf(r, c.market, c.sort)} unit={c.sort.unit} what={`${c.sort.name}, ${market.name.toLowerCase()}, ${when}`} />
                 </ChartFrame>
               </ToolSection>
 
@@ -244,7 +257,12 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
                   rows={[...rows.map((r) => ({ key: r.entity, cells: [nameCell(r), ...MEASURES.map((m) => cell(r, m)),
                     <span key="h"><N k={`${r.entity}|hours`}>{(c.market === "dam" ? r.dam_hours_held! : r.rtm_hours_held!).toLocaleString("en-US")}</N> of {(c.market === "dam" ? r.dam_hours_in_window! : r.rtm_hours_in_window!).toLocaleString("en-US")}</span>] })),
                     // session 7540: a held row stays in the table, last, every cell "license needed" (nothing dropped, no figure)
-                    ...held.map((r) => ({ key: r.entity, cells: [<span key="n" data-held-row={r.entity}>{label(r)}</span>, ...MEASURES.map((m) => <span key={m.slug}>{HELD}</span>), <span key="h">{HELD}</span>] }))]} />
+                    ...held.map((r) => ({ key: r.entity, cells: [<span key="n" data-held-row={r.entity}>{label(r)}</span>, ...MEASURES.map((m) => <span key={m.slug}>{HELD}</span>), <span key="h">{HELD}</span>] })),
+                    // item 4 of 30 November 2026: a held grid's own row, its carbon EIA's public figure, its prices held
+                    ...carbons.map(([name, g]) => ({ key: `grid-${name}`, cells: [<span key="n" data-carbon-grid={name} title="The grid's carbon intensity is computed from EIA's public hourly figures (Form EIA-930). Its hubs' prices are the operator's own and need a license.">{name}, the grid</span>,
+                      ...MEASURES.map((m) => <span key={m.slug}>{m.slug !== "carbon" ? HELD : g.intensity === undefined
+                        ? <span title={`${g.days_held} of the period's ${g.days_due} days are held; ${Math.round(file.near_days * 100)} percent are needed. Nothing is filled.`}>not held</span>
+                        : <N k={`grid:${name}|carbon`}>{two(g.intensity)}</N>}</span>), <span key="h">{HELD}</span>] }))]} />
                 {none.length ? <p className="mt-3 max-w-3xl text-sm" data-lacking={none.length}>Not held for {when} in the {market.name.toLowerCase()} market (fewer than {Math.round(file.near_hours * 100)} percent of its hours): {none.map(label).join("; ")}.</p> : null}
                 <p className="mt-2 max-w-3xl text-xs">Grids in this view: {grids.join(", ")}. {noCarbon.length ? <span data-no-carbon={noCarbon.join(",")}>A grid&apos;s carbon intensity is given when at least {Math.round(file.near_days * 100)} percent of the period&apos;s days are held; not held for this period: {noCarbon.join(", ")}.</span> : null}</p>
               </ToolSection>

@@ -61,8 +61,8 @@ class Builder(unittest.TestCase):
     def test_the_site_files_hold_every_grid_and_no_miso_number(self):
         d = os.path.join(ROOT, "site", "data", "datacenter")
         index = json.loads(src("site", "data", "datacenter", "index.json"))
-        self.assertEqual(sorted(index["grids"]), sorted(dp.GRIDS))
-        self.assertEqual(sorted(index["blank"]), ["miso", "pjm"])
+        self.assertEqual(sorted(index["grids"]), sorted(set(dp.GRIDS) - dp.held_isos()))   # chain 795, 30 November 2026: a grid held for a license is blank
+        self.assertEqual(sorted(index["blank"]), sorted({"miso", "pjm"} | dp.held_isos()))
         self.assertNotIn("miso_as_prices", index["tables"])
         for g, v in index["grids"].items():
             self.assertIn(v["main"], [r["id"] for r in v["regions"]])
@@ -107,18 +107,15 @@ class Demand(unittest.TestCase):
         self.assertTrue(e["demand"]["2025"]["whole"] and not e["demand"]["2026"]["whole"])
         self.assertTrue(all(0 <= i < f["hours"] for i in f["tight"]))
 
-    def test_new_york_is_the_sum_of_its_zones_and_its_zones_are_the_price_zones(self):
-        n = self.index["grids"]["nyiso"]
-        self.assertEqual(n["demand_source"], "nyiso_zone_load_hourly (the sum of its 11 zones)")
-        self.assertEqual(sorted(n["zones"]), sorted(r["id"] for r in n["regions"]))
+    def test_new_york_is_named_and_nothing_of_it_is_written(self):
+        # chain 795, the owner's yes of 30 November 2026 (item 2): New York's prices and its own demand are held for a
+        # license; until then the grid's demand was the sum of its zones, which are its price zones
+        self.assertNotIn("nyiso", self.index["grids"])
+        self.assertEqual((self.index["blank"]["nyiso"]["words"], len(self.index["blank"]["nyiso"]["regions"])), ("license needed", 11))
 
     def test_an_internal_demand_table_is_named_and_nothing_of_it_is_written(self):
-        i = self.index["grids"]["isone"]
-        self.assertEqual(i["demand_source"], "withheld:isone_zone_load_hourly")
-        self.assertEqual((i["demand"], i["zones"]), ({}, {}))
-        for y in i["years"]:
-            f = json.loads(src("site", "data", "datacenter", f"isone_{y}.json"))
-            self.assertFalse({"tight", "peak_mw", "demand_mean_mw"} & set(f))
+        self.assertNotIn("isone", self.index["grids"])   # chain 795: the grid is blank whole since 30 November 2026
+        self.assertEqual((self.index["blank"]["isone"]["words"], len(self.index["blank"]["isone"]["regions"])), ("license needed", 9))
         tables = src("site", "app", "cost-of-power", "tables.csv", "route.ts")   # session 213: the grid questions are the download
         self.assertIn("const noDemand = withheld ?", tables)
         self.assertIn("withheld ? noDemand", tables)

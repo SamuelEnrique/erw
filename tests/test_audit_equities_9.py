@@ -23,7 +23,9 @@ class NoteToday(unittest.TestCase):
     def test_files_hold_companies(self):
         with open(os.path.join(D, "index.json"), encoding="utf-8") as f:
             idx = json.load(f)
-        self.assertEqual(len(idx["companies"]), 307)
+        # 307 from 27 to 30 November 2026, 306 from 1 December (NorthWestern Energy Group is not in the directory's
+        # list that day): the directory's own count, so it is held to a band and not to one number (session 12006)
+        self.assertTrue(290 <= len(idx["companies"]) <= 330, len(idx["companies"]))
         self.assertGreaterEqual(sum(1 for c in idx["companies"] if c["fundamentals_status"] == "shown"), 235)   # 243 until 30 November 2026, when three subsidiaries lost their parents' figures (session 11805)
         self.assertTrue(all(os.path.exists(os.path.join(D, c["file"])) for c in idx["companies"]))
         # data request 68 (landed 30 November 2026): the source line names only the tables a machine writes

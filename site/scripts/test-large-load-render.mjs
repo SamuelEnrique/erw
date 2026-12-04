@@ -89,7 +89,7 @@ ok(csvRows.length === 124 && searched > 100 && !leaked.length, `${searched} valu
 const tx = table({ state: "TX" });
 // session 7204: the State filter chooses the changes too
 const txChanges = L.filterChanges(file.changes, [], ["TX"]).length;
-ok(txChanges > 0 && text(tx).includes(`${txChanges} of 94 changes, TX (the State filter above;`) && count(tx.slice(tx.indexOf('id="large-load-changes"')), /data-llr-change="[^"]+" data-llr-held="1"/g) === 0, `the rules' State filter chooses the changes too: ${txChanges} of Texas, and no held change's row (its state is not known) is drawn`);
+ok(txChanges > 0 && text(tx).includes(`${txChanges} of 95 changes, TX (the State filter above;`) && count(tx.slice(tx.indexOf('id="large-load-changes"')), /data-llr-change="[^"]+" data-llr-held="1"/g) === 0, `the rules' State filter chooses the changes too: ${txChanges} of Texas, and no held change's row (its state is not known) is drawn`);
 ok(count(tx, /data-llr-row="/g) === L.largeLoadStat(file, "largeload|rules|state|TX") && text(tx).includes(`${L.largeLoadStat(file, "largeload|rules|state|TX")} of 124 rules shown (TX)`), "the address's state sets the filter: the rules of Texas, public and held");
 const held = table({ status: "held" });
 ok(count(held, /data-llr-row="/g) === 12 && text(held).includes("23 of 124 rules shown (license needed)"), "the status filter's held choice shows the 23 rows held for a license");
@@ -111,10 +111,10 @@ sound(ab, "A and B");
 
 // ---- the changes
 const changesHtml = first.slice(first.indexOf('id="large-load-changes"'));
-ok(count(changesHtml, /data-llr-change="/g) === 12 + 4 && count(changesHtml, /data-license-held="utility_large_load_rule_changes"/g) === 16 && text(changesHtml).includes("94 of 94 changes"), "the changes open on the newest 12 of 94, and the 4 held are drawn blank (16 cells)");
+ok(count(changesHtml, /data-llr-change="/g) === 12 + 4 && count(changesHtml, /data-license-held="utility_large_load_rule_changes"/g) === 16 && text(changesHtml).includes("95 of 95 changes"), "the changes open on the newest 12 of 95, and the 4 held are drawn blank (16 cells)");
 ok(count(changesHtml, /data-llr-region="/g) === 6 && L.CHANGE_GROUPS.every(([k, w]) => text(changesHtml).includes(`${w} (${L.largeLoadStat(file, `largeload|changes|group|${k}`)})`)), "the regions, each with its count");
 const south = table({ region: "south_changes" });
-ok(text(south).includes(`${L.largeLoadStat(file, "largeload|changes|group|south_changes")} of 94 changes, South`), "the address's region sets the changes' filter");
+ok(text(south).includes(`${L.largeLoadStat(file, "largeload|changes|group|south_changes")} of 95 changes, South`), "the address's region sets the changes' filter");
 // session 7600 (the browser read of 16 November, row 8): the newest change is the newest by the date its row draws. The
 // file's first row is a change whose document prints a month ("2026-09") and which the file dates to the day it was
 // read; the page now orders it as its month, so the first row drawn is the first of lib's own order
@@ -166,7 +166,7 @@ ok(tally.opens >= 15 && tally.grid === 1 && tally.opens + tally.state + tally.fo
 // ---- the states' laws in the monitor
 const byState = (rows) => { const o = {}; for (const r of rows) for (const s of L.statesOf(r.state)) o[s] = (o[s] ?? 0) + 1; return o; };
 const lawsProp = { laws: file.laws, held: file.held_laws, built: file.built, retrieved: file.retrieved, searches: file.law_searches,
-  rules: byState([...file.rules, ...file.held_rules]), changes: byState(file.changes) };
+  rules: byState([...file.rules, ...file.held_rules]), changes: byState(file.changes), window: L.changesInWords(file) };  // session 11416: the window as app/policy/page.tsx passes it
 const laws = renderToStaticMarkup(h(StateLaws, { file: lawsProp, states: [], clearStates: () => {} }));
 ok(laws.includes('id="large-load-laws"') && count(laws, /data-law="/g) === 28 && count(laws, /data-law-held="1"/g) === 1 && count(laws, /data-license-held="state_large_load_laws"/g) === 4, "the 27 laws and bills and the 1 held, whose four cells are blank");
 const lawKeys = [...laws.matchAll(/data-check="(largeload\|[^"]+)" data-raw="([^"]+)"/g)];
@@ -187,7 +187,7 @@ ok(!txLaws.includes("data-license-held"), "a bill withheld for a robots file is 
 const gaAz = renderToStaticMarkup(h(StateLaws, { file: lawsProp, states: ["GA", "AZ", "HI"], clearStates: () => {} }));
 const said = [...gaAz.matchAll(/data-law-search="([^"]+)" data-law-search-state="([A-Z]{2})"/g)].map((m) => `${m[2]} ${m[1]}`).join("; ");
 ok(said === "GA not read; AZ none found; HI not searched" && ["GA: ", "AZ: ", "HI: "].every((w) => text(gaAz).includes(w)) && !gaAz.includes("<table"), "Georgia not read, Arizona none found where searched, Hawaii not searched: each in place, with no table drawn");
-ok(text(txLaws).includes(`The utilities' own large-load rules: ${L.largeLoadStat(file, "largeload|rules|state|TX")} in TX`) && txLaws.includes('href="/cost-of-power?view=allgrids&amp;rstate=TX#large-load-rules"') && /\(\d+ changes? in the 90 days to 13 November 2026\)/.test(text(txLaws)), "a chosen state links its utilities' own rules on the All grids tab, with their count and the changes'");
+ok(text(txLaws).includes(`The utilities' own large-load rules: ${L.largeLoadStat(file, "largeload|rules|state|TX")} in TX`) && txLaws.includes('href="/cost-of-power?view=allgrids&amp;rstate=TX#large-load-rules"') && /\(\d+ changes? in the 90 days to 13 November 2026 and those read since, to 26 November 2026\)/.test(text(txLaws)), "a chosen state links its utilities' own rules on the All grids tab, with their count and the changes'");
 ok(count(laws, /data-law-withheld="TX"/g) === 1 && laws.includes('data-laws-searched="22"') && count(laws, /data-law-search-state="/g) === 22 && laws.includes('data-laws-rules="all"'), "with no state chosen: Texas's withheld bill is a row, and one line names the 22 states with no row and what the read found in each");
 ok(!/href="data:/.test(laws) && laws.length < 220_000, `the laws weigh ${Math.round(laws.length / 1000)} thousand characters`);
 sound(laws, "the laws");

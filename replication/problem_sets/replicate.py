@@ -397,7 +397,7 @@ def crf(rate, n):
     return rate / (1 - (1 + rate) ** -n)
 
 
-def set_e(network, o: Out):
+def set_e(network, o: Out, snapshot=None):
     hours = network["hours"]
     ties = lambda h: [(l["b"] if l["a"] == "ERCO" else l["a"], (1 if l["a"] == "ERCO" else -1) * l["mw"][h])
                       for l in network["links"] if "ERCO" in (l["a"], l["b"]) and l["mw"][h] is not None]
@@ -418,7 +418,7 @@ def set_e(network, o: Out):
     order = sorted(net.items(), key=lambda x: (-x[1], x[0]))
     o.put(f"net|topexport|{H}", order[0][1])
     o.words["e2"] += [f"({order[0][0]})", f"({order[1][0]}), about {round(order[1][1]):,} MW"]
-    snap = json.load(open(os.path.join(DATA, "merchant_snapshot.json"), encoding="utf-8"))["isos"]["ercot"]
+    snap = json.load(open(snapshot or os.path.join(DATA, "merchant_snapshot.json"), encoding="utf-8"))["isos"]["ercot"]
     months = snap["months"]
     days_in = lambda m: (dt.date(int(m[:4]) + (m[5:] == "12"), int(m[5:]) % 12 + 1, 1) - dt.date(int(m[:4]), int(m[5:]), 1)).days
 
@@ -428,8 +428,8 @@ def set_e(network, o: Out):
             a = r.get(asset)
             if not a or a.get("hours") is None:
                 continue
-            need = r["him"] if not asset.startswith("battery") else r["him"] / 24
-            if a["hours"] >= NEAR * need:
+            need = r["him"] if not asset.startswith("battery") else days_in(m)   # the page counts a battery's days over the calendar's
+            if a["hours"] >= NEAR * need - 1e-9:
                 out.append(m)
         return out
 
@@ -641,9 +641,10 @@ def main(argv):
     set_d(rows, o, profile)
     set_e(reads["network"], o)
     p1, f1, n1, l1, x1 = compare_live(page, o, a.detail)
-    # the edition's seller's-model figures are the committed snapshot's, as in part 1 (set E of 15 October asked the same months)
+    # the editions' seller's-model figures are those of the snapshot of their day, kept here since the page's was built
+    # again (session 11808, 30 November 2026)
     oe = Out()
-    set_e(reads["network"], oe)
+    set_e(reads["network"], oe, os.path.join(HERE, "merchant_snapshot_2026-10-04.json"))
     p2, f2, n2, l2, x2 = compare_edition(oe, a.detail)
     print(f"Problem sets, live (read {reads['now']}): {p1 + f1 + n1} checks (figures by check key, and answers in words): {p1} pass, {n1} named, {f1} differ")
     print(f"Problem sets, the dated edition: {p2 + f2 + n2} figures: {p2} pass, {n2} named, {f2} differ")

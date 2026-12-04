@@ -307,6 +307,14 @@ run_other energy_projects "$PYTHON" warehouse/derived/energy_projects.py
 # Session 31: the battery units of the EIA-860M tables (storage_capacity); skips when the runner has no EIA-860M tables
 run_other storage_capacity "$PYTHON" warehouse/derived/storage_capacity.py
 # Session 72 (session 69): the storage build-out by grid and month, from the same EIA-860M tables; skips without them
+# Session 12006 (chain 795): and from eia860m_retired_generators_all, which no step of this run builds, so a runner
+# (RESTORE_FROM_REDIVIS=1) restores it from the archive here. Without it the step skips and the table stays as it is: a
+# build without the list would take the batteries retired before 2025 out again. The held deals' tables (session 11405,
+# read further down) are restored in the same call, so that the archive's run log is read once.
+if [ "${RESTORE_FROM_REDIVIS:-0}" = "1" ]; then
+  echo "== restore the list of retired generators (session 12006) and the held deals' tables (session 11405): the archive"
+  "$PYTHON" warehouse/restore_tables.py eia860m_retired_generators_all energy_deals energy_deals_evidence --no-redivis || echo "a table of the list of retired generators and the held deals' tables was not restored"
+fi
 run_other storage_buildout "$PYTHON" warehouse/derived/storage_buildout.py
 
 # News (session 6): ingest the feeds, then score new stories with the Claude API
@@ -324,13 +332,9 @@ pull policy_sources "$PYTHON" warehouse/connectors/policy_sources.py
 model_step policy_score "$PYTHON" warehouse/policy/score.py
 model_step policy_reads "$PYTHON" warehouse/policy/reads.py
 # Session 11405 (decision 1 of the weekend page of 28 November 2026, on Samuel's ruling only): energy_deals and its
-# evidence are held and no longer in git, so a runner (RESTORE_FROM_REDIVIS=1) restores them from the archive here.
+# evidence are held and no longer in git, so a runner (RESTORE_FROM_REDIVIS=1) restores them from the archive, above (session 12006).
 # If they cannot be restored, the three deal steps are skipped: an extraction into an empty table would write a
 # table of the new deals alone over the full one.
-if [ "${RESTORE_FROM_REDIVIS:-0}" = "1" ]; then
-  echo "== restore the held deals' tables (session 11405): the archive"
-  "$PYTHON" warehouse/restore_tables.py energy_deals energy_deals_evidence --no-redivis || echo "the held deals' tables were not restored"
-fi
 if [ -e warehouse/output/energy_deals.csv ] && [ -e warehouse/output/energy_deals_evidence.csv ]; then
 # Session 15: deals from the newly scored stories (warehouse/deals/extract.py, tool 6)
 model_step deals "$PYTHON" warehouse/deals/extract.py

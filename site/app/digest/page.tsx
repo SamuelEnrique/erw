@@ -5,6 +5,7 @@ import { DOCS, archiveDays, digestDates, renderDigest } from "@/lib/markdown";
 import { digestRevisions } from "@/lib/digestLive";
 import { dayKind, dayWords } from "@/lib/digest";
 import { utcDay } from "@/lib/license";
+import { NEWSLETTERS_PAUSED } from "@/lib/pages";
 
 // session 402: ten minutes, not an hour: the page names today (UTC), so that after midnight the day before's Digest is
 // not shown in today's place for long
@@ -31,8 +32,9 @@ export default async function DigestIndex() {
         <article className="prose-erw min-w-0" data-digest-today="none">
           <h1>ERW&apos;s Energy Digest</h1>
           <p data-digest-none={kind ?? "none"}>
-            {kind === "weekend"
+            {kind === "weekend" && !NEWSLETTERS_PAUSED
               ? <>No Digest on {dayWords(today)}: it is written Monday to Friday, and the weekend&apos;s stories open Sunday&apos;s <Link href="/roundup">ERW&apos;s Roundup</Link>.</>
+              : NEWSLETTERS_PAUSED ? <span data-newsletters-paused="digest">Paused: no Digest is written for now.</span>
               : <>No Digest yet for {dayWords(today)}: the weekday brief is written by the daily run, which starts at 14:00 UTC.</>}
             {newest ? <> The newest is <Link href={`/digest/${newest}`}>the Digest of {dayWords(newest)}</Link>.</> : null}
           </p>
@@ -48,7 +50,7 @@ export default async function DigestIndex() {
           ))}
         </ul>
         <p className="mt-3 text-xs text-muted">
-          {dates.length} digests, written Monday to Friday by the daily run that starts at 14:00 UTC and committed to{" "}
+          {dates.length} digests, written Monday to Friday by the daily run that starts at 14:00 UTC{NEWSLETTERS_PAUSED ? " (paused now)" : ""} and committed to{" "}
           <code className="font-mono">docs/digest/</code>; the weekend&apos;s stories open Sunday&apos;s <Link href="/roundup">ERW&apos;s Roundup</Link>.
           {kind === "digest" ? <> Today&apos;s, {dayWords(today)}, is shown here.</> : null} <Link href="/about#digest">How the Digest is made</Link>.
         </p>

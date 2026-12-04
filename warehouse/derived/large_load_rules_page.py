@@ -59,6 +59,9 @@ RESEARCH_SHEETS = ("utilities_2026-11-13.csv", "utilities_2026-11-26.csv")   # i
 REGISTRY = os.path.join(ROOT, "warehouse", "sources")
 
 RULES, CHANGES, LAWS = "utility_large_load_rules", "utility_large_load_rule_changes", "state_large_load_laws"
+# Session 11416: a change added after the research pass carries its adder's group (c701_changes), not a region of the
+# page's filter; Rhode Island is drawn with the East, as Massachusetts' changes (east_changes-06, -07) are
+GROUP_OF = {"c701_changes-01": "east_changes"}
 FIELDS = ["threshold_mw", "min_demand", "contract_term", "collateral", "exit_fee", "study_timeline", "connection_timeline", "queue_size"]
 RULE_STATUSES = ["in effect", "approved", "proposed", "ordered", "denied", "withdrawn"]
 LAW_STATUSES = ["in effect", "enacted", "passed", "passed one chamber", "introduced", "vetoed", "died"]
@@ -143,6 +146,16 @@ def held_of(head):
         if mm:
             pairs.append((mm.group(1), mm.group(2)))
     return pairs
+
+
+def window_of(head):
+    """Session 11416 (the changed-since audit's policy finding 21): the changes' window from the table's Window line
+    ({start, end, read_to}); None for a table written before it, and the pages then print their earlier words."""
+    line = next((ln for ln in head if ln.startswith("Window:")), "")
+    m = re.match(r"Window: (\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2})\b.*?(?:to (\d{4}-\d{2}-\d{2}))?$", line)
+    if not m:
+        return None
+    return {"start": m.group(1), "end": m.group(2), "read_to": m.group(3) or m.group(2)}
 
 
 def retrieved_of(head):
@@ -312,7 +325,7 @@ def build(in_dir=OUTPUT):
         held_rules.append({"id": rid, "utility": name, "state": src.get("state", ""), "region": src.get("iso_region", ""), "grid": grid_of(src.get("iso_region", ""))})
 
     changes = [{
-        "id": r["x_change_id"], "date": r["event_date"], "date_printed": r["x_date"], "date_kind": r["x_date_kind"], "group": r["x_group"],
+        "id": r["x_change_id"], "date": r["event_date"], "date_printed": r["x_date"], "date_kind": r["x_date_kind"], "group": GROUP_OF.get(r["x_change_id"], r["x_group"]),
         "utility": r["x_utility"], "state": r["x_state"], "rule": r["x_rule_name"], "affects": r["x_affects"], "docket": r["x_docket"],
         "kind": r["status"], "what": r["x_what"], "cite": r["x_cite"], "url": r["source_url"], "title": r["x_source_title"], "read": r["x_date_read"],
     } for r in changes_raw]
@@ -342,7 +355,9 @@ def build(in_dir=OUTPUT):
         eia[n] = {"rules": [], "none": note_line(slug), "note": f"docs/research/large_load/notes/{slug}.md"}
 
     count = lambda xs, key, order: {s: sum(1 for x in xs if x[key] == s) for s in order if any(x[key] == s for x in xs)}
+    window = window_of(ch)
     return {
+        **({"changes_window": window} if window else {}),
         "tables": [RULES, CHANGES, LAWS],
         "built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "retrieved": {RULES: retrieved_of(rh), CHANGES: retrieved_of(ch), LAWS: retrieved_of(lh)},

@@ -521,8 +521,10 @@ def carbon_file(epath, hpath, index):
     h = pd.concat(keep, ignore_index=True)
     h["t"] = pd.to_datetime(h["ts_utc"], utc=True)
     for ent, g in want.items():
-        gi = index["grids"].get(g)
-        if not gi:
+        # a grid held for a license is under blank, with its clock and no price (the owner's yes of 30 November 2026, item 2): its hourly
+        # carbon intensity rests on EIA's public data and stays
+        gi = index["grids"].get(g) or index["blank"].get(g) or {}
+        if "std_hours_behind_utc" not in gi:
             continue
         behind = int(gi["std_hours_behind_utc"])
         x = h[h["entity"] == ent].copy()

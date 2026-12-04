@@ -10,5 +10,6 @@
  "life_years": {"value": 20, "unit": "years", "source": "the page's default"},
  "degradation": {"value": 0.026, "unit": "a year", "source": "the page's default"},
  "hurdle_pct": {"value": 12, "unit": "percent a year", "source": "the owner's ruling of 12 October 2026"},
- "toll_target": {"value": 1.25, "unit": "debt coverage the toll is set to", "source": "the page's default"}
+ "toll_target": {"value": 1.25, "unit": "debt coverage the toll is set to", "source": "the page's default"},
+ "tax_rate": {"value": 0.21, "unit": "share of taxable income", "source": "Internal Revenue Code section 11, the federal corporate rate (decided by chain 795 on 29 November 2026)"}
 }

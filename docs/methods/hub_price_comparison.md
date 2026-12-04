@@ -38,6 +38,13 @@ A row held in two tables is read once, from the first of the list.
 
 The page lists each of these by name with the reason and no number.
 
+**The carbon of a grid whose prices are held is drawn** (Samuel's ruling of 30 November 2026, item 4 of his page). EIA's
+own hourly figures of New York, New England and the Midwest are in the public domain, so the site's copy gives each held
+or paused grid's carbon intensity of generation over the two windows (`held_carbon`, by grid and not by hub, from
+`carbon_intensity_daily` with the same 90 percent of days), and the page draws one row and, sorted by carbon, one bar a
+grid: "NYISO, the grid", every price cell "license needed". No price is read for it, and a file built before it draws no
+such row.
+
 ## The two windows
 
 In each grid's own local time, ending with the last calendar month that every hub of the history holds to its end:

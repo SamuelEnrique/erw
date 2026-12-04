@@ -321,6 +321,20 @@ def grid_rows(grid, x, ci, price, retrieved, log, join_month=None):
     return hourly, rows, months
 
 
+def held_cost(grid):
+    """The words in place of a grid's cost figures in the site's copy when its prices are held for a license, or None
+    (the owner's yes of 30 November 2026, item 2). Its carbon figures rest on EIA's public data and stay."""
+    sys.path.insert(0, os.path.join(ROOT, "warehouse", "metadata"))
+    import license_status as lstat
+    name = mp.GRIDS[grid]["name"]
+    return None if grid in NO_PRICE or name not in lstat.held_grids() else f"license needed: {name}'s hub prices are held and not shown"
+
+
+def without_cost(months, years):
+    """The months and the years with no figure computed from a price."""
+    return tuple({k: {v: x for v, x in d.items() if "cost" not in v} for k, d in part.items()} for part in (months, years))
+
+
 def snapshot(summary, retrieved, notes):
     """The site's own copy: one file per grid, the months and the years as objects of their variables."""
     os.makedirs(SITE_DIR, exist_ok=True)
@@ -334,10 +348,12 @@ def snapshot(summary, retrieved, notes):
                 months.setdefault(r.ts_utc[:7], {}).setdefault("day", [None] * 24)[int(r.variable[-2:])] = r.value
             else:
                 months.setdefault(r.ts_utc[:7], {})[r.variable] = r.value
+        if held_cost(grid):
+            months, years = without_cost(months, years)
         with open(os.path.join(SITE_DIR, f"{grid}.json"), "w", encoding="utf-8", newline="\n") as f:
             json.dump(dict(grid=grid, name=g["name"], tz=g["tz"], built=retrieved, join=cj.JOIN if grid == "caiso" else None, first=mp.FIRST,
                            upto=max(months) if months else None, clean=CLEAN, not_clean=DIRTY, k=K, shifts=list(SHIFTS), purchases=list(PURCHASES),
-                           shapes=list(SHAPES), levels=list(LEVELS), no_price=notes.get(grid), months=dict(sorted(months.items())), years=dict(sorted(years.items()))),
+                           shapes=list(SHAPES), levels=list(LEVELS), no_price=held_cost(grid) or notes.get(grid), months=dict(sorted(months.items())), years=dict(sorted(years.items()))),
                       f, separators=(",", ":"))
 
 

@@ -31,6 +31,10 @@
 // scale, the units, and the sensitivity's mode (a sourced range, or a percent step) and measure (NPV or IRR). At the
 // defaults (the three figures, the one chart, adjusted scale, this battery, the sourced range in NPV) every figure of
 // before is what it was; the sensitivity chart is the one thing that reads differently at the default, as item 7 asks.
+//
+// Chain 795 (29 November 2026, the battery audit's finding 8): the federal income tax rate is an assumption, 21 by default,
+// so NPV, IRR, the payback year, NPV per dollar of equity, the merchant tail and the cash to equity are after tax; at 0
+// each is what it was (lib/battery/finance.ts, taxInYear).
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
 import { ScenarioBlock, ScenarioPanel, ScenarioState, Sensitivity, useScenarios, type Bar as ChartBar, type Cell, type Chart, type Field, type Row, type Side, type Values, type View } from "@/components/decisions/ScenarioBlock";
 import { SeriesChart } from "@/components/tool/SeriesChart";
@@ -49,6 +53,8 @@ import { highLow, chosen, windowWords, type PriceYear } from "@/lib/priceyears";
 const num = (v: number, d = 2) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const plain = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
 const usd = (v: number) => `USD ${usdShort(Math.round(v))}`;
+/** The words "after federal income tax at 21 percent" where a figure is after tax; nothing at a rate of 0. */
+const afterTax = (a: Assumptions, pre = "", post = "") => ((a.tax ?? 0) > 0 ? `${pre}after federal income tax at ${plain(a.tax)} percent${post}` : "");
 const day = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 type Revenue = { l12: number | null; first: string | null; last: string | null; bad: Month | null; n36: number; months: Month[] };
@@ -181,9 +187,9 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
     cover: <HeadlineNumber key="cover" label="Debt coverage, last twelve months" value={noDebt ? <span data-no-debt="2">No debt</span> : <><V pre={key} s="cover" v={cover} keyed={keyed} /><span className="ml-1 font-sans text-sm text-muted">times</span></>}
       note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year.</> : <>No twelve consecutive months are held.</>} />,
     npv: <HeadlineNumber key="npv" label="NPV at the hurdle rate" value={r ? <span data-headline-raw={r.npv}>{money(r.npv)}</span> : none}
-      note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent: USD {num(r.npv)} per kW for {size}.</> : <>No twelve consecutive months are held.</>} />,
+      note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, ", ")}: USD {num(r.npv)} per kW for {size}.</> : <>No twelve consecutive months are held.</>} />,
     irr: <HeadlineNumber key="irr" label="IRR" value={r ? (r.irr === null ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={r.irr}>{num(r.irr, 1)}<span className="ml-1 font-sans text-sm text-muted">percent</span></span>) : none}
-      note={r ? (r.irr === null ? <>To equity, scenario A: no rate from -99 to 1,000 percent sets NPV to zero.</> : <>To equity, scenario A, a year.</>) : <>No twelve consecutive months are held.</>} />,
+      note={r ? (r.irr === null ? <>To equity, scenario A{afterTax(a, ", ")}: no single rate from -99 to 1,000 percent sets NPV to zero.</> : <>To equity, scenario A, a year{afterTax(a, ", ")}.</>) : <>No twelve consecutive months are held.</>} />,
     toll: <HeadlineNumber key="toll" label="Toll for 1.25 times coverage" value={r ? (r.toll === null ? <span className="text-muted" data-headline-raw="">no debt</span> : <span data-headline-raw={r.toll}>USD {num(r.toll)}<span className="ml-1 font-sans text-sm text-muted">per kW-month</span></span>) : none}
       note={<>A toll on the whole battery at which coverage is 1.25 times, scenario A.</>} />,
     payback: <HeadlineNumber key="payback" label="Payback year" value={fl ? (payback === null ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={payback}>{payback === 0 ? "none needed" : `year ${payback}`}</span>) : none}
@@ -245,9 +251,9 @@ export function BatteryCharts({ ms, x, ys, upper, brokenNote, strategyLine }: {
         tip={<Tip id="after-costs" label="cash after costs">Scenario A, each year of its {plain(a.life)}-year life: the income (the last twelve months&apos; revenue, falling by the degradation rate each year after the first, and the contract&apos;s income while the debt lasts) less fixed O&amp;M, USD per kW. The years run along the bottom.</Tip>} />
     ),
     after_debt: (
-      <SeriesChart key="after_debt" id="after-debt" title="Cash after debt, USD per kW" unit="USD per kW" kind="line" scale={v.scale} categories={yearsOf}
+      <SeriesChart key="after_debt" id="after-debt" title="Cash after debt and tax, USD per kW" unit="USD per kW" kind="line" scale={v.scale} categories={yearsOf}
         series={[{ name: "Cash to equity", color: "var(--color-accent)", values: rows.map((r) => r.afterDebt) }]} fmt={money}
-        tip={<Tip id="after-debt" label="cash after debt">Scenario A, each year of its life: the income less fixed O&amp;M less the debt payment while the debt lasts, USD per kW: the cash flow to equity that NPV and IRR discount (the equity paid in at year 0 is not drawn).</Tip>} />
+        tip={<Tip id="after-debt" label="cash after debt and tax">Scenario A, each year of its life: the income less fixed O&amp;M less the debt payment while the debt lasts less the federal income tax (at {plain(a.tax)} percent; a year of loss adds cash, its tax used as it arises), USD per kW: the cash flow to equity that NPV and IRR discount (the equity paid in at year 0 is not drawn).</Tip>} />
     ),
     debt: (
       <SeriesChart key="debt" id="debt" title="Debt, USD per kW" unit="USD per kW" kind="line" scale={v.scale} categories={yearsOf}
@@ -314,7 +320,7 @@ export function BatteryFinancing({ x, costs, gridName, stepMeta }: { x: Inputs; 
     const sp = SPECS[k];
     const options = k === "rte" || k === "cycles" ? steps[k].map((v) => ({ value: v, label: plain(v) })) : OPTIONS[k] ? OPTIONS[k]!.map((v) => ({ value: v, label: sp.plain(v) })) : undefined;
     return { key: k, label: sp.label, unit: sp.unit, min: sp.min, max: sp.max, whole: sp.whole, options,
-      note: <>Default {sp.plain(d[k])}. {sourceOf(k)}.</>, clamp: (t: number, u: number) => clampWords(k, t, u) };
+      note: <>Default {sp.plain(d[k])}. {sourceOf(k)}.{sp.hover ? <Tip id={`default-${k}`} label={sp.label.toLowerCase()}>{sp.hover}</Tip> : null}</>, clamp: (t: number, u: number) => clampWords(k, t, u) };
   });
   return (
     <ScenarioPanel fields={fields} defaults={d} bound={(k, v) => bound(k as Key, v, d, steps)} columns={1}
@@ -371,12 +377,12 @@ export function Scenarios({ x }: { x: Inputs }) {
     row("coverage", "Debt coverage", "last twelve months: the contract plus the market on the rest, less fixed O&M, over debt payments",
       (c) => (c.r ? (c.r.coverage === null ? { v: "no debt", raw: null } : { v: `${num(c.r.coverage)} times`, raw: c.r.coverage, note: `${contractNote(c)}debt payments ${usd(c.r.debt * scale)} a year` }) : none)),
     row("npv", "NPV at the hurdle rate", `to equity, for ${size}`,
-      (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent` } : none)),
+      (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent${afterTax(c.y, ", ")}` } : none)),
     row("irr", "IRR", "to equity, percent a year",
-      (c) => (c.r ? (c.r.irr === null ? { v: "none", raw: null, note: "no rate from -99 to 1,000 percent sets NPV to zero" } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr }) : none)),
+      (c) => (c.r ? (c.r.irr === null ? { v: "none", raw: null, note: `no single rate from -99 to 1,000 percent sets NPV${afterTax(c.y, ", ", ",")} to zero` } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr, note: afterTax(c.y) || undefined }) : none)),
     row("toll", "Toll for 1.25 times coverage", "a toll on the whole battery: the price at which coverage reaches 1.25 times, USD per kW-month",
       (c) => (c.r ? (c.r.toll === null ? { v: "no debt", raw: null } : { v: `USD ${num(c.r.toll)}`, raw: c.r.toll }) : none)),
-    row("tail", "Merchant tail after the contract", `the years after the debt's term, for ${size}, at the hurdle rate`,
+    row("tail", "Merchant tail after the contract", `the years after the debt's term, for ${size}, at the hurdle rate, after the federal income tax`,
       (c) => (c.r ? { v: usd(c.r.tail.pv * scale), raw: c.r.tail.pv, note: c.r.tail.years > 0 ? `years ${c.r.tail.from} to ${c.r.tail.to}` : c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} years` : `0 years: the term and the life are both ${plain(c.y.life)} years` } : none)),
   ];
 
@@ -389,7 +395,7 @@ export function Scenarios({ x }: { x: Inputs }) {
         differing={differing(s.a, s.b)} short={(k, v) => SPECS[k as Key].short(v)} differs={differenceWords(s.a, s.b)}
         sentence={cols.a.r ? (
           <p className="mt-3 max-w-3xl text-sm" data-npv-sentence="a">
-            Scenario A, {size}: at a hurdle rate of {plain(s.a.hurdle)} percent, NPV is {usd(cols.a.r.npv * scale)}.
+            Scenario A, {size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}.
           </p>
         ) : null}
         chart={null}
@@ -473,7 +479,7 @@ function WindowHeadline({ x, gridName }: { x: Inputs; gridName: string }) {
         <HeadlineNumber label="Debt coverage" value={r ? (r.coverage === null ? <span>No debt</span> : <>{num(r.coverage)}<span className="ml-1 font-sans text-sm text-muted">times</span></>) : <span className="text-muted">not held</span>}
           note={<>Scenario A on these price years.</>} />
         <HeadlineNumber label="NPV at the hurdle rate" value={r ? <>{usd(r.npv * 1000 * x.mw)}</> : <span className="text-muted">not held</span>}
-          note={<>To equity, scenario A, at {plain(a.hurdle)} percent, on these price years.</>} />
+          note={<>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, " and ")}, on these price years.</>} />
       </HeadlineRow>
     </>
   );
@@ -482,7 +488,9 @@ function WindowHeadline({ x, gridName }: { x: Inputs; gridName: string }) {
 /** Session 208: the sensitivity chart of the scenario in view, in the page's third section, with one line on how to
  * read it. Drawn only when the scenario has a result. Session 296: in the mode and measure the reader chose. */
 export function BatterySensitivity({ x }: { x: Inputs }) {
-  const { s, chart, v } = useBlock(x);
+  const { s, chart, v, cols } = useBlock(x);
+  // chain 795: at the defaults after tax no single rate sets NPV to zero, so there is no IRR to move; said as it is
+  if (!chart && v.measure === "irr" && cols[s.view].r) return <p className="max-w-3xl text-sm text-muted" data-sensitivity-none="irr">Scenario {s.view.toUpperCase()} has no single rate of return (from -99 to 1,000 percent), so there is no IRR to move.</p>;
   if (!chart) return <p className="max-w-3xl text-sm text-muted" data-sensitivity-none="1">No twelve consecutive months are held, so there is no NPV to move.</p>;
   const measure = v.measure === "irr" ? "IRR" : "NPV";
   const drawn = new Set(chart.bars.map((b) => b.key));

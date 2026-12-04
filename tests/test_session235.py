@@ -187,7 +187,7 @@ CASES = [
     ({"capex": 2100, "share": 60, "rate": 8, "term": 30, "fom": 32.25, "deg": 0, "life": 30, "hurdle": 12, "cshare": 40, "cprice": 25}, 110.0, 3.4),
     ({"capex": 1110, "share": 20, "rate": 8, "term": 10, "fom": 22, "deg": 2.6, "life": 20, "hurdle": 9.6, "cshare": 75, "cprice": 9}, 80.0, None),
     ({"capex": 1300, "share": 0, "rate": 8, "term": 30, "fom": 13.5, "deg": 0, "life": 30, "hurdle": 0, "cshare": 0, "cprice": 0}, 40.0, None),
-    ({"capex": 1375, "share": 60, "rate": 8, "term": 35, "fom": 12.5, "deg": 0.7, "life": 35, "hurdle": 12, "cshare": 0, "cprice": 0}, 59.8522646, 2.5799185974),   # chain 795: the page's default solar, 61.50
+    ({"capex": 1375, "share": 60, "rate": 8, "term": 35, "fom": 12.5, "deg": 0.7, "life": 35, "hurdle": 12, "cshare": 0, "cprice": 0}, 59.8522646, 2.5799185974),   # chain 795: the page's default solar before tax, 61.50 (56.47 at the page's tax rate of 21: tests/test_ready_seller_tax.py)
 ]
 
 
@@ -223,8 +223,8 @@ class TheBreakevenPpaPrice(unittest.TestCase):
                     self.assertEqual(b[k], v)
 
     def test_no_default_moved(self):
-        self.assertEqual(self.got["defaults"], {"capex": 1375, "share": 60, "rate": 8, "term": 35, "fom": 12.5, "deg": 0, "life": 35, "hurdle": 12, "cshare": 0, "cprice": 0, "ppa": 35, "itc": 0, "ptc": 0})   # session 264: the PPA term, its default the life; session 353: no tax credit
-        self.assertEqual(len(self.got["keys"]), 13)   # session 264: eleven; session 353: thirteen
+        self.assertEqual(self.got["defaults"], {"capex": 1375, "share": 60, "rate": 8, "term": 35, "fom": 12.5, "deg": 0, "life": 35, "hurdle": 12, "tax": 21, "cshare": 0, "cprice": 0, "ppa": 35, "itc": 0, "ptc": 0})   # session 264: the PPA term, its default the life; session 353: no tax credit
+        self.assertEqual(len(self.got["keys"]), 14)   # session 264: eleven; session 353: thirteen; chain 795: the tax rate
 
     def test_the_page_offers_it_and_shows_the_row(self):
         block = src(*SELLER, "SellerScenarios.tsx")
@@ -234,7 +234,7 @@ class TheBreakevenPpaPrice(unittest.TestCase):
         rows = re.findall(r'^    row\("(\w+)"', block, flags=re.M)
         self.assertEqual(rows, ["revenue", "capture", "month", "coverage", "npv", "irr", "contract", "ppa", "battery"])
         self.assertIn('"Breakeven PPA price"', block)
-        self.assertIn("the contract price at which NPV at the hurdle rate is zero", block)
+        self.assertIn("the contract price at which NPV at the hurdle rate, after the federal income tax, is zero", block)   # chain 795
 
 
 class TheNoteAndTheWriting(unittest.TestCase):

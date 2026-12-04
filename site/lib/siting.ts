@@ -151,8 +151,12 @@ export function hubRows(index: Pick<Index, "grids" | "blank">): Row[] {
     if (!b) continue;
     const why = grid === "miso"
       ? "MISO is paused while its terms are reviewed (docs/methods/miso_pause.md): its prices are held in the warehouse and not drawn here."
+      : b.words === "license needed" ? `${b.name}'s hub and zone prices are held for a license and not shown: license needed.`   // the owner's yes of 30 November 2026, item 2
       : `No ${b.name} hub or zone price is held: ${b.words}.`;
-    if (b.regions.length) for (const id of b.regions) out.push({ id: `${grid}:${id}`, grid, region: id, kind: "hub", label: `${id} (hub)`, blank: { words: b.words, why } });
+    if (b.regions.length) for (const id of b.regions) {
+      const kind = kindOf(grid, id, null);
+      out.push({ id: `${grid}:${id}`, grid, region: id, kind, label: `${id} (${KIND_WORDS[kind]})`, blank: { words: b.words, why } });
+    }
     else out.push({ id: `${grid}:grid`, grid, region: "", kind: "grid", label: `${b.name}, the grid (no hub or zone price held)`, blank: { words: b.words, why } });
   }
   return out.sort(byGridThenName);
@@ -467,7 +471,8 @@ export function filedSteps(f: Files, r: Row): string | null {
   return `What the documents held state for ${GRID_NAMES[r.grid]} (${f.connRules?.table}): ${lines.join("; ")}.`;
 }
 export function cpCharge(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profile" | "lf" | "strike">): CpCharge | { why: string; words: string } {
-  if (r.blank) return { why: r.blank.why, words: r.grid === "miso" ? "paused" : "not held" };
+  // the owner's yes of 30 November 2026, item 2: a grid whose prices alone are held keeps its tariffs, which are public filings
+  if (r.blank && r.blank.words !== "license needed") return { why: r.blank.why, words: r.grid === "miso" ? "paused" : "not held" };
   if (r.grid !== "ercot") return tariffWords(f, r) ?? { why: `The transmission and delivery charge a large load pays in ${GRID_NAMES[r.grid]} is set by its utility's large-load tariff, and no such tariff of the row's utility is held in the warehouse. Only ERCOT's four-peak charge is held (ercot_4cp_intervals, at the Commission's rate).`, words: "not held" };
   const rate = f.rate;
   if (!rate) return { why: "The Commission's approved postage stamp rate is not in the page's files (texas_transmission_matrix).", words: "not held" };
@@ -1059,7 +1064,7 @@ const countyKey = (state: string, county: string) => `${state.trim().toUpperCase
  * grid only (the county's own row where the tab places one, else the grid's main region); else by its state where
  * 85 percent or more of the state's retail sales are inside one grid; else none. The tracker names no node. */
 export function facilitySite(f: FacilityGridFile, idx: Pick<Index, "grids" | "blank">, state: string, county: string): FacilitySite | null {
-  const main = (grid: string) => idx.grids[grid]?.main ? `${grid}:${idx.grids[grid].main}` : grid === "pjm" ? "pjm:grid" : grid === "miso" ? `miso:${idx.blank.miso?.regions[0] ?? "grid"}` : null;
+  const main = (grid: string) => idx.grids[grid]?.main ?? idx.blank[grid]?.main ? `${grid}:${idx.grids[grid]?.main ?? idx.blank[grid].main}` : grid === "pjm" ? "pjm:grid" : grid === "miso" ? `miso:${idx.blank.miso?.regions[0] ?? "grid"}` : null;
   const k = state && county ? countyKey(state, county) : "", c = k ? f.counties[k] : undefined, s = state ? f.states[state.trim().toUpperCase()] : undefined;
   // the grid: the county's where its utilities bill inside one grid only; else the state's, at 85 percent of its sales
   const grid = c?.grid ?? s?.grid;

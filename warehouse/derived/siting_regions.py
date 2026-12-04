@@ -629,6 +629,16 @@ def load_places(P, cov):
     return places, bas, dem, reg
 
 
+def members_kept(frame, members):
+    """The members members_sum counts: those that report in at least 90 percent of the span's hours, in the order given
+    (chain 795, 29 November 2026: written in a region's file, so the panel names them and those left out)."""
+    x = frame[frame.ba.isin(members) & frame.v.notna()]
+    if x.empty:
+        return []
+    n = x.groupby("ba").ts_utc.nunique()
+    return [m for m in members if m in n.index and n[m] >= 0.9 * x.ts_utc.nunique()]
+
+
 def members_sum(frame, members):
     """A region's hourly series: its member authorities summed. A member is counted when it reports in at least
     90 percent of the span's hours (a member that has stopped or barely files is left out, and said so in the
@@ -990,17 +1000,28 @@ def build_mix_carbon(place, P, S, fuel, carbon):
     c = ca[P.inside(ca.ts_utc)]
     if carbon_code != code and not c.empty:
         sec["intensity_from"] = carbon_code
-    if len(c) < YEAR_FLOOR * P.hours:   # five-tools request 102: a period's figure needs the hours a year's does
-        why = ("not held: carbon_intensity_hourly covers the seven operators' authorities and the US 48 only" if c.empty else
-               f"not held: {len(c):,} of the period's {P.hours:,} hours held, and a figure needs {YEAR_FLOOR:.0%} of them")
+    if c.empty:
+        why = "not held: carbon_intensity_hourly covers the seven operators' authorities and the US 48 only"
         sec["intensity"] = cell(None, "kgCO2/MWh", P.label, csrc, why)
         sec.update(intensity_by_hour=[None] * 24, intensity_by_hour_period=P.label, intensity_by_hour_src=csrc,
                    intensity_by_hour_held=why)
         return sec
     import pandas as pd
-    sec["intensity"] = cell(rnd(c.v.mean(), 1), "kgCO2/MWh", P.label, csrc)
+    # chain 795, 29 November 2026 (finding 70 of docs/reviews/changed-since-audit-2026-11-28.md, gate 4): the period's figure and
+    # its hour-of-day profile need 80 percent of the period's hours, as a hub's statistic and each of the five years
+    # already do; under it both are null with the reason, the hours held said (the weekly CO2 pull of ten days would
+    # otherwise give a "last 12 months" figure from 240 of 8,760 hours)
+    n = int(c.ts_utc.nunique())
+    low = n < COVER_FLOOR * P.hours
+    why = f"too few: {n:,} of the period's {P.hours:,} hours held (the floor is 80 percent)" if low else None
+    per = P.label if not low else f"{c.ts_utc.min()[:10]}..{c.ts_utc.max()[:10]}"
+    sec["intensity"] = cell(rnd(c.v.mean(), 1), "kgCO2/MWh", per, csrc, why)
     sec["intensity"]["trend"] = trend(P, ca.ts_utc, ca.v, "mean")
     sec["intensity"]["years"] = years_of(P, ca.ts_utc, ca.v, "mean")
+    if low:
+        sec.update(intensity_by_hour=[None] * 24, intensity_by_hour_period=per, intensity_by_hour_src=csrc,
+                   intensity_by_hour_held=why)
+        return sec
     hrs = pd.to_datetime(c.ts_utc, utc=True).dt.tz_convert(place["tz"]).dt.hour
     byh = c.v.groupby(hrs.values).mean()
     sec.update(intensity_by_hour=[rnd(byh.get(h), 1) for h in range(24)], intensity_by_hour_period=P.label,
@@ -1364,6 +1385,10 @@ def build(out_dir, today=None):
         doc = {"built": built, "example": False, "contract": CONTRACT, "method": METHOD, "license": "public",
                "id": place["id"], "kind": place["kind"], "code": place["code"], "name": place["name"],
                "tz": place["tz"], "members": place["members"], "sources": S.used, "sections": secs}
+        if place["kind"] == "region":      # chain 795: the members its demand sums, and those left out of the sum
+            kept = members_kept(dem[P.wide(dem.ts_utc)], place["members"])
+            doc["members_counted"] = kept
+            doc["members_left_out"] = [m for m in place["members"] if m not in kept]
         write_json(os.path.join(out_dir, place["id"] + ".json"), doc)
         all_sources.update(S.used)
         pk = tight["peak_mw"]["v"]

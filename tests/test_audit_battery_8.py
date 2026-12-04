@@ -7,7 +7,9 @@ depreciation, no income tax, and it is discounted at a cost of equity, which is 
 2. The same default case after federal tax (21 percent, 5-year MACRS with the half-year convention, the basis cut by half
    the credit, interest deductible, losses used as they arise), every other figure the page's: USD -578.85 per kW with
    no credit, -271.66 with the 30 percent credit, against the page's -697.80.
-It passes on main: it shows the fault. Nothing is written."""
+It passed on main: it showed the fault. Nothing is written. Chain 795 decided the finding on 29 November 2026: the tax rate is
+an assumption, 21 percent by default (tests/test_ready_battery_tax.py). At a rate of 0 the page is the one the audit read,
+and at the default it is the audit's own after-tax figure."""
 import json
 import os
 import subprocess
@@ -21,9 +23,10 @@ MACRS5 = [0.20, 0.32, 0.192, 0.1152, 0.1152, 0.0576]
 
 def page():
     js = ("const F = await import(process.argv[1]);"
-          "const a = F.defaultsOf({ capex: 1110, fom: 22 });"
+          "const t = F.defaultsOf({ capex: 1110, fom: 22 }), a = { ...t, tax: 0 };"
           f"const R = {R};"
-          "console.log(JSON.stringify({ itc: a.itc, base: F.npv(a.hurdle, F.flows(a, R)), credit: F.npv(a.hurdle, F.flows({ ...a, itc: 30 }, R)),"
+          "console.log(JSON.stringify({ itc: a.itc, base: F.npv(a.hurdle, F.flows(a, R)), credit: F.npv(a.hurdle, F.flows({ ...a, itc: 30 }, R)), tax: t.tax,"
+          " taxed: F.npv(a.hurdle, F.flows(t, R)), taxedCredit: F.npv(a.hurdle, F.flows({ ...t, itc: 30 }, R)),"
           " a: { capex: a.capex, share: a.share, rate: a.rate, term: a.term, fom: a.fom, deg: a.deg, life: a.life, hurdle: a.hurdle } }));")
     out = subprocess.run(["node", "--input-type=module", "-e", js, LIB], capture_output=True, text=True, timeout=60)
     if out.returncode != 0:
@@ -46,7 +49,7 @@ def after_tax_npv(a, itc, tax=0.21):
 
 
 class NoTax(unittest.TestCase):
-    def test_the_page_holds_no_tax_and_no_credit(self):
+    def test_at_a_rate_of_zero_the_page_holds_no_tax_and_no_credit(self):
         p = page()
         self.assertEqual(p["itc"], 0)
         self.assertAlmostEqual(p["base"], -697.80, places=1)
@@ -56,6 +59,12 @@ class NoTax(unittest.TestCase):
         a = page()["a"]
         self.assertAlmostEqual(after_tax_npv(a, 0.0), -578.85, places=1)
         self.assertAlmostEqual(after_tax_npv(a, 0.30), -271.66, places=1)
+
+    def test_the_page_is_after_tax_by_default(self):
+        p = page()
+        self.assertEqual(p["tax"], 21)
+        self.assertAlmostEqual(p["taxed"], after_tax_npv(p["a"], 0.0), places=6)
+        self.assertAlmostEqual(p["taxedCredit"], after_tax_npv(p["a"], 0.30), places=6)
 
 
 if __name__ == "__main__":

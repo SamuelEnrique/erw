@@ -15,6 +15,7 @@
 // the page's own script sends nothing in that case), the request is another site's or a stock script's, the path is not
 // a page of this site, the server holds no secret, or the migration is not applied. The route sets no cookie.
 import { COOKIE, statusOf } from "@/lib/release";
+import { REVIEWER_COOKIE, reviewerMay, reviewerOf } from "@/lib/reviewer";
 import { clientIp, limited, sameOrigin, scripted, typed, usageNobody, usageToolPagesOff, usageVisitor, usageVisitorsOff } from "@/lib/guard";
 import { readSalt } from "@/lib/chat/limits";
 import { rpc } from "@/lib/supabase";
@@ -54,11 +55,15 @@ export async function POST(req: Request) {
   if (!(await limited(req, "usage", 600, 3600)).ok) return done();
   // a visitor who asked for a page in review was shown the in-review page: the count says so, under the page's path
   const opened = statusOf(path) === "live" || (await internalOk(cookieOf(req, COOKIE)));
+  // session 12201 (chain 800, part B): a reviewer's visit to a listed page is counted under the reviewer's label
+  // ("reviewer-3: The grid"), from the reviewer's own cookie: no other cookie and no identifier (lib/reviewer.ts)
+  const label = opened ? null : await reviewerOf(cookieOf(req, REVIEWER_COOKIE), process.env, new Date());
+  const tool = opened ? toolOf(path) : label && reviewerMay(path) ? `${label}: ${toolOf(path)}`.slice(0, 80) : IN_REVIEW;
   // session 5154 (row 23): with USAGE_VISITORS=off no value stands for the visitor; the address and the user agent are
   // then not read for the count at all
   const visitor = usageVisitorsOff() ? usageNobody(path, secret) : usageVisitor(ip, req.headers.get("user-agent") ?? "", secret);
   try {
-    await rpc("site_usage_record", { p_token: token, p_path: path, p_tool: opened ? toolOf(path) : IN_REVIEW, p_event: body.event, p_visitor: visitor });
+    await rpc("site_usage_record", { p_token: token, p_path: path, p_tool: tool, p_event: body.event, p_visitor: visitor });
   } catch {
     /* the migration is not applied, or the database did not answer: nothing is recorded, and nothing is logged */
   }
