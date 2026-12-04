@@ -1,16 +1,16 @@
 # The look parts: seven shared components for the reviewer pages
 
-Chain 820 (sessions 12801 to 12805), the personal laptop, 4 December 2026, 12:10 to 13:50 PST. Samuel's word of 12:10:
+Chain 820 (sessions 12801 to 12813), the personal laptop, 4 December 2026, 12:10 to 13:50 PST. Samuel's word of 12:10:
 the site still reads machine-made in look; he is choosing between two mockups of the Datacenters page, and both share
 these parts. The desktop windows wire them into pages on Saturday.
 
 - **Nothing here was built or seen in a browser.** No site build, no dev server, no browser ran on this laptop (under
   2 GB of free memory). Every check below is static: the parts drawn to markup with react-dom/server, the node test
   runner, tsc. How a part looks on a screen is not known until a desktop window draws it.
-- **Branch:** `wip/c820-look`, merged with origin/main at 12:33 PST. Nothing landed. This file is meant for main and
+- **Branch:** `wip/c820-look`, merged with origin/main at 12:33 and again at 12:44 PST. Nothing landed. This file is meant for main and
   reaches it when the branch lands.
-- **New files only:** `site/components/look/` (seven parts, `index.ts`, `testkit.mjs`, seven test files) and, in this
-  folder, this file and two patches. No existing page or component was edited.
+- **New files only:** `site/components/look/` (seven parts, `index.ts`, `testkit.mjs`, eight test files) and, in this
+  folder, this file, two patches and three static previews (`look-preview/`). No existing page or component was edited.
 
 ## How to check them
 
@@ -139,7 +139,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
 ## The Datacenters page, wired twice (not applied)
 
 - **Look A, inputs at the left:** `datacenters-look-a-inputs-left.patch`. **Look B, inputs in the sentence:**
-  `datacenters-look-b-sentence.patch`. Each applies alone to `wip/c820-look` and to origin/main of 12:33 PST.
+  `datacenters-look-b-sentence.patch`. Each applies alone to `wip/c820-look` and to origin/main of 12:44 PST.
 - To apply one: `git apply docs/reviews/scv-2026-12-04/datacenters-look-a-inputs-left.patch` (or `-b-sentence`)
   on a branch that holds `site/components/look/`.
 - Both change `site/app/cost-of-power/page.tsx` and add one client file: `LoadPanel.tsx` (A) or `LoadSentence.tsx`
