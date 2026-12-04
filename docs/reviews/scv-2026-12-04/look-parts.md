@@ -23,7 +23,7 @@ these parts. The desktop windows wire them into pages on Saturday.
 
 ## How to check them
 
-- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (63 tests, all
+- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (64 tests, all
   pass: one file a part, and `edges.test.mjs` for awkward inputs: no years, every year not held, one
   year, a negative year, zeros, an empty table; none throws or writes NaN). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
   `tests/test_session10802_datacenter.py` does for its node tests.
@@ -57,7 +57,7 @@ file checks these as well as the part's own rules below.
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
      border, no fill. The label is one line over the figure in the captions grey, as each secondary figure's is, so
      no figure stands bare; a screen reader hears it first.
-2. **YearBars** (`YearBars.tsx`, client, 12 tests)
+2. **YearBars** (`YearBars.tsx`, client, 13 tests)
    - Props: `id`, `bars: { year: string; value: number | null; months?: number; partial?: boolean }[]`, `unit`, `label`, `title?`, `highlight?` (a year), `note?` (60 characters at most), `source?`, `fmt?`, `breaks?` (default true), `partialWords?` (default "2026, to date").
    - Every bar ink; exactly one cardinal, the last full year with a figure unless `highlight` names another full one.
      An incomplete year hatched, its words written on the bar (across it, up it, or above its figure when the bar
@@ -92,7 +92,9 @@ file checks these as well as the part's own rules below.
      `.brand-a` rule beats every class a part writes, whatever its specificity; a part's class that disagrees with
      one needs `!`. Fold, InputPanel and HeadlineFigure were read against the same rules at 13:28 PST and agree
      with every one that reaches them (the panel's edge, the fields' grey edge and 16 px on a phone, the serif's
-     weight and the 20 px title); the one disagreement is the fields' mono face, question 8. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
+     weight and the 20 px title); the one disagreement is the fields' mono face, question 8. YearBars meets the brand's
+     phone rule for a bar chart (its drawing box, the figure's own child, keeps 600 px and scrolls, so its 12 px labels
+     read at about 9.5 px): that is why window 3's phone picture ends at 2021. A 64th test pins that shape. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
      line between touching bars, the serif's weight, the 68-character measure.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
