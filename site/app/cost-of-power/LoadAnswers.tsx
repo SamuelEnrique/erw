@@ -16,7 +16,7 @@
 // site's figure, computed the same way for that site's address (its own check key).
 import { useScenarios } from "@/components/decisions/ScenarioBlock";
 import { Num } from "@/components/Num";
-import { HeadlineNumber, HeadlineRow, ToolTable } from "@/components/tool/ToolPage";
+import { HeadlineNumber, HeadlineRow, Tip, ToolTable } from "@/components/tool/ToolPage";
 import { monthName, two, usdShort, whole } from "@/lib/datacenter";
 import { statOf, yearOfThrough, type Answers, type Way } from "@/lib/datacenter/answers";
 import { shown } from "@/lib/format";
@@ -125,7 +125,7 @@ export function PowerThere({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB 
           rows={s.byMonth.map((m) => ({ key: m.m, cells: [monthName(m.m), <N key="h" pre={f.pre} stat={`scarce:month:${m.m}:hours`} a={a} />, <N key="u" pre={f.pre} stat={`scarce:month:${m.m}:usd`} a={a} usd />, two(m.usd / m.hours)] }))} />
       ) : null}
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="power">
-        The hours are the page&apos;s own price files at {f.place}, counted in {f.stdName}; a flexible load&apos;s hours off are the rule&apos;s (decided from day-ahead prices before each hour), so what it avoided is what it would have avoided, not a forecast. {a.notices === null && !a.adders ? `${f.gridName}'s own emergency notices are not held as a table, so the price is the measure.` : ""}
+        How it is counted<Tip label="how it is counted" id="dc-answer-power">The hours are the page&apos;s own price files at {f.place}, counted in {f.stdName}; a flexible load&apos;s hours off are the rule&apos;s (decided from day-ahead prices before each hour), so what it avoided is what it would have avoided, not a forecast. {a.notices === null && !a.adders ? `${f.gridName}'s own emergency notices are not held as a table, so the price is the measure.` : ""}</Tip>
       </p>
     </>
   );
@@ -151,7 +151,7 @@ function ByGridCounts({ a, f }: { a: Answers; f: AnswerFacts }) {
           { key: "own", cells: [`${f.gridName}'s own signal in force`, <N key="h" pre={f.pre} stat="sbg:own:hours" a={a} />, <span key="d"><N pre={f.pre} stat="sbg:own:held" a={a} />, {span(g.own)}</span>,
             <span key="w">{OWN_WORDS[f.gridName] ?? "The grid's own signal, as the table holds it."}</span>] },
         ]} />
-      <p className="mt-2 max-w-3xl text-xs text-muted">From scarcity_hours_by_grid. An hour the table does not hold is not counted, as a zero or otherwise.</p>
+      <p className="mt-2 max-w-3xl text-xs text-muted">How it is counted<Tip label="how the two counts are counted" id="dc-by-grid">From scarcity_hours_by_grid. An hour the table does not hold is not counted, as a zero or otherwise.</Tip></p>
     </div>
   );
 }
@@ -187,7 +187,7 @@ export function HowClean({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB })
       <ToolTable caption={`${f.gridName}'s carbon intensity of consumed electricity by year`} minWidth={520} head={["Year", "kg CO2 per MWh, the mean of its months", "Months held"]}
         rows={c.years.map((r) => ({ key: String(r.y), muted: r.months < 12, cells: [String(r.y), <N key="k" pre={f.pre} stat={`co2:year:${r.y}`} a={a} />, `${r.months} of 12`] }))} />
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="clean">
-        The intensity is the ERW&apos;s from EIA-930&apos;s hourly CO2 estimates (carbon_intensity_monthly and carbon_intensity_hourly, the balancing authority&apos;s consumed electricity: generation plus imports less exports); the hours counted hour by hour are the ones the live set holds of the hourly table, named above. Each figure is an average of what the grid&apos;s consumed electricity carried (location-based): not the emissions the load&apos;s own demand adds at the margin, and not a figure for any contract or certificate the load buys. A year&apos;s figure is the mean of its months held{thisYear !== null ? <>; {year(thisYear)?.months ?? 0} months of {thisYear} are held</> : null}.
+        How it is counted<Tip label="how it is counted" id="dc-answer-clean">The intensity is the ERW&apos;s from EIA-930&apos;s hourly CO2 estimates (carbon_intensity_monthly and carbon_intensity_hourly, the balancing authority&apos;s consumed electricity: generation plus imports less exports); the hours counted hour by hour are the ones the live set holds of the hourly table, named above. Each figure is an average of what the grid&apos;s consumed electricity carried (location-based): not the emissions the load&apos;s own demand adds at the margin, and not a figure for any contract or certificate the load buys. A year&apos;s figure is the mean of its months held{thisYear !== null ? <>; {year(thisYear)?.months ?? 0} months of {thisYear} are held</> : null}.</Tip>
       </p>
     </>
   );
@@ -258,7 +258,7 @@ function StatedList({ lists, gridName }: { lists: ListsProp; gridName: string })
       {part(lists.operator, `${gridName}, the grid's operator`, "operator")}
       {part(lists.others, `Utilities and others in ${gridName}`, "others")}
       {st ? part(lists.state, `Elsewhere in ${st.name}, outside ${gridName}'s grid or across several grids`, "state") : null}
-      <p className="mt-2 text-xs text-muted">From large_load_public: facts with a link, no quoted text. The figures are not added: the entities count differently, and a document often states a total and its parts.</p>
+      <p className="mt-2 text-xs text-muted">How it is counted<Tip label="how the statements are counted" id="dc-stated">From large_load_public: facts with a link, no quoted text. The figures are not added: the entities count differently, and a document often states a total and its parts.</Tip></p>
     </details>
   );
 }
@@ -316,7 +316,7 @@ export function HowSoon({ a, f, rules, b, stated = null, lists = null }: { a: An
         rows={[...l.reports].reverse().map((r) => ({ key: r.day, cells: [day(r.day), <N key="a" pre={f.pre} stat={`ll:report:${r.day}:approved`} a={a} />, <N key="r" pre={f.pre} stat={`ll:report:${r.day}:running`} a={a} />,
           <N key="s" pre={f.pre} stat={`ll:report:${r.day}:simultaneous`} a={a} />, r.submissions === null ? "" : <><N key="n" pre={f.pre} stat={`ll:report:${r.day}:submissions`} a={a} />{r.submissionsMw !== null ? <>, <N pre={f.pre} stat={`ll:report:${r.day}:submissionsMw`} a={a} /> MW</> : null}</>] }))} />
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="soon">
-        ERCOT&apos;s Large Load Interconnection Status Update (ercot_large_load_status), the figures as each monthly report prints them; the same figure stands in more than one report when ERCOT repeated it. The rules in motion are the public dockets the warehouse holds (large_load_rules), listed in the download.
+        How it is counted<Tip label="how it is counted" id="dc-answer-soon">ERCOT&apos;s Large Load Interconnection Status Update (ercot_large_load_status), the figures as each monthly report prints them; the same figure stands in more than one report when ERCOT repeated it. The rules in motion are the public dockets the warehouse holds (large_load_rules), listed in the download.</Tip>
       </p>
     </>
   );
