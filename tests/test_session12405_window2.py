@@ -122,7 +122,7 @@ class ThesisPage(unittest.TestCase):
         node = shutil.which("node")
         if not node or not os.path.isdir(os.path.join(SITE, "node_modules")):
             self.skipTest("node or the site's node_modules is not here")
-        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs", "test-ask-publishers.mjs", "test-about-counts.mjs"):
+        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs", "test-ask-publishers.mjs", "test-about-counts.mjs", "test-thesis-cells.mjs"):
             r = subprocess.run([node, "--import", "./scripts/alias-register.mjs", f"scripts/{f}"], cwd=SITE, capture_output=True, text=True, timeout=180)
             self.assertEqual(r.returncode, 0, f + "\n" + r.stdout[-2000:] + r.stderr[-2000:])
 
@@ -236,6 +236,21 @@ class AskPage(unittest.TestCase):
             self.assertIsNotNone(never.search(p), p)
         for p in ("/data/methods/ask_answers", "/data/methods/ask_answers#limits", "/ask", "/data/methods/ask_limits", "/data/methods/asking"):
             self.assertIsNone(never.search(p), p)
+
+    def test_the_thesis_page_mends_what_a_stored_report_gets_wrong(self):
+        """Session 12410, hostile read T1, T4, T8, T12, T14, T16: R2 and R3 off the showcase; the cards say where the five
+        ran; an ERW table's chart names its publishers; one currency, one sentence; no empty Read column; nothing at 11 px."""
+        show = src("site", "lib", "thesis", "showcase.ts")
+        for run in ("20261204T100520Z-0b17c1", "20261204T103130Z-e22561"):
+            self.assertNotIn(f'run_id: "{run}"', show)
+        page = src("site", "app", "thesis", "page.tsx")
+        self.assertIn("A run from this page draws its trends from EIA", page)
+        rep = src("site", "components", "thesis", "Report.tsx")
+        for words in ("erwSourceLine(str(s.source_line))", "cell={oneAmount(x?.amount)}", "sameAs(p?.value, ps.slice(0, i).map((q) => q?.value))",
+                      "{read ? <th className={TH}>Read</th> : null}"):
+            self.assertIn(words, rep)
+        self.assertNotIn("text-[11px]", rep)
+        self.assertIn("table_publishers: tablePublishers(),", src("site", "scripts", "build-content.mjs"))
 
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")

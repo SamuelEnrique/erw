@@ -115,6 +115,11 @@ function Cards({ selected }: { selected: string | null }) {
   return (
     <section aria-label="Finished reports" data-thesis-cards={SHOWCASE.length}>
       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
+      {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table */}
+      <p className="mb-2 max-w-[68ch] text-xs" data-thesis-machine="1">
+        These reports were run on the warehouse machine, with its tables. A run from this page draws its trends from EIA
+        series only.
+      </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {SHOWCASE.map((c) => {
           const on = c.run_id === selected;
@@ -124,7 +129,7 @@ function Cards({ selected }: { selected: string | null }) {
                 className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
                 <span className="block font-serif text-xl leading-snug text-ink">{c.niche}</span>
                 <span className="mt-2 block text-xs">{c.drawn} of 5 trends drawn from a real series, {c.sources} sources cited</span>
-                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
+                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 on the warehouse machine, in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
               </Link>
             </li>
           );
