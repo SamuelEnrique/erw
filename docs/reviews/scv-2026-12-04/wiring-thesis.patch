@@ -188,7 +188,7 @@ index a2c56c2..81a0ed4 100644
 +  // gate), so InputPanel's form is not used. The examples and the refusal's suggestions are one line of plain underlined
 +  // words ("Try: ..."); each is still a button: it fills the field and goes nowhere.
 +  const input = `${CONTROL} focus:border-accent focus:outline-none`;
-+  const chip = "inline cursor-pointer border-0 bg-transparent p-0 text-left text-ink underline decoration-rule underline-offset-2 hover:text-accent";
++  const chip = "inline cursor-pointer border-0 bg-transparent p-0 text-left text-ink underline decoration-rule underline-offset-2 hover:text-accent! hover:bg-transparent!";
 +  const words = (list: readonly string[], kind: "example" | "suggestion") =>
 +    list.map((x, i) => (
 +      <Fragment key={x}>

@@ -345,6 +345,9 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
     the unlayered `a { color }` and `.brand-a .font-serif` draw it cardinal at weight 600, as today's cards are drawn.
     Left as it is: a link in cardinal is the brand's rule, and the reviewer sees what they saw. For ink and normal
     weight, mark the two classes with `!`.
+  - 13:36 PST: the examples' new word buttons (`chip`) would take the brand's unpressed-button rule, ink under the
+    pointer on a fog ground; they now carry `hover:text-accent! hover:bg-transparent!`, cardinal on no ground, as
+    designed (one line of the patch; it applies).
 - **About** (`wiring-about.patch`; `app/about/page.tsx`, `components/about/BeforeAfter.tsx`, `LineageMap.tsx`,
   +35 -44). Parts: CostTable.
   1. The frame gone (`data-about` kept); the counts one sentence, the same values, `data-about-counts` kept.
