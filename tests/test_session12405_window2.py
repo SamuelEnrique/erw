@@ -138,7 +138,7 @@ class AskPage(unittest.TestCase):
     def test_eight_starters_across_the_system_none_about_a_battery(self):
         s = src("site", "lib", "chat", "starters.ts")
         topics = re.findall(r'topic: "([^"]+)"', s)
-        self.assertEqual(topics, ["prices", "demand", "generation mix", "interchange", "queues", "datacenters", "emissions", "across grids"])
+        self.assertEqual(topics, ["prices", "demand", "generation mix", "curtailment", "queues", "datacenters", "emissions", "across grids"])
         for q in re.findall(r'question: "([^"]+)"', s):
             self.assertNotRegex(q.lower(), r"batter|storage")
 
