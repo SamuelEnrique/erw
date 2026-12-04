@@ -147,7 +147,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     seven stages, each cited").
   - The input box: InputPanel (the niche as a labelled field, the one button).
   - The example chips under the field (`data-thesis-examples`, and the refusal's `data-thesis-suggestions`): one
-    line, "Try: geothermal mapping, ...", as on Ask; each still a button.
+    line, "Try: Geothermal mapping and sensing, ..." (`NICHE_EXAMPLES`), as on Ask; each still a button.
   - The report cards in a grid of boxes: a list ruled between rows, or CostTable when the counts are columns.
 - **About** (`app/about/page.tsx`)
   - The bordered `article` frame (`data-about`): removed; no part needed.
