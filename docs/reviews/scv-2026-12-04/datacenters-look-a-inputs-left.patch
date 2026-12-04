@@ -1,6 +1,6 @@
 diff --git a/site/app/cost-of-power/LoadPanel.tsx b/site/app/cost-of-power/LoadPanel.tsx
 new file mode 100644
-index 0000000..ab5aa44
+index 0000000..c248aed
 --- /dev/null
 +++ b/site/app/cost-of-power/LoadPanel.tsx
 @@ -0,0 +1,75 @@
@@ -64,7 +64,7 @@ index 0000000..ab5aa44
 +      <Field id="dc-run" label="How it runs">
 +        <Select id="dc-run" name="run" defaultValue={x.run} options={(Object.keys(RUNS) as Run[]).map((r) => ({ value: r, label: RUNS[r] }))} />
 +      </Field>
-+      <Fold label="Flexibility" value={runValue(x)}>
++      <Fold label="Flexibility" value={runValue(x)} open={x.run !== "flat"}>
 +        <div className="flex flex-col gap-3">
 +          <Field id="dc-n" label="Hours a year off"><NumberInput id="dc-n" name="n" min={0} max={8784} step={1} autoComplete="off" defaultValue={x.n} /></Field>
 +          <Field id="dc-pct" label="Percent of hours off"><NumberInput id="dc-pct" name="pct" min={0} max={100} step="any" autoComplete="off" defaultValue={x.pct} /></Field>

@@ -1,6 +1,6 @@
 diff --git a/site/app/cost-of-power/LoadSentence.tsx b/site/app/cost-of-power/LoadSentence.tsx
 new file mode 100644
-index 0000000..c648219
+index 0000000..3ba5416
 --- /dev/null
 +++ b/site/app/cost-of-power/LoadSentence.tsx
 @@ -0,0 +1,62 @@
@@ -39,7 +39,7 @@ index 0000000..c648219
 +    " MW load, running ",
 +    { kind: "select", name: "run", label: "How it runs", value: x.run, options: (Object.keys(RUN_WORDS) as Run[]).map((r) => ({ value: r, label: RUN_WORDS[r] })) },
 +    ", at ",
-+    { kind: "select", name: "region", label: "Region", value: x.region, options: (g?.regions ?? []).map((r) => ({ value: r.id, label: r.id })) },
++    { kind: "select", name: "region", label: "Region", value: x.region, options: (g?.regions ?? []).map((r) => ({ value: r.id, label: r.name ?? r.id })) },
 +    " in ",
 +    { kind: "select", name: "grid", label: "Grid", value: x.grid, options: ORDER.filter((id) => grids[id]).map((id) => ({ value: id, label: grids[id].name })) },
 +    ", buying at ",
@@ -55,7 +55,7 @@ index 0000000..c648219
 +        { const py = new URLSearchParams(window.location.search).get("py"); if (py) q.set("py", py); }
 +        router.push(`/cost-of-power?${q.toString()}${carry(window.location.search)}`, { scroll: false });
 +      }}>
-+      <Fold label="Flexibility" value={runValue(x)}>
++      <Fold label="Flexibility" value={runValue(x)} open={x.run !== "flat"}>
 +        <div className="flex flex-col gap-3">
 +          <Field id="dc-n" label="Hours a year off"><NumberInput id="dc-n" name="n" min={0} max={8784} step={1} autoComplete="off" defaultValue={x.n} /></Field>
 +          <Field id="dc-pct" label="Percent of hours off"><NumberInput id="dc-pct" name="pct" min={0} max={100} step="any" autoComplete="off" defaultValue={x.pct} /></Field>
