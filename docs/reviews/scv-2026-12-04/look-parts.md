@@ -187,6 +187,9 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     no database, so the large-load reads fail as they would with Supabase down): both draw with no error. One
     cardinal bar (2025), one hatched (2026, "2026, to date"), one broken (2021). The check keys `l12_per`, `l12_cost`
     and `gpu_hour` are present in both, as in the page today.
+  - The figures each look draws (34.07 USD/MWh, USD 29.85 million, the bad month 37.88 in August 2026, USD 0.0678
+    per GPU-hour) are the ones window 3 recomputed from `ercot_zone_prices_history` (`hostile-read.md`, section 5):
+    the parts move the page's figures, they compute none.
   - Grey paragraphs still shown (outside a closed Fold, 12 words or more): 18 today, 14 in each look. What goes:
     the two lines under the inputs (the contract share, the scenario A note), the price years' default line, and the
     three "i" notes under the cost table (now in "Notes and downloads"): six gone, and the two source lines new.
