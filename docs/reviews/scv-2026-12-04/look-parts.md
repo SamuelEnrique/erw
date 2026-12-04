@@ -225,6 +225,18 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   data (a tariff's name in the delivery table) is written there as a colon, since no file here may hold one.
   They were searched for held figures before they were committed: none (the only grid names are the stylesheet's
   reviewer selectors and today's "license needed" labels).
+- The repository's Python tests that read the page or its parts (104 modules, found by name in `tests/`), run in
+  the scratch worktree unpatched, with look A and with look B, one module at a time. 35 pass unpatched on this laptop
+  (the rest fail the same way in all three runs: no `tzdata` or numpy here, files outside the sparse checkout).
+  **Each look breaks the same three, and no other:**
+  - `test_session195` line 167: counts one `<LoadHeadline ` in the page. Its next line, two `<GpuHourOfA `, still
+    holds in both looks.
+  - `test_session236` line 60: looks for the old legend's token strings in the page (`color: "var(--color-muted)"`).
+  - `test_session317` line 91: counts one `<YearCost` in the page.
+  Each pins a part the patch removes on purpose, so the window that applies a patch updates those three lines in
+  the same commit: one `<HeadlineFigure ` in place of `<LoadHeadline `, one `<YearBars` in place of `<YearCost`, and
+  the token strings of the view switch and the legend, which the patch removes, out of line 59. A module that fails here at setup could hide a
+  fourth: the gate's own run, with every package, is the one to trust.
 - Not checked: how either looks on a screen (the previews are made, not seen); `scripts/check-values.mjs` on a served build; the suite. A desktop window
   runs those before a landing.
 
