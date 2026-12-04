@@ -30,15 +30,15 @@ export function FormPicker({ forms, def, value, onPick, examples, caption }: {
             <button type="button" aria-pressed={f === value} onClick={() => onPick(f)} data-form-tile-pick={f}
               className={`flex min-h-[44px] w-full flex-col items-start justify-center px-2 py-1 text-left text-xs ${f === value ? "bg-ink text-paper" : "text-ink"}`}>
               <span className="font-semibold">{formName(f)}</span>
-              {f === def ? <span className="text-[10px]" data-form-default-mark="1">Default for this analysis</span> : null}
+              {f === def ? <span className="text-xs" data-form-default-mark="1">Default for this analysis</span> : null}
             </button>
             {examples[f] ? <OptionChart option={examples[f]} label={`Example: ${formName(f)}`} height={EXAMPLE_HEIGHT} form={f} small />
-              : <p className="px-2 py-3 text-[11px] text-muted">No example can be drawn.</p>}
-            <p className="px-2 pb-1 text-[10px] leading-snug text-muted">{FORMS.find((x) => x.id === f)?.shows}</p>
+              : <p className="px-2 py-3 text-xs text-muted">No example can be drawn.</p>}
+            <p className="px-2 pb-1 text-xs leading-snug text-muted">{FORMS.find((x) => x.id === f)?.shows}</p>
           </div>
         ))}
       </div>
-      <p className="mt-1 max-w-3xl text-[11px] text-muted" data-form-caption="1">
+      <p className="mt-1 max-w-3xl text-xs text-muted" data-form-caption="1">
         {caption}{forms.length === 1 ? " One form fits this analysis: no other keeps what it shows." : ""}
       </p>
     </div>

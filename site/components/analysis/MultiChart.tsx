@@ -141,9 +141,9 @@ export function MultiChart({ spec, label }: { spec: MultiSpec; label: string }) 
           <div className="mt-2 grid gap-3 sm:grid-cols-3">
             {panel.callouts.map((c, i) => (
               <div key={i} className="border border-rule bg-panel p-3" data-grid-callout={i}>
-                <div className="text-[11px] uppercase tracking-wide text-muted">{c.label}</div>
-                <div className="mt-1 text-sm"><span className="text-muted">{c.before.period}: </span><strong className="text-lg" data-grid-before={i}>{c.before.text}</strong><span className="text-muted">{c.unit ? ` ${c.unit}` : ""}</span></div>
-                <div className="text-sm"><span className="text-muted">{c.after.period}: </span><strong className="text-lg" data-grid-after={i}>{c.after.text}</strong><span className="text-muted">{c.unit ? ` ${c.unit}` : ""}</span></div>
+                <div className="text-xs text-muted">{c.label}</div>
+                <div className="mt-1 text-sm"><span className="text-muted">{c.before.period}: </span><strong className="text-xl" data-grid-before={i}>{c.before.text}</strong><span className="text-muted">{c.unit ? ` ${c.unit}` : ""}</span></div>
+                <div className="text-sm"><span className="text-muted">{c.after.period}: </span><strong className="text-xl" data-grid-after={i}>{c.after.text}</strong><span className="text-muted">{c.unit ? ` ${c.unit}` : ""}</span></div>
               </div>
             ))}
           </div>
@@ -177,7 +177,7 @@ export function MultiChart({ spec, label }: { spec: MultiSpec; label: string }) 
               <button key={x.key} type="button" className={btn(measure === x.key)} aria-pressed={measure === x.key} onClick={() => pickMeasure(x.key)} data-multi-measure={x.key}>{x.label}</button>
             ))}
           </div>
-          <p className="text-[11px] leading-snug text-muted" data-multi-note="1">
+          <p className="text-xs leading-snug text-muted" data-multi-note="1">
             {/* session 270: the words take the token the chart's line and shade are drawn in (components/echarts.ts swaps
                 LINE for --chart-ink and FLEET for --chart-blue inside the brand); outside it the old values stand */}
             <span style={{ color: `var(--chart-ink, ${LINE})` }}>Line</span>: {(spec.measures.find((x) => x.key === measure) ?? spec.measures[0]).label.toLowerCase()}.{" "}

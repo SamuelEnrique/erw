@@ -40,7 +40,7 @@ function Reformed({ spec, form, label, height }: { spec: ChartSpec; form: FormId
           ))}
         </div>
       ) : null}
-      {axis ? <p className="mt-1 text-[11px] text-muted" data-form-axis="1">Vertical axis: {axis}</p> : null}
+      {axis ? <p className="mt-1 text-xs text-muted" data-form-axis="1">Vertical axis: {axis}</p> : null}
       <OptionChart option={option} label={`${label}, as ${formName(form).toLowerCase()}`} height={H} form={form} />
     </>
   );
@@ -73,7 +73,7 @@ export function FormChart({ spec, label, height = 340, addressKey = null }: { sp
     <div data-form={form ?? "none"} data-form-default={def ?? "none"}>
       {toggles ? (
         <div className="mt-2 flex flex-wrap items-center gap-1" role="group" aria-label="Chart form" data-form-toggles={forms.join(",")}>
-          <span className="mr-1 text-[11px] text-muted">Shown as</span>
+          <span className="mr-1 text-xs text-muted">Shown as</span>
           {forms.map((f) => (
             <button key={f} type="button" aria-pressed={form === f} onClick={() => pick(f)} data-form-pick={f} title={f === def ? "Default for this analysis" : undefined}
               className={`border px-2 py-1 text-xs ${form === f ? "border-ink bg-ink text-paper" : "border-rule bg-panel text-ink"}`}>
@@ -83,7 +83,7 @@ export function FormChart({ spec, label, height = 340, addressKey = null }: { sp
         </div>
       ) : null}
       {scope && def && !forms.includes(scope) ? (
-        <p className="mt-1 text-[11px] text-muted" data-form-unfit={scope}>This card&apos;s data does not fit {formName(scope).toLowerCase()}: it is drawn in its own form, {formName(def).toLowerCase()}.</p>
+        <p className="mt-1 text-xs text-muted" data-form-unfit={scope}>This card&apos;s data does not fit {formName(scope).toLowerCase()}: it is drawn in its own form, {formName(def).toLowerCase()}.</p>
       ) : null}
       {!def || form === def ? <CardChart spec={spec} label={label} height={height} /> : <Reformed key={form} spec={spec} form={form} label={label} height={height} />}
     </div>
