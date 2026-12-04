@@ -43,7 +43,7 @@ this module (docs/methods/impossible_hours.md lists them, with what each changed
 Tables behind a live page (HELD): the rule is written into their builders and not applied until a person approves the
 numbers it moves. applies(table) is False for them, so their builders write what they wrote before. A trial build with
 ERW_SCREEN_TRIAL=1 and a trial output folder applies it, and that is how the before and after of each held table is
-measured. To approve a table, remove its line from HELD.
+measured. To approve a table, remove its line from HELD. None is held since Samuel's ruling of 30 November 2026.
 
 Usage: screened = impossible_hours.screen(series)        # a pandas Series of MW indexed by the hour's start, sorted
        table = impossible_hours.left_out(series)          # the hours not used, each with its reason
@@ -62,7 +62,11 @@ REASONS = ("blank", "not above zero", "apart from the hours around it", "outside
 
 # Session 118: tables a live page reads. The rule is in their builders and waits for a person's approval, because
 # applying it moves a number a visitor sees (the report of session 118 lists each number before and after).
-HELD = {
+# Samuel approved it on 30 November 2026 (item 8 of docs/reviews/for-samuel-2026-11-30.md; the data pages audit of 26
+# November, finding 7; the events audit's finding 6 for California's hydro gap): the rule is applied to all nine from each
+# one's next build. The reasons they were held are kept as HELD_UNTIL_RULED for the record.
+HELD = {}
+HELD_UNTIL_RULED = {
     "carbon_intensity_hourly": "the live /network page shows each grid's newest hour of it, and the home page counts its rows",
     "carbon_intensity_daily": "built with carbon_intensity_hourly in one run; the home page counts its rows",
     "carbon_intensity_monthly": "built with carbon_intensity_hourly in one run; the home page counts its rows",

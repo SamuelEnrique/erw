@@ -49,7 +49,7 @@ const N = (r?: SeriesRow) =>
 
 function Monthly({ rows }: { rows: SeriesRow[] }) {
   // session 118: a month computed on an impossible hour, and California's months without hydro, are not shown
-  // (lib/carbonLeftOut.ts): the table behind this page is held as it is until a person approves the rebuilt one
+  // (lib/carbonLeftOut.ts): the table behind this page holds them until its next build (Samuel's ruling of 30 November 2026)
   const of = (e: string) => rows.filter((r) => r.entity === e && r.variable === "intensity_generation" && !carbonLeftOut(r.entity, r.variable, r.ts_utc)).sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
   const out = carbonLeftOutMonths("intensity_generation");
   const lines: Line[] = ISOS.map((i) => ({ label: i.label, color: i.color, points: of(i.entity).map((r) => ({ t: new Date(r.ts_utc).getTime() / 1000, v: r.value })) }));
