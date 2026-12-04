@@ -20,6 +20,11 @@ these parts. The desktop windows wire them into pages on Saturday.
 - Types: tsc on the new files alone, with the site's own `tsconfig.json` extended: exit 0. A planted type error was
   caught (exit 2), so the check is real.
 - Imports: `import { YearBars, CostTable } from "@/components/look"`.
+- Classes: the site's stylesheet compiled by Tailwind's own compiler over `components/look` alone (no build): every
+  class the parts write produces CSS, the arbitrary ones included (`h-[34px]`, `text-[44px]`, `[font-size:inherit]`,
+  `group-open:hidden`, `[&+&]:border-t-0`); a made-up class is reported, so the check can fail. The script is kept
+  out of the repository (`runs/` is ignored): it compiles `app/globals.css` and scans the folder with
+  `@tailwindcss/oxide`.
 - The repository's Python tests that walk `site/components` (37 modules, 505 tests) were run: 3 failures and 9 errors,
   every one of them the same with `components/look` moved away (the `/supply` and `/ask` page tests, and modules that
   need numpy or requests, which this laptop lacks). None comes from these files.

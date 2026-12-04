@@ -30,7 +30,7 @@ export type SentenceInputsProps = {
   after?: ReactNode;
 };
 
-const WORD = "mx-1 inline-block h-11 cursor-pointer appearance-none border-0 border-b-2 border-accent bg-transparent px-0 align-baseline font-serif text-[inherit] font-semibold text-ink";
+const WORD = "mx-1 inline-block h-11 cursor-pointer appearance-none border-0 border-b-2 border-accent bg-transparent px-0 align-baseline font-serif [font-size:inherit] font-semibold text-ink";
 
 export function SentenceInputs({ parts, label, submit = "Show", action, onChange, onSubmit, after, children }: SentenceInputsProps) {
   const change = (name: string) => (onChange ? (e: ChangeEvent<HTMLSelectElement>) => onChange(name, e.target.value) : undefined);
