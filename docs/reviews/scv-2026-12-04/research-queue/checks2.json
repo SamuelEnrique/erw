@@ -1,0 +1,470 @@
+{
+ "built": "2026-12-04T20:15:56Z",
+ "tests": {},
+ "drafts_then_and_today": [
+  {
+   "draft": "eu-share-wind-eu-fi",
+   "year": 2016,
+   "draft_gave": 4.621397,
+   "today": 4.621397,
+   "moved": false
+  },
+  {
+   "draft": "eu-share-wind-eu-fi",
+   "year": 2025,
+   "draft_gave": 27.916419,
+   "today": 27.916419,
+   "moved": false
+  }
+ ],
+ "checks": [
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Austria 2016",
+   "a": 7.81167,
+   "b": 7.81167,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Austria 2025",
+   "a": 11.85926,
+   "b": 11.85926,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Belgium 2016",
+   "a": 6.375484,
+   "b": 6.375484,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Belgium 2025",
+   "a": 19.081727,
+   "b": 19.081727,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Bulgaria 2016",
+   "a": 6.611057,
+   "b": 6.611057,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Bulgaria 2025",
+   "a": 3.49201,
+   "b": 3.49201,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Cyprus 2016",
+   "a": 4.881238,
+   "b": 4.881238,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Cyprus 2025",
+   "a": 3.495818,
+   "b": 3.495818,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Czechia 2016",
+   "a": 0.629419,
+   "b": 0.629419,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Czechia 2025",
+   "a": 0.922358,
+   "b": 0.922358,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Germany 2016",
+   "a": 15.777981,
+   "b": 15.777981,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Germany 2025",
+   "a": 29.733295,
+   "b": 29.733295,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Denmark 2016",
+   "a": 44.186288,
+   "b": 44.186288,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Denmark 2025",
+   "a": 59.507631,
+   "b": 59.507631,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Estonia 2016",
+   "a": 5.886307,
+   "b": 5.886307,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Estonia 2025",
+   "a": 24.844989,
+   "b": 24.844989,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Greece 2016",
+   "a": 10.704923,
+   "b": 10.704923,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Greece 2025",
+   "a": 20.191772,
+   "b": 20.191772,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Spain 2016",
+   "a": 18.226573,
+   "b": 18.226573,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Spain 2025",
+   "a": 21.155627,
+   "b": 21.155627,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Finland 2016",
+   "a": 4.621397,
+   "b": 4.621397,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Finland 2025",
+   "a": 27.916419,
+   "b": 27.916419,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "France 2016",
+   "a": 3.805802,
+   "b": 3.805802,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "France 2025",
+   "a": 8.990197,
+   "b": 8.990197,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Croatia 2016",
+   "a": 8.251012,
+   "b": 8.251012,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Croatia 2025",
+   "a": 22.191687,
+   "b": 22.191687,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Hungary 2016",
+   "a": 2.25824,
+   "b": 2.25824,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Hungary 2025",
+   "a": 1.49812,
+   "b": 1.49812,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Ireland 2016",
+   "a": 21.215274,
+   "b": 21.215274,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Ireland 2025",
+   "a": 39.582244,
+   "b": 39.582244,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Italy 2016",
+   "a": 6.332328,
+   "b": 6.332328,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Italy 2025",
+   "a": 7.93993,
+   "b": 7.93993,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Lithuania 2016",
+   "a": 28.515727,
+   "b": 28.515727,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Lithuania 2025",
+   "a": 51.11343,
+   "b": 51.11343,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Luxembourg 2016",
+   "a": 4.326206,
+   "b": 4.326206,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Luxembourg 2025",
+   "a": 23.046865,
+   "b": 23.046865,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Latvia 2016",
+   "a": 2.007065,
+   "b": 2.007065,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Latvia 2025",
+   "a": 3.484561,
+   "b": 3.484561,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Malta 2016",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Malta 2025",
+   "a": 0.001516,
+   "b": 0.001516,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Netherlands 2016",
+   "a": 7.158442,
+   "b": 7.158442,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Netherlands 2025",
+   "a": 24.313723,
+   "b": 24.313723,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Poland 2016",
+   "a": 7.990538,
+   "b": 7.990538,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Poland 2025",
+   "a": 14.497353,
+   "b": 14.497353,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Portugal 2016",
+   "a": 21.442218,
+   "b": 21.442218,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Portugal 2025",
+   "a": 25.287999,
+   "b": 25.287999,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Romania 2016",
+   "a": 10.718387,
+   "b": 10.718387,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Romania 2025",
+   "a": 12.833262,
+   "b": 12.833262,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Sweden 2016",
+   "a": 10.218872,
+   "b": 10.218872,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Sweden 2025",
+   "a": 23.212116,
+   "b": 23.212116,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Slovenia 2016",
+   "a": 0.03888,
+   "b": 0.03888,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Slovenia 2025",
+   "a": 0.049092,
+   "b": 0.049092,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Slovakia 2016",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Slovakia 2025",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed, one country at a time",
+   "how_b": "this file: a pivot by country and year"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Finland 2016, the draft",
+   "a": 4.621397,
+   "b": 4.621397,
+   "how_a": "the draft's reproduce script (Finland)",
+   "how_b": "this file"
+  },
+  {
+   "finding": "eu_wind_share_by_country",
+   "figure": "Finland 2025, the draft",
+   "a": 27.916419,
+   "b": 27.916419,
+   "how_a": "the draft's reproduce script (Finland)",
+   "how_b": "this file"
+  }
+ ]
+}

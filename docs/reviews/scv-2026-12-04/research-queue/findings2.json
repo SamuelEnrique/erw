@@ -1,0 +1,317 @@
+[
+ {
+  "id": "eu_wind_share_by_country",
+  "date": "2026-12-18",
+  "approved": false,
+  "topic": "Europe's power",
+  "title": "Wind's share of power in EU countries, 2016 and 2025",
+  "chart": {
+   "type": "scatter",
+   "fmt": {
+    "decimals": 0,
+    "suffix": "%"
+   },
+   "xname": "share in 2016",
+   "yname": "share in 2025",
+   "points": [
+    {
+     "label": "Austria",
+     "x": 7.81,
+     "y": 11.86
+    },
+    {
+     "label": "Belgium",
+     "x": 6.38,
+     "y": 19.08
+    },
+    {
+     "label": "Bulgaria",
+     "x": 6.61,
+     "y": 3.49
+    },
+    {
+     "label": "Cyprus",
+     "x": 4.88,
+     "y": 3.5
+    },
+    {
+     "label": "Czechia",
+     "x": 0.63,
+     "y": 0.92
+    },
+    {
+     "label": "Germany",
+     "x": 15.78,
+     "y": 29.73
+    },
+    {
+     "label": "Denmark",
+     "x": 44.19,
+     "y": 59.51
+    },
+    {
+     "label": "Estonia",
+     "x": 5.89,
+     "y": 24.84
+    },
+    {
+     "label": "Greece",
+     "x": 10.7,
+     "y": 20.19
+    },
+    {
+     "label": "Spain",
+     "x": 18.23,
+     "y": 21.16
+    },
+    {
+     "label": "Finland",
+     "x": 4.62,
+     "y": 27.92
+    },
+    {
+     "label": "France",
+     "x": 3.81,
+     "y": 8.99
+    },
+    {
+     "label": "Croatia",
+     "x": 8.25,
+     "y": 22.19
+    },
+    {
+     "label": "Hungary",
+     "x": 2.26,
+     "y": 1.5
+    },
+    {
+     "label": "Ireland",
+     "x": 21.22,
+     "y": 39.58
+    },
+    {
+     "label": "Italy",
+     "x": 6.33,
+     "y": 7.94
+    },
+    {
+     "label": "Lithuania",
+     "x": 28.52,
+     "y": 51.11
+    },
+    {
+     "label": "Luxembourg",
+     "x": 4.33,
+     "y": 23.05
+    },
+    {
+     "label": "Latvia",
+     "x": 2.01,
+     "y": 3.48
+    },
+    {
+     "label": "Malta",
+     "x": 0.0,
+     "y": 0.0
+    },
+    {
+     "label": "Netherlands",
+     "x": 7.16,
+     "y": 24.31
+    },
+    {
+     "label": "Poland",
+     "x": 7.99,
+     "y": 14.5
+    },
+    {
+     "label": "Portugal",
+     "x": 21.44,
+     "y": 25.29
+    },
+    {
+     "label": "Romania",
+     "x": 10.72,
+     "y": 12.83
+    },
+    {
+     "label": "Sweden",
+     "x": 10.22,
+     "y": 23.21
+    },
+    {
+     "label": "Slovenia",
+     "x": 0.04,
+     "y": 0.05
+    },
+    {
+     "label": "Slovakia",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "named": [
+    "Denmark",
+    "Lithuania",
+    "Ireland",
+    "Germany",
+    "Finland"
+   ],
+   "mark": "Finland",
+   "line": "no change"
+  },
+  "source": "Source: Eurostat, monthly electricity statistics, net electricity production from wind and in total. ERW table eurostat_electricity_monthly. Wind's share of each country's net production, the twelve months of the year summed, for the European Union's 27 members; a point above the line had a higher share in 2025 than in 2016.",
+  "sentence": "Wind generated 27.9 percent of Finland's electricity in 2025, against 4.6 percent in 2016, the largest rise in percentage points among the European Union's 27 countries.",
+  "table": [
+   "eurostat_electricity_monthly"
+  ],
+  "publisher": "Eurostat",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-24",
+  "csv": {
+   "name": "erw_research_eu_wind_share_by_country.csv",
+   "columns": [
+    "country",
+    "wind_share_pct_2016",
+    "wind_share_pct_2025"
+   ],
+   "rows": [
+    [
+     "Austria",
+     7.81,
+     11.86
+    ],
+    [
+     "Belgium",
+     6.38,
+     19.08
+    ],
+    [
+     "Bulgaria",
+     6.61,
+     3.49
+    ],
+    [
+     "Cyprus",
+     4.88,
+     3.5
+    ],
+    [
+     "Czechia",
+     0.63,
+     0.92
+    ],
+    [
+     "Germany",
+     15.78,
+     29.73
+    ],
+    [
+     "Denmark",
+     44.19,
+     59.51
+    ],
+    [
+     "Estonia",
+     5.89,
+     24.84
+    ],
+    [
+     "Greece",
+     10.7,
+     20.19
+    ],
+    [
+     "Spain",
+     18.23,
+     21.16
+    ],
+    [
+     "Finland",
+     4.62,
+     27.92
+    ],
+    [
+     "France",
+     3.81,
+     8.99
+    ],
+    [
+     "Croatia",
+     8.25,
+     22.19
+    ],
+    [
+     "Hungary",
+     2.26,
+     1.5
+    ],
+    [
+     "Ireland",
+     21.22,
+     39.58
+    ],
+    [
+     "Italy",
+     6.33,
+     7.94
+    ],
+    [
+     "Lithuania",
+     28.52,
+     51.11
+    ],
+    [
+     "Luxembourg",
+     4.33,
+     23.05
+    ],
+    [
+     "Latvia",
+     2.01,
+     3.48
+    ],
+    [
+     "Malta",
+     0.0,
+     0.0
+    ],
+    [
+     "Netherlands",
+     7.16,
+     24.31
+    ],
+    [
+     "Poland",
+     7.99,
+     14.5
+    ],
+    [
+     "Portugal",
+     21.44,
+     25.29
+    ],
+    [
+     "Romania",
+     10.72,
+     12.83
+    ],
+    [
+     "Sweden",
+     10.22,
+     23.21
+    ],
+    [
+     "Slovenia",
+     0.04,
+     0.05
+    ],
+    [
+     "Slovakia",
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ }
+]
