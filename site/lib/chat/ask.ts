@@ -10,7 +10,7 @@
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import spec from "./spec.json";
-import { CLOSED_MESSAGE, cataloguedNames, closedTablesIn, nearestFor, runTool as runWarehouseTool, scopeOf, type Scope } from "./tools";
+import { CLOSED_MESSAGE, cataloguedNames, closedTablesIn, hideClosed, nearestFor, runTool as runWarehouseTool, scopeOf, type Scope } from "./tools";
 import { recordCall } from "./ledger";
 import { CUT_SHORT, askedAboutProblem, cutShort, heldTables, plainDates, refusalFigureProblem, refusalFigures, refusedAgainNote, refusedRead, refusedWhole, tablesNamed, unlistedNamed, unlistedTables,
   unlistedOf, withAskedAboutNames, withHoldWords, withRefusalWords, withUnlistedWords } from "./refused";
@@ -388,7 +388,8 @@ export async function ask(question: string, today = new Date().toISOString().sli
       // chain 805 (session 12410), hostile read A13: a table closed to this question is refused before any tool runs
       const closed = opts.closed ?? null;
       if (closed && closedTablesIn(name, (input ?? {}) as Record<string, unknown>).some((x) => closed.test(x))) return { out: { error: CLOSED_MESSAGE }, isError: true };
-      const got = await (profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc, closed));
+      const got = await (profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc));
+      if (closed) hideClosed(name, got.out, closed);
       // session 6136 (lib/chat/refused.ts withAskedAbout): the list's own result says, before its rows, which table of the
       // record the question names and this site cannot read, in the tools' words for it; the table counts as refused whole
       if (!profile && name === "list_tables" && !got.isError) {

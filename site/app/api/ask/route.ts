@@ -112,10 +112,11 @@ export async function POST(req: Request) {
     if (rc && !rc.ok) return NextResponse.json({ error: REFUSED.ask }, { status: 429, headers: { "Retry-After": String(rc.retryAfter), "Cache-Control": "no-store" } });
     reviewer = rc !== null;
   }
-  // chain 805 (session 12410), hostile read A13: a reviewer's question reads no battery or storage table
-  const closedOpts = reviewer ? { closed: CLOSED_TO_REVIEWER } : {};
   // session 1111: an evaluation's answer carries every tool call and its result (its record), a visitor's never
-  const ledgerOpts = { ...(evaluation ? { step: EVAL_STEP, strictLedger: true, record: true } : {}), ...closedOpts };
+  const ledgerOpts = evaluation ? { step: EVAL_STEP, strictLedger: true, record: true } : {};
+  // chain 805 (session 12410), hostile read A13: a reviewer's question reads no battery or storage table (ask() reads
+  // opts.closed; added here so that the three calls below keep their words)
+  if (reviewer) Object.assign(ledgerOpts, { closed: CLOSED_TO_REVIEWER });
   const qid = questionId();
   // session 168: a question pasted with a quote mark at its end (or a pair around it) is asked, logged and shown without it
   const asked = cleanQuestion(question);

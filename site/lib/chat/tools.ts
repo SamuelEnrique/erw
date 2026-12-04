@@ -990,6 +990,13 @@ export function closedTablesIn(name: string, a: Json): string[] {
   return t(a);
 }
 
+/** A list_tables answer less the tables closed to this question (its count with it); any other answer as it is. */
+export function hideClosed(name: string, out: Json, closed: RegExp): void {
+  if (name !== "list_tables" || !Array.isArray(out.tables)) return;
+  out.tables = (out.tables as Json[]).filter((r) => !closed.test(String(r.table)));
+  out.n_tables = (out.tables as Json[]).length;
+}
+
 export async function runTool(name: string, input: unknown, scope: Scope = null, closed: RegExp | null = null): Promise<{ out: Json; isError: boolean }> {
   try {
     const a = (input ?? {}) as Json;

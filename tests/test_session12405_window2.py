@@ -185,12 +185,12 @@ class AskPage(unittest.TestCase):
         ask()'s own runTool wrapper refuses a closed table before any tool runs, Ask ERCOT's own tools included."""
         route = src("site", "app", "api", "ask", "route.ts")
         self.assertIn("reviewer = rc !== null;", route)
-        self.assertIn("const closedOpts = reviewer ? { closed: CLOSED_TO_REVIEWER } : {};", route)
-        self.assertIn("...closedOpts };", route)
-        self.assertEqual(route.count("...ledgerOpts"), 3)
+        self.assertIn("if (reviewer) Object.assign(ledgerOpts, { closed: CLOSED_TO_REVIEWER });", route)
+        self.assertLess(route.index("Object.assign(ledgerOpts"), route.index("const r = await ask("))
         ask = src("site", "lib", "chat", "ask.ts")
         refuse = ask.index("if (closed && closedTablesIn(name")
-        self.assertLess(refuse, ask.index("profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc, closed)"))
+        self.assertLess(refuse, ask.index("profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc)"))
+        self.assertIn("if (closed) hideClosed(name, got.out, closed);", ask)
         self.assertIn("export const CLOSED_TO_REVIEWER = /batter|storage|shoulder/i;", src("site", "lib", "chat", "tools.ts"))
 
     def test_the_ask_page_says_what_it_does(self):
@@ -206,6 +206,20 @@ class AskPage(unittest.TestCase):
         self.assertIn("up to two minutes", w)
         self.assertNotIn("uppercase tracking-wide", w)
         self.assertNotIn("point to /board", src("site", "lib", "chat", "spec.json"))
+
+    def test_a_span_of_days_is_read_on_local_days_and_a_month_is_named(self):
+        """Session 12410, hostile read A1, A3, A4, A7, A12: rule 5 reads "the last N days" as complete local operating days,
+        each grid in its own zone, the dates named; the starters that ask of a month name one whole in its table."""
+        rules = src("warehouse", "chat", "ask.py")
+        for words in ("mean complete local operating days before today", "When two ISOs are compared, read each on its own local days.",
+                      "Name the first and last day in the answer"):
+            self.assertIn(words, rules)
+            self.assertIn(words, src("site", "lib", "chat", "spec.json"))
+        st = src("site", "lib", "chat", "starters.ts")
+        for words in ("curtail in November 2026?", "hub average in October 2026", "generation in September 2026"):
+            self.assertIn(words, st)
+        for words in ("What did power cost", "latest complete month", "curtail last month"):
+            self.assertNotIn(words, st)
 
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")
