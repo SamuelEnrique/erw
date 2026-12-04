@@ -89,6 +89,19 @@ class ThesisInterrupted(unittest.TestCase):
                 os.environ["ERW_LEDGER"] = old
 
 
+class ThesisDay(unittest.TestCase):
+    def test_the_pages_day_counts_the_pages_runs_only(self):
+        """Migration 042: a run stored by hand (run.py --store, inserted running, its two times one now()) does not use
+        the page's six runs a day; on 4 December sixteen such runs had closed the page to reviewers."""
+        m = src("warehouse", "supabase", "migrations", "042_thesis_day_counts_page_runs.sql")
+        self.assertIn("where (requested_at at time zone 'utc')::date = today and started_at is distinct from requested_at;", m)
+        self.assertIn("if n >= greatest(1, least(coalesce(p_per_day, 6), 24)) then", m)
+        self.assertIn("perform public.erw_dispatch('thesis.yml'", m)
+        run = src("warehouse", "thesis", "run.py")
+        self.assertIn("insert into public.thesis_runs (run_id, niche, stage, geography, status, started_at) values (%s, %s, %s, %s, 'running', now())", run)
+        self.assertNotIn(chr(0x2014), m)
+
+
 class ThesisPage(unittest.TestCase):
     def test_a_reviewer_is_let_in_by_chain_800s_link_and_the_internal_view_as_before(self):
         access = src("site", "lib", "thesis", "access.ts")
