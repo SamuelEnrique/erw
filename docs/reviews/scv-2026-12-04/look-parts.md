@@ -237,3 +237,8 @@ Each is undone by reverting the patch.
 5. The cost table's fourth column ("Note") keeps its short grey notes. Cut them into hover tips? Default: no, until
    you have seen the table.
 6. Look A or look B? Default: none is applied until you choose.
+7. ERCOT's 2021 is drawn broken at USD 150.61 with no word of why. Write the chart's one note, "February 2021:
+   Winter Storm Uri", on ERCOT's chart? It is a fact the warehouse does not hold as a row. Default: no.
+8. Look B names a region by its name where the page's index holds one ("North load zone"); CAISO's and SPP's hubs
+   have none there, so they read as codes ("TH_SP15_GEN-APND", "SPPNORTH_HUB"). Add names to the index? Default: no,
+   the codes stay until the index has names from a source.
