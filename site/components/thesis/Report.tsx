@@ -44,7 +44,7 @@ const CELL_FACT: Record<string, FactId> = { founders: "founders", raised: "total
 const MISSING = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-xs italic text-muted";
 const TH = "py-1 pr-3 text-left align-bottom font-normal";
 const TD = "py-1.5 pr-3 align-top";
-const HEAD = "border-b border-rule text-[10px] uppercase tracking-wide text-muted";
+const HEAD = "border-b border-rule text-xs text-muted";
 
 function Gap({ words, why, kind }: { words: string; why: string; kind: string }) {
   return <span className={MISSING} title={why} data-missing={kind}>{words}</span>;
@@ -53,19 +53,19 @@ function Gap({ words, why, kind }: { words: string; why: string; kind: string })
 function VendorMark({ v }: { v: { mark?: unknown; note?: unknown } | null | undefined }) {
   const mark = str(v?.mark);
   if (!mark) return null;
-  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-[10px] not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-vendor-page="1">{mark}</span></>;
+  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-xs not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-vendor-page="1">{mark}</span></>;
 }
 /** Session 160: the short mark after a "Why it is here" sentence read from a page's kept text: the day it was retrieved. */
 function KeptMark({ v }: { v: { mark?: unknown; note?: unknown } | null | undefined }) {
   const mark = str(v?.mark);
   if (!mark) return null;
-  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-[10px] not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-kept-text="1">{mark}</span></>;
+  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-xs not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-kept-text="1">{mark}</span></>;
 }
 /** The visible tag every PitchBook figure carries; its hover says where the figure came from. */
 function PbTag({ ctx }: { ctx: Ctx }) {
   // the hover keeps the note it has carried since session 135 and adds the terms line and the answer's stamp
   const stamp = ctx.held.find((h) => h.provider === "pitchbook");
-  return <>{" "}<span className="whitespace-nowrap rounded-sm border border-accent px-1 align-baseline text-[10px] font-semibold not-italic text-accent" title={stamp ? hoverOf(stamp) : str(ctx.pb?.received_note) || "PitchBook"} data-pb-tag="1">PitchBook</span></>;
+  return <>{" "}<span className="whitespace-nowrap rounded-sm border border-accent px-1 align-baseline text-xs font-semibold not-italic text-accent" title={stamp ? hoverOf(stamp) : str(ctx.pb?.received_note) || "PitchBook"} data-pb-tag="1">PitchBook</span></>;
 }
 
 /** The sources of a fact, a row or a cell: small raised ids, each opening its source. */
@@ -73,7 +73,7 @@ function Src({ ids, ctx }: { ids: string[] | null | undefined; ctx: Ctx }) {
   const list = arr(ids).map(str).filter(Boolean);
   if (!list.length) return null;
   return (
-    <sup className="ml-0.5 whitespace-nowrap text-[10px] font-normal not-italic" data-sources={list.join(",")}>
+    <sup className="ml-0.5 whitespace-nowrap text-xs font-normal not-italic" data-sources={list.join(",")}>
       {list.map((id, i) => {
         const s = ctx.sources.get(id);
         const url = s && s.kind !== "erw" ? safeUrl(s.url) : null;
@@ -143,7 +143,7 @@ function TrendChips({ ns, ctx }: { ns: number[] | null | undefined; ctx: Ctx }) 
   return (
     <span className="inline-flex flex-wrap gap-1 align-baseline" data-trend-chips="1">
       {list.map((n) => (
-        <Link key={n} href={hrefOf(ctx.choice, { tab: "trends" }, `trend-${n}`)} className="border border-rule bg-white px-1 text-[10px] text-ink no-underline hover:border-accent" title={`Trend ${n}: open it in the Trends tab`}>Trend {n}</Link>
+        <Link key={n} href={hrefOf(ctx.choice, { tab: "trends" }, `trend-${n}`)} className="border border-rule bg-white px-1 text-xs text-ink no-underline hover:border-accent" title={`Trend ${n}: open it in the Trends tab`}>Trend {n}</Link>
       ))}
     </span>
   );
@@ -151,7 +151,7 @@ function TrendChips({ ns, ctx }: { ns: number[] | null | undefined; ctx: Ctx }) 
 function Chips({ words }: { words: string[] | null | undefined }) {
   const list = arr(words).map(str).filter(Boolean);
   if (!list.length) return null;
-  return <span className="inline-flex flex-wrap gap-1">{list.map((w, i) => <span key={`${w}|${i}`} className="border border-rule bg-panel px-1 text-[10px] text-muted">{w}</span>)}</span>;
+  return <span className="inline-flex flex-wrap gap-1">{list.map((w, i) => <span key={`${w}|${i}`} className="border border-rule bg-panel px-1 text-xs text-muted">{w}</span>)}</span>;
 }
 /** The confidence score: the number, and the one line that explains it, beside it. */
 function Confidence({ n, note }: { n: number | null | undefined; note: string }) {
@@ -485,7 +485,7 @@ function Timing({ r, ctx }: { r: Report; ctx: Ctx }) {
   const ev = arr(t.evidence);
   return (
     <>
-      <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-accent">{str(t.stage)}</span></p>
+      <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold text-accent">{str(t.stage)}</span></p>
       <Fact t={t.text} ctx={ctx} />
       {ev.length ? <><H2>Evidence</H2><ul className="max-w-4xl list-disc pl-5 text-sm">{ev.map((e, i) => <li key={i}><Fact t={e} ctx={ctx} className="" /></li>)}</ul></> : null}
     </>
