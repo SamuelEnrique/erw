@@ -19,8 +19,8 @@
     "figures": 7
    },
    "caiso-heat-2020": {
-    "sha256": "81cba057c3401da1b6d701d0c4e8d6a0755ba9aa8d4fbde3a65eacbd1c4ed1ee",
-    "bytes": 61370,
+    "sha256": "411ca7ae2b5c6a7d8f32d19643e19ab948f76183cae3d1f90c2c1d15e6111c7e",
+    "bytes": 61453,
     "figures": 0
    },
    "caiso-heat-2022": {
@@ -71,8 +71,8 @@
     "figures": 350
    },
    "caiso-heat-2020": {
-    "sha256": "ddce416ee2eb519b492084c8a4d05536390e5168ee5946abd7b31dd316dbabab",
-    "bytes": 57570,
+    "sha256": "e3616e0eccea6405e171376166f549d6d982f16a78be8ec8f4d6544090ee48ac",
+    "bytes": 57653,
     "figures": 64
    },
    "caiso-heat-2022": {
