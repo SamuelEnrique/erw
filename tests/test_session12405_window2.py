@@ -150,6 +150,16 @@ class AskPage(unittest.TestCase):
         for words in ("data-ask-sources={citations.length}", "data-ask-read-day=", "<td className=\"py-1.5 pr-3\">{c.source_report || \"Not stated\"}</td>"):
             self.assertIn(words, form)
 
+    def test_the_rows_a_figure_is_computed_from_are_read_live(self):
+        """Part D (session 12408): Next's data cache serves a stale copy first; on 4 December an answer read 6 days of a
+        table that held 7. Every read of a table's rows is made with LIVE (no cache); only source names and header lines
+        keep HOURLY."""
+        tools = src("site", "lib", "chat", "tools.ts")
+        self.assertIn("const LIVE = 0;", tools)
+        self.assertIn("}, LIVE, max).then(thingsKept);", tools)
+        self.assertIn("    restCount(shape, base, LIVE),", tools)
+        self.assertEqual(len(re.findall(r"\bHOURLY\b", tools)), 4)   # the import, the comment, sources, headers
+
     def test_a_reviewers_questions_are_capped_on_the_route(self):
         route = src("site", "app", "api", "ask", "route.ts")
         self.assertIn('const rc = await reviewerCap(req, "ask");', route)
