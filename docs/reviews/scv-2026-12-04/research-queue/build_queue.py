@@ -194,7 +194,7 @@ def f_virginia_commercial():
     f = facts(table)
     return {
         "id": fid, "topic": "demand", "years": len(years), "series": [p["value"] for p in pts],
-        "title": f"Electricity sold to commercial customers in Virginia, {years[0]}-{years[-1]}",
+        "title": f"Commercial electricity sales in Virginia, {years[0]}-{years[-1]}",
         "chart": {"type": "stairs", "fmt": {"decimals": 1, "suffix": " TWh"}, "points": pts, "base": str(years[0])},
         "source": f"Source: {EIA}, State Energy Data System, electricity sales to the commercial sector (series ESCCB), Virginia. ERW table {table}. Trillion Btu converted at 3,412 Btu a kWh. The commercial sector includes data centers.",
         "sentence": f"Electricity sold to commercial customers in Virginia was {pts[-1]['value']:.1f} TWh in {years[-1]}, against {pts[0]['value']:.1f} TWh in {years[0]}.",
@@ -378,7 +378,7 @@ def f_power_co2(gen):
         "id": fid, "topic": "emissions", "years": len(years), "series": [p["value"] for p in pts],
         "title": f"CO2 emitted per MWh of U.S. electricity, {years[0]}-{years[-1]}",
         "chart": {"type": "line", "fmt": {"decimals": 0, "suffix": " kg"}, "points": pts, "zero": True},
-        "source": f"Source: {EIA}, State Energy-Related Carbon Dioxide Emissions (electric power sector, all fuels) and Electric Power Monthly (net generation, all sectors). ERW tables {t1} and {t2}. Kilograms of CO2 from the electric power sector per MWh of net generation; {years[-1]} is the latest year of the emissions series.",
+        "source": f"Source: {EIA}, state carbon dioxide emissions (electric power sector) and Electric Power Monthly (net generation). ERW tables {t1} and {t2}. Kilograms of CO2 per MWh of net generation; the emissions series ends in {years[-1]}.",
         "sentence": f"The U.S. electric power sector emitted {pts[-1]['value']:.0f} kg of CO2 per MWh generated in {years[-1]}, against {pts[0]['value']:.0f} kg in {years[0]}.",
         "table": [t1, t2], "publisher": EIA, "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "power_sector_kg_co2_per_mwh"], [[p["label"], p["value"]] for p in pts]),
@@ -410,12 +410,12 @@ def f_interchange():
     f = facts(table)
     top, low = rows[0], rows[-1]
     short = [q for q in rows if q["days"] < (366 if year % 4 == 0 else 365)]
-    held = "" if not short else " Days held: " + ", ".join(f"{q['label']} {q['days']}" for q in short) + "; every other region the whole year."
+    held = "" if not short else f" {len(short)} of the 13 regions lack one or two days of the year."
     return {
         "id": fid, "topic": "interchange", "years": None, "series": None,
         "title": f"Net electricity trade of U.S. grid regions, {year}",
         "chart": {"type": "diverging", "fmt": {"decimals": 0, "suffix": " MW"}, "rows": [{"label": q["label"], "value": q["value"]} for q in rows], "right": "Net exporter", "left": "Net importer"},
-        "source": f"Source: {EIA}, Hourly Electric Grid Monitor (Form EIA-930), total interchange by region, daily. ERW table {table}. The year's net interchange as an average rate in MW: positive is power sent out on net, negative is power taken in, trade with Canada and Mexico included.{held}",
+        "source": f"Source: {EIA}, Hourly Electric Grid Monitor (Form EIA-930), daily total interchange by region. ERW table {table}. The year's net flow as an average rate in MW, trade with Canada and Mexico included.{held}",
         "sentence": f"In {year} the {top['label']} sent out {top['value']:,.0f} MW on average, the most of EIA's thirteen grid regions, and {low['label']} took in {abs(low['value']):,.0f} MW, the most.",
         "table": [table], "publisher": EIA, **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["region", "net_interchange_mean_mw", "days_held"], [[q["label"], q["value"], q["days"]] for q in rows]),
@@ -445,9 +445,9 @@ def f_queue_wait():
     f1, f2 = facts(table), facts(rows_table)
     return {
         "id": fid, "topic": "interconnection queues", "years": len(years), "series": [q_["value"] for q_ in rows],
-        "title": f"Years from grid connection request to operation, {years[0]}-{years[-1]}",
+        "title": f"Grid connection wait before operation, {years[0]}-{years[-1]}",
         "chart": {"type": "dots", "fmt": {"decimals": 1, "suffix": " yr"}, "rows": rows, "mark": str(years[-1])},
-        "source": f"Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition), interconnection requests through 2025. ERW tables {table} and {rows_table}. The median time from a plant's interconnection request to its commercial operation, by the year operation began, for plants with both dates (at least 100 a year).",
+        "source": f"Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition). ERW tables {table} and {rows_table}. The median time from a plant's interconnection request to its commercial operation, by the year operation began; at least 100 dated plants a year.",
         "sentence": f"Power plants that began operating in {years[-1]} had waited a median of {rows[-1]['value']:.1f} years since their interconnection request, against {rows[0]['value']:.1f} years for those of {years[0]}.",
         "table": [table, rows_table], "publisher": "Lawrence Berkeley National Laboratory", "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["operation_year", "median_years_from_request", "plants_dated"], [[q_["label"], q_["value"], int(t.loc[int(q_["label"]), "on_requests_dated"])] for q_ in rows]),
@@ -474,7 +474,7 @@ def f_gasoline_crack():
         "id": fid, "topic": "oil products", "years": len(years), "series": [r(u - l, 2) for u, l in zip(up, lo)],
         "title": f"Gulf Coast gasoline and WTI crude oil prices, {years[0]}-{years[-1]}",
         "chart": {"type": "ribbon", "fmt": {"decimals": 2, "prefix": "$"}, "x": x, "upper": {"name": "Gasoline", "values": up}, "lower": {"name": "WTI crude", "values": lo}, "gap": "Gap"},
-        "source": f"Source: {EIA}, spot prices: U.S. Gulf Coast conventional regular gasoline (dollars a gallon, times 42) and West Texas Intermediate crude at Cushing, Oklahoma. ERW tables {t1} and {t2}. Yearly means in nominal dollars a barrel on the days both prices are held; the shaded gap is gasoline less crude.",
+        "source": f"Source: {EIA}, spot prices of U.S. Gulf Coast regular gasoline (dollars a gallon times 42) and WTI crude at Cushing. ERW tables {t1} and {t2}. Yearly means in nominal dollars a barrel; the shaded gap is gasoline less crude.",
         "sentence": f"Gulf Coast gasoline averaged ${gap1:.2f} a barrel above WTI crude in {years[-1]}, against ${gap0:.2f} in {years[0]}, in nominal dollars.",
         "table": [t1, t2], "publisher": EIA, "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "gulf_coast_gasoline_usd_per_barrel", "wti_usd_per_barrel", "gap_usd_per_barrel"], [[x[i], up[i], lo[i], r(up[i] - lo[i], 2)] for i in range(len(x))]),
@@ -515,7 +515,7 @@ def f_gas_share_states(gen):
     f = facts(table)
     return {
         "id": fid, "topic": "natural gas", "years": None, "series": None,
-        "title": f"Natural gas share of power generation in ten states, {first} and {last}",
+        "title": f"Natural gas share of power in ten states, {first} and {last}",
         "chart": {"type": "slope", "fmt": {"decimals": 0, "suffix": "%"}, "left": str(first), "right": str(last), "rows": rows, "mark": "Florida"},
         "source": f"Source: {EIA}, Electric Power Monthly, net generation by state and energy source, all sectors. ERW table {table}. Natural gas's share of each state's net generation in the year, for the ten states that generated the most electricity in {last}.",
         "sentence": f"Natural gas generated {fl['b']:.0f} percent of Florida's electricity in {last}, against {fl['a']:.0f} percent in {first}, the highest share among the ten states that generate the most.",
@@ -551,12 +551,12 @@ def f_commercial_by_state():
     del states
     return {
         "id": fid, "topic": "demand", "years": None, "series": None,
-        "title": f"Electricity sold to commercial customers by state, {year}",
+        "title": f"Commercial electricity sales by state, {year}",
         "chart": {"type": "blocks", "fmt": {"decimals": 0, "suffix": " TWh"}, "rows": rows, "mark": "Virginia"},
         "source": f"Source: {EIA}, Electric Power Monthly (Form EIA-861M), retail sales of electricity to the commercial sector by state. ERW table {table}. The twelve months of {year} summed; each block's area is in proportion to its TWh. The commercial sector includes data centers.",
         "sentence": f"Commercial customers in Virginia bought {va['value']:.0f} TWh of electricity in {year}, number {rank} among the states, of {us:,.0f} TWh sold to commercial customers in the United States.",
         "table": [table], "publisher": EIA, **f,
-        "csv": rows_csv(f"erw_research_{fid}.csv", ["state", f"commercial_sales_twh_{year}"], [[q["label"], q["value"]] for q in rows]),
+        "csv": rows_csv(f"erw_research_{fid}.csv", ["state", f"commercial_sales_twh_{year}"], [[q["label"], q["value"]] for q in rows] + [["United States", r(us, 2)]]),
     }
 
 
@@ -594,7 +594,7 @@ def f_coal_by_country():
         "source": f"Source: {EIA}, International Energy Statistics, coal consumption by country. ERW table {table}. The eight countries that consumed the most coal in {year}, in million short tons; the world consumed {w:,.0f} million.",
         "sentence": f"India consumed {ind['value']:,.0f} million short tons of coal in {year}, the second most of any country, of {w:,.0f} million consumed in the world.",
         "table": [table], "publisher": EIA, **f,
-        "csv": rows_csv(f"erw_research_{fid}.csv", ["country", f"coal_consumption_million_short_tons_{year}"], [[q["label"], q["value"]] for q in rows]),
+        "csv": rows_csv(f"erw_research_{fid}.csv", ["country", f"coal_consumption_million_short_tons_{year}"], [[q["label"], q["value"]] for q in rows] + [["World", r(w, 2)]]),
     }
 
 

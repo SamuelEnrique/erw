@@ -15,7 +15,6 @@ import type { Finding } from "./motion/types";
 import { fmt } from "./motion/draw";
 import { byNewest, csvOf, dayWords, pickDay, todayPacific } from "@/lib/dailyrules";
 
-import "./daily.css";
 
 const KEY = "finding";
 /** A section's title, as components/tool/ToolPage.tsx's ToolSection writes it. */

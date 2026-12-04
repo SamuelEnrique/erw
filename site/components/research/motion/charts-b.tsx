@@ -17,7 +17,7 @@ export function BlocksChart({ c, t, w, h }: P<Blocks>) {
         const bw = Math.max(0, cell.w - 3), bh = Math.max(0, cell.h - 3);
         const val = fmt(r.value, c.fmt);
         const longest = Math.max(...r.label.split(" ").map((s) => s.length));
-        const fs = Math.max(11, Math.min(bw * bh > 40000 ? z.num + 6 : z.label, (bw - 16) / (0.56 * Math.max(longest, val.length * 1.1))));
+        const fs = Math.max(12, Math.min(bw * bh > 40000 ? z.num + 6 : z.label, (bw - 16) / (0.56 * Math.max(longest, val.length * 1.1))));
         const lines = r.label.split(" ").reduce<string[]>((acc, word) => {
           const last = acc[acc.length - 1];
           if (last !== undefined && textW(`${last} ${word}`, fs) <= bw - 16) acc[acc.length - 1] = `${last} ${word}`; else acc.push(word);
@@ -97,7 +97,7 @@ export function StackChart({ c, t, w, h, uid }: P<Stack>) {
   // labels at the right, kept apart, in the order of the bands from the foot up
   const ys = [...mids];
   for (let s = 1; s < k; s++) ys[s] = Math.min(ys[s], ys[s - 1] - (z.label + 2));
-  const shownX = Math.max(1, Math.ceil((textW(c.x[0], z.label) + 10) / (pw / (n - 1))));
+  const shownX = Math.max(1, Math.ceil((textW(c.x[0], z.label) * 1.5 + 10) / (pw / (n - 1))));
   return (
     <g>
       <defs>

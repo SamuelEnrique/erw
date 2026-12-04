@@ -35,7 +35,7 @@ export function ColumnsChart({ c, t, w, h }: P<Columns>) {
             <rect x={i * slot} y={0} width={slot} height={h} className="mo-hit" />
             <rect x={x} y={y} width={bw} height={bh} className={on ? "mo-f-card" : "mo-f-mark"} />
             {allFit || i === 0 || i === n - 1 || on ? (
-              <text x={x + bw / 2} y={y - 7} textAnchor="middle" fontSize={z.num} className={`mo-n ${on ? "mo-f-card" : "mo-f-ink"}`} opacity={clamp01(g * 3 - 2)}>{fmt(p.value, c.fmt)}</text>
+              <text x={Math.min(Math.max(x + bw / 2, textW(fmt(p.value, c.fmt), z.num, true) / 2), w - textW(fmt(p.value, c.fmt), z.num, true) / 2)} y={y - 7} textAnchor="middle" fontSize={z.num} className={`mo-n ${on ? "mo-f-card" : "mo-f-ink"}`} opacity={clamp01(g * 3 - 2)}>{fmt(p.value, c.fmt)}</text>
             ) : null}
             {shown(i) ? <text x={x + bw / 2} y={h - 3} textAnchor="middle" fontSize={z.label} className="mo-t mo-f-cap">{p.label}</text> : null}
           </g>
@@ -67,7 +67,7 @@ function axes(w: number, h: number, lo: number, hi: number, labels: string[], f:
           <text x={left - 8} y={Y(v) + z.label * 0.35} textAnchor="end" fontSize={z.label} className="mo-t mo-f-cap">{tickText(v)}</text>
         </g>
       ))}
-      {labels.map((s, i) => (shown(i) ? <text key={s} x={X(i)} y={h - 3} textAnchor={i === labels.length - 1 ? "end" : i === 0 ? "start" : "middle"} fontSize={z.label} className="mo-t mo-f-cap">{s}</text> : null))}
+      {labels.map((s, i) => (shown(i) ? <text key={s} x={X(i)} y={h - 3} textAnchor="middle" fontSize={z.label} className="mo-t mo-f-cap">{s}</text> : null))}
     </g>
   );
   return { z, left, top, pw, ph, X, Y, node, y0 };
@@ -100,7 +100,7 @@ export function LineChart({ c, t, w, h }: P<Line>) {
       {a.node}
       <polyline points={done.map((p) => p.join(",")).join(" ")} fill="none" className="mo-s-card" strokeWidth={a.z.small ? 2 : 2.5} strokeLinejoin="round" />
       <circle cx={pts[0][0]} cy={pts[0][1]} r={a.z.small ? 3 : 4} className="mo-f-card" />
-      <text x={pts[0][0] + 4} y={pts[0][1] - 10} fontSize={a.z.num} className="mo-n mo-f-ink">{fmt(vals[0], c.fmt)}</text>
+      <text x={pts[0][0] + 4} y={pts[0][1] - 10} fontSize={a.z.num} className="mo-n mo-f-ink mo-halo">{fmt(vals[0], c.fmt)}</text>
       <circle cx={hx} cy={hy} r={a.z.small ? 3.5 : 5} className="mo-f-card" />
       <text x={hx + 9} y={hy + a.z.num * 0.35} fontSize={a.z.num} className="mo-n mo-f-card">{t >= 1 ? lastText : fmt(at.value, c.fmt)}</text>
       {bands(c.points.map((p) => p.label), a.X, h, (i) => `${c.points[i].label}: ${fmt(c.points[i].value, c.fmt)}`)}
@@ -180,8 +180,8 @@ export function MultiplesChart({ c, t, w, h }: P<Multiples>) {
             <line x1={ox} x2={ox + pw} y1={Y(lo)} y2={Y(lo)} className="mo-s-rule" strokeWidth={1} />
             {lo < 100 && hi > 100 && c.fmt.suffix === "%" ? <line x1={ox} x2={ox + pw} y1={Y(100)} y2={Y(100)} className="mo-s-rule" strokeWidth={1} strokeDasharray="3 3" /> : null}
             <polyline points={done.map((q) => `${q[0]},${q[1]}`).join(" ")} fill="none" className={on ? "mo-s-card" : "mo-s-cap"} strokeWidth={on ? 2.5 : 1.75} strokeLinejoin="round" />
-            {first ? <text x={first[0]} y={first[1] - 7} fontSize={z.label} className="mo-n mo-f-ink">{fmt(first[2], c.fmt)}</text> : null}
-            {last ? <text x={last[0]} y={last[1] - 7} textAnchor="end" fontSize={z.label} className={`mo-n ${on ? "mo-f-card" : "mo-f-ink"}`} opacity={clamp01(t * 8 - 7)}>{fmt(last[2], c.fmt)}</text> : null}
+            {first ? <text x={first[0]} y={first[1] - 9} fontSize={z.label} className="mo-n mo-f-ink mo-halo">{fmt(first[2], c.fmt)}</text> : null}
+            {last ? <text x={last[0]} y={last[1] - 9} textAnchor="end" fontSize={z.label} className={`mo-n mo-halo ${on ? "mo-f-card" : "mo-f-ink"}`} opacity={clamp01(t * 8 - 7)}>{fmt(last[2], c.fmt)}</text> : null}
             <text x={ox} y={oy + ph - 1} fontSize={z.label} className="mo-t mo-f-cap">{c.x[0]}</text>
             <text x={ox + pw} y={oy + ph - 1} textAnchor="end" fontSize={z.label} className="mo-t mo-f-cap">{c.x[n - 1]}</text>
             {c.x.map((s, i) => (p.values[i] === null ? null : <rect key={s} x={X(i) - pw / (n - 1) / 2} y={oy} width={pw / (n - 1)} height={ph} className="mo-hit" data-tip={`${p.name}, ${s}: ${fmt(p.values[i] as number, c.fmt)}`} />))}
@@ -296,7 +296,7 @@ export function StairsChart({ c, t, w, h }: P<Stairs>) {
         );
       })}
       <line x1={0} x2={w} y1={top + H} y2={top + H} className="mo-s-ink" strokeWidth={1} />
-      <text x={4} y={baseY - 7} fontSize={z.num} className="mo-n mo-f-ink">{`${c.base}: ${fmt(base, c.fmt)}`}</text>
+      <text x={8} y={baseY + z.num + 6} fontSize={z.num} className="mo-n mo-f-fog">{`${c.base}: ${fmt(base, c.fmt)}`}</text>
       <text x={w - 4} y={top + H - (c.points[n - 1].value / max) * H - 7} textAnchor="end" fontSize={z.num} className="mo-n mo-f-card" opacity={clamp01(t * 8 - 7)}>{`${c.points[n - 1].label}: ${fmt(c.points[n - 1].value, c.fmt)}`}</text>
     </g>
   );

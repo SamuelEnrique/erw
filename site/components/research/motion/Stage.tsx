@@ -7,7 +7,6 @@
 // on a render. A replay control; with reduced motion set, the last frame is shown still. Once the chart has finished,
 // the pointer (or a finger) on a mark gives its figure; the same figures are a table under the frame.
 import { useCallback, useEffect, useId, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
-import "./motion.css";
 import type { Chart, Finding } from "./types";
 import { AreaChart, BarsChart, ColumnsChart, LineChart, MultiplesChart, RibbonChart, SlopeChart, StairsChart } from "./charts-a";
 import { BlocksChart, DivergingChart, DotsChart, Grid100Chart, HeatChart, StackChart } from "./charts-b";

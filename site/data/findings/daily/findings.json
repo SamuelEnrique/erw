@@ -255,7 +255,7 @@
   "date": "2026-12-06",
   "approved": false,
   "topic": "demand",
-  "title": "Electricity sold to commercial customers in Virginia, 1990-2024",
+  "title": "Commercial electricity sales in Virginia, 1990-2024",
   "chart": {
    "type": "stairs",
    "fmt": {
@@ -2536,7 +2536,7 @@
    ],
    "zero": true
   },
-  "source": "Source: U.S. Energy Information Administration (EIA), State Energy-Related Carbon Dioxide Emissions (electric power sector, all fuels) and Electric Power Monthly (net generation, all sectors). ERW tables eia_co2_state_annual and eia_state_generation_monthly. Kilograms of CO2 from the electric power sector per MWh of net generation; 2022 is the latest year of the emissions series.",
+  "source": "Source: U.S. Energy Information Administration (EIA), state carbon dioxide emissions (electric power sector) and Electric Power Monthly (net generation). ERW tables eia_co2_state_annual and eia_state_generation_monthly. Kilograms of CO2 per MWh of net generation; the emissions series ends in 2022.",
   "sentence": "The U.S. electric power sector emitted 362 kg of CO2 per MWh generated in 2022, against 604 kg in 2001.",
   "table": [
    "eia_co2_state_annual",
@@ -2712,7 +2712,7 @@
    "right": "Net exporter",
    "left": "Net importer"
   },
-  "source": "Source: U.S. Energy Information Administration (EIA), Hourly Electric Grid Monitor (Form EIA-930), total interchange by region, daily. ERW table eia930_daily_total_interchange. The year's net interchange as an average rate in MW: positive is power sent out on net, negative is power taken in, trade with Canada and Mexico included. Days held: Mid-Atlantic 364, Texas 365, Tennessee 364, New England 365; every other region the whole year.",
+  "source": "Source: U.S. Energy Information Administration (EIA), Hourly Electric Grid Monitor (Form EIA-930), daily total interchange by region. ERW table eia930_daily_total_interchange. The year's net flow as an average rate in MW, trade with Canada and Mexico included. 4 of the 13 regions lack one or two days of the year.",
   "sentence": "In 2024 the Northwest sent out 4,419 MW on average, the most of EIA's thirteen grid regions, and California took in 4,274 MW, the most.",
   "table": [
    "eia930_daily_total_interchange"
@@ -2801,7 +2801,7 @@
   "date": "2026-12-13",
   "approved": false,
   "topic": "interconnection queues",
-  "title": "Years from grid connection request to operation, 2014-2025",
+  "title": "Grid connection wait before operation, 2014-2025",
   "chart": {
    "type": "dots",
    "fmt": {
@@ -2872,7 +2872,7 @@
    ],
    "mark": "2025"
   },
-  "source": "Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition), interconnection requests through 2025. ERW tables interconnection_queue_summary and lbnl_interconnection_queue. The median time from a plant's interconnection request to its commercial operation, by the year operation began, for plants with both dates (at least 100 a year).",
+  "source": "Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition). ERW tables interconnection_queue_summary and lbnl_interconnection_queue. The median time from a plant's interconnection request to its commercial operation, by the year operation began; at least 100 dated plants a year.",
   "sentence": "Power plants that began operating in 2025 had waited a median of 5.4 years since their interconnection request, against 3.9 years for those of 2014.",
   "table": [
    "interconnection_queue_summary",
@@ -3095,7 +3095,7 @@
    },
    "gap": "Gap"
   },
-  "source": "Source: U.S. Energy Information Administration (EIA), spot prices: U.S. Gulf Coast conventional regular gasoline (dollars a gallon, times 42) and West Texas Intermediate crude at Cushing, Oklahoma. ERW tables eia_product_spot_prices and eia_fuel_spot_prices. Yearly means in nominal dollars a barrel on the days both prices are held; the shaded gap is gasoline less crude.",
+  "source": "Source: U.S. Energy Information Administration (EIA), spot prices of U.S. Gulf Coast regular gasoline (dollars a gallon times 42) and WTI crude at Cushing. ERW tables eia_product_spot_prices and eia_fuel_spot_prices. Yearly means in nominal dollars a barrel; the shaded gap is gasoline less crude.",
   "sentence": "Gulf Coast gasoline averaged $19.33 a barrel above WTI crude in 2025, against $2.04 in 1987, in nominal dollars.",
   "table": [
    "eia_product_spot_prices",
@@ -3355,7 +3355,7 @@
   "date": "2026-12-15",
   "approved": false,
   "topic": "natural gas",
-  "title": "Natural gas share of power generation in ten states, 2001 and 2025",
+  "title": "Natural gas share of power in ten states, 2001 and 2025",
   "chart": {
    "type": "slope",
    "fmt": {
@@ -3492,7 +3492,7 @@
   "date": "2026-12-16",
   "approved": false,
   "topic": "demand",
-  "title": "Electricity sold to commercial customers by state, 2025",
+  "title": "Commercial electricity sales by state, 2025",
   "chart": {
    "type": "blocks",
    "fmt": {
@@ -3613,6 +3613,10 @@
     [
      "Other states",
      661.12
+    ],
+    [
+     "United States",
+     1493.49
     ]
    ]
   }
@@ -3710,6 +3714,10 @@
     [
      "Germany",
      132.9
+    ],
+    [
+     "World",
+     9717.93
     ]
    ]
   }

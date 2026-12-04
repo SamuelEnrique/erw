@@ -15,7 +15,7 @@
   --mo-cap: var(--color-muted);
   --mo-ink: var(--color-ink);
   --mo-card: var(--color-accent);
-  --mo-mark: #9A958B;            /* the post's neutral mark (motion/src/Post.tsx, P.bar) */
+  --mo-mark: var(--color-not-held);   /* the post neutral mark (motion/src/Post.tsx, P.bar, 9A958B): the token nearest it, one step of blue away */
 }
 /* a card's picture: the chart's marks alone, its words left out (the card names the finding in the page's own type) */
 .mo-bare { display: block; background: var(--mo-fog); padding: 6%; box-sizing: border-box; aspect-ratio: 16 / 9; height: auto; }
@@ -62,6 +62,8 @@
 .mo-s-rule { stroke: var(--mo-rule); } .mo-s-fog { stroke: var(--mo-fog); }
 .mo-t { font-family: var(--font-brand-sans), system-ui, "Segoe UI", sans-serif; }
 .mo-n { font-family: var(--font-brand-mono), ui-monospace, Consolas, monospace; font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+/* a figure written where a line may pass under it: the ground's colour around its letters */
+.mo-halo { paint-order: stroke; stroke: var(--mo-fog); stroke-width: 4px; stroke-linejoin: round; }
 .mo-hit { fill: transparent; stroke: none; }
 .mo-hit-line { stroke: transparent; fill: none; }
 
@@ -69,7 +71,7 @@
    The frame is fog, so the card is the page's white. */
 .mo-tip {
   position: absolute; transform: translate(-50%, calc(-100% - 12px)); pointer-events: none; z-index: 2;
-  background: var(--color-surface, #FFFFFF); border: 1px solid var(--mo-rule); padding: 6px 8px;
+  background: var(--color-surface); border: 1px solid var(--mo-rule); padding: 6px 8px;
   display: flex; flex-direction: column; gap: 2px; font-size: 12px; line-height: 1.4; color: var(--mo-ink); white-space: nowrap;
 }
 .mo-tip-head { color: var(--mo-cap); }

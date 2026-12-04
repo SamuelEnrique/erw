@@ -24,6 +24,9 @@ import { Daily } from "@/components/research/Daily";              // session 126
 import { InternalOnly } from "@/components/research/InternalOnly";
 import { approvedFindings } from "@/lib/daily";
 import { BATTERY, todayPacific } from "@/lib/dailyrules";
+// the motion frame's and the daily finding's styles: imported by the page, so the components draw in Node without them
+import "@/components/research/motion/motion.css";
+import "@/components/research/daily.css";
 
 // Session 5503 (chain 269): what makes each chart, and when, in the words of the method note's "Final form"
 // Session 7629 (ranked list, entry 48, decided by chain 795 on 29 November 2026): a stored chart's correction, by its date, drawn under its record. The
