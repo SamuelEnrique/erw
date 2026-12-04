@@ -169,7 +169,14 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 340 in
     look A, 320 in look B**. On the whole Your load view: 1,791, 1,583 and 1,560. Most of what remains is the cost
     table.
-- Not checked: how either looks on a screen; `scripts/check-values.mjs` on a served build; the suite. A desktop window
+- **Static previews to open on the desktop:** `look-preview/today.html`, `look-preview/look-a.html` and
+  `look-preview/look-b.html`, in this folder. Each is the Your load view as the server draws it first, on the files in
+  `site/data` (no database, so the three large-load answers say they could not be read), with the site's stylesheet
+  compiled by Tailwind and set inline. Open them in a browser side by side. No script runs in them, so hover cards
+  and the chart's keyboard do not work, Folds open, and the web fonts are not loaded (Georgia and system fonts show).
+  They were searched for held figures before they were committed: none (the only grid names are the stylesheet's
+  reviewer selectors and today's "license needed" labels).
+- Not checked: how either looks on a screen (the previews are made, not seen); `scripts/check-values.mjs` on a served build; the suite. A desktop window
   runs those before a landing.
 
 ## Changes a desktop window should know before it wires the page
