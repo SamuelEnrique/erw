@@ -190,6 +190,20 @@ def site_view(view, held_not_shown, held):
     return out, names
 
 
+def held_carbon(in_dir, windows, names):
+    """Samuel's ruling of 30 November 2026 (item 4): EIA's own figures of a grid whose prices are held are public, so the
+    site's copy gives each held or paused grid's carbon intensity of generation over the two windows, by grid and not by
+    hub. EIA-930 only (carbon_intensity_daily); nothing here reads a price. names: the grids' names as the page has them."""
+    out = {}
+    for w, (start, stop, _) in windows.items():
+        out[w] = {}
+        for g in GRIDS.values():
+            if g["name"] in names:
+                ci, days, due = carbon(in_dir, g["ba"], start, stop)
+                out[w][g["name"]] = dict(days_held=days, days_due=due, **({} if ci is None else {"intensity": ci}))
+    return out
+
+
 def build(x, in_dir, end_month, hidden, log):
     """The rows and the site's view. hidden: {iso: reason} for the grids whose hubs are held and not shown."""
     end = (pd.Period(end_month) + 1).strftime("%Y-%m-01")
@@ -300,11 +314,13 @@ def main(argv=None):
         os.makedirs(os.path.dirname(SITE_FILE), exist_ok=True)
         sys.path.insert(0, os.path.join(ROOT, "warehouse", "metadata"))
         import license_status as ls  # session 7050: the grids held for license on the day
-        view, held_not_shown = site_view(view, held_not_shown, ls.held_grids())
+        held = set(ls.held_grids())
+        view, held_not_shown = site_view(view, held_not_shown, held)
+        by_grid = held_carbon(inputs, windows, {r["grid"] for r in held_not_shown})
         with open(SITE_FILE, "w", encoding="utf-8", newline="\n") as f:
             json.dump(dict(table=NAME, built=retrieved, end_month=end_month, windows={k: {"start": v[0], "end": v[1], "freq": v[2]} for k, v in windows.items()},
                            near_hours=NEAR_HOURS, near_days=NEAR_DAYS, high=HIGH, year=view["year"], month=view["month"], held_not_shown=held_not_shown,
-                           internal_tables=internal, not_held=["PJM"]), f, separators=(",", ":"))
+                           internal_tables=internal, not_held=["PJM"], held_carbon=by_grid), f, separators=(",", ":"))
     log.close()
     print(f"{NAME}: {len(out):,} rows; twelve months to {end_month}: {len(view['year'])} hubs; the month {end_month}: {len(view['month'])} hubs and zones; "
           f"held, not shown: {len(held_not_shown)}" + ("; the site's copy written" if a.snapshot else "") + (f" (trial, under {a.out_dir}; inputs read from {inputs})" if a.out_dir else ""))

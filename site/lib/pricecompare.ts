@@ -14,7 +14,14 @@ export type Hidden = { entity: string; grid: string; node: string; reason: strin
 export type CompareFile = {
   table: string; built: string; end_month: string; windows: Record<"year" | "month", { start: string; end: string; freq: string }>;
   near_hours: number; near_days: number; high: number; year: Row[]; month: Row[]; held_not_shown: Hidden[]; internal_tables: string[]; not_held: string[];
+  /** Samuel's ruling of 30 November 2026 (item 4): the carbon intensity of the grids whose prices are held, EIA's own
+   *  public figures (carbon_intensity_daily), by grid. Absent in a file built before it. */
+  held_carbon?: Record<"year" | "month", Record<string, GridCarbon>>;
 };
+export type GridCarbon = { intensity?: number; days_held: number; days_due: number };
+/** The grids of `held_carbon` in a period, by name; empty when the file has none. */
+export const gridCarbons = (f: CompareFile, p: Period): [string, GridCarbon][] =>
+  Object.entries(f.held_carbon?.[p] ?? {}).sort(([x], [y]) => x.localeCompare(y));
 
 export const PERIODS = ["year", "month"] as const;
 export const MARKETS = [{ slug: "dam", name: "Day-ahead" }, { slug: "rtm", name: "Real-time" }] as const;
