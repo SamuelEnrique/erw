@@ -145,9 +145,9 @@ export default async function ResearchPage() {
               Under it, the findings library by grid and topic. <Link href={METHOD}>Method note</Link>.
             </>} />
           <nav className="page-index" aria-label="On this page">
-            <a className="inline-block py-0.5" href="#finding">Today&apos;s finding</a>
-            <a className="inline-block py-0.5" href="#before">The days before it</a>
-            <a className="inline-block py-0.5" href="#library">Findings library</a>
+            <a className="inline-block py-1" href="#finding">Today&apos;s finding</a>
+            <a className="inline-block py-1" href="#before">The days before it</a>
+            <a className="inline-block py-1" href="#library">Findings library</a>
           </nav>
 
           {/* session 12600 (chain 810): today's finding and the days before it; the approved findings only */}
@@ -297,9 +297,10 @@ export default async function ResearchPage() {
             ) : null}
           </ToolSection>
 
-          <ToolSection title="Found by the scanner" id="scanner">
+          <section id="scanner" className="mb-10">
+            <h3 className="sub-title">Found by the scanner</h3>
             <ScannerFound />
-          </ToolSection>
+          </section>
 
           <ToolSection title="Chart archive" id="archive" note="Every daily chart and every weekly chart held, newest first. A daily chart opens its picture; a week opens its page.">
             <h3 className="sub-title">Daily charts, {days.length}</h3>
