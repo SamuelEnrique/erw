@@ -184,7 +184,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     and `gpu_hour` are present in both, as in the page today.
   - Grey paragraphs still shown (outside a closed Fold, 12 words or more): 18 today, 14 in each look. What goes:
     the two lines under the inputs (the contract share, the scenario A note), the price years' default line, and the
-    four "i" notes under the cost table (now in "Notes and downloads"). What stays: the large-load counts note, the
+    three "i" notes under the cost table (now in "Notes and downloads"): six gone, and the two source lines new.
+    What stays: the large-load counts note, the
     node basis line, and the scenarios' "Default ..." lines under each assumption (the scenarios are not touched by
     either patch; they are the next place to fold, for their owner). The source line is drawn twice, under the
     headline and under the chart, as the hostile read's D8 asks for both.
