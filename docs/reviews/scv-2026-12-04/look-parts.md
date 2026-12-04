@@ -96,6 +96,10 @@ file checks these as well as the part's own rules below.
 
 ## Which parts replace what, page by page
 
+Since 13:00 PST (Samuel's ruling of look B, inputs left): `/start`, the Grid's Mix view, the Thesis Builder, About
+and Data each have a wiring patch in this folder (`wiring-*.patch`, not applied); "The other pages, wired" below says
+what each does. The bullets here are the plan they followed.
+
 The file and the element are named as they stand at origin/main of 12:33 PST.
 
 - **/start** (`app/start/page.tsx`)
@@ -306,7 +310,9 @@ Each is one constant or one line to change.
    gradient and the brand forbids gradients. Leave it out? Default: yes.
 5. The cost table's fourth column ("Note") keeps its short grey notes. Cut them into hover tips? Default: no, until
    you have seen the table.
-6. Look A or look B? Default: none is applied until you choose.
+6. Look A or look B? **Ruled 13:00 PST: Samuel's "look B", inputs left and the answer right**, which is this
+   file's look A (`datacenters-look-a-inputs-left.patch`); his letters and these differ, his words decide.
+   SentenceInputs stays as built, out of every wiring, and `datacenters-look-b-sentence.patch` is not to be applied.
 7. ERCOT's 2021 is drawn broken at USD 150.61 with no word of why. Write the chart's one note, "February 2021:
    Winter Storm Uri", on ERCOT's chart? It is a fact the warehouse does not hold as a row. Default: no.
 8. Look B names a region by its name where the page's index holds one ("North load zone"); CAISO's and SPP's hubs
