@@ -20,3 +20,4 @@ marks the row with the commit.
 | S12 | `/start`, Datacenters door | "sort by a column" | Sort acts only after Show | "choose Sort by and press Show" | to mend |
 | S15 | `/start`, hover | "prices refresh every 15 minutes" | That table is not in the count; price tables last ran 15:22 | "the latest time a table on the site was loaded" | to mend |
 | S16 | `/start`, About door | "Open Data and methods." | The link reads "Every table and source" | "Open Every table and source" | to mend |
+| R1-menu | every reviewer page (the site menu) | "Batteries", "Storage", "Home battery game" | The static HTML a reviewer is sent carries them as "in review" items; `Nav.tsx` swaps in the reviewer's menu only once scripts run (view-source shows them) | Build the reviewer's menu on the server from the cookie (`proxy.ts`, `reviewer.ts`) | to mend |

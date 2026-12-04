@@ -80,3 +80,13 @@ branch, requests that branch as a row above, and marks the fault here with the c
 | T14 | `/thesis` R2, Incumbents | four identical descriptions; "10 million USD USD" | Filler, broken cells | Dedupe; blank missing amounts | to mend |
 | T15 | `/thesis` R1, Timing | "61 months"; "2,061 GW" | ERW tables say 65.3, 1,865 GW active | State the ERW figure | to mend |
 | T16 | `/thesis`, Policy | Read column | Empty in 39 of 39 rows | Fill or drop | to mend |
+| R1 | `/research` (main, as a reviewer) | "BATTERIES ATE THEIR OWN LUNCH? FIVE GRIDS"; table picker `battery_stack_monthly` | Battery cards and tables visible today; row 19 hides them only in the browser (titles still in the page source) | Land row 19 (at `867cef54b`); filter battery cards and tables on the server | to mend |
+| R2 | `docs/reviews/scv-2026-12-04/research-queue.md` | "40.8 percent"; "84 TWh ... 1,493 TWh" | Not the sentences the page shows (40.9; 87 of 1,503) | Regenerate from `findings.json` before Samuel rules | to mend |
+| R3 | `/research` after row 19 | "No finding has been approved yet." | Empty headline if landed before the yes | Yes first, or land without the daily section | to mend |
+| R4 | finding 8 | "CO2 emitted per MWh of U.S. electricity" | Power-sector CO2 over all-sector generation | Name both scopes, or pull sector-98 generation | to mend |
+| R5 | finding 1 | "U.S. private datacenter construction, USD billion" | "nominal" only in a late source line | "nominal" in the sentence | to mend |
+| R6 | finding 5 | "the fleet ran at 97.4 percent" | Unweighted, counts units listed at 0 | "the average reported reactor"; "power level" | to mend |
+| R7 | finding 4 | "Midday power price in four ERCOT load zones" | A ratio, not a price | Retitle as a percent of the all-hours mean | to mend |
+| R8 | queue doc, main's lead | "unlikely by chance"; "734 of 734 figures agree" | Test assumes independence; checks repeat the same rows | "arithmetic checked two ways" | to mend |
+| R9 | every finding | "Read 4 December 2026" | Hides the publisher retrieval date | Add the retrieval date | to mend |
+| R10 | finding 10 | "Grid connection wait before operation, 2014-2025" | 2014 a one-year spike | Say so, or five-year medians | to mend |

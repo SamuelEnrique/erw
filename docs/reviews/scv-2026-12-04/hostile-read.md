@@ -77,7 +77,25 @@
 
 ## 3. Research: the fourteen findings
 
-(in progress)
+- Read 20:00 to 20:20 UTC. Row 19 (`wip/c810-research`, now at `867cef54b`, not the `85a02f188` the row names)
+  has not landed: main still serves the old `/research` (screenshot `walk_main_1280/research_1280.png`).
+- Figures: all fourteen findings' two figures recompute from their tables (e.g. 49.737 and 1.797 USD billion;
+  14.022 and 0.105 percent; 78.711 and 28.082 TWh; 362.13 and 604.46 kg; 1,371.12 and 9,717.93). All nine p values
+  recompute. The faults are in definitions, words and the approval document.
+- Refuter: 6 confirmed, 8 partly, 4 refuted. Owner of every row: window 2 (chain 810).
+
+| # | Page | The exact words | What is wrong | The fix |
+|---|---|---|---|---|
+| R1 | `/research` on main, as a reviewer | "BATTERIES ATE THEIR OWN LUNCH? FIVE GRIDS"; "WHERE A BATTERY'S DAY SWINGS MOST"; table picker `battery_stack_monthly`, `caiso_battery_storage` | Four battery cards and three battery tables visible today: `reviewer.ts` blocks only `/research/card/batteries_*` addresses, not cards drawn on `/research`. Row 19 hides them, but in the browser: the page source still carries the titles (10 and 3 times) | Land row 19 before Sunday; filter battery cards and tables on the server, not in `InternalOnly` |
+| R2 | `research-queue.md` (what Samuel approves) | "40.8 percent" (finding 6); "84 TWh ... 1,493 TWh" (finding 13) | The page's `findings.json` says 40.9 and 87 of 1,503, which recompute (40.926; 86.62, rank 4, 1,503.31): Samuel would approve sentences that are not the ones shown | Regenerate the doc from `findings.json` before he rules |
+| R3 | `/research` after row 19 | "No finding has been approved yet." | All 14 are `approved: false`: if row 19 lands before Samuel's yes, the headline slot is empty | Get the yes first, or land without the daily section |
+| R4 | finding 8 | "CO2 emitted per MWh of U.S. electricity" (362 kg in 2022) | Power-sector CO2 (`eia_co2:US:EC:TO`) over all-sector generation (sector 99): two scopes; the sector's own figure is about 3 to 4 percent higher (an estimate from AEO2026) | Name both scopes in the sentence, or pull sector-98 generation |
+| R5 | finding 1 | "U.S. private datacenter construction, USD billion, 2014-2025" | A 27-fold rise in nominal dollars; "nominal" is only in the source line, which shows after the animation ends | Add "nominal" to the sentence |
+| R6 | finding 5 | "the fleet ran at 97.4 percent" | An unweighted mean over reactors, counting units listed at 0 (TMI-1 2020, Indian Point 2 for 271 days of 2021, ...): 97.8 and 79.2 without them | "the average reported reactor"; title "power level" |
+| R7 | finding 4, title | "Midday power price in four ERCOT load zones" | The chart is a percent of the all-hours mean, not a price | "Midday real-time price as a percent of the all-hours mean" |
+| R8 | `research-queue.md` and main's `/research` lead | "p under 0.01, the rise or fall is unlikely by chance"; "734 of 734 figures agree" | The sign-flip test assumes independent yearly changes, which these series are not; "734 of 734" recomputes the same rows twice and passed R4 | "arithmetic checked two ways"; drop "unlikely by chance" |
+| R9 | every finding, Facts | "Read 4 December 2026" | The date the ERW read its own table; the publisher's data were taken from 2 October (LBNL) on | Add "taken from the publisher on <retrieved>" |
+| R10 | finding 10 | "Grid connection wait before operation, 2014-2025" | 2014 is a one-year spike; the source line does not name the cohort | Say 2014 was a high year, or use five-year medians |
 
 ## 4. About and Start
 
