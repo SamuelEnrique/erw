@@ -42,16 +42,18 @@ def grid(*parts):
 class G6CaisoCleanCite(unittest.TestCase):
     def test_californias_cite_names_caisos_own_supply(self):
         y = grid("YourGrid.tsx")
-        self.assertIn('note={g.entity === "eia930:CISO"', y)
+        self.assertIn('note={g.entity === "eia930:CISO" && Date.parse(last.ts_utc) - 24 * H >= Date.parse(CAISO_JOIN)', y)
         self.assertIn("EIA's hourly CO2 estimates over CAISO's own supply (every source but imports, batteries net) for the power made here", y)
         # every other grid keeps EIA's own denominator
         self.assertIn(': "EIA\'s hourly CO2 estimates over EIA\'s net generation and demand, the latest 24 hours"} />', y)
+        # the join's date is read from the site's one copy of it (tests/test_session78.py), never typed
         e = grid("Emissions.tsx")
-        self.assertIn("California's intensity of generation from 16 December 2025 over CAISO's own supply, imports excluded", e)
-        self.assertIn("California's intensity of generation from 2026-01 over CAISO's own supply, imports excluded", e)
-        # the join the words describe
-        j = src("warehouse", "derived", "caiso_join.py")
-        self.assertIn('JOIN = "2025-12-16T08:00:00Z"', j)
+        self.assertIn('import { CAISO_JOIN, caisoJoinDay } from "@/lib/caisoJoin";', e)
+        self.assertIn("California's intensity of generation from ${caisoJoinDay()} over CAISO's own supply, imports excluded", e)
+        self.assertIn("California's intensity of generation from ${joinFirstMonth} over CAISO's own supply, imports excluded", e)
+        self.assertIn("from {caisoJoinDay()} California&apos;s is over CAISO&apos;s own supply, imports excluded.", e)
+        # the join the words describe: CAISO's own supply over every source but imports
+        self.assertIn("every source of its supply but imports", src("warehouse", "derived", "caiso_join.py"))
 
 
 class G7NewestHourHeld(unittest.TestCase):

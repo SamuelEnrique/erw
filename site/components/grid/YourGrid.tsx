@@ -13,6 +13,7 @@ import { count, shown } from "@/lib/format";
 import { FUELS, fuelName, fuelOf, type GridData } from "@/lib/grid";
 import { gridHref, zoneWords } from "@/lib/gridtool";
 import { holidayOf } from "@/lib/holidays";   // chain 800, hostile read G9
+import { CAISO_JOIN } from "@/lib/caisoJoin";   // chain 800, hostile read G6
 import { DOCS, render, type GridConfig } from "@/lib/markdown";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { Reliability } from "./Reliability";
@@ -245,10 +246,10 @@ function Clean({ g, d }: { g: GridConfig; d: GridData }) {
             unit="kg CO2/MWh" height={180} ariaLabel={`${g.iso} carbon intensity, the last 24 hours`} />
         </div>
       </div>
-      {/* chain 800, hostile read G6, Samuel's word of 4 December 2026: from 16 December 2025 California's intensity of
-          generation is EIA's CO2 over CAISO's own supply, imports excluded (warehouse/derived/caiso_join.py,
-          docs/methods/eia930_caiso_break.md), so its cite names that denominator; the latest 24 hours all lie after it */}
-      <Cite tables={[T]} note={g.entity === "eia930:CISO"
+      {/* chain 800, hostile read G6, Samuel's word of 4 December 2026: from the join (site/lib/caisoJoin.ts) California's
+          intensity of generation is EIA's CO2 over CAISO's own supply, imports excluded (warehouse/derived/caiso_join.py,
+          docs/methods/eia930_caiso_break.md), so its cite names that denominator when the newest hour lies after it */}
+      <Cite tables={[T]} note={g.entity === "eia930:CISO" && Date.parse(last.ts_utc) - 24 * H >= Date.parse(CAISO_JOIN)
         ? "EIA's hourly CO2 estimates over CAISO's own supply (every source but imports, batteries net) for the power made here, and over EIA's demand for the power used here, the latest 24 hours"
         : "EIA's hourly CO2 estimates over EIA's net generation and demand, the latest 24 hours"} />
       {m.length ? (
