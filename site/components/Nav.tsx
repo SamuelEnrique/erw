@@ -15,15 +15,24 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 46: no pre
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useInternal } from "@/components/Internal";
+import { useReviewer } from "@/components/Reviewer";
+import { reviewerMay } from "@/lib/reviewer";
 import { GROUPS, NEWSLETTERS_PAUSED, type Page } from "@/lib/pages";
 
 const name = (p: Page) => p.menu ?? p.label;
 const MENUS = GROUPS.filter((g) => !g.aside);
 const ASIDE = GROUPS.filter((g) => g.aside).flatMap((g) => g.pages);
+// session 12201 (chain 800, part B): a reviewer's menu holds only the pages the reviewer link opens (lib/reviewer.ts): no
+// greyed entry, no empty menu, and none of the three grey links at the right
+const REVIEWER_MENUS = MENUS.map((g) => {
+  const sub = g.sub ? { ...g.sub, pages: g.sub.pages.filter((p) => reviewerMay(p.href)) } : undefined;
+  return { ...g, pages: g.pages.filter((p) => reviewerMay(p.href)), sub: sub && sub.pages.length > 0 ? sub : undefined };
+}).filter((g) => g.pages.length + (g.sub?.pages.length ?? 0) > 0);
 
 export function Nav() {
   const path = usePathname();
   const internal = useInternal();  // session 67: the release gate's internal view (lib/release.ts)
+  const reviewer = useReviewer() && !internal;  // session 12201: the reviewer link's view
   const box = useRef<HTMLElement>(null);
   useEffect(() => {
     box.current?.querySelectorAll("details[open]").forEach((d) => d.removeAttribute("open"));
@@ -36,7 +45,7 @@ export function Nav() {
   };
   return (
     <nav ref={box} className="relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Site">
-      {MENUS.map((g, gi) => {
+      {(reviewer ? REVIEWER_MENUS : MENUS).map((g, gi) => {
         const here = [...g.pages, ...(g.sub?.pages ?? [])].some((p) => path === p.href || path.startsWith(p.href + "/"));
         if (g.pages.length === 1) {
           const p = g.pages[0];
@@ -92,7 +101,7 @@ export function Nav() {
         );
       })}
       {ASIDE.length && !NEWSLETTERS_PAUSED ? (
-        <span className="nav-aside ml-auto flex flex-wrap gap-x-4" data-nav-aside="1">
+        <span hidden={reviewer} className="nav-aside ml-auto flex flex-wrap gap-x-4" data-nav-aside="1">
           {/* session 423: 24 px tall (WCAG 2.2, 2.5.8): at 390 px the aside wraps to a row of its own between the menus and
               the internal line, and its 20 px links' circles met theirs (scripts/check-targets.mjs) */}
           {ASIDE.map((p) => (

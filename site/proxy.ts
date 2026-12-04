@@ -13,6 +13,9 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { COOKIE, cookieOpens, exempt, statusOf } from "@/lib/release";
+// Session 12201 (chain 800, part B): the reviewer link (lib/reviewer.ts). /r/<token> sets the reviewer's cookie and goes
+// to /start; the cookie opens the listed pages only, and only while the switch is on and the date not past.
+import { REVIEWER_COOKIE, TOKEN_SHAPE, reviewerDigest, reviewerMay, reviewerOf, secondsLeft } from "@/lib/reviewer";
 
 const SEGMENTS = ".segments/";
 
@@ -46,10 +49,44 @@ export function visitorGets(path: string): Gets {
   return exempt(path) || statusOf(path) === "live" ? "open" : "curtain";
 }
 
+/** Session 12201: may a reviewer open this address? A transport address only when every page it may stand for is on the
+ * list; any other address when it is a page on the list (never an exempt path, which the curtain does not cover). */
+export function reviewerGets(path: string): boolean {
+  let plain = path;
+  try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
+  const pages = pagesOf(plain);
+  if (pages.length > 0) return pages.every((p) => reviewerMay(p));
+  return !exempt(path) && reviewerMay(path);
+}
+
+const HIDE = { "X-Robots-Tag": "noindex", "Cache-Control": "private, no-store", "Referrer-Policy": "no-referrer" };
+
+/** Session 12201: /r/<token>. With the switch on, before EXPIRES, a token of REVIEWER_TOKENS not switched off: the
+ * cookie (its digest, never the token) and /start. Anything else: null, and the address answers the in-review page. */
+async function reviewerDoor(req: NextRequest, path: string): Promise<NextResponse | null> {
+  const m = /^\/r\/([^/]+)\/?$/.exec(path);
+  if (!m || !TOKEN_SHAPE.test(m[1])) return null;
+  const now = new Date();
+  const dig = await reviewerDigest(m[1]);
+  if (!(await reviewerOf(dig, process.env, now))) return null;
+  const res = NextResponse.redirect(new URL("/start", req.url), 303);
+  res.cookies.set(REVIEWER_COOKIE, dig, { httpOnly: true, secure: req.nextUrl.protocol === "https:", sameSite: "lax", path: "/", maxAge: secondsLeft(now) });
+  for (const [k, v] of Object.entries(HIDE)) res.headers.set(k, v);
+  return res;
+}
+
 export async function proxy(req: NextRequest) {
   const path = req.nextUrl.pathname;
   const gets = visitorGets(path);
   if (gets === "open") return NextResponse.next();
+  const door = await reviewerDoor(req, path);
+  if (door) return door;
+  // session 12201: a reviewer's cookie opens the listed pages, and nothing else
+  if (reviewerGets(path) && (await reviewerOf(req.cookies.get(REVIEWER_COOKIE)?.value, process.env, new Date()))) {
+    const res = NextResponse.next();
+    for (const [k, v] of Object.entries(HIDE)) res.headers.set(k, v);
+    return res;
+  }
   const token = process.env.INTERNAL_COSTS_TOKEN;
   const have = req.cookies.get(COOKIE)?.value;
   if (await cookieOpens(have, token)) return NextResponse.next();   // session 371: constant time (docs/security.md, S1)

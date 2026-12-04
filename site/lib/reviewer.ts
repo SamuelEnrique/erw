@@ -1,0 +1,128 @@
+// Session 12201 (chain 800, part B): the reviewer link. Samuel lets a named reviewer into the pages listed below and no
+// others, without making the site public (docs/release-gate.md, "The reviewer link"). No imports: the proxy, the menu,
+// the API route and the node tests all read this file as it is.
+//
+// How it works:
+//   - Samuel makes a token with scripts/reviewer_token.py; the token goes to the reviewer as https://<site>/r/<token>,
+//     its digest goes into the environment variable REVIEWER_TOKENS as "reviewer-N:<digest>" (never into the
+//     repository). The labels are reviewer-1 to reviewer-8: no names.
+//   - /r/<token> sets one httpOnly cookie holding the token's digest (never the token) and goes to /start.
+//   - The proxy opens a page to that cookie only when the page is on the list below, the switch is on, the date is
+//     not past EXPIRES, and the digest is one of REVIEWER_TOKENS whose label REVIEWER_OFF does not name.
+//   - The switch: REVIEWER_LINKS=on. Anything else, or nothing, is off: every /r/ address then answers the in-review
+//     page and the cookie opens nothing.
+//   - One token is switched off by naming its label in REVIEWER_OFF ("reviewer-3", or "reviewer-3,reviewer-5"); the
+//     others go on working.
+// A reviewer never sees a battery, storage or game page, whatever the list says (NEVER below; Samuel's ruling of
+// 4 December 2026, "batteries are out").
+
+export const REVIEWER_COOKIE = "erw_reviewer";
+
+/** The last moment a reviewer link opens anything (UTC). After it every reviewer is shown the in-review page. */
+export const EXPIRES = "2026-12-20T23:59:59Z";
+
+/** Limits other pages enforce for a reviewer (chain 805 enforces them on Thesis Builder and Ask). */
+export const THESIS_RUNS_PER_TOKEN = 2;
+export const ASK_QUESTIONS_PER_TOKEN_DAY = 20;
+
+export const LABELS = ["reviewer-1", "reviewer-2", "reviewer-3", "reviewer-4", "reviewer-5", "reviewer-6", "reviewer-7", "reviewer-8"] as const;
+
+/** The pages a reviewer may open. `under`: the addresses under it open too (a view written in the query, ?view=,
+ * opens with its page in every case). */
+export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
+  { path: "/start", under: false },          // the start page, where /r/<token> lands
+  { path: "/grid", under: true },            // the Grid tool; its views are ?view=; /grid/caiso/alerts is its Flex Alert scorecard
+  { path: "/cost-of-power", under: false },  // Datacenters and its All grids view (?view=allgrids); the battery and seller tabs under it are not
+  { path: "/ask", under: true },
+  { path: "/research", under: true },        // Research, its weeks and its cards
+  { path: "/thesis", under: true },
+  { path: "/about", under: true },
+  { path: "/data", under: false },           // Data and methods
+  { path: "/data/methods", under: false },   // its methods index (one method note is not on the list)
+  { path: "/terms", under: false },
+  { path: "/privacy", under: false },
+];
+
+/** Never open to a reviewer, whatever the list says: batteries, storage, the games, the seller's tab, the demos, and the
+ * grids whose figures are held (PJM stays internal). */
+export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)/i;
+
+/** A path as the list reads it: no query, no hash, no closing slash, escapes decoded. */
+export function plainPath(path: string): string {
+  let p = path.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
+  try { p = decodeURIComponent(p); } catch { /* a malformed escape stays as it is */ }
+  return p;
+}
+
+/** May a reviewer open this page? */
+export function reviewerMay(path: string): boolean {
+  const p = plainPath(path);
+  if (NEVER.test(p)) return false;
+  return REVIEWER_PAGES.some((e) => p === e.path || (e.under && p.startsWith(e.path + "/")));
+}
+
+type Env = Record<string, string | undefined>;
+
+/** The switch: on only when REVIEWER_LINKS is "on". */
+export function switchedOn(env: Env): boolean {
+  return (env.REVIEWER_LINKS ?? "").trim().toLowerCase() === "on";
+}
+
+export function expired(now: Date): boolean {
+  return now.getTime() > Date.parse(EXPIRES);
+}
+
+/** Seconds from now to EXPIRES (0 once past): the cookie's life. */
+export function secondsLeft(now: Date): number {
+  return Math.max(0, Math.floor((Date.parse(EXPIRES) - now.getTime()) / 1000));
+}
+
+/** A token as the address carries it: 32 to 64 letters, digits, "-" or "_" (scripts/reviewer_token.py makes 43). */
+export const TOKEN_SHAPE = /^[A-Za-z0-9_-]{32,64}$/;
+
+/** The digest the cookie and REVIEWER_TOKENS hold: SHA-256 of "erw-reviewer:<token>", in hex. */
+export async function reviewerDigest(token: string): Promise<string> {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`erw-reviewer:${token}`));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** REVIEWER_TOKENS read: "reviewer-1:<hex>,reviewer-2:<hex>". A label not of the eight, or a digest not 64 hex
+ * characters, is left out. */
+export function tokensOf(env: Env): [string, string][] {
+  const out: [string, string][] = [];
+  for (const part of (env.REVIEWER_TOKENS ?? "").split(/[,\s]+/)) {
+    const i = part.indexOf(":");
+    if (i <= 0) continue;
+    const label = part.slice(0, i).trim(), dig = part.slice(i + 1).trim().toLowerCase();
+    if ((LABELS as readonly string[]).includes(label) && /^[0-9a-f]{64}$/.test(dig)) out.push([label, dig]);
+  }
+  return out;
+}
+
+/** The labels REVIEWER_OFF switches off. */
+export function offOf(env: Env): Set<string> {
+  return new Set((env.REVIEWER_OFF ?? "").split(/[,\s]+/).map((s) => s.trim()).filter(Boolean));
+}
+
+/** The reviewer's cookie read from a request's Cookie header (for a route handler: Thesis Builder's and Ask's caps). */
+export function cookieFromHeader(header: string | null | undefined): string | undefined {
+  for (const part of (header ?? "").split(";")) {
+    const i = part.indexOf("=");
+    if (i > 0 && part.slice(0, i).trim() === REVIEWER_COOKIE) return part.slice(i + 1).trim();
+  }
+  return undefined;
+}
+
+/** Whose cookie is this: a label, or null when the switch is off, the date is past, or the digest is no live token's.
+ * Every digest is compared, each in constant time (as session 371's cookieOpens compares). */
+export async function reviewerOf(have: string | undefined, env: Env, now: Date): Promise<string | null> {
+  if (!switchedOn(env) || expired(now) || !have || !/^[0-9a-f]{64}$/.test(have)) return null;
+  const off = offOf(env);
+  let found: string | null = null;
+  for (const [label, want] of tokensOf(env)) {
+    let d = 0;
+    for (let i = 0; i < want.length; i += 1) d |= have.charCodeAt(i) ^ want.charCodeAt(i);
+    if (d === 0 && !off.has(label) && found === null) found = label;
+  }
+  return found;
+}
