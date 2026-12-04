@@ -222,6 +222,12 @@ export function badMonth(ms: Month[]): Month | null {
   const sorted = ms.filter((r) => r.complete && r.energy > 0).sort((a, b) => perOf(b) - perOf(a) || a.m.localeCompare(b.m));
   return sorted.length ? sorted[Math.max(0, Math.ceil(0.1 * sorted.length) - 1)] : null;
 }
+/** Chain 800, hostile read D15, Samuel's word of 4 December 2026: how many of the months given (the complete ones, as
+ * badMonth ranks them) cost as much per MWh as the bad month or more. By nearest rank it is 4 of 36, not "one month in
+ * ten", so the page prints this count. */
+export function atOrAbove(ms: Month[], bad: Month): number {
+  return ms.filter((r) => r.complete && r.energy > 0 && perOf(r) >= perOf(bad)).length;
+}
 export type Year = Span & { y: string; complete: boolean };
 /** By calendar year: the sums of its complete months; a year is complete when all twelve are. */
 export function years(ms: Month[]): Year[] {

@@ -31,7 +31,7 @@ export function NetworkGravity({ gen, net, names, colorOf, pick, neighbours, onP
   if (!held) {
     return (
       <div className={`${frame} flex items-center justify-center bg-panel p-6`} style={style} data-gravity-state="not-held">
-        <p className="max-w-md text-sm" role="status">The gravity shape is drawn for the live week only: net generation by hour is held for the live week, not for a story or a replayed day, and no circle is sized from a stand-in. Choose &quot;Live now&quot;, or the Network or Map shape.</p>
+        <p className="max-w-md text-sm" role="status">The gravity shape is drawn for the latest week held only: net generation by hour is held for that week, not for a story or a replayed day, and no circle is sized from a stand-in. Choose &quot;Latest week held&quot;, or the Network or Map shape.</p>{/* chain 800, hostile read G8, Samuel's word of 4 December 2026: the button was "Live now" */}
       </div>
     );
   }
@@ -82,7 +82,7 @@ export function NetworkGravity({ gen, net, names, colorOf, pick, neighbours, onP
       {/* session 299 (the owner's rulings 1a and 2c of 18 October 2026): the one source, with its break named; the pull's scale */}
       <p className="border-t border-rule px-3 py-2 text-xs text-muted" data-gravity-note="1">
         Every circle is EIA-930&apos;s net generation, one source for all eight; CAISO&apos;s reads smaller and more pulled in since December 2025, when its EIA-930 generation by fuel broke (the Mix and Clean views draw California from CAISO&apos;s own supply by fuel from mid-December 2025; this shape does not).
-        A circle&apos;s pull follows the square root of its net imports over its generation, full at {Math.round(GRAVITY.S_FULL * 100)} percent (session 299; a straight line until then), so a small importer moves visibly. The 63 other balancing authorities are not drawn.
+        A circle&apos;s pull follows the square root of its net imports over its generation, full at {Math.round(GRAVITY.S_FULL * 100)} percent, so a small importer moves visibly.{/* chain 800, hostile read G11: "(session 299; a straight line until then)" was an internal note */} The 63 other balancing authorities are not drawn.
       </p>
     </div>
   );

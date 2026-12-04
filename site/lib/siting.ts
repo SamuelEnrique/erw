@@ -23,7 +23,9 @@ export type Profile = {
   /** each default's source, for its grey hover tip */
   source: { lf: string; curtail: string; strike?: string; interruptible: string };
 };
-const PROMPT = "the owner's chain prompt of 22 October 2026 (queue/done/050-night-23-october-code-allgrids.md)";
+// chain 800, hostile read D7, Samuel's word of 4 December 2026: a reader sees what the figure is, an assumption, and
+// not the queue file that set it (it named the chain prompt's file under queue/done)
+const PROMPT = "an assumption the ERW's owner set on 22 October 2026, not a measured figure";
 /** The page's scarcity level (lib/datacenter/answers.ts, SCARCITY_USD), the strike of a flexible load by default. */
 export const SCARCITY_STRIKE = 1000;
 export const PROFILES: Record<ProfileId, Profile> = {
@@ -35,7 +37,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
     id: "flexible", label: "Flexible compute", lf: 0.9, lfRange: [0.9, 0.9], curtail: "peaks_strike", strike: SCARCITY_STRIKE, interruptible: false,
     source: {
       lf: `0.90 while running, as the datacenter: ${PROMPT}`, curtail: `Off in ERCOT's four summer peak intervals and in hours at or above the strike: ${PROMPT}`,
-      strike: "USD 1,000 per MWh: the scarcity level \"What a datacenter pays\" counts short hours at, for every grid (lib/datacenter/answers.ts, SCARCITY_USD)",
+      strike: "USD 1,000 per MWh: the scarcity level \"What a datacenter pays\" counts short hours at, for every grid",
       interruptible: `Not interruptible: it chooses its own hours (${PROMPT})`,
     },
   },
@@ -69,12 +71,14 @@ export type Column = { id: ColumnId; head: string; unit: string; tip: string; ta
 /** The eight columns, in the order the table draws them. `tip` is the head's hover: its source and method in a line. */
 export const COLUMNS: Column[] = [
   { id: "energy", head: "Energy", unit: "USD per MWh", tables: ["iso_dam_hub_prices", "iso_rtm_hub_prices", "iso_hub_prices_history", "ercot_all_hub_prices_history", "ercot_zone_prices_history", "node_basis_daily"],
-    tip: "The day-ahead price over the last twelve whole months, a flat load, from the page's own hourly files (lib/datacenter.ts, as \"Your load\" computes it); an ERCOT node is its hub plus its mean daily basis (node_basis_daily)." },
+    tip: "The day-ahead price over the last twelve whole months, a flat load, from the page's own hourly files (as \"Your load\" computes it); an ERCOT node is its hub plus its mean daily basis (node_basis_daily)." },
   { id: "transmission", head: "Transmission and 4CP", unit: "USD per MWh", tables: ["ercot_4cp_intervals", "texas_transmission_matrix", "utility_large_load_tariffs"],
     tip: "ERCOT: the load's demand in the four summer peak intervals of the newest summer held (ercot_4cp_intervals) at the Commission's approved rate, over its energy: the profile's own, then firm (on in all four) and off (curtailing). Elsewhere the row's utility's filed large-load schedule where one is held (utility_large_load_tariffs), as its per-kW month figure with the filing on hover, not added to the all-in." },
   { id: "capacity", head: "Capacity", unit: "USD per MWh", tables: ["iso_all_capacity_prices", "pjm_rpm_capacity_prices"],
     tip: "The latest cleared capacity price for the zone, over the load's energy (iso_all_capacity_prices, pjm_rpm_capacity_prices). ERCOT, CAISO and SPP have no capacity market." },
-  { id: "connect", head: "Time to connect", unit: "months", tables: ["interconnection_durations", "lbnl_interconnection_queue", "large_load_rules", "large_load_waits", "ercot_large_load_status", "nyiso_load_queue", "large_load_connection_rules"],
+  // chain 800, hostile read D5, Samuel's word of 4 December 2026: the figure is generators' months in the queue, not a
+  // datacenter's wait, so the head says so; the cell draws it in whole months (AllGridsView.tsx, ConnectTd)
+  { id: "connect", head: "Generator queue, median months", unit: "months", tables: ["interconnection_durations", "lbnl_interconnection_queue", "large_load_rules", "large_load_waits", "ercot_large_load_status", "nyiso_load_queue", "large_load_connection_rules"],
     tip: "The median months from queue entry to operation for projects finished in the last three years (interconnection_durations, from Berkeley Lab's queue file), and the grid's large-load rule (large_load_rules)." },
   { id: "headroom", head: "Headroom", unit: "percent; MW", tables: ["eia930_demand_growth", "eia860m_planned_generators", "grid_peak_vs_capacity", "eia_state_capacity_annual", "ercot_cdr_reserve_margins"],
     tip: "Demand growth over the last twelve months (EIA-930), generation under construction due in the next twelve months (eia860m_planned_generators), capacity above the grid's peak (grid_peak_vs_capacity), and ERCOT's planning reserve margin for the coming summer (ercot_cdr_reserve_margins)." },
@@ -82,7 +86,9 @@ export const COLUMNS: Column[] = [
     tip: "The generation-weighted CO2 rate of the row's eGRID subregion (egrid_power_plants); hourly where the profile runs in some hours and the grid's hourly intensity is held." },
   { id: "utility", head: "Utility", unit: "USD per MWh", tables: ["utility_service_territories", "eia861_utility_sales"],
     tip: "Where the row's name is a place, its county's utilities (utility_service_territories) and the largest seller to industry among them; else the state's largest; its industrial revenue per MWh and sales growth (eia861_utility_sales), with its kind beside it: bundled (no word), delivery only or energy only." },
-  { id: "allin", head: "All-in", unit: "USD per MWh", tables: [],
+  // chain 800, hostile read D10, Samuel's word of 4 December 2026: the figure is three parts of the bill, not all of it,
+  // so the head names the three (it said "All-in")
+  { id: "allin", head: "Energy + transmission + capacity", unit: "USD per MWh", tables: [],
     tip: "Energy, transmission and capacity added, drawn only where each of the three is held or is zero by market design. No delivery, distribution, ancillary, loss or retail charge is in it, so it is not the whole bill." },
 ];
 
@@ -284,6 +290,13 @@ export function energyCell(dc: DC, f: Files, r: Row): EnergyCell {
   const da = twelveOf(dc, f, r.grid, r.region, "da"), rt = twelveOf(dc, f, r.grid, r.region, "rt");
   if (!da && !rt) return { da, rt, words: "not held", why: `Twelve whole months in a row are not held for ${r.region} in either market.` };
   return { da, rt };
+}
+/** Chain 800, hostile read D9, Samuel's word of 4 December 2026: the hub and zone rows that carry a price (day-ahead or
+ * real time over twelve whole months), and the grids they are in, so the count line says how many of its rows are
+ * priced. Keys allgrids|rows|priced and allgrids|rows|pricedgrids. */
+export function pricedRows(dc: DC, f: Files): { rows: Row[]; grids: string[] } {
+  const rows = hubRows(f.index).filter((r) => { const e = energyCell(dc, f, r); return !!(e.da || e.rt); });
+  return { rows, grids: GRID_ORDER.filter((g) => rows.some((r) => r.grid === g)) };
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -1017,7 +1030,7 @@ export function columnWords(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "pro
   }
 }
 export type SortKey = ColumnId | "name";
-export const SORT_WORDS: Record<SortKey, string> = { name: "grid, then name", energy: "energy", transmission: "transmission and the four peaks", capacity: "capacity", connect: "months to connect", headroom: "demand growth", carbon: "carbon", utility: "the utility's industrial revenue per MWh", allin: "the all-in figure" };
+export const SORT_WORDS: Record<SortKey, string> = { name: "grid, then name", energy: "energy", transmission: "transmission and the four peaks", capacity: "capacity", connect: "generators' median months in the queue", headroom: "demand growth", carbon: "carbon", utility: "the utility's industrial revenue per MWh", allin: "energy, transmission and capacity added" };
 /** The rows shown: filtered by grid, by kind (load zones or hubs), by an energy band and to rows whose every cost part
  * is held; then sorted by the chosen column (a row with no figure last, ties by grid and name) or by grid and name. */
 export function screen(dc: DC, f: Files, rows: Row[], x: SitingInputs): Row[] {
@@ -1120,6 +1133,7 @@ export type Files = { index: Pick<Index, "grids" | "blank">; nodes: Pick<NodeFil
   tariffs?: TariffFile; connRules?: ConnRulesFile };
 /** The figure a check key names, from the files the page reads; undefined when the key names none.
  *   allgrids|rows|hubs, allgrids|rows|nodes                the count of each row set (session 700)
+ *   allgrids|rows|priced, allgrids|rows|pricedgrids        the hub and zone rows with a price, and their grids (chain 800, D9)
  *   allgrids|energy|<row>|da or rt                         a flat load's price over the last twelve whole months (701);
  *                                                          a node's da is its hub's plus its mean daily basis
  *   allgrids|basis|<node>                                  that mean daily basis (701)
@@ -1172,6 +1186,11 @@ export function sitingStat(f: Files, key: string, dc?: DC): number | undefined {
     if (!x || !ra || !rb || !dc || !COLUMNS.some((c) => c.id === p[2])) return undefined;
     const va = columnValue(dc, f, ra, x, p[2] as ColumnId), vb = columnValue(dc, f, rb, x, p[2] as ColumnId);
     return va === null || vb === null ? undefined : vb - va;
+  }
+  if (p[1] === "rows" && (p[2] === "priced" || p[2] === "pricedgrids")) {
+    if (!dc) return undefined;
+    const pr = pricedRows(dc, f);
+    return p[2] === "priced" ? pr.rows.length : pr.grids.length;
   }
   if (p[1] === "rows") return p[2] === "hubs" ? hubRows(f.index).length : p[2] === "nodes" ? nodeRows(f.nodes).length : undefined;
   if (!dc) return undefined;

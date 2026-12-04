@@ -8,7 +8,7 @@ import nyLoadJson from "@/data/nyiso_load_queue.json";
 import queuesJson from "@/data/queues.json";
 import * as clean from "@/lib/clean";
 import {
-  ASSUMED, BUYS, DEFAULTS, badMonth, cleanShare, expandSeries, hrefOf, inputsOf, last36, lastTwelve, monthsOf, monthsRuled, ruleWords, shortMonth, span,
+  ASSUMED, BUYS, DEFAULTS, atOrAbove, badMonth, cleanShare, expandSeries, hrefOf, inputsOf, last36, lastTwelve, monthsOf, monthsRuled, ruleWords, shortMonth, span,
   whenOf, years, type Inputs, type Month, type Ruled, type Span,
 } from "@/lib/datacenter";
 import { FLAT, FLEX, SITE_B, isOldParam, isScenarioParam, type Way, type Ways } from "@/lib/datacenter/finance";
@@ -69,7 +69,7 @@ function wayOf(ms: Month[]): Way | null {
   if (!l) return null;
   const s = span(l), w = last36(ms), b = badMonth(w?.months ?? []);
   if (s.per === null) return null;
-  return { per: s.per, cost: s.cost, energy: s.energy, held: s.held, flatCost: s.flatCost, down: s.down, bad: b ? { m: b.m, per: b.cost / b.energy, cost: b.cost } : null, of: w?.months.length ?? 0 };
+  return { per: s.per, cost: s.cost, energy: s.energy, held: s.held, flatCost: s.flatCost, down: s.down, bad: b ? { m: b.m, per: b.cost / b.energy, cost: b.cost, n: atOrAbove(w?.months ?? [], b) } : null, of: w?.months.length ?? 0 };
 }
 /** Session 352: one way of running over a window of price years: the table's price per MWh (price_years_by_window, the
  * page's own run), and the page's own complete months inside the window for the cost, the energy and the hours, a year
@@ -81,14 +81,15 @@ function wayWindow(ms: Month[], w: PriceYear): Way | null {
   const k = w.kind === "year" ? 1 : w.kind === "avg_3y" ? 3 : w.kind === "avg_7y" ? 7 : Math.max(1, inside.length / 12);
   const t = span(inside), win = last36(ms), b = badMonth(win?.months ?? []);
   return { per: w.value, cost: t.cost / k, energy: t.energy / k, held: t.held / k, flatCost: t.flatCost / k, down: t.down / k,
-    bad: b ? { m: b.m, per: b.cost / b.energy, cost: b.cost } : null, of: win?.months.length ?? 0 };
+    bad: b ? { m: b.m, per: b.cost / b.energy, cost: b.cost, n: atOrAbove(win?.months ?? [], b) } : null, of: win?.months.length ?? 0 };
 }
 
 /** The bad month of one way of running, with the window it was ranked in: the headline's second number (session 195:
  * the headline is scenario A's, so both ways are handed over). Held wherever a month is, as the headline always was. */
 function badOf(ms: Month[] | null): Bad | null {
   const w = ms ? last36(ms) : null, b = badMonth(w?.months ?? []);
-  return w && b ? { m: b.m, per: b.cost / b.energy, of: w.months.length, first: w.months[0].m, to: w.to } : null;
+  // chain 800, hostile read D15, Samuel's word of 4 December 2026: `n`, the months that cost this or more, counted
+  return w && b ? { m: b.m, per: b.cost / b.energy, of: w.months.length, first: w.months[0].m, to: w.to, n: atOrAbove(w.months, b) } : null;
 }
 
 /** Session 236: scenario B's own site from the address, `bsite=<grid>:<region>`. Null when the address names none, names

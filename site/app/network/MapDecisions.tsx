@@ -3,8 +3,9 @@
 // it comes from, in the form the other tools' blocks have. It is drawn inside the map's own frame, so the Network
 // shape's markup is as it was. The figures of line 3 are of one hour and say which; they come from
 // replication/grid/crosscheck_map.csv (EIA's own series, read 19 November 2026).
+import { useReviewerView } from "@/components/grid/ReviewerSafe";
 
-export type MapDecision = { what: string; rule: string; source: string };
+export type MapDecision ={ what: string; rule: string; source: string };
 
 export const MAP_DECISIONS: MapDecision[] = [
   { what: "The hour the map opens on",
@@ -36,12 +37,17 @@ export const MAP_DECISIONS: MapDecision[] = [
     source: "caiso_battery_storage, CAISO's own data" },
 ];
 
+/** Chain 800, hostile read G5 (the sweep), Samuel's word of 4 December 2026: the decisions a reviewer is drawn, without the batteries' day. */
+export const forReviewer = (list: MapDecision[]) => list.filter((d) => !/batter|storage/i.test(`${d.what} ${d.rule} ${d.source}`));
+
 export function MapDecisions() {
+  // drawn inside the map (NetworkMap.tsx, a client component), so it can ask whose browser this is
+  const shown = useReviewerView() ? forReviewer(MAP_DECISIONS) : MAP_DECISIONS;
   return (
-    <details className="border-t border-rule bg-panel px-2 py-1 text-xs text-ink" data-map-decisions={MAP_DECISIONS.length}>
-      <summary className="cursor-pointer py-1 text-accent">Decisions on this map ({MAP_DECISIONS.length}): each choice that moves what is drawn, with its rule and its source</summary>
+    <details className="border-t border-rule bg-panel px-2 py-1 text-xs text-ink" data-map-decisions={shown.length}>
+      <summary className="cursor-pointer py-1 text-accent">Decisions on this map ({shown.length}): each choice that moves what is drawn, with its rule and its source</summary>
       <ol className="mt-1 list-decimal space-y-1.5 pb-2 pl-5 leading-snug">
-        {MAP_DECISIONS.map((d) => (
+        {shown.map((d) => (
           <li key={d.what} data-map-decision={d.what}>
             <span className="font-semibold">{d.what}.</span> {d.rule} <span className="text-muted">Source: {d.source}.</span>
           </li>

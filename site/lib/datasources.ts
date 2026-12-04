@@ -28,7 +28,14 @@ export function publishers(sources: readonly { publisher: string; report: string
 }
 
 /** A note about a battery or a generator's earnings, not listed (the tools themselves are left out by lib/reviewer.ts NEVER). */
-export const NOTE_NOT_LISTED = /batter|generator_earns|storage|shoulder|game/i;
+const NOTE_WORDS = /batter|generator_earns|storage|shoulder|game/i;
+
+/** The notes /data does not list. Chain 800, session 12210 (hostile read M1 and M2, Samuel's word of 4 December 2026):
+ * besides the words above, every note a reviewer may not open (lib/reviewer.ts NEVER on /data/methods/<slug>: the held
+ * grids' notes, datacenter_pays_algorithm, events), so the list and the gate cannot disagree. The page is one static
+ * page for every reader, so the filter runs on the server and the HTML a reviewer receives does not name them; the
+ * owner still opens each by its address. */
+export const NOTE_NOT_LISTED = { test: (slug: string): boolean => NOTE_WORDS.test(slug) || NEVER.test(`/data/methods/${slug}`) };
 
 export type ToolNotes = { href: string; label: string; methods: string[] };
 

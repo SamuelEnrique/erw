@@ -104,6 +104,8 @@ type View = {
   intensity: (id: string, h: number) => number | null; demand: (id: string, h: number) => number | null;
   battery: (id: string, h: number) => number | null; batteryReported: (id: string) => boolean; batterySource: (id: string) => string;
   price: (id: string, h: number) => number | null; priceKind: (id: string) => string; note?: string;
+  /** chain 800, hostile read G5, Samuel's word of 4 December 2026: the note's words on batteries, drawn after it for everyone but a reviewer */
+  batteryNote?: string;
 };
 
 /** Session 124 (v3 only): a hub price a new page does not show (MISO, paused) reads as not held; without v3 the price is the view's own. */
@@ -146,7 +148,10 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
   const graph = useRef<any>(null); // eslint-disable-line @typescript-eslint/no-explicit-any
   const three = useRef<any>(null); // eslint-disable-line @typescript-eslint/no-explicit-any
   const liveView: View = useMemo(() => ({
-    kind: "live", key: "live", title: "The live week", hours: snap.hours, links: snap.links,
+    // chain 800, hostile read G8, Samuel's word of 4 December 2026: the week's newest hour is a day and a half old or more
+    // (EIA-930 publishes interchange about two days late), so it is named the latest week held, not live; its age is
+    // stated under the chart, computed from the snapshot (components/grid/NetworkView.tsx)
+    kind: "live", key: "live", title: "The latest week held", hours: snap.hours, links: snap.links,
     intensity: (id) => snap.nodes.find((n) => n.id === id)?.intensity ?? null,
     demand: (id, h) => {
       const n = snap.nodes.find((x) => x.id === id);
@@ -374,7 +379,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
     if (e) {
       const { day: d, idx } = e;
       const passed = e.passed.length ? `The batteries are not reported yet for ${e.passed.slice().reverse().join(" and ")} (Pacific), the newest whole day${e.passed.length > 1 ? "s" : ""} of the week: this is the newest day that holds them.` : undefined;
-      setFailed(null); setView({ ...liveView, key: "evening", title: `California's evening, ${d} (Pacific)`, note: passed }); setRange([idx[0], idx.at(-1)! + 1]); setHour(idx[0]);
+      setFailed(null); setView({ ...liveView, key: "evening", title: `California's evening, ${d} (Pacific)`, batteryNote: passed }); setRange([idx[0], idx.at(-1)! + 1]); setHour(idx[0]);
       setBatteriesOn(true); setPick(snap.nodes.find((n) => n.id === "CISO") ?? null); focusOn("CISO"); setPlaying(play);
       return idx;
     }
@@ -404,7 +409,8 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       demand: (id, h) => s.demand[id]?.[h] ?? null,
       battery: (id, h) => s.batteries[id]?.[h] ?? null, batteryReported: (id) => !!s.batteries[id], batterySource: () => "EIA-930",
       price: (id, h) => unheld(id, s.hub_prices[id]?.[h]), priceKind: () => "real time",
-      note: `${s.missing.link_hours.toLocaleString("en-US")} pair-hours not reported by either side (left blank); ${s.missing.link_hours_from_other_side.toLocaleString("en-US")} read from the other side's report; ${s.missing.demand_hours.toLocaleString("en-US")} hours of demand not reported. Batteries reported for this period: ${s.missing.batteries_reported.length ? s.missing.batteries_reported.join(", ") : "none"}. Not drawn (no place in today's network): ${s.missing.left_out_bas.filter((b) => !EIA_REGIONS.has(b)).join(", ") || "none"}.`,
+      note: `${s.missing.link_hours.toLocaleString("en-US")} pair-hours not reported by either side (left blank); ${s.missing.link_hours_from_other_side.toLocaleString("en-US")} read from the other side's report; ${s.missing.demand_hours.toLocaleString("en-US")} hours of demand not reported. Not drawn (no place in today's network): ${s.missing.left_out_bas.filter((b) => !EIA_REGIONS.has(b)).join(", ") || "none"}.`,
+      batteryNote: `Batteries reported for this period: ${s.missing.batteries_reported.length ? s.missing.batteries_reported.join(", ") : "none"}.`,
     };
     setView(v); setRange([0, s.hours.length]); setHour(0); setPick(snap.nodes.find((n) => n.id === s.focus) ?? null); focusOn(s.focus); setPlaying(play);
     return s;
@@ -440,7 +446,8 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       intensity: (id, h) => f.intensity[id]?.[h] ?? null, demand: (id, h) => f.demand?.[id]?.[h] ?? null,   // session 109: EIA's daily demand, the day's average MW
       battery: () => null, batteryReported: () => false, batterySource: () => "",
       price: (id, h) => unheld(id, f.hub_prices[id]?.[h]), priceKind: () => "real time, the mean of the day's hours",
-      note: `Each day is EIA's Eastern day; a flow is the day's MWh over its hours, the day's average MW. ${f.missing.pair_days.toLocaleString("en-US")} pair-days of ${y} not reported by either side (left blank); ${f.missing.pair_days_screened.toLocaleString("en-US")} screened out as days no tie can carry (the monthly supply table's rule); ${f.missing.pair_days_from_other_side.toLocaleString("en-US")} read from the other side's report. Demand and batteries are not held by day. Not drawn (no place in today's network): ${v3.index.left_out_bas.join(", ") || "none"}.`,
+      note: `Each day is EIA's Eastern day; a flow is the day's MWh over its hours, the day's average MW. ${f.missing.pair_days.toLocaleString("en-US")} pair-days of ${y} not reported by either side (left blank); ${f.missing.pair_days_screened.toLocaleString("en-US")} screened out as days no tie can carry (the monthly supply table's rule); ${f.missing.pair_days_from_other_side.toLocaleString("en-US")} read from the other side's report.${f.demand ? "" : " Demand is not held by day."} Not drawn (no place in today's network): ${v3.index.left_out_bas.join(", ") || "none"}.`,
+      batteryNote: "Batteries are not held by day.",
     };
     const i = Math.max(0, f.days.indexOf(d));
     setView(v); setRange([0, f.days.length]); setHour(i); setPlaying(play);
@@ -558,7 +565,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       ) : null}
       <div className="mb-2 flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Watch">
         <span className="mr-1 text-muted">Watch:</span>
-        <button type="button" onClick={() => watchLive()} className={buttons} aria-pressed={view.key === "live"}>Live now</button>
+        <button type="button" onClick={() => watchLive()} className={buttons} aria-pressed={view.key === "live"}>Latest week held</button>
         {reviewer ? null : <button type="button" onClick={() => watchEvening()} className={buttons} aria-pressed={view.key === "evening"}>California&apos;s evening</button>}
         <button type="button" onClick={() => watchStory("uri_2021")} className={buttons} aria-pressed={view.key === "uri_2021"}>{loading === "uri_2021" ? "Loading..." : "Texas during Uri"}</button>
         <button type="button" onClick={() => watchStory("east_heat_2025")} className={buttons} aria-pressed={view.key === "east_heat_2025"}>{loading === "east_heat_2025" ? "Loading..." : "The June 2025 heat"}</button>
@@ -585,7 +592,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       </div>
       <div className="mb-1 text-xs text-muted" data-network-view={view.key} {...(v3 ? { "data-frame": unit, "data-t": isDayView ? ts.slice(0, 10) : ts, "data-playing": playing ? "1" : "0",
         "data-price-rings": String(priceRings), "data-frames": String(range[1] - range[0]), "data-restored": restored ? "1" : "0" } : {})}>
-        Showing: {view.title}.{failed ? <span className="text-accent"> {failed}</span> : null}{view.note ? <> {view.note}</> : null}
+        Showing: {view.title}.{failed ? <span className="text-accent"> {failed}</span> : null}{view.note ? <> {view.note}</> : null}{view.batteryNote && !reviewer ? <> {view.batteryNote}</> : null}
         {v3 && view.key === "live" && v3.complete ? (
           <span className="block" data-complete-hour={v3.complete.hour ?? "none"}>
             {v3.complete.hour ? <>The week opens on {v3.complete.hour.slice(0, 13).replace("T", " ")}:00 UTC, the newest hour that every one of the {v3.complete.reporting} reporting pairs holds.

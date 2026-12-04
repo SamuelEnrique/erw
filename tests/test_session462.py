@@ -103,7 +103,8 @@ class TheNotes(unittest.TestCase):
         self.assertIn("| Years counted: 20", part)
         self.assertIn("the ERW holds the same figure, `eia_retail_electricity_prices`, `retail_price:TX:IND`, 2026-07, 70.7", part)
         self.assertIn("Session 448's row D1", part)
-        self.assertIn('<span data-checked-against="8">Checked against: 8 published figures (EIA, Lazard, the Annual Technology Baseline).', src(*PAGE))
+        # chain 800, hostile read D2 (4 December 2026): the page counts the note's 8 rows itself and says how they compare
+        self.assertIn("Compared with {CROSS.length} published figures (EIA, Lazard, the Annual Technology Baseline): {crossWords(CROSS)}.", src(*PAGE))
 
 
 class NothingMoved(unittest.TestCase):

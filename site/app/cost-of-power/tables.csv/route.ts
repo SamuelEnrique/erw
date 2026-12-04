@@ -111,7 +111,7 @@ export async function GET(req: Request) {
       put(B, `way_${label}`, "usd_per_mwh", f2(w?.per), w ? M.facts.words[i] : fb.why[i]);
       if (w) { put(B, `way_${label}`, "usd_a_year", String(Math.round(w.cost * x.mw)), `for ${size}`); put(B, `way_${label}`, "mwh_a_year", String(Math.round(w.energy * x.mw))); }
       const bad = fb.bads[i];
-      if (bad) put(B, `way_${label}`, "bad_month_usd_per_mwh", f2(bad.per), `${bad.m}; one month in ten of the ${bad.of} held cost this or more`);
+      if (bad) put(B, `way_${label}`, "bad_month_usd_per_mwh", f2(bad.per), `${bad.m}; ${bad.n} of the ${bad.of} months held cost this or more`);   // chain 800, hostile read D15: counted
     });
     const AB = M.answersB?.ok ? M.answersB.data : null;
     if (AB) {

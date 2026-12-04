@@ -45,12 +45,24 @@ const req = (a, jar = {}) => ({
 });
 const asReviewer = (label = "reviewer-1") => ({ [rv.REVIEWER_COOKIE]: DIGESTS[label] });
 
-const LISTED = ["/start", "/grid", "/grid/caiso/alerts", "/cost-of-power", "/ask", "/ask/ercot", "/research", "/research/2026-w48", "/thesis",
-  "/about", "/data", "/data/methods/cost_of_power", "/data/methods/grid_network", "/terms", "/privacy"];
-const UNLISTED = ["/", "/board", "/cost-of-power/battery", "/cost-of-power/seller", "/storage", "/data/methods/battery_stack", "/data/methods/storage", "/map"];
+// chain 800, session 12210 (hostile read M1, M2, M7 and L1, Samuel's word of 4 December 2026): a Research week page, the
+// held grids' method notes and the notes holding a held price or the seller's method are no longer open to a reviewer;
+// a Research card and the Datacenters page's own method (cost_of_power) stay open
+const LISTED = ["/start", "/grid", "/grid/caiso/alerts", "/cost-of-power", "/ask", "/ask/ercot", "/research", "/research/card/negative_prices_west", "/thesis",
+  "/about", "/data", "/data/methods/cost_of_power", "/data/methods/grid_network", "/data/methods/eia860m_operating_generators",
+  "/data/methods/noaa_ncei_storm_events", "/terms", "/privacy"];
+const UNLISTED = ["/", "/board", "/cost-of-power/battery", "/cost-of-power/seller", "/storage", "/data/methods/battery_stack", "/data/methods/storage", "/map",
+  "/research/2026-w48", "/research/2026-W45", "/research/2026-W45/", "/research/2026-W45?x=1", "/research/2026-W45#chart",
+  "/data/methods/pjm_rpm_capacity_prices", "/data/methods/PJM_RPM_Capacity_Prices", "/data/methods/pjm_rpm_capacity_prices/",
+  "/data/methods/pjm_rpm_capacity_prices?a=b", "/data/methods/pjm_rpm_capacity_prices#rows", "/data/methods/%70jm_rpm_capacity_prices",
+  "/data/methods/nyiso_dam_zone_prices", "/data/methods/isone_rtm_zone_prices", "/data/methods/miso_as_prices", "/data/methods/miso_pause",
+  "/data/methods/reserve_quantities_nyiso_spp", "/data/methods/datacenter_pays_algorithm", "/data/methods/Datacenter_Pays_Algorithm/",
+  "/data/methods/events", "/data/methods/events?x=1", "/data/methods/EVENTS#a", "/data/methods/generator_earns_algorithm",
+  "/data/methods/generator_earns_algorithm/", "/data/methods/Generator_Earns_Algorithm?x=1"];
 const FORBIDDEN = ["/cost-of-power/battery", "/cost-of-power/seller", "/battery", "/battery/customer", "/storage", "/storage/buildout", "/shoulder",
   "/play", "/play/battery", "/play/ev", "/demos/battery", "/cost-of-power/battery/awards", "/research/card/battery_revenue", "/grid/pjm", "/grid/miso",
-  "/ask/../cost-of-power/battery", "/grid/%62attery"];
+  "/ask/../cost-of-power/battery", "/grid/%62attery",
+  "/data/methods/pjm_rpm_capacity_prices.rsc", "/research/2026-W45.rsc", "/data/methods/generator_earns_algorithm.rsc"];
 
 await test("no battery, storage or game page is on the list or reachable under it", () => {
   for (const e of rv.REVIEWER_PAGES) assert.equal(rv.NEVER.test(e.path), false, `${e.path} is on the list and matches NEVER`);

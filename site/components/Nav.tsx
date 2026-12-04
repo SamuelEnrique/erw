@@ -32,7 +32,11 @@ const REVIEWER_MENUS = MENUS.map((g) => {
 export function Nav() {
   const path = usePathname();
   const internal = useInternal();  // session 67: the release gate's internal view (lib/release.ts)
-  const reviewer = useReviewer() && !internal;  // session 12201: the reviewer link's view
+  // session 12201: the reviewer link's view. Session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December
+  // 2026): useReviewer() is true on the server and until /api/reviewer answers, so the menu in the HTML every browser
+  // receives is REVIEWER_MENUS, with no battery, storage, seller or game name; the visitor's MENUS are drawn once the
+  // answer is "not a reviewer", the internal view's at once
+  const reviewer = useReviewer() && !internal;
   const box = useRef<HTMLElement>(null);
   useEffect(() => {
     box.current?.querySelectorAll("details[open]").forEach((d) => d.removeAttribute("open"));

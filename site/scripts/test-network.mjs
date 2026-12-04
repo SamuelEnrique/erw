@@ -74,14 +74,15 @@ try {
   await shot("network-open");
   const buttons = await ev(`[...document.querySelectorAll('[role="group"][aria-label="Watch"] button')].map((b) => b.textContent.trim())`);
   // session 168: version 3 is the network page; its "Play the year" stands in the same group, after the four Watch buttons
-  check(buttons.join("|") === "Live now|California's evening|Texas during Uri|The June 2025 heat|Play the year", "four Watch buttons, real buttons, and version 3's Play the year", buttons.join(", "));
+  // chain 800, hostile read G8 (4 December 2026): "Live now" became "Latest week held"
+  check(buttons.join("|") === "Latest week held|California's evening|Texas during Uri|The June 2025 heat|Play the year", "four Watch buttons, real buttons, and version 3's Play the year", buttons.join(", "));
   check(await ev(`!!document.querySelector('button[role="switch"][aria-checked="false"]')`), "the Batteries switch is a real switch, off by default");
   const click = (label) => ev(`[...document.querySelectorAll('[role="group"][aria-label="Watch"] button')].find((b) => b.textContent.trim().startsWith(${JSON.stringify(label)})).click()`);
   const state = () => ev(`({ view: document.querySelector("[data-network-view]")?.getAttribute("data-network-view"), text: document.querySelector("[data-network-view]")?.textContent ?? "",
     hour: [...document.querySelectorAll("span.tabular-nums")].map((s) => s.textContent).find((t) => /UTC/.test(t)) ?? "", panel: document.querySelector("[data-panel]")?.getAttribute("data-panel") ?? null,
     panelText: document.querySelector("[data-panel]")?.textContent ?? "", playing: [...document.querySelectorAll("button")].some((b) => b.textContent.trim() === "Pause"),
     batteries: document.querySelector('button[role="switch"]')?.getAttribute("aria-checked") })`);
-  for (const [label, key, focus] of [["Texas during Uri", "uri_2021", "ERCO"], ["The June 2025 heat", "east_heat_2025", "PJM"], ["California's evening", "evening", "CISO"], ["Live now", "live", null]]) {
+  for (const [label, key, focus] of [["Texas during Uri", "uri_2021", "ERCO"], ["The June 2025 heat", "east_heat_2025", "PJM"], ["California's evening", "evening", "CISO"], ["Latest week held", "live", null]]) {
     await click(label);
     let s = await state();
     for (let i = 0; i < 40 && s.view !== key; i++) { await sleep(500); s = await state(); }
