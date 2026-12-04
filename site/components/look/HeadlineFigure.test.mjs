@@ -55,7 +55,8 @@ test("no box: no border, no fill, no rounded corner, no shadow", () => {
 
 test("a screen reader hears the figure whole; without secondaries or sentence nothing empty is drawn", () => {
   const html = render(h(HeadlineFigure, { value: "47.80", unit: "USD/MWh", label: "Market energy" }));
-  assert.match(html, /aria-label="Market energy: 47.80 USD\/MWh"/);
+  assert.match(html, /<p class="m-0"><span class="sr-only">Market energy: <\/span><span data-headline-value="1"[^>]*>47.80<\/span>/);
+  assert.ok(!/aria-label/.test(html), "no name on a paragraph");
   assert.ok(!html.includes("<dl") && !html.includes("data-headline-sentence"));
 });
 

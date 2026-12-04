@@ -39,7 +39,8 @@ file checks these as well as the part's own rules below.
    - Props: `value: string`, `unit: string`, `label: string` (for a screen reader), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key).
    - The figure in the serif, cardinal, 64 px (44 on a phone); its unit beside it in ink. At most two secondary
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
-     border, no fill.
+     border, no fill. A screen reader hears the label before the figure (screen-reader text, not an aria-label on
+     a paragraph).
 2. **YearBars** (`YearBars.tsx`, client, 11 tests)
    - Props: `id`, `bars: { year: string; value: number | null; months?: number; partial?: boolean }[]`, `unit`, `label`, `title?`, `highlight?` (a year), `note?` (60 characters at most), `source?`, `fmt?`, `breaks?` (default true), `partialWords?` (default "2026, to date").
    - Every bar ink; exactly one cardinal, the last full year with a figure unless `highlight` names another full one.
@@ -68,7 +69,8 @@ file checks these as well as the part's own rules below.
 6. **SentenceInputs** (`SentenceInputs.tsx`, 7 tests)
    - Props: `parts: (string | { kind: "select"; name; label; value; options } | { kind: "number"; name; label; value; min?; max?; step?; width? })[]`, `label`, `submit?` (null for none), `action?`, `onChange?` (selects), `onSubmit?`, `after?`, `children?` (Folds inside the same form).
    - The headline sentence in the serif, `max-w-[68ch]`; each underlined word a real select or number input with a
-     screen-reader label, underlined in cardinal, 44 px tall. A chosen word can redraw the page at once; a typed
+     screen-reader label, underlined in cardinal, 44 px tall; a select is as wide as the word chosen where the
+     browser sizes fields to their content (Chrome and Edge), elsewhere its native width. A chosen word can redraw the page at once; a typed
      figure goes only with Enter or the button. A plain GET form, so it works without script.
 7. **ViewTabs** (`ViewTabs.tsx`, 5 tests)
    - Props: `tabs: { key; label; href? }[]`, `current`, `label` (the nav's name), `onSelect?`.
