@@ -20,7 +20,10 @@ SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
 EM = chr(0x2014)
 CARDS = os.path.join(SITE, "data", "findings")
-ORDER = ['id="ask"', 'id="requests"', 'id="today"', 'id="week"', 'id="library"', 'id="archive"']
+# Session 12600 (chain 810, the owner's instruction of 4 December 2026): the page opens on today's finding and the days
+# before it (components/research/Daily.tsx), then the library; the request form, the requests, today's chart, the
+# week's chart and the archive keep the order they had, below, in the internal view (tests/test_session12600_research_daily.py).
+ORDER = ['id="library"', 'id="ask"', 'id="requests"', 'id="today"', 'id="week"', 'id="archive"']
 GRIDS = [("ercot", "ERCOT"), ("caiso", "CAISO"), ("pjm", "PJM"), ("miso", "MISO"), ("spp", "SPP"), ("nyiso", "NYISO"), ("isone", "ISO-NE")]
 TOPICS = [("fuel-prices", r"fuel_spot"), ("curtailment", r"curtailment"), ("batteries", r"storage|battery"), ("generation", r"fuel_supply"),
           ("queue", r"queue|interconnection_durations"), ("demand", r"load|demand"), ("interchange", r"interchange"), ("events", r"^event_"), ("generators", r"eia860m"),
