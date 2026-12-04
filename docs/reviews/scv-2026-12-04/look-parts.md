@@ -312,8 +312,9 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
   (`test_session237`, `test_session299`, `test_session502`, two in `test_session8602`, and `test_session1898` on the
   net export card's unit). **The Grid patch now carries those six updates** (its last five files): with them the six
   pass on the patched page and fail on today's, and the module failures left are the ones this laptop gives without
-  the patch. The browser scripts `check-ask-panel.mjs` and `check-grid-regions.mjs` still read `nav[data-segments]`
-  and are not updated: they need a browser to check, which this laptop may not run.
+  the patch. Of the two browser scripts that read `nav[data-segments]`, the patch updates `check-ask-panel.mjs`
+  (one selector: the Grid's tabs as ViewTabs, `nav[data-look="view-tabs"][aria-label="Grid"]`), not run here;
+  `check-grid-regions.mjs` clicks region buttons that become a Select, so it is a desktop window's to rewrite and run.
 - Not checked for any of the five: a screen, `check-values.mjs` on a served build, the suite.
 
 ## Window 3's hostile read: what the patches fix

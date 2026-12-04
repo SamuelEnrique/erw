@@ -261,3 +261,16 @@ index 55ca0f161..3afa9eb0d 100644
          self.assertIn('data-region-picker="absent"', self.views)
          self.assertIn('words="not built yet"', self.views)
          self.assertIn("site/data/regions/index.json", self.views)
+diff --git a/site/scripts/check-ask-panel.mjs b/site/scripts/check-ask-panel.mjs
+index 627d19fb4..3014fcab2 100644
+--- a/site/scripts/check-ask-panel.mjs
++++ b/site/scripts/check-ask-panel.mjs
+@@ -35,7 +35,7 @@ const code = await withBrowser(async ({ go, evaluate, wait, unlock, errors }) =>
+   // session 299: the panel sits beside every tab (the aside data-ask-side, under the tabs); no tab is named Ask
+   check(await evaluate(`(() => { const p = document.querySelector('[data-ask-panel]'); const tabs = document.querySelector('nav[data-tabs]'); const side = document.querySelector('[data-ask-side="ercot"]');
+     const pos = (el) => el.getBoundingClientRect().top + window.scrollY;
+-    return !!tabs && !!side && side.contains(p) && pos(tabs) < pos(p) && document.querySelector('nav[data-segments] a[aria-current="page"]')?.innerText.trim() === 'ERCOT'; })()`), "it is the Ask panel of the Grid tool: under the tabs, beside them, with ERCOT in view");
++    return !!tabs && !!side && side.contains(p) && pos(tabs) < pos(p) && document.querySelector('nav[data-look="view-tabs"][aria-label="Grid"] a[aria-current="page"]')?.innerText.trim() === 'ERCOT'; })()`), "it is the Ask panel of the Grid tool: under the tabs, beside them, with ERCOT in view");
+   await evaluate(`(() => { window.__asked = []; window.__replies = ${JSON.stringify(replies)}; const real = window.fetch;
+     window.fetch = async (u, o) => String(u).includes('/api/ask') ? (window.__asked.push(JSON.parse(o.body)), new Response(JSON.stringify(window.__replies[window.__asked.length - 1]) + "\\n", { status: 200, headers: { 'Content-Type': 'application/x-ndjson' } })) : real(u, o); return true; })()`);
+   const askIt = async (text, turn) => {
