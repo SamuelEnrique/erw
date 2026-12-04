@@ -41,6 +41,19 @@ class ThePage(unittest.TestCase):
     def setUp(self):
         self.page = src("site", "app", "research", "page.tsx")
 
+    def test_the_library_card_keeps_the_brand_for_a_reviewer(self):
+        """Session 12602 (part C on Research): "Use in Roundup" is drawn in the internal view only (a reviewer met a
+        refusal), and the card's text is never under 12 px nor its callout figures off the scale (docs/brand.md)."""
+        btn = src("site", "components", "analysis", "RoundupButton.tsx")
+        self.assertIn("const internal = useInternal();", btn)
+        self.assertIn("  if (!internal) return null;\n  return (", btn)
+        for name in ("FindingCard.tsx", "MultiChart.tsx", "FormChart.tsx", "FormPicker.tsx", "RoundupButton.tsx"):
+            s = src("site", "components", "analysis", name)
+            self.assertNotIn("text-[11px]", s, name)
+            self.assertNotIn("text-[10px]", s, name)
+            self.assertNotIn("uppercase tracking-wide", s, name)
+            self.assertNotIn('<strong className="text-lg"', s, name)
+
     def test_no_link_leads_to_the_days_before_it_when_there_are_none(self):
         """Session 12602: with no finding approved a reviewer's page has no "days before it" section, so its link in the
         page index is drawn only when an approved finding of an earlier day exists."""
