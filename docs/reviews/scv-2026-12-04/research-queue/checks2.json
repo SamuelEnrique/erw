@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T20:18:26Z",
+ "built": "2026-12-04T20:19:10Z",
  "tests": {
   "omaha_utility_sales_by_class": {
    "years": 9,
@@ -24,6 +24,14 @@
    "p": 0.01069,
    "how": "200,000 draws",
    "floor": null
+  },
+  "greece_coal_share_by_month": {
+   "years": 9,
+   "changes": 8,
+   "up": 1,
+   "p": 0.02344,
+   "how": "exact",
+   "floor": 0.007812
   }
  },
  "drafts_then_and_today": [
@@ -96,6 +104,20 @@
    "draft_gave": 14.427176,
    "today": 14.440479,
    "moved": true
+  },
+  {
+   "draft": "eu-share-coal-eu-el",
+   "year": 2017,
+   "draft_gave": 31.831455,
+   "today": 31.831455,
+   "moved": false
+  },
+  {
+   "draft": "eu-share-coal-eu-el",
+   "year": 2025,
+   "draft_gave": 5.292061,
+   "today": 5.292061,
+   "moved": false
   }
  ],
  "checks": [
@@ -2538,6 +2560,942 @@
    "b": 2.759186,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2017",
+   "a": 31.831455,
+   "b": 31.831455,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2017",
+   "a": 30.435941,
+   "b": 30.435941,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2017",
+   "a": 37.277835,
+   "b": 37.277835,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2017",
+   "a": 36.380322,
+   "b": 36.380322,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2017",
+   "a": 34.975617,
+   "b": 34.975617,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2017",
+   "a": 29.60726,
+   "b": 29.60726,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2017",
+   "a": 29.222952,
+   "b": 29.222952,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2017",
+   "a": 29.080669,
+   "b": 29.080669,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2017",
+   "a": 26.045055,
+   "b": 26.045055,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2017",
+   "a": 30.259145,
+   "b": 30.259145,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2017",
+   "a": 36.077831,
+   "b": 36.077831,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2017",
+   "a": 35.838581,
+   "b": 35.838581,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2017",
+   "a": 30.202006,
+   "b": 30.202006,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2018",
+   "a": 30.411062,
+   "b": 30.411062,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2018",
+   "a": 35.555633,
+   "b": 35.555633,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2018",
+   "a": 33.113197,
+   "b": 33.113197,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2018",
+   "a": 21.632275,
+   "b": 21.632275,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2018",
+   "a": 18.965865,
+   "b": 18.965865,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2018",
+   "a": 29.130277,
+   "b": 29.130277,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2018",
+   "a": 32.479892,
+   "b": 32.479892,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2018",
+   "a": 33.052221,
+   "b": 33.052221,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2018",
+   "a": 40.330989,
+   "b": 40.330989,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2018",
+   "a": 26.650877,
+   "b": 26.650877,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2018",
+   "a": 24.356858,
+   "b": 24.356858,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2018",
+   "a": 30.781557,
+   "b": 30.781557,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2018",
+   "a": 33.664317,
+   "b": 33.664317,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2019",
+   "a": 21.798107,
+   "b": 21.798107,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2019",
+   "a": 26.172148,
+   "b": 26.172148,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2019",
+   "a": 22.614818,
+   "b": 22.614818,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2019",
+   "a": 27.752484,
+   "b": 27.752484,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2019",
+   "a": 27.112271,
+   "b": 27.112271,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2019",
+   "a": 22.37943,
+   "b": 22.37943,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2019",
+   "a": 20.527177,
+   "b": 20.527177,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2019",
+   "a": 17.232262,
+   "b": 17.232262,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2019",
+   "a": 16.689562,
+   "b": 16.689562,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2019",
+   "a": 15.353592,
+   "b": 15.353592,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2019",
+   "a": 18.430673,
+   "b": 18.430673,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2019",
+   "a": 23.038449,
+   "b": 23.038449,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2019",
+   "a": 26.549124,
+   "b": 26.549124,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2020",
+   "a": 12.482647,
+   "b": 12.482647,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2020",
+   "a": 22.914637,
+   "b": 22.914637,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2020",
+   "a": 20.755501,
+   "b": 20.755501,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2020",
+   "a": 13.466896,
+   "b": 13.466896,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2020",
+   "a": 10.651074,
+   "b": 10.651074,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2020",
+   "a": 6.757954,
+   "b": 6.757954,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2020",
+   "a": 6.160196,
+   "b": 6.160196,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2020",
+   "a": 6.500707,
+   "b": 6.500707,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2020",
+   "a": 7.851029,
+   "b": 7.851029,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2020",
+   "a": 7.471003,
+   "b": 7.471003,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2020",
+   "a": 9.900582,
+   "b": 9.900582,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2020",
+   "a": 15.809449,
+   "b": 15.809449,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2020",
+   "a": 18.770812,
+   "b": 18.770812,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2021",
+   "a": 10.117542,
+   "b": 10.117542,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2021",
+   "a": 11.789456,
+   "b": 11.789456,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2021",
+   "a": 13.238932,
+   "b": 13.238932,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2021",
+   "a": 16.107468,
+   "b": 16.107468,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2021",
+   "a": 10.635031,
+   "b": 10.635031,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2021",
+   "a": 10.110439,
+   "b": 10.110439,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2021",
+   "a": 6.327779,
+   "b": 6.327779,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2021",
+   "a": 8.485838,
+   "b": 8.485838,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2021",
+   "a": 11.711663,
+   "b": 11.711663,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2021",
+   "a": 8.106646,
+   "b": 8.106646,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2021",
+   "a": 8.154272,
+   "b": 8.154272,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2021",
+   "a": 7.676989,
+   "b": 7.676989,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2021",
+   "a": 9.359952,
+   "b": 9.359952,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2022",
+   "a": 11.303309,
+   "b": 11.303309,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2022",
+   "a": 11.448304,
+   "b": 11.448304,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2022",
+   "a": 11.349482,
+   "b": 11.349482,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2022",
+   "a": 13.702853,
+   "b": 13.702853,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2022",
+   "a": 5.850117,
+   "b": 5.850117,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2022",
+   "a": 6.559345,
+   "b": 6.559345,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2022",
+   "a": 10.658997,
+   "b": 10.658997,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2022",
+   "a": 12.716482,
+   "b": 12.716482,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2022",
+   "a": 14.90957,
+   "b": 14.90957,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2022",
+   "a": 10.600322,
+   "b": 10.600322,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2022",
+   "a": 8.244195,
+   "b": 8.244195,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2022",
+   "a": 9.039874,
+   "b": 9.039874,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2022",
+   "a": 15.382661,
+   "b": 15.382661,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2023",
+   "a": 9.697042,
+   "b": 9.697042,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2023",
+   "a": 12.227503,
+   "b": 12.227503,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2023",
+   "a": 16.877448,
+   "b": 16.877448,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2023",
+   "a": 12.132326,
+   "b": 12.132326,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2023",
+   "a": 8.306664,
+   "b": 8.306664,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2023",
+   "a": 6.191091,
+   "b": 6.191091,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2023",
+   "a": 5.817735,
+   "b": 5.817735,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2023",
+   "a": 11.584743,
+   "b": 11.584743,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2023",
+   "a": 7.510523,
+   "b": 7.510523,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2023",
+   "a": 4.409486,
+   "b": 4.409486,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2023",
+   "a": 9.095819,
+   "b": 9.095819,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2023",
+   "a": 10.59699,
+   "b": 10.59699,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2023",
+   "a": 12.275541,
+   "b": 12.275541,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2024",
+   "a": 6.249654,
+   "b": 6.249654,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2024",
+   "a": 8.721613,
+   "b": 8.721613,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2024",
+   "a": 10.098396,
+   "b": 10.098396,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2024",
+   "a": 7.655628,
+   "b": 7.655628,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2024",
+   "a": 5.558602,
+   "b": 5.558602,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2024",
+   "a": 1.309659,
+   "b": 1.309659,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2024",
+   "a": 3.967517,
+   "b": 3.967517,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2024",
+   "a": 6.630599,
+   "b": 6.630599,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2024",
+   "a": 5.590566,
+   "b": 5.590566,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2024",
+   "a": 4.148427,
+   "b": 4.148427,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2024",
+   "a": 1.73595,
+   "b": 1.73595,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2024",
+   "a": 9.075335,
+   "b": 9.075335,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2024",
+   "a": 9.576061,
+   "b": 9.576061,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "2025",
+   "a": 5.292061,
+   "b": 5.292061,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by year and month, the months summed"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jan 2025",
+   "a": 10.870828,
+   "b": 10.870828,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Feb 2025",
+   "a": 9.49491,
+   "b": 9.49491,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Mar 2025",
+   "a": 4.612839,
+   "b": 4.612839,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Apr 2025",
+   "a": 4.641899,
+   "b": 4.641899,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "May 2025",
+   "a": 2.169435,
+   "b": 2.169435,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jun 2025",
+   "a": 1.44398,
+   "b": 1.44398,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Jul 2025",
+   "a": 5.805293,
+   "b": 5.805293,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Aug 2025",
+   "a": 1.572725,
+   "b": 1.572725,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Sep 2025",
+   "a": 2.525163,
+   "b": 2.525163,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Oct 2025",
+   "a": 5.086836,
+   "b": 5.086836,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Nov 2025",
+   "a": 5.194545,
+   "b": 5.194545,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "greece_coal_share_by_month",
+   "figure": "Dec 2025",
+   "a": 8.42584,
+   "b": 8.42584,
+   "how_a": "this file: the month's two rows read alone",
+   "how_b": "this file: a pivot by year and month"
   }
  ]
 }
