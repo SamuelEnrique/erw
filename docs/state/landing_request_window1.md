@@ -10,3 +10,29 @@ marks the row with the commit.
 
 | # | Page | The exact words | What is wrong | The fix | State |
 |---:|---|---|---|---|---|
+| D-A3 | `cost_of_power_monthly` (read by `/cost-of-power` and Ask's starter 6) | November "691 of 721 hours" for every grid | `cost_of_power.py` line 139 inner-joins EIA demand, whose extract ends 30 Nov 00:00 UTC: every November is partial (SP15 664 h); `iso_rtm_hub_prices` holds the whole month (HB_HUBAVG 32.20 against 32.51) | `rt_simple_mean` from every price hour (demand only for the weighted figure), or refresh the demand extract before Sunday | to mend |
+| D-A4 | `carbon_intensity_hourly` (Ask's starter 7, the Grid's clean view) | SPP 1 and 2 November: 0 hours | EIA's SWPP workbook has CO2 generated for all 48 hours; the connector drops a day missing CO2 consumed in some hours | Judge each CO2 measure's day on its own; rebuild 1 and 2 Nov | to mend |
+| S1 | `/start` | "Tables 114", rows 20,487,683, publishers 191 | `/about` shows 107, 20,462,739, 207 | One shared `counts()` with window 2's `/about` | to mend |
+| S3 | the catalogue (`/about`, `/start` counts) | `deal_counterparties` public | Its own CSV header: "License: as energy_deals (license needed since 2026-10-21)" | Hold it (a license matter: Samuel's yes first) | for Samuel |
+| S4 | `/start` | "Publishers 191" | Counts "ERW" and three ERW catch-alls; whole registry, not the counted tables | Deduped outside publishers of the counted tables | to mend |
+| S5 | `/start`, hover | "Public tables in the warehouse" | Live catalogue's 114, not the warehouse's 601 | "Tables on the site's live catalogue" | to mend |
+| S11 | `/start`, Research door | "Open the newest finding." | Nothing on `/research` has that name | "Open This week's chart" (or the name after row 19 lands) | to mend |
+| S12 | `/start`, Datacenters door | "sort by a column" | Sort acts only after Show | "choose Sort by and press Show" | to mend |
+| S15 | `/start`, hover | "prices refresh every 15 minutes" | That table is not in the count; price tables last ran 15:22 | "the latest time a table on the site was loaded" | to mend |
+| S16 | `/start`, About door | "Open Data and methods." | The link reads "Every table and source" | "Open Every table and source" | to mend |
+| R1-menu | every reviewer page (the site menu) | "Batteries", "Storage", "Home battery game" | The static HTML a reviewer is sent carries them as "in review" items; `Nav.tsx` swaps in the reviewer's menu only once scripts run (view-source shows them) | Build the reviewer's menu on the server from the cookie (`proxy.ts`, `reviewer.ts`) | to mend |
+| G1 | `/grid` ERCOT, CAISO, SPP, Mix tab | section "Batteries"; "Battery units in SPP's footprint"; CAISO "Batteries at the evening peak" | A battery section and column a reviewer sees (`YourGrid.tsx` 434, `Reliability.tsx` 41, 122) | Hide when `useReviewer`, as `Network.tsx` does | to mend |
+| G2 | `/grid` CAISO and ERCOT, About blocks | "This evening ramp is why California has built so many batteries ..."; "adding large amounts of solar and batteries" | Battery prose (`docs/grids/caiso.md` 17, `ercot.md` 17) | Cut the clauses for a reviewer | to mend |
+| G3 | `/grid` CAISO, Ask examples | "What was a 4-hour battery's capture rate at CAISO's SP15 hub in March 2025?" | Battery question and figure on every CAISO tab | Replace the example | to mend |
+| G4 | `/grid`, license line | "caiso_battery_storage public; ... storage_daily_cycle public" | Battery table names on every view | Fold to the foot; only tables drawn | to mend |
+| G5 | `/grid?view=network`, story notes | "Batteries reported for this period" | Not hidden for a reviewer (`Network.tsx` 407, 443) | Hide when `useReviewer` | to mend |
+| G6 | `/grid` CAISO Clean, cite | "EIA's hourly CO2 estimates over EIA's net generation and demand" | That gives 202.42; page shows 192.01 (over CAISO's own supply) | Cite the real denominator | to mend |
+| G7 | `/grid` Lower 48 | "the latest EIA has published" | 20 hours old; newer mix hour held | "the newest hour the daily table holds" | to mend |
+| G8 | `/grid?view=network` | "Live now"; "The live week." | 38 hours old | "Latest week held (about 1.5 days behind)" | to mend |
+| G9 | `/grid` Lower 48 | "the same hour a week earlier" | That hour is Thanksgiving Day | Name it, or two weeks earlier | to mend |
+| G10 | `/grid?view=network` | "The 70 balancing authorities that report to EIA-930" | 62 report; 8 are neighbours abroad | Say so | to mend |
+| G11 | every grid | "Decisions on this page (... session 299)"; "(ruling 4b)" | Internal notes shown to all | Hide for a reviewer | to mend |
+| G12 | `/grid` SPP, Mix | "The mix in that hour" | Four hours, 65 apart | Name the hour; read `eia930_generation_latest` | to mend |
+| G13 | every grid | "the curtailment tracker on this site shows it" | Dead references as plain text for a reviewer | Cut or repoint | to mend |
+| G14 | `/grid` Lower 48 | "502,978 MW generated" | Rows add to 505,022 | Reconcile or say why | to mend |
+| G15 | `/grid?view=clean` | "now and since 2018" | "now" is 68 hours old | "in the latest hour EIA has estimated" | to mend |

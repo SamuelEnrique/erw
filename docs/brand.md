@@ -134,9 +134,21 @@ Every assumption a reader may change:
 
 ## 8. The mark
 
-The E in the cardinal square is kept (`docs/brand/README.md`, session 25: a white stem and three bars of 14, 11 and 17 units, an E that is also a small bar chart). The files in use are untouched: `docs/brand/erw-mark.svg`, `docs/brand/erw-wordmark.svg`, `site/app/icon.svg`, `site/components/Wordmark.tsx`.
+**4 December 2026 (chain 810, session 12601), by the owner's ruling of 30 November 2026: the mark is the three bars from the character's chest, with no circle and no square around it, in the proportions he approved on the poster and the pitch deck. The E in the cardinal square is retired.**
 
-**Proposed, for review, in `site/public/brand/`** (served at `/brand/erw-mark-proposed.svg` and `/brand/erw-wordmark-proposed.svg`; linked from no page):
+- **The bars.** In a 100 by 100 box: three bars, left edges at x = 10, tops at y = 13, 41.5 and 70, each 17 high, widths 80, 56 and 80 (the top and the bottom equal, the middle 70 percent of them), corner radius 2.72.
+- **Colors.** Cardinal `#8C1515` on white or fog; white on cardinal; ink `#2E2D29` for one-color use.
+- **The lockup.** The bars, a gap of one quarter of their width (20 of the box's units), then "ERW" in Source Serif 4 at weight 600, in ink. On a cardinal ground the bars and the word are white. The word's capitals are as tall as the three bars together (74 units) and stand on the lowest bar's lower edge; the letters are drawn as outlines from the font file the site bundles, with the font's own kerning, so no file needs the font installed.
+- **The favicon.** White bars on a cardinal tile whose corner radius is the old icon's (3 of 32, so 9.375 of 100). This tile is the one place the mark has a ground of its own shape.
+- **The files** (`docs/brand/` and, served, `site/public/brand/`): `erw-mark-bars.svg`, `erw-mark-bars-ink.svg`, `erw-mark-bars-on-cardinal.svg`, `erw-lockup.svg`, `erw-lockup-on-cardinal.svg`, `erw-favicon.svg`. Every one is written from the numbers above by `docs/brand/mark-2026-12-04/build_mark.py`; none is drawn by hand. In use: `site/components/Wordmark.tsx` (the lockup, in the header), `site/app/icon.svg` (the favicon), `motion/src/Frame.tsx` (the bars).
+- **Where the old E is still drawn** (the emails, the weekly charts, the character's chest and others), each with its file, for a later landing: `docs/brand/mark-2026-12-04.md`, with the sheet of the new mark.
+- **Section 3's "the one radius is the mark's"** now means the bars' 2.72 and the favicon tile's 9.375.
+
+What stood here until 4 December 2026, kept as the record of the retired mark:
+
+The E in the cardinal square is kept (`docs/brand/README.md`, session 25: a white stem and three bars of 14, 11 and 17 units, an E that is also a small bar chart). The files in use are untouched: `docs/brand/erw-mark.svg`, `docs/brand/erw-wordmark.svg`, `site/app/icon.svg`, `site/components/Wordmark.tsx`. (Since 4 December 2026 the last two draw the three bars; the first two are kept, retired.)
+
+**Proposed, for review, in `site/public/brand/`** (session 203's redrawn E; retired with the E on 4 December 2026, the two files kept) (served at `/brand/erw-mark-proposed.svg` and `/brand/erw-wordmark-proposed.svg`; linked from no page):
 
 - The same square, stem and three bars, redrawn on one grid: every stroke 4 units of a 40-unit square, the three gaps equal, the bars' lengths in the same order (middle shortest, bottom longest) at 18, 14 and 22 units, the corner radius 2.
 - The wordmark sets "ERW" in Source Serif 4 at weight 600 beside it, in ink, so that cardinal stays the square's.
