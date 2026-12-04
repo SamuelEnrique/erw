@@ -75,6 +75,12 @@ file checks these as well as the part's own rules below.
      weight 400, both outranking a class, so "Market energy, a flat load, last twelve months" wrapped to three lines
      and was not bold. The first column's widths now carry Tailwind's `!` (12 characters on a phone, 24 wider), and it
      no longer takes `font-sans`. Two test lines hold both.
+   - The same search of `app/tokens.css` for rules that outrank a part's class found two more, fixed at 13:22 PST:
+     "not held" in a figure column was mono (`.brand-a tbody td.text-right span`), now `font-sans!`; and ViewTabs
+     drawn as buttons (tabs without an address) would take the unpressed button's grey edge, ink and fog hover
+     (`.brand-a button[type="button"]:not([aria-pressed="true"])`), now held off with `!`. No patch here uses button
+     tabs. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
+     line between touching bars, the serif's weight, the 68-character measure.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
    - A native `details`, closed by default. Its summary reads "Price years: the last twelve months", with a plus or

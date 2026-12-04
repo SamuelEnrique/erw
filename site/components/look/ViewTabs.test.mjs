@@ -44,6 +44,10 @@ test("tabs without an address are buttons that say which is pressed", () => {
   const html = draw({ tabs: [{ key: "now", label: "Now" }, { key: "mix", label: "Mix" }], current: "mix" });
   const b = tags(html, "button");
   assert.deepEqual(b.map((a) => attr(a, "aria-pressed")), ["false", "true"]);
+  // the brand's rule for an unpressed button (a grey edge, ink, a fog hover) outranks a class: the tab not shown wins with !
+  assert.match(attr(b[0], "class"), /(^|\s)border-transparent!(\s|$)/);
+  assert.match(attr(b[0], "class"), /(^|\s)text-muted!(\s|$)/);
+  assert.ok(!/!/.test(attr(b[1], "class")), "the tab shown needs no mark: the rule passes it by");
 });
 
 test("a held grid is not drawn for a reviewer; a visitor's first HTML draws every tab", () => {

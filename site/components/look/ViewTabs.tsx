@@ -35,6 +35,10 @@ export function visibleTabs(tabs: ViewTab[], hides: string[] | undefined, review
 const BASE = "inline-flex min-h-[44px] items-center border-b-2 px-0 text-sm no-underline";
 const ON = "border-accent text-ink font-medium";
 const OFF = "border-transparent text-muted hover:text-ink";
+// session 12821: the brand's rule for a button that is not pressed (`.brand-a button[type="button"]:not([aria-pressed="true"])`,
+// app/tokens.css) sets an ink color, a grey edge and a fog hover, and outranks a class: a tab drawn as a button would
+// carry a grey underline. Its own look wins with Tailwind's important mark.
+const OFF_BUTTON = "border-transparent! text-muted! hover:text-ink! hover:bg-transparent!";
 
 export function ViewTabs({ tabs, current, label, onSelect, reviewerHides }: ViewTabsProps) {
   const internal = useInternal();
@@ -50,7 +54,7 @@ export function ViewTabs({ tabs, current, label, onSelect, reviewerHides }: View
             <li key={t.key}>
               {t.href !== undefined
                 ? <SiteLink href={t.href} aria-current={on ? "page" : undefined} data-view={t.key} className={cls}>{t.label}</SiteLink>
-                : <button type="button" aria-pressed={on} data-view={t.key} className={`${cls} cursor-pointer bg-transparent`} onClick={onSelect ? () => onSelect(t.key) : undefined}>{t.label}</button>}
+                : <button type="button" aria-pressed={on} data-view={t.key} className={`${cls} cursor-pointer bg-transparent ${on ? "" : OFF_BUTTON}`} onClick={onSelect ? () => onSelect(t.key) : undefined}>{t.label}</button>}
             </li>
           );
         })}

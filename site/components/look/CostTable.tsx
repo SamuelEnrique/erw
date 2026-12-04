@@ -40,7 +40,7 @@ export const ROW_HEIGHT = 34;
 const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 function cell(v: ReactNode | number | null | undefined, col: CostColumn, fmt: (v: number, c: string) => string) {
-  if (v === null || v === undefined) return <span className="font-sans text-muted">not held</span>;
+  if (v === null || v === undefined) return <span className="font-sans! text-muted">not held</span>;  // session 12821: words, though `.brand-a tbody td.text-right span` sets a figure cell's spans in mono
   if (typeof v === "number") return fmt(v, col.key);
   return v;
 }

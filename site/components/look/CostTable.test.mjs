@@ -104,7 +104,7 @@ test("a row of words spans the figure columns, left in sans", () => {
 
 test("a cell not held says so in grey, never a dash; the highlighted row on fog", () => {
   const html = draw();
-  assert.match(html, /<span class="font-sans text-muted">not held<\/span>/);
+  assert.match(html, /<span class="font-sans! text-muted">not held<\/span>/);
   assert.match(html, /<tr data-row="body" class="h-\[34px\] border-b border-rule bg-paper"/);
   noMachineLook(html, "CostTable");
   noDashes(html, "markup");
