@@ -74,7 +74,8 @@ file checks these as well as the part's own rules below.
    - Props: `parts: (string | { kind: "select"; name; label; value; options } | { kind: "number"; name; label; value; min?; max?; step?; width? })[]`, `label`, `submit?` (null for none), `action?`, `onChange?` (selects), `onSubmit?`, `after?`, `children?` (Folds inside the same form).
    - The headline sentence in the serif, `max-w-[68ch]`; each underlined word a real select or number input with a
      screen-reader label, underlined in cardinal, 44 px tall; a select is as wide as the word chosen where the
-     browser sizes fields to their content (Chrome and Edge), elsewhere its native width. A chosen word can redraw the page at once; a typed
+     browser sizes fields to their content (Chrome and Edge), elsewhere its native width. Never wider than the line: a long
+     name ("Lower Colorado River Authority load zone") is cut short on a phone, not pushed past the screen's edge. A chosen word can redraw the page at once; a typed
      figure goes only with Enter or the button. A plain GET form, so it works without script.
 7. **ViewTabs** (`ViewTabs.tsx`, client, 6 tests)
    - Props: `tabs: { key; label; href? }[]`, `current`, `label` (the nav's name), `onSelect?`, `reviewerHides?` (keys
