@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T20:19:10Z",
+ "built": "2026-12-04T20:19:55Z",
  "tests": {
   "omaha_utility_sales_by_class": {
    "years": 9,
@@ -3496,6 +3496,718 @@
    "b": 8.42584,
    "how_a": "this file: the month's two rows read alone",
    "how_b": "this file: a pivot by year and month"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-23",
+   "a": 44600.708333,
+   "b": 44600.708333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-24",
+   "a": 43820.875,
+   "b": 43820.875,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-25",
+   "a": 41643.666667,
+   "b": 41643.666667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-26",
+   "a": 37931.208333,
+   "b": 37931.208333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-27",
+   "a": 36523.875,
+   "b": 36523.875,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-28",
+   "a": 38522.083333,
+   "b": 38522.083333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-29",
+   "a": 43287.333333,
+   "b": 43287.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-30",
+   "a": 43768.333333,
+   "b": 43768.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-01-31",
+   "a": 40613.25,
+   "b": 40613.25,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-02-01",
+   "a": 36067.583333,
+   "b": 36067.583333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2019-02-02",
+   "a": 34013.625,
+   "b": 34013.625,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-23",
+   "a": 39082.041667,
+   "b": 39082.041667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-24",
+   "a": 39721.541667,
+   "b": 39721.541667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-25",
+   "a": 38055.791667,
+   "b": 38055.791667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-26",
+   "a": 34761.125,
+   "b": 34761.125,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-27",
+   "a": 37497.125,
+   "b": 37497.125,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-28",
+   "a": 38399.333333,
+   "b": 38399.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-29",
+   "a": 41846.541667,
+   "b": 41846.541667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-30",
+   "a": 42732.583333,
+   "b": 42732.583333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-01-31",
+   "a": 40246.5,
+   "b": 40246.5,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-02-01",
+   "a": 38490.208333,
+   "b": 38490.208333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2020-02-02",
+   "a": 35933.416667,
+   "b": 35933.416667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-23",
+   "a": 37360.208333,
+   "b": 37360.208333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-24",
+   "a": 36728.708333,
+   "b": 36728.708333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-25",
+   "a": 37999.333333,
+   "b": 37999.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-26",
+   "a": 39053.0,
+   "b": 39053.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-27",
+   "a": 40125.916667,
+   "b": 40125.916667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-28",
+   "a": 43812.583333,
+   "b": 43812.583333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-29",
+   "a": 41486.25,
+   "b": 41486.25,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-30",
+   "a": 36579.291667,
+   "b": 36579.291667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-01-31",
+   "a": 36862.833333,
+   "b": 36862.833333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-02-01",
+   "a": 40768.0,
+   "b": 40768.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2021-02-02",
+   "a": 40438.25,
+   "b": 40438.25,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-23",
+   "a": 44278.416667,
+   "b": 44278.416667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-24",
+   "a": 44031.458333,
+   "b": 44031.458333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-25",
+   "a": 43734.416667,
+   "b": 43734.416667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-26",
+   "a": 46623.208333,
+   "b": 46623.208333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-27",
+   "a": 44592.208333,
+   "b": 44592.208333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-28",
+   "a": 45494.875,
+   "b": 45494.875,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-29",
+   "a": 44329.75,
+   "b": 44329.75,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-30",
+   "a": 40969.791667,
+   "b": 40969.791667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-01-31",
+   "a": 40341.0,
+   "b": 40341.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-02-01",
+   "a": 39264.333333,
+   "b": 39264.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2022-02-02",
+   "a": 43673.708333,
+   "b": 43673.708333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-23",
+   "a": 46411.5,
+   "b": 46411.5,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-24",
+   "a": 46892.166667,
+   "b": 46892.166667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-25",
+   "a": 48865.75,
+   "b": 48865.75,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-26",
+   "a": 48166.125,
+   "b": 48166.125,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-27",
+   "a": 47597.375,
+   "b": 47597.375,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-28",
+   "a": 41926.291667,
+   "b": 41926.291667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-29",
+   "a": 42431.791667,
+   "b": 42431.791667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-30",
+   "a": 55718.333333,
+   "b": 55718.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-01-31",
+   "a": 61566.333333,
+   "b": 61566.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-02-01",
+   "a": 60344.791667,
+   "b": 60344.791667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2023-02-02",
+   "a": 56884.875,
+   "b": 56884.875,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-23",
+   "a": 48127.416667,
+   "b": 48127.416667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-24",
+   "a": 46402.583333,
+   "b": 46402.583333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-25",
+   "a": 45003.666667,
+   "b": 45003.666667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-26",
+   "a": 45575.041667,
+   "b": 45575.041667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-27",
+   "a": 45062.0,
+   "b": 45062.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-28",
+   "a": 46154.75,
+   "b": 46154.75,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-29",
+   "a": 45826.083333,
+   "b": 45826.083333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-30",
+   "a": 44029.125,
+   "b": 44029.125,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-01-31",
+   "a": 43383.541667,
+   "b": 43383.541667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-02-01",
+   "a": 42652.375,
+   "b": 42652.375,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2024-02-02",
+   "a": 42359.416667,
+   "b": 42359.416667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-23",
+   "a": 58444.375,
+   "b": 58444.375,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-24",
+   "a": 57362.208333,
+   "b": 57362.208333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-25",
+   "a": 53034.0,
+   "b": 53034.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-26",
+   "a": 48231.458333,
+   "b": 48231.458333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-27",
+   "a": 52078.958333,
+   "b": 52078.958333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-28",
+   "a": 49996.708333,
+   "b": 49996.708333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-29",
+   "a": 47570.333333,
+   "b": 47570.333333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-30",
+   "a": 45868.625,
+   "b": 45868.625,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-01-31",
+   "a": 46478.291667,
+   "b": 46478.291667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-02-01",
+   "a": 45920.0,
+   "b": 45920.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2025-02-02",
+   "a": 44486.625,
+   "b": 44486.625,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-23",
+   "a": 51988.166667,
+   "b": 51988.166667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-24",
+   "a": 61997.25,
+   "b": 61997.25,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-25",
+   "a": 70603.416667,
+   "b": 70603.416667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-26",
+   "a": 68468.125,
+   "b": 68468.125,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-27",
+   "a": 64074.0,
+   "b": 64074.0,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-28",
+   "a": 58560.083333,
+   "b": 58560.083333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-29",
+   "a": 55978.583333,
+   "b": 55978.583333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-30",
+   "a": 57630.958333,
+   "b": 57630.958333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-01-31",
+   "a": 62797.458333,
+   "b": 62797.458333,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-02-01",
+   "a": 60693.791667,
+   "b": 60693.791667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "2026-02-02",
+   "a": 54937.916667,
+   "b": 54937.916667,
+   "how_a": "this file: the day's one row read alone",
+   "how_b": "this file: a pivot by day and year"
+  },
+  {
+   "finding": "texas_january_2026_daily_demand",
+   "figure": "mean of the other 7 years' highest days",
+   "a": 49415.315476,
+   "b": 49415.315476,
+   "how_a": "this file: each year's highest row, summed and divided",
+   "how_b": "this file: a pivot's column maxima averaged"
   }
  ]
 }

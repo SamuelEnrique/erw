@@ -1570,5 +1570,220 @@
     ]
    ]
   }
+ },
+ {
+  "id": "texas_january_2026_daily_demand",
+  "date": "2026-12-24",
+  "approved": false,
+  "topic": "cold weather demand",
+  "title": "Texas daily power demand, late January 2026",
+  "chart": {
+   "type": "band",
+   "fmt": {
+    "decimals": 0,
+    "suffix": " MW"
+   },
+   "x": [
+    "23 Jan",
+    "24 Jan",
+    "25 Jan",
+    "26 Jan",
+    "27 Jan",
+    "28 Jan",
+    "29 Jan",
+    "30 Jan",
+    "31 Jan",
+    "1 Feb",
+    "2 Feb"
+   ],
+   "line": {
+    "name": "2026",
+    "values": [
+     51988.0,
+     61997.0,
+     70603.0,
+     68468.0,
+     64074.0,
+     58560.0,
+     55979.0,
+     57631.0,
+     62797.0,
+     60694.0,
+     54938.0
+    ]
+   },
+   "low": [
+    37360.0,
+    36729.0,
+    37999.0,
+    34761.0,
+    36524.0,
+    38399.0,
+    41486.0,
+    36579.0,
+    36863.0,
+    36068.0,
+    34014.0
+   ],
+   "high": [
+    58444.0,
+    57362.0,
+    53034.0,
+    48231.0,
+    52079.0,
+    49997.0,
+    47570.0,
+    55718.0,
+    61566.0,
+    60345.0,
+    56885.0
+   ],
+   "band": "2019 to 2025, lowest to highest"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Hourly Electric Grid Monitor (Form EIA-930), daily demand, Texas region. ERW table eia930_daily_demand. Each day's demand as an average rate in MW (the day's MWh over 24 hours); the band runs from the lowest to the highest of the same calendar day in 2019 to 2025.",
+  "sentence": "Demand in Texas (EIA's region) averaged 70,603 MW on 25 Jan 2026, its highest day from 23 Jan to 2 Feb, 42.9 percent above the mean of the same days' highest in 2019 to 2025 (49,415 MW).",
+  "table": [
+   "eia930_daily_demand"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-21",
+  "csv": {
+   "name": "erw_research_texas_january_2026_daily_demand.csv",
+   "columns": [
+    "day",
+    "mean_mw_2019",
+    "mean_mw_2020",
+    "mean_mw_2021",
+    "mean_mw_2022",
+    "mean_mw_2023",
+    "mean_mw_2024",
+    "mean_mw_2025",
+    "mean_mw_2026"
+   ],
+   "rows": [
+    [
+     "23 Jan",
+     44601.0,
+     39082.0,
+     37360.0,
+     44278.0,
+     46412.0,
+     48127.0,
+     58444.0,
+     51988.0
+    ],
+    [
+     "24 Jan",
+     43821.0,
+     39722.0,
+     36729.0,
+     44031.0,
+     46892.0,
+     46403.0,
+     57362.0,
+     61997.0
+    ],
+    [
+     "25 Jan",
+     41644.0,
+     38056.0,
+     37999.0,
+     43734.0,
+     48866.0,
+     45004.0,
+     53034.0,
+     70603.0
+    ],
+    [
+     "26 Jan",
+     37931.0,
+     34761.0,
+     39053.0,
+     46623.0,
+     48166.0,
+     45575.0,
+     48231.0,
+     68468.0
+    ],
+    [
+     "27 Jan",
+     36524.0,
+     37497.0,
+     40126.0,
+     44592.0,
+     47597.0,
+     45062.0,
+     52079.0,
+     64074.0
+    ],
+    [
+     "28 Jan",
+     38522.0,
+     38399.0,
+     43813.0,
+     45495.0,
+     41926.0,
+     46155.0,
+     49997.0,
+     58560.0
+    ],
+    [
+     "29 Jan",
+     43287.0,
+     41847.0,
+     41486.0,
+     44330.0,
+     42432.0,
+     45826.0,
+     47570.0,
+     55979.0
+    ],
+    [
+     "30 Jan",
+     43768.0,
+     42733.0,
+     36579.0,
+     40970.0,
+     55718.0,
+     44029.0,
+     45869.0,
+     57631.0
+    ],
+    [
+     "31 Jan",
+     40613.0,
+     40246.0,
+     36863.0,
+     40341.0,
+     61566.0,
+     43384.0,
+     46478.0,
+     62797.0
+    ],
+    [
+     "1 Feb",
+     36068.0,
+     38490.0,
+     40768.0,
+     39264.0,
+     60345.0,
+     42652.0,
+     45920.0,
+     60694.0
+    ],
+    [
+     "2 Feb",
+     34014.0,
+     35933.0,
+     40438.0,
+     43674.0,
+     56885.0,
+     42359.0,
+     44487.0,
+     54938.0
+    ]
+   ]
+  }
  }
 ]
