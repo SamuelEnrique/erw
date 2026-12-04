@@ -61,6 +61,15 @@ test("a GET form named for a screen reader; no box", () => {
   noMachineLook(html, "SentenceInputs");
 });
 
+test("a chosen word redraws at once, a typed figure waits for the form; more inputs sit in the same form", () => {
+  const html = render(h(SentenceInputs, { parts, label: "Your load", onChange: () => {}, onSubmit: () => {} }, h("p", null, "More")));
+  const inp = tags(html, "input")[0];
+  assert.equal(attr(inp, "value"), "100");
+  assert.ok(!/<input[^>]*onChange/.test(html));
+  assert.match(html, /<option value="flat" selected="">flat<\/option>/);
+  assert.match(html, /<\/p><div data-sentence-more="1" class="mt-3 max-w-\[68ch\]"><p>More<\/p><\/div><button type="submit"/);
+});
+
 test("no dash in the markup or the file", () => {
   noDashes(draw(), "markup");
   noDashes(SRC, "SentenceInputs.tsx");
