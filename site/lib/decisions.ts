@@ -8,7 +8,9 @@
 // list gives them, are drawn as a hover tip after the line; a list without them is drawn as before.
 export type Decision = { key: string; text: string; session: string; ruling?: string; def?: string; source?: string };
 
-/** /cost-of-power, "What a datacenter pays" (docs/methods/datacenter_pays_algorithm.md, section 12). */
+/** /cost-of-power, "What a datacenter pays" (docs/methods/datacenter_pays_algorithm.md, section 12). Chain 800, hostile
+ * read D3, Samuel's word of 4 December 2026: the lines "bad-month" and "questions" no longer name another page's layout
+ * or its month; the fold is one click open to a reader of this page. */
 export const DATACENTER_DECISIONS: Decision[] = [
   { key: "energy-only", session: "sessions 138 and 213",
     text: "The cost is wholesale energy alone at a hub or load zone, bought every hour at the hour's price with no hedge. No delivery, transmission, capacity, ancillary or retail charge is added to it; a reader adds one as a scenario's \"Delivery and other charges\"." },
@@ -17,7 +19,7 @@ export const DATACENTER_DECISIONS: Decision[] = [
   { key: "months", session: "session 138",
     text: "A month counts when 95 percent of its hours are held; the last twelve months are the newest twelve counted months in a row, each grid and region on its own months." },
   { key: "bad-month", session: "sessions 138 and 190",
-    text: "A bad month is the top tenth of the 36 months that end with the last twelve, by nearest rank: the mirror of the battery page's 10th percentile month." },
+    text: "A bad month is the top tenth of the 36 months that end with the last twelve, by nearest rank." },
   { key: "standard-time", session: "session 138",
     text: "Months and years are counted in the grid's standard time, with no daylight saving shift." },
   { key: "flex-rule", session: "session 140", ruling: "the owner's ruling of 7 October 2026",
@@ -27,7 +29,7 @@ export const DATACENTER_DECISIONS: Decision[] = [
   { key: "gpu-pue", session: "sessions 138 and 195",
     text: "Power per GPU defaults to 1.275 kW (NVIDIA's DGX H100, 10.2 kW for 8 GPUs; 1.3 until chain 795, 29 November 2026, on the audit of 26 November, finding 7) and the overhead ratio to 1.56 (Uptime Institute, 2024); both are scenario A's assumptions since session 195." },
   { key: "questions", session: "sessions 213 and 228",
-    text: "One page in the battery page's layout: what it will pay, whether the power is there, how clean it is and how soon it can be had, each computed for the load described, then the two scenarios and what matters most." },
+    text: "One page: what it will pay, how often power was scarce, how clean it is and how soon it can be had, each computed for the load described, then the two scenarios and what matters most." },
   { key: "scenarios", session: "sessions 194, 195 and 213",
     text: "Scenarios A and B are the block the three economics pages share; scenario A sets the headline. The contract's share and price are two of each scenario's assumptions, 0 by default, so the default load is fully merchant." },
   { key: "hurdle", session: "sessions 196 and 265", ruling: "the owner's rulings of 11 October 2026, and 7a of 18 October 2026",

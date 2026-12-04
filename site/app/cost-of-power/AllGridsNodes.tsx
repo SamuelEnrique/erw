@@ -17,7 +17,9 @@ import { NODE_SORTS, nodeRowsOf, sortNodes, type NodeColumns, type NodeSort, typ
 
 const ROW = 34, VIEW = 18, PAD = 12, FIRST = 40;
 const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const HEADS: Record<NodeSort, string> = { node: "Node", cls: "Class", county: "County", zone: "Zone", energy: "Energy", basis: "Basis to HB_HUBAVG", spread: "Basis spread", swing: "Intraday swing", allin: "All-in", days: "Days held" };
+const HEADS: Record<NodeSort, string> = { node: "Node", cls: "Class", county: "County", zone: "Zone", energy: "Energy", basis: "Basis to HB_HUBAVG", spread: "Basis spread", swing: "Intraday swing", allin: "Energy + transmission + capacity", days: "Days held" };
+// chain 800, hostile read D10, Samuel's word of 4 December 2026: the last figure is three parts of the bill, not all of
+// it, so its head names the three (it said "All-in"), as the hub table's does
 const TIPS: Record<NodeSort, string> = {
   node: "The settlement point's name, as ERCOT gives it.",
   cls: "What ERCOT's disclosures say is settled at the node: storage, solar, wind, gas, other, mixed; unknown where no disclosure names it (node_basis_daily, x_class).",

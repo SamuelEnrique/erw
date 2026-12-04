@@ -188,7 +188,7 @@ const code = await withBrowser(async ({ go, evaluate, unlock, send, requests, sl
     "the present value, the fixed price and the all-in figure are the library's; a flat load has no hours off", `${s.cells["a|pv"].text} | ${s.cells["a|level"].text} | ${s.cells["a|allin"].text}`);
   check(near(s.cells["a|level"].raw, s.cells["a|price"].raw, 1e-12) && near(s.cells["a|allin"].raw, s.cells["a|gpu"].raw, 1e-12), "at the defaults the fixed price is the price and the all-in figure is the GPU-hour");
   check(/^Scenario A, 100 MW at LZ_NORTH in ERCOT, real time: at a hurdle rate of 9.6 percent, 20 years of power cost USD [\d,.]+( million| billion)? today, USD 0\.\d{4} per GPU-hour\.$/.test(s.sentence ?? ""), "the sentence states the numbers", s.sentence ?? "");
-  check(JSON.stringify(s.heads) === JSON.stringify(["Your load", "What will it pay?", "Will the power be there?", "How clean?", "How soon?", "Which option is better?", "What matters most"]), "the page asks its four questions, then the two of the decisions, after the panel (session 228)", s.heads.join(" | "));
+  check(JSON.stringify(s.heads) === JSON.stringify(["Your load", "What will it pay?", "How often was power scarce?", "How clean?", "How soon?", "Which option is better?", "What matters most"]), "the page asks its four questions, then the two of the decisions, after the panel (session 228)", s.heads.join(" | "));
   check(/^Each row moves one assumption of scenario A down and up by the step named, holds the other nine/.test(s.howToRead), "one line says how to read the chart", s.howToRead);
   const dl = await downloads("");
   check(dl.status[0] === 200 && dl.status[1] === 200 && dl.months > 24 && dl.tables > 40 && /^# Energy Research Warehouse/.test(dl.heads), "the two CSV downloads answer the internal view with their provenance lines", `${dl.status}; ${dl.months} rows, ${dl.tables} cells`);
@@ -300,7 +300,7 @@ const code = await withBrowser(async ({ go, evaluate, unlock, send, requests, sl
     s = await open("/cost-of-power");
     let h = await evaluate(HEAD);
     check(!h.fields.includes("gpu") && !h.fields.includes("pue") && /scenario A gives the headline/.test(h.where), "\"Your load\" holds no power per GPU and no overhead ratio, and says scenario A gives the headline", [...new Set(h.fields)].join(", "));
-    check(h.row.includes(`USD ${s.cells["a|gpu"].raw.toFixed(4)}`) && h.row.includes(`USD ${s.cells["a|price"].raw.toFixed(2)}`) && h.row.includes(`USD ${s.cells["a|bad"].raw.toFixed(2)}`) && h.gpu === s.cells["a|gpu"].raw.toFixed(4) && /At 1\.3 kW per GPU and an overhead ratio of 1\.56/.test(h.row),
+    check(h.row.includes(`USD ${s.cells["a|gpu"].raw.toFixed(4)}`) && h.row.includes(`USD ${s.cells["a|price"].raw.toFixed(2)}`) && h.row.includes(`USD ${s.cells["a|bad"].raw.toFixed(2)}`) && h.gpu === s.cells["a|gpu"].raw.toFixed(4) && /At 1\.275 kW per GPU and an overhead ratio of 1\.56/.test(h.row),   // chain 800, hostile read D13: the default since chain 795
       "at the defaults the three headline numbers are scenario A's rows, and the page's own of before this session", h.row.replace(/\s+/g, " ").slice(0, 160));
     await noRequest("typing an overhead ratio into A, for the headline", () => type("pue", "1.2"));
     h = await evaluate(HEAD); s = await evaluate(STATE);

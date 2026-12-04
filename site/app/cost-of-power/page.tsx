@@ -258,7 +258,11 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 <LoadHeadline facts={facts} missing={<Missing why={noYear} />}
                   foreseen={flex && sh12?.per != null ? <> <Hover why={FORESEEN_WHY}><span data-stat="l12_per_foreseen">USD {two(sh12.per)}</span> {FORESEEN}</Hover>.</> : null} />
 
+                {/* chain 800, hostile read D8, Samuel's word of 4 December 2026: the three cards and this chart name their
+                    source under the chart: the grid's own prices for the region and market, the ERW's tables that hold
+                    them and the days they span (the region's side of data/datacenter/index.json) */}
                 <ChartFrame title={`Cost by year, USD per MWh, ${x.region}, ${market}`}
+                  note={side ? <span data-cards-source="1">Source of the figures above and of this chart: {g?.name ?? x.grid}&apos;s own {market} prices at {x.region}, {side.tables.join(" and ")}, held from {day(side.first)} to {day(side.last)}; computed by the ERW, the price files built {day(INDEX.built)}.</span> : null}
                   legend={flex ? [{ label: "Flat load", color: "var(--color-muted)" }, { label: "This load", color: "var(--color-accent)" }, { label: "If perfectly foreseen", color: "var(--color-ink)" }, { label: "Incomplete year", color: "var(--color-accent)", hatch: true }] : [{ label: "Flat load", color: "var(--color-accent)" }, { label: "Incomplete year", color: "var(--color-accent)", hatch: true }]}>
                   <YearCost rows={ys.map((r) => ({ y: r.y, flat: r.flat, per: r.per, complete: r.complete, months: r.months, down: r.down, foreseen: flex ? ysH.find((h) => h.y === r.y)?.per ?? null : null }))} flex={flex} off={off}
                     label={`Cost of power by year at ${place}, ${market}, USD per MWh${flex ? ": a flat load and this load" : ""}`} />
@@ -332,7 +336,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
               {/* session 228: the three answers beside "What will it pay?", computed for this load from the live set and the
                   page's own files (lib/datacenter/answers.ts); each number carries its check key */}
               <div data-question="power">
-              <ToolSection title="Will the power be there?" id="there">
+              {/* chain 800, hostile read D12, Samuel's word of 4 December 2026: the section counts the hours the price
+                  reached the scarcity level, not whether a load can connect or be served, so its title asks that */}
+              <ToolSection title="How often was power scarce?" id="there">
                 {M.answers?.ok ? <PowerThere a={M.answers.data} f={M.answerFacts} b={siteB} /> : <p className="max-w-3xl text-sm" role="status" data-answer="power" data-answer-none="1">{M.answers ? `The live set could not be read, so no figure is shown: ${M.answers.reason}` : `Twelve complete months are not held for ${x.region}, so the hours short in them cannot be counted.`}</p>}
               </ToolSection>
               </div>
