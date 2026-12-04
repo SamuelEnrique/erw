@@ -245,6 +245,22 @@ Each is undone by reverting the patch.
 - The grid list shows only the grids the page prices. Today the others are drawn as disabled radios with their
   reason. An address naming one still gets the `BlankGrid` line.
 
+## Decisions made here without a person
+
+Each is one constant or one line to change.
+
+- YearBars breaks a year more than twice the next highest (`BREAK_RATIO = 2`), drawn to 1.25 times the next. At 2.5,
+  ERCOT's 2021 (2.39 times its 2022) was not broken and flattened every other year.
+- YearBars' note is 60 characters at most (`NOTE_MAX`); a longer one goes under the chart.
+- The default highlight is the last full year with a figure; a page names another with `highlight`.
+- CostTable's first column is 12 to 32 characters wide; figures never wrap, words do.
+- The hostile read's D1, D8 and D15 fixes are in both patches (they redraw those lines anyway); its other rows are
+  left to their owner.
+- A picker of grids on ViewTabs hides the held grids from a reviewer only when the page passes `reviewerHides`;
+  the part does not know which grids are held, so it names none itself.
+- Look B shows a region by its name where the index holds one.
+- The previews write a long dash in the data as a colon.
+
 ## For Samuel's ruling (defaults hold if you say nothing)
 
 1. The headline figure is cardinal, as you asked. `docs/brand.md` gives cardinal three jobs (a link, an active
