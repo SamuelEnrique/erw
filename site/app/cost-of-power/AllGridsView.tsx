@@ -2,7 +2,7 @@ import { SiteLink as Link } from "@/components/SiteLink";
 import { Num } from "@/components/Num";
 import { InlineSpark } from "@/components/InlineSpark";
 import { LineChart } from "@/components/LineChart";
-import { InputPanel } from "@/components/tool/ToolPage";
+import { InputPanel, Tip } from "@/components/tool/ToolPage";
 import type { ReactNode } from "react";
 import { columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, screen, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
 import { CP, NODES, SITING_DC, SITING_FILES } from "@/lib/sitingdata";
@@ -38,8 +38,12 @@ const monthWords = (m: string) => new Date(`${m}-15T12:00:00Z`).toLocaleString("
 // The trigger is a button described by the tip (as the shared Tip's is), so a keyboard reaches it and a screen reader
 // reads the tip as its description; AccessLint's scan found the focusable spans without a role at first (session 714).
 // The ids number the page's tips in the order drawn: a page is drawn in one pass on the server.
+// Chain 830 (window 3), Samuel's look for the Datacenters page: a trigger is plain unless `dotted` is given. The main
+// table's figures and words carry no dotted rule; each column head's "i" (the shared Tip) says that a figure or a
+// cell's words open their own source on hover and on focus. The lines outside the table (the nodes' shared line, A and
+// B, a node's panel) pass `dotted` and look as before.
 let tipSeq = 0;
-function Tp({ tip, children, extra, dotted = true, className = "", data }: { tip: string; children: ReactNode; extra?: ReactNode; dotted?: boolean; className?: string; data?: Record<string, string> }) {
+function Tp({ tip, children, extra, dotted = false, className = "", data }: { tip: string; children: ReactNode; extra?: ReactNode; dotted?: boolean; className?: string; data?: Record<string, string> }) {
   const id = `ag-tip-${(tipSeq = (tipSeq + 1) % 1_000_000)}`;
   return (
     <span className={`tip relative inline-block ${className}`.trim()} {...Object.fromEntries(Object.entries(data ?? {}).map(([k, v]) => [`data-${k}`, v]))}>
@@ -53,12 +57,12 @@ function Tp({ tip, children, extra, dotted = true, className = "", data }: { tip
   );
 }
 /** A cell the warehouse cannot fill: short words in ink, the reason on hover and on focus (no visible grey text). */
-function Words({ words, why }: { words: string; why: string }) {
-  return <Tp tip={why} data={{ "cell-words": "1" }}>{words}</Tp>;
+function Words({ words, why, dotted = false }: { words: string; why: string; dotted?: boolean }) {
+  return <Tp tip={why} dotted={dotted} data={{ "cell-words": "1" }}>{words}</Tp>;
 }
 /** One figure with its tip: the reason, the window and its source; `children` (a figure's twelve months) in the tip. */
-function Fig({ check, v, tip, children }: { check: string; v: number; tip: string; children?: ReactNode }) {
-  return <Tp tip={tip} extra={children}><Num check={check} raw={v}>{two(v)}</Num></Tp>;
+function Fig({ check, v, tip, children, dotted = false }: { check: string; v: number; tip: string; children?: ReactNode; dotted?: boolean }) {
+  return <Tp tip={tip} dotted={dotted} extra={children}><Num check={check} raw={v}>{two(v)}</Num></Tp>;
 }
 /** Session 701: the twelve months of a figure, drawn on hover and on focus (the shared inline chart, components/InlineSpark). */
 function Spark({ t, label }: { t: Twelve; label: string }) {
@@ -72,7 +76,10 @@ function twelveTip(t: Twelve, market: string): string {
   const last = t.months.at(-1)!;
   return `${market}, a flat load, ${monthWords(t.from)} to ${monthWords(t.to)}, ${t.hours.toLocaleString("en-US")} hours held: USD ${two(t.per)} per MWh. The last whole month, ${monthWords(last.m)}: USD ${two(last.per)}.${t.year ? ` The last whole year, ${t.year.y}: USD ${two(t.year.per)}.` : ""} From the page's hourly files, as "Your load" computes it (lib/datacenter.ts).`;
 }
-/** Session 701: the energy cell: the day-ahead figure, real time beside it where held; a node's hub plus its basis. */
+/** Session 701: the energy cell: the day-ahead figure, real time beside it where held; a node's hub plus its basis.
+ * Chain 830 (window 3), Samuel's look: day-ahead and real time are two columns, each with its own head, in place of the
+ * "da" and "rt" written before each figure in one cell (session 7203's read, row 3, named the market in place; the
+ * heads name it now). Every figure keeps its key and its tip; this is the day-ahead cell. */
 function EnergyTd({ r, e }: { r: Row; e: EnergyCell }) {
   if (e.node) {
     const n = e.node;
@@ -85,12 +92,16 @@ function EnergyTd({ r, e }: { r: Row; e: EnergyCell }) {
   }
   if (!e.da && !e.rt) return <Words words={e.words ?? "not held"} why={e.why ?? ""} />;
   return (
-    <span className="whitespace-nowrap">
-      {/* session 7203 (the read, row 3): the figure names its market in place, as "rt" does: "Your load" opens on real time */}
-      {e.da ? <><span className="mr-1 text-xs" data-da="1">da</span><Fig check={`allgrids|energy|${r.id}|da`} v={e.da.per} tip={twelveTip(e.da, "Day-ahead")}><Spark t={e.da} label={`${r.region} day-ahead by month`} /></Fig></> : <Words words="no day-ahead" why={`Twelve whole months of day-ahead prices are not held for ${r.region}.`} />}
-      {e.rt ? <span className="ml-2 text-xs" data-rt="1">rt <Fig check={`allgrids|energy|${r.id}|rt`} v={e.rt.per} tip={twelveTip(e.rt, "Real time")} /></span> : null}
+    <span className="whitespace-nowrap" data-market="da">
+      {e.da ? <Fig check={`allgrids|energy|${r.id}|da`} v={e.da.per} tip={twelveTip(e.da, "Day-ahead")}><Spark t={e.da} label={`${r.region} day-ahead by month`} /></Fig> : <Words words="no day-ahead" why={`Twelve whole months of day-ahead prices are not held for ${r.region}.`} />}
     </span>
   );
+}
+/** Chain 830 (window 3): the real-time cell, the figure EnergyTd drew after "rt" until now. Empty where it drew none (a
+ * node, a row with no price held, a row with no real time): no word is added that the cell did not show before. */
+function EnergyRtTd({ r, e }: { r: Row; e: EnergyCell }) {
+  if (e.node || !e.rt) return null;
+  return <span className="whitespace-nowrap" data-market="rt"><Fig check={`allgrids|energy|${r.id}|rt`} v={e.rt.per} tip={twelveTip(e.rt, "Real time")} /></span>;
 }
 
 function RowToggle({ x, hubs, nodes }: { x: SitingInputs; hubs: number; nodes: number }) {
@@ -359,11 +370,11 @@ function SharedLine({ hub, x }: { hub: Row; x: SitingInputs }) {
   return (
     <p>
       Every node below is in ERCOT, and shares these, drawn once: the four-peak charge, paid on {NODE_HUB}&apos;s hours,{" "}
-      {"why" in c ? <Words words={c.words} why={c.why} /> : <>USD {c.own === null ? <Words words="not held" why="The price of an interval's hour is not held." /> : <Fig check={`allgrids|tx|${hub.id}|${k}`} v={c.own} tip={`This load's charge: it ran in ${Math.round((c.share ?? 0) * 4)} of the four intervals of ${c.year}, at the Commission's ${c.rate.year} rate.`} />} per MWh for this load (firm <Fig check={`allgrids|tx|${hub.id}|firm|${k}`} v={c.firm} tip="On in all four intervals." />{c.curtailing !== null ? <>, off at the peaks <Fig check={`allgrids|tx|${hub.id}|curtailing|${k}`} v={c.curtailing} tip="Off in the four intervals' hours, computed from its weights." /></> : null})</>};
-      {" "}no capacity market (<Words words="why" why="ERCOT is an energy-only market: it has no capacity market and no capacity charge." />);
-      {" "}generators took a median of {"median" in con.gen && con.gen.median !== null ? <Fig check={`allgrids|connect|${hub.id}`} v={con.gen.median} tip={`From queue entry to operation, ${con.gen.n} requests online from ${con.gen.from} to ${con.gen.to} (lbnl_interconnection_queue).`} /> : <Words words="not held" why={"why" in con.gen ? con.gen.why : ""} />} months to connect;
-      {" "}demand grew {"pct" in g ? <>{g.pct > 0 ? "+" : ""}<Fig check={`allgrids|demand|${hub.id}`} v={g.pct} tip={`ERCOT's mean demand (EIA-930, ERCO), ${monthWords(g.from)} to ${monthWords(g.to)}, over the twelve months before.`} /> percent</> : <Words words="not held" why={g.why} />} on the year;
-      {" "}carbon {"kg" in cb ? <><Fig check={`allgrids|carbon|${hub.id}`} v={cb.kg} tip={`eGRID subregion ERCT, ${cb.year}: the plants' CO2 over their net generation.`} /> kg CO2 per MWh</> : <Words words={cb.words} why={cb.why} />}.
+      {"why" in c ? <Words dotted words={c.words} why={c.why} /> : <>USD {c.own === null ? <Words dotted words="not held" why="The price of an interval's hour is not held." /> : <Fig dotted check={`allgrids|tx|${hub.id}|${k}`} v={c.own} tip={`This load's charge: it ran in ${Math.round((c.share ?? 0) * 4)} of the four intervals of ${c.year}, at the Commission's ${c.rate.year} rate.`} />} per MWh for this load (firm <Fig dotted check={`allgrids|tx|${hub.id}|firm|${k}`} v={c.firm} tip="On in all four intervals." />{c.curtailing !== null ? <>, off at the peaks <Fig dotted check={`allgrids|tx|${hub.id}|curtailing|${k}`} v={c.curtailing} tip="Off in the four intervals' hours, computed from its weights." /></> : null})</>};
+      {" "}no capacity market (<Words dotted words="why" why="ERCOT is an energy-only market: it has no capacity market and no capacity charge." />);
+      {" "}generators took a median of {"median" in con.gen && con.gen.median !== null ? <Fig dotted check={`allgrids|connect|${hub.id}`} v={con.gen.median} tip={`From queue entry to operation, ${con.gen.n} requests online from ${con.gen.from} to ${con.gen.to} (lbnl_interconnection_queue).`} /> : <Words dotted words="not held" why={"why" in con.gen ? con.gen.why : ""} />} months to connect;
+      {" "}demand grew {"pct" in g ? <>{g.pct > 0 ? "+" : ""}<Fig dotted check={`allgrids|demand|${hub.id}`} v={g.pct} tip={`ERCOT's mean demand (EIA-930, ERCO), ${monthWords(g.from)} to ${monthWords(g.to)}, over the twelve months before.`} /> percent</> : <Words dotted words="not held" why={g.why} />} on the year;
+      {" "}carbon {"kg" in cb ? <><Fig dotted check={`allgrids|carbon|${hub.id}`} v={cb.kg} tip={`eGRID subregion ERCT, ${cb.year}: the plants' CO2 over their net generation.`} /> kg CO2 per MWh</> : <Words dotted words={cb.words} why={cb.why} />}.
     </p>
   );
 }
@@ -374,7 +385,7 @@ function NodeShared({ x }: { x: SitingInputs }) {
     <div className="mb-3 max-w-4xl text-sm" data-node-shared="1">
       <SharedLine hub={hub} x={x} />
       <p className="mt-1">
-        Not held for any node: its load zone, its settlement hub and its wires utility (TSP). node_basis_daily sets every node against {NODE_HUB} and names no zone or utility; <Words words="not held" why="ERCOT publishes each settlement point's zone and hub in its settlement point mapping, and each node's TSP in its resource registration; neither is a table of the warehouse yet (docs/reviews/siting-gaps.md)." />.
+        Not held for any node: its load zone, its settlement hub and its wires utility (TSP). node_basis_daily sets every node against {NODE_HUB} and names no zone or utility; <Words dotted words="not held" why="ERCOT publishes each settlement point's zone and hub in its settlement point mapping, and each node's TSP in its resource registration; neither is a table of the warehouse yet (docs/reviews/siting-gaps.md)." />.
       </p>
     </div>
   );
@@ -390,7 +401,7 @@ function AbPanel({ x }: { x: SitingInputs }) {
   const cell = (r: Row | undefined, c: (typeof COLUMNS)[number]) => {
     if (!r) return "";
     const v = columnValue(SITING_DC, SITING_FILES, r, x, c.id);
-    if (v === null) return <Words words="not held" why="Not held for this row, or held under a license and drawn in its column as such: see the row in the table." />;
+    if (v === null) return <Words dotted words="not held" why="Not held for this row, or held under a license and drawn in its column as such: see the row in the table." />;
     const kind = c.id === "utility" ? SERVICE_WORDS[utilityKind(SITING_FILES, r) ?? ""] : "";
     return <><Num check={`allgrids|col|${c.id}|${r.id}|${k}`} raw={v}>{two(v)}</Num>{kind ? <span className="ml-1 text-xs" data-util-kind="1">{kind}</span> : null}</>;
   };
@@ -399,12 +410,12 @@ function AbPanel({ x }: { x: SitingInputs }) {
     const va = columnValue(SITING_DC, SITING_FILES, ra, x, c.id), vb = columnValue(SITING_DC, SITING_FILES, rb, x, c.id);
     // session 726: the utility line subtracts only like from like (bundled, delivery only, energy only)
     if (c.id === "utility" && va !== null && vb !== null && utilityKind(SITING_FILES, ra) !== utilityKind(SITING_FILES, rb))
-      return <Words words="not alike" why={`A's figure is ${SERVICE_WORDS[utilityKind(SITING_FILES, ra) ?? ""] || "bundled"} and B's ${SERVICE_WORDS[utilityKind(SITING_FILES, rb) ?? ""] || "bundled"}: ${UTILITY_KINDS_LINE}`} />;
+      return <Words dotted words="not alike" why={`A's figure is ${SERVICE_WORDS[utilityKind(SITING_FILES, ra) ?? ""] || "bundled"} and B's ${SERVICE_WORDS[utilityKind(SITING_FILES, rb) ?? ""] || "bundled"}: ${UTILITY_KINDS_LINE}`} />;
     return va === null || vb === null ? "" : <>{vb - va > 0 ? "+" : ""}<Num check={`allgrids|diff|${c.id}|${ra.id}|${rb.id}|${k}`} raw={vb - va}>{two(vb - va)}</Num></>;
   };
   const year = (r: Row | undefined) => (r ? yearOf(SITING_DC, SITING_FILES, r, x) : null);
   const ya = year(ra), yb = year(rb);
-  const yr = (r: Row | undefined, y: ReturnType<typeof year>) => (!r ? "" : y ? <Num check={`allgrids|year|${r.id}|${yk}`} raw={y.usd}>{usdWhole(y.usd)}</Num> : <Words words="not held" why="The all-in figure is not drawn for this row: not every cost part is held." />);
+  const yr = (r: Row | undefined, y: ReturnType<typeof year>) => (!r ? "" : y ? <Num check={`allgrids|year|${r.id}|${yk}`} raw={y.usd}>{usdWhole(y.usd)}</Num> : <Words dotted words="not held" why="The all-in figure is not drawn for this row: not every cost part is held." />);
   const mwh = (r: Row | undefined, y: ReturnType<typeof year>) => (!r || !y ? "" : <Num check={`allgrids|mwh|${r.id}|${yk}`} raw={y.mwh}>{usdWhole(y.mwh)}</Num>);
   const name = (r: Row | undefined) => (r ? `${GRID_NAMES[r.grid]} ${r.region}` : "none chosen");
   const th = "px-3 py-1.5 text-right font-normal";
@@ -437,7 +448,7 @@ function NodePair({ a, b }: { a: Row; b: Row }) {
   if (!na || !nb) return null;
   const months = [...new Set([...Object.keys(na.dam_basis ?? {}), ...Object.keys(nb.dam_basis ?? {})])].sort();
   const pts = (n: typeof na) => months.filter((m) => n.dam_basis?.[m]).map((m) => ({ t: Date.UTC(+m.slice(0, 4), +m.slice(5, 7) - 1, 1) / 1000, v: n.dam_basis![m][0] }));
-  const cell = (n: typeof na, r: Row, m: string) => (n.dam_basis?.[m] ? <Num check={`allgrids|nodemonth|${r.id}|${m}`} raw={n.dam_basis[m][0]}>{two(n.dam_basis[m][0])}</Num> : <Words words="not held" why={`No day of ${m} is held for ${r.region} in node_basis_daily.`} />);
+  const cell = (n: typeof na, r: Row, m: string) => (n.dam_basis?.[m] ? <Num check={`allgrids|nodemonth|${r.id}|${m}`} raw={n.dam_basis[m][0]}>{two(n.dam_basis[m][0])}</Num> : <Words dotted words="not held" why={`No day of ${m} is held for ${r.region} in node_basis_daily.`} />);
   const spread = na.pct && nb.pct ? (nb.pct[2] - nb.pct[0]) - (na.pct[2] - na.pct[0]) : null;
   const swing = na.swing && nb.swing ? nb.swing[0] - na.swing[0] : null;
   const sign = (v: number) => (v > 0 ? "+" : "");
@@ -491,7 +502,7 @@ function NodePanel({ id, x }: { id: string; x: SitingInputs }) {
           Its daily day-ahead basis to {NODE_HUB}, {NODES.pct_from} to {NODES.pct_to} ({n.pct[3]} days held, node_basis_daily): one day in ten at or below USD{" "}
           <Num check={`allgrids|nodepct|${id}|10`} raw={n.pct[0]}>{two(n.pct[0])}</Num>, half at or below <Num check={`allgrids|nodepct|${id}|50`} raw={n.pct[1]}>{two(n.pct[1])}</Num>, nine in ten at or below <Num check={`allgrids|nodepct|${id}|90`} raw={n.pct[2]}>{two(n.pct[2])}</Num> per MWh.
         </p>
-      ) : <p className="mt-1"><Words words="not held" why="No day of day-ahead basis is held for this node in the twelve months." /></p>}
+      ) : <p className="mt-1"><Words dotted words="not held" why="No day of day-ahead basis is held for this node in the twelve months." /></p>}
       {/* session 795 (chain 065): the nodes that settle alike, a fact of the table */}
       {n.same ? (
         <p className="mt-1" data-node-same="1">
@@ -512,12 +523,12 @@ function NodePanel({ id, x }: { id: string; x: SitingInputs }) {
         </div>
       ) : null}
       <ul className="mt-2 list-disc pl-5">
-        <li>Four peaks: as every node, the charge on {NODE_HUB}&apos;s hours, above the list. Its own price in the four intervals of summer 2025 is <Words words="not held" why="node_basis_daily begins on 1 October 2025, after the summer; and it holds days, not the 15-minute intervals." />.</li>
+        <li>Four peaks: as every node, the charge on {NODE_HUB}&apos;s hours, above the list. Its own price in the four intervals of summer 2025 is <Words dotted words="not held" why="node_basis_daily begins on 1 October 2025, after the summer; and it holds days, not the 15-minute intervals." />.</li>
         {/* session 1048 (chain 072): its county and zone where ercot_node_places places it, and ERCOT's projects in that county */}
         {n.county && n.zone ? (
-          <li data-node-place="1">Its county and load zone: {n.county} County, {n.zone} zone, as ERCOT&apos;s Capacity, Demand and Reserves report gives every unit at its station ({NODES.places?.table ?? "ercot_node_places"}; the match of the report&apos;s unit codes to the node&apos;s name is the ERW&apos;s). Its wires utility: <Words words="not held" why="The CDR names no EIA plant number, so the plant's owner and wires utility cannot be joined without a guess (docs/methods/ercot_node_places.md)." />.</li>
+          <li data-node-place="1">Its county and load zone: {n.county} County, {n.zone} zone, as ERCOT&apos;s Capacity, Demand and Reserves report gives every unit at its station ({NODES.places?.table ?? "ercot_node_places"}; the match of the report&apos;s unit codes to the node&apos;s name is the ERW&apos;s). Its wires utility: <Words dotted words="not held" why="The CDR names no EIA plant number, so the plant's owner and wires utility cannot be joined without a guess (docs/methods/ercot_node_places.md)." />.</li>
         ) : (
-          <li data-node-place="0">Its county and load zone: <Words words="not placed" why={`ercot_node_places does not place this node. ${NODES.places?.words ?? "No table of the warehouse places it."}`} />.</li>
+          <li data-node-place="0">Its county and load zone: <Words dotted words="not placed" why={`ercot_node_places does not place this node. ${NODES.places?.words ?? "No table of the warehouse places it."}`} />.</li>
         )}
         {n.county && NODES.projects ? (() => {
           const pj = NODES.projects.counties[n.county];
@@ -532,11 +543,30 @@ function NodePanel({ id, x }: { id: string; x: SitingInputs }) {
             <li data-node-planned="1">ERCOT&apos;s generators due to operate in {n.county} County from {NODES.planned!.from} to {NODES.planned!.to} ({NODES.planned!.table}, EIA-860M of {NODES.planned!.vintage}, nameplate MW): <Num check={`allgrids|nodeplanned|${id}|construction`} raw={pg.construction_mw}>{w(pg.construction_mw)}</Num> MW under construction ({pg.construction_n}), <Num check={`allgrids|nodeplanned|${id}|approved`} raw={pg.approved_mw}>{w(pg.approved_mw)}</Num> MW with approvals ({pg.approved_n}), <Num check={`allgrids|nodeplanned|${id}|other`} raw={pg.other_mw}>{w(pg.other_mw)}</Num> MW planned otherwise ({pg.other_n}). Generation in the county is not generation at the node.</li>
           ) : <li data-node-planned="0">ERCOT&apos;s generators due to operate in {n.county} County from {NODES.planned!.from} to {NODES.planned!.to}: none in {NODES.planned!.table} (EIA-860M of {NODES.planned!.vintage}).</li>;
         })() : (
-          <li data-node-planned="-">The planned generation in its county (eia860m_planned_generators): <Words words="not placed" why="The node has no county in ercot_node_places, so no county's generators can be counted for it." />.</li>
+          <li data-node-planned="-">The planned generation in its county (eia860m_planned_generators): <Words dotted words="not placed" why="The node has no county in ercot_node_places, so no county's generators can be counted for it." />.</li>
         )}
       </ul>
     </section>
   );
+}
+
+/** Chain 830 (window 3): what each column head's "i" says beside the column's own words: the hover each figure and each
+ * cell's words keep, now that no dotted rule marks them (Samuel's look). */
+const CELL_TIP = "Each figure, and the words a cell draws where none is held, opens its own window, source or reason on hover and on focus.";
+const ROW_TIP = "One row a hub or load zone the page's price files hold, and a grid they do not price. A row's name opens the reason it is blank on hover and on focus.";
+/** Chain 830 (window 3): the hub table's heads. The energy column is two, "Day-ahead" and "Real time", for the flat load
+ * whose cell drew both; a profile's cell draws the day-ahead price only (its run hours are day-ahead hours), so it keeps
+ * one column, headed "Day-ahead". The two stay side by side wherever the sort puts the energy column. Every other head is
+ * the column's own (lib/siting.ts, COLUMNS). */
+type Head = { key: string; head: string; tip: string };
+function tableHeads(cols: readonly (typeof COLUMNS)[number][], x: SitingInputs): Head[] {
+  return cols.flatMap((c): Head[] => {
+    const own = { key: c.id, head: c.head, tip: `${c.tip} ${c.unit}.` };
+    if (c.id !== "energy") return [own];
+    const da = { ...own, head: "Day-ahead" };
+    if (x.profile !== "datacenter") return [{ ...da, tip: `The day-ahead price over the hours the load runs (each figure's hover names its months and the profile's rule), with the hours it was off beside it where the profile turns it off; an ERCOT node is its hub under the same rule plus its mean daily basis (node_basis_daily). ${c.unit}.` }];
+    return [da, { key: "energy-rt", head: "Real time", tip: `The real-time price over the last twelve whole months held, a flat load, from the page's own hourly files (lib/datacenter.ts, as "Your load" computes it). Empty where twelve whole months of real time are not held for the row. ${c.unit}.` }];
+  });
 }
 
 export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
@@ -547,6 +577,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
   // session 717: the column the table is sorted by is drawn first, beside the rows' names (the walk found it off the
   // screen to the right on a laptop); the order of the others is kept
   const cols = x.sort === "name" ? COLUMNS : [...COLUMNS.filter((c) => c.id === x.sort), ...COLUMNS.filter((c) => c.id !== x.sort)];
+  const heads = tableHeads(cols, x);
   return (
     <div className="grid gap-8 lg:grid-cols-[290px_minmax(0,1fr)]" data-no-usage="1" data-allgrids="1">
       <aside>
@@ -598,22 +629,26 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
         <div className="overflow-x-auto" role="region" aria-label="All grids" tabIndex={0} data-allgrids-table="1">
           <table className="w-full border-collapse text-left text-sm tabular-nums" style={{ minWidth: 960 }}>
             <caption className="sr-only">What a {p.label.toLowerCase()} load pays, when it connects and how clean the power is, at every hub and zone</caption>
+            {/* chain 830 (window 3), Samuel's look: one "i" a column head (the shared Tip) in place of a dotted rule under
+                every figure, the energy column split into day-ahead and real time, and rows 34 px high as CostTable's
+                (a cell of several lines, as Time to connect or Headroom, still grows its row) */}
             <thead>
-              <tr className="bg-accent text-white">
-                <th scope="col" className="px-3 py-1.5 font-normal">Grid and region</th>
-                {cols.map((c) => (
-                  <th key={c.id} scope="col" className="px-3 py-1.5 text-right font-normal" data-col={c.id}>
-                    <Tp tip={`${c.tip} ${c.unit}.`} className="border-white/70">{c.head}</Tp>
+              <tr className="h-[34px] bg-accent text-white">
+                <th scope="col" className="px-3 py-1.5 font-normal">Grid and region<Tip label="Grid and region" id="allgrids-col-region">{ROW_TIP}</Tip></th>
+                {heads.map((c) => (
+                  <th key={c.key} scope="col" className="px-3 py-1.5 text-right font-normal" data-col={c.key}>
+                    {c.head}<Tip label={c.head} id={`allgrids-col-${c.key}`}>{c.tip} {CELL_TIP}</Tip>
                   </th>
                 ))}
               </tr>
             </thead>
             <tbody>
               {shown.map((r) => (
-                <tr key={r.id} className="border-b border-rule" data-allgrids-row={r.id}>
+                <tr key={r.id} className="h-[34px] border-b border-rule" data-allgrids-row={r.id}>
                   <RowHead r={r} />
-                  {cols.map((c, ci) => <td key={c.id} className="px-3 py-1.5 text-right" data-cell={c.id} data-opens={ci < 4 ? "right" : undefined}>{c.id === "energy" ? (x.profile === "datacenter" ? <EnergyTd r={r} e={energyCell(SITING_DC, SITING_FILES, r)} /> : <ProfileTd r={r} x={x} />)
-                    : c.id === "transmission" ? <TxTd r={r} x={x} /> : c.id === "capacity" ? <CapTd r={r} x={x} /> : c.id === "connect" ? <ConnectTd r={r} x={x} /> : c.id === "headroom" ? <HeadroomTd r={r} /> : c.id === "carbon" ? <CarbonTd r={r} x={x} /> : c.id === "utility" ? <UtilityTd r={r} x={x} /> : c.id === "allin" ? <AllInTd r={r} x={x} /> : null}</td>)}
+                  {heads.map((c, ci) => <td key={c.key} className="px-3 py-1.5 text-right" data-cell={c.key} data-opens={ci < 4 ? "right" : undefined}>{c.key === "energy-rt" ? <EnergyRtTd r={r} e={energyCell(SITING_DC, SITING_FILES, r)} />
+                    : c.key === "energy" ? (x.profile === "datacenter" ? <EnergyTd r={r} e={energyCell(SITING_DC, SITING_FILES, r)} /> : <ProfileTd r={r} x={x} />)
+                    : c.key === "transmission" ? <TxTd r={r} x={x} /> : c.key === "capacity" ? <CapTd r={r} x={x} /> : c.key === "connect" ? <ConnectTd r={r} x={x} /> : c.key === "headroom" ? <HeadroomTd r={r} /> : c.key === "carbon" ? <CarbonTd r={r} x={x} /> : c.key === "utility" ? <UtilityTd r={r} x={x} /> : c.key === "allin" ? <AllInTd r={r} x={x} /> : null}</td>)}
                 </tr>
               ))}
             </tbody>
