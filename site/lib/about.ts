@@ -6,12 +6,30 @@
 import type { CatalogueRow } from "@/lib/data";
 import type { Page } from "@/lib/pages";
 import { NEVER, reviewerMay } from "@/lib/reviewer";
-import { licenseByGrid, licenseByRow, licenseNeeded } from "@/lib/license";
+import { gridPrefix, licenseByGrid, licenseByRow, licenseHeldGrids, licenseNeeded } from "@/lib/license";
 
 /** A table the page may count as public: the catalogue's public tables less those held whole as "license needed" (lib/license.ts);
- * a table held only for some grids or rows (cost_of_power_monthly: ISO-NE, MISO, NYISO) shows its other rows, so it counts. */
-const open = (cat: readonly CatalogueRow[]) =>
-  cat.filter((r) => !licenseNeeded(r.table_name) || licenseByGrid(r.table_name) || licenseByRow(r.table_name));
+ * a table held only for some grids or rows (cost_of_power_monthly: ISO-NE, MISO, NYISO) shows its other rows, so it counts.
+ * Session 12410 (window 3's hostile read S2): a table held by grid whose every grid is held (isone_dam_zone_prices,
+ * nyiso_rtm_zone_prices) shows no row, so it does not count. */
+export const open = (cat: readonly CatalogueRow[], now: Date = new Date()) => {
+  const held = new Set(licenseHeldGrids(now));
+  return cat.filter((r) => {
+    if (!licenseNeeded(r.table_name, now) || licenseByRow(r.table_name)) return true;
+    if (!licenseByGrid(r.table_name)) return false;
+    const grids = (r.iso ?? "").split(";").map((g) => gridPrefix(g.trim())).filter(Boolean);
+    return grids.length === 0 || grids.some((g) => !held.has(g));
+  });
+};
+
+/** Session 12410 (S4): a source's publisher, by its id's prefix ("caiso:PRC_INTVL_LMP" is caiso's, however the registry
+ * spells the name); eia930 is the EIA's. Null for an id with no prefix (a news outlet). */
+const ALIAS: Record<string, string> = { eia930: "eia" };
+export function publisherOf(source: string): string | null {
+  if (!source.includes(":")) return null;
+  const p = source.split(":")[0].trim().toLowerCase();
+  return ALIAS[p] ?? p;
+}
 
 export type LineTool = { href: string; label: string; tables: string[] };
 export type LineTable = { name: string; source: string; lastRun: string | null; rows: number | null; sector: string | null; derived: boolean; tools: string[] };
@@ -32,7 +50,7 @@ export function lineage(pages: readonly Page[], cat: readonly CatalogueRow[]): L
   const tools = pages
     // only a tool a reviewer may open (lib/reviewer.ts reviewerMay: the list, NEVER, the held grids), for everyone
     .filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))
-    .map((p) => ({ href: p.href, label: p.label, tables: tablesOf(p, names) }))
+    .map((p) => ({ href: p.href, label: p.menu ?? p.label, tables: tablesOf(p, names) }))   // session 12410 (S13): the menu's name
     .filter((t) => t.tables.length > 0);
   const by = new Map(cat.map((r) => [r.table_name, r]));
   const used = [...new Set(tools.flatMap((t) => t.tables))].sort();
@@ -44,13 +62,20 @@ export function lineage(pages: readonly Page[], cat: readonly CatalogueRow[]): L
   return { tools, tables };
 }
 
-export type Counts = { tables: number; rows: number; publishers: number; reports: number; newest: string | null };
+export type Counts = { tables: number; rows: number; publishers: number; reports: number; derived: number; modelRead: number; newest: string | null };
 
-/** The live counts: public tables and their rows in the catalogue, publishers and reports in the source registry. */
-export function counts(cat: readonly CatalogueRow[], sources: readonly { publisher: string; report: string; license?: string }[]): Counts {
-  const data = sources.filter((s) => !s.report.startsWith("news stories"));
+/** The live counts: the tables with public rows and their rows in the catalogue; the outside publishers and their reports
+ * that those tables are read from (session 12410, S4: not the whole registry; the ERW's own derivations and research
+ * pass, held grids and news outlets left out; a publisher once, by its prefix); and how many of the tables the ERW computes or a model read (S7). */
+export function counts(cat: readonly CatalogueRow[], sources: readonly { source: string; publisher: string; report: string; tables?: string }[]): Counts {
   cat = open(cat);
+  const names = new Set(cat.map((r) => r.table_name));
+  const read = sources.filter((s) => !s.report.startsWith("news stories") && (s.tables ?? "").split(";").some((t) => names.has(t.trim())));
+  // the ERW's own derivations and its research pass (many publishers read by hand under one id) are not outside
+  // publishers; a held grid (ISO-NE, MISO, NYISO) shows no row of its own, so it is not counted either
+  const notOutside = new Set(["erw", "research", ...licenseHeldGrids()]);
+  const outside = read.filter((s) => { const p = publisherOf(s.source); return p !== null && !notOutside.has(p); });
   const newest = cat.map((r) => r.last_run).filter((x): x is string => !!x).sort().at(-1) ?? null;
-  return { tables: cat.length, rows: cat.reduce((a, r) => a + (r.n_rows ?? 0), 0), publishers: new Set(data.map((s) => s.publisher)).size,
-    reports: data.length, newest };
+  return { tables: cat.length, rows: cat.reduce((a, r) => a + (r.n_rows ?? 0), 0), publishers: new Set(outside.map((s) => publisherOf(s.source))).size,
+    reports: outside.length, derived: cat.filter((r) => r.tier === "derived").length, modelRead: cat.filter((r) => r.tier === "model_extracted").length, newest };
 }

@@ -122,7 +122,7 @@ class ThesisPage(unittest.TestCase):
         node = shutil.which("node")
         if not node or not os.path.isdir(os.path.join(SITE, "node_modules")):
             self.skipTest("node or the site's node_modules is not here")
-        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs", "test-ask-publishers.mjs"):
+        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs", "test-ask-publishers.mjs", "test-about-counts.mjs"):
             r = subprocess.run([node, "--import", "./scripts/alias-register.mjs", f"scripts/{f}"], cwd=SITE, capture_output=True, text=True, timeout=180)
             self.assertEqual(r.returncode, 0, f + "\n" + r.stdout[-2000:] + r.stderr[-2000:])
 
@@ -241,7 +241,12 @@ class AskPage(unittest.TestCase):
         about = src("site", "lib", "about.ts")
         self.assertIn(".filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))", about)
         # a table held whole (news_index) is neither counted nor named; one held for some grids only still is
-        self.assertIn("cat.filter((r) => !licenseNeeded(r.table_name) || licenseByGrid(r.table_name) || licenseByRow(r.table_name));", about)
+        self.assertIn("if (!licenseNeeded(r.table_name, now) || licenseByRow(r.table_name)) return true;", about)
+        # session 12410, S2: a table held by grid whose every grid is held is not counted
+        self.assertIn("return grids.length === 0 || grids.some((g) => !held.has(g));", about)
+        # S4: outside publishers of the counted tables, once each; S13: the menu's name
+        self.assertIn('const notOutside = new Set(["erw", "research", ...licenseHeldGrids()]);', about)
+        self.assertIn("label: p.menu ?? p.label", about)
         self.assertIn("const names = new Set(open(cat).map((r) => r.table_name).filter((n) => !NEVER.test(n)));", about)
         page = src("site", "app", "about", "page.tsx")
         for words in ("Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.", 'id="glossary"', 'id="digest"', "/data/methods/periodicals"):
