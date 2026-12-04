@@ -248,6 +248,66 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
 - Not checked: how either looks on a screen (the previews are made, not seen); `scripts/check-values.mjs` on a served build; the suite. A desktop window
   runs those before a landing.
 
+## The other pages, wired (not applied)
+
+Samuel's ruling of 13:00 PST: look B (inputs left, answer right) for every page, SentenceInputs in none. Five patches,
+written 13:10 to 13:15 PST by five subagents in parallel, each from the brand read's three changes for its page,
+then checked here one at a time in the scratch worktree. Each applies alone to `wip/c820-look`.
+
+- **Checks, each patch:** `git apply --check` exit 0; tsc on the files it changes: no error of its own (the only
+  errors are two this laptop gives with or without a patch: `@/content/docs.json`, a build output, and `three`'s
+  types); ESLint: no error of its own (Grid and Thesis show one error each that today's file has at the same
+  line); no long dash. Not drawn and not seen: these pages read the database or their build's files.
+- **`/start`** (`wiring-start.patch`; `app/start/page.tsx`, +75 -20). Parts: Fold.
+  1. Six cards alike: each door a title link and one line, its three steps in a Fold ("Try this: three steps").
+     No picture: the page reads no chart data, and none was invented.
+  2. Four boxed counts: one ink sentence under the title, the same values (`data-start-count` kept on each); the tips'
+     words in a Fold at the foot, "How these are counted". No HeadlineFigure (the two counts of window 3's S1).
+  3. One weight: the Grid and Datacenters wide, side by side; the other four a list ruled between rows.
+- **The Grid, Mix view** (`wiring-grid-mix.patch`; `app/grid/page.tsx`, `components/grid/NowView.tsx`, new
+  `components/grid/RegionSelect.tsx`, +80 -24). Parts: ViewTabs, Select, Field, Fold, HeadlineFigure.
+  1. Tables and licenses: out from under the title into a Fold at the foot, "Tables and licenses: N tables", N
+     counted from `GRID_VIEW_TABLES[view]`.
+  2. The grids: ViewTabs with `reviewerHides` for the four held grids; the regions: one Select in a Fold, a plain
+     GET form to the same addresses. `ToolTabs` and `Choose.tsx` unchanged (other pages use them).
+  3. The three figures: one HeadlineFigure (demand the figure, net exchange and carbon its two secondary figures,
+     their check keys kept); their notes word for word in a Fold "About these figures"; the Ask panel's two lines in
+     a Fold "About these answers". The header, pickers and Ask panel are shared, so 1, 2 and the panel change every
+     Grid view; only the figures are Mix's.
+  - The big demand figure is text, so it carries no `data-check` of its own; the same figure under the same key
+    stays in the sentence above.
+  - Breaks pins: `test_session502.py:134` (TableLicenses under the title), `test_session8602.py:155, 175`,
+    `test_session237.py:170`, `test_session299.py:93` (ToolPicker, RegionPicker), `test_session1898.py:74`; and the
+    browser scripts `check-ask-panel.mjs:38`, `check-grid-regions.mjs:54, 81, 209` read `nav[data-segments]`.
+- **Thesis Builder** (`wiring-thesis.patch`; `app/thesis/page.tsx`, `components/thesis/HowItWorks.tsx`,
+  `RunForm.tsx`, +108 -54). Parts: InputsAndResults, Field, CONTROL, Fold, CostTable.
+  1. How a run works: one line under the title from the stage names in `lib/thesis/progress.ts`, the seven in a Fold
+     "How a run works: seven stages, each cited" (the count from the list). The watch of a running report keeps its
+     numbered stages.
+  2. The five reports: one CostTable, "Finished reports", the niche the row's link, four figure columns from
+     `SHOWCASE`, the open report highlighted.
+  3. The examples: one line, "Try: Geothermal mapping and sensing, ...", each still a button; the refusal's
+     suggestions the same.
+  - The Run box at the left with labelled Fields and one cardinal button. It copies InputPanel's look rather than
+    using it: RunForm needs a disabled state, the gate and alerts InputPanel does not have.
+  - For Samuel: "each cited" is the brief's phrase; two stages read the warehouse's series and policy monitor, not
+    cited web sources.
+- **About** (`wiring-about.patch`; `app/about/page.tsx`, `components/about/BeforeAfter.tsx`, `LineageMap.tsx`,
+  +35 -44). Parts: CostTable.
+  1. The frame gone (`data-about` kept); the counts one sentence, the same values, `data-about-counts` kept.
+  2. The After table and the three Before tables: CostTables, the cardinal edge gone; the published strings shown
+     as they are.
+  3. How data gets in: one numbered list in ink, the verb bold.
+- **Data** (`wiring-data.patch`; `app/data/page.tsx`, +53 -28). Parts: CostTable, Fold.
+  1. The method notes and the tables first; the publishers with a public table in a CostTable
+     (`data-sources-index` kept on its wrapper); the rest in a Fold, "Other publishers", with their count, all
+     counted from the list.
+  2. The publisher bold in ink, reports and dates grey, a license only where it is not public.
+  3. The page index unchanged, as the brand read says (it waits for Research's decision).
+  - Not done: the tables table stays hand-written: CostTable has no row id for its anchors, and two tests pin its
+    markup (`test_session410.py:112`, `test_session1586.py:19`). The method-note list's filter is untouched.
+- Not checked for any of the five: a screen, `check-values.mjs` on a served build, the suite.
+
 ## Window 3's hostile read: what the patches fix
 
 `hostile-read.md`, section 5 (on main since 12:26 PST), names three faults in what the patches redraw. Both patches fix
