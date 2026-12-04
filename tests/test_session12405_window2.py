@@ -232,9 +232,9 @@ class AskPage(unittest.TestCase):
         self.assertNotRegex(note.lower(), r"batter|storage|/board")
         self.assertNotIn(chr(0x2014), note)
         never = re.compile(re.search(r"export const NEVER = /(.*)/i;", src("site", "lib", "reviewer.ts")).group(1), re.I)
-        for p in ("/data/methods/ask", "/data/methods/ask_ercot"):
+        for p in ("/data/methods/ask", "/data/methods/ask_ercot", "/data/methods/ask#the-rule", "/data/methods/ask?x=1", "/data/methods/ask_ercot#a"):
             self.assertIsNotNone(never.search(p), p)
-        for p in ("/data/methods/ask_answers", "/ask", "/data/methods/ask_limits"):
+        for p in ("/data/methods/ask_answers", "/data/methods/ask_answers#limits", "/ask", "/data/methods/ask_limits", "/data/methods/asking"):
             self.assertIsNone(never.search(p), p)
 
     def test_about_names_only_tools_a_reviewer_may_open(self):
