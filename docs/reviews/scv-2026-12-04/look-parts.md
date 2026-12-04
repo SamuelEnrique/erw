@@ -31,6 +31,11 @@ these parts. The desktop windows wire them into pages on Saturday.
   need numpy or requests, which this laptop lacks). None comes from these files. Run again at 12:49 PST on the
   final parts: the same 3 and 9.
 
+- Contrast, computed from the brand's values (WCAG 2.2): ink on white 13.78, on fog 12.45; grey on white 5.63, on fog
+  5.08 (the hover card's months line, the Fold marker); cardinal on white 9.40, on fog 8.49; white on the cardinal
+  button 9.40. Every text pair passes AA (4.5). A field's edge is the grey (5.63, over the 3 a control's edge needs);
+  the rule color (1.34) edges only panels and rows, never a control.
+
 ## The parts
 
 Every color is a token class (`text-accent`, `text-ink`, `text-muted`, `border-rule`, `border-ink`, `bg-paper`,
