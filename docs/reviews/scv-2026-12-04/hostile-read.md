@@ -131,7 +131,36 @@
 
 ## 5. Datacenters and its All grids view
 
-(in progress)
+- Read 20:00 to 20:25 UTC from the code (origin/main), the warehouse CSVs, the live set (read only), and the
+  text of a local reviewer build already running for chain 800 (port 3863, `75514f686`, styling apart the same
+  as main). Production was not opened.
+- Figures: the default case recomputes exactly from `ercot_zone_prices_history` (LZ_NORTH real time, Nov 2025 to
+  Oct 2026): 34.07, USD 29.85 million, 876,000 MWh, bad month 37.88 (Aug 2026), USD 0.0678 per GPU-hour. So do
+  transmission 7.83 and 8.62, the 4 hours at USD 1,000 and up (USD 446,175), carbon 301.82 kg, the large-load
+  status (8,927, 3,900, 3,675 MW) and every All grids day-ahead row for ERCOT, CAISO and SPP North.
+- Mismatches, small: SPP South day-ahead 28.97 (table 28.95); hub real-time rows short by a day (HB_NORTH 32.79
+  over 8,736 hours, USD 28.65 million, where the full 8,760 hours give 32.7796, USD 28.71 million).
+- No held figure leaks. Storage appears in the headroom hover (allowed: mix).
+- Refuter: 7 confirmed, 17 partly, 1 refuted in part (the Texas delivery licence: the owner ruled it shown).
+  Owner of every row: window 1 (chain 800).
+
+| # | Page | The exact words | What is wrong | The fix |
+|---|---|---|---|---|
+| D1 | `/cost-of-power`, headline | "What a datacenter pays"; "paid USD 34.07 per MWh over the last twelve months, USD 29.85 million in all: USD 0.0678 per GPU-hour for power alone." | The heading and sentence never say wholesale energy only. The page's own figures: Oncor delivery adds 8.81 per MWh; TXU's industrial revenue is 73.57. A VC who has built a datacenter calls this half the bill. The tip "What the figure leaves out" sits below | Add "wholesale energy only, before delivery and fees" to the sentence |
+| D2 | `/cost-of-power`, foot | "Checked against: 8 published figures (EIA, Lazard, the Annual Technology Baseline)." | 3 of 8 agree within USD 1 (ICE traded prices); 3 are retail prices with gaps of -40.11, -211.63, -30.65; 2 are assumptions, not figures | "Compared with 8 published figures: 3 agree within USD 1, 3 are retail prices that add delivery" |
+| D3 | `/cost-of-power`, Decisions fold | "One page in the battery page's layout"; "the mirror of the battery page's 10th percentile month" | Battery named in prose; closed by default but one click opens it (`site/lib/decisions.ts` 20, 30) | Delete the two battery clauses |
+| D4 | every reviewer page, HTML before scripts run | "What a battery earns", "Home battery game", "The EV game", "Batteries by place" | The server renders the visitor's menu and tabs; the reviewer's view appears only once scripts run (known gap, `progress_c800.md` line 70) | Decide reviewer status on the server (same row as R1-menu) |
+| D5 | All grids, "Time to connect" | "100.00" (CAISO), "45.80" (ERCOT), "84.60" (SPP) | A generator's queue months under a datacenter heading, two decimals of false precision; a stray "moload:" token | Head it "Generator queue, median months"; whole months |
+| D6 | `/cost-of-power` | "No wait is estimated: ERCOT publishes none." | Printed whatever the data (`LoadAnswers.tsx` 305); the table below lists ERCOT's "13 to 16 weeks, expected", "approximately 220 days, measured" and the commission's 60 days | "ERCOT's monthly report gives no wait; filings below state 13 to 16 weeks of study and 60 days" |
+| D7 | All grids, hovers; Decisions fold | "the data machine found" (108 times); "(session 681)"; "queue/done/050-night-23-october-code-allgrids.md"; "(lib/datacenter.ts, DEFAULTS.mw)"; "not read (document budget)" | Process words a reviewer reads as a log, not a product | Strip session, file and process words from public hovers |
+| D8 | `/cost-of-power`, headline cards and chart | "USD 34.07", "USD 37.88", "USD 0.0678" | No source beside them; the only attribution is the table list at the foot | A source line under the cards and the chart |
+| D9 | All grids | "Every hub and load zone ... 48 rows" | 19 rows are priced (ERCOT 14, CAISO 3, SPP 2), never said | "19 priced rows in 3 of 7 grids" up front |
+| D10 | All grids, header | "All-in" (44.32 at LZ_NORTH) | Its own hover says it is not the whole bill | "Energy + transmission + capacity" |
+| D11 | All grids | "capacity 97% above peak" (ERCOT) | Nameplate, solar and wind at full rating, against peak; ERCOT's reserve margin in the same cell is 11.43% (the hover says "Not a reserve margin") | Rename the column; lead with the reserve margin |
+| D12 | `/cost-of-power` | "Will the power be there?" | Answered with a count of price spikes, not whether 100 MW can connect or be served | "How often was power scarce?" |
+| D13 | `/cost-of-power`, scenarios | "50,277 GPUs at 1.28 kW" | 1.28 kW gives 50,080; the headline uses 1.275 | Print 1.275 kW |
+| D14 | `/cost-of-power`, hub row | "a flat load 32.79 / USD 28.65 million / the load zone is 1.28 per MWh above its hub" | Hub file one day short (8,736 h); full year 32.7796, USD 28.71 million, gap 1.29 | Rebuild the hub price files from the table |
+| D15 | `/cost-of-power` | "One month in ten of the 36 ... cost this or more" | 4 of 36 | "4 of the 36 months" |
 
 ## 6. The Grid tool
 
