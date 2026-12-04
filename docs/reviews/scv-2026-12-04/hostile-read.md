@@ -234,3 +234,30 @@ paths and "the data machine" in hovers and Decisions blocks); G8 ("Live now" ove
 | G13 | every grid, links shown as plain text | "the curtailment tracker on this site shows it" (`docs/grids/spp.md` 17); "The Energy Digest"; "All datacenters" | For a reviewer, links to closed pages become text that points at nothing | Cut the sentences for a reviewer, or point to an open page |
 | G14 | `/grid` (Lower 48), mix table | fuel rows against "502,978 MW generated" | The rows add to 505,022 (SPP: 33,734 against 33,709) | Say the rows are by fuel and need not add, or reconcile |
 | G15 | `/grid?view=clean`, lead | "How much CO2 the power carries, now and since 2018" | "now" is an hour about 68 hours old | "in the latest hour EIA has estimated, and since 2018" |
+
+## 7. Terms, Privacy and the reviewer's entry (beyond the six)
+
+- Read 20:27 to 20:40 UTC from the code (origin/main), the source registry and the live set (read only). These
+  pages are on Samuel's reviewer list; the six items above did not cover them.
+- Figures: "586 data sources" and 80 news outlets match the table shown (the registry holds 694; 108 held).
+  The reviewer cookie's end (2026-12-20 23:59:59 UTC), the 730-day keeping of daily counts and Ask's 20 a day are
+  stated on no page a reviewer reads.
+- Supabase holds no reviewer visit rows yet (the link is switched off).
+- Refuter: 9 confirmed, 6 partly, 0 refuted.
+- Owners: `/terms` is window 2's. `/privacy`'s words are Samuel's (window 1 drafts them). The in-review page and
+  `/r/` are window 1's.
+
+| # | Page | The exact words | What is wrong | The fix | Owner |
+|---|---|---|---|---|---|
+| P1 | `/privacy`, `/terms` | "Two cookies exist, erw_internal and erw_view ... They last 90 days ... not used to count or follow anyone"; "The two cookies the site can set are for people reviewing it, after they open the internal view." | `/r/<token>` sets a third, `erw_reviewer` (`proxy.ts` 73), until 20 December; it labels visit counts and counts the caps. It also contradicts "Never recorded: ... any identifier kept in your browser" | Name the cookie, its end and its use on both pages (chain 800's draft line, `scv-2026-12-04.md` line 57, plus the keeping period) | window 1 drafts, Samuel's yes (`/privacy`); window 2 (`/terms`) |
+| P2 | `/privacy` | "keeps no profile of anyone"; "nobody can be followed from day to day" | Once the switch is on, each visit is stored as "reviewer-N: <tool>" with path and event, and the daily totals are kept 730 days (migration 028, 173 to 179), shown "By reviewer link" on `/internal/usage`. Samuel knows which label is whom | Say so before the switch goes on, with the two years | window 1 drafts, Samuel's yes |
+| P3 | `/terms`, source table | "public" beside 4 MISO, 5 NYISO and 5 ISO-NE rows (one MISO row noting "terms forbid automated access") | `license_verdicts.csv` says "needs written permission" for all three; the site shows these grids as "license needed" and closes them to reviewers | Take the label from the verdict, not the `sources.csv` licence column | window 2 |
+| P4 | `/privacy` | "This page says exactly what is recorded" | Omits Thesis runs (niche, stage, geography stored: 35 rows since 6 October; the niche goes to Claude and GitHub) and the Research form's question and email | Add both, each with how long and who receives it | window 1 drafts, Samuel's yes |
+| P5 | `/privacy` | "/storage"; "the battery game" (four sections, prose) | Battery named on a reviewer page (waits on Samuel's question 5) | Generic examples ("a page in review") | Samuel's yes |
+| P6 | in-review page at a closed address | headings "What a battery earns", "Home battery game", "Storage", "Batteries in every authority and state", "The shoulder hours", then "This tool is in review and will open when it is approved." | A reviewer who types or follows a closed address learns the battery tools exist and are coming | One generic heading for every closed address | window 1 |
+| P7 | in-review page | heading echoes the address: `/r/<token>` with the switch off prints the token | The token, or any made-up hyphenated path, becomes a heading on the site's domain | As P6 | window 1 |
+| P8 | `/terms`, footer | the repository link | The repository is public: one click reaches the battery tools, the games and the review notes (these files included) | For Samuel: drop the link for a reviewer, or accept it | window 2, Samuel's yes |
+| P9 | `/terms`, `/privacy`, "Other parties" | the list of parties | Omits Resend (subscriber addresses), GitHub (runs Thesis jobs) and Anthropic for Thesis | Add them | window 1 drafts (`/privacy`); window 2 (`/terms`) |
+| P10 | no page | (the reviewer's limits) | No page a reviewer reads states the 20 December end or Ask's 20 a day; with the switch off or after the end, the reviewer sees "in review", the wrong reason | One line on `/start` with the end date and the caps | window 1 |
+| P11 | `/terms` | "The data are shown as their sources publish them" | Derived tables and model-written text (Ask, Thesis) are not; Thesis is not named on `/terms` | "Source tables as published; derived tables and model-written answers are marked and can be wrong" | window 2 |
+| P12 | `/terms` | (missing) | No contact address, no date, no liability or governing-law line, no retention for most stored items | For Samuel: a contact and a date at least | window 2, Samuel's yes |

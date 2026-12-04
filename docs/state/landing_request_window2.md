@@ -92,3 +92,9 @@ branch, requests that branch as a row above, and marks the fault here with the c
 | R8 | queue doc, main's lead | "unlikely by chance"; "734 of 734 figures agree" | Test assumes independence; checks repeat the same rows | "arithmetic checked two ways" | to mend |
 | R9 | every finding | "Read 4 December 2026" | Hides the publisher retrieval date | Add the retrieval date | to mend |
 | R10 | finding 10 | "Grid connection wait before operation, 2014-2025" | 2014 a one-year spike | Say so, or five-year medians | to mend |
+| P1 | `/terms` | "The two cookies the site can set are for people reviewing it, after they open the internal view." | A third, `erw_reviewer`, is set by `/r/<token>` | "Three cookies", naming it | to mend |
+| P3 | `/terms`, source table | "public" for 4 MISO, 5 NYISO, 5 ISO-NE rows | Verdict "needs written permission"; site shows them held | Label from `license_verdicts.csv` | to mend |
+| P8 | `/terms`, footer | the repository link | Public repository reveals hidden tools and review notes | For Samuel's yes | for Samuel |
+| P9 | `/terms`, Other parties | the list | Resend, GitHub, Anthropic for Thesis missing | Add them | to mend |
+| P11 | `/terms` | "The data are shown as their sources publish them" | Not true of derived and model-written text | Say which are which | to mend |
+| P12 | `/terms` | (missing) | No contact, date, liability or governing law | For Samuel: contact and date | for Samuel |
