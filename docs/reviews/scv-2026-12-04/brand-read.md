@@ -162,8 +162,47 @@ labels, the source under it, no box).
 reader may see (chain 805 removed the licensed-only ones on 4 December); `/start` counts the whole catalogue. Change:
 `/start` counts as `/about` does (row B9 for window 1).
 
-The other pages (All grids, the Grid's other views, `/ask`, `/thesis`, `/about`, `/data`, `/terms`) follow in the next
-pass.
+**Datacenters, All grids (window 1).** [The page at 1280 px](brand-read/allgrids-1280.png).
+
+1. **Four lines of instructions above the table** ("Choose A and B under...", "Sorted by grid, then name..."): the
+   page explains its controls before it shows a figure. Change: the sort and the count in the table's header; the A and
+   B note inside its fold.
+2. **Every figure carries a dotted underline** (each opens a tip), so the table reads as a form of hover targets.
+   Change: one "i" a column in the header; the figures plain.
+3. **Rows about 100 px tall with a code before each price** ("da 34.11 rt 33.16"). Change: day-ahead and real-time as
+   two columns with their own headers; rows at the 32 to 36 px section 5 asks for.
+
+**Thesis Builder (window 2).** [The page at 1280 px](brand-read/thesis-1280.png).
+
+1. **Seven numbered boxes for "How a run works"**: a diagram of the machine before the work it makes. Change: one
+   line under the title ("Scope, trends, capital, policy, risks, incumbents, timing, each cited"), the seven behind the
+   method note.
+2. **Five report cards in bordered boxes, each the same three lines.** Change: a plain list ruled between rows, the
+   niche in serif, its line of counts beside it.
+3. **Three suggestion buttons in boxes under the field.** Change: written as links in one line ("Try: geothermal
+   mapping, methane leak detection, interconnection study software").
+
+**About (window 2).** [The page at 1280 px](brand-read/about-1280.png).
+
+1. **The whole page sits inside a bordered frame**, and inside it boxed counts, boxed tables and boxed table names:
+   boxes within a box. Change: the frame goes; the counts as one sentence.
+2. **The "After" table is edged in cardinal**, a fourth job for cardinal (a box's edge). Change: the edge ink, the
+   table told from the three above by its place and its title.
+3. **The five steps of "How data gets in" in five equal columns.** Change: one numbered list, or one line with the
+   five verbs, as the Thesis change above.
+
+**Data and methods (window 2).** [The page at 1280 px](brand-read/data-1280.png).
+
+1. **It opens on a table of 207 publishers in alphabetical order**, most with no table a reader can open (the Tables
+   column is empty for most rows, and some rows are internal sources). Change: the method notes and the tools' tables
+   first; the publishers whose tables are public next, as `/about` counts them; the rest folded.
+2. **One weight everywhere**: reports, licenses and dates all 12 px grey, so nothing leads. Change: the publisher in
+   ink, the report in grey, the license only where it is not public.
+3. **The page index is six cardinal links on one line** above a rule, the same as every tool. Change: none alone; it
+   follows the decision on Research's index.
+
+The Grid's other views share the Mix view's three; `/ask` (a field and its starters) and `/terms` (Samuel's words) read
+as plain pages and have no proposal.
 
 ## For Samuel's ruling (defaults hold if you say nothing)
 

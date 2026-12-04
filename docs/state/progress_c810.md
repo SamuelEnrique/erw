@@ -97,6 +97,7 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 | The brand read's checker written (runs/c810w2/brandcheck.mjs: computed styles in headless Chrome, as a reviewer, at 1280 and 390 px) and run on the fourteen addresses of the reviewer's list | done, 18:49 UTC | 12602 |
 | Research's breaches fixed: Use in Roundup internal only, text under 12 px and figures off the scale on the library card; row 19 moved to 85a02f188 before its first push | done, 85a02f188 | 12602 |
 | docs/reviews/scv-2026-12-04/brand-read.md, first pass: the checklist, pages by rules, 8 rows for window 1, 7 for window 2, Research's 6 done, Research's three machine-made traits and four questions | done, 19:09 UTC | 12602 |
+| The brand read's second and third passes: the machine-made look of /start, Grid Mix, Datacenters, All grids, Thesis, About and Data, three traits and a change each, with pictures; row B9 (114 tables against 107) | done, 19:23 UTC | 12602 |
 
 ## Part D
 
