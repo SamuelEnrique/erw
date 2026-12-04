@@ -8,7 +8,11 @@
 // stays in the page's markup, hidden.
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 
-export type LibraryItem = { id: string; title: string; grids: string[]; topics: string[]; node: ReactNode };
+// Session 12600 (chain 810): an item marked `internal` (a card about a battery or storage, the owner's ruling of
+// 4 December 2026) is drawn, counted and indexed in the internal view only; a choice left with no card goes with it.
+import { useInternal } from "@/components/Internal";
+
+export type LibraryItem = { id: string; title: string; grids: string[]; topics: string[]; node: ReactNode; internal?: boolean };
 export type Choice = { id: string; label: string };
 
 const read = (key: string, among: Choice[]) => {
@@ -16,7 +20,11 @@ const read = (key: string, among: Choice[]) => {
   return v && among.some((c) => c.id === v) ? v : "";
 };
 
-export function Library({ items, grids, topics }: { items: LibraryItem[]; grids: Choice[]; topics: Choice[] }) {
+export function Library({ items: every, grids: everyGrid, topics: everyTopic }: { items: LibraryItem[]; grids: Choice[]; topics: Choice[] }) {
+  const internal = useInternal();
+  const items = useMemo(() => every.filter((i) => internal || !i.internal), [every, internal]);
+  const grids = useMemo(() => everyGrid.filter((g) => items.some((i) => i.grids.includes(g.id))), [everyGrid, items]);
+  const topics = useMemo(() => everyTopic.filter((t) => items.some((i) => i.topics.includes(t.id))), [everyTopic, items]);
   const [grid, setGrid] = useState("");
   const [topic, setTopic] = useState("");
   const [inView, setInView] = useState(items[0]?.id ?? "");

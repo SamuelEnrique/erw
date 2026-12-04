@@ -159,9 +159,13 @@ class TheBrand(unittest.TestCase):
         self.assertNotIn(EM, b)
 
     def test_the_mark_in_use_is_untouched_and_the_redrawn_one_is_beside_it(self):
+        # chain 810 (session 12601, the owner's ruling of 30 November 2026): the E in the square is retired and its
+        # files are kept as they were; the header draws the three bars (tests/test_session12600_mark.py)
         old = '<rect width="32" height="32" rx="3" fill="#8C1515"/><rect x="8" y="7" width="3" height="18" fill="#FFFFFF"/>'
         self.assertIn(old, src("docs", "brand", "erw-mark.svg"))
-        self.assertIn('<rect width="32" height="32" rx="3" fill="#8C1515" />', src("site", "components", "Wordmark.tsx"))
+        self.assertIn(old, src("docs", "brand", "erw-wordmark.svg"))
+        self.assertNotIn('<rect width="32" height="32" rx="3" fill="#8C1515" />', src("site", "components", "Wordmark.tsx"))
+        self.assertIn('data-mark="bars"', src("site", "components", "Wordmark.tsx"))
         for f in ("erw-mark-proposed.svg", "erw-wordmark-proposed.svg"):
             s = src("site", "public", "brand", f)
             self.assertIn('<rect width="40" height="40" rx="2" fill="#8C1515"/>', s)

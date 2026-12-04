@@ -20,6 +20,13 @@ import { METHOD, SUPERSEDED, loadCards, loadCatalogue } from "@/lib/findings";
 import { GRIDS, NO_GRID, OTHER_TOPIC, TOPIC_RULES, filesHeld, gridLabel, gridsOf, newestChartWeek, roundupChart, topicLabel, topicsOf } from "@/lib/research";
 import { ChartOfWeekView } from "./view";
 import { figureText, figureWords } from "@/lib/researchrules";   // session 5501: the record's figures written as the chart-maker rounds them; session 7605: their keys in plain words
+import { Daily } from "@/components/research/Daily";              // session 12600 (chain 810): one finding a day, in the motion layout
+import { InternalOnly } from "@/components/research/InternalOnly";
+import { approvedFindings } from "@/lib/daily";
+import { BATTERY, todayPacific } from "@/lib/dailyrules";
+// the motion frame's and the daily finding's styles: imported by the page, so the components draw in Node without them
+import "@/components/research/motion/motion.css";
+import "@/components/research/daily.css";
 
 // Session 5503 (chain 269): what makes each chart, and when, in the words of the method note's "Final form"
 // Session 7629 (ranked list, entry 48, decided by chain 795 on 29 November 2026): a stored chart's correction, by its date, drawn under its record. The
@@ -63,7 +70,18 @@ export const metadata: Metadata = { title: "Research" };
 // flow sends and stores what it did. The page takes the brand (components/Brand.tsx, app/tokens.css): its sections are
 // the shared tool components, its own markup carries class names the brand's file styles, and the charts are drawn in
 // the tokens (data-chart-tokens, components/echarts.ts).
-const day = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+//
+// Session 12600 (chain 810, the owner's words of 29 November and 4 December 2026: one thing that lets a reader find an
+// insight on everything in the ERW; for the review committee, one finding a day in the motion layout of his posts).
+// The page's order is now: today's finding, full width, in the motion layout, playing by itself
+// (components/research/Daily.tsx, components/research/motion/); the days before it, one card a day, newest first;
+// the findings library, by grid and topic. A finding reaches a reader only once the owner has approved it: the page is
+// given the approved ones (lib/daily.ts) and the ones that wait are shown to the internal view alone, marked
+// "awaiting approval". Nothing the page had is dropped: the request form, the requests, the Digest's chart of the day,
+// the week's chart by the rule, the scanner's group and the chart archive are all below, in the internal view only
+// (components/research/InternalOnly.tsx), in the order they had. No finding about a battery or storage is shown to a
+// reviewer, in the daily findings or in the library (the owner's ruling of 4 December 2026).
+const day =(d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export default async function ResearchPage() {
   // session 315: the public tables of the live set, for the reader's form (optional there: a failed read leaves the
@@ -98,6 +116,8 @@ export default async function ResearchPage() {
   // the library: each card with the grids and topics its own data names
   const items = cards.map((c) => ({
     id: c.card_id, title: c.title, grids: gridsOf(c), topics: topicsOf(c),
+    // session 12600: a card about a battery or storage is drawn in the internal view only (the owner's ruling of 4 December 2026)
+    internal: BATTERY.test(`${c.card_id} ${c.title} ${topicsOf(c).join(" ")}`),
     node: (
       <>
         <p className="card-filed" data-card-filed={c.card_id}>
@@ -121,17 +141,40 @@ export default async function ResearchPage() {
         <div data-chart-tokens="1" data-research="1">
           <ToolHeader title="Research"
             lead={<>
-              Ask the warehouse for an analysis, see today&apos;s chart and this week&apos;s, and read the findings: each a question, one chart that
-              compares, the before and after numbers, the why, and a method footnote. Every number on a card is checked against the code that
-              computed it, and each card downloads its data, its Stata do-file and its Python file. <Link href={METHOD}>Method note</Link>.
+              One finding a day from the warehouse: one chart, the figure in one sentence, its table, its publisher and its data.
+              Under it, the findings library by grid and topic. <Link href={METHOD}>Method note</Link>.
             </>} />
           <nav className="page-index" aria-label="On this page">
+            <a className="inline-block py-1" href="#finding">Today&apos;s finding</a>
+            {/* session 12602: the section is drawn only with a day before today's approved, so no link leads nowhere */}
+            {approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? <a className="inline-block py-1" href="#before">The days before it</a> : null}
+            <a className="inline-block py-1" href="#library">Findings library</a>
+          </nav>
+
+          {/* session 12600 (chain 810): today's finding and the days before it; the approved findings only */}
+          <Daily approved={approvedFindings()} built={todayPacific()} />
+
+          <ToolSection title="Findings library" id="library">
+            {cards.length === 0 ? (
+              <p className="text-sm text-muted" data-finding-cards="0">No card yet: no finding has run (data/findings/ is empty).</p>
+            ) : (
+              <Library items={items} grids={gridChoices} topics={topicChoices} />
+            )}
+          </ToolSection>
+
+          {/* session 12600: what the page had before, each part as it was and in the order it had, for the internal view */}
+          <InternalOnly>
+          <nav className="page-index" aria-label="In the internal view only">
             <a className="inline-block py-0.5" href="#ask">Ask for an analysis</a>
             <a className="inline-block py-0.5" href="#today">Today&apos;s chart</a>
             <a className="inline-block py-0.5" href="#week">This week&apos;s chart</a>
-            <a className="inline-block py-0.5" href="#library">Findings library</a>
+            <a className="inline-block py-0.5" href="#scanner">Found by the scanner</a>
             <a className="inline-block py-0.5" href="#archive">Chart archive</a>
           </nav>
+          <p className="sub-note text-xs text-muted" data-library-rule="1">
+            How the library files a card: one card a screen. A card&apos;s grids are the grid names its own tables, inputs and chart carry (a grid the card lists as not held is
+            left out); its topics are the kinds of table it read. Neither is a judgment of the finding. A filtered view keeps its address.
+          </p>
 
           <ToolSection title="Ask for an analysis" id="ask" note="Your own question first: it is read and answered by a person, by email. Or choose a finding and its inputs: that request waits in a queue and runs on the data machine.">
             <AskForm tables={tables} />
@@ -255,19 +298,10 @@ export default async function ResearchPage() {
             ) : null}
           </ToolSection>
 
-          <ToolSection title="Findings library" id="library">
-            <p className="sub-note text-xs text-muted" data-library-rule="1">
-              One card a screen. A card&apos;s grids are the grid names its own tables, inputs and chart carry (a grid the card lists as not held is
-              left out); its topics are the kinds of table it read. Neither is a judgment of the finding. A filtered view keeps its address.
-            </p>
-            {cards.length === 0 ? (
-              <p className="text-sm text-muted" data-finding-cards="0">No card yet: no finding has run (data/findings/ is empty).</p>
-            ) : (
-              <Library items={items} grids={gridChoices} topics={topicChoices} />
-            )}
+          <section id="scanner" className="mb-10">
             <h3 className="sub-title">Found by the scanner</h3>
             <ScannerFound />
-          </ToolSection>
+          </section>
 
           <ToolSection title="Chart archive" id="archive" note="Every daily chart and every weekly chart held, newest first. A daily chart opens its picture; a week opens its page.">
             <h3 className="sub-title">Daily charts, {days.length}</h3>
@@ -305,6 +339,7 @@ export default async function ResearchPage() {
               </ul>
             )}
           </ToolSection>
+          </InternalOnly>
         </div>
       </ToolPage>
     </Brand>
