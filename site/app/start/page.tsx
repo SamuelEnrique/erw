@@ -6,6 +6,7 @@
 // (warehouse/metadata/sources.csv, as /terms lists it). No battery, no price board and no other tool is named here.
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
+import { REVIEW_LIMITS } from "@/lib/start";   // session 12211 (hostile read P10): the link's end and caps
 import { SiteLink as Link } from "@/components/SiteLink";
 import { Tip } from "@/components/tool/ToolPage";
 import { catalogue } from "@/lib/data";
@@ -53,6 +54,7 @@ export default async function Start() {
             </section>
           ))}
         </div>
+        <p className="mt-5 max-w-[68ch] text-sm text-muted" data-start-limits="1">{REVIEW_LIMITS}</p>
       </div>
     </Brand>
   );
