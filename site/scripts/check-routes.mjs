@@ -218,7 +218,11 @@ for (const page of PAGES) {
 {
   // the menu, as a visitor sees it on the home page: every page of the list is named, the ones in review greyed
   const home = await get(base + "/");
-  const { PAGES: LISTED } = await import("../lib/pages.ts");
+  const { PAGES: ALL_LISTED, GROUPS, NEWSLETTERS_PAUSED } = await import("../lib/pages.ts");
+  // session 12205 (chain 800): while the newsletters are paused (row 217, Samuel's answer 9 of 30 November 2026) the
+  // header draws no Digest, Roundup or Email button, so the menu is not asked to name them
+  const ASIDE = new Set(GROUPS.filter((g) => g.aside).flatMap((g) => g.pages.map((p) => p.href)));
+  const LISTED = NEWSLETTERS_PAUSED ? ALL_LISTED.filter((p) => !ASIDE.has(p.href)) : ALL_LISTED;
   const msgs = [];
   for (const p of LISTED) {
     // session 203: the menu shows a page's short menu name where it has one ("Batteries" for "What a battery earns")
