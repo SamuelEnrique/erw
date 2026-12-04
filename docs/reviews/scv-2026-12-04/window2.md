@@ -206,6 +206,17 @@ Rows 15 to 17 landed at 16:44 UTC (`9e0b15a37`), 0 snapshot differences. A local
 link, gave the same pages as the branch: the words above, five Thesis cards, no battery, storage, game or seller name
 in a menu. A visitor without the link sees each page as in review.
 
+## The brand read
+
+The laptop's chain (810) has written no brand read since it began at 09:22 UTC, so I read these pages myself against
+`docs/brand.md`, as a reviewer, at 1280 and 390 px, on a local build of main:
+
+- No em dash, no dollar sign, no heading in Title Case.
+- "Data center" appears only in publishers' own names, and in the source registry's report names for nine companies'
+  site lists ("public list of data center sites and regions", in `warehouse/metadata/sources.csv`, window 1's).
+- Every paragraph is within `max-width: 68ch`, as the brand asks. In IBM Plex Sans that holds about 82 letters a line
+  (a `ch` is the width of a zero), so a paragraph of Terms or Data runs 75 to 89. See question 8.
+
 ## Questions (yes or no, each with a default)
 
 1. Show the second geothermal report anyway, its one mismatched chart included? Default: no.
@@ -215,3 +226,4 @@ in a menu. A visitor without the link sees each page as in review.
 5. Let the Thesis page show a report with no chart (methane, line rating) among the finished ones? Default: no.
 6. Hide the battery and storage tables from `/data` and `/terms` for a reviewer? Default: no (they are data, and the catalogue should be whole).
 7. Run the five showcase niches again, now in house style, after 00:00 UTC (about USD 1.55)? Default: no (their figures are right).
+8. Should the measure count letters (about 68 a line, near `max-width: 56ch` in this face) rather than `68ch`? Default: no (the rule as written holds everywhere).
