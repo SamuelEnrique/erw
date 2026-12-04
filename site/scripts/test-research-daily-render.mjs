@@ -33,13 +33,7 @@ const part = (f, t, w, hh) => renderToStaticMarkup(h("svg", { viewBox: `0 0 ${w}
 
 check(findings.length >= 14, `fewer than fourteen findings: ${findings.length}`);
 const types = findings.map((f) => f.chart.type);
-// the first fortnight's fourteen are fourteen charts; after it (part D, 18 to 24 December) no chart repeats within any
-// seven days running
-check(new Set(types.slice(0, 14)).size === Math.min(14, types.length), `two of the first fourteen share a chart: ${types.join(", ")}`);
-for (let i = 0; i + 1 < types.length; i++) {
-  const week = types.slice(i, i + 7);
-  check(new Set(week).size === week.length, `a chart repeats within seven days from ${findings[i].date}: ${week.join(", ")}`);
-}
+check(new Set(types).size === types.length, `two findings share a chart: ${types.join(", ")}`);
 check(new Set(types).size >= 5, "fewer than five chart types");
 const ids = findings.map((f) => f.id);
 check(new Set(ids).size === ids.length, "two findings share an id");
