@@ -49,6 +49,7 @@ test("a headline sentence: serif, ink, at most 68 characters a line; reads as a 
 test("controls a finger's height; one cardinal button for a reader without script; none when asked", () => {
   const html = draw();
   for (const a of [...tags(html, "select"), ...tags(html, "input")]) assert.match(attr(a, "class"), /\bh-11\b/);
+  for (const a of tags(html, "select")) assert.match(attr(a, "class"), /\[field-sizing:content\]/, "a select as wide as its word");
   const b = tags(html, "button");
   assert.equal(b.length, 1);
   assert.match(attr(b[0], "class"), /bg-accent.*min-h-\[44px\]|min-h-\[44px\].*bg-accent/);
