@@ -313,5 +313,141 @@
     ]
    ]
   }
+ },
+ {
+  "id": "omaha_utility_sales_by_class",
+  "date": "2026-12-19",
+  "approved": false,
+  "topic": "utilities",
+  "title": "Omaha Public Power District sales by class, 2017-2025",
+  "chart": {
+   "type": "waterfall",
+   "fmt": {
+    "decimals": 1,
+    "suffix": " TWh"
+   },
+   "steps": [
+    {
+     "label": "2017",
+     "value": 10.618,
+     "kind": "total"
+    },
+    {
+     "label": "Residential",
+     "value": 0.459,
+     "kind": "change"
+    },
+    {
+     "label": "Commercial",
+     "value": 4.209,
+     "kind": "change"
+    },
+    {
+     "label": "Industrial",
+     "value": -0.103,
+     "kind": "change"
+    },
+    {
+     "label": "2025",
+     "value": 15.183,
+     "kind": "total"
+    }
+   ],
+   "mark": "Commercial"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Form EIA-861M, monthly sales to ultimate customers by utility. ERW table eia861m_utility_sales_monthly. Omaha Public Power District, Nebraska (utility 14127): the twelve months of each year summed; the bars between the two totals are each customer class's change from 2017 to 2025. The 2025 figures are preliminary.",
+  "sentence": "Omaha Public Power District sold 15.2 TWh of electricity in 2025, against 10.6 TWh in 2017; its sales to commercial customers were 7.9 TWh in 2025, against 3.7 TWh in 2017.",
+  "table": [
+   "eia861m_utility_sales_monthly"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-21",
+  "csv": {
+   "name": "erw_research_omaha_utility_sales_by_class.csv",
+   "columns": [
+    "year",
+    "residential_twh",
+    "commercial_twh",
+    "industrial_twh",
+    "transportation_twh",
+    "total_twh"
+   ],
+   "rows": [
+    [
+     "2017",
+     3.563,
+     3.666,
+     3.389,
+     0.0,
+     10.618
+    ],
+    [
+     "2018",
+     3.844,
+     3.755,
+     3.352,
+     0.0,
+     10.95
+    ],
+    [
+     "2019",
+     3.755,
+     3.746,
+     3.419,
+     0.0,
+     10.92
+    ],
+    [
+     "2020",
+     3.819,
+     3.545,
+     3.725,
+     0.0,
+     11.089
+    ],
+    [
+     "2021",
+     3.835,
+     3.646,
+     4.027,
+     0.0,
+     11.508
+    ],
+    [
+     "2022",
+     3.983,
+     3.796,
+     4.326,
+     0.0,
+     12.106
+    ],
+    [
+     "2023",
+     3.915,
+     3.777,
+     4.68,
+     0.0,
+     12.372
+    ],
+    [
+     "2024",
+     3.852,
+     6.415,
+     3.213,
+     0.0,
+     13.481
+    ],
+    [
+     "2025",
+     4.023,
+     7.875,
+     3.285,
+     0.0,
+     15.183
+    ]
+   ]
+  },
+  "note": "In 2024 the utility's commercial sales changed by +2.64 TWh and its industrial sales by -1.47 TWh in the same year: part of the commercial rise may be customers counted in another class from that year. The finding names no cause."
  }
 ]

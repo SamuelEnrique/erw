@@ -1,6 +1,15 @@
 {
- "built": "2026-12-04T20:15:56Z",
- "tests": {},
+ "built": "2026-12-04T20:16:22Z",
+ "tests": {
+  "omaha_utility_sales_by_class": {
+   "years": 9,
+   "changes": 8,
+   "up": 7,
+   "p": 0.01562,
+   "how": "exact",
+   "floor": 0.007812
+  }
+ },
  "drafts_then_and_today": [
   {
    "draft": "eu-share-wind-eu-fi",
@@ -14,6 +23,20 @@
    "year": 2025,
    "draft_gave": 27.916419,
    "today": 27.916419,
+   "moved": false
+  },
+  {
+   "draft": "util-commercial-u861-14127-ne",
+   "year": 2017,
+   "draft_gave": 3.666359,
+   "today": 3.666359,
+   "moved": false
+  },
+  {
+   "draft": "util-commercial-u861-14127-ne",
+   "year": 2025,
+   "draft_gave": 7.875213,
+   "today": 7.875213,
    "moved": false
   }
  ],
@@ -465,6 +488,182 @@
    "b": 27.916419,
    "how_a": "the draft's reproduce script (Finland)",
    "how_b": "this file"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2017",
+   "a": 3.666359,
+   "b": 3.666359,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2017",
+   "a": 10.618127,
+   "b": 10.618127,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2018",
+   "a": 3.754574,
+   "b": 3.754574,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2018",
+   "a": 10.950029,
+   "b": 10.950029,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2019",
+   "a": 3.745668,
+   "b": 3.745668,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2019",
+   "a": 10.919804,
+   "b": 10.919804,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2020",
+   "a": 3.545254,
+   "b": 3.545254,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2020",
+   "a": 11.088938,
+   "b": 11.088938,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2021",
+   "a": 3.646317,
+   "b": 3.646317,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2021",
+   "a": 11.507789,
+   "b": 11.507789,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2022",
+   "a": 3.796226,
+   "b": 3.796226,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2022",
+   "a": 12.105977,
+   "b": 12.105977,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2023",
+   "a": 3.777164,
+   "b": 3.777164,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2023",
+   "a": 12.371954,
+   "b": 12.371954,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2024",
+   "a": 6.415362,
+   "b": 6.415362,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2024",
+   "a": 13.481238,
+   "b": 13.481238,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "commercial 2025",
+   "a": 7.875213,
+   "b": 7.875213,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "total 2025",
+   "a": 15.183284,
+   "b": 15.183284,
+   "how_a": "this file: the four classes summed",
+   "how_b": "this file: the utility's own total"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "Residential, change 2017 to 2025",
+   "a": 0.459393,
+   "b": 0.459393,
+   "how_a": "this file: the two years' rows summed and subtracted",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "Commercial, change 2017 to 2025",
+   "a": 4.208854,
+   "b": 4.208854,
+   "how_a": "this file: the two years' rows summed and subtracted",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "Industrial, change 2017 to 2025",
+   "a": -0.10309,
+   "b": -0.10309,
+   "how_a": "this file: the two years' rows summed and subtracted",
+   "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "omaha_utility_sales_by_class",
+   "figure": "Transportation, change 2017 to 2025",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the two years' rows summed and subtracted",
+   "how_b": "this file: a pivot by class and year"
   }
  ]
 }
