@@ -7,6 +7,9 @@ these parts. The desktop windows wire them into pages on Saturday.
 - **Nothing here was built or seen in a browser.** No site build, no dev server, no browser ran on this laptop (under
   2 GB of free memory). Every check below is static: the parts drawn to markup with react-dom/server, the node test
   runner, tsc. How a part looks on a screen is not known until a desktop window draws it.
+- **Seen since, elsewhere:** window 3 (chain 830) built Samuel's look B, inputs left, on `wip/c830-lookb` with these
+  parts and took pictures at 1280 and 390 px before and after (`lookb/README.md`, on main at 13:14 PST). Its wiring
+  is its own; this folder's `datacenters-look-a-inputs-left.patch` is the same layout, not the same lines.
 - **Branch:** `wip/c820-look`, merged with origin/main at 12:33 and again at 12:44 PST. Nothing landed. This file is meant for main and
   reaches it when the branch lands.
 - **New files only:** `site/components/look/` (seven parts, `index.ts`, `testkit.mjs`, eight test files) and, in this
