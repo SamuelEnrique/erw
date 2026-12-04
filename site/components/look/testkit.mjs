@@ -22,8 +22,10 @@ export const attr = (a, name) => (a.match(new RegExp(`\\s${name}="([^"]*)"`)) ??
 export const inner = (html, tag) => [...html.matchAll(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, "g"))].map((m) => m[1]);
 
 /** no em dash and no en dash, in the markup or in the source file */
+// the em dash and the en dash, by code point, so this file holds neither
+const LONG_DASH = new RegExp(`[${String.fromCharCode(0x2014, 0x2013)}]`);
 export function noDashes(text, where) {
-  assert.ok(!/[—–]/.test(text), `${where}: an em or en dash`);
+  assert.ok(!LONG_DASH.test(text), `${where}: an em or en dash`);
 }
 
 /** No box: no rounded corner, no shadow, no gradient, no capitals by style, no letter-spacing. */
