@@ -74,6 +74,7 @@ file). One line a breach: page, rule, fix.
 | B6 | `/grid/ercot`, `/cost-of-power` | figures in a table right-aligned in mono | 8 figures in IBM Plex Sans on `/grid/ercot` (the "720" column) and 5 left-aligned in sans on `/cost-of-power`: mono, right |
 | B7 | `/cost-of-power` | nothing under 12 px | 21 elements at 10 px beside the tips, besides B1: 12 px |
 | B8 | All grids | nothing under 12 px | 3 elements at 10 px (the header tips of the large-load table): 12 px |
+| B9 | `/start` | every number traces to its source, and one figure is one figure | "Tables 114" against `/about`'s 107 public tables: count as `/about` does (`site/lib/about.ts`, `open()`) |
 
 ### Window 2 (chain 805): Ask, Thesis, About, Data, Terms
 
@@ -86,6 +87,9 @@ file). One line a breach: page, rule, fix.
 | W5 | `/data` | six sizes | inline code at 12.3 and 17.5 px: 12 or 14 px |
 | W6 | `/data` | cardinal's three jobs | "model-extracted" (16 times, a `strong`) in cardinal: ink |
 | W7 | `/terms` | six sizes | the five summary points at 18 px: 16 px (the words of `/terms` are Samuel's and do not change) |
+
+Rows W1 to W4 and W6 are mended on `wip/c805-brand` (`ce3678e12`, chain 805, session 12409); W5 is left (inline code takes
+0.875 of its line by the site's tokens, which are window 1's); W7 waits for Samuel.
 
 ### Chain 810: Research, fixed on its branch (row 19, `85a02f188`)
 
@@ -121,6 +125,45 @@ Research first (the one page this chain may change); the other pages follow in t
 
 These are proposals for Samuel's ruling, not built; the day's frame itself already keeps them (one chart, direct
 labels, the source under it, no box).
+
+**`/start` (window 1).** [The page at 1280 px](brand-read/start-1280.png).
+
+1. **Six cards alike in a grid of three by two**, each a title, a line, "Try this" and three numbered steps: the
+   reader sees a form, not six tools. Change: one picture a tool (its own chart, as a reviewer will see it) and one
+   line, the steps behind the picture's link.
+2. **Four boxed counts open the page** (tables, rows, publishers, newest refresh), each with an "i" tip: figures about
+   the warehouse before any figure from it. Change: one sentence under the title, and the first thing below it today's
+   finding from Research once Samuel approves one.
+3. **Every card the same weight.** Change: the Grid and Datacenters, the two tools of the pitch, wide; the other four
+   smaller beneath.
+
+**The Grid tool, Mix view (window 1).** [The page at 1280 px](brand-read/grid-mix-1280.png).
+
+1. **A paragraph of table names and licenses in grey mono under the title** ("Tables read, with their licenses:
+   caiso_battery_storage public; ..."): the first thing a reviewer reads is a machine's list. Change: under one "Tables
+   and licenses" fold at the foot of the page.
+2. **Rows of boxed buttons**: four grids and fourteen EIA regions, each a bordered box. Change: the four grids as the
+   tabs they are; the regions as one select.
+3. **Three figures, then a grey paragraph under each, then a side panel of grey paragraphs** (Ask, stored answers): the
+   same rhythm everywhere and little emphasis. Change: the headline sentence alone in ink, the three figures without
+   their paragraphs (their words in the hover card), the side panel's notes under one fold.
+
+**Datacenters, Your load (window 1).** [The page at 1280 px](brand-read/cost-of-power-1280.png).
+
+1. **Every bar of the year chart is cardinal**, so none is highlighted (cardinal's job is the one series a chart
+   marks). Change: the bars ink, the last full year cardinal.
+2. **A key in the corner** ("Flat load", "Incomplete year") where section 6 asks for direct labels. Change: "2026, to
+   date" written on the hatched bar; the key goes.
+3. **The three figures under the headline repeat the headline's sentence**, each with a grey paragraph. Change: the
+   sentence and the chart carry them; the three boxes go, or keep only the bad month, which the sentence does not
+   give.
+
+**One figure two pages give differently.** `/start` says 114 tables; `/about` says 107. `/about` counts the tables a
+reader may see (chain 805 removed the licensed-only ones on 4 December); `/start` counts the whole catalogue. Change:
+`/start` counts as `/about` does (row B9 for window 1).
+
+The other pages (All grids, the Grid's other views, `/ask`, `/thesis`, `/about`, `/data`, `/terms`) follow in the next
+pass.
 
 ## For Samuel's ruling (defaults hold if you say nothing)
 
