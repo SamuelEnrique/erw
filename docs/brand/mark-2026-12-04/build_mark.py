@@ -147,7 +147,8 @@ def build():
         "erw-mark-bars-on-cardinal.svg": svg(f"0 0 {BOX} {BOX}", f'<rect width="{BOX}" height="{BOX}" fill="{CARDINAL}"/>' + bars(WHITE), "ERW"),
         "erw-lockup.svg": svg(f"0 0 {lock_w} {BOX}", bars(CARDINAL) + word(INK), "ERW"),
         "erw-lockup-on-cardinal.svg": svg(f"0 0 {lock_w} {BOX}", f'<rect width="{lock_w}" height="{BOX}" fill="{CARDINAL}"/>' + bars(WHITE) + word(WHITE), "ERW"),
-        "erw-favicon.svg": svg(f"0 0 {BOX} {BOX}", f'<rect width="{BOX}" height="{BOX}" rx="{num(TILE_RX)}" fill="{CARDINAL}"/>' + bars(WHITE), "ERW"),
+        # the tile's radius is written whole (9.375): it is the old icon's 3 of 32, not a rounded figure
+        "erw-favicon.svg": svg(f"0 0 {BOX} {BOX}", f'<rect width="{BOX}" height="{BOX}" rx="{TILE_RX}" fill="{CARDINAL}"/>' + bars(WHITE), "ERW"),
     }
     record = {"box": BOX, "x": X, "bars": [{"y": y, "width": w, "height": H, "rx": RX} for y, w in BARS], "gap": GAP,
               "word_x": word_x, "baseline": BOTTOM, "cap_height": BOTTOM - TOP, "word_ink_width": round(width, 2),
