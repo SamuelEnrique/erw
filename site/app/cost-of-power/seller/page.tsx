@@ -237,7 +237,7 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
             ) : null}
             {held.length === 0 ? (
               <p className="mb-6 border border-rule bg-paper px-3 py-2 text-sm" role="status" data-seller2-none="1">
-                No month of {a.name.toLowerCase()} is held for {g.name}{atHub ? ` at ${hubAt(hub.id)}` : ""}, so no number is shown{x.asset === "solar" && iso === "nyiso" ? ": EIA-930 itemizes no solar generation for New York" : ""}.
+                No month of {a.name.toLowerCase()} is held for {g.name}{atHub ? ` at ${hubAt(hub.id)}` : ""}, so no number is shown{x.asset === "solar" && iso === "nyiso" ? ": EIA-930 itemized no solar generation for New York before 23 November 2026" : ""}.
               </p>
             ) : null}
 

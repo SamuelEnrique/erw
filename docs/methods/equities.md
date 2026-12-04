@@ -6,6 +6,8 @@ Energy Research Warehouse (ERW), method note written in session 10000 (chain 701
 
 Builder: `warehouse/derived/equity_page_files.py` (no request; warehouse tables only), a daily step of the data machine. It writes `site/data/equities/index.json`, `board.json` and `energy_prices.json`.
 
+- **1 December 2026** (session 12006): 306 companies; NorthWestern Energy Group, Inc. (NWE) is not in the day's list. The
+  count follows the directory's own list from day to day.
 - **What changed on 27 November 2026** (session 11403, the equities audit, finding 9: this section had not said so).
   Since the owner's ruling of 26 November gave the SEC a contact address, `index.json` lists 307 companies by the
   written rule ("The universe" below), 243 of them with their filed statements, one series file each under `series/`;

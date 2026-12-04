@@ -115,7 +115,9 @@ class TheListsAndTheChecks(unittest.TestCase):
             self.assertIn(p["place"], listed)
             for h in p["horizons"]:
                 self.assertEqual(h["forecast_columns"][:5], ["ts_utc", "local_hour", "erw", "lo", "hi"], p["place"])
-                self.assertEqual(h["forecast"] is not None, bool(h["shown"]), p["place"])
+                # a method shown has its forecast, or the reason it has none that day (warehouse/predict/ahead.py: the
+                # hours it reads are missing; the page counts it among the hidden): session 12006
+                self.assertEqual(h["forecast"] is not None, bool(h["shown"]) and not h.get("forecast_held"), p["place"])
 
     def test_no_em_dash(self):
         for parts in NEW:
