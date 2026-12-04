@@ -78,7 +78,9 @@ class Analysis(unittest.TestCase):
                         n += 1
         # session 11200 (done-line request 591): eight since 28 November 2026; the impact card's two control figures
         # are SPP South Hub's now, not NYISO's held ones
-        self.assertEqual(n, 8)
+        # chain 805 (window 3's hostile read, L5 and L10): three since 4 December 2026; gas_sets_price's ISO-NE callout and
+        # peak_hour_grids's two NYISO callouts are CAISO's and SPP's figures now, only batteries_lunch_grids names a held grid
+        self.assertEqual(n, 3)
 
     def test_before_the_day_nothing_is_held(self):
         self.assertEqual(held_grids("2026-10-20"), set())

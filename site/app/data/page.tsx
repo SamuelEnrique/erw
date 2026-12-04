@@ -7,13 +7,14 @@ import { NoData } from "@/components/NoData";
 import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { catalogue } from "@/lib/data";
+import { open } from "@/lib/about";  // session 12410 (M3, S1): the one count of tables with public rows
 import { count, day, utc } from "@/lib/format";
 import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
 import { Tip } from "@/components/tool/ToolPage";
-import { NOTE_NOT_LISTED, notesByTool, publishers } from "@/lib/datasources";
+import { notesByTool, publishers } from "@/lib/datasources";
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { PACKAGES_CITATION, PACKAGES_HELD, PACKAGES_LEAD, PANELS, oneLineCalls, refusal, shapeOf, verdictOf } from "@/lib/packages";  // sessions 1007, 1008
@@ -33,18 +34,29 @@ function dictionary(md: string): string {
   return a < 0 ? "" : md.slice(a, b < 0 ? undefined : b).replace(/^## /gm, "### ");
 }
 
+/** Session 12410 (window 3's hostile read M4): a table's one status on its row, from the license record: "license needed"
+ * (lib/license.ts), else the packages' verdict for a table that is not public ("unsettled", lib/packages.ts), else the
+ * catalogue's license. The License, Download and In your tools columns all say it. */
+function rowStatus(r: { table_name: string; license: string }): string {
+  if (licenseNeeded(r.table_name)) return LICENSE_NEEDED;
+  if (refusal(r.table_name)) return verdictOf(r.table_name);
+  return r.license;
+}
+
 export default async function Data() {
   const cat = await attempt(catalogue);
-  const pubs = publishers(DOCS.sources, cat.ok ? cat.data : []);
+  // session 12410 (window 3's hostile read M5): each source's license from the license record (lib/datasources.ts sourceLicense)
+  const pubs = publishers(DOCS.sources, cat.ok ? cat.data : [], DOCS.license_verdicts ?? []);
   const byTool = notesByTool();
-  const notes = Object.entries(DOCS.methods).filter(([slug]) => !NOTE_NOT_LISTED.test(slug));
+  // session 12410 (M9): the list of every method note is gone, for every reader, as window2.md planned: the page is
+  // static (revalidate) and reading the reviewer's cookie here would make it dynamic; the notes by tool stay
   return (
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
           grey under the title are in the tip, unchanged */}
       <h1 className="mb-1 font-serif text-3xl text-accent">Data and methods</h1>
       <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug">
-        Every public table, the publisher it comes from, and how each tool computes what it shows.
+        Every table in the site&apos;s catalogue, the publisher it comes from, and how each tool computes what it shows.
         <Tip label="what is listed" id="data-listed">
           The public tables in the site&apos;s live catalogue. Each table is one of three shapes (series, entities, events), in UTC, with the
           source report and retrieval time in its header lines, and on each row where the table has the columns{" "}
@@ -97,19 +109,11 @@ export default async function Data() {
             </div>
           ))}
         </dl>
-        <details className="mt-5 text-sm">
-          <summary className="cursor-pointer">Every method note ({count(notes.length)}), one for each table and tool</summary>
-          <ul className="mt-2 columns-1 gap-8 sm:columns-2 lg:columns-3">
-            {notes.map(([slug, md]) => (
-              <li key={slug} className="break-inside-avoid py-0.5">
-                <Link href={`/data/methods/${slug}`}>{title(md) || slug}</Link>
-              </li>
-            ))}
-          </ul>
-        </details>
       </Section>
 
-      <Section title="Tables" id="coverage" aside={cat.ok ? <>{count(cat.data.length)} public tables</> : null}>
+      {/* session 12410 (window 3's hostile read M3 and S1): one count with About and Start (lib/about.ts open): the tables with
+          public rows, and the rest held whole for a license, not called public */}
+      <Section title="Tables" id="coverage" aside={cat.ok ? <span data-data-counts="1">{count(cat.data.length)} tables: {count(open(cat.data).length)} with public rows, {count(cat.data.length - open(cat.data).length)} held for a license</span> : null}>
         {!cat.ok ? (
           <NoData what="the coverage table" reason={cat.reason} />
         ) : (
@@ -158,6 +162,8 @@ export default async function Data() {
                     <td className="py-1 pr-3 text-xs">
                       {licenseNeeded(r.table_name) ? (
                         <span title={`${licensePublishers(r.table_name).join("; ")}: the publisher's own page asks for permission; none is recorded yet`}>{LICENSE_NEEDED}</span>
+                      ) : refusal(r.table_name) ? (
+                        <span title="The license record has not settled this table's terms; it is not public until it does">{rowStatus(r)}</span>
                       ) : (
                         r.license
                       )}
@@ -166,21 +172,23 @@ export default async function Data() {
                       {r.tier ? (isModelExtracted(r.tier) ? <strong className="font-semibold">{TIER_LABEL[r.tier]}</strong> : TIER_LABEL[r.tier] ?? r.tier) : ""}
                     </td>
                     <td className="py-1 pr-3 text-xs whitespace-nowrap">
+                      {/* session 12410 (window 3's hostile read M4, M11): a table not public is held, never linked; no row links
+                          Redivis until version 1 is released */}
                       {licenseNeeded(r.table_name) ? (
                         <span className="text-muted">Held: license needed</span>
+                      ) : refusal(r.table_name) ? (
+                        <span className="text-muted">Held: {rowStatus(r)}</span>
                       ) : r.in_live_set === "yes" ? (
                         <a href={`/api/download?table=${r.table_name}`}>Download CSV</a>
                       ) : (
-                        <a href={site.redivis.url} title="On Redivis where version 1's list marks the table in version 1, not yet where it marks it held; version 1 is pending release">
-                          Redivis
-                        </a>
+                        <span className="text-muted" title="Not in the site's live set; Redivis version 1 is pending release">Not yet released</span>
                       )}
                     </td>
                     {/* session 1008: the three one-line calls (lib/packages.ts), or the packages' refusal of a table not public */}
                     <td className="py-1 pr-3 text-xs whitespace-nowrap" data-tool-lines={r.table_name}>
                       {refusal(r.table_name) ? (
                         <details>
-                          <summary className="cursor-pointer text-muted">Not public ({verdictOf(r.table_name)})</summary>
+                          <summary className="cursor-pointer text-muted">Not public ({rowStatus(r)})</summary>
                           <p className="mt-1 w-64 whitespace-normal break-words">{refusal(r.table_name)}</p>
                         </details>
                       ) : (

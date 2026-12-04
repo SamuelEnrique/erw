@@ -99,7 +99,7 @@ export function AskForm({ grid = null, initial = "", placeholder, examples = [] 
           <p className="mb-4 whitespace-pre-wrap leading-relaxed">{res.answer}</p>
           {(res.nearest ?? []).length ? (
             <div className="mb-3 border border-rule bg-panel px-3 py-2 text-sm" data-nearest={res.nearest!.length}>
-              <div className="mb-1 text-xs uppercase tracking-wide text-muted">{res.status === "not_in_warehouse" ? "The nearest thing the warehouse does hold" : "The tables read for this question"}</div>
+              <div className="mb-1 text-xs text-muted">{res.status === "not_in_warehouse" ? "The nearest thing the warehouse does hold" : "The tables read for this question"}</div>
               <ul>{res.nearest!.map((x) => <li key={x.table} className="py-0.5"><Link href={`/data#${x.table}`} className="font-mono" gate="plain">{x.table}</Link>: {x.holds}</li>)}</ul>
             </div>
           ) : null}

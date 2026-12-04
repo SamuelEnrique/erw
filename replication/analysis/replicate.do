@@ -201,7 +201,7 @@ scalar bch_y2025_sat_curt_hours = r(N)
 
 * ---------------------------------------------------------------- 4. Hours priced below gas's fuel cost (gas_sets_price)
 
-* ERCOT's share of hours below Henry Hub times 7.0 (and 6.5 and 8.0) in the first year and the last full year. ISO-NE's figures on the page are "license needed".
+* ERCOT's share of hours below Henry Hub times 7.0 (and 6.5 and 8.0) in the first year and the last full year, and CAISO's and SPP's in the last full year.
 
 import delimited using "$csv/erw_2026_gas_share_hours.csv", varnames(5) rowrange(6) stringcols(_all) clear
 
@@ -240,6 +240,16 @@ scalar gsp_ercot_last_hr6p5 = r(mean)
 summarize share_below_hr8 if grid == "ercot" & year == scalar(y_last)
 
 scalar gsp_ercot_last_hr8 = r(mean)
+
+* Chain 805: CAISO's and SPP's share in the last full year, read from the hub history since July 2023.
+
+summarize share_below_hr7 if grid == "caiso" & year == scalar(y_last)
+
+scalar gsp_caiso_last = r(mean)
+
+summarize share_below_hr7 if grid == "spp" & year == scalar(y_last)
+
+scalar gsp_spp_last = r(mean)
 
 * ---------------------------------------------------------------- 5. The impact of an event on a series (impact_study)
 
@@ -341,7 +351,7 @@ scalar npw_ercot_west_last_share = r(mean)
 
 * ---------------------------------------------------------------- 7. The peak hour moved, by grid (peak_hour_grids)
 
-* ERCOT's share of days peaking 17:00 to 21:59 in its first year held and its last full year held, and its solar fleet at the end of that year; the rows of hour 0 hold each year's figures. NYISO's figures on the page are "license needed".
+* ERCOT's share of days peaking 17:00 to 21:59 in its first year held and its last full year held, and its solar fleet at the end of that year; the rows of hour 0 hold each year's figures. CAISO's beside it.
 
 import delimited using "$csv/erw_2026_grids_peak_hour_solar.csv", varnames(5) rowrange(6) stringcols(_all) clear
 
@@ -364,6 +374,28 @@ destring solar_mw_yearend, replace force
 summarize year
 
 scalar y_this = r(max)
+
+* Chain 805: CAISO's share in its first full year (300 days or more; 2023 is a part-year) and its last year held, and its fleet that year.
+
+summarize year if grid == "caiso" & hour == 0 & n_days >= 300 & n_days < . & year < scalar(y_this)
+
+scalar y_c0 = r(min)
+
+summarize year if grid == "caiso" & hour == 0 & n_days < . & n_days != 0 & year < scalar(y_this)
+
+scalar y_cl = r(max)
+
+summarize share_evening_pct if grid == "caiso" & hour == 0 & year == scalar(y_c0)
+
+scalar phg_caiso_full0_evening_pct = r(mean)
+
+summarize share_evening_pct if grid == "caiso" & hour == 0 & year == scalar(y_cl)
+
+scalar phg_caiso_last_evening_pct = r(mean)
+
+summarize solar_mw_yearend if grid == "caiso" & hour == 0 & year == scalar(y_cl)
+
+scalar phg_caiso_last_solar_mw = r(mean)
 
 keep if grid == "ercot" & hour == 0 & n_days < . & n_days != 0
 
@@ -415,6 +447,10 @@ destring unknown_gw, replace force
 
 destring unknown_pct, replace force
 
+destring ended_gw, replace force
+
+destring withdrawn_of_ended_pct, replace force
+
 destring cdc_marriage_rate_per_1000, replace force
 
 destring cdc_divorce_rate_per_1000, replace force
@@ -431,11 +467,13 @@ summarize operational_pct if technology == "All technologies"
 
 scalar qd_operational_pct = r(mean)
 
-summarize withdrawn_pct if technology != "All technologies"
+* Chain 805: technologies ranked on the MW whose request ended, withdrawn or operating.
 
-scalar qd_worst_withdrawn_pct = r(max)
+summarize withdrawn_of_ended_pct if technology != "All technologies"
 
-scalar qd_best_withdrawn_pct = r(min)
+scalar qd_worst_withdrawn_of_ended_pct = r(max)
+
+scalar qd_best_withdrawn_of_ended_pct = r(min)
 
 summarize cdc_divorce_rate_per_1000 if technology == "All technologies"
 
@@ -645,6 +683,10 @@ replace replication = scalar(gsp_ercot_last_hr6p5) if card == "gas_sets_price" &
 
 replace replication = scalar(gsp_ercot_last_hr8) if card == "gas_sets_price" & field == "ercot_last_hr8"
 
+replace replication = scalar(gsp_caiso_last) if card == "gas_sets_price" & field == "caiso_last"
+
+replace replication = scalar(gsp_spp_last) if card == "gas_sets_price" & field == "spp_last"
+
 replace replication = scalar(imp_series_pre) if card == "impact_study" & field == "series_pre"
 
 replace replication = scalar(imp_series_post) if card == "impact_study" & field == "series_post"
@@ -675,15 +717,21 @@ replace replication = scalar(phg_ercot_last_evening_pct) if card == "peak_hour_g
 
 replace replication = scalar(phg_ercot_last_solar_mw) if card == "peak_hour_grids" & field == "ercot_last_solar_mw"
 
+replace replication = scalar(phg_caiso_full0_evening_pct) if card == "peak_hour_grids" & field == "caiso_full0_evening_pct"
+
+replace replication = scalar(phg_caiso_last_evening_pct) if card == "peak_hour_grids" & field == "caiso_last_evening_pct"
+
+replace replication = scalar(phg_caiso_last_solar_mw) if card == "peak_hour_grids" & field == "caiso_last_solar_mw"
+
 replace replication = scalar(qd_withdrawn_pct) if card == "queue_divorce" & field == "withdrawn_pct"
 
 replace replication = scalar(qd_requested_gw) if card == "queue_divorce" & field == "requested_gw"
 
 replace replication = scalar(qd_operational_pct) if card == "queue_divorce" & field == "operational_pct"
 
-replace replication = scalar(qd_worst_withdrawn_pct) if card == "queue_divorce" & field == "worst_withdrawn_pct"
+replace replication = scalar(qd_worst_withdrawn_of_ended_pct) if card == "queue_divorce" & field == "worst_withdrawn_of_ended_pct"
 
-replace replication = scalar(qd_best_withdrawn_pct) if card == "queue_divorce" & field == "best_withdrawn_pct"
+replace replication = scalar(qd_best_withdrawn_of_ended_pct) if card == "queue_divorce" & field == "best_withdrawn_of_ended_pct"
 
 replace replication = scalar(qd_cdc_divorce_rate) if card == "queue_divorce" & field == "cdc_divorce_rate"
 

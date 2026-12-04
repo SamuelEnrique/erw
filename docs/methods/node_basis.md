@@ -4,8 +4,8 @@ Tables: `node_basis_daily`, `node_basis_summary`, `ercot_node_prices_hourly` (se
 
 Two derived public tables, `node_basis_daily` and `node_basis_summary`, built by `warehouse/derived/node_basis.py`
 (session 358, the chain of 20 October 2026), and one internal table of hourly prices behind them,
-`ercot_node_prices_hourly`. They answer the node item of three packs: the battery's item 4, the generator's item 5 and
-the datacenter's item 6 (section 6 of each): every page prices at a hub or a zone, and a project is paid at its own
+`ercot_node_prices_hourly`. They answer the node item of three review packs, the datacenter's item 6 among them (section 6
+of each): every page prices at a hub or a zone, and a project is paid at its own
 settlement point.
 
 ## The tables' shape (written before the tables, for the code machine)
@@ -73,7 +73,7 @@ Session 2389: as held on 24 October 2026, 499,728 rows over 236 storage settleme
 
 ## The hub
 
-The basis is taken against `HB_HUBAVG`, the hub average at which the battery and generator pages price ERCOT, for
+The basis is taken against `HB_HUBAVG`, the hub average at which the cost of power tools price ERCOT, for
 every point. ERCOT assigns each resource node to a load zone and a hub in its settlement point list (NP4-160-SG); the
 ERW does not hold that list, so a point's own zone and zonal hub are not written, and its coordinates are not held
 either. Taking the list is a new source, a ruling for Samuel.
@@ -140,7 +140,7 @@ per point the mean over its days, against `HB_HUBAVG`, USD per MWh:
 
 The hub's own four-hour spread over those days: 47.26. Real time, 28 September to 18 October 2026 (20 days): the
 hub's spread 50.75; storage points' median spread 62.08 (76.3 percent wider than the hub), median basis 3.14. Over
-the one week the battery pack quoted (28 September to 4 October), the storage points' median real-time spread is 44.11
+the one week a review pack quoted (28 September to 4 October), the storage points' median real-time spread is 44.11
 against the pack's 44.29 (the pack's figure took 16 dearest and cheapest 15-minute intervals, this table four hours of
 hourly means).
 

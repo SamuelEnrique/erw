@@ -46,7 +46,8 @@ class RedivisHoldsWhatItsListMarks(unittest.TestCase):
                      'title="On Redivis; version 1 is pending release"', "The ERCOT yearly history and the EIA-860M operating and planned generator tables are on Redivis only"):
             self.assertNotIn(gone, page)
         self.assertIn("marks the table in version 1; a table the list marks held is not on Redivis yet (the account&apos;s storage is full). On Redivis, version 1 is pending release.", page)
-        self.assertIn("On Redivis where version 1's list marks the table in version 1, not yet where it marks it held; version 1 is pending release", page)
+        # session 12410 (hostile read M11): no row links Redivis until version 1 is released; the row says so in plain text
+        self.assertIn("title=\"Not in the site's live set; Redivis version 1 is pending release\">Not yet released</span>", page)
         self.assertIn("The tables version 1&apos;s list marks in version 1, full history, versioned:", page)
         self.assertIn("the ERCOT yearly history is not in the live set and, version 1&apos;s list marking it held, not yet on the dataset linked here.", page)
 

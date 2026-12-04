@@ -22,6 +22,8 @@ export type Docs = {
   // /data/licenses. Absent in a bundle built before session 471
   licenses?: string;
   license_verdicts?: { key: string; verdict: string; if_commercial: string; note: string }[];
+  // session 12410: each table's publishers through its parents (warehouse/metadata/license_tables.csv). Absent in a bundle built before
+  table_publishers?: Record<string, string[]>;
   methods: Record<string, string>;
   // session 15: warehouse/metadata/run_status.csv rows for EIA-930 that are not ok (gaps, failures)
   run_status_eia930: { run_id: string; table: string; market: string; status: string; detail: string }[];

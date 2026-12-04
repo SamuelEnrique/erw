@@ -53,6 +53,15 @@ for p in ("warehouse/connectors", "warehouse/news", "warehouse/chat", "warehouse
     sys.path.insert(0, os.path.join(ROOT, p))
 import iso_prices as ip  # noqa: E402
 from voice import VOICE_NOTE  # noqa: E402
+from pages import LICENSED_HOSTS  # noqa: E402
+
+# Session 12410 (window 3's hostile read T3 and T4): hosts the web search never returns. The licensed databases the
+# fetcher already refuses (pages.py LICENSED_HOSTS: their figures come only through the user's own account), and the
+# report mills whose market sizes the five runs of 4 December cited (marketintelo.com's in R2; verifiedmarketreports.com
+# behind R3's Series C for a public company). A data vendor's public page stays readable and labeled (the owner's
+# ruling of 8 October 2026, pages.py VENDORS).
+REPORT_MILLS = ("marketintelo.com", "dataintelo.com", "verifiedmarketreports.com", "market.us")
+SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 
 SEARCH_USD = 10 / 1000
 # Session 30 (Part B5): the bill toward USD 1. One automatic retry per call (the SDK's default is two); at most
@@ -137,7 +146,8 @@ class Researcher:
         import tools as erw_tools_mod
         m = model or self.model
         small = "haiku" in m
-        tools = [{"type": "web_search_20250305" if small else "web_search_20260209", "name": "web_search", "max_uses": max_searches}]
+        tools = [{"type": "web_search_20250305" if small else "web_search_20260209", "name": "web_search", "max_uses": max_searches,
+                  "blocked_domains": SEARCH_BLOCKED}]
         if erw_tools:
             tools = [dict(t) for t in erw_tools_mod.TOOLS] + tools
         msgs = [{"role": "user", "content": prompt}]
@@ -328,7 +338,8 @@ write "not disclosed". An estimate is written as "estimate: <value>" with its ar
 any row you cannot source. Plain, precise, no hype.
 Capital rows: investors_spans are exact quotes, copied from the cited passages, that name each investor; date_span is the
 exact quote that gives the date. A field without its quote is left empty.
-Landscape: public companies (listed on an exchange) belong on Incumbents, not Landscape."""
+Landscape: public companies (listed on an exchange) belong on Incumbents, not Landscape.
+Capital: a company listed on an exchange has no Seed, Series or other venture round; leave out any such row for it."""
 
 
 # ---------------------------------------------------------------------------------------------
@@ -342,6 +353,15 @@ def check_numbers(r, text, ids, log, where):
         return text
     pool = r.texts_of(ids)
     bad = chat_ask.unverified(text, pool) if pool else re.findall(r"\d[\d,.]*", text)
+    # session 12410 (window 3's hostile read T11): a number inside an identifier (CVE-2022-29303, a docket number) is a
+    # name, not a figure; and a fact (a trend's, or the sentence at the head of a tab: "fact" in `where`) none of whose
+    # figures a cited source holds is not kept with its figures tagged
+    ident = {n for m in re.findall(r"\b[A-Z][A-Za-z]*-\d+(?:-\d+)+\b", text) for n in re.findall(r"\d+", m)}
+    bad = [b for b in bad if b.replace(",", "") not in ident]
+    figures = [n for n in re.findall(r"\d[\d,.]*", text) if n.rstrip(".,").replace(",", "") not in ident]
+    if bad and pool and "fact" in where and len({b.rstrip(".,") for b in bad}) >= len({f.rstrip(".,") for f in figures}):
+        log(f"    {where}: no number in it is in the cited sources {bad[:6]}; written as not confirmed")
+        return "not confirmed"
     if bad:
         log(f"    {where}: numbers not in the cited sources {bad[:6]}; written as not confirmed")
         return "not confirmed" if len(text) < 40 or not pool else text + f" (not confirmed: {', '.join(bad[:4])})"
@@ -413,6 +433,179 @@ def capital_checked(r, x, log):
     if investors != (x["investors"] or "") or date != x["date"]:
         log(f"    capital {x['company']}: date {x['date']!r} -> {date!r}; investors {x['investors']!r} -> {investors!r}")
     return date, investors
+
+
+# Session 12410 (window 3's hostile read T1): R3's Capital tab wrote "a 150 USD million Series C for SolarEdge in 2025",
+# a company the same report's Incumbents tab gives as public (SEDG), from a report mill's page. Nothing compared a round's
+# kind with the company's status. A venture round (pre-seed, seed, a Series, venture) for a listed company is dropped:
+# listed when the report's own incumbents give it a ticker or a kind that says public or listed, or when the SEC's list of
+# tickers (warehouse/raw/sec_edgar/company_tickers_exchange_*.json, the newest, written by connectors/sec_edgar.py) has it
+# on an exchange.
+VENTURE = re.compile(r"\b(pre-?seed|seed|series|venture)\b", re.I)
+LISTED_KIND = re.compile(r"\b(public(ly)?|listed|exchange|NASDAQ|NYSE|TSX|LSE)\b", re.I)
+NOT_LISTED = re.compile(r"\b(private(ly)?|not (publicly )?(listed|traded)|unlisted|pre-IPO)\b", re.I)
+TICKER = re.compile(r"(?:[A-Za-z]+\s*:\s*)?[A-Z][A-Z0-9.\-]{0,9}")
+CORP_WORDS = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "plc", "llc", "lp", "holdings",
+              "holding", "group", "sa", "ag", "nv", "se", "the", "technologies", "technology"}
+SEC_EXCHANGES = {"NYSE", "Nasdaq", "CBOE", "TXSE"}
+_SEC = {}
+
+
+def corp_keys(name):
+    """A company name's keys for matching: casefolded words without the corporate suffixes, the whole name without its
+    brackets and each bracket's content ("Alphabet (Google)" gives alphabet and google; "SOLAREDGE TECHNOLOGIES, INC."
+    gives solaredge)."""
+    name = (name or "").replace("&", " and ")
+    parts = [re.sub(r"\(.*?\)", " ", name)] + re.findall(r"\((.*?)\)", name)
+    keys = set()
+    for p in parts:
+        words = [w for w in re.sub(r"[^\w]+", " ", p.casefold()).split() if w not in CORP_WORDS]
+        if words:
+            keys.add(" ".join(words))
+    return keys
+
+
+def sec_listed():
+    """{name key: "TICKER on Exchange"} from the newest SEC list of tickers on this machine; {} when none is held."""
+    if "map" in _SEC:
+        return _SEC["map"]
+    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
+    out = {}
+    if files:
+        with open(os.path.join(d, files[-1]), encoding="utf-8") as f:
+            t = json.load(f)
+        for row in t.get("data", []):
+            rec = dict(zip(t.get("fields", []), row))
+            if rec.get("exchange") in SEC_EXCHANGES:
+                for k in corp_keys(rec.get("name")):
+                    out.setdefault(k, f"{rec.get('ticker')} on {rec.get('exchange')}, SEC list of tickers {files[-1][-13:-5]}")
+    _SEC["map"] = out
+    return out
+
+
+def player_listed(p):
+    """Why an incumbent row says its company is listed ("" when it does not): a ticker, or a kind that says so."""
+    tk = (p.get("ticker") or "").strip()
+    if TICKER.fullmatch(tk) and tk.upper() not in ("NA", "NONE", "TBD"):
+        return f"ticker {tk} in the report's Incumbents"
+    words = f"{p.get('kind', '')} {p.get('status', '')}"
+    if LISTED_KIND.search(words) and not NOT_LISTED.search(words):
+        return f"{' '.join(words.split())} in the report's Incumbents"
+    return ""
+
+
+def listed_rounds(rounds, players, log, sec=None):
+    """The Capital rows without a venture round for a listed company, each dropped row logged with its reason."""
+    sec = sec_listed() if sec is None else sec
+    listed = {}
+    for p in players or []:
+        why = player_listed(p)
+        if why:
+            for k in corp_keys(p.get("name")):
+                listed.setdefault(k, why)
+    kept = []
+    for x in rounds or []:
+        if VENTURE.search(x.get("kind") or ""):
+            keys = corp_keys(x.get("company"))
+            why = next((listed[k] for k in keys if k in listed), "") or next((sec[k] for k in keys if k in sec), "")
+            if why:
+                log(f"    capital {x.get('company')}: a {x.get('kind')} round for a listed company ({why}); dropped")
+                continue
+        kept.append(x)
+    return kept
+
+
+# Session 12410 (window 3's hostile read T5): the five reports' Incumbents wrote "HY" for Hitachi (Hyster-Yale's ticker),
+# "GE" for a grid-software GE, "not applicable" for GE Vernova (GEV), "not disclosed" for Talen (TLN) and "private" for Tigo
+# (TYGO on Nasdaq). After the incumbents are written, a company whose name, less its corporate suffixes, is the name of an
+# exchange-listed company in the SEC's list of tickers takes that ticker, and a kind that calls it private is replaced; a
+# ticker the SEC's list does not hold for that name (held by another company, or by none) is blanked, never guessed.
+def sec_tickers():
+    """{TICKER: company name} from the newest SEC list of tickers on this machine, every exchange; {} when none is held."""
+    if "tickers" in _SEC:
+        return _SEC["tickers"]
+    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
+    out = {}
+    if files:
+        with open(os.path.join(d, files[-1]), encoding="utf-8") as f:
+            t = json.load(f)
+        for row in t.get("data", []):
+            rec = dict(zip(t.get("fields", []), row))
+            if rec.get("ticker"):
+                out.setdefault(str(rec["ticker"]).upper(), rec.get("name") or "")
+    _SEC["tickers"] = out
+    return out
+
+
+def incumbents_checked(players, log, sec=None, tickers=None):
+    """The Incumbents rows with each listed company's ticker and status from the SEC's list of tickers, each change logged.
+    A name matches only exactly, less its corporate suffixes and any bracket (corp_keys of the name outside brackets); a
+    written ticker is kept when the SEC's list holds it for a company whose name begins with the same word, else blanked."""
+    sec = sec_listed() if sec is None else sec
+    tickers = sec_tickers() if tickers is None else tickers
+    if not tickers:      # a machine without the list (the GitHub runner): nothing is blanked for want of it
+        if players:
+            log("    incumbents: no SEC list of tickers on this machine; tickers and status as written")
+        return [dict(p) for p in players or []]
+    out = []
+    for p in players or []:
+        p = dict(p)
+        name = p.get("name") or ""
+        keys = corp_keys(re.sub(r"\(.*?\)", " ", name))
+        hit = next((sec[k] for k in sorted(keys) if k in sec), "")
+        old = (p.get("ticker") or "").strip()
+        if hit:
+            tk = hit.split(" on ", 1)[0]
+            ex = hit.split(" on ", 1)[1].split(",", 1)[0] if " on " in hit else ""
+            if old != tk:
+                log(f"    incumbent {name}: ticker {old!r} -> {tk!r} ({hit})")
+                p["ticker"] = tk
+            kind = p.get("kind") or ""
+            if NOT_LISTED.search(kind) or not kind.strip():
+                p["kind"] = f"listed on {ex}" if ex else "listed"
+                log(f"    incumbent {name}: kind {kind!r} -> {p['kind']!r} ({hit})")
+        elif TICKER.fullmatch(old) and old.upper() not in ("NA", "NONE", "TBD"):
+            tk = old.split(":", 1)[-1].strip().upper()
+            holder = tickers.get(tk, "")
+            first = {k.split()[0] for k in keys}
+            if not holder or not first & {k.split()[0] for k in corp_keys(holder)}:
+                why = f"held by {holder} in the SEC list of tickers" if holder else "in no SEC list of tickers"
+                log(f"    incumbent {name}: ticker {old!r} is {why}; blanked")
+                p["ticker"] = ""
+        out.append(p)
+    return out
+
+
+# Session 12410 (window 3's hostile read T13): R1's Capital wrote "an estimated 4 billion USD in Meta nuclear partnerships"
+# from a source that gives "combined 4 GW": the number check passed the bare 4. An amount in a currency is kept only when a
+# cited passage writes its number near that currency's word or sign; else it is written as not disclosed, and logged.
+CURRENCY_RX = {"USD": r"\$|(?<![A-Za-z])USD(?![A-Za-z])|_usd\b|\bdollars?\b",
+               "EUR": r"€|(?<![A-Za-z])EUR(?![A-Za-z])|_eur\b|\beuros?\b",
+               "GBP": r"£|(?<![A-Za-z])GBP(?![A-Za-z])|_gbp\b|\bpounds?\b"}
+CURRENCY_NEAR = 25
+
+
+def amount_in_currency(r, x, log):
+    """The row's amount, or "not disclosed" when a figure of it is in no cited passage within CURRENCY_NEAR characters of
+    its currency's word or sign. An amount without a figure, or in a currency not in CURRENCY_RX, is returned as it is."""
+    amt, cur = (x.get("amount") or "").strip(), (x.get("currency") or "").strip().upper()
+    if not re.search(r"\d", amt):
+        return amt
+    code = cur if cur in CURRENCY_RX else next((c for c, rx in CURRENCY_RX.items() if re.search(rx, amt, re.I)), "")
+    if not code:
+        return amt
+    rx = re.compile(CURRENCY_RX[code], re.I)
+    pool = re.sub(r"(?<=\d),(?=\d{3})", "", " ".join(r.texts_of(x.get("sources"))))
+    for n in dict.fromkeys(re.findall(r"\d[\d,]*(?:\.\d+)?", amt)):
+        n = n.replace(",", "")
+        near = any(rx.search(pool[max(0, m.start() - CURRENCY_NEAR):m.end() + CURRENCY_NEAR])
+                   for m in re.finditer(rf"(?<![\d.]){re.escape(n)}(?!\d|\.\d)", pool))
+        if not near:
+            log(f"    capital {x.get('company')}: {n} of {amt!r} is not written beside {code} in a cited passage; written as not disclosed")
+            return "not disclosed"
+    return amt
 
 
 def confidence(c):
@@ -915,16 +1108,20 @@ def write_book(book, r, sheets, pol, licensed, args, log):
     book.table(ws, ["Company", "What it does", "Founders", "Stage", "Raised", "Location", "Signal", "Sources",
                     "Confidence (0 to 100)"], rows, srcs)
     book.sources_line(ws, [i for x in srcs for i in x], r)
+    # session 12410 (T5): each listed incumbent's ticker and status from the SEC's list of tickers, before Capital reads them
+    if sheets.get("incumbents", {}).get("players"):
+        sheets["incumbents"] = dict(sheets["incumbents"], players=incumbents_checked(sheets["incumbents"]["players"], log))
     # Capital
     ws = book.sheet("Capital", "Capital")
     cap = sheets["capital"]
     book.bar(ws, "Rounds, project finance and M&A")
     book.para(ws, "Fact:", check_numbers(r, cap["fact"], cap["fact_sources"], log, "capital fact"))
     rows, srcs = [], []
-    for x in cap["rounds"]:
+    for x in listed_rounds(cap["rounds"], sheets.get("incumbents", {}).get("players", []), log):
         if not x["sources"]:
             continue
         date, investors = capital_checked(r, x, log)
+        x = dict(x, amount=amount_in_currency(r, x, log))      # session 12410 (T13): an amount its source writes in the currency
         rows.append([date, x["company"], x["kind"], check_numbers(r, x["amount"], x["sources"], log, f"{x['company']} amount")
                      or "not disclosed", x["currency"], investors, ", ".join(x["sources"])])
         srcs.append(x["sources"])

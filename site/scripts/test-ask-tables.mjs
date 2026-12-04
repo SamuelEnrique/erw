@@ -100,7 +100,7 @@ await test("the tool page_file is offered beside the others, and each of its vie
   // what each is not, in the words of the pages' own Method notes
   for (const words of [
     "IT IS NOT a bill: wholesale energy only", "a hub or zone is an average over many points, not a site", "NOT a measure of scarcity or of an emergency",                 // datacenter_cost.md
-    "it is the FLEET'S SHAPE", "it is not what a plant with a contract earns", '"Combined" is two revenues added',          // cost_of_power.md
+    "it is the FLEET'S SHAPE", "it is not what a plant with a contract earns", '"Combined" is two revenues added',          // cost_of_power_seller.md
     "ERCOT publishes no curtailment figure", "the ERW's ESTIMATE", "held from 28 September 2026", "Never add the grids up",  // curtailment.md
     "CAISO's shares of 2026 rest on its Today's Outlook output", "The data does not say where a curtailment happened",
     "IT IS NOT energy for nothing", "IT IS NOT a loss anyone booked",
@@ -110,7 +110,8 @@ await test("the tool page_file is offered beside the others, and each of its vie
   ]) assert.ok(guide.includes(words), `the guide lacks: ${words}`);
   assert.ok(!guide.includes(DASH) && !JSON.stringify(pf.PAGE_FILE_TOOL).includes(DASH));
   // each "is not" stands in a Method note: the sentence the guide rests on is there, word for word
-  const notes = { cost: read("../../docs/methods/datacenter_cost.md"), seller: read("../../docs/methods/cost_of_power.md"), curtailment: read("../../docs/methods/curtailment.md"), page: read("../app/resources/view.tsx") };
+  const notes = { cost: read("../../docs/methods/datacenter_cost.md"), seller: read("../../docs/methods/cost_of_power_seller.md"),  // session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+ curtailment: read("../../docs/methods/curtailment.md"), page: read("../app/resources/view.tsx") };
   const flat = (s) => s.replace(/\s+/g, " ");
   for (const [note, words] of [["cost", "**The 2026 matrices are not approved**"], ["cost", "**A hub is not a site.**"], ["cost", "**Wholesale energy only.**"], ["seller", "**It is the fleet's shape, not a site's:**"],
     ["seller", "**Combined** is the two revenues added, and nothing else"], ["curtailment", "So the months of 2026 rest on Today's Outlook"], ["curtailment", "ERCOT publishes no curtailment figure"],

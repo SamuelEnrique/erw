@@ -658,7 +658,7 @@ Session 1743 (chain 195, 6 November 2026) wrote this section, which the note lac
 
 ## Sign-off
 
-Session 1743 added this block, which the note lacked. The battery's (session 1527), the generator's and the datacenter's notes (session 463) have one, and the Grid pack's "Against roadmap item 2" (session 381) lists "Samuel's signature, and a block to sign in". Signing this note accepts, as the tool's rules:
+Session 1743 added this block, which the note lacked. The datacenter's note has one (session 463), and the Grid pack's "Against roadmap item 2" (session 381) lists "Samuel's signature, and a block to sign in". Signing this note accepts, as the tool's rules:
 - EIA-930's interchange as the network's one source, with the pair rule;
 - the newest complete hour (90 percent of the median hour's pairs) and the two-day lag said under the chart;
 - EIA-930's net generation as the gravity shape's one source, CAISO's break said and not substituted;
@@ -690,7 +690,7 @@ It leaves open the rulings the signature pack lists (`docs/reviews/grid-map-regi
 
 ## Cross-checks
 
-Session 381, 21 October 2026 (roadmap item 2, "a cross-check table against published figures"), in the form of the three decision tools' notes (`battery_earns_algorithm.md`, `generator_earns_algorithm.md`, `datacenter_pays_algorithm.md`: our figure, the published figure, where it was read, the gap, the reason). Every published figure below is one the ERW already holds with its source; none was fetched for this table, and no figure of the page moved. The rows are those of the review pack's part 4 (`docs/reviews/packs/grid.md`) whose other side is a publisher's figure; the pack's rows that set the page against its own tables (the replication file, `check-values`) stay there. EIA-930 is EIA's own hourly report, so a row against it checks our sums and our reading of the hour, not EIA's figures. "Gap" is ours less theirs.
+Session 381, 21 October 2026 (roadmap item 2, "a cross-check table against published figures"), in the form of the datacenter tool's note (`datacenter_pays_algorithm.md`: our figure, the published figure, where it was read, the gap, the reason). Every published figure below is one the ERW already holds with its source; none was fetched for this table, and no figure of the page moved. The rows are those of the review pack's part 4 (`docs/reviews/packs/grid.md`) whose other side is a publisher's figure; the pack's rows that set the page against its own tables (the replication file, `check-values`) stay there. EIA-930 is EIA's own hourly report, so a row against it checks our sums and our reading of the hour, not EIA's figures. "Gap" is ours less theirs.
 
 | Our figure | Published figure | Source and date | Gap | Reason |
 |---|---|---|---|---|
@@ -725,7 +725,7 @@ Each number `/grid` shows carries its key (`site/components/Num.tsx`), which `si
 
 ## Replication (sessions 3703 to 3705)
 
-Roadmap item 2 asks for a replication a reader can run. `replication/grid/` is the Grid tool's, in the form of the three decision tools' packages (`replication/battery/`, `generator/`, `datacenter/`) and Research's (`replication/analysis/`). It reproduces the figures the page prints from EIA-930 and the warehouse's tables:
+Roadmap item 2 asks for a replication a reader can run. `replication/grid/` is the Grid tool's, in the form of the datacenter tool's package (`replication/datacenter/`) and Research's (`replication/analysis/`). It reproduces the figures the page prints from EIA-930 and the warehouse's tables:
 
 - the network snapshot the page draws: public Storage's `erw-public/network/grid_network.json`, or the committed `site/data/grid_network.json`;
 - the warehouse's tables as CSV: `eia930_all_emissions`, `carbon_intensity_hourly` and `carbon_intensity_monthly`, `eia930_all_generation`, and the tables the Ask panel's stored answers read;

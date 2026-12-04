@@ -452,7 +452,8 @@ class ThePage(unittest.TestCase):
         for words in ("No cited forecast is held, so the default is no change", "No cited cost is held, so the default is none", "No cited term is held for a datacenter's power. The default is 20 years",
                       "It is the cost of capital of a power plant's builder, not a datacenter's own, for which no cited rate is held"):
             self.assertIn(words, self.lib, words)
-        self.assertIn('"60% debt at an 8% interest rate"', src("docs", "methods", "cost_of_power.md"))
+        # session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+        self.assertIn('"60% debt at an 8% interest rate"', src("docs", "methods", "cost_of_power_seller.md"))
         self.assertIn("Default {plain(d[k])}. {sourceOf(k)}.", self.block)
 
     def test_a_reset_each_one_for_all_and_copy_a_to_b(self):

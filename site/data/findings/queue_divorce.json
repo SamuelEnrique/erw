@@ -2,7 +2,7 @@
  "id": "queue_divorce",
  "title": "TILL QUEUE DO US PART",
  "kind": "visual",
- "subtitle": "The queue walks away 1.9 times as often as the altar does, on the only comparison the CDC's figures allow",
+ "subtitle": "Of the capacity whose request ended, 85 percent withdrew and the rest was built; 12 percent of the MW requested in 2000 to 2020 is still waiting",
  "params": {
   "first_year": 2000,
   "last_year": 2020
@@ -15,12 +15,11 @@
   "kind": "stacked_bar_pct",
   "x": [
    "All technologies",
+   "Other",
    "Wind",
    "Gas",
    "Solar",
-   "Other",
-   "Solar and battery",
-   "Battery"
+   "Coal"
   ],
   "x_label": "Technology (requests of 2000 to 2020)",
   "series": [
@@ -30,21 +29,19 @@
     "unit": "percent of MW",
     "values": [
      75.2141195848057,
+     71.44991771959016,
      77.39141525501205,
      79.44978254195402,
      70.86663828189789,
-     83.92781211146371,
-     53.23596506930892,
-     63.95506614918607
+     82.53121171412117
     ],
     "gw": [
      2700.684660724201,
+     666.7167189445386,
      716.274382922707,
      672.895963514267,
      520.4274953426882,
-     545.6473699098888,
-     158.53451435899865,
-     86.90493467565125
+     124.37010000000001
     ]
    },
    {
@@ -53,21 +50,19 @@
     "unit": "percent of MW",
     "values": [
      12.827730499632588,
+     8.538972371252736,
      14.785353817444374,
      16.925914832267598,
      10.585953839209953,
-     10.29392936023879,
-     8.723535863679206,
-     7.183828761938195
+     15.253115364555475
     ],
     "gw": [
      460.60041895724356,
+     79.67924700574935,
      136.84166579700843,
      143.35318996505606,
      77.74069119009728,
-     66.92484100494349,
-     25.97833099937534,
-     9.76170000076294
+     22.985624999332426
     ]
    },
    {
@@ -76,21 +71,19 @@
     "unit": "percent of MW",
     "values": [
      10.648730159298568,
+     18.727167687681597,
      6.206405611873948,
      2.9085890936012126,
      16.710162750131868,
-     5.094063216493634,
-     36.31885003674281,
-     26.709599263700767
+     1.8719313976941758
     ],
     "gw": [
      382.3598860980154,
+     174.7477980990301,
      57.44163399990463,
      24.63415,
      122.71540399908066,
-     33.11848749903012,
-     108.1560416,
-     36.294169
+     2.8209
     ]
    },
    {
@@ -99,21 +92,19 @@
     "unit": "percent of MW",
     "values": [
      1.3060777539622261,
+     1.2834063873221886,
      1.6065608351513778,
      0.7157135321771797,
      1.8345217277518546,
-     0.6834262453999956,
-     1.7216490302690628,
-     2.151505825174976
+     0.3437415236291903
     ],
     "gw": [
      46.89683499999999,
+     11.975779999999999,
      14.869069999999999,
      6.0617,
      13.472285,
-     4.44322,
-     5.127,
-     2.9235600000000006
+     0.518
     ]
    },
    {
@@ -122,46 +113,46 @@
     "unit": "percent of MW",
     "values": [
      0.003342002300911504,
+     0.0005358341533170236,
      0.01026448051824229,
      0.0,
      0.002723401008443415,
-     0.000769066403869261,
-     0.0,
      0.0
     ],
     "gw": [
      0.12,
+     0.005,
      0.095,
      0.0,
      0.02,
-     0.005,
-     0.0,
      0.0
     ]
    }
   ],
   "requested_gw": [
    3590.66180077946,
+   933.124544049318,
    925.5217527196202,
    846.945003479323,
    734.3758755318661,
-   650.1389184138624,
-   297.795886958374,
-   135.88436367641418
+   150.6946249993324
   ],
   "projects": [
    22348,
+   5201,
    5432,
    2677,
    8616,
-   2930,
-   1260,
-   1433
+   422
   ],
-  "reference": {
-   "name": "US divorce rate over marriage rate (CDC, provisional 2023)",
-   "value": 39.34426229508197
-  },
+  "withdrawn_of_ended_pct": [
+   85.42996258332838,
+   89.32480202993806,
+   83.95978296242711,
+   82.43756953939831,
+   87.00353964982449,
+   84.40126774888688
+  ],
   "y_left_label": "percent of requested MW"
  },
  "callouts": [
@@ -178,14 +169,14 @@
    "unit": ""
   },
   {
-   "label": "Withdrawn, worst and best technology",
+   "label": "Withdrawn, of the MW whose request ended: least and most",
    "before": {
-    "period": "Other",
-    "text": "84%"
+    "period": "Gas",
+    "text": "82%"
    },
    "after": {
-    "period": "Solar and battery",
-    "text": "53%"
+    "period": "Other",
+    "text": "89%"
    },
    "unit": ""
   },
@@ -202,8 +193,8 @@
    "unit": ""
   }
  ],
- "why": "Of the 3,591 GW that asked to connect in 2000 to 2020 (22,348 requests in Berkeley Lab's Queued Up, 2026 edition), 75.2 percent was withdrawn, 12.8 percent is operating, 10.6 percent is still active and 1.3 percent suspended. Other fared worst (83.9 percent withdrawn) and Solar and battery best (53.2 percent). The CDC's FastStats give a marriage rate of 6.1 and a divorce rate of 2.4 per 1,000 population (provisional 2023; divorces from 45 reporting states and D.C.): the divorce rate is 39 percent of the marriage rate, a crude ratio of two rates in one year, not the share of marriages that end in divorce, which the CDC does not publish there. On that ratio the queue's 75 percent is 1.9 times the altar's.",
- "footnote": "Data: Berkeley Lab, Queued Up, 2026 edition (through 2025) (ERW table lbnl_interconnection_queue, retrieved 2026-10-02): every request with a queue year 2000 to 2020 and a capacity in MW (22,348 requests; 0 without a MW figure left out). Shares are percent of requested MW by Berkeley Lab's status (withdrawn, operational, active, suspended; unknown kept as its own share) and by its type_clean, grouped: Solar, Wind, Battery, Solar and battery, Gas, and Other (hydro, coal, nuclear, offshore wind, geothermal, wind and battery, other). Marriage: CDC/NCHS FastStats, Marriage and Divorce, retrieved 2026-10-09, provisional 2023: 2,041,926 marriages, 6.1 per 1,000 total population; 672,502 divorces, 2.4 per 1,000 population, 45 reporting states and D.C. Definition: crude rates per 1,000 total population in the year, marriages for the U.S. and divorces for 45 reporting States and D.C.; not the share of marriages that end in divorce, which the CDC does not publish here. Source: CDC (public domain, attribution required).",
+ "why": "Of the 3,591 GW that asked to connect in 2000 to 2020 (22,348 requests in Berkeley Lab's Queued Up, 2026 edition), 75.2 percent was withdrawn, 12.8 percent is operating, 10.6 percent is still active and 1.3 percent suspended. Of the 3,161 GW whose request has ended, withdrawn or operating, 85.4 percent withdrew: Gas least often (82.4 percent) and Other most often (89.3 percent). A share of all requested MW would count a request still waiting as one that stayed, and so favor the technologies with the most still in the queue. The CDC's FastStats give a marriage rate of 6.1 and a divorce rate of 2.4 per 1,000 population (provisional 2023; divorces from 45 reporting states and D.C.): the divorce rate is 39 percent of the marriage rate, a crude ratio of two rates in one year, not the share of marriages that end in divorce, which the CDC does not publish there, so it is no measure to set a queue's withdrawals against.",
+ "footnote": "Data: Berkeley Lab, Queued Up, 2026 edition (through 2025) (ERW table lbnl_interconnection_queue, retrieved 2026-10-02): every request with a queue year 2000 to 2020 and a capacity in MW (22,348 requests; 0 without a MW figure left out). Shares are percent of requested MW by Berkeley Lab's status (withdrawn, operational, active, suspended; unknown kept as its own share) and by its type_clean, grouped: Solar, Wind, Gas, Coal, and Other (every other type: storage and the hybrid plants, nuclear, offshore wind, hydro, geothermal, oil and other). The ranking by technology is of the MW whose request ended: withdrawn MW over withdrawn and operational MW. Marriage: CDC/NCHS FastStats, Marriage and Divorce, retrieved 2026-10-09, provisional 2023: 2,041,926 marriages, 6.1 per 1,000 total population; 672,502 divorces, 2.4 per 1,000 population, 45 reporting states and D.C. Definition: crude rates per 1,000 total population in the year, marriages for the U.S. and divorces for 45 reporting States and D.C.; not the share of marriages that end in divorce, which the CDC does not publish here. Source: CDC (public domain, attribution required).",
  "numbers": {
   "requested_gw": 3590.66180077946,
   "projects": 22348,
@@ -213,16 +204,24 @@
   "suspended_pct": 1.3060777539622261,
   "withdrawn_gw": 2700.684660724201,
   "operational_gw": 460.60041895724356,
-  "worst_tech": "Other",
-  "worst_withdrawn_pct": 83.92781211146371,
-  "best_tech": "Solar and battery",
-  "best_withdrawn_pct": 53.23596506930892,
+  "ended_gw": 3161.2850796814446,
+  "withdrawn_of_ended_pct": 85.42996258332838,
+  "waiting_pct": 11.954807913260794,
+  "worst_ended_tech": "Other",
+  "worst_withdrawn_of_ended_pct": 89.32480202993806,
+  "best_ended_tech": "Gas",
+  "best_withdrawn_of_ended_pct": 82.43756953939831,
   "cdc_marriage_rate": 6.1,
   "cdc_divorce_rate": 2.4,
   "cdc_ratio_pct": 39.34426229508197,
   "gas_withdrawn_pct": 79.44978254195402,
   "solar_withdrawn_pct": 70.86663828189789,
   "wind_withdrawn_pct": 77.39141525501205,
+  "gas_withdrawn_of_ended_pct": 82.43756953939831,
+  "solar_withdrawn_of_ended_pct": 87.00353964982449,
+  "wind_withdrawn_of_ended_pct": 83.95978296242711,
+  "coal_withdrawn_of_ended_pct": 84.40126774888688,
+  "other_withdrawn_of_ended_pct": 89.32480202993806,
   "queue_over_cdc": 1.9116922061138115
  },
  "cdc": {
@@ -241,12 +240,12 @@
  "tables": [
   "lbnl_interconnection_queue"
  ],
- "computed_at": "2026-11-12T18:02:53Z",
+ "computed_at": "2026-12-04T21:34:42Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding queue_divorce, TILL QUEUE DO US PART",
-  "Computed 2026-11-12T18:02:53Z by warehouse/analysis/findings/queue_divorce.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
-  "Rows: one per technology (and all), requests of 2000 to 2020 in Berkeley Lab's Queued Up: requested GW and the GW and percent of MW by status",
+  "Computed 2026-12-04T21:34:42Z by warehouse/analysis/findings/queue_divorce.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Rows: one per technology (and all), requests of 2000 to 2020 in Berkeley Lab's Queued Up: requested GW and the GW and percent of MW by status; the GW whose request ended (withdrawn or operational) and the percent of it withdrawn",
   "CDC/NCHS FastStats marriage and divorce rates per 1,000 population (provisional 2023), https://www.cdc.gov/nchs/fastats/marriage-divorce.htm; sources: lbnl_interconnection_queue"
  ],
  "card_id": "queue_divorce",
@@ -261,13 +260,13 @@
   "python": "queue_divorce.py",
   "stata": "queue_divorce.do"
  },
- "csv_sha256": "e39c0c7cb73283261b99da521ef56a513e85193df371cbabec2aa0cad8d68e20",
+ "csv_sha256": "c2e17267d08bdd02dd1a6015ae9b37d2561cc989052b2303a85fb0d5be86e208",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-28",
-   "claims_tested": 26,
-   "claims_passing": 14,
+   "name": "the findings library's cards as computed by 2026-12-04",
+   "claims_tested": 20,
+   "claims_passing": 12,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",

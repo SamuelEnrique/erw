@@ -1,12 +1,12 @@
 # Stress days of the grids (session 306)
 
-The table `grid_stress_days`, built by `warehouse/derived/stress_days.py` from tables the ERW already holds. No request is made to any publisher. The chain prompt names it `stress_days`; a series table's name has three parts (`docs/datastandard.md`, Decisions 19 and 47). The rule is the code machine's session 297, `docs/methods/battery_stress_days.md`; this note says how the data machine applies it.
+The table `grid_stress_days`, built by `warehouse/derived/stress_days.py` from tables the ERW already holds. No request is made to any publisher. The chain prompt names it `stress_days`; a series table's name has three parts (`docs/datastandard.md`, Decisions 19 and 47). The rule is the code machine's session 297 (its own note is in review); this note says how the data machine applies it.
 
 Tables: `grid_stress_days`
 
 ## Why a rule
 
-Before session 306 the repository recorded two ways of naming a stress day, one per grid: ERCOT's are three named events (Winter Storm Uri, Winter Storm Elliott, the August 2023 heat; `warehouse/derived/event_window.py`), and CAISO's are the days of its own system-wide notices (`docs/methods/battery_stack.md`, session 246). Neither reaches the other five grids. The chain prompt of 19 October 2026 gives the rule for all of them, the one the code machine's session 297 writes:
+Before session 306 the repository recorded two ways of naming a stress day, one per grid: ERCOT's are three named events (Winter Storm Uri, Winter Storm Elliott, the August 2023 heat; `warehouse/derived/event_window.py`), and CAISO's are the days of its own system-wide notices (session 246). Neither reaches the other five grids. The chain prompt of 19 October 2026 gives the rule for all of them, the one the code machine's session 297 writes:
 
 > A local day is a stress day on a grid when the day's mean real-time price at the grid's main hub is above the 98th percentile of the daily means of the 365 days before it, or when the operator issued an emergency notice that day.
 

@@ -46,7 +46,7 @@ Unset, or any other word, the daily code is made as described above. That is the
 
 ## The pages that carry the no-count mark
 
-The owner's ruling of 12 October 2026 is "no usage count on tool pages". Seven pages of the menu carry the mark on the whole page (`<Brand noUsage>`, which writes `data-no-usage`): `/cost-of-power`, `/cost-of-power/battery`, `/cost-of-power/seller`, `/battery/customer`, `/severance`, `/impact` and `/play/ev`. On them the browser sends the page view and nothing after it: no "input changed", no "download".
+The owner's ruling of 12 October 2026 is "no usage count on tool pages". Seven pages of the menu carry the mark on the whole page (`<Brand noUsage>`, which writes `data-no-usage`): `/cost-of-power`, `/severance`, `/impact` and four other tool pages in review. On them the browser sends the page view and nothing after it: no "input changed", no "download".
 
 With `USAGE_TOOL_PAGES=off` in the server's environment (session 5155, row 24 of `docs/reviews/security-faults-2026-11-13.md`) the server records nothing for those seven pages, the page view included. The browser still sends the page view (it cannot read the server's setting); the server answers it as it answers every count and keeps nothing. Unset, the page view of a marked page is recorded, as since session 208. The server's list of the marked pages is `NO_COUNT` in `site/lib/usagepath.ts`, held to the page files by `tests/test_session5155.py`.
 
@@ -68,7 +68,7 @@ Every other page of the menu (29 on 13 November 2026) is counted in full: the pa
 - The request does not say it is JSON or plain text, its body is over 600 characters, or it names an event that is not one of the four.
 - More than 600 counts in an hour from one address: the rest of that hour are dropped (session 177's limit, `usage`).
 - The server holds no secret to make the code with, or cannot tell the visitor's address: nothing is recorded rather than recorded under a wrong code.
-- The page tells the reader that nothing typed there is sent (`/battery/customer`, the contract boxes of the cost-of-power pages, the severance tools, the bill page): the page view is counted and nothing after it, so no request follows what the reader does. `site/scripts/check-no-request.mjs` proves it for `/battery/customer`.
+- The page tells the reader that nothing typed there is sent (a customer calculator in review, the contract boxes of the cost-of-power pages, the severance tools, the bill page): the page view is counted and nothing after it, so no request follows what the reader does. `site/scripts/check-no-request.mjs` proves it for that calculator.
 - An element inside `data-no-usage` is never counted.
 - More than 400 different lines from one code in a day, or 200,000 lines in a day: the rest are dropped.
 

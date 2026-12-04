@@ -197,7 +197,9 @@ PRICES_CAISO = ["iso_hub_prices_history", "iso_rtm_hub_prices"]
 OWN_TABLES = {
     "batteries_lunch": {"ercot": PRICES_ERCOT},
     "batteries_lunch_grids": {"ercot": PRICES_ERCOT, "caiso": PRICES_CAISO},
-    "gas_sets_price": {"ercot": PRICES_ERCOT + ["eia_fuel_spot_prices"], "caiso": ["iso_rtm_hub_prices", "eia_fuel_spot_prices"]},
+    # chain 805 (L3): CAISO's and SPP's hubs are read from the history table too
+    "gas_sets_price": {"ercot": PRICES_ERCOT + ["eia_fuel_spot_prices"], "caiso": PRICES_CAISO + ["eia_fuel_spot_prices"],
+                       "spp": PRICES_CAISO + ["eia_fuel_spot_prices"]},
     "negative_prices_west": {"ercot": PRICES_ERCOT},
     "peak_hour_grids": {"ercot": PRICES_ERCOT, "caiso": PRICES_CAISO},
 }
