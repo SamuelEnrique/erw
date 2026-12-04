@@ -108,3 +108,15 @@ branch, requests that branch as a row above, and marks the fault here with the c
 | M9 | `/data` | "Every method note (593), one for each table and tool" | The list `window2.md` says goes is still drawn | Remove for a reviewer | to mend |
 | M11 | `/data` | 36 rows "Redivis" | Link to a closed dataset | Drop until released | to mend |
 | M12 | `/data`, methods index | 22 of 27 tool groups | Closed tools | Only open tools | to mend |
+| R1-after | `/research` (row 19 landed, `dd57d24c6`) | "BATTERIES ATE THEIR OWN LUNCH?" in the page source | Hidden only in the browser (`InternalOnly`, `Library`), still sent to a reviewer | Filter battery cards, tables and the two charts on the server | to mend |
+| L1 | `/research/[week]` page | "Batteries discharging, Lower 48"; "model claude-sonnet-5-5, ... USD 0.0090" | No battery or internal check on the week pages | Check on the server (window 1 also blocks the address) | to mend |
+| L2 | siting_gigawatt | "paid least ... at ERCOT HB_WEST: USD 41.83" | A hub, not a load zone: LZ_SOUTH is cheapest (34.86), LZ_WEST 5th of 8 | Load zones only; "in ERCOT" | to mend |
+| L3 | gas_sets_price | CAISO 14.2%, SPP 38.1%; "not held" | 1,681 and 720 hours; history holds both from July 2023 (44.64%, 52.60%) | Recompute or drop | to mend |
+| L4 | impact_study | "no difference beyond the error" | SPP South control hit by Uri (2,382 to 3,489) | Another control, or drop the conclusion | to mend |
+| L5 | peak_hour_grids | "A grid with 10 percent of Texas's counted solar moved the same way"; "FIVE GRIDS"; "the batteries that now work the evening" | NYISO's held result in words; battery prose; title against CAISO's fall | Cut; "THREE GRIDS" | to mend |
+| L6 | queue_divorce | "Solar and battery best" | Among ended requests 85.9% withdrew, the worst; battery label | Ended requests only; no battery label | to mend |
+| L7 | queue_divorce | "walks away 1.9 times as often as the altar does" | Not like for like, by the card's own words | Cut | to mend |
+| L8 | siting_flexible | the saving from hours given up | All hours in one January storm; four-peak credit with foresight unsaid | Say so | to mend |
+| L9 | negative_prices_west | "MARCH WEST"; "a line that cannot carry it east" | West peaked 2022, grew slowest; cause unsupported | Retitle; cut the cause | to mend |
+| L10 | gas_sets_price | NYISO, ISO-NE in the source line; "license needed" callout | Held grids named | Drop | to mend |
+| L11 | every card | "26 claims were tested and 14 passed" | On cards that test nothing | Only where tests ran | to mend |

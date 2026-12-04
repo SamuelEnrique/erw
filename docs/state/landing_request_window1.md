@@ -63,3 +63,4 @@ marks the row with the commit.
 | M6 | `reviewer.ts` `NEVER` | `packages` `/cost-of-power/battery`; `datacenter_cost`; `ask_ercot` seller link | Battery and seller tools named on open notes | Block the notes or agree cuts with window 2 | to mend |
 | M7 | `reviewer.ts` `NEVER` | `generator_earns_algorithm`, `cost_of_power` | Seller method open | Add `generator` and `cost_of_power` | to mend |
 | M10 | `proxy.ts` gate | `/seller/erw_2026_generator_hourly.csv`, `.do`, `.py` | File-extension paths exempt: closed tool's files open to anyone | Gate `site/public/seller/` and other closed tools' files | to mend |
+| L1 | `reviewer.ts` `NEVER` | `/research/2026-W45`: "Batteries discharging, Lower 48"; "model claude-sonnet-5-5, ... USD 0.0090" | Any `/research/<week>` is open to a reviewer and has no battery or internal check | Block `/research/<week>` for reviewers | to mend |
