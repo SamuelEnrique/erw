@@ -41,6 +41,11 @@ class ThePage(unittest.TestCase):
     def setUp(self):
         self.page = src("site", "app", "research", "page.tsx")
 
+    def test_no_link_leads_to_the_days_before_it_when_there_are_none(self):
+        """Session 12602: with no finding approved a reviewer's page has no "days before it" section, so its link in the
+        page index is drawn only when an approved finding of an earlier day exists."""
+        self.assertIn('{approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? <a className="inline-block py-1" href="#before">', self.page)
+
     def test_the_order_is_todays_finding_the_days_before_it_then_the_library(self):
         order = ['href="#finding"', 'href="#before"', "<Daily approved={approvedFindings()} built={todayPacific()} />", '<ToolSection title="Findings library" id="library">', "<InternalOnly>"]
         at = [self.page.index(o) for o in order]

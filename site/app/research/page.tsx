@@ -146,7 +146,8 @@ export default async function ResearchPage() {
             </>} />
           <nav className="page-index" aria-label="On this page">
             <a className="inline-block py-1" href="#finding">Today&apos;s finding</a>
-            <a className="inline-block py-1" href="#before">The days before it</a>
+            {/* session 12602: the section is drawn only with a day before today's approved, so no link leads nowhere */}
+            {approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? <a className="inline-block py-1" href="#before">The days before it</a> : null}
             <a className="inline-block py-1" href="#library">Findings library</a>
           </nav>
 
