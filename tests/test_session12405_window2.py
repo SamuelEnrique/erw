@@ -33,6 +33,9 @@ class ThesisRunner(unittest.TestCase):
         self.assertFalse(sr.shares_subject("United States national trends", cap))          # place words alone are no subject
         run = src("warehouse", "thesis", "run.py")
         self.assertIn("if e is not None and not sr.shares_subject(m1[\"trends\"][n - 1][\"title\"], e):", run)
+        # the house style is asked of every writer prompt that writes the report's own sentences (session 12407)
+        self.assertEqual(run.count("+ NEUTRAL + HOUSE"), 3)
+        self.assertIn('write \\"datacenter\\" as one word, and money as USD before the figure', run)
 
     def test_the_queue_cohort_tables_are_offered_by_plain_variables_with_plain_titles(self):
         import series as sr

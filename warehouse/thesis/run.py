@@ -987,6 +987,9 @@ SCHEMA_POLICY = obj({"fact": S, "actions": ARR(obj({"event_id": S, "why_it_matte
 
 NEUTRAL = ("The report is neutral: it describes the market and never argues which company or approach will win, never "
            "ranks companies and never recommends an investment.")
+# chain 805 (session 12407): the house style (docs/brand.md), in the report's own sentences; a source's title or a
+# quoted passage stays as it was published
+HOUSE = (" In the report's own sentences write \"datacenter\" as one word, and money as USD before the figure with \"per\" for a rate (USD 600 per kW, USD 1.2 billion), never a dollar sign.")
 MARKET_RESEARCH = (
     "Research this niche for an investor who is new to it, with web search. Find and cite: (1) what the niche is exactly: "
     "its definition, what is in scope and what is out, its sub-segments, and the terms a newcomer needs; (2) the five "
@@ -1083,7 +1086,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         f"Niche: {niche}. Write the scope (definition; what is in scope and out; the sub-segments; the terms a newcomer needs "
         "with their meanings), exactly five trends (a short title; the claim in one or two sentences as the sources state it; "
         "what statistic measures it), the timing (is the market still being installed or already deploying, and the "
-        "evidence sentences from the notes), and one sentence on the policy that bears on it. " + NEUTRAL
+        "evidence sentences from the notes), and one sentence on the policy that bears on it. " + NEUTRAL + HOUSE
         + " Write exactly five trends. Prefer trends whose subject one of the series listed below measures over the years (the generation, "
         "capacity, drilling, queue, demand, price or emissions of the activity the niche serves), where the notes support them. In each "
         "trend's field series, write the id of the series that measures that trend's own subject, for example W3, or none. Never name a "
@@ -1105,7 +1108,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         f"Niche: {niche}. Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: the established companies the notes name as "
         "active in the niche; metric is \"Role in the niche\" and value is one line from the sources on what it does there. "
-        "Risks: what could go wrong for the market, each cited. " + NEUTRAL), notes, SCHEMA_M2, model=SMALL)
+        "Risks: what could go wrong for the market, each cited. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=SMALL)
     r.partial["m2"] = m2
     # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
     # trends (chain 805: the whole catalog is about 19,500 lines), then the pulls in code
@@ -1160,7 +1163,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     w = ask_json(r, "write: facts, timing, capital, incumbents", (
         "You write short, plain sentences for an investor's market report. Use only the numbers given in the material, "
         "copied exactly as written there (you may round a value to fewer digits, never change it). Never invent a number, "
-        "a company or a date. " + NEUTRAL + " No em dashes."),
+        "a company or a date. " + NEUTRAL + HOUSE + " No em dashes."),
         f"Niche: {niche}\n\nFor each trend write ONE sentence, the trend's Fact, that states the trend with its number: from "
         "the series when one is given (its latest value and the change over the years shown), else from the cited passages. "
         "Take every number from the series or the cited passages only, never from the claim alone: a number that is not "
