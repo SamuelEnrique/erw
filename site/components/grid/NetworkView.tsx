@@ -17,7 +17,8 @@ import { shownHour } from "@/lib/gridKeys";
 import { BaRegions } from "@/components/grid/BaRegions";
 import { regionOfBa } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
-import { ReviewerSwitch } from "@/components/grid/ReviewerSafe";
+import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
+import { internalRequest } from "@/lib/internalview";
 
 const NET_TABLES = ["eia930_all_interchange", "eia930_daily_interchange", "eia930_daily_demand", "eia930_all_demand", "carbon_intensity_hourly", "carbon_intensity_daily", SUPPLY_TABLE,
   "eia930_event_hourly_interchange", "eia930_all_storage", "caiso_battery_storage"];
@@ -60,7 +61,13 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
   /** session 1151: the grid in view, whose figures are drawn under the component; none given, none drawn */ grid?: GridChoice }) {
   const { snap, from } = pickSnapshot(await fetchHourly(HOURLY), committed);
   const isos = Object.entries(ISO_BA);
-  const [reads, extras] = await Promise.all([Promise.all(isos.map(([, ba]) => attempt(() => supplyRows(ba)))), liveExtras(snap)]);
+  const [reads, read] = await Promise.all([Promise.all(isos.map(([, ba]) => attempt(() => supplyRows(ba)))), liveExtras(snap)]);
+  // session 12213 (chain 800, the payload mend; Samuel's word of 4 December 2026, batteries are out): the network
+  // component's props are serialised into the page's payload, so the week's battery series and their sources are kept
+  // only for the internal view; any other request's component holds none and draws no ring. The figures drawn on the
+  // server under it read demand and generation alone, so they draw the same for both.
+  const internal = await internalRequest();
+  const extras = internal ? read : { ...read, batteries: {}, batterySource: {} };
   const bad = reads.find((r) => !r.ok);
   const supply: Record<string, Supply> = {};
   if (!bad) for (const [, ba] of isos) { const s = supplyOf(reads.flatMap((r) => (r.ok ? r.data : [])), ba); if (s) supply[ba] = s; }
@@ -112,7 +119,7 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
       {bad && !bad.ok ? <p className="mt-2 text-sm text-muted" role="status">The last twelve months could not be read, so the panel shows none: {bad.reason}</p> : null}
       {/* chain 800, hostile read G4 (the sweep), Samuel's word of 4 December 2026: a reviewer is drawn no battery ring,
           so the source line drawn for a reviewer leaves out the two battery tables */}
-      <ReviewerSwitch reviewer={sourceLine(NET_TABLES.filter((t) => t !== "eia930_all_storage" && t !== "caiso_battery_storage"))}>{sourceLine(NET_TABLES)}</ReviewerSwitch>
+      <InternalOnly otherwise={sourceLine(NET_TABLES.filter((t) => t !== "eia930_all_storage" && t !== "caiso_battery_storage"))}>{sourceLine(NET_TABLES)}</InternalOnly>
     </div>
   );
 }

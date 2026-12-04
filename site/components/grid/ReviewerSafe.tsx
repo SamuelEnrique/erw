@@ -5,6 +5,10 @@
 // it reads useReviewer (components/Reviewer.tsx), which answers true while the server draws the page and until
 // /api/reviewer has answered, so what it hides is absent from the HTML every browser first receives, and a visitor's
 // browser draws it once the answer is no. The internal view sees everything, as the network component does.
+// Session 12213 (chain 800, the payload mend): for client components only (app/network/MapDecisions.tsx, MapPrice.tsx).
+// Children a server component hands to these wrappers are serialised into the page's payload (the self.__next_f.push
+// chunks in the HTML) even when they are not drawn, so a server component uses components/grid/InternalOnly.tsx, which
+// decides on the server and leaves out of the payload what it does not draw (tests/test_session12213_grid_payload.py).
 import type { ReactNode } from "react";
 import { useInternal } from "@/components/Internal";
 import { useReviewer } from "@/components/Reviewer";
