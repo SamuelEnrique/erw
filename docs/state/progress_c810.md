@@ -1,6 +1,6 @@
 # Progress of chain 810 (the portable laptop, one window: Research one finding a day in the motion layout, the ERW's new mark, the brand read of every page a reviewer reaches)
 
-**Part D, 20:05 UTC on 4 December 2026 (Samuel's word of 12:00 PST): the laptop has taken the seven daily findings for 18 to 24 December and works on them until 13:50 PST; desktop window 2 leaves them. The laptop writes new files only (a second builder, `checks2.json`, `research-queue-2.md` and its stills, branch `wip/c810-queue2`) and edits no file window 2 has.**
+**Part D, 20:05 UTC on 4 December 2026 (Samuel's word of 12:00 PST): the laptop has taken the seven daily findings for 18 to 24 December; desktop window 2 leaves them. The laptop writes new files only (a second builder, `checks2.json`, `research-queue-2.md` and its stills, branch `wip/c810-queue2`) and edits no file window 2 has. Done at 20:25 UTC (session 12610): seven findings, 511 figures agreeing two ways, each in a chart form the fourteen do not have, every one `approved: false`; for Samuel's yes or no in `docs/reviews/scv-2026-12-04/research-queue-2.md`. Window 2's own seven for the same days (`40fa4305e`, `30a676bf6` on `wip/c810-research`) were found already built and are untouched: Samuel chooses between the two sevens, or runs both. The laptop's keep-awake process is stopped.**
 
 Energy Research Warehouse (ERW). The chain's file: `queue/done/810-night-4-december-portable-research-mark-brand.md`. Sessions 12600 to 12799. One line a step, its state and session. States: `done` with the commit, `waiting` with what for, `ruling` with the default taken, `not built` with the free memory read.
 
@@ -105,6 +105,12 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 
 | Step | State | Session |
 |---|---|---|
+| Seven more findings for 18 to 24 December, by the same rules | built 19:39 UTC (207 of 207 figures two ways), then withdrawn at 20:06 on Samuel's word that the laptop takes them (20:05, above): out of `wip/c810-research` (`867cef54b`) and of `research-queue.md`; kept on `wip/c810-d7-window2` (`c31ec280f`), not for landing | 12602 |
+| The fourteen read again from the data machine's tables (`runs/c810w2/recheck14.py`, the builder unchanged) | done 19:51 UTC: three moved (generation mix, the ten states' gas shares, commercial sales), taken into findings.json, stills redrawn, noted in `research-queue.md`; `wip/c810-research` at `f08265748`, row 22 moved to it 19:53 | 12602 |
+| The stairs chart for a falling series | done: the base label above the first step (`charts-a.tsx`); the fourteen's stairs chart, which rises, unchanged | 12602 |
+| Chain 805's brand fixes (W1 to W4, W6) built and read | done 19:40: built (exit 0), read as a reviewer at 1280 and 390 px, no 11 or 18 px left; row 21 requested 19:48 | 12602 |
+| Research seen again after each landing | waits for rows 19, 20 and 22 (row 22 moved to `867cef54b`: the fourteen read again, the two chart fixes) | |
+| The brand read again after owners' fixes | waits for the landings of rows 21 and window 1's B rows | |
 
 ## Decisions made without you
 

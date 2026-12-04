@@ -12,6 +12,7 @@ of `docs/state/landing_request_window2.md`). Every page below is still
 - 11:21 UTC: USD 13.87 (Thesis runs USD 4.56, 17 runs; Ask USD 9.31).
 - 12:38 UTC: USD 14.49 (Thesis runs USD 5.18, 19 runs, two for Part D; Ask USD 9.31).
 - 17:45 UTC: USD 15.35 (Thesis USD 5.18; Ask USD 10.17, the eight asked again on main).
+- 20:04 UTC: USD 15.67 (Thesis USD 5.18; Ask USD 10.49, the Houston question once on main after row 18 landed, USD 0.15).
 
 ## Thesis Builder (`/thesis`)
 
@@ -230,10 +231,13 @@ said 3 December was not held. Those rows had been loaded at 16:20 UTC. Asked aga
 and refreshes it behind, for up to an hour. Ask now reads the rows it computes from live (`wip/c805-ask-fresh`,
 requested as row 18). This touches the live site's Ask too, once it lands.
 
+**Row 18 landed** (`a2a9ae480`, 18:47 UTC). Asked once on a local build of main at 20:03 UTC: "What was the average real-time price at ERCOT's Houston hub over the last 7 days?" Ask answered USD 27.11 per MWh, the mean of 672 fifteen-minute prices from 27 November to 3 December (Central days), no interval missing, today left out as not complete. The live set gives USD 27.11 (27.1115) over the same 672 intervals: equal. 12 seconds, USD 0.15.
+
 ## The brand read
 
-The laptop's chain (810) has written no brand read since it began at 09:22 UTC, so I read these pages myself against
-`docs/brand.md`, as a reviewer, at 1280 and 390 px, on a local build of main:
+**Update, 20:04 UTC.** Chain 810's brand read (`docs/reviews/scv-2026-12-04/brand-read.md`, done in this window from 18:16 UTC) found what my own read below missed: sizes off the six (11 px in About's before and after table, the 18 px Thesis showcase titles), About's step labels in capitals and cardinal, and Data's two cardinal strongs (rows W1 to W4 and W6). They are mended on `wip/c805-brand`, requested as row 21, built and read as a reviewer: no 11 or 18 px left. W5 (inline code at 0.875 of its line, the site's tokens) is window 1's; W7 (the `/terms` summary at 18 px) is your words and waits for you. Window 1's brand branch makes the "i" tip 12 px on every page.
+
+My own read, at 17:25 UTC: I read these pages against `docs/brand.md`, as a reviewer, at 1280 and 390 px, on a local build of main:
 
 - No em dash, no dollar sign, no heading in Title Case.
 - "Data center" appears only in publishers' own names, and in the source registry's report names for nine companies'

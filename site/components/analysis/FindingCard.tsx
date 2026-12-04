@@ -123,13 +123,13 @@ export function FindingCard({ card, render = false, roundup = true, found, files
       <div className="finding-callouts mt-3 grid gap-3 sm:grid-cols-3">
         {card.callouts.map((c, i) => (
           <div key={i} className="border border-rule bg-panel p-3" data-callout={i}>
-            <div className="text-[11px] uppercase tracking-wide text-muted">{c.label}</div>
+            <div className="text-xs text-muted">{c.label}</div>
             <div className="mt-1 text-sm">
-              <span className="text-muted">{c.before.period}: </span><Num check={calloutKey(card, i, "before", c)} raw={c.before.text}><strong className="text-lg" data-callout-before={i}>{c.before.text}</strong></Num>
+              <span className="text-muted">{c.before.period}: </span><Num check={calloutKey(card, i, "before", c)} raw={c.before.text}><strong className="text-xl" data-callout-before={i}>{c.before.text}</strong></Num>
               <span className="text-muted">{c.unit ? ` ${c.unit}` : ""}</span>
             </div>
             <div className="text-sm">
-              <span className="text-muted">{c.after.period}: </span><Num check={calloutKey(card, i, "after", c)} raw={c.after.text}><strong className="text-lg" data-callout-after={i}>{c.after.text}</strong></Num>
+              <span className="text-muted">{c.after.period}: </span><Num check={calloutKey(card, i, "after", c)} raw={c.after.text}><strong className="text-xl" data-callout-after={i}>{c.after.text}</strong></Num>
               <span className="text-muted">{c.unit ? ` ${c.unit}` : ""}</span>
             </div>
           </div>
@@ -171,7 +171,7 @@ export function FindingCard({ card, render = false, roundup = true, found, files
           <CardChart spec={heldMultiples(m.spec)} label={m.title} height={render ? 260 : 240} />
         </figure>
       ))}
-      <p className="finding-footnote mt-3 max-w-3xl break-words text-[11px] leading-snug text-muted" data-finding-footnote="1">{card.footnote}</p>
+      <p className="finding-footnote mt-3 max-w-3xl break-words text-xs leading-snug text-muted" data-finding-footnote="1">{card.footnote}</p>
       </More>
       {!render && card.downloads && files ? (
         <p className="mt-2 flex flex-wrap items-center gap-3 text-xs">
@@ -186,7 +186,7 @@ export function FindingCard({ card, render = false, roundup = true, found, files
         </p>
       ) : null}
       {!render && held && !card.downloads && files ? <p className="mt-2 text-xs text-muted" data-not-held="all">Downloads: data (CSV), Python and Stata do-file: not held.</p> : null}
-      <p className="mt-1 break-words text-[11px] text-muted">{card.source_line} Computed {card.computed_at.replace("T", " ").replace("Z", " UTC")}.</p>
+      <p className="mt-1 break-words text-xs text-muted">{card.source_line} Computed {card.computed_at.replace("T", " ").replace("Z", " UTC")}.</p>
     </article>
   );
 }

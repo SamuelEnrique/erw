@@ -101,6 +101,7 @@ Rows W1 to W4 and W6 are mended on `wip/c805-brand` (`ce3678e12`, chain 805, ses
 | R4 | no capitals by style, no letter-spacing | the callouts' labels in capitals with letter-spacing | sentence case |
 | R5 | house style (`docs/voice.md`) | "data center", "$49.7B" and "$19.33" in two daily findings | "datacenter", USD before the figure |
 | R6 | no link leads nowhere | "The days before it" in the page index with that section not drawn | the link only when the section is |
+| R7 | a chart marks its one figure | the grid of 100 squares drew its one figure at 12 px, the size of a label: the site sets all chart text to 12 px (`app/tokens.css`, `.brand-a svg[role="img"] text`), which beats the chart's own size; the stills in `research-queue.md`, drawn without the site's styles, showed it large | 20 px, inline, on that one figure (part D, `c31ec280f`); the rest of the chart text stays 12 px |
 
 Left on Research, for Samuel (below): the cards' titles in capitals, the summaries in cardinal, the motion.
 

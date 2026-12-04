@@ -1,0 +1,23 @@
+{
+  "extends": "../../site/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "incremental": false,
+    "plugins": [],
+    "baseUrl": "../../site",
+    "paths": { "@/*": ["./*"] },
+    "typeRoots": ["../../site/node_modules/@types"],
+    "types": ["node", "react", "react-dom"]
+  },
+  "include": [
+    "../../site/app/research/page.tsx",
+    "../../site/app/internal/research/queue/route.ts",
+    "../../site/components/research/**/*.ts",
+    "../../site/components/research/**/*.tsx",
+    "../../site/lib/daily.ts",
+    "../../site/lib/dailyrules.ts",
+    "../../site/next-env.d.ts",
+    "../../site/**/*.d.ts"
+  ],
+  "exclude": ["../../site/node_modules"]
+}

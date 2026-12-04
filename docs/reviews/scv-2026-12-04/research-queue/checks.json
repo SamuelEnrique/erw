@@ -1,0 +1,6121 @@
+{
+ "built": "2026-12-04T18:07:55Z",
+ "tests": {
+  "datacenter_construction": {
+   "years": 12,
+   "changes": 11,
+   "up": 11,
+   "p": 0.00098,
+   "how": "exact",
+   "floor": 0.000977
+  },
+  "lng_share_of_gas": {
+   "years": 11,
+   "changes": 10,
+   "up": 10,
+   "p": 0.00195,
+   "how": "exact",
+   "floor": 0.001953
+  },
+  "virginia_commercial_electricity": {
+   "years": 35,
+   "changes": 34,
+   "up": 28,
+   "p": 0.0,
+   "how": "200,000 draws",
+   "floor": null
+  },
+  "ercot_midday_price": {
+   "years": 11,
+   "changes": 10,
+   "up": 3,
+   "p": 0.25,
+   "how": "exact",
+   "floor": 0.001953
+  },
+  "us_generation_mix": {
+   "years": 25,
+   "changes": 24,
+   "up": 5,
+   "p": 0.00361,
+   "how": "200,000 draws",
+   "floor": null
+  },
+  "us_share_world_liquids": {
+   "years": 33,
+   "changes": 32,
+   "up": 18,
+   "p": 0.0565,
+   "how": "200,000 draws",
+   "floor": null
+  },
+  "power_co2_per_mwh": {
+   "years": 22,
+   "changes": 21,
+   "up": 6,
+   "p": 0.00154,
+   "how": "200,000 draws",
+   "floor": null
+  },
+  "queue_wait_to_operation": {
+   "years": 12,
+   "changes": 11,
+   "up": 7,
+   "p": 0.2959,
+   "how": "exact",
+   "floor": 0.000977
+  },
+  "gasoline_over_crude": {
+   "years": 39,
+   "changes": 38,
+   "up": 22,
+   "p": 0.56525,
+   "how": "200,000 draws",
+   "floor": null
+  }
+ },
+ "drafts_then_and_today": [
+  {
+   "draft": "dc-construction-us-dc-build",
+   "year": 2014,
+   "draft_gave": 1.797,
+   "today": 1.797,
+   "moved": false
+  },
+  {
+   "draft": "dc-construction-us-dc-build",
+   "year": 2025,
+   "draft_gave": 49.737,
+   "today": 49.737,
+   "moved": false
+  },
+  {
+   "draft": "lng-share-us-lng",
+   "year": 2015,
+   "draft_gave": 0.104861,
+   "today": 0.104861,
+   "moved": false
+  },
+  {
+   "draft": "lng-share-us-lng",
+   "year": 2025,
+   "draft_gave": 14.022202,
+   "today": 14.022202,
+   "moved": false
+  },
+  {
+   "draft": "seds-elec-comm-sd-va",
+   "year": 1990,
+   "draft_gave": 28.08177,
+   "today": 28.08177,
+   "moved": false
+  },
+  {
+   "draft": "seds-elec-comm-sd-va",
+   "year": 2024,
+   "draft_gave": 78.710727,
+   "today": 78.710727,
+   "moved": false
+  },
+  {
+   "draft": "midday-discount-ercot-lz-west",
+   "year": 2015,
+   "draft_gave": 128.949269,
+   "today": 128.949269,
+   "moved": false
+  },
+  {
+   "draft": "midday-discount-ercot-lz-west",
+   "year": 2025,
+   "draft_gave": 48.931538,
+   "today": 48.931538,
+   "moved": false
+  },
+  {
+   "draft": "midday-discount-ercot-lz-south",
+   "year": 2015,
+   "draft_gave": 131.129468,
+   "today": 131.129468,
+   "moved": false
+  },
+  {
+   "draft": "midday-discount-ercot-lz-south",
+   "year": 2025,
+   "draft_gave": 74.486699,
+   "today": 74.486699,
+   "moved": false
+  },
+  {
+   "draft": "reactor-power-rp-us",
+   "year": 2020,
+   "draft_gave": 89.442116,
+   "today": 89.442116,
+   "moved": false
+  },
+  {
+   "draft": "reactor-power-rp-us",
+   "year": 2025,
+   "draft_gave": 91.081251,
+   "today": 91.081251,
+   "moved": false
+  },
+  {
+   "draft": "us-liquids-share-us-world-liquids",
+   "year": 1993,
+   "draft_gave": 14.47344,
+   "today": 14.47344,
+   "moved": false
+  },
+  {
+   "draft": "us-liquids-share-us-world-liquids",
+   "year": 2025,
+   "draft_gave": 22.322314,
+   "today": 22.322314,
+   "moved": false
+  },
+  {
+   "draft": "power-co2-per-mwh-co2mwh-us",
+   "year": 2001,
+   "draft_gave": 604.462421,
+   "today": 604.462421,
+   "moved": false
+  },
+  {
+   "draft": "power-co2-per-mwh-co2mwh-us",
+   "year": 2022,
+   "draft_gave": 362.127499,
+   "today": 362.127499,
+   "moved": false
+  },
+  {
+   "draft": "gasoline-crack-crack-gasoline",
+   "year": 1987,
+   "draft_gave": 2.036968,
+   "today": 2.036968,
+   "moved": false
+  },
+  {
+   "draft": "gasoline-crack-crack-gasoline",
+   "year": 2025,
+   "draft_gave": 19.32996,
+   "today": 19.32996,
+   "moved": false
+  },
+  {
+   "draft": "gas-share-st-fla-ng",
+   "year": 2001,
+   "draft_gave": 22.817946,
+   "today": 22.817946,
+   "moved": false
+  },
+  {
+   "draft": "gas-share-st-fla-ng",
+   "year": 2025,
+   "draft_gave": 72.952655,
+   "today": 72.930606,
+   "moved": false
+  },
+  {
+   "draft": "commercial-sales-com-sales-us",
+   "year": 2001,
+   "draft_gave": 1083.068516,
+   "today": 1083.068516,
+   "moved": false
+  },
+  {
+   "draft": "commercial-sales-com-sales-us",
+   "year": 2025,
+   "draft_gave": 1503.309991,
+   "today": 1493.486094,
+   "moved": true
+  },
+  {
+   "draft": "wc-consumption-wc-ind",
+   "year": 1980,
+   "draft_gave": 107.796,
+   "today": 107.796,
+   "moved": false
+  },
+  {
+   "draft": "wc-consumption-wc-ind",
+   "year": 2024,
+   "draft_gave": 1371.121134,
+   "today": 1371.121134,
+   "moved": false
+  }
+ ],
+ "checks": [
+  {
+   "finding": "datacenter_construction",
+   "figure": "2014",
+   "a": 1.797,
+   "b": 1.797,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2015",
+   "a": 2.745,
+   "b": 2.745,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2016",
+   "a": 4.121,
+   "b": 4.121,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2017",
+   "a": 4.667,
+   "b": 4.667,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2018",
+   "a": 6.933,
+   "b": 6.933,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2019",
+   "a": 8.483,
+   "b": 8.483,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2020",
+   "a": 9.231,
+   "b": 9.231,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2021",
+   "a": 9.949,
+   "b": 9.949,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2022",
+   "a": 12.583,
+   "b": 12.583,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2023",
+   "a": 19.995,
+   "b": 19.995,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2024",
+   "a": 34.797,
+   "b": 34.797,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "datacenter_construction",
+   "figure": "2025",
+   "a": 49.737,
+   "b": 49.737,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the twelve months summed"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2015",
+   "a": 0.104861,
+   "b": 0.104861,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2016",
+   "a": 0.702614,
+   "b": 0.702614,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2017",
+   "a": 2.587882,
+   "b": 2.587882,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2018",
+   "a": 3.519556,
+   "b": 3.519556,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2019",
+   "a": 5.36755,
+   "b": 5.36755,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2020",
+   "a": 7.068572,
+   "b": 7.068572,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2021",
+   "a": 10.312461,
+   "b": 10.312461,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2022",
+   "a": 10.662389,
+   "b": 10.662389,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2023",
+   "a": 11.534515,
+   "b": 11.534515,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2024",
+   "a": 11.576352,
+   "b": 11.576352,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "lng_share_of_gas",
+   "figure": "2025",
+   "a": 14.022202,
+   "b": 14.022202,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1990",
+   "a": 28.08177,
+   "b": 28.08177,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1991",
+   "a": 29.386577,
+   "b": 29.386577,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1992",
+   "a": 29.862837,
+   "b": 29.862837,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1993",
+   "a": 31.418816,
+   "b": 31.418816,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1994",
+   "a": 31.62456,
+   "b": 31.62456,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1995",
+   "a": 33.050703,
+   "b": 33.050703,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1996",
+   "a": 33.839097,
+   "b": 33.839097,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1997",
+   "a": 34.164713,
+   "b": 34.164713,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1998",
+   "a": 35.793376,
+   "b": 35.793376,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "1999",
+   "a": 36.893318,
+   "b": 36.893318,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2000",
+   "a": 38.458968,
+   "b": 38.458968,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2001",
+   "a": 39.328546,
+   "b": 39.328546,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2002",
+   "a": 40.642438,
+   "b": 40.642438,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2003",
+   "a": 41.179074,
+   "b": 41.179074,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2004",
+   "a": 43.024619,
+   "b": 43.024619,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2005",
+   "a": 44.670281,
+   "b": 44.670281,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2006",
+   "a": 44.653869,
+   "b": 44.653869,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2007",
+   "a": 46.971571,
+   "b": 46.971571,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2008",
+   "a": 46.878077,
+   "b": 46.878077,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2009",
+   "a": 46.82796,
+   "b": 46.82796,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2010",
+   "a": 48.036928,
+   "b": 48.036928,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2011",
+   "a": 47.05129,
+   "b": 47.05129,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2012",
+   "a": 46.756741,
+   "b": 46.756741,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2013",
+   "a": 47.750586,
+   "b": 47.750586,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2014",
+   "a": 47.751758,
+   "b": 47.751758,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2015",
+   "a": 48.347011,
+   "b": 48.347011,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2016",
+   "a": 49.263775,
+   "b": 49.263775,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2017",
+   "a": 50.200469,
+   "b": 50.200469,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2018",
+   "a": 52.268171,
+   "b": 52.268171,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2019",
+   "a": 53.981243,
+   "b": 53.981243,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2020",
+   "a": 53.526964,
+   "b": 53.526964,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2021",
+   "a": 58.723916,
+   "b": 58.723916,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2022",
+   "a": 68.555979,
+   "b": 68.555979,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2023",
+   "a": 73.807151,
+   "b": 73.807151,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "virginia_commercial_electricity",
+   "figure": "2024",
+   "a": 78.710727,
+   "b": 78.710727,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: trillion Btu over 3.412"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2015",
+   "a": 128.949269,
+   "b": 128.949269,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2015",
+   "a": 131.129468,
+   "b": 131.129468,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2016",
+   "a": 130.301863,
+   "b": 130.301863,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2016",
+   "a": 142.247417,
+   "b": 142.247417,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2017",
+   "a": 120.69793,
+   "b": 120.69793,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2017",
+   "a": 137.596246,
+   "b": 137.596246,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2018",
+   "a": 110.310787,
+   "b": 110.310787,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2018",
+   "a": 128.754562,
+   "b": 128.754562,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2019",
+   "a": 138.566731,
+   "b": 138.566731,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2019",
+   "a": 171.018056,
+   "b": 171.018056,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2020",
+   "a": 94.397952,
+   "b": 94.397952,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2020",
+   "a": 158.012853,
+   "b": 158.012853,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2021",
+   "a": 87.141214,
+   "b": 87.141214,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2021",
+   "a": 90.24606,
+   "b": 90.24606,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2022",
+   "a": 100.969722,
+   "b": 100.969722,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2022",
+   "a": 117.282798,
+   "b": 117.282798,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2023",
+   "a": 71.55609,
+   "b": 71.55609,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2023",
+   "a": 97.940645,
+   "b": 97.940645,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2024",
+   "a": 52.639119,
+   "b": 52.639119,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2024",
+   "a": 92.491493,
+   "b": 92.491493,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "West 2025",
+   "a": 48.931538,
+   "b": 48.931538,
+   "how_a": "the draft's reproduce script (West)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "South 2025",
+   "a": 74.486699,
+   "b": 74.486699,
+   "how_a": "the draft's reproduce script (South)",
+   "how_b": "this file: hourly means, then local hours 11 to 15 over all hours"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2015",
+   "a": 123.442009,
+   "b": 123.442009,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2016",
+   "a": 128.237842,
+   "b": 128.237842,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2017",
+   "a": 119.053995,
+   "b": 119.053995,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2018",
+   "a": 131.219995,
+   "b": 131.219995,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2019",
+   "a": 174.346979,
+   "b": 174.346979,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2020",
+   "a": 132.549683,
+   "b": 132.549683,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2021",
+   "a": 88.591262,
+   "b": 88.591262,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2022",
+   "a": 110.707161,
+   "b": 110.707161,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2023",
+   "a": 89.933448,
+   "b": 89.933448,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2024",
+   "a": 77.853511,
+   "b": 77.853511,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_NORTH 2025",
+   "a": 69.946367,
+   "b": 69.946367,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2015",
+   "a": 131.562133,
+   "b": 131.562133,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2016",
+   "a": 147.852796,
+   "b": 147.852796,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2017",
+   "a": 152.346667,
+   "b": 152.346667,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2018",
+   "a": 135.058055,
+   "b": 135.058055,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2019",
+   "a": 175.898939,
+   "b": 175.898939,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2020",
+   "a": 141.679662,
+   "b": 141.679662,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2021",
+   "a": 93.159284,
+   "b": 93.159284,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2022",
+   "a": 126.163102,
+   "b": 126.163102,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2023",
+   "a": 94.69019,
+   "b": 94.69019,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2024",
+   "a": 83.625301,
+   "b": 83.625301,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "ercot_midday_price",
+   "figure": "LZ_HOUSTON 2025",
+   "a": 82.536295,
+   "b": 82.536295,
+   "how_a": "this file: sums over counts",
+   "how_b": "this file: means"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020, every reactor-day",
+   "a": 89.442116,
+   "b": 89.442116,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the mean of the year's rows"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021, every reactor-day",
+   "a": 90.172559,
+   "b": 90.172559,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the mean of the year's rows"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022, every reactor-day",
+   "a": 91.287218,
+   "b": 91.287218,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the mean of the year's rows"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023, every reactor-day",
+   "a": 90.797699,
+   "b": 90.797699,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the mean of the year's rows"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024, every reactor-day",
+   "a": 90.82162,
+   "b": 90.82162,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the mean of the year's rows"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025, every reactor-day",
+   "a": 91.081251,
+   "b": 91.081251,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the mean of the year's rows"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 1",
+   "a": 97.178203,
+   "b": 97.178203,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 2",
+   "a": 98.455081,
+   "b": 98.455081,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 3",
+   "a": 98.612666,
+   "b": 98.612666,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 4",
+   "a": 97.885125,
+   "b": 97.885125,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 5",
+   "a": 96.624448,
+   "b": 96.624448,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 6",
+   "a": 95.720177,
+   "b": 95.720177,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 7",
+   "a": 92.097202,
+   "b": 92.097202,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 8",
+   "a": 92.555228,
+   "b": 92.555228,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 9",
+   "a": 90.089838,
+   "b": 90.089838,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 10",
+   "a": 87.192931,
+   "b": 87.192931,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 11",
+   "a": 85.095729,
+   "b": 85.095729,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 12",
+   "a": 84.521355,
+   "b": 84.521355,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 13",
+   "a": 84.743741,
+   "b": 84.743741,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 14",
+   "a": 82.536082,
+   "b": 82.536082,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 15",
+   "a": 80.784978,
+   "b": 80.784978,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 16",
+   "a": 81.198822,
+   "b": 81.198822,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 17",
+   "a": 82.250368,
+   "b": 82.250368,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 18",
+   "a": 82.556701,
+   "b": 82.556701,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 19",
+   "a": 84.072165,
+   "b": 84.072165,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 20",
+   "a": 87.103093,
+   "b": 87.103093,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 21",
+   "a": 88.223859,
+   "b": 88.223859,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 22",
+   "a": 88.78056,
+   "b": 88.78056,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 23",
+   "a": 92.036819,
+   "b": 92.036819,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 24",
+   "a": 93.920471,
+   "b": 93.920471,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 25",
+   "a": 93.801178,
+   "b": 93.801178,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 26",
+   "a": 94.521355,
+   "b": 94.521355,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 27",
+   "a": 95.605302,
+   "b": 95.605302,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 28",
+   "a": 95.377025,
+   "b": 95.377025,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 29",
+   "a": 94.471281,
+   "b": 94.471281,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 30",
+   "a": 92.435935,
+   "b": 92.435935,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 31",
+   "a": 94.718704,
+   "b": 94.718704,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 32",
+   "a": 95.079529,
+   "b": 95.079529,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 33",
+   "a": 92.954345,
+   "b": 92.954345,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 34",
+   "a": 92.194404,
+   "b": 92.194404,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 35",
+   "a": 93.265096,
+   "b": 93.265096,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 36",
+   "a": 92.949926,
+   "b": 92.949926,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 37",
+   "a": 92.204713,
+   "b": 92.204713,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 38",
+   "a": 90.409426,
+   "b": 90.409426,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 39",
+   "a": 87.400589,
+   "b": 87.400589,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 40",
+   "a": 82.902798,
+   "b": 82.902798,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 41",
+   "a": 78.675994,
+   "b": 78.675994,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 42",
+   "a": 77.027982,
+   "b": 77.027982,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 43",
+   "a": 78.612666,
+   "b": 78.612666,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 44",
+   "a": 78.787923,
+   "b": 78.787923,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 45",
+   "a": 81.134021,
+   "b": 81.134021,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 46",
+   "a": 83.011782,
+   "b": 83.011782,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 47",
+   "a": 88.553756,
+   "b": 88.553756,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 48",
+   "a": 90.87187,
+   "b": 90.87187,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 49",
+   "a": 91.053019,
+   "b": 91.053019,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 50",
+   "a": 91.256259,
+   "b": 91.256259,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 51",
+   "a": 92.104566,
+   "b": 92.104566,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2020 week 52",
+   "a": 94.054983,
+   "b": 94.054983,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 1",
+   "a": 93.53461,
+   "b": 93.53461,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 2",
+   "a": 94.238586,
+   "b": 94.238586,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 3",
+   "a": 95.198822,
+   "b": 95.198822,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 4",
+   "a": 94.954345,
+   "b": 94.954345,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 5",
+   "a": 94.65243,
+   "b": 94.65243,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 6",
+   "a": 93.100147,
+   "b": 93.100147,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 7",
+   "a": 92.222386,
+   "b": 92.222386,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 8",
+   "a": 90.600884,
+   "b": 90.600884,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 9",
+   "a": 88.235641,
+   "b": 88.235641,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 10",
+   "a": 87.179676,
+   "b": 87.179676,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 11",
+   "a": 85.310751,
+   "b": 85.310751,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 12",
+   "a": 83.261516,
+   "b": 83.261516,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 13",
+   "a": 82.589474,
+   "b": 82.589474,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 14",
+   "a": 81.822556,
+   "b": 81.822556,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 15",
+   "a": 80.524812,
+   "b": 80.524812,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 16",
+   "a": 79.342857,
+   "b": 79.342857,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 17",
+   "a": 80.633083,
+   "b": 80.633083,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 18",
+   "a": 81.545865,
+   "b": 81.545865,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 19",
+   "a": 80.974436,
+   "b": 80.974436,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 20",
+   "a": 85.962406,
+   "b": 85.962406,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 21",
+   "a": 91.72782,
+   "b": 91.72782,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 22",
+   "a": 94.009023,
+   "b": 94.009023,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 23",
+   "a": 93.57594,
+   "b": 93.57594,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 24",
+   "a": 91.891729,
+   "b": 91.891729,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 25",
+   "a": 94.92782,
+   "b": 94.92782,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 26",
+   "a": 94.21203,
+   "b": 94.21203,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 27",
+   "a": 94.23609,
+   "b": 94.23609,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 28",
+   "a": 95.494737,
+   "b": 95.494737,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 29",
+   "a": 95.645113,
+   "b": 95.645113,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 30",
+   "a": 94.658647,
+   "b": 94.658647,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 31",
+   "a": 95.230075,
+   "b": 95.230075,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 32",
+   "a": 96.180451,
+   "b": 96.180451,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 33",
+   "a": 96.930827,
+   "b": 96.930827,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 34",
+   "a": 96.720301,
+   "b": 96.720301,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 35",
+   "a": 94.813534,
+   "b": 94.813534,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 36",
+   "a": 94.914286,
+   "b": 94.914286,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 37",
+   "a": 91.371429,
+   "b": 91.371429,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 38",
+   "a": 90.57594,
+   "b": 90.57594,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 39",
+   "a": 90.323752,
+   "b": 90.323752,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 40",
+   "a": 88.41321,
+   "b": 88.41321,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 41",
+   "a": 81.921659,
+   "b": 81.921659,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 42",
+   "a": 78.711214,
+   "b": 78.711214,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 43",
+   "a": 76.384025,
+   "b": 76.384025,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 44",
+   "a": 77.778802,
+   "b": 77.778802,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 45",
+   "a": 85.943164,
+   "b": 85.943164,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 46",
+   "a": 89.540707,
+   "b": 89.540707,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 47",
+   "a": 91.929339,
+   "b": 91.929339,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 48",
+   "a": 93.99232,
+   "b": 93.99232,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 49",
+   "a": 94.680492,
+   "b": 94.680492,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 50",
+   "a": 96.715822,
+   "b": 96.715822,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 51",
+   "a": 98.926267,
+   "b": 98.926267,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2021 week 52",
+   "a": 98.830645,
+   "b": 98.830645,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 1",
+   "a": 97.757296,
+   "b": 97.757296,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 2",
+   "a": 97.427035,
+   "b": 97.427035,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 3",
+   "a": 96.360983,
+   "b": 96.360983,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 4",
+   "a": 95.943164,
+   "b": 95.943164,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 5",
+   "a": 96.486943,
+   "b": 96.486943,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 6",
+   "a": 93.781874,
+   "b": 93.781874,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 7",
+   "a": 94.437788,
+   "b": 94.437788,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 8",
+   "a": 92.872504,
+   "b": 92.872504,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 9",
+   "a": 92.235023,
+   "b": 92.235023,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 10",
+   "a": 88.669739,
+   "b": 88.669739,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 11",
+   "a": 87.198157,
+   "b": 87.198157,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 12",
+   "a": 87.198157,
+   "b": 87.198157,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 13",
+   "a": 85.012289,
+   "b": 85.012289,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 14",
+   "a": 80.40553,
+   "b": 80.40553,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 15",
+   "a": 78.364055,
+   "b": 78.364055,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 16",
+   "a": 79.651306,
+   "b": 79.651306,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 17",
+   "a": 81.448541,
+   "b": 81.448541,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 18",
+   "a": 84.904762,
+   "b": 84.904762,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 19",
+   "a": 87.264209,
+   "b": 87.264209,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 20",
+   "a": 89.393241,
+   "b": 89.393241,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 21",
+   "a": 90.895545,
+   "b": 90.895545,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 22",
+   "a": 93.322581,
+   "b": 93.322581,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 23",
+   "a": 95.248848,
+   "b": 95.248848,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 24",
+   "a": 94.921659,
+   "b": 94.921659,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 25",
+   "a": 96.822981,
+   "b": 96.822981,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 26",
+   "a": 96.371118,
+   "b": 96.371118,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 27",
+   "a": 98.614907,
+   "b": 98.614907,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 28",
+   "a": 98.717391,
+   "b": 98.717391,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 29",
+   "a": 98.107143,
+   "b": 98.107143,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 30",
+   "a": 97.973602,
+   "b": 97.973602,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 31",
+   "a": 98.192547,
+   "b": 98.192547,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 32",
+   "a": 98.653727,
+   "b": 98.653727,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 33",
+   "a": 98.557453,
+   "b": 98.557453,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 34",
+   "a": 97.850932,
+   "b": 97.850932,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 35",
+   "a": 96.614907,
+   "b": 96.614907,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 36",
+   "a": 94.450311,
+   "b": 94.450311,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 37",
+   "a": 93.013975,
+   "b": 93.013975,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 38",
+   "a": 93.723602,
+   "b": 93.723602,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 39",
+   "a": 90.591615,
+   "b": 90.591615,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 40",
+   "a": 86.737578,
+   "b": 86.737578,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 41",
+   "a": 81.589783,
+   "b": 81.589783,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 42",
+   "a": 79.619048,
+   "b": 79.619048,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 43",
+   "a": 80.09063,
+   "b": 80.09063,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 44",
+   "a": 80.99232,
+   "b": 80.99232,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 45",
+   "a": 82.741935,
+   "b": 82.741935,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 46",
+   "a": 87.050691,
+   "b": 87.050691,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 47",
+   "a": 90.259601,
+   "b": 90.259601,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 48",
+   "a": 93.897081,
+   "b": 93.897081,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 49",
+   "a": 92.253456,
+   "b": 92.253456,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 50",
+   "a": 92.577573,
+   "b": 92.577573,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 51",
+   "a": 93.705069,
+   "b": 93.705069,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2022 week 52",
+   "a": 96.013441,
+   "b": 96.013441,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 1",
+   "a": 97.288786,
+   "b": 97.288786,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 2",
+   "a": 96.973886,
+   "b": 96.973886,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 3",
+   "a": 97.082949,
+   "b": 97.082949,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 4",
+   "a": 97.631336,
+   "b": 97.631336,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 5",
+   "a": 95.024578,
+   "b": 95.024578,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 6",
+   "a": 95.141321,
+   "b": 95.141321,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 7",
+   "a": 92.351767,
+   "b": 92.351767,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 8",
+   "a": 89.380952,
+   "b": 89.380952,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 9",
+   "a": 88.471582,
+   "b": 88.471582,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 10",
+   "a": 87.170507,
+   "b": 87.170507,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 11",
+   "a": 86.397849,
+   "b": 86.397849,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 12",
+   "a": 85.639017,
+   "b": 85.639017,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 13",
+   "a": 86.301075,
+   "b": 86.301075,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 14",
+   "a": 85.522273,
+   "b": 85.522273,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 15",
+   "a": 79.749616,
+   "b": 79.749616,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 16",
+   "a": 78.285714,
+   "b": 78.285714,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 17",
+   "a": 79.184332,
+   "b": 79.184332,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 18",
+   "a": 79.947773,
+   "b": 79.947773,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 19",
+   "a": 81.374808,
+   "b": 81.374808,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 20",
+   "a": 85.368664,
+   "b": 85.368664,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 21",
+   "a": 89.193548,
+   "b": 89.193548,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 22",
+   "a": 92.198157,
+   "b": 92.198157,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 23",
+   "a": 92.769585,
+   "b": 92.769585,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 24",
+   "a": 91.995392,
+   "b": 91.995392,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 25",
+   "a": 94.55914,
+   "b": 94.55914,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 26",
+   "a": 95.164363,
+   "b": 95.164363,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 27",
+   "a": 98.529954,
+   "b": 98.529954,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 28",
+   "a": 98.592934,
+   "b": 98.592934,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 29",
+   "a": 98.606759,
+   "b": 98.606759,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 30",
+   "a": 98.777266,
+   "b": 98.777266,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 31",
+   "a": 97.886329,
+   "b": 97.886329,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 32",
+   "a": 98.774194,
+   "b": 98.774194,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 33",
+   "a": 98.835637,
+   "b": 98.835637,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 34",
+   "a": 97.48554,
+   "b": 97.48554,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 35",
+   "a": 97.387538,
+   "b": 97.387538,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 36",
+   "a": 96.340426,
+   "b": 96.340426,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 37",
+   "a": 94.220365,
+   "b": 94.220365,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 38",
+   "a": 93.300912,
+   "b": 93.300912,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 39",
+   "a": 91.989362,
+   "b": 91.989362,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 40",
+   "a": 89.293313,
+   "b": 89.293313,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 41",
+   "a": 85.173252,
+   "b": 85.173252,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 42",
+   "a": 82.577508,
+   "b": 82.577508,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 43",
+   "a": 80.133739,
+   "b": 80.133739,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 44",
+   "a": 81.261398,
+   "b": 81.261398,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 45",
+   "a": 80.93617,
+   "b": 80.93617,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 46",
+   "a": 85.069909,
+   "b": 85.069909,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 47",
+   "a": 92.048632,
+   "b": 92.048632,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 48",
+   "a": 93.797872,
+   "b": 93.797872,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 49",
+   "a": 93.820669,
+   "b": 93.820669,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 50",
+   "a": 91.56383,
+   "b": 91.56383,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 51",
+   "a": 92.176292,
+   "b": 92.176292,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2023 week 52",
+   "a": 92.62766,
+   "b": 92.62766,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 1",
+   "a": 93.393617,
+   "b": 93.393617,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 2",
+   "a": 93.566869,
+   "b": 93.566869,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 3",
+   "a": 94.199088,
+   "b": 94.199088,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 4",
+   "a": 92.826748,
+   "b": 92.826748,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 5",
+   "a": 93.506079,
+   "b": 93.506079,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 6",
+   "a": 95.416413,
+   "b": 95.416413,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 7",
+   "a": 92.183891,
+   "b": 92.183891,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 8",
+   "a": 91.655015,
+   "b": 91.655015,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 9",
+   "a": 90.221884,
+   "b": 90.221884,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 10",
+   "a": 87.933131,
+   "b": 87.933131,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 11",
+   "a": 88.714286,
+   "b": 88.714286,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 12",
+   "a": 86.332827,
+   "b": 86.332827,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 13",
+   "a": 84.009119,
+   "b": 84.009119,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 14",
+   "a": 85.930091,
+   "b": 85.930091,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 15",
+   "a": 80.989362,
+   "b": 80.989362,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 16",
+   "a": 81.651976,
+   "b": 81.651976,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 17",
+   "a": 81.744681,
+   "b": 81.744681,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 18",
+   "a": 83.018237,
+   "b": 83.018237,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 19",
+   "a": 84.509119,
+   "b": 84.509119,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 20",
+   "a": 89.386018,
+   "b": 89.386018,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 21",
+   "a": 93.765957,
+   "b": 93.765957,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 22",
+   "a": 96.615502,
+   "b": 96.615502,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 23",
+   "a": 96.323708,
+   "b": 96.323708,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 24",
+   "a": 97.536474,
+   "b": 97.536474,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 25",
+   "a": 97.051672,
+   "b": 97.051672,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 26",
+   "a": 98.93617,
+   "b": 98.93617,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 27",
+   "a": 99.153495,
+   "b": 99.153495,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 28",
+   "a": 97.344985,
+   "b": 97.344985,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 29",
+   "a": 97.193009,
+   "b": 97.193009,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 30",
+   "a": 97.229483,
+   "b": 97.229483,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 31",
+   "a": 96.490881,
+   "b": 96.490881,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 32",
+   "a": 98.676292,
+   "b": 98.676292,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 33",
+   "a": 98.044073,
+   "b": 98.044073,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 34",
+   "a": 97.028875,
+   "b": 97.028875,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 35",
+   "a": 95.351064,
+   "b": 95.351064,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 36",
+   "a": 92.712766,
+   "b": 92.712766,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 37",
+   "a": 89.962006,
+   "b": 89.962006,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 38",
+   "a": 90.351064,
+   "b": 90.351064,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 39",
+   "a": 87.93769,
+   "b": 87.93769,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 40",
+   "a": 84.06079,
+   "b": 84.06079,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 41",
+   "a": 81.414894,
+   "b": 81.414894,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 42",
+   "a": 79.264438,
+   "b": 79.264438,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 43",
+   "a": 77.539514,
+   "b": 77.539514,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 44",
+   "a": 78.661094,
+   "b": 78.661094,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 45",
+   "a": 81.112462,
+   "b": 81.112462,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 46",
+   "a": 85.554711,
+   "b": 85.554711,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 47",
+   "a": 89.506079,
+   "b": 89.506079,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 48",
+   "a": 92.641337,
+   "b": 92.641337,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 49",
+   "a": 92.475684,
+   "b": 92.475684,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 50",
+   "a": 95.425532,
+   "b": 95.425532,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 51",
+   "a": 97.164134,
+   "b": 97.164134,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2024 week 52",
+   "a": 97.190307,
+   "b": 97.190307,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 1",
+   "a": 97.355623,
+   "b": 97.355623,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 2",
+   "a": 97.319149,
+   "b": 97.319149,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 3",
+   "a": 96.542553,
+   "b": 96.542553,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 4",
+   "a": 97.164134,
+   "b": 97.164134,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 5",
+   "a": 96.534954,
+   "b": 96.534954,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 6",
+   "a": 94.62614,
+   "b": 94.62614,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 7",
+   "a": 92.036474,
+   "b": 92.036474,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 8",
+   "a": 91.303951,
+   "b": 91.303951,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 9",
+   "a": 88.682371,
+   "b": 88.682371,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 10",
+   "a": 86.948328,
+   "b": 86.948328,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 11",
+   "a": 86.267477,
+   "b": 86.267477,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 12",
+   "a": 82.589666,
+   "b": 82.589666,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 13",
+   "a": 79.723404,
+   "b": 79.723404,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 14",
+   "a": 83.516717,
+   "b": 83.516717,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 15",
+   "a": 83.68693,
+   "b": 83.68693,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 16",
+   "a": 82.241641,
+   "b": 82.241641,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 17",
+   "a": 82.135258,
+   "b": 82.135258,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 18",
+   "a": 82.793313,
+   "b": 82.793313,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 19",
+   "a": 83.899696,
+   "b": 83.899696,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 20",
+   "a": 86.220365,
+   "b": 86.220365,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 21",
+   "a": 86.793313,
+   "b": 86.793313,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 22",
+   "a": 89.621581,
+   "b": 89.621581,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 23",
+   "a": 92.971125,
+   "b": 92.971125,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 24",
+   "a": 96.256839,
+   "b": 96.256839,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 25",
+   "a": 95.746201,
+   "b": 95.746201,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 26",
+   "a": 95.835866,
+   "b": 95.835866,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 27",
+   "a": 98.539514,
+   "b": 98.539514,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 28",
+   "a": 98.268997,
+   "b": 98.268997,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 29",
+   "a": 98.43921,
+   "b": 98.43921,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 30",
+   "a": 98.93921,
+   "b": 98.93921,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 31",
+   "a": 97.612462,
+   "b": 97.612462,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 32",
+   "a": 97.136778,
+   "b": 97.136778,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 33",
+   "a": 97.31155,
+   "b": 97.31155,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 34",
+   "a": 99.399696,
+   "b": 99.399696,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 35",
+   "a": 99.142857,
+   "b": 99.142857,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 36",
+   "a": 95.515933,
+   "b": 95.515933,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 37",
+   "a": 93.643609,
+   "b": 93.643609,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 38",
+   "a": 91.881203,
+   "b": 91.881203,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 39",
+   "a": 89.445113,
+   "b": 89.445113,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 40",
+   "a": 85.249624,
+   "b": 85.249624,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 41",
+   "a": 80.730827,
+   "b": 80.730827,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 42",
+   "a": 78.502256,
+   "b": 78.502256,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 43",
+   "a": 79.269173,
+   "b": 79.269173,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 44",
+   "a": 81.693233,
+   "b": 81.693233,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 45",
+   "a": 87.646617,
+   "b": 87.646617,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 46",
+   "a": 86.63609,
+   "b": 86.63609,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 47",
+   "a": 90.505263,
+   "b": 90.505263,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 48",
+   "a": 93.589474,
+   "b": 93.589474,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 49",
+   "a": 96.371429,
+   "b": 96.371429,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 50",
+   "a": 97.103759,
+   "b": 97.103759,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 51",
+   "a": 97.124812,
+   "b": 97.124812,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "reactor_output_by_week",
+   "figure": "2025 week 52",
+   "a": 97.156579,
+   "b": 97.156579,
+   "how_a": "this file: sums over counts, row by row",
+   "how_b": "this file: a grouped mean"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2001",
+   "a": 50.95364,
+   "b": 50.95364,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2002",
+   "a": 50.101186,
+   "b": 50.101186,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2003",
+   "a": 50.827778,
+   "b": 50.827778,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2004",
+   "a": 49.824279,
+   "b": 49.824279,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2005",
+   "a": 49.634111,
+   "b": 49.634111,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2006",
+   "a": 48.970651,
+   "b": 48.970651,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2007",
+   "a": 48.51045,
+   "b": 48.51045,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2008",
+   "a": 48.206223,
+   "b": 48.206223,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2009",
+   "a": 44.449548,
+   "b": 44.449548,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2010",
+   "a": 44.782144,
+   "b": 44.782144,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2011",
+   "a": 42.277327,
+   "b": 42.277327,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2012",
+   "a": 37.404416,
+   "b": 37.404416,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2013",
+   "a": 38.886589,
+   "b": 38.886589,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2014",
+   "a": 38.638954,
+   "b": 38.638954,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2015",
+   "a": 33.157468,
+   "b": 33.157468,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2016",
+   "a": 30.389362,
+   "b": 30.389362,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2017",
+   "a": 29.881114,
+   "b": 29.881114,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2018",
+   "a": 27.493201,
+   "b": 27.493201,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2019",
+   "a": 23.361326,
+   "b": 23.361326,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2020",
+   "a": 19.287727,
+   "b": 19.287727,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2021",
+   "a": 21.850716,
+   "b": 21.850716,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2022",
+   "a": 19.654383,
+   "b": 19.654383,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2023",
+   "a": 16.138456,
+   "b": 16.138456,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2024",
+   "a": 15.136024,
+   "b": 15.136024,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Coal 2025",
+   "a": 16.641843,
+   "b": 16.641843,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2001",
+   "a": 17.104364,
+   "b": 17.104364,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2002",
+   "a": 17.908884,
+   "b": 17.908884,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2003",
+   "a": 16.736455,
+   "b": 16.736455,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2004",
+   "a": 17.884149,
+   "b": 17.884149,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2005",
+   "a": 18.764018,
+   "b": 18.764018,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2006",
+   "a": 20.086115,
+   "b": 20.086115,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2007",
+   "a": 21.569518,
+   "b": 21.569518,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2008",
+   "a": 21.434753,
+   "b": 21.434753,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2009",
+   "a": 23.313963,
+   "b": 23.313963,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2010",
+   "a": 23.943828,
+   "b": 23.943828,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2011",
+   "a": 24.72327,
+   "b": 24.72327,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2012",
+   "a": 30.285703,
+   "b": 30.285703,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2013",
+   "a": 27.66467,
+   "b": 27.66467,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2014",
+   "a": 27.522107,
+   "b": 27.522107,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2015",
+   "a": 32.722767,
+   "b": 32.722767,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2016",
+   "a": 33.825775,
+   "b": 33.825775,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2017",
+   "a": 32.157623,
+   "b": 32.157623,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2018",
+   "a": 35.203238,
+   "b": 35.203238,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2019",
+   "a": 38.457921,
+   "b": 38.457921,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2020",
+   "a": 40.570679,
+   "b": 40.570679,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2021",
+   "a": 38.425925,
+   "b": 38.425925,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2022",
+   "a": 39.877034,
+   "b": 39.877034,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2023",
+   "a": 43.173467,
+   "b": 43.173467,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2024",
+   "a": 43.398952,
+   "b": 43.398952,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Natural gas 2025",
+   "a": 40.802294,
+   "b": 40.802294,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2001",
+   "a": 20.575318,
+   "b": 20.575318,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2002",
+   "a": 20.217021,
+   "b": 20.217021,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2003",
+   "a": 19.667687,
+   "b": 19.667687,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2004",
+   "a": 19.859398,
+   "b": 19.859398,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2005",
+   "a": 19.282487,
+   "b": 19.282487,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2006",
+   "a": 19.367191,
+   "b": 19.367191,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2007",
+   "a": 19.400392,
+   "b": 19.400392,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2008",
+   "a": 19.571074,
+   "b": 19.571074,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2009",
+   "a": 20.222472,
+   "b": 20.222472,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2010",
+   "a": 19.562584,
+   "b": 19.562584,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2011",
+   "a": 19.272615,
+   "b": 19.272615,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2012",
+   "a": 19.006321,
+   "b": 19.006321,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2013",
+   "a": 19.405397,
+   "b": 19.405397,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2014",
+   "a": 19.473641,
+   "b": 19.473641,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2015",
+   "a": 19.544835,
+   "b": 19.544835,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2016",
+   "a": 19.759151,
+   "b": 19.759151,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2017",
+   "a": 19.946996,
+   "b": 19.946996,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2018",
+   "a": 19.30368,
+   "b": 19.30368,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2019",
+   "a": 19.595564,
+   "b": 19.595564,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2020",
+   "a": 19.698873,
+   "b": 19.698873,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2021",
+   "a": 18.970842,
+   "b": 18.970842,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2022",
+   "a": 18.236772,
+   "b": 18.236772,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2023",
+   "a": 18.523143,
+   "b": 18.523143,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2024",
+   "a": 18.146476,
+   "b": 18.146476,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Nuclear 2025",
+   "a": 17.717134,
+   "b": 17.717134,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2001",
+   "a": 5.806308,
+   "b": 5.806308,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2002",
+   "a": 6.850644,
+   "b": 6.850644,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2003",
+   "a": 7.10258,
+   "b": 7.10258,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2004",
+   "a": 6.760196,
+   "b": 6.760196,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2005",
+   "a": 6.665674,
+   "b": 6.665674,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2006",
+   "a": 7.116054,
+   "b": 7.116054,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2007",
+   "a": 5.954418,
+   "b": 5.954418,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2008",
+   "a": 6.186147,
+   "b": 6.186147,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2009",
+   "a": 6.922081,
+   "b": 6.922081,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2010",
+   "a": 6.307862,
+   "b": 6.307862,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2011",
+   "a": 7.788876,
+   "b": 7.788876,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2012",
+   "a": 6.824512,
+   "b": 6.824512,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2013",
+   "a": 6.605208,
+   "b": 6.605208,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2014",
+   "a": 6.335961,
+   "b": 6.335961,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2015",
+   "a": 6.106829,
+   "b": 6.106829,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2016",
+   "a": 6.567929,
+   "b": 6.567929,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2017",
+   "a": 7.442378,
+   "b": 7.442378,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2018",
+   "a": 6.996528,
+   "b": 6.996528,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2019",
+   "a": 6.96934,
+   "b": 6.96934,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2020",
+   "a": 7.114476,
+   "b": 7.114476,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2021",
+   "a": 6.121733,
+   "b": 6.121733,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2022",
+   "a": 6.022422,
+   "b": 6.022422,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2023",
+   "a": 5.856718,
+   "b": 5.856718,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2024",
+   "a": 5.637426,
+   "b": 5.637426,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Hydro 2025",
+   "a": 5.576772,
+   "b": 5.576772,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2001",
+   "a": 0.180304,
+   "b": 0.180304,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2002",
+   "a": 0.268353,
+   "b": 0.268353,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2003",
+   "a": 0.2881,
+   "b": 0.2881,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2004",
+   "a": 0.356216,
+   "b": 0.356216,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2005",
+   "a": 0.439179,
+   "b": 0.439179,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2006",
+   "a": 0.654147,
+   "b": 0.654147,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2007",
+   "a": 0.828772,
+   "b": 0.828772,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2008",
+   "a": 1.343964,
+   "b": 1.343964,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2009",
+   "a": 1.870378,
+   "b": 1.870378,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2010",
+   "a": 2.294567,
+   "b": 2.294567,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2011",
+   "a": 2.931036,
+   "b": 2.931036,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2012",
+   "a": 3.478999,
+   "b": 3.478999,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2013",
+   "a": 4.12792,
+   "b": 4.12792,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2014",
+   "a": 4.437582,
+   "b": 4.437582,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2015",
+   "a": 4.675948,
+   "b": 4.675948,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2016",
+   "a": 5.566854,
+   "b": 5.566854,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2017",
+   "a": 6.301729,
+   "b": 6.301729,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2018",
+   "a": 6.521604,
+   "b": 6.521604,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2019",
+   "a": 7.163229,
+   "b": 7.163229,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2020",
+   "a": 8.427873,
+   "b": 8.427873,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2021",
+   "a": 9.202541,
+   "b": 9.202541,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2022",
+   "a": 10.265457,
+   "b": 10.265457,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2023",
+   "a": 10.067275,
+   "b": 10.067275,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2024",
+   "a": 10.488343,
+   "b": 10.488343,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Wind 2025",
+   "a": 10.484038,
+   "b": 10.484038,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2001",
+   "a": 0.014525,
+   "b": 0.014525,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2002",
+   "a": 0.01438,
+   "b": 0.01438,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2003",
+   "a": 0.013752,
+   "b": 0.013752,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2004",
+   "a": 0.014486,
+   "b": 0.014486,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2005",
+   "a": 0.013569,
+   "b": 0.013569,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2006",
+   "a": 0.012491,
+   "b": 0.012491,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2007",
+   "a": 0.014718,
+   "b": 0.014718,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2008",
+   "a": 0.020982,
+   "b": 0.020982,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2009",
+   "a": 0.02256,
+   "b": 0.02256,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2010",
+   "a": 0.029386,
+   "b": 0.029386,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2011",
+   "a": 0.044333,
+   "b": 0.044333,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2012",
+   "a": 0.10689,
+   "b": 0.10689,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2013",
+   "a": 0.222226,
+   "b": 0.222226,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2014",
+   "a": 0.432167,
+   "b": 0.432167,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2015",
+   "a": 0.610313,
+   "b": 0.610313,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2016",
+   "a": 0.884205,
+   "b": 0.884205,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2017",
+   "a": 1.320471,
+   "b": 1.320471,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2018",
+   "a": 1.526561,
+   "b": 1.526561,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2019",
+   "a": 1.74157,
+   "b": 1.74157,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2020",
+   "a": 2.224536,
+   "b": 2.224536,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2021",
+   "a": 2.804542,
+   "b": 2.804542,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2022",
+   "a": 3.398799,
+   "b": 3.398799,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2023",
+   "a": 3.95696,
+   "b": 3.95696,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2024",
+   "a": 5.102172,
+   "b": 5.102172,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_generation_mix",
+   "figure": "Solar 2025",
+   "a": 6.675049,
+   "b": 6.675049,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1993",
+   "a": 14.47344,
+   "b": 14.47344,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1994",
+   "a": 13.760326,
+   "b": 13.760326,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1995",
+   "a": 13.481377,
+   "b": 13.481377,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1996",
+   "a": 13.226139,
+   "b": 13.226139,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1997",
+   "a": 12.828242,
+   "b": 12.828242,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1998",
+   "a": 12.411725,
+   "b": 12.411725,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "1999",
+   "a": 12.243992,
+   "b": 12.243992,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2000",
+   "a": 11.979223,
+   "b": 11.979223,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2001",
+   "a": 11.822447,
+   "b": 11.822447,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2002",
+   "a": 11.903527,
+   "b": 11.903527,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2003",
+   "a": 11.087184,
+   "b": 11.087184,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2004",
+   "a": 10.454077,
+   "b": 10.454077,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2005",
+   "a": 9.833324,
+   "b": 9.833324,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2006",
+   "a": 9.754577,
+   "b": 9.754577,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2007",
+   "a": 9.908579,
+   "b": 9.908579,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2008",
+   "a": 9.852911,
+   "b": 9.852911,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2009",
+   "a": 10.639197,
+   "b": 10.639197,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2010",
+   "a": 11.098804,
+   "b": 11.098804,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2011",
+   "a": 11.460799,
+   "b": 11.460799,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2012",
+   "a": 12.270464,
+   "b": 12.270464,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2013",
+   "a": 13.563601,
+   "b": 13.563601,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2014",
+   "a": 15.064781,
+   "b": 15.064781,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2015",
+   "a": 15.681109,
+   "b": 15.681109,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2016",
+   "a": 15.293968,
+   "b": 15.293968,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2017",
+   "a": 15.946571,
+   "b": 15.946571,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2018",
+   "a": 17.748429,
+   "b": 17.748429,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2019",
+   "a": 19.371581,
+   "b": 19.371581,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2020",
+   "a": 19.794642,
+   "b": 19.794642,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2021",
+   "a": 19.887919,
+   "b": 19.887919,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2022",
+   "a": 20.317242,
+   "b": 20.317242,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2023",
+   "a": 21.460918,
+   "b": 21.460918,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2024",
+   "a": 22.174749,
+   "b": 22.174749,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "us_share_world_liquids",
+   "figure": "2025",
+   "a": 22.322314,
+   "b": 22.322314,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot of the two series, summed by year"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2001",
+   "a": 604.462421,
+   "b": 604.462421,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2002",
+   "a": 589.009349,
+   "b": 589.009349,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2003",
+   "a": 593.295854,
+   "b": 593.295854,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2004",
+   "a": 588.033373,
+   "b": 588.033373,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2005",
+   "a": 591.934462,
+   "b": 591.934462,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2006",
+   "a": 576.856446,
+   "b": 576.856446,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2007",
+   "a": 580.020757,
+   "b": 580.020757,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2008",
+   "a": 572.81993,
+   "b": 572.81993,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2009",
+   "a": 543.173596,
+   "b": 543.173596,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2010",
+   "a": 547.7808,
+   "b": 547.7808,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2011",
+   "a": 526.546693,
+   "b": 526.546693,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2012",
+   "a": 500.008489,
+   "b": 500.008489,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2013",
+   "a": 501.418959,
+   "b": 501.418959,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2014",
+   "a": 497.802314,
+   "b": 497.802314,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2015",
+   "a": 466.086001,
+   "b": 466.086001,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2016",
+   "a": 443.704457,
+   "b": 443.704457,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2017",
+   "a": 429.272341,
+   "b": 429.272341,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2018",
+   "a": 419.554711,
+   "b": 419.554711,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2019",
+   "a": 389.199525,
+   "b": 389.199525,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2020",
+   "a": 359.077991,
+   "b": 359.077991,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2021",
+   "a": 375.075201,
+   "b": 375.075201,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "power_co2_per_mwh",
+   "figure": "2022",
+   "a": 362.127499,
+   "b": 362.127499,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: tonnes of CO2 over the year's net generation"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "California 2024",
+   "a": -4273.833903,
+   "b": -4273.833903,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Carolinas 2024",
+   "a": -162.386157,
+   "b": -162.386157,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Central 2024",
+   "a": 601.257058,
+   "b": 601.257058,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Florida 2024",
+   "a": -381.984176,
+   "b": -381.984176,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Mid-Atlantic 2024",
+   "a": 3726.948031,
+   "b": 3726.948031,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Midwest 2024",
+   "a": -3063.398679,
+   "b": -3063.398679,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "New England 2024",
+   "a": -1178.197146,
+   "b": -1178.197146,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Northwest 2024",
+   "a": 4419.10724,
+   "b": 4419.10724,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "New York 2024",
+   "a": -2321.606102,
+   "b": -2321.606102,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Southeast 2024",
+   "a": 1391.072404,
+   "b": 1391.072404,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Southwest 2024",
+   "a": 1785.933857,
+   "b": 1785.933857,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Tennessee 2024",
+   "a": -842.415408,
+   "b": -842.415408,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "regional_net_interchange",
+   "figure": "Texas 2024",
+   "a": 12.205708,
+   "b": 12.205708,
+   "how_a": "this file: monthly means weighted by their days",
+   "how_b": "this file: the year's MWh over its hours held"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2014 median",
+   "a": 3.926078,
+   "b": 3.93,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2014 requests",
+   "a": 105.0,
+   "b": 105.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2015 median",
+   "a": 3.151266,
+   "b": 3.15,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2015 requests",
+   "a": 158.0,
+   "b": 158.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2016 median",
+   "a": 3.498973,
+   "b": 3.5,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2016 requests",
+   "a": 171.0,
+   "b": 171.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2017 median",
+   "a": 3.28679,
+   "b": 3.29,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2017 requests",
+   "a": 132.0,
+   "b": 132.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2018 median",
+   "a": 3.581109,
+   "b": 3.58,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2018 requests",
+   "a": 142.0,
+   "b": 142.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2019 median",
+   "a": 3.86037,
+   "b": 3.86,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2019 requests",
+   "a": 145.0,
+   "b": 145.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2020 median",
+   "a": 3.741273,
+   "b": 3.74,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2020 requests",
+   "a": 188.0,
+   "b": 188.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2021 median",
+   "a": 4.164271,
+   "b": 4.16,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2021 requests",
+   "a": 183.0,
+   "b": 183.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2022 median",
+   "a": 4.830938,
+   "b": 4.83,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2022 requests",
+   "a": 156.0,
+   "b": 156.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2023 median",
+   "a": 4.684463,
+   "b": 4.68,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2023 requests",
+   "a": 205.0,
+   "b": 205.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2024 median",
+   "a": 5.114305,
+   "b": 5.11,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2024 requests",
+   "a": 257.0,
+   "b": 257.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2025 median",
+   "a": 5.44011,
+   "b": 5.44,
+   "how_a": "this file: the median over the rows of lbnl_interconnection_queue",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "queue_wait_to_operation",
+   "figure": "2025 requests",
+   "a": 163.0,
+   "b": 163.0,
+   "how_a": "this file: the rows of lbnl_interconnection_queue counted",
+   "how_b": "the table interconnection_queue_summary"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1987 gap",
+   "a": 2.036968,
+   "b": 2.036968,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1988 gap",
+   "a": 4.260526,
+   "b": 4.260526,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1989 gap",
+   "a": 3.785984,
+   "b": 3.785984,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1990 gap",
+   "a": 5.248435,
+   "b": 5.248435,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1991 gap",
+   "a": 5.161938,
+   "b": 5.161938,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1992 gap",
+   "a": 3.560381,
+   "b": 3.560381,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1993 gap",
+   "a": 2.924361,
+   "b": 2.924361,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1994 gap",
+   "a": 2.955905,
+   "b": 2.955905,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1995 gap",
+   "a": 2.977624,
+   "b": 2.977624,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1996 gap",
+   "a": 2.943748,
+   "b": 2.943748,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1997 gap",
+   "a": 3.975246,
+   "b": 3.975246,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1998 gap",
+   "a": 2.919592,
+   "b": 2.919592,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "1999 gap",
+   "a": 2.597761,
+   "b": 2.597761,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2000 gap",
+   "a": 4.807736,
+   "b": 4.807736,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2001 gap",
+   "a": 5.116704,
+   "b": 5.116704,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2002 gap",
+   "a": 4.11132,
+   "b": 4.11132,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2003 gap",
+   "a": 5.518352,
+   "b": 5.518352,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2004 gap",
+   "a": 7.625036,
+   "b": 7.625036,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2005 gap",
+   "a": 10.407633,
+   "b": 10.407633,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2006 gap",
+   "a": 10.635486,
+   "b": 10.635486,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2007 gap",
+   "a": 13.324571,
+   "b": 13.324571,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2008 gap",
+   "a": 4.124775,
+   "b": 4.124775,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2009 gap",
+   "a": 6.735397,
+   "b": 6.735397,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2010 gap",
+   "a": 6.772669,
+   "b": 6.772669,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2011 gap",
+   "a": 20.546294,
+   "b": 20.546294,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2012 gap",
+   "a": 24.143328,
+   "b": 24.143328,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2013 gap",
+   "a": 15.18496,
+   "b": 15.18496,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2014 gap",
+   "a": 11.132867,
+   "b": 11.132867,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2015 gap",
+   "a": 16.567693,
+   "b": 16.567693,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2016 gap",
+   "a": 12.745107,
+   "b": 12.745107,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2017 gap",
+   "a": 16.476792,
+   "b": 16.476792,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2018 gap",
+   "a": 14.030578,
+   "b": 14.030578,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2019 gap",
+   "a": 14.415373,
+   "b": 14.415373,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2020 gap",
+   "a": 8.027063,
+   "b": 8.027063,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2021 gap",
+   "a": 18.600088,
+   "b": 18.600088,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2022 gap",
+   "a": 28.988445,
+   "b": 28.988445,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2023 gap",
+   "a": 26.866073,
+   "b": 26.866073,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2024 gap",
+   "a": 17.350624,
+   "b": 17.350624,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gasoline_over_crude",
+   "figure": "2025 gap",
+   "a": 19.32996,
+   "b": 19.32996,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the two yearly means on the days both hold, subtracted"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Texas 2001",
+   "a": 51.025546,
+   "b": 51.025546,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Texas 2025",
+   "a": 48.76762,
+   "b": 48.76762,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Florida 2001",
+   "a": 22.817946,
+   "b": 22.817946,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Florida 2025",
+   "a": 72.930606,
+   "b": 72.930606,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Pennsylvania 2001",
+   "a": 1.544586,
+   "b": 1.544586,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Pennsylvania 2025",
+   "a": 58.270485,
+   "b": 58.270485,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "California 2001",
+   "a": 56.361774,
+   "b": 56.361774,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "California 2025",
+   "a": 35.614978,
+   "b": 35.614978,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Illinois 2001",
+   "a": 2.569769,
+   "b": 2.569769,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Illinois 2025",
+   "a": 16.838343,
+   "b": 16.838343,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Ohio 2001",
+   "a": 0.6498,
+   "b": 0.6498,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Ohio 2025",
+   "a": 54.703725,
+   "b": 54.703725,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Georgia 2001",
+   "a": 3.267392,
+   "b": 3.267392,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Georgia 2025",
+   "a": 38.810087,
+   "b": 38.810087,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Alabama 2001",
+   "a": 7.668972,
+   "b": 7.668972,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Alabama 2025",
+   "a": 45.634718,
+   "b": 45.634718,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "North Carolina 2001",
+   "a": 1.30588,
+   "b": 1.30588,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "North Carolina 2025",
+   "a": 40.031258,
+   "b": 40.031258,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "New York 2001",
+   "a": 26.889019,
+   "b": 26.889019,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "New York 2025",
+   "a": 47.197236,
+   "b": 47.197236,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Florida 2001",
+   "a": 22.817946,
+   "b": 22.82,
+   "how_a": "the draft's reproduce script (Florida)",
+   "how_b": "this file"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Florida 2025",
+   "a": 72.930606,
+   "b": 72.93,
+   "how_a": "the draft's reproduce script (Florida)",
+   "how_b": "this file"
+  },
+  {
+   "finding": "commercial_sales_by_state",
+   "figure": "United States 2025",
+   "a": 1493.486094,
+   "b": 1493.486094,
+   "how_a": "the draft's reproduce script (the United States)",
+   "how_b": "this file: the US rows summed"
+  },
+  {
+   "finding": "commercial_sales_by_state",
+   "figure": "the states summed 2025",
+   "a": 1493.486094,
+   "b": 1493.486094,
+   "how_a": "this file: every state and the District of Columbia summed",
+   "how_b": "this file: the US rows summed"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "China 2024",
+   "a": 5453.444829,
+   "b": 5453.444829,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "India 2024",
+   "a": 1371.121134,
+   "b": 1371.121134,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "United States 2024",
+   "a": 410.939,
+   "b": 410.939,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "Indonesia 2024",
+   "a": 326.880625,
+   "b": 326.880625,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "Russia 2024",
+   "a": 297.944695,
+   "b": 297.944695,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "Japan 2024",
+   "a": 185.034874,
+   "b": 185.034874,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "South Africa 2024",
+   "a": 184.329698,
+   "b": 184.329698,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "Germany 2024",
+   "a": 132.901915,
+   "b": 132.901915,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "coal_consumption_by_country",
+   "figure": "India 2024",
+   "a": 1371.121134,
+   "b": 1371.12,
+   "how_a": "the draft's reproduce script (India)",
+   "how_b": "this file"
+  }
+ ]
+}

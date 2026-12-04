@@ -41,7 +41,9 @@ class TheFormFirst(unittest.TestCase):
         page = src("site", "app", "research", "page.tsx")
         self.assertIn('<ToolHeader title="Research"', page)
         self.assertIn('export const metadata: Metadata = { title: "Research" };', page)
-        order = ['<AskForm tables={tables} />', 'id="choose"', '<RequestFlow', 'id="requests"', 'id="today"', 'id="week"', 'id="library"', 'id="archive"']
+        # session 12600 (chain 810): the library stands above these now, under today's finding; the reader's form is still
+        # the first of the parts it leads (the internal view's, tests/test_session12600_research_daily.py)
+        order = ['id="library"', '<AskForm tables={tables} />', 'id="choose"', '<RequestFlow', 'id="requests"', 'id="today"', 'id="week"', 'id="archive"']
         at = [page.index(o) for o in order]
         self.assertEqual(at, sorted(at))
         self.assertIn("export default async function ResearchPage()", page)
