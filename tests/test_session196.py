@@ -107,6 +107,12 @@ class TheCrossChecks(unittest.TestCase):
         for name, (page, count) in NOTES.items():
             text = src(page)
             self.assertEqual(text.count("data-checked-against="), 1, name)
+            if name == "datacenter_pays_algorithm":
+                # chain 800, hostile read D2 (Samuel's word of 4 December 2026): the count is read from the note's table and
+                # says how many agree, are retail prices or are assumptions (site/lib/datacenter/crosschecks.ts)
+                self.assertIn('const CROSS = crossChecks(DOCS.methods["datacenter_pays_algorithm"]);', text, name)
+                self.assertIn("<span data-checked-against={CROSS.length}>{CROSS.length ? <>Compared with {CROSS.length} published figures (", text, name)
+                continue
             self.assertIn(f'<span data-checked-against="{count}">Checked against: {count} published figures (', text, name)
             self.assertIn(f'<Link href="/data/methods/{name}#cross-checks">Each comparison, with its gap and the reason</Link>', text, name)
 
