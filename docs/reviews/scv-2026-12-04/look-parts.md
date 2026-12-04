@@ -27,7 +27,8 @@ these parts. The desktop windows wire them into pages on Saturday.
   pass: one file a part, and `edges.test.mjs` for awkward inputs: no years, every year not held, one
   year, a negative year, zeros, an empty table; none throws or writes NaN). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
   `tests/test_session10802_datacenter.py` does for its node tests.
-- Types: tsc on the new files alone, with the site's own `tsconfig.json` extended: exit 0. A planted type error was
+- Types: tsc on the new files alone, with the site's own `tsconfig.json` extended: exit 0. From `site/`:
+  `node node_modules/typescript/bin/tsc -p ../docs/reviews/scv-2026-12-04/tools/tsconfig.look.json`. A planted type error was
   caught (exit 2), so the check is real.
 - Imports: `import { YearBars, CostTable } from "@/components/look"`.
 - Classes: the site's stylesheet compiled by Tailwind's own compiler over `components/look` alone (no build): every
