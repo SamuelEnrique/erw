@@ -53,10 +53,18 @@ const row = (t: string, r: SeriesRow, u?: string, event?: string): V =>
   ({ v: r.value, k: `series|${t}|${r.entity}|${r.variable}|${r.ts_utc}${event ? `|${event}` : ""}`, u: u ?? r.unit });
 const pick = (rows: SeriesRow[], how: "max" | "min") => rows.reduce((a, b) => (how === "max" ? (b.value > a.value ? b : a) : (b.value < a.value ? b : a)));
 const day = (ts: string) => ts.slice(0, 10);
-// session 288: the months of a hub in cost_of_power_monthly whose every hour is held (rt_hours equals hours_in_month),
+// row D-A3 (4 December 2026): the hours of a hub's load-weighted price, by day of its month: rt_load_hours, the hours with
+// a price and demand (rt_hours counts every price hour, behind the simple mean); in a table built before, rt_hours
+const loadHours = (rows: SeriesRow[], e: string) => {
+  const of = (v: string) => rows.filter((r) => r.entity === e && r.variable === v);
+  const out = new Map(of("rt_hours").map((r) => [day(r.ts_utc), r]));
+  for (const r of of("rt_load_hours")) out.set(day(r.ts_utc), r);
+  return out;
+};
+// session 288: the months of a hub in cost_of_power_monthly whose every hour is held (rt_load_hours equals hours_in_month),
 // oldest first, and the latest month of a monthly table that is one of them
 const fullMonths = (rows: SeriesRow[], e: string) => {
-  const hours = new Map(rows.filter((r) => r.entity === e && r.variable === "rt_hours").map((r) => [day(r.ts_utc), r.value]));
+  const hours = new Map([...loadHours(rows, e)].map(([k, r]) => [k, r.value]));
   return rows.filter((r) => r.entity === e && r.variable === "hours_in_month" && hours.get(day(r.ts_utc)) === r.value).map((r) => r.ts_utc).sort();
 };
 const latestFull = (rows: SeriesRow[], full: string[]) => {
@@ -205,9 +213,11 @@ async function setA(): Promise<Built> {
 async function setB(): Promise<Built> {
   const M = "cost_of_power_monthly", P = "cost_of_power_hourly_profile";
   const all = await series(M, {});
+  // row D-A3: the variable the steps name, rt_load_hours once the table holds it
+  const LH = all.some((r) => r.variable === "rt_load_hours") ? "rt_load_hours" : "rt_hours";
   const by = (e: string, v: string) => all.filter((r) => r.entity === e && r.variable === v);
   const E = "ercot:HB_HUBAVG";
-  const hours = new Map(by(E, "rt_hours").map((r) => [day(r.ts_utc), r.value]));
+  const hours = new Map([...loadHours(all, E)].map(([k, r]) => [k, r.value]));
   const full = by(E, "hours_in_month").filter((r) => hours.get(day(r.ts_utc)) === r.value).map((r) => r.ts_utc).sort();
   const m = full.at(-1)!;
   const lw = row(M, by(E, "rt_load_weighted").find((r) => r.ts_utc === m)!, "USD/MWh"), sm = row(M, by(E, "rt_simple_mean").find((r) => r.ts_utc === m)!, "USD/MWh");
@@ -226,7 +236,7 @@ async function setB(): Promise<Built> {
   // that is short, with its hours. Until then the question counted six hubs, listed seven with two named
   // "CAISO", took a month that had only begun, and gave each hub a step of its own.
   const ents = [...new Set(all.map((r) => r.entity))].sort();
-  const held = (e: string, t: string) => ({ h: by(e, "rt_hours").find((r) => r.ts_utc === t), n: by(e, "hours_in_month").find((r) => r.ts_utc === t) });
+  const held = (e: string, t: string) => ({ h: loadHours(all, e).get(day(t)), n: by(e, "hours_in_month").find((r) => r.ts_utc === t) });
   const near = (e: string, t: string) => { const { h, n } = held(e, t); return !!h && !!n && h.value >= NEAR_FULL * n.value; };
   const common = [...new Set(by(ents[0], "hours_in_month").map((r) => r.ts_utc))].sort().filter((t) => ents.every((e) => near(e, t))).at(-1)!;
   const short = ents.filter((e) => { const { h, n } = held(e, common); return h!.value < n!.value; });
@@ -239,7 +249,7 @@ async function setB(): Promise<Built> {
     q: `The table's public rows hold ${ents.length} hubs: ${ents.map(hubName).join(", ")}. In the latest month all ${ents.length} hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest?`,
     answer: [`${common.slice(0, 7)}: largest ${hubName(top.entity)}, `, row(M, top, "USD/MWh"), `; smallest ${hubName(low.entity)}, `, row(M, low, "USD/MWh"), "."],
     line: [`max over the ${ents.length} hubs = `, row(M, top, "USD/MWh"), ` (${hubName(top.entity)}); min = `, row(M, low, "USD/MWh"), ` (${hubName(low.entity)})`],
-    steps: [[`Find the latest month in which every hub's rt_hours is at least 95 percent of its hours_in_month: ${common.slice(0, 7)}. `,
+    steps: [[`Find the latest month in which every hub's ${LH} is at least 95 percent of its hours_in_month: ${common.slice(0, 7)}. `,
       ...(short.length ? short.flatMap((e, i) => [`${i ? "; " : ""}${hubName(e)} holds `, row(M, held(e, common).h!, ""), " of ", row(M, held(e, common).n!, "hours")] as Part[]) : ["Every hub holds every hour"]),
       short.length ? `; the other ${ents.length - short.length} hold every hour.` : "."],
       ["Read rt_shape_premium of each hub for that month: ", ...prem.flatMap((r, i) => [`${i ? "; " : ""}${hubName(r.entity)} `, row(M, r, "USD/MWh")] as Part[]), "."], ["Rank them."]],
@@ -247,8 +257,8 @@ async function setB(): Promise<Built> {
   };
   const w = async (s: "CA" | "TX") => {
     const ent = bills.bills[s].wholesale_entity;
-    const hs = new Map(by(ent, "rt_hours").map((r) => [r.ts_utc, r.value]));
-    const fm = by(ent, "hours_in_month").filter((r) => hs.get(r.ts_utc) === r.value).map((r) => r.ts_utc).sort();
+    const hs = new Map([...loadHours(all, ent)].map(([k, r]) => [k, r.value]));
+    const fm = by(ent, "hours_in_month").filter((r) => hs.get(day(r.ts_utc)) === r.value).map((r) => r.ts_utc).sort();
     const mm = fm.at(-1) ?? by(ent, "rt_load_weighted").map((r) => r.ts_utc).sort().at(-1)!;
     const price = by(ent, "rt_load_weighted").find((r) => r.ts_utc === mm)!;
     const b = s === "CA" ? billCA(bills, defaultsCA(bills)) : billTX(bills, defaultsTX(bills));
@@ -284,7 +294,7 @@ async function setB(): Promise<Built> {
     q: "In the latest complete month of ERCOT's hour-of-day profile, which hour was cheapest and which dearest on average, and how far apart were they?",
     answer: [`${pm.slice(0, 7)}: cheapest ${lo.variable.slice(-2)}:00, `, row(P, lo, "USD/MWh"), `; dearest ${hi.variable.slice(-2)}:00, `, row(P, hi, "USD/MWh"), "; spread ", calc("diff", row(P, hi, "USD/MWh"), row(P, lo, "USD/MWh"), "USD/MWh"), "."],
     line: [row(P, hi, "USD/MWh"), " - ", row(P, lo, "USD/MWh"), " = ", calc("diff", row(P, hi, "USD/MWh"), row(P, lo, "USD/MWh"), "USD/MWh")],
-    steps: [[`The latest month every hour of which is held (cost_of_power_monthly: rt_hours equals hours_in_month): ${pm.slice(0, 7)}. Read the 24 values rt_mean_h00 to rt_mean_h23 for that month (Central time).`], ["The lowest is ", row(P, lo, "USD/MWh"), `, at ${lo.variable.slice(-2)}:00; the highest `, row(P, hi, "USD/MWh"), `, at ${hi.variable.slice(-2)}:00.`], ["Spread = ", row(P, hi, "USD/MWh"), " - ", row(P, lo, "USD/MWh"), " = ", calc("diff", row(P, hi, "USD/MWh"), row(P, lo, "USD/MWh"), "USD/MWh"), "."]],
+    steps: [[`The latest month every hour of which is held (cost_of_power_monthly: ${LH} equals hours_in_month): ${pm.slice(0, 7)}. Read the 24 values rt_mean_h00 to rt_mean_h23 for that month (Central time).`], ["The lowest is ", row(P, lo, "USD/MWh"), `, at ${lo.variable.slice(-2)}:00; the highest `, row(P, hi, "USD/MWh"), `, at ${hi.variable.slice(-2)}:00.`], ["Spread = ", row(P, hi, "USD/MWh"), " - ", row(P, lo, "USD/MWh"), " = ", calc("diff", row(P, hi, "USD/MWh"), row(P, lo, "USD/MWh"), "USD/MWh"), "."]],
     why: "The daily price swing is what a battery, or a flexible load, earns by moving use.",
   };
   // session 3650: the worked example, question 1's method on the complete month before (the same month when only one is whole)
@@ -297,7 +307,7 @@ async function setB(): Promise<Built> {
       q: `For ERCOT's hub average in ${mx.slice(0, 7)}, what were the load-weighted and the simple average real-time prices, and what is the shape premium?`,
       answer: [`${mx.slice(0, 7)}: load-weighted `, L, ", simple ", S, ", shape premium ", calc("diff", L, S, "USD/MWh"), "."],
       line: [L, " - ", S, " = ", calc("diff", L, S, "USD/MWh")],
-      steps: [[`Open ${M} and keep the rows of entity ${E} for ${mx.slice(0, 7)}; check that rt_hours equals hours_in_month (every hour held).`],
+      steps: [[`Open ${M} and keep the rows of entity ${E} for ${mx.slice(0, 7)}; check that ${LH} equals hours_in_month (every hour held).`],
         ["Read rt_load_weighted, ", L, ", and rt_simple_mean, ", S, "."], ["Subtract: ", L, " - ", S, " = ", calc("diff", L, S, "USD/MWh"), "."]],
       why: "The premium is what the grid's own load paid above the plain average price, because it used most power in the dear hours.",
     };

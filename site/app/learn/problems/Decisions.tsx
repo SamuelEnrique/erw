@@ -35,7 +35,7 @@ export const PROBLEM_DECISIONS: ProblemDecision[] = [
     source: "docs/methods/problem_sets.md; ERCOT's battery day is a local day in storage_daily_cycle.", session: "session 149" },
   { key: "complete-month", sets: [B, D],
     text: "A month question takes the latest month that is complete for the hub: its real-time hours equal the month's hours. The hour-of-day profile, which counts no hours, takes the latest profile month complete for ERCOT's hub average.",
-    def: "rt_hours equal to hours_in_month in cost_of_power_monthly; the worked example takes the complete month before.",
+    def: "rt_load_hours (the hours with a price and demand; rt_hours in a table built before 4 December 2026) equal to hours_in_month in cost_of_power_monthly; the worked example takes the complete month before.",
     source: "docs/methods/problem_sets.md, ruling 5a of 14 October 2026; docs/methods/cost_of_power.md.", session: "session 288" },
   { key: "public-hubs", sets: [B],
     text: "Question 2 ranks the hubs whose rows are public, in the latest month each holds at least 95 percent of its hours, and names any hub short of its hours with them.",

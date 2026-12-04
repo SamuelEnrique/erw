@@ -64,9 +64,12 @@ class ShapeStats(unittest.TestCase):
         df = pd.read_csv(path, skiprows=n)
         e = "ercot:HB_HUBAVG"
         w = df[df.entity == e].pivot_table(index="ts_utc", columns="variable", values="value").reset_index()
-        w = w[(w.rt_hours == w.hours_in_month) & (w.ts_utc >= "2019-01-01") & (w.ts_utc < "2026-01-01")]
+        # row D-A3 (4 December 2026): the premium's hours are rt_load_hours (rt_hours in a table built before)
+        lh = w["rt_load_hours"] if "rt_load_hours" in w else w["rt_hours"]
+        w = w.assign(lh=lh)
+        w = w[(w.lh == w.hours_in_month) & (w.ts_utc >= "2019-01-01") & (w.ts_utc < "2026-01-01")]
         want = dict(n=len(w), npos=int((w.rt_shape_premium > 0).sum()), mean=float(w.rt_shape_premium.mean()),
-                    usdmw=float((w.rt_shape_premium * w.rt_hours).sum()))
+                    usdmw=float((w.rt_shape_premium * w.lh).sum()))
         rows = df[df.entity == e][["entity", "variable", "ts_utc", "value"]].to_dict("records")
         tmp = tempfile.mkdtemp()
         try:

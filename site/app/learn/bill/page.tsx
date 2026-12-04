@@ -36,7 +36,8 @@ async function wholesaleOf(entity: string): Promise<{ row: SeriesRow; partial: b
   const by = new Map<string, Record<string, SeriesRow>>();
   for (const r of rows) (by.get(r.ts_utc.slice(0, 7)) ?? by.set(r.ts_utc.slice(0, 7), {}).get(r.ts_utc.slice(0, 7))!)[r.variable] = r;
   const months = [...by.keys()].filter((m) => by.get(m)!.rt_load_weighted).sort();
-  const full = months.filter((m) => by.get(m)!.rt_hours?.value === by.get(m)!.hours_in_month?.value);
+  // row D-A3 (4 December 2026): the load-weighted price's hours are rt_load_hours (rt_hours, every price hour, in a table built before)
+  const full = months.filter((m) => (by.get(m)!.rt_load_hours ?? by.get(m)!.rt_hours)?.value === by.get(m)!.hours_in_month?.value);
   const m = full.at(-1) ?? months.at(-1);
   return m ? { row: by.get(m)!.rt_load_weighted, partial: !full.includes(m) } : null;
 }
