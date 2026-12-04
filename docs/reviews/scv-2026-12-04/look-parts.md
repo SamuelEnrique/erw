@@ -14,7 +14,7 @@ these parts. The desktop windows wire them into pages on Saturday.
   cardinal), and the search of the brand's stylesheet they started found three more (CostTable's "not held" in
   mono; ViewTabs' underline and button edge), all fixed here from 13:22 PST: a branch built on the parts before then merges
   `wip/c820-look` again to take them, and its pictures are of the parts before the fixes.
-- **Branch:** `wip/c820-look`, merged with origin/main at 12:33, 12:44, 12:57 and 13:19 PST. Nothing landed. This file is meant for main and
+- **Branch:** `wip/c820-look`, merged with origin/main at 12:33, 12:44, 12:57, 13:19 and 13:28 PST. Nothing landed. This file is meant for main and
   reaches it when the branch lands.
 - **New files only:** `site/components/look/` (seven parts, `index.ts`, `testkit.mjs`, eight test files) and, in this
   folder, this file, seven patches (two for Datacenters, five `wiring-*.patch` since Samuel's ruling of 13:00 PST) and
@@ -295,6 +295,14 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
   2. Four boxed counts: one ink sentence under the title, the same values (`data-start-count` kept on each); the tips'
      words in a Fold at the foot, "How these are counted". No HeadlineFigure (the two counts of window 3's S1).
   3. One weight: the Grid and Datacenters wide, side by side; the other four a list ruled between rows.
+  - 13:29 PST: the four smaller doors' titles are `h2`s, and `.brand-a h2` (unlayered) would draw them 20 px serif;
+    they now carry `font-sans! text-sm! font-medium!` (one line of the patch; it applies, tsc and ESLint as before).
+  - **Against the first-visit read of /start** (`first-visit/start.md`, on main since 13:20 PST, merged here at 13:28): the
+    read's cuts S12 to S15 (the tiles' words, `page.tsx:26-29`) sit in this patch's second hunk; applied first, they
+    stop the patch applying (tried in the scratch tree). Whichever lands second is redone by hand. The patch also
+    keeps "Try this", which S9 cuts (it is the Fold's label here, "Try this: three steps"), and draws the door titles
+    as links with no underline, S2's fault (cardinal by `globals.css`, no `underline` class). S3 (the tab title)
+    and the cuts in `lib/start.ts`, `layout.tsx` and `Nav.tsx` do not touch the patch.
 - **The Grid, Mix view** (`wiring-grid-mix.patch`; `app/grid/page.tsx`, `components/grid/NowView.tsx`, new
   `components/grid/RegionSelect.tsx`, +80 -24). Parts: ViewTabs, Select, Field, Fold, HeadlineFigure.
   1. Tables and licenses: out from under the title into a Fold at the foot, "Tables and licenses: N tables", N
@@ -323,6 +331,8 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
     using it: RunForm needs a disabled state, the gate and alerts InputPanel does not have.
   - For Samuel: "each cited" is the brief's phrase; two stages read the warehouse's series and policy monitor, not
     cited web sources.
+  - The internal view's "Runs" `h2` (`text-sm font-semibold`) is today's line moved: `.brand-a h2` draws it 20 px
+    serif today too. Left as it is.
 - **About** (`wiring-about.patch`; `app/about/page.tsx`, `components/about/BeforeAfter.tsx`, `LineageMap.tsx`,
   +35 -44). Parts: CostTable.
   1. The frame gone (`data-about` kept); the counts one sentence, the same values, `data-about-counts` kept.
