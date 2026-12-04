@@ -1350,3 +1350,9 @@ body:has(.brand-a) > footer :focus-visible {
 .brand-a [data-burn-ab] .overflow-x-auto table th:first-child {
   background: var(--color-paper);
 }
+
+/* chain 830 (window 3, look B for All grids, Samuel's word of 4 December 2026): rows of one line. A cell's further lines
+   (the load's rule under Time to connect, the planned MW and reserve margin under Headroom, the pounds under Carbon, the
+   rule lines under Utility) show when the row is hovered or holds the focus, so each is still reached as before. */
+[data-allgrids] tbody tr:not(:hover):not(:focus-within) :is(td[data-cell="connect"], td[data-cell="headroom"], td[data-cell="carbon"]) > span > :not(:first-child),
+[data-allgrids] tbody tr:not(:hover):not(:focus-within) td[data-cell="utility"] > span > :nth-child(n+3) { display: none; }
