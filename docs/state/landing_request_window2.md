@@ -64,3 +64,19 @@ branch, requests that branch as a row above, and marks the fault here with the c
 | S11 | `/research` | "each card downloads its data, its Stata do-file and its Python file" | 14 csv, 12 py, 11 do in `site/public/findings` | Say it of the cards that have them, or add the missing files | to mend |
 | S13 | `/about`, the map | "Cost of power" | Menu says "Datacenters" | Use the menu label | to mend |
 | S14 | `/about`, the map | `/grid`'s tables | Three tables `/grid` names are missing | Add them to `pages.ts` | to mend |
+| T1 | `/thesis` R3 (`e22561`), Capital | "a 150 USD million Series C for SolarEdge in 2025" | SolarEdge is public (SEDG, the report's own Incumbents); source a report mill | Drop the row and refuse "Series" rounds for public companies, or take R3 off the showcase | to mend |
+| T2 | `/thesis` R1 (`02cf36`), Trends 1 | "rises to 822,751 MW in 2027" | EIA-411 2017 to 2027 rows are 2016 projections (`x_projected`) drawn as data; hover calls them latest values | Drop or dash `x_projected` rows in `series.py`; re-run R1 | to mend |
+| T3 | `/thesis` R2 (`0b17c1`), Timing | "valued at 148 million USD in 2025 ... 1.02 billion USD by 2034" | Market size from marketintelo.com, a report mill | Block report-mill hosts; no market size from one | to mend |
+| T4 | `/thesis` R2, Capital | "66 million USD USD", S61 pitchbook.com | PitchBook cited; `build.py` web search has no blocked domains (Caplight, CB Insights, Tracxn too) | `blocked_domains` from `pages.py` LICENSED_HOSTS; re-run R2 or drop it | to mend |
+| T5 | `/thesis` R1 to R5, Incumbents | "HY", "GE"; GE Vernova "not applicable"; Talen "not disclosed"; Tigo "private" | Wrong tickers and listing status against the SEC file | Tickers from the SEC file, else blank | to mend |
+| T6 | `/thesis` R4 (`fdd20e`), Trends 4 | "a 91.2% capacity factor in 2025" | Table says 0.911 | State 91.1% | to mend |
+| T7 | `/thesis` R2, R4, R5, trend titles | "The 2025 median build took 61 months"; "Gas capacity additions and orders rise"; "behind-the-meter gas"; "Power uprates across the fleet" | Titles contradict their charts | Title by what is drawn | to mend |
+| T8 | `/thesis`, header and cards | "in about 3 to 5 minutes"; "Run on 4 December 2026 in 2.3 minutes" | A reviewer's run (GitHub) has no warehouse table, EIA only; not said | One line on the cards saying so | to mend |
+| T9 | `/thesis` R1, R2, R5 | "26.9 months in 1999"; "688%" | Growth from one or twelve projects | Five-year medians with counts | to mend |
+| T10 | `/thesis` R2, card | "2 of 5 trends drawn" | One measure drawn twice | Refuse a duplicate measure | to mend |
+| T11 | `/thesis`, all five | "(not confirmed: ...)" tags, 35 | Trends on unconfirmed figures; identifiers tagged | Drop all-unconfirmed facts; exclude identifiers | to mend |
+| T12 | `/thesis` R1, R2, R5, source lines | "Source: ERW table interconnection_durations_summary" | CC BY 4.0 attribution to Berkeley Lab and GridTracker missing | Publisher in the source line | to mend |
+| T13 | `/thesis` R1, Capital | "4 billion USD in Meta nuclear partnerships" | Same source says 4 GW elsewhere | Drop unless dollars confirmed | to mend |
+| T14 | `/thesis` R2, Incumbents | four identical descriptions; "10 million USD USD" | Filler, broken cells | Dedupe; blank missing amounts | to mend |
+| T15 | `/thesis` R1, Timing | "61 months"; "2,061 GW" | ERW tables say 65.3, 1,865 GW active | State the ERW figure | to mend |
+| T16 | `/thesis`, Policy | Read column | Empty in 39 of 39 rows | Fill or drop | to mend |

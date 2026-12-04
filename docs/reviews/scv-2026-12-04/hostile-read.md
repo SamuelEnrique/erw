@@ -16,7 +16,35 @@
 
 ## 1. Thesis Builder: the five showcase reports
 
-(in progress)
+- Read 20:00 to 20:18 UTC from the stored runs (`public.thesis_runs`, read only) and the renderer on origin/main.
+  R1 datacenter grid access (`02cf36`), R2 interconnection software (`0b17c1`), R3 solar monitoring (`e22561`), R4
+  nuclear life extension (`fdd20e`), R5 gas turbine supply (`9ff98f`).
+- Figures: all 476 drawn chart values equal their warehouse tables; every card figure (minutes, USD, drawn,
+  sources) equals the stored run. The faults are in the text around the charts and in the web sources.
+- Battery or storage: no tool, game or film. Prose and three external links name batteries or storage (R1 S63
+  "Can a $17M Battery Really Replace 5 Years in the Queue?", R3 S59 "BESS SCADA Integration...", R5 S35): for
+  Samuel's ruling. No em dash.
+- Refuter: of 25, 19 confirmed, 5 partly, 1 unchecked (from memory); none refuted. Owner of every row: window 2
+  (chain 805). A re-run costs about USD 0.30 a report; dropping a report from `showcase.ts` costs nothing.
+
+| # | Report, tab | The exact words | What is wrong | The fix |
+|---|---|---|---|---|
+| T1 | R3, Capital | "a 150 USD million Series C for SolarEdge in 2025" | SolarEdge is public (the same report's Incumbents: "public", SEDG; the SEC file: Nasdaq). Source S43 is verifiedmarketreports.com. A VC stops reading here | Drop the row; refuse a "Series" round for a company the report marks public; or take R3 off the showcase |
+| T2 | R1, Trends 1 | "rises to 822,751 MW in 2027" (title "Five-year peak load forecast rises") | `eia411_capacity_margins_annual` rows 2017 to 2027 are EIA-411 projections made in November 2016 (`x_projected`); 11 of 30 points drawn as one plain line, and the hover calls them "the latest 30 values the publisher gives" | Drop `x_projected` rows in `series.py`, or draw them dashed as "a 2016 projection" |
+| T3 | R2, Timing | "valued at 148 million USD in 2025 ... 1.02 billion USD by 2034" | The only market size in the five, from marketintelo.com, a report mill; others cited: bestantiviruspro.org, enkiai.com, market.us, dataintelo.com | Block report-mill hosts in the search; never state a market size from one |
+| T4 | R2, Capital | "66 million USD USD" (Nira Energy), source S61 `pitchbook.com/profiles/company/512447-32` | PitchBook cited as a public source; the project's own fetcher refuses pitchbook.com, but `build.py`'s web search has no blocked domains (Caplight, CB Insights, Tracxn too). A license matter | Pass the refused hosts as `blocked_domains`; re-run R2 or take it off the showcase |
+| T5 | R1, R2, R3, R4, R5, Incumbents | "HY", "GE" (R2); GE Vernova "not applicable" (R4); Talen "not disclosed" (R1); Tigo "private" (R3) | The SEC tickers file on this machine: HY is Hyster-Yale, GE Vernova is GEV, Talen TLN, Tigo TYGO. SCHN and MITSY (R2, R5) are in no SEC file | Take tickers and listing status from the SEC file the warehouse holds, else blank |
+| T6 | R4, Trends 4 | "the fleet averaged a 91.2% capacity factor in 2025" | `eia_capacity_factors_annual` nuclear 2025 is 0.911: the same slip window 2 says sank the first run, still in the third | State the table's 91.1% |
+| T7 | R2, R5, R4, trend titles | "The 2025 median build took 61 months"; "Gas capacity additions and orders rise"; "Data center behind-the-meter gas and queue growth"; "Power uprates across the fleet" | The charts show 65.3 months; the simple-cycle stock (+8.9% in ten years, no orders); grid queue requests (behind-the-meter gas is not in a queue); total nuclear capacity falling 1.7% | Title each chart by what it measures |
+| T8 | `/thesis`, header and cards | "in about 3 to 5 minutes"; "Run on 4 December 2026 in 2.3 minutes for USD 0.32" | The five ran on the data machine with the warehouse's tables; a reviewer's run goes to GitHub, which holds none, so its trends come from the EIA alone. The page never says so | One line on the cards: "run on the warehouse machine; a run from this page draws EIA series only" |
+| T9 | R1, R2, R5, Trends | "26.9 months in 1999"; "255 MW in 1995"; "688%" | Endpoints of one project (1999) or twelve (2000): a growth rate from an empty base | Compare five-year medians with their counts |
+| T10 | R2, Trends 1 and 2; card "2 of 5" | "5.4 years"; "65 months" | One Berkeley Lab measure drawn twice (5.44 years is 65.3 months), counted as two charts | Refuse a second trend on the same measure |
+| T11 | all five, tags | "(not confirmed: 55.9, 2024, 135, 1.2)"; "CVE-2022-29303 (not confirmed: 29303)" | 35 such tags; whole trends rest on unconfirmed figures; the check tags order and CVE numbers, which reads as broken | Drop a fact whose figures are all unconfirmed; keep identifiers out of the check |
+| T12 | R1, R2, R5, chart source lines | "Source: ERW table interconnection_durations_summary ..." | Berkeley Lab's CC BY 4.0 data (five charts) never names Berkeley Lab or GridTracker, which its license requires | Put the publisher in the source line |
+| T13 | R1, Capital | "an estimated 4 billion USD in Meta nuclear partnerships" | The same S55 gives "combined 4 GW" in Incumbents: probably a unit slip | Drop the row unless the source states dollars |
+| T14 | R2, Incumbents | "Adding more features to grid-control platforms to help utilities manage increasingly complex interconnection challenges" (four rows, word for word); "10 million USD USD"; "not disclosed USD" | Generated filler and broken cells | Dedupe repeated text; render a missing amount as blank |
+| T15 | R1, Timing | "61 months"; "2,061 GW" | The warehouse's own tables beside it say 65.3 months and 1,865 GW active | State the ERW figure where a table measures the claim |
+| T16 | all five, Policy | the Read column | Empty in all 39 rows | Fill it or drop the column |
 
 ## 2. Ask: the eight starters and their answers
 
