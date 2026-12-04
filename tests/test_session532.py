@@ -17,7 +17,7 @@ for p in ("warehouse", os.path.join("warehouse", "news")):
 
 import brief  # noqa: E402
 
-PAGE = os.path.join(ROOT, "site", "app", "about", "page.tsx")
+PAGE = os.path.join(ROOT, "site", "app", "_retired", "about-original", "page.tsx")  # chain 805: the page as it stood, kept in app/_retired/about-original (the new About holds no method)
 
 
 def page():

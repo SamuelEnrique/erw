@@ -1,0 +1,292 @@
+{
+ "_about": "Chain 805 (session 12405): the method notes each tool's route links (site/scripts/write-tool-methods.mjs); read by the data page.",
+ "tools": [
+  {
+   "href": "/board",
+   "label": "Price board",
+   "methods": [
+    "price_board"
+   ]
+  },
+  {
+   "href": "/prices",
+   "label": "Prices",
+   "methods": [
+    "power_prices"
+   ]
+  },
+  {
+   "href": "/supply",
+   "label": "Supply and trade",
+   "methods": [
+    "supply_and_trade"
+   ]
+  },
+  {
+   "href": "/contracts",
+   "label": "Power contracts",
+   "methods": [
+    "contracts",
+    "ferc_eqr_contracts",
+    "eqr_buyers",
+    "eqr_terms"
+   ]
+  },
+  {
+   "href": "/severance",
+   "label": "Severance tax",
+   "methods": [
+    "severance"
+   ]
+  },
+  {
+   "href": "/impact",
+   "label": "Local impact",
+   "methods": [
+    "economic_impact"
+   ]
+  },
+  {
+   "href": "/cost-of-power/battery",
+   "label": "What a battery earns",
+   "methods": [
+    "battery_earns_algorithm",
+    "battery_stack"
+   ]
+  },
+  {
+   "href": "/cost-of-power/seller",
+   "label": "What a generator earns",
+   "methods": [
+    "generator_earns_algorithm",
+    "cost_of_power"
+   ]
+  },
+  {
+   "href": "/cost-of-power",
+   "label": "Cost of power",
+   "methods": [
+    "siting",
+    "datacenter_pays_algorithm",
+    "datacenter_cost"
+   ]
+  },
+  {
+   "href": "/battery/customer",
+   "label": "What a battery saves a customer",
+   "methods": [
+    "battery_customer"
+   ]
+  },
+  {
+   "href": "/shoulder",
+   "label": "The shoulder hours",
+   "methods": [
+    "shoulder_hours"
+   ]
+  },
+  {
+   "href": "/grid",
+   "label": "The grid",
+   "methods": [
+    "authority_facts",
+    "emissions",
+    "impossible_hours",
+    "grid_network",
+    "generation_mix_hourly",
+    "california_reliability",
+    "storage",
+    "price_board",
+    "energy_projects",
+    "datacenter_facilities"
+   ]
+  },
+  {
+   "href": "/conditions",
+   "label": "Grid conditions",
+   "methods": [
+    "grid_conditions"
+   ]
+  },
+  {
+   "href": "/congestion",
+   "label": "Congestion",
+   "methods": [
+    "grid_congestion"
+   ]
+  },
+  {
+   "href": "/demand",
+   "label": "Demand growth",
+   "methods": [
+    "consumption"
+   ]
+  },
+  {
+   "href": "/industry",
+   "label": "Energy use by industry",
+   "methods": [
+    "industry_page"
+   ]
+  },
+  {
+   "href": "/curtailment",
+   "label": "Curtailment",
+   "methods": [
+    "curtailment"
+   ]
+  },
+  {
+   "href": "/curtailment/where-when",
+   "label": "Where and when power is spare",
+   "methods": [
+    "where_when"
+   ]
+  },
+  {
+   "href": "/map",
+   "label": "Project map",
+   "methods": [
+    "energy_projects"
+   ]
+  },
+  {
+   "href": "/datacenters",
+   "label": "Datacenter tracker",
+   "methods": [
+    "grid_peak_vs_capacity",
+    "datacenter_facilities",
+    "ercot_large_load_status",
+    "datacenter_tracker"
+   ]
+  },
+  {
+   "href": "/storage",
+   "label": "Storage",
+   "methods": [
+    "storage_buildout",
+    "storage_owners",
+    "storage"
+   ]
+  },
+  {
+   "href": "/deals",
+   "label": "Deals",
+   "methods": [
+    "energy_deals",
+    "deal_tracker"
+   ]
+  },
+  {
+   "href": "/companies",
+   "label": "Companies",
+   "methods": [
+    "companies",
+    "energy_deals",
+    "thesis"
+   ]
+  },
+  {
+   "href": "/deals/capital",
+   "label": "Capital flows",
+   "methods": [
+    "companies",
+    "energy_deals"
+   ]
+  },
+  {
+   "href": "/states",
+   "label": "Every state",
+   "methods": [
+    "states_page"
+   ]
+  },
+  {
+   "href": "/queues/places",
+   "label": "Queues outside the seven grids",
+   "methods": [
+    "queue_places"
+   ]
+  },
+  {
+   "href": "/storage/places",
+   "label": "Batteries in every authority and state",
+   "methods": [
+    "storage_places"
+   ]
+  },
+  {
+   "href": "/research",
+   "label": "Research",
+   "methods": [
+    "automated_analysis_scanner"
+   ]
+  },
+  {
+   "href": "/ask",
+   "label": "Ask",
+   "methods": [
+    "ask",
+    "ask_ercot"
+   ]
+  },
+  {
+   "href": "/events",
+   "label": "Events",
+   "methods": [
+    "events"
+   ]
+  },
+  {
+   "href": "/thesis",
+   "label": "Thesis Builder",
+   "methods": [
+    "thesis"
+   ]
+  },
+  {
+   "href": "/ai-energy",
+   "label": "Energy per AI query, as published",
+   "methods": [
+    "ai_energy_published"
+   ]
+  },
+  {
+   "href": "/play/battery",
+   "label": "Home battery game",
+   "methods": [
+    "battery_game"
+   ]
+  },
+  {
+   "href": "/learn/bill",
+   "label": "What is on a bill",
+   "methods": [
+    "bill"
+   ]
+  },
+  {
+   "href": "/play/ev",
+   "label": "Should your family get an EV?",
+   "methods": [
+    "ev_game"
+   ]
+  },
+  {
+   "href": "/data",
+   "label": "Data and methods",
+   "methods": [
+    "packages"
+   ]
+  },
+  {
+   "href": "/about",
+   "label": "About",
+   "methods": [
+    "periodicals",
+    "automated_analysis_scanner",
+    "ask"
+   ]
+  }
+ ]
+}

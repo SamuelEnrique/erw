@@ -270,6 +270,9 @@ M1 = {"scope": {"definition": "Test niche: sensors that map heat underground, wr
       "trends": [{"title": f"Test trend {w}", "claim": f"The claim of trend {w}, written for the test.", "sources": ["S1"], "measure": "a test statistic"} for w in ("one", "two", "three", "four", "five")],
       "timing": {"stage": "being installed", "evidence": [{"text": "A pilot written for the test in 2025.", "sources": ["S1"]}]},
       "policy_fact": "No policy, written for the test."}
+# chain 805: a series is drawn only beside a trend whose title names its subject (series.shares_subject); trend one is
+# about the test series' subject, geothermal generation
+M1["trends"][0]["title"] = "Test trend one: geothermal generation"
 M2 = {"capital": {"fact": "", "fact_sources": [], "rounds": [{"date": "2025", "company": "Test Program", "kind": "grant", "amount": "12", "currency": "USD million",
                                                              "investors": "", "sources": ["S1"], "investors_spans": [], "date_span": ""}]},
       "incumbents": {"fact": "", "fact_sources": [], "players": [{"name": "Test Incumbent", "kind": "public company", "ticker": "", "metric": "Role in the niche", "value": "makes test sensors", "as_of": "", "sources": ["S1"]}]},
@@ -339,7 +342,8 @@ class MarketRun(unittest.TestCase):
         self.assertFalse(r.research_args["erw_tools"])
         self.assertIn("Do not search for lists of startups", r.research_args["prompt"])
         self.assertIn("never argues which company or approach will win", r.research_args["prompt"])
-        self.assertEqual(r.structure_models, [R.SMALL, R.SMALL])
+        # chain 805: the trends' structure is written by the run's writer model (None: r.model), the rest by the small one
+        self.assertEqual(r.structure_models, [None, R.SMALL])
         models = [k["model"] for k in self.client.asked]
         self.assertEqual(models, [R.SMALL, "stand-in-sonnet"])                          # the pick on the small model, the writing on the run's
         self.assertEqual(r.guarded, ["market research", "market structure", "market structure rest", "series pick", "market write"])
@@ -419,7 +423,9 @@ class SeriesModule(unittest.TestCase):
         self.assertEqual(c.n["requests"], 1)
 
     def test_only_the_named_publishers_and_the_left_ones_are_said(self):
-        self.assertEqual({e["source"] for e in SR.OUTSIDE}, {"EIA", "FRED"})      # session 175: FRED through fredgraph.csv
+        # chain 805: FRED is set aside (license verdict 12: no storing of its content without written consent)
+        self.assertEqual({e["source"] for e in SR.OUTSIDE}, {"EIA"})
+        self.assertEqual({e["source"] for e in SR.FRED_SET_ASIDE}, {"FRED"})
         self.assertEqual(set(SR.LEFT), {"BLS", "Census"})      # session 175: FRED is read through fredgraph.csv
         self.assertTrue(all(e["route"].startswith("https://api.eia.gov/v2/") for e in SR.OUTSIDE if e["source"] == "EIA"))      # session 175: FRED entries have no route
 

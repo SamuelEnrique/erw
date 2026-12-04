@@ -36,6 +36,17 @@ export const submitRun = (niche: string, stage: string, geography: string) =>
  * (migration 026: thesis_submit_forced calls thesis_submit, so the token, the limits and the dispatch are the same). */
 export const submitForced = (niche: string, stage: string, geography: string, gate: Forced) =>
   rpc<Submitted>("thesis_submit_forced", { p_token: token(), p_niche: niche, p_stage: stage, p_geography: geography, p_gate: gate } as unknown as Record<string, string>);
+/** Chain 805: a reviewer's run (migration 041): the database counts that reviewer's runs against the cap and refuses at
+ * it ({ ok: false, reason: "cap" }); the day's number of runs and the dispatch are thesis_submit's, unchanged. */
+export type SubmittedBy = Submitted & { used?: number };
+export const submitBy = (label: string, cap: number, niche: string, stage: string, geography: string) =>
+  rpc<SubmittedBy>("thesis_submit_by", { p_token: token(), p_by: label, p_cap: cap, p_niche: niche, p_stage: stage, p_geography: geography } as unknown as Record<string, string>);
+/** How many of the cap a reviewer has used (runs that did not fail). Throws while migration 041 is not applied. */
+export const usedBy = (label: string) => rpc<number>("thesis_used_by", { p_token: token(), p_by: label });
+/** Which reviewer started a run (null: the internal view or a person). Throws while migration 041 is not applied. */
+export const runBy = (runId: string) => rpc<string | null>("thesis_run_by", { p_token: token(), p_run_id: runId });
+/** The runs one reviewer started, newest first, without reports. Throws while migration 041 is not applied. */
+export const listBy = (label: string) => rpc<Omit<RunRow, "companies" | "pitchbook">[] | null>("thesis_list_by", { p_token: token(), p_by: label });
 export const listRuns = () => rpc<RunRow[] | null>("thesis_list", { p_token: token() });
 export const getRun = (runId: string) => rpc<Run | null>("thesis_get", { p_token: token(), p_run_id: runId });
 /** The PitchBook answer, stored once under the run's one-time key. The payload goes as JSON, not as text: rpc() sends

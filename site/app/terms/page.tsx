@@ -17,7 +17,24 @@ export default function Terms() {
   return (
     <Brand>
     <article className="max-w-4xl">
-      <h1 className="mb-2 text-3xl">Terms</h1>
+      <h1 className="mb-4 font-serif text-3xl text-accent">Terms</h1>
+      {/* chain 805 (session 12405, part C 3): five lines in summary, each the restatement of a sentence below (named beside
+          it); the terms that follow are unchanged. For Samuel's read: docs/reviews/scv-2026-12-04/window2.md */}
+      <section aria-label="In summary" className="mb-8 border-l-2 border-accent bg-paper px-4 py-3" data-terms-summary="5">
+        <h2 className="mb-2 text-sm font-semibold uppercase tracking-wide">In summary</h2>
+        <ol className="max-w-[68ch] list-decimal space-y-1 pl-5 font-serif text-lg leading-snug">
+          {/* the paragraph under the title */}
+          <li>The ERW is a Stanford student research project, and nothing on this site is investment advice.</li>
+          {/* the same paragraph */}
+          <li>The data are shown as their sources publish them, may contain errors or gaps, and come with no warranty.</li>
+          {/* Data licensing, per source */}
+          <li>A table is shown only when all of its sources allow republication; the others stay in the warehouse.</li>
+          {/* Subscribers; Questions sent from Research */}
+          <li>An email address left here is used only for what it was left for, and no visitor is shown it.</li>
+          {/* Questions asked on Ask; Usage counts and cookies */}
+          <li>Questions on Ask are logged without identity, and the site sets no tracking cookies.</li>
+        </ol>
+      </section>
       <p className="mb-6 text-sm">
         The ERW is a Stanford student research project. Nothing on this site is investment advice: the data are shown as their sources publish them,
         may contain errors or gaps, and come with no warranty.

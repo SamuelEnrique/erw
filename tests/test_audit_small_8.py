@@ -30,7 +30,7 @@ class TheIssues(unittest.TestCase):
 
 class ThePage(unittest.TestCase):
     def test_the_schedule_says_what_the_issues_cover(self):
-        p = re.sub(r"\s+", " ", src("site", "app", "about", "page.tsx"))
+        p = re.sub(r"\s+", " ", src("site", "app", "_retired", "about-original", "page.tsx"))  # chain 805: the page as it stood, kept in app/_retired/about-original (the new About holds no method)
         self.assertNotIn("The digest covers the 24 hours before it is written", p)
         self.assertNotIn("opens with the weekend&apos;s top stories", p)
         self.assertIn("The digest covers the news since the previous issue was written, at most 96 hours back", p)

@@ -12,13 +12,14 @@ import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
-import { PAGES } from "@/lib/pages";
+import { Tip } from "@/components/tool/ToolPage";
+import { NOTE_NOT_LISTED, notesByTool, publishers } from "@/lib/datasources";
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { PACKAGES_CITATION, PACKAGES_HELD, PACKAGES_LEAD, PANELS, oneLineCalls, refusal, shapeOf, verdictOf } from "@/lib/packages";  // sessions 1007, 1008
 
 export const revalidate = 3600;
-export const metadata: Metadata = { title: "Data" };
+export const metadata: Metadata = { title: "Data and methods" };
 
 function title(md: string): string {
   const m = md.match(/^#\s+(.+)$/m);
@@ -34,19 +35,81 @@ function dictionary(md: string): string {
 
 export default async function Data() {
   const cat = await attempt(catalogue);
+  const pubs = publishers(DOCS.sources, cat.ok ? cat.data : []);
+  const byTool = notesByTool();
+  const notes = Object.entries(DOCS.methods).filter(([slug]) => !NOTE_NOT_LISTED.test(slug));
   return (
     <Brand>
-      <h1 className="mb-1 text-3xl">Data</h1>
-      <p className="mb-6 max-w-3xl text-sm text-muted">
-        The public tables in the site&apos;s live catalogue. Each table is one of three shapes (series, entities, events), in UTC, with the
-        source report and retrieval time in its header lines, and on each row where the table has the columns{" "}
-        <code className="font-mono">source</code> and <code className="font-mono">retrieved_at</code>. Internal tables, licensed for internal use
-        only, are not listed. Nor is a public table the live set holds back (<code className="font-mono">catalogue_hold</code> and{" "}
-        <code className="font-mono">review_hold</code> in <code className="font-mono">warehouse/supabase/live_set.yaml</code>):{" "}
-        <a href={`${site.repository}/blob/main/warehouse/metadata/coverage.csv`}>coverage.csv</a> lists every table of the warehouse.
+      {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
+          grey under the title are in the tip, unchanged */}
+      <h1 className="mb-1 font-serif text-3xl text-accent">Data and methods</h1>
+      <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug">
+        Every public table, the publisher it comes from, and how each tool computes what it shows.
+        <Tip label="what is listed" id="data-listed">
+          The public tables in the site&apos;s live catalogue. Each table is one of three shapes (series, entities, events), in UTC, with the
+          source report and retrieval time in its header lines, and on each row where the table has the columns{" "}
+          <code className="font-mono">source</code> and <code className="font-mono">retrieved_at</code>. Internal tables, licensed for internal use
+          only, are not listed. Nor is a public table the live set holds back (<code className="font-mono">catalogue_hold</code> and{" "}
+          <code className="font-mono">review_hold</code> in <code className="font-mono">warehouse/supabase/live_set.yaml</code>):{" "}
+          <a href={`${site.repository}/blob/main/warehouse/metadata/coverage.csv`}>coverage.csv</a> lists every table of the warehouse.
+        </Tip>
       </p>
+      <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        <a href="#sources">Sources</a><a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#access">Access</a><a href="#tools">In your tools</a><a href="#dictionary">Data dictionary</a>
+      </nav>
 
-      <Section title="Coverage" id="coverage" aside={cat.ok ? <>{count(cat.data.length)} public tables</> : null}>
+      <Section title="Sources, by publisher" id="sources" aside={<>{count(pubs.length)} publishers</>}>
+        <div className="overflow-x-auto" {...scrollRegion("The sources by publisher")}>
+          <table className="w-full border-collapse text-sm" data-sources-index={pubs.length}>
+            <thead>
+              <tr className="border-b border-rule text-left text-xs">
+                <th scope="col" className="py-1 pr-3 font-normal">Publisher</th>
+                <th scope="col" className="py-1 pr-3 font-normal">Reports</th>
+                <th scope="col" className="py-1 pr-3 font-normal">License</th>
+                <th scope="col" className="py-1 pr-3 text-right font-normal">Tables</th>
+                <th scope="col" className="py-1 pr-3 font-normal">Newest read</th>
+              </tr>
+            </thead>
+            <tbody>
+              {pubs.map((p) => (
+                <tr key={p.publisher} className="border-b border-rule/60 align-top">
+                  <th scope="row" className="py-1 pr-3 text-left font-normal">{p.publisher}</th>
+                  <td className="py-1 pr-3 text-xs">{p.reports.length === 1 ? p.reports[0] : <details><summary className="cursor-pointer">{p.reports.length} reports</summary><ul className="mt-1">{p.reports.map((r) => <li key={r}>{r}</li>)}</ul></details>}</td>
+                  <td className="py-1 pr-3 text-xs">{p.licenses.join(", ")}</td>
+                  <td className="py-1 pr-3 text-right tabular-nums">{p.tables || ""}</td>
+                  <td className="py-1 pr-3 text-xs whitespace-nowrap">{p.newest ? day(p.newest) : ""}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Section>
+
+      <Section title="Method notes, by tool" id="methods">
+        <p className="mb-3 max-w-[68ch] text-sm">
+          How each tool computes what it shows. The rules every table follows: <Link href="/data/standard">{title(DOCS.datastandard) || "The ERW data standard"}</Link>.
+        </p>
+        <dl className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3" data-notes-by-tool={byTool.length}>
+          {byTool.map((t) => (
+            <div key={t.href} className="min-w-0">
+              <dt className="text-sm font-semibold"><Link href={t.href}>{t.label}</Link></dt>
+              {t.methods.map((m) => <dd key={m} className="text-sm"><Link href={`/data/methods/${m}`}>{title(DOCS.methods[m] ?? "") || m}</Link></dd>)}
+            </div>
+          ))}
+        </dl>
+        <details className="mt-5 text-sm">
+          <summary className="cursor-pointer">Every method note ({count(notes.length)}), one for each table and tool</summary>
+          <ul className="mt-2 columns-1 gap-8 sm:columns-2 lg:columns-3">
+            {notes.map(([slug, md]) => (
+              <li key={slug} className="break-inside-avoid py-0.5">
+                <Link href={`/data/methods/${slug}`}>{title(md) || slug}</Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </Section>
+
+      <Section title="Tables" id="coverage" aside={cat.ok ? <>{count(cat.data.length)} public tables</> : null}>
         {!cat.ok ? (
           <NoData what="the coverage table" reason={cat.reason} />
         ) : (
@@ -136,21 +199,22 @@ export default async function Data() {
           </div>
         )}
         <Cite tables={["catalogue"]} note="Freq is the interval between rows (ISO 8601 duration); snapshot means an entities table. First and Last are the first and last row; Refreshed is the day of the table's last run" />
-        <p className="mt-2 max-w-3xl text-xs text-muted">
+        <p className="mt-2 text-sm">About the columns: tier, downloads, how to cite a table.
+        <Tip label="the tier column" id="data-tier">
           Tier (session 28) is where a table&apos;s numbers come from: <strong className="font-normal">source</strong>, as the publisher published them;{" "}
           <strong className="font-normal">derived</strong>, computed by the ERW from other tables, with a method in the methods pages; or{" "}
           <strong className="font-normal text-accent">model-extracted</strong>, where at least one field was written by a model reading news, filings or the
           web, not published by a source. Cite a model-extracted number with its linked source. The rules are in the{" "}
           <Link href="/data/standard">data standard</Link>.
-        </p>
-        <p className="mt-2 max-w-3xl text-xs text-muted">
+        </Tip>
+        <Tip label="downloads" id="data-download">
           Download CSV gives the rows the site&apos;s live set holds, with the table&apos;s provenance header lines at the top, up to 500,000 rows; for a table
           the live set keeps a window of (such as the last 35 days of prices), that window. A table&apos;s full history, and a table not in the live set,
           are on <a href={site.redivis.url}>Redivis</a> where version 1&apos;s list (<a href={`${site.repository}/blob/main/docs/redivis/release-v1/tables.csv`}>tables.csv</a>)
           marks the table in version 1; a table the list marks held is not on Redivis yet (the account&apos;s storage is full). On Redivis, version 1 is pending release.
-        </p>
+        </Tip>
         {/* session 312: the citation line of release v1 (docs/redivis/release-v1.md, "How to cite v1"); the date is added at the click */}
-        <p className="mt-2 max-w-3xl text-xs text-muted">
+        <Tip label="how to cite a table" id="data-cite">
           How to cite a table: the publisher, the report, then &ldquo;via the Energy Research Warehouse (ERW), table{" "}
           <code className="font-mono">&lt;table&gt;</code>, Redivis dataset <code className="font-mono">energy_research_warehouse</code>, version v1&rdquo;,
           with the date of the release. Version: v1, pending release; each table&apos;s own line is in the release&apos;s{" "}
@@ -158,32 +222,8 @@ export default async function Data() {
           dataset&apos;s name, <code className="font-mono">datapages.erw</code>, the copy prepared under the Stanford organization (its own{" "}
           <a href="https://github.com/SamuelEnrique/erw/blob/main/docs/redivis/release-v1-stanford/tables.csv">table list</a>); this page links and cites{" "}
           <code className="font-mono">energy_research_warehouse</code>. Neither is released, so a citation names the dataset the table was read from.
+        </Tip>
         </p>
-      </Section>
-
-      <Section title="Pages" id="pages">
-        <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-sm">
-            <thead>
-              <tr className="border-b border-rule text-left text-xs text-muted">
-                <th className="py-1 pr-3 font-normal">Page</th>
-                <th className="py-1 pr-3 font-normal">What it shows</th>
-                <th className="py-1 pr-3 font-normal">Tables it reads</th>
-              </tr>
-            </thead>
-            <tbody>
-              {PAGES.map((p) => (
-                <tr key={p.href} className="border-b border-rule/60 align-top">
-                  <td className="py-1 pr-3 whitespace-nowrap">
-                    <Link href={p.href}>{p.label}</Link>
-                  </td>
-                  <td className="py-1 pr-3">{p.line}</td>
-                  <td className="py-1 pr-3 font-mono text-xs">{p.tables}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
       </Section>
 
       <Section title="Access" id="access">
@@ -258,19 +298,6 @@ export default async function Data() {
         <div className="prose-erw max-w-none overflow-x-auto text-sm" dangerouslySetInnerHTML={{ __html: render(dictionary(DOCS.datastandard), "docs/datastandard.md") }} />
       </Section>
 
-      <Section title="Methodology" id="methods">
-        <ul className="list-disc pl-5 text-sm">
-          <li>
-            <Link href="/data/standard">{title(DOCS.datastandard) || "The ERW data standard"}</Link>: table shapes, column names, units, timestamps, licenses and
-            file naming.
-          </li>
-          {Object.entries(DOCS.methods).map(([slug, md]) => (
-            <li key={slug}>
-              <Link href={`/data/methods/${slug}`}>{title(md) || slug}</Link>
-            </li>
-          ))}
-        </ul>
-      </Section>
     </Brand>
   );
 }

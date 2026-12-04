@@ -25,7 +25,9 @@
 export const NICHE_LABEL = "Niche: one product or business, for one customer";
 export const NICHE_PLACEHOLDER = "For example: AI software that maps hidden geothermal resources";
 export const NICHE_HELP = "Name what a startup sells and to whom. A sector such as \"geothermal\" or \"oil & gas\" is too wide.";
-export const NICHE_EXAMPLES = ["Geothermal mapping and sensing", "Methane leak detection for oil and gas operators", "Long-duration storage for data centers"] as const;
+// chain 805: the third example was a battery niche ("Long-duration storage for data centers"); batteries are out of
+// what a reviewer is shown (Samuel's ruling of 4 December 2026)
+export const NICHE_EXAMPLES = ["Geothermal mapping and sensing", "Methane leak detection for oil and gas operators", "Interconnection study automation software"] as const;
 /** The refusal's sentence; the chips follow it. */
 export const refusalWords = (input: string) => `“${input.replace(/\s+/g, " ").trim()}” is a sector or a market topic, not a niche. Pick one of these, or write your own:`;
 export const RUN_ANYWAY = "Run anyway";
@@ -96,7 +98,7 @@ export const TABLE: Topic[] = [
   { id: "wind", label: "wind", words: ["wind"],
     suggestions: ["Wind turbine blade recycling", "Drone inspection for offshore wind turbines", "Floating offshore wind mooring systems", "Wake optimization software for wind farm operators"] },
   { id: "storage", label: "storage", words: ["storage", "battery", "batteries"],
-    suggestions: ["Long-duration storage for data centers", "Battery analytics software for grid storage operators", "Second-life EV battery repurposing", "Iron-air battery manufacturing"] },
+    suggestions: ["Thermal energy storage for industrial heat", "Pumped storage hydro development", "Compressed air energy storage projects"] },
   { id: "nuclear", label: "nuclear", words: ["nuclear", "fission", "fusion", "smr"],
     suggestions: ["Microreactors for remote industrial sites", "HALEU fuel fabrication services", "Licensing software for reactor developers", "Inspection robotics for nuclear plants"] },
   { id: "hydrogen", label: "hydrogen", words: ["hydrogen", "h2", "ammonia"],
@@ -104,18 +106,18 @@ export const TABLE: Topic[] = [
   { id: "grid", label: "the grid", words: ["grid", "transmission", "distribution", "utilities", "utility", "electricity", "power", "electric", "electrical"],
     suggestions: ["Dynamic line rating sensors for transmission owners", "Interconnection study automation software", "Power flow control hardware for congested lines", "Virtual power plant software for utilities"] },
   { id: "ev", label: "electric vehicles", words: ["ev", "evs", "vehicle", "vehicles", "mobility", "transport", "transportation"],
-    suggestions: ["Fleet charging management software", "EV battery recycling", "Bidirectional charging hardware for homes", "Battery diagnostics for used EV resale"] },
+    suggestions: ["Fleet charging management software", "Bidirectional charging hardware for homes", "Public fast-charging site development", "Charging network uptime monitoring"] },
   { id: "carbon", label: "carbon", words: ["carbon", "co2", "ccs", "ccus", "dac", "emissions", "decarbonization", "decarbonisation", "climate"],
     suggestions: ["Direct air capture sorbent materials", "Measurement and verification software for carbon removal", "CO2 pipeline leak monitoring", "Carbon mineralization for concrete producers"] },
-  { id: "data_centers", label: "data centers", words: ["datacenter", "datacenters"],
-    suggestions: ["Long-duration storage for data centers", "Liquid cooling systems for AI data centers", "On-site gas generation equipment for data centers", "Power procurement software for data center developers"] },
+  { id: "data_centers", label: "datacenters", words: ["datacenter", "datacenters"],
+    suggestions: ["Liquid cooling systems for AI datacenters", "On-site gas generation equipment for datacenters", "Power procurement software for datacenter developers", "Grid connection services for datacenter developers"] },
   { id: "buildings", label: "buildings", words: ["buildings", "building", "heat", "heating", "efficiency"],
     suggestions: ["Heat pump installation financing for homeowners", "Energy management software for commercial landlords", "Window retrofit materials for office buildings", "Thermal storage for commercial HVAC"] },
   { id: "ai_energy", label: "AI and energy", words: ["ai", "ml"],
     suggestions: ["AI drilling optimization software", "AI software that maps hidden geothermal resources", "AI load forecasting for utilities", "AI inspection of transmission lines from drone imagery"] },
 ];
 /** Shown when the table holds no topic for a refused input and the model gave nothing: one niche of each of five topics. */
-export const DEFAULT_SUGGESTIONS = ["Geothermal resource mapping software", "Methane leak detection for upstream operators", "Long-duration storage for data centers",
+export const DEFAULT_SUGGESTIONS = ["Geothermal resource mapping software", "Methane leak detection for upstream operators", "Power procurement software for datacenter developers",
   "Dynamic line rating sensors for transmission owners", "Solar panel recycling services"];
 
 /** The table's topic for an input, by its first sector word that the table holds; "AI" only when no other topic is named. */

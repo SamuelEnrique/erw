@@ -113,10 +113,13 @@ class ThePage(unittest.TestCase):
         self.assertIn("[data-ask-compact]", src("site", "app", "tokens.css"))
 
     def test_ask_redirects_to_the_panel_and_the_old_page_is_kept(self):
+        # chain 805 (session 12405): /ask is a page of its own again (chain 805, part B 1); the redirect of session 299
+        # ended there. The page carries the grid and the question as the redirect did, and sends nothing on its own.
         page = src("site", "app", "ask", "page.tsx")
-        self.assertIn('import { redirect } from "next/navigation";', page)
-        self.assertIn('const base = gridHref(gridBy(grid)?.slug ?? "us48");', page)
-        self.assertIn('redirect(`${base}${base.includes("?") ? "&" : "?"}ask=1${q ? `&q=${encodeURIComponent(q.slice(0, 500))}` : ""}`);', page)
+        self.assertNotIn('from "next/navigation"', page)
+        self.assertIn("const asked = gridBy(one(sp.grid));", page)
+        self.assertIn('const q = (one(sp.q) ?? "").slice(0, 500);', page)
+        self.assertIn("<AskWarehouse grid={g?.slug ?? null} initial={q}", page)
         old = src("site", "app", "_retired", "ask-original", "page.tsx")
         self.assertIn('import { AskForm } from "@/app/ask/AskForm";', old)
         self.assertIn("<AskForm grid={g?.slug ?? null} initial={sp.q ?? \"\"}", old)
