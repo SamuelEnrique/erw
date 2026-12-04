@@ -81,6 +81,8 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 | Research built for the first time (exit 0) and opened on a local server (port 4810): the internal view at 1280 and 390 px with no console error and no overflow; the reviewer's view shows no battery in the menu and says no finding is approved yet | done, 18:26 UTC | 12602 |
 | The daily findings in the house style (docs/voice.md): datacenter as one word, USD before the figure, never a dollar sign; findings 1 and 11 carry the unit in their titles; the builder changed the same way | done, ee578d1d2 on wip/c810-research | 12602 |
 | docs/reviews/scv-2026-12-04/research-queue.md: the fourteen findings with their stills, sentences, tests and checks, default no; four stills redrawn | done, committed; pushed after window 1's merge of row 18 | 12602 |
+| Research checked in headless Chrome on a local build at 1280 and 390 px (runs/c810w2/motion.mjs): loads in 0.2 s, 57 to 59 frames a second, finished at 10.6 s; hover, replay, reduced motion, a day card and the back button hold; no overflow, no console error | done, 18:41 UTC | 12602 |
+| Landing row 19 in docs/state/landing_request_window2.md: wip/c810-research at 397e88ad4 | requested, 2026-12-04 18:41 UTC | 12602 |
 
 ## Part B: the mark
 
