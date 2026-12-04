@@ -31,6 +31,10 @@ HURDLE, LIFE_YEARS, PPA_YEARS = 0.12, 35, 35
 # October 2026): the market revenue of year t is the last twelve months' times (1 - DEG) ** (t - 1); chain 795 (29 November 2026): a contract
 # as generated is paid on the energy the plant still makes, which falls the same way
 DEG = 0.007
+# Chain 795 (29 November 2026): the federal income tax, 21 percent (Internal Revenue Code section 11), and the 5-year MACRS
+# shares, half-year convention (IRS Publication 946, table A-1)
+TAX_RATE = 0.21
+MACRS5 = [0.2, 0.32, 0.192, 0.1152, 0.1152, 0.0576]
 
 
 def stata_round(v):
@@ -142,13 +146,20 @@ def numbers(rows):
     ppa_annuity = (1 - (1 + HURDLE) ** (-PPA_YEARS)) / HURDLE
     out["contract_price"] = (1.25 * debt_kw + FOM_USD_KW_YEAR) / (out["l12_energy"] / 1000)
     # session 304: the sum of each year's flow to equity at the hurdle rate, the market revenue falling by DEG a year (as the site's finance.ts flows and npv)
-    npv_kw = -CAPEX_USD_KW * (1 - DEBT_SHARE) + sum((out["l12_kw"] * (1 - DEG) ** (t - 1) - FOM_USD_KW_YEAR - debt_kw) / (1 + HURDLE) ** t for t in range(1, LIFE_YEARS + 1))
+    # chain 795: after federal income tax (finance.ts, taxInYear): the tax the debt's interest and the depreciation save each year, no credit
+    saved, balance = [], CAPEX_USD_KW * DEBT_SHARE
+    for t in range(1, LIFE_YEARS + 1):
+        interest = balance * DEBT_RATE
+        saved.append(TAX_RATE * (interest + (CAPEX_USD_KW * MACRS5[t - 1] if t <= len(MACRS5) else 0)))
+        balance -= debt_kw - interest
+    shield = sum(s / (1 + HURDLE) ** t for t, s in enumerate(saved, 1))
+    npv_kw = -CAPEX_USD_KW * (1 - DEBT_SHARE) + shield + sum(((1 - TAX_RATE) * (out["l12_kw"] * (1 - DEG) ** (t - 1) - FOM_USD_KW_YEAR) - debt_kw) / (1 + HURDLE) ** t for t in range(1, LIFE_YEARS + 1))
     out["npv_million"] = npv_kw * 1000 * MW / 1e6
     # the annuity factors of a quantity that falls by DEG a year, over the PPA term and over the life
     ppa_falling = (1 - ((1 - DEG) / (1 + HURDLE)) ** PPA_YEARS) / (HURDLE + DEG)
     life_falling = (1 - ((1 - DEG) / (1 + HURDLE)) ** LIFE_YEARS) / (HURDLE + DEG)
-    npv0 = -CAPEX_USD_KW * (1 - DEBT_SHARE) - FOM_USD_KW_YEAR * annuity - debt_kw * ppa_annuity + out["l12_kw"] * (life_falling - ppa_falling)
-    out["breakeven_ppa"] = -npv0 / (out["l12_energy"] / 1000 * ppa_falling)
+    npv0 = -CAPEX_USD_KW * (1 - DEBT_SHARE) - debt_kw * ppa_annuity + shield + (1 - TAX_RATE) * (out["l12_kw"] * (life_falling - ppa_falling) - FOM_USD_KW_YEAR * annuity)
+    out["breakeven_ppa"] = -npv0 / (out["l12_energy"] / 1000 * ppa_falling * (1 - TAX_RATE))
     # trailing twelve months
     cum = 0.0
     for i, m in enumerate(table):

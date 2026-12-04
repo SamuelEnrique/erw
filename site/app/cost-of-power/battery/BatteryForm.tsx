@@ -17,6 +17,12 @@ export const STRATEGY_WORDS: Record<Strategy, string> = {
   dayahead: "Day-ahead schedule: the battery is scheduled against day-ahead energy and ancillary prices and paid those prices, with no real-time trading; its offers are assumed to clear.",
 };
 
+/** Chain 795 (29 November 2026, the battery audit's finding 7): in ERCOT, above this size the model's regulation awards pass
+ * what ERCOT buys in close to half of the hours measured; a line under the size says so, its figures on hover, and no
+ * figure of the page moves. The audit measured ERCOT's 4-hour battery under perfect foresight and no other grid. */
+export const SIZE_LINE_MW = 500;
+export const SIZE_TIP = "The page multiplies one megawatt's revenue by the size, at the posted prices, with no limit on what the market buys. ERCOT buys a fixed quantity of each reserve: in September 2026 its day-ahead plan bought a median of 387 MW of Regulation Up and 393 MW of Regulation Down. Over the 672 hours of that month ERCOT's plan and this page's public file both hold, the 4-hour battery's own awards (perfect foresight) times the size pass ERCOT's whole purchase of Regulation Down in 47 percent of the hours at 500 MW, 79 percent at 1,000 MW and 83 percent at 5,000 MW, and 2.7, 10.8 and 27.0 percent of those hours' revenue is for megawatts ERCOT does not buy; at 100 MW, none. One month of one grid; no figure of the page moves.";
+
 export function BatteryForm({ x, internal = false }: { x: Inputs; internal?: boolean }) {
   const router = useRouter();
   // session 179: the two scenarios live in the address too (Scenarios.tsx); this panel's links and its Show carry them
@@ -54,8 +60,8 @@ export function BatteryForm({ x, internal = false }: { x: Inputs; internal?: boo
         </ul>
         {/* session 208: the "Other grids" table is this one line */}
         <p className="mt-2 text-xs leading-snug text-muted" data-other-grids="1">
-          The other five grids, in words only: PJM&apos;s prices are licensed and not held; NYISO and SPP are built and in review; ISO-NE&apos;s and MISO&apos;s reserve prices are held, not shown
-          (license needed). Their energy prices are on <Link href="/cost-of-power/seller?asset=battery">the seller tab</Link>. No number from a licensed table is shown on this site.
+          The other five grids, in words only: PJM&apos;s prices are licensed and not held; SPP is built and in review; NYISO&apos;s, ISO-NE&apos;s and MISO&apos;s prices are held, not shown
+          (license needed). SPP&apos;s energy prices are on <Link href="/cost-of-power/seller?asset=battery">the seller tab</Link>. No number from a licensed table is shown on this site.
         </p>
       </fieldset>
 
@@ -88,6 +94,9 @@ export function BatteryForm({ x, internal = false }: { x: Inputs; internal?: boo
       <label className="block"><span className="mb-1 block font-semibold">Size, MW</span>
         <input name="mw" type="number" min={1} max={5000} step="any" autoComplete="off" defaultValue={x.mw} className={field} />
       </label>
+      {x.grid === "ercot" && x.mw > SIZE_LINE_MW ? (
+        <p className="text-sm" data-size-line={x.mw}>{x.mw.toLocaleString("en-US")} MW sells more regulation than ERCOT buys<Tip id="size" label="what ERCOT buys">{SIZE_TIP}</Tip></p>
+      ) : null}
       <div className="flex items-baseline gap-3">
         <button type="submit" className="border border-accent bg-accent px-4 py-1.5 text-white">Show</button>
       </div>

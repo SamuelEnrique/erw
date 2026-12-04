@@ -96,6 +96,10 @@ class Decision(Rows):
                 continue
             got = [number(x) for x in NUM.findall(r[1])]
             for k, f in enumerate(fields):
+                if by[f]["page"] is None:   # chain 795: the battery's IRR after tax is the page's "none"
+                    self.assertEqual(r[1].strip(), "none", f)
+                    seen.add(f)
+                    continue
                 tol = max(by[f]["tolerance"], 0.005) + 1e-9
                 if abs(got[k] - by[f]["page"]) > tol:
                     moved.append(f"{f}: table {got[k]}, page {by[f]['page']}")
@@ -151,9 +155,9 @@ class Generator(Decision, unittest.TestCase):
 
     def test_gaps(self):
         self.check_gaps(crosscheck(self.tool), [
-            ("0.67", "1.275", "-0.605"), ("29.5", "24", "+5.5"), ("29.5", "23.8", "+5.7"), ("39.14", "38", "+1.14"),
-            ("39.14", "78", "-38.86"), ("61.50", "38", "+23.50"), ("61.50", "78", "-16.50"),
-            ("50.42", "52.59", "-2.17"), ("50.42", "79", "-28.58"), ("23.27", "21", "+2.27")])
+            ("0.65", "1.275", "-0.625"), ("29.0", "24", "+5.0"), ("29.0", "23.8", "+5.2"), ("39.78", "38", "+1.78"),
+            ("39.78", "78", "-38.22"), ("57.40", "38", "+19.40"), ("57.40", "78", "-20.60"),
+            ("50.42", "52.59", "-2.17"), ("50.42", "79", "-28.58"), ("23.22", "21", "+2.22")])
 
 
 class Datacenter(Decision, unittest.TestCase):

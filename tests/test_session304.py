@@ -45,8 +45,8 @@ class TheReplicationPackages(unittest.TestCase):
             head = do[:3000]
             self.assertIn("* Expected values (session 304, 19 October 2026): what this file displays at the page's defaults, equal to the page value by value;", head, folder)
             self.assertGreaterEqual(len(re.findall(r"^\*   .+(?:: | = ).*\d", head, flags=re.M)), 9, folder)
-        self.assertIn("*   NPV at the hurdle rate, USD million for 100 MW: -76.66", src("site", "public", "seller", "erw_2026_generator_replication.do"))
-        self.assertIn("*   revenue, last twelve months, USD per kW: 59.85", src("site", "public", "seller", "erw_2026_generator_replication.do"))
+        self.assertIn("*   NPV at the hurdle rate, USD million for 100 MW: -53.41", src("site", "public", "seller", "erw_2026_generator_replication.do"))
+        self.assertIn("*   revenue, last twelve months, USD per kW: 58.54", src("site", "public", "seller", "erw_2026_generator_replication.do"))
         self.assertIn("*   market energy, a flat load, last twelve months, USD per MWh: 33.73", src("site", "public", "datacenter", "erw_2026_datacenter_replication.do"))
         # session 10000 (chain 701): the public do-file states the window November 2025 to October 2026 (80.40, before 81.40)
         self.assertIn("*   last twelve months, all streams, USD per kW: 80.40", src("site", "public", "battery", "erw_2026_battery_replication.do"))
@@ -55,11 +55,12 @@ class TheReplicationPackages(unittest.TestCase):
     def test_the_generator_mirror_and_do_file_apply_solars_degradation(self):
         py = src("site", "public", "seller", "erw_2026_generator_replication.py")
         self.assertIn("DEG = 0.007", py)
-        self.assertIn('npv_kw = -CAPEX_USD_KW * (1 - DEBT_SHARE) + sum((out["l12_kw"] * (1 - DEG) ** (t - 1) - FOM_USD_KW_YEAR - debt_kw) / (1 + HURDLE) ** t for t in range(1, LIFE_YEARS + 1))', py)
+        self.assertIn('npv_kw = -CAPEX_USD_KW * (1 - DEBT_SHARE) + shield + sum(((1 - TAX_RATE) * (out["l12_kw"] * (1 - DEG) ** (t - 1) - FOM_USD_KW_YEAR) - debt_kw) / (1 + HURDLE) ** t for t in range(1, LIFE_YEARS + 1))', py)
         do = src("site", "public", "seller", "erw_2026_generator_replication.do")
         self.assertIn("scalar s_deg = 0.007", do)
         self.assertIn("forvalues t = 1/35 {", do)
-        self.assertIn("scalar s_npv_kw = s_npv_kw + (s_l12_usd_per_mw / 1000 * (1 - s_deg)^(`t' - 1) - s_fom_usd_kw_year - s_debt_kw) / (1 + s_hurdle)^`t'", do)
+        self.assertIn("scalar s_before = s_l12_usd_per_mw / 1000 * (1 - s_deg)^(`t' - 1) - s_fom_usd_kw_year", do)   # chain 795: after federal income tax
+        self.assertIn("scalar s_npv_kw = s_npv_kw + (s_before * (1 - s_tax_rate) + s_saved - s_debt_kw) / (1 + s_hurdle)^`t'", do)
         self.assertEqual(do.count("forvalues t = 1/35 {"), 1)
 
     def test_the_grid_check_reads_an_absent_figure_as_absent(self):

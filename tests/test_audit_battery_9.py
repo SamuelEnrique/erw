@@ -21,7 +21,7 @@ R = 81.4022  # the default case's last twelve months, USD per kW (the public dis
 
 def page():
     js = ("const F = await import(process.argv[1]);"
-          "const a = F.defaultsOf({ capex: 1110, fom: 22 });"
+          "const a = { ...F.defaultsOf({ capex: 1110, fom: 22 }), tax: 0 };"   # before tax, as the audit measured it (chain 795)
           f"const R = {R};"
           "const p = F.projection(a, R);"
           "console.log(JSON.stringify({ fl: F.flows(a, R), npv: F.npv(a.hurdle, F.flows(a, R)), debt: p.map((r) => r.debt), income: p.map((r) => r.income),"

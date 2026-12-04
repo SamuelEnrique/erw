@@ -21,7 +21,7 @@ import { licenseByGrid, licenseByRow, licenseHeldRow } from "@/lib/license";
 import { pfKey, type Segment } from "@/lib/pagefile";
 import { loadPlace, loadRegions, placePath } from "./regionsdata";
 import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS, LICENSE_NEEDED, NAME_SORT, PLACE_ANCHOR, TABLE_FILE, choiceOf, colIndex, colsDrawn, columnAbout, columnSources, defaultCols, figure, heldKind, heldWhy,
-  monthWords, periodClock, periodWords, publishersOf, columnNote, refHubWords, seasonWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearPoints,
+  monthWords, periodClock, periodWords, publishersOf, columnNote, refHubWords, seasonWords, readCell, rowsShown, ruleHref, sameAbout, sortChange, sortWords, sourceWords, srHref, tableCsv, trendPoints, unitWords, utcWords, withUnit, yearBefore, yearPoints,
   type About, type Cell, type Choice, type IndexFile, type Kind, type Place, type PlaceFile, type Source, type TableFile, type TableRow } from "./regions";
 import { FrameToStart, RegionsChoices } from "./RegionsChoices";
 import { RegionsDownload } from "./RegionsDownload";
@@ -100,7 +100,11 @@ function TrendLine({ c, what }: { c: Cell; what: string }) {
   // which a reader would take for a trend (finding 4 of the audit of 28 November 2026: in 61 of the 132 trends of the
   // files of 28 November the gap is at least twice the change over the same month a year before)
   const season = seasonWords(first.t, last.t);
-  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${season}${years}`;
+  // the same month a year before the last, named beside it, so the two named months that differ by season are not the only
+  // pair a reader has (decided by chain 795 on 29 November 2026, the same finding)
+  const yb = yearBefore(pts);
+  const ybWords = yb ? ` (${figure(yb.v, c.unit)} in ${month(yb)}, the same month a year before)` : "";
+  const said = `${what} by month${u ? `, ${u}` : ""}: ${figure(first.v, c.unit)} in ${month(first)}, ${figure(last.v, c.unit)} in ${month(last)}${ybWords}; the lowest month ${figure(lo.v, c.unit)} (${month(lo)}), the highest ${figure(hi.v, c.unit)} (${month(hi)}). ${pts.length} of ${c.trend?.months.length ?? pts.length} months held.${season}${years}`;
   return (
     // its own least width (the line's 96 px and its edge): the shared hover's wrapper is "no wider than its cell", which
     // a table reads as no width at all, and the line then ran over the next column's figure (seen at 390 px)
@@ -433,7 +437,11 @@ function PlacePanel({ q, index, id }: { q: Q; index: IndexFile; id: string }) {
       <p className="mt-1 text-xs" data-sr-place-about="1">
         <Tip tip={KIND_TIP[p.kind]}>{KIND_WORDS[p.kind]}</Tip>
         {p.code ? <>, EIA code {p.code}</> : null}
-        {p.members.length > 1 ? <>; its authorities: {p.members.join(", ")}</> : null}
+        {/* chain 795 (the All grids audit of 28 November, finding 1): a region's file names the members its sum counts and
+            those it leaves out; a file built before that names none, and the index's members are listed as they were */}
+        {p.members.length > 1 ? place?.members_counted?.length && place.members_left_out
+          ? <span data-sr-members="counted">; the authorities its demand sums: {place.members_counted.join(", ")}{place.members_left_out.length ? <>; <Tip tip="An authority is counted when it reports at least 90 percent of the hours of the period and the 12 months before it. These are in the region and are in neither its peak, the growth of the peak nor its imports over demand; a year's figure counts an authority that reports 90 percent of that year.">left out of the sum</Tip>: {place.members_left_out.join(", ")}</> : null}</span>
+          : <>; its authorities: {p.members.join(", ")}</> : null}
         {p.ref_hub ? <>; the hub its prices are read at: {p.ref_hub}</> : null}
         ; its clock: {p.tz}
       </p>

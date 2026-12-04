@@ -1,10 +1,10 @@
 import file from "@/data/carbon_left_out.json";
 
-// Session 118: the months of carbon_intensity_monthly a page must not show. The three carbon tables are behind a live
-// page, so the rule for impossible values (docs/methods/impossible_hours.md) is in their builder and held until a
-// person approves the numbers it moves. Until then the table still carries months computed on an impossible hour of
+// Session 118: the months of carbon_intensity_monthly a page must not show. The rule for impossible values
+// (docs/methods/impossible_hours.md) was held from the three carbon tables until Samuel approved it on 30 November 2026,
+// and is applied from their next build. Until that build the table still carries months computed on an impossible hour of
 // demand or of net generation, and California's months without hydro. warehouse/derived/carbon_left_out.py lists them
-// from the same rule; a page in review leaves them out and says so. When the hold is lifted the table no longer holds
+// from the same rule; a page in review leaves them out and says so. Once it is built the table no longer holds
 // those months and the list is empty by itself.
 
 export type LeftOutMonth = { entity: string; ba: string; variable: string; month: string; why: string; hours_total: number };

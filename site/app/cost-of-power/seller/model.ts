@@ -236,7 +236,7 @@ export async function modelOf(q: Record<string, string | undefined>) {
   const marketOf = (h: Hub): Market => (whole12(h, "rt") ? "rt" : whole12(h, "da") ? "da" : has(h, "rt") || !has(h, "da") ? "rt" : "da");
   const mk: Market = marketOf(capHub);
   const other: Market = mk === "rt" ? "da" : "rt";
-  const why = (h: Hub, f: Fuel, m: Market) => `${hubName(h.id)}, ${MARKETS[m].toLowerCase()}, ${f}. ${whyNot(h[m], f, NEAR)}${iso === "nyiso" && f === "solar" ? " EIA-930 itemizes no solar generation for New York." : ""}`;
+  const why = (h: Hub, f: Fuel, m: Market) => `${hubName(h.id)}, ${MARKETS[m].toLowerCase()}, ${f}. ${whyNot(h[m], f, NEAR)}${iso === "nyiso" && f === "solar" ? " EIA-930 itemized no solar generation for New York before 23 November 2026." : ""}`;
   const mine = fuel ? cap(capHub, fuel, mk) : null;
   // session 1893: the card's window, and the revenue's beside it in words when the two still differ
   const capWords = mine ? `${MARKETS[mk].toLowerCase()}, ${shortMonth(mine.from)} to ${shortMonth(mine.to)}${s.twelve && (mine.from !== s.twelve.from || mine.to !== s.twelve.to) ? `; the revenue's twelve months are ${shortMonth(s.twelve.from)} to ${shortMonth(s.twelve.to)}` : ""}` : "";

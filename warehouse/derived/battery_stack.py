@@ -644,9 +644,15 @@ def review(in_dir, log, retrieved, only=None):
 
 
 def review_snapshot(table, run_id):
-    """The page's file: the review table's rows by grid, compact. Every number in it is a row of the table."""
+    """The page's file: the review table's rows by grid, compact. Every number in it is a row of the table. A grid held for
+    a license (NYISO from 21 October 2026) is in the table and not in the file, which is in the public repository (the owner's yes of 30 November 2026, item 2)."""
+    sys.path.insert(0, os.path.join(ROOT, "warehouse", "metadata"))
+    import license_status as lstat
+    held = set(lstat.held_grids())
     grids = {}
     for iso, m in REVIEW_MARKETS.items():
+        if m["label"] in held:
+            continue
         e = f"{iso}:{pb.MAIN[iso]}"
         t = table[table["entity"] == e].sort_values(["variable", "ts_utc"])
         if len(t):

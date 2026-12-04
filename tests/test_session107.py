@@ -114,7 +114,8 @@ class TheSpans(unittest.TestCase):
                 continue
             self.assertEqual(g["s"]["three"] is not None, grid == "ercot", key)
         self.assertIn("The long-run average of 2023 to 2025 was USD", self.got["ercot|solar"]["sentence"])
-        self.assertIn("There is no long-run average yet.", self.got["caiso|solar"]["sentence"])
+        # two full years of California since the build of 30 November 2026 (session 11808); three make the average
+        self.assertIn("Three are needed for the three-year average.", self.got["caiso|solar"]["sentence"])
         self.assertIn("a margin over fuel of USD", self.got["ercot|peaker"]["sentence"])
 
     def test_new_york_has_no_solar_and_says_so(self):

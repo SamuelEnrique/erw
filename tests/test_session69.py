@@ -197,8 +197,10 @@ class Run(unittest.TestCase):
         self.saved = (ip.OUT_DIR, ip.LOG_DIR, ip.RAW_DIR, ip.METADATA_DIR, ip.STATUS_DIR)
         self.inputs = os.path.join(self.tmp, "inputs")
         os.makedirs(self.inputs)
-        for name, df in zip(("operating", "planned", "retired"), inventory()):
-            with open(os.path.join(self.inputs, sb.INPUTS[name] + ".csv"), "w", encoding="utf-8", newline="") as f:
+        op, pl, rt = inventory()   # session 12006: and the list of every retired generator, required (the same rows here)
+        full = rt.drop(columns=["energy_capacity_mwh"], errors="ignore")
+        for name, df in zip([*(sb.INPUTS[k] for k in ("operating", "planned", "retired")), sb.RETIRED_ALL], (op, pl, rt, full)):
+            with open(os.path.join(self.inputs, name + ".csv"), "w", encoding="utf-8", newline="") as f:
                 f.write("# a made-up inventory for tests/test_session69.py\n")
                 df.to_csv(f, index=False, lineterminator="\n")
 
@@ -224,10 +226,11 @@ class Run(unittest.TestCase):
         pd.testing.assert_frame_equal(first, second)  # Decision 26: unchanged rows keep their retrieved_at
 
     def test_missing_inputs_skip(self):
-        os.remove(os.path.join(self.inputs, sb.INPUTS["retired"] + ".csv"))
         out = os.path.join(self.tmp, "out")
-        self.assertEqual(sb.main(["--inputs-dir", self.inputs, "--out-dir", out]), 0)
-        self.assertFalse(os.path.exists(os.path.join(out, sb.NAME + ".csv")))
+        for name in (sb.RETIRED_ALL, sb.INPUTS["retired"]):   # without the list too (session 12006)
+            os.remove(os.path.join(self.inputs, name + ".csv"))
+            self.assertEqual(sb.main(["--inputs-dir", self.inputs, "--out-dir", out]), 0)
+            self.assertFalse(os.path.exists(os.path.join(out, sb.NAME + ".csv")))
 
 
 def held(path):

@@ -114,6 +114,9 @@ class Decision:
         self.assertEqual({f["key"] for f in self.figs}, set(self.MAP))
         for f in self.figs:
             label, second, k = self.MAP[f["key"]]
+            if f["page"] is None:   # chain 795: the battery's IRR after tax is the page's "none"
+                self.assertIn(f"{label}: none", self.lines, (self.tool, f["key"]))
+                continue
             _, vals = self.line(label, second)
             got = number(vals[k - 1])
             self.assertAlmostEqual(got, f["page"], delta=f["tolerance"] + 1e-9, msg=(self.tool, f["key"], got))

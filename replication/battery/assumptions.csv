@@ -9,3 +9,4 @@ life_years,20,years,the page's default
 degradation,0.026,a year,the page's default
 hurdle_pct,12,percent a year,the owner's ruling of 12 October 2026
 toll_target,1.25,debt coverage the toll is set to,the page's default
+tax_rate,0.21,share of taxable income,"Internal Revenue Code section 11, the federal corporate rate (decided by chain 795 on 29 November 2026)"
