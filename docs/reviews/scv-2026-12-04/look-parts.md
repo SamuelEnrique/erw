@@ -32,9 +32,10 @@ these parts. The desktop windows wire them into pages on Saturday.
 - Imports: `import { YearBars, CostTable } from "@/components/look"`.
 - Classes: the site's stylesheet compiled by Tailwind's own compiler over `components/look` alone (no build): every
   class the parts write produces CSS, the arbitrary ones included (`h-[34px]`, `text-[44px]`, `[font-size:inherit]`,
-  `group-open:hidden`, `[&+&]:border-t-0`); a made-up class is reported, so the check can fail. The script is kept
-  out of the repository (`runs/` is ignored): it compiles `app/globals.css` and scans the folder with
-  `@tailwindcss/oxide`.
+  `group-open:hidden`, `[&+&]:border-t-0`); a made-up class is reported, so the check can fail. The script is
+  `tools/tw_check.mjs` in this folder (since 13:32 PST; it was in the ignored `runs/` until then): it compiles
+  `app/globals.css` and scans the folder with `@tailwindcss/oxide`. Run from `site/`:
+  `node ../docs/reviews/scv-2026-12-04/tools/tw_check.mjs`.
 - The repository's Python tests that walk `site/components` (37 modules, 505 tests) were run: 3 failures and 9 errors,
   every one of them the same with `components/look` moved away (the `/supply` and `/ask` page tests, and modules that
   need numpy or requests, which this laptop lacks). None comes from these files. Run again at 12:49 PST on the
