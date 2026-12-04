@@ -14,8 +14,9 @@ these parts. The desktop windows wire them into pages on Saturday.
 
 ## How to check them
 
-- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (52 tests, all
-  pass). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
+- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (61 tests, all
+  pass: one file a part, and `edges.test.mjs` for awkward inputs: no years, every year not held, one
+  year, a negative year, zeros, an empty table; none throws or writes NaN). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
   `tests/test_session10802_datacenter.py` does for its node tests.
 - Types: tsc on the new files alone, with the site's own `tsconfig.json` extended: exit 0. A planted type error was
   caught (exit 2), so the check is real.
@@ -35,7 +36,7 @@ Every color is a token class (`text-accent`, `text-ink`, `text-muted`, `border-r
 `bg-surface`); no hex value, no rounded corner, no shadow, no gradient, no capitals by style, no em dash. Each test
 file checks these as well as the part's own rules below.
 
-1. **HeadlineFigure** (`HeadlineFigure.tsx`, 7 tests)
+1. **HeadlineFigure** (`HeadlineFigure.tsx`, 8 tests)
    - Props: `value: string`, `unit: string`, `label: string` (for a screen reader), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key), `source?: ReactNode` (the source line under it).
    - The figure in the serif, cardinal, 64 px (44 on a phone); its unit beside it in ink. At most two secondary
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
