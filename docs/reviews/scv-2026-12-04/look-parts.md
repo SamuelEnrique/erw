@@ -117,6 +117,9 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - The three figures with a grey paragraph each: HeadlineFigure (one figure, two secondary), the paragraphs into the
     hover card or cut.
   - Any table of figures on a view: CostTable.
+  - The Ask panel beside every view (`aside[data-ask-side]`): its two grey lines ("On screen: ...",
+    `data-ask-on-screen`; "Tables read, with their licenses: ...", `data-ask-licenses`) into one Fold under the box,
+    "About these answers"; the stored example answers (`AskExamples`) are folded already.
 - **Datacenters** (`app/cost-of-power/page.tsx`, the Your load view): the two patches below.
 - **All grids** (`app/cost-of-power/AllGridsView.tsx`, `AllGridsForm.tsx`)
   - The main table (the one with `minWidth: 960`) and the two small ones: CostTable. Day-ahead and real time as two
