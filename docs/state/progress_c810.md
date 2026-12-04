@@ -6,6 +6,8 @@ Energy Research Warehouse (ERW). The chain's file: `queue/done/810-night-4-decem
 
 **The laptop is on battery, not on mains (read 09:20 UTC: 99 percent, discharging).** Its sleep setting on battery is 3 idle minutes; on mains it is never. The settings are left as they are (changing them needs Samuel's word). A notice was sent to him at 09:24 UTC. If the battery runs out or the laptop sleeps, the chain stops where its last push stands; chain 780 lost 6 hours 40 minutes to a sleep on 28 November.
 
+**The laptop slept from about 09:32 UTC to about 17:28 UTC (7 hours 56 minutes).** Its clock read 09:31 at one command and 17:29 at the next, and GitHub's server gave the same time (17:29:45 GMT). A pull of warehouse tables was cut in the middle (8 tables read, 14 failed on waking; pulled again). Nothing was built in those hours. At 17:30 UTC it was still on battery (93 percent). From 17:31 UTC this window holds a keep-awake request in a process of its own (`runs/c810/keep_awake.ps1`): no power setting is changed, and it ends when the window closes, when the battery reaches 15 percent off mains, or after 20 hours.
+
 ## The start
 
 | Step | State | Session |
@@ -36,6 +38,8 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 
 | Step | State | Session |
 |---|---|---|
+| 1. Read as it stands: the page (`site/app/research/page.tsx`, its 15 test files), the audit's thirteen findings, the forty of `site/data/findings_audit.json`, the 15 cards of the library, the motion layout (`motion/src/Post.tsx` on main; the blocks and the nine posts' chart parts on `origin/wip/linkedin-posts-2026-11-25`, with the format's rules in that branch's session 9901 prompt) | done, 09:31 UTC | 12600 |
+| 1. The warehouse's tables for the queue's figures: read from Redivis's draft into `runs/c810/cache/` (this laptop holds 11 tables). 8 read before the sleep; the rest pulled again from 17:31 UTC | in hand | 12600 |
 
 ## Part B: the mark
 
@@ -57,6 +61,7 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 - **Where the chain's file was taken and where documents go.** As chain 780: the queue's commits, this file, the note and the review documents go to `main` directly from the documents folder (no page is open to visitors and no file a page reads is changed by them). Code goes to `wip/c810-*` only, and a landing is a row in `docs/state/landing_request_portable.md`.
 - **"Anything local pushed first."** Read as work commits, as chain 780 read it: none was found.
 - **The power settings are not changed.** The laptop was found on battery with a 3 minute sleep on battery. A notice was sent; nothing was set.
+- **A keep-awake request from 17:31 UTC, after the sleep of eight hours.** The chain is to run unattended and the laptop slept through most of the night. The window now runs `runs/c810/keep_awake.ps1`, which asks Windows to stay awake with the screen on while that process lives. No setting is changed. To undo: stop that process or close the window; the laptop's own timer applies again at once. It lets go by itself at 15 percent of battery off mains.
 
 ## For Samuel's ruling
 

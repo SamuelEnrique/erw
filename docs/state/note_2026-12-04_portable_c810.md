@@ -4,7 +4,8 @@ Energy Research Warehouse (ERW). Kept current through the night; the newest stat
 
 ## Read this first
 
-- **The laptop is on battery, not on mains** (09:20 UTC: 99 percent, discharging), and on battery it sleeps after 3 idle minutes. I did not change the setting. If it sleeps or runs out, the chain stops at its last push. Everything finished is pushed as it is finished.
+- **The laptop slept through the night: about 09:32 to 17:28 UTC (01:32 to 09:28 PST), 7 hours 56 minutes.** It was on battery, where it sleeps after 3 idle minutes. Only the start and the first read were done before it slept; the build began at 17:30 UTC (09:30 PST).
+- **It is still on battery** (17:30 UTC: 93 percent). I did not change any power setting. From 17:31 UTC this window holds a keep-awake request in its own process (the screen stays on while it runs); it ends when you close the window, at 15 percent of battery, or after 20 hours. Please plug the laptop in.
 
 ## 1. Research (`/research`)
 
