@@ -36,7 +36,7 @@ Every color is a token class (`text-accent`, `text-ink`, `text-muted`, `border-r
 file checks these as well as the part's own rules below.
 
 1. **HeadlineFigure** (`HeadlineFigure.tsx`, 7 tests)
-   - Props: `value: string`, `unit: string`, `label: string` (for a screen reader), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key).
+   - Props: `value: string`, `unit: string`, `label: string` (for a screen reader), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key), `source?: ReactNode` (the source line under it).
    - The figure in the serif, cardinal, 64 px (44 on a phone); its unit beside it in ink. At most two secondary
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
      border, no fill. A screen reader hears the label before the figure (screen-reader text, not an aria-label on
@@ -147,7 +147,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - The views (`ViewNav`): ViewTabs, in place of three boxed links with a cardinal fill.
   - The summary sentence and the three boxed headline numbers: HeadlineFigure. Market energy over the last twelve
     months as the figure (`data-stat="l12_per"`), the bad month and the power per GPU-hour (`data-stat="gpu_hour"`)
-    beside it.
+    beside it, and a source line naming the case's own price table (`side.tables`; `ercot_zone_prices_history` by
+    default).
   - The year chart and its key: YearBars (ink bars, 2025 in cardinal, "2026, to date" hatched, 2021 broken, no key).
   - "What will it cost": CostTable, its rows exactly the ToolTable rows they were (headers "Cost", "USD per MWh",
     "USD, <the load's size>", "Note").
@@ -169,8 +170,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     no database, so the large-load reads fail as they would with Supabase down): both draw with no error. One
     cardinal bar (2025), one hatched (2026, "2026, to date"), one broken (2021). The check keys `l12_per`, `l12_cost`
     and `gpu_hour` are present in both, as in the page today.
-  - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 340 in
-    look A, 320 in look B**. On the whole Your load view: 1,791, 1,583 and 1,560. Most of what remains is the cost
+  - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 353 in
+    look A, 326 in look B**. On the whole Your load view: 1,791, 1,596 and 1,573. Most of what remains is the cost
     table.
 - **Static previews to open on the desktop:** `look-preview/today.html`, `look-preview/look-a.html` and
   `look-preview/look-b.html`, in this folder. Each is the Your load view as the server draws it first, on the files in
@@ -181,6 +182,23 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   reviewer selectors and today's "license needed" labels).
 - Not checked: how either looks on a screen (the previews are made, not seen); `scripts/check-values.mjs` on a served build; the suite. A desktop window
   runs those before a landing.
+
+## Window 3's hostile read: what the patches fix
+
+`hostile-read.md`, section 5 (on main since 12:26 PST), names three faults in what the patches redraw. Both patches fix
+them, so the faults are not wired back in:
+
+- **D1** (the headline never says wholesale energy only): the sentence now ends "wholesale energy only, before
+  delivery and fees", in both looks, and the figure's screen-reader label begins "Wholesale energy only".
+- **D8** (no source beside the headline figures or the chart): a source line under each, naming the case's price
+  table.
+- **D15** ("one month in ten of the 36", where it is 4 of 36): the bad month's label is "A bad month, August 2026"
+  (the month from the page's own figure), with no claim of a tenth. The cost table's "A bad month" row is unchanged.
+
+The patches do not touch D2 to D7 or D9 to D14 (the checked-against line, the Decisions fold, the server-side menu,
+All grids' columns, the waits, the scenarios, the hub file). The All grids table (D5, D9 to D11) is not wired to
+CostTable here: its cells are components of their own (energy, transmission, connection, each with a hover and
+several lines), a change for its owner.
 
 ## Changes a desktop window should know before it wires the page
 
