@@ -39,7 +39,7 @@ One row per grid, hour and variable. `entity` is `iso:<grid>`; `ts_utc` is the h
 
 - An interval held by both tables is read once, from the history.
 - Only ERCOT's and CAISO's rows of the three `iso_` tables are read.
-- The hubs are those of findings 8 and 9 (`batteries_lunch_grids`, `peak_hour_grids`). The datacenter page counts its own region's price from its own files; this table's price rows are the hub's, for setting beside the signal, and do not replace the page's count.
+- The hubs are those of finding 9 (`peak_hour_grids`) and of a finding in review. The datacenter page counts its own region's price from its own files; this table's price rows are the hub's, for setting beside the signal, and do not replace the page's count.
 
 ## Each grid's own signal
 

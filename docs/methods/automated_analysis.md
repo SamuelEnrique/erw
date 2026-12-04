@@ -115,7 +115,7 @@ What waits for a person, by ruling, and stays so: a deeper finding is published 
 
 ## Replication (session 3701)
 
-Roadmap item 2 asks for a replication a reader can run. `replication/analysis/` is Research's, in the form of the three decision tools' packages (`replication/battery/`, `generator/`, `datacenter/`). It reads only what `/research` offers for download and this folder's own files:
+Roadmap item 2 asks for a replication a reader can run. `replication/analysis/` is Research's, in the form of the decision tools' packages (`replication/datacenter/` among them). It reads only what `/research` offers for download and this folder's own files:
 
 - the finding cards' CSVs (`site/public/findings/<file>.csv`, served at `/findings/<file>.csv`);
 - the week's chart file (`docs/analysis/<week>/chart_of_the_week.json`, served at `/analysis-files/<week>/`);
@@ -151,17 +151,10 @@ Roadmap item 2's cross-check table, in the three decision tools' form: our figur
 
 ## Decisions: every assumption, its default, its source, how to change it (session 3702)
 
-Roadmap item 2's decisions block for Research. The table is `replication/analysis/assumptions.json`, word for word (`tests/test_session3702.py` holds the two to each other). Every figure on the page is at these values. A card's inputs are changed by a person in the page's request flow, and the data machine runs the card again; a constant of the rule or of a card's module is changed in its file, and the next run uses it.
+Roadmap item 2's decisions block for Research. The table is `replication/analysis/assumptions.json`, word for word (`tests/test_session3702.py` holds the two to each other). Every figure on the page is at these values. A card's inputs are changed by a person in the page's request flow, and the data machine runs the card again; a constant of the rule or of a card's module is changed in its file, and the next run uses it. Session 12213 (the owner's ruling of 4 December 2026): the eight rows of the file that belong to cards in review are in the note kept with those cards, in the same columns; the test holds the two tables together to the file.
 
 | Assumption | Default | Source | How to change it |
 |---|---|---|---|
-| `batteries_lunch_grids_first_year` | 2019 (year) | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (the only choice offered is 2019) |
-| `batteries_curtailment_curtailed` | solar_and_wind | site/data/findings/catalogue.json, the card's default input (curtailed_mwh is solar and wind) | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (solar_only) |
-| `batteries_curtailment_first_month` | 2025-08 (month) | site/data/findings/catalogue.json, the card's default input (the first month CAISO's battery charging is held daily) | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (2026-01) |
-| `batteries_curtailment_hourly_first_year` | 2019 (year) | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (2021, 2023) |
-| `batteries_curtailment_hourly_ceiling_pct` | 90 (percent of the trailing 30-day maximum charging) | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (95); here, the value in this file and in assumptions.csv |
-| `batteries_curtailment_hourly_curtailed_on_mw` | 1.0 (MW) | warehouse/analysis/findings/batteries_curtailment_hourly.py, CURTAILED_ON: curtailment counts as on in an hour from 1 MW | the constant in the card's module; here, this file and assumptions.csv |
-| `batteries_curtailment_hourly_trail_days` | 30 (Pacific days) | warehouse/analysis/findings/batteries_curtailment_hourly.py, TRAIL_DAYS: the observed ceiling is the largest charging hour of the 30 days before the hour's day (the CSV's trail_max_charging_mw holds it) | the constant in the card's module; the CSV is then written again |
 | `gas_sets_price_heat_rate` | 7.0 (MMBtu per MWh) | site/data/findings/catalogue.json, the card's default input (the share below Henry Hub times 6.5 and 8.0 is shown beside it) | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (6.5, 8.0) |
 | `gas_sets_price_first_year` | 2019 (year) | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (2020, 2021) |
 | `impact_study_series` | ercot_north_rt | site/data/findings/catalogue.json, the card's default input (ERCOT North Hub, real time) | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again |
@@ -176,7 +169,6 @@ Roadmap item 2's decisions block for Research. The table is `replication/analysi
 | `queue_divorce_last_year` | 2020 (request year) | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (2015, 2018) |
 | `who_rescues_whom_event` | uri_2021 | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (elliott_2022, ercot_heat_2023, caiso_heat_2020) |
 | `who_rescues_whom_min_mwh` | 1000 (MWh a day: a smaller flow on both sides is "small", not a flip) | site/data/findings/catalogue.json, the card's default input | a person picks another choice in /research's request flow ("Or choose a finding and its inputs"); the data machine runs the card again (0, 5000) |
-| `siting_battery_swing_min_days` | 302 (days: a node holding fewer is left out) | site/scripts/siting-card.mjs: 90 percent of the 335 days node_basis_daily holds, rounded up | the card's script, site/scripts/siting-card.mjs, then the card is written again |
 | `siting_flexible_mw` | 1000 (MW) | site/scripts/siting-card.mjs, MW | the card's script |
 | `siting_flexible_strike` | 1000 (USD per MWh: the flexible load is off at or above it, and at the four summer peaks) | site/scripts/siting-card.mjs and the All grids tab's flexible profile (site/lib/siting.ts) | the card's script |
 | `siting_flexible_hub_row` | ercot:HB_HUBAVG | site/scripts/siting-card.mjs: the row whose two all-in figures the third callout prints | the card's script |
