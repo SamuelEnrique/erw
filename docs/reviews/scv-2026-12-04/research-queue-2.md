@@ -1,11 +1,11 @@
 # Research: seven more daily findings, 18 to 24 December, for your yes or no
 
-Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 1 of the seven are written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
+Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 5 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
 
 **To say yes:** write `yes` beside a finding's number below.
 
 - **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.
-- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 56 of 56 figures agree.
+- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 305 of 305 figures agree.
 - None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.
 - **Each takes a chart form the first fourteen do not have** (and window 2's seven do not have). The cost: the page's motion frame has no part for these seven forms yet. A yes to any of them means a chart part must be built first, in files window 2 owns.
 - The pictures are each finding's last frame, drawn without a browser by `stills2.py` in this machine's fonts, to the first set's frame measures.
@@ -15,6 +15,10 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 | # | Day | Finding | Chart | Yes or no |
 |---|---|---|---|---|
 | 15 | 2026-12-18 | Wind's share of power in EU countries, 2016 and 2025 | scatter | no (default) |
+| 16 | 2026-12-19 | Omaha Public Power District sales by class, 2017-2025 | waterfall | no (default) |
+| 17 | 2026-12-20 | World coal exports by country, 2024 | ring of shares | no (default) |
+| 18 | 2026-12-21 | ERCOT West daily low and high power price, 2015-2025 | range bars | no (default) |
+| 19 | 2026-12-22 | Georgia and Alabama power sources by rank, 2001-2025 | rank lines | no (default) |
 
 ## 15. 2026-12-18: Wind's share of power in EU countries, 2016 and 2025
 
@@ -22,7 +26,56 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 
 - **The figure:** Wind generated 27.9 percent of Finland's electricity in 2025, against 4.6 percent in 2016, the largest rise in percentage points among the European Union's 27 countries.
 - **Its test, in plain words:** Not a series over time, so no test against chance applies. The test is of the ranking: the builder stops if Finland's rise is not the largest of the countries drawn, and Finland's two shares must match the draft's own script.
-- **Checked:** 56 of 56 figures agree two ways.
+- **Checked:** 56 of 56 figures agree two ways (the draft's reproduce script (Finland) against this file; this file: the year's rows summed, one country at a time against this file: a pivot by country and year).
 - **Table:** `eurostat_electricity_monthly`. **Publisher:** Eurostat. **Read:** 2026-12-04. **Shortlist draft:** `world_power/eu-share-wind-eu-fi`.
 - On a phone: [the tall frame](research-queue-2-stills/eu_wind_share_by_country_tall.png).
+- **Yes or no:** no (default)
+
+## 16. 2026-12-19: Omaha Public Power District sales by class, 2017-2025
+
+![Omaha Public Power District sales by class, 2017-2025](research-queue-2-stills/omaha_utility_sales_by_class_wide.png)
+
+- **The figure:** Omaha Public Power District sold 15.2 TWh of electricity in 2025, against 10.6 TWh in 2017; its sales to commercial customers were 7.9 TWh in 2025, against 3.7 TWh in 2017.
+- **Its test, in plain words:** if each of the 8 yearly changes (7 were up) were as likely to be up as down, a total change as large as this one would come up in about 1.6 of 100 tries (sign-flip, exact): unlikely to be chance alone. The words state the two figures only.
+- **Checked:** 22 of 22 figures agree two ways (the draft's reproduce script against this file: a pivot by class and year; this file: the four classes summed against this file: the utility's own total; this file: the two years' rows summed and subtracted against this file: a pivot by class and year).
+- **Table:** `eia861m_utility_sales_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `other_us/util-commercial-u861-14127-ne`.
+- **Note:** In 2024 the utility's commercial sales changed by +2.64 TWh and its industrial sales by -1.47 TWh in the same year: part of the commercial rise may be customers counted in another class from that year. The finding names no cause.
+- On a phone: [the tall frame](research-queue-2-stills/omaha_utility_sales_by_class_tall.png).
+- **Yes or no:** no (default)
+
+## 17. 2026-12-20: World coal exports by country, 2024
+
+![World coal exports by country, 2024](research-queue-2-stills/world_coal_exports_by_country_wide.png)
+
+- **The figure:** Indonesia exported 615 million short tons of coal in 2024, 36.4 percent of the world's coal exports and the most of any country.
+- **Its test, in plain words:** Not a series over time, so no test against chance applies. The test is of the total and the ranking: every country's exports summed must equal the table's own world row, and the builder stops if Indonesia is not first.
+- **Checked:** 8 of 8 figures agree two ways (the draft's figure over the countries summed against this file: over the world row; the draft's reproduce script (Indonesia) against this file; this file: every country's exports summed against the table's own world row; this file: the country's one row against this file: a grouped sum).
+- **Table:** `eia_world_coal_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `coal_uranium_metals/wc-exports-wc-idn`.
+- **Repeats:** Coal is also finding 14's subject (consumption by country); this one is trade.
+- On a phone: [the tall frame](research-queue-2-stills/world_coal_exports_by_country_tall.png).
+- **Yes or no:** no (default)
+
+## 18. 2026-12-21: ERCOT West daily low and high power price, 2015-2025
+
+![ERCOT West daily low and high power price, 2015-2025](research-queue-2-stills/ercot_west_daily_price_range_wide.png)
+
+- **The figure:** On 84 percent of the days of 2025 the highest hourly real-time price in ERCOT's West load zone was at least USD 50 per MWh above the day's lowest, against 29 percent of days in 2015.
+- **Its test, in plain words:** if each of the 10 yearly changes (6 were up) were as likely to be up as down, a total change as large as this one would come up in about 22.3 of 100 tries (sign-flip, exact): the change could be chance, and the sentence claims no trend. The words state the two figures only.
+- **Checked:** 44 of 44 figures agree two ways (the draft's reproduce script against this file; the draft's reproduce script against this file: each day's hours gathered one by one; this file: a grouped frame against this file: each day's hours gathered one by one).
+- **Table:** `ercot_zone_prices_history`. **Publisher:** Electric Reliability Council of Texas (ERCOT). **Read:** 2026-12-04. **Shortlist draft:** `prices/wide-spread-days-ercot-lz-west`.
+- **Repeats:** ERCOT's West load zone is also finding 4's subject (the midday price); this one is the day's low and high.
+- On a phone: [the tall frame](research-queue-2-stills/ercot_west_daily_price_range_tall.png).
+- **Yes or no:** no (default)
+
+## 19. 2026-12-22: Georgia and Alabama power sources by rank, 2001-2025
+
+![Georgia and Alabama power sources by rank, 2001-2025](research-queue-2-stills/georgia_alabama_power_by_rank_wide.png)
+
+- **The figure:** Coal generated 14.4 percent of the electricity of Georgia and Alabama in 2025, the third largest source after natural gas and nuclear, against 60.2 percent in 2001, when it was the largest.
+- **Its test, in plain words:** if each of the 24 yearly changes (8 were up) were as likely to be up as down, a total change as large as this one would come up in about 1.1 of 100 tries (sign-flip, 200,000 draws): unlikely to be chance alone. The words state the two figures only.
+- **Checked:** 175 of 175 figures agree two ways (the draft's reproduce script against this file: a pivot by source; this file: the year's rows summed against this file: a pivot by source).
+- **Table:** `eia_state_generation_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `regions/coal-share-st-se-cow`.
+- **Moved since the draft:** for 2025 the draft gave 14.427176; its script gives 14.440479 on the table as read today.
+- **Repeats:** Coal's share is also in finding 6 (the U.S. mix); this one is two states and each source's place.
+- On a phone: [the tall frame](research-queue-2-stills/georgia_alabama_power_by_rank_tall.png).
 - **Yes or no:** no (default)
