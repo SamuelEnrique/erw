@@ -5,13 +5,13 @@
 // (lib/reviewer.ts NEVER, Samuel's ruling of 4 December 2026), as are the site's own pages (About, Data, Terms, Email).
 import type { CatalogueRow } from "@/lib/data";
 import type { Page } from "@/lib/pages";
-import { NEVER } from "@/lib/reviewer";
+import { NEVER, reviewerMay } from "@/lib/reviewer";
 
 export type LineTool = { href: string; label: string; tables: string[] };
 export type LineTable = { name: string; source: string; lastRun: string | null; rows: number | null; sector: string | null; derived: boolean; tools: string[] };
 export type Lineage = { tools: LineTool[]; tables: LineTable[] };
 
-const SITE_PAGES = new Set(["/about", "/data", "/terms", "/subscribe", "/digest", "/roundup", "/tour", "/ask", "/research"]);
+const SITE_PAGES = new Set(["/about", "/data", "/terms", "/subscribe", "/digest", "/roundup", "/tour", "/ask"]);   // chain 805: Research and Thesis Builder are tools, named when they read a public table
 
 /** The tables a page names in its list (lib/pages.ts `tables`) that the catalogue holds, in the order named. */
 export function tablesOf(page: Pick<Page, "tables">, names: Set<string>): string[] {
@@ -23,7 +23,8 @@ export function tablesOf(page: Pick<Page, "tables">, names: Set<string>): string
 export function lineage(pages: readonly Page[], cat: readonly CatalogueRow[]): Lineage {
   const names = new Set(cat.map((r) => r.table_name));
   const tools = pages
-    .filter((p) => !SITE_PAGES.has(p.href) && !NEVER.test(p.href) && !NEVER.test(p.label))
+    // only a tool a reviewer may open (lib/reviewer.ts reviewerMay: the list, NEVER, the held grids), for everyone
+    .filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))
     .map((p) => ({ href: p.href, label: p.label, tables: tablesOf(p, names) }))
     .filter((t) => t.tables.length > 0);
   const by = new Map(cat.map((r) => [r.table_name, r]));

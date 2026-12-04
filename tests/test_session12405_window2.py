@@ -153,6 +153,16 @@ class AskPage(unittest.TestCase):
         self.assertLess(route.index("site_ask_admit"), route.index('reviewerCap(req, "ask")'))
         self.assertLess(route.index('reviewerCap(req, "ask")'), route.index("const qid = questionId();"))
 
+    def test_about_names_only_tools_a_reviewer_may_open(self):
+        about = src("site", "lib", "about.ts")
+        self.assertIn(".filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))", about)
+        page = src("site", "app", "about", "page.tsx")
+        for words in ("Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.", 'id="glossary"', 'id="digest"', "/data/methods/periodicals"):
+            self.assertIn(words, page)
+        code = "
+".join(l for l in page.splitlines() if not l.lstrip().startswith("//"))
+        self.assertNotRegex(code, r"(?i)batter")
+
     def test_no_em_dash_in_the_files_of_this_chain(self):
         for parts in (("site", "app", "ask", "page.tsx"), ("site", "app", "ask", "AskWarehouse.tsx"), ("site", "lib", "chat", "starters.ts"),
                       ("site", "lib", "thesis", "access.ts"), ("site", "lib", "thesis", "progress.ts"), ("site", "lib", "thesis", "showcase.ts"),
