@@ -7,7 +7,7 @@
 // Session 203 (the roadmap's ruling of 12 October 2026): the menus are Economics, Grid, Infrastructure, Analysis, Games
 // and About. A menu may end with a sub-group: a short list under its own name (Economics: "Infrastructure Economics"),
 // or a line of short links (Grid: "Your grid"). The group marked aside (Energy Digest, Roundup, Email) is not a menu:
-// its three links stand at the right of the header, in grey. A page's name here is its short menu name where it has
+// its three links stand at the right of the header, in grey, and not at all while NEWSLETTERS_PAUSED (lib/pages.ts). A page's name here is its short menu name where it has
 // one (lib/pages.ts, menu). On a phone the header wraps: the menus on their lines, the three grey links on their own.
 // Session 412 (the accessibility pass): the page in view is marked aria-current="page" in the menus too, where only its
 // color said so (WCAG 1.3.1); the grey links at the right carried it already.
@@ -15,7 +15,7 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 46: no pre
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useInternal } from "@/components/Internal";
-import { GROUPS, type Page } from "@/lib/pages";
+import { GROUPS, NEWSLETTERS_PAUSED, type Page } from "@/lib/pages";
 
 const name = (p: Page) => p.menu ?? p.label;
 const MENUS = GROUPS.filter((g) => !g.aside);
@@ -91,7 +91,7 @@ export function Nav() {
           </details>
         );
       })}
-      {ASIDE.length ? (
+      {ASIDE.length && !NEWSLETTERS_PAUSED ? (
         <span className="nav-aside ml-auto flex flex-wrap gap-x-4" data-nav-aside="1">
           {/* session 423: 24 px tall (WCAG 2.2, 2.5.8): at 390 px the aside wraps to a row of its own between the menus and
               the internal line, and its 20 px links' circles met theirs (scripts/check-targets.mjs) */}

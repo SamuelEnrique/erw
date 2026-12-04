@@ -15,6 +15,11 @@ export type Page = { href: string; label: string; line: string; tables: string; 
 // group is not a menu; its pages are plain links at the right of the header, in grey (News).
 export type Group = { label: string; pages: Page[]; sub?: { label: string; pages: Page[]; inline?: boolean }; aside?: boolean };
 
+/** Samuel's ruling of 30 November 2026 (item 9): while the newsletters are stopped (NEWSLETTERS=off in
+ *  warehouse/config/switches.env) the Digest, Roundup and Email buttons are not in the header, and the Digest's and the
+ *  Roundup's pages say "paused". This one line set to false puts the three back (docs/runbook.md). */
+export const NEWSLETTERS_PAUSED: boolean = true;
+
 // session 35: the seven grid pages (/grid/<slug>, docs/grids/grids.json), in the nav's Grid menu
 export const YOUR_GRID = [
   { href: "/grid/ercot", label: "ERCOT" }, { href: "/grid/caiso", label: "CAISO" }, { href: "/grid/pjm", label: "PJM" },
