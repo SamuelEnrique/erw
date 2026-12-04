@@ -310,7 +310,10 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
   for the Grid, 6 for Thesis, 9 for About, 16 for Data), run in the scratch worktree unpatched and patched. `/start`,
   Thesis, About and Data: no test fails that did not fail before. The Grid: six, the pins listed above
   (`test_session237`, `test_session299`, `test_session502`, two in `test_session8602`, and `test_session1898` on the
-  net export card's unit); its patch does not carry their updates, which wait on the ruling of the Grid's look.
+  net export card's unit). **The Grid patch now carries those six updates** (its last five files): with them the six
+  pass on the patched page and fail on today's, and the module failures left are the ones this laptop gives without
+  the patch. The browser scripts `check-ask-panel.mjs` and `check-grid-regions.mjs` still read `nav[data-segments]`
+  and are not updated: they need a browser to check, which this laptop may not run.
 - Not checked for any of the five: a screen, `check-values.mjs` on a served build, the suite.
 
 ## Window 3's hostile read: what the patches fix

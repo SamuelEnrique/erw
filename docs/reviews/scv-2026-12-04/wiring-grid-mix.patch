@@ -174,3 +174,90 @@ index 0000000..d06c6f4
 +    </div>
 +  );
 +}
+diff --git a/tests/test_session1898.py b/tests/test_session1898.py
+index 42f7549de..99c6fb1fa 100644
+--- a/tests/test_session1898.py
++++ b/tests/test_session1898.py
+@@ -71,13 +71,14 @@ class Fault3TheNetExportCardHasNoUnitWithoutAFigure(unittest.TestCase):
+ 
+     def card(self):
+         s = src("site", "components", "grid", "NowView.tsx")
+-        i = s.index('label={ties.length && !out ? "Net import" : "Net export"}')
+-        return s[i:s.index("/>", s.index("note={ties.length", i))]
++        # chain 820 (look parts): the card is a secondary figure of HeadlineFigure, one object on one line
++        i = s.index('{ label: ties.length && !out ? "Net import" : "Net export"')
++        return s[i:s.index("\n", i)]
+ 
+     def test_the_unit_follows_the_figure(self):
+         c = self.card()
+-        self.assertIn('unit={ties.length ? "MW" : undefined}', c)
+-        self.assertNotIn('unit="MW"', c)
++        self.assertIn('unit: ties.length ? "MW" : undefined', c)
++        self.assertNotIn('unit: "MW"', c)
+         # the words are still the card's (tests/test_session266.py holds them)
+         self.assertIn('grid.slug === "us48" ? "by grid" : "not reported"', c)
+ 
+diff --git a/tests/test_session237.py b/tests/test_session237.py
+index 8a1c58d86..6152887a9 100644
+--- a/tests/test_session237.py
++++ b/tests/test_session237.py
+@@ -167,7 +167,7 @@ class ThePage(unittest.TestCase):
+         # session 299: four tabs; the Now blocks open the Mix tab, the Exchange blocks sit under the gravity shape, Ask is the panel beside every tab
+         page = src("site", "app", "grid", "page.tsx")
+         self.assertIn("<Brand>", page)
+-        for words in ("<ToolPicker label=\"Grid\"", "<ToolTabs label=\"Views\"", '<div data-grid-now="1"><NowView', '{view === "network" ? <NetworkView', "<MixView c={mix} />",
++        for words in ("<ViewTabs label=\"Grid\"", "<ToolTabs label=\"Views\"", '<div data-grid-now="1"><NowView', '{view === "network" ? <NetworkView', "<MixView c={mix} />",
+                       "<EmissionsParts focus={`eia930:${grid.ba}`} grid={grid.slug} />",  # session 1151: grid names the keyed panel "<MixClean c={mix} />", '<div className="mt-10"><ExchangeView grid={grid} /></div>', "<AskView grid={grid} question={one(sp.q) ?? \"\"} tab={view} compact />",
+                       "<GridMixParts", "<GridCleanParts", "<MixTable />", '{view === "gravity" ? (', '<aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask"', '<details className="mt-10 border-t border-rule pt-3 text-sm" data-decisions="299">'):
+             self.assertIn(words, page)
+diff --git a/tests/test_session299.py b/tests/test_session299.py
+index 24390438a..9846d06e6 100644
+--- a/tests/test_session299.py
++++ b/tests/test_session299.py
+@@ -90,7 +90,7 @@ class TheAddress(unittest.TestCase):
+ class ThePage(unittest.TestCase):
+     def test_the_picker_once_the_tabs_the_panel_and_the_decisions(self):
+         page = src("site", "app", "grid", "page.tsx")
+-        self.assertEqual(page.count("<ToolPicker "), 1)
++        self.assertEqual(page.count("<ViewTabs "), 1)   # chain 820: the grids as ViewTabs
+         self.assertEqual(page.count("<ToolTabs "), 1)
+         self.assertIn('items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))}', page)
+         for tab in ("network", "mix", "clean", "gravity"):
+diff --git a/tests/test_session502.py b/tests/test_session502.py
+index d7f7d668c..0d57a5682 100644
+--- a/tests/test_session502.py
++++ b/tests/test_session502.py
+@@ -131,7 +131,10 @@ class TheLists(unittest.TestCase):
+ class TheWiring(unittest.TestCase):
+     def test_the_lines_sit_under_the_titles(self):
+         self.assertIn("{under}", src("site", "components", "tool", "ToolPage.tsx"))
+-        self.assertIn("under={<TableLicenses tables={GRID_VIEW_TABLES[view]} />}", src("site", "app", "grid", "page.tsx"))
++        # chain 820 (look parts): the Grid's line moved from under the title into a Fold at the foot of the page
++        grid_page = src("site", "app", "grid", "page.tsx")
++        self.assertIn("<TableLicenses tables={GRID_VIEW_TABLES[view]} />", grid_page)
++        self.assertLess(grid_page.index("<Decisions />"), grid_page.index("<TableLicenses tables={GRID_VIEW_TABLES[view]} />"))
+         board = src("site", "components", "board", "BoardView.tsx")
+         self.assertLess(board.index('<h1 className="font-serif text-3xl text-accent">Price board</h1>'), board.index("data-board-licenses"))
+         view = src("site", "app", "explorer", "ercot-peak-premium", "view.tsx")
+diff --git a/tests/test_session8602.py b/tests/test_session8602.py
+index 55ca0f161..3afa9eb0d 100644
+--- a/tests/test_session8602.py
++++ b/tests/test_session8602.py
+@@ -152,7 +152,7 @@ class ThePage(unittest.TestCase):
+ 
+     def test_the_seven_grids_own_blocks_stand_as_they_were(self):
+         for words in (
+-            '<ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />',
++            '<ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view) }))} />',   # chain 820: the grids as ViewTabs, the held ones hidden from a reviewer
+             '<ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />',
+             '{view === "network" ? <NetworkView keep={keep} node={p.node} grid={grid} /> : null}',
+             '<div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>',
+@@ -172,7 +172,7 @@ class ThePage(unittest.TestCase):
+             self.assertNotIn("regions", src(*rel).replace("@/lib/regions", "").replace("lib/regions.ts", ""), rel)
+ 
+     def test_the_pickers_row_until_the_index_is_on_the_site(self):
+-        self.assertIn("<RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />", self.page)
++        self.assertIn("<RegionSelect index={index} on={null} view={view} />", self.page)   # chain 820: the regions as one Select in a Fold
+         self.assertIn('data-region-picker="absent"', self.views)
+         self.assertIn('words="not built yet"', self.views)
+         self.assertIn("site/data/regions/index.json", self.views)
