@@ -51,3 +51,10 @@ marks the row with the commit.
 | D13 | `/cost-of-power` | "50,277 GPUs at 1.28 kW" | 1.28 gives 50,080 | Print 1.275 | to mend |
 | D14 | `/cost-of-power`, hub row | "32.79 / USD 28.65 million" | One day short; 32.7796, 28.71 | Rebuild hub files | to mend |
 | D15 | `/cost-of-power` | "One month in ten of the 36" | 4 of 36 | "4 of the 36 months" | to mend |
+| P1 | `/privacy` | "Two cookies exist, erw_internal and erw_view ... not used to count or follow anyone" | `erw_reviewer` (`proxy.ts` 73, until 20 Dec) counts visits and caps, unnamed | Add chain 800's draft line with the cookie, its end and use: for Samuel's yes before the switch | for Samuel |
+| P2 | `/privacy` | "nobody can be followed from day to day" | Visits stored per reviewer label, daily totals kept 730 days | Say so, with the two years: for Samuel's yes | for Samuel |
+| P4 | `/privacy` | "This page says exactly what is recorded" | Omits Thesis runs and the Research form's email | Draft both lines for Samuel | for Samuel |
+| P6 | in-review page | "What a battery earns", "Home battery game" as headings | Closed battery tools named to a reviewer | One generic heading | to mend |
+| P7 | in-review page | heading echoes any path, a token too | Made-up text as a heading on the domain | As P6 | to mend |
+| P9 | `/privacy`, Other parties | the list | Resend, GitHub, Anthropic for Thesis missing | Draft for Samuel | for Samuel |
+| P10 | `/start` | (missing) | End date and Ask cap told nowhere | One line with the end date and caps | to mend |
