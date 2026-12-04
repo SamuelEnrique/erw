@@ -1,0 +1,154 @@
+diff --git a/site/app/about/page.tsx b/site/app/about/page.tsx
+index 3824c21..7f3ab64 100644
+--- a/site/app/about/page.tsx
++++ b/site/app/about/page.tsx
+@@ -37,7 +37,8 @@ export default async function About() {
+   const n = (x: number) => x.toLocaleString("en-US");
+   return (
+     <Brand>
+-      <article className="border border-rule bg-white px-3 py-6 text-ink sm:px-6" data-about="1">
++      {/* chain 820 (look parts): the bordered frame goes, so the page is not boxes within a box; data-about stays */}
++      <article className="py-6 text-ink" data-about="1">
+         <header className="border-b border-rule pb-5">
+           <h1 className="font-serif text-3xl text-accent">About the ERW</h1>
+           <p className="mt-3 max-w-[68ch] font-serif text-2xl leading-snug" data-about-line="1">
+@@ -53,20 +54,15 @@ export default async function About() {
+             tables for every tool, is what each tool draws on.
+           </p>
+ 
++          {/* chain 820 (look parts): the four boxed counts as one sentence, from the same expressions; not a
++              HeadlineFigure, since /about and /start do not yet read one shared count */}
+           {c ? (
+-            <dl className="mt-5 grid grid-cols-2 gap-px border border-rule bg-rule sm:grid-cols-4" data-about-counts="1">
+-              {[
+-                { k: "Public tables", v: n(c.tables) },
+-                { k: "Rows", v: n(c.rows) },
+-                { k: "Publishers", v: n(c.publishers) },
+-                { k: "Source reports", v: n(c.reports) },
+-              ].map((x) => (
+-                <div key={x.k} className="bg-white px-3 py-3">
+-                  <dt className="text-xs font-semibold uppercase tracking-wide">{x.k}</dt>
+-                  <dd className="mt-1 font-serif text-3xl tabular-nums text-ink">{x.v}</dd>
+-                </div>
+-              ))}
+-            </dl>
++            <p className="mt-5 max-w-[68ch] leading-relaxed" data-about-counts="1">
++              The live catalogue holds <span className="font-semibold tabular-nums">{n(c.tables)}</span> public tables
++              and <span className="font-semibold tabular-nums">{n(c.rows)}</span> rows, from{" "}
++              <span className="font-semibold tabular-nums">{n(c.publishers)}</span> publishers and{" "}
++              <span className="font-semibold tabular-nums">{n(c.reports)}</span> source reports.
++            </p>
+           ) : <NoData what="the live catalogue" reason={cat.ok ? "" : cat.reason} />}
+           {c ? (
+             <p className="mt-2 text-xs">
+@@ -90,11 +86,11 @@ export default async function About() {
+ 
+         <section className="mt-10" aria-labelledby="gets-in">
+           <h2 id="gets-in" className="font-serif text-2xl">How data gets in</h2>
+-          <ol className="mt-4 grid gap-3 sm:grid-cols-5" data-about-steps={STEPS.length}>
++          {/* chain 820 (look parts): one numbered list in ink, in place of five columns each under a cardinal rule */}
++          <ol className="mt-3 max-w-[68ch] list-decimal pl-6 leading-relaxed" data-about-steps={STEPS.length}>
+             {STEPS.map((s) => (
+-              <li key={s.n} className="border-t-2 border-accent pt-2">
+-                <p className="text-xs font-semibold uppercase tracking-wide text-accent">{s.n}. {s.title}</p>
+-                <p className="mt-1 text-sm leading-snug">{s.line}</p>
++              <li key={s.n} className="py-0.5">
++                <span className="font-semibold">{s.title}.</span> {s.line}
+               </li>
+             ))}
+           </ol>
+diff --git a/site/components/about/BeforeAfter.tsx b/site/components/about/BeforeAfter.tsx
+index 0250adb..e6fcadf 100644
+--- a/site/components/about/BeforeAfter.tsx
++++ b/site/components/about/BeforeAfter.tsx
+@@ -4,6 +4,7 @@
+ // from the connectors' raw files and checks against the table.
+ import sample from "@/data/about_sample.json";
+ import { Tip } from "@/components/tool/ToolPage";
++import { CostTable, type CostColumn, type CostRow } from "@/components/look";
+ 
+ type Grid = { grid: string; report: string; file: string; retrieved_at: string; url: string; header: string[]; rows: string[][];
+   erw: { entity: string; variable: string; ts_utc: string; value: string; unit: string; freq: string } };
+@@ -13,6 +14,8 @@ const KEEP: Record<string, string[]> = {
+   CAISO: ["INTERVALSTARTTIME_GMT", "NODE", "MARKET_RUN_ID", "LMP_TYPE", "VALUE"],
+   SPP: ["Interval", "GMT Interval", "Settlement Location Name", "LMP"],
+ };
++// chain 820 (look parts): the price column of each publisher's file, right-aligned in mono as CostTable sets a figure
++const PRICE = new Set(["SettlementPointPrice", "VALUE", "LMP"]);
+ const WHY: Record<string, string> = {
+   ERCOT: "Central time, an hour ending and a quarter numbered 1 to 4, one file every 15 minutes.",
+   CAISO: "Greenwich time, five-minute intervals, the price split into parts, one row a part.",
+@@ -25,42 +28,33 @@ export function BeforeAfter() {
+     <div className="grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" data-before-after={grids.length}>
+       <div className="min-w-0">
+         <h3 className="mb-2 text-sm font-semibold">Before: as three grids publish it</h3>
+-        <div className="grid gap-3">
++        {/* chain 820 (look parts): each grid's rows in a CostTable, its name a plain line above it, no box round either */}
++        <div className="grid gap-5">
+           {grids.map((g) => {
+             const idx = (KEEP[g.grid] ?? g.header).map((h) => g.header.indexOf(h)).filter((i) => i >= 0);
++            const columns: CostColumn[] = idx.map((i) => ({ key: String(i), label: g.header[i], numeric: PRICE.has(g.header[i]) }));
++            const rows: CostRow[] = g.rows.map((r, k) => ({ key: String(k), cells: Object.fromEntries(idx.map((i) => [String(i), r[i]])) }));
+             return (
+-              <figure key={g.grid} className="min-w-0 border border-rule bg-white" data-before={g.grid}>
+-                <figcaption className="border-b border-rule px-2 py-1 text-xs">
++              <div key={g.grid} className="min-w-0" data-before={g.grid}>
++                <p className="mb-1 text-sm">
+                   <span className="font-semibold">{g.grid}</span>, {g.report}
+                   <Tip label={`${g.grid}'s file`} id={`ba-${g.grid}`}>{WHY[g.grid]} File {g.file}, read {g.retrieved_at.slice(0, 10)}. Columns not shown here: {g.header.length - idx.length}.</Tip>
+-                </figcaption>
+-                <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={`${g.grid}'s rows as published`}>
+-                  <table className="w-full font-mono text-[11px] leading-tight">
+-                    <thead><tr>{idx.map((i) => <th key={i} scope="col" className="whitespace-nowrap px-2 py-1 text-left font-normal text-muted">{g.header[i]}</th>)}</tr></thead>
+-                    <tbody>{g.rows.map((r, k) => <tr key={k} className="border-t border-rule">{idx.map((i) => <td key={i} className="whitespace-nowrap px-2 py-1">{r[i]}</td>)}</tr>)}</tbody>
+-                  </table>
+-                </div>
+-              </figure>
++                </p>
++                <CostTable columns={columns} rows={rows} caption={`${g.grid}'s rows as published`} />
++              </div>
+             );
+           })}
+         </div>
+       </div>
+       <div className="min-w-0">
++        {/* chain 820 (look parts): the cardinal edge goes; the table is told from the three by its place and its title */}
+         <h3 className="mb-2 text-sm font-semibold">After: one table, one shape</h3>
+-        <div className="overflow-x-auto border border-accent bg-white" tabIndex={0} role="region" aria-label="The same prices in the ERW's table" data-after="iso_rtm_hub_prices">
+-          <table className="w-full font-mono text-[11px] leading-tight">
+-            <thead><tr>{["entity", "ts_utc", "value", "unit"].map((h) => <th key={h} scope="col" className="px-2 py-1 text-left font-normal text-muted">{h}</th>)}</tr></thead>
+-            <tbody>
+-              {grids.map((g) => (
+-                <tr key={g.grid} className="border-t border-rule">
+-                  <td className="whitespace-nowrap px-2 py-1">{g.erw.entity}</td>
+-                  <td className="whitespace-nowrap px-2 py-1">{g.erw.ts_utc}</td>
+-                  <td className="whitespace-nowrap px-2 py-1 text-right">{g.erw.value}</td>
+-                  <td className="whitespace-nowrap px-2 py-1">{g.erw.unit}</td>
+-                </tr>
+-              ))}
+-            </tbody>
+-          </table>
++        <div data-after="iso_rtm_hub_prices">
++          <CostTable
++            caption="The same prices in the ERW's table"
++            columns={[{ key: "entity", label: "entity" }, { key: "ts_utc", label: "ts_utc" }, { key: "value", label: "value", numeric: true }, { key: "unit", label: "unit" }]}
++            rows={grids.map((g) => ({ key: g.grid, cells: { entity: g.erw.entity, ts_utc: g.erw.ts_utc, value: g.erw.value, unit: g.erw.unit } }))}
++          />
+         </div>
+         <p className="mt-2 max-w-[68ch] text-sm">
+           Every grid in UTC at the start of each quarter hour, in USD per MWh. Where a grid prices every five minutes, the
+diff --git a/site/components/about/LineageMap.tsx b/site/components/about/LineageMap.tsx
+index f37f4bf..b59e399 100644
+--- a/site/components/about/LineageMap.tsx
++++ b/site/components/about/LineageMap.tsx
+@@ -42,8 +42,9 @@ export function LineageMap({ data }: { data: Lineage }) {
+               const on = lit.has(x.name);
+               return (
+                 <li key={x.name}>
++                  {/* chain 820 (look parts): the table names unboxed; the one chosen on fog and underlined, not edged */}
+                   <button type="button" aria-pressed={on} onClick={() => setTable(x.name === table ? null : x.name)} data-lineage-table={x.name}
+-                    className={`border px-1.5 py-1 font-mono text-xs ${on ? "border-accent bg-paper text-accent" : "border-rule bg-white text-ink hover:border-accent"}`}>
++                    className={`px-1.5 py-1 font-mono text-xs text-ink underline-offset-2 ${on ? "bg-paper underline" : "hover:underline"}`}>
+                     {x.name}
+                   </button>
+                 </li>
