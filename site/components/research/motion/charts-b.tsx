@@ -143,7 +143,9 @@ export function Grid100Chart({ c, t, w, h }: P<Grid100>) {
         const lit = i < now, was = i < first;
         return <rect key={i} x={gx + col * cell + 1.5} y={gy + row * cell + 1.5} width={cell - 3} height={cell - 3} className={lit ? "mo-f-card" : "mo-f-rule"} fillOpacity={lit && !was ? 1 : lit ? 0.55 : 1} />;
       })}
-      <text x={tx} y={ty} fontSize={z.big * 1.6} className="mo-n mo-f-card">{fmt(c.steps[at].value, c.fmt)}</text>
+      {/* the one figure the grid is drawn for: the site sets chart text to 12 px (app/tokens.css, .brand-a svg[role="img"]
+          text), which made it read as a label; an inline 20 px, on the brand's scale, wins over that rule for this one */}
+      <text x={tx} y={ty} fontSize={z.big * 1.6} style={{ fontSize: 20 }} className="mo-n mo-f-card">{fmt(c.steps[at].value, c.fmt)}</text>
       <text x={tx} y={ty + z.label * 1.9} fontSize={z.num} className="mo-t mo-f-ink">{`${c.steps[at].label}, ${c.of}`}</text>
       <text x={tx} y={ty + z.label * 1.9 + z.num * 1.6} fontSize={z.label} className="mo-t mo-f-cap">{`${c.steps[0].label}: `}<tspan className="mo-n">{fmt(c.steps[0].value, c.fmt)}</tspan>{" (the lighter squares)"}</text>
     </g>

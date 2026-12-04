@@ -54,6 +54,13 @@ class ThePage(unittest.TestCase):
             self.assertNotIn("uppercase tracking-wide", s, name)
             self.assertNotIn('<strong className="text-lg"', s, name)
 
+    def test_the_grids_one_figure_is_not_drawn_as_a_label(self):
+        """Session 12602 (part D): the site sets chart text to 12 px (app/tokens.css), which beats an SVG fontSize; the
+        grid of 100 squares is drawn for one figure, so that figure takes an inline 20 px, a size on the brand's scale."""
+        s = src("site", "components", "research", "motion", "charts-b.tsx")
+        self.assertIn("style={{ fontSize: 20 }} className=\"mo-n mo-f-card\">{fmt(c.steps[at].value, c.fmt)}", s)
+        self.assertIn('.brand-a svg[role="img"] text', src("site", "app", "tokens.css"))
+
     def test_no_link_leads_to_the_days_before_it_when_there_are_none(self):
         """Session 12602: with no finding approved a reviewer's page has no "days before it" section, so its link in the
         page index is drawn only when an approved finding of an earlier day exists."""
