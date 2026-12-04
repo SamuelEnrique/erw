@@ -93,7 +93,7 @@ export default async function About() {
           <ol className="mt-4 grid gap-3 sm:grid-cols-5" data-about-steps={STEPS.length}>
             {STEPS.map((s) => (
               <li key={s.n} className="border-t-2 border-accent pt-2">
-                <p className="text-xs font-semibold uppercase tracking-wide text-accent">{s.n}. {s.title}</p>
+                <p className="text-xs font-semibold text-ink">{s.n}. {s.title}</p>
                 <p className="mt-1 text-sm leading-snug">{s.line}</p>
               </li>
             ))}

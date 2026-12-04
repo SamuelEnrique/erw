@@ -150,6 +150,20 @@ class AskPage(unittest.TestCase):
         for words in ("data-ask-sources={citations.length}", "data-ask-read-day=", "<td className=\"py-1.5 pr-3\">{c.source_report || \"Not stated\"}</td>"):
             self.assertIn(words, form)
 
+    def test_window_twos_pages_keep_the_brand(self):
+        """Session 12409, from chain 810's brand read (rows W1 to W6): nothing under 12 px on About, its figures
+        right-aligned, its step labels ink and sentence case; the Thesis showcase titles at a size of the scale; Data's
+        "model-extracted" marked by weight, not cardinal."""
+        ba = src("site", "components", "about", "BeforeAfter.tsx")
+        self.assertNotIn("text-[11px]", ba)
+        self.assertIn('? " text-right" : ""', ba)
+        about = src("site", "app", "about", "page.tsx")
+        self.assertIn('<p className="text-xs font-semibold text-ink">{s.n}. {s.title}</p>', about)
+        self.assertNotIn("uppercase tracking-wide text-accent", about)
+        self.assertIn("font-serif text-xl leading-snug text-ink\">{c.niche}", src("site", "app", "thesis", "page.tsx"))
+        data = src("site", "app", "data", "page.tsx")
+        self.assertNotIn('<strong className="font-normal text-accent">', data)
+
     def test_the_rows_a_figure_is_computed_from_are_read_live(self):
         """Part D (session 12408): Next's data cache serves a stale copy first; on 4 December an answer read 6 days of a
         table that held 7. Every read of a table's rows is made with LIVE (no cache); only source names and header lines

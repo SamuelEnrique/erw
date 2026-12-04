@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T18:07:55Z",
+ "built": "2026-12-04T19:51:34Z",
  "tests": {
   "datacenter_construction": {
    "years": 12,
@@ -37,7 +37,7 @@
    "years": 25,
    "changes": 24,
    "up": 5,
-   "p": 0.00361,
+   "p": 0.00353,
    "how": "200,000 draws",
    "floor": null
   },
@@ -212,7 +212,7 @@
    "draft": "gas-share-st-fla-ng",
    "year": 2025,
    "draft_gave": 72.952655,
-   "today": 72.930606,
+   "today": 72.952655,
    "moved": false
   },
   {
@@ -226,8 +226,8 @@
    "draft": "commercial-sales-com-sales-us",
    "year": 2025,
    "draft_gave": 1503.309991,
-   "today": 1493.486094,
-   "moved": true
+   "today": 1503.309991,
+   "moved": false
   },
   {
    "draft": "wc-consumption-wc-ind",
@@ -3800,8 +3800,8 @@
   {
    "finding": "us_generation_mix",
    "figure": "Coal 2025",
-   "a": 16.641843,
-   "b": 16.641843,
+   "a": 16.608446,
+   "b": 16.608446,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -4000,8 +4000,8 @@
   {
    "finding": "us_generation_mix",
    "figure": "Natural gas 2025",
-   "a": 40.802294,
-   "b": 40.802294,
+   "a": 40.926371,
+   "b": 40.926371,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -4200,8 +4200,8 @@
   {
    "finding": "us_generation_mix",
    "figure": "Nuclear 2025",
-   "a": 17.717134,
-   "b": 17.717134,
+   "a": 17.746878,
+   "b": 17.746878,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -4400,8 +4400,8 @@
   {
    "finding": "us_generation_mix",
    "figure": "Hydro 2025",
-   "a": 5.576772,
-   "b": 5.576772,
+   "a": 5.45313,
+   "b": 5.45313,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -4600,8 +4600,8 @@
   {
    "finding": "us_generation_mix",
    "figure": "Wind 2025",
-   "a": 10.484038,
-   "b": 10.484038,
+   "a": 10.431043,
+   "b": 10.431043,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -4800,8 +4800,8 @@
   {
    "finding": "us_generation_mix",
    "figure": "Solar 2025",
-   "a": 6.675049,
-   "b": 6.675049,
+   "a": 6.786462,
+   "b": 6.786462,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5864,8 +5864,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Texas 2025",
-   "a": 48.76762,
-   "b": 48.76762,
+   "a": 48.29522,
+   "b": 48.29522,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5880,8 +5880,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Florida 2025",
-   "a": 72.930606,
-   "b": 72.930606,
+   "a": 72.952655,
+   "b": 72.952655,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5896,8 +5896,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Pennsylvania 2025",
-   "a": 58.270485,
-   "b": 58.270485,
+   "a": 58.246683,
+   "b": 58.246683,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5912,8 +5912,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "California 2025",
-   "a": 35.614978,
-   "b": 35.614978,
+   "a": 36.218983,
+   "b": 36.218983,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5928,24 +5928,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Illinois 2025",
-   "a": 16.838343,
-   "b": 16.838343,
-   "how_a": "this file: the year's rows summed",
-   "how_b": "this file: a pivot by fuel"
-  },
-  {
-   "finding": "gas_share_by_state",
-   "figure": "Ohio 2001",
-   "a": 0.6498,
-   "b": 0.6498,
-   "how_a": "this file: the year's rows summed",
-   "how_b": "this file: a pivot by fuel"
-  },
-  {
-   "finding": "gas_share_by_state",
-   "figure": "Ohio 2025",
-   "a": 54.703725,
-   "b": 54.703725,
+   "a": 16.02301,
+   "b": 16.02301,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5960,8 +5944,24 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Georgia 2025",
-   "a": 38.810087,
-   "b": 38.810087,
+   "a": 38.619414,
+   "b": 38.619414,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Ohio 2001",
+   "a": 0.6498,
+   "b": 0.6498,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by fuel"
+  },
+  {
+   "finding": "gas_share_by_state",
+   "figure": "Ohio 2025",
+   "a": 54.210729,
+   "b": 54.210729,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5976,8 +5976,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Alabama 2025",
-   "a": 45.634718,
-   "b": 45.634718,
+   "a": 45.872407,
+   "b": 45.872407,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -5992,8 +5992,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "North Carolina 2025",
-   "a": 40.031258,
-   "b": 40.031258,
+   "a": 40.630143,
+   "b": 40.630143,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -6008,8 +6008,8 @@
   {
    "finding": "gas_share_by_state",
    "figure": "New York 2025",
-   "a": 47.197236,
-   "b": 47.197236,
+   "a": 48.201644,
+   "b": 48.201644,
    "how_a": "this file: the year's rows summed",
    "how_b": "this file: a pivot by fuel"
   },
@@ -6024,24 +6024,24 @@
   {
    "finding": "gas_share_by_state",
    "figure": "Florida 2025",
-   "a": 72.930606,
-   "b": 72.93,
+   "a": 72.952655,
+   "b": 72.95,
    "how_a": "the draft's reproduce script (Florida)",
    "how_b": "this file"
   },
   {
    "finding": "commercial_sales_by_state",
    "figure": "United States 2025",
-   "a": 1493.486094,
-   "b": 1493.486094,
+   "a": 1503.309991,
+   "b": 1503.309991,
    "how_a": "the draft's reproduce script (the United States)",
    "how_b": "this file: the US rows summed"
   },
   {
    "finding": "commercial_sales_by_state",
    "figure": "the states summed 2025",
-   "a": 1493.486094,
-   "b": 1493.486094,
+   "a": 1503.309991,
+   "b": 1503.309991,
    "how_a": "this file: every state and the District of Columbia summed",
    "how_b": "this file: the US rows summed"
   },

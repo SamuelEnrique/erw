@@ -122,7 +122,7 @@ function Cards({ selected }: { selected: string | null }) {
             <li key={c.run_id}>
               <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
                 className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
-                <span className="block font-serif text-lg leading-snug text-ink">{c.niche}</span>
+                <span className="block font-serif text-xl leading-snug text-ink">{c.niche}</span>
                 <span className="mt-2 block text-xs">{c.drawn} of 5 trends drawn from a real series, {c.sources} sources cited</span>
                 <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
               </Link>

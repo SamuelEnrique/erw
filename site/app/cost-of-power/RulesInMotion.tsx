@@ -41,7 +41,7 @@ function rowCells(r: RuleRow, group: string): { key: string; cells: ReactNode[] 
       </span>,
       <span key="r" className="block" data-rule-read={r.id}>
         {read.line
-          ? <>{read.line} <span className="ml-1 inline-block cursor-help whitespace-nowrap border border-rule px-1 text-[10px] uppercase tracking-wide text-muted" title={read.why} data-rule-mark="model">model&apos;s read</span></>
+          ? <>{read.line} <span className="ml-1 inline-block cursor-help whitespace-nowrap border border-rule px-1 text-xs text-muted" title={read.why} data-rule-mark="model">model&apos;s read</span></>
           : <Missing words={NO_READ} why={read.why} />}
       </span>,
     ],
