@@ -51,7 +51,9 @@ CAVEAT = ("Many claims were tested in this round; a claim's q-value is the false
 def tracked_cards():
     """The default cards and their committed variants: the JSON files of site/data/findings git holds, the catalogue out."""
     r = subprocess.run(["git", "ls-files", "site/data/findings/*.json"], cwd=ROOT, capture_output=True, text=True)
-    names = [os.path.basename(p) for p in r.stdout.split()] if r.returncode == 0 else sorted(os.listdir(CARD_DIR))
+    # chain 805: the folder's own files only (git's * crosses "/": site/data/findings/daily/findings.json is no card)
+    names = ([os.path.basename(p) for p in r.stdout.split() if os.path.dirname(p) == "site/data/findings"] if r.returncode == 0
+             else sorted(os.listdir(CARD_DIR)))
     return [n[:-5] for n in names if n.endswith(".json") and n != "catalogue.json"]
 
 

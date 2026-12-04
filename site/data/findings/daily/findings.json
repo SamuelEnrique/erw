@@ -62,7 +62,7 @@
    ]
   },
   "source": "Source: U.S. Census Bureau, Value of Construction Put in Place (C30), private construction, data center. ERW table census_c30_construction_monthly. Yearly sums of the monthly values, in nominal dollars, not seasonally adjusted; the latest months are preliminary.",
-  "sentence": "Private datacenter construction put in place in the United States was USD 49.7 billion in 2025, against USD 1.8 billion in 2014.",
+  "sentence": "Private datacenter construction put in place in the United States was USD 49.7 billion in 2025, against USD 1.8 billion in 2014, in nominal dollars.",
   "table": [
    "census_c30_construction_monthly"
   ],
@@ -567,7 +567,7 @@
   "date": "2026-12-07",
   "approved": false,
   "topic": "power prices",
-  "title": "Midday power price in four ERCOT load zones, 2015-2025",
+  "title": "Midday real-time price as a percent of the all-hours mean",
   "chart": {
    "type": "multiples",
    "fmt": {
@@ -758,7 +758,7 @@
   "date": "2026-12-08",
   "approved": false,
   "topic": "nuclear",
-  "title": "U.S. nuclear reactor output by week of the year, 2020-2025",
+  "title": "U.S. reactor power level by week of the year, 2020-2025",
   "chart": {
    "type": "heat",
    "fmt": {
@@ -1206,8 +1206,8 @@
    "low": 76.0,
    "high": 100.0
   },
-  "source": "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports. ERW table nrc_reactor_status. The mean power level of every U.S. power reactor reported that day, as a percent of full power, averaged over each week of the year; a darker cell is nearer full power.",
-  "sentence": "Across 2020 to 2025 the U.S. reactor fleet ran at 97.4 percent of full power on average in its fullest week of the year (the week of 2 Jul) and at 78.7 percent in its lowest (the week of 22 Oct).",
+  "source": "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports. ERW table nrc_reactor_status. The mean power level of every U.S. power reactor reported that day, as a percent of full power, averaged over each week of the year, unweighted, reactors at 0 percent included; a darker cell is nearer full power.",
+  "sentence": "Across 2020 to 2025 the average reported U.S. reactor ran at 97.4 percent of full power in the fullest week of the year (the week of 2 Jul) and at 78.7 percent in the lowest (the week of 22 Oct), reactors reported at 0 percent included.",
   "table": [
    "nrc_reactor_status"
   ],
@@ -2435,7 +2435,7 @@
   "date": "2026-12-11",
   "approved": false,
   "topic": "emissions",
-  "title": "CO2 emitted per MWh of U.S. electricity, 2001-2022",
+  "title": "Power-sector CO2 per MWh of all U.S. generation, 2001-2022",
   "chart": {
    "type": "line",
    "fmt": {
@@ -2534,8 +2534,8 @@
    ],
    "zero": true
   },
-  "source": "Source: U.S. Energy Information Administration (EIA), state carbon dioxide emissions (electric power sector) and Electric Power Monthly (net generation). ERW tables eia_co2_state_annual and eia_state_generation_monthly. Kilograms of CO2 per MWh of net generation; the emissions series ends in 2022.",
-  "sentence": "The U.S. electric power sector emitted 362 kg of CO2 per MWh generated in 2022, against 604 kg in 2001.",
+  "source": "Source: U.S. Energy Information Administration (EIA), state carbon dioxide emissions (electric power sector) and Electric Power Monthly (net generation, all sectors). ERW tables eia_co2_state_annual and eia_state_generation_monthly. Kilograms of power-sector CO2 per MWh of all sectors' generation; CO2 data end in 2022.",
+  "sentence": "The U.S. electric power sector emitted 362 kg of CO2 per MWh of all U.S. net generation in 2022, against 604 kg in 2001.",
   "table": [
    "eia_co2_state_annual",
    "eia_state_generation_monthly"
@@ -2871,7 +2871,7 @@
    "mark": "2025"
   },
   "source": "Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition). ERW tables interconnection_queue_summary and lbnl_interconnection_queue. The median time from a plant's interconnection request to its commercial operation, by the year operation began; at least 100 dated plants a year.",
-  "sentence": "Power plants that began operating in 2025 had waited a median of 5.4 years since their interconnection request, against 3.9 years for those of 2014.",
+  "sentence": "Power plants that began operating in 2025 had waited a median of 5.4 years since their interconnection request, against 3.9 years for those of 2014, a high year: the median was lower in every year from 2015 to 2020.",
   "table": [
    "interconnection_queue_summary",
    "lbnl_interconnection_queue"

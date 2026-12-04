@@ -26,6 +26,7 @@
 // ("also written", `also`).
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { erwSourceLine, oneAmount, sameAs } from "@/lib/thesis/cells";
 import { ProviderBlock, ProviderCell, ProviderFound } from "@/components/thesis/ProviderBlock";
 import { FunnelChart, TrendChart } from "@/components/thesis/ThesisCharts";
 import { heldOf, hoverOf, type FactId, type Held } from "@/lib/thesis/providers";
@@ -40,10 +41,10 @@ type Ctx = {
 /** The fact of the providers that answers a cell of the report: the same four cells PitchBook has answered since session 135. */
 const CELL_FACT: Record<string, FactId> = { founders: "founders", raised: "total_raised", location: "hq", stage: "last_round" };
 
-const MISSING = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted";
+const MISSING = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-xs italic text-muted";
 const TH = "py-1 pr-3 text-left align-bottom font-normal";
 const TD = "py-1.5 pr-3 align-top";
-const HEAD = "border-b border-rule text-[10px] uppercase tracking-wide text-muted";
+const HEAD = "border-b border-rule text-xs text-muted";
 
 function Gap({ words, why, kind }: { words: string; why: string; kind: string }) {
   return <span className={MISSING} title={why} data-missing={kind}>{words}</span>;
@@ -52,19 +53,19 @@ function Gap({ words, why, kind }: { words: string; why: string; kind: string })
 function VendorMark({ v }: { v: { mark?: unknown; note?: unknown } | null | undefined }) {
   const mark = str(v?.mark);
   if (!mark) return null;
-  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-[10px] not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-vendor-page="1">{mark}</span></>;
+  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-xs not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-vendor-page="1">{mark}</span></>;
 }
 /** Session 160: the short mark after a "Why it is here" sentence read from a page's kept text: the day it was retrieved. */
 function KeptMark({ v }: { v: { mark?: unknown; note?: unknown } | null | undefined }) {
   const mark = str(v?.mark);
   if (!mark) return null;
-  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-[10px] not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-kept-text="1">{mark}</span></>;
+  return <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-muted px-1 align-baseline text-xs not-italic text-muted" title={str(v?.note) || "The report gives no reason."} data-kept-text="1">{mark}</span></>;
 }
 /** The visible tag every PitchBook figure carries; its hover says where the figure came from. */
 function PbTag({ ctx }: { ctx: Ctx }) {
   // the hover keeps the note it has carried since session 135 and adds the terms line and the answer's stamp
   const stamp = ctx.held.find((h) => h.provider === "pitchbook");
-  return <>{" "}<span className="whitespace-nowrap rounded-sm border border-accent px-1 align-baseline text-[10px] font-semibold not-italic text-accent" title={stamp ? hoverOf(stamp) : str(ctx.pb?.received_note) || "PitchBook"} data-pb-tag="1">PitchBook</span></>;
+  return <>{" "}<span className="whitespace-nowrap rounded-sm border border-accent px-1 align-baseline text-xs font-semibold not-italic text-accent" title={stamp ? hoverOf(stamp) : str(ctx.pb?.received_note) || "PitchBook"} data-pb-tag="1">PitchBook</span></>;
 }
 
 /** The sources of a fact, a row or a cell: small raised ids, each opening its source. */
@@ -72,7 +73,7 @@ function Src({ ids, ctx }: { ids: string[] | null | undefined; ctx: Ctx }) {
   const list = arr(ids).map(str).filter(Boolean);
   if (!list.length) return null;
   return (
-    <sup className="ml-0.5 whitespace-nowrap text-[10px] font-normal not-italic" data-sources={list.join(",")}>
+    <sup className="ml-0.5 whitespace-nowrap text-xs font-normal not-italic" data-sources={list.join(",")}>
       {list.map((id, i) => {
         const s = ctx.sources.get(id);
         const url = s && s.kind !== "erw" ? safeUrl(s.url) : null;
@@ -142,7 +143,7 @@ function TrendChips({ ns, ctx }: { ns: number[] | null | undefined; ctx: Ctx }) 
   return (
     <span className="inline-flex flex-wrap gap-1 align-baseline" data-trend-chips="1">
       {list.map((n) => (
-        <Link key={n} href={hrefOf(ctx.choice, { tab: "trends" }, `trend-${n}`)} className="border border-rule bg-white px-1 text-[10px] text-ink no-underline hover:border-accent" title={`Trend ${n}: open it in the Trends tab`}>Trend {n}</Link>
+        <Link key={n} href={hrefOf(ctx.choice, { tab: "trends" }, `trend-${n}`)} className="border border-rule bg-white px-1 text-xs text-ink no-underline hover:border-accent" title={`Trend ${n}: open it in the Trends tab`}>Trend {n}</Link>
       ))}
     </span>
   );
@@ -150,7 +151,7 @@ function TrendChips({ ns, ctx }: { ns: number[] | null | undefined; ctx: Ctx }) 
 function Chips({ words }: { words: string[] | null | undefined }) {
   const list = arr(words).map(str).filter(Boolean);
   if (!list.length) return null;
-  return <span className="inline-flex flex-wrap gap-1">{list.map((w, i) => <span key={`${w}|${i}`} className="border border-rule bg-panel px-1 text-[10px] text-muted">{w}</span>)}</span>;
+  return <span className="inline-flex flex-wrap gap-1">{list.map((w, i) => <span key={`${w}|${i}`} className="border border-rule bg-panel px-1 text-xs text-muted">{w}</span>)}</span>;
 }
 /** The confidence score: the number, and the one line that explains it, beside it. */
 function Confidence({ n, note }: { n: number | null | undefined; note: string }) {
@@ -175,7 +176,7 @@ const H2 = ({ children }: { children: ReactNode }) => <h3 className="mb-1 mt-5 b
 function Site({ url }: { url: unknown }) {
   const u = safeUrl(url);
   if (!u) return null;
-  return <a href={u} target="_blank" rel="noopener noreferrer" className="ml-1.5 text-[11px] font-normal text-accent underline decoration-rule underline-offset-2">{new URL(u).hostname.replace(/^www\./, "")}</a>;
+  return <a href={u} target="_blank" rel="noopener noreferrer" className="ml-1.5 text-xs font-normal text-accent underline decoration-rule underline-offset-2">{new URL(u).hostname.replace(/^www\./, "")}</a>;
 }
 
 function Scope({ r, ctx }: { r: Report; ctx: Ctx }) {
@@ -224,7 +225,7 @@ function MarketTrend({ t, n, ctx }: { t: Report["trends"][number]; n: number; ct
         <figure className="mb-2">
           <figcaption className="mb-1 text-xs text-muted">{chart.title}{chart.unit ? `, ${chart.unit}` : ""}</figcaption>
           <TrendChart data={chart} />
-          <p className="mt-1 text-[11px] text-muted" data-source-line="1">{link ? <a href={link} target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-accent">{str(s.source_line)}</a> : str(s.source_line)}
+          <p className="mt-1 text-xs text-muted" data-source-line="1">{link ? <a href={link} target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-accent">{erwSourceLine(str(s.source_line))}</a> : erwSourceLine(str(s.source_line))}
             {s.cut ? <>{" "}<Gap words="latest values" why={`The chart draws the latest ${num(s.points)} values the publisher gives.`} kind="cut" /></> : null}</p>
           {rows.length ? (
             <details className="mt-1 text-xs">
@@ -295,7 +296,7 @@ function Landscape({ r, ctx }: { r: Report; ctx: Ctx }) {
               <tr key={`${name}|${i}`} className="border-b border-rule/70" data-company={name}>
                 <th scope="row" className={`${TD} max-w-[18rem] pl-1 text-left font-normal`}>
                   <span className="font-semibold">{name}</span><Src ids={c?.sources} ctx={ctx} /><Site url={c?.website} />
-                  {arr(c?.also).length ? <span className="mt-0.5 block text-[11px] text-muted" data-also="1">also written: {arr(c?.also).map((n) => str(n)).filter(Boolean).join("; ")}</span> : null}
+                  {arr(c?.also).length ? <span className="mt-0.5 block text-xs text-muted" data-also="1">also written: {arr(c?.also).map((n) => str(n)).filter(Boolean).join("; ")}</span> : null}
                   {str(c?.description) ? <span className="mt-0.5 block text-xs text-muted">{str(c?.description)}</span> : null}
                   {arr(c?.sourcing).length ? <span className="mt-1 block"><Chips words={c?.sourcing} /></span> : null}
                 </th>
@@ -401,7 +402,7 @@ function Capital({ r, ctx }: { r: Report; ctx: Ctx }) {
               <td className={`${TD} whitespace-nowrap pl-1 tabular-nums`}><CellView cell={x?.date} ctx={ctx} /></td>
               <th scope="row" className={`${TD} text-left font-semibold`}>{str(x?.company)}<Src ids={x?.sources} ctx={ctx} /></th>
               <td className={TD}>{str(x?.kind)}</td>
-              <td className={`${TD} tabular-nums`}><CellView cell={x?.amount} ctx={ctx} /></td>
+              <td className={`${TD} tabular-nums`}><CellView cell={oneAmount(x?.amount)} ctx={ctx} /></td>
               <td className={`${TD} max-w-[26rem] text-xs`}><CellView cell={x?.investors} ctx={ctx} /></td>
             </tr>
           ))}
@@ -420,11 +421,11 @@ function Incumbents({ r, ctx }: { r: Report; ctx: Ctx }) {
       {ps.length ? (
         <Table min={820} head={<><th className={`${TH} pl-1`}>Company</th><th className={TH}>Kind</th><th className={TH}>Measure</th><th className={TH}>Value</th><th className={TH}>As of</th></>}>
           {ps.map((p, i) => (
-            <tr key={i} className="border-b border-rule/70">
-              <th scope="row" className={`${TD} pl-1 text-left font-semibold`}>{str(p?.name)}{str(p?.ticker) ? <span className="ml-1.5 font-mono text-[11px] font-normal text-muted">{str(p?.ticker)}</span> : null}<Src ids={p?.sources} ctx={ctx} /></th>
+            <tr key={i} className="border-b border-rule/70">{/* session 12410 (T14): a sentence given to several companies, once */}
+              <th scope="row" className={`${TD} pl-1 text-left font-semibold`}>{str(p?.name)}{str(p?.ticker) ? <span className="ml-1.5 font-mono text-xs font-normal text-muted">{str(p?.ticker)}</span> : null}<Src ids={p?.sources} ctx={ctx} /></th>
               <td className={TD}>{str(p?.kind)}</td>
               <td className={TD}>{str(p?.metric)}</td>
-              <td className={`${TD} tabular-nums`}><CellView cell={p?.value} ctx={ctx} /></td>
+              <td className={`${TD} tabular-nums`}><CellView cell={sameAs(p?.value, ps.slice(0, i).map((q) => q?.value))} ctx={ctx} /></td>
               <td className={`${TD} whitespace-nowrap text-xs text-muted`}>{whenWords(str(p?.as_of))}</td>
             </tr>
           ))}
@@ -454,11 +455,13 @@ function Policy({ r }: { r: Report }) {
   const actions = arr(r.policy?.actions);
   const fact = str(r.policy?.fact);
   if (!actions.length && !fact) return <Nothing />;
+  // session 12410 (hostile read T16): the Read column only when a row holds one
+  const read = actions.some((a) => str(a?.read).trim() !== "");
   return (
     <>
       {fact ? <p className="mb-3 max-w-4xl text-sm">{fact}</p> : null}
       {actions.length ? (
-        <Table min={900} head={<><th className={`${TH} pl-1`}>Date</th><th className={TH}>Agency</th><th className={TH}>Action</th><th className={TH}>Why</th><th className={TH}>Read</th></>}>
+        <Table min={900} head={<><th className={`${TH} pl-1`}>Date</th><th className={TH}>Agency</th><th className={TH}>Action</th><th className={TH}>Why</th>{read ? <th className={TH}>Read</th> : null}</>}>
           {actions.map((a, i) => { const url = safeUrl(a?.url);
             return (
               <tr key={i} className="border-b border-rule/70">
@@ -466,7 +469,7 @@ function Policy({ r }: { r: Report }) {
                 <td className={TD}>{str(a?.agency)}</td>
                 <th scope="row" className={`${TD} max-w-[22rem] text-left font-normal`}>{url ? <a href={url} target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-rule underline-offset-2" title="Open the action at its publisher">{str(a?.title)}</a> : str(a?.title)}</th>
                 <td className={`${TD} max-w-[20rem] text-xs`}>{str(a?.why)}</td>
-                <td className={`${TD} max-w-[20rem] text-xs`}>{str(a?.read)}</td>
+                {read ? <td className={`${TD} max-w-[20rem] text-xs`}>{str(a?.read)}</td> : null}
               </tr>
             ); })}
         </Table>
@@ -482,7 +485,7 @@ function Timing({ r, ctx }: { r: Report; ctx: Ctx }) {
   const ev = arr(t.evidence);
   return (
     <>
-      <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-accent">{str(t.stage)}</span></p>
+      <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold text-accent">{str(t.stage)}</span></p>
       <Fact t={t.text} ctx={ctx} />
       {ev.length ? <><H2>Evidence</H2><ul className="max-w-4xl list-disc pl-5 text-sm">{ev.map((e, i) => <li key={i}><Fact t={e} ctx={ctx} className="" /></li>)}</ul></> : null}
     </>

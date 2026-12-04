@@ -1,4 +1,4 @@
-* ERW finding negative_prices_west: NEGATIVE PRICES MARCH WEST. Reproduces the card's counts from erw_2026_negative_hours_hubs.csv.
+* ERW finding negative_prices_west: HOURS BELOW ZERO, HUB BY HUB. Reproduces the card's counts from erw_2026_negative_hours_hubs.csv.
 
 clear all
 

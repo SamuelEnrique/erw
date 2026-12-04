@@ -77,7 +77,8 @@ class EveryNumberOnTheCardIsReproduced(unittest.TestCase):
     def test_gas_sets_price(self):
         c, n = self.reproduce("gas_sets_price")
         self.assertEqual(c["kind"], "visual")
-        self.assertEqual([p["words"] for p in c["placeholders"]], ["MISO", "PJM", "ISO-NE", "NYISO"])   # session 11405: the held grids are placeholders too
+        # session 11405 made the held grids placeholders too; chain 805 (L10): NYISO and ISO-NE are no longer read or named
+        self.assertEqual([p["words"] for p in c["placeholders"]], ["MISO", "PJM"])
 
     def test_queue_divorce(self):
         c, n = self.reproduce("queue_divorce")
@@ -270,7 +271,8 @@ class TheRoundup(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             run_finding.main(["--tables"])
         pat = buf.getvalue().strip()
-        for t in ("ercot_all_hub_prices_history", "isone_zone_prices_history", "lbnl_interconnection_queue", "storage_buildout_monthly"):
+        # chain 805 (L10): no finding reads ISO-NE's held history now; gas_sets_price reads the hub history of CAISO and SPP
+        for t in ("ercot_all_hub_prices_history", "iso_hub_prices_history", "lbnl_interconnection_queue", "storage_buildout_monthly"):
             self.assertRegex(t, pat)
 
 

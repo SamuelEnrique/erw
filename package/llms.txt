@@ -628,9 +628,10 @@ explorer. `/ask` answers questions with the tools of warehouse/chat
 an answer must come from a tool result, and every answer cites its tables.
 Today's prices (session 58): the price tables the chat reads hold complete
 operating days, through yesterday at best (the daily run loads them). Today's
-real-time prices exist only in latest_prices, the 15-minute snapshot on /board
-and /prices, which the chat does not read. For today's price, say it is not in
-the tables the chat reads, give the newest day they hold, and point to /board.
+real-time prices exist only in latest_prices, a 15-minute snapshot the chat
+does not read. For today's price, say it is not in the tables the chat reads and
+give the newest day they hold; name no page of the site for it (a review link
+opens few pages; window 3's hostile read, A14, 4 December 2026).
 
 **Event windows** (session 36B, derived, public, method docs/methods/events.md):
   event_window_daily, daily figures around an event and the same calendar days

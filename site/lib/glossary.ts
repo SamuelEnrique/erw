@@ -10,7 +10,7 @@ export const GLOSSARY: Record<string, string> = {
   SPP: "Southwest Power Pool: the ISO for the central plains, from North Dakota to Oklahoma and the Texas Panhandle.",
   "ISO-NE": "ISO New England: the ISO for the six New England states.",
   PJM: "PJM Interconnection: the ISO for 13 mid-Atlantic and Midwest states and DC. The ERW has no licensed PJM price data.",
-  EIA: "U.S. Energy Information Administration: the federal statistics agency for energy; most ERW tables come from it.",
+  EIA: "U.S. Energy Information Administration: the federal statistics agency for energy; more ERW tables come from it than from any other publisher.",
   DAM: "Day-ahead market: the auction, held the day before, that sets an hourly price for each hour of the next day.",
   RTM: "Real-time market: the market that balances the grid as it runs, with a price every 5 or 15 minutes.",
   LMP: "Locational marginal price: the price of one more MWh of power at one place on the grid, in USD/MWh.",

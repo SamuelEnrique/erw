@@ -21,11 +21,11 @@
   "ercot_hub_prices_daily",
   "iso_zone_prices_history"
  ],
- "computed_at": "2026-11-28T18:39:14Z",
+ "computed_at": "2026-12-04T21:35:36Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): analysis impact_study: IMPACT OF AN EVENT ON A SERIES",
-  "Computed 2026-11-28T18:39:14Z by warehouse/analysis/findings/impact_study.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-12-04T21:35:36Z by warehouse/analysis/findings/impact_study.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
   "Rows: one per day from 3 windows before the date to the window's last day: t (days from the date); period (lead or before or after); after; in_window; series_value; control_value; diff (series minus control)",
   "Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: SPP South Hub day-ahead price (iso_zone_prices_history); date 2021-02-07; window 14 days"
  ],
@@ -294,7 +294,7 @@
    "unit": ""
   }
  ],
- "why": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). That difference is within 1.96 standard errors of zero: no difference beyond the error. This is the difference between two changes over these days and its error; it does not say what produced it.",
+ "why": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). The control moved too: its mean from the date, USD 1,027.08 per MWh, is above every daily value it held in the 42 days before (at most USD 30.98 per MWh), so whatever struck the series in these days may have struck the control as well, and the card draws no conclusion from the difference. The series is a real-time price and the control a day-ahead price: the two markets settle differently, so part of any difference may be the market's. This is the difference between two changes over these days and its error; it does not say what produced it.",
  "effect_table": {
   "columns": [
    "Term",
@@ -330,7 +330,7 @@
     "r2": 0.11235885651682964
    }
   ],
-  "in_words": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). That difference is within 1.96 standard errors of zero: no difference beyond the error. This is the difference between two changes over these days and its error; it does not say what produced it."
+  "in_words": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). The control moved too: its mean from the date, USD 1,027.08 per MWh, is above every daily value it held in the 42 days before (at most USD 30.98 per MWh), so whatever struck the series in these days may have struck the control as well, and the card draws no conclusion from the difference. The series is a real-time price and the control a day-ahead price: the two markets settle differently, so part of any difference may be the market's. This is the difference between two changes over these days and its error; it does not say what produced it."
  },
  "footnote": "Data: ERCOT North Hub real-time price from ercot_hub_prices_daily and SPP South Hub day-ahead price from iso_zone_prices_history, daily (a daily table's own days; an hourly table's UTC days with at least 20 hours, as their mean). Window: the 14 days before 2021-02-07 and the 14 days from it; 14 and 14 days are held by both series. Before and after are means over those days. The difference against the control is a difference in differences: the series' change minus the control's. Regression, on the 28 days: (series minus control) = a + b * after + e, by least squares; b = 2,019.6766, standard error 1,059.6897, Newey-West (heteroskedasticity- and autocorrelation-consistent, Bartlett kernel) with L = floor(4 * (n / 100)^(2/9)) = 3 lags over the days in their order and the factor n / (n - 2), as Stata's newey; p = 0.0678 from Student's t on 26 degrees of freedom; 95 percent interval -57.32 to 4,096.67. Before the date, over the 42 days before it (the card's second chart on the site), the gap between the two moved by 0.2372 USD/MWh a day (Newey-West standard error 0.1145, 3 lags): the chart shows whether they moved in parallel, the card does not assert it. The design carries a difference and its error over these days, not a cause: anything else that changed for one series and not the other in the window is inside b.",
  "numbers": {
@@ -355,6 +355,9 @@
   "reg_r2": 0.25875070176758497,
   "did_low": -57.315090832390524,
   "did_high": 4096.668344403819,
+  "control_change_se": 562.3120655126912,
+  "control_lead_min": 6.471391666666666,
+  "control_lead_max": 30.980695833333332,
   "n_lead": 42,
   "pre_slope": 0.23718240924560408,
   "pre_slope_se": 0.11447218985086388,
@@ -955,10 +958,10 @@
   "refusal": "",
   "min_obs": 5,
   "series_first": "2015-01-01",
-  "series_last": "2026-11-27",
+  "series_last": "2026-12-03",
   "control_first": "2019-01-02",
   "control_last": "2026-11-16",
-  "series_days_held": 4343,
+  "series_days_held": 4355,
   "control_days_held": 2847
  },
  "downloads": {
@@ -966,21 +969,21 @@
   "python": "impact_study.py",
   "stata": "impact_study.do"
  },
- "csv_sha256": "5f5f06760ab396a3c335657bfc88d411343ffe63325da54b6761ecf80bf9f24d",
+ "csv_sha256": "583b71c9a944b75ba2353976f1ac06e2614ddb7cdcde504d5a177cab4aba574c",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-28",
-   "claims_tested": 26,
-   "claims_passing": 14,
+   "name": "the findings library's cards as computed by 2026-12-04",
+   "claims_tested": 20,
+   "claims_passing": 12,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
    "claims_of_this_card": 3,
    "q_bh": {
-    "reg_const_p": 0.8437197148716833,
-    "reg_did_p": 0.09789586712797986,
-    "pre_slope_p": 0.08312343586367689
+    "reg_const_p": 0.8437197148716834,
+    "reg_did_p": 0.08471757732229025,
+    "pre_slope_p": 0.07459795526227413
    }
   }
  }

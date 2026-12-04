@@ -1,4 +1,4 @@
-* ERW finding peak_hour_grids: THE PEAK HOUR MOVED: FIVE GRIDS. Reproduces the card's shares and hours from erw_2026_grids_peak_hour_solar.csv.
+* ERW finding peak_hour_grids: WHEN THE DAY'S PRICE PEAKS: THREE GRIDS. Reproduces the card's shares and hours from erw_2026_grids_peak_hour_solar.csv.
 
 * The CSV begins with four comment lines: the names are on line 5 and the data from line 6.
 

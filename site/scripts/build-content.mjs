@@ -129,6 +129,17 @@ function sources() {
     .map(({ source, publisher, report, report_url, license, tables }) => ({ source, publisher, report, report_url, license, tables }));
 }
 
+// Session 12410 (chain 805, window 3's hostile read T12): each table's publishers as the license record resolves them,
+// through the tables a derived table is computed from (warehouse/metadata/license_tables.csv, scripts/licenses.py), for
+// the source line of a Thesis chart drawn from an ERW table. Publishers are separated by ";" in the file.
+function tablePublishers() {
+  const file = path.join(repo, "warehouse", "metadata", "license_tables.csv");
+  if (!fs.existsSync(file)) return {};
+  const [head, ...rows] = csvRows(read(file));
+  const t = head.indexOf("table"), p = head.indexOf("publishers");
+  return Object.fromEntries(rows.filter((r) => r[t] && r[p]).map((r) => [r[t], r[p].split(";").map((x) => x.trim()).filter(Boolean)]));
+}
+
 // Session 471: each publisher's verdict (warehouse/metadata/license_verdicts.csv, written with docs/licenses.md by
 // scripts/licenses.py), for the short reading at the head of /data/licenses: the publisher, its verdict as the ERW is
 // today and if the ERW sells anything, and the note (what the publisher asks for, an acknowledgment or a citation).
@@ -245,6 +256,7 @@ const out = {
   datastandard: read(path.join(docs, "datastandard.md")),
   licenses: read(path.join(docs, "licenses.md")),   // session 471
   license_verdicts: licenseVerdicts(),
+  table_publishers: tablePublishers(),   // session 12410
   methods,
 };
 fs.mkdirSync(path.join(here, "..", "content"), { recursive: true });

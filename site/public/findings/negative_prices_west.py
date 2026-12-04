@@ -8,6 +8,12 @@ cover is not held and not filled.
 
 Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT hubs, 15-minute), iso_hub_prices_history and
 iso_rtm_hub_prices (SPP North hub, 15-minute, from 2024-09-01).
+
+Chain 805 (window 3's hostile read, row L9): the title "NEGATIVE PRICES MARCH WEST" said a movement the counts do not
+show (West's count peaked in 2022; North and South grew faster from the first year), and the paragraph gave a cause
+(wind or solar paid to run behind a line that cannot carry it east) with no generation or congestion data on the card.
+The title now names what is counted, each ERCOT hub's growth from the first year to the last full year is printed, the
+subtitle is written from those counts, and the cause is cut.
 """
 
 import os
@@ -17,7 +23,7 @@ import pandas as pd
 from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
 
 NAME = "negative_prices_west"
-TITLE = "NEGATIVE PRICES MARCH WEST"
+TITLE = "HOURS BELOW ZERO, HUB BY HUB"   # chain 805 (L9): was "NEGATIVE PRICES MARCH WEST"
 KIND = "visual"
 INPUTS = {
     "first_year": {"label": "First year", "default": 2019, "choices": [2019, 2020, 2021]},
@@ -108,6 +114,9 @@ def numbers_from_rows(rows, params=None):
         peak = max((r for r in rows if r["hub"] == key and r["negative_hours"] is not None and r["year"] < this_year), key=lambda r: r["negative_hours"], default=None)
         n[f"{key}_peak_year"] = peak["year"] if peak else None
         n[f"{key}_peak"] = peak["negative_hours"] if peak else None
+        # chain 805 (L9): the last full year's count over the first year's, where both are held and the first is not zero
+        f0, f1 = n[f"{key}_first"], n[f"{key}_last"]
+        n[f"{key}_growth"] = (f1 / f0) if (f0 and f1 is not None) else None
     w1, h1 = n["ercot_west_last"], n["ercot_houston_last"]
     n["west_over_houston_last"] = (w1 / h1) if (w1 and h1) else None
     return n
@@ -127,25 +136,38 @@ def card(rows, params, meta):
     y0, y1, yt = n["first_year"], n["last_full_year"], n["this_year"]
     w0, w1, h0, h1 = n["ercot_west_first"], n["ercot_west_last"], n["ercot_houston_first"], n["ercot_houston_last"]
     thr = meta["threshold"]
-    if w1 is not None and h1 is not None and w1 > 2 * max(h1, 1) and w1 > (w0 or 0):
-        sub = "West Texas clears below zero far more often than Houston, and the gap has grown"
-    elif w1 is not None and w0 is not None and w1 < w0:
-        sub = "West Texas's negative hours have fallen from their peak; Houston never had many"
+    # chain 805 (L9): the subtitle from the counts: which ERCOT hub had the most negative hours in the last full year,
+    # and which grew faster than West from the first year
+    ercot = [(k, w) for k, g, _, _, w, _ in HUBS if g == "ercot" and n.get(f"{k}_last") is not None]
+    most = max(ercot, key=lambda kw: n[f"{kw[0]}_last"]) if ercot else None
+    wg = n.get("ercot_west_growth")
+    faster = [w for k, w in ercot if k != "ercot_west" and wg is not None and n.get(f"{k}_growth") is not None and n[f"{k}_growth"] > wg]
+    def joined(ws):
+        return ws[0] if len(ws) == 1 else ", ".join(ws[:-1]) + " and " + ws[-1]
+    if most and most[0] == "ercot_west" and faster:
+        sub = (f"ERCOT's West hub still had the most hours below zero in {y1}, but {joined([f.replace('ERCOT ', '') for f in faster])} "
+               f"grew faster from {y0}")
+    elif most and most[0] == "ercot_west":
+        sub = f"ERCOT's West hub had the most hours below zero in {y1} and grew fastest from {y0}"
+    elif most:
+        sub = f"{most[1]} had the most hours below zero of ERCOT's hubs in {y1}"
     else:
-        sub = "Negative hours stay a western affair; Houston barely sees them"
+        sub = "Hours below zero by hub and year"
     spp_words = ""
     if n["spp_north_last"] is not None:
         spp_words = (f" SPP's North hub, held from {meta['spans'].get('spp_north', {}).get('first', 'not held')}, had {fmt(n['spp_north_last'], 0)} negative hours in {y1} "
                      f"({fmt(n['spp_north_last_share'], 1)} percent of {fmt(n['spp_north_last_hours'], 0)} held hours).")
+    grown = [(w, n[f"{k}_growth"]) for k, w in ercot if n.get(f"{k}_growth") is not None]
+    growth_words = (f"From {y0} to {y1} the count grew " + ", ".join(f"{fmt(g, 1)} times at {w.replace('ERCOT ', '')}" for w, g in grown) + ". ") if grown else ""
     this_words = ""
     if n["ercot_west_this"] is not None:
         this_words = f" So far in {yt}: West {fmt(n['ercot_west_this'], 0)} hours, Houston {fmt(n['ercot_houston_this'], 0)}, of {fmt(n['ercot_west_this_hours'], 0)} held."
     why = (f"ERCOT's West hub had {fmt(w0, 0)} hours with a negative mean real-time price in {y0} and {fmt(w1, 0)} in {y1} "
            f"({fmt(n['ercot_west_first_share'], 1)} and {fmt(n['ercot_west_last_share'], 1)} percent of the year's held hours); Houston had {fmt(h0, 0)} and {fmt(h1, 0)}. "
            f"West's worst year was {n['ercot_west_peak_year']} with {fmt(n['ercot_west_peak'], 0)} hours; North had {fmt(n['ercot_north_last'], 0)} in {y1} and South "
-           f"{fmt(n['ercot_south_last'], 0)}. Counted by 15-minute interval West's {y1} figure is {fmt(n['ercot_west_last_intervals'], 0)} intervals.{spp_words}{this_words} "
-           "A negative hour is wind or solar paid to run (tax credits, contracts) behind a line that cannot carry it east; the hubs name where that happens. The count "
-           "says how often, not what it cost anyone.")
+           f"{fmt(n['ercot_south_last'], 0)}. {growth_words}Counted by 15-minute interval West's {y1} figure is {fmt(n['ercot_west_last_intervals'], 0)} intervals.{spp_words}{this_words} "
+           "The count says how often a hub's price was below zero, not why, and not what it cost anyone: the card holds no generation or "
+           "transmission data.")
     spans = meta.get("spans", {})
     foot = (f"Data: real-time settlement point prices, 15-minute: " + "; ".join(f"{w}: {spans[k]['node']}, {spans[k]['first']} to {spans[k]['last']} ({fmt(spans[k]['n_intervals'], 0)} intervals, {spans[k]['tz']})"
                                                                                for k, _, _, _, w, _ in HUBS if k in spans) +

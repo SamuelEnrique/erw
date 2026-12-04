@@ -13,7 +13,7 @@ import { useInternal } from "@/components/Internal";
 import { Stage } from "./motion/Stage";
 import type { Finding } from "./motion/types";
 import { fmt } from "./motion/draw";
-import { byNewest, csvOf, dayWords, pickDay, todayPacific } from "@/lib/dailyrules";
+import { byNewest, csvOf, dayWords, pickDay, takenWords, todayPacific } from "@/lib/dailyrules";
 
 
 const KEY = "finding";
@@ -29,7 +29,7 @@ function Facts({ f }: { f: Finding }) {
       <dl className="daily-list">
         <div><dt>Table</dt><dd>{f.table.map((t, i) => <span key={t}>{i ? ", " : ""}<code>{t}</code></span>)}</dd></div>
         <div><dt>Publisher</dt><dd>{f.publisher}</dd></div>
-        <div><dt>Read</dt><dd><time dateTime={f.read}>{dayWords(f.read)}</time></dd></div>
+        <div><dt>Read</dt><dd data-daily-taken={f.retrieved}><time dateTime={f.read}>{dayWords(f.read)}</time> from the warehouse; {takenWords(f)}</dd></div>
         <div><dt>Data</dt><dd><a href={href} download={f.csv.name} data-daily-csv={f.csv.name}>CSV, {f.csv.rows.length} rows</a></dd></div>
       </dl>
       <details className="daily-values">

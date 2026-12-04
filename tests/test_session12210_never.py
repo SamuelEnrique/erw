@@ -88,10 +88,15 @@ class M1HeldGridNotes(unittest.TestCase):
     def test_the_list_on_data_names_none_of_them_on_the_server(self):
         ds = src("site", "lib", "datasources.ts")
         self.assertIn("NEVER.test(`/data/methods/${slug}`)", ds)
-        self.assertIn("methods: t.methods.filter((m) => !NOTE_NOT_LISTED.test(m))", ds)
+        # joined with window 2's branch (4 December): the list filters with noteListed, NOTE_NOT_LISTED's opposite
+        self.assertIn("return !NOTE_NOT_LISTED.test(slug);", ds)
+        self.assertIn("methods: t.methods.filter(noteListed)", ds)
         page = src("site", "app", "data", "page.tsx")
         self.assertNotIn('"use client"', page)
-        self.assertIn("const notes = Object.entries(DOCS.methods).filter(([slug]) => !NOTE_NOT_LISTED.test(slug));", page)
+        # joined with window 2's /data (4 December): its only note links are each tool's t.methods, which notesByTool
+        # filters with noteListed above; an unfiltered list of every note would be a fault
+        self.assertIn("{t.methods.map((m) => <dd key={m}", page)
+        self.assertNotIn("Object.entries(DOCS.methods).map", page)
         for s in slugs():
             if HELD.search(s):
                 self.assertTrue(not_listed(s), s)

@@ -41,6 +41,10 @@ def chart_points(rows, group=None):
         t = key_at(r["key"], group)
         if not _finite(r.get("value")):
             undrawn.append({"key": r["key"], "why": "no value"})
+        elif r.get("projected") is True:
+            # session 12410 (window 3's hostile read T2): a group made only of the publisher's projections is not drawn
+            # as an observation; it is named, as a row without a value is
+            undrawn.append({"key": r["key"], "why": "a projection by the publisher, not an observation"})
         elif t is None:
             undrawn.append({"key": r["key"], "why": "not a time"})
         else:
@@ -79,6 +83,8 @@ def series_of_result(n, args, out):
             row["n"] = r["n"]
         if isinstance(r.get("at"), str):
             row["at"] = r["at"]
+        if r.get("projected") is True:
+            row["projected"] = True     # session 12410: tools.query marks a group made only of projections
         rows.append(row)
     drawn = chart_points(rows, g)
     what = "count of rows" if args.get("aggregation") == "count" else f"{args.get('aggregation')} of {args.get('variable') or out.get('value_column') or 'value'}"

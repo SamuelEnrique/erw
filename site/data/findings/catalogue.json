@@ -49,9 +49,8 @@
   "kind": "visual",
   "tables": [
    "ercot_all_hub_prices_history",
+   "iso_hub_prices_history",
    "iso_rtm_hub_prices",
-   "nyiso_rtm_zone_prices",
-   "isone_zone_prices_history",
    "eia_fuel_spot_prices"
   ],
   "inputs": {
@@ -179,7 +178,7 @@
  },
  {
   "id": "negative_prices_west",
-  "title": "NEGATIVE PRICES MARCH WEST",
+  "title": "HOURS BELOW ZERO, HUB BY HUB",
   "kind": "visual",
   "tables": [
    "ercot_all_hub_prices_history",
@@ -269,13 +268,12 @@
  },
  {
   "id": "peak_hour_grids",
-  "title": "THE PEAK HOUR MOVED: FIVE GRIDS",
+  "title": "WHEN THE DAY'S PRICE PEAKS: THREE GRIDS",
   "kind": "visual",
   "tables": [
    "ercot_all_hub_prices_history",
    "iso_rtm_hub_prices",
    "iso_hub_prices_history",
-   "iso_zone_prices_history",
    "eia860m_operating_generators",
    "eia860m_retired_generators_all"
   ],

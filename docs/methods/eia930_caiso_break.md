@@ -92,7 +92,7 @@ Session 80 saw that California's average day from EIA-930 sat one hour later tha
 
 | Reader | Table | What changes |
 |---|---|---|
-| `warehouse/derived/merchant_revenue.py` | `merchant_revenue_monthly` (the seller tab) | California solar and wind, September 2024 to December 2025: solar revenue 10.3 percent lower over those 16 months (USD 45,617 to 40,916 per MW); wind 0.5 percent lower. A solar shape an hour late sold into the evening ramp. After the correction June 2025's capture price is USD 15.96 per MWh, against 15.97 on CAISO's own solar |
+| `warehouse/derived/merchant_revenue.py` | `merchant_revenue_monthly` | California solar and wind, September 2024 to December 2025: solar revenue 10.3 percent lower over those 16 months (USD 45,617 to 40,916 per MW); wind 0.5 percent lower. A solar shape an hour late sold into the evening ramp. After the correction June 2025's capture price is USD 15.96 per MWh, against 15.97 on CAISO's own solar |
 | `warehouse/derived/cost_of_power.py` | `cost_of_power_monthly`, `cost_of_power_carbon` | California's load weights, November 2023 to December 2025 |
 | `warehouse/derived/shoulder_hours.py` | `shoulder_hours_monthly`, `iso:caiso` | the average day and the ranked days of those months: the shoulder now starts at the hour CAISO's own data gives |
 

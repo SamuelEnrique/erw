@@ -49,8 +49,9 @@ PACK_OF = {"battery": "battery", "seller": "generator", "datacenter": "datacente
 # check-analysis.mjs's ten failures in the build of 21 October, 15:22 UTC (runs/chain_021/s422/analysis.out)
 # Session 11200 (done-line request 591): impact_study's callout 1 left the list: its default control is SPP South Hub's
 # price since 28 November 2026, not NYISO's held one, so it prints its figures
-FAILED = [("batteries_lunch_grids", 1), ("batteries_lunch_grids", 2), ("gas_sets_price", 1),
-          ("peak_hour_grids", 1), ("peak_hour_grids", 2)]
+# Chain 805 (window 3's hostile read, L5 and L10): gas_sets_price's callout 1 and peak_hour_grids's callouts 1 and 2
+# left the list: they no longer name a held grid ("license needed"), they print CAISO's and SPP's figures
+FAILED = [("batteries_lunch_grids", 1), ("batteries_lunch_grids", 2)]
 
 
 def read(p):

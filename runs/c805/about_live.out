@@ -1,0 +1,10 @@
+before: tables 107 after: 99
+dropped: isone_dam_zone_prices (ISO-NE), isone_interconnection_queue (ISO-NE), isone_rtm_zone_prices (ISO-NE), isone_rtm_zone_prices_hourly (ISO-NE), miso_interconnection_queue (MISO), nyiso_dam_zone_prices (NYISO), nyiso_interconnection_queue (NYISO), nyiso_rtm_zone_prices (NYISO)
+{"tables":99,"rows":20220632,"publishers":11,"reports":50,"derived":37,"modelRead":10,"newest":"2026-12-04 18:48:39+00:00"}
+publishers: caiso, carb, census, eia, eia930, ercot, isone, lbnl, miso, noaa, nws, nyiso, research, rrc, sec, spp
+/cost-of-power Datacenters 3 cost_of_power_monthly cost_of_power_hourly_profile cost_of_power_carbon
+/grid The grid 13 eia930_all_demand eia930_all_generation eia930_all_interchange carbon_intensity_hourly carbon_intensity_monthly eia930_generation_latest state_generation_mix_monthly ba_supply_monthly grid_network_nodes grid_network_links eia930_daily_interchange eia930_event_hourly_interchange carbon_intensity_daily
+(node:9772) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Shared/Documents/erw-w2/site/lib/about.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Shared\Documents\erw-w2\site\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
