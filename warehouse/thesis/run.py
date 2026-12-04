@@ -659,6 +659,8 @@ def build_report(niche, stage, geography, r, a, land, rest, pol, plan, log):
     counts = [{"id": sid, "label": label, "n": sum(1 for o in orgs if order.index(o["reached"]) >= i)} for i, (sid, label) in enumerate(STAGES)]
 
     cap = rest.get("capital", {"fact": "", "fact_sources": [], "rounds": []})
+    if rest.get("incumbents", {}).get("players"):      # session 12410 (T5): tickers and status from the SEC's list
+        rest = dict(rest, incumbents=dict(rest["incumbents"], players=tb.incumbents_checked(rest["incumbents"]["players"], log)))
     rounds = []
     # session 12410 (T1): no Seed or Series round for a company the report's incumbents or the SEC's list give as listed
     for x in tb.listed_rounds(cap["rounds"], rest.get("incumbents", {}).get("players", []), log):
@@ -668,6 +670,7 @@ def build_report(niche, stage, geography, r, a, land, rest, pol, plan, log):
         used.update(ids)
         x = dict(x, sources=ids)
         date, investors = tb.capital_checked(r, x, log)
+        x["amount"] = tb.amount_in_currency(r, x, log)      # session 12410 (T13): an amount its source writes in the currency
         rounds.append({"date": cell(date, r, ids, log, "capital date"), "company": clean(x["company"]), "kind": clean(x["kind"]),
                        "amount": cell(amount_words(x["amount"], x["currency"]), r, ids, log, f"capital {x['company']}"),
                        "investors": cell(investors, r, ids, log, "capital investors"), "sources": ids})
@@ -1131,6 +1134,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         if e is not None and not sr.shares_subject(m1["trends"][n - 1]["title"], e):
             log(f"  trend {n}: {picks[n]['id']} does not name the trend's subject ({m1['trends'][n - 1]['title']!r}); the trend is not drawn")
             del picks[n]
+    picks = sr.one_chart_a_measure(picks, by_id, log)      # session 12410 (T10): one chart a measure
     count = series_count or sr.Count(None)
     series, pulls = {}, []
     for n, p in sorted(picks.items()):
@@ -1221,6 +1225,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         s = series.get(n)
         ids = keep(t["sources"]) + ([series_ids[n]] if n in series_ids else [])
         used.update(ids)
+        if s and facts.get(n):      # session 12410 (T6, T15): a figure stated as the drawn series' value is the series' value
+            facts = {**facts, n: series_checked(facts[n], s, log, f"trend {n} fact")}
         fact = text(facts.get(n) or t["claim"], r, ids, log, f"trend {n} fact")
         checked["facts"] += 1
         if facts.get(n) and "not confirmed" in fact["text"]:
@@ -1231,7 +1237,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         item = {"n": n, "title": clean(t["title"]), "fact": fact, "sources": ids, "table": {"columns": [], "rows": []},
                 "chart": {"kind": "none", "title": "", "category": 0, "values": [1], "unit": ""}, "series": None, "no_series": NO_SERIES}
         if s:
-            item["table"] = {"columns": ["Period", clean(s["title"])], "rows": [[p, plain_num(v)] for p, v in s["points"]]}
+            item["title"] = series_checked(item["title"], s, log, f"trend {n} title")      # session 12410 (T7): a title's figure too
+            item["table"] = {"columns": ["Period", clean(s["title"])],"rows": [[p, plain_num(v)] for p, v in s["points"]]}
             item["chart"] = {"kind": "line", "title": clean(s["title"]), "category": 0, "values": [1], "unit": clean(s["unit"])}
             item["series"] = {"id": s["id"], "source": s["source"], "title": clean(s["title"]), "unit": clean(s["unit"]), "freq": s["freq"],
                               "url": browse_url(s) if s["source"] != "ERW" else "", "retrieved": s["retrieved"], "points": len(s["points"]), "cut": s["cut"],
@@ -1241,6 +1248,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     log(f"  the literal-number check: {checked['facts']} trend facts, {checked['unconfirmed']} written with a number no source holds (replaced by the cited claim)")
     r.checked = checked
     cap = m2["capital"]
+    # session 12410 (T5): each listed incumbent's ticker and status from the SEC's list of tickers (m2 itself is kept as written)
+    m2 = dict(m2, incumbents=dict(m2["incumbents"], players=tb.incumbents_checked(m2["incumbents"]["players"], log)))
     rounds = []
     # session 12410 (T1): no Seed or Series round for a company the report's incumbents or the SEC's list give as listed
     for x in tb.listed_rounds(cap["rounds"], m2["incumbents"]["players"], log):
@@ -1250,10 +1259,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         used.update(ids)
         x = dict(x, sources=ids)
         date, investors = tb.capital_checked(r, x, log)
+        x["amount"] = tb.amount_in_currency(r, x, log)      # session 12410 (T13): an amount its source writes in the currency
         rounds.append({"date": cell(date, r, ids, log, "capital date"), "company": clean(x["company"]), "kind": clean(x["kind"]),
                        "amount": cell(amount_words(x["amount"], x["currency"]), r, ids, log, f"capital {x['company']}"),
                        "investors": cell(investors, r, ids, log, "capital investors"), "sources": ids})
-    cap_ids = sorted({i for x in rounds for i in x["sources"]})
+    cap_ids =sorted({i for x in rounds for i in x["sources"]})
     players = [{"name": clean(p["name"]), "kind": clean(p["kind"]), "ticker": clean(p["ticker"]), "metric": clean(p["metric"]) or "Role in the niche",
                 "value": cell(p["value"], r, keep(p["sources"]), log, f"incumbent {p['name']}"), "as_of": clean(p["as_of"]), "sources": keep(p["sources"])}
                for p in m2["incumbents"]["players"] if keep(p["sources"])]
@@ -1301,6 +1311,67 @@ def amount_words(amount, currency):
     if not re.search(r"\d", a):
         return ""
     return a if not c or re.search(rf"\b{re.escape(c)}\b", a) else f"{a} {c}"
+
+
+# Session 12410 (window 3's hostile read T6, T7, T15): a figure stated as the drawn series' value for a year that the series
+# itself gives otherwise ("The 2025 median build took 61 months" over a chart of 65.3). A number written in the series' own
+# unit and tied to a period (in 2025, in December 2025, or a title's leading "The 2025") that the series holds is compared
+# with the series' value there at the number's own precision; a figure that differs is replaced by the series' value, and
+# logged. No model is called: a figure in another unit (a capacity factor beside a series in MWh) is not read here.
+MONTH_RX = "January|February|March|April|May|June|July|August|September|October|November|December"
+_PERIOD = rf"(?:({MONTH_RX})\s+)?(\d{{4}})\b"
+
+
+def unit_rx(unit):
+    """The ways a sentence writes a series' unit, as a pattern; None for a unit it cannot be told by."""
+    u = (unit or "").strip()
+    low = u.lower()
+    if not u or low in ("count", "number", "index"):
+        return None
+    if low in ("pct", "percent", "%"):
+        return r"%|\s?percent\b"
+    if low in ("month", "months", "year", "years"):
+        return rf"\s{low.rstrip('s')}s?\b"
+    if low.endswith("mw"):
+        return r"\s" + re.escape(u) + r"(?![A-Za-z])"
+    return r"\s" + re.escape(u) + r"s?\b"
+
+
+def series_checked(t, s, log, where):
+    """The text with each figure it states as the series' value for a period the series holds set to that value."""
+    rx_u = unit_rx(s.get("unit"))
+    if not t or not rx_u or not s.get("points"):
+        return t
+    by = {}
+    for p, v in s["points"]:
+        by.setdefault(str(p)[:4], []).append((str(p)[:7], v))
+    out, shift = t, 0
+    for m in re.finditer(rf"(?<![\d.,])(\d[\d,]*(?:\.\d+)?)(?:{rx_u})", t, re.I):
+        # the period in the same clause: after the figure, or just before it ("in 2025 at 65.3 months"); never across a comma
+        after = re.match(rf"[^\d;,.]{{0,40}}?\b(?:in|for|during|as of|by)\s+{_PERIOD}", t[m.end():m.end() + 70], re.I)
+        lead = r"|^(?:the\s+)?" if m.start() <= 90 else ""      # a title's leading year, only at the text's own start
+        before = re.search(rf"(?:\b(?:in|for|during|as of)\s+{lead}){_PERIOD}[^\d;,.]{{0,30}}$", t[max(0, m.start() - 90):m.start()], re.I) \
+            if not after else None
+        g = after or before
+        if not g:
+            continue
+        month, year = g.group(1), g.group(2)
+        pts = by.get(year, [])
+        if month:
+            pts = [x for x in pts if x[0] == f"{year}-{MONTH_RX.split('|').index(month.capitalize()) + 1:02d}"]
+        if len(pts) != 1 or pts[0][1] is None:
+            continue
+        num = m.group(1)
+        d = len(num.split(".")[1]) if "." in num else 0
+        w, v = float(num.replace(",", "")), float(pts[0][1])
+        if abs(w - v) <= 0.5 * 10 ** -d + 1e-9:
+            continue
+        new = f"{v:,.{d}f}" if ("," in num or (d == 0 and abs(v) >= 10000)) else f"{v:.{d}f}"
+        log(f"    {where}: {num} for {(month + ' ') if month else ''}{year} is not the series' value there ({plain_num(v)} {s.get('unit')}); written {new}")
+        a, b = m.start(1) + shift, m.end(1) + shift
+        out = out[:a] + new + out[b:]
+        shift += len(new) - len(num)
+    return out
 
 
 def table_publishers(table):
