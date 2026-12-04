@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { h, render, tags, attr, noDashes, noMachineLook, sentenceCase } from "./testkit.mjs";
 
-const { ViewTabs } = await import("./ViewTabs.tsx");
+const { ViewTabs, visibleTabs } = await import("./ViewTabs.tsx");
 const SRC = fs.readFileSync(new URL("./ViewTabs.tsx", import.meta.url), "utf8");
 const tabs = [
   { key: "load", label: "Your load", href: "/cost-of-power" },
@@ -44,6 +44,16 @@ test("tabs without an address are buttons that say which is pressed", () => {
   const html = draw({ tabs: [{ key: "now", label: "Now" }, { key: "mix", label: "Mix" }], current: "mix" });
   const b = tags(html, "button");
   assert.deepEqual(b.map((a) => attr(a, "aria-pressed")), ["false", "true"]);
+});
+
+test("a held grid is not drawn for a reviewer; a visitor's first HTML draws every tab", () => {
+  const grids = ["ercot", "caiso", "pjm", "miso", "nyiso", "isone", "spp"].map((k) => ({ key: k, label: k.toUpperCase(), href: `/grid?grid=${k}` }));
+  const held = ["pjm", "miso", "nyiso", "isone"];
+  assert.deepEqual(visibleTabs(grids, held, true).map((t) => t.key), ["ercot", "caiso", "spp"]);
+  assert.equal(visibleTabs(grids, held, false).length, 7);
+  assert.equal(visibleTabs(grids, undefined, true).length, 7);
+  const html = render(h(ViewTabs, { tabs: grids, current: "ercot", label: "Grid", reviewerHides: held }));
+  assert.equal(tags(html, "a").length, 7, "the server's first HTML is the visitor's");
 });
 
 test("no dash in the markup or the file", () => {

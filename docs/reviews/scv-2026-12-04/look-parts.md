@@ -14,7 +14,7 @@ these parts. The desktop windows wire them into pages on Saturday.
 
 ## How to check them
 
-- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (61 tests, all
+- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (62 tests, all
   pass: one file a part, and `edges.test.mjs` for awkward inputs: no years, every year not held, one
   year, a negative year, zeros, an empty table; none throws or writes NaN). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
   `tests/test_session10802_datacenter.py` does for its node tests.
@@ -73,11 +73,17 @@ file checks these as well as the part's own rules below.
      screen-reader label, underlined in cardinal, 44 px tall; a select is as wide as the word chosen where the
      browser sizes fields to their content (Chrome and Edge), elsewhere its native width. A chosen word can redraw the page at once; a typed
      figure goes only with Enter or the button. A plain GET form, so it works without script.
-7. **ViewTabs** (`ViewTabs.tsx`, 5 tests)
-   - Props: `tabs: { key; label; href? }[]`, `current`, `label` (the nav's name), `onSelect?`.
+7. **ViewTabs** (`ViewTabs.tsx`, client, 6 tests)
+   - Props: `tabs: { key; label; href? }[]`, `current`, `label` (the nav's name), `onSelect?`, `reviewerHides?` (keys
+     not drawn for a reviewer: the held grids).
    - Plain text tabs: the current one in ink with a cardinal underline, the others grey. A tab with an address is a
      link through the release gate (SiteLink) with `aria-current="page"`; a tab without one is a button with
      `aria-pressed`. 44 px tall, no box.
+   - **A picker of grids moved to ViewTabs must pass `reviewerHides={["pjm", "miso", "nyiso", "isone"]}`.** The
+     reviewer's view hides held grids by CSS keyed on `nav[data-segments] [data-segment=...]` (`app/globals.css`, line
+     81 on); ViewTabs does not carry that mark (it would also take the segments' white-on-ink style), so without the
+     prop PJM, MISO, NYISO and ISO-NE would show to a reviewer. Like every reviewer check, it is decided in the
+     browser (the hostile read's D4).
 
 ## Which parts replace what, page by page
 
@@ -90,9 +96,11 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     YearBars or HeadlineFigure as the picture; the other four as a list ruled between rows. The "Try this" steps go
     into a Fold each ("Try this: three steps").
 - **Grid** (`app/grid/page.tsx`, every view)
-  - `ToolPicker` (the four grids as boxed buttons): ViewTabs, label "Grid".
+  - `ToolPicker` (the grids as boxed buttons): ViewTabs, label "Grid", with `reviewerHides` naming the four held
+    grids (see ViewTabs above), or the held grids show to a reviewer.
   - `RegionPicker` (fourteen boxed EIA regions): one `Select` inside a Fold ("Region: none chosen").
-  - `ToolTabs` (the views): ViewTabs, label "Views".
+  - `ToolTabs` (the views): already plain text tabs with a cardinal underline, as ViewTabs draws; swap it only for
+    one look across tools.
   - `TableLicenses` under the title (the grey list of tables and licenses): a Fold at the foot, its summary
     "Tables and licenses" with the count the view reads (not typed here: read it from `GRID_VIEW_TABLES`).
   - The three figures with a grey paragraph each: HeadlineFigure (one figure, two secondary), the paragraphs into the
