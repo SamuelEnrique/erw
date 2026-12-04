@@ -29,3 +29,20 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 ## Part B: the reviewer link
 
 - B 1 to 7 built (session 12201): `site/lib/reviewer.ts`, the door in `site/proxy.ts`, `/api/reviewer`, the reviewer's menu and links, visits by label on `/internal/usage`, `scripts/reviewer_token.py`; node tests 9 of 9, `tests/test_session12201_reviewer.py` 9 of 9, the menu's and curtain's tests pass. On `wip/c800-reviewer` (`c65cd029f`), stacked on gate 1. B 8 in the note. B 9 (the privacy line) next, with part E.
+- B 9: the privacy line drafted on the review page `docs/reviews/scv-2026-12-04.md` (question 3, default no). B 7 (the link tried with the switch on) waits for a local build.
+
+## Part A, gate 1 (continued)
+
+- Gate 1 at `421246fdc` failed its suite at 09:45 UTC (12277 tests, 2 failures): test 6111 (deal_counterparties holds 532 companies on this machine, the keys said 527; forecast_tool_parameters gained three technologies) and `test_ready_data_impossible` (row 213's test expected no live page; the four demo pages are live since session 11808). Mended in `wip/c800-g1` (keys recomputed, cp01's withheld line moved, the test names the four pages); 34 tests pass. Gate 1b at `5ca5f5497` in its gate since 09:47 UTC (port 3851).
+
+## Part C: the Grid tool
+
+- C 3 and C 4 (session 12205, `521426c23` on `wip/c800-reviewer`): the Network view's intro and its lag explanation are hover tips; the newest hour shown stays on the face; past three days behind the clock, or on the daily copy, a status line says the hour shown is the last good hour held. C 5 (the battery switch, story and link hidden for a reviewer) built in session 12203. C 1, C 2 (figures against tables, the stranger's walks) wait for a local build.
+
+## Part D: the Datacenters page
+
+- D 2, first pass (session 12204, `c02e8be6a` and `dfafa97ad`): the lead and ten grey paragraphs of the page, and the three answers' notes, are a short label with a hover tip each; no figure moves; 329 and 67 tests pass. The word counts before and after, the screenshots, D 4 (figures for five loads) and the walks wait for a local build. D 1 (`wip/c795-datacenter`, `wip/c795-allgrids`) next.
+
+## Part F
+
+- The hourly network job's failures of 20 November to 4 December: `queue/summary/2026-12-04-hourly-network-failures.md` (`19cfdf70b`). 46 failed runs and 2 retries, every one api.eia.gov's (HTTP 503, 504, its edge's error page), in two outages of most of a day (26 to 27 November, 2 to 3 December). Default: left as it is.
