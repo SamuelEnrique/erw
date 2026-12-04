@@ -160,6 +160,9 @@ class TheQueue(unittest.TestCase):
         self.assertTrue(all((b - a).days == 1 for a, b in zip(days, days[1:])))
         types = [x["chart"]["type"] for x in self.f[:14]]
         self.assertEqual(len(set(types)), 14)
+        every = [x["chart"]["type"] for x in self.f]
+        for i in range(len(every)):
+            self.assertEqual(len(set(every[i:i + 7])), len(every[i:i + 7]), f"a chart repeats within seven days from {self.f[i]['date']}")
         topics = {x["topic"] for x in self.f}
         for part in ("power prices", "demand", "generation mix", "interchange", "interconnection queues", "natural gas", "oil", "nuclear", "datacenters", "emissions"):
             self.assertIn(part, topics)
@@ -187,7 +190,17 @@ class TheQueue(unittest.TestCase):
             self.assertLessEqual(abs(c["a"] - c["b"]), 6e-3 * max(1.0, abs(c["a"])), c)
         for x in self.f[:14]:
             self.assertGreaterEqual(len(by.get(x["id"], [])), 2, x["id"])
-        for fid, t in checks["tests"].items():
+        tests = dict(checks["tests"])
+        # part D's seven (18 to 24 December), built by build_more.py on the data machine's own tables
+        more = json.loads(src("docs", "reviews", "scv-2026-12-04", "research-queue", "checks_more.json"))
+        mby = {}
+        for c in more["checks"]:
+            mby.setdefault(c["finding"], []).append(c)
+            self.assertLessEqual(abs(c["a"] - c["b"]), 6e-3 * max(1.0, abs(c["a"])), c)
+        for x in self.f[14:]:
+            self.assertGreaterEqual(len(mby.get(x["id"], [])), 2, x["id"])
+        tests.update(more["tests"])
+        for fid, t in tests.items():
             self.assertGreaterEqual(t["years"], 8, fid)
             self.assertTrue(0.0 <= t["p"] <= 1.0)
         builder = src("docs", "reviews", "scv-2026-12-04", "research-queue", "build_queue.py")

@@ -3718,5 +3718,1945 @@
     ]
    ]
   }
+ },
+ {
+  "id": "henry_hub_daily_move",
+  "date": "2026-12-18",
+  "approved": false,
+  "topic": "natural gas",
+  "title": "Henry Hub gas price, median daily move, 1997-2025",
+  "chart": {
+   "type": "line",
+   "fmt": {
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "points": [
+    {
+     "label": "1997",
+     "value": 2.013
+    },
+    {
+     "label": "1998",
+     "value": 1.905
+    },
+    {
+     "label": "1999",
+     "value": 1.681
+    },
+    {
+     "label": "2000",
+     "value": 2.005
+    },
+    {
+     "label": "2001",
+     "value": 2.61
+    },
+    {
+     "label": "2002",
+     "value": 2.59
+    },
+    {
+     "label": "2003",
+     "value": 2.365
+    },
+    {
+     "label": "2004",
+     "value": 2.028
+    },
+    {
+     "label": "2005",
+     "value": 2.158
+    },
+    {
+     "label": "2006",
+     "value": 2.979
+    },
+    {
+     "label": "2007",
+     "value": 2.185
+    },
+    {
+     "label": "2008",
+     "value": 1.892
+    },
+    {
+     "label": "2009",
+     "value": 3.079
+    },
+    {
+     "label": "2010",
+     "value": 1.724
+    },
+    {
+     "label": "2011",
+     "value": 1.477
+    },
+    {
+     "label": "2012",
+     "value": 2.057
+    },
+    {
+     "label": "2013",
+     "value": 1.192
+    },
+    {
+     "label": "2014",
+     "value": 1.302
+    },
+    {
+     "label": "2015",
+     "value": 1.361
+    },
+    {
+     "label": "2016",
+     "value": 1.835
+    },
+    {
+     "label": "2017",
+     "value": 1.429
+    },
+    {
+     "label": "2018",
+     "value": 1.135
+    },
+    {
+     "label": "2019",
+     "value": 1.556
+    },
+    {
+     "label": "2020",
+     "value": 3.333
+    },
+    {
+     "label": "2021",
+     "value": 2.349
+    },
+    {
+     "label": "2022",
+     "value": 3.647
+    },
+    {
+     "label": "2023",
+     "value": 2.703
+    },
+    {
+     "label": "2024",
+     "value": 4.324
+    },
+    {
+     "label": "2025",
+     "value": 3.188
+    }
+   ],
+   "zero": true
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Henry Hub natural gas spot price, daily. ERW table eia_fuel_spot_prices. Each trading day's move from the day before, in percent of the day before, without its sign; the median of the year's moves.",
+  "sentence": "Henry Hub's spot gas price moved a median 3.19 percent a day in 2025, against 2.01 percent a day in 1997.",
+  "table": [
+   "eia_fuel_spot_prices"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-12-03",
+  "csv": {
+   "name": "erw_research_henry_hub_daily_move.csv",
+   "columns": [
+    "year",
+    "median_absolute_daily_move_pct",
+    "trading_days"
+   ],
+   "rows": [
+    [
+     "1997",
+     2.013,
+     248
+    ],
+    [
+     "1998",
+     1.905,
+     251
+    ],
+    [
+     "1999",
+     1.681,
+     250
+    ],
+    [
+     "2000",
+     2.005,
+     249
+    ],
+    [
+     "2001",
+     2.61,
+     250
+    ],
+    [
+     "2002",
+     2.59,
+     250
+    ],
+    [
+     "2003",
+     2.365,
+     250
+    ],
+    [
+     "2004",
+     2.028,
+     249
+    ],
+    [
+     "2005",
+     2.158,
+     241
+    ],
+    [
+     "2006",
+     2.979,
+     249
+    ],
+    [
+     "2007",
+     2.185,
+     252
+    ],
+    [
+     "2008",
+     1.892,
+     253
+    ],
+    [
+     "2009",
+     3.079,
+     252
+    ],
+    [
+     "2010",
+     1.724,
+     252
+    ],
+    [
+     "2011",
+     1.477,
+     252
+    ],
+    [
+     "2012",
+     2.057,
+     252
+    ],
+    [
+     "2013",
+     1.192,
+     252
+    ],
+    [
+     "2014",
+     1.302,
+     253
+    ],
+    [
+     "2015",
+     1.361,
+     256
+    ],
+    [
+     "2016",
+     1.835,
+     261
+    ],
+    [
+     "2017",
+     1.429,
+     259
+    ],
+    [
+     "2018",
+     1.135,
+     248
+    ],
+    [
+     "2019",
+     1.556,
+     256
+    ],
+    [
+     "2020",
+     3.333,
+     251
+    ],
+    [
+     "2021",
+     2.349,
+     251
+    ],
+    [
+     "2022",
+     3.647,
+     250
+    ],
+    [
+     "2023",
+     2.703,
+     249
+    ],
+    [
+     "2024",
+     4.324,
+     251
+    ],
+    [
+     "2025",
+     3.188,
+     247
+    ]
+   ]
+  }
+ },
+ {
+  "id": "solar_share_arizona_new_mexico",
+  "date": "2026-12-19",
+  "approved": false,
+  "topic": "generation mix",
+  "title": "Solar share of power in Arizona and New Mexico, 2001-2025",
+  "chart": {
+   "type": "grid100",
+   "fmt": {
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "steps": [
+    {
+     "label": "2001",
+     "value": 0.0
+    },
+    {
+     "label": "2002",
+     "value": 0.0
+    },
+    {
+     "label": "2003",
+     "value": 0.0
+    },
+    {
+     "label": "2004",
+     "value": 0.003
+    },
+    {
+     "label": "2005",
+     "value": 0.01
+    },
+    {
+     "label": "2006",
+     "value": 0.009
+    },
+    {
+     "label": "2007",
+     "value": 0.006
+    },
+    {
+     "label": "2008",
+     "value": 0.009
+    },
+    {
+     "label": "2009",
+     "value": 0.009
+    },
+    {
+     "label": "2010",
+     "value": 0.017
+    },
+    {
+     "label": "2011",
+     "value": 0.144
+    },
+    {
+     "label": "2012",
+     "value": 0.874
+    },
+    {
+     "label": "2013",
+     "value": 1.675
+    },
+    {
+     "label": "2014",
+     "value": 2.529
+    },
+    {
+     "label": "2015",
+     "value": 2.792
+    },
+    {
+     "label": "2016",
+     "value": 3.189
+    },
+    {
+     "label": "2017",
+     "value": 4.399
+    },
+    {
+     "label": "2018",
+     "value": 4.488
+    },
+    {
+     "label": "2019",
+     "value": 4.467
+    },
+    {
+     "label": "2020",
+     "value": 5.291
+    },
+    {
+     "label": "2021",
+     "value": 5.884
+    },
+    {
+     "label": "2022",
+     "value": 6.216
+    },
+    {
+     "label": "2023",
+     "value": 6.652
+    },
+    {
+     "label": "2024",
+     "value": 9.701
+    },
+    {
+     "label": "2025",
+     "value": 13.963
+    }
+   ],
+   "of": "of net generation"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Electric Power Monthly (Form EIA-923), net generation by state, utility-scale solar and all sources. ERW table eia_state_generation_monthly. Arizona and New Mexico together, the core of EIA's Southwest region; years with all twelve months of both states.",
+  "sentence": "Utility-scale solar made 14.0 percent of the net generation of Arizona and New Mexico in 2025, against 0.0 percent in 2001.",
+  "table": [
+   "eia_state_generation_monthly"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-11-28",
+  "csv": {
+   "name": "erw_research_solar_share_arizona_new_mexico.csv",
+   "columns": [
+    "year",
+    "solar_share_of_net_generation_pct"
+   ],
+   "rows": [
+    [
+     "2001",
+     0.0
+    ],
+    [
+     "2002",
+     0.0
+    ],
+    [
+     "2003",
+     0.0
+    ],
+    [
+     "2004",
+     0.003
+    ],
+    [
+     "2005",
+     0.01
+    ],
+    [
+     "2006",
+     0.009
+    ],
+    [
+     "2007",
+     0.006
+    ],
+    [
+     "2008",
+     0.009
+    ],
+    [
+     "2009",
+     0.009
+    ],
+    [
+     "2010",
+     0.017
+    ],
+    [
+     "2011",
+     0.144
+    ],
+    [
+     "2012",
+     0.874
+    ],
+    [
+     "2013",
+     1.675
+    ],
+    [
+     "2014",
+     2.529
+    ],
+    [
+     "2015",
+     2.792
+    ],
+    [
+     "2016",
+     3.189
+    ],
+    [
+     "2017",
+     4.399
+    ],
+    [
+     "2018",
+     4.488
+    ],
+    [
+     "2019",
+     4.467
+    ],
+    [
+     "2020",
+     5.291
+    ],
+    [
+     "2021",
+     5.884
+    ],
+    [
+     "2022",
+     6.216
+    ],
+    [
+     "2023",
+     6.652
+    ],
+    [
+     "2024",
+     9.701
+    ],
+    [
+     "2025",
+     13.963
+    ]
+   ]
+  }
+ },
+ {
+  "id": "uranium_price_us_reactors",
+  "date": "2026-12-20",
+  "approved": false,
+  "topic": "nuclear",
+  "title": "Uranium price paid by US reactors, USD a pound, 2003-2025",
+  "chart": {
+   "type": "columns",
+   "fmt": {
+    "decimals": 0
+   },
+   "points": [
+    {
+     "label": "2003",
+     "value": 10.81
+    },
+    {
+     "label": "2004",
+     "value": 12.61
+    },
+    {
+     "label": "2005",
+     "value": 14.36
+    },
+    {
+     "label": "2006",
+     "value": 18.61
+    },
+    {
+     "label": "2007",
+     "value": 32.78
+    },
+    {
+     "label": "2008",
+     "value": 45.88
+    },
+    {
+     "label": "2009",
+     "value": 45.86
+    },
+    {
+     "label": "2010",
+     "value": 49.29
+    },
+    {
+     "label": "2011",
+     "value": 55.64
+    },
+    {
+     "label": "2012",
+     "value": 54.99
+    },
+    {
+     "label": "2013",
+     "value": 51.99
+    },
+    {
+     "label": "2014",
+     "value": 46.16
+    },
+    {
+     "label": "2015",
+     "value": 44.13
+    },
+    {
+     "label": "2016",
+     "value": 42.43
+    },
+    {
+     "label": "2017",
+     "value": 38.8
+    },
+    {
+     "label": "2018",
+     "value": 38.81
+    },
+    {
+     "label": "2019",
+     "value": 35.59
+    },
+    {
+     "label": "2020",
+     "value": 33.27
+    },
+    {
+     "label": "2021",
+     "value": 33.91
+    },
+    {
+     "label": "2022",
+     "value": 39.08
+    },
+    {
+     "label": "2023",
+     "value": 43.8
+    },
+    {
+     "label": "2024",
+     "value": 52.71
+    },
+    {
+     "label": "2025",
+     "value": 58.46
+    }
+   ],
+   "mark": "2025"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Uranium Marketing Annual Report, weighted average price of uranium purchased by owners and operators of US civilian nuclear reactors. ERW table eia_uranium_marketing_annual. USD per pound of U3O8 equivalent, nominal.",
+  "sentence": "Owners and operators of US reactors paid USD 58.46 a pound for uranium in 2025, against USD 10.81 in 2003.",
+  "table": [
+   "eia_uranium_marketing_annual"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-23",
+  "csv": {
+   "name": "erw_research_uranium_price_us_reactors.csv",
+   "columns": [
+    "year",
+    "price_usd_per_lb_u3o8e"
+   ],
+   "rows": [
+    [
+     "2003",
+     10.81
+    ],
+    [
+     "2004",
+     12.61
+    ],
+    [
+     "2005",
+     14.36
+    ],
+    [
+     "2006",
+     18.61
+    ],
+    [
+     "2007",
+     32.78
+    ],
+    [
+     "2008",
+     45.88
+    ],
+    [
+     "2009",
+     45.86
+    ],
+    [
+     "2010",
+     49.29
+    ],
+    [
+     "2011",
+     55.64
+    ],
+    [
+     "2012",
+     54.99
+    ],
+    [
+     "2013",
+     51.99
+    ],
+    [
+     "2014",
+     46.16
+    ],
+    [
+     "2015",
+     44.13
+    ],
+    [
+     "2016",
+     42.43
+    ],
+    [
+     "2017",
+     38.8
+    ],
+    [
+     "2018",
+     38.81
+    ],
+    [
+     "2019",
+     35.59
+    ],
+    [
+     "2020",
+     33.27
+    ],
+    [
+     "2021",
+     33.91
+    ],
+    [
+     "2022",
+     39.08
+    ],
+    [
+     "2023",
+     43.8
+    ],
+    [
+     "2024",
+     52.71
+    ],
+    [
+     "2025",
+     58.46
+    ]
+   ]
+  }
+ },
+ {
+  "id": "eu_solar_share_by_month",
+  "date": "2026-12-21",
+  "approved": false,
+  "topic": "world power",
+  "title": "Solar share of EU27 electricity by month, 2017-2025",
+  "chart": {
+   "type": "heat",
+   "fmt": {
+    "decimals": 0,
+    "suffix": "%"
+   },
+   "rows": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "cols": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "values": [
+    [
+     1.29,
+     1.94,
+     3.77,
+     5.1,
+     5.87,
+     6.55,
+     6.26,
+     5.99,
+     4.47,
+     3.25,
+     1.63,
+     1.12
+    ],
+    [
+     1.3,
+     2.15,
+     2.92,
+     5.48,
+     6.6,
+     6.55,
+     7.03,
+     6.3,
+     5.21,
+     3.41,
+     1.64,
+     1.21
+    ],
+    [
+     1.35,
+     2.79,
+     4.07,
+     5.72,
+     6.2,
+     7.78,
+     7.04,
+     7.06,
+     5.48,
+     3.57,
+     1.6,
+     1.51
+    ],
+    [
+     1.81,
+     2.92,
+     4.98,
+     8.57,
+     9.19,
+     8.95,
+     9.01,
+     8.29,
+     6.82,
+     3.86,
+     2.49,
+     1.4
+    ],
+    [
+     1.56,
+     3.14,
+     5.65,
+     7.59,
+     9.17,
+     10.42,
+     9.5,
+     8.77,
+     7.46,
+     5.13,
+     2.45,
+     1.75
+    ],
+    [
+     2.47,
+     4.11,
+     6.91,
+     9.25,
+     12.21,
+     12.63,
+     12.54,
+     12.16,
+     9.03,
+     6.68,
+     3.58,
+     2.03
+    ],
+    [
+     2.55,
+     4.96,
+     7.43,
+     11.35,
+     14.39,
+     16.4,
+     15.04,
+     14.04,
+     12.7,
+     7.43,
+     3.92,
+     2.79
+    ],
+    [
+     3.46,
+     5.27,
+     8.91,
+     13.15,
+     17.2,
+     17.69,
+     18.0,
+     17.69,
+     13.28,
+     8.28,
+     4.82,
+     3.65
+    ],
+    [
+     4.11,
+     7.2,
+     12.14,
+     17.53,
+     20.39,
+     22.24,
+     20.55,
+     20.82,
+     15.86,
+     9.97,
+     6.21,
+     4.14
+    ]
+   ],
+   "ticks": [
+    {
+     "at": 0,
+     "label": "Jan"
+    },
+    {
+     "at": 2,
+     "label": "Mar"
+    },
+    {
+     "at": 4,
+     "label": "May"
+    },
+    {
+     "at": 6,
+     "label": "Jul"
+    },
+    {
+     "at": 8,
+     "label": "Sep"
+    },
+    {
+     "at": 10,
+     "label": "Nov"
+    }
+   ],
+   "low": 1.0,
+   "high": 23.0
+  },
+  "source": "Source: Eurostat, net electricity production by source, monthly (nrg_cb_pem), the European Union of 27. ERW table eurostat_electricity_monthly. Solar photovoltaic as a percent of all net production; years with all twelve months.",
+  "sentence": "Solar made 13.0 percent of the European Union's net electricity production in 2025, against 3.8 percent in 2017; its highest month was Jun 2025, at 22.2 percent.",
+  "table": [
+   "eurostat_electricity_monthly"
+  ],
+  "publisher": "Eurostat (Statistical Office of the European Union)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-24",
+  "csv": {
+   "name": "erw_research_eu_solar_share_by_month.csv",
+   "columns": [
+    "year",
+    "jan_pct",
+    "feb_pct",
+    "mar_pct",
+    "apr_pct",
+    "may_pct",
+    "jun_pct",
+    "jul_pct",
+    "aug_pct",
+    "sep_pct",
+    "oct_pct",
+    "nov_pct",
+    "dec_pct",
+    "year_pct"
+   ],
+   "rows": [
+    [
+     "2017",
+     1.29,
+     1.94,
+     3.77,
+     5.1,
+     5.87,
+     6.55,
+     6.26,
+     5.99,
+     4.47,
+     3.25,
+     1.63,
+     1.12,
+     3.795
+    ],
+    [
+     "2018",
+     1.3,
+     2.15,
+     2.92,
+     5.48,
+     6.6,
+     6.55,
+     7.03,
+     6.3,
+     5.21,
+     3.41,
+     1.64,
+     1.21,
+     3.998
+    ],
+    [
+     "2019",
+     1.35,
+     2.79,
+     4.07,
+     5.72,
+     6.2,
+     7.78,
+     7.04,
+     7.06,
+     5.48,
+     3.57,
+     1.6,
+     1.51,
+     4.364
+    ],
+    [
+     "2020",
+     1.81,
+     2.92,
+     4.98,
+     8.57,
+     9.19,
+     8.95,
+     9.01,
+     8.29,
+     6.82,
+     3.86,
+     2.49,
+     1.4,
+     5.428
+    ],
+    [
+     "2021",
+     1.56,
+     3.14,
+     5.65,
+     7.59,
+     9.17,
+     10.42,
+     9.5,
+     8.77,
+     7.46,
+     5.13,
+     2.45,
+     1.75,
+     5.835
+    ],
+    [
+     "2022",
+     2.47,
+     4.11,
+     6.91,
+     9.25,
+     12.21,
+     12.63,
+     12.54,
+     12.16,
+     9.03,
+     6.68,
+     3.58,
+     2.03,
+     7.581
+    ],
+    [
+     "2023",
+     2.55,
+     4.96,
+     7.43,
+     11.35,
+     14.39,
+     16.4,
+     15.04,
+     14.04,
+     12.7,
+     7.43,
+     3.92,
+     2.79,
+     9.058
+    ],
+    [
+     "2024",
+     3.46,
+     5.27,
+     8.91,
+     13.15,
+     17.2,
+     17.69,
+     18.0,
+     17.69,
+     13.28,
+     8.28,
+     4.82,
+     3.65,
+     10.609
+    ],
+    [
+     "2025",
+     4.11,
+     7.2,
+     12.14,
+     17.53,
+     20.39,
+     22.24,
+     20.55,
+     20.82,
+     15.86,
+     9.97,
+     6.21,
+     4.14,
+     13.005
+    ]
+   ]
+  }
+ },
+ {
+  "id": "us_dry_gas_exports",
+  "date": "2026-12-22",
+  "approved": false,
+  "topic": "natural gas",
+  "title": "U.S. dry natural gas exports, billion cubic feet, 1980-2024",
+  "chart": {
+   "type": "area",
+   "fmt": {
+    "decimals": 0
+   },
+   "points": [
+    {
+     "label": "1980",
+     "value": 48.7
+    },
+    {
+     "label": "1981",
+     "value": 59.4
+    },
+    {
+     "label": "1982",
+     "value": 51.7
+    },
+    {
+     "label": "1983",
+     "value": 54.6
+    },
+    {
+     "label": "1984",
+     "value": 54.8
+    },
+    {
+     "label": "1985",
+     "value": 55.3
+    },
+    {
+     "label": "1986",
+     "value": 61.3
+    },
+    {
+     "label": "1987",
+     "value": 54.0
+    },
+    {
+     "label": "1988",
+     "value": 73.6
+    },
+    {
+     "label": "1989",
+     "value": 106.9
+    },
+    {
+     "label": "1990",
+     "value": 85.6
+    },
+    {
+     "label": "1991",
+     "value": 129.2
+    },
+    {
+     "label": "1992",
+     "value": 216.3
+    },
+    {
+     "label": "1993",
+     "value": 140.2
+    },
+    {
+     "label": "1994",
+     "value": 161.7
+    },
+    {
+     "label": "1995",
+     "value": 154.1
+    },
+    {
+     "label": "1996",
+     "value": 153.4
+    },
+    {
+     "label": "1997",
+     "value": 157.0
+    },
+    {
+     "label": "1998",
+     "value": 159.0
+    },
+    {
+     "label": "1999",
+     "value": 163.4
+    },
+    {
+     "label": "2000",
+     "value": 243.7
+    },
+    {
+     "label": "2001",
+     "value": 373.3
+    },
+    {
+     "label": "2002",
+     "value": 516.2
+    },
+    {
+     "label": "2003",
+     "value": 679.9
+    },
+    {
+     "label": "2004",
+     "value": 854.1
+    },
+    {
+     "label": "2005",
+     "value": 728.6
+    },
+    {
+     "label": "2006",
+     "value": 724.0
+    },
+    {
+     "label": "2007",
+     "value": 822.5
+    },
+    {
+     "label": "2008",
+     "value": 963.3
+    },
+    {
+     "label": "2009",
+     "value": 1072.4
+    },
+    {
+     "label": "2010",
+     "value": 1136.8
+    },
+    {
+     "label": "2011",
+     "value": 1505.6
+    },
+    {
+     "label": "2012",
+     "value": 1618.8
+    },
+    {
+     "label": "2013",
+     "value": 1572.4
+    },
+    {
+     "label": "2014",
+     "value": 1514.2
+    },
+    {
+     "label": "2015",
+     "value": 1783.5
+    },
+    {
+     "label": "2016",
+     "value": 2335.4
+    },
+    {
+     "label": "2017",
+     "value": 3153.8
+    },
+    {
+     "label": "2018",
+     "value": 3607.8
+    },
+    {
+     "label": "2019",
+     "value": 4657.7
+    },
+    {
+     "label": "2020",
+     "value": 5284.7
+    },
+    {
+     "label": "2021",
+     "value": 6652.6
+    },
+    {
+     "label": "2022",
+     "value": 6906.4
+    },
+    {
+     "label": "2023",
+     "value": 7609.6
+    },
+    {
+     "label": "2024",
+     "value": 7707.0
+    }
+   ]
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), International Energy Statistics, dry natural gas exports, the United States (pipeline and LNG). ERW table eia_world_oil_gas_annual. Billion cubic feet a year.",
+  "sentence": "The United States exported 7,707 billion cubic feet of dry natural gas in 2024, against 49 billion in 1980.",
+  "table": [
+   "eia_world_oil_gas_annual"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-23",
+  "csv": {
+   "name": "erw_research_us_dry_gas_exports.csv",
+   "columns": [
+    "year",
+    "dry_gas_exports_bcf"
+   ],
+   "rows": [
+    [
+     "1980",
+     48.7
+    ],
+    [
+     "1981",
+     59.4
+    ],
+    [
+     "1982",
+     51.7
+    ],
+    [
+     "1983",
+     54.6
+    ],
+    [
+     "1984",
+     54.8
+    ],
+    [
+     "1985",
+     55.3
+    ],
+    [
+     "1986",
+     61.3
+    ],
+    [
+     "1987",
+     54.0
+    ],
+    [
+     "1988",
+     73.6
+    ],
+    [
+     "1989",
+     106.9
+    ],
+    [
+     "1990",
+     85.6
+    ],
+    [
+     "1991",
+     129.2
+    ],
+    [
+     "1992",
+     216.3
+    ],
+    [
+     "1993",
+     140.2
+    ],
+    [
+     "1994",
+     161.7
+    ],
+    [
+     "1995",
+     154.1
+    ],
+    [
+     "1996",
+     153.4
+    ],
+    [
+     "1997",
+     157.0
+    ],
+    [
+     "1998",
+     159.0
+    ],
+    [
+     "1999",
+     163.4
+    ],
+    [
+     "2000",
+     243.7
+    ],
+    [
+     "2001",
+     373.3
+    ],
+    [
+     "2002",
+     516.2
+    ],
+    [
+     "2003",
+     679.9
+    ],
+    [
+     "2004",
+     854.1
+    ],
+    [
+     "2005",
+     728.6
+    ],
+    [
+     "2006",
+     724.0
+    ],
+    [
+     "2007",
+     822.5
+    ],
+    [
+     "2008",
+     963.3
+    ],
+    [
+     "2009",
+     1072.4
+    ],
+    [
+     "2010",
+     1136.8
+    ],
+    [
+     "2011",
+     1505.6
+    ],
+    [
+     "2012",
+     1618.8
+    ],
+    [
+     "2013",
+     1572.4
+    ],
+    [
+     "2014",
+     1514.2
+    ],
+    [
+     "2015",
+     1783.5
+    ],
+    [
+     "2016",
+     2335.4
+    ],
+    [
+     "2017",
+     3153.8
+    ],
+    [
+     "2018",
+     3607.8
+    ],
+    [
+     "2019",
+     4657.7
+    ],
+    [
+     "2020",
+     5284.7
+    ],
+    [
+     "2021",
+     6652.6
+    ],
+    [
+     "2022",
+     6906.4
+    ],
+    [
+     "2023",
+     7609.6
+    ],
+    [
+     "2024",
+     7707.0
+    ]
+   ]
+  }
+ },
+ {
+  "id": "gas_fleet_fuel_per_mwh",
+  "date": "2026-12-23",
+  "approved": false,
+  "topic": "generation",
+  "title": "Fuel burned per MWh by the U.S. gas fleet, 2001-2024",
+  "chart": {
+   "type": "stairs",
+   "fmt": {
+    "decimals": 2,
+    "suffix": " MMBtu"
+   },
+   "points": [
+    {
+     "label": "2001",
+     "value": 10.841
+    },
+    {
+     "label": "2002",
+     "value": 10.326
+    },
+    {
+     "label": "2003",
+     "value": 9.999
+    },
+    {
+     "label": "2004",
+     "value": 9.735
+    },
+    {
+     "label": "2005",
+     "value": 9.489
+    },
+    {
+     "label": "2006",
+     "value": 9.324
+    },
+    {
+     "label": "2007",
+     "value": 9.126
+    },
+    {
+     "label": "2008",
+     "value": 8.948
+    },
+    {
+     "label": "2009",
+     "value": 8.837
+    },
+    {
+     "label": "2010",
+     "value": 8.802
+    },
+    {
+     "label": "2011",
+     "value": 8.793
+    },
+    {
+     "label": "2012",
+     "value": 8.651
+    },
+    {
+     "label": "2013",
+     "value": 8.64
+    },
+    {
+     "label": "2014",
+     "value": 8.598
+    },
+    {
+     "label": "2015",
+     "value": 8.486
+    },
+    {
+     "label": "2016",
+     "value": 8.486
+    },
+    {
+     "label": "2017",
+     "value": 8.502
+    },
+    {
+     "label": "2018",
+     "value": 8.454
+    },
+    {
+     "label": "2019",
+     "value": 8.334
+    },
+    {
+     "label": "2020",
+     "value": 8.393
+    },
+    {
+     "label": "2021",
+     "value": 8.333
+    },
+    {
+     "label": "2022",
+     "value": 8.322
+    },
+    {
+     "label": "2023",
+     "value": 8.27
+    },
+    {
+     "label": "2024",
+     "value": 8.298
+    }
+   ],
+   "base": "2001"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Form EIA-923, fuel consumed and net generation by plant, natural gas. ERW table eia923_plant_fuel_annual. The gas-fired fleet's fuel (MMBtu) over its net generation (MWh), the United States.",
+  "sentence": "The US gas-fired fleet burned 8.30 MMBtu of fuel for each MWh it generated in 2024, against 10.84 MMBtu in 2001.",
+  "table": [
+   "eia923_plant_fuel_annual"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-21",
+  "csv": {
+   "name": "erw_research_gas_fleet_fuel_per_mwh.csv",
+   "columns": [
+    "year",
+    "mmbtu_per_mwh"
+   ],
+   "rows": [
+    [
+     "2001",
+     10.841
+    ],
+    [
+     "2002",
+     10.326
+    ],
+    [
+     "2003",
+     9.999
+    ],
+    [
+     "2004",
+     9.735
+    ],
+    [
+     "2005",
+     9.489
+    ],
+    [
+     "2006",
+     9.324
+    ],
+    [
+     "2007",
+     9.126
+    ],
+    [
+     "2008",
+     8.948
+    ],
+    [
+     "2009",
+     8.837
+    ],
+    [
+     "2010",
+     8.802
+    ],
+    [
+     "2011",
+     8.793
+    ],
+    [
+     "2012",
+     8.651
+    ],
+    [
+     "2013",
+     8.64
+    ],
+    [
+     "2014",
+     8.598
+    ],
+    [
+     "2015",
+     8.486
+    ],
+    [
+     "2016",
+     8.486
+    ],
+    [
+     "2017",
+     8.502
+    ],
+    [
+     "2018",
+     8.454
+    ],
+    [
+     "2019",
+     8.334
+    ],
+    [
+     "2020",
+     8.393
+    ],
+    [
+     "2021",
+     8.333
+    ],
+    [
+     "2022",
+     8.322
+    ],
+    [
+     "2023",
+     8.27
+    ],
+    [
+     "2024",
+     8.298
+    ]
+   ]
+  }
+ },
+ {
+  "id": "uranium_bought_by_origin",
+  "date": "2026-12-24",
+  "approved": false,
+  "topic": "nuclear",
+  "title": "Uranium bought for US reactors, by origin, 2003-2025",
+  "chart": {
+   "type": "stack",
+   "fmt": {
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "x": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2021",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "name": "US origin",
+     "values": [
+      18.036,
+      19.254,
+      16.741,
+      16.242,
+      7.793,
+      14.47,
+      14.154,
+      7.915,
+      9.493,
+      17.05,
+      16.522,
+      6.216,
+      6.018,
+      10.672,
+      6.744,
+      9.677,
+      5.353,
+      4.651,
+      7.692,
+      7.249
+     ]
+    },
+    {
+     "name": "Foreign origin",
+     "values": [
+      81.964,
+      80.746,
+      83.259,
+      83.758,
+      92.209,
+      85.53,
+      85.846,
+      92.085,
+      90.507,
+      82.95,
+      83.478,
+      93.784,
+      93.982,
+      89.328,
+      93.256,
+      90.323,
+      94.861,
+      95.349,
+      92.308,
+      92.751
+     ]
+    }
+   ],
+   "mark": "US origin"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), Uranium Marketing Annual Report, uranium purchased by owners and operators of US civilian nuclear reactors, by origin. ERW table eia_uranium_marketing_annual. Percent of the pounds of U3O8 equivalent bought; the years the report gives both origins.",
+  "sentence": "Uranium of US origin was 7.2 percent of the uranium bought for US reactors in 2025, against 18.0 percent in 2003.",
+  "table": [
+   "eia_uranium_marketing_annual"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-23",
+  "csv": {
+   "name": "erw_research_uranium_bought_by_origin.csv",
+   "columns": [
+    "year",
+    "us_origin_pct",
+    "foreign_origin_pct"
+   ],
+   "rows": [
+    [
+     "2003",
+     18.036,
+     81.964
+    ],
+    [
+     "2004",
+     19.254,
+     80.746
+    ],
+    [
+     "2005",
+     16.741,
+     83.259
+    ],
+    [
+     "2006",
+     16.242,
+     83.758
+    ],
+    [
+     "2007",
+     7.793,
+     92.209
+    ],
+    [
+     "2008",
+     14.47,
+     85.53
+    ],
+    [
+     "2009",
+     14.154,
+     85.846
+    ],
+    [
+     "2010",
+     7.915,
+     92.085
+    ],
+    [
+     "2011",
+     9.493,
+     90.507
+    ],
+    [
+     "2012",
+     17.05,
+     82.95
+    ],
+    [
+     "2013",
+     16.522,
+     83.478
+    ],
+    [
+     "2014",
+     6.216,
+     93.784
+    ],
+    [
+     "2015",
+     6.018,
+     93.982
+    ],
+    [
+     "2016",
+     10.672,
+     89.328
+    ],
+    [
+     "2017",
+     6.744,
+     93.256
+    ],
+    [
+     "2018",
+     9.677,
+     90.323
+    ],
+    [
+     "2021",
+     5.353,
+     94.861
+    ],
+    [
+     "2023",
+     4.651,
+     95.349
+    ],
+    [
+     "2024",
+     7.692,
+     92.308
+    ],
+    [
+     "2025",
+     7.249,
+     92.751
+    ]
+   ]
+  }
  }
 ]
