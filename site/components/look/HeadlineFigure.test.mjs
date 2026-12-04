@@ -60,6 +60,11 @@ test("a screen reader hears the figure whole; without secondaries or sentence no
   assert.ok(!html.includes("<dl") && !html.includes("data-headline-sentence"));
 });
 
+test("the source line under the figures, last, in the captions grey", () => {
+  const html = draw({ source: "Source: ercot_zone_prices_history" });
+  assert.match(html, /<p data-source="1" class="[^"]*text-xs text-muted">Source: ercot_zone_prices_history<\/p><\/div>$/);
+});
+
 test("the figure carries the page's check key when given", () => {
   assert.match(draw({ stat: "l12_per" }), /<span data-headline-value="1" data-stat="l12_per" class="[^"]*">47.80<\/span>/);
 });

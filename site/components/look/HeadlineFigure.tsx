@@ -27,11 +27,13 @@ export type HeadlineFigureProps = {
   sentence?: ReactNode;
   /** the page's check key for the figure (data-stat), which scripts/check-values.mjs reads */
   stat?: string;
+  /** the source line under it: the tables the figures are read from (12 px, the captions grey) */
+  source?: ReactNode;
 };
 
 export const MAX_SECONDARY = 2;
 
-export function HeadlineFigure({ value, unit, label, secondary = [], sentence, stat }: HeadlineFigureProps) {
+export function HeadlineFigure({ value, unit, label, secondary = [], sentence, stat, source }: HeadlineFigureProps) {
   const two = secondary.slice(0, MAX_SECONDARY);
   return (
     <div data-look="headline-figure">
@@ -55,6 +57,7 @@ export function HeadlineFigure({ value, unit, label, secondary = [], sentence, s
         ) : null}
       </div>
       {sentence ? <p data-headline-sentence="1" className="mb-0 mt-3 max-w-[68ch] font-serif text-[20px] font-semibold leading-[1.35] text-ink">{sentence}</p> : null}
+      {source ? <p data-source="1" className="mb-0 mt-2 max-w-[68ch] text-xs text-muted">{source}</p> : null}
     </div>
   );
 }
