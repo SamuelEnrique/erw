@@ -47,3 +47,13 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 ## Part F
 
 - The hourly network job's failures of 20 November to 4 December: `queue/summary/2026-12-04-hourly-network-failures.md` (`19cfdf70b`). 46 failed runs and 2 retries, every one api.eia.gov's (HTTP 503, 504, its edge's error page), in two outages of most of a day (26 to 27 November, 2 to 3 December). Default: left as it is.
+
+## Session 12206 (11:00 to 11:20 UTC)
+
+- Gate 1c passed every check (10:40 UTC; its cleanup failed on an unregistered worktree, removed by hand); landing 1 (`fa81334b6`) pushed to `task/c800-g1` at 10:50 UTC, before-snapshot `c800-L1-before`; GitHub's checks still running at 11:20 UTC.
+- The reviewer branch built locally (port 3861) and walked at 1280 and 390 px as a reviewer (`runs/c800/walk_1280.out`, `walk_390.out`): no sideways scroll; every shut address shut; `/data/methods` had no index (now: method notes open under it; window 2 redirects the index to the Data page).
+- From the walk: the held grids' choices hidden for a reviewer (Grid picker, Select grids chips, the hourly operator list, the Datacenters grid list), `050bf2542`, `316f700bc`, `b2338f5e4`. EIA's public figures for those grids stay.
+- The start page's six doors tried as a reviewer (`runs/c800/doors.out`): Grid, Datacenters, Ask, Research and About work as written; Thesis waits for window 2's branch; Research's newest finding is a battery one (the laptop's, on the review page).
+- The full suite with node on the reviewer branch: 12307 tests, 18 failures, 15 of them failing in main too (node tests the gate skips); the three of the branch mended (`ba2faa093`: the events pin rewritten for "license needed", the Ask questions' GPU at 1.275 kW).
+- Window 2 asked window 1 to apply migration 042 (Thesis day count); declined (a migration is Samuel's); on the review page.
+- Reviewer gate at `56a1ef571` (gate 1's three last commits merged in) since 11:15 UTC, port 3871.
