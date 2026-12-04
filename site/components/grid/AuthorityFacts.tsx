@@ -46,7 +46,7 @@ function useFacts(stem: string | null) {
 function Row({ label, block, children, data }: { label: string; block: Block; children: ReactNode; data: string }) {
   return (
     <div data-facts-block={data}>
-      <dt className="cursor-help text-xs text-muted" title={tip(block)}>{label}{block.vintage ? <span className="text-[10px]"> ({block.vintage})</span> : null}</dt>
+      <dt className="cursor-help text-xs text-muted" title={tip(block)}>{label}{block.vintage ? <span className="text-xs"> ({block.vintage})</span> : null}</dt>
       <dd>{children}</dd>
     </div>
   );
@@ -157,7 +157,7 @@ export function AuthorityFacts({ code, region }: { code: string; region: string 
           <div className="mt-1"><Body f={reg.facts} /></div>
         </details>
       ) : null}
-      <p className="mt-1 text-[11px] text-muted">From EIA-860M, Form EIA-930 and the warehouse&apos;s public large-load rows; hover a heading for its table and vintage. Method: <Link href="/data/methods/authority_facts">authority facts</Link>.</p>
+      <p className="mt-1 text-xs text-muted">From EIA-860M, Form EIA-930 and the warehouse&apos;s public large-load rows; hover a heading for its table and vintage. Method: <Link href="/data/methods/authority_facts">authority facts</Link>.</p>
     </div>
   );
 }

@@ -150,7 +150,7 @@ function Power({ g, d }: { g: GridConfig; d: GridData }) {
               <tr key={s.v} className="border-b border-rule">
                 <td className="py-0.5 pr-2">{fuelName(s.v)}</td>
                 <td className="pr-2 text-right"><Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{shown(s.mwh)}</Num></td>
-                <td className="pr-2 text-right text-muted">{count(s.n)}</td>
+                <td className="pr-2 text-right">{count(s.n)}</td>
               </tr>
             ))}
           </tbody>

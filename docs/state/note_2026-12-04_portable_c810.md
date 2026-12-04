@@ -2,11 +2,13 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; the newest state is at the top. Session 12600. First commit 09:22 UTC on 4 December 2026 (01:22 PST). Step by step: `docs/state/progress_c810.md`.
 
-## Read this first (19:10 UTC, desktop window 2)
+## Read this first (20:08 UTC, desktop window 2)
 
 - **Chain 810 now runs in desktop window 2** (your word at 10:15 PST, the laptop closed). Sessions 12602 on. No model API is called.
 - **Research and the new mark are in window 1's gate together** (rows 19 and 20 of `docs/state/landing_request_window2.md`), results about 19:36 UTC.
 - **A reviewer sees no daily finding until you say yes.** Your yes or no for each of the fourteen: `docs/reviews/scv-2026-12-04/research-queue.md`.
+- **Part D's seven findings for 18 to 24 December are the laptop's** (your word of 12:00 PST, relayed at 20:05 UTC). Window 2 had built them before that word (19:39 UTC) and took them out of its branch at 20:06; its version is kept on `wip/c810-d7-window2` (`c31ec280f`) for the laptop to use or leave, not for landing.
+- **The fourteen read again from this machine's tables** (19:51 UTC; Redivis's draft was behind): three moved and are noted in the review document. Gas made 40.9 percent of US power in 2025 (not 40.8); Virginia's commercial sales were 87 TWh of 1,503 (not 84 of 1,493); the ten states' gas shares moved by at most 1.0 point.
 
 ## 1. Research (`/research`)
 

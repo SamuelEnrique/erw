@@ -1,10 +1,10 @@
 # Research: the fourteen daily findings, for your yes or no
 
-Chain 810 (the laptop's chain, continued in desktop window 2), session 12602. One finding a day from 4 to 17 December. A finding is shown to a reviewer only after you say yes. **Default: no.** Until you rule, the page shows a reviewer "No finding has been approved yet" where today's finding goes, and the internal view shows all fourteen marked "awaiting approval".
+Chain 810 (the laptop's chain, continued in desktop window 2), session 12602. One finding a day from 4 to 17 December. A finding is shown to a reviewer only after you say yes. **Default: no.** Until you rule, the page shows a reviewer "No finding has been approved yet" where today's finding goes, and the internal view shows all 14 marked "awaiting approval".
 
 **To say yes:** write `yes` beside a finding's number below, or tell any window "approve 1 to 14". A window sets `approved: true` in `site/data/findings/daily/findings.json` and asks for the landing. The page picks the day's finding by date by itself; a day with none approved shows the newest approved one with its own date.
 
-Every figure is from a warehouse table, read from Redivis's draft on 4 December 2026, and computed a second way: 734 of 734 figures agree. None is about a battery. No two share a chart type. The pictures are each finding's last frame, drawn without a browser in this machine's fonts (the page uses the site's own).
+Every figure is from a warehouse table and computed a second way. The fourteen were first read from Redivis's draft, which was behind; they were read again at 19:51 UTC on 4 December 2026 from the data machine's own warehouse tables, and three moved, each noted below: 734 of 734 figures agree. None is about a battery. No two share a chart type. The findings for 18 to 24 December are the laptop's (`research-queue-2.md`, Samuel's word of 12:00 PST). The pictures are each finding's last frame, drawn without a browser in this machine's fonts (the page uses the site's own).
 
 | # | Day | Finding | Chart | Yes or no |
 |---|---|---|---|---|
@@ -72,9 +72,10 @@ Every figure is from a warehouse table, read from Redivis's draft on 4 December 
 
 ![Sources of U.S. electricity generation, 2001-2025](research-queue-stills/us_generation_mix_wide.png)
 
-- **The figure:** Coal generated 16.6 percent of U.S. electricity in 2025, against 51.0 percent in 2001; natural gas generated 40.8 percent in 2025.
+- **The figure:** Coal generated 16.6 percent of U.S. electricity in 2025, against 51.0 percent in 2001; natural gas generated 40.9 percent in 2025.
 - **Table:** `eia_state_generation_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
 - **Checked:** 150 of 150 figures agree two ways. Sign-flip test of the 24 yearly changes (5 up): p under 0.01, the rise or fall is unlikely by chance. The words state the two figures only.
+- **Note:** Read again at 19:51 UTC from the data machine's table: gas 40.9 percent in 2025, not the draft's 40.8.
 - On a phone: [the tall frame](research-queue-stills/us_generation_mix_tall.png).
 
 ## 7. 2026-12-10: U.S. share of world oil and liquids production, 1993-2025
@@ -130,16 +131,17 @@ Every figure is from a warehouse table, read from Redivis's draft on 4 December 
 - **The figure:** Natural gas generated 73 percent of Florida's electricity in 2025, against 23 percent in 2001, the highest share among the ten states that generate the most.
 - **Table:** `eia_state_generation_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
 - **Checked:** 22 of 22 figures agree two ways. Not a series over time: no test against chance applies, and the sentence claims none.
+- **Note:** Read again at 19:51 UTC from the data machine's table: the same ten states, Ohio and Georgia now in each other's place; the 2025 shares moved by at most 1.0 point (New York 48.2 percent, not 47.2); the sentence is the same.
 - On a phone: [the tall frame](research-queue-stills/gas_share_by_state_tall.png).
 
 ## 13. 2026-12-16: Commercial electricity sales by state, 2025
 
 ![Commercial electricity sales by state, 2025](research-queue-stills/commercial_sales_by_state_wide.png)
 
-- **The figure:** Commercial customers in Virginia bought 84 TWh of electricity in 2025, number 4 among the states, of 1,493 TWh sold to commercial customers in the United States.
+- **The figure:** Commercial customers in Virginia bought 87 TWh of electricity in 2025, number 4 among the states, of 1,503 TWh sold to commercial customers in the United States.
 - **Table:** `eia_retail_sales_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
 - **Checked:** 2 of 2 figures agree two ways. Not a series over time: no test against chance applies, and the sentence claims none.
-- **Note:** The table read here (Redivis's draft) is behind the data machine's: the US total is 1,493 TWh here against 1,503 TWh in the draft of 19 November. Before a yes, the figure is read again from the live table.
+- **Note:** Read first from Redivis's draft, which was behind: Virginia 84 TWh of 1,493. Read again from the data machine's table at 19:51 UTC: 87 of 1,503, the figures shown.
 - On a phone: [the tall frame](research-queue-stills/commercial_sales_by_state_tall.png).
 
 ## 14. 2026-12-17: Coal consumption by country in 2024, million short tons

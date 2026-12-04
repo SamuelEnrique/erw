@@ -174,7 +174,7 @@ class ThePageDrawnAndReplicated(unittest.TestCase):
             self.assertIn(f'id="tip-decision-7507-{k}"', block)
             self.assertIn(f'data-decision-default="{k}"', block)
             self.assertIn(f'data-decision-source="{k}"', block)
-        self.assertNotIn("text-xs text-muted", block.replace("border border-muted text-[10px] leading-none text-muted", ""))
+        self.assertNotIn("text-xs text-muted", block.replace("border border-muted text-xs leading-none text-muted", ""))
 
 
 class TheTablesFromThePrices(unittest.TestCase):

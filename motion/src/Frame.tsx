@@ -6,14 +6,14 @@ import type { Base } from "./types";
 
 export const PAD = 72;
 
-// The E in the cardinal square (docs/brand.md: a white stem and three bars of 14, 11 and 17 units).
+// The mark (docs/brand.md, section 8; chain 810, session 12601): the three bars, cardinal on the white page, with no
+// square around them. In a 100 by 100 box: left edges at 10, tops at 13, 41.5 and 70, each 17 high, widths 80, 56 and
+// 80, corner radius 2.72 (docs/brand/erw-mark-bars.svg). Until 4 December 2026 this drew the E in a cardinal square.
 const Mark: React.FC<{ size: number }> = ({ size }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
-    <rect width="24" height="24" fill={C.cardinal} />
-    <rect x="4" y="3" width="3" height="18" fill="#FFFFFF" />
-    <rect x="4" y="3" width="14" height="3" fill="#FFFFFF" />
-    <rect x="4" y="10.5" width="11" height="3" fill="#FFFFFF" />
-    <rect x="4" y="18" width="17" height="3" fill="#FFFFFF" />
+  <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden>
+    <rect x="10" y="13" width="80" height="17" rx="2.72" fill={C.cardinal} />
+    <rect x="10" y="41.5" width="56" height="17" rx="2.72" fill={C.cardinal} />
+    <rect x="10" y="70" width="80" height="17" rx="2.72" fill={C.cardinal} />
   </svg>
 );
 

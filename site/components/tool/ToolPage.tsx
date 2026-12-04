@@ -31,7 +31,7 @@ export function SettingsFold({ id, title, summary, open, children }: { id: strin
 export function Tip({ label, children, id }: { label: string; children: ReactNode; id: string }) {
   return (
     <span className="tip relative inline-block align-baseline" data-tip={id}>
-      <button type="button" className="relative ml-1 inline-flex h-4 w-4 items-center justify-center border border-muted text-[10px] leading-none text-muted before:absolute before:-inset-1 before:content-['']" aria-label={`About ${label}`} aria-describedby={`tip-${id}`}>i</button>
+      <button type="button" className="relative ml-1 inline-flex h-4 w-4 items-center justify-center border border-muted text-xs leading-none text-muted before:absolute before:-inset-1 before:content-['']" aria-label={`About ${label}`} aria-describedby={`tip-${id}`}>i</button>
       <span role="tooltip" id={`tip-${id}`} className="absolute left-0 top-5 z-10 hidden w-72 max-w-[80vw] border border-rule bg-paper px-2 py-1.5 text-left text-xs font-normal leading-snug text-ink">{children}</span>
     </span>
   );
@@ -122,11 +122,15 @@ export function InputPanel({ title, children, note, reset }: { title: string; ch
 }
 
 /** A table with a cardinal header row and thin grey rules. `highlight` rows are fog beige. */
-export function ToolTable({ head, rows, minWidth = 520, caption, words }: {
+export function ToolTable({ head, rows, minWidth = 520, caption, words, figures }: {
   head: ReactNode[]; rows: { key: string; cells: ReactNode[]; highlight?: boolean; muted?: boolean; wide?: ReactNode }[]; minWidth?: number; caption?: string;
   /** a table of words, not numbers: every column reads from the left. A row's `wide` is one cell of words across the columns after the first. */
   words?: boolean;
+  /** in a table of words, the columns (by index) that hold one figure a cell: right-aligned in mono (docs/brand.md
+   *  section 7; chain 800, brand read B6, 4 December 2026). */
+  figures?: number[];
 }) {
+  const sideOf = (i: number) => (words && !figures?.includes(i) ? "text-left" : figures?.includes(i) ? "text-right font-mono" : "text-right");
   const side = words ? "text-left" : "text-right";
   return (
     <div className="overflow-x-auto" {...scrollRegion(caption)}>
@@ -134,7 +138,7 @@ export function ToolTable({ head, rows, minWidth = 520, caption, words }: {
         {caption ? <caption className="sr-only">{caption}</caption> : null}
         <thead>
           <tr className="bg-accent text-white">
-            {head.map((h, i) => (emptyCell(h) ? <td key={i} data-empty-head="1" className="px-3 py-1.5" /> : <th key={i} scope="col" className={`px-3 py-1.5 font-normal ${i ? side : ""}`}>{h}</th>))}
+            {head.map((h, i) => (emptyCell(h) ? <td key={i} data-empty-head="1" className="px-3 py-1.5" /> : <th key={i} scope="col" className={`px-3 py-1.5 font-normal ${i ? (figures?.includes(i) ? "text-right" : side) : ""}`}>{h}</th>))}
           </tr>
         </thead>
         <tbody>
@@ -142,7 +146,7 @@ export function ToolTable({ head, rows, minWidth = 520, caption, words }: {
             <tr key={r.key} className={`border-b border-rule ${r.highlight ? "bg-paper font-semibold" : ""} ${r.muted ? "text-muted" : ""}`}>
               {r.wide !== undefined
                 ? <><th scope="row" className="px-3 py-1.5 font-normal">{r.cells[0]}</th><td colSpan={head.length - 1} className="px-3 py-1.5 text-left text-muted">{r.wide}</td></>
-                : r.cells.map((c, i) => (i === 0 ? (emptyCell(c) ? <td key={i} data-empty-head="1" className="px-3 py-1.5" /> : <th key={i} scope="row" className="px-3 py-1.5 font-normal">{c}</th>) : <td key={i} className={`px-3 py-1.5 ${side}`}>{c}</td>))}
+                : r.cells.map((c, i) => (i === 0 ? (emptyCell(c) ? <td key={i} data-empty-head="1" className="px-3 py-1.5" /> : <th key={i} scope="row" className="px-3 py-1.5 font-normal">{c}</th>) : <td key={i} className={`px-3 py-1.5 ${sideOf(i)}`}>{c}</td>))}
             </tr>
           ))}
         </tbody>
