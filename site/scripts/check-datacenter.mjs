@@ -93,7 +93,8 @@ const T = await tablesOf();
 check(page.status === 200 && text.includes("What a datacenter pays") && !/\bundefined\b|NaN/.test(text), '/cost-of-power opens as "What a datacenter pays", with no "undefined" and no NaN');
 check(["What a datacenter pays", "What a generator earns", "What a battery earns"].every((t) => plain(/<nav[^>]*aria-label="Cost of power"[\s\S]*?<\/nav>/.exec(page.html)?.[0] ?? "").includes(t)), "the three tabs: What a datacenter pays, What a generator earns, What a battery earns");
 // session 213 named the first question for a buyer ("What will it pay?"); session 228 answered the other three, as questions
-check(["What will it pay?", "Will the power be there?", "How clean?", "How soon?"].every((t) => html.includes(`>${t}</h2>`)), "the four questions are four sections: What will it pay? Will the power be there? How clean? How soon? (sessions 213 and 228)");
+// chain 800, hostile read D12, Samuel's word of 4 December 2026: the second question is "How often was power scarce?"
+check(["What will it pay?", "How often was power scarce?", "How clean?", "How soon?"].every((t) => html.includes(`>${t}</h2>`)), "the four questions are four sections: What will it pay? How often was power scarce? How clean? How soon? (sessions 213 and 228)");
 // session 190 linked the page's own note (datacenter_pays_algorithm); session 213 gave the three tools one line of what the model cannot see, linked to the note
 check(page.html.includes("/data/methods/datacenter_pays_algorithm") && page.html.includes("datacenter_pays_algorithm#cannot-see") && (text.match(/cannot see/g) ?? []).length === 1 && !/upper bound|Wholesale energy only|limitation/i.test(text),
   "the page names its Method note (datacenter_pays_algorithm) and its one line of what the model cannot see links the note's list; no other method prose on its face");

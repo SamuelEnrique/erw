@@ -332,7 +332,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
               {/* session 228: the three answers beside "What will it pay?", computed for this load from the live set and the
                   page's own files (lib/datacenter/answers.ts); each number carries its check key */}
               <div data-question="power">
-              <ToolSection title="Will the power be there?" id="there">
+              {/* chain 800, hostile read D12, Samuel's word of 4 December 2026: the section counts the hours the price
+                  reached the scarcity level, not whether a load can connect or be served, so its title asks that */}
+              <ToolSection title="How often was power scarce?" id="there">
                 {M.answers?.ok ? <PowerThere a={M.answers.data} f={M.answerFacts} b={siteB} /> : <p className="max-w-3xl text-sm" role="status" data-answer="power" data-answer-none="1">{M.answers ? `The live set could not be read, so no figure is shown: ${M.answers.reason}` : `Twelve complete months are not held for ${x.region}, so the hours short in them cannot be counted.`}</p>}
               </ToolSection>
               </div>
