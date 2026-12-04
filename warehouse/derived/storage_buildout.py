@@ -49,7 +49,7 @@ METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storag
 REGISTRY = os.path.join(ROOT, "warehouse", "metadata", "sources.csv")
 INPUTS = {"operating": "eia860m_operating_generators", "planned": "eia860m_planned_generators",
           "retired": "eia860m_retired_generators"}
-RETIRED_ALL = "eia860m_retired_generators_all"   # session 11408: read when held, for batteries retired before the window
+RETIRED_ALL = "eia860m_retired_generators_all"   # session 11408: for batteries retired before the window; session 12006: required
 ISO_OF_BA = {"CISO": "caiso", "ERCO": "ercot", "ISNE": "isone", "MISO": "miso", "NYIS": "nyiso", "PJM": "pjm",
              "SWPP": "spp"}
 OUTSIDE, TOTAL = "us:outside_isos", "us:total"
@@ -236,7 +236,7 @@ def main(argv=None):
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     log = ip.Log(os.path.join(ip.LOG_DIR, f"storage_buildout_{run_id}.log"))
     status = dict(table=NAME, market="derived", status="ok", detail="")
-    missing = [t for t in INPUTS.values() if not os.path.exists(os.path.join(inputs_dir, t + ".csv"))]
+    missing = [t for t in [*INPUTS.values(), RETIRED_ALL] if not os.path.exists(os.path.join(inputs_dir, t + ".csv"))]
     if missing:  # session 10 ruling 3: a derived table without its inputs on the runner skips with a warning
         msg = f"inputs not on this machine: {', '.join(missing)}; the table is left as it is"
         log(f"SKIPPED: {msg}")
@@ -255,9 +255,8 @@ def main(argv=None):
         license_ = "internal" if any(lic[s] == "internal" for s in srcs) else "public"
         urls = sorted(set(op["source_url"]) | set(pl["source_url"]) | set(rt["source_url"]))
         all_path = os.path.join(inputs_dir, RETIRED_ALL + ".csv")
-        rt_all = read(all_path) if os.path.exists(all_path) else None
-        if rt_all is not None:
-            srcs = sorted(set(srcs) | set(rt_all["source"]))
+        rt_all = read(all_path)
+        srcs = sorted(set(srcs) | set(rt_all["source"]))
         rows, st = build(op, pl, rt, log, rt_all)
         s = pd.DataFrame({
             "entity": rows["entity"], "variable": rows["variable"], "ts_utc": rows["month"] + "-01T00:00:00Z",
