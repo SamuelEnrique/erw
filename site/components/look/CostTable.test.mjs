@@ -26,6 +26,12 @@ test("rows 32 to 36 px tall", () => {
   const trs = tags(draw(), "tr");
   assert.equal(trs.length, 4);
   for (const a of trs) assert.match(attr(a, "class"), /\bh-\[34px\]/);
+  // a line of 14 px text at 1.5 leading (21 px) and 6 px above and below fits the row; a wrapped row grows, its lines
+  // kept off the rules
+  assert.ok(14 * 1.5 + 2 * 6 <= ROW_HEIGHT);
+  const cells = [...tags(draw(), "td"), ...tags(draw(), "th").filter((t) => attr(t, "scope") === "row")];
+  assert.ok(cells.length > 0);
+  for (const a of cells) assert.match(attr(a, "class"), /(^|\s)py-1\.5(\s|$)/);
 });
 
 test("one dark rule under the header, light rules between rows, none after the last, no outer border", () => {
@@ -86,7 +92,7 @@ test("a scroll box at phone width, the first column held in place, a name for th
 
 test("a row of words spans the figure columns, left in sans", () => {
   const html = draw({ rows: [...rows, { key: "cap", cells: { grid: "Capacity charges" }, wide: "no public figure" }] });
-  assert.match(html, /<th scope="row"[^>]*>Capacity charges<\/th><td colSpan="3" data-wide="1" class="min-w-\[24ch\] py-0 pl-6 text-left font-sans">no public figure<\/td><\/tr>/);
+  assert.match(html, /<th scope="row"[^>]*>Capacity charges<\/th><td colSpan="3" data-wide="1" class="min-w-\[24ch\] py-1.5 pl-6 text-left font-sans">no public figure<\/td><\/tr>/);
 });
 
 test("a cell not held says so in grey, never a dash; the highlighted row on fog", () => {

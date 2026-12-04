@@ -55,10 +55,10 @@ export function CostTable({ columns, rows, caption, total, fmt = two, source }: 
         const type = c.numeric ? `whitespace-nowrap text-right font-mono ${kind === "total" ? "font-medium" : "font-normal"}` : `text-left font-sans ${first ? "min-w-[12ch] max-w-[32ch]" : "min-w-[16ch]"}`;
         const weight = first ? "font-semibold" : "";
         return first
-          ? <th key={c.key} scope="row" className={`py-0 pr-6 ${type} ${weight} ${pos}`}>{cell(r.cells[c.key], c, fmt)}</th>
-          : <td key={c.key} className={`py-0 pl-6 ${type}`}>{cell(r.cells[c.key], c, fmt)}</td>;
+          ? <th key={c.key} scope="row" className={`py-1.5 pr-6 ${type} ${weight} ${pos}`}>{cell(r.cells[c.key], c, fmt)}</th>
+          : <td key={c.key} className={`py-1.5 pl-6 ${type}`}>{cell(r.cells[c.key], c, fmt)}</td>;
       })}
-      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="min-w-[24ch] py-0 pl-6 text-left font-sans">{r.wide}</td> : null}
+      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="min-w-[24ch] py-1.5 pl-6 text-left font-sans">{r.wide}</td> : null}
     </tr>
   );
   return (
@@ -69,7 +69,7 @@ export function CostTable({ columns, rows, caption, total, fmt = two, source }: 
           <thead>
             <tr className="h-[34px] border-b border-ink">
               {columns.map((c, i) => (
-                <th key={c.key} scope="col" className={`py-0 align-bottom text-xs font-normal text-muted ${i === 0 ? "sticky left-0 z-[1] bg-surface pr-6 text-left" : `pl-6 ${c.numeric ? "text-right" : "text-left"}`}`}>{c.label}</th>
+                <th key={c.key} scope="col" className={`pb-1.5 pt-0 align-bottom text-xs font-normal text-muted ${i === 0 ? "sticky left-0 z-[1] bg-surface pr-6 text-left" : `pl-6 ${c.numeric ? "text-right" : "text-left"}`}`}>{c.label}</th>
               ))}
             </tr>
           </thead>
