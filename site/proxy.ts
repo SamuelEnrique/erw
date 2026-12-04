@@ -38,12 +38,30 @@ export function pagesOf(path: string): string[] {
   return out;
 }
 
+/** Session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December 2026: "site/public/seller gated"): the
+ * public folders of the closed tools. Until 12210 every address with a file extension was left alone, so the seller
+ * tab's downloads (/seller/erw_2026_generator_hourly.csv, its .do and its .py, and the price files it reads) and the
+ * battery page's (/battery/erw_2026_battery_dispatch.csv and its two files) were open to anyone while the tools were
+ * shut (row M10). A file under either folder now answers 404 to a visitor and to a reviewer; the internal cookie still
+ * opens it. The folders: site/public/seller (What a generator earns, /cost-of-power/seller) and site/public/battery
+ * (What a battery earns, /cost-of-power/battery). No other folder of site/public belongs to a closed tool alone; the
+ * demos' films are served by app/demos/media, not from site/public. A file address only: /battery/customer, a page,
+ * keeps the curtain. */
+export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i;
+export function closedFile(path: string): boolean {
+  let plain = path;
+  try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
+  return CLOSED_FILES.test(plain.split(/[?#]/)[0]);
+}
+
 /** What a browser without the internal cookie is answered at a path: the page itself ("open"), the in-review page at
- * the same address ("curtain"), or 404 ("closed": a transport address of a page in review). */
+ * the same address ("curtain"), or 404 ("closed": a transport address of a page in review, or since session 12210 a
+ * closed tool's file). */
 export type Gets = "open" | "curtain" | "closed";
 export function visitorGets(path: string): Gets {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
+  if (closedFile(path)) return "closed";  // session 12210: before the transport addresses and the exempt files
   const pages = pagesOf(plain);
   if (pages.length > 0) return pages.every((p) => statusOf(p) === "live") ? "open" : "closed";
   return exempt(path) || statusOf(path) === "live" ? "open" : "curtain";
@@ -103,7 +121,9 @@ export async function proxy(req: NextRequest) {
 }
 
 // An address with a file extension is left alone (a CSV route applies its page's status itself), unless the
-// extension is .rsc in any case: those are the transport addresses above.
+// extension is .rsc in any case: those are the transport addresses above. Session 12210 (chain 800, hostile read item
+// 10, Samuel's word of 4 December 2026): nor is a file under /seller/ or /battery/ (CLOSED_FILES above), in any case and
+// after any number of slashes, nor an address whose first part carries an escape (%73eller), which the proxy decodes.
 export const config = {
-  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
+  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
 };
