@@ -53,9 +53,10 @@ test("no box: no border, no fill, no rounded corner, no shadow", () => {
   noMachineLook(html, "HeadlineFigure");
 });
 
-test("a screen reader hears the figure whole; without secondaries or sentence nothing empty is drawn", () => {
+test("the figure's label is shown over it, first, as the secondary labels are; without secondaries or sentence nothing empty is drawn", () => {
   const html = render(h(HeadlineFigure, { value: "47.80", unit: "USD/MWh", label: "Market energy" }));
-  assert.match(html, /<p class="m-0"><span class="sr-only">Market energy: <\/span><span data-headline-value="1"[^>]*>47.80<\/span>/);
+  assert.match(html, /<p class="m-0"><span data-headline-label="1" class="mb-1 block text-xs text-muted">Market energy<\/span><span data-headline-value="1"[^>]*>47.80<\/span>/);
+  assert.ok(!/sr-only/.test(html), "the label is not hidden");
   assert.ok(!/aria-label/.test(html), "no name on a paragraph");
   assert.ok(!html.includes("<dl") && !html.includes("data-headline-sentence"));
 });

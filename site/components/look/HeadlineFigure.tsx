@@ -19,7 +19,7 @@ export type HeadlineFigureProps = {
   value: string;
   /** its unit, in ink beside it ("USD per MWh") */
   unit: string;
-  /** what the figure is, for a screen reader and as the figure's title ("Market energy, last twelve months") */
+  /** what the figure is, one line over it in the captions grey, as each secondary figure's label ("Market energy, last twelve months") */
   label: string;
   /** at most two; a third is not drawn */
   secondary?: SecondaryFigure[];
@@ -39,7 +39,9 @@ export function HeadlineFigure({ value, unit, label, secondary = [], sentence, s
     <div data-look="headline-figure">
       <div className="flex flex-wrap items-end gap-x-12 gap-y-4">
         <p className="m-0">
-          <span className="sr-only">{label}: </span>
+          {/* session 12819: the label is shown, as the secondary figures' are (it was screen-reader text, so a reader saw a
+              bare figure); it comes first, so a screen reader hears it before the figure */}
+          <span data-headline-label="1" className="mb-1 block text-xs text-muted">{label}</span>
           <span data-headline-value="1" data-stat={stat} className="font-serif text-[44px] font-semibold leading-none text-accent sm:text-[64px]">{value}</span>
           <span data-headline-unit="1" className="ml-2 font-serif text-[20px] font-semibold text-ink sm:text-[24px]">{unit}</span>
         </p>
