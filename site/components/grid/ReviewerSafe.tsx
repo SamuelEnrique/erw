@@ -11,9 +11,8 @@ import { useReviewer } from "@/components/Reviewer";
 
 /** True when the page must be drawn for a reviewer: a reviewer's browser, or any browser before /api/reviewer answers. */
 export function useReviewerView(): boolean {
-  const reviewer = useReviewer();
   const internal = useInternal();
-  return reviewer && !internal;
+  return useReviewer() && !internal;
 }
 
 /** Draws `reviewer` for a reviewer (nothing when it is left out) and the children for everyone else. */
