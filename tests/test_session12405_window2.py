@@ -286,7 +286,10 @@ class AskPage(unittest.TestCase):
         self.assertIn("counts(cat.data, DOCS.sources)", page)
         self.assertNotIn("publisherCount", page + lib)
         self.assertIn("Tables with public rows", page)
-        self.assertIn("Outside publishers whose own reports the counted tables are read from", page)
+        self.assertIn("Outside publishers whose own reports the counted tables are read from", page)  # S4
+        self.assertIn("Tables on the site's live catalogue with rows their publishers allow to be shown", page)  # S5
+        self.assertIn('"The latest time a table on the site was loaded."', page)  # S15
+        self.assertNotIn("prices refresh every 15 minutes", page)
 
     def test_the_builder_writes_the_next_runs_right(self):
         """Session 12410, hostile read T2, T3, T4, T11, T12, T14, in warehouse/thesis (no model, no request)."""

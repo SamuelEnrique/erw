@@ -23,10 +23,10 @@ export default async function Start() {
   const cat = await attempt(catalogue);
   const c = cat.ok ? counts(cat.data, DOCS.sources) : null;
   const cells: [string, string, string, string][] = [
-    ["tables", "Tables with public rows", c ? c.tables.toLocaleString("en-US") : "not read", "Tables in the warehouse with rows their publishers allow to be shown, each with its source and license; a table held for a license is not counted (the catalogue on Data and methods)."],
+    ["tables", "Tables with public rows", c ? c.tables.toLocaleString("en-US") : "not read", "Tables on the site's live catalogue with rows their publishers allow to be shown, each with its source and license; a table held for a license or not yet settled is not counted (the catalogue on Data and methods)."],
     ["rows", "Rows", c ? c.rows.toLocaleString("en-US") : "not read", "Rows across those tables, as the last load counted them."],
     ["publishers", "Publishers", c ? c.publishers.toLocaleString("en-US") : "not read", "Outside publishers whose own reports the counted tables are read from: grid operators, federal agencies and regulators. The ERW's own derived tables and news outlets are not counted (the source registry on Terms)."],
-    ["refresh", "Newest refresh", c?.newest ? `${c.newest.slice(0, 10)} ${c.newest.slice(11, 16)} UTC` : "not read", "The latest time any table was refreshed; prices refresh every 15 minutes, most tables daily."],
+    ["refresh", "Newest refresh", c?.newest ? `${c.newest.slice(0, 10)} ${c.newest.slice(11, 16)} UTC` : "not read", "The latest time a table on the site was loaded."],
   ];
   return (
     <Brand>
