@@ -53,3 +53,14 @@ branch, requests that branch as a row above, and marks the fault here with the c
 | A13 | `/ask`, model rules | `forms.ts` 133 to 136; spec rule 9 "the battery page" | Battery and storage tables answerable by a reviewer | Refuse them for a reviewer | to mend |
 | A14 | `/ask`, answer g1 | "see /board for those" | `/board` not open to a reviewer | Drop the pointer in `spec.json` | to mend |
 | A15 | `/ask`, tip | "35 days" | CAISO and PJM demand hold 31 | "about a month" | to mend |
+| S1 | `/about`, `/data` | "107" tables (`/about`) against "114" (`/start`, `/data`); rows and publishers differ too | Two sets of counts for one warehouse | One shared `counts()` with window 1's `/start` | to mend |
+| S2 | `/about` | "A table is public only when every one of its sources allows republication." | The 107 include 25 "license needed" tables, 8 wholly NYISO, ISO-NE or MISO | Drop tables whose every row is held; "tables with public rows" | to mend |
+| S4 | `/about` | "Publishers 207", "Source reports 586" | From the whole registry: 476 of 586 reports name no counted table; ERW and catch-alls counted; CAISO three spellings | Deduped outside publishers of the counted tables | to mend |
+| S6 | `/about`, the map | "the same tables for every tool" | Map shows only `/grid` and `/cost-of-power` | Table lists for Ask and Research in `pages.ts` | to mend |
+| S7 | `/about`, step 1 | "keeps it exactly as received" | 37 derived and 10 model-read tables of 107 | One line on derived and model-read tables | to mend |
+| S8 | `/about` | "one shape" against "one of three shapes" | Both visible | For Samuel: "one standard" | to mend |
+| S9 | `/about`, glossary | "most ERW tables come from it" | EIA 179 of 718 | "more than from any other publisher" | to mend |
+| S10 | `/about` | "built at Stanford's GSE, Doerr, and Engineering schools"; the team line | Nothing backs Doerr or Engineering; no roles | For Samuel: a program or advisor each, one role each | to mend |
+| S11 | `/research` | "each card downloads its data, its Stata do-file and its Python file" | 14 csv, 12 py, 11 do in `site/public/findings` | Say it of the cards that have them, or add the missing files | to mend |
+| S13 | `/about`, the map | "Cost of power" | Menu says "Datacenters" | Use the menu label | to mend |
+| S14 | `/about`, the map | `/grid`'s tables | Three tables `/grid` names are missing | Add them to `pages.ts` | to mend |

@@ -53,7 +53,35 @@
 
 ## 4. About and Start
 
-(in progress)
+- Read 20:00 to 20:20 UTC from the code (origin/main), the live catalogue (197 rows, read only), STATUS.md and
+  the license records. `runs/c800/prod_about.html` and `prod_start.html` are the in-review page, not these pages.
+- Figures: every count recomputes exactly by its page's own rule. `/start`: 114 tables, 20,487,683 rows, 191
+  publishers, newest 2026-12-04 18:48:39 UTC. `/about`: 107, 20,462,739, 207 publishers, 586 reports. `/data`:
+  114. The three hub prices on `/about` (35.26, 42.3227, -0.9207) equal `iso_rtm_hub_prices`.
+- The warehouse itself: 718 tables, 601 public, 176,074,206 public rows (STATUS.md). Both pages count the live
+  catalogue, about a sixth of it.
+- The `/start` sentence is word for word. No battery, storage, game or film named or linked ("Play" is the
+  replay control). No em dash.
+- Refuter: 8 confirmed, 11 partly, 1 unverifiable (needs a model call), 3 refuted.
+
+| # | Page | The exact words | What is wrong | The fix | Owner |
+|---|---|---|---|---|---|
+| S1 | `/start`, `/about`, `/data` | "Tables 114" (`/start`, `/data`) against "107" (`/about`); rows 20,487,683 against 20,462,739; publishers 191 against 207 | Three pages, two sets of counts for one warehouse: the first thing a VC cross-checks | One shared `counts()` for all three pages | window 1 (`/start`) and window 2 (`/about`, `/data`) |
+| S2 | `/about`, visible and hover | "A table is public only when every one of its sources allows republication."; "Public tables are those every source allows the ERW to republish" | The 107 include 25 tables marked "license needed" (1,428,357 rows); 8 are wholly NYISO, ISO-NE or MISO (242,107 rows: `isone_dam_zone_prices`, `nyiso_rtm_zone_prices`, ...) | Drop a table whose every row is a held grid's; say "tables with public rows" | window 2 |
+| S3 | `/about`, license hover | "takes the most restrictive license among them" | `deal_counterparties` is counted public though its own CSV header says "License: as energy_deals (license needed since 2026-10-21)" | Hold `deal_counterparties` (a license matter: for Samuel's yes) | window 1 (catalogue), for Samuel |
+| S4 | `/about` "Publishers 207", `/start` "Publishers 191" | "publishers whose own reports the tables are read from" | Counted from the whole source registry, not the counted tables: 476 of 586 reports name none; "ERW" and three catch-alls counted; CAISO spelled three ways, EIA two; the counted tables trace to about 25 outside publishers | Count deduped outside publishers of the counted tables' sources | window 2 (`/about`), window 1 (`/start`) |
+| S5 | `/start`, hover | "Public tables in the warehouse" | They are the live catalogue's 114, not the warehouse's 601 | "Tables on the site's live catalogue" | window 1 |
+| S6 | `/about`, the map | "And one context layer, the same tables for every tool, is what each tool draws on." | The map shows two tools (`/grid` 10 tables, `/cost-of-power` 3); Ask, Research and Thesis are absent | Give Ask and Research real table lists in `pages.ts`, or "the tools below" | window 2 |
+| S7 | `/about`, step 1 | "keeps it exactly as received" | Of the 107: 60 source, 37 derived, 10 read by a model (e.g. `utility_large_load_rules`); no step says so | One line on derived and model-read tables and their checks | window 2 |
+| S8 | `/about` | "consolidated into one shape" against "one of three shapes" | Both visible on one page | "one standard" in the first line (owner's wording: for Samuel) | window 2 |
+| S9 | `/about`, glossary | "most ERW tables come from it" (EIA) | 179 of 718 | "more ERW tables come from it than from any other publisher" | window 2 |
+| S10 | `/about` | "built at Stanford's GSE, Doerr, and Engineering schools"; "Samuel Enrique Camacho, with Ben Domingue and Khalid Osman." | Mandated words, but nothing on the page backs Doerr or Engineering, and no roles: the first thing an investor asks | For Samuel: a program or advisor for each school, one role each | window 2, for Samuel |
+| S11 | `/start`, Research door | "Open the newest finding." | Nothing on `/research` is called that; and "each card downloads its data, its Stata do-file and its Python file" fails (14 csv, 12 py, 11 do) | "Open This week's chart" | window 1 (door), window 2 (Research) |
+| S12 | `/start`, Datacenters door | "sort by a column" | Sort by acts only after Show is pressed (`AllGridsForm.tsx` 91 to 99) | "choose Sort by and press Show" | window 1 |
+| S13 | `/about`, the map | "Cost of power" | The menu calls it "Datacenters" | Use the menu label | window 2 |
+| S14 | `/about`, the map | `/grid`'s tables | Omits `carbon_intensity_daily`, `eia930_daily_interchange`, `eia930_event_hourly_interchange`, which `/grid` names | Add the three to `/grid`'s `tables` in `pages.ts` | window 2 |
+| S15 | `/start`, hover | "The latest time any table was refreshed ... prices refresh every 15 minutes" | The 15-minute table is not in the count; the catalogue's price tables last ran 15:22 | "the latest time a table on the site was loaded" | window 1 |
+| S16 | `/start`, About door | "Open Data and methods." | The link on `/about` reads "Every table and source" | "Open Every table and source" | window 1 |
 
 ## 5. Datacenters and its All grids view
 
