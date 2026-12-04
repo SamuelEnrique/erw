@@ -37,6 +37,8 @@ import { useBaRegions } from "@/components/grid/BaRegions";
 import { AuthorityFacts } from "@/components/grid/AuthorityFacts";
 import { PriceControls, priceLine, priceRange as mapPriceRange, priceValue, usePricesMap, type PriceMeasure } from "@/components/grid/MapPrice";
 import { netFromPage, netToPage } from "@/lib/gridtool";
+import { useInternal } from "@/components/Internal";
+import { useReviewer } from "@/components/Reviewer";
 import { GRAVITY_CENTER, GRAVITY_GRIDS, netImportAt } from "@/lib/networkGravity";
 
 // session 180: the map is loaded when it is first shown, so the network's own load is what it was
@@ -165,7 +167,12 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
   const [hour, setHour] = useState(openHour);
   const [playing, setPlaying] = useState(false);
   const [pick, setPick] = useState<NetNode | null>(null);
-  const [batteriesOn, setBatteriesOn] = useState(false);
+  const [batteriesSwitch, setBatteriesOn] = useState(false);
+  // session 12203 (chain 800, part C 5; Samuel's ruling of 4 December 2026, batteries are out): a reviewer sees no
+  // battery switch, no battery story and no battery link, and no ring even from a shared address that asks for one
+  const internal = useInternal();
+  const reviewer = useReviewer() && !internal;
+  const batteriesOn = batteriesSwitch && !reviewer;
   // session 8013 (chain 505, part E3): the map's areas colored by price instead of carbon, a choice the reader makes (carbon opens)
   const [mapPrice, setMapPrice] = useState(false);
   const [priceMeasure, setPriceMeasure] = useState<PriceMeasure>("day_avg");
@@ -552,7 +559,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       <div className="mb-2 flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Watch">
         <span className="mr-1 text-muted">Watch:</span>
         <button type="button" onClick={() => watchLive()} className={buttons} aria-pressed={view.key === "live"}>Live now</button>
-        <button type="button" onClick={() => watchEvening()} className={buttons} aria-pressed={view.key === "evening"}>California&apos;s evening</button>
+        {reviewer ? null : <button type="button" onClick={() => watchEvening()} className={buttons} aria-pressed={view.key === "evening"}>California&apos;s evening</button>}
         <button type="button" onClick={() => watchStory("uri_2021")} className={buttons} aria-pressed={view.key === "uri_2021"}>{loading === "uri_2021" ? "Loading..." : "Texas during Uri"}</button>
         <button type="button" onClick={() => watchStory("east_heat_2025")} className={buttons} aria-pressed={view.key === "east_heat_2025"}>{loading === "east_heat_2025" ? "Loading..." : "The June 2025 heat"}</button>
         {v3 ? (
@@ -569,8 +576,8 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
         <input type="range" min={range[0]} max={range[1] - 1} value={Math.min(Math.max(hour, range[0]), range[1] - 1)} onChange={(e) => { setPlaying(false); setHour(Number(e.target.value)); }}
           className="w-64" aria-label={isDayView ? "Day shown" : "Hour shown"} />
         <span className="tabular-nums">{isDayView ? <>{ts.slice(0, 10)}, EIA&apos;s Eastern day (the day&apos;s average MW)</> : <>{ts.slice(0, 13).replace("T", " ")}:00 UTC, {ET.format(new Date(ts))} Eastern</>}</span>
-        <button type="button" role="switch" aria-checked={batteriesOn} onClick={() => setBatteriesOn(!batteriesOn)}
-          className={`ml-auto border px-3 py-1 ${batteriesOn ? "border-ink bg-ink text-white" : "border-rule text-ink"}`}>Batteries: {batteriesOn ? "on" : "off"}</button>
+        {reviewer ? null : <button type="button" role="switch" aria-checked={batteriesOn} onClick={() => setBatteriesOn(!batteriesOn)}
+          className={`ml-auto border px-3 py-1 ${batteriesOn ? "border-ink bg-ink text-white" : "border-rule text-ink"}`}>Batteries: {batteriesOn ? "on" : "off"}</button>}
         {v3 ? (
           <button type="button" role="switch" aria-checked={pricesOn} onClick={() => setPricesOn(!pricesOn)}
             className={`border px-3 py-1 ${pricesOn ? "border-ink bg-ink text-white" : "border-rule text-ink"}`}>Prices: {pricesOn ? "on" : "off"}</button>
@@ -671,7 +678,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
                 })()}</dd>
               </div>
             </dl>
-            {BATTERY_PAGE[pick.id] ? <p className="mt-2 text-sm"><Link href={`/cost-of-power/battery?grid=${BATTERY_PAGE[pick.id]}`}>What a battery earns here</Link></p> : null}
+            {BATTERY_PAGE[pick.id] && !reviewer ? <p className="mt-2 text-sm"><Link href={`/cost-of-power/battery?grid=${BATTERY_PAGE[pick.id]}`}>What a battery earns here</Link></p> : null}
             {v3 ? (
               <div className="mt-2 border-t border-rule pt-2" data-trace={traceOn ? "on" : "off"}>
                 <button type="button" onClick={() => setTraceOn(!traceOn)} aria-expanded={traceOn} className="border border-accent px-2 py-0.5 text-sm text-accent">{traceOn ? "Hide the trace" : "Trace the power"}</button>

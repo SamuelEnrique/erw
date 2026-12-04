@@ -43,6 +43,7 @@ export const RELEASE: Record<string, Status> = {
   "/about": "review",
   "/terms": "review",
   "/privacy": "review",  // session 177: what the site records and what it does not (usage counts, cookies, storage)
+  "/start": "review",  // session 12202 (chain 800, part E): the start page, where a reviewer link lands (lib/reviewer.ts); not in the menu
   // the methods pages the live tools link to
   "/data/methods/battery_stack": "review",
   "/data/methods/battery_earns_algorithm": "review",  // session 178: every number of the battery page, step by step

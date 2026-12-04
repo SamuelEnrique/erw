@@ -23,7 +23,9 @@ export function Blank({ tip, table = RULES_TABLE, what, label = LICENSE_NEEDED }
   const id = useId();
   return (
     <span className="tip relative block" {...(label === LICENSE_NEEDED ? { "data-license-held": table } : { "data-not-shown": table })} data-llr-blank={what}>
-      <button type="button" aria-label={`${what}: ${label}`} aria-describedby={id} data-tip-trigger="1" className="block h-5 w-full min-w-[2.5rem] cursor-help">{String.fromCharCode(160)}</button>
+      {/* session 12206 (chain 800; Samuel's rule of 4 December 2026, "a held grid's cell reads 'license needed'"): the cell
+          prints its word, grey and small, where it printed a space (String.fromCharCode(160)) */}
+      <button type="button" aria-label={`${what}: ${label}`} aria-describedby={id} data-tip-trigger="1" className="block w-full min-w-[2.5rem] cursor-help text-left text-xs italic text-muted">{label}</button>
       <span role="tooltip" id={id} data-tp="">{tip}</span>
     </span>
   );

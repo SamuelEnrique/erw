@@ -99,6 +99,7 @@ export default async function UsagePage({ searchParams }: { searchParams: Promis
   const byDay = by(rows, (r) => r.day).sort((a, b) => b[0].localeCompare(a[0]));
   const byPage = by(rows, (r) => r.path).sort((a, b) => b[1].events - a[1].events);
   const byTool = by(rows, (r) => r.tool).sort((a, b) => b[1].events - a[1].events);
+  const byReviewer = by(rows.filter((r) => /^reviewer-[1-8]: /.test(r.tool)), (r) => r.tool.split(":")[0]).sort((a, b) => a[0].localeCompare(b[0]));
   const total = byDay.reduce((a, [, g]) => a + g.events, 0);
   const today = dayVisitors.get(u.today) ?? 0;
 
@@ -120,6 +121,8 @@ export default async function UsagePage({ searchParams }: { searchParams: Promis
       <Section title="By day"><Counts rows={byDay} label="Day (UTC)" visitors={dayVisitors} /></Section>
       <Section title="By page"><Counts rows={byPage} label="Path" visitors={pageVisitors} /></Section>
       <Section title="By tool"><Counts rows={byTool} label="Tool" visitors={toolVisitors} /></Section>
+      {/* session 12201 (chain 800, part B): a reviewer's visits are counted under the label, as "reviewer-3: The grid" */}
+      <Section title="By reviewer link"><Counts rows={byReviewer} label="Reviewer" /></Section>
     </div>
     </Brand>
   );
