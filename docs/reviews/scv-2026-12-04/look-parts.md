@@ -131,7 +131,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - The view switch: ViewTabs (shared with the Your load view through the page's `ViewNav`, which patch A or B
     already changes).
 - **Ask** (`app/ask/AskForm.tsx`)
-  - The three example buttons in boxes: one line of links ("Try: ..."); no part needed.
+  - The example buttons in boxes (`data-ask-examples`, as many as the page passes): one line, "Try: ...", each
+    still a button (it fills the box, it goes nowhere) drawn as plain underlined words; no part needed.
   - The field and its button: `Field` and `CONTROL` for the field (44 px, a labelled field); the button stays the one
     cardinal button.
   - A table in an answer: CostTable.
@@ -145,6 +146,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   - "How a run works", seven numbered boxes: one line under the title, the seven inside a Fold ("How a run works:
     seven stages, each cited").
   - The input box: InputPanel (the niche as a labelled field, the one button).
+  - The example chips under the field (`data-thesis-examples`, and the refusal's `data-thesis-suggestions`): one
+    line, "Try: geothermal mapping, ...", as on Ask; each still a button.
   - The report cards in a grid of boxes: a list ruled between rows, or CostTable when the counts are columns.
 - **About** (`app/about/page.tsx`)
   - The bordered `article` frame (`data-about`): removed; no part needed.
