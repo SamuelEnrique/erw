@@ -38,6 +38,7 @@ export function SiteLink({ gate = "label", ...props }: ComponentProps<typeof Lin
   const href = typeof props.href === "string" ? props.href : (props.href.pathname ?? "");
   // session 12201 (chain 800, part B): for a reviewer a listed page is a link and any other is plain text, unlabelled
   const reviewer = useReviewer() && !internal;
+  if (reviewer && href === "/") return <Link {...props} href="/start" />;  // the mark goes to the start page
   if (reviewer && gated(href) && reviewerMay(href)) return <Link {...props} prefetch={noPrefetch(path) ? false : props.prefetch} />;
   if (reviewer && gated(href)) return <span className={`${props.className ?? ""} gate-plain`}>{props.children}</span>;
   if (!internal && gated(href)) {

@@ -1,0 +1,80 @@
+// Session 12202 (chain 800, part E): the start page's words and counts (app/start/page.tsx). No battery, no price board
+// and no other tool than the six doors is named here (Samuel's ruling of 4 December 2026).
+
+/** Samuel's one-line description of the ERW, 16 November 2026, word for word. */
+export const ERW_SENTENCE = "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools.";
+
+export type Door = { id: string; href: string; title: string; line: string; steps: [string, string, string] };
+
+/** The six doors, each a title, one line and three short steps, each step tried by hand on a local build before it
+ * was written (docs/reviews/scv-2026-12-04.md, "The start page"). */
+export const DOORS: Door[] = [
+  {
+    id: "grid", href: "/grid", title: "The Grid",
+    line: "The US grid hour by hour: what each grid burns, trades and emits.",
+    steps: ["Pick ERCOT in the grid list.", "Open the Network tab and play a day.", "Point at a balancing authority to read its flows."],
+  },
+  {
+    id: "datacenters", href: "/cost-of-power", title: "Datacenters",
+    line: "What a large load pays for power, grid by grid.",
+    steps: ["Type a load in megawatts.", "Choose firm or flexible, and a grid.", "Open All grids and sort by cost."],
+  },
+  {
+    id: "ask", href: "/ask", title: "Ask",
+    line: "Ask the warehouse a question; every answer names its tables.",
+    steps: ["Type a question about US power or gas.", "Read the answer and the figures in it.", "Open a table it cites."],
+  },
+  {
+    id: "research", href: "/research", title: "Research",
+    line: "Findings drawn from the tables, each with its chart and its data.",
+    steps: ["Open the newest finding.", "Read its chart.", "Download the data behind it."],
+  },
+  {
+    id: "thesis", href: "/thesis", title: "Thesis Builder",
+    line: "A market report on an energy niche, built from cited sources.",
+    steps: ["Type a niche, such as grid-scale geothermal.", "Start a run.", "Read the report, tab by tab."],
+  },
+  {
+    id: "about", href: "/about", title: "About the ERW",
+    line: "What the warehouse holds, where each figure comes from, and its terms.",
+    steps: ["Read what the ERW is.", "Open Data and methods.", "Pick a table and read its source."],
+  },
+];
+
+type CatalogueLike = { n_rows: number | null; last_run: string | null };
+
+/** Tables, their rows and the newest refresh, from the live catalogue's public rows. */
+export function startCounts(rows: CatalogueLike[]): { tables: number; rows: number; newest: string | null } {
+  let total = 0;
+  let newest: string | null = null;
+  for (const r of rows) {
+    total += Number(r.n_rows ?? 0);
+    if (r.last_run && (newest === null || r.last_run > newest)) newest = r.last_run;
+  }
+  return { tables: rows.length, rows: total, newest };
+}
+
+type SourceLike = { publisher: string; report: string };
+
+/** The publishers of the source registry, each counted once: a publisher written with its short name in brackets in one
+ * row ("California ISO (CAISO)") and without it in another ("CAISO", "California ISO") is one; the ERW's own derived
+ * sources and the news stories are not counted. */
+export function publisherCount(sources: SourceLike[]): number {
+  const rows = sources.filter((s) => !s.report.startsWith("news stories") && !/^Energy Research Warehouse/i.test(s.publisher.trim()));
+  const short = new Map<string, string>();
+  const parts = (p: string) => {
+    const m = /^(.*?)\s*\(([^()]+)\)\s*$/.exec(p.trim());
+    return m ? { name: m[1].trim(), abbr: m[2].trim() } : { name: p.trim(), abbr: null };
+  };
+  for (const s of rows) {
+    const { name, abbr } = parts(s.publisher);
+    if (abbr) short.set(name.toLowerCase(), abbr.toLowerCase());
+  }
+  const keys = new Set<string>();
+  for (const s of rows) {
+    const { name, abbr } = parts(s.publisher);
+    const k = (abbr ?? short.get(name.toLowerCase()) ?? name).toLowerCase();
+    if (k) keys.add(k);
+  }
+  return keys.size;
+}
