@@ -1,5 +1,7 @@
 # Progress of chain 810 (the portable laptop, one window: Research one finding a day in the motion layout, the ERW's new mark, the brand read of every page a reviewer reaches)
 
+**Part D, 20:05 UTC on 4 December 2026 (Samuel's word of 12:00 PST): the laptop has taken the seven daily findings for 18 to 24 December and works on them until 13:50 PST; desktop window 2 leaves them. The laptop writes new files only (a second builder, `checks2.json`, `research-queue-2.md` and its stills, branch `wip/c810-queue2`) and edits no file window 2 has.**
+
 Energy Research Warehouse (ERW). The chain's file: `queue/done/810-night-4-december-portable-research-mark-brand.md`. Sessions 12600 to 12799. One line a step, its state and session. States: `done` with the commit, `waiting` with what for, `ruling` with the default taken, `not built` with the free memory read.
 
 ## Continued in desktop window 2 from 18:16 UTC on 4 December 2026
