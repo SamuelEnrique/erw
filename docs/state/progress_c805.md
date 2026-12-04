@@ -9,5 +9,7 @@ Chain file: queue/done/805-night-4-december-window2-thesis-ask-about.md. One lin
 
 ## Steps
 
+- Part A1 and A3 (in progress): `wip/c805-thesis` e2a2b7932. Trends now drawn from the warehouse's series (catalog of 19,560 series, narrowed per run; the trend step names the series it is about); FRED set aside (license verdict 12); migration 041 written, not applied (a reviewer's runs); the three reports running here on the warehouse's tables. 12401 to 12403
+- Part A1, the first timed run (09:23 UTC, through thesis_submit as the page does): 3.5 min from Run to report (1.5 min queued while the GitHub job checks out and installs, 2.0 min running), USD 0.23, nothing failed; but 0 of 5 trends drawn (the runner holds no warehouse table) and every trend a market-report share. done, 12401
 - The model spend at the start (runs/c805/spend.py, read 09:21 UTC): this chain USD 0 of the cap of USD 20 (no new run at USD 18). All time: thesis_runs USD 10.65 (18 runs, the last on 10 October, the last four failed at USD 0), site_api_calls USD 111.53. Thesis Builder's spend is kept in thesis_runs.usd (the runner's ledger file is discarded with it); Ask's in site_api_calls. done, 12400
 - The start: the folder at origin/main 91cf5e11d, nothing stray; file 805 moved to queue/done; 796 removed (chain 795 closed); resume file 806; no REVIEW_FREEZE; drive C 27 GB free. Session numbers 12400 to 12599 free on origin/main and every branch. done, 12400
