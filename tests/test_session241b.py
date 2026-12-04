@@ -222,7 +222,9 @@ class TheBlock(unittest.TestCase):
 class TheWordsStay(unittest.TestCase):
     def test_the_page_in_review_says_what_it_said(self):
         page = src(*APP, "in-review", "page.tsx")
-        self.assertIn('<h1 className="mb-2 font-serif text-3xl text-accent">{path ? nameOf(path) : "This tool"}</h1>', page)
+        # session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December 2026): one generic heading for every
+        # address, where it named the tool or echoed the address (rows P6 and P7; tests/test_session12210_server.py)
+        self.assertIn('<h1 className="mb-2 font-serif text-3xl text-accent">In review</h1>', page)
         self.assertIn('<p className="mb-6 text-base">This tool is in review and will open when it is approved.</p>', page)
         self.assertLess(page.index("This tool is in review"), page.index('<ToolSection title="Open now">'))
         self.assertIn('<ToolSection title="Open now">', page)

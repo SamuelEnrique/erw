@@ -12,7 +12,7 @@ import { usePathname } from "next/navigation";
 import type { ComponentProps } from "react";
 import { useInternal } from "@/components/Internal";
 import { gated } from "@/lib/release";
-import { useReviewer } from "@/components/Reviewer";
+import { useReviewer, useReviewerState } from "@/components/Reviewer";
 import { reviewerMay } from "@/lib/reviewer";
 
 // Session 88: /battery/customer promises that nothing typed is sent. The browser proof (scripts/check-no-request.mjs)
@@ -39,10 +39,16 @@ export function SiteLink({ gate = "label", ...props }: ComponentProps<typeof Lin
   const path = usePathname();
   const internal = useInternal();
   const href = typeof props.href === "string" ? props.href : (props.href.pathname ?? "");
-  // session 12201 (chain 800, part B): for a reviewer a listed page is a link and any other is plain text, unlabelled
+  // session 12201 (chain 800, part B): for a reviewer a listed page is a link and any other is plain text, unlabelled.
+  // Session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December 2026): this is also the server's view and
+  // every browser's until /api/reviewer answers (components/Reviewer.tsx); the visitor's greyed links with their
+  // "in review" label are drawn only once the answer is "not a reviewer". A listed page becomes a link only once the
+  // answer is "reviewer": until then it is plain text, so the HTML a visitor receives still links no page in review
+  // (session 67's rule, scripts/check-routes.mjs)
   const reviewer = useReviewer() && !internal;
-  if (reviewer && href === "/") return <Link {...props} href="/start" />;  // the mark goes to the start page
-  if (reviewer && gated(href) && reviewerMay(href)) return <Link {...props} prefetch={noPrefetch(path) ? false : props.prefetch} />;
+  const knownReviewer = useReviewerState() === "reviewer" && !internal;
+  if (knownReviewer && href === "/") return <Link {...props} href="/start" />;  // the mark goes to the start page
+  if (knownReviewer && gated(href) && reviewerMay(href)) return <Link {...props} prefetch={noPrefetch(path) ? false : props.prefetch} />;
   // session 12206: the plain text keeps the link's data attributes (a picker's data-segment), so app/globals.css can find it
   if (reviewer && gated(href)) return <span className={`${props.className ?? ""} gate-plain`} {...dataOf(props)}>{props.children}</span>;
   if (!internal && gated(href)) {
