@@ -12,6 +12,7 @@ import type { SeriesRow, StorageUnit } from "@/lib/data";
 import { count, shown } from "@/lib/format";
 import { FUELS, fuelName, fuelOf, type GridData } from "@/lib/grid";
 import { gridHref, zoneWords } from "@/lib/gridtool";
+import { holidayOf } from "@/lib/holidays";   // chain 800, hostile read G9
 import { DOCS, render, type GridConfig } from "@/lib/markdown";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { Reliability } from "./Reliability";
@@ -84,7 +85,8 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="text-sm">
           <div className="text-xs text-muted">Demand in the latest hour the daily table holds ({local(last.ts_utc, g.tz)})</div>
           <div className="mb-2 text-3xl tabular-nums"><N t={T} r={last} /> <span className="text-sm text-muted">MW</span></div>
-          <div className="text-xs text-muted">The same hour a week earlier</div>
+          {/* chain 800, hostile read G9, Samuel's word of 4 December 2026: a holiday a week earlier is named, in the grid's own time zone */}
+          <div className="text-xs text-muted">The same hour a week earlier{sameHour && holidayOf(sameHour.ts_utc, g.tz) ? `, ${holidayOf(sameHour.ts_utc, g.tz)}` : ""}</div>
           <div className="mb-2 tabular-nums">{sameHour ? <><N t={T} r={sameHour} /> MW</> : <span className="text-muted">not held</span>}</div>
           <div className="text-xs text-muted">Highest hour so far on {today} ({g.tz_label})</div>
           <div className="tabular-nums">
@@ -243,7 +245,12 @@ function Clean({ g, d }: { g: GridConfig; d: GridData }) {
             unit="kg CO2/MWh" height={180} ariaLabel={`${g.iso} carbon intensity, the last 24 hours`} />
         </div>
       </div>
-      <Cite tables={[T]} note="EIA's hourly CO2 estimates over EIA's net generation and demand, the latest 24 hours" />
+      {/* chain 800, hostile read G6, Samuel's word of 4 December 2026: from 16 December 2025 California's intensity of
+          generation is EIA's CO2 over CAISO's own supply, imports excluded (warehouse/derived/caiso_join.py,
+          docs/methods/eia930_caiso_break.md), so its cite names that denominator; the latest 24 hours all lie after it */}
+      <Cite tables={[T]} note={g.entity === "eia930:CISO"
+        ? "EIA's hourly CO2 estimates over CAISO's own supply (every source but imports, batteries net) for the power made here, and over EIA's demand for the power used here, the latest 24 hours"
+        : "EIA's hourly CO2 estimates over EIA's net generation and demand, the latest 24 hours"} />
       {m.length ? (
         <div className="mt-3">
           <div className="text-xs text-muted">
@@ -351,7 +358,8 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="text-xs text-muted">Datacenter facilities mapped to {g.iso}<Chip tier="model_extracted" /></div>
         <div className="tabular-nums">
           <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num> facilities; <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num> MW where a source states it.{" "}
-          <Link href="/datacenters" className="underline">All datacenters</Link>.
+          {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
+          <NotForReviewer><Link href="/datacenters" className="underline">All datacenters</Link>.</NotForReviewer>
         </div>
         <p className="mt-1 text-xs text-muted">
           A facility from {g.iso}&apos;s interconnection queue, or whose utility is one of {g.iso}&apos;s, is counted here; any other is counted by its
@@ -400,7 +408,8 @@ function News({ g, d }: { g: GridConfig; d: GridData }) {
           ))}
         </ul>
       ) : (
-        <p className="text-sm text-muted">No story in the last 14 days matched. <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</p>
+        // chain 800, hostile read G13, Samuel's word of 4 December 2026: /digest is closed to a reviewer, so its pointer is not drawn for one
+        <p className="text-sm text-muted">No story in the last 14 days matched.<NotForReviewer> <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</NotForReviewer></p>
       )}
       <p className="mt-1 text-xs text-muted">Headlines and scores are written by a model reading each story; the link goes to the outlet.</p>
       <Cite tables={["news_index"]} />

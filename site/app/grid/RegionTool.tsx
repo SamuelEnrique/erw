@@ -29,7 +29,8 @@ export function alikeOf(index: RegionIndex | null): Record<string, Alike | null>
 }
 
 const LEAD: Record<GridView, (r: IndexRegion) => string> = {
-  network: (r) => `The balancing authorities that report to EIA-930 and the power they exchange. ${r.name} is ${r.bas.length} of them.`,
+  // chain 800, hostile read G10, Samuel's word of 4 December 2026: the network holds neighbours abroad that file nothing
+  network: (r) => `The balancing authorities in EIA-930, with their neighbours in Canada and Mexico, and the power they exchange. ${r.name} is ${r.bas.length} of them.`,
   mix: (r) => `What generates the power in ${r.name}: the latest hour held, the last 35 days hour by hour, the average day of any month, and year after year.`,
   clean: (r) => `How much CO2 the power of ${r.name} carries: what is held for a region, and what is not.`,
   gravity: (r) => `The power ${r.name} takes from and sends to each neighbouring region, by month, as each side reported it.`,
@@ -91,7 +92,9 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
               {view === "mix" ? <RegionMixView region={region} mixFile={mixFile} period={one(sp.period) ?? null} cal={one(sp.cal) ?? null} /> : null}
               {view === "clean" ? <RegionCleanView region={region} /> : null}
               {view === "gravity" ? <RegionTradeView region={region} trade={trade} month={one(sp.month) ?? null} /> : null}
-              <RegionDecisions region={region} />
+              {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the decisions block, with its session
+                  numbers and "the data machine", is an internal note: not drawn for a reviewer */}
+              <NotForReviewer><RegionDecisions region={region} /></NotForReviewer>
             </div>
             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side="us48" data-ask-tab={view} data-ask-region={code}>
               <h2 className="mb-1 font-serif text-lg text-accent" id="ask">Ask</h2>
@@ -103,7 +106,8 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
               <AskExamples grid={us48} />
             </aside>
           </div>
-          <Related href="/grid" />
+          {/* chain 800, hostile read G13: the related pages are closed to a reviewer */}
+          <NotForReviewer><Related href="/grid" /></NotForReviewer>
         </div>
       </ToolPage>
     </Brand>

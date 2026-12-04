@@ -75,7 +75,10 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
   return (
     <div data-grid-network="1">
       {/* session 12205 (chain 800, part C 4): what the view does is a hover tip; the one line names what is drawn */}
-      <p className="mb-4 max-w-3xl text-base leading-relaxed">The {snap.nodes.length} balancing authorities that report to EIA-930 and the power they exchange.<Tip label="this view" id="net-intro">Watch a story, replay any day since {index.first.slice(0, 4)}, or
+      {/* chain 800, hostile read G10, Samuel's word of 4 December 2026: not every node files EIA-930 (the operators in
+          Canada and Mexico appear only as the other side of a US authority's ties), and the snapshot does not mark which,
+          so the count is of the network's nodes and the words say both kinds are in it */}
+      <p className="mb-4 max-w-3xl text-base leading-relaxed">The {snap.nodes.length} balancing authorities of EIA-930&apos;s network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange.<Tip label="this view" id="net-intro">Watch a story, replay any day since {index.first.slice(0, 4)}, or
           click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.</Tip></p>
       <BaRegions value={regions}>
       <Network snap={snap} supply={supply} live={extras} v3={{ index, complete }} page={{ keep, node, shape }} />
@@ -95,7 +98,8 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
         ? <GravityFigures snap={snap} hour={shownHour(snap, complete)} grid={grid} live={extras} />
         : <NetworkFigures snap={snap} hour={shownHour(snap, complete)} grid={grid} live={extras} />) : null}
       <p className="mt-3 max-w-3xl text-xs text-muted" data-network-source={from}>
-        The live week: refreshed {utc(snap.built)}. <span data-newest-complete={complete.hour ?? "none"}>{complete.hour
+        {/* chain 800, hostile read G8, Samuel's word of 4 December 2026: the week is the latest held, about two days behind, not live */}
+        The latest week held: refreshed {utc(snap.built)}. <span data-newest-complete={complete.hour ?? "none"}>{complete.hour
           ? <>Newest hour complete for every reporting pair: {hourName(complete.hour)} ({complete.reporting} of the week&apos;s {complete.pairs} pairs report; the newest hour of all, {hourName(complete.newest)}, holds {complete.newestPairs} of them).</>
           : <>No hour of the week holds every reporting pair.</>}</span>
         {complete.silent.length ? <> <span data-silent-pairs={complete.silent.length}>Not reporting for two days or more, and not waited for: {complete.silent.map((x) => `${x.a} with ${x.b}${x.last ? `, last ${hourName(x.last)}` : ", nothing this week"}`).join("; ")}.</span></> : null}

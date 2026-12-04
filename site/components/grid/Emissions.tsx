@@ -158,13 +158,14 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
               </tbody>
             </table>
             <p className="mt-1 text-xs text-muted">
-              Of generation: the CO2 EIA estimates for the power made in the ISO (each fuel&apos;s generation in the hour times one emission factor for that fuel, so which plant ran does not enter), over its net generation. Of demand: the CO2 of
+              Of generation: the CO2 EIA estimates for the power made in the ISO (each fuel&apos;s generation in the hour times one emission factor for that fuel, so which plant ran does not enter), over its net generation; from 16 December 2025 California&apos;s is over CAISO&apos;s own supply, imports excluded. Of demand: the CO2 of
               the power used there, imports counted at EIA&apos;s own estimate of their CO2 and exports taken out, over its demand; the two differ by trade. Both are averages over all the power of the hour, not the CO2 an added MWh of load would cause, which can be half the average or half as much again. EIA
               publishes generation a day or more late, so the latest hour is not the current one.
             </p>
           </div>
         )}
-        <Cite tables={[T]} note="Derived from eia930_all_emissions (EIA's CO2 estimates) over the Demand and Net generation columns of the same EIA workbooks" />
+        {/* chain 800, hostile read G6, Samuel's word of 4 December 2026: California's generation side is over CAISO's own supply from the join (warehouse/derived/caiso_join.py) */}
+        <Cite tables={[T]} note="Derived from eia930_all_emissions (EIA's CO2 estimates) over the Demand and Net generation columns of the same EIA workbooks; California's intensity of generation from 16 December 2025 over CAISO's own supply, imports excluded (caiso_fuel_supply)" />
       </Section>
 
       <Section title="The last 24 hours" aside={<Tier />}>
@@ -209,7 +210,7 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
         ) : (
           <NoData what="the monthly intensity" reason={monthly.ok ? `${TM} returned no rows` : monthly.reason} />
         )}
-        <Cite tables={[TM]} note="Derived from eia930_all_emissions over the Demand and Net generation columns of the same EIA workbooks, from 2018-07, when EIA's CO2 estimates start" />
+        <Cite tables={[TM]} note="Derived from eia930_all_emissions over the Demand and Net generation columns of the same EIA workbooks, from 2018-07, when EIA's CO2 estimates start; California's intensity of generation from 2026-01 over CAISO's own supply, imports excluded" />
       </Section>
     </>
   );

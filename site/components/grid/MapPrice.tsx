@@ -5,6 +5,7 @@
 // 13), read from /grid/prices-map when the reader first chooses price. A grid held for a license is a blank whose hover
 // says "license needed"; an area with no public price is a blank that says so. The flows are drawn over it as before.
 import { useEffect, useState } from "react";
+import { NotForReviewer } from "./ReviewerSafe";
 
 export type PriceMeasure = "day_avg" | "day_on_peak" | "day_off_peak" | "day_spread_top4_bottom4" | "avg_30d" | "avg_12m" | "negative_share_30d_pct" | "negative_share_12m_pct";
 export const PRICE_MEASURES: [PriceMeasure, string, string][] = [
@@ -92,12 +93,15 @@ export function PriceControls({ on, setOn, measure, setMeasure, m }: { on: boole
             {m === null ? "Reading the prices..." : m === "none" ? "The price file is not on the site yet." : r ? <>Green {fmt(r[0], measure)} to red {fmt(r[1], measure)}, each grid&apos;s main hub (the price board&apos;s), <span data-map-price-when={whenOf(m, measure)}>{whenWords(m, measure)}</span>. </> : "No area holds this measure. "}
             {held.length ? <span className="cursor-help border-b border-dotted border-muted" title="A grid whose prices docs/licenses.md holds for a license is drawn blank, its hover saying license needed; MISO is paused; an authority with no public hub price in the warehouse is blank too.">Blank: {held.join(", ")} (license needed or paused), and areas with no public price</span> : null}
           </span>
+          {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the decisions, with a session number and file paths on hover, are an internal note: not drawn for a reviewer */}
+          <NotForReviewer>
           <details className="w-full text-xs" data-decisions="map-price">
             <summary className="cursor-pointer text-accent">Decisions behind the price colors (session 8013)</summary>
             <ul className="mt-1 list-disc space-y-0.5 pl-5">
               {PRICE_DECISIONS.map((d) => <li key={d.key} data-decision={d.key} title={`Default: ${d.def}. Source: ${d.source}`} className="cursor-help">{d.text}</li>)}
             </ul>
           </details>
+          </NotForReviewer>
         </>
       ) : null}
     </div>

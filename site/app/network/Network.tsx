@@ -148,7 +148,10 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
   const graph = useRef<any>(null); // eslint-disable-line @typescript-eslint/no-explicit-any
   const three = useRef<any>(null); // eslint-disable-line @typescript-eslint/no-explicit-any
   const liveView: View = useMemo(() => ({
-    kind: "live", key: "live", title: "The live week", hours: snap.hours, links: snap.links,
+    // chain 800, hostile read G8, Samuel's word of 4 December 2026: the week's newest hour is a day and a half old or more
+    // (EIA-930 publishes interchange about two days late), so it is named the latest week held, not live; its age is
+    // stated under the chart, computed from the snapshot (components/grid/NetworkView.tsx)
+    kind: "live", key: "live", title: "The latest week held", hours: snap.hours, links: snap.links,
     intensity: (id) => snap.nodes.find((n) => n.id === id)?.intensity ?? null,
     demand: (id, h) => {
       const n = snap.nodes.find((x) => x.id === id);
@@ -562,7 +565,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       ) : null}
       <div className="mb-2 flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Watch">
         <span className="mr-1 text-muted">Watch:</span>
-        <button type="button" onClick={() => watchLive()} className={buttons} aria-pressed={view.key === "live"}>Live now</button>
+        <button type="button" onClick={() => watchLive()} className={buttons} aria-pressed={view.key === "live"}>Latest week held</button>
         {reviewer ? null : <button type="button" onClick={() => watchEvening()} className={buttons} aria-pressed={view.key === "evening"}>California&apos;s evening</button>}
         <button type="button" onClick={() => watchStory("uri_2021")} className={buttons} aria-pressed={view.key === "uri_2021"}>{loading === "uri_2021" ? "Loading..." : "Texas during Uri"}</button>
         <button type="button" onClick={() => watchStory("east_heat_2025")} className={buttons} aria-pressed={view.key === "east_heat_2025"}>{loading === "east_heat_2025" ? "Loading..." : "The June 2025 heat"}</button>

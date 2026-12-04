@@ -124,7 +124,7 @@ const code = await withBrowser(async ({ go, evaluate, wait, unlock, sleep, error
   const novHeld = y25.days.map((d, i) => (d.startsWith("2025-11") && y25.links.some((l) => (l.a === "ERCO" || l.b === "ERCO") && l.mw[i] !== null) ? 1 : 0)).reduce((a, b) => a + b, 0);
   check(nov === `${novHeld}/30`, `November 2025 for Texas: the trace says ${nov} days hold a flow (the file: ${novHeld} of 30)`);
   // MISO: no price, in words; no ring
-  await evaluate(click(button("Live now")));
+  await evaluate(click(button("Latest week held")));  // chain 800, hostile read G8: the button was "Live now"
   await wait(`document.querySelector('[data-network-view]')?.getAttribute('data-network-view') === 'live'`);
   await evaluate(click(button("Pause")));
   await evaluate(pick("MISO"));
@@ -162,7 +162,7 @@ const code = await withBrowser(async ({ go, evaluate, wait, unlock, sleep, error
     return s;
   };
   for (const rate of [1, 4, 6]) {
-    await measure(rate, "the live week, turning", async () => { await evaluate(click(button("Live now"))); await evaluate(click(button("Pause"))); await sleep(300); });
+    await measure(rate, "the live week, turning", async () => { await evaluate(click(button("Latest week held"))); await evaluate(click(button("Pause"))); await sleep(300); });
     await measure(rate, "the replay, playing 2021", async () => { await evaluate(setDate("2021-01-01")); await wait(`(() => { const v = ${VIEW}; return v && v.view === 'day' && v.t.startsWith('2021'); })()`, 60000, "2021"); await evaluate(click(button("Play the year"))); });
     await evaluate(click(button("Pause")));
     await measure(rate, "Texas during Uri, playing", async () => { await evaluate(click(button("Texas during Uri"))); await wait(`document.querySelector('[data-network-view]')?.getAttribute('data-network-view') === 'uri_2021'`, 60000, "the story"); });

@@ -20,6 +20,7 @@ import { pickDemand, type DemandRow } from "@/lib/griddemand";
 import { shown } from "@/lib/format";
 import { FUELS, fuelName, fuelOf, type GridData } from "@/lib/grid";
 import { gridHref, zoneWords, type GridChoice } from "@/lib/gridtool";
+import { holidayOf } from "@/lib/holidays";
 import type { GridConfig } from "@/lib/markdown";
 import { TIE_SIDE_WORDS, fetchHourly, pickSnapshot, tiesAt } from "@/lib/network";
 import { completeHour } from "@/lib/networkV3";
@@ -38,6 +39,12 @@ const CONDITIONS_CODE: Record<string, string> = { ercot: "erco", caiso: "ciso", 
 const hourOf = (ts: string, tz: string | null) => (tz
   ? zoneWords(new Intl.DateTimeFormat("en-US", { timeZone: tz, month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" }).format(new Date(ts)), tz)
   : `${ts.slice(0, 10)} ${ts.slice(11, 16)} UTC`);
+/** Chain 800, hostile read G9, Samuel's word of 4 December 2026: the holiday an hour falls on, named after it (", Thanksgiving Day"),
+ *  in the grid's own time zone; the Lower 48, drawn in UTC, is read in Eastern time and says so. Empty on any other day. */
+const holidayWords = (ts: string, tz: string | null) => {
+  const h = holidayOf(ts, tz ?? "America/New_York");
+  return h ? `${h}${tz ? "" : " in Eastern time"}` : "";
+};
 const key = (t: string, r: SeriesRow) => `series|${t}|${r.entity}|${r.variable}|${r.ts_utc}`;
 const N = ({ t, r }: { t: string; r: SeriesRow }) => <Num check={key(t, r)} raw={r.value}>{shown(r.value)}</Num>;
 const byTime = (a: SeriesRow, b: SeriesRow) => a.ts_utc.localeCompare(b.ts_utc);
@@ -78,6 +85,9 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
   const nd = grid.slug === "us48" ? undefined : snap.nodes.find((n) => n.id === grid.ba);
   const { d, fromSnap } = pickDemand(dTable as unknown as DemandRow | undefined, nd, entity) as unknown as { d: SeriesRow | undefined; fromSnap: boolean };
   const dWeek = d ? demand.find((r) => Date.parse(r.ts_utc) === Date.parse(d.ts_utc) - 7 * 24 * H) : undefined;
+  // chain 800, hostile read G9, Samuel's word of 4 December 2026: a holiday on either side of the comparison is named
+  const dHoliday = d ? holidayWords(d.ts_utc, tz) : "";
+  const weekHoliday = dWeek ? holidayWords(dWeek.ts_utc, tz) : "";
   const DemNum = ({ r }: { r: SeriesRow }) => fromSnap && r === d ? <Num check={`netsnap|${grid.ba}|demand_mw|${r.ts_utc}`} raw={r.value}>{shown(r.value)}</Num> : <N t={DEMAND} r={r} />;
   // carbon: the latest hour EIA has estimated
   const cg = ci.ok ? ci.data.filter((r) => r.variable === "intensity_generation").sort(byTime).at(-1) : undefined;
@@ -88,12 +98,16 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
       <p className="mb-8 max-w-3xl text-base leading-relaxed" data-now-sentence={grid.slug}>
         {d ? (
           <>
-            In the hour starting {hourOf(d.ts_utc, tz)}, the latest EIA has published, {grid.slug === "us48" ? "the Lower 48 states" : grid.label} used <DemNum r={d} /> MW{fromSnap ? <span data-demand-from="snapshot"> (the hourly snapshot of EIA-930, as the Network tab reads it)</span> : null}
-            {dWeek ? <>, {d.value > dWeek.value ? "more than" : d.value < dWeek.value ? "less than" : "the same as"} the <N t={DEMAND} r={dWeek} /> MW of the same hour a week earlier</> : null}.
+            {/* chain 800, hostile read G7, Samuel's word of 4 December 2026: the hour is the newest the page's read holds, not
+                the latest EIA has published (a newer hour can be held elsewhere), so the words name the read it came from */}
+            In the hour starting {hourOf(d.ts_utc, tz)}{dHoliday ? ` (${dHoliday})` : ""},{" "}
+            {fromSnap ? <span data-demand-from="snapshot">the newest hour of demand in the hourly snapshot of EIA-930, as the Network tab reads it</span>
+              : <span data-demand-from="table">the newest hour of demand the daily table holds</span>}, {grid.slug === "us48" ? "the Lower 48 states" : grid.label} used <DemNum r={d} /> MW
+            {dWeek ? <>, {d.value > dWeek.value ? "more than" : d.value < dWeek.value ? "less than" : "the same as"} the <N t={DEMAND} r={dWeek} /> MW of the same hour a week earlier{weekHoliday ? <span data-week-holiday={weekHoliday}>, which fell on {weekHoliday}</span> : null}</> : null}.
           </>
         ) : <>The latest hour of demand could not be read just now. </>}
         {top && total ? (
-          <> {fuelName(top.variable).replace(/^./, (c) => c.toUpperCase())} was its largest source: <N t={GEN} r={top} /> MW of the <N t={GEN} r={total} /> MW generated in the hour starting {hourOf(total.ts_utc, tz)}.</>
+          <> {fuelName(top.variable).replace(/^./, (c) => c.toUpperCase())} was its largest source: <N t={GEN} r={top} /> MW of the <N t={GEN} r={total} /> MW of net generation EIA reports in all for the hour starting {hourOf(total.ts_utc, tz)}.</>
         ) : null}
         {ties.length ? (
           <> Over its {ties.length} reporting ties it {net > 0 ? "sent out more than it took in" : net < 0 ? "took in more than it sent out" : "sent out as much as it took in"}: a net {out ? "export" : "import"} of{" "}
@@ -104,22 +118,28 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
 
       <HeadlineRow>
         <HeadlineNumber label="Demand" unit="MW" value={d ? <DemNum r={d} /> : <span className="text-muted">not read</span>}
-          note={d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason} />
+          note={d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier{weekHoliday ? ` (${weekHoliday})` : ""}: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason} />
         {/* session 1898 (lab path fault 3 of session 1885): the unit only beside a figure; the Lower 48's card read "by grid MW" */}
         <HeadlineNumber label={ties.length && !out ? "Net import" : "Net export"} unit={ties.length ? "MW" : undefined} value={ties.length ? netNum : <span className="text-muted">{grid.slug === "us48" ? "by grid" : "not reported"}</span>}
           note={ties.length
             ? <>Hour starting {hourOf(xHour, tz)}, over <Num check={`net|ties|${grid.ba}|${xHour}`} raw={ties.length}>{shown(ties.length)}</Num> ties. <Link href={gridHref(grid.slug, "gravity")}>Each neighbour</Link>.</>
             : grid.slug === "us48" ? <>Trade between its grids cancels inside the Lower 48; its own exchange is with Canada and Mexico. <Link href={gridHref(grid.slug, "gravity")}>The exchange of each grid</Link>.</>
-              : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds (session 266: nothing stands in for it).</>} />
+              : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds; nothing stands in for it.</>} />
         <HeadlineNumber label="Carbon intensity" unit="kg CO2/MWh" value={cg ? <N t={CARBON} r={cg} /> : <span className="text-muted">not read</span>}
           note={cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason} />
       </HeadlineRow>
 
-      <ToolSection title="The mix in that hour" id="now-mix">
+      {/* chain 800, hostile read G12, Samuel's word of 4 December 2026: the mix's hour is often not the hour of demand named
+          above (SPP's was 17 hours older), so the heading names its own hour, from the row's timestamp. The newer hour of
+          eia930_generation_latest is not read here: this view reads eia930_all_generation alone. */}
+      <ToolSection title={total ? `The mix in the hour starting ${hourOf(total.ts_utc, tz)}` : "The mix in the latest hour held"} id="now-mix">
         {withheld ? <CaisoMixWithheld what="California's generation by fuel" /> : !gen.ok ? <NoData what="generation by fuel" reason={gen.reason} /> : !total || !fuels.length ? <NoData what="generation by fuel" reason={`${GEN} holds no hour for ${grid.label} in the last 34 days`} /> : (
           <>
-            <p className="mb-2 max-w-3xl text-sm">
-              Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation. <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
+            {/* chain 800, hostile read G14, Samuel's word of 4 December 2026: the total is EIA's net generation of the
+                balancing authority (its region data) and each fuel comes from its fuel-type data, reported apart, so
+                the rows need not add to the total; the page says so rather than show a sum it does not hold */}
+            <p className="mb-2 max-w-3xl text-sm" data-mix-total-apart="1">
+              Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation, EIA&apos;s total for the hour. EIA reports each fuel apart from that total, so the fuel rows below can add to a little more or less than it. <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
             </p>
             <ShareBar parts={FUELS.map((f) => ({ name: f.label, value: fuels.filter((r) => fuelOf(r.variable) === f.key).reduce((a, r) => a + r.value, 0), color: `var(--color-fuel-${f.key})` }))}
               unit="MW" ariaLabel={`${grid.label} generation by fuel, the latest hour`} file={`erw-${grid.slug}-mix-now`} />

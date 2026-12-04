@@ -22,7 +22,7 @@ import { RegionPicker } from "@/components/grid/RegionViews";
 import { regionBy } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
-import { ReviewerSwitch } from "@/components/grid/ReviewerSafe";
+import { NotForReviewer, ReviewerSwitch } from "@/components/grid/ReviewerSafe";
 
 /** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
 const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
@@ -69,10 +69,13 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   return { title: `The grid: ${p.grid.label}, ${GRID_VIEWS.find(([k]) => k === p.view)![1]}` };
 }
 
+// Chain 800, hostile read G10 and G15, Samuel's word of 4 December 2026: EIA-930's network holds the balancing
+// authorities that file the form and the operators in Canada and Mexico they trade with, which file nothing; and the
+// Clean tab's newest hour is the latest EIA has estimated, days old, not "now".
 const LEAD: Record<string, string> = {
-  network: "The balancing authorities that report to EIA-930 and the power they exchange, with this grid in view.",
+  network: "The balancing authorities in EIA-930, with their neighbours in Canada and Mexico, and the power they exchange, with this grid in view.",
   mix: "What the grid is doing in the latest hours held, and what generates the power: now, the average day of any month, year after year, and how hard the system works.",
-  clean: "How much CO2 the power carries, now and since 2018, and how clean each hour is.",
+  clean: "How much CO2 the power carries, in the latest hour EIA has estimated and since 2018, and how clean each hour is.",
   gravity: "The seven grids around the Lower 48, each sized by its generation and pulled by its imports; and the power this grid sends to and takes from its neighbours.",
 };
 
@@ -149,7 +152,9 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
                   <div className="mt-10"><ExchangeView grid={grid} /></div>
                 </div>
               ) : null}
-              <Decisions />
+              {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the block of the owner's rulings, with its
+                  session and ruling numbers, is an internal note: not drawn for a reviewer */}
+              <NotForReviewer><Decisions /></NotForReviewer>
             </div>
             {/* session 299: Ask as a panel beside every tab: it names the grid and the tab on screen, and answers through the existing routes */}
             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side={grid.slug} data-ask-tab={view}>
@@ -164,7 +169,9 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               <AskExamples grid={grid} />
             </aside>
           </div>
-          <Related href="/grid" />
+          {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: the related pages are closed to a reviewer, whose
+              links to them would be plain text that points at nothing */}
+          <NotForReviewer><Related href="/grid" /></NotForReviewer>
         </div>
       </ToolPage>
     </Brand>
