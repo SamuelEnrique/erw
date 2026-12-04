@@ -111,7 +111,9 @@ class M1HeldGridNotes(unittest.TestCase):
 
 class M2HeldPricesInNotes(unittest.TestCase):
     def test_datacenter_pays_algorithm_and_events_are_shut(self):
-        for s in ("datacenter_pays_algorithm", "events"):
+        # window 2's read of 4 December: five more open notes print a held grid's own figures
+        for s in ("datacenter_pays_algorithm", "events", "iso_zone_prices_history", "iso_dam_hub_prices", "iso_trader_daily",
+                  "capacity_and_ancillary", "event_study"):
             self.assertIn(s, slugs())
             for v in variants(f"/data/methods/{s}"):
                 self.assertFalse(may(v), v)
