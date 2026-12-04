@@ -6,8 +6,8 @@
 import type { ReactNode } from "react";
 
 export type SecondaryFigure = {
-  /** the figure as the page writes it ("USD 61.20") */
-  value: string;
+  /** the figure as the page writes it ("61.20"), or a client part that writes it (a figure scenario A sets) */
+  value: ReactNode;
   /** its unit, beside it in the captions grey ("per MWh"); optional */
   unit?: string;
   /** one line, sentence case ("A bad month, the worst tenth") */

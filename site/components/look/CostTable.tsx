@@ -19,6 +19,8 @@ export type CostRow = {
   cells: Record<string, ReactNode | number | null>;
   /** on fog: the row the page is about */
   highlight?: boolean;
+  /** words in place of the figures: one cell across every column after the first ("Capacity charges: no public figure") */
+  wide?: ReactNode;
 };
 
 export type CostTableProps = {
@@ -46,7 +48,7 @@ function cell(v: ReactNode | number | null | undefined, col: CostColumn, fmt: (v
 export function CostTable({ columns, rows, caption, total, fmt = two, source }: CostTableProps) {
   const row = (r: CostRow, kind: "body" | "total", last: boolean) => (
     <tr key={r.key} data-row={kind} className={`h-[34px] ${kind === "total" ? "border-t border-ink" : last ? "" : "border-b border-rule"} ${r.highlight ? "bg-paper" : ""}`}>
-      {columns.map((c, i) => {
+      {(r.wide !== undefined ? columns.slice(0, 1) : columns).map((c, i) => {
         const first = i === 0;
         const pos = first ? `sticky left-0 z-[1] ${r.highlight ? "bg-paper" : "bg-surface"}` : "";
         const type = c.numeric ? `text-right font-mono ${kind === "total" ? "font-medium" : "font-normal"}` : "text-left font-sans";
@@ -55,6 +57,7 @@ export function CostTable({ columns, rows, caption, total, fmt = two, source }: 
           ? <th key={c.key} scope="row" className={`py-0 pr-6 ${type} ${weight} ${pos}`}>{cell(r.cells[c.key], c, fmt)}</th>
           : <td key={c.key} className={`py-0 pl-6 ${type}`}>{cell(r.cells[c.key], c, fmt)}</td>;
       })}
+      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="py-0 pl-6 text-left font-sans">{r.wide}</td> : null}
     </tr>
   );
   return (
