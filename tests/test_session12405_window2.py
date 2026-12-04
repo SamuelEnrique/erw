@@ -122,7 +122,7 @@ class ThesisPage(unittest.TestCase):
         node = shutil.which("node")
         if not node or not os.path.isdir(os.path.join(SITE, "node_modules")):
             self.skipTest("node or the site's node_modules is not here")
-        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs"):
+        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs"):
             r = subprocess.run([node, "--import", "./scripts/alias-register.mjs", f"scripts/{f}"], cwd=SITE, capture_output=True, text=True, timeout=180)
             self.assertEqual(r.returncode, 0, f + "\n" + r.stdout[-2000:] + r.stderr[-2000:])
 
@@ -179,6 +179,33 @@ class AskPage(unittest.TestCase):
         self.assertIn('const rc = await reviewerCap(req, "ask");', route)
         self.assertLess(route.index("site_ask_admit"), route.index('reviewerCap(req, "ask")'))
         self.assertLess(route.index('reviewerCap(req, "ask")'), route.index("const qid = questionId();"))
+
+    def test_a_reviewers_question_reads_no_battery_or_storage_table(self):
+        """Session 12410, window 3's hostile read A13: the route sets the closed rule for a reviewer's request only, and
+        ask()'s own runTool wrapper refuses a closed table before any tool runs, Ask ERCOT's own tools included."""
+        route = src("site", "app", "api", "ask", "route.ts")
+        self.assertIn("reviewer = rc !== null;", route)
+        self.assertIn("const closedOpts = reviewer ? { closed: CLOSED_TO_REVIEWER } : {};", route)
+        self.assertIn("...closedOpts };", route)
+        self.assertEqual(route.count("...ledgerOpts"), 3)
+        ask = src("site", "lib", "chat", "ask.ts")
+        refuse = ask.index("if (closed && closedTablesIn(name")
+        self.assertLess(refuse, ask.index("profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc, closed)"))
+        self.assertIn("export const CLOSED_TO_REVIEWER = /batter|storage|shoulder/i;", src("site", "lib", "chat", "tools.ts"))
+
+    def test_the_ask_page_says_what_it_does(self):
+        """Session 12410, hostile read A6, A9, A10, A11, A15 and A14."""
+        page = src("site", "app", "ask", "page.tsx")
+        for words in ("A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices",
+                      "Every figure is checked against the results of the queries made for it.", "cover about the",
+                      "and 20 a day for each review link"):
+            self.assertIn(words, page)
+        self.assertNotIn("Every figure is shown beside the table it came from", page)
+        self.assertNotIn("35 days", page)
+        w = src("site", "app", "ask", "AskWarehouse.tsx")
+        self.assertIn("up to two minutes", w)
+        self.assertNotIn("uppercase tracking-wide", w)
+        self.assertNotIn("point to /board", src("site", "lib", "chat", "spec.json"))
 
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")

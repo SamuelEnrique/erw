@@ -15,7 +15,7 @@
 import { NextResponse } from "next/server";
 import { ask } from "@/lib/chat/ask";
 import { cleanQuestion } from "@/lib/chat/plaintime";
-import { scopeOf } from "@/lib/chat/tools";
+import { CLOSED_TO_REVIEWER, scopeOf } from "@/lib/chat/tools";
 import { cleanContext, cleanHistory, ercotProfile } from "@/lib/chat/ercot";
 import { EVAL_STEP, admit, admitEvaluation, questionId, readEvalCap, readEvalToken, readLimits, readSalt } from "@/lib/chat/limits";
 import { rpc } from "@/lib/supabase";
@@ -106,12 +106,16 @@ export async function POST(req: Request) {
   }
   // chain 805 (chain 800's reviewer link, lib/reviewercap.ts): a reviewer's 20 questions a day, counted on top of the
   // limits above and never in their place; a request that is not a reviewer's is not counted (null)
+  let reviewer = false;
   if (!evaluation) {
     const rc = await reviewerCap(req, "ask");
     if (rc && !rc.ok) return NextResponse.json({ error: REFUSED.ask }, { status: 429, headers: { "Retry-After": String(rc.retryAfter), "Cache-Control": "no-store" } });
+    reviewer = rc !== null;
   }
+  // chain 805 (session 12410), hostile read A13: a reviewer's question reads no battery or storage table
+  const closedOpts = reviewer ? { closed: CLOSED_TO_REVIEWER } : {};
   // session 1111: an evaluation's answer carries every tool call and its result (its record), a visitor's never
-  const ledgerOpts = evaluation ? { step: EVAL_STEP, strictLedger: true, record: true } : {};
+  const ledgerOpts = { ...(evaluation ? { step: EVAL_STEP, strictLedger: true, record: true } : {}), ...closedOpts };
   const qid = questionId();
   // session 168: a question pasted with a quote mark at its end (or a pair around it) is asked, logged and shown without it
   const asked = cleanQuestion(question);

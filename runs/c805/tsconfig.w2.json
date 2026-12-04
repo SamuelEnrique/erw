@@ -1,0 +1,24 @@
+{
+  "extends": "../../site/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "incremental": false,
+    "plugins": [],
+    "baseUrl": "../../site",
+    "paths": { "@/*": ["./*"] },
+    "typeRoots": ["../../site/node_modules/@types"],
+    "types": ["node", "react", "react-dom"]
+  },
+  "include": [
+    "../../site/app/api/ask/route.ts",
+    "../../site/app/ask/**/*.tsx",
+    "../../site/app/about/**/*.tsx",
+    "../../site/app/data/**/*.tsx",
+    "../../site/app/thesis/**/*.tsx",
+    "../../site/lib/chat/*.ts",
+    "../../site/lib/about.ts",
+    "../../site/next-env.d.ts",
+    "../../site/**/*.d.ts"
+  ],
+  "exclude": ["../../site/node_modules"]
+}
