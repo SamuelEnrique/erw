@@ -14,7 +14,7 @@ these parts. The desktop windows wire them into pages on Saturday.
 
 ## How to check them
 
-- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (51 tests, all
+- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (52 tests, all
   pass). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
   `tests/test_session10802_datacenter.py` does for its node tests.
 - Types: tsc on the new files alone, with the site's own `tsconfig.json` extended: exit 0. A planted type error was
@@ -40,11 +40,12 @@ file checks these as well as the part's own rules below.
    - The figure in the serif, cardinal, 64 px (44 on a phone); its unit beside it in ink. At most two secondary
      figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
      border, no fill.
-2. **YearBars** (`YearBars.tsx`, client, 10 tests)
+2. **YearBars** (`YearBars.tsx`, client, 11 tests)
    - Props: `id`, `bars: { year: string; value: number | null; months?: number; partial?: boolean }[]`, `unit`, `label`, `title?`, `highlight?` (a year), `note?` (60 characters at most), `source?`, `fmt?`, `breaks?` (default true), `partialWords?` (default "2026, to date").
    - Every bar ink; exactly one cardinal, the last full year with a figure unless `highlight` names another full one.
-     An incomplete year hatched, its words written on the bar (across it, up it, or above it when the bar is too
-     small). Each value above its bar in mono. No legend, no frame, no grid: the zero line in ink only.
+     An incomplete year hatched, its words written on the bar (across it, up it, or above its figure when the bar
+     is too small, on two lines when wider than the bar's column, and always inside the drawing: with ERCOT's twelve
+     years they read "2026," over "to date"). Each value above its bar in mono. No legend, no frame, no grid: the zero line in ink only.
    - A year more than twice the next highest is broken: its bar stops at 1.25 times the next highest with a white
      break across it, and its figure is written whole (ERCOT's 2021, USD 150.61, is broken on the Datacenters page).
    - The note goes in the first span, from the left, where no bar or figure reaches; with none it goes under the chart.
