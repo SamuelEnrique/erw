@@ -193,7 +193,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
     either patch; they are the next place to fold, for their owner). The source line is drawn twice, under the
     headline and under the chart, as the hostile read's D8 asks for both.
   - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 353 in
-    look A, 326 in look B**. On the whole Your load view: 1,791, 1,596 and 1,573. Most of what remains is the cost
+    look A, 326 in look B**. On the whole Your load view: 1,791, 1,596 and 1,575. Most of what remains is the cost
     table.
 - **Static previews to open on the desktop:** `look-preview/today.html`, `look-preview/look-a.html` and
   `look-preview/look-b.html`, in this folder. Each is the Your load view as the server draws it first, on the files in
