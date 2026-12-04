@@ -1,11 +1,11 @@
 # Research: seven more daily findings, 18 to 24 December, for your yes or no
 
-Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 6 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
+Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). All seven are written. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
 
 **To say yes:** write `yes` beside a finding's number below.
 
 - **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.
-- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 422 of 422 figures agree.
+- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 511 of 511 figures agree.
 - None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.
 - **Each takes a chart form the first fourteen do not have** (and window 2's seven do not have). The cost: the page's motion frame has no part for these seven forms yet. A yes to any of them means a chart part must be built first, in files window 2 owns.
 - The pictures are each finding's last frame, drawn without a browser by `stills2.py` in this machine's fonts, to the first set's frame measures.
@@ -20,6 +20,7 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 | 18 | 2026-12-21 | ERCOT West daily low and high power price, 2015-2025 | range bars | no (default) |
 | 19 | 2026-12-22 | Georgia and Alabama power sources by rank, 2001-2025 | rank lines | no (default) |
 | 20 | 2026-12-23 | Coal share of power in Greece by month, 2017-2025 | one line a year | no (default) |
+| 21 | 2026-12-24 | Texas daily power demand, late January 2026 | line over a band | no (default) |
 
 ## 15. 2026-12-18: Wind's share of power in EU countries, 2016 and 2025
 
@@ -91,4 +92,16 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 - **Table:** `eurostat_electricity_monthly`. **Publisher:** Eurostat. **Read:** 2026-12-04. **Shortlist draft:** `world_power/eu-share-coal-eu-el`.
 - **Repeats:** A second European finding in this seven, and coal again; window 2's seven has the European Union's solar share by month.
 - On a phone: [the tall frame](research-queue-2-stills/greece_coal_share_by_month_tall.png).
+- **Yes or no:** no (default)
+
+## 21. 2026-12-24: Texas daily power demand, late January 2026
+
+![Texas daily power demand, late January 2026](research-queue-2-stills/texas_january_2026_daily_demand_wide.png)
+
+- **The figure:** Demand in Texas (EIA's region) averaged 70,603 MW on 25 Jan 2026, its highest day from 23 Jan to 2 Feb, 42.9 percent above the mean of the same days' highest in 2019 to 2025 (49,415 MW).
+- **Its test, in plain words:** One event against seven other years, so no test against chance applies and no trend or cause is claimed. The test is of the figures: each day of each year is read two ways, and the mean of the other years' highest days is computed two ways.
+- **Checked:** 89 of 89 figures agree two ways (this file: each year's highest row, summed and divided against this file: a pivot's column maxima averaged; this file: the day's one row read alone against this file: a pivot by day and year).
+- **Table:** `eia930_daily_demand`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `events/cold-2026-tex`.
+- **Repeats:** The shortlist's draft gives the highest hour (75,599 MW) from the hourly table, which is not in this laptop's cache; this finding uses the daily table instead and gives the highest day's average. Its two ways are both this file's own.
+- On a phone: [the tall frame](research-queue-2-stills/texas_january_2026_daily_demand_tall.png).
 - **Yes or no:** no (default)
