@@ -1358,4 +1358,4 @@ body:has(.brand-a) > footer :focus-visible {
 [data-allgrids] tbody tr:not(:hover):not(:focus-within) td[data-cell="utility"] > span > :nth-child(n+3) { display: none; }
 /* chain 830: the grid and the region on one line, and the utility's name beside its figure, so a row is one line */
 [data-allgrids] tbody th[scope="row"] { white-space: nowrap; }
-[data-allgrids] tbody td[data-cell="utility"] [data-util-name] { display: inline-block; vertical-align: bottom; margin-right: 0.5rem; }
+[data-allgrids] tbody td[data-cell="utility"] [data-util-name] { display: inline-block; vertical-align: bottom; margin-right: 0.5rem; line-height: 20px; height: 20px; }
