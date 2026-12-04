@@ -672,6 +672,48 @@ def _group_keys(sel, shape, tcol, group_by, tz):
     raise ToolError(f"group_by must be one of {TIME_GROUPS + ['entity']} or a text column of the table")
 
 
+# Session 12410 (window 3's hostile read T2; Samuel's order "drop or dash projected rows everywhere"): a publisher's
+# projection kept beside its observations in one table (eia411_capacity_margins_annual's x_projected, made in November
+# 2016; eia_steo_forecasts' x_kind; the AEO's and eia_ieo_projections' x_history) is not an observation. A query says
+# how many of the rows it matched are projections, a latest, lowest or highest row that is one says so, and a group of
+# a time grouping made only of projections is marked, so the general chat's chart does not draw it (general_series.py).
+PROJECTION_FLAGS = (("x_projected", "projected"), ("x_kind", "forecast"), ("x_history", "projection"))
+
+
+def projected_mask(df):
+    """True where a row is the publisher's projection, as a boolean Series; None when the table has no such column."""
+    m = None
+    for col, val in PROJECTION_FLAGS:
+        if col in df.columns:
+            x = df[col].astype(str).str.strip().str.lower() == val
+            m = x if m is None else (m | x)
+    return m
+
+
+def _row_projected(r):
+    """Whether one row (a pandas Series) is the publisher's projection."""
+    if isinstance(r, pd.DataFrame):     # a label held twice in the index
+        r = r.iloc[0]
+    return any(col in r.index and str(r[col]).strip().lower() == val for col, val in PROJECTION_FLAGS)
+
+
+def projection_note(sel, tcol=None):
+    """{column, published, rows, of, first, last, note} when some of the rows matched are projections; else None."""
+    m = projected_mask(sel)
+    if m is None or not m.any():
+        return None
+    p = sel[m]
+    col = next(c for c, v in PROJECTION_FLAGS if c in p.columns and (p[c].astype(str).str.strip().str.lower() == v).any())
+    published = str(p[col].iloc[0]).strip()
+    out = {"column": col, "published": published, "rows": int(m.sum()), "of": int(len(sel))}
+    if tcol and tcol in p.columns and p[tcol].notna().any():
+        out["first"], out["last"] = _ts(p[tcol].min()), _ts(p[tcol].max())
+    out["note"] = (f"{out['rows']} of the {out['of']} rows matched are the publisher's projections ({col} {published}), not "
+                   f"observed values: say so beside any figure that rests on them, or ask again with a where filter on {col} "
+                   "for the observed rows alone")
+    return out
+
+
 def _aggregate(g, agg, vcol, tcol, pct, shape):
     """One group's result: a dict."""
     if agg == "count":
@@ -686,6 +728,8 @@ def _aggregate(g, agg, vcol, tcol, pct, shape):
         out = {"value": _num(r[vcol]), "at": _ts(r[tcol])}
         if shape == "series":
             out.update({"entity": r["entity"], "variable": r["variable"], "unit": r["unit"]})
+        if _row_projected(r):
+            out["projected"] = True     # session 12410: the newest row is the publisher's projection, not an observation
         return out
     v = v.dropna()
     if len(v) == 0:
@@ -699,6 +743,8 @@ def _aggregate(g, agg, vcol, tcol, pct, shape):
             out["entity"] = g.loc[i, "entity"]
         elif shape == "entities":
             out["entity_id"] = g.loc[i, "entity_id"]
+        if _row_projected(g.loc[i]):
+            out["projected"] = True     # session 12410: the lowest or highest row is a projection
         return out
     if agg == "percentile":
         if pct is None or not 0 <= float(pct) <= 100:
@@ -886,11 +932,19 @@ def query(table, aggregation, entity=None, variable=None, start=None, end=None, 
             res = []
             for k, g in sel.groupby(keys, sort=True):
                 res.append({group_by: k, **_aggregate(g, aggregation, vcol, tcol, percentile, shape)})
+                pm = projected_mask(g)          # session 12410: a group made only of projections is marked
+                if pm is not None and len(g) and pm.all():
+                    res[-1]["projected"] = True
+                elif pm is not None and pm.any():
+                    res[-1]["projected_rows"] = int(pm.sum())
             out["n_groups"] = len(res)
             cap = (SCOPE or {}).get("max_groups") or MAX_GROUPS  # session 92: Ask ERCOT charts a month per row since 2018
             if len(res) > cap:
                 out["result_note"] = f"{len(res)} groups; the first {cap} (sorted by {group_by}) are shown"
             out["result"] = res[:cap]
+        pn = projection_note(sel, tcol)         # session 12410: how many of the rows matched are projections
+        if pn:
+            out["projections"] = pn
     per_kw(out, table)
     out.update(provenance(table))
     return out
