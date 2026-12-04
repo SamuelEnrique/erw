@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T19:33:23Z",
+ "built": "2026-12-04T19:39:07Z",
  "tests": {
   "henry_hub_daily_move": {
    "years": 29,
@@ -49,13 +49,13 @@
    "how": "200,000 draws",
    "floor": null
   },
-  "uranium_bought_by_origin": {
-   "years": 20,
-   "changes": 19,
-   "up": 7,
-   "p": 0.60489,
-   "how": "exact",
-   "floor": 4e-06
+  "enrichment_bought_by_origin": {
+   "years": 23,
+   "changes": 22,
+   "up": 13,
+   "p": 0.77624,
+   "how": "200,000 draws",
+   "floor": null
   }
  },
  "drafts_then_and_today": [
@@ -144,17 +144,17 @@
    "moved": false
   },
   {
-   "draft": "us-origin-uranium-us-uranium-origin",
+   "draft": "us-enrichment-share-us-enrich-origin",
    "year": 2003,
-   "draft_gave": 18.036497,
-   "today": 18.036497,
+   "draft_gave": 13.883098,
+   "today": 13.883098,
    "moved": false
   },
   {
-   "draft": "us-origin-uranium-us-uranium-origin",
+   "draft": "us-enrichment-share-us-enrich-origin",
    "year": 2025,
-   "draft_gave": 7.249467,
-   "today": 7.249467,
+   "draft_gave": 22.834646,
+   "today": 22.834646,
    "moved": false
   }
  ],
@@ -1632,162 +1632,186 @@
    "how_b": "this file: the two sums, read by a pattern on the fuel code"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2003",
-   "a": 18.036497,
-   "b": 18.036497,
+   "a": 13.883098,
+   "b": 13.883098,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2004",
-   "a": 19.253689,
-   "b": 19.253689,
+   "a": 11.864407,
+   "b": 11.864407,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2005",
-   "a": 16.740939,
-   "b": 16.740939,
+   "a": 9.23293,
+   "b": 9.23293,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2006",
-   "a": 16.241603,
-   "b": 16.241603,
+   "a": 12.130684,
+   "b": 12.130684,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2007",
-   "a": 7.792794,
-   "b": 7.792794,
+   "a": 10.371779,
+   "b": 10.371779,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2008",
-   "a": 14.469664,
-   "b": 14.469664,
+   "a": 15.001191,
+   "b": 15.001191,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2009",
-   "a": 14.154124,
-   "b": 14.154124,
+   "a": 23.825289,
+   "b": 23.825289,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2010",
-   "a": 7.915074,
-   "b": 7.915074,
+   "a": 16.340012,
+   "b": 16.340012,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2011",
-   "a": 9.492805,
-   "b": 9.492805,
+   "a": 16.413784,
+   "b": 16.413784,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2012",
-   "a": 17.049722,
-   "b": 17.049722,
+   "a": 20.917255,
+   "b": 20.917255,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2013",
-   "a": 16.521785,
-   "b": 16.521785,
+   "a": 31.359987,
+   "b": 31.359987,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2014",
-   "a": 6.215674,
-   "b": 6.215674,
+   "a": 29.159904,
+   "b": 29.159904,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2015",
-   "a": 6.017699,
-   "b": 6.017699,
+   "a": 31.782946,
+   "b": 31.782946,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2016",
-   "a": 10.671937,
-   "b": 10.671937,
+   "a": 33.566434,
+   "b": 33.566434,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2017",
-   "a": 6.744186,
-   "b": 6.744186,
+   "a": 43.410853,
+   "b": 43.410853,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2018",
-   "a": 9.677419,
-   "b": 9.677419,
+   "a": 33.333333,
+   "b": 33.333333,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
+   "figure": "2019",
+   "a": 39.849624,
+   "b": 39.849624,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the year's two rows, read side by side"
+  },
+  {
+   "finding": "enrichment_bought_by_origin",
+   "figure": "2020",
+   "a": 29.078014,
+   "b": 29.078014,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the year's two rows, read side by side"
+  },
+  {
+   "finding": "enrichment_bought_by_origin",
    "figure": "2021",
-   "a": 5.353319,
-   "b": 5.353319,
+   "a": 19.014085,
+   "b": 19.014085,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
+   "figure": "2022",
+   "a": 27.464789,
+   "b": 27.464789,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: the year's two rows, read side by side"
+  },
+  {
+   "finding": "enrichment_bought_by_origin",
    "figure": "2023",
-   "a": 4.651163,
-   "b": 4.651163,
+   "a": 28.289474,
+   "b": 28.289474,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2024",
-   "a": 7.692308,
-   "b": 7.692308,
+   "a": 19.078947,
+   "b": 19.078947,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   },
   {
-   "finding": "uranium_bought_by_origin",
+   "finding": "enrichment_bought_by_origin",
    "figure": "2025",
-   "a": 7.249467,
-   "b": 7.249467,
+   "a": 22.834646,
+   "b": 22.834646,
    "how_a": "the draft's reproduce script",
    "how_b": "this file: the year's two rows, read side by side"
   }

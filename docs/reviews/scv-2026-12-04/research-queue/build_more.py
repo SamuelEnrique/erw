@@ -85,7 +85,7 @@ def f_solar_southwest():
     f = facts(table)
     return {
         "id": fid, "topic": "generation mix", "years": len(years), "series": [s["value"] for s in steps],
-        "title": f"Solar share of power in Arizona and New Mexico, {years[0]}-{years[-1]}",
+        "title": f"Solar share of Arizona and New Mexico power, {years[0]}-{years[-1]}",
         "chart": {"type": "grid100", "fmt": {"decimals": 1, "suffix": "%"}, "steps": steps, "of": "of net generation"},
         "source": f"Source: {EIA}, Electric Power Monthly (Form EIA-923), net generation by state, utility-scale solar and all sources. ERW table {table}. Arizona and New Mexico together, the core of EIA's Southwest region; years with all twelve months of both states.",
         "sentence": f"Utility-scale solar made {steps[-1]['value']:.1f} percent of the net generation of Arizona and New Mexico in {years[-1]}, against {steps[0]['value']:.1f} percent in {years[0]}.",
@@ -199,15 +199,17 @@ def f_gas_heat_rate():
     }
 
 
-def f_uranium_origin():
-    fid, table = "uranium_bought_by_origin", "eia_uranium_marketing_annual"
-    a = reproduce("coal_uranium_metals/us-origin-uranium-us-uranium-origin.reproduce.py", bq.path_of(table))
-    d = read(table, keep=lambda c: c["entity"].eq("eia_uranium:us") & c["variable"].isin(["purchased_total", "purchased_us_origin", "purchased_foreign_origin"]))
+def f_enrichment_origin():
+    # first written on the uranium bought by origin (us-origin-uranium), whose report withholds 2019, 2020 and 2022: the
+    # stacked chart drew 2018 to 2023 as neighbours, so the enrichment bought, which the report gives every year, replaced it
+    fid, table = "enrichment_bought_by_origin", "eia_uranium_marketing_annual"
+    a = reproduce("coal_uranium_metals/us-enrichment-share-us-enrich-origin.reproduce.py", bq.path_of(table))
+    d = read(table, keep=lambda c: c["entity"].eq("eia_uranium:us") & c["variable"].isin(["enrichment_total", "enrichment_us_origin", "enrichment_foreign_origin"]))
     d["year"] = year_of(d)
     t = d.pivot_table(index="year", columns="variable", values="value", aggfunc="first").dropna()
-    years = [int(y) for y in t.index if t.loc[y, "purchased_total"] > 0]
-    us = {y: 100.0 * t.loc[y, "purchased_us_origin"] / t.loc[y, "purchased_total"] for y in years}
-    fo = {y: 100.0 * t.loc[y, "purchased_foreign_origin"] / t.loc[y, "purchased_total"] for y in years}
+    years = [int(y) for y in t.index if t.loc[y, "enrichment_total"] > 0]
+    us = {y: 100.0 * t.loc[y, "enrichment_us_origin"] / t.loc[y, "enrichment_total"] for y in years}
+    fo = {y: 100.0 * t.loc[y, "enrichment_foreign_origin"] / t.loc[y, "enrichment_total"] for y in years}
     for y in years:
         agree(fid, f"{y}", a[y][0], us[y], "the draft's reproduce script", "this file: the year's two rows, read side by side")
         if abs(us[y] + fo[y] - 100.0) > 0.5:
@@ -216,11 +218,11 @@ def f_uranium_origin():
     f = facts(table)
     return {
         "id": fid, "topic": "nuclear", "years": len(years), "series": [r(us[y], 3) for y in years],
-        "title": f"Uranium bought for US reactors, by origin, {years[0]}-{years[-1]}",
+        "title": f"Enrichment bought for US reactors, by origin, {years[0]}-{years[-1]}",
         "chart": {"type": "stack", "fmt": {"decimals": 1, "suffix": "%"}, "x": x,
                   "series": [{"name": "US origin", "values": [r(us[y], 3) for y in years]}, {"name": "Foreign origin", "values": [r(fo[y], 3) for y in years]}], "mark": "US origin"},
-        "source": f"Source: {EIA}, Uranium Marketing Annual Report, uranium purchased by owners and operators of US civilian nuclear reactors, by origin. ERW table {table}. Percent of the pounds of U3O8 equivalent bought; the years the report gives both origins.",
-        "sentence": f"Uranium of US origin was {us[years[-1]]:.1f} percent of the uranium bought for US reactors in {years[-1]}, against {us[years[0]]:.1f} percent in {years[0]}.",
+        "source": f"Source: {EIA}, Uranium Marketing Annual Report, enrichment services purchased by owners and operators of US civilian nuclear reactors, by origin of the enrichment. ERW table {table}. Percent of the separative work units bought.",
+        "sentence": f"Enrichment done in the United States was {us[years[-1]]:.1f} percent of the enrichment bought for US reactors in {years[-1]}, against {us[years[0]]:.1f} percent in {years[0]}.",
         "table": [table], "publisher": EIA, **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "us_origin_pct", "foreign_origin_pct"], [[str(y), r(us[y], 3), r(fo[y], 3)] for y in years]),
     }
@@ -231,7 +233,7 @@ def main():
     ap.add_argument("--cache", required=True)
     args = ap.parse_args()
     bq.CACHE = Path(args.cache)
-    made = [f_henry_hub_moves(), f_solar_southwest(), f_uranium_price(), f_eu_solar_months(), f_us_gas_exports(), f_gas_heat_rate(), f_uranium_origin()]
+    made = [f_henry_hub_moves(), f_solar_southwest(), f_uranium_price(), f_eu_solar_months(), f_us_gas_exports(), f_gas_heat_rate(), f_enrichment_origin()]
     tests, new = {}, []
     for i, f in enumerate(made):
         years, series = f.pop("years"), f.pop("series")
@@ -241,6 +243,11 @@ def main():
             tests[f["id"]] = {"years": years, **bq.sign_flip(series)}
         if not f["source"].startswith("Source: "):
             raise SystemExit(f"{f['id']}: the source line does not begin with its label")
+        # a chart over years draws its years as neighbours: a year the report withholds would vanish from the axis
+        c = f["chart"]
+        labels = c.get("x") or [p["label"] for p in c.get("points", c.get("steps", []))]
+        if labels and all(s.isdigit() for s in labels) and [int(s) for s in labels] != list(range(int(labels[0]), int(labels[-1]) + 1)):
+            raise SystemExit(f"{f['id']}: its years skip one: {labels}")
         if len(f["title"]) > 60:
             raise SystemExit(f"{f['id']}: the title is {len(f['title'])} characters")
         retrieved = f.pop("retrieved")

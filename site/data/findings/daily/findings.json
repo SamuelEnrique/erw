@@ -4020,7 +4020,7 @@
   "date": "2026-12-19",
   "approved": false,
   "topic": "generation mix",
-  "title": "Solar share of power in Arizona and New Mexico, 2001-2025",
+  "title": "Solar share of Arizona and New Mexico power, 2001-2025",
   "chart": {
    "type": "grid100",
    "fmt": {
@@ -5453,11 +5453,11 @@
   }
  },
  {
-  "id": "uranium_bought_by_origin",
+  "id": "enrichment_bought_by_origin",
   "date": "2026-12-24",
   "approved": false,
   "topic": "nuclear",
-  "title": "Uranium bought for US reactors, by origin, 2003-2025",
+  "title": "Enrichment bought for US reactors, by origin, 2003-2025",
   "chart": {
    "type": "stack",
    "fmt": {
@@ -5481,7 +5481,10 @@
     "2016",
     "2017",
     "2018",
+    "2019",
+    "2020",
     "2021",
+    "2022",
     "2023",
     "2024",
     "2025"
@@ -5490,58 +5493,64 @@
     {
      "name": "US origin",
      "values": [
-      18.036,
-      19.254,
-      16.741,
-      16.242,
-      7.793,
-      14.47,
-      14.154,
-      7.915,
-      9.493,
-      17.05,
-      16.522,
-      6.216,
-      6.018,
-      10.672,
-      6.744,
-      9.677,
-      5.353,
-      4.651,
-      7.692,
-      7.249
+      13.883,
+      11.864,
+      9.233,
+      12.131,
+      10.372,
+      15.001,
+      23.825,
+      16.34,
+      16.414,
+      20.917,
+      31.36,
+      29.16,
+      31.783,
+      33.566,
+      43.411,
+      33.333,
+      39.85,
+      29.078,
+      19.014,
+      27.465,
+      28.289,
+      19.079,
+      22.835
      ]
     },
     {
      "name": "Foreign origin",
      "values": [
-      81.964,
-      80.746,
-      83.259,
-      83.758,
-      92.209,
-      85.53,
-      85.846,
-      92.085,
-      90.507,
-      82.95,
-      83.478,
-      93.784,
-      93.982,
-      89.328,
-      93.256,
-      90.323,
-      94.861,
-      95.349,
-      92.308,
-      92.751
+      86.117,
+      88.136,
+      90.776,
+      87.877,
+      89.628,
+      84.999,
+      76.175,
+      83.667,
+      83.586,
+      79.089,
+      68.64,
+      70.832,
+      68.217,
+      66.434,
+      56.589,
+      66.667,
+      60.15,
+      70.922,
+      80.986,
+      72.535,
+      71.711,
+      80.921,
+      77.165
      ]
     }
    ],
    "mark": "US origin"
   },
-  "source": "Source: U.S. Energy Information Administration (EIA), Uranium Marketing Annual Report, uranium purchased by owners and operators of US civilian nuclear reactors, by origin. ERW table eia_uranium_marketing_annual. Percent of the pounds of U3O8 equivalent bought; the years the report gives both origins.",
-  "sentence": "Uranium of US origin was 7.2 percent of the uranium bought for US reactors in 2025, against 18.0 percent in 2003.",
+  "source": "Source: U.S. Energy Information Administration (EIA), Uranium Marketing Annual Report, enrichment services purchased by owners and operators of US civilian nuclear reactors, by origin of the enrichment. ERW table eia_uranium_marketing_annual. Percent of the separative work units bought.",
+  "sentence": "Enrichment done in the United States was 22.8 percent of the enrichment bought for US reactors in 2025, against 13.9 percent in 2003.",
   "table": [
    "eia_uranium_marketing_annual"
   ],
@@ -5549,7 +5558,7 @@
   "read": "2026-12-04",
   "retrieved": "2026-10-23",
   "csv": {
-   "name": "erw_research_uranium_bought_by_origin.csv",
+   "name": "erw_research_enrichment_bought_by_origin.csv",
    "columns": [
     "year",
     "us_origin_pct",
@@ -5558,103 +5567,118 @@
    "rows": [
     [
      "2003",
-     18.036,
-     81.964
+     13.883,
+     86.117
     ],
     [
      "2004",
-     19.254,
-     80.746
+     11.864,
+     88.136
     ],
     [
      "2005",
-     16.741,
-     83.259
+     9.233,
+     90.776
     ],
     [
      "2006",
-     16.242,
-     83.758
+     12.131,
+     87.877
     ],
     [
      "2007",
-     7.793,
-     92.209
+     10.372,
+     89.628
     ],
     [
      "2008",
-     14.47,
-     85.53
+     15.001,
+     84.999
     ],
     [
      "2009",
-     14.154,
-     85.846
+     23.825,
+     76.175
     ],
     [
      "2010",
-     7.915,
-     92.085
+     16.34,
+     83.667
     ],
     [
      "2011",
-     9.493,
-     90.507
+     16.414,
+     83.586
     ],
     [
      "2012",
-     17.05,
-     82.95
+     20.917,
+     79.089
     ],
     [
      "2013",
-     16.522,
-     83.478
+     31.36,
+     68.64
     ],
     [
      "2014",
-     6.216,
-     93.784
+     29.16,
+     70.832
     ],
     [
      "2015",
-     6.018,
-     93.982
+     31.783,
+     68.217
     ],
     [
      "2016",
-     10.672,
-     89.328
+     33.566,
+     66.434
     ],
     [
      "2017",
-     6.744,
-     93.256
+     43.411,
+     56.589
     ],
     [
      "2018",
-     9.677,
-     90.323
+     33.333,
+     66.667
+    ],
+    [
+     "2019",
+     39.85,
+     60.15
+    ],
+    [
+     "2020",
+     29.078,
+     70.922
     ],
     [
      "2021",
-     5.353,
-     94.861
+     19.014,
+     80.986
+    ],
+    [
+     "2022",
+     27.465,
+     72.535
     ],
     [
      "2023",
-     4.651,
-     95.349
+     28.289,
+     71.711
     ],
     [
      "2024",
-     7.692,
-     92.308
+     19.079,
+     80.921
     ],
     [
      "2025",
-     7.249,
-     92.751
+     22.835,
+     77.165
     ]
    ]
   }

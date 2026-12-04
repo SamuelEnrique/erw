@@ -296,7 +296,11 @@ export function StairsChart({ c, t, w, h }: P<Stairs>) {
         );
       })}
       <line x1={0} x2={w} y1={top + H} y2={top + H} className="mo-s-ink" strokeWidth={1} />
-      <text x={8} y={baseY + z.num + 6} fontSize={z.num} className="mo-n mo-f-fog">{`${c.base}: ${fmt(base, c.fmt)}`}</text>
+      {/* a series that rises from its base keeps the label inside the base band; one that falls from it (the base its
+          highest step) has no band past the first step, so the label stands above the first step, as the last one does */}
+      {c.points.some((p) => p.value < base)
+        ? <text x={4} y={baseY - 7} fontSize={z.num} className="mo-n mo-f-cap">{`${c.base}: ${fmt(base, c.fmt)}`}</text>
+        : <text x={8} y={baseY + z.num + 6} fontSize={z.num} className="mo-n mo-f-fog">{`${c.base}: ${fmt(base, c.fmt)}`}</text>}
       <text x={w - 4} y={top + H - (c.points[n - 1].value / max) * H - 7} textAnchor="end" fontSize={z.num} className="mo-n mo-f-card" opacity={clamp01(t * 8 - 7)}>{`${c.points[n - 1].label}: ${fmt(c.points[n - 1].value, c.fmt)}`}</text>
     </g>
   );
