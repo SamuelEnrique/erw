@@ -449,5 +449,107 @@
    ]
   },
   "note": "In 2024 the utility's commercial sales changed by +2.64 TWh and its industrial sales by -1.47 TWh in the same year: part of the commercial rise may be customers counted in another class from that year. The finding names no cause."
+ },
+ {
+  "id": "world_coal_exports_by_country",
+  "date": "2026-12-20",
+  "approved": false,
+  "topic": "coal trade",
+  "title": "World coal exports by country, 2024",
+  "chart": {
+   "type": "ring",
+   "fmt": {
+    "decimals": 0,
+    "suffix": "%"
+   },
+   "rows": [
+    {
+     "label": "Indonesia",
+     "value": 614.82,
+     "share": 36.42
+    },
+    {
+     "label": "Australia",
+     "value": 399.08,
+     "share": 23.64
+    },
+    {
+     "label": "Russia",
+     "value": 200.6,
+     "share": 11.88
+    },
+    {
+     "label": "United States",
+     "value": 108.33,
+     "share": 6.42
+    },
+    {
+     "label": "Mongolia",
+     "value": 82.34,
+     "share": 4.88
+    },
+    {
+     "label": "Other countries",
+     "value": 282.96,
+     "share": 16.76
+    }
+   ],
+   "mark": "Indonesia",
+   "total": 1688.1,
+   "unit": "million short tons"
+  },
+  "source": "Source: U.S. Energy Information Administration (EIA), International Energy Statistics, coal exports by country. ERW table eia_world_coal_annual. The five countries that exported the most coal in 2024 and every other country together, as shares of the world's 1,688 million short tons.",
+  "sentence": "Indonesia exported 615 million short tons of coal in 2024, 36.4 percent of the world's coal exports and the most of any country.",
+  "table": [
+   "eia_world_coal_annual"
+  ],
+  "publisher": "U.S. Energy Information Administration (EIA)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-23",
+  "csv": {
+   "name": "erw_research_world_coal_exports_by_country.csv",
+   "columns": [
+    "country",
+    "coal_exports_million_short_tons_2024",
+    "pct_of_world_exports"
+   ],
+   "rows": [
+    [
+     "Indonesia",
+     614.82,
+     36.42
+    ],
+    [
+     "Australia",
+     399.08,
+     23.64
+    ],
+    [
+     "Russia",
+     200.6,
+     11.88
+    ],
+    [
+     "United States",
+     108.33,
+     6.42
+    ],
+    [
+     "Mongolia",
+     82.34,
+     4.88
+    ],
+    [
+     "Other countries",
+     282.96,
+     16.76
+    ],
+    [
+     "World",
+     1688.14,
+     100.0
+    ]
+   ]
+  }
  }
 ]

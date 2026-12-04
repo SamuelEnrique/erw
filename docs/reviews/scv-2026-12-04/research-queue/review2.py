@@ -46,7 +46,7 @@ def main():
     reads = sorted({f["read"] for f in findings})
     o = []
     o.append("# Research: seven more daily findings, 18 to 24 December, for your yes or no\n")
-    o.append(f"Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). {len(findings)} of the seven are written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.\n")
+    o.append(f"Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). {"All seven are written" if len(findings) == 7 else str(len(findings)) + " of the seven written so far"}. **Default: no.** Nothing here is on the page: no file under `site/` was changed.\n")
     o.append("**To say yes:** write `yes` beside a finding's number below.\n")
     o.append("- **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.")
     o.append(f"- Every figure is from a warehouse table read from Redivis's draft on {' and '.join(reads)} and computed two ways: {total} of {total} figures agree.")
@@ -73,7 +73,7 @@ def main():
         else:
             o.append(f"- **Its test, in plain words:** {PLAIN[f['id']]}")
         ways = sorted({f"{c['how_a']} against {c['how_b']}" for c in cs})
-        o.append(f"- **Checked:** {len(cs)} of {len(cs)} figures agree two ways.")
+        o.append(f"- **Checked:** {len(cs)} of {len(cs)} figures agree two ways ({'; '.join(ways)}).")
         o.append(f"- **Table:** {', '.join('`' + x + '`' for x in f['table'])}. **Publisher:** {f['publisher']}. **Read:** {f['read']}. **Shortlist draft:** `{DRAFT[f['id']]}`.")
         moved = [m for m in checks.get("drafts_then_and_today", []) if m["moved"] and m["draft"] == DRAFT[f["id"]].split("/")[1]]
         for m in moved:

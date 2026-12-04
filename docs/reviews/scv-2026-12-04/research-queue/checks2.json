@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T20:16:22Z",
+ "built": "2026-12-04T20:17:07Z",
  "tests": {
   "omaha_utility_sales_by_class": {
    "years": 9,
@@ -37,6 +37,20 @@
    "year": 2025,
    "draft_gave": 7.875213,
    "today": 7.875213,
+   "moved": false
+  },
+  {
+   "draft": "wc-exports-wc-idn",
+   "year": 1980,
+   "draft_gave": 0.423883,
+   "today": 0.423883,
+   "moved": false
+  },
+  {
+   "draft": "wc-exports-wc-idn",
+   "year": 2024,
+   "draft_gave": 614.82048,
+   "today": 614.82048,
    "moved": false
   }
  ],
@@ -664,6 +678,70 @@
    "b": 0.0,
    "how_a": "this file: the two years' rows summed and subtracted",
    "how_b": "this file: a pivot by class and year"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "World 2024",
+   "a": 1688.136492,
+   "b": 1688.136492,
+   "how_a": "this file: every country's exports summed",
+   "how_b": "the table's own world row"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "Indonesia 2024",
+   "a": 614.82048,
+   "b": 614.82048,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "Australia 2024",
+   "a": 399.082771,
+   "b": 399.082771,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "Russia 2024",
+   "a": 200.601697,
+   "b": 200.601697,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "United States 2024",
+   "a": 108.326,
+   "b": 108.326,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "Mongolia 2024",
+   "a": 82.344481,
+   "b": 82.344481,
+   "how_a": "this file: the country's one row",
+   "how_b": "this file: a grouped sum"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "Indonesia 2024, the draft",
+   "a": 614.82048,
+   "b": 614.82048,
+   "how_a": "the draft's reproduce script (Indonesia)",
+   "how_b": "this file"
+  },
+  {
+   "finding": "world_coal_exports_by_country",
+   "figure": "Indonesia's share 2024",
+   "a": 36.420069,
+   "b": 36.42,
+   "how_a": "the draft's figure over the countries summed",
+   "how_b": "this file: over the world row"
   }
  ]
 }
