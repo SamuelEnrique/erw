@@ -256,7 +256,7 @@ export default async function ResearchPage() {
                     ))}
                   </ul>
                   <p className="lead-source text-xs text-muted">
-                    {wk.card.source_line} <Link href={`/research/card/${wk.card.card_id}`}>The card, with its data, its Stata do-file and its Python file</Link>.
+                    {wk.card.source_line} <Link href={`/research/card/${wk.card.card_id}`}>The card, with its data and the files it has</Link>.
                     {roundups.has(wk.week) ? <> <Link href={`/roundup/${wk.week}`}>The Roundup of {wk.week}</Link>.</> : null}
                     {ruleChart ? <> <Link href={`/research/${wk.week}`}>The rule&apos;s own pick of the week</Link>.</> : null}
                   </p>

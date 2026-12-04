@@ -280,6 +280,12 @@ class AskPage(unittest.TestCase):
         self.assertIn("  const tested = nw.length > 0 || qs.length > 0;", card)
         self.assertIn("      {!tested ? null : rd?.not_held ? (", card)
 
+    def test_research_promises_no_file_a_card_does_not_have(self):
+        """Session 12410, hostile read S11: 14 cards have data, 12 a Python file, 11 a do-file; no sentence says every card has all three."""
+        for words in (src("site", "lib", "pages.ts"), src("site", "app", "research", "page.tsx")):
+            self.assertNotIn("its Stata do-file and its Python file", words)
+        self.assertIn("each with its data and, where the card has them, its Python and Stata files.", src("site", "lib", "pages.ts"))
+
     def test_start_counts_as_about_and_data_do(self):
         """Session 12410, hostile read S1 (window 1's request): /start reads lib/about.ts counts, its own copies gone."""
         page, lib = src("site", "app", "start", "page.tsx"), src("site", "lib", "start.ts")
