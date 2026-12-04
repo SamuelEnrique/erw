@@ -2685,213 +2685,213 @@
    "questions": [
     {
      "id": "ex",
-     "q": "The same merchant solar plant at ERCOT's hub average, in 2026-08: what price did its output capture, and what is that as a share of the month's flat price?",
+     "q": "The same merchant solar plant at ERCOT's hub average, in 2026-09: what price did its output capture, and what is that as a share of the month's flat price?",
      "tables": [
       "merchant_revenue_monthly"
      ],
      "day": null,
-     "answer": "2026-08: it captured 28.82 USD/MWh against a flat price of 35.45 USD/MWh: a capture rate of 81.30 %.",
-     "line": "28.82 USD/MWh / 35.45 USD/MWh x 100 = 81.30 %",
+     "answer": "2026-09: it captured 33.42 USD/MWh against a flat price of 38.39 USD/MWh: a capture rate of 87.05 %.",
+     "line": "33.42 USD/MWh / 38.39 USD/MWh x 100 = 87.05 %",
      "steps": [
-      "On /cost-of-power/seller pick solar at ERCOT, or read merchant_revenue_monthly for the month: the capture price is the month's revenue over the MWh made, 28.82 USD/MWh.",
-      "The flat price is the plain mean of every hour's real-time price, 35.45 USD/MWh.",
-      "Divide and multiply by 100: 28.82 USD/MWh / 35.45 USD/MWh x 100 = 81.30 %."
+      "On /cost-of-power/seller pick solar at ERCOT, or read merchant_revenue_monthly for the month: the capture price is the month's revenue over the MWh made, 33.42 USD/MWh.",
+      "The flat price is the plain mean of every hour's real-time price, 38.39 USD/MWh.",
+      "Divide and multiply by 100: 33.42 USD/MWh / 38.39 USD/MWh x 100 = 87.05 %."
      ],
-     "words": "The same merchant solar plant at ERCOT's hub average, in 2026-08: what price did its output capture, and what is that as a share of the month's flat price? | 2026-08: it captured  |  against a flat price of  | : a capture rate of  | . |  /  |  x 100 =  | On /cost-of-power/seller pick solar at ERCOT, or read merchant_revenue_monthly for the month: the capture price is the month's revenue over the MWh made,  | . | The flat price is the plain mean of every hour's real-time price,  | . | Divide and multiply by 100:  |  /  |  x 100 =  | .",
+     "words": "The same merchant solar plant at ERCOT's hub average, in 2026-09: what price did its output capture, and what is that as a share of the month's flat price? | 2026-09: it captured  |  against a flat price of  | : a capture rate of  | . |  /  |  x 100 =  | On /cost-of-power/seller pick solar at ERCOT, or read merchant_revenue_monthly for the month: the capture price is the month's revenue over the MWh made,  | . | The flat price is the plain mean of every hour's real-time price,  | . | Divide and multiply by 100:  |  /  |  x 100 =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-08",
-       "v": 28.82033429791699,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
+       "v": 33.41618713034572,
        "u": "USD/MWh",
-       "shown": "28.82"
+       "shown": "33.42"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-08",
-       "v": 35.4505,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
+       "v": 38.3874,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "38.39"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-08",
-       "v": 81.29739862037768,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-09",
+       "v": 87.04988389509506,
        "u": "%",
-       "shown": "81.30"
+       "shown": "87.05"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-08",
-       "v": 28.82033429791699,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
+       "v": 33.41618713034572,
        "u": "USD/MWh",
-       "shown": "28.82"
+       "shown": "33.42"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-08",
-       "v": 35.4505,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
+       "v": 38.3874,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "38.39"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-08",
-       "v": 81.29739862037768,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-09",
+       "v": 87.04988389509506,
        "u": "%",
-       "shown": "81.30"
+       "shown": "87.05"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-08",
-       "v": 28.82033429791699,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
+       "v": 33.41618713034572,
        "u": "USD/MWh",
-       "shown": "28.82"
+       "shown": "33.42"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-08",
-       "v": 35.4505,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
+       "v": 38.3874,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "38.39"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-08",
-       "v": 28.82033429791699,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
+       "v": 33.41618713034572,
        "u": "USD/MWh",
-       "shown": "28.82"
+       "shown": "33.42"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-08",
-       "v": 35.4505,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
+       "v": 38.3874,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "38.39"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-08",
-       "v": 81.29739862037768,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-09",
+       "v": 87.04988389509506,
        "u": "%",
-       "shown": "81.30"
+       "shown": "87.05"
       }
      ]
     },
     {
      "id": "e3",
-     "q": "A merchant solar plant at ERCOT's hub average (HB_HUBAVG) sells every MWh it makes at the real-time price. In 2026-09, the latest complete month held, what price did its output capture, and what is that as a share of the month's flat (time-average) price?",
+     "q": "A merchant solar plant at ERCOT's hub average (HB_HUBAVG) sells every MWh it makes at the real-time price. In 2026-10, the latest complete month held, what price did its output capture, and what is that as a share of the month's flat (time-average) price?",
      "tables": [
       "merchant_revenue_monthly"
      ],
      "day": null,
-     "answer": "It captured 33.42 USD/MWh against a flat price of 38.39 USD/MWh: a capture rate of 87.05 %.",
-     "line": "33.42 USD/MWh / 38.39 USD/MWh x 100 = 87.05 %",
+     "answer": "It captured 26.75 USD/MWh against a flat price of 37.02 USD/MWh: a capture rate of 72.25 %.",
+     "line": "26.75 USD/MWh / 37.02 USD/MWh x 100 = 72.25 %",
      "steps": [
-      "Capture price: the month's revenue from its sales over the MWh it made (the Texas solar fleet's hourly shape, per MW of nameplate): 33.42 USD/MWh.",
-      "Flat price: the mean of every hour's real-time price in the month: 38.39 USD/MWh.",
-      "Capture rate: 33.42 USD/MWh / 38.39 USD/MWh x 100 = 87.05 %."
+      "Capture price: the month's revenue from its sales over the MWh it made (the Texas solar fleet's hourly shape, per MW of nameplate): 26.75 USD/MWh.",
+      "Flat price: the mean of every hour's real-time price in the month: 37.02 USD/MWh.",
+      "Capture rate: 26.75 USD/MWh / 37.02 USD/MWh x 100 = 72.25 %."
      ],
-     "words": "A merchant solar plant at ERCOT's hub average (HB_HUBAVG) sells every MWh it makes at the real-time price. In 2026-09, the latest complete month held, what price did its output capture, and what is that as a share of the month's flat (time-average) price? | It captured  |  against a flat price of  | : a capture rate of  | . |  /  |  x 100 =  | Capture price: the month's revenue from its sales over the MWh it made (the Texas solar fleet's hourly shape, per MW of nameplate):  | . | Flat price: the mean of every hour's real-time price in the month:  | . | Capture rate:  |  /  |  x 100 =  | .",
+     "words": "A merchant solar plant at ERCOT's hub average (HB_HUBAVG) sells every MWh it makes at the real-time price. In 2026-10, the latest complete month held, what price did its output capture, and what is that as a share of the month's flat (time-average) price? | It captured  |  against a flat price of  | : a capture rate of  | . |  /  |  x 100 =  | Capture price: the month's revenue from its sales over the MWh it made (the Texas solar fleet's hourly shape, per MW of nameplate):  | . | Flat price: the mean of every hour's real-time price in the month:  | . | Capture rate:  |  /  |  x 100 =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
-       "v": 33.416187279987554,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-10",
+       "v": 26.746953781285708,
        "u": "USD/MWh",
-       "shown": "33.42"
+       "shown": "26.75"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
-       "v": 38.3874,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-10",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "37.02"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-09",
-       "v": 87.04988428491525,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-10",
+       "v": 72.24922956339128,
        "u": "%",
-       "shown": "87.05"
+       "shown": "72.25"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
-       "v": 33.416187279987554,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-10",
+       "v": 26.746953781285708,
        "u": "USD/MWh",
-       "shown": "33.42"
+       "shown": "26.75"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
-       "v": 38.3874,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-10",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "37.02"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-09",
-       "v": 87.04988428491525,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-10",
+       "v": 72.24922956339128,
        "u": "%",
-       "shown": "87.05"
+       "shown": "72.25"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
-       "v": 33.416187279987554,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-10",
+       "v": 26.746953781285708,
        "u": "USD/MWh",
-       "shown": "33.42"
+       "shown": "26.75"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
-       "v": 38.3874,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-10",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "37.02"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-09",
-       "v": 33.416187279987554,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|capture:2026-10",
+       "v": 26.746953781285708,
        "u": "USD/MWh",
-       "shown": "33.42"
+       "shown": "26.75"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-09",
-       "v": 38.3874,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|flat:2026-10",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "37.02"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-09",
-       "v": 87.04988428491525,
+       "k": "mr|iso=ercot&asset=solar&mw=100&mwh=0&ds=7078769&hr=10.725&vom=4.25&fom=12.5|rate:2026-10",
+       "v": 72.24922956339128,
        "u": "%",
-       "shown": "87.05"
+       "shown": "72.25"
       }
      ]
     },
@@ -3005,20 +3005,20 @@
     },
     {
      "id": "e4",
-     "q": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-09, could its cash flow at best cover that month's share?",
+     "q": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-11, could its cash flow at best cover that month's share?",
      "tables": [
       "merchant_revenue_monthly"
      ],
      "day": null,
-     "answer": "At best, in 26 of 99 months; it fell short in 73 months even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer.",
-     "line": "99 months - 73 months = 26",
+     "answer": "At best, in 26 of 101 months; it fell short in 75 months even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer.",
+     "line": "101 months - 75 months = 26",
      "steps": [
       "Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio.",
-      "Months held: 99 months; months below 1.0x: 73 months.",
-      "Months covered, at best: 99 months - 73 months = 26.",
+      "Months held: 101 months; months below 1.0x: 75 months.",
+      "Months covered, at best: 101 months - 75 months = 26.",
       "At best, because the revenue is an upper bound, as the seller's tab notes: the battery knows each day's prices in advance; a real one captures a fraction of this."
      ],
-     "words": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-09, could its cash flow at best cover that month's share? | At best, in  |  of  | ; it fell short in  |  even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer. |  -  |  =  | Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio. | Months held:  | ; months below 1.0x:  | . | Months covered, at best:  |  -  |  =  | . | At best, because the revenue is an upper bound, as the seller's tab notes: the battery knows each day's prices in advance; a real one captures a fraction of this.",
+     "words": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-11, could its cash flow at best cover that month's share? | At best, in  |  of  | ; it fell short in  |  even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer. |  -  |  =  | Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio. | Months held:  | ; months below 1.0x:  | . | Months covered, at best:  |  -  |  =  | . | At best, because the revenue is an upper bound, as the seller's tab notes: the battery knows each day's prices in advance; a real one captures a fraction of this.",
      "figures": [
       {
        "where": "answer",
@@ -3032,33 +3032,33 @@
        "where": "answer",
        "i": 3,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|n",
-       "v": 99,
+       "v": 101,
        "u": "months",
-       "shown": "99"
+       "shown": "101"
       },
       {
        "where": "answer",
        "i": 5,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|under1",
-       "v": 73,
+       "v": 75,
        "u": "months",
-       "shown": "73"
+       "shown": "75"
       },
       {
        "where": "line",
        "i": 0,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|n",
-       "v": 99,
+       "v": 101,
        "u": "months",
-       "shown": "99"
+       "shown": "101"
       },
       {
        "where": "line",
        "i": 2,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|under1",
-       "v": 73,
+       "v": 75,
        "u": "months",
-       "shown": "73"
+       "shown": "75"
       },
       {
        "where": "line",
@@ -3072,33 +3072,33 @@
        "where": "step2",
        "i": 1,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|n",
-       "v": 99,
+       "v": 101,
        "u": "months",
-       "shown": "99"
+       "shown": "101"
       },
       {
        "where": "step2",
        "i": 3,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|under1",
-       "v": 73,
+       "v": 75,
        "u": "months",
-       "shown": "73"
+       "shown": "75"
       },
       {
        "where": "step3",
        "i": 1,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|n",
-       "v": 99,
+       "v": 101,
        "u": "months",
-       "shown": "99"
+       "shown": "101"
       },
       {
        "where": "step3",
        "i": 3,
        "k": "mr|iso=ercot&asset=battery&mw=100&mwh=400&ds=6783357&hr=10.725&vom=4.25&fom=22|under1",
-       "v": 73,
+       "v": 75,
        "u": "months",
-       "shown": "73"
+       "shown": "75"
       },
       {
        "where": "step3",

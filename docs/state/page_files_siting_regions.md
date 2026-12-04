@@ -57,7 +57,7 @@ Every file carries `sources`: one entry a source key, `{"table": "...", "publish
 
 ## 2. `site/data/siting/regions/<id>.json` (one file a place)
 
-Top: `built`, `example`, `contract`, `method`, `license`, `id`, `kind`, `code`, `name`, `tz`, `members`, `sources` (above), `sections` (below). Each section has `status` (`shown`, or a reason in the words of `held` when nothing in it can be shown) and its counts. Lists are cut to the length named.
+Top: `built`, `example`, `contract`, `method`, `license`, `id`, `kind`, `code`, `name`, `tz`, `members`, `sources` (above), `sections` (below); and, in a region's file since chain 795 (29 November 2026), `members_counted` and `members_left_out`: the members whose demand is summed (90 percent of the hours of the period and the 12 months before it) and the others, together `members`. Each section has `status` (`shown`, or a reason in the words of `held` when nothing in it can be shown) and its counts. Lists are cut to the length named.
 
 | Key (under `sections.`) | Type | Unit | Source table | License | Example |
 |---|---|---|---|---|---|

@@ -27,7 +27,8 @@ How a figure is found, so that a public figure is not mistaken for a held one:
      (shorter runs of rounded figures coincide by chance: at five, 8,670 of them in 3,626 files on 30 November 2026).
   2. Rows by their own name. A held row's id (event_id, entity_id) written in a public file.
   3. Names. A public CSV whose header says it is a held or internal table.
-  4. The live set. A table the loader's rules would load whose license is held or internal, not held back by name.
+  4. The live set. A table the loader's rules would load whose license is held or internal, not held back by name. A
+     "license needed" table is no find where the loader keeps its held rows from the public key (load.py, held_mask).
 
 A series thinned (every third hour) or averaged is not found by 1: it is a derived figure, which the
 builders' own holds cover (tests/test_ready_held_out*.py, tests/test_session10000_held_files.py)."""
@@ -387,6 +388,13 @@ def live_set_finds(root=ROOT, held=None):
     """The held and internal tables the loader's rules would load, less the ones held back by name."""
     import yaml
     held = held_tables(root) if held is None else held
+    # the owner's yes of 30 November 2026, item 2: a loader that stores a held row with a license the public key is not
+    # served (load.py, held_mask) loads no held row to a reader, so a "license needed" table it loads is no find
+    loader = os.path.join(root, "warehouse", "supabase", "load.py")
+    if os.path.exists(loader):
+        with open(loader, encoding="utf-8") as f:
+            if "held_mask(name, rows)" in f.read():
+                held = {t: kind for t, kind in held.items() if kind != "license needed"}
     with open(os.path.join(root, "warehouse", "supabase", "live_set.yaml"), encoding="utf-8") as f:
         live = yaml.safe_load(f)
     back = set(live.get("catalogue_hold") or [])

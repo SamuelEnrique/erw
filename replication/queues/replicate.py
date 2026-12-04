@@ -20,7 +20,8 @@ wrong way round, no type). Prints N of N.
 
     python replication/queues/replicate.py [--tables DIR] [--site DIR]
 
-Figures are compared to half a unit of their printed last decimal. Exit 0 when every figure is equal, 1 when one is not,
+Figures are compared to half a unit of their printed last decimal, an MW sum to half a unit of the finest decimal the file's MW sums
+hold (a tenth until chain 795 of 29 November 2026, two decimals in a file built since, which the page rounds once). Exit 0 when every figure is equal, 1 when one is not,
 2 when the inputs cannot be read. Standard library only.
 """
 import argparse
@@ -61,6 +62,11 @@ def date(v):
 def decimals(x):
     s = repr(float(x))
     return 0 if "e" in s else len(s.split(".")[1])
+
+
+def is_mw(key):
+    """Whether a figure's key is a sum of MW (a share of MW, in percent, is not)."""
+    return not key.endswith("_pct") and (key.startswith("mw_") or key.endswith("_mw") or "_mw_parts_" in key)
 
 
 PARTS = {"Battery": "battery", "Solar": "solar", "Wind": "wind", "Offshore Wind": "wind", "Gas": "gas", "Other Storage": "other_storage"}
@@ -139,12 +145,17 @@ def main(argv=None):
         print(f"the inputs could not be read: {exc}")
         return 2
     n, misses = 0, []
+    # the finest decimal of the file's MW sums (chain 795): 1 in a file built before it, 2 since
+    mw_dec = max((decimals(v) for view in page["views"].values()
+                  for part in [view.get("whole", {}), *view.get("years", {}).values()]
+                  for k, v in part.items() if is_mw(k) and isinstance(v, (int, float))), default=1)
 
     def check(what, mine, theirs):
         nonlocal n
         n += 1
         if isinstance(theirs, (int, float)) and isinstance(mine, (int, float)) and not isinstance(theirs, bool):
-            ok = abs(mine - theirs) <= 0.5 * 10 ** -decimals(theirs) + 1e-6
+            dec = mw_dec if is_mw(what.split()[-1]) else decimals(theirs)
+            ok = abs(mine - theirs) <= 0.5 * 10 ** -dec + 1e-6
         else:
             ok = mine == theirs
         if not ok:

@@ -104,12 +104,12 @@ console.log(JSON.stringify({
         self.assertEqual(self.got["mw1"], [])
         self.assertEqual(self.got["mw1000"], [])
         self.assertEqual(self.got["scenOk"], [])
-        self.assertEqual(self.got["nyisoInternal"], [])  # a grid in review opens in the internal view as asked
+        self.assertEqual(self.got["nyisoInternal"], self.got["nyiso"])  # chain 795, 30 November 2026: New York opens to nobody; until then it opened in the internal view as asked
 
     def test_a_grid_the_tool_does_not_show_is_said(self):
         self.assertEqual(self.got["pjm"], ["PJM is not built for this tool (license needed): ERCOT is shown."])
         self.assertEqual(self.got["xyz"], ["The grid asked for is not a grid this tool holds: ERCOT is shown."])
-        self.assertEqual(self.got["nyiso"], ["NYISO is in review and opens in the internal view only: ERCOT is shown."])
+        self.assertEqual(self.got["nyiso"], ["NYISO is not shown on this tool (held, not shown: license needed): ERCOT is shown."])
         self.assertEqual(self.got["dur3"], ["The model is run at 2, 4 and 8 hours: 4 hours is shown."])
         self.assertEqual(self.got["strat"], ["The strategy asked for is not one of the two: perfect foresight is shown."])
 
@@ -167,7 +167,7 @@ class ThePage(unittest.TestCase):
         # session 296: the field draws the line itself from the value typed and the value used (no ref is read in render);
         # the page hands it the words
         self.assertIn("clamp: (t: number, u: number) => clampWords(k, t, u) };", self.scen)
-        self.assertIn("note: <>Default {sp.plain(d[k])}. {sourceOf(k)}.</>, clamp:", self.scen)   # session 297: a choice's default is words
+        self.assertIn("note: <>Default {sp.plain(d[k])}. {sourceOf(k)}.{sp.hover ? <Tip id={`default-${k}`} label={sp.label.toLowerCase()}>{sp.hover}</Tip> : null}</>, clamp:", self.scen)   # session 297: a choice's default is words; chain 795: a default may carry a hover
         block = src("site", "components", "decisions", "ScenarioBlock.tsx")
         self.assertIn("bound: (key: string, v: number) => number;", block)   # the shared block's bound is not changed
         self.assertIn('<span className="mt-1 block text-xs leading-snug text-muted" data-clamped={f.key}>{clamped}</span>', block)
@@ -226,9 +226,9 @@ class TheReplication(unittest.TestCase):
         self.assertEqual(n["debt_service"], 2261119)
         self.assertEqual(f"{n['cover']:.2f}", "2.58")
         self.assertEqual(f"{n['a_coverage']:.2f}", "2.58")
-        self.assertEqual(f"{n['npv_kw']:.2f}", "-704.23")
-        self.assertEqual(n["npv_usd"], -70423260)
-        self.assertEqual(f"{n['irr']:.1f}", "-9.3")
+        self.assertEqual(f"{n['npv_kw']:.2f}", "-583.94")   # chain 795: after federal income tax at 21 percent (-704.23 before)
+        self.assertEqual(n["npv_usd"], -58393606)
+        self.assertIsNone(n["irr"])   # two rates set the NPV to zero, so none; -9.3 before tax
         self.assertEqual(f"{n['toll']:.2f}", "4.19")
         self.assertEqual((n["tail_years"], n["tail_usd"]), (0, 0))
         self.assertEqual((n["bad_month"], n["p10_36_usd"], n["n36"]), ("2024-12", 475477, 36))

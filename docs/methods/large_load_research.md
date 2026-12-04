@@ -7,7 +7,7 @@ Energy Research Warehouse (ERW). Three events tables from the research pass that
 | Table | One row | Rows written | Held for a license |
 |---|---|---:|---:|
 | `utility_large_load_rules` | a utility's (or a state commission's) large-load rule | 100 | 22 |
-| `utility_large_load_rule_changes` | a filing, order, effective date, amendment, denial, suspension or hearing, 15 August to 13 November 2026 | 94 | 4 |
+| `utility_large_load_rule_changes` | a filing, order, effective date, amendment, denial, suspension or hearing, 15 August to 13 November 2026, and those read since, to 26 November 2026 (the table's Window line, read from `changes_2026-11-26.csv` since session 11416: Rhode Island Energy's extra-large load order of 20 November, c701_changes-01, added) | 95 | 4 |
 | `state_large_load_laws` | a state law or bill of the 2025 and 2026 sessions | 27 | 1 |
 
 Connector: `warehouse/connectors/large_load_research.py`. It reads the three files as committed (`utilities_2026-11-13.csv`, `changes_2026-11-13.csv`, `legislation_2026-11-13.csv`), makes no request and no model call, and refuses the whole write when a row lacks what it must hold (a unique id, a license of `public` or `internal`, an http source, a read date, a rule status of the six, a change date).

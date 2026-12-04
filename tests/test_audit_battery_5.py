@@ -5,7 +5,7 @@ the page calls the "Breakeven toll" (site/lib/battery/finance.ts, breakevenToll)
 1. With the page's own library (finance.ts, run by Node) at the default case: a toll on the whole battery at that price,
    for the debt's years (the page's own contract, share 100, price the toll), leaves equity an NPV of USD -845.78 per kW
    at 12 percent, below the merchant case's -697.80; the toll at which equity's NPV is zero is USD 13.62 per kW-month.
-   This passes on main: it shows the fault.
+   This passes on main: it shows the fault. Before tax (a rate of 0), as the audit measured it.
 2. The fix on this branch: the label says what the figure is, "Toll for 1.25 times coverage". This fails on main."""
 import json
 import os
@@ -27,7 +27,7 @@ def node(js):
 class TollIsNotABreakeven(unittest.TestCase):
     def test_equity_loses_more_at_the_toll_than_merchant(self):
         r = node("const F = await import(process.argv[1]);"
-                 "const a = F.defaultsOf({ capex: 1110, fom: 22 });"
+                 "const a = { ...F.defaultsOf({ capex: 1110, fom: 22 }), tax: 0 };"
                  f"const R = {R};"
                  "const toll = F.breakevenToll(a);"
                  "const at = (p) => F.npv(a.hurdle, F.flows({ ...a, cshare: 100, cprice: p }, R));"

@@ -34,13 +34,14 @@ const near = (a, b, tol = 1e-9) => a !== null && b !== null && Math.abs(a - b) <
 
 // the defaults: Lazard's solar (1,375 USD per kW, 12.5 USD per kW a year, 35 years), 60 percent debt at 8 percent over the life
 const solarNow = F.defaultsOf({ capex: 1375, fom: 12.5, life: 35 });
-check(JSON.stringify(solarNow) === JSON.stringify({ capex: 1375, share: 60, rate: 8, term: 35, fom: 12.5, deg: 0, life: 35, hurdle: 12, cshare: 0, cprice: 0, ppa: 35, itc: 0, ptc: 0 }), "the defaults of solar (session 208: a hurdle rate of 12, Lazard's cost of equity; session 212: no contract; session 264: a PPA term of the life)", JSON.stringify(solarNow));
+check(JSON.stringify(solarNow) === JSON.stringify({ capex: 1375, share: 60, rate: 8, term: 35, fom: 12.5, deg: 0, life: 35, hurdle: 12, tax: 21, cshare: 0, cprice: 0, ppa: 35, itc: 0, ptc: 0 }), "the defaults of solar (session 208: a hurdle rate of 12, Lazard's cost of equity; session 212: no contract; session 264: a PPA term of the life)", JSON.stringify(solarNow));
 check(F.defaultsOf({ capex: 1110, fom: 22, life: 20, deg: F.BATTERY_DEG }).deg === 2.6 && /2\.6 percent a year/.test(F.BATTERY_DEG_SOURCE) && /40% equity at a 12% cost/.test(F.SPECS.hurdle.source) && F.HURDLE === 12,
   "a battery's degradation default is Lazard's 2.6 percent a year, and the hurdle rate is the weighted cost 0.6 x 8 + 0.4 x 12");
 // the hand cases below were worked at session 186's default hurdle rate of 8, and stay on it
-const solar = { ...solarNow, hurdle: 8 };
-check(F.KEYS.length === 13 && new Set(F.KEYS.map((k) => F.SPECS[k].letter)).size === 13, "thirteen assumptions, thirteen different letters (session 212: the contract's share and price; session 264: the PPA term; session 353: the two tax credits)");
-check(JSON.stringify(F.KEYS) === JSON.stringify(["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle", "cshare", "cprice", "ppa", "itc", "ptc"]) && JSON.stringify(F.FINANCE_KEYS) === JSON.stringify(F.KEYS.slice(0, 8)), "in the order asked, the contract's three next (session 264: the PPA term eleventh), the two tax credits last (session 353)");
+// chain 795: and on a tax rate of 0, before tax; the tax has its own block at the end
+const solar = { ...solarNow, hurdle: 8, tax: 0 };
+check(F.KEYS.length === 14 && new Set(F.KEYS.map((k) => F.SPECS[k].letter)).size === 14, "fourteen assumptions, fourteen different letters (session 212: the contract's share and price; session 264: the PPA term; session 353: the two tax credits)");
+check(JSON.stringify(F.KEYS) === JSON.stringify(["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle", "tax", "cshare", "cprice", "ppa", "itc", "ptc"]) && JSON.stringify(F.FINANCE_KEYS) === JSON.stringify(F.KEYS.slice(0, 8)), "in the order asked, the contract's three next (session 264: the PPA term eleventh), the two tax credits last (session 353)");
 check(/fully merchant/.test(F.SPECS.cshare.source) && /fully merchant/.test(F.SPECS.cprice.source), "the contract's two defaults say the default is fully merchant");
 check(F.contractUnits("energy").priceUnit === "USD per MWh" && F.contractUnits("toll").priceUnit === "USD per kW-month" && /energy/.test(F.contractUnits("energy").shareUnit) && /capacity/.test(F.contractUnits("toll").shareUnit), "an energy contract is a share of the energy at USD per MWh; a toll a share of the capacity at USD per kW-month");
 
@@ -104,7 +105,7 @@ check(term.up.value === 40 && near(term.up.npv, term.base), "a term raised past 
   const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
   for (let i = 0; i < 400; i++) {
     const a = { capex: Math.round(rnd() * 300000) / 100, share: Math.round(rnd() * 1000) / 10, rate: Math.round(rnd() * 1500) / 100, term: 1 + Math.floor(rnd() * 40), fom: Math.round(rnd() * 8000) / 100,
-      deg: Math.round(rnd() * 600) / 100, life: 1 + Math.floor(rnd() * 40), hurdle: Math.round(rnd() * 2500) / 100 };
+      deg: Math.round(rnd() * 600) / 100, life: 1 + Math.floor(rnd() * 40), hurdle: Math.round(rnd() * 2500) / 100, tax: i % 4 ? Math.round(rnd() * 600) / 10 : 0, itc: i % 3 ? 0 : 30 };
     const rev = Math.round(rnd() * 6000000) / 10000;
     const x = F.resultOf(a, rev), y = BF.resultOf({ ...a, rte: 86, cycles: 1 }, rev);
     const gap = (u, v) => (u === null || v === null ? (u === v ? 0 : Infinity) : Math.abs(u - v));
@@ -183,6 +184,24 @@ check(term.up.value === 40 && near(term.up.npv, term.base), "a term raised past 
   const s1 = F.parseScenarios({ at: "20" }, solar), s2 = F.parseScenarios({ at: "20", ay: "12" }, solar), s3 = F.parseScenarios({ ay: "99" }, solar);
   check(s1.a.ppa === 35 && s2.a.ppa === 12 && s3.a.ppa === 40 && s1.b.ppa === 35, "the PPA term is never read from the debt's term (a shared address opens what the browser showed); a typed PPA term is read; a value past 40 is held at 40");
   check(F.carry("ay=12&by=20&v=b", false) === "&v=b" && F.carry("ay=12", true) === "&ay=12", "a change of asset drops the PPA term, whose default is the asset's");
+}
+
+// chain 795 (29 November 2026): the federal income tax rate, 21 by default; the hand cases above are before tax (a rate of 0)
+{
+  const energy = { kind: "energy", energyKw: 2.2, shape: "generated" }, block = { kind: "energy", energyKw: 2.2, shape: "block", flat: 30 };
+  const a = { ...solarNow, deg: 0.7, cshare: 60, cprice: 30, itc: 10, ptc: 5 };
+  for (const c of [energy, block, { kind: "toll", energyKw: 0 }]) {
+    const f = F.flows(a, 60, c), f0 = F.flows({ ...a, tax: 0 }, 60, c);
+    check(f.every((v, t) => near(v, f0[t] - (t ? 0.21 * (F.incomeInYear(a, 60, t, c) - a.fom - F.interestInYear(a, t) - F.depreciationInYear(a, t)) : 0))), `the flows are the flows before tax less 21 percent of the taxable income, the credits not taxed (${c.kind} ${c.shape ?? ""})`);
+    const p = F.breakevenPpa(a, 60, c);
+    check(Math.abs(F.npv(a.hurdle, F.flows({ ...a, cprice: p }, 60, c))) < 1e-7, "NPV after tax is zero at the breakeven price", String(p));
+  }
+  check(near(F.depreciationInYear(a, 2), 1375 * 0.95 * 0.32) && F.depreciationInYear(a, 7) === 0, "the 5-year table on the capital cost less half the credit");
+  const older = (({ tax, ...rest }) => rest)(a);
+  check(JSON.stringify(F.flows({ ...a, tax: 0 }, 60, energy)) === JSON.stringify(F.flows(older, 60, energy)) && F.breakevenPpa({ ...a, tax: 0 }, 60, energy) === F.breakevenPpa(older, 60, energy), "a rate of 0, and an older set without the key, are before tax to the digit");
+  check(solarNow.tax === 21 && F.SPECS.tax.letter === "w" && /section 11/.test(F.SPECS.tax.source) && /no state income tax/.test(F.SPECS.tax.hover) && /about 40 percent/.test(F.SPECS.tax.hover) && /gas peaker/.test(F.SPECS.tax.hover), "the default is 21, the federal statute; the hover says no state tax, Lazard's about 40 percent, and the peaker's table");
+  check(F.sensitivity(solarNow, 60, energy).some((b) => b.key === "tax") && !F.sensitivity({ ...solarNow, tax: 0 }, 60, energy).some((b) => b.key === "tax") && F.isScenarioParam("bw") && F.parseScenarios({ bw: "40" }, solarNow).b.tax === 40, "its row only with a tax; letter w");
+  check(["tax"].every((k) => JSON.stringify({ ...F.SPECS[k], hover: "", short: 0, words: 0, plain: 0 }) === JSON.stringify({ ...BF.SPECS[k], hover: "", short: 0, words: 0, plain: 0 })) && F.TAX_RATE === BF.TAX_RATE && JSON.stringify(F.MACRS5) === JSON.stringify(BF.MACRS5), "the field, its default and the table are the battery page's");
 }
 
 console.log(failed ? `\n${failed} FAILED` : "\nall passed");

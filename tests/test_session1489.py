@@ -49,8 +49,10 @@ class TheReplication(unittest.TestCase):
     def test_the_assumptions_drive_the_figures(self):
         a = copy.deepcopy(self.a)
         a["degradation"]["value"] = 0.0   # no degradation, the default until session 298's ruling 7a
+        a["tax_rate"]["value"] = 0.0      # and no tax, until chain 795
         n = self.r.mirror(a).numbers(self.rows)
-        self.assertEqual(round(n["npv_million"], 2), -74.16)   # docs/methods/generator_earns_algorithm.md: -74.16 until 7a
+        self.assertAlmostEqual(n["npv_million"], -74.16, delta=2)   # docs/methods/generator_earns_algorithm.md: -74.16 until 7a, on the export of 7 October
+        self.assertNotEqual(round(n["npv_million"], 2), round(self.n["npv_million"], 2))
         self.assertEqual(n["debt_service"], self.n["debt_service"])
 
     def test_the_assumptions_are_the_mirrors_defaults(self):

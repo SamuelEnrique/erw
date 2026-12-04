@@ -135,7 +135,20 @@ def admit(reader, grid, table, columns, slugs=()):
     return None
 
 
-def build(reader, grids, catalogue, log=print):
+def held_before(path=None, status=None):
+    """{grid: {table: rule}} of the file as it stands, for the tables marked "license needed" only. Chain 795, 30 November
+    2026: a held grid's rows are no longer served to the public key (docs/methods/held_rows_live_set.md), so a probe finds
+    none; the table still holds the grid's rows, and its name stays in the grid's list, where the chat refuses it by name."""
+    path = path or OUT
+    status = status or os.path.join(ROOT, "site", "data", "license_status.json")
+    if not os.path.exists(path) or not os.path.exists(status):
+        return {}
+    held = {t for t, r in json.load(open(status, encoding="utf-8"))["tables"].items() if r.get("status") == "license needed"}
+    grids = json.load(open(path, encoding="utf-8"))["grids"]
+    return {g: {t: by for t, by in v.get("by", {}).items() if t in held} for g, v in grids.items()}
+
+
+def build(reader, grids, catalogue, log=print, kept=None):
     live = [c for c in catalogue if c.get("in_live_set") in ("yes", "review") and c.get("license") == "public"]
     out = {"grids": {}, "errors": {}}
     slugs = [g["slug"] for g in grids]
@@ -149,6 +162,7 @@ def build(reader, grids, catalogue, log=print):
             except RuntimeError as e:
                 errors[t] = str(e)[:200]
                 continue
+            by = by or (kept or {}).get(g["slug"], {}).get(t)   # a held table the file already names for the grid
             if by:
                 found[t] = by
         hand = set(g.get("tables") or [])
@@ -178,7 +192,7 @@ def main(argv=None):
     t0 = time.time()
     read_at = dt.datetime.now(UTC).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     catalogue = reader.get("catalogue", {"select": "table_name,iso,in_live_set,license,columns", "order": "table_name"})
-    out, n_live = build(reader, grids, catalogue)
+    out, n_live = build(reader, grids, catalogue, kept=held_before())
     result = {
         "_about": "Session 314: the tables each grid's scoped chat reads, found by rule from the live set's catalogue and one row asked of each public table (warehouse/chat/grid_tables.py, which says the rules). Written by the data machine after its live-set load; read by site/lib/chat/tools.ts (scopeOf, scopeFilter) and warehouse/chat/tools.py (set_scope, scope_rows). docs/grids/grids.json's tables are documentation since this session: not_in_grids_json and grids_json_not_found say how the two differ on the day this ran.",
         "read_at": read_at, "public_live_tables": n_live, "requests": reader.requests, "seconds": round(time.time() - t0),
