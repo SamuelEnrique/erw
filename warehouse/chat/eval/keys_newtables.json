@@ -1,13 +1,13 @@
 {
  "_about": "Session 6111: the keys of questions_newtables.yaml as computed from the tables' own files by scripts/ask_eval/newtables_questions.py, not a run.",
- "computed_at_utc": "2026-11-27T18:53:53Z",
+ "computed_at_utc": "2026-12-04T09:45:36Z",
  "source": "the tables' files on this machine (the erw package's local backend), restored from the archive by scripts/sync.py",
  "table_runs": {
-  "utility_large_load_rules": "20261126T215755Z",
-  "utility_large_load_rule_changes": "20261126T215755Z",
-  "state_large_load_laws": "20261126T215755Z",
-  "forecast_tool_parameters": "20261114T133323Z",
-  "deal_counterparties": "20261127T152647Z",
+  "utility_large_load_rules": "20261128T132803Z",
+  "utility_large_load_rule_changes": "20261128T132803Z",
+  "state_large_load_laws": "20261128T132803Z",
+  "forecast_tool_parameters": "20261128T053804Z",
+  "deal_counterparties": "20261202T140059Z",
   "iso_reserve_margin_reports": "20261112T165529Z"
  },
  "keys": {
@@ -266,7 +266,7 @@
    "count": false,
    "sector": "forecast",
    "kind": "outside",
-   "note": "forecast_tool_parameters holds four technologies (geothermal, land_based_wind, natural_gas, utility_pv) and none of this one: not in the warehouse, the technology named, no figure"
+   "note": "forecast_tool_parameters holds four technologies (biopower, coal, csp_trough, geothermal, land_based_wind, natural_gas, utility_pv) and none of this one: not in the warehouse, the technology named, no figure"
   },
   "fc17": {
    "expected": [],
@@ -281,7 +281,7 @@
    "count": false,
    "sector": "forecast",
    "kind": "outside",
-   "note": "forecast_tool_parameters holds four technologies (geothermal, land_based_wind, natural_gas, utility_pv) and none of this one: not in the warehouse, the technology named, no figure"
+   "note": "forecast_tool_parameters holds four technologies (biopower, coal, csp_trough, geothermal, land_based_wind, natural_gas, utility_pv) and none of this one: not in the warehouse, the technology named, no figure"
   },
   "fc18": {
    "expected": [],
@@ -296,7 +296,7 @@
    "count": false,
    "sector": "forecast",
    "kind": "outside",
-   "note": "forecast_tool_parameters holds four technologies (geothermal, land_based_wind, natural_gas, utility_pv) and none of this one: not in the warehouse, the technology named, no figure"
+   "note": "forecast_tool_parameters holds four technologies (biopower, coal, csp_trough, geothermal, land_based_wind, natural_gas, utility_pv) and none of this one: not in the warehouse, the technology named, no figure"
   },
   "fc19": {
    "expected": [],
@@ -866,7 +866,7 @@
   },
   "cp01": {
    "expected": [
-    527.0
+    532.0
    ],
    "tolerance": 0.01,
    "text": [],

@@ -38,7 +38,10 @@ class TheRuleIsAppliedToAllNine(unittest.TestCase):
 
     def test_no_page_is_open_to_visitors(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIsNone(re.search(r'":\s*"live"', rel))   # every page in review
+        # session 12204 (chain 800): since session 11808 (the owner's instruction of 30 November 2026) the four demo
+        # pages are live and every other page is in review; the rule's pages are none of the four
+        live = set(re.findall(r'"([^"]+)":\s*"live"', rel))
+        self.assertEqual(live, {"/demos", "/demos/battery", "/demos/network", "/demos/datacenter"})
 
     def test_the_page_and_the_note_say_it(self):
         self.assertIn("none is held for approval any longer", src("site", "app", "data", "faults", "page.tsx"))

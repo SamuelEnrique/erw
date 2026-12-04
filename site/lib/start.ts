@@ -12,12 +12,12 @@ export const DOORS: Door[] = [
   {
     id: "grid", href: "/grid", title: "The Grid",
     line: "The US grid hour by hour: what each grid burns, trades and emits.",
-    steps: ["Pick ERCOT in the grid list.", "Open the Network tab and play a day.", "Point at a balancing authority to read its flows."],
+    steps: ["Under Grid, choose ERCOT.", "Open the Network tab, pick a day since 2019 and press Play.", "Click a grid on the network to see who supplies it."],
   },
   {
     id: "datacenters", href: "/cost-of-power", title: "Datacenters",
     line: "What a large load pays for power, grid by grid.",
-    steps: ["Type a load in megawatts.", "Choose firm or flexible, and a grid.", "Open All grids and sort by cost."],
+    steps: ["Choose a grid, type a size in MW and press Show.", "Under How it runs, try Flexible and press Show again.", "Open All grids, then Sort and filter, and sort by a column."],
   },
   {
     id: "ask", href: "/ask", title: "Ask",
@@ -27,12 +27,12 @@ export const DOORS: Door[] = [
   {
     id: "research", href: "/research", title: "Research",
     line: "Findings drawn from the tables, each with its chart and its data.",
-    steps: ["Open the newest finding.", "Read its chart.", "Download the data behind it."],
+    steps: ["Open the newest finding.", "Read its chart and its one-line finding.", "Download its data (CSV), or the Python or Stata file that rebuilds it."],
   },
   {
     id: "thesis", href: "/thesis", title: "Thesis Builder",
     line: "A market report on an energy niche, built from cited sources.",
-    steps: ["Type a niche, such as grid-scale geothermal.", "Start a run.", "Read the report, tab by tab."],
+    steps: ["Under Niche, name one product for one customer.", "Press Run; a run takes some minutes.", "Read the report, tab by tab, and its sources."],
   },
   {
     id: "about", href: "/about", title: "About the ERW",

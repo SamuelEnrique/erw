@@ -20,7 +20,7 @@ export const metadata: Metadata = { title: "Start", robots: { index: false, foll
 
 export default async function Start() {
   const cat = await attempt(catalogue);
-  const c = cat.ok ? startCounts(cat.value) : null;
+  const c = cat.ok ? startCounts(cat.data) : null;
   const publishers = publisherCount(DOCS.sources);
   const cells: [string, string, string, string][] = [
     ["tables", "Tables", c ? c.tables.toLocaleString("en-US") : "not read", "Public tables in the warehouse, each with its source and license (the catalogue on Data and methods)."],
