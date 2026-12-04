@@ -28,12 +28,12 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
         <header className="mb-6 border-b border-rule pb-4">
           <h1 className="font-serif text-3xl text-accent">{g ? `Ask ${g.label}` : "Ask the warehouse"}</h1>
           <p className="mt-2 max-w-[68ch] font-serif text-xl leading-snug">
-            {g ? `A question about ${g.name}, answered from the warehouse's tables for ${g.label}.` : "A question about US power and gas, answered from the warehouse's own tables."}
-            {" "}Every figure is shown beside the table it came from.
+            {g ? `A question about ${g.name}, answered from the warehouse's tables for ${g.label}.` : "A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables."}
+            {" "}Every figure is checked against the results of the queries made for it.
             <Tip label="how Ask answers" id="ask-how">
               Each answer is written from queries of the tables the site reads. A number that cannot be traced to a query is
-              not shown, and a figure the warehouse does not hold is said to be missing. Power prices and demand cover the last
-              35 days. At most 10 questions an hour.
+              not shown, and a figure the warehouse does not hold is said to be missing. Power prices and demand cover about the
+              last month. At most 10 questions an hour, and 20 a day for each review link.
             </Tip>
           </p>
           {held ? (
