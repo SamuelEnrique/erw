@@ -10,7 +10,7 @@
 /** The stages of a report, as the strip "How a run works" shows them: what each holds and the kind of source it reads. */
 export const STAGES = [
   { id: "scope", label: "Scope", line: "What the niche is, what is in and out, its terms.", reads: "Web sources, cited" },
-  { id: "trends", label: "Trends", line: "Five trends, each with its number; a chart where a real series measures it.", reads: "The warehouse's tables, then the EIA" },
+  { id: "trends", label: "Trends", line: "Five trends, each with its number; a chart where a real series measures it.", reads: "Real series: the EIA's, and the warehouse's where the run holds them" },
   { id: "capital", label: "Capital", line: "Where money goes: programs, grants, loans, announced rounds.", reads: "Public sources, cited" },
   { id: "policy", label: "Policy", line: "The policy actions that bear on the niche.", reads: "The ERW's policy monitor" },
   { id: "risks", label: "Risks", line: "What could go wrong for the market, and what is not known.", reads: "Web sources, cited" },

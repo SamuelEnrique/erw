@@ -35,8 +35,7 @@ const field = (v: unknown) => (typeof v === "string" ? v.replace(/\s+/g, " ").tr
 
 export async function POST(req: NextRequest) {
   if (!sameOrigin(req)) return hidden();   // session 177: never from another site's page, whatever cookie comes with it
-  // chain 805: the internal view, or a reviewer let in by the reviewer link (lib/thesis/access.ts); nobody else
-  // the internal view first, as before chain 805; else a reviewer let in by chain 800's link (lib/thesis/access.ts)
+  // chain 805: the internal view first, as before; else a reviewer let in by chain 800's link (lib/thesis/access.ts)
   const internal = await internalOk(req.cookies.get(COOKIE)?.value);
   const viewer = await viewerOf(req.cookies, null, internal);
   if (!viewer) return hidden();
