@@ -404,7 +404,8 @@ Each is undone by reverting the patch.
 - The brand's stylesheet (`app/tokens.css`) is imported outside Tailwind's cascade layers, as is `globals.css`: any
   `.brand-a` rule, and `a { color }`, beats a class whatever its specificity. Where a page's new markup means to
   differ from one (a smaller `h2`, a grey link, a first column wider than 5.5em), its class needs Tailwind's `!`.
-  `runs/c820/tw_rule.mjs` prints the CSS a class compiles to, without a build.
+  `tools/tw_rule.mjs` in this folder prints the CSS a class compiles to, and `tools/tw_check.mjs` lists any class the
+  parts write that compiles to nothing; both run from `site/`, without a build.
 
 ## Decisions made here without a person
 
