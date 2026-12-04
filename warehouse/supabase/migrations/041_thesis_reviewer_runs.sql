@@ -13,6 +13,8 @@
 --      once from one label are taken one after the other (an advisory lock on the label), so the cap cannot be passed
 --      by pressing twice.
 --   3. public.thesis_used_by(p_token, p_by): how many of the cap that label has used, for the Run box.
+--   4. public.thesis_run_by(p_token, p_run_id): which label started a run, so a reviewer reads only that label's runs.
+--   5. public.thesis_list_by(p_token, p_by): the runs one label started, without their reports.
 --
 -- Until this is applied the page reads no count, and a reviewer's Run box says that starting a run is not open yet; the
 -- internal view's runs go as before. Safe to run again.
@@ -35,6 +37,41 @@ end;
 $$;
 revoke all on function public.thesis_used_by(text, text) from public;
 grant execute on function public.thesis_used_by(text, text) to anon, authenticated;
+
+-- 4. public.thesis_run_by(p_token, p_run_id): the label of the reviewer who started a run, or null. The page shows a
+--    reviewer the runs that reviewer started and the showcase's, and no other (thesis_get of 024 is not changed).
+create or replace function public.thesis_run_by(p_token text, p_run_id text)
+returns text language plpgsql stable security definer set search_path = '' as $$
+begin
+  if not public.thesis_token_ok(p_token) then
+    raise exception 'not authorized' using errcode = '42501';
+  end if;
+  return (select requested_by from public.thesis_runs where run_id = p_run_id);
+end;
+$$;
+revoke all on function public.thesis_run_by(text, text) from public;
+grant execute on function public.thesis_run_by(text, text) to anon, authenticated;
+
+-- 5. public.thesis_list_by(p_token, p_by): the runs one reviewer started, newest first, without their reports (the
+--    columns of thesis_list), so a reviewer who leaves the page finds a run again.
+create or replace function public.thesis_list_by(p_token text, p_by text)
+returns jsonb language plpgsql stable security definer set search_path = '' as $$
+begin
+  if not public.thesis_token_ok(p_token) then
+    raise exception 'not authorized' using errcode = '42501';
+  end if;
+  if p_by is null or p_by !~ '^reviewer-[0-9]{1,2}$' then
+    return '[]'::jsonb;
+  end if;
+  return coalesce((
+    select jsonb_agg(jsonb_build_object('run_id', r.run_id, 'niche', r.niche, 'stage', r.stage, 'geography', r.geography,
+                                        'status', r.status, 'note', r.note, 'requested_at', r.requested_at,
+                                        'started_at', r.started_at, 'finished_at', r.finished_at) order by r.requested_at desc)
+    from public.thesis_runs r where r.requested_by = p_by), '[]'::jsonb);
+end;
+$$;
+revoke all on function public.thesis_list_by(text, text) from public;
+grant execute on function public.thesis_list_by(text, text) to anon, authenticated;
 
 create or replace function public.thesis_submit_by(p_token text, p_by text, p_cap integer, p_niche text, p_stage text, p_geography text)
 returns jsonb language plpgsql volatile security definer set search_path = '' as $$

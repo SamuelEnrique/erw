@@ -315,9 +315,35 @@ def _read(path):
     return pd.read_csv(path, skiprows=len(head), dtype=str, keep_default_na=False), "".join(head)
 
 
-DERIVED_OK = {"interconnection_queue_summary", "interconnection_durations_summary", "interconnection_agreements_by_grid", "iso_queue_statistics",
-              "generator_pipeline_by_grid", "subregion_demand_growth", "ferc714_forecast_growth", "grid_peak_vs_capacity", "carbon_intensity_monthly",
-              "nuclear_fleet_status", "state_generation_mix_monthly", "iso_curtailment_monthly", "price_congestion_monthly"}
+# The ERW's own summaries a run may draw (chain 805), each by the variables that read plainly year by year, with the
+# words a chart's title needs. Left out: the cohort tables (a queue's requests by the year they entered, whose "active"
+# or "withdrawn" counts are the status now of that year's entrants, not a backlog), the forecasts' revisions and the
+# pipeline's snapshot cells: read by their column names alone they were misread (the runs of 4 December 2026).
+DERIVED_OK = {
+    "interconnection_queue_summary": {"mw_entered": "MW of requests entering the interconnection queue in the year",
+                                      "requests_entered": "requests entering the interconnection queue in the year",
+                                      "on_median_years_to_operation": "median years from request to operation, projects that began operating in the year"},
+    "interconnection_durations_summary": {"median_months": "median months from queue entry to operation, projects that began operating in the year",
+                                          "projects": "projects that began operating in the year, from the queue",
+                                          "mw": "MW that began operating in the year, from the queue"},
+    "interconnection_agreements_by_grid": {"mw_signed_in_year": "MW of interconnection agreements signed in the year",
+                                           "projects_signed_in_year": "interconnection agreements signed in the year"},
+    "grid_peak_vs_capacity": {"peak_demand_mw": "the year's peak hourly demand", "capacity_mw": "generating capacity online at the end of the year"},
+    "nuclear_fleet_status": {"capacity_mw": "nuclear capacity", "reactors": "reactors operating"},
+    "carbon_intensity_monthly": None,
+    "state_generation_mix_monthly": None,
+    "iso_curtailment_monthly": None,
+}
+
+
+def title_of(table, entity, variable):
+    """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
+    words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
+    what = words or variable.replace("_", " ")
+    where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
+    where = where.replace(":", ", ").replace("_", " ")
+    where = {"us": "United States", "US": "United States", "us, all": "United States, all technologies", "nus": "United States"}.get(where, where)
+    return f"{what}, {where}"
 
 
 def warehouse_catalog(table_dir, log=None):
@@ -332,7 +358,7 @@ def warehouse_catalog(table_dir, log=None):
     # generator pipeline, demand growth, peak against capacity, carbon intensity and the nuclear fleet, each computed by
     # a method note from public tables and read on its own page; their source line names the ERW table
     keep = cov[(cov["license"] == "public") & cov["interval"].isin(["P1M", "P1Y", "P1W"])
-               & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(DERIVED_OK))]
+               & (((cov["derived"] == "no") & (pd.to_numeric(cov["n_nodes"], errors="coerce").fillna(999) <= 40)) | cov["table"].isin(list(DERIVED_OK)))]
     out = []
     for _, c in keep.iterrows():
         path = os.path.join(table_dir, c["table"] + ".csv")
@@ -352,8 +378,11 @@ def warehouse_catalog(table_dir, log=None):
             if len(part) < MIN_POINTS:
                 continue
             ent, var = key[0], key[1]
+            allowed = DERIVED_OK.get(c["table"], None) if c["table"] in DERIVED_OK else None
+            if isinstance(allowed, dict) and var not in allowed:
+                continue
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
-                        "unit": key[2] if unit else "", "freq": c["interval"], "title": f"{var.replace('_', ' ')}, {ent}",
+                        "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
                         "span": f"{part['ts_utc'].min()[:10]} to {part['ts_utc'].max()[:10]}", "n": int(len(part))})
     if log:
         log(f"    warehouse catalog: {len(out)} series in {len(keep)} tables of the coverage file")
@@ -397,7 +426,7 @@ def file_catalog(path=CATALOG_FILE):
     out = []
     for r in df.to_dict("records"):
         out.append({"id": f"erw:{r['table']}|{r['entity']}|{r['variable']}", "source": "ERW", "table": r["table"], "entity": r["entity"], "variable": r["variable"], "unit": r["unit"],
-                    "freq": r["freq"], "title": f"{r['variable'].replace('_', ' ')}, {r['entity']}", "span": r["span"], "n": int(r["n"] or 0)})
+                    "freq": r["freq"], "title": title_of(r["table"], r["entity"], r["variable"]), "span": r["span"], "n": int(r["n"] or 0)})
     return out
 
 

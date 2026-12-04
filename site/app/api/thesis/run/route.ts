@@ -1,6 +1,8 @@
 // Energy Research Warehouse (ERW) site, session 135: Thesis Builder (/thesis).
 //   POST /api/thesis/run   { niche, stage?, geography?, run_anyway? }   queues a run; answers { ok, run_id } or { ok: false, reason }
-//   GET  /api/thesis/run?id=<run_id>                        answers { status, note } of one run, and nothing else of it
+//   GET  /api/thesis/run?id=<run_id>                        answers { status, note, requested_at, started_at } of one run, nothing else
+// Chain 805: a reviewer let in by the reviewer link (lib/thesis/access.ts) may start runs up to the cap the database
+// counts (migration 041, thesis_submit_by) and read the showcase's runs and its own; never a forced run.
 // /api/* is not behind the release gate, so this route protects itself: it answers only a browser in the internal view
 // (the cookie /internal/unlock sets, as the proxy checks it). Anything else gets 404 with an empty body, as if the
 // route were not there. The database function counts the day's runs and dispatches the workflow (migration 024).
@@ -13,10 +15,11 @@
 // answered in plain words instead of being queued without its flag.
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { COOKIE } from "@/lib/release";
+import { runCap, viewerOf } from "@/lib/thesis/access";
 import { forcedOf, judge } from "@/lib/thesis/niche";
 import { gateModel } from "@/lib/thesis/nicheModel";
-import { NO_STORE, getRun, internalOk, submitForced, submitRun } from "@/lib/thesis/server";
+import { NO_STORE, getRun, runBy, submitBy, submitForced, submitRun } from "@/lib/thesis/server";
+import { isShowcase } from "@/lib/thesis/showcase";
 import { RUN_ID } from "@/lib/thesis/view";
 import { sameOrigin } from "@/lib/guard";
 
@@ -25,12 +28,14 @@ export const dynamic = "force-dynamic";
 
 const hidden = () => new NextResponse(null, { status: 404, headers: NO_STORE });
 const json = (body: unknown, status = 200) => NextResponse.json(body, { status, headers: NO_STORE });
-const REASON: Record<string, string> = { day: "Today's runs are used up.", input: "Describe the niche in a sentence." };
+const REASON: Record<string, string> = { day: "Today's runs are used up.", input: "Describe the niche in a sentence.", cap: "You have used the runs this link allows." };
 const field = (v: unknown) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim() : "");
 
 export async function POST(req: NextRequest) {
   if (!sameOrigin(req)) return hidden();   // session 177: never from another site's page, whatever cookie comes with it
-  if (!(await internalOk(req.cookies.get(COOKIE)?.value))) return hidden();
+  // chain 805: the internal view, or a reviewer let in by the reviewer link (lib/thesis/access.ts); nobody else
+  const viewer = await viewerOf(req.cookies);
+  if (!viewer) return hidden();
   let body: { niche?: unknown; stage?: unknown; geography?: unknown; run_anyway?: unknown };
   try {
     const raw = await req.text();
@@ -45,10 +50,25 @@ export async function POST(req: NextRequest) {
   if (niche.length < 8 || niche.length > 400 || stage.length > 80 || geography.length > 80) return json({ ok: false, reason: REASON.input }, 400);
   // session 169: the gate. A ticked "Run anyway" asks nothing of the model: the rules alone say whether the run is a
   // forced one (an input they pass is an ordinary run, whatever the box says).
-  const forced = body.run_anyway === true ? forcedOf(niche) : null;
-  if (body.run_anyway !== true) {
+  // a reviewer's run is never a forced one: a refusal's narrower niches are offered, and one of them is run
+  const forced = body.run_anyway === true && viewer.kind === "internal" ? forcedOf(niche) : null;
+  if (body.run_anyway !== true || viewer.kind !== "internal") {
     const d = await judge(niche, gateModel());
     if (!d.ok) return json({ ok: false, refused: true, reason: d.message, suggestions: d.suggestions }, 422);
+  }
+  if (viewer.kind === "reviewer") {
+    if (viewer.preview) return json({ ok: false, reason: "This is the internal view's preview of a reviewer's page: it starts no run." }, 403);
+    try {
+      const r = await submitBy(viewer.label, runCap(), niche, stage, geography);
+      if (r && r.ok && typeof r.run_id === "string") return json({ ok: true, run_id: r.run_id });
+      const why = r && !r.ok ? r.reason : "";
+      return json({ ok: false, reason: REASON[why] ?? "The run could not be queued." }, why === "day" || why === "cap" ? 429 : 400);
+    } catch (e) {
+      console.error(`[erw] thesis/run (reviewer): ${(e as Error).message}`);
+      // a database that does not hold migration 041 yet cannot count a reviewer's runs: no run is queued uncounted
+      if (/thesis_submit_by: HTTP 404/.test((e as Error).message)) return json({ ok: false, reason: "Starting a run is not open yet." }, 503);
+      return json({ ok: false, reason: "The run could not be queued." }, 502);
+    }
   }
   try {
     const r = forced ? await submitForced(niche, stage, geography, forced) : await submitRun(niche, stage, geography);
@@ -64,13 +84,20 @@ export async function POST(req: NextRequest) {
 }
 
 export async function GET(req: NextRequest) {
-  if (!(await internalOk(req.cookies.get(COOKIE)?.value))) return hidden();
+  const viewer = await viewerOf(req.cookies);
+  if (!viewer) return hidden();
   const id = req.nextUrl.searchParams.get("id") ?? "";
   if (!RUN_ID.test(id)) return json({ status: null, note: "" }, 404);
   try {
+    // chain 805: a reviewer reads the showcase's runs and the runs that reviewer started, and no other
+    if (viewer.kind === "reviewer" && !isShowcase(id)) {
+      const by = await runBy(id).catch(() => null);
+      if (viewer.preview || by !== viewer.label) return json({ status: null, note: "" }, 404);
+    }
     const run = await getRun(id);
     if (!run) return json({ status: null, note: "" }, 404);
-    return json({ status: run.status, note: typeof run.note === "string" ? run.note : "" });
+    // chain 805: the run's two times as well, for the minutes since Run on the progress box (lib/thesis/progress.ts)
+    return json({ status: run.status, note: typeof run.note === "string" ? run.note : "", requested_at: run.requested_at ?? null, started_at: run.started_at ?? null });
   } catch (e) {
     console.error(`[erw] thesis/run: ${(e as Error).message}`);
     return json({ status: null, note: "The run could not be read." }, 502);

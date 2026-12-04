@@ -802,10 +802,17 @@ class Careful(tb.Researcher):
         except tb.Budget:
             self.log(f"  the ceiling of USD {self.max_usd:.2f} is passed at USD {self.cost:.4f}: the answer is kept, and no further stage starts")
 
+    on_stage = None      # chain 805: told each stage before it starts (one() writes it into the run's note, for the page)
+
     def guard(self, stage):
         need = STAGE_USD[stage] if stage in STAGE_USD else MARKET_USD[stage]      # session 169: the market run's stages
         if self.cost + need > self.max_usd:
             raise tb.Budget(f"{stage} needs up to USD {need:.2f} and USD {self.max_usd - self.cost:.4f} is left under the ceiling of USD {self.max_usd:.2f}; not started")
+        if self.on_stage is not None:
+            try:
+                self.on_stage(stage)
+            except Exception as exc:      # the page's progress line is never worth a run
+                self.log(f"  the stage could not be written to the run's row ({type(exc).__name__})")
 
 
 TREND_RULE = ("Each of the five trends must be about how the niche's own work is changing: a technology, a method, a data "
@@ -1150,7 +1157,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         f"Niche: {niche}\n\nFor each trend write ONE sentence, the trend's Fact, that states the trend with its number: from "
         "the series when one is given (its latest value and the change over the years shown), else from the cited passages. "
         "Take every number from the series or the cited passages only, never from the claim alone: a number that is not "
-        "in them is not written. "
+        "in them is not written. Write a series' values rounded to whole numbers with thousands separators (1,503,310), or to "
+        "one decimal below 100, in the series' own unit; compare its latest value with an earlier year it holds that is not zero. "
+        "When a passage gives a figure for the same thing as the series in another unit or scope, write the series' figure and say "
+        "what the series counts; never set two figures that disagree side by side. "
         f"Then: timing, two sentences on whether the market is still being installed or already deploying ({tim['stage']}), "
         "from the evidence; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who they are.\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
@@ -1404,6 +1414,9 @@ def one(conn, run_id, niche, stage, geography, args, log):
     in_bucket, handle = False, None
     try:
         r = Careful(log, cap)
+        if conn is not None:      # chain 805: the stage reached, for the page's progress line (site/lib/thesis/progress.ts)
+            r.on_stage = lambda stage: conn.execute("update public.thesis_runs set note = %s where run_id = %s and status = 'running'",
+                                                    (f"stage: {stage}", run_id))
         state_dir = getattr(args, "state_dir", None) or STATE_DIR
         evidence_dir = getattr(args, "evidence_dir", None) or os.path.join(state_dir, "evidence")
         # session 147: the store is the private bucket when the service key is set (the runner has it), else the local file
