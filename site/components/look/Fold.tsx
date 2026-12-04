@@ -26,7 +26,7 @@ export function Fold({ label, value, open, id, name, children }: FoldProps) {
           <span className="group-open:hidden">+</span>
           <span className="hidden group-open:inline">{"−"}</span>
         </span>
-        <span data-fold-label="1" className="font-medium">{label}</span>
+        <span data-fold-label="1" className="font-medium">{label}{value !== undefined && value !== null ? ":" : ""}</span>
         {value !== undefined && value !== null ? <span data-fold-value="1">{value}</span> : null}
       </summary>
       <div className="pb-4 pl-[calc(1ch+8px)] pt-1">{children}</div>
