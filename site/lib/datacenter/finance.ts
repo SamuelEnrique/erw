@@ -32,7 +32,8 @@ export const FLAT = 0, FLEX = 1;
 /** One way of running over the page's last twelve months, per MW of size, as lib/datacenter.ts computes it: the price
  * per MWh consumed, the cost in USD, the energy in MWh, the hours held, what a flat MW paid over the same hours, the
  * hours off; and the bad month of the 36 (its price per MWh, its cost per MW, how many months were ranked). */
-export type Way = { per: number; cost: number; energy: number; held: number; flatCost: number; down: number; bad: { m: string; per: number; cost: number } | null; of: number };
+export type Way = { per: number; cost: number; energy: number; held: number; flatCost: number; down: number; bad: { m: string; per: number; cost: number; n: number } | null; of: number };
+// chain 800, hostile read D15: `bad.n` is the months of the 36 that cost as much as the bad month or more, counted
 /** Both ways, indexed by `run`. A way that is not held (no twelve months, or no day-ahead price to decide from) is null. */
 export type Ways = [Way | null, Way | null];
 
@@ -46,13 +47,16 @@ export type Spec = {
   source: string;
 };
 const n = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
+const n3 = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 3 });
 const way = (v: number) => (v === FLEX ? "flexible" : "flat");
 export const LAZARD = "Lazard, Levelized Cost of Energy+, June 2025";
 export const SPECS: Record<Key, Spec> = {
   run: { key: "run", letter: "w", label: "How the load runs", unit: "flat or flexible", min: FLAT, max: FLEX, whole: true, swing: 1, swingWords: "the other way",
     short: (v) => `runs ${way(v)}`, words: (v) => `runs ${way(v)}`, plain: way, source: "As described under \"Your load\"" },
   gpu: { key: "gpu", letter: "g", label: "Power per GPU", unit: "kW", min: 0.05, max: 20, whole: false, swing: 0.1, swingWords: "0.1 kW",
-    short: (v) => `${n(v)} kW per GPU`, words: (v) => `${n(v)} kW per GPU`, plain: n, source: "" },
+    // chain 800, hostile read D13, Samuel's word of 4 December 2026: three decimals, so the default reads 1.275, the
+    // figure the page divides by (two read 1.28)
+    short: (v) => `${n3(v)} kW per GPU`, words: (v) => `${n3(v)} kW per GPU`, plain: n3, source: "" },
   pue: { key: "pue", letter: "p", label: "Facility overhead ratio (PUE)", unit: "facility power over IT power", min: 1, max: 3, whole: false, swing: 0.1, swingWords: "0.1",
     short: (v) => `overhead ratio ${n(v)}`, words: (v) => `overhead ratio ${n(v)}`, plain: n, source: "" },
   adder: { key: "adder", letter: "d", label: "Delivery and other charges", unit: "USD per MWh", min: 0, max: 500, whole: false, swing: 5, swingWords: "USD 5 per MWh",

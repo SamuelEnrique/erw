@@ -6,12 +6,17 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { useInternal } from "@/components/Internal";
-import { useReviewer } from "@/components/Reviewer";
+import { useReviewer, useReviewerState } from "@/components/Reviewer";
 import { NEVER, reviewerMay } from "@/lib/reviewer";
 
 export function GateRestore() {
   const internal = useInternal();
+  // session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December 2026): useReviewer() is now true on the
+  // server and until /api/reviewer answers (components/Reviewer.tsx). The mark on <html> follows it, so the held grids'
+  // choices stay hidden until the answer comes; the links below are rewritten only for a browser known to be a
+  // reviewer's, since a list item removed cannot be put back when the answer is "visitor"
   const reviewer = useReviewer() && !internal;
+  const knownReviewer = useReviewerState() === "reviewer" && !internal;
   const path = usePathname();
   // session 12206 (chain 800): a reviewer's page carries data-reviewer on <html>, so app/globals.css hides the held grids'
   // choices (the Grid tool's picker, the Datacenters page's grid list): PJM stays internal, and MISO, NYISO and ISO-NE too
@@ -20,10 +25,10 @@ export function GateRestore() {
     else delete document.documentElement.dataset.reviewer;
   }, [reviewer]);
   useEffect(() => {
-    if (!internal && !reviewer) return;
+    if (!internal && !knownReviewer) return;
     document.querySelectorAll<HTMLElement>("span[data-gate-href]").forEach((s) => {
       s.querySelector(".gate-label")?.remove();
-      if (reviewer && !reviewerMay(s.dataset.gateHref!)) {
+      if (knownReviewer && !reviewerMay(s.dataset.gateHref!)) {
         // session 12206: a battery, storage or game page is not even named to a reviewer: a list item that is that one
         // link goes, and a list left empty goes with it; in a sentence the words stay, as plain text
         const li = s.closest("li");
@@ -42,6 +47,6 @@ export function GateRestore() {
       a.innerHTML = s.innerHTML;
       s.replaceWith(a);
     });
-  }, [internal, reviewer, path]);
+  }, [internal, knownReviewer, path]);
   return null;
 }

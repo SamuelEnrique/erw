@@ -135,7 +135,13 @@ class Rows(unittest.TestCase):
         for note in data()["notes"]:
             path, _ = note["count_line"].rsplit(":", 1)
             with open(os.path.join(ROOT, path), encoding="utf-8") as f:
-                found = re.findall(r'data-checked-against="(\d+)"', f.read())
+                text = f.read()
+            if "data-checked-against={CROSS.length}" in text:
+                # chain 800, hostile read D2 (4 December 2026): the Datacenters page counts its note's rows itself
+                # (site/lib/datacenter/crosschecks.ts); test 196 holds that table to its rows
+                self.assertEqual(text.count("data-checked-against="), 1, path)
+                continue
+            found = re.findall(r'data-checked-against="(\d+)"', text)
             self.assertEqual(len(found), 1, path)
             self.assertGreaterEqual(int(found[0]), note["count_now"], path)
 

@@ -14,7 +14,7 @@ Sources: https://www.ercot.com/mktinfo ; https://www.ercot.com/about/profile ; h
 
 ## What makes it different
 
-ERCOT is an island. Its grid has only a few small links to the rest of the country and to Mexico, so it cannot lean on its neighbors in an emergency, and because its power does not cross state lines in a big way, the federal regulator (FERC) does not set its market rules. It is also the energy-only market described above. Texas produces more wind electricity than any other state (EIA, https://www.eia.gov/energyexplained/wind/where-wind-power-is-harnessed.php) and is adding large amounts of solar and batteries, so the mix on this page changes a lot between a windy night and a sunny afternoon.
+ERCOT is an island. Its grid has only a few small links to the rest of the country and to Mexico, so it cannot lean on its neighbors in an emergency, and because its power does not cross state lines in a big way, the federal regulator (FERC) does not set its market rules. It is also the energy-only market described above. Texas produces more wind electricity than any other state (EIA, https://www.eia.gov/energyexplained/wind/where-wind-power-is-harnessed.php) and is adding large amounts of solar, so the mix on this page changes a lot between a windy night and a sunny afternoon.
 
 Sources: https://www.ercot.com/about/profile ; https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/balancing_authority/ERCO
 
@@ -37,6 +37,6 @@ Sources: https://www.ercot.com/about ; https://www.ercot.com/about/profile
 - **Hub:** an average of many grid locations' prices, used as one reference price.
 - **Peak and off-peak:** peak hours are weekday daytime hours when demand is high; the rest are off-peak.
 - **Carbon intensity:** the carbon dioxide released per megawatt-hour of electricity, in kilograms of CO2 per MWh.
-- **Interconnection queue:** the waiting list of new power plants and batteries asking to connect to the grid.
+- **Interconnection queue:** the waiting list of new power plants and other projects asking to connect to the grid.
 
 Sources: https://www.eia.gov/electricity/gridmonitor/about ; https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php

@@ -5,6 +5,7 @@ import type { SeriesRow } from "@/lib/data";
 import { count, shown } from "@/lib/format";
 import { DAILY, EMERGENCIES, GEHR, daysByYear, dailyNotices, dailyVar, gridNotices, typeName } from "@/lib/reliability";
 import { attempt } from "@/lib/supabase";
+import { NotForReviewer, ReviewerSwitch } from "./ReviewerSafe";   // chain 800, hostile read G1
 
 // Session 58: California reliability v1, /grid/caiso's "Reliability" section. Every Flex Alert and emergency CAISO lists
 // since 1998 (caiso_grid_emergencies), and how tight its evenings were day by day since 2018 (caiso_reliability_daily: peak
@@ -27,7 +28,7 @@ function Row({ p, x }: { p: SeriesRow; x: Days }) {
       <td className="py-1 pr-3 font-mono">{d}</td>
       <td className="py-1 pr-3 text-right tabular-nums"><V r={p} /></td>
       <td className="py-1 pr-3 text-right tabular-nums"><V r={x.R.get(d)} /></td>
-      <td className="py-1 pr-3 text-right tabular-nums">{x.S.get(d) ? <><V r={x.S.get(d)} />% (<V r={x.B.get(d)} /> MW)</> : <span className="text-muted">not held</span>}</td>
+      <NotForReviewer><td className="py-1 pr-3 text-right tabular-nums">{x.S.get(d) ? <><V r={x.S.get(d)} />% (<V r={x.B.get(d)} /> MW)</> : <span className="text-muted">not held</span>}</td></NotForReviewer>
       <td className="py-1 pr-3 text-xs">{m.length ? m.map((t) => SHORT[t] ?? typeName(t)).join(", ") : ""}</td>
     </tr>
   );
@@ -38,7 +39,7 @@ function Head() {
     <thead>
       <tr className="border-b border-ink text-left text-xs text-muted">
         <th className="py-1 pr-3">Day (Pacific)</th><th className="py-1 pr-3 text-right">Peak demand, MW</th>
-        <th className="py-1 pr-3 text-right">Evening ramp, MW</th><th className="py-1 pr-3 text-right">Batteries at the evening peak</th>
+        <th className="py-1 pr-3 text-right">Evening ramp, MW</th><NotForReviewer><th className="py-1 pr-3 text-right">Batteries at the evening peak</th></NotForReviewer>
         <th className="py-1 pr-3">CAISO&apos;s notices that day</th>
       </tr>
     </thead>
@@ -118,18 +119,23 @@ export async function Reliability() {
 
       <h3 className="mb-1 text-base">How tight was it: the twelve highest peaks since 2018</h3>
       <p className="mb-2 max-w-3xl text-sm">
-        Each day&apos;s highest hour of demand served, the evening ramp (the rise from the 12:00 to 15:00 mean to the 17:00 to 21:00 peak), and, since
-        2025-08-24, what CAISO&apos;s batteries delivered in the evening&apos;s peak hour and their share of that hour&apos;s demand.
+        {/* chain 800, hostile read G1, Samuel's word of 4 December 2026: a reviewer is drawn the table without its battery column, and these words without it */}
+        Each day&apos;s highest hour of demand served<ReviewerSwitch reviewer={<> and the evening ramp (the rise from the 12:00 to 15:00 mean to the 17:00 to 21:00 peak).</>}>, the
+          evening ramp (the rise from the 12:00 to 15:00 mean to the 17:00 to 21:00 peak), and, since 2025-08-24, what CAISO&apos;s batteries
+          delivered in the evening&apos;s peak hour and their share of that hour&apos;s demand.</ReviewerSwitch>
       </p>
       <div className="mb-4 overflow-x-auto"><table className="w-full text-sm"><Head /><tbody>{tight.map((p) => <Row key={p.ts_utc} p={p} x={x} />)}</tbody></table></div>
       <h3 className="mb-1 text-base">The latest fourteen days held</h3>
       <div className="mb-2 overflow-x-auto"><table className="w-full text-sm"><Head /><tbody>{latest.map((p) => <Row key={p.ts_utc} p={p} x={x} />)}</tbody></table></div>
       <p className="mb-2 max-w-3xl text-xs text-muted">
-        Not here yet: the day&apos;s available supply (CAISO&apos;s Today&apos;s Outlook &quot;available resources&quot; is not in the warehouse), so peak demand is not set against it;
-        and batteries before 2025-08-24. Demand is EIA-930&apos;s for CAISO&apos;s balancing authority, hourly, Pacific days. A September 2022 heat wave set the
+        Not here yet: the day&apos;s available supply (CAISO&apos;s Today&apos;s Outlook &quot;available resources&quot; is not in the warehouse), so peak demand is not set against it<ReviewerSwitch reviewer=".">;
+          and batteries before 2025-08-24.</ReviewerSwitch> Demand is EIA-930&apos;s for CAISO&apos;s balancing authority, hourly, Pacific days. A September 2022 heat wave set the
         highest peak held: <Link href="/events/caiso-heat-2022">the event page</Link>.
       </p>
-      <Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930; CAISO Today's Outlook batteries`} />
+      {/* chain 800, hostile read G1: the source line names the batteries' source only for a browser that is drawn their column */}
+      <ReviewerSwitch reviewer={<Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930`} />}>
+        <Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930; CAISO Today's Outlook batteries`} />
+      </ReviewerSwitch>
     </div>
   );
 }

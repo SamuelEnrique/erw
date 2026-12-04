@@ -14,7 +14,7 @@ Sources: https://www.caiso.com/about/our-business ; https://www.westernenergymar
 
 ## What makes it different
 
-Sunshine. California produces more solar electricity than any other state (EIA, https://www.eia.gov/energyexplained/solar/where-solar-is-found.php), so in the middle of a sunny day the grid can have more power than it needs: prices fall, sometimes below zero, and some solar is turned off (curtailed). When the sun sets, solar output drops just as people come home, and other plants and batteries must ramp up quickly. This evening ramp is why California has built so many batteries, which charge at midday and discharge in the evening: you can see that daily cycle in the battery block on this page.
+Sunshine. California produces more solar electricity than any other state (EIA, https://www.eia.gov/energyexplained/solar/where-solar-is-found.php), so in the middle of a sunny day the grid can have more power than it needs: prices fall, sometimes below zero, and some solar is turned off (curtailed). When the sun sets, solar output drops just as people come home, and other sources must ramp up quickly. This evening ramp is when California's grid is usually tightest: the Reliability section on this page sets it beside each day's peak demand.
 
 Sources: https://www.caiso.com/todays-outlook ; https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/balancing_authority/CISO
 

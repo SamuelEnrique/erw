@@ -59,7 +59,7 @@ export function AllGridsForm({ x, rows }: { x: SitingInputs; rows: { id: string;
       <label className="block">
         <span className="font-semibold">Size, MW</span>
         <input name="mw" type="number" min={SITING_LIMITS.mw[0]} max={SITING_LIMITS.mw[1]} step="any" defaultValue={x.mw} key={`mw${x.mw}`} className={field} data-allgrids-mw="1" />
-        <span className="mt-1 block text-xs leading-snug text-muted" data-default="mw">Default {SITING_DEFAULTS.mw} MW<Tip label="the default size" id="ag-mw">The size &quot;Your load&quot; opens on (lib/datacenter.ts, DEFAULTS.mw).</Tip></span>
+        <span className="mt-1 block text-xs leading-snug text-muted" data-default="mw">Default {SITING_DEFAULTS.mw} MW<Tip label="the default size" id="ag-mw">The size &quot;Your load&quot; opens on.</Tip></span>{/* chain 800, hostile read D7, Samuel's word of 4 December 2026: no file path in a reader's hover */}
       </label>
       {x.mw !== SITING_DEFAULTS.mw ? reset("mw", "size", { mw: SITING_DEFAULTS.mw }) : null}
 

@@ -77,7 +77,7 @@ class TheBrand(unittest.TestCase):
 class TheQuestions(unittest.TestCase):
     def test_the_four_questions_stay_in_their_order_then_the_two_of_the_decisions(self):
         page = src(*PAGE)
-        titles = ['<ToolSection title="What will it pay?" id="pays">', '<ToolSection title="Will the power be there?" id="there">', '<ToolSection title="How clean?" id="clean">',
+        titles = ['<ToolSection title="What will it pay?" id="pays">', '<ToolSection title="How often was power scarce?" id="there">', '<ToolSection title="How clean?" id="clean">',
                   '<ToolSection title="How soon?" id="soon">', '<ToolSection title="Which option is better?" id="scenarios">', '<ToolSection title="What matters most" id="matters">']
         at = [page.index(t) for t in titles]
         self.assertEqual(at, sorted(at))

@@ -224,15 +224,26 @@ for (const page of PAGES) {
   const ASIDE = new Set(GROUPS.filter((g) => g.aside).flatMap((g) => g.pages.map((p) => p.href)));
   const LISTED = NEWSLETTERS_PAUSED ? ALL_LISTED.filter((p) => !ASIDE.has(p.href)) : ALL_LISTED;
   const msgs = [];
-  for (const p of LISTED) {
-    // session 203: the menu shows a page's short menu name where it has one ("Batteries" for "What a battery earns")
-    const shown = p.menu ?? p.label;
-    const label = shown.replace(/&/g, "&amp;").replace(/'/g, "&#x27;");
-    if (!home.html.includes(label)) msgs.push(`the menu does not name "${shown}"`);
+  // session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December 2026): the HTML a server sends is the
+  // reviewer's view (components/Reviewer.tsx), the visitor's greyed menu is drawn in the browser once /api/reviewer
+  // answers. So the HTML names every page of the reviewer's menu (components/Nav.tsx REVIEWER_MENUS) and no battery,
+  // storage, seller or game page (lib/reviewer.ts NEVER), and still links no page in review. Until 12210 this block
+  // asked the HTML for every page of the list, greyed: the visitor's menu, with "Batteries" and "Home battery game".
+  const { NEVER, reviewerMay } = await import("../lib/reviewer.ts");
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/'/g, "&#x27;");
+  // session 203: the menu shows a page's short menu name where it has one ("Batteries" for "What a battery earns")
+  const shownOf = (p) => p.menu ?? p.label;
+  for (const g of GROUPS.filter((x) => !x.aside)) {
+    const pages = g.pages.filter((p) => reviewerMay(p.href)), sub = (g.sub?.pages ?? []).filter((p) => reviewerMay(p.href));
+    // a group of one page is a plain link under the group's name, with no sub-group (Nav.tsx)
+    const want = pages.length === 1 ? [g.label] : [...pages, ...sub].map(shownOf);
+    if (pages.length + sub.length > 0 && pages.length !== 1) want.push(g.label);
+    for (const w of want) if (!home.html.includes(esc(w))) msgs.push(`the reviewer's menu does not name "${w}"`);
+  }
+  for (const p of LISTED.filter((x) => NEVER.test(x.href))) {
+    if (home.html.includes(`>${esc(shownOf(p))}<`)) msgs.push(`the HTML names the closed page "${shownOf(p)}" (${p.href})`);
   }
   const greyed = (home.html.match(/class="[^"]*gate-review/g) ?? []).length;
-  const inMenu = LISTED.filter((p) => statusOf(p.href) === "review").length;
-  if (greyed < inMenu) msgs.push(`${greyed} greyed items on the home page, ${inMenu} pages of the menu are in review`);
   const reviewHrefs = new Set(LISTED.filter((p) => statusOf(p.href) === "review").map((p) => p.href));
   const linked = [...home.html.matchAll(/<a [^>]*href="([^"#?]*)/g)].map((m) => m[1]).filter((h) => reviewHrefs.has(h));
   if (linked.length) msgs.push(`a page in review is a link on the home page: ${[...new Set(linked)].join(", ")}`);
