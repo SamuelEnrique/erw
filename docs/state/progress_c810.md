@@ -103,6 +103,11 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 
 | Step | State | Session |
 |---|---|---|
+| Seven more findings for 18 to 24 December, by the same rules | done 19:39 UTC: `build_more.py` on the data machine's own tables (copied read-only by `runs/c810w2/cache_tables.py`), 207 of 207 figures two ways, `wip/c810-research` at `30a676bf6`; stills and `research-queue.md` (21 findings); row 22 requested 19:48 | 12602 |
+| The stairs chart for a falling series | done: the base label above the first step (`charts-a.tsx`); the fourteen's stairs chart, which rises, unchanged | 12602 |
+| Chain 805's brand fixes (W1 to W4, W6) built and read | done 19:44: built (exit 0), read as a reviewer at 1280 and 390 px, no 11 or 18 px left; row 21 requested 19:48 | 12602 |
+| Research seen again after each landing | waits for rows 19, 20 and 22 | |
+| The brand read again after owners' fixes | waits for the landings of rows 21 and window 1's B rows | |
 
 ## Decisions made without you
 
