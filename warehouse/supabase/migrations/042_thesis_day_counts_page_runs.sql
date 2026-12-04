@@ -4,7 +4,7 @@
 -- thesis_submit (migration 024) refused a run once six rows of thesis_runs were requested in the UTC day, whatever made
 -- them. A run kept by hand on a machine (warehouse/thesis/run.py --store: the showcase's reports, a session's checks)
 -- is a row too, so on 4 December 2026 sixteen such runs used up the page's day before any reviewer ran one: the page
--- answered "Today's runs are used up." at 10:57 UTC (seen on a local build, chain 805).
+-- answered "Today's runs are used up." at about 10:54 UTC (seen on a local build, chain 805).
 --
 -- Such a row is inserted already running, requested_at and started_at both the now() of its one insert; a row this
 -- function inserts is queued, and its runner sets started_at later. The count now leaves out the rows whose two times
