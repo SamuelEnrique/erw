@@ -17,6 +17,13 @@
     "../../site/app/thesis/**/*.tsx",
     "../../site/lib/chat/*.ts",
     "../../site/lib/about.ts",
+    "../../site/app/research/page.tsx",
+    "../../site/app/research/view.tsx",
+    "../../site/app/research/[week]/page.tsx",
+    "../../site/lib/researchhide.ts",
+    "../../site/lib/researchviewer.ts",
+    "../../site/app/terms/page.tsx",
+    "../../site/app/terms/sourceLicense.ts",
     "../../site/next-env.d.ts",
     "../../site/**/*.d.ts"
   ],
