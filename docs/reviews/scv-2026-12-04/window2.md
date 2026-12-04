@@ -1,7 +1,7 @@
 # Window 2 (chain 805), 4 December 2026: Thesis Builder, Ask, About, Data and Terms
 
-For Samuel. Kept current through the night. Branch: `wip/c805-thesis` at `b20ddcf59`, requested as rows 15 to 17
-of `docs/state/landing_request_window2.md` (window 1 has landed its reviewer branch). Every page below is still
+For Samuel. Kept current through the night. Branch: `wip/c805-thesis` at `b20ddcf59`, gated at 13:47 UTC (rows 15 to 17
+of `docs/state/landing_request_window2.md`, every check passed; it lands at 16:15 UTC). Every page below is still
 `review`; nothing here is live.
 
 ## Spend
