@@ -296,7 +296,8 @@ class ThePage(unittest.TestCase):
             self.assertNotRegex(body, r"(?i)upper bound|merchant only|does not tell|how it is measured|not a site|limitation|cannot see|assum", f)
 
     def test_the_method_note_holds_the_three_methods(self):
-        note = src("docs", "methods", "cost_of_power.md")
+        # session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+        note = src("docs", "methods", "cost_of_power_seller.md")
         for words in ("## Session 162", "an upper bound for a schedule made the day before", "Added, not co-optimized", "at most one full cycle a day", "no discharge in an hour priced below zero",
                       "the plant's capacity, or its highest hour", "Capture price by hub and year", "hours held of the year", "Your plant's profile", "8,784", "local standard time",
                       "Nothing is sent and nothing is stored", "exactly one column"):

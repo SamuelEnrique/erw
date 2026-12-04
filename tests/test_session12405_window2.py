@@ -238,30 +238,15 @@ class AskPage(unittest.TestCase):
             self.assertIsNone(never.search(p), p)
 
     def test_the_held_grids_method_notes_are_not_listed_on_data(self):
-        """Session 12410, hostile read M1 and M2 (runs/c805/m1_notes.md): /data's two lists of method notes (by tool, and
-        every note) leave out every note whose slug names PJM, MISO, NYISO or ISO-NE as a word part, and
-        datacenter_pays_algorithm, events and generator_earns_algorithm, which print those grids' prices. Opening them is
-        NEVER's part (lib/reviewer.ts, window 1's)."""
+        """Session 12410, hostile read M1 and M2: /data lists a tool's notes only where a reviewer may open them
+        (reviewerMay, so NEVER), and window 1's NEVER closes the held grids' notes and those printing their prices: one
+        list, which cannot drift from what a reviewer may open (window 1's word of 4 December). The long list of every
+        note is gone (M9)."""
         ds = src("site", "lib", "datasources.ts")
-        held_re = re.compile(re.search(r"export const NOTE_HELD_GRID = /(.*)/i;", ds).group(1), re.I)
-        not_listed = re.compile(re.search(r"export const NOTE_NOT_LISTED = /(.*)/i;", ds).group(1), re.I)
-        listed = lambda s: not not_listed.search(s) and not held_re.search(s)
-        slugs = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "docs", "methods")) if f.endswith(".md"))
-        held = [s for s in slugs if re.search(r"(^|_)(pjm|miso|nyiso|isone)(_|$)", s)]
-        self.assertGreaterEqual(len(held), 21)
-        held += ["datacenter_pays_algorithm", "events", "generator_earns_algorithm"]
-        for s in ("pjm_rpm_capacity_prices", "nyiso_dam_zone_prices", "isone_rtm_zone_prices", "miso_as_prices", "reserve_quantities_nyiso_spp"):
-            self.assertIn(s, held)
-        for s in held:
-            self.assertFalse(listed(s), s)
-        self.assertEqual(sorted(s for s in slugs if held_re.search(s)), sorted(held))  # no other note is caught
-        for s in ("ask_answers", "price_board", "cost_of_power", "grid_network", "event_study", "iso_dam_hub_prices", "datacenter_cost",
-                  "caiso_as_prices", "ercot_zone_prices_history", "eia930_balance", "promiso", "eventsx", "my_events_list", "datacenter_pays"):
-            self.assertFalse(held_re.search(s), s)
-        for s in ("ask_answers", "price_board", "cost_of_power", "grid_network"):
-            self.assertTrue(listed(s), s)
-        self.assertIn("return !NOTE_NOT_LISTED.test(slug) && !NOTE_HELD_GRID.test(slug);", ds)
+        self.assertNotIn("NOTE_HELD_GRID", ds)
+        self.assertIn("  return !NOTE_NOT_LISTED.test(slug);", ds)
         self.assertIn(".map((t) => ({ ...t, methods: t.methods.filter(noteListed) }))", ds)
+        self.assertIn(".map((t) => ({ ...t, methods: t.methods.filter((m) => reviewerMay(`/data/methods/${m}`)) }))", ds)
         page = src("site", "app", "data", "page.tsx")
         self.assertNotIn("Every method note", page)  # session 12410 (M9): the list of every note is gone; the notes by tool remain
         self.assertNotIn("NOTE_NOT_LISTED", page)
