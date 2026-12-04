@@ -167,6 +167,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   `datacenters-look-b-sentence.patch`. Each applies alone to `wip/c820-look` and to origin/main of 12:44 PST.
 - To apply one: `git apply docs/reviews/scv-2026-12-04/datacenters-look-a-inputs-left.patch` (or `-b-sentence`)
   on a branch that holds `site/components/look/`.
+  The patches are stored with plain line endings. On Windows with `core.autocrlf` true, `git apply` reports
+  trailing whitespace on the new files' lines (the checkout's carriage returns) and applies them all the same.
 - Both change `site/app/cost-of-power/page.tsx` and add one client file: `LoadPanel.tsx` (A) or `LoadSentence.tsx`
   (B). `LoadForm.tsx`, `LoadHeadline.tsx` and `LoadCharts.tsx` stay on disk, undrawn, so one revert restores the page.
 - What both do:
