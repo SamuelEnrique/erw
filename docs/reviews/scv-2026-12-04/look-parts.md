@@ -240,6 +240,8 @@ Each is undone by reverting the patch.
   beside them today, are in the cost table's rows.
 - The foreseen saving in the summary sentence (`data-stat="l12_saved_foreseen"`) leaves the sentence. It stays in
   the table's "This load, if perfectly foreseen" row (`data-foreseen="per"`).
+- Look B only: the region is a word in the sentence, so its list drops each region's years held ("LZ_NORTH (2015
+  to 2026)") and the split into load zones and trading hubs, and names a zone by its name. Look A keeps both, as today.
 - The grid list shows only the grids the page prices. Today the others are drawn as disabled radios with their
   reason. An address naming one still gets the `BlankGrid` line.
 
