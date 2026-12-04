@@ -397,6 +397,14 @@ Each is undone by reverting the patch.
   to 2026)") and the split into load zones and trading hubs, and names a zone by its name. Look A keeps both, as today.
 - The grid list shows only the grids the page prices. Today the others are drawn as disabled radios with their
   reason. An address naming one still gets the `BlankGrid` line.
+- Before any of the seven patches: merge `wip/c820-look` (the parts as they stand at 13:50 PST, with the five fixes
+  from window 3's pictures), and settle the order with the first-visit reads on main. The /start and Grid patches
+  meet cuts of `first-visit/start.md` and `first-visit/grid-5.md` (each patch's notes above); whichever lands second
+  is redone by hand. `git apply --check` says at once which way round a branch stands.
+- The brand's stylesheet (`app/tokens.css`) is imported outside Tailwind's cascade layers, as is `globals.css`: any
+  `.brand-a` rule, and `a { color }`, beats a class whatever its specificity. Where a page's new markup means to
+  differ from one (a smaller `h2`, a grey link, a first column wider than 5.5em), its class needs Tailwind's `!`.
+  `runs/c820/tw_rule.mjs` prints the CSS a class compiles to, without a build.
 
 ## Decisions made here without a person
 
