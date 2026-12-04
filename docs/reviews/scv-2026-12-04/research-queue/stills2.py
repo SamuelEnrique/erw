@@ -324,7 +324,7 @@ def frame(f, W, tall):
     source = max(12, W * (0.0195 if tall else 0.0109))
     inner = W - 2 * pad
     cw, ch = round(inner), round(inner * 1.02 if tall else inner / 2.55)
-    title_lines = wrap(f["title"], int(inner // (title * 0.55)))   # the first set's 0.5 let a line of capitals run past the frame
+    title_lines = wrap(f["title"], int(inner // (title * 0.55)) - (0 if tall else 1))   # the first set's 0.5 let a line of capitals run past the frame
     source_lines = wrap(f["source"], int(inner // (source * 0.5)))
     if len(title_lines) > 2:
         raise SystemExit(f"{f['id']}: the title takes {len(title_lines)} lines in the {'tall' if tall else 'wide'} frame; two is the most")

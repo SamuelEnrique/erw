@@ -11,6 +11,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 STILLS = "research-queue-2-stills"
 CHART = {"scatter": "scatter", "waterfall": "waterfall", "ring": "ring of shares", "range": "range bars", "ranks": "rank lines", "yearlines": "one line a year", "band": "line over a band"}
+TESTED = {
+    "omaha_utility_sales_by_class": "the utility's total sales by year",
+    "ercot_west_daily_price_range": "the yearly share of days with a gap of USD 50 or more",
+    "georgia_alabama_power_by_rank": "coal's yearly share in the two states",
+    "greece_coal_share_by_month": "coal's yearly share",
+}
 DRAFT = {
     "eu_wind_share_by_country": "world_power/eu-share-wind-eu-fi",
     "omaha_utility_sales_by_class": "other_us/util-commercial-u861-14127-ne",
@@ -31,7 +37,7 @@ REPEATS = {
     "ercot_west_daily_price_range": "ERCOT's West load zone is also finding 4's subject (the midday price); this one is the day's low and high.",
     "georgia_alabama_power_by_rank": "Coal's share is also in finding 6 (the U.S. mix); this one is two states and each source's place.",
     "greece_coal_share_by_month": "A second European finding in this seven, and coal again; window 2's seven has the European Union's solar share by month.",
-    "texas_january_2026_daily_demand": "The shortlist's draft gives the highest hour (75,599 MW) from the hourly table, which is not in this laptop's cache; this finding uses the daily table instead and gives the highest day's average. Its two ways are both this file's own.",
+    "texas_january_2026_daily_demand": "Not the draft's own figure. The shortlist's draft gives the highest hour (75,599 MW) from the hourly table, which is not in this laptop's cache; this finding uses the daily table instead and gives the highest day's average. Its two ways are both this file's own.",
 }
 
 
@@ -47,7 +53,7 @@ def main():
     o = []
     o.append("# Research: seven more daily findings, 18 to 24 December, for your yes or no\n")
     o.append(f"Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). {"All seven are written" if len(findings) == 7 else str(len(findings)) + " of the seven written so far"}. **Default: no.** Nothing here is on the page: no file under `site/` was changed.\n")
-    o.append("**To say yes:** write `yes` beside a finding's number below.\n")
+    o.append("**To say yes:** write `yes` beside a finding's number below. They are numbered L1 to L7 (L for the laptop), so that no number is shared with window 2's seven.\n")
     o.append("- **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.")
     o.append(f"- Every figure is from a warehouse table read from Redivis's draft on {' and '.join(reads)} and computed two ways: {total} of {total} figures agree.")
     o.append("- None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.")
@@ -58,18 +64,18 @@ def main():
     o.append("| # | Day | Finding | Chart | Yes or no |")
     o.append("|---|---|---|---|---|")
     for i, f in enumerate(findings):
-        o.append(f"| {15 + i} | {f['date']} | {f['title']} | {CHART[f['chart']['type']]} | no (default) |")
+        o.append(f"| L{1 + i} | {f['date']} | {f['title']} | {CHART[f['chart']['type']]} | no (default) |")
     o.append("")
     for i, f in enumerate(findings):
         cs = by.get(f["id"], [])
         t = checks["tests"].get(f["id"])
-        o.append(f"## {15 + i}. {f['date']}: {f['title']}\n")
+        o.append(f"## L{1 + i}. {f['date']}: {f['title']}\n")
         o.append(f"![{f['title']}]({STILLS}/{f['id']}_wide.png)\n")
         o.append(f"- **The figure:** {f['sentence']}")
         if t:
             per = t["p"] * 100
             verdict = "unlikely to be chance alone" if t["p"] < 0.05 else "the change could be chance, and the sentence claims no trend"
-            o.append(f"- **Its test, in plain words:** if each of the {t['changes']} yearly changes ({t['up']} were up) were as likely to be up as down, a total change as large as this one would come up in about {per:.1f} of 100 tries (sign-flip, {t['how']}): {verdict}. The words state the two figures only.")
+            o.append(f"- **Its test, in plain words:** the series tested is {TESTED[f['id']]}. If each of its {t['changes']} yearly changes ({t['up']} up, {t['changes'] - t['up']} down) were as likely to be up as down, a total change as large as this one would come up in about {per:.1f} of 100 tries (sign-flip, {t['how']}): {verdict}. The words state the two figures only.")
         else:
             o.append(f"- **Its test, in plain words:** {PLAIN[f['id']]}")
         ways = sorted({f"{c['how_a']} against {c['how_b']}" for c in cs})
@@ -81,10 +87,17 @@ def main():
         if f.get("note"):
             o.append(f"- **Note:** {f['note']}")
         if f["id"] in REPEATS:
-            o.append(f"- **Repeats:** {REPEATS[f['id']]}")
+            o.append(f"- **Repeats or differs:** {REPEATS[f['id']]}")
         o.append(f"- On a phone: [the tall frame]({STILLS}/{f['id']}_tall.png).")
         o.append(f"- **Yes or no:** no (default)\n")
         del ways
+    o.append("## Decisions made without you\n")
+    o.append("- **Went on although window 2 already had a seven for these days.** The word was not to stop and ask; the overlap is said at the top.")
+    o.append("- **New chart forms, not the fourteen again.** The word was to repeat no chart type where it can be avoided; window 2's seven reuse the fourteen parts. The price is that the page cannot draw these seven until a part is built for each.")
+    o.append("- **Topics.** The shortlist's forty, less the first fourteen, window 2's seven, the battery draft, the held grids' drafts and the drafts whose tables are not in the cache, leaves few new subjects. Four of the seven touch a subject already in the queue (said under each as \"Repeats or differs\"); three are new (Europe's wind, one utility's sales, a cold spell's demand).")
+    o.append("- **Titles break one step sooner than the first set's stills script allows.** At that script's measure a line of wide letters ran past the frame's edge in these pictures. `site/scripts/research-daily-stills.mjs` was not edited; window 2 may want to look at its own long titles.")
+    o.append("- **Session 12610** was taken for this work (12600 to 12602 were in use).")
+    o.append("- **Nothing was pulled into the cache.** The two pulls tried (the tariff and weather tables) failed: Redivis's draft has no table of either name.\n")
     text = "\n".join(o)
     if chr(8212) in text:
         raise SystemExit("an em dash is in the review file")
