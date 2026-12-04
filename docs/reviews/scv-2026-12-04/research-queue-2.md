@@ -1,11 +1,11 @@
 # Research: seven more daily findings, 18 to 24 December, for your yes or no
 
-Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 4 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
+Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 5 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
 
 **To say yes:** write `yes` beside a finding's number below.
 
 - **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.
-- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 130 of 130 figures agree.
+- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 305 of 305 figures agree.
 - None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.
 - **Each takes a chart form the first fourteen do not have** (and window 2's seven do not have). The cost: the page's motion frame has no part for these seven forms yet. A yes to any of them means a chart part must be built first, in files window 2 owns.
 - The pictures are each finding's last frame, drawn without a browser by `stills2.py` in this machine's fonts, to the first set's frame measures.
@@ -18,6 +18,7 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 | 16 | 2026-12-19 | Omaha Public Power District sales by class, 2017-2025 | waterfall | no (default) |
 | 17 | 2026-12-20 | World coal exports by country, 2024 | ring of shares | no (default) |
 | 18 | 2026-12-21 | ERCOT West daily low and high power price, 2015-2025 | range bars | no (default) |
+| 19 | 2026-12-22 | Georgia and Alabama power sources by rank, 2001-2025 | rank lines | no (default) |
 
 ## 15. 2026-12-18: Wind's share of power in EU countries, 2016 and 2025
 
@@ -64,4 +65,17 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 - **Table:** `ercot_zone_prices_history`. **Publisher:** Electric Reliability Council of Texas (ERCOT). **Read:** 2026-12-04. **Shortlist draft:** `prices/wide-spread-days-ercot-lz-west`.
 - **Repeats:** ERCOT's West load zone is also finding 4's subject (the midday price); this one is the day's low and high.
 - On a phone: [the tall frame](research-queue-2-stills/ercot_west_daily_price_range_tall.png).
+- **Yes or no:** no (default)
+
+## 19. 2026-12-22: Georgia and Alabama power sources by rank, 2001-2025
+
+![Georgia and Alabama power sources by rank, 2001-2025](research-queue-2-stills/georgia_alabama_power_by_rank_wide.png)
+
+- **The figure:** Coal generated 14.4 percent of the electricity of Georgia and Alabama in 2025, the third largest source after natural gas and nuclear, against 60.2 percent in 2001, when it was the largest.
+- **Its test, in plain words:** if each of the 24 yearly changes (8 were up) were as likely to be up as down, a total change as large as this one would come up in about 1.1 of 100 tries (sign-flip, 200,000 draws): unlikely to be chance alone. The words state the two figures only.
+- **Checked:** 175 of 175 figures agree two ways (the draft's reproduce script against this file: a pivot by source; this file: the year's rows summed against this file: a pivot by source).
+- **Table:** `eia_state_generation_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `regions/coal-share-st-se-cow`.
+- **Moved since the draft:** for 2025 the draft gave 14.427176; its script gives 14.440479 on the table as read today.
+- **Repeats:** Coal's share is also in finding 6 (the U.S. mix); this one is two states and each source's place.
+- On a phone: [the tall frame](research-queue-2-stills/georgia_alabama_power_by_rank_tall.png).
 - **Yes or no:** no (default)
