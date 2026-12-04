@@ -35,9 +35,9 @@ export function BeforeAfter() {
                   <Tip label={`${g.grid}'s file`} id={`ba-${g.grid}`}>{WHY[g.grid]} File {g.file}, read {g.retrieved_at.slice(0, 10)}. Columns not shown here: {g.header.length - idx.length}.</Tip>
                 </figcaption>
                 <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={`${g.grid}'s rows as published`}>
-                  <table className="w-full font-mono text-[11px] leading-tight">
+                  <table className="w-full font-mono text-xs leading-tight">
                     <thead><tr>{idx.map((i) => <th key={i} scope="col" className="whitespace-nowrap px-2 py-1 text-left font-normal text-muted">{g.header[i]}</th>)}</tr></thead>
-                    <tbody>{g.rows.map((r, k) => <tr key={k} className="border-t border-rule">{idx.map((i) => <td key={i} className="whitespace-nowrap px-2 py-1">{r[i]}</td>)}</tr>)}</tbody>
+                    <tbody>{g.rows.map((r, k) => <tr key={k} className="border-t border-rule">{idx.map((i) => <td key={i} className={`whitespace-nowrap px-2 py-1${/^-?[\d.,]+$/.test(String(r[i]).trim()) ? " text-right" : ""}`}>{r[i]}</td>)}</tr>)}</tbody>
                   </table>
                 </div>
               </figure>
@@ -48,7 +48,7 @@ export function BeforeAfter() {
       <div className="min-w-0">
         <h3 className="mb-2 text-sm font-semibold">After: one table, one shape</h3>
         <div className="overflow-x-auto border border-accent bg-white" tabIndex={0} role="region" aria-label="The same prices in the ERW's table" data-after="iso_rtm_hub_prices">
-          <table className="w-full font-mono text-[11px] leading-tight">
+          <table className="w-full font-mono text-xs leading-tight">
             <thead><tr>{["entity", "ts_utc", "value", "unit"].map((h) => <th key={h} scope="col" className="px-2 py-1 text-left font-normal text-muted">{h}</th>)}</tr></thead>
             <tbody>
               {grids.map((g) => (
