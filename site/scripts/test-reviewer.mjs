@@ -37,9 +37,10 @@ function env(on, extra = {}) {
   Object.assign(process.env, extra);
 }
 /** A request as the proxy reads it: the path, and the cookies by name. */
-const req = (p, jar = {}) => ({
-  url: `https://example.test${p}`,
-  nextUrl: { pathname: p, protocol: "https:", clone: () => ({ pathname: p, search: "" }) },
+// session 12205: an address may carry a query; the pathname is the part before it
+const req = (a, jar = {}) => ({
+  url: `https://example.test${a}`,
+  nextUrl: { pathname: a.split("?")[0], searchParams: new URLSearchParams(a.split("?")[1] ?? ""), protocol: "https:", clone: () => ({ pathname: a.split("?")[0], search: "" }) },
   cookies: { get: (name) => (name in jar ? { value: jar[name] } : undefined) },
 });
 const asReviewer = (label = "reviewer-1") => ({ [rv.REVIEWER_COOKIE]: DIGESTS[label] });
@@ -150,6 +151,20 @@ await test("one token switched off leaves the others working", async () => {
   // a label not of the eight, or a digest of the wrong shape, is not read
   env(true, { REVIEWER_TOKENS: `reviewer-9:${DIGESTS["reviewer-1"]},alice:${DIGESTS["reviewer-2"]},reviewer-3:abc` });
   assert.deepEqual(rv.tokensOf(process.env), []);
+});
+
+await test("a held grid named in the query stays closed to a reviewer, as by its path (PJM stays internal)", async () => {
+  env(true);
+  const jar = asReviewer("reviewer-2");
+  for (const a of ["/grid?grid=pjm", "/grid?grid=PJM&view=network", "/grid?grid=miso", "/grid?grid=nyiso&view=mix", "/grid?grid=isone",
+    "/cost-of-power?grid=pjm", "/cost-of-power?grid=ercot&grids=ercot,nyiso", "/grid?view=mix&area=ISNE"]) {
+    assert.notEqual((await proxy.proxy(req(a, jar))).kind, "next", a);
+    assert.equal(rv.reviewerMay(a), false, a);
+  }
+  for (const a of ["/grid?grid=ercot", "/grid?grid=caiso&view=network", "/grid?grid=spp&view=clean", "/grid?grid=us48", "/cost-of-power?grid=ercot&mw=100"]) {
+    assert.equal((await proxy.proxy(req(a, jar))).kind, "next", a);
+    assert.equal(rv.reviewerMay(a), true, a);
+  }
 });
 
 await test("the internal view is unchanged: the internal cookie still opens every page", async () => {

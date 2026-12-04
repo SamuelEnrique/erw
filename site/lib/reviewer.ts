@@ -47,6 +47,18 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
  * grids whose figures are held (PJM stays internal). */
 export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)/i;
 
+/** Session 12205 (chain 800, part E): the same grids named in the address's query (the Grid tool's and the Datacenters
+ * page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */
+export const HELD_GRID = /^(pjm|miso|nyiso|nyis|isone|isne)$/i;
+const GRID_KEYS = ["grid", "grids", "area", "iso"];
+
+/** May a reviewer open an address with this query? No when any grid it names is one of HELD_GRID. */
+export function queryMay(search: string | URLSearchParams): boolean {
+  const q = typeof search === "string" ? new URLSearchParams(search.replace(/^\?/, "").split("#")[0]) : search;
+  for (const k of GRID_KEYS) for (const v of q.getAll(k)) for (const g of v.split(",")) if (HELD_GRID.test(g.trim())) return false;
+  return true;
+}
+
 /** A path as the list reads it: no query, no hash, no closing slash, escapes decoded. */
 export function plainPath(path: string): string {
   let p = path.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
@@ -58,6 +70,8 @@ export function plainPath(path: string): string {
 export function reviewerMay(path: string): boolean {
   const p = plainPath(path);
   if (NEVER.test(p)) return false;
+  const at = path.indexOf("?");
+  if (at >= 0 && !queryMay(path.slice(at + 1))) return false;
   return REVIEWER_PAGES.some((e) => p === e.path || (e.under && p.startsWith(e.path + "/")));
 }
 

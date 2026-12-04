@@ -15,7 +15,7 @@ import type { NextRequest } from "next/server";
 import { COOKIE, cookieOpens, exempt, statusOf } from "@/lib/release";
 // Session 12201 (chain 800, part B): the reviewer link (lib/reviewer.ts). /r/<token> sets the reviewer's cookie and goes
 // to /start; the cookie opens the listed pages only, and only while the switch is on and the date not past.
-import { REVIEWER_COOKIE, TOKEN_SHAPE, reviewerDigest, reviewerMay, reviewerOf, secondsLeft } from "@/lib/reviewer";
+import { REVIEWER_COOKIE, TOKEN_SHAPE, queryMay, reviewerDigest, reviewerMay, reviewerOf, secondsLeft } from "@/lib/reviewer";
 
 const SEGMENTS = ".segments/";
 
@@ -82,7 +82,7 @@ export async function proxy(req: NextRequest) {
   const door = await reviewerDoor(req, path);
   if (door) return door;
   // session 12201: a reviewer's cookie opens the listed pages, and nothing else
-  if (reviewerGets(path) && (await reviewerOf(req.cookies.get(REVIEWER_COOKIE)?.value, process.env, new Date()))) {
+  if (reviewerGets(path) && queryMay(req.nextUrl.searchParams ?? "") && (await reviewerOf(req.cookies.get(REVIEWER_COOKIE)?.value, process.env, new Date()))) {
     const res = NextResponse.next();
     for (const [k, v] of Object.entries(HIDE)) res.headers.set(k, v);
     return res;

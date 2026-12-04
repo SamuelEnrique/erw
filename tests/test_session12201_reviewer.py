@@ -120,7 +120,30 @@ class TheNodeTests(unittest.TestCase):
         r = subprocess.run([n, "--no-warnings", "--import", "./scripts/alias-register.mjs", "scripts/test-reviewer.mjs"],
                            cwd=SITE, capture_output=True, text=True, timeout=180)
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-4000:])
-        self.assertIn("9 tests passed", r.stdout)
+        self.assertIn("10 tests passed", r.stdout)   # session 12205: the held grids by query
+
+    def test_the_caps_tests_pass(self):
+        # session 12205 (chain 800, part B 6): lib/reviewercap.ts, with a stand-in for the database's counter
+        n = shutil.which("node")
+        if not n:
+            raise unittest.SkipTest("node is not on the path")
+        if not os.path.isdir(os.path.join(SITE, "node_modules", "next")):
+            raise unittest.SkipTest("the site's packages are not installed (the gate's suite runs before npm ci)")
+        r = subprocess.run([n, "--no-warnings", "--import", "./scripts/alias-register.mjs", "scripts/test-reviewer-cap.mjs"],
+                           cwd=SITE, capture_output=True, text=True, timeout=180)
+        self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-4000:])
+        self.assertIn("5 tests passed", r.stdout)
+
+
+class TheCaps(unittest.TestCase):
+    def test_the_caps_are_samuels_numbers_and_stay_on_the_server(self):
+        rv = src("site", "lib", "reviewer.ts")
+        self.assertIn("export const THESIS_RUNS_PER_TOKEN = 2;", rv)
+        self.assertIn("export const ASK_QUESTIONS_PER_TOKEN_DAY = 20;", rv)
+        self.assertNotIn("lib/guard", rv)      # the browser reads reviewer.ts: the database stays out of it
+        cap = src("site", "lib", "reviewercap.ts")
+        self.assertIn('import { limited, type Limited } from "@/lib/guard";', cap)
+        self.assertIn("{ everybody: true }", cap)
 
 
 if __name__ == "__main__":
