@@ -261,3 +261,31 @@ paths and "the data machine" in hovers and Decisions blocks); G8 ("Live now" ove
 | P10 | no page | (the reviewer's limits) | No page a reviewer reads states the 20 December end or Ask's 20 a day; with the switch off or after the end, the reviewer sees "in review", the wrong reason | One line on `/start` with the end date and the caps | window 1 |
 | P11 | `/terms` | "The data are shown as their sources publish them" | Derived tables and model-written text (Ask, Thesis) are not; Thesis is not named on `/terms` | "Source tables as published; derived tables and model-written answers are marked and can be wrong" | window 2 |
 | P12 | `/terms` | (missing) | No contact address, no date, no liability or governing-law line, no retention for most stored items | For Samuel: a contact and a date at least | window 2, Samuel's yes |
+
+## 8. Data and methods, and the method pages a reviewer can open (beyond the six)
+
+- Read 20:27 to 20:50 UTC from the code (origin/main `c6fdcb46b`), `docs/methods/`, the live catalogue (read
+  only) and the license record.
+- `reviewerMay` opens everything under `/data/methods` that `NEVER` does not block. That is 594 of 624 notes.
+  `NEVER` has no term for `generator`, `cost_of_power`, `pjm`, `miso`, `nyiso` or `isone` under `/data/methods`:
+  its held-grid branch matches only paths under `/grid/`. A note renders its markdown tables as written.
+- Figures: 207 publishers, 114 tables and 593 notes match their sources. The Rows column matches coverage for 112
+  of 114 (`ercot_all_hub_prices_history` 3,131,856 against 3,135,456 in the CSV; `eia930_daily_total_interchange`
+  217,898 against 218,262: the catalogue lags).
+- Refuter: 19 confirmed (5 narrowed), 1 partly. It found one more fault (M10). Owners: `/data` and the notes'
+  words are window 2's; `reviewer.ts`, `proxy.ts` and the gate are window 1's.
+
+| # | Page | The exact words | What is wrong | The fix | Owner |
+|---|---|---|---|---|---|
+| M1 | `/data/methods/pjm_rpm_capacity_prices`, `nyiso_dam_zone_prices`, `isone_rtm_zone_prices` and 18 more held-grid notes, all linked from `/data`'s list | "\| 2026/27 \| 329.17 \|"; "\| N.Y.C. \| 45.21 \| 17.1 \| 119.6 \|" | Held PJM, NYISO and ISO-NE figures open to a reviewer (PJM "needs a paid license"; NYISO, ISO-NE, MISO "needs written permission") | Add the four grids' names to `NEVER` under `/data/methods` and to the list's filter | window 1 (`NEVER`), window 2 (the list) |
+| M2 | `/data/methods/datacenter_pays_algorithm` (under Cost of power), `events` | "NYISO, the New York City zone, day-ahead, July 2026: USD 77.45 per MWh" (line 550); NYISO, MISO, ISO-NE prices in `events.md` 129, 138 | Held prices inside open notes | Cut the held lines, or shut the notes to reviewers | window 2 (words), window 1 (`NEVER`) |
+| M3 | `/data`, lead and box | "Every public table"; "114 public tables" | By the license record 78 are public, 32 need a license, 4 are unsettled (the 32 rows do say "Held") | "114 tables: 78 public, 36 held or unsettled" | window 2 |
+| M4 | `/data`, four large-load rows | "public" (License column) and "Not public (unsettled)" (tools column) | One row says both, and links to Redivis though release v1 leaves them out | One status from the license record; no Redivis link | window 2 |
+| M5 | `/data`, Sources by publisher | NYISO "public" (5 tables, all held); Amazon, Google, Microsoft, Equinix "public" | Held publishers called public | Label from `license_verdicts.csv` | window 2 |
+| M6 | `/data/methods/packages` (linked from `/data`), `datacenter_cost`, `datacenter_pays_algorithm`, `grid_network`, `ask_ercot` | `/cost-of-power/battery` (packages 210, 211); "beside "What a generator earns" and "What a battery earns""; "the battery page" (6 lines); "[What a generator earns](/cost-of-power/seller)" | The battery and seller tools named and linked on notes a reviewer opens; about ten more call the battery page "live" (`ercot_as_prices_rollup.md` 11, `policy_monitor.md` 302) | Shut `generator`, `cost_of_power` and battery-naming notes to reviewers, or cut the clauses | window 1 (`NEVER`), window 2 (words) |
+| M7 | `/data/methods/generator_earns_algorithm`, `cost_of_power` | the seller tool's whole method; 49 battery lines | Open by address | Add to `NEVER` | window 1 |
+| M8 | every open note | "Version 14, session 7203 ... (chain 302) ... `queue/done/302-day-16-november-oldlaptop-...md`" (`siting.md` 3) | 593 of 594 cite session numbers, 552 chain numbers, 250 the data machine, the owner or Samuel; `grid_network` is 19,401 words with 172 paths: a reviewer reads a work log | Shut the list to reviewers, or a short public summary per tool | window 2 |
+| M9 | `/data` | "Every method note (593), one for each table and tool" | `window2.md` says this list "goes"; it is still drawn (`page.tsx` 100 to 110) and exposes M1, M6 | Remove it for a reviewer as planned | window 2 |
+| M10 | `/seller/erw_2026_generator_hourly.csv`, `.do`, `.py` (`site/public/seller/`) | (files) | Any path with a file extension is exempt from the gate, so the seller tool's downloads are open to anyone, not only reviewers; the note draws them as live links | Gate `site/public/seller/` (and every closed tool's public files) | window 1 |
+| M11 | `/data`, rows | 36 rows "Redivis" | Link only to a Redivis dataset the page calls closed; its status line is 69 days old | Drop the link until released | window 2 |
+| M12 | `/data`, methods index | 22 of 27 tool groups | Tools a reviewer cannot open | Show only open tools' groups | window 2 |
