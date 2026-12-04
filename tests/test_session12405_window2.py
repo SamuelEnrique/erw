@@ -156,6 +156,9 @@ class AskPage(unittest.TestCase):
     def test_about_names_only_tools_a_reviewer_may_open(self):
         about = src("site", "lib", "about.ts")
         self.assertIn(".filter((p) => !SITE_PAGES.has(p.href) && reviewerMay(p.href) && !NEVER.test(p.label))", about)
+        # a table held whole (news_index) is neither counted nor named; one held for some grids only still is
+        self.assertIn("cat.filter((r) => !licenseNeeded(r.table_name) || licenseByGrid(r.table_name) || licenseByRow(r.table_name));", about)
+        self.assertIn("const names = new Set(open(cat).map((r) => r.table_name).filter((n) => !NEVER.test(n)));", about)
         page = src("site", "app", "about", "page.tsx")
         for words in ("Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.", 'id="glossary"', 'id="digest"', "/data/methods/periodicals"):
             self.assertIn(words, page)
