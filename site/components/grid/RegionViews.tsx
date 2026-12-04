@@ -20,7 +20,7 @@ import { Chips } from "@/components/mix/views";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { BaLink } from "@/components/grid/BaLink";
 import { RegionHours } from "@/components/grid/RegionHours";
-import { ReviewerSwitch } from "@/components/grid/ReviewerSafe";   // chain 800, hostile read G1 (the sweep)
+import { InternalOnly } from "@/components/grid/InternalOnly";   // chain 800, hostile read G1 (the sweep); session 12213: a server wrapper
 import { CategoryChart } from "@/components/svgchart";
 import { ToolPicker } from "@/components/tool/Choose";
 import { SourceLine } from "@/components/tool/ToolPage";
@@ -120,7 +120,7 @@ export function RegionMixView({ region, mixFile, period, cal }: { region: IndexR
   const never = notPrinted(mixFile);   // session 8610: the sources the file names as never printed by any authority of the region
   const battery = storageNote(region);
   // chain 800, hostile read G1 (the sweep), Samuel's word of 4 December 2026: the hover names batteries, so a reviewer is drawn the row's name alone
-  const named = (key: string) => (key === "storage" && battery ? <ReviewerSwitch reviewer={label(key)}><span title={battery} className="cursor-help border-b border-dotted border-muted" data-storage-note="1">{label(key)}</span></ReviewerSwitch> : label(key));
+  const named = (key: string) => (key === "storage" && battery ? <InternalOnly otherwise={label(key)}><span title={battery} className="cursor-help border-b border-dotted border-muted" data-storage-note="1">{label(key)}</span></InternalOnly> : label(key));
   return (
     <div data-region-view="mix" data-region-mix={code} data-region-period={asked ?? ""}>
       {/* the latest hour held: what the Now blocks are for a grid */}

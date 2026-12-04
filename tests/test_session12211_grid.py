@@ -127,10 +127,11 @@ class G10NeighboursAbroad(unittest.TestCase):
 class G11InternalNotesHidden(unittest.TestCase):
     def test_decisions_blocks_are_not_drawn_for_a_reviewer(self):
         p = src("site", "app", "grid", "page.tsx")
-        self.assertIn('import { NotForReviewer, ReviewerSwitch } from "@/components/grid/ReviewerSafe";', p)
-        self.assertIn("<NotForReviewer><Decisions /></NotForReviewer>", p)
+        # session 12213: decided on the server (components/grid/InternalOnly.tsx), so the blocks are not in a reviewer's payload either
+        self.assertIn('import { InternalOnly } from "@/components/grid/InternalOnly";', p)
+        self.assertIn("<InternalOnly><Decisions /></InternalOnly>", p)
         r = src("site", "app", "grid", "RegionTool.tsx")
-        self.assertIn("<NotForReviewer><RegionDecisions region={region} /></NotForReviewer>", r)
+        self.assertIn("<InternalOnly><RegionDecisions region={region} /></InternalOnly>", r)
         m = grid("MapPrice.tsx")
         self.assertIn('import { NotForReviewer } from "./ReviewerSafe";', m)
         self.assertLess(m.index("<NotForReviewer>"), m.index('data-decisions="map-price"'))
@@ -149,10 +150,10 @@ class G13NoDeadPointers(unittest.TestCase):
     def test_links_to_closed_pages_are_not_drawn_for_a_reviewer(self):
         self.assertNotIn("the curtailment tracker on this site", src("docs", "grids", "spp.md"))
         y = grid("YourGrid.tsx")
-        self.assertIn('<NotForReviewer><Link href="/datacenters" className="underline">All datacenters</Link>.</NotForReviewer>', y)
-        self.assertIn("<NotForReviewer> <Link href=\"/digest\">The Energy Digest</Link> has every day&apos;s news.</NotForReviewer>", y)
-        self.assertIn('<NotForReviewer><Related href="/grid" /></NotForReviewer>', src("site", "app", "grid", "page.tsx"))
-        self.assertIn('<NotForReviewer><Related href="/grid" /></NotForReviewer>', src("site", "app", "grid", "RegionTool.tsx"))
+        self.assertIn('<InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>', y)
+        self.assertIn("<InternalOnly> <Link href=\"/digest\">The Energy Digest</Link> has every day&apos;s news.</InternalOnly>", y)
+        self.assertIn('<InternalOnly><Related href="/grid" /></InternalOnly>', src("site", "app", "grid", "page.tsx"))
+        self.assertIn('<InternalOnly><Related href="/grid" /></InternalOnly>', src("site", "app", "grid", "RegionTool.tsx"))
         # the three pages are closed to a reviewer, which is why the pointers go
         rv = src("site", "lib", "reviewer.ts")
         for closed in ('"/datacenters"', '"/digest"', '"/curtailment"'):
