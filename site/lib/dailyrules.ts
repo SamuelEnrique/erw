@@ -33,6 +33,13 @@ export function dayWords(d: string): string {
   return new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
 
+/** When the warehouse took the finding's table from its publisher, beside the day the ERW read it (session 12603, window
+ *  3's hostile read R9: "Read 4 December 2026" alone gave the ERW's own read, not the publisher's data). A finding on two
+ *  tables holds the earlier of their days. "taken from the publisher on 24 October 2026" */
+export function takenWords(f: Pick<Finding, "retrieved" | "table">): string {
+  return `taken from the publisher on ${dayWords(f.retrieved)}${f.table.length > 1 ? " (the earliest of its tables)" : ""}`;
+}
+
 const cell = (v: string | number | null) => {
   const s = v === null ? "" : String(v);
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
