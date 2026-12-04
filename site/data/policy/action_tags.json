@@ -1,7 +1,7 @@
 {
- "built_at_utc": "2026-12-03T16:31:16Z",
+ "built_at_utc": "2026-12-04T16:06:16Z",
  "rule_version": "3",
- "actions_read": 2165,
+ "actions_read": 2175,
  "actions_tagged": 26,
  "fields_read": [
   "title",
