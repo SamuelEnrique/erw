@@ -147,10 +147,10 @@ def f_datacenter_construction():
     first, last = pts[0], pts[-1]
     return {
         "id": fid, "topic": "datacenters", "years": len(years), "series": [p["value"] for p in pts],
-        "title": f"U.S. private data center construction, {first['label']}-{last['label']}",
-        "chart": {"type": "columns", "fmt": {"decimals": 1, "prefix": "$", "suffix": "B"}, "points": pts},
+        "title": f"U.S. private datacenter construction, USD billion, {first['label']}-{last['label']}",
+        "chart": {"type": "columns", "fmt": {"decimals": 1}, "points": pts},
         "source": f"Source: U.S. Census Bureau, Value of Construction Put in Place (C30), private construction, data center. ERW table {table}. Yearly sums of the monthly values, in nominal dollars, not seasonally adjusted; the latest months are preliminary.",
-        "sentence": f"Private data center construction put in place in the United States was ${last['value']:.1f} billion in {last['label']}, against ${first['value']:.1f} billion in {first['label']}.",
+        "sentence": f"Private datacenter construction put in place in the United States was USD {last['value']:.1f} billion in {last['label']}, against USD {first['value']:.1f} billion in {first['label']}.",
         "table": [table], "publisher": "U.S. Census Bureau", **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "value_put_in_place_usd_billion"], [[p["label"], p["value"]] for p in pts]),
     }
@@ -196,7 +196,7 @@ def f_virginia_commercial():
         "id": fid, "topic": "demand", "years": len(years), "series": [p["value"] for p in pts],
         "title": f"Commercial electricity sales in Virginia, {years[0]}-{years[-1]}",
         "chart": {"type": "stairs", "fmt": {"decimals": 1, "suffix": " TWh"}, "points": pts, "base": str(years[0])},
-        "source": f"Source: {EIA}, State Energy Data System, electricity sales to the commercial sector (series ESCCB), Virginia. ERW table {table}. Trillion Btu converted at 3,412 Btu a kWh. The commercial sector includes data centers.",
+        "source": f"Source: {EIA}, State Energy Data System, electricity sales to the commercial sector (series ESCCB), Virginia. ERW table {table}. Trillion Btu converted at 3,412 Btu a kWh. The commercial sector includes datacenters.",
         "sentence": f"Electricity sold to commercial customers in Virginia was {pts[-1]['value']:.1f} TWh in {years[-1]}, against {pts[0]['value']:.1f} TWh in {years[0]}.",
         "table": [table], "publisher": EIA, **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "commercial_electricity_sales_twh"], [[p["label"], p["value"]] for p in pts]),
@@ -472,10 +472,10 @@ def f_gasoline_crack():
     gap0, gap1 = up[0] - lo[0], up[-1] - lo[-1]
     return {
         "id": fid, "topic": "oil products", "years": len(years), "series": [r(u - l, 2) for u, l in zip(up, lo)],
-        "title": f"Gulf Coast gasoline and WTI crude oil prices, {years[0]}-{years[-1]}",
-        "chart": {"type": "ribbon", "fmt": {"decimals": 2, "prefix": "$"}, "x": x, "upper": {"name": "Gasoline", "values": up}, "lower": {"name": "WTI crude", "values": lo}, "gap": "Gap"},
+        "title": f"Gulf Coast gasoline and WTI crude, USD a barrel, {years[0]}-{years[-1]}",
+        "chart": {"type": "ribbon", "fmt": {"decimals": 2}, "x": x, "upper": {"name": "Gasoline", "values": up}, "lower": {"name": "WTI crude", "values": lo}, "gap": "Gap"},
         "source": f"Source: {EIA}, spot prices of U.S. Gulf Coast regular gasoline (dollars a gallon times 42) and WTI crude at Cushing. ERW tables {t1} and {t2}. Yearly means in nominal dollars a barrel; the shaded gap is gasoline less crude.",
-        "sentence": f"Gulf Coast gasoline averaged ${gap1:.2f} a barrel above WTI crude in {years[-1]}, against ${gap0:.2f} in {years[0]}, in nominal dollars.",
+        "sentence": f"Gulf Coast gasoline averaged USD {gap1:.2f} a barrel above WTI crude in {years[-1]}, against USD {gap0:.2f} in {years[0]}, in nominal dollars.",
         "table": [t1, t2], "publisher": EIA, "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "gulf_coast_gasoline_usd_per_barrel", "wti_usd_per_barrel", "gap_usd_per_barrel"], [[x[i], up[i], lo[i], r(up[i] - lo[i], 2)] for i in range(len(x))]),
     }
@@ -553,7 +553,7 @@ def f_commercial_by_state():
         "id": fid, "topic": "demand", "years": None, "series": None,
         "title": f"Commercial electricity sales by state, {year}",
         "chart": {"type": "blocks", "fmt": {"decimals": 0, "suffix": " TWh"}, "rows": rows, "mark": "Virginia"},
-        "source": f"Source: {EIA}, Electric Power Monthly (Form EIA-861M), retail sales of electricity to the commercial sector by state. ERW table {table}. The twelve months of {year} summed; each block's area is in proportion to its TWh. The commercial sector includes data centers.",
+        "source": f"Source: {EIA}, Electric Power Monthly (Form EIA-861M), retail sales of electricity to the commercial sector by state. ERW table {table}. The twelve months of {year} summed; each block's area is in proportion to its TWh. The commercial sector includes datacenters.",
         "sentence": f"Commercial customers in Virginia bought {va['value']:.0f} TWh of electricity in {year}, number {rank} among the states, of {us:,.0f} TWh sold to commercial customers in the United States.",
         "table": [table], "publisher": EIA, **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["state", f"commercial_sales_twh_{year}"], [[q["label"], q["value"]] for q in rows] + [["United States", r(us, 2)]]),
