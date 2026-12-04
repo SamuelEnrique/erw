@@ -34,7 +34,7 @@ class TheWrapper(unittest.TestCase):
         s = grid("ReviewerSafe.tsx")
         self.assertTrue(s.startswith('"use client";'))
         self.assertIn('import { useReviewer } from "@/components/Reviewer";', s)
-        self.assertIn("return reviewer && !internal;", s)
+        self.assertIn("return useReviewer() && !internal;", s)
         self.assertIn("export function ReviewerSwitch(", s)
         self.assertIn("export function NotForReviewer(", s)
 
