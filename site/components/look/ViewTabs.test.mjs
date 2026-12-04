@@ -21,6 +21,9 @@ test("plain text tabs: the current in ink with a cardinal underline, the others 
   assert.match(attr(a[0], "class"), /border-accent text-ink/);
   assert.equal(attr(a[1], "aria-current"), undefined);
   assert.match(attr(a[1], "class"), /border-transparent text-muted/);
+  // globals.css colors every link cardinal outside the cascade layers: only an important class wins (window 3's pictures)
+  assert.match(attr(a[0], "class"), /(^|\s)text-ink!(\s|$)/);
+  assert.match(attr(a[1], "class"), /(^|\s)text-muted!(\s|$)/);
   assert.equal((html.match(/border-accent/g) ?? []).length, 1);
 });
 
@@ -47,7 +50,7 @@ test("tabs without an address are buttons that say which is pressed", () => {
   // the brand's rule for an unpressed button (a grey edge, ink, a fog hover) outranks a class: the tab not shown wins with !
   assert.match(attr(b[0], "class"), /(^|\s)border-transparent!(\s|$)/);
   assert.match(attr(b[0], "class"), /(^|\s)text-muted!(\s|$)/);
-  assert.ok(!/!/.test(attr(b[1], "class")), "the tab shown needs no mark: the rule passes it by");
+  assert.ok(!/border-transparent!/.test(attr(b[1], "class")), "the tab shown keeps its cardinal rule");
 });
 
 test("a held grid is not drawn for a reviewer; a visitor's first HTML draws every tab", () => {

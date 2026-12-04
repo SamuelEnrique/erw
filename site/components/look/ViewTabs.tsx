@@ -33,8 +33,11 @@ export function visibleTabs(tabs: ViewTab[], hides: string[] | undefined, review
 }
 
 const BASE = "inline-flex min-h-[44px] items-center border-b-2 px-0 text-sm no-underline";
-const ON = "border-accent text-ink font-medium";
-const OFF = "border-transparent text-muted hover:text-ink";
+// session 12821, from window 3's pictures: every tab drew cardinal. `a { color: var(--color-accent) }` in
+// app/globals.css stands outside the cascade layers, so it wins over every color class a link carries (its own comment
+// says so); the tabs' colors carry Tailwind's important mark, the one thing that wins over it.
+const ON = "border-accent text-ink! font-medium";
+const OFF = "border-transparent text-muted! hover:text-ink!";
 // session 12821: the brand's rule for a button that is not pressed (`.brand-a button[type="button"]:not([aria-pressed="true"])`,
 // app/tokens.css) sets an ink color, a grey edge and a fog hover, and outranks a class: a tab drawn as a button would
 // carry a grey underline. Its own look wins with Tailwind's important mark.

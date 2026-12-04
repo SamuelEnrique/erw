@@ -81,7 +81,9 @@ file checks these as well as the part's own rules below.
      "not held" in a figure column was mono (`.brand-a tbody td.text-right span`), now `font-sans!`; and ViewTabs
      drawn as buttons (tabs without an address) would take the unpressed button's grey edge, ink and fog hover
      (`.brand-a button[type="button"]:not([aria-pressed="true"])`), now held off with `!`. No patch here uses button
-     tabs. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
+     tabs. And in both of window 3's pictures every ViewTabs tab was cardinal: `a { color: var(--color-accent) }` in
+     `app/globals.css` stands outside the cascade layers and beats every color class on a link; the tabs' ink and grey
+     now carry `!`. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
      line between touching bars, the serif's weight, the 68-character measure.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
