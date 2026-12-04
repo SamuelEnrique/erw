@@ -11,8 +11,8 @@ l12_nspin_usd,"last twelve months, Non-Spin, USD for 100 MW",bs|l12:nspin,458845
 l12_share_ancillary,"share from ancillary services, percent",bs|l12_share:ancillary,33,0.5
 debt_service,"annual debt payments, USD",scenario A's debt payment,2261119,0.5
 cover,"debt coverage, last twelve months, times",bs|cover,2.58,0.005
-npv_kw,"scenario A, NPV at the hurdle rate, USD per kW",scenario A's NPV,-704.23,0.005
-irr,"scenario A, IRR, percent a year",scenario A's IRR,-9.3,0.05
+npv_kw,"scenario A, NPV at the hurdle rate, USD per kW",scenario A's NPV,-583.94,0.005
+irr,"scenario A, IRR, percent a year",scenario A's IRR,none,0.05
 toll,"scenario A, breakeven toll, USD per kW-month",scenario A's breakeven toll,4.19,0.005
 tail_years,"scenario A, merchant tail, years",scenario A's merchant tail,0,0
 p10_36_usd,"a bad month, USD for 100 MW",bs|p10_36,475477,0.5

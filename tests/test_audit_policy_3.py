@@ -28,17 +28,19 @@ class TheChangesSayTheirWindow(unittest.TestCase):
         self.assertIn("changes: countByState(ll.changes.map((c) => c.state))", page)
         f = json.loads(src("site", "data", "siting", "large_load_rules.json"))
         dates = sorted(c["date"] for c in f["changes"])
-        self.assertLessEqual(dates[-1], "2026-11-13")
+        # session 11416: the window is the file's own (changes_window), the research pass's 90 days and those read since
+        self.assertLessEqual(dates[-1], f.get("changes_window", {}).get("read_to", "2026-11-13"))
         since = (dt.date(2026, 11, 26) - dt.timedelta(days=90)).isoformat()
         self.assertGreater(sum(1 for d in dates if d < since), 0)
 
     def test_the_line_says_the_window(self):
         laws = src("site", "app", "policy", "StateLaws.tsx")
-        self.assertIn('changes"} in the 90 days to 13 November 2026)', laws)
+        # session 11416: the words come from the file (app/policy/page.tsx passes changesInWords), the old words the fallback
+        self.assertIn('changes"} ${file.window ?? "in the 90 days to 13 November 2026"})', laws)
         self.assertNotIn("in the last 90 days", laws)
-        self.assertIn("the count of changes in the 90 days to 13 November 2026 (every change of `utility_large_load_rule_changes`",
+        self.assertIn("the count of changes in the 90 days to 13 November 2026 and those read since, to 26 November 2026 (every change of `utility_large_load_rule_changes`",
                       src("docs", "methods", "policy_monitor.md"))
-        self.assertTrue(re.search(r"changes\? in the 90 days to 13 November 2026", src("site", "scripts", "test-large-load-render.mjs")))
+        self.assertTrue(re.search(r"changes\? in the 90 days to 13 November 2026 and those read since", src("site", "scripts", "test-large-load-render.mjs")))
 
 
 if __name__ == "__main__":

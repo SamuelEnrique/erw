@@ -41,6 +41,9 @@ export type TableFile = { built: string; example?: boolean; method?: string; sou
 /** A place's file. A section's own shape is the contract's; the section's drawer reads each by name. */
 export type PlaceFile = {
   built: string; example?: boolean; method?: string; id: string; kind: Kind; code: string; name: string; tz: string; members: string[];
+  /** chain 795: a region's members whose demand is summed, and those left out of the sum (under 90 percent of the two
+   *  years' hours); absent in a file built before them, and for a place of one authority */
+  members_counted?: string[]; members_left_out?: string[];
   sources: Record<string, Source>; sections: Record<string, Record<string, unknown> & { status?: string }>;
 };
 
@@ -203,6 +206,14 @@ export function yearPoints(y: Years | null | undefined): { held: { y: string; v:
 export function trendPoints(t: Trend | null | undefined): { t: string; v: number }[] {
   if (!t || !Array.isArray(t.months) || !Array.isArray(t.v)) return [];
   return t.months.map((m, i) => ({ t: `${m}-01`, v: t.v[i] })).filter((p): p is { t: string; v: number } => typeof p.v === "number" && Number.isFinite(p.v));
+}
+/** Chain 795, 29 November 2026 (the All grids audit of 28 November, finding 4): the
+ *  month a year before a trend's last held month, when the file holds a figure for it; null otherwise. */
+export function yearBefore(pts: { t: string; v: number }[]): { t: string; v: number } | null {
+  if (pts.length < 2) return null;
+  const last = pts[pts.length - 1].t;
+  const want = `${Number(last.slice(0, 4)) - 1}${last.slice(4, 7)}`;
+  return pts.find((p) => p.t.slice(0, 7) === want) ?? null;
 }
 
 /** The reasons the contract lets a count be held by, each the first words of `held`. */

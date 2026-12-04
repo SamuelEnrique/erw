@@ -30,7 +30,9 @@ current year's files alone.
 
 Not written: a table whose license does not allow republishing, and a publisher whose terms are under review
 (warehouse/metadata/paused_sources.csv): MISO's regions are listed in index.json by name with the words the page
-shows, and no number. PJM: no hub or zone price is held.
+shows, and no number. PJM: no hub or zone price is held. A grid held for a license (license_status.held_grids: NYISO and
+ISO-NE from 21 October 2026) is listed the same way, with the words "license needed": no price, no demand and no file of
+it is written, and a file of it left from before is taken away (the owner's yes of 30 November 2026, item 2).
 """
 
 import argparse
@@ -241,6 +243,30 @@ def counted_once(review):
     return out
 
 
+def held_isos():
+    """The ids of GRIDS held for a license today (warehouse/metadata/license_status.py; the owner's yes of 30 November 2026, item 2): no hourly
+    price, no demand and no file of theirs is written. The warehouse keeps the tables."""
+    sys.path.insert(0, os.path.join(ROOT, "warehouse", "metadata"))
+    import license_status as lstat
+    held = set(lstat.held_grids())
+    return {iso for iso, g in GRIDS.items() if g["name"] in held}
+
+
+def held_entry(iso, nodes, old):
+    """A held grid's line of index.json: its name, the words the page shows, its main region and its regions by name (the
+    ones read now and the ones the kept index lists), and no number."""
+    kept = [r["id"] for r in old.get("grids", {}).get(iso, {}).get("regions", [])] + old.get("blank", {}).get(iso, {}).get("regions", [])
+    return dict(name=GRIDS[iso]["name"], words="license needed", main=GRIDS[iso]["main"], std_hours_behind_utc=GRIDS[iso]["std"], regions=sorted(set(nodes) | set(kept)))
+
+
+def drop_files(out_dir, iso):
+    """Take away a held grid's yearly files; the names removed."""
+    gone = [n for n in sorted(os.listdir(out_dir)) if re.fullmatch(re.escape(iso) + r"_\d{4}\.json", n)]
+    for n in gone:
+        os.remove(os.path.join(out_dir, n))
+    return gone
+
+
 def year_hours(y):
     return 8784 if pd.Timestamp(year=y, month=12, day=31).dayofyear == 366 else 8760
 
@@ -428,11 +454,16 @@ def main(argv=None):
     x = pc.read_prices(a.in_dir or ip.OUT_DIR, FIRST, log, tables=[t for t in TABLES if t not in internal])   # an internal table is not read at all
     x = x[~x["table"].isin(internal)]
     x["iso"] = x["entity"].str.split(":", n=1).str[0]
+    held = held_isos() - set(paused)
+    nodes_held = {iso: sorted(x.loc[x["iso"] == iso, "entity"].str.split(":", n=1).str[1].unique()) for iso in held}
+    x = x[~x["iso"].isin(held)]
+    log(f"  grids held for a license, in no file: {sorted(held)}")
     tables_read = sorted(x["table"].unique())
-    old_tables = []
+    old_tables, old_whole = [], {}
     if os.path.exists(os.path.join(out_dir, "index.json")):
         with open(os.path.join(out_dir, "index.json"), encoding="utf-8") as f:
-            old_tables = json.load(f).get("tables", [])
+            old_whole = json.load(f)
+        old_tables = [t for t in old_whole.get("tables", []) if t.split("_", 1)[0] not in held]
 
     index = {"built": built, "method": "docs/methods/datacenter_cost.md", "first": FIRST, "tight": TIGHT, "tables": sorted(set(tables_read) | set(old_tables)),
              "grids": {}, "blank": {}}
@@ -443,6 +474,10 @@ def main(argv=None):
     for iso, g in GRIDS.items():
         if iso in paused:
             index["blank"][iso] = dict(name=g["name"], words="paused while terms are reviewed", regions=[])
+            continue
+        if iso in held:
+            index["blank"][iso] = held_entry(iso, nodes_held[iso], old_whole)
+            log(f"  {iso}: held for a license; files taken away: {drop_files(out_dir, iso)}")
             continue
         sub = x[x["iso"] == iso]
         kept, old_index = read_kept(out_dir, iso)

@@ -42,7 +42,27 @@ export type RulesFile = {
   eia: Record<string, { rules: string[]; none?: string; note?: string }>;
   statewide: Record<string, { state: string; grid: string | null }>;
   counts: { rules: Record<string, number>; laws: Record<string, number>; changes: number; held: { rules: number; changes: number; laws: number } };
+  /** Session 11416 (the changed-since audit's policy finding 21): the changes' window as the table's header states it
+   * (large_load_rules_page.py, window_of): the research pass's 90 days, and the day later changes were read to. */
+  changes_window?: { start: string; end: string; read_to?: string };
 };
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const dayWords = (d: string, year = true) => { const [y, m, dd] = d.split("-").map(Number); return `${dd} ${MONTHS[m - 1]}${year ? ` ${y}` : ""}`; };
+/** "15 August to 13 November 2026" (and ", and those read since, to 26 November 2026"), from the file; without a window
+ * in the file, the words the pages printed before session 11416. */
+export function changesWindowWords(file: Pick<RulesFile, "changes_window">): string {
+  const w = file.changes_window;
+  if (!w) return "15 August to 13 November 2026";
+  const span = `${dayWords(w.start, w.start.slice(0, 4) !== w.end.slice(0, 4))} to ${dayWords(w.end)}`;
+  return w.read_to && w.read_to > w.end ? `${span}, and those read since, to ${dayWords(w.read_to)}` : span;
+}
+/** "in the 90 days to 13 November 2026" (and " and those read since, to 26 November 2026"), from the file. */
+export function changesInWords(file: Pick<RulesFile, "changes_window">): string {
+  const w = file.changes_window;
+  if (!w) return "in the 90 days to 13 November 2026";
+  return `in the 90 days to ${dayWords(w.end)}${w.read_to && w.read_to > w.end ? ` and those read since, to ${dayWords(w.read_to)}` : ""}`;
+}
 
 export const RULES_TABLE = "utility_large_load_rules", CHANGES_TABLE = "utility_large_load_rule_changes", LAWS_TABLE = "state_large_load_laws";
 export const LICENSE_NEEDED = "license needed";
@@ -336,8 +356,8 @@ export const CHANGES_CSV_NAME = "erw-large-load-rule-changes.csv";
 /** Session 7600 (the browser read, row 9): `held` are the changes held for a license that the table draws under the
  * rows (their utility named, every other cell blank): the file carries them the same way, as the rules' and the laws'
  * files carry their held rows, so the file has the rows the reader sees. */
-export function changesCsv(rows: Change[], file: Pick<RulesFile, "built" | "retrieved">, address: string, held: HeldChange[] = []): string {
-  return [`# Energy Research Warehouse (ERW): changes to US utilities' large-load rules, 15 August to 13 November 2026, the rows shown on ${address}. Table ${CHANGES_TABLE} (retrieved ${file.retrieved?.[CHANGES_TABLE] ?? ""}); the page file was built ${file.built}.${held.length ? ` A row marked "${LICENSE_NEEDED}" is held: its publisher's terms ask permission.` : ""} Method: docs/methods/large_load_research.md.`,
+export function changesCsv(rows: Change[], file: Pick<RulesFile, "built" | "retrieved" | "changes_window">, address: string, held: HeldChange[] = []): string {
+  return [`# Energy Research Warehouse (ERW): changes to US utilities' large-load rules, ${changesWindowWords(file)}, the rows shown on ${address}. Table ${CHANGES_TABLE} (retrieved ${file.retrieved?.[CHANGES_TABLE] ?? ""}); the page file was built ${file.built}.${held.length ? ` A row marked "${LICENSE_NEEDED}" is held: its publisher's terms ask permission.` : ""} Method: docs/methods/large_load_research.md.`,
     CHANGE_CSV_COLS.join(","),
     ...rows.map((c) => [c.id, c.date, c.date_printed, c.date_kind, groupWords(c.group), c.utility, c.state, c.rule, c.affects, c.docket, c.kind, c.what, c.cite, c.url, c.title, c.read].map(csvCell).join(",")),
     ...held.map((h) => [h.id, "", "", "", "", h.utility, "", LICENSE_NEEDED, "", "", LICENSE_NEEDED, LICENSE_NEEDED, "", "", "", ""].map(csvCell).join(","))].join("\n") + "\n";

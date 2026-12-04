@@ -45,21 +45,21 @@ def node_eval(expr):
 
 
 class TheLibrary(unittest.TestCase):
-    def test_eighteen_keys_six_new_with_their_letters_and_idle_defaults(self):
+    def test_nineteen_keys_six_new_with_their_letters_and_idle_defaults(self):
         lib = src("site", "lib", "battery", "finance.ts")
-        self.assertIn('export const KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "rte", "cycles", "deg", "life", "hurdle", "itc", "method", "fade", "aug", "augcost", "stress", "cshare", "cprice"];', lib)
+        self.assertIn('export const KEYS: Key[] = ["capex", "share", "rate", "term", "fom", "rte", "cycles", "deg", "life", "hurdle", "tax", "itc", "method", "fade", "aug", "augcost", "stress", "cshare", "cprice"];', lib)
         self.assertIn("export const OPTIONS: Partial<Record<Key, number[]>> = { method: [0, 1], aug: [0, 3, 5, 7, 10] };", lib)
         for k, letter in (("itc", "i"), ("method", "o"), ("fade", "g"), ("aug", "m"), ("augcost", "k"), ("stress", "x")):
             self.assertIn(f'  {k}: {{ key: "{k}", letter: "{letter}"', lib, k)
         v = node_eval("await (async () => { const d = F.defaultsOf({ capex: 1110, fom: 22 }); const ctx = { peak: 3105.51, hours: 4 }; return { d, same: JSON.stringify(F.flows(d, 81.4, ctx)) === JSON.stringify(F.flows(d, 81.4)), keys: F.sensitivityKeys(d).length, withFade: F.sensitivityKeys({ ...d, method: 1 }).length }; })()")
         self.assertEqual({k: v["d"][k] for k in NEW}, {"itc": 0, "method": 0, "fade": 2.6, "aug": 0, "augcost": 241, "stress": 0})
         self.assertTrue(v["same"])
-        self.assertEqual((v["keys"], v["withFade"]), (10, 13))
+        self.assertEqual((v["keys"], v["withFade"]), (11, 14))   # chain 795: the tax rate's row
 
     def test_the_credit_the_fade_and_the_repeats_by_hand(self):
         v = node_eval("""await (async () => {
           const d = F.defaultsOf({ capex: 1000, fom: 10 });
-          const z = { ...d, share: 60, rate: 0, term: 10, life: 10, hurdle: 0, deg: 0 };
+          const z = { ...d, share: 60, rate: 0, term: 10, life: 10, hurdle: 0, deg: 0, tax: 0 };   // chain 795: by hand, before tax
           const ctx = { peak: 500, hours: 4 };
           const f0 = F.flows({ ...z, itc: 30 }, 100, ctx)[0];
           const fade = { ...z, method: 1, fade: 10, aug: 0 };

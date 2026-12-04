@@ -161,7 +161,10 @@ class TheRecords(unittest.TestCase):
         self.assertEqual(sorted(r["entity"].unique()), sorted(f"iso:{g}" for g in mp.GRIDS))
         self.assertFalse(r.duplicated(["entity", "variable", "x_period"]).any())
         ny = r[(r["entity"] == "iso:nyiso") & (r["x_period"] == "all")]
-        self.assertNotIn("solar_share_max_pct", set(ny["variable"]))          # EIA reports no solar for New York: no record of zero
+        # EIA reported New York's solar as zero until 23 November 2026, 12:00 UTC (session 12006): no record of zero, and
+        # once there is one it is of a later hour
+        sun = ny[ny["variable"] == "solar_share_max_pct"]
+        self.assertTrue((sun["ts_utc"] >= "2026-11-23T12:00:00Z").all(), sun.to_dict("records"))
         ca = r[(r["entity"] == "iso:caiso") & (r["x_period"] == "all")].set_index("variable")
         for v in ca.index:                                                     # California's side follows the join
             self.assertEqual(ca.loc[v, "x_side"], "caiso" if ca.loc[v, "ts_utc"] >= mp.cj.JOIN else "eia930", v)

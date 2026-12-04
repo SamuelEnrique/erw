@@ -19,7 +19,8 @@ let count = 0;
 const test = async (name, fn) => { await fn(); count += 1; console.log(`ok   ${name}`); };
 const never = async () => { throw new Error("the model was asked"); };
 const REFUSED = ["geothermal", "oil & gas", "oil & gas demand", "energy", "AI data centers"];
-const CHIPS = ["Geothermal mapping and sensing", "Methane leak detection for oil and gas operators", "Long-duration storage for data centers"];
+// chain 805: the third chip is no longer a battery niche (Samuel's ruling of 4 December 2026)
+const CHIPS = ["Geothermal mapping and sensing", "Methane leak detection for oil and gas operators", "Interconnection study automation software"];
 const PLACEHOLDER = "For example: AI software that maps hidden geothermal resources";
 
 await test("the form's words are the owner's, word for word", () => {

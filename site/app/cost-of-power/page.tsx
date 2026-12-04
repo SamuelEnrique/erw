@@ -6,7 +6,7 @@ import { ParamChoice } from "@/components/tool/ParamChoice";
 import { PriceYearsNav } from "@/components/tool/PriceYearsNav";
 import { highLow, windowWords } from "@/lib/priceyears";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { ChartFrame, InputPanel, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
+import { ChartFrame, InputPanel, SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { ASSUMED, LIMITS, hrefOf, loadWords, monthName, two, usdShort, whole, type Inputs } from "@/lib/datacenter";
 import { KINDS, KIND_LABELS, conditionOf, deliveryStat, kindOf, slugOf, type UtilityDelivery } from "@/lib/datacenter/delivery";
 import { KEYS as SCENARIO_KEYS, SPECS, held as heldWays } from "@/lib/datacenter/finance";
@@ -111,7 +111,9 @@ export default async function CostOfPower({ searchParams }: { searchParams: Prom
       <ToolHeader
         title="What a datacenter pays"
         crumb={<CostTabs active="buy" />}
-        lead={<>What a buyer of power pays at a site, whether the power is there when it is needed, how clean it is and how soon it can be had, each computed for a load you describe; then two sites or two contracts side by side, and what moves the figure most. <Link href={METHOD}>Method note</Link>. <Link href={ALGORITHM}>Every number, step by step</Link>.</>}
+        /* session 12204 (chain 800, part D 2; Samuel's words of 4 December 2026, "it has SO MUCH TEXT"): the lead is a hover
+           tip on one plain line; the summary sentence with its figures opens the results */
+        lead={<><span data-lead="1">What a large load pays for power, grid by grid<Tip label="this page" id="dc-lead">What a buyer of power pays at a site, whether the power is there when it is needed, how clean it is and how soon it can be had, each computed for a load you describe; then two sites or two contracts side by side, and what moves the figure most.</Tip></span> <Link href={METHOD}>Method note</Link>. <Link href={ALGORITHM}>Every number, step by step</Link>.</>}
       />
       <ViewNav x={x} />
       {/* session 700: the All grids tab, every grid, hub, zone and ERCOT node in one table (AllGridsView.tsx, lib/siting.ts) */}
@@ -289,9 +291,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                   <div className="mt-2 max-w-3xl text-xs text-muted" data-node-band="1">
                     {/* session 354: the band of a node's day-ahead basis to the hub, ERCOT, each month with its keys */}
                     <p>
-                      At a node: a load settles at its load zone ({x.region}); a site behind a generator&apos;s meter is paid and charged at that generator&apos;s node. Over the same twelve months, ERCOT&apos;s resource nodes&apos;
+                      At a node<Tip label="at a node" id="dc-node">A load settles at its load zone ({x.region}); a site behind a generator&apos;s meter is paid and charged at that generator&apos;s node. Over the same twelve months, ERCOT&apos;s resource nodes&apos;
                       day-ahead basis to the hub average averaged USD {two(M.nodeBand.p10)} per MWh at the 10th percentile, {two(M.nodeBand.p50)} at the median and {two(M.nodeBand.p90)} at the 90th (node_basis_summary).
-                      Not added to any figure.
+                      Not added to any figure.</Tip>
                     </p>
                     <details className="mt-1">
                       <summary className="cursor-pointer py-1">Each month, USD per MWh: 10th percentile, median, 90th</summary>
@@ -304,15 +306,15 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 {x.grid === "ercot" && deliveryParts.length ? <DeliveryTable parts={deliveryParts} mw={x.mw} size={size} href={`${TABLES_CSV}${suffix}`} /> : null}
                 {/* session 213: one sentence of what the model cannot see; the rest is in the methods note */}
                 <p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">
-                  Market energy at {x.region}&apos;s {market} price, for {size}: no delivery, transmission, capacity or ancillary charge is added to it (Texas&apos;s delivery charges stand in their own table above, never added), the load buys every hour at the hour&apos;s price with no hedge, its own demand is taken not to move that price (at hundreds of megawatts and more it would: every dollar here is the figure for 1 MW times the size), and a flexible load follows a rule decided before each hour, not the year&apos;s prices.
-                  {" "}<Link href={`${ALGORITHM}#cannot-see`}>What else the model cannot see</Link>.
+                  What the figure leaves out<Tip label="what the figure leaves out" id="dc-income">Market energy at {x.region}&apos;s {market} price, for {size}: no delivery, transmission, capacity or ancillary charge is added to it (Texas&apos;s delivery charges stand in their own table above, never added), the load buys every hour at the hour&apos;s price with no hedge, its own demand is taken not to move that price (at hundreds of megawatts and more it would: every dollar here is the figure for 1 MW times the size), and a flexible load follows a rule decided before each hour, not the year&apos;s prices.
+                  {" "}<Link href={`${ALGORITHM}#cannot-see`}>What else the model cannot see</Link>.</Tip>
                 </p>
                 <p className="mt-2 max-w-3xl text-xs text-muted" data-grid-links="1">
-                  The grid&apos;s own figures, on their pages: <Link href={`/demand?area=${x.grid}`}>demand growth</Link>, <Link href={`/grid?view=mix&grid=${x.grid}&mix=stress`}>how hard the grid works</Link>, <Link href={`/grid?view=clean&grid=${x.grid}`}>how clean, and when</Link>, <Link href={`/queues?grid=${x.grid}&tech=all`}>interconnection queues</Link>, <Link href="/datacenters">the datacenter tracker</Link>.
+                  The grid&apos;s own figures<Tip label="the grid's own figures" id="dc-grid-links">On their pages: <Link href={`/demand?area=${x.grid}`}>demand growth</Link>, <Link href={`/grid?view=mix&grid=${x.grid}&mix=stress`}>how hard the grid works</Link>, <Link href={`/grid?view=clean&grid=${x.grid}`}>how clean, and when</Link>, <Link href={`/queues?grid=${x.grid}&tech=all`}>interconnection queues</Link>, <Link href="/datacenters">the datacenter tracker</Link>.</Tip>
                 </p>
                 <p className="mt-2 max-w-3xl text-xs text-muted" data-months-csv="1">
-                  <a href={`${MONTHS_CSV}${suffix}`} download>Every month, CSV</a>: a flat load&apos;s price, this load&apos;s, the foreseen price, the hours off and the cost for {size}, each month and each year held, and the hours at or above the scarcity level and the grid&apos;s carbon intensity in each.
-                  {" "}<a href={`${TABLES_CSV}${suffix}`} download>The other tables, CSV</a>: the three answers below (the scarce hours by month and clock hour, the carbon by way and by year, the large load reports), the grid&apos;s own figures as the page drew them until session 213 (the queue, the large load, how long a large load waits by stage, the rules in motion), every region of {g.name} over its own last twelve months, {x.grid === "ercot" ? "Texas's delivery tariffs line by line as filed, " : ""}the Commission&apos;s transmission charge matrix{x.grid === "nyiso" && NY_SHOWN ? `, and New York's load in line, request by request (${whole(NYLOAD.total.requests)})` : ""}.
+                  <a href={`${MONTHS_CSV}${suffix}`} download>Every month, CSV</a><Tip label="every month, CSV" id="dc-months">A flat load&apos;s price, this load&apos;s, the foreseen price, the hours off and the cost for {size}, each month and each year held, and the hours at or above the scarcity level and the grid&apos;s carbon intensity in each.</Tip>
+                  {" "}<a href={`${TABLES_CSV}${suffix}`} download>The other tables, CSV</a><Tip label="the other tables, CSV" id="dc-tables">The three answers below (the scarce hours by month and clock hour, the carbon by way and by year, the large load reports), the grid&apos;s own figures as the page drew them until session 213 (the queue, the large load, how long a large load waits by stage, the rules in motion), every region of {g.name} over its own last twelve months, {x.grid === "ercot" ? "Texas's delivery tariffs line by line as filed, " : ""}the Commission&apos;s transmission charge matrix{x.grid === "nyiso" && NY_SHOWN ? `, and New York's load in line, request by request (${whole(NYLOAD.total.requests)})` : ""}.</Tip>
                 </p>
               </ToolSection>
               </div>
@@ -340,14 +342,14 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 {/* session 236: what A and B are for, in the block's own title and one line; B's site is set here */}
                 <Sub>Scenarios A and B: two sites, or two contracts</Sub>
                 <p className="mb-3 max-w-3xl text-sm" data-how-to-compare="1">
-                  Scenario A is the load under &quot;Your load&quot;, and it sets the headline. To compare two sites, give scenario B a site of its own here: another zone or hub, or another grid. To compare two contracts, give A and B a different contract share and price below. The table then sets B against A.
+                  How to compare<Tip label="how to compare" id="dc-compare">Scenario A is the load under &quot;Your load&quot;, and it sets the headline. To compare two sites, give scenario B a site of its own here: another zone or hub, or another grid. To compare two contracts, give A and B a different contract share and price below. The table then sets B against A.</Tip>
                 </p>
                 <LoadSiteB sites={M.sitesB} current={M.bSite ? `${M.bSite.grid}:${M.bSite.region}` : ""} asked={typeof q.bsite === "string" ? q.bsite : ""} aPlace={place} keep={Object.entries(q).filter(([n, v]) => v !== undefined && n !== "bsite") as [string, string][]} />
                 {M.win ? (
                   <p className="mb-3 max-w-3xl text-sm" data-price-years={M.win.id}>
                     {/* session 352: the window the scenarios are priced on, the flat load's price per MWh from the table with its key */}
-                    The scenarios are priced {windowWords(M.win).sentence}: a flat load paid USD <Num check={`series|price_years_by_window|${M.win.entity}|${M.win.variable}|${M.win.ts}`} raw={M.win.value}>{two(M.win.value)}</Num> per
-                    MWh at {place}. The flexible way and scenario B at its own site read their own rows of the same window; a run away from its default holds none. The figures above stay on the last twelve months.
+                    Price years<Tip label="price years" id="dc-price-years">The scenarios are priced {windowWords(M.win).sentence}: a flat load paid USD <Num check={`series|price_years_by_window|${M.win.entity}|${M.win.variable}|${M.win.ts}`} raw={M.win.value}>{two(M.win.value)}</Num> per
+                    MWh at {place}. The flexible way and scenario B at its own site read their own rows of the same window; a run away from its default holds none. The figures above stay on the last twelve months.</Tip>
                   </p>
                 ) : null}
                 <LoadScenarios facts={facts} />
@@ -355,9 +357,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                   <div className="mt-3 max-w-3xl text-sm" data-four-peaks={M.cp.on ? "1" : "0"}>
                     {/* session 354: the four summer peaks against the flexible way's own hours, each interval's load with its key */}
                     <p>
-                      ERCOT&apos;s four summer peaks: transmission is charged on a load&apos;s demand in the four 15-minute intervals of June to September&apos;s monthly peaks, for the next year.
+                      ERCOT&apos;s four summer peaks<Tip label="ERCOT's four summer peaks" id="dc-4cp">Transmission is charged on a load&apos;s demand in the four 15-minute intervals of June to September&apos;s monthly peaks, for the next year.
                       {M.cp.newest && M.cp.perMw !== null ? <> In summer {M.cp.newest.year} the flexible way ({facts.words[1]}) drew {two(100 * (1 - M.cp.newest.avoided!))} percent of its load in those intervals, so it avoided {two(100 * M.cp.newest.avoided!)} percent of its four-peak demand: USD {two(M.cp.perMw / 1000)} per kW a year at the Commission&apos;s {M.cp.rate!.year} rate of USD {M.cp.rate!.value.toFixed(6)} per kW of four-peak demand, {M.cp.on ? "taken off the flexible way's cost at this site in scenario A and B" : 'not counted in scenario A and B ("Four summer peaks" in the box counts it)'}. The newest summer held is {M.cp.summers.at(-1)!.year}.</>
-                        : <> {M.cpWhy || "The flexible way's hours are not held for every interval of a summer held."}</>}
+                        : <> {M.cpWhy || "The flexible way's hours are not held for every interval of a summer held."}</>}</Tip>
                     </p>
                     <details className="mt-1 text-xs">
                       <summary className="cursor-pointer py-1">Each summer held, its four intervals and the flexible way&apos;s load in each</summary>
@@ -373,7 +375,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                   const bw = highLow(M.pyWs);
                   if (!bw) return null;
                   const one = (w: typeof bw.high) => <>USD <Num check={`series|price_years_by_window|${w.entity}|${w.variable}|${w.ts}`} raw={w.value}>{two(w.value)}</Num> per MWh in {w.id.slice(5)}</>;
-                  return <p className="mt-3 max-w-3xl text-sm" data-years-line="1">A flat load at {place} paid {one(bw.low)}, its cheapest whole year held, and {one(bw.high)}, its dearest; the &quot;Price years&quot; choice prices the scenarios on any of them.</p>;
+                  return <p className="mt-3 max-w-3xl text-sm" data-years-line="1">Cheapest and dearest years<Tip label="cheapest and dearest years" id="dc-years">A flat load at {place} paid {one(bw.low)}, its cheapest whole year held, and {one(bw.high)}, its dearest; the &quot;Price years&quot; choice prices the scenarios on any of them.</Tip></p>;
                 })()}
               </ToolSection>
               </div>
@@ -433,9 +435,9 @@ function DeliveryTable({ parts, mw, size, href }: { parts: UtilityDelivery[]; mw
           { key: "total", cells: [<Hover key="l" why="Session 236's total: a kVA counted as a kW and the site as one meter, neither of which the tariff states. Where no line rests on either, it is the total above.">Total with the conditional lines: a power factor of 1, one meter</Hover>, ...parts.map((d) => <span key={d.utility} data-delivery-total={slugOf(d.utility)}>{fig(d.utility, "total")}</span>)] },
         ]} />
       <p className="mt-2 max-w-3xl text-xs text-muted" data-delivery-note="1">
-        For a flat {size} load served at transmission voltage, in the area of each of Texas&apos;s four large wires utilities, as one retail customer. A component is the sum of that utility&apos;s tariff lines of that kind ({lines} lines in all): a rate per kW a month is counted on the load&apos;s size, a rate per retail customer a month is spread over the year&apos;s energy, a rate per kWh stands as it is. Two conversions are not the tariff&apos;s: a rate per kVA needs the load&apos;s power factor and a rate per meter or per ESI ID the site&apos;s count of meters, so a figure resting on either is marked conditional and is left out of the first total; the second total counts them at a power factor of 1 and one meter.
+        How these are counted<Tip label="how these charges are counted" id="dc-delivery">For a flat {size} load served at transmission voltage, in the area of each of Texas&apos;s four large wires utilities, as one retail customer. A component is the sum of that utility&apos;s tariff lines of that kind ({lines} lines in all): a rate per kW a month is counted on the load&apos;s size, a rate per retail customer a month is spread over the year&apos;s energy, a rate per kWh stands as it is. Two conversions are not the tariff&apos;s: a rate per kVA needs the load&apos;s power factor and a rate per meter or per ESI ID the site&apos;s count of meters, so a figure resting on either is marked conditional and is left out of the first total; the second total counts them at a power factor of 1 and one meter.
         {left ? ` In neither total, because the tariff applies them only to some loads: ${named.join("; ")}.` : ""}{unread ? ` ${unread} lines whose unit names no basis are left out too.` : ""} Each figure is rounded to the cent, so a total can differ from the sum of its rows by a cent. These charges are never added to the market cost above; to count one in a scenario, type its total as that scenario&apos;s delivery and other charges.
-        {" "}<a href={href} download>The tariff lines as filed, CSV</a>: each schedule&apos;s name, its rate and unit as printed, its page, its date and its document (the table &quot;delivery&quot;).
+        {" "}<a href={href} download>The tariff lines as filed, CSV</a>: each schedule&apos;s name, its rate and unit as printed, its page, its date and its document (the table &quot;delivery&quot;).</Tip>
       </p>
     </div>
   );

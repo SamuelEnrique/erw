@@ -68,11 +68,11 @@ faults:
     dates_note: >-
       rows stamped 2023-11-01T00:00 UTC to 2025-12-02T23:00 UTC (the hour's end)
     status: corrected
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      The carbon intensity tables now read those hours one hour earlier in a trial build (17 monthly and 743
-      daily values of each intensity move, the largest month by 0.14 kg CO2/MWh), held with the rest of that
-      build because the tables are behind a live page. Not built: ba_supply_monthly, ai_power_regions and
+      The carbon intensity tables read those hours one hour earlier (17 monthly and 743 daily values of each
+      intensity move, the largest month by 0.14 kg CO2/MWh), from their next build since Samuel approved it on 30
+      November 2026. Not built: ba_supply_monthly, ai_power_regions and
       event_window_daily add up whole days, where one hour moved across midnight changes a day by a
       twenty-fourth at most; and eia930_all_emissions is the source table, which holds EIA's stamps as
       published.
@@ -108,13 +108,13 @@ faults:
       7,869 hours in a row, from the hour starting 2019-10-01T21:00Z to the hour starting 2020-08-24T17:00Z,
       both included (measured in session 118 on the workbook retrieved 2026-10-04)
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Session 118 measured the gap to the hour and left it out of the carbon intensity tables in a trial build:
+      Session 118 measured the gap to the hour and left it out of the carbon intensity tables:
       7,789 hours of the consumed intensity and 7,784 of the generation intensity are not written, and with them
-      the daily and monthly figures of those months. Held, because those tables are behind a live page. Until it
-      is approved the pages in review that read them (/emissions, the California grid page) leave the months out
-      and say so (site/data/carbon_left_out.json).
+      the daily and monthly figures of those months, from the tables' next build since Samuel approved it on 30
+      November 2026. Until that build the pages that read them (/emissions, the California grid page) leave the
+      months out and say so (site/data/carbon_left_out.json).
     evidence: >-
       Hydro is blank in every one of the 7,869 hours from the hour starting 2019-10-01T21:00Z to the hour
       starting 2020-08-24T17:00Z; the hour before holds 1,278 MW of hydro and the hour after 1,898 MW. EIA's own
@@ -148,12 +148,11 @@ faults:
     dates_note: >-
       seven hours, by the hour's start in UTC
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Built and held. The rule is in the builder of every table named and is applied in a trial build only
-      (warehouse/derived/impossible_hours.py, HELD): those tables are behind a live page or counted on the home
-      page, so applying it moves a number a visitor sees. Session 118's report lists each number before and
-      after; a person approves it by taking the table out of HELD. Applied already where no live number moves:
+      The rule is in the builder of every table named (warehouse/derived/impossible_hours.py) and is applied to the
+      nine that were held from each one's next build, since Samuel approved it on 30 November 2026. Session 118's
+      report lists each number before and after. Applied already where no live number moves:
       eia930_demand_growth, generation_mix_hourly_profile, shoulder_hours_monthly.
     evidence: >-
       Seven hours stand more than a quarter away from the four hours around them: 155,276 MW at 2019-12-12T21:00Z
@@ -186,12 +185,11 @@ faults:
     dates_note: >-
       twelve hours, by the hour's start in UTC, in 2019, 2024, 2025 and 2026 (none in 2020)
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Built and held. The rule is in the builder of every table named and is applied in a trial build only
-      (warehouse/derived/impossible_hours.py, HELD): those tables are behind a live page or counted on the home
-      page, so applying it moves a number a visitor sees. Session 118's report lists each number before and
-      after; a person approves it by taking the table out of HELD. A zero is now stated in the rule as a missing
+      The rule is in the builder of every table named (warehouse/derived/impossible_hours.py) and is applied to the
+      nine that were held from each one's next build, since Samuel approved it on 30 November 2026. Session 118's
+      report lists each number before and after. A zero is now stated in the rule as a missing
       value, not a quantity. Applied already in eia930_demand_growth and generation_mix_hourly_profile.
     evidence: >-
       Twelve hours of exactly zero between hours of 14,000 to 23,000 MW: 2019-04-18T03:00Z; 2024-01-17T23:00Z;
@@ -219,12 +217,11 @@ faults:
     dates_note: >-
       38 hours not used; most from 13 February to 10 May 2019, then 19 to 22 December 2019, 8 October 2020, 31 July 2025 and 25 January 2026
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Built and held. The rule is in the builder of every table named and is applied in a trial build only
-      (warehouse/derived/impossible_hours.py, HELD): those tables are behind a live page or counted on the home
-      page, so applying it moves a number a visitor sees. Session 118's report lists each number before and
-      after; a person approves it by taking the table out of HELD. Applied already in eia930_demand_growth,
+      The rule is in the builder of every table named (warehouse/derived/impossible_hours.py) and is applied to the
+      nine that were held from each one's next build, since Samuel approved it on 30 November 2026. Session 118's
+      report lists each number before and after. Applied already in eia930_demand_growth,
       shoulder_hours_monthly and generation_mix_hourly_profile.
     evidence: >-
       Hours of 12,000 to 14,000 MW between hours of 23,000 to 25,000, February to May 2019 (12,193 MW at
@@ -254,12 +251,11 @@ faults:
     dates_note: >-
       two hours, by the hour's start in UTC
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Built and held. The rule is in the builder of every table named and is applied in a trial build only
-      (warehouse/derived/impossible_hours.py, HELD): those tables are behind a live page or counted on the home
-      page, so applying it moves a number a visitor sees. Session 118's report lists each number before and
-      after; a person approves it by taking the table out of HELD. Applied already in eia930_demand_growth and
+      The rule is in the builder of every table named (warehouse/derived/impossible_hours.py) and is applied to the
+      nine that were held from each one's next build, since Samuel approved it on 30 November 2026. Session 118's
+      report lists each number before and after. Applied already in eia930_demand_growth and
       generation_mix_hourly_profile.
     evidence: >-
       1,505 MW at 2025-06-21T09:00Z (04:00 Central), the hours around it 34,479; and 24,991 MW at 2024-07-19T04:00Z,
@@ -285,14 +281,12 @@ faults:
     dates_note: >-
       nine hours of PJM and one of SPP, by the hour's start in UTC, in the columns Demand and Net generation; EIA's own Adjusted columns do not hold them
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Built and held. The rule is in the builder of every table named and is applied in a trial build only
-      (warehouse/derived/impossible_hours.py, HELD): those tables are behind a live page or counted on the home
-      page, so applying it moves a number a visitor sees. Session 118's report lists each number before and
-      after; a person approves it by taking the table out of HELD. Until it is approved the pages in review
-      leave the months out and say so: PJM's October 2021 is in the monthly carbon table at 4.4718 and 4.7971 kg
-      CO2/MWh, between months of 316 to 411.
+      The rule is in the builder of every table named (warehouse/derived/impossible_hours.py) and is applied to the
+      nine that were held from each one's next build, since Samuel approved it on 30 November 2026. Session 118's
+      report lists each number before and after. Until that build the pages leave the months out and say so: PJM's October 2021 was in
+      the monthly carbon table at 4.4718 and 4.7971 kg CO2/MWh, between months of 316 to 411.
     evidence: >-
       The workbook's column Demand, which the ERW's emissions extract reads, holds for PJM 1,527,760,000 MW at
       2021-10-19T02:00Z, 2,147,480,000 MW at T03:00Z (the largest 32-bit whole number, rounded) and 431,044,000
@@ -328,12 +322,11 @@ faults:
     dates_note: >-
       63 held hours by the rule: California 41, New York 13, PJM 6, New England 2, SPP 1 (measured in session 118 on the workbooks retrieved 2026-10-04)
     status: screened
-    resolution: held_for_approval
+    resolution: fixed
     resolution_reason: >-
-      Built and held. The rule is in the builder of every table named and is applied in a trial build only
-      (warehouse/derived/impossible_hours.py, HELD): those tables are behind a live page or counted on the home
-      page, so applying it moves a number a visitor sees. Session 118's report lists each number before and
-      after; a person approves it by taking the table out of HELD. Net generation was not screened by any table
+      The rule is in the builder of every table named (warehouse/derived/impossible_hours.py) and is applied to the
+      nine that were held from each one's next build, since Samuel approved it on 30 November 2026. Session 118's
+      report lists each number before and after. Net generation was not screened by any table
       before session 118: the rule was for demand only.
     evidence: >-
       California: 29 hours stand more than a quarter from the four hours around them (629 MW at

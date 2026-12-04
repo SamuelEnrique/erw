@@ -71,16 +71,16 @@ for (const [query, least] of [["view=allgrids", 20], ["view=allgrids&srcols=" + 
 const tex = rowHtml(open, "region-tex");
 ok(cellHtml(tex, "price.mean_da").includes('data-check="pf|siting/regions/table.json|rows/@id=region-tex/v/0" data-raw="46.31"') && words(cellHtml(tex, "price.mean_da")) === "46.31", "Texas: the day-ahead mean price is the table's value under its key");
 ok(words(cellHtml(tex, "tightness.peak_mw")) === "85,111" && words(cellHtml(tex, "queue.active_mw")) === "204,512.50", "a whole value is written whole with commas, any other to two decimals");
-// a count held for a license: blank, "license needed" on hover and to a screen reader, no digit
+// a count held for a license: "license needed" in the cell (session 12206, Samuel's rule of 4 December 2026), on hover and to a screen reader, no digit
 const ny = rowHtml(open, "op-nyiso"), nyPrice = cellHtml(ny, "price.mean_da");
-ok(nyPrice.includes('data-license-held="iso_hub_prices_history"') && /aria-label="Day-ahead price, mean, NYISO: license needed"/.test(nyPrice) && words(nyPrice) === "" && tips(nyPrice)[0].startsWith("license needed: NYISO's prices need a paid data license"), "NYISO's price is a blank with license needed on hover, and no figure");
+ok(nyPrice.includes('data-license-held="iso_hub_prices_history"') && /aria-label="Day-ahead price, mean, NYISO: license needed"/.test(nyPrice) && words(nyPrice) === "license needed" && tips(nyPrice)[0].startsWith("license needed: NYISO's prices need a paid data license"), "NYISO's price reads license needed, on hover too, and no figure");
 // a count not shown for another reason: the reason's kind in a word, the reason on hover
 const soco = rowHtml(open, "ba-soco"), socoPrice = cellHtml(soco, "price.mean_da");
 ok(words(socoPrice) === "not a market" && socoPrice.includes('data-sr-held="not a market"') && tips(socoPrice)[0].startsWith("not a market: Southern Company's area"), "an authority that is no market says so in a word, with the reason on hover");
 ok(words(cellHtml(tex, "congestion.share_pct")) === "not published", "a count the operator does not print says not published");
 // the site's own hold wins over the file: the fixture carries the held datacenter tables' counts as if shown
 const dcCells = index.places.map((p) => cellHtml(rowHtml(open, p.id), "datacenters.facilities_n"));
-ok(dcCells.every((c) => c.includes('data-license-held="datacenter_facilities"') && words(c) === "") && !figs(open).some((f) => /\/v\/2[34]$/.test(f.key)), "a count of a table the site holds for a license is a blank whatever the file carries (datacenter_facilities)");
+ok(dcCells.every((c) => c.includes('data-license-held="datacenter_facilities"') && words(c) === "license needed") && !figs(open).some((f) => /\/v\/2[34]$/.test(f.key)), "a count of a table the site holds for a license reads license needed whatever the file carries (datacenter_facilities)");
 ok(tips(dcCells[0])[0].startsWith("license needed: the site holds datacenter_facilities for a license"), "its hover says the site holds the table");
 // a cell whose period and source are its own says so in a hover of its own
 const all = draw("view=allgrids&srcols=" + table.columns.map((c) => c.key).join(","));
@@ -139,7 +139,7 @@ ok(er.includes('data-sr-list-source="large_load.rules"') && er.includes('data-sr
 const trends = [...er.matchAll(/data-sr-trend="months" data-sr-trend-points="(\d+)"/g)].map((m) => Number(m[1]));
 ok(JSON.stringify(trends) === JSON.stringify([24, 24, 24, 24, 24, 12]), `the counts that carry their months draw them: two hubs' mean price, the peak, carbon, net imports (24 months each) and wind curtailed (the 12 months held); one month alone draws no line (${trends.join(", ")})`);
 ok(er.includes('aria-label="ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh, Nov 2024 to Oct 2026"') && er.includes('aria-label="Wind curtailed, ERCOT by month, MWh, Nov 2025 to Oct 2026"'), "a trend says what it is, its unit and the months it runs over");
-ok(tips(er).some((t) => t.startsWith("ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh: 30.50 in Nov 2024, 47.75 in Oct 2026; the lowest month 30.50 (Nov 2024), the highest 47.75 (Oct 2026). 24 of 24 months held."))
+ok(tips(er).some((t) => t.startsWith("ERCOT Hub Average, day-ahead, Mean price by month, USD/MWh: 30.50 in Nov 2024, 47.75 in Oct 2026 (38.75 in Oct 2025, the same month a year before); the lowest month 30.50 (Nov 2024), the highest 47.75 (Oct 2026). 24 of 24 months held."))
   && tips(er).some((t) => t.startsWith("Wind curtailed, ERCOT by month, MWh: 288,000 in Nov 2025, 387,000 in Oct 2026;") && t.includes("12 of 24 months held.")), "a trend's own hover, which a finger and the keyboard open: its first and last month, its lowest and highest, and how many months are held");
 // a hub the file lists with a status of its own and no figures
 const heldHub = (er.match(/<tr[^>]*>(?:(?!<\/tr>)[\s\S])*A made-up hub held whole[\s\S]*?<\/tr>/) ?? [""])[0];
@@ -216,6 +216,8 @@ ok(L.periodWords("the 730 days to 2026-11-25") === "the 730 days to 25 Nov 2026"
   && L.periodWords("2024-11-01..2025-10-31 to 2025-11-01..2026-10-31") === "1 Nov 2024 to 31 Oct 2025 to 1 Nov 2025 to 31 Oct 2026", "a period the builder writes in words of its own is kept, its days written as the site writes a day");
 ok(L.ruleHref({ view: "allgrids", mw: "300", rule: "old" }, "texas-04") === "/cost-of-power?view=allgrids&mw=300&rule=texas-04#large-load-rules", "a rule's link: the tab's address with the tab's own name for a rule, at the tab's rules");
 ok(L.trendPoints({ months: ["2026-09", "2026-10"], period: "x", v: [1.5, null] }).length === 1 && L.trendPoints(null).length === 0 && L.monthWords("2026-10") === "Oct 2026", "a trend's months that hold a figure; a month in words");
+// chain 795 (the All grids audit, finding 4): the month a year before the last held, when held
+ok(JSON.stringify(L.yearBefore([{ t: "2025-10-01", v: 2 }, { t: "2026-09-01", v: 3 }, { t: "2026-10-01", v: 4 }])) === '{"t":"2025-10-01","v":2}' && L.yearBefore([{ t: "2025-11-01", v: 2 }, { t: "2026-10-01", v: 4 }]) === null && L.yearBefore([]) === null, "a trend's same month a year before: held, or none");
 // the five whole years a cell carries beside its months (the contract's dated line of 28 November, "five years")
 ok(JSON.stringify(L.yearPoints({ years: ["2021", "2022"], period: "x", v: [1.5, null] })) === '{"held":[{"y":"2021","v":1.5}],"none":["2022"]}' && L.yearPoints(null).held.length === 0 && L.yearPoints({ years: "x", v: 3 }).held.length === 0, "a cell's whole years: those that hold a figure and the names of those that do not");
 const peakTrend = tips(er).find((t) => /^Peak demand[^:]* by month, MW:/.test(t)) ?? "";

@@ -20,6 +20,7 @@ import { cleanContext, cleanHistory, ercotProfile } from "@/lib/chat/ercot";
 import { EVAL_STEP, admit, admitEvaluation, questionId, readEvalCap, readEvalToken, readLimits, readSalt } from "@/lib/chat/limits";
 import { rpc } from "@/lib/supabase";
 import { limited, sameOrigin, sameSecret, scripted, typed } from "@/lib/guard";
+import { REFUSED, reviewerCap } from "@/lib/reviewercap";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -102,6 +103,12 @@ export async function POST(req: Request) {
   if (!admitted.ok) {
     console.log(JSON.stringify({ erw_ask: { at: new Date(now).toISOString(), status: "refused", reason: admitted.reason, why: admitted.why, ...(evaluation ? { step: EVAL_STEP } : {}) } }));
     return NextResponse.json({ error: evaluation ? `${admitted.message} (${admitted.why})` : admitted.message, refused: admitted.reason }, { status: admitted.status, headers: { "Cache-Control": "no-store" } });
+  }
+  // chain 805 (chain 800's reviewer link, lib/reviewercap.ts): a reviewer's 20 questions a day, counted on top of the
+  // limits above and never in their place; a request that is not a reviewer's is not counted (null)
+  if (!evaluation) {
+    const rc = await reviewerCap(req, "ask");
+    if (rc && !rc.ok) return NextResponse.json({ error: REFUSED.ask }, { status: 429, headers: { "Retry-After": String(rc.retryAfter), "Cache-Control": "no-store" } });
   }
   // session 1111: an evaluation's answer carries every tool call and its result (its record), a visitor's never
   const ledgerOpts = evaluation ? { step: EVAL_STEP, strictLedger: true, record: true } : {};

@@ -69,7 +69,7 @@ class TheComponentsDrawn(unittest.TestCase):
 
     def test_the_blank_cells_are_counted_in_the_drawn_pages(self):
         self.assertRegex(self.out, r"(?m)^ok   the rules table draws 238 blank cells that say license needed: 230 of the 23 held rows, 8 fields of public rows")
-        self.assertRegex(self.out, r"(?m)^ok   the changes open on the newest 12 of 94, and the 4 held are drawn blank \(16 cells\)")
+        self.assertRegex(self.out, r"(?m)^ok   the changes open on the newest 12 of 95, and the 4 held are drawn blank \(16 cells\)")
         self.assertRegex(self.out, r"(?m)^ok   the 27 laws and bills and the 1 held, whose four cells are blank")
         self.assertRegex(self.out, r"(?m)^ok   \d+ values and cites of held rows and withheld fields, searched for in the drawn pages: none found")
 
@@ -121,7 +121,9 @@ class TheTab(unittest.TestCase):
         self.assertIn('label = LICENSE_NEEDED', blank)
         self.assertIn('{...(label === LICENSE_NEEDED ? { "data-license-held": table } : { "data-not-shown": table })}', blank)
         self.assertIn("aria-label={`${what}: ${label}`}", blank)
-        self.assertIn("String.fromCharCode(160)", blank, "the cell prints nothing: a space the width of the cell")
+        # session 12206 (chain 800; Samuel's rule of 4 December 2026, "a held grid's cell reads 'license needed'"): the cell
+        # prints its word, grey and small, where it printed a space the width of the cell
+        self.assertIn("text-xs italic text-muted\">{label}</button>", blank, "the cell reads its word")
         self.assertIn('if (d.kind === "withheld" || d.kind === "held") return <Blank', parts)
         t = src("site", "app", "cost-of-power", "LargeLoadRules.tsx")
         self.assertIn('{["Status", "Date", ...FIELDS.map((f) => FIELD_HEAD[f])].map((h) => <td key={h} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(l.utility)} what={h} /></td>)}', t)

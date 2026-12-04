@@ -22,7 +22,7 @@
 //   6. "Copy A to B", a Reset and the Reset for all;
 //      (session 370) on another grid the steps are held exactly while that file still describes the live months (read
 //      from the page's months.csv, judged by the library's stepState); otherwise the page offers the default step alone;
-//   7. the sensitivity chart: ten bars sorted by size (twelve with a contract, session 211), a legend, and a hover that states the two values and the step;
+//   7. the sensitivity chart: eleven bars sorted by size (chain 795: the tax rate's; ten until then; two more with a contract, session 211), a legend, and a hover that states the two values and the step;
 //   8. no word of recommendation in the block;
 //   9. the page's own six parameters still work, and its links and its Show carry the scenarios;
 //  10. at 390 px the page does not scroll sideways;
@@ -240,13 +240,13 @@ try {
   // session 296: the box on the left: five sections, two open, each with its summary line
   check(JSON.stringify(s.folds.map((f) => f.id)) === JSON.stringify(["battery", "heads", "charts", "financing", "sensitivity"]) && s.folds.filter((f) => f.open).map((f) => f.id).join(",") === "battery,heads",
     "the box has five sections, Assumptions and Headline figures open (session 296)", s.folds.map((f) => `${f.id}:${f.open}`).join(", "));
-  check(/^Scenario A: 20% debt at 8%, 12% hurdle, no contract$/.test(s.folds.find((f) => f.id === "financing")?.summary ?? ""), "the financing section's one line says its settings", s.folds.find((f) => f.id === "financing")?.summary);
+  check(/^Scenario A: 20% debt at 8%, 12% hurdle, 21% tax, no contract$/.test(s.folds.find((f) => f.id === "financing")?.summary ?? ""), "the financing section's one line says its settings", s.folds.find((f) => f.id === "financing")?.summary);
   check(/^Sourced range, NPV$/.test(s.folds.find((f) => f.id === "sensitivity")?.summary ?? "") && /^3 of 8: /.test(s.folds.find((f) => f.id === "heads")?.summary ?? "") && /^Revenue by stream; adjusted scale$/.test(s.folds.find((f) => f.id === "charts")?.summary ?? ""),
     "the sensitivity, headline and chart sections' lines say the defaults", s.folds.map((f) => f.summary).join(" | "));
   check(/The other five grids, in words only/.test(s.otherGrids) && /seller tab/.test(s.otherGrids), "one line under the grid picker stands for the other grids", s.otherGrids.slice(0, 80));
   const d = F.defaultsOf(B.COSTS[4]);
   check(s.search === "", "the bare address stays bare: nothing is written into it", s.search);
-  // session 297: eighteen assumptions; the stress repeats are set in the second question, not in the panel
+  // session 297: eighteen assumptions (chain 795: nineteen, the tax rate); the stress repeats are set in the second question, not in the panel
   check(JSON.stringify(s.fields.map((f) => f.key)) === JSON.stringify(F.KEYS.filter((k) => k !== "stress")), "the panel's assumptions, in the order asked (session 208: the contract's share and price last; session 297: the credit and the fade method before them)", s.fields.map((f) => f.key).join(", "));
   check(s.stress === "0", "the stress repeats control sits in the second question, at 0", String(s.stress));
   check(s.fields.every((f) => Number(f.value) === d[f.key] && Number(f.def) === d[f.key]), "each field holds its default", s.fields.map((f) => `${f.key} ${f.value}`).join(", "));
@@ -264,7 +264,7 @@ try {
   const r0 = F.resultOf(d, s.l12kw);
   check(near(s.cells["a|npv"].raw, r0.npv) && near(s.cells["a|toll"].raw, r0.toll) && near(s.cells["a|tail"].raw, r0.tail.pv) && (r0.irr === null ? s.cells["a|irr"].raw === null : near(s.cells["a|irr"].raw, r0.irr)),
     "NPV, IRR, the toll and the tail are the library's on the page's revenue", `${s.cells["a|npv"].text} | ${s.cells["a|irr"].text} | ${s.cells["a|toll"].text} | ${s.cells["a|tail"].text}`);
-  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent, NPV is USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number", s.sentence ?? "");
+  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number", s.sentence ?? "");
   check(s.steps === "held" && JSON.stringify(s.fields.find((f) => f.key === "rte").options) === JSON.stringify(STEPS.rte_steps.map(String)) && JSON.stringify(s.fields.find((f) => f.key === "cycles").options) === JSON.stringify(STEPS.cycle_steps.map(String)),
     "efficiency and cycles offer exactly the steps the model was run at", `${s.steps}: ${s.stepsText}`);
   await shot("scenarios-default-desktop", 1280);
@@ -295,7 +295,7 @@ try {
   check(near(s.cells["b|npv"].raw, rb.npv) && near(s.cells["b|tail"].raw, rb.tail.pv) && /years 11 to 20/.test(s.cells["b|tail"].text) && near(s.cells["b|toll"].raw, rb.toll), "B's NPV, toll and tail follow (a ten-year term leaves years 11 to 20)", `${s.cells["b|npv"].text} | ${s.cells["b|toll"].text} | ${s.cells["b|tail"].text}`);
   check(s.headA.length === 5 && s.headB.length === 5 && s.words === "B: capex USD 1,110 per kW against 1,300; term 10 years against 20; round-trip efficiency 92 percent against 86; cycles a day 2 against 1; hurdle rate 10 percent against 12.", "five differences, in the headers and in words", s.words);
   check(s.chartView === "b" && /scenario B/.test(s.legend), "the chart follows the scenario in view");
-  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").endsWith(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}.`),
+  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").endsWith(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}.`),
     "the sentence under the table states scenario A, the headline's scenario, with B in view (session 195)", s.sentence ?? "");
 
   // 7: the sensitivity chart
@@ -378,7 +378,7 @@ try {
   check(s.bars.length === 6 && !s.bars.some((b) => b.key === "cshare") && /cshare/.test(s.noRange) && /cprice/.test(s.noRange), "with a contract in A the sourced range names the contract's share and price as having no published case", s.noRange);
   await noRequest("switching the sensitivity to a percent step", () => click('[data-seg="mode"] [data-seg-key="pct"]'));
   s = await ev(STATE);
-  check(s.bars.length === 12 && s.bars.some((b) => b.key === "cshare") && s.bars.some((b) => b.key === "cprice") && /sm=pct/.test(s.search), "by a percent step, with a contract in A, the chart draws its share and price as two more rows (session 211), and the address says so", `${s.search}: ${s.bars.map((b) => b.key).join(", ")}`);
+  check(s.bars.length === 13 && s.bars.some((b) => b.key === "cshare") && s.bars.some((b) => b.key === "cprice") && /sm=pct/.test(s.search), "by a percent step, with a contract in A, the chart draws its share and price as two more rows (session 211), and the address says so", `${s.search}: ${s.bars.map((b) => b.key).join(", ")}`);
   check(/down and up by 10 percent of its value/.test(s.howToRead) && /Lowered by 10 percent/.test(s.legend), "the line and the legend say the percent", s.howToRead);
   await noRequest("switching the sensitivity back to the sourced range", () => click('[data-seg="mode"] [data-seg-key="range"]'));
   s = await ev(STATE);
@@ -453,10 +453,10 @@ try {
     `CAISO, 2 hours: the block opens at that duration's defaults, steps ${want ? want.state : "(months.csv not read)"} as the file of steps and the live months say`,
     s ? `${s.cells["a|revenue"].text}; steps ${s.steps}` : "no block");
   if (want && want.state !== "held") console.log(`note CAISO, 2 hours: the file of steps (built ${STEPS.built}) no longer describes the live table (${want.differ.join("; ")}): the data machine's battery_scenario_steps, run on tables that hold the live months, brings the steps back`);
-  await go("/cost-of-power/battery?grid=nyiso&dur=4&strat=foresight");
+  await go("/cost-of-power/battery?grid=spp&dur=4&strat=foresight");   // chain 795: New York's figures are held for a license (30 November 2026)
   s = await ev(STATE);
-  if (s) check(s.steps === "none" && s.fields.find((f) => f.key === "rte").options.length === 1 && /only the model's own step is held for NYISO/.test(s.stepsText), "a grid in review offers the default step alone and says so", s.stepsText);
-  else console.log("note NYISO: no block (no month held in the review snapshot)");
+  if (s) check(s.steps === "none" && s.fields.find((f) => f.key === "rte").options.length === 1 && /only the model's own step is held for SPP/.test(s.stepsText), "a grid in review offers the default step alone and says so", s.stepsText);
+  else console.log("note SPP: no block (no month held in the review snapshot)");
 
   // 10: phone width
   for (const q of ["", "?ac=1300&bt=10&be=92&by=2&bh=10&v=b"]) {

@@ -23,7 +23,7 @@ class TheScorer(unittest.TestCase):
 
 class ThePage(unittest.TestCase):
     def page(self):
-        return re.sub(r"\s+", " ", src("site", "app", "about", "page.tsx"))
+        return re.sub(r"\s+", " ", src("site", "app", "_retired", "about-original", "page.tsx"))  # chain 805: the page as it stood, kept in app/_retired/about-original (the new About holds no method)
 
     def test_the_page_names_the_scoring_model(self):
         p = self.page()

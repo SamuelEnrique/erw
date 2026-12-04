@@ -54,8 +54,8 @@ log close
 - share from ancillary services, percent: 33
 - annual debt payments, USD: 2,261,119
 - debt coverage, last twelve months, times: 2.58 (2.5829)
-- scenario A, NPV at the hurdle rate, USD per kW: -704.23; USD for 100 MW: -70,423,260
-- scenario A, IRR, percent a year: -9.3 (-9.2617)
+- scenario A, NPV at the hurdle rate, USD per kW: -583.94; USD for 100 MW: -58,393,606 (after federal income tax at 21 percent since chain 795, 29 November 2026; -704.23 and -70,423,260 before)
+- scenario A, IRR, percent a year: none (two rates set the NPV to zero after tax; -9.3, -9.2617, before)
 - scenario A, breakeven toll, USD per kW-month: 4.19 (4.1887)
 - scenario A, merchant tail, years: 0
 - months held of the 36: 36; a bad month: December 2024 (Stata prints the month as 2024m12), USD 475,477 for 100 MW
@@ -87,7 +87,7 @@ The mirror (`python replication/battery/replicate.py`): **22 of 22 inside the to
 | Debt coverage 0.67 | the ATB's lender coverage for PV, 1.275 | ATB 2025, financial cases | -0.605 | a merchant plant's twelve months do not pay a lender's coverage on 60 percent debt; the contract price below would |
 | Energy sold, 2,580 MWh per MW (29.5 percent) | Lazard's ERCOT solar, 24 percent; the monitor's 23.8 percent | Lazard June 2025; Potomac 2025 | +5.5 and +5.7 points | the fleet's own output over EIA-860M's nameplate, against an assumed plant and a year with 6 percent curtailed |
 | Contract price for 1.25 times coverage, USD 39.14 | Lazard's solar LCOE, USD 38 to 78 | Lazard June 2025, LCOE v18.0 | inside the range, at its low end | the contract pays debt and O&M only |
-| Breakeven PPA price, USD 61.50 (58.36 until chain 795, 29 November 2026) | the same, USD 38 to 78 | the same | inside the range | the PPA pays a 12 percent return as Lazard's cost does |
+| Breakeven PPA price, USD 56.47 (chain 795, 29 November 2026: 61.50 before tax; 58.36 until then) | the same, USD 38 to 78 | the same | inside the range | the PPA pays a 12 percent return as Lazard's cost does |
 | Gas peaker, 2025, USD 50.42 per kW | a combustion turbine's net revenue, USD 52.59 | Potomac 2025 | -2.17 | energy alone at the hub under the page's run rule, against energy and services at nodal prices |
 
 **Run it in Stata:**
@@ -105,7 +105,7 @@ log close
 - hours used for the capture price: 8736; price received 23.27; flat average 32.17; capture rate 72
 - annual debt payments, USD: 7,078,769; debt coverage: 0.67 (0.6689)
 - energy sold: 2,580 MWh per MW; contract price at 1.25 times: 39.14
-- NPV at the hurdle rate: -76.66 USD million for 100 MW; breakeven PPA price: 61.50 (58.36 until chain 795, 29 November 2026: the contract is paid on the energy the plant still makes)
+- NPV at the hurdle rate: -52.61 USD million for 100 MW; breakeven PPA price: 56.47 (chain 795, 29 November 2026: after federal income tax at 21 percent, -76.66 and 61.50 before tax; 58.36 until then: the contract is paid on the energy the plant still makes)
 - the worst month: 2024-02, USD 139,298.97 for 100 MW
 
 The mirror: **13 of 13 inside the tolerance.**
@@ -122,7 +122,7 @@ The mirror: **13 of 13 inside the tolerance.**
 |---|---|---|
 | The load | flat, 100 MW, at `LZ_NORTH`, buying every hour at the real-time price with no hedge | the page's default |
 | What is counted | market energy alone: no delivery, transmission, capacity or ancillary charge (Texas's delivery charges in their own table, never added) | the page's rule, said under the figure |
-| Power per GPU | 1.3 kW | NVIDIA DGX H100 datasheet: 8 GPUs, 10.2 kW maximum system power |
+| Power per GPU | 1.275 kW (1.3 until chain 795, 29 November 2026) | NVIDIA DGX H100 datasheet: 8 GPUs, 10.2 kW maximum system power |
 | Facility overhead ratio (PUE) | 1.56 | Uptime Institute, Global Data Center Survey 2024 |
 | Present value | 20 years at 9.6 percent, prices unchanged | Lazard's WACC (0.6 x 8 + 0.4 x 12); no cited term or forecast is held, so the plain defaults |
 
@@ -149,7 +149,7 @@ log close
 **Expected:**
 
 - the last twelve months: 2025-11 to 2026-10; market energy, a flat load: 34.07 USD per MWh (34.0714)
-- cost for 100 MW: USD 29,846,522; power per GPU-hour: 0.0691; GPUs that 100 MW powers: 49,310
+- cost for 100 MW: USD 29,846,522; power per GPU-hour: 0.0678; GPUs that 100 MW powers: 50,277 (at 1.275 kW a GPU since chain 795, 29 November 2026; 0.0691 and 49,310 before)
 - bought day-ahead, the same twelve months: 35.70
 - a bad month: 2026-08, 37.88 USD per MWh
 - hours at or above USD 1,000: 4; a flat 100 MW load paid USD 446,175 in them

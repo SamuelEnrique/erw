@@ -175,6 +175,9 @@ Run both ways on the same days (`warehouse/analysis/battery_caiso_rules.py`), th
 
 ## The grids in review: NYISO and SPP (session 86)
 
+**NYISO is in the table and not in the page's file since 30 November 2026** (the owner's yes of 30 November 2026, item 2 of `docs/reviews/for-samuel-2026-11-30.md`): its figures are computed from
+prices held for a license, so `review_snapshot` writes SPP alone and the page opens NYISO to nobody ("held, not shown: license needed").
+
 The model is extended to each grid whose energy and reserve prices are both public. After session 85 that is two more: **NYISO** and **SPP**. They are built and **in review**: written to a table of their own, `battery_stack_review_monthly`, so that `battery_stack_monthly` and every number on the live page stay exactly as they were. On the live page a visitor sees the two grids greyed, as before; with the internal cookie they open, read from `site/data/battery_stack_review.json` (the table's rows, written by the builder; a test checks the file is the table). The table is public and is held out of the live set (`live_set.yaml`, `catalogue_hold`) until a person releases it.
 
     python warehouse/derived/battery_stack.py --review-only --snapshot

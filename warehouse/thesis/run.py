@@ -52,6 +52,7 @@ import json
 import os
 import re
 import secrets
+import signal
 import sys
 import time
 import traceback
@@ -802,10 +803,17 @@ class Careful(tb.Researcher):
         except tb.Budget:
             self.log(f"  the ceiling of USD {self.max_usd:.2f} is passed at USD {self.cost:.4f}: the answer is kept, and no further stage starts")
 
+    on_stage = None      # chain 805: told each stage before it starts (one() writes it into the run's note, for the page)
+
     def guard(self, stage):
         need = STAGE_USD[stage] if stage in STAGE_USD else MARKET_USD[stage]      # session 169: the market run's stages
         if self.cost + need > self.max_usd:
             raise tb.Budget(f"{stage} needs up to USD {need:.2f} and USD {self.max_usd - self.cost:.4f} is left under the ceiling of USD {self.max_usd:.2f}; not started")
+        if self.on_stage is not None:
+            try:
+                self.on_stage(stage)
+            except Exception as exc:      # the page's progress line is never worth a run
+                self.log(f"  the stage could not be written to the run's row ({type(exc).__name__})")
 
 
 TREND_RULE = ("Each of the five trends must be about how the niche's own work is changing: a technology, a method, a data "
@@ -946,7 +954,7 @@ SMALL = "claude-haiku-4-5"         # the small model the site's gate and the Ask
 REPORT_VERSION = 2
 # What each stage of the market run may cost at most, rounded up from the small call measured on 9 October 2026 (the
 # session's spend plan, runs/session169/spend_plan.md): the spend a stage must find under the run's ceiling before it starts
-MARKET_USD = {"market research": 0.45, "market structure": 0.12, "market structure rest": 0.12, "series pick": 0.06, "market write": 0.12, "policy pick": 0.04}
+MARKET_USD = {"market research": 0.45, "market structure": 0.15, "market structure rest": 0.12, "series pick": 0.06, "market write": 0.12, "policy pick": 0.04}
 MARKET_STAGES = ("market research", "market structure", "market structure rest", "series pick", "market write", "policy pick")
 CONNECTOR_NOTE = "Connect PitchBook or Harmonic to fill this"
 COMPANY_COLUMNS = ["Company", "What it sells", "Founders", "Stage", "Raised", "Investors", "Founded", "Location", "Signal", "Source"]
@@ -967,7 +975,7 @@ SCHEMA_M1 = obj({
                   "out_of_scope": ARR(obj({"item": S, "why": S})),
                   "sub_segments": ARR(obj({"name": S, "what": S, "sources": IDS})),
                   "definitions": ARR(obj({"term": S, "meaning": S, "sources": IDS}))}),
-    "trends": ARR(obj({"title": S, "claim": S, "sources": IDS, "measure": S})),
+    "trends": ARR(obj({"title": S, "claim": S, "sources": IDS, "measure": S, "series": S})),      # series: chain 805, the [W..] id of the series the trend is about
     "timing": obj({"stage": {"type": "string", "enum": ["being installed", "deploying", "not clear from the sources"]},
                    "evidence": ARR(obj({"text": S, "sources": IDS}))}),
     "policy_fact": S,
@@ -979,18 +987,23 @@ SCHEMA_POLICY = obj({"fact": S, "actions": ARR(obj({"event_id": S, "why_it_matte
 
 NEUTRAL = ("The report is neutral: it describes the market and never argues which company or approach will win, never "
            "ranks companies and never recommends an investment.")
+# chain 805 (session 12407): the house style (docs/brand.md), in the report's own sentences; a source's title or a
+# quoted passage stays as it was published
+HOUSE = (" In the report's own sentences write \"datacenter\" as one word, and money as USD before the figure with \"per\" for a rate (USD 600 per kW, USD 1.2 billion), never a dollar sign.")
 MARKET_RESEARCH = (
     "Research this niche for an investor who is new to it, with web search. Find and cite: (1) what the niche is exactly: "
     "its definition, what is in scope and what is out, its sub-segments, and the terms a newcomer needs; (2) the five "
     "trends that most shape it now, each with the measurable statistic that shows it (what is measured, by whom, the "
-    "numbers over time), preferring trends that a public US statistic tracks over the years (the EIA, the BLS, the Census "
-    "Bureau, FRED) and naming that statistic; (3) where capital goes, from public sources only: federal and state programs, grants, loans, "
+    "numbers over time), preferring trends that a public US statistic tracks over the years (the EIA's, an ISO's, the "
+    "interconnection queues', the Census Bureau's) and naming that statistic; (3) where capital goes, from public sources only: federal and state programs, grants, loans, "
     "project finance, and funding rounds the press or the companies announced, with dates, amounts and who gave them; "
     "(4) the established companies (incumbents) the sources name as active in it; (5) the policy that bears on it; "
     "(6) the risks; (7) timing: whether the market is still being installed (research, pilots, first demonstrations) or "
     "already deploying at scale, with the evidence. " + NEUTRAL + " Do not search for lists of startups. Write notes: "
     "one fact per sentence, each cited, numbers exactly as the source gives them.")
 
+MARKET_SERIES = (
+    " Chain 805: choose the five trends among the activities the niche serves or depends on that one of the public series below measures over the years (its generation, capacity, drilling, queue, demand, price or emissions), and for each find what the sources say about that activity and why it matters to the niche, with numbers as the sources give them. Name the series by its id (for example W3). The list names series; it is not a source and holds no number.\n\nThe series:\n")
 
 def ask_json(r, what, system, user, schema, model=None, max_tokens=8000):
     """One call that answers JSON in the schema given, charged to the run (the cost ledger records it too)."""
@@ -1018,6 +1031,12 @@ def browse_url(s):
     if s["source"] == "FRED" and s["url"].startswith(sr.FRED_CSV):      # session 175: the series' own page, as FRED's citation names it
         return "https://fred.stlouisfed.org/series/" + s["url"][len(sr.FRED_CSV):]
     return s["url"]
+
+
+def us_geo(geography):
+    """Chain 805: is the geography asked for the United States (or not given)? Then the US series are offered first."""
+    g = (geography or "").strip().lower()
+    return not g or bool(re.search(r"(?<![a-z])(us|u\.s\.?|usa|united states|america)(?![a-z])", g))
 
 
 def pick_series(r, trends, cat, log):
@@ -1050,29 +1069,67 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
             f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
             "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
             "invent a company, a number, a round or an investor.")
+    # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
+    # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
+    cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
+    near = sr.narrow(cat, geography, n=80, us_first=us_geo(geography), primary=niche)
+    near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
+                           for i, e in enumerate(near, 1))
     r.guard("market research")
-    notes = r.research("research: the market", sysm, MARKET_RESEARCH, 8, erw_tools=False, model=SMALL)
+    notes = r.research("research: the market", sysm, MARKET_RESEARCH + MARKET_SERIES + near_lines, 8, erw_tools=False, model=SMALL)
     r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw}      # a paid answer is kept
+    # chain 805: the series the warehouse holds that share words with the niche and the notes, offered before the trends
+    # are written, so that a trend is one a real series can draw where the notes support it (the run of 4 December 2026
+    # at 09:23 UTC drew none of its five: they were market-report shares no public series measures)
     r.guard("market structure")
     m1 = r.structure("structure (scope, trends, timing)", (
         f"Niche: {niche}. Write the scope (definition; what is in scope and out; the sub-segments; the terms a newcomer needs "
         "with their meanings), exactly five trends (a short title; the claim in one or two sentences as the sources state it; "
-        "what statistic would measure it), the timing (is the market still being installed or already deploying, and the "
-        "evidence sentences from the notes), and one sentence on the policy that bears on it. " + NEUTRAL), notes, SCHEMA_M1, model=SMALL)
+        "what statistic measures it), the timing (is the market still being installed or already deploying, and the "
+        "evidence sentences from the notes), and one sentence on the policy that bears on it. " + NEUTRAL + HOUSE
+        + " Write exactly five trends. Prefer trends whose subject one of the series listed below measures over the years (the generation, "
+        "capacity, drilling, queue, demand, price or emissions of the activity the niche serves), where the notes support them. In each "
+        "trend's field series, write the id of the series that measures that trend's own subject, for example W3, or none. Never name a "
+        "series that measures something other than the trend's subject: a trend about funding, research, patents or companies is never "
+        "drawn with a generation, consumption or capacity series. Use each id once. Never state a number from this list: it names "
+        "series, it is not a source.\n\nThe series:\n" + (near_lines or "none")),
+        notes, SCHEMA_M1, model=None)       # chain 805: the run's writer model, which follows the list; the small one named no series in two runs of three
     m1["trends"] = m1["trends"][:5]
+    named = {}       # chain 805: the series each trend was written about, by the id it names (mapped here, in code)
+    for n, t in enumerate(m1["trends"], 1):
+        m = re.search(r"\bW(\d{1,3})\b", f"{t.get('series', '')} {t.get('measure', '')}")
+        if m and 1 <= int(m.group(1)) <= len(near) and near[int(m.group(1)) - 1]["id"] not in {v["id"] for v in named.values()}:
+            named[n] = {"id": near[int(m.group(1)) - 1]["id"], "why": "the series the trend was written about"}
+        t["measure"] = re.sub(r"\s*\[W\d{1,3}\]\s*", " ", t.get("measure", "")).strip()
+    log(f"  series named with the trends: {', '.join(f'trend {n}: {v['id']}' for n, v in sorted(named.items())) or 'none'}")
     r.partial["m1"] = m1
     r.guard("market structure rest")
     m2 = r.structure("structure (capital, incumbents, risks)", (
         f"Niche: {niche}. Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: the established companies the notes name as "
         "active in the niche; metric is \"Role in the niche\" and value is one line from the sources on what it does there. "
-        "Risks: what could go wrong for the market, each cited. " + NEUTRAL), notes, SCHEMA_M2, model=SMALL)
+        "Risks: what could go wrong for the market, each cited. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=SMALL)
     r.partial["m2"] = m2
-    # the series: the warehouse's first, then the EIA's; one classification call, then the pulls in code
-    cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
-    r.guard("series pick")
-    picks = pick_series(r, m1["trends"], cat, log)
+    # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
+    # trends (chain 805: the whole catalog is about 19,500 lines), then the pulls in code
+    trend_text = " ".join(f"{t['title']} {t['claim']} {t.get('measure', '')}" for t in m1["trends"])
+    offered = sr.narrow(cat, trend_text, us_first=us_geo(geography), primary=niche)
+    log(f"  series offered to the pick: {len(offered)} of {len(cat)}")
+    picks = dict(named)
+    rest = [n for n in range(1, len(m1["trends"]) + 1) if n not in named]
+    if rest:         # a trend written without a series is offered to the classification call, as before
+        r.guard("series pick")
+        used = {v["id"] for v in named.values()}
+        got = pick_series(r, [m1["trends"][n - 1] for n in rest], [e for e in offered if e["id"] not in used], log)
+        for k, v in got.items():
+            picks[rest[k - 1]] = v
     by_id = {e["id"]: e for e in cat}
+    # chain 805: a series is drawn beside a trend only when it names the trend's subject (series.shares_subject)
+    for n in list(picks):
+        e = by_id.get(picks[n]["id"])
+        if e is not None and not sr.shares_subject(m1["trends"][n - 1]["title"], e):
+            log(f"  trend {n}: {picks[n]['id']} does not name the trend's subject ({m1['trends'][n - 1]['title']!r}); the trend is not drawn")
+            del picks[n]
     count = series_count or sr.Count(None)
     series, pulls = {}, []
     for n, p in sorted(picks.items()):
@@ -1106,11 +1163,16 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     w = ask_json(r, "write: facts, timing, capital, incumbents", (
         "You write short, plain sentences for an investor's market report. Use only the numbers given in the material, "
         "copied exactly as written there (you may round a value to fewer digits, never change it). Never invent a number, "
-        "a company or a date. " + NEUTRAL + " No em dashes."),
+        "a company or a date. " + NEUTRAL + HOUSE + " No em dashes."),
         f"Niche: {niche}\n\nFor each trend write ONE sentence, the trend's Fact, that states the trend with its number: from "
         "the series when one is given (its latest value and the change over the years shown), else from the cited passages. "
         "Take every number from the series or the cited passages only, never from the claim alone: a number that is not "
-        "in them is not written. "
+        "in them is not written. Write a series' values rounded to whole numbers with thousands separators (1,503,310), or to "
+        "one decimal below 100, in the series' own unit; compare its latest value with an earlier year it holds that is not zero. "
+        "When a passage gives a figure for the same thing as the series in another unit or scope, write the series' figure and say "
+        "what the series counts; never set two figures that disagree side by side. When a series is given, every value of "
+        "its own measure in the Fact (each year's level, each change) is the series' value for that year; a passage's other "
+        "value for the same measure and year, even one close to it, is not written. "
         f"Then: timing, two sentences on whether the market is still being installed or already deploying ({tim['stage']}), "
         "from the evidence; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who they are.\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
@@ -1364,6 +1426,9 @@ def one(conn, run_id, niche, stage, geography, args, log):
     in_bucket, handle = False, None
     try:
         r = Careful(log, cap)
+        if conn is not None:      # chain 805: the stage reached, for the page's progress line (site/lib/thesis/progress.ts)
+            r.on_stage = lambda stage: conn.execute("update public.thesis_runs set note = %s where run_id = %s and status = 'running'",
+                                                    (f"stage: {stage}", run_id))
         state_dir = getattr(args, "state_dir", None) or STATE_DIR
         evidence_dir = getattr(args, "evidence_dir", None) or os.path.join(state_dir, "evidence")
         # session 147: the store is the private bucket when the service key is set (the runner has it), else the local file
@@ -1423,7 +1488,9 @@ def one(conn, run_id, niche, stage, geography, args, log):
         if conn is not None:
             fail(conn, run_id, "The run reached its spending limit before it finished. Nothing partial is shown.", usd)
         print(f"thesis run {run_id} STOPPED at its spending limit", file=sys.stderr)
-    except (Exception, SystemExit):      # SystemExit: a guard that refuses to start (the data lock) exits; the row must not stay "running"
+    # SystemExit: a guard that refuses to start (the data lock) exits; KeyboardInterrupt and SystemExit from stopped(): a run
+    # interrupted halfway (chain 805: a cancelled GitHub job sends SIGINT, then SIGTERM). The row must not stay "running".
+    except (Exception, SystemExit, KeyboardInterrupt):
         usd = r.cost if r is not None else 0.0
         trace = ip.redact(traceback.format_exc())
         log(f"run {run_id} FAILED after USD {usd:.4f}:\n{trace}")
@@ -1443,7 +1510,14 @@ def one(conn, run_id, niche, stage, geography, args, log):
     return usd
 
 
+def stopped(signum, frame):
+    """Chain 805: a run stopped from outside (the job cancelled, its time up) ends as a failure the page can show, not a
+    row left "running": SIGTERM is turned into SystemExit, which one() catches and records."""
+    raise SystemExit(f"stopped by signal {signum}")
+
+
 def main(argv=None):
+    signal.signal(signal.SIGTERM, stopped)
     ap = argparse.ArgumentParser(description="ERW Thesis Builder: one run for the page /thesis")
     ap.add_argument("--run-id")
     ap.add_argument("--queue", action="store_true")

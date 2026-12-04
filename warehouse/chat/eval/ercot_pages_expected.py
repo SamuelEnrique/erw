@@ -191,7 +191,8 @@ def flat_load(grid, region, market):
         done = [months[m] for m in months if m.startswith(y) and counted(months[m])]
         if done:
             years[y] = js_round(sum(r[0] for r in done) / sum(r[1] for r in done), 2)
-    return {"from": t[0], "to": t[-1], "usd_per_mwh": js_round(twelve, 2), "gpu_hour": js_round(twelve * 1.3 * 1.56 / 1000, 4), "years": years}
+    # session 12206 (chain 800): a GPU at the datasheet's 1.275 kW (Samuel's ruling of 29 November 2026, row 205; site/lib/datacenter.ts ASSUMED.gpu)
+    return {"from": t[0], "to": t[-1], "usd_per_mwh": js_round(twelve, 2), "gpu_hour": js_round(twelve * 1.275 * 1.56 / 1000, 4), "years": years}
 
 
 # ---- the capture price (site/data/seller/capture.json) -----------------------------------------------------------

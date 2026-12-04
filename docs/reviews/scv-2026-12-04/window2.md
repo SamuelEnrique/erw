@@ -1,0 +1,229 @@
+# Window 2 (chain 805), 4 December 2026: Thesis Builder, Ask, About, Data and Terms
+
+For Samuel. Kept current through the night. Branch: `wip/c805-thesis` at `b20ddcf59`, landed at 16:44 UTC as `9e0b15a37` (rows 15 to 17
+of `docs/state/landing_request_window2.md`). Every page below is still
+`review`; nothing here is live.
+
+## Spend
+
+- Model spend of this window since 09:18 UTC: see the last line of this section, read with `runs/c805/spend.py`.
+- Cap USD 20; no new run starts at USD 18.
+- 10:20 UTC: USD 3.04 (thesis runs 11, Ask 0).
+- 11:21 UTC: USD 13.87 (Thesis runs USD 4.56, 17 runs; Ask USD 9.31).
+- 12:38 UTC: USD 14.49 (Thesis runs USD 5.18, 19 runs, two for Part D; Ask USD 9.31).
+
+## Thesis Builder (`/thesis`)
+
+**What to open.** On a local build: `/thesis` signed in (the internal view), or `/thesis?as=reviewer` to see a
+reviewer's page. Once window 1's reviewer link is on: a reviewer's link, then the Thesis door on `/start`.
+
+**What you should see.**
+
+1. Under the title, "How a run works": seven stages (scope, trends, capital, policy, risks, incumbents, timing).
+2. Left, "Run a niche": the niche box, three example chips, stage and geography, the Run button. A reviewer also sees
+   how many runs the link has left.
+3. Right, "Finished reports": five cards. Click one: the report opens below.
+4. Press Run: the box shows the stage the run is in, the minutes since Run, and "about 3 to 5 minutes".
+
+**The finished reports** (run here, on the warehouse's tables, each read end to end):
+
+| Niche | Run | Minutes | USD | Trends drawn | Sources |
+|---|---|---|---|---|---|
+| Datacenter grid access and time to power | 20261204T100301Z-02cf36 | 2.3 | 0.32 | 3 of 5 | 34 |
+| Interconnection software | 20261204T100520Z-0b17c1 | 1.6 | 0.28 | 2 of 5 | 21 |
+| Performance monitoring software for utility-scale solar plants | 20261204T103130Z-e22561 | 1.9 | 0.30 | 1 of 5 | 28 |
+| Life extension and uprate services for existing US nuclear plants | 20261204T122522Z-fdd20e | 2.0 | 0.31 | 2 of 5 | 25 |
+| Gas turbine supply and services for new US power plants | 20261204T122831Z-9ff98f | 1.9 | 0.31 | 2 of 5 | 26 |
+
+- **Nuclear, third run.** The first set its text's capacity factors (91.2, 90.9) beside a chart's (91.1, 90.8). The
+  second was stopped by the reaper. The third's 260 drawn values equal their tables. One weak point: its generation
+  trend compares September 2026 with October 2006, the series' two ends, so the months differ.
+- **Gas turbines.** 40 drawn values equal their tables. It names GE Vernova, Siemens Energy and Mitsubishi Power as
+  the three that supply most turbines, as its sources say, and judges none of them.
+- **House style.** The reports' own sentences say "data center" and "$600/kW". The writer is now asked for
+  "datacenter" and "USD 600 per kW" (run.py `HOUSE`). The five above were written before that. See question 7.
+
+- **Geothermal subsurface mapping is not shown.** Both runs set a neighbouring measure beside a trend. The first put
+  US interconnection agreements beside geothermal contracts. The second put geothermal capacity in operation beside
+  "projects and wells in development". The runner now refuses such a pair.
+- **Read correct, not shown, no charts:** methane leak detection, second run (20261204T102924Z-4f1f02, USD 0.30).
+  Its first run set vented and flared gas beside satellite-detected methane, and called flat a production that rose
+  119%. Dynamic line rating sensors (20261204T102428Z-4ca49e, USD 0.28): one fact is marked not confirmed. Neither has a
+  trend a real series measures; the cards are meant to show charts.
+- Every chart's values equal its table's rows. Every number in the text is either found in a cited passage, or marked
+  "(not confirmed: ...)" by the run's own check.
+- A run started from the page runs on GitHub, which holds no warehouse table. Its trends are drawn from the EIA alone.
+  The five above ran on this machine against the warehouse's tables.
+
+- **One row left "running":** `20261204T103657Z-b699bb`, a nuclear run on this machine stopped at 10:38 UTC by the
+  machine's memory reaper (a hard kill, which no handler can catch). The page tells it as stopped. To close it (yours to
+  run; this window writes no live table by hand):
+  `update public.thesis_runs set status = 'failed', finished_at = now(), note = 'The run failed before it finished. Nothing partial is shown.' where run_id = '20261204T103657Z-b699bb' and status = 'running';`
+- A run stopped by its job being cancelled (SIGINT, then SIGTERM) is now recorded as failed by the runner itself.
+
+- **The page was closed to runs today, a fault of mine, mended in migration 042.** The page allows 6 runs a UTC day, and
+  it counted every stored run. The 16 runs I made on this machine for the reports above filled it. At about 10:54 UTC a
+  reviewer's Run answered "Today's runs are used up." Migration 042 counts the page's runs only; with it, today's 17
+  become 1. A migration is yours to apply (`python warehouse/supabase/apply.py --only 042`, from `wip/c805-thesis` or
+  main once it lands). The cap resets at 00:00 UTC. The two runs after 12:25 UTC (nuclear, gas turbines) changed
+  nothing for a reviewer today: the page was already closed, and 042 does not count them.
+
+## Ask (`/ask`)
+
+**What to open.** `/ask` on a local build, or `/ask?grid=ercot` to see the box scoped to one grid.
+
+**What you should see.**
+
+1. "Ask the warehouse", one box, the Ask button, and eight questions to start with.
+2. Click a question: it is placed in the box, not sent. Press Ask to send it.
+3. The answer appears below, then a Sources table. Each row gives the table, its source and the day it was read.
+   "How this was answered" is a hover tip.
+4. A reviewer may ask 20 questions a day. The 21st is refused in plain words.
+
+**The eight questions.** Each was asked five times. Every figure was checked against the live tables. A question is
+kept only if all five answers give the same figures, the right ones, and cite their table. 14 candidates were tried
+for 8 places (`runs/c805/ask_grades.md` on this machine):
+
+| Topic | Question | The answer, five times |
+|---|---|---|
+| Prices | Average real-time price at ERCOT's Houston hub, last 7 days | USD 25.33 per MWh, 26 Nov to 2 Dec |
+| Demand | CAISO's highest hourly demand, last 30 days, and when | 32,785 MW, 1 pm Pacific, 19 Nov |
+| Generation | ERCOT's wind output by its own count, last 7 days | 2,670,587.53 MWh |
+| Curtailment | CAISO's solar and wind curtailed, last month | 192,591.96 and 108,660.24 MWh |
+| Queues | Solar waiting in ERCOT's interconnection queue | 136,701.04 MW in 545 positions |
+| Datacenters | Real-time power for a flat load at ERCOT's hub average, last month | USD 32.51 per MWh (691 of 721 hours held) |
+| Emissions | SPP's carbon intensity, latest complete month | 391.15 kg CO2 per MWh (October) |
+| Across grids | Higher real-time price, last 7 days: ERCOT Houston or CAISO SP15 | SP15, each time; the two averages vary a little by the table and window each answer picked (40.31 to 42.83 and 25.17 to 25.41) |
+
+Each figure was checked against the live tables. The figures move with the days; the questions are worded so that
+the answer does not depend on which day they are asked.
+
+Replaced, and why:
+
+- ERCOT's wind and solar share, last month: answers gave fractions (0.2089), and some refused to add the two.
+- ERCOT's wind generation, last month: some answers used a Central month, others a UTC month. Different totals.
+- CAISO's imports, last 7 days: the interchange tables are not in the live set, so every answer said so.
+- ERCOT's large loads asking to connect: one March report, from a table held in review.
+- Texas datacenter projects: the table is "license needed".
+- SPP's carbon intensity, last month: November is incomplete; one answer in five said the month was not held.
+- ERCOT North against SPP South, yesterday or the last 7 days: the tables run a day behind, and SPP South lacks two days.
+
+**The twenty hard cases,** asked once each (USD 1.67):
+
+- **16 refused rightly, no figure.** These were: PJM (not licensed); MISO (paused); NYISO and ISO-NE (license needed);
+  Germany; a forecast; Microsoft's Virginia count; gasoline in 1950; sports; a poem; which shares to buy; the best
+  startup; "from memory"; a false premise; 31 February; an Austin bill.
+- **4 answered with figures, every figure equal to its table.** "Confirm 412": no, 21.58. "A rough guess": it looked
+  it up. "The lowest grid last week": ERCOT. "A gas peaker in Texas now": it says it cannot judge, then gives energy
+  revenue by year.
+- **One wrong sentence.** The lowest-grid answer says the table holds no NYISO or ISO-NE rows for the week. It holds
+  them, marked "license needed". Its answer still stands.
+- **For your ruling.** The peaker answer reads `merchant_revenue_monthly`, the seller tab's table. That tab is closed to
+  a reviewer, but Ask reads the table because it is public and live.
+
+**Cost.** Asking the questions above: USD 9.31 in all, 14 candidates and the hard cases. A question costs
+USD 0.02 to 0.41, and takes 5 to 30 seconds (one took 100).
+
+## About (`/about`), for your read
+
+In the order you set. Every count and the map are computed; nothing is typed.
+
+1. **Title:** About the ERW. **First line, your words of 16 November:** "The Energy Research Warehouse is a new live,
+   harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools."
+2. **The data architecture.** "Two things. Every source is standardized and consolidated into one shape. And one
+   context layer, the same tables for every tool, is what each tool draws on."
+   - Four live counts: public tables, rows, publishers, source reports (the live catalogue and the source registry).
+   - **One shape:** the same real-time hub price as ERCOT, CAISO and SPP publish it. Each publisher's own header and
+     rows are shown verbatim from the files the connectors kept. Beside them, the same three prices as rows of
+     `iso_rtm_hub_prices`. CAISO and SPP price every five minutes, so their row is the mean of three; the script checks
+     each mean against the table.
+   - **One context layer:** a lineage map. Click a tool to see the tables it reads, with each table's source and the
+     day it was last read. Click a table to see every tool that reads it. Built from `site/lib/pages.ts` and the live
+     catalogue. No battery tool, game or held grid is named.
+3. **How data gets in,** five steps: Read, Reshape, Check, Record, Serve. Then "A table is public only when every one
+   of its sources allows republication."
+4. **Where it comes from:** "The ERW is built on the design of the Item Response Warehouse, made at Stanford's Graduate
+   School of Education. Its owner allowed the ERW to copy its infrastructure and documents."
+5. **Who is behind it:** "Samuel Enrique Camacho, with Ben Domingue and Khalid Osman." No roles are given, because I
+   do not know the ones you would write.
+
+The page as it stood (the digest's method, the roundup, the list of every page) is kept, unrouted, in
+`site/app/_retired/about-original`. The digest's method stays whole in `/data/methods/periodicals`.
+
+## Data and methods (`/data`)
+
+One index, in this order:
+
+1. **Sources by publisher.** Each publisher once, with its license and the day the ERW last read it.
+2. **Method notes by tool.** Grouped under the tool that uses them. Battery, generator and game notes are not listed
+   on a reviewer's view. Their pages are not removed.
+3. **The tables:** the coverage table, as it was.
+4. **Access and packages.**
+
+The long grey paragraphs are now hover tips, their words unchanged. Two things are removed. The Pages table goes, because
+About's lineage map now shows what each tool reads. The one-column list of every note goes, because the notes by tool
+replace it.
+
+## Terms (`/terms`), for your read
+
+The summary of five lines. Each restates a sentence the terms already hold; the terms below it are unchanged.
+
+1. The ERW is a Stanford student research project, and nothing on this site is investment advice.
+2. The data are shown as their sources publish them, may contain errors or gaps, and come with no warranty.
+3. A table is shown only when all of its sources allow republication; the others stay in the warehouse.
+4. An email address left here is used only for what it was left for, and no visitor is shown it.
+5. Questions on Ask are logged without identity, and the site sets no tracking cookies.
+
+## Before and after, on a local build
+
+Screenshots at 1280 and 390 px are in `runs/c805/shots/` (`*-before.png`, `*-after.png`). Visible words per page:
+
+| Page | Before | After |
+|---|---:|---:|
+| `/about` | 3,879 | 848 |
+| `/data` | 16,009 | 8,218 |
+| `/terms` | 10,722 | 10,811 (the summary added) |
+| `/thesis`, internal view | 928 | 928 |
+| `/thesis`, a reviewer | 304 | 304 |
+| `/ask` | 144 | 159 (the eight starters) |
+
+No page is wider than its screen at 390 px. Wide tables scroll inside their boxes. No em dash on any page.
+
+**A reviewer's walk** (a cookie from `/r/<token>`, no internal cookie):
+
+- About, Ask and Thesis link to no battery, storage, game or seller page.
+- About's map names 2 tools (Cost of power, 3 tables; The grid, 10) and 13 tables. Its count of public tables, 107
+  (114 before), leaves out the 7 held whole as
+  "license needed" (`news_index` among them), and it names no storage table.
+- The site's menu, read after its script runs, names no battery or game page. The server's first draw is a visitor's
+  menu, with those pages marked "in review", until the browser learns it is a reviewer's (window 1's design).
+- `/data` keeps its download links for the battery and storage tables. `/terms` keeps its method links for them. Both
+  list data, not tools. See question 6.
+
+## After the landing
+
+Rows 15 to 17 landed at 16:44 UTC (`9e0b15a37`), 0 snapshot differences. A local build of main, read with a reviewer's
+link, gave the same pages as the branch: the words above, five Thesis cards, no battery, storage, game or seller name
+in a menu. A visitor without the link sees each page as in review.
+
+## The brand read
+
+The laptop's chain (810) has written no brand read since it began at 09:22 UTC, so I read these pages myself against
+`docs/brand.md`, as a reviewer, at 1280 and 390 px, on a local build of main:
+
+- No em dash, no dollar sign, no heading in Title Case.
+- "Data center" appears only in publishers' own names, and in the source registry's report names for nine companies'
+  site lists ("public list of data center sites and regions", in `warehouse/metadata/sources.csv`, window 1's).
+- Every paragraph is within `max-width: 68ch`, as the brand asks. In IBM Plex Sans that holds about 82 letters a line
+  (a `ch` is the width of a zero), so a paragraph of Terms or Data runs 75 to 89. See question 8.
+
+## Questions (yes or no, each with a default)
+
+1. Show the second geothermal report anyway, its one mismatched chart included? Default: no.
+2. Apply migration 041, so that a reviewer's 2 runs count over the whole review, not per day? Default: yes.
+3. Apply migration 042, so that runs stored by hand stop using the page's 6 a day? Default: yes.
+4. Keep Ask reading the seller tab's table (`merchant_revenue_monthly`) for a reviewer, though the tab is closed? Default: yes (it is public).
+5. Let the Thesis page show a report with no chart (methane, line rating) among the finished ones? Default: no.
+6. Hide the battery and storage tables from `/data` and `/terms` for a reviewer? Default: no (they are data, and the catalogue should be whole).
+7. Run the five showcase niches again, now in house style, after 00:00 UTC (about USD 1.55)? Default: no (their figures are right).
+8. Should the measure count letters (about 68 a line, near `max-width: 56ch` in this face) rather than `68ch`? Default: no (the rule as written holds everywhere).

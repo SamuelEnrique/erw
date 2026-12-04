@@ -73,7 +73,7 @@ class TheDoFile(unittest.TestCase):
             a = json.load(f)
         with open(os.path.join(REP, "assumptions.csv"), encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
-        self.assertEqual(len(rows), 10)
+        self.assertEqual(len(rows), 11)   # chain 795: the federal income tax rate
         for r in rows:
             self.assertEqual(float(r["value"]), float(a[r["name"]]["value"]), r["name"])
 
@@ -82,7 +82,8 @@ class TheDoFile(unittest.TestCase):
             p = json.load(f)
         with open(os.path.join(REP, "page_figures.csv"), encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
-        self.assertEqual([(r["field"], float(r["page"])) for r in rows], [(x["field"], float(x["page"])) for x in p["figures"]])
+        page = lambda v: None if v in (None, "none") else float(v)   # chain 795: the IRR after tax is the page's "none"
+        self.assertEqual([(r["field"], page(r["page"])) for r in rows], [(x["field"], page(x["page"])) for x in p["figures"]])
 
 
 if __name__ == "__main__":

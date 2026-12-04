@@ -1,7 +1,7 @@
 import { Num } from "@/components/Num";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { shown } from "@/lib/format";
-import { SourceLine } from "@/components/tool/ToolPage";
+import { SourceLine, Tip } from "@/components/tool/ToolPage";
 import snapJson from "@/data/grid_network.json";
 import indexJson from "@/public/network/daily_index.json";
 import { TABLE as SUPPLY_TABLE, supplyOf, type Supply } from "@/lib/basupply";
@@ -66,18 +66,23 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
   const hourName = (t: string) => `${t.slice(0, 13).replace("T", " ")}:00 UTC`;
   return (
     <div data-grid-network="1">
-      <p className="mb-4 max-w-3xl text-base leading-relaxed">The {snap.nodes.length} balancing authorities that report to EIA-930 and the power they exchange. Watch a story, replay any day since {index.first.slice(0, 4)}, or
-          click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.</p>
+      {/* session 12205 (chain 800, part C 4): what the view does is a hover tip; the one line names what is drawn */}
+      <p className="mb-4 max-w-3xl text-base leading-relaxed">The {snap.nodes.length} balancing authorities that report to EIA-930 and the power they exchange.<Tip label="this view" id="net-intro">Watch a story, replay any day since {index.first.slice(0, 4)}, or
+          click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.</Tip></p>
       <BaRegions value={regions}>
       <Network snap={snap} supply={supply} live={extras} v3={{ index, complete }} page={{ keep, node, shape }} />
       </BaRegions>
       {/* session 266: the two-day lag, under the chart, computed from the snapshot (net|lag in lib/network.ts) */}
       {(() => { const shownHour = complete.hour ?? newest; const lag = Math.round((Date.parse(snap.built) - Date.parse(shownHour)) / 3_600_000);
         // session 299 (the owner's ruling 3c of 18 October 2026): both ages: against the snapshot's refresh (checkable, the key) and against the clock when this page was drawn (not a key: the clock is not a table)
-        const drawn = new Date(); const clockLag = Math.round((drawn.getTime() - Date.parse(shownHour)) / 3_600_000); return (
+        const drawn = new Date(); const clockLag = Math.round((drawn.getTime() - Date.parse(shownHour)) / 3_600_000); return (<>
         <p className="mt-3 max-w-3xl text-sm" data-network-lag={lag} data-network-clock-lag={clockLag}>The newest hour shown, {hourName(shownHour)}, began <Num check={`net|lag|${shownHour}|${snap.built}`} raw={lag}>{shown(lag)}</Num> hours before
-          this week&apos;s latest hourly refresh ({utc(snap.built)}), and {shown(clockLag)} hours before this page was drawn ({utc(drawn.toISOString())}): EIA-930 publishes a balancing authority&apos;s interchange for a local day on the second morning after it, so the network runs about two days behind the clock.</p>
-      ); })()}
+          this week&apos;s latest hourly refresh ({utc(snap.built)}), and {shown(clockLag)} hours before this page was drawn ({utc(drawn.toISOString())}).<Tip label="why the network runs behind" id="net-lag">EIA-930 publishes a balancing authority&apos;s interchange for a local day on the second morning after it, so the network runs about two days behind the clock.</Tip></p>
+        {/* session 12205 (chain 800, part C 3): when EIA's API is down (26 to 27 November and 2 to 3 December 2026, queue/summary/2026-12-04-hourly-network-failures.md)
+            the view keeps the last good hour; past three days behind the clock, or from the daily copy, the page says so in plain sight */}
+        {clockLag > 72 || from !== "storage" ? <p className="mt-1 max-w-3xl text-sm" role="status" data-network-stale={from}>
+          {from !== "storage" ? "The hourly copy could not be read, so this is the daily copy" : "EIA has published nothing newer"}: {hourName(shownHour)} is the last good hour held.</p> : null}
+      </>); })()}
       {grid ? (shape === "gravity"
         ? <GravityFigures snap={snap} hour={shownHour(snap, complete)} grid={grid} live={extras} />
         : <NetworkFigures snap={snap} hour={shownHour(snap, complete)} grid={grid} live={extras} />) : null}

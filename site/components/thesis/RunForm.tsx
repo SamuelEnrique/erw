@@ -13,8 +13,11 @@ import { useRef, useState, type FormEvent } from "react";
 import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, RUN_ANYWAY, gate, refusalWords } from "@/lib/thesis/niche";
 
 type Refusal = { message: string; suggestions: string[] };
+/** Chain 805: a reviewer's Run box (lib/thesis/access.ts): no "Run anyway"; the runs left over the review when the
+ *  database counts them (migration 041, `used`), else the number a day the link allows; a preview starts no run. */
+export type ReviewerBox = { preview: boolean; cap: number; perDay: number; used: number | null } | null;
 
-export function RunForm() {
+export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
   const router = useRouter();
   const box = useRef<HTMLInputElement>(null);
   const [niche, setNiche] = useState("");
@@ -40,7 +43,7 @@ export function RunForm() {
     const f = new FormData(e.currentTarget);
     const asked = String(f.get("niche") ?? niche).replace(/\s+/g, " ").trim();      // the box as it stands, whatever set it
     setSaid("");
-    if (!anyway && asked.length >= 8) {
+    if ((!anyway || reviewer) && asked.length >= 8) {
       // the rules, here as in the route: a refusal the table answers needs no request
       const g = gate(asked);
       if (g.verdict === "refuse" && g.suggestions.length) {
@@ -48,12 +51,12 @@ export function RunForm() {
         return;
       }
     }
-    const body = { niche: asked, stage: String(f.get("stage") ?? ""), geography: String(f.get("geography") ?? ""), ...(anyway ? { run_anyway: true } : {}) };
+    const body = { niche: asked, stage: String(f.get("stage") ?? ""), geography: String(f.get("geography") ?? ""), ...(anyway && !reviewer ? { run_anyway: true } : {}) };
     setBusy(true);
     try {
       const res = await fetch("/api/thesis/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), cache: "no-store", credentials: "same-origin" });
       if (res.status === 404) {
-        setSaid("The internal view is not open in this browser.");
+        setSaid(reviewer ? "This review link is not open in this browser." : "The internal view is not open in this browser.");
         return;
       }
       const r = (await res.json().catch(() => null)) as { ok?: boolean; run_id?: string; reason?: string; refused?: boolean; suggestions?: unknown } | null;
@@ -75,39 +78,52 @@ export function RunForm() {
     }
   }
 
-  const input = "w-full border border-rule bg-white px-2 py-1.5 text-sm text-ink focus:border-accent focus:outline-none";
-  const chip = "border border-rule bg-white px-2 py-0.5 text-left text-xs text-ink hover:border-accent";
+  const input = "w-full border border-muted bg-white px-2 py-1.5 text-base text-ink focus:border-accent focus:outline-none sm:text-sm";
+  const chip = "border border-rule bg-white px-2 py-1 text-left text-xs text-ink hover:border-accent";
+  const left = reviewer && reviewer.used !== null ? Math.max(0, reviewer.cap - reviewer.used) : null;
+  const closed = !!reviewer && (reviewer.preview || left === 0);
   return (
-    <form onSubmit={send} className="grid gap-3 sm:grid-cols-[minmax(0,3fr)_minmax(0,1fr)_minmax(0,1fr)_auto] sm:items-end" data-thesis-form="1">
-      <label className="block min-w-0 text-xs text-muted">{NICHE_LABEL}
+    <form onSubmit={send} className="grid gap-3" data-thesis-form="1" data-thesis-form-for={reviewer ? "reviewer" : "internal"}>
+      <label className="block min-w-0 text-sm font-medium">{NICHE_LABEL}
         <input ref={box} name="niche" type="text" required minLength={8} maxLength={400} autoComplete="off" placeholder={NICHE_PLACEHOLDER} value={niche}
-          onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={`mt-0.5 ${input}`} />
+          onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={`mt-1 ${input}`} />
       </label>
-      <label className="block min-w-0 text-xs text-muted">Stage <span className="text-[10px]">(optional)</span>
-        <input name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={`mt-0.5 ${input}`} />
-      </label>
-      <label className="block min-w-0 text-xs text-muted">Geography <span className="text-[10px]">(optional)</span>
-        <input name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={`mt-0.5 ${input}`} />
-      </label>
-      <button type="submit" disabled={busy} className="border border-accent bg-accent px-4 py-1.5 text-sm font-semibold text-white disabled:opacity-60" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
-      <div className="sm:col-span-4">
-        <p id="thesis-niche-help" className="text-xs text-muted" data-thesis-help="1">{NICHE_HELP}</p>
-        <p className="mt-1.5 flex flex-wrap items-center gap-1.5" data-thesis-examples="1">
-          {NICHE_EXAMPLES.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-example={x}>{x}</button>)}
-        </p>
+      <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
+      <p className="flex flex-wrap items-center gap-1.5" data-thesis-examples="1">
+        {NICHE_EXAMPLES.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-example={x}>{x}</button>)}
+      </p>
+      <div className="grid grid-cols-2 gap-3">
+        <label className="block min-w-0 text-sm font-medium">Stage
+          <input name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={`mt-1 ${input}`} />
+        </label>
+        <label className="block min-w-0 text-sm font-medium">Geography
+          <input name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={`mt-1 ${input}`} />
+        </label>
       </div>
+      <button type="submit" disabled={busy || closed} className="min-h-11 border border-accent bg-accent px-4 py-2 text-sm font-semibold text-white disabled:opacity-60" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
+      {reviewer ? (
+        <p className="text-xs" data-thesis-left={left === null ? "day" : left}>
+          {reviewer.preview ? "Preview: this box starts no run."
+            : left === 0 ? `This link has started its ${reviewer.cap} runs.`
+            : left !== null ? `${left} of ${reviewer.cap} runs left with this link.`
+            : `This link starts up to ${reviewer.perDay} runs a day.`}
+          {" "}A run takes about 3 to 5 minutes; the report opens here.
+        </p>
+      ) : null}
       {refusal ? (
-        <div role="alert" className="border border-accent bg-panel px-3 py-2 text-sm sm:col-span-4" data-thesis-refused="1">
+        <div role="alert" className="border border-accent bg-white px-3 py-2 text-sm" data-thesis-refused="1">
           <p>{refusal.message}</p>
           <p className="mt-1.5 flex flex-wrap items-center gap-1.5" data-thesis-suggestions={refusal.suggestions.length}>
             {refusal.suggestions.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-suggestion={x}>{x}</button>)}
           </p>
-          <label className="mt-2 flex w-fit items-center gap-1.5 text-xs text-muted">
-            <input type="checkbox" checked={anyway} onChange={(e) => setAnyway(e.target.checked)} data-thesis-anyway="1" />{RUN_ANYWAY}
-          </label>
+          {reviewer ? null : (
+            <label className="mt-2 flex w-fit items-center gap-1.5 text-xs text-muted">
+              <input type="checkbox" checked={anyway} onChange={(e) => setAnyway(e.target.checked)} data-thesis-anyway="1" />{RUN_ANYWAY}
+            </label>
+          )}
         </div>
       ) : null}
-      {said ? <p role="alert" className="text-sm text-accent sm:col-span-4" data-thesis-said="1">{said}</p> : null}
+      {said ? <p role="alert" className="text-sm text-accent" data-thesis-said="1">{said}</p> : null}
     </form>
   );
 }

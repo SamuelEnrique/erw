@@ -498,6 +498,8 @@ def figures(repo, base, key):
         k = pkey(prof)
         for rid in ROWS + [f"ercot:{n['id']}" for n in chosen]:
             grid, region = rid.split(":", 1)
+            if grid not in index["grids"]:   # a grid held for a license (index.json's blank): no price of it is in the files
+                continue
             node = grid == "ercot" and not region.startswith(("HB_", "LZ_"))
             behind = index["grids"][grid]["std_hours_behind_utc"]
             reg = NODE_HUB if node else region

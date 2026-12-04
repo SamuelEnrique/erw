@@ -24,3 +24,58 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - For Samuel, each with its default taken: the items of `docs/state/note_2026-11-29_data_c790.md` and `docs/state/note_2026-11-28_data_c760.md`, "For Samuel".
 
 ## Part A: the desk
+- Desk, gate 1 (session 12200): `wip/c800-g1` = origin/main + `wip/c795-heldout2` (it holds `wip/c790-g8gen`: rows 203 to 208 and the generator build) + rows 211 to 217, 219, 220, 221 + `wip/c790-films2`; eleven merges, no conflict. Head `421246fdc`, in its gate (`runs/c800/gate.sh`, port 3801) since 09:23 UTC. Rows 209 and 210 landed on 30 November. No other landing request file holds a requested row.
+
+## Part B: the reviewer link
+
+- B 1 to 7 built (session 12201): `site/lib/reviewer.ts`, the door in `site/proxy.ts`, `/api/reviewer`, the reviewer's menu and links, visits by label on `/internal/usage`, `scripts/reviewer_token.py`; node tests 9 of 9, `tests/test_session12201_reviewer.py` 9 of 9, the menu's and curtain's tests pass. On `wip/c800-reviewer` (`c65cd029f`), stacked on gate 1. B 8 in the note. B 9 (the privacy line) next, with part E.
+- B 9: the privacy line drafted on the review page `docs/reviews/scv-2026-12-04.md` (question 3, default no). B 7 (the link tried with the switch on) waits for a local build.
+
+## Part A, gate 1 (continued)
+
+- Gate 1 at `421246fdc` failed its suite at 09:45 UTC (12277 tests, 2 failures): test 6111 (deal_counterparties holds 532 companies on this machine, the keys said 527; forecast_tool_parameters gained three technologies) and `test_ready_data_impossible` (row 213's test expected no live page; the four demo pages are live since session 11808). Mended in `wip/c800-g1` (keys recomputed, cp01's withheld line moved, the test names the four pages); 34 tests pass. Gate 1b at `5ca5f5497` in its gate since 09:47 UTC (port 3851).
+- Gate 1b: suite passed (12277 tests, 10:07 UTC), build, check-values passed (floors met with "license needed"); check-routes failed at 10:15 UTC on one line: the menu no longer names the Digest, Roundup and Email (row 217 takes the header's three buttons out while the newsletters are paused). check-routes mended (`7456bc621`: the paused aside group is not asked for); 504 tests pass. Gate 1c at `864f39ba7` since 10:17 UTC (port 3852). On gate 1b's server, the words before part D (1280 px): `/cost-of-power` 4,227 words, All grids 6,947, the Network view 1,511, the Mix view 3,245; at 390 px 4,221 and 1,504 (`runs/c800/words_before/`, screenshots there).
+
+## Part C: the Grid tool
+
+- C 3 and C 4 (session 12205, `521426c23` on `wip/c800-reviewer`): the Network view's intro and its lag explanation are hover tips; the newest hour shown stays on the face; past three days behind the clock, or on the daily copy, a status line says the hour shown is the last good hour held. C 5 (the battery switch, story and link hidden for a reviewer) built in session 12203. C 1, C 2 (figures against tables, the stranger's walks) wait for a local build.
+
+## Part D: the Datacenters page
+
+- D 2, first pass (session 12204, `c02e8be6a` and `dfafa97ad`): the lead and ten grey paragraphs of the page, and the three answers' notes, are a short label with a hover tip each; no figure moves; 329 and 67 tests pass. The word counts before and after, the screenshots, D 4 (figures for five loads) and the walks wait for a local build. D 1 (`wip/c795-datacenter`, `wip/c795-allgrids`) next.
+
+## Part F
+
+- The hourly network job's failures of 20 November to 4 December: `queue/summary/2026-12-04-hourly-network-failures.md` (`19cfdf70b`). 46 failed runs and 2 retries, every one api.eia.gov's (HTTP 503, 504, its edge's error page), in two outages of most of a day (26 to 27 November, 2 to 3 December). Default: left as it is.
+
+## Session 12206 (11:00 to 11:20 UTC)
+
+- Gate 1c passed every check (10:40 UTC; its cleanup failed on an unregistered worktree, removed by hand); landing 1 (`fa81334b6`) pushed to `task/c800-g1` at 10:50 UTC, before-snapshot `c800-L1-before`; GitHub's checks still running at 11:20 UTC.
+- The reviewer branch built locally (port 3861) and walked at 1280 and 390 px as a reviewer (`runs/c800/walk_1280.out`, `walk_390.out`): no sideways scroll; every shut address shut; `/data/methods` had no index (now: method notes open under it; window 2 redirects the index to the Data page).
+- From the walk: the held grids' choices hidden for a reviewer (Grid picker, Select grids chips, the hourly operator list, the Datacenters grid list), `050bf2542`, `316f700bc`, `b2338f5e4`. EIA's public figures for those grids stay.
+- The start page's six doors tried as a reviewer (`runs/c800/doors.out`): Grid, Datacenters, Ask, Research and About work as written; Thesis waits for window 2's branch; Research's newest finding is a battery one (the laptop's, on the review page).
+- The full suite with node on the reviewer branch: 12307 tests, 18 failures, 15 of them failing in main too (node tests the gate skips); the three of the branch mended (`ba2faa093`: the events pin rewritten for "license needed", the Ask questions' GPU at 1.275 kW).
+- Window 2 asked window 1 to apply migration 042 (Thesis day count); declined (a migration is Samuel's); on the review page.
+- Reviewer gate at `56a1ef571` (gate 1's three last commits merged in) since 11:15 UTC, port 3871.
+- Part F, the data machine's daily push: refused on 30 November and 2 December (`wip/red-dm-2026-11-30`, `-12-02`), not run on 3 December (the GitHub daily held the lock till 19:43 UTC); main's page files are those of 29 November. The failures: test 183 and the companies' count (mended by gate 1, rows 221 and the g8gen hub files) and `test_audit_problems_3`: a real fault, the trade matrix read 2026 as a whole year with one day of December. Mended on `wip/c800-dmtests` (`0b6aa2a99`): the newest month counts only when complete; the test reads its key from the day's file. To land before the data machine's run at 17:00 UTC. The refused commits are superseded by the next run's and are not replayed.
+- Chain 790's hub gaps: CAISO real time 16 November and ERCOT day-ahead 8 November still lacking (reasons as chain 790 wrote: a whole-window market; ERCOT no longer lists the days). Left. The card renderer's docstring is Research's (the laptop's).
+- Pre-existing, left: 15 node tests fail in main's checkout with node_modules present (Ask fixtures 137, 143, 148, 156, 161, 168_ask "a read that was not recorded"; 1137, 1880, 1898, 7203, 7534, 7601, 8430, 8901). They skip at the gate and on GitHub (no node_modules). Window 2 found the same five Ask ones independently.
+
+## Session 12206, continued (11:30 to 12:35 UTC)
+
+- Landing 1 landed (`d2c9d8f72`, 11:48 UTC): the snapshots differ only by the header's three newsletter buttons (row 217), on all 29 pages, expected. Rows 203 to 208 and 211 to 221 marked landed. Its after-landing rebuilds: the note's To finish (the loader refused: this machine's tables behind main's coverage; memory 500 MB free; tonight's two daily runs carry the landed code).
+- Landing 2 landed (`2c60aa585`, 12:27 UTC; gate `56a1ef571` passed every check, its suite 12,294 tests): 0 differences; a stranger gets the in-review page.
+- Landing 3 (`wip/c800-dmtests`, gate `566e451ee` passed every check, 12,280 tests) on GitHub since 12:23 UTC.
+- Both gates' cleanup failed on `git worktree remove` (exit 255) after every check passed; removed by hand (robocopy /MIR) each time.
+- Window 2's menu finding (battery names in a reviewer's menu) was the server's visitor render read by curl, retracted; a GateRestore guard added anyway (`1bfc4de3e`, not landed). Marking the page a reviewer's before it paints needs an inline script, which tests 5153 and 177 forbid: reverted, the gap written on the review page.
+- Memory: watchers reaped at about 500 MB free (11:37 UTC); the reviewer server on 3861 stopped; 6.2 GB free after.
+- Landing 3 landed (`61d0c1789`, 13:07 UTC; deployed 13:11): 0 differences. The data machine's run at 17:00 UTC is the first with the trade matrix's fix and gate 1's test mends; its push to be read after (part F).
+- Window 2's rows 15 to 17 (head `b20ddcf59`, desk copy `wip/w2-c805-thesis`): gate at 12:44 UTC passed the suite (12,307), the Ask replay and the build; check-values failed on 3 values of one MISO interchange hour (575 in Supabase, 579 drawn) that the hourly network job revised at 13:05 during the gate. Not the branch. Gate again at 14:10 UTC (clear of the :05 job), push at 16:15 UTC.
+- The /policy floor (10) fails in every gate since gate 1: `policy_actions` is held (row 218) and the page says "license needed"; land_check accepts it (floors met with "license needed"). The floor file could say so; left.
+- C 1 and D 4, the figures against the tables (the reviewer gate's check-values, `runs/land_check/56a1ef571.../check_values.out`, 11:42 UTC): 15,390 of 15,390 values match Supabase. The Grid tool: the Lower 48 (`/grid`) 32, ERCOT 27, CAISO 38, SPP 32 across their tabs; the Datacenters page and All grids 3,081, among them the default load and the four more (ERCOT 500 MW 200 hours off at real time 84; SPP 50 MW flat day-ahead 33; CAISO 1,000 MW 10 percent off at real time 26; ERCOT 100 MW 20 percent shifted day-ahead 68). No figure moved in part D.
+- Worktrees `erw-c800-g1` and `erw-c800-dm` removed (landed; their ignored files were test leftovers); drive C 21 GB free.
+- Window 2's rows 15 to 17: second gate on `05fb22a17` (b20ddcf59 with main) passed every check at 13:47 UTC (suite 12,310; check-values clear of the :05 job). Push to `task/c805-thesis` at 16:15 UTC (no landing from 14:00 to 16:15), with snapshots.
+- Window 2's head (`05fb22a17`) built locally (port 3862) and walked as a reviewer at 1280 and 390 px (`runs/c800/walk_w2_1280.out`, `walk_w2_390.out`): 15 of 15 pages without sideways scroll, every shut address shut; `/ask` is its own page, `/thesis` opens with its Niche field and Run button, `/data/methods` goes to `/data`; About and Data now name few battery words (1 and 1). The start page's six doors all match their pages (`runs/c800/doors_w2.out`); no question asked and no run started (model spend USD 0). `/demos` is open to everyone (live since 30 November).
+- Landing 4 landed (`9e0b15a37`, merged 16:44 UTC, deployed 16:48; window 2's rows 15 to 17, gate `05fb22a17`): `c800-L4-before` and `c800-L4-after`, 0 differences; `/thesis`, `/ask`, `/about` show the in-review page to a stranger. Rows 15 to 17 marked landed in `landing_request_window2.md`.
+- The data machine's daily (Windows task, 17:00 UTC, `lock.py run --wait 60`): GitHub's daily run of today (47349299702, from 14:00 UTC) still holds the data lock at 16:50 UTC; its runs of 1 to 3 December ended 16:40 to 18:30 UTC. On 3 December the data machine's run gave up at 18:00 and nothing was built or pushed. Plan: at 18:01 UTC, if GitHub still holds the lock, start the same command by hand with `--wait 180`; if the scheduled run holds it, leave it.
+- GitHub's daily (47349299702) pushed `e033345d6` and released the lock about 17:17 UTC; the data machine's scheduled run took it at 17:17 and runs (no hand start needed). Row 218 by the daily's loads, read with the public key at 17:27 UTC (counts only): `energy_deals`, `datacenter_projects`, `nyiso_dam_zone_prices`, `isone_rtm_zone_prices` 0 public rows (held whole); `policy_actions` 2,165 to 2,138 (the PUCT's rows held), `iso_dam_hub_prices` 9,101 public (MISO's held). The rest after the data machine's run: `load.py --dry-run` and `held_public.py --list`.

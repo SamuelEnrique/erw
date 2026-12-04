@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { DOCS, renderRoundup, weeklyWeeks } from "@/lib/markdown";
+import { NEWSLETTERS_PAUSED } from "@/lib/pages";
 
 export const revalidate = 3600;
 export const metadata: Metadata = { title: "ERW's Roundup" };
@@ -21,6 +22,7 @@ export default function RoundupIndex() {
   const newest = weeks[0];
   return (
     <Brand>
+    {NEWSLETTERS_PAUSED ? <p className="mb-4 text-sm" data-newsletters-paused="roundup">Paused: no Roundup is written for now. The newest, {newest}, is below.</p> : null}
     <div className="grid gap-8 lg:grid-cols-[1fr_14rem]">
       {/* session 10235 (docs/reviews/digest-model-audit-2026-11-26.md, finding 1): drawn as /roundup/<week> draws it,
           with renderRoundup (the hold of a held grid's cells, rows 94 and 108; the source trail; the fold). With render,

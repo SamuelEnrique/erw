@@ -178,15 +178,16 @@ class TheHold(unittest.TestCase):
 
     def test_the_tables_behind_a_live_page_are_held(self):
         for t in self.LIVE:
-            self.assertIn(t, ih.HELD)
-            self.assertFalse(ih.applies(t), t)
+            self.assertIn(t, ih.HELD_UNTIL_RULED)   # Samuel's ruling of 30 November 2026: no longer held
+            self.assertTrue(ih.applies(t), t)
         for t in ("generation_mix_hourly_profile", "eia930_demand_growth", "shoulder_hours_monthly", "flex_alert_effects"):
             self.assertTrue(ih.applies(t), t)
 
     def test_a_held_builder_writes_what_it_wrote(self):
         x = sample("pjm")
         for t in self.LIVE:
-            self.assertIs(ih.screen_extract(x, t), x, t)                    # the extract as it came: no hour blanked
+            y = ih.screen_extract(x, t)   # Samuel's ruling of 30 November 2026: the rule applies outside a trial build too
+            self.assertTrue(np.isnan(y["demand_mwh"][(x["ts_utc"] == "2021-10-19T03:00:00Z").to_numpy()].iloc[0]), t)
 
     def test_a_trial_build_applies_it(self):
         os.environ["ERW_SCREEN_TRIAL"] = "1"
@@ -235,7 +236,7 @@ class TheHydroGap(unittest.TestCase):
         self.assertTrue((pd.to_numeric(y["net_generation_mwh"][~gap]) == pd.to_numeric(x["net_generation_mwh"][~gap])).all())
         self.assertTrue(y["demand_mwh"].equals(x["demand_mwh"]))               # demand does not rest on generation by source
         self.assertIs(ih.without_hydro_gap(x, "pjm", None), x)                 # another grid: as it came
-        self.assertIs(ih.without_hydro_gap(x, "ciso", "event_window_daily"), x)   # held, outside a trial build: as it came
+        self.assertTrue(ih.without_hydro_gap(x, "ciso", "event_window_daily")["net_generation_mwh"][gap].isna().all())   # Samuel's ruling of 30 November 2026: applied outside a trial build
         s = src("warehouse", "derived", "event_window.py")
         self.assertEqual(s.count("impossible_hours.without_hydro_gap("), 2)
 
@@ -344,10 +345,12 @@ class TheRegister(unittest.TestCase):
         self.assertEqual((gap["first"], gap["last"]), ("2019-10-01", "2020-08-24"))
         self.assertIn("7,869", " ".join(gap["evidence"].split()))
 
-    def test_a_fault_behind_a_live_page_is_held_not_fixed(self):
+    def test_the_faults_that_waited_for_a_person_are_approved(self):
+        # Samuel approved the rule on 30 November 2026: the six were held_for_approval until then
         for fid in ("eia930_pjm_impossible_demand_hours", "eia930_nyiso_zero_demand_hours", "eia930_ciso_impossible_demand_hours",
                     "eia930_spp_impossible_demand_hours", "eia930_ciso_no_hydro", "eia930_unadjusted_values_in_the_billions"):
-            self.assertEqual(self.by[fid]["resolution"], "held_for_approval", fid)
+            self.assertEqual(self.by[fid]["resolution"], "fixed", fid)
+            self.assertIn("Samuel approved it on 30 November 2026", " ".join(self.by[fid]["resolution_reason"].split()), fid)
 
     def test_the_sites_copy_counts_them(self):
         f = json.loads(src("site", "data", "data_faults.json"))

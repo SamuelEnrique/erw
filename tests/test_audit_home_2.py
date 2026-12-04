@@ -24,7 +24,10 @@ class TheAnalysisLine(unittest.TestCase):
         run = src("warehouse", "thesis", "run.py")
         self.assertIn("COMPANY_SEARCH = False", run)
         self.assertIn("Research this niche for an investor who is new to it, with web search.", run)
-        self.assertIn("if (!(await internalOk((await cookies()).get(COOKIE)?.value))) notFound();", src("site", "app", "thesis", "page.tsx"))
+        # chain 805: the internal view, or a reviewer let in by chain 800's link (site/lib/thesis/access.ts); nobody else
+        page = src("site", "app", "thesis", "page.tsx")
+        self.assertIn("const viewer = await viewerOf(await cookies(), asked ?? null);", page)
+        self.assertIn("if (!viewer) notFound();", page)
 
     def test_the_line_says_so(self):
         line = re.search(r'  Analysis: "([^"]+)",', src("site", "app", "page.tsx")).group(1)

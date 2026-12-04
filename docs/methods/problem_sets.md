@@ -129,6 +129,9 @@ no input, so nothing is editable in place.
 | `layer-by-id` | Under the ground and in the wind: the layer | found by its id; the legend's range as the map draws it, from the lowest low to the highest high over the layer's parts (the contiguous states, and Alaska and Hawaii where the list gives them; session 9601), and the totals as the list of layers gives them | `site/data/resources/manifest.json` |
 | `industry-pick` | Where energy goes: the month, the industries, the year | the newest month with a total and the same month a year before; the first two ranked industries; the newest year both states hold | `site/data/industry.json` |
 | `authority-pick` | Your own balancing authority: the authority, the plant, the rows and the partner | the Tennessee Valley Authority; the first of its ten plants; the retirement and the addition with the most MW; the partner with the largest gross exchange; ERCOT and CAISO for carbon | `site/data/regions/authority/*.json`; session 8905 |
+| `report-card-place` | The ERW forecast's report card: the places | Texas (`region-tex`), and California (`region-cal`) in the last question | Texas is the place `/forecast` opens on; California the first region in the file's order; neither chosen by its score (session 10404; listed on Samuel's ruling of 30 November 2026) |
+| `report-card-hours` | The report card: the hours of the day | the largest and the smallest error of the ERW forecast among the 24 rows of the cut "hour", the first on a tie | `site/data/predict/scores.json`, the cut "hour" |
+| `report-card-same-hours` | The report card: two methods side by side | an hour enters a comparison only when every method in it has a forecast and what happened is held | `docs/state/page_files_predict.md`, section 3 |
 
 ### What the sets do not hold
 
@@ -217,10 +220,11 @@ none, so its figures name no table.
 
 `replication/problem_sets/replicate_country.py` reads the page files with Python's `json` alone and recomputes every
 figure of every answer by the rules above, writing `country_inputs.csv` (every figure read, with its file and path) and
-`country_answers.csv` (every figure, read, derived or a series' highest). With `--compare` it checks them against the
+`country_answers.csv` (every figure, read, derived, or a series' highest or lowest). With `--compare` it checks them against the
 figures the site's code builds (`site/scripts/problem-sets-country-figures.mjs`): every answer's figure recomputed, every
 recomputed figure shown, each to a relative 1e-9. `replicate_country.do` reads the two CSVs (Stata reads no JSON) and
-recomputes each derived figure and each highest hour. Tests: `tests/test_session8901_problem_sets_country.py`,
+recomputes each derived figure and each highest and lowest hour. The ERW forecast's report card is replicated there too
+(session 12005, 30 November 2026). Tests: `tests/test_session8901_problem_sets_country.py`,
 `site/scripts/test-problem-sets-country.mjs` and `site/scripts/test-pagefile.mjs`.
 
 ## A waiting set (chain 720, session 10404, 26 November 2026)
@@ -237,6 +241,12 @@ list to the modules of `SETS`, its choices into `site/app/learn/problems/Decisio
 decisions, and its figures into the replication. Until then its choices are drawn on its own page only.
 
 ### The ERW forecast's report card (`/learn/problems/a-forecasts-report-card`)
+
+**Listed (decided by Samuel, 30 November 2026, `docs/reviews/for-samuel-2026-11-30.md`, item 7).** The set is in `SETS` with the sets of the whole country (its
+module in `COUNTRY` and in the guide), its three choices in `Decisions.tsx` and the list above; the index lists it,
+it has a `data.csv`, and the next dated edition holds it (the editions built so far do not). Its replication in Python
+and Stata is written (below). Its figures are those of the file as rebuilt on 30 November 2026, each day's method chosen
+from the two years before it (`docs/methods/predict.md`).
 
 - **What it reads:** `site/data/predict/scores.json`, the file `/forecast` draws its scores from (written by
   `warehouse/predict/backtest.py`; contract `docs/state/page_files_predict.md`; method `docs/methods/predict.md`). A
@@ -257,8 +267,11 @@ decisions, and its figures into the replication. Until then its choices are draw
   are scored on the same hours, as the file is built.
 - **Tests:** `site/scripts/test-problem-set-forecast.mjs` (every figure recomputed from the file by its key, and found
   again by the row its question names; the page drawn) and `tests/test_session10404_problem_set_forecast.py`.
-- **Not done:** no replication in Python and Stata yet (the listed sets have one). It is written when the set is
-  approved.
+- **Its replication** (session 12005, chain 795, 30 November 2026): `replication/problem_sets/replicate_country.py`
+  recomputes the worked example and the six questions from `scores.json` with Python's `json` alone, finding each row by
+  its place, series, method, cut and key and the two hours of the day again from the 24 rows;
+  `replicate_country.do` recomputes the derived figures and the two hours in Stata. The do-file has not been run in
+  Stata since its part 2b was added (Samuel runs it).
 ### A producer beside the price of oil (`/learn/problems/a-producer-beside-the-price-of-oil`)
 Chain 720, session 10412, 27 November 2026. The second waiting set.
 - **Why a company and not a segment.** The chain asked for a set of the equities page on a segment beside an energy

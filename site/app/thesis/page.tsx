@@ -8,10 +8,14 @@ import { PitchbookPanel, type ProviderReceived } from "@/components/thesis/Pitch
 import { ReportTabs } from "@/components/thesis/Report";
 import { RunForm } from "@/components/thesis/RunForm";
 import { RunWatch } from "@/components/thesis/RunWatch";
-import { COOKIE } from "@/lib/release";
+import { HowItWorks } from "@/components/thesis/HowItWorks";
+import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
+import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
+import { EXPECT_MIN, tell } from "@/lib/thesis/progress";
+import { SHOWCASE, isShowcase } from "@/lib/thesis/showcase";
 import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
-import { getProviderResults, getRun, internalOk, listRuns } from "@/lib/thesis/server";
+import { getProviderResults, getRun, listRuns, runBy, usedBy } from "@/lib/thesis/server";
 import type { Run, RunRow } from "@/lib/thesis/types";
 import { METHOD, arr, choiceOf, hrefOf, str, whenWords } from "@/lib/thesis/view";
 
@@ -74,8 +78,9 @@ function received(run: Run): ProviderReceived[] {
   });
 }
 
-function Selected({ run, choice }: { run: Run; choice: ReturnType<typeof choiceOf> }) {
-  const status = str(run.status);
+function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof choiceOf>; viewer: Viewer }) {
+  const told = tell(run, Date.now());       // chain 805: a run queued or running past its job's limit is told as stopped
+  const status = told.kind === "stopped" ? "failed" : str(run.status);
   const report = run.report && typeof run.report === "object" ? run.report : null;
   return (
     <section className="mt-7" aria-label="The selected run" data-thesis-run={run.run_id} data-status={status}>
@@ -91,28 +96,70 @@ function Selected({ run, choice }: { run: Run; choice: ReturnType<typeof choiceO
           {report?.built ? ` | report built ${whenWords(str(report.built))}` : ""}
         </p>
       </header>
-      {status === "queued" || status === "running" ? <RunWatch runId={run.run_id} status={status} /> : null}
+      {status === "queued" || status === "running" ? <RunWatch runId={run.run_id} status={status} note={str(run.note)} requestedAt={str(run.requested_at) || null} startedAt={str(run.started_at) || null} /> : null}
       {status === "failed" ? (
-        <div className="mb-4 border border-accent bg-panel px-3 py-2 text-sm" role="alert" data-thesis-failed="1">
-          <p className="font-semibold">The run failed.</p>
-          {str(run.note) ? <p className="mt-0.5">{str(run.note)}</p> : null}
+        <div className="mb-4 border border-accent bg-panel px-3 py-2 text-sm" role="alert" data-thesis-failed={told.kind === "stopped" ? "stopped" : "1"}>
+          <p className="font-semibold">{told.kind === "stopped" ? "The run stopped." : "The run failed."}</p>
+          <p className="mt-0.5">{told.kind === "stopped" || told.kind === "failed" ? told.note : str(run.note)}</p>
         </div>
       ) : null}
-      {status === "done" ? <PitchbookPanel runId={run.run_id} niche={str(run.niche)} request={run.pitchbook_request ?? null} pitchbookKey={run.pitchbook_key ?? null} pitchbook={run.pitchbook ?? null} receivedAt={run.pitchbook_received_at ?? null} others={received(run)} /> : null}
+      {status === "done" && viewer.kind === "internal" ? <PitchbookPanel runId={run.run_id} niche={str(run.niche)} request={run.pitchbook_request ?? null} pitchbookKey={run.pitchbook_key ?? null} pitchbook={run.pitchbook ?? null} receivedAt={run.pitchbook_received_at ?? null} others={received(run)} /> : null}
       {report ? <ReportTabs run={run} choice={choice} /> : status === "done" ? <p className="text-sm text-muted" data-thesis-empty="1">This run holds no report.</p> : null}
     </section>
   );
 }
 
+/** The finished reports a reviewer is shown, as cards (lib/thesis/showcase.ts). */
+function Cards({ selected }: { selected: string | null }) {
+  if (!SHOWCASE.length) return null;
+  return (
+    <section aria-label="Finished reports" data-thesis-cards={SHOWCASE.length}>
+      <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
+      <ul className="grid gap-3 sm:grid-cols-2">
+        {SHOWCASE.map((c) => {
+          const on = c.run_id === selected;
+          return (
+            <li key={c.run_id}>
+              <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
+                className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
+                <span className="block font-serif text-lg leading-snug text-ink">{c.niche}</span>
+                <span className="mt-2 block text-xs">{c.drawn} of 5 trends drawn from a real series, {c.sources} sources cited</span>
+                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 export default async function Thesis({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  if (!(await internalOk((await cookies()).get(COOKIE)?.value))) notFound();
-  const choice = choiceOf(await searchParams);
+  const sp = await searchParams;
+  const asked = Array.isArray(sp.as) ? sp.as[0] : sp.as;
+  // chain 805: the internal view, or a reviewer let in by the reviewer link (lib/thesis/access.ts); nobody else
+  const viewer = await viewerOf(await cookies(), asked ?? null);
+  if (!viewer) notFound();
+  const choice = choiceOf(sp);
+  const internal = viewer.kind === "internal";
 
   let runs: RunRow[] | null = null;
-  try {
-    runs = arr(await listRuns());
-  } catch (e) {
-    console.error(`[erw] thesis: the runs could not be read: ${(e as Error).message}`);
+  if (internal) {
+    try {
+      runs = arr(await listRuns());
+    } catch (e) {
+      console.error(`[erw] thesis: the runs could not be read: ${(e as Error).message}`);
+    }
+  }
+  // a reviewer's runs used over the review (migration 041); null while it is not applied (the cap by day stands alone)
+  let used: number | null = null;
+  if (viewer.kind === "reviewer" && !viewer.preview) {
+    try {
+      const n = await usedBy(viewer.label);
+      used = typeof n === "number" ? n : null;
+    } catch {
+      used = null;
+    }
   }
   let run: Run | null = null;
   let unread = false;
@@ -124,7 +171,12 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       unread = true;
       console.error(`[erw] thesis: the run could not be read: ${(e as Error).message}`);
     }
-    if (run && run.status === "done") {
+    if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id)) {
+      const id = run.run_id;
+      const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
+      if (!reviewerMayRead(viewer, run, false, by)) run = null;
+    }
+    if (run && run.status === "done" && internal) {
       // the answers of the providers beside PitchBook, kept beside the run. A database that does not hold their
       // store yet (migration 025) answers with an error: the run is then shown as it always was, PitchBook's alone.
       try {
@@ -134,25 +186,38 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       }
     }
   }
+  const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
 
   return (
     <Brand>
-    <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-thesis="1">
-      <header className="mb-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-2">
-        <h1 className="font-serif text-3xl text-accent">Thesis Builder</h1>
-        <p className="text-xs text-muted"><SiteLink href={METHOD}>Method note</SiteLink>{" | "}<span>internal</span></p>
+    <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-thesis="1" data-thesis-viewer={viewer.kind}>
+      <header className="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-3">
+        <div>
+          <h1 className="font-serif text-3xl text-accent">Thesis Builder</h1>
+          <p className="mt-1 max-w-[68ch] font-serif text-xl leading-snug">A market report on one energy niche, from cited sources and the warehouse&apos;s own series, in about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes.</p>
+        </div>
+        <p className="text-xs text-muted"><SiteLink href={METHOD}>Method note</SiteLink>{internal ? <>{" | "}<span>internal</span></> : viewer.preview ? <>{" | "}<span data-thesis-preview="1">preview of a reviewer&apos;s page</span></> : null}</p>
       </header>
 
-      <section className="mb-6" aria-label="Ask for a run">
-        <RunForm />
-      </section>
+      <HowItWorks />
 
-      <section aria-label="Runs">
-        <h2 className="mb-1 text-xs uppercase tracking-wide text-muted">Runs</h2>
-        {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
-      </section>
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
+        <section aria-label="Ask for a run" className="border border-rule bg-paper px-4 py-4">
+          <h2 className="mb-3 text-sm font-semibold">Run a niche</h2>
+          <RunForm reviewer={reviewer} />
+        </section>
+        <div className="min-w-0">
+          <Cards selected={choice.run} />
+          {internal ? (
+            <section aria-label="Runs" className="mt-6">
+              <h2 className="mb-1 text-sm font-semibold">Runs</h2>
+              {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
+            </section>
+          ) : null}
+        </div>
+      </div>
 
-      {run ? <Selected run={run} choice={choice} />
+      {run ? <Selected run={run} choice={choice} viewer={viewer} />
         : choice.run ? <p className="mt-6 text-sm" role="alert" data-thesis-norun="1">{unread ? "This run could not be read." : "No run is held under this address."}</p>
         : null}
     </div>

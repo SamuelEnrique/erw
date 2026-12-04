@@ -9,3 +9,4 @@ hurdle,0.12,a year,the owner's ruling of 12 October 2026 (the hurdle at 12 perce
 life_years,35,years,"Lazard LCOE+ June 2025, solar"
 ppa_years,35,years,the asset's life (session 264's default)
 deg,0.007,a year,"NREL ATB 2025, utility-scale PV (the owner's ruling 7a of 18 October 2026)"
+tax_rate,0.21,share of taxable income,"Internal Revenue Code section 11, the federal corporate rate (decided by chain 795 on 29 November 2026)"

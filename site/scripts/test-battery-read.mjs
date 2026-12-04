@@ -140,7 +140,7 @@ const stressFile = path.join(dir, "battery_stack_stress_daily.csv");
 if (fs.existsSync(stressFile)) {
   const uri = fs.readFileSync(stressFile, "utf-8").split(/\r?\n/).filter((l) => l.startsWith("ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,") && l.endsWith(",uri_2021")).map((l) => Number(l.split(",")[3]));
   const peak = uri.reduce((a, v) => a + v, 0) / 1000;
-  const d = F.defaultsOf(B.COSTS[4]);
+  const d = { ...F.defaultsOf(B.COSTS[4]), tax: 0 };   // the note's figures are before tax (chain 795)
   const base = F.resultOf(d, market, { peak, hours: 4 }), one = F.resultOf({ ...d, stress: 1 }, market, { peak, hours: 4 });
   ok(uri.length === 18 && two(peak) === "3,105.51" && two(peak / d.life) === "155.28" && two(base.npv) === "-697.80" && two(one.npv) === "462.02", `row 7, the table: Uri's window is USD ${two(peak)} per kW over ${uri.length} days, and one repeat takes NPV from ${two(base.npv)} to ${two(one.npv)}`);
 } else console.log(`skip the stress table's case: ${stressFile} is not on this machine`);
