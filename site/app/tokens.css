@@ -228,10 +228,12 @@ body:has(.brand-a) > footer a:hover {
 }
 /* Session 583: the 3D network's line of help under the drawing ("Left-click: rotate, ..."), which its library draws in
    slate grey at 70 percent on the white sheet: 2.48 to 1 (AccessLint, color-contrast, /grid?view=network). In the
-   captions grey, whole: about 5.6 to 1 on white. Its place and size are the library's, unchanged. */
+   captions grey, whole: about 5.6 to 1 on white. Its place is the library's, unchanged. Chain 800 (brand read B1, 4 December
+   2026): its size was the library's 10 px; at 12 px, the captions size (docs/brand.md: nothing on the site is smaller). */
 .brand-a .scene-nav-info {
   color: var(--color-muted);
   opacity: 1;
+  font-size: 12px;
 }
 .brand-a [id] {
   scroll-margin-top: 16px;

@@ -163,7 +163,7 @@ export default async function Data() {
                       )}
                     </td>
                     <td className="py-1 pr-3 text-xs whitespace-nowrap" title={r.tier ? TIER_TITLE[r.tier] : undefined}>
-                      {r.tier ? (isModelExtracted(r.tier) ? <strong className="font-normal text-accent">{TIER_LABEL[r.tier]}</strong> : TIER_LABEL[r.tier] ?? r.tier) : ""}
+                      {r.tier ? (isModelExtracted(r.tier) ? <strong className="font-semibold">{TIER_LABEL[r.tier]}</strong> : TIER_LABEL[r.tier] ?? r.tier) : ""}
                     </td>
                     <td className="py-1 pr-3 text-xs whitespace-nowrap">
                       {licenseNeeded(r.table_name) ? (
@@ -203,7 +203,7 @@ export default async function Data() {
         <Tip label="the tier column" id="data-tier">
           Tier (session 28) is where a table&apos;s numbers come from: <strong className="font-normal">source</strong>, as the publisher published them;{" "}
           <strong className="font-normal">derived</strong>, computed by the ERW from other tables, with a method in the methods pages; or{" "}
-          <strong className="font-normal text-accent">model-extracted</strong>, where at least one field was written by a model reading news, filings or the
+          <strong className="font-semibold">model-extracted</strong>, where at least one field was written by a model reading news, filings or the
           web, not published by a source. Cite a model-extracted number with its linked source. The rules are in the{" "}
           <Link href="/data/standard">data standard</Link>.
         </Tip>

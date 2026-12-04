@@ -662,7 +662,7 @@
   ],
   "publisher": "Electric Reliability Council of Texas (ERCOT)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-18",
+  "retrieved": "2026-11-30",
   "csv": {
    "name": "erw_research_ercot_midday_price.csv",
    "columns": [
@@ -1213,7 +1213,7 @@
   ],
   "publisher": "U.S. Nuclear Regulatory Commission (NRC)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-21",
+  "retrieved": "2026-12-04",
   "csv": {
    "name": "erw_research_reactor_output_by_week.csv",
    "columns": [
@@ -1672,7 +1672,7 @@
       19.654,
       16.138,
       15.136,
-      16.642
+      16.608
      ]
     },
     {
@@ -1702,7 +1702,7 @@
       39.877,
       43.173,
       43.399,
-      40.802
+      40.926
      ]
     },
     {
@@ -1732,7 +1732,7 @@
       18.237,
       18.523,
       18.146,
-      17.717
+      17.747
      ]
     },
     {
@@ -1762,7 +1762,7 @@
       6.022,
       5.857,
       5.637,
-      5.577
+      5.453
      ]
     },
     {
@@ -1792,7 +1792,7 @@
       10.265,
       10.067,
       10.488,
-      10.484
+      10.431
      ]
     },
     {
@@ -1822,7 +1822,7 @@
       3.399,
       3.957,
       5.102,
-      6.675
+      6.786
      ]
     },
     {
@@ -1852,20 +1852,20 @@
       2.545,
       2.284,
       2.091,
-      2.103
+      2.048
      ]
     }
    ],
    "mark": "Coal"
   },
   "source": "Source: U.S. Energy Information Administration (EIA), Electric Power Monthly, net generation by energy source, all sectors, utility scale. ERW table eia_state_generation_monthly. Each source's share of the year's net generation; solar is utility-scale; Other is every source not named.",
-  "sentence": "Coal generated 16.6 percent of U.S. electricity in 2025, against 51.0 percent in 2001; natural gas generated 40.8 percent in 2025.",
+  "sentence": "Coal generated 16.6 percent of U.S. electricity in 2025, against 51.0 percent in 2001; natural gas generated 40.9 percent in 2025.",
   "table": [
    "eia_state_generation_monthly"
   ],
   "publisher": "U.S. Energy Information Administration (EIA)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-10",
+  "retrieved": "2026-11-28",
   "csv": {
    "name": "erw_research_us_generation_mix.csv",
    "columns": [
@@ -2121,13 +2121,13 @@
     ],
     [
      "2025",
-     16.642,
-     40.802,
-     17.717,
-     5.577,
-     10.484,
-     6.675,
-     2.103
+     16.608,
+     40.926,
+     17.747,
+     5.453,
+     10.431,
+     6.786,
+     2.048
     ]
    ]
   }
@@ -2542,7 +2542,7 @@
   ],
   "publisher": "U.S. Energy Information Administration (EIA)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-10",
+  "retrieved": "2026-10-21",
   "csv": {
    "name": "erw_research_power_co2_per_mwh.csv",
    "columns": [
@@ -2717,7 +2717,7 @@
   ],
   "publisher": "U.S. Energy Information Administration (EIA)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-21",
+  "retrieved": "2026-12-04",
   "csv": {
    "name": "erw_research_regional_net_interchange.csv",
    "columns": [
@@ -3100,7 +3100,7 @@
   ],
   "publisher": "U.S. Energy Information Administration (EIA)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-19",
+  "retrieved": "2026-12-03",
   "csv": {
    "name": "erw_research_gasoline_over_crude.csv",
    "columns": [
@@ -3365,52 +3365,52 @@
     {
      "label": "Texas",
      "a": 51.03,
-     "b": 48.77
+     "b": 48.3
     },
     {
      "label": "Florida",
      "a": 22.82,
-     "b": 72.93
+     "b": 72.95
     },
     {
      "label": "Pennsylvania",
      "a": 1.54,
-     "b": 58.27
+     "b": 58.25
     },
     {
      "label": "California",
      "a": 56.36,
-     "b": 35.61
+     "b": 36.22
     },
     {
      "label": "Illinois",
      "a": 2.57,
-     "b": 16.84
-    },
-    {
-     "label": "Ohio",
-     "a": 0.65,
-     "b": 54.7
+     "b": 16.02
     },
     {
      "label": "Georgia",
      "a": 3.27,
-     "b": 38.81
+     "b": 38.62
+    },
+    {
+     "label": "Ohio",
+     "a": 0.65,
+     "b": 54.21
     },
     {
      "label": "Alabama",
      "a": 7.67,
-     "b": 45.63
+     "b": 45.87
     },
     {
      "label": "North Carolina",
      "a": 1.31,
-     "b": 40.03
+     "b": 40.63
     },
     {
      "label": "New York",
      "a": 26.89,
-     "b": 47.2
+     "b": 48.2
     }
    ],
    "mark": "Florida"
@@ -3422,7 +3422,7 @@
   ],
   "publisher": "U.S. Energy Information Administration (EIA)",
   "read": "2026-12-04",
-  "retrieved": "2026-10-10",
+  "retrieved": "2026-11-28",
   "csv": {
    "name": "erw_research_gas_share_by_state.csv",
    "columns": [
@@ -3434,52 +3434,52 @@
     [
      "Texas",
      51.03,
-     48.77
+     48.3
     ],
     [
      "Florida",
      22.82,
-     72.93
+     72.95
     ],
     [
      "Pennsylvania",
      1.54,
-     58.27
+     58.25
     ],
     [
      "California",
      56.36,
-     35.61
+     36.22
     ],
     [
      "Illinois",
      2.57,
-     16.84
-    ],
-    [
-     "Ohio",
-     0.65,
-     54.7
+     16.02
     ],
     [
      "Georgia",
      3.27,
-     38.81
+     38.62
+    ],
+    [
+     "Ohio",
+     0.65,
+     54.21
     ],
     [
      "Alabama",
      7.67,
-     45.63
+     45.87
     ],
     [
      "North Carolina",
      1.31,
-     40.03
+     40.63
     ],
     [
      "New York",
      26.89,
-     47.2
+     48.2
     ]
    ]
   }
@@ -3499,63 +3499,63 @@
    "rows": [
     {
      "label": "Texas",
-     "value": 173.81
+     "value": 174.68
     },
     {
      "label": "California",
-     "value": 113.52
+     "value": 114.17
     },
     {
      "label": "Florida",
-     "value": 100.55
+     "value": 100.38
     },
     {
      "label": "Virginia",
-     "value": 83.62
+     "value": 86.62
     },
     {
      "label": "New York",
-     "value": 71.88
+     "value": 72.19
     },
     {
      "label": "Ohio",
-     "value": 57.76
+     "value": 57.73
     },
     {
      "label": "Georgia",
-     "value": 56.93
+     "value": 57.13
     },
     {
      "label": "North Carolina",
-     "value": 50.23
+     "value": 50.22
     },
     {
      "label": "Illinois",
-     "value": 46.35
+     "value": 46.38
     },
     {
      "label": "Pennsylvania",
-     "value": 40.16
+     "value": 40.31
     },
     {
      "label": "Arizona",
-     "value": 37.54
+     "value": 37.62
     },
     {
      "label": "Other states",
-     "value": 661.12
+     "value": 665.88
     }
    ],
    "mark": "Virginia"
   },
   "source": "Source: U.S. Energy Information Administration (EIA), Electric Power Monthly (Form EIA-861M), retail sales of electricity to the commercial sector by state. ERW table eia_retail_sales_monthly. The twelve months of 2025 summed; each block's area is in proportion to its TWh. The commercial sector includes datacenters.",
-  "sentence": "Commercial customers in Virginia bought 84 TWh of electricity in 2025, number 4 among the states, of 1,493 TWh sold to commercial customers in the United States.",
+  "sentence": "Commercial customers in Virginia bought 87 TWh of electricity in 2025, number 4 among the states, of 1,503 TWh sold to commercial customers in the United States.",
   "table": [
    "eia_retail_sales_monthly"
   ],
   "publisher": "U.S. Energy Information Administration (EIA)",
   "read": "2026-12-04",
-  "retrieved": "2026-09-29",
+  "retrieved": "2026-11-28",
   "csv": {
    "name": "erw_research_commercial_sales_by_state.csv",
    "columns": [
@@ -3565,55 +3565,55 @@
    "rows": [
     [
      "Texas",
-     173.81
+     174.68
     ],
     [
      "California",
-     113.52
+     114.17
     ],
     [
      "Florida",
-     100.55
+     100.38
     ],
     [
      "Virginia",
-     83.62
+     86.62
     ],
     [
      "New York",
-     71.88
+     72.19
     ],
     [
      "Ohio",
-     57.76
+     57.73
     ],
     [
      "Georgia",
-     56.93
+     57.13
     ],
     [
      "North Carolina",
-     50.23
+     50.22
     ],
     [
      "Illinois",
-     46.35
+     46.38
     ],
     [
      "Pennsylvania",
-     40.16
+     40.31
     ],
     [
      "Arizona",
-     37.54
+     37.62
     ],
     [
      "Other states",
-     661.12
+     665.88
     ],
     [
      "United States",
-     1493.49
+     1503.31
     ]
    ]
   }
