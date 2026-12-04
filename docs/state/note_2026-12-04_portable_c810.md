@@ -2,12 +2,12 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; the newest state is at the top. Session 12600. First commit 09:22 UTC on 4 December 2026 (01:22 PST). Step by step: `docs/state/progress_c810.md`.
 
-## Read this first (19:50 UTC, desktop window 2)
+## Read this first (20:08 UTC, desktop window 2)
 
 - **Chain 810 now runs in desktop window 2** (your word at 10:15 PST, the laptop closed). Sessions 12602 on. No model API is called.
 - **Research and the new mark are in window 1's gate together** (rows 19 and 20 of `docs/state/landing_request_window2.md`), results about 19:36 UTC.
-- **A reviewer sees no daily finding until you say yes.** Your yes or no for each of the 21: `docs/reviews/scv-2026-12-04/research-queue.md`.
-- **Seven more findings for 18 to 24 December** (part D), read from this machine's own warehouse tables, each figure two ways (207 of 207 agree); row 22 asks for their landing, still `approved: false`.
+- **A reviewer sees no daily finding until you say yes.** Your yes or no for each of the fourteen: `docs/reviews/scv-2026-12-04/research-queue.md`.
+- **Part D's seven findings for 18 to 24 December are the laptop's** (your word of 12:00 PST, relayed at 20:05 UTC). Window 2 had built them before that word (19:39 UTC) and took them out of its branch at 20:06; its version is kept on `wip/c810-d7-window2` (`c31ec280f`) for the laptop to use or leave, not for landing.
 - **The fourteen read again from this machine's tables** (19:51 UTC; Redivis's draft was behind): three moved and are noted in the review document. Gas made 40.9 percent of US power in 2025 (not 40.8); Virginia's commercial sales were 87 TWh of 1,503 (not 84 of 1,493); the ten states' gas shares moved by at most 1.0 point.
 
 ## 1. Research (`/research`)
@@ -17,11 +17,10 @@ Energy Research Warehouse (ERW). Kept current through the night; the newest stat
 - What you should see now: in the internal view, all fourteen findings marked "Awaiting approval". As a reviewer: "No finding has been approved yet", then the findings library.
 - Checked on a local build at 1280 and 390 px: loads in 0.2 s, 57 to 59 frames a second, hover, replay, reduced motion and the back button hold.
 
-## 2. The 21 findings, and where to say yes or no
+## 2. The fourteen findings, and where to say yes or no
 
 - `docs/reviews/scv-2026-12-04/research-queue.md`: each finding's last frame, its sentence, its table, publisher and read date, and its test. One for each day from 4 to 17 December, fourteen chart types, none about a battery; 734 figures, each computed two ways, all agree.
-- Part D, findings 15 to 21 for 18 to 24 December: Henry Hub's median daily move, solar's share in Arizona and New Mexico, the uranium price US reactors pay, solar's share of EU electricity by month, US dry gas exports, the gas fleet's fuel per MWh, and the enrichment bought by origin. No chart repeats within any seven days. One was swapped: the uranium bought by origin, whose report withholds three years, gave way to the enrichment bought, given every year.
-- Default: no. Write yes beside a number, or tell any window "approve 1 to 21".
+- Default: no. Write yes beside a number, or tell any window "approve 1 to 14".
 
 ## 3. The mark
 
@@ -39,7 +38,7 @@ Energy Research Warehouse (ERW). Kept current through the night; the newest stat
 
 ## 5. What waits for you
 
-- Your yes or no on the 21 findings (above). Without a yes, a reviewer's Research shows no daily finding on Sunday.
+- Your yes or no on the fourteen findings (above). Without a yes, a reviewer's Research shows no daily finding on Sunday.
 - Four questions at the end of `brand-read.md` (each has a default).
 
 ## The laptop's lines (until 18:30 UTC)

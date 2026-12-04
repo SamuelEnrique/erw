@@ -1,10 +1,10 @@
-# Research: the 21 daily findings, for your yes or no
+# Research: the fourteen daily findings, for your yes or no
 
-Chain 810 (the laptop's chain, continued in desktop window 2), session 12602. One finding a day from 4 to 24 December. A finding is shown to a reviewer only after you say yes. **Default: no.** Until you rule, the page shows a reviewer "No finding has been approved yet" where today's finding goes, and the internal view shows all 21 marked "awaiting approval".
+Chain 810 (the laptop's chain, continued in desktop window 2), session 12602. One finding a day from 4 to 17 December. A finding is shown to a reviewer only after you say yes. **Default: no.** Until you rule, the page shows a reviewer "No finding has been approved yet" where today's finding goes, and the internal view shows all 14 marked "awaiting approval".
 
-**To say yes:** write `yes` beside a finding's number below, or tell any window "approve 1 to 21". A window sets `approved: true` in `site/data/findings/daily/findings.json` and asks for the landing. The page picks the day's finding by date by itself; a day with none approved shows the newest approved one with its own date.
+**To say yes:** write `yes` beside a finding's number below, or tell any window "approve 1 to 14". A window sets `approved: true` in `site/data/findings/daily/findings.json` and asks for the landing. The page picks the day's finding by date by itself; a day with none approved shows the newest approved one with its own date.
 
-Every figure is from a warehouse table and computed a second way. All 21 were read from the data machine's own warehouse tables on 4 December 2026 (findings 1 to 14 were first read from Redivis's draft, which was behind; read again at 19:51 UTC, three moved, each noted below): 941 of 941 figures agree. None is about a battery. The first fourteen use fourteen chart types; no chart repeats within any seven days. The pictures are each finding's last frame, drawn without a browser in this machine's fonts (the page uses the site's own).
+Every figure is from a warehouse table and computed a second way. The fourteen were first read from Redivis's draft, which was behind; they were read again at 19:51 UTC on 4 December 2026 from the data machine's own warehouse tables, and three moved, each noted below: 734 of 734 figures agree. None is about a battery. No two share a chart type. The findings for 18 to 24 December are the laptop's (`research-queue-2.md`, Samuel's word of 12:00 PST). The pictures are each finding's last frame, drawn without a browser in this machine's fonts (the page uses the site's own).
 
 | # | Day | Finding | Chart | Yes or no |
 |---|---|---|---|---|
@@ -22,13 +22,6 @@ Every figure is from a warehouse table and computed a second way. All 21 were re
 | 12 | 2026-12-15 | Natural gas share of power in ten states, 2001 and 2025 | slope chart | no (default) |
 | 13 | 2026-12-16 | Commercial electricity sales by state, 2025 | blocks by area | no (default) |
 | 14 | 2026-12-17 | Coal consumption by country in 2024, million short tons | ranked bars | no (default) |
-| 15 | 2026-12-18 | Henry Hub gas price, median daily move, 1997-2025 | line | no (default) |
-| 16 | 2026-12-19 | Solar share of Arizona and New Mexico power, 2001-2025 | grid of 100 squares | no (default) |
-| 17 | 2026-12-20 | Uranium price paid by US reactors, USD a pound, 2003-2025 | columns | no (default) |
-| 18 | 2026-12-21 | Solar share of EU27 electricity by month, 2017-2025 | heat map, month by year | no (default) |
-| 19 | 2026-12-22 | U.S. dry natural gas exports, billion cubic feet, 1980-2024 | area over time | no (default) |
-| 20 | 2026-12-23 | Fuel burned per MWh by the U.S. gas fleet, 2001-2024 | steps over time | no (default) |
-| 21 | 2026-12-24 | Enrichment bought for US reactors, by origin, 2003-2025 | stacked shares | no (default) |
 
 ## 1. 2026-12-04: U.S. private datacenter construction, USD billion, 2014-2025
 
@@ -159,75 +152,3 @@ Every figure is from a warehouse table and computed a second way. All 21 were re
 - **Table:** `eia_world_coal_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
 - **Checked:** 9 of 9 figures agree two ways. Not a series over time: no test against chance applies, and the sentence claims none.
 - On a phone: [the tall frame](research-queue-stills/coal_consumption_by_country_tall.png).
-
-# Part D: seven more, 18 to 24 December
-
-Built by `docs/reviews/scv-2026-12-04/research-queue/build_more.py` by the same rules: the shortlisted draft's own script as one way, the builder's own computation as the other. A chart over years must hold every year between its first and last, or the builder stops.
-
-## 15. 2026-12-18: Henry Hub gas price, median daily move, 1997-2025
-
-![Henry Hub gas price, median daily move, 1997-2025](research-queue-stills/henry_hub_daily_move_wide.png)
-
-- **The figure:** Henry Hub's spot gas price moved a median 3.19 percent a day in 2025, against 2.01 percent a day in 1997.
-- **Table:** `eia_fuel_spot_prices`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
-- **Checked:** 58 of 58 figures agree two ways. Sign-flip test of the 28 yearly changes (13 up): p 0.79, the change could be chance, and the sentence claims no trend. The words state the two figures only.
-- **Note:** The daily move is the size of each day's change, up or down; the year now running is left out as not full.
-- On a phone: [the tall frame](research-queue-stills/henry_hub_daily_move_tall.png).
-
-## 16. 2026-12-19: Solar share of Arizona and New Mexico power, 2001-2025
-
-![Solar share of Arizona and New Mexico power, 2001-2025](research-queue-stills/solar_share_arizona_new_mexico_wide.png)
-
-- **The figure:** Utility-scale solar made 14.0 percent of the net generation of Arizona and New Mexico in 2025, against 0.0 percent in 2001.
-- **Table:** `eia_state_generation_monthly`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
-- **Checked:** 25 of 25 figures agree two ways. Sign-flip test of the 24 yearly changes (18 up): p under 0.01, the rise or fall is unlikely by chance. The words state the two figures only.
-- **Note:** New Mexico reports no utility-scale solar before 2011; those years count its solar as none, as the draft does.
-- On a phone: [the tall frame](research-queue-stills/solar_share_arizona_new_mexico_tall.png).
-
-## 17. 2026-12-20: Uranium price paid by US reactors, USD a pound, 2003-2025
-
-![Uranium price paid by US reactors, USD a pound, 2003-2025](research-queue-stills/uranium_price_us_reactors_wide.png)
-
-- **The figure:** Owners and operators of US reactors paid USD 58.46 a pound for uranium in 2025, against USD 10.81 in 2003.
-- **Table:** `eia_uranium_marketing_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
-- **Checked:** 23 of 23 figures agree two ways. Sign-flip test of the 22 yearly changes (13 up): p 0.07, the change could be chance, and the sentence claims no trend. The words state the two figures only.
-- On a phone: [the tall frame](research-queue-stills/uranium_price_us_reactors_tall.png).
-
-## 18. 2026-12-21: Solar share of EU27 electricity by month, 2017-2025
-
-![Solar share of EU27 electricity by month, 2017-2025](research-queue-stills/eu_solar_share_by_month_wide.png)
-
-- **The figure:** Solar made 13.0 percent of the European Union's net electricity production in 2025, against 3.8 percent in 2017; its highest month was Jun 2025, at 22.2 percent.
-- **Table:** `eurostat_electricity_monthly`. **Publisher:** Eurostat (Statistical Office of the European Union). **Read:** 2026-12-04.
-- **Checked:** 9 of 9 figures agree two ways. Sign-flip test of the 8 yearly changes (8 up): p under 0.01, the rise or fall is unlikely by chance. The words state the two figures only.
-- On a phone: [the tall frame](research-queue-stills/eu_solar_share_by_month_tall.png).
-
-## 19. 2026-12-22: U.S. dry natural gas exports, billion cubic feet, 1980-2024
-
-![U.S. dry natural gas exports, billion cubic feet, 1980-2024](research-queue-stills/us_dry_gas_exports_wide.png)
-
-- **The figure:** The United States exported 7,707 billion cubic feet of dry natural gas in 2024, against 49 billion in 1980.
-- **Table:** `eia_world_oil_gas_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
-- **Checked:** 45 of 45 figures agree two ways. Sign-flip test of the 44 yearly changes (34 up): p under 0.01, the rise or fall is unlikely by chance. The words state the two figures only.
-- **Note:** EIA's international series ends in 2024 in the table; pipeline and LNG exports together.
-- On a phone: [the tall frame](research-queue-stills/us_dry_gas_exports_tall.png).
-
-## 20. 2026-12-23: Fuel burned per MWh by the U.S. gas fleet, 2001-2024
-
-![Fuel burned per MWh by the U.S. gas fleet, 2001-2024](research-queue-stills/gas_fleet_fuel_per_mwh_wide.png)
-
-- **The figure:** The US gas-fired fleet burned 8.30 MMBtu of fuel for each MWh it generated in 2024, against 10.84 MMBtu in 2001.
-- **Table:** `eia923_plant_fuel_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
-- **Checked:** 24 of 24 figures agree two ways. Sign-flip test of the 23 yearly changes (3 up): p under 0.01, the rise or fall is unlikely by chance. The words state the two figures only.
-- **Note:** EIA-923's latest full year in the table is 2024.
-- On a phone: [the tall frame](research-queue-stills/gas_fleet_fuel_per_mwh_tall.png).
-
-## 21. 2026-12-24: Enrichment bought for US reactors, by origin, 2003-2025
-
-![Enrichment bought for US reactors, by origin, 2003-2025](research-queue-stills/enrichment_bought_by_origin_wide.png)
-
-- **The figure:** Enrichment done in the United States was 22.8 percent of the enrichment bought for US reactors in 2025, against 13.9 percent in 2003.
-- **Table:** `eia_uranium_marketing_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04.
-- **Checked:** 23 of 23 figures agree two ways. Sign-flip test of the 22 yearly changes (13 up): p 0.78, the change could be chance, and the sentence claims no trend. The words state the two figures only.
-- **Note:** First written on the uranium bought, by origin. EIA's report withholds that split for 2019, 2020 and 2022, and the chart drew 2018 and 2023 side by side, so the enrichment bought, given every year, took its place.
-- On a phone: [the tall frame](research-queue-stills/enrichment_bought_by_origin_tall.png).

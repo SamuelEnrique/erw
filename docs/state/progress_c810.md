@@ -105,11 +105,11 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 
 | Step | State | Session |
 |---|---|---|
-| Seven more findings for 18 to 24 December, by the same rules | done 19:39 UTC: `build_more.py` on the data machine's own tables (copied read-only by `runs/c810w2/cache_tables.py`), 207 of 207 figures two ways, `wip/c810-research` at `30a676bf6`; stills and `research-queue.md` (21 findings); row 22 requested 19:48 | 12602 |
+| Seven more findings for 18 to 24 December, by the same rules | built 19:39 UTC (207 of 207 figures two ways), then withdrawn at 20:06 on Samuel's word that the laptop takes them (20:05, above): out of `wip/c810-research` (`867cef54b`) and of `research-queue.md`; kept on `wip/c810-d7-window2` (`c31ec280f`), not for landing | 12602 |
 | The fourteen read again from the data machine's tables (`runs/c810w2/recheck14.py`, the builder unchanged) | done 19:51 UTC: three moved (generation mix, the ten states' gas shares, commercial sales), taken into findings.json, stills redrawn, noted in `research-queue.md`; `wip/c810-research` at `f08265748`, row 22 moved to it 19:53 | 12602 |
 | The stairs chart for a falling series | done: the base label above the first step (`charts-a.tsx`); the fourteen's stairs chart, which rises, unchanged | 12602 |
 | Chain 805's brand fixes (W1 to W4, W6) built and read | done 19:40: built (exit 0), read as a reviewer at 1280 and 390 px, no 11 or 18 px left; row 21 requested 19:48 | 12602 |
-| Research seen again after each landing | waits for rows 19, 20 and 22 | |
+| Research seen again after each landing | waits for rows 19, 20 and 22 (row 22 moved to `867cef54b`: the fourteen read again, the two chart fixes) | |
 | The brand read again after owners' fixes | waits for the landings of rows 21 and window 1's B rows | |
 
 ## Decisions made without you
