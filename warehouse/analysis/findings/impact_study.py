@@ -28,6 +28,14 @@ either side, a date that does not exist.
 Daily values: a daily table's own days (ERCOT's are local operating days); an hourly table's UTC days with at least 20
 hours, as their mean. SERIES names each series' table. TABLES names only what the Roundup's runner restores; the
 series' tables are read on the data machine, where the worker runs this.
+
+Chain 805 (window 3's hostile read, row L4): the default card concluded "no difference beyond the error" for Winter
+Storm Uri in ERCOT, while its control, SPP South Hub, was struck by the same storm (its day-ahead daily means 2,382 to
+3,489 USD/MWh on 15 to 19 February 2021), and a real-time series was set against a day-ahead control. No control the
+storm missed is held for those days (the other USD/MWh series are ERCOT's own hubs, NYISO's held prices, and CAISO
+ZP26 from 2023), so the conclusion is dropped, not the card: when the control's own change is more than 1.96 of its
+own Newey-West standard errors from zero, the card says the control moved too and draws no verdict from the
+difference; and when one series is a real-time price and the other a day-ahead price, the card says so.
 """
 
 import datetime as dt
@@ -301,7 +309,15 @@ def numbers_from_rows(rows, params=None):
     n.update({"reg_const": f["coef"][0], "reg_const_se": f["se"][0], "reg_const_p": f["p"][0], "reg_did": f["coef"][1], "reg_did_se": f["se"][1], "reg_did_p": f["p"][1],
               "reg_n": f["n"], "reg_lags": f["lags"], "reg_r2": f["r2"]})
     n["did_low"], n["did_high"] = n["reg_did"] - 1.96 * n["reg_did_se"], n["reg_did"] + 1.96 * n["reg_did_se"]
+    # chain 805 (L4): the control's own change, control = c + k * after, with the same Newey-West errors: a control that
+    # moved beyond its error in the window was struck too, and the difference then carries no verdict
+    cy = np.array([r["control_value"] for r in win], float)
+    h = fit(cy, X)
+    n["control_change_se"] = h["se"][1]
     lead = [r for r in rows if r["after"] == 0 and r["diff"] is not None]
+    # and the range of the control's daily values over every day held before the date (the second chart's days)
+    n["control_lead_min"] = min(r["control_value"] for r in lead) if lead else None
+    n["control_lead_max"] = max(r["control_value"] for r in lead) if lead else None
     n["n_lead"] = len(lead)
     if len(lead) >= MIN_OBS + 2:
         g = fit(np.array([r["diff"] for r in lead], float), np.column_stack([np.ones(len(lead)), np.array([r["t"] for r in lead], float)]))
@@ -327,14 +343,48 @@ def moved(v, unit):
     return "no change" if v == 0 else f"{'a rise' if v > 0 else 'a fall'} of {money(abs(v), unit)}"
 
 
+def market_of(key):
+    """'real-time' or 'day-ahead' for a price series, None for any other (chain 805, L4)."""
+    v = SERIES.get(key, {}).get("variable", "")
+    return "real-time" if v in ("rt_mean", "lmp_rtm") else "day-ahead" if v in ("da_mean", "lmp_dam") else None
+
+
+def control_moved(n):
+    """Chain 805 (L4): why the control is no still reference, in words, or '' when it is. The control moved when its own
+    change is more than 1.96 of its Newey-West standard errors from zero, or when its mean over the days from the date
+    lies outside every daily value it held in the days before (a storm's few days can be too wild for the first test)."""
+    u = n.get("_unit", "")
+    se, lo, hi, post = n.get("control_change_se"), n.get("control_lead_min"), n.get("control_lead_max"), n["control_post"]
+    if se is not None and abs(n["control_change"]) > 1.96 * se:
+        return f"its own change is more than 1.96 of its standard errors ({money(se, u)}) from zero"
+    if hi is not None and post > hi:
+        return f"its mean from the date, {money(post, u)}, is above every daily value it held in the {n['n_lead']} days before (at most {money(hi, u)})"
+    if lo is not None and post < lo:
+        return f"its mean from the date, {money(post, u)}, is below every daily value it held in the {n['n_lead']} days before (at least {money(lo, u)})"
+    return ""
+
+
 def in_words(n, meta):
-    """The effect in plain words, written by code from the numbers. States the difference and its error; no cause."""
+    """The effect in plain words, written by code from the numbers. States the difference and its error; no cause.
+    Chain 805 (L4): no verdict on the difference when the control moved beyond its own error in the window (the event
+    may have struck both), and a real-time series set against a day-ahead control (or the reverse) is said."""
     u, W = meta["unit"], meta["window"]
     beyond = abs(n["reg_did"]) > 1.96 * n["reg_did_se"]
+    ms, mc = market_of(meta.get("series", "")), market_of(meta.get("control", ""))
+    why_moved = control_moved({**n, "_unit": u})
+    if why_moved:
+        verdict = (f"The control moved too: {why_moved}, so whatever struck the series in these days may have struck the control as well, "
+                   "and the card draws no conclusion from the difference. ")
+    elif beyond:
+        verdict = "That difference is more than 1.96 standard errors from zero. "
+    else:
+        verdict = "That difference is within 1.96 standard errors of zero: no difference beyond the error. "
+    markets = (f"The series is a {ms} price and the control a {mc} price: the two markets settle differently, so part of any difference may be the market's. "
+               if ms and mc and ms != mc else "")
     return (f"In the {W} days from {day_words(meta['date'])}, {meta['series_words']} averaged {money(n['series_post'], u)} against {money(n['series_pre'], u)} in the {W} days before, "
             f"{moved(n['series_change'], u)}. The control, {meta['control_words']}, went from {money(n['control_pre'], u)} to {money(n['control_post'], u)}, {moved(n['control_change'], u)}. "
             f"The difference between the two changes is {money(n['did'], u)}, standard error {money(n['reg_did_se'], u)} (Newey-West, {n['reg_lags']} lags, {n['reg_n']} days). "
-            + ("That difference is more than 1.96 standard errors from zero. " if beyond else "That difference is within 1.96 standard errors of zero: no difference beyond the error. ")
+            + verdict + markets
             + "This is the difference between two changes over these days and its error; it does not say what produced it.")
 
 

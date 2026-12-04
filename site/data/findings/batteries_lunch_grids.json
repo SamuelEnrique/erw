@@ -2909,23 +2909,23 @@
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-12",
-   "claims_tested": 26,
-   "claims_passing": 14,
+   "name": "the findings library's cards as computed by 2026-12-04",
+   "claims_tested": 20,
+   "claims_passing": 12,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
-   "claims_of_this_card": 15,
+   "claims_of_this_card": 9,
    "q_bh": {
-    "ercot_reg_multiple_p": 4.0419933469286915e-05,
-    "ercot_reg_hours1000_p": 0.05825882598346922,
-    "ercot_reg_top1_p": 0.03760616262602431,
-    "caiso_reg_multiple_p": 0.09360937263012424,
-    "caiso_reg_hours1000_p": 0.4008019534147946,
-    "caiso_reg_top1_p": 0.09360937263012424,
-    "spp_reg_multiple_p": 0.21758516586573054,
-    "spp_reg_hours1000_p": 0.23625678719228116,
-    "spp_reg_top1_p": 0.0898709552314038
+    "ercot_reg_multiple_p": 3.109225651483609e-05,
+    "ercot_reg_hours1000_p": 0.05296256907588111,
+    "ercot_reg_top1_p": 0.0347133808855609,
+    "caiso_reg_multiple_p": 0.08160817101087754,
+    "caiso_reg_hours1000_p": 0.3732163938680274,
+    "caiso_reg_top1_p": 0.08160817101087754,
+    "spp_reg_multiple_p": 0.19690965236717695,
+    "spp_reg_hours1000_p": 0.2221217657363327,
+    "spp_reg_top1_p": 0.0797671200278732
    }
   },
   "newey_west": {
