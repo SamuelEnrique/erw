@@ -24,6 +24,8 @@ test("plain text tabs: the current in ink with a cardinal underline, the others 
   // globals.css colors every link cardinal outside the cascade layers: only an important class wins (window 3's pictures)
   assert.match(attr(a[0], "class"), /(^|\s)text-ink!(\s|$)/);
   assert.match(attr(a[1], "class"), /(^|\s)text-muted!(\s|$)/);
+  // `.brand-a li a` underlines a link in a list item, outside the layers too: the tabs hold their own line with !
+  for (const t of a) assert.match(attr(t, "class"), /(^|\s)no-underline!(\s|$)/);
   assert.equal((html.match(/border-accent/g) ?? []).length, 1);
 });
 

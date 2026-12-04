@@ -83,7 +83,10 @@ file checks these as well as the part's own rules below.
      (`.brand-a button[type="button"]:not([aria-pressed="true"])`), now held off with `!`. No patch here uses button
      tabs. And in both of window 3's pictures every ViewTabs tab was cardinal: `a { color: var(--color-accent) }` in
      `app/globals.css` stands outside the cascade layers and beats every color class on a link; the tabs' ink and grey
-     now carry `!`. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
+     now carry `!`, and so does their `no-underline` (`.brand-a li a` underlines a link in a list item).
+     **For a desktop window:** `app/tokens.css` is imported outside the cascade layers, like `globals.css`, so every
+     `.brand-a` rule beats every class a part writes, whatever its specificity; a part's class that disagrees with
+     one needs `!`. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
      line between touching bars, the serif's weight, the 68-character measure.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.

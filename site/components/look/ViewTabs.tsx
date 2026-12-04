@@ -32,7 +32,9 @@ export function visibleTabs(tabs: ViewTab[], hides: string[] | undefined, review
   return reviewer && hides?.length ? tabs.filter((t) => !hides.includes(t.key)) : tabs;
 }
 
-const BASE = "inline-flex min-h-[44px] items-center border-b-2 px-0 text-sm no-underline";
+// no-underline! as well: `.brand-a li a` (app/tokens.css, imported outside the layers like globals.css) underlines a
+// link in a list item, and each tab is one
+const BASE = "inline-flex min-h-[44px] items-center border-b-2 px-0 text-sm no-underline!";
 // session 12821, from window 3's pictures: every tab drew cardinal. `a { color: var(--color-accent) }` in
 // app/globals.css stands outside the cascade layers, so it wins over every color class a link carries (its own comment
 // says so); the tabs' colors carry Tailwind's important mark, the one thing that wins over it.
