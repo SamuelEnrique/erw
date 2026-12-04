@@ -1167,7 +1167,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "in them is not written. Write a series' values rounded to whole numbers with thousands separators (1,503,310), or to "
         "one decimal below 100, in the series' own unit; compare its latest value with an earlier year it holds that is not zero. "
         "When a passage gives a figure for the same thing as the series in another unit or scope, write the series' figure and say "
-        "what the series counts; never set two figures that disagree side by side. "
+        "what the series counts; never set two figures that disagree side by side. When a series is given, every value of "
+        "its own measure in the Fact (each year's level, each change) is the series' value for that year; a passage's other "
+        "value for the same measure and year, even one close to it, is not written. "
         f"Then: timing, two sentences on whether the market is still being installed or already deploying ({tim['stage']}), "
         "from the evidence; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who they are.\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
