@@ -70,6 +70,11 @@ file checks these as well as the part's own rules below.
      no header band (the header is 12 px grey). Numbers right-aligned in mono, each on one line; text left in sans, and it wraps (the first column at
      most 32 characters wide, so on a phone it never fills the box). The first column the only bold one. A `null` cell says "not held" in grey. A `wide` row is one cell of words across the figure
      columns. At phone width the table scrolls inside its own named box, the first column held in place.
+   - Fixed at 13:22 PST from window 3's pictures of look B (the first time a part was seen on a screen): the brand's
+     stylesheet held the first column to 5.5em (`.brand-a table th[scope="row"]:first-child`) and set `.font-sans` to
+     weight 400, both outranking a class, so "Market energy, a flat load, last twelve months" wrapped to three lines
+     and was not bold. The first column's widths now carry Tailwind's `!` (12 characters on a phone, 24 wider), and it
+     no longer takes `font-sans`. Two test lines hold both.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
    - A native `details`, closed by default. Its summary reads "Price years: the last twelve months", with a plus or
