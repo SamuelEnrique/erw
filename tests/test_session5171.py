@@ -62,8 +62,10 @@ class ARedirectGoesWhereTheCodeSays(unittest.TestCase):
                 for m in re.finditer(r"\b(?:redirect|permanentRedirect)\(\s*(.{0,40})", line):
                     seen.setdefault(rel(f), []).append(m.group(1))
         # chain 805 (session 12405): /ask is a page again, no longer a redirect into the Grid tool
-        self.assertEqual(sorted(seen), ["app/play/battery/page.tsx"], "a page now redirects: read where to, then list it here")
+        # chain 805 (session 12405): /data/methods, the methods index release.ts names, goes to the Data page's notes by tool
+        self.assertEqual(sorted(seen), ["app/data/methods/page.tsx", "app/play/battery/page.tsx"], "a page now redirects: read where to, then list it here")
         self.assertTrue(all(a.startswith('"/play/battery?mode=normal"') for a in seen["app/play/battery/page.tsx"]))
+        self.assertTrue(all(a.startswith('"/data#methods"') for a in seen["app/data/methods/page.tsx"]))
 
     def test_no_destination_is_read_from_the_address(self):
         for f in site_files():

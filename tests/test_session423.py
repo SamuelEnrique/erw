@@ -55,7 +55,7 @@ class TheTargets(unittest.TestCase):
         self.assertIn('className="nav-aside ml-auto flex flex-wrap gap-x-4"', nav)   # session 203's row, unchanged
 
     def test_a_name_alone_on_its_line_on_about_is_24_px_tall(self):
-        page = src("site", "app", "about", "page.tsx")
+        page = src("site", "app", "_retired", "about-original", "page.tsx")  # chain 805: the page as it stood, kept in app/_retired/about-original (the new About holds no method)
         self.assertIn('className={nameOnly(p.href) ? "inline-flex min-h-6 items-center" : undefined}', page)
         self.assertIn('{nameOnly(p.href) ? null : <>: {p.line}</>}', page)
 
