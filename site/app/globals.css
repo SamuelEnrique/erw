@@ -78,3 +78,13 @@ code { overflow-wrap: anywhere; }
 /* session 1461 (fault 41): the chart of the day drawn from its record, a hover on each point */
 .prose-erw svg.digest-chart { display: block; width: 100%; height: auto; max-width: 640px; margin: 0.5rem 0 1rem; }
 .prose-erw svg.digest-chart circle { cursor: help; }
+/* session 12206 (chain 800): a reviewer (html[data-reviewer], components/GateRestore.tsx) sees no choice of a held grid:
+   PJM stays internal, and MISO, NYISO and ISO-NE as the reviewer list has them (lib/reviewer.ts HELD_GRID) */
+html[data-reviewer] nav[data-segments] [data-segment="pjm"], html[data-reviewer] nav[data-segments] [data-segment="miso"],
+html[data-reviewer] nav[data-segments] [data-segment="nyiso"], html[data-reviewer] nav[data-segments] [data-segment="isone"],
+html[data-reviewer] label[data-grid="pjm"], html[data-reviewer] label[data-grid="miso"],
+html[data-reviewer] label[data-grid="nyiso"], html[data-reviewer] label[data-grid="isone"],
+html[data-reviewer] [data-chip$=":pjm"], html[data-reviewer] [data-chip$=":miso"],
+html[data-reviewer] [data-chip$=":nyiso"], html[data-reviewer] [data-chip$=":isone"],
+html[data-reviewer] select[name="ba"] option[value="pjm"], html[data-reviewer] select[name="ba"] option[value="miso"],
+html[data-reviewer] select[name="ba"] option[value="nyis"], html[data-reviewer] select[name="ba"] option[value="isne"] { display: none; }

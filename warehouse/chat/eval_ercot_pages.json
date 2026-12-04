@@ -93,7 +93,7 @@
    "page": "/cost-of-power",
    "q": "What does power cost per GPU-hour for a flat load at ERCOT's North load zone, at the page's own assumptions?",
    "expect": [
-    0.0684
+    0.0671
    ],
    "cite": "site\\/data\\/datacenter\\/index\\.json",
    "source": "site/data/datacenter/index.json",

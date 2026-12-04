@@ -16,7 +16,7 @@
 // site's figure, computed the same way for that site's address (its own check key).
 import { useScenarios } from "@/components/decisions/ScenarioBlock";
 import { Num } from "@/components/Num";
-import { HeadlineNumber, HeadlineRow, ToolTable } from "@/components/tool/ToolPage";
+import { HeadlineNumber, HeadlineRow, Tip, ToolTable } from "@/components/tool/ToolPage";
 import { monthName, two, usdShort, whole } from "@/lib/datacenter";
 import { statOf, yearOfThrough, type Answers, type Way } from "@/lib/datacenter/answers";
 import { shown } from "@/lib/format";
@@ -95,26 +95,26 @@ export function PowerThere({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB 
       <div className="mb-6" data-two-counts="1">
       <ToolTable caption="The two counts: the price level, and the grid's own signal" minWidth={520} words head={["The count, last twelve months", "", "What it is"]}
         rows={[
-          { key: "level", cells: [`Hours at or above USD ${s.level.toLocaleString("en-US")} per MWh`, <N key="h" pre={f.pre} stat="scarce:hours" a={a} />, <span key="w" data-level-words="1">{LEVEL_WORDS}</span>] },
+          { key: "level", cells: [`Hours at or above USD ${s.level.toLocaleString("en-US")} per MWh`, <N key="h" pre={f.pre} stat="scarce:hours" a={a} />, <Tip label="what this count is" id="dc-what-1"><span key="w" data-level-words="1">{LEVEL_WORDS}</span></Tip>] },
           ...(a.notices
             ? a.notices.held
               ? [{ key: "own", cells: [`${f.gridName}'s own signal: its notices dated in these months`, <span key="n" data-own-signal="count"><N pre={f.pre} stat="notices:count" a={a} /></span>,
-                  <span key="w">Flex alerts, restricted maintenance operations and transmission or energy emergencies, as {f.gridName} posted them (caiso_grid_emergencies){a.notices.count ? `: ${typeWords(a.notices.byType)}` : ""}. The table runs to {a.notices.last}{a.notices.count === 0 && a.notices.last !== null && a.notices.last.slice(0, 7) < s.months[0] ? ", before these twelve months began, so this is not a count of none" : ""}.</span>] },
+                  <Tip label="what this count is" id="dc-what-2"><span key="w">Flex alerts, restricted maintenance operations and transmission or energy emergencies, as {f.gridName} posted them (caiso_grid_emergencies){a.notices.count ? `: ${typeWords(a.notices.byType)}` : ""}. The table runs to {a.notices.last}{a.notices.count === 0 && a.notices.last !== null && a.notices.last.slice(0, 7) < s.months[0] ? ", before these twelve months began, so this is not a count of none" : ""}.</span></Tip>] },
                 ...(a.notices.own ? [{ key: "own12", cells: [`${f.gridName}'s notices in the last twelve months its table covers, ${monthName(a.notices.own.first)} to ${monthName(a.notices.own.last)}`,
-                  <span key="n" data-own-signal="table"><N pre={f.pre} stat="notices:own:count" a={a} /></span>, <span key="w">{a.notices.own.count ? `${typeWords(a.notices.own.byType)}.` : "None."} Not the months of the price count above.</span>] }] : [])]
-              : [{ key: "own", cells: [`${f.gridName}'s own signal: its notices`, <span key="n" data-own-signal="none">not held</span>, <span key="w">No notice of {f.gridName}&apos;s is in the table.</span>] }]
+                  <span key="n" data-own-signal="table"><N pre={f.pre} stat="notices:own:count" a={a} /></span>, <Tip label="what this count is" id="dc-what-3"><span key="w">{a.notices.own.count ? `${typeWords(a.notices.own.byType)}.` : "None."} Not the months of the price count above.</span></Tip>] }] : [])]
+              : [{ key: "own", cells: [`${f.gridName}'s own signal: its notices`, <span key="n" data-own-signal="none">not held</span>, <Tip label="what this count is" id="dc-what-4"><span key="w">No notice of {f.gridName}&apos;s is in the table.</span></Tip>] }]
             : a.adders
               // session 236, after session 244: ERCOT's own signal, the adder of its operating reserve demand curve
               ? [{ key: "own", cells: [`${f.gridName}'s own signal: hours its reserve adder was at least USD ${a.adders.level} per MWh, in the part of these months it was published`,
                   <span key="n" data-own-signal="count"><N pre={f.pre} stat="adders:hours" a={a} /></span>,
-                  <span key="w" data-adder-words="1">The adder of {f.gridName}&apos;s operating reserve demand curve, the price it added to real-time energy when its reserves ran short (ercot_rtm_price_adders, the hour&apos;s mean of the on-line adder). {f.gridName} published it until {dayWords(a.adders.last)} and no longer: this count covers <N pre={f.pre} stat="adders:held" a={a} /> hours, {dayWords(a.adders.first)} to {dayWords(a.adders.last)}, and no hour of these months after, so it is not a count of the twelve months. The reliability deployment adder, which {f.gridName}&apos;s file carries since, is another thing and is not counted.</span>] },
+                  <Tip label="what this count is" id="dc-what-5"><span key="w" data-adder-words="1">The adder of {f.gridName}&apos;s operating reserve demand curve, the price it added to real-time energy when its reserves ran short (ercot_rtm_price_adders, the hour&apos;s mean of the on-line adder). {f.gridName} published it until {dayWords(a.adders.last)} and no longer: this count covers <N pre={f.pre} stat="adders:held" a={a} /> hours, {dayWords(a.adders.first)} to {dayWords(a.adders.last)}, and no hour of these months after, so it is not a count of the twelve months. The reliability deployment adder, which {f.gridName}&apos;s file carries since, is another thing and is not counted.</span></Tip>] },
                 { key: "own12", cells: [`The same adder over the last year it was published, ${dayWords(a.adders.own.from)} to ${dayWords(a.adders.own.to)}`,
-                  <span key="n" data-own-signal="table"><N pre={f.pre} stat="adders:own:hours" a={a} /></span>, <span key="w">Hours at or above the same USD {a.adders.level} per MWh. Not the months of the price count above.</span>] }]
+                  <span key="n" data-own-signal="table"><N pre={f.pre} stat="adders:own:hours" a={a} /></span>, <Tip label="what this count is" id="dc-what-6"><span key="w">Hours at or above the same USD {a.adders.level} per MWh. Not the months of the price count above.</span></Tip>] }]
               : f.gridName === "ERCOT"
               ? [{ key: "own", cells: [`${f.gridName}'s own signal: its reserve adder`, <span key="n" data-own-signal="none">not held</span>,
-                  <span key="w">{f.gridName} ended the adder of its operating reserve demand curve on 4 December 2025: the table holds no hour of it in these months.</span>] }]
+                  <Tip label="what this count is" id="dc-what-7"><span key="w">{f.gridName} ended the adder of its operating reserve demand curve on 4 December 2025: the table holds no hour of it in these months.</span></Tip>] }]
               : [{ key: "own", cells: [`${f.gridName}'s own signal`, <span key="n" data-own-signal="none">not held</span>,
-                  <span key="w">{OWN_SIGNAL[f.gridName] ? `${OWN_SIGNAL[f.gridName].name[0].toUpperCase()}${OWN_SIGNAL[f.gridName].name.slice(1)}: no table of those hours is held.` : "No table of it is held."}</span>] }]),
+                  <Tip label="what this count is" id="dc-what-8"><span key="w">{OWN_SIGNAL[f.gridName] ? `${OWN_SIGNAL[f.gridName].name[0].toUpperCase()}${OWN_SIGNAL[f.gridName].name.slice(1)}: no table of those hours is held.` : "No table of it is held."}</span></Tip>] }]),
         ]} />
       </div>
       {/* session 280: the grid's hub, hour by hour (scarcity_hours_by_grid): the USD 1,000 count and the grid's own count
@@ -125,7 +125,7 @@ export function PowerThere({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB 
           rows={s.byMonth.map((m) => ({ key: m.m, cells: [monthName(m.m), <N key="h" pre={f.pre} stat={`scarce:month:${m.m}:hours`} a={a} />, <N key="u" pre={f.pre} stat={`scarce:month:${m.m}:usd`} a={a} usd />, two(m.usd / m.hours)] }))} />
       ) : null}
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="power">
-        The hours are the page&apos;s own price files at {f.place}, counted in {f.stdName}; a flexible load&apos;s hours off are the rule&apos;s (decided from day-ahead prices before each hour), so what it avoided is what it would have avoided, not a forecast. {a.notices === null && !a.adders ? `${f.gridName}'s own emergency notices are not held as a table, so the price is the measure.` : ""}
+        How it is counted<Tip label="how it is counted" id="dc-answer-power">The hours are the page&apos;s own price files at {f.place}, counted in {f.stdName}; a flexible load&apos;s hours off are the rule&apos;s (decided from day-ahead prices before each hour), so what it avoided is what it would have avoided, not a forecast. {a.notices === null && !a.adders ? `${f.gridName}'s own emergency notices are not held as a table, so the price is the measure.` : ""}</Tip>
       </p>
     </>
   );
@@ -147,11 +147,11 @@ function ByGridCounts({ a, f }: { a: Answers; f: AnswerFacts }) {
         head={["The count, the page's twelve months", "Hours", "Of the hours held", "What it is"]}
         rows={[
           { key: "rt", cells: [`Real-time price at or above USD ${g.level.toLocaleString("en-US")} per MWh`, <N key="h" pre={f.pre} stat="sbg:rt:hours" a={a} />, <span key="d"><N pre={f.pre} stat="sbg:rt:held" a={a} />, {span(g.rt)}</span>,
-            <span key="w">The mean of the hour&apos;s 15-minute real-time prices at the hub, at or above the same level as the count above.</span>] },
+            <Tip label="what this count is" id="dc-hub-what-1"><span key="w">The mean of the hour&apos;s 15-minute real-time prices at the hub, at or above the same level as the count above.</span></Tip>] },
           { key: "own", cells: [`${f.gridName}'s own signal in force`, <N key="h" pre={f.pre} stat="sbg:own:hours" a={a} />, <span key="d"><N pre={f.pre} stat="sbg:own:held" a={a} />, {span(g.own)}</span>,
-            <span key="w">{OWN_WORDS[f.gridName] ?? "The grid's own signal, as the table holds it."}</span>] },
+            <Tip label="what this count is" id="dc-hub-what-2"><span key="w">{OWN_WORDS[f.gridName] ?? "The grid's own signal, as the table holds it."}</span></Tip>] },
         ]} />
-      <p className="mt-2 max-w-3xl text-xs text-muted">From scarcity_hours_by_grid. An hour the table does not hold is not counted, as a zero or otherwise.</p>
+      <p className="mt-2 max-w-3xl text-xs text-muted">How it is counted<Tip label="how the two counts are counted" id="dc-by-grid">From scarcity_hours_by_grid. An hour the table does not hold is not counted, as a zero or otherwise.</Tip></p>
     </div>
   );
 }
@@ -187,7 +187,7 @@ export function HowClean({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB })
       <ToolTable caption={`${f.gridName}'s carbon intensity of consumed electricity by year`} minWidth={520} head={["Year", "kg CO2 per MWh, the mean of its months", "Months held"]}
         rows={c.years.map((r) => ({ key: String(r.y), muted: r.months < 12, cells: [String(r.y), <N key="k" pre={f.pre} stat={`co2:year:${r.y}`} a={a} />, `${r.months} of 12`] }))} />
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="clean">
-        The intensity is the ERW&apos;s from EIA-930&apos;s hourly CO2 estimates (carbon_intensity_monthly and carbon_intensity_hourly, the balancing authority&apos;s consumed electricity: generation plus imports less exports); the hours counted hour by hour are the ones the live set holds of the hourly table, named above. Each figure is an average of what the grid&apos;s consumed electricity carried (location-based): not the emissions the load&apos;s own demand adds at the margin, and not a figure for any contract or certificate the load buys. A year&apos;s figure is the mean of its months held{thisYear !== null ? <>; {year(thisYear)?.months ?? 0} months of {thisYear} are held</> : null}.
+        How it is counted<Tip label="how it is counted" id="dc-answer-clean">The intensity is the ERW&apos;s from EIA-930&apos;s hourly CO2 estimates (carbon_intensity_monthly and carbon_intensity_hourly, the balancing authority&apos;s consumed electricity: generation plus imports less exports); the hours counted hour by hour are the ones the live set holds of the hourly table, named above. Each figure is an average of what the grid&apos;s consumed electricity carried (location-based): not the emissions the load&apos;s own demand adds at the margin, and not a figure for any contract or certificate the load buys. A year&apos;s figure is the mean of its months held{thisYear !== null ? <>; {year(thisYear)?.months ?? 0} months of {thisYear} are held</> : null}.</Tip>
       </p>
     </>
   );
@@ -214,10 +214,10 @@ function StatedLine({ stated, gridName }: { stated: StatedProp; gridName: string
   if (!s.statements) return <p className="mb-4 max-w-3xl text-sm" data-answer-stated="0">No public document the warehouse holds states a figure on large loads in {gridName}.</p>;
   return (
     <p className="mb-4 max-w-3xl text-sm" data-answer-stated="1">
-      Public documents state <K stat="statements" /> figures on large loads in {gridName} (<K stat="mws" /> of megawatts, <K stat="waits" /> of a wait), from <K stat="entities" /> entities in <K stat="documents" /> documents, the newest of {dayOf(s.newest ?? "")}.
+      Public documents state <K stat="statements" /> figures on large loads in {gridName} (<K stat="mws" /> of megawatts, <K stat="waits" /> of a wait), from <K stat="entities" /> entities in <K stat="documents" /> documents, the newest of {dayOf(s.newest ?? "")}.<Tip label="the newest figures" id="dc-stated-newest">
       {s.wait ? <> The newest wait: <K stat="wait:newest">{s.wait.duration_as_stated}</K>{s.wait.wait_basis ? `, ${s.wait.wait_basis}` : ""}, stated by {s.wait.parties} on {dayOf(s.wait.event_date)} in {doc(s.wait)}.</> : null}
       {s.mw ? <> The newest megawatt figure: <K stat="mw:newest">{whole(Number(s.mw.mw))}</K> MW{stageWords(s.mw.stage_class) ? `, at the stage ${stageWords(s.mw.stage_class)}` : ""}, stated by {s.mw.parties} on {dayOf(s.mw.event_date)} in {doc(s.mw)}.</> : null}
-      {" "}The figures are not added: the entities count differently, and a document often states a total and its parts. Every row, with its link, is in large_load_public.
+      {" "}The figures are not added: the entities count differently, and a document often states a total and its parts. Every row, with its link, is in large_load_public.</Tip>
     </p>
   );
 }
@@ -258,7 +258,7 @@ function StatedList({ lists, gridName }: { lists: ListsProp; gridName: string })
       {part(lists.operator, `${gridName}, the grid's operator`, "operator")}
       {part(lists.others, `Utilities and others in ${gridName}`, "others")}
       {st ? part(lists.state, `Elsewhere in ${st.name}, outside ${gridName}'s grid or across several grids`, "state") : null}
-      <p className="mt-2 text-xs text-muted">From large_load_public: facts with a link, no quoted text. The figures are not added: the entities count differently, and a document often states a total and its parts.</p>
+      <p className="mt-2 text-xs text-muted">How it is counted<Tip label="how the statements are counted" id="dc-stated">From large_load_public: facts with a link, no quoted text. The figures are not added: the entities count differently, and a document often states a total and its parts.</Tip></p>
     </details>
   );
 }
@@ -316,7 +316,7 @@ export function HowSoon({ a, f, rules, b, stated = null, lists = null }: { a: An
         rows={[...l.reports].reverse().map((r) => ({ key: r.day, cells: [day(r.day), <N key="a" pre={f.pre} stat={`ll:report:${r.day}:approved`} a={a} />, <N key="r" pre={f.pre} stat={`ll:report:${r.day}:running`} a={a} />,
           <N key="s" pre={f.pre} stat={`ll:report:${r.day}:simultaneous`} a={a} />, r.submissions === null ? "" : <><N key="n" pre={f.pre} stat={`ll:report:${r.day}:submissions`} a={a} />{r.submissionsMw !== null ? <>, <N pre={f.pre} stat={`ll:report:${r.day}:submissionsMw`} a={a} /> MW</> : null}</>] }))} />
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="soon">
-        ERCOT&apos;s Large Load Interconnection Status Update (ercot_large_load_status), the figures as each monthly report prints them; the same figure stands in more than one report when ERCOT repeated it. The rules in motion are the public dockets the warehouse holds (large_load_rules), listed in the download.
+        How it is counted<Tip label="how it is counted" id="dc-answer-soon">ERCOT&apos;s Large Load Interconnection Status Update (ercot_large_load_status), the figures as each monthly report prints them; the same figure stands in more than one report when ERCOT repeated it. The rules in motion are the public dockets the warehouse holds (large_load_rules), listed in the download.</Tip>
       </p>
     </>
   );

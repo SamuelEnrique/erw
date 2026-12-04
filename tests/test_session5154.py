@@ -78,7 +78,8 @@ class NoCookieNoStorage(unittest.TestCase):
         r = code(src("site", "app", "api", "usage", "route.ts"))
         self.assertNotRegex(r, r"Set-Cookie|cookies\(\)\.set|\.cookies\.set")
         # the one cookie it reads is the internal view's, to name a page in review "opened" for a reviewer
-        self.assertEqual(re.findall(r"cookieOf\(req, (\w+)\)", r), ["COOKIE"])
+        # session 12201 (chain 800, part B): and the reviewer link's, to count a reviewer's visit under the label alone
+        self.assertEqual(re.findall(r"cookieOf\(req, (\w+)\)", r), ["COOKIE", "REVIEWER_COOKIE"])
 
     def test_the_browser_side_keeps_nothing_and_sends_no_query(self):
         for parts in (("site", "components", "Usage.tsx"), ("site", "lib", "usage.ts")):
