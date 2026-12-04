@@ -13,9 +13,9 @@
 
 ## The ten worst
 
-- Totals: 111 confirmed faults. Thesis 16, Ask 15, Research 10, About and Start 16, Datacenters 15, Grid 15;
-  beyond the six: Terms, Privacy and entry 12, Data and methods 12. Window 1 has 53 rows in its file, window 2
-  has 68 (a fault owned by both is a row in each).
+- Totals: 122 confirmed faults. Thesis 16, Ask 15, Research 10, About and Start 16, Datacenters 15, Grid 15;
+  beyond the six: Terms, Privacy and entry 12, Data and methods 12, Research's library 11. Window 1 has 54 rows
+  in its file, window 2 has 80 (a fault owned by both is a row in each; R1's remainder after row 19 is its own row).
 - Of about 600 figures recomputed, almost all match their tables. The faults are words that claim more than the
   figure, sources a VC will not accept, held figures and batteries still reachable, and an unsaid record.
 
@@ -29,7 +29,8 @@
    Breaks Samuel's ruling, said twice. Fix: hide when `useReviewer`, as `Network.tsx` does.
 3. **R1, Research (window 2): four battery cards on `/research` today** ("BATTERIES ATE THEIR OWN LUNCH? FIVE
    GRIDS") and battery tables in its picker. Row 19 hides them, but has not landed, and hides them only in the
-   browser. Fix: land row 19 at `867cef54b`; filter on the server.
+   browser. Row 19 landed at 20:20 UTC (`dd57d24c6`): the cards are hidden, but their titles are still in the page
+   source, and `/research/<week>` draws a battery chart (L1). Fix: filter on the server; block `/research/<week>`.
 4. **T1, Thesis R3 (window 2): "a 150 USD million Series C for SolarEdge in 2025".** SolarEdge is public
    (the same report lists it as SEDG). One such line makes a VC distrust every report. Fix: drop the row, or take
    R3 off the showcase.
@@ -298,3 +299,32 @@ Decisions blocks); G8 ("Live now" over a 38-hour-old hour).
 | M10 | `/seller/erw_2026_generator_hourly.csv`, `.do`, `.py` (`site/public/seller/`) | (files) | Any path with a file extension is exempt from the gate, so the seller tool's downloads are open to anyone, not only reviewers; the note draws them as live links | Gate `site/public/seller/` (and every closed tool's public files) | window 1 |
 | M11 | `/data`, rows | 36 rows "Redivis" | Link only to a Redivis dataset the page calls closed; its status line is 69 days old | Drop the link until released | window 2 |
 | M12 | `/data`, methods index | 22 of 27 tool groups | Tools a reviewer cannot open | Show only open tools' groups | window 2 |
+
+## 9. Research's library cards, Today's chart and This week's chart (beyond the six)
+
+- Read 20:50 to 21:05 UTC. Row 19 landed at 20:20 UTC (`dd57d24c6`, gate `f92ea0c0a`), so R1 is now half
+  mended: the battery cards are hidden for a reviewer, but only in the browser (their titles are still in the page
+  source). Today's chart and This week's chart sit inside `InternalOnly`, so the same holds for them.
+- A reviewer sees eight library cards: gas_sets_price, queue_divorce, peak_hour_grids, who_rescues_whom,
+  negative_prices_west, impact_study, siting_flexible, siting_gigawatt. The six cards built from the warehouse
+  have their csv, .py and .do in `site/public/findings`, and each csv matches its card. The two siting cards say
+  "not held".
+- Figures: almost all recompute (gas_sets_price ERCOT 38.756, 40.890, 35.331, 52.842; queue 3,590.66 GW over
+  22,348 requests; impact_study's five means and the 2,019.68 difference; siting energy 33.21 and 34.59). One
+  mismatch: L4.
+- Refuter: 8 confirmed, 7 partly. It found one fault worse than any on the list (L1). Owner of every row: window 2
+  (chain 810), except the gate in L1 (window 1).
+
+| # | Page | The exact words | What is wrong | The fix | Owner |
+|---|---|---|---|---|---|
+| L1 | `/research/2026-W45` (any `/research/<week>`) | "Batteries discharging, Lower 48"; "Note: model claude-sonnet-5-5, ... USD 0.0090" | Reviewers may open any address under `/research`, and `research/[week]/page.tsx` has no battery or internal check: a battery chart, a model name and a cost, by typing the address | Block `/research/<week>` for reviewers (`NEVER`); draw internal parts on the server only | window 1 (`NEVER`), window 2 (the page) |
+| L2 | siting_gigawatt | "paid least ... at ERCOT HB_WEST: USD 41.83" | An ERCOT load pays its load-zone price, not a hub's. Among load zones LZ_SOUTH is cheapest (34.86 day-ahead, 43.49 all-in) and LZ_WEST is 5th of 8 (37.20). The card mixes a hub (cheapest) with a load zone (dearest). The title reads national; every row is ERCOT | Rank load zones only; title it "in ERCOT" | window 2 |
+| L3 | gas_sets_price, CAISO and SPP 2026 bars | 14.2% (CAISO), 38.1% (SPP); "a year a grid's history does not cover is not held" | From 1,681 and 720 autumn hours, while `iso_hub_prices_history` holds both hubs from July 2023. Full 2026 to date: CAISO 44.64%, SPP 52.60% | Recompute from the history table, or drop the bars | window 2 |
+| L4 | impact_study | "no difference beyond the error" (Uri, ERCOT) | The control, SPP South, was hit by the same storm (day-ahead daily means 2,382 to 3,489 USD/MWh, 15 to 19 Feb 2021); a real-time series is set against a day-ahead control | Choose a control the storm missed, or drop the conclusion | window 2 |
+| L5 | peak_hour_grids | "A grid with 10 percent of Texas's counted solar moved the same way"; "FIVE GRIDS" | That grid is NYISO, whose result rests on licence-held prices; two of the five grids read "license needed". Also "the batteries that now work the evening" (battery prose), and CAISO's evening share fell from 48.1 to 34.2% against the title "THE PEAK HOUR MOVED" | Drop NYISO's sentence and the battery clause; "THREE GRIDS" | window 2 |
+| L6 | queue_divorce | "Solar and battery best" | 36.3% of its MW is still pending. Among requests that ended, 85.9% withdrew, worse than gas (82.4), wind (84.0) and coal (84.4): "best" reverses. "Battery" named in the chart and a callout (the filter reads only id, title and topics) | Compare ended requests only; drop the battery label for a reviewer | window 2 |
+| L7 | queue_divorce, subtitle | "walks away 1.9 times as often as the altar does" | A share of MW withdrawn over one year's divorce-to-marriage ratio, which the card itself says is not a divorce share | Cut the comparison | window 2 |
+| L8 | siting_flexible | (the saving from giving up hours) | Every hour given up falls in the 25 to 26 January 2026 storm, none at a summer peak, yet the four-peak charge (8.62 of the 10.67 saved) is credited; the load is assumed to know the peaks in advance, unsaid | Name summer 2025, state the foresight, say the hours are one storm | window 2 |
+| L9 | negative_prices_west | "MARCH WEST"; "wind or solar paid to run behind a line that cannot carry it east" | West's count peaked in 2022; North and South grew faster (4.5x and 4.4x from 2019, West 2.1x); the cause is stated with no generation or congestion data | Retitle; cut the cause | window 2 |
+| L10 | gas_sets_price | the source line naming NYISO and ISO-NE tables; a callout "license needed" twice | Held grids named on a card that leaves them out | Drop them from the source line and the callout | window 2 |
+| L11 | every card | "26 claims were tested and 14 passed" (`FindingCard.tsx` 78 to 88) | Printed even on cards that test nothing | Print it only where the card ran tests | window 2 |
