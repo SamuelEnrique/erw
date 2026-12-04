@@ -3,7 +3,7 @@
 Tables: `texas_delivery_charges`, `texas_transmission_matrix`, `large_load_rules`, `large_load_rules_internal`
 
 The method of the page `/cost-of-power` ("What a datacenter pays", in review), the first tab of the cost of power
-beside "What a generator earns" and "What a battery earns". It answers four questions for a load the reader describes:
+tools. It answers four questions for a load the reader describes:
 what the power will cost, whether it will be there, how clean it is, and how soon it can be had.
 
 The page's face carries no method. Everything about how a figure is made, and what it leaves out, is here.
@@ -13,7 +13,7 @@ each figure of the page in page order with its inputs, formula, edge cases and a
 case hour by hour as CSV with a Stata do-file. Where that note and this one differ, that note is the newer and is
 written from the code; its section 9 lists the differences.
 
-**The page as it stands, 21 October 2026** (session 462): one page in the battery page's layout (session 213), its
+**The page as it stands, 21 October 2026** (session 462): one page in the cost of power tools' layout (session 213), its
 sections in order "What will it pay?", "Will the power be there?", "How clean?", "How soon?", "Which option is
 better?" (scenarios A and B) and "What matters most", then the block "Decisions on this page" (every modelling choice
 with the session that made it: `datacenter_pays_algorithm.md`, section 12) and the source line. Passages below that
@@ -192,8 +192,7 @@ real load also has a minimum it cannot go below and takes time to stop and start
   saves** is the flat load's cost per MWh less the load's, and in dollars the flat load's bill less the load's (a load
   that turns off buys less energy, and the row says how much).
 - **A bad month.** Of the counted months among the 36 that end with the last twelve months, the month at the top
-  tenth by cost per MWh, by nearest rank: one month in ten cost that or more. It mirrors the battery page's
-  10th-percentile month of revenue. With fewer than 36 months held it is taken over those held, and the page says
+  tenth by cost per MWh, by nearest rank: one month in ten cost that or more. With fewer than 36 months held it is taken over those held, and the page says
   how many.
 - **Power per GPU-hour.** The last twelve months' cost per MWh, times the power per GPU, times the overhead ratio,
   over 1,000. It is the energy bought at the market price and nothing else: no delivery, no demand or capacity
@@ -209,14 +208,13 @@ capacity market, a retailer's margin, or taxes.
 A share of the load's energy at a typed price per MWh, computed in the browser from the twelve months already on the
 page; the two terms are never in the address, never sent and never stored. The contracted share of the energy is
 bought at the contract price and pays nothing to the market; the rest pays what the market cost over the last twelve
-months. This is the battery page's contract arithmetic (`site/lib/batterystack.ts`, `contractResult`) with the sign of
-a buyer: a share at the typed price, the rest at the market's figure for the same twelve months. A real contract has a
+months. This is a seller's contract arithmetic with the sign of a buyer (`site/lib/datacenter.ts`, `contractResult`):
+a share at the typed price, the rest at the market's figure for the same twelve months. A real contract has a
 shape, a settlement point, collateral and a term that are not here.
 
 ### Scenarios A and B (session 194)
 
-After "What will it pay?" and the three answers (since session 213 there is no "With your contract"; the contract is two assumptions of each scenario) the page sets two scenarios side by side, as the battery page (session 179) and the
-generator page (session 186) do. Every formula is in
+After "What will it pay?" and the three answers (since session 213 there is no "With your contract"; the contract is two assumptions of each scenario) the page sets two scenarios side by side. Every formula is in
 [`datacenter_pays_algorithm.md`](datacenter_pays_algorithm.md), section 4.14; this is what the block is.
 
 **Eight assumptions**, each with its default, the default's source and a Reset: how the load runs (flat, or flexible
@@ -743,7 +741,7 @@ rows. No figure moved. What the view shows since, and from where:
 
 `site/scripts/test-datacenter.mjs`, on saved real samples (`tests/fixtures/session138`: ERCOT HB_HUBAVG, every hour of
 2021 and of 2025, both markets): a flat load pays the mean of the hourly prices; no flexible load pays more than a
-flat one, in a calm year or in the year of Winter Storm Uri; the contract arithmetic equals the battery page's; a
+flat one, in a calm year or in the year of Winter Storm Uri; the contract arithmetic equals a seller's contract with the sign turned; a
 load that turns off n hours is off in exactly n and never keeps an hour dearer than one it cut; a shifted day keeps
 its energy; an hour not held is left out. `tests/test_session138.py` runs it and checks the builder and the page.
 

@@ -373,7 +373,8 @@ class ThePage(unittest.TestCase):
         stack = src("site", "lib", "batterystack.ts")
         self.assertIn("export const DEBT = { share: 0.2, rate: 0.08, life: 20 };", stack)   # the page's own, cited to Lazard's storage cases (session 208)
         self.assertIn("export const RTE = 0.86;", stack)
-        note = src("docs", "methods", "cost_of_power.md")
+        # session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+        note = src("docs", "methods", "cost_of_power_seller.md")
         self.assertIn("86 percent, the low end of Lazard's 92 to 86 percent", note)           # the efficiency steps' range
         self.assertIn('"60% debt at an 8% interest rate"', note)
         # the two defaults no source in the repository gives say so on the page, and are not dressed as cited

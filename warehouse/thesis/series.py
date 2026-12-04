@@ -336,6 +336,69 @@ DERIVED_OK = {
 }
 
 
+# Session 12410 (window 3's hostile read T9): a change computed from one project or a handful ("26.9 months in 1999" was one
+# project; "255 MW in 1995" one request). A variable of a summary whose rows count the projects or requests it is computed
+# from is not drawn from, or to, a year that counts fewer than MIN_COUNT of them: such years at either end are left out.
+COUNT_OF = {("interconnection_durations_summary", "median_months"): "projects",
+            ("interconnection_durations_summary", "p25_months"): "projects",
+            ("interconnection_durations_summary", "p75_months"): "projects",
+            ("interconnection_durations_summary", "mw"): "projects",
+            ("interconnection_durations_summary", "median_months_5y"): "projects_5y",
+            ("interconnection_queue_summary", "on_median_years_to_operation"): "on_requests_dated",
+            ("interconnection_queue_summary", "mw_entered"): "requests_entered",
+            ("interconnection_agreements_by_grid", "mw_signed_in_year"): "projects_signed_in_year"}
+MIN_COUNT = 5
+
+
+def thin_ends(pts, counts, log=None, what=""):
+    """The points without the leading and trailing years whose count (counts: {period: n}, a period missing counts 0) is
+    under MIN_COUNT, each left out logged. A year in between stays: it is drawn, and the change is read end to end."""
+    n = lambda p: counts.get(str(p[0])[:10]) or 0      # noqa: E731
+    i, j = 0, len(pts)
+    while i < j and n(pts[i]) < MIN_COUNT:
+        i += 1
+    while j > i and n(pts[j - 1]) < MIN_COUNT:
+        j -= 1
+    gone = list(pts[:i]) + list(pts[j:])
+    if gone and log:
+        log(f"    {what}: {len(gone)} year(s) counting fewer than {MIN_COUNT} projects or requests not used as a first or last value "
+            f"({', '.join(f'{str(p[0])[:4]}: {counts.get(str(p[0])[:10]) or 0:g}' for p in gone)})")
+    return list(pts[i:j])
+
+
+# Session 12410 (window 3's hostile read T10): R2 drew one Berkeley Lab measure twice, as years (the queue summary) and as
+# months (the durations summary): 5.44 years is 65.3 months. A trend is not drawn with a series that measures what an
+# earlier trend's chart already measures: the same id, the same table, entity and variable, or a pair named here.
+SAME_MEASURE = {("interconnection_queue_summary", "on_median_years_to_operation"): "median time from request to operation",
+                ("interconnection_durations_summary", "median_months"): "median time from request to operation"}
+
+
+def measure_key(e):
+    """What a catalog entry measures, as a key two entries share when they draw the same thing."""
+    if e.get("source") == "ERW":
+        same = SAME_MEASURE.get((e.get("table"), e.get("variable")))
+        parts = str(e.get("entity", "")).split(":")
+        if same and (len(parts) < 3 or parts[2] == "all"):
+            return ("measure", same, parts[1] if len(parts) > 1 else parts[0])
+        return ("erw", e.get("table"), e.get("entity"), e.get("variable"))
+    return ("id", e.get("id"))
+
+
+def one_chart_a_measure(picks, by_id, log=None):
+    """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged."""
+    out, seen = {}, {}
+    for n in sorted(picks):
+        e = by_id.get(picks[n]["id"]) or {"id": picks[n]["id"]}
+        k = measure_key(e)
+        if k in seen:
+            if log:
+                log(f"  trend {n}: {picks[n]['id']} measures what trend {seen[k][0]}'s chart ({seen[k][1]}) measures; the trend is not drawn")
+            continue
+        seen[k] = (n, picks[n]["id"])
+        out[n] = picks[n]
+    return out
+
+
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
@@ -557,15 +620,24 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     """{id, source, title, unit, freq, url, retrieved, points: [[period, value]], cut, note}. Raises on a failure."""
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     src = entry["source"]
+    counts = None
     if src == "ERW":
         path = os.path.join(table_dir, entry["table"] + ".csv")
         if not os.path.exists(path):
             path = _restore(entry["table"], os.path.join(ROOT, "runs", "thesis_tables"), log)      # never into warehouse/output
         df, head = _read(path)
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
+        # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
+        # not an observation, and is not drawn as one
+        if "x_projected" in part.columns:
+            part = part[part["x_projected"].astype(str).str.lower() != "projected"]
         if entry.get("unit") and "unit" in df.columns:
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
+        cv = COUNT_OF.get((entry["table"], entry["variable"]))      # session 12410 (T9): the counts the values rest on
+        if cv:
+            cnt = df[(df["entity"] == entry["entity"]) & (df["variable"] == cv)]
+            counts = {r["ts_utc"][:10]: (_num(r["value"]) or 0) for _, r in cnt.iterrows()}
         retrieved = (re.search(r"[Rr]etrieved[^0-9]*(\d{4}-\d{2}-\d{2})", head) or [None, ""])[1]
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
@@ -638,6 +710,10 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     keep = MAX_YEARS if entry.get("freq") in ("annual", "P1Y") else MAX_POINTS
     cut = len(pts) > keep
     pts = pts[-keep:]
+    if counts is not None:      # session 12410 (T9): after the cut, so the first year drawn is never a thin one
+        pts = thin_ends(pts, counts, log, entry["id"])
+        if len(pts) < 3:
+            raise RuntimeError(f"{len(pts)} values counting {MIN_COUNT} or more: too few to draw")
     return {"id": entry["id"], "source": src, "title": entry["title"], "unit": entry.get("unit") or "", "freq": entry["freq"], "url": redact(url),
             "retrieved": retrieved, "points": pts, "cut": cut, "note": note}
 

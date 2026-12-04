@@ -110,7 +110,8 @@ import { GENERATOR_DECISIONS } from "@/lib/decisions";
 export const metadata: Metadata = { title: "What a generator earns" };
 export const dynamic = "force-dynamic";
 
-const METHOD = "/data/methods/cost_of_power";
+// session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+const METHOD = "/data/methods/cost_of_power_seller";
 const ALGORITHM = "/data/methods/generator_earns_algorithm";
 const HOURLY_CSV = "/seller/erw_2026_generator_hourly.csv", DO_FILE = "/seller/erw_2026_generator_replication.do", MIRROR = "/seller/erw_2026_generator_replication.py";
 const MONTHS_CSV = "/cost-of-power/seller/months.csv", TABLES_CSV = "/cost-of-power/seller/tables.csv";

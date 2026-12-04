@@ -978,9 +978,36 @@ function gridNotes(a: { grid?: string }, scope: Scope): Json {
 }
 
 /** Run one tool. Returns the result and whether it is an error the model should see. */
-export async function runTool(name: string, input: unknown, scope: Scope = null): Promise<{ out: Json; isError: boolean }> {
+/** Chain 805 (session 12410), window 3's hostile read A13: the tables a review link's question may not read, batteries
+ * and storage (Samuel's ruling of 4 December 2026: no battery tool, page or finding is shown to a reviewer). */
+export const CLOSED_TO_REVIEWER = /batter|storage|shoulder/i;
+export const CLOSED_MESSAGE = "This table is not open to a review link. Say that this question is not answered here, and name no figure from it.";
+
+/** The tables a call names: describe_table's and query's table, compare's two. */
+export function closedTablesIn(name: string, a: Json): string[] {
+  const t = (x: unknown) => (x && typeof x === "object" && typeof (x as Json).table === "string" ? [String((x as Json).table)] : []);
+  if (name === "compare") return [...t(a.a), ...t(a.b)];
+  return t(a);
+}
+
+/** A list_tables answer less the tables closed to this question (its count with it); any other answer as it is. */
+export function hideClosed(name: string, out: Json, closed: RegExp): void {
+  if (name !== "list_tables" || !Array.isArray(out.tables)) return;
+  out.tables = (out.tables as Json[]).filter((r) => !closed.test(String(r.table)));
+  out.n_tables = (out.tables as Json[]).length;
+}
+
+export async function runTool(name: string, input: unknown, scope: Scope = null, closed: RegExp | null = null): Promise<{ out: Json; isError: boolean }> {
   try {
     const a = (input ?? {}) as Json;
+    if (closed) {
+      if (closedTablesIn(name, a).some((t) => closed.test(t))) return { out: { error: CLOSED_MESSAGE }, isError: true };
+      if (name === "list_tables") {
+        const out = await listTables(a, scope);
+        const kept = (out.tables as Json[]).filter((r) => !closed.test(String(r.table)));
+        return { out: { ...out, n_tables: kept.length, tables: kept }, isError: false };
+      }
+    }
     if (name === "list_tables") return { out: await listTables(a, scope), isError: false };
     if (name === "describe_table") return { out: await describeHeld(a as { table: string }, scope), isError: false };
     if (name === "query") return { out: await query(a as unknown as QueryArgs, scope), isError: false };

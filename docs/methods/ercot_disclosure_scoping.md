@@ -78,9 +78,8 @@ USD 1.58 or more; 68 of the 320 resources had no day-ahead award of any kind all
 
 **This is not what the batteries earned.** It is their day-ahead awards valued at day-ahead prices. A battery holds an
 energy award in 8 percent of its hours; most of what a battery does in ERCOT is decided in real time, and that is in
-the other report. For scale only: the battery page's model, for the same month, gives USD 2.87 per kW for a two-hour
-battery on the day-ahead schedule and USD 2.69 with perfect foresight (4.45 and 3.94 for four hours). The two cannot
-be compared until the real-time side is added.
+the other report. These awards cannot be set against a model of a battery's earnings until the real-time side is
+added.
 
 ## How a measured revenue per kW could be built
 

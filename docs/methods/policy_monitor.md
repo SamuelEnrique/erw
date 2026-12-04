@@ -299,7 +299,7 @@ no row), `state_rules.json` (every proceeding and order held, with the grid it i
 regulator's list, whether it is asked, the reason if not, and the last run). The daily run rebuilds the last three
 after the refresh step and **never writes a thinner file**: without the tables nothing is written, a file with
 fewer rows or reads than the one held is refused, and a file that would only change its build time is left. No
-live page (`/cost-of-power/battery`, `/network`, `/storage`) reads any of these tables or files.
+page live when this was written reads any of these tables or files.
 
 ### The first view, "Every action, scored" (session 164)
 

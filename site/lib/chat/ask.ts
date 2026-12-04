@@ -10,7 +10,7 @@
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import spec from "./spec.json";
-import { cataloguedNames, nearestFor, runTool as runWarehouseTool, scopeOf, type Scope } from "./tools";
+import { CLOSED_MESSAGE, cataloguedNames, closedTablesIn, hideClosed, nearestFor, runTool as runWarehouseTool, scopeOf, type Scope } from "./tools";
 import { recordCall } from "./ledger";
 import { CUT_SHORT, askedAboutProblem, cutShort, heldTables, plainDates, refusalFigureProblem, refusalFigures, refusedAgainNote, refusedRead, refusedWhole, tablesNamed, unlistedNamed, unlistedTables,
   unlistedOf, withAskedAboutNames, withHoldWords, withRefusalWords, withUnlistedWords } from "./refused";
@@ -62,7 +62,9 @@ export type AskOptions = { history?: unknown; onEvent?: (e: AskEvent) => void; /
    * ends in an error is thrown, and its answer's own count is lost with it, though its model calls were paid for: on 14
    * November 2026 a question that stopped at the model's output limit was recorded at USD 0 where the ledger held USD
    * 0.31. A caller that counts spend (an evaluation's runner) reads the meter when the loop throws. */
-  meter?: AskMeter };
+  meter?: AskMeter;
+  /** chain 805 (session 12410), hostile read A13: tables this question may not read (a review link's: CLOSED_TO_REVIEWER) */
+  closed?: RegExp };
 export type AskMeter = { cost_usd?: number | null; tool_calls?: number; usage?: { input: number; output: number; cache_write: number; cache_read: number; requests: number };
   /** the stop reason of the last model call */ stop?: string | null; trace?: unknown[] };
 
@@ -383,7 +385,11 @@ export async function ask(question: string, today = new Date().toISOString().sli
     try {
       if (again !== undefined) return { out: { note: refusedAgainNote(again, refusedWholeWords.get(again) ?? "") }, isError: false, repeat: true };
       if (repeat) return { out: { note: "this exact call was already made for this question and its result is above: answer from it; do not call it again" }, isError: false, repeat: true };
+      // chain 805 (session 12410), hostile read A13: a table closed to this question is refused before any tool runs
+      const closed = opts.closed ?? null;
+      if (closed && closedTablesIn(name, (input ?? {}) as Record<string, unknown>).some((x) => closed.test(x))) return { out: { error: CLOSED_MESSAGE }, isError: true };
       const got = await (profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc));
+      if (closed) hideClosed(name, got.out, closed);
       // session 6136 (lib/chat/refused.ts withAskedAbout): the list's own result says, before its rows, which table of the
       // record the question names and this site cannot read, in the tools' words for it; the table counts as refused whole
       if (!profile && name === "list_tables" && !got.isError) {

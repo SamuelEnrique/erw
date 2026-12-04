@@ -52,13 +52,16 @@ FIELDS = {
                               ["charging_solar_month_se"], ["charging_solar_month_r2"]],
     "batteries_curtailment_hourly": [["y{label_year}_pred_charging_mw"], ["y{label_year}_obs_charging_mw"], ["corr_curtailed_charging"], ["charging_r2"],
                                      ["y{period}_sat_curt_hours"], ["y{period}_sat_curt_hours"]],
-    "gas_sets_price": [["ercot_first"], ["ercot_last"], ["isone_first"], ["isone_last"], ["ercot_last_hr6p5"], ["ercot_last_hr8"]],
+    # chain 805 (L10, L3): callout 1 is CAISO's and SPP's last full year, from the history, no longer ISO-NE's
+    "gas_sets_price": [["ercot_first"], ["ercot_last"], ["caiso_last"], ["spp_last"], ["ercot_last_hr6p5"], ["ercot_last_hr8"]],
     "impact_study": [["series_pre"], ["series_post"], ["control_pre"], ["control_post"], ["did"], ["reg_did_se"]],
     "negative_prices_west": [["ercot_west_first"], ["ercot_west_last"], ["ercot_houston_first"], ["ercot_houston_last"],
                              ["ercot_west_first_share"], ["ercot_west_last_share"]],
-    "peak_hour_grids": [["ercot_first_evening_pct"], ["ercot_last_evening_pct"], ["nyiso_first_evening_pct"], ["nyiso_last_evening_pct"],
-                        ["ercot_last_solar_mw"], ["nyiso_last_solar_mw"]],
-    "queue_divorce": [["withdrawn_pct", "requested_gw"], ["operational_pct"], ["worst_withdrawn_pct"], ["best_withdrawn_pct"],
+    # chain 805 (L5): CAISO in NYISO's place (its first full year, 2023 being a part-year, and its last)
+    "peak_hour_grids": [["ercot_first_evening_pct"], ["ercot_last_evening_pct"], ["caiso_full0_evening_pct"], ["caiso_last_evening_pct"],
+                        ["ercot_last_solar_mw"], ["caiso_last_solar_mw"]],
+    # chain 805 (L6): the least and most withdrawn of the MW whose request ended
+    "queue_divorce": [["withdrawn_pct", "requested_gw"], ["operational_pct"], ["best_withdrawn_of_ended_pct"], ["worst_withdrawn_of_ended_pct"],
                       ["cdc_divorce_rate", "cdc_marriage_rate"], ["cdc_ratio_pct"]],
     "who_rescues_whom": [["n_to_export"], ["n_to_import"], ["grid_baseline_abs"], ["grid_event_abs"], ["big_exp_baseline_abs"], ["big_exp_event_abs"]],
     "siting_battery_swing": [["narrowest"], ["widest"], ["median"], ["nodes"], ["widest_p10"], ["widest_p90"]],

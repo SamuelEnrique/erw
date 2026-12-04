@@ -431,7 +431,7 @@ The tab's peak of the last whole year (`grid_peak_vs_capacity`) is this table's 
 
 ### California: the batteries' charging inside EIA's demand
 
-Session 7508 found that CAISO's demand here grew 4.45 percent from 2019 to 2025 while California's retail sales fell 2.96 percent. Session 7512 (the read of `/shoulder`) found that EIA-930's demand for California counts the power the grid's batteries take to charge, and CAISO's own supply by fuel does not. This session put the two together, on the rows this machine holds (`replication/demand_growth/california_charging.py`, on `california_rows.csv` beside it):
+Session 7508 found that CAISO's demand here grew 4.45 percent from 2019 to 2025 while California's retail sales fell 2.96 percent. Session 7512 found that EIA-930's demand for California counts the power the grid's batteries take to charge, and CAISO's own supply by fuel does not. This session put the two together, on the rows this machine holds (`replication/demand_growth/california_charging.py`, on `california_rows.csv` beside it):
 
 1. A month's demand by EIA is this table's `avg_demand_mw_mMM` for `eia930:CISO`.
 2. A month's charging is, on that month's average day by CAISO's own data (`shoulder_hours_monthly`, `iso:caiso_own`, `avg_battery_mw_hHH`), the sum over the hours whose figure is below zero, sign turned, divided by 24: MW on average. It is held from June 2025 (16 months, to September 2026).

@@ -215,6 +215,9 @@ def gas_sets_price(df, a):
             continue   # session 11405: ISO-NE, held for a license, has no row in the download
         n[f"{grid}_first"], n[f"{grid}_last"] = float(at.loc[(grid, first), k]), float(at.loc[(grid, last), k])
     n["ercot_last_hr6p5"], n["ercot_last_hr8"] = float(at.loc[("ercot", last), "share_below_hr6p5"]), float(at.loc[("ercot", last), "share_below_hr8"])
+    for grid in ("caiso", "spp"):   # chain 805 (L3): their last full year, read from iso_hub_prices_history
+        if (grid, last) in at.index and pd.notna(pd.to_numeric(at.loc[(grid, last), k], errors="coerce")):
+            n[f"{grid}_last"] = float(at.loc[(grid, last), k])
     return n
 
 
@@ -258,6 +261,10 @@ def peak_hour_grids(df, a):
             continue
         first, last = held[0], max((y for y in held if y < this), default=None)
         n[f"{grid}_first_evening_pct"] = float(h0.loc[(grid, first), "share_evening_pct"])
+        # chain 805 (L5): the first full year (300 days or more, before this year), where the first year held is a part-year
+        full = [y for y in held if y < this and float(h0.loc[(grid, y), "n_days"]) >= 300]
+        if full:
+            n[f"{grid}_full0_evening_pct"] = float(h0.loc[(grid, full[0]), "share_evening_pct"])
         if last is not None:
             n[f"{grid}_last_evening_pct"] = float(h0.loc[(grid, last), "share_evening_pct"])
             n[f"{grid}_last_solar_mw"] = float(h0.loc[(grid, last), "solar_mw_yearend"])
@@ -268,7 +275,9 @@ def queue_divorce(df, a):
     allr = df[df["technology"] == "All technologies"].iloc[0]
     rest = df[df["technology"] != "All technologies"]
     return {"withdrawn_pct": float(allr["withdrawn_pct"]), "requested_gw": float(allr["requested_gw"]), "operational_pct": float(allr["operational_pct"]),
-            "worst_withdrawn_pct": float(rest["withdrawn_pct"].max()), "best_withdrawn_pct": float(rest["withdrawn_pct"].min()),
+            # chain 805 (L6): ranked on the MW whose request ended (withdrawn or operating)
+            "worst_withdrawn_of_ended_pct": float(rest["withdrawn_of_ended_pct"].astype(float).max()),
+            "best_withdrawn_of_ended_pct": float(rest["withdrawn_of_ended_pct"].astype(float).min()),
             "cdc_divorce_rate": float(allr["cdc_divorce_rate_per_1000"]), "cdc_marriage_rate": float(allr["cdc_marriage_rate_per_1000"]),
             "cdc_ratio_pct": float(allr["cdc_divorce_rate_per_1000"]) / float(allr["cdc_marriage_rate_per_1000"]) * 100.0}
 

@@ -201,12 +201,34 @@ class Series:
         return f"{k.get('entity', '')} {k.get('variable', '')}{m}{extra}"
 
 
+# Session 12410 (window 3's hostile read T2; Samuel's order "drop or dash projected rows everywhere"): a publisher's
+# projection kept beside its observations in one table (eia411_capacity_margins_annual's x_projected, made in November
+# 2016, whose 2027 rows turn "fresh" in 2028; eia_steo_forecasts' x_kind; the AEO's and eia_ieo_projections' x_history)
+# is not an observation: it is neither flagged nor counted in a series' history. The column and its value, as written.
+PROJECTION_FLAGS = (("x_projected", "projected"), ("x_kind", "forecast"), ("x_history", "projection"))
+
+
+def drop_projected(ch, flags, stats):
+    """The chunk without the rows a projection column marks; stats["projected_rows"] counts those left out."""
+    m = pd.Series(False, index=ch.index)
+    for c, v in flags:
+        m |= ch[c].astype(str).str.strip().str.lower() == v
+    if not m.any():
+        return ch
+    stats["projected_rows"] = stats.get("projected_rows", 0) + int(m.sum())
+    return ch[~m].copy()
+
+
 def read_series(table, cols, in_dir, cfg, stats):
     """Every series of a table as daily arrays. stats counts what is left out and why."""
     key = [c for c in cfg["key_columns"] + cfg["key_extra_columns"] if c in cols]
     use = key + ["ts_utc", "value"] + [c for c in ("unit", "source", "geo") if c in cols and c not in key]
+    flags = [(c, v) for c, v in PROJECTION_FLAGS if c in cols and c not in use]
+    use += [c for c, _ in flags]
     parts, units, srcs, geos = [], [], [], []
     for ch in pd.read_csv(os.path.join(in_dir, table + ".csv"), comment="#", dtype=str, usecols=use, chunksize=common.CHUNK, keep_default_na=False):
+        if flags:
+            ch = drop_projected(ch, flags, stats)
         ch["value"] = pd.to_numeric(ch["value"], errors="coerce")
         ch = ch[ch["value"].notna() & (ch["ts_utc"].str.len() >= 10)]
         if ch.empty:

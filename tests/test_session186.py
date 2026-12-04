@@ -311,7 +311,8 @@ class ThePage(unittest.TestCase):
                      "battery_4h: { capex: 1110, life: 20, fom: 22,", "peaker: { capex: 1300, life: 30, fom: 13.5,"):
             self.assertIn(line, merchant)
         self.assertIn("costs: { ...costsOf(k), capex: D.capex, fom: D.fom, life: D.life,", self.page)   # the scenarios' defaults are the page's own
-        note = src("docs", "methods", "cost_of_power.md")
+        # session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+        note = src("docs", "methods", "cost_of_power_seller.md")
         self.assertIn('"60% debt at an 8% interest rate"', note)
         self.assertIn('"Economic life sets debt amortization schedule"', note)
         # the two defaults no source in the repository gives say so on the page, and are not dressed as cited

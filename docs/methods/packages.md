@@ -207,8 +207,8 @@ Ten figures of the site, each with the check key the page writes (the key check-
 | `/grid/ercot` | `series|price_board_latest|ercot:HB_HUBAVG|da_avg_30d|2026-10-22T00:00:00+00:00` | 38.8049 | local | skipped: held whole by the record, so refused on the live set; this machine's copy predates the day |
 | `/grid/ercot` | `series|price_board_peak_offpeak|ercot:HB_HUBAVG|da_peak_mean|2026-10-22T00:00:00+00:00` | 35.3575 | local | skipped: held whole by the record, so refused on the live set; this machine's copy predates the day |
 | `/grid/ercot` | `series|state_generation_mix_monthly|eia:US|net_generation_solar_mwh|2026-07-01T00:00:00+00:00` | 41411776.3 | live | reproduced |
-| `/cost-of-power/battery` | `series|node_basis_summary|ercot:HB_HUBAVG|dam_storage_hub_spread_4h|2026-09-01T00:00:00+00:00` | 52.3975 | local | reproduced |
-| `/cost-of-power/battery` | `series|price_years_by_window|ercot:HB_HUBAVG|battery_foresight_4h_year_2025|2025-01-01T00:00:00+00:00` | 87.439609 | local | reproduced |
+
+The table lists eight of the ten. The other two are figures of a page in review, read on the local backend, and both were reproduced exactly (session 12410: no figure of that page is listed in an open note).
 
 Eight of ten are reproduced exactly; no fault was found in the package or in the pages' library. The two others are the price board's tables (`price_board_latest`, `price_board_peak_offpeak`), whose license verdict is `unsettled` (held whole for their ISO-NE, MISO and NYISO rows). The package refuses them on the live set, as this note says it must, while the Grid tool shows their ERCOT figures. Whether a held table's public rows may be shown is the owner's ruling (`docs/licenses.md`, "Held figures that still show").
 

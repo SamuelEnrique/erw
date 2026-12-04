@@ -41,7 +41,7 @@ function Runs({ runs, selected }: { runs: RunRow[]; selected: string | null }) {
     <div className="max-h-[22rem] overflow-auto border border-rule">
       <table className="w-full min-w-[820px] border-collapse text-sm" data-thesis-runs={runs.length}>
         <thead>
-          <tr className="sticky top-0 border-b border-rule bg-panel text-[10px] uppercase tracking-wide text-muted">
+          <tr className="sticky top-0 border-b border-rule bg-panel text-xs text-muted">
             <th className="py-1 pl-2 pr-3 text-left font-normal">Niche</th><th className="pr-3 text-left font-normal">Stage</th><th className="pr-3 text-left font-normal">Geography</th>
             <th className="pr-3 text-left font-normal">Status</th><th className="pr-3 text-left font-normal">Requested</th><th className="pr-3 text-right font-normal">Companies</th><th className="pr-2 text-left font-normal">PitchBook</th>
           </tr>
@@ -87,7 +87,7 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
       <header className="mb-3 border-b border-rule pb-2">
         <h2 className="font-serif text-2xl text-accent">{str(run.niche)}
           {/* session 169: a run started with "Run anyway" on a niche the gate refused is flagged on its report */}
-          {report?.gate?.forced === true ? <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-accent px-1 align-middle font-sans text-[10px] font-semibold uppercase tracking-wide text-accent" title={FORCED_NOTE} data-thesis-forced="1">{FORCED_MARK}</span></> : null}
+          {report?.gate?.forced === true ? <>{" "}<span className="cursor-help whitespace-nowrap rounded-sm border border-accent px-1 align-middle font-sans text-xs font-semibold text-accent" title={FORCED_NOTE} data-thesis-forced="1">{FORCED_MARK}</span></> : null}
         </h2>
         <p className="mt-0.5 text-xs text-muted">
           {[str(run.stage), str(run.geography)].filter(Boolean).join(", ")}{str(run.stage) || str(run.geography) ? " | " : ""}
@@ -115,6 +115,11 @@ function Cards({ selected }: { selected: string | null }) {
   return (
     <section aria-label="Finished reports" data-thesis-cards={SHOWCASE.length}>
       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
+      {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table */}
+      <p className="mb-2 max-w-[68ch] text-xs" data-thesis-machine="1">
+        These reports were run on the warehouse machine, with its tables. A run from this page draws its trends from EIA
+        series only.
+      </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {SHOWCASE.map((c) => {
           const on = c.run_id === selected;
@@ -124,7 +129,7 @@ function Cards({ selected }: { selected: string | null }) {
                 className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
                 <span className="block font-serif text-xl leading-snug text-ink">{c.niche}</span>
                 <span className="mt-2 block text-xs">{c.drawn} of 5 trends drawn from a real series, {c.sources} sources cited</span>
-                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
+                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 on the warehouse machine, in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
               </Link>
             </li>
           );

@@ -20,7 +20,7 @@ export function LineageMap({ data }: { data: Lineage }) {
     <div data-lineage={`${data.tools.length}x${data.tables.length}`}>
       <div className="grid gap-4 md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)]">
         <div>
-          <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide">Tools ({data.tools.length})</h3>
+          <h3 className="mb-2 text-xs font-semibold">Tools ({data.tools.length})</h3>
           <ul className="grid gap-1">
             {data.tools.map((x) => {
               const on = tb ? marked.has(x.href) : x.href === tool;
@@ -36,7 +36,7 @@ export function LineageMap({ data }: { data: Lineage }) {
           </ul>
         </div>
         <div className="min-w-0">
-          <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide">Tables ({data.tables.length})</h3>
+          <h3 className="mb-2 text-xs font-semibold">Tables ({data.tables.length})</h3>
           <ul className="flex flex-wrap gap-1">
             {data.tables.map((x) => {
               const on = lit.has(x.name);

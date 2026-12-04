@@ -125,7 +125,7 @@ class TheSourceOfThePage(unittest.TestCase):
         held = cell.index("licenseNeeded(r.table_name)")
         self.assertLess(held, cell.index("Held: license needed"))
         self.assertLess(cell.index("Held: license needed"), cell.index("/api/download?table="))
-        self.assertLess(cell.index("/api/download?table="), cell.index("site.redivis.url"))
+        self.assertLess(cell.index("/api/download?table="), cell.index("Not yet released"))  # session 12410 (M11): no Redivis link on a row until release
         self.assertIn('r.in_live_set === "yes"', cell[:cell.index("/api/download?table=")])
         # the download route refuses a held table whatever the address (lib/license.ts)
         self.assertIn("if (licenseNeeded(table)) return text(", src("site", "app", "api", "download", "route.ts"))
