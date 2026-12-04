@@ -1,6 +1,5 @@
 // Session 12202 (chain 800, part E): the start page's words and counts (app/start/page.tsx). No battery, no price board
 // and no other tool than the six doors is named here (Samuel's ruling of 4 December 2026).
-import { licenseByGrid, licenseByRow, licenseNeeded } from "@/lib/license";
 
 /** Samuel's one-line description of the ERW, 16 November 2026, word for word. */
 export const ERW_SENTENCE = "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools.";
@@ -41,44 +40,3 @@ export const DOORS: Door[] = [
     steps: ["Read what the ERW is.", "Open Data and methods.", "Pick a table and read its source."],
   },
 ];
-
-type CatalogueLike = { table_name: string; n_rows: number | null; last_run: string | null };
-
-/** Tables, their rows and the newest refresh, from the live catalogue's public rows, counted as /about counts them
- * (lib/about.ts `open`, chain 805): a table held whole as "license needed" is left out; one held only for some grids or
- * rows shows its other rows, so it counts. Brand read B9 (4 December 2026): /start said 114 tables where /about said 107. */
-export function startCounts(all: CatalogueLike[]): { tables: number; rows: number; newest: string | null } {
-  const rows = all.filter((r) => !licenseNeeded(r.table_name) || licenseByGrid(r.table_name) || licenseByRow(r.table_name));
-  let total = 0;
-  let newest: string | null = null;
-  for (const r of rows) {
-    total += Number(r.n_rows ?? 0);
-    if (r.last_run && (newest === null || r.last_run > newest)) newest = r.last_run;
-  }
-  return { tables: rows.length, rows: total, newest };
-}
-
-type SourceLike = { publisher: string; report: string };
-
-/** The publishers of the source registry, each counted once: a publisher written with its short name in brackets in one
- * row ("California ISO (CAISO)") and without it in another ("CAISO", "California ISO") is one; the ERW's own derived
- * sources and the news stories are not counted. */
-export function publisherCount(sources: SourceLike[]): number {
-  const rows = sources.filter((s) => !s.report.startsWith("news stories") && !/^Energy Research Warehouse/i.test(s.publisher.trim()));
-  const short = new Map<string, string>();
-  const parts = (p: string) => {
-    const m = /^(.*?)\s*\(([^()]+)\)\s*$/.exec(p.trim());
-    return m ? { name: m[1].trim(), abbr: m[2].trim() } : { name: p.trim(), abbr: null };
-  };
-  for (const s of rows) {
-    const { name, abbr } = parts(s.publisher);
-    if (abbr) short.set(name.toLowerCase(), abbr.toLowerCase());
-  }
-  const keys = new Set<string>();
-  for (const s of rows) {
-    const { name, abbr } = parts(s.publisher);
-    const k = (abbr ?? short.get(name.toLowerCase()) ?? name).toLowerCase();
-    if (k) keys.add(k);
-  }
-  return keys.size;
-}

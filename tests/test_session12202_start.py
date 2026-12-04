@@ -48,8 +48,10 @@ class TheWords(unittest.TestCase):
             self.assertNotIn(chr(0x2013), t)
 
     def test_the_counts_come_from_the_live_catalogue_and_the_registry(self):
-        self.assertIn("startCounts", self.page)
-        self.assertIn("publisherCount(DOCS.sources)", self.page)
+        # session 12410 (hostile read S1): /start counts as /about and /data do, with lib/about.ts
+        self.assertIn("counts(cat.data, DOCS.sources)", self.page)
+        self.assertIn('import { counts } from "@/lib/about";', self.page)
+        self.assertNotIn("startCounts", self.page + self.lib)
         self.assertIn("export const revalidate = 3600;", self.page)
 
     def test_the_page_is_in_review_and_not_indexed(self):

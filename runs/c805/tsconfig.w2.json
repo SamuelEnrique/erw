@@ -11,6 +11,9 @@
   },
   "include": [
     "../../site/app/api/ask/route.ts",
+    "../../site/app/start/page.tsx",
+    "../../site/lib/start.ts",
+    "../../site/components/analysis/FindingCard.tsx",
     "../../site/app/ask/**/*.tsx",
     "../../site/app/about/**/*.tsx",
     "../../site/app/data/**/*.tsx",
