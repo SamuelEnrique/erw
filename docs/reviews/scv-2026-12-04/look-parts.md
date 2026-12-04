@@ -90,7 +90,9 @@ file checks these as well as the part's own rules below.
      now carry `!`, and so does their `no-underline` (`.brand-a li a` underlines a link in a list item).
      **For a desktop window:** `app/tokens.css` is imported outside the cascade layers, like `globals.css`, so every
      `.brand-a` rule beats every class a part writes, whatever its specificity; a part's class that disagrees with
-     one needs `!`. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
+     one needs `!`. Fold, InputPanel and HeadlineFigure were read against the same rules at 13:28 PST and agree
+     with every one that reaches them (the panel's edge, the fields' grey edge and 16 px on a phone, the serif's
+     weight and the 20 px title); the one disagreement is the fields' mono face, question 8. Others checked and harmless: the chart's text rule (YearBars sets its mono inline, which wins), the white
      line between touching bars, the serif's weight, the 68-character measure.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
