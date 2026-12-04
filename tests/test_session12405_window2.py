@@ -159,8 +159,7 @@ class AskPage(unittest.TestCase):
         page = src("site", "app", "about", "page.tsx")
         for words in ("Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.", 'id="glossary"', 'id="digest"', "/data/methods/periodicals"):
             self.assertIn(words, page)
-        code = "
-".join(l for l in page.splitlines() if not l.lstrip().startswith("//"))
+        code = " ".join(l for l in page.splitlines() if not l.lstrip().startswith("//"))
         self.assertNotRegex(code, r"(?i)batter")
 
     def test_no_em_dash_in_the_files_of_this_chain(self):
