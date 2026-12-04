@@ -6,7 +6,8 @@
 //   node scripts/check-cross-checks.mjs --files [--root <repository>]   (no browser, no server: the files only)
 //
 // In the internal view, for /cost-of-power/battery, /cost-of-power/seller and /cost-of-power:
-//   1. the page's source line says "Checked against: N published figures (...)", with a link;
+//   1. the page's source line says "Checked against: N published figures (...)" (/cost-of-power since chain 800:
+//      "Compared with N published figures (...)", with what the comparison shows), with a link;
 //   2. the link opens the page's step-by-step Method note at its section "Cross-checks";
 //   3. that section's table has N rows, each with our figure, the published figure, its source, the gap and the reason,
 //      and no cell is empty;
@@ -254,7 +255,9 @@ const code = await withBrowser(async ({ go, evaluate, unlock, sleep }) => {
     await go(base + path);
     await sleep(1200);
     const line = await evaluate(`(() => { const e = document.querySelector("[data-checked-against]"); return e ? { n: Number(e.getAttribute("data-checked-against")), text: e.textContent.replace(/\\s+/g, " ").trim(), href: e.querySelector("a")?.getAttribute("href") ?? "" } : null; })()`);
-    check(!!line && line.n > 0 && line.text.startsWith(`Checked against: ${line.n} published figures (`), `${path}: the source line says what the page was checked against`, line ? line.text : "no line");
+    // chain 800, hostile read D2, Samuel's word of 4 December 2026: /cost-of-power's line reads "Compared with N published
+    // figures (...): 3 agree within USD 1; ...", its counts taken from the note's table (lib/datacenter/crosschecks.ts)
+    check(!!line && line.n > 0 && (line.text.startsWith(`Checked against: ${line.n} published figures (`) || line.text.startsWith(`Compared with ${line.n} published figures (`)), `${path}: the source line says what the page was checked against`, line ? line.text : "no line");
     if (!line) continue;
     console.log(`     ${line.text}`);
     check(line.href === `/data/methods/${note}#cross-checks`, `${path}: the line links to its Method note's section`, line.href);
