@@ -166,7 +166,7 @@ const delivery = JSON.parse(read("../data/datacenter/texas_delivery.json"));
 const internalFigures = [...new Set([...(delivery.matrix ?? []), ...delivery.rows].flatMap((r) => [String(r.value_as_written ?? "").replace(/[^0-9.]/g, ""), String(r.value)]).filter((s) => /\d\.\d{3,}/.test(s) || /^\d{6,}(\.\d+)?$/.test(s)))];   // a figure exact enough to be told from any other number: three decimals or more, or six digits or more
 
 await test("a table held internally is refused by its name by every tool, with the publisher's words and never a figure", async () => {
-  assert.deepEqual(pf.HELD.map((h) => h.table), ["isone_zone_prices_history", "isone_ddg_undelivered_monthly", "isone_zone_load_hourly", "nyiso_load_queue", "texas_transmission_matrix", "texas_delivery_charges"]);
+  assert.deepEqual(pf.HELD.map((h) => h.table), ["isone_zone_prices_history", "isone_ddg_undelivered_monthly", "isone_zone_load_hourly", "nyiso_zone_load_hourly", "nyiso_load_queue", "texas_transmission_matrix", "texas_delivery_charges"]);
   assert.equal(pf.HELD_WORDS, "held, not shown");
   assert.ok(internalFigures.length >= 40, `the page's file of Texas charges holds its figures (${internalFigures.length} told apart)`);
   const before = log.length;
@@ -246,7 +246,7 @@ await test("the capture price is the seller page's: its own functions on its own
 });
 
 await test("what a flat load paid is the datacenter page's: its own functions on its own yearly files", () => {
-  for (const [grid, region, market] of [["ercot", "LZ_NORTH", "rt"], ["ercot", "HB_WEST", "da"], ["caiso", "TH_SP15_GEN-APND", "rt"], ["nyiso", "N.Y.C.", "da"]]) {
+  for (const [grid, region, market] of [["ercot", "LZ_NORTH", "rt"], ["ercot", "HB_WEST", "da"], ["caiso", "TH_SP15_GEN-APND", "rt"]]) {
     const out = pf.pageFile({ view: "cost", grid, place: region, market });
     const ms = dc.monthsRuled(dcData.yearFiles(grid), region, market, { run: "flat", n: 0, pct: 0, shift: 0 }, "forecast").months;   // as the page's LoadView computes a flat load
     const l12 = dc.lastTwelve(ms), s12 = dc.span(l12);
@@ -268,9 +268,12 @@ await test("what a flat load paid is the datacenter page's: its own functions on
   assert.ok(tight.is_not.includes("not a measure of scarcity") && tight.result.at(-1).whole_year === false);
   assert.ok(pf.pageFile({ view: "demand", grid: "isone" }).error.startsWith("isone_zone_load_hourly is held, not shown"));
   assert.ok(pf.pageFile({ view: "demand", grid: "spp" }).not_held.includes("not held for SPP"));
-  // ISO-NE's zones are the public six weeks only: no twelve months, and so no figure
-  const z = pf.pageFile({ view: "cost", grid: "isone", place: ".Z.MAINE" });
-  assert.ok(z.last_twelve_months.not_held && z.prices_held.from >= "2026-08-26");
+  // chain 795, 30 November 2026: New York's and New England's prices are held for a license, so a call gets the words and no figure
+  for (const grid of ["isone", "nyiso"]) for (const view of ["cost", "regions"]) {
+    const z = pf.pageFile({ view, grid });
+    assert.deepEqual([z.words, z.result, z.last_twelve_months], ["license needed", undefined, undefined]);
+  }
+  assert.ok(pf.pageFile({ view: "demand", grid: "nyiso" }).error.startsWith("nyiso_zone_load_hourly is held, not shown"));
 });
 
 await test("curtailment's share, free energy and worth are the curtailment page's figures", () => {

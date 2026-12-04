@@ -29,17 +29,31 @@ RECODED = [f"{a}_{k}_{u}" for a, u in (("price", "usd_mw"), ("award", "mw"), ("r
 # The reader's inputs at their defaults (the do-file's scalars): Lazard LCOE+ June 2025, its storage cases
 MW, FOM_USD_KW_YEAR, CAPEX_USD_KW, DEBT_SHARE, DEBT_RATE, DEBT_YEARS = 100, 22, 1110, 0.2, 0.08, 20
 LIFE_YEARS, DEGRADATION, HURDLE_PCT, TOLL_TARGET = 20, 0.026, 12, 1.25
+# Chain 795 (29 November 2026): the federal income tax, 21 percent (Internal Revenue Code section 11), and the 5-year MACRS
+# shares, half-year convention (IRS Publication 946, table A-1)
+TAX_RATE = 0.21
+MACRS5 = [0.2, 0.32, 0.192, 0.1152, 0.1152, 0.0576]
 IRR_LOW, IRR_HIGH = -99, 1000                     # the bracket of the IRR search, percent a year
+
+
+def after_tax_kw(t, before, interest):
+    """A year's income less fixed O&M, less the federal income tax on it less the debt's interest and the depreciation (finance.ts,
+    taxInYear; no credit); a year's loss is used as it arises, a negative tax."""
+    depreciation = CAPEX_USD_KW * MACRS5[t - 1] if t <= len(MACRS5) else 0
+    return before - TAX_RATE * (before - interest - depreciation)
 
 
 def npv_kw(rate_pct, revenue_kw, debt_kw, debt_years):
     """The NPV to equity, USD per kW, at rate_pct percent: equity paid in at year 0, then each year's revenue (cut by the
-    degradation each year after the first) less fixed O&M less the debt payment while the debt lasts (finance.ts, flows
-    and npv; no contract)."""
+    degradation each year after the first) less fixed O&M less the debt payment while the debt lasts less the federal
+    income tax (finance.ts, flows and npv; no contract)."""
     v = -CAPEX_USD_KW * (1 - DEBT_SHARE)
+    balance = CAPEX_USD_KW * DEBT_SHARE
     for t in range(1, LIFE_YEARS + 1):
-        flow = revenue_kw * (1 - DEGRADATION) ** (t - 1) - FOM_USD_KW_YEAR - (debt_kw if t <= debt_years else 0)
-        v += flow / (1 + rate_pct / 100) ** t
+        interest = balance * DEBT_RATE if t <= debt_years else 0
+        before = revenue_kw * (1 - DEGRADATION) ** (t - 1) - FOM_USD_KW_YEAR
+        v += (after_tax_kw(t, before, interest) - (debt_kw if t <= debt_years else 0)) / (1 + rate_pct / 100) ** t
+        balance -= debt_kw - interest if t <= debt_years else 0
     return v
 
 
@@ -139,7 +153,7 @@ def numbers(rows):
     out["irr"] = irr_pct(rev, out["debt_kw"], debt_years)
     out["toll"] = (TOLL_TARGET * out["debt_kw"] + FOM_USD_KW_YEAR) / 12
     out["tail_years"] = max(0, LIFE_YEARS - debt_years)
-    out["tail_usd"] = half_up(sum((rev * (1 - DEGRADATION) ** (t - 1) - FOM_USD_KW_YEAR) / (1 + HURDLE_PCT / 100) ** t
+    out["tail_usd"] = half_up(sum(after_tax_kw(t, rev * (1 - DEGRADATION) ** (t - 1) - FOM_USD_KW_YEAR, 0) / (1 + HURDLE_PCT / 100) ** t
                                   for t in range(debt_years + 1, LIFE_YEARS + 1)) * 1000 * MW)
     # the chart's full calendar years inside the file
     for y in ("2024", "2025"):

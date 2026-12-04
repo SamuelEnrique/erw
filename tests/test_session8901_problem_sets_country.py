@@ -35,7 +35,7 @@ class TheReplication(unittest.TestCase):
     def test_it_recomputes_every_question(self):
         r = subprocess.run([sys.executable, os.path.join(REP, "replicate_country.py")], capture_output=True, text=True, cwd=ROOT, timeout=300)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertRegex(r.stdout, r"^39 questions and examples, \d+ figures recomputed, \d+ inputs read")
+        self.assertRegex(r.stdout, r"^46 questions and examples, \d+ figures recomputed, \d+ inputs read")
         for f in ("country_inputs.csv", "country_answers.csv"):
             text = src("replication", "problem_sets", f)
             self.assertTrue(text.startswith("# Energy Research Warehouse (ERW), session 8901"), f)
@@ -48,7 +48,7 @@ class TheReplication(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr[-2000:])
             c = subprocess.run([sys.executable, os.path.join(REP, "replicate_country.py"), "--compare", out], capture_output=True, text=True, cwd=ROOT, timeout=300)
         self.assertEqual(c.returncode, 0, c.stdout + c.stderr)
-        self.assertRegex(c.stdout, r"compared: 39 questions, \d+ answer figures; 0 differ")
+        self.assertRegex(c.stdout, r"compared: 46 questions, \d+ answer figures; 0 differ")
 
     def test_the_do_file_keeps_the_rules(self):
         do = src("replication", "problem_sets", "replicate_country.do")

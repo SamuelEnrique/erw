@@ -1,8 +1,8 @@
 field,name,key,page,tolerance
 l12_usd_mwh,"market energy, a flat load, last twelve months, USD per MWh","a|price, l12_per",34.07,0.005
 l12_usd,"cost for 100 MW, last twelve months, USD",a|bill,29846522,0.5
-gpu_hour,"power per GPU-hour, USD",a|gpu,0.0691,5e-05
-gpus,GPUs that 100 MW powers,the page's text,49310,0.5
+gpu_hour,"power per GPU-hour, USD",a|gpu,0.0678,5e-05
+gpus,GPUs that 100 MW powers,the page's text,50277,0.5
 da_usd_mwh,"bought day-ahead, the same twelve months, USD per MWh",l12_per on ?buy=da,35.7,0.005
 bad_usd_mwh,"a bad month (2026-08), USD per MWh",a|bad,37.88,0.005
 scarce_hours,"hours of the last twelve months at or above USD 1,000 per MWh",dc|...|scarce:hours,4,0

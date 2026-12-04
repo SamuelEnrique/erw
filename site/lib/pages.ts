@@ -15,6 +15,11 @@ export type Page = { href: string; label: string; line: string; tables: string; 
 // group is not a menu; its pages are plain links at the right of the header, in grey (News).
 export type Group = { label: string; pages: Page[]; sub?: { label: string; pages: Page[]; inline?: boolean }; aside?: boolean };
 
+/** Samuel's ruling of 30 November 2026 (item 9): while the newsletters are stopped (NEWSLETTERS=off in
+ *  warehouse/config/switches.env) the Digest, Roundup and Email buttons are not in the header, and the Digest's and the
+ *  Roundup's pages say "paused". This one line set to false puts the three back (docs/runbook.md). */
+export const NEWSLETTERS_PAUSED: boolean = true;
+
 // session 35: the seven grid pages (/grid/<slug>, docs/grids/grids.json), in the nav's Grid menu
 export const YOUR_GRID = [
   { href: "/grid/ercot", label: "ERCOT" }, { href: "/grid/caiso", label: "CAISO" }, { href: "/grid/pjm", label: "PJM" },
@@ -157,7 +162,7 @@ export const GROUPS: Group[] = [
       // session 43: the bill explainer (in Economics from session 203 to session 288)
       { href: "/learn/bill", label: "What is on a bill", line: "Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of each is the wholesale price of energy.", tables: "site/data/bill_rules.json; cost_of_power_monthly", related: ["/learn/problems/prices-and-your-bill", "/cost-of-power"] },
       // session 44: the problem sets; session 288: one entry, the index of the five
-      { href: "/learn/problems", label: "Problem sets", line: "Five sets of five questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money. Each answer is worked from the warehouse's tables.", tables: "eia930_all_demand, eia930_all_generation, storage_daily_cycle, carbon_intensity_daily, cost_of_power_monthly, cost_of_power_hourly_profile, event_window_daily, eia_fuel_spot_prices, eia930_all_interchange, merchant_revenue_monthly; site/data/bill_rules.json, site/data/severance_rules.json", related: ["/learn/bill", "/grid"] },
+      { href: "/learn/problems", label: "Problem sets", line: "Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the whole country; and the ERW forecast's report card. Each answer is worked from the warehouse's tables or the page files built from them.", tables: "eia930_all_demand, eia930_all_generation, storage_daily_cycle, carbon_intensity_daily, cost_of_power_monthly, cost_of_power_hourly_profile, event_window_daily, eia_fuel_spot_prices, eia930_all_interchange, merchant_revenue_monthly; site/data/bill_rules.json, site/data/severance_rules.json", related: ["/learn/bill", "/grid"] },
       // session 294 (Samuel's rulings 14 and 17): the EV game, the menu's fifth entry
       { href: "/play/ev", label: "Should your family get an EV?", line: "For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every number with its source, ready to print.", tables: "eia_retail_electricity_prices, eia_regional_retail_fuel_prices (site/data/ev_prices.json)", related: ["/play/battery", "/learn/bill"], menu: "The EV game" },
     ],

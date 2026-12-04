@@ -243,7 +243,7 @@ try {
   const D = M.DEFAULTS.solar;
   const d = F.defaultsOf({ ...D, deg: F.SOLAR_DEG });   // session 298 (ruling 7a): solar's degradation default is the ATB's 0.7
   check(s.search === "", "the bare address stays bare: nothing is written into it", s.search);
-  check(JSON.stringify(s.fields.map((f) => f.key)) === JSON.stringify(F.KEYS), "thirteen assumptions, in the order asked (session 212: the contract's share and price; session 264: the PPA term; session 353: the two tax credits last, both offered for solar)", s.fields.map((f) => f.key).join(", "));
+  check(JSON.stringify(s.fields.map((f) => f.key)) === JSON.stringify(F.KEYS), "fourteen assumptions, in the order asked (session 212: the contract's share and price; session 264: the PPA term; session 353: the two tax credits last, both offered for solar)", s.fields.map((f) => f.key).join(", "));
   check(/percent of the energy/.test(s.text) && /USD per MWh/.test(s.fields.find((f) => f.key === "cprice").source + s.text), "for solar the contract is a share of the energy at a price per MWh");
   let dl = await downloads("");
   check(dl.status[0] === 200 && dl.status[1] === 200 && dl.months > 12 && dl.tables > 100 && /^# Energy Research Warehouse/.test(dl.heads), "the two CSV downloads answer the internal view with their provenance lines", `${dl.status}; ${dl.months} months, ${dl.tables} cells`);
@@ -266,7 +266,7 @@ try {
   check(near(s.cells["a|npv"].raw, r0.npv) && (r0.irr === null ? s.cells["a|irr"].raw === null : near(s.cells["a|irr"].raw, r0.irr)) && near(s.cells["a|contract"].raw, F.contractPrice(d, tw.energyKw)),
     "NPV, IRR and the contract price are the library's on the page's revenue and energy", `${s.cells["a|npv"].text} | ${s.cells["a|irr"].text} | ${s.cells["a|contract"].text}`);
   check(near((s.cells["a|contract"].raw * tw.energyKw - d.fom) / F.debtService(d), 1.25, 1e-9), "at the contract price, coverage is 1.25", s.cells["a|contract"].text);
-  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent, NPV is USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number (session 208: at a hurdle rate of 12)", s.sentence ?? "");
+  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number (session 208: at a hurdle rate of 12)", s.sentence ?? "");
   check(JSON.stringify(s.before) === JSON.stringify(["Your plant", "What did it earn?", "Is it worth building?", "What matters most"]), "the page asks three questions, in the battery page's order, after the panel (session 212)", s.before.join(" | "));
   check(/^Each row moves one assumption of scenario A down and up by the step named, holds the others/.test(s.howToRead), "one line says how to read the chart", s.howToRead);
   await shot("seller-scenarios-default-desktop", 1280);
@@ -294,11 +294,11 @@ try {
     "B's coverage, NPV, IRR and contract price follow", `${s.cells["b|coverage"].text} | ${s.cells["b|npv"].text} | ${s.cells["b|irr"].text} | ${s.cells["b|contract"].text}`);
   check(s.headA.length === 4 && s.headB.length === 4 && s.words === "B: capex USD 1,375 per kW against 1,500; term 10 years against 35; degradation 0.5 percent a year against 0.7; hurdle rate 10 percent against 12.", "four differences, in the headers and in words", s.words);
   check(s.chartView === "b" && /scenario B/.test(s.legend), "the chart follows the scenario in view");
-  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").endsWith(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}.`),
+  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").endsWith(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}.`),
     "the sentence under the table states scenario A, the headline's scenario, with B in view (session 195)", s.sentence ?? "");
 
   // 6: the sensitivity chart
-  check(s.bars.length === 8 && s.bars.every((b, i) => i === 0 || s.bars[i - 1].size >= b.size) && !s.bars.some((b) => b.key === "cshare" || b.key === "cprice"), "eight bars at the default, sorted by size, no contract row (session 212)", s.bars.map((b) => b.key).join(", "));
+  check(s.bars.length === 9 && s.bars.every((b, i) => i === 0 || s.bars[i - 1].size >= b.size) && !s.bars.some((b) => b.key === "cshare" || b.key === "cprice"), "nine bars at the default (chain 795: the tax rate's), sorted by size, no contract row (session 212)", s.bars.map((b) => b.key).join(", "));
   const lib = F.sensitivity(b1, tw.revenueKw);
   check(JSON.stringify(s.bars.map((b) => b.key)) === JSON.stringify(lib.map((b) => b.key)) && s.bars.every((b, i) => near(b.size, lib[i].size * 100000, 1e-9)), "each bar is the library's, for 100 MW");
   check(/Lowered by the step/.test(s.legend) && /Raised by the step/.test(s.legend), "a legend names the two directions");
@@ -411,12 +411,12 @@ try {
   const r00 = F.resultOf(d, tw.revenueKw, en);
   await noRequest("typing a contract price into A, with no share", () => type("cprice", "40"));
   s = await ev(STATE);
-  check(/[?&]ap=40$/.test(s.search) && !/an=/.test(s.search) && near(s.cells["a|coverage"].raw, r00.coverage) && near(s.cells["a|npv"].raw, r00.npv) && (await ev(CONTRACT)).words === "" && s.bars.length === 8, "a price with no share goes into the address and moves nothing; no contract row in the chart", s.search);
+  check(/[?&]ap=40$/.test(s.search) && !/an=/.test(s.search) && near(s.cells["a|coverage"].raw, r00.coverage) && near(s.cells["a|npv"].raw, r00.npv) && (await ev(CONTRACT)).words === "" && s.bars.length === 9, "a price with no share goes into the address and moves nothing; no contract row in the chart", s.search);
   await noRequest("typing a contract share into A", () => type("cshare", "50"));
   s = await ev(STATE);
   const rc = F.resultOf({ ...d, cshare: 50, cprice: 40 }, tw.revenueKw, en), con = await ev(CONTRACT);
   check(/[?&]an=50&ap=40$/.test(s.search) && near(s.cells["a|coverage"].raw, rc.coverage) && near(s.cells["a|npv"].raw, rc.npv) && rc.coverage !== r00.coverage, "the share goes into the address; A's coverage and NPV read the contract", `${s.search}: ${s.cells["a|coverage"].text}`);
-  check(s.bars.length === 11 && s.bars.some((b) => b.key === "cshare") && s.bars.some((b) => b.key === "cprice") && s.bars.some((b) => b.key === "ppa"), "with a contract in A the chart draws its share, price and PPA term as three more rows (session 264)", s.bars.map((b) => b.key).join(", "));
+  check(s.bars.length === 12 && s.bars.some((b) => b.key === "cshare") && s.bars.some((b) => b.key === "cprice") && s.bars.some((b) => b.key === "ppa"), "with a contract in A the chart draws its share, price and PPA term as three more rows (session 264)", s.bars.map((b) => b.key).join(", "));
   check(/50 percent of the energy at USD 40 per MWh/.test(con.words) && !con.keyed && near(con.cover, Number(rc.coverage.toFixed(2)), 1e-9), "the headline names the contract, reads its coverage and drops the key", `${con.words.trim()} ${con.cover}`);
   check(JSON.stringify(s.headA) === JSON.stringify(["contract 50%", "contract USD 40"]) && s.words === "B: contract share 0 percent against 50; contract price USD 0 against 40.", "the headers and the row in words name the contract", s.words);
   check(/contract 50 percent at USD 40 per MWh; debt payments/.test(s.cells["a|coverage"].text), "the coverage cell says what the contract is", s.cells["a|coverage"].text);
@@ -427,7 +427,7 @@ try {
   check(near(s.cells["a|coverage"].raw, rc.coverage) && Number(s.fields.find((f) => f.key === "cshare").value) === 50, "the address with the contract opens with it");
   await click('[data-reset="cshare"]');
   s = await ev(STATE);
-  check(s.search === "?ap=40" && near(s.cells["a|coverage"].raw, r00.coverage) && (await ev(CONTRACT)).keyed && s.bars.length === 8, "a Reset of the share returns the headline to the table's own figure, with its key, and the chart to eight rows", s.search);
+  check(s.search === "?ap=40" && near(s.cells["a|coverage"].raw, r00.coverage) && (await ev(CONTRACT)).keyed && s.bars.length === 9, "a Reset of the share returns the headline to the table's own figure, with its key, and the chart to eight rows", s.search);
   const visitor = await fetch(`${base}/cost-of-power/seller/months.csv`).then((r) => r.status).catch(() => 0);
   check(visitor === 404, "a visitor (no internal cookie) is answered 404 for the download while the page is in review", String(visitor));
 
@@ -460,10 +460,10 @@ try {
   check(!s.bad && near(s.cells["a|revenue"].raw, twc.revenueKw) && s.cells["a|battery"].raw === dl.pair && dl.pair !== null && s.cells["a|capture"].raw.toFixed(2) === num(s.cap).toFixed(2) && near(s.cells["a|coverage"].raw, s.cover, 1e-6), "CAISO solar: revenue, the capture price, the pair (tables.csv) and coverage are the page's", `${s.cells["a|revenue"].text} | ${s.cells["a|battery"].text}`);
   await go("/cost-of-power/seller?iso=nyiso&asset=wind");
   s = await ev(STATE);
-  check(!s.bad && s.cells["a|revenue"].raw !== null && s.cells["a|battery"].raw === null && (s.cells["a|battery"].missing ?? "").length > 20 && s.bars.length === 8, "New York wind: the scenarios are computed; no pair is modeled, with its reason on hover", s.cells["a|battery"].missing ?? "");
+  check(!s.bad && s.cells["a|revenue"].raw !== null && s.cells["a|battery"].raw === null && (s.cells["a|battery"].missing ?? "").length > 20 && s.bars.length === 9, "New York wind: the scenarios are computed; no pair is modeled, with its reason on hover", s.cells["a|battery"].missing ?? "");
   await go("/cost-of-power/seller?iso=isone&asset=solar&hub=.Z.MAINE");
   s = await ev(STATE);
-  check(!!s && !s.bad && s.cells["a|revenue"].raw === null && s.cells["a|npv"].raw === null && s.bars.length === 0 && s.sentence === null && s.fields.length === 13, "a zone with no twelve months: the rows say not held, with no chart and no sentence (nothing is filled; session 353: thirteen fields, solar offers the two tax credits)", s ? s.cells["a|revenue"].text : "no block");
+  check(!!s && !s.bad && s.cells["a|revenue"].raw === null && s.cells["a|npv"].raw === null && s.bars.length === 0 && s.sentence === null && s.fields.length === 14, "a zone with no twelve months: the rows say not held, with no chart and no sentence (nothing is filled; session 353: thirteen fields, solar offers the two tax credits)", s ? s.cells["a|revenue"].text : "no block");
 
   // 10b (session 235): the breakeven PPA price, "Make B a PPA", and the capture chart and table inside the first question
   await go("/cost-of-power/seller");
@@ -482,7 +482,7 @@ try {
     s = await ev(STATE);
     const val = (k) => Number(s.fields.find((f) => f.key === k).value);
     check(s.view === "b" && val("cshare") === 100 && val("cprice") === b5.cprice && s.search === `?bn=100&bp=${b5.cprice}&v=b`, "one click: B in view, its share 100 percent and its price the breakeven rounded up to the cent, kept in the address", s.search);
-    check(s.cells["a|npv"].raw === npvA && s.cells["a|coverage"].raw === covA && s.cells["b|npv"].raw >= 0 && s.cells["b|npv"].raw < 1 && near(s.cells["b|ppa"].raw, want, 1e-6) && s.bars.length === 11,   // session 264: the PPA term is the eleventh row
+    check(s.cells["a|npv"].raw === npvA && s.cells["a|coverage"].raw === covA && s.cells["b|npv"].raw >= 0 && s.cells["b|npv"].raw < 1 && near(s.cells["b|ppa"].raw, want, 1e-6) && s.bars.length === 12,   // session 264: the PPA term is the eleventh row
       "A does not move; B's NPV is zero or just above (under USD 1 per kW); the breakeven row still reads the breakeven; the chart of B draws the contract's rows", `${s.cells["b|npv"].text} | ${s.cells["b|ppa"].text}`);
     await go("/cost-of-power/seller");
     const capT = await ev(`(() => {
@@ -508,7 +508,7 @@ try {
     await go(`/cost-of-power/seller${q}`, 390);
     s = await ev(STATE);
     check(s.clientW === 390 && s.scrollW <= s.clientW + 1, `390 px${q ? ", two scenarios" : ""}: the page does not scroll sideways`, `scroll width ${s.scrollW}, width ${s.clientW}`);
-    check(s.bars.length === 8 && s.rows.length === 10, `390 px${q ? ", two scenarios" : ""}: the table and the chart are drawn`);
+    check(s.bars.length === 9 && s.rows.length === 10, `390 px${q ? ", two scenarios" : ""}: the table and the chart are drawn`);
     await shot(q ? "seller-scenarios-compared-phone" : "seller-scenarios-default-phone", 390);
   }
 } catch (e) {

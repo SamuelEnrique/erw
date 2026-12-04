@@ -36,7 +36,8 @@ export const GRIDS: { id: string; name: string; ready: boolean; review?: boolean
   { id: "ercot", name: "ERCOT", ready: true, hub: "HB_HUBAVG", entity: "ercot:HB_HUBAVG", from: "2018" },
   { id: "caiso", name: "CAISO", ready: true, hub: "SP15", entity: "caiso:TH_SP15_GEN-APND", from: "August 2023" },
   { id: "pjm", name: "PJM", ready: false, why: "license needed" },
-  { id: "nyiso", name: "NYISO", ready: false, review: true, why: "coming", hub: "N.Y.C.", at: "N.Y.C. zone (New York City)", entity: "nyiso:N.Y.C.", from: "September 2024" },
+  // the owner's yes of 30 November 2026, item 2: NYISO's figures are computed from its held prices, so it opens to nobody until a license is recorded
+  { id: "nyiso", name: "NYISO", ready: false, why: "held, not shown: license needed", hub: "N.Y.C.", at: "N.Y.C. zone (New York City)", entity: "nyiso:N.Y.C.", from: "September 2024" },
   { id: "isone", name: "ISO-NE", ready: false, why: "held, not shown: license needed" },
   { id: "miso", name: "MISO", ready: false, why: "held, not shown: license needed" },
   { id: "spp", name: "SPP", ready: false, review: true, why: "coming", hub: "SPPNORTH_HUB", entity: "spp:SPPNORTH_HUB", from: "September 2024" },
@@ -116,7 +117,7 @@ export function typedNotes(q: Record<string, string | undefined>, x: Pick<Inputs
   const n = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
   if (given("grid") && q.grid !== x.grid) {
     const g = GRIDS.find((r) => r.id === q.grid);
-    const why = !g ? "is not a grid this tool holds" : g.review ? "is in review and opens in the internal view only" : `is not built for this tool (${g.why})`;
+    const why = !g ? "is not a grid this tool holds" : g.review ? "is in review and opens in the internal view only" : `is not ${g.entity ? "shown on" : "built for"} this tool (${g.why})`;
     out.push(`${g ? g.name : "The grid asked for"} ${why}: ${gridOf(x.grid).name} is shown.`);
   }
   if (given("dur") && Number(q.dur) !== x.dur) out.push(`The model is run at 2, 4 and 8 hours: ${x.dur} hours is shown.`);

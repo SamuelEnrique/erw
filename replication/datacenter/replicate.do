@@ -14,9 +14,9 @@
 
 *   energy for 100 MW, MWh: 876,000
 
-*   power per GPU-hour, USD: 0.0684
+*   power per GPU-hour, USD: 0.0671
 
-*   GPUs that 100 MW powers: 49,310
+*   GPUs that 100 MW powers: 50,277
 
 *   the hub beside it, a flat load, USD per MWh: 32.51
 
@@ -312,6 +312,6 @@ display "the page shows, for the months of the public file:"
 
 display "market energy, a flat load, last twelve months, USD per MWh: replication " %9.2f s_l12_usd_mwh ", the page 34.07, difference " %9.4f s_l12_usd_mwh - 34.07
 
-display "power per GPU-hour, USD: replication " %9.4f s_l12_usd_mwh * s_gpu_kw * s_pue / 1000 ", the page 0.0691, difference " %9.6f s_l12_usd_mwh * s_gpu_kw * s_pue / 1000 - 0.0691
+display "power per GPU-hour, USD: replication " %9.4f s_l12_usd_mwh * s_gpu_kw * s_pue / 1000 ", the page 0.0678, difference " %9.6f s_l12_usd_mwh * s_gpu_kw * s_pue / 1000 - 0.0678
 
 display "the other figures of page_figures.csv are displayed above in the page's own words; replicate.py compares every one"

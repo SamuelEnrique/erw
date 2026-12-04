@@ -28,7 +28,7 @@ SITE_URL = "https://erw-flame.vercel.app/battery/erw_2026_battery_dispatch.csv"
 # the mirror's module constants and the assumptions that set them
 CONSTANTS = {"MW": "mw", "FOM_USD_KW_YEAR": "fom_usd_kw_year", "CAPEX_USD_KW": "capex_usd_kw", "DEBT_SHARE": "debt_share",
              "DEBT_RATE": "debt_rate", "DEBT_YEARS": "debt_years", "LIFE_YEARS": "life_years", "DEGRADATION": "degradation",
-             "HURDLE_PCT": "hurdle_pct", "TOLL_TARGET": "toll_target"}
+             "HURDLE_PCT": "hurdle_pct", "TOLL_TARGET": "toll_target", "TAX_RATE": "tax_rate"}
 
 
 def load(path):
@@ -63,6 +63,9 @@ def compare(numbers, page):
     rows = []
     for fig in page["figures"]:
         got = numbers.get(fig["field"])
+        if fig["page"] is None:          # the page's "none" (the IRR): the replication finds none either
+            rows.append((fig["name"], fig["key"], got, None, None, got is None))
+            continue
         if got is None:
             rows.append((fig["name"], fig["key"], None, fig["page"], None, False))
             continue
@@ -86,9 +89,9 @@ def main(argv):
     print(f"months {n['months'][0]['month']} to {n['months'][-1]['month']}; the last twelve {n['l12_first']} to {n['l12_last']}")
     print("figure | key | replication | the page | difference | inside the tolerance")
     for name, key, got, shown, diff, ok in rows:
-        g = "not computed" if got is None else (f"{got:,.4f}" if isinstance(got, float) else f"{got:,}")
+        g = "none" if got is None and shown is None else "not computed" if got is None else (f"{got:,.4f}" if isinstance(got, float) else f"{got:,}")
         d = "" if diff is None else f"{diff:+.4f}"
-        print(f"{name} | {key} | {g} | {shown:,} | {d} | {'yes' if ok else 'NO'}")
+        print(f"{name} | {key} | {g} | {'none' if shown is None else format(shown, ',')} | {d} | {'yes' if ok else 'NO'}")
     bad = [r for r in rows if not r[5]]
     print(f"{len(rows) - len(bad)} of {len(rows)} inside the tolerance; not replicated here: {page['not_replicated']}")
     return 0 if not bad else 1

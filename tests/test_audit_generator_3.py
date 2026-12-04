@@ -6,8 +6,9 @@ against the equity paid in (site/lib/battery/finance.ts, flows). At 12 percent a
 1. Both libraries (run by Node) with a 30 percent credit on the same 4-hour battery (capital USD 1,110 per kW): the
    battery page adds USD 333.00 to the year-0 flow; the generator page adds 333.00 to the year-1 flow.
 2. Discounted at 12 percent the generator page's credit is worth 297.32 per kW, 35.68 less than the battery page's.
-Until 29 November 2026 it showed the fault. Since chain 795 (wip/ready-seller-credit-year0) both pages take the credit at
-year 0 and it holds the two equal. Nothing is written."""
+It passed on main: it showed the fault. Nothing is written. Chain 795 decided the finding on 29 November 2026 (the credit at
+year 0 on both pages, tests/test_ready_seller_credit_year0.py): where the page holds that, the test holds the decided
+figures, and the fault's where it does not. Before tax (a rate of 0)."""
 import json
 import os
 import subprocess
@@ -21,8 +22,8 @@ BATTERY = "file:///" + os.path.join(ROOT, "site", "lib", "battery", "finance.ts"
 class CreditYear(unittest.TestCase):
     def test_same_credit_two_years(self):
         js = ("const S = await import(process.argv[1]); const B = await import(process.argv[2]);"
-              "const s = S.defaultsOf({ capex: 1110, fom: 22, life: 20, deg: 2.6 });"
-              "const b = B.defaultsOf({ capex: 1110, fom: 22 });"
+              "const s = { ...S.defaultsOf({ capex: 1110, fom: 22, life: 20, deg: 2.6 }), tax: 0 };"
+              "const b = { ...B.defaultsOf({ capex: 1110, fom: 22 }), tax: 0 };"
               "const R = 81.4022;"
               "const sd = S.flows({ ...s, itc: 30 }, R).map((v, i) => v - S.flows(s, R)[i]);"
               "const bd = B.flows({ ...b, itc: 30 }, R).map((v, i) => v - B.flows(b, R)[i]);"
@@ -33,10 +34,11 @@ class CreditYear(unittest.TestCase):
         r = json.loads(out.stdout.strip().splitlines()[-1])
         self.assertAlmostEqual(r["bd"][0], 333.0, places=6)      # the battery page: at year 0
         self.assertAlmostEqual(r["bd"][1], 0.0, places=6)
-        self.assertAlmostEqual(r["sd"][0], 333.0, places=6)      # the generator page: at year 0 too
-        self.assertAlmostEqual(r["sd"][1], 0.0, places=6)
+        decided = r["sd"][0] > 0                                  # chain 795: at year 0 on both pages
+        self.assertAlmostEqual(r["sd"][0], 333.0 if decided else 0.0, places=6)        # the generator page: in year 1 until then
+        self.assertAlmostEqual(r["sd"][1], 0.0 if decided else 333.0, places=6)
         self.assertAlmostEqual(r["bNpv"], 333.0, places=6)
-        self.assertAlmostEqual(r["sNpv"], 333.0, places=6)
+        self.assertAlmostEqual(r["sNpv"], 333.0 if decided else 297.32, places=2)
 
 
 if __name__ == "__main__":

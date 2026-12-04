@@ -1043,11 +1043,11 @@ under-the-ground-and-in-the-wind,r6,total,,315802780.059,site/data/resources/man
 under-the-ground-and-in-the-wind,r6,crop,,173997321.42436415,site/data/resources/manifest.json,layers/@id=biomass/parts/CropRes
 where-energy-goes,ix,gas,,2585.0,site/data/industry.json,industries/industries/325/by_region/us/natural_gas
 where-energy-goes,ix,total,,3976.0,site/data/industry.json,industries/industries/325/by_region/us/total
-where-energy-goes,i1,total,,2713.602,site/data/industry.json,monthly/by_source/total/642
-where-energy-goes,i1,end,,2239.905,site/data/industry.json,monthly/by_source/end_use_total/642
-where-energy-goes,i1,losses,,473.696,site/data/industry.json,monthly/by_source/electrical_system_losses/642
-where-energy-goes,i2,now,,2713.602,site/data/industry.json,monthly/by_source/total/642
-where-energy-goes,i2,before,,2766.799,site/data/industry.json,monthly/by_source/total/630
+where-energy-goes,i1,total,,2721.98,site/data/industry.json,monthly/by_source/total/643
+where-energy-goes,i1,end,,2255.882,site/data/industry.json,monthly/by_source/end_use_total/643
+where-energy-goes,i1,losses,,466.098,site/data/industry.json,monthly/by_source/electrical_system_losses/643
+where-energy-goes,i2,now,,2721.98,site/data/industry.json,monthly/by_source/total/643
+where-energy-goes,i2,before,,2769.466,site/data/industry.json,monthly/by_source/total/631
 where-energy-goes,i3,first,,3976.0,site/data/industry.json,industries/industries/325/by_region/us/total
 where-energy-goes,i3,second,,3543.0,site/data/industry.json,industries/industries/324/by_region/us/total
 where-energy-goes,i4,other,,2123.0,site/data/industry.json,industries/industries/324/by_region/us/other
@@ -1081,3 +1081,44 @@ your-own-balancing-authority,b7,growth_tva,,7.15,site/data/regions/authority/tva
 your-own-balancing-authority,b7,growth_ercot,,27.22,site/data/regions/authority/erco.json,size/growth_since_2019_pct
 your-own-balancing-authority,b7,ll_tva,,0,site/data/regions/authority/tva.json,large_loads/count
 your-own-balancing-authority,b7,ll_ercot,,67,site/data/regions/authority/erco.json,large_loads/count
+a-forecasts-report-card,fx,erw,,5.497,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=all+key=/mape
+a-forecasts-report-card,fx,operator,,2.388,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=operator+cut=all+key=/mape
+a-forecasts-report-card,f1,erw,,2847.18,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=last_2_years+key=/mae
+a-forecasts-report-card,f1,operator,,1176.75,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=operator+cut=last_2_years+key=/mae
+a-forecasts-report-card,f2,yesterday,,7.309,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=yesterday+cut=all+key=/mape
+a-forecasts-report-card,f2,week_ago,,8.872,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=week_ago+cut=all+key=/mape
+a-forecasts-report-card,f3,hour_series,0,3.759,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/0
+a-forecasts-report-card,f3,hour_series,1,3.79,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/1
+a-forecasts-report-card,f3,hour_series,2,3.861,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/2
+a-forecasts-report-card,f3,hour_series,3,3.986,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/3
+a-forecasts-report-card,f3,hour_series,4,4.097,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/4
+a-forecasts-report-card,f3,hour_series,5,4.216,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/5
+a-forecasts-report-card,f3,hour_series,6,4.318,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/6
+a-forecasts-report-card,f3,hour_series,7,4.324,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/7
+a-forecasts-report-card,f3,hour_series,8,4.072,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/8
+a-forecasts-report-card,f3,hour_series,9,3.946,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/9
+a-forecasts-report-card,f3,hour_series,10,4.167,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/10
+a-forecasts-report-card,f3,hour_series,11,4.761,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/11
+a-forecasts-report-card,f3,hour_series,12,5.375,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/12
+a-forecasts-report-card,f3,hour_series,13,5.841,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/13
+a-forecasts-report-card,f3,hour_series,14,6.15,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/14
+a-forecasts-report-card,f3,hour_series,15,6.321,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/15
+a-forecasts-report-card,f3,hour_series,16,6.302,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/16
+a-forecasts-report-card,f3,hour_series,17,6.097,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/17
+a-forecasts-report-card,f3,hour_series,18,5.816,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/18
+a-forecasts-report-card,f3,hour_series,19,5.614,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/19
+a-forecasts-report-card,f3,hour_series,20,5.447,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/20
+a-forecasts-report-card,f3,hour_series,21,5.305,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/21
+a-forecasts-report-card,f3,hour_series,22,5.242,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/22
+a-forecasts-report-card,f3,hour_series,23,5.258,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0 to 23/mape/23
+a-forecasts-report-card,f3,largest,,6.321,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=15/mape
+a-forecasts-report-card,f3,smallest,,3.759,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=hour+key=0/mape
+a-forecasts-report-card,f4,erw,,4.039,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=top10+key=/mape
+a-forecasts-report-card,f4,operator,,1.189,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=operator+cut=top10+key=/mape
+a-forecasts-report-card,f4,erw_all,,5.497,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=all+key=/mape
+a-forecasts-report-card,f5,erw_ca,,4.092,site/data/predict/scores.json,rows/@place=region-cal+series=demand+method=erw+cut=all+key=/mape
+a-forecasts-report-card,f5,operator_ca,,4.681,site/data/predict/scores.json,rows/@place=region-cal+series=demand+method=operator+cut=all+key=/mape
+a-forecasts-report-card,f5,erw_tx,,5.497,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=all+key=/mape
+a-forecasts-report-card,f5,operator_tx,,2.388,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=operator+cut=all+key=/mape
+a-forecasts-report-card,f6,all,,64835,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=all+key=/hours
+a-forecasts-report-card,f6,two_years,,17372,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=last_2_years+key=/hours

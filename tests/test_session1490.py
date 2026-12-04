@@ -73,7 +73,7 @@ class TheDoFile(unittest.TestCase):
             a = json.load(f)
         with open(os.path.join(REP, "assumptions.csv"), encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
-        self.assertEqual(len(rows), 10)
+        self.assertEqual(len(rows), 11)   # chain 795: the federal income tax rate
         by = {"deg": "degradation"}
         for r in rows:
             self.assertEqual(float(r["value"]), float(a[by.get(r["name"], r["name"])]["value"]), r["name"])

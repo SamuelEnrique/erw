@@ -161,14 +161,14 @@ class ReviewTable(unittest.TestCase):
             self.skipTest("site/data/battery_stack_review.json is not written yet")
         with open(SNAPSHOT, encoding="utf-8") as f:
             snap = json.load(f)
-        self.assertEqual(sorted(snap["grids"]), ["nyiso", "spp"])
+        self.assertEqual(sorted(snap["grids"]), ["spp"])   # chain 795: NYISO, held for a license, is in the table alone (30 November 2026)
         have = {(e, v, ts): x for e, v, ts, x in zip(self.t["entity"], self.t["variable"], self.t["ts_utc"], self.t["value"])}
         n = 0
         for g in snap["grids"].values():
             for variable, ts, value in g["rows"]:
                 self.assertEqual(value, have[(g["entity"], variable, ts)])
                 n += 1
-        self.assertEqual(n, len(self.t))
+        self.assertEqual(n, int(self.t["entity"].str.startswith("spp:").sum()))
 
 
 class Page(unittest.TestCase):
@@ -194,12 +194,12 @@ console.log(JSON.stringify({
         r = subprocess.run([node, "--input-type=module", "-e", js], cwd=SITE, capture_output=True, text=True, timeout=120)
         self.assertEqual(r.returncode, 0, r.stderr[-2000:])
         d = json.loads(r.stdout.strip().splitlines()[-1])
-        self.assertEqual((d["ready"], d["review"]), (["ercot", "caiso"], ["nyiso", "spp"]))
-        self.assertEqual(d["why"], {"pjm": "license needed", "nyiso": "coming", "isone": "held, not shown: license needed",
+        self.assertEqual((d["ready"], d["review"]), (["ercot", "caiso"], ["spp"]))   # chain 795: NYISO opens to nobody (30 November 2026)
+        self.assertEqual(d["why"], {"pjm": "license needed", "nyiso": "held, not shown: license needed", "isone": "held, not shown: license needed",
                                     "miso": "held, not shown: license needed", "spp": "coming"})
         self.assertEqual(d["visitor"], ["ercot", "caiso", "ercot", "ercot", "ercot", "ercot", "ercot"])    # a visitor's address cannot open one
-        self.assertEqual(d["internal"], ["ercot", "caiso", "nyiso", "spp", "ercot", "ercot", "ercot"])     # nor can the internal view open a held grid
-        self.assertEqual(d["key"], ["ercot", "nyiso"])
+        self.assertEqual(d["internal"], ["ercot", "caiso", "ercot", "spp", "ercot", "ercot", "ercot"])     # nor can the internal view open a held grid
+        self.assertEqual(d["key"], ["ercot", "ercot"])
         self.assertEqual(d["products"], {"nyiso": ["reg", "spin"], "spp": ["regup", "regdn", "spin", "supp"]})
         self.assertEqual(d["assumed"], [[False, "1 hour"], [True, "1 hour"], [False, "60 minutes"]])   # session 102: session 100's verified rules; NYISO's regulation stays assumed
         self.assertGreater(d["cited"], 0)

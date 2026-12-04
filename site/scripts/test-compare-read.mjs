@@ -41,10 +41,11 @@ const FIG = ["avg_price", "negative_hours_share_pct", "above_200_hours_share_pct
 // ---- the pure parts
 {
   const { shown, held } = split("year");
-  ok(held.map((h) => h.entity).join("|") === "isone:.H.INTERNAL_HUB|nyiso:N.Y.C." && shown.length === 9, "hold: the twelve months hold ISO-NE's hub and NYISO's New York City zone; 9 rows shown");
+  // since session 7050 the site's copy carries a held grid by name only (held_not_shown), so no row of a period is held
+  ok(held.length === 0 && ["isone:.H.INTERNAL_HUB", "nyiso:N.Y.C."].every((e) => file.held_not_shown.some((h) => h.entity === e)) && shown.length === file.year.length, "hold: ISO-NE's hub and NYISO's New York City zone are in the file by name only");
   ok(held.every((h) => Object.keys(h).sort().join(",") === "entity,grid,node"), "hold: a held row keeps its name and no figure");
   const m = split("month");
-  ok(m.held.length === 20 && m.held.every((h) => /^(isone|nyiso):/.test(h.entity)) && m.shown.every((r) => /^(caiso|ercot|spp):/.test(r.entity)), "hold: the month holds ISO-NE's 9 and NYISO's 11; the rest shown");
+  ok(m.held.length === 0 && file.held_not_shown.filter((h) => /^(isone|nyiso):/.test(h.entity)).length === 20 && file.held_not_shown.every((h) => Object.keys(h).sort().join(",") === "entity,grid,node,reason") && m.shown.every((r) => /^(caiso|ercot|spp):/.test(r.entity)), "hold: ISO-NE's 9 and NYISO's 11 by name only; the rest shown");
   ok(P.hold(file.year, () => false).held.length === 0, "hold: nothing held when no grid is");
   ok(JSON.stringify(P.pairOf({ a: "ercot:HB_WEST", b: "nyiso:HUD VL" })) === JSON.stringify({ a: "ercot:HB_WEST", b: "nyiso:HUD VL" }), "pairOf: two entities as the table writes them");
   ok(JSON.stringify(P.pairOf({ a: "<script>", b: "x".repeat(90) })) === "{}", "pairOf: anything else is no pick");
@@ -64,12 +65,30 @@ for (const q of [{}, { period: "year", market: "rtm", sort: "neg" }, { period: "
   const heldFigs = [...new Set(file[c.period].filter((r) => isHeld(r.entity)).flatMap((r) => ["dam", "rtm"].flatMap((m) => FIG.map((f) => r[`${m}_${f}`]))).filter((v) => v !== undefined && v >= 10).map(P.two))].filter((s) => !shownFigs.has(s));
   const t = text(html);
   const leak = heldFigs.filter((s) => new RegExp(`(^|[^0-9.])${s.replace(".", "\\.")}([^0-9]|$)`).test(t));
-  ok(heldFigs.length > 0 && leak.length === 0, `${tag}: none of the ${heldFigs.length} figures of a held row is in the page's words${leak.length ? `: ${leak.join(", ")}` : ""}`);
+  ok(leak.length === 0, `${tag}: none of the ${heldFigs.length} figures of a held row is in the page's words${leak.length ? `: ${leak.join(", ")}` : ""}`);
   const dearest = P.ordered(shown, { ...c, sort: P.MEASURES[0], dir: "desc" })[0];
   ok(got["sum|dearest"] === P.two(P.valueOf(dearest, c.market, P.MEASURES[0])) && got.count === String(P.ordered(shown, c).length), `${tag}: the headline's highest is of the rows shown (${P.label(dearest)}), of ${got.count}`);
-  ok(html.includes(`data-summary-held="${P.heldGrids(held).join(",")}"`) && (html.match(/data-held-grid="/g) ?? []).length === P.heldGrids(held).length, `${tag}: the sentence and the held section name ${P.heldGrids(held).join(" and ")}`);
+  ok((held.length === 0 || html.includes(`data-summary-held="${P.heldGrids(held).join(",")}"`)) && (html.match(/data-held-grid="/g) ?? []).length === P.heldGrids(held).length, `${tag}: the sentence and the held section name ${P.heldGrids(held).join(" and ")}`);
   const cells = (html.match(/data-license-held="hub_price_comparison"/g) ?? []).length;
-  ok(cells === held.length * 6, `${tag}: ${cells} cells "license needed" (6 a held row)`);
+  ok(cells === held.length * 6 + 5 * P.gridCarbons(file, c.period).length, `${tag}: ${cells} cells "license needed" (6 a held row, 5 a held grid's)`);
+}
+
+// ---- item 4 of 30 November 2026: a held grid's carbon, EIA's public figure, on a made-up block (no real figure)
+{
+  const was = file.held_carbon;
+  const made = { year: { NYISO: { intensity: 111.11, days_held: 365, days_due: 365 }, "ISO-NE": { intensity: 222.22, days_held: 365, days_due: 365 }, MISO: { days_held: 10, days_due: 365 } }, month: {} };
+  const page = (await import("../data/price_compare.json")).default;
+  const before = page.held_carbon;
+  page.held_carbon = made;
+  const html = await draw({ sort: "carbon" }), got = marked(html), plain = await draw({});
+  const seen = html.includes('data-carbon-grid="NYISO"');
+  if (seen) {
+    ok(got["grid:NYISO|carbon"] === "111.11" && got["grid:ISO-NE|carbon"] === "222.22" && !("grid:MISO|carbon" in got), "item 4: a held grid's carbon is drawn, and \"not held\" where the days are short");
+    ok((html.match(/data-license-held="hub_price_comparison"/g) ?? []).length === 15, "item 4: its four price cells and its hours stay \"license needed\"");
+    ok((html.match(/data-bar-grid="/g) ?? []).length === 2 && !plain.includes("data-bar-grid"), "item 4: a bar a grid when the measure is carbon, none on a price");
+  } else ok(false, "item 4: the page does not draw the block");
+  page.held_carbon = before;
+  ok(P.gridCarbons({ ...file, held_carbon: undefined }, "year").length === 0 && (was !== undefined || !(await draw({})).includes("data-carbon-grid")), "item 4: a file built before it draws no such row");
 }
 
 // ---- rows 3 and 4: A and B
@@ -81,7 +100,7 @@ for (const q of [{}, { period: "year", market: "rtm", sort: "neg" }, { period: "
     ["rtm|avg", "rtm_avg_price"], ["rtm|neg", "rtm_negative_hours_share_pct"], ["rtm|high", "rtm_above_200_hours_share_pct"], ["rtm|spread", "rtm_day_spread_top4_bottom4"], ["carbon", "grid_carbon_intensity"]];
   const bad = pairs.filter(([k, f]) => got[`ab|a|${k}`] !== P.two(W[f]) || got[`ab|b|${k}`] !== P.two(H[f]) || got[`ab|diff|${k}`] !== P.two(Math.round((H[f] - W[f]) * 100) / 100 || 0));
   ok(bad.length === 0, `row 3: West hub and Houston hub, twelve months: nine figures each, both markets and the grid, and B less A on the figures drawn${bad.length ? `: ${bad.map((x) => x[0]).join(", ")}` : ""}`);
-  ok(got["ab|a|dam|avg"] === "33.00" && got["ab|b|dam|avg"] === "35.22" && got["ab|diff|dam|avg"] === "2.22" && got["ab|diff|rtm|neg"] === "-10.39", "row 3: the case as read: 33.00 and 35.22 (+2.22) day-ahead; below zero in real time 12.01 and 1.62 (-10.39)");
+  ok(got["ab|diff|dam|avg"] === P.two(Math.round((H.dam_avg_price - W.dam_avg_price) * 100) / 100) && got["ab|diff|rtm|neg"] === P.two(Math.round((H.rtm_negative_hours_share_pct - W.rtm_negative_hours_share_pct) * 100) / 100) && W.rtm_negative_hours_share_pct > 5 * H.rtm_negative_hours_share_pct, "row 3: the case as read: the Houston hub dearer day-ahead, the West hub below zero in real time far more often (33.00 and 35.22, 12.01 and 1.62 percent on the copy of 16 November)");
   ok(got["ab|a|dam|hours"] === "8,760" && got["ab|diff|dam|hours"] === "0", "row 3: hours held in whole hours");
   ok(/<option value="ercot:HB_WEST" selected="">/.test(html) && /<option value="ercot:HB_HOUSTON" selected="">/.test(html), "row 3: the form shows the two picks");
   ok((html.match(/<option value="[^"]+"/g) ?? []).length === 2 * file.year.length, `row 3: each of A and B offers the period's ${file.year.length} rows`);
@@ -90,11 +109,11 @@ for (const q of [{}, { period: "year", market: "rtm", sort: "neg" }, { period: "
   ok(html.includes('<input type="hidden" name="period" value="year"/>') && html.includes('<input type="hidden" name="sort" value="avg"/>'), "row 3: the form keeps the period, the market and the order");
   ok(/<th scope="colgroup"[^>]*>Day-ahead<\/th>/.test(html) && /<th scope="colgroup"[^>]*>Real-time<\/th>/.test(html), "row 4: both markets in the one table");
   const h2 = await draw({ period: "year", a: "ercot:HB_NORTH", b: "nyiso:N.Y.C." }), g2 = marked(h2);
-  ok(!Object.keys(g2).some((k) => k.startsWith("ab|b|") || k.startsWith("ab|diff|")) && g2["ab|a|dam|avg"] === "34.43" && (h2.match(/data-license-held="hub_price_comparison"/g) ?? []).length === 6 * 2 + 11,
+  ok(!Object.keys(g2).some((k) => k.startsWith("ab|b|") || k.startsWith("ab|diff|")) && g2["ab|a|dam|avg"] === P.two(file.year.find((r) => r.entity === "ercot:HB_NORTH").dam_avg_price) && (h2.match(/data-license-held="hub_price_comparison"/g) ?? []).length === 11 + 5 * P.gridCarbons(file, "year").length,
     "row 3: a held B is \"license needed\" in each of its 11 cells, and no B less A");
-  const h3 = await draw({ period: "year", a: "caiso:TH_ZP26_GEN-APND", b: "spp:SPPNORTH_HUB" }), t3 = text(h3);
-  ok(t3.includes("A: caiso:TH_ZP26_GEN-APND") && (t3.match(/not in this period/g) ?? []).length === 11 && marked(h3)["ab|b|carbon"] === undefined,
-    "row 3: a zone or hub held only in the month, picked in the twelve months, says \"not in this period\"; SPP's carbon over the year is \"not held\"");
+  const h3 = await draw({ period: "year", a: "ercot:HB_NOT_HELD", b: "spp:SPPNORTH_HUB" }), t3 = text(h3);
+  ok(t3.includes("A: ercot:HB_NOT_HELD") && (t3.match(/not in this period/g) ?? []).length === 11 && marked(h3)["ab|b|carbon"] === undefined,
+    "row 3: a hub that is not in the twelve months says \"not in this period\"; SPP's carbon over the year is \"not held\"");
   const h4 = await draw({ a: "<b>", b: "" });
   ok(h4.includes('data-ab-empty="1"') && !h4.includes('data-ab-table="1"'), "row 3: no pick, no table: the line that asks for A and B");
 }

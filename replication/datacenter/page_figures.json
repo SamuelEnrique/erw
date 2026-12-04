@@ -18,14 +18,14 @@
   {
    "name": "power per GPU-hour, USD",
    "key": "a|gpu",
-   "page": 0.0691,
+   "page": 0.0678,
    "tolerance": 5e-05,
    "field": "gpu_hour"
   },
   {
    "name": "GPUs that 100 MW powers",
    "key": "the page's text",
-   "page": 49310,
+   "page": 50277,
    "tolerance": 0.5,
    "field": "gpus"
   },

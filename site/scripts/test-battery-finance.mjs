@@ -33,12 +33,13 @@ const now4 = F.defaultsOf({ capex: 1110, fom: 22 });
 // session 208 (the owner's rulings of 12 October 2026): the debt share is Lazard's storage structure, 20 percent; the hurdle rate
 // is Lazard's cost of equity, 12 percent; the contract's share and price are assumptions, 0 by default (fully merchant)
 // session 297: six more, each at a default that moves nothing (no credit, the revenue cut, Lazard's fade, no augmentation at the ATB's energy cost, no repeat)
-check(JSON.stringify(now4) === JSON.stringify({ capex: 1110, share: 20, rate: 8, term: 20, fom: 22, rte: 86, cycles: 1, deg: 2.6, life: 20, hurdle: 12, itc: 0, method: 0, fade: 2.6, aug: 0, augcost: 241, stress: 0, cshare: 0, cprice: 0 }), "the defaults of a 4-hour battery (session 208: debt share 20, hurdle rate 12, no contract; session 297: the six at their idle defaults)", JSON.stringify(now4));
+check(JSON.stringify(now4) === JSON.stringify({ capex: 1110, share: 20, rate: 8, term: 20, fom: 22, rte: 86, cycles: 1, deg: 2.6, life: 20, hurdle: 12, tax: 21, itc: 0, method: 0, fade: 2.6, aug: 0, augcost: 241, stress: 0, cshare: 0, cprice: 0 }), "the defaults of a 4-hour battery (session 208: debt share 20, hurdle rate 12, no contract; session 297: the six at their idle defaults)", JSON.stringify(now4));
 check(/Lazard/.test(F.SPECS.hurdle.source) && /80% equity at a 12% cost/.test(F.SPECS.hurdle.source) && /Lazard/.test(F.SPECS.share.source) && /20% debt at an 8% interest rate/.test(F.SPECS.share.source) && /Lazard/.test(F.SPECS.deg.source) && /2\.6 percent a year/.test(F.SPECS.deg.source) && F.HURDLE === 12 && F.SHARE === 20 && F.DEG === 2.6, "the defaults state their source: the hurdle rate is the cost of equity, the debt share the storage cases'");
 check(/fully merchant/.test(F.SPECS.cshare.source) && /fully merchant/.test(F.SPECS.cprice.source), "the contract's two defaults say the default is fully merchant");
 // the hand cases below were worked at session 179's defaults, 60 percent debt, degradation 0 and a hurdle rate of 8, and stay on them
-const d4 = { ...now4, share: 60, deg: 0, hurdle: 8 };
-check(F.KEYS.length === 18 && new Set(F.KEYS.map((k) => F.SPECS[k].letter)).size === 18, "eighteen assumptions, eighteen different letters (session 297: six more)");
+// chain 795: the hand cases below are before tax, so they stay on a tax rate of 0; the tax has its own block at the end
+const d4 = { ...now4, share: 60, deg: 0, hurdle: 8, tax: 0 };
+check(F.KEYS.length === 19 && new Set(F.KEYS.map((k) => F.SPECS[k].letter)).size === 19, "nineteen assumptions, nineteen different letters (session 297: six more; chain 795: the tax rate)");
 
 // the capital recovery factor and the debt payment: 0.08 / (1 - 1.08^-20) = 0.101852209; 1,110 x 0.6 x that = 67.8336 a kW
 check(near(F.crf(0.08, 20), 0.10185220882315059, 1e-12), "crf(8 percent, 20 years) = 0.101852209", String(F.crf(0.08, 20)));
@@ -194,7 +195,7 @@ check(F.cellTotals(c, 92, 2).get("2026-02") === 24 && F.cellTotals(c, 89, 1) ===
 
 // session 297: the investment tax credit, the fade method with augmentation, and the stress repeats
 {
-  const d = F.defaultsOf({ capex: 1110, fom: 22 });
+  const d = { ...F.defaultsOf({ capex: 1110, fom: 22 }), tax: 0 };   // chain 795: by hand, before tax
   const ctx = { peak: 3430.6, hours: 4 };
   check(JSON.stringify(F.resultOf(d, 81.4, ctx)) === JSON.stringify(F.resultOf(d, 81.4)) && JSON.stringify(F.flows(d, 81.4, ctx)) === JSON.stringify(F.flows(d, 81.4)), "at the defaults the context moves nothing: no credit, the revenue cut, no repeat");
   const old = { ...d };
@@ -235,6 +236,26 @@ check(F.cellTotals(c, 92, 2).get("2026-02") === 24 && F.cellTotals(c, 89, 1) ===
   check(F.isScenarioParam("ai") && F.isScenarioParam("bx") && F.isScenarioParam("ao") && !F.isScenarioParam("av"), "the six new letters are the scenarios' (i, o, g, m, k, x), and v is not");
   const words = F.differenceWords(d, { ...d, method: 1, aug: 5, stress: 1 });
   check(words === "B: degradation method capacity fade with augmentation against revenue cut; augmentation every 5 years against none; repeats of the peak stress event 1 against 0.", "the row in words names the choices", words);
+}
+
+// chain 795 (29 November 2026): the federal income tax rate, 21 by default; the hand cases above are before tax (a rate of 0)
+{
+  const a = { capex: 1000, share: 50, rate: 10, term: 2, fom: 10, rte: 86, cycles: 1, deg: 0, life: 8, hurdle: 0, itc: 0, tax: 20 };
+  // the debt of 500 at 10 percent over two years: 288.0952 a year, interest 50 then 500 - 238.0952 = 261.9048 at 10 percent, 26.1905
+  check(near(F.interestInYear(a, 1), 50) && near(F.interestInYear(a, 2), 26.19047619047619) && F.interestInYear(a, 3) === 0, "the interest is the opening balance times the rate, none after the debt's years");
+  check([1, 2, 3, 4, 5, 6, 7].map((t) => F.depreciationInYear(a, t)).join() === "200,320,192,115.2,115.2,57.6,0" && near(F.depreciationInYear({ ...a, itc: 30 }, 1), 170), "depreciation: the 5-year table on the capital cost, less half the credit");
+  check(near(F.taxInYear(a, 400, 1), 0.2 * (400 - 10 - 50 - 200)) && near(F.taxInYear(a, 100, 2), 0.2 * (100 - 10 - 26.19047619047619 - 320)) && near(F.taxInYear(a, 400, 7), 0.2 * 390), "the tax: 20 percent of 140 in year 1; negative in a year of loss; on the whole income once the debt and the table end");
+  const f = F.flows(a, 400), f0 = F.flows({ ...a, tax: 0 }, 400), older = F.flows((({ tax, ...rest }) => rest)(a), 400);
+  check(f.every((v, t) => near(v, f0[t] - (t ? F.taxInYear(a, 400, t) : 0))) && JSON.stringify(f0) === JSON.stringify(older), "the flows are the flows before tax less the year's tax; a rate of 0, and an older set without the key, are the flows before tax to the digit");
+  const pr = F.projection(a, 400);
+  check(pr.every((r) => near(r.afterDebt, f[r.t]) && near(r.tax, F.taxInYear(a, 400, r.t))), "the projection's cash to equity is the flow after tax, year by year");
+  check(near(F.merchantTail(a, 400).pv, [3, 4, 5, 6, 7, 8].reduce((s, t) => s + f[t], 0)), "the merchant tail is after tax");
+  check(now4.tax === 21 && F.TAX_RATE === 21 && F.SPECS.tax.letter === "w" && /section 11/.test(F.SPECS.tax.source) && /no state income tax/.test(F.SPECS.tax.hover) && /about 40 percent/.test(F.SPECS.tax.hover) && /loss is used as it arises/.test(F.SPECS.tax.hover), "the default is 21, the federal statute; the hover says no state tax, and Lazard's about 40 percent");
+  check(F.sensitivityKeys(now4).includes("tax") && !F.sensitivityKeys({ ...now4, tax: 0 }).includes("tax") && F.isScenarioParam("aw") && F.parseScenarios({ aw: "40" }, now4, F.ONLY_DEFAULT).a.tax === 40 && F.parseScenarios({ bw: "99" }, now4, F.ONLY_DEFAULT).b.tax === 60, "its row only with a tax; letter w, bounded at 60");
+  check(F.sensitivityKeys(now4).length === 11 && F.sensitivityKeys({ ...now4, method: 1 }).length === 14, "eleven rows at the defaults, fourteen under the fade method");
+  const c30 = F.flows({ ...now4, itc: 30 }, 80.4016), c0 = F.flows(now4, 80.4016);
+  check(near(c30[0] - c0[0], 333) && [1, 2, 3, 4, 5, 6].every((t) => near(c0[t] - c30[t], 0.21 * 166.5 * F.MACRS5[t - 1])) && c0.slice(7).every((v, i) => near(v, c30[i + 7])) && Math.round((F.npv(12, c30) - F.npv(12, c0)) * 100) === 30719, "a 30 percent credit: 333 at year 0, less the tax on half of it in the six years of the table, worth USD 307.19 of NPV", String(F.npv(12, c30) - F.npv(12, c0)));
+  check(Math.round(F.resultOf({ ...now4, tax: 0 }, 80.4016).npv * 100) === -70423 && Math.round(F.resultOf(now4, 80.4016).npv * 100) === -58394, "the default battery: USD -704.23 per kW before tax, -583.94 after");
 }
 
 console.log(failed ? `${failed} FAILED` : "all passed");

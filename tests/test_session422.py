@@ -41,7 +41,7 @@ MIRRORS = {
     "datacenter": ("erw_2026_datacenter_replication.py", [], [
         ("market energy, a flat load, last twelve months, USD per MWh:", "33.73"),
         ("a bad month, nearest rank 4: 2026-08, USD per MWh:", "37.88"),
-        ("power per GPU-hour, USD:", "0.0684"),
+        ("power per GPU-hour, USD:", "0.0671"),   # chain 795: at 1.275 kW a GPU (0.0684 at 1.3)
     ]),
 }
 PACK_OF = {"battery": "battery", "seller": "generator", "datacenter": "datacenter"}
@@ -124,7 +124,13 @@ class TheMirrors(unittest.TestCase):
             for label, value in figures:
                 hits = [l for l in lines if l.startswith(label)]
                 self.assertTrue(hits, f"{folder}: no line {label!r}")
-                self.assertEqual(hits[0][len(label):].strip(), value, f"{folder}: {label}")
+                got = hits[0][len(label):].strip()
+                if folder == "seller":
+                    # session 11808: the packs' months on the export of 30 November 2026. EIA has revised hours of them
+                    # since 21 October (59.85 reads 59.61), so the pack's figure is held to one and a half percent
+                    self.assertAlmostEqual(float(got), float(value), delta=0.015 * float(value) + 0.005, msg=f"{folder}: {label}")
+                    continue
+                self.assertEqual(got, value, f"{folder}: {label}")
 
     def test_the_research_mirror_equals_the_cards(self):
         r = run_mirror("findings", "erw_2026_research_replication.py", ["--json", "../../data/findings"])

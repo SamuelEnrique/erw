@@ -24,8 +24,8 @@ export const HEADS: { key: HeadKey; label: string; words: string }[] = [
   { key: "l12", label: "Last twelve months, all streams", words: "the last twelve months' revenue, USD per kW" },
   { key: "bad", label: "A bad month: the 10th percentile, last 36 months", words: "one month in ten of the last 36 earned this or less" },
   { key: "cover", label: "Debt coverage, last twelve months", words: "revenue less fixed O&M over the debt payments, scenario A" },
-  { key: "npv", label: "NPV at the hurdle rate", words: "to equity, scenario A" },
-  { key: "irr", label: "IRR", words: "to equity, scenario A" },
+  { key: "npv", label: "NPV at the hurdle rate", words: "to equity, after federal income tax, scenario A" },
+  { key: "irr", label: "IRR", words: "to equity, after federal income tax, scenario A" },
   { key: "toll", label: "Toll for 1.25 times coverage", words: "the price of a toll on the whole battery at which coverage is 1.25, scenario A" },
   { key: "payback", label: "Payback year", words: "the first year the cash flows to equity, added up without discounting, are no longer negative" },
   { key: "npveq", label: "NPV per dollar of equity", words: "scenario A's NPV over the equity paid in" },
@@ -33,7 +33,7 @@ export const HEADS: { key: HeadKey; label: string; words: string }[] = [
 export const CHARTS: { key: ChartKey; label: string; words: string }[] = [
   { key: "revenue", label: "Revenue by stream", words: "by calendar year, energy and ancillary services, USD per kW, from the table" },
   { key: "after_costs", label: "Cash after costs", words: "each year of scenario A's life: income less fixed O&M, USD per kW" },
-  { key: "after_debt", label: "Cash after debt", words: "each year of scenario A's life: income less fixed O&M less the debt payment, USD per kW" },
+  { key: "after_debt", label: "Cash after debt and tax", words: "each year of scenario A's life: income less fixed O&M less the debt payment less the federal income tax, USD per kW" },
   { key: "debt", label: "Debt", words: "each year of scenario A's life: the debt payment and the debt still owed, USD per kW" },
 ];
 export const HEADS_MAX = 6, CHARTS_MAX = 3;
