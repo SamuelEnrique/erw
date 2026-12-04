@@ -38,7 +38,7 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
   { path: "/thesis", under: true },
   { path: "/about", under: true },
   { path: "/data", under: false },           // Data and methods
-  { path: "/data/methods", under: false },   // its methods index (one method note is not on the list)
+  { path: "/data/methods", under: true },    // session 12206: the method notes (there is no index); a battery or storage note stays shut by NEVER
   { path: "/terms", under: false },
   { path: "/privacy", under: false },
 ];

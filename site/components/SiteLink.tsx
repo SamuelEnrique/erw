@@ -32,6 +32,9 @@ export function noPrefetch(path: string | null): boolean {
  * not greyed (a table name in a citation line, a node name on a price card). Never a link, in any of the three. */
 export type GateLook = "label" | "quiet" | "plain";
 
+/** A link's data-* attributes, as plain text keeps them. */
+const dataOf = (props: object): Record<string, unknown> => Object.fromEntries(Object.entries(props).filter(([k]) => k.startsWith("data-")));
+
 export function SiteLink({ gate = "label", ...props }: ComponentProps<typeof Link> & { gate?: GateLook }) {
   const path = usePathname();
   const internal = useInternal();
@@ -40,7 +43,8 @@ export function SiteLink({ gate = "label", ...props }: ComponentProps<typeof Lin
   const reviewer = useReviewer() && !internal;
   if (reviewer && href === "/") return <Link {...props} href="/start" />;  // the mark goes to the start page
   if (reviewer && gated(href) && reviewerMay(href)) return <Link {...props} prefetch={noPrefetch(path) ? false : props.prefetch} />;
-  if (reviewer && gated(href)) return <span className={`${props.className ?? ""} gate-plain`}>{props.children}</span>;
+  // session 12206: the plain text keeps the link's data attributes (a picker's data-segment), so app/globals.css can find it
+  if (reviewer && gated(href)) return <span className={`${props.className ?? ""} gate-plain`} {...dataOf(props)}>{props.children}</span>;
   if (!internal && gated(href)) {
     return (
       <span className={`${props.className ?? ""} ${gate === "plain" ? "gate-plain" : "gate-review"}`} aria-disabled="true" title={typeof props.title === "string" ? props.title : undefined}>
