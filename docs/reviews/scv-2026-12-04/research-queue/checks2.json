@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T20:17:07Z",
+ "built": "2026-12-04T20:17:44Z",
  "tests": {
   "omaha_utility_sales_by_class": {
    "years": 9,
@@ -8,6 +8,14 @@
    "p": 0.01562,
    "how": "exact",
    "floor": 0.007812
+  },
+  "ercot_west_daily_price_range": {
+   "years": 11,
+   "changes": 10,
+   "up": 6,
+   "p": 0.22266,
+   "how": "exact",
+   "floor": 0.001953
   }
  },
  "drafts_then_and_today": [
@@ -51,6 +59,20 @@
    "year": 2024,
    "draft_gave": 614.82048,
    "today": 614.82048,
+   "moved": false
+  },
+  {
+   "draft": "wide-spread-days-ercot-lz-west",
+   "year": 2015,
+   "draft_gave": 28.767123,
+   "today": 28.767123,
+   "moved": false
+  },
+  {
+   "draft": "wide-spread-days-ercot-lz-west",
+   "year": 2025,
+   "draft_gave": 84.109589,
+   "today": 84.109589,
    "moved": false
   }
  ],
@@ -742,6 +764,358 @@
    "b": 36.42,
    "how_a": "the draft's figure over the countries summed",
    "how_b": "this file: over the world row"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2015 share of days",
+   "a": 28.767123,
+   "b": 28.767123,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2015 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2015 median daily low",
+   "a": 16.1875,
+   "b": 16.1875,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2015 median daily high",
+   "a": 33.9075,
+   "b": 33.9075,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2016 share of days",
+   "a": 23.224044,
+   "b": 23.224044,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2016 days",
+   "a": 366.0,
+   "b": 366.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2016 median daily low",
+   "a": 12.705,
+   "b": 12.705,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2016 median daily high",
+   "a": 30.655,
+   "b": 30.655,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2017 share of days",
+   "a": 30.684932,
+   "b": 30.684932,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2017 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2017 median daily low",
+   "a": 15.0375,
+   "b": 15.0375,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2017 median daily high",
+   "a": 40.805,
+   "b": 40.805,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2018 share of days",
+   "a": 53.972603,
+   "b": 53.972603,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2018 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2018 median daily low",
+   "a": 15.4,
+   "b": 15.4,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2018 median daily high",
+   "a": 69.735,
+   "b": 69.735,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2019 share of days",
+   "a": 61.09589,
+   "b": 61.09589,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2019 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2019 median daily low",
+   "a": 10.7775,
+   "b": 10.7775,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2019 median daily high",
+   "a": 91.23,
+   "b": 91.23,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2020 share of days",
+   "a": 46.721311,
+   "b": 46.721311,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2020 days",
+   "a": 366.0,
+   "b": 366.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2020 median daily low",
+   "a": 5.68875,
+   "b": 5.68875,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2020 median daily high",
+   "a": 48.15375,
+   "b": 48.15375,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2021 share of days",
+   "a": 52.054795,
+   "b": 52.054795,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2021 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2021 median daily low",
+   "a": 6.6575,
+   "b": 6.6575,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2021 median daily high",
+   "a": 58.1425,
+   "b": 58.1425,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2022 share of days",
+   "a": 79.726027,
+   "b": 79.726027,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2022 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2022 median daily low",
+   "a": 19.785,
+   "b": 19.785,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2022 median daily high",
+   "a": 104.34,
+   "b": 104.34,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2023 share of days",
+   "a": 77.260274,
+   "b": 77.260274,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2023 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2023 median daily low",
+   "a": 7.5,
+   "b": 7.5,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2023 median daily high",
+   "a": 101.8,
+   "b": 101.8,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2024 share of days",
+   "a": 73.224044,
+   "b": 73.224044,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2024 days",
+   "a": 366.0,
+   "b": 366.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2024 median daily low",
+   "a": 5.00625,
+   "b": 5.00625,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2024 median daily high",
+   "a": 84.11125,
+   "b": 84.11125,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2025 share of days",
+   "a": 84.109589,
+   "b": 84.109589,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2025 days",
+   "a": 365.0,
+   "b": 365.0,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2025 median daily low",
+   "a": 10.8475,
+   "b": 10.8475,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "ercot_west_daily_price_range",
+   "figure": "2025 median daily high",
+   "a": 83.9375,
+   "b": 83.9375,
+   "how_a": "this file: a grouped frame",
+   "how_b": "this file: each day's hours gathered one by one"
   }
  ]
 }

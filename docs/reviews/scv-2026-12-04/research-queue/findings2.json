@@ -551,5 +551,174 @@
     ]
    ]
   }
+ },
+ {
+  "id": "ercot_west_daily_price_range",
+  "date": "2026-12-21",
+  "approved": false,
+  "topic": "power price spreads",
+  "title": "ERCOT West daily low and high power price, 2015-2025",
+  "chart": {
+   "type": "range",
+   "fmt": {
+    "decimals": 0
+   },
+   "unit": "USD per MWh",
+   "rows": [
+    {
+     "label": "2015",
+     "low": 16.19,
+     "high": 33.91,
+     "note": 28.8
+    },
+    {
+     "label": "2016",
+     "low": 12.71,
+     "high": 30.66,
+     "note": 23.2
+    },
+    {
+     "label": "2017",
+     "low": 15.04,
+     "high": 40.8,
+     "note": 30.7
+    },
+    {
+     "label": "2018",
+     "low": 15.4,
+     "high": 69.73,
+     "note": 54.0
+    },
+    {
+     "label": "2019",
+     "low": 10.78,
+     "high": 91.23,
+     "note": 61.1
+    },
+    {
+     "label": "2020",
+     "low": 5.69,
+     "high": 48.15,
+     "note": 46.7
+    },
+    {
+     "label": "2021",
+     "low": 6.66,
+     "high": 58.14,
+     "note": 52.1
+    },
+    {
+     "label": "2022",
+     "low": 19.79,
+     "high": 104.34,
+     "note": 79.7
+    },
+    {
+     "label": "2023",
+     "low": 7.5,
+     "high": 101.8,
+     "note": 77.3
+    },
+    {
+     "label": "2024",
+     "low": 5.01,
+     "high": 84.11,
+     "note": 73.2
+    },
+    {
+     "label": "2025",
+     "low": 10.85,
+     "high": 83.94,
+     "note": 84.1
+    }
+   ],
+   "mark": "2025",
+   "note": "% of days with a gap of USD 50 or more"
+  },
+  "source": "Source: ERCOT, historical real-time settlement point prices, West load zone. ERW table ercot_zone_prices_history. Each bar runs from the median of the days' lowest hourly price to the median of their highest, in USD per MWh, by Central-time day; the percent above a bar is the share of the year's days whose highest hour was at least USD 50 per MWh above the lowest.",
+  "sentence": "On 84 percent of the days of 2025 the highest hourly real-time price in ERCOT's West load zone was at least USD 50 per MWh above the day's lowest, against 29 percent of days in 2015.",
+  "table": [
+   "ercot_zone_prices_history"
+  ],
+  "publisher": "Electric Reliability Council of Texas (ERCOT)",
+  "read": "2026-12-04",
+  "retrieved": "2026-10-18",
+  "csv": {
+   "name": "erw_research_ercot_west_daily_price_range.csv",
+   "columns": [
+    "year",
+    "median_daily_low_usd_per_mwh",
+    "median_daily_high_usd_per_mwh",
+    "pct_of_days_gap_50_or_more"
+   ],
+   "rows": [
+    [
+     "2015",
+     16.19,
+     33.91,
+     28.8
+    ],
+    [
+     "2016",
+     12.71,
+     30.66,
+     23.2
+    ],
+    [
+     "2017",
+     15.04,
+     40.8,
+     30.7
+    ],
+    [
+     "2018",
+     15.4,
+     69.73,
+     54.0
+    ],
+    [
+     "2019",
+     10.78,
+     91.23,
+     61.1
+    ],
+    [
+     "2020",
+     5.69,
+     48.15,
+     46.7
+    ],
+    [
+     "2021",
+     6.66,
+     58.14,
+     52.1
+    ],
+    [
+     "2022",
+     19.79,
+     104.34,
+     79.7
+    ],
+    [
+     "2023",
+     7.5,
+     101.8,
+     77.3
+    ],
+    [
+     "2024",
+     5.01,
+     84.11,
+     73.2
+    ],
+    [
+     "2025",
+     10.85,
+     83.94,
+     84.1
+    ]
+   ]
+  }
  }
 ]
