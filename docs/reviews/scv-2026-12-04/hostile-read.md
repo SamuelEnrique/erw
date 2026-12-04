@@ -5,6 +5,9 @@
   model API called.
 - Each figure recomputed from its warehouse table (CSV on the data machine, or the live set read only).
 - Each fault found by one agent and kept only if a second agent could not refute it.
+- Pushes: this file and the two request files only, each straight to main (as Samuel's word asked). A push to
+  main deploys; these change no page, and no snapshot was taken (window 3 builds nothing). Rule 8 asks for one:
+  for Samuel's ruling whether a docs-only push needs it.
 - Owners: window 1 is chain 800 (Grid, Datacenters, `/start`, the reviewer link and its gate, `/privacy`'s
   drafts, every warehouse table); window 2 is chains 805 and 810 (Thesis, Ask, About, Data and methods, Terms,
   Research).
@@ -54,7 +57,7 @@
    pitchbook.com, which the project's own fetcher refuses. Fix: blocked domains in the search; re-run or drop R2.
 10. **Battery and seller tools named where a reviewer can reach them (both windows):** the method notes (A2
     `/data/methods/ask`, M6 `packages`, `datacenter_cost`, `ask_ercot`, M7 the seller's whole method, M10 its
-    downloads open to anyone), the Decisions fold (D3), the HTML before scripts run (D4, R1-menu: "Home battery
+    downloads open to anyone), a week page with a battery chart and a model's cost (L1, `/research/2026-W45`), the Decisions fold (D3), the HTML before scripts run (D4, R1-menu: "Home battery
     game", "The EV game") and the in-review page's headings (P6: "What a battery earns"). Fix: decide reviewer
     status on the server; block `generator` and `cost_of_power` notes; gate `site/public/seller/`; one generic
     in-review heading.
