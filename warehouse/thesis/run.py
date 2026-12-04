@@ -660,7 +660,8 @@ def build_report(niche, stage, geography, r, a, land, rest, pol, plan, log):
 
     cap = rest.get("capital", {"fact": "", "fact_sources": [], "rounds": []})
     rounds = []
-    for x in cap["rounds"]:
+    # session 12410 (T1): no Seed or Series round for a company the report's incumbents or the SEC's list give as listed
+    for x in tb.listed_rounds(cap["rounds"], rest.get("incumbents", {}).get("players", []), log):
         ids = keep(x["sources"])
         if not ids:
             continue
@@ -1241,7 +1242,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     r.checked = checked
     cap = m2["capital"]
     rounds = []
-    for x in cap["rounds"]:
+    # session 12410 (T1): no Seed or Series round for a company the report's incumbents or the SEC's list give as listed
+    for x in tb.listed_rounds(cap["rounds"], m2["incumbents"]["players"], log):
         ids = keep(x["sources"])
         if not ids:
             continue

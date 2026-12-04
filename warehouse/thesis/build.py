@@ -338,7 +338,8 @@ write "not disclosed". An estimate is written as "estimate: <value>" with its ar
 any row you cannot source. Plain, precise, no hype.
 Capital rows: investors_spans are exact quotes, copied from the cited passages, that name each investor; date_span is the
 exact quote that gives the date. A field without its quote is left empty.
-Landscape: public companies (listed on an exchange) belong on Incumbents, not Landscape."""
+Landscape: public companies (listed on an exchange) belong on Incumbents, not Landscape.
+Capital: a company listed on an exchange has no Seed, Series or other venture round; leave out any such row for it."""
 
 
 # ---------------------------------------------------------------------------------------------
@@ -432,6 +433,87 @@ def capital_checked(r, x, log):
     if investors != (x["investors"] or "") or date != x["date"]:
         log(f"    capital {x['company']}: date {x['date']!r} -> {date!r}; investors {x['investors']!r} -> {investors!r}")
     return date, investors
+
+
+# Session 12410 (window 3's hostile read T1): R3's Capital tab wrote "a 150 USD million Series C for SolarEdge in 2025",
+# a company the same report's Incumbents tab gives as public (SEDG), from a report mill's page. Nothing compared a round's
+# kind with the company's status. A venture round (pre-seed, seed, a Series, venture) for a listed company is dropped:
+# listed when the report's own incumbents give it a ticker or a kind that says public or listed, or when the SEC's list of
+# tickers (warehouse/raw/sec_edgar/company_tickers_exchange_*.json, the newest, written by connectors/sec_edgar.py) has it
+# on an exchange.
+VENTURE = re.compile(r"\b(pre-?seed|seed|series|venture)\b", re.I)
+LISTED_KIND = re.compile(r"\b(public(ly)?|listed|exchange|NASDAQ|NYSE|TSX|LSE)\b", re.I)
+NOT_LISTED = re.compile(r"\b(private(ly)?|not (publicly )?(listed|traded)|unlisted|pre-IPO)\b", re.I)
+TICKER = re.compile(r"(?:[A-Za-z]+\s*:\s*)?[A-Z][A-Z0-9.\-]{0,9}")
+CORP_WORDS = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "plc", "llc", "lp", "holdings",
+              "holding", "group", "sa", "ag", "nv", "se", "the", "technologies", "technology"}
+SEC_EXCHANGES = {"NYSE", "Nasdaq", "CBOE", "TXSE"}
+_SEC = {}
+
+
+def corp_keys(name):
+    """A company name's keys for matching: casefolded words without the corporate suffixes, the whole name without its
+    brackets and each bracket's content ("Alphabet (Google)" gives alphabet and google; "SOLAREDGE TECHNOLOGIES, INC."
+    gives solaredge)."""
+    name = (name or "").replace("&", " and ")
+    parts = [re.sub(r"\(.*?\)", " ", name)] + re.findall(r"\((.*?)\)", name)
+    keys = set()
+    for p in parts:
+        words = [w for w in re.sub(r"[^\w]+", " ", p.casefold()).split() if w not in CORP_WORDS]
+        if words:
+            keys.add(" ".join(words))
+    return keys
+
+
+def sec_listed():
+    """{name key: "TICKER on Exchange"} from the newest SEC list of tickers on this machine; {} when none is held."""
+    if "map" in _SEC:
+        return _SEC["map"]
+    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
+    out = {}
+    if files:
+        with open(os.path.join(d, files[-1]), encoding="utf-8") as f:
+            t = json.load(f)
+        for row in t.get("data", []):
+            rec = dict(zip(t.get("fields", []), row))
+            if rec.get("exchange") in SEC_EXCHANGES:
+                for k in corp_keys(rec.get("name")):
+                    out.setdefault(k, f"{rec.get('ticker')} on {rec.get('exchange')}, SEC list of tickers {files[-1][-13:-5]}")
+    _SEC["map"] = out
+    return out
+
+
+def player_listed(p):
+    """Why an incumbent row says its company is listed ("" when it does not): a ticker, or a kind that says so."""
+    tk = (p.get("ticker") or "").strip()
+    if TICKER.fullmatch(tk) and tk.upper() not in ("NA", "NONE", "TBD"):
+        return f"ticker {tk} in the report's Incumbents"
+    words = f"{p.get('kind', '')} {p.get('status', '')}"
+    if LISTED_KIND.search(words) and not NOT_LISTED.search(words):
+        return f"{' '.join(words.split())} in the report's Incumbents"
+    return ""
+
+
+def listed_rounds(rounds, players, log, sec=None):
+    """The Capital rows without a venture round for a listed company, each dropped row logged with its reason."""
+    sec = sec_listed() if sec is None else sec
+    listed = {}
+    for p in players or []:
+        why = player_listed(p)
+        if why:
+            for k in corp_keys(p.get("name")):
+                listed.setdefault(k, why)
+    kept = []
+    for x in rounds or []:
+        if VENTURE.search(x.get("kind") or ""):
+            keys = corp_keys(x.get("company"))
+            why = next((listed[k] for k in keys if k in listed), "") or next((sec[k] for k in keys if k in sec), "")
+            if why:
+                log(f"    capital {x.get('company')}: a {x.get('kind')} round for a listed company ({why}); dropped")
+                continue
+        kept.append(x)
+    return kept
 
 
 def confidence(c):
@@ -940,7 +1022,7 @@ def write_book(book, r, sheets, pol, licensed, args, log):
     book.bar(ws, "Rounds, project finance and M&A")
     book.para(ws, "Fact:", check_numbers(r, cap["fact"], cap["fact_sources"], log, "capital fact"))
     rows, srcs = [], []
-    for x in cap["rounds"]:
+    for x in listed_rounds(cap["rounds"], sheets.get("incumbents", {}).get("players", []), log):
         if not x["sources"]:
             continue
         date, investors = capital_checked(r, x, log)
