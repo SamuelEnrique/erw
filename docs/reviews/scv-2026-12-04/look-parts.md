@@ -341,6 +341,10 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
     cited web sources.
   - The internal view's "Runs" `h2` (`text-sm font-semibold`) is today's line moved: `.brand-a h2` draws it 20 px
     serif today too. Left as it is.
+  - Each report's link (in CostTable's first column) carries today's card classes, `font-serif font-normal text-ink`;
+    the unlayered `a { color }` and `.brand-a .font-serif` draw it cardinal at weight 600, as today's cards are drawn.
+    Left as it is: a link in cardinal is the brand's rule, and the reviewer sees what they saw. For ink and normal
+    weight, mark the two classes with `!`.
 - **About** (`wiring-about.patch`; `app/about/page.tsx`, `components/about/BeforeAfter.tsx`, `LineageMap.tsx`,
   +35 -44). Parts: CostTable.
   1. The frame gone (`data-about` kept); the counts one sentence, the same values, `data-about-counts` kept.
