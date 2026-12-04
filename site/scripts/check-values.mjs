@@ -209,6 +209,8 @@ const PAGES = ["/", "/board", "/emissions", "/storage", "/prices", "/prices/erco
   // gravity), and the Datacenters page for four more loads than its default: a flexible 500 MW in ERCOT, a flat 50 MW in SPP
   // bought day-ahead, 1,000 MW in CAISO off a tenth of its hours, 100 MW in ERCOT shifting a fifth of each day's energy
   "/grid?grid=spp&view=network", "/grid?grid=spp&view=gravity&shape=gravity", "/grid?grid=caiso&view=gravity&shape=gravity",
+  // session 12206: the reviewer's start page, which reads the live catalogue (test 408)
+  "/start",
   "/cost-of-power?grid=ercot&mw=500&run=hours&n=200&buy=rt", "/cost-of-power?grid=spp&mw=50&run=flat&buy=da",
   "/cost-of-power?grid=caiso&mw=1000&run=share&pct=10&buy=rt", "/cost-of-power?grid=ercot&mw=100&run=shift&shift=20&buy=da",
   // session 403: the ERCOT peak premium explorer (the thesis's default; another hub and two years; one month across the
