@@ -38,6 +38,19 @@ test("the incomplete year is hatched and says so in words on its bar", () => {
   assert.equal(Y.toDate({ year: "2026" }), "2026, to date");
 });
 
+test("with twelve years the words stand above the figure on two lines, inside the drawing", () => {
+  const twelve = Array.from({ length: 12 }, (_, i) => ({ year: String(2015 + i), value: i === 11 ? 12 : 30 + (i % 5) * 2, ...(i === 11 ? { months: 11 } : {}) }));
+  const html = render(h(Y.YearBars, { id: "w", bars: twelve, unit: "USD/MWh", label: "L" }));
+  const m = html.match(/<text data-partial-words="1" x="([\d.]+)"[^>]*>(<tspan[^>]*>[^<]*<\/tspan>)(<tspan[^>]*>[^<]*<\/tspan>)<\/text>/);
+  assert.ok(m, "two lines");
+  assert.match(m[2], />2026,<\/tspan>$/);
+  assert.match(m[3], /dy="13"[^>]*>to date<\/tspan>$/);
+  const half = "to date".length * Y.CHAR / 2;
+  assert.ok(Number(m[1]) + half <= Y.W - Y.PAD_X && Number(m[1]) - half >= Y.PAD_X, "inside the drawing");
+  assert.deepEqual(Y.twoLines("2026, to date"), ["2026,", "to date"]);
+  assert.match(html, /data-year="2026" data-bar="hatched"/);
+});
+
 test("each value above its bar, in mono", () => {
   const html = draw();
   const vals = [...html.matchAll(/<text data-value="1"[^>]*style="([^"]*)"[^>]*>([^<]*)</g)];

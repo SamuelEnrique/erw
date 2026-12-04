@@ -65,8 +65,15 @@ export type Geometry = {
   cap: number | null;
   /** for each bar, the highest point a mark of it reaches (its figure's top, or its words' when they stand above) */
   reach: number[];
-  words: { kind: "across" | "up" | "above"; x: number; y: number }[];
+  /** an incomplete year's words: across its bar, up it, or above its figure on one line or two; x is the middle */
+  words: { kind: "across" | "up" | "above"; x: number; y: number; lines: string[] }[];
 };
+
+/** Two lines of words at their last comma, else their last space: "2026, to date" is "2026," and "to date". */
+export function twoLines(t: string): string[] {
+  const k = t.lastIndexOf(", ") >= 0 ? t.lastIndexOf(", ") + 1 : t.lastIndexOf(" ");
+  return k > 0 ? [t.slice(0, k).trim(), t.slice(k).trim()] : [t];
+}
 
 /** The top of the scale when one year stands far above the rest: 1.25 times the next highest; else null. */
 export function capOf(vals: number[]): number | null {
@@ -85,15 +92,23 @@ export function geometry(bars: YearBar[], fmt: (v: number) => string, partialWor
   const x0 = (i: number) => PAD_X + i * gw + (gw - bw) / 2;
   const reach: number[] = [], words: Geometry["words"] = [];
   bars.forEach((b, i) => {
-    if (b.value === null) { reach.push(y(0) - 18); words.push({ kind: "above", x: 0, y: 0 }); return; }
+    if (b.value === null) { reach.push(y(0) - 18); words.push({ kind: "above", x: 0, y: 0, lines: [] }); return; }
     const top = y(Math.min(cap ?? Infinity, Math.max(0, b.value))), base = y(Math.min(0, b.value));
     let r = top - 6 - 12;  // the figure's top, 12 px text standing 6 over the bar
-    const cx = x0(i) + bw / 2, tw = partialWords(b).length * CHAR;
+    const said = partialWords(b), cx = x0(i) + bw / 2, tw = said.length * CHAR;
+    // a middle that keeps words of a given width inside the drawing
+    const inside = (w: number) => Math.min(Math.max(cx, PAD_X + w / 2), W - PAD_X - w / 2);
     if (isPartial(b)) {
-      if (bw >= tw + 8 && base - top >= 22) words.push({ kind: "across", x: cx, y: (top + base) / 2 + 4 });
-      else if (base - top >= tw + 12) words.push({ kind: "up", x: cx + 4, y: (top + base) / 2 });
-      else { words.push({ kind: "above", x: cx, y: top - 6 - 14 }); r -= 14; }
-    } else words.push({ kind: "above", x: 0, y: 0 });
+      if (bw >= tw + 8 && base - top >= 22) words.push({ kind: "across", x: cx, y: (top + base) / 2 + 4, lines: [said] });
+      else if (base - top >= tw + 12) words.push({ kind: "up", x: cx + 4, y: (top + base) / 2, lines: [said] });
+      else if (tw <= gw - 4) { words.push({ kind: "above", x: inside(tw), y: top - 6 - 14, lines: [said] }); r -= 14; }
+      else {
+        // wider than its column: two lines above the figure, so it neither runs over a neighbour's figure nor off the edge
+        const lines = twoLines(said), w = Math.max(...lines.map((l) => l.length * CHAR));
+        words.push({ kind: "above", x: inside(w), y: top - 6 - 14 - 13 * (lines.length - 1), lines });
+        r -= 14 + 13 * (lines.length - 1);
+      }
+    } else words.push({ kind: "above", x: 0, y: 0, lines: [] });
     reach.push(r);
   });
   return { y, gw, bw, x0, cap, reach, words };
@@ -163,7 +178,9 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
                 <text data-value="1" x={cx} y={top - 6} textAnchor="middle" style={{ fill: hl ? "var(--color-accent)" : "var(--color-ink)", fontFamily: "var(--font-mono)" }}>{fmt(b.value)}</text>
                 {part ? (
                   <text data-partial-words="1" x={w.x} y={w.y} textAnchor="middle" transform={w.kind === "up" ? `rotate(-90 ${w.x} ${w.y})` : undefined}
-                    style={{ fill: "var(--color-ink)", stroke: "var(--color-surface)", strokeWidth: w.kind === "above" ? 0 : 4, paintOrder: "stroke" }}>{partialWords(b)}</text>
+                    style={{ fill: "var(--color-ink)", stroke: "var(--color-surface)", strokeWidth: w.kind === "above" ? 0 : 4, paintOrder: "stroke" }}>
+                    {w.lines.length > 1 ? w.lines.map((l, k) => <tspan key={k} x={w.x} dy={k ? 13 : 0}>{l}</tspan>) : partialWords(b)}
+                  </text>
                 ) : null}
                 <text x={cx} y={H - BOTTOM + 18} textAnchor="middle" style={{ fill: "var(--color-ink)" }}>{b.year}</text>
               </g>
