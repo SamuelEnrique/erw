@@ -306,6 +306,11 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
   3. The page index unchanged, as the brand read says (it waits for Research's decision).
   - Not done: the tables table stays hand-written: CostTable has no row id for its anchors, and two tests pin its
     markup (`test_session410.py:112`, `test_session1586.py:19`). The method-note list's filter is untouched.
+- The repository's Python tests that read each patched file (found by its path or name: 1 module for `/start`, 20
+  for the Grid, 6 for Thesis, 9 for About, 16 for Data), run in the scratch worktree unpatched and patched. `/start`,
+  Thesis, About and Data: no test fails that did not fail before. The Grid: six, the pins listed above
+  (`test_session237`, `test_session299`, `test_session502`, two in `test_session8602`, and `test_session1898` on the
+  net export card's unit); its patch does not carry their updates, which wait on the ruling of the Grid's look.
 - Not checked for any of the five: a screen, `check-values.mjs` on a served build, the suite.
 
 ## Window 3's hostile read: what the patches fix
