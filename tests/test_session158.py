@@ -639,7 +639,7 @@ class Crunchbase(unittest.TestCase):
         names = sorted(n for n in os.listdir(os.path.join(ROOT, "warehouse", "supabase", "migrations")) if "thesis" in n)
         # no migration of this session: no stored row is rewritten or removed. Session 169's 026 adds a column (null on every
         # stored run) and a function, and replaces nothing of 024 or 025 (site/scripts/test-thesis-niche.mjs checks it)
-        self.assertEqual(names, ["024_thesis.sql", "025_thesis_providers.sql", "026_thesis_gate.sql"])
+        self.assertEqual(names, ["024_thesis.sql", "025_thesis_providers.sql", "026_thesis_gate.sql", "041_thesis_reviewer_runs.sql"])      # chain 805: a reviewer's runs
         for name in ("tie.py", "pages.py", "store.py", "providers.py"):
             self.assertNotIn("thesis_runs set", src("warehouse", "thesis", name), name)     # only run.py writes the runs table, and only the run it was given
         code = src("warehouse", "thesis", "run.py")
