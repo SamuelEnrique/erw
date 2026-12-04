@@ -93,7 +93,7 @@ export function PowerThere({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB 
       </HeadlineRow>
       {/* session 236: the level, stated where the count stands, and the grid's own signal as a second count */}
       <div className="mb-6" data-two-counts="1">
-      <ToolTable caption="The two counts: the price level, and the grid's own signal" minWidth={520} words head={["The count, last twelve months", "", "What it is"]}
+      <ToolTable caption="The two counts: the price level, and the grid's own signal" minWidth={520} words figures={[1]} head={["The count, last twelve months", "", "What it is"]}
         rows={[
           { key: "level", cells: [`Hours at or above USD ${s.level.toLocaleString("en-US")} per MWh`, <N key="h" pre={f.pre} stat="scarce:hours" a={a} />, <Tip label="what this count is" id="dc-what-1"><span key="w" data-level-words="1">{LEVEL_WORDS}</span></Tip>] },
           ...(a.notices
@@ -143,7 +143,7 @@ function ByGridCounts({ a, f }: { a: Answers; f: AnswerFacts }) {
   return (
     <div className="mb-6" data-by-grid="1">
       <p className="mb-2 max-w-3xl text-sm">At {f.gridName}&apos;s hub, {g.hub}, hour by hour: the price level and {f.gridName}&apos;s own signal side by side.</p>
-      <ToolTable caption={`At ${f.gridName}'s hub, ${g.hub}, hour by hour: the price level and the grid's own signal side by side`} minWidth={560} words
+      <ToolTable caption={`At ${f.gridName}'s hub, ${g.hub}, hour by hour: the price level and the grid's own signal side by side`} minWidth={560} words figures={[1]}
         head={["The count, the page's twelve months", "Hours", "Of the hours held", "What it is"]}
         rows={[
           { key: "rt", cells: [`Real-time price at or above USD ${g.level.toLocaleString("en-US")} per MWh`, <N key="h" pre={f.pre} stat="sbg:rt:hours" a={a} />, <span key="d"><N pre={f.pre} stat="sbg:rt:held" a={a} />, {span(g.rt)}</span>,

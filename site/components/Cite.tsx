@@ -36,7 +36,7 @@ export async function Cite({ tables, note }: { tables: string[]; note?: string }
                   {t}
                 </Link>
                 {isModelExtracted(r?.tier) ? (
-                  <Link href="/data/standard" title={TIER_TITLE.model_extracted} className="ml-1 rounded border border-rule px-1 font-sans not-italic" gate="plain">
+                  <Link href="/data/standard" title={TIER_TITLE.model_extracted} className="ml-1 border border-rule px-1 font-sans not-italic" gate="plain">
                     {TIER_LABEL.model_extracted}
                   </Link>
                 ) : null}
