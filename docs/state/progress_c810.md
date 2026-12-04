@@ -88,6 +88,7 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 
 | Step | State | Session |
 |---|---|---|
+| The mark built for the first time (wip/c810-mark with origin/main merged, 51deb5a86; exit 0) and seen in headless Chrome as a reviewer at 1280 and 390 px; its 24 test files 369 passed; landing row 20 in landing_request_window2.md replaces row 76 | requested, 2026-12-04 18:45 UTC | 12602 |
 
 ## Part C: the brand read
 
