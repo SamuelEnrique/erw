@@ -1,5 +1,7 @@
 # Progress of chain 810 (the portable laptop, one window: Research one finding a day in the motion layout, the ERW's new mark, the brand read of every page a reviewer reaches)
 
+**Part D, 20:05 UTC on 4 December 2026 (Samuel's word of 12:00 PST): the laptop has taken the seven daily findings for 18 to 24 December and works on them until 13:50 PST; desktop window 2 leaves them. The laptop writes new files only (a second builder, `checks2.json`, `research-queue-2.md` and its stills, branch `wip/c810-queue2`) and edits no file window 2 has.**
+
 Energy Research Warehouse (ERW). The chain's file: `queue/done/810-night-4-december-portable-research-mark-brand.md`. Sessions 12600 to 12799. One line a step, its state and session. States: `done` with the commit, `waiting` with what for, `ruling` with the default taken, `not built` with the free memory read.
 
 ## Continued in desktop window 2 from 18:16 UTC on 4 December 2026
@@ -97,6 +99,7 @@ From chain 780 (the All grids tab's section and the browser read of 28 November;
 | The brand read's checker written (runs/c810w2/brandcheck.mjs: computed styles in headless Chrome, as a reviewer, at 1280 and 390 px) and run on the fourteen addresses of the reviewer's list | done, 18:49 UTC | 12602 |
 | Research's breaches fixed: Use in Roundup internal only, text under 12 px and figures off the scale on the library card; row 19 moved to 85a02f188 before its first push | done, 85a02f188 | 12602 |
 | docs/reviews/scv-2026-12-04/brand-read.md, first pass: the checklist, pages by rules, 8 rows for window 1, 7 for window 2, Research's 6 done, Research's three machine-made traits and four questions | done, 19:09 UTC | 12602 |
+| The brand read's second and third passes: the machine-made look of /start, Grid Mix, Datacenters, All grids, Thesis, About and Data, three traits and a change each, with pictures; row B9 (114 tables against 107) | done, 19:21 UTC | 12602 |
 
 ## Part D
 

@@ -28,3 +28,39 @@ Energy Research Warehouse (ERW). Written by chain 502 (`queue/done/502-day-19-no
 <!-- A note of 26 November 2026, 12:05 UTC, from this window (chain 730, session 10601), on row 4: window F (chain 750, docs/reviews/browser-read-2026-11-26.md, L1) found that row 4 landed at its head 1d7b451a6, and that the two commits after it, 4f3247287 and 923d4cb4f, never reached main (checked here: 923d4cb4f is not an ancestor of origin/main). Their landing is a row of docs/state/landing_request_portable_w2.md; row 4 is left as written. -->
 
 <!-- A note of 26 November 2026, 16:40 UTC, from this window (chain 730, session 10601), on row 5: window A's gate 7 (wip/c701-tax) holds 739e54e70; the row's newest head ad838cc1c adds one fix on top (each place file's summary counts exactly the score file's hours: a price summary had counted hours before the regression's first fit) and the test that catches it (tests/test_predict.py, 17 pass). It changes warehouse/predict/predict_score.py, warehouse/predict/run.py, tests/test_predict.py and site/data/predict/ only, and merges onto 739e54e70 without conflict. If the gate is already running, land 739e54e70 and take ad838cc1c next. -->
+
+## Faults to mend from the hostile read
+
+Added by desktop window 3 on 4 December 2026 (Samuel's word of 12:00 PST): faults on window 2's pages (Thesis, Ask,
+About, Research) found reading as a hostile venture investor (`docs/reviews/scv-2026-12-04/hostile-read.md`), each
+confirmed by a second agent that tried to refute it. These are not landing rows: window 2 mends each on its own
+branch, requests that branch as a row above, and marks the fault here with the commit.
+
+| # | Page | The exact words | What is wrong | The fix | State |
+|---:|---|---|---|---|---|
+| A1 | `/ask`, starters 1 and 8 | "over the last 7 days" | Starter 1 answered on Central days (Houston 27.11), starter 8 on UTC days (26.83): two prices for one hub and week | A price's "last N days" means complete local operating days in the prompt; test 1 and 8 together | to mend |
+| A2 | `/data/methods/ask` (linked from `/ask`) | "the battery page `battery_stack_monthly`"; "the storage buildout" | Open to a reviewer under `/data/methods`; names the battery page; a 329-line session log | Reviewer's never list, or a short public note | to mend |
+| A3 | `/ask`, starter 6 | "at ERCOT's hub average last month" | Every grid's November is partial (691 of 721 h): demand extract ends 30 Nov; full-month mean 32.20 not 32.51 | Ask window 1 to fix `cost_of_power.py` (window 1 row D-A3), then re-ask; or pick a closed month that is whole | to mend |
+| A4 | `/ask`, starter 7 | "in the latest complete month" | SPP 1 and 2 Nov missing in `carbon_intensity_hourly`, so the answer falls back to October | Window 1 rebuilds the table (its row); until then use October's wording or another grid | to mend |
+| A5 | `/ask`, answer table | Source cell "caiso:PRC_INTVL_LMP;...;miso:rt_lmp_final;..." | Raw codes for the whole table, MISO named under an ERCOT answer | Show publisher names of the rows read | to mend |
+| A6 | `/ask`, intro and tip | "Every figure is shown beside the table it came from."; "a number that cannot be traced to one is not shown" | The check passes any number in the turn, even one the question supplied (`ask.md` line 9) | "Every figure is checked against the query results it came from" | to mend |
+| A7 | `/ask`, starters 1, 3, 8 | "over the last 7 days"; "last month" | Moving windows: Sunday's answers never checked | Fixed dates or a closed month, or re-ask all eight Sunday morning | to mend |
+| A8 | `/ask`, starter 6 answer | "last run on 29 November" | Table stamp given as the cause of a partial month | As A3; derive Read from the rows read | to mend |
+| A9 | `/ask`, intro | "A question about US power and gas" | Prices only for three grids; gas thin | "About ERCOT, CAISO and SPP prices, US demand and generation, and fuel spot prices" | to mend |
+| A10 | `/ask`, busy line | "this can take up to a minute" | 90.6 s seen; limit 120 | "up to two minutes" | to mend |
+| A11 | `/ask`, tip | "At most 10 questions an hour." | The 20-a-day cap per link is not said | Add "and 20 a day for this link" | to mend |
+| A12 | `/ask`, starter 6 | "What did power cost a datacenter" | A wholesale energy price, not what a datacenter pays | "What was the average real-time energy price at ERCOT's hub average last month?" | to mend |
+| A13 | `/ask`, model rules | `forms.ts` 133 to 136; spec rule 9 "the battery page" | Battery and storage tables answerable by a reviewer | Refuse them for a reviewer | to mend |
+| A14 | `/ask`, answer g1 | "see /board for those" | `/board` not open to a reviewer | Drop the pointer in `spec.json` | to mend |
+| A15 | `/ask`, tip | "35 days" | CAISO and PJM demand hold 31 | "about a month" | to mend |
+| S1 | `/about`, `/data` | "107" tables (`/about`) against "114" (`/start`, `/data`); rows and publishers differ too | Two sets of counts for one warehouse | One shared `counts()` with window 1's `/start` | to mend |
+| S2 | `/about` | "A table is public only when every one of its sources allows republication." | The 107 include 25 "license needed" tables, 8 wholly NYISO, ISO-NE or MISO | Drop tables whose every row is held; "tables with public rows" | to mend |
+| S4 | `/about` | "Publishers 207", "Source reports 586" | From the whole registry: 476 of 586 reports name no counted table; ERW and catch-alls counted; CAISO three spellings | Deduped outside publishers of the counted tables | to mend |
+| S6 | `/about`, the map | "the same tables for every tool" | Map shows only `/grid` and `/cost-of-power` | Table lists for Ask and Research in `pages.ts` | to mend |
+| S7 | `/about`, step 1 | "keeps it exactly as received" | 37 derived and 10 model-read tables of 107 | One line on derived and model-read tables | to mend |
+| S8 | `/about` | "one shape" against "one of three shapes" | Both visible | For Samuel: "one standard" | to mend |
+| S9 | `/about`, glossary | "most ERW tables come from it" | EIA 179 of 718 | "more than from any other publisher" | to mend |
+| S10 | `/about` | "built at Stanford's GSE, Doerr, and Engineering schools"; the team line | Nothing backs Doerr or Engineering; no roles | For Samuel: a program or advisor each, one role each | to mend |
+| S11 | `/research` | "each card downloads its data, its Stata do-file and its Python file" | 14 csv, 12 py, 11 do in `site/public/findings` | Say it of the cards that have them, or add the missing files | to mend |
+| S13 | `/about`, the map | "Cost of power" | Menu says "Datacenters" | Use the menu label | to mend |
+| S14 | `/about`, the map | `/grid`'s tables | Three tables `/grid` names are missing | Add them to `pages.ts` | to mend |
