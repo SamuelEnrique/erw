@@ -17,12 +17,13 @@
 // tab gives public SolarEdge a Series C from a report mill), and so is R2, interconnection software (it cites
 // PitchBook as a public page and takes its market size from a report mill). Each comes back only by a new run
 // read end to end once the builder refuses both (warehouse/thesis/build.py BLOCKED).
+// Session 12410, Samuel's word of 4 December 13:00 PST ("A report that cannot be made right in the hour leaves the
+// showcase"): R1, datacenter grid access (T2, T5, T9, T13, T15), R4, nuclear life extension (T5, T6, T7) and R5, gas
+// turbine supply (T5, T7, T9), are off as well; each needs a new run on a builder mended for its faults, read end to
+// end before it is listed again. With the list empty the page shows no cards (Cards returns nothing).
 export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number };
 
 export const SHOWCASE: Showcase[] = [
-  { run_id: "20261204T100301Z-02cf36", niche: "Datacenter grid access and time to power", minutes: 2.3, usd: 0.32, drawn: 3, sources: 34 },
-  { run_id: "20261204T122522Z-fdd20e", niche: "Life extension and uprate services for existing US nuclear plants", minutes: 2.0, usd: 0.31, drawn: 2, sources: 25 },
-  { run_id: "20261204T122831Z-9ff98f", niche: "Gas turbine supply and services for new US power plants", minutes: 1.9, usd: 0.31, drawn: 2, sources: 26 },
 ];
 
 export const isShowcase = (runId: string) => SHOWCASE.some((s) => s.run_id === runId);
