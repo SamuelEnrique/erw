@@ -4,7 +4,7 @@ Energy Research Warehouse (ERW), method note written in session 2138 (chain 090)
 
 Tables: `ercot_sced_esr_hourly`
 
-What the table is used for, and the monthly table and page built from it, are in `docs/methods/ercot_storage_realtime.md` (session 120 and later); this note describes the code and the rows as they stand.
+What the table is used for, and the monthly table built from it, are in `docs/methods/ercot_storage_realtime.md` (session 120 and later); this note describes the code and the rows as they stand.
 
 ## Publisher and address
 

@@ -140,9 +140,9 @@ A large load's delivered cost is therefore above the hub price. EIA's retail pri
 - Bilateral and hedged contract prices.
 - Any build cost (LCOE).
 
-## The seller's side
+## The other side of the market
 
-The method for what a generator earns is in its own note.
+Its method is a page in review's, and is kept in its own note (session 12213: the owner's ruling of 4 December 2026 names no such page to a reviewer).
 
 ## The figures of the AI gigawatts draft and their keys
 

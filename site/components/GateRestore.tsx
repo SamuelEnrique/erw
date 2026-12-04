@@ -26,6 +26,23 @@ export function GateRestore() {
   }, [reviewer]);
   useEffect(() => {
     if (!internal && !knownReviewer) return;
+    // session 12213 (chain 800): a link to a page NEVER shuts is drawn by the server without its address or its words
+    // (lib/markdown.ts, HELD_SPAN), the same for every reader. For a reviewer a list item that is only that span goes,
+    // and a list left empty with it; in a sentence the neutral words stay, as plain text. Nothing is restored: the
+    // address is not in the page
+    if (knownReviewer) {
+      document.querySelectorAll<HTMLElement>("span[data-gate-held]").forEach((s) => {
+        const li = s.closest("li");
+        if (li && li.textContent?.trim() === s.textContent?.trim()) {
+          const list = li.parentElement;
+          li.remove();
+          if (list && list.children.length === 0) list.remove();
+          return;
+        }
+        s.classList.remove("gate-review");
+        s.classList.add("gate-plain");
+      });
+    }
     document.querySelectorAll<HTMLElement>("span[data-gate-href]").forEach((s) => {
       s.querySelector(".gate-label")?.remove();
       if (knownReviewer && !reviewerMay(s.dataset.gateHref!)) {
