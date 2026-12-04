@@ -24,3 +24,8 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - For Samuel, each with its default taken: the items of `docs/state/note_2026-11-29_data_c790.md` and `docs/state/note_2026-11-28_data_c760.md`, "For Samuel".
 
 ## Part A: the desk
+- Desk, gate 1 (session 12200): `wip/c800-g1` = origin/main + `wip/c795-heldout2` (it holds `wip/c790-g8gen`: rows 203 to 208 and the generator build) + rows 211 to 217, 219, 220, 221 + `wip/c790-films2`; eleven merges, no conflict. Head `421246fdc`, in its gate (`runs/c800/gate.sh`, port 3801) since 09:23 UTC. Rows 209 and 210 landed on 30 November. No other landing request file holds a requested row.
+
+## Part B: the reviewer link
+
+- B 1 to 7 built (session 12201): `site/lib/reviewer.ts`, the door in `site/proxy.ts`, `/api/reviewer`, the reviewer's menu and links, visits by label on `/internal/usage`, `scripts/reviewer_token.py`; node tests 9 of 9, `tests/test_session12201_reviewer.py` 9 of 9, the menu's and curtain's tests pass. On `wip/c800-reviewer` (`c65cd029f`), stacked on gate 1. B 8 in the note. B 9 (the privacy line) next, with part E.
