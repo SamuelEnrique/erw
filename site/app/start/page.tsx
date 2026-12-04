@@ -32,7 +32,7 @@ export default async function Start() {
     <Brand>
       <div data-start="1">
         <h1 className="mb-2 font-serif text-3xl text-accent sm:text-4xl">Energy Research Warehouse</h1>
-        <p className="mb-5 max-w-[68ch] text-lg leading-snug" data-start-sentence="1">{ERW_SENTENCE}</p>
+        <p className="mb-5 max-w-[68ch] text-base leading-snug" data-start-sentence="1">{ERW_SENTENCE}</p>
         <dl className="mb-6 grid grid-cols-2 gap-px border border-rule bg-rule sm:grid-cols-4">
           {cells.map(([k, label, value, tip]) => (
             <div key={k} className="bg-panel px-3 py-2">

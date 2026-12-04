@@ -31,7 +31,7 @@ export function SettingsFold({ id, title, summary, open, children }: { id: strin
 export function Tip({ label, children, id }: { label: string; children: ReactNode; id: string }) {
   return (
     <span className="tip relative inline-block align-baseline" data-tip={id}>
-      <button type="button" className="relative ml-1 inline-flex h-4 w-4 items-center justify-center border border-muted text-[10px] leading-none text-muted before:absolute before:-inset-1 before:content-['']" aria-label={`About ${label}`} aria-describedby={`tip-${id}`}>i</button>
+      <button type="button" className="relative ml-1 inline-flex h-4 w-4 items-center justify-center border border-muted text-xs leading-none text-muted before:absolute before:-inset-1 before:content-['']" aria-label={`About ${label}`} aria-describedby={`tip-${id}`}>i</button>
       <span role="tooltip" id={`tip-${id}`} className="absolute left-0 top-5 z-10 hidden w-72 max-w-[80vw] border border-rule bg-paper px-2 py-1.5 text-left text-xs font-normal leading-snug text-ink">{children}</span>
     </span>
   );

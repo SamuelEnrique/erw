@@ -20,7 +20,7 @@ function Missing({ why, words = NOT_HELD }: { why: string; words?: string }) {
   return <span className="cursor-help border-b border-dotted border-muted italic text-muted" title={why} data-missing="1">{words}</span>;
 }
 const dotted = "cursor-help border-b border-dotted border-muted";
-const tag = "ml-1 inline-block cursor-help whitespace-nowrap border border-rule px-1 text-[10px] uppercase tracking-wide text-muted";
+const tag = "ml-1 inline-block cursor-help whitespace-nowrap border border-rule px-1 text-xs text-muted";
 const requests = (n: number) => `${num(n)} ${n === 1 ? "request" : "requests"}`;
 
 function StatedLink({ s, k }: { s: Stated; k: string }) {
