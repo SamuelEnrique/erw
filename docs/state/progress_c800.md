@@ -47,3 +47,16 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 ## Part F
 
 - The hourly network job's failures of 20 November to 4 December: `queue/summary/2026-12-04-hourly-network-failures.md` (`19cfdf70b`). 46 failed runs and 2 retries, every one api.eia.gov's (HTTP 503, 504, its edge's error page), in two outages of most of a day (26 to 27 November, 2 to 3 December). Default: left as it is.
+
+## Session 12206 (11:00 to 11:20 UTC)
+
+- Gate 1c passed every check (10:40 UTC; its cleanup failed on an unregistered worktree, removed by hand); landing 1 (`fa81334b6`) pushed to `task/c800-g1` at 10:50 UTC, before-snapshot `c800-L1-before`; GitHub's checks still running at 11:20 UTC.
+- The reviewer branch built locally (port 3861) and walked at 1280 and 390 px as a reviewer (`runs/c800/walk_1280.out`, `walk_390.out`): no sideways scroll; every shut address shut; `/data/methods` had no index (now: method notes open under it; window 2 redirects the index to the Data page).
+- From the walk: the held grids' choices hidden for a reviewer (Grid picker, Select grids chips, the hourly operator list, the Datacenters grid list), `050bf2542`, `316f700bc`, `b2338f5e4`. EIA's public figures for those grids stay.
+- The start page's six doors tried as a reviewer (`runs/c800/doors.out`): Grid, Datacenters, Ask, Research and About work as written; Thesis waits for window 2's branch; Research's newest finding is a battery one (the laptop's, on the review page).
+- The full suite with node on the reviewer branch: 12307 tests, 18 failures, 15 of them failing in main too (node tests the gate skips); the three of the branch mended (`ba2faa093`: the events pin rewritten for "license needed", the Ask questions' GPU at 1.275 kW).
+- Window 2 asked window 1 to apply migration 042 (Thesis day count); declined (a migration is Samuel's); on the review page.
+- Reviewer gate at `56a1ef571` (gate 1's three last commits merged in) since 11:15 UTC, port 3871.
+- Part F, the data machine's daily push: refused on 30 November and 2 December (`wip/red-dm-2026-11-30`, `-12-02`), not run on 3 December (the GitHub daily held the lock till 19:43 UTC); main's page files are those of 29 November. The failures: test 183 and the companies' count (mended by gate 1, rows 221 and the g8gen hub files) and `test_audit_problems_3`: a real fault, the trade matrix read 2026 as a whole year with one day of December. Mended on `wip/c800-dmtests` (`0b6aa2a99`): the newest month counts only when complete; the test reads its key from the day's file. To land before the data machine's run at 17:00 UTC. The refused commits are superseded by the next run's and are not replayed.
+- Chain 790's hub gaps: CAISO real time 16 November and ERCOT day-ahead 8 November still lacking (reasons as chain 790 wrote: a whole-window market; ERCOT no longer lists the days). Left. The card renderer's docstring is Research's (the laptop's).
+- Pre-existing, left: 15 node tests fail in main's checkout with node_modules present (Ask fixtures 137, 143, 148, 156, 161, 168_ask "a read that was not recorded"; 1137, 1880, 1898, 7203, 7534, 7601, 8430, 8901). They skip at the gate and on GitHub (no node_modules). Window 2 found the same five Ask ones independently.
