@@ -1,6 +1,6 @@
 # The look parts: seven shared components for the reviewer pages
 
-Chain 820 (sessions 12801 to 12813), the personal laptop, 4 December 2026, 12:10 to 13:50 PST. Samuel's word of 12:10:
+Chain 820 (sessions 12801 to 12821), the personal laptop, 4 December 2026, 12:10 to 13:50 PST. Samuel's word of 12:10:
 the site still reads machine-made in look; he is choosing between two mockups of the Datacenters page, and both share
 these parts. The desktop windows wire them into pages on Saturday.
 
@@ -10,10 +10,12 @@ these parts. The desktop windows wire them into pages on Saturday.
 - **Seen since, elsewhere:** window 3 (chain 830) built Samuel's look B, inputs left, on `wip/c830-lookb` with these
   parts and took pictures at 1280 and 390 px before and after (`lookb/README.md`, on main at 13:14 PST). Its wiring
   is its own; this folder's `datacenters-look-a-inputs-left.patch` is the same layout, not the same lines.
-- **Branch:** `wip/c820-look`, merged with origin/main at 12:33 and again at 12:44 PST. Nothing landed. This file is meant for main and
+- **Branch:** `wip/c820-look`, merged with origin/main at 12:33, 12:44, 12:57 and 13:19 PST. Nothing landed. This file is meant for main and
   reaches it when the branch lands.
 - **New files only:** `site/components/look/` (seven parts, `index.ts`, `testkit.mjs`, eight test files) and, in this
-  folder, this file, two patches and three static previews (`look-preview/`). No existing page or component was edited.
+  folder, this file, seven patches (two for Datacenters, five `wiring-*.patch` since Samuel's ruling of 13:00 PST) and
+  three static previews (`look-preview/`). No existing page or component was edited: every change to one is in a
+  patch, not applied.
 
 ## How to check them
 
