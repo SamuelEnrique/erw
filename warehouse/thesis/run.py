@@ -1120,6 +1120,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         for k, v in got.items():
             picks[rest[k - 1]] = v
     by_id = {e["id"]: e for e in cat}
+    # chain 805: a series is drawn beside a trend only when it names the trend's subject (series.shares_subject)
+    for n in list(picks):
+        e = by_id.get(picks[n]["id"])
+        if e is not None and not sr.shares_subject(m1["trends"][n - 1]["title"], e):
+            log(f"  trend {n}: {picks[n]['id']} does not name the trend's subject ({m1['trends'][n - 1]['title']!r}); the trend is not drawn")
+            del picks[n]
     count = series_count or sr.Count(None)
     series, pulls = {}, []
     for n, p in sorted(picks.items()):

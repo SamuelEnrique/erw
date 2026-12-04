@@ -15,11 +15,13 @@
 // answered in plain words instead of being queued without its flag.
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { runCap, viewerOf } from "@/lib/thesis/access";
+import { reviewerMayRead, runCap, viewerOf } from "@/lib/thesis/access";
 import { forcedOf, judge } from "@/lib/thesis/niche";
 import { gateModel } from "@/lib/thesis/nicheModel";
-import { NO_STORE, getRun, runBy, submitBy, submitForced, submitRun } from "@/lib/thesis/server";
+import { COOKIE } from "@/lib/release";
+import { NO_STORE, getRun, internalOk, runBy, submitBy, submitForced, submitRun } from "@/lib/thesis/server";
 import { isShowcase } from "@/lib/thesis/showcase";
+import { REFUSED, reviewerCap } from "@/lib/reviewercap";
 import { RUN_ID } from "@/lib/thesis/view";
 import { sameOrigin } from "@/lib/guard";
 
@@ -34,7 +36,9 @@ const field = (v: unknown) => (typeof v === "string" ? v.replace(/\s+/g, " ").tr
 export async function POST(req: NextRequest) {
   if (!sameOrigin(req)) return hidden();   // session 177: never from another site's page, whatever cookie comes with it
   // chain 805: the internal view, or a reviewer let in by the reviewer link (lib/thesis/access.ts); nobody else
-  const viewer = await viewerOf(req.cookies);
+  // the internal view first, as before chain 805; else a reviewer let in by chain 800's link (lib/thesis/access.ts)
+  const internal = await internalOk(req.cookies.get(COOKIE)?.value);
+  const viewer = await viewerOf(req.cookies, null, internal);
   if (!viewer) return hidden();
   let body: { niche?: unknown; stage?: unknown; geography?: unknown; run_anyway?: unknown };
   try {
@@ -58,16 +62,21 @@ export async function POST(req: NextRequest) {
   }
   if (viewer.kind === "reviewer") {
     if (viewer.preview) return json({ ok: false, reason: "This is the internal view's preview of a reviewer's page: it starts no run." }, 403);
+    // chain 800's cap by day (lib/reviewercap.ts, site_rate_admit, every browser of the label together), counted here
+    const rc = await reviewerCap(req, "thesis");
+    if (rc && !rc.ok) return NextResponse.json({ ok: false, reason: REFUSED.thesis }, { status: 429, headers: { ...NO_STORE, "Retry-After": String(rc.retryAfter) } });
     try {
+      // the cap over the whole review (migration 041): the database counts the label's runs and refuses at the cap
       const r = await submitBy(viewer.label, runCap(), niche, stage, geography);
       if (r && r.ok && typeof r.run_id === "string") return json({ ok: true, run_id: r.run_id });
       const why = r && !r.ok ? r.reason : "";
       return json({ ok: false, reason: REASON[why] ?? "The run could not be queued." }, why === "day" || why === "cap" ? 429 : 400);
     } catch (e) {
-      console.error(`[erw] thesis/run (reviewer): ${(e as Error).message}`);
-      // a database that does not hold migration 041 yet cannot count a reviewer's runs: no run is queued uncounted
-      if (/thesis_submit_by: HTTP 404/.test((e as Error).message)) return json({ ok: false, reason: "Starting a run is not open yet." }, 503);
-      return json({ ok: false, reason: "The run could not be queued." }, 502);
+      // a database that does not hold migration 041 yet: the cap by day above stands alone, and the run is queued plainly
+      if (!/thesis_submit_by: HTTP 404/.test((e as Error).message)) {
+        console.error(`[erw] thesis/run (reviewer): ${(e as Error).message}`);
+        return json({ ok: false, reason: "The run could not be queued." }, 502);
+      }
     }
   }
   try {
@@ -84,18 +93,20 @@ export async function POST(req: NextRequest) {
 }
 
 export async function GET(req: NextRequest) {
-  const viewer = await viewerOf(req.cookies);
+  // the internal view first, as before chain 805; else a reviewer let in by chain 800's link (lib/thesis/access.ts)
+  const internal = await internalOk(req.cookies.get(COOKIE)?.value);
+  const viewer = await viewerOf(req.cookies, null, internal);
   if (!viewer) return hidden();
   const id = req.nextUrl.searchParams.get("id") ?? "";
   if (!RUN_ID.test(id)) return json({ status: null, note: "" }, 404);
   try {
-    // chain 805: a reviewer reads the showcase's runs and the runs that reviewer started, and no other
-    if (viewer.kind === "reviewer" && !isShowcase(id)) {
-      const by = await runBy(id).catch(() => null);
-      if (viewer.preview || by !== viewer.label) return json({ status: null, note: "" }, 404);
-    }
     const run = await getRun(id);
     if (!run) return json({ status: null, note: "" }, 404);
+    // chain 805: a reviewer reads the showcase's runs and the runs that reviewer started, and no other (lib/thesis/access.ts)
+    if (viewer.kind === "reviewer" && !isShowcase(id)) {
+      const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
+      if (!reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);
+    }
     // chain 805: the run's two times as well, for the minutes since Run on the progress box (lib/thesis/progress.ts)
     return json({ status: run.status, note: typeof run.note === "string" ? run.note : "", requested_at: run.requested_at ?? null, started_at: run.started_at ?? null });
   } catch (e) {

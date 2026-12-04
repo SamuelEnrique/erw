@@ -456,13 +456,37 @@ def _words(text):
     return out
 
 
+# Words of a niche that no series' name holds, and the words of the series that measure its subject (chain 805: the
+# datacenter niche of 4 December 2026 was offered only capacity factors). Added after the stop words are taken out.
+SYN = {
+    "datacenter": {"peak", "load", "interconnection", "queue", "commercial", "retail"},
+    "interconnection": {"queue", "agreement", "durations"},
+    "access": {"interconnection", "queue"},
+    "geothermal": {"geothermal"},
+}
+
+
+PLACE_WORDS = {"us", "u", "s", "united", "state", "states", "america", "american", "national", "all", "nation", "country", "eia", "erw"}
+
+
+def shares_subject(title, entry):
+    """Does the series name the trend's subject? At least one word of the trend's title (less the stop and place words)
+    in the series' title, table, entity or variable. Chain 805: a trend "Projects and wells in development" was drawn
+    with geothermal capacity in operation (the second geothermal run of 4 December 2026); such a pair is not drawn."""
+    want = _words(title) - PLACE_WORDS
+    have = _words(f"{entry.get('title', '')} {entry.get('table', '')} {entry.get('entity', '')} {entry.get('variable', '')}") - PLACE_WORDS
+    return bool(want & have)
+
+
 def narrow(cat, text, n=NARROW_TO, us_first=True, primary=""):
     """The n entries of the catalog that share the most words with the primary text (the niche: each of its words counts
     ten) and with the text (the notes or the trends), the outside entries always kept. us_first: a US publisher's table,
     or a US-wide entity, ranks first. A long catalog cannot be read by one small call; nothing is picked here, only
     fewer lines are offered."""
     want, first = _words(text), _words(primary)
-    outside = [e for e in cat if e.get("source") != "ERW"]
+    for w in list(first):
+        first |= SYN.get(w, set())
+    outside =[e for e in cat if e.get("source") != "ERW"]
     scored = []
     for e in cat:
         if e.get("source") != "ERW":

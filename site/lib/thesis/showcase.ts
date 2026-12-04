@@ -1,10 +1,15 @@
 // Energy Research Warehouse (ERW) site, chain 805 (session 12404): Thesis Builder (/thesis), the finished reports a
 // reviewer is shown. Each was run on 4 December 2026 against the warehouse's tables and read end to end (every figure
 // beside its cited source, every chart a real series; docs/reviews/scv-2026-12-04/window2.md). No run that carries
-// PitchBook figures and no battery niche is listed. The minutes are from the press of Run to the finished report and the
-// dollars the run's model spend, as the run recorded them.
+// PitchBook figures and no battery niche is listed. The minutes are the run's own, on this machine (a run started from
+// the page waits about a minute and a half more for the GitHub job to start), and the dollars the run's model spend, as
+// the run recorded them in thesis_runs. Geothermal subsurface mapping, the third niche chain 805 named, is not listed:
+// both its runs set a neighbouring measure beside a trend, and a report that fails twice is not shown (chain 805, A3).
 export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number };
 
-export const SHOWCASE: Showcase[] = [];
+export const SHOWCASE: Showcase[] = [
+  { run_id: "20261204T100301Z-02cf36", niche: "Datacenter grid access and time to power", minutes: 2.3, usd: 0.32, drawn: 3, sources: 34 },
+  { run_id: "20261204T100520Z-0b17c1", niche: "Interconnection software", minutes: 1.6, usd: 0.28, drawn: 2, sources: 21 },
+];
 
 export const isShowcase = (runId: string) => SHOWCASE.some((s) => s.run_id === runId);

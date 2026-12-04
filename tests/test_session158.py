@@ -643,8 +643,9 @@ class Crunchbase(unittest.TestCase):
         for name in ("tie.py", "pages.py", "store.py", "providers.py"):
             self.assertNotIn("thesis_runs set", src("warehouse", "thesis", name), name)     # only run.py writes the runs table, and only the run it was given
         code = src("warehouse", "thesis", "run.py")
-        self.assertEqual(code.count("update public.thesis_runs set"), 3)                    # claim, finish, fail: each "where run_id = %s"
-        self.assertEqual(code.count("where run_id = %s"), 4)      # session 169: the fourth is gate_of's select, which writes nothing
+        # chain 805: the fourth update is the stage note of a running run (Careful.on_stage), "and status = 'running'"
+        self.assertEqual(code.count("update public.thesis_runs set"), 4)                    # claim, finish, fail, stage: each "where run_id = %s"
+        self.assertEqual(code.count("where run_id = %s"), 5)      # session 169: the fifth is gate_of's select, which writes nothing
 
     def test_no_connector_of_a_licensed_database_is_called_by_the_run(self):
         for name in ("run.py", "tie.py", "pages.py", "store.py", "providers.py"):
