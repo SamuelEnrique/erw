@@ -11,6 +11,7 @@ of `docs/state/landing_request_window2.md`). Every page below is still
 - 10:20 UTC: USD 3.04 (thesis runs 11, Ask 0).
 - 11:21 UTC: USD 13.87 (Thesis runs USD 4.56, 17 runs; Ask USD 9.31).
 - 12:38 UTC: USD 14.49 (Thesis runs USD 5.18, 19 runs, two for Part D; Ask USD 9.31).
+- 17:45 UTC: USD 15.35 (Thesis USD 5.18; Ask USD 10.17, the eight asked again on main).
 
 ## Thesis Builder (`/thesis`)
 
@@ -207,6 +208,26 @@ No page is wider than its screen at 390 px. Wide tables scroll inside their boxe
 Rows 15 to 17 landed at 16:44 UTC (`9e0b15a37`), 0 snapshot differences. A local build of main, read with a reviewer's
 link, gave the same pages as the branch: the words above, five Thesis cards, no battery, storage, game or seller name
 in a menu. A visitor without the link sees each page as in review.
+
+## The eight questions, asked again on main (17:35 to 17:45 UTC)
+
+Once each, on a local build of main after the landing:
+
+| Topic | The answer | Checked |
+|---|---|---|
+| Prices | Houston USD 27.11 per MWh, 27 November to 3 December | equal |
+| Demand | 32,785 MW, 1 pm Pacific, 19 November | equal |
+| Generation | ERCOT wind 2,955,880.56 MWh, 27 November to 3 December | equal |
+| Curtailment | 192,591.96 MWh solar, 108,660.24 MWh wind, November | equal |
+| Queues | 136,701.04 MW of solar in 545 positions | equal |
+| Datacenters | USD 32.51 per MWh, November | equal |
+| Emissions | 391.15 kg CO2 per MWh, October | equal |
+| Across grids | SP15 USD 41.98 against Houston USD 26.83 | equal |
+
+**One fault, found and not yet explained.** The first answer to the prices question read only 6 days (USD 25.17) and
+said 3 December was not held. Those rows had been loaded at 16:20 UTC. Asked again after the local server restarted,
+it read all 7 days and gave USD 27.11, the right figure. A cached read on the local server is the likeliest cause. I
+have not seen it on the live site, which I do not test.
 
 ## The brand read
 
