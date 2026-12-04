@@ -1,11 +1,11 @@
 # Research: seven more daily findings, 18 to 24 December, for your yes or no
 
-Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 3 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
+Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 December 2026, 12:00 PST). 4 of the seven written so far. **Default: no.** Nothing here is on the page: no file under `site/` was changed.
 
 **To say yes:** write `yes` beside a finding's number below.
 
 - **Read this first: there are now two sevens for the same days.** Desktop window 2 had already built seven findings for 18 to 24 December before the laptop was given them (`origin/wip/c810-research`, commits `40fa4305e` and `30a676bf6`: enrichment by origin, the EU's solar share by month, the gas fleet's fuel per MWh, Henry Hub's daily move, solar in Arizona and New Mexico, the uranium price, U.S. dry gas exports). The seven below repeat none of those. Your choice: one seven takes the days, or both run, 18 to 31 December.
-- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 86 of 86 figures agree.
+- Every figure is from a warehouse table read from Redivis's draft on 2026-12-04 and computed two ways: 130 of 130 figures agree.
 - None is about a battery or storage. No held grid's figure is read (NYISO, ISO-NE, PJM, MISO): the only grid figures are ERCOT's and EIA's Texas region.
 - **Each takes a chart form the first fourteen do not have** (and window 2's seven do not have). The cost: the page's motion frame has no part for these seven forms yet. A yes to any of them means a chart part must be built first, in files window 2 owns.
 - The pictures are each finding's last frame, drawn without a browser by `stills2.py` in this machine's fonts, to the first set's frame measures.
@@ -17,6 +17,7 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 | 15 | 2026-12-18 | Wind's share of power in EU countries, 2016 and 2025 | scatter | no (default) |
 | 16 | 2026-12-19 | Omaha Public Power District sales by class, 2017-2025 | waterfall | no (default) |
 | 17 | 2026-12-20 | World coal exports by country, 2024 | ring of shares | no (default) |
+| 18 | 2026-12-21 | ERCOT West daily low and high power price, 2015-2025 | range bars | no (default) |
 
 ## 15. 2026-12-18: Wind's share of power in EU countries, 2016 and 2025
 
@@ -51,4 +52,16 @@ Chain 810, part D, session 12610 (the portable laptop, on Samuel's word of 4 Dec
 - **Table:** `eia_world_coal_annual`. **Publisher:** U.S. Energy Information Administration (EIA). **Read:** 2026-12-04. **Shortlist draft:** `coal_uranium_metals/wc-exports-wc-idn`.
 - **Repeats:** Coal is also finding 14's subject (consumption by country); this one is trade.
 - On a phone: [the tall frame](research-queue-2-stills/world_coal_exports_by_country_tall.png).
+- **Yes or no:** no (default)
+
+## 18. 2026-12-21: ERCOT West daily low and high power price, 2015-2025
+
+![ERCOT West daily low and high power price, 2015-2025](research-queue-2-stills/ercot_west_daily_price_range_wide.png)
+
+- **The figure:** On 84 percent of the days of 2025 the highest hourly real-time price in ERCOT's West load zone was at least USD 50 per MWh above the day's lowest, against 29 percent of days in 2015.
+- **Its test, in plain words:** if each of the 10 yearly changes (6 were up) were as likely to be up as down, a total change as large as this one would come up in about 22.3 of 100 tries (sign-flip, exact): the change could be chance, and the sentence claims no trend. The words state the two figures only.
+- **Checked:** 44 of 44 figures agree two ways (the draft's reproduce script against this file; the draft's reproduce script against this file: each day's hours gathered one by one; this file: a grouped frame against this file: each day's hours gathered one by one).
+- **Table:** `ercot_zone_prices_history`. **Publisher:** Electric Reliability Council of Texas (ERCOT). **Read:** 2026-12-04. **Shortlist draft:** `prices/wide-spread-days-ercot-lz-west`.
+- **Repeats:** ERCOT's West load zone is also finding 4's subject (the midday price); this one is the day's low and high.
+- On a phone: [the tall frame](research-queue-2-stills/ercot_west_daily_price_range_tall.png).
 - **Yes or no:** no (default)
