@@ -139,6 +139,18 @@ def event_windows():
     return out
 
 
+def month_complete(mr, month):
+    """Session 12206: is an Eastern month (YYYY-MM) complete in the monthly rows? Its fullest pair must report every
+    hour of it but one (a month of the clock change is an hour short or long)."""
+    rows = mr[mr["ts_utc"].str.slice(0, 7) == month]
+    if rows.empty:
+        return False
+    y, m = int(month[:4]), int(month[5:7])
+    days = ((dt.date(y + (m == 12), m % 12 + 1, 1)) - dt.date(y, m, 1)).days
+    most = max(int(rows["x_hours_a"].max()), int(rows["x_hours_b"].max()))
+    return most >= days * 24 - 1
+
+
 def fmt_csv(df, path, header, log):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8", newline="") as f:
@@ -279,9 +291,17 @@ def main(argv=None):
 
     # session 8004 (data request 325 of the old laptop): how many Eastern months of the year hold a report from either side,
     # and how many months of that year the file holds (2018 begins in July; the running year ends at the newest month)
-    held_m = mr[(mr["x_hours_a"] + mr["x_hours_b"]) > 0].groupby(["x_level", "x_a", "x_b", "year"])["ts_utc"].nunique()
     all_months = sorted(mr["ts_utc"].str.slice(0, 7).unique())
-    in_year = pd.Series([m[:4] for m in all_months]).value_counts()
+    # session 12206 (chain 800): the newest month is counted, as held and in its year, only when it is complete. On
+    # 2 December 2026 the file held one day of December, so 2026 read 12 months of 12 and the problem set "Who trades
+    # with whom" took the running year for the latest whole one (test_audit_problems_3 refused the data machine's push
+    # of that day). The year's sums still hold every hour the file has.
+    counted = mr
+    if all_months and not month_complete(mr, all_months[-1]):
+        counted = mr[mr["ts_utc"].str.slice(0, 7) != all_months[-1]]
+        all_months = all_months[:-1]
+    held_m = counted[(counted["x_hours_a"] + counted["x_hours_b"]) > 0].groupby(["x_level", "x_a", "x_b", "year"])["ts_utc"].nunique()
+    in_year = pd.Series([m[:4] for m in all_months], dtype=object).value_counts()
 
     def pairs_of(level):
         z = yr[yr["x_level"] == level]

@@ -19,9 +19,12 @@ class TheTwoReadingsDiffer(unittest.TestCase):
         whole = sorted((p for p in mx["region_pairs"] if p["a"] == "MIDW" and p["b"] == "TEN" and p["months_held"] == 12 and p["months_in_year"] == 12
                         and None not in (p["a_report_mwh"], p["b_report_mwh"], p["gap_mwh"])), key=lambda p: p["year"])
         y0, y1 = whole[0], whole[-1]
-        later_over_earlier = y1["b_report_mwh"] / y0["b_report_mwh"]
-        self.assertEqual(round(later_over_earlier, 2), 1.66)            # the key
-        self.assertEqual(round(1 / later_over_earlier, 2), 0.60)       # the question read in order, until this session
+        # session 12206 (chain 800): the key is read from the day's file, not pinned (1.66 on the file of 29 November,
+        # 2019 to 2025); the data machine rebuilds it daily (session 199's ruling). What holds: the latest whole year is
+        # over when the file was built (on 2 December 2026 the running year read as whole), and the two readings differ.
+        self.assertLess(y1["year"], int(mx["built"][:4]))
+        later_over_earlier = y1["b_report_mwh"] / y0["b_report_mwh"]   # the key
+        self.assertNotEqual(round(later_over_earlier, 2), round(1 / later_over_earlier, 2))  # the question read in order, until session 10229
 
     def test_the_midwest_read_either_way(self):
         t = json.load(open(os.path.join(DATA, "trade", "ten.json"), encoding="utf-8"))

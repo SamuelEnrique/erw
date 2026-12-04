@@ -57,6 +57,24 @@ class PairRule(unittest.TestCase):
         self.assertEqual((r["x_hours_a"], r["x_hours_both"], r["value"], r["x_gap_mwh"]), (2, 2, 35.0, 10.0))
 
 
+class NewestMonth(unittest.TestCase):
+    """Session 12206 (chain 800): a month counts as held, and in its year, only when complete."""
+
+    def frame(self, month, ha, hb):
+        return pd.DataFrame({"ts_utc": [f"{month}-01T05:00:00Z"], "x_hours_a": [ha], "x_hours_b": [hb]})
+
+    def test_one_day_of_december_is_not_a_month(self):
+        self.assertFalse(ipairs.month_complete(self.frame("2026-12", 24, 20), "2026-12"))
+
+    def test_a_whole_month_is(self):
+        self.assertTrue(ipairs.month_complete(self.frame("2026-11", 721, 0), "2026-11"))   # November: the clock's extra hour
+        self.assertTrue(ipairs.month_complete(self.frame("2026-03", 0, 743), "2026-03"))   # March: an hour short
+        self.assertTrue(ipairs.month_complete(self.frame("2028-02", 696, 696), "2028-02"))  # a leap February
+
+    def test_a_month_not_in_the_rows_is_not(self):
+        self.assertFalse(ipairs.month_complete(self.frame("2026-11", 720, 720), "2026-12"))
+
+
 @unittest.skipUnless(os.path.exists(PAGE), "the page file is written on the data machine")
 class PageFile(unittest.TestCase):
     def test_contract_keys(self):
