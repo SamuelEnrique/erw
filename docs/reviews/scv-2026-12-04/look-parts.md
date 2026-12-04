@@ -160,7 +160,7 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
   44 px tall. The hours, percent and share a flexible load needs go in a "Flexibility" Fold. The price years and the
   four peaks are Folds inside the panel. One "Show" button; "Reset your load" stays as a link.
 - Look B: one column, no panel. The load is the sentence: "A [100] MW load, running [flat], at [LZ_NORTH] in [ERCOT],
-  buying at [real-time prices], paid USD 29.85 million over the last twelve months." Each bracket is a real control.
+  buying at [real-time prices], paid USD 29.85 million over the last twelve months, wholesale energy only, before delivery and fees." Each bracket is a real control.
   The Flexibility, price years and four peaks Folds sit under the sentence, inside the same form. HeadlineFigure
   follows, without a sentence of its own.
 - Checked, statically (the patch applied in a scratch worktree of `site/`, never in this folder):
