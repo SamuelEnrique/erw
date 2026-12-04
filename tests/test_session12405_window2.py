@@ -122,7 +122,7 @@ class ThesisPage(unittest.TestCase):
         node = shutil.which("node")
         if not node or not os.path.isdir(os.path.join(SITE, "node_modules")):
             self.skipTest("node or the site's node_modules is not here")
-        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs"):
+        for f in ("test-thesis-progress.mjs", "test-thesis-niche.mjs", "test-ask-closed.mjs", "test-ask-publishers.mjs"):
             r = subprocess.run([node, "--import", "./scripts/alias-register.mjs", f"scripts/{f}"], cwd=SITE, capture_output=True, text=True, timeout=180)
             self.assertEqual(r.returncode, 0, f + "\n" + r.stdout[-2000:] + r.stderr[-2000:])
 
@@ -147,7 +147,7 @@ class AskPage(unittest.TestCase):
 
     def test_every_answer_shows_its_tables_with_source_and_read_day(self):
         form = src("site", "app", "ask", "AskWarehouse.tsx")
-        for words in ("data-ask-sources={citations.length}", "data-ask-read-day=", "<td className=\"py-1.5 pr-3\">{c.source_report || \"Not stated\"}</td>"):
+        for words in ("data-ask-sources={citations.length}", "data-ask-read-day=", "data-ask-publishers=\"1\">{publishersRead(c.source_report"):
             self.assertIn(words, form)
 
     def test_window_twos_pages_keep_the_brand(self):
@@ -206,6 +206,9 @@ class AskPage(unittest.TestCase):
         self.assertIn("up to two minutes", w)
         self.assertNotIn("uppercase tracking-wide", w)
         self.assertNotIn("point to /board", src("site", "lib", "chat", "spec.json"))
+        # A5: the source cell names the publishers of the rows read, the codes in its title
+        self.assertIn("publishersRead(c.source_report, what.map((r) => r.entity))", w)
+        self.assertIn("title={c.source_report || undefined}", w)
 
     def test_a_span_of_days_is_read_on_local_days_and_a_month_is_named(self):
         """Session 12410, hostile read A1, A3, A4, A7, A12: rule 5 reads "the last N days" as complete local operating days,

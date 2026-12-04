@@ -11,6 +11,7 @@ import { SeriesBlock, type Series } from "@/components/ask/AskPanel";
 import { readWords, sourceHref } from "@/components/ask/AnswerSources";
 import { Tip } from "@/components/tool/ToolPage";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
+import { publishersRead } from "@/lib/chat/publishers";
 
 type Citation = { table: string; source_report: string; data_version: string; tier?: string };
 type Read = { table: string; entity?: string; variable?: string; start?: string; end?: string; aggregation?: string; group_by?: string; tz?: string };
@@ -64,7 +65,8 @@ function Sources({ citations, reads }: { citations: Citation[]; reads: Read[] })
                   </Tip>
                 ) : null}
               </td>
-              <td className="py-1.5 pr-3">{c.source_report || "Not stated"}</td>
+              {/* session 12410, hostile read A5: the publishers of the rows read, the codes in the title */}
+              <td className="py-1.5 pr-3" title={c.source_report || undefined} data-ask-publishers="1">{publishersRead(c.source_report, what.map((r) => r.entity)).join(", ") || "Not stated"}</td>
               <td className="whitespace-nowrap py-1.5" data-ask-read-day={day ?? ""}>{day ?? "Not stated"}</td>
             </tr>
           );
