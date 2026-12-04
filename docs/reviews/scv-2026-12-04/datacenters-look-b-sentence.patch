@@ -1,0 +1,310 @@
+diff --git a/site/app/cost-of-power/LoadSentence.tsx b/site/app/cost-of-power/LoadSentence.tsx
+new file mode 100644
+index 0000000..731a1d9
+--- /dev/null
++++ b/site/app/cost-of-power/LoadSentence.tsx
+@@ -0,0 +1,62 @@
++"use client";
++// Chain 820 (session 12804, the personal laptop): the look B of /cost-of-power, inputs in the sentence
++// (docs/reviews/scv-2026-12-04/look-parts.md). The load is described in the headline sentence itself, its underlined
++// words real controls (components/look/SentenceInputs.tsx): size, how it runs, the region, the grid and how it buys.
++// A chosen word opens its address at once; a typed size goes with Enter or Show. The figures a flexible load needs
++// (hours, percent, share of a day), the price years and the four summer peaks are Folds under the sentence, in the same
++// form. The keys of the address and the submit are LoadForm.tsx's, unchanged; LoadForm.tsx stays on disk, undrawn.
++import type { ReactNode } from "react";
++import { useRouter } from "next/navigation";
++import { Field, Fold, NumberInput, SentenceInputs, type SentencePart } from "@/components/look";
++import { LIMITS, ORDER, hrefOf, type Inputs, type Run } from "@/lib/datacenter";
++import { carry } from "@/lib/datacenter/finance";
++
++const KEYS = ["grid", "region", "mw", "run", "n", "pct", "shift", "buy"] as const;
++type Grids = Record<string, { name: string; regions: { id: string; held: string; kind?: string | null; name?: string | null }[] }>;
++// the ways a load runs, as words a sentence can hold (lib/datacenter.ts RUNS says each in full)
++const RUN_WORDS: Record<Run, string> = { flat: "flat", hours: "off in its dearest hours", share: "off in a share of hours", shift: "shifting each day's energy" };
++
++function runValue(x: Inputs): string {
++  if (x.run === "hours") return `off in ${x.n.toLocaleString("en-US")} hours a year`;
++  if (x.run === "share") return `off in ${x.pct} percent of hours`;
++  if (x.run === "shift") return `${x.shift} percent of each day moved`;
++  return "none, a flat load";
++}
++
++export function LoadSentence({ x, grids, extra, after }: { x: Inputs; grids: Grids; extra?: ReactNode; after?: ReactNode }) {
++  const router = useRouter();
++  const g = grids[x.grid];
++  const go = (href: string) => router.push(`${href}${carry(window.location.search)}`, { scroll: false });
++  const parts: SentencePart[] = [
++    "A ",
++    { kind: "number", name: "mw", label: "Size, MW", value: x.mw, min: LIMITS.mw[0], max: LIMITS.mw[1], step: "any" },
++    " MW load, running ",
++    { kind: "select", name: "run", label: "How it runs", value: x.run, options: (Object.keys(RUN_WORDS) as Run[]).map((r) => ({ value: r, label: RUN_WORDS[r] })) },
++    ", at ",
++    { kind: "select", name: "region", label: "Region", value: x.region, options: (g?.regions ?? []).map((r) => ({ value: r.id, label: r.name ?? r.id })) },
++    " in ",
++    { kind: "select", name: "grid", label: "Grid", value: x.grid, options: ORDER.filter((id) => grids[id]).map((id) => ({ value: id, label: grids[id].name })) },
++    ", buying at ",
++    { kind: "select", name: "buy", label: "How it buys", value: x.buy, options: [{ value: "rt", label: "real-time prices" }, { value: "da", label: "day-ahead prices" }] },
++    ...(after ? [","] : []),
++  ];
++  return (
++    <SentenceInputs parts={parts} label="Your load" submit="Show" action="/cost-of-power" after={after}
++      onChange={(name, value) => go(name === "grid" ? hrefOf(x, { grid: value, region: "" }) : hrefOf(x, { [name]: value } as Partial<Inputs>))}
++      onSubmit={(v) => {
++        const q = new URLSearchParams();
++        for (const k of KEYS) if (v[k]) q.set(k, v[k]);
++        { const py = new URLSearchParams(window.location.search).get("py"); if (py) q.set("py", py); }
++        router.push(`/cost-of-power?${q.toString()}${carry(window.location.search)}`, { scroll: false });
++      }}>
++      <Fold label="Flexibility" value={runValue(x)} open={x.run !== "flat"}>
++        <div className="flex flex-col gap-3">
++          <Field id="dc-n" label="Hours a year off"><NumberInput id="dc-n" name="n" min={0} max={8784} step={1} autoComplete="off" defaultValue={x.n} /></Field>
++          <Field id="dc-pct" label="Percent of hours off"><NumberInput id="dc-pct" name="pct" min={0} max={100} step="any" autoComplete="off" defaultValue={x.pct} /></Field>
++          <Field id="dc-shift" label="Percent of a day's energy moved"><NumberInput id="dc-shift" name="shift" min={0} max={50} step="any" autoComplete="off" defaultValue={x.shift} /></Field>
++        </div>
++      </Fold>
++      {extra}
++    </SentenceInputs>
++  );
++}
+diff --git a/site/app/cost-of-power/page.tsx b/site/app/cost-of-power/page.tsx
+index e427f50..629f602 100644
+--- a/site/app/cost-of-power/page.tsx
++++ b/site/app/cost-of-power/page.tsx
+@@ -6,7 +6,8 @@ import { ParamChoice } from "@/components/tool/ParamChoice";
+ import { PriceYearsNav } from "@/components/tool/PriceYearsNav";
+ import { highLow, windowWords } from "@/lib/priceyears";
+ import { SiteLink as Link } from "@/components/SiteLink";
+-import { ChartFrame, InputPanel, SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
++import { SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
++import { CostTable, Fold, HeadlineFigure, ViewTabs, YearBars, type CostColumn, type CostRow } from "@/components/look";
+ import { ASSUMED, LIMITS, hrefOf, loadWords, monthName, two, usdShort, whole, type Inputs } from "@/lib/datacenter";
+ import { KINDS, KIND_LABELS, conditionOf, deliveryStat, kindOf, slugOf, type UtilityDelivery } from "@/lib/datacenter/delivery";
+ import { KEYS as SCENARIO_KEYS, SPECS, held as heldWays } from "@/lib/datacenter/finance";
+@@ -14,10 +15,9 @@ import { DELIVERY, INDEX, type MatrixRow } from "@/lib/datacenterdata";
+ import { shown } from "@/lib/format";
+ import { AllGridsView } from "./AllGridsView";
+ import { GridsView } from "./GridsView";
+-import { YearCost } from "./LoadCharts";
+-import { LoadForm } from "./LoadForm";
++import { LoadSentence } from "./LoadSentence";
+ import { HowClean, HowSoon, PowerThere, type ListsProp } from "./LoadAnswers";
+-import { GpuHourOfA, LoadHeadline } from "./LoadHeadline";
++import { GpuHourOfA } from "./LoadHeadline";
+ import { LoadDecisions, LoadScenarios, LoadSensitivity } from "./LoadScenarios";
+ import { LoadSiteB } from "./LoadSiteB";
+ import { FORESEEN, FORESEEN_WHY, NY_SHOWN, NYLOAD, day, inputsFrom, loadModel } from "./model";
+@@ -93,12 +93,26 @@ function Sub({ children }: { children: ReactNode }) {
+   return <h3 className="mb-3 mt-2 border-t border-rule pt-3 font-serif text-lg">{children}</h3>;
+ }
+ 
++// chain 820 (look parts): the views as plain text tabs, the current one in ink with a cardinal underline
+ function ViewNav({ x }: { x: Inputs }) {
+-  const item = (view: Inputs["view"], label: string) => (
+-    <Link href={hrefOf(x, { view })} scroll={false} aria-current={x.view === view ? "page" : undefined} data-view={view} style={{ color: x.view === view ? "var(--color-surface)" : "var(--color-ink)" }}
+-      className={`border px-2 py-1 no-underline ${x.view === view ? "border-accent bg-accent" : "border-rule bg-white hover:border-accent"}`}>{label}</Link>
++  return (
++    <div className="mb-6" data-views="1">
++      <ViewTabs label="Views" current={x.view} tabs={[
++        { key: "load", label: "Your load", href: hrefOf(x, { view: "load" }) },
++        { key: "allgrids", label: "All grids", href: hrefOf(x, { view: "allgrids" }) },
++        { key: "grids", label: "Grid by grid", href: hrefOf(x, { view: "grids" }) },
++      ]} />
++    </div>
+   );
+-  return <nav aria-label="Views" className="mb-6 flex flex-wrap gap-1 text-xs" data-views="1">{item("load", "Your load")}{item("allgrids", "All grids")}{item("grids", "Grid by grid")}</nav>;
++}
++
++/** Chain 820 (look parts): "What will it cost" as the brand's table; its rows are the ToolTable rows they were. */
++const lower = (t: string) => t.charAt(0).toLowerCase() + t.slice(1);
++function costColumns(size: string): CostColumn[] {
++  return [{ key: "item", label: "Cost" }, { key: "per", label: "USD per MWh", numeric: true }, { key: "usd", label: `USD, ${size}`, numeric: true }, { key: "note", label: "Note" }];
++}
++function costRows(rows: { key: string; cells: ReactNode[]; highlight?: boolean; wide?: ReactNode }[]): CostRow[] {
++  return rows.map((r) => ({ key: r.key, highlight: r.highlight, wide: r.wide, cells: { item: r.cells[0], per: r.cells[1] ?? "", usd: r.cells[2] ?? "", note: r.cells[3] ?? "" } }));
+ }
+ 
+ export default async function CostOfPower({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+@@ -187,7 +201,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+     lists = { ...listsOf(gridRows, allRows, M.x.grid), grid: M.x.grid };
+   }
+   catch (e) { stated = { failed: e instanceof Error ? e.message : String(e) }; }
+-  const { x, g, failed, side, flex, off, s12, sh12, ysH, rule, bad, badPer, ys, place, market, noYear, savedH, saved, ref12, l12Span, size, facts, scenarioParams, matrix, utilities, deliveryParts } = M;
++  const { x, g, failed, side, flex, s12, sh12, rule, bad, badPer, ys, place, market, noYear, savedH, saved, ref12, l12Span, size, facts, scenarioParams, matrix, utilities, deliveryParts } = M;
+   const region = M.region;
+   // session 236: the three answers at scenario B's own site, when it has one
+   const siteB = M.bSite && M.answerFactsB ? { a: M.answersB?.ok ? M.answersB.data : null, f: M.answerFactsB, reason: M.answersB && !M.answersB.ok ? M.answersB.reason : null } : null;
+@@ -201,24 +215,28 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+       {/* data-no-usage: no usage count on this tool page (the owner's ruling of 11 October 2026; components/Usage.tsx). Until
+           session 213 the contract panel's promise "sent or stored" silenced the counter; the mark says it outright, as the
+           battery page's does since session 208 */}
+-      <div className="grid gap-8 lg:grid-cols-[290px_minmax(0,1fr)]" data-no-usage="1">
+-        <aside>
+-          <InputPanel title="Your load">
+-            <LoadForm key={hrefOf(x)} x={x} grids={M.grids} blank={INDEX.blank} />
++      {/* chain 820 (look B, inputs in the sentence): one column; the load is the headline sentence (LoadSentence.tsx) */}
++      <div data-no-usage="1">
++        <div className="mb-8">
++          <LoadSentence key={hrefOf(x)} x={x} grids={M.grids}
++            after={s12 && s12.per !== null ? <>paid USD <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span> over the last twelve months, wholesale energy only, before delivery and fees.</> : null}
++            extra={<>
++              {/* session 352: the price years the scenarios are priced on (price_years_by_window, the page's own run at its defaults) */}
++              {M.pyOffered ? <Fold label="Price years" value={lower(M.win ? windowWords(M.win).label : "the last twelve months")}><PriceYearsNav ws={M.pyWs} read={M.pyRead} value={M.win?.id ?? "last_12"} unit="USD per MWh, a flat load" path="/cost-of-power" /></Fold> : null}
++              {/* session 354: ERCOT's four summer peaks, counted in the flexible way's cost or not (ercot_4cp_intervals) */}
++              {M.cp && M.cp.perMw !== null ? (
++                <Fold label="Four summer peaks" value={M.cp.on ? "counted" : "not counted"}>
++                  <ParamChoice name="cp" value={M.cp.on ? "1" : ""} dflt="" label="Four summer peaks" path="/cost-of-power"
++                    options={[["", "Not counted (default)"], ["1", "Counted: the newest summer held"]]}
++                    note={<>Default: not counted, the page&apos;s market energy alone. Counted, the flexible way&apos;s cost falls by the share of its four-peak demand it avoided in summer {M.cp.newest!.year} at the Commission&apos;s {M.cp.rate!.year} rate (ercot_4cp_intervals; the transmission matrix).</>} />
++                </Fold>
++              ) : null}
++            </>} />
+             {/* session 265: a typed value outside its bounds is brought inside them, and this line says so */}
+             {outsideOf(q, x, g?.name).length ? <p className="mt-3 text-xs leading-snug" role="status" data-clamped="1">{outsideOf(q, x, g?.name).join(" ")}</p> : null}
+             {/* session 7524 (the read of 16 November 2026, row 12): an address naming a grid the page prices nowhere */}
+             <BlankGrid asked={q.grid} shown={g?.name ?? x.grid.toUpperCase()} />
+-            {/* session 352: the price years the scenarios are priced on (price_years_by_window, the page's own run at its defaults) */}
+-            {M.pyOffered ? <PriceYearsNav ws={M.pyWs} read={M.pyRead} value={M.win?.id ?? "last_12"} unit="USD per MWh, a flat load" path="/cost-of-power" /> : null}
+-            {/* session 354: ERCOT's four summer peaks, counted in the flexible way's cost or not (ercot_4cp_intervals) */}
+-            {M.cp && M.cp.perMw !== null ? (
+-              <ParamChoice name="cp" value={M.cp.on ? "1" : ""} dflt="" label="Four summer peaks" path="/cost-of-power"
+-                options={[["", "Not counted (default)"], ["1", "Counted: the newest summer held"]]}
+-                note={<>Default: not counted, the page&apos;s market energy alone. Counted, the flexible way&apos;s cost falls by the share of its four-peak demand it avoided in summer {M.cp.newest!.year} at the Commission&apos;s {M.cp.rate!.year} rate (ercot_4cp_intervals; the transmission matrix).</>} />
+-            ) : null}
+-          </InputPanel>
+-        </aside>
++        </div>
+ 
+         <div className="min-w-0">
+           {failed ? (
+@@ -229,14 +247,21 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+             <>
+               <div data-question="1">
+               <ToolSection title="What will it pay?" id="pays">
+-                <p className="mb-6 max-w-3xl font-serif text-xl leading-snug" data-summary="1">
+-                  {s12 && s12.per !== null ? (
+-                    <>{loadWords(x)} at {place}, buying {market}, paid USD <span data-stat="l12_per">{two(s12.per)}</span> per MWh over the last twelve months,
+-                      USD <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span> in all{flex && saved !== null ? <>, USD <span data-stat="l12_saved">{two(saved)}</span> per MWh less than a flat load{savedH !== null ? <> (<Hover why={FORESEEN_WHY}>USD <span data-stat="l12_saved_foreseen">{two(savedH)}</span> {FORESEEN}</Hover>)</> : null}</> : null}: USD <span data-stat="gpu_hour"><GpuHourOfA per={s12.per} /></span> per GPU-hour for power alone.</>
+-                  ) : (
+-                    <>{loadWords(x)} at {place}, buying {market}: last twelve months <Missing why={noYear} />.</>
+-                  )}
+-                </p>
++                {/* chain 820 (look parts): one figure very large, two beside it, one sentence; the three boxed figures and the
++                    paragraphs under them are gone (LoadHeadline.tsx stays on disk, undrawn) */}
++                {s12 && s12.per !== null ? (
++                  <div className="mb-8">
++                    <HeadlineFigure value={two(s12.per)} stat="l12_per" unit="USD/MWh" label={`Wholesale energy only, last twelve months, ${place}`}
++                      secondary={[
++                        { value: badPer !== null ? two(badPer) : <Missing why={noYear} />, unit: "USD/MWh", label: bad ? `A bad month, ${monthName(bad.m)}` : "A bad month" },
++                        { value: <>USD <span data-stat="gpu_hour"><GpuHourOfA per={s12.per} /></span></>, label: "Power per GPU-hour" },
++                      ]}
++                      source={<>Hourly {market} prices at {place} ({(side?.tables ?? INDEX.tables).join(", ")}). <Link href={METHOD}>Method note</Link>.</>}
++                       />
++                  </div>
++                ) : (
++                  <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug" data-summary="1">{loadWords(x)} at {place}, buying {market}: last twelve months <Missing why={noYear} />.</p>
++                )}
+                 {/* session 298 (the owner's ruling 5c of 18 October 2026): a load that runs in under a tenth of the hours is said so under the headline */}
+                 {flex && s12 && s12.held > 0 && (s12.held - s12.down) / s12.held < 0.1 ? (
+                   <p className="-mt-4 mb-6 max-w-3xl text-sm" role="note" data-runs-little={String(Math.round(((s12.held - s12.down) / s12.held) * 1000) / 10)}>
+@@ -244,19 +269,17 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+                   </p>
+                 ) : null}
+ 
+-                {/* session 195: the three headline numbers are scenario A's rows (LoadScenarios.tsx) */}
+-                <LoadHeadline facts={facts} missing={<Missing why={noYear} />}
+-                  foreseen={flex && sh12?.per != null ? <> <Hover why={FORESEEN_WHY}><span data-stat="l12_per_foreseen">USD {two(sh12.per)}</span> {FORESEEN}</Hover>.</> : null} />
+-
+-                <ChartFrame title={`Cost by year, USD per MWh, ${x.region}, ${market}`}
+-                  legend={flex ? [{ label: "Flat load", color: "var(--color-muted)" }, { label: "This load", color: "var(--color-accent)" }, { label: "If perfectly foreseen", color: "var(--color-ink)" }, { label: "Incomplete year", color: "var(--color-accent)", hatch: true }] : [{ label: "Flat load", color: "var(--color-accent)" }, { label: "Incomplete year", color: "var(--color-accent)", hatch: true }]}>
+-                  <YearCost rows={ys.map((r) => ({ y: r.y, flat: r.flat, per: r.per, complete: r.complete, months: r.months, down: r.down, foreseen: flex ? ysH.find((h) => h.y === r.y)?.per ?? null : null }))} flex={flex} off={off}
+-                    label={`Cost of power by year at ${place}, ${market}, USD per MWh${flex ? ": a flat load and this load" : ""}`} />
+-                </ChartFrame>
++                {/* chain 820 (look parts): the year chart, every bar ink, the last full year cardinal, the year to date hatched and
++                    named on its bar, no key; a flexible load's bars are the load's own (the flat load's figures are in the table) */}
++                <YearBars id="year-cost" unit="USD/MWh"
++                  bars={ys.map((r) => ({ year: r.y, value: flex ? r.per : r.flat, months: r.months, partial: !r.complete }))}
++                  title={`Cost by year, USD per MWh, ${x.region}, ${market}${flex ? ", this load" : ""}`}
++                  label={`Cost of power by year at ${place}, ${market}, USD per MWh${flex ? ", this load" : ""}`}
++                  source={<>Hourly {market} prices at {place} ({(side?.tables ?? INDEX.tables).join(", ")}). <Link href={METHOD}>Method note</Link>.</>} />
+ 
+                 <Sub>What will it cost</Sub>
+-                <ToolTable caption="What will it cost" minWidth={620} head={["", "USD per MWh", `USD, ${size}`, ""]}
+-                  rows={[
++                <CostTable caption="What will it cost" columns={costColumns(size)}
++                  rows={costRows([
+                     { key: "flat", cells: ["Market energy, a flat load, last twelve months", perMwh(s12?.flat ?? null, noYear), usd(s12 ? s12.flatCost * x.mw : null, noYear), <div key="n" className="text-xs text-muted">{l12Span ?? ""}</div>] },
+                     ...(flex ? [
+                       { key: "load", highlight: true, cells: [<Hover key="h" why={rule}>Market energy, this load, last twelve months</Hover>, perMwh(s12?.per ?? null, noYear), usd(s12 ? s12.cost * x.mw : null, noYear), <div key="n" className="text-xs text-muted">{s12 ? `${whole(s12.energy * x.mw)} MWh` : ""}</div>] },
+@@ -284,7 +307,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+                     { key: "capacity", cells: ["Capacity charges"], wide: x.grid === "ercot"
+                       ? <span data-capacity="ercot">None: ERCOT is an energy-only market with no capacity charge. Its four summer peaks set the transmission charge (the row above, and the four peaks under the scenarios).</span>
+                       : <Missing words="no public figure" why={CAPACITY_WHY[x.grid] ?? `No public table of ${g.name}'s capacity prices is held.`} /> },
+-                  ]} />
++                  ])} />
+                 {/* session 236: Texas's delivery charges, one row a component in USD per MWh, and the total; the tariff's own
+                     lines (the schedule names, the rates as filed) are in the download */}
+                 {M.nodeBand ? (
+@@ -304,6 +327,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+                   </div>
+                 ) : x.grid === "ercot" && M.nodeBandWhy ? <p className="mt-2 max-w-3xl text-xs text-muted" data-node-band="0">At a node: {M.nodeBandWhy}</p> : null}
+                 {x.grid === "ercot" && deliveryParts.length ? <DeliveryTable parts={deliveryParts} mw={x.mw} size={size} href={`${TABLES_CSV}${suffix}`} /> : null}
++                {/* chain 820 (look parts): what the figure leaves out, the grid's own figures and the downloads, in one Fold */}
++                <div className="mt-6">
++                <Fold label="Notes and downloads" value="what the figure leaves out, the grid's own figures, two CSV files">
+                 {/* session 213: one sentence of what the model cannot see; the rest is in the methods note */}
+                 <p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">
+                   What the figure leaves out<Tip label="what the figure leaves out" id="dc-income">Market energy at {x.region}&apos;s {market} price, for {size}: no delivery, transmission, capacity or ancillary charge is added to it (Texas&apos;s delivery charges stand in their own table above, never added), the load buys every hour at the hour&apos;s price with no hedge, its own demand is taken not to move that price (at hundreds of megawatts and more it would: every dollar here is the figure for 1 MW times the size), and a flexible load follows a rule decided before each hour, not the year&apos;s prices.
+@@ -316,6 +342,8 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+                   <a href={`${MONTHS_CSV}${suffix}`} download>Every month, CSV</a><Tip label="every month, CSV" id="dc-months">A flat load&apos;s price, this load&apos;s, the foreseen price, the hours off and the cost for {size}, each month and each year held, and the hours at or above the scarcity level and the grid&apos;s carbon intensity in each.</Tip>
+                   {" "}<a href={`${TABLES_CSV}${suffix}`} download>The other tables, CSV</a><Tip label="the other tables, CSV" id="dc-tables">The three answers below (the scarce hours by month and clock hour, the carbon by way and by year, the large load reports), the grid&apos;s own figures as the page drew them until session 213 (the queue, the large load, how long a large load waits by stage, the rules in motion), every region of {g.name} over its own last twelve months, {x.grid === "ercot" ? "Texas's delivery tariffs line by line as filed, " : ""}the Commission&apos;s transmission charge matrix{x.grid === "nyiso" && NY_SHOWN ? `, and New York's load in line, request by request (${whole(NYLOAD.total.requests)})` : ""}.</Tip>
+                 </p>
++                </Fold>
++                </div>
+               </ToolSection>
+               </div>
+ 
+diff --git a/tests/test_session195.py b/tests/test_session195.py
+index 6089f9c01..258451c27 100644
+--- a/tests/test_session195.py
++++ b/tests/test_session195.py
+@@ -163,7 +163,9 @@ class ScenarioASetsTheHeadline(unittest.TestCase):
+             self.assertEqual(battery.count(words), 1, words)
+         for words in ("<SellerDecisions ", "<CoverHeadline ", "<SellerScenarios ", "<SellerSensitivity "):   # session 212: the months and "Debt coverage" are the CSV
+             self.assertEqual(seller.count(words), 1, words)
+-        for words in ("<LoadDecisions ", "<LoadHeadline "):
++        # chain 820 (the look parts): the headline is HeadlineFigure, the load as "Your load" describes it; scenario A's
++        # figures stay in its own section, and the power per GPU-hour still follows A's power per GPU (GpuHourOfA)
++        for words in ("<LoadDecisions ", "<HeadlineFigure "):
+             self.assertEqual(dc.count(words), 1, words)
+         self.assertEqual(dc.count("<GpuHourOfA "), 2)                                      # the summary sentence and "What will it cost"
+ 
+diff --git a/tests/test_session236.py b/tests/test_session236.py
+index 7dfc25d9e..72684d329 100644
+--- a/tests/test_session236.py
++++ b/tests/test_session236.py
+@@ -56,8 +56,10 @@ class TheBrand(unittest.TestCase):
+             self.assertNotRegex(text, r"rgba?\(|hsl\(", "/".join(name))
+             self.assertNotRegex(text, r"fontFamily|font-family", "/".join(name))
+         page = src(*PAGE)
+-        for token in ('color: "var(--color-muted)"', 'color: "var(--color-accent)"', 'color: "var(--color-ink)"', '"var(--color-surface)"'):
+-            self.assertIn(token, page)                                                         # the legend and the view switch name tokens
++        # chain 820: the legend is gone and the view switch is the look parts' ViewTabs, which name the tokens by class
++        # (text-ink, text-muted, border-accent); the page writes no color of its own
++        self.assertIn('from "@/components/look"', page)
++        self.assertNotRegex(page, r'color: "(?!var\(--color-)')
+ 
+     def test_the_chart_reads_the_tokens_at_its_own_box(self):
+         chart = src("site", "app", "cost-of-power", "LoadCharts.tsx")
+diff --git a/tests/test_session317.py b/tests/test_session317.py
+index 6f668fae9..ea58ac14a 100644
+--- a/tests/test_session317.py
++++ b/tests/test_session317.py
+@@ -88,7 +88,7 @@ class ThePagesDrawThroughIt(unittest.TestCase):
+         gv = src("site", "app", "cost-of-power", "GridsView.tsx")
+         for name in ("<RankBars", "<HeatGrid", "<CostCarbon"):
+             self.assertEqual(gv.count(name), 1, name)
+-        self.assertEqual(src("site", "app", "cost-of-power", "page.tsx").count("<YearCost"), 1)
++        self.assertEqual(src("site", "app", "cost-of-power", "page.tsx").count("<YearBars"), 1)   # chain 820: the year chart is the look parts' YearBars
+ 
+     def test_the_canvas_library_stays_for_what_is_not_moved_yet(self):
+         # the maps still draw on it; the finding cards moved in session 318; the library itself is untouched
