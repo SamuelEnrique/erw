@@ -78,13 +78,15 @@ file checks these as well as the part's own rules below.
    - `InputPanel` props: `title`, `showTitle?`, `submit` (the button's words), `action?`, `method?` (default get), `onSubmit?`, `children`. Also `Field` (`id`, `label`, `children`), `Select` (with `options`), `NumberInput`, `CONTROL` (a control's class), and `InputsAndResults` (`inputs`, `children`: 320 px at the left, the results at the right, one column on a phone).
    - The fog panel with a rule-colored edge. Every field has a visible label tied to it and is at least 44 px tall.
      Long lists go in Folds. One button, in cardinal, at the end. No visible grey paragraph.
-6. **SentenceInputs** (`SentenceInputs.tsx`, 7 tests)
+6. **SentenceInputs** (`SentenceInputs.tsx`, 7 tests; out of every wiring since Samuel's ruling of 13:00 PST)
    - Props: `parts: (string | { kind: "select"; name; label; value; options } | { kind: "number"; name; label; value; min?; max?; step?; width? })[]`, `label`, `submit?` (null for none), `action?`, `onChange?` (selects), `onSubmit?`, `after?`, `children?` (Folds inside the same form).
    - The headline sentence in the serif, `max-w-[68ch]`; each underlined word a real select or number input with a
      screen-reader label, underlined in cardinal, 44 px tall; a select is as wide as the word chosen where the
      browser sizes fields to their content (Chrome and Edge), elsewhere its native width. Never wider than the line: a long
      name ("Lower Colorado River Authority load zone") is cut short on a phone, not pushed past the screen's edge. A chosen word can redraw the page at once; a typed
      figure goes only with Enter or the button. A plain GET form, so it works without script.
+   - Found after the ruling, from window 3's pictures: its words would not be serif on the site. The brand's rule
+     above (fields in mono) outranks the part's `font-serif` class; a revival needs `font-serif!` on its controls.
 7. **ViewTabs** (`ViewTabs.tsx`, client, 6 tests)
    - Props: `tabs: { key; label; href? }[]`, `current`, `label` (the nav's name), `onSelect?`, `reviewerHides?` (keys
      not drawn for a reviewer: the held grids).
@@ -387,6 +389,11 @@ Each is one constant or one line to change.
    SentenceInputs stays as built, out of every wiring, and `datacenters-look-b-sentence.patch` is not to be applied.
 7. ERCOT's 2021 is drawn broken at USD 150.61 with no word of why. Write the chart's one note, "February 2021:
    Winter Storm Uri", on ERCOT's chart? It is a fact the warehouse does not hold as a row. Default: no.
-8. Look B names a region by its name where the page's index holds one ("North load zone"); CAISO's and SPP's hubs
+8. Every field and select is in mono, by the brand's own stylesheet (`app/tokens.css`, the rule
+   `.brand-a input, .brand-a select { font-family: var(--font-mono) }`, which outranks a part's class). In window 3's
+   pictures of look B the words of a select ("Flat: the same in every hour", "LZ_NORTH (from Jan 2015)") read in
+   mono beside sans labels. Keep mono for words in a select, or mono for typed figures only? Default: keep, the
+   brand's rule.
+9. (Moot since the ruling: the sentence layout is not applied.) This file's look B names a region by its name where the page's index holds one ("North load zone"); CAISO's and SPP's hubs
    have none there, so they read as codes ("TH_SP15_GEN-APND", "SPPNORTH_HUB"). Add names to the index? Default: no,
    the codes stay until the index has names from a source.
