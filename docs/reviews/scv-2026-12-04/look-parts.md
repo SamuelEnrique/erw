@@ -318,6 +318,12 @@ then checked here one at a time in the scratch worktree. Each applies alone to `
   - Breaks pins: `test_session502.py:134` (TableLicenses under the title), `test_session8602.py:155, 175`,
     `test_session237.py:170`, `test_session299.py:93` (ToolPicker, RegionPicker), `test_session1898.py:74`; and the
     browser scripts `check-ask-panel.mjs:38`, `check-grid-regions.mjs:54, 81, 209` read `nav[data-segments]`.
+  - **Against the first-visit read of the Ask panel** (`first-visit/grid-5.md`, on main since 13:20 PST, merged here at
+    13:28): its G5-1 (cut the licenses paragraph, `page.tsx:151-153`) and G5-2 ("About the Lower 48, the Mix tab.",
+    `:149`) fall in this patch's fourth hunk; applied first, they stop it applying (tried in the scratch tree). This
+    patch moves those same two lines under the box into a Fold, "About these answers". If Samuel rules for G5-1 and
+    G5-2, that Fold would hold one short line: drop the Fold and keep the line, grey, above the box. G5-13 (the
+    Decisions list, `:78-85`) and the cuts in `AskView.tsx`, `AskExamples.tsx` and `AskForm.tsx` do not touch it.
 - **Thesis Builder** (`wiring-thesis.patch`; `app/thesis/page.tsx`, `components/thesis/HowItWorks.tsx`,
   `RunForm.tsx`, +108 -54). Parts: InputsAndResults, Field, CONTROL, Fold, CostTable.
   1. How a run works: one line under the title from the stage names in `lib/thesis/progress.ts`, the seven in a Fold
