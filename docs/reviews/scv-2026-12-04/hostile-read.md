@@ -135,4 +135,33 @@
 
 ## 6. The Grid tool
 
-(in progress)
+- Read 20:00 to 20:25 UTC from the code (origin/main), the live set (read only), the warehouse CSVs and the
+  reviewer walk on main (`erw/runs/c800/walk_main_1280`).
+- Figures: about 40 checked; they match their tables. Examples: Lower 48 demand and every fuel share; SPP North
+  day-ahead 30.86, real-time 10.68, peak 35.28, off-peak 22.03, 30-day 28.58; CAISO net import 3,954 MW over 11
+  ties; ERCOT demand 50,556 and the 38-hour lag; SPP storage 1,609.5 MWh. CAISO's 192.01 kg recomputes (4,329.17 t
+  over CAISO's own supply), but its cite names a different denominator (G6).
+- Nothing on `/grid` asks whether the reader is a reviewer except the Network view's three switches. No open
+  `wip/c800-*` branch removes any of the battery content below.
+- Allowed, flagged only: battery and storage as fuels in every mix, capacity list and SPP's queue; "Play" and
+  "Play the year" are animation controls. PJM, MISO, NYISO and ISO-NE rows carry EIA-930 figures, which are
+  public (refuted as a fault). Whether to hide them for a reviewer, as the picker does, is for Samuel.
+- Refuter: 8 confirmed, 13 partly, 3 refuted. Owner of every row: window 1 (chain 800).
+
+| # | Page | The exact words | What is wrong | The fix |
+|---|---|---|---|---|
+| G1 | `/grid?grid=spp`, ERCOT and CAISO, Mix tab | section "Batteries": "Discharged 376 MWh / Charged 0 MWh"; "Battery units in SPP's footprint"; "MW is how fast a battery can deliver power"; CAISO "Batteries at the evening peak" | A whole battery section a reviewer sees (`YourGrid.tsx` 434, `Reliability.tsx` 41 and 122): Samuel's ruling, said twice. SPP's block also shows "Charged 0 MWh" every day and a stale 2026-11-30 | Hide the section and the column when `useReviewer` (as `Network.tsx` does) |
+| G2 | `/grid?grid=caiso` and `?grid=ercot`, About blocks | "This evening ramp is why California has built so many batteries ... you can see that daily cycle in the battery block on this page" (`docs/grids/caiso.md` 17); "adding large amounts of solar and batteries" (`ercot.md` 17) | Battery prose, pointing at G1's block | Cut the battery clauses from the reviewer's text |
+| G3 | `/grid?grid=caiso`, Ask examples | "What was a 4-hour battery's capture rate at CAISO's SP15 hub in March 2025?" (answer "216.5 pct") | A stored battery question and figure on every CAISO tab (`grid_ask_examples.json`, `caiso.examples[3]`) | Drop it, or replace it with a non-battery example |
+| G4 | `/grid`, every grid, license line under the title | "caiso_battery_storage public; ... storage_capacity public; storage_daily_cycle public" | Battery table names on every view, even the Lower 48 | Fold under "Tables and licenses" at the foot; drop tables not drawn for that grid |
+| G5 | `/grid?view=network`, story notes | "Batteries reported for this period"; "Demand and batteries are not held by day" | Not hidden for a reviewer (`Network.tsx` 407, 443) | Hide the battery clauses when `useReviewer` |
+| G6 | `/grid?grid=caiso&view=clean`, cite | "EIA's hourly CO2 estimates over EIA's net generation and demand" | That denominator gives 202.42 kg; the page shows 192.01, which is EIA's CO2 over CAISO's own supply | Cite "over CAISO's own supply, imports excluded" |
+| G7 | `/grid` (Lower 48), now | "In the hour starting 2026-12-03 23:00 UTC, the latest EIA has published" | About 20 hours old at the walk; the live set held a newer Lower 48 mix hour (03:00 UTC on 4 Dec) | "the newest hour the daily table holds", or read the newer hour |
+| G8 | `/grid?view=network` | "Watch: Live now"; "Showing: The live week." | The newest hour shown was 38 hours old (the age is stated below the chart) | "Latest week held (about 1.5 days behind)" |
+| G9 | `/grid` (Lower 48) | "more than the 458,650 MW of the same hour a week earlier" | The hour a week earlier is 6 pm ET on Thanksgiving Day (SPP's is Black Friday); nothing says so | Name the holiday, or compare with the same hour two weeks earlier |
+| G10 | `/grid?view=network` | "The 70 balancing authorities that report to EIA-930" | 8 of the 70 are Canadian or Mexican neighbours that file nothing; 62 report | "62 balancing authorities and 8 neighbours abroad" |
+| G11 | every grid | "Decisions on this page (the owner's rulings of 18 October 2026, session 299)"; "(ruling 4b)"; "check key" | Internal notes drawn for everyone | Hide the block for a reviewer |
+| G12 | `/grid?grid=spp`, Mix | "The mix in that hour" | The paragraph spans four hours, 65 apart; the mix is 17 hours older than the demand hour | "The mix in the hour starting <hour>"; read `eia930_generation_latest` |
+| G13 | every grid, links shown as plain text | "the curtailment tracker on this site shows it" (`docs/grids/spp.md` 17); "The Energy Digest"; "All datacenters" | For a reviewer, links to closed pages become text that points at nothing | Cut the sentences for a reviewer, or point to an open page |
+| G14 | `/grid` (Lower 48), mix table | fuel rows against "502,978 MW generated" | The rows add to 505,022 (SPP: 33,734 against 33,709) | Say the rows are by fuel and need not add, or reconcile |
+| G15 | `/grid?view=clean`, lead | "How much CO2 the power carries, now and since 2018" | "now" is an hour about 68 hours old | "in the latest hour EIA has estimated, and since 2018" |
