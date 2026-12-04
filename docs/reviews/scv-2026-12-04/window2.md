@@ -11,6 +11,7 @@ of `docs/state/landing_request_window2.md`). Every page below is still
 - 10:20 UTC: USD 3.04 (thesis runs 11, Ask 0).
 - 11:21 UTC: USD 13.87 (Thesis runs USD 4.56, 17 runs; Ask USD 9.31).
 - 12:38 UTC: USD 14.49 (Thesis runs USD 5.18, 19 runs, two for Part D; Ask USD 9.31).
+- 17:45 UTC: USD 15.35 (Thesis USD 5.18; Ask USD 10.17, the eight asked again on main).
 
 ## Thesis Builder (`/thesis`)
 
@@ -41,7 +42,7 @@ reviewer's page. Once window 1's reviewer link is on: a reviewer's link, then th
 - **Gas turbines.** 40 drawn values equal their tables. It names GE Vernova, Siemens Energy and Mitsubishi Power as
   the three that supply most turbines, as its sources say, and judges none of them.
 - **House style.** The reports' own sentences say "data center" and "$600/kW". The writer is now asked for
-  "datacenter" and "USD 600 per kW" (run.py `HOUSE`). The five above were written before that. See question 7.
+  "datacenter" and "USD 600 per kW" (run.py `HOUSE`). The five above were written before that. See question 4.
 
 - **Geothermal subsurface mapping is not shown.** Both runs set a neighbouring measure beside a trend. The first put
   US interconnection agreements beside geothermal contracts. The second put geothermal capacity in operation beside
@@ -176,7 +177,9 @@ The summary of five lines. Each restates a sentence the terms already hold; the 
 
 ## Before and after, on a local build
 
-Screenshots at 1280 and 390 px are in `runs/c805/shots/` (`*-before.png`, `*-after.png`). Visible words per page:
+Screenshots of main as a reviewer sees it, at 1280 and 390 px: [`window2-shots/`](window2-shots/) (About, Ask, Thesis,
+the start page, and the first 1,800 px of Data and Terms). The before shots stay on the desktop, in `runs/c805/shots/`.
+Visible words per page:
 
 | Page | Before | After |
 |---|---:|---:|
@@ -198,13 +201,34 @@ No page is wider than its screen at 390 px. Wide tables scroll inside their boxe
 - The site's menu, read after its script runs, names no battery or game page. The server's first draw is a visitor's
   menu, with those pages marked "in review", until the browser learns it is a reviewer's (window 1's design).
 - `/data` keeps its download links for the battery and storage tables. `/terms` keeps its method links for them. Both
-  list data, not tools. See question 6.
+  list data, not tools. See question 3.
 
 ## After the landing
 
 Rows 15 to 17 landed at 16:44 UTC (`9e0b15a37`), 0 snapshot differences. A local build of main, read with a reviewer's
 link, gave the same pages as the branch: the words above, five Thesis cards, no battery, storage, game or seller name
 in a menu. A visitor without the link sees each page as in review.
+
+## The eight questions, asked again on main (17:35 to 17:45 UTC)
+
+Once each, on a local build of main after the landing:
+
+| Topic | The answer | Checked |
+|---|---|---|
+| Prices | Houston USD 27.11 per MWh, 27 November to 3 December | equal |
+| Demand | 32,785 MW, 1 pm Pacific, 19 November | equal |
+| Generation | ERCOT wind 2,955,880.56 MWh, 27 November to 3 December | equal |
+| Curtailment | 192,591.96 MWh solar, 108,660.24 MWh wind, November | equal |
+| Queues | 136,701.04 MW of solar in 545 positions | equal |
+| Datacenters | USD 32.51 per MWh, November | equal |
+| Emissions | 391.15 kg CO2 per MWh, October | equal |
+| Across grids | SP15 USD 41.98 against Houston USD 26.83 | equal |
+
+**One fault, found and mended (row 18).** The first answer to the prices question read only 6 days (USD 25.17) and
+said 3 December was not held. Those rows had been loaded at 16:20 UTC. Asked again, it read all 7 days and gave USD
+27.11, the right figure. The cause: Ask read the tables through the site's data cache, which serves a stale copy first
+and refreshes it behind, for up to an hour. Ask now reads the rows it computes from live (`wip/c805-ask-fresh`,
+requested as row 18). This touches the live site's Ask too, once it lands.
 
 ## The brand read
 
@@ -215,15 +239,20 @@ The laptop's chain (810) has written no brand read since it began at 09:22 UTC, 
 - "Data center" appears only in publishers' own names, and in the source registry's report names for nine companies'
   site lists ("public list of data center sites and regions", in `warehouse/metadata/sources.csv`, window 1's).
 - Every paragraph is within `max-width: 68ch`, as the brand asks. In IBM Plex Sans that holds about 82 letters a line
-  (a `ch` is the width of a zero), so a paragraph of Terms or Data runs 75 to 89. See question 8.
+  (a `ch` is the width of a zero), so a paragraph of Terms or Data runs 75 to 89. See question 5.
 
 ## Questions (yes or no, each with a default)
 
-1. Show the second geothermal report anyway, its one mismatched chart included? Default: no.
-2. Apply migration 041, so that a reviewer's 2 runs count over the whole review, not per day? Default: yes.
-3. Apply migration 042, so that runs stored by hand stop using the page's 6 a day? Default: yes.
-4. Keep Ask reading the seller tab's table (`merchant_revenue_monthly`) for a reviewer, though the tab is closed? Default: yes (it is public).
-5. Let the Thesis page show a report with no chart (methane, line rating) among the finished ones? Default: no.
-6. Hide the battery and storage tables from `/data` and `/terms` for a reviewer? Default: no (they are data, and the catalogue should be whole).
-7. Run the five showcase niches again, now in house style, after 00:00 UTC (about USD 1.55)? Default: no (their figures are right).
-8. Should the measure count letters (about 68 a line, near `max-width: 56ch` in this face) rather than `68ch`? Default: no (the rule as written holds everywhere).
+1. Apply migrations 041 and 042? 041 counts a reviewer's 2 runs over the whole review, not per day; 042 stops runs
+   stored by hand from using the page's 6 a day. Default: yes.
+2. Keep Ask reading the seller tab's table (`merchant_revenue_monthly`) for a reviewer, though the tab is closed?
+   Default: yes (it is public).
+3. Hide the battery and storage tables from `/data` and `/terms` for a reviewer? Default: no (they are data, and the
+   catalogue should be whole).
+4. Run the five showcase niches again, now in house style, after 00:00 UTC (about USD 1.55)? Default: no (their
+   figures are right).
+5. Should the measure count letters (about 68 a line, near `max-width: 56ch` in this face) rather than `68ch`?
+   Default: no (the rule as written holds everywhere).
+
+Not asked, since nothing changes unless you say: the second geothermal report and the two reports without a chart
+(methane, line rating) stay off the page.
