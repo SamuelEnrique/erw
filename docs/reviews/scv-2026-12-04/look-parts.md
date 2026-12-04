@@ -175,6 +175,8 @@ The file and the element are named as they stand at origin/main of 12:33 PST.
 - Checked, statically (the patch applied in a scratch worktree of `site/`, never in this folder):
   - `git apply --check` passes for both, against the branch and against origin/main.
   - tsc on the patched page and its new file: exit 0 for A and for B.
+  - ESLint (the site's config) on the patched page and its new file: no error, no warning, for A and for B. The
+    two names only the old chart read (`off`, `ysH`) leave the page's destructuring. ESLint on `components/look`: clean.
   - The page drawn to HTML with the site's own no-build draw script (the one in `docs/reviews/ask-model-audit-2026-11-26/draw.mjs`;
     no database, so the large-load reads fail as they would with Supabase down): both draw with no error. One
     cardinal bar (2025), one hatched (2026, "2026, to date"), one broken (2021). The check keys `l12_per`, `l12_cost`

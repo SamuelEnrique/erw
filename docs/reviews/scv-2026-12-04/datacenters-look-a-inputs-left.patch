@@ -1,6 +1,6 @@
 diff --git a/site/app/cost-of-power/LoadPanel.tsx b/site/app/cost-of-power/LoadPanel.tsx
 new file mode 100644
-index 0000000..c248aed
+index 0000000..3bca1e9
 --- /dev/null
 +++ b/site/app/cost-of-power/LoadPanel.tsx
 @@ -0,0 +1,75 @@
@@ -80,7 +80,7 @@ index 0000000..c248aed
 +  );
 +}
 diff --git a/site/app/cost-of-power/page.tsx b/site/app/cost-of-power/page.tsx
-index e427f50..9ce8501 100644
+index e427f50..04aa783 100644
 --- a/site/app/cost-of-power/page.tsx
 +++ b/site/app/cost-of-power/page.tsx
 @@ -6,7 +6,8 @@ import { ParamChoice } from "@/components/tool/ParamChoice";
@@ -137,6 +137,15 @@ index e427f50..9ce8501 100644
  }
  
  export default async function CostOfPower({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+@@ -187,7 +201,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
+     lists = { ...listsOf(gridRows, allRows, M.x.grid), grid: M.x.grid };
+   }
+   catch (e) { stated = { failed: e instanceof Error ? e.message : String(e) }; }
+-  const { x, g, failed, side, flex, off, s12, sh12, ysH, rule, bad, badPer, ys, place, market, noYear, savedH, saved, ref12, l12Span, size, facts, scenarioParams, matrix, utilities, deliveryParts } = M;
++  const { x, g, failed, side, flex, s12, sh12, rule, bad, badPer, ys, place, market, noYear, savedH, saved, ref12, l12Span, size, facts, scenarioParams, matrix, utilities, deliveryParts } = M;
+   const region = M.region;
+   // session 236: the three answers at scenario B's own site, when it has one
+   const siteB = M.bSite && M.answerFactsB ? { a: M.answersB?.ok ? M.answersB.data : null, f: M.answerFactsB, reason: M.answersB && !M.answersB.ok ? M.answersB.reason : null } : null;
 @@ -201,23 +215,26 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
        {/* data-no-usage: no usage count on this tool page (the owner's ruling of 11 October 2026; components/Usage.tsx). Until
            session 213 the contract panel's promise "sent or stored" silenced the counter; the mark says it outright, as the
