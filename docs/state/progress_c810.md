@@ -2,6 +2,38 @@
 
 Energy Research Warehouse (ERW). The chain's file: `queue/done/810-night-4-december-portable-research-mark-brand.md`. Sessions 12600 to 12799. One line a step, its state and session. States: `done` with the commit, `waiting` with what for, `ruling` with the default taken, `not built` with the free memory read.
 
+## Stopped at about 18:30 UTC on 4 December 2026, on Samuel's word (he closed the laptop). Where it stands
+
+**Finished and pushed**
+
+- The start: this chain's file taken, chain 780 closed, the resume file `queue/next/811-resume-chain-810.md`, this file, the note.
+- **Part B, the mark:** built on `wip/c810-mark` (`369de173c`), its tests passing, **landing row 76 requested** (`docs/state/landing_request_portable.md`). Not built and not seen in a browser (memory). The sheet for Samuel: `docs/brand/mark-2026-12-04.md` on that branch.
+- **Part A, the queue's figures:** fourteen findings for 4 to 17 December, fourteen chart types, none about a battery, 734 figures agreeing two ways, each from a warehouse table read from Redivis's draft today. The builder and its checks: `docs/reviews/scv-2026-12-04/research-queue/build_queue.py` and `checks.json`; the findings: `site/data/findings/daily/findings.json` (every one `approved: false`). All on `wip/c810-research`.
+- **Part A, the frame and the page, as code:** the motion frame and its fourteen chart parts (`site/components/research/motion/`), the day's finding and the days before it (`site/components/research/Daily.tsx`), the route that serves the waiting findings to the internal view alone (`site/app/internal/research/queue/route.ts`), the page's new order with what it had kept for the internal view, the library's battery cards hidden from a reviewer. Type check clean; the Node render test passes (`site/scripts/test-research-daily-render.mjs`: 14 findings, each drawn at two sizes and three instants).
+- The last frames as pictures, drawn without a browser: `docs/reviews/scv-2026-12-04/research-queue-stills/` on main (28 PNG files, a wide and a tall one for each finding).
+
+**Half done**
+
+- **Research's tests, on `wip/c810-research` at `f4407c223`.** The run before the stop: 507 passed, 4 failed (the new test's two own slips, test 181's scanner heading, test 401's count of index links). All four are mended in that commit and **not run again**: the run was stopped half way.
+- **Research has never been built or opened in a browser** (1.4 to 1.9 GB of memory free all session, under the 2 GB a build needs). The hover card, the replay, reduced motion, 60 frames a second, the two-second opening and the back button are code and tests only.
+- **`docs/reviews/scv-2026-12-04/research-queue.md` is not written.** Its pictures and figures are ready (the stills folder, `checks.json`).
+- **No landing row for Research yet.**
+- The audit's faults: finding 1 (no word of a daily finding claims more than a figure; a sign-flip test of the yearly changes is in the builder, pinned on simulated walks), finding 7 (a floor of eight full years) and findings 3 and 4 (drafts 3 and 6 are not in the queue) are done for the daily findings. **Finding 8 (the chart of the week's caption) is not done**; that chart is now in the internal view only.
+
+**Not started**
+
+- The four posted findings (the queue, NVIDIA, Thanksgiving's peak hours, Black Friday's gasoline) with their films: their specs and films are on `origin/wip/linkedin-posts-2026-11-25`.
+- Part C, the brand read. Part D.
+
+**The exact next step**
+
+1. In the main folder (`C:\Users\lossa\Documents\erw`, on `wip/c810-research`): `powershell -NoProfile -ExecutionPolicy Bypass -File runs\c810\run_tests.ps1 runs\c810\tests2.out runs\c810\tests1.txt` and read its exit line; then `cd site; node node_modules\typescript\bin\tsc -p ..\runs\c810\tsconfig.research.json` (one error is expected and is not this work's: `content/docs.json`, a file the build writes).
+2. Write `docs/reviews/scv-2026-12-04/research-queue.md` on main: each finding's still, its sentence, its test (from `checks.json`: sign-flip p 0.25 for the ERCOT midday price, 0.30 for the queue wait, 0.57 for gasoline over crude, 0.057 for the US share of oil; the others under 0.01 or not a series over time), a default order, yes or no. Say that finding 13's table in the warehouse's draft is behind the data machine's (the US total 1,493 TWh here against 1,503 in the draft of 19 November), and that finding 9 names New York and New England as EIA's regions.
+3. With 2 GB free: merge `origin/main` into `wip/c810-research`, build through `scripts/buildlock.py`, open `/research` in the internal view at 1280 and 390 px, then write the landing row (port 3813 is free).
+4. The cache of tables (`runs/c810/cache/`, 2.3 GB, not in git) is on this laptop; `python runs/c810/wh.py <table>` pulls one again.
+
+**The keep-awake process is stopped** and no background task is left. The laptop was on battery all session (75 percent at 18:12 UTC).
+
 **The first commit: 09:22:41 UTC on 4 December 2026** (`c247cb885e`, this chain's file taken from the queue; 01:22 PST). The chain runs until Samuel stops the window or the model's limit stops it; every step is committed and pushed as it is finished.
 
 **The laptop is on battery, not on mains (read 09:20 UTC: 99 percent, discharging).** Its sleep setting on battery is 3 idle minutes; on mains it is never. The settings are left as they are (changing them needs Samuel's word). A notice was sent to him at 09:24 UTC. If the battery runs out or the laptop sleeps, the chain stops where its last push stands; chain 780 lost 6 hours 40 minutes to a sleep on 28 November.
