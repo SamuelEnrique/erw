@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T20:17:44Z",
+ "built": "2026-12-04T20:18:26Z",
  "tests": {
   "omaha_utility_sales_by_class": {
    "years": 9,
@@ -16,6 +16,14 @@
    "p": 0.22266,
    "how": "exact",
    "floor": 0.001953
+  },
+  "georgia_alabama_power_by_rank": {
+   "years": 25,
+   "changes": 24,
+   "up": 8,
+   "p": 0.01069,
+   "how": "200,000 draws",
+   "floor": null
   }
  },
  "drafts_then_and_today": [
@@ -74,6 +82,20 @@
    "draft_gave": 84.109589,
    "today": 84.109589,
    "moved": false
+  },
+  {
+   "draft": "coal-share-st-se-cow",
+   "year": 2001,
+   "draft_gave": 60.23071,
+   "today": 60.23071,
+   "moved": false
+  },
+  {
+   "draft": "coal-share-st-se-cow",
+   "year": 2025,
+   "draft_gave": 14.427176,
+   "today": 14.440479,
+   "moved": true
   }
  ],
  "checks": [
@@ -1116,6 +1138,1406 @@
    "b": 83.9375,
    "how_a": "this file: a grouped frame",
    "how_b": "this file: each day's hours gathered one by one"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2001, the draft",
+   "a": 60.23071,
+   "b": 60.23071,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2001",
+   "a": 60.23071,
+   "b": 60.23071,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2001",
+   "a": 5.531663,
+   "b": 5.531663,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2001",
+   "a": 26.28184,
+   "b": 26.28184,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2001",
+   "a": 4.495085,
+   "b": 4.495085,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2001",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2001",
+   "a": 2.951679,
+   "b": 2.951679,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2002, the draft",
+   "a": 58.153687,
+   "b": 58.153687,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2002",
+   "a": 58.153687,
+   "b": 58.153687,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2002",
+   "a": 8.785785,
+   "b": 8.785785,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2002",
+   "a": 24.270115,
+   "b": 24.270115,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2002",
+   "a": 4.44836,
+   "b": 4.44836,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2002",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2002",
+   "a": 3.903641,
+   "b": 3.903641,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2003, the draft",
+   "a": 59.386938,
+   "b": 59.386938,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2003",
+   "a": 59.386938,
+   "b": 59.386938,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2003",
+   "a": 6.316078,
+   "b": 6.316078,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2003",
+   "a": 24.825124,
+   "b": 24.825124,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2003",
+   "a": 6.424865,
+   "b": 6.424865,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2003",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2003",
+   "a": 2.617382,
+   "b": 2.617382,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2004, the draft",
+   "a": 58.589567,
+   "b": 58.589567,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2004",
+   "a": 58.589567,
+   "b": 58.589567,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2004",
+   "a": 8.36843,
+   "b": 8.36843,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2004",
+   "a": 24.750773,
+   "b": 24.750773,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2004",
+   "a": 5.42028,
+   "b": 5.42028,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2004",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2004",
+   "a": 2.638846,
+   "b": 2.638846,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2005, the draft",
+   "a": 60.196941,
+   "b": 60.196941,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2005",
+   "a": 60.196941,
+   "b": 60.196941,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2005",
+   "a": 8.608546,
+   "b": 8.608546,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2005",
+   "a": 23.024286,
+   "b": 23.024286,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2005",
+   "a": 5.162339,
+   "b": 5.162339,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2005",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2005",
+   "a": 2.519401,
+   "b": 2.519401,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2006, the draft",
+   "a": 59.020911,
+   "b": 59.020911,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2006",
+   "a": 59.020911,
+   "b": 59.020911,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2006",
+   "a": 11.605294,
+   "b": 11.605294,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2006",
+   "a": 22.917035,
+   "b": 22.917035,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2006",
+   "a": 3.521127,
+   "b": 3.521127,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2006",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2006",
+   "a": 2.618584,
+   "b": 2.618584,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2007, the draft",
+   "a": 58.236022,
+   "b": 58.236022,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2007",
+   "a": 58.236022,
+   "b": 58.236022,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2007",
+   "a": 13.6032,
+   "b": 13.6032,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2007",
+   "a": 23.139939,
+   "b": 23.139939,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2007",
+   "a": 2.20509,
+   "b": 2.20509,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2007",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2007",
+   "a": 2.497061,
+   "b": 2.497061,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2008, the draft",
+   "a": 56.762884,
+   "b": 56.762884,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2008",
+   "a": 56.762884,
+   "b": 56.762884,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2008",
+   "a": 12.690013,
+   "b": 12.690013,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2008",
+   "a": 25.061307,
+   "b": 25.061307,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2008",
+   "a": 2.935991,
+   "b": 2.935991,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2008",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2008",
+   "a": 2.176717,
+   "b": 2.176717,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2009, the draft",
+   "a": 45.995628,
+   "b": 45.995628,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2009",
+   "a": 45.995628,
+   "b": 45.995628,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2009",
+   "a": 19.166052,
+   "b": 19.166052,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2009",
+   "a": 26.253999,
+   "b": 26.253999,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2009",
+   "a": 5.80799,
+   "b": 5.80799,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2009",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2009",
+   "a": 2.160302,
+   "b": 2.160302,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2010, the draft",
+   "a": 47.060936,
+   "b": 47.060936,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2010",
+   "a": 47.060936,
+   "b": 47.060936,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2010",
+   "a": 21.785811,
+   "b": 21.785811,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2010",
+   "a": 24.662093,
+   "b": 24.662093,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2010",
+   "a": 4.150782,
+   "b": 4.150782,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2010",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2010",
+   "a": 1.918199,
+   "b": 1.918199,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2011, the draft",
+   "a": 41.612045,
+   "b": 41.612045,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2011",
+   "a": 41.612045,
+   "b": 41.612045,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2011",
+   "a": 26.406148,
+   "b": 26.406148,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2011",
+   "a": 25.494565,
+   "b": 25.494565,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2011",
+   "a": 4.122778,
+   "b": 4.122778,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2011",
+   "a": 0.0,
+   "b": 0.0,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2011",
+   "a": 2.136758,
+   "b": 2.136758,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2012, the draft",
+   "a": 31.368698,
+   "b": 31.368698,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2012",
+   "a": 31.368698,
+   "b": 31.368698,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2012",
+   "a": 35.700922,
+   "b": 35.700922,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2012",
+   "a": 27.175475,
+   "b": 27.175475,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2012",
+   "a": 3.514552,
+   "b": 3.514552,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2012",
+   "a": 0.000214,
+   "b": 0.000214,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2012",
+   "a": 2.199309,
+   "b": 2.199309,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2013, the draft",
+   "a": 32.145407,
+   "b": 32.145407,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2013",
+   "a": 32.145407,
+   "b": 32.145407,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2013",
+   "a": 32.010202,
+   "b": 32.010202,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2013",
+   "a": 27.149789,
+   "b": 27.149789,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2013",
+   "a": 6.118283,
+   "b": 6.118283,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2013",
+   "a": 0.005339,
+   "b": 0.005339,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2013",
+   "a": 2.467625,
+   "b": 2.467625,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2014, the draft",
+   "a": 33.649801,
+   "b": 33.649801,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2014",
+   "a": 33.649801,
+   "b": 33.649801,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2014",
+   "a": 32.42664,
+   "b": 32.42664,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2014",
+   "a": 26.824077,
+   "b": 26.824077,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2014",
+   "a": 4.553865,
+   "b": 4.553865,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2014",
+   "a": 0.043327,
+   "b": 0.043327,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2014",
+   "a": 2.52288,
+   "b": 2.52288,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2015, the draft",
+   "a": 27.92121,
+   "b": 27.92121,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2015",
+   "a": 27.92121,
+   "b": 27.92121,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2015",
+   "a": 37.794344,
+   "b": 37.794344,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2015",
+   "a": 26.943158,
+   "b": 26.943158,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2015",
+   "a": 4.566506,
+   "b": 4.566506,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2015",
+   "a": 0.04602,
+   "b": 0.04602,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2015",
+   "a": 2.85211,
+   "b": 2.85211,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2016, the draft",
+   "a": 26.163126,
+   "b": 26.163126,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2016",
+   "a": 26.163126,
+   "b": 26.163126,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2016",
+   "a": 40.130501,
+   "b": 40.130501,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2016",
+   "a": 26.973112,
+   "b": 26.973112,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2016",
+   "a": 3.755901,
+   "b": 3.755901,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2016",
+   "a": 0.330782,
+   "b": 0.330782,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2016",
+   "a": 2.867894,
+   "b": 2.867894,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2017, the draft",
+   "a": 23.905304,
+   "b": 23.905304,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2017",
+   "a": 23.905304,
+   "b": 23.905304,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2017",
+   "a": 39.528208,
+   "b": 39.528208,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2017",
+   "a": 28.554671,
+   "b": 28.554671,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2017",
+   "a": 4.355355,
+   "b": 4.355355,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2017",
+   "a": 0.810322,
+   "b": 0.810322,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2017",
+   "a": 3.157583,
+   "b": 3.157583,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2018, the draft",
+   "a": 23.317058,
+   "b": 23.317058,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2018",
+   "a": 23.317058,
+   "b": 23.317058,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2018",
+   "a": 40.384102,
+   "b": 40.384102,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2018",
+   "a": 26.914405,
+   "b": 26.914405,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2018",
+   "a": 5.410189,
+   "b": 5.410189,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2018",
+   "a": 0.85786,
+   "b": 0.85786,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2018",
+   "a": 3.078752,
+   "b": 3.078752,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2019, the draft",
+   "a": 19.125247,
+   "b": 19.125247,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2019",
+   "a": 19.125247,
+   "b": 19.125247,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2019",
+   "a": 42.678608,
+   "b": 42.678608,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2019",
+   "a": 28.465843,
+   "b": 28.465843,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2019",
+   "a": 5.660679,
+   "b": 5.660679,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2019",
+   "a": 0.938092,
+   "b": 0.938092,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2019",
+   "a": 3.218158,
+   "b": 3.218158,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2020, the draft",
+   "a": 13.832649,
+   "b": 13.832649,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2020",
+   "a": 13.832649,
+   "b": 13.832649,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2020",
+   "a": 44.399749,
+   "b": 44.399749,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2020",
+   "a": 29.640421,
+   "b": 29.640421,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2020",
+   "a": 6.990052,
+   "b": 6.990052,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2020",
+   "a": 1.610113,
+   "b": 1.610113,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2020",
+   "a": 3.555491,
+   "b": 3.555491,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2021, the draft",
+   "a": 17.224152,
+   "b": 17.224152,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2021",
+   "a": 17.224152,
+   "b": 17.224152,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2021",
+   "a": 41.628661,
+   "b": 41.628661,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2021",
+   "a": 29.96565,
+   "b": 29.96565,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2021",
+   "a": 5.687496,
+   "b": 5.687496,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2021",
+   "a": 2.008872,
+   "b": 2.008872,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2021",
+   "a": 3.430374,
+   "b": 3.430374,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2022, the draft",
+   "a": 15.748818,
+   "b": 15.748818,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2022",
+   "a": 15.748818,
+   "b": 15.748818,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2022",
+   "a": 44.997453,
+   "b": 44.997453,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2022",
+   "a": 28.158755,
+   "b": 28.158755,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2022",
+   "a": 4.926832,
+   "b": 4.926832,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2022",
+   "a": 2.890674,
+   "b": 2.890674,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2022",
+   "a": 3.287298,
+   "b": 3.287298,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2023, the draft",
+   "a": 13.381776,
+   "b": 13.381776,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2023",
+   "a": 13.381776,
+   "b": 13.381776,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2023",
+   "a": 45.371066,
+   "b": 45.371066,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2023",
+   "a": 30.878042,
+   "b": 30.878042,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2023",
+   "a": 4.206725,
+   "b": 4.206725,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2023",
+   "a": 3.257136,
+   "b": 3.257136,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2023",
+   "a": 3.02324,
+   "b": 3.02324,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2024, the draft",
+   "a": 13.71397,
+   "b": 13.71397,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2024",
+   "a": 13.71397,
+   "b": 13.71397,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2024",
+   "a": 42.986849,
+   "b": 42.986849,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2024",
+   "a": 32.704046,
+   "b": 32.704046,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2024",
+   "a": 3.996239,
+   "b": 3.996239,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2024",
+   "a": 3.692548,
+   "b": 3.692548,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2024",
+   "a": 3.053591,
+   "b": 3.053591,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2025, the draft",
+   "a": 14.440479,
+   "b": 14.440479,
+   "how_a": "the draft's reproduce script",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Coal 2025",
+   "a": 14.440479,
+   "b": 14.440479,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Natural gas 2025",
+   "a": 42.168016,
+   "b": 42.168016,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Nuclear 2025",
+   "a": 32.52678,
+   "b": 32.52678,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Hydro 2025",
+   "a": 3.902717,
+   "b": 3.902717,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Solar 2025",
+   "a": 4.364441,
+   "b": 4.364441,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
+  },
+  {
+   "finding": "georgia_alabama_power_by_rank",
+   "figure": "Biomass 2025",
+   "a": 2.759186,
+   "b": 2.759186,
+   "how_a": "this file: the year's rows summed",
+   "how_b": "this file: a pivot by source"
   }
  ]
 }
