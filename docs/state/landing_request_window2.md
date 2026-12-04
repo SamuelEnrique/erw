@@ -38,3 +38,18 @@ branch, requests that branch as a row above, and marks the fault here with the c
 
 | # | Page | The exact words | What is wrong | The fix | State |
 |---:|---|---|---|---|---|
+| A1 | `/ask`, starters 1 and 8 | "over the last 7 days" | Starter 1 answered on Central days (Houston 27.11), starter 8 on UTC days (26.83): two prices for one hub and week | A price's "last N days" means complete local operating days in the prompt; test 1 and 8 together | to mend |
+| A2 | `/data/methods/ask` (linked from `/ask`) | "the battery page `battery_stack_monthly`"; "the storage buildout" | Open to a reviewer under `/data/methods`; names the battery page; a 329-line session log | Reviewer's never list, or a short public note | to mend |
+| A3 | `/ask`, starter 6 | "at ERCOT's hub average last month" | Every grid's November is partial (691 of 721 h): demand extract ends 30 Nov; full-month mean 32.20 not 32.51 | Ask window 1 to fix `cost_of_power.py` (window 1 row D-A3), then re-ask; or pick a closed month that is whole | to mend |
+| A4 | `/ask`, starter 7 | "in the latest complete month" | SPP 1 and 2 Nov missing in `carbon_intensity_hourly`, so the answer falls back to October | Window 1 rebuilds the table (its row); until then use October's wording or another grid | to mend |
+| A5 | `/ask`, answer table | Source cell "caiso:PRC_INTVL_LMP;...;miso:rt_lmp_final;..." | Raw codes for the whole table, MISO named under an ERCOT answer | Show publisher names of the rows read | to mend |
+| A6 | `/ask`, intro and tip | "Every figure is shown beside the table it came from."; "a number that cannot be traced to one is not shown" | The check passes any number in the turn, even one the question supplied (`ask.md` line 9) | "Every figure is checked against the query results it came from" | to mend |
+| A7 | `/ask`, starters 1, 3, 8 | "over the last 7 days"; "last month" | Moving windows: Sunday's answers never checked | Fixed dates or a closed month, or re-ask all eight Sunday morning | to mend |
+| A8 | `/ask`, starter 6 answer | "last run on 29 November" | Table stamp given as the cause of a partial month | As A3; derive Read from the rows read | to mend |
+| A9 | `/ask`, intro | "A question about US power and gas" | Prices only for three grids; gas thin | "About ERCOT, CAISO and SPP prices, US demand and generation, and fuel spot prices" | to mend |
+| A10 | `/ask`, busy line | "this can take up to a minute" | 90.6 s seen; limit 120 | "up to two minutes" | to mend |
+| A11 | `/ask`, tip | "At most 10 questions an hour." | The 20-a-day cap per link is not said | Add "and 20 a day for this link" | to mend |
+| A12 | `/ask`, starter 6 | "What did power cost a datacenter" | A wholesale energy price, not what a datacenter pays | "What was the average real-time energy price at ERCOT's hub average last month?" | to mend |
+| A13 | `/ask`, model rules | `forms.ts` 133 to 136; spec rule 9 "the battery page" | Battery and storage tables answerable by a reviewer | Refuse them for a reviewer | to mend |
+| A14 | `/ask`, answer g1 | "see /board for those" | `/board` not open to a reviewer | Drop the pointer in `spec.json` | to mend |
+| A15 | `/ask`, tip | "35 days" | CAISO and PJM demand hold 31 | "about a month" | to mend |
