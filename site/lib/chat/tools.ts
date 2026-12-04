@@ -8,6 +8,10 @@
 // Differences from the Python tools are named where they occur.
 import "server-only";
 import { DataError, HOURLY, rest, restCount } from "@/lib/supabase";
+// chain 805 (session 12408): the rows a figure is computed from are read live, never from the data cache, which serves
+// a stale copy first and refreshes it behind: on 4 December an answer read 6 days of a table that held 7 (the rows of
+// the 7th loaded 75 minutes before). Source names and header lines keep HOURLY.
+const LIVE = 0;
 import { LICENSE_NEEDED, gridName, gridOfEntity, gridPrefix, licenseByGrid, licenseGridTitle, licenseHeldRow, licenseNeeded, licenseTitle } from "@/lib/license";  // session 215; 1112
 import spec from "./spec.json";
 import { DOCS, type GridConfig } from "@/lib/markdown";
@@ -290,9 +294,9 @@ async function describeTable(a: { table: string }, scope: Scope = null): Promise
   const base = { table_name: `eq.${a.table}`, ...scopeFilter(scope, a.table, shape, columns) };
   const tcol = TIME_COL[shape];
   const [n, firstRow, lastRow] = await Promise.all([
-    restCount(shape, base, HOURLY),
-    rest<Json>(shape, { ...base, select: tcol, order: `${tcol}.asc.nullslast` }, HOURLY, 1),
-    rest<Json>(shape, { ...base, select: tcol, order: `${tcol}.desc.nullslast` }, HOURLY, 1),
+    restCount(shape, base, LIVE),
+    rest<Json>(shape, { ...base, select: tcol, order: `${tcol}.asc.nullslast` }, LIVE, 1),
+    rest<Json>(shape, { ...base, select: tcol, order: `${tcol}.desc.nullslast` }, LIVE, 1),
   ]);
   const out: Json = {
     shape,
@@ -304,7 +308,7 @@ async function describeTable(a: { table: string }, scope: Scope = null): Promise
   };
   if (shape === "series") {
     const rows = await rest<{ entity: string; node: string | null; variable: string; unit: string; freq: string }>(
-      "series", { ...base, select: "entity,node,variable,unit,freq", order: "entity,variable,ts_utc" }, HOURLY, MAX_ROWS);
+      "series", { ...base, select: "entity,node,variable,unit,freq", order: "entity,variable,ts_utc" }, LIVE, MAX_ROWS);
     const uniq = (xs: (string | null)[]) => Array.from(new Set(xs.filter((x): x is string => !!x))).sort();
     const ents = uniq(rows.map((r) => r.entity));
     Object.assign(out, {
@@ -317,7 +321,7 @@ async function describeTable(a: { table: string }, scope: Scope = null): Promise
     // Unlike the Python tool, which counts every value, this lists the values seen in a
     // sample of rows (reading a whole generator table per question would be too slow here).
     // session 5260: without a held grid's rows and MISO's own (a shared table of things, energy_projects)
-    const sample = keepRows(a.table, shape, await rest<Json>(shape, { ...base, select: "*", order: shape === "entities" ? "entity_id" : "event_id" }, HOURLY, 2000)).kept;
+    const sample = keepRows(a.table, shape, await rest<Json>(shape, { ...base, select: "*", order: shape === "entities" ? "entity_id" : "event_id" }, LIVE, 2000)).kept;
     const vals: Record<string, Set<string>> = {};
     for (const r of sample) {
       const flat = { ...r, ...((r.extra as Json) ?? {}) };
@@ -609,7 +613,7 @@ async function query(a: QueryArgs, scope: Scope = null): Promise<Json> {
   const read = async (bounds: string[], more: Record<string, string> = {}, max = MAX_ROWS + 1): Promise<Json[]> => {
     const one = (col: "entity" | "node" | null) => {
       const terms = [...(col ? [`${col}.eq.${quote(a.entity!)}`] : []), ...bounds];
-      return rest<Json>(shape, { ...q, ...more, ...(terms.length ? { and: `(${terms.join(",")})` } : {}) }, HOURLY, max).then(thingsKept);
+      return rest<Json>(shape, { ...q, ...more, ...(terms.length ? { and: `(${terms.join(",")})` } : {}) }, LIVE, max).then(thingsKept);
     };
     // session 5260 (lib/chat/heldrows.ts): a row of a table of things is its grid's by its id, not by an entity. A held
     // grid's rows and MISO's own are left out, and a read that matched only such rows is refused in the hold's words
