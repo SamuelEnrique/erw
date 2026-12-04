@@ -1,0 +1,197 @@
+# The look parts: seven shared components for the reviewer pages
+
+Chain 820 (sessions 12801 to 12805), the personal laptop, 4 December 2026, 12:10 to 13:50 PST. Samuel's word of 12:10:
+the site still reads machine-made in look; he is choosing between two mockups of the Datacenters page, and both share
+these parts. The desktop windows wire them into pages on Saturday.
+
+- **Nothing here was built or seen in a browser.** No site build, no dev server, no browser ran on this laptop (under
+  2 GB of free memory). Every check below is static: the parts drawn to markup with react-dom/server, the node test
+  runner, tsc. How a part looks on a screen is not known until a desktop window draws it.
+- **Branch:** `wip/c820-look`, merged with origin/main at 12:33 PST. Nothing landed. This file is meant for main and
+  reaches it when the branch lands.
+- **New files only:** `site/components/look/` (seven parts, `index.ts`, `testkit.mjs`, seven test files) and, in this
+  folder, this file and two patches. No existing page or component was edited.
+
+## How to check them
+
+- Tests, from `site/`: `node --import ./scripts/tsx-register.mjs --test components/look/*.test.mjs` (51 tests, all
+  pass). They are not in `scripts/suite_batches.py`: a desktop window that lands the parts can add a Python wrapper, as
+  `tests/test_session10802_datacenter.py` does for its node tests.
+- Types: tsc on the new files alone, with the site's own `tsconfig.json` extended: exit 0. A planted type error was
+  caught (exit 2), so the check is real.
+- Imports: `import { YearBars, CostTable } from "@/components/look"`.
+- The repository's Python tests that walk `site/components` (37 modules, 505 tests) were run: 3 failures and 9 errors,
+  every one of them the same with `components/look` moved away (the `/supply` and `/ask` page tests, and modules that
+  need numpy or requests, which this laptop lacks). None comes from these files.
+
+## The parts
+
+Every color is a token class (`text-accent`, `text-ink`, `text-muted`, `border-rule`, `border-ink`, `bg-paper`,
+`bg-surface`); no hex value, no rounded corner, no shadow, no gradient, no capitals by style, no em dash. Each test
+file checks these as well as the part's own rules below.
+
+1. **HeadlineFigure** (`HeadlineFigure.tsx`, 7 tests)
+   - Props: `value: string`, `unit: string`, `label: string` (for a screen reader), `secondary?: { value: ReactNode; unit?: string; label: string }[]`, `sentence?: ReactNode`, `stat?: string` (the page's `data-stat` check key).
+   - The figure in the serif, cardinal, 64 px (44 on a phone); its unit beside it in ink. At most two secondary
+     figures in mono, each with a one-line label (a third is not drawn). One sentence under it, `max-w-[68ch]`. No
+     border, no fill.
+2. **YearBars** (`YearBars.tsx`, client, 10 tests)
+   - Props: `id`, `bars: { year: string; value: number | null; months?: number; partial?: boolean }[]`, `unit`, `label`, `title?`, `highlight?` (a year), `note?` (60 characters at most), `source?`, `fmt?`, `breaks?` (default true), `partialWords?` (default "2026, to date").
+   - Every bar ink; exactly one cardinal, the last full year with a figure unless `highlight` names another full one.
+     An incomplete year hatched, its words written on the bar (across it, up it, or above it when the bar is too
+     small). Each value above its bar in mono. No legend, no frame, no grid: the zero line in ink only.
+   - A year more than twice the next highest is broken: its bar stops at 1.25 times the next highest with a white
+     break across it, and its figure is written whole (ERCOT's 2021, USD 150.61, is broken on the Datacenters page).
+   - The note goes in the first span, from the left, where no bar or figure reaches; with none it goes under the chart.
+   - Hover and the arrow keys (Home, End, Escape) show a year's card (fog, a rule-colored edge: year, value, months
+     held), and a live region says it to a screen reader. A hidden table holds the same figures.
+3. **CostTable** (`CostTable.tsx`, 9 tests)
+   - Props: `columns: { key; label; numeric? }[]`, `rows: { key; cells: Record<string, ReactNode | number | null>; highlight?; wide? }[]`, `caption`, `total?`, `fmt?`, `source?`.
+   - Rows 34 px. One ink rule under the header, rule-colored lines between rows, none after the last, no outer border,
+     no header band (the header is 12 px grey). Numbers right-aligned in mono; text left in sans. The first column the
+     only bold one. A `null` cell says "not held" in grey. A `wide` row is one cell of words across the figure
+     columns. At phone width the table scrolls inside its own named box, the first column held in place.
+4. **Fold** (`Fold.tsx`, 5 tests)
+   - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
+   - A native `details`, closed by default. Its summary reads "Price years: the last twelve months", with a plus or
+     minus marker hidden from screen readers. Ruled above and below, opening in place, 44 px tall.
+5. **InputPanel** (`InputPanel.tsx`, 8 tests)
+   - `InputPanel` props: `title`, `showTitle?`, `submit` (the button's words), `action?`, `method?` (default get), `onSubmit?`, `children`. Also `Field` (`id`, `label`, `children`), `Select` (with `options`), `NumberInput`, `CONTROL` (a control's class), and `InputsAndResults` (`inputs`, `children`: 320 px at the left, the results at the right, one column on a phone).
+   - The fog panel with a rule-colored edge. Every field has a visible label tied to it and is at least 44 px tall.
+     Long lists go in Folds. One button, in cardinal, at the end. No visible grey paragraph.
+6. **SentenceInputs** (`SentenceInputs.tsx`, 7 tests)
+   - Props: `parts: (string | { kind: "select"; name; label; value; options } | { kind: "number"; name; label; value; min?; max?; step?; width? })[]`, `label`, `submit?` (null for none), `action?`, `onChange?` (selects), `onSubmit?`, `after?`, `children?` (Folds inside the same form).
+   - The headline sentence in the serif, `max-w-[68ch]`; each underlined word a real select or number input with a
+     screen-reader label, underlined in cardinal, 44 px tall. A chosen word can redraw the page at once; a typed
+     figure goes only with Enter or the button. A plain GET form, so it works without script.
+7. **ViewTabs** (`ViewTabs.tsx`, 5 tests)
+   - Props: `tabs: { key; label; href? }[]`, `current`, `label` (the nav's name), `onSelect?`.
+   - Plain text tabs: the current one in ink with a cardinal underline, the others grey. A tab with an address is a
+     link through the release gate (SiteLink) with `aria-current="page"`; a tab without one is a button with
+     `aria-pressed`. 44 px tall, no box.
+
+## Which parts replace what, page by page
+
+The file and the element are named as they stand at origin/main of 12:33 PST.
+
+- **/start** (`app/start/page.tsx`)
+  - The four boxed counts (`dl` with `data-start-count`): one sentence under the title (no part needed), or
+    HeadlineFigure with the tables count as the figure and rows and publishers as its two secondary figures.
+  - The six cards with "Try this" in capitals: no card part. The Grid and Datacenters doors wide, each with its own
+    YearBars or HeadlineFigure as the picture; the other four as a list ruled between rows. The "Try this" steps go
+    into a Fold each ("Try this: three steps").
+- **Grid** (`app/grid/page.tsx`, every view)
+  - `ToolPicker` (the four grids as boxed buttons): ViewTabs, label "Grid".
+  - `RegionPicker` (fourteen boxed EIA regions): one `Select` inside a Fold ("Region: none chosen").
+  - `ToolTabs` (the views): ViewTabs, label "Views".
+  - `TableLicenses` under the title (the grey list of tables and licenses): a Fold at the foot, its summary
+    "Tables and licenses" with the count the view reads (not typed here: read it from `GRID_VIEW_TABLES`).
+  - The three figures with a grey paragraph each: HeadlineFigure (one figure, two secondary), the paragraphs into the
+    hover card or cut.
+  - Any table of figures on a view: CostTable.
+- **Datacenters** (`app/cost-of-power/page.tsx`, the Your load view): the two patches below.
+- **All grids** (`app/cost-of-power/AllGridsView.tsx`, `AllGridsForm.tsx`)
+  - The main table (the one with `minWidth: 960`) and the two small ones: CostTable. Day-ahead and real time as two
+    numeric columns with their own headers, so no "da 34.11 rt 33.16" in a cell; rows at 34 px; the figures plain
+    (no `tipCls` dotted underline on every figure; one tip a column header if needed).
+  - "Sorted by ..." and "Choose A and B ..." lines: the sort into the column header, the A and B words into a Fold
+    in the form ("A and B: not chosen").
+  - The form: InputPanel, with the grid list, the filters and A and B in Folds.
+  - The view switch: ViewTabs (shared with the Your load view through the page's `ViewNav`, which patch A or B
+    already changes).
+- **Ask** (`app/ask/AskForm.tsx`)
+  - The three example buttons in boxes: one line of links ("Try: ..."); no part needed.
+  - The field and its button: `Field` and `CONTROL` for the field (44 px, a labelled field); the button stays the one
+    cardinal button.
+  - A table in an answer: CostTable.
+- **Research** (`app/research/page.tsx`, `components/research/`; main changed these today, read them first)
+  - The library cards' three callout boxes: the two figures written on the chart at their bars (YearBars `note`, or
+    the card's own chart labels), the third into the card's sentence.
+  - The legend row above a chart ("ERCOT CAISO SPP"): YearBars for a one-series card; for several series, each named
+    at its last bar (no part covers several series).
+  - The library's eight cards: a Fold each, one open.
+- **Thesis Builder** (`app/thesis/page.tsx`, `components/thesis/HowItWorks.tsx`)
+  - "How a run works", seven numbered boxes: one line under the title, the seven inside a Fold ("How a run works:
+    seven stages, each cited").
+  - The input box: InputPanel (the niche as a labelled field, the one button).
+  - The report cards in a grid of boxes: a list ruled between rows, or CostTable when the counts are columns.
+- **About** (`app/about/page.tsx`)
+  - The bordered `article` frame (`data-about`): removed; no part needed.
+  - The boxed counts (`data-about-counts`): one sentence, or HeadlineFigure as on /start.
+  - The tables edged in cardinal or in boxes: CostTable (its edge is ink rules only, so the cardinal edge goes).
+  - "How data gets in", five columns each with a cardinal top rule: a numbered list, or one line of five verbs.
+- **Data** (`app/data/page.tsx`)
+  - The publishers table (`data-sources-index`) and the tables table: CostTable, the publisher in the first (bold)
+    column, the license only where it is not public.
+  - The publishers with no public table: a Fold ("Other publishers" and their count), counted as `/about` counts;
+    the count is read from the source registry, not typed.
+  - The page index `nav` ("On this page"): ViewTabs if it stays, or plain links.
+
+## The Datacenters page, wired twice (not applied)
+
+- **Look A, inputs at the left:** `datacenters-look-a-inputs-left.patch`. **Look B, inputs in the sentence:**
+  `datacenters-look-b-sentence.patch`. Each applies alone to `wip/c820-look` and to origin/main of 12:33 PST.
+- To apply one: `git apply docs/reviews/scv-2026-12-04/datacenters-look-a-inputs-left.patch` (or `-b-sentence`)
+  on a branch that holds `site/components/look/`.
+- Both change `site/app/cost-of-power/page.tsx` and add one client file: `LoadPanel.tsx` (A) or `LoadSentence.tsx`
+  (B). `LoadForm.tsx`, `LoadHeadline.tsx` and `LoadCharts.tsx` stay on disk, undrawn, so one revert restores the page.
+- What both do:
+  - The views (`ViewNav`): ViewTabs, in place of three boxed links with a cardinal fill.
+  - The summary sentence and the three boxed headline numbers: HeadlineFigure. Market energy over the last twelve
+    months as the figure (`data-stat="l12_per"`), the bad month and the power per GPU-hour (`data-stat="gpu_hour"`)
+    beside it.
+  - The year chart and its key: YearBars (ink bars, 2025 in cardinal, "2026, to date" hatched, 2021 broken, no key).
+  - "What will it cost": CostTable, its rows exactly the ToolTable rows they were (headers "Cost", "USD per MWh",
+    "USD, <the load's size>", "Note").
+  - The three grey lines under it (what the figure leaves out, the grid's own figures, the CSV links): one Fold,
+    "Notes and downloads".
+  - The price years and the four summer peaks: Folds that say their value ("Price years: the last twelve months").
+  - The "Will the power be there?", "How clean?", "How soon?" sections and the scenarios are not touched.
+- Look A: the left fog panel (`LoadPanel.tsx`): grid, region, size, how it runs and how it buys as labelled fields
+  44 px tall. The hours, percent and share a flexible load needs go in a "Flexibility" Fold. The price years and the
+  four peaks are Folds inside the panel. One "Show" button; "Reset your load" stays as a link.
+- Look B: one column, no panel. The load is the sentence: "A [100] MW load, running [flat], at [LZ_NORTH] in [ERCOT],
+  buying at [real-time prices], paid USD 29.85 million over the last twelve months." Each bracket is a real control.
+  The Flexibility, price years and four peaks Folds sit under the sentence, inside the same form. HeadlineFigure
+  follows, without a sentence of its own.
+- Checked, statically (the patch applied in a scratch worktree of `site/`, never in this folder):
+  - `git apply --check` passes for both, against the branch and against origin/main.
+  - tsc on the patched page and its new file: exit 0 for A and for B.
+  - The page drawn to HTML with the site's own no-build draw script (the one in `docs/reviews/ask-model-audit-2026-11-26/draw.mjs`;
+    no database, so the large-load reads fail as they would with Supabase down): both draw with no error. One
+    cardinal bar (2025), one hatched (2026, "2026, to date"), one broken (2021). The check keys `l12_per`, `l12_cost`
+    and `gpu_hour` are present in both, as in the page today.
+  - Visible words in "What will it pay?" (closed Folds, tips and screen-reader text left out): **410 today, 340 in
+    look A, 320 in look B**. On the whole Your load view: 1,791, 1,583 and 1,560. Most of what remains is the cost
+    table.
+- Not checked: how either looks on a screen; `scripts/check-values.mjs` on a served build; the suite. A desktop window
+  runs those before a landing.
+
+## Changes a desktop window should know before it wires the page
+
+Each is undone by reverting the patch.
+
+- The headline no longer follows scenario A. Today `LoadHeadline` redraws its three figures as scenario A's
+  assumptions change (a contract share, a power per GPU). In both looks the big figure is the load as "Your load"
+  describes it, the same figure the summary sentence gives today; scenario A's figures stay in its own section. The
+  power per GPU-hour still follows scenario A's power per GPU (`GpuHourOfA`).
+- For a flexible load, the year chart draws the load's own bars only. The flat load and the foreseen cost, drawn
+  beside them today, are in the cost table's rows.
+- The foreseen saving in the summary sentence (`data-stat="l12_saved_foreseen"`) leaves the sentence. It stays in
+  the table's "This load, if perfectly foreseen" row (`data-foreseen="per"`).
+- The grid list shows only the grids the page prices. Today the others are drawn as disabled radios with their
+  reason. An address naming one still gets the `BlankGrid` line.
+
+## For Samuel's ruling (defaults hold if you say nothing)
+
+1. The headline figure is cardinal, as you asked. `docs/brand.md` gives cardinal three jobs (a link, an active
+   control, the highlighted series), so this is a fourth. Keep it? Default: yes.
+2. The figure is 64 px. The brand's scale stops at 36 px (the page title) and gives a headline number 24 px. Keep
+   64? Default: yes.
+3. The secondary figures and the chart's values are in mono. The brand keeps mono for table figures and hover cards.
+   Keep mono there? Default: yes.
+4. The brand asks for a fade at the edge a wide table scrolls past. CostTable draws none, because a fade is a
+   gradient and the brand forbids gradients. Leave it out? Default: yes.
+5. The cost table's fourth column ("Note") keeps its short grey notes. Cut them into hover tips? Default: no, until
+   you have seen the table.
+6. Look A or look B? Default: none is applied until you choose.
