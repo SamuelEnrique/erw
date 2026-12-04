@@ -51,19 +51,20 @@ export function CostTable({ columns, rows, caption, total, fmt = two, source }: 
       {(r.wide !== undefined ? columns.slice(0, 1) : columns).map((c, i) => {
         const first = i === 0;
         const pos = first ? `sticky left-0 z-[1] ${r.highlight ? "bg-paper" : "bg-surface"}` : "";
-        const type = c.numeric ? `text-right font-mono ${kind === "total" ? "font-medium" : "font-normal"}` : "text-left font-sans";
+        // figures on one line; words wrap, the first column at most 32 characters wide, so on a phone it never fills the box
+        const type = c.numeric ? `whitespace-nowrap text-right font-mono ${kind === "total" ? "font-medium" : "font-normal"}` : `text-left font-sans ${first ? "min-w-[12ch] max-w-[32ch]" : "min-w-[16ch]"}`;
         const weight = first ? "font-semibold" : "";
         return first
           ? <th key={c.key} scope="row" className={`py-0 pr-6 ${type} ${weight} ${pos}`}>{cell(r.cells[c.key], c, fmt)}</th>
           : <td key={c.key} className={`py-0 pl-6 ${type}`}>{cell(r.cells[c.key], c, fmt)}</td>;
       })}
-      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="py-0 pl-6 text-left font-sans">{r.wide}</td> : null}
+      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="min-w-[24ch] py-0 pl-6 text-left font-sans">{r.wide}</td> : null}
     </tr>
   );
   return (
     <div data-look="cost-table">
       <div role="region" aria-label={caption} tabIndex={0} data-scroll-focus="1" className="overflow-x-auto">
-        <table className="min-w-full border-collapse whitespace-nowrap text-sm leading-[1.5] text-ink">
+        <table className="min-w-full border-collapse text-sm leading-[1.5] text-ink">
           <caption className="sr-only">{caption}</caption>
           <thead>
             <tr className="h-[34px] border-b border-ink">

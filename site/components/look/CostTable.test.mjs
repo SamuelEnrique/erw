@@ -78,13 +78,15 @@ test("the first column the only bold one", () => {
 test("a scroll box at phone width, the first column held in place, a name for the box", () => {
   const html = draw();
   assert.match(html, /<div role="region" aria-label="Cost by grid" tabindex="0"[^>]*class="overflow-x-auto"/);
-  assert.match(html, /<table class="min-w-full[^"]*whitespace-nowrap/);
+  assert.ok(!/<table[^>]*whitespace-nowrap/.test(html), "words wrap");
+  for (const m of html.matchAll(/<td class="([^"]*)">\d/g)) assert.match(m[1], /whitespace-nowrap/, "a figure on one line");
+  for (const m of html.matchAll(/<th scope="row" class="([^"]*)"/g)) assert.match(m[1], /max-w-\[32ch\]/, "the first column capped");
   for (const m of html.matchAll(/<th scope="row" class="([^"]*)"/g)) assert.match(m[1], /sticky left-0/);
 });
 
 test("a row of words spans the figure columns, left in sans", () => {
   const html = draw({ rows: [...rows, { key: "cap", cells: { grid: "Capacity charges" }, wide: "no public figure" }] });
-  assert.match(html, /<th scope="row"[^>]*>Capacity charges<\/th><td colSpan="3" data-wide="1" class="py-0 pl-6 text-left font-sans">no public figure<\/td><\/tr>/);
+  assert.match(html, /<th scope="row"[^>]*>Capacity charges<\/th><td colSpan="3" data-wide="1" class="min-w-\[24ch\] py-0 pl-6 text-left font-sans">no public figure<\/td><\/tr>/);
 });
 
 test("a cell not held says so in grey, never a dash; the highlighted row on fog", () => {

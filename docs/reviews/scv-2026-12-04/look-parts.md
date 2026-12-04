@@ -54,8 +54,8 @@ file checks these as well as the part's own rules below.
 3. **CostTable** (`CostTable.tsx`, 9 tests)
    - Props: `columns: { key; label; numeric? }[]`, `rows: { key; cells: Record<string, ReactNode | number | null>; highlight?; wide? }[]`, `caption`, `total?`, `fmt?`, `source?`.
    - Rows 34 px. One ink rule under the header, rule-colored lines between rows, none after the last, no outer border,
-     no header band (the header is 12 px grey). Numbers right-aligned in mono; text left in sans. The first column the
-     only bold one. A `null` cell says "not held" in grey. A `wide` row is one cell of words across the figure
+     no header band (the header is 12 px grey). Numbers right-aligned in mono, each on one line; text left in sans, and it wraps (the first column at
+     most 32 characters wide, so on a phone it never fills the box). The first column the only bold one. A `null` cell says "not held" in grey. A `wide` row is one cell of words across the figure
      columns. At phone width the table scrolls inside its own named box, the first column held in place.
 4. **Fold** (`Fold.tsx`, 5 tests)
    - Props: `label`, `value?` (the current value, in words), `open?`, `id?`, `name?`, `children`.
