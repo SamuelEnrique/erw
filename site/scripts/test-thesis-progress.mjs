@@ -1,0 +1,91 @@
+// Energy Research Warehouse (ERW) site, chain 805 (session 12405): Thesis Builder's progress box and its reviewer's
+// page, the parts that are pure functions (lib/thesis/progress.ts, lib/thesis/showcase.ts, lib/thesis/niche.ts).
+//
+//   node --import ./scripts/alias-register.mjs scripts/test-thesis-progress.mjs
+//
+// Exit 1 on a failure. Nothing is requested and no model is called. The cases are chain 805's part A2, broken on purpose:
+// a run reloaded halfway (its state read again from its row), a run whose job was stopped (still "running" past the
+// job's limit), a run never picked up, a failed run, and the battery niches no reviewer is shown.
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import * as p from "../lib/thesis/progress.ts";
+import * as sc from "../lib/thesis/showcase.ts";
+import * as n from "../lib/thesis/niche.ts";
+
+const site = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (...f) => fs.readFileSync(path.join(site, ...f), "utf-8");
+let count = 0;
+const test = async (name, fn) => { await fn(); count += 1; console.log(`ok   ${name}`); };
+const at = Date.parse("2026-12-04T10:00:00Z");
+const ago = (min) => new Date(at - min * 60000).toISOString();
+
+await test("the strip names the seven stages in the report's order", () => {
+  assert.deepEqual(p.STAGES.map((s) => s.id), ["scope", "trends", "capital", "policy", "risks", "incumbents", "timing"]);
+});
+
+await test("a run reloaded halfway is told from its row: its stage and its minutes since Run", () => {
+  const t = p.tell({ status: "running", note: "stage: market structure", requested_at: ago(3), started_at: ago(2) }, at);
+  assert.equal(t.kind, "running");
+  assert.equal(t.stage, 1);
+  assert.equal(Math.round(t.minutes), 2);
+  const q = p.tell({ status: "queued", note: "", requested_at: ago(1) }, at);
+  assert.deepEqual([q.kind, Math.round(q.minutes)], ["queued", 1]);
+});
+
+await test("a stage the runner names that the strip does not know is told as running, never as a stage it is not", () => {
+  const t = p.tell({ status: "running", note: "stage: something new", started_at: ago(1) }, at);
+  assert.deepEqual([t.kind, t.stage, t.words], ["running", null, "Running"]);
+});
+
+await test("a run whose job was stopped is told as stopped past the job's limit, with what to do", () => {
+  const t = p.tell({ status: "running", note: "stage: market research", started_at: ago(p.STALE_MIN + 1) }, at);
+  assert.deepEqual(t, { kind: "stopped", note: p.STOPPED_WORDS });
+  assert.ok(p.STALE_MIN > 40, "longer than the job's 40 minutes");
+  assert.match(read("..", ".github", "workflows", "thesis.yml"), /timeout-minutes:\s*40\b/);
+});
+
+await test("a run never picked up is told so, and that nothing was spent", () => {
+  const t = p.tell({ status: "queued", requested_at: ago(p.QUEUE_MIN + 1) }, at);
+  assert.deepEqual(t, { kind: "stopped", note: p.NOT_STARTED_WORDS });
+  assert.match(p.NOT_STARTED_WORDS, /Nothing was spent/);
+});
+
+await test("a failed run shows its own note, or plain words; nothing partial", () => {
+  assert.deepEqual(p.tell({ status: "failed", note: "The model call failed." }, at), { kind: "failed", note: "The model call failed." });
+  assert.deepEqual(p.tell({ status: "failed", note: "" }, at), { kind: "failed", note: p.FAILED_WORDS });
+  assert.deepEqual(p.tell({ status: "weird" }, at), { kind: "failed", note: p.FAILED_WORDS });
+});
+
+await test("minutes are said in words, never zero", () => {
+  assert.equal(p.minutesWords(0), "1 minute");
+  assert.equal(p.minutesWords(2.6), "3 minutes");
+});
+
+await test("no battery niche among the examples, the suggestions or the showcase (Samuel's ruling of 4 December 2026)", () => {
+  const all = [...n.NICHE_EXAMPLES, ...n.DEFAULT_SUGGESTIONS, ...n.TABLE.flatMap((t) => t.suggestions), ...sc.SHOWCASE.map((s) => s.niche)];
+  for (const x of all) assert.doesNotMatch(x, /batter|long-duration storage/i, x);
+});
+
+await test("the showcase's runs are named once each, with their minutes, dollars and charts", () => {
+  const ids = sc.SHOWCASE.map((s) => s.run_id);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const s of sc.SHOWCASE) {
+    assert.match(s.run_id, /^\d{8}T\d{6}Z-[0-9a-f]{6}$/);
+    assert.ok(s.minutes > 0 && s.usd > 0 && s.usd < 1 && s.drawn >= 1 && s.drawn <= 5 && s.sources > 0, s.run_id);
+    assert.ok(sc.isShowcase(s.run_id));
+  }
+  assert.equal(sc.isShowcase("20261204T000000Z-000000"), false);
+});
+
+await test("a reviewer's page starts no forced run and reads only the showcase and the reviewer's own runs", () => {
+  const route = read("app", "api", "thesis", "run", "route.ts");
+  assert.match(route, /if \(viewer\.preview\) return json\(/);
+  assert.match(route, /const rc = await reviewerCap\(req, "thesis"\);/);
+  assert.match(route, /reviewerMayRead\(viewer, run, false, by\)/);
+  const form = read("components", "thesis", "RunForm.tsx");
+  assert.match(form, /anyway && !reviewer \? \{ run_anyway: true \}/);
+});
+
+console.log(`${count} tests pass`);

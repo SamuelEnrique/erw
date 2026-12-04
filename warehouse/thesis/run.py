@@ -52,6 +52,7 @@ import json
 import os
 import re
 import secrets
+import signal
 import sys
 import time
 import traceback
@@ -1482,7 +1483,9 @@ def one(conn, run_id, niche, stage, geography, args, log):
         if conn is not None:
             fail(conn, run_id, "The run reached its spending limit before it finished. Nothing partial is shown.", usd)
         print(f"thesis run {run_id} STOPPED at its spending limit", file=sys.stderr)
-    except (Exception, SystemExit):      # SystemExit: a guard that refuses to start (the data lock) exits; the row must not stay "running"
+    # SystemExit: a guard that refuses to start (the data lock) exits; KeyboardInterrupt and SystemExit from stopped(): a run
+    # interrupted halfway (chain 805: a cancelled GitHub job sends SIGINT, then SIGTERM). The row must not stay "running".
+    except (Exception, SystemExit, KeyboardInterrupt):
         usd = r.cost if r is not None else 0.0
         trace = ip.redact(traceback.format_exc())
         log(f"run {run_id} FAILED after USD {usd:.4f}:\n{trace}")
@@ -1502,7 +1505,14 @@ def one(conn, run_id, niche, stage, geography, args, log):
     return usd
 
 
+def stopped(signum, frame):
+    """Chain 805: a run stopped from outside (the job cancelled, its time up) ends as a failure the page can show, not a
+    row left "running": SIGTERM is turned into SystemExit, which one() catches and records."""
+    raise SystemExit(f"stopped by signal {signum}")
+
+
 def main(argv=None):
+    signal.signal(signal.SIGTERM, stopped)
     ap = argparse.ArgumentParser(description="ERW Thesis Builder: one run for the page /thesis")
     ap.add_argument("--run-id")
     ap.add_argument("--queue", action="store_true")
