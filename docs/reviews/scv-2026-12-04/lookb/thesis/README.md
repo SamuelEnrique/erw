@@ -26,6 +26,39 @@ word window 2 wrote was changed; the one new word is "Try:", the label a line of
 - The line on where the reports were written (hostile read T8's mend): the same words, moved under the list, where a
   table's source line stands.
 
+- After the second build (the last of the two this window was allowed tonight), two fixes from its pictures, not
+  built: the example words stand one under another after "Try:" with no commas (in the 320 px box a long one wrapped
+  and left ", Interconnection ..." alone at a line's start), their underline in the captions grey rather than the
+  rule color (too faint to say "button"), each at least 24 px tall; and the Fold sits on the header's rule (the first
+  picture shows a second rule 20 px under it). Seen only in `*_fix_preview_not_built.png`, drawn by changing the
+  served page's DOM with the same values as inline styles (`runs/c800/thesis_fixpreview.mjs`, not committed). The
+  next build of this branch is the first to draw them: look at it before a landing.
+
+## Pictures and words
+
+Taken as a reviewer (the reviewer link on, port 3896) with `runs/c800/shots_lookb.mjs`, at 1280 and 390 px, first
+screen and whole page (`_full`), for `/thesis` and for one finished showcase report,
+`/thesis?run=20261205T100847Z-aaea5a&tab=trends` (Transmission and interconnection software):
+
+- `thesis_<width>_before*.png`, `thesis_<width>_after*.png`
+- `thesis_run_20261205T100847Z_aaea5a_tab_trends_<width>_before*.png` and `_after*.png`
+- `thesis_1280_fix_preview_not_built.png`, `thesis_390_fix_preview_not_built.png`,
+  `thesis_1280_fold_open_fix_preview_not_built.png` (the Fold open: the seven parts, each line and source, all there)
+
+Visible words (the main element's text as drawn: a closed Fold's contents not counted; hover tips and screen-reader
+text not counted):
+
+| page | width | before | after |
+|---|---|---|---|
+| `/thesis` | 1280 | 262 | 181 |
+| `/thesis` | 390 | 262 | 181 |
+| the report | 1280 | 592 | 593 |
+| the report | 390 | 563 | 564 |
+
+The 81 words gone from `/thesis` are the seven parts' lines and sources, now in the Fold (open, all 7 are there).
+The report gains one word, "Try:". The fixes add or remove no word (the commas went with their words). Page height
+at 390 px: 1,643 before, 1,323 after.
+
 ## Against chain 820's patch (`wiring-thesis.patch`)
 
 The patch was written before window 2's first-visit cuts landed; it was applied by hand, window 2's words and order
