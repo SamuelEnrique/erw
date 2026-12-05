@@ -151,7 +151,8 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
                 <div data-grid-view="mix">
                   {/* session 299: the Now view's blocks, the grid's latest hour, open the tab */}
                   <div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>
-                  {grid.slug === "us48" && mix.view !== "now" && mix.view !== "history" ? <p className="mb-3 max-w-3xl text-sm text-ink">This view is by grid, and the Lower 48 is not one of its grids: it opens on ERCOT. Choose grids below, or a grid above.</p> : null}
+                  {/* chain 800, session 13094 (the laptop's audit row LA40): the line "This view is by grid, and the Lower 48 is not
+                      one of its grids ..." is said in the mix's own title (MixView, ByGridTitle), its words in the title's tip */}
                   <MixView c={mix} />
                   {cfg && data ? <div className="mt-10"><GridMixParts g={cfg} d={data} /></div> : null}
                   <div className="mt-10"><MixTable /></div>

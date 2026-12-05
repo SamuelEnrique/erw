@@ -9,7 +9,8 @@ import { daysAgo, series } from "@/lib/data";
 import { GRIDS, calName, periodOf } from "@/lib/mix2";
 import { CLEAN, HISTORY, MIX, PLUS, STRESS } from "@/lib/mixdata";
 import { ALL_GRIDS, FACTORS, MAX_GRIDS, NO_GRID_CHOICE, SEASON_NAMES, VIEWS, filtered, gridUse, hrefOf, toggled, type Choice } from "@/lib/mixpage";
-import { gridHref } from "@/lib/gridtool";
+import { GRID_CHOICES, gridHref } from "@/lib/gridtool";   // chain 800, session 13094 (LA40): GRID_CHOICES
+import { Tip } from "@/components/tool/ToolPage";   // session 13094 (LA40)
 import { BAS, STATES } from "@/lib/regions";
 import { attempt } from "@/lib/supabase";
 import { internalRequest } from "@/lib/internalview";   // chain 800, session 13060 (row LA28): the held grids' chips and options
@@ -153,6 +154,19 @@ async function NowView({ c }: { c: Choice }) {
 }
 
 /** Session 237: the energy mix page, whole, as the Mix view of the Grid tool. */
+/** Chain 800, session 13094 (the laptop's audit row LA40): on the Lower 48, a view drawn by grid names the grids it
+ *  opens on in its title, where a paragraph above the mix said it; the paragraph's words are the title's hover tip. */
+function ByGridTitle({ c }: { c: Choice }) {
+  if (c.base?.grid !== "us48" || c.view === "now" || c.view === "history") return null;
+  const names = c.grids.map((s) => GRID_CHOICES.find((g) => g.slug === s)?.label ?? s).join(", ");
+  return (
+    <span className="block font-sans text-base text-ink" data-mix-by-grid={c.grids.join(",")}>
+      {names} (the Lower 48 is not a grid of this view)
+      <Tip label="the grids drawn" id="mix-by-grid">This view is by grid, and the Lower 48 is not one of its grids: it opens on ERCOT. Choose grids below, or a grid above.</Tip>
+    </span>
+  );
+}
+
 export async function MixView({ c }: { c: Choice }) {
   const reviewer = !(await internalRequest());   // chain 800, session 13090 (LA12 to LA14, LA18): handed to the views
   return (
@@ -160,7 +174,7 @@ export async function MixView({ c }: { c: Choice }) {
     // as the look parts' ViewTabs, in place of nine boxed links with a cardinal fill: the same addresses and data-view marks
     <div className="border-t border-rule pt-4 text-ink" data-mix={c.view}>
       <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-        <h2 className="font-serif text-3xl text-accent">Energy mix</h2>
+        <h2 className="font-serif text-3xl text-accent">Energy mix<ByGridTitle c={c} /></h2>
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method, sources and gaps</SiteLink></p>
       </header>
       <div className="mb-4" data-views="1">
