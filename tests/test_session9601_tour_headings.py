@@ -58,7 +58,8 @@ class TheStops(unittest.TestCase):
         self.assertEqual(s["href"], "/grid?grid=ercot")
         self.assertIn("ERCOT first", s["line"])
         grid = src("site", "components", "grid", "YourGrid.tsx")
-        for h in ("Right now: demand", "Who runs this grid"):
+        # chain 800, session 13090 (the laptop's audit row LA32): "Right now: demand" is titled "Today so far: demand"
+        for h in ("Today so far: demand", "Who runs this grid"):
             self.assertIn(h, s["headings"])
             self.assertIn(f'title="{h}"', grid)
         self.assertEqual(self.by["Every region of the grid"]["href"], "/grid", "the stop of the thirteen regions still opens the tool as it opens")

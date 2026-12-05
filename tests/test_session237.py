@@ -193,10 +193,12 @@ class ThePage(unittest.TestCase):
 
     def test_what_a_grid_page_showed_is_drawn_by_the_views(self):
         g = src("site", "components", "grid", "YourGrid.tsx")
-        for title in ('title="Right now: demand"', 'title="Who runs this grid"', 'title="Batteries"', 'title="What it costs"', 'title="Reliability"', 'title="What is being built"',
+        # chain 800, session 13090 (LA32): the block is titled "Today so far: demand"
+        for title in ('title="Today so far: demand"', 'title="Who runs this grid"', 'title="Batteries"', 'title="What it costs"', 'title="Reliability"', 'title="What is being built"',
                       'title="In the news"', "title={`About ${g.iso}`}", 'title="Where the power comes from"', 'title="How clean"', "Reads that failed:", "<AskErcotLink "):
             self.assertIn(title, g)
-        for part in ("export function GridNowParts(", "export function GridMixParts(", "export function GridCleanParts("):
+        # chain 800, session 13090 (LA15 to LA19): the three are async server components now (they read the request)
+        for part in ("export async function GridNowParts(", "export async function GridMixParts(", "export async function GridCleanParts("):
             self.assertIn(part, g)
 
     def test_the_new_files_hold_no_color_literal_and_no_em_dash(self):

@@ -199,6 +199,10 @@ class TheCacheIsKept(unittest.TestCase):
         for f in readers_13060 - {"components/grid/MixView.tsx"}:
             self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
         allowed = allowed | readers_13060
+        # chain 800, session 13090 (the laptop's audit rows LA15 to LA17): the Mix tab's latest hour and yesterday's block
+        # fold the storage group into Other for any request but the internal view's; both are drawn by /grid alone
+        # (NowView by the grid's page, Conditions by the page and NowView), which is drawn for each request already
+        allowed = allowed | {"components/grid/NowView.tsx", "components/grid/Conditions.tsx"}
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)
         # and the components that read it are reached from /grid alone, which is drawn for each request already

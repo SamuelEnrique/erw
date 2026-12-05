@@ -90,7 +90,8 @@ export function DayView({ c, reviewer = false }: { c: Choice; reviewer?: boolean
   const sources = mix.SOURCES.filter((s) => held.some((h) => h.p && mix.sourcesIn(h.p).some((x) => x.key === s.key)));
   return (
     <>
-      <Block title={`Generation by fuel, by hour: the average day of ${mix.periodName(period)}`} id="day">
+      {/* session 13090 (LA31): a year not whole is named to its newest month held, as the region pages name theirs */}
+      <Block title={`Generation by fuel, by hour: the average day of ${mix.periodTitle(MIX[c.grids[0]], period)}`} id="day">
         <div className={cols(held.length)}>
           {held.map(({ g, p }) => {
             if (!p) return <Card key={g} title={nameOf(g)}><NH why={`${nameOf(g)} holds no ${mix.periodName(period)}: a month is written when at least 90 percent of its days are complete, a year when at most one month is missing.`} /></Card>;
@@ -109,7 +110,7 @@ export function DayView({ c, reviewer = false }: { c: Choice; reviewer?: boolean
           })}
         </div>
       </Block>
-      <Block title={`Shares of generation by source, ${mix.periodName(period)}`}>
+      <Block title={`Shares of generation by source, ${mix.periodTitle(MIX[c.grids[0]], period)}`}>
         <Table caption="Shares of generation by source" head={["Source", ...held.flatMap(({ g }) => [`${nameOf(g)}, share`, `${nameOf(g)}, MWh`])]}
           rows={sources.map((s) => ({ key: s.key, cells: [<span key="n"><span className="mr-1.5 inline-block h-2.5 w-2.5" style={{ background: s.color }} />{s.label}</span>,
             ...held.flatMap(({ g, p }) => { const sh = p ? mix.shares(p).find((x) => x.key === s.key) : undefined; return [val(sh?.share, (v) => `${n1(v)}%`), val(sh?.mwh, n0)]; })] }))} />

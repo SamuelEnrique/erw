@@ -42,6 +42,14 @@ const MONTHS = ["January", "February", "March", "April", "May", "June", "July", 
 export const calName = (cal: string) => MONTHS[Number(cal) - 1];
 /** "April 2026" for a month, "2025" for a year. */
 export const periodName = (p: string) => (p.length === 7 ? `${calName(p.slice(5))} ${p.slice(0, 4)}` : p);
+/** Chain 800, session 13090 (the laptop's audit row LA31): a period's name in a title, with a year that is not whole named
+ *  to its newest month held ("2026 to October"), so two files' "2026" that end on different months do not read as one
+ *  period. A month, and a year whose twelve months the file holds, read as periodName. */
+export function periodTitle(file: { months: Record<string, unknown> }, p: string): string {
+  if (p.length !== 4) return periodName(p);
+  const ms = Object.keys(file.months).filter((k) => k.startsWith(`${p}-`)).sort();
+  return ms.length && ms.length < 12 ? `${p} to ${calName(ms[ms.length - 1].slice(5))}` : p;
+}
 export const hourName = (h: number) => `${String(h).padStart(2, "0")}:00`;
 /** A number as the site writes it: MW and MWh whole, with separators. */
 export const whole = (v: number) => Math.round(v).toLocaleString("en-US");
