@@ -42,8 +42,10 @@ export function LineageMap({ data }: { data: Lineage }) {
               const on = lit.has(x.name);
               return (
                 <li key={x.name}>
+                  {/* chain 800 (session 13050, look B): the table names unboxed; the ones marked in cardinal (a control in
+                      its active state), on fog and underlined, not edged */}
                   <button type="button" aria-pressed={on} onClick={() => setTable(x.name === table ? null : x.name)} data-lineage-table={x.name}
-                    className={`border px-1.5 py-1 font-mono text-xs ${on ? "border-accent bg-paper text-accent" : "border-rule bg-white text-ink hover:border-accent"}`}>
+                    className={`min-h-6 px-1.5 py-1 font-mono text-xs underline-offset-2 ${on ? "bg-paper text-accent underline" : "text-ink hover:underline"}`}>
                     {x.name}
                   </button>
                 </li>
