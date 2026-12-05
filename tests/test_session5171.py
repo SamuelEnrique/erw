@@ -114,7 +114,10 @@ READS_THE_DISK = {
     "lib/rulesdata.ts": None,
     # session 8014 (chain 581, parts B and C): every state's page file under data/states/, read by a two-letter code the
     # index names (the index itself a fixed file); no visitor's words reach a path
-    "lib/states.ts": "if (!index || !CODE.test(c) || !index.states.some((r) => r.state.toLowerCase() === c)) return null;",
+    # chain 800, session 13000 (laptop row LA48, written in session 13062): the Network view's stories under
+    # public/network/, read by an event the address names only when it is a plain word and one of the files present
+    "lib/stories.ts": "if (!EVENT.test(event) || !storyEvents().includes(event)) return null;",
+    "lib/states.ts":"if (!index || !CODE.test(c) || !index.states.some((r) => r.state.toLowerCase() === c)) return null;",
 }
 
 
