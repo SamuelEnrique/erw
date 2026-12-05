@@ -7,7 +7,7 @@
 // whole is the internal view's, at /internal/full/grid/authority/<code> (app/internal/full/grid/authority), where the
 // proxy sends a request holding the internal cookie (lib/fullpaths.ts).
 import { authorityBody, authorityStems } from "@/lib/regionsdata";
-import { withoutStorageBytes } from "@/lib/withoutstorage";
+import { withoutStorageText } from "@/lib/withoutstorage";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -23,5 +23,5 @@ export async function GET(_req: Request, { params }: { params: Promise<{ code: s
   const body = authorityBody(code);
   const headers = { "Content-Type": "application/json; charset=utf-8", "X-Robots-Tag": "noindex" };
   if (!body) return new Response(JSON.stringify({ held: false, file: `data/regions/authority/${code}.json` }), { headers });
-  return new Response(withoutStorageBytes(new Uint8Array(body)), { headers });
+  return new Response(withoutStorageText(new Uint8Array(body)), { headers });
 }

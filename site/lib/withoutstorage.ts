@@ -26,7 +26,7 @@ export function withoutStorage(x: unknown): unknown {
   return x;
 }
 
-/** A JSON file's bytes read through withoutStorage, as the bytes a route answers with. */
-export function withoutStorageBytes(body: Uint8Array): Uint8Array {
-  return new TextEncoder().encode(JSON.stringify(withoutStorage(JSON.parse(new TextDecoder().decode(body)))));
+/** A JSON file's bytes read through withoutStorage, as the text a route answers with. */
+export function withoutStorageText(body: Uint8Array): string {
+  return JSON.stringify(withoutStorage(JSON.parse(new TextDecoder().decode(body))));
 }

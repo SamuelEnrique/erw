@@ -17,7 +17,7 @@ export function storyEvents(): string[] {
 }
 
 /** One story's file, or null when the event is not one held. */
-export function storyBody(event: string): Uint8Array | null {
+export function storyBody(event: string): Uint8Array<ArrayBuffer> | null {
   if (!EVENT.test(event) || !storyEvents().includes(event)) return null;
   try { return new Uint8Array(fs.readFileSync(path.join(dir(), `story_${event}.json`))); } catch { return null; }
 }

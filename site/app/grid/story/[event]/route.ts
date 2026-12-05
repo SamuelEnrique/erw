@@ -7,7 +7,7 @@
 // /internal/full/grid/story/<event>, where the proxy sends a request holding the internal cookie (lib/fullpaths.ts).
 // Under /grid and without an extension, so the release gate covers it as it covers the page. Made when the site is built.
 import { storyBody, storyEvents } from "@/lib/stories";
-import { withoutStorageBytes } from "@/lib/withoutstorage";
+import { withoutStorageText } from "@/lib/withoutstorage";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -22,5 +22,5 @@ export async function GET(_req: Request, { params }: { params: Promise<{ event: 
   const body = storyBody(event);
   const headers = { "Content-Type": "application/json; charset=utf-8", "X-Robots-Tag": "noindex" };
   if (!body) return new Response(JSON.stringify({ held: false, event }), { status: 404, headers });
-  return new Response(withoutStorageBytes(body), { headers });
+  return new Response(withoutStorageText(body), { headers });
 }
