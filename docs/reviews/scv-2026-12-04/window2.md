@@ -324,6 +324,13 @@ No model is called again tonight.
    only). Keep it on the showcase as it is? Default: yes; your ruling
    names the battery tools and a held grid's own figures, and this report has neither. (The nuclear report names no
    held grid and no battery; both cards' counts equal their reports.)
+7. `/terms` and `/data` now list the source registry by one rule (row 44), and that rule leaves out a publisher's own
+   battery rows too, such as CAISO's "Today's Outlook: batteries trend" (first-visit FD38, which was yours). Keep them out?
+   Default: yes, as your ruling keeps batteries out of a reviewer's view; one line in `site/lib/toolheld.ts`
+   (`registryListed`) lets them back.
+8. `/data`'s "Use the ERW in your tools" says three times that "The install lines name the ERW's code repository, which
+   this copy of the page does not link" (laptop audit LB41; the code marks it for you). Keep one line above the panels,
+   or none? Default: one line.
 
 Yours and not asked here, each kept as it is: your line of 16 November and "the data architecture" and "context
 layer" (/about FB19 to FB23, /start S18); the niche label and its example (FT22, FT23); the showcase rule (FT25);
