@@ -42,6 +42,14 @@
 // tool (California) and of /terms must carry the battery words and the repository link (the internal view keeps both),
 // so the rules do fire on a payload that carries them.
 //
+// Chain 800, session 13060 (the laptop's audit of main, 5 December 2026, rows LA1, LA2, LA10, LA11, LA29 and LA48): the
+// addresses a reviewer reaches by typing, not by a link. Each of REFUSED must answer the reviewer 404 or the in-review
+// page (a file of proxy.ts HELD_FILES, a route of the home battery game, a held grid chosen by ba, node or a spelling
+// lib/gridtool.ts gridBy reads); each of NARROW must answer 200 with no battery or storage word in its body (the
+// reviewer's form of a file the Grid tool fetches, lib/withoutstorage.ts); each of OPENED must answer 200 (a gallery chart
+// /research fetches for a reviewer: the gate must not shut what the page needs). With the internal token, the internal
+// view must read a refused file and the whole form of a narrow one, battery words and all.
+//
 // Exit codes: 0 no finding; 1 a finding, or a control failed; 2 bad input or no build; 3 the server did not answer.
 // No network beyond 127.0.0.1, no model, no data written.
 import { spawn, execFileSync } from "node:child_process";
@@ -322,6 +330,29 @@ export function addresses() {
   return [...list].filter((a) => reviewerMay(a)).sort();
 }
 
+// ---- the addresses a reviewer reaches by typing (session 13060) ----------------------------------------------------
+export const REFUSED = [
+  // LA1: the battery and storage files of site/public/analysis-files, a week folder's, a battery Roundup's social picture
+  "/analysis-files/findings/batteries_lunch_1600x900.png", "/analysis-files/findings/batteries_curtailment_1600x900.png",
+  "/analysis-files/findings/gas_sets_price_1600x900.png",
+  "/analysis-files/gallery/storage_evening_peak/window=30.json", "/analysis-files/gallery/watch_battery_discharge_us/.json",
+  "/analysis-files/gallery/watch_dam_awards/.json", "/analysis-files/2026-W45/chart_of_the_week.json", "/analysis-files/2026-W45/results.json",
+  "/analysis-files/social/2026-W45_watch_battery_discharge_us_social_1080x1080.png", "/analysis-files/social/2026-W45_watch_battery_discharge_us_caption.txt",
+  "/analysis-files/gallery/index.json", "/analysis-files/templates.json", "/analysis-files/tables.json",
+  // LA2: NYISO's own regulation prices, a held table
+  "/analysis-files/gallery/watch_nyiso_reg/.json",
+  // LA48: the Network view's stories as files, with their batteries
+  "/network/story_east_heat_2025.json", "/network/story_uri_2021.json",
+  // LA10: the home battery game's routes
+  "/api/play/top?level=2026-12-01&preset=easy:13.5-5-90-v5",
+  // LA11: a held grid chosen by ba, node or a spelling gridBy reads
+  "/grid?ba=pjm", "/grid?ba=miso", "/grid?ba=nyis", "/grid?ba=isne", "/grid?node=PJM", "/grid?node=MISO", "/grid?node=NYIS",
+  "/grid?node=ISNE", "/grid?grid=iso-ne", "/grid?grid=pjm.", "/grid?grid=p-j-m", "/grid?view=network&node=PJM", "/grid?view=mix&ba=pjm",
+];
+export const NARROW = ["/grid/authority/erco", "/grid/authority/ciso", "/grid/authority/pjm", "/grid/story/east_heat_2025", "/grid/story/uri_2021"];
+export const OPENED = ["/analysis-files/gallery/watch_wti/.json", "/analysis-files/gallery/watch_henry_hub/.json"];
+const STORAGE_WORD = /batter|storage/i;
+
 // ---- the server ----------------------------------------------------------------------------------------------------
 const freePort = () => new Promise((res, rej) => { const s = net.createServer(); s.once("error", rej); s.listen(0, "127.0.0.1", () => { const p = s.address().port; s.close(() => res(p)); }); });
 const portBusy = (port) => new Promise((res) => { const s = net.createServer(); s.once("error", () => res(true)); s.listen(port, "127.0.0.1", () => s.close(() => res(false))); });
@@ -466,6 +497,24 @@ async function main() {
       for (const l of lines) console.log(l);
     });
 
+    // session 13060: the addresses a reviewer reaches by typing
+    let typed = 0;
+    for (const a of REFUSED) {
+      const r = await read(base, a, {}, cookie);
+      const refused = r.status === 404 || (r.status === 200 && IN_REVIEW.test(r.body));
+      if (!refused) { fails += 1; console.log(`FAIL typed ${a}: a reviewer read it (status ${r.status}, ${r.body.length} bytes)`); } else typed += 1;
+    }
+    for (const a of NARROW) {
+      const r = await read(base, a, {}, cookie);
+      const m = STORAGE_WORD.exec(r.body);
+      if (r.status !== 200 || IN_REVIEW.test(r.body) || m) { fails += 1; console.log(`FAIL typed ${a}: status ${r.status}${m ? `, carries "${r.body.slice(Math.max(0, m.index - 40), m.index + 40)}"` : ""}`); } else typed += 1;
+    }
+    for (const a of OPENED) {
+      const r = await read(base, a, {}, cookie);
+      if (r.status !== 200) { fails += 1; console.log(`FAIL typed ${a}: a file /research fetches for a reviewer answered ${r.status}`); } else typed += 1;
+    }
+    console.log(`typed addresses: ${typed} of ${REFUSED.length + NARROW.length + OPENED.length} as they should be (${REFUSED.length} refused, ${NARROW.length} narrow, ${OPENED.length} opened)`);
+
     // the controls: the internal view's payload carries what a reviewer's must not, so the rules can fire
     const internalToken = envValue("INTERNAL_COSTS_TOKEN");
     let controls = "skipped (no INTERNAL_COSTS_TOKEN in the environment or site/.env.local)";
@@ -476,6 +525,11 @@ async function main() {
       if (g.status !== 200 || !wordsIn(tagless(plainText(g.body))).some((w) => w.rule === "battery")) miss.push(`/grid?grid=caiso&view=mix (battery, status ${g.status})`);
       const t = await read(base, "/terms", {}, ic);
       if (t.status !== 200 || !repoIn(t.body).length) miss.push(`/terms (repo, status ${t.status})`);
+      // session 13060: the internal view still reads a gated file and a narrow file's whole form
+      for (const a of ["/network/story_east_heat_2025.json", "/grid/story/east_heat_2025", "/grid/authority/erco"]) {
+        const r = await read(base, a, {}, ic);
+        if (r.status !== 200 || !STORAGE_WORD.test(r.body)) miss.push(`${a} (battery or storage, status ${r.status})`);
+      }
       controls = miss.length ? `FAILED: the internal view's payload did not carry ${miss.join("; ")}: the scan may be blind` : "the internal view's payload carries the battery words and the repository link, so the rules fire";
       if (miss.length) code = 1;
     }

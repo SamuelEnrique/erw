@@ -39,6 +39,10 @@ test("templates and result rows: a battery one is left out", () => {
   assert.equal(h.templateShown({ template: "storage_evening_peak", title: "Batteries and the evening peak" }), false);
   assert.equal(h.templateShown({ template: "watch_dam_awards", title: "What Texas's storage resources were awarded day-ahead" }), false);
   assert.equal(h.templateShown({ template: "peak_premium_block", title: "Peak premium" }), true);
+  // chain 800, session 13060 (row LA2): a template named for a held grid is not shown; one that only reads a held grid's table among others is
+  assert.equal(h.templateShown({ template: "watch_nyiso_reg", title: "NYISO regulation, day-ahead" }), false);
+  assert.equal(h.templateShown({ template: "peak_premium_block", title: "Peak premium by time of day", tables: ["iso_rtm_hub_prices", "nyiso_rtm_zone_prices"] }), true);
+  assert.equal(h.templateShown({ template: "watch_ulsd_ny", title: "New York Harbor diesel" }), true);
 });
 
 const week = (over) => ({ week: "2026-W45", template: "watch_wti", title: "WTI crude oil", subtitle: "", note: "", caption: "", note_by: "model claude-sonnet-5-5, literal-number check passed (attempt 1), USD 0.0090",
