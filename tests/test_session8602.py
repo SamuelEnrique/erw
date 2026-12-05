@@ -152,7 +152,9 @@ class ThePage(unittest.TestCase):
 
     def test_the_seven_grids_own_blocks_stand_as_they_were(self):
         for words in (
-            '<ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: internal || !HELD_GRID.test(g.slug) ? g.name : undefined }))} />',
+            # chain 800, session 13060 (the laptop's audit row LA28): the held grids' segments are left out on the server for
+            # any request but the internal view's (their names were in a reviewer's page source); the others are as they were
+            '<ToolPicker label="Grid" items={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />',
             '<ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />',
             '{view === "network" ? <NetworkView keep={keep} node={p.node} grid={grid} /> : null}',
             '<div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>',

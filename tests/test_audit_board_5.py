@@ -62,7 +62,8 @@ class BatterySpreadIsTopBottom(unittest.TestCase):
 
     def test_the_note_says_top_bottom_not_what_a_battery_earns(self):
         with open(os.path.join(ROOT, "docs", "methods", "price_board.md"), encoding="utf-8") as f:
-            self.assertIn("In either order, one hour each way, before losses: the trader's top-bottom spread, not what a battery earns", f.read())
+            # session 13517 (the laptop audit's LB42): the note keeps the convention, without the battery's words
+            self.assertIn("In either order, one hour each way, before losses: the trader's top-bottom spread (session 10206,", f.read())
 
 
 if __name__ == "__main__":

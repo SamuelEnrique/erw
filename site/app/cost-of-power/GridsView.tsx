@@ -4,7 +4,8 @@ import { LineChart } from "@/components/LineChart";
 import { NoData } from "@/components/NoData";
 import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
-import { cells, cheapPrice, DEFAULTS, energy, flatPrice, type Cell } from "@/lib/cost";
+import { cells, cheapPrice, DEFAULTS, energy, flatPrice, usdShort, type Cell } from "@/lib/cost";
+import { Tip } from "@/components/tool/ToolPage";  // session 13070 (laptop audit LA8): method sentences in hover tips
 import { series, type SeriesRow } from "@/lib/data";
 import { shown } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
@@ -44,13 +45,7 @@ const N = ({ t, r }: { t: string; r?: SeriesRow }) =>
 const month = (ts: string) => ts.slice(0, 7);
 const isoOf = (entity: string) => entity.split(":")[0];
 
-/** US dollars, short, as scripts/check-values.mjs formats data-format usd. */
-function usdShort(v: number) {
-  const t = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
-  if (Math.abs(v) >= 1e9) return `${t(v / 1e9)} billion`;
-  if (Math.abs(v) >= 1e6) return `${t(v / 1e6)} million`;
-  return v.toLocaleString("en-US");
-}
+// US dollars, short, as scripts/check-values.mjs formats data-format usd: usdShort, in lib/cost.ts since session 13070
 const Usd = ({ check, v }: { check: string; v: number }) => (
   <span data-format="usd"><Num check={check} raw={v}>{usdShort(v)}</Num></span>
 );
@@ -161,7 +156,7 @@ export async function GridsView() {
                 </tbody>
               </table>
             </div>
-            <Cite tables={[M]} note="Hub prices from the ISO price tables; hourly demand from EIA-930 (the per-BA workbooks)" />
+            <Cite tables={[M]} tip={{ id: "cop-grids-src-rank", label: "where the ranked prices come from", words: "Hub prices from the ISO price tables; hourly demand from EIA-930 (the per-BA workbooks)." }} />
           </Section>
 
           <Section title="ERCOT since 2018: monthly load-weighted price" aside={<Tier />}>
@@ -173,11 +168,12 @@ export async function GridsView() {
               ]}
               unit="USD/MWh" height={280} x="month" ariaLabel="ERCOT HB_HUBAVG monthly load-weighted and simple mean real-time price, and load-weighted day-ahead price, since July 2018"
             />
-            <p className="mt-1 text-sm">
+            {/* session 13070 (laptop audit LA7): a paragraph at most 68 characters a line (docs/brand.md) */}
+            <p className="mt-1 max-w-[68ch] text-sm">
               Latest complete month, {lastFull}: <N t={M} r={eLw} /> USD/MWh load-weighted, a shape premium of <N t={M} r={eSp} /> USD/MWh. The dearest month
               since July 2018: <N t={M} r={eTop} /> USD/MWh in {eTop ? month(eTop.ts_utc) : ""}.
             </p>
-            <Cite tables={[M]} note="ERCOT HB_HUBAVG from ercot_all_hub_prices_history and iso_rtm_hub_prices; ERCO demand from EIA-930" />
+            <Cite tables={[M]} tip={{ id: "cop-grids-src-ercot", label: "where ERCOT's monthly prices come from", words: "ERCOT HB_HUBAVG from ercot_all_hub_prices_history and iso_rtm_hub_prices; ERCO demand from EIA-930." }} />
           </Section>
 
           <Section title="When is power cheap: real-time price by hour of day" aside={<Tier />}>
@@ -186,13 +182,13 @@ export async function GridsView() {
                 <div key={p.e}>
                   <h3 className="mb-1 text-base"><Link href={ISO[isoOf(p.e)].grid}>{ISO[isoOf(p.e)].name}</Link> <span className="text-xs text-muted">{ISO[isoOf(p.e)].hub}</span></h3>
                   <HeatGrid cells={p.cs} label={`${ISO[isoOf(p.e)].name} mean real-time price by local hour of day and month`} />
-                  <p className="text-sm">
+                  <p className="max-w-[68ch] text-sm">
                     In {p.last}: cheapest hour {p.loHour}:00, <N t={P} r={p.lo} /> USD/MWh; dearest {p.hiHour}:00, <N t={P} r={p.hi} /> USD/MWh (local time).
                   </p>
                 </div>
               ))}
             </div>
-            <Cite tables={[P]} note="The mean real-time price of each local hour of day, per month, the last 12 months each hub holds" />
+            <Cite tables={[P]} tip={{ id: "cop-grids-src-hours", label: "what each cell of the grids is", words: "The mean real-time price of each local hour of day, per month, the last 12 months each hub holds." }} />
           </Section>
 
           <Section title={`Cost against carbon, ${cm ?? ""}`} aside={<Tier />}>
@@ -212,12 +208,20 @@ export async function GridsView() {
           </Section>
 
           <Section title="The compute calculator: what a large load pays for energy" aside={<Tier />}>
-            <p className="mb-2 max-w-3xl text-sm">
-              Assumptions, each a default you can change below: a facility of <strong>{MW} MW</strong>, a load factor of <strong>{LF}</strong>, and a training run
-              of <strong>{DAYS} days</strong>. Flat load: the facility draws {MW} MW x {LF} in every hour, <Num check={`cop|energy|${MW}|${LF}|${DAYS}|1`} raw={eFlat}>{shown(eFlat)}</Num> MWh,
-              in {common}, the month the ranking above uses, at that month&apos;s mean real-time price. Cheapest 80 percent of hours: it draws the same
-              only in the cheapest 80 percent of {common}&apos;s hours by hour of day, <Num check={`cop|energy|${MW}|${LF}|${DAYS}|${SHARE}`} raw={e80}>{shown(e80)}</Num> MWh.
+            {/* session 13070 (laptop audit LA6, LA7, LA8): the assumptions in two short sentences, at most 68 characters a
+                line; how each way draws its energy, word for word as it was printed, in a hover tip; "Wholesale energy only,
+                at the ISO's main hub", under the calculator's table until then, said here once. The MWh are said here only
+                (the calculator's own line says them once an input differs from these defaults) */}
+            <p className="mb-2 max-w-[68ch] text-sm" data-cop-assumptions="1">
+              A facility of <strong>{MW} MW</strong> at a load factor of <strong>{LF}</strong> for a training run of <strong>{DAYS} days</strong>,
+              each a default you can change below. Flat load<Tip label="the flat load" id="cop-grids-flat">The facility draws {MW} MW x {LF} in every hour, in {common}, the month the ranking above uses, at that month&apos;s mean real-time price.</Tip>:{" "}
+              <Num check={`cop|energy|${MW}|${LF}|${DAYS}|1`} raw={eFlat}>{shown(eFlat)}</Num> MWh. Cheapest 80 percent of hours<Tip label="the cheapest 80 percent of hours" id="cop-grids-cheap">It draws the same only in the cheapest 80 percent of {common}&apos;s hours by hour of day.</Tip>:{" "}
+              <Num check={`cop|energy|${MW}|${LF}|${DAYS}|${SHARE}`} raw={e80}>{shown(e80)}</Num> MWh. Wholesale energy only, at the ISO&apos;s main hub.
             </p>
+            <h3 className="mb-3 mt-6 text-base">Your own inputs</h3>
+            {/* session 13070 (laptop audit LA6): one table, not two. At the defaults the calculator draws this one, the
+                server's, with its check keys; once an input differs, its own, in the same columns, order and rounding */}
+            <Calculator hubs={calc.map((c) => ({ iso: ISO[isoOf(c.e)].name, flat: c.flat, cells: cells(d.profile, c.e).filter((x) => !common || x.month === common), months: span(c.months) }))} fixed={
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm">
                 <thead className="text-left text-xs text-muted">
@@ -236,10 +240,8 @@ export async function GridsView() {
                   ))}
                 </tbody>
               </table>
-            </div>
-            <h3 className="mb-3 mt-8 text-base">Your own inputs</h3>
-            <Calculator hubs={calc.map((c) => ({ iso: ISO[isoOf(c.e)].name, flat: c.flat, cells: cells(d.profile, c.e).filter((x) => !common || x.month === common), months: span(c.months) }))} />
-            <Cite tables={[M, P]} note="Flat: the hub's real-time simple mean in the ranked month; cheapest 80 percent: the hourly profile's cheapest hour-of-day cells of that month" />
+            </div>} />
+            <Cite tables={[M, P]} tip={{ id: "cop-grids-src-calc", label: "which prices the calculator uses", words: "Flat: the hub's real-time simple mean in the ranked month; cheapest 80 percent: the hourly profile's cheapest hour-of-day cells of that month." }} />
           </Section>
         </>
       )}

@@ -47,8 +47,10 @@ class TermsRegistry(unittest.TestCase):
         self.assertEqual(ts_regex(self.held, "HELD_SOURCE_WORDS"), ts_regex(src("site", "lib", "datasources.ts"), "NOTE_WORDS"))
 
     def test_page_filters_and_links(self):
-        self.assertIn('import { heldRegistryRow } from "@/lib/toolheld";', self.terms)
-        self.assertIn("&& !heldRegistryRow(s))", self.terms)
+        # session 13516 (LB35): through lib/toolheld.ts registryListed, which calls heldRegistryRow
+        self.assertIn('import { registryListed } from "@/lib/toolheld";', self.terms)
+        self.assertIn("DOCS.sources.filter(registryListed)", self.terms)
+        self.assertIn("return !toolHeldSource(s.source) && !heldRegistryRow(s);", self.held)
         self.assertIn("s.report_url && !shutNote(s.report_url) ?", self.terms)
         self.assertIn("return !!m && NEVER.test(`/data/methods/${m[1]}`);", self.terms)
         self.assertIn('if (id === "erw:merchant_revenue") return true;', self.held)

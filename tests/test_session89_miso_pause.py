@@ -184,8 +184,9 @@ class TheRecord(unittest.TestCase):
         for word in ("Nothing is deleted", "paused_sources.csv", "To lift the pause", "Not paused"):
             self.assertIn(word, note)
         # session 13510 (chain 805, the laptop audit's LB21): price_board.md and energy_projects.md, which /data lists,
-        # no longer open on the pause's grey paragraph; the pause keeps its own note, checked above.
-        for rel in ("docs/methods/capacity_and_ancillary.md", "docs/methods/cost_of_power.md",
+        # no longer open on the pause's grey paragraph; the pause keeps its own note, checked above. Session 13517 (the
+        # laptop audit's LB42, LB21's rest): cost_of_power.md, the Datacenters page's own method, neither.
+        for rel in ("docs/methods/capacity_and_ancillary.md",
                     "docs/methods/trader_view.md", "docs/price-sources.md"):
             self.assertIn("MISO is paused (4 October 2026)", src(*rel.split("/")), rel)
         self.assertIn("paused_sources.csv", src("CLAUDE.md"))

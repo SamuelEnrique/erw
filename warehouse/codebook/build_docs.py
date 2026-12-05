@@ -34,6 +34,21 @@ EN = chr(0x2013)
 # ISO-NE: no figure of theirs is shown) prints no lowest-to-highest range for its value on the site, since the range
 # may be a held grid's figure and the page cannot say whose it is.
 HELD_ENTITY = re.compile(r"^(pjm|miso|nyiso|isone|isne)[:_-]", re.I)
+# Session 13516 (laptop audit LB33): the entity examples are cut to a few (ERCOT's or CAISO's first), and "iso:isone"
+# does not begin with a held prefix, so four tables with held rows kept their range. A table the license record holds
+# today (warehouse/metadata/license_status.csv, "license needed": held whole or by row) prints no range either.
+LICENSE_STATUS = ROOT / "warehouse" / "metadata" / "license_status.csv"
+
+
+def license_held_tables(path=None, today=None):
+    """The tables warehouse/metadata/license_status.csv marks "license needed" from a day on or before today (UTC)."""
+    import datetime as dt
+    p = Path(path) if path else LICENSE_STATUS
+    if not p.exists():
+        return set()
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    with open(p, encoding="utf-8", newline="") as f:
+        return {r["table"] for r in csv.DictReader(f) if r.get("status") == "license needed" and today >= (r.get("from") or "")}
 
 
 def site_text(s):
@@ -261,13 +276,14 @@ def site_json():
     import json
     shared, cov, fam, docs = load_all()
     by = defaultdict(list)
+    held_tables = license_held_tables()
     for t in sorted(docs):
         d = docs[t]
         if cov.get(t, {}).get("license") != "public" or not d.get("method"):
             continue
         cols = []
-        held = any(HELD_ENTITY.match(str(x)) for c in d.get("columns") or [] if c.get("name") == "entity"
-                   for x in (c.get("values") or {}).get("list") or [])
+        held = t in held_tables or any(HELD_ENTITY.match(str(x)) for c in d.get("columns") or [] if c.get("name") == "entity"
+                                       for x in (c.get("values") or {}).get("list") or [])
         for c in d.get("columns") or []:
             if c.get("shared"):
                 s = shared.get(c["name"], {})
