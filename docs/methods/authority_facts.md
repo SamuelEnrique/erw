@@ -1,4 +1,4 @@
-# Every balancing authority's own facts (`site/data/regions/authority/`)
+# Every balancing authority's own facts
 
 Session 8012, chain 505 (part C), 19 November 2026. Builder: `warehouse/derived/authority_facts.py`, a step of the data machine's daily run after the region files. Contract: section 10 of `docs/state/page_files_regions.md`. License: public (every source is a U.S. Energy Information Administration publication, or a public document a row of `large_load_public` names).
 

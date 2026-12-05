@@ -1,4 +1,4 @@
-# Method: energy projects for the project map
+# Energy projects: method
 
 Tables: `iso_queue_statistics` Also: `energy_projects` (session 2960).
 

@@ -188,8 +188,7 @@ def card(rows, params, meta):
                  if n["big_imp_name"] else "")
     why = (f"Of the {fmt(n['n_bas'], 0)} balancing authorities with flows on both the window and its baseline, {fmt(n['n_to_export'], 0)} flipped from net importing to "
            f"net exporting during {words} and {fmt(n['n_to_import'], 0)} the other way; {fmt(n['n_same'], 0)} kept their sign and {fmt(n['n_small'], 0)} moved under "
-           f"{fmt(meta['min_mwh'], 0)} MWh a day both ways. {grid_words}{exp_words}{imp_words}The biggest swing of all was {n['biggest_swing_name']}'s, "
-           f"{fmt(n['biggest_swing'], 0)} MWh a day. A flip says who sent power the other way when it was scarce; it does not say why, and a tie-line's limit, a "
+           f"{fmt(meta['min_mwh'], 0)} MWh a day both ways. {grid_words}{exp_words}{imp_words}A flip says who sent power the other way when it was scarce; it does not say why, and a tie-line's limit, a "
            "neighbour's own emergency or a scheduled outage can each move a sign.")
     foot = (f"Data: eia930_daily_interchange, EIA-930's daily interchange by pair of balancing authorities (EIA's Eastern-time days; a positive value is "
             f"power from the row's authority to its neighbour), {fmt(meta['n_rows_read'], 0)} rows read; EIA's region rows (CAL, CAR, CENT, FLA, MIDA, MIDW, NE, NW, "

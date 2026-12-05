@@ -32,6 +32,8 @@ const STATUS: Record<string, string> = {
 
 // session 35: grid, a grid page's scoped chat (/ask?grid=<slug>); initial, the question its Ask box carried
 // session 1145: examples, questions a reader can click to place in the box (never sent until the reader presses Ask)
+// session 13502 (first-visit read G5-5, 5 December 2026): the default placeholder in plain words, the Lower 48 box's own
+// wording, in place of a hub code ("HB_WEST") a first-time reader does not know; a caller's placeholder still wins
 export function AskForm({ grid = null, initial = "", placeholder, examples = [] }: { grid?: string | null; initial?: string; placeholder?: string; examples?: string[] }) {
   const [q, setQ] = useState(initial);
   const [busy, setBusy] = useState(false);
@@ -71,7 +73,7 @@ export function AskForm({ grid = null, initial = "", placeholder, examples = [] 
           value={q}
           onChange={(e) => setQ(e.target.value)}
           maxLength={500}
-          placeholder={placeholder ?? "For example: what was the median ERCOT HB_WEST real-time price last week?"}
+          placeholder={placeholder ?? "For example: which grid used the most power yesterday?"}
           className="flex-1 border border-rule bg-panel px-3 py-2 text-sm"
         />
         <button type="submit" disabled={busy || !q.trim()} className="border border-accent bg-accent px-4 py-2 text-sm text-paper disabled:opacity-50">

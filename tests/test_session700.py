@@ -118,7 +118,8 @@ class Profiles(unittest.TestCase):
 class Page(unittest.TestCase):
     def test_the_tab_is_a_view_of_the_one_page_and_the_old_views_stay(self):
         page = src("site", "app", "cost-of-power", "page.tsx")
-        self.assertIn('{item("load", "Your load")}{item("allgrids", "All grids")}{item("grids", "Grid by grid")}', page)
+        # chain 800, session 13000 (look B, Samuel's choice of 5 December 2026): the three views are ViewTabs (components/look), in the same order
+        self.assertIn('{ key: "load", label: "Your load", href: hrefOf(x, { view: "load" }) },\n        { key: "allgrids", label: "All grids", href: hrefOf(x, { view: "allgrids" }) },\n        { key: "grids", label: "Grid by grid", href: hrefOf(x, { view: "grids" }) },', page)
         self.assertIn('x.view === "allgrids" ? <AllGridsView q={q} />', page)
         self.assertIn('q.view === "allgrids" ? "allgrids"', src("site", "lib", "datacenter.ts"))
 

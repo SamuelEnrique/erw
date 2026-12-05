@@ -20,7 +20,7 @@ export function LineageMap({ data }: { data: Lineage }) {
     <div data-lineage={`${data.tools.length}x${data.tables.length}`}>
       <div className="grid gap-4 md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)]">
         <div>
-          <h3 className="mb-2 text-xs font-semibold">Tools ({data.tools.length})</h3>
+          <h3 className="mb-2 text-xs font-semibold">Tools</h3>
           <ul className="grid gap-1">
             {data.tools.map((x) => {
               const on = tb ? marked.has(x.href) : x.href === tool;
@@ -36,7 +36,7 @@ export function LineageMap({ data }: { data: Lineage }) {
           </ul>
         </div>
         <div className="min-w-0">
-          <h3 className="mb-2 text-xs font-semibold">Tables ({data.tables.length})</h3>
+          <h3 className="mb-2 text-xs font-semibold">Tables these tools read ({data.tables.length})</h3>
           <ul className="flex flex-wrap gap-1">
             {data.tables.map((x) => {
               const on = lit.has(x.name);
@@ -54,7 +54,7 @@ export function LineageMap({ data }: { data: Lineage }) {
             {tb ? (
               <>
                 <p className="font-semibold"><span className="font-mono">{tb.name}</span>{tb.derived ? ", computed from other ERW tables" : ""}</p>
-                <p className="mt-1">Source: {tb.source || "not stated"}. Last read {day(tb.lastRun)}{tb.rows ? `, ${tb.rows.toLocaleString("en-US")} rows` : ""}.</p>
+                <p className="mt-1">{tb.derived ? "" : `Source: ${tb.source || "not stated"}. `}Last read {day(tb.lastRun)}{tb.rows ? `, ${tb.rows.toLocaleString("en-US")} rows` : ""}.</p>
                 <p className="mt-1">Read by {tb.tools.length} {tb.tools.length === 1 ? "tool" : "tools"}: {tb.tools.map((h, i) => (
                   <span key={h}>{i ? ", " : ""}<Link href={h}>{data.tools.find((x) => x.href === h)?.label ?? h}</Link></span>
                 ))}.</p>
@@ -65,7 +65,7 @@ export function LineageMap({ data }: { data: Lineage }) {
                 <ul className="mt-1">
                   {t.tables.map((n) => {
                     const r = data.tables.find((x) => x.name === n)!;
-                    return <li key={n} className="py-0.5"><span className="font-mono text-xs">{n}</span>: {r.source || "source not stated"}, last read {day(r.lastRun)}</li>;
+                    return <li key={n} className="py-0.5"><span className="font-mono text-xs">{n}</span>: {r.derived ? "computed from other ERW tables" : r.source || "source not stated"}, last read {day(r.lastRun)}</li>;
                   })}
                 </ul>
               </>

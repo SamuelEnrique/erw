@@ -89,8 +89,9 @@ export async function POST(req: Request) {
     if (!hour.ok) gate = { ok: false, retryAfter: hour.retryAfter };
   }
   if (!gate.ok) {
+    const mins = Math.ceil(gate.retryAfter / 60);   // first-visit read K3 (session 13504): a sentence, not a log line
     return NextResponse.json(
-      { error: `limit reached: ${LIMIT} questions per hour; try again in ${Math.ceil(gate.retryAfter / 60)} minutes` },
+      { error: `The limit is ${LIMIT} questions an hour. Try again in ${mins} ${mins === 1 ? "minute" : "minutes"}.` },
       { status: 429, headers: { "Retry-After": String(gate.retryAfter) } },
     );
   }
@@ -146,7 +147,7 @@ export async function POST(req: Request) {
         } catch (e) {
           console.log(JSON.stringify({ erw_ask: { at: new Date(now).toISOString(), question: asked, status: "error" } }));
           console.error(`[erw ask] ${(e as Error).message}`);
-          send({ type: "error", error: `the question could not be answered: ${(e as Error).message}` });
+          send({ type: "error", error: "The question could not be answered. Try again." });
         }
         ctrl.close();
       },
@@ -164,6 +165,6 @@ export async function POST(req: Request) {
   } catch (e) {
     console.log(JSON.stringify({ erw_ask: { at: new Date(now).toISOString(), question: question.trim(), status: "error" } }));
     console.error(`[erw ask] ${(e as Error).message}`);
-    return NextResponse.json({ error: `the question could not be answered: ${(e as Error).message}` }, { status: 502 });
+    return NextResponse.json({ error: "The question could not be answered. Try again." }, { status: 502 });
   }
 }

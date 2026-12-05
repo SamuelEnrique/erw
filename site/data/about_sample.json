@@ -1,15 +1,15 @@
 {
  "_about": "Chain 805 (session 12405): the About page's before and after, written by site/scripts/write-about-sample.py from the connectors' raw files and iso_rtm_hub_prices; each row verbatim. Not typed by hand.",
- "written_at": "2026-12-04T10:17:05Z",
+ "written_at": "2026-12-05T10:20:06Z",
  "table": "iso_rtm_hub_prices",
  "grids": [
   {
    "grid": "ERCOT",
    "report": "NP6-905-CD Settlement Point Prices at Resource Nodes, Hubs and Load Zones",
-   "file": "cdr.00012301.0000000000000000.20261129.221702.SPPHLZNP6905_20261129_2215.csv",
-   "raw": "warehouse/raw/ercot_rtm_spp/zips/cdr.00012301.0000000000000000.20261129.221703521.SPPHLZNP6905_20261129_2215_csv.zip",
-   "retrieved_at": "2026-11-30T18:22:50Z",
-   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1304681856",
+   "file": "cdr.00012301.0000000000000000.20261201.221702.SPPHLZNP6905_20261201_2215.csv",
+   "raw": "warehouse/raw/ercot_rtm_spp/zips/cdr.00012301.0000000000000000.20261201.221702387.SPPHLZNP6905_20261201_2215_csv.zip",
+   "retrieved_at": "2026-12-02T17:46:18Z",
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1305499509",
    "header": [
     "DeliveryDate",
     "DeliveryHour",
@@ -21,29 +21,29 @@
    ],
    "rows": [
     [
-     "11/29/2026",
+     "12/01/2026",
      "23",
      "1",
      "HB_HOUSTON",
      "HU",
-     "35.26",
+     "36.46",
      "N"
     ]
    ],
    "erw": {
     "entity": "ercot:HB_HOUSTON",
     "variable": "spp_rtm",
-    "ts_utc": "2026-11-30T04:00:00Z",
-    "value": "35.26",
+    "ts_utc": "2026-12-02T04:00:00Z",
+    "value": "36.46",
     "unit": "USD/MWh",
     "freq": "PT15M",
     "geo": "US-TX",
     "market": "ercot_rtm",
     "node": "HB_HOUSTON",
     "source": "ercot:NP6-905-CD",
-    "source_url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1304681856",
-    "retrieved_at": "2026-11-30T14:33:40Z",
-    "vintage": "2026-11-30T04:17:02Z"
+    "source_url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1305499509",
+    "retrieved_at": "2026-12-02T12:40:15Z",
+    "vintage": "2026-12-02T04:17:02Z"
    }
   },
   {
@@ -146,9 +146,9 @@
   {
    "grid": "SPP",
    "report": "RTBM LMP by Settlement Location, 5-minute",
-   "file": "20261130T103921.783160Z_00005_rtbm-lmp-by-location_path_2026_11_By_Day_RTBM-LMP-DAILY-SL-20261119.csv",
+   "file": "RTBM-LMP-DAILY-SL-20261119.csv",
    "raw": "warehouse/raw/spp/20261130T103834Z/20261130T103921.783160Z_00005_rtbm-lmp-by-location_path_2026_11_By_Day_RTBM-LMP-DAILY-SL-20261119.csv",
-   "retrieved_at": "2026-11-28T13:11:41Z",
+   "retrieved_at": "2026-11-30T10:39:21Z",
    "url": "https://portal.spp.org/file-browser-api/download/rtbm-lmp-by-location?path=/2026/11/By_Day/RTBM-LMP-DAILY-SL-20261119.csv",
    "header": [
     "Interval",

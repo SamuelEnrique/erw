@@ -43,7 +43,7 @@ export const GRIDS: { id: string; label: string; words: RegExp; table: RegExp }[
   { id: "nyiso", label: "NYISO", words: /\bNYISO\b/i, table: /^nyiso_/ },
   { id: "isone", label: "ISO-NE", words: /\bISO-NE\b/i, table: /^isone_/ },
 ];
-export const NO_GRID = { id: "none", label: "Not one grid" };
+export const NO_GRID = { id: "none", label: "No single grid" };
 
 export const TOPIC_RULES: { id: string; label: string; table: RegExp }[] = [
   { id: "fuel-prices", label: "Fuel prices", table: /fuel_spot/ },

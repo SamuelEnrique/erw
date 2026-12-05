@@ -1,4 +1,4 @@
-# Method: datacenter facilities (the datacenter power tracker)
+# Datacenter facilities: method
 
 Tables: `datacenter_facilities`, `datacenter_queue_positions`
 
