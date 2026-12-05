@@ -247,11 +247,11 @@ function attrsOfHtml(html) {
 }
 
 /** A held grid's name inside an address (a link's target, a publisher's query: EIA's grid monitor names its respondents
- *  PJM, MISO, NYIS and ISNE in its own addresses) or a figure's key (components/Num.tsx's check, "series|<table>|
- *  eia930:PJM|...", the value checker's) is not the grid's data: the figure the key names is counted where it is drawn.
- *  The same holds for a battery word in a key, not in an address (a link to a battery page carried unseen is a fault): ("gridq|<queue>|active|storage|mw", a figure of the storage row the
- *  queue table draws) or an address: a figure carried unseen carries its words too (its row's name, its label), and
- *  those are judged. */
+ *  PJM, MISO, NYIS and ISNE in its own addresses) or inside a figure's key (components/Num.tsx's check, "series|<table>|
+ *  eia930:PJM|...") is not the grid's data: the figure the key names is judged where it is drawn, with its row's name
+ *  and label. A battery word inside a key ("gridq|<queue>|active|storage|mw", the queue table's storage row) is passed
+ *  the same way; a battery word inside an address on this site is judged (a link to a battery page carried unseen is a
+ *  fault), and one inside another site's address is passed (wordsIn). */
 const ADDRESS = /^(?:https?:\/\/|\/|\?|#)\S*$/;
 const KEY = /^[^\s|~]*[|~]\S*$/;
 
