@@ -75,9 +75,9 @@ export function FormChart({ spec, label, height = 340, addressKey = null }: { sp
         <div className="mt-2 flex flex-wrap items-center gap-1" role="group" aria-label="Chart form" data-form-toggles={forms.join(",")}>
           <span className="mr-1 text-xs text-muted">Shown as</span>
           {forms.map((f) => (
-            <button key={f} type="button" aria-pressed={form === f} onClick={() => pick(f)} data-form-pick={f} title={f === def ? "Default for this analysis" : undefined}
+            <button key={f} type="button" aria-pressed={form === f} onClick={() => pick(f)} data-form-pick={f}
               className={`border px-2 py-1 text-xs ${form === f ? "border-ink bg-ink text-paper" : "border-rule bg-panel text-ink"}`}>
-              {formName(f)}{f === def ? " (default)" : ""}
+              {formName(f)}
             </button>
           ))}
         </div>

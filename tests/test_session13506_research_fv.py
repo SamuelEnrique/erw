@@ -1,0 +1,84 @@
+"""Session 13506 (chain 810, the long run of 5 December 2026): the first-visit read of /research
+(docs/reviews/scv-2026-12-04/first-visit/research.md), the rows its Challenge kept or changed, held in the source."""
+import json
+import os
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def src(*p):
+    with open(os.path.join(ROOT, *p), encoding="utf-8") as f:
+        return f.read()
+
+
+def card(name):
+    return json.loads(src("site", "data", "findings", name + ".json"))
+
+
+class ResearchFirstVisit(unittest.TestCase):
+    def test_fr1_renders_for_the_internal_view_only(self):
+        fc = src("site", "components", "analysis", "FindingCard.tsx")
+        self.assertNotIn("Renders:", fc)
+        self.assertIn("<RenderLinks cardId={card.card_id} />", fc)
+        rl = src("site", "components", "analysis", "RenderLinks.tsx")
+        self.assertTrue(rl.startswith('"use client";'))
+        self.assertIn("if (!internal) return null;", rl)
+
+    def test_fr2_fr5_fr14_fr15_the_page(self):
+        p = src("site", "app", "research", "page.tsx")
+        self.assertNotIn("data-card-filed", p)                                               # FR5
+        self.assertIn("{inside ? earlier(c.id).map((old) => (", p)                          # FR2
+        self.assertIn("data-superseded={old.card_id}", p)
+        self.assertIn("One finding a day from US energy data, with its chart and its source.", p)   # FR15
+        self.assertIn('approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? (\n          <nav className="page-index"', p)  # FR14
+
+    def test_fr6_fr12_fr16_fr22_the_card(self):
+        fc = src("site", "components", "analysis", "FindingCard.tsx")
+        self.assertIn("{folded ? null : inputsLine}", fc)
+        self.assertIn("{folded ? inputsLine : null}", fc)
+        self.assertIn('toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })', fc)
+        self.assertIn("Computed {computedDay}.", fc)
+        self.assertNotIn("cursor-help italic", fc)
+        self.assertIn('card.effect_table ? "Method and estimates" : "Method"', fc)
+
+    def test_fr7_fr9_fr10_labels(self):
+        self.assertNotIn('" (default)"', src("site", "components", "analysis", "FormChart.tsx"))
+        self.assertIn('label: "No single grid"', src("site", "lib", "researchrules.ts"))
+        self.assertIn("No card matches both. Choose All in one row.", src("site", "components", "research", "Library.tsx"))
+
+    def test_fr26_the_card_page(self):
+        p = src("site", "app", "research", "card", "[id]", "page.tsx")
+        self.assertIn('<FindingCard card={c} formKey="form" held={filesHeld(c)} />', p)
+        self.assertNotIn('data-not-held="page"', p)
+
+    def test_fr3_fr4_fr17_fr18_fr27_card_words(self):
+        self.assertNotIn("arbitrage", json.dumps(card("peak_hour_moved")))
+        self.assertNotIn("The biggest swing of all", card("who_rescues_whom")["why"])
+        g = json.dumps(card("peak_hour_grids"))
+        self.assertNotIn("from 17 to 17", g)
+        self.assertNotIn("from 6 to 6", g)
+        self.assertIn("the median peak hour stayed at 17, the most common peak hour at 6", g)
+        self.assertIn("the median peak hour went from 15 to 16, the most common peak hour stayed at 17", g)
+        self.assertIn('"axis_note": "One timeline for every grid; a year with fewer than 300 days is drawn as held (hover gives its days). '
+                      'Left axis: one shared scale. Right axis (solar MW): one shared scale."', src("site", "data", "findings", "peak_hour_grids.json"))
+        self.assertEqual(card("impact_study")["title"], "WINTER STORM URI: ERCOT AGAINST A CONTROL")
+        self.assertIn('TITLE = "IMPACT OF AN EVENT ON A SERIES"', src("warehouse", "analysis", "findings", "impact_study.py"))
+
+    def test_fr19_fr20_fr21_siting_cards(self):
+        f, g = card("siting_flexible"), card("siting_gigawatt")
+        for c in (f, g):
+            self.assertTrue(c["source_line"].startswith('Source: ERW, the All grids view of "What a datacenter pays", from ERCOT'), c["id"])
+            self.assertNotIn("/cost-of-power?", c["source_line"])
+        self.assertNotIn("(event ", f["why"])
+        self.assertIn('hubs and load zones listed on "What a datacenter pays" hold every part', g["why"])
+        self.assertNotIn("the tab's", g["why"])
+
+    def test_no_em_dash(self):
+        for p in (("site", "components", "analysis", "FindingCard.tsx"), ("site", "components", "analysis", "RenderLinks.tsx"),
+                  ("site", "app", "research", "page.tsx"), ("site", "scripts", "siting-card.mjs")):
+            self.assertNotIn(chr(0x2014), src(*p), p)
+
+
+if __name__ == "__main__":
+    unittest.main()

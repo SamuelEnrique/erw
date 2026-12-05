@@ -48,7 +48,7 @@
   ],
   "fleet_label": "solar fleet at year end, MW (EIA-860M)",
   "fleet_unit": "MW",
-  "axis_note": "One timeline for every grid; a panel starts where the grid's prices start, and a year with fewer than 300 days is drawn as held (hover gives its days). Left axis (the measure): one shared scale. Right axis (solar MW, shaded): one shared scale, so the fleets compare at a glance.",
+  "axis_note": "One timeline for every grid; a year with fewer than 300 days is drawn as held (hover gives its days). Left axis: one shared scale. Right axis (solar MW): one shared scale.",
   "fleet_axis": "shared",
   "measure_axis": "shared",
   "panels": [
@@ -511,7 +511,7 @@
      }
     ],
     "table": [],
-    "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour went from 17 to 17, the most common peak hour from 6 to 6, with solar at 22,195 and then 24,037 MW (366 and 365 days).",
+    "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour stayed at 17, the most common peak hour at 6, with solar at 22,195 and then 24,037 MW (366 and 365 days).",
     "caveat": "Caveat: a comparison of years: it does not separate solar from gas prices, load growth or weather."
    },
    {
@@ -710,7 +710,7 @@
      }
     ],
     "table": [],
-    "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 38.2 percent in 2026 to date; the median peak hour went from 15 to 16, the most common peak hour from 17 to 17, with solar at 1,358 and then 3,167 MW (365 and 335 days).",
+    "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 38.2 percent in 2026 to date; the median peak hour went from 15 to 16, the most common peak hour stayed at 17, with solar at 1,358 and then 3,167 MW (365 and 335 days).",
     "caveat": "Caveat: prices are held from 2024 only, so one full year is set against the year to date: seasons differ between the two; a comparison of years: it does not separate solar from gas prices, load growth or weather."
    }
   ],
@@ -933,11 +933,11 @@
    "caveat": "Caveat: a comparison of years: it does not separate solar from gas prices, load growth or weather."
   },
   "caiso": {
-   "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour went from 17 to 17, the most common peak hour from 6 to 6, with solar at 22,195 and then 24,037 MW (366 and 365 days).",
+   "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour stayed at 17, the most common peak hour at 6, with solar at 22,195 and then 24,037 MW (366 and 365 days).",
    "caveat": "Caveat: a comparison of years: it does not separate solar from gas prices, load growth or weather."
   },
   "spp": {
-   "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 38.2 percent in 2026 to date; the median peak hour went from 15 to 16, the most common peak hour from 17 to 17, with solar at 1,358 and then 3,167 MW (365 and 335 days).",
+   "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 38.2 percent in 2026 to date; the median peak hour went from 15 to 16, the most common peak hour stayed at 17, with solar at 1,358 and then 3,167 MW (365 and 335 days).",
    "caveat": "Caveat: prices are held from 2024 only, so one full year is set against the year to date: seasons differ between the two; a comparison of years: it does not separate solar from gas prices, load growth or weather."
   }
  },

@@ -180,9 +180,16 @@ def grid_words(n, grid):
     (ta, la), (tb, lb) = compare_tags(n, grid)
     ev0, ev1 = n[f"{grid}_{ta}_evening_pct"], n[f"{grid}_{tb}_evening_pct"]
     way = "rose" if ev1 > ev0 + 1 else "fell" if ev1 < ev0 - 1 else "held"
+    # session 13506 (first-visit FR17): an hour that did not change is said to have stayed, each of the two by itself
+    m0, m1 = fmt(n[f'{grid}_{ta}_median_hour'], 0), fmt(n[f'{grid}_{tb}_median_hour'], 0)
+    c0, c1 = fmt(n[f'{grid}_{ta}_modal_hour'], 0), fmt(n[f'{grid}_{tb}_modal_hour'], 0)
+    med = f"stayed at {m0}" if m0 == m1 else f"went from {m0} to {m1}"
+    if c0 == c1:
+        mod = f"at {c0}" if m0 == m1 else f"stayed at {c0}"
+    else:
+        mod = f"went from {c0} to {c1}" if m0 == m1 else f"from {c0} to {c1}"
     said = (f"{g['words']}: the share of days whose dearest hour fell between 17:00 and 21:59 {way} from {fmt(ev0, 1)} percent in {la} to {fmt(ev1, 1)} percent in {lb}; "
-            f"the median peak hour went from {fmt(n[f'{grid}_{ta}_median_hour'], 0)} to {fmt(n[f'{grid}_{tb}_median_hour'], 0)}, the most common peak hour from "
-            f"{fmt(n[f'{grid}_{ta}_modal_hour'], 0)} to {fmt(n[f'{grid}_{tb}_modal_hour'], 0)}, with solar at {fmt(n[f'{grid}_{ta}_solar_mw'], 0)} and then "
+            f"the median peak hour {med}, the most common peak hour {mod}, with solar at {fmt(n[f'{grid}_{ta}_solar_mw'], 0)} and then "
             f"{fmt(n[f'{grid}_{tb}_solar_mw'], 0)} MW ({fmt(n[f'{grid}_{ta}_days'], 0)} and {fmt(n[f'{grid}_{tb}_days'], 0)} days).")
     cav = []
     if n[f"{grid}_full_years"] < 2:
@@ -241,8 +248,9 @@ def chart(rows, n, meta):
     return {"kind": "multiples", "param": "peak_grid", "x": x, "x_label": "Year (each grid's local days)",
             "measures": [{"key": k, "label": lab, "unit": u, "decimals": d} for k, lab, u, d in MEASURES],
             "fleet_label": "solar fleet at year end, MW (EIA-860M)", "fleet_unit": "MW",
-            "axis_note": ("One timeline for every grid; a panel starts where the grid's prices start, and a year with fewer than 300 days is drawn as held (hover gives its days). "
-                          "Left axis (the measure): one shared scale. Right axis (solar MW, shaded): one shared scale, so the fleets compare at a glance."),
+            # session 13506 (first-visit FR18): the axis note shortened, its key to a part year and its two axes kept
+            "axis_note": ("One timeline for every grid; a year with fewer than 300 days is drawn as held (hover gives its days). "
+                          "Left axis: one shared scale. Right axis (solar MW): one shared scale."),
             "fleet_axis": "shared", "measure_axis": "shared", "panels": panels, "placeholders": PLACEHOLDERS, "series": [], "all_label": "All grids"}
 
 
