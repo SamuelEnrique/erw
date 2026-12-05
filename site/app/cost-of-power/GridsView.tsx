@@ -72,8 +72,11 @@ export async function GridsView() {
   // every hub, the latest month in which every hub holds at least NEAR of its hours, labelled with the hours held; else,
   // as before, the latest month every ISO holds hours for
   const NEAR = 0.9;
+  // row D-A3 (4 December 2026): the load-weighted price is over the hours with demand, rt_load_hours; rt_hours counts
+  // every price hour, behind the simple mean. A table built before then has no rt_load_hours, and its rt_hours were those hours
+  const loadH = (e: string, m: string) => find(d.monthly, e, "rt_load_hours", m) ?? find(d.monthly, e, "rt_hours", m);
   const shareOf = (e: string, m: string) => {
-    const h = find(d.monthly, e, "rt_hours", m), hm = find(d.monthly, e, "hours_in_month", m);
+    const h = loadH(e, m), hm = find(d.monthly, e, "hours_in_month", m);
     return h && hm ? h.value / hm.value : 0;
   };
   const held = entities.length ? [...monthsOf(entities[0])].filter((m) => entities.every((e) => monthsOf(e).has(m))).sort() : [];
@@ -84,7 +87,7 @@ export async function GridsView() {
   const rule = completeM ? "complete" : nearM ? "near" : "held";
   const rank = common ? entities.map((e) => ({
     e, lw: find(d.monthly, e, "rt_load_weighted", common), sm: find(d.monthly, e, "rt_simple_mean", common),
-    sp: find(d.monthly, e, "rt_shape_premium", common), h: find(d.monthly, e, "rt_hours", common), hm: find(d.monthly, e, "hours_in_month", common),
+    sp: find(d.monthly, e, "rt_shape_premium", common), h: loadH(e, common), hm: find(d.monthly, e, "hours_in_month", common),
   })).sort((a, b) => (b.lw?.value ?? 0) - (a.lw?.value ?? 0)) : [];
   const allComplete = rank.every((r) => r.h && r.hm && r.h.value === r.hm.value);
 
@@ -92,7 +95,7 @@ export async function GridsView() {
   const E = "ercot:HB_HUBAVG";
   const ercot = (v: string) => d.monthly.filter((r) => r.entity === E && r.variable === v).sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
   const pts = (v: string) => ercot(v).map((r) => ({ t: Date.parse(`${month(r.ts_utc)}-01T00:00:00Z`) / 1000, v: r.value }));
-  const ercotComplete = ercot("rt_hours").filter((h) => find(d.monthly, E, "hours_in_month", month(h.ts_utc))?.value === h.value).map((h) => month(h.ts_utc));
+  const ercotComplete = ercot("hours_in_month").filter((hm) => loadH(E, month(hm.ts_utc))?.value === hm.value).map((hm) => month(hm.ts_utc));
   const lastFull = ercotComplete.at(-1);
   const eLw = lastFull ? find(d.monthly, E, "rt_load_weighted", lastFull) : undefined;
   const eSp = lastFull ? find(d.monthly, E, "rt_shape_premium", lastFull) : undefined;
@@ -142,7 +145,7 @@ export async function GridsView() {
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm">
                 <thead className="text-left text-xs text-muted">
-                  <tr><th scope="col" className="py-1">ISO</th><th scope="col">Hub</th><th scope="col" title="Each hour's price times the balancing authority's demand that hour, over the month's demand" className="cursor-help">Load-weighted, USD/MWh</th><th scope="col" title="The plain mean of the same hours: what a flat load pays" className="cursor-help">Simple mean</th><th scope="col" title="Load-weighted less simple mean: what the grid's own load shape paid above a flat load" className="cursor-help">Shape premium</th><th scope="col">Hours held</th></tr>
+                  <tr><th scope="col" className="py-1">ISO</th><th scope="col">Hub</th><th scope="col" title="Each hour's price times the balancing authority's demand that hour, over the month's demand" className="cursor-help">Load-weighted, USD/MWh</th><th scope="col" title="The plain mean of every hour with a price, demand or not: what a flat load pays" className="cursor-help">Simple mean</th><th scope="col" title="Load-weighted less the simple mean of the same hours: what the grid's own load shape paid above a flat load" className="cursor-help">Shape premium</th><th scope="col" title="The hours with both a price and the balancing authority's demand: the hours of the load-weighted price and the shape premium" className="cursor-help">Hours held</th></tr>
                 </thead>
                 <tbody>
                   {rank.map((r) => (

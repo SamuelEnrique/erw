@@ -5,16 +5,20 @@ Market-based only: no LCOE, no transmission, distribution, capacity charges or t
 Energy Research Warehouse (ERW). Writes three derived series tables to warehouse/output/, partition column ba:
 
     cost_of_power_monthly          per hub and local month, real-time (market <iso>_rtm) and day-ahead (<iso>_dam):
-        rt_load_weighted, da_load_weighted   sum(hourly price x hourly BA demand) / sum(demand), USD/MWh
-        rt_simple_mean, da_simple_mean       the plain mean of the same hours, USD/MWh (what a flat load pays)
-        rt_shape_premium, da_shape_premium   load-weighted minus simple, USD/MWh (what the grid's load shape pays
-                                             above a flat load; negative when demand peaks in cheap hours)
-        rt_hours, da_hours                   the hours used, count
+        rt_load_weighted, da_load_weighted   sum(hourly price x hourly BA demand) / sum(demand), over the hours that
+                                             hold both, USD/MWh
+        rt_load_hours, da_load_hours         those hours, count (row D-A3, 4 December 2026)
+        rt_simple_mean, da_simple_mean       the plain mean of every complete price hour of the month, demand or not,
+                                             USD/MWh (what a flat load pays)
+        rt_hours, da_hours                   those hours, count
+        rt_shape_premium, da_shape_premium   load-weighted minus the simple mean of the same hours with demand, USD/MWh
+                                             (what the grid's load shape pays above a flat load; negative when demand
+                                             peaks in cheap hours)
         hours_in_month                       the local month's hours (743 or 745 in the months of a clock change), count
     cost_of_power_hourly_profile   per hub, local month (the last 12 held) and local hour of day:
         rt_mean_h00 ... rt_mean_h23          the mean real-time price of that hour of day in that month, USD/MWh
         rt_days_h00 ... rt_days_h23          the hours averaged, count
-    cost_of_power_carbon           per hub and local month, over the hours of cost_of_power_monthly's real-time rows:
+    cost_of_power_carbon           per hub and local month, over the hours of rt_load_hours (price and demand):
         rt_load_weighted                     as above, USD/MWh
         intensity_demand                     CO2 consumed x 1000 / demand, kgCO2/MWh (what the BA's load is charged)
         intensity_generation                 CO2 generated x 1000 / net generation, kgCO2/MWh
@@ -122,6 +126,47 @@ def base_row(iso, entity, geo, market, retrieved):
                 retrieved_at=retrieved, vintage="", ba=BA[iso])
 
 
+def month_figures(p, demand, tz):
+    """The monthly figures of one hub and market (row D-A3 of the hostile read of 4 December 2026).
+
+    p: the complete hourly prices by UTC hour start; demand: the BA's hourly demand (MWh) by UTC hour start; tz: the
+    ISO's local clock. Returns ({local month: figures}, j), j the hours that hold both a price and demand, with their
+    local month. A month is written when it holds at least one hour of both (the months the table held before).
+
+    The simple mean and its hour count are over every complete price hour of the month, demand or not; the load-weighted
+    price, its hour count and the shape premium are over the hours that hold both. Until 4 December 2026 every figure was
+    over the hours of both, so a month whose demand extract stopped short (EIA's extracts end a day or so before the
+    run) was cut to the demand's hours: November 2026 read 691 of 721 hours at every hub, although the price tables held
+    the whole month (ERCOT's HB_HUBAVG simple mean 32.51 over 691 hours, 32.20 over the month's 721)."""
+    j = pd.DataFrame({"price": p}).join(demand.rename("demand_mwh"), how="inner").dropna(subset=["price", "demand_mwh"])
+    j["month"] = j.index.tz_convert(tz).strftime("%Y-%m")
+    allp = pd.DataFrame({"price": p}).dropna(subset=["price"])
+    allp["month"] = allp.index.tz_convert(tz).strftime("%Y-%m")
+    by_month = dict(tuple(allp.groupby("month")["price"]))
+    figs = {}
+    for month, g in j.groupby("month"):
+        every = by_month[month]
+        figs[month] = dict(load_weighted=(g["price"] * g["demand_mwh"]).sum() / g["demand_mwh"].sum(),
+                           load_simple_mean=g["price"].mean(), load_hours=len(g),
+                           simple_mean=every.mean(), hours=len(every))
+    return figs, j
+
+
+def month_rows(row, pre, f):
+    """The rows of one month and market of cost_of_power_monthly from month_figures' figures f.
+
+    <pre>_simple_mean and <pre>_hours: every price hour of the month. <pre>_load_weighted and <pre>_load_hours: the hours
+    with demand. <pre>_shape_premium: the load-weighted price less the simple mean of the same hours with demand (each
+    rounded to four decimals first), so that it compares a shaped load with a flat one over one set of hours; it equals
+    load_weighted - simple_mean whenever load_hours equals hours."""
+    return [dict(row, variable=f"{pre}_load_weighted", value=r4(f["load_weighted"]), unit="USD/MWh"),
+            dict(row, variable=f"{pre}_simple_mean", value=r4(f["simple_mean"]), unit="USD/MWh"),
+            dict(row, variable=f"{pre}_shape_premium", value=r4(r4(f["load_weighted"]) - r4(f["load_simple_mean"])),
+                 unit="USD/MWh"),
+            dict(row, variable=f"{pre}_hours", value=f["hours"], unit="count"),
+            dict(row, variable=f"{pre}_load_hours", value=f["load_hours"], unit="count")]
+
+
 def build_iso(iso, x, retrieved, log, left):
     """The rows of the three tables for one ISO. x: the BA's extract hours indexed by UTC hour."""
     tz = pb.TZ[iso]
@@ -136,17 +181,10 @@ def build_iso(iso, x, retrieved, log, left):
         entity, geo, market = df["entity"].iloc[0], df["geo"].iloc[0] or GEO[iso], df["market"].iloc[0]
         base = base_row(iso, entity, geo, market, retrieved)
         p = hourly(df)
-        j = pd.DataFrame({"price": p}).join(x[["demand_mwh"]], how="inner").dropna(subset=["price", "demand_mwh"])
-        j["month"] = j.index.tz_convert(tz).strftime("%Y-%m")
-        for month, g in j.groupby("month"):
-            t = f"{month}-01T00:00:00Z"
-            lw = (g["price"] * g["demand_mwh"]).sum() / g["demand_mwh"].sum()
-            sm = g["price"].mean()
-            row = dict(base, ts_utc=t, freq="P1M")
-            monthly += [dict(row, variable=f"{pre}_load_weighted", value=r4(lw), unit="USD/MWh"),
-                        dict(row, variable=f"{pre}_simple_mean", value=r4(sm), unit="USD/MWh"),
-                        dict(row, variable=f"{pre}_shape_premium", value=r4(r4(lw) - r4(sm)), unit="USD/MWh"),
-                        dict(row, variable=f"{pre}_hours", value=len(g), unit="count")]
+        figs, j = month_figures(p, x["demand_mwh"], tz)
+        for month, f in figs.items():
+            row = dict(base, ts_utc=f"{month}-01T00:00:00Z", freq="P1M")
+            monthly += month_rows(row, pre, f)
             months.setdefault(month, dict(row, market=""))
         log(f"  {iso} {mk}: {len(p)} complete hours, {len(j)} with demand, months {j['month'].min()} to {j['month'].max()}")
         if mk != "rtm":
@@ -202,7 +240,21 @@ def carry(name, new):
     mask = [(e, m, t) not in have and t < first.get((e, m), "9999")
             for e, m, t in zip(old["entity"], old["market"], old["ts_utc"])]
     keep = old.loc[pd.Series(mask, index=old.index, dtype=bool), list(new.columns)]
+    if name == MONTHLY:
+        keep = with_load_hours(keep)
     return pd.concat([keep, new], ignore_index=True), len(keep)
+
+
+def with_load_hours(rows):
+    """Carried months written before 4 December 2026 have no <pre>_load_hours: their <pre>_hours counted the hours with
+    both a price and demand (every figure was over those hours then), so that count is their load_hours too."""
+    have = set(zip(rows["entity"], rows["variable"], rows["ts_utc"]))
+    add = []
+    for pre in ("rt", "da"):
+        h = rows[rows["variable"] == f"{pre}_hours"]
+        h = h[[(e, f"{pre}_load_hours", t) not in have for e, t in zip(h["entity"], h["ts_utc"])]]
+        add.append(h.assign(variable=f"{pre}_load_hours"))
+    return pd.concat([rows, *add], ignore_index=True)
 
 
 def write(name, rows, title, notes, run_id, used, left, log):
@@ -285,16 +337,20 @@ def main():
         n = {}
         n[MONTHLY] = write(MONTHLY, monthly, "cost of power per ISO main hub and month, load-weighted and simple "
                            "averages of the real-time and day-ahead price",
-                           ["Load-weighted: sum over the month's hours of the hour's price x the BA's demand, over the "
-                            "sum of demand; simple: the mean of the same hours; shape premium: load-weighted minus simple "
-                            "(each rounded to 4 decimals first). A month is complete when rt_hours equals hours_in_month; "
-                            "the others are partial and say so on the page."], run_id, used, left, log)
+                           ["Load-weighted: sum over the month's hours with both a price and demand of the hour's price x "
+                            "the BA's demand, over the sum of demand (rt_load_hours, da_load_hours count those hours); "
+                            "simple: the mean of every complete price hour of the month, demand or not (rt_hours, "
+                            "da_hours count them); shape premium: load-weighted minus the simple mean of the hours with "
+                            "demand (each rounded to 4 decimals first). The simple mean is complete when rt_hours equals "
+                            "hours_in_month, the load-weighted price and the premium when rt_load_hours does; the others "
+                            "are partial and say so on the page."], run_id, used, left, log)
         n[PROFILE] = write(PROFILE, profile, "average real-time price by local hour of day and month, per ISO main hub",
                            [f"The last {PROFILE_MONTHS} local months each hub holds with demand; every complete price "
                             "hour of those months, demand or not. rt_days_hNN counts the hours averaged."],
                            run_id, used, left, log)
         n[CARBON] = write(CARBON, carbon, "load-weighted real-time price and carbon intensity per ISO and month",
-                          ["Over the real-time hours of cost_of_power_monthly. intensity_demand: EIA's CO2 emissions "
+                          ["Over the real-time hours of cost_of_power_monthly's rt_load_hours (a price and demand). "
+                           "intensity_demand: EIA's CO2 emissions "
                            "consumed x 1000 over demand; intensity_generation: CO2 generated x 1000 over net generation "
                            "(the carbon_intensity_* formulas, over the ISO's local month and these hours)."],
                           run_id, used, left, log)

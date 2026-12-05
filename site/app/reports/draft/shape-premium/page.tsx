@@ -129,15 +129,18 @@ export default async function ShapePremium({ searchParams }: { searchParams: Pro
   const rows: Row[] = all.map((r) => ({ entity: r.entity, variable: r.variable, ts_utc: r.ts_utc, value: r.value }));
   const find = (e: string, v: string, ts: string) => all.find((r) => r.entity === e && r.variable === v && r.ts_utc.slice(0, 10) === ts.slice(0, 10))!;
 
+  // row D-A3 (4 December 2026): the premium's hours are da_load_hours, those with a price and demand (da_hours counts every
+  // price hour, behind the simple mean); a table built before then has no da_load_hours, and its da_hours were those hours
+  const DAH = all.some((r) => r.variable === "da_load_hours") ? "da_load_hours" : "da_hours";
   // 1. the six hubs, day-ahead, the latest month every hub holds with its day-ahead hours
   const latest = [...new Set(all.filter((r) => r.variable === "da_shape_premium").map((r) => r.ts_utc.slice(0, 10)))].sort()
     .reverse().find((ts) => OPEN.every((h) => all.some((r) => r.entity === h.e && r.variable === "da_shape_premium" && r.ts_utc.slice(0, 10) === ts)
       // wip/ready-reports-whole-month (the reports audit of 26 November, finding 2, decided by chain 795): and whole at every hub
-      && all.some((r) => r.entity === h.e && r.variable === "da_hours" && r.ts_utc.slice(0, 10) === ts
+      && all.some((r) => r.entity === h.e && r.variable === DAH && r.ts_utc.slice(0, 10) === ts
         && all.some((x) => x.entity === h.e && x.variable === "hours_in_month" && x.ts_utc.slice(0, 10) === ts && x.value === r.value))))!;
   const six = OPEN.map((h) => {
     const lw = rowV(M, find(h.e, "da_load_weighted", latest)), sm = rowV(M, find(h.e, "da_simple_mean", latest));
-    const pr = rowV(M, find(h.e, "da_shape_premium", latest)), hrs = rowV(M, find(h.e, "da_hours", latest)), inMonth = rowV(M, find(h.e, "hours_in_month", latest));
+    const pr = rowV(M, find(h.e, "da_shape_premium", latest)), hrs = rowV(M, find(h.e, DAH, latest)), inMonth = rowV(M, find(h.e, "hours_in_month", latest));
     return { ...h, lw, sm, pr, hrs, inMonth, pct: calc("pct", pr, sm) };
   }).sort((a, b) => b.pr.v - a.pr.v);
   const top = six[0], low = six.at(-1)!, topPct = [...six].sort((a, b) => b.pct.v - a.pct.v)[0];

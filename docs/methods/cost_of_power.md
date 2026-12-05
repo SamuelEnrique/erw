@@ -32,14 +32,19 @@ Built in session 37 for the cost-of-power model v0, platform tool 16 (`/cost-of-
 
 ## Formulas
 
-For one hub, one market (real-time or day-ahead) and one local month, over the hours where both the price and the BA's demand are held:
+For one hub, one market (real-time or day-ahead) and one local month:
 
-- `load_weighted` = sum(price_h x demand_h) / sum(demand_h). This is what the BA's load, as a whole, paid per MWh.
-- `simple_mean` = mean(price_h). This is what a flat load, the same MW in every hour, pays per MWh.
-- `shape_premium` = `load_weighted` - `simple_mean`, each rounded to four decimals first. It is the extra per MWh the grid's load shape pays above a flat load. It is positive when demand peaks in dear hours; negative when demand is high in cheap hours.
-- `rt_hours`, `da_hours` = the hours used; `hours_in_month` = the local month's hours (743 or 745 in a month with a clock change).
+- `load_weighted` = sum(price_h x demand_h) / sum(demand_h), over the hours where both the price and the BA's demand are held. This is what the BA's load, as a whole, paid per MWh.
+- `load_hours` (`rt_load_hours`, `da_load_hours`) = those hours.
+- `simple_mean` = mean(price_h), over every complete price hour of the month, whether or not its demand is held. This is what a flat load, the same MW in every hour, pays per MWh.
+- `hours` (`rt_hours`, `da_hours`) = those hours.
+- `shape_premium` = `load_weighted` less the simple mean of the hours with demand, each rounded to four decimals first. It is the extra per MWh the grid's load shape pays above a flat load over the same hours. It is positive when demand peaks in dear hours; negative when demand is high in cheap hours. It equals `load_weighted` - `simple_mean` whenever `load_hours` equals `hours`.
+- `hours_in_month` = the local month's hours (743 or 745 in a month with a clock change).
+- A month is written when it holds at least one hour of both a price and demand.
 
-**Complete months.** A month is complete when `rt_hours` equals `hours_in_month`. A partial month is written too, with its hours, and the page labels it partial. Nothing is filled.
+**Complete months.** The simple mean is complete when `rt_hours` equals `hours_in_month`; the load-weighted price and the shape premium when `rt_load_hours` does (and so `rt_hours` too, since an hour with demand counts only with its price). A partial month is written too, with its hours, and the page labels it partial. Nothing is filled.
+
+**Why two counts (row D-A3 of the hostile read of 4 December 2026).** Until then every figure was over the hours with both a price and demand. EIA's demand extracts end a day or so before the build, so the newest month was cut to the demand's hours although the price tables held more: November 2026 read 691 of 721 hours at ERCOT's hub average, and its simple mean was 32.51 USD/MWh over those 691 hours against 32.20 over the 721 the price tables held (the read-only trial of 4 December 2026 on the data machine's tables and its extracts of 30 November). The same trial rebuilt every month of the six main hubs and the three extra ones: 102 of 984 month and market rows change, every one in `simple_mean` and `hours` only. The load-weighted prices and the shape premiums are unchanged, and so is every month in which demand covers every price hour. Besides the newest month, the rows that change are those where EIA's demand misses hours the prices hold: ERCOT's 2018-07 (demand from 2018-07-02), 2018-11 and 2025-12, and months of the other hubs in which the demand used misses from one hour to two days that the prices hold (CAISO's 2024-11, 674 against 721 hours, the most). A month carried over from a file built before then (`carry`) keeps its figures, and its `<market>_hours` is written as its `<market>_load_hours` too: those hours had both.
 
 **`cost_of_power_hourly_profile`:**
 
@@ -48,7 +53,7 @@ For one hub, one market (real-time or day-ahead) and one local month, over the h
 - Every complete price hour of those months counts, whether or not its demand is held.
 - Session 2536: a month the rolling price tables no longer reach is carried over from the previous file, and the header says how many rows were (336 on 24 October 2026, the month 2025-10 from the run of 2 October). So the table can hold more than 12 months: 13 that day, 2025-10 to 2026-10.
 
-**`cost_of_power_carbon`:** over the same real-time hours as the monthly table:
+**`cost_of_power_carbon`:** over the real-time hours of the monthly table's `rt_load_hours` (a price and demand):
 
 - `rt_load_weighted`;
 - `intensity_demand` = EIA's CO2 emissions consumed x 1000 / demand (kgCO2/MWh). This is the CO2 charged to the BA's load, imports included.
@@ -84,8 +89,8 @@ A month counts as complete when every hour has a price and the BA's demand. 2026
 ## The ranked month (session 49)
 
 - **The ranked bar** and the calculator's defaults use one month for every ISO, chosen in this order:
-  1. the latest month complete (`rt_hours` equal to `hours_in_month`) for every ISO's main hub;
-  2. failing that, the latest month in which every hub holds at least 90 percent of its real-time hours, labelled with the hours held;
+  1. the latest month complete (`rt_load_hours` equal to `hours_in_month`; `rt_hours` in a table built before 4 December 2026) for every ISO's main hub;
+  2. failing that, the latest month in which every hub holds at least 90 percent of its real-time hours with demand, labelled with the hours held;
   3. failing that, the latest month every ISO holds, labelled partial.
 - **Why the second rule:** each ISO's real-time files miss a few days or intervals, and a day missing any interval is not written (session 13). From 2025-09 to 2026-08, ISO-NE's Internal Hub is complete only in January and March 2026, NYISO's N.Y.C. in four months, and MISO's Indiana Hub misses hours in January and June. So no month is complete at all six hubs, and the first rule alone would always fall back to the current, partial month.
 - **Before session 49** the ranked month was the latest month every ISO held hours for, 2026-09, partial for five of the six, and the calculator priced each hub over the months it held (12 for ERCOT, one or two for the others).

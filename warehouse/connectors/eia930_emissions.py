@@ -27,10 +27,11 @@ Session 32 wrote the first two (its ceiling held two); session 34 added the othe
 without a new download (--from-raw).
 
 Time: ts_utc = EIA's UTC time minus one hour (the hour's start), as eia930.py. Values as EIA writes them (floats, not
-rounded). Completeness per UTC day, EIA-930 generation's rule (session 6 ruling a; per day since sessions 13 and 16):
-a day is written only when the core pair (generated, consumed) has all 24 hours; each of the six others is written for
-that day only when it too has all 24 hours, and is otherwise left out for that day alone. Every day or variable-day
-left out is recorded as a gap in run_status.csv. Adding the six changed no day of the pair.
+rounded). Completeness per UTC day, EIA-930 generation's rule (session 6 ruling a; per day since sessions 13 and 16),
+judged for each of the eight variables on its own since session 12212: a variable is written for a day only when it
+has all 24 hours, and is otherwise left out for that day alone. Every variable-day left out is recorded as a gap in
+run_status.csv. Until session 12212 a day was written only when the core pair (generated, consumed) had all 24 hours
+together, and each of the six others only on such days.
 
     python warehouse/connectors/eia930_emissions.py                  # the whole series (session 32)
     python warehouse/connectors/eia930_emissions.py --days 10        # the daily run (run_daily.sh: --days ${EMISSIONS_DAYS:-10}, since session 321)
@@ -82,7 +83,8 @@ FILE_MORE = {**{b.lower(): b for b in MORE_BAS}, **{"r_" + r.lower(): "Region_" 
 ALL_FILES = {**FILE, **FILE_MORE}
 BAS_ALL = {**eia930.BAS, **{b.lower(): (b, "US") for b in MORE_BAS}, **{"r_" + r.lower(): (r, "US") for r in MORE_REGIONS}}
 SHEET = "Published Hourly Data"
-# EIA's column -> the ERW variable. GROUPS[0] is the core: a day is written only when both have all 24 hours
+# EIA's column -> the ERW variable. GROUPS[0] is the core, the two --more writes and the two always written (a gap row
+# where a day lacks hours); since session 12212 each variable's day is judged on its own (complete_rows)
 COLUMNS = {"CO2 Emissions Generated": "co2_emissions_generated", "CO2 Emissions Consumed": "co2_emissions_consumed",
            "CO2 Emissions: COL": "co2_emissions_coal", "CO2 Emissions: NG": "co2_emissions_natural_gas",
            "CO2 Emissions: OIL": "co2_emissions_oil", "CO2 Emissions: Other": "co2_emissions_other",
@@ -237,10 +239,13 @@ def read_extract(path):
 def complete_rows(code, x, variables, url, retrieved, gaps):
     """Rows of the complete UTC days; the other days become gap records. x is the extract of one BA.
 
-    The rule of EIA-930 generation (session 6 ruling a, per UTC day since sessions 13 and 16): the core pair
-    (generated, consumed) must have all 24 hours for a day to be written at all; each of session 34's six (by fuel,
-    imported, exported) is then written for that day only when it too has all 24 hours, and is otherwise left out for
-    that day alone, as a per-fuel series is. Nothing is filled."""
+    The rule of EIA-930 generation (session 6 ruling a, per UTC day since sessions 13 and 16), judged for each CO2
+    measure on its own (session 12212, the hostile read's row D-A4): a variable is written for a day only when it has
+    all 24 hours, and is otherwise left out for that day alone. Until session 12212 the core pair (generated,
+    consumed) had to have all 24 hours together for a day to be written at all, and each of session 34's six only on
+    such days, so SPP's 1 and 2 November 2026, with CO2 generated in all 48 hours and CO2 consumed in 5 and 18 of
+    them (the extract of 30 November 2026), lost their generated hours too. A variable with every hour of a day is
+    written whatever another variable holds that day. Nothing is filled."""
     respondent, geo = BAS_ALL[code]
     entity = f"eia930:{respondent}"
     x = x.assign(day=x["ts_utc"].str[:10])
@@ -257,23 +262,16 @@ def complete_rows(code, x, variables, url, retrieved, gaps):
         if day != first or r["size"] == 24:  # the partial first day of a window is not a gap of the source
             found.setdefault((what, why), []).append((day, int(r["sum"])))
 
-    by_core, core_days = full_days(core)
     rows = []
     for var in [v for v in COLUMNS.values() if v in variables]:
-        if var in core:
-            days = core_days
-            if var == [v for v in core if v in variables][0]:  # the core's gaps once, when the core is written
-                for day, r in by_core.iterrows():
-                    if day not in core_days:
-                        gap(day, r, "generated+consumed", "with both CO2 values")
-        elif x[var].isna().all():  # a CO2 column EIA leaves empty for this BA: not a variable of it (as eia930.py)
+        if var not in core and x[var].isna().all():  # a CO2 column EIA leaves empty for this BA: not a variable of it (as eia930.py)
             continue
-        else:
-            by_var, var_days = full_days([var])
-            days = var_days & core_days
-            for day, r in by_var.iterrows():
-                if day in core_days and day not in var_days:
-                    gap(day, r, var.replace("co2_emissions_", ""), f"with {var}")
+        # session 12212: each measure's day on its own; a gap row names the one variable ("<ba> <day> generated"),
+        # which warehouse/metadata/build_status.py re-checks as that variable alone
+        by_var, days = full_days([var])
+        for day, r in by_var.iterrows():
+            if day not in days:
+                gap(day, r, var.replace("co2_emissions_", ""), f"with {var}")
         y = x[x["day"].isin(days)]
         # tuples in COLS order: millions of rows as dicts would not fit in memory
         rows += [(entity, var, t, repr(float(v)), "tCO2", "PT1H", geo, "", "", SOURCE, url, retrieved, "", code)
@@ -426,10 +424,10 @@ def main(argv=None):
             "EIA's method: estimated emissions = positive generation by fuel x EIA's CO2 emission factor per fuel and BA "
             "(lbs/kWh; https://www.eia.gov/tools/faqs/faq.php?id=74&t=11); imported and exported CO2 follow the "
             "interchange. See docs/methods/emissions.md.",
-            "Completeness per UTC day, as EIA-930 generation (sessions 6, 13, 16): a day is written only when both "
-            "generated and consumed have all 24 hours; each of the other six is written for that day only when it too "
-            "has all 24 hours. Each day or variable-day left out is a gap row in warehouse/metadata/run_status.csv. "
-            "Values are EIA's, not rounded.",
+            "Completeness per UTC day, as EIA-930 generation (sessions 6, 13, 16), each variable on its own since "
+            "session 12212: a variable is written for a day only when it has all 24 hours, whatever the others hold "
+            "that day (until session 12212 a day was written only when generated and consumed both had all 24 hours). "
+            "Each variable-day left out is a gap row in warehouse/metadata/run_status.csv. Values are EIA's, not rounded.",
         ]
         kept, replaced, added = merge_write(chunks, header, log)
         for c in chunks:
