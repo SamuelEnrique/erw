@@ -2,8 +2,6 @@
 
 Tables: `cost_of_power_hourly_profile`, `cost_of_power_carbon` Also: `cost_of_power_monthly` (session 2960).
 
-> **MISO is paused (4 October 2026).** MISO's terms forbid automated access to its site, so every pull of MISO's own servers is paused pending a review; MISO's hub prices stop at the last day pulled, and so do the months built on them. What is held stays as it is. [`miso_pause.md`](miso_pause.md)
-
 **The page's current method is another note** (session 12410). `/cost-of-power` opens on the view "Your load", whose method is [datacenter_cost](/data/methods/datacenter_cost): a load of the reader's size and way of running, priced hour by hour at its own region from the page's files, with its scarce hours, carbon and large-load figures. The passages below describe the three tables `cost_of_power_monthly`, `cost_of_power_hourly_profile` and `cost_of_power_carbon`, and an earlier form of the page: the calculator of a flat load against the cheapest 80 percent of hours, which since session 138 stands only in the view "Grid by grid" (`/cost-of-power?view=grids`), not in the view the page opens on.
 
 Built in session 37 for the cost-of-power model v0, platform tool 16 (`/cost-of-power`). Three derived tables (tier derived, public), written by `warehouse/derived/cost_of_power.py`, from tables and files the warehouse already held. No pull was made to build them.
@@ -91,8 +89,8 @@ A month counts as complete when every hour has a price and the BA's demand. 2026
   1. the latest month complete (`rt_load_hours` equal to `hours_in_month`; `rt_hours` in a table built before 4 December 2026) for every ISO's main hub;
   2. failing that, the latest month in which every hub holds at least 90 percent of its real-time hours with demand, labelled with the hours held;
   3. failing that, the latest month every ISO holds, labelled partial.
-- **Why the second rule:** each ISO's real-time files miss a few days or intervals, and a day missing any interval is not written (session 13). From 2025-09 to 2026-08 no month is complete at all six hubs, and the first rule alone would always fall back to the current, partial month.
-- **Before session 49** the ranked month was the latest month every ISO held hours for, 2026-09, partial for five of the six, and the calculator priced each hub over the months it held (12 for ERCOT, one or two for the others).
+- **Why the second rule:** each ISO's real-time files miss a few days or intervals, and a day missing any interval is not written (session 13). From 2025-09 to 2026-08 no month is complete at every hub, and the first rule alone would always fall back to the current, partial month.
+- **Before session 49** the ranked month was the latest month every ISO held hours for, 2026-09, partial at every hub but ERCOT's, and the calculator priced each hub over the months it held (12 for ERCOT, one or two for the others).
 
 ## The calculator on `/cost-of-power`
 

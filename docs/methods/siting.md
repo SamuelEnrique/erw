@@ -85,7 +85,6 @@ The tab was read for five cases as the energy lead of an AI lab would read it (`
 - **Two ERCOT nodes as A and B** (794): each month's mean daily day-ahead basis to the hub on one chart and in a table, each month keyed (`allgrids|nodemonth`), and B less A for the basis spread and the intraday swing (`allgrids|nodediff`) (decision 26).
 - **Nodes that settle alike** (795): a node's panel names the other nodes whose day-ahead basis is the same on every day the table holds, with the same days (decision 27).
 - **The replication** computes 794's figures from `node_basis_daily` (799): 123 figures, 111 beside the page, 0 differ.
-- **The battery card's labels** fit at 390 (970): each bar is labelled by its lower bound (decision 28).
 - **Read again, no change**: the brand (798: the shared month chart's label placement listed, not this tab's), 390 and accessibility (971: 8 scans, 0 findings), the reads (972: none of the database; the hub table 1.60 MB), the three paths (797: 0 figure lines differ).
 - **Nothing ruled, nothing landed** (789 to 792).
 
