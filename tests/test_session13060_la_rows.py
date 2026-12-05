@@ -61,7 +61,7 @@ def gets(paths):
         "console.log(JSON.stringify(paths.map((p) => [p, proxy.visitorGets(p), proxy.reviewerGets(p), re.test(p)])));")
 
 
-NEW_FILES = [("site", "lib", "playgate.ts"), ("site", "lib", "withoutstorage.ts"), ("site", "lib", "stories.ts"),
+NEW_FILES = [("site", "lib", "playgate.ts"), ("site", "lib", "heldnodes.ts"), ("site", "lib", "withoutstorage.ts"), ("site", "lib", "stories.ts"),
              ("site", "app", "grid", "story", "[event]", "route.ts"), ("site", "app", "internal", "full", "grid", "story", "[event]", "route.ts"),
              ("site", "app", "internal", "full", "grid", "authority", "[code]", "route.ts"), ("tests", "test_session13060_la_rows.py")]
 
@@ -222,6 +222,18 @@ class LA28HeldGridsNamesOnTheServer(unittest.TestCase):
         codes = re.findall(r'\{ code: "([a-z0-9]+)", entity:', src("site", "lib", "regions.ts"))
         self.assertEqual(sorted(s for s in slugs if held.match(s)), ["isone", "miso", "nyiso", "pjm"])
         self.assertEqual(sorted(c for c in codes if held.match(c)), ["isne", "miso", "nyis", "pjm"])
+
+
+    def test_the_network_snapshot_carries_no_held_operator_label(self):
+        # session 13063: found by the payload check once the picker left NYISO out: the snapshot's node.iso carried it unseen
+        v = src("site", "components", "grid", "NetworkView.tsx")
+        self.assertIn("const { snap, from } = heldNodesOut(pickSnapshot(await fetchHourly(HOURLY), committed), await internalRequest());", v)
+        out = run_js('const h = await import("./lib/heldnodes.ts");'
+                     'const read = { from: "x", snap: { hours: [], nodes: [{ id: "NYIS", iso: "NYISO", demand_mw: 1 }, { id: "ISNE", iso: "ISO-NE" }, { id: "PJM", iso: "PJM" },'
+                     ' { id: "MISO", iso: "MISO" }, { id: "ERCO", iso: "ERCOT" }, { id: "BPAT", iso: null }] } };'
+                     'const r = h.heldNodesOut(read, false), i = h.heldNodesOut(read, true);'
+                     'console.log(JSON.stringify([r.snap.nodes.map((n) => n.iso), r.snap.nodes[0].demand_mw, i === read, read.snap.nodes[0].iso]));')
+        self.assertEqual(out, [[None, None, None, None, "ERCOT", None], 1, True, "NYISO"])
 
 
 def strip_all(paths):
