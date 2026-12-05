@@ -977,11 +977,11 @@ def per_kw(out, table, env=None):
 
 
 def holds_line(c):
-    """Session 1146, as site/lib/chat/tools.ts holdsLine: what a table holds, from its catalogue row, never a figure."""
+    """Session 1146, as site/lib/chat/tools.ts holdsLine: what a table holds, from its catalogue row, never a figure.
+    Session 13504 (first-visit read of /ask, K10): its sector, its grids and its span; no interval code, no source codes."""
     span = f"{str(c.get('ts_min') or '')[:10]} to {str(c.get('ts_max') or '')[:10]}" if c.get("ts_min") and c.get("ts_max") else ""
     iso = ", ".join(str(c.get("iso")).split(";")) if c.get("iso") and c.get("iso") != "none" else ""
-    parts = [f"{c['sector']} data" if c.get("sector") else "", iso, f"step {c['interval']}" if c.get("interval") else "", span,
-             f"from {c['source_report']}" if c.get("source_report") else ""]
+    parts = [f"{c['sector']} data" if c.get("sector") else "", iso, span]
     return "; ".join(p for p in parts if p)
 
 

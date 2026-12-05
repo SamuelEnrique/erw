@@ -956,11 +956,13 @@ async function boardRank(a: { measure?: string; order?: string }, scope: Scope =
 }
 
 /** Session 1132: what each table a refused question read holds, from the catalogue, for the line under a refusal (as Ask
- *  ERCOT's refusal names the nearest tables, session 121): its sector, its grids, its step and its span, never a figure of
- *  its rows. A table the catalogue does not hold is left out. At most three. */
+ *  ERCOT's refusal names the nearest tables, session 121): its sector, its grids and its span, never a figure of its
+ *  rows. A table the catalogue does not hold is left out. At most three. Session 13504 (first-visit read of /ask, K10):
+ *  the interval code (such as "PT15M;PT1H") and the raw source codes are no longer in the line; the twin in
+ *  warehouse/chat/tools.py holds_line says the same. */
 export function holdsLine(c: Pick<Cat, "sector" | "iso" | "interval" | "ts_min" | "ts_max" | "source_report">): string {
   const span = c.ts_min && c.ts_max ? `${c.ts_min.slice(0, 10)} to ${c.ts_max.slice(0, 10)}` : "";
-  return [c.sector ? `${c.sector} data` : "", c.iso && c.iso !== "none" ? c.iso.split(";").join(", ") : "", c.interval ? `step ${c.interval}` : "", span, c.source_report ? `from ${c.source_report}` : ""]
+  return [c.sector ? `${c.sector} data` : "", c.iso && c.iso !== "none" ? c.iso.split(";").join(", ") : "", span]
     .filter(Boolean).join("; ");
 }
 export async function nearestFor(tables: string[]): Promise<{ table: string; holds: string }[]> {
