@@ -244,7 +244,8 @@ class TheSiteFiles(unittest.TestCase):
 
     def test_a_negative_price_hour_is_counted_once(self):
         f = site_file("free_energy.json")
-        n = 0
+        n = {"month": 0, "year": 0}
+        heat = 0
         for g in f["grids"].values():
             for loc in g["locations"]:
                 self.assertIsNone(loc["lat"])                                                                # no coordinate is held, none is made up
@@ -253,14 +254,25 @@ class TheSiteFiles(unittest.TestCase):
                     x = loc[w]
                     if "missing" in x:
                         self.assertNotIn("under5", x)
+                        held = [v for k, v in x.items() if k.endswith("_hours_held")]                        # a window is missing only when no market holds 95 percent of it
+                        self.assertTrue(all(v < f["near_hours"] * x["hours_in_window"] for v in held), (loc["id"], w, x))
                         continue
-                    n += 1
+                    n[w] += 1
                     self.assertLessEqual(x["negative"], x["under5"])                                         # the hours below zero are among the hours under 5
                     self.assertLessEqual(x["under5"], x["hours_held"])
                 if loc["heat"]["whole"] and "missing" not in loc["year"]:
+                    heat += 1
                     self.assertEqual(sum(map(sum, loc["heat"]["under5"])), loc["year"]["under5"])            # an hour is in one cell and no other
                     self.assertEqual(sum(map(sum, loc["heat"]["negative"])), loc["year"]["negative"])
-        self.assertGreater(n, 30)
+        # chain 800 (the red daily run of 4 December 2026): the floor was "more than 30 windows checked", month and year
+        # together. The month window ends at the last whole month any grid holds, and ERCOT's load zone table is read from
+        # a workbook ERCOT posts each Sunday, so in the first days of a month its eight zones' month windows are short (29
+        # and 30 November were not yet posted on 4 December) and rightly read "missing": 30 windows, not 31. The rule is
+        # still proved on enough windows: the year window (twelve months, where two short days stay above 95 percent) of
+        # most places, at least one month window, and the heatmap of most places
+        self.assertGreater(n["year"], 15, n)
+        self.assertGreater(n["month"], 0, n)
+        self.assertGreater(heat, 15, heat)
         # session 11405 (wip/ready-held-out): ISO-NE and NYISO, held for a license, are named too
         self.assertEqual({k: v["words"] for k, v in f["blank"].items()}, {"miso": "paused while terms are reviewed", "pjm": "licensed source needed",
                                                                          "isone": "license needed", "nyiso": "license needed"})

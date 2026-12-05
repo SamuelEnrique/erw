@@ -121,7 +121,7 @@ The earlier form of the page (session 12410): this calculator is the page's view
 - Price = the weighted mean of the chosen cells.
 - This is a schedule set by hour of day and month, which a facility could plan in advance. It is not perfect foresight of each hour.
 
-**The results are wholesale energy only.** The page computes the defaults on the server, and `site/scripts/check-values.mjs` recomputes them from Supabase (keys `cop|flat|...` and `cop|cheap80|...`).
+**The results are wholesale energy only.** The page computes the defaults on the server, and `site/scripts/check-values.mjs` recomputes them from Supabase (keys `cop|energy|...`, `cop|flat_price|...`, `cop|flat_cost|...`, `cop|cheap_price|...` and `cop|cheap_cost|...`; the note named them `cop|flat|...` and `cop|cheap80|...` until session 12410, which corrected them to the keys the page and the script use).
 
 ## What wholesale leaves out, and why it understates what an end user pays
 

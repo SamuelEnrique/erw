@@ -276,6 +276,7 @@ class TheLongerBacktest(unittest.TestCase):
         doc = load("long_backtest.json")
         self.assertEqual(doc["label"], "ERW forecast")
         self.assertEqual([p["place"] for p in doc["places"]], run.PLACES)
+        long_last = max(dt.date.fromisoformat(p["all"]["last_day"]) for p in doc["places"])
         for p in doc["places"]:
             pf = load(p["place"] + ".json")["series"]["demand"]
             same_days = p["all"]["last_day"] == pf["summary"]["backtest"]["last_day"]
@@ -290,9 +291,17 @@ class TheLongerBacktest(unittest.TestCase):
                 w = sum(y["mae"][m] * y["hours"] for y in ys) / p["all"]["hours"]
                 self.assertAlmostEqual(w, p["all"]["mae"][m], delta=0.01 * len(ys), msg=(p["place"], m))
             self.assertLessEqual(p["all"]["first_day"], pf["summary"]["backtest"]["first_day"])
-            # a weekly file beside daily ones: its last day within a week of the place file's (session 10603)
-            gap = abs((dt.date.fromisoformat(p["all"]["last_day"]) - dt.date.fromisoformat(pf["summary"]["backtest"]["last_day"])).days)
+            # a weekly file beside daily ones (session 10603). The week is the file's, not the place's: the file is built on
+            # Sundays (UTC) only (warehouse/run_data_machine.sh, `RUN_WEEKDAY = 7` before dm_predict_long_backtest), so the
+            # place file may run up to 7 days past the last day the weekly file held for any place. A place whose last days
+            # could not be scored when the weekly file was built (SPA, demand at or below zero on 23 to 25 November 2026,
+            # which the regression reads for the days after) ends earlier in it, and its place file can then jump past that
+            # week in one run once the bad days leave the regression's inputs (chain 800: 24 November to 3 December). So:
+            # the place file within a week of the weekly file's latest day, and never behind its own row there
+            place_last = dt.date.fromisoformat(pf["summary"]["backtest"]["last_day"])
+            gap = abs((place_last - long_last).days)
             self.assertLessEqual(gap, 7, p["place"])
+            self.assertLessEqual(dt.date.fromisoformat(p["all"]["last_day"]), place_last, p["place"])
 
 
 @unittest.skipUnless(os.path.exists(os.path.join(SITE, "long_ahead.json")), "long_ahead.json is not built here")
