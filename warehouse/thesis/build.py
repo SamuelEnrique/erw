@@ -390,7 +390,10 @@ any row you cannot source. Plain, precise, no hype.
 Capital rows: investors_spans are exact quotes, copied from the cited passages, that name each investor; date_span is the
 exact quote that gives the date. A field without its quote is left empty.
 Landscape: public companies (listed on an exchange) belong on Incumbents, not Landscape.
-Capital: a company listed on an exchange has no Seed, Series or other venture round; leave out any such row for it."""
+Capital: a company listed on an exchange has no Seed, Series or other venture round; leave out any such row for it.
+Capital: "company" is who receives the money (a company, a project's owner, a program's recipients); "investors" is who
+provides it (an agency, a fund, a lender, a buyer). A federal grant, loan or loan guarantee names its recipient as the
+company and the agency as the investor, never the reverse; a law or a program is not a company."""
 
 
 # ---------------------------------------------------------------------------------------------
