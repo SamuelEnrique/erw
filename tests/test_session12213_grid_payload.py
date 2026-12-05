@@ -207,6 +207,12 @@ class TheCacheIsKept(unittest.TestCase):
         # grids names a held grid without a link to its page for any request but the internal view's; ExchangeView is drawn
         # by the grid's page alone, which is drawn for each request already
         allowed = allowed | {"components/grid/ExchangeView.tsx"}
+        # chain 800, session 13000 (the laptop's audit row LA86, written in session 13120): the internal view's form of the
+        # price map the Grid tool fetches, a route handler under /internal drawn for each request, as the two above
+        readers_13120 = {"app/internal/full/grid/prices-map/route.ts"}
+        for f in readers_13120:
+            self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
+        allowed = allowed | readers_13120
         self.assertEqual({q for q, s in files.items() if re.search(r'from "[^"]*/ExchangeView"', code_of(s))}, {"app/grid/page.tsx"})
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)
