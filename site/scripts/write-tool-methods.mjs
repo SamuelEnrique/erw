@@ -39,7 +39,8 @@ for (const p of PAGES) {
       if (notes.has(m[1]) && !seen.includes(m[1])) seen.push(m[1]);
     }
   }
-  if (seen.length) out.push({ href: p.href, label: p.label, methods: seen });
+  // session 13508 (first-visit /data FD8): the menu's name, as the header and /start give it (lib/about.ts)
+  if (seen.length) out.push({ href: p.href, label: p.menu ?? p.label, methods: seen });
 }
 const doc = { _about: "Chain 805 (session 12405): the method notes each tool's route links (site/scripts/write-tool-methods.mjs); read by the data page.", tools: out };
 fs.writeFileSync(path.join(site, "data", "tool_methods.json"), JSON.stringify(doc, null, 1) + "\n");
