@@ -110,9 +110,10 @@ class G4LicenseLine(unittest.TestCase):
     def test_the_reviewers_line_names_no_battery_or_storage_table(self):
         p = src("site", "app", "grid", "page.tsx")
         self.assertIn("const NOT_FOR_REVIEWER_TABLE = /batter|storage/;", p)
-        self.assertIn("<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}>", p)
+        # chain 800 (the Grid's look B, session 13041): the line moved into a Fold at the foot; the reviewer's list is still forReviewer's
+        self.assertIn("<InternalOnly otherwise={<Fold label=\"Tables and licenses\" value={`${new Set(forReviewer(GRID_VIEW_TABLES[view])).size} tables`}><TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} /></Fold>}>", p)
         r = src("site", "app", "grid", "RegionTool.tsx")
-        self.assertIn('<InternalOnly otherwise={<TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} />}>', r)
+        self.assertIn('<TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} /></Fold>}>', r)
 
     def test_the_filter_leaves_every_view_some_tables_and_none_of_batteries(self):
         t = src("site", "lib", "gridtables.ts")

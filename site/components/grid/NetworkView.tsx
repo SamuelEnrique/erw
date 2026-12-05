@@ -20,6 +20,8 @@ import { regionsIndex } from "@/lib/regionsdata";
 import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
 import { internalRequest } from "@/lib/internalview";
 import { heldNodesOut } from "@/lib/heldnodes";   // chain 800, session 13063 (row LA28)
+// chain 800, session 13094 (the laptop's audit row LA61): the week's two grey lines of freshness, word for word, in one Fold
+import { GridNote } from "@/components/grid/GridNote";
 
 const NET_TABLES = ["eia930_all_interchange", "eia930_daily_interchange", "eia930_daily_demand", "eia930_all_demand", "carbon_intensity_hourly", "carbon_intensity_daily", SUPPLY_TABLE,
   "eia930_event_hourly_interchange", "eia930_all_storage", "caiso_battery_storage"];
@@ -106,7 +108,8 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
       {grid ? (shape === "gravity"
         ? <GravityFigures snap={snap} hour={shownHour(snap, complete)} grid={grid} live={extras} />
         : <NetworkFigures snap={snap} hour={shownHour(snap, complete)} grid={grid} live={extras} />) : null}
-      <p className="mt-3 max-w-3xl text-xs text-muted" data-network-source={from}>
+      <GridNote label="How fresh this week is" mark="network-fresh">
+      <p className="m-0" data-network-source={from}>
         {/* chain 800, hostile read G8, Samuel's word of 4 December 2026: the week is the latest held, about two days behind, not live */}
         The latest week held: refreshed {utc(snap.built)}. <span data-newest-complete={complete.hour ?? "none"}>{complete.hour
           ? <>Newest hour complete for every reporting pair: {hourName(complete.hour)} ({complete.reporting} of the week&apos;s {complete.pairs} pairs report; the newest hour of all, {hourName(complete.newest)}, holds {complete.newestPairs} of them).</>
@@ -114,10 +117,11 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
         {complete.silent.length ? <> <span data-silent-pairs={complete.silent.length}>Not reporting for two days or more, and not waited for: {complete.silent.map((x) => `${x.a} with ${x.b}${x.last ? `, last ${hourName(x.last)}` : ", nothing this week"}`).join("; ")}.</span></> : null}
         {" "}The replay: {index.first} to {index.last}, built {utc(index.built)}{index.last_complete && index.last_complete !== index.last ? <>; its newest day that holds nine tenths of the usual pairs is {index.last_complete}</> : null}.
       </p>
-      <p className="mt-1 max-w-3xl text-xs text-muted" data-newest-hour={newest}>
+      <p className="mb-0 mt-1" data-newest-hour={newest}>
         Newest hour: {both(newest)}, refreshed {utc(snap.built)}{from === "storage" ? " (the hourly refresh)" : " (the daily snapshot: the hourly copy was not reachable)"}.
         {demandTs ? <> Demand of the seven ISOs: newest hour {both(demandTs)}.</> : null}
       </p>
+      </GridNote>
       {bad && !bad.ok ? <p className="mt-2 text-sm text-muted" role="status">The last twelve months could not be read, so the panel shows none: {bad.reason}</p> : null}
       {/* chain 800, hostile read G4 (the sweep), Samuel's word of 4 December 2026: a reviewer is drawn no battery ring,
           so the source line drawn for a reviewer leaves out the two battery tables */}

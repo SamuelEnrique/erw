@@ -29,10 +29,12 @@ class TheNoteBreaks(unittest.TestCase):
         self.view = src("site", "components", "grid", "Conditions.tsx")
 
     def test_the_demand_note_breaks_anywhere(self):
-        self.assertIn('{r.note ? <p className="mb-2 border border-dashed border-rule bg-panel px-2 py-1 text-xs text-muted [overflow-wrap:anywhere]" data-conditions-note="demand">{r.note}</p> : null}', self.view)
+        # chain 800, session 13090 (the laptop's audit row LA42): the note is the hover tip of one short ink line, and still breaks anywhere
+        self.assertIn('{r.note ? <p className="mb-2 text-xs text-ink [overflow-wrap:anywhere]" data-conditions-note="demand">Latest complete day: {r.day}<Tip label="the day shown" id={`cond-day-${r.ba.code}`}><span className="[overflow-wrap:anywhere]">{r.note}</span></Tip></p> : null}', self.view)
 
     def test_the_generation_note_breaks_anywhere(self):
-        self.assertIn('{r.genNote ? <span className="mb-1 block border border-dashed border-rule px-2 py-1 [overflow-wrap:anywhere]" data-conditions-note="generation">{r.genNote}</span> : null}', self.view)
+        # chain 800, session 13090 (LA42): as the demand note
+        self.assertIn("""<span className="mb-1 block text-ink [overflow-wrap:anywhere]" data-conditions-note="generation">The mix is of {r.genDay ?? "no complete day"}<Tip label="the mix's day" id={`cond-gen-${r.ba.code}`}><span className="[overflow-wrap:anywhere]">{r.genNote}</span></Tip></span>""", self.view)
 
     def test_the_notes_column_may_shrink(self):
         # a grid's child is as wide as its widest unbreakable word unless it may shrink

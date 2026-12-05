@@ -20,7 +20,7 @@ Read in this order; the first that fits decides.
 | Third party's copy | the statements table's own `source_flag` (a conference host's, a county's, a university's copy) | not public | 4 | 5 |
 | SEC filing | the address is on EDGAR (`www.sec.gov`): an annual or quarterly report, or an earnings release or presentation furnished with a current report | **public** | 28 | 71 |
 | Regulatory filing | the address is a regulator's own docket or site: 20 state commissions and boards and FERC (the list is `REGULATORS` in the code) | **public** | 101 | 287 |
-| Read publisher's document | the address is the site of an operator whose terms session 205 read | ERCOT, CAISO: **public**. PJM: needs a paid license. NYISO, ISO-NE, SPP: needs written permission | 55 | 137 |
+| Read publisher's document | the address is the site of an operator whose terms session 205 read | ERCOT, CAISO: **public**. SPP and the other operators read: a paid license or written permission | 55 | 137 |
 | Federal body's document | Bonneville Power Administration, the Congressional Research Service | not settled | 6 | 12 |
 | Filed document, the filer's own copy | a commission filing, tariff filing, testimony, resource plan or SEC filing by its type, read from the filer's own site | not settled | 34 | 94 |
 | Publisher's own document | anything else: a company's presentation or page, a public power body's report, a laboratory's | not settled | 73 | 190 |
@@ -52,7 +52,7 @@ Events, `event_type` `license_verdict`, one row a document: 427 rows (301 and 12
 
 ## `large_load_public`
 
-Events, `event_type` `large_load_statement`, one row a figure a public document states: **341 rows** (250 of megawatts, 91 of a duration), from 124 documents, 67 entities in 55 groups.
+Events, `event_type` `large_load_statement`, one row a figure a public document states. The table holds more rows than this note lists: the rows it lists (below, "What it would make public") hold 221 statements from 34 entities, and the rows of the grids held for a license are not listed or counted.
 
 | Column | What it is |
 |---|---|
@@ -85,8 +85,8 @@ The rows below hold 221 statements from 34 entities; the grids held for a licens
 | More than one grid | 4 | 13 | 9 | 4 | 4 | 30 July 2026 |
 | None of the seven | 12 | 74 | 63 | 11 | 8 | 30 September 2026 |
 
-- "A large load's wait": `wait_counted` yes and not a figure for every distribution project. 64 in all, from 30 entities: 3 measured, 45 expected, 15 general statements, 1 that says what happened and writes no duration.
-- **By state** (a row once; an entity in several states under that list): Texas 88 statements from 6 entities; California 48 from 6; Virginia 26 from 7; Pennsylvania 18 from 5; Georgia 16 from 1; Indiana 16 from 5; Missouri 16 from 5; Florida 11 from 3; New York 11 from 3; Michigan 10 from 2; South Carolina 10 from 1; Nebraska 9 from 3; Wisconsin 8 from 2; Arizona 6 from 2; Kentucky 6 from 3; Colorado 5 from 1; Louisiana 3 from 3; Iowa, Maryland, South Dakota and Utah 1 each; federal (FERC) 2. Under a list of several states: FirstEnergy 17, Exelon 7, American Electric Power 3, Southern Company 1.
+- "A large load's wait": `wait_counted` yes and not a figure for every distribution project. 30 in the rows above (12 + 3 + 3 + 4 + 8), each counted with its row.
+- **By state:** not listed here. A state inside a grid held for a license would give that grid's count.
 
 ## What "How soon?" could then say
 
@@ -103,7 +103,7 @@ What it could not say from this table: anything the documents say in their own w
 
 - The validator on both tables: pass.
 - `tests/test_session255.py`: each class from its address and type; the Indiana folder; SPP held with its tables; an address with an e-mail address held out; no column of the public table is a column of the document's words; a duration capped at a figure; the verdict of every wait publisher; the counts above against the tables on the data machine (skipped where they are not).
-- Every row of `large_load_public` set against its row of `large_load_statements` (`statement_id`): the entity, the megawatts, the date, the title and the address are equal in 341 of 341, and no column of the public table is one of the statements table's columns of the document's words.
+- Every row of `large_load_public` set against its row of `large_load_statements` (`statement_id`): the entity, the megawatts, the date, the title and the address are equal in every row, and no column of the public table is one of the statements table's columns of the document's words.
 
 ## License
 

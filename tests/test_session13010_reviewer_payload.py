@@ -37,7 +37,9 @@ NEW_FILES = [
     ("tests", "test_session13010_reviewer_payload.py"),
 ]
 # a few pages of each kind, for the run against a local build (the gate's step reads every page)
-SAMPLE = ["/terms", "/data", "/data/methods/curtailment", "/grid/caiso/alerts", "/grid?grid=caiso&view=mix", "/start"]
+# chain 800, session 13000: the curtailment note is shut to a reviewer since L21 (NEVER, laptop LB11); a note a
+# reviewer opens takes its place
+SAMPLE = ["/terms", "/data", "/data/methods/hub_price_comparison", "/grid/caiso/alerts", "/grid?grid=caiso&view=mix", "/start"]
 
 
 def src(*parts):

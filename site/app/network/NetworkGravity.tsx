@@ -7,7 +7,10 @@
 // the map, hovering a circle names it and clicking it opens the same panel; no number is drawn here that the panel and
 // the other two shapes do not show. Colors are the brand's tokens (app/tokens.css), never a literal.
 import { useMemo, useState, type PointerEvent } from "react";
-import { GRAVITY, gravityLayout, type GravityLayout } from "@/lib/networkGravity";
+import { GRAVITY, gravityLayout, notDrawnWords, type GravityLayout } from "@/lib/networkGravity";
+// chain 800, session 13094 (the laptop's audit rows LA58, LA61): the note under the frame, word for word, in a Fold (look
+// B), and its count of what is not drawn computed from the snapshot's names (it was written out: "The 63 other ...")
+import { Fold } from "@/components/look";
 
 export function NetworkGravity({ gen, net, names, colorOf, pick, neighbours, onPick, held }: {
   /** the hour's net generation, MW, by EIA-930 code (the seven ISO grids and US48) */
@@ -23,6 +26,7 @@ export function NetworkGravity({ gen, net, names, colorOf, pick, neighbours, onP
   /** false outside the live week: generation by hour is held for the live week only, so nothing is drawn */
   held: boolean;
 }) {
+  const words = notDrawnWords([...names.keys()]);   // session 13094 (LA58)
   const [hover, setHover] = useState<{ id: string; x: number; y: number; right: boolean } | null>(null);
   const lay: GravityLayout = useMemo(() => gravityLayout(gen, net), [gen, net]);
   const { SIZE, D_MID } = GRAVITY;
@@ -80,10 +84,10 @@ export function NetworkGravity({ gen, net, names, colorOf, pick, neighbours, onP
         ) : null}
       </div>
       {/* session 299 (the owner's rulings 1a and 2c of 18 October 2026): the one source, with its break named; the pull's scale */}
-      <p className="border-t border-rule px-3 py-2 text-xs text-muted" data-gravity-note="1">
+      <div className="border-t border-rule px-3" data-gravity-fold="1"><Fold label="About this shape"><p className="m-0 max-w-[68ch] text-sm" data-gravity-note="1">
         Every circle is EIA-930&apos;s net generation, one source for all eight; CAISO&apos;s reads smaller and more pulled in since December 2025, when its EIA-930 generation by fuel broke (the Mix and Clean views draw California from CAISO&apos;s own supply by fuel from mid-December 2025; this shape does not).
-        A circle&apos;s pull follows the square root of its net imports over its generation, full at {Math.round(GRAVITY.S_FULL * 100)} percent, so a small importer moves visibly.{/* chain 800, hostile read G11: "(session 299; a straight line until then)" was an internal note */} The 63 other balancing authorities are not drawn.
-      </p>
+        A circle&apos;s pull follows the square root of its net imports over its generation, full at {Math.round(GRAVITY.S_FULL * 100)} percent, so a small importer moves visibly.{/* chain 800, hostile read G11: "(session 299; a straight line until then)" was an internal note */} {words.charAt(0).toUpperCase() + words.slice(1)} are not drawn.
+      </p></Fold></div>
     </div>
   );
 }

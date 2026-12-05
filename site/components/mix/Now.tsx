@@ -9,6 +9,9 @@ import { Legend, StackedArea, type Layer } from "@/components/StackedArea";
 import type { SeriesRow } from "@/lib/data";
 import { count, price } from "@/lib/format";
 import { STATES } from "@/lib/regions";
+// chain 800, session 13090 (the laptop's audit rows LA15, LA18, LA46): for a reviewer (decided by the caller on the server,
+// lib/internalview.ts) the storage group is folded into Other and the state group's name names no storage
+import { foldedKey, groupsFor } from "@/lib/reviewerfuels";
 
 export const MONTHLY = "state_generation_mix_monthly";
 export const LATEST = "eia930_generation_latest";
@@ -60,21 +63,22 @@ function pick(v: string | string[] | undefined, ok: (s: string) => boolean, fall
 }
 
 /** The "today so far" strip: the latest UTC day in eia930_generation_latest for one BA. */
-export function Today({ rows, label }: { rows: SeriesRow[]; label: string }) {
+export function Today({ rows, label, reviewer = false }: { rows: SeriesRow[]; label: string; reviewer?: boolean }) {
   if (!rows.length) return <Missing why={`EIA publishes fuel data a day or more after the hour, and no complete hour of ${label} is held yet.`} />;
   const day = rows.reduce((a, r) => (r.ts_utc > a ? r.ts_utc : a), "").slice(0, 10);
   const today = rows.filter((r) => r.ts_utc.slice(0, 10) === day);
   const hours = Array.from(new Set(today.filter((r) => r.variable === "net_generation_mw").map((r) => r.ts_utc))).sort();
   const total = today.filter((r) => r.variable === "net_generation_mw").reduce((a, r) => a + r.value, 0);
   const by = new Map<string, number>();
-  for (const r of today) if (r.variable !== "net_generation_mw") by.set(hourlyGroup(r.variable), (by.get(hourlyGroup(r.variable)) ?? 0) + r.value);
-  const pos = HOURLY_FUELS.map((f) => ({ ...f, mwh: by.get(f.key) ?? 0 })).filter((f) => f.mwh > 0);
+  for (const r of today) if (r.variable !== "net_generation_mw") { const k = foldedKey(hourlyGroup(r.variable), reviewer); by.set(k, (by.get(k) ?? 0) + r.value); }
+  const pos = groupsFor(HOURLY_FUELS, reviewer).map((f) => ({ ...f, mwh: by.get(f.key) ?? 0 })).filter((f) => f.mwh > 0);
   const last = hours[hours.length - 1];
   const entity = today[0].entity;
   return (
     <div>
-      <p className="mb-2 text-sm">
-        {day} (UTC), {hours.length} complete {hours.length === 1 ? "hour" : "hours"}, 00:00 to {new Date(Date.parse(last) + H).toISOString().slice(11, 16)} UTC:{" "}
+      {/* session 13090 (LA46): broken after "UTC:" and held to the measure, so the line is not 85 characters wide */}
+      <p className="mb-2 max-w-3xl text-sm">
+        {day} (UTC), {hours.length} complete {hours.length === 1 ? "hour" : "hours"}, 00:00 to {new Date(Date.parse(last) + H).toISOString().slice(11, 16)} UTC:<br />
         <Num check={`series_esum|${LATEST}|${entity}|net_generation_mw|${day}T00:00:00Z|${iso(Date.parse(`${day}T00:00:00Z`) + 24 * H)}`} raw={total}>
           {exact(total)}
         </Num>{" "}
@@ -93,7 +97,7 @@ export function Today({ rows, label }: { rows: SeriesRow[]; label: string }) {
   );
 }
 
-export function Hourly({ rows, table, label }: { rows: SeriesRow[]; table: string; label: string }) {
+export function Hourly({ rows, table, label, reviewer = false }: { rows: SeriesRow[]; table: string; label: string; reviewer?: boolean }) {
   const nh = new Map<string, number>();
   for (const r of rows) if (r.variable === "net_generation_mw") nh.set(r.ts_utc.slice(0, 10), (nh.get(r.ts_utc.slice(0, 10)) ?? 0) + 1);
   const days = Array.from(nh.entries()).filter(([, n]) => n === 24).map(([d]) => d).sort().slice(-7);
@@ -102,13 +106,13 @@ export function Hourly({ rows, table, label }: { rows: SeriesRow[]; table: strin
   const x: number[] = [];
   for (let t = t0; t < t1; t += H) x.push(t);
   const idx = new Map(x.map((t, i) => [t, i])); // by parsed time: Supabase writes "+00:00", not "Z"
-  const layers: Layer[] = HOURLY_FUELS.map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})`, values: new Array(x.length).fill(null) }));
+  const layers: Layer[] = groupsFor(HOURLY_FUELS, reviewer).map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})`, values: new Array(x.length).fill(null) }));
   const lk = new Map(layers.map((l) => [l.key, l]));
   for (const r of rows) {
     if (r.variable === "net_generation_mw") continue;
     const i = idx.get(Date.parse(r.ts_utc));
     if (i === undefined) continue;
-    const l = lk.get(hourlyGroup(r.variable))!;
+    const l = lk.get(foldedKey(hourlyGroup(r.variable), reviewer))!;
     l.values[i] = (l.values[i] ?? 0) + r.value;
   }
   const ticks = days.map((d) => Date.parse(`${d}T00:00:00Z`));
@@ -126,19 +130,21 @@ export function Hourly({ rows, table, label }: { rows: SeriesRow[]; table: strin
   );
 }
 
-export function Monthly({ rows, st }: { rows: SeriesRow[]; st: string }) {
+export function Monthly({ rows, st, reviewer = false }: { rows: SeriesRow[]; st: string; reviewer?: boolean }) {
   const months = Array.from(new Set(rows.map((r) => r.ts_utc))).sort();
   if (!months.length) return <Missing why={`No month of ${STATES[st]} is held.`} />;
   const x = months.map((m) => Date.parse(m));
   const idx = new Map(months.map((m, i) => [m, i]));
   const val = new Map(rows.map((r) => [`${r.variable}|${r.ts_utc}`, r.value]));
+  // session 13090 (LA18): EIA's group holds pumped storage among other sources; a reviewer reads its name without the word
+  const nameOf = (f: (typeof MONTHLY_FUELS)[number]) => (reviewer && f.key === "oil_and_other" ? "Oil, other gases and other" : f.label);
   const layers: Layer[] = MONTHLY_FUELS.map((f) => ({
     key: f.key,
-    label: f.label,
+    label: nameOf(f),
     color: f.color,
     values: months.map((m) => val.get(`${monthlyVar(f.key)}|${m}`) ?? null),
   }));
-  const present = MONTHLY_FUELS.filter((f) => rows.some((r) => r.variable === monthlyVar(f.key)));
+  const present = MONTHLY_FUELS.filter((f) => rows.some((r) => r.variable === monthlyVar(f.key))).map((f) => ({ ...f, label: nameOf(f) }));
   const lastM = months[months.length - 1];
   const lastYear = Number(lastM.slice(0, 4)) - (lastM.slice(5, 7) === "12" ? 0 : 1);
   // share columns: whole calendar years, and the latest 12 months

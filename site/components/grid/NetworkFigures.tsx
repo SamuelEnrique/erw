@@ -13,6 +13,8 @@ import { GRID_CHOICES, type GridChoice } from "@/lib/gridtool";
 import { gravityPanel, lower48Panel, networkPanel, type Fig } from "@/lib/gridKeys";
 import { GRAVITY_CENTER, GRAVITY_GRIDS } from "@/lib/networkGravity";
 import { TIE_SIDE_WORDS } from "@/lib/network";
+// chain 800, session 13094 (the laptop's audit row LA61; brand read B4): each section's grey note, word for word, in a Fold
+import { GridNote } from "@/components/grid/GridNote";
 
 const hourName = (t: string) => `${t.slice(0, 10)} ${t.slice(11, 13)}:00 UTC`;
 
@@ -34,23 +36,22 @@ export function NetworkFigures({ snap, hour, grid, live }: { snap: Snapshot; hou
     const rows = lower48Panel(snap, ISO_GRIDS.map((g) => g.ba), hour);
     return (
       <div data-grid-panel={panel} className="mt-8">
-        <ToolSection title={`The seven grids, the hour shown (${hourName(hour)})`}
-          note={`Net export, MW: the sum of a grid's reporting ties in the hour the network opens on, signed from its side, ${TIE_SIDE_WORDS}; a negative number is a net import. Hover a figure for its table, filter, hour and the snapshot's refresh.`}>
+        <ToolSection title={`The seven grids, the hour shown (${hourName(hour)})`}>
           <ToolTable caption="Net exchange of the seven grids in the hour the network shows" minWidth={380} head={["Grid", "Net export, MW", "Ties reporting"]}
             rows={rows.map((r) => ({ key: r.ba, cells: [
               ISO_GRIDS.find((g) => g.ba === r.ba)!.label,
               r.net ? <F key="n" f={r.net} /> : <span key="n" className="text-muted">no tie reported</span>,
               <F key="c" f={r.count} />,
             ] }))} />
-        </ToolSection>
+          <GridNote label="How these figures are signed" mark="network-us48">{`Net export, MW: the sum of a grid's reporting ties in the hour the network opens on, signed from its side, ${TIE_SIDE_WORDS}; a negative number is a net import. Hover a figure for its table, filter, hour and the snapshot's refresh.`}</GridNote>
+      </ToolSection>
       </div>
     );
   }
   const p = networkPanel(snap, grid.ba, hour, live.demand[grid.ba]);
   return (
     <div data-grid-panel={panel} className="mt-8">
-      <ToolSection title={`${grid.label}, the hour shown (${hourName(hour)})`}
-        note={`The figures the network draws for ${grid.label} in the hour it opens on, from the same snapshot. A tie's flow is signed from ${grid.label}'s side: positive, power left the grid. Hover a figure for its table, filter, hour and the snapshot's refresh.`}>
+      <ToolSection title={`${grid.label}, the hour shown (${hourName(hour)})`}>
         {p.ties.length ? (
           <>
             <p className="mb-3 max-w-3xl text-sm">
@@ -65,6 +66,7 @@ export function NetworkFigures({ snap, hour, grid, live }: { snap: Snapshot; hou
               ] }))} />
           </>
         ) : <NoData what={`${grid.label}'s ties`} reason={`the snapshot holds no flow for ${grid.ba} in the hour starting ${hourName(hour)}`} />}
+        <GridNote label="How these figures are signed" mark="network-grid">{`The figures the network draws for ${grid.label} in the hour it opens on, from the same snapshot. A tie's flow is signed from ${grid.label}'s side: positive, power left the grid. Hover a figure for its table, filter, hour and the snapshot's refresh.`}</GridNote>
       </ToolSection>
     </div>
   );
@@ -74,8 +76,7 @@ export function GravityFigures({ snap, hour, grid, live }: { snap: Snapshot; hou
   const g = gravityPanel(snap, GRAVITY_GRIDS.map((x) => x.id), GRAVITY_CENTER, hour, live.generation);
   return (
     <div data-grid-panel={`grid_gravity_${grid.slug}`} className="mt-8">
-      <ToolSection title={`What the gravity shape draws, the hour shown (${hourName(hour)})`}
-        note={<>Each circle&apos;s area follows the grid&apos;s net generation; its pull toward the center, its net import over its reporting ties as a percent of that generation (a negative number: a net export, pushed out). The Lower 48&apos;s generation sets the scale{g.center ? <>: <F f={g.center} /> MW</> : <>; it is not held for the hour</>}. Hover a figure for its table, filter, hour and the snapshot&apos;s refresh.</>}>
+      <ToolSection title={`What the gravity shape draws, the hour shown (${hourName(hour)})`}>
         <ToolTable caption="The seven grids in the gravity shape, the hour shown" minWidth={460} head={["Grid", "Net generation, MW", "Net import, MW", "Import, percent of generation"]}
           rows={g.rows.map((r) => ({ key: r.ba, highlight: r.ba === grid.ba, cells: [
             GRAVITY_GRIDS.find((x) => x.id === r.ba)!.label,
@@ -83,6 +84,7 @@ export function GravityFigures({ snap, hour, grid, live }: { snap: Snapshot; hou
             r.net ? <F key="n" f={r.net} /> : <span key="n" className="text-muted">no tie reported</span>,
             r.share ? <F key="s" f={r.share} /> : <span key="s" className="text-muted">none</span>,
           ] }))} />
+        <GridNote label="How the shape is drawn" mark="gravity">{<>Each circle&apos;s area follows the grid&apos;s net generation; its pull toward the center, its net import over its reporting ties as a percent of that generation (a negative number: a net export, pushed out). The Lower 48&apos;s generation sets the scale{g.center ? <>: <F f={g.center} /> MW</> : <>; it is not held for the hour</>}. Hover a figure for its table, filter, hour and the snapshot&apos;s refresh.</>}</GridNote>
       </ToolSection>
     </div>
   );

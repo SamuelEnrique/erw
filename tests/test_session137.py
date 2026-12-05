@@ -95,7 +95,8 @@ class TheComponent(unittest.TestCase):
         self.assertIn("<AskForm grid={grid.slug} initial={q}", ask)
         # the page's sections, in the Now view (session 237: "Right now: demand" leads, under the tool's sentence and numbers)
         titles = re.findall(r'<Section title="([^"]+)"', page)
-        self.assertEqual(titles[:2], ["Right now: demand", "Who runs this grid"])
+        # chain 800, session 13090 (the laptop's audit row LA32): "Right now" stood over an older hour than the headline's
+        self.assertEqual(titles[:2], ["Today so far: demand", "Who runs this grid"])
         self.assertIn("<AskErcotLink context=", page)
 
     def test_a_chart_is_drawn_only_for_the_forms_that_call_for_one(self):

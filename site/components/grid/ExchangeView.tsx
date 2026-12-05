@@ -16,14 +16,21 @@ import { shown } from "@/lib/format";
 import { GRID_CHOICES, gridHref, type GridChoice } from "@/lib/gridtool";
 import { TIE_SIDE_WORDS, fetchHourly, netExports, pickSnapshot, tiesAt, topExporter } from "@/lib/network";
 import { completeHour } from "@/lib/networkV3";
-import { attempt } from "@/lib/supabase";
+import { HOURLY, attempt } from "@/lib/supabase";
+// chain 800, session 13094 (the laptop's audit rows LA57, LA58, LA61): the snapshot read as the network above it reads it
+// (one read: the same request kept an hour, so the two blocks name the same hour and figures); the seven grids' exchange
+// written as the gravity table above writes it, a net import (one sign); each section's grey note in a Fold, the chart's
+// in its hover tip; the operators abroad not called balancing authorities
+import { GridNote } from "@/components/grid/GridNote";
+import { Tip } from "@/components/tool/ToolPage";
 
 const committed = snapJson as unknown as Snapshot;
 const hourName = (t: string) => `${t.slice(0, 10)} ${t.slice(11, 13)}:00 UTC`;
 
 export async function ExchangeView({ grid }: { grid: GridChoice }) {
-  // read on each request: the hourly refresh may revise an hour, and a number shown must be the object's own
-  const { snap } = pickSnapshot(await fetchHourly(0), committed);
+  // session 13094 (LA57): read as NetworkView reads it, kept an hour (it was read on each request, fetchHourly(0), so the
+  // two blocks of the Gravity tab could name different hours after an hourly refresh)
+  const { snap } = pickSnapshot(await fetchHourly(HOURLY), committed);
   const complete = completeHour(snap.hours, snap.links);
   const hour = complete.hour ?? snap.hours[snap.hours.length - 1];
   const nameOf = (id: string) => snap.nodes.find((n) => n.id === id)?.name ?? id;
@@ -41,16 +48,17 @@ export async function ExchangeView({ grid }: { grid: GridChoice }) {
         <p className="mb-6 max-w-3xl text-base leading-relaxed">
           {/* session 10205 (Grid audit, finding 1): the Lower 48 is not the sum of the seven grids (they carry about two thirds of its demand), and its own exchange is with Canada and Mexico alone */}
           The Lower 48 holds these seven grids and the other balancing authorities of the lower 48 states; what they trade with one another cancels inside it, so its own exchange is with Canada and Mexico alone. Here is what each of the seven grids sent out or took in over its ties in the hour starting {hourName(hour)}.
-          {top ? <> The largest net exporter among all {snap.nodes.length} balancing authorities was {nameOf(top.id)}, with <Num check={`net|topexport|${hour}`} raw={top.mw}>{shown(top.mw)}</Num> MW.</> : null}
+          {top ? <> The largest net exporter among all {snap.nodes.length} operators of the network (the US authorities and their neighbours abroad) was {nameOf(top.id)}, with <Num check={`net|topexport|${hour}`} raw={top.mw}>{shown(top.mw)}</Num> MW.</> : null}
         </p>
-        <ToolSection title="The seven grids, that hour" note={`Net export, MW: the sum of a grid's reporting ties, signed from its side, ${TIE_SIDE_WORDS}. A negative number is a net import.`}>
-          <ToolTable caption="Net export of the seven grids in the hour" minWidth={360} head={["Grid", "Net export, MW", "Ties reporting"]}
+        <ToolSection title="The seven grids, that hour">
+          <ToolTable caption="Net import of the seven grids in the hour" minWidth={360} head={["Grid", "Net import, MW", "Ties reporting"]}
             rows={isos.map((g) => ({ key: g.slug, cells: [
               <Link key="g" href={gridHref(g.slug, "gravity")}>{g.label}</Link>,
-              <Num key="n" check={`net|export|${g.ba}|${hour}`} raw={net.get(g.ba)!}>{shown(net.get(g.ba)!)}</Num>,
+              <Num key="n" check={`net|import|${g.ba}|${hour}`} raw={-net.get(g.ba)! || 0}>{shown(-net.get(g.ba)! || 0)}</Num>,
               <Num key="t" check={`net|ties|${g.ba}|${hour}`} raw={tiesAt(snap, g.ba, hour).length}>{shown(tiesAt(snap, g.ba, hour).length)}</Num>,
             ] }))} />
-        </ToolSection>
+          <GridNote label="How these figures are signed" mark="exchange-us48">{`Net import, MW: the sum of a grid's reporting ties, signed toward it (as the gravity table above signs it), ${TIE_SIDE_WORDS}. A negative number is a net export.`}</GridNote>
+      </ToolSection>
         <p className="mb-6 text-sm"><Link href={gridHref(grid.slug, "network")}>See every tie on the network</Link>.</p>
         {source}
       </div>
@@ -90,7 +98,7 @@ export async function ExchangeView({ grid }: { grid: GridChoice }) {
         </HeadlineRow>
       ) : null}
 
-      <ToolSection title="Each neighbour, that hour" note={`Flow over the tie, MW, signed from this grid's side (a positive number left the grid, a negative one came in), ${TIE_SIDE_WORDS}.`}>
+      <ToolSection title="Each neighbour, that hour">
         {ties.length ? (
           <ToolTable caption={`${grid.label}'s ties in the hour`} minWidth={420} head={["Neighbour", "Flow, MW", "Direction"]}
             rows={ties.map((t) => ({ key: t.other, cells: [
@@ -99,15 +107,16 @@ export async function ExchangeView({ grid }: { grid: GridChoice }) {
               t.mw > 0 ? "out" : t.mw < 0 ? "in" : "none",
             ] }))} />
         ) : <NoData what={`${grid.label}'s ties`} reason={`the snapshot holds no flow for ${ba} in the hour starting ${hourName(hour)}`} />}
+        <GridNote label="How these figures are signed" mark="exchange-ties">{`Flow over the tie, MW, signed from this grid's side (a positive number left the grid, a negative one came in), ${TIE_SIDE_WORDS}.`}</GridNote>
       </ToolSection>
 
       {week.length ? (
-        <ChartFrame title="Net export, hour by hour over the week" note={`The sum of ${grid.label}'s reporting ties in each hour of the network's live week, ${hourName(snap.hours[0])} to ${hourName(snap.hours[snap.hours.length - 1])}. Above zero the grid sent power out; below, it took power in.`}>
+        <ChartFrame title="Net export, hour by hour over the week" tip={<Tip label="this chart" id="exchange-week">{`The sum of ${grid.label}'s reporting ties in each hour of the network's live week, ${hourName(snap.hours[0])} to ${hourName(snap.hours[snap.hours.length - 1])}. Above zero the grid sent power out; below, it took power in.`}</Tip>}>
           <LineChart lines={[{ label: "Net export", color: "accent", points: week }]} unit="MW" height={240} ariaLabel={`${grid.label} net export by hour over the latest week`} />
         </ChartFrame>
       ) : null}
 
-      <ToolSection title="Over the last twelve months" note={s ? `${s.months[0]} to ${s.months.at(-1)}: ${s.daysHeld} days held, ${s.daysLeftOut} left out. Here a positive number is a net import: the neighbour supplied the grid. The share is of the grid's demand over the same months.` : undefined}>
+      <ToolSection title="Over the last twelve months">
         {!sup ? <NoData what="the twelve months" reason="a share needs the grid's demand, which the warehouse holds for the seven grids only" />
           : !sup.ok ? <NoData what="the twelve months" reason={sup.reason} />
           : !s ? <NoData what="the twelve months" reason={`${SUPPLY_TABLE} holds no whole month for ${ba}`} /> : (
@@ -127,6 +136,7 @@ export async function ExchangeView({ grid }: { grid: GridChoice }) {
                 ] }))} />
             </>
           )}
+        {s ? <GridNote label="The months and the sign" mark="exchange-months">{s ? `${s.months[0]} to ${s.months.at(-1)}: ${s.daysHeld} days held, ${s.daysLeftOut} left out. Here a positive number is a net import: the neighbour supplied the grid. The share is of the grid's demand over the same months.` : undefined}</GridNote> : null}
       </ToolSection>
       <p className="mb-6 text-sm"><Link href={gridHref(grid.slug, "network")}>See these ties on the network, and trace the power two steps back</Link>.</p>
       {source}
