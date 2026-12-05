@@ -5,7 +5,7 @@ import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
 import { sourceLicense } from "./sourceLicense";
-import { toolHeldSource } from "@/lib/about";
+import { toolHeldSource } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set)
 
 export const metadata: Metadata = { title: "Terms" };
 
