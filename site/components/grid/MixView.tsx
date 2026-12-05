@@ -11,6 +11,8 @@ import { ALL_GRIDS, FACTORS, MAX_GRIDS, NO_GRID_CHOICE, SEASON_NAMES, VIEWS, fil
 import { gridHref } from "@/lib/gridtool";
 import { BAS, STATES } from "@/lib/regions";
 import { attempt } from "@/lib/supabase";
+import { internalRequest } from "@/lib/internalview";   // chain 800, session 13060 (row LA28): the held grids' chips and options
+import { HELD_GRID } from "@/lib/reviewer";
 
 // Session 133: the energy mix, one page at one address. It holds what /mix (session 18), /mix/v2 (94), /mix/clean (122)
 // and /mix/stress (123) showed, as views of this page (those addresses redirect here: next.config.ts; their pages are
@@ -26,8 +28,11 @@ import { attempt } from "@/lib/supabase";
 
 const METHOD = "/data/methods/generation_mix_hourly";
 
-function Controls({ c }: { c: Choice }) {
+async function Controls({ c }: { c: Choice }) {
   const use = gridUse(c.view);
+  // chain 800, session 13060 (the laptop's audit row LA28): the held grids' chips, names and addresses, are left out on
+  // the server for any request but the internal view's (they were in a reviewer's page source, hidden by CSS only)
+  const grids = (await internalRequest()) ? GRIDS : GRIDS.filter((g) => !HELD_GRID.test(g.slug));
   const every = c.shown.length === ALL_GRIDS.length;
   const first = c.grids[0];
   const years = (() => {
@@ -43,13 +48,13 @@ function Controls({ c }: { c: Choice }) {
   return (
     <div className="mb-5 grid gap-1.5 border-y border-rule py-2" data-controls="1">
       {use === "compare" ? (
-        <Chips label="Select grids" items={GRIDS.map((g) => { const on = c.grids.includes(g.slug); const full = !on && c.grids.length >= MAX_GRIDS;
+        <Chips label="Select grids" items={grids.map((g) => { const on = c.grids.includes(g.slug); const full = !on && c.grids.length >= MAX_GRIDS;
           return { key: g.slug, label: g.name, on, off: full, title: full ? `Up to ${MAX_GRIDS} grids at once: take one off first.` : on && c.grids.length === 1 ? "The last grid stays." : undefined, href: hrefOf(c, { grids: toggled(c.grids, g.slug) }) }; })} />
       ) : use === "filter" ? (
-        <Chips label="Select grids" items={GRIDS.map((g) => { const on = c.shown.includes(g.slug);
+        <Chips label="Select grids" items={grids.map((g) => { const on = c.shown.includes(g.slug);
           return { key: g.slug, label: g.name, on, title: every ? `Show ${g.name} alone.` : on && c.shown.length === 1 ? "Show every grid again." : undefined, href: hrefOf(c, { shown: filtered(c.shown, g.slug) }) }; })} />
       ) : (
-        <Chips label="Select grids" items={GRIDS.map((g) => ({ key: g.slug, label: g.name, on: false, off: true, title: NO_GRID_CHOICE, href: "" }))} />
+        <Chips label="Select grids" items={grids.map((g) => ({ key: g.slug, label: g.name, on: false, off: true, title: NO_GRID_CHOICE, href: "" }))} />
       )}
       {c.view === "day" ? (
         <>
@@ -110,7 +115,7 @@ async function NowView({ c }: { c: Choice }) {
             <span className="flex flex-col text-xs text-muted" data-now-grids={c.shown.join(",")}>Grid operator (hourly)
               <span className="mt-1 cursor-help border border-rule/60 px-2 py-1 text-sm" title="The grids chosen above are drawn; choose every grid again to use this list.">{chosen.map((b) => b.label).join(", ")}</span></span>
           </>
-        ) : <AutoSubmitSelect name="ba" label="Grid operator (hourly)" value={ba.code} options={BAS.map((b) => ({ value: b.code, label: b.label }))} />}
+        ) : <AutoSubmitSelect name="ba" label="Grid operator (hourly)" value={ba.code} options={((await internalRequest()) ? BAS : BAS.filter((b) => !HELD_GRID.test(b.code))).map((b) => ({ value: b.code, label: b.label }))} />}
         <AutoSubmitSelect name="state" label="State (monthly)" value={st} options={Object.entries(STATES).map(([k, v]) => ({ value: k, label: v }))} />
         <button type="submit" className="border border-rule bg-panel px-3 py-1 text-sm">Show</button>
       </form>

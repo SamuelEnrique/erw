@@ -47,7 +47,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, held_grid_codes, now_iso, read_table
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, held_grid_codes, now_iso, read_table
 
 NAME = "impact_study"
 TITLE = "IMPACT OF AN EVENT ON A SERIES"
@@ -418,7 +418,7 @@ def card_title(params):
 def card(rows, params, meta):
     u, W = meta["unit"], meta["window"]
     words = {"series": meta["series_words"], "control": meta["control_words"], "date": meta["date_words"] or "no date", "window": f"{W} days before and after"}
-    head = [f"Energy Research Warehouse (ERW): analysis {NAME}: {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+    head = [f"Energy Research Warehouse (ERW): analysis {NAME}: {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
             "Rows: one per day from 3 windows before the date to the window's last day: t (days from the date); period (lead or before or after); after; in_window; "
             "series_value; control_value; diff (series minus control)",
             f"Series: {meta['series_words']} ({meta['series_table']}); control: {meta['control_words']} ({meta['control_table']}); date {meta['date']}; window {W} days"]

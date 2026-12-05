@@ -20,7 +20,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
 
 NAME = "peak_hour_moved"
 TITLE = "THE PEAK HOUR MOVED"
@@ -228,7 +228,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n,
         "source_line": "Source: ERCOT and CAISO OASIS real-time prices; EIA-860M; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per grid, local year and hour of the day: the percent of the year's days whose highest hourly real-time price fell in that hour; "
                        "the year's days, median peak hour, percent of days peaking 17:00 to 21:59 and 10:00 to 15:59 (repeated on each hour row); solar MW at year end",
                        "A blank is a year the warehouse does not hold for that grid. Sources: " + ", ".join(TABLES)],

@@ -32,7 +32,7 @@ import os
 
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table
 
 NAME = "queue_divorce"
 TITLE = "TILL QUEUE DO US PART"
@@ -168,7 +168,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n, "cdc": CDC,
         "source_line": "Source: Berkeley Lab Queued Up (2026 edition), ERW table lbnl_interconnection_queue; CDC/NCHS FastStats (public domain).",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        f"Rows: one per technology (and all), requests of {y0} to {y1} in Berkeley Lab's Queued Up: requested GW and the GW and percent of MW by status; "
                        "the GW whose request ended (withdrawn or operational) and the percent of it withdrawn",
                        f"CDC/NCHS FastStats marriage and divorce rates per 1,000 population ({CDC['year']}), {CDC['url']}; sources: lbnl_interconnection_queue"],

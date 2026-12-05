@@ -95,9 +95,13 @@ export function chartOf(t: Trend | null | undefined): ChartData | null {
     .map((r) => ({ cat: r[c.category], vals: cols.map((i) => numeric(r[i], unit)) }))
     .filter((r) => typeof r.cat === "string" && r.cat.trim() !== "" && r.vals.some((v) => v !== null));
   if (!kept.length) return null;
+  // session 13514 (window 1's look B of /thesis, 5 December 2026): a yearly series comes as "1997-01-01", and 29 such
+  // labels collided at 1280 px on the transmission showcase report; when every category is a 1 January, the year alone
+  const cats = kept.map((r) => (r.cat as string).trim());
+  const yearly = cats.every((x) => /^\d{4}-01-01$/.test(x));
   return {
     kind: c.kind, title: str(c.title) || str(t?.title), unit,
-    categories: kept.map((r) => (r.cat as string).trim()),
+    categories: yearly ? cats.map((x) => x.slice(0, 4)) : cats,
     series: cols.map((i, k) => ({ name: str(columns[i]) || `Column ${i + 1}`, data: kept.map((r) => r.vals[k]) })),
   };
 }

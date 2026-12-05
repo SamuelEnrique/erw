@@ -21,7 +21,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, ols_hc1, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, ols_hc1, read_table, to_utc
 
 NAME = "batteries_curtailment"
 TITLE = "BY HOW MUCH DO BATTERIES CUT CURTAILMENT"
@@ -173,7 +173,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n, "effect_table": table,
         "source_line": "Source: CAISO production and curtailment report; CAISO Today's Outlook (storage, fuel source); ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per Pacific day: curtailed MWh (as counted), solar and wind curtailed, battery charging and discharging MWh, solar generation MWh, intervals and hours held",
                        "Sources: " + ", ".join(TABLES) + f". Pearson r of curtailed_mwh with charging_mwh over these rows: {n['corr_curtailed_charging']:.6f} "
                        f"(r squared {n['corr_squared']:.6f}, the R2 of the charging-alone fit)"],

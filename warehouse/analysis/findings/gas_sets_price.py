@@ -15,7 +15,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
 
 NAME = "gas_sets_price"
 TITLE = "GAS SETS THE PRICE LESS OFTEN?"
@@ -211,7 +211,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n, "placeholders": PLACEHOLDERS,
         "source_line": "Source: ERCOT, CAISO OASIS and SPP real-time prices; EIA Henry Hub spot; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per grid and local year: held hours and the percent of them with the real-time price below heat rate x Henry Hub (6.5, 7.0, 8.0)",
                        "A blank is a year the warehouse does not hold for that grid. Sources: " + ", ".join(TABLES)],
     }

@@ -191,6 +191,14 @@ class TheCacheIsKept(unittest.TestCase):
         readers_full = {"app/internal/full/[...path]/page.tsx"}
         self.assertIn("export const dynamic = \"force-dynamic\";", files["app/internal/full/[...path]/page.tsx"])
         allowed = allowed | readers_full
+        # chain 800, session 13060 (the laptop's audit rows LA28, LA29 and LA48): the Mix view's controls leave the held
+        # grids' chips and options out for any request but the internal view's (MixView is reached from /grid alone, drawn
+        # for each request already); and the internal view's forms of two files the Grid tool fetches, route handlers
+        # under /internal drawn for each request (force-dynamic), whose reviewer's forms stay made once at build
+        readers_13060 = {"components/grid/MixView.tsx", "app/internal/full/grid/authority/[code]/route.ts", "app/internal/full/grid/story/[event]/route.ts"}
+        for f in readers_13060 - {"components/grid/MixView.tsx"}:
+            self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
+        allowed = allowed | readers_13060
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)
         # and the components that read it are reached from /grid alone, which is drawn for each request already

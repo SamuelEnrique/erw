@@ -59,8 +59,9 @@ export type Snapshot = { built: string; window: [string, string]; hours: string[
 /** Session 68: a historical story (warehouse/derived/network_stories.py). */
 export type Story = { event: string; title: string; focus: string; tz: string; window: [string, string]; hours: string[]; built: string; rule: string;
   links: NetLink[]; demand: Record<string, (number | null)[]>; intensity: Record<string, Record<string, number>>; intensity_days: string[];
-  batteries: Record<string, (number | null)[]>; hub_prices: Record<string, (number | null)[]>;
-  missing: { link_hours: number; link_hours_from_other_side: number; demand_hours: number; left_out_bas: string[]; nodes_without_demand: string[]; batteries_reported: string[] } };
+  /** session 13062 (row LA48): absent from the reviewer's form of the story (app/grid/story) */
+  batteries?: Record<string, (number | null)[]>; hub_prices: Record<string, (number | null)[]>;
+  missing: { link_hours: number; link_hours_from_other_side: number; demand_hours: number; left_out_bas: string[]; nodes_without_demand: string[]; batteries_reported?: string[] } };
 /** Session 68: the live week's extras, read by the page from Supabase and aligned to the snapshot's hours. */
 export type LiveExtras = { batteries: Record<string, (number | null)[]>; batterySource: Record<string, string>; prices: Record<string, (number | null)[]>;
   priceKind: Record<string, string>; demand: Record<string, (number | null)[]>;
@@ -76,9 +77,12 @@ const LOCAL_TZ: Record<string, string> = { CISO: "America/Los_Angeles", ERCO: "A
 // EIA's regional sums, which report interchange like balancing authorities but are not drawn
 const EIA_REGIONS = new Set(["CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX", "US48", "CAN", "MEX"]);
 const BATTERY_PAGE: Record<string, string> = { ERCO: "ercot", CISO: "caiso" };
+// chain 800, session 13062 (the laptop's audit row LA48): a story is read at /grid/story/<event> (app/grid/story), which
+// leaves its batteries out for any browser but the internal view's (the proxy sends that one the file whole); the file
+// itself, public/network/story_<event>.json, answers 404 to any other browser (proxy.ts HELD_FILES)
 const STORIES: Record<string, { label: string; file: string }> = {
-  uri_2021: { label: "Texas during Uri", file: "/network/story_uri_2021.json" },
-  east_heat_2025: { label: "The June 2025 heat", file: "/network/story_east_heat_2025.json" },
+  uri_2021: { label: "Texas during Uri", file: "/grid/story/uri_2021" },
+  east_heat_2025: { label: "The June 2025 heat", file: "/grid/story/east_heat_2025" },
 };
 
 /** Green (the lowest held) through fog (the middle of the held range) to cardinal (the highest) for carbon intensity,
@@ -407,10 +411,10 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       kind: "story", key: event, title: `${s.title}, ${s.window[0]} to ${s.window[1]}`, hours: s.hours, links: s.links,
       intensity: (id, h) => s.intensity[id]?.[dayOf(s.hours[h])] ?? null,
       demand: (id, h) => s.demand[id]?.[h] ?? null,
-      battery: (id, h) => s.batteries[id]?.[h] ?? null, batteryReported: (id) => !!s.batteries[id], batterySource: () => "EIA-930",
+      battery: (id, h) => s.batteries?.[id]?.[h] ?? null, batteryReported: (id) => !!s.batteries?.[id], batterySource: () => "EIA-930",
       price: (id, h) => unheld(id, s.hub_prices[id]?.[h]), priceKind: () => "real time",
       note: `${s.missing.link_hours.toLocaleString("en-US")} pair-hours not reported by either side (left blank); ${s.missing.link_hours_from_other_side.toLocaleString("en-US")} read from the other side's report; ${s.missing.demand_hours.toLocaleString("en-US")} hours of demand not reported. Not drawn (no place in today's network): ${s.missing.left_out_bas.filter((b) => !EIA_REGIONS.has(b)).join(", ") || "none"}.`,
-      batteryNote: `Batteries reported for this period: ${s.missing.batteries_reported.length ? s.missing.batteries_reported.join(", ") : "none"}.`,
+      batteryNote: `Batteries reported for this period: ${s.missing.batteries_reported?.length ? s.missing.batteries_reported.join(", ") : "none"}.`,
     };
     setView(v); setRange([0, s.hours.length]); setHour(0); setPick(snap.nodes.find((n) => n.id === s.focus) ?? null); focusOn(s.focus); setPlaying(play);
     return s;

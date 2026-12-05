@@ -378,7 +378,7 @@ export const COMPARE_DECISIONS: Decision[] = [
   { key: "day-spread", session: "session 96",
     text: "The day spread is taken on the average day of the window: the mean price of each local hour of the day, then the mean of its four dearest hours less the mean of its four cheapest, which need not be next to each other.",
     def: "Four dearest less four cheapest hours of the average day.",
-    source: "docs/methods/hub_price_comparison.md, \"The measures\": what four hours of storage could shift on an average day." },
+    source: "docs/methods/hub_price_comparison.md, \"The measures\": the gap between the dearest and the cheapest hours of an average day." },
   { key: "carbon", session: "session 96",
     text: "The carbon intensity beside a hub is its grid's average generation by day, the same figure for every hub of a grid, not the marginal plant's and not the hub's own.",
     def: "The grid's average carbon intensity of generation.",

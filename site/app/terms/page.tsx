@@ -5,10 +5,9 @@ import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
 import { sourceLicense } from "./sourceLicense";
-import { toolHeldSource } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set)
+import { registryListed } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set); session 13516 (LB35): the one rule with /data
 import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
 import { repoHref } from "@/lib/repolinks";
-import { heldRegistryRow } from "@/lib/toolheld";  // chain 805, session 13512 (LB7, LB10)
 import { NEVER } from "@/lib/reviewer";  // an import-free module (test 408)
 
 // Chain 805, session 13512 (laptop audit LB7): a report's link to a method note the site shuts to a reviewer (NEVER on
@@ -28,8 +27,9 @@ export default function Terms() {
   const news = DOCS.sources.filter((s) => s.report.startsWith("news stories"));
   // session 12410 (window 1's reviewer walk): the battery tool's own source (erw:battery_stack) is not listed (lib/about.ts)
   // chain 805, session 13512 (laptop audit LB7, LB10): nor a battery, storage or shoulder-hours source, nor the seller's
-  // (lib/toolheld.ts heldRegistryRow)
-  const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories") && !toolHeldSource(s.source) && !heldRegistryRow(s)).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  // (lib/toolheld.ts heldRegistryRow); session 13516 (LB35): nor the ERW's own model usage, by the one rule /data reads
+  // (lib/toolheld.ts registryListed), so that the two pages count the same rows
+  const data = DOCS.sources.filter(registryListed).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
   // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
   const verdicts = DOCS.license_verdicts ?? [];
   // chain 800, session 13012 (Samuel's word of 5 December 2026, P8: no repository link in a reviewer's view): the page is

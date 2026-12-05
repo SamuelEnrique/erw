@@ -124,7 +124,6 @@ approves it by taking the table's line out of `HELD`; its next build then applie
 |---|---|---|---|
 | `eia930_demand_growth` | Adjusted demand | A, B | Applied (session 97) |
 | `generation_mix_hourly_profile`, `generation_mix_records` | Adjusted demand; generation by fuel | A, B on demand; its own sum test on generation | Applied (session 103) |
-| `shoulder_hours_monthly` | Adjusted demand | A, B | Applied (session 103) |
 | the network's replay (`site/public/network/daily_*.json`) | daily interchange; daily demand | C; a band of its own on daily demand | Applied (sessions 93, 109) |
 | `carbon_intensity_hourly`, `_daily`, `_monthly` | demand and net generation as reported | A, B; the hydro gap; California's late hours | **Applied** (held until Samuel's ruling of 30 November 2026) |
 | `cost_of_power_monthly`, `cost_of_power_carbon` | demand as weights; net generation | A, B | **Applied** (held until Samuel's ruling of 30 November 2026) |

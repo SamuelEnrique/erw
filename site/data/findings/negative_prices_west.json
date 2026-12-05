@@ -290,7 +290,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding negative_prices_west, HOURS BELOW ZERO, HUB BY HUB",
-  "Computed 2026-12-04T21:35:15Z by warehouse/analysis/findings/negative_prices_west.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-12-04T21:35:15Z by warehouse/analysis/findings/negative_prices_west.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per hub and local year: held hours, hours with a negative mean real-time price, their share, negative 15-minute intervals and held intervals, first and last day held",
   "A blank is a year the warehouse does not hold for that hub. Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, iso_hub_prices_history"
  ],
@@ -342,7 +342,7 @@
   "python": "negative_prices_west.py",
   "stata": "negative_prices_west.do"
  },
- "csv_sha256": "5cdc344e2a3f9baa55c10bb7d140da1baf546605fdbcd0ee28ad3c3251a9cd01",
+ "csv_sha256": "bbb574ae60254db28ceb0476b3ac6bd61fe2026ada0e0067beea45daadda994a",
  "statistics": {
   "session": 361,
   "round": {

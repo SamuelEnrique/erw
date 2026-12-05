@@ -293,7 +293,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding gas_sets_price, GAS SETS THE PRICE LESS OFTEN?",
-  "Computed 2026-12-04T21:34:41Z by warehouse/analysis/findings/gas_sets_price.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-12-04T21:34:41Z by warehouse/analysis/findings/gas_sets_price.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per grid and local year: held hours and the percent of them with the real-time price below heat rate x Henry Hub (6.5, 7.0, 8.0)",
   "A blank is a year the warehouse does not hold for that grid. Sources: ercot_all_hub_prices_history, iso_hub_prices_history, iso_rtm_hub_prices, eia_fuel_spot_prices"
  ],
@@ -332,7 +332,7 @@
   "python": "gas_sets_price.py",
   "stata": "gas_sets_price.do"
  },
- "csv_sha256": "cb2dbc756fc8b32f30615aedc1d0c93e6b279189124a22f8191a8ec4e3b2bee0",
+ "csv_sha256": "01e2baefaf1422b3827053137423bb65706e88ff26605446792090d6799467be",
  "statistics": {
   "session": 361,
   "round": {
