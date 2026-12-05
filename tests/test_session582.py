@@ -119,7 +119,11 @@ class TheCarbonFile(unittest.TestCase):
         hours = [r for r in rows if r[0] == "hour"]
         self.assertEqual(len(months) + len(hours), len(rows))
         m = re.search(r"kind month, one per month held of carbon_intensity_monthly \((\d+) rows, (\d{4}-\d\d) to (\d{4}-\d\d)\); "
-                      r"kind hour, one per hour of carbon_intensity_hourly the live set holds \((\d+) rows, (\S+) to (\S+) UTC", lines[2])
+                      r"kind hour, one per hour of carbon_intensity_hourly the live set holds "
+                      # chain 800: since session 10000 (26 November 2026) the hours end where the hourly price file's end, and
+                      # the header says so; the file was first rebuilt with that header on 5 December (the D14 mend)
+                      r"(?:up to the last price hour of erw_2026_datacenter_hourly\.csv )?"
+                      r"\((\d+) rows, (\S+) to (\S+) UTC", lines[2])
         self.assertIsNotNone(m, lines[2])
         self.assertEqual(int(m.group(1)), len(months))
         self.assertEqual((m.group(2), m.group(3)), (months[0][1][:7], months[-1][1][:7]))
