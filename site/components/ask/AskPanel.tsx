@@ -161,7 +161,7 @@ export function AskPanel({ grid, initial = "", context = null, showContext = tru
   // first-visit read K16 (session 13504): the Method note is drawn only where it is a link a reader may open; for a
   // review link the note's address may be shut (NEVER), and plain text there leads nowhere
   const internal = useInternal();
-  const reviewer = useReviewer();
+  const reviewer = useReviewer() && !internal;   // test_session12210_server D4: the internal view is never the reviewer's
   const [busy, setBusy] = useState(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [asked, setAsked] = useState("");
