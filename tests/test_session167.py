@@ -221,8 +221,10 @@ class ThePage(unittest.TestCase):
         self.assertEqual(tuple(pm.CARD_KEYS), tuple(k.strip().strip('"') for k in keys.split(",")))
         method = src("docs", "methods", "energy_projects.md")
         for moved in ("existing and proposed generating units at electric power plants with 1 megawatt or greater of combined nameplate capacity",
-                      "Retired units", "Energy for planned batteries", "A row is a generating unit, not a plant", "Hybrid is a queue position naming more than one technology"):
+                      "Retired units", "A row is a generating unit, not a plant", "Hybrid is a queue position naming more than one technology"):
             self.assertIn(moved, method)
+        # session 13510 (chain 805, the laptop audit's LB12): the note's battery line ("Energy for planned batteries") is cut
+        self.assertNotIn("Energy for planned batteries", method)
 
     def test_no_em_dash(self):
         for rel in ("site/app/map/page.tsx", "site/app/map/ProjectMap.tsx", "site/lib/projectmap.ts", "site/scripts/check-map.mjs", "site/scripts/check-map-v2.mjs",
