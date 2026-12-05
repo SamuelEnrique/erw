@@ -29,5 +29,10 @@ Datacenters and `/start`). Every page stays in review; `site/lib/release.ts` is 
   its MWh are above (LA6), and "Wholesale energy only, at the ISO's main hub" is said in ink in the section's sentence.
   The calculator's assumptions are two short sentences in ink; how each way draws its energy, word for word as it was
   printed, is in a hover tip on "Flat load" and on "Cheapest 80 percent of hours".
+- **Found on the first build's pictures** (12:30 UTC), not an audit row: the calculator's two MWh read "license
+  needed MWh" to a reviewer, in the old sentence and in the new. Their key, `cop|energy|...`, names no entity, so
+  `heldBy` (`site/components/Num.tsx`) asked about `cost_of_power_monthly` whole, which is held by grid. The figure is
+  MW x load factor x 24 x days x share, arithmetic that reads no table (`scripts/check-values.mjs` recomputes it so):
+  now never held, as a bill's total is (session 7533). The value is unchanged; it is now shown.
 - **LA9** (`/start`'s grey limits line): left for Samuel (ink, or each cap at its own door; and Ask's 20 against the 15
   a day the server counts by address, the first-visit read's K17). Its Thesis words are LA5's.
