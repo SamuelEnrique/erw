@@ -16,7 +16,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from findings_common import (METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, ols_hc1, pct,
+from findings_common import (METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, ols_hc1, pct,
                     read_table, to_utc)
 
 NAME = "batteries_lunch"
@@ -267,7 +267,7 @@ def card(rows, params, meta):
                          "in_words": caus},
         "source_line": "Source: ERCOT (NP6-785-ER, NP6-905-CD), EIA-860M, EIA Henry Hub spot; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per local month and one per local year (kind), the thesis's spike measures, the fleet, the load and the gas price",
                        "Sources: " + ", ".join(TABLES)],
     }
