@@ -17,7 +17,7 @@ import { CAISO_JOIN } from "@/lib/caisoJoin";   // chain 800, hostile read G6
 import { DOCS, render, type GridConfig } from "@/lib/markdown";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { Reliability } from "./Reliability";
-import { NotForReviewer } from "./ReviewerSafe";   // chain 800, hostile read G1
+import { InternalOnly } from "./InternalOnly";   // chain 800, hostile read G1; session 12213: a server wrapper
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { carbonLeftOut, carbonLeftOutMonths, monthRuns } from "@/lib/carbonLeftOut";  // session 118
@@ -360,7 +360,7 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="tabular-nums">
           <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num> facilities; <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num> MW where a source states it.{" "}
           {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
-          <NotForReviewer><Link href="/datacenters" className="underline">All datacenters</Link>.</NotForReviewer>
+          <InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>
         </div>
         <p className="mt-1 text-xs text-muted">
           A facility from {g.iso}&apos;s interconnection queue, or whose utility is one of {g.iso}&apos;s, is counted here; any other is counted by its
@@ -410,7 +410,7 @@ function News({ g, d }: { g: GridConfig; d: GridData }) {
         </ul>
       ) : (
         // chain 800, hostile read G13, Samuel's word of 4 December 2026: /digest is closed to a reviewer, so its pointer is not drawn for one
-        <p className="text-sm text-muted">No story in the last 14 days matched.<NotForReviewer> <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</NotForReviewer></p>
+        <p className="text-sm text-muted">No story in the last 14 days matched.<InternalOnly> <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</InternalOnly></p>
       )}
       <p className="mt-1 text-xs text-muted">Headlines and scores are written by a model reading each story; the link goes to the outlet.</p>
       <Cite tables={["news_index"]} />
@@ -444,8 +444,8 @@ export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
         <Written md={first.replace(/^## [^\n]*\n/, "")} slug={g.slug} />
       </Section>
       {/* chain 800, hostile read G1, Samuel's word of 4 December 2026: batteries are out of the review, so a reviewer's
-          browser is not drawn this section (components/grid/ReviewerSafe.tsx) */}
-      <NotForReviewer><Section title="Batteries" aside={<><Chip tier="derived" /></>}><Batteries g={g} d={d} /></Section></NotForReviewer>
+          browser is not drawn this section; session 12213: nor is it in the page's payload (components/grid/InternalOnly.tsx) */}
+      <InternalOnly><Section title="Batteries" aside={<><Chip tier="derived" /></>}><Batteries g={g} d={d} /></Section></InternalOnly>
       <Section title="What it costs" aside={<Chip tier="derived" />}>
         <Cost g={g} d={d} />
         {/* session 37: the cost-of-power model (PJM's prices are internal, so it has no PJM row) */}

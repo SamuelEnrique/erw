@@ -42,30 +42,31 @@ class TheWrapper(unittest.TestCase):
 class G1BatteriesSection(unittest.TestCase):
     def test_the_batteries_section_is_not_drawn_for_a_reviewer(self):
         s = grid("YourGrid.tsx")
-        self.assertIn('<NotForReviewer><Section title="Batteries"', s)
-        self.assertIn('import { NotForReviewer } from "./ReviewerSafe";', s)
+        # session 12213: the server components wrap in InternalOnly (decided on the server, absent from the payload), not ReviewerSafe
+        self.assertIn('<InternalOnly><Section title="Batteries"', s)
+        self.assertIn('import { InternalOnly } from "./InternalOnly";', s)
         self.assertNotIn("batteries take power in", s)
 
     def test_the_reliability_tables_have_no_battery_column_for_a_reviewer(self):
         s = grid("Reliability.tsx")
-        self.assertIn('<NotForReviewer><th className="py-1 pr-3 text-right">Batteries at the evening peak</th></NotForReviewer>', s)
-        self.assertIn("<NotForReviewer><td ", s)
+        self.assertIn('<InternalOnly><th className="py-1 pr-3 text-right">Batteries at the evening peak</th></InternalOnly>', s)
+        self.assertIn("<InternalOnly><td ", s)
         # every visible battery word sits inside a wrapper: outside them, the file's markup names no battery
-        outside = re.sub(r"<NotForReviewer>.*?</NotForReviewer>", "", s, flags=re.S)
-        outside = re.sub(r"<ReviewerSwitch .*?</ReviewerSwitch>", "", outside, flags=re.S)
+        outside = re.sub(r"<InternalOnly>.*?</InternalOnly>", "", s, flags=re.S)
+        outside = re.sub(r"<InternalOnly otherwise=.*?</InternalOnly>", "", outside, flags=re.S)
         # and what a ReviewerSwitch draws for a reviewer names none
-        self.assertIn('<ReviewerSwitch reviewer={<> and the evening ramp (the rise from the 12:00 to 15:00 mean to the 17:00 to 21:00 peak).</>}>', s)
-        self.assertIn('<ReviewerSwitch reviewer=".">', s)
-        self.assertIn("<ReviewerSwitch reviewer={<Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930`} />}>", s)
+        self.assertIn('<InternalOnly otherwise={<> and the evening ramp (the rise from the 12:00 to 15:00 mean to the 17:00 to 21:00 peak).</>}>', s)
+        self.assertIn('<InternalOnly otherwise=".">', s)
+        self.assertIn("<InternalOnly otherwise={<Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930`} />}>", s)
         markup = "\n".join(l for l in outside.splitlines() if not l.lstrip().startswith(("//", "{/*")) and "dailyVar(" not in l)
         self.assertIsNone(re.search(r"[Bb]atter", markup), re.search(r".{60}[Bb]atter.{40}", markup))
 
     def test_the_region_views_hide_their_battery_words(self):
         r = src("site", "app", "grid", "RegionTool.tsx")
-        self.assertIn('<NotForReviewer><li data-decision="storage">', r)
+        self.assertIn('<InternalOnly><li data-decision="storage">', r)
         self.assertNotIn("batteries charging", r)
         v = grid("RegionViews.tsx")
-        self.assertIn("<ReviewerSwitch reviewer={label(key)}><span title={battery}", v)
+        self.assertIn("<InternalOnly otherwise={label(key)}><span title={battery}", v)
 
 
 class G2WrittenLayer(unittest.TestCase):
@@ -109,9 +110,9 @@ class G4LicenseLine(unittest.TestCase):
     def test_the_reviewers_line_names_no_battery_or_storage_table(self):
         p = src("site", "app", "grid", "page.tsx")
         self.assertIn("const NOT_FOR_REVIEWER_TABLE = /batter|storage/;", p)
-        self.assertIn("<ReviewerSwitch reviewer={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}>", p)
+        self.assertIn("<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}>", p)
         r = src("site", "app", "grid", "RegionTool.tsx")
-        self.assertIn('<ReviewerSwitch reviewer={<TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} />}>', r)
+        self.assertIn('<InternalOnly otherwise={<TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} />}>', r)
 
     def test_the_filter_leaves_every_view_some_tables_and_none_of_batteries(self):
         t = src("site", "lib", "gridtables.ts")
@@ -122,7 +123,7 @@ class G4LicenseLine(unittest.TestCase):
 
     def test_the_network_source_line_leaves_out_the_battery_tables_for_a_reviewer(self):
         n = grid("NetworkView.tsx")
-        self.assertIn('<ReviewerSwitch reviewer={sourceLine(NET_TABLES.filter((t) => t !== "eia930_all_storage" && t !== "caiso_battery_storage"))}>{sourceLine(NET_TABLES)}</ReviewerSwitch>', n)
+        self.assertIn('<InternalOnly otherwise={sourceLine(NET_TABLES.filter((t) => t !== "eia930_all_storage" && t !== "caiso_battery_storage"))}>{sourceLine(NET_TABLES)}</InternalOnly>', n)
         self.assertEqual(n.count("<SourceLine "), 1)
 
 

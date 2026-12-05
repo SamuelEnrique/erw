@@ -22,7 +22,7 @@ import { RegionPicker } from "@/components/grid/RegionViews";
 import { regionBy } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
-import { NotForReviewer, ReviewerSwitch } from "@/components/grid/ReviewerSafe";
+import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
 
 /** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
 const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
@@ -120,7 +120,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
           {/* chain 800, hostile read G4, Samuel's word of 4 December 2026: a reviewer is not drawn the battery blocks, so
               the license line drawn for a reviewer names only the tables the view draws for one, no battery or storage table */}
           <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]}
-            under={<ReviewerSwitch reviewer={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></ReviewerSwitch>} />
+            under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>} />
           <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
           {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
           <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />
@@ -154,7 +154,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               ) : null}
               {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the block of the owner's rulings, with its
                   session and ruling numbers, is an internal note: not drawn for a reviewer */}
-              <NotForReviewer><Decisions /></NotForReviewer>
+              <InternalOnly><Decisions /></InternalOnly>
             </div>
             {/* session 299: Ask as a panel beside every tab: it names the grid and the tab on screen, and answers through the existing routes */}
             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side={grid.slug} data-ask-tab={view}>
@@ -171,7 +171,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
           </div>
           {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: the related pages are closed to a reviewer, whose
               links to them would be plain text that points at nothing */}
-          <NotForReviewer><Related href="/grid" /></NotForReviewer>
+          <InternalOnly><Related href="/grid" /></InternalOnly>
         </div>
       </ToolPage>
     </Brand>
