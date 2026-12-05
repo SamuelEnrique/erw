@@ -1,26 +1,20 @@
 """Finding: "The peak hour moved" across every grid with public prices (session 182).
 
-The card of session 174 (peak_hour_moved.py: ERCOT and CAISO), asked of five grids on one timeline: ERCOT, CAISO, NYISO,
-ISO-NE and SPP. MISO is paused while its terms are reviewed and PJM needs a licensed source: placeholders, never data,
+The card of session 174 (peak_hour_moved.py: ERCOT and CAISO), asked of three grids on one timeline: ERCOT, CAISO and
+SPP. MISO is paused while its terms are reviewed and PJM needs a licensed source: placeholders, never data,
 never requested. For every local day of each grid the hourly mean real-time price is computed, the day's highest hour
 is taken (the first hour on a tie; a day needs at least 20 held hours), and each year's days are counted by that hour:
 the share of days peaking in each hour, the median peak hour, the share peaking in the evening (17:00 to 21:59) and at
 midday (10:00 to 15:59). Each grid is set against its own solar fleet: nameplate MW of solar photovoltaic generators in
 its balancing authority operating at the end of the year (EIA-860M, plants of 1 MW and more: rooftop solar is not in it).
 
-A grid's panel starts where its real-time prices start in the warehouse: ERCOT and NYISO in 2019, CAISO, ISO-NE and SPP
-in September 2024. Local time is each grid's own, daylight saving handled by the time zone conversion, as in the old
+A grid's panel starts where its real-time prices start in the warehouse: ERCOT in 2019, CAISO in July 2023 and SPP in
+September 2024. Local time is each grid's own, daylight saving handled by the time zone conversion, as in the old
 card. The ERCOT and CAISO rows are the old card's own rows (its compute is called), so they equal it number for number.
 
 Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT HB_HUBAVG), iso_hub_prices_history and
 iso_rtm_hub_prices (CAISO TH_SP15_GEN-APND, SPP SPPNORTH_HUB), eia860m_operating_generators and
 eia860m_retired_generators_all (solar capacity by year).
-
-Chain 805 (window 3's hostile read, row L5): NYISO and ISO-NE are held for a license (session 11405) and their panels
-were already out, but the paragraph still compared Texas with "a grid with 10 percent of Texas's counted solar" (NYISO,
-on held prices), two callouts read "license needed", and the title said five grids. They are no longer read: three
-grids, ERCOT, CAISO and SPP. The title no longer says the peak hour moved (CAISO's evening share fell), the paragraph
-says where it went earlier as well as later, and the batteries clause is cut.
 """
 
 import os
@@ -46,7 +40,6 @@ SUPERSEDES = "peak_hour_moved"
 GRIDS = [
     {"grid": "ercot", "words": "ERCOT", "tz": "America/Chicago", "ba": "ERCO", "node": "HB_HUBAVG", "node_words": "hub average", "every": "15 minutes"},
     {"grid": "caiso", "words": "CAISO", "tz": "America/Los_Angeles", "ba": "CISO", "node": "TH_SP15_GEN-APND", "node_words": "SP15", "every": "15 minutes"},
-    # chain 805 (L5): NYISO (N.Y.C.) and ISO-NE (.H.INTERNAL_HUB), held for a license, are no longer read
     {"grid": "spp", "words": "SPP", "tz": "America/Chicago", "ba": "SWPP", "node": "SPPNORTH_HUB", "node_words": "North Hub", "every": "15 minutes",
      "table": "iso_hub_prices_history", "market": "spp_rtm", "live": True,
      "how": "SPPNORTH_HUB, the mean of the 15-minute interval means in the local hour"},

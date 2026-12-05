@@ -102,8 +102,8 @@ EVENTS = {
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 INPUTS = {
     "series": {"label": "Series", "default": "ercot_north_rt", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
-    # done-line request 591: the default control was NYISO's New York City real-time price, held for a license; SPP South
-    # Hub's day-ahead price is the one other price in USD/MWh on another grid that holds the default event's days
+    # done-line request 591: SPP South Hub's day-ahead price is the one price in USD/MWh on another grid, not held for a
+    # license, that holds the default event's days
     "control": {"label": "Control series", "default": "spp_south_da", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
     "event": {"label": "Event, or a date", "default": "uri_2021", "choices": list(EVENTS) + ["date"],
               "words": {**{k: f"{v[0]} (from {v[1]})" for k, v in EVENTS.items()}, "date": "A date I pick (year, month, day)"}},
@@ -115,10 +115,9 @@ INPUTS = {
 
 
 # Done-line request 591 (28 November 2026): a grid operator's own prices held for a license (warehouse/metadata/
-# license_status.py, held_grids) are not computed with: the card's default control was NYISO's New York City price, and its
-# 28 daily values, its averages and its line reached the page file, two pictures and the CSV any visitor could open. A
-# series read from a held grid's own price table is refused, the hold its reason, as done-line request 576 has every
-# builder skip a held grid. The EIA-930 demand of the same regions is EIA's and is not held.
+# license_status.py, held_grids) are not computed with. A series read from a held grid's own price table is refused,
+# the hold its reason, as done-line request 576 has every builder skip a held grid. The EIA-930 demand of the same
+# regions is EIA's and is not held.
 GRID_OF_PREFIX = {"nyiso": "NYISO", "isone": "ISO-NE", "miso": "MISO", "pjm": "PJM", "ercot": "ERCOT", "caiso": "CAISO", "spp": "SPP"}
 
 
@@ -251,8 +250,7 @@ def compute(params, in_dir=None):
                            "Pick a control in the same unit.")
         return [], meta
     # session 11405 (wip/ready-held-out, on Samuel's ruling only): a price series of a grid held for a license
-    # (findings_common.held_grid_codes: NYISO, ISO-NE, MISO) is not read. The default control, NYISO New York City,
-    # put 56 of NYISO's daily prices in the public download and a difference computed from them on the card.
+    # (findings_common.held_grid_codes: NYISO, ISO-NE, MISO) is not read.
     # EIA's own rows (eia930:...) are not a grid's prices and are not held here
     held = held_grid_codes()
     for role, spec in (("series", s), ("control", c)):

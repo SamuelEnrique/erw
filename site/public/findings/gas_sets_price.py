@@ -8,11 +8,6 @@ and PJM licensed: their placeholders. A grid whose history the warehouse does no
 Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT 15-minute, the hub), iso_hub_prices_history and
 iso_rtm_hub_prices (CAISO SP15 and SPP South Hub, 15-minute means, from 2023-07-06), eia_fuel_spot_prices (Henry Hub
 daily spot, monthly mean).
-
-Chain 805 (window 3's hostile read, rows L3 and L10): CAISO's and SPP's bars of 2026 were 1,681 and 720 autumn hours
-from the live table alone, while iso_hub_prices_history holds both hubs from July 2023; they are read from the history
-now, and a year a grid holds only part of (CAISO's and SPP's 2023) is not drawn. NYISO and ISO-NE, held for a license,
-are no longer read, named in the source line or given a callout.
 """
 
 import os
