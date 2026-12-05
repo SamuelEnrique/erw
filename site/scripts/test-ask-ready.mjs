@@ -27,6 +27,10 @@ const PAGES = JSON.parse(read("../../warehouse/chat/eval_ercot_pages.json"));
 const DASH = String.fromCharCode(0x2014);
 
 // the recorded reads stand in for the database: a request that was not recorded fails the test
+// session 13523 (chain 805): since session 6192 (18619e95f, 14 November 2026) a read by the time column is in the order of
+// the time and then of the rows' own ids, and 15 of the recorded reads were no longer the requests the tool sent (cases 1,
+// 2, 3, 4, 6, 8, 9, 10, 12, 14 and 17 failed from that commit). Their keys are now the tool's own; every recorded row is
+// as it was, in the recording's order (the cases pass with the rows put in the ids' order too)
 process.env.SUPABASE_URL = "https://fixture.invalid";
 process.env.SUPABASE_ANON_KEY = "fixture";
 const log = [];
