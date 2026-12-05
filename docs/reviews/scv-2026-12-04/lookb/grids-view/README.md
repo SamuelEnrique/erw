@@ -36,3 +36,28 @@ Datacenters and `/start`). Every page stays in review; `site/lib/release.ts` is 
   now never held, as a bill's total is (session 7533). The value is unchanged; it is now shown.
 - **LA9** (`/start`'s grey limits line): left for Samuel (ink, or each cap at its own door; and Ask's 20 against the 15
   a day the server counts by address, the first-visit read's K17). Its Thesis words are LA5's.
+
+## Pictures and checks
+
+Built here under the build lock (13:07 to 13:09 UTC, exit 0) and served on port 3898 with the reviewer link on for the
+local test token, read as a reviewer (production not opened). After pictures only: the base was not built again
+(memory), so the words before are counted from the source, below.
+
+| Picture | 1280 px | 390 px |
+|---|---|---|
+| Grid by grid, first screen | `cost_of_power_view_grids_1280_after.png` | `cost_of_power_view_grids_390_after.png` |
+| Grid by grid, whole page | `cost_of_power_view_grids_1280_after_full.png` | `cost_of_power_view_grids_390_after_full.png` |
+| `/start`, first screen | `start_1280_after.png` | `start_390_after.png` |
+| `/start`, whole page | `start_1280_after_full.png` | `start_390_after_full.png` |
+
+- Words on Grid by grid (the `main` element's visible text, closed tips left out): 715 at 1280 px and 650 at 390 px.
+  Before, counted from the source with the same day's figures: 878 at 1280 px (715, less the new assumptions sentence
+  of 44 words, plus the old one of 79 with its two "license needed", the four notes' 65, the second table's 42 and the
+  calculator's grey line of 21), so 163 fewer; the same 163 at 390 px. No sideways scroll at either width.
+- With one input changed (200 MW), the calculator's own table replaces the server's: the same five rows in the same
+  order, every dollar figure twice the default's, and "For these inputs: 388,800 MWh flat, 311,040 MWh in the cheapest
+  80 percent of hours".
+- `site/scripts/check-values.mjs` with `CHECK_VALUES_PAGES="/cost-of-power?view=grids"`: 70 of 70 values match
+  Supabase (exit 0), the two `cop|energy` figures among them (checked since the Num mend; before it they were held and
+  not checked).
+- `/start` reads "... and Thesis Builder starts up to 2 runs a day." (191 words at both widths).
