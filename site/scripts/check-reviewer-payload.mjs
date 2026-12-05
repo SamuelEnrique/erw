@@ -71,7 +71,7 @@ const ent = (s) => s.replace(/&quot;/g, '"').replace(/&#x27;|&#39;|&apos;/g, "'"
  *  words cannot hide a match (a flight string and the HTML text it becomes differ in spaces and punctuation). */
 const keyOf = (s) => s.replace(/<!-- -->/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 const tagless = (s) => ent(s.replace(/<[^>]+>/g, " "));
-const HTML_STRING = /<\/(?:p|td|th|tr|li|ul|ol|code|h[1-6]|a|span|strong|em|table|div|details|summary)>/i;
+const HTML_STRING = /<\/?(?:p|td|th|tr|li|ul|ol|code|h[1-6]|a|span|strong|em|table|thead|tbody|div|details|summary|br|sub|sup|pre|blockquote)(?:\s[^>]*)?\/?>/i;
 
 /** Undo the escapes a payload carries its text in: JSON and JS string escapes, HTML entities (for the repo rule). */
 export function plainText(s) {
@@ -209,11 +209,24 @@ export function flightStrings(flight) {
       else walk(val, inHover ? "shown" : "prop");
     }
   };
+  /** A row that is not JSON as it stands: each of its string literals, and a literal that is itself a payload (a flight
+   *  carried inside a string, as a transport address may answer) read again, at most twice deep. */
+  const loose = (text, depth) => {
+    for (const m of text.matchAll(/"((?:[^"\\]|\\.)*)"/g)) {
+      let s;
+      try { s = JSON.parse(`"${m[1]}"`); } catch { s = m[1]; }
+      if (depth < 2 && /\["\$",/.test(s)) {
+        let v;
+        try { v = JSON.parse(s); } catch { v = undefined; }
+        if (v !== undefined) walk(v, "text"); else loose(s, depth + 1);
+      } else emit(s, "loose");
+    }
+  };
   for (const r of rowsOf(flight)) {
     if (r.tag === "T") { emit(r.text, "text"); continue; }
     if (r.tag && r.tag !== "") { if (r.tag === "I" || r.tag === "HL") continue; }
     let v;
-    try { v = JSON.parse(r.text); } catch { for (const m of r.text.matchAll(/"((?:[^"\\]|\\.)*)"/g)) { try { emit(JSON.parse(`"${m[1]}"`), "prop"); } catch { emit(m[1], "prop"); } } continue; }
+    try { v = JSON.parse(r.text); } catch { loose(r.text, 0); continue; }
     walk(v, "text");
   }
   return out;
@@ -254,7 +267,9 @@ export function judge(body, shown, isHtml) {
       if (isKey || (w.rule === "held" && isAddress)) continue;   // see ADDRESS and KEY: a battery page's address is judged
       if (kind === "shown") { seen[w.rule] += 1; continue; }
       const phrase = keyOf(s.slice(Math.max(0, w.at - PHRASE), Math.min(s.length, w.at + w.word.length + PHRASE)));
-      if (shown.includes(phrase)) { seen[w.rule] += 1; continue; }
+      // a string cut out of a row that is not JSON ("loose") may end mid-tag: its words nearest the match are compared too
+      const near = kind === "loose" ? keyOf(s.slice(Math.max(0, w.at - 12), Math.min(s.length, w.at + w.word.length + 12)).replace(/<[^>]*$/, "")) : "";
+      if (shown.includes(phrase) || (near && shown.includes(near))) { seen[w.rule] += 1; continue; }
       hidden.push({ rule: w.rule, word: w.word, where, context: s.slice(Math.max(0, w.at - CONTEXT), w.at + w.word.length + CONTEXT).replace(/\s+/g, " ") });
     }
   };
