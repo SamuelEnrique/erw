@@ -242,9 +242,9 @@ the ERW last pulled them"; session 7509 changed it to the pull the table was bui
   says; 139 queue-years whose four statuses make up the positions entered.** `--grid` on the node script adds every
   pair of years.
 - `replicate.py --queues` (part B) computes every row of the table again from the six queue tables by the table's
-  note. On the old laptop's copies on 16 November 2026: NYISO 352 of 352 and MISO 113 of 113 rows equal at six
-  decimals (the same pull the table read; held, so no value is printed). CAISO 304 of 309, ISO-NE 245 of 261, SPP 311
-  of 342, ERCOT 63 of 134: this machine's copies of those four are the pull of 30 September, the table read the pull
+  note. On the old laptop's copies on 16 November 2026: NYISO's and MISO's rows all equal at six decimals (the same
+  pull the table read; held, so no count or value is printed). CAISO 304 of 309, SPP 311 of 342, ERCOT 63 of 134,
+  and ISO-NE's held: this machine's copies of those four are the pull of 30 September, the table read the pull
   of 19 October (ERCOT 1,778 rows here, 1,758 read; SPP 3,076 and 3,078; CAISO 2,278 both, one position of 2019
   withdrawn between the pulls). Whether the four agree on the pull the table read cannot be shown on this machine: a
   row for the data machine (fault 8).

@@ -57,8 +57,13 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
  * more open notes print a held grid's own figures (iso_zone_prices_history, iso_dam_hub_prices, iso_trader_daily,
  * capacity_and_ancillary, event_study), and no page a reviewer reaches needs them; shut. Session 12213 (chain 800, the
  * same ruling): problem_sets, the note of the problem sets (/learn/problems, not a reviewer's page), which names the
- * game's battery, the storage set and the seller's model on most of its lines; no page a reviewer reaches needs it. */
-export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+/i;
+ * game's battery, the storage set and the seller's model on most of its lines; no page a reviewer reaches needs it.
+ * Chain 800, session 13000 (the laptop's audit rows LB11, LB15 and LB16, agreed with window 2 on 5 December 2026, under
+ * Samuel's ruling "batteries are out"): twelve notes one link from /data that describe a battery page, table or switch
+ * or print a held grid's rows: grid_stress, demand_growth, grid_network_v3, stress_days, trader_view, curtailment,
+ * caiso_curtailment_intervals, node_basis, ercot_disclosure_scoping, ercot_dam_esr_awards, ercot_sced_esr_hourly and
+ * ercot_rtm_node_prices. No page a reviewer reaches links them by name. */
+export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets|grid_stress|demand_growth|grid_network_v3|stress_days|trader_view|curtailment|caiso_curtailment_intervals|node_basis|ercot_disclosure_scoping|ercot_dam_esr_awards|ercot_sced_esr_hourly|ercot_rtm_node_prices)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+/i;
 
 /** Session 12205 (chain 800, part E): the same grids named in the address's query (the Grid tool's and the Datacenters
  * page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */

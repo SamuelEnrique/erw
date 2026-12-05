@@ -51,7 +51,7 @@ Internal, held from publication. The table's header: "License: internal. EIA: "T
 
 ## Cross-checks (sessions 2014 and 2023)
 
-- Session 2014, ICE's weighted average against the ISOs' own hub prices over the same days' peak hours (`iso_hub_prices_history`): SP15 against CAISO TH_SP15 day-ahead, 178 days, mean difference -0.12 USD/MWh, correlation 0.980; NP15 against TH_NP15, 81 days, +0.27, 0.964; Mass Hub against ISO-NE's internal hub day-ahead, 166 days, +0.91, 0.941; Indiana Hub real time against MISO's Indiana hub real time to 3 October, 37 days, +12.82, 0.590 (a real-time product traded a day ahead). PJM West was not checked: the ERW holds no PJM hub price.
+- Session 2014, ICE's weighted average against the ISOs' own hub prices over the same days' peak hours (`iso_hub_prices_history`): SP15 against CAISO TH_SP15 day-ahead, 178 days, mean difference -0.12 USD/MWh, correlation 0.980; NP15 against TH_NP15, 81 days, +0.27, 0.964. Mass Hub and Indiana Hub were set against ISO-NE's and MISO's own hubs, held for a license, so their figures are not printed here. PJM West was not checked: the ERW holds no PJM hub price.
 - Session 2023: the counts above were computed from the rows, read past the header lines. The table's means of the weighted average at SP15 (25.57), NP15 (36.41) and Mass Hub (77.79) equal session 2014's ICE means on the same numbers of days.
 - The low is at or below the weighted average, and the weighted average at or below the high, in all 1,008 hub-days (114 with one price, low equal to high). Trades are at least 1 and counterparties from 2 to 41 in every hub-day; volume at least 400 MWh.
 - The 144 packages counted from the rows equal the header's 144 hub-days.

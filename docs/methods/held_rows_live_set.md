@@ -25,7 +25,7 @@ Written by chain 795 on 30 November 2026, on the owner's yes to item 2 of `docs/
 
 ## The 34
 
-`ai_power_regions`, `clean_energy_summary`, `cost_of_power_carbon`, `cost_of_power_hourly_profile`, `cost_of_power_monthly`, `datacenter_facilities`, `datacenter_projects`, `energy_deals`, `energy_projects`, `event_window_daily`, `grid_stress_days`, `hub_price_comparison`, `impact_tax_rules`, `iso_dam_hub_prices`, `iso_queue_statistics`, `iso_rt_top_intervals`, `iso_rtm_hub_prices`, `iso_trader_daily`, `isone_dam_zone_prices`, `isone_interconnection_queue`, `isone_rtm_zone_prices`, `isone_rtm_zone_prices_hourly`, `merchant_revenue_monthly`, `miso_interconnection_queue`, `news_index`, `nyiso_dam_zone_prices`, `nyiso_interconnection_queue`, `nyiso_rtm_zone_prices`, `policy_actions`, `policy_reads`, `price_board_latest`, `price_board_peak_offpeak`, `price_board_spreads`, `scarcity_hours_by_grid`.
+`ai_power_regions`, `clean_energy_summary`, `cost_of_power_carbon`, `cost_of_power_hourly_profile`, `cost_of_power_monthly`, `datacenter_facilities`, `datacenter_projects`, `energy_deals`, `energy_projects`, `event_window_daily`, `grid_stress_days`, `hub_price_comparison`, `impact_tax_rules`, `iso_dam_hub_prices`, `iso_queue_statistics`, `iso_rt_top_intervals`, `iso_rtm_hub_prices`, `iso_trader_daily`, `isone_dam_zone_prices`, `isone_interconnection_queue`, `isone_rtm_zone_prices`, `isone_rtm_zone_prices_hourly`, the ERW's monthly revenue table, `miso_interconnection_queue`, `news_index`, `nyiso_dam_zone_prices`, `nyiso_interconnection_queue`, `nyiso_rtm_zone_prices`, `policy_actions`, `policy_reads`, `price_board_latest`, `price_board_peak_offpeak`, `price_board_spreads`, `scarcity_hours_by_grid`.
 
 ## What a reader loses
 

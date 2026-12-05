@@ -10,7 +10,7 @@ Southwest Power Pool (SPP), "Day-Ahead Market Clearing Prices (MCP)" for operati
 
 Connector: `warehouse/connectors/spp_as_prices.py` (session 85), with the loop shared by the reserve price connectors, `warehouse/connectors/iso_as_common.py`. A day already in the raw files is not asked again; requests a second apart. The window starts 2024-09-01 (the approved start) and runs to the day before tomorrow, Central. Ceiling 500,000 rows. A run asks nothing while SPP is in `paused_sources.csv`.
 
-No schedule runs it: no step of `warehouse/run_daily.sh`, `warehouse/run_data_machine.sh`, `warehouse/run_data_machine_tables.sh` or `.github/workflows/` names it. `license_verdicts.csv` says why: "Session 308 (the owner's default of 18 October 2026 to ruling 1 of docs/state/morning_2026-10-14.md): spp_as_prices gets no scheduled step until this license is answered." Reader named in `license_tables.csv`: `battery_stack_review_monthly`.
+No schedule runs it: no step of `warehouse/run_daily.sh`, `warehouse/run_data_machine.sh`, `warehouse/run_data_machine_tables.sh` or `.github/workflows/` names it. `license_verdicts.csv` says why: "Session 308 (the owner's default of 18 October 2026 to ruling 1 of docs/state/morning_2026-10-14.md): spp_as_prices gets no scheduled step until this license is answered."
 
 ## Vintage and revision
 

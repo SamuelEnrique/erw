@@ -25,6 +25,7 @@ import { AB_ANCHOR, ANCHOR, KINDS, KIND_PLURAL, KIND_SHORT, KIND_TIP, KIND_WORDS
   type About, type Cell, type Choice, type IndexFile, type Kind, type Place, type PlaceFile, type Source, type TableFile, type TableRow } from "./regions";
 import { FrameToStart, RegionsChoices } from "./RegionsChoices";
 import { RegionsDownload } from "./RegionsDownload";
+import { repoHref } from "@/lib/repolinks";   // chain 800, session 13012 (P8)
 
 export const REGIONS_TITLE = "Where the next gigawatts can go";
 type Q = Record<string, string | undefined>;
@@ -62,7 +63,11 @@ export function shownTable(table: TableFile, index: IndexFile): TableFile {
   return { ...table, rows };
 }
 const isCell = (x: unknown): x is Cell => !!x && typeof x === "object" && !Array.isArray(x) && "v" in (x as object) && "held" in (x as object);
-const safeUrl = (u: unknown): string | null => (typeof u === "string" && /^https?:\/\/[^\s"<>]+$/.test(u) ? u : null);
+// chain 800, session 13012 (P8, Samuel's word of 5 December 2026: no repository link in a reviewer's view): a source whose
+// address is the repository's (a derived table's method note on GitHub) goes to the note's page on this site, for every
+// reader, or is its words alone (lib/repolinks.ts repoHref); the page is drawn for each request but this section knows
+// no reader, and the site's own note is the same words
+const safeUrl = (u: unknown): string | null => (typeof u === "string" && /^https?:\/\/[^\s"<>]+$/.test(u) ? repoHref(u) : null);
 const text = (x: unknown): string => (typeof x === "string" ? x : typeof x === "number" ? String(x) : "");
 const list = (x: unknown): Record<string, unknown>[] => (Array.isArray(x) ? x.filter((r): r is Record<string, unknown> => !!r && typeof r === "object") : []);
 

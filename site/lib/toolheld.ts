@@ -12,3 +12,16 @@ export const TOOL_HELD_TABLE = /^battery_stack/;
 export function toolHeldSource(source: string | undefined): boolean {
   return !!source && source.startsWith("erw:") && TOOL_HELD_TABLE.test(source.slice(4));
 }
+
+/** Chain 805, session 13512 (laptop audit LB7 and LB10, the ruling of 4 December 2026: batteries are out of the
+ * reviewer's view): the registry rows /terms does not list. The words are lib/datasources.ts NOTE_WORDS, word for word
+ * (tests/test_session13512_lbpages.py holds the two equal), here because /terms may import nothing that reaches the live
+ * set; a natural gas storage report is gas, not a battery, and stays. The seller tool's own source is left out by id. */
+export const HELD_SOURCE_WORDS = /batter|generator_earns|storage|shoulder|game/i;
+const GAS = /natural[- ]gas|\bgas\b/i;
+export function heldRegistryRow(s: { source?: string; report?: string }): boolean {
+  const id = s.source ?? "";
+  const report = s.report ?? "";
+  if (id === "erw:merchant_revenue") return true;
+  return (HELD_SOURCE_WORDS.test(id) || HELD_SOURCE_WORDS.test(report)) && !GAS.test(id) && !GAS.test(report);
+}

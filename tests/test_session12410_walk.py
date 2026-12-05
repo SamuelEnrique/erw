@@ -112,8 +112,9 @@ class TheNetworkNoteNamesNoBatteriesSwitch(unittest.TestCase):
             self.assertNotIn(words, note, words)
         self.assertIn("## A layer of the internal view only (session 68)", note)
         self.assertIn("The Prices switch's ring is drawn in the Network view only", note)
-        # the battery data the warehouse holds is still said
-        self.assertIn("`eia930_all_storage`: ERCOT, ISO-NE, MISO and SPP, from November 2024", note)
+        # session 13510 (chain 805, the laptop audit's LB5): the layer's battery tables are no longer described here either
+        self.assertNotIn("`eia930_all_storage`: ERCOT, ISO-NE, MISO and SPP, from November 2024", note)
+        self.assertNotIn("caiso_battery_storage", note)
 
     def test_no_em_dash(self):
         for p in (("docs", "methods", "grid_network.md"), ("docs", "methods", "cost_of_power.md"), ("docs", "methods", "cost_of_power_seller.md"),
