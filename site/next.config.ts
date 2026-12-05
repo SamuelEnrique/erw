@@ -207,6 +207,10 @@ const nextConfig: NextConfig = {
 const traced = (nextConfig.outputFileTracingIncludes ??= {});
 traced["/cost-of-power"] = [...(traced["/cost-of-power"] ?? []), "./data/siting/regions/*.json"];
 
+// chain 800, session 13124 (row LA86): the internal view's form of the price map is drawn on each request
+// (app/internal/full/grid/prices-map), so its file travels with that route
+traced["/internal/full/grid/prices-map"] = [...(traced["/internal/full/grid/prices-map"] ?? []), "./data/regions/prices_map.json"];
+
 // session 11803 (chain 790): the demos' recordings are read by a name of the address at request time (lib/demos.ts)
 for (const p of ["/demos", "/demos/*", "/demos/media/*"]) traced[p] = ["./data/demos/*"];
 

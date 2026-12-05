@@ -325,7 +325,7 @@ class TheExport(unittest.TestCase):
         text = "\n".join(self.comments)
         for words in ("ercot_zone_prices_history", "ercot_all_hub_prices_history", "NP4-180-ER", "NP6-785-ER", "Last run (UTC) of each table", "sha256", "Exported:",
                       "LZ_NORTH", "HB_NORTH", "site/data/datacenter/index.json", f"({len(self.rows)} rows)", "License: public", "US Central standard time",
-                      "No table is read at export", "docs/methods/datacenter_pays_algorithm.md"):
+                      "No table is read at export", "method: /data/methods/cost_of_power"):
             self.assertIn(words, text)
 
     def test_the_gitattributes_keep_the_three_files_lf(self):

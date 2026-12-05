@@ -17,7 +17,7 @@ import { AllGridsView } from "./AllGridsView";
 import { GridsView } from "./GridsView";
 import { LoadPanel } from "./LoadPanel";
 import { HowClean, HowSoon, PowerThere, type ListsProp } from "./LoadAnswers";
-import { GpuHourOfA } from "./LoadHeadline";
+import { GpuHourOfA, GpuOfA } from "./LoadHeadline";
 import { LoadDecisions, LoadScenarios, LoadSensitivity } from "./LoadScenarios";
 import { LoadSiteB } from "./LoadSiteB";
 import { FORESEEN, FORESEEN_WHY, NY_SHOWN, NYLOAD, day, inputsFrom, loadModel } from "./model";
@@ -240,9 +240,11 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                     note={<>Default: not counted, the page&apos;s market energy alone. Counted, the flexible way&apos;s cost falls by the share of its four-peak demand it avoided in summer {M.cp.newest!.year} at the Commission&apos;s {M.cp.rate!.year} rate (ercot_4cp_intervals; the transmission matrix).</>} />
                 </Fold>
               ) : null}
-              {/* chain 830 (look B, inputs left): the power per GPU the headline's per GPU-hour figure uses, a Fold that states its value; it is set in scenario A below */}
-              <Fold label="Power per GPU" value={`${x.gpu} kW, overhead ratio ${x.pue}`}>
-                <p className="text-sm">{x.gpu} kW per GPU at an overhead ratio of {x.pue}: set in <a href="#scenarios">scenario A</a>.</p>
+              {/* chain 830 (look B, inputs left): the power per GPU the headline's per GPU-hour figure uses, a Fold that states its value; it is set in scenario A below.
+                  Chain 800, session 13130 (laptop audit LA65): the value is scenario A's, read in the browser as GpuHourOfA
+                  reads it (LoadHeadline.tsx), so a change to A moves the Fold with the headline; it printed the defaults */}
+              <Fold label="Power per GPU" value={<span data-fold-gpu="1"><GpuOfA /></span>}>
+                <p className="text-sm"><GpuOfA sentence />: set in <a href="#scenarios">scenario A</a>.</p>
               </Fold>
             </>} />
             {/* session 265: a typed value outside its bounds is brought inside them, and this line says so */}
@@ -263,7 +265,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 {/* chain 820 (look parts): one figure very large, two beside it, one sentence; the three boxed figures and the
                     paragraphs under them are gone (LoadHeadline.tsx stays on disk, undrawn). Chain 800 (session 13000), look B
                     merged with main: what the cards said is kept here: the summary's wholesale-only words (D1), the foreseen
-                    figures (session 140), and the bad month's count (D15) on the figure's hover */}
+                    figures (session 140), and the bad month's count (D15) on the figure's hover. Session 13130 (laptop audit
+                    LA66): the figure takes no source line of its own; the chart's line under it (D8) names the same tables
+                    for "the figures above and this chart", so the grey line and its Method note were said twice */}
                 {s12 && s12.per !== null ? (
                   <div className="mb-8">
                     <HeadlineFigure value={two(s12.per)} stat="l12_per" unit="USD/MWh" label={`Wholesale energy only, last twelve months, ${place}`}
@@ -271,7 +275,6 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                         { value: badPer !== null ? (M.badNote ? <Hover why={`${monthName(M.badNote.m)}. ${M.badNote.n} of the ${M.badNote.of} months held from ${monthName(M.badNote.first)} to ${monthName(M.badNote.to)} cost this or more.`}><span data-bad-count={M.badNote.n}>{two(badPer)}</span></Hover> : two(badPer)) : <Missing why={noYear} />, unit: "USD/MWh", label: bad ? `A bad month, ${monthName(bad.m)}` : "A bad month" },
                         { value: <>USD <span data-stat="gpu_hour"><GpuHourOfA per={s12.per} /></span></>, label: "Power per GPU-hour" },
                       ]}
-                      source={<>Hourly {market} prices at {place} ({(side?.tables ?? INDEX.tables).join(", ")}). <Link href={METHOD}>Method note</Link>.</>}
                       sentence={<span data-summary="1">{loadWords(x)} at {place}, buying {market}: USD <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span> over the last twelve months, <span data-energy-only="1">{ENERGY_ONLY}</span>{flex && saved !== null ? <>, USD <span data-stat="l12_saved">{two(saved)}</span> per MWh less than a flat load{savedH !== null ? <> (<Hover why={FORESEEN_WHY}>USD <span data-stat="l12_saved_foreseen">{two(savedH)}</span> {FORESEEN}</Hover>)</> : null}</> : null}{flex && sh12?.per != null ? <>; <Hover why={FORESEEN_WHY}><span data-stat="l12_per_foreseen">USD {two(sh12.per)}</span> per MWh {FORESEEN}</Hover></> : null}.</span>} />
                   </div>
                 ) : (
@@ -288,8 +291,11 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                     named on its bar, no key; a flexible load's bars are the load's own. Chain 800 (session 13000), look B merged
                     with main: the chart's source line is hostile read D8's (Samuel's word of 4 December 2026), and a flexible
                     load's flat, foreseen and saved figures by year, which the old chart's key and notes drew, are in the Fold under it */}
+                {/* session 13130 (laptop audit LA68): only the newest year is "to date"; a first year held from part way
+                    through (CAISO's zones from July 2023) is "2023, 6 of 12 months", as the Fold's table below writes it */}
                 <YearBars id="year-cost" unit="USD/MWh"
                   bars={ys.map((r) => ({ year: r.y, value: flex ? r.per : r.flat, months: r.months, partial: !r.complete }))}
+                  partialSays={Object.fromEntries(ys.filter((r) => !r.complete).map((r) => [r.y, r.y === ys.at(-1)?.y ? `${r.y}, to date` : `${r.y}, ${r.months} of 12 months`]))}
                   title={`Cost by year, USD per MWh, ${x.region}, ${market}${flex ? ", this load" : ""}`}
                   label={`Cost of power by year at ${place}, ${market}, USD per MWh${flex ? ", this load" : ""}`}
                   source={side ? <span data-cards-source="1">Source of the figures above and of this chart: {g?.name ?? x.grid}&apos;s own {market} prices at {x.region}, {side.tables.join(" and ")}, held from {day(side.first)} to {day(side.last)}; computed by the ERW, the price files built {day(INDEX.built)}. <Link href={METHOD}>Method note</Link>.</span> : <>Hourly {market} prices at {place} ({INDEX.tables.join(", ")}). <Link href={METHOD}>Method note</Link>.</>} />
@@ -408,7 +414,8 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 {/* session 236: what A and B are for, in the block's own title and one line; B's site is set here */}
                 <Sub>Scenarios A and B: two sites, or two contracts</Sub>
                 <p className="mb-3 max-w-3xl text-sm" data-how-to-compare="1">
-                  How to compare<Tip label="how to compare" id="dc-compare">Scenario A is the load under &quot;Your load&quot;, and it sets the headline. To compare two sites, give scenario B a site of its own here: another zone or hub, or another grid. To compare two contracts, give A and B a different contract share and price below. The table then sets B against A.</Tip>
+                  {/* session 13130 (laptop audit LA69): since look B scenario A moves only the power per GPU-hour above (GpuHourOfA); the large figure, the bad month and the sentence are the server's */}
+                  How to compare<Tip label="how to compare" id="dc-compare">Scenario A is the load under &quot;Your load&quot;, and it sets the power per GPU-hour above. To compare two sites, give scenario B a site of its own here: another zone or hub, or another grid. To compare two contracts, give A and B a different contract share and price below. The table then sets B against A.</Tip>
                 </p>
                 <LoadSiteB sites={M.sitesB} current={M.bSite ? `${M.bSite.grid}:${M.bSite.region}` : ""} asked={typeof q.bsite === "string" ? q.bsite : ""} aPlace={place} keep={Object.entries(q).filter(([n, v]) => v !== undefined && n !== "bsite") as [string, string][]} />
                 {M.win ? (

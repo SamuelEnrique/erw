@@ -62,7 +62,9 @@ export function CostTable({ columns, rows, caption, total, fmt = two, source }: 
           ? <th key={c.key} scope="row" className={`py-1.5 pr-6 ${type} ${weight} ${pos}`}>{cell(r.cells[c.key], c, fmt)}</th>
           : <td key={c.key} className={`py-1.5 pl-6 ${type}`}>{cell(r.cells[c.key], c, fmt)}</td>;
       })}
-      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="min-w-[24ch] py-1.5 pl-6 text-left font-sans">{r.wide}</td> : null}
+      {/* chain 800, session 13130 (laptop audit LA67): the words across the figures' columns keep the brand's measure, at
+          most 68 characters a line, inside a cell as wide as the table (a max-width on the cell itself is not held by a table) */}
+      {r.wide !== undefined ? <td colSpan={columns.length - 1} data-wide="1" className="min-w-[24ch] py-1.5 pl-6 text-left font-sans"><div data-wide-measure="1" className="max-w-[68ch]">{r.wide}</div></td> : null}
     </tr>
   );
   return (
