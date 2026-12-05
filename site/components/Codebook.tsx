@@ -21,7 +21,8 @@ export function Codebook({ slug }: { slug: string }) {
           <h3 className="mt-6 mb-1 text-base font-semibold">
             <code className="font-mono">{e.table}</code>
           </h3>
-          {e.row ? <p className="mb-2 text-sm">{e.row}</p> : null}
+          {/* chain 805, session 13512 (laptop audit LB24): the row sentence held to the measure */}
+          {e.row ? <p className="mb-2 max-w-[68ch] text-sm">{e.row}</p> : null}
           <table className="hidden w-full border-collapse text-sm md:table">
             <thead>
               <tr className="bg-panel text-left">
