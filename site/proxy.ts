@@ -16,6 +16,7 @@ import { COOKIE, cookieOpens, exempt, statusOf } from "@/lib/release";
 // Session 12201 (chain 800, part B): the reviewer link (lib/reviewer.ts). /r/<token> sets the reviewer's cookie and goes
 // to /start; the cookie opens the listed pages only, and only while the switch is on and the date not past.
 import { REVIEWER_COOKIE, TOKEN_SHAPE, queryMay, reviewerDigest, reviewerMay, reviewerOf, secondsLeft } from "@/lib/reviewer";
+import { fullViewOf } from "@/lib/fullpaths";   // session 13012: the internal view's second form of a cached page
 
 const SEGMENTS = ".segments/";
 
@@ -129,6 +130,14 @@ export async function proxy(req: NextRequest) {
   }
   const token = process.env.INTERNAL_COSTS_TOKEN;
   const have = req.cookies.get(COOKIE)?.value;
+  // session 13012 (chain 800, G1 and P8; lib/fullpaths.ts): a cached page whose internal view carries more is drawn, for the
+  // internal cookie alone, at its second address under /internal/full; the address in the browser stays the page's
+  const full = fullViewOf(path);
+  if (full && (await cookieOpens(have, token))) {
+    const url = req.nextUrl.clone();
+    url.pathname = full;
+    return NextResponse.rewrite(url);
+  }
   if (await cookieOpens(have, token)) return NextResponse.next();   // session 371: constant time (docs/security.md, S1)
   if (gets === "closed") {
     return new NextResponse("Not found", { status: 404, headers: { "X-Robots-Tag": "noindex", "Cache-Control": "private, no-store" } });

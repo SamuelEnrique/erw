@@ -14,6 +14,8 @@ import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
+import { fullView } from "@/lib/fullview";             // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
+import { withoutRepoText } from "@/lib/repolinks";
 import { Tip } from "@/components/tool/ToolPage";
 import { notesByTool, publishers } from "@/lib/datasources";
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
@@ -44,6 +46,10 @@ function rowStatus(r: { table_name: string; license: string }): string {
   return r.license;
 }
 
+/** Chain 800, session 13012 (P8): what a reviewer's form of the page says where the install lines stand (they name the
+ *  repository). Words for Samuel's ruling. */
+const INSTALL_HELD = "The install lines name the ERW's code repository, which this copy of the page does not link.";
+
 export default async function Data() {
   const read = await attempt(catalogue);
   // session 12410 (window 1's reviewer walk): the battery tool's own tables (lib/about.ts TOOL_HELD_TABLE) are not listed,
@@ -54,6 +60,13 @@ export default async function Data() {
   const byTool = notesByTool();
   // session 12410 (M9): the list of every method note is gone, for every reader, as window2.md planned: the page is
   // static (revalidate) and reading the reviewer's cookie here would make it dynamic; the notes by tool stay
+  // Chain 800, session 13012 (Samuel's word of 5 December 2026, P8: no repository link in a reviewer's view): the page stays
+  // static and is built without the repository's links, addresses and install lines; the internal view's form, drawn at
+  // /internal/full/data for the internal cookie alone (lib/fullpaths.ts), keeps them. `gh` draws a repository file: a link
+  // in the internal view's form, its name alone in the reviewer's
+  const full = fullView();
+  const gh = (file: string, words: string) => (full ? <a href={`${site.repository}/blob/main/${file}`}>{words}</a> : <code className="font-mono" data-repo-file={file}>{words}</code>);
+  const refused = (table: string) => { const r = refusal(table); return r && !full ? withoutRepoText(r) : r; };
   return (
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
@@ -67,7 +80,7 @@ export default async function Data() {
           <code className="font-mono">source</code> and <code className="font-mono">retrieved_at</code>. Internal tables, licensed for internal use
           only, are not listed. Nor is a public table the live set holds back (<code className="font-mono">catalogue_hold</code> and{" "}
           <code className="font-mono">review_hold</code> in <code className="font-mono">warehouse/supabase/live_set.yaml</code>):{" "}
-          <a href={`${site.repository}/blob/main/warehouse/metadata/coverage.csv`}>coverage.csv</a> lists every table of the warehouse.
+          {gh("warehouse/metadata/coverage.csv", "coverage.csv")} lists every table of the warehouse.
         </Tip>
       </p>
       <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-4 gap-y-1 text-sm">
@@ -193,7 +206,7 @@ export default async function Data() {
                       {refusal(r.table_name) ? (
                         <details>
                           <summary className="cursor-pointer text-muted">Not public ({rowStatus(r)})</summary>
-                          <p className="mt-1 w-64 whitespace-normal break-words">{refusal(r.table_name)}</p>
+                          <p className="mt-1 w-64 whitespace-normal break-words">{refused(r.table_name)}</p>
                         </details>
                       ) : (
                         <details>
@@ -222,7 +235,7 @@ export default async function Data() {
         <Tip label="downloads" id="data-download">
           Download CSV gives the rows the site&apos;s live set holds, with the table&apos;s provenance header lines at the top, up to 500,000 rows; for a table
           the live set keeps a window of (such as the last 35 days of prices), that window. A table&apos;s full history, and a table not in the live set,
-          are on <a href={site.redivis.url}>Redivis</a> where version 1&apos;s list (<a href={`${site.repository}/blob/main/docs/redivis/release-v1/tables.csv`}>tables.csv</a>)
+          are on <a href={site.redivis.url}>Redivis</a> where version 1&apos;s list ({gh("docs/redivis/release-v1/tables.csv", "tables.csv")})
           marks the table in version 1; a table the list marks held is not on Redivis yet (the account&apos;s storage is full). On Redivis, version 1 is pending release.
         </Tip>
         {/* session 312: the citation line of release v1 (docs/redivis/release-v1.md, "How to cite v1"); the date is added at the click */}
@@ -230,9 +243,9 @@ export default async function Data() {
           How to cite a table: the publisher, the report, then &ldquo;via the Energy Research Warehouse (ERW), table{" "}
           <code className="font-mono">&lt;table&gt;</code>, Redivis dataset <code className="font-mono">energy_research_warehouse</code>, version v1&rdquo;,
           with the date of the release. Version: v1, pending release; each table&apos;s own line is in the release&apos;s{" "}
-          <a href="https://github.com/SamuelEnrique/erw/blob/main/docs/redivis/release-v1/tables.csv">table list</a>. The packages below write another
+          {gh("docs/redivis/release-v1/tables.csv", "table list")}. The packages below write another
           dataset&apos;s name, <code className="font-mono">datapages.erw</code>, the copy prepared under the Stanford organization (its own{" "}
-          <a href="https://github.com/SamuelEnrique/erw/blob/main/docs/redivis/release-v1-stanford/tables.csv">table list</a>); this page links and cites{" "}
+          {gh("docs/redivis/release-v1-stanford/tables.csv", "table list")}); this page links and cites{" "}
           <code className="font-mono">energy_research_warehouse</code>. Neither is released, so a citation names the dataset the table was read from.
         </Tip>
         </p>
@@ -260,12 +273,17 @@ export default async function Data() {
           </div>
           <div>
             <h3 className="mb-1 text-lg">The erw Python package</h3>
-            <pre className="overflow-x-auto border border-rule bg-panel p-2 font-mono text-xs" {...scrollRegion("The install lines")}>{site.package.install.join("\n")}</pre>
+            {/* chain 800, session 13012 (P8): the install lines and the README name the repository: the internal view's form alone */}
+            {full ? <pre className="overflow-x-auto border border-rule bg-panel p-2 font-mono text-xs" {...scrollRegion("The install lines")}>{site.package.install.join("\n")}</pre> : <p className="text-xs" data-install-held="1">{INSTALL_HELD}</p>}
             <p className="mt-2 text-xs text-muted">
-              {site.package.note} <a href={site.package.readme}>Package README</a>.
+              {site.package.note}{full ? <> <a href={site.package.readme}>Package README</a>.</> : null}
             </p>
-            <p className="mt-2 text-xs text-muted">From a clone, which reads the clone&apos;s own tables:</p>
-            <pre className="mt-1 overflow-x-auto border border-rule bg-panel p-2 font-mono text-xs" {...scrollRegion("The install lines from a clone")}>{site.package.clone_install.join("\n")}</pre>
+            {full ? (
+              <>
+                <p className="mt-2 text-xs text-muted">From a clone, which reads the clone&apos;s own tables:</p>
+                <pre className="mt-1 overflow-x-auto border border-rule bg-panel p-2 font-mono text-xs" {...scrollRegion("The install lines from a clone")}>{site.package.clone_install.join("\n")}</pre>
+              </>
+            ) : null}
           </div>
         </div>
       </Section>
@@ -280,15 +298,20 @@ export default async function Data() {
             <div key={p.name}>
               <h3 className="mb-1 text-lg">{p.name}</h3>
               {/* session 1015: each line with a control that copies it (components/CopyLine.tsx) */}
-              <div className="grid grid-cols-1 gap-1 border border-rule bg-panel p-2">
-                {p.install.map((ln) => <CopyLine key={ln} line={ln} />)}
-              </div>
+              {/* chain 800, session 13012 (P8): each install line and README names the repository: the internal view's form alone */}
+              {full ? (
+                <div className="grid grid-cols-1 gap-1 border border-rule bg-panel p-2">
+                  {p.install.map((ln) => <CopyLine key={ln} line={ln} />)}
+                </div>
+              ) : <p className="text-xs" data-install-held="1">{INSTALL_HELD}</p>}
               <div className="mt-2 grid grid-cols-1 gap-1 border border-rule bg-panel p-2">
                 {p.calls.map((ln) => <CopyLine key={ln} line={ln} />)}
               </div>
-              <p className="mt-2 text-xs text-muted">
-                <a href={p.readme}>The {p.name} package&apos;s README</a>
-              </p>
+              {full ? (
+                <p className="mt-2 text-xs text-muted">
+                  <a href={p.readme}>The {p.name} package&apos;s README</a>
+                </p>
+              ) : null}
             </div>
           ))}
         </div>

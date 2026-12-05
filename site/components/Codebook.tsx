@@ -2,6 +2,7 @@
 // (warehouse/metadata/variables/, drawn into site/data/codebook_methods.json by warehouse/codebook/build_docs.py --site).
 // Public tables only. At 768 px and wider a table; narrower, one block a column, so the page never scrolls sideways.
 import codebook from "@/data/codebook_methods.json";
+import { withoutRepoText } from "@/lib/repolinks";
 
 type Entry = { table: string; row: string; read: string; columns: [string, string, string, string, string][] };
 const BOOK = codebook as unknown as Record<string, Entry[]>;
@@ -10,8 +11,11 @@ export function codebookFor(slug: string): Entry[] {
   return BOOK[slug] ?? [];
 }
 
-export function Codebook({ slug }: { slug: string }) {
-  const entries = codebookFor(slug);
+/** Chain 800, session 13012 (P8): `full` false (a reviewer's form of a method note, lib/fullpaths.ts) writes every address
+ *  of the repository in the codebook (a derived table's source_url) as the file's path (lib/repolinks.ts). */
+export function Codebook({ slug, full = true }: { slug: string; full?: boolean }) {
+  const raw = codebookFor(slug);
+  const entries = full ? raw : raw.map((e) => ({ ...e, row: withoutRepoText(e.row), columns: e.columns.map((c) => c.map(withoutRepoText) as Entry["columns"][number]) }));
   if (!entries.length) return null;
   return (
     <section className="mt-10" aria-labelledby="codebook-heading" data-codebook>

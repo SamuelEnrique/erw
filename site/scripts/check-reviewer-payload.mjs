@@ -67,8 +67,11 @@ const CONTEXT = 90;
 const PHRASE = 30;
 
 const ent = (s) => s.replace(/&quot;/g, '"').replace(/&#x27;|&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
-const norm = (s) => s.replace(/<!-- -->/g, "").replace(/\s+/g, " ").trim().toLowerCase();
-const tagless = (s) => (/<[a-z!/][^>]*>/i.test(s) ? ent(s.replace(/<[^>]+>/g, " ")) : s);
+/** Letters and digits alone, in lower case: the shown text and a phrase compared so, a space, a tag or a dash between
+ *  words cannot hide a match (a flight string and the HTML text it becomes differ in spaces and punctuation). */
+const keyOf = (s) => s.replace(/<!-- -->/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+const tagless = (s) => ent(s.replace(/<[^>]+>/g, " "));
+const HTML_STRING = /<\/(?:p|td|th|tr|li|ul|ol|code|h[1-6]|a|span|strong|em|table|div|details|summary)>/i;
 
 /** Undo the escapes a payload carries its text in: JSON and JS string escapes, HTML entities (for the repo rule). */
 export function plainText(s) {
@@ -78,11 +81,12 @@ export function plainText(s) {
     .replace(/\\([\\"'/])/g, "$1"));
 }
 
-/** Is the match at i of s inside a URL (http, https or a site address with a slash before it)? */
+/** The address the match at i of s stands in, if any: "web" for another site's (http, https), "site" for a path. */
 function inUrl(s, i) {
   const start = s.lastIndexOf(" ", i) + 1;
   const token = s.slice(start, s.indexOf(" ", i) < 0 ? s.length : s.indexOf(" ", i));
-  return /https?:\/\//.test(token) || /^\/[\w%./-]*$/.test(token.replace(/[),.;:'"]+$/, ""));
+  if (/https?:\/\//.test(token)) return "web";
+  return /^\/[\w%./?=&-]*$/.test(token.replace(/[),.;:'"]+$/, "")) ? "site" : "";
 }
 
 /** The matches of the battery and held rules in s: [{rule, word, at}]. A held name beside a license note is left out. */
@@ -92,7 +96,9 @@ export function wordsIn(s) {
     const re = RULES[rule];
     re.lastIndex = 0;
     for (let m = re.exec(s); m; m = re.exec(s)) {
-      if (rule === "battery" && inUrl(s, m.index)) continue;
+      const url = inUrl(s, m.index);
+      if (rule === "battery" && url === "web") continue;   // a publisher's folder (eso.ky/storage/...); a site path to a battery page is judged
+      if (rule === "held" && url) continue;               // a held grid in an address: see ADDRESS
       if (rule === "held" && HELD_NOTE.test(s.slice(Math.max(0, m.index - NOTE_SPAN), m.index + m[0].length + NOTE_SPAN))) continue;
       out.push({ rule, word: m[0], at: m.index });
     }
@@ -197,8 +203,8 @@ export function flightStrings(flight) {
     const native = /^[a-z]/.test(type);
     for (const [k, val] of Object.entries(props)) {
       if (k === "children") walk(val, inHover ? "shown" : "text");
-      else if (k === "dangerouslySetInnerHTML" && val && typeof val.__html === "string") emit(val.__html, inHover ? "shown" : "text");
-      else if (k === "title" && typeof val === "string") emit(val, inHover || native || (typeof props.href === "string" && linkShown(props.href)) ? "shown" : "prop");
+      else if (k === "dangerouslySetInnerHTML" && val && typeof val.__html === "string") emit(tagless(val.__html), inHover ? "shown" : "text");
+      else if ((k === "title" || k === "aria-label") && typeof val === "string") emit(val, inHover || native || (typeof props.href === "string" && linkShown(props.href)) ? "shown" : "prop");
       else if (k === "tip" || k === "why") walk(val, "shown");
       else walk(val, inHover ? "shown" : "prop");
     }
@@ -218,7 +224,7 @@ export function shownOfHtml(html) {
   const attrs = [...html.matchAll(/\s(?:title|aria-label|alt|placeholder)="([^"]*)"/g)].map((m) => m[1]);
   const head = [...html.matchAll(/<title>([^<]*)<\/title>|<meta name="description" content="([^"]*)"/g)].map((m) => m[1] ?? m[2]);
   const body = html.replace(/<head[\s\S]*?<\/head>/, " ").replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<!-- -->/g, "").replace(/<[^>]+>/g, " ");
-  return norm(ent([body, ...attrs, ...head].join(" \u0001 ")));
+  return keyOf(ent([body, ...attrs, ...head].join(" | ")));
 }
 
 /** The HTML's attribute values a reviewer does not read (an address, a data attribute, a value), outside its scripts. */
@@ -230,7 +236,9 @@ function attrsOfHtml(html) {
 /** A held grid's name inside an address (a link's target, a publisher's query: EIA's grid monitor names its respondents
  *  PJM, MISO, NYIS and ISNE in its own addresses) or a figure's key (components/Num.tsx's check, "series|<table>|
  *  eia930:PJM|...", the value checker's) is not the grid's data: the figure the key names is counted where it is drawn.
- *  A battery word is looked for there too: a battery figure's key in the payload is a battery figure in it. */
+ *  The same holds for a battery word in a key, not in an address (a link to a battery page carried unseen is a fault): ("gridq|<queue>|active|storage|mw", a figure of the storage row the
+ *  queue table draws) or an address: a figure carried unseen carries its words too (its row's name, its label), and
+ *  those are judged. */
 const ADDRESS = /^(?:https?:\/\/|\/|\?|#)\S*$/;
 const KEY = /^[^\s|~]*[|~]\S*$/;
 
@@ -239,12 +247,13 @@ export function judge(body, shown, isHtml) {
   const hidden = [];
   const seen = { battery: 0, held: 0 };
   const check = (raw, kind, where) => {
-    const s = tagless(raw);
-    const addressOrKey = ADDRESS.test(s.trim()) || KEY.test(s.trim());
+    // a string of HTML (a rendered method note handed to a component) is read as its text; "iso:<grid>" is text, not a tag
+    const s = HTML_STRING.test(raw) ? tagless(raw) : raw;
+    const isAddress = ADDRESS.test(s.trim()), isKey = KEY.test(s.trim());
     for (const w of wordsIn(s)) {
-      if (w.rule === "held" && addressOrKey) continue;   // see ADDRESS and KEY
+      if (isKey || (w.rule === "held" && isAddress)) continue;   // see ADDRESS and KEY: a battery page's address is judged
       if (kind === "shown") { seen[w.rule] += 1; continue; }
-      const phrase = norm(s.slice(Math.max(0, w.at - PHRASE), Math.min(s.length, w.at + w.word.length + PHRASE)));
+      const phrase = keyOf(s.slice(Math.max(0, w.at - PHRASE), Math.min(s.length, w.at + w.word.length + PHRASE)));
       if (shown.includes(phrase)) { seen[w.rule] += 1; continue; }
       hidden.push({ rule: w.rule, word: w.word, where, context: s.slice(Math.max(0, w.at - CONTEXT), w.at + w.word.length + CONTEXT).replace(/\s+/g, " ") });
     }
@@ -282,7 +291,12 @@ export function addresses() {
   for (const g of ["ercot", "caiso", "spp", "us48"]) for (const v of ["network", "mix", "clean", "gravity"]) list.add(`/grid?grid=${g}&view=${v}`);
   list.add("/cost-of-power?view=allgrids");
   // the method notes (docs/methods/*.md) and the Research cards (site/data/findings/*.json with a card_id)
-  for (const f of readdirSync(path.join(ROOT, "docs", "methods"))) if (f.endsWith(".md")) list.add(`/data/methods/${f.slice(0, -3)}`);
+  // the notes the site builds: its content bundle's (scripts/build-content.mjs; a note left out of it is no page), else docs/
+  const bundle = path.join(SITE, "content", "docs.json");
+  let notes = null;
+  try { notes = Object.keys(JSON.parse(readFileSync(bundle, "utf8")).methods ?? {}); } catch { notes = null; }
+  if (!notes?.length) notes = readdirSync(path.join(ROOT, "docs", "methods")).filter((f) => f.endsWith(".md")).map((f) => f.slice(0, -3));
+  for (const n of notes) list.add(`/data/methods/${n}`);
   for (const f of readdirSync(path.join(SITE, "data", "findings"))) {
     if (!f.endsWith(".json")) continue;
     try { const j = JSON.parse(readFileSync(path.join(SITE, "data", "findings", f), "utf8")); if (j && typeof j.card_id === "string") list.add(`/research/card/${j.card_id}`); } catch { /* not a card */ }

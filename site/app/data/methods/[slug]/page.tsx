@@ -4,6 +4,8 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every 
 import { notFound } from "next/navigation";
 import { DOCS, render } from "@/lib/markdown";
 import { Codebook } from "@/components/Codebook";
+import { fullView } from "@/lib/fullview";            // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
+import { withoutRepoLinks } from "@/lib/repolinks";
 
 export const dynamicParams = false;
 
@@ -19,14 +21,19 @@ export default async function Method({ params }: PageProps<"/data/methods/[slug]
   const { slug } = await params;
   const md = DOCS.methods[slug];
   if (!md) notFound();
+  // chain 800, session 13012 (Samuel's word of 5 December 2026, P8): the note as a reviewer reads it has no link into the
+  // repository (a method note's link goes to its page here, another file is its words alone) and no address of it; the
+  // internal view's form, drawn at /internal/full/data/methods/<slug> for the internal cookie, keeps them
+  const full = fullView();
+  const html = render(md, `docs/methods/${slug}.md`);
   return (
     <Brand>
       <p className="mb-4 text-sm">
         <Link href="/data#methods">Data</Link> / <code className="font-mono">docs/methods/{slug}.md</code>
       </p>
-      <article className="prose-erw" dangerouslySetInnerHTML={{ __html: render(md, `docs/methods/${slug}.md`) }} />
+      <article className="prose-erw" dangerouslySetInnerHTML={{ __html: full ? html : withoutRepoLinks(html) }} />
       {/* chain 630: the variables of the public tables this note documents, under what the page showed before */}
-      <Codebook slug={slug} />
+      <Codebook slug={slug} full={full} />
     </Brand>
   );
 }
