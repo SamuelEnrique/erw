@@ -50,7 +50,7 @@ EIA-930's hourly net generation by energy source for the seven ISO grids, from J
 Nuclear, wind, solar and hydro. Generation is those plus natural gas, coal and "other" (oil, geothermal, biomass
 and what EIA does not name). "Other" is counted as not carbon-free because EIA's file does not always separate
 geothermal and biomass from oil. Where a grid has geothermal, its carbon-free share is understated by it. Storage is
-not a source: what a battery puts out was generated before and is counted there.
+not a source: what storage puts out was generated before and is counted there.
 
 ## The share
 

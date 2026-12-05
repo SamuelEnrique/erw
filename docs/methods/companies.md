@@ -78,7 +78,7 @@ The company pages key every figure to its table, row and column, and their check
 Written by `check_companies.py --crosscheck` to `docs/reviews/companies-crosscheck-2026-11-06.md`; checks, never corrections.
 
 - **A utility's retail sales against its fleet.** EIA-861 retail sales (Parts A and B) of the newest year with at least 80% of the median year's utilities (2025) against EIA-860M operated capacity: sales / (capacity x 8,760 h). 295 companies have both; 110 sell more at retail than their own fleet could make running all year (they buy power), 19 sell under a fifth of it (their plants sell at wholesale; the Tennessee Valley Authority's implied use is 0.07, Florida Power & Light's 0.36).
-- **A developer's queue MW against its deals' MW.** No company held both a live ERCOT or NYISO queue position and a deal on 6 November 2026: the deals name parents and brands ("NextEra"), the queues name project companies ("NextEra Energy Interconnection Holdings, LLC").
+- **A developer's queue MW against its deals' MW.** No company held both a live ERCOT queue position (or one in a queue held for a license) and a deal on 6 November 2026: the deals name parents and brands ("NextEra"), the queues name project companies ("NextEra Energy Interconnection Holdings, LLC").
 
 ## The pages
 
