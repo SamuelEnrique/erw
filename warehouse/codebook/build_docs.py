@@ -61,11 +61,28 @@ def cell(v):
     return s.replace("|", "\\|").replace("\r", " ").replace("\n", " ").replace(EM, " - ")
 
 
-def values_text(v, ranges=True):
+# Session 13520 (laptop audit LB50): a held grid's name among a held table's entities ("isone:.H.INTERNAL_HUB",
+# "iso:nyiso", "nyiso_queue:..."), wherever the name stands as a token of the id
+HELD_NAME = re.compile(r"(?:^|[:_/\s])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne)(?:[:_.\-/\s]|$)", re.I)
+HELD_MORE = "held for a license"
+
+
+def year_like(name):
+    """Session 13520 (LB49): a number column that counts years or a vintage keeps its range on a held table."""
+    n = (name or "").lower()
+    return "year" in n or "vintage" in n
+
+
+def values_text(v, ranges=True, drop_held=False):
     if not v:
         return ""
     if "list" in v:
         items = list(v["list"])
+        if drop_held:
+            # session 13520 (LB50): a held table's entity list names the open grids only, and how many more are held
+            open_ = [k for k in items if not HELD_NAME.search(str(k))]
+            n = len(items) - len(open_)
+            return ", ".join(str(k) for k in open_[:25]) + (f"{', and' if open_ else ''} {n} more, {HELD_MORE}" if n else "")
         return ", ".join(str(k) for k in items[:25])
     if "see" in v:
         return "see the variables below"
@@ -77,7 +94,16 @@ def values_text(v, ranges=True):
     if "earliest" in v:
         parts.append(f"{v['earliest']} to {v['latest']}")
     if "examples" in v:
-        parts.append("for example " + ", ".join(str(x) for x in v["examples"][:3]))
+        ex = list(v["examples"])
+        if drop_held:
+            open_ = [x for x in ex if not HELD_NAME.search(str(x))]
+            n = len(ex) - len(open_)
+            if open_:
+                parts.append("for example " + ", ".join(str(x) for x in open_[:3]))
+            if n:
+                parts.append(f"and {n} more, {HELD_MORE}")
+        else:
+            parts.append("for example " + ", ".join(str(x) for x in ex[:3]))
     if "distinct" in v:
         parts.append(f"{v['distinct']} distinct")
     return "; ".join(parts)
@@ -291,7 +317,11 @@ def site_json():
                 unit = s.get("unit", "")
             else:
                 label, unit = c.get("label") or "", c.get("unit") or ""
-            vt = values_text(c.get("values"), ranges=not (held and c["name"] == "value"))
+            # session 13520 (LB49): a held table prints no lowest-to-highest range for any number column (a held grid's
+            # figure may be either end), dates and years kept; (LB50) its entity examples name no held grid
+            number = (c.get("type") or "") in ("number", "integer") or c["name"] == "value"
+            vt = values_text(c.get("values"), ranges=not (held and number and not year_like(c["name"])),
+                             drop_held=held and c["name"] in ("entity", "entity_id"))
             if "see" in (c.get("values") or {}):
                 # the page shows no variables table: name the variables here (the documents list them in full)
                 names = [v["name"] for v in d.get("variables") or []]

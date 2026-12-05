@@ -27,6 +27,19 @@ export function heldRegistryRow(s: { source?: string; report?: string }): boolea
   return (HELD_SOURCE_WORDS.test(id) || HELD_SOURCE_WORDS.test(report)) && !GAS.test(id) && !GAS.test(report);
 }
 
+/** Session 13520 (laptop audit LB51): the same rule on a catalogue table, so that /data's Tables list, a publisher's
+ * tables count and lib/about.ts open() follow the Sources list: no tool-held table, and no table whose name or source id
+ * carries a battery, storage or shoulder word (heldRegistryRow's words; "erw:storage_buildout", "caiso_battery_storage").
+ * A natural gas storage table stays (its source "eia:natural-gas/stor/..."), and a list of outlets in source_report
+ * ("Energy-Storage.news") is not an id: only a part with a colon is read as one. */
+export function tableListed(r: { table_name: string; source_report?: string | null }): boolean {
+  if (TOOL_HELD_TABLE.test(r.table_name)) return false;
+  const ids = (r.source_report ?? "").split(";").map((x) => x.trim()).filter((x) => x.includes(":"));
+  if (ids.some((id) => GAS.test(id))) return true;
+  if (HELD_SOURCE_WORDS.test(r.table_name)) return false;
+  return !ids.some((id) => heldRegistryRow({ source: id, report: id }));
+}
+
 /** Session 13516 (laptop audit LB35): the one rule for the registry rows a page lists, so that /terms ("The N data
  * sources this site lists") and /data ("Sources, by publisher") count the same rows: no news outlet (counted apart on
  * /terms), no tool-held source, no battery, storage, shoulder or seller row (heldRegistryRow), and not the ERW's own

@@ -52,13 +52,15 @@ class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
         # chain 800: the rule moved to its own module, lib/toolheld.ts, which about.ts re-exports (test 408)
         # session 13516 (laptop audit LB34): the seller tool's own table and source too
         self.assertIn("export const TOOL_HELD_TABLE = /^battery_stack|^merchant_revenue(_monthly)?$/;", src("site", "lib", "toolheld.ts"))
-        self.assertIn('export { TOOL_HELD_TABLE, toolHeldSource };', about)
+        self.assertIn('export { TOOL_HELD_TABLE, tableListed, toolHeldSource };', about)   # session 13520 (LB51): tableListed too
         self.assertIn("window 1's reviewer walk", about)
-        self.assertIn("if (TOOL_HELD_TABLE.test(r.table_name)) return false;", about)
+        # session 13520 (laptop audit LB51): open() reads the table form of the one rule (lib/toolheld.ts tableListed)
+        self.assertIn("if (!tableListed(r)) return false;", about)
+        self.assertIn("if (TOOL_HELD_TABLE.test(r.table_name)) return false;", src("site", "lib", "toolheld.ts"))
 
     def test_the_data_page_and_its_sources_read_the_same_rule(self):
         page = src("site", "app", "data", "page.tsx")
-        self.assertIn("read.data.filter((r) => !TOOL_HELD_TABLE.test(r.table_name))", page)
+        self.assertIn("read.data.filter((r) => tableListed(r))", page)   # session 13520 (LB51)
         # the count of the Tables section and its rows are the same filtered list
         self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held whole for a license", page)  # 13508 (FD12)
         ds = src("site", "lib", "datasources.ts")
@@ -69,14 +71,23 @@ class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
     def test_open_leaves_out_the_battery_tools_tables_and_keeps_battery_data(self):
         got = node_json(
             'const { open, toolHeldSource } = await import("@/lib/about");'
-            'const row = (t) => ({ table_name: t, iso: "CAISO;ERCOT", license: "public" });'
-            'const names = ["battery_stack_monthly", "battery_stack_stress_daily", "caiso_battery_storage", "storage_capacity", "iso_rtm_hub_prices"];'
-            "console.log(JSON.stringify({ kept: open(names.map(row)).map((r) => r.table_name),"
+            'const row = (t, s) => ({ table_name: t, iso: "CAISO;ERCOT", license: "public", source_report: s ?? null });'
+            'const names = [["battery_stack_monthly"], ["battery_stack_stress_daily"], ["caiso_battery_storage", "caiso:todays_outlook_storage"], ["storage_capacity", "erw:storage_capacity"], ["iso_rtm_hub_prices"]];'
+            'const { tableListed } = await import("@/lib/toolheld");'
+            "console.log(JSON.stringify({ kept: open(names.map(([t, s]) => row(t, s))).map((r) => r.table_name),"
+            ' gas: tableListed({ table_name: "eia_gas_storage_weekly", source_report: "eia:natural-gas/stor/wkly" }),'
+            ' outlets: tableListed({ table_name: "datacenter_projects", source_report: "Bloomberg;Energy-Storage.news" }),'
             ' src: ["erw:battery_stack", "caiso:todays_outlook_storage", "erw:storage_daily_cycle_caiso", undefined].map(toolHeldSource) }));')
         self.assertNotIn("battery_stack_monthly", got["kept"])
         self.assertNotIn("battery_stack_stress_daily", got["kept"])
-        for t in ("caiso_battery_storage", "storage_capacity", "iso_rtm_hub_prices"):
-            self.assertIn(t, got["kept"], t)
+        # session 13520 (laptop audit LB51): the battery and storage tables go with the Sources list's rows (the ruling of
+        # 4 December, window2.md question 7); a natural gas storage table and a table whose outlets include
+        # Energy-Storage.news stay
+        for t in ("caiso_battery_storage", "storage_capacity"):
+            self.assertNotIn(t, got["kept"], t)
+        self.assertIn("iso_rtm_hub_prices", got["kept"])
+        self.assertTrue(got["gas"])
+        self.assertTrue(got["outlets"])
         self.assertEqual(got["src"], [True, False, False, False])
 
     def test_the_sources_list_names_no_battery_revenue_stack(self):
