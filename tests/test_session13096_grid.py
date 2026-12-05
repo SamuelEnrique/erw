@@ -286,11 +286,27 @@ class TheAlertsPage(unittest.TestCase):
         self.assertIn(f"So 2021 shows {len(y2021)} days", self.p)
 
 
+class TheQueue(unittest.TestCase):
+    def test_the_queues_storage_kind_is_the_internal_views(self):
+        y = grid("YourGrid.tsx")
+        self.assertIn(".filter((r) => (r.n || r.done) && !(reviewer && STORAGE_WORD.test(r.t)))", y)
+        self.assertIn("<Building g={g} d={d} reviewer={reviewer} />", y)
+        self.assertEqual(y.count("check="), 17)            # test_session473's count: no figure key added or lost
+
+
 class ThePayloadCheck(unittest.TestCase):
     def test_the_grid_shows_no_battery_word_to_a_reviewer(self):
         s = src("site", "scripts", "check-reviewer-payload.mjs")
         self.assertIn("export const GRID_NO_BATTERY = (address) => /^\\/grid(?:\\?|$)/.test(address);", s)
-        self.assertIn("if (GRID_NO_BATTERY(address) && seenTotal.battery) { fails += 1;", s)
+        self.assertIn("const gridWords = GRID_NO_BATTERY(address) && html?.status === 200 ? bodyBatteryWords(html.body) : [];", s)
+        out = node_eval(
+            "const m = await import('./scripts/check-reviewer-payload.mjs');"
+            "const h = '<html><head><meta name=\"description\" content=\"renewables, storage and transmission\"></head><body>"
+            "<p data-network-source=\"storage\">fresh</p><td>storage</td><span title=\"battery fleet\">x</span></body></html>';"
+            "console.log(JSON.stringify(m.bodyBatteryWords(h).length));")
+        if out is None:
+            self.skipTest("node is not here")
+        self.assertEqual(out, 2)                            # the cell and the hover title; not the head, not the data attribute
 
 
 if __name__ == "__main__":

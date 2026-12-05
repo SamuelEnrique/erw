@@ -27,7 +27,7 @@ import { carbonLeftOut, carbonLeftOutMonths, monthRuns } from "@/lib/carbonLeftO
 import { Fold } from "@/components/look";
 import { Tip } from "@/components/tool/ToolPage";
 import { internalRequest } from "@/lib/internalview";
-import { foldRows, foldedKey, groupsFor } from "@/lib/reviewerfuels";
+import { STORAGE_WORD, foldRows, foldedKey, groupsFor } from "@/lib/reviewerfuels";
 
 // Session 35: "Ask your grid". One template, seven pages (docs/grids/grids.json), for a student in a first energy
 // course: who runs the grid, where the power comes from now, what it costs, how clean it is, what is being built,
@@ -334,7 +334,9 @@ function Cost({ g, d }: { g: GridConfig; d: GridData }) {
 
 // ------------------------------------------------------------------ 6. what is being built
 
-function Building({ g, d }: { g: GridConfig; d: GridData }) {
+// session 13096 (Samuel's ruling of 4 December 2026, batteries are out of anything a reviewer reaches; found by the payload
+// check's Grid rule): the queue's "storage" kind is the internal view's; the table has no total, so nothing sums without it
+function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; reviewer?: boolean }) {
   const states = Object.keys(g.states).sort();
   const dcMw = Math.round(d.dcs.reduce((a, x) => a + (x.capacity_mw ?? 0), 0) * 10) / 10;
   const dcN = d.dcs.length;
@@ -351,7 +353,7 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
     const rows = techs.map((t) => {
       const a = d.queue.filter((q) => (q.tech ?? "unknown") === t && q.status === "active");
       return { t, n: a.length, mw: Math.round(a.reduce((s, q) => s + (q.capacity_mw ?? 0), 0) * 10) / 10, done: d.queue.filter((q) => (q.tech ?? "unknown") === t && q.status === "completed").length };
-    }).filter((r) => r.n || r.done).sort((a, b) => b.mw - a.mw);
+    }).filter((r) => (r.n || r.done) && !(reviewer && STORAGE_WORD.test(r.t))).sort((a, b) => b.mw - a.mw);
     const k = (s: string, t: string, what: string) => `gridq|${g.queue_table}|${s}|${t}|${what}`;
     queue = (
       <>
@@ -453,6 +455,7 @@ function Written({ md, slug }: { md: string; slug: string }) {
 
 /** Session 237: a grid page's blocks that the Now view draws under its sentence and numbers, in the page's own order. */
 export async function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
+  const reviewer = !(await internalRequest());   // session 13096: the queue's storage kind
   const md = DOCS.grids[g.slug] ?? "";
   const parts = md.split(/\n(?=## )/).slice(1); // the five sections
   const first = parts[0] ?? "", rest = parts.slice(1).join("\n");
@@ -485,7 +488,7 @@ export async function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
       </Section>
       {/* session 58: California reliability v1, CAISO only */}
       {g.slug === "caiso" ? <Section id="reliability" title="Reliability" aside={<Chip tier="derived" />}><Reliability /></Section> : null}
-      <Section title="What is being built" aside={<Chip tier="derived" />}><Building g={g} d={d} /></Section>
+      <Section title="What is being built" aside={<Chip tier="derived" />}><Building g={g} d={d} reviewer={reviewer} /></Section>
       <Section title="In the news" aside={<Chip tier="model_extracted" />}><News g={g} d={d} /></Section>
 
       <Section title={`About ${g.iso}`} aside={<Chip tier="written" />}>
