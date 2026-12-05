@@ -18,8 +18,8 @@ word window 2 wrote was changed; the one new word is "Try:", the label a line of
 - The Ask box drawn as `InputPanel` is: fog, one rule, its title in the serif at 20 px; each field a labelled `Field`
   with the shared control, 44 px tall; Stage and Geography one under the other; the one cardinal button across the
   box. The form keeps its own submit (busy, closed, the gate, the cap's words), so `InputPanel`'s own form is not used.
-- The three example boxes under the field: one line, "Try: Geothermal mapping and sensing, ...", each still a button
-  that fills the field; the refusal's suggestions the same, without "Try:".
+- The three example boxes under the field: plain underlined words after "Try:", one under another (see the fixes
+  below), each still a button that fills the field; the refusal's suggestions the same, without "Try:".
 - The two finished reports, boxed cards in two columns: one list ruled between rows, each row one link (the title in
   the serif, ink, underlined in the rule color, cardinal under the pointer; window 2's two lines under it as they were).
   The open report's row on fog.
@@ -89,6 +89,22 @@ None was open: window 2 had landed every cut the read's challenge kept or change
 | FT20 | not applied: dropped by the read's own challenge (the fold and the chart's Table differ) |
 | FT21 | already done on main (session 13501); the lines kept word for word in the ruled list |
 | FT22 to FT25 | not applied: Samuel's to rule (the field's label and placeholder, the greyed tabs, the showcase) |
+
+## For Samuel and window 2
+
+- **Storage is named in a showcase report a reviewer can open.** Transmission and interconnection software
+  (`20261205T100847Z-aaea5a`), Trends tab: trend 3's fact says "over 2,060 GW of generation and storage capacity", and
+  trend 4's title is "Solar and storage dominate the queue and agreements, with 2024 entries down" (see
+  `thesis_run_..._1280_after_full.png`). The report's text is window 2's run, not this branch's; nothing here changed it.
+- The same report's first chart writes every x label as a full date ("1997-01-01"), and at 1280 px they run into
+  each other; the second chart too. A renderer matter for window 2.
+- Not checked: the internal view (no internal cookie here), a running run's progress box, a refusal on screen (it
+  needs a niche sent to the gate; no run was started), the page with the showcase empty (FT17's lone box: code kept,
+  not drawn).
+- The look parts' own tests on main: 63 of 64 pass; `components/look/ViewTabs.test.mjs:58` fails (3 tabs, 7 expected)
+  on this branch and does not touch any file it changed. Someone's change to ViewTabs or its test.
+- At 390 px the Fold's label "What a report covers:" wraps to two lines beside its value: the part's own layout,
+  left as it is.
 
 ## Not changed
 
