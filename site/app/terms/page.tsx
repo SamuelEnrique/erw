@@ -91,7 +91,7 @@ export default function Terms() {
               {data.map((s) => (
                 <tr key={s.source} className="border-b border-rule/60 align-top">
                   <td className="py-1 pr-3">{s.publisher}</td>
-                  <td className="py-1 pr-3">{reportHref(s.report_url) && !shutNote(s.report_url ?? "") ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report}</td>
+                  <td className="py-1 pr-3">{s.report_url && !shutNote(s.report_url) ? (reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report) : s.report}</td>
                   <td className="py-1 pr-3">{sourceLicense(s, verdicts)}</td>
                 </tr>
               ))}
