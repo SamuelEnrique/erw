@@ -349,6 +349,20 @@ export const REFUSED = [
   "/grid?ba=pjm", "/grid?ba=miso", "/grid?ba=nyis", "/grid?ba=isne", "/grid?node=PJM", "/grid?node=MISO", "/grid?node=NYIS",
   "/grid?node=ISNE", "/grid?grid=iso-ne", "/grid?grid=pjm.", "/grid?grid=p-j-m", "/grid?view=network&node=PJM", "/grid?view=mix&ba=pjm",
 ];
+// chain 800, session 13096 (the laptop's audit rows LA13 to LA19; Samuel's rulings of 4 December 2026: batteries are out of
+// anything a reviewer reaches, and the storage group is folded into "Other"): the Grid tool's four views, for every grid
+// a reviewer may open, must SHOW no battery or storage word, with or without --strict (the internal view keeps them)
+export const GRID_NO_BATTERY = (address) => /^\/grid(?:\?|$)/.test(address);
+/** The battery and storage words of what the page's body SHOWS a reader: its text and the words read on hover or aloud
+ *  (title, aria-label, alt, placeholder) of the body, outside its scripts and styles. The head (the site's description,
+ *  "... renewables, storage and transmission", on every page) and the data attributes (data-network-source="storage",
+ *  the source of the network's copy) are not the tool's words to a reviewer. */
+export function bodyBatteryWords(html) {
+  const body = (html.match(/<body[\s\S]*<\/body>/) ?? [html])[0].replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<style[\s\S]*?<\/style>/g, " ");
+  const attrs = [...body.matchAll(/\s(?:title|aria-label|alt|placeholder)="([^"]*)"/g)].map((m) => m[1]);
+  const text = ent([body.replace(/<!-- -->/g, "").replace(/<[^>]+>/g, " "), ...attrs].join(" | "));
+  return wordsIn(text).filter((w) => w.rule === "battery").map((w) => text.slice(Math.max(0, w.at - 50), w.at + w.word.length + 30).replace(/\s+/g, " "));
+}
 export const NARROW = ["/grid/authority/erco", "/grid/authority/ciso", "/grid/authority/pjm", "/grid/story/east_heat_2025", "/grid/story/uri_2021"];
 // not a watch line's file: its name is ".json", which next start answers with 500 (a host serves it); these two have a name
 export const OPENED = ["/analysis-files/gallery/forecast_error/ba=erco_window=7.json", "/analysis-files/gallery/negative_price_hours/hub=HB_BUSAVG_iso=ercot_months=12.json"];
@@ -493,6 +507,8 @@ async function main() {
         }
         if (strictHits.length) { fails += 1; lines.push(`  ${way}: --strict: the page shows ${strictHits.map(([k, n]) => `${n} ${k}`).join(", ")}`); }
       }
+      const gridWords = GRID_NO_BATTERY(address) && html?.status === 200 ? bodyBatteryWords(html.body) : [];
+      if (gridWords.length) { fails += 1; lines.push(`  html: the Grid tool shows ${gridWords.length} battery or storage words to a reviewer (session 13096): ${gridWords.slice(0, 3).map((w) => `...${w}...`).join(" ")}`); }
       if (seenTotal.battery || seenTotal.held) shownPages.push([address, seenTotal]);
       console.log(`${lines.length ? "FAIL" : "ok  "} ${address}  (html ${html?.status ?? "-"}, ${html ? (html.body.length / 1024).toFixed(0) : "-"} KB, ${html?.ms ?? "-"} ms; shown: battery ${seenTotal.battery}, held ${seenTotal.held})`);
       for (const l of lines) console.log(l);

@@ -6,6 +6,8 @@ import { count, shown } from "@/lib/format";
 import { DAILY, EMERGENCIES, GEHR, daysByYear, dailyNotices, dailyVar, gridNotices, typeName } from "@/lib/reliability";
 import { attempt } from "@/lib/supabase";
 import { InternalOnly } from "./InternalOnly";   // chain 800, hostile read G1; session 12213: a server wrapper
+// chain 800, session 13090 (the laptop's audit row LA41): the two grey notes, word for word, in Folds (look B)
+import { Fold } from "@/components/look";
 
 // Session 58: California reliability v1, /grid/caiso's "Reliability" section. Every Flex Alert and emergency CAISO lists
 // since 1998 (caiso_grid_emergencies), and how tight its evenings were day by day since 2018 (caiso_reliability_daily: peak
@@ -103,12 +105,12 @@ export async function Reliability() {
           </table>
         </div>
       ) : <p className="text-sm text-muted">The notices could not be read: {ns.reason}</p>}
-      <p className="mb-4 max-w-3xl text-xs text-muted">
+      <div className="mb-4 max-w-3xl" data-reliability-note="notices"><Fold label="How the notices are counted"><p className="m-0 text-sm">
         Days with at least one notice of each type, as CAISO counts them; a notice for one region counts as that day. Stage emergencies, Alerts and Warnings were
         CAISO&apos;s notices until April 2022; EEA Watch and EEA 1 to 3 since May 2022. The table holds {count(notices.length)} notices, the latest on{" "}
         {lastNotice?.event_date.slice(0, 10) ?? "no day"}. Our day counts match CAISO&apos;s own yearly summary in 214 of 232 year and type cells; the 18 that
         differ, and why, are in <Link href="/data/methods/california_reliability">the method</Link>.
-      </p>
+      </p></Fold></div>
 
       <h3 className="mb-1 text-base">The latest notices</h3>
       <ul className="mb-4 max-w-3xl text-sm">
@@ -127,11 +129,11 @@ export async function Reliability() {
       <div className="mb-4 overflow-x-auto"><table className="w-full text-sm"><Head /><tbody>{tight.map((p) => <Row key={p.ts_utc} p={p} x={x} />)}</tbody></table></div>
       <h3 className="mb-1 text-base">The latest fourteen days held</h3>
       <div className="mb-2 overflow-x-auto"><table className="w-full text-sm"><Head /><tbody>{latest.map((p) => <Row key={p.ts_utc} p={p} x={x} />)}</tbody></table></div>
-      <p className="mb-2 max-w-3xl text-xs text-muted">
+      <div className="mb-2 max-w-3xl" data-reliability-note="days"><Fold label="What these tables leave out"><p className="m-0 text-sm">
         Not here yet: the day&apos;s available supply (CAISO&apos;s Today&apos;s Outlook &quot;available resources&quot; is not in the warehouse), so peak demand is not set against it<InternalOnly otherwise=".">;
           and batteries before 2025-08-24.</InternalOnly> Demand is EIA-930&apos;s for CAISO&apos;s balancing authority, hourly, Pacific days. A September 2022 heat wave set the
         highest peak held: <Link href="/events/caiso-heat-2022">the event page</Link>.
-      </p>
+      </p></Fold></div>
       {/* chain 800, hostile read G1: the source line names the batteries' source only for a browser that is drawn their column */}
       <InternalOnly otherwise={<Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930`} />}>
         <Cite tables={[EMERGENCIES, DAILY]} note={`California ISO, Grid Emergencies History Report (${GEHR}); EIA-930; CAISO Today's Outlook batteries`} />

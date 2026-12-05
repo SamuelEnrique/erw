@@ -1,5 +1,8 @@
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { Cite } from "@/components/Cite";
+// chain 800, session 13090 (the laptop's audit row LA38): the Clean tab's grey notes, word for word, in Folds under their
+// tables and chart (look B: no visible grey paragraph); the lead in ink, its Method link kept
+import { Fold } from "@/components/look";
 import { LineChart, type Line } from "@/components/LineChart";
 import { NoData } from "@/components/NoData";
 import { Num } from "@/components/Num";
@@ -52,6 +55,11 @@ function Tier() {
 const N = (r?: SeriesRow) =>
   r ? <Num check={`series|${T}|${r.entity}|${r.variable}|${r.ts_utc}`} raw={r.value}>{shown(r.value)}</Num> : <span className="text-muted">not held</span>;
 
+/** Session 13090: a note, word for word, in a Fold under its table or chart (it stood as a grey paragraph). */
+function Note({ label, mark, children }: { label: string; mark: string; children: React.ReactNode }) {
+  return <div className="mt-2 max-w-3xl" data-clean-note={mark}><Fold label={label}><p className="m-0 text-sm">{children}</p></Fold></div>;
+}
+
 function Monthly({ rows }: { rows: SeriesRow[] }) {
   // session 118: a month computed on an impossible hour, and California's months without hydro, are not shown
   // (lib/carbonLeftOut.ts): the table behind this page holds them until its next build (Samuel's ruling of 30 November 2026)
@@ -75,11 +83,11 @@ function Monthly({ rows }: { rows: SeriesRow[] }) {
           ) : null;
         })}
       </div>
-      <p className="mt-1 text-xs text-muted">
+      <Note label="About this chart" mark="monthly">
         Intensity of generation, kg CO2/MWh: each month&apos;s CO2 over its net generation, for UTC months whose every day is
         complete; a month with a missing day is left out, so a line can have gaps. The first and the latest complete month
         per ISO are given in figures.
-      </p>
+      </Note>
       {out.length ? (
         <p className="mt-2 max-w-3xl border-l-2 border-accent bg-paper px-3 py-1.5 text-xs" data-carbon-left-out={out.length}>
           <strong>Left out of this chart: {out.length} months the table still holds.</strong>{" "}
@@ -129,7 +137,7 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
   return (
     <>
       <CaisoBreakNote />
-      <p className="mb-5 max-w-3xl text-sm text-muted">
+      <p className="mb-5 max-w-3xl text-sm text-ink">
         How much CO2 each ISO&apos;s power carries, from EIA&apos;s hourly CO2 estimates for EIA-930. <Link href={METHOD}>Method</Link>.
       </p>
 
@@ -162,11 +170,11 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
                 ))}
               </tbody>
             </table>
-            <p className="mt-1 text-xs text-muted">
+            <Note label="Of generation, of demand: how each is counted" mark="latest">
               Of generation: the CO2 EIA estimates for the power made in the ISO (each fuel&apos;s generation in the hour times one emission factor for that fuel, so which plant ran does not enter), over its net generation; from {caisoJoinDay()} California&apos;s is over CAISO&apos;s own supply, imports excluded. Of demand: the CO2 of
               the power used there, imports counted at EIA&apos;s own estimate of their CO2 and exports taken out, over its demand; the two differ by trade. Both are averages over all the power of the hour, not the CO2 an added MWh of load would cause, which can be half the average or half as much again. EIA
               publishes generation a day or more late, so the latest hour is not the current one.
-            </p>
+            </Note>
           </div>
         )}
         {/* chain 800, hostile read G6, Samuel's word of 4 December 2026: California's generation side is over CAISO's own supply from the join (warehouse/derived/caiso_join.py) */}
@@ -200,7 +208,7 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
                   ))}
                 </tbody>
               </table>
-              <p className="mt-1 text-xs text-muted">The hour beside each figure is its hour start, UTC. Hover a figure for its table, entity and hour.</p>
+              <Note label="About these figures" mark="last24">The hour beside each figure is its hour start, UTC. Hover a figure for its table, entity and hour.</Note>
             </div>
           </>
         ) : (

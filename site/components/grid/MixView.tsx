@@ -1,4 +1,5 @@
 import { SiteLink } from "@/components/SiteLink";
+import { ViewTabs } from "@/components/look";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
 import { Legend } from "@/components/StackedArea";
 import { HOURLY_FUELS, Hourly, LATEST, MONTHLY, Missing, Monthly, Today } from "@/components/mix/Now";
@@ -8,11 +9,13 @@ import { daysAgo, series } from "@/lib/data";
 import { GRIDS, calName, periodOf } from "@/lib/mix2";
 import { CLEAN, HISTORY, MIX, PLUS, STRESS } from "@/lib/mixdata";
 import { ALL_GRIDS, FACTORS, MAX_GRIDS, NO_GRID_CHOICE, SEASON_NAMES, VIEWS, filtered, gridUse, hrefOf, toggled, type Choice } from "@/lib/mixpage";
-import { gridHref } from "@/lib/gridtool";
+import { GRID_CHOICES, gridHref } from "@/lib/gridtool";   // chain 800, session 13094 (LA40): GRID_CHOICES
+import { Tip } from "@/components/tool/ToolPage";   // session 13094 (LA40)
 import { BAS, STATES } from "@/lib/regions";
 import { attempt } from "@/lib/supabase";
 import { internalRequest } from "@/lib/internalview";   // chain 800, session 13060 (row LA28): the held grids' chips and options
 import { HELD_GRID } from "@/lib/reviewer";
+import { groupsFor } from "@/lib/reviewerfuels";   // chain 800, session 13090 (LA15, LA18)
 
 // Session 133: the energy mix, one page at one address. It holds what /mix (session 18), /mix/v2 (94), /mix/clean (122)
 // and /mix/stress (123) showed, as views of this page (those addresses redirect here: next.config.ts; their pages are
@@ -46,7 +49,9 @@ async function Controls({ c }: { c: Choice }) {
   const py = period.slice(0, 4);
   const allYears = Array.from({ length: Number(MIX[first].upto.slice(0, 4)) - 2018 }, (_, i) => String(2019 + i));
   return (
-    <div className="mb-5 grid gap-1.5 border-y border-rule py-2" data-controls="1">
+    // chain 800 (the Grid's look B, session 13041): the view's choices in one fog panel with a rule-colored edge, as the
+    // look parts' InputPanel draws one; the chips themselves are as they were (the reviewer's CSS keys on data-chip)
+    <div className="mb-6 grid gap-2 border border-rule bg-paper p-3" data-controls="1" role="group" aria-label="Choose what the view draws">
       {use === "compare" ? (
         <Chips label="Select grids" items={grids.map((g) => { const on = c.grids.includes(g.slug); const full = !on && c.grids.length >= MAX_GRIDS;
           return { key: g.slug, label: g.name, on, off: full, title: full ? `Up to ${MAX_GRIDS} grids at once: take one off first.` : on && c.grids.length === 1 ? "The last grid stays." : undefined, href: hrefOf(c, { grids: toggled(c.grids, g.slug) }) }; })} />
@@ -105,6 +110,8 @@ async function NowView({ c }: { c: Choice }) {
   const caiso = `EIA's hourly generation series for California changed on ${caisoJoinDay()} and is not drawn. California's mix from CAISO's own data is in the views beside this one.`;
   const failed = (reason: string) => <Missing why={`The table could not be read just now: ${reason}`} words="working on it" />;
   const h2 = "mb-2 border-b border-accent pb-0.5 font-serif text-lg text-accent";
+  // chain 800, session 13090 (LA15, LA18): a reviewer's legend, bars, layers and state groups carry no storage group
+  const reviewer = !(await internalRequest());
   return (
     <>
       <form method="get" className="mb-6 flex flex-wrap items-end gap-4" data-now-form="1">
@@ -128,46 +135,59 @@ async function NowView({ c }: { c: Choice }) {
               {/* session 5501 (Grid faults row 6): the heading said "today so far" over 2026-11-13 on 14 November; EIA publishes
                   fuel data a day or more after the hour, so the day shown is the latest EIA has published, its date in the line */}
               <h2 className={h2}>{b.label}: the latest day EIA has published, so far</h2>
-              {withheld ? <Missing why={caiso} /> : latest.ok ? <Today rows={latest.data} label={b.label} /> : failed(latest.reason)}
+              {withheld ? <Missing why={caiso} /> : latest.ok ? <Today rows={latest.data} label={b.label} reviewer={reviewer} /> : failed(latest.reason)}
             </section>
             <section id={i ? `hourly-${b.code}` : "hourly"} className="mb-8">
               <h2 className={h2}>{b.label}: hourly mix, last 7 days</h2>
-              <Legend items={HOURLY_FUELS.map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})` }))} />
-              {withheld ? <Missing why={caiso} /> : hourly.ok ? <Hourly rows={hourly.data} table={table} label={b.label} /> : failed(hourly.reason)}
+              <Legend items={groupsFor(HOURLY_FUELS, reviewer).map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})` }))} />
+              {withheld ? <Missing why={caiso} /> : hourly.ok ? <Hourly rows={hourly.data} table={table} label={b.label} reviewer={reviewer} /> : failed(hourly.reason)}
             </section>
           </div>
         );
       })}
       <section id="monthly" className="mb-8">
         <h2 className={h2}>{STATES[st]}: monthly mix since 2001</h2>
-        {monthly.ok ? <Monthly rows={monthly.data} st={st} /> : failed(monthly.reason)}
+        {monthly.ok ? <Monthly rows={monthly.data} st={st} reviewer={reviewer} /> : failed(monthly.reason)}
       </section>
     </>
   );
 }
 
 /** Session 237: the energy mix page, whole, as the Mix view of the Grid tool. */
-export function MixView({ c }: { c: Choice }) {
+/** Chain 800, session 13094 (the laptop's audit row LA40): on the Lower 48, a view drawn by grid names the grids it
+ *  opens on in its title, where a paragraph above the mix said it; the paragraph's words are the title's hover tip. */
+function ByGridTitle({ c }: { c: Choice }) {
+  if (c.base?.grid !== "us48" || c.view === "now" || c.view === "history") return null;
+  const names = c.grids.map((s) => GRID_CHOICES.find((g) => g.slug === s)?.label ?? s).join(", ");
   return (
-    <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-mix={c.view}>
-      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-2">
-        <h2 className="font-serif text-3xl text-accent">Energy mix</h2>
+    <span className="block font-sans text-base text-ink" data-mix-by-grid={c.grids.join(",")}>
+      {names} (the Lower 48 is not a grid of this view)
+      <Tip label="the grids drawn" id="mix-by-grid">This view is by grid, and the Lower 48 is not one of its grids: it opens on ERCOT. Choose grids below, or a grid above.</Tip>
+    </span>
+  );
+}
+
+export async function MixView({ c }: { c: Choice }) {
+  const reviewer = !(await internalRequest());   // chain 800, session 13090 (LA12 to LA14, LA18): handed to the views
+  return (
+    // chain 800 (the Grid's look B, session 13041): no box inside the page's sheet (a rule above it); the mix's nine views
+    // as the look parts' ViewTabs, in place of nine boxed links with a cardinal fill: the same addresses and data-view marks
+    <div className="border-t border-rule pt-4 text-ink" data-mix={c.view}>
+      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+        <h2 className="font-serif text-3xl text-accent">Energy mix<ByGridTitle c={c} /></h2>
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method, sources and gaps</SiteLink></p>
       </header>
-      <nav aria-label="Views of the mix" className="mb-3 flex flex-wrap gap-1 text-xs" data-views="1">
-        {VIEWS.map(([k, label]) => (
-          <a key={k} href={k === "clean" && c.base ? gridHref(c.base.grid, "clean") : hrefOf(c, { view: k })} aria-current={c.view === k ? "page" : undefined} data-view={k} style={{ color: c.view === k ? "var(--color-surface)" : "var(--color-ink)" }}
-            className={`border px-2 py-1 no-underline ${c.view === k ? "border-accent bg-accent" : "border-rule bg-white hover:border-accent"}`}>{label}</a>
-        ))}
-      </nav>
+      <div className="mb-4" data-views="1">
+        <ViewTabs label="Views of the mix" current={c.view} tabs={VIEWS.map(([k, label]) => ({ key: k, label, href: k === "clean" && c.base ? gridHref(c.base.grid, "clean") : hrefOf(c, { view: k }) }))} />
+      </div>
       <Controls c={c} />
       {c.view === "now" ? <NowView c={c} /> : null}
-      {c.view === "day" ? <DayView c={c} /> : null}
+      {c.view === "day" ? <DayView c={c} reviewer={reviewer} /> : null}
       {c.view === "duck" ? <DuckView c={c} /> : null}
       {c.view === "records" ? <RecordsView c={c} /> : null}
-      {c.view === "clean" ? <CleanView c={c} /> : null}
-      {c.view === "stress" ? <StressView c={c} /> : null}
-      {c.view === "supply" ? <SupplyView c={c} /> : null}
+      {c.view === "clean" ? <CleanView c={c} reviewer={reviewer} /> : null}
+      {c.view === "stress" ? <StressView c={c} reviewer={reviewer} /> : null}
+      {c.view === "supply" ? <SupplyView c={c} reviewer={reviewer} /> : null}
       {c.view === "forecast" ? <ForecastView c={c} /> : null}
       {c.view === "history" ? <HistoryView c={c} /> : null}
     </div>
@@ -175,15 +195,17 @@ export function MixView({ c }: { c: Choice }) {
 }
 
 /** Session 237: "How clean, and when" (the mix page's view, /mix/clean until session 133), as the Clean view draws it. */
-export function MixClean({ c }: { c: Choice }) {
+export async function MixClean({ c }: { c: Choice }) {
+  const reviewer = !(await internalRequest());   // chain 800, session 13090 (LA12)
   return (
-    <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-mix="clean">
-      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-2">
+    // chain 800 (session 13041): no box inside the page's sheet, as MixView
+    <div className="border-t border-rule pt-4 text-ink" data-mix="clean">
+      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
         <h2 className="font-serif text-3xl text-accent">How clean, and when</h2>
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method, sources and gaps</SiteLink></p>
       </header>
       <Controls c={c} />
-      <CleanView c={c} />
+      <CleanView c={c} reviewer={reviewer} />
     </div>
   );
 }
