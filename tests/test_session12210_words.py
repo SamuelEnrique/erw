@@ -69,13 +69,17 @@ class D1WholesaleOnly(unittest.TestCase):
     def test_the_summary_sentence_says_wholesale_energy_only(self):
         page = src("site", "app", "cost-of-power", "page.tsx")
         self.assertIn('const ENERGY_ONLY = "wholesale energy only, before delivery and fees";', page)
-        summary = page[page.index('data-summary="1"'):page.index("</p>", page.index('data-summary="1"'))]
-        # one template draws the sentence for every grid, and it carries the words between the price and the total
-        self.assertEqual(summary.count("paid USD"), 1)
-        self.assertRegex(summary, r"per MWh over the last twelve months <span data-energy-only=\"1\">\(\{ENERGY_ONLY\}\)</span>,\s+USD <span data-stat=\"l12_cost\">")
-        # the figures keep their keys (scripts/check-datacenter.mjs reads them)
-        for key in ("l12_per", "l12_cost", "gpu_hour"):
-            self.assertIn(f'data-stat="{key}"', summary)
+        # chain 800, session 13000 (look B, Samuel's choice of 5 December 2026): the headline is one figure (l12_per, its
+        # label "Wholesale energy only, last twelve months") with its sentence under it; the sentence still carries the
+        # words after the total, and the three keys stay on the headline (scripts/check-datacenter.mjs reads them)
+        head = page[page.index("<HeadlineFigure value={two(s12.per)}"):page.index("</div>", page.index("<HeadlineFigure value={two(s12.per)}"))]
+        self.assertIn('label={`Wholesale energy only, last twelve months, ${place}`}', head)
+        summary = head[head.index('data-summary="1"'):]
+        self.assertEqual(summary.count('data-energy-only="1"'), 1)
+        self.assertRegex(summary, r"USD <span data-stat=\"l12_cost\">\{usdShort\(s12\.cost \* x\.mw\)\}</span> over the last twelve months, <span data-energy-only=\"1\">\{ENERGY_ONLY\}</span>")
+        self.assertIn('stat="l12_per"', head)  # HeadlineFigure writes it as data-stat
+        for key in ("l12_cost", "gpu_hour"):
+            self.assertIn(f'data-stat="{key}"', head)
 
     def test_the_headline_card_says_it_too(self):
         card = src("site", "app", "cost-of-power", "LoadHeadline.tsx")

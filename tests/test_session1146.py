@@ -71,7 +71,9 @@ class TheCliLoop(unittest.TestCase):
         self.assertEqual(rec["status"], "not_in_warehouse")
         self.assertTrue(c.first.startswith("The conversation so far"))
         self.assertEqual([x["table"] for x in rec.get("nearest", [])], ["cost_of_power_monthly"])
-        self.assertRegex(rec["nearest"][0]["holds"], r"^power data; .*from erw:cost_of_power$")
+        # session 13504 (first-visit read of /ask, K10): the line ends with the span; no step code, no source codes
+        self.assertRegex(rec["nearest"][0]["holds"], r"^power data; .* to \d{4}-\d{2}-\d{2}$")
+        self.assertNotIn("from erw:", rec["nearest"][0]["holds"])
         self.assertEqual(ask.reads_of("compare", {"a": {"table": "t", "entity": "e", "aggregation": "mean"}, "b": {"table": "u", "aggregation": "sum"}}),
                          [{"table": "t", "entity": "e", "aggregation": "mean"}, {"table": "u", "aggregation": "sum"}])
 

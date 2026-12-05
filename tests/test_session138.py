@@ -219,7 +219,7 @@ class Page(unittest.TestCase):
         self.assertIn('{tab("/cost-of-power", LABEL, active === "buy")}', tabs)
         self.assertNotIn("FROZEN_LABEL =", tabs)
         self.assertNotIn('"What power costs to buy"', tabs.split("const LABEL", 1)[1])
-        self.assertIn('title="What a datacenter pays"', self.page)
+        self.assertIn('title="Datacenters"', self.page)
 
     def test_the_page_is_locked_for_visitors(self):
         release = src("site", "lib", "release.ts")
@@ -283,7 +283,9 @@ class Page(unittest.TestCase):
         # cannot see stands under the cost table with a link to the note; it is the one paragraph of method on the face
         face = re.sub(r'<p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">.*?</p>', "", face, flags=re.S)
         face = re.sub(r"\{/\*.*?\*/\}", "", face, flags=re.S)
-        for word in ("upper bound", "price taker", "cannot see", "limitation", "caveat", "Wholesale energy only", "does not include"):
+        # chain 800, session 13000 (look B, Samuel's choice of 5 December 2026): the headline figure's label says "Wholesale energy only",
+        # as hostile read D1 (Samuel's word of 4 December 2026) asks of the headline, so it is no longer a method word here
+        for word in ("upper bound", "price taker", "cannot see", "limitation", "caveat", "does not include"):
             self.assertNotIn(word, re.sub(r"//.*", "", face), word)
         self.assertIn("/data/methods/datacenter_cost", self.page)
         note = src("docs", "methods", "datacenter_cost.md")

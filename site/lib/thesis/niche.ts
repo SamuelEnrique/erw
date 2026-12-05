@@ -120,6 +120,23 @@ export const TABLE: Topic[] = [
 export const DEFAULT_SUGGESTIONS = ["Geothermal resource mapping software", "Methane leak detection for upstream operators", "Power procurement software for datacenter developers",
   "Dynamic line rating sensors for transmission owners", "Solar panel recycling services"];
 
+/** Chain 805 (session 13505, first-visit read FT4 and FT5): the niches a reviewer is not shown (Samuel's ruling of 4
+ *  December 2026). A run whose niche matches is hidden from the reviewer who started it (lib/thesis/access.ts reads this
+ *  same pattern), so a reviewer is never offered such a chip, and a typed one is answered before the gate or the cap. */
+export const NOT_SHOWN = /batter|storage/i;
+/** What a reviewer reads for a niche that matches NOT_SHOWN; nothing is sent and no run is counted. */
+export const NOT_OPEN_WORDS = "Battery and storage niches are not open with this link. Try another niche.";
+/** The chips a reviewer is offered: none that matches NOT_SHOWN; filled from DEFAULT_SUGGESTIONS only when fewer than
+ *  three are left. */
+export function forReviewer(chips: readonly string[]): string[] {
+  const kept = chips.filter((c) => !NOT_SHOWN.test(c));
+  for (const d of DEFAULT_SUGGESTIONS) {
+    if (kept.length >= 3) break;
+    if (!kept.includes(d) && !NOT_SHOWN.test(d)) kept.push(d);
+  }
+  return kept;
+}
+
 /** The table's topic for an input, by its first sector word that the table holds; "AI" only when no other topic is named. */
 export function topicOf(words: string[]): Topic | null {
   let ai: Topic | null = null;

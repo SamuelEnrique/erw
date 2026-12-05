@@ -104,9 +104,9 @@ class TheLimit(unittest.TestCase):
 
 class TheWhy(unittest.TestCase):
     CASES = [
-        ({"bad": ["81.40"]}, "Why: the draft was checked twice and a figure in it was in no tool result."),
-        ({"bad": ["1", "2"], "units": ["x"]}, "Why: the draft was checked twice and figures in it were in no tool result and a figure was stated in a unit no tool gave it in."),
-        ({"uncited": ["t"], "no_cite": True}, "Why: the draft was checked twice and it cited a table no tool read and it was empty or cited nothing."),
+        ({"bad": ["81.40"]}, "Why: the draft was checked twice and a figure in it was in no query result."),
+        ({"bad": ["1", "2"], "units": ["x"]}, "Why: the draft was checked twice and figures in it were in no query result and a figure was stated in a unit no query gave it in."),
+        ({"uncited": ["t"], "no_cite": True}, "Why: the draft was checked twice and it cited a table no query read and it was empty or cited nothing."),
         ({"more": ["followups"]}, "Why: the draft was checked twice and it failed this chat's own checks."),
         ({}, ""),
     ]

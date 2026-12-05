@@ -7,15 +7,18 @@
 // for ever: its job is stopped at 40 minutes (.github/workflows/thesis.yml), so a run still "running" after STALE_MIN
 // minutes, or still queued after QUEUE_MIN, is told as stopped, with what the reader can do.
 
-/** The stages of a report, as the strip "How a run works" shows them: what each holds and the kind of source it reads. */
+/** The stages of a report, as the strip "What a report covers" shows them: what each holds and, where it differs from
+ *  the page's lead ("from cited sources"), the kind of source it reads. Session 13505 (the first-visit read of
+ *  5 December, FT2, FT3, FT10 to FT12): a run from the page holds no warehouse series and no policy table (its job
+ *  restores no table), so Trends reads "EIA data" and Policy "Web sources"; the four "Web sources, cited" were cut. */
 export const STAGES = [
-  { id: "scope", label: "Scope", line: "What the niche is, what is in and out, its terms.", reads: "Web sources, cited" },
-  { id: "trends", label: "Trends", line: "Five trends, each with its number; a chart where a real series measures it.", reads: "Real series: the EIA's, and the warehouse's where the run holds them" },
+  { id: "scope", label: "Scope", line: "What the niche is, what is in and out, its terms.", reads: "" },
+  { id: "trends", label: "Trends", line: "Five trends, each with a number, charted where data exist.", reads: "EIA data" },
   { id: "capital", label: "Capital", line: "Where money goes: programs, grants, loans, announced rounds.", reads: "Public sources, cited" },
-  { id: "policy", label: "Policy", line: "The policy actions that bear on the niche.", reads: "The ERW's policy monitor" },
-  { id: "risks", label: "Risks", line: "What could go wrong for the market, and what is not known.", reads: "Web sources, cited" },
-  { id: "incumbents", label: "Incumbents", line: "The established companies the sources name, and their role.", reads: "Web sources, cited" },
-  { id: "timing", label: "Timing", line: "Still being installed, or already deploying, with the evidence.", reads: "Web sources, cited" },
+  { id: "policy", label: "Policy", line: "The policy actions that bear on the niche.", reads: "Web sources" },
+  { id: "risks", label: "Risks", line: "What could go wrong for the market, and what is not known.", reads: "" },
+  { id: "incumbents", label: "Incumbents", line: "The established companies the sources name, and their role.", reads: "" },
+  { id: "timing", label: "Timing", line: "Still in pilots, or already deploying at scale, with the evidence.", reads: "" },
 ] as const;
 
 /** The runner's stage names (run.py MARKET_STAGES and the queue) and the strip's stage each one is working on. */
@@ -70,8 +73,10 @@ export function tell(run: { status?: unknown; note?: unknown; requested_at?: unk
 }
 
 export const FAILED_WORDS = "The run failed before it finished. Nothing partial is shown.";
-export const NOT_STARTED_WORDS = "The run did not start: the job that runs it was not picked up. Nothing was spent. Start it again.";
-export const STOPPED_WORDS = "The run stopped without finishing: its job ended before the report was written. Nothing partial is shown. Start it again.";
+// session 13505 (first-visit FT15): no process words ("the job", "picked up"), and no "Nothing was spent", which is not
+// true of a reviewer's run (the day's cap counts it before it is queued)
+export const NOT_STARTED_WORDS = "The run did not start. Start it again.";
+export const STOPPED_WORDS = "The run stopped before the report was written. Start it again.";
 
 /** "about 3 minutes" for a minute count, never "0 minutes". */
 export function minutesWords(m: number): string {

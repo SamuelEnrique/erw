@@ -95,6 +95,8 @@ export default function Privacy() {
           <li><strong>Email sign-up.</strong> The address you give, what you chose to receive, and the times it was added, confirmed or unsubscribed. See <Link href="/terms">Terms</Link>.</li>
           <li><strong>Questions asked on Ask.</strong> The time, the question and whether it was answered, with nothing that identifies who asked. The question is sent to a Claude model from Anthropic to be answered.</li>
           <li><strong>The battery game.</strong> Each finished play (the day played, the moves, the score) under a random number made for that one play, and, if you choose to post a score, the nickname you type. No address and no account.</li>
+          <li><strong>Thesis Builder.</strong> Each thesis you start, the report written for it and the times, stored with the run; with a review link, the link&apos;s label. The thesis is sent to a Claude model from Anthropic, on GitHub&apos;s servers, to write the report.</li>
+          <li><strong>Ask for an analysis.</strong> Your question and the email address you give, stored with the request so that a person can answer you by email.</li>
         </ul>
       </Section>
 
@@ -102,7 +104,8 @@ export default function Privacy() {
         <p className="text-sm">
           The site is served by Vercel and its database is at Supabase; like any host they handle each request, IP address included, and
           keep their own operational logs under their own terms. The charts load one script file, the ECharts library, from the public
-          library host cdnjs (Cloudflare), which therefore receives a request from your browser. Fonts are served by this site itself.
+          library host cdnjs (Cloudflare), which therefore receives a request from your browser. Sign-up emails are sent through Resend. Thesis Builder&apos;s runs are
+          carried out by GitHub Actions, and the thesis goes to Anthropic&apos;s Claude. Fonts are served by this site itself.
           There is no advertising network, no social media widget and no third-party analytics on any page.
         </p>
       </Section>

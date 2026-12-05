@@ -98,4 +98,18 @@ test("the committed cards and catalogue: the battery ones go, the others stay", 
   for (const e of cat.filter((x) => h.cardShown(x))) assert.equal(/batter|storage/i.test(`${e.id} ${e.title} ${e.tables.join(" ")}`), false, e.id);
 });
 
+// session 13506 (first-visit /research, the Challenge's close): a card's own page, /research/card/<id>, is shut to a
+// reviewer by the proxy alone (lib/reviewer.ts, NEVER, by the address's spelling). Every committed card that Research
+// leaves out must also be an address a reviewer may not open, so a later battery card whose id lacks the word fails here
+// before it lands.
+const r = await import("../lib/reviewer.ts");
+test("every card Research leaves out is shut at its own address for a reviewer", () => {
+  const dir = path.join(site, "data", "findings");
+  const cards = fs.readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "catalogue.json").map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
+  const gone = cards.filter((c) => c.card_id && !h.cardShown(c));
+  assert.ok(gone.length > 0);
+  for (const c of gone) assert.equal(r.reviewerMay(`/research/card/${c.card_id}`), false, c.card_id);
+  for (const c of cards.filter((x) => x.card_id && h.cardShown(x))) assert.equal(r.reviewerMay(`/research/card/${c.card_id}`), true, c.card_id);
+});
+
 console.log(`${n} tests passed`);

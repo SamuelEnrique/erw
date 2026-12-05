@@ -163,7 +163,9 @@ class ScenarioASetsTheHeadline(unittest.TestCase):
             self.assertEqual(battery.count(words), 1, words)
         for words in ("<SellerDecisions ", "<CoverHeadline ", "<SellerScenarios ", "<SellerSensitivity "):   # session 212: the months and "Debt coverage" are the CSV
             self.assertEqual(seller.count(words), 1, words)
-        for words in ("<LoadDecisions ", "<LoadHeadline "):
+        # chain 820 (the look parts): the headline is HeadlineFigure, the load as "Your load" describes it; scenario A's
+        # figures stay in its own section, and the power per GPU-hour still follows A's power per GPU (GpuHourOfA)
+        for words in ("<LoadDecisions ", "<HeadlineFigure "):
             self.assertEqual(dc.count(words), 1, words)
         self.assertEqual(dc.count("<GpuHourOfA "), 2)                                      # the summary sentence and "What will it cost"
 

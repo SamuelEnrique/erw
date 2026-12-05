@@ -1,13 +1,13 @@
-// Energy Research Warehouse (ERW) site, chain 805 (session 12404): Thesis Builder (/thesis), the strip "How a run
-// works" above the reports: the seven stages of a report in order, each with one line and the kind of source it reads
+// Energy Research Warehouse (ERW) site, chain 805 (session 12404): Thesis Builder (/thesis), the strip "What a
+// report covers" ("How a run works" until session 13505, first-visit FT13) above the reports: the seven stages of a report in order, each with one line and the kind of source it reads
 // (site/lib/thesis/progress.ts, STAGES). A visual, read in fifteen seconds: numbered steps joined by a rule, the line
 // under each, the source as a small caption. While a run is running, `at` marks the stage it is working on.
 import { STAGES } from "@/lib/thesis/progress";
 
 export function HowItWorks({ at = null, compact = false }: { at?: number | null; compact?: boolean }) {
   return (
-    <section aria-label="How a run works" className={compact ? "" : "mb-6"} data-thesis-how="1">
-      {compact ? null : <h2 className="mb-3 text-sm font-semibold">How a run works</h2>}
+    <section aria-label="What a report covers" className={compact ? "" : "mb-6"} data-thesis-how="1">
+      {compact ? null : <h2 className="mb-3 text-sm font-semibold">What a report covers</h2>}
       <ol className="grid grid-cols-2 gap-x-3 gap-y-4 sm:grid-cols-4 lg:grid-cols-7">
         {STAGES.map((s, i) => {
           const on = at === i;
@@ -27,7 +27,8 @@ export function HowItWorks({ at = null, compact = false }: { at?: number | null;
               {compact ? null : (
                 <>
                   <p className="mt-1 text-xs leading-snug">{s.line}</p>
-                  <p className="mt-0.5 text-xs leading-snug text-muted">{s.reads}</p>
+                  {/* session 13505 (first-visit FT10): a stage whose source is the lead's "cited sources" says nothing more */}
+                  {s.reads ? <p className="mt-0.5 text-xs leading-snug text-muted">{s.reads}</p> : null}
                 </>
               )}
             </li>

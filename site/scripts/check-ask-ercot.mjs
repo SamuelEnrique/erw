@@ -81,8 +81,10 @@ const code = await withBrowser(async ({ go, evaluate, wait, unlock, sleep }) => 
   const s0 = fixture.series[0];
   const drawn = await wait(`(() => { const b = document.querySelector('[data-series]'); const c = b.querySelector('canvas, svg'); return c && c.getBoundingClientRect().width > 100 ? { rows: b.querySelectorAll('tbody tr').length,
     text: b.innerText, first: b.querySelector('tbody tr')?.innerText ?? '' } : null; })()`, 15000, "the chart of the series");
-  check(drawn.rows === s0.rows.length && drawn.first.includes(s0.rows[0].key) && drawn.first.includes(s0.table), `the series is drawn as a chart with its ${s0.rows.length} rows, each naming ${s0.table} (${drawn.first.replace(/\s+/g, " ")})`);
-  check(drawn.text.includes("Source: ERW table") && drawn.text.includes(s0.source_report), "the series states its table and source report");
+  // session 13504 (first-visit read of /ask, K8 and K9): a row no longer repeats the table's id, and the line under the
+  // chart names the table without the whole table's raw source codes
+  check(drawn.rows === s0.rows.length && drawn.first.includes(s0.rows[0].key) && !drawn.first.includes(s0.table), `the series is drawn as a chart with its ${s0.rows.length} rows, none repeating ${s0.table} (${drawn.first.replace(/\s+/g, " ")})`);
+  check(drawn.text.includes("Source: ERW table") && drawn.text.includes(s0.table) && !drawn.text.includes("source report"), "the series states its table, without the source codes");
   check((await evaluate(`document.querySelector('[data-answer]').innerText`)) === fixture.answer, "the answer shown is the route's answer, character for character");
   const ups = await evaluate(`[...document.querySelectorAll('[data-followups] button')].map((b) => b.innerText)`);
   check(JSON.stringify(ups) === JSON.stringify(fixture.followups) && ups.length >= 2 && ups.length <= 3, `${ups.length} follow-up questions are offered`);

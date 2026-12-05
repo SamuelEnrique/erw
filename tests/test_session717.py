@@ -25,7 +25,9 @@ class Path(unittest.TestCase):
     def test_the_sorted_column_is_drawn_first(self):
         v = src("site", "app", "cost-of-power", "AllGridsView.tsx")
         self.assertIn('const cols = x.sort === "name" ? COLUMNS : [...COLUMNS.filter((c) => c.id === x.sort), ...COLUMNS.filter((c) => c.id !== x.sort)];', v)
-        self.assertEqual(v.count("cols.map("), 2)
+        # chain 830 (window 3): the heads and the cells are drawn from the sorted columns, the energy column as two
+        self.assertIn("const heads = tableHeads(cols, x);", v)
+        self.assertEqual(v.count("heads.map("), 2)
 
     def test_the_shared_line_keeps_its_keys(self):
         v = src("site", "app", "cost-of-power", "AllGridsView.tsx")
