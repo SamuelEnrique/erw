@@ -97,7 +97,11 @@ class Limits(unittest.TestCase):
         page = src("site", "app", "start", "page.tsx")
         self.assertIn('data-start-limits="1">{REVIEW_LIMITS}</p>', page)
         # drawn under the doors, after the four counts
-        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("DOORS.map"))
+        # session 13030 (look B, Samuel's choice of 5 December 2026): the doors are drawn as two wide ones and a ruled
+        # list of the rest (wide.map, rest.map, both filtered from DOORS), no longer by one DOORS.map; the line follows the last
+        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("rest.map"))
+        self.assertGreater(page.index("rest.map"), page.index("wide.map"))
+        self.assertIn("DOORS.filter", page)
 
 
 class OtherDoors(unittest.TestCase):
