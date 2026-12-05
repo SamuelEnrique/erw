@@ -776,13 +776,13 @@ docs/guide.md, the reader's guide.
 
 ## 10. Every table: the catalogue (generated)
 
-Generated: 2026-12-04T16:15:14Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-12-04T15:33:19Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
+Generated: 2026-12-05T10:02:41Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-12-04T15:33:19Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
 
-718 tables: 543 public, 175 held. Spans and rows move daily: erw.coverage() gives today's.
+718 tables: 542 public, 176 held. Spans and rows move daily: erw.coverage() gives today's.
 
 Each public line: table: description. Unit. Period (UTC days of the first and last interval). Granularity. License (verdict; publishers). Method note (path in the repository; "none yet" where no note names the table). Download: the site's /api/download for a table the live set holds (its window in brackets; the full history on Redivis), else the table in the Redivis dataset `datapages.erw` (Stanford, https://stanford.redivis.com/datasets/b9wm-3hb080mtm; an unreleased draft until a person releases a version, read with the dataset's access), else none yet. A description cut short ends in [...]; the full title is the table's provenance header.
 
-### 10.1 Public tables (543)
+### 10.1 Public tables (542)
 
 - `abs_suriname_electricity_annual`: One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics [...]. Unit: MW, MWh. Period: 2019-01-01 to 2023-01-01. Granularity: yearly. License: public (Algemeen Bureau voor de Statistiek in Suriname (ABS)). Method: docs/methods/abs_suriname_electricity_annual.md. Download: Redivis datapages.erw, table abs_suriname_electricity_annual.
 - `aedg_alaska_generation_monthly`: One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway. Unit: MWh. Period: 2001-01-01 to 2021-12-01. Granularity: monthly. License: public (Alaska Energy Data Gateway (ACEP, University of Alaska Fairbanks)). Method: docs/methods/aedg_alaska_generation_monthly.md. Download: Redivis datapages.erw, table aedg_alaska_generation_monthly.
@@ -854,7 +854,6 @@ Each public line: table: description. Unit. Period (UTC days of the first and la
 - `constraints_binding_monthly`: One constraint (with its contingency) in one month, from constraints_binding_hourly; derived. Unit: count, USD/MWh. Period: 2014-03-01 to 2026-11-01. Granularity: monthly. License: public (Energy Research Warehouse (ERW), derived). Method: none yet. Download: none yet (not in the live set, not yet uploaded to Redivis).
 - `cso_ireland_electricity_monthly`: Ireland's gross or net electricity output in one month, from the Central Statistics Office's table MSM01. Unit: MWh. Period: 1975-01-01 to 2026-08-01. Granularity: monthly. License: public (Central Statistics Office, Ireland (CSO)). Method: docs/methods/cso_ireland_electricity_monthly.md. Download: Redivis datapages.erw, table cso_ireland_electricity_monthly.
 - `czso_cz_regional_electricity_annual`: One Czech region's (or Czechia's) installed capacity or gross production by type of plant, or net consumption by activity, in 2024, from the Czech Statistical Office's Comparison of Regions. Unit: MWh, MW. Period: 2024-01-01 to 2024-01-01. Granularity: yearly. License: public (Czech Statistical Office (CZSO)). Method: docs/methods/czso_cz_regional_electricity_annual.md. Download: Redivis datapages.erw, table czso_cz_regional_electricity_annual.
-- `deal_counterparties`: One counterparty of the deal tracker: a name a deal in energy_deals gives as its buyer or seller, once its spellings are joined, with its deal counts. Unit: count, MW. Period: 2026-12-04 to 2026-12-04. Granularity: a snapshot (entities). License: public (Energy Research Warehouse (ERW)). Method: docs/methods/deal_counterparties.md. Download: Redivis datapages.erw, table deal_counterparties.
 - `desnz_gb_regional_consumption_annual`: One Great Britain country's or region's electricity consumption or number of meters, for one kind of customer (domestic, non-domestic, total and Economy 7 splits), in one year, 2005 to 2024. Unit: MWh, count. Period: 2005-01-01 to 2024-01-01. Granularity: yearly. License: public (UK Department for Energy Security and Net Zero (DESNZ)). Method: docs/methods/desnz_gb_regional_consumption_annual.md. Download: Redivis datapages.erw, table desnz_gb_regional_consumption_annual.
 - `desnz_gb_regional_gas_consumption_annual`: One Great Britain country's or region's weather-corrected gas consumption or number of consuming meters, for one kind of customer, in one gas year, 2005 to 2024. Unit: MWh, count. Period: 2005-01-01 to 2024-01-01. Granularity: yearly. License: public (UK Department for Energy Security and Net Zero (DESNZ)). Method: docs/methods/desnz_gb_regional_gas_consumption_annual.md. Download: Redivis datapages.erw, table desnz_gb_regional_gas_consumption_annual.
 - `desnz_regional_renewable_capacity_annual`: One UK region's installed renewable electricity capacity of one technology at the end of one year, 2003 to 2025. Unit: MW. Period: 2003-01-01 to 2025-01-01. Granularity: yearly. License: public (UK Department for Energy Security and Net Zero (DESNZ)). Method: docs/methods/desnz_regional_renewable_capacity_annual.md. Download: Redivis datapages.erw, table desnz_regional_renewable_capacity_annual.
@@ -1328,7 +1327,7 @@ Each public line: table: description. Unit. Period (UTC days of the first and la
 - `weather_obs_hourly`: One airport's mean observed temperature or wind speed in one hour, from the National Weather Service API. Unit: degF, mph. Period: 2026-09-21 to 2026-12-04. Granularity: hourly. License: public (National Weather Service (NWS, NOAA)). Method: docs/methods/weather_obs_hourly.md. Download: https://erw-flame.vercel.app/api/download?table=weather_obs_hourly (whole).
 - `wfigs_wildfires`: One wildfire of 1,000 acres or more discovered from 2015, from NIFC's WFIGS Incident Locations. Unit: degree, acre. Period: 2015-01-18 to 2026-10-21. Granularity: events, one row each. License: public (National Interagency Fire Center (NIFC)). Method: docs/methods/wfigs_wildfires.md. Download: Redivis datapages.erw, table wfigs_wildfires.
 
-### 10.2 Held tables (175): license needed, no figures
+### 10.2 Held tables (176): license needed, no figures
 
 Not served by the site, the live set or Redivis; erw.license(t) gives the reason in one sentence.
 
@@ -1362,6 +1361,7 @@ Not served by the site, the live set or Redivis; erw.license(t) gives the reason
 - `datacenter_queue_positions`: license needed (unsettled)
 - `datacenter_tracker_rollups`: license needed (internal)
 - `dbedt_hawaii_electricity_annual`: license needed (internal)
+- `deal_counterparties`: license needed (unsettled)
 - `derk_bih_electricity_annual`: license needed (internal)
 - `econtrol_austria_electricity_monthly`: license needed (internal)
 - `eec_eswatini_electricity_annual`: license needed (internal)
@@ -1560,7 +1560,7 @@ The tools' pages, States and authorities:
 - /storage/places (Batteries in every authority and state): Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned.
 
 The tools' pages, Analysis:
-- /research (Research): Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data, its Stata do-file and its Python file.
+- /research (Research): Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data and, where the card has them, its Python and Stata files.
 - /events (Events): What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids, the August 2020 heat in CAISO, Winter Storm Elliott and the summer 2023 heat in ERCOT.
 - /policy (Policy): Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones.
 - /thesis (Thesis Builder): Type a niche and get a sourced market report of it: scope and definitions, five trends each drawn with a real series, capital, incumbents, risks, policy and timing, every figure with its source; the company landscape, deal funnel and pipeline fill from a data provider's answer you paste from your own account. Internal.
