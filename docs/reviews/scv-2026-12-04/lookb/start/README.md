@@ -58,4 +58,14 @@ stays in review.
 Counted by `runs/c800/shots_lookb.mjs` (the words of `main` as drawn: closed Folds and closed tips left out).
 
 - Before: 333 at 1280 px, 333 at 390 px.
-- After: AFTER_WORDS.
+- After: 191 at 1280 px, 191 at 390 px (the 18 steps and the four tips are behind closed Folds, not gone).
+- Page height at 390 px: 1,949 before, 1,353 after. At 1280 px the whole page, footer included, is 912 px tall (900 before,
+  the doors' steps then shown).
+
+## Seen in the pictures, for Samuel
+
+- Each wide door's rule above its title and the Fold's own two rules draw three rules per door; where the wide doors
+  end and the list begins, two rules stand 32 px apart (at 390 px, the Grid's lower rule and the Datacenters' upper
+  one as well). The patch's layout, kept; a tidier page would drop the doors' own top rule.
+- The counts sentence says "11 publishers" and "92 tables with public rows", today's values from the live catalogue.
+- The header (Economics, Analysis, About menus) and the footer are not this page's files: S1, S11 and S16 wait there.
