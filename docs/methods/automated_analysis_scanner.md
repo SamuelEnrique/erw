@@ -1,4 +1,4 @@
-# Automated Analysis: the scanner (session 181)
+# Automated Analysis: the scanner
 
 The scanner looks every day over every public table of the Energy Research Warehouse (ERW) that has a time axis, and
 flags five kinds of news. Each flag becomes a draft finding card computed by code. A person rules on each draft at

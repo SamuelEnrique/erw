@@ -112,7 +112,7 @@ class TheSourceOfThePage(unittest.TestCase):
         page = src("site", "app", "data", "page.tsx")
         for field in ("r.table_name", "r.license", "r.last_run", "r.n_rows", "r.ts_max", "r.source_report", "r.interval"):
             self.assertIn(field, page, field)
-        for head in ("License", "Refreshed (UTC)", "Rows", "Last (UTC)", "Download", "Source report"):
+        for head in ("License", "Last updated (UTC)", "Rows", "Last (UTC)", "Download", "Source report"):  # session 13508 (FD13)
             self.assertIn(f">{head}</th>", page, head)
         # the counts and times are the catalogue's: none written by hand in the table's cells
         self.assertIn("{count(r.n_rows)}", page)
@@ -121,10 +121,12 @@ class TheSourceOfThePage(unittest.TestCase):
 
     def test_a_held_table_is_not_downloadable_and_the_rest_link_their_copy(self):
         page = src("site", "app", "data", "page.tsx")
-        cell = page[page.index("Held: license needed") - 200:]
+        # session 13508 (first-visit /data FD16, FD12): one word, "Held" or "Held in part", the License cell says why
+        mark = 'data-held={openNames.has(r.table_name) ? "part" : "whole"}'
+        cell = page[page.index(mark) - 200:]
         held = cell.index("licenseNeeded(r.table_name)")
-        self.assertLess(held, cell.index("Held: license needed"))
-        self.assertLess(cell.index("Held: license needed"), cell.index("/api/download?table="))
+        self.assertLess(held, cell.index(mark))
+        self.assertLess(cell.index(mark), cell.index("/api/download?table="))
         self.assertLess(cell.index("/api/download?table="), cell.index("Not yet released"))  # session 12410 (M11): no Redivis link on a row until release
         self.assertIn('r.in_live_set === "yes"', cell[:cell.index("/api/download?table=")])
         # the download route refuses a held table whatever the address (lib/license.ts)

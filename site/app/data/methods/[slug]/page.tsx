@@ -4,6 +4,7 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every 
 import { notFound } from "next/navigation";
 import { DOCS, render } from "@/lib/markdown";
 import { Codebook } from "@/components/Codebook";
+import { noteTitle } from "@/lib/notetitle";  // session 13508 (first-visit /data FD33): the note's own title
 
 export const dynamicParams = false;
 
@@ -12,7 +13,8 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps<"/data/methods/[slug]">): Promise<Metadata> {
-  return { title: `Method: ${(await params).slug}` };
+  const slug = (await params).slug;
+  return { title: noteTitle(DOCS.methods[slug] ?? "").replace(/`/g, "") || slug };
 }
 
 export default async function Method({ params }: PageProps<"/data/methods/[slug]">) {
@@ -22,7 +24,7 @@ export default async function Method({ params }: PageProps<"/data/methods/[slug]
   return (
     <Brand>
       <p className="mb-4 text-sm">
-        <Link href="/data#methods">Data</Link> / <code className="font-mono">docs/methods/{slug}.md</code>
+        <Link href="/data#methods">Data and methods</Link>
       </p>
       <article className="prose-erw" dangerouslySetInnerHTML={{ __html: render(md, `docs/methods/${slug}.md`) }} />
       {/* chain 630: the variables of the public tables this note documents, under what the page showed before */}

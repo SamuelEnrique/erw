@@ -2,15 +2,14 @@
 
 Tables: `texas_delivery_charges`, `texas_transmission_matrix`, `large_load_rules`, `large_load_rules_internal`
 
-The method of the page `/cost-of-power` ("What a datacenter pays", in review), the first tab of the cost of power
+The method of the page `/cost-of-power` ("What a datacenter pays"), the first tab of the cost of power
 tools. It answers four questions for a load the reader describes:
 what the power will cost, whether it will be there, how clean it is, and how soon it can be had.
 
 The page's face carries no method. Everything about how a figure is made, and what it leaves out, is here.
 
-**Every number, step by step** (session 190): [`datacenter_pays_algorithm.md`](datacenter_pays_algorithm.md) states
-each figure of the page in page order with its inputs, formula, edge cases and a worked example, and offers the default
-case hour by hour as CSV with a Stata do-file. Where that note and this one differ, that note is the newer and is
+**Every number, step by step**: [`datacenter_pays_algorithm.md`](datacenter_pays_algorithm.md) states
+each figure of the page in page order with its inputs, formula, edge cases and a worked example. Where that note and this one differ, that note is the newer and is
 written from the code; its section 9 lists the differences.
 
 **The page as it stands, 21 October 2026** (session 462): one page in the cost of power tools' layout (session 213), its
