@@ -1,6 +1,6 @@
 * ERW, What a datacenter pays (/cost-of-power): the headline numbers of the default case, rebuilt from erw_2026_datacenter_hourly.csv.
 
-* The default case: ERCOT, the North load zone (LZ_NORTH), a flat load of 100 MW, bought in real time. Method: docs/methods/datacenter_pays_algorithm.md.
+* The default case: ERCOT, the North load zone (LZ_NORTH), a flat load of 100 MW, bought in real time. Method: /data/methods/cost_of_power.
 
 * This do-file has not been run: Stata is not installed on the machine that wrote it. erw_2026_datacenter_replication.py follows it step for step and prints the same lines.
 

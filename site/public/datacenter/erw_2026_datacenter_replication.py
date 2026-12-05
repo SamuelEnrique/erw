@@ -8,7 +8,7 @@ erw_2026_datacenter_carbon.csv beside it, when it is there).
     python erw_2026_datacenter_replication.py [erw_2026_datacenter_hourly.csv]
 
 The default case: ERCOT, the North load zone (LZ_NORTH), a flat load of 100 MW, bought in real time. Method:
-docs/methods/datacenter_pays_algorithm.md.
+/data/methods/cost_of_power.
 """
 
 import calendar
