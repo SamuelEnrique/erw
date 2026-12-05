@@ -204,4 +204,13 @@ await test("the migration adds a column and a function and replaces nothing of 0
   assert.match(sql, /'site_ask', 'site_ask_ercot', 'site_thesis_gate'/);
 });
 
+// session 13519 (the laptop's audit row LB48): a battery niche typed in other words is not shown to a reviewer either
+await test("a battery niche in other words is not shown", () => {
+  for (const x of ["BESS developers", "lithium-ion grid assets", "Li-ion recycling", "LFP cell makers", "sodium-ion startups", "Megapack installers", "Grid battery software", "Thermal storage for commercial HVAC"])
+    assert.ok(n.NOT_SHOWN.test(x), x);
+  for (const x of ["Geothermal resource mapping software", "Methane leak detection for upstream operators", "Obsessive grid analytics", "Dynamic line rating sensors for transmission owners"])
+    assert.ok(!n.NOT_SHOWN.test(x), x);
+  assert.ok(n.forReviewer(["BESS developers", "lithium-ion grid assets"]).every((c) => !n.NOT_SHOWN.test(c)));
+});
+
 console.log(`${count} tests pass`);
