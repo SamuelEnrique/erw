@@ -14,6 +14,7 @@ import { BAS, STATES } from "@/lib/regions";
 import { attempt } from "@/lib/supabase";
 import { internalRequest } from "@/lib/internalview";   // chain 800, session 13060 (row LA28): the held grids' chips and options
 import { HELD_GRID } from "@/lib/reviewer";
+import { groupsFor } from "@/lib/reviewerfuels";   // chain 800, session 13090 (LA15, LA18)
 
 // Session 133: the energy mix, one page at one address. It holds what /mix (session 18), /mix/v2 (94), /mix/clean (122)
 // and /mix/stress (123) showed, as views of this page (those addresses redirect here: next.config.ts; their pages are
@@ -108,6 +109,8 @@ async function NowView({ c }: { c: Choice }) {
   const caiso = `EIA's hourly generation series for California changed on ${caisoJoinDay()} and is not drawn. California's mix from CAISO's own data is in the views beside this one.`;
   const failed = (reason: string) => <Missing why={`The table could not be read just now: ${reason}`} words="working on it" />;
   const h2 = "mb-2 border-b border-accent pb-0.5 font-serif text-lg text-accent";
+  // chain 800, session 13090 (LA15, LA18): a reviewer's legend, bars, layers and state groups carry no storage group
+  const reviewer = !(await internalRequest());
   return (
     <>
       <form method="get" className="mb-6 flex flex-wrap items-end gap-4" data-now-form="1">
@@ -131,26 +134,27 @@ async function NowView({ c }: { c: Choice }) {
               {/* session 5501 (Grid faults row 6): the heading said "today so far" over 2026-11-13 on 14 November; EIA publishes
                   fuel data a day or more after the hour, so the day shown is the latest EIA has published, its date in the line */}
               <h2 className={h2}>{b.label}: the latest day EIA has published, so far</h2>
-              {withheld ? <Missing why={caiso} /> : latest.ok ? <Today rows={latest.data} label={b.label} /> : failed(latest.reason)}
+              {withheld ? <Missing why={caiso} /> : latest.ok ? <Today rows={latest.data} label={b.label} reviewer={reviewer} /> : failed(latest.reason)}
             </section>
             <section id={i ? `hourly-${b.code}` : "hourly"} className="mb-8">
               <h2 className={h2}>{b.label}: hourly mix, last 7 days</h2>
-              <Legend items={HOURLY_FUELS.map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})` }))} />
-              {withheld ? <Missing why={caiso} /> : hourly.ok ? <Hourly rows={hourly.data} table={table} label={b.label} /> : failed(hourly.reason)}
+              <Legend items={groupsFor(HOURLY_FUELS, reviewer).map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})` }))} />
+              {withheld ? <Missing why={caiso} /> : hourly.ok ? <Hourly rows={hourly.data} table={table} label={b.label} reviewer={reviewer} /> : failed(hourly.reason)}
             </section>
           </div>
         );
       })}
       <section id="monthly" className="mb-8">
         <h2 className={h2}>{STATES[st]}: monthly mix since 2001</h2>
-        {monthly.ok ? <Monthly rows={monthly.data} st={st} /> : failed(monthly.reason)}
+        {monthly.ok ? <Monthly rows={monthly.data} st={st} reviewer={reviewer} /> : failed(monthly.reason)}
       </section>
     </>
   );
 }
 
 /** Session 237: the energy mix page, whole, as the Mix view of the Grid tool. */
-export function MixView({ c }: { c: Choice }) {
+export async function MixView({ c }: { c: Choice }) {
+  const reviewer = !(await internalRequest());   // chain 800, session 13090 (LA12 to LA14, LA18): handed to the views
   return (
     // chain 800 (the Grid's look B, session 13041): no box inside the page's sheet (a rule above it); the mix's nine views
     // as the look parts' ViewTabs, in place of nine boxed links with a cardinal fill: the same addresses and data-view marks
@@ -164,12 +168,12 @@ export function MixView({ c }: { c: Choice }) {
       </div>
       <Controls c={c} />
       {c.view === "now" ? <NowView c={c} /> : null}
-      {c.view === "day" ? <DayView c={c} /> : null}
+      {c.view === "day" ? <DayView c={c} reviewer={reviewer} /> : null}
       {c.view === "duck" ? <DuckView c={c} /> : null}
       {c.view === "records" ? <RecordsView c={c} /> : null}
-      {c.view === "clean" ? <CleanView c={c} /> : null}
-      {c.view === "stress" ? <StressView c={c} /> : null}
-      {c.view === "supply" ? <SupplyView c={c} /> : null}
+      {c.view === "clean" ? <CleanView c={c} reviewer={reviewer} /> : null}
+      {c.view === "stress" ? <StressView c={c} reviewer={reviewer} /> : null}
+      {c.view === "supply" ? <SupplyView c={c} reviewer={reviewer} /> : null}
       {c.view === "forecast" ? <ForecastView c={c} /> : null}
       {c.view === "history" ? <HistoryView c={c} /> : null}
     </div>
@@ -177,7 +181,8 @@ export function MixView({ c }: { c: Choice }) {
 }
 
 /** Session 237: "How clean, and when" (the mix page's view, /mix/clean until session 133), as the Clean view draws it. */
-export function MixClean({ c }: { c: Choice }) {
+export async function MixClean({ c }: { c: Choice }) {
+  const reviewer = !(await internalRequest());   // chain 800, session 13090 (LA12)
   return (
     // chain 800 (session 13041): no box inside the page's sheet, as MixView
     <div className="border-t border-rule pt-4 text-ink" data-mix="clean">
@@ -186,7 +191,7 @@ export function MixClean({ c }: { c: Choice }) {
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method, sources and gaps</SiteLink></p>
       </header>
       <Controls c={c} />
-      <CleanView c={c} />
+      <CleanView c={c} reviewer={reviewer} />
     </div>
   );
 }

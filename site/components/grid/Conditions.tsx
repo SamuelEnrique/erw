@@ -12,6 +12,11 @@ import { attempt } from "@/lib/supabase";
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { zoneWords } from "@/lib/gridtool";  // session 5403: MISO's hours named "EST", not "GMT-5"
 import { Fold } from "@/components/look";  // chain 800 (the Grid's look B, session 13041)
+// chain 800, session 13090 (the laptop's audit rows LA15, LA17, LA33, LA42): the storage group folded into Other for a
+// reviewer, decided on the server (lib/reviewerfuels.ts, lib/internalview.ts); the late-day notes into a hover tip
+import { Tip } from "@/components/tool/ToolPage";
+import { internalRequest } from "@/lib/internalview";
+import { foldedKey, groupsFor } from "@/lib/reviewerfuels";
 
 // Session 237: this file holds what app/grid/page.tsx ("Grid conditions", sessions 15 to 118) drew. The Grid tool is the
 // page at /grid now (lib/gridtool.ts); its Now view draws one region's block (GridYesterday) and its Mix view the table
@@ -52,6 +57,10 @@ const H = 3_600_000;
 const iso = (t: number) => new Date(t).toISOString().replace(/\.\d{3}Z$/, "Z");
 const hhmm = (t: number, tz: string) =>
   zoneWords(new Intl.DateTimeFormat("en-US", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZoneName: "short" }).format(new Date(t)), tz);
+
+/** Session 13090 (LA33): a moment's day in a time zone, as YYYY-MM-DD, and in words ("Dec 3"). */
+const localDayOf = (t: number, tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(t));
+const localDayWords = (t: number, tz: string) => new Intl.DateTimeFormat("en-US", { timeZone: tz, month: "short", day: "numeric" }).format(new Date(t));
 
 /** Why a day of a table is not in it: the run history's gap or failure for it, else that no run has loaded it. */
 function reason(table: string, dayStr: string): string {
@@ -114,7 +123,7 @@ export async function loadConditions(ba: (typeof BAS)[number], yesterday: string
   return { ba, day, note, demand: d.data, gen, genDay, genNote, error: null, weather: w && w.ok ? w.data : [] };
 }
 
-function Block({ r }: { r: BAResult }) {
+function Block({ r, reviewer }: { r: BAResult; reviewer: boolean }) {
   const table = DEMAND;
   const gtable = GEN;
   if (!r.day) return <NoData what={`${r.ba.label} demand`} reason={r.error ?? "no data"} />;
@@ -151,13 +160,17 @@ function Block({ r }: { r: BAResult }) {
           error page). The note breaks anywhere and its column may shrink: at 390 px the note was 490 px wide and the
           page scrolled sideways on every address of the Grid tool that draws it. */}
       <div className="min-w-0">
-        {r.note ? <p className="mb-2 border border-dashed border-rule bg-panel px-2 py-1 text-xs text-muted [overflow-wrap:anywhere]" data-conditions-note="demand">{r.note}</p> : null}
+        {/* chain 800, session 13090 (row LA42): the note stood in a dashed grey box whenever yesterday was not yet loaded,
+            which is usual; the day shown is now one ink line and the note, word for word, its hover tip */}
+        {r.note ? <p className="mb-2 text-xs text-ink [overflow-wrap:anywhere]" data-conditions-note="demand">Latest complete day: {r.day}<Tip label="the day shown" id={`cond-day-${r.ba.code}`}><span className="[overflow-wrap:anywhere]">{r.note}</span></Tip></p> : null}
         <div className="text-xs text-muted">Peak demand, {r.day} (UTC day)</div>
         <div className="text-2xl tabular-nums">
           <Num check={`series_max|${table}|demand_mw|${range}|${r.ba.entity}`} raw={peak.value}>{count(peak.value)}</Num> <span className="text-sm text-muted">MW</span>
         </div>
         <div className="mb-3 text-xs text-muted">
-          hour starting {new Date(peakT).toISOString().slice(11, 16)} UTC{r.ba.tz ? ` (${hhmm(peakT, r.ba.tz)})` : ""}
+          {/* chain 800, session 13090 (row LA33): when the peak's local hour falls on the day before or after the UTC day
+              (California's evening peak does), its local day is named beside it, so one date does not carry two peaks */}
+          hour starting {new Date(peakT).toISOString().slice(11, 16)} UTC{r.ba.tz ? ` (${hhmm(peakT, r.ba.tz)}${localDayOf(peakT, r.ba.tz) !== r.day ? `, ${localDayWords(peakT, r.ba.tz)}` : ""})` : ""}
         </div>
         <div className="text-xs text-muted">Day-ahead forecast for that hour</div>
         {fAtPeak !== undefined ? (
@@ -193,34 +206,36 @@ function Block({ r }: { r: BAResult }) {
             ))}
           </p>
         ) : null}
-        <FuelBar r={r} gtable={gtable} />
+        <FuelBar r={r} gtable={gtable} reviewer={reviewer} />
       </div>
     </div>
   );
 }
 
-function mix(gen: SeriesRow[]) {
+function mix(gen: SeriesRow[], reviewer = false) {
   const total = gen.filter((x) => x.variable === "net_generation_mw").reduce((a, x) => a + x.value, 0);
   const hoursTotal = gen.filter((x) => x.variable === "net_generation_mw").length;
   const by = new Map<string, number>();
   for (const x of gen) {
     if (x.variable === "net_generation_mw") continue;
-    by.set(fuelOf(x.variable), (by.get(fuelOf(x.variable)) ?? 0) + x.value);
+    const k = foldedKey(fuelOf(x.variable), reviewer);   // session 13090 (LA15): storage into Other for a reviewer
+    by.set(k, (by.get(k) ?? 0) + x.value);
   }
   return { total, hoursTotal, by };
 }
 
-function FuelBar({ r, gtable }: { r: BAResult; gtable: string }) {
+function FuelBar({ r, gtable, reviewer }: { r: BAResult; gtable: string; reviewer: boolean }) {
   // session 118: EIA-930's generation for California is the series the faults register calls changed; it is not drawn
   if (r.ba.code === "ciso") return <CaisoMixWithheld what="California's generation mix of the day" className="mt-4" />;
   if (r.error && !r.gen.length) return <NoData what="generation mix" reason={r.error} />;
-  const { total, hoursTotal, by } = mix(r.gen);
+  const { total, hoursTotal, by } = mix(r.gen, reviewer);
   if (!r.genDay || hoursTotal !== 24) return <NoData what={`generation mix, ${r.day}`} reason={r.genNote ?? `${gtable} has no complete day in the last 10 days`} />;
-  const pos = FUELS.map((f) => ({ ...f, mwh: by.get(f.key) ?? 0 }));
+  const pos = groupsFor(FUELS, reviewer).map((f) => ({ ...f, mwh: by.get(f.key) ?? 0 }));
   return (
     <div className="mt-4">
       <div className="mb-1 text-xs text-muted">
-        {r.genNote ? <span className="mb-1 block border border-dashed border-rule px-2 py-1 [overflow-wrap:anywhere]" data-conditions-note="generation">{r.genNote}</span> : null}Generation mix, {r.genDay}: <Num check={`series_sum|${gtable}|net_generation_mw|${r.genDay}T00:00:00Z|${iso(Date.parse(`${r.genDay}T00:00:00Z`) + 24 * H)}|${r.ba.entity}`} raw={total}>{count(total)}</Num> MWh net
+        {/* session 13090 (LA42): as the demand note, the generation note is the hover tip of one short line */}
+        {r.genNote ? <span className="mb-1 block text-ink [overflow-wrap:anywhere]" data-conditions-note="generation">The mix is of {r.genDay ?? "no complete day"}<Tip label="the mix's day" id={`cond-gen-${r.ba.code}`}><span className="[overflow-wrap:anywhere]">{r.genNote}</span></Tip></span> : null}Generation mix, {r.genDay}: <Num check={`series_sum|${gtable}|net_generation_mw|${r.genDay}T00:00:00Z|${iso(Date.parse(`${r.genDay}T00:00:00Z`) + 24 * H)}|${r.ba.entity}`} raw={total}>{count(total)}</Num> MWh net
       </div>
       <ShareBar
         parts={pos.map((f) => ({ name: f.label, value: f.mwh, color: `var(--color-fuel-${f.key})` }))}
@@ -228,7 +243,8 @@ function FuelBar({ r, gtable }: { r: BAResult; gtable: string }) {
         ariaLabel={`${r.ba.label} generation by fuel, ${r.genDay}`}
         file={`erw-${r.ba.code}-mix-${r.genDay}`}
       />
-      <Cite tables={[gtable]} note="Sum of the day's 24 hourly values by fuel, in MWh; storage charging (negative net generation) is not drawn but is in the table below" />
+      {/* session 13090 (LA17): a reviewer's note names no storage (its group is in Other) */}
+      <Cite tables={[gtable]} note={reviewer ? "Sum of the day's 24 hourly values by fuel, in MWh" : "Sum of the day's 24 hourly values by fuel, in MWh; storage charging (negative net generation) is not drawn but is in the table below"} />
     </div>
   );
 }
@@ -244,6 +260,7 @@ export async function GridYesterday({ code }: { code: string }) {
   const ba = BAS.find((b) => b.code === code);
   if (!ba) return null;
   const r = await loadConditions(ba, conditionsDay());
+  const reviewer = !(await internalRequest());
   return (
     <Section title={`${ba.label}: yesterday`} id={`yesterday-${ba.code}`}>
       {/* chain 800 (the Grid's look B, session 13041): the block's grey lead, word for word, in a Fold */}
@@ -255,14 +272,14 @@ export async function GridYesterday({ code }: { code: string }) {
       </p>
       </Fold></div>
       <div className="mb-4 flex flex-wrap gap-3 text-xs" aria-label="Fuel colors">
-        {FUELS.map((f) => (
+        {groupsFor(FUELS, reviewer).map((f) => (
           <span key={f.key} className="flex items-center gap-1">
             <span className="inline-block h-3 w-3" style={{ background: `var(--color-fuel-${f.key})` }} />
             {f.label}
           </span>
         ))}
       </div>
-      <Block r={r} />
+      <Block r={r} reviewer={reviewer} />
     </Section>
   );
 }
@@ -271,6 +288,8 @@ export async function GridYesterday({ code }: { code: string }) {
 export async function MixTable() {
   const yesterday = conditionsDay();
   const results = await Promise.all(BAS.map((b) => loadConditions(b, yesterday)));
+  const reviewer = !(await internalRequest());
+  const cols = groupsFor(FUELS, reviewer);   // session 13090 (LA15): no Storage column for a reviewer, its share in Other
   return (
       <Section title="Generation mix, as a table" id="mix-table">
         <div className="overflow-x-auto">
@@ -279,25 +298,25 @@ export async function MixTable() {
               <tr className="border-b border-rule text-left text-xs text-muted">
                 <th className="py-1 pr-3 font-normal">Region</th>
                 <th className="py-1 pr-3 font-normal">Day</th>
-                {FUELS.map((f) => (
+                {cols.map((f) => (
                   <th key={f.key} className="py-1 pr-3 text-right font-normal">{f.label}</th>
                 ))}
               </tr>
             </thead>
             <tbody>
               {results.map((r) => {
-                const { total, hoursTotal, by } = mix(r.gen);
+                const { total, hoursTotal, by } = mix(r.gen, reviewer);
                 return (
                   <tr key={r.ba.code} className="border-b border-rule/60">
                     <td className="py-1 pr-3">{r.ba.label}</td>
                     <td className="py-1 pr-3 text-xs">{r.genDay ?? ""}</td>
                     {hoursTotal === 24
-                      ? FUELS.map((f) => (
+                      ? cols.map((f) => (
                           <td key={f.key} className="py-1 pr-3 text-right tabular-nums">
                             {by.has(f.key) ? `${((by.get(f.key)! / total) * 100).toFixed(1)}%` : ""}
                           </td>
                         ))
-                      : <td colSpan={FUELS.length} className="py-1 pr-3 text-xs text-muted">no data for this day</td>}
+                      : <td colSpan={cols.length} className="py-1 pr-3 text-xs text-muted">no data for this day</td>}
                   </tr>
                 );
               })}
@@ -307,7 +326,7 @@ export async function MixTable() {
         {/* chain 800 (session 13041): the table's grey note, word for word, in a Fold */}
         <div className="mt-3 max-w-3xl"><Fold label="About this table">
         <p className="m-0 text-sm">
-          Share of the day&apos;s net generation (MWh) by fuel. Storage can be negative when it charged more than it discharged. Blank: the region
+          Share of the day&apos;s net generation (MWh) by fuel.{reviewer ? null : <> Storage can be negative when it charged more than it discharged.</>} Blank: the region
           reports no such fuel.
         </p>
         </Fold></div>

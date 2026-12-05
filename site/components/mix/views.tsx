@@ -18,6 +18,12 @@ import { CLEAN, FORECAST, HISTORY, MIX, PLUS, STRESS, type Hourly, type Slug } f
 import { DASHES, FUEL_COLOR, FUEL_WORDS, GRID_COLORS, HOURS, SEASON_NAMES, n0, n1, n2, ofPeak, peakOf, yearShade, type Choice } from "@/lib/mixpage";
 import { STATES } from "@/lib/regions";
 import * as stress from "@/lib/stress";
+// chain 800, session 13090 (the laptop's audit rows LA12 to LA14, LA18, LA22, LA24): what a reviewer is drawn is decided
+// by the caller on the server (components/grid/MixView.tsx, lib/internalview.ts) and handed in as `reviewer`. For one, the
+// storage source is folded into Other (lib/reviewerfuels.ts), a capacity or share of capacity of storage alone and the
+// battery fleet's columns are left out (the internal view keeps them), and a grid whose clean file is held for a license
+// is not a row of the grids' table. The internal view's pages are as they were.
+import { STORAGE_WORD, foldPeriod } from "@/lib/reviewerfuels";
 
 const nameOf = (g: Slug) => mix.GRIDS.find((x) => x.slug === g)!.name;
 const NH = ({ why, words }: { why: string; words?: string }) => <Missing why={why} words={words} />;
@@ -76,9 +82,10 @@ function factorLines(g: Slug, c: Choice, period: string, demand: (number | null)
   return v ? { unit2: pick[2], lines: [{ name: pick[1], color: "var(--color-ink)", values: v, axis: 1, dash: "dashed", unit: pick[2] }] } : gone(pick[0], pick[1]);
 }
 
-export function DayView({ c }: { c: Choice }) {
+export function DayView({ c, reviewer = false }: { c: Choice; reviewer?: boolean }) {
   const period = c.period ?? MIX[c.grids[0]].upto;
-  const held = c.grids.map((g) => ({ g, file: MIX[g], p: mix.periodOf(MIX[g], period) }));
+  // session 13090 (LA18): a reviewer's period has its storage source in Other (hours, shares and MWh)
+  const held = c.grids.map((g) => { const p0 = mix.periodOf(MIX[g], period); return { g, file: MIX[g], p: p0 ? foldPeriod(p0, reviewer) : p0 }; });
   const unit = c.norm === "peak" ? "% of peak demand" : "MW";
   const sources = mix.SOURCES.filter((s) => held.some((h) => h.p && mix.sourcesIn(h.p).some((x) => x.key === s.key)));
   return (
@@ -215,7 +222,7 @@ export function RecordsView({ c }: { c: Choice }) {
 // how clean, and when
 // ---------------------------------------------------------------------------------------------------------------------
 
-export function CleanView({ c }: { c: Choice }) {
+export function CleanView({ c, reviewer = false }: { c: Choice; reviewer?: boolean }) {
   const first = CLEAN[c.grids[0]];
   const year = c.year && c.grids.some((g) => CLEAN[g].years[c.year!]) ? c.year : clean.defaultYear(first) ?? clean.yearsOf(first).at(-1)!;
   const years = [...new Set(c.grids.flatMap((g) => clean.yearsOf(CLEAN[g])))].sort();
@@ -264,9 +271,12 @@ export function CleanView({ c }: { c: Choice }) {
           </div>
         );
       })}
-      <Block title={`The seven grids, ${year}`}>
-        <Table caption="The seven grids" head={["Grid", "Months held", "Carbon-free share", "Hours at least half carbon-free", "100% purchase: energy met in its hour", "20% moved: carbon", "20% moved: cost"]}
-          rows={clean.GRIDS.map((g) => { const f = CLEAN[g]; if (!f.years[year]) return { key: g, cells: [nameOf(g), ...Array.from({ length: 6 }, (_, i) => <NH key={i} why={notWritten(g)} />)] };
+      {/* session 13090 (LA12): the rows of a grid whose clean file is held for a license (clean_energy_summary, by grid:
+          lib/license.ts) were drawn here whole; a reviewer is drawn the open grids only, under a title that counts them.
+          The internal view keeps every row, as before */}
+      <Block title={reviewer ? `The grids open here, ${year}` : `The seven grids, ${year}`}>
+        <Table caption={reviewer ? "The grids open here" : "The seven grids"} head={["Grid", "Months held", "Carbon-free share", "Hours at least half carbon-free", "100% purchase: energy met in its hour", "20% moved: carbon", "20% moved: cost"]}
+          rows={clean.GRIDS.filter((g) => !reviewer || !held(g)).map((g) => { const f = CLEAN[g]; if (!f.years[year]) return { key: g, cells: [nameOf(g), ...Array.from({ length: 6 }, (_, i) => <NH key={i} why={notWritten(g)} />)] };
             const v = clean.yearView(f, year); const noPrice = f.no_price ?? "No hub price is held for this grid in this year.";
             return { key: g, on: c.grids.includes(g), cells: [nameOf(g), `${v.months ?? 0} of ${v.due ?? 12}`, val(v.share, (x) => `${n1(x)}%`), val(v.ge[50], (x) => `${n1(x)}%`), val(v.match.mix?.[100]?.energy, (x) => `${n1(x)}%`),
               val(v.carbon.change[20], (x) => `${x > 0 ? "+" : ""}${n1(x)}%`), v.cost.change[20] === null || v.cost.change[20] === undefined
@@ -288,7 +298,7 @@ function nuclearNote(g: Slug, year: string, season = "all"): string {
   return `NRC daily status, ${n.days} days: ${n.units} reactors in this grid, mean power ${n1(n.mean_pct)}% of licensed power.${low}`;
 }
 
-export function StressView({ c }: { c: Choice }) {
+export function StressView({ c, reviewer = false }: { c: Choice; reviewer?: boolean }) {
   const first = STRESS[c.grids[0]];
   const year = c.year && c.grids.some((g) => STRESS[g].years[c.year!]) ? c.year : stress.defaultYear(first) ?? stress.yearsOf(first).at(-1)!;
   const years = [...new Set(c.grids.flatMap((g) => stress.yearsOf(STRESS[g])))].sort();
@@ -319,15 +329,16 @@ export function StressView({ c }: { c: Choice }) {
             </Block>
             <Block title={`${nameOf(g)}: what each fuel gave in the ${f.tight} tightest hours, ${year}`}>
               {f.years[year] ? <Table caption="Fuels in the tightest hours" head={["Fuel", "Mean output, MW", "Installed capacity, MW", "Output as a share of installed capacity"]}
-                rows={stress.fuelRows(f, year).map((r) => ({ key: r.fuel, cells: [r.fuel === "nuclear" ? <span key="n" className="cursor-help border-b border-dotted border-muted" title={nuclearNote(g, year)}>{r.name}</span> : r.name,
+                rows={stress.fuelRows(f, year).filter((r) => !reviewer || !STORAGE_WORD.test(r.fuel)).map((r) => ({ key: r.fuel, cells: [r.fuel === "nuclear" ? <span key="n" className="cursor-help border-b border-dotted border-muted" title={nuclearNote(g, year)}>{r.name}</span> : r.name,
                   val(r.mw, n0, r.why ?? why), val(r.capacity, n0, r.why ?? why), val(r.share, (x) => `${n1(x)}%`, r.why ?? why)] }))} /> : <NH why={why} />}
             </Block>
             <Block title={`${nameOf(g)}: dark, calm stretches, by year`}>
-              <Table caption="Dark, calm stretches" head={["Year", `Hours with wind and solar below ${f.calm_pct}% of capacity`, "Stretches of a day or more", "The longest", "It began", "Energy missing, MWh", "Battery fleet, MW", "Battery fleet, MWh", "Hours at full power to cover it", "Times the fleet's energy"]}
+              {/* session 13090 (LA13): the battery fleet's four columns are the internal view's; a reviewer's table ends at the energy missing */}
+              <Table caption="Dark, calm stretches" head={["Year", `Hours with wind and solar below ${f.calm_pct}% of capacity`, "Stretches of a day or more", "The longest", "It began", "Energy missing, MWh", ...(reviewer ? [] : ["Battery fleet, MW", "Battery fleet, MWh", "Hours at full power to cover it", "Times the fleet's energy"])]}
                 rows={ys.map((y) => ({ key: y, on: y === year, cells: [y, val(stress.get(f, y, "calm_hours"), n0), val(stress.get(f, y, "calm_stretches_ge24h"), n0), stress.get(f, y, "calm_longest_hours") === null ? <NH key="s" why={why} /> : stress.span(stress.get(f, y, "calm_longest_hours")),
-                  whenOf(y, "calm_longest_hours"), val(stress.get(f, y, "calm_longest_missing_mwh"), n0), val(stress.get(f, y, "calm_longest_fleet_mw"), n0, "No battery fleet is held for this grid in that month."),
+                  whenOf(y, "calm_longest_hours"), val(stress.get(f, y, "calm_longest_missing_mwh"), n0), ...(reviewer ? [] : [val(stress.get(f, y, "calm_longest_fleet_mw"), n0, "No battery fleet is held for this grid in that month."),
                   val(stress.get(f, y, "calm_longest_fleet_mwh"), n0, "No battery fleet is held for this grid in that month."), val(stress.get(f, y, "calm_longest_fleet_full_power_hours"), n1, "No battery fleet is held for this grid in that month."),
-                  val(stress.get(f, y, "calm_longest_fleet_energy_multiples"), n1, "No battery fleet is held for this grid in that month.")] }))} />
+                  val(stress.get(f, y, "calm_longest_fleet_energy_multiples"), n1, "No battery fleet is held for this grid in that month.")])] }))} />
             </Block>
           </div>
         );
@@ -347,11 +358,12 @@ export function StressView({ c }: { c: Choice }) {
 // availability by source: output as a share of installed capacity
 // ---------------------------------------------------------------------------------------------------------------------
 
-export function SupplyView({ c }: { c: Choice }) {
+export function SupplyView({ c, reviewer = false }: { c: Choice; reviewer?: boolean }) {
   const years = [...new Set(c.grids.flatMap((g) => Object.keys(PLUS[g].availability)))].sort();
   const year = c.year && years.includes(c.year) ? c.year : years.filter((y) => c.grids.every((g) => PLUS[g].availability[y]?.[c.season])).at(-2) ?? years.at(-1)!;
   const season = SEASON_NAMES.find(([k]) => k === c.season)![1];
-  const fuels = PLUS[c.grids[0]].av_fuels;
+  // session 13090 (LA14): "Hydro and storage" (a share of capacity with storage in it) is the internal view's
+  const fuels = PLUS[c.grids[0]].av_fuels.filter((f) => !reviewer || !STORAGE_WORD.test(f));
   const series: Series[] = c.grids.flatMap((g, i) => fuels.flatMap((f) => { const v = PLUS[g].availability[year]?.[c.season]?.[f];
     return v ? [{ name: `${FUEL_WORDS[f]}${c.grids.length > 1 ? `, ${nameOf(g)}` : ""}`, color: FUEL_COLOR[f], values: v, dash: DASHES[i], width: 2 }] : []; }));
   const tightYears = [...new Set(c.grids.flatMap((g) => stress.yearsOf(STRESS[g])))].sort();
@@ -371,7 +383,7 @@ export function SupplyView({ c }: { c: Choice }) {
         return (
           <Block key={g} title={`${nameOf(g)}: output as a share of installed capacity in each year's ${f.tight} tightest hours`}>
             <Table caption="Availability in the tightest hours" head={["Source", ...tightYears]}
-              rows={["natural_gas", "coal", "nuclear", "wind", "solar", "hydro_storage"].map((fuel) => ({ key: fuel, cells: [FUEL_WORDS[fuel], ...tightYears.map((y) => {
+              rows={["natural_gas", "coal", "nuclear", "wind", "solar", "hydro_storage"].filter((fuel) => !reviewer || !STORAGE_WORD.test(fuel)).map((fuel) => ({ key: fuel, cells: [FUEL_WORDS[fuel], ...tightYears.map((y) => {
                 const v = f.years[y] ? stress.get(f, y, `tight_${fuel}_share_of_capacity_pct`) : null;
                 if (v === null) return <NH key={y} why="The grid's file does not report this source in that year, the year is not held, or no installed capacity is held for it." />;
                 return fuel === "nuclear" ? <span key={y} className="cursor-help border-b border-dotted border-muted" title={nuclearNote(g, y)}>{n1(v)}%</span> : `${n1(v)}%`; })] }))} />
@@ -382,7 +394,7 @@ export function SupplyView({ c }: { c: Choice }) {
         <div className={cols(c.grids.length)}>
           {c.grids.map((g) => { const ms = months(g); const cap = PLUS[g].capacity;
             return <Card key={g} title={nameOf(g)}><HourStack x={ms} unit="MW" name={`erw-mix-capacity-${g}`} label={`${nameOf(g)}, installed nameplate capacity`} lines={[]}
-              layers={["nuclear", "coal", "natural_gas", "hydro", "wind", "solar", "storage"].filter((k) => cap[k]).map((k) => ({ name: FUEL_WORDS[k], color: FUEL_COLOR[k], values: ms.map((m) => cap[k][m] ?? null) }))} /></Card>; })}
+              layers={["nuclear", "coal", "natural_gas", "hydro", "wind", "solar", "storage"].filter((k) => cap[k] && (!reviewer || !STORAGE_WORD.test(k))).map((k) => ({ name: FUEL_WORDS[k], color: FUEL_COLOR[k], values: ms.map((m) => cap[k][m] ?? null) }))} /></Card>; })}
         </div>
       </Block>
     </>
@@ -394,7 +406,8 @@ export function SupplyView({ c }: { c: Choice }) {
 // ---------------------------------------------------------------------------------------------------------------------
 
 const NO_FORECAST: [string, string, string][] = [
-  ["NYISO", "not held yet", "No wind or solar forecast file was found on NYISO's public server when session 133 looked (6 October 2026)."],
+  // chain 800, session 13090 (LA24): a session's number is an internal word; the date stays
+  ["NYISO", "not held yet", "No wind or solar forecast file was found on NYISO's public server when it was looked for (6 October 2026)."],
   ["ISO-NE", "not held yet", "ISO-NE's seven-day wind forecast files answered HTTP 403 to a request that was not a signed-in browser (6 October 2026): not open in a usable form."],
   ["SPP", "working on it", "SPP's resource forecast was not found at the public file addresses tried (HTTP 404, 6 October 2026); its file list needs a second look."],
   ["MISO", "paused while terms are reviewed", "MISO's terms forbid automated access to its site; its pulls are paused."],

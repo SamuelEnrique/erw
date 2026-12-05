@@ -27,6 +27,10 @@ import type { GridConfig } from "@/lib/markdown";
 import { TIE_SIDE_WORDS, fetchHourly, pickSnapshot, tiesAt } from "@/lib/network";
 import { completeHour } from "@/lib/networkV3";
 import { attempt } from "@/lib/supabase";
+// chain 800, session 13090 (the laptop's audit rows LA15, LA16, LA39): the storage group folded into Other for a reviewer,
+// on the server, in the bar and in the rows; the source line's method into a Fold
+import { internalRequest } from "@/lib/internalview";
+import { foldRows, foldedKey, groupsFor } from "@/lib/reviewerfuels";
 import { GridYesterday } from "./Conditions";
 import { GridNowParts } from "./YourGrid";
 
@@ -94,6 +98,9 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
   // carbon: the latest hour EIA has estimated
   const cg = ci.ok ? ci.data.filter((r) => r.variable === "intensity_generation").sort(byTime).at(-1) : undefined;
   const cd = cg && ci.ok ? ci.data.find((r) => r.variable === "intensity_demand" && r.ts_utc === cg.ts_utc) : undefined;
+  // session 13090 (LA15, LA16): a reviewer's bar and rows carry no storage group or row: its MW are in Other
+  const reviewer = !(await internalRequest());
+  const shownFuels = foldRows(fuels, reviewer).sort((a, b) => b.value - a.value);
 
   return (
     <div data-grid-view="now">
@@ -159,14 +166,17 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
               {/* chain 800 (the Grid's look B, session 13041): the explanation is the hover tip, word for word */}
               Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation, EIA&apos;s total for the hour.<Tip label="the total and the fuels" id={`mix-total-apart-${grid.slug}`}>EIA reports each fuel apart from that total, so the fuel rows below can add to a little more or less than it.</Tip> <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
             </p>
-            <ShareBar parts={FUELS.map((f) => ({ name: f.label, value: fuels.filter((r) => fuelOf(r.variable) === f.key).reduce((a, r) => a + r.value, 0), color: `var(--color-fuel-${f.key})` }))}
+            <ShareBar parts={groupsFor(FUELS, reviewer).map((f) => ({ name: f.label, value: fuels.filter((r) => foldedKey(fuelOf(r.variable), reviewer) === f.key).reduce((a, r) => a + r.value, 0), color: `var(--color-fuel-${f.key})` }))}
               unit="MW" ariaLabel={`${grid.label} generation by fuel, the latest hour`} file={`erw-${grid.slug}-mix-now`} />
             {/* chain 800 (session 13041): one chart a panel: the bar is the figure; its rows, fuel by fuel, in a Fold under it,
                 every figure with its check key as before */}
             <div className="mt-3 max-w-xl">
-              <Fold label="Fuel by fuel" value={`${fuels.length} rows, MW`}>
+              <Fold label="Fuel by fuel" value={`${shownFuels.length} rows, MW`}>
+                {/* session 13090 (LA16): the internal view's rows are EIA's, each with its check key; a reviewer's other row,
+                    which holds the storage rows' MW, is their sum (the internal view's rows are the check) */}
                 <ToolTable caption={`${grid.label} net generation by fuel, the latest hour`} minWidth={280} head={["Fuel, as EIA names it", "MW"]}
-                  rows={fuels.map((r) => ({ key: r.variable, cells: [fuelName(r.variable), <N key="v" t={GEN} r={r} />] }))} />
+                  rows={shownFuels.map((s) => { const r = fuels.find((x) => x.variable === s.variable);
+                    return { key: s.variable, cells: [fuelName(s.variable), r && !s.folded ? <N key="v" t={GEN} r={r} /> : <span key="v" data-folded="other">{shown(s.value)}</span>] }; })} />
               </Fold>
             </div>
           </>
@@ -175,8 +185,12 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
 
       {cfg && data ? <GridNowParts g={cfg} d={data} /> : null}
       <GridYesterday code={CONDITIONS_CODE[grid.slug]} />
-      <SourceLine tables={[DEMAND, GEN, CARBON, "eia930_all_interchange"]}
-        note={<>Public domain (EIA, Form EIA-930). The exchange is read from the network&apos;s hourly snapshot of the interchange table; demand is that snapshot&apos;s where its hour is newer than the daily table&apos;s, and the same hour a week earlier is the daily table&apos;s. Hours are hour starts.</>} />
+      {/* session 13090 (LA39): the source line names its tables and "Public domain (EIA)"; how the figures are read, word
+          for word, in a Fold under it */}
+      <SourceLine tables={[DEMAND, GEN, CARBON, "eia930_all_interchange"]} note={<>Public domain (EIA, Form EIA-930).</>} />
+      <div className="mt-2 max-w-3xl" data-now-method="1"><Fold label="How these figures are read">
+        <p className="m-0 text-sm">The exchange is read from the network&apos;s hourly snapshot of the interchange table; demand is that snapshot&apos;s where its hour is newer than the daily table&apos;s, and the same hour a week earlier is the daily table&apos;s. Hours are hour starts.</p>
+      </Fold></div>
     </div>
   );
 }
