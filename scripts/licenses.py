@@ -165,6 +165,12 @@ def build_tables(headers_dir, coverage=None, sources=None):
 
     def inputs(t):
         text = heads[t]["derived_from"] + (" " + heads[t]["license"] if "Derived from" in heads[t]["license"] else "")
+        # chain 800, session 13020 (Samuel's yes of 5 December 2026 to question 9 of docs/reviews/scv-2026-12-04.md): a header
+        # whose license line reads "License: as <table>" takes that table's publishers, as its own words say
+        # (deal_counterparties: "as energy_deals", so it is held as energy_deals is)
+        same = re.match(r"License: as ([a-z][a-z0-9_]*)", heads[t]["license"])
+        if same:
+            text += " " + same.group(1)
         return [n for n in names if n != t and re.search(r"(?<![a-z0-9_])" + re.escape(n) + r"(?![a-z0-9_])", text)]
 
     def resolve(t, seen=()):

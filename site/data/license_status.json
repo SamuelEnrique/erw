@@ -1,6 +1,6 @@
 {
  "from": "2026-10-21",
- "written": "2026-11-30",
+ "written": "2026-12-05",
  "what": "Tables flagged public whose publisher's own page asks for permission or a license (docs/licenses.md). From 2026-10-21 a table with status 'license needed' shows 'license needed' on the site unless a permission is recorded (warehouse/metadata/license_status.csv).",
  "tables": {
   "ai_power_regions": {
@@ -263,6 +263,33 @@
     "ISO-NE",
     "MISO",
     "NYISO"
+   ]
+  },
+  "deal_counterparties": {
+   "status": "license needed",
+   "from": "2026-10-21",
+   "publishers": [
+    "ANS Nuclear Newswire",
+    "Bloomberg",
+    "Canary Media",
+    "Data Center Dynamics",
+    "Data Center Frontier",
+    "Electrek",
+    "Energy-Storage.news",
+    "Financial Times",
+    "Hart Energy",
+    "Heatmap News",
+    "JPT",
+    "LNG Prime",
+    "Latitude Media",
+    "Natural Gas Intelligence",
+    "OilPrice.com",
+    "POWER Magazine",
+    "Reuters",
+    "Rigzone",
+    "Utility Dive",
+    "WSJ",
+    "pv magazine USA"
    ]
   },
   "energy_deals": {
@@ -836,6 +863,7 @@
     "/",
     "/curtailment",
     "/data",
+    "/grid",
     "/shoulder"
    ]
   },
@@ -997,7 +1025,8 @@
   "census_c30_construction_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "census_cbp_construction_annual": {
@@ -1391,7 +1420,31 @@
    ]
   },
   "deal_counterparties": {
-   "status": "public",
+   "status": "license needed",
+   "hold": "whole",
+   "publishers": [
+    "ANS Nuclear Newswire",
+    "Bloomberg",
+    "Canary Media",
+    "Data Center Dynamics",
+    "Data Center Frontier",
+    "Electrek",
+    "Energy-Storage.news",
+    "Financial Times",
+    "Hart Energy",
+    "Heatmap News",
+    "JPT",
+    "LNG Prime",
+    "Latitude Media",
+    "Natural Gas Intelligence",
+    "OilPrice.com",
+    "POWER Magazine",
+    "Reuters",
+    "Rigzone",
+    "Utility Dive",
+    "WSJ",
+    "pv magazine USA"
+   ],
    "pages": [
     "/data"
    ]
@@ -1927,7 +1980,8 @@
   "eia930_daily_total_interchange": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "eia930_demand_growth": {
@@ -2122,7 +2176,8 @@
   "eia_co2_state_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "eia_coal_delivered_price_annual": {
@@ -2253,6 +2308,7 @@
     "/digest",
     "/learn/problems",
     "/prices",
+    "/research",
     "/severance"
    ]
   },
@@ -2576,7 +2632,8 @@
    "status": "public",
    "pages": [
     "/board",
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "eia_product_supplied_monthly": {
@@ -2651,7 +2708,8 @@
    "pages": [
     "/data",
     "/demand",
-    "/industry"
+    "/industry",
+    "/research"
    ]
   },
   "eia_sector_energy_consumption_monthly": {
@@ -2681,7 +2739,8 @@
    "status": "public",
    "pages": [
     "/data",
-    "/industry"
+    "/industry",
+    "/research"
    ]
   },
   "eia_shale_gas_reserves_annual": {
@@ -2752,7 +2811,8 @@
   "eia_world_coal_annual": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "eia_world_electricity_annual": {
@@ -2776,7 +2836,8 @@
   "eia_world_oil_monthly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "elexon_gb_demand_daily": {
@@ -3224,7 +3285,8 @@
     "/curtailment",
     "/curtailment/where-when",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/research"
    ]
   },
   "eurostat_crude_imports_by_field_monthly": {
@@ -3489,7 +3551,8 @@
   "gas_balance_weekly": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "generation_mix_hourly_profile": {
@@ -3699,7 +3762,8 @@
    "status": "public",
    "pages": [
     "/cost-of-power",
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "irs_soi_energy_credits_annual": {
@@ -3723,13 +3787,15 @@
     "MISO"
    ],
    "pages": [
+    "/about",
     "/cost-of-power",
     "/cost-of-power/battery",
     "/cost-of-power/seller",
     "/curtailment",
     "/data",
     "/datacenters",
-    "/prices"
+    "/prices",
+    "/research"
    ]
   },
   "iso_hub_prices_history": {
@@ -3807,6 +3873,7 @@
    ],
    "pages": [
     "/",
+    "/about",
     "/board",
     "/cost-of-power",
     "/cost-of-power/battery",
@@ -3826,7 +3893,9 @@
     "NYISO"
    ],
    "pages": [
-    "/data"
+    "/about",
+    "/data",
+    "/research"
    ]
   },
   "iso_zone_prices_history": {
@@ -3837,13 +3906,15 @@
    ],
    "pages": [
     "/",
+    "/about",
     "/board",
     "/cost-of-power",
     "/cost-of-power/seller",
     "/curtailment",
     "/curtailment/where-when",
     "/data",
-    "/datacenters"
+    "/datacenters",
+    "/research"
    ]
   },
   "isone_dam_zone_prices": {
@@ -3853,10 +3924,8 @@
     "ISO-NE"
    ],
    "pages": [
-    "/cost-of-power",
     "/curtailment",
     "/data",
-    "/datacenters",
     "/prices"
    ]
   },
@@ -3878,9 +3947,7 @@
     "ISO-NE"
    ],
    "pages": [
-    "/cost-of-power",
-    "/data",
-    "/datacenters"
+    "/data"
    ]
   },
   "isone_rtm_zone_prices_hourly": {
@@ -3890,9 +3957,7 @@
     "ISO-NE"
    ],
    "pages": [
-    "/cost-of-power",
     "/data",
-    "/datacenters",
     "/prices"
    ]
   },
@@ -3949,7 +4014,8 @@
     "/",
     "/cost-of-power",
     "/data",
-    "/queues/places"
+    "/queues/places",
+    "/research"
    ]
   },
   "lbnl_ppa_prices": {
@@ -4275,7 +4341,8 @@
   "nrc_reactor_status": {
    "status": "public",
    "pages": [
-    "/data"
+    "/data",
+    "/research"
    ]
   },
   "nrc_rop_findings": {
@@ -4331,11 +4398,9 @@
     "NYISO"
    ],
    "pages": [
-    "/cost-of-power",
     "/cost-of-power/battery",
     "/curtailment",
     "/data",
-    "/datacenters",
     "/prices"
    ]
   },
@@ -4346,8 +4411,7 @@
     "NYISO"
    ],
    "pages": [
-    "/data",
-    "/grid"
+    "/data"
    ]
   },
   "nyiso_load_queue": {
@@ -4368,11 +4432,8 @@
     "NYISO"
    ],
    "pages": [
-    "/",
-    "/cost-of-power",
     "/cost-of-power/battery",
     "/data",
-    "/datacenters",
     "/prices"
    ]
   },
@@ -4383,9 +4444,7 @@
     "NYISO"
    ],
    "pages": [
-    "/cost-of-power",
-    "/data",
-    "/datacenters"
+    "/data"
    ]
   },
   "onrr_production_annual": {
@@ -4486,7 +4545,9 @@
   },
   "predict_demand_backtest": {
    "status": "public",
-   "pages": []
+   "pages": [
+    "/data"
+   ]
   },
   "predict_demand_forecasts": {
    "status": "public",
@@ -4496,7 +4557,9 @@
   },
   "predict_price_backtest": {
    "status": "public",
-   "pages": []
+   "pages": [
+    "/data"
+   ]
   },
   "predict_price_forecasts": {
    "status": "public",
@@ -4691,8 +4754,7 @@
   "spp_interconnection_queue": {
    "status": "public",
    "pages": [
-    "/data",
-    "/grid"
+    "/data"
    ]
   },
   "spp_mtlf_hourly": {
@@ -5051,11 +5113,22 @@
     "event_window_daily",
     "iso_hub_prices_history",
     "iso_rtm_hub_prices",
-    "iso_zone_prices_history",
-    "nyiso_rtm_zone_prices"
+    "iso_zone_prices_history"
    ],
-   "internal": 1,
+   "internal": 0,
    "public": 18
+  },
+  "/about": {
+   "label": "About",
+   "dark": "part",
+   "license_needed": [
+    "iso_dam_hub_prices",
+    "iso_rtm_hub_prices",
+    "iso_trader_daily",
+    "iso_zone_prices_history"
+   ],
+   "internal": 0,
+   "public": 0
   },
   "/data": {
    "label": "Data and methods",
@@ -5075,6 +5148,7 @@
     "datacenter_operator_sites",
     "datacenter_projects",
     "datacenter_queue_positions",
+    "deal_counterparties",
     "energy_deals",
     "energy_projects",
     "event_study_estimates",
@@ -5111,8 +5185,8 @@
     "price_board_spreads",
     "scarcity_hours_by_grid"
    ],
-   "internal": 0,
-   "public": 550
+   "internal": 1,
+   "public": 551
   },
   "/data/faults": {
    "label": "Known faults in source data",
@@ -5240,16 +5314,10 @@
     "iso_hub_prices_history",
     "iso_rtm_hub_prices",
     "iso_zone_prices_history",
-    "isone_dam_zone_prices",
-    "isone_rtm_zone_prices",
-    "isone_rtm_zone_prices_hourly",
-    "nyiso_dam_zone_prices",
     "nyiso_load_queue",
-    "nyiso_rtm_zone_prices",
-    "nyiso_zone_load_hourly",
     "scarcity_hours_by_grid"
    ],
-   "internal": 7,
+   "internal": 6,
    "public": 41
   },
   "/shoulder": {
@@ -5270,7 +5338,6 @@
     "energy_projects",
     "merchant_revenue_monthly",
     "news_index",
-    "nyiso_interconnection_queue",
     "price_board_latest",
     "price_board_peak_offpeak"
    ],
@@ -5349,15 +5416,9 @@
     "iso_dam_hub_prices",
     "iso_hub_prices_history",
     "iso_rtm_hub_prices",
-    "iso_zone_prices_history",
-    "isone_dam_zone_prices",
-    "isone_rtm_zone_prices",
-    "isone_rtm_zone_prices_hourly",
-    "nyiso_dam_zone_prices",
-    "nyiso_rtm_zone_prices",
-    "nyiso_zone_load_hourly"
+    "iso_zone_prices_history"
    ],
-   "internal": 8,
+   "internal": 7,
    "public": 31
   },
   "/storage": {
@@ -5417,10 +5478,14 @@
   },
   "/research": {
    "label": "Research",
-   "dark": "none",
-   "license_needed": [],
+   "dark": "part",
+   "license_needed": [
+    "iso_dam_hub_prices",
+    "iso_trader_daily",
+    "iso_zone_prices_history"
+   ],
    "internal": 0,
-   "public": 1
+   "public": 15
   },
   "/events": {
    "label": "Events",
