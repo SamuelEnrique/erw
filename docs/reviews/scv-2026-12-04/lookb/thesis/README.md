@@ -26,6 +26,37 @@ word window 2 wrote was changed; the one new word is "Try:", the label a line of
 - The line on where the reports were written (hostile read T8's mend): the same words, moved under the list, where a
   table's source line stands.
 
+## Against chain 820's patch (`wiring-thesis.patch`)
+
+The patch was written before window 2's first-visit cuts landed; it was applied by hand, window 2's words and order
+kept where the two meet:
+
+- The patch's Fold was "How a run works: seven stages, each cited", with a new line under the title naming the
+  stages "..., each cited". Window 2's FT13 renamed the strip "What a report covers", and FT3 and FT10 made the
+  sources plain ("Web sources", "EIA data", most stages none), so "each cited" would now be wrong for two parts
+  (chain 820's own note for Samuel). Here: the Fold carries window 2's name, and its summary names the seven, read
+  from `progress.ts`; no line is added under the title.
+- The patch's Run box title "Run a niche": window 2's FT14 "Ask for a report" kept.
+- The patch's five reports as one CostTable (a figure column each, the run's dollars and minutes as numbers):
+  not used. Window 2's FT21 wrote the cards' two lines (pinned by `tests/test_session13501_thesis_block.py` and
+  `tests/test_session12405_window2.py:163`), so the cards became a list ruled between rows with those lines as they are.
+- The patch drew the strip and the form above an open run; window 2's FT7 (the run first, no strip) kept.
+- The patch knew no empty showcase; window 2's FT17 (a reviewer with no report listed gets the box alone) kept.
+- The T8 line (where the reports were written) did not exist in the patch's tree; kept, under the list.
+- Taken from the patch as written: `InputsAndResults`, `Field` and `CONTROL` in the box, the "Try:" line with its
+  hover `!`, the numbered list inside the Fold, the one cardinal button.
+
+## First-visit cuts (`first-visit/thesis.md`)
+
+None was open: window 2 had landed every cut the read's challenge kept or changed before this branch was cut.
+
+| id | state here |
+|---|---|
+| FT1 to FT19 | already done on main (window 2, sessions 13501 and 13505); kept as landed |
+| FT20 | not applied: dropped by the read's own challenge (the fold and the chart's Table differ) |
+| FT21 | already done on main (session 13501); the lines kept word for word in the ruled list |
+| FT22 to FT25 | not applied: Samuel's to rule (the field's label and placeholder, the greyed tabs, the showcase) |
+
 ## Not changed
 
 - No figure, no word of window 2's, the run caps and their words, the run route, `access.ts`, `progress.ts`,
