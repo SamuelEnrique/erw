@@ -28,7 +28,7 @@ Metrics per asset and month: revenue_per_mw (USD/MW: sales less purchases or fue
 month's priced hours, USD/MWh), capture_rate (capture_price / flat_price, pct), hours (priced hours used, count; for
 batteries, days), hours_in_month (count). Prices: the real-time hourly price of cost_of_power.py (prices_of, hourly):
 ERCOT's history from 2015 joined to the rolling table; the other ISOs' iso_hub_prices_history (from 2025-09) joined
-to theirs. PJM is excluded (internal prices). docs/methods/cost_of_power.md, "The seller's side".
+to theirs. PJM is excluded (internal prices). docs/methods/cost_of_power_seller.md (moved there from cost_of_power.md, session 12410).
 
     python warehouse/derived/merchant_revenue.py
 """
@@ -57,7 +57,8 @@ import price_board as pb  # noqa: E402
 
 NAME = "merchant_revenue_monthly"
 SOURCE = "erw:merchant_revenue"
-METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/cost_of_power.md"
+# session 12410 (window 1's reviewer walk): the seller's method moved to its own note, shut to a reviewer
+METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/cost_of_power_seller.md"
 SNAPSHOT = os.path.join(ROOT, "site", "data", "merchant_snapshot.json")
 BA = {"ercot": "ERCO", "caiso": "CISO", "isone": "ISNE", "miso": "MISO", "nyiso": "NYIS", "spp": "SWPP"}
 SHAPE_START = "2018-07-01"  # EIA-930's generation by fuel begins on 2018-07-01
@@ -406,7 +407,7 @@ def main():
             "gas peaking new build, midpoints); no start cost, minimum run, ramp, outage or gas basis. " + hh_line,
             f"Retrieved: {run_id} (UTC) by warehouse/derived/merchant_revenue.py",
             f"Run log: warehouse/output/logs/merchant_revenue_{run_id}.log",
-            f"Source: {SOURCE} ERW derived table, the seller's side of the cost of power (docs/methods/cost_of_power.md), {METHOD_URL}",
+            f"Source: {SOURCE} ERW derived table, the seller's side of the cost of power (docs/methods/cost_of_power_seller.md), {METHOD_URL}",
             "Derived from: ercot_all_hub_prices_history; iso_hub_prices_history; iso_rtm_hub_prices; nyiso_rtm_zone_prices; "
             "isone_rtm_zone_prices_hourly; eia860m_operating_generators; eia860m_retired_generators; eia_fuel_spot_prices; event_window_daily",
             "Inputs per ISO: " + "; ".join(used) + " (the BA workbooks are raw files, not in git; event_window_daily gives the "
@@ -422,7 +423,7 @@ def main():
         with open(SNAPSHOT, "w", encoding="utf-8", newline="\n") as f:
             json.dump(snap, f, separators=(",", ":"))
         ip.update_sources([{"source": SOURCE, "publisher": "Energy Research Warehouse (ERW), derived",
-                            "report": "Merchant revenue per MW by ISO hub, asset and month (docs/methods/cost_of_power.md)",
+                            "report": "Merchant revenue per MW by ISO hub, asset and month (docs/methods/cost_of_power_seller.md)",
                             "report_url": METHOD_URL, "document_list": "", "license": "public", "tables": [NAME]}])
         status.append(dict(table=NAME, market="derived", status="ok", detail=f"{len(out)} rows; snapshot {os.path.getsize(SNAPSHOT)} bytes"))
         print(f"merchant_revenue: {len(out):,} rows; snapshot {os.path.getsize(SNAPSHOT):,} bytes")

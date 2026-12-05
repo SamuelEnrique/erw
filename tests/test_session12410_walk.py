@@ -119,5 +119,19 @@ class TheNetworkNoteNamesNoBatteriesSwitch(unittest.TestCase):
             self.assertNotIn(chr(0x2014), src(*p), "/".join(p))
 
 
+class TheLooseEndsAreTied(unittest.TestCase):
+    """/terms lists no battery tool source, and the seller's table names its own note, so a codebook rebuild keeps it there."""
+
+    def test_terms_leaves_out_the_battery_tools_own_source(self):
+        terms = src("site", "app", "terms", "page.tsx")
+        self.assertIn('import { toolHeldSource } from "@/lib/about";', terms)
+        self.assertIn("&& !toolHeldSource(s.source)", terms)
+
+    def test_the_seller_table_names_the_seller_note(self):
+        code = src("warehouse", "derived", "merchant_revenue.py")
+        self.assertIn('METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/cost_of_power_seller.md"', code)
+        self.assertNotIn("docs/methods/cost_of_power.md", code)
+
+
 if __name__ == "__main__":
     unittest.main()
