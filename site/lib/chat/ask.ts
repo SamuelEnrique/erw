@@ -286,9 +286,9 @@ export function readsOf(name: string, input: Record<string, unknown>): Read[] {
 /** Session 1111, as ask.py why_refused: why a draft was refused, in one sentence with no figure in it. */
 export function whyRefused(c: { bad: string[]; units: string[]; uncited: string[]; noCite: boolean; more: string[] }): string {
   const parts: string[] = [];
-  if (c.bad.length) parts.push(c.bad.length === 1 ? "a figure in it was in no tool result" : "figures in it were in no tool result");
-  if (c.units.length) parts.push(c.units.length === 1 ? "a figure was stated in a unit no tool gave it in" : "figures were stated in a unit no tool gave them in");
-  if (c.uncited.length) parts.push("it cited a table no tool read");
+  if (c.bad.length) parts.push(c.bad.length === 1 ? "a figure in it was in no query result" : "figures in it were in no query result");
+  if (c.units.length) parts.push(c.units.length === 1 ? "a figure was stated in a unit no query gave it in" : "figures were stated in a unit no query gave them in");
+  if (c.uncited.length) parts.push("it cited a table no query read");
   if (c.noCite) parts.push("it was empty or cited nothing");
   if (c.more.length && !parts.length) parts.push("it failed this chat's own checks");
   if (!parts.length) return "";
