@@ -28,6 +28,12 @@ import { ALIKE, MIX_SOURCES, NEW_REGIONS, lastHours, latestHour, monthsNotHeld, 
   type Alike, type IndexRegion, type RegionCode, type RegionIndex, type RegionMix, type RegionTrade, type RegionView } from "@/lib/gridregions";
 import * as mix from "@/lib/mix2";
 import { HOURS, n0, n1 } from "@/lib/mixpage";
+// chain 800, session 13090 (the laptop's audit rows LA18, LA31, LA47, LA56, LA62): a reviewer's region mix folds the storage
+// source into Other, decided on the server; a year not whole is named to its newest month; the notes in the open are held
+// to the 68-character measure; the network's authorities are counted and linked as the network holds them
+import snapJson from "@/data/grid_network.json";
+import { internalRequest } from "@/lib/internalview";
+import { foldPeriod } from "@/lib/reviewerfuels";
 
 const file = (kind: string, code: string) => `site/data/regions/${kind}/${code.toLowerCase()}.json`;
 const NH = ({ why, words = "not held for this region" }: { why: string; words?: string }) => <Missing why={why} words={words} />;
@@ -89,8 +95,9 @@ const NOT_HELD: [string, string][] = [
   ["By state, and since 2001", "The opening view's table by state and EIA's record since 2001 are kept by state, not by region."],
 ];
 
-export function RegionMixView({ region, mixFile, period, cal }: { region: IndexRegion; mixFile: RegionMix | null; period: string | null; cal: string | null }) {
+export async function RegionMixView({ region, mixFile, period, cal }: { region: IndexRegion; mixFile: RegionMix | null; period: string | null; cal: string | null }) {
   const code = region.code;
+  const reviewer = !(await internalRequest());
   if (!mixFile) {
     return (
       <div data-region-view="mix" data-region-mix="absent">
@@ -102,10 +109,22 @@ export function RegionMixView({ region, mixFile, period, cal }: { region: IndexR
   }
   const months = monthsOf(mixFile), years = Object.keys(mixFile.years).sort().reverse();
   const asked = period && (mixFile.months[period] || mixFile.years[period]) ? period : mixFile.months[mixFile.upto] ? mixFile.upto : months[0];
-  const p = mix.periodOf(mixFile as unknown as mix.GridFile, asked);
+  const p0 = mix.periodOf(mixFile as unknown as mix.GridFile, asked);
+  // session 13090 (LA18): a reviewer's period has its storage source in Other (hours, share and MWh), as the grids' views
+  const p = p0 ? foldPeriod(p0, reviewer) : p0;
+  const askedTitle = asked ? mix.periodTitle(mixFile, asked) : "";
   const calAsked = cal && /^(0[1-9]|1[0-2])$/.test(cal) ? cal : asked && asked.length === 7 ? asked.slice(5) : (months[0] ?? "").slice(5);
-  const now = latestHour(mixFile);
-  const hours = lastHours(mixFile, 35);
+  const now0 = latestHour(mixFile);
+  const hours0 = lastHours(mixFile, 35);
+  // session 13090 (LA18): the latest hour's rows and the last days' layers, storage added to other for a reviewer
+  const addTo = (a: number | null, b: number | null) => (a === null && b === null ? null : (a ?? 0) + (b ?? 0));
+  const now = now0 && reviewer ? { ...now0, sources: now0.sources.filter((s) => s.key !== "storage").map((s) => {
+    if (s.key !== "other") return s;
+    const st = now0.sources.find((x) => x.key === "storage");
+    return st ? { ...s, mw: addTo(s.mw, st.mw), share_pct: s.share_pct === null && st.share_pct === null ? null : Math.round(((s.share_pct ?? 0) + (st.share_pct ?? 0)) * 100) / 100 } : s;
+  }) } : now0;
+  const hours = hours0 && reviewer ? { ...hours0, get: (key: string) => key === "storage" ? hours0.get(key).map(() => null)
+    : key === "other" ? hours0.get("other").map((v, i) => addTo(v, hours0.get("storage")[i] ?? null)) : hours0.get(key) } : hours0;
   const label = (key: string) => mix.sourceOf(key)?.label ?? key;
   const color = (key: string) => mix.sourceOf(key)?.color ?? "var(--color-muted)";
   const href = (more: Record<string, string | undefined>) => `${regionHref(code, "mix", { period: asked && asked !== mixFile.upto ? asked : undefined, cal: cal ?? undefined, ...more })}`;
@@ -159,7 +178,7 @@ export function RegionMixView({ region, mixFile, period, cal }: { region: IndexR
         ) : <p className="text-sm"><NH why={`The region's file (${file("mix", code)}) carries no hourly part.`} /></p>}
       </Block>
       {/* the average day of a month or a year */}
-      <Block title={`Generation by source, by hour: the average day of ${asked ? mix.periodName(asked) : ""}`} id="day">
+      <Block title={`Generation by source, by hour: the average day of ${askedTitle}`} id="day">
         <div className="mb-2 space-y-1">
           <Chips label="Month" items={months.slice(0, 13).map((m) => ({ key: m, label: mix.periodName(m), href: href({ period: m === mixFile.upto ? undefined : m }), on: m === asked }))} />
           <Chips label="Year" items={years.map((y) => ({ key: y, label: y, href: href({ period: y }), on: y === asked }))} />
@@ -187,7 +206,7 @@ export function RegionMixView({ region, mixFile, period, cal }: { region: IndexR
           </div>
         ) : <p className="text-sm"><NH words="not held" why={`${region.name} holds no ${asked ? mix.periodName(asked) : "such period"}: a month is written when at least 90 percent of its days are complete.`} /></p>}
       </Block>
-      <Block title={`Shares of generation by source, ${asked ? mix.periodName(asked) : ""}`} id="shares">
+      <Block title={`Shares of generation by source, ${askedTitle}`} id="shares">
         {p ? (
           <Table name="shares" caption={`Shares of generation by source, ${region.name}`} head={["Source", <Head key="s" tip="The source's energy over the period's net generation.">Share</Head>, "MWh"]}
             rows={[...mix.shares(p).filter((s) => p[`${s.key}_mwh`] !== undefined && p[`${s.key}_mwh`] !== null).map((s) => ({ key: s.key, cells: [<span key="n"><span className="mr-1.5 inline-block h-2.5 w-2.5" style={{ background: s.color }} />{named(s.key)}</span>, `${n1(s.share)}%`, n0(s.mwh)] })),
@@ -197,7 +216,7 @@ export function RegionMixView({ region, mixFile, period, cal }: { region: IndexR
               { key: "all", on: true, cells: ["Net generation", "", typeof p.net_generation_mwh === "number" ? n0(p.net_generation_mwh) : <NH key="g" words="not held" why="The period carries no total." />] }]} />
         ) : <p className="text-sm"><NH words="not held" why={`${region.name} holds no ${asked ? mix.periodName(asked) : "such period"}.`} /></p>}
         {/* session 8613 (row 40): a year says of which months its days are: the file's own count of months held and due, and the months not held */}
-        {p ? <p className="mt-1 text-sm">{n0(p.days_held)} days held{typeof p.days_in_month === "number" ? <> of {p.days_in_month}</> : null}{ofYear ? <span data-year-months={`${ofYear.months} of ${ofYear.due}`}>, in {ofYear.months} of the year&apos;s {ofYear.due} months{ofYear.due === 12 ? "" : " so far"}{ofYear.missing.length ? <> (not held: {ofYear.missing.map((k) => mix.periodName(k)).join(", ")})</> : null}</span> : null}.</p> : null}
+        {p ? <p className="mt-1 max-w-3xl text-sm">{n0(p.days_held)} days held{typeof p.days_in_month === "number" ? <> of {p.days_in_month}</> : null}{ofYear ? <span data-year-months={`${ofYear.months} of ${ofYear.due}`}>, in {ofYear.months} of the year&apos;s {ofYear.due} months{ofYear.due === 12 ? "" : " so far"}{ofYear.missing.length ? <> (not held: {ofYear.missing.map((k) => mix.periodName(k)).join(", ")})</> : null}</span> : null}.</p> : null}
       </Block>
       {/* one calendar month across the years */}
       <Block title={`Year after year: net load by hour in ${calAsked ? mix.calName(calAsked) : ""}`} id="years">
@@ -210,7 +229,7 @@ export function RegionMixView({ region, mixFile, period, cal }: { region: IndexR
               head={["Year", <Head key="l" tip="The lowest hour of net load (demand less wind and solar) from 09:00 to 16:00.">Midday low, MW</Head>, "Hour", <Head key="e" tip="The highest hour of net load from 16:00.">Evening high, MW</Head>, "Hour", <Head key="r" tip="The evening high less the midday low.">Ramp, MW</Head>, "Days held"]}
               rows={across.map((y) => ({ key: y.year, cells: [y.year, y.low ? n0(y.low.value) : <NH key="l" words="not held" why="Demand, wind or solar is not held for every hour of this month." />, y.low ? mix.hourName(y.low.hour) : "", y.evening ? n0(y.evening.value) : "", y.evening ? mix.hourName(y.evening.hour) : "", y.ramp === null ? "" : n0(y.ramp), n0(y.days)] }))} />
             {forNet.absent.length ? (
-              <p className="mt-1 text-sm" data-net-load-without={forNet.absent.join(",")}>
+              <p className="mt-1 max-w-3xl text-sm" data-net-load-without={forNet.absent.join(",")}>
                 No balancing authority of {region.name} has reported {forNet.absent.map((k) => label(k).toLowerCase()).join(" or ")} to EIA since July 2018, so net load here is demand less {(["wind", "solar"] as const).filter((k) => !forNet.absent.includes(k)).map((k) => label(k).toLowerCase()).join(" and ") || "nothing: it is demand"}.
               </p>
             ) : null}
@@ -270,14 +289,14 @@ export function RegionTradeView({ region, trade, month }: { region: IndexRegion;
               mwh(r.gap, "No hour of the month was reported by both sides."), `${r.hoursOwn === null ? "" : n0(r.hoursOwn)}, ${r.hoursTheir === null ? "" : n0(r.hoursTheir)}, ${r.hoursBoth === null ? "" : n0(r.hoursBoth)}`] })),
               { key: "all", on: true, cells: ["All neighbours", mwh(m.total, "A month's total is written only when every neighbour's own report holds at least half the month's hours."), "", "", ""] }]} />
         ) : <p className="text-sm"><NH words="not held" why="No month of the file holds a report." /></p>}
-        <p className="mt-1 text-sm">EIA&apos;s months are Eastern months.{part ? <> <span data-part-month={asked ?? ""}>{mix.periodName(asked ?? "")} is a part of a month here: the region&apos;s own reports hold at most {n0(part.hours)} of its {n0(part.of)} hours.</span></> : null}</p>
+        <p className="mt-1 max-w-3xl text-sm">EIA&apos;s months are Eastern months.{part ? <> <span data-part-month={asked ?? ""}>{mix.periodName(asked ?? "")} is a part of a month here: the region&apos;s own reports hold at most {n0(part.hours)} of its {n0(part.of)} hours.</span></> : null}</p>
       </Block>
       <Block title={`Net imports from each neighbour by month, ${last[0] ?? ""} to ${last[last.length - 1] ?? ""}`} id="trade-months">
         {/* session 8605: a label a year (every sixth month lay on one another at 390 px, and so did the chart's own thinning) */}
         <Lines x={last} unit="MWh" zero every={12} name={`erw-region-trade-${code}`} label={`${region.name}, net imports from each neighbour by month, own report`}
           series={[...codes.map((c, i) => ({ name: neighborName(c), color: LINE_COLORS[(i + 1) % LINE_COLORS.length], values: cut(trade.neighbors[c].net_imports_mwh), width: 1.2 })),
             { name: "All neighbours", color: "var(--color-ink)", values: cut(trade.net_imports_mwh), width: 2.2 }]} />
-        {lastPart ? <p className="mt-1 text-sm" data-part-month-chart={last[last.length - 1]}>The last point, {mix.periodName(last[last.length - 1])}, is a part of a month: at most {n0(lastPart.hours)} of its {n0(lastPart.of)} hours.</p> : null}
+        {lastPart ? <p className="mt-1 max-w-3xl text-sm" data-part-month-chart={last[last.length - 1]}>The last point, {mix.periodName(last[last.length - 1])}, is a part of a month: at most {n0(lastPart.hours)} of its {n0(lastPart.of)} hours.</p> : null}
       </Block>
       <SourceLine tables={trade.tables?.length ? trade.tables : ["eia930_region_pair_hourly"]} note={<>Form EIA-930, public domain (EIA). Built {trade.built.slice(0, 16).replace("T", " ")} UTC. Method: <code className="font-mono">{trade.method || "docs/methods/regions_pages.md"}</code>.</>} />
     </div>
@@ -286,19 +305,27 @@ export function RegionTradeView({ region, trade, month }: { region: IndexRegion;
 
 // ------------------------------------------------------------------ the Network and Clean tabs for a region
 /** The balancing authorities EIA places in the region, each a link that opens its panel in the network under it. */
+/** Session 13090 (LA56): the balancing authorities the network draws (its committed snapshot's nodes; the hourly copy holds the same set). */
+const NETWORK_NODES = new Set((snapJson as unknown as { nodes: { id: string }[] }).nodes.map((n) => n.id));
+
 export function RegionAuthorities({ region, index, node }: { region: IndexRegion; index: RegionIndex; node: string | null }) {
   const by = new Map(index.bas.map((b) => [b.code, b]));
+  // session 13090 (LA56): "Florida is 10 balancing authorities of the network below" where the network holds 9; the
+  // count and the links are of the authorities the network draws, and the others are named as not drawn (no link that
+  // opens no panel)
+  const inNet = region.bas.filter((c) => NETWORK_NODES.has(c)), outNet = region.bas.filter((c) => !NETWORK_NODES.has(c));
   return (
-    <div className="mb-4 border border-rule bg-paper p-3 text-sm" data-region-authorities={region.bas.length}>
-      <p className="mb-1">{region.name} is {region.bas.length} balancing authorit{region.bas.length === 1 ? "y" : "ies"} of the network below. Choose one to open its panel:</p>
+    <div className="mb-4 border border-rule bg-paper p-3 text-sm" data-region-authorities={region.bas.length} data-region-in-network={inNet.length}>
+      <p className="mb-1 max-w-3xl">{region.name} holds {region.bas.length} balancing authorit{region.bas.length === 1 ? "y" : "ies"}; the network below draws {inNet.length === region.bas.length ? (region.bas.length === 1 ? "it" : "every one") : inNet.length} of them. Choose one to open its panel:</p>
       <ul className="flex flex-wrap gap-x-4 gap-y-1">
-        {region.bas.map((code) => {
+        {inNet.map((code) => {
           const b = by.get(code);
           const tip = b ? `${b.name} (${code})${b.generation_only ? ": it files generation and no demand" : ""}${b.retired ? `; retired ${b.retired}` : ""}${b.grid ? "; one of the seven grids" : ""}.` : code;
           // session 8612: BaLink keeps the Map or Gravity shape the reader is in (the plain link dropped back to the 3D network)
           return <li key={code}><BaLink href={regionHref(region.code, "network", { node: code })} title={tip} aria-current={node === code ? "true" : undefined} className={node === code ? "font-semibold" : ""} data-region-ba={code}>{b?.name ?? code}</BaLink> <span className="font-mono text-xs">{code}</span></li>;
         })}
       </ul>
+      {outNet.length ? <p className="mt-1 max-w-3xl" data-region-not-in-network={outNet.join(",")}>Not drawn in the network: {outNet.map((c) => `${by.get(c)?.name ?? c} (${c})`).join(", ")}.</p> : null}
     </div>
   );
 }
@@ -311,7 +338,7 @@ export function RegionCleanView({ region }: { region: IndexRegion }) {
           rows={[["CO2 per MWh, now and by month since 2018", "The warehouse computes the carbon intensity of generation for the seven grids' balancing authorities (carbon_intensity_hourly, carbon_intensity_monthly). No table holds it for an EIA region."],
             ["How clean each hour is", "The clean-energy summary (clean_energy_summary) is by grid, not by region."],
             ["Emissions by source", "EIA-930's emissions by source are held for the seven grids only."]].map(([part, why]) => ({ key: part, cells: [part, <NH key="w" why={why} />] }))} />
-        <p className="mt-2 text-sm">The region&apos;s generation by source, which a carbon intensity is computed from, is on the <Link href={regionHref(region.code, "mix")}>Mix tab</Link>.</p>
+        <p className="mt-2 max-w-3xl text-sm">The region&apos;s generation by source, which a carbon intensity is computed from, is on the <Link href={regionHref(region.code, "mix")}>Mix tab</Link>.</p>
       </Block>
     </div>
   );

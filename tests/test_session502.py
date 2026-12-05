@@ -133,8 +133,12 @@ class TheWiring(unittest.TestCase):
         self.assertIn("{under}", src("site", "components", "tool", "ToolPage.tsx"))
         # chain 800, hostile read G4 (session 12210): a reviewer's line leaves out the battery and storage tables, the internal view's is the view's list
         # (session 12213: decided on the server by InternalOnly, so the full list is not in a reviewer's payload)
-        self.assertIn("under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>}",
-                      src("site", "app", "grid", "page.tsx"))
+        # chain 800 (the Grid's look B, session 13041, wiring-grid-mix.patch): the Grid's line moved from under the title into
+        # a Fold at the foot of the page; the reviewer's list is still decided on the server, without the battery tables
+        grid_page = src("site", "app", "grid", "page.tsx")
+        self.assertIn("<InternalOnly otherwise={<Fold label=\"Tables and licenses\" value={`${new Set(forReviewer(GRID_VIEW_TABLES[view])).size} tables`}><TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} /></Fold>}>", grid_page)
+        self.assertIn("<TableLicenses tables={GRID_VIEW_TABLES[view]} />", grid_page)
+        self.assertLess(grid_page.index("<Decisions />"), grid_page.index("<TableLicenses tables={GRID_VIEW_TABLES[view]} />"))
         board = src("site", "components", "board", "BoardView.tsx")
         self.assertLess(board.index('<h1 className="font-serif text-3xl text-accent">Price board</h1>'), board.index("data-board-licenses"))
         view = src("site", "app", "explorer", "ercot-peak-premium", "view.tsx")

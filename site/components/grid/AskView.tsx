@@ -6,7 +6,7 @@
 import { AskForm } from "@/app/ask/AskForm";
 import { AskPanel } from "@/components/ask/AskPanel";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { SourceLine } from "@/components/tool/ToolPage";
+import { Tip } from "@/components/tool/ToolPage";
 import type { GridChoice, GridView } from "@/lib/gridtool";
 
 /** Session 299: drawn as the panel beside every tab (`compact`: the panel's smaller type); `tab` is the view on screen,
@@ -27,22 +27,28 @@ export function AskView({ grid, question, tab = "network", compact = false }: { 
         </>
       ) : grid.slug === "us48" ? (
         <>
+          {/* chain 800 (the Grid's look B, session 13041): the first-visit read's G5-3 as its second reader worded it; the
+              rules it drops ("comes from a query of a table", public tables only, ten an hour) are in the panel's Fold
+              "About these answers" (app/grid/page.tsx) */}
           <p className="mb-4 max-w-3xl text-base leading-relaxed">
-            Ask the warehouse a question about US energy prices, demand, generation, projects or news. Every number in an answer comes from a query of a table, and the answer names the table.
-            Public tables only; at most 10 questions per hour.
+            Ask about US energy prices, demand, generation, projects or news. The answer names the table behind each number.
           </p>
           <AskForm initial={q} />
         </>
       ) : (
         <>
+          {/* chain 800 (session 13041): G5-4 as its second reader worded it; what this chat reads ("the tables and rows that
+              carry the grid, and the text written about it") is in the hover tip, the rules in the panel's Fold */}
           <p className="mb-4 max-w-3xl text-base leading-relaxed">
-            Ask {grid.label} a question. This chat speaks for {grid.name} only: it reads the tables and rows that carry {grid.label}, and the text written about it.
-            Every number in an answer comes from a query of a table. Public tables only; at most 10 questions per hour.
+            Ask about {grid.label} only. The answer names the table behind each number.<Tip label={`what the ${grid.label} chat reads`} id={`ask-reads-${grid.slug}`}>This chat speaks for {grid.name} only: it reads the tables and rows that carry {grid.label}, and the text written about it.</Tip>
           </p>
           <AskForm grid={grid.slug} initial={q} placeholder={`For example: what was ${grid.label}'s highest demand this week?`} />
         </>
       )}
-      <SourceLine tables={["the live set, through four read-only tools"]} note={<><Link href="/ask">Ask about the whole warehouse</Link>.</>} />
+      {/* chain 800 (session 13041): the first-visit read's G5-6 and G5-7 as changed: the source line ("ERW tables the live
+          set, through four read-only tools", which did not parse) is cut, its words in the panel's Fold; the link to the
+          whole warehouse stays on a single grid, alone, and leaves the Lower 48, whose box already is the general chat */}
+      {grid.slug !== "us48" ? <p className="mb-0 mt-3 text-sm" data-ask-whole="1"><Link href="/ask">Ask about the whole warehouse</Link>.</p> : null}
     </div>
   );
 }

@@ -12,7 +12,9 @@ import { SiteLink } from "@/components/SiteLink";
 import { useInternal } from "@/components/Internal";
 import { useReviewer } from "@/components/Reviewer";
 
-export type ViewTab = { key: string; label: string; href?: string };
+/** Chain 800 (the Grid's look B, session 13041): `title`, when given, is the tab's hover (a grid's full name, as the
+ *  boxed picker it replaces carried); no tab without it changes. */
+export type ViewTab = { key: string; label: string; href?: string; title?: string };
 
 export type ViewTabsProps = {
   /** the views, in the order they are read */
@@ -58,7 +60,7 @@ export function ViewTabs({ tabs, current, label, onSelect, reviewerHides }: View
           return (
             <li key={t.key}>
               {t.href !== undefined
-                ? <SiteLink href={t.href} aria-current={on ? "page" : undefined} data-view={t.key} className={cls}>{t.label}</SiteLink>
+                ? <SiteLink href={t.href} aria-current={on ? "page" : undefined} title={t.title} data-view={t.key} className={cls}>{t.label}</SiteLink>
                 : <button type="button" aria-pressed={on} data-view={t.key} className={`${cls} cursor-pointer bg-transparent ${on ? "" : OFF_BUTTON}`} onClick={onSelect ? () => onSelect(t.key) : undefined}>{t.label}</button>}
             </li>
           );
