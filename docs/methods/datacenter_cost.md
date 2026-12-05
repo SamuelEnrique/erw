@@ -3,7 +3,7 @@
 Tables: `texas_delivery_charges`, `texas_transmission_matrix`, `large_load_rules`, `large_load_rules_internal`
 
 The method of the page `/cost-of-power` ("What a datacenter pays", in review), the first tab of the cost of power
-beside "What a generator earns" and "What a battery earns". It answers four questions for a load the reader describes:
+tools. It answers four questions for a load the reader describes:
 what the power will cost, whether it will be there, how clean it is, and how soon it can be had.
 
 The page's face carries no method. Everything about how a figure is made, and what it leaves out, is here.
@@ -13,7 +13,7 @@ each figure of the page in page order with its inputs, formula, edge cases and a
 case hour by hour as CSV with a Stata do-file. Where that note and this one differ, that note is the newer and is
 written from the code; its section 9 lists the differences.
 
-**The page as it stands, 21 October 2026** (session 462): one page in the battery page's layout (session 213), its
+**The page as it stands, 21 October 2026** (session 462): one page in the cost of power tools' layout (session 213), its
 sections in order "What will it pay?", "Will the power be there?", "How clean?", "How soon?", "Which option is
 better?" (scenarios A and B) and "What matters most", then the block "Decisions on this page" (every modelling choice
 with the session that made it: `datacenter_pays_algorithm.md`, section 12) and the source line. Passages below that
@@ -192,8 +192,7 @@ real load also has a minimum it cannot go below and takes time to stop and start
   saves** is the flat load's cost per MWh less the load's, and in dollars the flat load's bill less the load's (a load
   that turns off buys less energy, and the row says how much).
 - **A bad month.** Of the counted months among the 36 that end with the last twelve months, the month at the top
-  tenth by cost per MWh, by nearest rank: one month in ten cost that or more. It mirrors the battery page's
-  10th-percentile month of revenue. With fewer than 36 months held it is taken over those held, and the page says
+  tenth by cost per MWh, by nearest rank: one month in ten cost that or more. With fewer than 36 months held it is taken over those held, and the page says
   how many.
 - **Power per GPU-hour.** The last twelve months' cost per MWh, times the power per GPU, times the overhead ratio,
   over 1,000. It is the energy bought at the market price and nothing else: no delivery, no demand or capacity
@@ -209,14 +208,13 @@ capacity market, a retailer's margin, or taxes.
 A share of the load's energy at a typed price per MWh, computed in the browser from the twelve months already on the
 page; the two terms are never in the address, never sent and never stored. The contracted share of the energy is
 bought at the contract price and pays nothing to the market; the rest pays what the market cost over the last twelve
-months. This is the battery page's contract arithmetic (`site/lib/batterystack.ts`, `contractResult`) with the sign of
-a buyer: a share at the typed price, the rest at the market's figure for the same twelve months. A real contract has a
+months. This is a seller's contract arithmetic with the sign of a buyer (`site/lib/datacenter.ts`, `contractResult`):
+a share at the typed price, the rest at the market's figure for the same twelve months. A real contract has a
 shape, a settlement point, collateral and a term that are not here.
 
 ### Scenarios A and B (session 194)
 
-After "What will it pay?" and the three answers (since session 213 there is no "With your contract"; the contract is two assumptions of each scenario) the page sets two scenarios side by side, as the battery page (session 179) and the
-generator page (session 186) do. Every formula is in
+After "What will it pay?" and the three answers (since session 213 there is no "With your contract"; the contract is two assumptions of each scenario) the page sets two scenarios side by side. Every formula is in
 [`datacenter_pays_algorithm.md`](datacenter_pays_algorithm.md), section 4.14; this is what the block is.
 
 **Eight assumptions**, each with its default, the default's source and a Reset: how the load runs (flat, or flexible
@@ -336,7 +334,25 @@ Other grids show "delivery charges: not held yet": their utilities' tariffs are 
 
 ## Will the power be there
 
-Headline figures from the demand and mix tools, read from those tools' own files and linked; nothing of theirs is
+**What the page counts** (session 12410). The section, titled "How often was power scarce?" on the page, counts the
+hours of the page's last twelve months (the twelve consecutive complete months of the reader's region in the market it
+buys in, a month complete when at least 95 percent of its hours are held) whose price at the region was at or above
+USD 1,000 per MWh. That is one level for every grid: the cap on an incremental energy offer in the FERC markets (Order
+831); ERCOT is outside FERC and its own cap is higher (USD 5,000), and the same level is used there so that the count
+means the same thing on every grid. Beside the count stand the months and the hours of the day (standard time) the
+hours fell in, what a flat load of the reader's size paid in them, and, for a flexible or shifting load, the hours its
+rule (decided before each hour) had it off and what it avoided. A second count is the grid's own signal where the
+warehouse holds a table of it: California's emergency notices (`caiso_grid_emergencies`: flex alerts, restricted
+maintenance operations, transmission and energy emergencies) dated in the same twelve months, and those of the last
+twelve months the notices table itself covers; ERCOT's reserve adder at or above USD 100 per MWh, in the part of the
+twelve months it was published (`ercot_rtm_price_adders`, published until 4 December 2025); any other grid's signal is
+"not held". At the grid's hub, `scarcity_hours_by_grid` gives the hours at or above USD 1,000 per MWh in real time and
+the hours the grid's own signal was in force, side by side (the key `sbg`, below). The page shows none of the figures
+listed next.
+
+**What the section drew until session 213** (the page now links to the demand, mix and queue tools' pages; these
+figures stand in the page's download of its other tables, `tables.csv`, under "power_there"). Headline figures from
+the demand and mix tools, read from those tools' own files and linked; nothing of theirs is
 recomputed here.
 
 - **Demand growth**: `eia930_demand_growth` (method: [`demand_growth.md`](demand_growth.md)), the change in average
@@ -348,8 +364,10 @@ recomputed here.
 - **Hours the grid was tight.** From the operator's own hourly demand, pulled in session 138 (four connectors under
   `warehouse/connectors/`, in the weekly refresh): `ercot_zone_load_hourly` (ERCOT's own system total, from 2015),
   `caiso_area_load_hourly` (CAISO's system total, from September 2021) and `nyiso_zone_load_hourly` (the sum of its
-  eleven zones in the hours all eleven are held, from 2019). **An hour is counted tight when the grid's demand was at
-  or above 95 percent of that year's highest hour.** A year is counted when at least 95 percent of its hours are held;
+  eleven zones in the hours all eleven are held, from 2019). In the download, not on the page (session 12410): an hour
+  is counted tight when the grid's demand was at or above 95 percent of that year's highest hour (`TIGHT` in
+  `warehouse/derived/datacenter_page.py`, the rows `hours_tight_<year>` of `tables.csv`). The page's own count is the
+  hours at or above USD 1,000 per MWh, above. A year is counted when at least 95 percent of its hours are held;
   the newest year is counted up to its last hour held and is not whole. The row shows the newest whole year, with the
   months and the hours of the day (standard time) the tight hours fall in. This is a count of hours of high demand. It
   does not know what generation was available, so it is not a count of scarcity or of emergencies.
@@ -743,7 +761,7 @@ rows. No figure moved. What the view shows since, and from where:
 
 `site/scripts/test-datacenter.mjs`, on saved real samples (`tests/fixtures/session138`: ERCOT HB_HUBAVG, every hour of
 2021 and of 2025, both markets): a flat load pays the mean of the hourly prices; no flexible load pays more than a
-flat one, in a calm year or in the year of Winter Storm Uri; the contract arithmetic equals the battery page's; a
+flat one, in a calm year or in the year of Winter Storm Uri; the contract arithmetic equals a seller's contract with the sign turned; a
 load that turns off n hours is off in exactly n and never keeps an hour dearer than one it cut; a shifted day keeps
 its energy; an hour not held is left out. `tests/test_session138.py` runs it and checks the builder and the page.
 

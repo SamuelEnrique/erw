@@ -13,8 +13,14 @@ in September 2024. Local time is each grid's own, daylight saving handled by the
 card. The ERCOT and CAISO rows are the old card's own rows (its compute is called), so they equal it number for number.
 
 Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT HB_HUBAVG), iso_hub_prices_history and
-iso_rtm_hub_prices (CAISO TH_SP15_GEN-APND, ISO-NE .H.INTERNAL_HUB, SPP SPPNORTH_HUB), iso_zone_prices_history (NYISO
-N.Y.C., hourly), eia860m_operating_generators and eia860m_retired_generators_all (solar capacity by year).
+iso_rtm_hub_prices (CAISO TH_SP15_GEN-APND, SPP SPPNORTH_HUB), eia860m_operating_generators and
+eia860m_retired_generators_all (solar capacity by year).
+
+Chain 805 (window 3's hostile read, row L5): NYISO and ISO-NE are held for a license (session 11405) and their panels
+were already out, but the paragraph still compared Texas with "a grid with 10 percent of Texas's counted solar" (NYISO,
+on held prices), two callouts read "license needed", and the title said five grids. They are no longer read: three
+grids, ERCOT, CAISO and SPP. The title no longer says the peak hour moved (CAISO's evening share fell), the paragraph
+says where it went earlier as well as later, and the batteries clause is cut.
 """
 
 import os
@@ -27,25 +33,20 @@ from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, d
 
 NAME = "peak_hour_grids"
 DATA_MACHINE_ONLY = True  # its histories are not restored on the Roundup's runner (run_finding.py --tables)
-TITLE = "THE PEAK HOUR MOVED: FIVE GRIDS"
+TITLE = "WHEN THE DAY'S PRICE PEAKS: THREE GRIDS"   # chain 805 (L5): was "THE PEAK HOUR MOVED: FIVE GRIDS"
 KIND = "visual"
 INPUTS = {
     "first_year": {"label": "First year", "default": 2019, "choices": [2019]},
     "min_hours": {"label": "Hours a day must hold", "default": 20, "choices": [20, 24]},
 }
-TABLES = ["ercot_all_hub_prices_history", "iso_rtm_hub_prices", "iso_hub_prices_history", "iso_zone_prices_history",
+TABLES = ["ercot_all_hub_prices_history", "iso_rtm_hub_prices", "iso_hub_prices_history",
           "eia860m_operating_generators", "eia860m_retired_generators_all"]
 CSV_NAME = "erw_2026_grids_peak_hour_solar.csv"
 SUPERSEDES = "peak_hour_moved"
 GRIDS = [
     {"grid": "ercot", "words": "ERCOT", "tz": "America/Chicago", "ba": "ERCO", "node": "HB_HUBAVG", "node_words": "hub average", "every": "15 minutes"},
     {"grid": "caiso", "words": "CAISO", "tz": "America/Los_Angeles", "ba": "CISO", "node": "TH_SP15_GEN-APND", "node_words": "SP15", "every": "15 minutes"},
-    {"grid": "nyiso", "words": "NYISO", "tz": "America/New_York", "ba": "NYIS", "node": "N.Y.C.", "node_words": "New York City zone", "every": "hour",
-     "table": "iso_zone_prices_history", "market": "nyiso_rtm", "live": False,
-     "how": "N.Y.C., NYISO's own integrated hourly real-time price"},
-    {"grid": "isone", "words": "ISO-NE", "tz": "America/New_York", "ba": "ISNE", "node": ".H.INTERNAL_HUB", "node_words": "internal hub", "every": "15 minutes",
-     "table": "iso_hub_prices_history", "market": "isone_rtm", "live": True,
-     "how": ".H.INTERNAL_HUB, the mean of the 15-minute interval means in the local hour"},
+    # chain 805 (L5): NYISO (N.Y.C.) and ISO-NE (.H.INTERNAL_HUB), held for a license, are no longer read
     {"grid": "spp", "words": "SPP", "tz": "America/Chicago", "ba": "SWPP", "node": "SPPNORTH_HUB", "node_words": "North Hub", "every": "15 minutes",
      "table": "iso_hub_prices_history", "market": "spp_rtm", "live": True,
      "how": "SPPNORTH_HUB, the mean of the 15-minute interval means in the local hour"},
@@ -190,7 +191,7 @@ def grid_words(n, grid):
         cav.append("EIA-860M counts plants of 1 MW and more, and most of this grid's solar sits on rooftops, outside the count")
     if g["every"] == "hour":
         cav.append("hourly prices, where the other grids' hours are means of 15-minute prices")
-    cav.append("a comparison of years: it does not separate solar from gas prices, load growth, weather or batteries")
+    cav.append("a comparison of years: it does not separate solar from gas prices, load growth or weather")
     return said, "Caveat: " + "; ".join(cav) + "."
 
 
@@ -252,27 +253,29 @@ def card(rows, params, meta):
     said = {g["grid"]: grid_words(n, g["grid"]) for g in GRIDS}
     short = [g["grid"] for g in GRIDS if g["grid"] not in n["grids_with_two_full_years"]]
     e0, e1 = n["ercot_full0_year"], n["ercot_full1_year"]
-    y0, y1 = n["nyiso_full0_year"], n["nyiso_full1_year"]
-    ny_d = n["nyiso_full1_evening_pct"] - n["nyiso_full0_evening_pct"]
-    ny_way = "rose" if ny_d > 1 else "fell" if ny_d < -1 else "held"
-    ny_share = 100.0 * n["nyiso_full1_solar_mw"] / n["ercot_full1_solar_mw"]
-    ny_read = (f" A grid with {fmt(ny_share, 0)} percent of Texas's counted solar moved the same way; its rooftop solar is not in EIA-860M, so the card cannot say how much of that is panels." if ny_d > 10 and ny_share < 25 else "")
+    c0, c1 = n["caiso_full0_year"], n["caiso_full1_year"]
+    # chain 805 (L5): California said as plainly as Texas, which way its evening share went
+    ca_d = n["caiso_full1_evening_pct"] - n["caiso_full0_evening_pct"]
+    ca_way = "rose" if ca_d > 1 else "fell" if ca_d < -1 else "held"
+    ca_did = "it did" if ca_d > 10 else "it did not" if ca_d < -1 else "it barely moved"
     short_bits = "; ".join(f"{GRID[g]['words']} {fmt(n[f'{g}_full1_evening_pct'], 1)} percent in {n[f'{g}_full1_year']} and {fmt(n[f'{g}_this_evening_pct'], 1)} in {n[f'{g}_this_year']} to date, "
                            f"median hour {fmt(n[f'{g}_full1_median_hour'], 0)} and {fmt(n[f'{g}_this_median_hour'], 0)}" for g in short if n[f"{g}_full1_year"] is not None)
+    have = "has" if len(short) == 1 else "have"
+    each = "one full year" if len(short) == 1 else "one full year each"
     why = (f"A solar-heavy grid is cheap at midday and dear after sunset, so the day's highest price should walk into the evening as panels go up. In Texas it did: "
            f"solar went from {fmt(n['ercot_full0_solar_mw'], 0)} MW at the end of {e0} to {fmt(n['ercot_full1_solar_mw'], 0)} MW at the end of {e1} (EIA-860M), the share of days "
            f"peaking between 17:00 and 21:59 from {fmt(n['ercot_full0_evening_pct'], 1)} to {fmt(n['ercot_full1_evening_pct'], 1)} percent, and the median peak hour from "
-           f"{fmt(n['ercot_full0_median_hour'], 0)} to {fmt(n['ercot_full1_median_hour'], 0)}. New York City's zone is the comparison with little utility solar behind it "
-           f"({fmt(n['nyiso_full0_solar_mw'], 0)} MW in {y0}, {fmt(n['nyiso_full1_solar_mw'], 0)} MW in {y1}, rooftops not counted): its evening share {ny_way} from "
-           f"{fmt(n['nyiso_full0_evening_pct'], 1)} to {fmt(n['nyiso_full1_evening_pct'], 1)} percent and its median peak hour went from {fmt(n['nyiso_full0_median_hour'], 0)} to "
-           f"{fmt(n['nyiso_full1_median_hour'], 0)}.{ny_read} {words_list(short)} have prices in the warehouse from September 2024 only, one full year each, so their panels are short and "
-           f"compare {n[f'{short[0]}_full1_year'] if short else ''} with the year to date: evening share {short_bits}. California, with {fmt(n['caiso_full1_solar_mw'], 0)} MW of solar, "
-           f"peaks most often at hour {fmt(n['caiso_full1_modal_hour'], 0)}: the hour's place depends on the hub and the season as well as on the panels. "
-           "The card compares years; it does not separate solar from gas prices, load growth, weather or the batteries that now work the evening.")
+           f"{fmt(n['ercot_full0_median_hour'], 0)} to {fmt(n['ercot_full1_median_hour'], 0)}. In California {ca_did}: solar went from {fmt(n['caiso_full0_solar_mw'], 0)} MW at "
+           f"the end of {c0} to {fmt(n['caiso_full1_solar_mw'], 0)} MW at the end of {c1}, and the share of days peaking between 17:00 and 21:59 {ca_way} from "
+           f"{fmt(n['caiso_full0_evening_pct'], 1)} to {fmt(n['caiso_full1_evening_pct'], 1)} percent; its most common peak hour was {fmt(n['caiso_full1_modal_hour'], 0)} in {c1}: "
+           "the hour's place depends on the hub and the season as well as on the panels. "
+           + (f"{words_list(short)} {have} prices in the warehouse from September 2024 only, {each}, so the panel is short and compares "
+              f"{n[f'{short[0]}_full1_year']} with the year to date: evening share {short_bits}. " if short else "")
+           + "The card compares years; it does not separate solar from gas prices, load growth or weather.")
     foot = ("Data: real-time prices, " + "; ".join(f"{g['words']}: {spans[g['grid']]['how']}, {spans[g['grid']]['first_day']} to {spans[g['grid']]['last_day']} "
                                                   f"({fmt(spans[g['grid']]['n_days'], 0)} local days, {spans[g['grid']]['tz']})" for g in GRIDS if g["grid"] in spans) +
-            ". Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT); iso_hub_prices_history and iso_rtm_hub_prices (CAISO, ISO-NE, SPP); iso_zone_prices_history "
-            f"(NYISO). A day's peak hour is the local clock hour with the highest mean of its intervals (the first hour on a tie); a day needs at least {meta['min_hours']} held "
+            ". Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT); iso_hub_prices_history and iso_rtm_hub_prices (CAISO, SPP). "
+            f"A day's peak hour is the local clock hour with the highest mean of its intervals (the first hour on a tie); a day needs at least {meta['min_hours']} held "
             "hours; local time is the grid's own and daylight saving is handled by the time zone conversion (a 23-hour spring day and a 25-hour autumn day are days like any "
             "other). Per grid and year: the percent of days peaking in each hour, the median peak hour, the percent peaking 17:00 to 21:59 (evening) and 10:00 to 15:59 "
             f"(midday). A year is full with at least {FULL_DAYS} held days; a grid with one full year is compared with the year to date and labeled so. Solar: nameplate MW of "
@@ -283,16 +286,17 @@ def card(rows, params, meta):
     return {
         "id": NAME, "title": TITLE, "kind": KIND, "subtitle": sub,
         "params": {"first_year": meta["first_year"], "min_hours": meta["min_hours"]},
-        "inputs_words": {"grids": "ERCOT, CAISO, NYISO, ISO-NE, SPP", "first_year": str(meta["first_year"]), "min_hours": f"{meta['min_hours']} held hours a day"},
+        "inputs_words": {"grids": ", ".join(g["words"] for g in GRIDS), "first_year": str(meta["first_year"]), "min_hours": f"{meta['min_hours']} held hours a day"},
         "chart": chart(rows, n, meta),
         "callouts": [
             callout("ERCOT days peaking 17:00 to 21:59", str(e0), f"{fmt(n['ercot_full0_evening_pct'], 1)}%", str(e1), f"{fmt(n['ercot_full1_evening_pct'], 1)}%"),
-            callout("NYISO days peaking 17:00 to 21:59", str(y0), f"{fmt(n['nyiso_full0_evening_pct'], 1)}%", str(y1), f"{fmt(n['nyiso_full1_evening_pct'], 1)}%"),
-            callout(f"Solar fleet, end of {e1}", "ERCOT", f"{fmt(n['ercot_full1_solar_mw'], 0)} MW", "NYISO", f"{fmt(n['nyiso_full1_solar_mw'], 0)} MW"),
+            callout("CAISO days peaking 17:00 to 21:59", str(c0), f"{fmt(n['caiso_full0_evening_pct'], 1)}%", str(c1), f"{fmt(n['caiso_full1_evening_pct'], 1)}%"),
+            callout(f"Solar fleet, end of {n['last_full_year']}", "ERCOT", f"{fmt(n['ercot_solar_mw_last_full_year'], 0)} MW", "CAISO",
+                    f"{fmt(n['caiso_solar_mw_last_full_year'], 0)} MW"),
         ],
         "why": why, "footnote": foot, "numbers": n, "placeholders": PLACEHOLDERS, "supersedes": SUPERSEDES,
         "grid_words": {g: {"in_words": v[0], "caveat": v[1]} for g, v in said.items()},
-        "source_line": "Source: ERCOT, CAISO OASIS, NYISO (P-4A), ISO-NE and SPP real-time prices; EIA-860M; ERW tables " + ", ".join(TABLES) + ".",
+        "source_line": "Source: ERCOT, CAISO OASIS and SPP real-time prices; EIA-860M; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
         "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
                        "Rows: one per grid, local year and hour of the day: the percent of the year's days whose highest hourly real-time price fell in that hour; "

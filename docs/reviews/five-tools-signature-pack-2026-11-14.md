@@ -149,11 +149,11 @@ log close
 **Expected:**
 
 - the last twelve months: 2025-11 to 2026-10; market energy, a flat load: 34.07 USD per MWh (34.0714)
-- cost for 100 MW: USD 29,846,522; power per GPU-hour: 0.0678; GPUs that 100 MW powers: 50,277 (at 1.275 kW a GPU since chain 795, 29 November 2026; 0.0691 and 49,310 before)
+- cost for 100 MW: USD 29,846,516; power per GPU-hour: 0.0678; GPUs that 100 MW powers: 50,277 (at 1.275 kW a GPU since chain 795, 29 November 2026; 0.0691 and 49,310 before)
 - bought day-ahead, the same twelve months: 35.70
 - a bad month: 2026-08, 37.88 USD per MWh
-- hours at or above USD 1,000: 4; a flat 100 MW load paid USD 446,175 in them
-- carbon at the monthly average: 301.82 kg per MWh, 264,395 tonnes a year; the hourly window: 10,151 hours, 309.54 kg per MWh (the public file's window; the live page's window moves daily)
+- hours at or above USD 1,000: 4; a flat 100 MW load paid USD 446,174 in them
+- carbon at the monthly average: 301.82 kg per MWh, 264,395 tonnes a year; the hourly window: 10,093 hours, 308.24 kg per MWh (the public file's window; the live page's window moves daily; these four figures written again on 5 December 2026 by chain 800 from the page files rebuilt after the D14 mend, f62c29a4a: they were USD 29,846,522, USD 446,175, 10,151 hours and 309.54)
 
 The mirror: **14 of 14 inside the tolerance.**
 

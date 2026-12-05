@@ -14,7 +14,7 @@ Schedule: the data machine, Sundays, the last 14 complete UTC days merged by key
 
 ## Shape and variables
 
-`series`, hourly, tCO2 (metric tons, as EIA states them): `co2_emissions_generated` and `co2_emissions_consumed`. The six other columns of the workbooks (by fuel, imported, exported) are in the raw files and not in the table. `ts_utc` is the hour's start. A UTC day is written only when both variables have all 24 hours; each day left out is a gap row in `warehouse/metadata/run_status.csv` (52 groups on 30 November 2026).
+`series`, hourly, tCO2 (metric tons, as EIA states them): `co2_emissions_generated` and `co2_emissions_consumed`. The six other columns of the workbooks (by fuel, imported, exported) are in the raw files and not in the table. `ts_utc` is the hour's start. A UTC day of a variable is written only when that variable has all 24 hours (each of the two judged on its own since session 12212; until then a day was written only when both had all 24 hours); each variable-day left out is a gap row in `warehouse/metadata/run_status.csv` (52 groups on 30 November 2026).
 
 ## What it was on 30 November 2026
 

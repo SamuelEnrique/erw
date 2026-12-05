@@ -44,8 +44,21 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
 ];
 
 /** Never open to a reviewer, whatever the list says: batteries, storage, the games, the seller's tab, the demos, and the
- * grids whose figures are held (PJM stays internal). */
-export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)/i;
+ * grids whose figures are held (PJM stays internal). Session 12410 (chain 805, window 3's hostile read A2): the two
+ * build records of Ask, /data/methods/ask and /data/methods/ask_ercot, which name the battery page; /ask links the short
+ * note /data/methods/ask_answers. Tested on hrefs as well (GateRestore): a query or a hash after the slug matches too.
+ * Chain 800, session 12210 (hostile read M1, M2, M7 and L1, Samuel's word of 4 December 2026), the alternatives at the
+ * end: every method note whose name names a held grid (pjm, miso, nyiso, isone, and the codes nyis and isne: 21 notes on
+ * 4 December 2026, reserve_quantities_nyiso_spp and miso_pause among them); the notes that carry a held grid's price
+ * (datacenter_pays_algorithm, events) or the seller's whole method (generator_earns_algorithm); and every Research week
+ * page, /research/<week>, which draws a battery chart and a model's cost (the cards under /research/card stay open). The
+ * proxy reads the path after plainPath, so a query, a hash, a closing slash, an escape or other letter case shuts the
+ * same page. cost_of_power stays open: it is the Datacenters page's own method. Window 2's read of the same evening: five
+ * more open notes print a held grid's own figures (iso_zone_prices_history, iso_dam_hub_prices, iso_trader_daily,
+ * capacity_and_ancillary, event_study), and no page a reviewer reaches needs them; shut. Session 12213 (chain 800, the
+ * same ruling): problem_sets, the note of the problem sets (/learn/problems, not a reviewer's page), which names the
+ * game's battery, the storage set and the seller's model on most of its lines; no page a reviewer reaches needs it. */
+export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+/i;
 
 /** Session 12205 (chain 800, part E): the same grids named in the address's query (the Grid tool's and the Datacenters
  * page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */

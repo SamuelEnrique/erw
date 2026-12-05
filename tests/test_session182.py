@@ -303,7 +303,8 @@ class TheGridsAndThePlaceholders182(unittest.TestCase):
                 {"grid": "isone", "words": "ISO-NE", "text": "license needed"}, {"grid": "nyiso", "words": "NYISO", "text": "license needed"}]   # session 11405
         for name in ("batteries_lunch_grids", "peak_hour_grids"):
             c = card182(name)
-            self.assertEqual(c["placeholders"], want, name)
+            # chain 805 (L5): peak_hour_grids no longer reads or names NYISO and ISO-NE: three grids, MISO and PJM placeholders
+            self.assertEqual(c["placeholders"], want[:2] if name == "peak_hour_grids" else want, name)
             self.assertEqual([p["grid"] for p in c["chart"]["panels"]], KEPT182, name)
             self.assertEqual(sorted({r["grid"] for r in rows182(name)}), sorted(KEPT182), f"{name}: no MISO or PJM row in the download")
             self.assertFalse([k for k in c["numbers"] if k.startswith(("miso", "pjm"))], name)

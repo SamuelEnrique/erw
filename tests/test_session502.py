@@ -131,7 +131,10 @@ class TheLists(unittest.TestCase):
 class TheWiring(unittest.TestCase):
     def test_the_lines_sit_under_the_titles(self):
         self.assertIn("{under}", src("site", "components", "tool", "ToolPage.tsx"))
-        self.assertIn("under={<TableLicenses tables={GRID_VIEW_TABLES[view]} />}", src("site", "app", "grid", "page.tsx"))
+        # chain 800, hostile read G4 (session 12210): a reviewer's line leaves out the battery and storage tables, the internal view's is the view's list
+        # (session 12213: decided on the server by InternalOnly, so the full list is not in a reviewer's payload)
+        self.assertIn("under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>}",
+                      src("site", "app", "grid", "page.tsx"))
         board = src("site", "components", "board", "BoardView.tsx")
         self.assertLess(board.index('<h1 className="font-serif text-3xl text-accent">Price board</h1>'), board.index("data-board-licenses"))
         view = src("site", "app", "explorer", "ercot-peak-premium", "view.tsx")

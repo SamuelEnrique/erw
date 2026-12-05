@@ -65,10 +65,36 @@ class NewDays(unittest.TestCase):
         self.assertEqual(len(t), 12)                      # four days of one reactor, three variables
         self.assertEqual((t["ts_utc"].min()[:10], t["ts_utc"].max()[:10]), ("2026-10-20", "2026-10-23"))
 
-    def test_a_gap_after_the_held_table_stops(self):
-        rc, ws, _ = self.run_new(["2026-10-20", "2026-10-21"], ["2026-10-23"])
+    # chain 800 (5 December 2026): EIA holds no row for 26 November 2026, and "a gap after the held table stops" stopped
+    # every run after it. A run of at most MAX_SOURCE_GAP days EIA does not return is left blank and named; a longer one
+    # still stops the run
+    def test_a_day_eia_skipped_is_left_blank_and_named(self):
+        rc, ws, asked = self.run_new(["2026-11-24", "2026-11-25"], ["2026-11-27", "2026-11-28"])
+        self.assertEqual(rc, 0)
+        self.assertIn("start=2026-11-26", asked[0])
+        t, header = ws.call_args[0][0], ws.call_args[0][2]
+        self.assertEqual(sorted(set(t["ts_utc"].str[:10])), ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-28"])
+        self.assertTrue(any("EIA holds no row for 2026-11-26 (asked, not returned; left blank)" in h for h in header), header)
+
+    def test_a_longer_gap_after_the_held_table_stops(self):
+        rc, ws, _ = self.run_new(["2026-10-20", "2026-10-21"], ["2026-10-26"])
         self.assertEqual(rc, 1)
         ws.assert_not_called()
+
+    def test_a_skipped_day_is_asked_again_and_joins_when_eia_has_it(self):
+        rc, ws, asked = self.run_new(["2026-11-24", "2026-11-25", "2026-11-27"], ["2026-11-26", "2026-11-27", "2026-11-28"])
+        self.assertEqual(rc, 0)
+        self.assertIn("start=2026-11-26", asked[0])
+        t, header = ws.call_args[0][0], ws.call_args[0][2]
+        self.assertEqual(len(t), 15)                      # five days of one reactor, three variables: the held 27th not twice
+        self.assertFalse(any("EIA holds no row" in h for h in header), header)
+
+    def test_the_gap_rule(self):
+        self.assertEqual(N.skipped_days(["2026-11-25", "2026-11-27"]), ["2026-11-26"])
+        self.assertEqual(N.skipped_days(["2026-11-20", "2026-11-24"]), ["2026-11-21", "2026-11-22", "2026-11-23"])
+        with self.assertRaises(RuntimeError):
+            N.skipped_days(["2026-11-20", "2026-11-25"])
+        self.assertEqual(N.skipped_days([]), [])
 
     def test_no_new_day_is_no_failure(self):
         rc, ws, asked = self.run_new(["2026-10-20", "2026-10-21"], [])

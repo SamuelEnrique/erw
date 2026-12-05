@@ -5,6 +5,8 @@ import { DOCS, analysisWeeks } from "@/lib/markdown";
 import { ChartOfWeekView } from "../view";
 import { Brand } from "@/components/Brand";   // session 238: the page takes the brand
 import { ToolPage } from "@/components/tool/ToolPage";
+import { weekForReader, weekShown } from "@/lib/researchhide";   // chain 805 (L1)
+import { internalView } from "@/lib/researchviewer";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -19,8 +21,13 @@ export async function generateMetadata({ params }: PageProps<"/research/[week]">
 
 export default async function AnalysisWeek({ params }: PageProps<"/research/[week]">) {
   const { week } = await params;
-  const c = DOCS.analysis.weeks[week];
-  if (!c) notFound();
+  // Chain 805 (session 12410, window 3's hostile read, row L1): only the internal view reads a battery week's chart and
+  // the note naming the model and its cost; any other reader (a reviewer) is answered not found for a battery week, and
+  // reads another week without the note and without a battery measure among those that also moved (lib/researchhide.ts)
+  const inside = await internalView();
+  const held = DOCS.analysis.weeks[week];
+  if (!held || (!inside && !weekShown(held))) notFound();
+  const c = inside ? held : weekForReader(held);
   return (
     <Brand>
       <ToolPage>

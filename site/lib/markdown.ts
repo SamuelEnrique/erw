@@ -7,6 +7,7 @@ import { Marked, type Tokens } from "marked";
 import docs from "@/content/docs.json";
 import site from "@/data/site.json";
 import { gated } from "@/lib/release";
+import { NEVER, plainPath } from "@/lib/reviewer";   // session 12213: a held page's link keeps neither its address nor its words
 import { archiveOf, chartSvg, dedupeOpening, digestMarkdown, fillDigest, holdRoundupGrids, sourceTrail, type ChartPoints, type DayKind, type Revision } from "@/lib/digest";
 
 export type Docs = {
@@ -22,6 +23,8 @@ export type Docs = {
   // /data/licenses. Absent in a bundle built before session 471
   licenses?: string;
   license_verdicts?: { key: string; verdict: string; if_commercial: string; note: string }[];
+  // session 12410: each table's publishers through its parents (warehouse/metadata/license_tables.csv). Absent in a bundle built before
+  table_publishers?: Record<string, string[]>;
   methods: Record<string, string>;
   // session 15: warehouse/metadata/run_status.csv rows for EIA-930 that are not ok (gaps, failures)
   run_status_eia930: { run_id: string; table: string; market: string; status: string; detail: string }[];
@@ -214,7 +217,18 @@ export function headingsUnder(html: string): string {
  * (components/GateRestore.tsx). */
 export function gateLinks(html: string): string {
   return html.replace(/<a href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (all, href: string, _rest: string, text: string) =>
-    gated(href) ? `<span class="gate-review" aria-disabled="true" data-gate-href="${href}">${text}<span class="gate-label">in review</span></span>` : all);
+    heldLink(href) ? HELD_SPAN
+      : gated(href) ? `<span class="gate-review" aria-disabled="true" data-gate-href="${href}">${text}<span class="gate-label">in review</span></span>` : all);
+}
+
+/** Session 12213 (chain 800, Samuel's ruling of 4 December 2026, "batteries are out"): a link to a page a reviewer may
+ * never open (lib/reviewer.ts NEVER: a battery, storage, seller or game page, a held grid's page or note) keeps neither
+ * its address nor its words in the HTML. The rendered page is one static page for every reader, so the server cannot
+ * keep the words for the internal view alone: every reader is given the same neutral words, and the internal view
+ * reaches the page by its own address. Live or in review, the rule is the same (a demo page is live). */
+export const HELD_SPAN = `<span class="gate-review" aria-disabled="true" data-gate-held="1">a page in review</span>`;
+export function heldLink(href: string): boolean {
+  return NEVER.test(plainPath(href));
 }
 
 /** The weekly briefs' ISO weeks, newest first (session 17; the Energy Roundup since session 23). */

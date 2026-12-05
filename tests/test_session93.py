@@ -203,7 +203,8 @@ class TheLivePageIsAsItWas(unittest.TestCase):
         self.assertIn("const w = pricesOn && n.id !== \"PJM\" ? priceWeight(priceOf(view, !!v3, n.id, hour), priceMax) : null;", c)
         self.assertEqual(c.count("setPricesOn("), 2)   # the switch and the restore from an address, both v3's
         # the words of the live page's panel and controls are the ones they were
-        for kept in ("Watch:", "Live now", "California&apos;s evening", "Texas during Uri", "The June 2025 heat", "Batteries: {batteriesOn ? \"on\" : \"off\"}", "Who is supplying it, largest first",
+        # chain 800, hostile read G8 (4 December 2026): "Live now" became "Latest week held", the week being two days old
+        for kept in ("Watch:", "Latest week held", "California&apos;s evening", "Texas during Uri", "The June 2025 heat", "Batteries: {batteriesOn ? \"on\" : \"off\"}", "Who is supplying it, largest first",
                      "backgroundColor(PAL.ground)", "The color updates daily", ".nodeLabel((n: object) => (n as NetNode).name)"):   # session 237: the canvas reads its ground from the tokens (it was the literal #FBF8F2, still the value outside the brand)
             self.assertIn(kept, c)
 

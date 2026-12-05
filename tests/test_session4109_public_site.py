@@ -34,7 +34,7 @@ import licenses as L  # noqa: E402
 
 # card: the tables of it that are not public, as found on 13 November 2026 (session 4109)
 CARDS_WAITING = {
-    "gas_sets_price": {"isone_zone_prices_history"},      # ISO-NE's prices, internal: ISO-NE asks for permission
+    # chain 805 (L10): gas_sets_price left the list; it no longer reads isone_zone_prices_history
     "siting_flexible": {"texas_transmission_matrix"},     # the PUCT's transmission charge matrices, internal
     "siting_gigawatt": {"texas_transmission_matrix"},
 }

@@ -39,9 +39,13 @@ import {
 const plain = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
 const usd = (v: number) => `USD ${usdShort(Math.round(v))}`;
 const four = (v: number) => `USD ${v.toFixed(4)}`;
+// chain 800, hostile read D13, Samuel's word of 4 December 2026: the power per GPU is printed as the page divides by it
+// (1.275 kW, NVIDIA's 10.2 kW over 8 GPUs); at two decimals it read 1.28, which does not give the GPUs printed beside it
+const kw = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 3 });
 
-/** The bad month of one way of running: the month, its price per MWh, and the window it was ranked in. */
-export type Bad = { m: string; per: number; of: number; first: string; to: string };
+/** The bad month of one way of running: the month, its price per MWh, the window it was ranked in, and (chain 800,
+ * hostile read D15) `n`, the months of that window that cost as much or more, counted. */
+export type Bad = { m: string; per: number; of: number; first: string; to: string; n: number };
 /** What the page hands the block: figures it already computed, for the grid, region, market and size chosen. A way of
  * running that is not held is null in `ways` and its reason is beside it. */
 export type Facts = {
@@ -130,9 +134,10 @@ export function LoadScenarios({ facts: f }: { facts: Facts }) {
     row("bill", "A year's energy", `for ${f.size}, the last twelve months`,
       (c) => (c.r && c.w ? { v: usd(c.r.bill * f.mw), raw: c.r.bill, note: `${whole(c.w.energy * f.mw)} MWh${c.y.cshare > 0 ? `, ${contractNote(c).replace(/; $/, "")}` : ""}${c.y.adder > 0 ? `, with USD ${plain(c.y.adder)} per MWh of other charges` : ""}` } : none(c))),
     row("gpu", "Power per GPU-hour", "USD, for power alone",
-      (c) => (c.r ? { v: four(c.r.gpuHour), raw: c.r.gpuHour, note: `${whole(c.r.gpus * f.mw)} GPUs at ${plain(c.y.gpu)} kW and an overhead ratio of ${plain(c.y.pue)}` } : none(c))),
-    row("bad", "A bad month", "market energy, USD per MWh: one month in ten of the last 36 cost this or more",
-      (c) => (c.w ? (c.w.bad ? { v: `USD ${two(c.w.bad.per)}`, raw: c.w.bad.per, note: `${monthName(c.w.bad.m)}, of ${c.w.of} months; ${usd(c.w.bad.cost * f.mw)} that month` } : { v: "not held", raw: null, why: "No complete month is held to rank." }) : none(c))),
+      (c) => (c.r ? { v: four(c.r.gpuHour), raw: c.r.gpuHour, note: `${whole(c.r.gpus * f.mw)} GPUs at ${kw(c.y.gpu)} kW and an overhead ratio of ${plain(c.y.pue)}` } : none(c))),
+    // chain 800, hostile read D15, Samuel's word of 4 December 2026: the count of months at or above it, not "one in ten"
+    row("bad", "A bad month", "market energy, USD per MWh: the top tenth of the last 36 months by nearest rank",
+      (c) => (c.w ? (c.w.bad ? { v: `USD ${two(c.w.bad.per)}`, raw: c.w.bad.per, note: `${monthName(c.w.bad.m)}; ${c.w.bad.n} of ${c.w.of} months cost this or more; ${usd(c.w.bad.cost * f.mw)} that month` } : { v: "not held", raw: null, why: "No complete month is held to rank." }) : none(c))),
     row("off", "Hours off, and the breakeven value of a GPU-hour", "what the power not bought would have cost, per GPU-hour not run",
       (c) => {
         if (!c.r || !c.w) return none(c);

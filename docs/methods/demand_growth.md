@@ -231,7 +231,7 @@ The choices made on `/explore/demand-growth`, one line each with its session; se
 3. 2026-10-21, 404: the table is held for review in the live set, so the explorer reads the catalogue's own row of it for its age and says the table is not in the site's live set; weather is not removed, and the page says so.
 4. 2026-10-21, 404: a growth is written with its sign outside the number; a MW figure whole.
 5. 2026-10-23, session 2201: every figure carries its source in its hover (the table, the grid's name, the variable, the year, EIA-930 and this note), read from the figure's key by `site/lib/explore/source.ts`; the three headline numbers carry the same words in the brand's tip, the table figures the title alone.
-6. 2026-10-23, 2201: the brand's bar chart (`site/components/tool/GroupedBars.tsx`, drawn on the server) is wrapped in `BarsHover.tsx`, a client component that draws the brand's hover card for the group under the pointer or the keyboard's arrows; the SVG, its `<title>` a group and every figure are as before, and the card's words are written on the server. The seller page and the datacenter grids view, which draw the same chart, gain the card the same way.
+6. 2026-10-23, 2201: the brand's bar chart (`site/components/tool/GroupedBars.tsx`, drawn on the server) is wrapped in `BarsHover.tsx`, a client component that draws the brand's hover card for the group under the pointer or the keyboard's arrows; the SVG, its `<title>` a group and every figure are as before, and the card's words are written on the server. The datacenter grids view, and a page in review, which draw the same chart, gain the card the same way.
 7. 2026-10-23, session 2204: on reading, nothing of the page's type, color, tables or charts stood outside `docs/brand.md` (`site/app/tokens.css` carries the explorer's frame to the brand); no change.
 
 ## The replication (session 7014, chain 301)
@@ -431,7 +431,7 @@ The tab's peak of the last whole year (`grid_peak_vs_capacity`) is this table's 
 
 ### California: the batteries' charging inside EIA's demand
 
-Session 7508 found that CAISO's demand here grew 4.45 percent from 2019 to 2025 while California's retail sales fell 2.96 percent. Session 7512 (the read of `/shoulder`) found that EIA-930's demand for California counts the power the grid's batteries take to charge, and CAISO's own supply by fuel does not. This session put the two together, on the rows this machine holds (`replication/demand_growth/california_charging.py`, on `california_rows.csv` beside it):
+Session 7508 found that CAISO's demand here grew 4.45 percent from 2019 to 2025 while California's retail sales fell 2.96 percent. Session 7512 found that EIA-930's demand for California counts the power the grid's batteries take to charge, and CAISO's own supply by fuel does not. This session put the two together, on the rows this machine holds (`replication/demand_growth/california_charging.py`, on `california_rows.csv` beside it):
 
 1. A month's demand by EIA is this table's `avg_demand_mw_mMM` for `eia930:CISO`.
 2. A month's charging is, on that month's average day by CAISO's own data (`shoulder_hours_monthly`, `iso:caiso_own`, `avg_battery_mw_hHH`), the sum over the hours whose figure is below zero, sign turned, divided by 24: MW on average. It is held from June 2025 (16 months, to September 2026).

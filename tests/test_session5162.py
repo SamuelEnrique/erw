@@ -110,7 +110,9 @@ class TheNoteAndTheCodeSayTheSame(unittest.TestCase):
         self.assertIn("The server holds no secret to make the code with, or cannot tell the visitor's address", note)
         # the quiet pages the note names are the ones the code holds
         self.assertIn('export const QUIET = ["/battery/customer", "/severance", "/learn/bill"];', u)
-        for words in ("`/battery/customer`", "the severance tools", "the bill page", "the contract boxes of the cost-of-power pages"):
+        # session 12410 (window 3's hostile read, M6; Samuel's ruling of 4 December 2026): an open note names no battery
+        # page, so QUIET's first page is "a customer calculator in review" in the note
+        for words in ("a customer calculator in review", "the severance tools", "the bill page", "the contract boxes of the cost-of-power pages"):
             self.assertIn(words, note)
         self.assertIn("export const PROMISE = /sent or stored|never sent|nothing is uploaded/i;", u)
 

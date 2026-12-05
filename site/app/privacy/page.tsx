@@ -3,7 +3,17 @@ import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { Section } from "@/components/Section";
 
+import { EXPIRES, LABELS, REVIEWER_COOKIE } from "@/lib/reviewer";
+
 export const metadata: Metadata = { title: "Privacy" };
+
+// Chain 800, hostile read P1 and P2, Samuel's word of 4 December 2026: the page said two cookies exist and that nobody
+// can be followed from day to day, while a reviewer link (/r/<token>, site/proxy.ts) sets a third cookie, erw_reviewer,
+// and each visit made with it is counted under the link's label (site/app/api/usage/route.ts); the daily totals are kept
+// 730 days (erw_private.usage_rollover, migration 028). The cookie's name, its last day and the labels are read from
+// site/lib/reviewer.ts, never typed; tests/test_session12210_words.py holds the two years to the migration.
+const REVIEWER_END = new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const FIRST_LABEL = LABELS[0], LAST_LABEL = LABELS[LABELS.length - 1];
 
 // Session 177: what the site records about a visit and what it does not. Every sentence here is checked against the
 // code by tests/test_session177.py (the cookie names, the storage keys, the four events); the derivation of the daily
@@ -15,7 +25,7 @@ export default function Privacy() {
       <h1 className="mb-2 text-3xl">Privacy</h1>
       <p className="mb-6 text-sm">
         This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. It counts how its
-        tools are used, in a way that cannot follow a person. This page says exactly what is recorded.
+        tools are used, in a way that cannot follow a person; the one exception is a visit made with a reviewer link, below. This page says exactly what is recorded.
       </p>
 
       <Section title="Usage counts" id="usage">
@@ -32,12 +42,18 @@ export default function Privacy() {
           it alone holds, and again by the database under a random value drawn new each day. Neither the address nor the user agent is
           stored or logged by the site. When the day is over the site keeps only the day&apos;s totals (how many events, from how many browsers)
           and deletes that day&apos;s codes and its random value, so the code of one day cannot be matched with the code of another, and nobody
-          can be followed from day to day. The database&apos;s provider keeps its own backups for a few days, which hold a copy of what the
+          can be followed from day to day by it. The day&apos;s totals are kept for two years (730 days). The database&apos;s provider keeps its own backups for a few days, which hold a copy of what the
           tables held when a backup ran.
+        </p>
+        <p className="mb-3 text-sm" data-privacy-reviewer="counts">
+          One exception: a visit made with a reviewer link (see Cookies) is counted under that link&apos;s label, {FIRST_LABEL} to {LAST_LABEL},
+          with the name of the tool, never under a name, an address or a device. Those totals are kept for two years like the others, so the
+          visits made with one reviewer link can be followed from day to day, and the site&apos;s owner, who gave each link to one person,
+          knows whose link each label is.
         </p>
         <p className="mb-3 text-sm">
           Never recorded: the IP address, the user agent, the page you came from, anything after a question mark in an address, what you
-          type or choose in a tool, and any identifier kept in your browser. An input counts as changed; its name and its value are not sent.
+          type or choose in a tool, and any identifier kept in your browser other than a reviewer link&apos;s label. An input counts as changed; its name and its value are not sent.
         </p>
         <p className="mb-3 text-sm">
           If your browser sends Do Not Track or Global Privacy Control, nothing is counted at all. On the pages that say nothing you type
@@ -48,9 +64,16 @@ export default function Privacy() {
 
       <Section title="Cookies and browser storage" id="cookies">
         <p className="mb-3 text-sm">
-          A visitor gets no cookie from this site. Two cookies exist, <code className="font-mono">erw_internal</code> and{" "}
-          <code className="font-mono">erw_view</code>, and they are set only in the browser of a person reviewing the site, after that person
+          A visitor gets no cookie from this site. Three cookies exist. Two, <code className="font-mono">erw_internal</code> and{" "}
+          <code className="font-mono">erw_view</code>, are set only in the browser of a person reviewing the site, after that person
           opens the internal view with a token. They last 90 days, show the pages still in review, and are not used to count or follow anyone.
+        </p>
+        <p className="mb-3 text-sm" data-privacy-reviewer="cookie">
+          The third, <code className="font-mono">{REVIEWER_COOKIE}</code>, is set only when someone opens a reviewer link (an address
+          beginning <code className="font-mono">/r/</code>) that the site&apos;s owner gave them. It holds a code that stands for the link, not
+          the link itself, cannot be read by a script in the page, and lasts until {REVIEWER_END}. It is used for three things: to open the
+          pages listed for review and nothing else, to count that reviewer&apos;s visits under the link&apos;s label (see Usage counts), and to
+          count that reviewer&apos;s questions on Ask and reports on Thesis Builder against the limits each link has. No name is stored with it.
         </p>
         <p className="text-sm">
           The battery game keeps two things in your browser&apos;s own storage, on your device: that you have seen the tutorial, and the battery

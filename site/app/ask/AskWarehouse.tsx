@@ -11,6 +11,7 @@ import { SeriesBlock, type Series } from "@/components/ask/AskPanel";
 import { readWords, sourceHref } from "@/components/ask/AnswerSources";
 import { Tip } from "@/components/tool/ToolPage";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
+import { publishersRead } from "@/lib/chat/publishers";
 
 type Citation = { table: string; source_report: string; data_version: string; tier?: string };
 type Read = { table: string; entity?: string; variable?: string; start?: string; end?: string; aggregation?: string; group_by?: string; tz?: string };
@@ -64,7 +65,8 @@ function Sources({ citations, reads }: { citations: Citation[]; reads: Read[] })
                   </Tip>
                 ) : null}
               </td>
-              <td className="py-1.5 pr-3">{c.source_report || "Not stated"}</td>
+              {/* session 12410, hostile read A5: the publishers of the rows read, the codes in the title */}
+              <td className="py-1.5 pr-3" title={c.source_report || undefined} data-ask-publishers="1">{publishersRead(c.source_report, what.map((r) => r.entity)).join(", ") || "Not stated"}</td>
               <td className="whitespace-nowrap py-1.5" data-ask-read-day={day ?? ""}>{day ?? "Not stated"}</td>
             </tr>
           );
@@ -80,9 +82,9 @@ function Answer({ t, n }: { t: Turn; n: number }) {
   return (
     <article className="border-t border-rule pt-4" data-ask-answer={r.status} aria-live={n === 0 ? "polite" : undefined}>
       <h2 className="font-serif text-xl leading-snug text-ink">{t.question}</h2>
-      <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-accent">
+      <p className="mt-1 text-xs font-semibold text-accent">
         {STATUS[r.status] ?? r.status}
-        <Tip label="how this answer was made" id={`how-${n}`}>{how} Every number in an answer comes from a query of a table; a number that cannot be traced to one is not shown.</Tip>
+        <Tip label="how this answer was made" id={`how-${n}`}>{how} Every number in an answer is checked against the results of the queries made for it; a number that is not found there is not shown.</Tip>
       </p>
       <p className="mt-2 max-w-[68ch] whitespace-pre-wrap leading-relaxed">{r.answer}</p>
       {(r.nearest ?? []).length ? (
@@ -139,7 +141,7 @@ export function AskWarehouse({ grid = null, initial = "", placeholder, starters 
           {turns.length && !busy ? (
             <button type="button" onClick={() => { setTurns([]); setErr(null); setQ(""); box.current?.focus(); }} className="min-h-11 border border-rule bg-white px-4 py-2 text-sm" data-new-conversation="1">New conversation</button>
           ) : null}
-          {busy ? <span className="text-sm" role="status">An answer takes several queries, up to a minute.</span> : null}
+          {busy ? <span className="text-sm" role="status">An answer takes several queries, up to two minutes.</span> : null}
         </div>
       </form>
 

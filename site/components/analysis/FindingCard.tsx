@@ -55,6 +55,7 @@ function Statistics({ st }: { st: NonNullable<Card["statistics"]> }) {
   const q = rd?.q_bh;
   const qs = q === null || q === undefined ? [] : typeof q === "number" ? [["this claim", q] as [string, number]] : Object.entries(q);
   const label = (k: string) => nw.find((r) => `${r.numbers_key}_p` === k)?.label ?? k.replace(/_p$/, "").replace(/_/g, " ");
+  const tested = nw.length > 0 || qs.length > 0;
   return (
     <div className="mt-3 max-w-3xl text-xs" data-card-statistics={st.session ?? 1}>
       {sh && sh.step_better ? <p className="mb-2 font-semibold" data-step-flag={String(sh.break_year)}>A step, not a trend: {sh.words.replace(/^a step, not a trend: /, "")}.</p> : null}
@@ -76,7 +77,8 @@ function Statistics({ st }: { st: NonNullable<Card["statistics"]> }) {
           {st.newey_west?.words ? <p className="mt-1 text-muted">{st.newey_west.words} Lags: {st.newey_west.rule}.</p> : null}
         </div>
       ) : null}
-      {rd?.not_held ? (
+      {/* session 12410 (hostile read L11): the round's line only on a card that ran a test of its own */}
+      {!tested ? null : rd?.not_held ? (
         <p className="mt-2 text-muted" data-multiple-comparisons="not held">How many claims {rd.name ?? "this round"} tested is not held: {rd.not_held}.</p>
       ) : rd ? (
         <p className="mt-2 text-muted" data-multiple-comparisons={rd.claims_tested}>

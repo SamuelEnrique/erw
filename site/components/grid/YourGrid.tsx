@@ -12,9 +12,12 @@ import type { SeriesRow, StorageUnit } from "@/lib/data";
 import { count, shown } from "@/lib/format";
 import { FUELS, fuelName, fuelOf, type GridData } from "@/lib/grid";
 import { gridHref, zoneWords } from "@/lib/gridtool";
+import { holidayOf } from "@/lib/holidays";   // chain 800, hostile read G9
+import { CAISO_JOIN } from "@/lib/caisoJoin";   // chain 800, hostile read G6
 import { DOCS, render, type GridConfig } from "@/lib/markdown";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { Reliability } from "./Reliability";
+import { InternalOnly } from "./InternalOnly";   // chain 800, hostile read G1; session 12213: a server wrapper
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { carbonLeftOut, carbonLeftOutMonths, monthRuns } from "@/lib/carbonLeftOut";  // session 118
@@ -83,7 +86,8 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="text-sm">
           <div className="text-xs text-muted">Demand in the latest hour the daily table holds ({local(last.ts_utc, g.tz)})</div>
           <div className="mb-2 text-3xl tabular-nums"><N t={T} r={last} /> <span className="text-sm text-muted">MW</span></div>
-          <div className="text-xs text-muted">The same hour a week earlier</div>
+          {/* chain 800, hostile read G9, Samuel's word of 4 December 2026: a holiday a week earlier is named, in the grid's own time zone */}
+          <div className="text-xs text-muted">The same hour a week earlier{sameHour && holidayOf(sameHour.ts_utc, g.tz) ? `, ${holidayOf(sameHour.ts_utc, g.tz)}` : ""}</div>
           <div className="mb-2 tabular-nums">{sameHour ? <><N t={T} r={sameHour} /> MW</> : <span className="text-muted">not held</span>}</div>
           <div className="text-xs text-muted">Highest hour so far on {today} ({g.tz_label})</div>
           <div className="tabular-nums">
@@ -150,14 +154,15 @@ function Power({ g, d }: { g: GridConfig; d: GridData }) {
               <tr key={s.v} className="border-b border-rule">
                 <td className="py-0.5 pr-2">{fuelName(s.v)}</td>
                 <td className="pr-2 text-right"><Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{shown(s.mwh)}</Num></td>
-                <td className="pr-2 text-right text-muted">{count(s.n)}</td>
+                <td className="pr-2 text-right">{count(s.n)}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       <p className="mt-1 text-xs text-muted">
-        Net generation: what the plants produce minus what they use themselves. Storage can be negative: batteries take power in when they charge.
+        {/* chain 800, hostile read G1 (the sweep), Samuel's word of 4 December 2026: the sentence names no battery */}
+        Net generation: what the plants produce minus what they use themselves. Storage can be negative: it takes power in when it charges.
         A fuel with fewer hours than the others is one EIA did not report for every hour.
       </p>
       <Cite tables={[T]} note="EIA-930 hourly net generation by fuel, MW; a day's hourly MW add up to its MWh" />
@@ -241,7 +246,12 @@ function Clean({ g, d }: { g: GridConfig; d: GridData }) {
             unit="kg CO2/MWh" height={180} ariaLabel={`${g.iso} carbon intensity, the last 24 hours`} />
         </div>
       </div>
-      <Cite tables={[T]} note="EIA's hourly CO2 estimates over EIA's net generation and demand, the latest 24 hours" />
+      {/* chain 800, hostile read G6, Samuel's word of 4 December 2026: from the join (site/lib/caisoJoin.ts) California's
+          intensity of generation is EIA's CO2 over CAISO's own supply, imports excluded (warehouse/derived/caiso_join.py,
+          docs/methods/eia930_caiso_break.md), so its cite names that denominator when the newest hour lies after it */}
+      <Cite tables={[T]} note={g.entity === "eia930:CISO" && Date.parse(last.ts_utc) - 24 * H >= Date.parse(CAISO_JOIN)
+        ? "EIA's hourly CO2 estimates over CAISO's own supply (every source but imports, batteries net) for the power made here, and over EIA's demand for the power used here, the latest 24 hours"
+        : "EIA's hourly CO2 estimates over EIA's net generation and demand, the latest 24 hours"} />
       {m.length ? (
         <div className="mt-3">
           <div className="text-xs text-muted">
@@ -349,7 +359,8 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="text-xs text-muted">Datacenter facilities mapped to {g.iso}<Chip tier="model_extracted" /></div>
         <div className="tabular-nums">
           <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num> facilities; <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num> MW where a source states it.{" "}
-          <Link href="/datacenters" className="underline">All datacenters</Link>.
+          {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
+          <InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>
         </div>
         <p className="mt-1 text-xs text-muted">
           A facility from {g.iso}&apos;s interconnection queue, or whose utility is one of {g.iso}&apos;s, is counted here; any other is counted by its
@@ -398,7 +409,8 @@ function News({ g, d }: { g: GridConfig; d: GridData }) {
           ))}
         </ul>
       ) : (
-        <p className="text-sm text-muted">No story in the last 14 days matched. <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</p>
+        // chain 800, hostile read G13, Samuel's word of 4 December 2026: /digest is closed to a reviewer, so its pointer is not drawn for one
+        <p className="text-sm text-muted">No story in the last 14 days matched.<InternalOnly> <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</InternalOnly></p>
       )}
       <p className="mt-1 text-xs text-muted">Headlines and scores are written by a model reading each story; the link goes to the outlet.</p>
       <Cite tables={["news_index"]} />
@@ -431,7 +443,9 @@ export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
       <Section title="Who runs this grid" aside={<Chip tier="written" />}>
         <Written md={first.replace(/^## [^\n]*\n/, "")} slug={g.slug} />
       </Section>
-      <Section title="Batteries" aside={<><Chip tier="derived" /></>}><Batteries g={g} d={d} /></Section>
+      {/* chain 800, hostile read G1, Samuel's word of 4 December 2026: batteries are out of the review, so a reviewer's
+          browser is not drawn this section; session 12213: nor is it in the page's payload (components/grid/InternalOnly.tsx) */}
+      <InternalOnly><Section title="Batteries" aside={<><Chip tier="derived" /></>}><Batteries g={g} d={d} /></Section></InternalOnly>
       <Section title="What it costs" aside={<Chip tier="derived" />}>
         <Cost g={g} d={d} />
         {/* session 37: the cost-of-power model (PJM's prices are internal, so it has no PJM row) */}

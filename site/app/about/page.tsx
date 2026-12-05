@@ -23,7 +23,7 @@ export const metadata: Metadata = { title: "About" };
 // battery tool is named. The page as it stood until here is kept, unrouted, in app/_retired/about-original.
 
 const STEPS = [
-  { n: 1, title: "Read", line: "A connector reads the publisher's own file and keeps it exactly as received." },
+  { n: 1, title: "Read", line: "A connector reads the publisher's own file and keeps a copy exactly as received." },
   { n: 2, title: "Reshape", line: "Its rows become one of three shapes, in UTC and standard units." },
   { n: 3, title: "Check", line: "A validator checks every table. A table that fails is not published." },
   { n: 4, title: "Record", line: "Each table names its source report, the time it was read and its license." },
@@ -49,20 +49,20 @@ export default async function About() {
         <section className="mt-8" aria-labelledby="architecture">
           <h2 id="architecture" className="font-serif text-2xl">The data architecture</h2>
           <p className="mt-2 max-w-[68ch] leading-relaxed">
-            Two things. Every source is standardized and consolidated into one shape. And one context layer, the same
-            tables for every tool, is what each tool draws on.
+            Two things. Every source is standardized and consolidated into one shape. And one context layer: the tools
+            below read the same tables, never a copy of their own.
           </p>
 
           {c ? (
             <dl className="mt-5 grid grid-cols-2 gap-px border border-rule bg-rule sm:grid-cols-4" data-about-counts="1">
               {[
-                { k: "Public tables", v: n(c.tables) },
+                { k: "Tables with public rows", v: n(c.tables) },
                 { k: "Rows", v: n(c.rows) },
                 { k: "Publishers", v: n(c.publishers) },
                 { k: "Source reports", v: n(c.reports) },
               ].map((x) => (
                 <div key={x.k} className="bg-white px-3 py-3">
-                  <dt className="text-xs font-semibold uppercase tracking-wide">{x.k}</dt>
+                  <dt className="text-xs font-semibold">{x.k}</dt>
                   <dd className="mt-1 font-serif text-3xl tabular-nums text-ink">{x.v}</dd>
                 </div>
               ))}
@@ -71,7 +71,7 @@ export default async function About() {
           {c ? (
             <p className="mt-2 text-xs">
               Read from the live catalogue and the source registry{c.newest ? `; the newest table was read ${new Date(c.newest).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}` : ""}.
-              <Tip label="the counts" id="about-counts">Public tables are those every source allows the ERW to republish; a table licensed for internal use is counted in the warehouse but not here. Publishers and reports are those of the data sources in the registry, news outlets left out.</Tip>
+              <Tip label="the counts" id="about-counts">A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Publishers and reports are the outside ones these tables are read from, each publisher once; the ERW's own derivations and research, the grids whose rows are held and news outlets are left out.</Tip>
             </p>
           ) : null}
 
@@ -93,13 +93,19 @@ export default async function About() {
           <ol className="mt-4 grid gap-3 sm:grid-cols-5" data-about-steps={STEPS.length}>
             {STEPS.map((s) => (
               <li key={s.n} className="border-t-2 border-accent pt-2">
-                <p className="text-xs font-semibold uppercase tracking-wide text-accent">{s.n}. {s.title}</p>
+                <p className="text-xs font-semibold text-ink">{s.n}. {s.title}</p>
                 <p className="mt-1 text-sm leading-snug">{s.line}</p>
               </li>
             ))}
           </ol>
+          {c ? (
+            <p className="mt-4 max-w-[68ch] text-sm leading-relaxed" data-about-kinds="1">
+              Of the {n(c.tables)} tables, {n(c.derived)} are computed by the ERW from other tables and {n(c.modelRead)} hold
+              fields a model read from filings or news. Each table says which, and the validator checks every one.
+            </p>
+          ) : null}
           <p className="mt-4 max-w-[68ch] text-sm leading-relaxed">
-            A table is public only when every one of its sources allows republication.
+            A row is shown only when its publisher allows republication.
             <Tip label="licenses" id="about-license">A table computed from other tables takes the most restrictive license among them. The license of every table and every source is listed on the data page and in the terms.</Tip>
             {" "}<Link href="/data">Every table and source</Link>.
           </p>

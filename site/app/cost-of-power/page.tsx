@@ -28,6 +28,8 @@ import { largeLoadStatements } from "@/lib/largeloadpublic";
 import { GRID_STATE, listsOf, statedOf, type Stated, type Statement } from "@/lib/datacenter/statements";
 import { RULES_ANCHOR, lines } from "@/lib/largeloadrules";
 import { LARGE_LOAD } from "@/lib/sitingdata";
+import { crossChecks, crossWords } from "@/lib/datacenter/crosschecks";
+import { DOCS } from "@/lib/markdown";
 
 // Session 138: "What a datacenter pays", the mirror of /cost-of-power/battery for a buyer. A load the reader describes
 // (grid, region, size, how it runs, how it buys) and four questions: what it will cost, whether the power is there, how
@@ -77,6 +79,14 @@ const ALGORITHM = "/data/methods/datacenter_pays_algorithm";
 // (the load run flat, and run flexible, over the same last twelve months). No number above it changed.
 const HOURLY_CSV = "/datacenter/erw_2026_datacenter_hourly.csv", DO_FILE = "/datacenter/erw_2026_datacenter_replication.do", MIRROR = "/datacenter/erw_2026_datacenter_replication.py";
 const MONTHS_CSV = "/cost-of-power/months.csv", TABLES_CSV = "/cost-of-power/tables.csv";
+// Chain 800, hostile read D1, Samuel's word of 4 December 2026: the summary sentence ("paid USD 34.07 per MWh over the
+// last twelve months, USD 29.85 million in all") never said it is the market's energy alone, while the page's own
+// delivery table adds more on top. The sentence says so for every grid it is drawn for; the first headline card's label
+// says the same (LoadHeadline.tsx).
+const ENERGY_ONLY = "wholesale energy only, before delivery and fees";
+// Chain 800, hostile read D2, Samuel's word of 4 December 2026: the foot counts what the comparison with published
+// figures shows, from the note's own table (lib/datacenter/crosschecks.ts), never a typed count.
+const CROSS = crossChecks(DOCS.methods["datacenter_pays_algorithm"]);
 
 /** A short placeholder with its reason on hover. */
 function Missing({ why, words = "not held yet" }: { why: string; words?: string }) {
@@ -251,16 +261,18 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
               <div data-question="1">
               <ToolSection title="What will it pay?" id="pays">
                 {/* chain 820 (look parts): one figure very large, two beside it, one sentence; the three boxed figures and the
-                    paragraphs under them are gone (LoadHeadline.tsx stays on disk, undrawn) */}
+                    paragraphs under them are gone (LoadHeadline.tsx stays on disk, undrawn). Chain 800 (session 13000), look B
+                    merged with main: what the cards said is kept here: the summary's wholesale-only words (D1), the foreseen
+                    figures (session 140), and the bad month's count (D15) on the figure's hover */}
                 {s12 && s12.per !== null ? (
                   <div className="mb-8">
                     <HeadlineFigure value={two(s12.per)} stat="l12_per" unit="USD/MWh" label={`Wholesale energy only, last twelve months, ${place}`}
                       secondary={[
-                        { value: badPer !== null ? two(badPer) : <Missing why={noYear} />, unit: "USD/MWh", label: bad ? `A bad month, ${monthName(bad.m)}` : "A bad month" },
+                        { value: badPer !== null ? (M.badNote ? <Hover why={`${monthName(M.badNote.m)}. ${M.badNote.n} of the ${M.badNote.of} months held from ${monthName(M.badNote.first)} to ${monthName(M.badNote.to)} cost this or more.`}><span data-bad-count={M.badNote.n}>{two(badPer)}</span></Hover> : two(badPer)) : <Missing why={noYear} />, unit: "USD/MWh", label: bad ? `A bad month, ${monthName(bad.m)}` : "A bad month" },
                         { value: <>USD <span data-stat="gpu_hour"><GpuHourOfA per={s12.per} /></span></>, label: "Power per GPU-hour" },
                       ]}
                       source={<>Hourly {market} prices at {place} ({(side?.tables ?? INDEX.tables).join(", ")}). <Link href={METHOD}>Method note</Link>.</>}
-                      sentence={<span data-summary="1">{loadWords(x)} at {place}, buying {market}: USD <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span> over the last twelve months, wholesale energy only, before delivery and fees{flex && saved !== null ? <>, USD <span data-stat="l12_saved">{two(saved)}</span> per MWh less than a flat load</> : null}.</span>} />
+                      sentence={<span data-summary="1">{loadWords(x)} at {place}, buying {market}: USD <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span> over the last twelve months, <span data-energy-only="1">{ENERGY_ONLY}</span>{flex && saved !== null ? <>, USD <span data-stat="l12_saved">{two(saved)}</span> per MWh less than a flat load{savedH !== null ? <> (<Hover why={FORESEEN_WHY}>USD <span data-stat="l12_saved_foreseen">{two(savedH)}</span> {FORESEEN}</Hover>)</> : null}</> : null}{flex && sh12?.per != null ? <>; <Hover why={FORESEEN_WHY}><span data-stat="l12_per_foreseen">USD {two(sh12.per)}</span> per MWh {FORESEEN}</Hover></> : null}.</span>} />
                   </div>
                 ) : (
                   <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug" data-summary="1">{loadWords(x)} at {place}, buying {market}: last twelve months <Missing why={noYear} />.</p>
@@ -273,12 +285,27 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 ) : null}
 
                 {/* chain 820 (look parts): the year chart, every bar ink, the last full year cardinal, the year to date hatched and
-                    named on its bar, no key; a flexible load's bars are the load's own (the flat load's figures are in the table) */}
+                    named on its bar, no key; a flexible load's bars are the load's own. Chain 800 (session 13000), look B merged
+                    with main: the chart's source line is hostile read D8's (Samuel's word of 4 December 2026), and a flexible
+                    load's flat, foreseen and saved figures by year, which the old chart's key and notes drew, are in the Fold under it */}
                 <YearBars id="year-cost" unit="USD/MWh"
                   bars={ys.map((r) => ({ year: r.y, value: flex ? r.per : r.flat, months: r.months, partial: !r.complete }))}
                   title={`Cost by year, USD per MWh, ${x.region}, ${market}${flex ? ", this load" : ""}`}
                   label={`Cost of power by year at ${place}, ${market}, USD per MWh${flex ? ", this load" : ""}`}
-                  source={<>Hourly {market} prices at {place} ({(side?.tables ?? INDEX.tables).join(", ")}). <Link href={METHOD}>Method note</Link>.</>} />
+                  source={side ? <span data-cards-source="1">Source of the figures above and of this chart: {g?.name ?? x.grid}&apos;s own {market} prices at {x.region}, {side.tables.join(" and ")}, held from {day(side.first)} to {day(side.last)}; computed by the ERW, the price files built {day(INDEX.built)}. <Link href={METHOD}>Method note</Link>.</span> : <>Hourly {market} prices at {place} ({INDEX.tables.join(", ")}). <Link href={METHOD}>Method note</Link>.</>} />
+                {flex ? (
+                  <div className="mt-4" data-year-ways="1">
+                    <Fold label="Each year, three ways" value={`${ys.length} years`}>
+                      <ToolTable caption={`Cost by year, USD per MWh, ${x.region}, ${market}: a flat load, this load and this load ${FORESEEN}`} minWidth={560}
+                        head={["Year", "Flat load", "This load", "Saved", <Hover key="f" why={FORESEEN_WHY}>{FORESEEN}</Hover>, ...(M.off ? ["Hours off"] : [])]}
+                        rows={ys.map((r) => {
+                          const f = M.ysH.find((h) => h.y === r.y)?.per ?? null;
+                          const v = (n: number | null | undefined) => (n == null ? "not held" : two(n));
+                          return { key: r.y, cells: [r.complete ? r.y : `${r.y}, ${r.months} of 12 months`, v(r.flat), v(r.per), r.flat != null && r.per != null ? two(r.flat - r.per) : "not held", v(f), ...(M.off ? [r.down ? r.down.toLocaleString("en-US") : ""] : [])] };
+                        })} />
+                    </Fold>
+                  </div>
+                ) : null}
 
                 <Sub>What will it cost</Sub>
                 <CostTable caption="What will it cost" columns={costColumns(size)}
@@ -359,7 +386,9 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
               {/* session 228: the three answers beside "What will it pay?", computed for this load from the live set and the
                   page's own files (lib/datacenter/answers.ts); each number carries its check key */}
               <div data-question="power">
-              <ToolSection title="Will the power be there?" id="there">
+              {/* chain 800, hostile read D12, Samuel's word of 4 December 2026: the section counts the hours the price
+                  reached the scarcity level, not whether a load can connect or be served, so its title asks that */}
+              <ToolSection title="How often was power scarce?" id="there">
                 {M.answers?.ok ? <PowerThere a={M.answers.data} f={M.answerFacts} b={siteB} /> : <p className="max-w-3xl text-sm" role="status" data-answer="power" data-answer-none="1">{M.answers ? `The live set could not be read, so no figure is shown: ${M.answers.reason}` : `Twelve complete months are not held for ${x.region}, so the hours short in them cannot be counted.`}</p>}
               </ToolSection>
               </div>
@@ -430,7 +459,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
           ruling where one exists (lib/decisions.ts; docs/methods/datacenter_pays_algorithm.md, section 12). Words only */}
       <DecisionsBlock id="462" title="Decisions on this page (each with the session that made it, and the ruling where one exists)" items={DATACENTER_DECISIONS} />
       <SourceLine tables={[...INDEX.tables, "carbon_intensity_monthly", "carbon_intensity_hourly", ...(x.grid === "caiso" || M.bSite?.grid === "caiso" ? ["caiso_grid_emergencies"] : []), ...(x.grid === "ercot" ? ["ercot_large_load_status", "ercot_rtm_price_adders"] : []), ...(x.grid === "ercot" || x.grid === "caiso" ? ["scarcity_hours_by_grid"] : []), "large_load_public", "large_load_rules", "clean_energy_summary", "grid_stress_yearly", "eia930_demand_growth", "interconnection_queue_summary",...(g?.demand_source && !M.withheld ? [g.demand_source.split(" ")[0]] : []), ...(DELIVERY.table && x.grid === "ercot" ? [DELIVERY.table, ...(DELIVERY.matrix_table ? [DELIVERY.matrix_table] : [])] : []), ...(x.grid === "nyiso" ? ["nyiso_load_queue"] : []), ...(M.cFile?.clean ? ["clean_energy_hourly"] : [])]}
-        note={<>The price files were built {day(INDEX.built)}. Defaults: <span className="cursor-help border-b border-dotted border-muted" title={ASSUMED.gpu.source}>power per GPU</span>, <span className="cursor-help border-b border-dotted border-muted" title={ASSUMED.pue.source}>overhead ratio</span>. The default case hour by hour: <a href={HOURLY_CSV} download data-download="csv">CSV</a>, <a href={DO_FILE} download data-download="do">Stata do-file</a>, <a href={MIRROR} download data-download="py">Python mirror</a>. <Link href={METHOD}>Method note</Link>. <span data-checked-against="8">Checked against: 8 published figures (EIA, Lazard, the Annual Technology Baseline). <Link href="/data/methods/datacenter_pays_algorithm#cross-checks">Each comparison, with its gap and the reason</Link>.</span></>} />
+        note={<>The price files were built {day(INDEX.built)}. Defaults: <span className="cursor-help border-b border-dotted border-muted" title={ASSUMED.gpu.source}>power per GPU</span>, <span className="cursor-help border-b border-dotted border-muted" title={ASSUMED.pue.source}>overhead ratio</span>. The default case hour by hour: <a href={HOURLY_CSV} download data-download="csv">CSV</a>, <a href={DO_FILE} download data-download="do">Stata do-file</a>, <a href={MIRROR} download data-download="py">Python mirror</a>. <Link href={METHOD}>Method note</Link>. <span data-checked-against={CROSS.length}>{CROSS.length ? <>Compared with {CROSS.length} published figures (EIA, Lazard, the Annual Technology Baseline): {crossWords(CROSS)}.</> : <>Compared with published figures: the list of comparisons could not be read.</>} <Link href="/data/methods/datacenter_pays_algorithm#cross-checks">Each comparison, with its gap and the reason</Link>.</span></>} />
      </LoadDecisions>
   );
 }

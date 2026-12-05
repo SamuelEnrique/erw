@@ -49,8 +49,13 @@ class ResearchNoteReplication(unittest.TestCase):
         cards = mirror_cards()
         self.assertEqual(len(cards), 10)
         self.assertIn("ten current cards", s)
+        # session 12213 (chain 800, the owner's ruling of 4 December 2026): the battery cards are named in the note kept
+        # with them (its lines moved from "Replication"), and here as cards in review
+        with open(os.path.join(ROOT, "docs", "methods", "automated_analysis_findings_batteries.md"), encoding="utf-8") as f:
+            held = section(f.read(), "Other lines moved from `docs/methods/automated_analysis_findings.md`")
+        self.assertIn("three cards in review", s)
         for c in cards:
-            self.assertIn("`%s`" % c, s)
+            self.assertIn("`%s`" % c, held if re.search(r"batter", c) else s)
             self.assertTrue(os.path.exists(os.path.join(FINDINGS, c + ".do")), c)
         self.assertNotIn("batteries_lunch", cards)
         self.assertTrue(os.path.exists(os.path.join(FINDINGS, "batteries_lunch.do")))

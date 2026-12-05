@@ -639,18 +639,18 @@
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-28",
-   "claims_tested": 26,
-   "claims_passing": 14,
+   "name": "the findings library's cards as computed by 2026-12-04",
+   "claims_tested": 20,
+   "claims_passing": 12,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
    "claims_of_this_card": 4,
    "q_bh": {
-    "charging_p": 2.4161656948516394e-73,
-    "charging_netload_p": 1.7386142854730267e-41,
-    "charging_netload_fe_p": 5.687081441689607e-20,
-    "before_curtailment_p": 5.3940717215472205e-112
+    "charging_p": 1.8585889960397225e-73,
+    "charging_netload_p": 1.3373956042100203e-41,
+    "charging_netload_fe_p": 4.374678032068928e-20,
+    "before_curtailment_p": 4.149285939651708e-112
    }
   }
  }

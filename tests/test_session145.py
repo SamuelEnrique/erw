@@ -302,7 +302,8 @@ class OnePage(unittest.TestCase):
             body = re.sub(r'<p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">.*?</p>', "", body, flags=re.S)
             body = re.sub(r"\{/\*.*?\*/\}", "", body, flags=re.S)                 # a JSX comment is not the face
             self.assertNotRegex(body, r"(?i)upper bound|merchant only|does not tell|how it is measured|how a lender should read|not a site|limitation|cannot see")
-        note = src("docs", "methods", "cost_of_power.md")
+        # session 12410 (hostile read, window 1's ruling 3): the seller's method moved to cost_of_power_seller.md
+        note = src("docs", "methods", "cost_of_power_seller.md")
         for words in ("Merchant only.", "How a lender should read the page", "The battery is an upper bound", "The hub, not your node", "Gas is Henry Hub", "It is the fleet's shape, not a site's",
                       "Why this figure and the model's capture price differ", "Combined** is the two revenues added, and nothing else", "no shared interconnection limit", "does not charge from the plant's own output",
                       "paused while terms are reviewed", "licensed source needed", "at least 95 percent of the month's hours", "#free-energy"):

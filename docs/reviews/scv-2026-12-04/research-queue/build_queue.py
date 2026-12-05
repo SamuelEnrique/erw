@@ -150,7 +150,8 @@ def f_datacenter_construction():
         "title": f"U.S. private datacenter construction, USD billion, {first['label']}-{last['label']}",
         "chart": {"type": "columns", "fmt": {"decimals": 1}, "points": pts},
         "source": f"Source: U.S. Census Bureau, Value of Construction Put in Place (C30), private construction, data center. ERW table {table}. Yearly sums of the monthly values, in nominal dollars, not seasonally adjusted; the latest months are preliminary.",
-        "sentence": f"Private datacenter construction put in place in the United States was USD {last['value']:.1f} billion in {last['label']}, against USD {first['value']:.1f} billion in {first['label']}.",
+        # session 12603 (window 3's hostile read, R5): the dollars are nominal, said in the sentence, not only in the source line
+        "sentence": f"Private datacenter construction put in place in the United States was USD {last['value']:.1f} billion in {last['label']}, against USD {first['value']:.1f} billion in {first['label']}, in nominal dollars.",
         "table": [table], "publisher": "U.S. Census Bureau", **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "value_put_in_place_usd_billion"], [[p["label"], p["value"]] for p in pts]),
     }
@@ -241,7 +242,8 @@ def f_ercot_midday():
     w0, w1 = panels[0]["values"][0], panels[0]["values"][-1]
     return {
         "id": fid, "topic": "power prices", "years": len(years), "series": panels[0]["values"],
-        "title": f"Midday power price in four ERCOT load zones, {years[0]}-{years[-1]}",
+        # session 12603 (R7): the chart is a percent of the all-hours mean, not a price; the title says so (60 characters at most)
+        "title": "Midday real-time price as a percent of the all-hours mean",
         "chart": {"type": "multiples", "fmt": {"decimals": 0, "suffix": "%"}, "x": [str(y) for y in years], "panels": panels, "mark": "West"},
         "source": f"Source: ERCOT, historical real-time settlement point prices by load zone. ERW table {table}. The mean real-time price from 11:00 to 15:59 Central time as a percent of the zone's mean price over all hours of the year; 100 percent is the all-hours mean.",
         "sentence": f"The midday real-time price in ERCOT's West load zone was {w1:.0f} percent of its all-hours mean in {years[-1]}, against {w0:.0f} percent in {years[0]}.",
@@ -288,11 +290,13 @@ def f_reactor_weeks():
     f = facts(table)
     return {
         "id": fid, "topic": "nuclear", "years": None, "series": None,
-        "title": f"U.S. nuclear reactor output by week of the year, {years[0]}-{years[-1]}",
+        # session 12603 (R6): an unweighted mean over the reactors reported, a reactor at 0 counted: the average reported
+        # reactor's power level, not the fleet's output
+        "title": f"U.S. reactor power level by week of the year, {years[0]}-{years[-1]}",
         "chart": {"type": "heat", "fmt": {"decimals": 0, "suffix": "%"}, "rows": [str(y) for y in years], "cols": cols, "values": values, "ticks": ticks,
                   "low": float(np.floor(min(flat))), "high": 100.0},
-        "source": f"Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports. ERW table {table}. The mean power level of every U.S. power reactor reported that day, as a percent of full power, averaged over each week of the year; a darker cell is nearer full power.",
-        "sentence": f"Across {years[0]} to {years[-1]} the U.S. reactor fleet ran at {allw[hi_w]:.1f} percent of full power on average in its fullest week of the year (the week of {words(hi_w)}) and at {allw[lo_w]:.1f} percent in its lowest (the week of {words(lo_w)}).",
+        "source": f"Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports. ERW table {table}. The mean power level of every U.S. power reactor reported that day, as a percent of full power, averaged over each week of the year, unweighted, reactors at 0 percent included; a darker cell is nearer full power.",
+        "sentence": f"Across {years[0]} to {years[-1]} the average reported U.S. reactor ran at {allw[hi_w]:.1f} percent of full power in the fullest week of the year (the week of {words(hi_w)}) and at {allw[lo_w]:.1f} percent in the lowest (the week of {words(lo_w)}), reactors reported at 0 percent included.",
         "table": [table], "publisher": "U.S. Nuclear Regulatory Commission (NRC)", **f,
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year"] + [f"week_{wk + 1}" for wk in range(52)], [[str(y)] + values[i] for i, y in enumerate(years)]),
     }
@@ -376,10 +380,12 @@ def f_power_co2(gen):
     f1, f2 = facts(t1), facts(t2)
     return {
         "id": fid, "topic": "emissions", "years": len(years), "series": [p["value"] for p in pts],
-        "title": f"CO2 emitted per MWh of U.S. electricity, {years[0]}-{years[-1]}",
+        # session 12603 (R4): two scopes, named in the title and the sentence: the electric power sector's CO2 over every
+        # sector's net generation (the generation table holds no sector-98 series, only all sectors by fuel)
+        "title": f"Power-sector CO2 per MWh of all U.S. generation, {years[0]}-{years[-1]}",
         "chart": {"type": "line", "fmt": {"decimals": 0, "suffix": " kg"}, "points": pts, "zero": True},
-        "source": f"Source: {EIA}, state carbon dioxide emissions (electric power sector) and Electric Power Monthly (net generation). ERW tables {t1} and {t2}. Kilograms of CO2 per MWh of net generation; the emissions series ends in {years[-1]}.",
-        "sentence": f"The U.S. electric power sector emitted {pts[-1]['value']:.0f} kg of CO2 per MWh generated in {years[-1]}, against {pts[0]['value']:.0f} kg in {years[0]}.",
+        "source": f"Source: {EIA}, state carbon dioxide emissions (electric power sector) and Electric Power Monthly (net generation, all sectors). ERW tables {t1} and {t2}. Kilograms of power-sector CO2 per MWh of all sectors' generation; CO2 data end in {years[-1]}.",
+        "sentence": f"The U.S. electric power sector emitted {pts[-1]['value']:.0f} kg of CO2 per MWh of all U.S. net generation in {years[-1]}, against {pts[0]['value']:.0f} kg in {years[0]}.",
         "table": [t1, t2], "publisher": EIA, "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "power_sector_kg_co2_per_mwh"], [[p["label"], p["value"]] for p in pts]),
     }
@@ -443,12 +449,21 @@ def f_queue_wait():
         agree(fid, f"{y} requests", by.loc[y, "size"], t.loc[y, "on_requests_dated"], f"this file: the rows of {rows_table} counted", f"the table {table}")
     rows = [{"label": str(y), "value": r(t.loc[y, "on_median_years_to_operation"], 2), "note": f"{int(t.loc[y, 'on_requests_dated'])} plants"} for y in years]
     f1, f2 = facts(table), facts(rows_table)
+    # session 12603 (window 3's hostile read, R10): the first year shown can be a high one (2014: 3.9 years, and no later
+    # year as high until 2021), so the sentence says so from the table's own medians rather than leave the span to read
+    # as a steady rise; when the first year is not above the next, nothing is added
+    v = [q_["value"] for q_ in rows]
+    high = ""
+    if len(v) > 2 and v[0] > v[1]:
+        upto = next((i for i in range(1, len(v)) if v[i] >= v[0]), len(v))
+        if upto > 1:
+            high = f", a high year: the median was lower in every year from {years[1]} to {years[upto - 1]}"
     return {
         "id": fid, "topic": "interconnection queues", "years": len(years), "series": [q_["value"] for q_ in rows],
         "title": f"Grid connection wait before operation, {years[0]}-{years[-1]}",
         "chart": {"type": "dots", "fmt": {"decimals": 1, "suffix": " yr"}, "rows": rows, "mark": str(years[-1])},
         "source": f"Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition). ERW tables {table} and {rows_table}. The median time from a plant's interconnection request to its commercial operation, by the year operation began; at least 100 dated plants a year.",
-        "sentence": f"Power plants that began operating in {years[-1]} had waited a median of {rows[-1]['value']:.1f} years since their interconnection request, against {rows[0]['value']:.1f} years for those of {years[0]}.",
+        "sentence": f"Power plants that began operating in {years[-1]} had waited a median of {rows[-1]['value']:.1f} years since their interconnection request, against {rows[0]['value']:.1f} years for those of {years[0]}{high}.",
         "table": [table, rows_table], "publisher": "Lawrence Berkeley National Laboratory", "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["operation_year", "median_years_from_request", "plants_dated"], [[q_["label"], q_["value"], int(t.loc[int(q_["label"]), "on_requests_dated"])] for q_ in rows]),
     }

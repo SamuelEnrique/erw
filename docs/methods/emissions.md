@@ -64,9 +64,9 @@ These are the Grid Monitor's "download data by balancing authority" files. The a
 - **Time:** `ts_utc` is EIA's UTC time minus one hour, the hour's start, as in every EIA-930 table.
 - **Values:** EIA's floats, not rounded.
 - **Completeness:** per UTC day, the rule of EIA-930 generation (session 6 ruling a, per day since sessions 13 and 16).
-  - **The core pair** (generated, consumed): a day is written only when both have all 24 hours.
-  - **The six others:** each is written for a day only when the core pair is complete that day and the variable has all 24 hours itself. Otherwise it is left out for that day alone, as a per-fuel generation series is.
-  - Every day or variable-day left out is recorded as a gap in `warehouse/metadata/run_status.csv`. Nothing is filled.
+  - **Each variable on its own (session 12212):** each of the eight is written for a day only when it has all 24 hours itself, whatever the other seven hold that day. Otherwise it is left out for that day alone, as a per-fuel generation series is.
+  - **Until session 12212** the core pair (generated, consumed) had to have all 24 hours together for a day to be written at all, and each of the six others was written only on such days. A hostile read of 4 December 2026 (row D-A4 of `docs/state/landing_request_window1.md`) found SPP's 1 and 2 November 2026 with no hour in `carbon_intensity_hourly`: EIA's SWPP workbook (the extract of 30 November 2026) has CO2 generated, coal, natural gas, oil and other in all 48 hours, and CO2 consumed, imported and exported in only 5 and 18 of them, so the old rule left out the generated hours with the consumed. Under the new rule those days keep their generated and by-fuel rows, and with them `intensity_generation` in `carbon_intensity_hourly` and `carbon_intensity_daily`; consumed, imported and exported stay out for both days, and so does `intensity_demand`.
+  - Every variable-day left out is recorded as a gap in `warehouse/metadata/run_status.csv`, its market `<ba> <day> <variable>` (`swpp 2026-11-01 consumed`); `warehouse/metadata/build_status.py` re-checks such a row as that variable alone. Gap rows written before session 12212 for the pair name `generated+consumed` and are re-checked as the pair. Nothing is filled.
   - Session 34 chose this over requiring all six together. Together, 15% of CAISO's days and every ERCOT and MISO day would have been lost, because EIA leaves the coal or oil column blank on them.
 - **Raw and resume.**
   - Every workbook is saved under `warehouse/raw/eia930_emissions/<run_id>/` with its URL, Last-Modified and sha256.
@@ -89,7 +89,7 @@ These are the Grid Monitor's "download data by balancing authority" files. The a
 
 - **The numerators** are `eia930_all_emissions`, the warehouse table.
 - **The denominators, since session 34,** are the Demand and Net generation columns of the same EIA workbooks (sheet `Published Hourly Data`), from the emissions connector's extracts (the newest per BA). Session 32 used `eia930_all_generation` and `eia930_all_demand`, which keep about 30 days.
-- **Which hours:** an hour is written when its CO2 value and a denominator above zero are both present.
+- **Which hours:** an hour is written when its CO2 value and a denominator above zero are both present. The two intensities are judged apart, hour by hour and day by day: an hour or day of `intensity_generation` does not wait for `intensity_demand`, and since session 12212 the numerators are written the same way (each CO2 variable's day on its own, above), so a day with every generated hour and some consumed hours missing keeps its `intensity_generation`.
 - **Daily values** are energy-weighted, the day's CO2 over the day's MWh, over UTC days with all 24 hours.
 - **Monthly values** (session 34) are the same over UTC calendar months whose every day is complete. A month with a missing day is left out, so SPP, whose file often leaves one CO2 column empty, has 45 months, and US48 has 97. (Session 2312, as held on 24 October 2026: SPP 46, US48 98, of 1,275 monthly rows, to September 2026; 1,127,945 hourly and 46,980 daily rows, from 2018-07-02 to 2026-10-20.)
 - **All three tables are rewritten whole each run.** If a BA has no extract, the run fails and writes nothing.

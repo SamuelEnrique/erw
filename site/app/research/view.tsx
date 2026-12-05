@@ -3,6 +3,8 @@ import type { ChartOfWeek } from "@/lib/markdown";
 import { ordinal } from "@/lib/ordinal";
 
 // Session 23: the chart of the week, as on /research and /research/<week>
+// Chain 805 (session 12410, row L1): the note naming the model and its cost (note_by) is drawn only when the chart holds
+// one; the two pages empty it for any reader who is not the internal view (lib/researchhide.ts weekForReader).
 export function ChartOfWeekView({ c }: { c: ChartOfWeek }) {
   const base = `/analysis-files/${c.week}`;
   return (
@@ -18,12 +20,12 @@ export function ChartOfWeekView({ c }: { c: ChartOfWeek }) {
           <>
             {c.source_line} Picked by rule: {c.rule}.{c.picked_by && c.picked_by !== "the rule" ? ` This week: ${c.picked_by}.` : ""}{" "}
             {c.change && c.change.score !== null ? `Of the ${c.change.earlier_changes} earlier changes it was ranked among, ${c.change.score} percent were smaller. ` : ""}
-            Note: {c.note_by}.
+            {c.note_by ? <>Note: {c.note_by}.</> : null}
           </>
         ) : (
           <>
             {c.source_line} Headline: {c.headline.label}, {c.headline.period}: {c.headline.value.toLocaleString("en-US")} {c.headline.unit}; robust z{" "}
-            {c.notability_z} against {c.history_n} earlier values ({ordinal(c.percentile)} percentile). Picked by rule: {c.rule}. Note: {c.note_by}.
+            {c.notability_z} against {c.history_n} earlier values ({ordinal(c.percentile)} percentile). Picked by rule: {c.rule}.{c.note_by ? ` Note: ${c.note_by}.` : null}
           </>
         )}
       </figcaption>

@@ -28,6 +28,11 @@ class Figures(unittest.TestCase):
         spec = src("docs", "methods", "packages.md")
         self.assertIn("## The package reads what the pages read (session 1012)", spec)
         for f in json.loads(src("package", "tests", "page_figures.json"))["figures"]:
+            # session 12410 (window 3's hostile read, M6; Samuel's ruling of 4 December 2026): no battery page or figure is
+            # named in an open method note, so the battery page's two keys are counted in words, not listed
+            if "batter" in f["page"]:
+                self.assertNotIn(f"`{f['key']}`", spec)
+                continue
             self.assertIn(f"`{f['key']}`", spec)
 
     def test_the_remote_test_is_marked(self):

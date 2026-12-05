@@ -14,7 +14,7 @@ Sources: https://www.spp.org/about-us/ ; https://www.eia.gov/electricity/wholesa
 
 ## What makes it different
 
-Wind. The Great Plains are among the windiest places in the country, and on windy nights wind can supply a large share of SPP's power (SPP, https://www.spp.org/about-us/fast-facts/), pushing some prices to zero or below. Because the wind is strongest far from cities, getting it to customers depends on long transmission lines, and SPP curtails wind when the lines are full: the curtailment tracker on this site shows it.
+Wind. The Great Plains are among the windiest places in the country, and on windy nights wind can supply a large share of SPP's power (SPP, https://www.spp.org/about-us/fast-facts/), pushing some prices to zero or below. Because the wind is strongest far from cities, getting it to customers depends on long transmission lines, and SPP curtails wind when the lines are full.
 
 Sources: https://www.spp.org/about-us/fast-facts/ ; https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/balancing_authority/SWPP
 

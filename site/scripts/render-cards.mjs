@@ -9,7 +9,8 @@
 // bundled fonts. The renderer fails on any font fallback: before the shot it asks the page whether "Source Serif 4"
 // and "Inter" are loaded faces (document.fonts, status "loaded", from the files under public/fonts/), and whether the
 // title and the subtitle were laid out in them; a face that did not load, a missing file or a fallback is exit 1 for
-// that card and no PNG is written. scripts/test-render-fonts.mjs proves it by removing a font. The internal view is
+// that card and no PNG is written. No script tries this yet (chain 800: an earlier line named a test-render-fonts.mjs
+// that was never written); to try it by hand, move one file out of public/fonts/ and run this: every card fails. The internal view is
 // opened first (the page is in review). Exit 1 on any failure; 2 when no browser is on the machine.
 import fs from "node:fs";
 import path from "node:path";
@@ -37,7 +38,7 @@ export const FONT_CHECK = `(async () => {
   // session 11200 (done-line request 591): document.fonts.check() answered false on every card once the site's font
   // loader registered more faces under the same family names (unicode-range subsets, unloaded until a page needs them),
   // so the renderer refused every card. The element's first family must be the wanted face, and a face of that family in
-  // the element's own style must be loaded: a font file taken away still fails (scripts/test-render-fonts.mjs)
+  // the element's own style must be loaded: a font file taken away still fails (tried by hand; see the header)
   const first = (el) => fam(el).split(",")[0].trim().replace(/^"|"$/g, "");
   const ok = (el, w) => el && first(el) === w && [...document.fonts].some((f) => f.family.replace(/^"|"$/g, "") === w && f.status === "loaded" && f.style === getComputedStyle(el).fontStyle);
   const fallback = [];

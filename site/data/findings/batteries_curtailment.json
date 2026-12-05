@@ -2771,18 +2771,18 @@
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-11-28",
-   "claims_tested": 26,
-   "claims_passing": 14,
+   "name": "the findings library's cards as computed by 2026-12-04",
+   "claims_tested": 20,
+   "claims_passing": 12,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
    "claims_of_this_card": 4,
    "q_bh": {
-    "charging_p": 9.103953380419946e-19,
-    "charging_solar_p": 5.0772950372910574e-08,
-    "charging_solar_month_p": 7.210040179980499e-09,
-    "solar_p": 2.0882665421002395e-06
+    "charging_p": 7.003041061861496e-19,
+    "charging_solar_p": 3.9056115671469675e-08,
+    "charging_solar_month_p": 5.546184753831153e-09,
+    "solar_p": 1.6063588785386457e-06
    }
   },
   "newey_west": {

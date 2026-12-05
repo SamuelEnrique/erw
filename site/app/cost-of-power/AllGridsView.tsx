@@ -4,7 +4,7 @@ import { InlineSpark } from "@/components/InlineSpark";
 import { LineChart } from "@/components/LineChart";
 import { InputPanel, Tip } from "@/components/tool/ToolPage";
 import type { ReactNode } from "react";
-import { columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, screen, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
+import { columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, GRID_ORDER, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, screen, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, pricedRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
 import { CP, NODES, SITING_DC, SITING_FILES } from "@/lib/sitingdata";
 import { DELIVERY } from "@/lib/datacenterdata";
 import { deliveryStat, slugOf } from "@/lib/datacenter/delivery";
@@ -64,6 +64,13 @@ function Words({ words, why, dotted = false }: { words: string; why: string; dot
 function Fig({ check, v, tip, children, dotted = false }: { check: string; v: number; tip: string; children?: ReactNode; dotted?: boolean }) {
   return <Tp tip={tip} dotted={dotted} extra={children}><Num check={check} raw={v}>{two(v)}</Num></Tp>;
 }
+/** Chain 800, hostile read D5, Samuel's word of 4 December 2026: a median of months in the queue is drawn in whole
+ * months, as the queue file counts them; two decimals ("100.00") claimed a precision the median does not have.
+ * scripts/check-values.mjs reads allgrids|connect keys as whole numbers. */
+const months = (v: number) => Math.round(v).toLocaleString("en-US");
+function Months({ check, v, tip, dotted = false }: { check: string; v: number; tip: string; dotted?: boolean }) {
+  return <Tp tip={tip} dotted={dotted}><Num check={check} raw={v}>{months(v)}</Num></Tp>;
+}
 /** Session 701: the twelve months of a figure, drawn on hover and on focus (the shared inline chart, components/InlineSpark). */
 function Spark({ t, label }: { t: Twelve; label: string }) {
   return (
@@ -74,7 +81,7 @@ function Spark({ t, label }: { t: Twelve; label: string }) {
 }
 function twelveTip(t: Twelve, market: string): string {
   const last = t.months.at(-1)!;
-  return `${market}, a flat load, ${monthWords(t.from)} to ${monthWords(t.to)}, ${t.hours.toLocaleString("en-US")} hours held: USD ${two(t.per)} per MWh. The last whole month, ${monthWords(last.m)}: USD ${two(last.per)}.${t.year ? ` The last whole year, ${t.year.y}: USD ${two(t.year.per)}.` : ""} From the page's hourly files, as "Your load" computes it (lib/datacenter.ts).`;
+  return `${market}, a flat load, ${monthWords(t.from)} to ${monthWords(t.to)}, ${t.hours.toLocaleString("en-US")} hours held: USD ${two(t.per)} per MWh. The last whole month, ${monthWords(last.m)}: USD ${two(last.per)}.${t.year ? ` The last whole year, ${t.year.y}: USD ${two(t.year.per)}.` : ""} From the page's hourly files, as "Your load" computes it.`;
 }
 /** Session 701: the energy cell: the day-ahead figure, real time beside it where held; a node's hub plus its basis.
  * Chain 830 (window 3), Samuel's look: day-ahead and real time are two columns, each with its own head, in place of the
@@ -169,7 +176,7 @@ function TxTd({ r, x }: { r: Row; x: SitingInputs }) {
 /** Session 703: the all-in cell, drawn only where energy, transmission and capacity are each held or zero by design. */
 function AllInTd({ r, x }: { r: Row; x: SitingInputs }) {
   const a = allInCell(SITING_DC, SITING_FILES, r, x);
-  if ("missing" in a) return a.words === "license needed" ? <Held table="iso_all_capacity_prices" why={`Computed where the capacity tables are held and drawn as "license needed" (session 408's rule): ${a.missing}`} /> : <Words words="not held" why={`Not every part is held: ${a.missing}`} />;
+  if ("missing" in a) return a.words === "license needed" ? <Held table="iso_all_capacity_prices" why={`Computed where the capacity tables are held and drawn as "license needed": ${a.missing}`} /> : <Words words="not held" why={`Not every part is held: ${a.missing}`} />;
   return <Fig check={`allgrids|allin|${r.id}|${profileKey(x)}`} v={a.v} tip={`Energy USD ${two(a.parts.energy)}, transmission USD ${two(a.parts.transmission)} and capacity USD ${two(a.parts.capacity)} per MWh${r.grid === "ercot" ? " (ERCOT has no capacity market)" : ""}. No delivery, distribution, ancillary, loss or retail charge is in it. The prices are the market's as they were: what a load of ${x.mw.toLocaleString("en-US")} MW would itself do to them is not modelled.`} />;
 }
 
@@ -183,7 +190,7 @@ const periodWords = (s: string, e: string) => `${s.slice(0, 10)} to ${e.slice(0,
  * the rule of conversion on hover. */
 function CapTd({ r, x }: { r: Row; x: SitingInputs }) {
   const c = capacityCell(SITING_FILES, r, x);
-  if ("zero" in c) return <Words words="no capacity market" why={`${c.zero} Counted as zero in the all-in figure.`} />;
+  if ("zero" in c) return <Words words="no capacity market" why={`${c.zero} Counted as zero in energy, transmission and capacity added.`} />;
   if ("why" in c) return <Words words={c.words} why={c.why} />;
   const h = c.held;
   return <Held table={h.table} why={`The latest cleared capacity price for ${h.entity.split(":")[1]}${h.own ? "" : " (the system-wide price: the newest auction priced no zone of this row's own)"}: ${h.market.auction}, delivery ${periodWords(h.market.period_start, h.market.period_end)}, ${h.market.unit} (${h.table}, internal: ${h.market.license}). ${CAPACITY_RULE} Computed where the table is held; drawn as "license needed".`} />;
@@ -198,11 +205,12 @@ function ConnectTd({ r, x }: { r: Row; x: SitingInputs }) {
   return (
     <span className="inline-block text-right">
       {"median" in g && g.median !== null
-        ? <span className="whitespace-nowrap"><Fig check={`allgrids|connect|${r.id}`} v={g.median}
-            tip={`Generation in ${GRID_NAMES[r.grid]}: the median months from queue entry to commercial operation of the ${g.n} requests that came online from ${g.from} to ${g.to} (${SITING_FILES.connect?.table ?? "interconnection_durations"}, from Berkeley Lab's Queued Up, ${g.vintage}); a quarter took under ${g.p25?.toFixed(0)} months, a quarter over ${g.p75?.toFixed(0)}. A generator's wait, not a load's: loads are not in this file.`} /> mo</span>
+        ? <span className="whitespace-nowrap"><Months check={`allgrids|connect|${r.id}`} v={g.median}
+            tip={`Generation in ${GRID_NAMES[r.grid]}: the median months from queue entry to commercial operation of the ${g.n} requests that came online from ${g.from} to ${g.to} (${SITING_FILES.connect?.table ?? "interconnection_durations"}, from Berkeley Lab's Queued Up, ${g.vintage}), to the whole month; a quarter took under ${g.p25?.toFixed(0)} months, a quarter over ${g.p75?.toFixed(0)}. A generator's wait, not a load's: loads are not in this file.`} /></span>
         : <Words words="not held" why={"why" in g ? g.why : ""} />}
+      {" "}
       <span className="block text-xs" data-connect-load="1">
-        load: {c.rule ? <Tp tip={ruleTip}>rule {c.rule.date.slice(0, 7)}</Tp> : <Words words="no rule held" why={ruleTip} />}
+        large load: {c.rule ? <Tp tip={ruleTip}>rule {c.rule.date.slice(0, 7)}</Tp> : <Words words="no rule held" why={ruleTip} />}
         {c.status ? <>, <Tp dotted={false} tip={`ERCOT's large loads approved to energize, MW, its report of ${c.status.day} (${c.status.document}; ercot_large_load_status): approved to connect, not a wait.`}><Num check={`allgrids|llapproved|${r.id}`} raw={c.status.approved}>{c.status.approved.toLocaleString("en-US")}</Num> MW approved</Tp></> : null}
         {"held" in c.wait ? <>, wait <Held table="large_load_waits" why={c.wait.held} /></> : null}
         {c.filed ? <>, <Tp tip={c.filed}>filed steps</Tp></> : null}
@@ -229,13 +237,9 @@ function HeadroomTd({ r }: { r: Row }) {
         const z = zoneGrowth(h, r);
         return z ? <span className="block text-xs" data-headroom-zone="1">zone <Tp dotted={false} tip={`${z.name}: its mean hourly demand in ${z.year}, ${Math.round(z.mean_mw).toLocaleString("en-US")} MW over the ${z.hours.toLocaleString("en-US")} hours EIA-930 gives, against ${z.prior}, ${Math.round(z.prior_mean_mw).toLocaleString("en-US")} MW over ${z.prior_hours.toLocaleString("en-US")} hours (eia930_subba_demand_hourly_${z.year} and _${z.prior}, sub-region ${z.subba}). A calendar year over the one before, so not the grid's window above it: the first half of ${z.year + 1} is not held by sub-region.`}>{z.pct > 0 ? "+" : ""}<Num check={`allgrids|zonegrowth|${r.id}`} raw={z.pct}>{two(z.pct)}</Num></Tp> % in {z.year}</span> : null;
       })()}
-      <span className="block text-xs" data-headroom-planned="1">
-        {pl && h ? <Tp dotted={false} tip={`Generators under construction (EIA-860M status U, V or TS) in ${GRID_NAMES[r.grid]} due to operate from ${h.from} to ${h.to}, the twelve months after the table's vintage (${h.vintage}): ${pl.construction_n} generators. Approvals received, not under construction: ${Math.round(pl.approved_mw).toLocaleString("en-US")} MW; planned, approvals pending or not started: ${Math.round(pl.other_mw).toLocaleString("en-US")} MW. EIA-860M records no interconnection agreement; construction is the nearest it states (eia860m_planned_generators).`}><Num check={`allgrids|planned|${r.id}`} raw={pl.construction_mw}>{Math.round(pl.construction_mw).toLocaleString("en-US")}</Num> MW coming</Tp> : <Words words="no plan held" why={`No planned generator of ${GRID_NAMES[r.grid]} is in eia860m_planned_generators.`} />}
-        {"pct" in c ? <>, <Tp dotted={false} tip={c.table === "grid_peak_vs_capacity"
-          ? `${GRID_NAMES[r.grid]}'s operating generators' net summer capacity at the end of ${c.year}, ${Math.round(c.mw).toLocaleString("en-US")} MW (solar ${Math.round(c.parts?.solar ?? 0).toLocaleString("en-US")}, wind ${Math.round(c.parts?.wind ?? 0).toLocaleString("en-US")}, storage ${Math.round(c.parts?.storage ?? 0).toLocaleString("en-US")}, at their summer ratings), against its peak hour of ${c.peakYear}, ${Math.round(c.peak).toLocaleString("en-US")} MW: grid_peak_vs_capacity (the data machine's, by each generator's balancing authority, EIA-860M and EIA-930). Not a reserve margin: no imports, outages or derates, and solar and wind at their ratings.`
-          : `Installed net summer capacity of ${c.states.join(", ")} in ${c.year} (eia_state_capacity_annual), ${Math.round(c.mw).toLocaleString("en-US")} MW, over ${GRID_NAMES[r.grid]}'s peak demand of ${c.peakYear}, ${Math.round(c.peak).toLocaleString("en-US")} MW. Not a reserve margin.`}>capacity <Num check={`allgrids|capratio|${r.id}`} raw={c.pct}>{Math.round(c.pct).toLocaleString("en-US")}</Num>% above peak</Tp></> : null}
-      </span>
-      {/* session 1027: the grid's own planning reserve margin, where its report is held (ERCOT's CDR) */}
+      {/* chain 800, hostile read D11, Samuel's word of 4 December 2026: the reserve margin leads the lines under the
+          figure, and installed capacity over the peak follows it under its own name (it said "capacity 97% above peak",
+          which read as a margin) */}
       <span className="block text-xs" data-headroom-reserve="1">
         {"peak" in m
           ? <Tp dotted={false} tip={`ERCOT's planning reserve margin for ${m.peak.label.toLowerCase()} at the report's peak load hour (hour ending ${m.peak.x_hour}): total capacity, ${Math.round(m.peak.capacity_mw).toLocaleString("en-US")} MW, less firm peak load, ${Math.round(m.peak.firm_peak_mw).toLocaleString("en-US")} MW, over firm peak load. ${m.net ? `At the peak net load hour (hour ending ${m.net.x_hour}), ${m.net.pct.toFixed(1)}%. ` : ""}Wind, solar and storage at ERCOT's ELCCs, not at nameplate. ${m.first_below_zero ? `The report's first season below zero at the peak load hour: ${m.first_below_zero.label.toLowerCase()}, ${m.first_below_zero.pct.toFixed(1)}%. ` : ""}A forecast: ERCOT's Capacity, Demand and Reserves report posted ${m.vintage} (${m.table}).`}>reserve margin <Num check={`allgrids|reservemargin|${r.id}`} raw={m.peak.pct}>{two(m.peak.pct)}</Num>%, {m.peak.label.toLowerCase()}</Tp>
@@ -246,6 +250,12 @@ function HeadroomTd({ r }: { r: Row }) {
             const fg = rr.figures, pg = rr.pages;
             return <Tp dotted={false} tip={`The ${GRID_NAMES[r.grid]}'s own ${rr.period} assessment (${rr.document}): the planning reserve margin its model achieves in the tightest hour, ${fg.prm_achieved_pct.toFixed(1)}% (page ${pg.prm_achieved_pct})${fg.prm_required_pct !== undefined ? `, against the ${fg.prm_required_pct.toFixed(0)}% it finds is needed for one loss-of-load day in ten years (page ${pg.prm_required_pct})` : ""}${fg.capacity_surplus_mw !== undefined ? `; a surplus of ${Math.round(fg.capacity_surplus_mw).toLocaleString("en-US")} MW above that target (page ${pg.capacity_surplus_mw})` : ""}${fg.peak_forecast_mw !== undefined ? `, for a planned peak of ${Math.round(fg.peak_forecast_mw).toLocaleString("en-US")} MW (page ${pg.peak_forecast_mw})` : ""}. A forecast for the season by the operator's own method, not ERCOT's measure. Read through ${rr.table}.`}>reserve margin <Num check={`allgrids|reservereport|${r.id}`} raw={fg.prm_achieved_pct}>{fg.prm_achieved_pct.toFixed(1)}</Num>%, {rr.period}</Tp>;
           })()}
+      </span>
+      <span className="block text-xs" data-headroom-planned="1">
+        {pl && h ? <Tp dotted={false} tip={`Generators under construction (EIA-860M status U, V or TS) in ${GRID_NAMES[r.grid]} due to operate from ${h.from} to ${h.to}, the twelve months after the table's vintage (${h.vintage}): ${pl.construction_n} generators. Approvals received, not under construction: ${Math.round(pl.approved_mw).toLocaleString("en-US")} MW; planned, approvals pending or not started: ${Math.round(pl.other_mw).toLocaleString("en-US")} MW. EIA-860M records no interconnection agreement; construction is the nearest it states (eia860m_planned_generators).`}><Num check={`allgrids|planned|${r.id}`} raw={pl.construction_mw}>{Math.round(pl.construction_mw).toLocaleString("en-US")}</Num> MW coming</Tp> : <Words words="no plan held" why={`No planned generator of ${GRID_NAMES[r.grid]} is in eia860m_planned_generators.`} />}
+        {"pct" in c ? <>, <Tp dotted={false} tip={c.table === "grid_peak_vs_capacity"
+          ? `${GRID_NAMES[r.grid]}'s operating generators' net summer capacity at the end of ${c.year}, ${Math.round(c.mw).toLocaleString("en-US")} MW (solar ${Math.round(c.parts?.solar ?? 0).toLocaleString("en-US")}, wind ${Math.round(c.parts?.wind ?? 0).toLocaleString("en-US")}, storage ${Math.round(c.parts?.storage ?? 0).toLocaleString("en-US")}, at their summer ratings), against its peak hour of ${c.peakYear}, ${Math.round(c.peak).toLocaleString("en-US")} MW: grid_peak_vs_capacity (built by the ERW from EIA-860M and EIA-930, by each generator's balancing authority). Not a reserve margin: no imports, outages or derates, and solar and wind at their ratings.`
+          : `Installed net summer capacity of ${c.states.join(", ")} in ${c.year} (eia_state_capacity_annual), ${Math.round(c.mw).toLocaleString("en-US")} MW, over ${GRID_NAMES[r.grid]}'s peak demand of ${c.peakYear}, ${Math.round(c.peak).toLocaleString("en-US")} MW. Not a reserve margin.`}>installed capacity <Num check={`allgrids|capratio|${r.id}`} raw={c.pct}>{Math.round(c.pct).toLocaleString("en-US")}</Num>% over the {c.peakYear} peak, at rating</Tp></> : null}
       </span>
       {/* session 2923 (chain 153): generation with a signed interconnection agreement, not yet operating (Queued Up) */}
       {(() => {
@@ -310,7 +320,9 @@ function UtilityTd({ r, x }: { r: Row; x: SitingInputs }) {
   if ("why" in c) return <span className="inline-block text-right"><Words words={c.words} why={c.why} /><RuleLine r={r} x={x} cell="utility" /></span>;
   if (c.county) return <CountyUtilityTd r={r} c={c} x={x} />;
   const u = c.u!;
-  const tip = `${u.utility} (EIA utility ${u.number}), the largest of ${u.sellers} sellers to industry in ${c.state} inside ${GRID_NAMES[r.grid]} (balancing authority ${c.ba}) in ${c.year}: ${Math.round(u.sales_mwh).toLocaleString("en-US")} MWh to industry for USD ${Math.round(u.revenue_usd).toLocaleString("en-US")} (eia861_utility_sales, ${u.service === "Energy" ? "energy only: the wires utility bills delivery" : "bundled: energy and delivery"}). This row's name is not a place, so no county's service territory can be read for it: this is the state's largest seller, which the data machine found is not the county's utility in 4 of 7 hub counties (session 681).`;
+  const tip = `${u.utility} (EIA utility ${u.number}), the largest of ${u.sellers} sellers to industry in ${c.state} inside ${GRID_NAMES[r.grid]} (balancing authority ${c.ba}) in ${c.year}: ${Math.round(u.sales_mwh).toLocaleString("en-US")} MWh to industry for USD ${Math.round(u.revenue_usd).toLocaleString("en-US")} (eia861_utility_sales, ${u.service === "Energy" ? "energy only: the wires utility bills delivery" : "bundled: energy and delivery"}). This row's name is not a place, so no county's service territory can be read for it: this is the state's largest seller, which in 4 of the 7 hub counties the ERW read is not the county's utility.`;
+  // chain 800, hostile read D7, Samuel's word of 4 December 2026: the hover says what was found, not which machine or
+  // session found it (it named the machine and the session)
   return (
     <span className="inline-block text-right">
       <Tp tip={tip} className="block max-w-[11rem] text-xs" dotted={false} data={{ "util-name": "1" }}><span className="block truncate">{u.utility}</span></Tp>
@@ -329,7 +341,7 @@ function CountyUtilityTd({ r, c, x }: { r: Row; c: Extract<ReturnType<typeof uti
   const names = cu.utilities.map((x) => `${x.name}${x.ba.length ? ` (${x.ba.join(", ")})` : " (no sales row)"}`).join("; ");
   // session 7203 (the read, row 10): a grid's one row (PJM) names no place; its county is the ERW's choice for the row
   const where = r.kind === "grid"
-    ? `${GRID_NAMES[r.grid]} is one row for the whole grid, which spans more than one state, and its name is no place. ${cu.county} County, ${cu.state} is the county the ERW chose to read for it (session 681), one county of the grid: its utilities are not the grid's`
+    ? `${GRID_NAMES[r.grid]} is one row for the whole grid, which spans more than one state, and its name is no place. ${cu.county} County, ${cu.state} is the county the ERW chose to read for it, one county of the grid: its utilities are not the grid's`
     : `${cu.county} County, ${cu.state}, a county this row's name places it in`;
   const tip = u
     ? `${where}: EIA-861's service territories (utility_service_territories, ${cu.territory_year}) list ${cu.utilities.length}: ${names}. Of those that bill customers inside ${GRID_NAMES[r.grid]} (balancing authority ${cu.ba}), ${u.utility} sold most to industry in the state in ${c.year}: ${Math.round(u.sales_mwh).toLocaleString("en-US")} MWh for USD ${Math.round(u.revenue_usd).toLocaleString("en-US")} (${u.service === "Delivery" ? "delivery only: the charge for the wires, not the energy" : "bundled: energy and delivery"}; eia861_utility_sales). A utility with no sales row (a wires company that reports none) is listed and not priced.`
@@ -372,7 +384,7 @@ function SharedLine({ hub, x }: { hub: Row; x: SitingInputs }) {
       Every node below is in ERCOT, and shares these, drawn once: the four-peak charge, paid on {NODE_HUB}&apos;s hours,{" "}
       {"why" in c ? <Words dotted words={c.words} why={c.why} /> : <>USD {c.own === null ? <Words dotted words="not held" why="The price of an interval's hour is not held." /> : <Fig dotted check={`allgrids|tx|${hub.id}|${k}`} v={c.own} tip={`This load's charge: it ran in ${Math.round((c.share ?? 0) * 4)} of the four intervals of ${c.year}, at the Commission's ${c.rate.year} rate.`} />} per MWh for this load (firm <Fig dotted check={`allgrids|tx|${hub.id}|firm|${k}`} v={c.firm} tip="On in all four intervals." />{c.curtailing !== null ? <>, off at the peaks <Fig dotted check={`allgrids|tx|${hub.id}|curtailing|${k}`} v={c.curtailing} tip="Off in the four intervals' hours, computed from its weights." /></> : null})</>};
       {" "}no capacity market (<Words dotted words="why" why="ERCOT is an energy-only market: it has no capacity market and no capacity charge." />);
-      {" "}generators took a median of {"median" in con.gen && con.gen.median !== null ? <Fig dotted check={`allgrids|connect|${hub.id}`} v={con.gen.median} tip={`From queue entry to operation, ${con.gen.n} requests online from ${con.gen.from} to ${con.gen.to} (lbnl_interconnection_queue).`} /> : <Words dotted words="not held" why={"why" in con.gen ? con.gen.why : ""} />} months to connect;
+      {" "}generators took a median of {"median" in con.gen && con.gen.median !== null ? <Months dotted check={`allgrids|connect|${hub.id}`} v={con.gen.median} tip={`From queue entry to operation, ${con.gen.n} requests online from ${con.gen.from} to ${con.gen.to} (lbnl_interconnection_queue).`} /> : <Words dotted words="not held" why={"why" in con.gen ? con.gen.why : ""} />} months to connect;
       {" "}demand grew {"pct" in g ? <>{g.pct > 0 ? "+" : ""}<Fig dotted check={`allgrids|demand|${hub.id}`} v={g.pct} tip={`ERCOT's mean demand (EIA-930, ERCO), ${monthWords(g.from)} to ${monthWords(g.to)}, over the twelve months before.`} /> percent</> : <Words dotted words="not held" why={g.why} />} on the year;
       {" "}carbon {"kg" in cb ? <><Fig dotted check={`allgrids|carbon|${hub.id}`} v={cb.kg} tip={`eGRID subregion ERCT, ${cb.year}: the plants' CO2 over their net generation.`} /> kg CO2 per MWh</> : <Words dotted words={cb.words} why={cb.why} />}.
     </p>
@@ -403,7 +415,7 @@ function AbPanel({ x }: { x: SitingInputs }) {
     const v = columnValue(SITING_DC, SITING_FILES, r, x, c.id);
     if (v === null) return <Words dotted words="not held" why="Not held for this row, or held under a license and drawn in its column as such: see the row in the table." />;
     const kind = c.id === "utility" ? SERVICE_WORDS[utilityKind(SITING_FILES, r) ?? ""] : "";
-    return <><Num check={`allgrids|col|${c.id}|${r.id}|${k}`} raw={v}>{two(v)}</Num>{kind ? <span className="ml-1 text-xs" data-util-kind="1">{kind}</span> : null}</>;
+    return <><Num check={`allgrids|col|${c.id}|${r.id}|${k}`} raw={v}>{c.id === "connect" ? months(v) : two(v)}</Num>{kind ? <span className="ml-1 text-xs" data-util-kind="1">{kind}</span> : null}</>;
   };
   const diff = (c: (typeof COLUMNS)[number]) => {
     if (!ra || !rb) return "";
@@ -411,11 +423,11 @@ function AbPanel({ x }: { x: SitingInputs }) {
     // session 726: the utility line subtracts only like from like (bundled, delivery only, energy only)
     if (c.id === "utility" && va !== null && vb !== null && utilityKind(SITING_FILES, ra) !== utilityKind(SITING_FILES, rb))
       return <Words dotted words="not alike" why={`A's figure is ${SERVICE_WORDS[utilityKind(SITING_FILES, ra) ?? ""] || "bundled"} and B's ${SERVICE_WORDS[utilityKind(SITING_FILES, rb) ?? ""] || "bundled"}: ${UTILITY_KINDS_LINE}`} />;
-    return va === null || vb === null ? "" : <>{vb - va > 0 ? "+" : ""}<Num check={`allgrids|diff|${c.id}|${ra.id}|${rb.id}|${k}`} raw={vb - va}>{two(vb - va)}</Num></>;
+    return va === null || vb === null ? "" : <>{vb - va > 0 ? "+" : ""}<Num check={`allgrids|diff|${c.id}|${ra.id}|${rb.id}|${k}`} raw={vb - va}>{c.id === "connect" ? months(vb - va) : two(vb - va)}</Num></>;
   };
   const year = (r: Row | undefined) => (r ? yearOf(SITING_DC, SITING_FILES, r, x) : null);
   const ya = year(ra), yb = year(rb);
-  const yr = (r: Row | undefined, y: ReturnType<typeof year>) => (!r ? "" : y ? <Num check={`allgrids|year|${r.id}|${yk}`} raw={y.usd}>{usdWhole(y.usd)}</Num> : <Words dotted words="not held" why="The all-in figure is not drawn for this row: not every cost part is held." />);
+  const yr = (r: Row | undefined, y: ReturnType<typeof year>) => (!r ? "" : y ? <Num check={`allgrids|year|${r.id}|${yk}`} raw={y.usd}>{usdWhole(y.usd)}</Num> : <Words dotted words="not held" why="Energy, transmission and capacity added is not drawn for this row: not every one of the three is held." />);
   const mwh = (r: Row | undefined, y: ReturnType<typeof year>) => (!r || !y ? "" : <Num check={`allgrids|mwh|${r.id}|${yk}`} raw={y.mwh}>{usdWhole(y.mwh)}</Num>);
   const name = (r: Row | undefined) => (r ? `${GRID_NAMES[r.grid]} ${r.region}` : "none chosen");
   const th = "px-3 py-1.5 text-right font-normal";
@@ -427,15 +439,15 @@ function AbPanel({ x }: { x: SitingInputs }) {
           <thead><tr className="bg-accent text-white"><th scope="col" className="px-3 py-1.5 text-left font-normal">USD per MWh unless said</th><th scope="col" className={th}>A: {name(ra)}</th><th scope="col" className={th}>B: {name(rb)}</th><th scope="col" className={th}>B less A</th></tr></thead>
           <tbody>
             {COLUMNS.map((c) => (
-              <tr key={c.id} className="border-b border-rule"><th scope="row" className="px-3 py-1.5 text-left font-normal">{c.head} <span className="text-xs text-muted">{c.unit === "USD per MWh" ? "" : c.unit}</span></th>
+              <tr key={c.id} className="border-b border-rule"><th scope="row" className="px-3 py-1.5 text-left font-normal">{c.head} <span className="text-xs text-muted">{c.unit === "USD per MWh" || c.head.endsWith(c.unit) ? "" : c.unit}</span></th>
                 <td className="px-3 py-1.5 text-right">{cell(ra, c)}</td><td className="px-3 py-1.5 text-right">{cell(rb, c)}</td><td className="px-3 py-1.5 text-right">{diff(c)}</td></tr>
             ))}
-            <tr className="border-b border-rule bg-paper"><th scope="row" className="px-3 py-1.5 text-left font-normal">A year all-in, USD, {x.mw.toLocaleString("en-US")} MW</th><td className="px-3 py-1.5 text-right">{yr(ra, ya)}</td><td className="px-3 py-1.5 text-right">{yr(rb, yb)}</td><td className="px-3 py-1.5 text-right">{ya && yb && ra && rb ? <>{yb.usd - ya.usd > 0 ? "+" : ""}<Num check={`allgrids|yeardiff|${ra.id}|${rb.id}|${yk}`} raw={yb.usd - ya.usd}>{usdWhole(yb.usd - ya.usd)}</Num></> : ""}</td></tr>
+            <tr className="border-b border-rule bg-paper"><th scope="row" className="px-3 py-1.5 text-left font-normal">A year of energy, transmission and capacity, USD, {x.mw.toLocaleString("en-US")} MW</th><td className="px-3 py-1.5 text-right">{yr(ra, ya)}</td><td className="px-3 py-1.5 text-right">{yr(rb, yb)}</td><td className="px-3 py-1.5 text-right">{ya && yb && ra && rb ? <>{yb.usd - ya.usd > 0 ? "+" : ""}<Num check={`allgrids|yeardiff|${ra.id}|${rb.id}|${yk}`} raw={yb.usd - ya.usd}>{usdWhole(yb.usd - ya.usd)}</Num></> : ""}</td></tr>
             <tr className="border-b border-rule"><th scope="row" className="px-3 py-1.5 text-left font-normal">Energy used a year, MWh</th><td className="px-3 py-1.5 text-right">{mwh(ra, ya)}</td><td className="px-3 py-1.5 text-right">{mwh(rb, yb)}</td><td /></tr>
           </tbody>
         </table>
       </div>
-      <p className="mt-1 text-xs" data-ab-note="1">Each figure is the row&apos;s own in the table below, under the same load. Each is rounded to the cent after B less A is taken, so a difference can stand a cent from the two figures drawn. Months to connect are the grid&apos;s generators&apos; (the column &quot;Time to connect&quot;). The year all-in is the all-in figure times the energy the load uses in a year: its draw while running times the hours it runs.</p>
+      <p className="mt-1 text-xs" data-ab-note="1">Each figure is the row&apos;s own in the table below, under the same load. Each is rounded to the cent after B less A is taken, so a difference can stand a cent from the two figures drawn. Months in the queue are the grid&apos;s generators&apos;, to the whole month (the column &quot;Generator queue, median months&quot;). The year&apos;s figure is energy, transmission and capacity per MWh times the energy the load uses in a year: its draw while running times the hours it runs.</p>
       {/* session 794 (chain 065): two ERCOT nodes as A and B, their monthly bases on one chart, each month keyed */}
       {ra?.kind === "node" && rb?.kind === "node" ? <NodePair a={ra} b={rb} /> : null}
     </section>
@@ -477,8 +489,8 @@ function Headline({ x }: { x: SitingInputs }) {
   return (
     <p className="mb-3 max-w-3xl font-serif text-xl leading-snug" data-allgrids-headline="1">
       A {p.label.toLowerCase()} load of {x.mw.toLocaleString("en-US")} MW at {GRID_NAMES[r.grid]} {r.region}
-      {y ? <> pays USD <Num check={`allgrids|allin|${r.id}|${profileKey(x)}`} raw={y.allin}>{two(y.allin)}</Num> per MWh all-in, USD <Num check={`allgrids|year|${r.id}|${yearKey(x)}`} raw={y.usd}>{usdWhole(y.usd)}</Num> a year</> : <> has no all-in figure (not every cost part is held)</>}
-      {"median" in c.gen && c.gen.median !== null ? <>; generators there took a median of <Num check={`allgrids|connect|${r.id}`} raw={c.gen.median}>{two(c.gen.median)}</Num> months to connect</> : null}.
+      {y ? <> pays USD <Num check={`allgrids|allin|${r.id}|${profileKey(x)}`} raw={y.allin}>{two(y.allin)}</Num> per MWh for energy, transmission and capacity, USD <Num check={`allgrids|year|${r.id}|${yearKey(x)}`} raw={y.usd}>{usdWhole(y.usd)}</Num> a year</> : <> has no figure for energy, transmission and capacity added (not every one of the three is held)</>}
+      {"median" in c.gen && c.gen.median !== null ? <>; generators there took a median of <Num check={`allgrids|connect|${r.id}`} raw={c.gen.median}>{months(c.gen.median)}</Num> months in the queue</> : null}.
     </p>
   );
 }
@@ -571,7 +583,7 @@ function tableHeads(cols: readonly (typeof COLUMNS)[number][], x: SitingInputs):
 
 export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
   const x = sitingInputs(q);
-  const hubs = hubRows(SITING_FILES.index), nodes = nodeRows(NODES);
+  const hubs = hubRows(SITING_FILES.index), nodes = nodeRows(NODES), priced = pricedRows(SITING_DC, SITING_FILES);
   const p = PROFILES[x.profile];
   const shown = x.rows === "hubs" ? screen(SITING_DC, SITING_FILES, hubs, x) : [];
   // session 717: the column the table is sorted by is drawn first, beside the rows' names (the walk found it off the
@@ -591,7 +603,9 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
         <p className="mb-3 max-w-3xl text-sm" data-allgrids-count={x.rows}>
           {x.rows === "nodes"
             ? <>Every ERCOT node of node_basis_daily that is neither a hub nor a load zone: <Num check="allgrids|rows|nodes" raw={nodes.length}>{nodes.length.toLocaleString("en-US")}</Num> nodes, from {NODES.first} to {NODES.last}.</>
-            : <>Every hub and load zone the page&apos;s price files hold, and the grids they do not price: <Num check="allgrids|rows|hubs" raw={hubs.length}>{hubs.length.toLocaleString("en-US")}</Num> rows.</>}
+            // chain 800, hostile read D9, Samuel's word of 4 December 2026: the line says first how many rows carry a price
+            // and in how many grids, each counted from the rows (lib/siting.ts, pricedRows), then the rows in all
+            : <><Num check="allgrids|rows|priced" raw={priced.rows.length}>{priced.rows.length.toLocaleString("en-US")}</Num> priced rows, in <Num check="allgrids|rows|pricedgrids" raw={priced.grids.length}>{priced.grids.length.toLocaleString("en-US")}</Num> of the {GRID_ORDER.length} grids ({priced.grids.map((g) => `${GRID_NAMES[g]} ${priced.rows.filter((r) => r.grid === g).length}`).join(", ")}); the other {(hubs.length - priced.rows.length).toLocaleString("en-US")} rows are hubs, zones and grids whose prices are not shown here, each saying why: <Num check="allgrids|rows|hubs" raw={hubs.length}>{hubs.length.toLocaleString("en-US")}</Num> rows in all.</>}
           {" "}{/^[aeiou]/i.test(p.label) ? "An" : "A"} {p.label.toLowerCase()} load of {x.mw.toLocaleString("en-US")} MW at a load factor of {x.lf.toFixed(2)}, {CURTAIL_WORDS[p.curtail]}{x.strike !== null ? ` (USD ${x.strike.toLocaleString("en-US")} per MWh)` : ""}.
         </p>
         <RowToggle x={x} hubs={hubs.length} nodes={nodes.length} />
@@ -656,7 +670,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
         </div>
         )}
         <p className="mt-2 max-w-3xl text-xs" data-allgrids-method="1">
-          One row a hub, zone or node; one column a question. The columns are filled one session at a time from the warehouse&apos;s own tables, each by the function that computes it for &quot;Your load&quot;.
+          One row a hub, zone or node; one column a question. Each column is computed from the warehouse&apos;s own tables, by the same arithmetic as &quot;Your load&quot;.
           {" "}<Link href="/data/methods/siting">Method note</Link>.
         </p>
       </div>

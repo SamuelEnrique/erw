@@ -22,6 +22,11 @@ import { RegionPicker } from "@/components/grid/RegionViews";
 import { regionBy } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
+import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
+
+/** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
+const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
+const forReviewer = (tables: readonly string[]) => tables.filter((t) => !NOT_FOR_REVIEWER_TABLE.test(t));
 
 // Session 237 (the owner's task of 12 October 2026; the roadmap's item 2): the Grid tool. One page, one address. A
 // picker of eight (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP and the Lower 48) and the views of the grid chosen. The
@@ -64,10 +69,13 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   return { title: `The grid: ${p.grid.label}, ${GRID_VIEWS.find(([k]) => k === p.view)![1]}` };
 }
 
+// Chain 800, hostile read G10 and G15, Samuel's word of 4 December 2026: EIA-930's network holds the balancing
+// authorities that file the form and the operators in Canada and Mexico they trade with, which file nothing; and the
+// Clean tab's newest hour is the latest EIA has estimated, days old, not "now".
 const LEAD: Record<string, string> = {
-  network: "The balancing authorities that report to EIA-930 and the power they exchange, with this grid in view.",
+  network: "The balancing authorities in EIA-930, with their neighbours in Canada and Mexico, and the power they exchange, with this grid in view.",
   mix: "What the grid is doing in the latest hours held, and what generates the power: now, the average day of any month, year after year, and how hard the system works.",
-  clean: "How much CO2 the power carries, now and since 2018, and how clean each hour is.",
+  clean: "How much CO2 the power carries, in the latest hour EIA has estimated and since 2018, and how clean each hour is.",
   gravity: "The seven grids around the Lower 48, each sized by its generation and pulled by its imports; and the power this grid sends to and takes from its neighbours.",
 };
 
@@ -109,7 +117,10 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
     <Brand>
       <ToolPage>
         <div data-grid-tool={grid.slug} data-grid-tool-view={view} data-grid-ask={p.ask ? "open" : "panel"}>
-          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]} under={<TableLicenses tables={GRID_VIEW_TABLES[view]} />} />
+          {/* chain 800, hostile read G4, Samuel's word of 4 December 2026: a reviewer is not drawn the battery blocks, so
+              the license line drawn for a reviewer names only the tables the view draws for one, no battery or storage table */}
+          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]}
+            under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>} />
           <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
           {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
           <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />
@@ -141,7 +152,9 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
                   <div className="mt-10"><ExchangeView grid={grid} /></div>
                 </div>
               ) : null}
-              <Decisions />
+              {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the block of the owner's rulings, with its
+                  session and ruling numbers, is an internal note: not drawn for a reviewer */}
+              <InternalOnly><Decisions /></InternalOnly>
             </div>
             {/* session 299: Ask as a panel beside every tab: it names the grid and the tab on screen, and answers through the existing routes */}
             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side={grid.slug} data-ask-tab={view}>
@@ -156,7 +169,9 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               <AskExamples grid={grid} />
             </aside>
           </div>
-          <Related href="/grid" />
+          {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: the related pages are closed to a reviewer, whose
+              links to them would be plain text that points at nothing */}
+          <InternalOnly><Related href="/grid" /></InternalOnly>
         </div>
       </ToolPage>
     </Brand>

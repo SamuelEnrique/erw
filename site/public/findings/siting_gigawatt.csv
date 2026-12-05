@@ -1,14 +1,8 @@
-# Energy Research Warehouse (ERW): finding siting_gigawatt, WHERE A GIGAWATT PAYS LEAST
+# Energy Research Warehouse (ERW): finding siting_gigawatt, WHERE A GIGAWATT PAYS LEAST IN ERCOT
 # Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids tab); method docs/methods/siting.md
-# Rows: one per row of the tab whose every cost part is held, a 1 GW datacenter load: energy, transmission, capacity and all-in in USD per MWh, the year in USD
+# Rows: one per ERCOT load zone whose every cost part is held (the hubs left out: a load pays its load zone's price), a 1 GW datacenter load: energy, transmission, capacity and all-in in USD per MWh, the year in USD
 row,grid,energy_usd_mwh,transmission_usd_mwh,capacity_usd_mwh,allin_usd_mwh,year_usd_1gw
-ercot:HB_WEST,ercot,33.21202397260274,8.621834474885846,0,41.83385844748859,329818140
-ercot:HB_HUBAVG,ercot,34.588592465753436,8.621834474885846,0,43.21042694063928,340671006.00000006
-ercot:HB_BUSAVG,ercot,34.69801712328767,8.621834474885846,0,43.319851598173514,341533710
-ercot:HB_NORTH,ercot,34.76595319634704,8.621834474885846,0,43.387787671232886,342069318.00000006
-ercot:HB_SOUTH,ercot,34.77076598173517,8.621834474885846,0,43.39260045662101,342107262.00000006
 ercot:LZ_SOUTH,ercot,34.86725,8.621834474885846,0,43.48908447488584,342867942
-ercot:HB_HOUSTON,ercot,35.605622146118726,8.621834474885846,0,44.22745662100457,348689268.00000006
 ercot:LZ_NORTH,ercot,35.697873287671236,8.621834474885846,0,44.31970776255708,349416576
 ercot:LZ_HOUSTON,ercot,35.91157420091324,8.621834474885846,0,44.53340867579909,351101394
 ercot:LZ_RAYBN,ercot,35.97714269406392,8.621834474885846,0,44.598977168949766,351618335.99999994

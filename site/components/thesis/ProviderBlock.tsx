@@ -15,7 +15,7 @@ import { PROVIDERS, companyIn, disagreements, factsFor, factsOfCompany, hoverOf,
 import { PB_PENDING, PB_PENDING_WHY, arr, num, str } from "@/lib/thesis/view";
 
 const MISSING = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted";
-const TAG = "whitespace-nowrap rounded-sm border border-accent px-1 align-baseline text-[10px] font-semibold not-italic text-accent";
+const TAG = "whitespace-nowrap rounded-sm border border-accent px-1 align-baseline text-xs font-semibold not-italic text-accent";
 const DIFFER = "The providers give this differently. Each value is shown as its provider gave it.";
 
 function Gap({ words, why, kind }: { words: string; why: string; kind: string }) {
@@ -27,7 +27,7 @@ export function ProviderTag({ s }: { s: Stamp }) {
   return <>{" "}<span className={TAG} title={hoverOf(s)} data-provider-tag={s.provider} {...(s.provider === "pitchbook" ? { "data-pb-tag": "1" } : {})}>{label}</span></>;
 }
 function Differs() {
-  return <><span className="cursor-help whitespace-nowrap border border-accent bg-white px-1 text-[10px] uppercase tracking-wide text-accent" title={DIFFER} data-disagree-mark="1">differs</span>{" "}</>;
+  return <><span className="cursor-help whitespace-nowrap border border-accent bg-white px-1 text-xs text-accent" title={DIFFER} data-disagree-mark="1">differs</span>{" "}</>;
 }
 /** One figure of one provider: its name, its value, its provider. */
 function Figure({ f, marked }: { f: Fact; marked: boolean }): ReactNode {

@@ -14,8 +14,12 @@
    "file": "warehouse/chat/eval/eval_s302_fixtures.json",
    "sha256_16": "d5c634141457c489",
    "questions": 30,
-   "kept": 25,
+   "kept": 24,
    "left": [
+    {
+     "question_id": "q14",
+     "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
     {
      "question_id": "q21",
      "why": "not one grid (CAISO vs ERCOT)"
@@ -42,7 +46,7 @@
    "file": "warehouse/chat/eval/eval_s267_fixtures.json",
    "sha256_16": "cb79f2587d82152f",
    "questions": 30,
-   "kept": 27,
+   "kept": 23,
    "left": [
     {
      "question_id": "q04",
@@ -51,6 +55,22 @@
     {
      "question_id": "q10",
      "why": "graded wrong table, number not given"
+    },
+    {
+     "question_id": "q12",
+     "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
+    {
+     "question_id": "q19",
+     "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
+    {
+     "question_id": "q20",
+     "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
+    {
+     "question_id": "q24",
+     "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
     },
     {
      "question_id": "q28",
@@ -62,7 +82,7 @@
  "grids": {
   "ercot": {
    "label": "ERCOT",
-   "usable": 23,
+   "usable": 22,
    "examples": [
     {
      "id": "s302:q01",
@@ -218,7 +238,7 @@
   },
   "caiso": {
    "label": "CAISO",
-   "usable": 10,
+   "usable": 9,
    "examples": [
     {
      "id": "s302:q11",
@@ -377,62 +397,6 @@
      ]
     },
     {
-     "id": "s302:q14",
-     "grid": "caiso",
-     "file": "warehouse/chat/eval/eval_s302_fixtures.json",
-     "session": 302,
-     "question_id": "q14",
-     "run": "session 302's evaluation, asked 2026-10-19 through POST /api/ask, the grid's own chat",
-     "asked_at_utc": "2026-10-19T11:53:07.334Z",
-     "via": "grid",
-     "model": "claude-sonnet-5-5",
-     "question": "What was a 4-hour battery's capture rate at CAISO's SP15 hub in March 2025?",
-     "answer": "A 4-hour battery's capture rate at CAISO's SP15 hub (TH_SP15_GEN-APND) in March 2025 was 216.5 pct (merchant_revenue_monthly, derived). The row is labelled 1 March 2025, which I read as the whole local month. The capture price was 53.71 USD/MWh against a flat price of 24.81 USD/MWh (merchant_revenue_monthly). This table covers energy revenue only.",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, entity=caiso:TH_SP15_GEN-APND, variable=battery_4h_capture_rate, start=2025-03-01, end=2025-04-01",
-       "entities": [
-        "caiso:TH_SP15_GEN-APND"
-       ],
-       "figures": [
-        "216.5"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, entity=caiso:TH_SP15_GEN-APND, variable=battery_4h_capture_price, start=2025-03-01, end=2025-04-01",
-       "entities": [
-        "caiso:TH_SP15_GEN-APND"
-       ],
-       "figures": [
-        "53.71"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, entity=caiso:TH_SP15_GEN-APND, variable=battery_4h_flat_price, start=2025-03-01, end=2025-04-01",
-       "entities": [
-        "caiso:TH_SP15_GEN-APND"
-       ],
-       "figures": [
-        "24.81"
-       ]
-      }
-     ]
-    },
-    {
      "id": "s302:q15",
      "grid": "caiso",
      "file": "warehouse/chat/eval/eval_s302_fixtures.json",
@@ -510,6 +474,38 @@
        ],
        "figures": [
         "743"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s267:q13",
+     "grid": "caiso",
+     "file": "warehouse/chat/eval/eval_s267_fixtures.json",
+     "session": 267,
+     "question_id": "q13",
+     "run": "session 267's evaluation, asked 2026-10-14 through POST /api/ask, the general chat of /ask",
+     "asked_at_utc": "2026-10-14T09:40:51.898Z",
+     "via": "general",
+     "model": "claude-sonnet-5-5",
+     "question": "How much solar did CAISO curtail in total in 2024, in MWh?",
+     "answer": "CAISO curtailed about 3,192,600 MWh of solar in 2024 (3,192,599.949 MWh, iso_curtailment_monthly). This is the sum of 12 monthly rows, January to December 2024, with months defined in local California time. The table is derived by the ERW and uses CAISO's own curtailment figure. The daily table caiso_curtailment_daily only holds recent 2026 rows in this live set, so I used the monthly table.",
+     "refusal": false,
+     "verdict": "right",
+     "sources": [
+      {
+       "tool": "query",
+       "tables": [
+        "iso_curtailment_monthly"
+       ],
+       "filter": "aggregation=sum, variable=curtailed_solar_mwh, entity=caiso:ISO, start=2024-01-01, end=2025-01-01",
+       "entities": [
+        "caiso:ISO"
+       ],
+       "figures": [
+        "3,192,600",
+        "3,192,599.949",
+        "12"
        ]
       }
      ]
@@ -605,7 +601,7 @@
   },
   "nyiso": {
    "label": "NYISO",
-   "usable": 4,
+   "usable": 2,
    "examples": [
     {
      "id": "s302:q16",
@@ -773,88 +769,6 @@
        ]
       }
      ]
-    },
-    {
-     "id": "s267:q19",
-     "grid": "nyiso",
-     "file": "warehouse/chat/eval/eval_s267_fixtures.json",
-     "session": 267,
-     "question_id": "q19",
-     "run": "session 267's evaluation, asked 2026-10-14 through POST /api/ask, the general chat of /ask",
-     "asked_at_utc": "2026-10-14T09:42:35.223Z",
-     "via": "general",
-     "model": "claude-sonnet-5-5",
-     "question": "What was a 4-hour battery's capture rate at NYISO's N.Y.C. zone in January 2025?",
-     "answer": "The 4-hour battery's capture rate at NYISO's N.Y.C. zone for January 2025 was 156.18 pct (merchant_revenue_monthly, variable battery_4h_capture_rate, ERW-derived table). The month is the local month of January 2025. The same table gives a flat price of 133.77 USD/MWh for the month (flat_price). I did not retrieve the capture price, so I have not tied the 156.18 pct to a specific capture price. The table's definition of the rate is in docs/methods/cost_of_power.md.",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, entity=nyiso:N.Y.C., variable=battery_4h_capture_rate, start=2025-01-01, end=2025-02-01",
-       "entities": [
-        "nyiso:N.Y.C."
-       ],
-       "figures": [
-        "156.18"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, entity=nyiso:N.Y.C., variable=flat_price, start=2025-01-01, end=2025-02-01",
-       "entities": [
-        "nyiso:N.Y.C."
-       ],
-       "figures": [
-        "133.77"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s267:q20",
-     "grid": "nyiso",
-     "file": "warehouse/chat/eval/eval_s267_fixtures.json",
-     "session": 267,
-     "question_id": "q20",
-     "run": "session 267's evaluation, asked 2026-10-14 through POST /api/ask, the general chat of /ask",
-     "asked_at_utc": "2026-10-14T09:42:50.838Z",
-     "via": "general",
-     "model": "claude-sonnet-5-5",
-     "question": "How many active energy storage projects are in NYISO's interconnection queue, and what is their total capacity in MW?",
-     "answer": "NYISO's interconnection queue has 96 active projects with fuel_technology \"Energy Storage\". Their combined capacity is 13,460.1 MW (nyiso_interconnection_queue, public, source tier). These are the table's queue positions with status active, as of the queue snapshot retrieved 2026-09-26. Pumped Storage and Flywheel are separate fuel categories in the table. I checked both and found no active projects in either.",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "nyiso_interconnection_queue"
-       ],
-       "filter": "aggregation=count, where={\"status\":\"active\",\"fuel_technology\":\"Energy Storage\"}",
-       "entities": [],
-       "figures": [
-        "96"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "nyiso_interconnection_queue"
-       ],
-       "filter": "aggregation=sum, where={\"status\":\"active\",\"fuel_technology\":\"Energy Storage\"}",
-       "entities": [],
-       "figures": [
-        "13,460.1"
-       ]
-      }
-     ]
     }
    ]
   },
@@ -1017,7 +931,7 @@
   },
   "spp": {
    "label": "SPP",
-   "usable": 5,
+   "usable": 4,
    "examples": [
     {
      "id": "s302:q17",
@@ -1178,45 +1092,6 @@
        "figures": [
         "274.64",
         "46"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s267:q24",
-     "grid": "spp",
-     "file": "warehouse/chat/eval/eval_s267_fixtures.json",
-     "session": 267,
-     "question_id": "q24",
-     "run": "session 267's evaluation, asked 2026-10-14 through POST /api/ask, the general chat of /ask",
-     "asked_at_utc": "2026-10-14T09:43:51.768Z",
-     "via": "general",
-     "model": "claude-sonnet-5-5",
-     "question": "How many active wind projects are in SPP's interconnection queue, and what is their total capacity in MW?",
-     "answer": "SPP's interconnection queue holds 111 active wind projects with a total of 23208.66 MW (spp_interconnection_queue, vintage 2026-10-12, source tier). The count is of queue positions with status active and a fuel_technology of WIND, Wind, Wind - Wind or wind - wind. The capacity is the sum of capacity_mw over those same positions. Hybrid projects such as Wind/Solar and Wind/Storage are not included.",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "spp_interconnection_queue"
-       ],
-       "filter": "aggregation=count, where={\"status\":\"active\",\"fuel_technology\":[\"WIND\",\"Wind\",\"Wind - Wind\",\"wind - wind\"]}",
-       "entities": [],
-       "figures": [
-        "111"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "spp_interconnection_queue"
-       ],
-       "filter": "aggregation=sum, where={\"status\":\"active\",\"fuel_technology\":[\"WIND\",\"Wind\",\"Wind - Wind\",\"wind - wind\"]}",
-       "entities": [],
-       "figures": [
-        "23208.66"
        ]
       }
      ]

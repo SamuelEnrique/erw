@@ -33,14 +33,18 @@ export function LoadHeadline({ facts: f, foreseen, missing }: { facts: Facts; fo
   const own = run === (f.load.run === FLEX ? FLEX : FLAT);
   const contracted = (a.cshare ?? 0) > 0 && !!w;
   const per = w ? (contracted ? (marketYear(a, w) + contractYear(a, w)) / w.energy : w.per) : null;
+  // chain 800, hostile read D15, Samuel's word of 4 December 2026: the bad month's note counts the months that cost as
+  // much or more (bad.n, model.ts); "one month in ten" was 4 of 36 by nearest rank
+  // chain 800, hostile read D1, Samuel's word of 4 December 2026: the card restates the summary sentence's figure, so it
+  // says as plainly that it is wholesale energy only (it said "market energy")
   return (
     <HeadlineRow>
-      <HeadlineNumber label={contracted ? "Last twelve months, energy with the contract" : "Last twelve months, market energy"}
+      <HeadlineNumber label={contracted ? "Last twelve months, energy with the contract" : "Last twelve months, wholesale energy only"}
         value={w && per !== null ? <><span data-headline-contract={contracted ? "1" : undefined}>USD {two(per)}</span><span className="ml-1 font-sans text-sm text-muted">per MWh</span></> : missing}
         note={w ? <>USD {usdShort((contracted ? marketYear(a, w) + contractYear(a, w) : w.cost) * f.mw)} for {whole(w.energy * f.mw)} MWh, {f.span}.{contracted ? <span data-headline-contract="2"> Scenario A&apos;s contract: {plain(a.cshare)} percent of the energy at USD {plain(a.cprice)} per MWh, the rest at the market&apos;s USD {two(w.per)}.</span> : null}{own ? foreseen : <span data-scenario-a-run="1"> Scenario A runs {run === FLEX ? `flexible (${f.words[FLEX]})` : "flat"}. The sections below are the load as &quot;Your load&quot; describes it.</span>}</> : null} />
       <HeadlineNumber label="A bad month: the worst tenth of the last 36"
         value={bad ? <>USD {two(bad.per)}<span className="ml-1 font-sans text-sm text-muted">per MWh</span></> : missing}
-        note={bad ? <>{monthName(bad.m)}. One month in ten of the {bad.of} held from {monthName(bad.first)} to {monthName(bad.to)} cost this or more.</> : null} />
+        note={bad ? <>{monthName(bad.m)}. {bad.n} of the {bad.of} months held from {monthName(bad.first)} to {monthName(bad.to)} cost this or more.</> : null} />
       <HeadlineNumber label="Power per GPU-hour"
         value={r ? <>USD {r.gpuHour.toFixed(4)}</> : missing}
         note={<>At {a.gpu} kW per GPU and an overhead ratio of {a.pue}: {f.size} powers {whole((f.mw * 1000) / (a.gpu * a.pue))} GPUs.{a.adder > 0 ? <span data-scenario-a-adder="1"> With USD {plain(a.adder)} per MWh of other charges, as scenario A has them.</span> : null}</>} />

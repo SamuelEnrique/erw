@@ -4,6 +4,8 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every 
 import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
+import { sourceLicense } from "./sourceLicense";
+import { toolHeldSource } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set)
 
 export const metadata: Metadata = { title: "Terms" };
 
@@ -13,7 +15,10 @@ export const metadata: Metadata = { title: "Terms" };
 // usage counts and cookies points to /privacy.
 export default function Terms() {
   const news = DOCS.sources.filter((s) => s.report.startsWith("news stories"));
-  const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories")).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  // session 12410 (window 1's reviewer walk): the battery tool's own source (erw:battery_stack) is not listed (lib/about.ts)
+  const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories") && !toolHeldSource(s.source)).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
+  const verdicts = DOCS.license_verdicts ?? [];
   return (
     <Brand>
     <article className="max-w-4xl">
@@ -21,12 +26,12 @@ export default function Terms() {
       {/* chain 805 (session 12405, part C 3): five lines in summary, each the restatement of a sentence below (named beside
           it); the terms that follow are unchanged. For Samuel's read: docs/reviews/scv-2026-12-04/window2.md */}
       <section aria-label="In summary" className="mb-8 border-l-2 border-accent bg-paper px-4 py-3" data-terms-summary="5">
-        <h2 className="mb-2 text-sm font-semibold uppercase tracking-wide">In summary</h2>
+        <h2 className="mb-2 text-sm font-semibold">In summary</h2>
         <ol className="max-w-[68ch] list-decimal space-y-1 pl-5 font-serif text-lg leading-snug">
           {/* the paragraph under the title */}
           <li>The ERW is a Stanford student research project, and nothing on this site is investment advice.</li>
           {/* the same paragraph */}
-          <li>The data are shown as their sources publish them, may contain errors or gaps, and come with no warranty.</li>
+          <li>Some tables are shown as their sources publish them, some are computed by the ERW, and some text is written by a model; any of it may contain errors or gaps, and none comes with a warranty.</li>
           {/* Data licensing, per source */}
           <li>A table is shown only when all of its sources allow republication; the others stay in the warehouse.</li>
           {/* Subscribers; Questions sent from Research */}
@@ -35,16 +40,23 @@ export default function Terms() {
           <li>Questions on Ask are logged without identity, and the site sets no tracking cookies.</li>
         </ol>
       </section>
-      <p className="mb-6 text-sm">
-        The ERW is a Stanford student research project. Nothing on this site is investment advice: the data are shown as their sources publish them,
-        may contain errors or gaps, and come with no warranty.
+      {/* session 12410 (window 3's hostile read P11): not every table is shown as its source publishes it; the words of
+          /about (app/about/page.tsx, data-about-kinds) say which kinds there are */}
+      <p className="mb-6 max-w-[68ch] text-sm" data-terms-kinds="1">
+        The ERW is a Stanford student research project. Nothing on this site is investment advice. A table taken from a
+        source is shown as its source publishes it; other tables are computed by the ERW from other tables, or hold
+        fields a model read from filings or news, and each table says which. The answers on Ask and the reports of
+        Thesis Builder are written by a Claude model. All of it may contain errors or gaps, and comes with no warranty.
       </p>
 
       <Section title="Data licensing, per source" id="licensing">
-        <p className="mb-3 text-sm">
+        <p className="mb-3 max-w-[68ch] text-sm">
           Every table carries a license from its sources: <strong>public</strong> when all of its sources allow republication, <strong>internal</strong>{" "}
           when any source allows internal use only. Internal tables stay in the warehouse and never appear on this site; a table the ERW derives
-          from others takes the most restrictive license among them. The {data.length} data sources in the registry
+          from others takes the most restrictive license among them. A source is marked <strong>license needed</strong> when
+          its publisher&apos;s own terms ask for written permission that is not yet recorded
+          (<code className="font-mono">warehouse/metadata/license_verdicts.csv</code>): the site does not show its figures
+          until that permission is recorded. The {data.length} data sources in the registry
           (<code className="font-mono">warehouse/metadata/sources.csv</code>):
         </p>
         <div className="overflow-x-auto">
@@ -61,7 +73,7 @@ export default function Terms() {
                 <tr key={s.source} className="border-b border-rule/60 align-top">
                   <td className="py-1 pr-3">{s.publisher}</td>
                   <td className="py-1 pr-3">{s.report_url ? <a href={s.report_url}>{s.report}</a> : s.report}</td>
-                  <td className="py-1 pr-3">{s.license}</td>
+                  <td className="py-1 pr-3">{sourceLicense(s, verdicts)}</td>
                 </tr>
               ))}
             </tbody>
@@ -102,6 +114,17 @@ export default function Terms() {
           else, and no visitor is shown it. Samuel Enrique, who runs the ERW, reads each question and answers it by email within a week; an answer is
           not a promise of an analysis.
         </p>
+      </Section>
+
+      {/* session 12410 (window 3's hostile read P9): the services the code calls besides the database, each as the code
+          shows it: Resend (app/api/subscribe/route.ts, warehouse/news/email_digest.py), GitHub (.github/workflows/,
+          thesis.yml dispatched by migration 024), Anthropic (lib/chat/ask.ts, warehouse/thesis/build.py, warehouse/news/) */}
+      <Section title="Other parties" id="others">
+        <ul className="max-w-[68ch] list-disc space-y-1 pl-5 text-sm" data-terms-others="3">
+          <li>Resend sends the site&apos;s emails, the sign-up confirmation, the daily digest and the Energy Roundup, so it receives each subscriber&apos;s address.</li>
+          <li>GitHub holds the ERW&apos;s code and runs scheduled jobs, the daily data run among them, and each report asked for on Thesis Builder.</li>
+          <li>Anthropic&apos;s Claude API answers the questions on Ask, writes the Thesis Builder reports and scores the news, and receives the text of each.</li>
+        </ul>
       </Section>
 
       <Section title="Usage counts and cookies" id="usage">
