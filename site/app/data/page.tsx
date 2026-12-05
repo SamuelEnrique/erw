@@ -294,7 +294,7 @@ export default async function Data() {
             open; the package's install lines stand in the Python panel below */}
         <div className="min-w-0">
           <h3 className="mb-1 text-lg">Redivis</h3>
-          <p className="mb-2 text-sm">
+          <p className="mb-2 max-w-[68ch] text-sm">
             The tables in version 1, with full history (version 1 is not released yet):{" "}
             <code className="font-mono">{site.redivis.dataset}</code> on Redivis.
           </p>
