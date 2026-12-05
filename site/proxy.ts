@@ -62,8 +62,13 @@ export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i
  *     networks-and-money-e4.csv, the merchant battery's question. The problem sets (/learn/problems) are not a
  *     reviewer's pages.
  * A file in those folders whose name carries none of the words, and is not named here, is left alone (the matcher runs
- * there, and the rule answers "open"). */
-export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|problems\/[^/]+\/networks-and-money-e4\.csv)\/*$/i;
+ * there, and the rule answers "open").
+ * Session 13011 (chain 800, window 2's /research read, finding FR1): the cards' rendered pictures,
+ * site/public/findings/<card>_1080x1350.png and <card>_1600x900.png, every card's and not only a battery card's. They
+ * predate the cards' rebuild of 4 December 2026 and draw battery words, NYISO and PJM's figure, and they answered anyone
+ * by address. They answer 404 to a visitor and a reviewer as the files above do; the internal cookie still opens them
+ * (the files stay on disk: tests 173 and 182 read them). */
+export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv)\/*$/i;
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
