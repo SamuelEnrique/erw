@@ -123,8 +123,10 @@ class TheHeldLink(unittest.TestCase):
 
 
 # the open notes this session reworded (and the twelve of session 12410, held by its own test)
-FIXED = ("cost_of_power", "demand_growth", "impossible_hours", "grid_network", "eia_regional_retail_fuel_prices",
-         "eia_retail_electricity_prices", "scarcity_hours_by_grid", "eia930_daily_demand", "ercot_sced_esr_hourly",
+# chain 800, session 13000: shut to a reviewer since the laptop's audit rows LB11, LB15 and LB16 (5 December 2026,
+# agreed with window 2): they still describe a battery table or switch or print a held grid's rows; NEVER now names them
+FIXED = ("cost_of_power", "impossible_hours", "grid_network", "eia_regional_retail_fuel_prices",
+         "eia_retail_electricity_prices", "scarcity_hours_by_grid", "eia930_daily_demand",
          "automated_analysis", "automated_analysis_findings", "price_years")
 
 # names of a battery, storage, seller or game page, tool or finding. The battery as a technology in a publisher's data

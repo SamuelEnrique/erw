@@ -45,12 +45,11 @@ OPEN_NOTES = (
     "policy_monitor",
     "ercot_peak_premium",
     "usage_counts",
-    "demand_growth",
-    "node_basis",
-    "stress_days",
     "eia930_caiso_break",
-    "ercot_disclosure_scoping",
 )
+# chain 800, session 13000: shut to a reviewer since the laptop's audit rows LB11, LB15 and LB16 (5 December 2026,
+# agreed with window 2): they still describe a battery table or switch or print a held grid's rows; NEVER now names them
+SHUT_SINCE_LB = ("demand_growth", "node_basis", "stress_days", "ercot_disclosure_scoping")
 
 
 def src(*parts):
