@@ -91,9 +91,12 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
         </h2>
         <p className="mt-0.5 text-xs text-muted">
           {[str(run.stage), str(run.geography)].filter(Boolean).join(", ")}{str(run.stage) || str(run.geography) ? " | " : ""}
+          {/* session 13505 (first-visit FT8): a reviewer reads one time once the run has finished; the internal view keeps all four */}
+          {viewer.kind === "reviewer" && run.finished_at ? <>{STATUS[status] ?? status} | finished {whenWords(str(run.finished_at))}</> : <>
           {STATUS[status] ?? status} | requested {whenWords(str(run.requested_at))}
           {run.finished_at ? ` | finished ${whenWords(str(run.finished_at))}` : run.started_at ? ` | started ${whenWords(str(run.started_at))}` : ""}
-          {report?.built ? ` | report built ${whenWords(str(report.built))}` : ""}
+          {viewer.kind === "internal" && report?.built ? ` | report built ${whenWords(str(report.built))}` : ""}
+          </>}
         </p>
       </header>
       {status === "queued" || status === "running" ? <RunWatch runId={run.run_id} status={status} note={str(run.note)} requestedAt={str(run.requested_at) || null} startedAt={str(run.started_at) || null} /> : null}
@@ -192,6 +195,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     }
   }
   const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
+  const lone = !internal && !SHOWCASE.length;   // session 13505 (FT17): no second column to draw
 
   return (
     <Brand>
@@ -199,19 +203,27 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       <header className="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-3">
         <div>
           <h1 className="font-serif text-3xl text-accent">Thesis Builder</h1>
-          <p className="mt-1 max-w-[68ch] font-serif text-xl leading-snug">A market report on one energy niche, from cited sources and the warehouse&apos;s own series, in about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes.</p>
+          <p className="mt-1 max-w-[68ch] font-serif text-xl leading-snug">A market report on one energy niche, from cited sources, in about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes.</p>
         </div>
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method note</SiteLink>{internal ? <>{" | "}<span>internal</span></> : viewer.preview ? <>{" | "}<span data-thesis-preview="1">preview of a reviewer&apos;s page</span></> : null}</p>
       </header>
 
-      <HowItWorks />
+      {/* session 13505 (first-visit FT7): with a run open, no strip (the progress box and the tabs name the seven), and
+          the run comes first, so that after Run the report does not open below the first screen */}
+      {choice.run ? null : <HowItWorks />}
 
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
-        <section aria-label="Ask for a run" className="border border-rule bg-paper px-4 py-4">
-          <h2 className="mb-3 text-sm font-semibold">Run a niche</h2>
+      {run ? <Selected run={run} choice={choice} viewer={viewer} />
+        : choice.run ? <p className="mb-6 text-sm" role="alert" data-thesis-norun="1">{unread ? "This run could not be read." : "No run is held under this address."}</p>
+        : null}
+
+      {/* session 13505 (first-visit FT17): a reader who is not the internal view, with no finished report listed, gets
+          the form alone, not a form beside an empty column */}
+      <div className={`${run ? "mt-8 " : ""}${lone ? "max-w-[36rem]" : "grid gap-6 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]"}`}>
+        <section aria-label="Ask for a report" className="border border-rule bg-paper px-4 py-4">
+          <h2 className="mb-3 text-sm font-semibold">Ask for a report</h2>
           <RunForm reviewer={reviewer} />
         </section>
-        <div className="min-w-0">
+        {lone ? null : <div className="min-w-0">
           <Cards selected={choice.run} />
           {internal ? (
             <section aria-label="Runs" className="mt-6">
@@ -219,12 +231,8 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
               {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
             </section>
           ) : null}
-        </div>
+        </div>}
       </div>
-
-      {run ? <Selected run={run} choice={choice} viewer={viewer} />
-        : choice.run ? <p className="mt-6 text-sm" role="alert" data-thesis-norun="1">{unread ? "This run could not be read." : "No run is held under this address."}</p>
-        : null}
     </div>
     </Brand>
   );

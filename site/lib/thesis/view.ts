@@ -169,7 +169,8 @@ export const cellWords = (c: Cell | null | undefined): string => (isMissing(c) ?
 export type ConnectorId = "landscape" | "funnel" | "pipeline" | "success" | "investors";
 export const CONNECTOR_IDS: ConnectorId[] = ["landscape", "funnel", "pipeline", "success", "investors"];
 export const CONNECTOR_NOTE = "Connect PitchBook or Harmonic to fill this";
-export const CONNECTOR_WHY = "The ERW does not search for companies. This tab is filled from a data provider's answer, pasted in the panel above.";
+// session 13505 (first-visit FT16): a reviewer has no panel to paste in, so the hover names none
+export const CONNECTOR_WHY = "The ERW does not search for companies. A data provider's answer fills this tab.";
 const COMPANY_COLUMNS = ["Company", "What it sells", "Founders", "Stage", "Raised", "Investors", "Founded", "Location", "Signal", "Source"];
 /** The columns of each connector tab when a report does not name its own (a report written before session 169). The
  * funnel's stand in for the MCJ workbook's columns until that workbook is read. */
