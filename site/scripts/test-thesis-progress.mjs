@@ -72,7 +72,7 @@ await test("no battery niche among the examples, the suggestions or the showcase
 });
 
 await test("a reviewer is offered no battery or storage chip, and at least three (first-visit FT4)", () => {
-  assert.equal(String(n.NOT_SHOWN), "/batter|storage/i");
+  assert.ok(String(n.NOT_SHOWN).startsWith("/batter|storage|"), String(n.NOT_SHOWN));   // session 13519 (LB48): battery words beside these two
   const reviewerSees = [...n.NICHE_EXAMPLES, ...n.TABLE.flatMap((t) => n.forReviewer(t.suggestions)), ...n.forReviewer(n.DEFAULT_SUGGESTIONS)];
   for (const x of reviewerSees) assert.doesNotMatch(x, n.NOT_SHOWN, x);
   for (const t of n.TABLE) assert.ok(n.forReviewer(t.suggestions).length >= 3, t.id);

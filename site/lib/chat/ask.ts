@@ -10,7 +10,7 @@
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import spec from "./spec.json";
-import { CLOSED_MESSAGE, cataloguedNames, closedTablesIn, hideClosed, nearestFor, runTool as runWarehouseTool, scopeOf, type Scope } from "./tools";
+import { CLOSED_MESSAGE, cataloguedNames, closedCall, closedGuide, hideClosed, nearestFor, runTool as runWarehouseTool, scopeOf, type Scope } from "./tools";
 import { recordCall } from "./ledger";
 import { CUT_SHORT, askedAboutProblem, cutShort, heldTables, plainDates, refusalFigureProblem, refusalFigures, refusedAgainNote, refusedRead, refusedWhole, tablesNamed, unlistedNamed, unlistedTables,
   unlistedOf, withAskedAboutNames, withHoldWords, withRefusalWords, withUnlistedWords } from "./refused";
@@ -20,6 +20,7 @@ import { readerEffort, rulePlanOn } from "./switches";
 import { plainTimes } from "./plaintime";
 import { cleanTurns, generalOpening } from "./history";  // session 1129: the general chat's conversation
 import { answerSeries } from "./generalseries";  // session 1142: the general chat's chart
+import { PAGE_TOOL, pageFigures, unclosedWords } from "./panel";   // session 13519 (LB45): a closed question's page_figures
 
 export type Citation = { table: string; source_report: string; data_version: string; tier: string };
 export type AskResult = {
@@ -331,12 +332,26 @@ export async function ask(question: string, today = new Date().toISOString().sli
     return { ...r, seconds: Math.round((Date.now() - t0) / 100) / 10, seconds_first: secondsFirst, stages_ms, steps: clock.steps,
       seconds_words: clock.wordsMs === null ? null : Math.round(clock.wordsMs / 100) / 10 };
   };
+  // session 13519 (the laptop's audit row LB45): a closed question's panel reads no battery row of the price board, and
+  // its words to the model offer none (page_figures with closed true, "battery spreads" cut from the tool and the addendum)
+  if (opts.closed && profile) {
+    const p0 = profile;
+    profile = {
+      ...p0, system: unclosedWords(p0.system),
+      tools: p0.tools?.map((t) => ({ ...t, description: unclosedWords(t.description ?? "") })),
+      ownTool: (name, input) => (name === PAGE_TOOL.name && p0.scope
+        ? Promise.resolve().then(() => { const out = pageFigures((input ?? {}) as { page?: string; find?: string; series?: string }, p0.scope!.slug, p0.scope!.iso, true); return { out, isError: "error" in out }; })
+        : p0.ownTool?.(name, input) ?? null),
+    };
+  }
+  // session 13519 (LB44): a closed question's guide offers no closed table (lib/chat/tools.ts closedGuide)
+  const guideFor = (t: string) => (opts.closed ? closedGuide(t, opts.closed) : t);
   // session 35: /ask?grid=<slug>: the grid's block after the system prompt, and the tools scoped to its tables and rows
   const scope = profile ? profile.scope : scopeOf(grid);
-  const system: { type: "text"; text: string; cache_control?: { type: "ephemeral" } }[] = [{ type: "text", text: profile ? profile.system : spec.system, cache_control: { type: "ephemeral" } }];
+  const system: { type: "text"; text: string; cache_control?: { type: "ephemeral" } }[] = [{ type: "text", text: guideFor(profile ? profile.system : spec.system), cache_control: { type: "ephemeral" } }];
   if (scope && !profile) {
     const fill: Record<string, string> = { ...(scope as unknown as Record<string, string>), ba_code: scope.entity.split(":")[1] };
-    system.push({ type: "text", text: spec.grid_system.replace(/\{(\w+)\}/g, (m: string, k: string) => (k in fill ? String(fill[k]) : m)) });
+    system.push({ type: "text", text: guideFor(spec.grid_system).replace(/\{(\w+)\}/g, (m: string, k: string) => (k in fill ? String(fill[k]) : m)) });
   }
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) throw new Error("ANTHROPIC_API_KEY is not set on the server");
@@ -387,7 +402,7 @@ export async function ask(question: string, today = new Date().toISOString().sli
       if (repeat) return { out: { note: "this exact call was already made for this question and its result is above: answer from it; do not call it again" }, isError: false, repeat: true };
       // chain 805 (session 12410), hostile read A13: a table closed to this question is refused before any tool runs
       const closed = opts.closed ?? null;
-      if (closed && closedTablesIn(name, (input ?? {}) as Record<string, unknown>).some((x) => closed.test(x))) return { out: { error: CLOSED_MESSAGE }, isError: true };
+      if (closed && closedCall(name, (input ?? {}) as Record<string, unknown>, closed)) return { out: { error: CLOSED_MESSAGE }, isError: true };
       const got = await (profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc));
       if (closed) hideClosed(name, got.out, closed);
       // session 6136 (lib/chat/refused.ts withAskedAbout): the list's own result says, before its rows, which table of the
