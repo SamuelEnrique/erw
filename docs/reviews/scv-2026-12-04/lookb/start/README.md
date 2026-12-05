@@ -31,6 +31,28 @@ stays in review.
 - The review link's limits line is unchanged, under the doors.
 - No figure changes. Samuel's sentence is word for word. No battery, storage or game is named.
 
+## The first-visit cuts (`first-visit/start.md`, after its challenge)
+
+| Cut | What | Here |
+|---|---|---|
+| S1 | "Economics" menu of one, `Nav.tsx` | not applied: outside /start's files |
+| S2 | door titles underlined | applied (the two wide titles by class; the four in the list by the brand's `li a` rule) |
+| S3 | tab "Energy Research Warehouse" | applied |
+| S4 | "What a datacenter pays for power, grid by grid." | applied (the Datacenters page's own lead still says "a large load") |
+| S5 | cut "Read the answer and the figures in it." | not applied: no sentence is deleted in this round; the steps now sit in a closed Fold, off the face; test 12202 pins three steps |
+| S6 | cut "Read its chart ..." (now "Read its chart and the figures under it.") | not applied, as S5 |
+| S7 | cut "Read what the ERW is." | not applied, as S5 |
+| S8 | Research's third step shorter | not applied: session 12211 rewrote the step after the read (hostile read S11) and test 12211 pins its words |
+| S9 | cut "Try this" | partly: the small-capitals heading is gone; the words stay as the Fold's label (the patch's layout wins) |
+| S10 | "Public tables only." | dropped by the challenge |
+| S11 | footer sentence shorter, `layout.tsx` | not applied: outside /start's files, and the footer is on the live pages |
+| S12 | "Last updated" | applied |
+| S13, S14 | brackets in the tips | dropped by the challenge; kept in the Fold |
+| S15 | "Rows in those tables, as last counted." | applied, the challenge's words |
+| S16 | "Analysis" menu | for Samuel's ruling; outside /start's files |
+| S17 | "About" menu | dropped by the challenge |
+| S18, S19 | Samuel's sentence; the six doors | dropped by the challenge (his words and his ruling) |
+
 ## Visible words
 
 Counted by `runs/c800/shots_lookb.mjs` (the words of `main` as drawn: closed Folds and closed tips left out).
