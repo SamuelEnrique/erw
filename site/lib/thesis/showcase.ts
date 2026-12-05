@@ -21,9 +21,20 @@
 // showcase"): R1, datacenter grid access (T2, T5, T9, T13, T15), R4, nuclear life extension (T5, T6, T7) and R5, gas
 // turbine supply (T5, T7, T9), are off as well; each needs a new run on a builder mended for its faults, read end to
 // end before it is listed again. With the list empty the page shows no cards (Cards returns nothing).
+// Session 13501 (the long run of 5 December 2026, Samuel's word: two more reports for the venture investors, report
+// mills and pitchbook.com blocked, every funding row checked against the company's status, no projection drawn as
+// data). Run on this machine against the warehouse's tables with the builder of wip/c805-thesis5 (48 hosts blocked, a
+// mill's newswire release dropped, the SEC list read beside --in-dir, the Capital roles named). Each was run twice, the
+// first not shown: transmission and interconnection software (first 20261205T100508Z-849333 cited a market-report
+// release and a "best software" list, and titled a rising series as falling) and nuclear restarts and new reactors
+// (first 20261205T101244Z-bf71f3 named the Department of Energy as the company and the recipient as its investor, and
+// drew one trend). The second runs read end to end: every drawn value equals its table (3 and 4 charts), no Capital
+// row gives a listed company a venture round (runs/c805t/funding_audit.md), no projected year drawn.
 export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number };
 
 export const SHOWCASE: Showcase[] = [
+  { run_id: "20261205T100847Z-aaea5a", niche: "Transmission and interconnection software", minutes: 2.3, usd: 0.36, drawn: 3, sources: 29 },
+  { run_id: "20261205T101610Z-de9e8d", niche: "Nuclear restarts and new reactors", minutes: 2.7, usd: 0.37, drawn: 4, sources: 24 },
 ];
 
 export const isShowcase = (runId: string) => SHOWCASE.some((s) => s.run_id === runId);

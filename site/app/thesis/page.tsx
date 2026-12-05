@@ -117,8 +117,8 @@ function Cards({ selected }: { selected: string | null }) {
       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
       {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table */}
       <p className="mb-2 max-w-[68ch] text-xs" data-thesis-machine="1">
-        These reports were written on the ERW&apos;s own machine, with the warehouse&apos;s tables. A run from this page
-        draws its trends from EIA series only.
+        These reports were written on the ERW&apos;s own machine, with the warehouse&apos;s tables.
+        A run from this page draws its trends from EIA series only.
       </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {SHOWCASE.map((c) => {
