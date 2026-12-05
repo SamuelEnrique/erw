@@ -83,6 +83,17 @@ test("the short note stands where no bar reaches; a long one goes under the char
   assert.match(draw({ note: "x".repeat(61) }), /data-note="below"/);
 });
 
+test("on a phone the brand keeps the drawing 600 px wide and scrolls it: the shape its rule needs", () => {
+  // app/tokens.css, the chain 780 rules: figure:not([data-chart-width]) > [data-bars-hover] > svg[role="img"] keeps a
+  // min-width of 600px under 640 px, so the 12 px labels of a 760-unit drawing read at about 9.5 px, not under 6
+  const html = draw();
+  assert.match(html, /^<figure data-look="year-bars"/);
+  assert.ok(!/data-chart-width/.test(html), "a measured chart is left out of the rule");
+  assert.match(html, /<\/figcaption><div data-bars-hover="1"[^>]*><svg [^>]*role="img"/);
+  assert.equal(Y.W, 760);
+  assert.ok(12 * 600 / Y.W >= 9);
+});
+
 test("values reachable by keyboard and hover, and as a table for a screen reader", () => {
   const html = draw();
   assert.match(html, /data-bars-hover="1"[^>]*role="group"[^>]*tabindex="0"/);

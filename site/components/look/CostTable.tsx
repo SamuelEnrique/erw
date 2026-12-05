@@ -40,7 +40,7 @@ export const ROW_HEIGHT = 34;
 const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 function cell(v: ReactNode | number | null | undefined, col: CostColumn, fmt: (v: number, c: string) => string) {
-  if (v === null || v === undefined) return <span className="font-sans text-muted">not held</span>;
+  if (v === null || v === undefined) return <span className="font-sans! text-muted">not held</span>;  // session 12821: words, though `.brand-a tbody td.text-right span` sets a figure cell's spans in mono
   if (typeof v === "number") return fmt(v, col.key);
   return v;
 }
@@ -52,7 +52,11 @@ export function CostTable({ columns, rows, caption, total, fmt = two, source }: 
         const first = i === 0;
         const pos = first ? `sticky left-0 z-[1] ${r.highlight ? "bg-paper" : "bg-surface"}` : "";
         // figures on one line; words wrap, the first column at most 32 characters wide, so on a phone it never fills the box
-        const type = c.numeric ? `whitespace-nowrap text-right font-mono ${kind === "total" ? "font-medium" : "font-normal"}` : `text-left font-sans ${first ? "min-w-[12ch] max-w-[32ch]" : "min-w-[16ch]"}`;
+        // session 12820, from window 3's pictures of look B: the brand's stylesheet set the first column to 5.5em
+        // (`.brand-a table th[scope="row"]:first-child`) and `.brand-a .font-sans` to weight 400, both outranking a
+        // class, so the first column wrapped to six lines and was not bold. Its widths now carry Tailwind's important
+        // mark (12 characters on a phone, 24 wider, 32 at most), and it takes no font-sans (the table is sans already).
+        const type = c.numeric ? `whitespace-nowrap text-right font-mono ${kind === "total" ? "font-medium" : "font-normal"}` : `text-left ${first ? "min-w-[12ch]! sm:min-w-[24ch]! max-w-[32ch]" : "font-sans min-w-[16ch]"}`;
         const weight = first ? "font-semibold" : "";
         return first
           ? <th key={c.key} scope="row" className={`py-1.5 pr-6 ${type} ${weight} ${pos}`}>{cell(r.cells[c.key], c, fmt)}</th>

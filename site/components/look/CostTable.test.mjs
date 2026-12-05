@@ -77,7 +77,14 @@ test("the first column the only bold one", () => {
   const html = draw();
   const bold = [...html.matchAll(/class="([^"]*)"/g)].filter((m) => /\bfont-(semibold|bold)\b/.test(m[1]));
   assert.equal(bold.length, 3, "one a body row");
-  for (const m of html.matchAll(/<th scope="row" class="([^"]*)"/g)) assert.match(m[1], /font-semibold/);
+  for (const m of html.matchAll(/<th scope="row" class="([^"]*)"/g)) {
+    assert.match(m[1], /font-semibold/);
+    // the brand's `.brand-a .font-sans` sets weight 400 and outranks font-semibold: the first column never takes it
+    assert.ok(!/(^|\s)font-sans(\s|$)/.test(m[1]), "font-sans would undo the bold");
+    // the brand's first-column rule (min-width 5.5em) outranks a plain class: the widths carry the important mark
+    assert.match(m[1], /(^|\s)min-w-\[12ch\]!(\s|$)/);
+    assert.match(m[1], /(^|\s)sm:min-w-\[24ch\]!(\s|$)/);
+  }
   for (const m of html.matchAll(/<td class="([^"]*)"/g)) assert.ok(!/font-(semibold|bold)/.test(m[1]));
 });
 
@@ -97,7 +104,7 @@ test("a row of words spans the figure columns, left in sans", () => {
 
 test("a cell not held says so in grey, never a dash; the highlighted row on fog", () => {
   const html = draw();
-  assert.match(html, /<span class="font-sans text-muted">not held<\/span>/);
+  assert.match(html, /<span class="font-sans! text-muted">not held<\/span>/);
   assert.match(html, /<tr data-row="body" class="h-\[34px\] border-b border-rule bg-paper"/);
   noMachineLook(html, "CostTable");
   noDashes(html, "markup");

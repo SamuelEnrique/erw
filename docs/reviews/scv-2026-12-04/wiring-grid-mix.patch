@@ -1,0 +1,276 @@
+diff --git a/site/app/grid/page.tsx b/site/app/grid/page.tsx
+index c501a61..7df1c57 100644
+--- a/site/app/grid/page.tsx
++++ b/site/app/grid/page.tsx
+@@ -5,7 +5,10 @@ import { ToolHeader, ToolPage } from "@/components/tool/ToolPage";
+ import { TableLicenses } from "@/components/tool/TableLicenses";
+ import { GRID_VIEW_TABLES } from "@/lib/gridtables";
+ import { licenseNeededTables } from "@/lib/license";
+-import { ToolPicker, ToolTabs } from "@/components/tool/Choose";
++import { ToolTabs } from "@/components/tool/Choose";
++// chain 820 (look parts): the grids as tabs, the regions as one Select, the long grey lines into Folds
++import { Fold, ViewTabs } from "@/components/look";
++import { RegionSelect } from "@/components/grid/RegionSelect";
+ import { AskView } from "@/components/grid/AskView";
+ import { AskExamples } from "@/components/grid/AskExamples";
+ import { MixTable } from "@/components/grid/Conditions";
+@@ -18,10 +21,9 @@ import { GridCleanParts, GridMixParts } from "@/components/grid/YourGrid";
+ import { gridOf, load } from "@/lib/grid";
+ import { GRID_CHOICES, GRID_VIEWS, gridHref, gridPick } from "@/lib/gridtool";
+ import { choiceOf } from "@/lib/mixpage";
+-import { RegionPicker } from "@/components/grid/RegionViews";
+ import { regionBy } from "@/lib/gridregions";
+ import { regionsIndex } from "@/lib/regionsdata";
+-import { RegionTool, alikeOf } from "./RegionTool";
++import { RegionTool } from "./RegionTool";
+ 
+ // Session 237 (the owner's task of 12 October 2026; the roadmap's item 2): the Grid tool. One page, one address. A
+ // picker of eight (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP and the Lower 48) and the views of the grid chosen. The
+@@ -109,10 +111,11 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
+     <Brand>
+       <ToolPage>
+         <div data-grid-tool={grid.slug} data-grid-tool-view={view} data-grid-ask={p.ask ? "open" : "panel"}>
+-          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]} under={<TableLicenses tables={GRID_VIEW_TABLES[view]} />} />
+-          <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
+-          {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
+-          <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />
++          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]} />
++          {/* chain 820 (look parts): the grids as the tabs they are; a reviewer's browser does not draw the held grids (ViewTabs reviewerHides) */}
++          <div className="mb-4"><ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view) }))} /></div>
++          {/* session 8602: EIA's thirteen regions, under the grids; chain 820 (look parts): one Select in a Fold, the same addresses */}
++          <RegionSelect index={index} on={null} view={view} />
+           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />
+           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
+             <div className="min-w-0">
+@@ -142,16 +145,25 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
+                 </div>
+               ) : null}
+               <Decisions />
++              {/* chain 820 (look parts): the tables this view reads and their licenses, moved from under the title to one Fold at the foot */}
++              <div className="mt-6" data-grid-licenses={view}>
++                <Fold label="Tables and licenses" value={`${new Set(GRID_VIEW_TABLES[view]).size} tables`}>
++                  <TableLicenses tables={GRID_VIEW_TABLES[view]} />
++                </Fold>
++              </div>
+             </div>
+             {/* session 299: Ask as a panel beside every tab: it names the grid and the tab on screen, and answers through the existing routes */}
+             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side={grid.slug} data-ask-tab={view}>
+               <h2 className="mb-1 font-serif text-lg text-accent" id="ask">Ask</h2>
+-              <p className="mb-3 text-xs text-muted" data-ask-on-screen="1">On screen: {grid.slug === "us48" ? "the Lower 48" : grid.label}, the {tabName} tab. The answer comes only from the warehouse&apos;s tables, each number with its table.</p>
++              <AskView grid={grid} question={one(sp.q) ?? ""} tab={view} compact />
++              {/* chain 820 (look parts): the panel's two grey lines, under the box in one Fold */}
++              <div className="mt-3"><Fold label="About these answers">
++              <p className="mb-3 text-sm" data-ask-on-screen="1">On screen: {grid.slug === "us48" ? "the Lower 48" : grid.label}, the {tabName} tab. The answer comes only from the warehouse&apos;s tables, each number with its table.</p>
+               {/* session 502: what the panel reads and under which license (lib/chat/tools.ts refuses a held table by name, and a read of a table held by grid gives none of those grids' rows) */}
+-              <p className="mb-3 text-xs leading-relaxed text-muted" data-ask-licenses={licenseNeededTables().length}>
++              <p className="mb-0 text-sm leading-relaxed" data-ask-licenses={licenseNeededTables().length}>
+                 Tables read, with their licenses: the public tables of the site&apos;s live set, through the panel&apos;s tools; the {licenseNeededTables().length} tables held for a license are refused by name or, for a table held by grid, read without the held grids&apos; rows.
+               </p>
+-              <AskView grid={grid} question={one(sp.q) ?? ""} tab={view} compact />
++              </Fold></div>
+               {/* session 1157: the grid's stored example answers, folded under the live box (lib/gridask.ts): no model call, no figure keyed */}
+               <AskExamples grid={grid} />
+             </aside>
+diff --git a/site/components/grid/NowView.tsx b/site/components/grid/NowView.tsx
+index 2498397..0dfe7f8 100644
+--- a/site/components/grid/NowView.tsx
++++ b/site/components/grid/NowView.tsx
+@@ -14,7 +14,9 @@ import { NoData } from "@/components/NoData";
+ import { Num } from "@/components/Num";
+ import { ShareBar } from "@/components/ShareBar";
+ import { SiteLink as Link } from "@/components/SiteLink";
+-import { HeadlineNumber, HeadlineRow, SourceLine, ToolSection, ToolTable } from "@/components/tool/ToolPage";
++import { SourceLine, ToolSection, ToolTable } from "@/components/tool/ToolPage";
++// chain 820 (look parts): the three figures as one HeadlineFigure, their paragraphs in a Fold
++import { Fold, HeadlineFigure } from "@/components/look";
+ import { DEMAND_DAYS, daysAgo, series, type SeriesRow } from "@/lib/data";
+ import { pickDemand, type DemandRow } from "@/lib/griddemand";
+ import { shown } from "@/lib/format";
+@@ -85,7 +87,7 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
+ 
+   return (
+     <div data-grid-view="now">
+-      <p className="mb-8 max-w-3xl text-base leading-relaxed" data-now-sentence={grid.slug}>
++      <p className="mb-8 max-w-3xl text-base leading-relaxed text-ink" data-now-sentence={grid.slug}>
+         {d ? (
+           <>
+             In the hour starting {hourOf(d.ts_utc, tz)}, the latest EIA has published, {grid.slug === "us48" ? "the Lower 48 states" : grid.label} used <DemNum r={d} /> MW{fromSnap ? <span data-demand-from="snapshot"> (the hourly snapshot of EIA-930, as the Network tab reads it)</span> : null}
+@@ -102,18 +104,33 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
+         {cg ? <> Each MWh it generated carried <N t={CARBON} r={cg} /> kg of CO2 in the hour starting {hourOf(cg.ts_utc, tz)}, the latest EIA has estimated: its CO2 estimates come days after the hour, so this hour is older than the hour of demand named first.</> : null}
+       </p>
+ 
+-      <HeadlineRow>
+-        <HeadlineNumber label="Demand" unit="MW" value={d ? <DemNum r={d} /> : <span className="text-muted">not read</span>}
+-          note={d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason} />
+-        {/* session 1898 (lab path fault 3 of session 1885): the unit only beside a figure; the Lower 48's card read "by grid MW" */}
+-        <HeadlineNumber label={ties.length && !out ? "Net import" : "Net export"} unit={ties.length ? "MW" : undefined} value={ties.length ? netNum : <span className="text-muted">{grid.slug === "us48" ? "by grid" : "not reported"}</span>}
+-          note={ties.length
+-            ? <>Hour starting {hourOf(xHour, tz)}, over <Num check={`net|ties|${grid.ba}|${xHour}`} raw={ties.length}>{shown(ties.length)}</Num> ties. <Link href={gridHref(grid.slug, "gravity")}>Each neighbour</Link>.</>
+-            : grid.slug === "us48" ? <>Trade between its grids cancels inside the Lower 48; its own exchange is with Canada and Mexico. <Link href={gridHref(grid.slug, "gravity")}>The exchange of each grid</Link>.</>
+-              : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds (session 266: nothing stands in for it).</>} />
+-        <HeadlineNumber label="Carbon intensity" unit="kg CO2/MWh" value={cg ? <N t={CARBON} r={cg} /> : <span className="text-muted">not read</span>}
+-          note={cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason} />
+-      </HeadlineRow>
++      {/* chain 820 (look parts): the three figures as one HeadlineFigure (demand the figure, the exchange and carbon its two
++          secondary figures), their paragraphs moved into the Fold under it. The headline figure is written as text
++          (HeadlineFigure's value is a string), so it carries no data-check of its own; the same figure, under the same
++          check key, stays in the sentence above (DemNum). The two secondary figures keep their Num and their keys. */}
++      <div className="mb-8" data-now-figures={grid.slug}>
++        <HeadlineFigure label="Demand" unit={d ? "MW" : ""} value={d ? shown(d.value) : "not read"}
++          secondary={[
++            // session 1898 (lab path fault 3 of session 1885): the unit only beside a figure; the Lower 48's card read "by grid MW"
++            { label: ties.length && !out ? "Net import" : "Net export", unit: ties.length ? "MW" : undefined, value: ties.length ? netNum : <span className="text-muted">{grid.slug === "us48" ? "by grid" : "not reported"}</span> },
++            { label: "Carbon intensity", unit: cg ? "kg CO2/MWh" : undefined, value: cg ? <N t={CARBON} r={cg} /> : <span className="text-muted">not read</span> },
++          ]} />
++        <div className="mt-4">
++          <Fold label="About these figures">
++            <dl className="m-0 flex max-w-3xl flex-col gap-3 text-sm">
++              <div data-now-note="demand"><dt className="font-medium">Demand</dt>
++                <dd className="m-0">{d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason}</dd></div>
++              <div data-now-note="exchange"><dt className="font-medium">{ties.length && !out ? "Net import" : "Net export"}</dt>
++                <dd className="m-0">{ties.length
++                  ? <>Hour starting {hourOf(xHour, tz)}, over <Num check={`net|ties|${grid.ba}|${xHour}`} raw={ties.length}>{shown(ties.length)}</Num> ties. <Link href={gridHref(grid.slug, "gravity")}>Each neighbour</Link>.</>
++                  : grid.slug === "us48" ? <>Trade between its grids cancels inside the Lower 48; its own exchange is with Canada and Mexico. <Link href={gridHref(grid.slug, "gravity")}>The exchange of each grid</Link>.</>
++                    : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds (session 266: nothing stands in for it).</>}</dd></div>
++              <div data-now-note="carbon"><dt className="font-medium">Carbon intensity</dt>
++                <dd className="m-0">{cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason}</dd></div>
++            </dl>
++          </Fold>
++        </div>
++      </div>
+ 
+       <ToolSection title="The mix in that hour" id="now-mix">
+         {withheld ? <CaisoMixWithheld what="California's generation by fuel" /> : !gen.ok ? <NoData what="generation by fuel" reason={gen.reason} /> : !total || !fuels.length ? <NoData what="generation by fuel" reason={`${GEN} holds no hour for ${grid.label} in the last 34 days`} /> : (
+diff --git a/site/components/grid/RegionSelect.tsx b/site/components/grid/RegionSelect.tsx
+new file mode 100644
+index 0000000..d06c6f4
+--- /dev/null
++++ b/site/components/grid/RegionSelect.tsx
+@@ -0,0 +1,27 @@
++// chain 820 (look parts): EIA's regions as one Select inside a Fold, in place of the row of boxed buttons
++// (components/grid/RegionViews.tsx RegionPicker, which RegionTool still draws). A plain GET form to /grid, so it works
++// without script and lands on the same address a region's button linked to (lib/gridregions.ts regionHref: region=<code>,
++// and view=<view> when the view is not mix). Until the index is on the site, RegionPicker's own line is drawn, as before.
++import { Field, Fold, Select } from "@/components/look";
++import { RegionPicker } from "@/components/grid/RegionViews";
++import { REGION_KEY, type RegionIndex, type RegionView } from "@/lib/gridregions";
++
++export function RegionSelect({ index, on, view }: { index: RegionIndex | null; on: string | null; view: RegionView }) {
++  // chain 820 (look parts): no index, no choice: the picker's own "not built yet" line, unchanged
++  if (!index) return <RegionPicker index={null} on={on} view={view} alike={{}} />;
++  const chosen = on ? index.regions.find((r) => r.code === on) ?? null : null;
++  return (
++    <div className="mb-4" data-region-picker={index.regions.length} data-region-on={on ?? ""} data-region-select="1">
++      <Fold label="Region" value={chosen ? chosen.name : "none chosen"}>
++        <form action="/grid" method="get" className="flex max-w-md flex-col gap-3">
++          {view !== "mix" ? <input type="hidden" name="view" value={view} /> : null}
++          <Field id="grid-region" label="EIA region">
++            <Select id="grid-region" name={REGION_KEY} defaultValue={chosen ? chosen.code.toLowerCase() : ""}
++              options={[{ value: "", label: "Choose a region" }, ...index.regions.map((r) => ({ value: r.code.toLowerCase(), label: r.name }))]} required />
++          </Field>
++          <button type="submit" className="min-h-[44px] cursor-pointer border-0 bg-accent px-4 text-sm font-medium text-white">Show the region</button>
++        </form>
++      </Fold>
++    </div>
++  );
++}
+diff --git a/tests/test_session1898.py b/tests/test_session1898.py
+index 42f7549de..99c6fb1fa 100644
+--- a/tests/test_session1898.py
++++ b/tests/test_session1898.py
+@@ -71,13 +71,14 @@ class Fault3TheNetExportCardHasNoUnitWithoutAFigure(unittest.TestCase):
+ 
+     def card(self):
+         s = src("site", "components", "grid", "NowView.tsx")
+-        i = s.index('label={ties.length && !out ? "Net import" : "Net export"}')
+-        return s[i:s.index("/>", s.index("note={ties.length", i))]
++        # chain 820 (look parts): the card is a secondary figure of HeadlineFigure, one object on one line
++        i = s.index('{ label: ties.length && !out ? "Net import" : "Net export"')
++        return s[i:s.index("\n", i)]
+ 
+     def test_the_unit_follows_the_figure(self):
+         c = self.card()
+-        self.assertIn('unit={ties.length ? "MW" : undefined}', c)
+-        self.assertNotIn('unit="MW"', c)
++        self.assertIn('unit: ties.length ? "MW" : undefined', c)
++        self.assertNotIn('unit: "MW"', c)
+         # the words are still the card's (tests/test_session266.py holds them)
+         self.assertIn('grid.slug === "us48" ? "by grid" : "not reported"', c)
+ 
+diff --git a/tests/test_session237.py b/tests/test_session237.py
+index 8a1c58d86..6152887a9 100644
+--- a/tests/test_session237.py
++++ b/tests/test_session237.py
+@@ -167,7 +167,7 @@ class ThePage(unittest.TestCase):
+         # session 299: four tabs; the Now blocks open the Mix tab, the Exchange blocks sit under the gravity shape, Ask is the panel beside every tab
+         page = src("site", "app", "grid", "page.tsx")
+         self.assertIn("<Brand>", page)
+-        for words in ("<ToolPicker label=\"Grid\"", "<ToolTabs label=\"Views\"", '<div data-grid-now="1"><NowView', '{view === "network" ? <NetworkView', "<MixView c={mix} />",
++        for words in ("<ViewTabs label=\"Grid\"", "<ToolTabs label=\"Views\"", '<div data-grid-now="1"><NowView', '{view === "network" ? <NetworkView', "<MixView c={mix} />",
+                       "<EmissionsParts focus={`eia930:${grid.ba}`} grid={grid.slug} />",  # session 1151: grid names the keyed panel "<MixClean c={mix} />", '<div className="mt-10"><ExchangeView grid={grid} /></div>', "<AskView grid={grid} question={one(sp.q) ?? \"\"} tab={view} compact />",
+                       "<GridMixParts", "<GridCleanParts", "<MixTable />", '{view === "gravity" ? (', '<aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask"', '<details className="mt-10 border-t border-rule pt-3 text-sm" data-decisions="299">'):
+             self.assertIn(words, page)
+diff --git a/tests/test_session299.py b/tests/test_session299.py
+index 24390438a..9846d06e6 100644
+--- a/tests/test_session299.py
++++ b/tests/test_session299.py
+@@ -90,7 +90,7 @@ class TheAddress(unittest.TestCase):
+ class ThePage(unittest.TestCase):
+     def test_the_picker_once_the_tabs_the_panel_and_the_decisions(self):
+         page = src("site", "app", "grid", "page.tsx")
+-        self.assertEqual(page.count("<ToolPicker "), 1)
++        self.assertEqual(page.count("<ViewTabs "), 1)   # chain 820: the grids as ViewTabs
+         self.assertEqual(page.count("<ToolTabs "), 1)
+         self.assertIn('items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))}', page)
+         for tab in ("network", "mix", "clean", "gravity"):
+diff --git a/tests/test_session502.py b/tests/test_session502.py
+index d7f7d668c..0d57a5682 100644
+--- a/tests/test_session502.py
++++ b/tests/test_session502.py
+@@ -131,7 +131,10 @@ class TheLists(unittest.TestCase):
+ class TheWiring(unittest.TestCase):
+     def test_the_lines_sit_under_the_titles(self):
+         self.assertIn("{under}", src("site", "components", "tool", "ToolPage.tsx"))
+-        self.assertIn("under={<TableLicenses tables={GRID_VIEW_TABLES[view]} />}", src("site", "app", "grid", "page.tsx"))
++        # chain 820 (look parts): the Grid's line moved from under the title into a Fold at the foot of the page
++        grid_page = src("site", "app", "grid", "page.tsx")
++        self.assertIn("<TableLicenses tables={GRID_VIEW_TABLES[view]} />", grid_page)
++        self.assertLess(grid_page.index("<Decisions />"), grid_page.index("<TableLicenses tables={GRID_VIEW_TABLES[view]} />"))
+         board = src("site", "components", "board", "BoardView.tsx")
+         self.assertLess(board.index('<h1 className="font-serif text-3xl text-accent">Price board</h1>'), board.index("data-board-licenses"))
+         view = src("site", "app", "explorer", "ercot-peak-premium", "view.tsx")
+diff --git a/tests/test_session8602.py b/tests/test_session8602.py
+index 55ca0f161..3afa9eb0d 100644
+--- a/tests/test_session8602.py
++++ b/tests/test_session8602.py
+@@ -152,7 +152,7 @@ class ThePage(unittest.TestCase):
+ 
+     def test_the_seven_grids_own_blocks_stand_as_they_were(self):
+         for words in (
+-            '<ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />',
++            '<ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view) }))} />',   # chain 820: the grids as ViewTabs, the held ones hidden from a reviewer
+             '<ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />',
+             '{view === "network" ? <NetworkView keep={keep} node={p.node} grid={grid} /> : null}',
+             '<div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>',
+@@ -172,7 +172,7 @@ class ThePage(unittest.TestCase):
+             self.assertNotIn("regions", src(*rel).replace("@/lib/regions", "").replace("lib/regions.ts", ""), rel)
+ 
+     def test_the_pickers_row_until_the_index_is_on_the_site(self):
+-        self.assertIn("<RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />", self.page)
++        self.assertIn("<RegionSelect index={index} on={null} view={view} />", self.page)   # chain 820: the regions as one Select in a Fold
+         self.assertIn('data-region-picker="absent"', self.views)
+         self.assertIn('words="not built yet"', self.views)
+         self.assertIn("site/data/regions/index.json", self.views)
+diff --git a/site/scripts/check-ask-panel.mjs b/site/scripts/check-ask-panel.mjs
+index 627d19fb4..3014fcab2 100644
+--- a/site/scripts/check-ask-panel.mjs
++++ b/site/scripts/check-ask-panel.mjs
+@@ -35,7 +35,7 @@ const code = await withBrowser(async ({ go, evaluate, wait, unlock, errors }) =>
+   // session 299: the panel sits beside every tab (the aside data-ask-side, under the tabs); no tab is named Ask
+   check(await evaluate(`(() => { const p = document.querySelector('[data-ask-panel]'); const tabs = document.querySelector('nav[data-tabs]'); const side = document.querySelector('[data-ask-side="ercot"]');
+     const pos = (el) => el.getBoundingClientRect().top + window.scrollY;
+-    return !!tabs && !!side && side.contains(p) && pos(tabs) < pos(p) && document.querySelector('nav[data-segments] a[aria-current="page"]')?.innerText.trim() === 'ERCOT'; })()`), "it is the Ask panel of the Grid tool: under the tabs, beside them, with ERCOT in view");
++    return !!tabs && !!side && side.contains(p) && pos(tabs) < pos(p) && document.querySelector('nav[data-look="view-tabs"][aria-label="Grid"] a[aria-current="page"]')?.innerText.trim() === 'ERCOT'; })()`), "it is the Ask panel of the Grid tool: under the tabs, beside them, with ERCOT in view");
+   await evaluate(`(() => { window.__asked = []; window.__replies = ${JSON.stringify(replies)}; const real = window.fetch;
+     window.fetch = async (u, o) => String(u).includes('/api/ask') ? (window.__asked.push(JSON.parse(o.body)), new Response(JSON.stringify(window.__replies[window.__asked.length - 1]) + "\\n", { status: 200, headers: { 'Content-Type': 'application/x-ndjson' } })) : real(u, o); return true; })()`);
+   const askIt = async (text, turn) => {
