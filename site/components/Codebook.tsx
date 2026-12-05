@@ -25,7 +25,8 @@ export function Codebook({ slug, full = true }: { slug: string; full?: boolean }
           <h3 className="mt-6 mb-1 text-base font-semibold">
             <code className="font-mono">{e.table}</code>
           </h3>
-          {e.row ? <p className="mb-2 text-sm">{e.row}</p> : null}
+          {/* chain 805, session 13512 (laptop audit LB24): the row sentence held to the measure */}
+          {e.row ? <p className="mb-2 max-w-[68ch] text-sm">{e.row}</p> : null}
           {/* chain 800 (session 13052, look B, Samuel's choice of 5 December 2026): drawn as the look parts' CostTable draws
               a table (docs/brand.md, section 5): no cell edges and no header band; one ink rule under the header, rule-colored
               lines between rows, none after the last; the name, the first column, the one bold one. Written here rather than
