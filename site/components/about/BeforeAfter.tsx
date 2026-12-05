@@ -24,11 +24,16 @@ const WHY: Record<string, string> = {
 // every cell of it is a figure (window 2's test of a cell, row 33, now asked of the whole column)
 const FIGURE = /^-?[\d.,]+$/;
 const allFigures = (cells: readonly unknown[]) => cells.length > 0 && cells.every((v) => FIGURE.test(String(v).trim()));
+// session 13054, from the first pictures: a published cell is a code or a stamp ("2026-11-15T08:00:00-00:00",
+// "TH_NP15_GEN-APND"), never words, so it stays on one line and the table scrolls inside its own box
+const code = (v: string) => <span className="whitespace-nowrap">{v}</span>;
 
 export function BeforeAfter() {
   const grids = (sample as { grids: Grid[] }).grids;
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" data-before-after={grids.length}>
+    // session 13054: Before above After, each the page's full width, so no table hides its last column behind a scroll at
+    // 1280 px (the two side by side cut the After table's unit and the ERCOT price)
+    <div className="grid gap-8" data-before-after={grids.length}>
       <div className="min-w-0">
         <h3 className="mb-2 text-sm font-semibold">Before</h3>
         {/* session 13050 (look B): each grid's rows in a CostTable, its name a plain line above it, no box round either;
@@ -37,7 +42,7 @@ export function BeforeAfter() {
           {grids.map((g) => {
             const idx = (KEEP[g.grid] ?? g.header).map((h) => g.header.indexOf(h)).filter((i) => i >= 0);
             const columns: CostColumn[] = idx.map((i) => ({ key: String(i), label: g.header[i], numeric: allFigures(g.rows.map((r) => r[i])) }));
-            const rows: CostRow[] = g.rows.map((r, k) => ({ key: String(k), cells: Object.fromEntries(idx.map((i) => [String(i), r[i]])) }));
+            const rows: CostRow[] = g.rows.map((r, k) => ({ key: String(k), cells: Object.fromEntries(idx.map((i) => [String(i), code(r[i])])) }));
             return (
               <div key={g.grid} className="min-w-0" data-before={g.grid}>
                 <p className="mb-1 text-sm">
@@ -58,7 +63,7 @@ export function BeforeAfter() {
           <CostTable
             caption="The same prices in the ERW's table"
             columns={[{ key: "entity", label: "entity" }, { key: "ts_utc", label: "ts_utc" }, { key: "value", label: "value", numeric: true }, { key: "unit", label: "unit" }]}
-            rows={grids.map((g) => ({ key: g.grid, cells: { entity: g.erw.entity, ts_utc: g.erw.ts_utc, value: g.erw.value, unit: g.erw.unit } }))}
+            rows={grids.map((g) => ({ key: g.grid, cells: { entity: code(g.erw.entity), ts_utc: code(g.erw.ts_utc), value: g.erw.value, unit: g.erw.unit } }))}
           />
         </div>
         <p className="mt-2 max-w-[68ch] text-sm">
