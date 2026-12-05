@@ -25,6 +25,7 @@ import { heldGridsLeftOut, heldRowsWords, keepRows, ownGrid, ownTableWords } fro
 import { THRESHOLD_NONE, ThresholdError, applyThreshold, readThreshold, type Threshold } from "./threshold";   // session 3297
 import { windowOf } from "./window";   // session 5267: whether a bounded window of a series is whole
 import { spanOutside } from "./window";   // session 6131: a period outside a table's own span
+import { publisherRepeats } from "./repeats";   // session 13522: a publisher's hours that copy the day before
 import { LONG_TEXT_NOTE, splitLongText } from "./longtext";   // session 6111: a column of prose is named, not listed
 
 // Session 35: a scoped chat (/ask?grid=<slug>): one grid's tables (docs/grids/grids.json) and its rows only, as
@@ -767,6 +768,9 @@ async function query(a: QueryArgs, scope: Scope = null): Promise<Json> {
   // which grids' rows were left out, so that an answer never says the table holds none of them
   const leftOut = a.entity ? null : heldGridsLeftOut(a.table);
   if (leftOut) out.held_grids_left_out = leftOut;
+  // session 13522 (lib/chat/repeats.ts): a series read whose newest hours copy the day before at every value read says
+  // so, from the rows already read (before a threshold keeps some), so that an answer never states placeholders as measured
+  if (shape === "series" && !family) { const rep = publisherRepeats(all); if (rep) out.publisher_repeats = rep; }
   if (newest) out.newest = newest;
   if (week) out.week = week;
   // session 5267 (lib/chat/window.ts): a window bounded by a start and an end says whether it is whole, from the rows

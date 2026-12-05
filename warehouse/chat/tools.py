@@ -44,6 +44,7 @@ import erw  # noqa: E402
 sys.path.insert(0, HERE)
 import license_hold as hold  # noqa: E402  (session 1191: the site's license hold, with ASK_HOLD=on)
 import window  # noqa: E402  (session 5267: whether a bounded window of a series is whole)
+import repeats  # noqa: E402  (session 13522: a publisher's hours that copy the day before)
 
 AGGREGATIONS = ["latest", "mean", "median", "min", "max", "percentile", "count", "sum"]
 TIME_GROUPS = ["year", "month", "day", "hour"]
@@ -884,6 +885,14 @@ def query(table, aggregation, entity=None, variable=None, start=None, end=None, 
     left_out = None if (entity or not held_on) else hold.held_grids_left_out(table)
     if left_out:
         out["held_grids_left_out"] = left_out
+    if shape == "series" and len(in_window) and "ts_utc" in in_window:
+        # session 13522 (repeats.py, as the site's lib/chat/repeats.ts): a series read whose newest hours copy the day
+        # before at every value read says so, so that an answer never states placeholders as measured
+        rep = repeats.publisher_repeats(zip(in_window["ts_utc"], in_window["value"] if "value" in in_window else [None] * len(in_window),
+                                            in_window["entity"] if "entity" in in_window else [None] * len(in_window),
+                                            in_window["variable"] if "variable" in in_window else [None] * len(in_window)))
+        if rep:
+            out["publisher_repeats"] = rep
     if shape == "series" and start and end and "ge" in bounds and "lt" in bounds:
         # session 5267 (warehouse/chat/window.py, as the site's lib/chat/window.ts): a window bounded by a start and an end
         # says whether it is whole: the steps held, the steps the window has at the table's step, the runs missing. From
