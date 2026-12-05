@@ -118,7 +118,7 @@
    "unit": ""
   }
  ],
- "why": "A 1 GW load that steps off in ERCOT's four summer peak intervals and in every hour at or above USD 1,000 per MWh gave up 5 to 15 hours of the twelve whole months 2025-11 to 2026-10, row by row, and paid USD 9.40 (LZ_SOUTH) to USD 11.57 (LZ_CPS) per MWh less all-in than a flat load at the same row. At HB_HUBAVG: USD 32.54 against 43.21, of which USD 8.62 is the four-peak transmission charge. That charge is set by the four peak intervals of summer 2025, before the twelve months, so no hour of them is given up for it: the saving assumes the load knew those four intervals in advance and was off in each, though they are known only once the summer is over. The rest of the saving is energy: every hour given up was priced at or above the strike, and all of them fell on 25 and 26 January 2026, inside one event the warehouse records, the cold of 23 January 2026 to 2 February 2026 (event cold_2026), so the energy saved is one event's, not a pattern of the year. All-in is energy over the hours the load runs, the four-peak charge at the Commission's rate, and capacity, of which ERCOT has none.",
+ "why": "A 1 GW load that steps off in ERCOT's four summer peak intervals and in every hour at or above USD 1,000 per MWh gave up 5 to 15 hours of the twelve whole months 2025-11 to 2026-10, row by row, and paid USD 9.40 (LZ_SOUTH) to USD 11.57 (LZ_CPS) per MWh less all-in than a flat load at the same row. At HB_HUBAVG: USD 32.54 against 43.21, of which USD 8.62 is the four-peak transmission charge. That charge is set by the four peak intervals of summer 2025, before the twelve months, so no hour of them is given up for it: the saving assumes the load knew those four intervals in advance and was off in each, though they are known only once the summer is over. The rest of the saving is energy: every hour given up was priced at or above the strike, and all of them fell on 25 and 26 January 2026, inside one event the warehouse records, the cold of 23 January 2026 to 2 February 2026, so the energy saved is one event's, not a pattern of the year. All-in is energy over the hours the load runs, the four-peak charge at the Commission's rate, and capacity, of which ERCOT has none.",
  "footnote": "Data: the All grids tab of \"What a datacenter pays\" (/cost-of-power?view=allgrids&profile=flexible&mw=1000), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.",
  "numbers": {
   "rows": 14,
@@ -143,14 +143,14 @@
   "lost_last_day": "2026-01-26",
   "lost_days": 2
  },
- "source_line": "Source: ERW, the All grids tab (/cost-of-power?view=allgrids&profile=flexible), from ERCOT's hourly prices and four-peak intervals and the PUCT's transmission matrix.",
+ "source_line": "Source: ERW, the All grids view of \"What a datacenter pays\", from ERCOT's hourly prices and four-peak intervals and the PUCT's transmission matrix.",
  "tables": [
   "ercot_all_hub_prices_history",
   "ercot_zone_prices_history",
   "ercot_4cp_intervals",
   "texas_transmission_matrix"
  ],
- "computed_at": "2026-12-04T21:34:00Z",
+ "computed_at": "2026-12-05T10:19:09Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
  "downloads": {
   "csv": "siting_flexible.csv",

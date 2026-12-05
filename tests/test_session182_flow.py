@@ -248,7 +248,7 @@ class WhatARequestCarries(unittest.TestCase):
         chart = text_flow("site", "components", "analysis", "FormChart.tsx")
         self.assertIn("u.searchParams.set(addressKey, f)", chart)
         self.assertIn("form === def ? <CardChart spec={spec} label={label} height={height} />", chart)   # the default form is the drawing it was
-        self.assertIn('<FindingCard card={c} formKey="form" />', text_flow("site", "app", "research", "card", "[id]", "page.tsx"))  # session 238: the page moved to site/app/research (Research, /research)
+        self.assertIn('<FindingCard card={c} formKey="form" held={filesHeld(c)} />', text_flow("site", "app", "research", "card", "[id]", "page.tsx"))  # session 238: the page moved to site/app/research (Research, /research)
         card = text_flow("site", "components", "analysis", "FindingCard.tsx")
         self.assertIn("addressKey={formKey ?? `form.${card.card_id}`}", card)
         # the renderer's frame keeps the card's own drawing and markup (render.css reads the chart's siblings): the photographs do not change

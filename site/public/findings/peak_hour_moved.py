@@ -207,7 +207,7 @@ def card(rows, params, meta):
            f"{fmt(n['ercot_last_midday_pct'], 1)} percent ({fmt(n['ercot_first_days'], 0)} and {fmt(n['ercot_last_days'], 0)} days). The most common peak hour was "
            f"{fmt(n['ercot_first_modal_hour'], 0)} in {e0} ({fmt(n['ercot_first_modal_pct'], 1)} percent of days) and {fmt(n['ercot_last_modal_hour'], 0)} in {e1} "
            f"({fmt(n['ercot_last_modal_pct'], 1)} percent).{caiso_words} A later peak is what a solar-heavy grid does to prices: the midday is cheap, the ramp after "
-           "sunset is dear. The chart compares the years; it does not separate solar from gas prices, load growth or the batteries that now arbitrage the evening.")
+           "sunset is dear. The chart compares the years; it does not separate solar from gas prices, load growth or weather.")
     foot = (f"Data: real-time prices, 15-minute, " + "; ".join(f"{w}: {spans[g]['how']}, {spans[g]['first_day']} to {spans[g]['last_day']} ({fmt(spans[g]['n_days'], 0)} local days, {spans[g]['tz']})"
                                                                for g, w, _, _, _ in GRIDS if g in spans) +
             f". A day's peak hour is the local clock hour with the highest mean of its intervals (the first hour on a tie); a day needs at least {meta['min_hours']} held hours. "
