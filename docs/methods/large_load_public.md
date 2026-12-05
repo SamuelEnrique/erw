@@ -20,7 +20,7 @@ Read in this order; the first that fits decides.
 | Third party's copy | the statements table's own `source_flag` (a conference host's, a county's, a university's copy) | not public | 4 | 5 |
 | SEC filing | the address is on EDGAR (`www.sec.gov`): an annual or quarterly report, or an earnings release or presentation furnished with a current report | **public** | 28 | 71 |
 | Regulatory filing | the address is a regulator's own docket or site: 20 state commissions and boards and FERC (the list is `REGULATORS` in the code) | **public** | 101 | 287 |
-| Read publisher's document | the address is the site of an operator whose terms session 205 read | ERCOT, CAISO: **public** (16 documents, 31 statements). PJM: needs a paid license. NYISO, ISO-NE, SPP: needs written permission | 55 | 137 |
+| Read publisher's document | the address is the site of an operator whose terms session 205 read | ERCOT, CAISO: **public**. PJM: needs a paid license. NYISO, ISO-NE, SPP: needs written permission | 55 | 137 |
 | Federal body's document | Bonneville Power Administration, the Congressional Research Service | not settled | 6 | 12 |
 | Filed document, the filer's own copy | a commission filing, tariff filing, testimony, resource plan or SEC filing by its type, read from the filer's own site | not settled | 34 | 94 |
 | Publisher's own document | anything else: a company's presentation or page, a public power body's report, a laboratory's | not settled | 73 | 190 |
@@ -75,7 +75,7 @@ Events, `event_type` `large_load_statement`, one row a figure a public document 
 
 ## What it would make public (13 October 2026)
 
-341 statements of 796, 67 entities of 113, 124 documents of 301. By basis: 239 from regulatory filings, 71 from SEC filings, 31 from ERCOT's and CAISO's own documents.
+The rows below hold 221 statements from 34 entities; the grids held for a license are not shown.
 
 | Grid | Entities | Statements | Megawatt figures | Durations | Of them a large load's wait | Newest document |
 |---|---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Today the section's block "How long a large load waits" shows stated figures for
 3. **A line of who is behind it:** "N utilities, cooperatives and commissions in the grid state a figure in a public filing", with the count of documents and the newest date.
 4. **For a region outside the seven grids** (the Southeast, Arizona, Colorado), 74 statements from 12 entities, where the page has nothing today.
 
-What it could not say from this table: anything the documents say in their own words (the stage as worded is what tells a signed agreement from a letter of intent within "not classed", 177 of the 341 rows); and nothing of New York's, Bonneville's or Alberta's measured queues.
+What it could not say from this table: anything the documents say in their own words (the stage as worded is what tells a signed agreement from a letter of intent within "not classed", 177 rows); and nothing of New York's, Bonneville's or Alberta's measured queues.
 
 ## Checks
 

@@ -11,6 +11,7 @@
 // Pure: no fs, no cookies, no fetch, so the node test (scripts/test-research-no-battery.mjs) runs it on sample rows.
 // Which reader is the internal view is read by the pages themselves (lib/researchviewer.ts).
 import { NEVER } from "@/lib/reviewer";
+import { HELD_GRID_WORD } from "@/lib/reviewer";   // chain 800, session 13060 (row LA2); the line above is pinned (tests 12405)
 import type { Analysis, ChartOfWeek, DigestChart } from "@/lib/markdown";
 
 /** Does any of these names or words match NEVER? */
@@ -28,9 +29,17 @@ export function tableShown(name: string): boolean {
   return !heldWords(name);
 }
 
-/** A weekly template, a gallery entry or a result row of the rule. */
+/** A weekly template, a gallery entry or a result row of the rule. Chain 800, session 13060 (the laptop's audit row LA2;
+ *  Samuel's ruling: held grids show "license needed", no figure of their own operator): nor one whose name or title is a
+ *  held grid's own (the gallery's watch_nyiso_reg, "NYISO regulation, day-ahead", NYISO's own prices; its file answers 404
+ *  to a reviewer, proxy.ts HELD_FILES). A template that reads several grids' tables, a held one's among them, and draws
+ *  only the open grids (peak_premium_block) is not named for one and stays. */
+// chain 800, session 13000: the templates warehouse/analysis/watch.py holds (HELD_WATCH) whose names carry no held word
+const HELD_TEMPLATES = new Set(["watch_spp_regup"]);
+
 export function templateShown(t: { template: string; title?: string; tables?: string[] }): boolean {
-  return !heldWords(t.template, t.title, t.tables ?? []);
+  if (HELD_TEMPLATES.has(t.template)) return false;
+  return !heldWords(t.template, t.title, t.tables ?? []) && !HELD_GRID_WORD.test(`${t.template} ${t.title ?? ""}`);
 }
 
 /** A week's chart of the rule: its template, title, subtitle, tables and the finding it was picked for. */

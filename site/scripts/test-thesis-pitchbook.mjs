@@ -182,6 +182,11 @@ test("a trend's chart is drawn from its own table; a row with no number is left 
   assert.equal(v.chartOf({ ...trend, table: undefined }), null);
   assert.equal(v.chartOf({ ...trend, chart: undefined }), null);
   assert.equal(v.chartOf(undefined), null);
+  // session 13514: a yearly series's "1997-01-01" labels are drawn as the year alone; any other date is kept whole
+  const yearly = { ...trend, chart: { ...trend.chart, values: [1] }, table: { columns: ["Period", "MW"], rows: [["1997-01-01", "8749"], ["1998-01-01", "29495"]] } };
+  assert.deepEqual(v.chartOf(yearly).categories, ["1997", "1998"]);
+  const monthly = { ...yearly, table: { columns: ["Period", "MW"], rows: [["1997-01-01", "8749"], ["1997-02-01", "29495"]] } };
+  assert.deepEqual(v.chartOf(monthly).categories, ["1997-01-01", "1997-02-01"]);
 });
 test("a PitchBook company is matched by the name asked, and every figure is written with its own name", () => {
   const p = pb.validatePitchbook(good(), RUN, 2026).payload;

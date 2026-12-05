@@ -319,10 +319,26 @@ No model is called again tonight.
 5. Next night, ask h16 to h20 and re-ask h03, h04 and the new placeholder's question (about USD 0.60)? Default: yes.
 6. The transmission and interconnection software showcase report names MISO, PJM and ISO New England as users of
    that software and in FERC's order of July 2025, with no figure of theirs, and names battery storage as a category of
-   the queue ("battery storage fell 32%", a national figure from its web sources; a trend titled "Solar and storage
-   dominate the queue", drawn over the solar series only). Keep it on the showcase as it is? Default: yes; your ruling
+   the queue ("battery storage fell 32%", a national figure from its web sources; "generation and storage capacity",
+   Berkeley Lab's words, in trend 3; a trend titled "Solar and storage dominate the queue", drawn over the solar series
+   only). Keep it on the showcase as it is? Default: yes; your ruling
    names the battery tools and a held grid's own figures, and this report has neither. (The nuclear report names no
    held grid and no battery; both cards' counts equal their reports.)
+7. `/terms` and `/data` now list the source registry by one rule (row 44), and that rule leaves out a publisher's own
+   battery rows too, such as CAISO's "Today's Outlook: batteries trend" (first-visit FD38, which was yours). Keep them out?
+   Default: yes, as your ruling keeps batteries out of a reviewer's view; one line in `site/lib/toolheld.ts`
+   (`registryListed`) lets them back.
+8. `/data`'s "Use the ERW in your tools" says three times that "The install lines name the ERW's code repository, which
+   this copy of the page does not link" (laptop audit LB41; the code marks it for you). Keep one line above the panels,
+   or none? Default: one line.
+9. Ask, a request made by hand with a reviewer's cookie and `grid: "pjm"` (or MISO, NYISO, ISO-NE) in its body: the
+   page does not offer it, but the route answers from EIA's tables for that grid (demand, generation, supply by month),
+   never the grid's own held tables (laptop audit LB47). Refuse a held grid's slug for a reviewer? Default: yes, refuse,
+   so a reviewer meets no held grid in Ask by any road; EIA's figures for those grids stay on the All grids tab as ruled.
+10. Ask, a publisher's battery rows inside a wider table (CAISO's "batteries' share of the evening peak" in
+   `caiso_reliability_daily`, a queue's storage projects in `energy_projects`): since row 47 a question that names a
+   battery variable, entity or filter is refused for anyone outside the internal view, but a fuel mix stays whole and
+   names storage as a fuel group (laptop audit LB46). Is that the line? Default: yes.
 
 Yours and not asked here, each kept as it is: your line of 16 November and "the data architecture" and "context
 layer" (/about FB19 to FB23, /start S18); the niche label and its example (FT22, FT23); the showcase rule (FT25);

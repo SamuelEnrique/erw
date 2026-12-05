@@ -287,7 +287,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding peak_hour_moved, THE PEAK HOUR MOVED",
-  "Computed 2026-12-04T21:41:58Z by warehouse/analysis/findings/peak_hour_moved.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-12-04T21:41:58Z by warehouse/analysis/findings/peak_hour_moved.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per grid, local year and hour of the day: the percent of the year's days whose highest hourly real-time price fell in that hour; the year's days, median peak hour, percent of days peaking 17:00 to 21:59 and 10:00 to 15:59 (repeated on each hour row); solar MW at year end",
   "A blank is a year the warehouse does not hold for that grid. Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, iso_hub_prices_history, eia860m_operating_generators, eia860m_retired_generators_all"
  ],
@@ -318,7 +318,7 @@
   "python": "peak_hour_moved.py",
   "stata": "peak_hour_moved.do"
  },
- "csv_sha256": "dab231c661d834cfb62aea4ea3d4b95a24d72e4a24fe2606079a3425cc8bf588",
+ "csv_sha256": "7016aa16ea4891c30bc122f3e5d6264d2d0c6c43c4e8aeadc043da11d29d049a",
  "statistics": {
   "session": 361,
   "round": {

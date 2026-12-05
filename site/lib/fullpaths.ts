@@ -32,8 +32,13 @@
  *  next.config.ts (no store, no index, no referrer) apply, and the page checks the internal cookie itself. */
 export const FULL_VIEW_ROOT = "/internal/full";
 
-/** The cached pages a reviewer may open whose internal view carries more (the repository's links). */
-export const FULL_VIEW_PAGES: readonly RegExp[] = [/^\/data$/, /^\/terms$/, /^\/grid\/caiso\/alerts$/, /^\/data\/methods\/[A-Za-z0-9_-]+$/];
+/** The cached pages a reviewer may open whose internal view carries more (the repository's links). Chain 800, session
+ *  13062 (the laptop's audit rows LA29 and LA48, "batteries are out"): and two files the Grid tool fetches, made once
+ *  when the site is built, whose reviewer's form leaves the storage figures out (lib/withoutstorage.ts): a balancing
+ *  authority's facts (/grid/authority/<code>) and a Network view story (/grid/story/<event>). Their internal view's
+ *  forms are route handlers under FULL_VIEW_ROOT (app/internal/full/grid/authority, app/internal/full/grid/story). */
+export const FULL_VIEW_PAGES: readonly RegExp[] = [/^\/data$/, /^\/terms$/, /^\/grid\/caiso\/alerts$/, /^\/data\/methods\/[A-Za-z0-9_-]+$/,
+  /^\/grid\/authority\/[A-Za-z0-9_-]+$/, /^\/grid\/story\/[a-z0-9_]+$/];
 
 /** The internal view's address of a page, or null when the page has no second form. A plain page path only: no file
  *  extension (a transport address keeps the page's own, narrow, answer), no escape. */

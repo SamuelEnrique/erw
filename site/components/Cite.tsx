@@ -1,4 +1,6 @@
+import type { ReactNode } from "react";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 46: no prefetch on /severance/lease
+import { Tip } from "@/components/tool/ToolPage";
 import { catalogue } from "@/lib/data";
 import { attempt } from "@/lib/supabase";
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
@@ -13,7 +15,9 @@ const LIVE_ONLY: Record<string, string> = {
 // catalogue, the source report behind each. Session 28: a table whose provenance tier is
 // model_extracted carries a short label, so a reader can tell a model's reading from a source. Session 71: while /data is
 // in review (lib/release.ts) a visitor sees each table name as plain text, with no "in review" label.
-export async function Cite({ tables, note }: { tables: string[]; note?: string }) {
+// Session 13070 (chain 800, laptop audit LA8): `tip`, when given, puts a method sentence in a hover tip after the source
+// line (components/tool/ToolPage.tsx Tip), in place of grey words printed after it; no page without it changes.
+export async function Cite({ tables, note, tip }: { tables: string[]; note?: string; tip?: { id: string; label: string; words: ReactNode } }) {
   const cat = await attempt(catalogue);
   const byName = new Map(cat.ok ? cat.data.map((r) => [r.table_name, r]) : []);
   const uniq = Array.from(new Set(tables));
@@ -52,6 +56,7 @@ export async function Cite({ tables, note }: { tables: string[]; note?: string }
         );
       })}
       {note ? <>. {note}</> : null}.
+      {tip ? <Tip label={tip.label} id={tip.id}>{tip.words}</Tip> : null}
     </p>
   );
 }

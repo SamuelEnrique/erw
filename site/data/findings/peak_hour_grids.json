@@ -953,7 +953,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding peak_hour_grids, WHEN THE DAY'S PRICE PEAKS: THREE GRIDS",
-  "Computed 2026-12-04T21:35:32Z by warehouse/analysis/findings/peak_hour_grids.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-12-04T21:35:32Z by warehouse/analysis/findings/peak_hour_grids.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per grid, local year and hour of the day: the percent of the year's days whose highest hourly real-time price fell in that hour; the year's days, median peak hour, percent of days peaking 17:00 to 21:59 and 10:00 to 15:59 (repeated on each hour row); solar MW at year end",
   "A blank is a year the warehouse does not hold for that grid; MISO and PJM are not in the file (paused, and licensed). Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, iso_hub_prices_history, eia860m_operating_generators, eia860m_retired_generators_all"
  ],
@@ -991,7 +991,7 @@
   "python": "peak_hour_grids.py",
   "stata": "peak_hour_grids.do"
  },
- "csv_sha256": "301c60481996073d86e81daaaf595ccf45bbf2851aa6a44792a58b895da79ecb",
+ "csv_sha256": "24a9246696f754dac7f7fd9c290d35f9e9a39304a45f4362c062a6c922204d4c",
  "statistics": {
   "session": 361,
   "round": {
