@@ -9,7 +9,8 @@
 // answers is shown at once, with no request; any other input goes to the route, which decides and answers the same
 // way. The box is unticked whenever the niche's words change, so it only ever speaks for the input it was ticked on.
 import { useRouter } from "next/navigation";
-import { useRef, useState, type FormEvent } from "react";
+import { Fragment, useRef, useState, type FormEvent } from "react";
+import { CONTROL, Field } from "@/components/look";
 import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, refusalWords } from "@/lib/thesis/niche";
 import { EXPECT_MIN } from "@/lib/thesis/progress";
 
@@ -88,29 +89,41 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
     }
   }
 
-  const input = "w-full border border-muted bg-white px-2 py-1.5 text-base text-ink focus:border-accent focus:outline-none sm:text-sm";
-  const chip = "border border-rule bg-white px-2 py-1 text-left text-xs text-ink hover:border-accent";
+  // chain 800 (session 13081, look B, from chain 820's wiring-thesis.patch): the box is drawn as the InputPanel is
+  // (components/look/InputPanel.tsx): each input a labelled Field with the shared CONTROL, the one cardinal button. The
+  // form keeps its own submit (busy, closed, the gate), so InputPanel's form is not used. The examples and the refusal's
+  // suggestions are one line of plain underlined words ("Try: ..."); each is still a button: it fills the field and goes
+  // nowhere. Their hover carries "!": the brand's unpressed-button rule (app/tokens.css, unlayered) would draw them ink
+  // on a fog ground under the pointer.
+  const input = `${CONTROL} focus:border-accent focus:outline-none`;
+  const chip = "inline cursor-pointer border-0 bg-transparent p-0 text-left text-ink underline decoration-rule underline-offset-2 hover:text-accent! hover:bg-transparent!";
+  const words = (list: readonly string[], kind: "example" | "suggestion") =>
+    list.map((x, i) => (
+      <Fragment key={x}>
+        {i ? ", " : null}
+        <button type="button" onClick={() => pick(x)} className={chip}
+          data-thesis-example={kind === "example" ? x : undefined} data-thesis-suggestion={kind === "suggestion" ? x : undefined}>{x}</button>
+      </Fragment>
+    ));
   const left = reviewer && reviewer.used !== null ? Math.max(0, reviewer.cap - reviewer.used) : null;
   const closed = !!reviewer && (reviewer.preview || left === 0);
   return (
-    <form onSubmit={send} className="grid gap-3" data-thesis-form="1" data-thesis-form-for={reviewer ? "reviewer" : "internal"}>
-      <label className="block min-w-0 text-sm font-medium">{NICHE_LABEL}
-        <input ref={box} name="niche" type="text" required minLength={8} maxLength={400} autoComplete="off" placeholder={NICHE_PLACEHOLDER} value={niche}
-          onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={`mt-1 ${input}`} />
-      </label>
-      <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
-      <p className="flex flex-wrap items-center gap-1.5" data-thesis-examples="1">
-        {NICHE_EXAMPLES.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-example={x}>{x}</button>)}
-      </p>
-      <div className="grid grid-cols-2 gap-3">
-        <label className="block min-w-0 text-sm font-medium">Stage
-          <input name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={`mt-1 ${input}`} />
-        </label>
-        <label className="block min-w-0 text-sm font-medium">Geography
-          <input name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={`mt-1 ${input}`} />
-        </label>
+    <form onSubmit={send} className="flex flex-col gap-4" data-thesis-form="1" data-thesis-form-for={reviewer ? "reviewer" : "internal"}>
+      <div className="flex flex-col gap-1.5">
+        <Field id="thesis-niche" label={NICHE_LABEL}>
+          <input ref={box} id="thesis-niche" name="niche" type="text" required minLength={8} maxLength={400} autoComplete="off" placeholder={NICHE_PLACEHOLDER} value={niche}
+            onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={input} />
+        </Field>
+        <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
+        <p className="m-0 text-sm leading-snug" data-thesis-examples="1">Try: {words(NICHE_EXAMPLES, "example")}</p>
       </div>
-      <button type="submit" disabled={busy || closed} className="min-h-11 border border-accent bg-accent px-4 py-2 text-sm font-semibold text-white disabled:opacity-60" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
+      <Field id="thesis-stage" label="Stage">
+        <input id="thesis-stage" name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={input} />
+      </Field>
+      <Field id="thesis-geography" label="Geography">
+        <input id="thesis-geography" name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={input} />
+      </Field>
+      <button type="submit" disabled={busy || closed} className="min-h-[44px] w-full cursor-pointer border-0 bg-accent px-4 text-sm font-medium text-white disabled:cursor-default disabled:opacity-60" data-primary="1" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
       {reviewer ? (
         <p className="text-xs" data-thesis-left={left === null ? "day" : left}>
           {reviewer.preview ? "Preview: this box starts no run."
@@ -124,9 +137,7 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
       {refusal ? (
         <div role="alert" className="border border-accent bg-white px-3 py-2 text-sm" data-thesis-refused="1">
           <p>{refusal.message}</p>
-          <p className="mt-1.5 flex flex-wrap items-center gap-1.5" data-thesis-suggestions={refusal.suggestions.length}>
-            {refusal.suggestions.map((x) => <button key={x} type="button" onClick={() => pick(x)} className={chip} data-thesis-suggestion={x}>{x}</button>)}
-          </p>
+          <p className="mt-1.5 leading-snug" data-thesis-suggestions={refusal.suggestions.length}>{words(refusal.suggestions, "suggestion")}</p>
           {reviewer ? null : (
             <label className="mt-2 flex w-fit items-center gap-1.5 text-xs text-muted">
               <input type="checkbox" checked={anyway} onChange={(e) => setAnyway(e.target.checked)} data-thesis-anyway="1" />{RUN_ANYWAY}
