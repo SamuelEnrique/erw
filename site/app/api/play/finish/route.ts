@@ -14,10 +14,11 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
-  // chain 800, session 13061 (the laptop's audit row LA10): 404 while the game is in review, but for the internal view
+  if (!sameOrigin(req)) return fail("this route answers this site's own pages", 403);   // session 177 (lib/guard.ts)
+  // chain 800, session 13061 (the laptop's audit row LA10): 404 while the game is in review, but for the internal view (after the origin check:
+  // another site's page is refused with 403 as before, scripts/check-security.mjs)
   const closed = await playClosed(req);
   if (closed) return closed;
-  if (!sameOrigin(req)) return fail("this route answers this site's own pages", 403);   // session 177 (lib/guard.ts)
   if (!allow(clientIp(req)) || !(await limited(req, "play", 30, 3600)).ok) return fail("limit reached: 30 game requests per hour; try again later", 429);
   let body: PlayBody;  // session 66: with the add-ons (Hard only), which the preset carries
   try {

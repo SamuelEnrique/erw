@@ -153,8 +153,13 @@ class LA10TheGamesRoutes(unittest.TestCase):
             r = src("site", "app", "api", "play", name, "route.ts")
             self.assertIn('import { playClosed } from "@/lib/playgate";', r)
             body = r[r.index(head) + len(head):]
-            self.assertTrue(body.lstrip().startswith("// chain 800"), name)
-            self.assertLess(body.index("const closed = await playClosed(req);"), body.index("fail("), name)
+            if name == "top":
+                self.assertTrue(body.lstrip().startswith("// chain 800"), name)
+                self.assertLess(body.index("const closed = await playClosed(req);"), body.index("fail("), name)
+            else:
+                # a POST asks the origin first (another site's page: 403, scripts/check-security.mjs), then the gate, then the limit
+                self.assertLess(body.index("if (!sameOrigin(req))"), body.index("const closed = await playClosed(req);"), name)
+                self.assertLess(body.index("const closed = await playClosed(req);"), body.index("if (!allow(clientIp(req))"), name)
             self.assertIn("if (closed) return closed;", body)
 
     def test_the_gate_is_the_internal_cookie_while_the_page_is_in_review(self):
