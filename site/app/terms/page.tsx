@@ -5,6 +5,7 @@ import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
 import { sourceLicense } from "./sourceLicense";
+import { toolHeldSource } from "@/lib/about";
 
 export const metadata: Metadata = { title: "Terms" };
 
@@ -14,7 +15,8 @@ export const metadata: Metadata = { title: "Terms" };
 // usage counts and cookies points to /privacy.
 export default function Terms() {
   const news = DOCS.sources.filter((s) => s.report.startsWith("news stories"));
-  const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories")).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  // session 12410 (window 1's reviewer walk): the battery tool's own source (erw:battery_stack) is not listed (lib/about.ts)
+  const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories") && !toolHeldSource(s.source)).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
   // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
   const verdicts = DOCS.license_verdicts ?? [];
   return (
