@@ -23,6 +23,20 @@ export function internalCookieOf(header: string | null | undefined): string | un
   return undefined;
 }
 
+/** Chain 800, session 13125 (the laptop's audit row LA84; "batteries are out"): the same gate for another route that
+ *  serves one page only. GET /api/entity answered anyone with a whole row of energy_projects (a battery unit of EIA's
+ *  list or a battery queue position among them); its one caller is the project map (/map), in review, whose own pages
+ *  only the internal view opens. A 404 with an empty body while `page` is in review and the request holds no internal
+ *  cookie; null otherwise. */
+export async function pageRouteClosed(req: Request, page: string): Promise<NextResponse | null> {
+  if (statusOf(page) === "live") return null;
+  if (await internalOk(internalCookieOf(req.headers.get("cookie")))) return null;
+  return new NextResponse(null, { status: 404, headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
+}
+
+/** The page /api/entity serves. */
+export const MAP_PAGE = "/map";
+
 /** A 404 with an empty body while the game is in review and the request holds no internal cookie; null otherwise. */
 export async function playClosed(req: Request): Promise<NextResponse | null> {
   if (statusOf(PLAY_PAGE) === "live") return null;

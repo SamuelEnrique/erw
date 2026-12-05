@@ -148,6 +148,15 @@ const words = (s) => String(s).toLowerCase().replace(/\s+/g, " ").trim();
 // next answer in the file's order takes its place (CAISO's 4-hour battery question gave way to its solar curtailment).
 export const NOT_SHOWN = { question: /batter|storage/i, answer: /batter|storage/i };
 export const namesBatteries = (q) => NOT_SHOWN.question.test(String(q.question ?? "")) || NOT_SHOWN.answer.test(String(q.answer ?? ""));
+// Chain 800, session 13120 (the portable laptop's audit of main, 5 December 2026, row LA4; Samuel's ruling "the seller's
+// tables are held"): a generator's capture rate and capture price are the seller tab's own measures, read from its table
+// merchant_revenue_monthly (app/cost-of-power/seller). ERCOT's third stored answer ("wind's capture rate at HB_HUBAVG")
+// stood on every ERCOT tab a reviewer opens. A question or an answer that says either measure, or a tool call whose own
+// input reads that table or names either measure, is not stored; the grid's next answer takes its place. A call's result
+// is not read here: a list of the warehouse's tables names merchant_revenue_monthly in answers that never read it.
+export const SELLER_WORDS = /capture[ _](rate|price)|merchant_revenue/i;
+export const namesSeller = (q) => SELLER_WORDS.test(String(q.question ?? "")) || SELLER_WORDS.test(String(q.answer ?? ""))
+  || (Array.isArray(q.trace) && q.trace.some((c) => SELLER_WORDS.test(JSON.stringify(c?.input ?? null))));
 
 /** One run's usable examples and what was left out, with why. `run` is a RUNS entry, `data` the file read. */
 export function examplesOfRun(run, data) {
@@ -159,6 +168,7 @@ export function examplesOfRun(run, data) {
     if (!labels.has(q.grid)) { why(`not one grid (${q.grid})`); continue; }
     if (!gradedRight(q)) { why(`graded ${q.verdict ?? "without a verdict"}`); continue; }
     if (namesBatteries(q)) { why("about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"); continue; }
+    if (namesSeller(q)) { why("a capture rate or capture price, the seller tab's measures from merchant_revenue_monthly, which are held (Samuel's ruling)"); continue; }
     if (!Array.isArray(q.trace)) { why("the run recorded no tool results for it"); continue; }
     const { traced, untraced } = traceFigures(q.answer, q.question, q.trace);
     if (untraced.length) { why(`a figure no tool returned: ${untraced.join(", ")}`); continue; }

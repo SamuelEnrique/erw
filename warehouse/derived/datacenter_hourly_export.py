@@ -338,7 +338,11 @@ def head_lines(rows, facts, months, run_at):
         f"hub the page shows beside the zone ({ref}); made as rt_usd_mwh is",
         f"Sentinel: {SENTINEL} in rt_usd_mwh or da_usd_mwh or hub_rt_usd_mwh means the price of that hour is not held "
         f"({n_miss['rt']} and {n_miss['da']} and {n_miss['hub']} hours in this file); such an hour is in no sum and is never filled",
-        "The page's arithmetic: a flat load pays the mean of the hourly prices held; a month counts when at least "
+        # chain 800, session 13121 (the laptop's audit row LA78): the method is named by the page's open note, an address a
+        # reader of the site can open; the repository's address and the note datacenter_pays_algorithm (shut to a
+        # reviewer, site/lib/reviewer.ts NEVER) are not written into the file. In this line, not the volatile Exported
+        # line, so that a change of it is a change of the file (same_data)
+        "The page's arithmetic (method: /data/methods/cost_of_power): a flat load pays the mean of the hourly prices held; a month counts when at least "
         f"{NEAR:.2f} of its calendar hours are held; the last twelve months are the newest twelve counted months in a row; a bad month is the month at "
         "the top tenth by cost per MWh (nearest rank) of the counted months among the 36 that end with the last twelve",
         f"Source tables (ERW; warehouse/output): {REGION} from {'; '.join(zone_tables)} (ERCOT NP4-180-ER day-ahead and NP6-785-ER real time); "
@@ -349,8 +353,7 @@ def head_lines(rows, facts, months, run_at):
         f"(sha256 {sha_of(os.path.join(HERE, 'datacenter_page.py'))[:16]}). No table is read at export",
         f"Check at export; from these rows as written: every hour's three prices are the files' own; each of {len(months)} months gives the hours held "
         f"and the sum of prices the page computes ({counted} months counted); in_last_twelve marks the page's twelve months",
-        f"Exported: {run_at} (UTC) by warehouse/derived/datacenter_hourly_export.py. Method: "
-        "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/datacenter_pays_algorithm.md",
+        f"Exported: {run_at} (UTC) by warehouse/derived/datacenter_hourly_export.py",
         "License: public. Derived by the ERW from ERCOT's public prices (https://www.ercot.com/help/terms). Wholesale energy only: no delivery; no "
         "ancillary or capacity charge; no retail margin; no tax. Not a forecast; not what any customer paid",
         f"Stata: import delimited using {CSV_NAME}; delimiter(comma) varnames({HEADER_LINES + 1}) rowrange({HEADER_LINES + 2}) stringcols(_all). "

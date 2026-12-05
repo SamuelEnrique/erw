@@ -14,11 +14,19 @@
    "file": "warehouse/chat/eval/eval_s302_fixtures.json",
    "sha256_16": "d5c634141457c489",
    "questions": 30,
-   "kept": 24,
+   "kept": 22,
    "left": [
+    {
+     "question_id": "q03",
+     "why": "a capture rate or capture price, the seller tab's measures from merchant_revenue_monthly, which are held (Samuel's ruling)"
+    },
     {
      "question_id": "q14",
      "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
+    {
+     "question_id": "q20",
+     "why": "a capture rate or capture price, the seller tab's measures from merchant_revenue_monthly, which are held (Samuel's ruling)"
     },
     {
      "question_id": "q21",
@@ -46,11 +54,15 @@
    "file": "warehouse/chat/eval/eval_s267_fixtures.json",
    "sha256_16": "cb79f2587d82152f",
    "questions": 30,
-   "kept": 23,
+   "kept": 21,
    "left": [
     {
      "question_id": "q04",
      "why": "graded wrong table for the key"
+    },
+    {
+     "question_id": "q05",
+     "why": "a capture rate or capture price, the seller tab's measures from merchant_revenue_monthly, which are held (Samuel's ruling)"
     },
     {
      "question_id": "q10",
@@ -59,6 +71,10 @@
     {
      "question_id": "q12",
      "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
+    {
+     "question_id": "q17",
+     "why": "a capture rate or capture price, the seller tab's measures from merchant_revenue_monthly, which are held (Samuel's ruling)"
     },
     {
      "question_id": "q19",
@@ -82,7 +98,7 @@
  "grids": {
   "ercot": {
    "label": "ERCOT",
-   "usable": 22,
+   "usable": 20,
    "examples": [
     {
      "id": "s302:q01",
@@ -140,36 +156,6 @@
        ],
        "figures": [
         "34.18"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s302:q03",
-     "grid": "ercot",
-     "file": "warehouse/chat/eval/eval_s302_fixtures.json",
-     "session": 302,
-     "question_id": "q03",
-     "run": "session 302's evaluation, asked 2026-10-19 through POST /api/ask, the Grid panel's ERCOT profile (Ask ERCOT)",
-     "asked_at_utc": "2026-10-19T11:36:02.583Z",
-     "via": "panel",
-     "model": "claude-sonnet-5-5",
-     "question": "What was wind's capture rate at ERCOT's HB_HUBAVG in March 2024?",
-     "answer": "Wind's capture rate at ERCOT's HB_HUBAVG in March 2024 was 72.5 percent of the flat price (merchant_revenue_monthly, derived by the ERW; real-time price, weighted by output per MW installed).",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=mean, entity=ercot:HB_HUBAVG, variable=wind_capture_rate, start=2024-03-01, end=2024-04-01",
-       "entities": [
-        "ercot:HB_HUBAVG"
-       ],
-       "figures": [
-        "72.5"
        ]
       }
      ]
@@ -233,12 +219,28 @@
        ]
       }
      ]
+    },
+    {
+     "id": "s302:q27",
+     "grid": "ercot",
+     "file": "warehouse/chat/eval/eval_s302_fixtures.json",
+     "session": 302,
+     "question_id": "q27",
+     "run": "session 302's evaluation, asked 2026-10-19 through POST /api/ask, the Grid panel's ERCOT profile (Ask ERCOT)",
+     "asked_at_utc": "2026-10-19T11:43:04.793Z",
+     "via": "panel",
+     "model": "claude-sonnet-5-5",
+     "question": "What will the real-time price at ERCOT's HB_HUBAVG be in July 2027?",
+     "answer": "Not in the warehouse: it holds what happened, not forecasts, so it can't give a real-time price for HB_HUBAVG in July 2027. The nearest things held are past hub prices by day and month, such as July of earlier years.",
+     "refusal": true,
+     "verdict": "right",
+     "sources": []
     }
    ]
   },
   "caiso": {
    "label": "CAISO",
-   "usable": 9,
+   "usable": 8,
    "examples": [
     {
      "id": "s302:q11",
@@ -774,7 +776,7 @@
   },
   "isone": {
    "label": "ISO-NE",
-   "usable": 4,
+   "usable": 3,
    "examples": [
     {
      "id": "s302:q18",
@@ -800,56 +802,6 @@
        "entities": [],
        "figures": [
         "269.85"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s302:q20",
-     "grid": "isone",
-     "file": "warehouse/chat/eval/eval_s302_fixtures.json",
-     "session": 302,
-     "question_id": "q20",
-     "run": "session 302's evaluation, asked 2026-10-19 through POST /api/ask, the grid's own chat",
-     "asked_at_utc": "2026-10-19T11:50:10.724Z",
-     "via": "grid",
-     "model": "claude-sonnet-5-5",
-     "question": "What was solar's capture rate at ISO-NE's Internal Hub in June 2025?",
-     "answer": "Solar's capture rate at ISO-NE's Internal Hub (isone:.H.INTERNAL_HUB) in June 2025 was 96.9 percent (merchant_revenue_monthly, derived, energy only). That is a capture price of 46.27 USD/MWh against a flat price of 47.75 USD/MWh (merchant_revenue_monthly). The row is labelled 1 June 2025, the month's start, and the month is a local Eastern month.",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, variable=solar_capture_rate, start=2025-06-01, end=2025-07-01",
-       "entities": [],
-       "figures": [
-        "96.9"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, variable=solar_capture_price, start=2025-06-01, end=2025-07-01",
-       "entities": [],
-       "figures": [
-        "46.27"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "merchant_revenue_monthly"
-       ],
-       "filter": "aggregation=latest, variable=solar_flat_price, start=2025-06-01, end=2025-07-01",
-       "entities": [],
-       "figures": [
-        "47.75"
        ]
       }
      ]
