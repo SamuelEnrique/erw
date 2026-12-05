@@ -213,7 +213,8 @@ def analysis_files():
 
 # chain 800, session 13060 (rows LA1 and LA2): which of them a reviewer may not read: a battery word in the path, a week
 # folder, a gallery template named for a held grid or watch_dam_awards (storage awards), the three lists, the cards' pictures
-_HELD_ANALYSIS = re.compile(r"batter|storage|seller|game|shoulder|^/analysis-files/\d{4}-W\d{2}/|^/analysis-files/gallery/(watch_nyiso_reg|watch_dam_awards)/"
+# (chain 800, session 13000: and watch_spp_regup, held by warehouse/analysis/watch.py's HELD_WATCH)
+_HELD_ANALYSIS = re.compile(r"batter|storage|seller|game|shoulder|^/analysis-files/\d{4}-W\d{2}/|^/analysis-files/gallery/(watch_nyiso_reg|watch_dam_awards|watch_spp_regup)/"
                             r"|^/analysis-files/(templates|tables|gallery/index)\.json$|^/analysis-files/findings/.*_(1080x1350|1600x900)\.png$", re.I)
 ANALYSIS_HELD = sorted(f for f in analysis_files() if _HELD_ANALYSIS.search(f))
 ANALYSIS_OPEN = sorted(f for f in analysis_files() if not _HELD_ANALYSIS.search(f))

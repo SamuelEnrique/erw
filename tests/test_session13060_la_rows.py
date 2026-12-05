@@ -91,6 +91,7 @@ ANALYSIS_HELD = ["/analysis-files/findings/batteries_lunch_1600x900.png", "/anal
                  "/analysis-files/gallery/storage_evening_peak/window=30.json", "/analysis-files/gallery/watch_battery_discharge_us/.json",
                  "/analysis-files/gallery/watch_battery_model_ercot/.json", "/analysis-files/gallery/watch_storage_buildout/.json",
                  "/analysis-files/gallery/watch_storage_buildout_ercot/.json", "/analysis-files/gallery/watch_dam_awards/.json",
+                 "/analysis-files/gallery/watch_spp_regup/.json",  # chain 800, session 13000: held by HELD_WATCH
                  "/analysis-files/2026-W45/chart_of_the_week.json", "/analysis-files/2026-W40/results.json", "/analysis-files/2026-W39/chart_email.png",
                  "/analysis-files/social/2026-W45_watch_battery_discharge_us_social_1080x1080.png",
                  "/analysis-files/social/2026-W41_watch_battery_discharge_us_caption.txt",

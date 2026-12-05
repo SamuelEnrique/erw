@@ -34,7 +34,11 @@ export function tableShown(name: string): boolean {
  *  held grid's own (the gallery's watch_nyiso_reg, "NYISO regulation, day-ahead", NYISO's own prices; its file answers 404
  *  to a reviewer, proxy.ts HELD_FILES). A template that reads several grids' tables, a held one's among them, and draws
  *  only the open grids (peak_premium_block) is not named for one and stays. */
+// chain 800, session 13000: the templates warehouse/analysis/watch.py holds (HELD_WATCH) whose names carry no held word
+const HELD_TEMPLATES = new Set(["watch_spp_regup"]);
+
 export function templateShown(t: { template: string; title?: string; tables?: string[] }): boolean {
+  if (HELD_TEMPLATES.has(t.template)) return false;
   return !heldWords(t.template, t.title, t.tables ?? []) && !HELD_GRID_WORD.test(`${t.template} ${t.title ?? ""}`);
 }
 

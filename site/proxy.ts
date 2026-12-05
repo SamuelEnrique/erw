@@ -77,14 +77,15 @@ export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i
  *     captions); every file of a week folder (<YYYY>-W<NN>/: chart_of_the_week.json, results.json and the pictures),
  *     whose page /research/<week> NEVER shuts and whose section of /research is drawn for the internal view alone; the
  *     gallery's charts of a template named for a held grid (watch_nyiso_reg: NYISO's own regulation prices, a held
- *     table, LA2) and of watch_dam_awards (ERCOT's storage awards, named so only in its title); the three lists that
+ *     table, LA2) and of watch_dam_awards (ERCOT's storage awards, named so only in its title) and watch_spp_regup (held
+ *     by warehouse/analysis/watch.py's HELD_WATCH since session 11405, its old chart file left; chain 800, session 13000); the three lists that
  *     name every template and table, battery ones among them (templates.json, tables.json, gallery/index.json: /research
  *     reads them from the content bundle on the server, never by address); and the cards' rendered pictures in
  *     findings/, the same files as FR1's above. The gallery's other charts stay open: /research's gallery fetches them.
  *   - site/public/network/story_<event>.json, the Network view's two stories, which carry EIA-930's battery megawatts by
  *     the hour and the storage table's name (LA48). The Network view reads a story at /grid/story/<event> (app/grid/story),
  *     which leaves those out for any request but the internal view's; the internal cookie still opens the files. */
-export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv|analysis-files\/.*(?:batter|storage|seller|game|shoulder).*\.[a-z0-9]+|analysis-files\/\d{4}-w\d{2}\/.*\.[a-z0-9]+|analysis-files\/gallery\/(?:(?:[^/]*[^a-z/])?(?:pjm|miso|nyiso|isone|nyis|isne)(?:[^a-z/][^/]*)?|watch_dam_awards)\/.*\.[a-z0-9]+|analysis-files\/(?:templates|tables|gallery\/index)\.json|analysis-files\/findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|network\/story_[^/]*\.json)\/*$/i;
+export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv|analysis-files\/.*(?:batter|storage|seller|game|shoulder).*\.[a-z0-9]+|analysis-files\/\d{4}-w\d{2}\/.*\.[a-z0-9]+|analysis-files\/gallery\/(?:(?:[^/]*[^a-z/])?(?:pjm|miso|nyiso|isone|nyis|isne)(?:[^a-z/][^/]*)?|watch_dam_awards|watch_spp_regup)\/.*\.[a-z0-9]+|analysis-files\/(?:templates|tables|gallery\/index)\.json|analysis-files\/findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|network\/story_[^/]*\.json)\/*$/i;
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
