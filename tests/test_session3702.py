@@ -10,6 +10,9 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTE = os.path.join(ROOT, "docs", "methods", "automated_analysis.md")
 ASSUMPTIONS = os.path.join(ROOT, "replication", "analysis", "assumptions.json")
+# session 12213 (chain 800, the owner's ruling of 4 December 2026): the rows of the cards in review moved, unchanged, to
+# the note kept with those cards; the two tables together are the file
+HELD_NOTE = os.path.join(ROOT, "docs", "methods", "automated_analysis_findings_batteries.md")
 
 
 def read(path):
@@ -28,7 +31,7 @@ class TheNote(unittest.TestCase):
             self.assertIn(title, self.note)
 
     def test_the_decisions_table_is_the_assumptions_file(self):
-        rows = {m.group(1): m.group(0) for m in re.finditer(r"^\| `(\w+)` \|.*\|$", self.note, re.M)}
+        rows = {m.group(1): m.group(0) for m in re.finditer(r"^\| `(\w+)` \|.*\|$", self.note + "\n" + read(HELD_NOTE), re.M)}
         keys = [k for k in self.a if k != "_about"]
         self.assertEqual(sorted(rows), sorted(keys))
         for k in keys:

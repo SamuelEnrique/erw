@@ -48,10 +48,27 @@ export function pagesOf(path: string): string[] {
  * demos' films are served by app/demos/media, not from site/public. A file address only: /battery/customer, a page,
  * keeps the curtain. */
 export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i;
+/** Session 12213 (chain 800, Samuel's ruling of 4 December 2026, "batteries are out"): the battery, storage, seller and
+ * game files of three shared folders, which no page a reviewer may open reads, answer 404 as the two folders above do:
+ *   - site/public/findings: the battery cards' downloads and pictures (batteries_lunch, batteries_lunch_grids,
+ *     batteries_curtailment, siting_battery_swing and their CSVs, erw_2026_*_batteries.csv), the hourly curtailment
+ *     card's CSV (erw_2026_caiso_curtailment_hourly.csv, the batteries' charging by the hour), and the library's
+ *     replication script (erw_2026_research_replication.py), which names every card's file, the battery ones among
+ *     them, and which no page links. Each battery card is shut by NEVER (/research/card/batteries_...), and /research
+ *     draws no battery card for a reviewer (lib/researchhide.ts); the other cards' files stay open.
+ *   - site/public/board/s: the price board's battery spreads (<hub>-<da|rt>-battery.json) and the storage points' basis
+ *     (ercot-nodes-storage-basis-p50.json). The board (/board) is not a reviewer's page.
+ *   - site/public/problems: the dated editions of the problem set "storage-and-taxes" (storage-and-taxes-d<N>.csv) and
+ *     networks-and-money-e4.csv, the merchant battery's question. The problem sets (/learn/problems) are not a
+ *     reviewer's pages.
+ * A file in those folders whose name carries none of the words, and is not named here, is left alone (the matcher runs
+ * there, and the rule answers "open"). */
+export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|problems\/[^/]+\/networks-and-money-e4\.csv)\/*$/i;
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
-  return CLOSED_FILES.test(plain.split(/[?#]/)[0]);
+  const p = plain.split(/[?#]/)[0];
+  return CLOSED_FILES.test(p) || HELD_FILES.test(p);
 }
 
 /** What a browser without the internal cookie is answered at a path: the page itself ("open"), the in-review page at
@@ -124,6 +141,8 @@ export async function proxy(req: NextRequest) {
 // extension is .rsc in any case: those are the transport addresses above. Session 12210 (chain 800, hostile read item
 // 10, Samuel's word of 4 December 2026): nor is a file under /seller/ or /battery/ (CLOSED_FILES above), in any case and
 // after any number of slashes, nor an address whose first part carries an escape (%73eller), which the proxy decodes.
+// Session 12213: nor a file under /findings/, /board/ or /problems/ (HELD_FILES above): the rule decides there, and
+// answers "open" for a file it does not name.
 export const config = {
-  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
+  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
 };
