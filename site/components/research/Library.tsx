@@ -81,7 +81,7 @@ export function Library({ items: every, grids: everyGrid, topics: everyTopic }: 
               </li>
             ))}
           </ol>
-          {shown.length === 0 ? <p className="index-none" data-library-none="1">No card is filed under both. Choose All in one of the two rows.</p> : null}
+          {shown.length === 0 ? <p className="index-none" data-library-none="1">No card matches both. Choose All in one row.</p> : null}
         </nav>
         <div className="index-main">
         {items.map((i) => (
