@@ -49,7 +49,7 @@ marks the row with the commit.
 | D11 | All grids | "capacity 97% above peak" | Nameplate against peak; reserve margin 11.43% | Rename; lead with reserve margin | landed 1fc5f2447 (batch 2, 4 Dec 22:58 UTC) |
 | D12 | `/cost-of-power` | "Will the power be there?" | Price spikes, not service | "How often was power scarce?" | landed 1fc5f2447 (batch 2, 4 Dec 22:58 UTC) |
 | D13 | `/cost-of-power` | "50,277 GPUs at 1.28 kW" | 1.28 gives 50,080 | Print 1.275 | landed 1fc5f2447 (batch 2, 4 Dec 22:58 UTC) |
-| D14 | `/cost-of-power`, hub row | "32.79 / USD 28.65 million" | One day short; 32.7796, 28.71 | Rebuild hub files | to mend |
+| D14 | `/cost-of-power`, hub row | "32.79 / USD 28.65 million" | One day short; 32.7796, 28.71 | Rebuild hub files | code landed f62c29a4a (5 Dec 05:12 UTC: datacenter_page.py's TypeError since 30 Nov); the page files rebuild after the daily run (note) |
 | D15 | `/cost-of-power` | "One month in ten of the 36" | 4 of 36 | "4 of the 36 months" | landed 1fc5f2447 (batch 2, 4 Dec 22:58 UTC) |
 | P1 | `/privacy` | "Two cookies exist, erw_internal and erw_view ... not used to count or follow anyone" | `erw_reviewer` (`proxy.ts` 73, until 20 Dec) counts visits and caps, unnamed | Add chain 800's draft line with the cookie, its end and use: for Samuel's yes before the switch | landed 1fc5f2447 (batch 2, 4 Dec 22:58 UTC) |
 | P2 | `/privacy` | "nobody can be followed from day to day" | Visits stored per reviewer label, daily totals kept 730 days | Say so, with the two years: for Samuel's yes | landed 1fc5f2447 (batch 2, 4 Dec 22:58 UTC) |
