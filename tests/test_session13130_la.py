@@ -8,7 +8,8 @@ Datacenters, /start and the Grid's pickers (docs/state/landing_request_window1.m
 - LA68: only the newest year of the year chart is "to date"; an earlier short year says its months.
 - LA69: the tip of "How to compare" says scenario A sets the power per GPU-hour above, not the headline.
 - LA82: /start's steps and the four smaller doors' lines are held to 68 characters a line.
-- LA83: a check of LA28's mend: the Grid's pickers are drawn from the grids a reviewer may open, on the server.
+- LA83: a check of LA28's mend: the Grid's pickers are drawn from the grids a reviewer may open, on the server; the
+  Gravity tab's table of the seven grids names a held grid without a link to its page for a reviewer (session 13131).
 - LA90: /start's Thesis words and the Run box cannot part silently: migration 041's row in the record of migrations
   applied by hand and THESIS_REVIEW_CAP move together, or this test fails.
 """
@@ -88,6 +89,14 @@ class GridPickers(unittest.TestCase):
             self.assertEqual([text[i:i + 30] for i in uses if text.startswith("GRID_CHOICES.map", i)], [], parts)
             self.assertIn("const internal = await internalRequest();", text)
 
+    def test_la83_gravity_table_hands_no_held_address(self):
+        # session 13131: the check found the Lower 48's table on the Gravity tab linking each held grid's tool page,
+        # which answers a reviewer "not found"; for a reviewer it is the grid's name in plain text, its figures kept
+        view = src("site", "components", "grid", "ExchangeView.tsx")
+        self.assertIn("const internal = await internalRequest();", view)
+        self.assertIn('internal || !HELD_GRID.test(g.slug) ? <Link key="g" href={gridHref(g.slug, "gravity")}>{g.label}</Link> : <span key="g" data-held-grid={g.slug}>{g.label}</span>,', view)
+        self.assertEqual(view.count('href={gridHref(g.slug, "gravity")}'), 1)
+
 
 class ThesisSwitch(unittest.TestCase):
     def test_la90_migration_041_and_the_constant_move_together(self):
@@ -114,6 +123,7 @@ class Words(unittest.TestCase):
         for parts in (("site", "app", "cost-of-power", "page.tsx"), ("site", "app", "cost-of-power", "LoadHeadline.tsx"),
                       ("site", "components", "look", "CostTable.tsx"), ("site", "components", "look", "YearBars.tsx"),
                       ("site", "app", "start", "page.tsx"), ("warehouse", "supabase", "README.md"),
+                      ("site", "components", "grid", "ExchangeView.tsx"),
                       ("tests", "test_session13130_la.py")):
             text = src(*parts)
             self.assertNotIn(chr(0x2014), text, parts)
