@@ -78,8 +78,19 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "sphericalinsights.com", "reportlinker.com", "kbvresearch.com", "wiseguyreports.com", "360iresearch.com",
                  "skyquestt.com", "maximizemarketresearch.com", "emergenresearch.com", "zionmarketresearch.com",
                  "credenceresearch.com", "cognitivemarketresearch.com", "straitsresearch.com", "intelmarketresearch.com",
-                 "marketreportanalytics.com", "openpr.com")
+                 "marketreportanalytics.com", "openpr.com",
+                 # sites of machine-written "statistics" and "best software" lists, with no publisher behind a figure
+                 # (a run of 5 December ranked a company "first among the best" from one of them)
+                 "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com")
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
+# A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
+# Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
+# stay readable for companies' own announcements; an address on one whose path names a market report, a forecast span
+# of years or a CAGR is dropped as a source (the search tool takes domains only, so this is done on each cited address).
+NEWSWIRES = ("globenewswire.com", "prnewswire.com", "businesswire.com", "einpresswire.com", "accessnewswire.com",
+             "newswire.com", "prweb.com")
+MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analysis|research|study|insights|trends|growth)"
+                          r"|\bcagr\b|[-_/](19|20)\d\d[-_](20)\d\d[-_/]", re.I)
 
 
 def blocked_host(url):
@@ -88,10 +99,14 @@ def blocked_host(url):
     report is ever on the list whatever the search returns."""
     try:
         import urllib.parse
-        host = (urllib.parse.urlsplit(url or "").hostname or "").lower()
+        u = urllib.parse.urlsplit(url or "")
+        host = (u.hostname or "").lower()
     except ValueError:
         return ""
-    return next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
+    hit = next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
+    if not hit and any(host == h or host.endswith("." + h) for h in NEWSWIRES) and MILL_RELEASE.search(u.path or ""):
+        hit = f"{host} (a market-report release)"
+    return hit
 
 SEARCH_USD = 10 / 1000
 # Session 30 (Part B5): the bill toward USD 1. One automatic retry per call (the SDK's default is two); at most
