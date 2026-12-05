@@ -20,7 +20,7 @@ attention_index_weekly,attention,,185,P1W,2024-12-30T00:00:00Z,2026-11-23T00:00:
 attention_story_links,none,,48,event,2026-10-05T17:03:00Z,2026-11-17T12:00:00Z,8120,48 outlets,2026-11-30T05:54:27Z,pass,public,news;datacenters,no,model_extracted
 ba_boundaries,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,71,snapshot,2026-11-19T10:37:55Z,2026-11-19T10:37:55Z,71,hifld:control_areas,2026-11-19T10:37:55Z,pass,public,power,no,derived
 ba_supply_monthly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,473,P1M,2019-01-01T00:00:00Z,2026-09-01T00:00:00Z,158503,erw:ba_supply,2026-10-02T23:03:48Z,pass,public,power,yes,derived
-ba_trade_partners,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,406,P1Y,2018-01-01T00:00:00Z,2026-01-01T00:00:00Z,5987,erw:interchange_pairs,2026-11-29T18:52:46Z,pass,public,power,yes,derived
+ba_trade_partners,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,406,P1Y,2018-01-01T00:00:00Z,2026-01-01T00:00:00Z,5987,erw:interchange_pairs,2026-12-05T19:39:49Z,pass,public,power,yes,derived
 battery_sourced_ranges,battery,,18,P1Y,2025-01-01T00:00:00Z,2025-01-01T00:00:00Z,90,nlr:atb-2025-v1,2026-10-19T12:40:18Z,pass,public,power,no,source
 battery_stack_monthly,CAISO;ERCOT,caiso;ercot,2,P1M,2018-01-01T00:00:00Z,2026-12-01T00:00:00Z,11712,erw:battery_stack,2026-12-05T15:40:46Z,pass,public,power,yes,derived
 battery_stack_review_monthly,NYISO;SPP,nyiso;spp,2,P1M,2024-09-01T00:00:00Z,2026-10-01T00:00:00Z,3744,erw:battery_stack,2026-10-04T17:20:21Z,pass,public,power,yes,derived
@@ -181,7 +181,7 @@ eia930_ba_interchange_hourly_2024,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,295,PT1
 eia930_ba_interchange_hourly_2025,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,303,PT1H,2025-01-01T00:00:00Z,2025-12-31T23:00:00Z,2588990,eia:gridmonitor/sixMonthFiles,2026-12-05T19:13:40Z,pass,public,power,no,source
 eia930_ba_interchange_hourly_2026,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,316,PT1H,2026-01-01T00:00:00Z,2026-12-04T07:00:00Z,2359173,eia:gridmonitor/sixMonthFiles,2026-12-05T19:13:40Z,pass,public,power,no,source
 eia930_ba_supply_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,70,PT1H,2018-07-01T04:00:00Z,2026-12-05T07:00:00Z,9188813,eia:gridmonitor/sixMonthFiles,2026-12-05T19:05:29Z,pass,public,power,no,source
-eia930_ba_wind_solar_hourly,BA,,49,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,5067083,eia:gridmonitor/sixMonthFiles,2026-11-29T18:27:16Z,pass,public,power,no,source
+eia930_ba_wind_solar_hourly,BA,,49,PT1H,2018-07-01T04:00:00Z,2026-12-05T07:00:00Z,5077427,eia:gridmonitor/sixMonthFiles,2026-12-05T19:10:39Z,pass,public,power,no,source
 eia930_daily_demand,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,71,P1D,2019-01-01T00:00:00Z,2026-12-04T00:00:00Z,194451,eia930:daily_demand,2026-12-05T15:49:42Z,pass,public,power,no,source
 eia930_daily_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,390,P1D,2019-01-01T00:00:00Z,2026-12-03T00:00:00Z,965177,eia930:daily_interchange,2026-12-05T15:49:22Z,pass,public,power,no,source
 eia930_daily_total_interchange,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,83,P1D,2019-01-01T00:00:00Z,2026-12-04T00:00:00Z,218329,eia930:daily_total_interchange;eia:gridmonitor/sixMonthFiles,2026-12-05T18:36:42Z,pass,public,power,no,source
@@ -195,7 +195,7 @@ eia930_more_emissions,none,,30,PT1H,2018-07-02T00:00:00Z,2026-11-27T23:00:00Z,44
 eia930_region_fuel_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-12-05T07:00:00Z,6774499,eia:gridmonitor/sixMonthFiles,2026-12-05T19:09:22Z,pass,public,power,no,derived
 eia930_region_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-12-06T07:00:00Z,3081891,eia:gridmonitor/sixMonthFiles,2026-12-05T19:05:29Z,pass,public,power,no,derived
 eia930_region_pair_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,25,PT1H,2018-07-01T04:00:00Z,2026-12-04T07:00:00Z,1830934,erw:eia930_ba_interchange_hourly,2026-12-05T19:13:40Z,pass,public,power,no,derived
-eia930_subba_demand_hourly,SUBBA,,89,PT1H,2026-08-31T00:00:00Z,2026-11-28T23:00:00Z,188293,eia:electricity/rto/region-sub-ba-data,2026-11-29T19:00:26Z,pass,public,power,no,source
+eia930_subba_demand_hourly,SUBBA,,89,PT1H,2026-09-06T00:00:00Z,2026-12-04T23:00:00Z,188514,eia:electricity/rto/region-sub-ba-data,2026-12-05T19:48:00Z,pass,public,power,no,source
 eia930_subba_demand_hourly_2019,SUBBA,,82,PT1H,2019-01-01T00:00:00Z,2019-12-31T23:00:00Z,687952,eia:electricity/rto/region-sub-ba-data,2026-10-23T02:03:15Z,pass,public,power,no,source
 eia930_subba_demand_hourly_2020,SUBBA,,82,PT1H,2020-01-01T00:00:00Z,2020-12-31T23:00:00Z,719312,eia:electricity/rto/region-sub-ba-data,2026-10-23T00:56:51Z,pass,public,power,no,source
 eia930_subba_demand_hourly_2021,SUBBA,,82,PT1H,2021-01-01T00:00:00Z,2021-12-31T23:00:00Z,710831,eia:electricity/rto/region-sub-ba-data,2026-10-22T10:45:03Z,pass,public,power,no,source
@@ -487,9 +487,9 @@ impact_tax_rules,none,,12,event,1951-09-01T00:00:00Z,2026-11-27T00:00:00Z,208,12
 ine_es_dwellings_electricity_2021,ine,,58626,P1Y,2021-01-01T00:00:00Z,2021-01-01T00:00:00Z,58626,ine_es:jaxi_tpx_59531,2026-10-25T23:50:36Z,pass,public,power,no,source
 inseed_togo_electricity_annual,inseed,,12,P1Y,2020-01-01T00:00:00Z,2024-01-01T00:00:00Z,55,inseed_tg:annuaire_2024_ch25,2026-10-24T21:13:20Z,pass,internal,power,no,source
 instat_madagascar_electricity_monthly,instat,,7,P1M,2024-07-01T00:00:00Z,2026-06-01T00:00:00Z,168,instat_mg:tbe63_table21,2026-10-24T20:42:03Z,pass,internal,power,no,source
-interchange_event_pairs,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,204,PT1H,2018-08-01T04:00:00Z,2026-08-31T04:00:00Z,13574,erw:interchange_pairs,2026-11-29T18:52:46Z,pass,public,power,yes,derived
-interchange_pair_daily,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,205,P1D,2018-07-01T00:00:00Z,2026-11-28T00:00:00Z,554926,erw:interchange_pairs,2026-11-29T18:52:46Z,pass,public,power,yes,derived
-interchange_pair_monthly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,205,P1M,2018-07-01T00:00:00Z,2026-11-01T00:00:00Z,18284,erw:interchange_pairs,2026-11-29T18:52:46Z,pass,public,power,yes,derived
+interchange_event_pairs,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,204,PT1H,2018-08-01T04:00:00Z,2026-08-31T04:00:00Z,13574,erw:interchange_pairs,2026-12-05T19:39:49Z,pass,public,power,yes,derived
+interchange_pair_daily,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,205,P1D,2018-07-01T00:00:00Z,2026-12-04T00:00:00Z,556012,erw:interchange_pairs,2026-12-05T19:39:49Z,pass,public,power,yes,derived
+interchange_pair_monthly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,205,P1M,2018-07-01T00:00:00Z,2026-12-01T00:00:00Z,18465,erw:interchange_pairs,2026-12-05T19:39:49Z,pass,public,power,yes,derived
 interconnection_agreements_by_grid,interconnection,,118,P1Y,2002-01-01T00:00:00Z,2025-01-01T00:00:00Z,438,erw:interconnection_agreements,2026-10-23T01:52:46Z,pass,public,power,yes,derived
 interconnection_agreements_signed,interconnection,,2522,snapshot,2026-10-02T09:16:25Z,2026-10-02T09:16:25Z,2522,erw:interconnection_agreements,2026-10-23T01:52:46Z,pass,public,power,no,derived
 interconnection_durations,interconnection,,3098,snapshot,2026-10-02T09:16:25Z,2026-10-02T09:16:25Z,3098,erw:interconnection_durations,2026-10-22T09:46:56Z,pass,public,power,no,derived
