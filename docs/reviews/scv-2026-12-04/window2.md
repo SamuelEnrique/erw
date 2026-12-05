@@ -319,8 +319,9 @@ No model is called again tonight.
 5. Next night, ask h16 to h20 and re-ask h03, h04 and the new placeholder's question (about USD 0.60)? Default: yes.
 6. The transmission and interconnection software showcase report names MISO, PJM and ISO New England as users of
    that software and in FERC's order of July 2025, with no figure of theirs, and names battery storage as a category of
-   the queue ("battery storage fell 32%", a national figure from its web sources; a trend titled "Solar and storage
-   dominate the queue", drawn over the solar series only). Keep it on the showcase as it is? Default: yes; your ruling
+   the queue ("battery storage fell 32%", a national figure from its web sources; "generation and storage capacity",
+   Berkeley Lab's words, in trend 3; a trend titled "Solar and storage dominate the queue", drawn over the solar series
+   only). Keep it on the showcase as it is? Default: yes; your ruling
    names the battery tools and a held grid's own figures, and this report has neither. (The nuclear report names no
    held grid and no battery; both cards' counts equal their reports.)
 
