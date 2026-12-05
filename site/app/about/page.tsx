@@ -13,7 +13,7 @@ import { PAGES } from "@/lib/pages";
 import { attempt } from "@/lib/supabase";
 
 export const revalidate = 3600;
-export const metadata: Metadata = { title: "About" };
+export const metadata: Metadata = { title: { absolute: "About the Energy Research Warehouse" } };
 
 // Chain 805 (session 12405, part C 1): the About page rewritten in the order Samuel set, "an about me page but for the
 // ERW": what the ERW is, in his line of 16 November word for word; the data architecture (his words of 23 November), as
@@ -23,11 +23,11 @@ export const metadata: Metadata = { title: "About" };
 // battery tool is named. The page as it stood until here is kept, unrouted, in app/_retired/about-original.
 
 const STEPS = [
-  { n: 1, title: "Read", line: "A connector reads the publisher's own file and keeps a copy exactly as received." },
+  { n: 1, title: "Read", line: "The ERW reads the publisher's own file and keeps a copy exactly as received." },
   { n: 2, title: "Reshape", line: "Its rows become one of three shapes, in UTC and standard units." },
-  { n: 3, title: "Check", line: "A validator checks every table. A table that fails is not published." },
+  { n: 3, title: "Check", line: "Every table is checked by code. One that fails is not published." },
   { n: 4, title: "Record", line: "Each table names its source report, the time it was read and its license." },
-  { n: 5, title: "Serve", line: "The table is versioned in the warehouse of record and loaded for the tools." },
+  { n: 5, title: "Serve", line: "The table is loaded for the tools and kept for a numbered release." },
 ];
 
 export default async function About() {
@@ -70,14 +70,14 @@ export default async function About() {
           ) : <NoData what="the live catalogue" reason={cat.ok ? "" : cat.reason} />}
           {c ? (
             <p className="mt-2 text-xs">
-              Read from the live catalogue and the source registry{c.newest ? `; the newest table was read ${new Date(c.newest).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}` : ""}.
-              <Tip label="the counts" id="about-counts">A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Publishers and reports are the outside ones these tables are read from, each publisher once; the ERW's own derivations and research, the grids whose rows are held and news outlets are left out.</Tip>
+              Counted from the site&apos;s catalogue{c.newest ? `; last updated ${new Date(c.newest).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}` : ""}.
+              <Tip label="the counts" id="about-counts">A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Rows counts every row of those tables, held rows and rows older than the site shows included. Publishers and reports are the outside ones these tables are read from, each publisher once; the ERW's own derivations and research, the grids whose rows are held and news outlets are left out.</Tip>
             </p>
           ) : null}
 
           <h3 className="mt-8 font-serif text-xl">One shape</h3>
           <p className="mb-4 mt-1 max-w-[68ch] leading-relaxed">
-            The same real-time hub price, as three grids publish it, and as one table holds it.
+            The real-time price at a trading hub, as three grids publish it and as one table holds it.
           </p>
           <BeforeAfter />
 
@@ -101,7 +101,7 @@ export default async function About() {
           {c ? (
             <p className="mt-4 max-w-[68ch] text-sm leading-relaxed" data-about-kinds="1">
               Of the {n(c.tables)} tables, {n(c.derived)} are computed by the ERW from other tables and {n(c.modelRead)} hold
-              fields a model read from filings or news. Each table says which, and the validator checks every one.
+              fields a model read from filings or news. Each table says which.
             </p>
           ) : null}
           <p className="mt-4 max-w-[68ch] text-sm leading-relaxed">
