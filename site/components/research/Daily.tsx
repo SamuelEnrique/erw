@@ -97,6 +97,7 @@ export function Daily({ approved, built }: { approved: Finding[]; built: string 
 
   const isToday = shown !== null && shown !== undefined && shown.id === ofDay?.id && shown.date === today;
   const heading = !shown ? "Today's finding" : isToday ? "Today's finding" : `The finding of ${dayWords(shown.date)}`;
+  if (!shown && !internal) return null;   // session 13503: a reader is never shown an empty frame; the library follows
   return (
     <>
       <section className="mb-10 daily-today" id="finding" aria-labelledby="finding-title" data-daily-shown={shown?.id ?? "none"} data-daily-today={today}>
@@ -112,9 +113,11 @@ export function Daily({ approved, built }: { approved: Finding[]; built: string 
             <Stage key={shown.id} f={shown} />
             <Facts f={shown} />
           </>
-        ) : (
-          <p className="daily-none" data-daily-none="1">No finding has been approved yet.</p>
-        )}
+        ) : internal ? (
+          // session 13503 (Samuel's word of 5 December 2026): the page sends a reader this part only with an approved
+          // finding to show (app/research/page.tsx `daily`); the empty frame is the internal view's alone
+          <p className="daily-none" data-daily-none="1">Internal view: nothing approved or waiting to show. A reviewer&apos;s page opens on the findings library.</p>
+        ) : null}
       </section>
 
       {others.length ? (

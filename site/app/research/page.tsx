@@ -96,6 +96,11 @@ export default async function ResearchPage() {
   // battery ones among them, and the page drops nothing it showed the internal view. Reading the cookie renders the
   // page on each request (lib/researchviewer.ts).
   const inside = await internalView();
+  // Chain 810 (session 13503, Samuel's word of 5 December 2026): no finding is shown before he approves one, and a
+  // reviewer never reads the empty frame's sentence (hostile read R3). With no approved finding of today or a day before it, a
+  // reader who is not the internal view is sent no daily part at all: the page opens on the findings library, the page
+  // index and the lead name only the library. The internal view keeps the daily part, with the findings that wait.
+  const daily = inside || approvedFindings().some((f) => f.date <= todayPacific());
   // session 315: the public tables of the live set, for the reader's form (optional there: a failed read leaves the
   // list empty and the form says so; the page is not held back for it)
   let tables: string[] = [];
@@ -159,19 +164,23 @@ export default async function ResearchPage() {
       <ToolPage>
         <div data-chart-tokens="1" data-research="1">
           <ToolHeader title="Research"
-            lead={<>
+            lead={daily ? <>
               One finding a day from the warehouse: one chart, the figure in one sentence, its table, its publisher and its data.
               Under it, the findings library by grid and topic. <Link href={METHOD}>Method note</Link>.
+            </> : <>
+              The findings library: questions put to the warehouse, each answered with one chart, its figures, its tables and
+              its data, filed by grid and topic. <Link href={METHOD}>Method note</Link>.
             </>} />
           <nav className="page-index" aria-label="On this page">
-            <a className="inline-block py-1" href="#finding">Today&apos;s finding</a>
+            {daily ? <a className="inline-block py-1" href="#finding">Today&apos;s finding</a> : null}
             {/* session 12602: the section is drawn only with a day before today's approved, so no link leads nowhere */}
             {approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? <a className="inline-block py-1" href="#before">The days before it</a> : null}
             <a className="inline-block py-1" href="#library">Findings library</a>
           </nav>
 
           {/* session 12600 (chain 810): today's finding and the days before it; the approved findings only */}
-          <Daily approved={approvedFindings()} built={todayPacific()} />
+          {/* session 13503: drawn for a reader only once an approved finding of today or before exists; else the library first */}
+          {daily ? <Daily approved={approvedFindings()} built={todayPacific()} /> : null}
 
           <ToolSection title="Findings library" id="library">
             {cards.length === 0 ? (
