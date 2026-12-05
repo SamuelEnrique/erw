@@ -43,6 +43,9 @@ export type YearBarsProps = {
   breaks?: boolean;
   /** the words on an incomplete year's bar */
   partialWords?: (b: YearBar) => string;
+  /** chain 800, session 13130 (laptop audit LA68): the words on an incomplete year's bar by year, for a server page,
+   *  which cannot hand a function to this client part; a year not named takes partialWords */
+  partialSays?: Record<string, string>;
 };
 
 export const W = 760, H = 280, PAD_X = 8, TOP = 26, BOTTOM = 30, CHAR = 6.6, NOTE_MAX = 60, BREAK_RATIO = 2;
@@ -130,8 +133,9 @@ export function notePlace(note: string, g: Geometry, n: number): number | null {
   return null;
 }
 
-export function YearBars({ id, bars, unit, label, title, highlight, note, source, fmt = two, breaks = true, partialWords = toDate }: YearBarsProps) {
+export function YearBars({ id, bars, unit, label, title, highlight, note, source, fmt = two, breaks = true, partialWords: wordsOf = toDate, partialSays }: YearBarsProps) {
   const [on, setOn] = useState<number | null>(null);
+  const partialWords = (b: YearBar) => partialSays?.[b.year] ?? wordsOf(b);
   const g = geometry(bars, fmt, partialWords, breaks);
   const hk = highlighted(bars, highlight);
   const nx = note ? notePlace(note, g, bars.length) : null;

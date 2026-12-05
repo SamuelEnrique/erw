@@ -35,7 +35,9 @@ const WIDE = ["grid", "datacenters"];
 function Steps({ d }: { d: Door }) {
   return (
     <Fold label="Try this" value={`${["no", "one", "two", "three", "four"][d.steps.length] ?? d.steps.length} steps`}>
-      <ol className="ml-5 list-decimal text-sm">
+      {/* session 13130 (laptop audit LA82): at most 68 characters a line; the doors are not in an article, so the brand's
+          measure for a list item does not reach them */}
+      <ol className="ml-5 max-w-[68ch] list-decimal text-sm">
         {d.steps.map((s) => <li key={s}>{s}</li>)}
       </ol>
     </Fold>
@@ -91,7 +93,7 @@ export default async function Start() {
             <li key={d.href} className="border-b border-rule pt-2" data-door={d.id}>
               <div className="sm:flex sm:items-baseline sm:gap-4">
                 <h2 id={`door-${d.id}`} className="m-0 font-sans! text-sm! font-medium! sm:w-40 sm:shrink-0"><Link href={d.href}>{d.title}</Link></h2>
-                <p className="text-sm">{d.line}</p>
+                <p className="max-w-[68ch] text-sm">{d.line}</p>{/* session 13130 (LA82): the brand's measure */}
               </div>
               <Steps d={d} />
             </li>

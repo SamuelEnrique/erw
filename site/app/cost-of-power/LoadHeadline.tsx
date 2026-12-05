@@ -24,6 +24,15 @@ export function GpuHourOfA({ per }: { per: number }) {
   return <>{gpuHourOf(per, s.a.gpu, s.a.pue).toFixed(4)}</>;
 }
 
+/** Chain 800, session 13130 (the laptop's audit row LA65): scenario A's power per GPU and overhead ratio, as the Fold
+ * "Power per GPU" in "Your load" states them. The Fold printed the server's two defaults whatever A held, while the
+ * headline's GPU-hour figure (GpuHourOfA) follows A; both now read A from the same place. `sentence` writes the Fold's
+ * open line, else its closed value. At the defaults the words are what the server wrote. */
+export function GpuOfA({ sentence }: { sentence?: boolean }) {
+  const { s } = useScenarios<Assumptions>();
+  return sentence ? <>{s.a.gpu} kW per GPU at an overhead ratio of {s.a.pue}</> : <>{`${s.a.gpu} kW, overhead ratio ${s.a.pue}`}</>;
+}
+
 /** The three headline numbers: scenario A's rows "Market energy", "A bad month" and "Power per GPU-hour". `foreseen`
  * is the server's own note beside the first, for the way "Your load" describes; `missing` says why a figure is not held. */
 export function LoadHeadline({ facts: f, foreseen, missing }: { facts: Facts; foreseen: ReactNode; missing: ReactNode }) {
