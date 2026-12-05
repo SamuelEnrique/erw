@@ -45,7 +45,11 @@ The steps, in order:
                     holds of 21 October empty (session 408's list, session 415's report), each page showing "license
                     needed" when read with the internal cookie, is a pass, said so
     check_routes, check_cross_checks, check_csp    node scripts/<name>.mjs <base>
-    stop            the server's process tree is stopped by its PID, then whatever still listens on the port, by PID
+    check_reviewer_payload    node scripts/check-reviewer-payload.mjs (chain 800, session 13010, Samuel's word of 5 December
+                    2026, G1 and P8): the clean copy's build started again on a free port of its own, the reviewer switch
+                    on with a token made for the run, every page a reviewer may open read four ways; a battery word or
+                    held grid's name carried and not shown, or the repository's address, fails it
+    stop          the server's process tree is stopped by its PID, then whatever still listens on the port, by PID
 
 The first failing step stops the gate (except freeze); the steps after it are written as "skip". The lines go to
 runs/land_check/<sha>.txt (appended, one run after another), each step's output to runs/land_check/<sha>/<step>.out.
@@ -77,7 +81,8 @@ ROOT = os.path.abspath(os.path.join(HERE, ".."))
 # session 1308: ask_replay, Ask's stored answers through the checks of the commit (warehouse/chat/eval/replay.py), its
 # own line after the suite (whose test_session1301 runs it too), so a check that would send back a right answer is named
 STEPS = ["freeze", "main_merged", "task_branches", "db_probe", "build_lock", "worktree", "suite", "ask_replay", "npm_ci", "build",
-         "serve", "check_values", "check_routes", "check_cross_checks", "check_csp", "stop"]
+         "serve", "check_values", "check_routes", "check_cross_checks", "check_csp",
+         "check_reviewer_payload", "stop"]   # session 13010: a reviewer's payload (site/scripts/check-reviewer-payload.mjs)
 CHECK_VALUES_TRIES = 3
 STALE_TASK_HOURS = 48   # session 589: a task/ branch quiet this long is left over, not in flight
 SUITE_MIN = 60
@@ -532,6 +537,10 @@ class Gate:
 
     def s_check_csp(self):
         return self.node_check("check_csp", "check-csp.mjs")
+
+    def s_check_reviewer_payload(self):
+        """Session 13010 (G1, P8): the script starts the built copy on a free port of its own, so the base is not used."""
+        return self.node_check("check_reviewer_payload", "check-reviewer-payload.mjs")
 
     def s_stop(self):
         if not self.server:

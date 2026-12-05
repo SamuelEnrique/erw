@@ -11,7 +11,7 @@ From the hour starting **2025-12-16T08:00:00Z** (midnight Pacific; the constant 
 | | Before the join | From the join |
 |---|---|---|
 | CO2 generated | EIA's estimate | EIA's estimate |
-| Net generation | EIA-930's | CAISO's own: every source of its supply but imports, batteries net |
+| Net generation | EIA-930's | CAISO's own: every source of its supply but imports, storage net |
 | The row's `source` | `erw:carbon_intensity` | `erw:carbon_intensity_caiso` |
 
 - **Why the CO2 stays EIA's.** CAISO's supply carries no emissions. And from the join EIA's California gas series is CAISO's own: EIA's gas CO2 over CAISO's gas MWh is 0.4049 tCO2/MWh over the 6,609 hours from the join to 2026-09-30, against EIA's own factor of 0.4051 (EIA's gas CO2 over EIA's gas generation, the 864 hours both tables held on 2026-10-03). What was wrong after the break is the denominator. The build repeats that check every run and stops if the ratio leaves the factor by more than 2 percent.
@@ -92,9 +92,7 @@ Session 80 saw that California's average day from EIA-930 sat one hour later tha
 
 | Reader | Table | What changes |
 |---|---|---|
-| `warehouse/derived/merchant_revenue.py` | `merchant_revenue_monthly` | California solar and wind, September 2024 to December 2025: solar revenue 10.3 percent lower over those 16 months (USD 45,617 to 40,916 per MW); wind 0.5 percent lower. A solar shape an hour late sold into the evening ramp. After the correction June 2025's capture price is USD 15.96 per MWh, against 15.97 on CAISO's own solar |
 | `warehouse/derived/cost_of_power.py` | `cost_of_power_monthly`, `cost_of_power_carbon` | California's load weights, November 2023 to December 2025 |
-| `warehouse/derived/shoulder_hours.py` | `shoulder_hours_monthly`, `iso:caiso` | the average day and the ranked days of those months: the shoulder now starts at the hour CAISO's own data gives |
 
 **Not corrected, and why:** `eia930_all_emissions` and the hourly carbon tables keep EIA's stamps for those months. They are EIA's rows as EIA dates them, and each intensity is a ratio within one EIA row, so its value does not change; only its hour is one late. Daily and monthly sums by Eastern or UTC day (`ba_supply_monthly`, `ai_power_regions`, `event_window_daily`) move by one hour at a day's edge and were left.
 

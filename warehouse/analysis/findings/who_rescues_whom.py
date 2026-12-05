@@ -6,10 +6,9 @@ every balancing authority EIA-930 reports, the daily net interchange (exports mi
 pairs of eia930_daily_interchange, where a positive value is power sent from the row's authority to its neighbour) is
 averaged over the event's window and over its baseline, the same calendar days 364 and 728 days earlier (the events
 method's baseline, docs/methods/events.md); the window itself comes from event_window_daily's header. EIA reports each
-pair twice, once by each side, and the two reports disagree at times (on 2021-02-15 PJM reported 432,663 MWh to MISO and
-MISO 178,851 MWh from PJM): a pair's flow here is the mean of its two sides where both are held, and the footnote says how
-often the sides differ by more than a tenth. EIA's region rows (CAL, CAR, CENT, FLA, MIDA, MIDW, NE, NW, NY, SE, SW, TEN,
-TEX, US48) are sums of authorities and are left out. An authority that
+pair twice, once by each side, and the two reports disagree at times: a pair's flow here is the mean of its two sides
+where both are held, and the footnote says how often the sides differ by more than a tenth. EIA's region rows (CAL,
+CAR, CENT, FLA, MIDA, MIDW, NE, NW, NY, SE, SW, TEN, TEX, US48) are sums of authorities and are left out. An authority that
 was a net importer on the baseline and a net exporter in the window "flipped to exporting"; the reverse "flipped to
 importing"; the rest kept their sign.
 
