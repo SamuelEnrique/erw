@@ -333,7 +333,9 @@ class Site(unittest.TestCase):
                     text = open(os.path.join(base, f), encoding="utf-8").read()
                     for use in re.findall(r"dangerouslySetInnerHTML=\{\{ __html: (\w+(?:\(render)?)", text):
                         # session 2704: the Roundup page folds render()'s own HTML (foldMore(render(...)), nothing else
-                        self.assertIn(use, ("render", "renderDigest", "foldMore(render", "renderRoundup"), os.path.join(base, f))
+                        # chain 800, session 13012 (P8): a method note's page takes the repository's links out of render()'s own
+                        # HTML (lib/repolinks.ts withoutRepoLinks: a link becomes a link here or a span, its words render()'s)
+                        self.assertIn(use, ("render", "renderDigest", "foldMore(render", "renderRoundup", "withoutRepoLinks(render"), os.path.join(base, f))
 
     def test_the_chart_library_is_pinned_by_its_hash(self):
         e = src("site", "components", "echarts.ts")

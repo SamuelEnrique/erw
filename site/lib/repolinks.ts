@@ -55,7 +55,8 @@ export function withoutRepoText(text: string): string {
 /** A rendered HTML (a method note) as a reviewer's page draws it: each link into the repository goes to the file's site
  *  page or is its words alone, in a span that keeps the file's path (data-repo-file); then any address left in its
  *  text is the file's path. */
-export function withoutRepoLinks(html: string): string {
+export function withoutRepoLinks(html: string, keep = false): string {
+  if (keep) return html;   // the internal view's form (lib/fullview.ts): the links stay
   const linked = html.replace(/<a\s([^>]*?)href="([^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (whole, pre: string, href: string, post: string, words: string) => {
     const raw = href.replace(/&amp;/g, "&");
     if (!isRepoUrl(raw)) return whole;

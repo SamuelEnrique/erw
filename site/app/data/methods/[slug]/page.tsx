@@ -25,13 +25,12 @@ export default async function Method({ params }: PageProps<"/data/methods/[slug]
   // repository (a method note's link goes to its page here, another file is its words alone) and no address of it; the
   // internal view's form, drawn at /internal/full/data/methods/<slug> for the internal cookie, keeps them
   const full = fullView();
-  const html = render(md, `docs/methods/${slug}.md`);
   return (
     <Brand>
       <p className="mb-4 text-sm">
         <Link href="/data#methods">Data</Link> / <code className="font-mono">docs/methods/{slug}.md</code>
       </p>
-      <article className="prose-erw" dangerouslySetInnerHTML={{ __html: full ? html : withoutRepoLinks(html) }} />
+      <article className="prose-erw" dangerouslySetInnerHTML={{ __html: withoutRepoLinks(render(md, `docs/methods/${slug}.md`), full) }} />
       {/* chain 630: the variables of the public tables this note documents, under what the page showed before */}
       <Codebook slug={slug} full={full} />
     </Brand>
