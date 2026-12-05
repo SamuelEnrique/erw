@@ -67,7 +67,8 @@ class TheBrowserConnectsToThisSitesProjectOnly(unittest.TestCase):
         self.assertEqual(list(a), list(b))
 
 
-GUARDS = ("internalOk(", "internalOpen(", "cookieOpens(")
+# chain 800, session 13000: internalRequest() (lib/internalview.ts, G1's /internal/full) reads the cookie through cookieOpens
+GUARDS = ("internalOk(", "internalOpen(", "cookieOpens(", "internalRequest(")
 # The three doors of the internal view: the form, its target, and the lock. None shows anything of the internal view.
 DOORS = {"/internal/open/page.tsx", "/internal/unlock/route.ts", "/internal/lock/route.ts"}
 
