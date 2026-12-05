@@ -55,7 +55,7 @@ export function RunWatch({ runId, status, note = "", requestedAt = null, started
       <p className="font-semibold">{head}</p>
       <p className="mt-0.5 text-xs">
         {since >= 1 ? `${minutesWords(since)} since Run. ` : "Just started. "}
-        A report takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes. You can leave this page and come back.
+        A report takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes. You can leave this page and come back to its address.
         {unread ? <span data-thesis-unread-state="1"> The state could not be read just now; asking again.</span> : null}
       </p>
       <div className="mt-3">

@@ -478,6 +478,10 @@ function Policy({ r }: { r: Report }) {
   );
 }
 
+/** Session 13505 (first-visit FT19, with FT12 on the strip): the stored word as a reader reads it; the stored word
+ *  itself stays in data-timing. */
+const TIMING_WORDS: Record<string, string> = { "being installed": "still in pilots", deploying: "deploying at scale" };
+
 /** Session 169: is the market still being installed or already deploying, with the evidence. */
 function Timing({ r, ctx }: { r: Report; ctx: Ctx }) {
   const t = r.timing;
@@ -485,7 +489,7 @@ function Timing({ r, ctx }: { r: Report; ctx: Ctx }) {
   const ev = arr(t.evidence);
   return (
     <>
-      <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold text-accent">{str(t.stage)}</span></p>
+      <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold text-accent">{TIMING_WORDS[str(t.stage)] ?? str(t.stage)}</span></p>
       <Fact t={t.text} ctx={ctx} />
       {ev.length ? <><H2>Evidence</H2><ul className="max-w-4xl list-disc pl-5 text-sm">{ev.map((e, i) => <li key={i}><Fact t={e} ctx={ctx} className="" /></li>)}</ul></> : null}
     </>
@@ -568,7 +572,8 @@ export function ReportTabs({ run, choice }: { run: Run; choice: Choice }) {
           return <Link key={t.id} href={hrefOf(choice, { tab: t.id })} scroll={false} aria-current={on ? "page" : undefined} data-tab={t.id} style={{ color: on ? "var(--color-surface)" : "var(--color-ink)" }} className={`-mb-px border px-2 py-1 no-underline ${on ? "border-accent bg-accent" : "border-rule bg-white hover:border-accent"}`}>{t.label}</Link>; })}
       </nav>
       <div data-thesis-tab={choice.tab}>
-        <h2 className="mb-3 font-serif text-xl text-accent">{TABS.find((t) => t.id === choice.tab)?.label}</h2>
+        {/* session 13505 (first-visit FT18): the lit tab above names it; the heading stays for screen readers */}
+        <h2 className="sr-only">{TABS.find((t) => t.id === choice.tab)?.label}</h2>
         {body[choice.tab]}
       </div>
     </section>

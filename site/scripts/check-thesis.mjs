@@ -504,7 +504,7 @@ if (!fixture) {
     }
     await go(`${base}/thesis?run=${MARKET}&tab=timing`);
     await wait(`!!document.querySelector('[data-timing]')`, 20000, "the timing tab");
-    check((await evaluate(`document.querySelector('[data-timing]').innerText`)).toLowerCase().includes("being installed"), "the Timing tab says whether the market is being installed or deploying, with its evidence");
+    check((await evaluate(`document.querySelector('[data-timing]').innerText`)).toLowerCase().includes("still in pilots") && (await evaluate(`document.querySelector('[data-timing]').dataset.timing`)) === "being installed", "the Timing tab says whether the market is still in pilots or deploying at scale (the stored word in data-timing), with its evidence");
     await go(`${base}/thesis?run=${MARKET}&tab=references`);
     await wait(`!!document.querySelector('[data-references]')`, 20000, "the references tab");
     check(await evaluate(`document.querySelectorAll('[data-reference]').length === 2 && !!document.querySelector('[data-reference="S9"] a[href^="https://www.eia.gov/"]')`), "the References tab lists every source the report cites, each with its link");
