@@ -9,7 +9,7 @@
 // answers is shown at once, with no request; any other input goes to the route, which decides and answers the same
 // way. The box is unticked whenever the niche's words change, so it only ever speaks for the input it was ticked on.
 import { useRouter } from "next/navigation";
-import { Fragment, useRef, useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { CONTROL, Field } from "@/components/look";
 import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, refusalWords } from "@/lib/thesis/niche";
 import { EXPECT_MIN } from "@/lib/thesis/progress";
@@ -93,19 +93,21 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
   // chain 800 (session 13081, look B, from chain 820's wiring-thesis.patch): the box is drawn as the InputPanel is
   // (components/look/InputPanel.tsx): each input a labelled Field with the shared CONTROL, the one cardinal button. The
   // form keeps its own submit (busy, closed, the gate), so InputPanel's form is not used. The examples and the refusal's
-  // suggestions are one line of plain underlined words ("Try: ..."); each is still a button: it fills the field and goes
-  // nowhere. Their hover carries "!": the brand's unpressed-button rule (app/tokens.css, unlayered) would draw them ink
-  // on a fog ground under the pointer.
+  // suggestions are plain underlined words after "Try:"; each is still a button: it fills the field and goes nowhere.
+  // Session 13083, from the first after-picture: in the 320 px box a button wraps as a block, so a comma between them
+  // was left alone at a line's start; they now stand one under another, no commas, each at least 24 px tall. Their
+  // hover carries "!": the brand's unpressed-button rule (app/tokens.css, unlayered) would draw them ink on a fog ground
+  // under the pointer.
   const input = `${CONTROL} focus:border-accent focus:outline-none`;
-  const chip = "inline cursor-pointer border-0 bg-transparent p-0 text-left text-ink underline decoration-rule underline-offset-2 hover:text-accent! hover:bg-transparent!";
-  const words = (list: readonly string[], kind: "example" | "suggestion") =>
-    list.map((x, i) => (
-      <Fragment key={x}>
-        {i ? ", " : null}
-        <button type="button" onClick={() => pick(x)} className={chip}
+  const chip = "min-h-6 cursor-pointer border-0 bg-transparent p-0 text-left text-ink underline decoration-muted underline-offset-2 hover:text-accent! hover:bg-transparent!";
+  const words = (list: readonly string[], kind: "example" | "suggestion") => (
+    <span className="flex min-w-0 flex-col items-start gap-0.5">
+      {list.map((x) => (
+        <button key={x} type="button" onClick={() => pick(x)} className={chip}
           data-thesis-example={kind === "example" ? x : undefined} data-thesis-suggestion={kind === "suggestion" ? x : undefined}>{x}</button>
-      </Fragment>
-    ));
+      ))}
+    </span>
+  );
   const left = reviewer && reviewer.used !== null ? Math.max(0, reviewer.cap - reviewer.used) : null;
   const closed = !!reviewer && (reviewer.preview || left === 0);
   return (
@@ -116,7 +118,7 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
             onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={input} />
         </Field>
         <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
-        <p className="m-0 text-sm leading-snug" data-thesis-examples="1">Try: {words(NICHE_EXAMPLES, "example")}</p>
+        <p className="m-0 grid grid-cols-[auto_minmax(0,1fr)] gap-x-1.5 text-sm leading-snug" data-thesis-examples="1"><span className="min-h-6 py-0.5">Try:</span>{words(NICHE_EXAMPLES, "example")}</p>
       </div>
       <Field id="thesis-stage" label="Stage">
         <input id="thesis-stage" name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={input} />

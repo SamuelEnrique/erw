@@ -227,9 +227,10 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       {/* session 13505 (first-visit FT7): with a run open, no strip (the progress box and the tabs name the seven), and
           the run comes first, so that after Run the report does not open below the first screen */}
       {/* chain 800 (session 13081, look B): the seven parts behind a Fold whose summary names them, one line under the
-          header; open, the numbered list ruled between rows (HowItWorks) */}
+          header; open, the numbered list ruled between rows (HowItWorks). It sits on the header's rule (no second rule
+          20 px under it, as the first after-picture showed) */}
       {choice.run ? null : (
-        <div className="mb-6">
+        <div className="-mt-5 mb-6 [&>details]:border-t-0">
           <Fold label="What a report covers" value={STAGE_NAMES}>
             <HowItWorks />
           </Fold>
