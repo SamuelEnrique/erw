@@ -11,6 +11,7 @@ import { DOCS } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { zoneWords } from "@/lib/gridtool";  // session 5403: MISO's hours named "EST", not "GMT-5"
+import { Fold } from "@/components/look";  // chain 800 (the Grid's look B, session 13041)
 
 // Session 237: this file holds what app/grid/page.tsx ("Grid conditions", sessions 15 to 118) drew. The Grid tool is the
 // page at /grid now (lib/gridtool.ts); its Now view draws one region's block (GridYesterday) and its Mix view the table
@@ -245,11 +246,14 @@ export async function GridYesterday({ code }: { code: string }) {
   const r = await loadConditions(ba, conditionsDay());
   return (
     <Section title={`${ba.label}: yesterday`} id={`yesterday-${ba.code}`}>
-      <p className="mb-3 max-w-3xl text-sm text-muted">
+      {/* chain 800 (the Grid's look B, session 13041): the block's grey lead, word for word, in a Fold */}
+      <div className="mb-3 max-w-3xl"><Fold label="About this block">
+      <p className="m-0 text-sm">
         Peak demand and when it came, how far <Term t="EIA" first />&apos;s day-ahead demand forecast missed, the generation mix, and the last seven
         days of demand, from EIA&apos;s Hourly Electric Grid Monitor (Form EIA-930). Days are UTC days, as EIA publishes them; the peak
         hour is also given in the <Term t="ISO" first />&apos;s local time.
       </p>
+      </Fold></div>
       <div className="mb-4 flex flex-wrap gap-3 text-xs" aria-label="Fuel colors">
         {FUELS.map((f) => (
           <span key={f.key} className="flex items-center gap-1">
@@ -300,10 +304,13 @@ export async function MixTable() {
             </tbody>
           </table>
         </div>
-        <p className="mt-1 text-xs text-muted">
+        {/* chain 800 (session 13041): the table's grey note, word for word, in a Fold */}
+        <div className="mt-3 max-w-3xl"><Fold label="About this table">
+        <p className="m-0 text-sm">
           Share of the day&apos;s net generation (MWh) by fuel. Storage can be negative when it charged more than it discharged. Blank: the region
           reports no such fuel.
         </p>
+        </Fold></div>
         <Cite tables={[GEN]} />
       </Section>
   );

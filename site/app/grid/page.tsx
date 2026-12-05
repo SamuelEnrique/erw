@@ -5,7 +5,11 @@ import { ToolHeader, ToolPage } from "@/components/tool/ToolPage";
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { GRID_VIEW_TABLES } from "@/lib/gridtables";
 import { licenseNeededTables } from "@/lib/license";
-import { ToolPicker, ToolTabs } from "@/components/tool/Choose";
+import { ToolTabs } from "@/components/tool/Choose";
+// chain 820 (look parts), applied by chain 800 (the Grid's look B, session 13041): the grids as tabs, the regions as one Select, the long grey lines into Folds
+import { Fold, ViewTabs } from "@/components/look";
+import { RegionSelect } from "@/components/grid/RegionSelect";
+import { SiteLink } from "@/components/SiteLink";
 import { AskView } from "@/components/grid/AskView";
 import { AskExamples } from "@/components/grid/AskExamples";
 import { MixTable } from "@/components/grid/Conditions";
@@ -18,7 +22,6 @@ import { GridCleanParts, GridMixParts } from "@/components/grid/YourGrid";
 import { gridOf, load } from "@/lib/grid";
 import { GRID_CHOICES, GRID_VIEWS, gridHref, gridPick } from "@/lib/gridtool";
 import { choiceOf } from "@/lib/mixpage";
-import { RegionPicker } from "@/components/grid/RegionViews";
 import { regionBy } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
@@ -117,13 +120,14 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
     <Brand>
       <ToolPage>
         <div data-grid-tool={grid.slug} data-grid-tool-view={view} data-grid-ask={p.ask ? "open" : "panel"}>
-          {/* chain 800, hostile read G4, Samuel's word of 4 December 2026: a reviewer is not drawn the battery blocks, so
-              the license line drawn for a reviewer names only the tables the view draws for one, no battery or storage table */}
-          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]}
-            under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>} />
-          <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
-          {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
-          <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />
+          {/* chain 820 (look parts), applied by chain 800 (session 13041): the tables and licenses line moved from under
+              the title to one Fold at the foot of the page (below) */}
+          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]} />
+          {/* chain 820 (look parts): the grids as the tabs they are; a reviewer's browser does not draw the held grids
+              (ViewTabs reviewerHides); each grid's full name, the old button's hover, is the tab's own title */}
+          <div className="mb-4"><ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
+          {/* session 8602: EIA's thirteen regions, under the grids; chain 820 (look parts): one Select in a Fold, the same addresses */}
+          <RegionSelect index={index} on={null} view={view} alike={alikeOf(index)} />
           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
             <div className="min-w-0">
@@ -132,7 +136,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
                 <div data-grid-view="mix">
                   {/* session 299: the Now view's blocks, the grid's latest hour, open the tab */}
                   <div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>
-                  {grid.slug === "us48" && mix.view !== "now" && mix.view !== "history" ? <p className="mb-3 max-w-3xl text-sm text-muted">This view is by grid, and the Lower 48 is not one of its grids: it opens on ERCOT. Choose grids below, or a grid above.</p> : null}
+                  {grid.slug === "us48" && mix.view !== "now" && mix.view !== "history" ? <p className="mb-3 max-w-3xl text-sm text-ink">This view is by grid, and the Lower 48 is not one of its grids: it opens on ERCOT. Choose grids below, or a grid above.</p> : null}
                   <MixView c={mix} />
                   {cfg && data ? <div className="mt-10"><GridMixParts g={cfg} d={data} /></div> : null}
                   <div className="mt-10"><MixTable /></div>
@@ -155,16 +159,35 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the block of the owner's rulings, with its
                   session and ruling numbers, is an internal note: not drawn for a reviewer */}
               <InternalOnly><Decisions /></InternalOnly>
+              {/* chain 820 (look parts), applied by chain 800 (session 13041): the tables this view reads and their licenses,
+                  moved from under the title to one Fold at the foot; its count is of the list drawn (hostile read G4: a
+                  reviewer's list holds no battery or storage table) */}
+              <div className="mt-6" data-grid-licenses={view}>
+                <InternalOnly otherwise={<Fold label="Tables and licenses" value={`${new Set(forReviewer(GRID_VIEW_TABLES[view])).size} tables`}><TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} /></Fold>}>
+                  <Fold label="Tables and licenses" value={`${new Set(GRID_VIEW_TABLES[view]).size} tables`}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></Fold>
+                </InternalOnly>
+              </div>
             </div>
             {/* session 299: Ask as a panel beside every tab: it names the grid and the tab on screen, and answers through the existing routes */}
             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side={grid.slug} data-ask-tab={view}>
               <h2 className="mb-1 font-serif text-lg text-accent" id="ask">Ask</h2>
-              <p className="mb-3 text-xs text-muted" data-ask-on-screen="1">On screen: {grid.slug === "us48" ? "the Lower 48" : grid.label}, the {tabName} tab. The answer comes only from the warehouse&apos;s tables, each number with its table.</p>
-              {/* session 502: what the panel reads and under which license (lib/chat/tools.ts refuses a held table by name, and a read of a table held by grid gives none of those grids' rows) */}
-              <p className="mb-3 text-xs leading-relaxed text-muted" data-ask-licenses={licenseNeededTables().length}>
-                Tables read, with their licenses: the public tables of the site&apos;s live set, through the panel&apos;s tools; the {licenseNeededTables().length} tables held for a license are refused by name or, for a table held by grid, read without the held grids&apos; rows.
-              </p>
               <AskView grid={grid} question={one(sp.q) ?? ""} tab={view} compact />
+              {/* chain 820 (look parts): the panel's two grey lines, under the box in one Fold. Chain 800 (session 13041):
+                  shortened by the first-visit read's G5-2 and G5-1 as its second reader changed them; the words AskView's
+                  lead and source line gave up (G5-3, G5-4, G5-6) are here, so nothing is lost */}
+              <div className="mt-3"><Fold label="About these answers">
+                <div className="flex flex-col gap-2 text-sm">
+                  <p className="m-0" data-ask-on-screen="1">On screen: {grid.slug === "us48" ? "the Lower 48" : grid.label}, the {tabName} tab.</p>
+                  {/* session 502: what the panel reads and under which license (lib/chat/tools.ts refuses a held table by name, and a read of a table held by grid gives none of those grids' rows) */}
+                  <p className="m-0" data-ask-licenses={licenseNeededTables().length}>
+                    Reads the public tables of the site&apos;s live set only, through four read-only tools; the {licenseNeededTables().length} tables held for a license, and the held grids&apos; rows of a table held by grid, are not read.
+                  </p>
+                  {/* AskView said these two for the general chats only (ERCOT's box is Ask ERCOT's, with its own words) */}
+                  {grid.slug !== "ercot" ? <p className="m-0" data-ask-rules="1">Every number in an answer comes from a query of a table, and the answer names the table. Public tables only; at most 10 questions per hour.</p> : null}
+                  {/* G5-7: the Lower 48's box is the general chat, so its link to the whole warehouse leaves the face; it is kept here */}
+                  {grid.slug === "us48" ? <p className="m-0" data-ask-whole="fold"><SiteLink href="/ask">Ask about the whole warehouse</SiteLink>: the same chat, on a page of its own.</p> : null}
+                </div>
+              </Fold></div>
               {/* session 1157: the grid's stored example answers, folded under the live box (lib/gridask.ts): no model call, no figure keyed */}
               <AskExamples grid={grid} />
             </aside>

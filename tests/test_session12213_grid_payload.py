@@ -191,7 +191,8 @@ class TheCacheIsKept(unittest.TestCase):
         # and the components that read it are reached from /grid alone, which is drawn for each request already
         for stem in ("NetworkView", "RegionViews", "Reliability", "YourGrid", "NowView", "RegionTool"):
             importers = {q for q, s in files.items() if re.search(r'from "[^"]*/' + stem + r'"', code_of(s))}
-            self.assertLessEqual(importers, allowed | {"components/grid/NowView.tsx"}, (stem, importers))
+            # chain 800 (the Grid's look B, session 13041): RegionSelect, drawn by the grid's page and RegionTool alone, draws RegionViews' absent line
+            self.assertLessEqual(importers, allowed | {"components/grid/NowView.tsx", "components/grid/RegionSelect.tsx"}, (stem, importers))
 
     def test_the_grid_page_is_drawn_for_each_request_by_its_query(self):
         p = site("app", "grid", "page.tsx")

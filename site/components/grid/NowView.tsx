@@ -14,7 +14,9 @@ import { NoData } from "@/components/NoData";
 import { Num } from "@/components/Num";
 import { ShareBar } from "@/components/ShareBar";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { HeadlineNumber, HeadlineRow, SourceLine, ToolSection, ToolTable } from "@/components/tool/ToolPage";
+import { SourceLine, Tip, ToolSection, ToolTable } from "@/components/tool/ToolPage";
+// chain 820 (look parts), applied by chain 800 (session 13041): the three figures as one HeadlineFigure, their paragraphs in a Fold
+import { Fold, HeadlineFigure } from "@/components/look";
 import { DEMAND_DAYS, daysAgo, series, type SeriesRow } from "@/lib/data";
 import { pickDemand, type DemandRow } from "@/lib/griddemand";
 import { shown } from "@/lib/format";
@@ -116,18 +118,33 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
         {cg ? <> Each MWh it generated carried <N t={CARBON} r={cg} /> kg of CO2 in the hour starting {hourOf(cg.ts_utc, tz)}, the latest EIA has estimated: its CO2 estimates come days after the hour, so this hour is older than the hour of demand named first.</> : null}
       </p>
 
-      <HeadlineRow>
-        <HeadlineNumber label="Demand" unit="MW" value={d ? <DemNum r={d} /> : <span className="text-muted">not read</span>}
-          note={d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier{weekHoliday ? ` (${weekHoliday})` : ""}: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason} />
-        {/* session 1898 (lab path fault 3 of session 1885): the unit only beside a figure; the Lower 48's card read "by grid MW" */}
-        <HeadlineNumber label={ties.length && !out ? "Net import" : "Net export"} unit={ties.length ? "MW" : undefined} value={ties.length ? netNum : <span className="text-muted">{grid.slug === "us48" ? "by grid" : "not reported"}</span>}
-          note={ties.length
-            ? <>Hour starting {hourOf(xHour, tz)}, over <Num check={`net|ties|${grid.ba}|${xHour}`} raw={ties.length}>{shown(ties.length)}</Num> ties. <Link href={gridHref(grid.slug, "gravity")}>Each neighbour</Link>.</>
-            : grid.slug === "us48" ? <>Trade between its grids cancels inside the Lower 48; its own exchange is with Canada and Mexico. <Link href={gridHref(grid.slug, "gravity")}>The exchange of each grid</Link>.</>
-              : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds; nothing stands in for it.</>} />
-        <HeadlineNumber label="Carbon intensity" unit="kg CO2/MWh" value={cg ? <N t={CARBON} r={cg} /> : <span className="text-muted">not read</span>}
-          note={cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason} />
-      </HeadlineRow>
+      {/* chain 820 (look parts, wiring-grid-mix.patch), applied by chain 800 (the Grid's look B, session 13041): the three
+          figures as one HeadlineFigure (demand the figure, the exchange and carbon its two secondary figures), their
+          paragraphs moved word for word into the Fold under it. Every figure keeps its Num and its check key (the
+          part's value takes the page's own figure part since session 13041). */}
+      <div className="mb-8" data-now-figures={grid.slug}>
+        <HeadlineFigure label="Demand" unit={d ? "MW" : ""} value={d ? <DemNum r={d} /> : "not read"}
+          secondary={[
+            // session 1898 (lab path fault 3 of session 1885): the unit only beside a figure; the Lower 48's card read "by grid MW"
+            { label: ties.length && !out ? "Net import" : "Net export", unit: ties.length ? "MW" : undefined, value: ties.length ? netNum : <span className="text-muted">{grid.slug === "us48" ? "by grid" : "not reported"}</span> },
+            { label: "Carbon intensity", unit: cg ? "kg CO2/MWh" : undefined, value: cg ? <N t={CARBON} r={cg} /> : <span className="text-muted">not read</span> },
+          ]} />
+        <div className="mt-4">
+          <Fold label="About these figures">
+            <dl className="m-0 flex max-w-3xl flex-col gap-3 text-sm">
+              <div data-now-note="demand"><dt className="font-medium">Demand</dt>
+                <dd className="m-0">{d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier{weekHoliday ? ` (${weekHoliday})` : ""}: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason}</dd></div>
+              <div data-now-note="exchange"><dt className="font-medium">{ties.length && !out ? "Net import" : "Net export"}</dt>
+                <dd className="m-0">{ties.length
+                  ? <>Hour starting {hourOf(xHour, tz)}, over <Num check={`net|ties|${grid.ba}|${xHour}`} raw={ties.length}>{shown(ties.length)}</Num> ties. <Link href={gridHref(grid.slug, "gravity")}>Each neighbour</Link>.</>
+                  : grid.slug === "us48" ? <>Trade between its grids cancels inside the Lower 48; its own exchange is with Canada and Mexico. <Link href={gridHref(grid.slug, "gravity")}>The exchange of each grid</Link>.</>
+                    : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds; nothing stands in for it.</>}</dd></div>
+              <div data-now-note="carbon"><dt className="font-medium">Carbon intensity</dt>
+                <dd className="m-0">{cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason}</dd></div>
+            </dl>
+          </Fold>
+        </div>
+      </div>
 
       {/* chain 800, hostile read G12, Samuel's word of 4 December 2026: the mix's hour is often not the hour of demand named
           above (SPP's was 17 hours older), so the heading names its own hour, from the row's timestamp. The newer hour of
@@ -139,13 +156,18 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
                 balancing authority (its region data) and each fuel comes from its fuel-type data, reported apart, so
                 the rows need not add to the total; the page says so rather than show a sum it does not hold */}
             <p className="mb-2 max-w-3xl text-sm" data-mix-total-apart="1">
-              Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation, EIA&apos;s total for the hour. EIA reports each fuel apart from that total, so the fuel rows below can add to a little more or less than it. <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
+              {/* chain 800 (the Grid's look B, session 13041): the explanation is the hover tip, word for word */}
+              Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation, EIA&apos;s total for the hour.<Tip label="the total and the fuels" id={`mix-total-apart-${grid.slug}`}>EIA reports each fuel apart from that total, so the fuel rows below can add to a little more or less than it.</Tip> <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
             </p>
             <ShareBar parts={FUELS.map((f) => ({ name: f.label, value: fuels.filter((r) => fuelOf(r.variable) === f.key).reduce((a, r) => a + r.value, 0), color: `var(--color-fuel-${f.key})` }))}
               unit="MW" ariaLabel={`${grid.label} generation by fuel, the latest hour`} file={`erw-${grid.slug}-mix-now`} />
+            {/* chain 800 (session 13041): one chart a panel: the bar is the figure; its rows, fuel by fuel, in a Fold under it,
+                every figure with its check key as before */}
             <div className="mt-3 max-w-xl">
-              <ToolTable caption={`${grid.label} net generation by fuel, the latest hour`} minWidth={280} head={["Fuel, as EIA names it", "MW"]}
-                rows={fuels.map((r) => ({ key: r.variable, cells: [fuelName(r.variable), <N key="v" t={GEN} r={r} />] }))} />
+              <Fold label="Fuel by fuel" value={`${fuels.length} rows, MW`}>
+                <ToolTable caption={`${grid.label} net generation by fuel, the latest hour`} minWidth={280} head={["Fuel, as EIA names it", "MW"]}
+                  rows={fuels.map((r) => ({ key: r.variable, cells: [fuelName(r.variable), <N key="v" t={GEN} r={r} />] }))} />
+              </Fold>
             </div>
           </>
         )}

@@ -1,4 +1,5 @@
 import { SiteLink } from "@/components/SiteLink";
+import { ViewTabs } from "@/components/look";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
 import { Legend } from "@/components/StackedArea";
 import { HOURLY_FUELS, Hourly, LATEST, MONTHLY, Missing, Monthly, Today } from "@/components/mix/Now";
@@ -41,7 +42,9 @@ function Controls({ c }: { c: Choice }) {
   const py = period.slice(0, 4);
   const allYears = Array.from({ length: Number(MIX[first].upto.slice(0, 4)) - 2018 }, (_, i) => String(2019 + i));
   return (
-    <div className="mb-5 grid gap-1.5 border-y border-rule py-2" data-controls="1">
+    // chain 800 (the Grid's look B, session 13041): the view's choices in one fog panel with a rule-colored edge, as the
+    // look parts' InputPanel draws one; the chips themselves are as they were (the reviewer's CSS keys on data-chip)
+    <div className="mb-6 grid gap-2 border border-rule bg-paper p-3" data-controls="1" role="group" aria-label="Choose what the view draws">
       {use === "compare" ? (
         <Chips label="Select grids" items={GRIDS.map((g) => { const on = c.grids.includes(g.slug); const full = !on && c.grids.length >= MAX_GRIDS;
           return { key: g.slug, label: g.name, on, off: full, title: full ? `Up to ${MAX_GRIDS} grids at once: take one off first.` : on && c.grids.length === 1 ? "The last grid stays." : undefined, href: hrefOf(c, { grids: toggled(c.grids, g.slug) }) }; })} />
@@ -144,17 +147,16 @@ async function NowView({ c }: { c: Choice }) {
 /** Session 237: the energy mix page, whole, as the Mix view of the Grid tool. */
 export function MixView({ c }: { c: Choice }) {
   return (
-    <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-mix={c.view}>
-      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-2">
+    // chain 800 (the Grid's look B, session 13041): no box inside the page's sheet (a rule above it); the mix's nine views
+    // as the look parts' ViewTabs, in place of nine boxed links with a cardinal fill: the same addresses and data-view marks
+    <div className="border-t border-rule pt-4 text-ink" data-mix={c.view}>
+      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
         <h2 className="font-serif text-3xl text-accent">Energy mix</h2>
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method, sources and gaps</SiteLink></p>
       </header>
-      <nav aria-label="Views of the mix" className="mb-3 flex flex-wrap gap-1 text-xs" data-views="1">
-        {VIEWS.map(([k, label]) => (
-          <a key={k} href={k === "clean" && c.base ? gridHref(c.base.grid, "clean") : hrefOf(c, { view: k })} aria-current={c.view === k ? "page" : undefined} data-view={k} style={{ color: c.view === k ? "var(--color-surface)" : "var(--color-ink)" }}
-            className={`border px-2 py-1 no-underline ${c.view === k ? "border-accent bg-accent" : "border-rule bg-white hover:border-accent"}`}>{label}</a>
-        ))}
-      </nav>
+      <div className="mb-4" data-views="1">
+        <ViewTabs label="Views of the mix" current={c.view} tabs={VIEWS.map(([k, label]) => ({ key: k, label, href: k === "clean" && c.base ? gridHref(c.base.grid, "clean") : hrefOf(c, { view: k }) }))} />
+      </div>
       <Controls c={c} />
       {c.view === "now" ? <NowView c={c} /> : null}
       {c.view === "day" ? <DayView c={c} /> : null}
@@ -172,8 +174,9 @@ export function MixView({ c }: { c: Choice }) {
 /** Session 237: "How clean, and when" (the mix page's view, /mix/clean until session 133), as the Clean view draws it. */
 export function MixClean({ c }: { c: Choice }) {
   return (
-    <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-mix="clean">
-      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-2">
+    // chain 800 (session 13041): no box inside the page's sheet, as MixView
+    <div className="border-t border-rule pt-4 text-ink" data-mix="clean">
+      <header className="mb-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
         <h2 className="font-serif text-3xl text-accent">How clean, and when</h2>
         <p className="text-xs text-muted"><SiteLink href={METHOD}>Method, sources and gaps</SiteLink></p>
       </header>

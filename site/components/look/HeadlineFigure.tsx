@@ -15,8 +15,10 @@ export type SecondaryFigure = {
 };
 
 export type HeadlineFigureProps = {
-  /** the figure ("47.80"); a figure the warehouse does not hold is written by the page ("not held") */
-  value: string;
+  /** the figure ("47.80"); a figure the warehouse does not hold is written by the page ("not held"). Chain 800 (the
+   *  Grid's look B, session 13041): or a page's own figure part (a Num with its check key and hover), as a secondary
+   *  figure may be, so a figure moved into the part keeps its check key */
+  value: ReactNode;
   /** its unit, in ink beside it ("USD per MWh") */
   unit: string;
   /** what the figure is, one line over it in the captions grey, as each secondary figure's label ("Market energy, last twelve months") */

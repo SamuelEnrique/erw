@@ -74,8 +74,7 @@ class Fault3TheNetExportCardHasNoUnitWithoutAFigure(unittest.TestCase):
         # chain 800 (the Grid's look B, session 13041, from wiring-grid-mix.patch): the card is a secondary figure of
         # HeadlineFigure, one object on one line, so the pin reads that line
         i = s.index('{ label: ties.length && !out ? "Net import" : "Net export"')
-        return s[i:s.index("
-", i)]
+        return s[i:s.index(chr(10), i)]
 
     def test_the_unit_follows_the_figure(self):
         c = self.card()
