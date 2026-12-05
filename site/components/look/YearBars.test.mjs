@@ -38,6 +38,15 @@ test("the incomplete year is hatched and says so in words on its bar", () => {
   assert.equal(Y.toDate({ year: "2026" }), "2026, to date");
 });
 
+// chain 800, session 13130 (laptop audit LA68): a server page names the words of each short year, as only the newest is to date
+test("partialSays names a short year's words by year; a year it does not name keeps partialWords", () => {
+  const short = [{ year: "2023", value: 30, months: 6 }, ...bars.slice(3)];
+  const html = draw({ bars: short, partialSays: { "2023": "2023, 6 of 12 months" } });
+  assert.ok(words(html).includes("6 of 12 months"), "the first year's words");
+  assert.match(html, /data-partial-words="1"[^>]*>(2026, to date|<tspan[^>]*>2026,<\/tspan><tspan[^>]*>to date<\/tspan>)<\/text>/);
+  assert.doesNotMatch(html, />2023, to date</);
+});
+
 test("with twelve years the words stand above the figure on two lines, inside the drawing", () => {
   const twelve = Array.from({ length: 12 }, (_, i) => ({ year: String(2015 + i), value: i === 11 ? 12 : 30 + (i % 5) * 2, ...(i === 11 ? { months: 11 } : {}) }));
   const html = render(h(Y.YearBars, { id: "w", bars: twelve, unit: "USD/MWh", label: "L" }));

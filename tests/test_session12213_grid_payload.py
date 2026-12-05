@@ -203,6 +203,11 @@ class TheCacheIsKept(unittest.TestCase):
         # fold the storage group into Other for any request but the internal view's; both are drawn by /grid alone
         # (NowView by the grid's page, Conditions by the page and NowView), which is drawn for each request already
         allowed = allowed | {"components/grid/NowView.tsx", "components/grid/Conditions.tsx"}
+        # chain 800, session 13131 (the laptop's audit row LA83, a check of LA28's mend): the Gravity tab's table of the seven
+        # grids names a held grid without a link to its page for any request but the internal view's; ExchangeView is drawn
+        # by the grid's page alone, which is drawn for each request already
+        allowed = allowed | {"components/grid/ExchangeView.tsx"}
+        self.assertEqual({q for q, s in files.items() if re.search(r'from "[^"]*/ExchangeView"', code_of(s))}, {"app/grid/page.tsx"})
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)
         # and the components that read it are reached from /grid alone, which is drawn for each request already

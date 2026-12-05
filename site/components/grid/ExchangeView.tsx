@@ -23,6 +23,10 @@ import { HOURLY, attempt } from "@/lib/supabase";
 // in its hover tip; the operators abroad not called balancing authorities
 import { GridNote } from "@/components/grid/GridNote";
 import { Tip } from "@/components/tool/ToolPage";
+// chain 800, session 13131 (the laptop's audit row LA83, a check of LA28's mend): a held grid's tool answers a reviewer
+// "not found", so the table below names it in plain text for a reviewer, with no address of its page; its EIA figures stay
+import { internalRequest } from "@/lib/internalview";
+import { HELD_GRID } from "@/lib/reviewer";
 
 const committed = snapJson as unknown as Snapshot;
 const hourName = (t: string) => `${t.slice(0, 10)} ${t.slice(11, 13)}:00 UTC`;
@@ -43,6 +47,7 @@ export async function ExchangeView({ grid }: { grid: GridChoice }) {
     const net = netExports(snap, hour);
     const top = topExporter(snap, hour);
     const isos = GRID_CHOICES.filter((g) => g.slug !== "us48" && net.has(g.ba));
+    const internal = await internalRequest();
     return (
       <div data-grid-view="exchange">
         <p className="mb-6 max-w-3xl text-base leading-relaxed">
@@ -53,7 +58,7 @@ export async function ExchangeView({ grid }: { grid: GridChoice }) {
         <ToolSection title="The seven grids, that hour">
           <ToolTable caption="Net import of the seven grids in the hour" minWidth={360} head={["Grid", "Net import, MW", "Ties reporting"]}
             rows={isos.map((g) => ({ key: g.slug, cells: [
-              <Link key="g" href={gridHref(g.slug, "gravity")}>{g.label}</Link>,
+              internal || !HELD_GRID.test(g.slug) ? <Link key="g" href={gridHref(g.slug, "gravity")}>{g.label}</Link> : <span key="g" data-held-grid={g.slug}>{g.label}</span>,
               <Num key="n" check={`net|import|${g.ba}|${hour}`} raw={-net.get(g.ba)! || 0}>{shown(-net.get(g.ba)! || 0)}</Num>,
               <Num key="t" check={`net|ties|${g.ba}|${hour}`} raw={tiesAt(snap, g.ba, hour).length}>{shown(tiesAt(snap, g.ba, hour).length)}</Num>,
             ] }))} />
