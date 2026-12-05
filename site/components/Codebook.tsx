@@ -2,6 +2,7 @@
 // (warehouse/metadata/variables/, drawn into site/data/codebook_methods.json by warehouse/codebook/build_docs.py --site).
 // Public tables only. At 768 px and wider a table; narrower, one block a column, so the page never scrolls sideways.
 import codebook from "@/data/codebook_methods.json";
+import { withoutRepoText } from "@/lib/repolinks";
 
 type Entry = { table: string; row: string; read: string; columns: [string, string, string, string, string][] };
 const BOOK = codebook as unknown as Record<string, Entry[]>;
@@ -10,8 +11,11 @@ export function codebookFor(slug: string): Entry[] {
   return BOOK[slug] ?? [];
 }
 
-export function Codebook({ slug }: { slug: string }) {
-  const entries = codebookFor(slug);
+/** Chain 800, session 13012 (P8): `full` false (a reviewer's form of a method note, lib/fullpaths.ts) writes every address
+ *  of the repository in the codebook (a derived table's source_url) as the file's path (lib/repolinks.ts). */
+export function Codebook({ slug, full = true }: { slug: string; full?: boolean }) {
+  const raw = codebookFor(slug);
+  const entries = full ? raw : raw.map((e) => ({ ...e, row: withoutRepoText(e.row), columns: e.columns.map((c) => c.map(withoutRepoText) as Entry["columns"][number]) }));
   if (!entries.length) return null;
   return (
     <section className="mt-10" aria-labelledby="codebook-heading" data-codebook>
@@ -21,27 +25,32 @@ export function Codebook({ slug }: { slug: string }) {
           <h3 className="mt-6 mb-1 text-base font-semibold">
             <code className="font-mono">{e.table}</code>
           </h3>
-          {e.row ? <p className="mb-2 text-sm">{e.row}</p> : null}
-          <table className="hidden w-full border-collapse text-sm md:table">
+          {/* chain 805, session 13512 (laptop audit LB24): the row sentence held to the measure */}
+          {e.row ? <p className="mb-2 max-w-[68ch] text-sm">{e.row}</p> : null}
+          {/* chain 800 (session 13052, look B, Samuel's choice of 5 December 2026): drawn as the look parts' CostTable draws
+              a table (docs/brand.md, section 5): no cell edges and no header band; one ink rule under the header, rule-colored
+              lines between rows, none after the last; the name, the first column, the one bold one. Written here rather than
+              with CostTable, whose header is words only: the Values header keeps its hover (the day the values were read). */}
+          <table className="hidden w-full border-collapse text-sm leading-[1.5] text-ink md:table">
             <thead>
-              <tr className="bg-panel text-left">
-                <th className="border border-rule px-2 py-1">Name</th>
-                <th className="border border-rule px-2 py-1">Label</th>
-                <th className="border border-rule px-2 py-1">Unit</th>
-                <th className="border border-rule px-2 py-1">Type</th>
-                <th className="border border-rule px-2 py-1">
+              <tr className="h-[34px] border-b border-ink text-left">
+                <th scope="col" className="pb-1.5 pr-6 align-bottom text-xs font-normal text-muted">Name</th>
+                <th scope="col" className="pb-1.5 pr-6 align-bottom text-xs font-normal text-muted">Label</th>
+                <th scope="col" className="pb-1.5 pr-6 align-bottom text-xs font-normal text-muted">Unit</th>
+                <th scope="col" className="pb-1.5 pr-6 align-bottom text-xs font-normal text-muted">Type</th>
+                <th scope="col" className="pb-1.5 align-bottom text-xs font-normal text-muted">
                   <span title={e.read ? `Read from the table on ${e.read}` : undefined}>Values</span>
                 </th>
               </tr>
             </thead>
             <tbody>
-              {e.columns.map(([name, label, unit, type, values]) => (
-                <tr key={name} className="align-top">
-                  <td className="whitespace-nowrap border border-rule px-2 py-1"><code className="font-mono [overflow-wrap:normal]">{name}</code></td>
-                  <td className="border border-rule px-2 py-1">{label}</td>
-                  <td className="border border-rule px-2 py-1">{unit}</td>
-                  <td className="border border-rule px-2 py-1">{type}</td>
-                  <td className="border border-rule px-2 py-1 [overflow-wrap:anywhere]">{values}</td>
+              {e.columns.map(([name, label, unit, type, values], k) => (
+                <tr key={name} className={`h-[34px] align-top ${k === e.columns.length - 1 ? "" : "border-b border-rule"}`}>
+                  <td className="whitespace-nowrap py-1.5 pr-6 font-semibold"><code className="font-mono [overflow-wrap:normal]">{name}</code></td>
+                  <td className="py-1.5 pr-6">{label}</td>
+                  <td className="py-1.5 pr-6">{unit}</td>
+                  <td className="py-1.5 pr-6">{type}</td>
+                  <td className="py-1.5 [overflow-wrap:anywhere]">{values}</td>
                 </tr>
               ))}
             </tbody>

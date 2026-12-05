@@ -5,7 +5,17 @@ import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
 import { sourceLicense } from "./sourceLicense";
-import { toolHeldSource } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set)
+import { registryListed } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set); session 13516 (LB35): the one rule with /data
+import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
+import { repoHref } from "@/lib/repolinks";
+import { NEVER } from "@/lib/reviewer";  // an import-free module (test 408)
+
+// Chain 805, session 13512 (laptop audit LB7): a report's link to a method note the site shuts to a reviewer (NEVER on
+// /data/methods/<slug>) is not drawn; the report is printed as words.
+function shutNote(url: string): boolean {
+  const m = /\/docs\/methods\/([^/#?]+)\.md/.exec(url);
+  return !!m && NEVER.test(`/data/methods/${m[1]}`);
+}
 
 export const metadata: Metadata = { title: "Terms" };
 
@@ -16,9 +26,17 @@ export const metadata: Metadata = { title: "Terms" };
 export default function Terms() {
   const news = DOCS.sources.filter((s) => s.report.startsWith("news stories"));
   // session 12410 (window 1's reviewer walk): the battery tool's own source (erw:battery_stack) is not listed (lib/about.ts)
-  const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories") && !toolHeldSource(s.source)).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  // chain 805, session 13512 (laptop audit LB7, LB10): nor a battery, storage or shoulder-hours source, nor the seller's
+  // (lib/toolheld.ts heldRegistryRow); session 13516 (LB35): nor the ERW's own model usage, by the one rule /data reads
+  // (lib/toolheld.ts registryListed), so that the two pages count the same rows
+  const data = DOCS.sources.filter(registryListed).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
   // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
   const verdicts = DOCS.license_verdicts ?? [];
+  // chain 800, session 13012 (Samuel's word of 5 December 2026, P8: no repository link in a reviewer's view): the page is
+  // built without the repository's links (a derived table's report goes to its method note on this site, or is unlinked)
+  // and without the line naming the repository; the internal view's form keeps both (lib/fullpaths.ts)
+  const full = fullView();
+  const reportHref = (u: string | null | undefined) => (u ? (full ? u : repoHref(u)) : null);
   return (
     <Brand>
     <article className="max-w-4xl">
@@ -56,8 +74,9 @@ export default function Terms() {
           from others takes the most restrictive license among them. A source is marked <strong>license needed</strong> when
           its publisher&apos;s own terms ask for written permission that is not yet recorded
           (<code className="font-mono">warehouse/metadata/license_verdicts.csv</code>): the site does not show its figures
-          until that permission is recorded. The {data.length} data sources in the registry
-          (<code className="font-mono">warehouse/metadata/sources.csv</code>):
+          until that permission is recorded. The {data.length} data sources this site lists from the registry
+          (<code className="font-mono">warehouse/metadata/sources.csv</code>), the ERW&apos;s own derived tables among
+          them; the news outlets are counted below:
         </p>
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-sm">
@@ -72,21 +91,21 @@ export default function Terms() {
               {data.map((s) => (
                 <tr key={s.source} className="border-b border-rule/60 align-top">
                   <td className="py-1 pr-3">{s.publisher}</td>
-                  <td className="py-1 pr-3">{s.report_url ? <a href={s.report_url}>{s.report}</a> : s.report}</td>
+                  <td className="py-1 pr-3">{s.report_url && !shutNote(s.report_url) ? (reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report) : s.report}</td>
                   <td className="py-1 pr-3">{sourceLicense(s, verdicts)}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-sm">
+        <p className="mt-3 max-w-[68ch] text-sm">
           News: {news.length} outlets. Their titles and summaries are kept only for scoring and linking and are licensed internal: this site shows
           the ERW&apos;s own headlines and reasons, and links to each story at its outlet.
         </p>
       </Section>
 
       <Section title="Subscribers" id="subscribers">
-        <p className="text-sm">
+        <p className="max-w-[68ch] text-sm">
           The <Link href="/subscribe">email sign-up</Link> stores the address, which emails were chosen (the daily digest, the Energy Roundup,
           or both), the topics chosen for the top stories, the time it was added, and the times it was confirmed or unsubscribed, in the
           ERW&apos;s Supabase database. The public site can add an address but cannot read one back; only the warehouse&apos;s own service key can.
@@ -97,7 +116,7 @@ export default function Terms() {
       </Section>
 
       <Section title="Questions asked on Ask" id="ask">
-        <p className="text-sm">
+        <p className="max-w-[68ch] text-sm">
           Each question asked on <Link href="/ask">Ask</Link> is logged without identity: the time, the question and whether it was answered. The
           requester&apos;s IP address is held in the server&apos;s memory only to enforce the limit of questions per hour, and is never logged or stored.
           To count the questions one address asks in a day, the database keeps a keyed code of the address for that day only: it cannot be
@@ -108,7 +127,7 @@ export default function Terms() {
 
       {/* session 351 (the owner's ruling of 20 October 2026): the email a reader leaves with a question on Research, and who answers it */}
       <Section title="Questions sent from Research" id="research">
-        <p className="text-sm" data-terms-research="1">
+        <p className="max-w-[68ch] text-sm" data-terms-research="1">
           A question sent with the form on <Link href="/research">Research</Link> stores the question, the tables it names, the email address left for
           the answer and the time it was sent, as one row of the ERW&apos;s Supabase database. The address is used to send the answer and for nothing
           else, and no visitor is shown it. Samuel Enrique, who runs the ERW, reads each question and answers it by email within a week; an answer is
@@ -128,7 +147,7 @@ export default function Terms() {
       </Section>
 
       <Section title="Usage counts and cookies" id="usage">
-        <p className="text-sm">
+        <p className="max-w-[68ch] text-sm">
           This site sets no tracking cookies. It counts how its tools are used with no cookie and no personal data: the page&apos;s path, the
           tool, one of four events (a tool opened, an input changed, a scenario compared, a download), the day, and a code that stands for
           one browser for that one day and cannot be matched with any other day. The IP address, the user agent, the referring page and
@@ -138,9 +157,11 @@ export default function Terms() {
         </p>
       </Section>
 
-      <p className="mt-6 text-sm text-muted">
-        Code, data standard and session logs: <a href={site.repository}>{site.repository.replace("https://", "")}</a>.
-      </p>
+      {full ? (
+        <p className="mt-6 max-w-[68ch] text-sm text-muted">
+          Code, data standard and session logs: <a href={site.repository}>{site.repository.replace("https://", "")}</a>.
+        </p>
+      ) : null}
     </article>
     </Brand>
   );

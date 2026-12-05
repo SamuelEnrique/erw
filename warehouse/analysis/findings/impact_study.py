@@ -47,7 +47,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, held_grid_codes, now_iso, read_table
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, held_grid_codes, now_iso, read_table
 
 NAME = "impact_study"
 TITLE = "IMPACT OF AN EVENT ON A SERIES"
@@ -102,8 +102,8 @@ EVENTS = {
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 INPUTS = {
     "series": {"label": "Series", "default": "ercot_north_rt", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
-    # done-line request 591: the default control was NYISO's New York City real-time price, held for a license; SPP South
-    # Hub's day-ahead price is the one other price in USD/MWh on another grid that holds the default event's days
+    # done-line request 591: SPP South Hub's day-ahead price is the one price in USD/MWh on another grid, not held for a
+    # license, that holds the default event's days
     "control": {"label": "Control series", "default": "spp_south_da", "choices": list(SERIES), "words": {k: v["words"] for k, v in SERIES.items()}},
     "event": {"label": "Event, or a date", "default": "uri_2021", "choices": list(EVENTS) + ["date"],
               "words": {**{k: f"{v[0]} (from {v[1]})" for k, v in EVENTS.items()}, "date": "A date I pick (year, month, day)"}},
@@ -115,10 +115,9 @@ INPUTS = {
 
 
 # Done-line request 591 (28 November 2026): a grid operator's own prices held for a license (warehouse/metadata/
-# license_status.py, held_grids) are not computed with: the card's default control was NYISO's New York City price, and its
-# 28 daily values, its averages and its line reached the page file, two pictures and the CSV any visitor could open. A
-# series read from a held grid's own price table is refused, the hold its reason, as done-line request 576 has every
-# builder skip a held grid. The EIA-930 demand of the same regions is EIA's and is not held.
+# license_status.py, held_grids) are not computed with. A series read from a held grid's own price table is refused,
+# the hold its reason, as done-line request 576 has every builder skip a held grid. The EIA-930 demand of the same
+# regions is EIA's and is not held.
 GRID_OF_PREFIX = {"nyiso": "NYISO", "isone": "ISO-NE", "miso": "MISO", "pjm": "PJM", "ercot": "ERCOT", "caiso": "CAISO", "spp": "SPP"}
 
 
@@ -251,8 +250,7 @@ def compute(params, in_dir=None):
                            "Pick a control in the same unit.")
         return [], meta
     # session 11405 (wip/ready-held-out, on Samuel's ruling only): a price series of a grid held for a license
-    # (findings_common.held_grid_codes: NYISO, ISO-NE, MISO) is not read. The default control, NYISO New York City,
-    # put 56 of NYISO's daily prices in the public download and a difference computed from them on the card.
+    # (findings_common.held_grid_codes: NYISO, ISO-NE, MISO) is not read.
     # EIA's own rows (eia930:...) are not a grid's prices and are not held here
     held = held_grid_codes()
     for role, spec in (("series", s), ("control", c)):
@@ -420,7 +418,7 @@ def card_title(params):
 def card(rows, params, meta):
     u, W = meta["unit"], meta["window"]
     words = {"series": meta["series_words"], "control": meta["control_words"], "date": meta["date_words"] or "no date", "window": f"{W} days before and after"}
-    head = [f"Energy Research Warehouse (ERW): analysis {NAME}: {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+    head = [f"Energy Research Warehouse (ERW): analysis {NAME}: {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
             "Rows: one per day from 3 windows before the date to the window's last day: t (days from the date); period (lead or before or after); after; in_window; "
             "series_value; control_value; diff (series minus control)",
             f"Series: {meta['series_words']} ({meta['series_table']}); control: {meta['control_words']} ({meta['control_table']}); date {meta['date']}; window {W} days"]

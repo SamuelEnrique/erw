@@ -65,3 +65,13 @@ export function cheapPrice(cs: Cell[], share = DEFAULTS.share): number | null {
 
 /** MWh drawn: MW x load factor x 24 x days, times the share of hours run. */
 export const energy = (mw: number, lf: number, days: number, share = 1) => mw * lf * 24 * days * share;
+
+/** US dollars, short, as scripts/check-values.mjs formats data-format usd ("3.21 million"). Session 13070 (laptop audit
+ *  LA6): moved here from app/cost-of-power/GridsView.tsx, unchanged, so the calculator's table (charts.tsx) writes dollars
+ *  as the defaults' table does, not as whole dollars. */
+export function usdShort(v: number) {
+  const t = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
+  if (Math.abs(v) >= 1e9) return `${t(v / 1e9)} billion`;
+  if (Math.abs(v) >= 1e6) return `${t(v / 1e6)} million`;
+  return v.toLocaleString("en-US");
+}

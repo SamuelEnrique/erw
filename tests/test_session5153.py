@@ -88,6 +88,11 @@ class TheSitesOwnSourceWritesNoScript(unittest.TestCase):
                 uses += 1
                 got = re.match(r"dangerouslySetInnerHTML=\{\{\s*__html:\s*([A-Za-z_]+)\(", t[m.start():])
                 self.assertIsNotNone(got, f"{rel(f)}: markup set from something that is not a call of the renderer")
+                # chain 800, session 13000: G1's withoutRepoLinks (lib/repolinks.ts) takes render()'s markup and only drops
+                # repository links from it; accepted when render() is its first argument, as test 177 accepts it
+                if got.group(1) == "withoutRepoLinks":
+                    self.assertRegex(t[m.start():], r"^dangerouslySetInnerHTML=\{\{\s*__html:\s*withoutRepoLinks\(render\(", rel(f))
+                    continue
                 self.assertIn(got.group(1), RENDERERS, f"{rel(f)}: markup set by {got.group(1)}(), not one of the renderers")
         self.assertGreaterEqual(uses, 10, "the scan found too few uses to mean anything")
 

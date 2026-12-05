@@ -33,7 +33,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
 
 NAME = "batteries_curtailment_hourly"
 DATA_MACHINE_ONLY = True  # its histories are not restored on the Roundup's runner (run_finding.py --tables)
@@ -366,7 +366,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n, "effect_table": table, "by_year": by_year,
         "source_line": "Source: CAISO production and curtailments data and Daily Renewable Report; CAISO Today's Outlook (supply); EIA-860M; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per hour held (day and hour are Pacific): curtailed MW (solar plus wind), battery charging MW, net load MW (demand less solar and wind), "
                        "the fleet's EIA-860M MW of the month, the largest charging hour of the 30 days before the day; a blank is not held",
                        "Sources: " + ", ".join(TABLES)],

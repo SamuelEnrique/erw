@@ -80,7 +80,9 @@ class Limits(unittest.TestCase):
     def test_p10_the_end_and_the_caps_are_read_never_typed(self):
         lib = src("site", "lib", "start.ts")
         line = re.search(r"export const REVIEW_LIMITS = `(.*?)`;", lib).group(1)
-        for name in ("${new Date(EXPIRES)", "${ASK_QUESTIONS_PER_TOKEN_DAY}", "${THESIS_RUNS_PER_TOKEN}"):
+        # session 13070 (laptop audit LA5): Thesis Builder's cap is read through thesisRuns (lib/thesis/runwords.ts), the
+        # Run box's own words, from the same constant; no longer the constant alone with "runs a day" typed after it
+        for name in ("${new Date(EXPIRES)", "${ASK_QUESTIONS_PER_TOKEN_DAY}", "${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}"):
             self.assertIn(name, line)
         self.assertIn('import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES, THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";', lib)
         # no figure typed into the line: the only digits are none
@@ -97,7 +99,11 @@ class Limits(unittest.TestCase):
         page = src("site", "app", "start", "page.tsx")
         self.assertIn('data-start-limits="1">{REVIEW_LIMITS}</p>', page)
         # drawn under the doors, after the four counts
-        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("DOORS.map"))
+        # session 13030 (look B, Samuel's choice of 5 December 2026): the doors are drawn as two wide ones and a ruled
+        # list of the rest (wide.map, rest.map, both filtered from DOORS), no longer by one DOORS.map; the line follows the last
+        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("rest.map"))
+        self.assertGreater(page.index("rest.map"), page.index("wide.map"))
+        self.assertIn("DOORS.filter", page)
 
 
 class OtherDoors(unittest.TestCase):

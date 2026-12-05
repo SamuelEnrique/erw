@@ -62,7 +62,10 @@ test("a held grid is not drawn for a reviewer; a visitor's first HTML draws ever
   assert.equal(visibleTabs(grids, held, false).length, 7);
   assert.equal(visibleTabs(grids, undefined, true).length, 7);
   const html = render(h(ViewTabs, { tabs: grids, current: "ercot", label: "Grid", reviewerHides: held }));
-  assert.equal(tags(html, "a").length, 7, "the server's first HTML is the visitor's");
+  // chain 800, session 13000: the server's first HTML is the reviewer's view, the narrowest (components/Reviewer.tsx:
+  // useReviewer() is true until /api/reviewer answers "visitor"), so the held grids' tabs are not in it; the visitor's
+  // view adds them in the browser. Chain 820 wrote this line against the opposite default.
+  assert.equal(tags(html, "a").length, 3, "the server's first HTML is the reviewer's");
 });
 
 test("no dash in the markup or the file", () => {

@@ -1,4 +1,4 @@
-# Method: datacenter facilities (the datacenter power tracker)
+# Datacenter facilities: method
 
 Tables: `datacenter_facilities`, `datacenter_queue_positions`
 
@@ -82,7 +82,7 @@ The grid pages (`/grid/<slug>`, session 35) count the facilities of their grid. 
 2. **Utility:** otherwise, a facility whose `utility` is one a grid lists under `utilities` belongs to that grid. The list holds the utilities the table names today: OGE Energy (SPP) and WEC Energy (MISO).
 3. **State:** otherwise, a facility counts for every grid whose `states` include its state: the states wholly or mostly inside the grid (TX; CA; NY; the six New England states; for PJM DE, DC, MD, NJ, OH, PA, VA, WV; for MISO MN, WI, IA; for SPP KS, NE, OK). A state shared by several grids is on none of their lists, so its facilities are not counted by state.
 
-In session 36A, 5 of the 340 facilities were placed by rules 1 and 2 (two ERCOT queue rows, one NYISO queue row, one utility each for MISO and SPP), all in states their grid already counts, so no grid's count changed.
+In session 36A, 5 of the 340 facilities were placed by rules 1 and 2 (two ERCOT queue rows, one utility of SPP, and two rows of grids held for a license), all in states their grid already counts, so no grid's count changed.
 
 ## The tracker as it stands (session 329, 20 October 2026)
 

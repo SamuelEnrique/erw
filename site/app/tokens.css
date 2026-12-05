@@ -161,6 +161,11 @@ body:has(.brand-a) > footer {
 .brand-a ul.max-w-3xl {
   max-width: 68ch;
 }
+/* chain 805, session 13512 (laptop audit LB23): every paragraph and list of /privacy, each measured in its own size */
+[data-privacy] p,
+[data-privacy] ul {
+  max-width: 68ch;
+}
 .brand-a [data-summary] {
   max-width: 34em;
 }

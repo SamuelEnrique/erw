@@ -30,8 +30,7 @@ absolute deviation of the pair's own median, over the history read. A deviation 
 is left out for standing less than 5,000 MWh from its pair's median.
 
 A value that fails is used for nothing. **Nothing is filled, smoothed or replaced:** the value becomes a blank, and each
-table's own completeness rule decides what a blank costs it (in the shoulder hours a day short of an hour is not a
-complete day; in the carbon tables a day short of an hour is not written and neither is its month; in the supply table
+table's own completeness rule decides what a blank costs it (in the carbon tables a day short of an hour is not written and neither is its month; in the supply table
 a day is held only when every hour of it is).
 
 **Why a quarter.** The steepest real ramps of these grids move demand about a tenth in an hour. No real hour stands a
@@ -45,7 +44,7 @@ California's highest hour is 2.455. The range sits outside all of these. Over th
 hours and no others: California's net generation of 10 November 2023, sliding from 5,358 to 727 MW, each hour close to
 the last, which is what the hours around cannot catch.
 
-**Not for a single source.** Solar, wind and battery output move further than a quarter in an hour by nature, and are
+**Not for a single source.** Solar and wind output move further than a quarter in an hour by nature, and are
 zero for real. The energy mix tables test an hour of generation by fuel another way: its sources must add up to its
 total, and a main source may not be blank (`warehouse/derived/mix_profile.py`).
 
@@ -66,7 +65,7 @@ total, and a main source may not be blank (`warehouse/derived/mix_profile.py`).
 EIA's workbook holds each quantity three times: as reported (`Demand`, `Net generation`), as EIA imputed it, and
 `Adjusted`, where EIA has put its own imputation in place of a value it judged wrong.
 
-- The energy mix, demand growth and shoulder tables read the **Adjusted** columns.
+- The energy mix and demand growth tables read the **Adjusted** columns.
 - The emissions connector's extract, which the carbon, cost of power, supply, regions, reliability, event and Flex Alert
   tables read, holds the columns **as reported**.
 
@@ -125,7 +124,6 @@ approves it by taking the table's line out of `HELD`; its next build then applie
 |---|---|---|---|
 | `eia930_demand_growth` | Adjusted demand | A, B | Applied (session 97) |
 | `generation_mix_hourly_profile`, `generation_mix_records` | Adjusted demand; generation by fuel | A, B on demand; its own sum test on generation | Applied (session 103) |
-| `shoulder_hours_monthly` | Adjusted demand | A, B | Applied (session 103) |
 | the network's replay (`site/public/network/daily_*.json`) | daily interchange; daily demand | C; a band of its own on daily demand | Applied (sessions 93, 109) |
 | `carbon_intensity_hourly`, `_daily`, `_monthly` | demand and net generation as reported | A, B; the hydro gap; California's late hours | **Applied** (held until Samuel's ruling of 30 November 2026) |
 | `cost_of_power_monthly`, `cost_of_power_carbon` | demand as weights; net generation | A, B | **Applied** (held until Samuel's ruling of 30 November 2026) |
@@ -178,15 +176,9 @@ Each table was rebuilt in a trial folder with the rule and compared, value by va
 | `eia930_demand_growth` | 24,108 rows | 24,108 rows | **Nothing: 0 values differ.** The table has used this rule since session 97; its code now calls the shared rule |
 | `generation_mix_hourly_profile` | 162,911 rows | 162,911 rows | **39 values**, all an average demand of one local hour in one month. PJM 7 (largest: April 2020, hour 23, 75,077.4 to 70,229.0 MW), California 24 (February, April and May 2019, January 2026), New York 6 (February 2026, six hours, up by about 650 to 760 MW each), SPP 2 (July 2024; June 2025, hour 04, 28,596.4 to 29,530.6 MW). No generation figure and no share changed |
 | `generation_mix_records` | 306 rows | 306 rows | Nothing: 0 values differ |
-| `shoulder_hours_monthly` | 27,328 rows | 27,201 rows | **445 values of California's EIA-based rows changed**: the months April, May and December 2019 and July 2025 (105 to 107 each), and the year figures of 2019 (15) and 2025 (6). Largest: the average demand of April 2019, hour 15, 22,007.8 to 22,694.4 MW; the year 2019's mean shoulder energy above the mean, 35,895.7 to 36,328.7 MWh. **California's February 2019 is no longer written** (123 rows gone): with its impossible hours blank, fewer than 90 percent of its days are complete, which is the table's own rule for a month. Texas: nothing (its file holds no impossible hour). Not from the rule: 13 new rows and 13 changed values of California's own-data rows of 2026, from a day's newer input, and 17 rows of 2026-08-03 gone, a day that left 2026's ten worst (see below) |
 
 Session 118's range test adds no hour to these three: on the Adjusted demand it leaves out nothing the first three
 tests kept, so the tables do not move.
-
-**A fault of the shoulder table's own, found by that rebuild and fixed.** The table was merged into its earlier file,
-so a row a run no longer made stayed: a day that left a year's ten worst kept its rank, and California's 2026 held
-eleven ranked days after one newer day of input. A grid rebuilt by a run is now written whole
-(`warehouse/derived/shoulder_hours.py`); a grid whose workbook is not on the machine keeps its earlier rows as before.
 
 ## Tests
 

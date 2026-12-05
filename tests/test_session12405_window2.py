@@ -156,9 +156,12 @@ class AskPage(unittest.TestCase):
         "model-extracted" marked by weight, not cardinal."""
         ba = src("site", "components", "about", "BeforeAfter.tsx")
         self.assertNotIn("text-[11px]", ba)
-        self.assertIn('? " text-right" : ""', ba)
+        # chain 800 (session 13050, look B, Samuel's choice of 5 December 2026): the tables are CostTables, which right-align
+        # a column of figures in mono; window 2's test of a cell is asked of the whole column, so the pin follows it
+        self.assertIn("numeric: allFigures(g.rows.map((r) => r[i]))", ba)
         about = src("site", "app", "about", "page.tsx")
-        self.assertIn('<p className="text-xs font-semibold text-ink">{s.n}. {s.title}</p>', about)
+        # session 13050 (look B): the steps are one numbered list in ink, the verb in weight, no longer five labelled columns
+        self.assertIn('<span className="font-semibold">{s.title}.</span> {s.line}', about)
         self.assertNotIn("uppercase tracking-wide text-accent", about)
         self.assertIn("font-serif text-xl leading-snug text-ink\">{c.niche}", src("site", "app", "thesis", "page.tsx"))
         data = src("site", "app", "data", "page.tsx")
@@ -270,7 +273,7 @@ class AskPage(unittest.TestCase):
         """Session 12410, hostile read M3 and S1: /data's count is About's (lib/about.ts open), held tables counted apart."""
         page = src("site", "app", "data", "page.tsx")
         self.assertIn('import { open } from "@/lib/about";', page)
-        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held for a license", page)
+        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held whole for a license", page)  # 13508 (FD12)
         self.assertNotIn("public tables</>", page)
         self.assertNotIn("Every public table, the publisher", page)
 

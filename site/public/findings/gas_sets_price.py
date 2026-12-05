@@ -8,11 +8,6 @@ and PJM licensed: their placeholders. A grid whose history the warehouse does no
 Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT 15-minute, the hub), iso_hub_prices_history and
 iso_rtm_hub_prices (CAISO SP15 and SPP South Hub, 15-minute means, from 2023-07-06), eia_fuel_spot_prices (Henry Hub
 daily spot, monthly mean).
-
-Chain 805 (window 3's hostile read, rows L3 and L10): CAISO's and SPP's bars of 2026 were 1,681 and 720 autumn hours
-from the live table alone, while iso_hub_prices_history holds both hubs from July 2023; they are read from the history
-now, and a year a grid holds only part of (CAISO's and SPP's 2023) is not drawn. NYISO and ISO-NE, held for a license,
-are no longer read, named in the source line or given a callout.
 """
 
 import os
@@ -20,7 +15,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
 
 NAME = "gas_sets_price"
 TITLE = "GAS SETS THE PRICE LESS OFTEN?"
@@ -216,7 +211,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n, "placeholders": PLACEHOLDERS,
         "source_line": "Source: ERCOT, CAISO OASIS and SPP real-time prices; EIA Henry Hub spot; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per grid and local year: held hours and the percent of them with the real-time price below heat rate x Henry Hub (6.5, 7.0, 8.0)",
                        "A blank is a year the warehouse does not hold for that grid. Sources: " + ", ".join(TABLES)],
     }

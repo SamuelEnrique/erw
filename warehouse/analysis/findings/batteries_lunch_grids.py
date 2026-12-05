@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 
 import batteries_lunch as ercot_card
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, pct, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, pct, read_table, to_utc
 
 NAME = "batteries_lunch_grids"
 DATA_MACHINE_ONLY = True  # its histories are not restored on the Roundup's runner (run_finding.py --tables)
@@ -427,7 +427,7 @@ def card(rows, params, meta):
         "effect_table": {"columns": ["Grid: worst-interval multiple, monthly", "Per GW of batteries", "SE (HC1)", "p", "Months", "R2"], "rows": table, "in_words": in_words},
         "source_line": "Source: ERCOT (NP6-785-ER, NP6-905-CD), CAISO OASIS, NYISO (P-4A), ISO-NE, SPP, EIA-860M, EIA-930, EIA Henry Hub spot; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per grid and local month and one per grid and local year (kind): the spike measures, the grid's battery fleet, its mean load and Henry Hub; "
                        "share_of_year_pct is the share of the year's intervals held and full_year whether it is at least 90 percent. MISO and PJM are not in the file: paused, and licensed",
                        "Sources: " + ", ".join(TABLES)],

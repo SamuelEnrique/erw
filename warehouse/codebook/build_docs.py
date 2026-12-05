@@ -15,6 +15,7 @@ No request is made.
 """
 import argparse
 import csv
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -28,6 +29,31 @@ PLAN = ROOT / "docs" / "reviews" / "codebook-plan-2026-11-20.csv"
 NOT_DOC = "not documented by the source"
 MAX_VARS = 300
 EM = chr(0x2014)
+EN = chr(0x2013)
+# Chain 805, session 13512 (laptop audit LB8): a table whose entity list names a held grid's rows (PJM, MISO, NYISO,
+# ISO-NE: no figure of theirs is shown) prints no lowest-to-highest range for its value on the site, since the range
+# may be a held grid's figure and the page cannot say whose it is.
+HELD_ENTITY = re.compile(r"^(pjm|miso|nyiso|isone|isne)[:_-]", re.I)
+# Session 13516 (laptop audit LB33): the entity examples are cut to a few (ERCOT's or CAISO's first), and "iso:isone"
+# does not begin with a held prefix, so four tables with held rows kept their range. A table the license record holds
+# today (warehouse/metadata/license_status.csv, "license needed": held whole or by row) prints no range either.
+LICENSE_STATUS = ROOT / "warehouse" / "metadata" / "license_status.csv"
+
+
+def license_held_tables(path=None, today=None):
+    """The tables warehouse/metadata/license_status.csv marks "license needed" from a day on or before today (UTC)."""
+    import datetime as dt
+    p = Path(path) if path else LICENSE_STATUS
+    if not p.exists():
+        return set()
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    with open(p, encoding="utf-8", newline="") as f:
+        return {r["table"] for r in csv.DictReader(f) if r.get("status") == "license needed" and today >= (r.get("from") or "")}
+
+
+def site_text(s):
+    """A text for the site: an em or en dash a source printed (an example value, a row) written as a hyphen (LB26)."""
+    return s.replace(EM, " - ").replace(EN, "-")
 
 
 def cell(v):
@@ -35,7 +61,7 @@ def cell(v):
     return s.replace("|", "\\|").replace("\r", " ").replace("\n", " ").replace(EM, " - ")
 
 
-def values_text(v):
+def values_text(v, ranges=True):
     if not v:
         return ""
     if "list" in v:
@@ -46,7 +72,7 @@ def values_text(v):
     if "note" in v:
         return str(v["note"])
     parts = []
-    if "lowest" in v:
+    if "lowest" in v and ranges:
         parts.append(f"{v['lowest']} to {v['highest']}")
     if "earliest" in v:
         parts.append(f"{v['earliest']} to {v['latest']}")
@@ -250,11 +276,14 @@ def site_json():
     import json
     shared, cov, fam, docs = load_all()
     by = defaultdict(list)
+    held_tables = license_held_tables()
     for t in sorted(docs):
         d = docs[t]
         if cov.get(t, {}).get("license") != "public" or not d.get("method"):
             continue
         cols = []
+        held = t in held_tables or any(HELD_ENTITY.match(str(x)) for c in d.get("columns") or [] if c.get("name") == "entity"
+                                       for x in (c.get("values") or {}).get("list") or [])
         for c in d.get("columns") or []:
             if c.get("shared"):
                 s = shared.get(c["name"], {})
@@ -262,14 +291,14 @@ def site_json():
                 unit = s.get("unit", "")
             else:
                 label, unit = c.get("label") or "", c.get("unit") or ""
-            vt = values_text(c.get("values"))
+            vt = values_text(c.get("values"), ranges=not (held and c["name"] == "value"))
             if "see" in (c.get("values") or {}):
                 # the page shows no variables table: name the variables here (the documents list them in full)
                 names = [v["name"] for v in d.get("variables") or []]
                 vt = f"{len(names)} variables: " + ", ".join(names[:12]) + (
                     f" and {len(names) - 12} more (docs/codebook/)" if len(names) > 12 else "")
-            cols.append([c["name"], label.replace(EM, " - "), unit, c.get("type") or "", vt.replace(EM, " - ")])
-        by[Path(d["method"]).stem].append({"table": t, "row": (d.get("row") or "").replace(EM, " - "),
+            cols.append([c["name"], site_text(label), unit, c.get("type") or "", site_text(vt)])
+        by[Path(d["method"]).stem].append({"table": t, "row": site_text(d.get("row") or ""),
                                            "read": (d.get("read") or {}).get("date") or "", "columns": cols})
     return json.dumps(dict(sorted(by.items())), ensure_ascii=False, separators=(",", ":")) + "\n"
 

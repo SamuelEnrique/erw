@@ -69,7 +69,7 @@ used, reproduced and redistributed in compilations, charts and analyses. Verdict
 - Every county is a Texas county of `utility_service_territories`, except ERCOT's "HILL & LIMESTONE", which names the
   line between two counties (the four Aquilla Lake wind rows).
 - A node's county, by station prefix (the part of a node's name before its first "_"): 65 percent of the 888 nodes of
-  `node_basis_daily` and 78 percent of the 339 storage resources of `ercot_dam_esr_awards` find a CDR unit. This match is
+  `node_basis_daily` find a CDR unit. This match is
   a cross-check only. No node is given a county in any table.
 
 ## What it does not hold

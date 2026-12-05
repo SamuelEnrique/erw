@@ -16,6 +16,7 @@ import { COOKIE, cookieOpens, exempt, statusOf } from "@/lib/release";
 // Session 12201 (chain 800, part B): the reviewer link (lib/reviewer.ts). /r/<token> sets the reviewer's cookie and goes
 // to /start; the cookie opens the listed pages only, and only while the switch is on and the date not past.
 import { REVIEWER_COOKIE, TOKEN_SHAPE, queryMay, reviewerDigest, reviewerMay, reviewerOf, secondsLeft } from "@/lib/reviewer";
+import { fullViewOf } from "@/lib/fullpaths";   // session 13012: the internal view's second form of a cached page
 
 const SEGMENTS = ".segments/";
 
@@ -62,8 +63,29 @@ export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i
  *     networks-and-money-e4.csv, the merchant battery's question. The problem sets (/learn/problems) are not a
  *     reviewer's pages.
  * A file in those folders whose name carries none of the words, and is not named here, is left alone (the matcher runs
- * there, and the rule answers "open"). */
-export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|problems\/[^/]+\/networks-and-money-e4\.csv)\/*$/i;
+ * there, and the rule answers "open").
+ * Session 13011 (chain 800, window 2's /research read, finding FR1): the cards' rendered pictures,
+ * site/public/findings/<card>_1080x1350.png and <card>_1600x900.png, every card's and not only a battery card's. They
+ * predate the cards' rebuild of 4 December 2026 and draw battery words, NYISO and PJM's figure, and they answered anyone
+ * by address. They answer 404 to a visitor and a reviewer as the files above do; the internal cookie still opens them
+ * (the files stay on disk: tests 173 and 182 read them).
+ * Chain 800, session 13060 (the laptop's audit of main, 5 December 2026, rows LA1, LA2 and LA48; Samuel's rulings
+ * "batteries are out" and "held grids show license needed, no figure of their own operator"): two more folders.
+ *   - site/public/analysis-files, the build's copy of docs/analysis (scripts/build-content.mjs): every file whose path
+ *     carries a battery, storage, seller, game or shoulder word (the battery cards' pictures in findings/, the gallery's
+ *     storage_evening_peak, watch_battery_* and watch_storage_* charts, the battery Roundups' social pictures and
+ *     captions); every file of a week folder (<YYYY>-W<NN>/: chart_of_the_week.json, results.json and the pictures),
+ *     whose page /research/<week> NEVER shuts and whose section of /research is drawn for the internal view alone; the
+ *     gallery's charts of a template named for a held grid (watch_nyiso_reg: NYISO's own regulation prices, a held
+ *     table, LA2) and of watch_dam_awards (ERCOT's storage awards, named so only in its title) and watch_spp_regup (held
+ *     by warehouse/analysis/watch.py's HELD_WATCH since session 11405, its old chart file left; chain 800, session 13000); the three lists that
+ *     name every template and table, battery ones among them (templates.json, tables.json, gallery/index.json: /research
+ *     reads them from the content bundle on the server, never by address); and the cards' rendered pictures in
+ *     findings/, the same files as FR1's above. The gallery's other charts stay open: /research's gallery fetches them.
+ *   - site/public/network/story_<event>.json, the Network view's two stories, which carry EIA-930's battery megawatts by
+ *     the hour and the storage table's name (LA48). The Network view reads a story at /grid/story/<event> (app/grid/story),
+ *     which leaves those out for any request but the internal view's; the internal cookie still opens the files. */
+export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv|analysis-files\/.*(?:batter|storage|seller|game|shoulder).*\.[a-z0-9]+|analysis-files\/\d{4}-w\d{2}\/.*\.[a-z0-9]+|analysis-files\/gallery\/(?:(?:[^/]*[^a-z/])?(?:pjm|miso|nyiso|isone|nyis|isne)(?:[^a-z/][^/]*)?|watch_dam_awards|watch_spp_regup)\/.*\.[a-z0-9]+|analysis-files\/(?:templates|tables|gallery\/index)\.json|analysis-files\/findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|network\/story_[^/]*\.json)\/*$/i;
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
@@ -124,6 +146,14 @@ export async function proxy(req: NextRequest) {
   }
   const token = process.env.INTERNAL_COSTS_TOKEN;
   const have = req.cookies.get(COOKIE)?.value;
+  // session 13012 (chain 800, G1 and P8; lib/fullpaths.ts): a cached page whose internal view carries more is drawn, for the
+  // internal cookie alone, at its second address under /internal/full; the address in the browser stays the page's
+  const full = fullViewOf(path);
+  if (full && (await cookieOpens(have, token))) {
+    const url = req.nextUrl.clone();
+    url.pathname = full;
+    return NextResponse.rewrite(url);
+  }
   if (await cookieOpens(have, token)) return NextResponse.next();   // session 371: constant time (docs/security.md, S1)
   if (gets === "closed") {
     return new NextResponse("Not found", { status: 404, headers: { "X-Robots-Tag": "noindex", "Cache-Control": "private, no-store" } });
@@ -142,7 +172,7 @@ export async function proxy(req: NextRequest) {
 // 10, Samuel's word of 4 December 2026): nor is a file under /seller/ or /battery/ (CLOSED_FILES above), in any case and
 // after any number of slashes, nor an address whose first part carries an escape (%73eller), which the proxy decodes.
 // Session 12213: nor a file under /findings/, /board/ or /problems/ (HELD_FILES above): the rule decides there, and
-// answers "open" for a file it does not name.
+// answers "open" for a file it does not name. Session 13060: nor a file under /analysis-files/ or /network/, the same way.
 export const config = {
-  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
+  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[aA][nN][aA][lL][yY][sS][iI][sS]-[fF][iI][lL][eE][sS]|[nN][eE][tT][wW][oO][rR][kK])/)(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
 };

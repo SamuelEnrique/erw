@@ -1,4 +1,4 @@
-# California reliability v1: method
+# California reliability: method
 
 Tables: `caiso_reliability_daily`
 
@@ -49,23 +49,18 @@ Session 2536: that window is the demand rows' (`eia930:CISO`), and their count g
 | `afternoon_mean_mw` | `eia930:CISO` | the mean of the hours starting 12:00, 13:00 and 14:00 (12:00 to 15:00) |
 | `evening_peak_mw`, `evening_peak_hour` | `eia930:CISO` | the highest of the hours starting 17:00 to 20:00 (17:00 to 21:00) |
 | `evening_ramp_mw` | `eia930:CISO` | the evening peak less the afternoon mean: the rise into the evening |
-| `battery_mw_evening_peak` | `caiso:ISO` | CAISO's batteries' mean output over the evening peak hour (all twelve 5-minute intervals), 2025-08-24 on |
-| `battery_share_pct` | `caiso:ISO` | that output over the evening peak's demand |
 | `notices_<type>` | `caiso:ISO` | the day's notices of each type, from `caiso_grid_emergencies` |
 
 **Sources.**
 - **Demand** is EIA-930's for CAISO's balancing authority: EIA's own CISO workbook, sheet Published Hourly Data, the emissions connector's extract. It is the same hourly demand as `eia930_all_demand`, and each value is the hour's mean MW.
-- **Batteries** are CAISO's Today's Outlook "Total batteries" (`caiso_battery_storage`), positive when discharging.
 - **Completeness:** a day is written only when every hour is present (24, or 23 and 25 on the clock changes).
 
 **What is not held yet.**
 - **The day's available supply.** CAISO's Today's Outlook "available resources" is not in the warehouse, so peak demand is not set against supply. The prompt asked for it "where held"; it is held nowhere yet.
-- **Batteries before 2025-08-24.**
 
 **The first readings** (2026-10-01):
 - The highest peak held is **51,104 MW on 2022-09-06**, the day of the EEA 3. The second is 49,959 MW on 2026-09-09.
 - The steepest evening ramp is 12,519 MW, on 2023-08-27.
-- Since 2025-08-24, batteries have supplied a median **22.9 percent** of the evening peak's demand, and up to 41.3 percent.
 
 ## 3. The September 2022 heat wave: `caiso_heat_2022`
 

@@ -43,7 +43,9 @@ class TheInternalRoutes(unittest.TestCase):
                     if rel in DOORS:
                         continue
                     t = src("site", "app", "internal", *rel.split("/"))
-                    self.assertRegex(t, r"cookieOpens|internalOk|internalView|isInternal", rel)
+                    # chain 800, session 13012: or lib/internalview.ts internalRequest, the same cookieOpens read on the server
+                    # (/internal/full/[...path], the internal view's form of four cached pages)
+                    self.assertRegex(t, r"cookieOpens|internalOk|internalView|isInternal|internalRequest\(\)", rel)
         self.assertGreaterEqual(len(found), 14)
         self.assertTrue(DOORS <= set(found))
 

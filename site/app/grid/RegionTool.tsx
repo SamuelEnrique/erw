@@ -22,6 +22,8 @@ import { licenseNeededTables } from "@/lib/license";
 import { regionAlike, regionMix, regionTrade } from "@/lib/regionsdata";
 // chain 800, hostile read G1 and G4 (the sweep), Samuel's word of 4 December 2026: a reviewer is drawn no battery decision and no battery table
 import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
+import { internalRequest } from "@/lib/internalview";   // chain 800, session 13012 (G1)
+import { HELD_GRID } from "@/lib/reviewer";
 
 type Query = Record<string, string | string[] | undefined>;
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
@@ -68,6 +70,8 @@ function RegionDecisions({ region }: { region: IndexRegion }) {
 export async function RegionTool({ sp, index, region, view, node }: { sp: Query; index: RegionIndex; region: IndexRegion; view: GridView; node: string | null }) {
   const code = region.code, slug = code.toLowerCase();
   const us48 = GRID_CHOICES.find((g) => g.slug === "us48")!;
+  // chain 800, session 13012 (G1): a held grid's long name is not handed to a reviewer's picker, where its link is plain text
+  const internal = await internalRequest();
   const mixFile = view === "mix" ? regionMix(code) : null;
   const trade = view === "gravity" ? regionTrade(code) : null;
   const tabName = GRID_VIEWS.find(([k]) => k === view)![1];
@@ -81,8 +85,10 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
             lead={<>{LEAD[view](region)}{fresh ? <> <span title="Until the whole country's files (19 November 2026) the site drew the seven grids and the Lower 48. None of the seven grids is among this region's balancing authorities." className="cursor-help border-b border-dotted border-muted" data-region-new="1">None of the seven grids is among its balancing authorities.</span></> : null}</>} />
           {/* chain 800 (the Grid's look B, session 13041): the frame the grid's page draws (app/grid/page.tsx): the grids as
               ViewTabs (none current: a region is in view; the held grids not drawn for a reviewer), the regions as one
-              Select in a Fold, the tables and licenses in a Fold at the foot */}
-          <div className="mb-4"><ViewTabs label="Grid" current="" reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
+              Select in a Fold, the tables and licenses in a Fold at the foot; session 13090: as on the grid's page (row
+              LA28), the held grids' tabs are left out on the server for a reviewer, where main's merge kept them
+              without their long names (G1) */}
+          <div className="mb-4"><ViewTabs label="Grid" current="" reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
           <RegionSelect index={index} on={code} view={view} alike={alikeOf(index)} />
           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: regionHref(code, k), on: k === view }))} />
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">

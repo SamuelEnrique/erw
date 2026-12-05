@@ -57,20 +57,40 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
  * more open notes print a held grid's own figures (iso_zone_prices_history, iso_dam_hub_prices, iso_trader_daily,
  * capacity_and_ancillary, event_study), and no page a reviewer reaches needs them; shut. Session 12213 (chain 800, the
  * same ruling): problem_sets, the note of the problem sets (/learn/problems, not a reviewer's page), which names the
- * game's battery, the storage set and the seller's model on most of its lines; no page a reviewer reaches needs it. */
-export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+/i;
+ * game's battery, the storage set and the seller's model on most of its lines; no page a reviewer reaches needs it.
+ * Chain 800, session 13000 (the laptop's audit rows LB11, LB15 and LB16, agreed with window 2 on 5 December 2026, under
+ * Samuel's ruling "batteries are out"): twelve notes one link from /data that describe a battery page, table or switch
+ * or print a held grid's rows: grid_stress, demand_growth, grid_network_v3, stress_days, trader_view, curtailment,
+ * caiso_curtailment_intervals, node_basis, ercot_disclosure_scoping, ercot_dam_esr_awards, ercot_sced_esr_hourly and
+ * ercot_rtm_node_prices. No page a reviewer reaches links them by name. */
+export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets|grid_stress|demand_growth|grid_network_v3|stress_days|trader_view|curtailment|caiso_curtailment_intervals|node_basis|ercot_disclosure_scoping|ercot_dam_esr_awards|ercot_sced_esr_hourly|ercot_rtm_node_prices)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+/i;
 
 /** Session 12205 (chain 800, part E): the same grids named in the address's query (the Grid tool's and the Datacenters
  * page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */
 export const HELD_GRID = /^(pjm|miso|nyiso|nyis|isone|isne)$/i;
-const GRID_KEYS = ["grid", "grids", "area", "iso"];
+/** Chain 800, session 13060 (the laptop's audit row LA11, 5 December 2026): the Grid tool also takes its grid from `ba`
+ * (the Mix view's select "Grid operator (hourly)" submits it) and from `node` (the Network view's open panel), and
+ * lib/gridtool.ts gridBy strips every character that is not a letter or a digit before it chooses, so /grid?ba=pjm,
+ * /grid?node=NYIS, /grid?grid=iso-ne and /grid?grid=pjm. opened a held grid's whole tool to a reviewer. Both words are
+ * read now, and a word is put to HELD_GRID as gridBy reads it (heldWord). */
+export const GRID_KEYS = ["grid", "grids", "area", "iso", "ba", "node"];
+
+/** Does this word name a held grid, read as lib/gridtool.ts gridBy reads it (case and every character that is not a
+ * letter or a digit set aside: "ISO-NE", "p-j-m", "pjm.")? */
+export function heldWord(word: string): boolean {
+  return HELD_GRID.test(word.toLowerCase().replace(/[^a-z0-9]/g, ""));
+}
 
 /** May a reviewer open an address with this query? No when any grid it names is one of HELD_GRID. */
 export function queryMay(search: string | URLSearchParams): boolean {
   const q = typeof search === "string" ? new URLSearchParams(search.replace(/^\?/, "").split("#")[0]) : search;
-  for (const k of GRID_KEYS) for (const v of q.getAll(k)) for (const g of v.split(",")) if (HELD_GRID.test(g.trim())) return false;
+  for (const k of GRID_KEYS) for (const v of q.getAll(k)) for (const g of v.split(",")) if (heldWord(g)) return false;
   return true;
 }
+
+/** Chain 800, session 13060 (row LA2): a held grid named as a word inside a longer name (a gallery template
+ * watch_nyiso_reg, a title "NYISO regulation, day-ahead"), between characters that are not letters. */
+export const HELD_GRID_WORD = /(?:^|[^a-z])(?:pjm|miso|nyiso|isone|iso-ne|nyis|isne)(?:[^a-z]|$)/i;
 
 /** A path as the list reads it: no query, no hash, no closing slash, escapes decoded. */
 export function plainPath(path: string): string {

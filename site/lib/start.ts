@@ -6,6 +6,14 @@ export const ERW_SENTENCE = "The Energy Research Warehouse is a new live, harmon
 
 // session 12211 (hostile read P10): the reviewer link's end and caps, for REVIEW_LIMITS below
 import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES, THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
+// session 13070 (laptop audit LA5): Thesis Builder's cap in the words the Run box on /thesis uses (one function)
+import { thesisRuns } from "@/lib/thesis/runwords";
+
+/** The count of Thesis runs over the whole review, or null while only the day's count holds. Null: migration 041 is not
+ *  applied (Samuel's question 4 on docs/reviews/scv-2026-12-04.md, default no). Applying it is the moment to set this to
+ *  the server's runCap() (lib/thesis/access.ts; THESIS_RUNS_PER_TOKEN unless REVIEWER_THESIS_RUNS says otherwise): the Run
+ *  box switches by itself, from the database's answer, and this line must say the same. */
+export const THESIS_REVIEW_CAP: number | null = null;
 
 export type Door = { id: string; href: string; title: string; line: string; steps: [string, string, string] };
 
@@ -19,7 +27,8 @@ export const DOORS: Door[] = [
   },
   {
     id: "datacenters", href: "/cost-of-power", title: "Datacenters",
-    line: "What a large load pays for power, grid by grid.",
+    // session 13030 (first-visit S4): the door's own word for who pays, not "a large load"
+    line: "What a datacenter pays for power, grid by grid.",
     steps: ["Choose a grid, type a size in MW and press Show.", "Under How it runs, try Flexible and press Show again.", "Open All grids, then Sort and filter; choose Sort by and press Show."],
   },
   {
@@ -45,5 +54,6 @@ export const DOORS: Door[] = [
 ];
 
 /** Hostile read P10 (4 December 2026): the reviewer's limits in one line under the doors, read from lib/reviewer.ts,
- * never typed: the link's last day (EXPIRES, a UTC moment) and the caps lib/reviewercap.ts counts a day. */
-export const REVIEW_LIMITS = `Your review link works until the end of ${new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })} (UTC). With it, Ask answers up to ${ASK_QUESTIONS_PER_TOKEN_DAY} questions a day and Thesis Builder starts up to ${THESIS_RUNS_PER_TOKEN} runs a day.`;
+ * never typed: the link's last day (EXPIRES, a UTC moment) and the caps lib/reviewercap.ts counts a day. Session 13070
+ * (laptop audit LA5): Thesis Builder's part is thesisRuns(), the words of the Run box's own line, from the same constant. */
+export const REVIEW_LIMITS = `Your review link works until the end of ${new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })} (UTC). With it, Ask answers up to ${ASK_QUESTIONS_PER_TOKEN_DAY} questions a day and Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.`;
