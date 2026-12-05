@@ -61,7 +61,37 @@ from pages import LICENSED_HOSTS  # noqa: E402
 # behind R3's Series C for a public company). A data vendor's public page stays readable and labeled (the owner's
 # ruling of 8 October 2026, pages.py VENDORS).
 REPORT_MILLS = ("marketintelo.com", "dataintelo.com", "verifiedmarketreports.com", "market.us")
+# Session 13501 (chain 805, Samuel's word of 5 December 2026: report mills and pitchbook.com blocked). More report mills:
+# sites whose business is selling syndicated "market size and forecast" reports, whose free pages give a market size,
+# a growth rate to a future year and a list of "key players" with no method or source a reader can check. A projection
+# from such a page is not a measured figure (the T2 rule), and their pages were behind two of the five faults of
+# 4 December. The list is of the sellers themselves, matched with every subdomain; openPR is a release wire that such
+# sellers fill with their own summaries. GlobeNewswire, PR Newswire and Business Wire are NOT blocked: they carry the
+# companies' own announcements (a round, a grant, an acquisition), which the Capital tab needs, and a mill's release on
+# them is held to the same number check as any page.
+REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedenceresearch.com", "mordorintelligence.com",
+                 "fortunebusinessinsights.com", "alliedmarketresearch.com", "researchandmarkets.com", "imarcgroup.com",
+                 "expertmarketresearch.com", "verifiedmarketresearch.com", "marketresearchfuture.com",
+                 "transparencymarketresearch.com", "futuremarketinsights.com", "gminsights.com", "technavio.com",
+                 "businessresearchinsights.com", "thebusinessresearchcompany.com", "polarismarketresearch.com",
+                 "coherentmarketinsights.com", "factmr.com", "persistencemarketresearch.com", "databridgemarketresearch.com",
+                 "sphericalinsights.com", "reportlinker.com", "kbvresearch.com", "wiseguyreports.com", "360iresearch.com",
+                 "skyquestt.com", "maximizemarketresearch.com", "emergenresearch.com", "zionmarketresearch.com",
+                 "credenceresearch.com", "cognitivemarketresearch.com", "straitsresearch.com", "intelmarketresearch.com",
+                 "marketreportanalytics.com", "openpr.com")
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
+
+
+def blocked_host(url):
+    """The blocked host an address belongs to (a licensed database or a report mill, with any subdomain), or "".
+    The search tool is told the list, and a cited address on it is dropped here as well, so that no source of a
+    report is ever on the list whatever the search returns."""
+    try:
+        import urllib.parse
+        host = (urllib.parse.urlsplit(url or "").hostname or "").lower()
+    except ValueError:
+        return ""
+    return next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
 
 SEARCH_USD = 10 / 1000
 # Session 30 (Part B5): the bill toward USD 1. One automatic retry per call (the SDK's default is two); at most
@@ -131,6 +161,11 @@ class Researcher:
     def source(self, url, title="", page_age="", cited=None):
         if not url:
             return None
+        if blocked_host(url):           # session 13501: a blocked host never becomes a source
+            self.dropped = getattr(self, "dropped", [])
+            if url not in self.dropped:
+                self.dropped.append(url)
+            return None
         s = self.sources.get(url)
         if s is None:
             s = self.sources[url] = {"id": f"S{len(self.sources) + 1}", "url": url, "title": title or "",
@@ -173,7 +208,8 @@ class Researcher:
                     for c in (getattr(b, "citations", None) or []):
                         if getattr(c, "type", "") == "web_search_result_location":
                             sid = self.source(c.url, getattr(c, "title", ""), cited=getattr(c, "cited_text", ""))
-                            tags.append(sid)
+                            if sid:
+                                tags.append(sid)
                     notes.append(b.text + (f" [{', '.join(dict.fromkeys(tags))}]" if tags else ""))
                 elif b.type == "tool_use":
                     try:
@@ -465,11 +501,26 @@ def corp_keys(name):
     return keys
 
 
+def sec_dir():
+    """The folder of the SEC's lists of tickers: this checkout's warehouse/raw/sec_edgar when it holds one, else the one
+    beside the warehouse's tables the run reads (--in-dir, TABLE_DIR's parent's raw/sec_edgar). Session 13501: a run
+    from a working copy reads the data machine's tables through --in-dir, and found no list in its own checkout, so the
+    listed-company rules changed nothing."""
+    pat = re.compile(r"company_tickers_exchange_\d{8}\.json")
+    cands = [os.path.join(ROOT, "warehouse", "raw", "sec_edgar")]
+    if TABLE_DIR:
+        cands.append(os.path.join(os.path.dirname(os.path.abspath(TABLE_DIR)), "raw", "sec_edgar"))
+    for d in cands:
+        if os.path.isdir(d) and any(pat.fullmatch(f) for f in os.listdir(d)):
+            return d
+    return cands[0]
+
+
 def sec_listed():
     """{name key: "TICKER on Exchange"} from the newest SEC list of tickers on this machine; {} when none is held."""
     if "map" in _SEC:
         return _SEC["map"]
-    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    d = sec_dir()
     files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
     out = {}
     if files:
@@ -525,7 +576,7 @@ def sec_tickers():
     """{TICKER: company name} from the newest SEC list of tickers on this machine, every exchange; {} when none is held."""
     if "tickers" in _SEC:
         return _SEC["tickers"]
-    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    d = sec_dir()
     files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
     out = {}
     if files:
