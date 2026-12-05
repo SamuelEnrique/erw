@@ -123,8 +123,10 @@ class TheHeldLink(unittest.TestCase):
 
 
 # the open notes this session reworded (and the twelve of session 12410, held by its own test)
-FIXED = ("cost_of_power", "demand_growth", "impossible_hours", "grid_network", "eia_regional_retail_fuel_prices",
-         "eia_retail_electricity_prices", "scarcity_hours_by_grid", "eia930_daily_demand", "ercot_sced_esr_hourly",
+# chain 800, session 13000: shut to a reviewer since the laptop's audit rows LB11, LB15 and LB16 (5 December 2026,
+# agreed with window 2): they still describe a battery table or switch or print a held grid's rows; NEVER now names them
+FIXED = ("cost_of_power", "impossible_hours", "grid_network", "eia_regional_retail_fuel_prices",
+         "eia_retail_electricity_prices", "scarcity_hours_by_grid", "eia930_daily_demand",
          "automated_analysis", "automated_analysis_findings", "price_years")
 
 # names of a battery, storage, seller or game page, tool or finding. The battery as a technology in a publisher's data
@@ -232,7 +234,11 @@ class TheHeldFiles(unittest.TestCase):
         closed = sorted(set(self.named + self.battery_downloads + [
             "/findings/erw_2026_research_replication.py", "/problems/2026-11-21/networks-and-money-e4.csv",
             "/FINDINGS/batteries_lunch.do", "//findings/batteries_lunch.py", "/%66indings/batteries_lunch.py",
-            "/board/s/ercot-hb-north-da-battery.json"]))
+            "/board/s/ercot-hb-north-da-battery.json"]
+            # session 13011 (chain 800, window 2's finding FR1): every card's rendered pictures, on disk and two spellings
+            + [f for f in public_files("findings") if re.search(r"_(1080x1350|1600x900)\.png$", f)]
+            + ["/findings/gas_sets_price_1080x1350.png", "/findings/queue_divorce_1600x900.png",
+               "/FINDINGS/negative_prices_west_1600x900.PNG", "//findings/who_rescues_whom_1080x1350.png"]))
         opened = sorted(set(self.open_downloads + [
             "/findings/queue_divorce.py", "/findings/peak_hour_moved.py", "/board/s/eia-henry-hub-spot.json",
             "/board/s/eia-nw2-epg0-swo-r48-bcf.json", "/problems/2026-11-21/know-your-grid-a3.csv",

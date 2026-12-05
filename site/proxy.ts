@@ -16,6 +16,7 @@ import { COOKIE, cookieOpens, exempt, statusOf } from "@/lib/release";
 // Session 12201 (chain 800, part B): the reviewer link (lib/reviewer.ts). /r/<token> sets the reviewer's cookie and goes
 // to /start; the cookie opens the listed pages only, and only while the switch is on and the date not past.
 import { REVIEWER_COOKIE, TOKEN_SHAPE, queryMay, reviewerDigest, reviewerMay, reviewerOf, secondsLeft } from "@/lib/reviewer";
+import { fullViewOf } from "@/lib/fullpaths";   // session 13012: the internal view's second form of a cached page
 
 const SEGMENTS = ".segments/";
 
@@ -62,8 +63,13 @@ export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i
  *     networks-and-money-e4.csv, the merchant battery's question. The problem sets (/learn/problems) are not a
  *     reviewer's pages.
  * A file in those folders whose name carries none of the words, and is not named here, is left alone (the matcher runs
- * there, and the rule answers "open"). */
-export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|problems\/[^/]+\/networks-and-money-e4\.csv)\/*$/i;
+ * there, and the rule answers "open").
+ * Session 13011 (chain 800, window 2's /research read, finding FR1): the cards' rendered pictures,
+ * site/public/findings/<card>_1080x1350.png and <card>_1600x900.png, every card's and not only a battery card's. They
+ * predate the cards' rebuild of 4 December 2026 and draw battery words, NYISO and PJM's figure, and they answered anyone
+ * by address. They answer 404 to a visitor and a reviewer as the files above do; the internal cookie still opens them
+ * (the files stay on disk: tests 173 and 182 read them). */
+export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv)\/*$/i;
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
@@ -124,6 +130,14 @@ export async function proxy(req: NextRequest) {
   }
   const token = process.env.INTERNAL_COSTS_TOKEN;
   const have = req.cookies.get(COOKIE)?.value;
+  // session 13012 (chain 800, G1 and P8; lib/fullpaths.ts): a cached page whose internal view carries more is drawn, for the
+  // internal cookie alone, at its second address under /internal/full; the address in the browser stays the page's
+  const full = fullViewOf(path);
+  if (full && (await cookieOpens(have, token))) {
+    const url = req.nextUrl.clone();
+    url.pathname = full;
+    return NextResponse.rewrite(url);
+  }
   if (await cookieOpens(have, token)) return NextResponse.next();   // session 371: constant time (docs/security.md, S1)
   if (gets === "closed") {
     return new NextResponse("Not found", { status: 404, headers: { "X-Robots-Tag": "noindex", "Cache-Control": "private, no-store" } });

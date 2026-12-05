@@ -11,6 +11,7 @@ import { EFFECTS, MODEL, VARIANTS, effects, key, model, pacificHour, shape, type
 import { shown } from "@/lib/format";
 import { gridNotices } from "@/lib/reliability";
 import { attempt } from "@/lib/supabase";
+import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone
 
 // Session 60: the Flex Alert scorecard (California grid-stress tool v1). How much did CAISO's demand fall in the hours of
 // a Flex Alert or grid emergency, against what the weather and the calendar predicted, and what was that worth? Read from
@@ -164,7 +165,8 @@ export default async function FlexAlertScorecard() {
         programs dispatched with them. This page is an independent, replicable scorecard: for every alert day since July 2018 it compares the demand
         CAISO served in the alert hours with what a weather-and-calendar model predicted for those hours, and puts a wholesale price on the difference.
         Derived, tier <em>derived</em>; the <Link href="/data/methods/flex_alert_scorecard">method</Link> reads like a paper&apos;s, and a{" "}
-        <a href="https://github.com/SamuelEnrique/erw/blob/main/notebooks/flex_alert_scorecard.ipynb">notebook</a> reproduces every number.
+        {/* chain 800, session 13012 (P8): the repository's notebook is linked in the internal view's form alone (lib/fullpaths.ts) */}
+        {fullView() ? <a href="https://github.com/SamuelEnrique/erw/blob/main/notebooks/flex_alert_scorecard.ipynb">notebook</a> : <>notebook (<code className="font-mono">notebooks/flex_alert_scorecard.ipynb</code>)</>} reproduces every number.
       </p>
 
       <Section title="The answer, pooled" aside="flex_alert_model">

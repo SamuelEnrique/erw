@@ -477,7 +477,7 @@ never chooses where an action shows:
   EPA's rules for power plants (generating units, steam electric, coal ash) to `epa_needs_units`; OSMRE and coal
   mining to `eia_coal_mine_production_annual`; BOEM's wind to `boem_renewable_leases`, its oil and gas to
   `boem_ogor_lease_production_monthly`; BLM's oil and gas to `blm_oil_gas_statistics_annual`; capacity markets to
-  `iso_all_capacity_prices`; batteries to `storage_capacity`; a reliability grant to `eia861_utility_reliability`;
+  `iso_all_capacity_prices`; a reliability grant to `eia861_utility_reliability`;
   solar, wind and geothermal to `eia860m_planned_generators`; anything else to `policy_actions` itself. The page is the
   one whose own list of tables in `site/lib/pages.ts` names the table, else the table's row of the data catalogue
   (`/data#<table>`).

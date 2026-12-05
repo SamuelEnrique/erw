@@ -19,7 +19,8 @@ export const DOORS: Door[] = [
   },
   {
     id: "datacenters", href: "/cost-of-power", title: "Datacenters",
-    line: "What a large load pays for power, grid by grid.",
+    // session 13030 (first-visit S4): the door's own word for who pays, not "a large load"
+    line: "What a datacenter pays for power, grid by grid.",
     steps: ["Choose a grid, type a size in MW and press Show.", "Under How it runs, try Flexible and press Show again.", "Open All grids, then Sort and filter; choose Sort by and press Show."],
   },
   {

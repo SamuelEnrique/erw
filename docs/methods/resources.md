@@ -70,8 +70,8 @@ described, one entry a layer, in `site/data/resources/manifest.json`.
   The toggle is greyed, "not held", with that sentence on hover. The layer that is held, "Wind capacity factor
   (supply curve sites)", is the supply curve's own column and is not called gross.
 - **The interconnection queue, grid by grid.** The overlay reads the queue rows of `energy_projects` in the
-  live set. Read on 8 October 2026 it held 3,717: ERCOT 1,758, SPP 1,023, CAISO 514, ISO-NE 422, and none of
-  MISO or NYISO. Why, from `warehouse/metadata/run_status.csv`:
+  live set. Read on 8 October 2026 it held ERCOT 1,758, SPP 1,023 and CAISO 514 rows, ISO-NE's (held, not
+  counted here), and none of MISO or NYISO. Why, from `warehouse/metadata/run_status.csv`:
   - **MISO: paused while terms are reviewed.** Every pull of MISO's servers is paused since 4 October 2026
     (`docs/methods/miso_pause.md`): MISO's terms say "You agree not use any automated means, including, without
     limitation, agents, robots, scripts, or spiders, to access, monitor, or copy any part of this Website or the
@@ -211,7 +211,7 @@ The area in that hover is the data machine's, computed on a sphere from the sour
 
 ## Session 8608 (19 November 2026): the reader's read, and the state in the hover
 
-Five cases a reader would bring were taken on a build that holds the coal layer (`docs/reviews/resources-read-2026-11-19.md`: a transmission planner on the wind of the Plains, a power trader on the Permian's basin and plays, a student on Appalachia's coal, an AI lab's siting analyst at Phoenix, a battery developer on central Nevada's sun). Four were answered on the page and one half answered (the datacenters are held for a license). The read's one site gap is fixed:
+Five cases a reader would bring were taken on a build that holds the coal layer (`docs/reviews/resources-read-2026-11-19.md`: a transmission planner on the wind of the Plains, a power trader on the Permian's basin and plays, a student on Appalachia's coal, an AI lab's siting analyst at Phoenix, a developer on central Nevada's sun). Four were answered on the page and one half answered (the datacenters are held for a license). The read's one site gap is fixed:
 
 - **The hover names the state under the pointer.** It gave a latitude and a longitude and no place. After the coordinates it now says the state ("33.45 N, 112.07 W, in Arizona"), found among the states' outlines the map already draws (the Census Bureau's cartographic boundaries as `us-atlas` holds them; `stateAt` in `site/lib/resources.ts`). A point at sea, or in no state's outline, names none: the nearest state is never given. No layer's value is touched by it.
 

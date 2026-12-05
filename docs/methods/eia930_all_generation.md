@@ -1,6 +1,6 @@
 # EIA-930's hourly net generation, in all and by energy source, for the seven ISO balancing authorities and the Lower 48, from 26 August 2026
 
-Energy Research Warehouse (ERW), method note written in session 2284 (chain 104) for a table first written on 29 September 2026 (session 29, `archive/sessions/SESSION_29_REPORT.md`, the consolidation of eight tables into one, commit `5dc81a19`); its members `eia930_<ba>_generation` were first written on 25 September 2026 (session 5, `archive/sessions/SESSION_5_REPORT.md`, Task 2, commit `11dd8942`). Demand for the same respondents is `eia930_all_demand` (`docs/methods/eia930_all_demand.md`); the battery series alone, back to November 2024, is `eia930_all_storage` (`docs/methods/storage.md`).
+Energy Research Warehouse (ERW), method note written in session 2284 (chain 104) for a table first written on 29 September 2026 (session 29, `archive/sessions/SESSION_29_REPORT.md`, the consolidation of eight tables into one, commit `5dc81a19`); its members `eia930_<ba>_generation` were first written on 25 September 2026 (session 5, `archive/sessions/SESSION_5_REPORT.md`, Task 2, commit `11dd8942`). Demand for the same respondents is `eia930_all_demand` (`docs/methods/eia930_all_demand.md`).
 
 Tables: `eia930_all_generation`
 
@@ -57,7 +57,6 @@ The figures in this note were computed from the rows of `warehouse/output/eia930
 
 - 115,272 rows, the sum the header gives; each member's rows and range equal its header's "File holds" line (13,920, 12,528, 14,424, 12,528, 12,528, 12,528, 13,920, 22,896). No (entity, variable, ts_utc) twice; no blank value; unit MW throughout.
 - Each member header's list of variables is the set its rows hold.
-- **Against `eia930_all_storage`** (`eia930_storage.py`, the same route asked by another run): of the 6,960 battery hours here, 6,888 are there too and 6,866 are equal; the other 22 differ by a few MW (for example ISNE at 2026-10-14T22:00:00Z, 49 here and 0 there; US48 at 2026-10-08T08:00:00Z, -2,087 and -2,089), EIA's revisions between the two retrievals. 24 hours each of ISNE, MISO and SWPP are here and not there.
 - Against `eia930_all_demand`: the ratios above; ERCO, the islanded grid, is 0.999.
 
 ## Where the description and the data disagree
@@ -78,4 +77,4 @@ Recorded, not changed in session 2284: the three hours of all-zero ISNE fuels be
 
 ## What it does not hold
 
-- EIA-930's other balancing authorities; hours before 26 August 2026 (net generation for January to June 2018 is in `eia930_all_history`, without the fuels); EIA's per-fuel values for the hours a fuel was dropped; generation by plant or unit; CISO's batteries apart from `other` (CAISO's own battery series is `caiso_battery_storage`); a release time for any value.
+- EIA-930's other balancing authorities; hours before 26 August 2026 (net generation for January to June 2018 is in `eia930_all_history`, without the fuels); EIA's per-fuel values for the hours a fuel was dropped; generation by plant or unit; CISO's storage apart from `other`; a release time for any value.

@@ -53,7 +53,7 @@ The figures in this note were computed from the rows of `warehouse/output/eia930
 - 21,792 rows, the sum the header gives; each member's rows and range equal its header's "File holds" line. No (entity, variable, ts_utc) twice; no blank value; unit MW throughout; no placeholder column (the blank `market`, `node` and `vintage` are as the code writes them).
 - Every missing day is a whole UTC day, as the per-day rule makes it; the five respondents under the whole-window rule miss no hour.
 - **Against EIA's daily route** (`eia930_daily_demand`, type D, EIA's Eastern day): the hourly `demand_mw` summed over each Eastern day held whole equals EIA's daily value exactly on every such day of the seven ISOs (CISO 57, ERCO 50, ISNE 57, MISO 57, NYIS 53, PJM 57, SWPP 54 days). US48 equals it on 2 days of 57 (median ratio 1.00000, largest gap 47,782 MWh on 2026-10-01).
-- **Against the operators' own load:** NYISO's eleven zones summed (`nyiso_zone_load_hourly`) and NYIS's `demand_mw` differ by 0.2 MW on average over 1,022 hours (27 August to 10 October), against 526.9 and 526.3 MW with EIA's hour moved one hour either way. ERCOT's system load (`ercot_zone_load_hourly`): 95.3 MW over 797 hours, against 2,377.5 and 2,257.5 MW shifted; ratio of sums 0.9996. Both confirm the hour-start reading.
+- **Against the operators' own load:** ERCOT's system load (`ercot_zone_load_hourly`): 95.3 MW over 797 hours, against 2,377.5 and 2,257.5 MW shifted; ratio of sums 0.9996. It confirms the hour-start reading, as NYISO's zone load does (held for a license, its figures are not printed).
 
 ## Where the description and the data disagree
 

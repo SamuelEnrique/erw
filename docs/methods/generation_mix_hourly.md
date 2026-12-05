@@ -26,7 +26,7 @@ January 2019. No request is made: the builder reads files the warehouse already 
 
 Eight, as the site groups them: natural gas (EIA's NG), coal (COL), nuclear (NUC), wind (WND, WNB), solar (SUN, SNB),
 hydro (WAT), storage (BAT, PS, OES, UES; negative when charging) and other (OIL, GEO, OTH, UNK). From CAISO's own
-data: hydro is large and small hydro, storage is batteries, other is biogas, biomass, geothermal and other; imports
+data: hydro is large and small hydro, storage is CAISO's storage figure, other is biogas, biomass, geothermal and other; imports
 are not generation and are left out.
 
 Storage appears as a source only from when EIA itemizes it (Texas and New England from late 2024, MISO from 2025, SPP
@@ -48,7 +48,7 @@ sources, not of EIA's total.
 
 Why each test, from what the workbooks hold:
 
-- **The 5 percent.** In Texas from 6 to 14 December 2025 EIA's "other" repeats the batteries' output (other at
+- **The 5 percent.** In Texas from 6 to 14 December 2025 EIA's "other" repeats the storage output (other at
   3,281 MW in an hour with storage at 3,172), and the sources stand 5 to 8 percent above the total. Those hours are
   not held, and Texas's December 2025 is not written.
 - **PJM's 15 percent.** PJM itemizes no storage. In 2,689 of its hours, most of them at 05:00 and 06:00 from 2020 to
@@ -95,8 +95,8 @@ year; `x_side` is `eia930` or `caiso`, the source of that hour. Key: `entity, va
 
 What a record counts, so that a faulty hour is not a record:
 
-- **A share is of the hour's generation:** the sum of what its sources put out. A source below zero (batteries
-  charging, a solar farm's own use at night) adds nothing to it. Against net generation, a grid whose batteries charge
+- **A share is of the hour's generation:** the sum of what its sources put out. A source below zero (storage
+  charging, a solar farm's own use at night) adds nothing to it. Against net generation, a grid whose storage charges
   at midday would show solar above 100 percent.
 - **An hour of EIA's is not ranked when EIA's own balance does not close:** its demand differs from its net generation
   less its total interchange by more than 20 percent of demand, or its total interchange is blank. Such an hour is a
@@ -179,7 +179,7 @@ EIA's file for California holds no hydro in any of the 7,869 hours from 2019-10-
 Session 133 pulled CAISO's own supply by fuel back to June 2018 (`caiso_fuel_supply_history`: the same file, `https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv`, and the same reading as `caiso_fuel_supply`, which begins in June 2025). The join:
 
 - **The Pacific months October 2019 to August 2020 are read from CAISO's own supply, whole.** A month is never built on both sources. Demand stays EIA's, as from the join of 16 December 2025 (`eia930_caiso_break.md`).
-- Hydro is CAISO's large and small hydro; storage is its batteries; other is biogas, biomass, geothermal and other; imports are not generation.
+- Hydro is CAISO's large and small hydro; storage is its storage figure; other is biogas, biomass, geothermal and other; imports are not generation.
 - The rows of those months carry the join's source (`erw:generation_mix_hourly_caiso`), and the page names them "from CAISO's own data".
 - No cleanest or dirtiest hour is taken from those months: EIA's carbon intensity there still divides by a total without hydro.
 - September 2019 and October 2020 are still not held: they fail the mix's own completeness tests on EIA's hours, for other reasons than hydro.
@@ -195,7 +195,7 @@ Result: California holds 90 months in the mix (79 before), and the years 2019 an
 - **What the inventory still cannot give:** a unit's capacity in an earlier year when it has been uprated or derated since (the inventory holds today's nameplate), and the balancing authority it was in before a change of authority.
 - **Availability** of a fuel, for a year and a season: by local hour, the mean over the held hours of the fuel's output (not below zero) over its installed nameplate MW that month, percent. Seasons are by month within the calendar year: winter is January, February and December; spring March to May; summer June to August; autumn September to November. Hydro and storage are set against their capacity together, as on the stress view. A season needs 60 held hours in every hour of the day.
 - **The 100 tightest hours** of a year are `grid_stress.md`'s: the held hours with the highest net load. The table now gives every fuel for every year from 2019.
-- **Storage is batteries, flywheels, compressed air and pumped storage together**, as EIA's technology groups them; hydro is conventional hydro.
+- **Storage is EIA's storage technologies together, pumped storage included**; hydro is conventional hydro.
 - **Nameplate is not what a plant can give on a day.** Output over nameplate is low for a fuel that is dispatched (gas), for one that depends on weather, and where units are on outage.
 
 ## The note on nuclear's row
@@ -266,5 +266,5 @@ Each number `/grid` shows carries its key (`site/components/Num.tsx`), which `si
 
 - `eia930_generation_latest`, `net_generation_mw` (a `series_esum` key): on the Mix tab, the block "today so far": the sum of the hourly net generation of the latest UTC day held, over its complete hours, in MWh.
 - `state_generation_mix_monthly`, `net_generation_<natural_gas, coal, nuclear, wind, solar, hydro, other_renewables, oil_and_other, not_itemized>_mwh`: the block "monthly mix since 2001", the table's last column: each fuel group's MWh in the newest month held for the state chosen (the United States, `eia:US`, unless another is chosen).
-- `eia930_all_generation`, `net_generation_<coal, geothermal, hydro, natural_gas, nuclear, oil, other, other_storage, pumped_storage, solar, solar_with_battery, unknown, unknown_storage, wind, wind_with_battery, battery>_mw`: the latest hour's blocks that open the Mix tab (`components/grid/NowView.tsx`), "The mix in that hour": each source's net generation in MW, as EIA names it, in the latest hour that holds the total; the largest of them is also named in the tab's first sentence.
+- `eia930_all_generation`, `net_generation_<coal, geothermal, hydro, natural_gas, nuclear, oil, other, solar, unknown, wind>_mw` (one column a source, as EIA names it; the storage group's columns are named in `storage.md`): the latest hour's blocks that open the Mix tab (`components/grid/NowView.tsx`), "The mix in that hour": each source's net generation in MW, as EIA names it, in the latest hour that holds the total; the largest of them is also named in the tab's first sentence.
 - `eia930_all_demand`, `demand_forecast_mw`: the block "yesterday" under them (`components/grid/Conditions.tsx`): EIA's day-ahead demand forecast for the hour of the day's peak demand; the error beside it is the peak demand less that forecast.
