@@ -50,7 +50,8 @@ class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
     def test_the_rule_is_in_one_exported_place_and_open_reads_it(self):
         about = src("site", "lib", "about.ts")
         # chain 800: the rule moved to its own module, lib/toolheld.ts, which about.ts re-exports (test 408)
-        self.assertIn("export const TOOL_HELD_TABLE = /^battery_stack/;", src("site", "lib", "toolheld.ts"))
+        # session 13516 (laptop audit LB34): the seller tool's own table and source too
+        self.assertIn("export const TOOL_HELD_TABLE = /^battery_stack|^merchant_revenue(_monthly)?$/;", src("site", "lib", "toolheld.ts"))
         self.assertIn('export { TOOL_HELD_TABLE, toolHeldSource };', about)
         self.assertIn("window 1's reviewer walk", about)
         self.assertIn("if (TOOL_HELD_TABLE.test(r.table_name)) return false;", about)
@@ -61,7 +62,9 @@ class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
         # the count of the Tables section and its rows are the same filtered list
         self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held whole for a license", page)  # 13508 (FD12)
         ds = src("site", "lib", "datasources.ts")
-        self.assertIn("if (toolHeldSource(s.source)) continue;", ds)
+        # session 13516 (LB35): through the one rule /terms reads (lib/toolheld.ts registryListed), which calls toolHeldSource
+        self.assertIn("if (!registryListed(s)) continue;", ds)
+        self.assertIn("return !toolHeldSource(s.source) && !heldRegistryRow(s);", src("site", "lib", "toolheld.ts"))
 
     def test_open_leaves_out_the_battery_tools_tables_and_keeps_battery_data(self):
         got = node_json(
@@ -81,7 +84,10 @@ class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
             'const ds = await import("@/lib/datasources"); const { DOCS } = await import("@/lib/markdown");'
             "console.log(JSON.stringify(ds.publishers(DOCS.sources, [], DOCS.license_verdicts ?? []).flatMap((p) => p.reports)));")
         self.assertFalse([r for r in got if r.startswith("The battery revenue stack")])
-        self.assertTrue([r for r in got if r.startswith("Today's Outlook: batteries trend")])  # CAISO's battery data stays
+        # session 13516 (laptop audit LB35): /data lists the registry by the one rule /terms reads (lib/toolheld.ts
+        # registryListed), which leaves out every battery, storage and shoulder row (the ruling of 4 December); CAISO's
+        # battery outlook was kept here until then (first-visit /data FD38 asked it of Samuel)
+        self.assertFalse([r for r in got if r.startswith("Today's Outlook: batteries trend")])
 
 
 class TheDatacenterNoteDocumentsNoSellerTable(unittest.TestCase):
@@ -127,8 +133,9 @@ class TheLooseEndsAreTied(unittest.TestCase):
 
     def test_terms_leaves_out_the_battery_tools_own_source(self):
         terms = src("site", "app", "terms", "page.tsx")
-        self.assertIn('import { toolHeldSource } from "@/lib/toolheld";', terms)
-        self.assertIn("&& !toolHeldSource(s.source)", terms)
+        # session 13516 (LB35): the one rule with /data, lib/toolheld.ts registryListed, which calls toolHeldSource
+        self.assertIn('import { registryListed } from "@/lib/toolheld";', terms)
+        self.assertIn("DOCS.sources.filter(registryListed)", terms)
 
     def test_the_seller_table_names_the_seller_note(self):
         code = src("warehouse", "derived", "merchant_revenue.py")
