@@ -45,11 +45,13 @@ class RedivisHoldsWhatItsListMarks(unittest.TestCase):
         for gone in ("Every ERW table, full history, versioned", "The full history of every table, and the tables not in the live set, are on",
                      'title="On Redivis; version 1 is pending release"', "The ERCOT yearly history and the EIA-860M operating and planned generator tables are on Redivis only"):
             self.assertNotIn(gone, page)
-        self.assertIn("marks the table in version 1; a table the list marks held is not on Redivis yet (the account&apos;s storage is full). On Redivis, version 1 is pending release.", page)
+        # session 13508 (first-visit /data FD20): full history only for the tables version 1 lists, pending release
+        self.assertIn("Full history is on Redivis only for the tables version 1 lists, and version 1 is pending release.", page)
         # session 12410 (hostile read M11): no row links Redivis until version 1 is released; the row says so in plain text
         self.assertIn("title=\"Not in the site's live set; Redivis version 1 is pending release\">Not yet released</span>", page)
-        self.assertIn("The tables version 1&apos;s list marks in version 1, full history, versioned:", page)
-        self.assertIn("the ERCOT yearly history is not in the live set and, version 1&apos;s list marking it held, not yet on the dataset linked here.", page)
+        # session 13508 (FD22, FD24): only version 1's tables, and the site holds part of the warehouse
+        self.assertIn("The tables in version 1, with full history (version 1 is not released yet):", page)
+        self.assertIn("This site holds part of the warehouse: the last 35 days", page)
 
 
 if __name__ == "__main__":

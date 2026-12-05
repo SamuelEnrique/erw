@@ -270,7 +270,7 @@ class AskPage(unittest.TestCase):
         """Session 12410, hostile read M3 and S1: /data's count is About's (lib/about.ts open), held tables counted apart."""
         page = src("site", "app", "data", "page.tsx")
         self.assertIn('import { open } from "@/lib/about";', page)
-        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held for a license", page)
+        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held whole for a license", page)  # 13508 (FD12)
         self.assertNotIn("public tables</>", page)
         self.assertNotIn("Every public table, the publisher", page)
 

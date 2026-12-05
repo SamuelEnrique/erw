@@ -48,9 +48,9 @@ class TheLeadSaysWhatIsListed(unittest.TestCase):
         page = flat(src("site", "app", "data", "page.tsx"))
         self.assertNotIn("Every public table in the ERW.", page)
         self.assertNotIn("retrieval time of every row", page)
-        self.assertIn("The public tables in the site&apos;s live catalogue.", page)
-        self.assertIn("with the source report and retrieval time in its header lines, and on each row where the table has the columns", page)
-        self.assertIn("Nor is a public table the live set holds back", page)
+        # session 13508 (first-visit /data FD30): the tip in plain words, still saying a public table may be missing
+        self.assertIn("The tables in the site&apos;s catalogue, open or held for a license.", page)
+        self.assertIn("neither is a public table the site does not yet carry:", page)
         self.assertIn("lists every table of the warehouse.", page)
 
 

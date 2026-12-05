@@ -37,7 +37,7 @@ class DataPage(unittest.TestCase):
         page = src("site", "app", "data", "page.tsx")
         # one status from the license record, said by the License, Download and In your tools columns alike
         self.assertIn("function rowStatus(r: { table_name: string; license: string }): string {", page)
-        self.assertIn("<span className=\"text-muted\">Held: {rowStatus(r)}</span>", page)
+        self.assertIn('<span className="text-muted" data-held="unsettled">Held</span>', page)  # session 13508 (FD16)
         self.assertIn("Not public ({rowStatus(r)})", page)
         self.assertNotIn("Not public ({verdictOf(r.table_name)})", page)
         # the License column no longer prints the catalogue's "public" for a table the packages refuse
@@ -45,8 +45,8 @@ class DataPage(unittest.TestCase):
         lic = lic[:lic.index("</td>")]
         self.assertLess(lic.index("refusal(r.table_name)"), lic.index("r.license"))
         # a table not public is held before the download and the plain words are tested
-        cell = page[page.index("Held: license needed"):]
-        self.assertLess(cell.index("Held: {rowStatus(r)}"), cell.index("/api/download?table="))
+        cell = page[page.index('data-held={openNames.has(r.table_name) ? "part" : "whole"}'):]
+        self.assertLess(cell.index('data-held="unsettled"'), cell.index("/api/download?table="))
 
     def test_m5_no_held_publisher_is_called_public(self):
         ds = src("site", "lib", "datasources.ts")

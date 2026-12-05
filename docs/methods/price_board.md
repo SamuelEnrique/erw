@@ -1,4 +1,4 @@
-# Price board v2: method
+# Price board: method
 
 Tables: `price_board_latest`, `price_board_peak_offpeak`, `price_board_spreads` (session 2340; as held on 24 October 2026, 3,237, 3,894 and 2,488 rows)
 
