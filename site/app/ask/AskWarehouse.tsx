@@ -3,8 +3,9 @@
 // the form the page had until session 299 (app/ask/AskForm.tsx, which the Grid tool's panel still uses until it becomes
 // a link here), brought to the brand (docs/brand.md): one box, eight starter questions placed in it and never sent until
 // the reader presses Ask, and each answer drawn as a short piece of writing, not a chat bubble, with every table it read
-// beside its source report and the day the table was last read. How an answer was made (the queries, the model, its
-// cost) is in a hover tip, not in grey words on the page.
+// beside its source report and the day the table was last read. How an answer was made (the queries, the model, the
+// seconds) is in a hover tip, not in grey words on the page; the model's cost is not shown (first-visit read K5,
+// session 13504).
 import { useRef, useState } from "react";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { SeriesBlock, type Series } from "@/components/ask/AskPanel";
@@ -46,7 +47,7 @@ function Sources({ citations, reads }: { citations: Citation[]; reads: Read[] })
         <tr className="text-xs text-muted">
           <th scope="col" className="py-1.5 pr-3 font-normal">Table</th>
           <th scope="col" className="py-1.5 pr-3 font-normal">Source</th>
-          <th scope="col" className="py-1.5 font-normal">Read</th>
+          <th scope="col" className="py-1.5 font-normal">Last read</th>
         </tr>
       </thead>
       <tbody>
@@ -78,7 +79,7 @@ function Sources({ citations, reads }: { citations: Citation[]; reads: Read[] })
 
 function Answer({ t, n }: { t: Turn; n: number }) {
   const r = t.res;
-  const how = `${r.tool_calls} warehouse ${r.tool_calls === 1 ? "query" : "queries"} by ${r.model}${typeof r.seconds === "number" ? `, ${r.seconds.toFixed(1)} seconds` : ""}${r.retried ? "; a first draft was sent back because a number could not be traced" : ""}${r.cost_usd !== null ? `; model cost USD ${r.cost_usd.toFixed(3)}` : ""}.`;
+  const how = `${r.tool_calls} warehouse ${r.tool_calls === 1 ? "query" : "queries"} by ${r.model}${typeof r.seconds === "number" ? `, ${r.seconds.toFixed(1)} seconds` : ""}${r.retried ? "; a first draft was sent back because a number could not be traced" : ""}.`;
   return (
     <article className="border-t border-rule pt-4" data-ask-answer={r.status} aria-live={n === 0 ? "polite" : undefined}>
       <h2 className="font-serif text-xl leading-snug text-ink">{t.question}</h2>
@@ -132,7 +133,7 @@ export function AskWarehouse({ grid = null, initial = "", placeholder, starters 
         <label htmlFor="ask-q" className="block text-sm font-semibold">Your question</label>
         <textarea id="ask-q" ref={box} value={q} onChange={(e) => setQ(e.target.value)} maxLength={500} rows={2}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); e.currentTarget.form?.requestSubmit(); } }}
-          placeholder={placeholder ?? "For example: what was the average real-time price at ERCOT's Houston hub over the last 7 days?"}
+          placeholder={placeholder ?? (turns.length ? "Type the next question." : "Type a question, or pick one below.")}
           className="mt-1 w-full resize-y border border-muted bg-white px-3 py-2 text-base text-ink focus:border-accent focus:outline-none" />
         <div className="mt-2 flex flex-wrap items-center gap-2">
           <button type="submit" disabled={busy || !q.trim()} className="min-h-11 border border-accent bg-accent px-5 py-2 text-sm font-semibold text-white disabled:opacity-60" data-ask-send="1">
@@ -146,8 +147,8 @@ export function AskWarehouse({ grid = null, initial = "", placeholder, starters 
       </form>
 
       {starters.length && !turns.length ? (
-        <section aria-label="Questions to start with" className="mt-6 max-w-3xl" data-ask-starters={starters.length}>
-          <h2 className="mb-2 text-sm font-semibold">Questions to start with</h2>
+        <section aria-label="Pick a question, then press Ask" className="mt-6 max-w-3xl" data-ask-starters={starters.length}>
+          <h2 className="mb-2 text-sm font-semibold">Pick a question, then press Ask</h2>
           <ul className="grid gap-2 sm:grid-cols-2">
             {starters.map((x) => (
               <li key={x}>
@@ -165,7 +166,7 @@ export function AskWarehouse({ grid = null, initial = "", placeholder, starters 
           {[...turns].reverse().map((t, i) => <Answer key={turns.length - i} t={t} n={i} />)}
         </div>
       ) : null}
-      {turns.length > 1 ? <p className="mt-4 max-w-3xl text-sm">A question is read as a follow-up to the last {Math.min(turns.length, MAX_HISTORY)}. Start a new conversation for a new subject.</p> : null}
+      {turns.length > 1 ? <p className="mt-4 max-w-3xl text-sm">Each question follows on from the last {Math.min(turns.length, MAX_HISTORY)} answers.</p> : null}
     </div>
   );
 }
