@@ -317,6 +317,12 @@ No model is called again tonight.
 4. For a reviewer, show only the eight filled tabs of a report, not the five that say "Connect PitchBook or
    Harmonic"? Default: no (your ruling of 8 October). (/thesis FT24)
 5. Next night, ask h16 to h20 and re-ask h03, h04 and the new placeholder's question (about USD 0.60)? Default: yes.
+6. The transmission and interconnection software showcase report names MISO, PJM and ISO New England as users of
+   that software and in FERC's order of July 2025, with no figure of theirs, and names battery storage as a category of
+   the queue ("battery storage fell 32%", a national figure from its web sources; a trend titled "Solar and storage
+   dominate the queue", drawn over the solar series only). Keep it on the showcase as it is? Default: yes; your ruling
+   names the battery tools and a held grid's own figures, and this report has neither. (The nuclear report names no
+   held grid and no battery; both cards' counts equal their reports.)
 
 Yours and not asked here, each kept as it is: your line of 16 November and "the data architecture" and "context
 layer" (/about FB19 to FB23, /start S18); the niche label and its example (FT22, FT23); the showcase rule (FT25);
