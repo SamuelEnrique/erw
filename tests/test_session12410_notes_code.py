@@ -111,5 +111,20 @@ class CostOfPowerLead(unittest.TestCase):
         self.assertIn('x.view === "grids" ? <GridsView />', src("site", "app", "cost-of-power", "page.tsx"))
 
 
+class CostOfPowerKeys(unittest.TestCase):
+    """The note names the check keys the page and check-values.mjs use, not the older cop|flat and cop|cheap80."""
+
+    def test_the_note_names_the_keys_the_code_uses(self):
+        note = src("docs", "methods", "cost_of_power.md")
+        script = src("site", "scripts", "check-values.mjs")
+        grids = src("site", "app", "cost-of-power", "GridsView.tsx")
+        for k in ("energy", "flat_price", "flat_cost", "cheap_price", "cheap_cost"):
+            self.assertIn(f"`cop|{k}|...`", note, k)
+            self.assertIn(f"cop|{k}|", grids, k)
+        for k in ("flat_price", "flat_cost", "cheap_price", "cheap_cost", "energy"):
+            self.assertIn(f'what === "{k}"', script, k)
+        self.assertNotIn("(keys `cop|flat|...`", note)
+
+
 if __name__ == "__main__":
     unittest.main()
