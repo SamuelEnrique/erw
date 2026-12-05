@@ -167,7 +167,8 @@ class ThePage(unittest.TestCase):
         # session 299: four tabs; the Now blocks open the Mix tab, the Exchange blocks sit under the gravity shape, Ask is the panel beside every tab
         page = src("site", "app", "grid", "page.tsx")
         self.assertIn("<Brand>", page)
-        for words in ("<ToolPicker label=\"Grid\"", "<ToolTabs label=\"Views\"", '<div data-grid-now="1"><NowView', '{view === "network" ? <NetworkView', "<MixView c={mix} />",
+        # chain 800 (the Grid's look B, session 13041): the grid picker is the look parts' ViewTabs (wiring-grid-mix.patch)
+        for words in ("<ViewTabs label=\"Grid\"", "<ToolTabs label=\"Views\"", '<div data-grid-now="1"><NowView', '{view === "network" ? <NetworkView', "<MixView c={mix} />",
                       "<EmissionsParts focus={`eia930:${grid.ba}`} grid={grid.slug} />",  # session 1151: grid names the keyed panel "<MixClean c={mix} />", '<div className="mt-10"><ExchangeView grid={grid} /></div>', "<AskView grid={grid} question={one(sp.q) ?? \"\"} tab={view} compact />",
                       "<GridMixParts", "<GridCleanParts", "<MixTable />", '{view === "gravity" ? (', '<aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask"', '<details className="mt-10 border-t border-rule pt-3 text-sm" data-decisions="299">'):
             self.assertIn(words, page)

@@ -71,13 +71,16 @@ class Fault3TheNetExportCardHasNoUnitWithoutAFigure(unittest.TestCase):
 
     def card(self):
         s = src("site", "components", "grid", "NowView.tsx")
-        i = s.index('label={ties.length && !out ? "Net import" : "Net export"}')
-        return s[i:s.index("/>", s.index("note={ties.length", i))]
+        # chain 800 (the Grid's look B, session 13041, from wiring-grid-mix.patch): the card is a secondary figure of
+        # HeadlineFigure, one object on one line, so the pin reads that line
+        i = s.index('{ label: ties.length && !out ? "Net import" : "Net export"')
+        return s[i:s.index("
+", i)]
 
     def test_the_unit_follows_the_figure(self):
         c = self.card()
-        self.assertIn('unit={ties.length ? "MW" : undefined}', c)
-        self.assertNotIn('unit="MW"', c)
+        self.assertIn('unit: ties.length ? "MW" : undefined', c)
+        self.assertNotIn('unit: "MW"', c)
         # the words are still the card's (tests/test_session266.py holds them)
         self.assertIn('grid.slug === "us48" ? "by grid" : "not reported"', c)
 

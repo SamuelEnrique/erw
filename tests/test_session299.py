@@ -90,7 +90,7 @@ class TheAddress(unittest.TestCase):
 class ThePage(unittest.TestCase):
     def test_the_picker_once_the_tabs_the_panel_and_the_decisions(self):
         page = src("site", "app", "grid", "page.tsx")
-        self.assertEqual(page.count("<ToolPicker "), 1)
+        self.assertEqual(page.count("<ViewTabs "), 1)   # chain 800 (session 13041): the grids as the look parts' ViewTabs
         self.assertEqual(page.count("<ToolTabs "), 1)
         self.assertIn('items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))}', page)
         for tab in ("network", "mix", "clean", "gravity"):

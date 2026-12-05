@@ -152,7 +152,8 @@ class ThePage(unittest.TestCase):
 
     def test_the_seven_grids_own_blocks_stand_as_they_were(self):
         for words in (
-            '<ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />',
+            # chain 800 (the Grid's look B, session 13041): the grids as the look parts' ViewTabs, the held ones hidden from a reviewer
+            '<ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} />',
             '<ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />',
             '{view === "network" ? <NetworkView keep={keep} node={p.node} grid={grid} /> : null}',
             '<div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>',
@@ -172,7 +173,7 @@ class ThePage(unittest.TestCase):
             self.assertNotIn("regions", src(*rel).replace("@/lib/regions", "").replace("lib/regions.ts", ""), rel)
 
     def test_the_pickers_row_until_the_index_is_on_the_site(self):
-        self.assertIn("<RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />", self.page)
+        self.assertIn("<RegionSelect index={index} on={null} view={view} alike={alikeOf(index)} />", self.page)   # chain 800 (session 13041): the regions as one Select in a Fold
         self.assertIn('data-region-picker="absent"', self.views)
         self.assertIn('words="not built yet"', self.views)
         self.assertIn("site/data/regions/index.json", self.views)
