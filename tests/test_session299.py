@@ -137,8 +137,11 @@ class ThePage(unittest.TestCase):
     def test_the_gravity_note_names_the_source_the_break_and_the_undrawn(self):
         note = src("site", "app", "network", "NetworkGravity.tsx")
         block = note[note.index('data-gravity-note="1"'):]
-        for words in ("EIA-930", "CAISO", "December 2025", "square root", "63 other balancing authorities"):
+        # chain 800, session 13094 (the laptop's audit row LA58): the count is computed from the snapshot (55 authorities
+        # and 8 neighbours abroad today), no longer written out as "63 other balancing authorities"
+        for words in ("EIA-930", "CAISO", "December 2025", "square root", "{words.charAt(0).toUpperCase() + words.slice(1)} are not drawn."):
             self.assertIn(words, block)
+        self.assertIn("const words = notDrawnWords([...names.keys()]);", note)
 
 
 class TheGravityRule(unittest.TestCase):

@@ -84,3 +84,23 @@ export function netImportAt(links: { a: string; b: string; mw: (number | null)[]
   }
   return n ? sum : null;
 }
+
+// Chain 800, session 13094 (the laptop's audit row LA58; hostile read G10): the network's operators in Canada and Mexico,
+// which appear in EIA-930 only as the other side of a US authority's ties (they file no form of their own). The snapshot
+// does not mark them, so their codes are named here; every count the gravity shape writes is computed from the snapshot.
+export const ABROAD = ["AESO", "BCHA", "CEN", "HQT", "IESO", "MHEB", "NBSO", "SPC"];
+
+/** The network's nodes the gravity shape does not draw, from the snapshot: the US authorities other than the seven
+ *  grids, and the operators abroad. */
+export function notDrawn(ids: readonly string[]): { authorities: number; abroad: number } {
+  const seven = new Set(GRAVITY_GRIDS.map((g) => g.id));
+  const abroad = ids.filter((id) => ABROAD.includes(id)).length;
+  const authorities = ids.filter((id) => !ABROAD.includes(id) && !seven.has(id) && id !== GRAVITY_CENTER).length;
+  return { authorities, abroad };
+}
+
+/** The words for them: "the other 55 authorities and 8 neighbours abroad". */
+export function notDrawnWords(ids: readonly string[]): string {
+  const { authorities, abroad } = notDrawn(ids);
+  return `the other ${authorities} ${authorities === 1 ? "authority" : "authorities"}${abroad ? ` and ${abroad} ${abroad === 1 ? "neighbour" : "neighbours"} abroad` : ""}`;
+}

@@ -39,7 +39,11 @@ import { PriceControls, priceLine, priceRange as mapPriceRange, priceValue, useP
 import { netFromPage, netToPage } from "@/lib/gridtool";
 import { useInternal } from "@/components/Internal";
 import { useReviewer } from "@/components/Reviewer";
-import { GRAVITY_CENTER, GRAVITY_GRIDS, netImportAt } from "@/lib/networkGravity";
+import { GRAVITY_CENTER, GRAVITY_GRIDS, netImportAt, notDrawnWords } from "@/lib/networkGravity";
+// chain 800, session 13094 (the laptop's audit rows LA58, LA61, LA63): the hour's notes and the gravity key in hover tips,
+// the trace's note in a Fold, the counts computed from the snapshot, two notes held to the measure
+import { Tip } from "@/components/tool/ToolPage";
+import { Fold } from "@/components/look";
 
 // session 180: the map is loaded when it is first shown, so the network's own load is what it was
 const NetworkMap = dynamic(() => import("./NetworkMap").then((m) => m.NetworkMap), { ssr: false });
@@ -596,15 +600,15 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       </div>
       <div className="mb-1 text-xs text-muted" data-network-view={view.key} {...(v3 ? { "data-frame": unit, "data-t": isDayView ? ts.slice(0, 10) : ts, "data-playing": playing ? "1" : "0",
         "data-price-rings": String(priceRings), "data-frames": String(range[1] - range[0]), "data-restored": restored ? "1" : "0" } : {})}>
-        Showing: {view.title}.{failed ? <span className="text-accent"> {failed}</span> : null}{view.note ? <> {view.note}</> : null}{view.batteryNote && !reviewer ? <> {view.batteryNote}</> : null}
+        Showing: {view.title}.{failed ? <span className="text-accent"> {failed}</span> : null}{view.note || (view.batteryNote && !reviewer) || (v3 && view.key === "live" && v3.complete) ? <Tip label="the hour shown" id="net-showing">{view.note ? <>{view.note}</> : null}{view.batteryNote && !reviewer ? <> {view.batteryNote}</> : null}
         {v3 && view.key === "live" && v3.complete ? (
-          <span className="block" data-complete-hour={v3.complete.hour ?? "none"}>
+          <span className="mt-1 block" data-complete-hour={v3.complete.hour ?? "none"}>
             {v3.complete.hour ? <>The week opens on {v3.complete.hour.slice(0, 13).replace("T", " ")}:00 UTC, the newest hour that every one of the {v3.complete.reporting} reporting pairs holds.
               {v3.complete.newest !== v3.complete.hour ? <> Later hours, to {v3.complete.newest.slice(0, 13).replace("T", " ")}:00 UTC, are on the slider; the newest holds {v3.complete.newestPairs} of the {v3.complete.reporting}.</> : null}</>
               : <>No hour of the week holds every reporting pair; the newest hour is shown.</>}
             {v3.complete.silent.length ? <> Not reporting for two days or more: {v3.complete.silent.map((x) => `${x.a} with ${x.b}${x.last ? ` (last ${x.last.slice(0, 13).replace("T", " ")}:00 UTC)` : " (nothing this week)"}`).join("; ")}.</> : null}
           </span>
-        ) : null}
+        ) : null}</Tip> : null}
         {thin && thin.held < 0.5 * thin.usual ? (
           <span className="block text-accent" data-thin-day={`${thin.held}/${thin.usual}`}>
             {thin.held === 0 ? <>EIA&apos;s file holds no flow for this day: nothing is drawn between the grids, and nothing stands in for it.</>
@@ -623,7 +627,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
           <NetworkGravity gen={gravity.gen} net={gravity.net} held={gravity.held} names={new Map(snap.nodes.map((n) => [n.id, n.name]))} colorOf={(id) => colorOf(view.intensity(id, hour), lo, hi)}
             pick={pick?.id ?? null} neighbours={mapNeighbours} onPick={(id) => setPick(snap.nodes.find((n) => n.id === id) ?? null)} />
         ) : noGl ? (
-          <p className="border border-rule bg-panel p-4 text-sm">
+          <p className="max-w-3xl border border-rule bg-panel p-4 text-sm">
             This browser cannot draw 3D (WebGL is not available), so the network is not shown. The table of balancing authorities below, and{" "}
             <Link href="/grid">grid conditions</Link>, hold the same numbers.
           </p>
@@ -721,10 +725,10 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
                         ))}
                       </ol>
                     ) : <p className="mt-1">No neighbour supplied it on net over this period.</p>}
-                    <p className="mt-1 text-xs text-muted">
+                    <div className="mt-1" data-trace-note="1"><Fold label="What a trace is"><p className="m-0 max-w-[68ch] text-sm">
                       {fmt(traced.inMwh)} MWh came in on net from the neighbours listed{traced.outMwh > 0 ? <>; {fmt(traced.outMwh)} MWh went out to the others</> : null}. A share is of that inflow.
                       These are physical flows over the ties, as each balancing authority reported them: not contracts, and not where the power was generated. A supplier&apos;s own suppliers are its net inflows over the same period; nothing says their power is the power passed on.
-                    </p>
+                    </p></Fold></div>
                   </div>
                 ) : null}
               </div>
@@ -739,7 +743,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
         <span className="flex items-center gap-1">Carbon intensity of generation:
           <span className="inline-block h-2 w-24" style={{ background: "linear-gradient(90deg, var(--color-intensity-low), var(--color-intensity-mid), var(--color-intensity-high))" }} /> {fmt(lo)} to {fmt(hi)} kg CO2/MWh; grey: not held.
           {view.kind === "live" ? <> The color updates daily (latest hour {ciTs.slice(0, 13).replace("T", " ")}:00 UTC); the links and demand, hourly.</> : <> In a story, each day&apos;s own.</>}</span>
-        {shape === "gravity" ? <span data-gravity-key="1">Circle: the grid&apos;s net generation in the hour shown (EIA-930), its area to scale with the Lower 48&apos;s at the center. Nearer the center: a net importer; farther out: a net exporter, by its net imports as a share of its generation (a quarter or more is the full pull); on the dashed ring: neither. The other {snap.nodes.length - GRAVITY_GRIDS.length} balancing authorities are drawn in the Network and Map shapes: their generation is not in the live set. A dashed outline: generation not held for the hour.</span>
+        {shape === "gravity" ? <span data-gravity-key="1">Circle: the grid&apos;s net generation; nearer the center, a net importer.<Tip label="the gravity key" id="net-gravity-key">Circle: the grid&apos;s net generation in the hour shown (EIA-930), its area to scale with the Lower 48&apos;s at the center. Nearer the center: a net importer; farther out: a net exporter, by its net imports as a share of its generation (a quarter or more is the full pull); on the dashed ring: neither. {(() => { const w = notDrawnWords(snap.nodes.map((n) => n.id)); return w.charAt(0).toUpperCase() + w.slice(1); })()} are drawn in the Network and Map shapes: their generation is not in the live set. A dashed outline: generation not held for the hour.</Tip></span>
           : shape === "map" ? <span data-map-key="1">Region: the balancing authority&apos;s area as the boundary file gives it; the line on the map says what that file is. {batteriesOn ? <>Ring: batteries reported for the {unit}, fuller as they discharge, emptier as they charge, as in the Network view. </> : null}The prices&apos; ring is drawn in the Network view; the panel holds its numbers here.</span>
           : <span>Sphere: demand (the seven ISOs) or interchange volume (the others)</span>}
         {batteriesOn && shape === "network" ? <span>Ring: batteries reported for the hour, fuller as they discharge, emptier as they charge.</span> : null}
@@ -767,7 +771,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
           </div>
         ) : pick ? (
           // session 8604 (the reader's read, row 3): a grid is chosen, and the table holds none of its twelve months: say that, not "Click a grid"
-          <p className="mt-2" data-neighbours-not-held={pick.id}>Not held for {pick.name}: the neighbours&apos; twelve months need a grid&apos;s demand, which the table behind them (ba_supply_monthly) holds for the seven ISO grids only.</p>
+          <p className="mt-2 max-w-3xl" data-neighbours-not-held={pick.id}>Not held for {pick.name}: the neighbours&apos; twelve months need a grid&apos;s demand, which the table behind them (ba_supply_monthly) holds for the seven ISO grids only.</p>
         ) : <p className="mt-2 text-muted">Click a grid, or choose one above.</p>}
       </details>
     </div>

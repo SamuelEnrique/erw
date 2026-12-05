@@ -110,7 +110,8 @@ class ThePageAroundTheReadersCases(unittest.TestCase):
         self.m = src("site", "app", "network", "NetworkMap.tsx")
 
     def test_a_grid_chosen_with_no_twelve_months_says_so(self):
-        self.assertIn("<p className=\"mt-2\" data-neighbours-not-held={pick.id}>Not held for {pick.name}: ", self.n)
+        # chain 800, session 13094 (the laptop's audit row LA63): held to the measure
+        self.assertIn("<p className=\"mt-2 max-w-3xl\" data-neighbours-not-held={pick.id}>Not held for {pick.name}: ", self.n)
         self.assertIn('<p className="mt-2 text-muted">Click a grid, or choose one above.</p>', self.n)     # with no grid chosen, as before
         self.assertLess(self.n.index("data-neighbours-not-held"), self.n.index("Click a grid, or choose one above."))
 
