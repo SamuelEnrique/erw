@@ -25,14 +25,15 @@ const test = async (name, f) => {
 
 await test("what a table holds, from the catalogue's own fields", () => {
   assert.equal(holdsLine({ sector: "power", iso: "CAISO;ERCOT", interval: "P1M", ts_min: "2018-07-01T00:00:00+00:00", ts_max: "2026-10-01T00:00:00+00:00", source_report: "erw:cost_of_power" }),
-    "power data; CAISO, ERCOT; step P1M; 2018-07-01 to 2026-10-01; from erw:cost_of_power");
+    "power data; CAISO, ERCOT; 2018-07-01 to 2026-10-01");   // session 13504 (K10): no step code, no source codes
   assert.equal(holdsLine({ sector: null, iso: "none", interval: null, ts_min: null, ts_max: null, source_report: null }), "");
 });
 
 await test("the nearest: the tables looked at that the catalogue holds, at most three, each once", async () => {
   const near = await nearestFor(["cost_of_power_monthly", "no_such_table", "merchant_revenue_monthly", "cost_of_power_monthly"]);
   assert.deepEqual(near.map((x) => x.table), ["cost_of_power_monthly", "merchant_revenue_monthly"]);
-  assert.match(near[0].holds, /^power data; .*step P1M; .* to .*; from erw:cost_of_power$/);
+  assert.match(near[0].holds, /^power data; .* to \d{4}-\d{2}-\d{2}$/);
+  assert.ok(!near[0].holds.includes("step ") && !near[0].holds.includes("from erw:"));
   assert.deepEqual(await nearestFor([]), []);
 });
 

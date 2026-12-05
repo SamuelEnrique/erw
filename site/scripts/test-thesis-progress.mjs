@@ -46,10 +46,13 @@ await test("a run whose job was stopped is told as stopped past the job's limit,
   assert.match(read("..", ".github", "workflows", "thesis.yml"), /timeout-minutes:\s*40\b/);
 });
 
-await test("a run never picked up is told so, and that nothing was spent", () => {
+await test("a run never picked up is told so, in plain words, with what to do", () => {
   const t = p.tell({ status: "queued", requested_at: ago(p.QUEUE_MIN + 1) }, at);
   assert.deepEqual(t, { kind: "stopped", note: p.NOT_STARTED_WORDS });
-  assert.match(p.NOT_STARTED_WORDS, /Nothing was spent/);
+  // session 13505 (first-visit FT15): no "the job", "picked up" or "Nothing was spent" (a reviewer's run is counted)
+  assert.equal(p.NOT_STARTED_WORDS, "The run did not start. Start it again.");
+  assert.equal(p.STOPPED_WORDS, "The run stopped before the report was written. Start it again.");
+  for (const w of [p.NOT_STARTED_WORDS, p.STOPPED_WORDS]) assert.doesNotMatch(w, /job|picked up|spent/);
 });
 
 await test("a failed run shows its own note, or plain words; nothing partial", () => {
@@ -66,6 +69,30 @@ await test("minutes are said in words, never zero", () => {
 await test("no battery niche among the examples, the suggestions or the showcase (Samuel's ruling of 4 December 2026)", () => {
   const all = [...n.NICHE_EXAMPLES, ...n.DEFAULT_SUGGESTIONS, ...n.TABLE.flatMap((t) => t.suggestions), ...sc.SHOWCASE.map((s) => s.niche)];
   for (const x of all) assert.doesNotMatch(x, /batter|long-duration storage/i, x);
+});
+
+await test("a reviewer is offered no battery or storage chip, and at least three (first-visit FT4)", () => {
+  assert.equal(String(n.NOT_SHOWN), "/batter|storage/i");
+  const reviewerSees = [...n.NICHE_EXAMPLES, ...n.TABLE.flatMap((t) => n.forReviewer(t.suggestions)), ...n.forReviewer(n.DEFAULT_SUGGESTIONS)];
+  for (const x of reviewerSees) assert.doesNotMatch(x, n.NOT_SHOWN, x);
+  for (const t of n.TABLE) assert.ok(n.forReviewer(t.suggestions).length >= 3, t.id);
+  assert.deepEqual(n.forReviewer(["Thermal storage for commercial HVAC", "A", "B", "C"]), ["A", "B", "C"]);
+  assert.deepEqual(n.forReviewer(["Battery recycling", "A"]), ["A", n.DEFAULT_SUGGESTIONS[0], n.DEFAULT_SUGGESTIONS[1]]);
+  assert.match(read("lib", "thesis", "access.ts"), /import \{ NOT_SHOWN \} from "\.\/niche";/);
+  assert.doesNotMatch(read("lib", "thesis", "access.ts"), /const NOT_SHOWN/);
+});
+
+await test("a reviewer's battery or storage niche is answered before the gate and before the cap (first-visit FT5)", () => {
+  assert.equal(n.NOT_OPEN_WORDS, "Battery and storage niches are not open with this link. Try another niche.");
+  const route = read("app", "api", "thesis", "run", "route.ts");
+  const refuse = route.indexOf('if (viewer.kind === "reviewer" && NOT_SHOWN.test(niche)) return json({ ok: false, reason: NOT_OPEN_WORDS }, 400);');
+  assert.ok(refuse > 0, "the route refuses the niche");
+  assert.ok(refuse < route.indexOf("await judge(niche"), "before the gate's model call");
+  assert.ok(refuse < route.indexOf('await reviewerCap(req, "thesis")'), "before the cap counts a run");
+  const form = read("components", "thesis", "RunForm.tsx");
+  const said = form.indexOf("if (reviewer && NOT_SHOWN.test(asked)) {");
+  assert.ok(said > 0 && said < form.indexOf("const g = gate(asked);"), "the form says it before the gate");
+  assert.ok(said < form.indexOf('fetch("/api/thesis/run"'), "and sends nothing");
 });
 
 await test("the showcase's runs are named once each, with their minutes, dollars and charts", () => {

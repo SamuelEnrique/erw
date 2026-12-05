@@ -1,6 +1,6 @@
 # Research: the fourteen daily findings, for your yes or no
 
-Chain 810 (the laptop's chain, continued in desktop window 2), session 12602, mended in session 12603. One finding a day from 4 to 17 December. A finding is shown to a reviewer only after you say yes. **Default: no.** Until you rule, the page shows a reviewer "No finding has been approved yet" where today's finding goes, and the internal view shows all 14 marked "awaiting approval".
+Chain 810 (the laptop's chain, continued in desktop window 2), session 12602, mended in session 12603. One finding a day from 4 to 17 December. A finding is shown to a reviewer only after you say yes. **Default: no.** Until you rule, a reviewer's page opens on the findings library, with no daily finding and no word about one (session 13503), and the internal view shows all 14 marked "awaiting approval".
 
 **To say yes:** write `yes` beside a finding's number below, or tell any window "approve 1 to 14". A window sets `approved: true` in `site/data/findings/daily/findings.json` and asks for the landing. The page picks the day's finding by date by itself; a day with none approved shows the newest approved one with its own date.
 

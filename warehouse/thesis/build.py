@@ -61,7 +61,52 @@ from pages import LICENSED_HOSTS  # noqa: E402
 # behind R3's Series C for a public company). A data vendor's public page stays readable and labeled (the owner's
 # ruling of 8 October 2026, pages.py VENDORS).
 REPORT_MILLS = ("marketintelo.com", "dataintelo.com", "verifiedmarketreports.com", "market.us")
+# Session 13501 (chain 805, Samuel's word of 5 December 2026: report mills and pitchbook.com blocked). More report mills:
+# sites whose business is selling syndicated "market size and forecast" reports, whose free pages give a market size,
+# a growth rate to a future year and a list of "key players" with no method or source a reader can check. A projection
+# from such a page is not a measured figure (the T2 rule), and their pages were behind two of the five faults of
+# 4 December. The list is of the sellers themselves, matched with every subdomain; openPR is a release wire that such
+# sellers fill with their own summaries. GlobeNewswire, PR Newswire and Business Wire are NOT blocked: they carry the
+# companies' own announcements (a round, a grant, an acquisition), which the Capital tab needs, and a mill's release on
+# them is held to the same number check as any page.
+REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedenceresearch.com", "mordorintelligence.com",
+                 "fortunebusinessinsights.com", "alliedmarketresearch.com", "researchandmarkets.com", "imarcgroup.com",
+                 "expertmarketresearch.com", "verifiedmarketresearch.com", "marketresearchfuture.com",
+                 "transparencymarketresearch.com", "futuremarketinsights.com", "gminsights.com", "technavio.com",
+                 "businessresearchinsights.com", "thebusinessresearchcompany.com", "polarismarketresearch.com",
+                 "coherentmarketinsights.com", "factmr.com", "persistencemarketresearch.com", "databridgemarketresearch.com",
+                 "sphericalinsights.com", "reportlinker.com", "kbvresearch.com", "wiseguyreports.com", "360iresearch.com",
+                 "skyquestt.com", "maximizemarketresearch.com", "emergenresearch.com", "zionmarketresearch.com",
+                 "credenceresearch.com", "cognitivemarketresearch.com", "straitsresearch.com", "intelmarketresearch.com",
+                 "marketreportanalytics.com", "openpr.com",
+                 # sites of machine-written "statistics" and "best software" lists, with no publisher behind a figure
+                 # (a run of 5 December ranked a company "first among the best" from one of them)
+                 "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com")
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
+# A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
+# Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
+# stay readable for companies' own announcements; an address on one whose path names a market report, a forecast span
+# of years or a CAGR is dropped as a source (the search tool takes domains only, so this is done on each cited address).
+NEWSWIRES = ("globenewswire.com", "prnewswire.com", "businesswire.com", "einpresswire.com", "accessnewswire.com",
+             "newswire.com", "prweb.com")
+MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analysis|research|study|insights|trends|growth)"
+                          r"|\bcagr\b|[-_/](19|20)\d\d[-_](20)\d\d[-_/]", re.I)
+
+
+def blocked_host(url):
+    """The blocked host an address belongs to (a licensed database or a report mill, with any subdomain), or "".
+    The search tool is told the list, and a cited address on it is dropped here as well, so that no source of a
+    report is ever on the list whatever the search returns."""
+    try:
+        import urllib.parse
+        u = urllib.parse.urlsplit(url or "")
+        host = (u.hostname or "").lower()
+    except ValueError:
+        return ""
+    hit = next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
+    if not hit and any(host == h or host.endswith("." + h) for h in NEWSWIRES) and MILL_RELEASE.search(u.path or ""):
+        hit = f"{host} (a market-report release)"
+    return hit
 
 SEARCH_USD = 10 / 1000
 # Session 30 (Part B5): the bill toward USD 1. One automatic retry per call (the SDK's default is two); at most
@@ -131,6 +176,11 @@ class Researcher:
     def source(self, url, title="", page_age="", cited=None):
         if not url:
             return None
+        if blocked_host(url):           # session 13501: a blocked host never becomes a source
+            self.dropped = getattr(self, "dropped", [])
+            if url not in self.dropped:
+                self.dropped.append(url)
+            return None
         s = self.sources.get(url)
         if s is None:
             s = self.sources[url] = {"id": f"S{len(self.sources) + 1}", "url": url, "title": title or "",
@@ -173,7 +223,8 @@ class Researcher:
                     for c in (getattr(b, "citations", None) or []):
                         if getattr(c, "type", "") == "web_search_result_location":
                             sid = self.source(c.url, getattr(c, "title", ""), cited=getattr(c, "cited_text", ""))
-                            tags.append(sid)
+                            if sid:
+                                tags.append(sid)
                     notes.append(b.text + (f" [{', '.join(dict.fromkeys(tags))}]" if tags else ""))
                 elif b.type == "tool_use":
                     try:
@@ -339,7 +390,10 @@ any row you cannot source. Plain, precise, no hype.
 Capital rows: investors_spans are exact quotes, copied from the cited passages, that name each investor; date_span is the
 exact quote that gives the date. A field without its quote is left empty.
 Landscape: public companies (listed on an exchange) belong on Incumbents, not Landscape.
-Capital: a company listed on an exchange has no Seed, Series or other venture round; leave out any such row for it."""
+Capital: a company listed on an exchange has no Seed, Series or other venture round; leave out any such row for it.
+Capital: "company" is who receives the money (a company, a project's owner, a program's recipients); "investors" is who
+provides it (an agency, a fund, a lender, a buyer). A federal grant, loan or loan guarantee names its recipient as the
+company and the agency as the investor, never the reverse; a law or a program is not a company."""
 
 
 # ---------------------------------------------------------------------------------------------
@@ -465,11 +519,26 @@ def corp_keys(name):
     return keys
 
 
+def sec_dir():
+    """The folder of the SEC's lists of tickers: this checkout's warehouse/raw/sec_edgar when it holds one, else the one
+    beside the warehouse's tables the run reads (--in-dir, TABLE_DIR's parent's raw/sec_edgar). Session 13501: a run
+    from a working copy reads the data machine's tables through --in-dir, and found no list in its own checkout, so the
+    listed-company rules changed nothing."""
+    pat = re.compile(r"company_tickers_exchange_\d{8}\.json")
+    cands = [os.path.join(ROOT, "warehouse", "raw", "sec_edgar")]
+    if TABLE_DIR:
+        cands.append(os.path.join(os.path.dirname(os.path.abspath(TABLE_DIR)), "raw", "sec_edgar"))
+    for d in cands:
+        if os.path.isdir(d) and any(pat.fullmatch(f) for f in os.listdir(d)):
+            return d
+    return cands[0]
+
+
 def sec_listed():
     """{name key: "TICKER on Exchange"} from the newest SEC list of tickers on this machine; {} when none is held."""
     if "map" in _SEC:
         return _SEC["map"]
-    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    d = sec_dir()
     files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
     out = {}
     if files:
@@ -525,7 +594,7 @@ def sec_tickers():
     """{TICKER: company name} from the newest SEC list of tickers on this machine, every exchange; {} when none is held."""
     if "tickers" in _SEC:
         return _SEC["tickers"]
-    d = os.path.join(ROOT, "warehouse", "raw", "sec_edgar")
+    d = sec_dir()
     files = sorted(f for f in os.listdir(d) if re.fullmatch(r"company_tickers_exchange_\d{8}\.json", f)) if os.path.isdir(d) else []
     out = {}
     if files:
@@ -850,6 +919,10 @@ def policy_words(text, drop=()):
     return words + [w for w in dict.fromkeys(_SHORT_WORD.findall(low)) if w not in words]
 
 
+OIL_GAS = re.compile(r"^(gas|oil|lng|pipelines?|petroleum|crude|methane|natural|refin\w*|flar\w*|drill\w*|wells?)$", re.I)
+OIL_GAS_TITLE = r"natural gas|crude oil|\boil and gas\b|\bpipeline|petroleum|\bLNG\b|offshore oil|oil and natural gas"
+
+
 def policy_candidates(niche_words):
     path = os.path.join(TABLE_DIR or ip.OUT_DIR, "policy_actions.csv")
     if not os.path.exists(path):
@@ -860,6 +933,11 @@ def policy_candidates(niche_words):
     # session 169: a short domain word matches as a whole word only; a longer word anywhere, as before
     pat = "|".join(rf"(?<![a-z0-9]){re.escape(w)}(?![a-z0-9])" if w.lower() in SHORT else re.escape(w) for w in niche_words)
     m = a[(a["title"] + " " + a["abstract"] + " " + a["sector_tags"]).str.contains(pat, case=False, regex=True)]
+    # Session 13501: a niche that names no oil or gas word is not offered an oil or gas action because a word they share
+    # matched ("transmission": a run of 5 December on interconnection software was given an EPA rule on natural gas
+    # transmission and storage facilities).
+    if not any(OIL_GAS.search(w) for w in niche_words):
+        m = m[~m["title"].str.contains(OIL_GAS_TITLE, case=False, regex=True)]
     m = m.assign(sig=pd.to_numeric(m["significance"], errors="coerce").fillna(0)).sort_values("sig", ascending=False)
     return m.head(40)
 

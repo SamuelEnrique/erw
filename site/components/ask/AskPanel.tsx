@@ -20,6 +20,9 @@ import { LineChart } from "@/components/LineChart";
 import { HOUR_GROUP, chartPoints, isDrawn, keySeconds } from "@/lib/chat/series";
 import { AnswerSources, sourceHref } from "@/components/ask/AnswerSources";
 import { cleanQuestion } from "@/lib/chat/plaintime";
+import { useInternal } from "@/components/Internal";
+import { useReviewer } from "@/components/Reviewer";
+import { reviewerMay } from "@/lib/reviewer";
 
 export { keySeconds };
 
@@ -87,8 +90,7 @@ export function SeriesBlock({ s, form }: { s: Series; form: Form }) {
               <tr className="border-b border-rule text-left text-xs text-muted">
                 <th className="py-1 pr-3 font-normal">{s.group_by}</th>
                 <th className="py-1 pr-3 text-right font-normal">value{unit ? `, ${unit}` : ""}</th>
-                <th className="py-1 pr-3 text-right font-normal">rows</th>
-                <th className="py-1 font-normal">source</th>
+                <th className="py-1 text-right font-normal">rows</th>
               </tr>
             </thead>
             <tbody>
@@ -96,8 +98,7 @@ export function SeriesBlock({ s, form }: { s: Series; form: Form }) {
                 <tr key={r.key} className="border-b border-rule/60">
                   <td className="py-0.5 pr-3">{r.key}</td>
                   <td className="py-0.5 pr-3 text-right">{r.value === null ? <span className="text-muted" title="The table holds no value for this row.">not held</span> : shown(r.value)}</td>
-                  <td className="py-0.5 pr-3 text-right text-muted">{r.n ?? ""}</td>
-                  <td className="py-0.5 font-mono text-xs">{s.table}</td>
+                  <td className="py-0.5 text-right text-muted">{r.n ?? ""}</td>
                 </tr>
               ))}
             </tbody>
@@ -105,7 +106,7 @@ export function SeriesBlock({ s, form }: { s: Series; form: Form }) {
         </div>
       </details>
       <p className="mt-2 text-xs text-muted">
-        Source: {src.what === "ERW table" ? "ERW table" : src.what} <Link href={src.href} className="font-mono" gate="plain">{s.table}</Link>{s.tier ? ` (${s.tier})` : ""}{s.license === "internal" ? ", internal" : ""}; source report {s.source_report ?? "not stated"}.
+        Source: {src.what === "ERW table" ? "ERW table" : src.what} <Link href={src.href} className="font-mono" gate="plain">{s.table}</Link>{s.tier ? ` (${s.tier})` : ""}{s.license === "internal" ? ", internal" : ""}.
         {s.rows_matched !== null ? ` Computed from ${s.rows_matched.toLocaleString("en-US")} rows.` : ""}
       </p>
     </section>
@@ -157,6 +158,10 @@ export function AskPanel({ grid, initial = "", context = null, showContext = tru
   { grid: string; initial?: string; context?: Context | null; /** false on the page the context names: it need not say where it was opened from */ showContext?: boolean;
     inputId?: string; label?: string; placeholder?: string; methodHref?: string | null }) {
   const [q, setQ] = useState(initial);
+  // first-visit read K16 (session 13504): the Method note is drawn only where it is a link a reader may open; for a
+  // review link the note's address may be shut (NEVER), and plain text there leads nowhere
+  const internal = useInternal();
+  const reviewer = useReviewer() && !internal;  // chain 800 (s13000): the internal view wins, as test 12210 D4 asks of every caller
   const [busy, setBusy] = useState(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [asked, setAsked] = useState("");
@@ -249,7 +254,7 @@ export function AskPanel({ grid, initial = "", context = null, showContext = tru
           <button type="button" onClick={() => { setTurns([]); setErr(null); setQ(""); }} className="border border-rule bg-panel px-3 py-1.5 text-sm" data-new-conversation="1">New conversation</button>
         ) : null}
       </form>
-      {methodHref ? <p className="mt-1 text-xs text-muted"><Link href={methodHref}>Method note</Link></p> : null}
+      {methodHref && (internal || !reviewer || reviewerMay(methodHref)) ? <p className="mt-1 text-xs text-muted"><Link href={methodHref}>Method note</Link></p> : null}
       {busy ? (
         <p className="mt-3 text-xs text-muted" role="status" aria-live="polite" data-progress={reading.length}>
           {asked}: {reading.length ? <>reading <span className="font-mono">{reading[reading.length - 1]}</span>{reading.length > 1 ? ` (${reading.length} so far)` : ""}</> : "thinking"}

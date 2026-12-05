@@ -54,7 +54,8 @@ class Kinds(unittest.TestCase):
     def test_the_page_names_the_kind_and_subtracts_like_from_like(self):
         v = src("site", "app", "cost-of-power", "AllGridsView.tsx")
         self.assertEqual(v.count("data-util-kind={u.service}"), 2)            # the state's seller and the county's
-        self.assertIn('<Words words="not alike"', v)
+        # chain 800, session 13000 (look B, Samuel's choice of 5 December 2026): the line outside the table passes `dotted`
+        self.assertIn('<Words dotted words="not alike"', v)
         self.assertIn('x.sort === "utility" ? <> {UTILITY_KINDS_LINE}</>', v)
         self.assertIn("delivery only or energy only", src("site", "lib", "siting.ts"))
 

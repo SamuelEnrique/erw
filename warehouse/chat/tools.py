@@ -879,6 +879,11 @@ def query(table, aggregation, entity=None, variable=None, start=None, end=None, 
            "rows_matched": int(len(sel))}
     if thr is not None:
         out["threshold"] = thr
+    # session 13509 (license_hold.held_grids_left_out, as the site's query since session 13502): a read of a table held by
+    # grid, with no entity named, says which grids' rows were left out, so that an answer never says the table holds none
+    left_out = None if (entity or not held_on) else hold.held_grids_left_out(table)
+    if left_out:
+        out["held_grids_left_out"] = left_out
     if shape == "series" and start and end and "ge" in bounds and "lt" in bounds:
         # session 5267 (warehouse/chat/window.py, as the site's lib/chat/window.ts): a window bounded by a start and an end
         # says whether it is whole: the steps held, the steps the window has at the table's step, the runs missing. From
@@ -977,11 +982,11 @@ def per_kw(out, table, env=None):
 
 
 def holds_line(c):
-    """Session 1146, as site/lib/chat/tools.ts holdsLine: what a table holds, from its catalogue row, never a figure."""
+    """Session 1146, as site/lib/chat/tools.ts holdsLine: what a table holds, from its catalogue row, never a figure.
+    Session 13504 (first-visit read of /ask, K10): its sector, its grids and its span; no interval code, no source codes."""
     span = f"{str(c.get('ts_min') or '')[:10]} to {str(c.get('ts_max') or '')[:10]}" if c.get("ts_min") and c.get("ts_max") else ""
     iso = ", ".join(str(c.get("iso")).split(";")) if c.get("iso") and c.get("iso") != "none" else ""
-    parts = [f"{c['sector']} data" if c.get("sector") else "", iso, f"step {c['interval']}" if c.get("interval") else "", span,
-             f"from {c['source_report']}" if c.get("source_report") else ""]
+    parts = [f"{c['sector']} data" if c.get("sector") else "", iso, span]
     return "; ".join(p for p in parts if p)
 
 

@@ -16,7 +16,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { reviewerMayRead, runCap, viewerOf } from "@/lib/thesis/access";
-import { forcedOf, judge } from "@/lib/thesis/niche";
+import { NOT_OPEN_WORDS, NOT_SHOWN, forReviewer, forcedOf, judge } from "@/lib/thesis/niche";
 import { gateModel } from "@/lib/thesis/nicheModel";
 import { COOKIE } from "@/lib/release";
 import { NO_STORE, getRun, internalOk, runBy, submitBy, submitForced, submitRun } from "@/lib/thesis/server";
@@ -51,13 +51,17 @@ export async function POST(req: NextRequest) {
   const niche = field(body.niche), stage = field(body.stage), geography = field(body.geography);
   // the same limits the database function holds, so a plain slip is answered without asking it
   if (niche.length < 8 || niche.length > 400 || stage.length > 80 || geography.length > 80) return json({ ok: false, reason: REASON.input }, 400);
+  // session 13505 (first-visit FT5): a reviewer's battery or storage niche is refused here, before the gate's model call
+  // and before the cap counts a run; such a run would be hidden from the reviewer (lib/thesis/access.ts, the same pattern).
+  // A plain answer, not a refusal with chips.
+  if (viewer.kind === "reviewer" && NOT_SHOWN.test(niche)) return json({ ok: false, reason: NOT_OPEN_WORDS }, 400);
   // session 169: the gate. A ticked "Run anyway" asks nothing of the model: the rules alone say whether the run is a
   // forced one (an input they pass is an ordinary run, whatever the box says).
   // a reviewer's run is never a forced one: a refusal's narrower niches are offered, and one of them is run
   const forced = body.run_anyway === true && viewer.kind === "internal" ? forcedOf(niche) : null;
   if (body.run_anyway !== true || viewer.kind !== "internal") {
     const d = await judge(niche, gateModel());
-    if (!d.ok) return json({ ok: false, refused: true, reason: d.message, suggestions: d.suggestions }, 422);
+    if (!d.ok) return json({ ok: false, refused: true, reason: d.message, suggestions: viewer.kind === "reviewer" ? forReviewer(d.suggestions) : d.suggestions }, 422);
   }
   if (viewer.kind === "reviewer") {
     if (viewer.preview) return json({ ok: false, reason: "This is the internal view's preview of a reviewer's page: it starts no run." }, 403);

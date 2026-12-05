@@ -62,7 +62,7 @@ const card = {
     { label: "A year at 1 GW, USD", before: { period: lo.r.region, text: whole(ylo.usd) }, after: { period: hi.r.region, text: whole(yhi.usd) }, unit: "" },
     { label: "Median months to connect, generators", before: { period: S.GRID_NAMES[cmin.g], text: two(cmin.m) }, after: { period: S.GRID_NAMES[cmax.g], text: two(cmax.m) }, unit: "" },
   ],
-  why: `A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ${name(lo.r)}: USD ${two(lo.allin)} per MWh, USD ${whole(ylo.usd)} a year, and most at ${name(hi.r)}: USD ${two(hi.allin)} per MWh, USD ${whole(yhi.usd)} a year, among ${G}'s ${held.length} load zones. A load in ${G} pays its load zone's price, so the ${hubsLeft} trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only ${heldAll.length} of the tab's ${hubs.length} rows hold every part, all of them ${G}'s: elsewhere transmission is not held, or capacity is held under a license (${notHeld} rows). Generators took a median of ${two(cmin.m)} months from request to operation in ${S.GRID_NAMES[cmin.g]} and ${two(cmax.m)} in ${S.GRID_NAMES[cmax.g]}, over the requests that came online from ${conn.from} to ${conn.to}.`,
+  why: `A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ${name(lo.r)}: USD ${two(lo.allin)} per MWh, USD ${whole(ylo.usd)} a year, and most at ${name(hi.r)}: USD ${two(hi.allin)} per MWh, USD ${whole(yhi.usd)} a year, among ${G}'s ${held.length} load zones. A load in ${G} pays its load zone's price, so the ${hubsLeft} trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only ${heldAll.length} of the ${hubs.length} hubs and load zones listed on "What a datacenter pays" hold every part, all of them ${G}'s: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of ${two(cmin.m)} months from request to operation in ${S.GRID_NAMES[cmin.g]} and ${two(cmax.m)} in ${S.GRID_NAMES[cmax.g]}, over the requests that came online from ${conn.from} to ${conn.to}.`,
   footnote: `Data: the All grids tab of "What a datacenter pays" (/cost-of-power?view=allgrids&mw=${MW}), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix), and ${conn.table} (Berkeley Lab's Queued Up, ${conn.vintage}). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.`,
   numbers: {
     rows: hubs.length, rows_held: heldAll.length, rows_not_held: notHeld, zones_ranked: held.length, hubs_left_out: hubsLeft,
@@ -70,7 +70,7 @@ const card = {
     most_allin: hi.allin, most_row: hi.r.id, most_energy: hi.energy, most_tx: hi.tx, most_year_usd: yhi.usd,
     year_mwh: ylo.mwh, connect_least: cmin.m, connect_least_grid: cmin.g, connect_most: cmax.m, connect_most_grid: cmax.g,
   },
-  source_line: `Source: ERW, the All grids tab (/cost-of-power?view=allgrids), from ERCOT's prices and four-peak intervals, the PUCT's transmission matrix and Berkeley Lab's Queued Up (${conn.vintage}).`,
+  source_line: `Source: ERW, the All grids view of "What a datacenter pays", from ERCOT's prices and four-peak intervals, the PUCT's transmission matrix and Berkeley Lab's Queued Up (${conn.vintage}).`,
   tables: ["ercot_all_hub_prices_history", "ercot_zone_prices_history", "ercot_4cp_intervals", "texas_transmission_matrix", conn.table],
   computed_at: new Date().toISOString().slice(0, 19) + "Z",
   method: "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
@@ -108,7 +108,7 @@ const daysSaid = !lostDays.length ? "" : sameMonth
   ? `${lostDays.map((dd) => Number(dd.slice(8, 10))).join(lostDays.length === 2 ? " and " : ", ")} ${MONTHS[Number(lostDays[0].slice(5, 7)) - 1]} ${lostDays[0].slice(0, 4)}`
   : `${lostDays.length} days from ${dayWords(lostDays[0])} to ${dayWords(lostDays.at(-1))}`;
 const event = lostDays.length ? Object.entries(E.WINDOWS).find(([, [a, b]]) => lostDays.every((dd) => dd >= a && dd <= b)) : null;
-const eventSaid = event ? `, inside one event the warehouse records, the ${event[0].replace(/_\d{4}$/, "").replace(/_/g, " ")} of ${dayWords(event[1][0])} to ${dayWords(event[1][1])} (event ${event[0]})` : "";
+const eventSaid = event ? `, inside one event the warehouse records, the ${event[0].replace(/_\d{4}$/, "").replace(/_/g, " ")} of ${dayWords(event[1][0])} to ${dayWords(event[1][1])}` : "";
 const tw = ercot[0].t;
 const card2 = {
   id: ID2, card_id: ID2, title: "WHAT STEPPING OFF SAVES", kind: "visual", engine: "site/scripts/siting-card.mjs",
@@ -135,7 +135,7 @@ const card2 = {
     hub_tx_saved: txSaved, cp_summer: cpHub.year, peaks_in_window: peaksInWindow, window_from: tw.from, window_to: tw.to,
     lost_first_day: lostDays[0] ?? null, lost_last_day: lostDays.at(-1) ?? null, lost_days: lostDays.length,
   },
-  source_line: "Source: ERW, the All grids tab (/cost-of-power?view=allgrids&profile=flexible), from ERCOT's hourly prices and four-peak intervals and the PUCT's transmission matrix.",
+  source_line: "Source: ERW, the All grids view of \"What a datacenter pays\", from ERCOT's hourly prices and four-peak intervals and the PUCT's transmission matrix.",
   tables: ["ercot_all_hub_prices_history", "ercot_zone_prices_history", "ercot_4cp_intervals", "texas_transmission_matrix"],
   computed_at: new Date().toISOString().slice(0, 19) + "Z",
   method: "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",

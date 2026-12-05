@@ -35,7 +35,7 @@ The same names are written on every deal of `energy_deals`, beside the buyer and
 
 ## License
 
-As `energy_deals`: license needed since 21 October 2026, the names and counts being the ERW's own extraction from the news. Its own row of `warehouse/metadata/license_status.csv` is written once the data machine has built the table and `coverage.csv` holds it (session 410's test holds every row of the file to a table of coverage); until then no live set, page or download reads it.
+As `energy_deals`: license needed since 21 October 2026, the names and counts being the ERW's own extraction from the news. Its own row of `warehouse/metadata/license_status.csv` is written once the data machine has built the table and `coverage.csv` holds it (session 410's test holds every row of the file to a table of coverage); until then no live set, page or download reads it. The row was written on 5 December 2026 (chain 800, sessions 13020 to 13025, Samuel's yes to question 9 of `docs/reviews/scv-2026-12-04.md`): `scripts/licenses.py` reads this table's header line "License: as energy_deals" as `energy_deals`' publishers, so the table is held exactly as `energy_deals` is, and the counts on `/about`, `/start` and `/data` no longer count it among the tables with public rows.
 
 ## What it does not hold
 

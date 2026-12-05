@@ -5,6 +5,7 @@
 import { CardChart } from "./CardChart";
 import { FormChart } from "./FormChart";   // session 182, part 4: the card's chart in a chosen form (the default: as before)
 import { RoundupButton } from "./RoundupButton";
+import { RenderLinks } from "./RenderLinks";
 import type { Card, Callout } from "@/lib/findings";
 import { Num } from "@/components/Num";
 import type { ReactNode } from "react";
@@ -100,8 +101,15 @@ const fmtN = (v: number, nd = 2) => v.toLocaleString("en-US", { maximumFractionD
 // row is as it was.
 export function FindingCard({ card, render = false, roundup = true, found, files = true, formKey, held, fold = false }: { card: Card; render?: boolean; roundup?: boolean; found?: string; files?: boolean; formKey?: string; held?: { csv: boolean; python: boolean; stata: boolean }; fold?: boolean }) {
   const More = fold && !render ? Folded : Unfolded;
-  const moreTitle = `Method${card.effect_table ? ", the table of estimates" : ""}${card.more_charts?.length ? ", a further chart" : ""}`;
+  // session 13506 (first-visit FR22): the fold's title says "Method", and "and estimates" only on a card with a table
+  const moreTitle = card.effect_table ? "Method and estimates" : "Method";
   const dl = card.downloads ? `/findings/${card.downloads.csv}` : "";
+  // session 13506 (first-visit FR6): the inputs under their keys stand inside the Method fold where the card folds;
+  // on a card's own page and in the renderer's frame they stay under the subtitle, as before
+  const folded = fold && !render;
+  const inputsLine = <p className="text-xs text-muted" data-card-inputs="1">{Object.entries(card.inputs_words).map(([k, v]) => `${k.replace(/_/g, " ")}: ${v}`).join(" | ")}</p>;
+  // session 13506 (first-visit FR12): the day the card was computed, written as the page writes a day
+  const computedDay = new Date(card.computed_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   return (
     <article className={`finding-card ${render ? "finding-card-render" : ""}`} data-finding={card.id} data-card={card.card_id}>
       <header>
@@ -109,7 +117,7 @@ export function FindingCard({ card, render = false, roundup = true, found, files
         {found ? <p className="mt-1 text-xs font-semibold text-accent" data-found-by-scanner={card.card_id}>Found by the scanner, {found}</p> : null}
         {card.draft && !found ? <p className="mt-1 text-xs font-semibold text-accent" data-draft-mark={card.card_id}>{card.hunt ? "Draft: raised by the weekly hunt, not reviewed" : "Draft: raised by the scanner, not reviewed"}</p> : null}
         <p className="finding-subtitle mt-1 break-words text-lg italic" data-finding-subtitle="1">{card.subtitle}</p>
-        <p className="text-xs text-muted">{Object.entries(card.inputs_words).map(([k, v]) => `${k.replace(/_/g, " ")}: ${v}`).join(" | ")}</p>
+        {folded ? null : inputsLine}
       </header>
       {card.refusal ? <p className="mt-3 max-w-3xl border border-rule bg-panel p-3 text-sm" data-refusal="1">{card.refusal}</p> : null}
       {card.chart.kind === "none" ? null : render
@@ -118,7 +126,7 @@ export function FindingCard({ card, render = false, roundup = true, found, files
       {card.placeholders?.length ? (
         <p className="mt-1 text-xs text-muted">
           {card.placeholders.map((p) => (
-            <span key={p.grid} className="mr-3 cursor-help italic text-muted" title={p.text} data-placeholder={p.grid}>{p.words}: {p.text}</span>
+            <span key={p.grid} className="mr-3 italic text-muted" data-placeholder={p.grid}>{p.words}: {p.text}</span>
           ))}
         </p>
       ) : null}
@@ -139,6 +147,7 @@ export function FindingCard({ card, render = false, roundup = true, found, files
       </div>
       {card.why ? <p className="finding-why mt-3 max-w-3xl text-sm" data-finding-why="1">{card.why}</p> : null}
       <More title={moreTitle}>
+      {folded ? inputsLine : null}
       {card.effect_table ? (
         <div className="mt-3 overflow-x-auto" data-effect-table="1">
           <table className="w-full max-w-3xl text-xs">
@@ -181,14 +190,13 @@ export function FindingCard({ card, render = false, roundup = true, found, files
           {held && !held.csv ? <span className="text-muted" data-not-held="csv">data (CSV): not held</span> : <a href={dl} download data-download="csv">data (CSV)</a>}
           {held && !held.python ? <span className="text-muted" data-not-held="python">Python: not held</span> : <a href={`/findings/${card.downloads.python}`} download data-download="python">Python</a>}
           {held && !held.stata ? <span className="text-muted" data-not-held="stata">Stata do-file: not held</span> : <a href={`/findings/${card.downloads.stata}`} download data-download="stata">Stata do-file</a>}
-          <span className="text-muted">Renders:</span>
-          <a href={`/findings/${card.card_id}_1080x1350.png`} data-download="png-linkedin">1080 x 1350</a>
-          <a href={`/findings/${card.card_id}_1600x900.png`} data-download="png-x">1600 x 900</a>
+          {/* session 13506 (first-visit FR1): the two post pictures for the internal view alone */}
+          <RenderLinks cardId={card.card_id} />
           {roundup ? <RoundupButton cardId={card.card_id} /> : null}
         </p>
       ) : null}
       {!render && held && !card.downloads && files ? <p className="mt-2 text-xs text-muted" data-not-held="all">Downloads: data (CSV), Python and Stata do-file: not held.</p> : null}
-      <p className="mt-1 break-words text-xs text-muted">{card.source_line} Computed {card.computed_at.replace("T", " ").replace("Z", " UTC")}.</p>
+      <p className="mt-1 break-words text-xs text-muted">{card.source_line} Computed {computedDay}.</p>
     </article>
   );
 }

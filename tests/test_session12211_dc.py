@@ -48,7 +48,8 @@ class D5GeneratorQueueMonths(unittest.TestCase):
         v = src(*VIEW)
         self.assertIn('const months = (v: number) => Math.round(v).toLocaleString("en-US");', v)
         self.assertIn("<Months check={`allgrids|connect|${r.id}`} v={g.median}", v)
-        self.assertIn("<Months check={`allgrids|connect|${hub.id}`} v={con.gen.median}", v)
+        # chain 800, session 13000 (look B, Samuel's choice of 5 December 2026): the hub's line outside the table passes `dotted`
+        self.assertIn("<Months dotted check={`allgrids|connect|${hub.id}`} v={con.gen.median}", v)
         self.assertIn("raw={c.gen.median}>{months(c.gen.median)}</Num>", v)
         self.assertNotIn("/> mo</span>", v)
         self.assertNotIn("{two(c.gen.median)}", v)
@@ -160,11 +161,13 @@ class D6WaitsInTheFilings(unittest.TestCase):
 class D8SourceUnderTheCardsAndChart(unittest.TestCase):
     def test_the_chart_note_names_the_prices_and_tables(self):
         p = src(*PAGE)
-        frame = p[p.index("<ChartFrame title={`Cost by year, USD per MWh, ${x.region}, ${market}`}"):]
-        frame = frame[:frame.index("</ChartFrame>")]
-        self.assertIn('note={side ? <span data-cards-source="1">Source of the figures above and of this chart:', frame)
+        # chain 800, session 13000 (look B, Samuel's choice of 5 December 2026): the year chart is YearBars and the
+        # figures above it are the HeadlineFigure; the D8 line is the chart's source line, under both
+        frame = p[p.index('<YearBars id="year-cost"'):]
+        frame = frame[:frame.index("/>\n")]
+        self.assertIn('source={side ? <span data-cards-source="1">Source of the figures above and of this chart:', frame)
         self.assertIn('{side.tables.join(" and ")}, held from {day(side.first)} to {day(side.last)}', frame)
-        self.assertLess(p.index("<LoadHeadline facts={facts}"), p.index('data-cards-source="1"'))
+        self.assertLess(p.index("<HeadlineFigure value={two(s12.per)}"), p.index('data-cards-source="1"'))
 
     def test_every_region_names_its_tables(self):
         idx = json.loads(src("site", "data", "datacenter", "index.json"))

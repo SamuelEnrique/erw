@@ -10,7 +10,8 @@
 // way. The box is unticked whenever the niche's words change, so it only ever speaks for the input it was ticked on.
 import { useRouter } from "next/navigation";
 import { useRef, useState, type FormEvent } from "react";
-import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, RUN_ANYWAY, gate, refusalWords } from "@/lib/thesis/niche";
+import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, refusalWords } from "@/lib/thesis/niche";
+import { EXPECT_MIN } from "@/lib/thesis/progress";
 
 type Refusal = { message: string; suggestions: string[] };
 /** Chain 805: a reviewer's Run box (lib/thesis/access.ts): no "Run anyway"; the runs left over the review when the
@@ -43,11 +44,19 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
     const f = new FormData(e.currentTarget);
     const asked = String(f.get("niche") ?? niche).replace(/\s+/g, " ").trim();      // the box as it stands, whatever set it
     setSaid("");
+    // session 13505 (first-visit FT5): a reviewer's battery or storage niche is answered here, before the gate, and
+    // nothing is sent: such a run would be counted and then hidden from the reviewer (lib/thesis/access.ts)
+    if (reviewer && NOT_SHOWN.test(asked)) {
+      setRefusal(null);
+      setSaid(NOT_OPEN_WORDS);
+      return;
+    }
     if ((!anyway || reviewer) && asked.length >= 8) {
       // the rules, here as in the route: a refusal the table answers needs no request
       const g = gate(asked);
       if (g.verdict === "refuse" && g.suggestions.length) {
-        setRefusal({ message: refusalWords(asked), suggestions: g.suggestions });
+        // session 13505 (first-visit FT4): a reviewer is offered no battery or storage chip
+        setRefusal({ message: refusalWords(asked), suggestions: reviewer ? forReviewer(g.suggestions) : g.suggestions });
         return;
       }
     }
@@ -67,7 +76,8 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
         return;
       }
       if (r && r.refused) {
-        setRefusal({ message: r.reason || refusalWords(asked), suggestions: (Array.isArray(r.suggestions) ? r.suggestions : []).filter((s): s is string => typeof s === "string").slice(0, 5) });
+        const chips = (Array.isArray(r.suggestions) ? r.suggestions : []).filter((s): s is string => typeof s === "string").slice(0, 5);
+        setRefusal({ message: r.reason || refusalWords(asked), suggestions: reviewer ? forReviewer(chips) : chips });
         return;
       }
       setSaid(r?.reason || "The run could not be queued.");
@@ -107,7 +117,8 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
             : left === 0 ? `This link has started its ${reviewer.cap} runs.`
             : left !== null ? `${left} of ${reviewer.cap} runs left with this link.`
             : `This link starts up to ${reviewer.perDay} runs a day.`}
-          {" "}A run takes about 3 to 5 minutes; the report opens here.
+          {/* session 13505 (first-visit FT9): the minutes from progress.ts, and only while the box can start a run */}
+          {closed ? null : <>{" "}A run takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes; the report opens on this page.</>}
         </p>
       ) : null}
       {refusal ? (

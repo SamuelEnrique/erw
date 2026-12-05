@@ -90,6 +90,20 @@ NEVER_HOSTS = ("misoenergy.org",)                    # the floor: refused here e
 # your own license"): their sites are not asked for a page either. Added at the end of session 147, after four
 # crunchbase.com addresses had been asked for once each that evening (each answered 403; nothing was received).
 LICENSED_HOSTS = ("pitchbook.com", "crunchbase.com", "harmonic.ai")
+# Session 13501: the report mills the search never returns (build.py REPORT_MILLS, the one list) are not asked for a page
+# either. Read from build.py's text, since build.py imports this module.
+REPORT_MILL_HOSTS = ()
+try:
+    import ast as _ast
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "build.py"), encoding="utf-8") as _f:
+        _tree = _ast.parse(_f.read())
+    for _node in _tree.body:
+        if isinstance(_node, (_ast.Assign, _ast.AugAssign)):
+            _t = _node.targets[0] if isinstance(_node, _ast.Assign) else _node.target
+            if getattr(_t, "id", "") == "REPORT_MILLS":
+                REPORT_MILL_HOSTS += tuple(_ast.literal_eval(_node.value))
+except (OSError, SyntaxError, ValueError):
+    REPORT_MILL_HOSTS = ("marketintelo.com", "dataintelo.com", "verifiedmarketreports.com", "market.us")
 # Session 158, the owner's ruling of 8 October 2026: the public pages of DATA VENDORS (cbinsights, dealroom, sacra and
 # the like) are read as any other page, and labeled. The list is one file with the reason for each row; a page of
 # one carries the vendor's name in its record ("vendor") and every sentence the rule reads from it carries it too
@@ -203,6 +217,8 @@ def never(url, paused=None):
             return "not fetched: paused"
     if any(host == h or host.endswith("." + h) for h in LICENSED_HOSTS):
         return "not fetched: licensed source needed"
+    if any(host == h or host.endswith("." + h) for h in REPORT_MILL_HOSTS):     # session 13501
+        return "not fetched: market-report site"
     if host == "pjm.com" or host.endswith(".pjm.com"):
         first = host.split(".")[0]
         if "dataminer" in host or first.startswith("api") or "/api/" in u.path.lower() or "dataminer" in u.path.lower():

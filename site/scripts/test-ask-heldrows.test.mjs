@@ -8,7 +8,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { heldRowsWords, keepRows, misoOwnId, ownGrid, ownTableWords, rowId } from "../lib/chat/heldrows.ts";
+import { heldGridsLeftOut, heldRowsWords, keepRows, misoOwnId, ownGrid, ownTableWords, rowId } from "../lib/chat/heldrows.ts";
 
 const status = JSON.parse(fs.readFileSync(new URL("../data/license_status.json", import.meta.url), "utf8"));
 
@@ -59,6 +59,14 @@ if (process.argv.includes("--own")) {
     const rows = heldRowsWords("energy_projects");
     assert.ok(rows.startsWith("the rows of energy_projects that match are a held grid's own and are license needed: "), rows);
     assert.ok(!rows.startsWith("table "), "a refusal of rows, not of the table: the table's other rows are read");
+  });
+
+  // session 13502: a read of a table held by grid names the grids it left out (hard cases h03, h04, h20)
+  test("a table held by grid names the grids left out of a read", () => {
+    const lo = heldGridsLeftOut("iso_trader_daily");
+    assert.deepEqual(lo.grids, ["ISO-NE", "NYISO", "MISO"]);
+    assert.match(lo.note, /^the rows of ISO-NE and NYISO in iso_trader_daily are held for a license \("license needed"\) and are left out of this result; MISO's rows are left out too: MISO is paused while its terms are reviewed\. Never say that the table holds no rows for these grids/);
+    for (const t of ["ercot_interconnection_queue", "no_such_table", "datacenter_projects"]) assert.equal(heldGridsLeftOut(t), null, t);
   });
 
   test("every held grid's own table of the license file is known by its name", () => {

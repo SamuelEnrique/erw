@@ -432,6 +432,9 @@ STORAGE_HELD["iso_reserve_margin_reports"] = ("held: written by chain 215 (sessi
 # November (its stop at coverage fixed by this session), public as energy_companies is: held as the other late tables are
 STORAGE_HELD["deal_counterparties"] = ("held: first written on 12 November 2026 (chain 215, session 3807), after the v1 package was "
                                        "prepared; on both drafts since 13 November (chain 218, session 3828): in v1 when the owner adds it to the package's list")
+# Chain 800, session 13023 (Samuel's yes of 5 December 2026 to question 9 of docs/reviews/scv-2026-12-04.md): deal_counterparties
+# is "license needed" from 2026-10-21 in license_status.csv, as energy_deals is, so plan() names it "no" by held() before this
+# line is read; the line stays for the day a permission is recorded
 
 
 # Session 7019 (chain 301): the peak premium per settlement point (done-line request 35), written after the v1 package was

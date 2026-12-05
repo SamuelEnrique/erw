@@ -103,7 +103,8 @@ for (const c of cards) {
     const r = await get(`/findings/${f}`);
     check(r.status === 200 && r.html.length > 100, `${tag} download ${k} answers 200 (${r.type})`);
   }
-  check(html.includes(`${c.card_id}_1080x1350.png`) && html.includes(`${c.card_id}_1600x900.png`), `${tag} render links 1080 x 1350 and 1600 x 900`);
+  // session 13506 (first-visit /research FR1): the render links are drawn in the browser for the internal view alone, never in the server's HTML
+  check(!html.includes(`${c.card_id}_1080x1350.png`) && !html.includes(`${c.card_id}_1600x900.png`), `${tag} no render link in the server's HTML`);
   check(html.includes(`data-roundup-button="${c.card_id}"`), `${tag} Use in Roundup`);
   if (c.kind === "econometric") check(html.includes('data-effect-table="1"'), `${tag} effect table`);
   if (c.placeholders) for (const p of c.placeholders) check(html.includes(`data-placeholder="${p.grid}"`) && t.includes(p.text), `${tag} placeholder ${p.words}: ${p.text}`);

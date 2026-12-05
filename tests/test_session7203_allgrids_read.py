@@ -61,7 +61,9 @@ class TheRead(unittest.TestCase):
 
     def test_the_fixes_are_in_the_source(self):
         v = src("site", "app", "cost-of-power", "AllGridsView.tsx")
-        self.assertIn('<span className="mr-1 text-xs" data-da="1">da</span>', v)
+        # chain 830 (window 3), Samuel's look: the market is named by the column's head, not by "da" in the cell
+        self.assertIn('<span className="whitespace-nowrap" data-market="da">', v)
+        self.assertIn('head: "Real time"', v)
         self.assertIn("would itself do to them is not modelled.", v)
         self.assertIn("Each is rounded to the cent after B less A is taken", v)
         self.assertIn('r.kind === "grid"', v)

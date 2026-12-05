@@ -1,4 +1,4 @@
-# California reliability v1: method
+# California reliability: method
 
 Tables: `caiso_reliability_daily`
 

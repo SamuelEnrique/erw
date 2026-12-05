@@ -10,6 +10,13 @@ Samuel's word: the rules of chain 805 hold; window 2 requests, window 1 lands. (
 - 09:48 UTC: spend USD 15.67 of the cap of 20. Decision (made without Samuel): no new model run starts at a chain total of USD 19.25 or more, so a run in flight ends under 15.67 + 4 = 19.67; Thesis USD 1.40 and Ask USD 2.30 tonight (`runs/c805/spend5.py`).
 - 09:55 UTC: (1) done on `wip/c805-dec5` at `3eda555d4` (13500): the two lines under "What else the site stores" and the Other parties line, word for word; `tests/test_session13500_privacy.py` with tests 177, 12210_words, audit_ask_7, 241b, 12201_reviewer, 423: 91 passed. Row 28 to request.
 - 09:57 UTC: three subagents started on disjoint worktrees: Thesis (13501, `wip/c805-thesis5`), Ask (13502, `wip/c805-ask5`, with first-visit row G5-5, Ask's placeholder), Research (13503, `wip/c810-approved`).
+- 10:02 UTC: row 28 requested (3625eebd3; snapshots c805_1010, 0 differences). done, 13500
+- 10:10 UTC: (4) done, row 29 (`wip/c810-approved` 43308ab4c): with none approved a reviewer's /research opens on the library; built and read as a reviewer and a stranger. Requested 10:13 (ee225ebc0; snapshots c805_1050, 0 differences). done, 13503
+- 10:19 UTC: (3) done as far as tonight's money allows, row 31 (`wip/c805-ask5` 908584782): starters 8 of 8, hard cases 15 of 15 asked (h16 to h20 not asked), the one wrong sentence mended; G5-5 with it. done but h16 to h20 and the re-ask, 13502
+- 10:19 to 10:27 UTC: (5) the first-visit reads on this window's pages as they appeared: /thesis row 30 (`wip/c805-thesiscuts` dce11ef55, 13505), /ask row 32 (`wip/c805-askcuts` a7914a49b, 13504), /about row 33 (`wip/c805-aboutcuts` db9427415, 13507; the /data read's rows being added, 13508), /research row 35 (`wip/c810-fv` c7fb68acd, 13506, on row 29). Row 30 requested 10:18 (8bb122f13; snapshots c805_1020, 0 differences). done but /data, 13504 to 13508
+- 10:27 UTC: (2) done, row 34 (`wip/c805-thesis5` d6b9f4211, 13501): two showcase reports (transmission and interconnection software aaea5a; nuclear restarts and new reactors de9e8d), 48 hosts blocked, the funding audit (`runs/c805/kept_c805t/funding_audit.md` in erw-w2), no projection drawn. Rows 28 to 34 built together on `wip/c805-combined` (exit 0, twice) and read as a reviewer; rows 31 to 35 requested 10:27 (74747043a). done, 13501
+- 11:59 UTC: rows 28 to 37 landed (window 1, L20, `d637cd99a`); rows 38 to 40 (the laptop audit's LB rows, 13510 to 13512) requested, in window 1's L21. done, 13510
+- 10:28 UTC: spend USD 19.39 (tonight 3.72 of 4): no model call again tonight. The review page's section of 5 December written (`docs/reviews/scv-2026-12-04/window2.md`, five questions). done, 13500
 
 ## Taken over from chain 795 (closed at 12400)
 
