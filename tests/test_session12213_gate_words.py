@@ -261,13 +261,23 @@ class TheHeldFiles(unittest.TestCase):
             # and list files of site/public/analysis-files (the build's copy of docs/analysis), and the network stories
             + ANALYSIS_HELD + ["/network/story_east_heat_2025.json", "/network/story_uri_2021.json",
                "/NETWORK/story_uri_2021.json", "//network/story_east_heat_2025.json", "/%6Eetwork/story_uri_2021.json",
-               "/Analysis-Files/gallery/watch_nyiso_reg/.json", "//analysis-files/2026-W45/results.json"]))
+               "/Analysis-Files/gallery/watch_nyiso_reg/.json", "//analysis-files/2026-W45/results.json"]
+            # chain 800, session 13122 (the laptop's audit rows LA71 to LA77): every file of site/public/problems and of
+            # site/public/attention, on disk and in other spellings
+            + list(public_files("problems")) + list(public_files("attention"))
+            + ["/problems/2026-10-15/prices-and-your-bill-b2.csv", "/problems/2026-11-21/networks-and-money-e3.csv",
+               "/problems/2026-11-21/know-your-grid-a3.csv", "/problems/2026-11-21/when-the-grid-broke-c3.csv",
+               "/PROBLEMS/2026-11-20/know-your-grid-a5.csv", "//attention/stories/2026-10-05.json",
+               "/Attention/stories/2026-11-02.json", "/attention/stories/2026-10-12.JSON"]))
+        # chain 800, session 13122 (rows LA71 to LA77): /problems/2026-11-21/know-your-grid-a3.csv stood here as an open
+        # file of that folder; the whole folder now answers 404 without the internal cookie (proxy.ts HELD_FILES), so the
+        # open file named in its place is the brand's lockup
         # chain 800, session 13060 (the laptop's audit row LA48): /network/story_uri_2021.json stood here as an open file of
         # another folder; the Network view's stories now answer 404 without the internal cookie (they carried battery keys,
         # proxy.ts HELD_FILES), so the open file of that folder named here is the boundaries' file instead
         opened = sorted(set(self.open_downloads + [
             "/findings/queue_divorce.py", "/findings/peak_hour_moved.py", "/board/s/eia-henry-hub-spot.json",
-            "/board/s/eia-nw2-epg0-swo-r48-bcf.json", "/problems/2026-11-21/know-your-grid-a3.csv",
+            "/board/s/eia-nw2-epg0-swo-r48-bcf.json", "/brand/erw-lockup.svg",
             "/network/ba_boundaries.json", "/grid/erw_2026_grid_replication.csv", "/fonts/Inter-Variable.ttf"] + ANALYSIS_OPEN))
         out = run_js(
             'const proxy = await import("./proxy.ts");'

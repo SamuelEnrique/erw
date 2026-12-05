@@ -99,7 +99,9 @@ test("a scroll box at phone width, the first column held in place, a name for th
 
 test("a row of words spans the figure columns, left in sans", () => {
   const html = draw({ rows: [...rows, { key: "cap", cells: { grid: "Capacity charges" }, wide: "no public figure" }] });
-  assert.match(html, /<th scope="row"[^>]*>Capacity charges<\/th><td colSpan="3" data-wide="1" class="min-w-\[24ch\] py-1.5 pl-6 text-left font-sans">no public figure<\/td><\/tr>/);
+  // chain 800, session 13130 (laptop audit LA67): the words sit in a block held to 68 characters a line inside the cell,
+  // so the pin reads the block; the cell's own classes are as they were
+  assert.match(html, /<th scope="row"[^>]*>Capacity charges<\/th><td colSpan="3" data-wide="1" class="min-w-\[24ch\] py-1.5 pl-6 text-left font-sans"><div data-wide-measure="1" class="max-w-\[68ch\]">no public figure<\/div><\/td><\/tr>/);
 });
 
 test("a cell not held says so in grey, never a dash; the highlighted row on fog", () => {

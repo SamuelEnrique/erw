@@ -51,6 +51,34 @@ def license_held_tables(path=None, today=None):
         return {r["table"] for r in csv.DictReader(f) if r.get("status") == "license needed" and today >= (r.get("from") or "")}
 
 
+GRID_PUBLISHERS = {"ISO-NE", "MISO", "NYISO", "PJM"}
+
+
+def grid_held_tables(path=None, today=None):
+    """Session 13524: the held tables whose held publishers include a grid (ISO-NE, MISO, NYISO, PJM), so that a row may be
+    a held grid's (a company, deal, news or policy table is held for other publishers and is not one of them)."""
+    import datetime as dt
+    p = Path(path) if path else LICENSE_STATUS
+    if not p.exists():
+        return set()
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    with open(p, encoding="utf-8", newline="") as f:
+        return {r["table"] for r in csv.DictReader(f) if r.get("status") == "license needed" and today >= (r.get("from") or "")
+                and GRID_PUBLISHERS & {x.strip() for x in (r.get("publishers") or "").split(";")}}
+
+
+# Session 13524 (chain 805's reviewer read after L25): a name, a place or an address carries no grid token, so on a table
+# a held grid's rows are in its examples cannot be screened ("(3K) 59 Hetcheltown Rd" is a New York queue project's name,
+# ".H.INTERNAL_HUB" ISO-NE's hub, "mis.nyiso.com" NYISO's host): such a column prints its distinct count alone
+NAME_LIKE = {"name", "operator", "developer", "owner", "transmission_owner", "poi", "node", "county", "city", "place_text",
+             "geo_note", "source_url", "source_urls"}
+
+
+def name_like(col):
+    c = (col or "").lower()
+    return c in NAME_LIKE or c.endswith("_name")
+
+
 def site_text(s):
     """A text for the site: an em or en dash a source printed (an example value, a row) written as a hyphen (LB26)."""
     return s.replace(EM, " - ").replace(EN, "-")
@@ -73,7 +101,7 @@ def year_like(name):
     return "year" in n or "vintage" in n
 
 
-def values_text(v, ranges=True, drop_held=False):
+def values_text(v, ranges=True, drop_held=False, examples=True):
     if not v:
         return ""
     if "list" in v:
@@ -93,7 +121,7 @@ def values_text(v, ranges=True, drop_held=False):
         parts.append(f"{v['lowest']} to {v['highest']}")
     if "earliest" in v:
         parts.append(f"{v['earliest']} to {v['latest']}")
-    if "examples" in v:
+    if "examples" in v and examples:
         ex = list(v["examples"])
         if drop_held:
             open_ = [x for x in ex if not HELD_NAME.search(str(x))]
@@ -303,6 +331,7 @@ def site_json():
     shared, cov, fam, docs = load_all()
     by = defaultdict(list)
     held_tables = license_held_tables()
+    grid_held = grid_held_tables()
     for t in sorted(docs):
         d = docs[t]
         if cov.get(t, {}).get("license") != "public" or not d.get("method"):
@@ -321,7 +350,8 @@ def site_json():
             # figure may be either end), dates and years kept; (LB50) its entity examples name no held grid
             number = (c.get("type") or "") in ("number", "integer") or c["name"] == "value"
             vt = values_text(c.get("values"), ranges=not (held and number and not year_like(c["name"])),
-                             drop_held=held and c["name"] in ("entity", "entity_id"))
+                             drop_held=held and c["name"] in ("entity", "entity_id"),
+                             examples=not (t in grid_held and name_like(c["name"])))
             if "see" in (c.get("values") or {}):
                 # the page shows no variables table: name the variables here (the documents list them in full)
                 names = [v["name"] for v in d.get("variables") or []]
