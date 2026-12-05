@@ -4,6 +4,8 @@ Tables: `cost_of_power_hourly_profile`, `cost_of_power_carbon` Also: `cost_of_po
 
 > **MISO is paused (4 October 2026).** MISO's terms forbid automated access to its site, so every pull of MISO's own servers is paused pending a review; MISO's hub prices stop at the last day pulled, and so do the months built on them. What is held stays as it is. [`miso_pause.md`](miso_pause.md)
 
+**The page's current method is another note** (session 12410). `/cost-of-power` opens on the view "Your load", whose method is [datacenter_cost](/data/methods/datacenter_cost): a load of the reader's size and way of running, priced hour by hour at its own region from the page's files, with its scarce hours, carbon and large-load figures. The passages below describe the three tables `cost_of_power_monthly`, `cost_of_power_hourly_profile` and `cost_of_power_carbon`, and an earlier form of the page: the calculator of a flat load against the cheapest 80 percent of hours, which since session 138 stands only in the view "Grid by grid" (`/cost-of-power?view=grids`), not in the view the page opens on.
+
 Built in session 37 for the cost-of-power model v0, platform tool 16 (`/cost-of-power`). Three derived tables (tier derived, public), written by `warehouse/derived/cost_of_power.py`, from tables and files the warehouse already held. No pull was made to build them.
 
 **v0 is market-based.** It measures what electricity costs to buy on the wholesale market at an ISO's main hub. It does not measure what power costs to build: a levelized cost (LCOE) needs capital, fuel and financing inputs the warehouse does not hold yet.
@@ -96,6 +98,8 @@ A month counts as complete when every hour has a price and the BA's demand. 2026
 - **Before session 49** the ranked month was the latest month every ISO held hours for, 2026-09, partial for five of the six, and the calculator priced each hub over the months it held (12 for ERCOT, one or two for the others).
 
 ## The calculator on `/cost-of-power`
+
+The earlier form of the page (session 12410): this calculator is the page's view "Grid by grid" (`/cost-of-power?view=grids`) and is not the view the page opens on, whose method is [datacenter_cost](/data/methods/datacenter_cost).
 
 **Inputs,** each labelled on the page as an assumption with its default:
 

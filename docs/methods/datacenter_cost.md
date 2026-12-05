@@ -334,7 +334,25 @@ Other grids show "delivery charges: not held yet": their utilities' tariffs are 
 
 ## Will the power be there
 
-Headline figures from the demand and mix tools, read from those tools' own files and linked; nothing of theirs is
+**What the page counts** (session 12410). The section, titled "How often was power scarce?" on the page, counts the
+hours of the page's last twelve months (the twelve consecutive complete months of the reader's region in the market it
+buys in, a month complete when at least 95 percent of its hours are held) whose price at the region was at or above
+USD 1,000 per MWh. That is one level for every grid: the cap on an incremental energy offer in the FERC markets (Order
+831); ERCOT is outside FERC and its own cap is higher (USD 5,000), and the same level is used there so that the count
+means the same thing on every grid. Beside the count stand the months and the hours of the day (standard time) the
+hours fell in, what a flat load of the reader's size paid in them, and, for a flexible or shifting load, the hours its
+rule (decided before each hour) had it off and what it avoided. A second count is the grid's own signal where the
+warehouse holds a table of it: California's emergency notices (`caiso_grid_emergencies`: flex alerts, restricted
+maintenance operations, transmission and energy emergencies) dated in the same twelve months, and those of the last
+twelve months the notices table itself covers; ERCOT's reserve adder at or above USD 100 per MWh, in the part of the
+twelve months it was published (`ercot_rtm_price_adders`, published until 4 December 2025); any other grid's signal is
+"not held". At the grid's hub, `scarcity_hours_by_grid` gives the hours at or above USD 1,000 per MWh in real time and
+the hours the grid's own signal was in force, side by side (the key `sbg`, below). The page shows none of the figures
+listed next.
+
+**What the section drew until session 213** (the page now links to the demand, mix and queue tools' pages; these
+figures stand in the page's download of its other tables, `tables.csv`, under "power_there"). Headline figures from
+the demand and mix tools, read from those tools' own files and linked; nothing of theirs is
 recomputed here.
 
 - **Demand growth**: `eia930_demand_growth` (method: [`demand_growth.md`](demand_growth.md)), the change in average
@@ -346,8 +364,10 @@ recomputed here.
 - **Hours the grid was tight.** From the operator's own hourly demand, pulled in session 138 (four connectors under
   `warehouse/connectors/`, in the weekly refresh): `ercot_zone_load_hourly` (ERCOT's own system total, from 2015),
   `caiso_area_load_hourly` (CAISO's system total, from September 2021) and `nyiso_zone_load_hourly` (the sum of its
-  eleven zones in the hours all eleven are held, from 2019). **An hour is counted tight when the grid's demand was at
-  or above 95 percent of that year's highest hour.** A year is counted when at least 95 percent of its hours are held;
+  eleven zones in the hours all eleven are held, from 2019). In the download, not on the page (session 12410): an hour
+  is counted tight when the grid's demand was at or above 95 percent of that year's highest hour (`TIGHT` in
+  `warehouse/derived/datacenter_page.py`, the rows `hours_tight_<year>` of `tables.csv`). The page's own count is the
+  hours at or above USD 1,000 per MWh, above. A year is counted when at least 95 percent of its hours are held;
   the newest year is counted up to its last hour held and is not whole. The row shows the newest whole year, with the
   months and the hours of the day (standard time) the tight hours fall in. This is a count of hours of high demand. It
   does not know what generation was available, so it is not a count of scarcity or of emergencies.
