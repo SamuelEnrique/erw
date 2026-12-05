@@ -9,6 +9,18 @@ import { NEVER, reviewerMay } from "@/lib/reviewer";
 import { gridPrefix, licenseByGrid, licenseByRow, licenseHeldGrids, licenseNeeded } from "@/lib/license";
 import { verdictOf } from "@/lib/packages";
 
+/** Session 12410 (window 1's reviewer walk of 4 December 2026, Samuel's ruling: no battery tool is named to a reviewer):
+ * the battery tool's own tables (battery_stack_monthly, battery_stack_stress_daily, battery_stack_review_monthly), which
+ * /data, /about and /start leave out for every reader (the pages are static). Battery data from a publisher (EIA storage
+ * capacity, CAISO's battery series, fuel rows) is not the tool's and stays. The one rule: open() below and /data's
+ * Tables and Sources lists (lib/datasources.ts toolHeldSource) read it. */
+export const TOOL_HELD_TABLE = /^battery_stack/;
+
+/** The same rule on a source registry id: the ERW's own derivation of a tool-held table ("erw:battery_stack"). */
+export function toolHeldSource(source: string | undefined): boolean {
+  return !!source && source.startsWith("erw:") && TOOL_HELD_TABLE.test(source.slice(4));
+}
+
 /** A table the page may count as public: the catalogue's public tables less those held whole as "license needed" (lib/license.ts);
  * a table held only for some grids or rows (cost_of_power_monthly: ISO-NE, MISO, NYISO) shows its other rows, so it counts.
  * Session 12410 (window 3's hostile read S2): a table held by grid whose every grid is held (isone_dam_zone_prices,
@@ -16,6 +28,7 @@ import { verdictOf } from "@/lib/packages";
 export const open = (cat: readonly CatalogueRow[], now: Date = new Date()) => {
   const held = new Set(licenseHeldGrids(now));
   return cat.filter((r) => {
+    if (TOOL_HELD_TABLE.test(r.table_name)) return false;  // session 12410 (window 1's reviewer walk): the battery tool's own tables
     if (!licenseNeeded(r.table_name, now) && verdictOf(r.table_name) === "unsettled") return false;  // session 12410 (M4): /data's rows say "unsettled"
     if (!licenseNeeded(r.table_name, now) || licenseByRow(r.table_name)) return true;
     if (!licenseByGrid(r.table_name)) return false;

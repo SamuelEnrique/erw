@@ -1554,7 +1554,7 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: deri
 - **Time:** ts_utc is the first day of the hub's local month at 00:00:00Z; freq P1M.
 - **Revisions:** Rewritten whole by each run (the old file removed first); vintage is not filled; partition column ba.
 - **Source:** erw:merchant_revenue ERW derived table, the seller's side of the cost of power (docs/methods/cost_of_power.md) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/cost_of_power.md)
-- **Method note:** [`docs/methods/cost_of_power.md`](../methods/cost_of_power.md)
+- **Method note:** [`docs/methods/cost_of_power_seller.md`](../methods/cost_of_power_seller.md)
 - **Cite as:** Energy Research Warehouse (ERW), derived. Merchant revenue per MW by ISO hub, asset and month (docs/methods/cost_of_power.md). Via the Energy Research Warehouse (ERW), table `merchant_revenue_monthly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |

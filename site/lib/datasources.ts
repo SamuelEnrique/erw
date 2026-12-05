@@ -9,6 +9,7 @@ import { NEVER, reviewerMay } from "@/lib/reviewer";
 import { isLive } from "@/lib/release";
 import { LICENSE_NEEDED, licenseNeeded } from "@/lib/license";
 import { verdictOf } from "@/lib/packages";
+import { TOOL_HELD_TABLE, toolHeldSource } from "@/lib/about";  // session 12410 (window 1's reviewer walk)
 import toolMethods from "@/data/tool_methods.json";
 
 export type Publisher = { publisher: string; reports: string[]; licenses: string[]; tables: number; newest: string | null };
@@ -39,11 +40,14 @@ export function sourceLicense(s: { publisher: string; license: string; tables: s
   return held.length ? LICENSE_NEEDED : verdictOf(unsettled[0]);
 }
 
-export function publishers(sources: readonly { publisher: string; report: string; license: string; tables: string }[], cat: readonly CatalogueRow[], verdicts: readonly PublisherVerdict[] = []): Publisher[] {
-  const last = new Map(cat.map((r) => [r.table_name, r.last_run]));
+export function publishers(sources: readonly { source?: string; publisher: string; report: string; license: string; tables: string }[], cat: readonly CatalogueRow[], verdicts: readonly PublisherVerdict[] = []): Publisher[] {
+  const last = new Map(cat.filter((r) => !TOOL_HELD_TABLE.test(r.table_name)).map((r) => [r.table_name, r.last_run]));
   const by = new Map<string, { reports: Set<string>; licenses: Set<string>; tables: Set<string> }>();
   for (const s of sources) {
     if (s.report.startsWith("news stories")) continue;
+    // session 12410 (window 1's reviewer walk): the battery tool's own source (erw:battery_stack) and its report line are
+    // not listed, for every reader (lib/about.ts TOOL_HELD_TABLE, the one rule)
+    if (toolHeldSource(s.source)) continue;
     const e = by.get(s.publisher) ?? { reports: new Set(), licenses: new Set(), tables: new Set() };
     e.reports.add(s.report);
     if (s.license) e.licenses.add(sourceLicense(s, verdicts));
