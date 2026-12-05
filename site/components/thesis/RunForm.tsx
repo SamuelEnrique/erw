@@ -12,6 +12,7 @@ import { useRouter } from "next/navigation";
 import { useRef, useState, type FormEvent } from "react";
 import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, refusalWords } from "@/lib/thesis/niche";
 import { EXPECT_MIN } from "@/lib/thesis/progress";
+import { runBoxLine } from "@/lib/thesis/runwords";  // session 13070 (laptop audit LA5): the cap's words, shared with /start
 
 type Refusal = { message: string; suggestions: string[] };
 /** Chain 805: a reviewer's Run box (lib/thesis/access.ts): no "Run anyway"; the runs left over the review when the
@@ -113,10 +114,7 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
       <button type="submit" disabled={busy || closed} className="min-h-11 border border-accent bg-accent px-4 py-2 text-sm font-semibold text-white disabled:opacity-60" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
       {reviewer ? (
         <p className="text-xs" data-thesis-left={left === null ? "day" : left}>
-          {reviewer.preview ? "Preview: this box starts no run."
-            : left === 0 ? `This link has started its ${reviewer.cap} runs.`
-            : left !== null ? `${left} of ${reviewer.cap} runs left with this link.`
-            : `This link starts up to ${reviewer.perDay} runs a day.`}
+          {runBoxLine({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })}
           {/* session 13505 (first-visit FT9): the minutes from progress.ts, and only while the box can start a run */}
           {closed ? null : <>{" "}A run takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes; the report opens on this page.</>}
         </p>
