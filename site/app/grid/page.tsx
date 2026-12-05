@@ -24,7 +24,8 @@ import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
 import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
 import { internalRequest } from "@/lib/internalview";   // chain 800, session 13012 (G1): the picker's held grids' names
-import { HELD_GRID } from "@/lib/reviewer";
+import { HELD_GRID, heldWord } from "@/lib/reviewer";
+import { notFound } from "next/navigation";
 
 /** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
 const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
@@ -66,6 +67,8 @@ function regionOf(sp: Query) {
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Query> }): Promise<Metadata> {
   const sp = await searchParams;
   const p = gridPick(sp);
+  // chain 800, session 13060 (row LA11): the page answers 404 there (below), and its title names no held grid either
+  if (!(await internalRequest()) && (HELD_GRID.test(p.grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) return { title: "The grid" };
   const r = regionOf(sp);
   if (r) return { title: `The grid: ${r.region.name}, ${GRID_VIEWS.find(([k]) => k === p.view)![1]}` };
   return { title: `The grid: ${p.grid.label}, ${GRID_VIEWS.find(([k]) => k === p.view)![1]}` };
@@ -103,6 +106,11 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
   const { grid, view } = p;
   // chain 800, session 13012 (G1): a held grid's long name is not handed to a reviewer's picker, where its link is plain text
   const internal = await internalRequest();
+  // chain 800, session 13060 (the laptop's audit row LA11): a held grid chosen by any word the address may use (grid, ba,
+  // node, grids, a spelling gridBy reads, "iso-ne" or "pjm."), or a held grid's panel opened by node, is not drawn for
+  // any request but the internal view's. The proxy refuses those addresses to a reviewer first (lib/reviewer.ts
+  // queryMay); this is the page's own stop behind it, so a held grid's tool never reaches a reviewer's browser.
+  if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) notFound();
   // session 8602: one of EIA's thirteen regions in view: the same tool, drawn from the whole country's page files
   const inRegion = regionOf(sp);
   if (inRegion) return <RegionTool sp={sp} index={inRegion.index} region={inRegion.region} view={view} node={one(sp.node) && /^[A-Z0-9]{2,6}$/.test(one(sp.node)!) ? one(sp.node)! : null} />;
@@ -125,7 +133,9 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               the license line drawn for a reviewer names only the tables the view draws for one, no battery or storage table */}
           <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]}
             under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>} />
-          <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: internal || !HELD_GRID.test(g.slug) ? g.name : undefined }))} />
+          {/* chain 800, session 13060 (row LA28): the held grids' segments are left out on the server for any request but the
+              internal view's, so neither their names nor their addresses are in a reviewer's page source */}
+          <ToolPicker label="Grid" items={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
           {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
           <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />
           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />

@@ -124,14 +124,17 @@ export function reviewerRules() {
   const never = /export const NEVER = \/(.+)\/([a-z]*);\r?\n/.exec(src);
   const held = /export const HELD_GRID = \/(.+)\/([a-z]*);\r?\n/.exec(src);
   const pages = [...src.matchAll(/\{ path: "([^"]+)", under: (true|false) \}/g)].map((m) => ({ path: m[1], under: m[2] === "true" }));
-  if (!never || !held || pages.length < 5) throw new Error("lib/reviewer.ts: NEVER, HELD_GRID or REVIEWER_PAGES not found");
-  return { NEVER: new RegExp(never[1], never[2]), HELD_GRID: new RegExp(held[1], held[2]), pages };
+  // chain 800, session 13060 (row LA11): the query's grid words, read from the same file (ba and node since then)
+  const keys = /export const GRID_KEYS = \[([^\]]+)\];/.exec(src);
+  if (!never || !held || !keys || pages.length < 5) throw new Error("lib/reviewer.ts: NEVER, HELD_GRID, GRID_KEYS or REVIEWER_PAGES not found");
+  return { NEVER: new RegExp(never[1], never[2]), HELD_GRID: new RegExp(held[1], held[2]), GRID_KEYS: [...keys[1].matchAll(/"([a-z]+)"/g)].map((m) => m[1]), pages };
 }
 const RV = reviewerRules();
 const plainPath = (p) => { let q = p.split(/[?#]/)[0].replace(/\/+$/, "") || "/"; try { q = decodeURIComponent(q); } catch { /* as it is */ } return q; };
+/** lib/reviewer.ts queryMay: a word read as lib/gridtool.ts gridBy reads it (session 13060, row LA11). */
 function queryMay(search) {
   const q = new URLSearchParams(search.replace(/^\?/, "").split("#")[0]);
-  for (const k of ["grid", "grids", "area", "iso"]) for (const v of q.getAll(k)) for (const g of v.split(",")) if (RV.HELD_GRID.test(g.trim())) return false;
+  for (const k of RV.GRID_KEYS) for (const v of q.getAll(k)) for (const g of v.split(",")) if (RV.HELD_GRID.test(g.toLowerCase().replace(/[^a-z0-9]/g, ""))) return false;
   return true;
 }
 /** lib/reviewer.ts reviewerMay, as the proxy reads it. */
