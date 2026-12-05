@@ -59,7 +59,7 @@ class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
         page = src("site", "app", "data", "page.tsx")
         self.assertIn("read.data.filter((r) => !TOOL_HELD_TABLE.test(r.table_name))", page)
         # the count of the Tables section and its rows are the same filtered list
-        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held for a license", page)
+        self.assertIn("with public rows, {count(cat.data.length - open(cat.data).length)} held whole for a license", page)  # 13508 (FD12)
         ds = src("site", "lib", "datasources.ts")
         self.assertIn("if (toolHeldSource(s.source)) continue;", ds)
 
