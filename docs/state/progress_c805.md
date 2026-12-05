@@ -2,6 +2,15 @@
 
 Chain file: queue/done/805-night-4-december-window2-thesis-ask-about.md. One line a step: its state and session. Newest at the top, under "Taken over".
 
+## The long run of 5 December (Samuel's word of 01:40 PST; sessions 13500 up)
+
+Samuel's word: the rules of chain 805 hold; window 2 requests, window 1 lands. (1) /privacy question 8 as drafted; (2) two Thesis showcase reports (transmission and interconnection software; nuclear restarts and new reactors), report mills and pitchbook.com blocked, every funding row checked against the company's status, no projection drawn as data; (3) Ask's eight starters and twenty hard cases on main after window 1's landings, failures mended; (4) Research shows no finding before Samuel approves one, and a reviewer's page opens on the library when none is; (5) every first-visit row naming this window's pages. Model spend at most USD 4 tonight inside the USD 20 cap.
+
+- 09:46 UTC, the start (13500): the folder and its worktrees read; one finished piece not on GitHub, erw-w2q's three note commits, pushed as `wip/c805-w2q-notes` (already in main by window 1's push f6be0635d); nothing else unpushed of this window's. Drive C at 7 to 9 GB free: `.next` and `node_modules` of the closed worktrees erw-c760g7 and erw-c790d removed (regenerable). Sessions 13500 to 13503 checked free on every branch.
+- 09:48 UTC: spend USD 15.67 of the cap of 20. Decision (made without Samuel): no new model run starts at a chain total of USD 19.25 or more, so a run in flight ends under 15.67 + 4 = 19.67; Thesis USD 1.40 and Ask USD 2.30 tonight (`runs/c805/spend5.py`).
+- 09:55 UTC: (1) done on `wip/c805-dec5` at `3eda555d4` (13500): the two lines under "What else the site stores" and the Other parties line, word for word; `tests/test_session13500_privacy.py` with tests 177, 12210_words, audit_ask_7, 241b, 12201_reviewer, 423: 91 passed. Row 28 to request.
+- 09:57 UTC: three subagents started on disjoint worktrees: Thesis (13501, `wip/c805-thesis5`), Ask (13502, `wip/c805-ask5`, with first-visit row G5-5, Ask's placeholder), Research (13503, `wip/c810-approved`).
+
 ## Taken over from chain 795 (closed at 12400)
 
 - The rows chain 795 requested in docs/state/landing_request_oldlaptop.md (203 to 208, 215 to 218, 220, 221 and the branches named in chain 800's part A) are window 1's desk tonight (chain 800, part A); nothing of them is done here.
