@@ -619,7 +619,7 @@ policy_reads_evidence,none,,1,event,2025-10-01T00:00:00Z,2026-11-12T00:00:00Z,35
 portwatch_chokepoint_transits,none,,3,P1D,2019-01-01T00:00:00Z,2026-11-29T00:00:00Z,121380,imf:portwatch-daily-chokepoints,2026-12-05T15:15:06Z,pass,internal,oil;lng,no,source
 predict_demand_backtest,predict,,64,PT1H,2024-12-05T08:00:00Z,2026-12-05T07:00:00Z,2223647,erw:predict,2026-12-05T22:34:59Z,pass,public,power,no,derived
 predict_demand_forecasts,predict,,64,PT1H,2026-11-27T05:00:00Z,2026-12-07T07:00:00Z,6288,erw:predict,2026-12-05T22:34:28Z,pass,public,power,no,derived
-predict_price_backtest,predict,,10,PT1H,2024-11-30T08:00:00Z,2026-11-30T07:00:00Z,173576,erw:predict,2026-11-30T08:29:23Z,pass,public,power,no,derived
+predict_price_backtest,predict,,10,PT1H,2024-12-06T08:00:00Z,2026-12-06T07:00:00Z,173588,erw:predict,2026-12-05T22:34:59Z,pass,public,power,no,derived
 predict_price_forecasts,predict,caiso;ercot;spp,3,PT1H,2026-11-27T06:00:00Z,2026-12-07T07:00:00Z,672,erw:predict,2026-12-05T22:34:28Z,pass,public,power,no,derived
 price_board_carbon,none,,4,P3M,2026-08-01T00:00:00Z,2026-12-02T00:00:00Z,15,erw:price_board,2026-12-05T15:27:59Z,pass,internal,carbon,yes,derived
 price_board_latest,CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP,caiso_dam;caiso_rtm;ercot_dam;ercot_rtm;isone_dam;isone_rtm;miso_dam;miso_rtm;nyiso_dam;nyiso_rtm;spp_dam;spp_rtm,39,P1D;PT15M;PT1H,2026-09-03T00:00:00Z,2026-12-07T04:00:00Z,3136,erw:price_board,2026-12-05T15:27:59Z,pass,public,power,yes,derived
