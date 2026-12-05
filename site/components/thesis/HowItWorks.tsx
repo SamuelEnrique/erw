@@ -5,6 +5,26 @@
 import { STAGES } from "@/lib/thesis/progress";
 
 export function HowItWorks({ at = null, compact = false }: { at?: number | null; compact?: boolean }) {
+  // chain 800 (session 13081, look B, from chain 820's wiring-thesis.patch): the page's strip is a plain numbered list
+  // ruled between rows, drawn inside the page's Fold "What a report covers" (the Fold's summary carries the heading and
+  // names the seven); the numbered boxes stay only in the compact strip of a running run (RunWatch.tsx)
+  if (!compact) {
+    return (
+      <section aria-label="What a report covers" data-thesis-how="1">
+        <ol className="m-0 list-none p-0">
+          {STAGES.map((s, i) => (
+            <li key={s.id} className="grid grid-cols-[2ch_minmax(0,1fr)] gap-x-2 border-b border-rule py-2 last:border-b-0" data-thesis-stage={s.id} aria-current={at === i ? "step" : undefined}>
+              <span className="font-mono text-sm tabular-nums text-muted" aria-hidden="true">{i + 1}</span>
+              <div className="min-w-0">
+                <p className="m-0 max-w-[68ch] text-sm leading-snug"><span className="font-semibold">{s.label}</span>{". "}{s.line}</p>
+                {s.reads ? <p className="m-0 mt-0.5 text-xs leading-snug text-muted">{s.reads}</p> : null}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
+  }
   return (
     <section aria-label="What a report covers" className={compact ? "" : "mb-6"} data-thesis-how="1">
       {compact ? null : <h2 className="mb-3 text-sm font-semibold">What a report covers</h2>}
