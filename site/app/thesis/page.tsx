@@ -13,7 +13,7 @@ import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
 import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
 import { EXPECT_MIN, tell } from "@/lib/thesis/progress";
-import { SHOWCASE, isShowcase } from "@/lib/thesis/showcase";
+import { SHOWCASE, isShowcase, showcaseDay } from "@/lib/thesis/showcase";
 import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
 import { getProviderResults, getRun, listRuns, runBy, usedBy } from "@/lib/thesis/server";
 import type { Run, RunRow } from "@/lib/thesis/types";
@@ -120,8 +120,8 @@ function Cards({ selected }: { selected: string | null }) {
       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
       {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table */}
       <p className="mb-2 max-w-[68ch] text-xs" data-thesis-machine="1">
-        These reports were run on the warehouse machine, with its tables. A run from this page draws its trends from EIA
-        series only.
+        These reports were written on the ERW&apos;s own machine, with the warehouse&apos;s tables.
+        A run from this page draws its trends from EIA series only.
       </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {SHOWCASE.map((c) => {
@@ -131,8 +131,9 @@ function Cards({ selected }: { selected: string | null }) {
               <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
                 className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
                 <span className="block font-serif text-xl leading-snug text-ink">{c.niche}</span>
-                <span className="mt-2 block text-xs">{c.drawn} of 5 trends drawn from a real series, {c.sources} sources cited</span>
-                <span className="mt-0.5 block text-xs text-muted">Run on 4 December 2026 on the warehouse machine, in {c.minutes} minutes for USD {c.usd.toFixed(2)}</span>
+                {/* session 13501 (first-visit read FT21): plain words, the day read from the run's id, never typed */}
+                <span className="mt-2 block text-xs">{c.drawn} charts from published data, {c.sources} sources cited</span>
+                <span className="mt-0.5 block text-xs text-muted">Written on {showcaseDay(c.run_id)} in {c.minutes} minutes, for USD {c.usd.toFixed(2)}</span>
               </Link>
             </li>
           );
