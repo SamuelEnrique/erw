@@ -350,7 +350,8 @@ export const REFUSED = [
   "/grid?node=ISNE", "/grid?grid=iso-ne", "/grid?grid=pjm.", "/grid?grid=p-j-m", "/grid?view=network&node=PJM", "/grid?view=mix&ba=pjm",
 ];
 export const NARROW = ["/grid/authority/erco", "/grid/authority/ciso", "/grid/authority/pjm", "/grid/story/east_heat_2025", "/grid/story/uri_2021"];
-export const OPENED = ["/analysis-files/gallery/watch_wti/.json", "/analysis-files/gallery/watch_henry_hub/.json"];
+// not a watch line's file: its name is ".json", which next start answers with 500 (a host serves it); these two have a name
+export const OPENED = ["/analysis-files/gallery/forecast_error/ba=erco_window=7.json", "/analysis-files/gallery/negative_price_hours/hub=HB_BUSAVG_iso=ercot_months=12.json"];
 const STORAGE_WORD = /batter|storage/i;
 
 // ---- the server ----------------------------------------------------------------------------------------------------
