@@ -159,7 +159,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding who_rescues_whom, WHO RESCUES WHOM",
-  "Computed 2026-11-12T18:03:01Z by warehouse/analysis/findings/who_rescues_whom.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-11-12T18:03:01Z by warehouse/analysis/findings/who_rescues_whom.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per balancing authority: mean net exports (MWh a day) over the baseline days and over the event's window, the swing, the days held, and the flip (import_to_export, export_to_import, same, small)",
   "Sources: eia930_daily_interchange, event_window_daily"
  ],
@@ -220,7 +220,7 @@
   "python": "who_rescues_whom.py",
   "stata": "who_rescues_whom.do"
  },
- "csv_sha256": "535078cc9814da25cf116faecf9bfd5453014fb44622acdf8d21d1c5ce58c22e",
+ "csv_sha256": "46e8e529e9985be93d1d1d3192dc5b5c9398514d502d705d79eb8c77c895be3a",
  "statistics": {
   "session": 361,
   "round": {

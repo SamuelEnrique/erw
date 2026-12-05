@@ -23,7 +23,7 @@ import numpy as np
 import pandas as pd
 
 import peak_hour_moved as old_card
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table
 
 NAME = "peak_hour_grids"
 DATA_MACHINE_ONLY = True  # its histories are not restored on the Roundup's runner (run_finding.py --tables)
@@ -299,7 +299,7 @@ def card(rows, params, meta):
         "grid_words": {g: {"in_words": v[0], "caveat": v[1]} for g, v in said.items()},
         "source_line": "Source: ERCOT, CAISO OASIS and SPP real-time prices; EIA-860M; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per grid, local year and hour of the day: the percent of the year's days whose highest hourly real-time price fell in that hour; "
                        "the year's days, median peak hour, percent of days peaking 17:00 to 21:59 and 10:00 to 15:59 (repeated on each hour row); solar MW at year end",
                        "A blank is a year the warehouse does not hold for that grid; MISO and PJM are not in the file (paused, and licensed). Sources: " + ", ".join(TABLES)],

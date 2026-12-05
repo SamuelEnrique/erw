@@ -21,7 +21,7 @@ import re
 import numpy as np
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, table_path
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, table_path
 
 NAME = "who_rescues_whom"
 TITLE = "WHO RESCUES WHOM"
@@ -211,7 +211,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n,
         "source_line": "Source: EIA-930 (Hourly Electric Grid Monitor), daily interchange; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per balancing authority: mean net exports (MWh a day) over the baseline days and over the event's window, the swing, the days held, "
                        "and the flip (import_to_export, export_to_import, same, small)",
                        "Sources: " + ", ".join(TABLES)],

@@ -48,6 +48,11 @@ export function heldBy(check: string): { table: string; title: string } | null {
     const g = BILL_GRID[p[1]];
     return !g || licenseHeldRow("cost_of_power_monthly", `iso:${g}`) ? { table: "cost_of_power_monthly", title: licenseTitle("cost_of_power_monthly") } : null;
   }
+  // session 13074 (chain 800, laptop audit LA8's sentence read on a reviewer's build): the compute calculator's energy
+  // (cop|energy|<mw>|<lf>|<days>|<share>, /cost-of-power?view=grids) is MW x load factor x 24 x days x share, arithmetic
+  // that reads no table (scripts/check-values.mjs recomputes it so); asked as cost_of_power_monthly's, which is held by
+  // grid, with no entity, it printed "Flat load: license needed MWh". Never held, as a bill's total above
+  if (head === "cop" && p[1] === "energy") return null;
   if (head === "latest_prices") {
     const g = gridOfEntity(p[1]);
     return g && licenseHeldGrid(g) ? { table: "latest_prices", title: licenseGridTitle(g) } : null;

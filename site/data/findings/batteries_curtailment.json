@@ -2750,7 +2750,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_curtailment, BY HOW MUCH DO BATTERIES CUT CURTAILMENT",
-  "Computed 2026-11-12T18:03:19Z by warehouse/analysis/findings/batteries_curtailment.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-11-12T18:03:19Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per Pacific day: curtailed MWh (as counted), solar and wind curtailed, battery charging and discharging MWh, solar generation MWh, intervals and hours held",
   "Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.284702 (r squared 0.081055, the R2 of the charging-alone fit)"
  ],
@@ -2767,7 +2767,7 @@
   "python": "batteries_curtailment.py",
   "stata": "batteries_curtailment.do"
  },
- "csv_sha256": "f83b46c1cf3dcdb1f69178c97bdd78fd03356079ca95217ca4ff4cd1fda85941",
+ "csv_sha256": "986b232a1768278d9132c7db87a85cc34f52684515f8d15956462a4502885cf3",
  "statistics": {
   "session": 361,
   "round": {

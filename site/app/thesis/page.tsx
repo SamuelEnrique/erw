@@ -9,10 +9,11 @@ import { ReportTabs } from "@/components/thesis/Report";
 import { RunForm } from "@/components/thesis/RunForm";
 import { RunWatch } from "@/components/thesis/RunWatch";
 import { HowItWorks } from "@/components/thesis/HowItWorks";
+import { Fold, InputsAndResults } from "@/components/look";
 import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
 import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
-import { EXPECT_MIN, tell } from "@/lib/thesis/progress";
+import { EXPECT_MIN, STAGES, tell } from "@/lib/thesis/progress";
 import { SHOWCASE, isShowcase, showcaseDay } from "@/lib/thesis/showcase";
 import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
 import { getProviderResults, getRun, listRuns, runBy, usedBy } from "@/lib/thesis/server";
@@ -34,6 +35,9 @@ export const dynamic = "force-dynamic";
 const STATUS: Record<string, string> = { queued: "Queued", running: "Running", done: "Done", failed: "Failed" };
 const PB: Record<string, string> = { received: "received", pending: "pending", none: "not asked" };
 const GAP = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted";
+// chain 800 (session 13081, look B): the Fold over the seven parts names them in its own summary, read from the strip's
+// list (lib/thesis/progress.ts), so the summary is the one line under the title
+const STAGE_NAMES = STAGES.map((s) => s.label.toLowerCase()).join(", ");
 
 function Runs({ runs, selected }: { runs: RunRow[]; selected: string | null }) {
   if (!runs.length) return <p className="text-sm text-muted" data-thesis-runs="0">No run yet.</p>;
@@ -112,33 +116,38 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
   );
 }
 
-/** The finished reports a reviewer is shown, as cards (lib/thesis/showcase.ts). */
+/** The finished reports a reviewer is shown, as a list ruled between rows (lib/thesis/showcase.ts). */
 function Cards({ selected }: { selected: string | null }) {
   if (!SHOWCASE.length) return null;
   return (
     <section aria-label="Finished reports" data-thesis-cards={SHOWCASE.length}>
       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
-      {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table */}
-      <p className="mb-2 max-w-[68ch] text-xs" data-thesis-machine="1">
-        These reports were written on the ERW&apos;s own machine, with the warehouse&apos;s tables.
-        A run from this page draws its trends from EIA series only.
-      </p>
-      <ul className="grid gap-3 sm:grid-cols-2">
+      {/* chain 800 (session 13081, look B; the brand read's Thesis change 2): the boxed cards are one list ruled between
+          rows, each row one link; the open report's row on fog. Window 2's words as they were. The link keeps a class
+          with "border" in it (border-0), so the brand's underline of a link in a list item (app/tokens.css) leaves the
+          row's two small lines alone; the title carries its own rule-colored underline, cardinal under the pointer. */}
+      <ul className="m-0 list-none border-y border-rule p-0">
         {SHOWCASE.map((c) => {
           const on = c.run_id === selected;
           return (
-            <li key={c.run_id}>
+            <li key={c.run_id} className="border-b border-rule last:border-b-0">
               <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
-                className={`block h-full border px-3 py-3 hover:border-accent ${on ? "border-accent bg-paper" : "border-rule bg-white"}`}>
-                <span className="block font-serif text-xl leading-snug text-ink">{c.niche}</span>
+                className={`group block border-0 px-2 py-3 ${on ? "bg-paper" : "hover:bg-paper"}`}>
+                <span className="block underline decoration-rule decoration-1 underline-offset-4 group-hover:text-accent font-serif text-xl leading-snug text-ink">{c.niche}</span>
                 {/* session 13501 (first-visit read FT21): plain words, the day read from the run's id, never typed */}
-                <span className="mt-2 block text-xs">{c.drawn} charts from published data, {c.sources} sources cited</span>
+                <span className="mt-1.5 block text-xs text-ink">{c.drawn} charts from published data, {c.sources} sources cited</span>
                 <span className="mt-0.5 block text-xs text-muted">Written on {showcaseDay(c.run_id)} in {c.minutes} minutes, for USD {c.usd.toFixed(2)}</span>
               </Link>
             </li>
           );
         })}
       </ul>
+      {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table. Chain 800
+          (look B): under the list, where a table's source line stands, in the same words */}
+      <p className="mt-2 max-w-[68ch] text-xs" data-thesis-machine="1">
+        These reports were written on the ERW&apos;s own machine, with the warehouse&apos;s tables.
+        A run from this page draws its trends from EIA series only.
+      </p>
     </section>
   );
 }
@@ -197,6 +206,12 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
   }
   const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
   const lone = !internal && !SHOWCASE.length;   // session 13505 (FT17): no second column to draw
+  const ask = (
+    <section aria-label="Ask for a report" className="flex flex-col gap-4 border border-rule bg-paper p-4">
+      <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Ask for a report</h2>
+      <RunForm reviewer={reviewer} />
+    </section>
+  );
 
   return (
     <Brand>
@@ -211,28 +226,39 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
 
       {/* session 13505 (first-visit FT7): with a run open, no strip (the progress box and the tabs name the seven), and
           the run comes first, so that after Run the report does not open below the first screen */}
-      {choice.run ? null : <HowItWorks />}
+      {/* chain 800 (session 13081, look B): the seven parts behind a Fold whose summary names them, one line under the
+          header; open, the numbered list ruled between rows (HowItWorks). It sits on the header's rule (no second rule
+          20 px under it, as the first after-picture showed) */}
+      {choice.run ? null : (
+        <div className="-mt-5 mb-6 [&>details]:border-t-0">
+          <Fold label="What a report covers" value={STAGE_NAMES}>
+            <HowItWorks />
+          </Fold>
+        </div>
+      )}
 
       {run ? <Selected run={run} choice={choice} viewer={viewer} />
         : choice.run ? <p className="mb-6 text-sm" role="alert" data-thesis-norun="1">{unread ? "This run could not be read." : "No run is held under this address."}</p>
         : null}
 
       {/* session 13505 (first-visit FT17): a reader who is not the internal view, with no finished report listed, gets
-          the form alone, not a form beside an empty column */}
-      <div className={`${run ? "mt-8 " : ""}${lone ? "max-w-[36rem]" : "grid gap-6 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]"}`}>
-        <section aria-label="Ask for a report" className="border border-rule bg-paper px-4 py-4">
-          <h2 className="mb-3 text-sm font-semibold">Ask for a report</h2>
-          <RunForm reviewer={reviewer} />
-        </section>
-        {lone ? null : <div className="min-w-0">
-          <Cards selected={choice.run} />
-          {internal ? (
-            <section aria-label="Runs" className="mt-6">
-              <h2 className="mb-1 text-sm font-semibold">Runs</h2>
-              {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
-            </section>
-          ) : null}
-        </div>}
+          the form alone, not a form beside an empty column. Chain 800 (session 13081, look B): otherwise the inputs at
+          the left (320 px, InputsAndResults) and the results at the right; the Ask box drawn as the InputPanel is: fog,
+          one rule, its title in the serif at 20 px */}
+      <div className={run ? "mt-8" : undefined}>
+        {lone ? (
+          <div className="max-w-[36rem]">{ask}</div>
+        ) : (
+          <InputsAndResults inputs={ask}>
+            <Cards selected={choice.run} />
+            {internal ? (
+              <section aria-label="Runs">
+                <h2 className="mb-1 text-sm font-semibold">Runs</h2>
+                {runs ? <Runs runs={runs} selected={choice.run} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
+              </section>
+            ) : null}
+          </InputsAndResults>
+        )}
       </div>
     </div>
     </Brand>

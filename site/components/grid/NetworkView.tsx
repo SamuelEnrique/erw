@@ -19,6 +19,7 @@ import { regionOfBa } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
 import { internalRequest } from "@/lib/internalview";
+import { heldNodesOut } from "@/lib/heldnodes";   // chain 800, session 13063 (row LA28)
 
 const NET_TABLES = ["eia930_all_interchange", "eia930_daily_interchange", "eia930_daily_demand", "eia930_all_demand", "carbon_intensity_hourly", "carbon_intensity_daily", SUPPLY_TABLE,
   "eia930_event_hourly_interchange", "eia930_all_storage", "caiso_battery_storage"];
@@ -59,7 +60,8 @@ const both = (t: string) => `${utc(t)} (${ET.format(new Date(t))} Eastern)`;
 export async function NetworkView({ keep, node, shape, grid }: { /** the page's own query, kept in the address: "?grid=ercot&view=network" */ keep: string; /** the balancing authority whose panel opens when the address names none */ node: string | null;
   /** session 299: the shape the page's tab is (the Gravity tab passes "gravity"); the address's, else the network, when absent */ shape?: Shape;
   /** session 1151: the grid in view, whose figures are drawn under the component; none given, none drawn */ grid?: GridChoice }) {
-  const { snap, from } = pickSnapshot(await fetchHourly(HOURLY), committed);
+  // chain 800, session 13063 (row LA28): a held grid's operator label is left out for any request but the internal view's
+  const { snap, from } = heldNodesOut(pickSnapshot(await fetchHourly(HOURLY), committed), await internalRequest());
   const isos = Object.entries(ISO_BA);
   const [reads, read] = await Promise.all([Promise.all(isos.map(([, ba]) => attempt(() => supplyRows(ba)))), liveExtras(snap)]);
   // session 12213 (chain 800, the payload mend; Samuel's word of 4 December 2026, batteries are out): the network

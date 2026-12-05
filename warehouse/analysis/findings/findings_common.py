@@ -35,6 +35,9 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 DEFAULT_IN_DIR = os.environ.get("ERW_DATA_DIR") or os.path.join(ROOT, "warehouse", "output")
 METHOD = "docs/methods/automated_analysis_findings.md"
 METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/" + METHOD
+# session 13515 (the laptop audit's LB32; Samuel's word of 5 December, P8: no repository link in a reviewer's view):
+# a CSV download's header names the note's page on the site, not the repository's address
+METHOD_PAGE = "/data/methods/automated_analysis_findings on the ERW site"
 CHUNK = 400_000
 
 
