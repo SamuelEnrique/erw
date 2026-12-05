@@ -24,7 +24,7 @@ export function BeforeAfter() {
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" data-before-after={grids.length}>
       <div className="min-w-0">
-        <h3 className="mb-2 text-sm font-semibold">Before: as three grids publish it</h3>
+        <h3 className="mb-2 text-sm font-semibold">Before</h3>
         <div className="grid gap-3">
           {grids.map((g) => {
             const idx = (KEEP[g.grid] ?? g.header).map((h) => g.header.indexOf(h)).filter((i) => i >= 0);
@@ -46,7 +46,7 @@ export function BeforeAfter() {
         </div>
       </div>
       <div className="min-w-0">
-        <h3 className="mb-2 text-sm font-semibold">After: one table, one shape</h3>
+        <h3 className="mb-2 text-sm font-semibold">After</h3>
         <div className="overflow-x-auto border border-accent bg-white" tabIndex={0} role="region" aria-label="The same prices in the ERW's table" data-after="iso_rtm_hub_prices">
           <table className="w-full font-mono text-xs leading-tight">
             <thead><tr>{["entity", "ts_utc", "value", "unit"].map((h) => <th key={h} scope="col" className="px-2 py-1 text-left font-normal text-muted">{h}</th>)}</tr></thead>
@@ -63,8 +63,8 @@ export function BeforeAfter() {
           </table>
         </div>
         <p className="mt-2 max-w-[68ch] text-sm">
-          Every grid in UTC at the start of each quarter hour, in USD per MWh. Where a grid prices every five minutes, the
-          row is the mean of the three, as the table&apos;s header says. Table <span className="font-mono">iso_rtm_hub_prices</span>.
+          All three are in UTC, at the start of each quarter hour, in USD per MWh. A grid that prices every five minutes is
+          averaged over the quarter hour. Table <span className="font-mono">iso_rtm_hub_prices</span>.
         </p>
       </div>
     </div>

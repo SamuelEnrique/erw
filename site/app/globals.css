@@ -88,3 +88,6 @@ html[data-reviewer] [data-chip$=":pjm"], html[data-reviewer] [data-chip$=":miso"
 html[data-reviewer] [data-chip$=":nyiso"], html[data-reviewer] [data-chip$=":isone"],
 html[data-reviewer] select[name="ba"] option[value="pjm"], html[data-reviewer] select[name="ba"] option[value="miso"],
 html[data-reviewer] select[name="ba"] option[value="nyis"], html[data-reviewer] select[name="ba"] option[value="isne"] { display: none; }
+/* session 13507 (chain 805, first-visit /about FB1): About's line on how the Digest and the Roundup are made leads a
+   reviewer to pages shut to a review link and paused; the line stays in the page for the internal view */
+html[data-reviewer] #digest { display: none; }

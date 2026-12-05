@@ -9,7 +9,7 @@ export const GLOSSARY: Record<string, string> = {
   MISO: "Midcontinent Independent System Operator: the ISO for 15 states from Minnesota to Louisiana.",
   SPP: "Southwest Power Pool: the ISO for the central plains, from North Dakota to Oklahoma and the Texas Panhandle.",
   "ISO-NE": "ISO New England: the ISO for the six New England states.",
-  PJM: "PJM Interconnection: the ISO for 13 mid-Atlantic and Midwest states and DC. The ERW has no licensed PJM price data.",
+  PJM: "PJM Interconnection: the ISO for 13 mid-Atlantic and Midwest states and DC.",
   EIA: "U.S. Energy Information Administration: the federal statistics agency for energy; more ERW tables come from it than from any other publisher.",
   DAM: "Day-ahead market: the auction, held the day before, that sets an hourly price for each hour of the next day.",
   RTM: "Real-time market: the market that balances the grid as it runs, with a price every 5 or 15 minutes.",
