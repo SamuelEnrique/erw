@@ -70,12 +70,17 @@ export function Today({ rows, label }: { rows: SeriesRow[]; label: string }) {
   for (const r of today) if (r.variable !== "net_generation_mw") by.set(hourlyGroup(r.variable), (by.get(hourlyGroup(r.variable)) ?? 0) + r.value);
   const pos = HOURLY_FUELS.map((f) => ({ ...f, mwh: by.get(f.key) ?? 0 })).filter((f) => f.mwh > 0);
   const last = hours[hours.length - 1];
+  // Chain 800, session 13100: the check key ends where the strip's hours end (the last hour shown, plus one), not at the
+  // end of the UTC day. A day the strip shows in part keeps filling in the table after the page is drawn; a key over the
+  // whole day was then summed by scripts/check-values.mjs over more hours than the page had (/grid/pjm, 5 December 2026:
+  // the page's 396,397 MWh for 2026-12-04, 00:00 to 04:00, against the full day's 2,298,918 once the day was complete)
+  const upTo = Date.parse(last) + H;
   const entity = today[0].entity;
   return (
     <div>
       <p className="mb-2 text-sm">
-        {day} (UTC), {hours.length} complete {hours.length === 1 ? "hour" : "hours"}, 00:00 to {new Date(Date.parse(last) + H).toISOString().slice(11, 16)} UTC:{" "}
-        <Num check={`series_esum|${LATEST}|${entity}|net_generation_mw|${day}T00:00:00Z|${iso(Date.parse(`${day}T00:00:00Z`) + 24 * H)}`} raw={total}>
+        {day} (UTC), {hours.length} complete {hours.length === 1 ? "hour" : "hours"}, 00:00 to {new Date(upTo).toISOString().slice(11, 16)} UTC:{" "}
+        <Num check={`series_esum|${LATEST}|${entity}|net_generation_mw|${day}T00:00:00Z|${iso(upTo)}`} raw={total}>
           {exact(total)}
         </Num>{" "}
         MWh net generation
