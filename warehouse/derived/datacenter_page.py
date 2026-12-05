@@ -551,11 +551,11 @@ def main(argv=None):
                 obj["clean"] = trimmed(c)
             d = dem_years.get(y)
             if d is not None:
-                held = int((~np.isnan(d)).sum())
+                hours_held = int((~np.isnan(d)).sum())  # chain 800 (D14): not "held", the set of held grids the loop reads at its top
                 # the newest year is not whole: its hours due are those up to the last hour held
                 due = n if y < max(dem_years) else int(np.nonzero(~np.isnan(d))[0].max()) + 1
-                rec = {"hours_held": held, "hours_due": due}
-                if held >= NEAR_DEMAND * due:
+                rec = {"hours_held": hours_held, "hours_due": due}
+                if hours_held >= NEAR_DEMAND * due:
                     peak = float(np.nanmax(d))
                     tight = np.nonzero(d >= TIGHT * peak)[0]
                     obj["peak_mw"], obj["peak_hour"], obj["tight"] = round(peak, 1), int(np.nanargmax(d)), [int(i) for i in tight]
