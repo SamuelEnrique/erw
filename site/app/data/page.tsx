@@ -21,8 +21,6 @@ import { CostTable, Fold, type CostColumn, type CostRow } from "@/components/loo
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { noteTitle } from "@/lib/notetitle";  // session 13508 (first-visit /data FD33): one title rule with the method pages
-import { DownloadCell } from "./DownloadCell";  // session 13508 (FD1): the download link for the internal view only
-import { InternalOnly } from "@/components/research/InternalOnly";  // session 13508 (FD29)
 import { PACKAGES_CITATION, PANELS, oneLineCalls, refusal, verdictOf } from "@/lib/packages";  // sessions 1007, 1008
 
 export const revalidate = 3600;
@@ -212,7 +210,9 @@ export default async function Data() {
                       ) : refusal(r.table_name) ? (
                         <span className="text-muted" data-held="unsettled">Held</span>
                       ) : r.in_live_set === "yes" ? (
-                        <DownloadCell href={`/api/download?table=${r.table_name}`} />
+                        // session 13516 (laptop audit LB40): drawn on the server for the internal view's form alone, so a
+                        // reviewer's HTML holds no download address (the form is marked by lib/fullview.ts)
+                        full ? <a href={`/api/download?table=${r.table_name}`}>Download CSV</a> : <span>On this site</span>
                       ) : (
                         <span className="text-muted" title="Not in the site's live set; Redivis version 1 is pending release">Not yet released</span>
                       )}
@@ -335,14 +335,15 @@ export default async function Data() {
         <p className="mt-3 max-w-3xl text-xs text-muted">
           The citation each package writes: <code className="font-mono">{PACKAGES_CITATION}</code>
         </p>
-        <InternalOnly>
+        {/* session 13516 (laptop audit LB40): drawn on the server for the internal view's form alone (lib/fullview.ts) */}
+        {full ? (
         <p className="mt-2 max-w-3xl text-xs text-muted">
           The site&apos;s own download (Download CSV, above) opens with the table&apos;s provenance header, each line beginning with{" "}
           <code className="font-mono">#</code> (the source report, its address, when it was retrieved), then the line{" "}
           <code className="font-mono"># Downloaded from the ERW site&apos;s live set (Supabase) at</code> the time, with the rows counted, and then the
           table&apos;s columns in their CSV order. The three packages skip the <code className="font-mono">#</code> lines as they read.
         </p>
-        </InternalOnly>
+        ) : null}
       </Section>
 
       <Section title="Data dictionary" id="dictionary">
