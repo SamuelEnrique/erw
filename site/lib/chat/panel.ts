@@ -105,14 +105,21 @@ function match<T extends { id: string; label: string; at?: string; group: string
 }
 
 /** page_figures: the rows found, or one row's recent points. Throws a plain message the model is shown. */
-export function pageFigures(a: { page?: string; find?: string; series?: string }, slug: string, iso: string): Json {
+/** Session 13519 (the laptop's audit row LB45): the board's rows a closed question never reads, by id, label or group
+ * (the group "Battery spread, by hub", ERCOT's storage nodes' basis, a seller's revenue). */
+export const CLOSED_BOARD = /batter|storage|shoulder|merchant/i;
+export const closedBoardRow = (r: { id: string; label: string; group: string }) => CLOSED_BOARD.test(`${r.id} ${r.label} ${r.group}`);
+/** The tool's description and the addendum as a closed question reads them: no "battery spreads". */
+export const unclosedWords = (s: string) => s.replace(/,? battery spreads,/g, ",").replace(/prices, demand, generation and batteries\./g, "prices, demand and generation.");
+
+export function pageFigures(a: { page?: string; find?: string; series?: string }, slug: string, iso: string, closed = false): Json {
   const page = a.page === "board" || a.page === "supply" ? a.page : null;
   if (!page) return { error: 'page must be "board" or "supply"' };
   const table = PAGE_TABLES[page];
   const built = page === "board" ? BOARD.built : SUPPLY.built;
   const base = { table, tier: "site file", license: "public", data_version: `built ${built}` };
   if (page === "board") {
-    const rows = boardRows(iso);
+    const rows = closed ? boardRows(iso).filter((r) => !closedBoardRow(r)) : boardRows(iso);   // LB45
     const figures = (r: BoardRow) => ({
       row: r.id, label: r.label, at: r.at ?? "", unit: r.unit ?? "", step: r.freq ?? "", status: r.status,
       ...(r.status === "ok" && r.last ? { latest: { date: r.last.t, value: round(r.last.v) },

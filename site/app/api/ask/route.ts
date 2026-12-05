@@ -21,6 +21,7 @@ import { EVAL_STEP, admit, admitEvaluation, questionId, readEvalCap, readEvalTok
 import { rpc } from "@/lib/supabase";
 import { limited, sameOrigin, sameSecret, scripted, typed } from "@/lib/guard";
 import { REFUSED, reviewerCap } from "@/lib/reviewercap";
+import { askAccess, askClosed, askReadsClosed } from "@/lib/askgate";   // session 13519 (LB43)
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -51,6 +52,13 @@ function allow(ip: string, now: number): { ok: boolean; retryAfter: number } {
 
 export async function POST(req: Request) {
   if (!sameOrigin(req)) return NextResponse.json({ error: "this route answers this site's own pages" }, { status: 403 });
+  // session 13519 (lib/askgate.ts, the laptop's audit row LB43): 404 while /ask is in review, but for the internal view, a
+  // reviewer and an evaluation (after the origin check: another site's page is refused with 403 as before)
+  const evalTokenEarly = readEvalToken();
+  const evaluationEarly = evalTokenEarly !== null && sameSecret(req.headers.get("x-erw-ask-eval") ?? "", evalTokenEarly);
+  const access = await askAccess(req);
+  const shut = askClosed(access, evaluationEarly);
+  if (shut) return shut;
   if (scripted(req)) return NextResponse.json({ error: "this route answers a browser" }, { status: 403 });
   if (!typed(req, "json")) return NextResponse.json({ error: "send JSON: {\"question\": \"...\"}" }, { status: 415 });
   let question: unknown, grid: unknown, profile: unknown, context: unknown, history: unknown, stream: unknown;
@@ -117,7 +125,8 @@ export async function POST(req: Request) {
   const ledgerOpts = evaluation ? { step: EVAL_STEP, strictLedger: true, record: true } : {};
   // chain 805 (session 12410), hostile read A13: a reviewer's question reads no battery or storage table (ask() reads
   // opts.closed; added here so that the three calls below keep their words)
-  if (reviewer) Object.assign(ledgerOpts, { closed: CLOSED_TO_REVIEWER });
+  // session 13519 (lib/askgate.ts, LB43): closed to every request that is not the internal view's, a visitor's too
+  if (reviewer || askReadsClosed(access, evaluation)) Object.assign(ledgerOpts, { closed: CLOSED_TO_REVIEWER });
   const qid = questionId();
   // session 168: a question pasted with a quote mark at its end (or a pair around it) is asked, logged and shown without it
   const asked = cleanQuestion(question);

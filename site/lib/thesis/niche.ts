@@ -123,7 +123,9 @@ export const DEFAULT_SUGGESTIONS = ["Geothermal resource mapping software", "Met
 /** Chain 805 (session 13505, first-visit read FT4 and FT5): the niches a reviewer is not shown (Samuel's ruling of 4
  *  December 2026). A run whose niche matches is hidden from the reviewer who started it (lib/thesis/access.ts reads this
  *  same pattern), so a reviewer is never offered such a chip, and a typed one is answered before the gate or the cap. */
-export const NOT_SHOWN = /batter|storage/i;
+// session 13519 (the laptop's audit row LB48): a battery niche typed in other words ("BESS developers", "lithium-ion grid
+// assets", "LFP cells", "sodium-ion", a named battery product) is refused too; "storage" already covers "energy storage system"
+export const NOT_SHOWN = /batter|storage|(^|[^a-z])bess([^a-z]|$)|lithium|li-ion|(^|[^a-z])lfp([^a-z]|$)|sodium-ion|megapack|powerwall/i;
 /** What a reviewer reads for a niche that matches NOT_SHOWN; nothing is sent and no run is counted. */
 export const NOT_OPEN_WORDS = "Battery and storage niches are not open with this link. Try another niche.";
 /** The chips a reviewer is offered: none that matches NOT_SHOWN; filled from DEFAULT_SUGGESTIONS only when fewer than

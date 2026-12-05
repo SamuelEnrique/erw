@@ -188,13 +188,14 @@ class AskPage(unittest.TestCase):
         ask()'s own runTool wrapper refuses a closed table before any tool runs, Ask ERCOT's own tools included."""
         route = src("site", "app", "api", "ask", "route.ts")
         self.assertIn("reviewer = rc !== null;", route)
-        self.assertIn("if (reviewer) Object.assign(ledgerOpts, { closed: CLOSED_TO_REVIEWER });", route)
+        # session 13519 (LB43): closed to every request that is not the internal view's, a reviewer's among them
+        self.assertIn("if (reviewer || askReadsClosed(access, evaluation)) Object.assign(ledgerOpts, { closed: CLOSED_TO_REVIEWER });", route)
         self.assertLess(route.index("Object.assign(ledgerOpts"), route.index("const r = await ask("))
         ask = src("site", "lib", "chat", "ask.ts")
-        refuse = ask.index("if (closed && closedTablesIn(name")
+        refuse = ask.index("if (closed && closedCall(name")   # session 13519 (LB46): the table, or a battery variable, entity or filter
         self.assertLess(refuse, ask.index("profile?.ownTool?.(name, input) ?? runWarehouseTool(name, input, sc)"))
         self.assertIn("if (closed) hideClosed(name, got.out, closed);", ask)
-        self.assertIn("export const CLOSED_TO_REVIEWER = /batter|storage|shoulder/i;", src("site", "lib", "chat", "tools.ts"))
+        self.assertIn("export const CLOSED_TO_REVIEWER = /batter|storage|shoulder|merchant_revenue/i;", src("site", "lib", "chat", "tools.ts"))   # session 13519 (LB44)
 
     def test_the_ask_page_says_what_it_does(self):
         """Session 12410, hostile read A6, A9, A10, A11, A15 and A14."""
