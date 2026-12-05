@@ -299,11 +299,11 @@ def why_refused(bad=(), units=(), uncited=(), no_cite=False, more=()):
     never the untraced number). The same words as site/lib/chat/ask.ts whyRefused."""
     parts = []
     if bad:
-        parts.append("a figure in it was in no tool result" if len(bad) == 1 else "figures in it were in no tool result")
+        parts.append("a figure in it was in no query result" if len(bad) == 1 else "figures in it were in no query result")
     if units:
-        parts.append("a figure was stated in a unit no tool gave it in" if len(units) == 1 else "figures were stated in a unit no tool gave them in")
+        parts.append("a figure was stated in a unit no query gave it in" if len(units) == 1 else "figures were stated in a unit no query gave them in")
     if uncited:
-        parts.append("it cited a table no tool read")
+        parts.append("it cited a table no query read")
     if no_cite:
         parts.append("it was empty or cited nothing")
     if more and not parts:

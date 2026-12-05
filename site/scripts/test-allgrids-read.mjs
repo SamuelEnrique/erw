@@ -28,8 +28,9 @@ const two = (v) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximum
 // ---- case 1: 1 GW in ERCOT West (the West load zone and the West hub, A and B)
 const gw = tab("view=allgrids&mw=1000&a=ercot:LZ_WEST&b=ercot:HB_WEST");
 const west = rowOf(gw, "ercot:LZ_WEST"), hub = rowOf(gw, "ercot:HB_WEST");
-ok(west && hub && Object.keys(west).length === 8, "ERCOT's West zone and West hub are rows of the tab, with the eight columns");
-ok(/^da \d+\.\d\d rt \d+\.\d\d$/.test(words(west.energy)) && gw.includes('data-da="1"'), `row 3: the energy cell names both markets in place: "${words(west.energy)}"`);
+// chain 830 (window 3), Samuel's look: the energy column is two, day-ahead and real time, each named by its head
+ok(west && hub && Object.keys(west).length === 9, "ERCOT's West zone and West hub are rows of the tab, with the eight columns, energy as day-ahead and real time");
+ok(/^\d+\.\d\d$/.test(words(west.energy)) && /^\d+\.\d\d$/.test(words(west["energy-rt"])) && gw.includes('data-col="energy">Day-ahead<') && gw.includes('data-col="energy-rt">Real time<'), `row 3: each market has its own column, named in its head: day-ahead "${words(west.energy)}", real time "${words(west["energy-rt"])}"`);
 ok(tips(west.allin).some((t) => t.includes("The prices are the market's as they were: what a load of 1,000 MW would itself do to them is not modelled.")), "row 2: the all-in figure's hover says the load's own effect on the price is not modelled");
 ok(tips(rowOf(tab("view=allgrids&mw=300"), "ercot:LZ_WEST").allin).some((t) => t.includes("a load of 300 MW would itself do")), "row 2: the sentence takes the load's own size");
 const note = (gw.match(/<p[^>]*data-ab-note="1"[^>]*>([\s\S]*?)<\/p>/) ?? ["", ""])[1];
@@ -54,7 +55,7 @@ for (const [region, key] of [["LZ_WEST", "ercot:LZ_WEST"], ["HB_WEST", "ercot:HB
   }
 }
 const dflt = M.inputsFrom({ grid: "ercot", region: "LZ_WEST" });
-ok(dflt.buy === "rt", "\"Your load\" opens on real time, which is why the tab's cell names its day-ahead figure (row 3)");
+ok(dflt.buy === "rt", "\"Your load\" opens on real time, which is why the tab names each market in its own column's head (row 3)");
 
 // ---- cases 2 and 4: 500 MW in Dominion's Virginia, 1 GW in AEP's Ohio: PJM is one row
 const pj = tab("view=allgrids&mw=500&llrow=pjm:grid");

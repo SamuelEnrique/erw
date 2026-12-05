@@ -1,6 +1,6 @@
 {
  "id": "impact_study",
- "title": "IMPACT OF AN EVENT ON A SERIES",
+ "title": "WINTER STORM URI: ERCOT AGAINST A CONTROL",
  "kind": "econometric",
  "params": {
   "series": "ercot_north_rt",

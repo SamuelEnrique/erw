@@ -12,6 +12,7 @@
 import "server-only";
 import { COOKIE } from "@/lib/release";
 import { REVIEWER_COOKIE, THESIS_RUNS_PER_TOKEN, reviewerOf } from "@/lib/reviewer";
+import { NOT_SHOWN } from "./niche";
 import { internalOk } from "./server";
 
 /** A reviewer's runs over the review, when the environment names no other number (chain 800, part B6). */
@@ -46,7 +47,7 @@ export async function viewerOf(jar: Jar, as?: string | null, internal?: boolean)
 
 /** The first day of the review: a reviewer's own runs are started on or after it. */
 export const REVIEW_START = "2026-12-04T00:00:00Z";
-const NOT_SHOWN = /batter|storage/i;
+// session 13505 (first-visit FT4): the pattern lives in lib/thesis/niche.ts, read by the form and the route as well
 
 /** May this reviewer read this run? The showcase's runs, and the runs the reviewer started: by the label the database
  *  holds (migration 041; `by` is that label or null), or, while 041 is not applied (`by` undefined), any run started since

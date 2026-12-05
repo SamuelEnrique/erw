@@ -403,6 +403,20 @@ def pre_chart(rows, meta, n):
             "ref_lines": [{"name": f"mean of the {meta['window']} days before", "value": round(n["reg_const"], 6)}], "y_left_label": meta["unit"], "decimals": 2}
 
 
+def card_title(params):
+    """Session 13506 (first-visit /research FR27): a card asked for one of the events is titled by that event and the
+    series' grid ("WINTER STORM URI: ERCOT AGAINST A CONTROL"); a card for a date picked by hand keeps TITLE, the
+    analysis's name, which also heads the CSV, the do-file and the catalogue."""
+    event = str(params.get("event", INPUTS["event"]["default"]))
+    series = SERIES.get(str(params.get("series", INPUTS["series"]["default"])))
+    if event not in EVENTS or not series:
+        return TITLE
+    first = series["words"].split()[0]
+    grid = first if first.isupper() else " ".join(series["words"].split()[:2]).upper()
+    name = re.sub(r"^the ", "", EVENTS[event][0]).upper()
+    return f"{name}: {grid} AGAINST A CONTROL"
+
+
 def card(rows, params, meta):
     u, W = meta["unit"], meta["window"]
     words = {"series": meta["series_words"], "control": meta["control_words"], "date": meta["date_words"] or "no date", "window": f"{W} days before and after"}
@@ -411,7 +425,7 @@ def card(rows, params, meta):
             "series_value; control_value; diff (series minus control)",
             f"Series: {meta['series_words']} ({meta['series_table']}); control: {meta['control_words']} ({meta['control_table']}); date {meta['date']}; window {W} days"]
     head = [h.replace(",", ";") for h in head]          # no comma in a comment line: the do-file reads the names from line 5
-    base = {"id": NAME, "title": TITLE, "kind": KIND, "params": {k: params.get(k, v["default"]) for k, v in INPUTS.items()}, "inputs_words": words,
+    base = {"id": NAME, "title": card_title(params), "kind": KIND, "params": {k: params.get(k, v["default"]) for k, v in INPUTS.items()}, "inputs_words": words,
             "tables": sorted({meta["series_table"], meta["control_table"]}), "computed_at": now_iso(), "method": METHOD_URL, "csv_header": head,
             "source_line": f"Source: ERW tables {meta['series_table']}" + (f" and {meta['control_table']}" if meta["control_table"] != meta["series_table"] else "") + "."}
     if meta.get("refusal"):

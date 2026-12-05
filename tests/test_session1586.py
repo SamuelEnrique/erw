@@ -21,7 +21,7 @@ class TheData(unittest.TestCase):
         s = src("app", "data", "page.tsx")
         self.assertIn('import { scrollRegion } from "@/lib/cells";', s)
         pres = re.findall(r"<pre [^>]*overflow-x-auto[^>]*>", s)
-        self.assertEqual(len(pres), 3)
+        self.assertEqual(len(pres), 1)  # session 13508 (first-visit /data FD25): the package block's two install blocks are gone
         for p in pres:
             self.assertIn("{...scrollRegion(", p)
 

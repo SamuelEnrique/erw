@@ -369,7 +369,8 @@ export async function loadModel(asked: Inputs, buyGiven: boolean, gridAsked: str
   return {
     bSite, sitesB, answersB, answersKeyB, answerFactsB, deliveryParts,
     answers, answersKey, answerFacts, rules,
-    x, g, files, failed, region, side, flex, off, fore, ms, l12, noRule, hind, h12, sh12, ysH, msH, rule, s12, bad, badPer, ys, place, market, heldFrom, noYear, savedH, refId, ref12,
+    // chain 800 (session 13000): the bad month with its window and count (D15), for look B's headline hover
+    x, g, files, failed, region, side, flex, off, fore, ms, l12, noRule, hind, h12, sh12, ysH, msH, rule, s12, bad, badPer, badNote: badOf(ms), ys, place, market, heldFrom, noYear, savedH, refId, ref12,
     l12Span, saved, size, ways, facts, scenarioParams, grids, regionRows, slug, sf, sy, peak, peakAt, fuels, growth, tightRows, lastTight, zones, withheld, cf, cy, cv, cFile, own, qv, ll,
     gridNames, delivery, matrix, utilities, waitsFor, href: hrefOf(x),
     pyWs, pyRead: pyReads[0]?.ok ?? false, pyOffered: !failed && !!side, win,

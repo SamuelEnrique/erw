@@ -121,7 +121,7 @@ class TheRule(unittest.TestCase):
         rec, _ = run([LIST, REFUSED_QUERY, AS_AN_ANSWER, AS_AN_ANSWER])
         self.assertEqual(rec["status"], "refused_unverified")
         self.assertTrue(rec["answer"].startswith(ask.REFUSAL))
-        self.assertIn("it cited a table no tool read", rec["why"])
+        self.assertIn("it cited a table no query read", rec["why"])
         self.assertEqual(rec["citations"], [])
 
     def test_a_refusal_may_name_what_it_was_refused(self):

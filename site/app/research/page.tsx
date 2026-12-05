@@ -17,7 +17,7 @@ import { Library } from "@/components/research/Library";
 import { ofTheFlow } from "@/lib/analysisflow";
 import { DOCS, analysisWeeks, digestChartDays, digestDates, weeklyWeeks } from "@/lib/markdown";
 import { METHOD, SUPERSEDED, loadCards, loadCatalogue } from "@/lib/findings";
-import { GRIDS, NO_GRID, OTHER_TOPIC, TOPIC_RULES, filesHeld, gridLabel, gridsOf, newestChartWeek, roundupChart, topicLabel, topicsOf } from "@/lib/research";
+import { GRIDS, NO_GRID, OTHER_TOPIC, TOPIC_RULES, filesHeld, gridsOf, newestChartWeek, roundupChart, topicsOf } from "@/lib/research";
 import { ChartOfWeekView } from "./view";
 import { figureText, figureWords } from "@/lib/researchrules";   // session 5501: the record's figures written as the chart-maker rounds them; session 7605: their keys in plain words
 import { analysisForReader, cardShown, digestShown, tableShown } from "@/lib/researchhide";   // chain 805 (R1): no battery card, table or chart for a reviewer
@@ -96,6 +96,11 @@ export default async function ResearchPage() {
   // battery ones among them, and the page drops nothing it showed the internal view. Reading the cookie renders the
   // page on each request (lib/researchviewer.ts).
   const inside = await internalView();
+  // Chain 810 (session 13503, Samuel's word of 5 December 2026): no finding is shown before he approves one, and a
+  // reviewer never reads the empty frame's sentence (hostile read R3). With no approved finding of today or a day before it, a
+  // reader who is not the internal view is sent no daily part at all: the page opens on the findings library, the page
+  // index and the lead name only the library. The internal view keeps the daily part, with the findings that wait.
+  const daily = inside || approvedFindings().some((f) => f.date <= todayPacific());
   // session 315: the public tables of the live set, for the reader's form (optional there: a failed read leaves the
   // list empty and the form says so; the page is not held back for it)
   let tables: string[] = [];
@@ -139,15 +144,14 @@ export default async function ResearchPage() {
     internal: BATTERY.test(`${c.card_id} ${c.title} ${topicsOf(c).join(" ")}`),
     node: (
       <>
-        <p className="card-filed" data-card-filed={c.card_id}>
-          Grid: {gridsOf(c).map(gridLabel).join(", ")}. Topic: {topicsOf(c).map(topicLabel).join(", ")}.
-        </p>
+        {/* session 13506 (first-visit FR5): the grid and topic line over each card is cut; the two filter rows say it */}
         <FindingCard card={c} held={filesHeld(c)} fold />
-        {earlier(c.id).map((old) => (
+        {/* session 13506 (first-visit FR2): the earlier card's line, a builder's note, for the internal view alone */}
+        {inside ? earlier(c.id).map((old) => (
           <p key={old.card_id} className="mt-1 text-xs text-muted" data-superseded={old.card_id}>
             The earlier single-grid card, kept at its own address: <Link href={`/research/card/${old.card_id}`}>{old.title}</Link>.
           </p>
-        ))}
+        )) : null}
       </>
     ),
   }));
@@ -159,19 +163,27 @@ export default async function ResearchPage() {
       <ToolPage>
         <div data-chart-tokens="1" data-research="1">
           <ToolHeader title="Research"
-            lead={<>
-              One finding a day from the warehouse: one chart, the figure in one sentence, its table, its publisher and its data.
-              Under it, the findings library by grid and topic. <Link href={METHOD}>Method note</Link>.
+            lead={daily ? <>
+              One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and
+              topic. <Link href={METHOD}>Method note</Link>.
+            </> : <>
+              The findings library: questions put to the warehouse, each answered with one chart, its figures, its tables and
+              its data, filed by grid and topic. <Link href={METHOD}>Method note</Link>.
             </>} />
+          {/* session 13506 (first-visit FR14): the index is drawn only with "The days before it" in it; with two links or
+              one it repeats the headings in sight under it */}
+          {approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? (
           <nav className="page-index" aria-label="On this page">
-            <a className="inline-block py-1" href="#finding">Today&apos;s finding</a>
+            {daily ? <a className="inline-block py-1" href="#finding">Today&apos;s finding</a> : null}
             {/* session 12602: the section is drawn only with a day before today's approved, so no link leads nowhere */}
             {approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? <a className="inline-block py-1" href="#before">The days before it</a> : null}
             <a className="inline-block py-1" href="#library">Findings library</a>
           </nav>
+          ) : null}
 
           {/* session 12600 (chain 810): today's finding and the days before it; the approved findings only */}
-          <Daily approved={approvedFindings()} built={todayPacific()} />
+          {/* session 13503: drawn for a reader only once an approved finding of today or before exists; else the library first */}
+          {daily ? <Daily approved={approvedFindings()} built={todayPacific()} /> : null}
 
           <ToolSection title="Findings library" id="library">
             {cards.length === 0 ? (

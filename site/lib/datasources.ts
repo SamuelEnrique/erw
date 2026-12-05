@@ -48,6 +48,8 @@ export function publishers(sources: readonly { source?: string; publisher: strin
     // session 12410 (window 1's reviewer walk): the battery tool's own source (erw:battery_stack) and its report line are
     // not listed, for every reader (lib/about.ts TOOL_HELD_TABLE, the one rule)
     if (toolHeldSource(s.source)) continue;
+    // session 13508 (first-visit /data FD32): the ERW's own model usage (anthropic:) is a bill, not a data source
+    if ((s.source ?? "").startsWith("anthropic:")) continue;
     const e = by.get(s.publisher) ?? { reports: new Set(), licenses: new Set(), tables: new Set() };
     e.reports.add(s.report);
     if (s.license) e.licenses.add(sourceLicense(s, verdicts));

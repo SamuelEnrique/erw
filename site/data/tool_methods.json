@@ -48,7 +48,7 @@
   },
   {
    "href": "/cost-of-power/battery",
-   "label": "What a battery earns",
+   "label": "Batteries",
    "methods": [
     "battery_earns_algorithm",
     "battery_stack"
@@ -56,7 +56,7 @@
   },
   {
    "href": "/cost-of-power/seller",
-   "label": "What a generator earns",
+   "label": "Generators",
    "methods": [
     "generator_earns_algorithm",
     "cost_of_power_seller"
@@ -64,7 +64,7 @@
   },
   {
    "href": "/cost-of-power",
-   "label": "Cost of power",
+   "label": "Datacenters",
    "methods": [
     "siting",
     "datacenter_pays_algorithm",
@@ -124,7 +124,7 @@
   },
   {
    "href": "/industry",
-   "label": "Energy use by industry",
+   "label": "Industry",
    "methods": [
     "industry_page"
    ]
@@ -138,7 +138,7 @@
   },
   {
    "href": "/curtailment/where-when",
-   "label": "Where and when power is spare",
+   "label": "Spare power",
    "methods": [
     "where_when"
    ]
@@ -196,21 +196,21 @@
   },
   {
    "href": "/states",
-   "label": "Every state",
+   "label": "States",
    "methods": [
     "states_page"
    ]
   },
   {
    "href": "/queues/places",
-   "label": "Queues outside the seven grids",
+   "label": "Queues by place",
    "methods": [
     "queue_places"
    ]
   },
   {
    "href": "/storage/places",
-   "label": "Batteries in every authority and state",
+   "label": "Batteries by place",
    "methods": [
     "storage_places"
    ]
@@ -246,7 +246,7 @@
   },
   {
    "href": "/ai-energy",
-   "label": "Energy per AI query, as published",
+   "label": "AI energy use",
    "methods": [
     "ai_energy_published"
    ]
@@ -267,7 +267,7 @@
   },
   {
    "href": "/play/ev",
-   "label": "Should your family get an EV?",
+   "label": "The EV game",
    "methods": [
     "ev_game"
    ]

@@ -143,8 +143,20 @@ for path in sorted(glob.glob(os.path.join(RAW, "spp", "*", "*RTBM-LMP-DAILY-SL-*
         rows = [by[k] for k in keys if k in by]
         m = spp.loc[ts]
         if three([float(x[li]) for x in rows], m.value):
-            out.append({"grid": "SPP", "report": "RTBM LMP by Settlement Location, 5-minute", "file": member, "raw": rel(path),
-                        "retrieved_at": m.retrieved_at, "url": m.source_url, "header": head, "rows": rows, "erw": dict(m.to_dict(), ts_utc=ts)})
+            # session 13507 (first-visit /about): the tip names SPP's own file, as ERCOT's and CAISO's are named (the copy's
+            # name carries the ERW's fetch stamp before it), and the day of the one read the rows come from: the copy's own
+            # fetch, from its folder's manifest, not the table row's retrieved_at (an earlier read of the same file)
+            got = pd.read_csv(os.path.join(os.path.dirname(path), "manifest.csv"), dtype=str)
+            got = got[got.file == os.path.basename(path)]
+            if got.empty:
+                sys.exit(f"SPP: {rel(path)} is not in its folder's manifest")
+            src = got.url.iloc[0]
+            own = src.rsplit("/", 1)[-1]
+            if not os.path.basename(path).endswith(own):
+                sys.exit(f"SPP: the copy {rel(path)} is not the file {own} its manifest names")
+            out.append({"grid": "SPP", "report": "RTBM LMP by Settlement Location, 5-minute", "file": own, "raw": rel(path),
+                        "retrieved_at": got.retrieved_at.iloc[0], "url": src, "header": head, "rows": rows,
+                        "erw": dict(m.to_dict(), ts_utc=ts)})
             done = True
             break
     if done:

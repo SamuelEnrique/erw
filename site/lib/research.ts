@@ -8,7 +8,7 @@
 //           table's name starts with the grid: ercot_, caiso_, nyiso_, isone_, ...), in the words of its inputs
 //           (`inputs_words`, for example "ERCOT, CAISO, NYISO, ISO-NE, SPP") and in the names of its chart's series and categories (`chart.series`, `chart.x`);
 //           a grid the card itself lists as not held (`placeholders`) is left out. A card that names none of the seven
-//           is filed under "Not one grid" (the interconnection queue of every region, a storm across balancing areas).
+//           is filed under "No single grid" (the interconnection queue of every region, a storm across balancing areas).
 //   topics  the kinds of table the card read (`tables`): each table gives one topic, by the first rule of TOPIC_RULES
 //           its name matches. A topic is therefore a statement about the data a finding used, not a judgment of
 //           what it is about.
