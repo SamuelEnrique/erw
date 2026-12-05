@@ -118,7 +118,10 @@ check(todayPacific(new Date("2026-12-05T07:59:00Z")) === "2026-12-04" && todayPa
 const approved = findings.filter((f) => f.approved === true);
 const page = renderToStaticMarkup(h(Daily, { approved, built: "2026-12-06" }));
 for (const f of findings.filter((x) => x.approved !== true)) check(!page.includes(f.title) && !page.includes(f.id), `${f.id}: a finding that waits is in the page a reader is sent`);
-if (approved.length === 0) check(page.includes('data-daily-none="1"') && page.includes("No finding has been approved yet."), "with none approved the page does not say so");
+// session 13503 (Samuel's word of 5 December 2026): with none approved a reader is sent nothing of this part, and the
+// sentence "No finding has been approved yet" is gone from the code; the page opens on the library (app/research/page.tsx)
+if (approved.length === 0) check(page === "" && !page.includes("No finding has been approved yet"), "with none approved a reader is sent part of the daily frame");
+check(!fs.readFileSync(path.join(here, "..", "components", "research", "Daily.tsx"), "utf-8").includes("No finding has been approved yet"), "the sentence a reviewer must never read is still in Daily.tsx");
 const one = renderToStaticMarkup(h(Daily, { approved: [{ ...findings[0], approved: true, date: "2026-12-04" }], built: "2026-12-06" }));
 check(one.includes(`data-daily-shown="${findings[0].id}"`) && one.includes("The finding of 4 December 2026") && one.includes("data-daily-csv="), "a day with none approved does not show the newest approved one with its own date");
 
