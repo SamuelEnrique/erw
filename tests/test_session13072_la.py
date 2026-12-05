@@ -94,10 +94,19 @@ class GridByGrid(unittest.TestCase):
         cite = src("site", "components", "Cite.tsx")
         self.assertIn("{tip ? <Tip label={tip.label} id={tip.id}>{tip.words}</Tip> : null}", cite)
 
+    def test_the_calculators_energy_is_never_held(self):
+        # session 13074: cop|energy is arithmetic on the page's own defaults (check-values recomputes it without a table);
+        # asked as cost_of_power_monthly's with no entity it printed "license needed MWh" to a reviewer
+        num = src("site", "components", "Num.tsx")
+        self.assertIn('if (head === "cop" && p[1] === "energy") return null;', num)
+        self.assertLess(num.index('if (head === "cop" && p[1] === "energy") return null;'), num.index("else if (head in KEY_TABLE) table = KEY_TABLE[head];"))
+        cv = src("site", "scripts", "check-values.mjs")
+        self.assertIn("return mw * lf * 24 * days * share;", cv)
+
     def test_no_dash_in_the_files_written(self):
         for parts in (("site", "lib", "thesis", "runwords.ts"), ("site", "lib", "start.ts"), ("site", "components", "thesis", "RunForm.tsx"),
                       ("site", "app", "cost-of-power", "GridsView.tsx"), ("site", "app", "cost-of-power", "charts.tsx"),
-                      ("site", "components", "Cite.tsx"), ("site", "lib", "cost.ts"), ("site", "scripts", "test-thesis-runwords.mjs"),
+                      ("site", "components", "Cite.tsx"), ("site", "components", "Num.tsx"), ("site", "lib", "cost.ts"), ("site", "scripts", "test-thesis-runwords.mjs"),
                       ("tests", "test_session13072_la.py")):
             t = src(*parts)
             self.assertNotIn(chr(0x2014), t, parts)
