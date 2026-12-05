@@ -349,6 +349,10 @@ export const REFUSED = [
   "/grid?ba=pjm", "/grid?ba=miso", "/grid?ba=nyis", "/grid?ba=isne", "/grid?node=PJM", "/grid?node=MISO", "/grid?node=NYIS",
   "/grid?node=ISNE", "/grid?grid=iso-ne", "/grid?grid=pjm.", "/grid?grid=p-j-m", "/grid?view=network&node=PJM", "/grid?view=mix&ba=pjm",
 ];
+// chain 800, session 13096 (the laptop's audit rows LA13 to LA19; Samuel's rulings of 4 December 2026: batteries are out of
+// anything a reviewer reaches, and the storage group is folded into "Other"): the Grid tool's four views, for every grid
+// a reviewer may open, must SHOW no battery or storage word, with or without --strict (the internal view keeps them)
+export const GRID_NO_BATTERY = (address) => /^\/grid(?:\?|$)/.test(address);
 export const NARROW = ["/grid/authority/erco", "/grid/authority/ciso", "/grid/authority/pjm", "/grid/story/east_heat_2025", "/grid/story/uri_2021"];
 // not a watch line's file: its name is ".json", which next start answers with 500 (a host serves it); these two have a name
 export const OPENED = ["/analysis-files/gallery/forecast_error/ba=erco_window=7.json", "/analysis-files/gallery/negative_price_hours/hub=HB_BUSAVG_iso=ercot_months=12.json"];
@@ -493,6 +497,7 @@ async function main() {
         }
         if (strictHits.length) { fails += 1; lines.push(`  ${way}: --strict: the page shows ${strictHits.map(([k, n]) => `${n} ${k}`).join(", ")}`); }
       }
+      if (GRID_NO_BATTERY(address) && seenTotal.battery) { fails += 1; lines.push(`  html: the Grid tool shows ${seenTotal.battery} battery or storage words to a reviewer (session 13096)`); }
       if (seenTotal.battery || seenTotal.held) shownPages.push([address, seenTotal]);
       console.log(`${lines.length ? "FAIL" : "ok  "} ${address}  (html ${html?.status ?? "-"}, ${html ? (html.body.length / 1024).toFixed(0) : "-"} KB, ${html?.ms ?? "-"} ms; shown: battery ${seenTotal.battery}, held ${seenTotal.held})`);
       for (const l of lines) console.log(l);
