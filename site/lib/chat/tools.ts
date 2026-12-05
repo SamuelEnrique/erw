@@ -21,7 +21,7 @@ import { HOUR_OF_DAY, NEWEST, THIS_WEEK, NEWEST_READ, NEWEST_READ_DATED, dateCol
 import { addLocalTimes, zoneOfEntity } from "./plaintime";
 import { NOT_LISTED_NOTE, notListedWords, notLiveWords } from "./refused";
 import verdictFile from "@/data/table_verdicts.json";   // session 6113: the license record's word for every table of the record
-import { heldRowsWords, keepRows, ownGrid, ownTableWords } from "./heldrows";   // session 5260: the hold by grid for a table of things
+import { heldGridsLeftOut, heldRowsWords, keepRows, ownGrid, ownTableWords } from "./heldrows";   // session 5260: the hold by grid for a table of things
 import { THRESHOLD_NONE, ThresholdError, applyThreshold, readThreshold, type Threshold } from "./threshold";   // session 3297
 import { windowOf } from "./window";   // session 5267: whether a bounded window of a series is whole
 import { spanOutside } from "./window";   // session 6131: a period outside a table's own span
@@ -763,6 +763,10 @@ async function query(a: QueryArgs, scope: Scope = null): Promise<Json> {
     rows_matched: rows.length,
   };
   if (thrField) out.threshold = thrField;
+  // session 13502 (lib/chat/heldrows.ts heldGridsLeftOut): a read of a table held by grid, with no entity named, says
+  // which grids' rows were left out, so that an answer never says the table holds none of them
+  const leftOut = a.entity ? null : heldGridsLeftOut(a.table);
+  if (leftOut) out.held_grids_left_out = leftOut;
   if (newest) out.newest = newest;
   if (week) out.week = week;
   // session 5267 (lib/chat/window.ts): a window bounded by a start and an end says whether it is whole, from the rows

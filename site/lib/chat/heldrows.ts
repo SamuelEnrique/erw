@@ -61,3 +61,19 @@ export function ownTableWords(table: string): string {
 export function heldRowsWords(table: string): string {
   return `the rows of ${table} that match are a held grid's own and are ${LICENSE_NEEDED}: ${licenseTitle(table)}. State no figure of them: answer with not_in_warehouse true and say that they are "${LICENSE_NEEDED}"`;
 }
+
+// Session 13502 (chain 805, 5 December 2026): a table held by grid and read without a held grid's entity comes back
+// without the held grids' rows (lib/supabase.ts), and nothing in the result said so. Asked for NYISO and ISO-NE, the
+// model read iso_trader_daily and wrote that the table "holds no NYISO rows" (hard cases h03, h04 and h20 of 4 and 5
+// December): false, they are held. The result now names the grids left out, and the words to use.
+/** The grids whose rows a read of a table held by grid leaves out, with the words to say of them; null for any other table. */
+export function heldGridsLeftOut(table: string): { grids: string[]; note: string } | null {
+  if (!licenseNeeded(table) || !licenseByGrid(table)) return null;
+  const grids = licensePublishers(table).filter((p) => p !== "MISO" && gridPrefix(p)).sort();
+  const miso = licensePublishers(table).includes("MISO");
+  if (!grids.length && !miso) return null;
+  const parts: string[] = [];
+  if (grids.length) parts.push(`the rows of ${grids.join(" and ")} in ${table} are held for a license ("${LICENSE_NEEDED}") and are left out of this result`);
+  if (miso) parts.push(`MISO's rows are left out too: MISO is paused while its terms are reviewed`);
+  return { grids: miso ? [...grids, "MISO"] : grids, note: `${parts.join("; ")}. Never say that the table holds no rows for these grids: say that their rows are held` };
+}
