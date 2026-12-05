@@ -133,6 +133,26 @@ def held_rows_words(table):
             f"not_in_warehouse true and say that they are \"{LICENSE_NEEDED}\"")
 
 
+def held_grids_left_out(table, now=None):
+    """Session 13509 (chain 805, 5 December 2026), as heldrows.ts heldGridsLeftOut (session 13502): a read of a table held
+    by grid, with no entity named, comes back without the held grids' rows, and the result now names them, so that an
+    answer never says the table "holds no NYISO rows" (hard cases h03 and h04). None for any other table."""
+    if not license_needed(table, now) or not by_grid(table):
+        return None
+    who = publishers(table)
+    grids = sorted(p for p in who if p != "MISO" and grid_prefix(p))
+    miso = "MISO" in who
+    if not grids and not miso:
+        return None
+    parts = []
+    if grids:
+        parts.append(f"the rows of {' and '.join(grids)} in {table} are held for a license (\"{LICENSE_NEEDED}\") and are left out of this result")
+    if miso:
+        parts.append("MISO's rows are left out too: MISO is paused while its terms are reviewed")
+    return {"grids": grids + ["MISO"] if miso else grids,
+            "note": f"{'; '.join(parts)}. Never say that the table holds no rows for these grids: say that their rows are held"}
+
+
 def scope_grid(scope):
     if not scope:
         return ""

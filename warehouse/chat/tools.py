@@ -879,6 +879,11 @@ def query(table, aggregation, entity=None, variable=None, start=None, end=None, 
            "rows_matched": int(len(sel))}
     if thr is not None:
         out["threshold"] = thr
+    # session 13509 (license_hold.held_grids_left_out, as the site's query since session 13502): a read of a table held by
+    # grid, with no entity named, says which grids' rows were left out, so that an answer never says the table holds none
+    left_out = None if (entity or not held_on) else hold.held_grids_left_out(table)
+    if left_out:
+        out["held_grids_left_out"] = left_out
     if shape == "series" and start and end and "ge" in bounds and "lt" in bounds:
         # session 5267 (warehouse/chat/window.py, as the site's lib/chat/window.ts): a window bounded by a start and an end
         # says whether it is whole: the steps held, the steps the window has at the table's step, the runs missing. From
