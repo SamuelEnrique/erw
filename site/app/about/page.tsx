@@ -37,7 +37,9 @@ export default async function About() {
   const n = (x: number) => x.toLocaleString("en-US");
   return (
     <Brand>
-      <article className="border border-rule bg-white px-3 py-6 text-ink sm:px-6" data-about="1">
+      {/* chain 800 (session 13050, look B, Samuel's choice of 5 December 2026): the bordered frame goes, so the page is not
+          boxes within a box; data-about stays */}
+      <article className="py-6 text-ink" data-about="1">
         <header className="border-b border-rule pb-5">
           <h1 className="font-serif text-3xl text-accent">About the ERW</h1>
           <p className="mt-3 max-w-[68ch] font-serif text-2xl leading-snug" data-about-line="1">
@@ -53,20 +55,15 @@ export default async function About() {
             below read the same tables, never a copy of their own.
           </p>
 
+          {/* session 13050 (look B): the four boxed counts as one line in ink, the same expressions and the same labels
+              (window 2's, row 33), each figure in weight; data-about-counts stays */}
           {c ? (
-            <dl className="mt-5 grid grid-cols-2 gap-px border border-rule bg-rule sm:grid-cols-4" data-about-counts="1">
-              {[
-                { k: "Tables with public rows", v: n(c.tables) },
-                { k: "Rows", v: n(c.rows) },
-                { k: "Publishers", v: n(c.publishers) },
-                { k: "Source reports", v: n(c.reports) },
-              ].map((x) => (
-                <div key={x.k} className="bg-white px-3 py-3">
-                  <dt className="text-xs font-semibold">{x.k}</dt>
-                  <dd className="mt-1 font-serif text-3xl tabular-nums text-ink">{x.v}</dd>
-                </div>
-              ))}
-            </dl>
+            <p className="mt-5 max-w-[68ch] leading-relaxed" data-about-counts="1">
+              <span className="font-semibold tabular-nums">{n(c.tables)}</span> tables with public rows,{" "}
+              <span className="font-semibold tabular-nums">{n(c.rows)}</span> rows,{" "}
+              <span className="font-semibold tabular-nums">{n(c.publishers)}</span> publishers and{" "}
+              <span className="font-semibold tabular-nums">{n(c.reports)}</span> source reports.
+            </p>
           ) : <NoData what="the live catalogue" reason={cat.ok ? "" : cat.reason} />}
           {c ? (
             <p className="mt-2 text-xs">
@@ -90,11 +87,12 @@ export default async function About() {
 
         <section className="mt-10" aria-labelledby="gets-in">
           <h2 id="gets-in" className="font-serif text-2xl">How data gets in</h2>
-          <ol className="mt-4 grid gap-3 sm:grid-cols-5" data-about-steps={STEPS.length}>
+          {/* session 13050 (look B): one numbered list in ink, the verb in weight, in place of five columns each under a
+              cardinal rule; the words are window 2's */}
+          <ol className="mt-3 max-w-[68ch] list-decimal pl-6 leading-relaxed" data-about-steps={STEPS.length}>
             {STEPS.map((s) => (
-              <li key={s.n} className="border-t-2 border-accent pt-2">
-                <p className="text-xs font-semibold text-ink">{s.n}. {s.title}</p>
-                <p className="mt-1 text-sm leading-snug">{s.line}</p>
+              <li key={s.n} className="py-0.5" data-about-step={s.n}>
+                <span className="font-semibold">{s.title}.</span> {s.line}
               </li>
             ))}
           </ol>

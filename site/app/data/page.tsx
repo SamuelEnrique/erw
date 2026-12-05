@@ -14,7 +14,8 @@ import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
 import { Tip } from "@/components/tool/ToolPage";
-import { notesByTool, publishers } from "@/lib/datasources";
+import { notesByTool, publishers, type Publisher } from "@/lib/datasources";
+import { CostTable, Fold, type CostColumn, type CostRow } from "@/components/look";  // chain 800 (session 13051, look B): the publishers
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { noteTitle } from "@/lib/notetitle";  // session 13508 (first-visit /data FD33): one title rule with the method pages
@@ -53,6 +54,38 @@ function rowStatus(r: { table_name: string; license: string }): string {
   return r.license;
 }
 
+/** Chain 800 (session 13051, look B, Samuel's choice of 5 December 2026; the brand read's change 2 for /data): the
+ * publishers as CostTable rows, the publisher in the first column (the one bold column, in ink), the reports and the day
+ * in grey, the license written only where it is not public, the column's header saying so. Window 2's words (row 36:
+ * plainReport, "Last updated") unchanged. */
+const SOURCE_COLUMNS: CostColumn[] = [
+  { key: "publisher", label: "Publisher" },
+  { key: "reports", label: "Reports" },
+  { key: "license", label: "License, where not public" },
+  { key: "tables", label: "Tables", numeric: true },
+  { key: "newest", label: "Last updated" },
+];
+/** A publisher with no table in the list has no table count and no day. */
+const OTHER_COLUMNS: CostColumn[] = SOURCE_COLUMNS.slice(0, 3);
+
+function sourceRows(list: readonly Publisher[]): CostRow[] {
+  return list.map((p) => ({
+    key: p.publisher,
+    cells: {
+      publisher: p.publisher,
+      reports: (
+        <div className="text-xs text-muted">
+          {p.reports.length === 1 ? plainReport(p.reports[0]) : <details><summary className="cursor-pointer">{p.reports.length} reports</summary><ul className="mt-1">{p.reports.map((r) => <li key={r}>{plainReport(r)}</li>)}</ul></details>}
+        </div>
+      ),
+      // blank only when every license is public; a mix is written whole, so "internal" never stands for "internal, public"
+      license: p.licenses.every((l) => l === "public") ? "" : p.licenses.join(", "),
+      tables: p.tables,
+      newest: p.newest ? <span className="whitespace-nowrap text-xs text-muted">{day(p.newest)}</span> : "",
+    },
+  }));
+}
+
 export default async function Data() {
   const read = await attempt(catalogue);
   // session 12410 (window 1's reviewer walk): the battery tool's own tables (lib/about.ts TOOL_HELD_TABLE) are not listed,
@@ -60,6 +93,9 @@ export default async function Data() {
   const cat = read.ok ? { ...read, data: read.data.filter((r) => !TOOL_HELD_TABLE.test(r.table_name)) } : read;
   // session 12410 (window 3's hostile read M5): each source's license from the license record (lib/datasources.ts sourceLicense)
   const pubs = publishers(DOCS.sources, cat.ok ? cat.data : [], DOCS.license_verdicts ?? []);
+  // session 13051 (look B): the publishers with a table in the Tables list first, the rest folded; one list, two parts
+  const withTables = pubs.filter((p) => p.tables > 0);
+  const others = pubs.filter((p) => p.tables === 0);
   const byTool = notesByTool();
   // session 13508 (FD12): the tables open() counts as having public rows, so a held-for-some-grids table reads Held in part
   const openNames = new Set(cat.ok ? open(cat.data).map((r) => r.table_name) : []);
@@ -78,37 +114,13 @@ export default async function Data() {
           <a href={`${site.repository}/blob/main/warehouse/metadata/coverage.csv`}>coverage.csv</a> lists every table of the warehouse.
         </Tip>
       </p>
+      {/* session 13051 (look B): the index in the page's new order; its words are window 2's */}
       <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-        <a href="#sources">Sources</a><a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#access">Access</a><a href="#tools">Python, Stata, R</a><a href="#dictionary">Data dictionary</a>
+        <a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#sources">Sources</a><a href="#access">Access</a><a href="#tools">Python, Stata, R</a><a href="#dictionary">Data dictionary</a>
       </nav>
 
-      <Section title="Sources, by publisher" id="sources" aside={<>{count(pubs.length)} names in the source registry</>}>
-        <div className="overflow-x-auto" {...scrollRegion("The sources by publisher")}>
-          <table className="w-full border-collapse text-sm" data-sources-index={pubs.length}>
-            <thead>
-              <tr className="border-b border-rule text-left text-xs">
-                <th scope="col" className="py-1 pr-3 font-normal">Publisher</th>
-                <th scope="col" className="py-1 pr-3 font-normal">Reports</th>
-                <th scope="col" className="py-1 pr-3 font-normal">License</th>
-                <th scope="col" className="py-1 pr-3 text-right font-normal">Tables</th>
-                <th scope="col" className="py-1 pr-3 font-normal">Last updated</th>
-              </tr>
-            </thead>
-            <tbody>
-              {pubs.map((p) => (
-                <tr key={p.publisher} className="border-b border-rule/60 align-top">
-                  <th scope="row" className="py-1 pr-3 text-left font-normal">{p.publisher}</th>
-                  <td className="py-1 pr-3 text-xs">{p.reports.length === 1 ? plainReport(p.reports[0]) : <details><summary className="cursor-pointer">{p.reports.length} reports</summary><ul className="mt-1">{p.reports.map((r) => <li key={r}>{plainReport(r)}</li>)}</ul></details>}</td>
-                  <td className="py-1 pr-3 text-xs">{p.licenses.join(", ")}</td>
-                  <td className="py-1 pr-3 text-right tabular-nums">{p.tables || ""}</td>
-                  <td className="py-1 pr-3 text-xs whitespace-nowrap">{p.newest ? day(p.newest) : ""}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </Section>
-
+      {/* session 13051 (look B; the brand read's change 1 for /data): the page opens on the method notes and the tables; the
+          publishers follow the tables, those with a table in the list first and the rest in a Fold */}
       <Section title="Method notes, by tool" id="methods">
         <dl className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3" data-notes-by-tool={byTool.length}>
           {byTool.map((t) => (
@@ -246,6 +258,23 @@ export default async function Data() {
           <code className="font-mono">energy_research_warehouse</code>. Neither is released, so a citation names the dataset the table was read from.
         </Tip>
         .</p>
+      </Section>
+
+      {/* session 13051 (look B): the publishers whose tables are in the list above, in a CostTable; the rest in a Fold that
+          says their count. Both counted from the one list the aside counts (lib/datasources.ts publishers), never typed */}
+      <Section title="Sources, by publisher" id="sources" aside={<>{count(pubs.length)} names in the source registry</>}>
+        <div data-sources-index={pubs.length} data-sources-listed={withTables.length}>
+          {withTables.length > 0 ? (
+            <CostTable caption="The sources by publisher" columns={SOURCE_COLUMNS} rows={sourceRows(withTables)} fmt={(v) => count(v)} />
+          ) : null}
+          {others.length > 0 ? (
+            <div className="mt-4" data-sources-other={others.length}>
+              <Fold label="Other publishers" value={`${count(others.length)}, with no table in the list above`}>
+                <CostTable caption="The other publishers, with no table in the list above" columns={OTHER_COLUMNS} rows={sourceRows(others)} />
+              </Fold>
+            </div>
+          ) : null}
+        </div>
       </Section>
 
       <Section title="Access" id="access">

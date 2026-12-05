@@ -4,6 +4,7 @@
 // from the connectors' raw files and checks against the table.
 import sample from "@/data/about_sample.json";
 import { Tip } from "@/components/tool/ToolPage";
+import { CostTable, type CostColumn, type CostRow } from "@/components/look";  // chain 800 (session 13050, look B)
 
 type Grid = { grid: string; report: string; file: string; retrieved_at: string; url: string; header: string[]; rows: string[][];
   erw: { entity: string; variable: string; ts_utc: string; value: string; unit: string; freq: string } };
@@ -19,48 +20,46 @@ const WHY: Record<string, string> = {
   SPP: "Central and Greenwich time side by side, five-minute intervals ending at the time given, one file a day.",
 };
 
+// Chain 800 (session 13050, look B): a column is a column of figures, right-aligned in mono as CostTable sets one, when
+// every cell of it is a figure (window 2's test of a cell, row 33, now asked of the whole column)
+const FIGURE = /^-?[\d.,]+$/;
+const allFigures = (cells: readonly unknown[]) => cells.length > 0 && cells.every((v) => FIGURE.test(String(v).trim()));
+
 export function BeforeAfter() {
   const grids = (sample as { grids: Grid[] }).grids;
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" data-before-after={grids.length}>
       <div className="min-w-0">
         <h3 className="mb-2 text-sm font-semibold">Before</h3>
-        <div className="grid gap-3">
+        {/* session 13050 (look B): each grid's rows in a CostTable, its name a plain line above it, no box round either;
+            the publisher's header and cells as published */}
+        <div className="grid gap-5">
           {grids.map((g) => {
             const idx = (KEEP[g.grid] ?? g.header).map((h) => g.header.indexOf(h)).filter((i) => i >= 0);
+            const columns: CostColumn[] = idx.map((i) => ({ key: String(i), label: g.header[i], numeric: allFigures(g.rows.map((r) => r[i])) }));
+            const rows: CostRow[] = g.rows.map((r, k) => ({ key: String(k), cells: Object.fromEntries(idx.map((i) => [String(i), r[i]])) }));
             return (
-              <figure key={g.grid} className="min-w-0 border border-rule bg-white" data-before={g.grid}>
-                <figcaption className="border-b border-rule px-2 py-1 text-xs">
+              <div key={g.grid} className="min-w-0" data-before={g.grid}>
+                <p className="mb-1 text-sm">
                   <span className="font-semibold">{g.grid}</span>, {g.report}
                   <Tip label={`${g.grid}'s file`} id={`ba-${g.grid}`}>{WHY[g.grid]} File {g.file}, read {g.retrieved_at.slice(0, 10)}. Columns not shown here: {g.header.length - idx.length}.</Tip>
-                </figcaption>
-                <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={`${g.grid}'s rows as published`}>
-                  <table className="w-full font-mono text-xs leading-tight">
-                    <thead><tr>{idx.map((i) => <th key={i} scope="col" className="whitespace-nowrap px-2 py-1 text-left font-normal text-muted">{g.header[i]}</th>)}</tr></thead>
-                    <tbody>{g.rows.map((r, k) => <tr key={k} className="border-t border-rule">{idx.map((i) => <td key={i} className={`whitespace-nowrap px-2 py-1${/^-?[\d.,]+$/.test(String(r[i]).trim()) ? " text-right" : ""}`}>{r[i]}</td>)}</tr>)}</tbody>
-                  </table>
-                </div>
-              </figure>
+                </p>
+                <CostTable columns={columns} rows={rows} caption={`${g.grid}'s rows as published`} />
+              </div>
             );
           })}
         </div>
       </div>
       <div className="min-w-0">
         <h3 className="mb-2 text-sm font-semibold">After</h3>
-        <div className="overflow-x-auto border border-accent bg-white" tabIndex={0} role="region" aria-label="The same prices in the ERW's table" data-after="iso_rtm_hub_prices">
-          <table className="w-full font-mono text-xs leading-tight">
-            <thead><tr>{["entity", "ts_utc", "value", "unit"].map((h) => <th key={h} scope="col" className="px-2 py-1 text-left font-normal text-muted">{h}</th>)}</tr></thead>
-            <tbody>
-              {grids.map((g) => (
-                <tr key={g.grid} className="border-t border-rule">
-                  <td className="whitespace-nowrap px-2 py-1">{g.erw.entity}</td>
-                  <td className="whitespace-nowrap px-2 py-1">{g.erw.ts_utc}</td>
-                  <td className="whitespace-nowrap px-2 py-1 text-right">{g.erw.value}</td>
-                  <td className="whitespace-nowrap px-2 py-1">{g.erw.unit}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        {/* session 13050 (look B): the cardinal edge goes (cardinal is a link, a control or the highlighted series); the
+            table is told from the three by its place and its title */}
+        <div data-after="iso_rtm_hub_prices">
+          <CostTable
+            caption="The same prices in the ERW's table"
+            columns={[{ key: "entity", label: "entity" }, { key: "ts_utc", label: "ts_utc" }, { key: "value", label: "value", numeric: true }, { key: "unit", label: "unit" }]}
+            rows={grids.map((g) => ({ key: g.grid, cells: { entity: g.erw.entity, ts_utc: g.erw.ts_utc, value: g.erw.value, unit: g.erw.unit } }))}
+          />
         </div>
         <p className="mt-2 max-w-[68ch] text-sm">
           All three are in UTC, at the start of each quarter hour, in USD per MWh. A grid that prices every five minutes is
