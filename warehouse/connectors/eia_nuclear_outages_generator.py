@@ -28,6 +28,13 @@ page ended (the table stopped at 21 October 2026). With --new-days the run asks 
 held table's newest day, checks that they follow it with no day missing, and writes the held rows with the new ones (a
 held row is never changed). A day EIA has not yet published is no failure: no new day, nothing written.
 
+Days EIA does not hold (chain 800, 5 December 2026): EIA's route has no row for 26 November 2026 (Thanksgiving; 95
+reactors on the 25th and on the 27th, none between), the first day missing since 2007, and the rule "no day missing"
+stopped every run after it. A run of at most MAX_SOURCE_GAP days that EIA, asked for them, does not return is now left
+blank and named in the table's header ("EIA holds no row for ..."); a longer run (a page lost, about 52 days a page)
+still stops the run. With --new-days the request starts at the earliest such day within the held table's last
+REASK_DAYS days, so a day EIA publishes late joins the table; a held day is still never changed.
+
 Ceiling: 98 requests a run (pages of 5,000, 3 seconds apart; about 36,000 rows a year, so each window is about 50 to
 60 pages; a page an earlier run saved in warehouse/raw is reused unless --fresh, so a window already read asks nothing;
 --offline asks nothing). License: public (EIA, record 1 of license_reads.csv; cite "U.S. Energy Information
@@ -54,6 +61,7 @@ SOURCE = "eia:nuclear-outages/generator-nuclear-outages"
 API = "https://api.eia.gov/v2/nuclear-outages/generator-nuclear-outages/"
 PAGE = "https://www.eia.gov/nuclear/outages/"
 CEILING, PAUSE, RETRY_WAIT = 98, 3, 60
+MAX_SOURCE_GAP, REASK_DAYS = 3, 31   # chain 800: the longest run of days EIA may skip; how far back --new-days asks a skipped day again
 FIRST = "2015-01-01"
 # session 523: the windows a run reads, in order; the last one open-ended (its pages saved by session 516)
 WINDOWS = [("2007-01-01", "2014-12-31"), ("2015-01-01", None)]
@@ -87,6 +95,25 @@ def rows(data, url, retrieved):
 
 class _NothingNew(Exception):
     """--new-days: EIA holds no day after the held table's newest (not a failure)."""
+
+
+def skipped_days(days):
+    """Chain 800: the days between the first and the last of `days` (YYYY-MM-DD) that are not among them, in order. A run of
+    more than MAX_SOURCE_GAP of them in a row stops the run (a page lost, not a day EIA skipped)."""
+    have = set(days)
+    if not have:
+        return []
+    want = pd.date_range(min(have), max(have), freq="D").strftime("%Y-%m-%d")
+    gaps, run = [], 0
+    for d in want:
+        if d in have:
+            run = 0
+            continue
+        run += 1
+        if run > MAX_SOURCE_GAP:
+            raise RuntimeError(f"more than {MAX_SOURCE_GAP} days in a row with no row, from {gaps[-run + 1]}")
+        gaps.append(d)
+    return gaps
 
 
 def main(argv=None):
@@ -146,10 +173,15 @@ def main(argv=None):
         if args.new_days:
             src = os.path.join(held_dir, NAME + ".csv")
             held = ip.read_series(src)
-            newest = held["ts_utc"].max()[:10]
+            held_days = set(held["ts_utc"].str[:10])
+            newest = max(held_days)
             first_new = (dt.date.fromisoformat(newest) + dt.timedelta(days=1)).isoformat()
-            windows = [(first_new, None)]
-            log(f"--new-days: the held table ends {newest}; asking from {first_new}")
+            # chain 800: a day EIA skipped within the last REASK_DAYS is asked again, in case EIA has published it since
+            back = (dt.date.fromisoformat(newest) - dt.timedelta(days=REASK_DAYS - 1)).isoformat()
+            reask = [d for d in pd.date_range(back, newest, freq="D").strftime("%Y-%m-%d") if d not in held_days and d >= min(held_days)]
+            windows = [(reask[0] if reask else first_new, None)]
+            log(f"--new-days: the held table ends {newest}; asking from {windows[0][0]}"
+                + (f" (days EIA did not hold, asked again: {', '.join(reask)})" if reask else ""))
         frames, days, offset = [], [], 0
         for start, end in windows:
             offset = 0
@@ -172,6 +204,11 @@ def main(argv=None):
                 if len(data) < 5000:
                     break
             log(f"window {start} to {end or 'the newest day'}: {offset:,} rows")
+        if args.new_days:
+            # chain 800: the rows of days already held (asked again only for a skipped day before them) are dropped, a held
+            # row is never changed
+            frames = [f[~f["ts_utc"].str[:10].isin(held_days)] if len(f) else f for f in frames]
+            days = [d for d in days if d not in held_days]
         if not days and args.new_days:
             log("--new-days: EIA has no day after the held table's newest; nothing written")
             results.append(dict(table=NAME, market="all", status="ok", detail="no new day"))
@@ -179,24 +216,26 @@ def main(argv=None):
             raise _NothingNew()
         if not days:
             raise RuntimeError("no rows")
-        have = set(days)
-        want = pd.date_range(days[0], days[-1], freq="D").strftime("%Y-%m-%d")
-        missing = [d for d in want if d not in have]
-        if missing:
-            raise RuntimeError(f"{len(missing)} days with no row, from {missing[0]}")
-        log(f"{len(days):,} rows, {len(want):,} days from {days[0]} to {days[-1]}, none missing (EIA's total for the last window says {int(resp['total']):,})")
+        want = sorted(set(days))
+        # chain 800: the days EIA skipped (at most MAX_SOURCE_GAP in a row), counted with the held table's newest days, so a
+        # skipped day just after the held table is seen
+        skipped = skipped_days(want + ([d for d in held_days if d >= back] if held is not None else []))
+        log(f"{len(days):,} rows, {len(want):,} days from {want[0]} to {want[-1]}, "
+            + (f"days EIA does not hold, left blank: {', '.join(skipped)}" if skipped else "none missing")
+            + f" (EIA's total for the last window says {int(resp['total']):,})")
         s = pd.concat([f for f in frames if len(f)], ignore_index=True)
         if s.duplicated(["entity", "variable", "ts_utc"]).any():
             raise RuntimeError("a row on two pages")
         s = s[ip.SERIES_COLS]
         if held is not None:
-            if days[0] != first_new:
-                raise RuntimeError(f"--new-days: EIA's first new day is {days[0]}, not {first_new}: a day is missing after the held table")
             s = pd.concat([held[ip.SERIES_COLS], s], ignore_index=True)
             if s.duplicated(["entity", "variable", "ts_utc"]).any():
                 raise RuntimeError("--new-days: a new row repeats a held one")
             log(f"--new-days: {len(held):,} held rows and {len(s) - len(held):,} new, {len(want):,} new days")
         span = f"{s['ts_utc'].min()[:10]} to {s['ts_utc'].max()[:10]}"
+        absent = skipped_days(sorted(set(s["ts_utc"].str[:10])))   # chain 800: the days EIA does not hold, named in the header
+        if absent:
+            span += f"; EIA holds no row for {', '.join(absent)} (asked, not returned; left blank)"
         header = [
             "Energy Research Warehouse (ERW): EIA, status of U.S. nuclear outages, each reactor's capacity and outages, a day (sessions 548 and 549)",
             "Shape: series (docs/datastandard.md v0). entity eia_nuclear_outages_gen:<facility>:<generator> (EIA's plant and reactor ids), node the plant's name and the reactor; variable capacity (MW), outage (MW) or outage_share (ratio, EIA's percent divided by 100); ts_utc the day; freq P1D.",
@@ -213,7 +252,8 @@ def main(argv=None):
             ip.update_sources([dict(source=SOURCE, publisher="U.S. Energy Information Administration (EIA)",
                                     report="Status of U.S. Nuclear Outages, by reactor (API v2, daily)", report_url=PAGE, document_list=API,
                                     license="public", tables=[NAME])])
-        results.append(dict(table=NAME, market="all", status="ok", detail=f"{len(s):,} rows"))
+        results.append(dict(table=NAME, market="all", status="ok",
+                            detail=f"{len(s):,} rows" + (f"; EIA holds no row for {', '.join(absent)}" if absent else "")))
         print(f"{NAME}: {len(s):,} rows, {s['entity'].nunique()} reactors, {span}; {asked[0]} requests")
     except _NothingNew:
         pass

@@ -43,8 +43,15 @@ class TheRows(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(len(ws.call_args[0][0]), 9)
 
-    def test_a_missing_day_stops(self):
+    # chain 800 (5 December 2026): EIA holds no row for 26 November 2026, so a full pull met a day missing for good. A run
+    # of at most MAX_SOURCE_GAP days is left blank and named in the header; a longer one (a page lost) still stops
+    def test_a_missing_day_is_named(self):
         rc, ws = self.run_pages([["2026-10-19", "2026-10-21"]])
+        self.assertEqual(rc, 0)
+        self.assertTrue(any("EIA holds no row for 2026-10-20" in h for h in ws.call_args[0][2]))
+
+    def test_missing_days_past_the_limit_stop(self):
+        rc, ws = self.run_pages([["2026-10-19", "2026-10-24"]])
         self.assertEqual(rc, 1)
         ws.assert_not_called()
 
