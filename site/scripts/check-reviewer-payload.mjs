@@ -348,6 +348,13 @@ export const REFUSED = [
   // LA11: a held grid chosen by ba, node or a spelling gridBy reads
   "/grid?ba=pjm", "/grid?ba=miso", "/grid?ba=nyis", "/grid?ba=isne", "/grid?node=PJM", "/grid?node=MISO", "/grid?node=NYIS",
   "/grid?node=ISNE", "/grid?grid=iso-ne", "/grid?grid=pjm.", "/grid?grid=p-j-m", "/grid?view=network&node=PJM", "/grid?view=mix&ba=pjm",
+  // chain 800, session 13122 (LA71 to LA77): the problem sets' dated question files and /attention's week files, two
+  // folders proxy.ts HELD_FILES closes whole
+  "/problems/2026-10-15/prices-and-your-bill-b2.csv", "/problems/2026-11-21/networks-and-money-e3.csv", "/problems/2026-11-21/networks-and-money-e5.csv",
+  "/problems/2026-11-21/know-your-grid-a3.csv", "/problems/2026-11-21/know-your-grid-a5.csv", "/problems/2026-11-21/when-the-grid-broke-c3.csv",
+  "/attention/stories/2026-10-05.json", "/attention/stories/2026-11-02.json",
+  // chain 800, session 13125 (LA84): one row of energy_projects, while the map is in review (lib/playgate.ts pageRouteClosed)
+  "/api/entity?table=energy_projects&id=eia860m:56390",
 ];
 // chain 800, session 13096 (the laptop's audit rows LA13 to LA19; Samuel's rulings of 4 December 2026: batteries are out of
 // anything a reviewer reaches, and the storage group is folded into "Other"): the Grid tool's four views, for every grid
@@ -363,10 +370,14 @@ export function bodyBatteryWords(html) {
   const text = ent([body.replace(/<!-- -->/g, "").replace(/<[^>]+>/g, " "), ...attrs].join(" | "));
   return wordsIn(text).filter((w) => w.rule === "battery").map((w) => text.slice(Math.max(0, w.at - 50), w.at + w.word.length + 30).replace(/\s+/g, " "));
 }
-export const NARROW = ["/grid/authority/erco", "/grid/authority/ciso", "/grid/authority/pjm", "/grid/story/east_heat_2025", "/grid/story/uri_2021"];
+// chain 800, session 13123 (LA87): and two authorities whose plants carried "BESS" in a name; session 13124 (LA86): and
+// the price map, which must also carry no held grid's price points ("nodes") and no table named for a held grid (NARROW_HELD)
+export const NARROW = ["/grid/authority/erco", "/grid/authority/ciso", "/grid/authority/pjm", "/grid/story/east_heat_2025", "/grid/story/uri_2021",
+  "/grid/authority/glhb", "/grid/authority/walc", "/grid/prices-map"];
+export const NARROW_HELD = { "/grid/prices-map": /"nodes"|(?:^|[^a-z])(?:pjm|miso|nyiso|isone)_[a-z_]*prices/i };
 // not a watch line's file: its name is ".json", which next start answers with 500 (a host serves it); these two have a name
 export const OPENED = ["/analysis-files/gallery/forecast_error/ba=erco_window=7.json", "/analysis-files/gallery/negative_price_hours/hub=HB_BUSAVG_iso=ercot_months=12.json"];
-const STORAGE_WORD = /batter|storage/i;
+const STORAGE_WORD = /batter|storage|(?:^|[^a-z])bess(?:[^a-z]|$)/i;   // session 13123: and "BESS" as a word (LA87)
 
 // ---- the server ----------------------------------------------------------------------------------------------------
 const freePort = () => new Promise((res, rej) => { const s = net.createServer(); s.once("error", rej); s.listen(0, "127.0.0.1", () => { const p = s.address().port; s.close(() => res(p)); }); });
@@ -523,7 +534,7 @@ async function main() {
     }
     for (const a of NARROW) {
       const r = await read(base, a, {}, cookie);
-      const m = STORAGE_WORD.exec(r.body);
+      const m = STORAGE_WORD.exec(r.body) ?? (NARROW_HELD[a] ? NARROW_HELD[a].exec(r.body) : null);
       if (r.status !== 200 || IN_REVIEW.test(r.body) || m) { fails += 1; console.log(`FAIL typed ${a}: status ${r.status}${m ? `, carries "${r.body.slice(Math.max(0, m.index - 40), m.index + 40)}"` : ""}`); } else typed += 1;
     }
     for (const a of OPENED) {
@@ -546,6 +557,14 @@ async function main() {
       for (const a of ["/network/story_east_heat_2025.json", "/grid/story/east_heat_2025", "/grid/authority/erco"]) {
         const r = await read(base, a, {}, ic);
         if (r.status !== 200 || !STORAGE_WORD.test(r.body)) miss.push(`${a} (battery or storage, status ${r.status})`);
+      }
+      // session 13124: the price map's whole form, with the held grids' price points; session 13122: a file of each folder
+      // closed whole still opens to the internal view
+      const pm = await read(base, "/grid/prices-map", {}, ic);
+      if (pm.status !== 200 || !NARROW_HELD["/grid/prices-map"].test(pm.body)) miss.push(`/grid/prices-map (held grids' points, status ${pm.status})`);
+      for (const a of ["/problems/2026-11-21/know-your-grid-a3.csv", "/attention/stories/2026-11-02.json"]) {
+        const r = await read(base, a, {}, ic);
+        if (r.status !== 200) miss.push(`${a} (status ${r.status})`);
       }
       controls = miss.length ? `FAILED: the internal view's payload did not carry ${miss.join("; ")}: the scan may be blind` : "the internal view's payload carries the battery words and the repository link, so the rules fire";
       if (miss.length) code = 1;

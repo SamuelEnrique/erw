@@ -84,8 +84,19 @@ export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i
  *     findings/, the same files as FR1's above. The gallery's other charts stay open: /research's gallery fetches them.
  *   - site/public/network/story_<event>.json, the Network view's two stories, which carry EIA-930's battery megawatts by
  *     the hour and the storage table's name (LA48). The Network view reads a story at /grid/story/<event> (app/grid/story),
- *     which leaves those out for any request but the internal view's; the internal cookie still opens the files. */
-export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv|analysis-files\/.*(?:batter|storage|seller|game|shoulder).*\.[a-z0-9]+|analysis-files\/\d{4}-w\d{2}\/.*\.[a-z0-9]+|analysis-files\/gallery\/(?:(?:[^/]*[^a-z/])?(?:pjm|miso|nyiso|isone|nyis|isne)(?:[^a-z/][^/]*)?|watch_dam_awards|watch_spp_regup)\/.*\.[a-z0-9]+|analysis-files\/(?:templates|tables|gallery\/index)\.json|analysis-files\/findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|network\/story_[^/]*\.json)\/*$/i;
+ *     which leaves those out for any request but the internal view's; the internal cookie still opens the files.
+ * Chain 800, session 13122 (the laptop's audit rows LA71 to LA77; the same rulings, and "the seller's tables are held"): two
+ * whole folders, since no page a reviewer may open reads them and each held files the rules above did not name.
+ *   - site/public/problems, every file: the dated editions' question files (/problems/<date>/<set>-<question>.csv,
+ *     lib/problemkit.ts) carried rows of held tables (cost_of_power_monthly for ISO-NE, MISO and NYISO, LA71), the seller
+ *     tab's model (networks-and-money-e3 and -e5, LA75), batteries' discharge under names without a battery word
+ *     (know-your-grid-a3 and -a5, LA76) and PJM's EIA-930 demand in Winter Storm Elliott (when-the-grid-broke-c3, LA77).
+ *     Their pages (/learn/problems/<set>/<date>) are in review and link them; the internal view still opens them.
+ *   - site/public/attention, every file: the week files of /attention (stories/<monday>.json, fetched by
+ *     app/attention/AttentionView.tsx) carry the outlets' headlines and links of news_index, held for a license (LA72),
+ *     storage stories and the outlet Energy-Storage.news (LA73), and the held grids' own newsrooms (LA74). /attention is
+ *     in review, and its own fetch, from the internal view, carries the internal cookie. */
+export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv|analysis-files\/.*(?:batter|storage|seller|game|shoulder).*\.[a-z0-9]+|analysis-files\/\d{4}-w\d{2}\/.*\.[a-z0-9]+|analysis-files\/gallery\/(?:(?:[^/]*[^a-z/])?(?:pjm|miso|nyiso|isone|nyis|isne)(?:[^a-z/][^/]*)?|watch_dam_awards|watch_spp_regup)\/.*\.[a-z0-9]+|analysis-files\/(?:templates|tables|gallery\/index)\.json|analysis-files\/findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|network\/story_[^/]*\.json|problems\/(?:.*\/)?[^/]*\.[a-z0-9]+|attention\/(?:.*\/)?[^/]*\.[a-z0-9]+)\/*$/i;
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
@@ -173,6 +184,7 @@ export async function proxy(req: NextRequest) {
 // after any number of slashes, nor an address whose first part carries an escape (%73eller), which the proxy decodes.
 // Session 12213: nor a file under /findings/, /board/ or /problems/ (HELD_FILES above): the rule decides there, and
 // answers "open" for a file it does not name. Session 13060: nor a file under /analysis-files/ or /network/, the same way.
+// Session 13122: nor a file under /attention/, which HELD_FILES closes whole, as it does /problems/.
 export const config = {
-  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[aA][nN][aA][lL][yY][sS][iI][sS]-[fF][iI][lL][eE][sS]|[nN][eE][tT][wW][oO][rR][kK])/)(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
+  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[aA][nN][aA][lL][yY][sS][iI][sS]-[fF][iI][lL][eE][sS]|[nN][eE][tT][wW][oO][rR][kK]|[aA][tT][tT][eE][nN][tT][iI][oO][nN])/)(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
 };

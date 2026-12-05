@@ -10,7 +10,10 @@
 // of each is the file read through this function; the internal view's form, at /internal/full/<the same path>
 // (lib/fullpaths.ts), is the file whole. The totals (owns.total_mw, burns.net_generation_mwh) are left as they are.
 
-const WORDS = /batter|storage/i;
+// Chain 800, session 13123 (the laptop's audit row LA87): "BESS", a battery energy storage system, as a word of a name
+// ("Joppa BESS LLC", a plant's operator in glhb.json; "Roadrunner Solar and BESS", a solar plant's name in walc.json),
+// between characters that are not letters, so that a name such as Bessemer is left as it is.
+const WORDS = /batter|storage|(?:^|[^a-z])bess(?:[^a-z]|$)/i;
 
 const named = (v: unknown): boolean => typeof v === "string" && WORDS.test(v);
 
