@@ -86,6 +86,9 @@ const nextConfig: NextConfig = {
     // session 8602 (chain 504): /grid reads the thirteen regions' page files when a request names a region
     // (lib/regionsdata.ts: the index, a region's mix and trade, and its demand file for the grid it nearly is)
     "/grid": ["./data/regions/index.json", "./data/regions/mix/*.json", "./data/regions/trade/*.json", "./data/regions/demand/*.json"],
+    // chain 800, session 13062 (rows LA29 and LA48): the internal view's forms of the authority facts and the network
+    // stories are drawn on each request (app/internal/full/grid), so their files travel with those routes
+    "/internal/full/grid/**/*": ["./data/regions/authority/*.json", "./public/network/story_*.json"],
     "/companies": ["./data/companies/index.json"], "/companies/rows": ["./data/companies/index.json"], "/companies/rows/python": ["./data/companies/index.json"], "/companies/rows/stata": ["./data/companies/index.json"],
     "/companies/[id]": ["./data/companies/**/*.json"], "/companies/[id]/rows": ["./data/companies/**/*.json"], "/companies/[id]/rows/python": ["./data/companies/**/*.json"], "/companies/[id]/rows/stata": ["./data/companies/**/*.json"],
     // session 8410 (chain 503): the page files of the whole country (site/data/regions, lib/countryfiles.ts) are read by

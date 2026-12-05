@@ -4,9 +4,10 @@
 // Session 317 (the owner's ruling of 13 October 2026): the three charts are drawn through the shared SVG set
 // (components/svgchart.tsx) with the props they took on the canvas: the rank as bars (a partial month hatched), the
 // heat grid as a HeatChart, the cost against carbon as a ScatterChart with each grid named beside its point.
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { CategoryChart, HeatChart, ScatterChart, num } from "@/components/svgchart";
-import { cheapPrice, energy, type Cell, PERIODS, DEFAULTS } from "@/lib/cost";
+import { cheapPrice, energy, type Cell, PERIODS, DEFAULTS, usdShort } from "@/lib/cost";
+import { shown } from "@/lib/format";
 
 export function RankBars({ bars, label }: { bars: { name: string; value: number; partial: boolean }[]; label: string }) {
   const sorted = [...bars].sort((a, b) => a.value - b.value);
@@ -29,17 +30,22 @@ export function CostCarbon({ points, label }: { points: { name: string; x: numbe
 type HubIn = { iso: string; flat: number | null; cells: Cell[]; months: string };
 const usd = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 0 });
 
-/** The reader's calculator: their inputs times the prices the server read. */
-export function Calculator({ hubs }: { hubs: HubIn[] }) {
+/** The reader's calculator: their inputs times the prices the server read. Session 13070 (laptop audit LA6): `fixed` is
+ *  the server's table at the defaults (GridsView.tsx, with its check keys); it is drawn while every input is at its
+ *  default, and this table only once one differs, so the page draws one table, not the same one twice. This table now
+ *  writes as that one does: dollars short (usdShort, lib/cost.ts), USD/MWh by shown() (lib/format.ts), the ISOs in the
+ *  server's order; the energy line under it is drawn with it (at the defaults the page's sentence above says the MWh). */
+export function Calculator({ hubs, fixed }: { hubs: HubIn[]; fixed?: ReactNode }) {
   const [mw, setMw] = useState(DEFAULTS.mw);
   const [lf, setLf] = useState(DEFAULTS.loadFactor);
   const [period, setPeriod] = useState<"month" | "year" | "run">("run");
   const [runDays, setRunDays] = useState(DEFAULTS.days);
   const days = period === "run" ? runDays : PERIODS[period];
+  const atDefaults = mw === DEFAULTS.mw && lf === DEFAULTS.loadFactor && period === "run" && runDays === DEFAULTS.days;
   const rows = useMemo(() => hubs.map((h) => {
     const c80 = cheapPrice(h.cells);
     return { ...h, c80, eFlat: energy(mw, lf, days), e80: energy(mw, lf, days, DEFAULTS.share) };
-  }).sort((a, b) => (a.flat ?? Infinity) - (b.flat ?? Infinity)), [hubs, mw, lf, days]);
+  }), [hubs, mw, lf, days]);
   const input = "w-24 border border-rule bg-panel px-2 py-1 text-sm";
   return (
     <div>
@@ -55,29 +61,36 @@ export function Calculator({ hubs }: { hubs: HubIn[] }) {
         </label>
         {period === "run" ? <label className="flex flex-col">N days <input type="number" autoComplete="off" min={1} step={1} value={runDays} onChange={(e) => setRunDays(Math.max(1, Math.round(Number(e.target.value))))} className={input} /></label> : null}
       </div>
-      <div className="overflow-x-auto">
-        <table className="w-full min-w-[520px] text-sm">
-          <thead className="text-left text-xs text-muted">
-            <tr><th scope="col" className="py-1">ISO</th><th scope="col">Flat load, USD</th><th scope="col">USD/MWh</th><th scope="col">Cheapest 80% of hours, USD</th><th scope="col">USD/MWh</th><th scope="col">Months</th></tr>
-          </thead>
-          <tbody>
-            {rows.map((r) => (
-              <tr key={r.iso} className="border-t border-rule">
-                <th scope="row" className="py-1 text-left font-normal">{r.iso}</th>
-                <td>{r.flat === null ? "not held" : usd(r.eFlat * r.flat)}</td>
-                <td>{r.flat === null ? "" : num(Math.round(r.flat * 100) / 100)}</td>
-                <td>{r.c80 === null ? "not held" : usd(r.e80 * r.c80)}</td>
-                <td>{r.c80 === null ? "" : num(Math.round(r.c80 * 100) / 100)}</td>
-                <td className="text-xs text-muted">{r.months}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div aria-live="polite" data-cop-calc={atDefaults && fixed ? "defaults" : "inputs"}>
+        {atDefaults && fixed ? fixed : (
+          <>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[560px] text-sm">
+                <thead className="text-left text-xs text-muted">
+                  <tr><th scope="col" className="py-1">ISO</th><th scope="col">Flat load, USD</th><th scope="col">USD/MWh</th><th scope="col">Cheapest 80% of hours, USD</th><th scope="col">USD/MWh</th><th scope="col">Month</th></tr>
+                </thead>
+                <tbody>
+                  {rows.map((r) => (
+                    <tr key={r.iso} className="border-t border-rule">
+                      <th scope="row" className="py-1 text-left font-normal">{r.iso}</th>
+                      <td>{r.flat === null ? "not held" : usdShort(r.eFlat * r.flat)}</td>
+                      <td>{r.flat === null ? "" : shown(r.flat)}</td>
+                      <td>{r.c80 === null ? "not held" : usdShort(r.e80 * r.c80)}</td>
+                      <td>{r.c80 === null ? "" : shown(r.c80)}</td>
+                      <td className="text-xs text-muted">{r.months}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {/* session 13070 (laptop audit LA8): in ink, the inputs' own energy; "Wholesale energy only, at the ISO's main
+                hub" is said once, in the section's sentence above */}
+            <p className="mt-1 max-w-[68ch] text-sm" data-cop-calc-energy="1">
+              For these inputs: {usd(energy(mw, lf, days))} MWh flat, {usd(energy(mw, lf, days, DEFAULTS.share))} MWh in the cheapest 80 percent of hours.
+            </p>
+          </>
+        )}
       </div>
-      <p className="mt-1 text-xs text-muted">
-        Energy: {usd(energy(mw, lf, days))} MWh flat, {usd(energy(mw, lf, days, DEFAULTS.share))} MWh in the cheapest 80 percent of hours. Wholesale energy
-        only, at the ISO&apos;s main hub.
-      </p>
     </div>
   );
 }

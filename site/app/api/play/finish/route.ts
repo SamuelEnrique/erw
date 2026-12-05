@@ -5,6 +5,7 @@
 // the score. No IP, no nickname, nothing that joins it to a leaderboard row. Answers with the score and the
 // perfect-foresight score. Header x-erw-check: 1 marks the ERW's own scripted checks.
 import { NextResponse } from "next/server";
+import { playClosed } from "@/lib/playgate";   // chain 800, session 13061 (row LA10)
 import { allow, clientIp, fail, scorePlay, type PlayBody } from "@/lib/game";
 import { insertRow } from "@/lib/supabase";
 import { limited, sameOrigin } from "@/lib/guard";
@@ -14,6 +15,10 @@ export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
   if (!sameOrigin(req)) return fail("this route answers this site's own pages", 403);   // session 177 (lib/guard.ts)
+  // chain 800, session 13061 (the laptop's audit row LA10): 404 while the game is in review, but for the internal view (after the origin check:
+  // another site's page is refused with 403 as before, scripts/check-security.mjs)
+  const closed = await playClosed(req);
+  if (closed) return closed;
   if (!allow(clientIp(req)) || !(await limited(req, "play", 30, 3600)).ok) return fail("limit reached: 30 game requests per hour; try again later", 429);
   let body: PlayBody;  // session 66: with the add-ons (Hard only), which the preset carries
   try {

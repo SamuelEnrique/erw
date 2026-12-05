@@ -549,7 +549,7 @@
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_lunch, BATTERIES ATE THEIR OWN LUNCH?",
-  "Computed 2026-11-12T18:02:46Z by warehouse/analysis/findings/batteries_lunch.py; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+  "Computed 2026-11-12T18:02:46Z by warehouse/analysis/findings/batteries_lunch.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per local month and one per local year (kind), the thesis's spike measures, the fleet, the load and the gas price",
   "Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, storage_buildout_monthly, ercot_zone_load_hourly, eia_fuel_spot_prices"
  ],
@@ -569,7 +569,7 @@
   "python": "batteries_lunch.py",
   "stata": "batteries_lunch.do"
  },
- "csv_sha256": "b2d03b5edb3e823b36c99c3f68724598eb68caf4fcc92eb45e338acf41fb85ef",
+ "csv_sha256": "b69d43135b39b67cc16092692350b7b4e755f2ca185942c8d4ddda7104ae1701",
  "statistics": {
   "session": 361,
   "round": {

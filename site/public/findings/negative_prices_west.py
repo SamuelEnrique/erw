@@ -20,7 +20,7 @@ import os
 
 import pandas as pd
 
-from findings_common import METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
+from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destring, do_file, do_sentinels, fmt, now_iso, read_table, to_utc
 
 NAME = "negative_prices_west"
 TITLE = "HOURS BELOW ZERO, HUB BY HUB"   # chain 805 (L9): was "NEGATIVE PRICES MARCH WEST"
@@ -188,7 +188,7 @@ def card(rows, params, meta):
         "why": why, "footnote": foot, "numbers": n,
         "source_line": "Source: ERCOT real-time settlement point prices (NP6-785-ER, NP6-905-CD); SPP RTBM; ERW tables " + ", ".join(TABLES) + ".",
         "tables": TABLES, "computed_at": now_iso(), "method": METHOD_URL,
-        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_URL}",
+        "csv_header": [f"Energy Research Warehouse (ERW): finding {NAME}, {TITLE}", f"Computed {now_iso()} by warehouse/analysis/findings/{NAME}.py; method {METHOD_PAGE}",
                        "Rows: one per hub and local year: held hours, hours with a negative mean real-time price, their share, negative 15-minute intervals and held intervals, first and last day held",
                        "A blank is a year the warehouse does not hold for that hub. Sources: " + ", ".join(TABLES)],
     }
