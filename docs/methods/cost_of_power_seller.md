@@ -1,6 +1,8 @@
 # Cost of power, the seller's side: method
 
-This note was moved out of `cost_of_power.md` on 4 December 2026 (session 12410), unchanged.
+Tables: `merchant_revenue_monthly`
+
+This note was moved out of `cost_of_power.md` on 4 December 2026 (session 12410), unchanged; the table above moved from that note's Tables line to this one's the same day (session 12410, window 1's reviewer walk).
 
 ## The seller's side (session 51): what a generator earns
 

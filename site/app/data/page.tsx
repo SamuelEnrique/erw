@@ -8,6 +8,7 @@ import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { catalogue } from "@/lib/data";
 import { open } from "@/lib/about";  // session 12410 (M3, S1): the one count of tables with public rows
+import { TOOL_HELD_TABLE } from "@/lib/about";  // session 12410 (window 1's reviewer walk): the battery tool's own tables, not listed
 import { count, day, utc } from "@/lib/format";
 import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
@@ -44,7 +45,10 @@ function rowStatus(r: { table_name: string; license: string }): string {
 }
 
 export default async function Data() {
-  const cat = await attempt(catalogue);
+  const read = await attempt(catalogue);
+  // session 12410 (window 1's reviewer walk): the battery tool's own tables (lib/about.ts TOOL_HELD_TABLE) are not listed,
+  // for every reader, so the Tables list, its count and open() (the count /about and /start share) agree
+  const cat = read.ok ? { ...read, data: read.data.filter((r) => !TOOL_HELD_TABLE.test(r.table_name)) } : read;
   // session 12410 (window 3's hostile read M5): each source's license from the license record (lib/datasources.ts sourceLicense)
   const pubs = publishers(DOCS.sources, cat.ok ? cat.data : [], DOCS.license_verdicts ?? []);
   const byTool = notesByTool();

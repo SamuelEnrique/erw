@@ -21,7 +21,7 @@ source:
   url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/cost_of_power.md
 cite: Energy Research Warehouse (ERW), derived. Merchant revenue per MW by ISO hub, asset and month (docs/methods/cost_of_power.md).
   Via the Energy Research Warehouse (ERW), table `merchant_revenue_monthly`.
-method: docs/methods/cost_of_power.md
+method: docs/methods/cost_of_power_seller.md
 header_title: merchant revenue per MW at each ISO's main hub, by asset type and month (derived, session 51, the seller's side
   of the cost of power)
 header_shape: 'Shape: series (docs/datastandard.md v0), partition column ba. Variables <asset>_<metric>: assets solar, wind,

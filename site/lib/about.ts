@@ -9,6 +9,11 @@ import { NEVER, reviewerMay } from "@/lib/reviewer";
 import { gridPrefix, licenseByGrid, licenseByRow, licenseHeldGrids, licenseNeeded } from "@/lib/license";
 import { verdictOf } from "@/lib/packages";
 
+/** Session 12410 (window 1's reviewer walk of 4 December 2026): the battery tool's own tables, left out for every reader.
+ * The rule lives in lib/toolheld.ts (chain 800: its own module, so /terms reads it without this file's reads). */
+import { TOOL_HELD_TABLE, toolHeldSource } from "@/lib/toolheld";
+export { TOOL_HELD_TABLE, toolHeldSource };
+
 /** A table the page may count as public: the catalogue's public tables less those held whole as "license needed" (lib/license.ts);
  * a table held only for some grids or rows (cost_of_power_monthly: ISO-NE, MISO, NYISO) shows its other rows, so it counts.
  * Session 12410 (window 3's hostile read S2): a table held by grid whose every grid is held (isone_dam_zone_prices,
@@ -16,6 +21,7 @@ import { verdictOf } from "@/lib/packages";
 export const open = (cat: readonly CatalogueRow[], now: Date = new Date()) => {
   const held = new Set(licenseHeldGrids(now));
   return cat.filter((r) => {
+    if (TOOL_HELD_TABLE.test(r.table_name)) return false;  // session 12410 (window 1's reviewer walk): the battery tool's own tables
     if (!licenseNeeded(r.table_name, now) && verdictOf(r.table_name) === "unsettled") return false;  // session 12410 (M4): /data's rows say "unsettled"
     if (!licenseNeeded(r.table_name, now) || licenseByRow(r.table_name)) return true;
     if (!licenseByGrid(r.table_name)) return false;
