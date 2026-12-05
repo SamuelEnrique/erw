@@ -152,7 +152,7 @@ class ThePage(unittest.TestCase):
 
     def test_the_seven_grids_own_blocks_stand_as_they_were(self):
         for words in (
-            '<ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />',
+            '<ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: internal || !HELD_GRID.test(g.slug) ? g.name : undefined }))} />',
             '<ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />',
             '{view === "network" ? <NetworkView keep={keep} node={p.node} grid={grid} /> : null}',
             '<div data-grid-now="1"><NowView grid={grid} cfg={cfg} data={data} /></div>',

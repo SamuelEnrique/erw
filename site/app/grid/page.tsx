@@ -23,6 +23,8 @@ import { regionBy } from "@/lib/gridregions";
 import { regionsIndex } from "@/lib/regionsdata";
 import { RegionTool, alikeOf } from "./RegionTool";
 import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
+import { internalRequest } from "@/lib/internalview";   // chain 800, session 13012 (G1): the picker's held grids' names
+import { HELD_GRID } from "@/lib/reviewer";
 
 /** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
 const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
@@ -99,6 +101,8 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
   const sp = await searchParams;
   const p = gridPick(sp);
   const { grid, view } = p;
+  // chain 800, session 13012 (G1): a held grid's long name is not handed to a reviewer's picker, where its link is plain text
+  const internal = await internalRequest();
   // session 8602: one of EIA's thirteen regions in view: the same tool, drawn from the whole country's page files
   const inRegion = regionOf(sp);
   if (inRegion) return <RegionTool sp={sp} index={inRegion.index} region={inRegion.region} view={view} node={one(sp.node) && /^[A-Z0-9]{2,6}$/.test(one(sp.node)!) ? one(sp.node)! : null} />;
@@ -121,7 +125,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               the license line drawn for a reviewer names only the tables the view draws for one, no battery or storage table */}
           <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]}
             under={<InternalOnly otherwise={<TableLicenses tables={forReviewer(GRID_VIEW_TABLES[view])} />}><TableLicenses tables={GRID_VIEW_TABLES[view]} /></InternalOnly>} />
-          <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: g.name }))} />
+          <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: g.slug === grid.slug, title: internal || !HELD_GRID.test(g.slug) ? g.name : undefined }))} />
           {/* session 8602: EIA's thirteen regions, under the grids; a line that says so until their index is on the site */}
           <RegionPicker index={index} on={null} view={view} alike={alikeOf(index)} />
           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />

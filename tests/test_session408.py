@@ -43,6 +43,9 @@ NUM = re.compile(r"<Num\b[^>]*\bcheck=")
 EXEMPT = {
     "/internal/ask": "the internal view's ledger of Ask questions (the site's own table), not a warehouse figure",
     "/internal/costs": "the internal view's model spend (the site's own ledger), not a warehouse figure",
+    # chain 800, session 13012 (G1, P8): the internal view's second form of /data, /terms, the method notes and the Flex
+    # Alert page, reached by the proxy's rewrite at the pages' own addresses; it answers 404 without the internal cookie
+    "/internal/full/[...path]": "the internal view's form of /data, /terms, /data/methods/<note> and /grid/caiso/alerts (lib/fullpaths.ts), whose figures check-values reads at those pages' own addresses; it answers 404 without the internal cookie",
     "/internal/health": "the internal view's run health (the runs' own records), not a figure a reader reads",
     "/internal/usage": "the internal view's usage counts (the site's own ledger), not a warehouse figure",
     "/internal/waits": "the internal view's list of what waits for the owner, not a warehouse figure",

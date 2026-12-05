@@ -6,6 +6,8 @@ import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
 import { sourceLicense } from "./sourceLicense";
 import { toolHeldSource } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set)
+import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
+import { repoHref } from "@/lib/repolinks";
 
 export const metadata: Metadata = { title: "Terms" };
 
@@ -19,6 +21,11 @@ export default function Terms() {
   const data = DOCS.sources.filter((s) => !s.report.startsWith("news stories") && !toolHeldSource(s.source)).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
   // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
   const verdicts = DOCS.license_verdicts ?? [];
+  // chain 800, session 13012 (Samuel's word of 5 December 2026, P8: no repository link in a reviewer's view): the page is
+  // built without the repository's links (a derived table's report goes to its method note on this site, or is unlinked)
+  // and without the line naming the repository; the internal view's form keeps both (lib/fullpaths.ts)
+  const full = fullView();
+  const reportHref = (u: string | null | undefined) => (u ? (full ? u : repoHref(u)) : null);
   return (
     <Brand>
     <article className="max-w-4xl">
@@ -72,7 +79,7 @@ export default function Terms() {
               {data.map((s) => (
                 <tr key={s.source} className="border-b border-rule/60 align-top">
                   <td className="py-1 pr-3">{s.publisher}</td>
-                  <td className="py-1 pr-3">{s.report_url ? <a href={s.report_url}>{s.report}</a> : s.report}</td>
+                  <td className="py-1 pr-3">{reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report}</td>
                   <td className="py-1 pr-3">{sourceLicense(s, verdicts)}</td>
                 </tr>
               ))}
@@ -138,9 +145,11 @@ export default function Terms() {
         </p>
       </Section>
 
-      <p className="mt-6 text-sm text-muted">
-        Code, data standard and session logs: <a href={site.repository}>{site.repository.replace("https://", "")}</a>.
-      </p>
+      {full ? (
+        <p className="mt-6 text-sm text-muted">
+          Code, data standard and session logs: <a href={site.repository}>{site.repository.replace("https://", "")}</a>.
+        </p>
+      ) : null}
     </article>
     </Brand>
   );

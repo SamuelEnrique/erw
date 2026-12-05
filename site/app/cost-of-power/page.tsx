@@ -228,7 +228,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
       {/* chain 820 (look A, inputs left): the panel drawn with the look parts (LoadPanel.tsx; components/look) */}
       <div className="grid gap-8 lg:grid-cols-[320px_minmax(0,1fr)]" data-no-usage="1">
         <aside>
-          <LoadPanel key={hrefOf(x)} x={x} grids={M.grids} blank={INDEX.blank}
+          <LoadPanel key={hrefOf(x)} x={x} grids={M.grids}
             extra={<>
               {/* session 352: the price years the scenarios are priced on (price_years_by_window, the page's own run at its defaults) */}
               {M.pyOffered ? <Fold label="Price years" value={lower(M.win ? windowWords(M.win).label : "the last twelve months")}><PriceYearsNav ws={M.pyWs} read={M.pyRead} value={M.win?.id ?? "last_12"} unit="USD per MWh, a flat load" path="/cost-of-power" /></Fold> : null}

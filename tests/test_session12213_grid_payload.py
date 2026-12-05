@@ -186,6 +186,11 @@ class TheCacheIsKept(unittest.TestCase):
         readers = {p for p, s in files.items() if re.search(r'from "(@/components/grid/|\./)InternalOnly"|from "@/lib/internalview"', code_of(s))
                    and not p.startswith("components/research/") and not p.startswith("app/research/")}
         allowed = {"/".join(p) for p in SERVER_FILES} | {"components/grid/InternalOnly.tsx"}
+        # chain 800, session 13012 (G1, P8): the internal view's form of four cached pages, drawn for each request under
+        # /internal (force-dynamic, reached by the proxy's rewrite for the internal cookie alone): the pages it draws stay cached
+        readers_full = {"app/internal/full/[...path]/page.tsx"}
+        self.assertIn("export const dynamic = \"force-dynamic\";", files["app/internal/full/[...path]/page.tsx"])
+        allowed = allowed | readers_full
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)
         # and the components that read it are reached from /grid alone, which is drawn for each request already
