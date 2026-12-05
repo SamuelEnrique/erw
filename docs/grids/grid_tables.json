@@ -1,9 +1,9 @@
 {
  "_about": "Session 314: the tables each grid's scoped chat reads, found by rule from the live set's catalogue and one row asked of each public table (warehouse/chat/grid_tables.py, which says the rules). Written by the data machine after its live-set load; read by site/lib/chat/tools.ts (scopeOf, scopeFilter) and warehouse/chat/tools.py (set_scope, scope_rows). docs/grids/grids.json's tables are documentation since this session: not_in_grids_json and grids_json_not_found say how the two differ on the day this ran.",
- "read_at": "2026-11-29T18:21:35Z",
+ "read_at": "2026-12-05T19:03:35Z",
  "public_live_tables": 111,
- "requests": 772,
- "seconds": 78,
+ "requests": 802,
+ "seconds": 70,
  "rules": [
   "name",
   "entity",
@@ -622,6 +622,7 @@
     "iso_curtailment_monthly",
     "iso_dam_hub_prices",
     "iso_queue_statistics",
+    "iso_rt_top_intervals",
     "iso_rtm_hub_prices",
     "iso_trader_daily",
     "merchant_revenue_monthly",
@@ -660,6 +661,7 @@
     "iso_curtailment_monthly": "entity",
     "iso_dam_hub_prices": "entity",
     "iso_queue_statistics": "entity",
+    "iso_rt_top_intervals": "entity",
     "iso_rtm_hub_prices": "entity",
     "iso_trader_daily": "entity",
     "merchant_revenue_monthly": "entity",
@@ -686,6 +688,7 @@
     "grid_stress_yearly",
     "hub_price_comparison",
     "iso_queue_statistics",
+    "iso_rt_top_intervals",
     "price_years_by_window",
     "storage_buildout_monthly",
     "storage_owners_monthly"
