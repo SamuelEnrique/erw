@@ -49,7 +49,9 @@ def tables_line(note):
 class TheDataPageListsNoBatteryToolTable(unittest.TestCase):
     def test_the_rule_is_in_one_exported_place_and_open_reads_it(self):
         about = src("site", "lib", "about.ts")
-        self.assertIn("export const TOOL_HELD_TABLE = /^battery_stack/;", about)
+        # chain 800: the rule moved to its own module, lib/toolheld.ts, which about.ts re-exports (test 408)
+        self.assertIn("export const TOOL_HELD_TABLE = /^battery_stack/;", src("site", "lib", "toolheld.ts"))
+        self.assertIn('export { TOOL_HELD_TABLE, toolHeldSource };', about)
         self.assertIn("window 1's reviewer walk", about)
         self.assertIn("if (TOOL_HELD_TABLE.test(r.table_name)) return false;", about)
 
@@ -124,7 +126,7 @@ class TheLooseEndsAreTied(unittest.TestCase):
 
     def test_terms_leaves_out_the_battery_tools_own_source(self):
         terms = src("site", "app", "terms", "page.tsx")
-        self.assertIn('import { toolHeldSource } from "@/lib/about";', terms)
+        self.assertIn('import { toolHeldSource } from "@/lib/toolheld";', terms)
         self.assertIn("&& !toolHeldSource(s.source)", terms)
 
     def test_the_seller_table_names_the_seller_note(self):
