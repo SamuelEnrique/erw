@@ -178,8 +178,8 @@ eia930_ba_interchange_hourly_2021,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,305,PT1
 eia930_ba_interchange_hourly_2022,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,301,PT1H,2022-01-01T00:00:00Z,2022-12-31T23:00:00Z,2610602,eia:gridmonitor/sixMonthFiles,2026-11-18T00:47:15Z,pass,public,power,no,source
 eia930_ba_interchange_hourly_2023,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,297,PT1H,2023-01-01T00:00:00Z,2023-12-31T23:00:00Z,2579265,eia:gridmonitor/sixMonthFiles,2026-11-18T00:47:15Z,pass,public,power,no,source
 eia930_ba_interchange_hourly_2024,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,295,PT1H,2024-01-01T00:00:00Z,2024-12-31T23:00:00Z,2578905,eia:gridmonitor/sixMonthFiles,2026-11-18T00:47:15Z,pass,public,power,no,source
-eia930_ba_interchange_hourly_2025,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,303,PT1H,2025-01-01T00:00:00Z,2025-12-31T23:00:00Z,2588990,eia:gridmonitor/sixMonthFiles,2026-11-29T18:28:39Z,pass,public,power,no,source
-eia930_ba_interchange_hourly_2026,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,316,PT1H,2026-01-01T00:00:00Z,2026-11-28T07:00:00Z,2316213,eia:gridmonitor/sixMonthFiles,2026-11-29T18:28:39Z,pass,public,power,no,source
+eia930_ba_interchange_hourly_2025,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,303,PT1H,2025-01-01T00:00:00Z,2025-12-31T23:00:00Z,2588990,eia:gridmonitor/sixMonthFiles,2026-12-05T19:13:40Z,pass,public,power,no,source
+eia930_ba_interchange_hourly_2026,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,316,PT1H,2026-01-01T00:00:00Z,2026-12-04T07:00:00Z,2359173,eia:gridmonitor/sixMonthFiles,2026-12-05T19:13:40Z,pass,public,power,no,source
 eia930_ba_supply_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,70,PT1H,2018-07-01T04:00:00Z,2026-12-05T07:00:00Z,9188813,eia:gridmonitor/sixMonthFiles,2026-12-05T19:05:29Z,pass,public,power,no,source
 eia930_ba_wind_solar_hourly,BA,,49,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,5067083,eia:gridmonitor/sixMonthFiles,2026-11-29T18:27:16Z,pass,public,power,no,source
 eia930_daily_demand,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,71,P1D,2019-01-01T00:00:00Z,2026-12-04T00:00:00Z,194451,eia930:daily_demand,2026-12-05T15:49:42Z,pass,public,power,no,source
@@ -192,9 +192,9 @@ eia930_forecast_error_daily,FORECAST,,71,P1D,2018-07-01T00:00:00Z,2026-11-28T00:
 eia930_forecast_error_hourly,FORECAST,,71,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,4813416,erw:forecast_error,,pass,public,power,yes,derived
 eia930_generation_latest,GENERATION,,8,PT1H,2026-12-03T15:00:00Z,2026-12-05T06:00:00Z,3157,eia:electricity/rto/fuel-type-data;eia:electricity/rto/region-data,2026-12-05T14:59:58Z,pass,public,power,no,source
 eia930_more_emissions,none,,30,PT1H,2018-07-02T00:00:00Z,2026-11-27T23:00:00Z,4401840,eia:gridmonitor/knownissues/xls,2026-11-30T06:31:59Z,pass,public,power;carbon,no,source
-eia930_region_fuel_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-11-29T07:00:00Z,6759515,eia:gridmonitor/sixMonthFiles,2026-11-29T18:26:04Z,pass,public,power,no,derived
+eia930_region_fuel_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-12-05T07:00:00Z,6774499,eia:gridmonitor/sixMonthFiles,2026-12-05T19:09:22Z,pass,public,power,no,derived
 eia930_region_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,13,PT1H,2018-07-01T04:00:00Z,2026-12-06T07:00:00Z,3081891,eia:gridmonitor/sixMonthFiles,2026-12-05T19:05:29Z,pass,public,power,no,derived
-eia930_region_pair_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,25,PT1H,2018-07-01T04:00:00Z,2026-11-28T07:00:00Z,1827334,erw:eia930_ba_interchange_hourly,2026-11-29T18:28:39Z,pass,public,power,no,derived
+eia930_region_pair_hourly,CAISO;ERCOT;ISO-NE;MISO;NYISO;PJM;SPP,,25,PT1H,2018-07-01T04:00:00Z,2026-12-04T07:00:00Z,1830934,erw:eia930_ba_interchange_hourly,2026-12-05T19:13:40Z,pass,public,power,no,derived
 eia930_subba_demand_hourly,SUBBA,,89,PT1H,2026-08-31T00:00:00Z,2026-11-28T23:00:00Z,188293,eia:electricity/rto/region-sub-ba-data,2026-11-29T19:00:26Z,pass,public,power,no,source
 eia930_subba_demand_hourly_2019,SUBBA,,82,PT1H,2019-01-01T00:00:00Z,2019-12-31T23:00:00Z,687952,eia:electricity/rto/region-sub-ba-data,2026-10-23T02:03:15Z,pass,public,power,no,source
 eia930_subba_demand_hourly_2020,SUBBA,,82,PT1H,2020-01-01T00:00:00Z,2020-12-31T23:00:00Z,719312,eia:electricity/rto/region-sub-ba-data,2026-10-23T00:56:51Z,pass,public,power,no,source
