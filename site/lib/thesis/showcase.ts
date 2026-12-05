@@ -27,3 +27,14 @@ export const SHOWCASE: Showcase[] = [
 ];
 
 export const isShowcase = (runId: string) => SHOWCASE.some((s) => s.run_id === runId);
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+/** Session 13501 (first-visit read FT21): the UTC day a run was started, read from its id (20261205T100508Z-849333 gives
+ * "5 December 2026"), so that no card carries a typed date. "" for an id not of that form. */
+export function showcaseDay(runId: string): string {
+  const m = /^(\d{4})(\d{2})(\d{2})T\d{6}Z-[0-9a-f]{6}$/.exec(runId);
+  if (!m) return "";
+  const month = MONTHS[Number(m[2]) - 1];
+  return month ? `${Number(m[3])} ${month} ${m[1]}` : "";
+}

@@ -916,6 +916,10 @@ def policy_words(text, drop=()):
     return words + [w for w in dict.fromkeys(_SHORT_WORD.findall(low)) if w not in words]
 
 
+OIL_GAS = re.compile(r"^(gas|oil|lng|pipelines?|petroleum|crude|methane|natural|refin\w*|flar\w*|drill\w*|wells?)$", re.I)
+OIL_GAS_TITLE = r"natural gas|crude oil|\boil and gas\b|\bpipeline|petroleum|\bLNG\b|offshore oil|oil and natural gas"
+
+
 def policy_candidates(niche_words):
     path = os.path.join(TABLE_DIR or ip.OUT_DIR, "policy_actions.csv")
     if not os.path.exists(path):
@@ -926,6 +930,11 @@ def policy_candidates(niche_words):
     # session 169: a short domain word matches as a whole word only; a longer word anywhere, as before
     pat = "|".join(rf"(?<![a-z0-9]){re.escape(w)}(?![a-z0-9])" if w.lower() in SHORT else re.escape(w) for w in niche_words)
     m = a[(a["title"] + " " + a["abstract"] + " " + a["sector_tags"]).str.contains(pat, case=False, regex=True)]
+    # Session 13501: a niche that names no oil or gas word is not offered an oil or gas action because a word they share
+    # matched ("transmission": a run of 5 December on interconnection software was given an EPA rule on natural gas
+    # transmission and storage facilities).
+    if not any(OIL_GAS.search(w) for w in niche_words):
+        m = m[~m["title"].str.contains(OIL_GAS_TITLE, case=False, regex=True)]
     m = m.assign(sig=pd.to_numeric(m["significance"], errors="coerce").fillna(0)).sort_values("sig", ascending=False)
     return m.head(40)
 
