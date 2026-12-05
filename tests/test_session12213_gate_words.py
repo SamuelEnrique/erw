@@ -202,6 +202,23 @@ def public_files(folder):
             yield "/" + os.path.relpath(os.path.join(d, f), os.path.join(SITE, "public")).replace(os.sep, "/")
 
 
+def analysis_files():
+    """The files scripts/build-content.mjs copies from docs/analysis to site/public/analysis-files, as addresses."""
+    base = os.path.join(ROOT, "docs", "analysis")
+    for d, _dirs, files in os.walk(base):
+        for f in files:
+            if re.search(r"\.(png|json|txt)$", f):
+                yield "/analysis-files/" + os.path.relpath(os.path.join(d, f), base).replace(os.sep, "/")
+
+
+# chain 800, session 13060 (rows LA1 and LA2): which of them a reviewer may not read: a battery word in the path, a week
+# folder, a gallery template named for a held grid or watch_dam_awards (storage awards), the three lists, the cards' pictures
+_HELD_ANALYSIS = re.compile(r"batter|storage|seller|game|shoulder|^/analysis-files/\d{4}-W\d{2}/|^/analysis-files/gallery/(watch_nyiso_reg|watch_dam_awards)/"
+                            r"|^/analysis-files/(templates|tables|gallery/index)\.json$|^/analysis-files/findings/.*_(1080x1350|1600x900)\.png$", re.I)
+ANALYSIS_HELD = sorted(f for f in analysis_files() if _HELD_ANALYSIS.search(f))
+ANALYSIS_OPEN = sorted(f for f in analysis_files() if not _HELD_ANALYSIS.search(f))
+
+
 class TheHeldFiles(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -238,11 +255,19 @@ class TheHeldFiles(unittest.TestCase):
             # session 13011 (chain 800, window 2's finding FR1): every card's rendered pictures, on disk and two spellings
             + [f for f in public_files("findings") if re.search(r"_(1080x1350|1600x900)\.png$", f)]
             + ["/findings/gas_sets_price_1080x1350.png", "/findings/queue_divorce_1600x900.png",
-               "/FINDINGS/negative_prices_west_1600x900.PNG", "//findings/who_rescues_whom_1080x1350.png"]))
+               "/FINDINGS/negative_prices_west_1600x900.PNG", "//findings/who_rescues_whom_1080x1350.png"]
+            # chain 800, session 13060 (the laptop's audit rows LA1, LA2 and LA48): the battery, storage, week, held grid's
+            # and list files of site/public/analysis-files (the build's copy of docs/analysis), and the network stories
+            + ANALYSIS_HELD + ["/network/story_east_heat_2025.json", "/network/story_uri_2021.json",
+               "/NETWORK/story_uri_2021.json", "//network/story_east_heat_2025.json", "/%6Eetwork/story_uri_2021.json",
+               "/Analysis-Files/gallery/watch_nyiso_reg/.json", "//analysis-files/2026-W45/results.json"]))
+        # chain 800, session 13060 (the laptop's audit row LA48): /network/story_uri_2021.json stood here as an open file of
+        # another folder; the Network view's stories now answer 404 without the internal cookie (they carried battery keys,
+        # proxy.ts HELD_FILES), so the open file of that folder named here is the boundaries' file instead
         opened = sorted(set(self.open_downloads + [
             "/findings/queue_divorce.py", "/findings/peak_hour_moved.py", "/board/s/eia-henry-hub-spot.json",
             "/board/s/eia-nw2-epg0-swo-r48-bcf.json", "/problems/2026-11-21/know-your-grid-a3.csv",
-            "/network/story_uri_2021.json", "/grid/erw_2026_grid_replication.csv", "/fonts/Inter-Variable.ttf"]))
+            "/network/ba_boundaries.json", "/grid/erw_2026_grid_replication.csv", "/fonts/Inter-Variable.ttf"] + ANALYSIS_OPEN))
         out = run_js(
             'const proxy = await import("./proxy.ts");'
             "const inner = proxy.config.matcher[0].slice(2, -1).replaceAll('/', '\\\\/');"

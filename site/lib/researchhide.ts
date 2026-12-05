@@ -10,7 +10,8 @@
 //
 // Pure: no fs, no cookies, no fetch, so the node test (scripts/test-research-no-battery.mjs) runs it on sample rows.
 // Which reader is the internal view is read by the pages themselves (lib/researchviewer.ts).
-import { HELD_GRID_WORD, NEVER } from "@/lib/reviewer";
+import { NEVER } from "@/lib/reviewer";
+import { HELD_GRID_WORD } from "@/lib/reviewer";   // chain 800, session 13060 (row LA2); the line above is pinned (tests 12405)
 import type { Analysis, ChartOfWeek, DigestChart } from "@/lib/markdown";
 
 /** Does any of these names or words match NEVER? */

@@ -173,5 +173,5 @@ export async function proxy(req: NextRequest) {
 // Session 12213: nor a file under /findings/, /board/ or /problems/ (HELD_FILES above): the rule decides there, and
 // answers "open" for a file it does not name. Session 13060: nor a file under /analysis-files/ or /network/, the same way.
 export const config = {
-  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?!/*(?:[aA][nN][aA][lL][yY][sS][iI][sS]-[fF][iI][lL][eE][sS]|[nN][eE][tT][wW][oO][rR][kK])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
+  matcher: ["/((?!api/|internal/|_next/|in-review$|(?!/*(?:[aA][nN][aA][lL][yY][sS][iI][sS]-[fF][iI][lL][eE][sS]|[nN][eE][tT][wW][oO][rR][kK])/)(?!/*(?:[fF][iI][nN][dD][iI][nN][gG][sS]|[bB][oO][aA][rR][dD]|[pP][rR][oO][bB][lL][eE][mM][sS])/)(?!/*(?:[sS][eE][lL][lL][eE][rR]|[bB][aA][tT][tT][eE][rR][yY])/)(?![a-zA-Z0-9%]*%)(?!.*\\.[rR][sS][cC]$).*\\.[a-zA-Z0-9]+$).*)"],
 };
