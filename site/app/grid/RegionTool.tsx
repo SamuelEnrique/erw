@@ -7,11 +7,14 @@ import { Brand } from "@/components/Brand";
 import { Related } from "@/components/Related";
 import { ToolHeader, ToolPage } from "@/components/tool/ToolPage";
 import { TableLicenses } from "@/components/tool/TableLicenses";
-import { ToolPicker, ToolTabs } from "@/components/tool/Choose";
+import { ToolTabs } from "@/components/tool/Choose";
+import { Fold, ViewTabs } from "@/components/look";   // chain 800 (the Grid's look B, session 13041)
+import { RegionSelect } from "@/components/grid/RegionSelect";
+import { SiteLink } from "@/components/SiteLink";
 import { AskView } from "@/components/grid/AskView";
 import { AskExamples } from "@/components/grid/AskExamples";
 import { NetworkView } from "@/components/grid/NetworkView";
-import { RegionAuthorities, RegionCleanView, RegionMixView, RegionPicker, RegionTradeView, isNewRegion } from "@/components/grid/RegionViews";
+import { RegionAuthorities, RegionCleanView, RegionMixView, RegionTradeView, isNewRegion } from "@/components/grid/RegionViews";
 import { GRID_VIEW_TABLES } from "@/lib/gridtables";
 import { ALIKE, regionHref, type Alike, type IndexRegion, type RegionIndex } from "@/lib/gridregions";
 import { GRID_CHOICES, GRID_VIEWS, gridHref, type GridView } from "@/lib/gridtool";
@@ -79,10 +82,14 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
       <ToolPage>
         <div data-grid-tool="region" data-grid-region={code} data-grid-tool-view={view}>
           <ToolHeader crumb="The grid" title={`${region.name}: an EIA region`}
-            lead={<>{LEAD[view](region)}{fresh ? <> <span title="Until the whole country's files (19 November 2026) the site drew the seven grids and the Lower 48. None of the seven grids is among this region's balancing authorities." className="cursor-help border-b border-dotted border-muted" data-region-new="1">None of the seven grids is among its balancing authorities.</span></> : null}</>}
-            under={tables.length ? <InternalOnly otherwise={<TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} />}><TableLicenses tables={tables} /></InternalOnly> : undefined} />
-          <ToolPicker label="Grid" items={GRID_CHOICES.map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), on: false, title: internal || !HELD_GRID.test(g.slug) ? g.name : undefined }))} />
-          <RegionPicker index={index} on={code} view={view} alike={alikeOf(index)} />
+            lead={<>{LEAD[view](region)}{fresh ? <> <span title="Until the whole country's files (19 November 2026) the site drew the seven grids and the Lower 48. None of the seven grids is among this region's balancing authorities." className="cursor-help border-b border-dotted border-muted" data-region-new="1">None of the seven grids is among its balancing authorities.</span></> : null}</>} />
+          {/* chain 800 (the Grid's look B, session 13041): the frame the grid's page draws (app/grid/page.tsx): the grids as
+              ViewTabs (none current: a region is in view; the held grids not drawn for a reviewer), the regions as one
+              Select in a Fold, the tables and licenses in a Fold at the foot; session 13090: as on the grid's page (row
+              LA28), the held grids' tabs are left out on the server for a reviewer, where main's merge kept them
+              without their long names (G1) */}
+          <div className="mb-4"><ViewTabs label="Grid" current="" reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
+          <RegionSelect index={index} on={code} view={view} alike={alikeOf(index)} />
           <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: regionHref(code, k), on: k === view }))} />
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
             <div className="min-w-0">
@@ -99,14 +106,29 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
               {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the decisions block, with its session
                   numbers and "the data machine", is an internal note: not drawn for a reviewer */}
               <InternalOnly><RegionDecisions region={region} /></InternalOnly>
+              {tables.length ? (
+                <div className="mt-6" data-grid-licenses={view}>
+                  <InternalOnly otherwise={<Fold label="Tables and licenses" value={`${new Set(tables.filter((t) => !/batter|storage/.test(t))).size} tables`}><TableLicenses tables={tables.filter((t) => !/batter|storage/.test(t))} /></Fold>}>
+                    <Fold label="Tables and licenses" value={`${new Set(tables).size} tables`}><TableLicenses tables={tables} /></Fold>
+                  </InternalOnly>
+                </div>
+              ) : null}
             </div>
             <aside className="min-w-0 lg:border-l lg:border-rule lg:pl-6" aria-label="Ask" data-ask-side="us48" data-ask-tab={view} data-ask-region={code}>
               <h2 className="mb-1 font-serif text-lg text-accent" id="ask">Ask</h2>
-              <p className="mb-3 text-xs text-muted" data-ask-on-screen="1">On screen: {region.name}, an EIA region, the {tabName} tab. The answer comes only from the warehouse&apos;s tables, each number with its table; the panel is asked as for the Lower 48 and does not read this region&apos;s page file.</p>
-              <p className="mb-3 text-xs leading-relaxed text-muted" data-ask-licenses={licenseNeededTables().length}>
-                Tables read, with their licenses: the public tables of the site&apos;s live set, through the panel&apos;s tools; the {licenseNeededTables().length} tables held for a license are refused by name or, for a table held by grid, read without the held grids&apos; rows.
-              </p>
               <AskView grid={us48} question={one(sp.q) ?? ""} tab={view} compact />
+              {/* chain 800 (session 13041): as on the grid's page, the panel's lines in one Fold under the box, shortened by the
+                  first-visit read's G5-2 and G5-1 as its second reader changed them (the region's last clause kept) */}
+              <div className="mt-3"><Fold label="About these answers">
+                <div className="flex flex-col gap-2 text-sm">
+                  <p className="m-0" data-ask-on-screen="1">On screen: {region.name}, an EIA region, the {tabName} tab; the panel is asked as for the Lower 48 and does not read this region&apos;s page file.</p>
+                  <p className="m-0" data-ask-licenses={licenseNeededTables().length}>
+                    Reads the public tables of the site&apos;s live set only, through four read-only tools; the {licenseNeededTables().length} tables held for a license, and the held grids&apos; rows of a table held by grid, are not read.
+                  </p>
+                  <p className="m-0" data-ask-rules="1">Every number in an answer comes from a query of a table, and the answer names the table. Public tables only; at most 10 questions per hour.</p>
+                  <p className="m-0" data-ask-whole="fold"><SiteLink href="/ask">Ask about the whole warehouse</SiteLink>: the same chat, on a page of its own.</p>
+                </div>
+              </Fold></div>
               <AskExamples grid={us48} />
             </aside>
           </div>

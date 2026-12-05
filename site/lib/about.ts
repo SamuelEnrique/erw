@@ -11,8 +11,8 @@ import { verdictOf } from "@/lib/packages";
 
 /** Session 12410 (window 1's reviewer walk of 4 December 2026): the battery tool's own tables, left out for every reader.
  * The rule lives in lib/toolheld.ts (chain 800: its own module, so /terms reads it without this file's reads). */
-import { TOOL_HELD_TABLE, toolHeldSource } from "@/lib/toolheld";
-export { TOOL_HELD_TABLE, toolHeldSource };
+import { TOOL_HELD_TABLE, tableListed, toolHeldSource } from "@/lib/toolheld";
+export { TOOL_HELD_TABLE, tableListed, toolHeldSource };
 
 /** A table the page may count as public: the catalogue's public tables less those held whole as "license needed" (lib/license.ts);
  * a table held only for some grids or rows (cost_of_power_monthly: ISO-NE, MISO, NYISO) shows its other rows, so it counts.
@@ -21,7 +21,9 @@ export { TOOL_HELD_TABLE, toolHeldSource };
 export const open = (cat: readonly CatalogueRow[], now: Date = new Date()) => {
   const held = new Set(licenseHeldGrids(now));
   return cat.filter((r) => {
-    if (TOOL_HELD_TABLE.test(r.table_name)) return false;  // session 12410 (window 1's reviewer walk): the battery tool's own tables
+    // session 12410 (window 1's reviewer walk): the battery tool's own tables; session 13520 (laptop audit LB51): and every
+    // battery, storage or shoulder table, by the rule /data's Tables and Sources lists read (lib/toolheld.ts tableListed)
+    if (!tableListed(r)) return false;
     if (!licenseNeeded(r.table_name, now) && verdictOf(r.table_name) === "unsettled") return false;  // session 12410 (M4): /data's rows say "unsettled"
     if (!licenseNeeded(r.table_name, now) || licenseByRow(r.table_name)) return true;
     if (!licenseByGrid(r.table_name)) return false;

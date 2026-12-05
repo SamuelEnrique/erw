@@ -199,12 +199,17 @@ class TheCacheIsKept(unittest.TestCase):
         for f in readers_13060 - {"components/grid/MixView.tsx"}:
             self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
         allowed = allowed | readers_13060
+        # chain 800, session 13090 (the laptop's audit rows LA15 to LA17): the Mix tab's latest hour and yesterday's block
+        # fold the storage group into Other for any request but the internal view's; both are drawn by /grid alone
+        # (NowView by the grid's page, Conditions by the page and NowView), which is drawn for each request already
+        allowed = allowed | {"components/grid/NowView.tsx", "components/grid/Conditions.tsx"}
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)
         # and the components that read it are reached from /grid alone, which is drawn for each request already
         for stem in ("NetworkView", "RegionViews", "Reliability", "YourGrid", "NowView", "RegionTool"):
             importers = {q for q, s in files.items() if re.search(r'from "[^"]*/' + stem + r'"', code_of(s))}
-            self.assertLessEqual(importers, allowed | {"components/grid/NowView.tsx"}, (stem, importers))
+            # chain 800 (the Grid's look B, session 13041): RegionSelect, drawn by the grid's page and RegionTool alone, draws RegionViews' absent line
+            self.assertLessEqual(importers, allowed | {"components/grid/NowView.tsx", "components/grid/RegionSelect.tsx"}, (stem, importers))
 
     def test_the_grid_page_is_drawn_for_each_request_by_its_query(self):
         p = site("app", "grid", "page.tsx")

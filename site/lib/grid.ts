@@ -119,7 +119,10 @@ export async function load(g: GridConfig): Promise<GridData> {
     safe("gen", () => series("eia930_all_generation", { entity: g.entity, since: daysAgo(45) }), []), // covers the 30-day window whole: it ends with the latest complete day, which lags when the loads do (session 295: four days behind since 15 October 2026, and a 34-day read missed the window's first hours)
     safe("cycle", () => (g.storage_entity ? series("storage_daily_cycle", { entity: g.storage_entity, since: daysAgo(45) }) : Promise.resolve([])), []),
     safe("units", storageUnits, []),
-    safe("ci", () => series("carbon_intensity_hourly", { entity: g.entity, since: daysAgo(4) }), []),
+    // chain 800, session 13090 (the laptop's audit row LA30): seven days, as the Mix tab's carbon figure (NowView) and the
+    // Clean tab's table (Emissions) read: EIA's CO2 estimates often run four to seven days behind, and a four-day read
+    // said "Not in the warehouse yet" above a table giving the same grid's latest hour
+    safe("ci", () => series("carbon_intensity_hourly", { entity: g.entity, since: daysAgo(7) }), []),
     safe("monthly", () => series("carbon_intensity_monthly", { entity: g.entity, variable: "intensity_generation" }), []),
     safe("prices", () => (g.hub && g.prices_public ? series("price_board_latest", { entity: g.hub.entity }) : Promise.resolve([])), []),
     safe("peak", () => (g.hub && g.prices_public ? series("price_board_peak_offpeak", { entity: g.hub.entity, since: daysAgo(20) }) : Promise.resolve([])), []),

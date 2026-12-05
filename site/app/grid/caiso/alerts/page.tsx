@@ -170,14 +170,16 @@ export default async function FlexAlertScorecard() {
       </p>
 
       <Section title="The answer, pooled" aside="flex_alert_model">
+        {/* chain 800, session 13095 (the laptop's audit rows LA60, LA64): the two lines of the answer held to the 68-character
+            measure (the max-w-3xl was on the div, where the rule of tokens.css does not reach); the models' note in ink */}
         <div className="mb-3 max-w-3xl border-l-2 border-accent pl-3">
-          <p className="mb-2 text-lg">
+          <p className="mb-2 max-w-3xl text-lg">
             Over <V r={P("pooled_days")} table={MODEL} /> alert days and <V r={P("pooled_hours")} table={MODEL} /> alert hours, the estimated cut in
             demand was <V r={P("pooled_reduction_mw")} table={MODEL} /> MW on average{" "}
             <span className="text-sm">(90 percent interval <Interval lo={P("pooled_reduction_mw_lo")} hi={P("pooled_reduction_mw_hi")} table={MODEL} /> MW;
             a positive number is a cut)</span>: demand served ran {pooledMw >= 0 ? "below" : "above"} what the weather and the calendar predicted.
           </p>
-          <p className="text-sm">
+          <p className="max-w-3xl text-sm">
             That is <V r={P("pooled_reduction_pct")} table={MODEL} /> percent of predicted demand in those hours, a total of{" "}
             <V r={P("pooled_reduction_mwh")} table={MODEL} /> MWh <Interval lo={P("pooled_reduction_mwh_lo")} hi={P("pooled_reduction_mwh_hi")} table={MODEL} />.
           </p>
@@ -209,7 +211,7 @@ export default async function FlexAlertScorecard() {
             </tbody>
           </table>
         </div>
-        <p className="max-w-3xl text-xs text-muted">
+        <p className="max-w-3xl text-sm text-ink" data-alerts-models-note="1">
           Each model is fitted hour by hour on the non-alert days of May to October; the hot-day error comes from five-fold cross-validation on the hottest
           tenth of those days (a daily high, population-weighted across Sacramento, Fresno and Los Angeles, of at least <V r={P("heldout_threshold_temp_f")} table={MODEL} /> F).
           Of the alert days, <V r={P("alert_days_hotter_than_threshold")} table={MODEL} /> were at least that hot. The robustness rows use 200 bootstrap

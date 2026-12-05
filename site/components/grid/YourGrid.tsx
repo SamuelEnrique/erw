@@ -21,6 +21,13 @@ import { InternalOnly } from "./InternalOnly";   // chain 800, hostile read G1; 
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { carbonLeftOut, carbonLeftOutMonths, monthRuns } from "@/lib/carbonLeftOut";  // session 118
+// chain 800, session 13090 (the laptop's audit rows LA15 to LA17, LA19, LA32, LA35 to LA37, LA43, LA44): the storage group
+// folded into Other for a reviewer, on the server; each block's grey note, word for word, in a Fold under it (look B: no
+// visible grey paragraph); the notes left in the open held to 68 characters a line
+import { Fold } from "@/components/look";
+import { Tip } from "@/components/tool/ToolPage";
+import { internalRequest } from "@/lib/internalview";
+import { STORAGE_WORD, foldRows, foldedKey, groupsFor } from "@/lib/reviewerfuels";
 
 // Session 35: "Ask your grid". One template, seven pages (docs/grids/grids.json), for a student in a first energy
 // course: who runs the grid, where the power comes from now, what it costs, how clean it is, what is being built,
@@ -58,6 +65,11 @@ function NotYet({ what, where, href }: { what: string; where: string; href: stri
   );
 }
 
+/** Session 13090: a block's note, word for word, in a Fold under it (it stood as a grey paragraph). */
+function Note({ label, children, mark }: { label: string; children: React.ReactNode; mark?: string }) {
+  return <div className="mt-2 max-w-3xl" data-grid-note={mark ?? label}><Fold label={label}><div className="text-sm">{children}</div></Fold></div>;
+}
+
 const key = (t: string, r: SeriesRow) => `series|${t}|${r.entity}|${r.variable}|${r.ts_utc}`;
 const N = ({ t, r }: { t: string; r?: SeriesRow }) => (r ? <Num check={key(t, r)} raw={r.value}>{shown(r.value)}</Num> : <span className="text-muted">none</span>);
 const latestOf = (rows: SeriesRow[], v: string) => rows.filter((r) => r.variable === v).sort((a, b) => a.ts_utc.localeCompare(b.ts_utc)).at(-1);
@@ -84,8 +96,10 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
     <>
       <div className="grid gap-6 lg:grid-cols-[18rem_1fr]">
         <div className="text-sm">
-          <div className="text-xs text-muted">Demand in the latest hour the daily table holds ({local(last.ts_utc, g.tz)})</div>
-          <div className="mb-2 text-3xl tabular-nums"><N t={T} r={last} /> <span className="text-sm text-muted">MW</span></div>
+          {/* session 13090 (LA32): the page's one large demand figure is the headline above (the hourly snapshot's newest
+              hour); the daily table's newest hour, often older, is a plain line here, under the title "Today so far" */}
+          <div className="text-xs text-muted">The daily table&apos;s newest hour ({local(last.ts_utc, g.tz)})</div>
+          <div className="mb-2 tabular-nums"><N t={T} r={last} /> MW</div>
           {/* chain 800, hostile read G9, Samuel's word of 4 December 2026: a holiday a week earlier is named, in the grid's own time zone */}
           <div className="text-xs text-muted">The same hour a week earlier{sameHour && holidayOf(sameHour.ts_utc, g.tz) ? `, ${holidayOf(sameHour.ts_utc, g.tz)}` : ""}</div>
           <div className="mb-2 tabular-nums">{sameHour ? <><N t={T} r={sameHour} /> MW</> : <span className="text-muted">not held</span>}</div>
@@ -98,10 +112,10 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
           <LineChart lines={lines} unit="MW" height={220} ariaLabel={`${g.iso} hourly demand today so far and the same day last week`} />
         </div>
       </div>
-      <p className="mt-1 text-xs text-muted">
+      <Note label="About this block" mark="demand">
         Demand is how much power customers use each hour. EIA publishes each grid&apos;s hourly demand an hour or so after the hour; this block draws
         the daily table, whose newest hour can be a day or more older than the hourly snapshot&apos;s above. Last week&apos;s line is moved forward seven days so the two days line up.
-      </p>
+      </Note>
       <Cite tables={[T]} note="EIA-930 hourly demand, MW; hour starts" />
     </>
   );
@@ -109,7 +123,7 @@ function RightNow({ g, d }: { g: GridConfig; d: GridData }) {
 
 // ------------------------------------------------------------------ 2. where the power comes from
 
-function Power({ g, d }: { g: GridConfig; d: GridData }) {
+function Power({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boolean }) {
   const T = "eia930_all_generation";
   // session 118: EIA-930's generation for California is the series the faults register calls changed; it is not drawn
   if (g.iso === "CAISO") return <CaisoMixWithheld />;
@@ -121,8 +135,10 @@ function Power({ g, d }: { g: GridConfig; d: GridData }) {
   const x: number[] = [];
   for (let t = from24; t <= lastT; t += H) x.push(t);
   const byT = new Map<string, number>();
-  for (const r of fuelRows) byT.set(`${fuelOf(r.variable)}|${Date.parse(r.ts_utc)}`, (byT.get(`${fuelOf(r.variable)}|${Date.parse(r.ts_utc)}`) ?? 0) + r.value);
-  const present = FUELS.filter((f) => fuelRows.some((r) => fuelOf(r.variable) === f.key && Date.parse(r.ts_utc) >= from24));
+  // session 13090 (LA15): a reviewer's layers hold no storage group: its MW are in Other
+  const groupOf = (v: string) => foldedKey(fuelOf(v), reviewer);
+  for (const r of fuelRows) byT.set(`${groupOf(r.variable)}|${Date.parse(r.ts_utc)}`, (byT.get(`${groupOf(r.variable)}|${Date.parse(r.ts_utc)}`) ?? 0) + r.value);
+  const present = groupsFor(FUELS, reviewer).filter((f) => fuelRows.some((r) => groupOf(r.variable) === f.key && Date.parse(r.ts_utc) >= from24));
   const layers = present.map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})`, values: x.map((t) => byT.get(`${f.key}|${t}`) ?? null) }));
   // the last 30 complete UTC days (24 hours of net generation each) to the latest complete one
   const hours = new Map<string, number>();
@@ -137,34 +153,39 @@ function Power({ g, d }: { g: GridConfig; d: GridData }) {
     .filter((s) => s.n > 0).sort((a, b) => b.mwh - a.mwh);
   const total = totals.filter(inWin).reduce((a, r) => a + r.value, 0);
   const s0 = isoTs(start), s1 = isoTs(end);
+  // session 13090 (LA16): a reviewer's rows fold the storage rows into "other" (summed, so the rows add as before); the
+  // internal view's rows are EIA's, each with its check key, and they are the check of the folded row
+  const shownSums = foldRows(sums.map((s) => ({ variable: s.v, value: s.mwh })), reviewer).map((r) => ({ ...r, s: sums.find((x) => x.v === r.variable) }))
+    .sort((a, b) => b.value - a.value);
   return (
     <>
-      <div className="mb-1 text-xs text-muted">The last 24 hours EIA has published, by fuel, MW (hour starts, to {local(isoTs(lastT), g.tz)})</div>
+      <p className="mb-1 text-xs text-muted">The last 24 hours EIA has published, by fuel, MW (hour starts, to {local(isoTs(lastT), g.tz)})</p>
       <StackedArea x={x} layers={layers} unit="MW" ariaLabel={`${g.iso} generation by fuel, the last 24 hours`} height={220} />
       <div className="mt-4 text-xs text-muted">
         The mix over 30 UTC days, {s0.slice(0, 10)} to {isoTs(end - 24 * H).slice(0, 10)}: <Num check={`series_sum|${T}|net_generation_mw|${s0}|${s1}|${g.entity}`} raw={total}>{shown(total)}</Num> MWh net
       </div>
-      <ShareBar parts={FUELS.map((f) => ({ name: f.label, value: sums.filter((s) => fuelOf(s.v) === f.key).reduce((a, s) => a + s.mwh, 0), color: `var(--color-fuel-${f.key})` }))}
+      <ShareBar parts={groupsFor(FUELS, reviewer).map((f) => ({ name: f.label, value: sums.filter((s) => groupOf(s.v) === f.key).reduce((a, s) => a + s.mwh, 0), color: `var(--color-fuel-${f.key})` }))}
         unit="MWh" ariaLabel={`${g.iso} generation by fuel, 30 days`} file={`erw-${g.slug}-mix-30d`} />
       <div className="mt-2 overflow-x-auto">
         <table className="w-full min-w-[360px] text-sm tabular-nums">
           <thead><tr className="border-b border-rule text-left text-xs text-muted"><th className="py-0.5 font-normal">Fuel (as EIA names it)</th><th className="pr-2 text-right font-normal">MWh, 30 days</th><th className="pr-2 text-right font-normal">Hours held</th></tr></thead>
           <tbody>
-            {sums.map((s) => (
-              <tr key={s.v} className="border-b border-rule">
-                <td className="py-0.5 pr-2">{fuelName(s.v)}</td>
-                <td className="pr-2 text-right"><Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{shown(s.mwh)}</Num></td>
-                <td className="pr-2 text-right">{count(s.n)}</td>
+            {shownSums.map(({ variable, value, folded, s }) => (
+              <tr key={variable} className="border-b border-rule">
+                <td className="py-0.5 pr-2">{fuelName(variable)}</td>
+                <td className="pr-2 text-right">{s && !folded ? <Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{shown(s.mwh)}</Num> : <span data-folded="other">{shown(value)}</span>}</td>
+                <td className="pr-2 text-right">{s && !folded ? count(s.n) : ""}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p className="mt-1 text-xs text-muted">
-        {/* chain 800, hostile read G1 (the sweep), Samuel's word of 4 December 2026: the sentence names no battery */}
-        Net generation: what the plants produce minus what they use themselves. Storage can be negative: it takes power in when it charges.
-        A fuel with fewer hours than the others is one EIA did not report for every hour.
-      </p>
+      <Note label="About this block" mark="power">
+        {/* chain 800, hostile read G1 (the sweep), Samuel's word of 4 December 2026: the sentence names no battery; session
+            13090 (LA17): and a reviewer's names no storage, whose rows are in "other" */}
+        Net generation: what the plants produce minus what they use themselves.{reviewer ? <> A reviewer&apos;s &quot;other&quot; row holds every fuel EIA reports outside the six named ones.</> : <> Storage can be negative: it takes power in when it charges.</>}
+        {" "}A fuel with fewer hours than the others is one EIA did not report for every hour.
+      </Note>
       <Cite tables={[T]} note="EIA-930 hourly net generation by fuel, MW; a day's hourly MW add up to its MWh" />
     </>
   );
@@ -222,7 +243,7 @@ function Batteries({ g, d }: { g: GridConfig; d: GridData }) {
 
 // ------------------------------------------------------------------ 4. how clean
 
-function Clean({ g, d }: { g: GridConfig; d: GridData }) {
+function Clean({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boolean }) {
   const T = "carbon_intensity_hourly", TM = "carbon_intensity_monthly";
   const gen = d.ci.filter((r) => r.variable === "intensity_generation").sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
   const last = gen.at(-1);
@@ -250,21 +271,26 @@ function Clean({ g, d }: { g: GridConfig; d: GridData }) {
           intensity of generation is EIA's CO2 over CAISO's own supply, imports excluded (warehouse/derived/caiso_join.py,
           docs/methods/eia930_caiso_break.md), so its cite names that denominator when the newest hour lies after it */}
       <Cite tables={[T]} note={g.entity === "eia930:CISO" && Date.parse(last.ts_utc) - 24 * H >= Date.parse(CAISO_JOIN)
-        ? "EIA's hourly CO2 estimates over CAISO's own supply (every source but imports, batteries net) for the power made here, and over EIA's demand for the power used here, the latest 24 hours"
+        // session 13090 (LA19): a reviewer's line names no battery
+        ? reviewer ? "EIA's hourly CO2 estimates over CAISO's own supply, imports excluded, for the power made here, and over EIA's demand for the power used here, the latest 24 hours"
+          : "EIA's hourly CO2 estimates over CAISO's own supply (every source but imports, batteries net) for the power made here, and over EIA's demand for the power used here, the latest 24 hours"
         : "EIA's hourly CO2 estimates over EIA's net generation and demand, the latest 24 hours"} />
       {m.length ? (
         <div className="mt-3">
-          <div className="text-xs text-muted">
+          {/* session 13090 (LA44): a p, so the 68-character measure of app/tokens.css holds it */}
+          <p className="text-xs text-muted">
             Monthly since 2018: <Num check={key(TM, m[0])} raw={m[0].value}>{shown(m[0].value)}</Num> in {m[0].ts_utc.slice(0, 7)},{" "}
             <Num check={key(TM, m.at(-1)!)} raw={m.at(-1)!.value}>{shown(m.at(-1)!.value)}</Num> in {m.at(-1)!.ts_utc.slice(0, 7)} (kg CO2 per MWh generated; months with a missing day are left out)
-          </div>
+          </p>
           <LineChart lines={[{ label: "Of generation, monthly", color: "ink", points: m.map((r) => ({ t: Date.parse(r.ts_utc) / 1000, v: r.value })) }]} x="month" unit="kg CO2/MWh" height={180} ariaLabel={`${g.iso} carbon intensity by month since 2018`} />
           {out.length ? (
-            <p className="mt-1 text-xs text-muted" data-carbon-left-out={out.length}>
+            <div className="mt-2 max-w-3xl" data-carbon-left-out={out.length}><Fold label="Months left out of this line" value={String(out.length)}>
+              <p className="m-0 text-sm">
               Left out of this line, though the table still holds them: {monthRuns(out.map((x) => x.month))}. Each rests on hours that did
               not happen or, in California from October 2019 to July 2020, on a file with no hydro in it:{" "}
               <Link href="/data/faults">known data faults</Link>.
-            </p>
+              </p>
+            </Fold></div>
           ) : null}
           <Cite tables={[TM]} />
         </div>
@@ -297,10 +323,10 @@ function Cost({ g, d }: { g: GridConfig; d: GridData }) {
         <span className="text-xs text-muted">Day-ahead daily mean, 30 days (average <N t={T} r={avg30} />)</span>
         <span className="w-48"><InlineSpark values={daily.map((r) => ({ t: r.ts_utc, v: r.value }))} label={`${g.iso} day-ahead daily mean price, 30 days`} /></span>
       </div>
-      <p className="mt-1 text-xs text-muted">
+      <Note label="About these prices" mark="cost">
         Wholesale prices, what power plants are paid, not what a household pays. Day-ahead is the price agreed the day before; real-time is the price at
         the moment. Peak hours are the busy daytime hours of working days, as the price board&apos;s method defines them; off-peak is the rest. <Link href="/data/methods/price_board">Method</Link>.
-      </p>
+      </Note>
       <Cite tables={[T, TP]} note="Daily means of the ISO's own hourly prices" />
     </>
   );
@@ -308,7 +334,9 @@ function Cost({ g, d }: { g: GridConfig; d: GridData }) {
 
 // ------------------------------------------------------------------ 6. what is being built
 
-function Building({ g, d }: { g: GridConfig; d: GridData }) {
+// session 13096 (Samuel's ruling of 4 December 2026, batteries are out of anything a reviewer reaches; found by the payload
+// check's Grid rule): the queue's "storage" kind is the internal view's; the table has no total, so nothing sums without it
+function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; reviewer?: boolean }) {
   const states = Object.keys(g.states).sort();
   const dcMw = Math.round(d.dcs.reduce((a, x) => a + (x.capacity_mw ?? 0), 0) * 10) / 10;
   const dcN = d.dcs.length;
@@ -325,7 +353,7 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
     const rows = techs.map((t) => {
       const a = d.queue.filter((q) => (q.tech ?? "unknown") === t && q.status === "active");
       return { t, n: a.length, mw: Math.round(a.reduce((s, q) => s + (q.capacity_mw ?? 0), 0) * 10) / 10, done: d.queue.filter((q) => (q.tech ?? "unknown") === t && q.status === "completed").length };
-    }).filter((r) => r.n || r.done).sort((a, b) => b.mw - a.mw);
+    }).filter((r) => (r.n || r.done) && !(reviewer && STORAGE_WORD.test(r.t))).sort((a, b) => b.mw - a.mw);
     const k = (s: string, t: string, what: string) => `gridq|${g.queue_table}|${s}|${t}|${what}`;
     queue = (
       <>
@@ -344,10 +372,10 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
             </tbody>
           </table>
         </div>
-        <p className="mt-1 text-xs text-muted">
+        <Note label="About the queue" mark="queue">
           The interconnection queue is the waiting list of projects asking to connect to the grid; many never get built. Withdrawn projects are left out.
           Kinds are the ERW&apos;s grouping of the ISO&apos;s own fuel names. <Link href="/data/methods/energy_projects">Method</Link>.
-        </p>
+        </Note>
         <Cite tables={["energy_projects", g.queue_table]} note={`Queue positions of ${g.queue_table}, as energy_projects groups them`} />
       </>
     );
@@ -362,12 +390,12 @@ function Building({ g, d }: { g: GridConfig; d: GridData }) {
           {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
           <InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>
         </div>
-        <p className="mt-1 text-xs text-muted">
+        <Note label="How facilities are counted" mark="datacenters">
           A facility from {g.iso}&apos;s interconnection queue, or whose utility is one of {g.iso}&apos;s, is counted here; any other is counted by its
           state, for the states wholly or mostly inside {g.iso} ({states.map((s) => g.states[s]).join(", ")}), so one there may be served by a
           neighboring grid. Many rows come from news stories read by a model: check each against its source.{" "}
           <Link href="/data/methods/datacenter_facilities">Method</Link>.
-        </p>
+        </Note>
         <Cite tables={["datacenter_facilities"]} />
       </div>
     </>
@@ -386,8 +414,9 @@ function News({ g, d }: { g: GridConfig; d: GridData }) {
   if (held) {
     return (
       <>
-        <p className="text-sm text-muted" data-license-held={held.table} title={held.title}>
-          The scored stories are held for a license (license needed): the outlets&apos; terms ask for permission and none is recorded yet, so this section shows neither their count nor their headlines.
+        {/* session 13090 (LA37): one short line; the rest of the words, as they were, its hover tip */}
+        <p className="max-w-3xl text-sm text-ink" data-license-held={held.table} title={held.title}>
+          The scored stories are held for a license (license needed).<Tip label="the held stories" id={`news-held-${g.slug}`}>The outlets&apos; terms ask for permission and none is recorded yet, so this section shows neither their count nor their headlines.</Tip>
         </p>
         <Cite tables={["news_index"]} />
       </>
@@ -412,7 +441,7 @@ function News({ g, d }: { g: GridConfig; d: GridData }) {
         // chain 800, hostile read G13, Samuel's word of 4 December 2026: /digest is closed to a reviewer, so its pointer is not drawn for one
         <p className="text-sm text-muted">No story in the last 14 days matched.<InternalOnly> <Link href="/digest">The Energy Digest</Link> has every day&apos;s news.</InternalOnly></p>
       )}
-      <p className="mt-1 text-xs text-muted">Headlines and scores are written by a model reading each story; the link goes to the outlet.</p>
+      <Note label="About these stories" mark="news">Headlines and scores are written by a model reading each story; the link goes to the outlet.</Note>
       <Cite tables={["news_index"]} />
     </>
   );
@@ -425,7 +454,8 @@ function Written({ md, slug }: { md: string; slug: string }) {
 }
 
 /** Session 237: a grid page's blocks that the Now view draws under its sentence and numbers, in the page's own order. */
-export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
+export async function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
+  const reviewer = !(await internalRequest());   // session 13096: the queue's storage kind
   const md = DOCS.grids[g.slug] ?? "";
   const parts = md.split(/\n(?=## )/).slice(1); // the five sections
   const first = parts[0] ?? "", rest = parts.slice(1).join("\n");
@@ -433,13 +463,15 @@ export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
     <div data-grid-parts="now">
       {g.slug === "ercot" ? <AskErcotLink context={{ view: "/grid/ercot", title: "Your grid: ERCOT", settings: { grid: "ERCOT" } }} /> : null}
       {g.iso === "CAISO" ? <CaisoBreakNote kind="carbon" /> : null}
-      <p className="mb-4 max-w-3xl text-sm text-muted">
+      {/* session 13090 (LA35): the lead listed the headings below it; word for word in a Fold */}
+      <div className="mb-4"><Note label={`About ${g.iso}'s blocks`} mark="lead">
         Who runs this grid, where its power comes from, what it costs, how clean it is, what is being built and what makes it different. Numbers come
         from the warehouse&apos;s tables, each with its source; the text is written for this page and cites its sources. Times are {g.tz_label} unless marked UTC.
         {" "}How it trades power with its neighbors: <Link href={gridHref(g.slug, "gravity")}>the exchange</Link> and <Link href={gridHref(g.slug, "network")}>the grid network</Link>.
-      </p>
+      </Note></div>
 
-      <Section title="Right now: demand" aside={<Chip tier="source" />}><RightNow g={g} d={d} /></Section>
+      {/* session 13090 (LA32): "Right now" stood over the daily table's newest hour, older than the headline's: "Today so far" */}
+      <Section title="Today so far: demand" aside={<Chip tier="source" />}><RightNow g={g} d={d} /></Section>
       <Section title="Who runs this grid" aside={<Chip tier="written" />}>
         <Written md={first.replace(/^## [^\n]*\n/, "")} slug={g.slug} />
       </Section>
@@ -449,14 +481,14 @@ export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
       <Section title="What it costs" aside={<Chip tier="derived" />}>
         <Cost g={g} d={d} />
         {/* session 37: the cost-of-power model (PJM's prices are internal, so it has no PJM row) */}
-        <p className="mt-2 text-sm">
+        <p className="mt-2 max-w-3xl text-sm">
           {g.slug === "pjm" ? "PJM's prices are internal, so the " : "What a large load pays for energy here, load-weighted by month and by hour of day: the "}
           <Link href="/cost-of-power">cost of power</Link>{g.slug === "pjm" ? " model has no PJM row." : "."}
         </p>
       </Section>
       {/* session 58: California reliability v1, CAISO only */}
       {g.slug === "caiso" ? <Section id="reliability" title="Reliability" aside={<Chip tier="derived" />}><Reliability /></Section> : null}
-      <Section title="What is being built" aside={<Chip tier="derived" />}><Building g={g} d={d} /></Section>
+      <Section title="What is being built" aside={<Chip tier="derived" />}><Building g={g} d={d} reviewer={reviewer} /></Section>
       <Section title="In the news" aside={<Chip tier="model_extracted" />}><News g={g} d={d} /></Section>
 
       <Section title={`About ${g.iso}`} aside={<Chip tier="written" />}>
@@ -470,16 +502,18 @@ export function GridNowParts({ g, d }: { g: GridConfig; d: GridData }) {
 }
 
 /** Session 237: a grid page's "Where the power comes from", drawn by the Mix view. */
-export function GridMixParts({ g, d }: { g: GridConfig; d: GridData }) {
-  return <Section title="Where the power comes from" aside={<Chip tier="source" />}><Power g={g} d={d} /></Section>;
+export async function GridMixParts({ g, d }: { g: GridConfig; d: GridData }) {
+  const reviewer = !(await internalRequest());   // session 13090 (LA15 to LA17)
+  return <Section title="Where the power comes from" aside={<Chip tier="source" />}><Power g={g} d={d} reviewer={reviewer} /></Section>;
 }
 
 /** Session 237: a grid page's "How clean", drawn by the Clean view. */
-export function GridCleanParts({ g, d }: { g: GridConfig; d: GridData }) {
+export async function GridCleanParts({ g, d }: { g: GridConfig; d: GridData }) {
+  const reviewer = !(await internalRequest());   // session 13090 (LA19)
   return (
     <>
       {g.iso === "CAISO" ? <CaisoBreakNote kind="carbon" /> : null}
-      <Section title="How clean" aside={<Chip tier="derived" />}><Clean g={g} d={d} /></Section>
+      <Section title="How clean" aside={<Chip tier="derived" />}><Clean g={g} d={d} reviewer={reviewer} /></Section>
     </>
   );
 }

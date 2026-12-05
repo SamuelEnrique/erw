@@ -40,8 +40,9 @@ export const RULED_STOPS: Stop[] = [
   {
     href: "/grid?grid=ercot", title: "The grid", seconds: 40,
     line: "One grid at a time, ERCOT first: what it is doing now, where its power comes from, who runs it and what it costs.",
-    look: "Read \"The mix in that hour\" and \"Right now: demand\", then pick another grid at the top.",
-    headings: ["The mix in that hour", "Right now: demand", "Who runs this grid"],
+    // chain 800, session 13090 (the laptop's audit row LA32): the block "Right now: demand" is "Today so far: demand"
+    look: "Read \"The mix in that hour\" and \"Today so far: demand\", then pick another grid at the top.",
+    headings: ["The mix in that hour", "Today so far: demand", "Who runs this grid"],
   },
   {
     href: "/research", title: "Research", seconds: 40,
