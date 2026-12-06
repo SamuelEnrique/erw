@@ -1,0 +1,43 @@
+ok   5-year shares from the statute: [0.2,0.32000000000000006,0.192,0.1152,0.11519999999999998,0.0576]
+ok   5-year shares equal the page's table (finance.ts MACRS5)
+ok   7-year shares from the statute: [14.2857,24.4898,17.4927,12.4948,8.9249,8.9249,8.9249,4.4624]
+ok   15-year: 16 shares, 0.05 and 0.095, straight line from year 7
+ok   20-year: 21 shares, 0.0375 in year 1
+ok   5-year shares add to 1
+ok   7-year shares add to 1
+ok   15-year shares add to 1
+ok   20-year shares add to 1
+ok   alternative rate alone: 30
+ok   base rate alone: 6
+ok   alternative with both adders: 30 + 10 + 10 = 50
+ok   base with both adders: 6 + 2 + 2 = 10
+ok   phase-out by the year construction begins (applicable year 2032)
+ok   alternative with the energy community, begun 2034: 40 x 0.75 = 30
+ok   the statute's bonus: 100, 40, or not read
+ok   the page's flows reproduced: the 4-hour defaults, USD 80.40 per kW: NPV -583.94 against -583.94
+ok   the page's flows reproduced: with the 30 percent credit: NPV -276.75 against -276.75
+ok   the page's flows reproduced: with 50 percent contracted at USD 10 and a 10-year term: NPV -198.26 against -198.26
+ok   the page's flows reproduced: under the fade method, augmentation every 5 years: NPV -640.05 against -640.05
+ok   (a) a tax-paying owner uses the year-2 loss: [279,304.2,277.32,261.192,261.192,249.096]
+ok   (b) a standalone project carries the loss to year 3: [279,300,281.52000000000004,261.192,261.192,249.096]
+ok   (c) bonus depreciation's loss carried within the 80 percent limit: [300,287.4,287.4,283.2,237,237]
+ok   (c') a tax-paying owner takes the bonus loss at once: [447,237,237,237,237,237]
+ok   (d) the state tax is deducted from federal taxable income (IRC 164(a)(3))
+ok   (e) a state that does not follow the bonus
+ok   (f) credit 300, basis 850, no cash at year 0
+ok   (f) the credit carried within 38(c)(1): [0.575,0,0.932,4.3592,4.3592,6.9296]
+ok   (g) the credit sold at 0.90 at year 0
+ok   (g') sold at 0.90 in year 1
+ok   (h) sculpted debt on the contract, 1.2 times: {"amount":86.77685950413223,"int":[8.677685950413224,4.545454545454546]}
+ok   (h) level debt equals sculpted when the contract is flat
+ok   (h) the cap scales the payments
+ok   (h) coverage of all the year's cash: 4.2
+ok   (i) the basis left at the end of the life is deducted in its last year
+ok   (j) augmentation capitalized and depreciated from the next year
+ok   no state rate: nothing computed, and it says so
+ok   a sale with no price: it says so
+ok   coverage sizing with no target: it says so
+ok   the grid: 3 capital costs x 4 pairs of adders x 2 prices
+ok   the grid's middle cell is the scenario
+ok   both adders: credit 500, a higher NPV
+all passed
