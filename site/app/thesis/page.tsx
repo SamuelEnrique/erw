@@ -8,7 +8,7 @@ import { PitchbookPanel, type ProviderReceived } from "@/components/thesis/Pitch
 import { ReportTabs } from "@/components/thesis/Report";
 import { RunForm } from "@/components/thesis/RunForm";
 import { RunWatch } from "@/components/thesis/RunWatch";
-import { CostTable, HeadlineFigure, InputsAndResults } from "@/components/look";
+import { CostTable, Fold, HeadlineFigure, InputsAndResults } from "@/components/look";
 import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
 import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
@@ -169,12 +169,48 @@ function Cards({ selected, list }: { selected: string | null; list: Showcase[] }
           );
         })}
       </ul>
-      {/* session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table. Chain 800
-          (look B): under the list, where a table's source line stands, in the same words */}
-      <p className="mt-2 max-w-[68ch] text-xs" data-thesis-machine="1">
+      {/* session 14000 (look B, the mockup "Thesis"): the line that stood here (data-thesis-machine) folds in the Ask box,
+          under "Charts in a run from this page: EIA series only", as the mockup has it (Machine) */}
+    </section>
+  );
+}
+
+/** Session 12410 (hostile read T8): a run from this page goes to GitHub, which holds no warehouse table. Session 14000
+ * (look B, the mockup "Thesis"): the line stood open under the finished reports; it folds in the Ask box, the summary
+ * stating its answer, the words unchanged inside. Drawn only while a finished report is listed, as before. */
+function Machine() {
+  return (
+    <Fold label="Charts in a run from this page" value="EIA series only">
+      <p className="m-0 max-w-[68ch] text-xs" data-thesis-machine="1">
         These reports were written on the ERW&apos;s own machine, with the warehouse&apos;s tables.
         A run from this page draws its trends from EIA series only.
       </p>
+    </Fold>
+  );
+}
+
+/** Session 14000 (look B, the mockup "Thesis"): the page closes, as the mockup does, on two folds under the reports,
+ * each stating its answer. Their words are the Method note's (docs/methods/thesis.md: "the market is the ERW's work",
+ * "What the report cannot tell you"), the minutes and the count of tabs read from lib/thesis/progress.ts. */
+function Closing() {
+  return (
+    <section aria-label="How a run works" data-thesis-closing="2">
+      <Fold label="How a run works, step by step" value={<>{STAGES.length} tabs in order, about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes</>}>
+        <ol className="m-0 max-w-[68ch] list-decimal pl-5 text-sm leading-snug">
+          <li>You name one product for one customer, with a stage and a geography if you like, and press Run.</li>
+          <li>The run writes the {STAGES.length} tabs in order, from Scope to Timing; each claim keeps the source it rests on.</li>
+          <li>A number is written only if a cited source holds it; where the sources say nothing, the cell says so.</li>
+          <li>The report opens on this page, tab by tab, about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes after Run.</li>
+        </ol>
+        <p className="mb-0 mt-2 text-sm">Every step, and the check on each number: <SiteLink href={METHOD}>Method note</SiteLink>.</p>
+      </Fold>
+      <Fold label="What a report does not do" value="pick a winner">
+        <ul className="m-0 max-w-[68ch] list-disc pl-5 text-sm leading-snug">
+          <li>The report is neutral: it describes the market and never argues which company or approach will win.</li>
+          <li>The ERW does not search for companies; the incumbents are the ones its sources name.</li>
+          <li>It finds what is written down, and a source can be wrong: each claim keeps its link, so you can read the source yourself.</li>
+        </ul>
+      </Fold>
     </section>
   );
 }
@@ -240,6 +276,8 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     <section aria-label="Ask for a report" className="flex flex-col gap-4 border border-rule bg-paper p-4">
       <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Ask for a report</h2>
       <RunForm reviewer={reviewer} />
+      {/* session 14000 (look B, the mockup "Thesis"): the machine line, folded, under the form's own fold */}
+      {showcase.length ? <Machine /> : null}
     </section>
   );
 
@@ -273,6 +311,8 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
             {choice.run ? null : <Lead />}
             {choice.run ? null : <Holds />}
             <Cards selected={choice.run} list={showcase} />
+            {/* session 14000 (look B, the mockup "Thesis"): the two closing folds under the reports */}
+            <Closing />
             {internal ? (
               <section aria-label="Runs">
                 <h2 className="mb-1 text-sm font-semibold">Runs</h2>

@@ -5,7 +5,7 @@
 //
 // Exit 1 on a failure. Nothing is requested.
 import assert from "node:assert/strict";
-import { runBoxLine, thesisRuns } from "../lib/thesis/runwords.ts";
+import { runBoxLine, runBoxValue, thesisRuns } from "../lib/thesis/runwords.ts";
 import { REVIEW_LIMITS, THESIS_REVIEW_CAP } from "../lib/start.ts";
 import { THESIS_RUNS_PER_TOKEN } from "../lib/reviewer.ts";
 
@@ -30,6 +30,15 @@ test("a cap over the review larger than the day's names both", () => {
 
 test("the preview starts no run", () => {
   assert.equal(runBoxLine({ preview: true, cap: 2, perDay: 2, left: null }), "Preview: this box starts no run.");
+});
+
+// session 14000 (look B, the mockup "Thesis"): the fold's summary says the same counts in short
+test("the Run box's fold states the count in short", () => {
+  assert.equal(runBoxValue({ preview: false, cap: 2, perDay: 2, left: null }), "up to 2 a day");
+  assert.equal(runBoxValue({ preview: false, cap: 2, perDay: 2, left: 1 }), "1 of 2 left");
+  assert.equal(runBoxValue({ preview: false, cap: 2, perDay: 2, left: 0 }), "none left");
+  assert.equal(runBoxValue({ preview: false, cap: 5, perDay: 2, left: 4 }), "4 of 5 left, at most 2 a day");
+  assert.equal(runBoxValue({ preview: true, cap: 2, perDay: 2, left: null }), "none from a preview");
 });
 
 test("/start says what the Run box says, from the one constant", () => {
