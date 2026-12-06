@@ -20,7 +20,7 @@ import { Brand } from "@/components/Brand";
 import { Num } from "@/components/Num";
 import { Fold, HeadlineFigure, WarehouseCounts, YearBars } from "@/components/look";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { catalogue, daysAgo, series } from "@/lib/data";
+import { catalogue, newest } from "@/lib/data";
 import { DOCS } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { DOORS, ERW_SENTENCE, REVIEW_LIMITS, type Door } from "@/lib/start";
@@ -64,11 +64,13 @@ export default async function Start({ searchParams }: { searchParams: Promise<Re
   const q: Record<string, string | undefined> = { grid: one("grid"), mw: one("mw") };
   const [cat, dem, M] = await Promise.all([
     attempt(catalogue),
-    attempt(() => series(DEMAND, { entity: "eia930:US48", variable: "demand_mw", since: daysAgo(2) })),
+    // the newest hour, however old: EIA-930 runs a day or more behind, and a window of the last two days empties when
+    // it runs later than that (session 14000)
+    attempt(() => newest(DEMAND, "eia930:US48", "demand_mw")),
     attempt(() => loadModel(inputsFrom(q), false, q.grid, q)),
   ]);
   const c = cat.ok ? counts(cat.data, DOCS.sources) : null;
-  const lastDemand = dem.ok ? [...dem.data].sort((a, b) => a.ts_utc.localeCompare(b.ts_utc)).at(-1) ?? null : null;
+  const lastDemand = dem.ok ? dem.data : null;
   const m = M.ok ? M.data : null;
   const x = m?.x ?? inputsFrom(q);
   const s12 = m && !m.failed && m.side && m.s12 && m.s12.per !== null ? m.s12 : null;

@@ -74,7 +74,7 @@ class Start(unittest.TestCase):
         rows = re.findall(r'<Row id="(\w+)" href="([^"]+)" title="([^"]+)"', self.page)
         self.assertEqual(rows, [("grid", "/grid", "The grid"), ("datacenters", "/cost-of-power", "Datacenters"), ("ask", "/ask", "Ask"),
                                 ("research", "/research", "Research"), ("thesis", "/thesis", "Thesis Builder")])
-        self.assertIn('series(DEMAND, { entity: "eia930:US48", variable: "demand_mw"', self.page)
+        self.assertIn('newest(DEMAND, "eia930:US48", "demand_mw")', self.page)   # the newest hour: no window to empty
         self.assertIn("<Num check={`series|${DEMAND}|", self.page)
         self.assertIn("STARTERS.length", self.page)
         self.assertIn("showcaseFor(true)[0]", self.page)
