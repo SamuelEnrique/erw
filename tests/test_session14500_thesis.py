@@ -202,6 +202,14 @@ class Dates(unittest.TestCase):
         self.assertEqual(R.date_as_sourced(r, "2023-01", ["S1"]), "")
         self.assertEqual(R.date_as_sourced(r, "last spring", ["S1"]), "")
 
+    def test_a_date_in_words_is_read(self):
+        for said, want in (("2026-10-14", "2026-10-14"), ("14 October 2026", "2026-10-14"), ("October 14, 2026", "2026-10-14"), ("Oct. 2026", "2026-10"),
+                           ("February 2026", "2026-02"), ("late 2026", "2026"), ("2026", "2026"), ("not disclosed", ""), ("", "")):
+            self.assertEqual(R.iso_of(said), want, said)
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The loan closed in February 2026."))
+        self.assertEqual(R.date_as_sourced(r, "February 2026", ["S1"]), "2026-02")
+        self.assertTrue(R.in_last_year("February 2026", dt.date(2026, 12, 6)))
+
     def test_the_last_twelve_months(self):
         today = dt.date(2026, 12, 6)
         for date, want in (("2026-12-06", True), ("2025-12", True), ("2025-12-01", True), ("2025-11-30", False), ("2025", False), ("2026", True),

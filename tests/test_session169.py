@@ -357,7 +357,8 @@ class MarketRun(unittest.TestCase):
         # chain 805: the trends' structure is written by the run's writer model (None: r.model); session 14500: the rest too
         self.assertEqual(r.structure_models, [None, None])
         models = [k["model"] for k in self.client.asked]
-        self.assertEqual(models, [R.SMALL, "stand-in-sonnet"])                          # the pick on the small model, the writing on the run's
+        # session 14500: the series pick is on the run's model too (the small one matched one trend of five in a run of 6 December)
+        self.assertEqual(models, ["stand-in-sonnet", "stand-in-sonnet"])
         self.assertEqual(r.guarded, ["market research", "market research companies", "market structure", "market structure rest", "series pick", "market write"])
         self.assertEqual(request["companies"], [])
         self.assertIn("This run names no company", request["paste_text"])

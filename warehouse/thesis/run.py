@@ -1008,7 +1008,8 @@ NEUTRAL = ("The report is neutral: it describes the market and never argues whic
 # chain 805 (session 12407): the house style (docs/brand.md), in the report's own sentences; a source's title or a
 # quoted passage stays as it was published
 HOUSE = (" In the report's own sentences write \"datacenter\" as one word, and money as USD before the figure with \"per\" for a rate (USD 600 per kW, USD 1.2 billion), never a dollar sign."
-         " Write a date in words (29 October 2026, October 2026), never as 2026-10-29. Never write a market size, a growth rate to a future year"
+         " In a sentence write a date in words (29 October 2026, October 2026), never as 2026-10-29; a field named date or as_of holds"
+         " YYYY-MM-DD, YYYY-MM or YYYY and nothing else. Never write a market size, a growth rate to a future year"
          " or any forecast of a market's value, whoever published it.")
 # Session 14500: which pages a careful investor trusts. The run of 6 December cited a seller of market reports the list
 # of blocked hosts did not know, an options-flow site's blog and a company-profile aggregator.
@@ -1095,7 +1096,7 @@ def pick_series(r, trends, cat, log):
         "about methane emissions from oil and gas), in the United States or for the whole market. Answer \"none\" when no "
         "series in the catalog is about the same activity: a series about something else is never picked to fill a gap. "
         "When an ERW series and an outside series fit equally, pick the ERW one. Use each series for one trend at most."),
-        f"Trends:\n{trend_lines}\n\nCatalog (id | publisher | title | unit | frequency; span):\n{sr.lines(cat)}", SCHEMA_PICK, model=SMALL, max_tokens=2000)
+        f"Trends:\n{trend_lines}\n\nCatalog (id | publisher | title | unit | frequency; span):\n{sr.lines(cat)}", SCHEMA_PICK, max_tokens=2000)      # session 14500: the run's model
     out, used = {}, set()
     for p in got.get("picks") or []:
         n, sid = p.get("trend"), (p.get("series_id") or "").strip()
@@ -1141,7 +1142,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     r.guard("market structure")
     m1 = r.structure("structure (scope, trends, timing)", (
         f"Niche: {niche}. Write the scope (definition; what is in scope and out; the sub-segments; the terms a newcomer needs "
-        "with their meanings), exactly five trends (a short title; the claim in one or two sentences as the sources state it; "
+        "with their meanings), the trends, five where the series listed below allow (a short title; the claim in one or two sentences as the sources state it; "
         "what statistic measures it), the timing (is the market still being installed or already deploying, and the "
         "evidence sentences from the notes), and one sentence on the policy that bears on it. "
         # session 14500: the last twelve months and the open questions
@@ -1151,9 +1152,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "left out. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
         + NEUTRAL + HOUSE
-        + " Write exactly five trends, each about a subject that one of the series listed below measures over the years (the generation, "
+        + " Write up to five trends, each about a subject that one of the series listed below measures over the years (the generation, "
         "capacity, drilling, queue, demand, price or emissions of the activity the niche serves), where the notes support them; a "
-        "development no listed series measures belongs in timing's changed events or in the capital rows, not in a trend. A trend's "
+        "development no listed series measures belongs in timing's changed events or in the capital rows, not in a trend. "
+        # session 14500: two runs of 6 December wrote three trends no listed series measures, and the report drew two
+        "Start from the list: first choose the five listed series that bear most directly on this niche (its own activity first, "
+        "then what it serves or depends on), then write each trend about what its series measures and what the notes say of it. "
+        "A trend that names no series id is deleted from the report, so every trend names one; when fewer than five listed series "
+        "bear on the niche, write only as many trends as there are such series (three at least where the list allows). A trend's "
         "title says in plain words what is happening to its subject, and states no figure. No sentence of yours names a source "
         "by its id (S10, E2): the ids go in the sources fields only. In each "
         "trend's field series, write the id of the series that measures that trend's own subject, for example W3, or none. Never name a "
@@ -1184,7 +1190,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "\"Not stated\" when the notes do not say: never guess a status. latest_round, for a company that is not listed: its "
         "latest announced funding round exactly as the notes give it, in the form \"Series B, USD 60 million, March 2026, led "
         "by <investor>\" with only the parts the notes give, and latest_round_sources the sources that give it; empty for a "
-        "listed company and when the notes give no round. as_of is the date of the newest fact in the row. "
+        "listed company and when the notes give no round. In a capital row, amount holds one figure and its scale and nothing else (2.7 billion, up to 1.9 billion); what "
+        "it is for goes in kind, and a row is one award or round to one recipient. A company a state owns (Orano, Urenco's state shareholders) is "
+        "State-owned, never Public; a company listed outside the United States is Public with its exchange in ticker "
+        "(\"LSE: GTC\"). The round's name is the source's own (\"Series B\", \"growth equity\", \"financing\"): never a remark "
+        "of yours about it. value says what the company makes or does in the niche, never that a page names or lists it; "
+        "a company of which the notes say nothing more than its name is left out. as_of is the date of the newest fact in the row. "
         "Risks: what could go wrong for the market, each cited. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=None)      # session 14500: the run's writer model
     r.partial["m2"] = m2
     # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
@@ -1444,7 +1455,33 @@ def iso_in_words(t):
     return re.sub(r"(?<![\w-])(\d{4})-(\d{2})(?![\w-])", lambda m: f"{MONTHS[int(m.group(2)) - 1]} {m.group(1)}" if 1 <= int(m.group(2)) <= 12 and 1990 <= int(m.group(1)) <= 2100 else m.group(0), t)
 
 
-STALE_YEARS = 3                 # session 14500: a series whose latest value is this many calendar years back, or more, is not drawn
+_GENERAL_WORDS = {"international", "energy", "power", "technologies", "technology", "holdings", "group", "global", "industries", "electric",
+                  "corporation", "resources", "systems", "solutions", "enterprises", "worldwide", "companies", "company", "co", "corp", "plc",
+                  "nv", "sa", "ag", "se", "ltd", "inc", "the", "holding"}
+_GOVERNMENT = {"tennessee valley authority", "bonneville power administration", "western area power administration", "new york power authority",
+               "u s department of energy", "department of energy"}
+_MONTH_NO = {m.lower(): i for i, m in enumerate(MONTHS, 1)} | {m[:3].lower(): i for i, m in enumerate(MONTHS, 1)} | {"sept": 9}
+
+
+def iso_of(date):
+    """A date as YYYY, YYYY-MM or YYYY-MM-DD, from that form or from words ("14 October 2026", "October 14, 2026",
+    "Oct. 2026", "late 2026"); "" when it holds no year."""
+    d = clean(date or "")
+    m = re.fullmatch(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", d)
+    if m:
+        return d
+    y = re.search(r"\b((?:19|20)\d{2})\b", d)
+    if not y:
+        return ""
+    mo = re.search(r"\b(" + "|".join(sorted(_MONTH_NO, key=len, reverse=True)) + r")\b\.?", d, re.I)
+    if not mo:
+        return y.group(1)
+    n = _MONTH_NO[mo.group(1).lower()]
+    day = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+" + re.escape(mo.group(0)), d, re.I) or re.search(re.escape(mo.group(0)) + r"\s+(\d{1,2})\b(?!\d)", d, re.I)
+    return f"{y.group(1)}-{n:02d}" + (f"-{int(day.group(1)):02d}" if day and 1 <= int(day.group(1)) <= 31 else "")
+
+
+STALE_YEARS = 3               # session 14500: a series whose latest value is this many calendar years back, or more, is not drawn
 
 
 def ends_before(s, today):
@@ -1503,8 +1540,9 @@ def states_latest(text, s):
 def date_as_sourced(r, date, ids):
     """A date (YYYY, YYYY-MM or YYYY-MM-DD) at the precision a cited passage writes it: the day when a passage gives the
     day, else the month and year, else the year alone, else "" (session 14500: a model's "2024-09-01" for a source's
-    "September 2024" was then failed by the number check for its 01, and the cell read "not confirmed")."""
-    m = re.fullmatch(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", (date or "").strip())
+    "September 2024" was then failed by the number check for its 01, and the cell read "not confirmed"). A date the
+    model wrote in words ("14 October 2026") is read the same way."""
+    m = re.fullmatch(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", iso_of(date))
     if not m:
         return ""
     y, mo, d = m.groups()
@@ -1519,7 +1557,7 @@ def date_as_sourced(r, date, ids):
 def in_last_year(date, today):
     """Is a date written YYYY, YYYY-MM or YYYY-MM-DD inside the twelve months that end today? A year alone counts when
     it is today's year."""
-    m = re.fullmatch(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", (date or "").strip())
+    m = re.fullmatch(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", iso_of(date))
     if not m:
         return False
     y, mo, d = int(m.group(1)), m.group(2), m.group(3)
@@ -1651,14 +1689,19 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # a listed company named by its short name ("Honeywell" for Honeywell International): the one issuer of the SEC
             # list whose name begins with it, for a name of eight letters or more; two issuers decide nothing
             for k in keys:
-                starts = [s for s in sec if s.startswith(k + " ")] if len(k) >= 8 else []
+                # only when what follows the name is a general word ("Centrus Energy", "Honeywell International"): "Radiant"
+                # is not Radiant Logistics
+                starts = [s for s in sec if s.startswith(k + " ") and set(s[len(k):].split()) <= _GENERAL_WORDS] if len(k) >= 6 else []
                 if len(starts) == 1:
                     listed = True
                     log(f"    company {name}: the SEC list of tickers has one issuer whose name begins with it ({starts[0]!r}: {sec[starts[0]][:40]})")
         status = clean(p.get("status", ""))
         status = "" if status == "Not stated" or status not in STATUSES else status
+        if keys & _GOVERNMENT:      # a federal body whose bonds are on the SEC's list
+            status = "Government"
         ticker = clean(p["ticker"])
         ticker = ticker if tb.TICKER.fullmatch(ticker) and ticker.upper() not in ("NA", "NONE", "TBD") else ""
+        ticker = re.sub(r"-P[A-Z]?$", "", ticker)      # a preferred share's ticker (PCG-PE) names the company's common one
         # a government body or a state-owned company whose bonds trade (the Tennessee Valley Authority) is not a public
         # company: the SEC list decides only between Public and Private, or where the notes gave no status
         if (listed or ticker) and status in ("Government", "State-owned", "Nonprofit"):
@@ -1666,13 +1709,18 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         elif (listed or ticker) and status != "Public":
             log(f"    company {name}: status {status!r} -> 'Public' ({'the SEC list of tickers has it on an exchange' if listed else 'its ticker ' + ticker + ' is in the SEC list'})")
             status = "Public"
+        elif status == "Public" and not (listed or ticker):
+            # "Public" with no ticker and no issuer on the SEC list is a guess (a run of 6 December gave it to Orano, which
+            # the French state owns): no status is written
+            log(f"    company {name}: status 'Public' with no ticker and no issuer on the SEC list; no status is written")
+            status = ""
         # a line that says only that a page lists the company says nothing of what it does: the row is left out
         if (re.match(r"(?:Listed|Named|Included|Mentioned|Featured|Cited|Appears|Identified|Tracked)\b[^.]{0,40}\b(?:in|among|on|as|by)\b", clean(p["value"]))
                 and len(clean(p["value"]).split()) <= 16) or re.match(r"(?:Not described|No description|Not stated|Nothing)\b", clean(p["value"])):
             log(f"    company {name}: its line says only where it is listed ({clean(p['value'])[:80]!r}); the row is left out")
             continue
         row = {"name": name, "kind": clean(p["kind"]), "ticker": ticker, "metric": clean(p["metric"]) or "Role in the niche",
-               "value": C(p["value"], ids, f"company {name}"), "as_of": clean(p["as_of"]) if re.match(r"\d{4}", clean(p["as_of"])) else "",
+               "value": C(p["value"], ids, f"company {name}"), "as_of": iso_of(p["as_of"]),
                "sources": ids, "status": status}
         if not isinstance(row["value"], str):
             log(f"    company {name}: nothing of its line is in a cited passage; the row is left out")
