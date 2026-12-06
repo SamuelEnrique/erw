@@ -82,3 +82,25 @@ See the session report lines in the chain's own report for the sha and the test 
 
 No site build yet (none before 05:15 UTC on 7 December): the typecheck (`tsc --noEmit`) shows no error in these files;
 its 16 errors are the generated files and Next's route types a fresh worktree lacks (`tsc.out`).
+
+## Tests run (6 December 2026, 22:05 to 22:36 UTC, from this worktree)
+
+- `node scripts/test-battery-aftertax.mjs` (in site/): exit 0, 42 checks, "all passed"; again with no node_modules
+  junction (as the gate and GitHub run it): exit 0 (`test1.out`, `test2_nojunction.out`).
+- `python -m unittest tests.test_session14100`: exit 0, 7 tests, 1 skipped (the freeze list lives in the main checkout's
+  runs/, not here) (`t14100.out`, `t14100b.out`).
+- The 64 test modules that name the battery page, Scenarios.tsx or the methods directory (`narrow.list`): 985 tests,
+  exit 1 on one failure, test_session148's ask-speed node test, whose ask fixtures miss reads ("a read that was not
+  recorded"); it runs only with node_modules present and touches no file of this branch (`narrow.out`, `askspeed.out`).
+- The other 275 modules that name the battery or docs/methods: exit 1 on three failures, none in a file of this branch:
+  test_session7601_map (the map's views, 122 against 123) and test_session8430_supply_regions (two checks of that page's
+  own section) (`broad.out`).
+
+## To finish (after 05:00 UTC on 7 December; builds only after 05:15 UTC, under the build lock)
+
+1. `git fetch -q origin && git merge origin/main` in this worktree; rerun the two commands above.
+2. Copy `site/.env.local` into the worktree, `npm ci` in site/, then under `scripts/buildlock.py acquire s141-tax` run
+   one site build and release; open `/cost-of-power/battery` with the internal cookie and check the panel under "Is it
+   worth building?" (enter a state rate, a construction year and a credit price; the year table and the grid appear).
+3. Land through a `task/` branch by the chain's landing desk, with rule 8's snapshots (the battery page is not among the
+   29 pages the snapshot reads, and the panel draws nothing without the internal cookie).
