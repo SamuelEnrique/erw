@@ -392,6 +392,7 @@ function Pipeline({ r, ctx }: { r: Report; ctx: Ctx }) {
 function Capital({ r, ctx }: { r: Report; ctx: Ctx }) {
   const rounds = arr(r.capital?.rounds);
   if (!rounds.length && !asText(r.capital?.fact).text) return <Nothing />;
+  const words = isMarket(r);
   return (
     <>
       <Fact t={r.capital?.fact} ctx={ctx} />
@@ -399,7 +400,10 @@ function Capital({ r, ctx }: { r: Report; ctx: Ctx }) {
         <Table min={860} head={<><th className={`${TH} pl-1`}>Date</th><th className={TH}>Company</th><th className={TH}>Round</th><th className={TH}>Amount</th><th className={TH}>Investors</th></>}>
           {rounds.map((x, i) => (
             <tr key={i} className="border-b border-rule/70">
-              <td className={`${TD} whitespace-nowrap pl-1 tabular-nums`}><CellView cell={x?.date} ctx={ctx} /></td>
+              {/* session 14502: in a report of the market research a date at its source's precision is read in words
+                  ("2025-11" as "Nov 2025", a day as "14 Nov 2025"); a bare year, any other text and a placeholder are
+                  drawn as they were, and so is every cell of a run written before 9 October 2026 */}
+              <td className={`${TD} whitespace-nowrap pl-1 tabular-nums`} data-capital-date={typeof x?.date === "string" ? x.date : undefined}>{words && typeof x?.date === "string" ? whenWords(x.date) : <CellView cell={x?.date} ctx={ctx} />}</td>
               <th scope="row" className={`${TD} text-left font-semibold`}>{str(x?.company)}<Src ids={x?.sources} ctx={ctx} /></th>
               <td className={TD}>{str(x?.kind)}</td>
               <td className={`${TD} tabular-nums`}><CellView cell={oneAmount(x?.amount)} ctx={ctx} /></td>
@@ -412,9 +416,44 @@ function Capital({ r, ctx }: { r: Report; ctx: Ctx }) {
   );
 }
 
+/** Session 14502 (a report written from 6 December 2026): the latest announced funding round of a company of the
+ * Companies tab. A string is shown as the report gives it, with the row's sources (the round has none of its own); a
+ * Missing as its placeholder; nothing given reads "not applicable" for a listed company and "not disclosed" otherwise. */
+function RoundCell({ p, ctx }: { p: Report["incumbents"]["players"][number]; ctx: Ctx }) {
+  const round = p?.round;
+  if (isMissing(round)) return <CellView cell={round} ctx={ctx} />;
+  const words = str(round);
+  if (words) return <>{words}<Src ids={p?.sources} ctx={ctx} /></>;
+  return /^public$/i.test(str(p?.status).trim())
+    ? <Gap words="not applicable" why="A company listed on an exchange: the report gives it no funding round." kind="not_held" />
+    : <Gap words="not disclosed" why="No cited source gives a funding round for this company." kind="not_disclosed" />;
+}
+
 function Incumbents({ r, ctx }: { r: Report; ctx: Ctx }) {
   const ps = arr(r.incumbents?.players);
   if (!ps.length && !asText(r.incumbents?.fact).text) return <Nothing />;
+  // session 14502: a report whose companies carry a status (written from 6 December 2026) draws Company, Status, Role in
+  // the niche, Latest round, As of, and no longer the column "Measure", which held one constant; a report written
+  // before carries no status and is drawn exactly as it was
+  const withStatus = ps.some((p) => typeof p?.status === "string");
+  if (ps.length && withStatus) {
+    return (
+      <>
+        <Fact t={r.incumbents?.fact} ctx={ctx} />
+        <Table min={900} head={<><th className={`${TH} pl-1`}>Company</th><th className={TH}>Status</th><th className={TH}>Role in the niche</th><th className={TH}>Latest round</th><th className={TH}>As of</th></>}>
+          {ps.map((p, i) => (
+            <tr key={i} className="border-b border-rule/70" data-player={str(p?.name)} data-player-status={str(p?.status)}>
+              <th scope="row" className={`${TD} pl-1 text-left font-semibold`}>{str(p?.name)}{str(p?.ticker) ? <span className="ml-1.5 font-mono text-xs font-normal text-muted">{str(p?.ticker)}</span> : null}<Src ids={p?.sources} ctx={ctx} /></th>
+              <td className={`${TD} whitespace-nowrap`}>{str(p?.status).trim() || <Gap words="not stated" why="No cited source says whether the company is public or private." kind="not_held" />}</td>
+              <td className={`${TD} max-w-[26rem]`}><CellView cell={sameAs(p?.value, ps.slice(0, i).map((q) => q?.value))} ctx={ctx} /></td>
+              <td className={`${TD} max-w-[22rem]`} data-player-round="1"><RoundCell p={p} ctx={ctx} /></td>
+              <td className={`${TD} whitespace-nowrap text-xs text-muted`}>{whenWords(str(p?.as_of))}</td>
+            </tr>
+          ))}
+        </Table>
+      </>
+    );
+  }
   return (
     <>
       <Fact t={r.incumbents?.fact} ctx={ctx} />
@@ -437,17 +476,37 @@ function Incumbents({ r, ctx }: { r: Report; ctx: Ctx }) {
 
 function Risks({ r, ctx }: { r: Report; ctx: Ctx }) {
   const rs = arr(r.risks);
-  if (!rs.length) return <Nothing />;
+  // session 14502 (a report written from 6 December 2026): the open questions under the table, each with its one line
+  // and its sources; a report written before holds none and is drawn as it was
+  const qs = arr(r.open_questions).filter((q) => str(q?.question).trim());
+  if (!rs.length && !qs.length) return <Nothing />;
   return (
-    <Table min={820} head={<><th className={`${TH} pl-1`}>Risk</th><th className={TH}>How</th><th className={TH}>Not known</th></>}>
-      {rs.map((x, i) => (
-        <tr key={i} className="border-b border-rule/70">
-          <th scope="row" className={`${TD} max-w-[18rem] pl-1 text-left font-semibold`}>{str(x?.risk)}<Src ids={x?.sources} ctx={ctx} /></th>
-          <td className={`${TD} max-w-[26rem]`}>{str(x?.how)}</td>
-          <td className={`${TD} max-w-[22rem] text-muted`}>{str(x?.not_known)}</td>
-        </tr>
-      ))}
-    </Table>
+    <>
+      {rs.length ? (
+        <Table min={820} head={<><th className={`${TH} pl-1`}>Risk</th><th className={TH}>How</th><th className={TH}>Not known</th></>}>
+          {rs.map((x, i) => (
+            <tr key={i} className="border-b border-rule/70">
+              <th scope="row" className={`${TD} max-w-[18rem] pl-1 text-left font-semibold`}>{str(x?.risk)}<Src ids={x?.sources} ctx={ctx} /></th>
+              <td className={`${TD} max-w-[26rem]`}>{str(x?.how)}</td>
+              <td className={`${TD} max-w-[22rem] text-muted`}>{str(x?.not_known)}</td>
+            </tr>
+          ))}
+        </Table>
+      ) : null}
+      {qs.length ? (
+        <section className={rs.length ? "mt-6" : undefined} data-open-questions={qs.length}>
+          <H2>Open questions</H2>
+          <ul className="m-0 max-w-4xl list-none p-0 text-sm">
+            {qs.map((q, i) => (
+              <li key={i} className="border-b border-rule/70 py-1.5" data-open-question="1">
+                <span className="font-semibold">{str(q?.question)}</span>
+                <Fact t={q?.why} ctx={ctx} className="m-0 mt-0.5" />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+    </>
   );
 }
 
@@ -487,11 +546,27 @@ function Timing({ r, ctx }: { r: Report; ctx: Ctx }) {
   const t = r.timing;
   if (!t) return <p className="text-sm text-muted" data-thesis-empty="1">This run was written before the Timing tab existed.</p>;
   const ev = arr(t.evidence);
+  // session 14502 (a report written from 6 December 2026): what changed in the last twelve months, in the order the
+  // report gives it (newest first), each with its date in words and its sources; absent on a report written before
+  const changed = arr(t.changed).filter((c) => asText(c?.text).text);
   return (
     <>
       <p className="mb-2 text-sm" data-timing={str(t.stage)}><span className="border border-accent px-1.5 py-0.5 text-xs font-semibold text-accent">{TIMING_WORDS[str(t.stage)] ?? str(t.stage)}</span></p>
       <Fact t={t.text} ctx={ctx} />
       {ev.length ? <><H2>Evidence</H2><ul className="max-w-4xl list-disc pl-5 text-sm">{ev.map((e, i) => <li key={i}><Fact t={e} ctx={ctx} className="" /></li>)}</ul></> : null}
+      {changed.length ? (
+        <section className="mt-5" data-timing-changed={changed.length}>
+          <H2>The last twelve months</H2>
+          <ol className="m-0 max-w-4xl list-none p-0 text-sm">
+            {changed.map((c, i) => (
+              <li key={i} className="grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-3 border-b border-rule/70 py-1.5" data-changed={str(c?.date)}>
+                <span className="whitespace-nowrap text-xs tabular-nums leading-5 text-muted">{whenWords(str(c?.date))}</span>
+                <Fact t={c?.text} ctx={ctx} className="m-0" />
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
     </>
   );
 }
