@@ -70,7 +70,7 @@ function readsMethod(r: string): string | null {
 }
 const READS_COLUMNS: CostColumn[] = [
   { key: "table", label: "Table" },
-  { key: "report", label: "Publisher and report" },
+  { key: "read", label: "Last read" },   // session 14000: the mockup's column; the report, the same for each, is said once under the table
   { key: "kind", label: "Kind" },
 ];
 
@@ -143,10 +143,16 @@ export default async function Data() {
     const kind = r.derived === "yes" ? "Derived" : "Source";
     return { key: name, cells: {
       table: <a href={`#${name}`} className="font-mono text-[13px] font-normal">{name}</a>,
-      report: src ? `${src.publisher}. ${readsReport(src.report)}` : <span className="font-mono text-xs">{r.source_report}</span>,
+      read: r.last_run ? new Date(r.last_run).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : <span className="text-muted">not stated</span>,
       kind: method ? <Link href={`/data/methods/${method}`}>{kind}</Link> : <span className="text-muted">{kind}</span>,
     } };
   }) : [];
+  // the publisher and report of each, said once: the three Datacenters tables share one (the cost-of-power method)
+  const dcReports = dcTool && cat.ok ? [...new Set(dcTool.tables.map((name) => {
+    const r = cat.data.find((x) => x.table_name === name)!;
+    const src = DOCS.sources.find((x) => x.source === r.source_report);
+    return src ? `${src.publisher}. ${readsReport(src.report)}` : r.source_report ?? "";
+  }).filter(Boolean))] : [];
   return (
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
@@ -181,7 +187,7 @@ export default async function Data() {
         <section aria-label="What Datacenters reads" className="mb-8" data-data-reads={dcRows.length}>
           <h2 className="mb-2 font-serif text-[22px] font-semibold text-ink">What <Link href={dcTool.href}>{dcTool.label}</Link> reads, and where it comes from</h2>
           <CostTable caption="What Datacenters reads" columns={READS_COLUMNS} rows={dcRows}
-            source={<>A source table holds a publisher&apos;s own figures in the ERW&apos;s shape. A derived table is computed from source
+            source={<>{dcReports.length ? <>Where they come from: {dcReports.join("; ")}. </> : null}A source table holds a publisher&apos;s own figures in the ERW&apos;s shape. A derived table is computed from source
               tables, and its method note says how. Source: the tables the {dcTool.label} page names, the ERW&apos;s catalogue of its own
               tables and its source registry.</>} />
         </section>
