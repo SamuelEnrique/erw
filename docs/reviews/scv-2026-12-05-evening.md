@@ -18,7 +18,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L30 landed (`46d8989c4`, deployed 21:42 PST): Thesis closing folds, the Data page's "What Datacenters reads" table. Snapshot of the 29 live pages: no difference.
 - L31 landed (`ba90f3aa5`, deployed 22:24 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer. Snapshot of the 29 live pages: no difference.
 - L32 landed (`f5e70f320`, deployed 23:01 PST): three cold-read fixes on `/ask`, `/data`, `/about`. Snapshot of the 29 live pages: no difference.
-- L33 (gating since 22:37 PST): the Grid mix's older hour explained; `/start` names the load zone in words.
+- L33 landed (`63105bbd6`, deployed 23:36 PST): the Grid mix's older hour explained; `/start` names the load zone in words. Snapshot of the 29 live pages: no difference.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the build of L28 to L31 (live data): the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/start`, `/ask`, `/research`, `/about` and `/data` show no held-grid or storage word. Held-grid names remain where your 4 December ruling keeps them: EIA's rows on the Grid pages and All grids' "license needed" rows.
 
@@ -137,9 +137,9 @@ L32 fixes three of its findings: the stored Ask answer's file path moves into a 
 
 Its other findings, as questions:
 1. All grids: 29 of 48 rows read "license needed" or "paused", and the wide tables clip at the right edge. Show the 19 priced rows first and fold the held grids into one line? Default: no, not before Sunday (your 4 December ruling keeps those rows; the page carries the most tests).
-2. ERCOT's Grid page: demand and the mix showed two hours under two headings. Done in L33 (gating): when the mix's hour is older, one line under its heading says it is read from EIA's table of generation by fuel, whose newest hour comes later. ![ercot](scv-2026-12-05-evening/gridmix_ercot_after3.jpg) Keep? Default: yes.
+2. ERCOT's Grid page: demand and the mix showed two hours under two headings. Done in L33: when the mix's hour is older, one line under its heading says it is read from EIA's table of generation by fuel, whose newest hour comes later. ![ercot](scv-2026-12-05-evening/gridmix_ercot_after3.jpg) Keep? Default: yes.
 3. Research's library titles ("TILL QUEUE DO US PART") hide the finding. Plain claims as titles? Default: no (the cards' own titles, as you approved them).
-4. Jargon on first screens ("LZ_NORTH", "HB_HUBAVG", "Gravity"). Done in L33 (gating) on `/start` only: "the North load zone (LZ_NORTH) in ERCOT", from the Datacenters index's own name; the CAISO and SPP hubs have no name there and keep their codes. ![start](scv-2026-12-05-evening/start_after3.jpg) Name the hubs and "Gravity" in words too, next session? Default: yes.
+4. Jargon on first screens ("LZ_NORTH", "HB_HUBAVG", "Gravity"). Done in L33 on `/start` only: "the North load zone (LZ_NORTH) in ERCOT", from the Datacenters index's own name; the CAISO and SPP hubs have no name there and keep their codes. ![start](scv-2026-12-05-evening/start_after3.jpg) Name the hubs and "Gravity" in words too, next session? Default: yes.
 5. The counts appear on `/start`, `/about` and `/data` as four figures in one breath. Keep, as you asked for them? Default: yes.
 
 ## On a phone (390 px), first screens
