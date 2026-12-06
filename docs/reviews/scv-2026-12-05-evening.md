@@ -4,7 +4,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 
 ## In short
 
-- Seven landings tonight (L27 to L33; L34 gating), each gated in full and snapshotted: no live page changed beyond L27's expected menu HTML. The site stays private; the reviewer link stays off.
+- Eight landings tonight (L27 to L34), each gated in full and snapshotted: no live page changed beyond L27's expected menu HTML. The site stays private; the reviewer link stays off.
 - Every page you listed is now built to its mockup: `/start` (one answer, today's finding, five tools), the counts from STATUS.md, the six-link menu, Thesis, About, Grid Mix, Ask, Research, Data, All grids.
 - No figure changed. Nothing a reader could reach was removed: it folds or sits behind a tab.
 - 27 yes/no questions below, each with a default that holds if you say nothing. The ones worth your minute: Thesis 3 (new fold wording), All grids in the cold read (1), and the phone menu.
@@ -19,7 +19,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L31 landed (`ba90f3aa5`, deployed 22:24 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer. Snapshot of the 29 live pages: no difference.
 - L32 landed (`f5e70f320`, deployed 23:01 PST): three cold-read fixes on `/ask`, `/data`, `/about`. Snapshot of the 29 live pages: no difference.
 - L33 landed (`63105bbd6`, deployed 23:36 PST): the Grid mix's older hour explained; `/start` names the load zone in words. Snapshot of the 29 live pages: no difference.
-- L34 (gated, every check passed; pushed 00:12 PST): `/start` names the CAISO and SPP hubs in words.
+- L34 landed (`535e61776`, deployed 00:40 PST): `/start` names the CAISO and SPP hubs in words. Snapshot of the 29 live pages: no difference.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the build of L28 to L31 (live data): the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/start`, `/ask`, `/research`, `/about` and `/data` show no held-grid or storage word. Held-grid names remain where your 4 December ruling keeps them: EIA's rows on the Grid pages and All grids' "license needed" rows.
 
@@ -140,7 +140,7 @@ Its other findings, as questions:
 1. All grids: 29 of 48 rows read "license needed" or "paused", and the wide tables clip at the right edge. Show the 19 priced rows first and fold the held grids into one line? Default: no, not before Sunday (your 4 December ruling keeps those rows; the page carries the most tests).
 2. ERCOT's Grid page: demand and the mix showed two hours under two headings. Done in L33: when the mix's hour is older, one line under its heading says it is read from EIA's table of generation by fuel, whose newest hour comes later. ![ercot](scv-2026-12-05-evening/gridmix_ercot_after3.jpg) Keep? Default: yes.
 3. Research's library titles ("TILL QUEUE DO US PART") hide the finding. Plain claims as titles? Default: no (the cards' own titles, as you approved them).
-4. Jargon on first screens ("LZ_NORTH", "HB_HUBAVG", "Gravity"). Done in L33 on `/start` only: "the North load zone (LZ_NORTH) in ERCOT", from the Datacenters index's own name; the CAISO and SPP hubs have no name there and keep their codes. ![start](scv-2026-12-05-evening/start_after3.jpg) L34 (gating) names the hubs the same way: "the SP15 trading hub (TH_SP15_GEN-APND) in CAISO", "the North hub (SPPNORTH_HUB) in SPP". Name "Gravity" in words too, next session? Default: yes.
+4. Jargon on first screens ("LZ_NORTH", "HB_HUBAVG", "Gravity"). Done in L33 on `/start` only: "the North load zone (LZ_NORTH) in ERCOT", from the Datacenters index's own name; the CAISO and SPP hubs have no name there and keep their codes. ![start](scv-2026-12-05-evening/start_after3.jpg) L34 names the hubs the same way: "the SP15 trading hub (TH_SP15_GEN-APND) in CAISO", "the North hub (SPPNORTH_HUB) in SPP". Name "Gravity" in words too, next session? Default: yes.
 5. The counts appear on `/start`, `/about` and `/data` as four figures in one breath. Keep, as you asked for them? Default: yes.
 
 ## On a phone (390 px), first screens
