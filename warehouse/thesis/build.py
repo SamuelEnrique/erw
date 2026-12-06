@@ -88,7 +88,14 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # the second agents' verdicts of 6 December: stock-tip and pitch sites, a blog platform and an encyclopedia
                  # stood as the only source of a round, a status or a figure
                  "newmarketpitch.com", "noreva.ai", "greenstocksresearch.com", "ipo.club", "fool.com", "seekingalpha.com",
-                 "enkiai.com", "dev.to", "medium.com", "substack.com", "wikipedia.org")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
+                 "enkiai.com", "dev.to", "medium.com", "substack.com", "wikipedia.org",
+                 # the verdicts on the final round of 6 December: personal sites, stock-tip letters, content farms and
+                 # round aggregators stood behind a loan total, a company's decision and four funding rounds, where the
+                 # company's release or the established press gives the same fact
+                 "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
+                 "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
+                 "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
+                 "techwiredaily.net", "dopeswagyolo.com", "unite.ai")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires

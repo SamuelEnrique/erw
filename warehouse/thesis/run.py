@@ -810,7 +810,7 @@ class Careful(tb.Researcher):
     on_stage = None      # chain 805: told each stage before it starts (one() writes it into the run's note, for the page)
 
     def guard(self, stage):
-        need = STAGE_USD[stage] if stage in STAGE_USD else MARKET_USD[stage]      # session 169: the market run's stages
+        need = STAGE_USD[stage] if stage in STAGE_USD else (getattr(self, "needs", None) or MARKET_USD)[stage]      # session 169: the market run's stages
         if self.cost + need > self.max_usd:
             raise tb.Budget(f"{stage} needs up to USD {need:.2f} and USD {self.max_usd - self.cost:.4f} is left under the ceiling of USD {self.max_usd:.2f}; not started")
         if self.on_stage is not None:
@@ -964,6 +964,12 @@ REPORT_VERSION = 2
 MARKET_USD = {"market research": 0.30, "market research companies": 0.25, "market structure": 0.13, "market structure rest": 0.14,
               "series pick": 0.04, "market write": 0.10, "policy pick": 0.03}
 MARKET_STAGES = ("market research", "market research companies", "market structure", "market structure rest", "series pick", "market write", "policy pick")
+# Session 14500: a run written from the research earlier runs kept (--research-from). It pays for no first or second
+# reading pass, only for one short pass on what the kept research lacks; its two structure calls read the notes of
+# several runs, so each may cost more than a plain run's. Measured on the runs of 6 December (a structure call about
+# USD 3 a million tokens read and 15 written): three runs' notes and cited sources are about 49,000 tokens read.
+POOLED_USD = {"market research gaps": 0.15, "market structure": 0.27, "market structure rest": 0.24, "series pick": 0.02,
+              "market write": 0.06, "policy pick": 0.03}
 CONNECTOR_NOTE = "Connect PitchBook or Harmonic to fill this"
 COMPANY_COLUMNS = ["Company", "What it sells", "Founders", "Stage", "Raised", "Investors", "Founded", "Location", "Signal", "Source"]
 # The owner: "for the funnel: the MCJ workbook's columns". The workbook is not on this machine (session 169 looked);
@@ -1183,7 +1189,64 @@ def series_words(r, niche, log, tables=()):
     return words[:12], picked
 
 
-def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None):
+MARKET_RESEARCH_GAPS = (
+    "Below are research notes kept from earlier runs on this niche, newest first. Today is {today}. Do not repeat them. With at "
+    "most four searches, find only what they lack, in this order: (1) for each privately held company the notes name with no "
+    "funding round, or with a round cited only to a blog or a list, its latest announced round (name, amount, month, lead "
+    "investors) from the company's own release or the established press; (2) a company the notes call private or planning a "
+    "listing that has since listed, with the exchange, the ticker and the date; (3) what happened in the niche in the last "
+    "sixty days (a licence or permit, a construction start, a loan or award, a round, a listing), each with its day. One search "
+    "can serve several companies (name two or three in it). Cite the page that first reports each fact: the company's "
+    "release, an agency's release or the established press, never a blog, a stock-tip letter or a list of companies. Write "
+    "one short dated passage for each fact found, with its figures exactly as the source gives them, and write nothing about "
+    "a fact you did not find.\n\nThe notes:\n{notes}")
+
+
+def pooled_research(r, paths, log, max_chars=76000):
+    """Session 14500: the research earlier runs of one niche kept (each saved state's notes, and the sources those notes
+    cite with the passages cited from them), read again as one body of notes, newest run first. A source on the blocked
+    list as it stands today is not carried, so a passage cited only to it reaches the writer with no source and is not
+    written. Source ids are numbered again for this run; a run whose notes would pass max_chars is left out whole.
+    Returns (notes, [{run_id, usd, searches}]): the runs whose research the report rests on, with what each cost."""
+    states = sorted((json.load(open(p, encoding="utf-8")) for p in paths), key=lambda st: st.get("run_id", ""), reverse=True)
+    parts, kept, size = [], [], 0
+    for st in states:
+        text = st.get("notes") or ""
+        if not text or size + len(text) > max_chars:
+            log(f"  kept research of run {st.get('run_id')}: left out ({'no notes' if not text else 'the notes would pass the size read in one call'})")
+            continue
+        cited = set(re.findall(r"\bS\d+\b", text))
+        ids, dropped = {}, 0
+        for url, s in st["sources"].items():
+            if s.get("id") not in cited:
+                continue
+            new = None
+            for passage in (s.get("cited") or [None]):
+                new = r.source(url, s.get("title", ""), s.get("page_age", ""), passage)
+            if new is None:
+                dropped += 1
+                continue
+            r.sources[url]["retrieved"] = s.get("retrieved") or r.sources[url]["retrieved"]
+            ids[s["id"]] = new
+
+        def again(m):
+            got = [ids[x] for x in re.findall(r"S\d+", m.group(0)) if x in ids]
+            return f"[{', '.join(dict.fromkeys(got))}]" if got else ""
+        text = re.sub(r"\[\s*S\d+(?:\s*[,;]\s*S\d+)*\s*\]", again, text)
+        day = re.match(r"(\d{4})(\d{2})(\d{2})T", st.get("run_id", ""))
+        parts.append(f"Research kept from the run of {day_words('-'.join(day.groups())) if day else 'an earlier day'} ({st.get('run_id')}):\n{text}")
+        kept.append({"run_id": st.get("run_id"), "usd": round(float(st.get("cost") or 0), 4), "searches": int(st.get("searches") or 0)})
+        size += len(text)
+        log(f"  kept research of run {st.get('run_id')}: {len(text)} characters of notes, {len(ids)} sources carried, {dropped} not carried (blocked today)")
+    if not parts:
+        raise RuntimeError("no kept research could be read: nothing to write a report from")
+    head = (f"These notes are the research of {len(parts)} earlier runs on this niche, newest first. Where two passages differ on one "
+            "fact, the one dated later stands; a count or a status is true as of its passage's date, and an older passage is no "
+            "evidence that something has not happened since.\n\n")
+    return head + "\n\n".join(parts), kept
+
+
+def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=()):
     """The run since session 169. Returns (report, pitchbook_request, key, state)."""
     log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
         f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
@@ -1214,18 +1277,30 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     table_lines = "\n".join(f"{n}: {table_about(n, full=True)}" for n in held)
     near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
                            for i, e in enumerate(near, 1))
-    r.guard("market research")
-    notes = r.research("research: the market", sysm, MARKET_RESEARCH + MARKET_SERIES + near_lines, 8, erw_tools=False, model=SMALL)
-    r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw}      # a paid answer is kept
-    # session 14500: the second pass (the companies' status and latest round, the last twelve months, the open questions)
     today = dt.date.today()
     since = today - dt.timedelta(days=365)
-    r.guard("market research companies")
-    notes2 = r.research("research: companies, the last twelve months, open questions", sysm,
-                        MARKET_RESEARCH_2.format(today=day_words(today.isoformat()), since=day_words(since.isoformat()), notes=notes[:6000]),
-                        8, erw_tools=False, model=SMALL)
-    notes = notes + "\n\nSecond pass (companies, the last twelve months, open questions):\n" + notes2
-    r.partial["notes"] = notes
+    if research_from:
+        # session 14500: the report is written from the research earlier runs of this niche kept (pooled_research), and
+        # one short pass of searches looks only for what that research lacks; no search is paid for twice
+        notes, kept_runs = pooled_research(r, research_from, log)
+        r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw, "research_from": kept_runs}
+        r.guard("market research gaps")
+        notes3 = r.research("research: what the kept research lacks", sysm,
+                            MARKET_RESEARCH_GAPS.format(today=day_words(today.isoformat()), notes=notes), 4, erw_tools=False, model=SMALL)
+        notes = (f"Newest pass ({day_words(today.isoformat())}; where it and an older passage differ on one fact, this pass stands):\n" + notes3
+                 + "\n\n" + notes)
+        r.partial["notes"] = notes
+    else:
+        r.guard("market research")
+        notes = r.research("research: the market", sysm, MARKET_RESEARCH + MARKET_SERIES + near_lines, 8, erw_tools=False, model=SMALL)
+        r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw}      # a paid answer is kept
+        # session 14500: the second pass (the companies' status and latest round, the last twelve months, the open questions)
+        r.guard("market research companies")
+        notes2 = r.research("research: companies, the last twelve months, open questions", sysm,
+                            MARKET_RESEARCH_2.format(today=day_words(today.isoformat()), since=day_words(since.isoformat()), notes=notes[:6000]),
+                            8, erw_tools=False, model=SMALL)
+        notes = notes + "\n\nSecond pass (companies, the last twelve months, open questions):\n" + notes2
+        r.partial["notes"] = notes
     # chain 805: the series the warehouse holds that share words with the niche and the notes, offered before the trends
     # are written, so that a trend is one a real series can draw where the notes support it (the run of 4 December 2026
     # at 09:23 UTC drew none of its five: they were market-report shares no public series measures)
@@ -1237,9 +1312,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "evidence sentences from the notes), and one sentence on the policy that bears on it. "
         # session 14500: the last twelve months and the open questions
         f"In timing's field changed, write what changed in the niche from {day_words(since.isoformat())} to {day_words(today.isoformat())}, "
-        "as the notes give it: at most eight events, newest first, each one sentence with its number as the source gives it, its date "
+        "as the notes give it: at most ten events, newest first, each one sentence with its number as the source gives it, its date "
         "as YYYY-MM (or YYYY-MM-DD) taken from the cited source, and its sources; an event the notes do not date inside that span is "
-        "left out. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
+        "left out, and so is one the notes date by its year alone. Take first the events an investor asks about: a company's listing "
+        "or its largest round, a federal loan or award, a licence or permit, a construction start, a first operation; when the notes "
+        "hold more than ten, the larger and the later stand. An out-of-scope line names a neighbouring subject and why it is left "
+        "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
         + NEUTRAL + HOUSE
         + " Write up to five trends, each about a subject that one of the series listed below measures over the years (the generation, "
@@ -1304,6 +1382,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "(\"LSE: GTC\"). The round's name is the source's own (\"Series B\", \"growth equity\", \"financing\"): never a remark "
         "of yours about it. value says what the company makes or does in the niche, never that a page names or lists it; "
         "a company of which the notes say nothing more than its name is left out. as_of is the date of the newest fact in the row. "
+        "At most eighteen companies (when the notes name more, those the notes say most about, with every private "
+        "venture-backed one that has a round) and at most twelve capital rows (the largest and the latest, private rounds "
+        "among them). Where the notes give a company two rounds, latest_round is the later one; where two sources give one "
+        "round, cite the company's release or the established press before a list or a blog. "
         "Risks: what could go wrong for the market, each cited. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=None)      # session 14500: the run's writer model
     # session 14500 (the owner's word of 6 December 2026: nothing about batteries or storage): a round or a company whose
     # row is about them is left out here, before the writing, so that no sentence is written from it
@@ -1419,7 +1501,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "leave it out; never as today's. Say what kind of thing a series counts (power plants, reactors, utilities' "
         "purchases), so that no reader takes a neighbouring measure for the niche's own. "
         f"Then: timing, two sentences of evidence that the market is {tim['stage']}: the stage is printed beside them, so "
-        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who the "
+        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows: the first on the largest public money (loans, awards), the second on the largest private rounds when the rows hold any, each with its amount and month; incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
         + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}")
@@ -1454,7 +1536,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # listed 22, seven of them notices of one docket, each with a line of judgment words)
         chosen = ask_json(r, "classify: policy actions", "You pick, from a list of policy actions, those that bear directly on a niche, by event_id. "
                           "Pick at most ten, the ones that bear on it most directly, and never two notices of the same docket or project "
-                          "(keep the newest). why_it_matters is at most fourteen words that say what the action does, taken from its title: "
+                          "(keep the newest). why_it_matters is at most sixteen words that say what the action does and to whom (the plant, the company or the rule it names), taken from its title, and never the title's own words in the same order: "
                           "a plain statement, with no word of judgment (signals, demonstrates, momentum, validates, major). Leave fact empty. "
                           "An action bears directly only when it names the niche's own subject: its technology, its product or the rule "
                           "that governs it. An action about a neighbouring technology, another fuel, a single project elsewhere or the "
@@ -1468,6 +1550,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     state = {"run_id": run_id, "niche": niche, "stage": stage, "geography": geography, "model": r.model, "small_model": SMALL, "cost": r.cost, "calls": r.calls,
              "searches": r.searches, "sources": r.sources, "erw": r.erw, "notes": notes, "m1": m1, "m2": m2, "picks": picks, "pulls": pulls,
              "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH}
+    if research_from:
+        state["research_from"] = report["research_from"] = r.partial.get("research_from") or []
     return report, request, key, state
 
 
@@ -1686,7 +1770,7 @@ def table_about(table, full=False):
     return line
 
 
-def no_second_figure(text, s, log, where):
+def no_second_figure(text, s, log, where, every=False, own=None):
     """A drawn Fact without a later sentence that gives another figure for the series' own measure: a number within 5
     percent of the series' latest value, not equal to it at the number's own precision, with one of the series title's
     nouns or its unit just after it (95 operating reactors from the series, then "94 operating commercial reactors"
@@ -1700,7 +1784,7 @@ def no_second_figure(text, s, log, where):
     out = []
     for i, sent in enumerate(sentences(text)):
         twin = None
-        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)(?![\d%])", sent) if i else ():
+        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)(?![\d%])", sent) if (i or every) else ():
             raw = m.group(1).rstrip(",")
             x = float(raw.replace(",", ""))
             places = len(raw.split(".")[1]) if "." in raw else 0
@@ -1708,6 +1792,9 @@ def no_second_figure(text, s, log, where):
             # the series' own value for an earlier period the sentence names ("down 2% from 10,000,000 SWU in 2020") is no
             # second figure: the final round of 6 December lost two such sentences to this rule
             if any(round(float(v), places) == x and str(p)[:4] in sent for p, v in pts[:-1]):
+                continue
+            # read beside another trend's series (every): a value of this trend's own series is its own figure
+            if own and any(v is not None and round(float(v), places) == x for _, v in own["points"]):
                 continue
             if x and abs(x - latest) / abs(latest) <= 0.05 and round(latest, places) != x and not re.match(r"\s*(?:million|billion|trillion|percent)", after) \
                     and ((unit and len(unit) > 1 and re.match(rf"\s*{re.escape(unit)}\b", after)) or any(re.search(rf"\b{w}", after) for w in nouns)):
@@ -1854,6 +1941,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                               "source_line": series_line(s), "source_id": series_ids.get(n, "")}
             item["no_series"] = ""
         trends.append(item)
+    # the verdict on the final round of 6 December: one trend's series said 95 operating reactors and the next trend's
+    # sentence "the 94 licensed reactors". A drawn series' figure stands in every trend, not only its own
+    for item in trends:
+        for n2, s2 in series.items():
+            if n2 != item["n"] and s2 and item["fact"]["text"] != "not confirmed":
+                still = no_second_figure(item["fact"]["text"], s2, log, f"trend {item['n']} fact beside trend {n2}'s series", every=True,
+                                         own=series.get(item["n"]))
+                if still != item["fact"]["text"]:
+                    item["fact"] = dict(item["fact"], text=still or "not confirmed")
     log(f"  the literal-number check: {checked['facts']} trend facts, {checked['unconfirmed']} written with a sentence holding a number no source holds (cut)")
     r.checked = checked
     # session 14500 (the owner's bar: every trend has a real number, a chart from a real series and its source): when at
@@ -1979,7 +2075,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             got = p.get("round")
             if not (figure and isinstance(got, str) and figure.group(0).rstrip(".,") in got and tb.corp_keys(row["company"]) & tb.corp_keys(p["name"])):
                 continue
-            lead = re.search(r"\b(?:co-)?led by ([^.;]+)", got)
+            lead = re.search(r"\b(?:(?:co-)?led by|from|with investors including) ([^.;]+)", got)
             if lead and not isinstance(row["investors"], str):
                 row["investors"] = lead.group(1).strip()
                 log(f"    capital {row['company']}: its investors from the company's confirmed round ({row['investors'][:60]!r})")
@@ -1989,6 +2085,17 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 log(f"    capital {row['company']}: its date from the company's confirmed round ({row['date']})")
     # the owner's bar: each company with its true status. With six or more whose status a source or the SEC's list
     # gives, a company left without one is not shown.
+    # the verdict on the final round of 6 December: Global Laser Enrichment's row said "jointly-controlled venture between
+    # Silex (51%) and Cameco (49%)" and had no status. A row's own confirmed line states it: a venture two companies own
+    # is privately held; a company another owns is a subsidiary
+    for p in players:
+        line = f"{p.get('kind') or ''} {p['value'] if isinstance(p.get('value'), str) else ''}"
+        if not p["status"] and re.search(r"\bjoint(?:ly)?[- ](?:controlled |owned )?venture\b|\bjointly owned\b", line, re.I):
+            p["status"] = "Private"
+            log(f"    company {p['name']}: no status given; its own line says a joint venture: Private")
+        elif not p["status"] and re.search(r"\b(?:subsidiary|unit|division|affiliate) of\b|\bwholly[- ]owned by\b", line, re.I):
+            p["status"] = "Subsidiary"
+            log(f"    company {p['name']}: no status given; its own line names its owner: Subsidiary")
     if sum(1 for p in players if p["status"]) >= 6:
         for p in [p for p in players if not p["status"]]:
             log(f"    company {p['name']}: no source states its status; the row is left out")
@@ -2049,13 +2156,16 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not date or not in_last_year(date, today):
             log(f"    last twelve months: the date {clean(e.get('date', ''))!r} is in no cited passage inside the span; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
+        if re.fullmatch(r"\d{4}", date):      # the verdict on the final round: the list ended "2026: ..." with no month
+            log(f"    last twelve months: an event dated by its year alone ({date}) is left out: {clean(e.get('what', ''))[:100]!r}")
+            continue
         if what["text"] and what["text"] != "not confirmed":
             changed.append({"date": date, "text": what})
     changed.sort(key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])]),
-              "changed": changed[:8]}
+              "changed": changed[:10]}
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
@@ -2290,7 +2400,8 @@ def one(conn, run_id, niche, stage, geography, args, log):
     elif conn is not None:
         cap = min(cap, DAY_USD - spent_today(conn))
     market = not COMPANY_SEARCH and not args.landscape_from and not args.landscape_only      # session 169
-    first = (sum(MARKET_USD[k] for k in MARKET_STAGES) if market else
+    pooled = list(getattr(args, "research_from", None) or [])
+    first = (sum(POOLED_USD.values()) if market and pooled else sum(MARKET_USD[k] for k in MARKET_STAGES) if market else
              STAGE_USD["landscape"] + STAGE_USD["structure landscape"] + (0 if args.landscape_from else STAGE_USD["research a"] + STAGE_USD["structure a"]))
     if cap < first:          # a run that cannot reach its landscape is not started: nothing is spent on a report that cannot be written
         if conn is not None:
@@ -2301,6 +2412,8 @@ def one(conn, run_id, niche, stage, geography, args, log):
     in_bucket, handle = False, None
     try:
         r = Careful(log, cap)
+        if market and pooled:
+            r.needs = POOLED_USD
         if conn is not None:      # chain 805: the stage reached, for the page's progress line (site/lib/thesis/progress.ts)
             r.on_stage = lambda stage: conn.execute("update public.thesis_runs set note = %s where run_id = %s and status = 'running'",
                                                     (f"stage: {stage}", run_id))
@@ -2327,7 +2440,7 @@ def one(conn, run_id, niche, stage, geography, args, log):
         if market:          # session 169: the market research; no company search, no tie checks, no page fetch
             report, request, key, state = execute_market(r, run_id, niche, stage, geography, log,
                                                          series_count=sr.Count(getattr(args, "series_count_file", None), getattr(args, "series_cap", None) or sr.MAX_REQUESTS_RUN),
-                                                         raw_dir=getattr(args, "raw_dir", None))
+                                                         raw_dir=getattr(args, "raw_dir", None), research_from=pooled)
         else:
             report, request, key, state = execute(r, run_id, niche, stage, geography, log, searches=args.searches, landscape_from=landscape_from, retrend=args.retrend, landscape_only=args.landscape_only,
                                                   evidence_path=handle, fetch=fetch)
@@ -2420,6 +2533,8 @@ def main(argv=None):
     ap.add_argument("--raw-dir", help="keep each page as received (bytes) in this folder, named by its SHA-256")
     ap.add_argument("--in-dir", help="read the warehouse's tables from this folder instead of warehouse/output")
     ap.add_argument("--series-count-file", help="session 169: a file holding the series requests a session has made, raised by this run")
+    ap.add_argument("--research-from", nargs="+", metavar="STATE.json",
+                    help="session 14500: write the report from the research these saved runs of the niche kept, and search only for what it lacks")
     ap.add_argument("--series-cap", type=int, help=f"session 169: the ceiling of series requests (default {sr.MAX_REQUESTS_RUN}, one run's)")
     args = ap.parse_args(argv)
     if args.in_dir:

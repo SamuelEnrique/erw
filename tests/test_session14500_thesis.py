@@ -463,5 +463,86 @@ class Prompts(unittest.TestCase):
         self.assertIn("market research companies", R.MARKET_STAGES)
 
 
+class KeptResearch(unittest.TestCase):
+    """The seventh round (after the second agents' verdicts on the final round): a report written from the research
+    earlier runs of the niche kept (--research-from), and the checks those verdicts asked for. Every passage, address
+    and figure below is written for the test."""
+
+    def _state(self, folder, run_id, notes, sources):
+        import json
+        path = os.path.join(folder, f"{run_id}.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"run_id": run_id, "notes": notes, "sources": sources, "cost": 0.5, "searches": 14}, f)
+        return path
+
+    def test_the_kept_research_of_several_runs_is_read_as_one_body_of_notes(self):
+        class Fake(R.tb.Researcher):
+            def __init__(self):
+                self.sources, self.erw = {}, []
+        said = []
+        with tempfile.TemporaryDirectory() as d:
+            old = self._state(d, "20261206T100000Z-aaaaaa", "Test Reactor Co raised 10 million. [S1] A blog says 99. [S2] Nothing cites this. [S3]", {
+                "https://example.org/release": {"id": "S1", "url": "https://example.org/release", "title": "Release", "page_age": "", "cited": ["raised 10 million"], "retrieved": "2026-12-06"},
+                "https://x.substack.com/p/tips": {"id": "S2", "url": "https://x.substack.com/p/tips", "title": "Tips", "page_age": "", "cited": ["99"], "retrieved": "2026-12-06"},
+                "https://example.org/unused": {"id": "S9", "url": "https://example.org/unused", "title": "Unused", "page_age": "", "cited": [], "retrieved": "2026-12-06"}})
+            new = self._state(d, "20261206T220000Z-bbbbbb", "Test Reactor Co listed on 1 May 2026. [S1, S2]", {
+                "https://example.org/listing": {"id": "S1", "url": "https://example.org/listing", "title": "Listing", "page_age": "", "cited": ["listed on 1 May 2026"], "retrieved": "2026-12-05"},
+                "https://example.org/release": {"id": "S2", "url": "https://example.org/release", "title": "Release", "page_age": "", "cited": ["listed"], "retrieved": "2026-12-06"}})
+            r = Fake()
+            notes, kept = R.pooled_research(r, [old, new], said.append)
+            # the newest run first; its ids are this run's own; a source both runs cite is one source with both passages
+            self.assertLess(notes.index("bbbbbb"), notes.index("aaaaaa"))
+            self.assertIn("listed on 1 May 2026. [S1, S2]", notes)
+            self.assertIn("raised 10 million. [S2]", notes)
+            self.assertEqual(r.sources["https://example.org/release"]["cited"], ["listed", "raised 10 million"])
+            self.assertEqual(r.sources["https://example.org/listing"]["retrieved"], "2026-12-05")      # the day it was read, not today
+            # a blocked host is not carried and its id leaves the notes; a source no passage cites is not carried either
+            self.assertNotIn("https://x.substack.com/p/tips", r.sources)
+            self.assertNotIn("https://example.org/unused", r.sources)
+            self.assertIn("A blog says 99. Nothing cites this.", notes.replace("  ", " "))
+            self.assertEqual([k["run_id"] for k in kept], ["20261206T220000Z-bbbbbb", "20261206T100000Z-aaaaaa"])
+            self.assertEqual(kept[0], {"run_id": "20261206T220000Z-bbbbbb", "usd": 0.5, "searches": 14})
+            self.assertIn("the one dated later stands", notes)
+            # a run whose notes would pass the size is left out whole
+            notes2, kept2 = R.pooled_research(Fake(), [old, new], said.append, max_chars=60)
+            self.assertEqual([k["run_id"] for k in kept2], ["20261206T220000Z-bbbbbb"])
+            self.assertNotIn("aaaaaa", notes2)
+
+    def test_a_run_from_kept_research_has_its_own_ceilings(self):
+        self.assertLessEqual(round(sum(R.POOLED_USD.values()), 2), 0.80)
+        self.assertNotIn("market research", R.POOLED_USD)
+        self.assertNotIn("market research companies", R.POOLED_USD)
+        self.assertIn("market research gaps", R.POOLED_USD)
+        r = R.Careful.__new__(R.Careful)
+        r.cost, r.max_usd, r.on_stage, r.needs = 0.60, 0.80, None, R.POOLED_USD
+        r.guard("market write")                                   # 0.60 and 0.06 fit under 0.80
+        with self.assertRaises(R.tb.Budget):
+            r.guard("market structure")                           # 0.60 and 0.27 do not
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            text = f.read()
+        for words in ('ap.add_argument("--research-from", nargs="+"', "research_from=pooled", 'state["research_from"] = report["research_from"]',
+                      "find only what they lack", "never the title's own words in the same order", "one the notes date by its year alone",
+                      "At most eighteen companies"):
+            self.assertIn(words, text, words)
+
+    def test_a_drawn_series_figure_stands_in_every_trend(self):
+        reactors = {"title": "reactors operating, United States", "unit": "count", "points": [["2025-01-01", 94.0], ["2026-01-01", 95.0]]}
+        other = "Nuclear plants generated 780,000,000 MWh in 2025. The 94 licensed reactors at 54 sites generate about 20% of the nation's electricity."
+        self.assertEqual(R.no_second_figure(other, reactors, log, "trend 3 fact beside trend 2's series", every=True),
+                         "Nuclear plants generated 780,000,000 MWh in 2025.")
+        # a first sentence is read too, and a value of the trend's own series is its own figure, never a second one
+        self.assertEqual(R.no_second_figure("The 94 licensed reactors run at 54 sites.", reactors, log, "x", every=True), "")
+        total = {"title": "enrichment purchased, total", "unit": "SWU", "points": [["2024-01-01", 15200000.0], ["2025-01-01", 12700000.0]]}
+        foreign = {"title": "enrichment of foreign origin", "unit": "SWU", "points": [["2024-01-01", 12300000.0], ["2025-01-01", 9800000.0]]}
+        mine = "US reactor owners bought 9,800,000 SWU of enrichment of foreign origin in 2025, down 20% from 12,300,000 SWU in 2024."
+        self.assertEqual(R.no_second_figure(mine, total, log, "trend 1 fact beside trend 2's series", every=True, own=foreign), mine)
+
+    def test_low_trust_hosts_of_the_final_round_are_blocked(self):
+        for host in ("karmactive.com", "brownstoneresearch.com", "fusionbenchmark.com", "smrintel.com", "venturecapitaltracker.com", "valueaddvc.com"):
+            self.assertTrue(R.tb.blocked_host(f"https://www.{host}/a-page"), host)
+        for host in ("businesswire.com", "ans.org", "energy.gov", "bloomberg.com", "powermag.com", "world-nuclear-news.org"):
+            self.assertFalse(R.tb.blocked_host(f"https://www.{host}/a-page"), host)
+
+
 if __name__ == "__main__":
     unittest.main()
