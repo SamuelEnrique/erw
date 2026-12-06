@@ -5,7 +5,7 @@
 // region the index holds.
 import { Brand } from "@/components/Brand";
 import { Related } from "@/components/Related";
-import { ToolHeader, ToolPage } from "@/components/tool/ToolPage";
+import { ToolPage } from "@/components/tool/ToolPage";
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { ToolTabs } from "@/components/tool/Choose";
 import { Fold, ViewTabs } from "@/components/look";   // chain 800 (the Grid's look B, session 13041)
@@ -81,16 +81,32 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
     <Brand>
       <ToolPage>
         <div data-grid-tool="region" data-grid-region={code} data-grid-tool-view={view}>
-          <ToolHeader crumb="The grid" title={`${region.name}: an EIA region`}
-            lead={<>{LEAD[view](region)}{fresh ? <> <span title="Until the whole country's files (19 November 2026) the site drew the seven grids and the Lower 48. None of the seven grids is among this region's balancing authorities." className="cursor-help border-b border-dotted border-muted" data-region-new="1">None of the seven grids is among its balancing authorities.</span></> : null}</>} />
+          {/* session 14000 (look B, the mockup "GridMix"): the frame the grid's page now draws (app/grid/page.tsx): the
+              title and the four views on one row, the region's lead under it (not in the mockup, kept as it was, it
+              carries the region's own note), then the grid and the region on one fog row */}
+          <header className="mb-6 border-b border-rule pb-[18px]" data-grid-head={view}>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3">
+              <h1 className="m-0 font-serif text-3xl font-semibold leading-tight text-ink sm:text-[38px]">{`${region.name}: an EIA region`}</h1>
+              <div className="[&_a]:px-0 [&_a]:pb-0.5 [&_a]:pt-0 [&_nav]:mb-0 [&_nav]:gap-x-6 [&_nav]:border-b-0 [&_nav]:text-[15px]">
+                <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: regionHref(code, k), on: k === view }))} />
+              </div>
+            </div>
+            <p className="mt-3 max-w-[68ch] text-base leading-relaxed">{LEAD[view](region)}{fresh ? <> <span title="Until the whole country's files (19 November 2026) the site drew the seven grids and the Lower 48. None of the seven grids is among this region's balancing authorities." className="cursor-help border-b border-dotted border-muted" data-region-new="1">None of the seven grids is among its balancing authorities.</span></> : null}</p>
+          </header>
           {/* chain 800 (the Grid's look B, session 13041): the frame the grid's page draws (app/grid/page.tsx): the grids as
               ViewTabs (none current: a region is in view; the held grids not drawn for a reviewer), the regions as one
               Select in a Fold, the tables and licenses in a Fold at the foot; session 13090: as on the grid's page (row
               LA28), the held grids' tabs are left out on the server for a reviewer, where main's merge kept them
               without their long names (G1) */}
-          <div className="mb-4"><ViewTabs label="Grid" current="" reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
-          <RegionSelect index={index} on={code} view={view} alike={alikeOf(index)} />
-          <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: regionHref(code, k), on: k === view }))} />
+          <div className="mb-8 flex flex-wrap items-start gap-x-10 gap-y-1 bg-paper px-5 py-2" data-grid-where="1">
+            <div className="flex flex-wrap items-center gap-x-4 [&_nav]:border-b-0">
+              <span className="text-[13px] font-semibold" aria-hidden="true">Grid</span>
+              <div><ViewTabs label="Grid" current="" reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
+            </div>
+            <div className="min-w-[240px] flex-1 [&_details]:border-y-0 [&>div]:mb-0">
+              <RegionSelect index={index} on={code} view={view} alike={alikeOf(index)} />
+            </div>
+          </div>
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
             <div className="min-w-0">
               {view === "network" ? (

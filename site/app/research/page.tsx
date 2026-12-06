@@ -25,6 +25,8 @@ import { internalView } from "@/lib/researchviewer";
 import { Daily } from "@/components/research/Daily";              // session 12600 (chain 810): one finding a day, in the motion layout
 import { InternalOnly } from "@/components/research/InternalOnly";
 import { Fold as LookFold } from "@/components/look";   // session 14000 (look B, the mockup "Research"): the lead into "Method"
+import { FindPanel, ResearchPanels, ResearchTabs } from "@/components/research/Views";   // session 14000 (look B, the mockup "Research"): Today and Library
+import { gridLabel } from "@/lib/researchrules";
 import { approvedFindings } from "@/lib/daily";
 import { BATTERY, todayPacific } from "@/lib/dailyrules";
 // the motion frame's and the daily finding's styles: imported by the page, so the components draw in Node without them
@@ -172,6 +174,39 @@ export default async function ResearchPage() {
     </div>
   ) : null;
 
+  // session 14000 (look B, the mockup "Research", its "Find a finding" and "From the library"): beside today's finding,
+  // the library's own topics and grids as two choices that open the Library filtered; under it, the library's cards as
+  // one compact table, each title a link to its card in the Library. No figure is in the table: a card's figures stay
+  // on its card, with its source line. A card the library draws in the internal view only is not listed for another
+  // reader, and no held grid is named to one (the library's filter rows keep their own choices, as before).
+  const HELD = new Set(["pjm", "miso", "nyiso", "isone"]);
+  const listed = items.filter((i) => inside || !i.internal);
+  const findTopics = topicChoices.filter((t) => listed.some((i) => i.topics.includes(t.id)) && (inside || t.id !== "batteries"));
+  const findGrids = gridChoices.filter((g) => listed.some((i) => i.grids.includes(g.id)) && (inside || !HELD.has(g.id)));
+  const subtitleOf = Object.fromEntries(cards.map((c) => [c.card_id, c.subtitle]));
+  const fromLibrary = listed.length ? (
+    <section className="mb-10 research-from" aria-labelledby="from-library" data-research-from={listed.length}>
+      <h2 id="from-library" className="mb-3 border-b border-rule pb-1 font-serif text-xl text-accent">From the library</h2>
+      <div className="overflow-x-auto">
+        <table className="research-from-table">
+          <thead>
+            <tr><th scope="col">Finding</th><th scope="col">What it found</th><th scope="col">Grids</th></tr>
+          </thead>
+          <tbody>
+            {listed.map((i) => (
+              <tr key={i.id}>
+                <th scope="row"><a href={`#card-${i.id}`} data-research-from-card={i.id}>{i.title}</a></th>
+                <td>{subtitleOf[i.id]}</td>
+                <td>{i.grids.filter((g) => inside || !HELD.has(g)).map(gridLabel).join(", ")}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-2 text-xs text-muted">Each opens in the Library with its chart, its data and its method.</p>
+    </section>
+  ) : null;
+
   return (
     <Brand>
       <ToolPage>
@@ -182,7 +217,8 @@ export default async function ResearchPage() {
             lead={daily ? undefined : <>
               The findings library: questions put to the warehouse, each answered with one chart, its figures, its tables and
               its data, filed by grid and topic. <Link href={METHOD}>Method note</Link>.
-            </>} />
+            </>}
+            under={daily ? <ResearchTabs /> : undefined} />
           {/* session 13506 (first-visit FR14): the index is drawn only with "The days before it" in it; with two links or
               one it repeats the headings in sight under it */}
           {approvedFindings().filter((f) => f.date <= todayPacific()).length > 1 ? (
@@ -194,19 +230,29 @@ export default async function ResearchPage() {
           </nav>
           ) : null}
 
+          {/* session 14000 (look B, the mockup "Research"): two views, Today and Library, chosen by the tabs beside the
+              title (components/research/Views.tsx); both are sent whole, so nothing in either is lost. Without the daily
+              part there is no Today: the page is the library, as before */}
+          <ResearchPanels today={daily ? (
+            <div className="research-today">
+              <FindPanel topics={findTopics} grids={findGrids} />
+              <div className="research-today-main">
           {/* session 12600 (chain 810): today's finding and the days before it; the approved findings only */}
           {/* session 13503: drawn for a reader only once an approved finding of today or before exists; else the library first */}
           {daily ? <Daily approved={approvedFindings()} built={todayPacific()} /> : null}
-
+          {fromLibrary}
+          {/* session 14000 (look B, the mockup "Research", its fold "Method"): the lead that stood under the title */}
+          {methodFold}
+              </div>
+            </div>
+          ) : null} library={
           <ToolSection title="Findings library" id="library">
             {cards.length === 0 ? (
               <p className="text-sm text-muted" data-finding-cards="0">No card yet: no finding has run (data/findings/ is empty).</p>
             ) : (
               <Library items={items} grids={gridChoices} topics={topicChoices} />
             )}
-          </ToolSection>
-          {/* session 14000 (look B, the mockup "Research", its fold "Method"): the lead that stood under the title */}
-          {methodFold}
+          </ToolSection>} />
 
           {/* session 12600: what the page had before, each part as it was and in the order it had, for the internal view */}
           {/* chain 805 (R1): rendered for the internal view alone, so a reviewer's page and its data carry none of it */}
