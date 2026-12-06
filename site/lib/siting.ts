@@ -299,8 +299,8 @@ export function pricedRows(dc: DC, f: Files): { rows: Row[]; grids: string[] } {
   return { rows, grids: GRID_ORDER.filter((g) => rows.some((r) => r.grid === g)) };
 }
 /** Ruling B2 (Samuel, 6 December 2026, the view the Stanford committee's reviewers read): the hub table draws a grid whose
- * prices are held (its rows carry `blank`) as ONE row reading "license needed", in place of one row a hub or zone. The
- * row draws no figure in any column; its name opens why on hover. Id `<grid>:grid`, as PJM's one row was already. */
+ * prices are held (its rows carry `blank`) as ONE row reading "license needed" beside its name, in place of one row a
+ * hub or zone. The row draws no figure in any column; the words open why on hover. Id `<grid>:grid`, as PJM's was. */
 export const HELD_ROW_WORDS = "license needed";
 export function heldGridRows(rows: Row[]): Row[] {
   return GRID_ORDER.flatMap((grid): Row[] => {

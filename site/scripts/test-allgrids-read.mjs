@@ -59,14 +59,14 @@ const dflt = M.inputsFrom({ grid: "ercot", region: "LZ_WEST" });
 ok(dflt.buy === "rt", "\"Your load\" opens on real time, which is why the tab names each market in its own column's head (row 3)");
 
 // ---- cases 2 and 4: 500 MW in Dominion's Virginia, 1 GW in AEP's Ohio: PJM is one row
-// Ruling B2 (Samuel, 6 December 2026, the reviewer view): a held grid is one row reading "license needed" across the
-// columns, with no figure and no cell of its own; until then PJM's row drew its utility, connect and carbon cells, and
+// Ruling B2 (Samuel, 6 December 2026, the reviewer view): a held grid is one row reading "license needed" beside its
+// name, the columns empty, no figure; until then PJM's row drew its utility, connect and carbon cells, and
 // each other held grid one row a hub or zone. The rules of PJM stay reachable under the tab (the panel below).
 const pj = tab("view=allgrids&mw=500&llrow=pjm:grid");
 const pjm = rowOf(pj, "pjm:grid");
 const inPjm = L.largeLoadStat(file, "largeload|rules|grid|pjm");
 const pjmTr = (pj.match(/<tr[^>]*data-allgrids-row="pjm:grid"[^>]*>[\s\S]*?<\/tr>/) ?? [""])[0];
-ok(pjm && Object.keys(pjm).join() === "held" && words(pjm.held) === "license needed" && !/data-check=/.test(pjmTr), "ruling B2: PJM is one held row, license needed across the columns, no figure");
+ok(pjm && Object.keys(pjm).join() === "held" && words(pjm.held) === "" && words(pjmTr) === "PJM license needed" && !/data-check=/.test(pjmTr), "ruling B2: PJM is one held row, license needed beside its name, no figure");
 for (const [tag, html] of [["by name", gw], ["by carbon, smallest first", tab("view=allgrids&sort=carbon&dir=asc")]]) {
   const flags = [...html.matchAll(/<tr[^>]*data-allgrids-row="[^"]+"([^>]*)>/g)].map((m) => /data-allgrids-heldgrid=/.test(m[1]));
   const grids = [...html.matchAll(/data-allgrids-heldgrid="([^"]+)"/g)].map((m) => m[1]);
