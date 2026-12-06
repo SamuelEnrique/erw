@@ -62,3 +62,23 @@ Tax treatment now (chain 795, decided 29 November 2026):
 - `site/app/cost-of-power/battery/AfterTax.tsx`: the internal-view panel, drawn only when the page's `internal` is true.
 
 See the session report lines in the chain's own report for the sha and the test exit codes.
+
+## Done on this branch (6 December 2026, 22:00 to 22:20 UTC)
+
+1. `site/lib/battery/aftertax.ts`: the 48E credit (6 or 30 percent, energy community and domestic content adders of 2 or
+   10 points, the phase-out of 48E(e) from the applicable year 2032), the basis cut by half the credit (50(c)(3)), the
+   sale under 6418 at a price the reader enters, a claim by a tax-paying owner or carried by a standalone project within
+   38(c)(1) for 22 years (39(a)(4)); MACRS computed from 168(b) and (d)(1) for 5, 7, 15 and 20 years with the bonus of
+   168(k) (100 percent since Pub. L. 119-21 for property acquired after 19 January 2025) and its election out; the
+   remaining basis deducted at the end of the life (165(a)); a state rate (no default) deducted federally (164(a)(3)),
+   with or without the federal bonus; losses used as they arise or carried at the 80 percent limit (172(a)(2)); debt by
+   the scenario's share or sized on contracted cash by a coverage target (sculpted or level, optional cap); augmentation
+   capitalized or expensed. Outputs: NPV, IRR, payback, coverage, every year's lines, a grid of capex by adders by price.
+2. `site/scripts/test-battery-aftertax.mjs`: 43 checks, hand-worked; the page's own flows reproduced as a special case.
+3. `tests/test_session14100.py`, `docs/methods/battery_after_tax.md`.
+4. `site/app/cost-of-power/battery/AfterTax.tsx`, drawn by `page.tsx` only when `internal` is true; `Scenarios.tsx`
+   exports its `useBattery` hook (one word). Neither file is in the reviewer freeze list; the battery page is shut to a
+   reviewer by `NEVER` (lib/reviewer.ts), and so is the new note (`/data/methods/battery_after_tax` matches `batter`).
+
+No site build yet (none before 05:15 UTC on 7 December): the typecheck (`tsc --noEmit`) shows no error in these files;
+its 16 errors are the generated files and Next's route types a fresh worktree lacks (`tsc.out`).
