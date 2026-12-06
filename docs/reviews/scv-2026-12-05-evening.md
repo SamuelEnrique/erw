@@ -84,6 +84,13 @@ Questions:
 Questions:
 1. Fold the table to the mockup's five columns (the rest one click away)? Default: no, not before Sunday.
 
+## Datacenters (`/cost-of-power`), not on tonight's list
+
+- Its mockup ends after "What it costs" with four folds (assumptions, each month, Texas delivery, method). The page draws five more sections open below that (how often power was scarce, how clean, how soon, which option is better, what matters most): about 7,600 px at 1280.
+
+Questions:
+1. Fold those five sections under "What it costs", each a Fold that states its answer, as the mockup's folds do? Default: no, not before Sunday (it is the page with the most tests pinned to its layout).
+
 ## Found, left as it is
 
 - SPP's Grid page shows "storage" once to a reviewer: the news outlet "Energy-Storage.news" in `datacenter_facilities`' source list, new in the live data. A publisher's name, as your question 20 (default keep).
