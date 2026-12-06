@@ -2,6 +2,13 @@
 
 Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are a reviewer's first screen at 1280 px, from local builds with the reviewer link on (before: main at 17:50 PST; after: the branch as gated). Your earlier page, [`scv-2026-12-04.md`](scv-2026-12-04.md), still holds the reviewer link's steps.
 
+## In short
+
+- Seven landings tonight (L27 to L33), each gated in full and snapshotted: no live page changed beyond L27's expected menu HTML. The site stays private; the reviewer link stays off.
+- Every page you listed is now built to its mockup: `/start` (one answer, today's finding, five tools), the counts from STATUS.md, the six-link menu, Thesis, About, Grid Mix, Ask, Research, Data, All grids.
+- No figure changed. Nothing a reader could reach was removed: it folds or sits behind a tab.
+- 27 yes/no questions below, each with a default that holds if you say nothing. The ones worth your minute: Thesis 3 (new fold wording), All grids in the cold read (1), and the phone menu.
+
 ## Where it stands
 
 - L27 landed (`bc53ce78a`, deployed 19:17 PST): `/start`, the counts, the six-item menu, Research, Grid Mix, findings 1 to 14, question 15, questions 13, 16, 18.
