@@ -8,7 +8,8 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L27's snapshot of the 29 live pages: 348 differences, all one change, expected: the menu in the HTML every browser first receives (12 lines a page) is now the reviewer's six links, where it was the filtered dropdowns; since session 12210 that HTML always carries the reviewer's menu, so no battery or game name is in it. A visitor's browser shows no menu link, before and after (checked on `/demos` and `/`).
 - L28 landed (`1942a9a89`, deployed 20:22 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title. Snapshot of the 29 live pages: no difference.
 - L29 landed (`382aadb61`, deployed 21:00 PST): Research tabs and library, Grid Mix navigation. Snapshot of the 29 live pages: no difference.
-- L30 (gating since 20:39 PST): Thesis closing folds, the Data page's "What Datacenters reads" table.
+- L30 (gated, every check passed; pushed 21:11 PST): Thesis closing folds, the Data page's "What Datacenters reads" table.
+- L31 (gating since 21:20 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
 
@@ -29,6 +30,9 @@ Questions (the default holds if you say nothing):
 2. The Research row shows findings shown so far ("2 findings"), not one finding's figure as in the mockup: a finding's file has no single headline field. Keep? Default: yes.
 3. The Thesis Builder row shows "24 sources" (the nuclear report), not the mockup's "3 to 5 minutes", a typed expectation. Keep? Default: yes.
 4. The finding's chart plays once as it scrolls into view, as on Research. Keep? Default: yes.
+
+- L31 (gating): today's finding's sentence now comes before its chart, as the mockup reads; the Lower 48's demand on the tools table reads the newest hour (EIA runs a day or more behind, and the old two-day window would have emptied).
+- After (L31): ![after](scv-2026-12-05-evening/start_after2.jpg)
 
 ## Thesis Builder (`/thesis`)
 
@@ -67,6 +71,12 @@ Questions:
 Questions:
 1. Fill the first starter question into the box at first sight, as the mockup does? Default: no; the box stays empty with its placeholder.
 2. The limit line says "Up to 15 questions a day", not the mockup's "on this link" (the 15 is per address, for everyone). Keep? Default: yes.
+
+- L31 (gating): the right half no longer stands empty: one answer the box gave on 19 October 2026, stored as given (ERCOT's load-weighted price at HB_HUBAVG, July 2025, 34.18 USD per MWh), with its table, filter and day. No model call; it goes once the reader's own answer comes.
+- After (L31): ![after](scv-2026-12-05-evening/ask_after2.jpg)
+
+Questions (L31):
+1. Keep the stored answer at the right until the reader asks? Default: yes.
 
 ## Research (`/research`)
 
