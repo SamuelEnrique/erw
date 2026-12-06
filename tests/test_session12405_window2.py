@@ -203,7 +203,7 @@ class AskPage(unittest.TestCase):
         page = src("site", "app", "ask", "page.tsx")
         for words in ("A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices",
                       "Every figure is checked against the results of the queries made for it.", "cover about the",
-                      "and 20 a day for each review link"):
+                      "and {perDay} a day."):   # session 14000: the day's count the server binds at (lib/start.ts askReviewDay)
             self.assertIn(words, page)
         self.assertNotIn("Every figure is shown beside the table it came from", page)
         self.assertNotIn("35 days", page)

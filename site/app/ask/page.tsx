@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { Tip } from "@/components/tool/ToolPage";
 import { STARTERS } from "@/lib/chat/starters";
 import { gridBy } from "@/lib/gridtool";
 import { HELD_GRID } from "@/lib/reviewer";
 import { AskWarehouse } from "./AskWarehouse";
+// session 14000 (look B, the mockup "Ask"): the folds of the look parts, and the day's count the server binds at
+import { Fold } from "@/components/look";
+import { askReviewDay } from "@/lib/start";
 
 export const metadata: Metadata = { title: "Ask" };
 
@@ -22,32 +24,46 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
   const held = asked && HELD_GRID.test(asked.slug) ? asked : null;
   const g = asked && !held && asked.slug !== "us48" ? asked : null;
   const q = (one(sp.q) ?? "").slice(0, 500);
+  // session 14000 (look B, the mockup "Ask"): the question at the left in a fog panel, the answer at the right, as the
+  // mockup draws it (docs/brand/lookb-artboards.md, "## Ask"). The heading's row holds the page's two views at its right
+  // (Ask, and the method note it linked under the heading); the line under the heading, the mockup's no, stands at the
+  // right where an answer will come until the first one does, and the hover's words are a fold under it ("What Ask can
+  // answer, and what it cannot", the mockup's). The day's count is the one the server binds at (lib/start.ts
+  // askReviewDay, review page question 13), where the hover gave the review link's own count.
+  const perDay = askReviewDay();
   return (
     <Brand>
-      <div className="border border-rule bg-white px-3 py-5 text-ink sm:px-6" data-ask-scope={g ? `general:${g.slug}` : "general"}>
-        <header className="mb-6 border-b border-rule pb-4">
-          <h1 className="font-serif text-3xl text-accent">{g ? `Ask ${g.label}` : "Ask the warehouse"}</h1>
-          <p className="mt-2 max-w-[68ch] font-serif text-xl leading-snug">
-            {g ? `A question about ${g.label}, answered from the warehouse's tables for it.` :"A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables."}
-            {" "}Every figure is checked against the results of the queries made for it.
-            <Tip label="how Ask answers" id="ask-how">
-              Each answer is written from queries of the tables the site reads. A figure the warehouse does not hold is said
-              to be missing. Power prices and demand cover about the last month. At most 10 questions an hour, and 20 a day for each review link.
-            </Tip>
-          </p>
+      <div className="text-ink" data-ask-scope={g ? `general:${g.slug}` : "general"}>
+        <header className="mb-7 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-[18px]">
+          <h1 className="m-0 font-serif text-[38px] font-semibold leading-tight text-ink">{g ? `Ask ${g.label}` : "Ask the warehouse"}</h1>
+          <nav aria-label="Views" className="flex flex-wrap gap-6 text-[15px]" data-ask-views="1">
+            <span aria-current="page" className="border-b-2 border-accent pb-0.5 font-semibold">Ask</span>
+            <Link href="/data/methods/ask_answers">Method note</Link>
+            {g ? <Link href="/ask">Ask about the whole warehouse</Link> : null}
+          </nav>
           {held ? (
-            <p className="mt-3 max-w-[68ch] border border-accent px-3 py-2 text-sm" role="note" data-ask-held={held.slug}>
+            <p className="mt-1 w-full max-w-[68ch] border border-accent px-3 py-2 text-sm" role="note" data-ask-held={held.slug}>
               {held.label}&apos;s prices are held while their terms are reviewed, so this box asks about the whole warehouse. Its
               demand and generation, from the EIA, can still be asked.
             </p>
           ) : null}
-          <p className="mt-3 text-sm">
-            <Link href="/data/methods/ask_answers">Method note</Link>
-            {g ? <>{" | "}<Link href="/ask">Ask about the whole warehouse</Link></> : null}
-          </p>
         </header>
         <AskWarehouse grid={g?.slug ?? null} initial={q} starters={g ? [] : STARTERS.map((s) => s.question)}
-          placeholder={g ? `For example: what was ${g.label}'s highest demand this week?` : undefined} />
+          placeholder={g ? `For example: what was ${g.label}'s highest demand this week?` : undefined} perDay={perDay}
+          intro={
+            <p className="m-0 max-w-[68ch] text-base leading-relaxed" data-ask-intro="1">
+              {g ? `A question about ${g.label}, answered from the warehouse's tables for it.` :"A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables."}
+              {" "}Every figure is checked against the results of the queries made for it.
+            </p>
+          }
+          about={
+            <Fold label="What Ask can answer, and what it cannot" id="ask-how">
+              <p className="m-0 max-w-[68ch] text-sm leading-relaxed">
+                Each answer is written from queries of the tables the site reads. A figure the warehouse does not hold is said
+                to be missing. Power prices and demand cover about the last month. At most 10 questions an hour, and {perDay} a day.
+              </p>
+            </Fold>
+          } />
       </div>
     </Brand>
   );
