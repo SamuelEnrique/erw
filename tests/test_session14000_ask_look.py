@@ -56,3 +56,24 @@ class TheAskPage(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TheStoredAnswer(unittest.TestCase):
+    """The mockup's answer at the right: one stored ERCOT answer until the reader's first, never a model call."""
+
+    def setUp(self):
+        self.page = src("site", "app", "ask", "page.tsx")
+        self.s = src("site", "app", "ask", "StoredAnswer.tsx")
+
+    def test_stored_never_sent_and_never_a_held_table(self):
+        self.assertIn('gridAskExamples("ercot", now)', self.s)
+        self.assertIn("!e.held && e.sources.length > 0", self.s)
+        for word in ("fetch(", "/api/ask", "anthropic"):
+            self.assertNotIn(word, self.s)
+        self.assertIn("Nothing here is sent or asked again.", self.s)
+        self.assertIn("read {dayWords(e.asked_at_utc)}", self.s)   # each figure with its table, filter and day
+
+    def test_on_the_general_page_only_in_the_intro(self):
+        self.assertIn("{g ? null : <StoredAnswer />}", self.page)
+        self.assertLess(self.page.index("intro={"), self.page.index("<StoredAnswer />"))
+        self.assertLess(self.page.index("<StoredAnswer />"), self.page.index("about={"))
