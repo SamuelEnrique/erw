@@ -198,7 +198,7 @@ function Closing() {
       <Fold label="How a run works, step by step" value={<>{STAGES.length} tabs in order, about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes</>}>
         <ol className="m-0 max-w-[68ch] list-decimal pl-5 text-sm leading-snug">
           <li>You name one product for one customer, with a stage and a geography if you like, and press Run.</li>
-          <li>The run writes the {STAGES.length} tabs in order, from Scope to Timing; each claim keeps the source it rests on.</li>
+          <li>The run writes the {STAGES.length} tabs in order, from {STAGES[0].label} to {STAGES[STAGES.length - 1].label}; each claim keeps the source it rests on.</li>
           <li>A number is written only if a cited source holds it; where the sources say nothing, the cell says so.</li>
           <li>The report opens on this page, tab by tab, about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes after Run.</li>
         </ol>
