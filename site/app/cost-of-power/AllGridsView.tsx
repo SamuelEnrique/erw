@@ -670,7 +670,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
                 // ruling B2: a held grid, one row: its name and "license needed" beside it, why on hover, the columns empty;
                 // no figure. The words stand in the row's head, so a phone, which scrolls the columns sideways, reads them
                 <tr key={r.id} className="h-[34px] border-b border-rule" data-allgrids-row={r.id} data-allgrids-heldgrid={r.grid}>
-                  <th scope="row" className="px-3 py-1.5 text-left font-normal" data-row={r.id}>{GRID_NAMES[r.grid]}<span className="ml-2" data-held-words="1"><Words words={r.blank.words} why={r.blank.why} /></span></th>
+                  <th scope="row" className="px-3 py-1.5 text-left font-normal" data-row={r.id}>{GRID_NAMES[r.grid]}{" "}<span className="ml-1" data-held-words="1"><Words words={r.blank.words} why={r.blank.why} /></span></th>
                   <td colSpan={heads.length} className="px-3 py-1.5" data-cell="held" />
                 </tr>
               ) : (
