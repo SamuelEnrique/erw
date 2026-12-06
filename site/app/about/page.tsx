@@ -93,6 +93,11 @@ export default async function About() {
           <p className="mb-4 mt-1 max-w-[68ch] leading-relaxed">
             Choose a tool to see the tables it reads, or a table to see every tool that reads it.
           </p>
+          {/* session 14000 (a cold read: the map's two tools read against "five tools" on /start): how the other three read */}
+          <p className="mb-4 mt-[-8px] max-w-[68ch] text-sm leading-relaxed text-muted" data-about-other-tools="1">
+            Two tools name the tables they read, shown here. Ask queries the public tables a question needs, each Research finding
+            names its own table, and Thesis Builder charts EIA series from the warehouse.
+          </p>
           {map ? <LineageMap data={map} /> : <NoData what="the lineage map" reason={cat.ok ? "" : cat.reason} />}
         </section>
 
