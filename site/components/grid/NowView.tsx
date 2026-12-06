@@ -168,6 +168,11 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
             {/* chain 800, hostile read G14, Samuel's word of 4 December 2026: the total is EIA's net generation of the
                 balancing authority (its region data) and each fuel comes from its fuel-type data, reported apart, so
                 the rows need not add to the total; the page says so rather than show a sum it does not hold */}
+            {/* session 14000 (a cold read: two headings, two hours, read as stale data): when the mix's hour is older than the
+                demand's named above, one line says why */}
+            {d && Date.parse(total.ts_utc) < Date.parse(d.ts_utc) ? (
+              <p className="mb-1 max-w-3xl text-sm text-muted" data-mix-older="1">An older hour than the demand above: the mix is read from EIA&apos;s table of generation by fuel, whose newest hour comes later than the newest hour of demand.</p>
+            ) : null}
             <p className="mb-2 max-w-3xl text-sm" data-mix-total-apart="1">
               {/* chain 800 (the Grid's look B, session 13041): the explanation is the hover tip, word for word */}
               Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation, EIA&apos;s total for the hour.<Tip label="the total and the fuels" id={`mix-total-apart-${grid.slug}`}>EIA reports each fuel apart from that total, so the fuel rows below can add to a little more or less than it.</Tip> <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
