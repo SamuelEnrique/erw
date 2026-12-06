@@ -73,7 +73,8 @@ export function InputsAndResults({ inputs, children, resultsFirst = false }: { i
   return (
     <div data-look="inputs-and-results" className="grid gap-8 lg:grid-cols-[320px_minmax(0,1fr)]">
       <div className={resultsFirst ? "order-2 lg:order-none" : undefined}>{inputs}</div>
-      <div className={`flex min-w-0 flex-col gap-12${resultsFirst ? " order-1 lg:order-none" : ""}`}>{children}</div>
+      {/* each class list whole, so that the stylesheet's scan reads every class name (a name joined to "${" is not read) */}
+      <div className={resultsFirst ? "order-1 flex min-w-0 flex-col gap-12 lg:order-none" : "flex min-w-0 flex-col gap-12"}>{children}</div>
     </div>
   );
 }

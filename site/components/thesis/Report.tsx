@@ -76,7 +76,7 @@ function Src({ ids, ctx }: { ids: string[] | null | undefined; ctx: Ctx }) {
   // 6 December 2026 cites every source of its rows, eighteen in the run read) breaks between ids, so that a phone's
   // page is never wider than its window (read at 390 px: the page was 561 px wide)
   return (
-    <sup className={`ml-0.5 ${list.length > 3 ? "" : "whitespace-nowrap "}text-xs font-normal not-italic`} data-sources={list.join(",")}>
+    <sup className={list.length > 3 ? "ml-0.5 text-xs font-normal not-italic" : "ml-0.5 whitespace-nowrap text-xs font-normal not-italic"} data-sources={list.join(",")}>
       {list.map((id, i) => {
         const s = ctx.sources.get(id);
         const url = s && s.kind !== "erw" ? safeUrl(s.url) : null;
