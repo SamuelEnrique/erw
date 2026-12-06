@@ -298,6 +298,32 @@ export function pricedRows(dc: DC, f: Files): { rows: Row[]; grids: string[] } {
   const rows = hubRows(f.index).filter((r) => { const e = energyCell(dc, f, r); return !!(e.da || e.rt); });
   return { rows, grids: GRID_ORDER.filter((g) => rows.some((r) => r.grid === g)) };
 }
+/** Ruling B2 (Samuel, 6 December 2026, the view the Stanford committee's reviewers read): the hub table draws a grid whose
+ * prices are held (its rows carry `blank`) as ONE row reading "license needed", in place of one row a hub or zone. The
+ * row draws no figure in any column; its name opens why on hover. Id `<grid>:grid`, as PJM's one row was already. */
+export const HELD_ROW_WORDS = "license needed";
+export function heldGridRows(rows: Row[]): Row[] {
+  return GRID_ORDER.flatMap((grid): Row[] => {
+    const held = rows.filter((r) => r.grid === grid && r.blank);
+    if (!held.length) return [];
+    const places = held.filter((r) => r.kind !== "grid").length;
+    const why = `${held[0].blank!.why}${places > 1 ? ` One row for the grid's ${places} hubs and zones.` : ""}`;
+    return [{ id: `${grid}:grid`, grid, region: "", kind: "grid", label: GRID_NAMES[grid], blank: { words: HELD_ROW_WORDS, why } }];
+  }).sort(byGridThenName);
+}
+/** Ruling B2: the hub table's rows before any filter: every row whose prices are not held, then one row a held grid. */
+export function tableRows(rows: Row[]): Row[] {
+  return [...rows.filter((r) => !r.blank), ...heldGridRows(rows)];
+}
+/** Ruling B2: the rows the hub table shows. The rows whose prices are not held go through the screen (its filters and the
+ * sort the reader chose); the held grids' rows follow them whatever the sort, in the grid's name order, and only where no
+ * filter of figures or kinds is set (an energy band, every cost part held, load zones or hubs only): a held row has no
+ * figure and is no hub or zone. The grid filter keeps a held grid's row when it names the grid. */
+export function shownRows(dc: DC, f: Files, rows: Row[], x: SitingInputs): Row[] {
+  const open = screen(dc, f, rows.filter((r) => !r.blank), x);
+  if (x.band || x.held || x.kind !== "all") return open;
+  return [...open, ...heldGridRows(rows.filter((r) => !x.grids.length || x.grids.includes(r.grid)))];
+}
 
 // ---------------------------------------------------------------------------------------------------------------------
 // the profiles' energy (session 702): the time-weighted day-ahead price over the hours the load runs
@@ -1192,7 +1218,8 @@ export function sitingStat(f: Files, key: string, dc?: DC): number | undefined {
     const pr = pricedRows(dc, f);
     return p[2] === "priced" ? pr.rows.length : pr.grids.length;
   }
-  if (p[1] === "rows") return p[2] === "hubs" ? hubRows(f.index).length : p[2] === "nodes" ? nodeRows(f.nodes).length : undefined;
+  // ruling B2 (6 December 2026): allgrids|rows|table, the hub table's rows with each held grid as one row
+  if (p[1] === "rows") return p[2] === "hubs" ? hubRows(f.index).length : p[2] === "table" ? tableRows(hubRows(f.index)).length : p[2] === "nodes" ? nodeRows(f.nodes).length : undefined;
   if (!dc) return undefined;
   const row = rowOf(f, p[2]);
   if (!row) return undefined;
