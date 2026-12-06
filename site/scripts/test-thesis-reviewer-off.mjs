@@ -143,7 +143,8 @@ await test("the Try examples are the niches of the finished reports the reader i
   for (const reviewer of [true, false]) {
     const shown = showcase.showcaseFor(reviewer).map((s) => s.niche);
     assert.deepEqual(niche.nicheExamples(reviewer), [...new Set(shown)]);
-    assert.ok(niche.nicheExamples(reviewer).length === shown.length && shown.length >= 1, "one example for each report listed");
+    // session 14500: a reviewer's list may be empty (a report under the bar is not shown), and then no example is offered
+    assert.ok(niche.nicheExamples(reviewer).length === shown.length && (reviewer || shown.length >= 1), "one example for each report listed");
     for (const x of niche.nicheExamples(reviewer)) assert.notEqual(niche.gate(x).verdict, "refuse", `${x} would be refused by the gate`);
   }
   for (const x of niche.nicheExamples(true)) assert.doesNotMatch(x, niche.NOT_SHOWN, x);

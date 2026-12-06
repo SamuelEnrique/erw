@@ -153,12 +153,17 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
 // reports are the headline, so the lead is one sentence over them and the minutes stand beside the reports as a small
 // fact (Cards). A reviewer starts no run (ruling B1): the sentence a reviewer reads names no Run; the internal view
 // keeps the sentence it had, word for word.
+// Session 14500 (6 December 2026, the owner's word: "A report that does not reach the bar is not shown; three strong ones
+// or fewer, never a weak third"): a reviewer's list may be empty. The page then says so in one plain sentence, and the
+// steps and the tabs' table below still say what a run does and what a report holds.
+const NO_REPORT_YET = "No finished report is listed yet.";
+
 function Lead({ reviewer, reports }: { reviewer: boolean; reports: number }) {
   return (
     <section aria-label="A report" data-thesis-lead="1">
       <p className="m-0 max-w-[68ch] text-base leading-normal text-ink">
         {reviewer
-          ? <>A market report on one energy niche, written from cited sources, with every claim beside its source.{reports ? <>{" "}{reports === 1 ? "Open the finished report below." : "Open a finished report below."}</> : null}</>
+          ? <>A market report on one energy niche, written from cited sources, with every claim beside its source.{" "}{reports === 0 ? NO_REPORT_YET : reports === 1 ? "Open the finished report below." : "Open a finished report below."}</>
           : <>Name one product for one customer and press Run. A market report on that niche opens here, tab by tab, with every claim beside its source.</>}
       </p>
     </section>

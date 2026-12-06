@@ -125,7 +125,8 @@ await test("a reviewer's showcase leaves out transmission and interconnection so
   assert.deepEqual(sc.showcaseFor(false), sc.SHOWCASE);
   const rev = sc.showcaseFor(true);
   assert.ok(!rev.some((s) => s.niche === T || s.run_id === id));
-  assert.ok(rev.length >= 1, "the reviewer still sees a finished report");
+  // session 14500 (the owner's word of 6 December: "three strong ones or fewer, never a weak third"): the list may be empty
+  assert.ok(rev.length <= 3 && rev.every((s) => !s.internalOnly), "a reviewer sees three finished reports or fewer, none kept for the internal view");
   assert.equal(sc.isShowcase(id, true), false);
   assert.equal(sc.isShowcase(id, false), true);
   const page = read("app", "thesis", "page.tsx");
