@@ -2,7 +2,7 @@
  {
   "id": "datacenter_construction",
   "date": "2026-12-04",
-  "approved": false,
+  "approved": true,
   "topic": "datacenters",
   "title": "U.S. private datacenter construction, USD billion, 2014-2025",
   "chart": {
@@ -130,7 +130,7 @@
  {
   "id": "lng_share_of_gas",
   "date": "2026-12-05",
-  "approved": false,
+  "approved": true,
   "topic": "natural gas",
   "title": "U.S. LNG exports as a share of dry gas production, 2015-2025",
   "chart": {
@@ -251,7 +251,7 @@
  {
   "id": "virginia_commercial_electricity",
   "date": "2026-12-06",
-  "approved": false,
+  "approved": true,
   "topic": "demand",
   "title": "Commercial electricity sales in Virginia, 1990-2024",
   "chart": {
@@ -565,7 +565,7 @@
  {
   "id": "ercot_midday_price",
   "date": "2026-12-07",
-  "approved": false,
+  "approved": true,
   "topic": "power prices",
   "title": "Midday real-time price as a percent of the all-hours mean",
   "chart": {
@@ -756,7 +756,7 @@
  {
   "id": "reactor_output_by_week",
   "date": "2026-12-08",
-  "approved": false,
+  "approved": true,
   "topic": "nuclear",
   "title": "U.S. reactor power level by week of the year, 2020-2025",
   "chart": {
@@ -1608,7 +1608,7 @@
  {
   "id": "us_generation_mix",
   "date": "2026-12-09",
-  "approved": false,
+  "approved": true,
   "topic": "generation mix",
   "title": "Sources of U.S. electricity generation, 2001-2025",
   "chart": {
@@ -2135,7 +2135,7 @@
  {
   "id": "us_share_world_liquids",
   "date": "2026-12-10",
-  "approved": false,
+  "approved": true,
   "topic": "oil",
   "title": "U.S. share of world oil and liquids production, 1993-2025",
   "chart": {
@@ -2433,7 +2433,7 @@
  {
   "id": "power_co2_per_mwh",
   "date": "2026-12-11",
-  "approved": false,
+  "approved": true,
   "topic": "emissions",
   "title": "Power-sector CO2 per MWh of all U.S. generation, 2001-2022",
   "chart": {
@@ -2644,7 +2644,7 @@
  {
   "id": "regional_net_interchange",
   "date": "2026-12-12",
-  "approved": false,
+  "approved": true,
   "topic": "interchange",
   "title": "Net electricity trade of U.S. grid regions, 2024",
   "chart": {
@@ -2797,7 +2797,7 @@
  {
   "id": "queue_wait_to_operation",
   "date": "2026-12-13",
-  "approved": false,
+  "approved": true,
   "topic": "interconnection queues",
   "title": "Grid connection wait before operation, 2014-2025",
   "chart": {
@@ -2953,7 +2953,7 @@
  {
   "id": "gasoline_over_crude",
   "date": "2026-12-14",
-  "approved": false,
+  "approved": true,
   "topic": "oil products",
   "title": "Gulf Coast gasoline and WTI crude, USD a barrel, 1987-2025",
   "chart": {
@@ -3350,7 +3350,7 @@
  {
   "id": "gas_share_by_state",
   "date": "2026-12-15",
-  "approved": false,
+  "approved": true,
   "topic": "natural gas",
   "title": "Natural gas share of power in ten states, 2001 and 2025",
   "chart": {
@@ -3487,7 +3487,7 @@
  {
   "id": "commercial_sales_by_state",
   "date": "2026-12-16",
-  "approved": false,
+  "approved": true,
   "topic": "demand",
   "title": "Commercial electricity sales by state, 2025",
   "chart": {
@@ -3621,7 +3621,7 @@
  {
   "id": "coal_consumption_by_country",
   "date": "2026-12-17",
-  "approved": false,
+  "approved": true,
   "topic": "coal",
   "title": "Coal consumption by country in 2024, million short tons",
   "chart": {
