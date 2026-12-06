@@ -94,7 +94,7 @@ its 16 errors are the generated files and Next's route types a fresh worktree la
   recorded"); it runs only with node_modules present and touches no file of this branch (`narrow.out`, `askspeed.out`).
 - The other 275 modules that name the battery or docs/methods: exit 1 on three failures, none in a file of this branch:
   test_session7601_map (the map's views, 122 against 123) and test_session8430_supply_regions (two checks of that page's
-  own section) (`broad.out`).
+  own section) (`broad_summary.out`; the full log of 4 MB stays on the data machine).
 
 ## To finish (after 05:00 UTC on 7 December; builds only after 05:15 UTC, under the build lock)
 
