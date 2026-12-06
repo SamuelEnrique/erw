@@ -290,6 +290,38 @@ class Writer(unittest.TestCase):
         other = "The enrichment price was USD 108.7 per SWU in 2025. DOE has awarded USD 2.7 billion in task orders, and 110 million came later."
         self.assertEqual(R.no_second_figure(other, swu, log, "trend 2 fact"), other)      # a figure of something else
 
+    def test_a_capital_row_is_an_award_to_a_named_recipient(self):
+        for gone in ("DOE HALEU Availability Program | Federal appropriation for U.S. domestic enrichment capacity",
+                     "Applicants to DOE HALEU grant opportunity | Grant opportunities related to HALEU.",
+                     "31 grid and transmission projects in 26 states (SPARK program recipients) | Federal funding for grid upgrades",
+                     "Texas (100 grid infrastructure projects) | Federal loan for grid infrastructure projects",
+                     "Westinghouse AP1000 project consortia (borrowers not named) | Conditional loans for long-lead supply chain",
+                     "Single US conversion facility operator | DOE agreement to expand conversion capacity",
+                     "Some Company | A funding opportunity for transport packages"):
+            self.assertTrue(R.NOT_A_RECIPIENT.search(gone), gone)
+        for kept in ("Georgia Power | Grant under the DOE Grid Resilience and Innovation Program, for grid-enhancing technologies",
+                     "American Centrifuge Operating (Centrus) | DOE task order under the HALEU Availability Program",
+                     "Holtec International (Palisades) | DOE Loan Programs Office loan for the Palisades restart",
+                     "Radiant | Series D", "Applied Digital | Lease financing", "Georgia Power and Alabama Power | Loan package"):
+            self.assertFalse(R.NOT_A_RECIPIENT.search(kept), kept)
+
+    def test_the_picked_tables_series_come_first(self):
+        cat = [{"id": f"erw:big|x:{g}|v{i}", "table": "big", "entity": f"x:{g}", "variable": f"v{i}", "title": f"v{i} {g}", "source": "ERW", "n": 10}
+               for g in ("us", "tx", "ca") for i in range(6)]
+        cat += [{"id": "erw:small|load:ercot|approved_mw", "table": "small", "entity": "load:ercot", "variable": "approved_mw", "title": "approved mw, large load", "source": "ERW", "n": 12}]
+        got = R.from_tables(cat, ["small", "big", "absent"], "datacenter grid access", True, per=8)
+        self.assertEqual(got[0]["id"], "erw:small|load:ercot|approved_mw")      # all of a small table, in the pick's order
+        self.assertEqual(len(got), 9)
+        self.assertEqual({e["entity"] for e in got[1:7]}, {"x:us"})      # then the big table's US-wide series first
+        self.assertEqual(R.table_list(cat), [("big", ""), ("small", "")])
+
+    def test_low_trust_hosts_are_not_read(self):
+        import build as B
+        for host in ("newmarketpitch.com", "fool.com", "dev.to", "en.wikipedia.org", "noreva.ai"):
+            self.assertTrue(any(host == h or host.endswith("." + h) for h in B.REPORT_MILLS), host)
+        for host in ("cbinsights.com", "dealroom.co"):      # data vendors stay readable and labeled (the ruling of 8 October 2026)
+            self.assertFalse(any(host == h or host.endswith("." + h) for h in B.REPORT_MILLS), host)
+
     def test_the_writers_talk_about_its_notes_is_cut(self):
         r = researcher(("https://test.invalid/a", "A page written for the test", "The responses were filed by 16 November 2026. About 30% may leave the queue."))
         text, _ = R.only_confirmed(r, "The responses were filed by 16 November 2026, and the notes record no FERC decision on them.", ["S1"], log, "open question")

@@ -273,7 +273,7 @@ M1 = {"scope": {"definition": "Test niche: sensors that map heat underground, wr
 # chain 805: a series is drawn only beside a trend whose title names its subject (series.shares_subject); trend one is
 # about the test series' subject, geothermal generation
 M1["trends"][0]["title"] = "Test trend one: geothermal generation"
-M2 = {"capital": {"fact": "", "fact_sources": [], "rounds": [{"date": "2025", "company": "Test Program", "kind": "grant", "amount": "12", "currency": "USD million",
+M2 = {"capital": {"fact": "", "fact_sources": [], "rounds": [{"date": "2025", "company": "Test Grantee", "kind": "grant", "amount": "12", "currency": "USD million",
                                                              "investors": "", "sources": ["S1"], "investors_spans": [], "date_span": ""}]},
       "incumbents": {"fact": "", "fact_sources": [], "players": [{"name": "Test Incumbent", "kind": "public company", "ticker": "", "metric": "Role in the niche", "value": "makes test sensors", "as_of": "", "sources": ["S1"]}]},
       "risks": {"risks": [{"risk": "A test risk", "how_it_breaks_the_thesis": "written for the test", "not_known": "", "sources": ["S1"]}]}}

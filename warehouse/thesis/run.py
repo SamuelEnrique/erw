@@ -1046,6 +1046,10 @@ MARKET_RESEARCH_2 = (
     "the press states it, and for a private company its latest announced funding round: the round's name, the amount, "
     "the month and year, and the lead investors, from the company's own announcement or the press. Quote the sentence "
     "that gives each. Never guess a status or a round; a company whose status no source states is written without one. "
+    "State a status for every company the first pass's notes name: listed (the exchange and ticker), privately held, a "
+    "subsidiary or joint venture (of whom), or owned by a state (which); search for the ones the notes leave without one. "
+    "Cover the whole twelve months, the earlier half as well as the latest weeks: search for the niche's events of each "
+    "half, and give each event's day or month, never the year alone. "
     "(3) The open questions the sources themselves raise about this market: what is not yet known or not yet decided. "
     + NEUTRAL + " " + GOOD_SOURCES + " Write notes: one fact per sentence, each cited, numbers and dates exactly as the source gives them.\n\n"
     "The first pass's notes:\n{notes}")
@@ -1119,11 +1123,33 @@ def write_missing(w, drawn):
     return "; ".join(lacks)
 
 
-SCHEMA_WORDS = obj({"series_words": ARR(S)})
+SCHEMA_WORDS = obj({"series_words": ARR(S), "tables": ARR(S)})
 _BROAD_WORDS = {"energy", "power", "electricity", "electric", "total", "annual", "monthly", "us", "national", "data", "market", "price", "prices", "cost", "costs"}
 
 
-def series_words(r, niche, log):
+def table_list(cat):
+    """The warehouse tables of a catalog, each with what it holds (its header's first line), for the table pick."""
+    names = sorted({e["table"] for e in cat if e.get("source") == "ERW" and e.get("table")})
+    return [(n, table_about(n)[:170]) for n in names]
+
+
+def from_tables(cat, tables, words_text, us, per=8):
+    """The series of the picked tables, in the pick's order: all of a small table, else its US-wide series and those
+    that share the most words with the niche, `per` a table."""
+    want, out = sr._words(words_text), []
+    for name in tables:
+        sub = [e for e in cat if e.get("table") == name]
+        if len(sub) > per:
+            def score(e):
+                have = sr._words(f"{e.get('entity', '')} {e.get('variable', '')} {e.get('title', '')}")
+                wide = 1 if us and re.search(r"(^|[^a-z])(us|usa|nus|national)([^a-z]|$)", str(e.get("entity", "")).lower()) else 0
+                return (-wide, -len(want & have), -e.get("n", 0), e["id"])
+            sub = sorted(sub, key=score)[:per]
+        out += sub
+    return out
+
+
+def series_words(r, niche, log, tables=()):
     """Up to twelve single words that the titles of public series about the niche's own activity, and the activity it
     serves or depends on, would hold, closest first; [] when the call fails (the niche's own words are then used
     alone, as before). One call on the small model, charged to the run."""
@@ -1134,18 +1160,27 @@ def series_words(r, niche, log):
             "lowercase words that the titles of the series measuring this niche's own activity, and then the activity it serves "
             "or depends on, would contain, closest first. For example, for \"grid-enhancing technologies for transmission\": "
             "transmission, congestion, curtailment, curtailed, interconnection, queue, durations, wind, solar. Never a broad word "
-            "(energy, power, electricity, total, price) and never a company's name."),
-            f"Niche: {niche}", SCHEMA_WORDS, model=SMALL, max_tokens=300)
+            "(energy, power, electricity, total, price) and never a company's name. Then, in tables, name up to six of the "
+            "tables listed below, by their names exactly, whose series measure this niche most directly: a table of the "
+            "niche's own activity first (for datacenter grid access, a table of large loads connecting before a table of "
+            "power plants waiting in a queue), then tables of what it serves or depends on. Name no table that bears on "
+            "the niche only loosely; an empty list is a fair answer."),
+            f"Niche: {niche}\n\nTables (name: what it holds):\n" + ("\n".join(f"{n}: {a}" for n, a in tables) or "none"),
+            SCHEMA_WORDS, model=SMALL, max_tokens=500)
     except Exception as exc:      # noqa: BLE001  the run goes on with the niche's own words
         log(f"  series words: the call failed ({type(exc).__name__}: {str(exc)[:120]}); the niche's own words are used alone")
-        return []
+        return [], []
     words = []
     for w in got.get("series_words") or []:
         w = re.sub(r"[^a-z0-9]", "", str(w).lower())
         if len(w) >= 3 and w not in _BROAD_WORDS and w not in words:
             words.append(w)
+    known = {n for n, _ in tables}
+    picked = [str(x).strip() for x in got.get("tables") or [] if str(x).strip() in known]
+    picked = list(dict.fromkeys(picked))[:6]
     log(f"  series words: {', '.join(words[:12]) or 'none'}")
-    return words[:12]
+    log(f"  tables picked for the niche: {', '.join(picked) or 'none'}")
+    return words[:12], picked
 
 
 def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None):
@@ -1166,8 +1201,17 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     # session 14500: the words a series about this niche would carry, from one small call. The niche's own words find
     # "transmission" for grid-enhancing technologies and miss the curtailment and queue series that measure what it
     # serves; three runs of 6 December drew one trend or none for that reason.
-    words = series_words(r, niche, log)
+    words, picked = series_words(r, niche, log, table_list(cat))
     near = sr.narrow(cat, f"{geography} {' '.join(words[4:])}", n=80, us_first=us_geo(geography), primary=f"{niche} {' '.join(words[:4])}")
+    # the picked tables' series first (the ERCOT large-load table for datacenter grid access: no word of its name is in
+    # the niche), then the series found by words, then the EIA's own
+    first = from_tables(cat, picked, f"{niche} {' '.join(words)}", us_geo(geography))
+    outside = [e for e in near if e.get("source") != "ERW"]
+    seen = set()
+    near = [e for e in first + [e for e in near if e.get("source") == "ERW"] if not (e["id"] in seen or seen.add(e["id"]))][:max(0, 80 - len(outside))] + outside
+    # what each offered table holds, in its own header's words, so that a trend and a term say what is counted
+    held = list(dict.fromkeys(e["table"] for e in near if e.get("source") == "ERW" and e.get("table")))[:14]
+    table_lines = "\n".join(f"{n}: {table_about(n, full=True)}" for n in held)
     near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
                            for i, e in enumerate(near, 1))
     r.guard("market research")
@@ -1179,7 +1223,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     r.guard("market research companies")
     notes2 = r.research("research: companies, the last twelve months, open questions", sysm,
                         MARKET_RESEARCH_2.format(today=day_words(today.isoformat()), since=day_words(since.isoformat()), notes=notes[:6000]),
-                        6, erw_tools=False, model=SMALL)
+                        8, erw_tools=False, model=SMALL)
     notes = notes + "\n\nSecond pass (companies, the last twelve months, open questions):\n" + notes2
     r.partial["notes"] = notes
     # chain 805: the series the warehouse holds that share words with the niche and the notes, offered before the trends
@@ -1211,7 +1255,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "trend's field series, write the id of the series that measures that trend's own subject, for example W3, or none. Never name a "
         "series that measures something other than the trend's subject: a trend about funding, research, patents or companies is never "
         "drawn with a generation, consumption or capacity series. Use each id once. Never state a number from this list: it names "
-        "series, it is not a source.\n\nThe series:\n" + (near_lines or "none")),
+        "series, it is not a source. Below the list, each table says what its series count: write a trend, and a term of the "
+        "scope, about exactly that (a queue of power plants waiting to connect is not a queue of datacenters; utilities' "
+        "purchases of enrichment are not HALEU production), and where the series is a neighbour of the niche's own subject, "
+        "say in the claim why it bears on the niche.\n\nThe series:\n" + (near_lines or "none")
+        + "\n\nWhat the tables hold:\n" + (table_lines or "none")),
         notes, SCHEMA_M1, model=None)       # chain 805: the run's writer model, which follows the list; the small one named no series in two runs of three
     # session 14500: no trend or title about batteries or storage (the owner's word of 6 December 2026): such a trend is deleted
     for t in [t for t in m1["trends"] if NOT_SHOWN_SUBJECT.search(t.get("title", ""))]:
@@ -1227,7 +1275,17 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     r.partial["m1"] = m1
     r.guard("market structure rest")
     m2 = r.structure("structure (capital, incumbents, risks)", (
-        f"Niche: {niche}. Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
+        f"Niche: {niche}. Geography: {geography or 'any'}. The report's scope, already written: in scope: "
+        + "; ".join(clean(x["item"])[:90] for x in m1["scope"]["in_scope"][:6])
+        + ". Sub-segments: " + "; ".join(clean(x["name"]) for x in m1["scope"]["sub_segments"][:8])
+        + ". Out of scope: " + "; ".join(clean(x["item"])[:90] for x in m1["scope"]["out_of_scope"][:6])
+        + ". A company or a capital row belongs in the report only when what it does is in that scope and in the geography "
+        "(a maker of fuel is not in a report whose scope leaves fuel out; a company that builds elsewhere is not in a US "
+        "report), and the companies cover every sub-segment the notes give a company for. A capital row is one award, loan "
+        "or round that one named recipient received: never a program, an appropriation, a funding opportunity or a group "
+        "of applicants; investors names who pays (for a federal award, the agency); and each award of a set is its own "
+        "row. A company's latest round and its capital row say the same thing (the same date, amount and lead investors). "
+        "Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: every company the notes name as active in the "
         "niche, the established ones and the newer ones, and never fewer private venture-backed companies than the notes "
         "name with a funding round: a reader of this table is a venture investor; kind is what the company is in the niche (for example \"Reactor "
@@ -1257,6 +1315,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         log(f"  company left out, its row is about batteries or storage: {x['name']!r}")
     m2 = dict(m2, capital=dict(m2["capital"], rounds=[x for x in m2["capital"]["rounds"] if not about_storage(x, ("company", "kind"))]),
               incumbents=dict(m2["incumbents"], players=[x for x in m2["incumbents"]["players"] if not about_storage(x, ("name", "kind", "value"))]))
+    m2 = dict(m2, incumbents=dict(m2["incumbents"], players=tb.incumbents_checked(m2["incumbents"]["players"], log)))
+    m2 = dict(m2, capital=dict(m2["capital"], rounds=[x for x in tb.listed_rounds(m2["capital"]["rounds"], m2["incumbents"]["players"], log)
+                                                        if not NOT_A_RECIPIENT.search(f"{x.get('company', '')} | {x.get('kind', '')}")]))
     r.partial["m2"] = m2
     # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
     # trends (chain 805: the whole catalog is about 19,500 lines), then the pulls in code
@@ -1319,7 +1380,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     for n, t in enumerate(m1["trends"], 1):
         passages = " | ".join(x[:400] for x in r.texts_of(t["sources"])[:6])
         # session 14500: what the series' table holds, in the table's own words, so that the Fact says what is counted
-        about = table_about(series[n]["url"][4:]) if n in series and series[n]["source"] == "ERW" else ""
+        about = table_about(series[n]["url"][4:], full=True) if n in series and series[n]["source"] == "ERW" else ""
         blocks.append(f"Trend {n}: {t['title']}\nClaim (cited): {t['claim']}\nCited passages: {passages or 'none'}\n"
                       f"Series: {sr.describe(series[n], for_writer=True) if n in series else 'none'}" + (f"\nWhat the series' table holds: {about}" if about else ""))
     cap_lines = "\n".join(f"- {x['date']} {x['company']} {x['kind']} {x['amount']} {x['currency']} ({', '.join(x['sources'])})" for x in m2["capital"]["rounds"][:20])
@@ -1354,8 +1415,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "(datacenters over a series of generation projects, new reactors over a count of the operating fleet): name what "
         "is counted. For a trend with no series, title is empty. A yearly value is the value for that year (\"in 2025\"), "
         "never for its first day. "
-        f"Then: timing, two sentences: the first says in plain words that the market is {tim['stage']} (never the other stage, and "
-        "nothing about how that was decided), the second gives the evidence for it; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who the "
+        "A passage's count \"since\" a year or \"so far\" is as of the passage's own date: write it with that date, or "
+        "leave it out; never as today's. Say what kind of thing a series counts (power plants, reactors, utilities' "
+        "purchases), so that no reader takes a neighbouring measure for the niche's own. "
+        f"Then: timing, two sentences of evidence that the market is {tim['stage']}: the stage is printed beside them, so "
+        "never write \"the market is ...\" or name the stage; give the two facts that show it; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
         + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}")
@@ -1420,7 +1484,7 @@ _NAMED_NUM = re.compile(r"\b([A-Z][a-z]{2,})\s\d{1,2}\b(?![.,]\d)(?!\s*(?:%|perc
 # measured quantity is cut, whoever published the figure. What is said of them without a quantity stays.
 HELD_GRID = re.compile(r"\b(PJM|MISO|Midcontinent ISO|Midcontinent Independent System Operator|NYISO|New York ISO|New York Independent System Operator|"
                        r"ISO-NE|ISO New England|ISONE|SPP|Southwest Power Pool)\b")
-HELD_SERIES = re.compile(r"(?:^|[:_|/\s,(])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne|spp|swpp)(?:[:_|.\-/\s,)]|$)", re.I)
+HELD_SERIES = re.compile(r"(?:^|[:_|/\s,(])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne|iso_ne|spp|swpp)(?:[:_|.\-/\s,)]|$)", re.I)
 MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|megawatt|gigawatt|terawatt|million|billion|trillion|months?\b|projects\b|requests\b"
                       r"|days?\b|weeks?\b|years?\b|hours?\b)"
                       r"|(?:USD|US\$|\$)\s*\d", re.I)
@@ -1433,6 +1497,10 @@ NOT_SHOWN_SUBJECT = re.compile(r"\bbatter(?:y|ies)\b|\bstorage\b|\bBESS\b", re.I
 # in a sentence or a row (a company, a round): batteries and energy storage, never a reactor's fuel or waste storage
 NOT_SHOWN_TEXT = re.compile(r"\bbatter(?:y|ies)\b|\bBESS\b|\b(?:energy|grid-scale|grid|behind-the-meter|stationary|long-duration|solar and)[ -]storage\b"
                             r"|\bstorage (?:developer|supplier|provider|project|projects|system|systems|asset|assets|capacity)\b", re.I)
+# a Capital row is an award to a named recipient: never a program, an appropriation, an opportunity or a group
+NOT_A_RECIPIENT = re.compile(r"^(?:Applicants?|Recipients?|Awardees|Selectees|Multiple|Various|Several|Single|Unnamed|\d+)\b"
+                             r"|^[^|]*\b(?:Program|Programme|Initiative|recipients|applicants|projects|consortia)\b[^|(]*(?:\([^|]*\))?\s*\|"
+                             r"|\b(?:funding|grant) opportunit|\bappropriation\b", re.I)
 # a bracketed remark of the writer's about its own notes ("(not named in the notes)", "(stage not independently confirmed)")
 _REMARK = re.compile(r"\s*\([^)]*\b(?:the notes|not (?:independently )?confirmed|not named|not stated|unconfirmed)\b[^)]*\)", re.I)
 # the writer's own machinery, never a reader's words: "The passages report that ..." is written as what they report
@@ -1598,18 +1666,24 @@ def ends_before(s, today):
     return year if year is not None and year <= today.year - STALE_YEARS else None
 
 
-def table_about(table):
-    """What a warehouse table holds, in its own header's first line (less the ERW's name and the session), or ""."""
+def table_about(table, full=False):
+    """What a warehouse table holds, in its own header's first line (less the ERW's name and the session), or "".
+    full: with the header's second line, which says what each variable is."""
     path = os.path.join(TABLE_DIR or ip.OUT_DIR, table + ".csv")
     try:
         with open(path, encoding="utf-8") as f:
             line = f.readline()
+            more = f.readline() if full else ""
     except OSError:
         return ""
     if not line.startswith("#"):
         return ""
     line = re.sub(r"^#\s*(Energy Research Warehouse \(ERW\):?\s*)?", "", line.strip())
-    return re.sub(r"\s*\((?:session|chain)[^)]*\)\s*$", "", line)[:400]
+    line = re.sub(r"\s*\((?:session|chain)[^)]*\)\s*$", "", line)[:400]
+    if full and more.startswith("# Shape:"):
+        more = re.sub(r"^#\s*Shape:\s*series\s*\([^)]*\)\.?\s*", "", more.strip())
+        line = f"{line}. {more[:520]}"
+    return line
 
 
 def no_second_figure(text, s, log, where):
@@ -1816,6 +1890,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not isinstance(row["amount"], str) and (row["amount"]["missing"] == "not_confirmed" or not isinstance(row["date"], str)):
             log(f"    capital {x['company']} ({x['kind']}): its amount is in no cited passage (date {x['date']!r}); the row is left out")
             continue
+        if not isinstance(row["investors"], str) and re.search(r"\b(?:DOE|Department of Energy)\b", f"{row['kind']}"):
+            row["investors"] = "U.S. Department of Energy"      # the round's own name says who pays
         used.update(ids)
         rounds.append(row)
     cap_ids =sorted({i for x in rounds for i in x["sources"]})
@@ -1884,6 +1960,28 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         elif asked:
             log(f"    company {name}: a listed company; its round {asked[:80]!r} is not written")
         players.append(row)
+    # session 14500: a company's latest round and its Capital row say the same thing: where the confirmed round names
+    # the lead investors or the month and the row lacks them, the row takes them (the amount ties the two)
+    for row in rounds:
+        figure = re.search(r"\d[\d,.]*", row["amount"]) if isinstance(row["amount"], str) else None
+        for p in players:
+            got = p.get("round")
+            if not (figure and isinstance(got, str) and figure.group(0).rstrip(".,") in got and tb.corp_keys(row["company"]) & tb.corp_keys(p["name"])):
+                continue
+            lead = re.search(r"\b(?:co-)?led by ([^.;]+)", got)
+            if lead and not isinstance(row["investors"], str):
+                row["investors"] = lead.group(1).strip()
+                log(f"    capital {row['company']}: its investors from the company's confirmed round ({row['investors'][:60]!r})")
+            when = re.search(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d\b", got)
+            if when and not isinstance(row["date"], str) and iso_of(when.group(0)):
+                row["date"] = iso_of(when.group(0))
+                log(f"    capital {row['company']}: its date from the company's confirmed round ({row['date']})")
+    # the owner's bar: each company with its true status. With six or more whose status a source or the SEC's list
+    # gives, a company left without one is not shown.
+    if sum(1 for p in players if p["status"]) >= 6:
+        for p in [p for p in players if not p["status"]]:
+            log(f"    company {p['name']}: no source states its status; the row is left out")
+        players = [p for p in players if p["status"]]
     inc_ids = sorted({i for p in players for i in p["sources"]})
     risks = []
     for x in m2["risks"]["risks"]:
