@@ -51,7 +51,7 @@ export function Nav() {
   return (
     <nav ref={box} className="relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Site">
       {reviewer ? REVIEWER_NAV.map((n) => (
-        <Link key={n.href} href={n.href} data-reviewer-nav={n.href} aria-current={hereOf(path, n.href) ? "page" : undefined} className={`text-[15px] text-ink no-underline hover:text-accent ${hereOf(path, n.href) ? "border-b-2 border-accent pb-0.5 font-semibold" : ""}`}>
+        <Link key={n.href} href={n.href} data-reviewer-nav={n.href} aria-current={hereOf(path, n.href) ? "page" : undefined} className={`text-[15px] text-ink! no-underline hover:text-accent! ${hereOf(path, n.href) ? "border-b-2 border-accent pb-0.5 font-semibold" : ""}`}>
           {n.label}
         </Link>
       )) : MENUS.map((g, gi) => {

@@ -1,4 +1,6 @@
-# Where can a large load go: the All grids tab of "What a datacenter pays"
+# Where can a large load go: the All grids view of Datacenters
+
+Session 14000 (Samuel's question 18 of 5 December 2026, its default): the page is "Datacenters" everywhere, and All grids is its view; until then this title read the All grids tab of "What a datacenter pays".
 
 Version 14, session 7203, 16 November 2026 (chain 302); version 13 was session 7201's, the same day (chain 302, `queue/done/302-day-16-november-oldlaptop-large-load-on-the-site.md`); version 12 was session 3802's, 12 November 2026 (chain 215); version 11 was session 3785's, the same day (chain 212); version 10 was session 2958's, 6 November 2026 (chain 157); version 9 was session 2923's (chain 153, `queue/done/153-day-8-november-data-large-load-continued.md`); version 8 was session 1081's, 23 October 2026 (chain 073, `queue/done/073-evening-23-october-code-allgrids-packages-3.md`); version 7 was session 1059's (chain 072), version 6 was session 1038's (chain 071), version 5 was session 973's (chain 065), version 4 session 784's (chain 064), version 3 session 762's (chain 063), version 2 session 740's (chain 062), version 1 session 712's (chain 050), version 0 session 700's. Internal: the tab is in review, like every page.
 

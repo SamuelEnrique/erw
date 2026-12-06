@@ -160,8 +160,9 @@ class AskPage(unittest.TestCase):
         # a column of figures in mono; window 2's test of a cell is asked of the whole column, so the pin follows it
         self.assertIn("numeric: allFigures(g.rows.map((r) => r[i]))", ba)
         about = src("site", "app", "about", "page.tsx")
-        # session 13050 (look B): the steps are one numbered list in ink, the verb in weight, no longer five labelled columns
-        self.assertIn('<span className="font-semibold">{s.title}.</span> {s.line}', about)
+        # session 13050 (look B): the steps are one numbered list in ink, the verb in weight, no longer five labelled columns.
+        # Session 14000 (look B, the mockup "About"): the numbered verb in a column of its own, the line beside it
+        self.assertIn('<span className="w-24 shrink-0 font-semibold">{s.n}. {s.title}</span><span>{s.line}</span>', about)
         self.assertNotIn("uppercase tracking-wide text-accent", about)
         self.assertIn("font-serif text-xl leading-snug text-ink\">{c.niche}", src("site", "app", "thesis", "page.tsx"))
         data = src("site", "app", "data", "page.tsx")
@@ -202,7 +203,7 @@ class AskPage(unittest.TestCase):
         page = src("site", "app", "ask", "page.tsx")
         for words in ("A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices",
                       "Every figure is checked against the results of the queries made for it.", "cover about the",
-                      "and 20 a day for each review link"):
+                      "and {perDay} a day."):   # session 14000: the day's count the server binds at (lib/start.ts askReviewDay)
             self.assertIn(words, page)
         self.assertNotIn("Every figure is shown beside the table it came from", page)
         self.assertNotIn("35 days", page)

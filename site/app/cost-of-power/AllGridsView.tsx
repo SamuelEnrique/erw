@@ -15,6 +15,14 @@ import { AllGridsDownload } from "./AllGridsDownload";
 import { LargeLoadSection, RuleLine } from "./LargeLoadSection";
 // chain 780 (session 11600): every region side by side, "Where the next gigawatts can go" (Samuel's ruling of 22 October 2026)
 import { RegionsJump, RegionsSection } from "./RegionsSection";
+// session 14000 (look B, the mockup "AllGrids"): the count of priced rows as the tab's headline figure, its line in a Fold
+import { Fold, HeadlineFigure } from "@/components/look";
+
+/** Session 14000: the hub table's count line, folded under the headline figure that now says its three counts; the
+ *  nodes' line stays in sight (it has no headline). */
+function CountFold({ on, children }: { on: boolean; children: ReactNode }) {
+  return on ? <div className="mb-3 max-w-3xl"><Fold label="The rows, grid by grid">{children}</Fold></div> : <>{children}</>;
+}
 
 // Session 700 (chain 050, docs/methods/siting.md): the All grids tab of "What a datacenter pays". The questions "Your
 // load" answers for one region (what a load pays, when it connects, how clean the power is) for every grid, hub and
@@ -600,6 +608,20 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
         </InputPanel>
       </aside>
       <div className="min-w-0">
+        {/* session 14000 (look B, the mockup "AllGrids"): the priced rows, the grids priced and the rows in all, each with its
+            check key as in the count line, as the tab's headline figure; the load in one sentence under it */}
+        {x.rows === "hubs" ? (
+          <div className="mb-4" data-allgrids-figures="1">
+            <HeadlineFigure label="All grids" unit="hubs and load zones priced"
+              value={<Num check="allgrids|rows|priced" raw={priced.rows.length}>{priced.rows.length.toLocaleString("en-US")}</Num>}
+              secondary={[
+                { label: "grids priced", value: <><Num check="allgrids|rows|pricedgrids" raw={priced.grids.length}>{priced.grids.length.toLocaleString("en-US")}</Num> of {GRID_ORDER.length}</> },
+                { label: "rows in all", value: <Num check="allgrids|rows|hubs" raw={hubs.length}>{hubs.length.toLocaleString("en-US")}</Num> },
+              ]}
+              sentence={<span className="font-sans text-base font-normal">{/^[aeiou]/i.test(p.label) ? "An" : "A"} {p.label.toLowerCase()} load of {x.mw.toLocaleString("en-US")} MW at a load factor of {x.lf.toFixed(2)}, {CURTAIL_WORDS[p.curtail]}{x.strike !== null ? ` (USD ${x.strike.toLocaleString("en-US")} per MWh)` : ""}.</span>} />
+          </div>
+        ) : null}
+        <CountFold on={x.rows === "hubs"}>
         <p className="mb-3 max-w-3xl text-sm" data-allgrids-count={x.rows}>
           {x.rows === "nodes"
             ? <>Every ERCOT node of node_basis_daily that is neither a hub nor a load zone: <Num check="allgrids|rows|nodes" raw={nodes.length}>{nodes.length.toLocaleString("en-US")}</Num> nodes, from {NODES.first} to {NODES.last}.</>
@@ -608,26 +630,10 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
             : <><Num check="allgrids|rows|priced" raw={priced.rows.length}>{priced.rows.length.toLocaleString("en-US")}</Num> priced rows, in <Num check="allgrids|rows|pricedgrids" raw={priced.grids.length}>{priced.grids.length.toLocaleString("en-US")}</Num> of the {GRID_ORDER.length} grids ({priced.grids.map((g) => `${GRID_NAMES[g]} ${priced.rows.filter((r) => r.grid === g).length}`).join(", ")}); the other {(hubs.length - priced.rows.length).toLocaleString("en-US")} rows are hubs, zones and grids whose prices are not shown here, each saying why: <Num check="allgrids|rows|hubs" raw={hubs.length}>{hubs.length.toLocaleString("en-US")}</Num> rows in all.</>}
           {" "}{/^[aeiou]/i.test(p.label) ? "An" : "A"} {p.label.toLowerCase()} load of {x.mw.toLocaleString("en-US")} MW at a load factor of {x.lf.toFixed(2)}, {CURTAIL_WORDS[p.curtail]}{x.strike !== null ? ` (USD ${x.strike.toLocaleString("en-US")} per MWh)` : ""}.
         </p>
+        </CountFold>
         <RowToggle x={x} hubs={hubs.length} nodes={nodes.length} />
         <RegionsJump />
         {x.rows === "hubs" ? <><Headline x={x} /><AbPanel x={x} /></> : null}
-        {x.rows === "hubs" ? (
-          <p className="mb-2 text-sm" role="status" data-allgrids-sort={`${x.sort}|${x.dir}`}>
-            Sorted by {SORT_WORDS[x.sort]}{x.sort === "name" ? (x.dir === "asc" ? ", A to Z" : ", Z to A") : x.dir === "desc" ? ", largest first; a row with no figure, or one held under a license, last" : ", smallest first; a row with no figure, or one held under a license, last"}.
-            {" "}{shown.length} of {hubs.length} rows shown{x.grids.length ? `, in ${x.grids.map((g) => GRID_NAMES[g]).join(", ")}` : ""}{x.kind !== "all" ? `, ${x.kind === "zone" ? "load zones" : "hubs"} only` : ""}{x.band ? `, energy from USD ${x.band[0]} to ${x.band[1]} per MWh` : ""}{x.held ? ", every cost part held" : ""}. The order is the column&apos;s, not a ranking of sites.
-          {x.sort === "utility" ? <> {UTILITY_KINDS_LINE}</> : null}
-          </p>
-        ) : null}
-        {/* session 793 (chain 065): the rows shown, downloaded in the page's own figures and words */}
-        {x.rows === "hubs" ? (
-          <AllGridsDownload
-            head={[`Energy Research Warehouse (ERW): the All grids view of /cost-of-power ("Datacenters"), ${sitingHref(x)}`,  // session 14000 (question 18): the page's name and "view", as the menu and the cards say
-              `${/^[aeiou]/i.test(p.label) ? "An" : "A"} ${p.label.toLowerCase()} load of ${x.mw} MW at a load factor of ${x.lf.toFixed(2)}; USD per MWh unless a column says otherwise; a cell the page draws in words is written as those words`,
-              `Tables: ${[...new Set(COLUMNS.flatMap((c) => c.tables))].join(", ")}. Method: docs/methods/siting.md.`]}
-            columns={["row", "grid", "region", ...COLUMNS.map((c) => ({ energy: "energy_usd_mwh", transmission: "transmission_usd_mwh", capacity: "capacity_usd_mwh", connect: "connect_months", headroom: "demand_growth_pct", carbon: "carbon_kg_mwh", utility: "utility_usd_mwh", allin: "allin_usd_mwh" } as Record<string, string>)[c.id] ?? c.id), "utility_kind"]}
-            rows={shown.map((r) => [r.id, GRID_NAMES[r.grid], r.region, ...COLUMNS.map((c) => columnWords(SITING_DC, SITING_FILES, r, x, c.id) ?? columnValue(SITING_DC, SITING_FILES, r, x, c.id)),
-              ({ Bundled: "bundled", Delivery: "delivery only", Energy: "energy only" } as Record<string, string>)[utilityKind(SITING_FILES, r) ?? ""] ?? ""])} />
-        ) : null}
         {x.rows === "nodes" ? (
           <>
             <NodeShared x={x} />
@@ -669,6 +675,25 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
           </table>
         </div>
         )}
+        {/* session 14000 (look B, the mockup "AllGrids"): the sort line and the download stand under the table, as the
+            mockup's "17 of 48 rows ... Download" does, so the figure and the table are read first */}
+        {x.rows === "hubs" ? (
+          <p className="mb-2 mt-3 text-sm" role="status" data-allgrids-sort={`${x.sort}|${x.dir}`}>
+            Sorted by {SORT_WORDS[x.sort]}{x.sort === "name" ? (x.dir === "asc" ? ", A to Z" : ", Z to A") : x.dir === "desc" ? ", largest first; a row with no figure, or one held under a license, last" : ", smallest first; a row with no figure, or one held under a license, last"}.
+            {" "}{shown.length} of {hubs.length} rows shown{x.grids.length ? `, in ${x.grids.map((g) => GRID_NAMES[g]).join(", ")}` : ""}{x.kind !== "all" ? `, ${x.kind === "zone" ? "load zones" : "hubs"} only` : ""}{x.band ? `, energy from USD ${x.band[0]} to ${x.band[1]} per MWh` : ""}{x.held ? ", every cost part held" : ""}. The order is the column&apos;s, not a ranking of sites.
+          {x.sort === "utility" ? <> {UTILITY_KINDS_LINE}</> : null}
+          </p>
+        ) : null}
+        {/* session 793 (chain 065): the rows shown, downloaded in the page's own figures and words */}
+        {x.rows === "hubs" ? (
+          <AllGridsDownload
+            head={[`Energy Research Warehouse (ERW): the All grids view of /cost-of-power ("Datacenters"), ${sitingHref(x)}`,  // session 14000 (question 18): the page's name and "view", as the menu and the cards say
+              `${/^[aeiou]/i.test(p.label) ? "An" : "A"} ${p.label.toLowerCase()} load of ${x.mw} MW at a load factor of ${x.lf.toFixed(2)}; USD per MWh unless a column says otherwise; a cell the page draws in words is written as those words`,
+              `Tables: ${[...new Set(COLUMNS.flatMap((c) => c.tables))].join(", ")}. Method: docs/methods/siting.md.`]}
+            columns={["row", "grid", "region", ...COLUMNS.map((c) => ({ energy: "energy_usd_mwh", transmission: "transmission_usd_mwh", capacity: "capacity_usd_mwh", connect: "connect_months", headroom: "demand_growth_pct", carbon: "carbon_kg_mwh", utility: "utility_usd_mwh", allin: "allin_usd_mwh" } as Record<string, string>)[c.id] ?? c.id), "utility_kind"]}
+            rows={shown.map((r) => [r.id, GRID_NAMES[r.grid], r.region, ...COLUMNS.map((c) => columnWords(SITING_DC, SITING_FILES, r, x, c.id) ?? columnValue(SITING_DC, SITING_FILES, r, x, c.id)),
+              ({ Bundled: "bundled", Delivery: "delivery only", Energy: "energy only" } as Record<string, string>)[utilityKind(SITING_FILES, r) ?? ""] ?? ""])} />
+        ) : null}
         <p className="mt-2 max-w-3xl text-xs" data-allgrids-method="1">
           One row a hub, zone or node; one column a question. Each column is computed from the warehouse&apos;s own tables, by the same arithmetic as &quot;Your load&quot;.
           {" "}<Link href="/data/methods/siting">Method note</Link>.
