@@ -4,7 +4,8 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 
 ## Where it stands
 
-- L27 (gated, every check passed; pushed to `task/c800-L27` at 18:49 PST): `/start`, the counts, the six-item menu, Research, Grid Mix, findings 1 to 14, question 15, questions 13, 16, 18.
+- L27 landed (`bc53ce78a`, deployed 19:17 PST): `/start`, the counts, the six-item menu, Research, Grid Mix, findings 1 to 14, question 15, questions 13, 16, 18.
+- L27's snapshot of the 29 live pages: 348 differences, all one change, expected: the menu in the HTML every browser first receives (12 lines a page) is now the reviewer's six links, where it was the filtered dropdowns; since session 12210 that HTML always carries the reviewer's menu, so no battery or game name is in it. A visitor's browser shows no menu link, before and after (checked on `/demos` and `/`).
 - L28 (gating since 18:56 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
