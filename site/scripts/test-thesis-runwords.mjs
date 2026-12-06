@@ -41,10 +41,11 @@ test("the Run box's fold states the count in short", () => {
   assert.equal(runBoxValue({ preview: true, cap: 2, perDay: 2, left: null }), "none from a preview");
 });
 
-test("/start says what the Run box says, from the one constant", () => {
+// session 14100 (Samuel's ruling B1 of 6 December 2026): a reviewer cannot start a run, so /start promises none
+test("/start promises no Thesis runs; the Run box keeps its own constant", () => {
   assert.equal(THESIS_REVIEW_CAP, null);   // question 4's default: 041 not applied
   const phrase = thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP);
-  assert.ok(REVIEW_LIMITS.endsWith(`Thesis Builder starts ${phrase}.`), REVIEW_LIMITS);
+  assert.ok(!REVIEW_LIMITS.includes("Thesis"), REVIEW_LIMITS);
   assert.ok(runBoxLine({ preview: false, cap: THESIS_RUNS_PER_TOKEN, perDay: THESIS_RUNS_PER_TOKEN, left: null }).includes(phrase));
 });
 
