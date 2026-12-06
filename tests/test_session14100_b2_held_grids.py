@@ -50,7 +50,10 @@ for (const q of ['view=allgrids', 'view=allgrids&sort=carbon', 'view=allgrids&so
   const count = (html.match(/data-check="allgrids\\|rows\\|table" data-raw="([^"]+)"/) || [])[1];
   out[q] = { rows, count: count === undefined ? null : Number(count) };
 }
-process.stdout.write(JSON.stringify(out));
+// the A and B lists: the options of the form's row lists, by default and with a held hub set as B
+const opts = (q) => [...renderToStaticMarkup(h(AllGridsView, { q: Object.fromEntries(new URLSearchParams(q)) })).matchAll(/<option value="([a-z]+:[^"]+)"/g)].map((m) => m[1]);
+const lists = { plain: opts('view=allgrids'), setB: opts('view=allgrids&b=nyiso:N.Y.C.') };
+process.stdout.write(JSON.stringify({ tabs: out, lists }));
 """
 
 
@@ -98,7 +101,7 @@ class TheDrawnTab(unittest.TestCase):
         cls.o = node(DRAWN, tsx=True)
 
     def test_held_rows_follow_the_priced_and_draw_no_figure(self):
-        for q, v in self.o.items():
+        for q, v in self.o["tabs"].items():
             rows = v["rows"]
             flags = [r["held"] for r in rows]
             self.assertTrue(any(flags), q)
@@ -109,6 +112,14 @@ class TheDrawnTab(unittest.TestCase):
                 self.assertEqual(r["checks"], 0, f"{r['id']}: a held row draws a figure")
                 self.assertTrue(r["text"].endswith("license needed"), r)
                 self.assertFalse(re.search(r"\d", r["text"]), f"{r['id']}: a digit in a held row: {r['text']}")
+
+    def test_the_a_and_b_lists_hold_no_held_hub_unless_one_is_set(self):
+        held = ("nyiso:", "isone:", "miso:", "pjm:")
+        plain, set_b = self.o["lists"]["plain"], self.o["lists"]["setB"]
+        self.assertTrue(plain and any(i.startswith("ercot:") for i in plain))
+        self.assertFalse([i for i in plain if i.startswith(held)], "a held hub in the A and B lists")
+        self.assertIn("nyiso:N.Y.C.", set_b, "a held hub set as B stays in the lists, so Show keeps it")
+        self.assertEqual([i for i in set_b if i.startswith(held)], ["nyiso:N.Y.C."] * set_b.count("nyiso:N.Y.C."))
 
 
 class TheSource(unittest.TestCase):
