@@ -80,6 +80,12 @@ export type Report = {
   /** Session 169: present when the run was started with "Run anyway" on a niche the gate refused (lib/thesis/niche.ts;
    * thesis_runs.gate, migration 026, copied here by the runner). Absent on every other report. */
   gate?: { forced?: boolean; why?: string; topic?: string | null; at?: string } | null;
+  /** Session 14500: present when the report was written from the research earlier runs of the niche kept
+   * (run.py --research-from): those runs, each with its model spend and its searches. Absent on every other report. */
+  research_from?: { run_id?: string; usd?: number; searches?: number }[] | null;
+  /** Session 14500: the run whose saved research and writing this report was assembled from again, under the checks of
+   * the day it was assembled (run.py --assemble-from; no model call). Absent on every other report. */
+  assembled_from?: string | null;
 };
 
 export type RunStatus = "queued" | "running" | "done" | "failed";

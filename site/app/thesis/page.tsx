@@ -134,6 +134,11 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
           {viewer.kind === "internal" && report?.built ? ` | report built ${whenWords(str(report.built))}` : ""}
           </>}
         </p>
+        {/* session 14500: a report written from the research earlier runs of the niche kept says so (docs/methods/thesis.md,
+            "A report written from kept research") */}
+        {Array.isArray(report?.research_from) && report.research_from.length
+          ? <p className="mt-0.5 max-w-[68ch] text-xs text-muted" data-thesis-kept={report.research_from.length}>Written from the research of {report.research_from.length} earlier runs on this niche and one short pass of searches.</p>
+          : null}
       </header>
       {status === "queued" || status === "running" ? <RunWatch runId={run.run_id} status={status} note={str(run.note)} requestedAt={str(run.requested_at) || null} startedAt={str(run.started_at) || null} /> : null}
       {status === "failed" ? (

@@ -110,7 +110,9 @@ await test("the showcase's runs are named once each, with their minutes, dollars
   assert.equal(new Set(ids).size, ids.length);
   for (const s of sc.SHOWCASE) {
     assert.match(s.run_id, /^\d{8}T\d{6}Z-[0-9a-f]{6}$/);
-    assert.ok(s.minutes > 0 && s.usd > 0 && s.usd < 1 && s.drawn >= 1 && s.drawn <= 5 && s.sources > 0, s.run_id);
+    // session 14500: a report written from the research earlier runs kept carries the minutes and dollars of all of them
+    // (a single run stops at USD 1; such a report rested on four)
+    assert.ok(s.minutes > 0 && s.usd > 0 && s.usd < 3 && s.drawn >= 1 && s.drawn <= 5 && s.sources > 0, s.run_id);
     assert.ok(sc.isShowcase(s.run_id, false));
   }
   assert.equal(sc.isShowcase("20261204T000000Z-000000", false), false);
