@@ -141,7 +141,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               title and the views three rows further down; the crumb's tip, the tab's lead word for word, stands beside the
               title. The views are the same ToolTabs (data-tabs, data-tab, aria-current), only their spacing set here */}
           <header className="mb-6 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-[18px]" data-grid-head={view}>
-            <div className="flex items-baseline">
+            <div className="flex items-baseline gap-1">
               <h1 className="m-0 font-serif text-3xl font-semibold leading-tight text-ink sm:text-[38px]">{grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`}</h1>
               <Tip label="this tab" id={`grid-lead-${view}`}>{LEAD[view]}</Tip>
             </div>
