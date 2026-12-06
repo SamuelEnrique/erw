@@ -10,7 +10,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L29 landed (`382aadb61`, deployed 21:00 PST): Research tabs and library, Grid Mix navigation. Snapshot of the 29 live pages: no difference.
 - L30 landed (`46d8989c4`, deployed 21:42 PST): Thesis closing folds, the Data page's "What Datacenters reads" table. Snapshot of the 29 live pages: no difference.
 - L31 landed (`ba90f3aa5`, deployed 22:24 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer. Snapshot of the 29 live pages: no difference.
-- L32 (gated, every check passed; pushed 22:32 PST): three cold-read fixes on `/ask`, `/data`, `/about`.
+- L32 landed (`f5e70f320`, deployed 23:01 PST): three cold-read fixes on `/ask`, `/data`, `/about`. Snapshot of the 29 live pages: no difference.
 - L33 (gating since 22:37 PST): the Grid mix's older hour explained; `/start` names the load zone in words.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the build of L28 to L31 (live data): the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/start`, `/ask`, `/research`, `/about` and `/data` show no held-grid or storage word. Held-grid names remain where your 4 December ruling keeps them: EIA's rows on the Grid pages and All grids' "license needed" rows.
