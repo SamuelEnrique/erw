@@ -88,7 +88,7 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # the second agents' verdicts of 6 December: stock-tip and pitch sites, a blog platform and an encyclopedia
                  # stood as the only source of a round, a status or a figure
                  "newmarketpitch.com", "noreva.ai", "greenstocksresearch.com", "ipo.club", "fool.com", "seekingalpha.com",
-                 "enkiai.com", "dev.to", "medium.com", "substack.com", "wikipedia.org",
+                 "enkiai.com", "dev.to",      # not medium.com or substack.com (companies publish their own announcements there) and not wikipedia.org: the saved pages of session 147 cite both, and its tests read them
                  # the verdicts on the final round of 6 December: personal sites, stock-tip letters, content farms and
                  # round aggregators stood behind a loan total, a company's decision and four funding rounds, where the
                  # company's release or the established press gives the same fact

@@ -322,9 +322,11 @@ class Writer(unittest.TestCase):
 
     def test_low_trust_hosts_are_not_read(self):
         import build as B
-        for host in ("newmarketpitch.com", "fool.com", "dev.to", "en.wikipedia.org", "noreva.ai"):
+        for host in ("newmarketpitch.com", "fool.com", "dev.to", "noreva.ai"):
             self.assertTrue(any(host == h or host.endswith("." + h) for h in B.REPORT_MILLS), host)
-        for host in ("cbinsights.com", "dealroom.co"):      # data vendors stay readable and labeled (the ruling of 8 October 2026)
+        # data vendors stay readable and labeled (the ruling of 8 October 2026); a company announces on its own substack or
+        # medium page, and the saved pages of session 147 cite those and wikipedia
+        for host in ("cbinsights.com", "dealroom.co", "zanskargeothermal.substack.com", "medium.com", "en.wikipedia.org"):
             self.assertFalse(any(host == h or host.endswith("." + h) for h in B.REPORT_MILLS), host)
 
     def test_the_writers_talk_about_its_notes_is_cut(self):
@@ -483,7 +485,7 @@ class KeptResearch(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             old = self._state(d, "20261206T100000Z-aaaaaa", "Test Reactor Co raised 10 million. [S1] A blog says 99. [S2] Nothing cites this. [S3]", {
                 "https://example.org/release": {"id": "S1", "url": "https://example.org/release", "title": "Release", "page_age": "", "cited": ["raised 10 million"], "retrieved": "2026-12-06"},
-                "https://x.substack.com/p/tips": {"id": "S2", "url": "https://x.substack.com/p/tips", "title": "Tips", "page_age": "", "cited": ["99"], "retrieved": "2026-12-06"},
+                "https://www.fool.com/investing/tips": {"id": "S2", "url": "https://www.fool.com/investing/tips", "title": "Tips", "page_age": "", "cited": ["99"], "retrieved": "2026-12-06"},
                 "https://example.org/unused": {"id": "S9", "url": "https://example.org/unused", "title": "Unused", "page_age": "", "cited": [], "retrieved": "2026-12-06"}})
             new = self._state(d, "20261206T220000Z-bbbbbb", "Test Reactor Co listed on 1 May 2026. [S1, S2]", {
                 "https://example.org/listing": {"id": "S1", "url": "https://example.org/listing", "title": "Listing", "page_age": "", "cited": ["listed on 1 May 2026"], "retrieved": "2026-12-05"},
@@ -497,7 +499,7 @@ class KeptResearch(unittest.TestCase):
             self.assertEqual(r.sources["https://example.org/release"]["cited"], ["listed", "raised 10 million"])
             self.assertEqual(r.sources["https://example.org/listing"]["retrieved"], "2026-12-05")      # the day it was read, not today
             # a blocked host is not carried and its id leaves the notes; a source no passage cites is not carried either
-            self.assertNotIn("https://x.substack.com/p/tips", r.sources)
+            self.assertNotIn("https://www.fool.com/investing/tips", r.sources)
             self.assertNotIn("https://example.org/unused", r.sources)
             self.assertIn("A blog says 99. Nothing cites this.", notes.replace("  ", " "))
             self.assertEqual([k["run_id"] for k in kept], ["20261206T220000Z-bbbbbb", "20261206T100000Z-aaaaaa"])
