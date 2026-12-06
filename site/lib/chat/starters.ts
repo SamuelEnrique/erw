@@ -14,8 +14,10 @@
 // investors): the first two are the questions an investor asks first, how much large load a grid has let on and how long
 // a project takes to reach power. Each names a closed period of a table that does not move with the hour (ERCOT's
 // large load status report of June 2026, the newest the table holds; Berkeley Lab's projects that began operating in
-// 2025), was asked five times on a local build as a reviewer, gave the same figure each time, equal to the live set,
-// and cited its table (ercot_large_load_status, interconnection_durations_summary). They replace the generation mix
+// 2025), and was asked once, as a reviewer, on a local build of main (6 December, 21:55 UTC): 8,927 MW, and a median
+// of 48.7 months over 69 projects, each equal to the live set and citing its table (ercot_large_load_status,
+// interconnection_durations_summary). The five askings were not made: the day's model spend was stopped first, so
+// these two stand below the bar the other six met, and are owed four more askings each. They replace the generation mix
 // (ERCOT's wind over the last 7 days, whose answer covered six days from midnight UTC until the daily load) and
 // emissions (SPP's carbon intensity, the dearest of the eight to answer and not an investor's first question). The
 // list stays at eight: large loads, time to power, prices, demand, curtailment, queues, datacenters, across grids.
