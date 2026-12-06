@@ -106,7 +106,7 @@ export async function GET(req: NextRequest) {
     const run = await getRun(id);
     if (!run) return json({ status: null, note: "" }, 404);
     // chain 805: a reviewer reads the showcase's runs and the runs that reviewer started, and no other (lib/thesis/access.ts)
-    if (viewer.kind === "reviewer" && !isShowcase(id, viewer.kind)) {
+    if (viewer.kind === "reviewer" && !isShowcase(id, true)) {
       const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
       if (!reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);
     }

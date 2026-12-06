@@ -190,7 +190,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       unread = true;
       console.error(`[erw] thesis: the run could not be read: ${(e as Error).message}`);
     }
-    if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id, viewer.kind)) {
+    if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id, true)) {
       const id = run.run_id;
       const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
       if (!reviewerMayRead(viewer, run, false, by)) run = null;
@@ -206,7 +206,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     }
   }
   const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
-  const showcase = showcaseFor(viewer.kind);   // session 14000: a reviewer's list leaves out the internal-only report
+  const showcase = showcaseFor(viewer.kind === "reviewer");   // session 14000: a reviewer's list leaves out the internal-only report
   const lone = !internal && !showcase.length;   // session 13505 (FT17): no second column to draw
   const ask = (
     <section aria-label="Ask for a report" className="flex flex-col gap-4 border border-rule bg-paper p-4">

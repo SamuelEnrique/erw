@@ -101,28 +101,29 @@ await test("the showcase's runs are named once each, with their minutes, dollars
   for (const s of sc.SHOWCASE) {
     assert.match(s.run_id, /^\d{8}T\d{6}Z-[0-9a-f]{6}$/);
     assert.ok(s.minutes > 0 && s.usd > 0 && s.usd < 1 && s.drawn >= 1 && s.drawn <= 5 && s.sources > 0, s.run_id);
-    assert.ok(sc.isShowcase(s.run_id, "internal"));
+    assert.ok(sc.isShowcase(s.run_id, false));
   }
-  assert.equal(sc.isShowcase("20261204T000000Z-000000", "internal"), false);
+  assert.equal(sc.isShowcase("20261204T000000Z-000000", false), false);
+  assert.equal(sc.isShowcase("20261204T000000Z-000000", true), false);
 });
 
 // session 14000 (Samuel's word of 5 December 17:47 PST): transmission and interconnection software leaves a reviewer's
 // showcase and stays in the internal view; a reviewer cannot open it by its address either (isShowcase is false)
 await test("a reviewer's showcase leaves out transmission and interconnection software, the internal one keeps it", () => {
   const T = "Transmission and interconnection software", id = "20261205T100847Z-aaea5a";
-  assert.ok(sc.showcaseFor("internal").some((s) => s.niche === T && s.run_id === id));
-  assert.equal(sc.showcaseFor("internal").length, sc.SHOWCASE.length);
-  const rev = sc.showcaseFor("reviewer");
+  assert.ok(sc.showcaseFor(false).some((s) => s.niche === T && s.run_id === id));
+  assert.deepEqual(sc.showcaseFor(false), sc.SHOWCASE);
+  const rev = sc.showcaseFor(true);
   assert.ok(!rev.some((s) => s.niche === T || s.run_id === id));
   assert.ok(rev.length >= 1, "the reviewer still sees a finished report");
-  assert.equal(sc.isShowcase(id, "reviewer"), false);
-  assert.equal(sc.isShowcase(id, "internal"), true);
+  assert.equal(sc.isShowcase(id, true), false);
+  assert.equal(sc.isShowcase(id, false), true);
   const page = read("app", "thesis", "page.tsx");
-  assert.match(page, /const showcase = showcaseFor\(viewer\.kind\);/);
+  assert.match(page, /const showcase = showcaseFor\(viewer\.kind === "reviewer"\);/);
   assert.match(page, /<Cards selected=\{choice\.run\} list=\{showcase\} \/>/);
-  assert.match(page, /!isShowcase\(run\.run_id, viewer\.kind\)/);
+  assert.match(page, /!isShowcase\(run\.run_id, true\)/);
   assert.ok(!/SHOWCASE/.test(page), "the page draws the viewer's list, never the whole list");
-  assert.match(read("app", "api", "thesis", "run", "route.ts"), /!isShowcase\(id, viewer\.kind\)/);
+  assert.match(read("app", "api", "thesis", "run", "route.ts"), /!isShowcase\(id, true\)/);
 });
 
 await test("a reviewer's page starts no forced run and reads only the showcase and the reviewer's own runs", () => {
