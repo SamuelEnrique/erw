@@ -582,5 +582,85 @@ class KeptResearch(unittest.TestCase):
             self.assertFalse(R.tb.blocked_host(f"https://www.{host}/a-page"), host)
 
 
+class NinthRound(unittest.TestCase):
+    """The ninth round (after the second agent's verdict on run d29458, 6 of 10): a figure cited to an established page
+    of the run when one states it, a financing's parts written as their sum, a sentence kept up to the figure no source
+    holds, a "largest" sentence held to the report's own rows, a cited page's other figure quoted. Every passage,
+    address and figure below is written for the test."""
+
+    def _r(self):
+        class Fake(R.tb.Researcher):
+            def __init__(self):
+                self.sources, self.erw = {}, []
+        r = Fake()
+        rows = [("S1", "https://unknown-blog.example/test-reactor", "Test Reactor Co funding profile", "", ["Test Reactor Co raised a $100 million Series B in August 2025."]),
+                ("S2", "https://techcrunch.com/2025/08/19/test-reactor-co-raises-100m/", "Test Reactor Co raises $100M for its first plant", "", []),
+                ("S3", "https://www.bloomberg.com/news/articles/2026-10-14/other-co", "Other Atomics Raises $643 Million for Its Project", "", ["October 14, 2026. Other Atomics, a startup, raised the money."]),
+                ("S4", "https://www.example.org/articles/1/20260803/test-reactor", "A page about pumps", "", ["Nothing here."]),
+                ("S5", "https://www.eia.gov/energyexplained/nuclear/", "Nuclear explained", "", ["# Summary\nAs of March 2026, the country had 94 operating commercial reactors at 54 plants.^1 The average age is high."])]
+        r.sources = {u: {"id": i, "url": u, "title": title, "page_age": age, "cited": cited, "retrieved": "2026-12-06"} for i, u, title, age, cited in rows}
+        return r
+
+    def test_an_established_page_is_an_established_page(self):
+        for u in ("https://www.bloomberg.com/news/x", "https://techcrunch.com/2025/08/19/x", "https://www.energy.gov/articles/x", "https://finance.yahoo.com/x"):
+            self.assertTrue(R.tb.established(u), u)
+        for u in ("https://unknown-blog.example/x", "https://quasa.io/media/x", "", "not an address"):
+            self.assertFalse(R.tb.established(u), u)
+        for host in ("quasa.io", "multiples.vc", "exoswan.com", "ventureatlas.org", "qai.io"):      # named by the verdict
+            self.assertTrue(R.tb.blocked_host(f"https://{host}/a-page"), host)
+        self.assertFalse(R.tb.blocked_host("https://neutronbytes.com/2026/11/18/a-page"))
+
+    def test_a_figure_is_cited_to_the_established_page_of_the_run_that_states_it(self):
+        r = self._r()
+        # the row's own page is one a reader does not know, and an established page of the run names the company and holds the figure
+        self.assertEqual(R.resourced(r, "Test Reactor Co", "100 million USD", ["S1"], "2025-08", log, "capital"), ["S2"])
+        # a row left with no source (its page is not read today) takes that page as well
+        self.assertEqual(R.resourced(r, "Test Reactor Co", "100 million USD", [], "2025-08", log, "capital"), ["S2"])
+        # a page that does not hold the figure, or does not name the company, is no source for it
+        self.assertEqual(R.resourced(r, "Test Reactor Co", "250 million USD", ["S1"], "2025-08", log, "capital"), ["S1"])
+        self.assertEqual(R.resourced(r, "Unnamed Fission", "100 million USD", [], "2025-08", log, "capital"), [])
+        # a row already on established pages, and a row with no figure, keep their sources
+        self.assertEqual(R.resourced(r, "Other Atomics", "643 million USD", ["S3"], "2026-10", log, "capital"), ["S3"])
+        self.assertEqual(R.resourced(r, "Test Reactor Co", "an undisclosed sum", ["S1"], "", log, "capital"), ["S1"])
+        self.assertEqual(R.subject_of("The DOE said in March that Test Reactor Co had applied."), "Test")
+        # a day written as eight digits between two slashes of an address is the page's own day
+        self.assertEqual(R.page_dates(r, ["S4"]), {"2026-08-03"})
+
+    def test_the_largest_sentence_is_held_to_the_reports_own_rows_and_events(self):
+        rounds = [{"company": "Plant Owner", "kind": "Federal loan for the restart", "amount": "up to 1.9 billion USD", "investors": "U.S. Department of Energy"},
+                  {"company": "Test Reactor Co", "kind": "Series B", "amount": "1 billion USD", "investors": "A Fund"}]
+        changed = [{"date": "2026-06-23", "text": {"text": "DOE announced a conditional loan commitment of USD 17.5 billion for ten reactors.", "sources": []}},
+                   {"date": "2026-08", "text": {"text": "Test Reactor Co disclosed a USD 1 billion Series B at a reported USD 6 billion valuation.", "sources": []}}]
+        fact = {"text": "The largest public money is a federal loan of up to USD 1.9 billion. The largest private round is the USD 1 billion Series B at Test Reactor Co.", "sources": ["S1"]}
+        got = R.largest_checked(fact, rounds, changed, log)
+        self.assertEqual(got["text"], "The largest private round is the USD 1 billion Series B at Test Reactor Co.")      # a valuation is no round
+        self.assertEqual(got["sources"], ["S1"])
+        self.assertEqual(R.largest_checked(fact, rounds, changed[1:], log)["text"], fact["text"])      # nothing larger: both stand
+        self.assertEqual(R.usd_amounts("a USD 1 billion round at a reported USD 6 billion valuation; 470 million USD; $2.5 billion"), [1000.0, 470.0, 2500.0])
+
+    def test_a_sentence_is_kept_up_to_the_figure_no_source_holds(self):
+        r = self._r()
+        said = R.lead_confirmed(r, "Other Atomics raised the money on October 14, 2026, which expires in 2032 unless extended.", ["S3"], log, "risk")
+        self.assertNotIn("2032", said)
+        self.assertTrue(said.startswith("Other Atomics raised the money"))
+        self.assertEqual(R.lead_confirmed(r, "It costs 5 and 7.", ["S3"], log, "risk"), "")      # no beginning of five words
+
+    def test_a_cited_page_that_writes_another_figure_is_quoted(self):
+        r = self._r()
+        fleet = {"title": "reactors, United States", "unit": "count", "points": [["2025-01-01", 94.0], ["2026-01-01", 95.0]]}
+        got = R.other_figure(r, fleet, ["S5"], log, "trend 2 fact")
+        self.assertEqual(got, 'A cited page (eia.gov) writes: "As of March 2026, the country had 94 operating commercial reactors at 54 plants."')
+        same = {"title": "reactors, United States", "unit": "count", "points": [["2025-01-01", 93.0], ["2026-01-01", 94.0]]}
+        self.assertEqual(R.other_figure(r, same, ["S5"], log, "trend 2 fact"), "")      # the page agrees with the series
+        self.assertEqual(R.other_figure(r, fleet, ["S3"], log, "trend 2 fact"), "")
+
+    def test_the_assembly_holds_the_ninth_rounds_rules(self):
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            src = f.read()
+        for words in ("are written as one: their sum", "its latest round from its own Capital row", "the scope leaves", "are on the blocked list today and are not read",
+                      "none of its pages is read today", "largest_checked(F(T(", "other_figure(r, s, ids, log"):
+            self.assertIn(words, src, words)
+
+
 if __name__ == "__main__":
     unittest.main()

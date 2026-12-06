@@ -88,7 +88,8 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # the second agents' verdicts of 6 December: stock-tip and pitch sites, a blog platform and an encyclopedia
                  # stood as the only source of a round, a status or a figure
                  "newmarketpitch.com", "noreva.ai", "greenstocksresearch.com", "ipo.club", "fool.com", "seekingalpha.com",
-                 "enkiai.com", "dev.to",      # not medium.com or substack.com (companies publish their own announcements there) and not wikipedia.org: the saved pages of session 147 cite both, and its tests read them
+                 "enkiai.com", "dev.to", "quasa.io", "multiples.vc", "exoswan.com", "ventureatlas.org", "qai.io", "yellowcakeanalytics.com",
+    "survxcom.com", "winssolutions.org", "energyfactbook.com", "nuclearnewsnetwork.com", "energy.media",      # not medium.com or substack.com (companies publish their own announcements there) and not wikipedia.org: the saved pages of session 147 cite both, and its tests read them
                  # the verdicts on the final round of 6 December: personal sites, stock-tip letters, content farms and
                  # round aggregators stood behind a loan total, a company's decision and four funding rounds, where the
                  # company's release or the established press gives the same fact
@@ -108,6 +109,27 @@ MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analys
 
 
 MILL_PATH = re.compile(r"/(?:reports?|industry-reports?|market-reports?|industry-analysis)/[^/]*|market[-_](?:size|share|forecast)|[-_]cagr[-_]|[-_]market[-_](?:report|outlook)[-_](?:19|20)\d\d", re.I)
+
+
+# Session 14500 (the verdict on run d29458): pages a reader knows, for the rule that a figure is cited to one of them
+# when the run holds one that states it (run.py, resourced). Not a list of what may be read: every other page is read
+# as before. A government page (.gov) counts as well.
+ESTABLISHED = {
+    "reuters.com", "bloomberg.com", "bgov.com", "wsj.com", "ft.com", "nytimes.com", "washingtonpost.com", "cnbc.com", "axios.com",
+    "techcrunch.com", "finance.yahoo.com", "apnews.com", "businesswire.com", "prnewswire.com", "globenewswire.com", "morningstar.com",
+    "ans.org", "powermag.com", "utilitydive.com", "world-nuclear-news.org", "world-nuclear.org", "spglobal.com", "latitudemedia.com",
+    "canarymedia.com", "heatmap.news", "eenews.net", "power-eng.com", "neimagazine.com", "datacenterdynamics.com", "exchangemonitor.com",
+    "fortune.com", "semafor.com", "politico.com", "theinformation.com", "economist.com", "iea.org", "nei.org", "congress.gov"}
+
+
+def established(url):
+    """Is an address on a page a reader knows (ESTABLISHED, with any subdomain, or a .gov host)?"""
+    try:
+        import urllib.parse
+        host = (urllib.parse.urlsplit(url or "").hostname or "").lower()
+    except ValueError:
+        return False
+    return bool(host) and (host.endswith(".gov") or any(host == h or host.endswith("." + h) for h in ESTABLISHED))
 
 
 def blocked_host(url):

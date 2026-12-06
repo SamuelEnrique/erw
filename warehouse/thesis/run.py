@@ -1808,6 +1808,44 @@ def no_second_figure(text, s, log, where, every=False, own=None):
     return " ".join(out)
 
 
+_CLAUSE = re.compile(r":\s+|\s+\(|;\s+|,?\s+(?:and|at|with|after|following|including|while|which)\s+(?=[^.]*\d)")
+
+
+def lead_confirmed(r, raw, ids, log, where, min_words=5):
+    """What a sentence says before the clause that holds a figure no cited source holds: the longest such beginning that
+    is confirmed, as a sentence of its own, or "" (a colon, a bracket, a semicolon or a joining word before a figure ends
+    a beginning)."""
+    raw = clean(raw)
+    for at in reversed([m.start() for m in _CLAUSE.finditer(raw)]):
+        lead = raw[:at].rstrip(" ,")
+        if len(lead.split()) < min_words:
+            continue
+        out, _ = only_confirmed(r, lead + ".", ids, log, where)
+        if out:
+            return out
+    return ""
+
+
+def other_figure(r, s, ids, log, where):
+    """Session 14500 (the verdict on run d29458: a chart of 95 reactors stood above a cited page that writes 94, and the
+    report said nothing of it). When a passage the trend cites gives another figure for the series' own measure (the
+    test of no_second_figure), the Fact ends with that page's own sentence, quoted, so that a reader sees both."""
+    import urllib.parse
+    by_id = {x["id"]: x for x in r.sources.values()}
+    for i in ids or []:
+        x = by_id.get(i)
+        for passage in (x["cited"] if x else []):
+            for line in str(passage).split("\n"):
+                line = re.sub(r"\^\d+|\[\d+\]", "", re.sub(r"^[#>*\s]+", "", line))      # a footnote mark is not part of the sentence
+                for sent in sentences(clean(line)):
+                    sent = re.sub(r"^(?:Tables?|Figures?|Summary|Overview)\s+(?=The\b)", "", sent)
+                    if 30 <= len(sent) <= 220 and not NOT_SHOWN_TEXT.search(sent) and no_second_figure(sent, s, lambda *_: None, where, every=True) != sent:
+                        host = re.sub(r"^www\.", "", (urllib.parse.urlsplit(x.get("url") or "").hostname or ""))
+                        log(f"    {where}: a cited passage of {i} gives another figure for the series' measure; quoted after the Fact: {sent[:120]!r}")
+                        return f'A cited page ({host}) writes: "{sent.rstrip(".")}."'
+    return ""
+
+
 def series_sentence(s):
     """A drawn trend's figures in one sentence, written in code from the series itself: its latest value and its first."""
     pts = [p for p in s["points"] if p[1] is not None]
@@ -1859,7 +1897,7 @@ def page_dates(r, ids):
         s = by_id.get(i)
         if not s:
             continue
-        for m in re.finditer(r"/(20\d\d)[/-](0[1-9]|1[0-2])[/-](0[1-9]|[12]\d|3[01])(?!\d)|/(20\d\d)(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{4,}/", s.get("url") or ""):
+        for m in re.finditer(r"/(20\d\d)[/-](0[1-9]|1[0-2])[/-](0[1-9]|[12]\d|3[01])(?!\d)|/(20\d\d)(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{4,}/|/(20\d\d)(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])/", s.get("url") or ""):
             g = [x for x in m.groups() if x]
             out.add("-".join(g[:3]))
         m = re.fullmatch(r"(\d+) days? ago", (s.get("page_age") or "").strip())
@@ -1934,6 +1972,98 @@ def in_last_year(date, today):
     return dt.date(since.year, since.month, 1) <= day <= today
 
 
+_NOT_SUBJECT = {"The", "NRC", "DOE", "United", "States", "Department", "Energy", "Nuclear", "Power", "Commission", "Regulatory", "USD", "Unit",
+                "Plant", "Office", "Series", "Federal", "January", "February", "March", "April", "May", "June", "July", "August",
+                "September", "October", "November", "December", "Workers", "Congress", "This", "That"}
+
+
+def subject_of(text):
+    """The first proper name of a sentence that is not a body every page names (DOE, NRC) or a month: its subject."""
+    return next((w for w in re.findall(r"\b[A-Z][A-Za-z0-9-]{3,}\b", text or "") if w not in _NOT_SUBJECT), "")
+
+
+def resourced(r, name, t, ids, date, log, where):
+    """Session 14500 (the verdict on run d29458: unknown blogs and a stock-tip page stood under the report's largest
+    figures while established pages the same run had found stated them in their titles). The sources of a row about
+    `name` whose text `t` holds a figure: when its own sources are pages a reader does not know (or are no longer read),
+    the run's established pages whose title names `name` and that hold a figure of `t` take their place, with one page
+    whose own day is in the row's month when none of those carries it. With no established page: a row left with no
+    source takes up to two of the run's pages that name it and hold its figure; a row with sources keeps them. A row is
+    never moved to pages that write its date less exactly than its own did."""
+    import ask as chat_ask
+    by_id = {x["id"]: x for x in r.sources.values()}
+    weak = [i for i in ids if i in by_id and not tb.established(by_id[i].get("url"))]
+    head = next((w for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", name or "") if w.lower() not in _GENERAL_WORDS), "")
+    if (ids and not weak) or not head or not re.search(r"\d", t or ""):
+        return ids
+    none = len(chat_ask.unverified(t, [" "]))
+    cands = []
+    for x in r.sources.values():
+        if x["id"] in ids or not re.search(rf"\b{re.escape(head)}\b", x.get("title") or "", re.I):
+            continue
+        left = len(chat_ask.unverified(t, x["cited"] + [x["title"]]))
+        if left < none:
+            cands.append((left, x["id"]))
+    cands = [i for _, i in sorted(cands, key=lambda c: c[0])]
+    est = [i for i in cands if tb.established(by_id[i].get("url"))][:2]
+    month = iso_of(date)[:7]
+    dated = [i for i in cands if len(month) == 7 and any(p.startswith(month) for p in page_dates(r, [i]))]
+    if est:
+        new = est + [i for i in dated[:1] if not any(e in dated for e in est)]
+        strong = [i for i in ids if i not in weak]
+        if ids and date and len(date_as_sourced(r, date, strong + new)) < len(date_as_sourced(r, date, ids)):
+            out = ids + est[:1]      # the weaker page writes the date: the established one stands beside it
+        else:
+            out = strong + new
+    elif not ids:
+        out = (dated[:1] + [i for i in cands if i not in dated])[:2]
+    else:
+        return ids
+    if out != ids:
+        log(f"    {where}: cited to {', '.join(out) or 'nothing'} (was {', '.join(ids) or 'a page not read today'}): the run's pages that name {head} and hold its figure")
+    return out
+
+
+_PUBLIC_MONEY = re.compile(r"\b(?:loans?|loan guarantees?|commitments?|grants?|awards?|cost-shared?|DOE|Department of Energy|federal|government)\b", re.I)
+
+
+def usd_amounts(text):
+    """Every USD amount a text states, in millions; an amount the text gives as a valuation is not one."""
+    out = []
+    for m in re.finditer(r"(?:USD |\$)(\d[\d,]*(?:\.\d+)?) (million|billion)|(\d[\d,]*(?:\.\d+)?) (million|billion) USD", text or ""):
+        if re.search(r"valu\w*\s+(?:at|of)\s+(?:about |roughly |up to |more than )?$", text[max(0, m.start() - 30):m.start()], re.I) or re.match(r"\s+valuation", text[m.end():], re.I):
+            continue
+        n, unit = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+        out.append(float(n.replace(",", "")) * (1000 if unit == "billion" else 1))
+    return out
+
+
+def largest_checked(fact, rounds, changed, log):
+    """Session 14500 (the verdict on run d29458): the Capital lead said "The largest public money is a federal loan of up
+    to USD 1.9 billion" above a list of the last twelve months that held a commitment of USD 17.5 billion. A sentence
+    that names the largest amount of public money, or the largest private round, is cut when the report's own Capital
+    rows or its events of the twelve months state a larger amount of the same kind."""
+    pool = []
+    for row in rounds:
+        if isinstance(row["amount"], str):
+            line = f"{row['kind']} {row['investors'] if isinstance(row['investors'], str) else ''}"
+            pool += [(a, bool(_PUBLIC_MONEY.search(line)), f"the Capital row of {row['company']}") for a in usd_amounts(row["amount"])]
+    for e in changed:
+        pool += [(a, bool(_PUBLIC_MONEY.search(e["text"]["text"])), f"the event of {e['date']}") for a in usd_amounts(e["text"]["text"])]
+    kept = []
+    for sent in sentences(fact["text"]):
+        mine = usd_amounts(sent)
+        if re.search(r"\blargest\b", sent, re.I) and mine:
+            public = bool(re.search(r"\b(?:public|federal|government)\b", sent, re.I))
+            more = [(a, where) for a, pub, where in pool if pub == public and a > mine[0] * 1.001]
+            if more:
+                a, where = max(more)
+                log(f"    capital fact: a sentence names the largest amount ({mine[0]:g} million USD) and {where} states {a:g} million; cut: {sent[:120]!r}")
+                continue
+        kept.append(sent)
+    return dict(fact, text=" ".join(kept))
+
+
 def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts, w, chosen, pol, log):
     """The report of a run since session 169 (version 2). It keeps every key of version 1, so a page that reads only
     those still draws it: the connector tabs' keys hold empty lists."""
@@ -1989,6 +2119,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s:
             said = no_second_figure(said, s, log, f"trend {n} fact")
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
+        if s and said:
+            said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
         fact = {"text": said or "not confirmed", "sources": ids}
         item = {"n": n, "title": clean(t["title"]), "fact": fact, "sources": ids, "table": {"columns": [], "rows": []},
                 "chart": {"kind": "none", "title": "", "category": 0, "values": [1], "unit": ""}, "series": None, "no_series": NO_SERIES}
@@ -2028,9 +2160,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # session 12410 (T5): each listed incumbent's ticker and status from the SEC's list of tickers (m2 itself is kept as written)
     m2 = dict(m2, incumbents=dict(m2["incumbents"], players=tb.incumbents_checked(m2["incumbents"]["players"], log)))
     rounds = []
+    parts = []      # rows left out because the amount offered is in no cited passage: (place, row, sources, amount)
     # session 12410 (T1): no Seed or Series round for a company the report's incumbents or the SEC's list give as listed
     for x in tb.listed_rounds(cap["rounds"], m2["incumbents"]["players"], log):
-        ids = keep(x["sources"])
+        ids = resourced(r, x.get("company", ""), f"{x.get('amount') or ''} {x.get('currency') or ''}", keep(x["sources"]), x.get("date") or "", log,
+                        f"capital {x.get('company')}")
         if not ids:
             continue
         x = dict(x, sources=ids)
@@ -2050,11 +2184,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         # date a passage gives, says nothing a reader can use
         if not isinstance(row["amount"], str) and (row["amount"]["missing"] == "not_confirmed" or not isinstance(row["date"], str)):
             log(f"    capital {x['company']} ({x['kind']}): its amount is in no cited passage (date {x['date']!r}); the row is left out")
+            parts.append((len(rounds), x, ids, asked_amount))
             continue
         # the run written from kept research: two rows of one financing stood with "not disclosed" for the amounts the
         # model gave and no passage held; such a row says nothing a reader can use
         if not isinstance(row["amount"], str) and re.search(r"\d", asked_amount):
             log(f"    capital {x['company']} ({x['kind'][:60]}): the amount offered ({asked_amount}) is in no cited passage; the row is left out")
+            parts.append((len(rounds), x, ids, asked_amount))
             continue
         figure = re.search(r"\d[\d,.]*", row["amount"]) if isinstance(row["amount"], str) else None
         if figure and (not isinstance(row["date"], str) or re.fullmatch(r"\d{4}", row["date"])):
@@ -2069,6 +2205,32 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             row["investors"] = "U.S. Department of Energy"
         used.update(ids)
         rounds.append(row)
+    # session 14500 (the verdict on run d29458): a financing the model gave as two rows (USD 368 million from backers,
+    # USD 275 million from the DOE) lost both, because the cited page writes their sum ("Raises $643 Million"). Rows of
+    # one company and one month that were left out for their amounts are written as one row when a cited passage holds
+    # the sum of the amounts beside the currency; the row names no payer
+    groups = {}
+    for at, x, ids, asked in parts:
+        groups.setdefault((" ".join(sorted(tb.corp_keys(x["company"]))), iso_of(x["date"])[:7], x["currency"]), []).append((at, x, ids, asked))
+    added = 0
+    for (_, month, cur), group in groups.items():
+        sizes = [re.fullmatch(r"(\d[\d,]*(?:\.\d+)?) (million|billion)", asked.strip()) for _, _, _, asked in group]
+        if len(group) < 2 or not all(sizes) or len({m.group(2) for m in sizes}) != 1:
+            continue
+        total = f"{sum(float(m.group(1).replace(',', '')) for m in sizes):g} {sizes[0].group(2)}"
+        ids = list(dict.fromkeys(i for _, _, ids_, _ in group for i in ids_))
+        x = dict(group[0][1], amount=total, sources=ids)
+        if tb.amount_in_currency(r, x, log) != total or not isinstance(cell(amount_words(total, cur), r, ids, log, f"capital {x['company']}, the sum"), str):
+            continue
+        date = date_as_sourced(r, x["date"], ids)
+        lead = re.split(r":\s+|\s+\(|;\s+", _REMARK.sub("", clean(x["kind"])), maxsplit=1)[0]
+        kind, _ = only_confirmed(r, lead, ids, log, f"capital {x['company']} round")
+        row = {"date": date or {"missing": "not_confirmed", "note": NOTE["not_confirmed"]}, "company": _REMARK.sub("", clean(x["company"])), "kind": kind or "Funding",
+               "amount": amount_words(total, cur), "investors": cell("", r, ids, log, "capital investors"), "sources": ids}
+        log(f"    capital {x['company']}: {len(group)} rows left out for their amounts are written as one: their sum ({total} {cur}) stands in a cited passage")
+        rounds.insert(group[0][0] + added, row)
+        added += 1
+        used.update(ids)
     cap_ids =sorted({i for x in rounds for i in x["sources"]})
     # session 14500: each company with its status and, for one that is not listed, its latest round where a source gives it
     sec = tb.sec_listed()
@@ -2138,7 +2300,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             continue
         asked = clean(p.get("latest_round", ""))
         if status != "Public":
-            rids = keep(p.get("latest_round_sources")) or ids
+            rids = keep(p.get("latest_round_sources"))
+            if asked and re.search(r"\d", asked):      # session 14500: read in the run's established pages that state it, and the company's own
+                rids = resourced(r, name, _REMARK.sub("", asked), rids, "", log, f"company {name} latest round")
+                rids = rids + [i for i in ids if i not in rids]
+            rids = rids or ids
             if asked and asked.lower() not in ("not disclosed", "none", "n/a", "not stated", "unknown"):
                 got, _ = only_confirmed(r, _REMARK.sub("", asked), rids, log, f"company {name} latest round")
                 row["round"] = got or {"missing": "not_confirmed", "note": NOTE["not_confirmed"]}
@@ -2167,6 +2333,22 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if when and not isinstance(row["date"], str) and iso_of(when.group(0)):
                 row["date"] = iso_of(when.group(0))
                 log(f"    capital {row['company']}: its date from the company's confirmed round ({row['date']})")
+    # session 14500 (the verdict on run d29458: Kairos Power's round read "not confirmed" beside a page titled "Raises
+    # $643 Million"): a company that is not listed and has no confirmed round takes it from its own Capital row, when
+    # that row is not public money alone: the row's name, amount and month
+    for p in players:
+        if p["status"] == "Public" or isinstance(p.get("round"), str):
+            continue
+        mine = [row for row in rounds if isinstance(row["amount"], str) and tb.corp_keys(row["company"]) & tb.corp_keys(p["name"])
+                and not re.search(r"\b(?:loans?|grants?|awards?|cost-shared?)\b", row["kind"], re.I)
+                and not (isinstance(row["investors"], str) and re.search(r"Department of Energy", row["investors"]))]
+        mine.sort(key=lambda row: row["date"] if isinstance(row["date"], str) else "", reverse=True)
+        if mine:
+            row = mine[0]
+            amount = re.sub(r"^(.*) USD$", r"USD \1", row["amount"])
+            p["round"] = ", ".join(x for x in (row["kind"], amount, iso_in_words(row["date"][:7]) if isinstance(row["date"], str) else "") if x)
+            p["sources"] = list(dict.fromkeys(p["sources"] + row["sources"]))
+            log(f"    company {p['name']}: its latest round from its own Capital row: {p['round'][:100]!r}")
     # the owner's bar: each company with its true status. With six or more whose status a source or the SEC's list
     # gives, a company left without one is not shown.
     # the verdict on the final round of 6 December: Global Laser Enrichment's row said "jointly-controlled venture between
@@ -2188,7 +2370,21 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     risks = []
     for x in m2["risks"]["risks"]:
         ids = keep(x["sources"])
+        if not ids and x["sources"] and re.search(r"\d", x["how_it_breaks_the_thesis"]):
+            # session 14500: its pages are not read today (the blocked list grew). It stays only when other pages of the
+            # run hold its figures and one of them names its subject
+            how, _ = only_confirmed(r, x["how_it_breaks_the_thesis"], ids, log, "risk, its pages not read today")
+            who = subject_of(x["how_it_breaks_the_thesis"])
+            if not (how and ids and who and re.search(rf"\b{re.escape(who)}\b", " ".join(r.texts_of(ids)))):
+                log(f"    risk: its pages are not read today and no other page of the run holds it; left out: {clean(x['risk'])[:80]!r}")
+                continue
         how, _ = only_confirmed(r, x["how_it_breaks_the_thesis"], ids, log, "risk") if ids else ("", 0)
+        if ids and not how:
+            # session 14500: three of six risks were lost whole for one figure each ("..., which expires in 2032"): what
+            # the line says before that figure stays when it is a statement of its own
+            how = lead_confirmed(r, x["how_it_breaks_the_thesis"], ids, log, "risk, up to a figure no source holds")
+            if how:
+                log(f"    risk {clean(x['risk'])[:60]!r}: kept up to the figure no cited passage holds: {how[:100]!r}")
         if ids and how:
             not_known, _ = only_confirmed(r, x["not_known"], ids, log, "risk, not known")      # session 14500: held to the same check
             risks.append({"risk": clean(x["risk"]), "how": how, "not_known": not_known, "sources": ids})
@@ -2198,11 +2394,17 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     questions = []
     for q in (m1.get("open_questions") or [])[:6]:
         ask_ = clean(q.get("question", ""))
+        if q.get("sources") and not keep(q.get("sources")):      # session 14500: every page it cited is off the list of pages read
+            log(f"    open question: none of its pages is read today; left out: {ask_[:100]!r}")
+            continue
         if re.search(r"\d", ask_):      # a question that states a figure is held to the same check
             ask_, _ = only_confirmed(r, ask_, keep(q.get("sources")), log, "open question")
         if not ask_:
             continue
         why = T(q.get("why_open", ""), q.get("sources"), "open question")
+        if q.get("sources") and not why["sources"]:      # session 14500: every page it cited is off the list of pages read
+            log(f"    open question: none of its pages is read today; left out: {ask_[:100]!r}")
+            continue
         questions.append({"question": ask_, "why": why if why["text"] != "not confirmed" else {"text": "", "sources": why["sources"]}})
     # session 14500: the sentence above the actions is the one written from the notes; the pick's own sentence restated
     # the niche ("... niche encompasses regulatory approvals ...") and is no longer asked for
@@ -2229,13 +2431,38 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # alone, which is then the date shown), and its sentence holds no figure the sources do not hold. Newest first.
     today = dt.date.today()
     changed = []
+    # session 14500 (the verdict on run d29458: the scope left uprates out and the list held a loan for uprates): the
+    # first word of each out-of-scope line, when the niche's own words do not hold it, marks an event as outside
+    own_words = f"{niche} {sc['definition']} {' '.join(str(x.get('item', '')) for x in sc['in_scope'])}".lower()
+    outside = [m.group(0).lower().rstrip("s") for m in (re.match(r"[A-Za-z]{6,}", clean(x["item"])) for x in sc["out_of_scope"]) if m]
+    outside = [w for w in outside if w not in own_words]
     for e in tim.get("changed") or []:
         ids = keep(e.get("sources"))
         date = clean(e.get("date", ""))
+        if not ids and e.get("sources"):      # its page is not read today: the run's pages that name its subject and hold its figure
+            ids = resourced(r, subject_of(clean(e.get("what", ""))), clean(e.get("what", "")), ids, date, log, "last twelve months")
         if not ids or not in_last_year(date, today):
             log(f"    last twelve months: {date!r} is outside the span, or the event names no known source; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
+        hit = next((w for w in outside if re.search(rf"\b{w}", clean(e.get("what", "")), re.I)), "")
+        if hit:
+            log(f"    last twelve months: the scope leaves {hit}s out; left out: {clean(e.get('what', ''))[:100]!r}")
+            continue
         what = T(e.get("what", ""), ids, "last twelve months")
+        if what["text"] == "not confirmed":
+            # the verdict on run d29458: "Kairos Power lined up USD 643 million ...: USD 368 million from ..." was lost whole
+            # for the parts after its colon. What an event says before a colon or a bracket stands on its own
+            # (and before a clause that adds a figure: "... a USD 1 billion Series B at a reported USD 6 billion valuation")
+            raw = clean(e.get("what", ""))
+            cuts = [m.start() for m in re.finditer(r":\s+|\s+\(|;\s+|,?\s+(?:at|with|after|following|including|while|which)\s+(?=[^.]*\d)", raw)]
+            for at in reversed(cuts):
+                lead = raw[:at].rstrip(" ,")
+                if len(lead.split()) < 6:
+                    continue
+                again = T(lead + ".", ids, "last twelve months, up to a figure no source holds")
+                if again["text"] != "not confirmed":
+                    what = again
+                    break
         asked_date = date
         date = date_as_sourced(r, date, what["sources"])
         if (not date or re.fullmatch(r"\d{4}", date)) and what["text"] and what["text"] != "not confirmed":
@@ -2259,7 +2486,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), "rounds": rounds},
+              "capital": {"fact": largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), "rounds": rounds},
               "incumbents": {"fact": F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
@@ -2600,6 +2827,10 @@ def assemble_again(path, log):
     old = st["report"]
     r = tb.Researcher.__new__(tb.Researcher)
     r.sources, r.erw, r.log = st["sources"], st["erw"], log
+    gone = [k for k, x in r.sources.items() if tb.blocked_host(x.get("url"))]
+    if gone:      # a page put on the blocked list since the run is not read: its rows are read in the run's other pages
+        log(f"  {len(gone)} of the run's sources are on the blocked list today and are not read: {', '.join(sorted({tb.blocked_host(r.sources[k].get('url')) for k in gone}))}")
+        r.sources = {k: x for k, x in r.sources.items() if k not in gone}
     drawn = {t["series"]["id"]: t for t in old["trends"] if t.get("series")}
     series, series_ids = {}, {}
     for n, pick in sorted((st.get("picks") or {}).items()):      # the trends' own numbers, as the structure call gave them
