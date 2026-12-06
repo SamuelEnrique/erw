@@ -4,7 +4,7 @@
 // from the connectors' raw files and checks against the table.
 import sample from "@/data/about_sample.json";
 import { Tip } from "@/components/tool/ToolPage";
-import { CostTable, type CostColumn, type CostRow } from "@/components/look";  // chain 800 (session 13050, look B)
+import { CostTable, Fold, type CostColumn, type CostRow } from "@/components/look";  // chain 800 (session 13050, look B)
 
 type Grid = { grid: string; report: string; file: string; retrieved_at: string; url: string; header: string[]; rows: string[][];
   erw: { entity: string; variable: string; ts_utc: string; value: string; unit: string; freq: string } };
@@ -28,6 +28,24 @@ const allFigures = (cells: readonly unknown[]) => cells.length > 0 && cells.ever
 // "TH_NP15_GEN-APND"), never words, so it stays on one line and the table scrolls inside its own box
 const code = (v: string) => <span className="whitespace-nowrap">{v}</span>;
 
+// Session 14000 (look B, the mockup "About"): the three grids' rows in one short table first, a row a grid, as the
+// mockup draws "As the grid publishes it, Its time and place, Its price"; the full tables fold under it. Every cell is
+// the published cells verbatim: the price column is the last of KEEP, the time and place every other kept column, each
+// named by its own header once, its distinct values in the file's order ("NODE TH_NP15_GEN-APND").
+const and = (v: string[]) => (v.length < 2 ? v.join("") : `${v.slice(0, -1).join(", ")} and ${v[v.length - 1]}`);
+export function timeAndPlace(header: string[], rows: string[][], keep: string[]): string {
+  return keep.slice(0, -1).map((h) => {
+    const i = header.indexOf(h);
+    if (i < 0) return "";
+    const vals = rows.map((r) => String(r[i] ?? "").trim()).filter((v, k, a) => v && a.indexOf(v) === k);
+    return vals.length ? `${h} ${and(vals)}` : "";
+  }).filter(Boolean).join(", ");
+}
+export function pricesOf(header: string[], rows: string[][], keep: string[]): string {
+  const i = header.indexOf(keep[keep.length - 1] ?? "");
+  return i < 0 ? "" : rows.map((r) => String(r[i] ?? "").trim()).join(", ");
+}
+
 export function BeforeAfter() {
   const grids = (sample as { grids: Grid[] }).grids;
   return (
@@ -36,8 +54,20 @@ export function BeforeAfter() {
     <div className="grid gap-8" data-before-after={grids.length}>
       <div className="min-w-0">
         <h3 className="mb-2 text-sm font-semibold">Before</h3>
+        <div data-before-summary={grids.length}>
+          <CostTable
+            caption="The same price as each grid publishes it"
+            columns={[{ key: "grid", label: "As the grid publishes it" }, { key: "place", label: "Its time and place" }, { key: "price", label: "Its price", numeric: true }]}
+            rows={grids.map((g) => { const keep = KEEP[g.grid] ?? g.header; return { key: g.grid, cells: {
+              grid: <span className="font-normal">{g.grid}, {g.report}</span>,
+              place: <span className="text-muted">{timeAndPlace(g.header, g.rows, keep)}</span>,
+              price: pricesOf(g.header, g.rows, keep) } }; })}
+          />
+        </div>
         {/* session 13050 (look B): each grid's rows in a CostTable, its name a plain line above it, no box round either;
-            the publisher's header and cells as published */}
+            the publisher's header and cells as published. Session 14000: folded under the short table above */}
+        <div className="mt-3">
+        <Fold label="Each grid's rows, as published" value="three files, their own headers">
         <div className="grid gap-5">
           {grids.map((g) => {
             const idx = (KEEP[g.grid] ?? g.header).map((h) => g.header.indexOf(h)).filter((i) => i >= 0);
@@ -53,6 +83,8 @@ export function BeforeAfter() {
               </div>
             );
           })}
+        </div>
+        </Fold>
         </div>
       </div>
       <div className="min-w-0">
