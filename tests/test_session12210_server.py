@@ -66,20 +66,18 @@ class TheServersView(unittest.TestCase):
         self.assertNotIn("() => false", rv)
         nav = src("site", "components", "Nav.tsx")
         self.assertIn("const reviewer = useReviewer() && !internal;", nav)
-        self.assertIn("{(reviewer ? REVIEWER_MENUS : MENUS).map((g, gi) => {", nav)
-        self.assertIn("pages: g.pages.filter((p) => reviewerMay(p.href))", nav)
+        # session 14000 (look B): the reviewer's menu is lib/reviewer.ts REVIEWER_NAV, the mockup's six plain links
+        self.assertIn("{reviewer ? REVIEWER_NAV.map((n) => (", nav)
+        self.assertIn(")) : MENUS.map((g, gi) => {", nav)
         self.assertIn('<span hidden={reviewer} className="nav-aside', nav)
 
     def test_r1_menu_the_reviewers_menu_names_no_closed_tool(self):
-        # Nav.tsx's REVIEWER_MENUS, worked out from lib/pages.ts and lib/reviewer.ts as Nav.tsx works it out
+        # session 14000 (look B): Nav.tsx draws lib/reviewer.ts REVIEWER_NAV for a reviewer (until 14000 REVIEWER_MENUS,
+        # lib/pages.ts's groups filtered by reviewerMay)
         out = run_js(
             'const p = await import("./lib/pages.ts"); const r = await import("./lib/reviewer.ts");'
             "const name = (x) => x.menu ?? x.label;"
-            "const menus = p.GROUPS.filter((g) => !g.aside).map((g) => {"
-            "  const sub = g.sub ? { ...g.sub, pages: g.sub.pages.filter((x) => r.reviewerMay(x.href)) } : undefined;"
-            "  return { ...g, pages: g.pages.filter((x) => r.reviewerMay(x.href)), sub: sub && sub.pages.length > 0 ? sub : undefined };"
-            "}).filter((g) => g.pages.length + (g.sub?.pages.length ?? 0) > 0);"
-            "const words = menus.flatMap((g) => [g.label, ...(g.sub ? [g.sub.label] : []), ...[...g.pages, ...(g.sub?.pages ?? [])].flatMap((x) => [name(x), x.href])]);"
+            "const words = r.REVIEWER_NAV.flatMap((x) => [x.label, x.href]);"
             "const all = p.GROUPS.filter((g) => !g.aside).flatMap((g) => [...g.pages, ...(g.sub?.pages ?? [])].map(name));"
             "console.log(JSON.stringify({ words, all }));")
         self.assertTrue(out["words"], "the reviewer's menu is not empty")

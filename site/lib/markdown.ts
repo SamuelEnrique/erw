@@ -37,6 +37,9 @@ export type Docs = {
   findings_files?: string[];
   // session 24: the tool counts by status, from docs/platform-tools.md
   platform: { total: number; yes: number; partial: number; no: number; planned: number };
+  // session 14000: the whole warehouse as STATUS.md has it (scripts/build-content.mjs warehouseStatus); null when the file
+  // could not be read, absent in a bundle built before session 14000
+  warehouse_status?: { generated: string; all: { tables: number; rows: number }; public: { tables: number; rows: number } } | null;
   // session 21: warehouse/metadata/sources.csv, for /terms
   sources: { source: string; publisher: string; report: string; report_url: string; license: string; tables: string }[];
   // session 35: the grid pages' config (docs/grids/grids.json) and written layer (docs/grids/<slug>.md)

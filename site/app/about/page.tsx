@@ -8,6 +8,7 @@ import { LineageMap } from "@/components/about/LineageMap";
 import { counts, lineage } from "@/lib/about";
 import { catalogue } from "@/lib/data";
 import { DOCS } from "@/lib/markdown";
+import { WarehouseCounts } from "@/components/look";   // session 14000: the whole warehouse's counts lead
 import { GLOSSARY, glossaryId } from "@/lib/glossary";
 import { PAGES } from "@/lib/pages";
 import { attempt } from "@/lib/supabase";
@@ -55,16 +56,14 @@ export default async function About() {
             below read the same tables, never a copy of their own.
           </p>
 
-          {/* session 13050 (look B): the four boxed counts as one line in ink, the same expressions and the same labels
-              (window 2's, row 33), each figure in weight; data-about-counts stays */}
-          {c ? (
-            <p className="mt-5 max-w-[68ch] leading-relaxed" data-about-counts="1">
-              <span className="font-semibold tabular-nums">{n(c.tables)}</span> tables with public rows,{" "}
-              <span className="font-semibold tabular-nums">{n(c.rows)}</span> rows,{" "}
-              <span className="font-semibold tabular-nums">{n(c.publishers)}</span> publishers and{" "}
-              <span className="font-semibold tabular-nums">{n(c.reports)}</span> source reports.
-            </p>
-          ) : <NoData what="the live catalogue" reason={cat.ok ? "" : cat.reason} />}
+          {/* session 14000 (Samuel's word of 5 December 2026): the whole warehouse leads, as STATUS.md has it (tables, rows,
+              and how many of each are public; components/look/WarehouseCounts.tsx), then the site's own counts below */}
+          {/* the site's four counts (session 13050's line) are the part's second line, the same expressions; data-about-counts stays */}
+          <div className="mt-5" data-about-counts="1">
+            <WarehouseCounts status={DOCS.warehouse_status} site={c ? { tables: c.tables, rows: c.rows, publishers: c.publishers, reports: c.reports } : null} />
+          </div>
+          {!c ? <NoData what="the live catalogue" reason={cat.ok ? "" : cat.reason} /> : null}
+          {/* session 13050 (look B) drew the four counts as one line in ink here; session 14000 moved it into the part above */}
           {c ? (
             <p className="mt-2 text-xs">
               Counted from the site&apos;s catalogue{c.newest ? `; last updated ${new Date(c.newest).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}` : ""}.

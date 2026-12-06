@@ -74,8 +74,8 @@ class Start(unittest.TestCase):
     def test_la82_measure(self):
         page = src("site", "app", "start", "page.tsx")
         self.assertIn('<ol className="ml-5 max-w-[68ch] list-decimal text-sm">', page)
-        self.assertIn('<p className="max-w-[68ch] text-sm">{d.line}</p>', page)
-        self.assertNotIn('<p className="text-sm">{d.line}</p>', page)
+        # session 14000: the door's line is in the Fold's paragraph with its title, under the brand's measure
+        self.assertIn('<ol className="ml-5 max-w-[68ch] list-decimal text-sm">{d.steps.map', page)
 
 
 class GridPickers(unittest.TestCase):

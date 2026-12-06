@@ -13,6 +13,7 @@ import { useInternal } from "@/components/Internal";
 import { Stage } from "./motion/Stage";
 import type { Finding } from "./motion/types";
 import { fmt } from "./motion/draw";
+import { HeadlineFigure } from "@/components/look";   // session 14000 (look B, the mockup "Research"): the finding's figure first
 import { byNewest, csvOf, dayWords, pickDay, takenWords, todayPacific } from "@/lib/dailyrules";
 
 
@@ -21,11 +22,31 @@ const KEY = "finding";
 const H2 = "mb-3 border-b border-rule pb-1 font-serif text-xl text-accent";
 const readAddress = () => (typeof window === "undefined" ? "" : new URLSearchParams(window.location.search).get(KEY) ?? "");
 
+/** session 14000 (look B, the mockup "Research"): the finding leads with its figure, as the mockup's 49.7 does: the
+ *  chart's own latest value, written by the chart's own format (fmt), large in the cardinal serif; its first value and
+ *  the one before the latest beside it; the finding's sentence under them. A chart with one row of values over time
+ *  (columns, line, area, stairs) has such a figure; any other leads with its sentence alone. No figure is computed:
+ *  each is a point of the finding's file, as the chart draws it. */
+function Lead({ f }: { f: Finding }) {
+  const c = f.chart;
+  const pts = c.type === "columns" || c.type === "line" || c.type === "area" || c.type === "stairs" ? c.points : [];
+  const last = pts.at(-1);
+  if (!last || pts.length < 3) return <p className="daily-sentence daily-lead" data-daily-sentence="1">{f.sentence}</p>;
+  const first = pts[0], prev = pts[pts.length - 2];
+  return (
+    <div className="daily-headline" data-daily-headline={f.id}>
+      <HeadlineFigure label={f.title} value={fmt(last.value, c.fmt)} unit={`in ${last.label}`}
+        secondary={[{ value: fmt(first.value, c.fmt), label: `in ${first.label}` }, { value: fmt(prev.value, c.fmt), label: `in ${prev.label}` }]}
+        sentence={<span data-daily-sentence="1">{f.sentence}</span>} />
+    </div>
+  );
+}
+
 function Facts({ f }: { f: Finding }) {
   const href = `data:text/csv;charset=utf-8,${encodeURIComponent(csvOf(f))}`;
   return (
     <div className="daily-facts" data-daily-facts={f.id}>
-      <p className="daily-sentence" data-daily-sentence="1">{f.sentence}</p>
+      {/* session 14000 (look B, the mockup "Research"): the sentence leads the finding, over the chart (Lead) */}
       <dl className="daily-list">
         <div><dt>Table</dt><dd>{f.table.map((t, i) => <span key={t}>{i ? ", " : ""}<code>{t}</code></span>)}</dd></div>
         <div><dt>Publisher</dt><dd>{f.publisher}</dd></div>
@@ -110,6 +131,7 @@ export function Daily({ approved, built }: { approved: Finding[]; built: string 
               {waits.has(shown.id) ? <strong className="daily-waits" data-daily-waits="1">Awaiting approval: only the internal view shows it</strong> : null}
               {shown.id !== ofDay?.id && ofDay ? <button type="button" className="daily-back" onClick={() => open(null)}>Back to {ofDay.date === today ? "today's finding" : "the newest finding"}</button> : null}
             </p>
+            <Lead f={shown} />
             <Stage key={shown.id} f={shown} />
             <Facts f={shown} />
           </>

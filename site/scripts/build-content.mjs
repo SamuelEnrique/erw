@@ -230,6 +230,24 @@ for (const line of read(path.join(docs, "platform-tools.md")).split("\n")) {
   }
 }
 
+// Session 14000 (chain 800, Samuel's word of 5 December 2026): the whole warehouse as STATUS.md has it, for the counts on
+// /start, /about and /data: its tables and rows, all and public, and the moment the file was generated. Read from the
+// generated file (warehouse/metadata/build_status.py writes it from coverage.csv; the daily run commits it), never typed.
+// A file that cannot be read this way gives null, and the pages say the count was not read rather than show a number.
+function warehouseStatus() {
+  const p = path.join(repo, "STATUS.md");
+  if (!fs.existsSync(p)) return null;
+  const text = fs.readFileSync(p, "utf8");
+  const row = (label) => {
+    const m = text.match(new RegExp(`^\\| ${label} \\| ([0-9,]+) \\| ([0-9,]+) \\|`, "m"));
+    return m ? { tables: Number(m[1].replace(/,/g, "")), rows: Number(m[2].replace(/,/g, "")) } : null;
+  };
+  const gen = text.match(/^Generated (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) UTC/m);
+  const all = row("All"), pub = row("Public");
+  if (!all || !pub || !gen) return null;
+  return { generated: `${gen[1]} UTC`, all, public: pub };
+}
+
 // Session 35: the grid pages' written layer (docs/grids/<slug>.md) and their config (docs/grids/grids.json); every grid
 // the config names must have its markdown, or the build fails
 const gridConfig = JSON.parse(read(path.join(docs, "grids", "grids.json")));
@@ -244,6 +262,7 @@ const out = {
   grid_tables: { read_at: gridTables.read_at, grids: gridTables.grids },
   grids,
   platform,
+  warehouse_status: warehouseStatus(),   // session 14000
   analysis,
   digest_charts: digestChartRecords,
   findings_files: findingsFiles,

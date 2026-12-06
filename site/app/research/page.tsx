@@ -24,6 +24,7 @@ import { analysisForReader, cardShown, digestShown, tableShown } from "@/lib/res
 import { internalView } from "@/lib/researchviewer";
 import { Daily } from "@/components/research/Daily";              // session 12600 (chain 810): one finding a day, in the motion layout
 import { InternalOnly } from "@/components/research/InternalOnly";
+import { Fold as LookFold } from "@/components/look";   // session 14000 (look B, the mockup "Research"): the lead into "Method"
 import { approvedFindings } from "@/lib/daily";
 import { BATTERY, todayPacific } from "@/lib/dailyrules";
 // the motion frame's and the daily finding's styles: imported by the page, so the components draw in Node without them
@@ -158,15 +159,27 @@ export default async function ResearchPage() {
   const gridChoices = [...GRIDS, NO_GRID].filter((g) => items.some((i) => i.grids.includes(g.id))).map(({ id, label }) => ({ id, label }));
   const topicChoices = [...TOPIC_RULES, OTHER_TOPIC].filter((t) => items.some((i) => i.topics.includes(t.id))).map(({ id, label }) => ({ id, label }));
 
+  // session 14000 (look B, the mockup "Research"): with the daily part, the lead's words fold into "Method" under the
+  // library (drawn below it, so the library itself stays the same for every reader)
+  const methodFold = daily ? (
+    <div className="mb-10" data-research-method="1">
+      <LookFold label="Method">
+        <p className="m-0 max-w-[68ch] text-sm">
+          One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and
+          topic. <Link href={METHOD}>Method note</Link>.
+        </p>
+      </LookFold>
+    </div>
+  ) : null;
+
   return (
     <Brand>
       <ToolPage>
         <div data-chart-tokens="1" data-research="1">
+          {/* session 14000 (look B, the mockup "Research"): with a finding of the day, the page opens on it under the title;
+              the lead's words, not in the mockup, fold into "Method" under the library (below), word for word */}
           <ToolHeader title="Research"
-            lead={daily ? <>
-              One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and
-              topic. <Link href={METHOD}>Method note</Link>.
-            </> : <>
+            lead={daily ? undefined : <>
               The findings library: questions put to the warehouse, each answered with one chart, its figures, its tables and
               its data, filed by grid and topic. <Link href={METHOD}>Method note</Link>.
             </>} />
@@ -192,6 +205,8 @@ export default async function ResearchPage() {
               <Library items={items} grids={gridChoices} topics={topicChoices} />
             )}
           </ToolSection>
+          {/* session 14000 (look B, the mockup "Research", its fold "Method"): the lead that stood under the title */}
+          {methodFold}
 
           {/* session 12600: what the page had before, each part as it was and in the order it had, for the internal view */}
           {/* chain 805 (R1): rendered for the internal view alone, so a reviewer's page and its data carry none of it */}

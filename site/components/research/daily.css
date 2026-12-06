@@ -12,6 +12,12 @@
 }
 .brand-a .daily-none { font-size: 14px; }
 
+/* session 14000 (look B, the mockup "Research"): the figure and its sentence over the chart, and the frame narrowed so the
+   figure, the sentence and the chart are read together at first sight (the mockup's chart is about 310 px high) */
+.brand-a .daily-headline { margin: 4px 0 24px; }
+.brand-a .daily-lead { margin: 4px 0 20px; font-size: 24px; }
+.brand-a .daily-today .mo-wrap { max-width: 760px; }
+
 /* under the frame: the figure in one sentence, then where it came from */
 .brand-a .daily-facts { margin-top: 16px; }
 .brand-a .daily-sentence { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; max-width: 68ch; margin: 0 0 12px; }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { Related } from "@/components/Related";
-import { ToolHeader, ToolPage } from "@/components/tool/ToolPage";
+import { Tip, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { GRID_VIEW_TABLES } from "@/lib/gridtables";
 import { licenseNeededTables } from "@/lib/license";
@@ -134,7 +134,9 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
         <div data-grid-tool={grid.slug} data-grid-tool-view={view} data-grid-ask={p.ask ? "open" : "panel"}>
           {/* chain 820 (look parts), applied by chain 800 (session 13041): the tables and licenses line moved from under
               the title to one Fold at the foot of the page (below) */}
-          <ToolHeader crumb="The grid" title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} lead={LEAD[view]} />
+          {/* session 14000 (look B, the mockup "GridMix"): the tab's lead, not in the mockup, is the crumb's hover tip, word
+              for word, so the figures come up to the first screen */}
+          <ToolHeader crumb={<>The grid<Tip label="this tab" id={`grid-lead-${view}`}>{LEAD[view]}</Tip></>} title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} />
           {/* chain 820 (look parts): the grids as the tabs they are; a reviewer's browser does not draw the held grids
               (ViewTabs reviewerHides); each grid's full name, the old button's hover, is the tab's own title */}
           {/* chain 800, session 13060 (row LA28), kept by session 13090's merge: the held grids' tabs are left out on the
