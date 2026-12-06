@@ -37,8 +37,22 @@ export type FunnelStage = { id: string; label: string; n: number };
 export type FunnelCompany = { name: string; reached: string; stopped: string; score: number | null; sourcing: string[]; sources: string[] };
 export type PipelineCompany = { name: string; founders: Cell; signal: string; access: Cell; tam: Cell; trends: number[]; confidence: number; sources: string[] };
 export type Round = { date: Cell; company: string; kind: string; amount: Cell; investors: Cell; sources: string[] };
-export type Player = { name: string; kind: string; ticker: string; metric: string; value: Cell; as_of: string; sources: string[] };
+export type Player = {
+  name: string; kind: string; ticker: string; metric: string; value: Cell; as_of: string; sources: string[];
+  /** Session 14502 (a report written from 6 December 2026): what the company is, "Public", "Private", "Subsidiary",
+   * "State-owned", "Government" or "Nonprofit", or "" when no source says. Absent on every report written before; when
+   * any player of a report carries it, the Companies tab draws its columns Company, Status, Role in the niche, Latest
+   * round, As of. */
+  status?: string;
+  /** Session 14502: the company's latest announced funding round where a source gives it ("Series C, USD 650 million,
+   * February 2026, led by X"), or a Missing; absent or Missing for a listed company. Its sources are the row's. */
+  round?: Cell | null;
+};
 export type Risk = { risk: string; how: string; not_known: string; sources: string[] };
+/** Session 14502: one thing that changed in the last twelve months; `date` is "2026-03", "2026-03-14" or "". */
+export type Changed = { date: string; text: Text };
+/** Session 14502: a question the sources leave open, with the one line that says why it matters. */
+export type OpenQuestion = { question: string; why: Text };
 export type PolicyAction = { date: string; agency: string; title: string; why: string; url: string; read: string };
 
 export type Report = {
@@ -56,7 +70,11 @@ export type Report = {
   risks: Risk[];
   policy: { fact: string; actions: PolicyAction[] };
   /** Session 169 (version 2): is the market still being installed or already deploying, with the evidence. */
-  timing?: { stage: string; text: Text; evidence: Text[] } | null;
+  timing?: { stage: string; text: Text; evidence: Text[];
+    /** Session 14502: what changed in the last twelve months, newest first as the report gives it. Absent before. */
+    changed?: Changed[] | null } | null;
+  /** Session 14502: the open questions, drawn under the risks. Absent on every report written before. */
+  open_questions?: OpenQuestion[] | null;
   /** Session 169 (version 2): the columns each connector tab will hold once a provider's answer is pasted. */
   connector_tabs?: { note: string; columns: Record<string, string[]> } | null;
   /** Session 169: present when the run was started with "Run anyway" on a niche the gate refused (lib/thesis/niche.ts;

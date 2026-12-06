@@ -65,6 +65,46 @@ export function marketReport() {
       investors: ["Investor", "Companies backed in this niche", "Lead in", "Latest round seen", "Source"] } },
   };
 }
+/** Session 14502: a finished run of the market research as the builder writes it from 6 December 2026: every trend drawn
+ * (three), each company of the Companies tab with its status and, where the fixture gives one, its latest round (a
+ * string, a Missing, or nothing for a listed company), what changed in the last twelve months under Timing, and the
+ * open questions under the risks. Made up for the check, like the rest: no company's. */
+export const MARKET_NEW = "fixture-market-new";
+export function marketReportNew() {
+  const base = marketReport();
+  const drawn = base.trends.filter((t) => t.series).concat([{ ...base.trends[0], n: 5, title: "Fixture market trend 5", series: { ...base.trends[0].series, id: "eia:fixture:5" } }]).map((t, i) => ({ ...t, n: i + 1 }));
+  return {
+    ...base, niche: "fixture: a market run with the fields of 6 December", built: "2026-12-06T21:00:00Z",
+    trends: drawn,
+    // a round's date at its source's precision: a month, a day, a bare year, or a placeholder; the head sentence empty
+    capital: { fact: { text: "", sources: ["S1"] }, rounds: [
+      { date: "2025-11", company: "Fixture Private Co", kind: "Series C", amount: "USD 650 million", investors: "Fixture Fund One", sources: ["S1"] },
+      { date: "2024-09-30", company: "Fixture Unit LLC", kind: "Grant", amount: "USD 1.5 billion", investors: "Fixture agency", sources: ["S9"] },
+      { date: "2026", company: "Fixture Listed Corp", kind: "Loan", amount: gap("not_disclosed", "Fixture: the amount is not given."), investors: "Fixture lender", sources: ["S1"] },
+      { date: gap("not_confirmed", "Fixture: no source dates it."), company: "Fixture Quiet Co", kind: "Seed", amount: "USD 3 million", investors: gap("not_disclosed", "Fixture: investors not named."), sources: ["S1"] },
+    ] },
+    incumbents: { fact: T("Fixture companies fact.", "S1"), players: [
+      { name: "Fixture Listed Corp", kind: "listed on Nasdaq", ticker: "FXLC", metric: "Role in the niche", value: "Fixture: builds the fixture machines.", as_of: "2026-11", sources: ["S1"], status: "Public" },
+      { name: "Fixture Private Co", kind: "private", ticker: "", metric: "Role in the niche", value: "Fixture: sells the fixture software.", as_of: "2026-10", sources: ["S1", "S9"], status: "Private",
+        round: "Series C, USD 650 million, February 2026, led by Fixture Fund One" },
+      { name: "Fixture Unit LLC", kind: "subsidiary", ticker: "", metric: "Role in the niche", value: "Fixture: operates the fixture plants.", as_of: "2026", sources: ["S1"], status: "Subsidiary",
+        round: gap("not_disclosed", "Fixture: no source gives a round for the unit.") },
+      { name: "Fixture Quiet Co", kind: "", ticker: "", metric: "Role in the niche", value: "Fixture: named once.", as_of: "", sources: ["S1"], status: "" },
+    ] },
+    risks: [{ risk: "Fixture market risk.", how: "Fixture: how it would bite.", not_known: "Fixture: what is not known.", sources: ["S1"] }],
+    open_questions: [
+      { question: "Fixture question one?", why: T("Fixture: why question one matters.", "S1") },
+      { question: "Fixture question two?", why: T("Fixture: why question two matters.", "S1", "S9") },
+    ],
+    timing: { ...base.timing, changed: [
+      { date: "2026-11-14", text: T("Fixture: the newest change.", "S1") },
+      { date: "2026-03", text: T("Fixture: a change in March.", "S9") },
+      { date: "2026", text: T("Fixture: a change dated by its year.", "S1") },
+      { date: "", text: T("Fixture: a change with no date.", "S1") },
+    ] },
+  };
+}
+
 /** A PitchBook answer to the market run, as the site's validator leaves it: made up for the check, no company's. */
 export const MARKET_ANSWER = { format: "erw-pitchbook-1", run_id: "fixture-market-pb", pulled_on: "2026-10-09", label: "PitchBook", received_note: "Figures as returned from PitchBook through the user's own account; not checked by the ERW.", companies: [],
   additional_companies: [
@@ -203,6 +243,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     pitchbook_request: { ...runs[0].pitchbook_request, run_id: MARKET, companies: [] } });
   runs.push({ ...runs[0], run_id: MARKET_PB, niche: "fixture: a market run with a PitchBook answer", stage: "", geography: "", requested_at: "2026-10-02T10:00:00+00:00", report: marketReport(), pitchbook_key: null,
     pitchbook_request: { ...runs[0].pitchbook_request, run_id: MARKET_PB, companies: [] }, pitchbook: MARKET_ANSWER, pitchbook_received_at: "2026-10-09T08:00:00+00:00" });
+  // session 14502: a finished run with the fields a report holds from 6 December 2026 (status, latest round, the last
+  // twelve months, the open questions); the run before it in this list, MARKET, is the report without them
+  runs.push({ ...runs[0], run_id: MARKET_NEW, niche: "fixture: a market run with the fields of 6 December", stage: "", geography: "", requested_at: "2026-10-01T10:00:00+00:00", report: marketReportNew(), pitchbook_key: null,
+    pitchbook_request: { ...runs[0].pitchbook_request, run_id: MARKET_NEW, companies: [] } });
   // session 169: a finished run started with "Run anyway" on a niche the gate refused
   runs.push({ ...runs[0], run_id: FORCED, niche: "oil & gas demand", stage: "", geography: "", requested_at: "2026-10-04T10:00:00+00:00", pitchbook_key: null,
     report: { ...runs[0].report, niche: "oil & gas demand", gate: { forced: true, why: "sector_only", topic: "oil_gas", at: "2026-10-04T10:00:00.000Z" } } });

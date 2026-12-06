@@ -34,6 +34,15 @@ await test("a run reloaded halfway is told from its row: its stage and its minut
   assert.deepEqual([q.kind, Math.round(q.minutes)], ["queued", 1]);
 });
 
+await test("the runner's second research pass, for the companies, is told as the Companies stage (session 14502)", () => {
+  const t = p.tell({ status: "running", note: "stage: market research companies", requested_at: ago(3), started_at: ago(2) }, at);
+  assert.deepEqual([t.kind, t.stage, t.words], ["running", 5, "Reading the sources on the companies"]);
+  assert.equal(p.STAGES[t.stage].id, "incumbents");
+  assert.equal(p.STAGES[t.stage].label, "Companies");
+  const first = p.tell({ status: "running", note: "stage: market research", started_at: ago(1) }, at);
+  assert.deepEqual([first.stage, first.words], [0, "Reading the sources"]);
+});
+
 await test("a stage the runner names that the strip does not know is told as running, never as a stage it is not", () => {
   const t = p.tell({ status: "running", note: "stage: something new", started_at: ago(1) }, at);
   assert.deepEqual([t.kind, t.stage, t.words], ["running", null, "Running"]);
@@ -67,13 +76,14 @@ await test("minutes are said in words, never zero", () => {
 });
 
 await test("no battery niche among the examples, the suggestions or the showcase (Samuel's ruling of 4 December 2026)", () => {
-  const all = [...n.NICHE_EXAMPLES, ...n.DEFAULT_SUGGESTIONS, ...n.TABLE.flatMap((t) => t.suggestions), ...sc.SHOWCASE.map((s) => s.niche)];
+  // session 14502: the examples are the showcase's niches for each reader (lib/thesis/niche.ts nicheExamples)
+  const all = [...n.nicheExamples(true), ...n.nicheExamples(false), ...n.DEFAULT_SUGGESTIONS, ...n.TABLE.flatMap((t) => t.suggestions), ...sc.SHOWCASE.map((s) => s.niche)];
   for (const x of all) assert.doesNotMatch(x, /batter|long-duration storage/i, x);
 });
 
 await test("a reviewer is offered no battery or storage chip, and at least three (first-visit FT4)", () => {
   assert.ok(String(n.NOT_SHOWN).startsWith("/batter|storage|"), String(n.NOT_SHOWN));   // session 13519 (LB48): battery words beside these two
-  const reviewerSees = [...n.NICHE_EXAMPLES, ...n.TABLE.flatMap((t) => n.forReviewer(t.suggestions)), ...n.forReviewer(n.DEFAULT_SUGGESTIONS)];
+  const reviewerSees = [...n.nicheExamples(true), ...n.TABLE.flatMap((t) => n.forReviewer(t.suggestions)), ...n.forReviewer(n.DEFAULT_SUGGESTIONS)];
   for (const x of reviewerSees) assert.doesNotMatch(x, n.NOT_SHOWN, x);
   for (const t of n.TABLE) assert.ok(n.forReviewer(t.suggestions).length >= 3, t.id);
   assert.deepEqual(n.forReviewer(["Thermal storage for commercial HVAC", "A", "B", "C"]), ["A", "B", "C"]);
@@ -120,7 +130,7 @@ await test("a reviewer's showcase leaves out transmission and interconnection so
   assert.equal(sc.isShowcase(id, false), true);
   const page = read("app", "thesis", "page.tsx");
   assert.match(page, /const showcase = showcaseFor\(viewer\.kind === "reviewer"\);/);
-  assert.match(page, /<Cards selected=\{choice\.run\} list=\{showcase\} \/>/);
+  assert.match(page, /<Cards selected=\{choice\.run\} list=\{showcase\} facts=\{facts\} reviewer=\{!internal\} \/>/);   // session 14502: each card's finding beside the list
   assert.match(page, /!isShowcase\(run\.run_id, true\)/);
   assert.ok(!/SHOWCASE/.test(page), "the page draws the viewer's list, never the whole list");
   assert.match(read("app", "api", "thesis", "run", "route.ts"), /!isShowcase\(id, true\)/);

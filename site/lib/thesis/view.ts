@@ -9,7 +9,8 @@ import type { Cell, Missing, PbCompany, PitchbookPayload, Trend } from "./types"
 // existed before still opens the same tab.
 export const TABS = [
   { id: "scope", label: "Scope and definitions" }, { id: "trends", label: "Trends" }, { id: "capital", label: "Capital" },
-  { id: "policy", label: "Policy" }, { id: "risks", label: "Risks" }, { id: "incumbents", label: "Incumbents" },
+  // session 14502 (Samuel's ruling of 6 December 2026): the tab "Incumbents" reads "Companies"; its id stays, so every address opens the tab it did
+  { id: "policy", label: "Policy" }, { id: "risks", label: "Risks" }, { id: "incumbents", label: "Companies" },
   { id: "timing", label: "Timing" }, { id: "references", label: "References" },
   { id: "landscape", label: "Company landscape" }, { id: "funnel", label: "Deal funnel" }, { id: "pipeline", label: "Pipeline map" },
   { id: "success", label: "Success stories" }, { id: "investors", label: "Investors" },
@@ -103,6 +104,26 @@ export function chartOf(t: Trend | null | undefined): ChartData | null {
     kind: c.kind, title: str(c.title) || str(t?.title), unit,
     categories: yearly ? cats.map((x) => x.slice(0, 4)) : cats,
     series: cols.map((i, k) => ({ name: str(columns[i]) || `Column ${i + 1}`, data: kept.map((r) => r.vals[k]) })),
+  };
+}
+
+/** Session 14502 (Samuel's ruling of 6 December 2026): what a finished report's card says of it, read from the stored
+ * report when the page is drawn and never typed by hand: `finding`, the report's own first trend Fact, word for word
+ * (trends[0].fact.text; "" when the report holds none); `drawn`, how many of its trends draw a chart (for a report of
+ * the market research, a chart of a real series); `sources`, how many sources it lists, as its References tab counts
+ * them. Null when the run holds no report. The report is the tool's output: no word of it is changed here. */
+export type CardFacts = { finding: string; drawn: number; sources: number };
+export function cardFacts(report: unknown): CardFacts | null {
+  if (typeof report !== "object" || report === null) return null;
+  const r = report as { version?: unknown; trends?: (Trend | null)[] | null; sources?: ({ id?: unknown } | null)[] | null };
+  const trends = arr(r.trends);
+  const fact: unknown = trends[0]?.fact;
+  const finding = (typeof fact === "string" ? fact : str((fact as { text?: unknown } | null | undefined)?.text)).replace(/\s+/g, " ").trim();
+  const market = typeof r.version === "number" && r.version >= 2;
+  return {
+    finding,
+    drawn: trends.filter((t) => chartOf(t) !== null && (!market || !!t?.series)).length,
+    sources: arr(r.sources).filter((s) => s && typeof s.id === "string").length,
   };
 }
 

@@ -106,7 +106,7 @@ const unread = html.includes('data-thesis-unread="1"');
   // session 169: the owner's words on the form, word for word (React writes a quotation mark in an attribute as &quot;)
   const attr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
   check(text.includes(niche.NICHE_LABEL) && html.includes(`placeholder="${attr(niche.NICHE_PLACEHOLDER)}"`) && text.includes(niche.NICHE_HELP)
-    && niche.NICHE_EXAMPLES.every((x) => html.includes(`data-thesis-example="${x}"`)), "the form holds the owner's label, placeholder, help line and three example chips");
+    && niche.nicheExamples(false).length > 0 && niche.nicheExamples(false).every((x) => html.includes(`data-thesis-example="${attr(x)}"`)), "the form holds the owner's label, placeholder and help line, and an example chip for each finished report listed (session 14502)");
   check(/no-store/.test(page.cache) && /<meta name="robots" content="[^"]*noindex/.test(page.html), `the page is never stored (Cache-Control: ${page.cache}) and never indexed`);
   check(unread ? text.includes("Runs could not be read.") : /data-thesis-runs="\d+"/.test(html), unread ? 'the runs could not be read here, and the page says "Runs could not be read."' : "the runs are listed");
   check(clean(text), `no "undefined", no NaN and no trace of an error on the page${clean(text) ? "" : ` ("${(/.{0,40}(undefined|NaN|Error:|HTTP \d{3}|node_modules).{0,40}/.exec(text) ?? [""])[0]}")`}`);
