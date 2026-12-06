@@ -1,5 +1,5 @@
 # Energy Research Warehouse (ERW): finding siting_flexible, WHAT STEPPING OFF SAVES
-# Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids tab); method docs/methods/siting.md
+# Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids view); method docs/methods/siting.md
 # Rows: one per ERCOT hub or load zone, a 1 GW load: the all-in figure flat and flexible (off at the four summer peaks and at or above USD 1000 per MWh), USD per MWh, the saving, the hours given up and run
 row,allin_flat_usd_mwh,allin_flexible_usd_mwh,saved_usd_mwh,hours_given_up,hours_run
 ercot:LZ_SOUTH,43.48908447488584,34.087825242718445,9.401259232167398,5,8755

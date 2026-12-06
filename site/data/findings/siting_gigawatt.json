@@ -99,8 +99,8 @@
    "unit": ""
   }
  ],
- "why": "A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ERCOT LZ_SOUTH: USD 43.49 per MWh, USD 342,867,942 a year, and most at ERCOT LZ_AEN: USD 47.63 per MWh, USD 375,525,486 a year, among ERCOT's 8 load zones. A load in ERCOT pays its load zone's price, so the 6 trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only 14 of the 48 hubs and load zones listed on \"What a datacenter pays\" hold every part, all of them ERCOT's: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of 45.80 months from request to operation in ERCOT and 100.00 in CAISO, over the requests that came online from 2023 to 2025.",
- "footnote": "Data: the All grids tab of \"What a datacenter pays\" (/cost-of-power?view=allgrids&mw=1000), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix), and interconnection_durations (Berkeley Lab's Queued Up, 2026 edition (through 2025)). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.",
+ "why": "A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ERCOT LZ_SOUTH: USD 43.49 per MWh, USD 342,867,942 a year, and most at ERCOT LZ_AEN: USD 47.63 per MWh, USD 375,525,486 a year, among ERCOT's 8 load zones. A load in ERCOT pays its load zone's price, so the 6 trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only 14 of the 48 hubs and load zones listed on \"Datacenters\" hold every part, all of them ERCOT's: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of 45.80 months from request to operation in ERCOT and 100.00 in CAISO, over the requests that came online from 2023 to 2025.",
+ "footnote": "Data: the All grids view of \"Datacenters\" (/cost-of-power?view=allgrids&mw=1000), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix), and interconnection_durations (Berkeley Lab's Queued Up, 2026 edition (through 2025)). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.",
  "numbers": {
   "rows": 48,
   "rows_held": 14,
@@ -123,7 +123,7 @@
   "connect_most": 100,
   "connect_most_grid": "caiso"
  },
- "source_line": "Source: ERW, the All grids view of \"What a datacenter pays\", from ERCOT's prices and four-peak intervals, the PUCT's transmission matrix and Berkeley Lab's Queued Up (2026 edition (through 2025)).",
+ "source_line": "Source: ERW, the All grids view of \"Datacenters\", from ERCOT's prices and four-peak intervals, the PUCT's transmission matrix and Berkeley Lab's Queued Up (2026 edition (through 2025)).",
  "tables": [
   "ercot_all_hub_prices_history",
   "ercot_zone_prices_history",
@@ -141,7 +141,7 @@
  "csv_sha256": "",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding siting_gigawatt, WHERE A GIGAWATT PAYS LEAST IN ERCOT",
-  "Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids tab); method docs/methods/siting.md",
+  "Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids view); method docs/methods/siting.md",
   "Rows: one per ERCOT load zone whose every cost part is held (the hubs left out: a load pays its load zone's price), a 1 GW datacenter load: energy, transmission, capacity and all-in in USD per MWh, the year in USD"
  ],
  "statistics": {

@@ -104,26 +104,6 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
 
   return (
     <div data-grid-view="now">
-      <p className="mb-8 max-w-3xl text-base leading-relaxed" data-now-sentence={grid.slug}>
-        {d ? (
-          <>
-            {/* chain 800, hostile read G7, Samuel's word of 4 December 2026: the hour is the newest the page's read holds, not
-                the latest EIA has published (a newer hour can be held elsewhere), so the words name the read it came from */}
-            In the hour starting {hourOf(d.ts_utc, tz)}{dHoliday ? ` (${dHoliday})` : ""},{" "}
-            {fromSnap ? <span data-demand-from="snapshot">the newest hour of demand in the hourly snapshot of EIA-930, as the Network tab reads it</span>
-              : <span data-demand-from="table">the newest hour of demand the daily table holds</span>}, {grid.slug === "us48" ? "the Lower 48 states" : grid.label} used <DemNum r={d} /> MW
-            {dWeek ? <>, {d.value > dWeek.value ? "more than" : d.value < dWeek.value ? "less than" : "the same as"} the <N t={DEMAND} r={dWeek} /> MW of the same hour a week earlier{weekHoliday ? <span data-week-holiday={weekHoliday}>, which fell on {weekHoliday}</span> : null}</> : null}.
-          </>
-        ) : <>The latest hour of demand could not be read just now. </>}
-        {top && total ? (
-          <> {fuelName(top.variable).replace(/^./, (c) => c.toUpperCase())} was its largest source: <N t={GEN} r={top} /> MW of the <N t={GEN} r={total} /> MW of net generation EIA reports in all for the hour starting {hourOf(total.ts_utc, tz)}.</>
-        ) : null}
-        {ties.length ? (
-          <> Over its {ties.length} reporting ties it {net > 0 ? "sent out more than it took in" : net < 0 ? "took in more than it sent out" : "sent out as much as it took in"}: a net {out ? "export" : "import"} of{" "}
-            {netNum} MW in the hour starting {hourOf(xHour, tz)}, {lagNum} hours before the latest hourly refresh of EIA-930&apos;s interchange ({`${snap.built.slice(0, 16).replace("T", " ")} UTC`}), which EIA publishes about two days late. The sum reads {TIE_SIDE_WORDS}.</>
-        ) : null}
-        {cg ? <> Each MWh it generated carried <N t={CARBON} r={cg} /> kg of CO2 in the hour starting {hourOf(cg.ts_utc, tz)}, the latest EIA has estimated: its CO2 estimates come days after the hour, so this hour is older than the hour of demand named first.</> : null}
-      </p>
 
       {/* chain 820 (look parts, wiring-grid-mix.patch), applied by chain 800 (the Grid's look B, session 13041): the three
           figures as one HeadlineFigure (demand the figure, the exchange and carbon its two secondary figures), their
@@ -131,13 +111,39 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
           part's value takes the page's own figure part since session 13041). */}
       <div className="mb-8" data-now-figures={grid.slug}>
         <HeadlineFigure label="Demand" unit={d ? "MW" : ""} value={d ? <DemNum r={d} /> : "not read"}
+          sentence={d ? <span className="font-sans text-base font-normal" data-now-short={grid.slug}>{grid.slug === "us48" ? "The Lower 48 states" : grid.label} in the hour starting {hourOf(d.ts_utc, tz)}{dHoliday ? ` (${dHoliday})` : ""}.{dWeek && weekHoliday ? ` The week-earlier hour fell on ${weekHoliday}.` : ""}</span> : undefined}
           secondary={[
+            // session 14000 (look B, the mockup "GridMix"): the Lower 48 has no net exchange of its own ("by grid"), so its
+            // first secondary figure is the mockup's, demand in the same hour a week earlier (its Num and check key as in the fold)
+            ...(grid.slug === "us48" && !ties.length && dWeek ? [{ label: "MW, the same hour a week earlier", value: <N t={DEMAND} r={dWeek} /> }] : [
             // session 1898 (lab path fault 3 of session 1885): the unit only beside a figure; the Lower 48's card read "by grid MW"
             { label: ties.length && !out ? "Net import" : "Net export", unit: ties.length ? "MW" : undefined, value: ties.length ? netNum : <span className="text-muted">{grid.slug === "us48" ? "by grid" : "not reported"}</span> },
+            ]),
             { label: "Carbon intensity", unit: cg ? "kg CO2/MWh" : undefined, value: cg ? <N t={CARBON} r={cg} /> : <span className="text-muted">not read</span> },
           ]} />
         <div className="mt-4">
           <Fold label="About these figures">
+            {/* session 14000 (look B, the mockup "GridMix"): the paragraph that opened the tab, word for word, first in this fold; the figures lead */}
+              <p className="mb-3 mt-0 max-w-3xl text-sm" data-now-sentence={grid.slug}>
+                {d ? (
+                  <>
+                    {/* chain 800, hostile read G7, Samuel's word of 4 December 2026: the hour is the newest the page's read holds, not
+                        the latest EIA has published (a newer hour can be held elsewhere), so the words name the read it came from */}
+                    In the hour starting {hourOf(d.ts_utc, tz)}{dHoliday ? ` (${dHoliday})` : ""},{" "}
+                    {fromSnap ? <span data-demand-from="snapshot">the newest hour of demand in the hourly snapshot of EIA-930, as the Network tab reads it</span>
+                      : <span data-demand-from="table">the newest hour of demand the daily table holds</span>}, {grid.slug === "us48" ? "the Lower 48 states" : grid.label} used <DemNum r={d} /> MW
+                    {dWeek ? <>, {d.value > dWeek.value ? "more than" : d.value < dWeek.value ? "less than" : "the same as"} the <N t={DEMAND} r={dWeek} /> MW of the same hour a week earlier{weekHoliday ? <span data-week-holiday={weekHoliday}>, which fell on {weekHoliday}</span> : null}</> : null}.
+                  </>
+                ) : <>The latest hour of demand could not be read just now. </>}
+                {top && total ? (
+                  <> {fuelName(top.variable).replace(/^./, (c) => c.toUpperCase())} was its largest source: <N t={GEN} r={top} /> MW of the <N t={GEN} r={total} /> MW of net generation EIA reports in all for the hour starting {hourOf(total.ts_utc, tz)}.</>
+                ) : null}
+                {ties.length ? (
+                  <> Over its {ties.length} reporting ties it {net > 0 ? "sent out more than it took in" : net < 0 ? "took in more than it sent out" : "sent out as much as it took in"}: a net {out ? "export" : "import"} of{" "}
+                    {netNum} MW in the hour starting {hourOf(xHour, tz)}, {lagNum} hours before the latest hourly refresh of EIA-930&apos;s interchange ({`${snap.built.slice(0, 16).replace("T", " ")} UTC`}), which EIA publishes about two days late. The sum reads {TIE_SIDE_WORDS}.</>
+                ) : null}
+                {cg ? <> Each MWh it generated carried <N t={CARBON} r={cg} /> kg of CO2 in the hour starting {hourOf(cg.ts_utc, tz)}, the latest EIA has estimated: its CO2 estimates come days after the hour, so this hour is older than the hour of demand named first.</> : null}
+              </p>
             <dl className="m-0 flex max-w-3xl flex-col gap-3 text-sm">
               <div data-now-note="demand"><dt className="font-medium">Demand</dt>
                 <dd className="m-0">{d ? <>Hour starting {hourOf(d.ts_utc, tz)}.{dWeek ? <> A week earlier{weekHoliday ? ` (${weekHoliday})` : ""}: <N t={DEMAND} r={dWeek} /> MW.</> : null}</> : dem.ok ? "No hour of demand in the last nine days." : dem.reason}</dd></div>
@@ -166,8 +172,27 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
               {/* chain 800 (the Grid's look B, session 13041): the explanation is the hover tip, word for word */}
               Hour starting {hourOf(total.ts_utc, tz)}: <N t={GEN} r={total} /> MW of net generation, EIA&apos;s total for the hour.<Tip label="the total and the fuels" id={`mix-total-apart-${grid.slug}`}>EIA reports each fuel apart from that total, so the fuel rows below can add to a little more or less than it.</Tip> <Link href={gridHref(grid.slug, "mix")}>The mix over days, months and years</Link>.
             </p>
+            {/* session 14000 (look B, the mockup "GridMix"): the five largest sources of the hour as bars, the largest in
+                cardinal, each with its figure (its Num and check key, as in the rows under it); the share bar and the rows,
+                fuel by fuel, fold under them */}
+            <ol className="m-0 mb-3 flex max-w-2xl list-none flex-col gap-2.5 border-l border-ink py-1.5 pl-0" data-now-top={grid.slug} aria-label={`${grid.label}: the five largest sources in the hour, MW`}>
+              {shownFuels.slice(0, 5).map((s, i) => {
+                const r = fuels.find((x) => x.variable === s.variable);
+                const max = shownFuels[0].value || 1;
+                return (
+                  <li key={s.variable} className="flex items-center gap-2.5">
+                    <span aria-hidden="true" className={`block h-[30px] shrink-0 ${i ? "bg-ink" : "bg-accent"}`} style={{ width: `${Math.max(0.5, (70 * Math.max(0, s.value)) / max)}%` }} />
+                    <span className={`whitespace-nowrap text-sm ${i ? "text-ink" : "font-semibold text-accent"}`}>
+                      {fuelName(s.variable).replace(/^./, (c) => c.toUpperCase())} <span className="font-mono">{r && !s.folded ? <N t={GEN} r={r} /> : shown(s.value)}</span>
+                    </span>
+                  </li>
+                );
+              })}
+            </ol>
+            <div className="max-w-xl"><Fold label="Every source as one bar">
             <ShareBar parts={groupsFor(FUELS, reviewer).map((f) => ({ name: f.label, value: fuels.filter((r) => foldedKey(fuelOf(r.variable), reviewer) === f.key).reduce((a, r) => a + r.value, 0), color: `var(--color-fuel-${f.key})` }))}
               unit="MW" ariaLabel={`${grid.label} generation by fuel, the latest hour`} file={`erw-${grid.slug}-mix-now`} />
+            </Fold></div>
             {/* chain 800 (session 13041): one chart a panel: the bar is the figure; its rows, fuel by fuel, in a Fold under it,
                 every figure with its check key as before */}
             <div className="mt-3 max-w-xl">

@@ -30,14 +30,22 @@
 // (first 20261205T101244Z-bf71f3 named the Department of Energy as the company and the recipient as its investor, and
 // drew one trend). The second runs read end to end: every drawn value equals its table (3 and 4 charts), no Capital
 // row gives a listed company a venture round (runs/c805t/funding_audit.md), no projected year drawn.
-export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number };
+// Session 14000 (look B; Samuel's word of 5 December 17:47 PST): transmission and interconnection software is off a
+// reviewer's showcase and stays in the internal view (internalOnly). A reviewer's list is showcaseFor(true) (/start reads
+// it too), and a reviewer may no longer open that run by its address either: isShowcase reads the same list.
+export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number; internalOnly?: true };
 
 export const SHOWCASE: Showcase[] = [
-  { run_id: "20261205T100847Z-aaea5a", niche: "Transmission and interconnection software", minutes: 2.3, usd: 0.36, drawn: 3, sources: 29 },
+  { run_id: "20261205T100847Z-aaea5a", niche: "Transmission and interconnection software", minutes: 2.3, usd: 0.36, drawn: 3, sources: 29, internalOnly: true },
   { run_id: "20261205T101610Z-de9e8d", niche: "Nuclear restarts and new reactors", minutes: 2.7, usd: 0.37, drawn: 4, sources: 24 },
 ];
 
-export const isShowcase = (runId: string) => SHOWCASE.some((s) => s.run_id === runId);
+/** The finished reports a reader is shown: a reviewer none marked internalOnly, the internal view SHOWCASE whole. */
+export function showcaseFor(reviewer: boolean): Showcase[] {
+  return reviewer ? SHOWCASE.filter((s) => !s.internalOnly) : SHOWCASE;
+}
+
+export const isShowcase = (runId: string, reviewer: boolean) => showcaseFor(reviewer).some((s) => s.run_id === runId);
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 

@@ -621,7 +621,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
         {/* session 793 (chain 065): the rows shown, downloaded in the page's own figures and words */}
         {x.rows === "hubs" ? (
           <AllGridsDownload
-            head={[`Energy Research Warehouse (ERW): the All grids tab of /cost-of-power ("What a datacenter pays"), ${sitingHref(x)}`,
+            head={[`Energy Research Warehouse (ERW): the All grids view of /cost-of-power ("Datacenters"), ${sitingHref(x)}`,  // session 14000 (question 18): the page's name and "view", as the menu and the cards say
               `${/^[aeiou]/i.test(p.label) ? "An" : "A"} ${p.label.toLowerCase()} load of ${x.mw} MW at a load factor of ${x.lf.toFixed(2)}; USD per MWh unless a column says otherwise; a cell the page draws in words is written as those words`,
               `Tables: ${[...new Set(COLUMNS.flatMap((c) => c.tables))].join(", ")}. Method: docs/methods/siting.md.`]}
             columns={["row", "grid", "region", ...COLUMNS.map((c) => ({ energy: "energy_usd_mwh", transmission: "transmission_usd_mwh", capacity: "capacity_usd_mwh", connect: "connect_months", headroom: "demand_growth_pct", carbon: "carbon_kg_mwh", utility: "utility_usd_mwh", allin: "allin_usd_mwh" } as Record<string, string>)[c.id] ?? c.id), "utility_kind"]}
@@ -634,7 +634,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
             {q.node ? <NodePanel id={q.node} x={x} /> : null}
             <AllGridsNodes columns={nodeColumns(nodeTable(SITING_DC, SITING_FILES, x))} pkey={profileKey(x)} datacenter={x.profile === "datacenter"} open={q.node ?? null}
               short={shortMonthsWords(nodeShortMonths(NODES))} find={q.nq ?? ""} cls={q.ncls ?? ""} county={q.ncounty ?? ""} zone={q.nzone ?? ""}
-              csvHead={[`Energy Research Warehouse (ERW): the ERCOT nodes of the All grids tab of /cost-of-power ("What a datacenter pays"), ${sitingHref(x, { rows: "nodes" })}`,
+              csvHead={[`Energy Research Warehouse (ERW): the ERCOT nodes of the All grids view of /cost-of-power ("Datacenters"), ${sitingHref(x, { rows: "nodes" })}`,
                 `${/^[aeiou]/i.test(p.label) ? "An" : "A"} ${p.label.toLowerCase()} load of ${x.mw} MW at a load factor of ${x.lf.toFixed(2)}; energy is ${NODE_HUB}'s day-ahead price over its twelve whole months plus the node's mean daily basis (node_basis_daily, ${NODES.first} to ${NODES.last}); USD per MWh`,
                 `${NODES.places ? `County and zone: ${NODES.places.table}, ERCOT's Capacity, Demand and Reserves report's units at the node's station; ${NODES.places.matched} of ${NODES.places.of} nodes placed, the rest blank. ` : ""}Method: docs/methods/siting.md. Downloaded from the page: the rows shown, in the page's own figures.`]}
               sort={(NODE_SORTS as readonly string[]).includes(q.nsort ?? "") ? (q.nsort as NodeSort) : "node"} dir={q.ndir === "desc" ? "desc" : "asc"} />

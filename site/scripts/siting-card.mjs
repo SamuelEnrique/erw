@@ -1,4 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 720 (chain 050): the All grids tab's research card, in the findings
+// session 14000 (review page question 18, its default): the gigawatt and flexible cards call the page "Datacenters"
+// and its view "the All grids view" (words only; site/data/findings and site/public/findings changed with them, by hand,
+// no figure recomputed)
 // pipeline's format (lib/findings.ts, Card), written from the tab's own functions (lib/siting.ts, through
 // scripts/siting-files.mjs), so every figure on the card is the tab's figure for the same load. Under the datacenter
 // profile, a 1 GW load: where it pays least and most per MWh all-in, among the rows with every cost part held, and the
@@ -62,20 +65,20 @@ const card = {
     { label: "A year at 1 GW, USD", before: { period: lo.r.region, text: whole(ylo.usd) }, after: { period: hi.r.region, text: whole(yhi.usd) }, unit: "" },
     { label: "Median months to connect, generators", before: { period: S.GRID_NAMES[cmin.g], text: two(cmin.m) }, after: { period: S.GRID_NAMES[cmax.g], text: two(cmax.m) }, unit: "" },
   ],
-  why: `A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ${name(lo.r)}: USD ${two(lo.allin)} per MWh, USD ${whole(ylo.usd)} a year, and most at ${name(hi.r)}: USD ${two(hi.allin)} per MWh, USD ${whole(yhi.usd)} a year, among ${G}'s ${held.length} load zones. A load in ${G} pays its load zone's price, so the ${hubsLeft} trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only ${heldAll.length} of the ${hubs.length} hubs and load zones listed on "What a datacenter pays" hold every part, all of them ${G}'s: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of ${two(cmin.m)} months from request to operation in ${S.GRID_NAMES[cmin.g]} and ${two(cmax.m)} in ${S.GRID_NAMES[cmax.g]}, over the requests that came online from ${conn.from} to ${conn.to}.`,
-  footnote: `Data: the All grids tab of "What a datacenter pays" (/cost-of-power?view=allgrids&mw=${MW}), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix), and ${conn.table} (Berkeley Lab's Queued Up, ${conn.vintage}). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.`,
+  why: `A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ${name(lo.r)}: USD ${two(lo.allin)} per MWh, USD ${whole(ylo.usd)} a year, and most at ${name(hi.r)}: USD ${two(hi.allin)} per MWh, USD ${whole(yhi.usd)} a year, among ${G}'s ${held.length} load zones. A load in ${G} pays its load zone's price, so the ${hubsLeft} trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only ${heldAll.length} of the ${hubs.length} hubs and load zones listed on "Datacenters" hold every part, all of them ${G}'s: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of ${two(cmin.m)} months from request to operation in ${S.GRID_NAMES[cmin.g]} and ${two(cmax.m)} in ${S.GRID_NAMES[cmax.g]}, over the requests that came online from ${conn.from} to ${conn.to}.`,
+  footnote: `Data: the All grids view of "Datacenters" (/cost-of-power?view=allgrids&mw=${MW}), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix), and ${conn.table} (Berkeley Lab's Queued Up, ${conn.vintage}). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.`,
   numbers: {
     rows: hubs.length, rows_held: heldAll.length, rows_not_held: notHeld, zones_ranked: held.length, hubs_left_out: hubsLeft,
     least_allin: lo.allin, least_row: lo.r.id, least_energy: lo.energy, least_tx: lo.tx, least_year_usd: ylo.usd,
     most_allin: hi.allin, most_row: hi.r.id, most_energy: hi.energy, most_tx: hi.tx, most_year_usd: yhi.usd,
     year_mwh: ylo.mwh, connect_least: cmin.m, connect_least_grid: cmin.g, connect_most: cmax.m, connect_most_grid: cmax.g,
   },
-  source_line: `Source: ERW, the All grids view of "What a datacenter pays", from ERCOT's prices and four-peak intervals, the PUCT's transmission matrix and Berkeley Lab's Queued Up (${conn.vintage}).`,
+  source_line: `Source: ERW, the All grids view of "Datacenters", from ERCOT's prices and four-peak intervals, the PUCT's transmission matrix and Berkeley Lab's Queued Up (${conn.vintage}).`,
   tables: ["ercot_all_hub_prices_history", "ercot_zone_prices_history", "ercot_4cp_intervals", "texas_transmission_matrix", conn.table],
   computed_at: new Date().toISOString().slice(0, 19) + "Z",
   method: "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
   downloads: { csv: `${ID}.csv`, python: "", stata: "" }, csv_sha256: "",
-  csv_header: [`Energy Research Warehouse (ERW): finding ${ID}, ${TITLE}`, "Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids tab); method docs/methods/siting.md",
+  csv_header: [`Energy Research Warehouse (ERW): finding ${ID}, ${TITLE}`, "Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids view); method docs/methods/siting.md",
     `Rows: one per ${G} load zone whose every cost part is held (the hubs left out: a load pays its load zone's price), a 1 GW datacenter load: energy, transmission, capacity and all-in in USD per MWh, the year in USD`],
 };
 const csv = [...card.csv_header.map((h) => `# ${h}`), "row,grid,energy_usd_mwh,transmission_usd_mwh,capacity_usd_mwh,allin_usd_mwh,year_usd_1gw",
@@ -128,19 +131,19 @@ const card2 = {
     { label: `All-in at ${hub.r.region}, USD per MWh, flat and flexible`, before: { period: "flat", text: two(hub.flat) }, after: { period: "flexible", text: two(hub.flex) }, unit: "" },
   ],
   why: `A 1 GW load that steps off in ERCOT's four summer peak intervals and in every hour at or above USD ${strike.toLocaleString("en-US")} per MWh gave up ${whole(l0.lost)} to ${whole(l1.lost)} hours of the twelve whole months ${tw.from} to ${tw.to}, row by row, and paid USD ${two(s0.saved)} (${s0.r.region}) to USD ${two(s1.saved)} (${s1.r.region}) per MWh less all-in than a flat load at the same row. At ${hub.r.region}: USD ${two(hub.flex)} against ${two(hub.flat)}, of which USD ${two(txSaved)} is the four-peak transmission charge. That charge is set by the four peak intervals of summer ${cpHub.year}, ${peaksInWindow === 0 ? "before the twelve months, so no hour of them is given up for it" : "inside the twelve months"}: the saving assumes the load knew those four intervals in advance and was off in each, though they are known only once the summer is over. The rest of the saving is energy: ${lostDays.length ? `every hour given up was priced at or above the strike, and all of them fell on ${daysSaid}${eventSaid}${event ? ", so the energy saved is one event's, not a pattern of the year" : ""}.` : "no hour was given up for the strike."} All-in is energy over the hours the load runs, the four-peak charge at the Commission's rate, and capacity, of which ERCOT has none.`,
-  footnote: `Data: the All grids tab of "What a datacenter pays" (/cost-of-power?view=allgrids&profile=flexible&mw=${MW}), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.`,
+  footnote: `Data: the All grids view of "Datacenters" (/cost-of-power?view=allgrids&profile=flexible&mw=${MW}), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.`,
   numbers: {
     rows: ercot.length, strike, saved_least: s0.saved, saved_least_row: s0.r.id, saved_most: s1.saved, saved_most_row: s1.r.id,
     lost_fewest: l0.lost, lost_fewest_row: l0.r.id, lost_most: l1.lost, lost_most_row: l1.r.id, hub_row: hub.r.id, hub_flat: hub.flat, hub_flex: hub.flex,
     hub_tx_saved: txSaved, cp_summer: cpHub.year, peaks_in_window: peaksInWindow, window_from: tw.from, window_to: tw.to,
     lost_first_day: lostDays[0] ?? null, lost_last_day: lostDays.at(-1) ?? null, lost_days: lostDays.length,
   },
-  source_line: "Source: ERW, the All grids view of \"What a datacenter pays\", from ERCOT's hourly prices and four-peak intervals and the PUCT's transmission matrix.",
+  source_line: "Source: ERW, the All grids view of \"Datacenters\", from ERCOT's hourly prices and four-peak intervals and the PUCT's transmission matrix.",
   tables: ["ercot_all_hub_prices_history", "ercot_zone_prices_history", "ercot_4cp_intervals", "texas_transmission_matrix"],
   computed_at: new Date().toISOString().slice(0, 19) + "Z",
   method: "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
   downloads: { csv: `${ID2}.csv`, python: "", stata: "" }, csv_sha256: "",
-  csv_header: [`Energy Research Warehouse (ERW): finding ${ID2}, WHAT STEPPING OFF SAVES`, "Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids tab); method docs/methods/siting.md",
+  csv_header: [`Energy Research Warehouse (ERW): finding ${ID2}, WHAT STEPPING OFF SAVES`, "Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids view); method docs/methods/siting.md",
     `Rows: one per ERCOT hub or load zone, a 1 GW load: the all-in figure flat and flexible (off at the four summer peaks and at or above USD ${strike} per MWh), USD per MWh, the saving, the hours given up and run`],
 };
 const csv2 = [...card2.csv_header.map((h) => `# ${h}`), "row,allin_flat_usd_mwh,allin_flexible_usd_mwh,saved_usd_mwh,hours_given_up,hours_run",

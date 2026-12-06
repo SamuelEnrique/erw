@@ -16,25 +16,26 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useInternal } from "@/components/Internal";
 import { useReviewer } from "@/components/Reviewer";
-import { reviewerMay } from "@/lib/reviewer";
+import { REVIEWER_NAV } from "@/lib/reviewer";
 import { GROUPS, NEWSLETTERS_PAUSED, type Page } from "@/lib/pages";
 
 const name = (p: Page) => p.menu ?? p.label;
 const MENUS = GROUPS.filter((g) => !g.aside);
 const ASIDE = GROUPS.filter((g) => g.aside).flatMap((g) => g.pages);
 // session 12201 (chain 800, part B): a reviewer's menu holds only the pages the reviewer link opens (lib/reviewer.ts): no
-// greyed entry, no empty menu, and none of the three grey links at the right
-const REVIEWER_MENUS = MENUS.map((g) => {
-  const sub = g.sub ? { ...g.sub, pages: g.sub.pages.filter((p) => reviewerMay(p.href)) } : undefined;
-  return { ...g, pages: g.pages.filter((p) => reviewerMay(p.href)), sub: sub && sub.pages.length > 0 ? sub : undefined };
-}).filter((g) => g.pages.length + (g.sub?.pages.length ?? 0) > 0);
+// greyed entry, no empty menu, and none of the three grey links at the right.
+// session 14000 (look B, the mockup "header"): a reviewer's menu is the mockup's six plain links (lib/reviewer.ts
+// REVIEWER_NAV: Grid, Datacenters, Ask, Research, Thesis Builder, About), where 12201's filtered groups drew "Grid" as a
+// dropdown with its grids, "Economics" and "Analysis" as menus and Data and Terms under About. The page in view is
+// marked as the mockup marks it: weight 600 and a 2 px cardinal rule under the name
+const hereOf = (path: string, href: string) => path === href || path.startsWith(href + "/");
 
 export function Nav() {
   const path = usePathname();
   const internal = useInternal();  // session 67: the release gate's internal view (lib/release.ts)
   // session 12201: the reviewer link's view. Session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December
   // 2026): useReviewer() is true on the server and until /api/reviewer answers, so the menu in the HTML every browser
-  // receives is REVIEWER_MENUS, with no battery, storage, seller or game name; the visitor's MENUS are drawn once the
+  // receives is the reviewer's (REVIEWER_NAV since session 14000), with no battery, storage, seller or game name; the visitor's MENUS are drawn once the
   // answer is "not a reviewer", the internal view's at once
   const reviewer = useReviewer() && !internal;
   const box = useRef<HTMLElement>(null);
@@ -49,7 +50,11 @@ export function Nav() {
   };
   return (
     <nav ref={box} className="relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Site">
-      {(reviewer ? REVIEWER_MENUS : MENUS).map((g, gi) => {
+      {reviewer ? REVIEWER_NAV.map((n) => (
+        <Link key={n.href} href={n.href} data-reviewer-nav={n.href} aria-current={hereOf(path, n.href) ? "page" : undefined} className={`text-[15px] text-ink no-underline hover:text-accent ${hereOf(path, n.href) ? "border-b-2 border-accent pb-0.5 font-semibold" : ""}`}>
+          {n.label}
+        </Link>
+      )) : MENUS.map((g, gi) => {
         const here = [...g.pages, ...(g.sub?.pages ?? [])].some((p) => path === p.href || path.startsWith(p.href + "/"));
         if (g.pages.length === 1) {
           const p = g.pages[0];

@@ -7,6 +7,7 @@ import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { catalogue } from "@/lib/data";
 import { open } from "@/lib/about";  // session 12410 (M3, S1): the one count of tables with public rows
+import { counts } from "@/lib/about";  // session 14000: the site's counts under the warehouse's, as /about and /start count
 import { tableListed } from "@/lib/about";  // session 12410 (window 1's reviewer walk): the battery tool's own tables, not listed; session 13520 (LB51): the battery, storage and shoulder tables too
 import { count, day, utc } from "@/lib/format";
 import { DOCS, render } from "@/lib/markdown";
@@ -17,7 +18,7 @@ import { fullView } from "@/lib/fullview";             // chain 800, session 130
 import { withoutRepoText } from "@/lib/repolinks";
 import { Tip } from "@/components/tool/ToolPage";
 import { notesByTool, publishers, type Publisher } from "@/lib/datasources";
-import { CostTable, Fold, type CostColumn, type CostRow } from "@/components/look";  // chain 800 (session 13051, look B): the publishers
+import { CostTable, Fold, WarehouseCounts, type CostColumn, type CostRow } from "@/components/look";  // chain 800 (session 13051, look B): the publishers
 import { TIER_LABEL, TIER_TITLE, isModelExtracted } from "@/lib/tiers";
 import { LICENSE_NEEDED, licenseNeeded, licensePublishers } from "@/lib/license";  // session 207: "license needed" from 20 October 2026
 import { noteTitle } from "@/lib/notetitle";  // session 13508 (first-visit /data FD33): one title rule with the method pages
@@ -125,6 +126,11 @@ export default async function Data() {
           {gh("warehouse/metadata/coverage.csv", "coverage.csv")} lists every table of the warehouse.
         </Tip>
       </p>
+      {/* session 14000 (Samuel's word of 5 December 2026): the whole warehouse as STATUS.md has it, then what the site's tools
+          read, the one part /start and /about draw (components/look/WarehouseCounts.tsx) */}
+      <div className="mb-8">
+        <WarehouseCounts size="sm" status={DOCS.warehouse_status} site={read.ok ? (({ tables, rows }) => ({ tables, rows }))(counts(read.data, DOCS.sources)) : null} />
+      </div>
       {/* session 13051 (look B): the index in the page's new order; its words are window 2's */}
       <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#sources">Sources</a><a href="#access">Access</a><a href="#tools">Python, Stata, R</a><a href="#dictionary">Data dictionary</a>

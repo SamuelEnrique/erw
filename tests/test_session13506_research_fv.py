@@ -68,10 +68,14 @@ class ResearchFirstVisit(unittest.TestCase):
     def test_fr19_fr20_fr21_siting_cards(self):
         f, g = card("siting_flexible"), card("siting_gigawatt")
         for c in (f, g):
-            self.assertTrue(c["source_line"].startswith('Source: ERW, the All grids view of "What a datacenter pays", from ERCOT'), c["id"])
+            # session 14000 (review page question 18): the page is "Datacenters" on the cards, its view "the All grids view"
+            self.assertTrue(c["source_line"].startswith('Source: ERW, the All grids view of "Datacenters", from ERCOT'), c["id"])
+            self.assertIn('Data: the All grids view of "Datacenters" (', c["footnote"])
+            self.assertNotIn("What a datacenter pays", json.dumps(c))
+            self.assertNotIn("All grids tab", json.dumps(c))
             self.assertNotIn("/cost-of-power?", c["source_line"])
         self.assertNotIn("(event ", f["why"])
-        self.assertIn('hubs and load zones listed on "What a datacenter pays" hold every part', g["why"])
+        self.assertIn('hubs and load zones listed on "Datacenters" hold every part', g["why"])
         self.assertNotIn("the tab's", g["why"])
 
     def test_no_em_dash(self):

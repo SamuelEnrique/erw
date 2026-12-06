@@ -173,3 +173,16 @@ export async function reviewerOf(have: string | undefined, env: Env, now: Date):
   }
   return found;
 }
+
+/** Session 14000 (look B, the mockup's header): a reviewer's header menu, exactly the six of the mockups
+ * (docs/brand/lookb-artboards.md, every section's <header>), in this order, as plain links, with no dropdown, no
+ * greyed entry and none of the Digest, Roundup, Email, Data or Start links. Every href is one reviewerMay opens
+ * (tested). The internal view and a visitor keep lib/pages.ts's menus (components/Nav.tsx). */
+export const REVIEWER_NAV: readonly { label: string; href: string }[] = [
+  { label: "Grid", href: "/grid" },
+  { label: "Datacenters", href: "/cost-of-power" },
+  { label: "Ask", href: "/ask" },
+  { label: "Research", href: "/research" },
+  { label: "Thesis Builder", href: "/thesis" },
+  { label: "About", href: "/about" },
+];

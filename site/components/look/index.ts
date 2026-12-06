@@ -6,3 +6,4 @@ export { Fold, type FoldProps } from "./Fold";
 export { InputPanel, InputsAndResults, Field, Select, NumberInput, CONTROL, type InputPanelProps, type FieldProps, type Option } from "./InputPanel";
 export { SentenceInputs, type SentencePart, type SentenceSelect, type SentenceNumber, type SentenceInputsProps } from "./SentenceInputs";
 export { ViewTabs, type ViewTab, type ViewTabsProps } from "./ViewTabs";
+export { WarehouseCounts, type WarehouseCountsProps, type WarehouseStatus } from "./WarehouseCounts";   // session 14000

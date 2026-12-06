@@ -1,8 +1,8 @@
-# What a datacenter pays
+# Datacenters
 
 Tables: `texas_delivery_charges`, `texas_transmission_matrix`, `large_load_rules`, `large_load_rules_internal`
 
-The method of the page `/cost-of-power` ("What a datacenter pays"), the first tab of the cost of power
+The method of the page `/cost-of-power` ("Datacenters"; until session 14000 "What a datacenter pays"), the first tab of the cost of power
 tools. It answers four questions for a load the reader describes:
 what the power will cost, whether it will be there, how clean it is, and how soon it can be had.
 
