@@ -23,7 +23,7 @@ import { SiteLink as Link } from "@/components/SiteLink";
 import { catalogue, newest } from "@/lib/data";
 import { DOCS } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
-import { DOORS, ERW_SENTENCE, REVIEW_LIMITS, type Door } from "@/lib/start";
+import { doorsFor, ERW_SENTENCE, REVIEW_LIMITS, type Door } from "@/lib/start";
 import { counts } from "@/lib/about";  // session 12410 (hostile read S1): one count for /start, /about and /data
 import { INDEX } from "@/lib/datacenterdata";
 import { DEFAULTS, gpuHour, hrefOf, loadWords, two, usdShort } from "@/lib/datacenter";
@@ -185,7 +185,8 @@ export default async function Start({ searchParams }: { searchParams: Promise<Re
 
             <div className="flex flex-col">
               <Fold label="Try this" value="three steps for each">
-                {DOORS.map((d) => <Steps key={d.id} d={d} />)}
+                {/* session 14100 (ruling B1): the Thesis door's steps follow the reviewer's showcase (lib/start.ts doorsFor) */}
+                {doorsFor(showcaseFor(true).length).map((d) => <Steps key={d.id} d={d} />)}
               </Fold>
               {/* session 13030 (look B): the words the "i" tips held, word for word, at the foot behind a Fold */}
               <Fold label="How these are counted">
