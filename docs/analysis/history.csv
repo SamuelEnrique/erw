@@ -173,3 +173,42 @@ week,template,params,period,value,unit,history_n,notability_z,public,picked,abou
 2026-W45,watch_curtailment_spp,{},2026-10-26 to 2026-11-01,153922.74,MWh,659,2.4,True,False,system,previous,-98007.66,40.4,0.55,104,True
 2026-W45,watch_us_solar_share,{},2026-08,8.64,percent,307,10.0,True,False,system,year,0.92,27.8,0.74,36,False
 2026-W45,watch_us_gas_share,{},2026-08,46.69,percent,307,1.51,True,False,system,year,0.67,19.4,0.63,36,False
+2026-W49,peak_premium_block,"{""hub"": ""HB_NORTH"", ""iso"": ""ercot"", ""window"": 30}",2026-11-29 to 2026-12-05,21.44,USD/MWh,101,0.98,True,False,system,previous,6.35,51.0,0.73,100,True
+2026-W49,da_rt_spread_by_hour,"{""hub"": ""HB_NORTH"", ""iso"": ""ercot"", ""window"": 30}",2026-11-29 to 2026-12-05,0.04,USD/MWh,17,0.82,True,False,system,previous,-6.77,81.2,1.03,16,True
+2026-W49,forecast_error,"{""ba"": ""erco"", ""window"": 30}",2026-11-29 to 2026-12-05,1.14,%,16,0.91,True,False,system,previous,-0.06,6.7,0.42,15,True
+2026-W49,curtailment_midday,"{""hub"": ""TH_SP15_GEN-APND"", ""window"": 30}",2026-11-28 to 2026-12-04,75518.17,MWh,258,1.01,True,False,system,previous,10935.48,34.6,0.33,104,True
+2026-W49,implied_heat_rate,"{""hub"": ""HB_NORTH"", ""iso"": ""ercot"", ""window"": 30}",2026-11-29 to 2026-12-05,6.04,MMBtu/MWh,19,1.91,True,False,system,previous,-2.71,61.1,1.0,18,True
+2026-W49,storage_evening_peak,"{""window"": 30}",2026-11-29 to 2026-12-05,4528.24,MW,69,1.25,True,False,system,previous,-815.17,61.8,1.12,68,True
+2026-W49,negative_price_hours,"{""hub"": ""HB_WEST"", ""iso"": ""ercot"", ""months"": 24}",2026-11,52.0,hours,142,0.43,True,False,system,year,-3.0,11.1,0.09,36,True
+2026-W49,deals_by_month,"{""ai_power"": ""all"", ""months"": 12}",2026-11,39.0,deals,22,1.14,True,False,coverage,previous,-125.0,100.0,10.0,21,True
+2026-W49,datacenters_by_state,"{""top"": 15}",2026-12-06,278.0,facilities,6,,True,False,coverage,previous,15.0,,,5,True
+2026-W49,chokepoint_transits,"{""chokepoint"": ""chokepoint6"", ""vessels"": ""n_tanker"", ""window"": 90}",2026-11-23 to 2026-11-29,0.43,transits per day,411,4.02,False,False,system,previous,0.14,7.7,0.04,104,True
+2026-W49,watch_henry_hub,{},2026-11-23 to 2026-11-29,3.29,USD/MMBtu,1532,0.01,True,False,system,previous,0.06,21.2,0.29,104,True
+2026-W49,watch_wti,{},2026-11-23 to 2026-11-29,82.78,USD/bbl,2108,1.04,True,False,system,previous,-5.21,80.8,1.89,104,True
+2026-W49,watch_brent,{},2026-11-23 to 2026-11-29,95.43,USD/bbl,2034,1.17,True,False,system,previous,2.1,51.9,0.69,104,True
+2026-W49,watch_gasoline_retail,{},2026-11-23 to 2026-11-29,3.64,USD/gal,1886,1.0,True,False,system,previous,-0.17,94.2,3.6,104,True
+2026-W49,watch_diesel_retail,{},2026-11-23 to 2026-11-29,5.7,USD/gal,1705,1.82,True,False,system,previous,-0.24,93.3,3.24,104,True
+2026-W49,watch_crude_stocks,{},2026-11-23 to 2026-11-29,422194.0,kbbl,2304,2.55,True,False,system,previous,3288.0,47.1,0.8,104,True
+2026-W49,watch_crude_imports,{},2026-09,6351.0,kbbl/d,1280,1.1,True,False,system,year,-48.0,5.6,0.1,36,True
+2026-W49,watch_ulsd_ny,{},2026-11-23 to 2026-11-29,3.61,USD/gal,2086,1.95,True,False,system,previous,-0.3,89.4,2.74,104,True
+2026-W49,watch_crude_exports,{},2026-11-23 to 2026-11-29,3722.0,kbbl/d,1868,10.0,True,False,system,previous,453.0,35.6,0.54,104,True
+2026-W49,watch_ercot_da_price,{},2026-11-23 to 2026-11-29,28.63,USD/MWh,619,0.32,True,False,system,previous,0.5,6.7,0.04,104,True
+2026-W49,watch_ercot_cost_of_power,{},2026-11,32.67,USD/MWh,100,0.08,True,False,system,year,-2.0,13.9,0.26,36,True
+2026-W49,watch_battery_model_ercot,{},2026-09,4889.06,USD/MW,104,0.83,True,False,system,year,1023.15,16.7,0.67,36,False
+2026-W49,watch_dam_awards,{},2026-08,1018.27,USD/MW,7,,True,False,system,previous,336.74,,,6,True
+2026-W49,watch_retail_price,{},2026-09,146.2,USD/MWh,308,3.66,True,False,system,year,4.9,47.2,0.14,36,True
+2026-W49,watch_ercot_regup,{},2026-10-19 to 2026-10-25,1.32,USD/MW,459,0.99,True,False,system,previous,-0.17,20.2,0.2,104,False
+2026-W49,watch_caiso_regup,{},2026-11-23 to 2026-11-29,2.4,USD/MW,173,0.07,True,False,system,previous,-0.27,54.8,0.67,104,True
+2026-W49,watch_large_load_ercot,{},2026-06,8927.0,MW,10,0.65,True,False,system,previous,-135.0,55.6,1.69,9,False
+2026-W49,watch_retail_sales,{},2026-09,379304933.0,MWh,308,2.33,True,True,system,year,31344378.0,100.0,3.72,36,True
+2026-W49,watch_storage_buildout,{},2026-10,56772.2,MW,141,10.0,True,False,system,previous,646.6,22.2,0.6,36,True
+2026-W49,watch_storage_buildout_ercot,{},2026-10,19604.9,MW,141,10.0,True,False,system,previous,410.3,52.8,0.04,36,True
+2026-W49,watch_shoulder_caiso,{},2026-10,3.72,hours,16,0.05,True,False,system,previous,-0.09,6.7,0.04,15,True
+2026-W49,watch_shoulder_ercot,{},2026-10,2.78,hours,93,0.71,True,False,system,year,-1.6,30.6,0.3,36,True
+2026-W49,watch_battery_discharge_us,{},2026-11-23 to 2026-11-29,52065.0,MWh a day,107,1.52,True,False,system,previous,1042.43,22.1,0.17,104,True
+2026-W49,watch_curtailment_caiso,{},2026-11,301252.2,MWh,149,3.41,True,False,system,year,274061.79,88.9,2.79,36,True
+2026-W49,watch_caiso_solar,{},2026-11-23 to 2026-11-29,4642.57,MW,72,1.29,True,False,system,previous,-1047.6,81.7,1.41,71,True
+2026-W49,watch_ercot_wind_held_back,{},2026-11-23 to 2026-11-29,165127.74,MWh,5,,True,False,system,previous,100330.64,,,4,True
+2026-W49,watch_curtailment_spp,{},2026-11-23 to 2026-11-29,73542.73,MWh,663,0.75,True,False,system,previous,-537675.21,99.0,2.83,104,True
+2026-W49,watch_us_solar_share,{},2026-09,8.36,percent,308,10.0,True,False,system,year,0.6,11.1,1.37,36,True
+2026-W49,watch_us_gas_share,{},2026-09,44.76,percent,308,1.33,True,False,system,year,-0.91,36.1,0.14,36,True
