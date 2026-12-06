@@ -65,7 +65,9 @@ import { DOCS } from "@/lib/markdown";
 // the count, with each grid's own signal as a second count where a table is held. Texas's delivery charges are one
 // row a component in USD per MWh, with their total (lib/datacenter/delivery.ts); the tariff's own lines are in
 // tables.csv. No default and no number at the default changed.
-export const metadata: Metadata = { title: "What a datacenter pays" };
+// session 14000 (review page question 18, its default): the tab title is the page's menu name, "Datacenters", as the
+// header, the start page and the mockups call it, where it read "What a datacenter pays"
+export const metadata: Metadata = { title: "Datacenters" };
 export const dynamic = "force-dynamic";
 
 const METHOD = "/data/methods/datacenter_cost";

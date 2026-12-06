@@ -1,5 +1,5 @@
 # Energy Research Warehouse (ERW): finding siting_gigawatt, WHERE A GIGAWATT PAYS LEAST IN ERCOT
-# Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids tab); method docs/methods/siting.md
+# Computed by site/scripts/siting-card.mjs from site/lib/siting.ts (the All grids view); method docs/methods/siting.md
 # Rows: one per ERCOT load zone whose every cost part is held (the hubs left out: a load pays its load zone's price), a 1 GW datacenter load: energy, transmission, capacity and all-in in USD per MWh, the year in USD
 row,grid,energy_usd_mwh,transmission_usd_mwh,capacity_usd_mwh,allin_usd_mwh,year_usd_1gw
 ercot:LZ_SOUTH,ercot,34.86725,8.621834474885846,0,43.48908447488584,342867942
