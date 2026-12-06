@@ -9,7 +9,8 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L28 landed (`1942a9a89`, deployed 20:22 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title. Snapshot of the 29 live pages: no difference.
 - L29 landed (`382aadb61`, deployed 21:00 PST): Research tabs and library, Grid Mix navigation. Snapshot of the 29 live pages: no difference.
 - L30 landed (`46d8989c4`, deployed 21:42 PST): Thesis closing folds, the Data page's "What Datacenters reads" table. Snapshot of the 29 live pages: no difference.
-- L31 (gating since 21:20 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer.
+- L31 (gated, every check passed; pushed 21:51 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer.
+- L32 (gating since 22:01 PST): three cold-read fixes on `/ask`, `/data`, `/about`.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the build of L28 to L31 (live data): the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/start`, `/ask`, `/research`, `/about` and `/data` show no held-grid or storage word. Held-grid names remain where your 4 December ruling keeps them: EIA's rows on the Grid pages and All grids' "license needed" rows.
 
@@ -121,6 +122,17 @@ Questions:
 
 Questions:
 1. Fold those five sections under "What it costs", each a Fold that states its answer, as the mockup's folds do? Default: no, not before Sunday (it is the page with the most tests pinned to its layout).
+
+## A cold read (a reader who saw no argument), and what came of it
+
+L32 (gating) fixes three of its findings: the stored Ask answer's file path moves into a hover; `/data`'s Datacenters table shows "Last read" and names its shared report once, where one long line repeated three times; `/about` says in one line how Ask, Research and Thesis Builder read the warehouse, beside the map of the two tools that name their tables. Pictures: ![ask](scv-2026-12-05-evening/ask_after3.jpg) ![data](scv-2026-12-05-evening/data_after3.jpg)
+
+Its other findings, as questions:
+1. All grids: 29 of 48 rows read "license needed" or "paused", and the wide tables clip at the right edge. Show the 19 priced rows first and fold the held grids into one line? Default: no, not before Sunday (your 4 December ruling keeps those rows; the page carries the most tests).
+2. ERCOT's Grid page: demand is ERCOT's newest hour, the mix is EIA's, about a day older, so two headings show two hours. Add "(EIA posts about a day after ERCOT)" to the mix heading? Default: yes, next session.
+3. Research's library titles ("TILL QUEUE DO US PART") hide the finding. Plain claims as titles? Default: no (the cards' own titles, as you approved them).
+4. Jargon on first screens ("LZ_NORTH", "HB_HUBAVG", "Gravity"): name them in words first, the code after? Default: yes, next session.
+5. The counts appear on `/start`, `/about` and `/data` as four figures in one breath. Keep, as you asked for them? Default: yes.
 
 ## On a phone (390 px), first screens
 

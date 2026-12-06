@@ -117,3 +117,4 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - 05:01 UTC: session 14000: L29 landed as 382aadb61 (merged 04:57, deployed 05:00); snapshots c800-L29-before/after: 0 differences. L30 suite passed; branch s (/start finding sentence first, /ask stored answer) ready for L31.
 - 05:20 UTC: session 14000: L30 (79d4315e8) gated, pushed to task/c800-L30 at 05:11. L31 (branch s: /start sentence first, newest demand hour; /ask stored answer) gating. A fresh worktree has no site/.env.local: its local build reads nothing live (copy it from a worktree that has one before a walk).
 - 05:42 UTC: session 14000: L30 landed as 46d8989c4 (merged 05:38, deployed 05:42); snapshots c800-L30-before/after: 0 differences. L31 gate at its page checks.
+- 06:01 UTC: session 14000: L31 (b0b7d4278) pushed 05:51. A cold reader ranked 10 first-minute faults; three word fixes in branch v (L32, gating since 06:01); the rest as review-page questions.
