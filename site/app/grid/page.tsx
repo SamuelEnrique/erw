@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { Related } from "@/components/Related";
-import { Tip, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
+import { Tip, ToolPage } from "@/components/tool/ToolPage";
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { GRID_VIEW_TABLES } from "@/lib/gridtables";
 import { licenseNeededTables } from "@/lib/license";
@@ -136,16 +136,37 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
               the title to one Fold at the foot of the page (below) */}
           {/* session 14000 (look B, the mockup "GridMix"): the tab's lead, not in the mockup, is the crumb's hover tip, word
               for word, so the figures come up to the first screen */}
-          <ToolHeader crumb={<>The grid<Tip label="this tab" id={`grid-lead-${view}`}>{LEAD[view]}</Tip></>} title={grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`} />
-          {/* chain 820 (look parts): the grids as the tabs they are; a reviewer's browser does not draw the held grids
-              (ViewTabs reviewerHides); each grid's full name, the old button's hover, is the tab's own title */}
-          {/* chain 800, session 13060 (row LA28), kept by session 13090's merge: the held grids' tabs are left out on the
-              server for any request but the internal view's, so neither their names nor their addresses are in a
-              reviewer's page source (reviewerHides stays as the browser's second stop) */}
-          <div className="mb-4"><ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
-          {/* session 8602: EIA's thirteen regions, under the grids; chain 820 (look parts): one Select in a Fold, the same addresses */}
-          <RegionSelect index={index} on={null} view={view} alike={alikeOf(index)} />
-          <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />
+          {/* session 14000 (look B, the mockup "GridMix"): the title and the four views on one row, as the mockup draws
+              them (the title left in ink at 38px, the views right at 15px, one rule under both), in place of a crumb, the
+              title and the views three rows further down; the crumb's tip, the tab's lead word for word, stands beside the
+              title. The views are the same ToolTabs (data-tabs, data-tab, aria-current), only their spacing set here */}
+          <header className="mb-6 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-[18px]" data-grid-head={view}>
+            <div className="flex items-baseline">
+              <h1 className="m-0 font-serif text-3xl font-semibold leading-tight text-ink sm:text-[38px]">{grid.slug === "us48" ? "The Lower 48 states" : `${grid.label}: ${grid.name}`}</h1>
+              <Tip label="this tab" id={`grid-lead-${view}`}>{LEAD[view]}</Tip>
+            </div>
+            <div className="[&_a]:px-0 [&_a]:pb-0.5 [&_a]:pt-0 [&_nav]:mb-0 [&_nav]:gap-x-6 [&_nav]:border-b-0 [&_nav]:text-[15px]">
+              <ToolTabs label="Views" items={GRID_VIEWS.map(([k, label]) => ({ key: k, label, href: gridHref(grid.slug, k), on: k === view }))} />
+            </div>
+          </header>
+          {/* session 14000 (look B, the mockup "GridMix"): where, on one fog row as the mockup's "Where and when" panel
+              names it: the grid, then the EIA region, each under its caption; the region's choice stays in its Fold (the
+              mockup's select has no place on this row), opening under the row with the same form and addresses */}
+          <div className="mb-8 flex flex-wrap items-start gap-x-10 gap-y-1 bg-paper px-5 py-2" data-grid-where="1">
+            <div className="flex flex-wrap items-center gap-x-4 [&_nav]:border-b-0">
+              <span className="text-[13px] font-semibold" aria-hidden="true">Grid</span>
+              {/* chain 820 (look parts): the grids as the tabs they are; a reviewer's browser does not draw the held grids
+                  (ViewTabs reviewerHides); each grid's full name, the old button's hover, is the tab's own title */}
+              {/* chain 800, session 13060 (row LA28), kept by session 13090's merge: the held grids' tabs are left out on the
+                  server for any request but the internal view's, so neither their names nor their addresses are in a
+                  reviewer's page source (reviewerHides stays as the browser's second stop) */}
+              <div><ViewTabs label="Grid" current={grid.slug} reviewerHides={["pjm", "miso", "nyiso", "isone"]} tabs={GRID_CHOICES.filter((g) => internal || !HELD_GRID.test(g.slug)).map((g) => ({ key: g.slug, label: g.label, href: gridHref(g.slug, view), title: g.name }))} /></div>
+            </div>
+            {/* session 8602: EIA's thirteen regions, under the grids; chain 820 (look parts): one Select in a Fold, the same addresses */}
+            <div className="min-w-[240px] flex-1 [&_details]:border-y-0 [&>div]:mb-0">
+              <RegionSelect index={index} on={null} view={view} alike={alikeOf(index)} />
+            </div>
+          </div>
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
             <div className="min-w-0">
               {view === "network" ? <NetworkView keep={keep} node={p.node} grid={grid} /> : null}
