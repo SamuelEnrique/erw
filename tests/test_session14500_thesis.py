@@ -259,10 +259,58 @@ class Writer(unittest.TestCase):
         self.assertIn("change from 2003-01-01 to 2025-01-01", text)      # the check's text keeps the first year
         shown = SR.describe(self.ANNUAL, for_writer=True)
         self.assertNotIn("change from 2003-01-01 to 2025-01-01", shown)      # the writer is not shown a change from decades back
-        self.assertNotIn("2003-01-01: 100", shown)
-        self.assertIn("2014-01-01: 133", shown)
-        self.assertIn("change over five years", shown)
-        self.assertIn("highest value 163 in 2024-01-01", shown)
+        self.assertNotIn("2003: 100", shown)
+        # the writer reads a yearly value as the year's, never as its first day's (a Fact said "on 1 January 2026")
+        self.assertNotIn("-01-01", shown)
+        self.assertIn("2014: 133", shown)
+        self.assertIn("change over five years, 2020 to 2025", shown)
+        self.assertIn("highest value 163 in 2024", shown)
+
+    def test_a_monthly_series_is_shown_against_a_year_earlier_only(self):
+        monthly = {"title": "a test monthly sum", "unit": "MWh", "source": "written for the test", "freq": "P1M",
+                   "points": [[f"{2023 + i // 12}-{i % 12 + 1:02d}-01", float(1000 + i * 7)] for i in range(36)]}
+        shown = SR.describe(monthly, for_writer=True)
+        self.assertIn("change from a year earlier, 2024-12-01 to 2025-12-01", shown)
+        self.assertNotIn("change from 2023-01-01 to", shown)
+        self.assertNotIn("change from the period before", shown)
+        self.assertIn("2024-12-01: 1161", shown)      # thirteen values: the month a year earlier is among them
+        self.assertNotIn("2024-11-01: 1154", shown)
+        self.assertIn("change from 2023-01-01 to 2025-12-01", SR.describe(monthly))      # the check's own text keeps it
+
+    def test_no_second_figure_for_the_series_own_measure(self):
+        reactors = {"title": "reactors operating, United States", "unit": "count", "points": [["2025-01-01", 94.0], ["2026-01-01", 95.0]]}
+        text = ("The US fleet counted 95 operating reactors in 2026, up 1 from a year earlier. As of March 2026 the United States had "
+                "94 operating commercial reactors at 54 plants in 28 states.")
+        self.assertEqual(R.no_second_figure(text, reactors, log, "trend 2 fact"), "The US fleet counted 95 operating reactors in 2026, up 1 from a year earlier.")
+        months = {"title": "median months from queue entry to operation", "unit": "month", "points": [["2024-01-01", 61.4], ["2025-01-01", 65.3]]}
+        kept = ("The median time from queue entry to operation was 65.3 months in 2025. The median project built in 2025 took 65 months "
+                "from interconnection request to commercial operation, against 38 months in 2015.")
+        self.assertEqual(R.no_second_figure(kept, months, log, "trend 1 fact"), kept)      # the same figure, rounded, and one far from it
+        swu = {"title": "enrichment price, United States", "unit": "USD/SWU", "points": [["2024-01-01", 97.66], ["2025-01-01", 108.7]]}
+        other = "The enrichment price was USD 108.7 per SWU in 2025. DOE has awarded USD 2.7 billion in task orders, and 110 million came later."
+        self.assertEqual(R.no_second_figure(other, swu, log, "trend 2 fact"), other)      # a figure of something else
+
+    def test_the_writers_talk_about_its_notes_is_cut(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The responses were filed by 16 November 2026. About 30% may leave the queue."))
+        text, _ = R.only_confirmed(r, "The responses were filed by 16 November 2026, and the notes record no FERC decision on them.", ["S1"], log, "open question")
+        self.assertEqual(text, "The responses were filed by 16 November 2026.")
+        text, _ = R.only_confirmed(r, "How much capacity will actually leave the queue; the notes' own figure of roughly 30% is from one source.", ["S1"], log, "risk")
+        self.assertEqual(text, "How much capacity will actually leave the queue.")
+        text, _ = R.only_confirmed(r, "The notes give no date. A pilot ran in 2026.", ["S1"], log, "risk")
+        self.assertEqual(text, "A pilot ran in 2026.")
+
+    def test_no_sentence_about_batteries_or_storage_and_no_line_about_the_niche(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "A pilot ran in 2026."))
+        text, _ = R.only_confirmed(r, "Money goes to datacenter builders. A debt facility went to solar and energy storage projects.", ["S1"], log, "capital summary")
+        self.assertEqual(text, "Money goes to datacenter builders.")
+        for kept in ("Nuclear fuel supply and waste storage are out of scope.", "Dry cask storage of spent fuel continues."):
+            self.assertFalse(R.NOT_SHOWN_TEXT.search(kept), kept)
+        for gone in ("Behind-the-meter storage developer", "Energy storage supplier", "installs battery systems at datacenters", "a 200 MW BESS", "storage projects"):
+            self.assertTrue(R.NOT_SHOWN_TEXT.search(gone), gone)
+        text, _ = R.only_confirmed(r, "The niche is a multi-year bottleneck. A pilot ran in 2026.", ["S1"], log, "timing evidence")
+        self.assertEqual(text, "A pilot ran in 2026.")
+        text, _ = R.only_confirmed(r, "The niche is the production of fuel.", ["S1"], log, "scope definition")
+        self.assertEqual(text, "The niche is the production of fuel.")
 
     def test_the_sentence_written_in_code(self):
         self.assertEqual(R.series_sentence(self.ANNUAL), "A test count, United States: 126 MW in 2025, against 163 in 2024.")

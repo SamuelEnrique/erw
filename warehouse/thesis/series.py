@@ -766,7 +766,7 @@ def describe(s, for_writer=False):
             c = (b[1] - a[1]) / abs(a[1]) * 100
             extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}")
     vals = [p for p in pts if p[1] is not None]
-    recent = False
+    recent = annual = False
     if len(vals) >= 3:
         # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given
         # an annual series is one by its frequency: a warehouse table writes a year as 2025-01-01, the EIA's API as 2025
@@ -778,6 +778,7 @@ def describe(s, for_writer=False):
         year_ago = back(1)
         if year_ago is not None and year_ago[0] != vals[-2][0]:
             change(year_ago, last, "change from a year earlier,")
+            recent = True
         # an annual series long enough: the change over five and over ten years (a reader's "how fast lately", where the
         # first year of a long series is decades back)
         if annual:
@@ -794,5 +795,10 @@ def describe(s, for_writer=False):
         # the writer is shown the last twelve values and no change from a first year decades back: it then states the
         # five- or ten-year change (the check's own text, for_writer False, keeps every value and every change)
         extra = [x for x in extra if not x.startswith(f"change from {first[0]} to ") and not x.startswith("ratio ")]
-        lines_ = lines_[-12:]
+        lines_ = lines_[-13:]
+    if for_writer and annual:
+        # a yearly value is the year's (the warehouse stamps it with the year's first day): the writer reads "2026", and
+        # does not write "on 1 January 2026"
+        lines_ = [re.sub(r"\b(\d{4})-01-01\b", r"\1", x) for x in lines_]
+        extra = [re.sub(r"\b(\d{4})-01-01\b", r"\1", x) for x in extra]
     return f"{s['title']} ({s['unit']}), {s['source']}: " + "; ".join(lines_ + extra) + f"; {len(pts)} values"

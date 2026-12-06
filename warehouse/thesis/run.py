@@ -1000,7 +1000,7 @@ PLAYER = obj({"name": S, "kind": S, "status": {"type": "string", "enum": list(ST
 SCHEMA_M2 = obj({"capital": tb.SCHEMAS["capital"], "incumbents": obj({"fact": S, "fact_sources": IDS, "players": ARR(PLAYER)}),
                  "risks": tb.SCHEMAS["risks"]})
 SCHEMA_PICK = obj({"picks": ARR(obj({"trend": INT, "series_id": S, "why": S}))})
-SCHEMA_WRITE = obj({"trends": ARR(obj({"n": INT, "fact": S})), "timing": S, "capital": S, "incumbents": S})
+SCHEMA_WRITE = obj({"trends": ARR(obj({"n": INT, "fact": S, "title": S})), "timing": S, "capital": S, "incumbents": S})
 SCHEMA_POLICY = obj({"fact": S, "actions": ARR(obj({"event_id": S, "why_it_matters": S}))})
 
 NEUTRAL = ("The report is neutral: it describes the market and never argues which company or approach will win, never "
@@ -1010,7 +1010,9 @@ NEUTRAL = ("The report is neutral: it describes the market and never argues whic
 HOUSE = (" In the report's own sentences write \"datacenter\" as one word, and money as USD before the figure with \"per\" for a rate (USD 600 per kW, USD 1.2 billion), never a dollar sign."
          " In a sentence write a date in words (29 October 2026, October 2026), never as 2026-10-29; a field named date or as_of holds"
          " YYYY-MM-DD, YYYY-MM or YYYY and nothing else. Never write a market size, a growth rate to a future year"
-         " or any forecast of a market's value, whoever published it.")
+         " or any forecast of a market's value, whoever published it. The report leaves batteries and energy storage out:"
+         " no trend, company, round or sentence about them. Never write \"the notes\", \"the sources\" or \"the niche\" as"
+         " the subject of a sentence: state the fact itself.")
 # Session 14500: which pages a careful investor trusts. The run of 6 December cited a seller of market reports the list
 # of blocked hosts did not know, an options-flow site's blog and a company-profile aggregator.
 GOOD_SOURCES = ("Cite the page that first reports a fact: the company's own announcement, a regulator, an agency, a national "
@@ -1245,6 +1247,16 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "of yours about it. value says what the company makes or does in the niche, never that a page names or lists it; "
         "a company of which the notes say nothing more than its name is left out. as_of is the date of the newest fact in the row. "
         "Risks: what could go wrong for the market, each cited. " + NEUTRAL + HOUSE), notes, SCHEMA_M2, model=None)      # session 14500: the run's writer model
+    # session 14500 (the owner's word of 6 December 2026: nothing about batteries or storage): a round or a company whose
+    # row is about them is left out here, before the writing, so that no sentence is written from it
+    def about_storage(x, keys):
+        return NOT_SHOWN_TEXT.search(" ".join(str(x.get(k) or "") for k in keys))
+    for x in [x for x in m2["capital"]["rounds"] if about_storage(x, ("company", "kind"))]:
+        log(f"  capital row left out, it is about batteries or storage: {x['company']!r}, {x['kind'][:80]!r}")
+    for x in [x for x in m2["incumbents"]["players"] if about_storage(x, ("name", "kind", "value"))]:
+        log(f"  company left out, its row is about batteries or storage: {x['name']!r}")
+    m2 = dict(m2, capital=dict(m2["capital"], rounds=[x for x in m2["capital"]["rounds"] if not about_storage(x, ("company", "kind"))]),
+              incumbents=dict(m2["incumbents"], players=[x for x in m2["incumbents"]["players"] if not about_storage(x, ("name", "kind", "value"))]))
     r.partial["m2"] = m2
     # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
     # trends (chain 805: the whole catalog is about 19,500 lines), then the pulls in code
@@ -1336,6 +1348,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "what the series counts; never set two figures that disagree side by side. When a series is given, every value of "
         "its own measure in the Fact (each year's level, each change) is the series' value for that year; a passage's other "
         "value for the same measure and year, even one close to it, is not written. "
+        "For each trend that has a series also write its title again, in title: at most twelve words, sentence case, no figure, "
+        "saying what the series' own figures show and in the direction they show it. A title that says rising or growing "
+        "over figures that fell or stood still is wrong; so is a title that names a subject the series does not count "
+        "(datacenters over a series of generation projects, new reactors over a count of the operating fleet): name what "
+        "is counted. For a trend with no series, title is empty. A yearly value is the value for that year (\"in 2025\"), "
+        "never for its first day. "
         f"Then: timing, two sentences: the first says in plain words that the market is {tim['stage']} (never the other stage, and "
         "nothing about how that was decided), the second gives the evidence for it; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
@@ -1354,6 +1372,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         if len(write_missing(w2, sorted(series))) < len(missing):
             w = w2
     facts = {x["n"]: x["fact"] for x in w.get("trends") or [] if isinstance(x.get("n"), int)}
+    # session 14500: a drawn trend's title as the writer wrote it again beside the series (a title of the structure step
+    # said "is growing" over a series that stood still, and "datacenter waits" over a series of generation projects)
+    for x in w.get("trends") or []:
+        n, new = x.get("n"), clean(x.get("title") or "").rstrip(".")
+        if isinstance(n, int) and n in series and 1 <= n <= len(m1["trends"]) and 12 <= len(new) <= 110 and not re.search(r"\d", new) \
+                and not NOT_SHOWN_SUBJECT.search(new) and new != m1["trends"][n - 1]["title"]:
+            log(f"  trend {n}: titled again beside its series: {m1['trends'][n - 1]['title']!r} -> {new!r}")
+            m1["trends"][n - 1]["title"] = new
     # policy: the policy monitor's tables first (policy_actions), the small model picks those that bear on the niche
     words = tb.policy_words(head_of(niche), {"merchant", "operators", "software", "mapping", "sensing"})
     pol = tb.policy_candidates(words or [niche])
@@ -1404,6 +1430,9 @@ PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value|is
                         r"|(?:billion|million|trillion)\b[^.;]{0,40}\bby 20(?:2[7-9]|[3-9]\d)\b[^.;]{0,40}\b(?:market|forecast|CAGR)", re.I)
 # the owner's word of 6 December 2026: no trend or title about batteries or storage, and so no series about them
 NOT_SHOWN_SUBJECT = re.compile(r"\bbatter(?:y|ies)\b|\bstorage\b|\bBESS\b", re.I)
+# in a sentence or a row (a company, a round): batteries and energy storage, never a reactor's fuel or waste storage
+NOT_SHOWN_TEXT = re.compile(r"\bbatter(?:y|ies)\b|\bBESS\b|\b(?:energy|grid-scale|grid|behind-the-meter|stationary|long-duration|solar and)[ -]storage\b"
+                            r"|\bstorage (?:developer|supplier|provider|project|projects|system|systems|asset|assets|capacity)\b", re.I)
 # a bracketed remark of the writer's about its own notes ("(not named in the notes)", "(stage not independently confirmed)")
 _REMARK = re.compile(r"\s*\([^)]*\b(?:the notes|not (?:independently )?confirmed|not named|not stated|unconfirmed)\b[^)]*\)", re.I)
 # the writer's own machinery, never a reader's words: "The passages report that ..." is written as what they report
@@ -1432,6 +1461,16 @@ def only_confirmed(r, t, ids, log, where):
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
     import ask as chat_ask
     t = clean(t)
+    if "notes" in t.lower():
+        # "..., and the notes record no decision", "; the notes' own figure is from one source": the writer on its material
+        t = re.sub(r"(?:[,;]\s*(?:and |but |though |while )?|\s+(?:and|but)\s+)the notes\b[^.;]*(?=[.;]|$)", "", t, flags=re.I)
+        t = " ".join(s1 for s1 in sentences(t) if not re.search(r"\bthe notes\b", s1, re.I))
+    if NOT_SHOWN_TEXT.search(t):
+        gone = [s1 for s1 in sentences(t) if NOT_SHOWN_TEXT.search(s1)]
+        log(f"    {where}: a sentence about batteries or storage is not written: {gone[0][:120]!r}")
+        t = " ".join(s1 for s1 in sentences(t) if not NOT_SHOWN_TEXT.search(s1))
+    if where.startswith("timing") and re.search(r"(?:^|(?<=[.!?] ))(?:The|This) niche\b", t):
+        t = " ".join(s1 for s1 in sentences(t) if not re.match(r"(?:The|This) niche\b", s1))      # a line about the niche itself is no evidence
     if _TOOL_SPEAK.search(t) or " The passages " in t or " The sources " in t or "series" in t:
         # "The passages report that X" is written as X; a sentence about "the series" itself (what it is, that its latest
         # value is its highest) is the writer talking about its material and is not written
@@ -1573,6 +1612,36 @@ def table_about(table):
     return re.sub(r"\s*\((?:session|chain)[^)]*\)\s*$", "", line)[:400]
 
 
+def no_second_figure(text, s, log, where):
+    """A drawn Fact without a later sentence that gives another figure for the series' own measure: a number within 5
+    percent of the series' latest value, not equal to it at the number's own precision, with one of the series title's
+    nouns or its unit just after it (95 operating reactors from the series, then "94 operating commercial reactors"
+    from a passage). The series' figure stays; the sentence that disagrees with it is not written."""
+    pts = [p for p in s["points"] if p[1] is not None]
+    if not pts or not pts[-1][1]:
+        return text
+    latest = float(pts[-1][1])
+    nouns = {w for w in re.findall(r"[a-z]{4,}", f"{s['title']} {s['unit']}".lower())} - {"united", "states", "from", "that", "year", "began", "with", "total", "count", "number"}
+    unit = clean(s["unit"]).lower()
+    out = []
+    for i, sent in enumerate(sentences(text)):
+        twin = None
+        for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)(?![\d%])", sent) if i else ():
+            raw = m.group(1).rstrip(",")
+            x = float(raw.replace(",", ""))
+            places = len(raw.split(".")[1]) if "." in raw else 0
+            after = sent[m.end():m.end() + 45].lower()
+            if x and abs(x - latest) / abs(latest) <= 0.05 and round(latest, places) != x and not re.match(r"\s*(?:million|billion|trillion|percent)", after) \
+                    and ((unit and len(unit) > 1 and re.match(rf"\s*{re.escape(unit)}\b", after)) or any(re.search(rf"\b{w}", after) for w in nouns)):
+                twin = raw
+                break
+        if twin:
+            log(f"    {where}: a sentence sets {twin} beside the series' {plain_num(latest)} for the same measure; not written: {sent[:140]!r}")
+        else:
+            out.append(sent)
+    return " ".join(out)
+
+
 def series_sentence(s):
     """A drawn trend's figures in one sentence, written in code from the series itself: its latest value and its first."""
     pts = [p for p in s["points"] if p[1] is not None]
@@ -1693,6 +1762,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s and not states_latest(said, s):
             log(f"    trend {n}: its sentences do not state the drawn series' latest value; the series' own figures are written in code, first")
             said = (series_sentence(s) + " " + said).strip()
+        if s:
+            said = no_second_figure(said, s, log, f"trend {n} fact")
         fact = {"text": said or "not confirmed", "sources": ids}
         item = {"n": n, "title": clean(t["title"]), "fact": fact, "sources": ids, "table": {"columns": [], "rows": []},
                 "chart": {"kind": "none", "title": "", "category": 0, "values": [1], "unit": ""}, "series": None, "no_series": NO_SERIES}
