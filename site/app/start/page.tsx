@@ -75,6 +75,10 @@ export default async function Start({ searchParams }: { searchParams: Promise<Re
   const x = m?.x ?? inputsFrom(q);
   const s12 = m && !m.failed && m.side && m.s12 && m.s12.per !== null ? m.s12 : null;
   const gridName = INDEX.grids[x.grid]?.name ?? x.grid.toUpperCase();
+  // session 14000 (a cold read: "LZ_NORTH" is jargon on a first screen): the region in words where the index names it
+  // ("North load zone (LZ_NORTH)"), its code alone where it does not; the source line keeps the code
+  const regionName = INDEX.grids[x.grid]?.regions.find((r) => r.id === x.region)?.name;
+  const placeWords = `${regionName ? `the ${regionName} (${x.region})` : x.region} in ${gridName}`;
   const full = hrefOf(x);   // the full page for the same load
   const built = todayPacific();
   // the approved findings near today only: the browser picks the day among them (yesterday, today and tomorrow, as built)
@@ -131,12 +135,12 @@ export default async function Start({ searchParams }: { searchParams: Promise<Re
           <div className="flex min-w-0 flex-[999_1_560px] flex-col gap-10">
             <section className="flex flex-col gap-4 border-b border-rule pb-7" aria-label="The answer" data-start-answer={s12 ? "1" : "0"}>
               {s12 && m ? (
-                <HeadlineFigure value={two(s12.per!)} stat="l12_per" unit="USD per MWh" label={`Wholesale energy only, last twelve months, ${m.place}`}
+                <HeadlineFigure value={two(s12.per!)} stat="l12_per" unit="USD per MWh" label={`Wholesale energy only, last twelve months, ${placeWords}`}
                   secondary={[
                     { value: <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span>, unit: "USD", label: "For the twelve months" },
                     { value: <span data-stat="gpu_hour">{gpuHour(s12.per!, DEFAULTS.gpu, DEFAULTS.pue).toFixed(4)}</span>, unit: "USD", label: "Per GPU-hour, power alone" },
                   ]}
-                  sentence={<span data-summary="1">{loadWords(x)} at {m.place}, buying {m.market}, {m.l12Span ?? "the last twelve months"}. Wholesale energy only, before delivery and fees.</span>}
+                  sentence={<span data-summary="1">{loadWords(x)} at {placeWords}, buying {m.market}, {m.l12Span ?? "the last twelve months"}. Wholesale energy only, before delivery and fees.</span>}
                   source={m.side ? <>Source: {gridName}&apos;s own {m.market} prices at {x.region}, {m.side.tables.join(" and ")}; computed by the ERW as the Datacenters page computes them, at {DEFAULTS.gpu} kW per GPU and an overhead ratio of {DEFAULTS.pue}. <Link href={DC_METHOD}>Method note</Link>.</> : null} />
               ) : (
                 <p className="m-0 text-base" data-summary="1">
