@@ -8,8 +8,7 @@ import { PitchbookPanel, type ProviderReceived } from "@/components/thesis/Pitch
 import { ReportTabs } from "@/components/thesis/Report";
 import { RunForm } from "@/components/thesis/RunForm";
 import { RunWatch } from "@/components/thesis/RunWatch";
-import { HowItWorks } from "@/components/thesis/HowItWorks";
-import { Fold, InputsAndResults } from "@/components/look";
+import { CostTable, HeadlineFigure, InputsAndResults } from "@/components/look";
 import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
 import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
@@ -35,9 +34,21 @@ export const dynamic = "force-dynamic";
 const STATUS: Record<string, string> = { queued: "Queued", running: "Running", done: "Done", failed: "Failed" };
 const PB: Record<string, string> = { received: "received", pending: "pending", none: "not asked" };
 const GAP = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted";
-// chain 800 (session 13081, look B): the Fold over the seven parts names them in its own summary, read from the strip's
-// list (lib/thesis/progress.ts), so the summary is the one line under the title
-const STAGE_NAMES = STAGES.map((s) => s.label.toLowerCase()).join(", ");
+// session 14000 (look B, the mockup "Thesis"): the seven parts were a Fold under the title ("What a report covers",
+// HowItWorks); the mockup draws them as a table at the right, "What a report holds": the tab, its line and the kind of
+// source it reads, each word read from the strip's list (lib/thesis/progress.ts). A part whose source is the lead's
+// cited sources (reads "") says so in its cell. Trends on fog, as the mockup has it: its charts are the real series.
+function Holds() {
+  return (
+    <section aria-label="What a report holds" data-thesis-holds={STAGES.length}>
+      <h2 className="mb-2 font-serif text-[22px] font-semibold text-ink">What a report holds</h2>
+      <CostTable caption="What a report holds"
+        columns={[{ key: "tab", label: "Tab" }, { key: "holds", label: "What it holds" }, { key: "from", label: "Where it comes from" }]}
+        rows={STAGES.map((st, i) => ({ key: st.id, highlight: st.id === "trends",
+          cells: { tab: `${i + 1}. ${st.label}`, holds: st.line, from: <span className="text-muted">{st.reads || "Cited sources"}</span> } }))} />
+    </section>
+  );
+}
 
 function Runs({ runs, selected }: { runs: RunRow[]; selected: string | null }) {
   if (!runs.length) return <p className="text-sm text-muted" data-thesis-runs="0">No run yet.</p>;
@@ -112,6 +123,21 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
       ) : null}
       {status === "done" && viewer.kind === "internal" ? <PitchbookPanel runId={run.run_id} niche={str(run.niche)} request={run.pitchbook_request ?? null} pitchbookKey={run.pitchbook_key ?? null} pitchbook={run.pitchbook ?? null} receivedAt={run.pitchbook_received_at ?? null} others={received(run)} /> : null}
       {report ? <ReportTabs run={run} choice={choice} /> : status === "done" ? <p className="text-sm text-muted" data-thesis-empty="1">This run holds no report.</p> : null}
+    </section>
+  );
+}
+
+// session 14000 (look B, the mockup "Thesis"): the page leads with its one figure, the minutes a report takes, very large
+// in the serif and cardinal (HeadlineFigure), the count of tabs beside it, and the sentence under them; the lead sentence
+// that stood under the title is the figure's label, in the same words.
+function Lead() {
+  return (
+    <section aria-label="A report" className="border-b border-rule pb-7" data-thesis-lead="1">
+      <HeadlineFigure label="A market report on one energy niche, from cited sources"
+        value={<>{EXPECT_MIN.low} to {EXPECT_MIN.high}</>} unit="minutes a report"
+        secondary={[{ value: STAGES.length, label: "Tabs, each cited" }]} />
+      {/* the mockup sets this sentence in the body face at 16 px, not as the figure's serif sentence */}
+      <p className="mb-0 mt-4 max-w-[68ch] text-base leading-normal text-ink">Name one product for one customer and press Run. A market report on that niche opens here, tab by tab, with every claim beside its source.</p>
     </section>
   );
 }
@@ -207,7 +233,9 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
   }
   const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
   const showcase = showcaseFor(viewer.kind === "reviewer");   // session 14000: a reviewer's list leaves out the internal-only report
-  const lone = !internal && !showcase.length;   // session 13505 (FT17): no second column to draw
+  // session 13505 (FT17): no second column to draw. Session 14000: with no run open the right column holds the lead and
+  // the table of tabs, so the form stands alone only beside an open run with no finished report listed
+  const lone = !internal && !showcase.length && Boolean(choice.run);
   const ask = (
     <section aria-label="Ask for a report" className="flex flex-col gap-4 border border-rule bg-paper p-4">
       <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Ask for a report</h2>
@@ -218,26 +246,16 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
   return (
     <Brand>
     <div className="border border-rule bg-white px-3 py-4 text-ink sm:px-5" data-thesis="1" data-thesis-viewer={viewer.kind}>
-      <header className="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule pb-3">
-        <div>
-          <h1 className="font-serif text-3xl text-accent">Thesis Builder</h1>
-          <p className="mt-1 max-w-[68ch] font-serif text-xl leading-snug">A market report on one energy niche, from cited sources, in about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes.</p>
-        </div>
-        <p className="text-xs text-muted"><SiteLink href={METHOD}>Method note</SiteLink>{internal ? <>{" | "}<span>internal</span></> : viewer.preview ? <>{" | "}<span data-thesis-preview="1">preview of a reviewer&apos;s page</span></> : null}</p>
+      {/* session 14000 (look B, the mockup "Thesis"): the title in ink at 38 px with the views at its right (Run a report,
+          the Method note); the lead sentence and its minutes move into the figure at the right of the form (Lead) */}
+      <header className="mb-7 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-4">
+        <h1 className="m-0 font-serif text-[32px] font-semibold leading-tight text-ink sm:text-[38px]">Thesis Builder</h1>
+        <nav aria-label="Views" className="flex flex-wrap items-baseline gap-x-6 gap-y-1 text-[15px]">
+          <span aria-current="page" className="border-b-2 border-accent pb-0.5 font-semibold text-ink">Run a report</span>
+          <SiteLink href={METHOD}>Method note</SiteLink>
+          {internal ? <span className="text-xs text-muted">internal</span> : viewer.preview ? <span className="text-xs text-muted" data-thesis-preview="1">preview of a reviewer&apos;s page</span> : null}
+        </nav>
       </header>
-
-      {/* session 13505 (first-visit FT7): with a run open, no strip (the progress box and the tabs name the seven), and
-          the run comes first, so that after Run the report does not open below the first screen */}
-      {/* chain 800 (session 13081, look B): the seven parts behind a Fold whose summary names them, one line under the
-          header; open, the numbered list ruled between rows (HowItWorks). It sits on the header's rule (no second rule
-          20 px under it, as the first after-picture showed) */}
-      {choice.run ? null : (
-        <div className="-mt-5 mb-6 [&>details]:border-t-0">
-          <Fold label="What a report covers" value={STAGE_NAMES}>
-            <HowItWorks />
-          </Fold>
-        </div>
-      )}
 
       {run ? <Selected run={run} choice={choice} viewer={viewer} />
         : choice.run ? <p className="mb-6 text-sm" role="alert" data-thesis-norun="1">{unread ? "This run could not be read." : "No run is held under this address."}</p>
@@ -252,6 +270,8 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
           <div className="max-w-[36rem]">{ask}</div>
         ) : (
           <InputsAndResults inputs={ask}>
+            {choice.run ? null : <Lead />}
+            {choice.run ? null : <Holds />}
             <Cards selected={choice.run} list={showcase} />
             {internal ? (
               <section aria-label="Runs">
