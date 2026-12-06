@@ -29,11 +29,13 @@ export function Library({ items: every, grids: everyGrid, topics: everyTopic }: 
   const [topic, setTopic] = useState("");
   const [inView, setInView] = useState(items[0]?.id ?? "");
   useEffect(() => {
-    const t = setTimeout(() => {     // the address is read after the mount, so that the first paint is the page as it was built
-      setGrid(read("grid", grids));
-      setTopic(read("topic", topics));
-    }, 0);
-    return () => clearTimeout(t);
+    const again = () => { setGrid(read("grid", grids)); setTopic(read("topic", topics)); };
+    const t = setTimeout(again, 0);  // the address is read after the mount, so that the first paint is the page as it was built
+    // session 14000 (look B, the mockup "Research"): the page's "Find a finding" and its tabs write the address and say
+    // so (components/research/Views.tsx); the filters are read again then, and on the back button
+    window.addEventListener("erw-research-view", again);
+    window.addEventListener("popstate", again);
+    return () => { clearTimeout(t); window.removeEventListener("erw-research-view", again); window.removeEventListener("popstate", again); };
   }, [grids, topics]);
   const shown = useMemo(() => items.filter((i) => (!grid || i.grids.includes(grid)) && (!topic || i.topics.includes(topic))), [items, grid, topic]);
   const shownIds = shown.map((i) => i.id).join(",");
