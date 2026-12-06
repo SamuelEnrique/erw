@@ -122,6 +122,13 @@ Questions:
 Questions:
 1. Fold those five sections under "What it costs", each a Fold that states its answer, as the mockup's folds do? Default: no, not before Sunday (it is the page with the most tests pinned to its layout).
 
+## On a phone (390 px), first screens
+
+- ![phone](scv-2026-12-05-evening/phone_390_sheet.jpg) Start, Grid, Datacenters, Ask, Research, Thesis, About (from the build of L31). Each opens with its title, its views and its answer or form; nothing runs off the side.
+
+Questions:
+1. The six-link menu wraps to three lines on a phone ("About" alone on the third). Tighten it to two? Default: no, not before Sunday (its spacing is pinned and shared with the internal view's menu).
+
 ## Found, left as it is
 
 - SPP's Grid page shows "storage" once to a reviewer: the news outlet "Energy-Storage.news" in `datacenter_facilities`' source list, new in the live data. A publisher's name, as your question 20 (default keep).
