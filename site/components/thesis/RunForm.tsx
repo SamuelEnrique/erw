@@ -10,10 +10,10 @@
 // way. The box is unticked whenever the niche's words change, so it only ever speaks for the input it was ticked on.
 import { useRouter } from "next/navigation";
 import { useRef, useState, type FormEvent } from "react";
-import { CONTROL, Field } from "@/components/look";
+import { CONTROL, Field, Fold } from "@/components/look";
 import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, refusalWords } from "@/lib/thesis/niche";
 import { EXPECT_MIN } from "@/lib/thesis/progress";
-import { runBoxLine } from "@/lib/thesis/runwords";  // session 13070 (laptop audit LA5): the cap's words, shared with /start
+import { runBoxLine, runBoxValue } from "@/lib/thesis/runwords";  // session 13070 (laptop audit LA5): the cap's words, shared with /start
 
 type Refusal = { message: string; suggestions: string[] };
 /** Chain 805: a reviewer's Run box (lib/thesis/access.ts): no "Run anyway"; the runs left over the review when the
@@ -127,12 +127,16 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
         <input id="thesis-geography" name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={input} />
       </Field>
       <button type="submit" disabled={busy || closed} className="min-h-[44px] w-full cursor-pointer border-0 bg-accent px-4 text-sm font-medium text-white disabled:cursor-default disabled:opacity-60" data-primary="1" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
+      {/* session 14000 (look B, the mockup "Thesis"): the line under Run folds, closed, under "Runs from this link", the
+          summary stating the count in short (lib/thesis/runwords.ts runBoxValue); the line itself unchanged inside */}
       {reviewer ? (
-        <p className="text-xs" data-thesis-left={left === null ? "day" : left}>
+        <Fold label="Runs from this link" value={runBoxValue({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })}>
+        <p className="m-0 max-w-[68ch] text-xs" data-thesis-left={left === null ? "day" : left}>
           {runBoxLine({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })}
           {/* session 13505 (first-visit FT9): the minutes from progress.ts, and only while the box can start a run */}
           {closed ? null : <>{" "}A run takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes; the report opens on this page.</>}
         </p>
+        </Fold>
       ) : null}
       {refusal ? (
         <div role="alert" className="border border-accent bg-white px-3 py-2 text-sm" data-thesis-refused="1">
