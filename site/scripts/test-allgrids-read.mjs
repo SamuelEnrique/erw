@@ -42,7 +42,8 @@ ok(ea !== undefined && eb !== undefined && Math.abs(diff - (eb - ea)) < 1e-9, `r
 const wires = D.utilitiesOf(DELIVERY.rows).map((u) => [u, D.deliveryStat(DELIVERY.rows, 1000, `${D.slugOf(u)}:transmission`)]).filter(([, v]) => v !== undefined);
 const txTip = tips(west.transmission)[0] ?? "";
 ok(wires.length >= 3 && wires.every(([u, v]) => txTip.includes(`USD ${two(v)} per MWh at ${u}`)) && txTip.includes("not one utility's tariff"), `row 7: the transmission hover names each wires utility's own lines (${wires.map(([u, v]) => `${u} ${two(v)}`).join(", ")})`);
-ok(!tips(rowOf(gw, "nyiso:N.Y.C.").transmission).join(" ").includes("texas_delivery_charges"), "row 7: only a Texas row names Texas's wires utilities");
+// ruling B2 (6 December 2026): NYISO is one held row with no cells of figures, so a California row stands for "not Texas"
+ok(!tips(rowOf(gw, "caiso:TH_SP15_GEN-APND").transmission).join(" ").includes("texas_delivery_charges"), "row 7: only a Texas row names Texas's wires utilities");
 ok(words(west.utility).endsWith("state's large-load rule") && words(west.connect).includes("state: its rule's timed steps"), "the West zone opens the state's rule from both cells (its utility is the state's largest retailer, which files none)");
 
 // ---- the two pages agree on what they share: "Your load" for the same site, each market
@@ -58,15 +59,22 @@ const dflt = M.inputsFrom({ grid: "ercot", region: "LZ_WEST" });
 ok(dflt.buy === "rt", "\"Your load\" opens on real time, which is why the tab names each market in its own column's head (row 3)");
 
 // ---- cases 2 and 4: 500 MW in Dominion's Virginia, 1 GW in AEP's Ohio: PJM is one row
+// Ruling B2 (Samuel, 6 December 2026, the reviewer view): a held grid is one row reading "license needed" across the
+// columns, with no figure and no cell of its own; until then PJM's row drew its utility, connect and carbon cells, and
+// each other held grid one row a hub or zone. The rules of PJM stay reachable under the tab (the panel below).
 const pj = tab("view=allgrids&mw=500&llrow=pjm:grid");
 const pjm = rowOf(pj, "pjm:grid");
 const inPjm = L.largeLoadStat(file, "largeload|rules|grid|pjm");
-ok(pjm && words(pjm.energy) === "license needed" && words(pjm.allin) === "not held", "PJM is one row with no price: energy license needed, no all-in figure");
-ok(words(pjm.utility).endsWith(`${inPjm} large-load rules in PJM`) && words(pjm.connect).endsWith(`utilities: ${inPjm} large-load rules in PJM`) && pjm.utility.includes("llrow=pjm%3Agrid#large-load-rule"), `row 10: the PJM row's two cells open the ${inPjm} rules read in PJM, not one county's utility's`);
-const uTip = tips(pjm.utility).join(" ");
-ok(uTip.includes("PJM is one row for the whole grid") && uTip.includes("is the county the ERW chose to read for it") && !uTip.includes("a county this row's name places it in"), "row 10: the utility's hover says the county is the ERW's choice for the grid's one row, not the row's place");
+const pjmTr = (pj.match(/<tr[^>]*data-allgrids-row="pjm:grid"[^>]*>[\s\S]*?<\/tr>/) ?? [""])[0];
+ok(pjm && Object.keys(pjm).join() === "held" && words(pjm.held) === "license needed" && !/data-check=/.test(pjmTr), "ruling B2: PJM is one held row, license needed across the columns, no figure");
+for (const [tag, html] of [["by name", gw], ["by carbon, smallest first", tab("view=allgrids&sort=carbon&dir=asc")]]) {
+  const flags = [...html.matchAll(/<tr[^>]*data-allgrids-row="[^"]+"([^>]*)>/g)].map((m) => /data-allgrids-held=/.test(m[1]));
+  const grids = [...html.matchAll(/data-allgrids-held="([^"]+)"/g)].map((m) => m[1]);
+  ok(grids.length > 0 && grids.length === new Set(grids).size && flags.indexOf(true) === flags.length - grids.length, `ruling B2, sorted ${tag}: each held grid is one row (${grids.join(", ")}), after every priced row`);
+}
 ok(tips(rowOf(pj, "ercot:LZ_AEN").utility).join(" ").includes("Travis County, TX, a county this row's name places it in"), "row 10: a row whose name is a place keeps its words");
-ok(tips(pjm.carbon).every((t) => t.startsWith("The plants eGRID places in PJM")) && !/\bThe the\b/.test(ent(pj)), "row 12: no doubled word in the carbon hover");
+const carbonTips = [...pj.matchAll(/<td[^>]*data-cell="carbon"[^>]*>([\s\S]*?)<\/td>/g)].flatMap((m) => tips(m[1]));
+ok(carbonTips.length > 0 && !/\bThe the\b/.test(ent(pj)) && carbonTips.every((t) => !/\bThe the\b/.test(t)), "row 12: no doubled word in the carbon hover");
 const panel = (pj.match(/<section[^>]*data-llr-grid-panel="pjm"[\s\S]*?<\/section>/) ?? [""])[0];
 const states = [...panel.matchAll(/data-llr-grid-state="([A-Z]{2})"[^>]*>[^<]*<\/a>\s*(\d+)/g)].map((m) => [m[1], Number(m[2])]);
 ok(panel && raw(panel, "largeload|rules|grid|pjm") === inPjm && states.length >= 6 && states.every(([s, k]) => k === L.lines(file).filter((l) => l.grid === "pjm" && L.statesOf(l.state).includes(s)).length), `row 10: the PJM row's panel counts the grid's rules by state (${states.map(([s, k]) => `${s} ${k}`).join(", ")})`);
@@ -75,7 +83,7 @@ ok(!panel.includes("data-rule-card"), "the grid's panel draws no one utility's r
 
 // ---- cases 3 and 5: 300 MW in Arizona (APS), 500 MW in Georgia (Georgia Power): no row; the rules are in the table
 const ids = [...gw.matchAll(/data-allgrids-row="([^"]+)"/g)].map((m) => m[1]);
-ok(ids.length === 48 && !ids.some((id) => /^(azps|soco|wecc|serc)/i.test(id)), "the tab has no row outside the seven grids: Arizona and Georgia are reached through the rules table alone (the review's rows 14 and 15, asked of the data machine)");
+ok(ids.length === raw(gw, "allgrids|rows|table") &&!ids.some((id) => /^(azps|soco|wecc|serc)/i.test(id)), "the tab has no row outside the seven grids: Arizona and Georgia are reached through the rules table alone (the review's rows 14 and 15, asked of the data machine)");
 const none = L.filterLines(L.lines(file), { ...L.NO_RULE_FILTERS, grids: ["other"] });
 ok(none.length === L.largeLoadStat(file, "largeload|rules|grid|other") && ["AZ", "GA"].every((s) => none.some((l) => L.statesOf(l.state).includes(s))), `${none.length} rules are of utilities in no ISO, Arizona's and Georgia's among them, under the Grid filter's "No ISO"`);
 const az = L.filterLines(L.lines(file), { ...L.NO_RULE_FILTERS, states: ["AZ"] }), ga = L.filterLines(L.lines(file), { ...L.NO_RULE_FILTERS, states: ["GA"] });
