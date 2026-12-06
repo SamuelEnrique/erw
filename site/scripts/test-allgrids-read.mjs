@@ -68,8 +68,8 @@ const inPjm = L.largeLoadStat(file, "largeload|rules|grid|pjm");
 const pjmTr = (pj.match(/<tr[^>]*data-allgrids-row="pjm:grid"[^>]*>[\s\S]*?<\/tr>/) ?? [""])[0];
 ok(pjm && Object.keys(pjm).join() === "held" && words(pjm.held) === "license needed" && !/data-check=/.test(pjmTr), "ruling B2: PJM is one held row, license needed across the columns, no figure");
 for (const [tag, html] of [["by name", gw], ["by carbon, smallest first", tab("view=allgrids&sort=carbon&dir=asc")]]) {
-  const flags = [...html.matchAll(/<tr[^>]*data-allgrids-row="[^"]+"([^>]*)>/g)].map((m) => /data-allgrids-held=/.test(m[1]));
-  const grids = [...html.matchAll(/data-allgrids-held="([^"]+)"/g)].map((m) => m[1]);
+  const flags = [...html.matchAll(/<tr[^>]*data-allgrids-row="[^"]+"([^>]*)>/g)].map((m) => /data-allgrids-heldgrid=/.test(m[1]));
+  const grids = [...html.matchAll(/data-allgrids-heldgrid="([^"]+)"/g)].map((m) => m[1]);
   ok(grids.length > 0 && grids.length === new Set(grids).size && flags.indexOf(true) === flags.length - grids.length, `ruling B2, sorted ${tag}: each held grid is one row (${grids.join(", ")}), after every priced row`);
 }
 ok(tips(rowOf(pj, "ercot:LZ_AEN").utility).join(" ").includes("Travis County, TX, a county this row's name places it in"), "row 10: a row whose name is a place keeps its words");

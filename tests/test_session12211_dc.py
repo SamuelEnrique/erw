@@ -70,7 +70,8 @@ class D9PricedRows(unittest.TestCase):
     def test_the_count_line_leads_with_the_priced_rows(self):
         v = src(*VIEW)
         line = v[v.index('data-allgrids-count={x.rows}'):v.index("<RowToggle ")]
-        self.assertLess(line.index('check="allgrids|rows|priced"'), line.index('check="allgrids|rows|table"')  # ruling B2 (6 December 2026): the rows drawn, a held grid one row)
+        # ruling B2 (6 December 2026): the rows drawn, a held grid one row
+        self.assertLess(line.index('check="allgrids|rows|priced"'), line.index('check="allgrids|rows|table"'))
         self.assertIn('check="allgrids|rows|pricedgrids"', line)
         self.assertIn("of the {GRID_ORDER.length} grids", line)
         self.assertNotIn("Every hub and load zone the page&apos;s price files hold, and the grids they do not price", v)

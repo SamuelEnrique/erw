@@ -668,7 +668,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
             <tbody>
               {shown.map((r) => r.blank ? (
                 // ruling B2: a held grid, one row: its name, and "license needed" across the columns, why on hover; no figure
-                <tr key={r.id} className="h-[34px] border-b border-rule" data-allgrids-row={r.id} data-allgrids-held={r.grid}>
+                <tr key={r.id} className="h-[34px] border-b border-rule" data-allgrids-row={r.id} data-allgrids-heldgrid={r.grid}>
                   <th scope="row" className="px-3 py-1.5 text-left font-normal" data-row={r.id}>{GRID_NAMES[r.grid]}</th>
                   <td colSpan={heads.length} className="px-3 py-1.5 text-left" data-cell="held"><Words words={r.blank.words} why={r.blank.why} /></td>
                 </tr>

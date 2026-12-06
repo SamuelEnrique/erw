@@ -44,7 +44,7 @@ const { AllGridsView } = await import('./app/cost-of-power/AllGridsView.tsx');
 const out = {};
 for (const q of ['view=allgrids', 'view=allgrids&sort=carbon', 'view=allgrids&sort=allin&dir=asc']) {
   const html = renderToStaticMarkup(h(AllGridsView, { q: Object.fromEntries(new URLSearchParams(q)) }));
-  const rows = [...html.matchAll(/<tr[^>]*data-allgrids-row="([^"]+)"([^>]*)>([\\s\\S]*?)<\\/tr>/g)].map((m) => ({ id: m[1], held: /data-allgrids-held=/.test(m[2]),
+  const rows = [...html.matchAll(/<tr[^>]*data-allgrids-row="([^"]+)"([^>]*)>([\\s\\S]*?)<\\/tr>/g)].map((m) => ({ id: m[1], held: /data-allgrids-heldgrid=/.test(m[2]),
     cells: [...m[3].matchAll(/<td[^>]*data-cell="([^"]+)"/g)].map((c) => c[1]), checks: (m[3].match(/data-check=/g) || []).length,
     text: m[3].replace(/<span role="tooltip"[\\s\\S]*?<\\/span>/g, '').replace(/<[^>]+>/g, ' ').replace(/\\s+/g, ' ').trim() }));
   const count = (html.match(/data-check="allgrids\\|rows\\|table" data-raw="([^"]+)"/) || [])[1];
