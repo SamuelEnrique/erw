@@ -41,7 +41,8 @@ class LookB(unittest.TestCase):
         # session 14000 (the mockup "Start"): the doors became the five tools' table; every door's line and three steps
         # stand in one Fold at the foot, so nothing a reader reached is lost
         self.assertIn('<Fold label="Try this"', self.page)
-        self.assertIn("{DOORS.map((d) => <Steps key={d.id} d={d} />)}", self.page)
+        # session 14100 (ruling B1): drawn by doorsFor, whose Thesis steps follow the reviewer's showcase
+        self.assertIn("{doorsFor(showcaseFor(true).length).map((d) => <Steps key={d.id} d={d} />)}", self.page)
         self.assertNotIn("uppercase", self.page)
         self.assertIn('data-start-tools="1"', self.page)
 
