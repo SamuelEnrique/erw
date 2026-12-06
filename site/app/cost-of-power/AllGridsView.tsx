@@ -4,7 +4,7 @@ import { InlineSpark } from "@/components/InlineSpark";
 import { LineChart } from "@/components/LineChart";
 import { InputPanel, Tip } from "@/components/tool/ToolPage";
 import type { ReactNode } from "react";
-import { columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, GRID_ORDER, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, screen, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, pricedRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
+import { columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, GRID_ORDER, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, pricedRows, heldGridRows, shownRows, tableRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
 import { CP, NODES, SITING_DC, SITING_FILES } from "@/lib/sitingdata";
 import { DELIVERY } from "@/lib/datacenterdata";
 import { deliveryStat, slugOf } from "@/lib/datacenter/delivery";
@@ -573,7 +573,7 @@ function NodePanel({ id, x }: { id: string; x: SitingInputs }) {
 /** Chain 830 (window 3): what each column head's "i" says beside the column's own words: the hover each figure and each
  * cell's words keep, now that no dotted rule marks them (Samuel's look). */
 const CELL_TIP = "Each figure, and the words a cell draws where none is held, opens its own window, source or reason on hover and on focus.";
-const ROW_TIP = "One row a hub or load zone the page's price files hold, and a grid they do not price. A row's name opens the reason it is blank on hover and on focus.";
+const ROW_TIP = "One row a hub or load zone the page's price files hold, then one row a grid whose prices are held for a license. A held row's name opens why on hover and on focus.";
 /** Chain 830 (window 3): the hub table's heads. The energy column is two, "Day-ahead" and "Real time", for the flat load
  * whose cell drew both; a profile's cell draws the day-ahead price only (its run hours are day-ahead hours), so it keeps
  * one column, headed "Day-ahead". The two stay side by side wherever the sort puts the energy column. Every other head is
@@ -593,7 +593,9 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
   const x = sitingInputs(q);
   const hubs = hubRows(SITING_FILES.index), nodes = nodeRows(NODES), priced = pricedRows(SITING_DC, SITING_FILES);
   const p = PROFILES[x.profile];
-  const shown = x.rows === "hubs" ? screen(SITING_DC, SITING_FILES, hubs, x) : [];
+  // ruling B2 (Samuel, 6 December 2026): a held grid is one row, after every priced row whatever the sort
+  const table = tableRows(hubs), heldGrids = heldGridRows(hubs);
+  const shown = x.rows === "hubs" ? shownRows(SITING_DC, SITING_FILES, hubs, x) : [];
   // session 717: the column the table is sorted by is drawn first, beside the rows' names (the walk found it off the
   // screen to the right on a laptop); the order of the others is kept
   const cols = x.sort === "name" ? COLUMNS : [...COLUMNS.filter((c) => c.id === x.sort), ...COLUMNS.filter((c) => c.id !== x.sort)];
@@ -602,7 +604,8 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
     <div className="grid gap-8 lg:grid-cols-[290px_minmax(0,1fr)]" data-no-usage="1" data-allgrids="1">
       <aside>
         <InputPanel title="Your load">
-          <AllGridsForm x={x} rows={[...hubs.map((r) => ({ id: r.id, label: `${GRID_NAMES[r.grid]} ${r.label}` })),
+          {/* ruling B2: the lists hold the rows the table draws with figures; a held hub set as A or B stays in them */}
+          <AllGridsForm x={x} rows={[...hubs.filter((r) => !r.blank || r.id === x.a || r.id === x.b).map((r) => ({ id: r.id, label: `${GRID_NAMES[r.grid]} ${r.label}` })),
             // session 724: a node set as A or B stays in the lists, so Show keeps it
             ...[...new Set([x.a, x.b])].filter((v): v is string => !!v && nodes.some((r) => r.id === v)).map((v) => ({ id: v, label: `ERCOT ${v.split(":")[1]} (node)` }))]} />
         </InputPanel>
@@ -616,7 +619,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
               value={<Num check="allgrids|rows|priced" raw={priced.rows.length}>{priced.rows.length.toLocaleString("en-US")}</Num>}
               secondary={[
                 { label: "grids priced", value: <><Num check="allgrids|rows|pricedgrids" raw={priced.grids.length}>{priced.grids.length.toLocaleString("en-US")}</Num> of {GRID_ORDER.length}</> },
-                { label: "rows in all", value: <Num check="allgrids|rows|hubs" raw={hubs.length}>{hubs.length.toLocaleString("en-US")}</Num> },
+                { label: "rows in all", value: <Num check="allgrids|rows|table" raw={table.length}>{table.length.toLocaleString("en-US")}</Num> },
               ]}
               sentence={<span className="font-sans text-base font-normal">{/^[aeiou]/i.test(p.label) ? "An" : "A"} {p.label.toLowerCase()} load of {x.mw.toLocaleString("en-US")} MW at a load factor of {x.lf.toFixed(2)}, {CURTAIL_WORDS[p.curtail]}{x.strike !== null ? ` (USD ${x.strike.toLocaleString("en-US")} per MWh)` : ""}.</span>} />
           </div>
@@ -627,11 +630,11 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
             ? <>Every ERCOT node of node_basis_daily that is neither a hub nor a load zone: <Num check="allgrids|rows|nodes" raw={nodes.length}>{nodes.length.toLocaleString("en-US")}</Num> nodes, from {NODES.first} to {NODES.last}.</>
             // chain 800, hostile read D9, Samuel's word of 4 December 2026: the line says first how many rows carry a price
             // and in how many grids, each counted from the rows (lib/siting.ts, pricedRows), then the rows in all
-            : <><Num check="allgrids|rows|priced" raw={priced.rows.length}>{priced.rows.length.toLocaleString("en-US")}</Num> priced rows, in <Num check="allgrids|rows|pricedgrids" raw={priced.grids.length}>{priced.grids.length.toLocaleString("en-US")}</Num> of the {GRID_ORDER.length} grids ({priced.grids.map((g) => `${GRID_NAMES[g]} ${priced.rows.filter((r) => r.grid === g).length}`).join(", ")}); the other {(hubs.length - priced.rows.length).toLocaleString("en-US")} rows are hubs, zones and grids whose prices are not shown here, each saying why: <Num check="allgrids|rows|hubs" raw={hubs.length}>{hubs.length.toLocaleString("en-US")}</Num> rows in all.</>}
+            : <><Num check="allgrids|rows|priced" raw={priced.rows.length}>{priced.rows.length.toLocaleString("en-US")}</Num> priced rows, in <Num check="allgrids|rows|pricedgrids" raw={priced.grids.length}>{priced.grids.length.toLocaleString("en-US")}</Num> of the {GRID_ORDER.length} grids ({priced.grids.map((g) => `${GRID_NAMES[g]} ${priced.rows.filter((r) => r.grid === g).length}`).join(", ")}); {heldGrids.length.toLocaleString("en-US")} grids held for a license, one row each ({heldGrids.map((r) => GRID_NAMES[r.grid]).join(", ")}): <Num check="allgrids|rows|table" raw={table.length}>{table.length.toLocaleString("en-US")}</Num> rows in all.</>}
           {" "}{/^[aeiou]/i.test(p.label) ? "An" : "A"} {p.label.toLowerCase()} load of {x.mw.toLocaleString("en-US")} MW at a load factor of {x.lf.toFixed(2)}, {CURTAIL_WORDS[p.curtail]}{x.strike !== null ? ` (USD ${x.strike.toLocaleString("en-US")} per MWh)` : ""}.
         </p>
         </CountFold>
-        <RowToggle x={x} hubs={hubs.length} nodes={nodes.length} />
+        <RowToggle x={x} hubs={table.length} nodes={nodes.length} />
         <RegionsJump />
         {x.rows === "hubs" ? <><Headline x={x} /><AbPanel x={x} /></> : null}
         {x.rows === "nodes" ? (
@@ -663,7 +666,14 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
               </tr>
             </thead>
             <tbody>
-              {shown.map((r) => (
+              {shown.map((r) => r.blank ? (
+                // ruling B2: a held grid, one row: its name and "license needed" beside it, why on hover, the columns empty;
+                // no figure. The words stand in the row's head, so a phone, which scrolls the columns sideways, reads them
+                <tr key={r.id} className="h-[34px] border-b border-rule" data-allgrids-row={r.id} data-allgrids-heldgrid={r.grid}>
+                  <th scope="row" className="px-3 py-1.5 text-left font-normal" data-row={r.id}>{GRID_NAMES[r.grid]}{" "}<span className="ml-1" data-held-words="1"><Words words={r.blank.words} why={r.blank.why} /></span></th>
+                  <td colSpan={heads.length} className="px-3 py-1.5" data-cell="held" />
+                </tr>
+              ) : (
                 <tr key={r.id} className="h-[34px] border-b border-rule" data-allgrids-row={r.id}>
                   <RowHead r={r} />
                   {heads.map((c, ci) => <td key={c.key} className="px-3 py-1.5 text-right" data-cell={c.key} data-opens={ci < 4 ? "right" : undefined}>{c.key === "energy-rt" ? <EnergyRtTd r={r} e={energyCell(SITING_DC, SITING_FILES, r)} />
@@ -679,8 +689,8 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
             mockup's "17 of 48 rows ... Download" does, so the figure and the table are read first */}
         {x.rows === "hubs" ? (
           <p className="mb-2 mt-3 text-sm" role="status" data-allgrids-sort={`${x.sort}|${x.dir}`}>
-            Sorted by {SORT_WORDS[x.sort]}{x.sort === "name" ? (x.dir === "asc" ? ", A to Z" : ", Z to A") : x.dir === "desc" ? ", largest first; a row with no figure, or one held under a license, last" : ", smallest first; a row with no figure, or one held under a license, last"}.
-            {" "}{shown.length} of {hubs.length} rows shown{x.grids.length ? `, in ${x.grids.map((g) => GRID_NAMES[g]).join(", ")}` : ""}{x.kind !== "all" ? `, ${x.kind === "zone" ? "load zones" : "hubs"} only` : ""}{x.band ? `, energy from USD ${x.band[0]} to ${x.band[1]} per MWh` : ""}{x.held ? ", every cost part held" : ""}. The order is the column&apos;s, not a ranking of sites.
+            Sorted by {SORT_WORDS[x.sort]}{x.sort === "name" ? (x.dir === "asc" ? ", A to Z" : ", Z to A") : x.dir === "desc" ? ", largest first; a row with no figure after them, the held grids last" : ", smallest first; a row with no figure after them, the held grids last"}.
+            {" "}{shown.length} of {table.length} rows shown{x.grids.length ? `, in ${x.grids.map((g) => GRID_NAMES[g]).join(", ")}` : ""}{x.kind !== "all" ? `, ${x.kind === "zone" ? "load zones" : "hubs"} only` : ""}{x.band ? `, energy from USD ${x.band[0]} to ${x.band[1]} per MWh` : ""}{x.held ? ", every cost part held" : ""}. The order is the column&apos;s, not a ranking of sites.
           {x.sort === "utility" ? <> {UTILITY_KINDS_LINE}</> : null}
           </p>
         ) : null}
@@ -691,7 +701,7 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
               `${/^[aeiou]/i.test(p.label) ? "An" : "A"} ${p.label.toLowerCase()} load of ${x.mw} MW at a load factor of ${x.lf.toFixed(2)}; USD per MWh unless a column says otherwise; a cell the page draws in words is written as those words`,
               `Tables: ${[...new Set(COLUMNS.flatMap((c) => c.tables))].join(", ")}. Method: docs/methods/siting.md.`]}
             columns={["row", "grid", "region", ...COLUMNS.map((c) => ({ energy: "energy_usd_mwh", transmission: "transmission_usd_mwh", capacity: "capacity_usd_mwh", connect: "connect_months", headroom: "demand_growth_pct", carbon: "carbon_kg_mwh", utility: "utility_usd_mwh", allin: "allin_usd_mwh" } as Record<string, string>)[c.id] ?? c.id), "utility_kind"]}
-            rows={shown.map((r) => [r.id, GRID_NAMES[r.grid], r.region, ...COLUMNS.map((c) => columnWords(SITING_DC, SITING_FILES, r, x, c.id) ?? columnValue(SITING_DC, SITING_FILES, r, x, c.id)),
+            rows={shown.map((r) => r.blank ? [r.id, GRID_NAMES[r.grid], "", ...COLUMNS.map(() => r.blank!.words), ""] : [r.id, GRID_NAMES[r.grid], r.region, ...COLUMNS.map((c) => columnWords(SITING_DC, SITING_FILES, r, x, c.id) ?? columnValue(SITING_DC, SITING_FILES, r, x, c.id)),
               ({ Bundled: "bundled", Delivery: "delivery only", Energy: "energy only" } as Record<string, string>)[utilityKind(SITING_FILES, r) ?? ""] ?? ""])} />
         ) : null}
         <p className="mt-2 max-w-3xl text-xs" data-allgrids-method="1">

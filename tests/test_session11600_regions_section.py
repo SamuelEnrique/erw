@@ -55,7 +55,7 @@ class TheTabKeepsWhatItHad(unittest.TestCase):
         self.assertEqual(view.count('import { RegionsJump, RegionsSection } from "./RegionsSection";'), 1)
         # and one line under the row switch that leads to it (the section stands under the hub table)
         self.assertEqual(view.count("<RegionsJump />"), 1)
-        self.assertLess(view.index("<RowToggle x={x} hubs={hubs.length} nodes={nodes.length} />"), view.index("<RegionsJump />"))
+        self.assertLess(view.index("<RowToggle x={x} hubs={table.length} nodes={nodes.length} />"), view.index("<RegionsJump />"))
         self.assertLess(view.index("<RegionsJump />"), view.index("<Headline x={x} />"))
         # one tool, one page, one address: the section adds no folder under the tool
         self.assertEqual(sorted(x for x in os.listdir(TOOL) if os.path.isdir(os.path.join(TOOL, x))), ["battery", "months.csv", "seller", "tables.csv"])
