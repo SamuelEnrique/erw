@@ -1107,6 +1107,35 @@ def pick_series(r, trends, cat, log):
     return out
 
 
+SCHEMA_WORDS = obj({"series_words": ARR(S)})
+_BROAD_WORDS = {"energy", "power", "electricity", "electric", "total", "annual", "monthly", "us", "national", "data", "market", "price", "prices", "cost", "costs"}
+
+
+def series_words(r, niche, log):
+    """Up to twelve single words that the titles of public series about the niche's own activity, and the activity it
+    serves or depends on, would hold, closest first; [] when the call fails (the niche's own words are then used
+    alone, as before). One call on the small model, charged to the run."""
+    try:
+        got = ask_json(r, "classify: the words of the niche's series", (
+            "A market report on a niche of the energy system draws public statistical series: yearly or monthly figures from "
+            "the EIA, grid operators, Berkeley Lab's interconnection queue data, the NRC and the like. Name up to twelve single "
+            "lowercase words that the titles of the series measuring this niche's own activity, and then the activity it serves "
+            "or depends on, would contain, closest first. For example, for \"grid-enhancing technologies for transmission\": "
+            "transmission, congestion, curtailment, curtailed, interconnection, queue, durations, wind, solar. Never a broad word "
+            "(energy, power, electricity, total, price) and never a company's name."),
+            f"Niche: {niche}", SCHEMA_WORDS, model=SMALL, max_tokens=300)
+    except Exception as exc:      # noqa: BLE001  the run goes on with the niche's own words
+        log(f"  series words: the call failed ({type(exc).__name__}: {str(exc)[:120]}); the niche's own words are used alone")
+        return []
+    words = []
+    for w in got.get("series_words") or []:
+        w = re.sub(r"[^a-z0-9]", "", str(w).lower())
+        if len(w) >= 3 and w not in _BROAD_WORDS and w not in words:
+            words.append(w)
+    log(f"  series words: {', '.join(words[:12]) or 'none'}")
+    return words[:12]
+
+
 def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None):
     """The run since session 169. Returns (report, pitchbook_request, key, state)."""
     log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
@@ -1121,7 +1150,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     n_cat = len(cat)
     cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
     log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
-    near =sr.narrow(cat, geography, n=80, us_first=us_geo(geography), primary=niche)
+    # session 14500: the words a series about this niche would carry, from one small call. The niche's own words find
+    # "transmission" for grid-enhancing technologies and miss the curtailment and queue series that measure what it
+    # serves; three runs of 6 December drew one trend or none for that reason.
+    words = series_words(r, niche, log)
+    near = sr.narrow(cat, f"{geography} {' '.join(words[4:])}", n=80, us_first=us_geo(geography), primary=f"{niche} {' '.join(words[:4])}")
     near_lines = "\n".join(f"[W{i}] {e['title']} ({e.get('table') or e['source']}, {e.get('unit') or 'unit not stated'}, {e.get('span') or e['freq']})"
                            for i, e in enumerate(near, 1))
     r.guard("market research")
@@ -1201,7 +1234,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     # the series: the warehouse's first, then the EIA's; one classification call on the entries nearest the niche and its
     # trends (chain 805: the whole catalog is about 19,500 lines), then the pulls in code
     trend_text = " ".join(f"{t['title']} {t['claim']} {t.get('measure', '')}" for t in m1["trends"])
-    offered = sr.narrow(cat, trend_text, us_first=us_geo(geography), primary=niche)
+    offered = sr.narrow(cat, f"{trend_text} {' '.join(words)}", us_first=us_geo(geography), primary=niche)
     log(f"  series offered to the pick: {len(offered)} of {len(cat)}")
     picks = dict(named)
     rest = [n for n in range(1, len(m1["trends"]) + 1) if n not in named]
