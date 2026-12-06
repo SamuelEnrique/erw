@@ -49,7 +49,10 @@ export function Nav() {
     });
   };
   return (
-    <nav ref={box} className="relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Site">
+    // session 14100 (Samuel's ruling B3 of 6 December 2026): at 390 px the reviewer's six links ran to three lines beside
+    // the mark (229 px left for them); under 640 px they take their own row under the mark and fit two lines (measured
+    // at 320, 360 and 390 px: runs/c800/s141/menu/measure.mjs). From 640 px they stay beside the mark, on one line
+    <nav ref={box} className={`relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm${reviewer ? " max-sm:basis-full" : ""}`} aria-label="Site">
       {reviewer ? REVIEWER_NAV.map((n) => (
         <Link key={n.href} href={n.href} data-reviewer-nav={n.href} aria-current={hereOf(path, n.href) ? "page" : undefined} className={`text-[15px] text-ink! no-underline hover:text-accent! ${hereOf(path, n.href) ? "border-b-2 border-accent pb-0.5 font-semibold" : ""}`}>
           {n.label}
