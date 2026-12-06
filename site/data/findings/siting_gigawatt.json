@@ -131,7 +131,7 @@
   "texas_transmission_matrix",
   "interconnection_durations"
  ],
- "computed_at": "2026-12-05T10:19:09Z",
+ "computed_at": "2026-12-06T21:48:28Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
  "downloads": {
   "csv": "siting_gigawatt.csv",
