@@ -87,3 +87,14 @@ class Start(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RegionWords(unittest.TestCase):
+    """A cold read (review page, question 4): the region in words on /start, the code after it."""
+
+    def test_named_by_the_index_or_by_the_code_it_spells(self):
+        page = src("site", "app", "start", "page.tsx")
+        self.assertIn("regions.find((r) => r.id === x.region)?.name ?? hubName(x.region)", page)
+        self.assertIn("`the ${regionName} (${x.region})`", page)
+        self.assertIn("/^TH_([A-Z0-9]+)_GEN-APND$/", page)
+        self.assertIn("/^SPP(NORTH|SOUTH)_HUB$/", page)

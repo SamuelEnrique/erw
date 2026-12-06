@@ -77,7 +77,10 @@ export default async function Start({ searchParams }: { searchParams: Promise<Re
   const gridName = INDEX.grids[x.grid]?.name ?? x.grid.toUpperCase();
   // session 14000 (a cold read: "LZ_NORTH" is jargon on a first screen): the region in words where the index names it
   // ("North load zone (LZ_NORTH)"), its code alone where it does not; the source line keeps the code
-  const regionName = INDEX.grids[x.grid]?.regions.find((r) => r.id === x.region)?.name;
+  // the CAISO and SPP hubs, which the index does not name, in the words their codes spell (TH_SP15_GEN-APND: the SP15
+  // trading hub; SPPNORTH_HUB: the North hub); a code that matches neither stays a code
+  const hubName = (id: string) => { const c = id.match(/^TH_([A-Z0-9]+)_GEN-APND$/); if (c) return `${c[1]} trading hub`; const s = id.match(/^SPP(NORTH|SOUTH)_HUB$/); return s ? `${s[1][0]}${s[1].slice(1).toLowerCase()} hub` : undefined; };
+  const regionName = INDEX.grids[x.grid]?.regions.find((r) => r.id === x.region)?.name ?? hubName(x.region);
   const placeWords = `${regionName ? `the ${regionName} (${x.region})` : x.region} in ${gridName}`;
   const full = hrefOf(x);   // the full page for the same load
   const built = todayPacific();
