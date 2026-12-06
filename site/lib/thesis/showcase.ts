@@ -43,17 +43,19 @@
 // nuclear (20261206T225530Z-ee3ed0) and enrichment (20261206T225533Z-113bb8) 5 of 10 each; datacenter grid access drew
 // two trends of four and was not judged; geothermal mapping, methane leak detection and grid-enhancing technologies
 // drew two of three or one strong chart (the warehouse holds too few series of them) and are not listed. The nuclear
-// report listed now (20261206T232827Z-d29458) was written from the research three of the day's nuclear runs kept and
-// one short pass of searches (run 20261206T231931Z-47b4dd), then assembled again under the checks mended after it
-// was read: its second reader's verdict was again under the bar (runs/c805/verdicts6/r8_nucl.md), so it is kept for the internal view.
+// report listed now (20261206T234951Z-b8277f) was written from the research three of the day's nuclear runs kept and
+// one short pass of searches (run 20261206T231931Z-47b4dd), then assembled again, with no model call, under the checks
+// mended after each reading: the first assembly (20261206T232827Z-d29458) was judged 6 of 10
+// (runs/c805/verdicts6/r8_nucl.md), the second, under the ninth round's checks, 6 of 10
+// (runs/c805/verdicts6/r9_nucl.md), so it is kept for the internal view and a reviewer is shown no report.
 // Its minutes and dollars are those of the four runs it rests on, together. Uranium enrichment and HALEU
-// (20261206T232858Z-806cdb, the final round's run assembled again under the same checks) is kept for the internal
+// (20261206T235016Z-0dab26, the final round's run assembled again under the same checks) is kept for the internal
 // view: its verdict named a wrong owner of Urenco and a list of the last twelve months that ends in September.
 export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number; internalOnly?: true };
 
 export const SHOWCASE: Showcase[] = [
-  { run_id: "20261206T232827Z-d29458", niche: "Nuclear restarts and new reactors", minutes: 10.7, usd: 2.26, drawn: 3, sources: 57, internalOnly: true },
-  { run_id: "20261206T232858Z-806cdb", niche: "Uranium enrichment and HALEU fuel supply", minutes: 2.8, usd: 0.61, drawn: 4, sources: 38, internalOnly: true },
+  { run_id: "20261206T234951Z-b8277f", niche: "Nuclear restarts and new reactors", minutes: 10.7, usd: 2.26, drawn: 3, sources: 50, internalOnly: true },
+  { run_id: "20261206T235016Z-0dab26", niche: "Uranium enrichment and HALEU fuel supply", minutes: 2.8, usd: 0.61, drawn: 4, sources: 33, internalOnly: true },
   { run_id: "20261205T100847Z-aaea5a", niche: "Transmission and interconnection software", minutes: 2.3, usd: 0.36, drawn: 3, sources: 29, internalOnly: true },
 ];
 
