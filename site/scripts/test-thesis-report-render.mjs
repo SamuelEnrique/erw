@@ -92,6 +92,13 @@ const now = marketReportNew();
   const noHeads = { ...now, incumbents: { ...now.incumbents, fact: { text: "", sources: ["S1"] } }, timing: { ...now.timing, text: { text: "", sources: ["S1"] } } };
   ok(!text(tab(MARKET_NEW, noHeads, "incumbents")).includes("Fixture companies fact.") && /data-player="Fixture Listed Corp"/.test(tab(MARKET_NEW, noHeads, "incumbents"))
     && /data-timing-changed="4"/.test(tab(MARKET_NEW, noHeads, "timing")) && !text(tab(MARKET_NEW, noHeads, "timing")).includes("Fixture timing text."), "the Companies and Timing tabs draw their rows when their head sentence is empty");
+  // a head sentence that cites many sources: the ids break between them (read at 390 px, a list of eighteen on one
+  // line made the page 561 px wide); up to three stay on one line, as they did
+  const many = ["S1", "S9", "S1", "S9", "S1", "S9", "S1", "S9"];
+  const longHead = tab(MARKET_NEW, { ...now, incumbents: { ...now.incumbents, fact: { text: "Fixture companies fact with many sources.", sources: many } } }, "incumbents");
+  const sup = (html, ids) => new RegExp(`<sup class="([^"]*)" data-sources="${ids}"`).exec(html)?.[1] ?? "none";
+  ok(!sup(longHead, many.join(",")).includes("whitespace-nowrap") && sup(longHead, "S1,S9").includes("whitespace-nowrap") && sup(tab(MARKET, old, "incumbents"), "S1").includes("whitespace-nowrap"),
+    "a long list of sources may break between ids; a list of up to three stays on one line");
   const oldCap = tab(DONE, fixtureReport(), "capital");
   ok(text(oldCap).includes("2025-03") && !text(oldCap).includes("Mar 2025"), "a run written before 9 October 2026 keeps its Capital dates as they were written");
 

@@ -72,8 +72,11 @@ function PbTag({ ctx }: { ctx: Ctx }) {
 function Src({ ids, ctx }: { ids: string[] | null | undefined; ctx: Ctx }) {
   const list = arr(ids).map(str).filter(Boolean);
   if (!list.length) return null;
+  // session 14502: up to three ids stay on one line, as they always did; a longer list (a head sentence written from
+  // 6 December 2026 cites every source of its rows, eighteen in the run read) breaks between ids, so that a phone's
+  // page is never wider than its window (read at 390 px: the page was 561 px wide)
   return (
-    <sup className="ml-0.5 whitespace-nowrap text-xs font-normal not-italic" data-sources={list.join(",")}>
+    <sup className={`ml-0.5 ${list.length > 3 ? "" : "whitespace-nowrap "}text-xs font-normal not-italic`} data-sources={list.join(",")}>
       {list.map((id, i) => {
         const s = ctx.sources.get(id);
         const url = s && s.kind !== "erw" ? safeUrl(s.url) : null;

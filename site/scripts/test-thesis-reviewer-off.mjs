@@ -37,7 +37,7 @@ globalThis.fetch = async (url, init) => {
   return new Response(JSON.stringify({ ok: true, run_id: "20261206T000000Z-fixture" }), { status: 200, headers: { "Content-Type": "application/json" } });
 };
 
-const { POST } = await import("../app/api/thesis/run/route.ts");
+const { POST, GET } = await import("../app/api/thesis/run/route.ts");
 /** A request as the route reads one: its cookies by name, its headers, its body as text. */
 function request(cookies, body, headers = {}) {
   const h = new Headers({ "content-type": "application/json", "user-agent": "Mozilla/5.0 fixture", "sec-fetch-site": "same-origin", ...headers });
@@ -91,6 +91,44 @@ await test("the internal view's POST goes on as before: a slip is answered 400, 
   assert.equal(sent.length, 1);
   assert.equal(sent[0].url, "https://fixture.invalid/rest/v1/rpc/thesis_submit");
   assert.equal(JSON.parse(sent[0].body).p_niche, ask);
+});
+
+await test("while Run is off a reviewer reads the listed reports and no other run, whatever its address", async () => {
+  if (new Date() >= new Date(rv.EXPIRES)) return;
+  const get = (cookies, id) => { const r = request(cookies, ""); r.nextUrl = new URL(`https://fixture.invalid/api/thesis/run?id=${id}`); r.method = "GET"; return GET(r); };
+  // the stand-in's database answers every thesis_get with a finished run started during the review, holding no
+  // provider's figures: the run the rule for a reviewer's own runs would have let through
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url, init) => {
+    sent.push({ url: String(url), body: typeof init?.body === "string" ? init.body : "" });
+    const id = JSON.parse(init.body).p_run_id;
+    return new Response(JSON.stringify({ run_id: id, status: "done", note: "", niche: "Fixture niche", requested_at: "2026-12-05T10:08:47Z", started_at: "2026-12-05T10:09:00Z" }), { status: 200 });
+  };
+  try {
+    const listed = showcase.showcaseFor(true).map((s) => s.run_id);
+    const kept = showcase.SHOWCASE.filter((s) => !listed.includes(s.run_id)).map((s) => s.run_id);
+    for (const id of listed) {
+      const before = sent.length;
+      const r = await get(REVIEWER, id);
+      assert.equal(r.status, 200, id);
+      assert.equal(r.body.status, "done");
+      assert.equal(sent.length, before + 1);
+    }
+    for (const id of [...kept, "20261206T215407Z-bf965f", "20261205T000000Z-abcdef"]) {
+      const before = sent.length;
+      const r = await get(REVIEWER, id);
+      assert.equal(r.status, 404, `a reviewer read ${id}`);
+      assert.deepEqual(r.body, { status: null, note: "" });
+      assert.deepEqual(sent.slice(before).map((s) => s.url), ["https://fixture.invalid/rest/v1/rpc/thesis_get"], "nothing is asked beyond the run itself");
+    }
+    // the internal view reads any run
+    for (const id of [...kept, "20261206T215407Z-bf965f"]) assert.equal((await get(OWN, id)).status, 200, id);
+  } finally {
+    globalThis.fetch = real;
+  }
+  const page = read("app", "thesis", "page.tsx");
+  assert.match(page, /if \(REVIEWER_RUNS_OFF \|\| !reviewerMayRead\(viewer, run, false, by\)\) run = null;/);
+  assert.match(read("app", "api", "thesis", "run", "route.ts"), /if \(REVIEWER_RUNS_OFF \|\| !reviewerMayRead\(viewer, run, false, by\)\) return json\(\{ status: null, note: "" \}, 404\);/);
 });
 
 await test("the route refuses a reviewer first, before the body, the gate, the cap and the queue", () => {

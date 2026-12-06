@@ -116,8 +116,9 @@ export async function GET(req: NextRequest) {
     if (!run) return json({ status: null, note: "" }, 404);
     // chain 805: a reviewer reads the showcase's runs and the runs that reviewer started, and no other (lib/thesis/access.ts)
     if (viewer.kind === "reviewer" && !isShowcase(id, true)) {
-      const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
-      if (!reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);
+      // session 14502: while Run is off for a reviewer no reviewer holds a run of their own: the listed reports only
+      const by = REVIEWER_RUNS_OFF ? null : await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
+      if (REVIEWER_RUNS_OFF || !reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);
     }
     // chain 805: the run's two times as well, for the minutes since Run on the progress box (lib/thesis/progress.ts)
     return json({ status: run.status, note: typeof run.note === "string" ? run.note : "", requested_at: run.requested_at ?? null, started_at: run.started_at ?? null });

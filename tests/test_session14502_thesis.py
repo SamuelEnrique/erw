@@ -67,6 +67,23 @@ class RunIsOffForAReviewer(unittest.TestCase):
         self.assertIn(": <>Name one product for one customer and press Run.", lead)
 
 
+class OnlyTheListedReports(unittest.TestCase):
+    def test_a_reviewer_opens_no_other_run_while_run_is_off(self):
+        page = src("site", "app", "thesis", "page.tsx")
+        self.assertIn("if (REVIEWER_RUNS_OFF || !reviewerMayRead(viewer, run, false, by)) run = null;", page)
+        route = src("site", "app", "api", "thesis", "run", "route.ts")
+        self.assertIn('if (REVIEWER_RUNS_OFF || !reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);', route)
+
+    def test_the_results_come_first_on_a_reviewer_s_phone(self):
+        page = src("site", "app", "thesis", "page.tsx")
+        self.assertIn("<InputsAndResults inputs={ask} resultsFirst={!internal}>", page)
+        part = src("site", "components", "look", "InputPanel.tsx")
+        self.assertIn('<div className={resultsFirst ? "order-2 lg:order-none" : undefined}>{inputs}</div>', part)
+        # under 640 px the table of the tabs is a list: its third column no longer leaves the box
+        self.assertIn('<div className="hidden sm:block">', page)
+        self.assertIn('<ol className="m-0 list-none border-t border-ink p-0 sm:hidden" data-thesis-holds-list={STAGES.length}>', page)
+
+
 class ThePageExplainsItself(unittest.TestCase):
     def test_reports_first_then_the_steps_then_the_tabs(self):
         page = src("site", "app", "thesis", "page.tsx")
@@ -163,7 +180,7 @@ class NodeTests(unittest.TestCase):
         self.assertRegex(r.stdout.strip().splitlines()[-1], last)
 
     def test_a_reviewer_s_post_is_refused_and_nothing_is_queued(self):
-        self.run_node("alias-register.mjs", "test-thesis-reviewer-off.mjs", r"^7 tests pass$")
+        self.run_node("alias-register.mjs", "test-thesis-reviewer-off.mjs", r"^8 tests pass$")
 
     def test_an_old_report_and_a_new_one_both_draw(self):
         self.run_node("tsx-register.mjs", "test-thesis-report-render.mjs", r"^(\d+) of \1 checks pass$")

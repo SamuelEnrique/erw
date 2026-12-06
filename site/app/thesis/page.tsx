@@ -13,6 +13,7 @@ import { CostTable, Fold, InputsAndResults } from "@/components/look";
 import { reviewerMayRead, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
 import { EXPECT_MIN, RUN_STEPS, STAGES, tell } from "@/lib/thesis/progress";
+import { REVIEWER_RUNS_OFF } from "@/lib/thesis/runwords";
 import { isShowcase, showcaseDay, showcaseFor, type Showcase } from "@/lib/thesis/showcase";
 import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
 import { getProviderResults, getRun, listRuns, runBy } from "@/lib/thesis/server";
@@ -49,10 +50,23 @@ function Holds() {
   return (
     <section aria-label="What a report holds" data-thesis-holds={STAGES.length}>
       <h2 className="mb-2 font-serif text-[20px] font-semibold text-ink">What a report holds</h2>
-      <CostTable caption="What a report holds"
-        columns={[{ key: "tab", label: "Tab" }, { key: "holds", label: "What it holds" }, { key: "from", label: "Where it comes from" }]}
-        rows={STAGES.map((st, i) => ({ key: st.id, highlight: st.id === "trends",
-          cells: { tab: `${i + 1}. ${st.label}`, holds: st.line, from: <span className="text-muted">{st.reads || "Cited sources"}</span> } }))} />
+      {/* session 14502: at a phone's width the three columns left the third past the table's box (read at 390 px), so
+          under 640 px the same rows are a list, each tab with its line and where it comes from; the table from 640 px */}
+      <div className="hidden sm:block">
+        <CostTable caption="What a report holds"
+          columns={[{ key: "tab", label: "Tab" }, { key: "holds", label: "What it holds" }, { key: "from", label: "Where it comes from" }]}
+          rows={STAGES.map((st, i) => ({ key: st.id, highlight: st.id === "trends",
+            cells: { tab: `${i + 1}. ${st.label}`, holds: st.line, from: <span className="text-muted">{st.reads || "Cited sources"}</span> } }))} />
+      </div>
+      <ol className="m-0 list-none border-t border-ink p-0 sm:hidden" data-thesis-holds-list={STAGES.length}>
+        {STAGES.map((st, i) => (
+          <li key={st.id} className={`border-b border-rule px-1 py-2 ${st.id === "trends" ? "bg-paper" : ""}`}>
+            <p className="m-0 text-sm font-semibold text-ink">{i + 1}. {st.label}</p>
+            <p className="m-0 mt-0.5 text-sm leading-snug text-ink">{st.line}</p>
+            <p className="m-0 mt-0.5 text-xs text-muted">Where it comes from: {st.reads || "Cited sources"}</p>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -292,8 +306,12 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     }
     if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id, true)) {
       const id = run.run_id;
-      const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
-      if (!reviewerMayRead(viewer, run, false, by)) run = null;
+      // session 14502: while Run is off for a reviewer (ruling B1) no reviewer holds a run of their own, so a reviewer
+      // opens the listed reports and no other run, whatever its address. (Read on a local build as a reviewer: the
+      // report kept for the internal view opened by its address, through the rule for a reviewer's own runs while
+      // migration 041 is not applied; Samuel's word of 5 December is that it does not.)
+      const by = REVIEWER_RUNS_OFF ? null : await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
+      if (REVIEWER_RUNS_OFF || !reviewerMayRead(viewer, run, false, by)) run = null;
     }
     if (run && run.status === "done" && internal) {
       // the answers of the providers beside PitchBook, kept beside the run. A database that does not hold their
@@ -350,7 +368,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
         {lone ? (
           <div className="max-w-[36rem]">{ask}</div>
         ) : (
-          <InputsAndResults inputs={ask}>
+          <InputsAndResults inputs={ask} resultsFirst={!internal}>
             {/* session 14502 (the rulings of 6 December 2026): the finished reports first, as the headline, under one
                 sentence; then how a run works, in order, open; then what each tab holds; then what a report does not do */}
             {choice.run ? null : <Lead reviewer={!internal} reports={showcase.length} />}
