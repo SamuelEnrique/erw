@@ -237,6 +237,49 @@ class Describe(unittest.TestCase):
         self.assertNotIn("change from a year earlier", text)      # for an annual series that is the period before, said once
 
 
+class Writer(unittest.TestCase):
+    """The writer's answer is whole or asked for again; what the writer is shown; what the code writes when it must."""
+
+    ANNUAL = {"title": "a test count, United States", "unit": "MW", "source": "written for the test", "freq": "P1Y",
+              "points": [[f"{y}-01-01", float(100 + (y - 2003) * 3 - (40 if y == 2025 else 0))] for y in range(2003, 2026)]}
+
+    def test_an_answer_that_broke_off_is_not_whole(self):
+        whole = {"trends": [{"n": 1, "fact": "A test count was 126 MW in 2025, down from 163 MW in 2024."}], "timing": "The market is being installed: a pilot ran."}
+        self.assertEqual(R.write_missing(whole, [1]), "")
+        self.assertEqual(R.write_missing({"trends": [{"n": 1, "fact": "A test count was 126 MW in 2025, up 1.2% from 98,018.8 MW..."}], "timing": ""}, [1, 2]),
+                         "no Fact for trend 2; the Fact of trend 1 breaks off; no timing sentence")
+        self.assertEqual(R.write_missing({"trends": [], "timing": "The market is being installed: a pilot ran."}, []), "")
+
+    def test_a_warehouse_year_is_a_year(self):
+        # a warehouse table writes 2025 as 2025-01-01: the changes over one, five and ten years are given all the same
+        text = SR.describe(self.ANNUAL)
+        self.assertIn("change from the period before, 2024-01-01 to 2025-01-01", text)
+        self.assertIn("change over five years, 2020-01-01 to 2025-01-01", text)
+        self.assertIn("change over ten years, 2015-01-01 to 2025-01-01", text)
+        self.assertIn("change from 2003-01-01 to 2025-01-01", text)      # the check's text keeps the first year
+        shown = SR.describe(self.ANNUAL, for_writer=True)
+        self.assertNotIn("change from 2003-01-01 to 2025-01-01", shown)      # the writer is not shown a change from decades back
+        self.assertNotIn("2003-01-01: 100", shown)
+        self.assertIn("2014-01-01: 133", shown)
+        self.assertIn("change over five years", shown)
+        self.assertIn("highest value 163 in 2024-01-01", shown)
+
+    def test_the_sentence_written_in_code(self):
+        self.assertEqual(R.series_sentence(self.ANNUAL), "A test count, United States: 126 MW in 2025, against 163 in 2024.")
+        self.assertEqual(R.series_sentence(dict(self.ANNUAL, title="reactors operating, United States", unit="count")),
+                         "Reactors operating, United States: 126 in 2025, against 163 in 2024.")
+        self.assertTrue(R.states_latest("The test count was 126 MW in 2025.", self.ANNUAL))
+        self.assertFalse(R.states_latest("The queue holds 2,000 GW of projects.", self.ANNUAL))
+
+    def test_the_writers_remarks_on_its_notes_are_not_written(self):
+        self.assertEqual(R._REMARK.sub("", "Single US conversion facility operator (not named in the notes)"), "Single US conversion facility operator")
+        self.assertEqual(R._REMARK.sub("", "Private financing (stage not independently confirmed)"), "Private financing")
+        self.assertEqual(R._REMARK.sub("", "Holtec International (Palisades)"), "Holtec International (Palisades)")
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The test count was 126 MW in 2025."))
+        text, _ = R.only_confirmed(r, "The test count was 126 MW in 2025. The series is the test count by year, and its latest value is also its lowest.", ["S1"], log, "trend 1 fact")
+        self.assertEqual(text, "The test count was 126 MW in 2025.")
+
+
 class TableAbout(unittest.TestCase):
     def test_the_tables_own_first_line(self):
         old = R.TABLE_DIR

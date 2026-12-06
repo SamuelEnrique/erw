@@ -744,7 +744,7 @@ def _env_key(name):
         return None
 
 
-def describe(s):
+def describe(s, for_writer=False):
     """The series' numbers as text, for the literal-number check of the sentence written about it: every value with
     its period, then the first and the latest value and the change between them, as the sentence may state them."""
     pts = s["points"]
@@ -763,24 +763,33 @@ def describe(s):
             c = (b[1] - a[1]) / abs(a[1]) * 100
             extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}")
     vals = [p for p in pts if p[1] is not None]
+    recent = False
     if len(vals) >= 3:
         # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given
-        if len(str(last[0])) <= 4:
+        # an annual series is one by its frequency: a warehouse table writes a year as 2025-01-01, the EIA's API as 2025
+        annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly") or len(str(last[0])) <= 4
+        dated = str(last[0])[:4].isdigit()
+        back = lambda n: next((p for p in vals if str(p[0]) == f"{int(str(last[0])[:4]) - n}{str(last[0])[4:]}"), None) if dated else None      # noqa: E731
+        if annual:
             change(vals[-2], last, "change from the period before,")
-        ago = str(last[0])
-        ago = f"{int(ago[:4]) - 1}{ago[4:]}" if ago[:4].isdigit() else ""
-        year_ago = next((p for p in vals if str(p[0]) == ago), None)
+        year_ago = back(1)
         if year_ago is not None and year_ago[0] != vals[-2][0]:
             change(year_ago, last, "change from a year earlier,")
         # an annual series long enough: the change over five and over ten years (a reader's "how fast lately", where the
         # first year of a long series is decades back)
-        if len(str(last[0])) <= 4 and str(last[0]).isdigit():
-            for back, words in ((5, "change over five years,"), (10, "change over ten years,")):
-                then = next((p for p in vals if str(p[0]) == str(int(last[0]) - back)), None)
+        if annual:
+            for n, words in ((5, "change over five years,"), (10, "change over ten years,")):
+                then = back(n)
                 if then is not None and then[0] != first[0]:
                     change(then, last, words)
+                    recent = True
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
         if hi[0] not in (first[0], last[0]):
             change(hi, last, "change since the highest value,")
+    if for_writer and recent:
+        # the writer is shown the last twelve values and no change from a first year decades back: it then states the
+        # five- or ten-year change (the check's own text, for_writer False, keeps every value and every change)
+        extra = [x for x in extra if not x.startswith(f"change from {first[0]} to ") and not x.startswith("ratio ")]
+        lines_ = lines_[-12:]
     return f"{s['title']} ({s['unit']}), {s['source']}: " + "; ".join(lines_ + extra) + f"; {len(pts)} values"

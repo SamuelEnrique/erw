@@ -1107,6 +1107,16 @@ def pick_series(r, trends, cat, log):
     return out
 
 
+def write_missing(w, drawn):
+    """What a writing answer lacks, in words ("" when it is whole): a Fact for each drawn trend, none broken off, the timing."""
+    facts = {x.get("n"): (x.get("fact") or "").strip() for x in w.get("trends") or []}
+    lacks = [f"no Fact for trend {n}" for n in drawn if len(facts.get(n, "")) < 30]
+    lacks += [f"the Fact of trend {n} breaks off" for n, f in facts.items() if f.endswith("...") or f.endswith(chr(0x2026))]
+    if len((w.get("timing") or "").strip()) < 20:
+        lacks.append("no timing sentence")
+    return "; ".join(lacks)
+
+
 SCHEMA_WORDS = obj({"series_words": ARR(S)})
 _BROAD_WORDS = {"energy", "power", "electricity", "electric", "total", "annual", "monthly", "us", "national", "data", "market", "price", "prices", "cost", "costs"}
 
@@ -1213,7 +1223,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     m2 = r.structure("structure (capital, incumbents, risks)", (
         f"Niche: {niche}. Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: every company the notes name as active in the "
-        "niche, the established ones and the newer ones; kind is what the company is in the niche (for example \"Reactor "
+        "niche, the established ones and the newer ones, and never fewer private venture-backed companies than the notes "
+        "name with a funding round: a reader of this table is a venture investor; kind is what the company is in the niche (for example \"Reactor "
         "developer\"); metric is \"Role in the niche\" and value is one line from the sources on what it does there, in "
         "words: a figure is written in it only when the figure is the point of the line and a cited passage gives it. "
         # session 14500: the company's status and its latest round, only as the notes state them
@@ -1294,22 +1305,23 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # session 14500: what the series' table holds, in the table's own words, so that the Fact says what is counted
         about = table_about(series[n]["url"][4:]) if n in series and series[n]["source"] == "ERW" else ""
         blocks.append(f"Trend {n}: {t['title']}\nClaim (cited): {t['claim']}\nCited passages: {passages or 'none'}\n"
-                      f"Series: {sr.describe(series[n]) if n in series else 'none'}" + (f"\nWhat the series' table holds: {about}" if about else ""))
+                      f"Series: {sr.describe(series[n], for_writer=True) if n in series else 'none'}" + (f"\nWhat the series' table holds: {about}" if about else ""))
     cap_lines = "\n".join(f"- {x['date']} {x['company']} {x['kind']} {x['amount']} {x['currency']} ({', '.join(x['sources'])})" for x in m2["capital"]["rounds"][:20])
     inc_lines = "\n".join(f"- {x['name']} ({x['kind']}): {x['value']}" for x in m2["incumbents"]["players"][:20])
     tim = m1["timing"]
     r.guard("market write")
-    w = ask_json(r, "write: facts, timing, capital, incumbents", (
+    w_system = (
         "You write short, plain sentences for an investor's market report. Use only the numbers given in the material, "
         "copied exactly as written there (you may round a value to fewer digits, never change it). Never invent a number, "
-        "a company or a date. " + NEUTRAL + HOUSE + " No em dashes."),
+        "a company or a date. " + NEUTRAL + HOUSE + " No em dashes.")
+    w_user = (
         f"Niche: {niche}\n\nFor each trend write the trend's Fact, two sentences at most. The first states the trend with its number: from "
         "the series when one is given (its latest value, the change from a year earlier, and one longer change: over five or ten "
         "years when the series' lines give it, else since its highest value, never from a first year decades back; each as the "
         "series' own lines give it; a monthly or weekly value is compared with the same "
         "period a year earlier, never with the period just before it), else from the cited passages. The "
         "second, only when the cited passages support it, says what they report this means for the niche, with their number. "
-        "State each figure plainly, as a publisher would (\"US nuclear capacity was 100,101 MW in 2026\"), and say exactly what "
+        "State each figure plainly, as a publisher would (what is counted, its value and unit, the period), and say exactly what "
         "the series counts, in the words of its table's description when one is given, never as something broader; never "
         "write the words \"the series\", \"the passages\", \"the cited passages\" or \"the sources report\", and write a date "
         "in words (19 June 2026), never as 2026-06-19. "
@@ -1320,11 +1332,23 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "what the series counts; never set two figures that disagree side by side. When a series is given, every value of "
         "its own measure in the Fact (each year's level, each change) is the series' value for that year; a passage's other "
         "value for the same measure and year, even one close to it, is not written. "
-        f"Then: timing, two sentences that say the market is {tim['stage']} (the stage already decided: say that one and never the "
-        "other) and give the evidence for it; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who the "
+        f"Then: timing, two sentences: the first says in plain words that the market is {tim['stage']} (never the other stage, and "
+        "nothing about how that was decided), the second gives the evidence for it; capital, two sentences on where money goes, from the rows; incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
-        + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}", SCHEMA_WRITE, max_tokens=4000)
+        + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}")
+    w = ask_json(r, "write: facts, timing, capital, incumbents", w_system, w_user, SCHEMA_WRITE, max_tokens=4000)
+    # session 14500: a run of 6 December got 78 tokens back (one Fact that broke off in three dots, no timing): an answer
+    # that is not whole is asked for once more, and the run goes on with the better of the two
+    missing = write_missing(w, sorted(series))
+    if missing:
+        log(f"  the writing came back incomplete ({missing}); asked once more")
+        w2 = ask_json(r, "write: facts, timing, capital, incumbents (again)", w_system,
+                      w_user + f"\n\nAn earlier answer was incomplete ({missing}). Write every field in full: one Fact for each of the "
+                      f"{len(m1['trends'])} trends, then the timing, capital and incumbents sentences. Never end a sentence with an ellipsis.",
+                      SCHEMA_WRITE, max_tokens=4000)
+        if len(write_missing(w2, sorted(series))) < len(missing):
+            w = w2
     facts = {x["n"]: x["fact"] for x in w.get("trends") or [] if isinstance(x.get("n"), int)}
     # policy: the policy monitor's tables first (policy_actions), the small model picks those that bear on the niche
     words = tb.policy_words(head_of(niche), {"merchant", "operators", "software", "mapping", "sensing"})
@@ -1367,12 +1391,15 @@ _NAMED_NUM = re.compile(r"\b([A-Z][a-z]{2,})\s\d{1,2}\b(?![.,]\d)(?!\s*(?:%|perc
 HELD_GRID = re.compile(r"\b(PJM|MISO|Midcontinent ISO|Midcontinent Independent System Operator|NYISO|New York ISO|New York Independent System Operator|"
                        r"ISO-NE|ISO New England|ISONE|SPP|Southwest Power Pool)\b")
 HELD_SERIES = re.compile(r"(?:^|[:_|/\s,(])(?:pjm|miso|nyiso|nyis|isone|isne|iso-ne|spp|swpp)(?:[:_|.\-/\s,)]|$)", re.I)
-MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|megawatt|gigawatt|terawatt|million|billion|trillion|months?\b|projects\b|requests\b)"
+MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|megawatt|gigawatt|terawatt|million|billion|trillion|months?\b|projects\b|requests\b"
+                      r"|days?\b|weeks?\b|years?\b|hours?\b)"
                       r"|(?:USD|US\$|\$)\s*\d", re.I)
 # a market size or a forecast of one (the report mills' figure, whoever repeats it) is never written
 PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value|is valued|was valued|is worth)\b|\bmarket\b[^.;]{0,60}\b(?:valued at|worth|reach|grow to)\b[^.;]{0,30}\d"
                         r"|\b(?:projected|forecast|forecasted|expected|estimated|anticipated|poised|set) to (?:reach|grow to|hit|exceed|surpass)\b[^.;]{0,40}(?:billion|million|trillion)"
                         r"|(?:billion|million|trillion)\b[^.;]{0,40}\bby 20(?:2[7-9]|[3-9]\d)\b[^.;]{0,40}\b(?:market|forecast|CAGR)", re.I)
+# a bracketed remark of the writer's about its own notes ("(not named in the notes)", "(stage not independently confirmed)")
+_REMARK = re.compile(r"\s*\([^)]*\b(?:the notes|not (?:independently )?confirmed|not named|not stated|unconfirmed)\b[^)]*\)", re.I)
 # the writer's own machinery, never a reader's words: "The passages report that ..." is written as what they report
 _TOOL_SPEAK = re.compile(r"^(?:The|These) (?:cited )?(?:passages?|sources?|notes) (?:also )?(?:reports?|states?|says?|notes?|shows?|adds?|indicates?) (?:that )?", re.I)
 _NOT_A_NAME = {"The", "And", "For", "From", "Since", "Until", "Over", "Under", "About", "Around", "Nearly", "Almost", "Some", "With", "After",
@@ -1399,8 +1426,10 @@ def only_confirmed(r, t, ids, log, where):
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
     import ask as chat_ask
     t = clean(t)
-    if _TOOL_SPEAK.search(t) or " The passages " in t or " The sources " in t:
-        t = " ".join((lambda s2: s2[:1].upper() + s2[1:])(_TOOL_SPEAK.sub("", s1)) for s1 in sentences(t))
+    if _TOOL_SPEAK.search(t) or " The passages " in t or " The sources " in t or "series" in t:
+        # "The passages report that X" is written as X; a sentence about "the series" itself (what it is, that its latest
+        # value is its highest) is the writer talking about its material and is not written
+        t = " ".join((lambda s2: s2[:1].upper() + s2[1:])(_TOOL_SPEAK.sub("", s1)) for s1 in sentences(t) if not re.match(r"(?:The|This) series\b", s1))
     if not t or not re.search(r"\d", t):
         return t, 0
     pool = r.texts_of(ids)
@@ -1550,7 +1579,9 @@ def series_sentence(s):
     ago = f"{int(ago[:4]) - 1}{ago[4:]}" if ago[:4].isdigit() else ""
     then = next((p for p in pts if str(p[0]) == ago), first)
     title = clean(s["title"])
-    return f"{title[:1].upper() + title[1:]}: {num(last[1])} {clean(s['unit'])} in {when(last[0])}, against {num(then[1])} in {when(then[0])}."
+    unit = clean(s["unit"])
+    unit = "" if unit.lower() in ("count", "number", "units", "unit not stated") or unit.lower() in title.lower() else " " + unit
+    return f"{title[:1].upper() + title[1:]}: {num(last[1])}{unit} in {when(last[0])}, against {num(then[1])} in {when(then[0])}."
 
 
 def states_latest(text, s):
@@ -1697,7 +1728,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             only_confirmed(r, f"{x['amount']} {x['currency']}", ids, log, f"capital {x['company']} amount")
         x["amount"] = tb.amount_in_currency(r, x, log)      # session 12410 (T13): an amount its source writes in the currency
         date = date_as_sourced(r, x["date"], ids)      # session 14500: the date at the precision a cited passage writes it
-        row = {"date": date or {"missing": "not_confirmed", "note": NOTE["not_confirmed"]}, "company": clean(x["company"]), "kind": clean(x["kind"]),
+        # the company and the round's name in the source's words: a remark of the writer's about its notes is taken out,
+        # and a figure in the round's name is held to the number check like any other
+        kind, _ = only_confirmed(r, _REMARK.sub("", clean(x["kind"])), ids, log, f"capital {x['company']} round")
+        row = {"date": date or {"missing": "not_confirmed", "note": NOTE["not_confirmed"]}, "company": _REMARK.sub("", clean(x["company"])), "kind": kind or "Funding",
                "amount": cell(amount_words(x["amount"], x["currency"]), r, ids, log, f"capital {x['company']}"),
                "investors": cell(investors, r, ids, log, "capital investors"), "sources": ids}
         # session 14500: a row whose amount was offered and is in no cited passage, or that has neither an amount nor a
@@ -1762,7 +1796,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if status != "Public":
             rids = keep(p.get("latest_round_sources")) or ids
             if asked and asked.lower() not in ("not disclosed", "none", "n/a", "not stated", "unknown"):
-                got, _ = only_confirmed(r, asked, rids, log, f"company {name} latest round")
+                got, _ = only_confirmed(r, _REMARK.sub("", asked), rids, log, f"company {name} latest round")
                 row["round"] = got or {"missing": "not_confirmed", "note": NOTE["not_confirmed"]}
                 if got:
                     row["sources"] = list(dict.fromkeys(ids + rids))
