@@ -7,7 +7,8 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L27 landed (`bc53ce78a`, deployed 19:17 PST): `/start`, the counts, the six-item menu, Research, Grid Mix, findings 1 to 14, question 15, questions 13, 16, 18.
 - L27's snapshot of the 29 live pages: 348 differences, all one change, expected: the menu in the HTML every browser first receives (12 lines a page) is now the reviewer's six links, where it was the filtered dropdowns; since session 12210 that HTML always carries the reviewer's menu, so no battery or game name is in it. A visitor's browser shows no menu link, before and after (checked on `/demos` and `/`).
 - L28 landed (`1942a9a89`, deployed 20:22 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title. Snapshot of the 29 live pages: no difference.
-- L29 (gating since 20:03 PST): Research tabs and library, Grid Mix navigation.
+- L29 landed (`382aadb61`, deployed 21:00 PST): Research tabs and library, Grid Mix navigation. Snapshot of the 29 live pages: no difference.
+- L30 (gating since 20:39 PST): Thesis closing folds, the Data page's "What Datacenters reads" table.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
 
@@ -37,6 +38,10 @@ Questions (the default holds if you say nothing):
 Questions:
 1. Show "USD a run" beside the minutes, as the mockup does? Default: no; the cost stays on the report card.
 2. "Where it comes from" keeps the page's words ("EIA data", "Web sources"), not the mockup's. Keep? Default: yes.
+3. L30 (gating): the run-limit line folds as "Runs from this link: up to 2 a day"; two closing folds under the report, "How a run works, step by step" and "What a report does not do: pick a winner", worded from the method note (new words: read them). Keep that wording? Default: yes.
+4. The "Try" list (from main, not tonight) suggests "Interconnection study automation software", close to the report you took off the showcase. Swap it for another example? Default: no.
+
+- After (L30): ![after](scv-2026-12-05-evening/thesis_after2.jpg)
 
 ## About (`/about`)
 
@@ -50,6 +55,9 @@ Questions:
 
 Questions:
 1. Keep the "On this page" link row now that its sections fold? Default: yes.
+2. L30 (gating): "What Datacenters reads, and where it comes from" under the counts: the three tables the Datacenters page names, each with its publisher and kind, no figures. The mockup also lists `ercot_zone_prices_history`, which the page does not name. Keep the three? Default: yes.
+
+- After (L30): ![after](scv-2026-12-05-evening/data_after2.jpg)
 
 ## Ask (`/ask`)
 
