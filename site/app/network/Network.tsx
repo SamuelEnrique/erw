@@ -122,6 +122,9 @@ const priceOf = (view: View, v3on: boolean, id: string, h: number) => (v3on && P
 // file carries. Each view's own `price` answers through this, so a held grid has no ring, no figure, and no part in
 // the heaviest ring or in the period's range, on this page's version and on any other.
 const unheld = (id: string, v: number | null | undefined): number | null => (HELD_PRICE[id] ? null : v ?? null);
+// session 14000 (review page question 16, its default): the share line of the panel in a reviewer's view, where a held
+// grid's node has no operator and so reaches the words for a grid whose demand is not held
+export const REVIEWER_SHARE_WORDS = "Not held: a share needs the grid's demand, which this view gives for ERCOT, CAISO and SPP only";
 
 /** Session 237: the canvas takes its colors from the token file (app/tokens.css), read where the canvas stands, so a
  * page under the brand draws the brand's. A canvas cannot read a CSS variable itself, so readPalette puts the tokens'
@@ -679,7 +682,10 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
                 <dt className="text-xs text-muted">Over the last twelve months</dt>
                 <dd>{(() => {
                   const s = supply[pick.id];
-                  if (!s) return pick.iso ? "Not held" : "Not held: a share needs the grid's demand, which the warehouse holds for the seven ISO grids only";
+                  // session 14000 (review page question 16, its default): a reviewer's view names no held grid's operator
+                  // (lib/heldnodes.ts), so NYIS, ISNE, MISO and PJM reach this line, where "the seven ISO grids" read
+                  // untrue for them; a reviewer is told the three grids the view opens. The internal view's words stand
+                  if (!s) return pick.iso ? "Not held" : reviewer ? REVIEWER_SHARE_WORDS : "Not held: a share needs the grid's demand, which the warehouse holds for the seven ISO grids only";
                   const top = s.neighbours[0];
                   const range3 = s.spread !== null && s.spread > SPREAD ? (Object.keys(MEASURES) as Measure[]).map((k) => s.share[k]).filter((v): v is number => v !== undefined) : null;
                   return (
@@ -771,7 +777,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
           </div>
         ) : pick ? (
           // session 8604 (the reader's read, row 3): a grid is chosen, and the table holds none of its twelve months: say that, not "Click a grid"
-          <p className="mt-2 max-w-3xl" data-neighbours-not-held={pick.id}>Not held for {pick.name}: the neighbours&apos; twelve months need a grid&apos;s demand, which the table behind them (ba_supply_monthly) holds for the seven ISO grids only.</p>
+          <p className="mt-2 max-w-3xl" data-neighbours-not-held={pick.id}>Not held for {pick.name}: the neighbours&apos; twelve months need a grid&apos;s demand, which the table behind them (ba_supply_monthly) {reviewer ? "gives this view for ERCOT, CAISO and SPP only" : "holds for the seven ISO grids only"}.</p>
         ) : <p className="mt-2 text-muted">Click a grid, or choose one above.</p>}
       </details>
     </div>
