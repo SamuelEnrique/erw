@@ -11,7 +11,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L30 landed (`46d8989c4`, deployed 21:42 PST): Thesis closing folds, the Data page's "What Datacenters reads" table. Snapshot of the 29 live pages: no difference.
 - L31 (gating since 21:20 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
-- Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
+- Reviewer walk on the build of L28 to L31 (live data): the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/start`, `/ask`, `/research`, `/about` and `/data` show no held-grid or storage word. Held-grid names remain where your 4 December ruling keeps them: EIA's rows on the Grid pages and All grids' "license needed" rows.
 
 ## Done on your word tonight
 
@@ -42,7 +42,7 @@ Questions (the default holds if you say nothing):
 Questions:
 1. Show "USD a run" beside the minutes, as the mockup does? Default: no; the cost stays on the report card.
 2. "Where it comes from" keeps the page's words ("EIA data", "Web sources"), not the mockup's. Keep? Default: yes.
-3. L30 (gating): the run-limit line folds as "Runs from this link: up to 2 a day"; two closing folds under the report, "How a run works, step by step" and "What a report does not do: pick a winner", worded from the method note (new words: read them). Keep that wording? Default: yes.
+3. L30 (landed): the run-limit line folds as "Runs from this link: up to 2 a day"; two closing folds under the report, "How a run works, step by step" and "What a report does not do: pick a winner", worded from the method note (new words: read them). Keep that wording? Default: yes.
 4. The "Try" list (from main, not tonight) suggests "Interconnection study automation software", close to the report you took off the showcase. Swap it for another example? Default: no.
 
 - After (L30): ![after](scv-2026-12-05-evening/thesis_after2.jpg)
@@ -59,7 +59,7 @@ Questions:
 
 Questions:
 1. Keep the "On this page" link row now that its sections fold? Default: yes.
-2. L30 (gating): "What Datacenters reads, and where it comes from" under the counts: the three tables the Datacenters page names, each with its publisher and kind, no figures. The mockup also lists `ercot_zone_prices_history`, which the page does not name. Keep the three? Default: yes.
+2. L30 (landed): "What Datacenters reads, and where it comes from" under the counts: the three tables the Datacenters page names, each with its publisher and kind, no figures. The mockup also lists `ercot_zone_prices_history`, which the page does not name. Keep the three? Default: yes.
 
 - After (L30): ![after](scv-2026-12-05-evening/data_after2.jpg)
 
@@ -83,7 +83,7 @@ Questions (L31):
 - Before / after: ![before](scv-2026-12-05-evening/research_before.jpg) ![after](scv-2026-12-05-evening/research_after.jpg)
 - Changed: today's finding leads with its latest value large (14.0% in 2025, with 2015 and 2024 beside it), its sentence, then the chart narrower. A chart with no single series over time leads with its sentence alone.
 
-- L29 (gating): tabs "Today" and "Library" on the title's row. Today: a "Find a finding" panel at the left (topic, grid, Show opens the Library filtered), today's finding at the right, then the days before it and a compact "From the library" table of the 8 cards (no figures). The Library tab holds the cards and filters as before; `?view=library`, a filter in the address or a card link opens it. Height at 1280: 9,921 px to 2,447 (Today).
+- L29 (landed): tabs "Today" and "Library" on the title's row. Today: a "Find a finding" panel at the left (topic, grid, Show opens the Library filtered), today's finding at the right, then the days before it and a compact "From the library" table of the 8 cards (no figures). The Library tab holds the cards and filters as before; `?view=library`, a filter in the address or a card link opens it. Height at 1280: 9,921 px to 2,447 (Today).
 - After (L29): ![today](scv-2026-12-05-evening/research_after2.jpg) ![library](scv-2026-12-05-evening/research_library_after2.jpg)
 
 Questions:
@@ -96,7 +96,7 @@ Questions:
 - Before / after: ![before](scv-2026-12-05-evening/gridmix_before.jpg) ![after](scv-2026-12-05-evening/gridmix_after.jpg)
 - Changed: demand large first, the same hour a week earlier and carbon intensity beside it; the five largest sources as bars; the opening paragraph folds under "About these figures". 945 words to 831.
 
-- L29 (gating): four rows above the figure become two: the title with the four views at the right on one rule, then one band holding the grid tabs and the EIA region fold. The figures start about 130 px higher. Every address and control is as it was.
+- L29 (landed): four rows above the figure become two: the title with the four views at the right on one rule, then one band holding the grid tabs and the EIA region fold. The figures start about 130 px higher. Every address and control is as it was.
 - After (L29): ![US48](scv-2026-12-05-evening/gridmix_after2.jpg) ![ERCOT](scv-2026-12-05-evening/gridmix_ercot_after2.jpg)
 - Not done: the mockup's "The hour in figures" table; its five figures are already on screen, and a table would move or repeat them.
 - The "Generation mix, as a table" block lists PJM, MISO, NYISO and ISO-NE rows to a reviewer. Left as it is: your ruling of 4 December keeps EIA's public figures for those grids.
