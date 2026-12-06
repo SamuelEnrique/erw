@@ -8,6 +8,7 @@ import { AskWarehouse } from "./AskWarehouse";
 // session 14000 (look B, the mockup "Ask"): the folds of the look parts, and the day's count the server binds at
 import { Fold } from "@/components/look";
 import { askReviewDay } from "@/lib/start";
+import { StoredAnswer } from "./StoredAnswer";   // session 14000: the mockup's answer at the right, one stored answer
 
 export const metadata: Metadata = { title: "Ask" };
 
@@ -51,10 +52,13 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
         <AskWarehouse grid={g?.slug ?? null} initial={q} starters={g ? [] : STARTERS.map((s) => s.question)}
           placeholder={g ? `For example: what was ${g.label}'s highest demand this week?` : undefined} perDay={perDay}
           intro={
+            <>
             <p className="m-0 max-w-[68ch] text-base leading-relaxed" data-ask-intro="1">
               {g ? `A question about ${g.label}, answered from the warehouse's tables for it.` :"A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables."}
               {" "}Every figure is checked against the results of the queries made for it.
             </p>
+            {g ? null : <StoredAnswer />}
+            </>
           }
           about={
             <Fold label="What Ask can answer, and what it cannot" id="ask-how">
