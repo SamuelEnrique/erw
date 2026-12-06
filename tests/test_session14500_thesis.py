@@ -551,7 +551,7 @@ class KeptResearch(unittest.TestCase):
             "https://www.example-wire.com/news/home/20260727569769/en/Test-Raises": {"id": "S1", "url": "https://www.example-wire.com/news/home/20260727569769/en/Test-Raises",
                                                                                     "title": "Test Reactor Co raises 470 million", "page_age": "132 days ago", "cited": ["Test Reactor Co has raised $470 million."], "retrieved": "2026-12-06"},
             "https://example.org/profile": {"id": "S2", "url": "https://example.org/profile", "title": "Profile", "page_age": "", "retrieved": "2026-12-06",
-                                            "cited": ["In September 2026 the agency closed a loan of up to $1.9 billion for the Test Plant restart."]},
+                                            "cited": ["In September 2026 the agency closed a loan of up to $1.9 billion for the Test Plant restart in Iowa."]},
             "https://example.org/list": {"id": "S3", "url": "https://example.org/list", "title": "A list", "page_age": "40 days ago", "cited": ["A loan was offered."], "retrieved": "2026-12-06"}}
         self.assertEqual(R.page_dates(r, ["S1"]), {"2026-07-27"})      # the address and the page's age agree
         self.assertEqual(R.date_as_sourced(r, "2026-07-27", ["S1"]), "2026-07")      # the month from the page, never the day
@@ -559,7 +559,7 @@ class KeptResearch(unittest.TestCase):
         # a row's month from another source that holds its figure; an event's from one that names it twice
         self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "capital Test Plant", figure="1.9"), ("2026-09", "S2"))
         self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "capital Test Plant", figure="2.9"), ("", ""))
-        self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "last twelve months", text="The agency closed a loan for the Test Plant restart."), ("2026-09", "S2"))
+        self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "last twelve months", text="The agency closed a loan for the Test Plant restart in Iowa."), ("2026-09", "S2"))
         self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "last twelve months", text="Another company opened an office."), ("", ""))
         self.assertEqual(R.date_elsewhere(r, "2026", ["S3"], log, "x", figure="1.9"), ("", ""))      # a year alone asks for no month
 
