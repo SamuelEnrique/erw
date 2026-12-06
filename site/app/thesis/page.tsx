@@ -14,7 +14,7 @@ import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
 import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
 import { EXPECT_MIN, STAGES, tell } from "@/lib/thesis/progress";
-import { SHOWCASE, isShowcase, showcaseDay } from "@/lib/thesis/showcase";
+import { isShowcase, showcaseDay, showcaseFor, type Showcase } from "@/lib/thesis/showcase";
 import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
 import { getProviderResults, getRun, listRuns, runBy, usedBy } from "@/lib/thesis/server";
 import type { Run, RunRow } from "@/lib/thesis/types";
@@ -116,18 +116,19 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
   );
 }
 
-/** The finished reports a reviewer is shown, as a list ruled between rows (lib/thesis/showcase.ts). */
-function Cards({ selected }: { selected: string | null }) {
-  if (!SHOWCASE.length) return null;
+/** The finished reports a reviewer is shown, as a list ruled between rows (lib/thesis/showcase.ts). Session 14000: the
+ * list is the viewer's own (showcaseFor), so a report kept for the internal view is not drawn for a reviewer. */
+function Cards({ selected, list }: { selected: string | null; list: Showcase[] }) {
+  if (!list.length) return null;
   return (
-    <section aria-label="Finished reports" data-thesis-cards={SHOWCASE.length}>
+    <section aria-label="Finished reports" data-thesis-cards={list.length}>
       <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
       {/* chain 800 (session 13081, look B; the brand read's Thesis change 2): the boxed cards are one list ruled between
           rows, each row one link; the open report's row on fog. Window 2's words as they were. The link keeps a class
           with "border" in it (border-0), so the brand's underline of a link in a list item (app/tokens.css) leaves the
           row's two small lines alone; the title carries its own rule-colored underline, cardinal under the pointer. */}
       <ul className="m-0 list-none border-y border-rule p-0">
-        {SHOWCASE.map((c) => {
+        {list.map((c) => {
           const on = c.run_id === selected;
           return (
             <li key={c.run_id} className="border-b border-rule last:border-b-0">
@@ -189,7 +190,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       unread = true;
       console.error(`[erw] thesis: the run could not be read: ${(e as Error).message}`);
     }
-    if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id)) {
+    if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id, viewer.kind)) {
       const id = run.run_id;
       const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
       if (!reviewerMayRead(viewer, run, false, by)) run = null;
@@ -205,7 +206,8 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     }
   }
   const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
-  const lone = !internal && !SHOWCASE.length;   // session 13505 (FT17): no second column to draw
+  const showcase = showcaseFor(viewer.kind);   // session 14000: a reviewer's list leaves out the internal-only report
+  const lone = !internal && !showcase.length;   // session 13505 (FT17): no second column to draw
   const ask = (
     <section aria-label="Ask for a report" className="flex flex-col gap-4 border border-rule bg-paper p-4">
       <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Ask for a report</h2>
@@ -250,7 +252,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
           <div className="max-w-[36rem]">{ask}</div>
         ) : (
           <InputsAndResults inputs={ask}>
-            <Cards selected={choice.run} />
+            <Cards selected={choice.run} list={showcase} />
             {internal ? (
               <section aria-label="Runs">
                 <h2 className="mb-1 text-sm font-semibold">Runs</h2>
