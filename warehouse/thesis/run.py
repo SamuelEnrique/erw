@@ -1791,12 +1791,13 @@ def no_second_figure(text, s, log, where, every=False, own=None):
             after = sent[m.end():m.end() + 45].lower()
             # the series' own value for an earlier period the sentence names ("down 2% from 10,000,000 SWU in 2020") is no
             # second figure: the final round of 6 December lost two such sentences to this rule
-            if any(round(float(v), places) == x and str(p)[:4] in sent for p, v in pts[:-1]):
+            near = lambda v: abs(float(v) - x) <= 0.5 * 10 ** -places + 1e-9      # noqa: E731
+            if any(near(v) and str(p)[:4] in sent for p, v in pts[:-1]):
                 continue
             # read beside another trend's series (every): a value of this trend's own series is its own figure
-            if own and any(v is not None and round(float(v), places) == x for _, v in own["points"]):
+            if own and any(v is not None and near(v) for _, v in own["points"]):
                 continue
-            if x and abs(x - latest) / abs(latest) <= 0.05 and round(latest, places) != x and not re.match(r"\s*(?:million|billion|trillion|percent)", after) \
+            if x and abs(x - latest) / abs(latest) <= 0.05 and not near(latest) and not re.match(r"\s*(?:million|billion|trillion|percent)", after) \
                     and ((unit and len(unit) > 1 and re.match(rf"\s*{re.escape(unit)}\b", after)) or any(re.search(rf"\b{w}", after) for w in nouns)):
                 twin = raw
                 break
@@ -1841,6 +1842,60 @@ def states_latest(text, s):
     return False
 
 
+def month_written(text, y, mo):
+    """Does a text write a day or the month of YYYY-MM: "September 2026", "Sept. 2026", "August 14, 2026", "14 August
+    2026", "2026-08-14"?"""
+    name = tb.MONTHS[int(mo) - 1][:3]
+    return bool(re.search(rf"\b{name}[a-z]*\.?,?\s+(?:\d{{1,2}}(?:st|nd|rd|th)?,?\s+)?{y}\b|\b\d{{1,2}}(?:st|nd|rd|th)?\s+{name}[a-z]*\.?,?\s+{y}\b|\b{y}-{mo}(?:-\d\d)?\b",
+                          text or ""))
+
+
+def page_dates(r, ids):
+    """The days the cited pages carry themselves: a day in a page's address (/2026/07/27/, a release numbered
+    20260727...) and the age the search gave for the page ("132 days ago"), counted back from the day it was read."""
+    out = set()
+    by_id = {s["id"]: s for s in r.sources.values()}
+    for i in ids or []:
+        s = by_id.get(i)
+        if not s:
+            continue
+        for m in re.finditer(r"/(20\d\d)[/-](0[1-9]|1[0-2])[/-](0[1-9]|[12]\d|3[01])(?!\d)|/(20\d\d)(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{4,}/", s.get("url") or ""):
+            g = [x for x in m.groups() if x]
+            out.add("-".join(g[:3]))
+        m = re.fullmatch(r"(\d+) days? ago", (s.get("page_age") or "").strip())
+        if m and s.get("retrieved"):
+            try:
+                out.add((dt.date.fromisoformat(str(s["retrieved"])[:10]) - dt.timedelta(days=int(m.group(1)))).isoformat())
+            except ValueError:
+                pass
+    return out
+
+
+def date_elsewhere(r, date, ids, log, where, figure="", text=""):
+    """The month of a date its own sources do not write, from another source of the run: a passage that writes the month
+    and holds the row's own figure ("In September 2026 the DOE closed a loan of up to $1.9 billion"), or, for an event
+    with no figure, at least two of the event's own names (BWRX-300, Clinch). Returns (YYYY-MM, source id) or ("", "")."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-\d{2})?", iso_of(date))
+    if not m:
+        return "", ""
+    y, mo = m.groups()
+    names = {w for w in re.findall(r"\b[A-Z][A-Za-z0-9&-]{2,}\b", text or "")} - {
+        "The", "NRC", "DOE", "United", "States", "Department", "Energy", "Nuclear", "Power", "Commission", "Regulatory", "USD", "Unit", "Plant",
+        "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"}
+    fig = figure.rstrip(".,")
+    for s in r.sources.values():
+        if s["id"] in (ids or []):
+            continue
+        for passage in s["cited"]:
+            if not month_written(passage, y, mo):
+                continue
+            tied = (fig and re.search(rf"(?<![\d.,]){re.escape(fig)}(?![\d,]|\.\d)", passage)) or (not fig and sum(1 for w in names if re.search(rf"\b{re.escape(w)}\b", passage)) >= 2)
+            if tied:
+                log(f"    {where}: its month ({y}-{mo}) stands in {s['id']}, added to its sources: {passage[:90]!r}")
+                return f"{y}-{mo}", s["id"]
+    return "", ""
+
+
 def date_as_sourced(r, date, ids):
     """A date (YYYY, YYYY-MM or YYYY-MM-DD) at the precision a cited passage writes it: the day when a passage gives the
     day, else the month and year, else the year alone, else "" (session 14500: a model's "2024-09-01" for a source's
@@ -1854,6 +1909,10 @@ def date_as_sourced(r, date, ids):
     if mo and d and any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]):
         return f"{y}-{mo}-{d}"
     if mo and 1 <= int(mo) <= 12 and any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}")):
+        return f"{y}-{mo}"
+    # session 14500 (the run written from kept research): "August 14, 2026" in a passage writes August 2026, and so does
+    # the day the cited page carries itself (a release of 27 July 2026 for a round the model dated 2026-07-27)
+    if mo and 1 <= int(mo) <= 12 and (month_written(" ".join(r.texts_of(ids)), y, mo) or any(p.startswith(f"{y}-{mo}") for p in page_dates(r, ids))):
         return f"{y}-{mo}"
     return y if y in pool else ""
 
@@ -1929,6 +1988,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = (series_sentence(s) + " " + said).strip()
         if s:
             said = no_second_figure(said, s, log, f"trend {n} fact")
+        said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         fact = {"text": said or "not confirmed", "sources": ids}
         item = {"n": n, "title": clean(t["title"]), "fact": fact, "sources": ids, "table": {"columns": [], "rows": []},
                 "chart": {"kind": "none", "title": "", "category": 0, "values": [1], "unit": ""}, "series": None, "no_series": NO_SERIES}
@@ -1974,6 +2034,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not ids:
             continue
         x = dict(x, sources=ids)
+        asked_amount, asked_payer = str(x.get("amount") or ""), str(x.get("investors") or "")
         date, investors = tb.capital_checked(r, x, log)
         if re.search(r"\d", x.get("amount") or ""):      # session 14500: a source of the run that holds the amount joins the row's sources
             only_confirmed(r, f"{x['amount']} {x['currency']}", ids, log, f"capital {x['company']} amount")
@@ -1990,8 +2051,22 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not isinstance(row["amount"], str) and (row["amount"]["missing"] == "not_confirmed" or not isinstance(row["date"], str)):
             log(f"    capital {x['company']} ({x['kind']}): its amount is in no cited passage (date {x['date']!r}); the row is left out")
             continue
-        if not isinstance(row["investors"], str) and re.search(r"\b(?:DOE|Department of Energy)\b", f"{row['kind']}"):
-            row["investors"] = "U.S. Department of Energy"      # the round's own name says who pays
+        # the run written from kept research: two rows of one financing stood with "not disclosed" for the amounts the
+        # model gave and no passage held; such a row says nothing a reader can use
+        if not isinstance(row["amount"], str) and re.search(r"\d", asked_amount):
+            log(f"    capital {x['company']} ({x['kind'][:60]}): the amount offered ({asked_amount}) is in no cited passage; the row is left out")
+            continue
+        figure = re.search(r"\d[\d,.]*", row["amount"]) if isinstance(row["amount"], str) else None
+        if figure and (not isinstance(row["date"], str) or re.fullmatch(r"\d{4}", row["date"])):
+            month, sid = date_elsewhere(r, x["date"], ids, log, f"capital {x['company']}", figure=figure.group(0))
+            if month:
+                row["date"], ids = month, ids + [sid]
+                row["sources"] = ids
+        if not isinstance(row["investors"], str) and (
+                re.search(r"\b(?:DOE|Department of Energy)\b", f"{row['kind']}")      # the round's own name says who pays
+                or (re.search(r"\b(?:DOE|Department of Energy|Energy Department|Loan Programs Office)\b", asked_payer)
+                    and re.search(r"\b(?:DOE|Department of Energy|Energy Department|Loan Programs Office|federal loan)\b", f"{row['kind']} {' '.join(r.texts_of(ids))}", re.I))):
+            row["investors"] = "U.S. Department of Energy"
         used.update(ids)
         rounds.append(row)
     cap_ids =sorted({i for x in rounds for i in x["sources"]})
@@ -2049,6 +2124,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if len(lead.split()) >= 4 and not re.search(r"\d", lead) and not NOT_SHOWN_TEXT.search(lead):
                 row["value"] = lead.rstrip(".") + "."
                 log(f"    company {name}: its line's figure is in no cited passage; the line is kept up to that figure: {row['value'][:100]!r}")
+        if not isinstance(row["value"], str):
+            # the run written from kept research lost NextEra this way ("Restarting the 615 MW Duane Arnold plant ..."): a
+            # size written as a modifier before the thing it sizes is taken out, and the line is read again
+            bare = re.sub(r"\b\d[\d,.]*[- ]?(?:MWe?|GWe?|kW|megawatts?|gigawatts?)[- ]+(?=[A-Z])", "", _REMARK.sub("", clean(p["value"])))
+            if bare != _REMARK.sub("", clean(p["value"])):
+                again = C(bare, ids, f"company {name}, read again without its size")
+                if isinstance(again, str) and len(again.split()) >= 4:
+                    row["value"] = again
+                    log(f"    company {name}: its line is kept without a size no cited passage holds: {again[:100]!r}")
         if not isinstance(row["value"], str):
             log(f"    company {name}: nothing of its line is in a cited passage; the row is left out")
             continue
@@ -2152,7 +2236,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    last twelve months: {date!r} is outside the span, or the event names no known source; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
         what = T(e.get("what", ""), ids, "last twelve months")
+        asked_date = date
         date = date_as_sourced(r, date, what["sources"])
+        if (not date or re.fullmatch(r"\d{4}", date)) and what["text"] and what["text"] != "not confirmed":
+            figure = re.search(r"(?<![\d.,-])\d[\d,]*\.?\d*(?= (?:million|billion))", what["text"])
+            month, sid = date_elsewhere(r, asked_date, what["sources"], log, "last twelve months", figure=figure.group(0) if figure else "", text=what["text"])
+            if month:
+                date, what = month, dict(what, sources=what["sources"] + [sid])
         if not date or not in_last_year(date, today):
             log(f"    last twelve months: the date {clean(e.get('date', ''))!r} is in no cited passage inside the span; left out: {clean(e.get('what', ''))[:100]!r}")
             continue
@@ -2498,6 +2588,40 @@ def one(conn, run_id, niche, stage, geography, args, log):
     return usd
 
 
+def assemble_again(path, log):
+    """Session 14500: a saved run's report assembled again by this checkout's checks, with no call to a model and no
+    search. The research, the structured rows and the writing are the saved run's own, word for word; each drawn series
+    is the one the saved report holds, value for value; only the checks and the assembly (market_report) are today's.
+    For a check mended after a run was paid for: the run is not paid for twice. Returns (report, state); the report
+    names the run it was assembled from (assembled_from) and, when that run was written from kept research, those runs."""
+    st = json.load(open(path, encoding="utf-8"))
+    if st.get("company_search") or "m1" not in st or "write" not in st:
+        raise RuntimeError("the saved state is not a market run's (no m1, no writing): nothing to assemble again")
+    old = st["report"]
+    r = tb.Researcher.__new__(tb.Researcher)
+    r.sources, r.erw, r.log = st["sources"], st["erw"], log
+    drawn = {t["series"]["id"]: t for t in old["trends"] if t.get("series")}
+    series, series_ids = {}, {}
+    for n, pick in sorted((st.get("picks") or {}).items()):      # the trends' own numbers, as the structure call gave them
+        t = drawn.get((pick or {}).get("id"))
+        if not t:
+            continue
+        s = t["series"]
+        series[int(n)] = {"id": s["id"], "source": s["source"], "title": s["title"], "unit": s["unit"], "freq": s["freq"],
+                          "url": ("erw:" + s["id"][4:].split("|")[0]) if s["source"] == "ERW" else s["url"], "retrieved": s["retrieved"],
+                          "points": [(row[0], float(row[1])) for row in t["table"]["rows"]], "cut": s["cut"], "note": ""}
+        series_ids[int(n)] = s["source_id"]
+    log(f"assembled again from run {st['run_id']}: {len(series)} drawn series read from its report, {len(st['sources'])} sources, no model call")
+    # the policy actions the saved run picked, looked up in the policy monitor's table as the run did
+    pol = tb.policy_candidates(tb.policy_words(head_of(st["niche"]), {"merchant", "operators", "software", "mapping", "sensing"}) or [st["niche"]])
+    report = market_report(st["niche"], st.get("stage", ""), st.get("geography", ""), r, st["m1"], st["m2"], series, series_ids,
+                           {x["n"]: x["fact"] for x in st["write"].get("trends") or []}, st["write"], st["policy"], pol if len(pol) else None, log)
+    report["assembled_from"] = st["run_id"]
+    if st.get("research_from"):
+        report["research_from"] = st["research_from"]
+    return report, st
+
+
 def stopped(signum, frame):
     """Chain 805: a run stopped from outside (the job cancelled, its time up) ends as a failure the page can show, not a
     row left "running": SIGTERM is turned into SystemExit, which one() catches and records."""
@@ -2535,6 +2659,8 @@ def main(argv=None):
     ap.add_argument("--series-count-file", help="session 169: a file holding the series requests a session has made, raised by this run")
     ap.add_argument("--research-from", nargs="+", metavar="STATE.json",
                     help="session 14500: write the report from the research these saved runs of the niche kept, and search only for what it lacks")
+    ap.add_argument("--assemble-from", metavar="STATE.json",
+                    help="session 14500: assemble a saved run's report again by this checkout's checks (no model call); with --store it is kept as a new run")
     ap.add_argument("--series-cap", type=int, help=f"session 169: the ceiling of series requests (default {sr.MAX_REQUESTS_RUN}, one run's)")
     args = ap.parse_args(argv)
     if args.in_dir:
@@ -2545,7 +2671,27 @@ def main(argv=None):
     log = ip.Log(os.path.join(ip.LOG_DIR, f"thesis_run_{stamp}.log"))
     rc = 0
     try:
-        if args.niche:
+        if args.assemble_from:
+            # session 14500: no model call, no search: the saved run's report under today's checks, kept as a run of its own
+            report, st = assemble_again(args.assemble_from, log)
+            run_id = stamp + "-" + secrets.token_hex(3)
+            key = secrets.token_urlsafe(32)
+            request = pitchbook_request(run_id, st["niche"], st.get("geography", ""), [], [{"search_phrases": [t["title"]]} for t in st["m1"]["trends"]], key)
+            state_dir = args.state_dir or STATE_DIR
+            os.makedirs(state_dir, exist_ok=True)
+            slug = re.sub(r"[^a-z0-9]+", "-", head_of(st["niche"]).lower()).strip("-")[:50]
+            path = os.path.join(state_dir, f"{slug}_{run_id}.json")
+            json.dump(dict(st, report=report, run_id=run_id, assembled_from=st["run_id"], cost=0.0, calls=0, searches=0), open(path, "w", encoding="utf-8"), default=str)
+            if args.store:
+                conn = db()
+                conn.execute("insert into public.thesis_runs (run_id, niche, stage, geography, status, started_at) values (%s, %s, %s, %s, 'running', now())",
+                             (run_id, st["niche"], st.get("stage", ""), st.get("geography", "")))
+                finish(conn, run_id, report, request, key, 0.0)      # no model spend: the run it was assembled from holds the cost
+            drawn = sum(1 for t in report["trends"] if t.get("series"))
+            line = (f"thesis run {run_id}: assembled again from {st['run_id']}, no model call; trends {len(report['trends'])} ({drawn} drawn with a real series); "
+                    f"state {os.path.relpath(path, ROOT)}")
+            log(line); print(line)
+        elif args.niche:
             run_id = stamp + "-" + secrets.token_hex(3)
             conn = db() if args.store else None
             if conn is not None:

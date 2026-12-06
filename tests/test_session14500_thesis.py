@@ -537,6 +537,42 @@ class KeptResearch(unittest.TestCase):
         mine = "US reactor owners bought 9,800,000 SWU of enrichment of foreign origin in 2025, down 20% from 12,300,000 SWU in 2024."
         self.assertEqual(R.no_second_figure(mine, total, log, "trend 1 fact beside trend 2's series", every=True, own=foreign), mine)
 
+    def test_a_month_is_read_from_a_written_day_and_from_the_page_itself(self):
+        self.assertTrue(R.month_written("August 14, 2026 at 02:00 AM", "2026", "08"))
+        self.assertTrue(R.month_written("on 14 August 2026 the company said", "2026", "08"))
+        self.assertTrue(R.month_written("In September 2026 the NRC issued", "2026", "09"))
+        self.assertFalse(R.month_written("August 2025 and September 2026", "2026", "08"))
+
+        class Fake(R.tb.Researcher):
+            def __init__(self):
+                self.sources, self.erw = {}, []
+        r = Fake()
+        r.sources = {
+            "https://www.example-wire.com/news/home/20260727569769/en/Test-Raises": {"id": "S1", "url": "https://www.example-wire.com/news/home/20260727569769/en/Test-Raises",
+                                                                                    "title": "Test Reactor Co raises 470 million", "page_age": "132 days ago", "cited": ["Test Reactor Co has raised $470 million."], "retrieved": "2026-12-06"},
+            "https://example.org/profile": {"id": "S2", "url": "https://example.org/profile", "title": "Profile", "page_age": "", "retrieved": "2026-12-06",
+                                            "cited": ["In September 2026 the agency closed a loan of up to $1.9 billion for the Test Plant restart."]},
+            "https://example.org/list": {"id": "S3", "url": "https://example.org/list", "title": "A list", "page_age": "40 days ago", "cited": ["A loan was offered."], "retrieved": "2026-12-06"}}
+        self.assertEqual(R.page_dates(r, ["S1"]), {"2026-07-27"})      # the address and the page's age agree
+        self.assertEqual(R.date_as_sourced(r, "2026-07-27", ["S1"]), "2026-07")      # the month from the page, never the day
+        self.assertEqual(R.date_as_sourced(r, "2026-03", ["S1"]), "")                # another month is not confirmed by it
+        # a row's month from another source that holds its figure; an event's from one that names it twice
+        self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "capital Test Plant", figure="1.9"), ("2026-09", "S2"))
+        self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "capital Test Plant", figure="2.9"), ("", ""))
+        self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "last twelve months", text="The agency closed a loan for the Test Plant restart."), ("2026-09", "S2"))
+        self.assertEqual(R.date_elsewhere(r, "2026-09", ["S3"], log, "last twelve months", text="Another company opened an office."), ("", ""))
+        self.assertEqual(R.date_elsewhere(r, "2026", ["S3"], log, "x", figure="1.9"), ("", ""))      # a year alone asks for no month
+
+    def test_a_value_that_rounds_to_the_written_figure_is_the_series_own(self):
+        cap = {"title": "nuclear capacity, United States", "unit": "MW", "points": [["2012-01-01", 104238.5], ["2025-01-01", 99219.8], ["2026-01-01", 100101.1]]}
+        text = "Nuclear capacity was 100,101 MW in 2026. It is down 4.0% from its highest value of 104,239 MW in 2012."
+        self.assertEqual(R.no_second_figure(text, cap, log, "trend 1 fact"), text)
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            run = f.read()
+        for words in ("def assemble_again(path, log):", 'ap.add_argument("--assemble-from"', 'report["assembled_from"] = st["run_id"]', "finish(conn, run_id, report, request, key, 0.0)",
+                      "the amount offered ({asked_amount}) is in no cited passage; the row is left out", "its line is kept without a size no cited passage holds"):
+            self.assertIn(words, run, words)
+
     def test_low_trust_hosts_of_the_final_round_are_blocked(self):
         for host in ("karmactive.com", "brownstoneresearch.com", "fusionbenchmark.com", "smrintel.com", "venturecapitaltracker.com", "valueaddvc.com"):
             self.assertTrue(R.tb.blocked_host(f"https://www.{host}/a-page"), host)
