@@ -19,7 +19,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L31 landed (`ba90f3aa5`, deployed 22:24 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer. Snapshot of the 29 live pages: no difference.
 - L32 landed (`f5e70f320`, deployed 23:01 PST): three cold-read fixes on `/ask`, `/data`, `/about`. Snapshot of the 29 live pages: no difference.
 - L33 landed (`63105bbd6`, deployed 23:36 PST): the Grid mix's older hour explained; `/start` names the load zone in words. Snapshot of the 29 live pages: no difference.
-- L34 (gating since 23:41 PST): `/start` names the CAISO and SPP hubs in words.
+- L34 (gated, every check passed; pushed 00:12 PST): `/start` names the CAISO and SPP hubs in words.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the build of L28 to L31 (live data): the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/start`, `/ask`, `/research`, `/about` and `/data` show no held-grid or storage word. Held-grid names remain where your 4 December ruling keeps them: EIA's rows on the Grid pages and All grids' "license needed" rows.
 

@@ -123,3 +123,4 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - 07:01 UTC: session 14000: L32 landed as f5e70f320 (deployed 07:01); snapshots c800-L32-before/after: 0 differences. L33 gate at its page checks.
 - 07:36 UTC: session 14000: L33 landed as 63105bbd6 (deployed 07:36); snapshots c800-L33-before/after: 0 differences. Seven landings tonight (L27 to L33); reviewer walk on each landed head clean (no new held-grid or storage word; menu the six).
 - 07:41 UTC: session 14000: L34 (branch x: /start CAISO and SPP hubs in words) gating.
+- 08:12 UTC: session 14000: L34 (be970914f) gated, pushed to task/c800-L34 at 08:12; snapshot c800-L34-before taken. If this window closes before its merge: after the merge and deploy, run snapshot-live take c800-L34-after and compare c800-L34-before c800-L34-after (expected: no difference).
