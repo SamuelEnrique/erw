@@ -1,6 +1,6 @@
 {
- "built_at_utc": "2026-11-27T16:38:14Z",
- "as_of": "2026-11-27",
+ "built_at_utc": "2026-12-06T15:52:31Z",
+ "as_of": "2026-12-06",
  "tables": {
   "large_load_rules": 44,
   "large_load_rules_internal": 76
@@ -2960,7 +2960,7 @@
    "grids": [],
    "all_grids": false,
    "why_here": "On no grid of the page: AZ: no grid on the page",
-   "in_motion": true
+   "in_motion": false
   },
   {
    "id": "vascc:PUR-2025-00058:order:9dad5ddb1b",
