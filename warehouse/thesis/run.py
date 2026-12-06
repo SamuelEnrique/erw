@@ -1159,6 +1159,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
     n_cat = len(cat)
     cat = [e for e in cat if not HELD_SERIES.search(f"{e['id']} {e.get('title', '')}")]      # session 14500: no series of a held grid
+    cat = [e for e in cat if not NOT_SHOWN_SUBJECT.search(f"{e['id']} {e.get('title', '')}".replace("_", " "))]      # nor one about batteries or storage
     log(f"  series catalog: {n_cat - len(cat)} series of grids held for a license are not offered")
     # session 14500: the words a series about this niche would carry, from one small call. The niche's own words find
     # "transmission" for grid-enhancing technologies and miss the curtailment and queue series that measure what it
@@ -1210,7 +1211,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "drawn with a generation, consumption or capacity series. Use each id once. Never state a number from this list: it names "
         "series, it is not a source.\n\nThe series:\n" + (near_lines or "none")),
         notes, SCHEMA_M1, model=None)       # chain 805: the run's writer model, which follows the list; the small one named no series in two runs of three
-    m1["trends"] = m1["trends"][:5]
+    # session 14500: no trend or title about batteries or storage (the owner's word of 6 December 2026): such a trend is deleted
+    for t in [t for t in m1["trends"] if NOT_SHOWN_SUBJECT.search(t.get("title", ""))]:
+        log(f"  trend deleted, its title is about batteries or storage: {t['title']!r}")
+    m1["trends"] = [t for t in m1["trends"] if not NOT_SHOWN_SUBJECT.search(t.get("title", ""))][:5]
     named = {}       # chain 805: the series each trend was written about, by the id it names (mapped here, in code)
     for n, t in enumerate(m1["trends"], 1):
         m = re.search(r"\bW(\d{1,3})\b", f"{t.get('series', '')} {t.get('measure', '')}")
@@ -1398,6 +1402,8 @@ MEASURED = re.compile(r"\d[\d,.]*\s*-?\s*(?:%|percent|[kMGT]W\b|[kMGT]Wh\b|kV\b|
 PROJECTION = re.compile(r"\bCAGR\b|\bcompound annual\b|\bmarket (?:size|value|is valued|was valued|is worth)\b|\bmarket\b[^.;]{0,60}\b(?:valued at|worth|reach|grow to)\b[^.;]{0,30}\d"
                         r"|\b(?:projected|forecast|forecasted|expected|estimated|anticipated|poised|set) to (?:reach|grow to|hit|exceed|surpass)\b[^.;]{0,40}(?:billion|million|trillion)"
                         r"|(?:billion|million|trillion)\b[^.;]{0,40}\bby 20(?:2[7-9]|[3-9]\d)\b[^.;]{0,40}\b(?:market|forecast|CAGR)", re.I)
+# the owner's word of 6 December 2026: no trend or title about batteries or storage, and so no series about them
+NOT_SHOWN_SUBJECT = re.compile(r"\bbatter(?:y|ies)\b|\bstorage\b|\bBESS\b", re.I)
 # a bracketed remark of the writer's about its own notes ("(not named in the notes)", "(stage not independently confirmed)")
 _REMARK = re.compile(r"\s*\([^)]*\b(?:the notes|not (?:independently )?confirmed|not named|not stated|unconfirmed)\b[^)]*\)", re.I)
 # the writer's own machinery, never a reader's words: "The passages report that ..." is written as what they report

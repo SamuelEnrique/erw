@@ -271,6 +271,13 @@ class Writer(unittest.TestCase):
         self.assertTrue(R.states_latest("The test count was 126 MW in 2025.", self.ANNUAL))
         self.assertFalse(R.states_latest("The queue holds 2,000 GW of projects.", self.ANNUAL))
 
+    def test_no_series_and_no_title_about_batteries_or_storage(self):
+        for text in ("erw:desnz_uk_storage_annual|desnz_st:battery_grid_scale|power_capacity".replace("_", " "),
+                     "Battery additions outpace gas", "Grid-scale storage fills the evening ramp", "BESS pipelines grow"):
+            self.assertTrue(R.NOT_SHOWN_SUBJECT.search(text), text)
+        for text in ("Enrichment prices have recovered", "erw:nuclear fleet status|nuclear fleet:US|capacity mw"):
+            self.assertFalse(R.NOT_SHOWN_SUBJECT.search(text), text)
+
     def test_the_writers_remarks_on_its_notes_are_not_written(self):
         self.assertEqual(R._REMARK.sub("", "Single US conversion facility operator (not named in the notes)"), "Single US conversion facility operator")
         self.assertEqual(R._REMARK.sub("", "Private financing (stage not independently confirmed)"), "Private financing")

@@ -561,8 +561,11 @@ def narrow(cat, text, n=NARROW_TO, us_first=True, primary=""):
         us = 0
         if us_first:
             us = (2 if is_us(e.get("table")) else 0) + (1 if re.search(r"(^|[^a-z])(us|usa|nus|us-total|lower 48|us48|national)([^a-z]|$)", str(e.get("entity", "")).lower()) else 0)
-        scored.append((us > 0, hit, us, e.get("n", 0), e))
-    scored.sort(key=lambda x: (-int(x[0]), -x[1], -x[2], -x[3], x[4]["id"]))
+        scored.append((us > 0, hit, us, e.get("n", 0), e, len(first & have)))
+    # session 14500: the niche's own words first, then a US table, then the other words. A US table with one loose word
+    # no longer ranks above a grid's table that names the niche's subject (California's curtailment, in a table whose
+    # name does not say US, never reached a transmission niche's list of eighty).
+    scored.sort(key=lambda x: (-min(x[5], 3), -int(x[0]), -x[1], -x[2], -x[3], x[4]["id"]))
     return [s[4] for s in scored[:max(0, n - len(outside))]] + outside
 
 
