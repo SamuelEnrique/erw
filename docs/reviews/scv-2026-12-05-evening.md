@@ -6,7 +6,8 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 
 - L27 landed (`bc53ce78a`, deployed 19:17 PST): `/start`, the counts, the six-item menu, Research, Grid Mix, findings 1 to 14, question 15, questions 13, 16, 18.
 - L27's snapshot of the 29 live pages: 348 differences, all one change, expected: the menu in the HTML every browser first receives (12 lines a page) is now the reviewer's six links, where it was the filtered dropdowns; since session 12210 that HTML always carries the reviewer's menu, so no battery or game name is in it. A visitor's browser shows no menu link, before and after (checked on `/demos` and `/`).
-- L28 (gating since 18:56 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title.
+- L28 (gated, every check passed; pushed 19:49 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title.
+- L29 (gating since 20:03 PST): Research tabs and library, Grid Mix navigation.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
 
@@ -64,16 +65,28 @@ Questions:
 - Before / after: ![before](scv-2026-12-05-evening/research_before.jpg) ![after](scv-2026-12-05-evening/research_after.jpg)
 - Changed: today's finding leads with its latest value large (14.0% in 2025, with 2015 and 2024 beside it), its sentence, then the chart narrower. A chart with no single series over time leads with its sentence alone.
 
+- L29 (gating): tabs "Today" and "Library" on the title's row. Today: a "Find a finding" panel at the left (topic, grid, Show opens the Library filtered), today's finding at the right, then the days before it and a compact "From the library" table of the 8 cards (no figures). The Library tab holds the cards and filters as before; `?view=library`, a filter in the address or a card link opens it. Height at 1280: 9,921 px to 2,447 (Today).
+- After (L29): ![today](scv-2026-12-05-evening/research_after2.jpg) ![library](scv-2026-12-05-evening/research_library_after2.jpg)
+
 Questions:
 1. Lead with the chart's latest value as the large figure? Default: yes.
+2. Keep the small page index ("Today's finding, The days before it, Findings library") under the tabs, though it partly repeats them? Default: yes (tests pin it).
+3. "From the library" without the mockup's 2019 and 2025 figure columns (Finding, What it found, Grids)? Default: yes, no figure moves.
 
 ## Grid Mix (`/grid?view=mix`)
 
 - Before / after: ![before](scv-2026-12-05-evening/gridmix_before.jpg) ![after](scv-2026-12-05-evening/gridmix_after.jpg)
 - Changed: demand large first, the same hour a week earlier and carbon intensity beside it; the five largest sources as bars; the opening paragraph folds under "About these figures". 945 words to 831.
 
+- L29 (gating): four rows above the figure become two: the title with the four views at the right on one rule, then one band holding the grid tabs and the EIA region fold. The figures start about 130 px higher. Every address and control is as it was.
+- After (L29): ![US48](scv-2026-12-05-evening/gridmix_after2.jpg) ![ERCOT](scv-2026-12-05-evening/gridmix_ercot_after2.jpg)
+- Not done: the mockup's "The hour in figures" table; its five figures are already on screen, and a table would move or repeat them.
+- The "Generation mix, as a table" block lists PJM, MISO, NYISO and ISO-NE rows to a reviewer. Left as it is: your ruling of 4 December keeps EIA's public figures for those grids.
+
 Questions:
 1. For the Lower 48, the week-earlier demand replaces "Net export: by grid" beside demand, as the mockup shows. Keep? Default: yes.
+2. Keep the grid's own name as the title ("The Lower 48 states") rather than the mockup's "The grid"? Default: yes.
+3. Keep the grid choice as a band across the page rather than the mockup's left panel (which would move the Ask column)? Default: yes.
 
 ## All grids (`/cost-of-power?view=allgrids`)
 
