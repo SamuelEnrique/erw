@@ -34,7 +34,8 @@ class TheRule(unittest.TestCase):
     def test_eleven_rules_in_order_and_the_last_line_as_it_was(self):
         # session 6136 (chain 281): a twelfth rule, on writing for the reader; the eleven before it are as they were
         # session 13522 (chain 805): a thirteenth, on a publisher's repeated hours (publisher_repeats); the twelve as they were
-        self.assertEqual(re.findall(r"^(\d+)\. ", ask.RULES, re.M), [str(n) for n in range(1, 14)])
+        # session 14501 (chain 805): a fourteenth, no advice (hard case h13 of 6 December 2026); the thirteen as they were
+        self.assertEqual(re.findall(r"^(\d+)\. ", ask.RULES, re.M), [str(n) for n in range(1, 15)])
         self.assertTrue(ask.RULES.rstrip().endswith("not_in_warehouse (true or false)."))
         self.assertIn("6. You have at most 12 tool calls.", ask.RULES)          # the limit is not changed
         self.assertEqual(ask.MAX_TOOL_CALLS, 12)

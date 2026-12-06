@@ -63,7 +63,8 @@ class RuleTwelve(unittest.TestCase):
             spec = json.load(f)
         self.assertEqual(spec["system"], ask.SYSTEM)
         # session 13522 (chain 805): rule 13, a publisher's repeated hours, follows this one
-        self.assertEqual(len([line for line in ask.RULES.split("\n") if line[:3].rstrip(". ").isdigit()]), 13)
+        # session 14501 (chain 805): rule 14, no advice, follows that one
+        self.assertEqual(len([line for line in ask.RULES.split("\n") if line[:3].rstrip(". ").isdigit()]), 14)
 
     def test_the_earlier_rules_are_as_they_were(self):
         self.assertIn("\n11. Stop when you have the answer.", ask.RULES)
