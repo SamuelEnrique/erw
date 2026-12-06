@@ -5,9 +5,9 @@
 export const ERW_SENTENCE = "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools.";
 
 // session 12211 (hostile read P10): the reviewer link's end and caps, for REVIEW_LIMITS below
-import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES, THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
-// session 13070 (laptop audit LA5): Thesis Builder's cap in the words the Run box on /thesis uses (one function)
-import { thesisRuns } from "@/lib/thesis/runwords";
+// session 14100 (Samuel's ruling B1 of 6 December 2026): a reviewer cannot start a Thesis run, so the line no longer
+// names Thesis runs, and thesisRuns (lib/thesis/runwords.ts) is no longer read here
+import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES } from "@/lib/reviewer";
 // session 14000 (review page question 13, its default): Ask's daily count per address, as the server reads it
 import { readLimits } from "@/lib/chat/limits";
 
@@ -46,7 +46,8 @@ export const DOORS: Door[] = [
   {
     id: "thesis", href: "/thesis", title: "Thesis Builder",
     line: "A market report on an energy niche, built from cited sources.",
-    steps: ["Under Niche, name one product for one customer.", "Press Run; a run takes some minutes.", "Read the report, tab by tab, and its References."],
+    // session 14100 (ruling B1): a reviewer reads the finished reports; live runs are off for this preview
+    steps: ["Open one of the finished reports.", "Read it tab by tab, with its charts and References.", "See the form a run starts from; live runs are off here."],
   },
   {
     id: "about", href: "/about", title: "About the ERW",
@@ -69,4 +70,4 @@ export function askReviewDay(env: Record<string, string | undefined> = process.e
   return perAddress === undefined ? ASK_QUESTIONS_PER_TOKEN_DAY : Math.min(perAddress, ASK_QUESTIONS_PER_TOKEN_DAY);
 }
 
-export const REVIEW_LIMITS = `Your review link works until the end of ${new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })} (UTC). With it, Ask answers up to ${askReviewDay()} questions a day and Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.`;
+export const REVIEW_LIMITS = `Your review link works until the end of ${new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })} (UTC). With it, Ask answers up to ${askReviewDay()} questions a day.`;

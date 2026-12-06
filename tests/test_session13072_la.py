@@ -26,8 +26,9 @@ def src(*parts):
 class ThesisWords(unittest.TestCase):
     def test_both_pages_read_the_one_function(self):
         start = src("site", "lib", "start.ts")
-        self.assertIn('import { thesisRuns } from "@/lib/thesis/runwords";', start)
-        self.assertIn("Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.", start)
+        # session 14100 (Samuel's ruling B1 of 6 December 2026): /start no longer promises Thesis runs
+        self.assertNotIn("import { thesisRuns }", start)
+        self.assertNotIn("Thesis Builder starts", start)
         self.assertIn("export const THESIS_REVIEW_CAP: number | null = null;", start)
         form = src("site", "components", "thesis", "RunForm.tsx")
         # session 14000 (look B): the fold's short count (runBoxValue) is read from the same module
