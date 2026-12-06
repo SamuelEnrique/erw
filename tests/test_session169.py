@@ -312,6 +312,9 @@ class FakeR(R.Careful):
 class MarketRun(unittest.TestCase):
     def setUp(self):
         self.real = (SR.pull, SR.catalog, R.tb.policy_candidates)
+        # session 14500: a series that ends three calendar years back is not drawn; the test's series ends in 2023 and
+        # these tests are not about its age (tests/test_session14500_thesis.py pins the rule)
+        self.stale, R.STALE_YEARS = R.STALE_YEARS, 99
         SR.catalog = lambda table_dir, log=None: [dict(SR.BY_ID["eia:generation:GEO"])]
         SR.pull = lambda entry, count, table_dir=None, log=None, raw_dir=None: json.loads(json.dumps(SERIES))
         import pandas as pd
@@ -326,6 +329,7 @@ class MarketRun(unittest.TestCase):
 
     def tearDown(self):
         SR.pull, SR.catalog, R.tb.policy_candidates = self.real
+        R.STALE_YEARS = self.stale
 
     def run_it(self):
         r = FakeR(self.client)

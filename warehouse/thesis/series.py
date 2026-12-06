@@ -765,13 +765,20 @@ def describe(s):
     vals = [p for p in pts if p[1] is not None]
     if len(vals) >= 3:
         # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given
-        if str(vals[-2][0])[:4] != str(last[0])[:4]:
+        if len(str(last[0])) <= 4:
             change(vals[-2], last, "change from the period before,")
         ago = str(last[0])
         ago = f"{int(ago[:4]) - 1}{ago[4:]}" if ago[:4].isdigit() else ""
         year_ago = next((p for p in vals if str(p[0]) == ago), None)
         if year_ago is not None and year_ago[0] != vals[-2][0]:
             change(year_ago, last, "change from a year earlier,")
+        # an annual series long enough: the change over five and over ten years (a reader's "how fast lately", where the
+        # first year of a long series is decades back)
+        if len(str(last[0])) <= 4 and str(last[0]).isdigit():
+            for back, words in ((5, "change over five years,"), (10, "change over ten years,")):
+                then = next((p for p in vals if str(p[0]) == str(int(last[0]) - back)), None)
+                if then is not None and then[0] != first[0]:
+                    change(then, last, words)
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
         if hi[0] not in (first[0], last[0]):

@@ -81,7 +81,11 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "marketreportanalytics.com", "openpr.com",
                  # sites of machine-written "statistics" and "best software" lists, with no publisher behind a figure
                  # (a run of 5 December ranked a company "first among the best" from one of them)
-                 "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com")
+                 "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com",
+                 # session 14500 (the runs of 6 December): a seller of market reports the list did not hold, an options-flow
+                 # site's blog and company-profile aggregators, each cited for a funding round or a company's status
+                 "verishkainfo.com", "cheddarflow.com", "geothermalinsider.com", "discoveryalert.com", "cbinsights.com",
+                 "tracxn.com", "craft.co", "zoominfo.com", "growjo.com", "owler.com", "dealroom.co")
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
@@ -91,6 +95,9 @@ NEWSWIRES = ("globenewswire.com", "prnewswire.com", "businesswire.com", "einpres
              "newswire.com", "prweb.com")
 MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analysis|research|study|insights|trends|growth)"
                           r"|\bcagr\b|[-_/](19|20)\d\d[-_](20)\d\d[-_/]", re.I)
+
+
+MILL_PATH = re.compile(r"/(?:reports?|industry-reports?|market-reports?|industry-analysis)/[^/]*|market[-_](?:size|share|forecast)|[-_]cagr[-_]|[-_]market[-_](?:report|outlook)[-_](?:19|20)\d\d", re.I)
 
 
 def blocked_host(url):
@@ -106,6 +113,10 @@ def blocked_host(url):
     hit = next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
     if not hit and any(host == h or host.endswith("." + h) for h in NEWSWIRES) and MILL_RELEASE.search(u.path or ""):
         hit = f"{host} (a market-report release)"
+    # session 14500: a seller the list does not know yet is known by its address, on a commercial host only (a public
+    # body's or a laboratory's own market report, nlr.gov's "2025 U.S. Geothermal Market Report", stays readable)
+    if not hit and host.rsplit(".", 1)[-1] in ("com", "co", "io", "net", "biz", "info", "in") and MILL_PATH.search(u.path or ""):
+        hit = f"{host} (a market-report page)"
     return hit
 
 SEARCH_USD = 10 / 1000

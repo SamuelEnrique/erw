@@ -1,0 +1,324 @@
+"""Session 14500 (chain 805, 6 December 2026): Thesis Builder mended for the final run.
+
+Samuel's word of 6 December: a report a venture investor would forward holds the companies with their true status and
+latest round where a source gives it, what changed in the last twelve months and the open questions; every trend has a
+real number and a chart from a real series; no filler. The tool is mended, never the report.
+
+What these tests pin, each on the runner's own functions (warehouse/thesis/run.py, series.py):
+  * a sentence or clause with a figure no cited source holds is cut, not tagged; a figure that stands in another source
+    of the run brings that source into the row's sources; a name's own number ("Unit 1") is not a figure;
+  * a date is written at the precision a cited passage gives it;
+  * a listed company is Public and carries no round; a company whose line is not in a cited passage is left out;
+  * with three trends drawn, a trend no series measures is left out;
+  * the series' description gives the year-earlier change for a monthly series, never the month before.
+
+No network, no model call, no database: every passage and row here is written for the test and says so.
+"""
+import datetime as dt
+import importlib.util
+import os
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def _load(name, *parts):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, *parts))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+T = _load("erw_test_session169_for_14500", "tests", "test_session169.py")      # its stand-ins (FakeR, the fixtures); a module, so nothing of it is collected twice
+R = T.R
+SR = R.sr
+_LEDGER = []
+
+
+def setUpModule():
+    _LEDGER.append(os.environ.get("ERW_LEDGER"))
+    os.environ["ERW_LEDGER"] = "0"
+
+
+def tearDownModule():
+    old = _LEDGER.pop()
+    if old is None:
+        os.environ.pop("ERW_LEDGER", None)
+    else:
+        os.environ["ERW_LEDGER"] = old
+
+
+def researcher(*pages):
+    """A researcher holding the pages given: (url, title, cited passage), each written for the test."""
+    r = T.FakeR(None)
+    for url, title, cited in pages:
+        r.source(url, title, cited=cited)
+    return r
+
+
+LOG = []
+log = LOG.append
+
+
+class Cutting(unittest.TestCase):
+    def setUp(self):
+        del LOG[:]
+
+    def test_sentences_keep_an_abbreviation_whole(self):
+        self.assertEqual(R.sentences("The U.S. Department of Test lent it money. Test Co. Inc. took it. Then nothing."),
+                         ["The U.S. Department of Test lent it money.", "Test Co. Inc. took it.", "Then nothing."])
+
+    def test_a_sentence_with_an_unsourced_figure_is_cut_not_tagged(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The test plant holds 800 MW and restarts in 2027."))
+        ids = ["S1"]
+        text, cut = R.only_confirmed(r, "The test plant holds 800 MW. Its restart cost 1,234 million.", ids, log, "risk")
+        self.assertEqual((text, cut), ("The test plant holds 800 MW.", 1))
+        self.assertNotIn("not confirmed", text)
+        self.assertEqual(ids, ["S1"])
+        self.assertTrue(any("cut:" in line for line in LOG))
+
+    def test_a_later_clause_is_cut_alone_and_a_first_clause_takes_its_sentence(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The test plant holds 800 MW and restarts in 2027."))
+        text, cut = R.only_confirmed(r, "The test plant holds 800 MW; its restart cost 1,234 million.", ["S1"], log, "risk")
+        self.assertEqual((text, cut), ("The test plant holds 800 MW.", 1))
+        text, cut = R.only_confirmed(r, "Its restart cost 1,234 million; it holds 800 MW.", ["S1"], log, "risk")
+        self.assertEqual((text, cut), ("", 1))
+
+    def test_a_figure_in_another_source_of_the_run_brings_that_source(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The test plant restarts in 2027."),
+                       ("https://test.invalid/b", "A second page written for the test", "The test reactor is rated 345 MW."))
+        ids = ["S1"]
+        text, cut = R.only_confirmed(r, "The test reactor of 345 MW restarts in 2027.", ids, log, "company Test")
+        self.assertEqual((text, cut), ("The test reactor of 345 MW restarts in 2027.", 0))
+        self.assertEqual(ids, ["S1", "S2"])
+        self.assertTrue(any("added to its sources" in line for line in LOG))
+
+    def test_a_short_figure_needs_a_source_that_names_the_clause(self):
+        # a bare 20 is in many texts: only a source that also names two of the clause's own proper nouns may carry it
+        r = researcher(("https://test.invalid/a", "A page written for the test", "Testco restarts the Testville plant."),
+                       ("https://test.invalid/b", "An unrelated page written for the test", "A list of 20 things."),
+                       ("https://test.invalid/c", "A third page written for the test", "Testco signed a 20-year contract for Testville with Buyerco."))
+        ids = ["S1"]
+        text, cut = R.only_confirmed(r, "Testco restarts Testville under a 20-year contract with Buyerco.", ids, log, "company Testco")
+        self.assertEqual(cut, 0)
+        self.assertEqual(ids, ["S1", "S3"])
+        ids = ["S1"]
+        r2 = researcher(("https://test.invalid/a", "A page written for the test", "Testco restarts the Testville plant."),
+                        ("https://test.invalid/b", "An unrelated page written for the test", "A list of 20 things."))
+        text, cut = R.only_confirmed(r2, "Testco restarts Testville under a 20-year contract with Buyerco.", ids, log, "company Testco")
+        self.assertEqual((text, cut, ids), ("", 1, ["S1"]))
+
+    def test_a_names_own_number_is_not_a_figure(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "Testco restarts the Testville plant."))
+        text, cut = R.only_confirmed(r, "Testco restarts Testville Unit 1 and plans Hermes 2.", ["S1"], log, "company Testco")
+        self.assertEqual((text, cut), ("Testco restarts Testville Unit 1 and plans Hermes 2.", 0))
+        # a count is still a figure: a word that is no name, or a unit after the number
+        for t in ("Testco added 12 reactors.", "Since 14 months the plant waits.", "Testco holds Testville 12 percent."):
+            self.assertEqual(R.only_confirmed(r, t, ["S1"], log, "company Testco"), ("", 1), t)
+
+    def test_an_iso_date_is_checked_as_a_source_writes_it(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The test reactor reached criticality on June 4, 2026."))
+        text, cut = R.only_confirmed(r, "The test reactor reached criticality on 2026-06-04.", ["S1"], log, "company Test")
+        self.assertEqual(cut, 0)
+        text, cut = R.only_confirmed(r, "The test reactor reached criticality on 2026-07-09.", ["S1"], log, "company Test")
+        self.assertEqual((text, cut), ("", 1))
+
+
+class Forbidden(unittest.TestCase):
+    """What the owner's bar forbids outright: a held grid's figure, a market size or forecast, the tool's own words."""
+
+    def setUp(self):
+        del LOG[:]
+        self.r = researcher(("https://test.invalid/a", "A page written for the test",
+                             "PJM peak load was 152,177 MW. ERCOT peak load was 85,000 MW. The test market is USD 2.24 billion in 2025 and USD 3.95 billion by 2032. "
+                             "FERC acted on PJM's filing on October 9, 2026. The test share was 19% in 2024."))
+
+    def test_no_figure_of_a_held_grid(self):
+        text, cut = R.only_confirmed(self.r, "PJM peak load was 152,177 MW. ERCOT peak load was 85,000 MW.", ["S1"], log, "trend 1 fact")
+        self.assertEqual((text, cut), ("ERCOT peak load was 85,000 MW.", 1))
+        self.assertTrue(any("held for a license (PJM)" in line for line in LOG))
+        for grid in ("MISO", "NYISO", "ISO-NE", "ISO New England", "SPP", "Southwest Power Pool"):
+            self.assertEqual(R.only_confirmed(self.r, f"{grid} peak load was 152,177 MW.", ["S1"], log, "x"), ("", 1), grid)
+        # what is said of a held grid without a measured quantity stays
+        kept, cut = R.only_confirmed(self.r, "FERC acted on PJM's filing on October 9, 2026.", ["S1"], log, "x")
+        self.assertEqual((kept, cut), ("FERC acted on PJM's filing on October 9, 2026.", 0))
+
+    def test_no_series_of_a_held_grid_is_offered(self):
+        for entry in ("erw:eia411_capacity_margins_annual|eia411:pjm|summer_peak_load summer peak load, pjm", "erw:x|miso:hub|price", "erw:x|nyiso:zone_j|lmp", "erw:x|isone:hub|lmp", "erw:x|spp:north|lmp"):
+            self.assertTrue(R.HELD_SERIES.search(entry), entry)
+        for entry in ("erw:x|ercot:hb_north|lmp", "erw:x|caiso:np15|lmp", "erw:nuclear_fleet_status|nuclear_fleet:US|reactors", "erw:x|eia:us|dispatchable"):
+            self.assertFalse(R.HELD_SERIES.search(entry), entry)
+
+    def test_no_market_size_or_forecast(self):
+        for t in ("Growth forecasts such as USD 2.24 billion in 2025 to USD 3.95 billion by 2032 come from market research firms.",
+                  "The test market size was USD 2.24 billion in 2025.", "The market is projected to reach USD 3.95 billion by 2032.",
+                  "The segment grows at a CAGR of 19%."):
+            self.assertEqual(R.only_confirmed(self.r, t, ["S1"], log, "risk"), ("", 1), t)
+        self.assertEqual(R.only_confirmed(self.r, "The test share was 19% in 2024.", ["S1"], log, "risk")[1], 0)
+
+    def test_the_tools_own_words_are_not_written(self):
+        text, cut = R.only_confirmed(self.r, "The test share was 19% in 2024. The passages report that the test share was 19% in 2024.", ["S1"], log, "trend 1 fact")
+        self.assertEqual((text, cut), ("The test share was 19% in 2024. The test share was 19% in 2024.", 0))
+
+    def test_a_date_in_a_sentence_is_in_words(self):
+        self.assertEqual(R.iso_in_words("EPA published it on 2026-10-29; comments close 2026-12."), "EPA published it on 29 October 2026; comments close December 2026.")
+        self.assertEqual(R.iso_in_words("Docket 2026-22082 and the span 2019-2024 stay."), "Docket 2026-22082 and the span 2019-2024 stay.")
+        text, _ = R.only_confirmed(self.r, "FERC acted on PJM's filing on 2026-10-09.", ["S1"], log, "x")
+        self.assertEqual(text, "FERC acted on PJM's filing on 9 October 2026.")
+
+    def test_an_amount_in_one_form(self):
+        for amount, currency, want in (("$1.52 billion", "USD", "1.52 billion USD"), ("$370M", "USD", "370 million USD"), ("$1B USD", "USD", "1 billion USD"),
+                                       ("approximately $850 million", "USD", "approximately 850 million USD"), ("12", "USD million", "12 USD million"),
+                                       ("40 million", "EUR", "40 million EUR"), ("not disclosed", "USD", ""), ("$5,261,685", "", "5,261,685 USD")):
+            self.assertEqual(R.amount_words(amount, currency), want, amount)
+
+    def test_a_series_that_ended_years_ago_is_not_drawn(self):
+        s = {"points": [["2010", 1.0], ["2016", 2.0]]}
+        self.assertEqual(R.STALE_YEARS, 3)
+        self.assertEqual(R.ends_before(s, dt.date(2026, 12, 6)), 2016)
+        self.assertEqual(R.ends_before({"points": [["2023-06-01", 2.0]]}, dt.date(2026, 12, 6)), 2023)
+        self.assertIsNone(R.ends_before({"points": [["2024", 2.0], ["2025", None]]}, dt.date(2026, 12, 6)))
+
+    def test_sellers_of_market_reports_are_never_a_source(self):
+        B = R.tb.blocked_host
+        for url in ("https://www.verishkainfo.com/reports/energy-power/enhanced-geothermal-systems", "https://www.cheddarflow.com/blog/x/",
+                    "https://example-research.com/reports/methane-detection", "https://unknown-seller.io/industry-reports/gets-market-size-2032"):
+            self.assertTrue(B(url), url)
+        for url in ("https://www.nlr.gov/geothermal/2025-us-geothermal-market-report", "https://www.energy.gov/hgeo/geothermal/hidden-systems",
+                    "https://www.canarymedia.com/articles/geothermal/geothermal-needs-better-tools-hephae", "https://emp.lbl.gov/reports/queued-up",
+                    "https://fervoenergy.com/fervo-energy-announces-pricing-of-its-upsized-initial-public-offering/"):
+            self.assertEqual(B(url), "", url)
+
+
+class Dates(unittest.TestCase):
+    def test_a_date_at_the_sources_precision(self):
+        r = researcher(("https://test.invalid/a", "A page written for the test", "The loan closed in September 2024. A second closed on March 17, 2025."))
+        self.assertEqual(R.date_as_sourced(r, "2024-09-01", ["S1"]), "2024-09")
+        self.assertEqual(R.date_as_sourced(r, "2025-03-17", ["S1"]), "2025-03-17")
+        self.assertEqual(R.date_as_sourced(r, "2025-11-02", ["S1"]), "2025")
+        self.assertEqual(R.date_as_sourced(r, "2023-01", ["S1"]), "")
+        self.assertEqual(R.date_as_sourced(r, "last spring", ["S1"]), "")
+
+    def test_the_last_twelve_months(self):
+        today = dt.date(2026, 12, 6)
+        for date, want in (("2026-12-06", True), ("2025-12", True), ("2025-12-01", True), ("2025-11-30", False), ("2025", False), ("2026", True),
+                           ("2026-12-07", False), ("2027-01", False), ("2026-13", False), ("soon", False), ("", False)):
+            self.assertEqual(R.in_last_year(date, today), want, date)
+
+
+class Describe(unittest.TestCase):
+    BASE = {"title": "a test series", "unit": "MWh", "source": "written for the test"}
+
+    def test_a_monthly_series_is_compared_with_a_year_earlier(self):
+        pts = [[f"2025-{m:02d}", 100.0 + m] for m in range(1, 13)] + [[f"2026-{m:02d}", 110.0 + m] for m in range(1, 10)]
+        text = SR.describe(dict(self.BASE, points=pts))
+        self.assertIn("change from a year earlier, 2025-09 to 2026-09", text)
+        self.assertNotIn("change from the period before", text)
+        self.assertIn("highest value 119 in 2026-09; lowest value 101 in 2025-01", text)
+        january = SR.describe(dict(self.BASE, points=pts[:13]))
+        self.assertIn("change from a year earlier, 2025-01 to 2026-01", january)
+        self.assertNotIn("change from the period before", january)
+
+    def test_an_annual_series_is_compared_with_the_year_before_and_its_peak(self):
+        text = SR.describe(dict(self.BASE, points=[["2021", 50.0], ["2022", 80.0], ["2023", 60.0], ["2024", 66.0]]))
+        self.assertIn("change from the period before, 2023 to 2024: 10% (10.0%), a difference of 6", text)
+        self.assertIn("change since the highest value, 2022 to 2024: -18% (-17.5%)", text)
+        self.assertNotIn("change from a year earlier", text)      # for an annual series that is the period before, said once
+
+
+class TableAbout(unittest.TestCase):
+    def test_the_tables_own_first_line(self):
+        old = R.TABLE_DIR
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "test_table.csv"), "w", encoding="utf-8") as f:
+                f.write("# Energy Research Warehouse (ERW): a test publisher, things bought by test owners, written for the test (session 904)\n# Shape: series\nentity,variable,ts_utc,value\n")
+            with open(os.path.join(d, "bare.csv"), "w", encoding="utf-8") as f:
+                f.write("entity,variable,ts_utc,value\n")
+            R.TABLE_DIR = d
+            try:
+                self.assertEqual(R.table_about("test_table"), "a test publisher, things bought by test owners, written for the test")
+                self.assertEqual(R.table_about("bare"), "")
+                self.assertEqual(R.table_about("no_such_table"), "")
+            finally:
+                R.TABLE_DIR = old
+
+
+class Report(unittest.TestCase):
+    """market_report on stand-in answers: what a reviewer's report holds and what is left out."""
+
+    PAGE = ("https://test.invalid/a", "A page written for the test",
+            "2 kinds; 2025; 12 million; written for the test. Testco Private raised a Series B of USD 40 million in March 2026. "
+            "Listed Testco trades on an exchange. The test rule was finalized in June 2026. The test pilot began in 2019.")
+
+    def build(self, drawn=(1, 2, 3)):
+        r = researcher(self.PAGE)
+        m1 = T.json.loads(T.json.dumps(T.M1))
+        m1["timing"]["changed"] = [{"date": "2026-06-15", "what": "The test rule was finalized.", "sources": ["S1"]},
+                                   {"date": "2019-01", "what": "The test pilot began.", "sources": ["S1"]},
+                                   {"date": "2026-08", "what": "A test plant of 9,999 MW opened.", "sources": ["S1"]}]
+        m1["open_questions"] = [{"question": "Will the test rule hold?", "why_open": "The page written for the test does not say.", "sources": ["S1"]},
+                                {"question": "", "why_open": "dropped", "sources": ["S1"]}]
+        m2 = T.json.loads(T.json.dumps(T.M2))
+        m2["incumbents"]["players"] = [
+            {"name": "Listed Testco", "kind": "utility", "ticker": "", "status": "Public", "latest_round": "Series C of USD 77 million", "latest_round_sources": ["S1"],
+             "metric": "Role in the niche", "value": "trades on an exchange, written for the test", "as_of": "", "sources": ["S1"]},
+            {"name": "Testco Private", "kind": "developer", "ticker": "not a ticker", "status": "Private", "latest_round": "Series B of USD 40 million in March 2026",
+             "latest_round_sources": ["S1"], "metric": "Role in the niche", "value": "written for the test", "as_of": "", "sources": ["S1"]},
+            {"name": "Quiet Testco", "kind": "developer", "ticker": "", "status": "Private", "latest_round": "Series A of USD 555 million", "latest_round_sources": ["S1"],
+             "metric": "Role in the niche", "value": "written for the test", "as_of": "", "sources": ["S1"]},
+            {"name": "Unsourced Testco", "kind": "developer", "ticker": "", "status": "Private", "latest_round": "", "latest_round_sources": [],
+             "metric": "Role in the niche", "value": "runs 4,321 wells", "as_of": "", "sources": ["S1"]}]
+        series = {n: T.json.loads(T.json.dumps(T.SERIES)) for n in drawn}
+        ids = {n: "eia:generation:GEO" for n in drawn}
+        facts = {n: "US geothermal generation was 16,500 thousand MWh in 2023." for n in range(1, 6)}
+        w = {"timing": "The market is being installed.", "capital": "A grant of 12 million.", "incumbents": "The companies are test companies."}
+        import pandas as pd
+        del LOG[:]
+        report = R.market_report("Test niche", "", "US", r, m1, m2, series, ids, facts, w, {"fact": "", "actions": []}, pd.DataFrame(), log)
+        return report
+
+    def test_only_drawn_trends_when_three_are_drawn(self):
+        report = self.build(drawn=(1, 3, 5))
+        self.assertEqual(R.MIN_DRAWN, 3)
+        self.assertEqual(len(report["trends"]), 3)
+        self.assertTrue(all(t.get("series") for t in report["trends"]))
+        self.assertEqual([t["n"] for t in report["trends"]], [1, 2, 3])
+        two = self.build(drawn=(1, 2))
+        self.assertEqual(len(two["trends"]), 5)      # under three drawn, every trend stays (the page says which have no series)
+
+    def test_companies_status_and_round(self):
+        players = {p["name"]: p for p in self.build()["incumbents"]["players"]}
+        self.assertEqual(sorted(players), ["Listed Testco", "Quiet Testco", "Testco Private"])      # the unsourced line is left out
+        self.assertEqual(players["Testco Private"]["status"], "Private")
+        self.assertEqual(players["Testco Private"]["ticker"], "")
+        self.assertIn("Series B of USD 40 million", str(players["Testco Private"]["round"]))
+        self.assertEqual(players["Quiet Testco"]["round"]["missing"], "not_confirmed")      # a round whose amount no passage holds is not written
+        self.assertNotIn("555", T.json.dumps(players["Quiet Testco"]))
+
+    def test_the_last_twelve_months_and_the_open_questions(self):
+        report = self.build()
+        changed = report["timing"]["changed"]
+        self.assertEqual([c["date"] for c in changed], ["2026-06"])      # the day is not in the passage; 2019 is not the last twelve months; 9,999 is in no passage
+        self.assertEqual(changed[0]["text"]["text"], "The test rule was finalized.")
+        self.assertEqual([q["question"] for q in report["open_questions"]], ["Will the test rule hold?"])
+        self.assertEqual(report["open_questions"][0]["why"]["sources"], ["S1"])
+        self.assertNotIn("(not confirmed", T.json.dumps(report))
+
+
+class Prompts(unittest.TestCase):
+    def test_the_prompts_ask_for_what_the_bar_names(self):
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            text = f.read()
+        for words in ("never with the period just before it", "never the word \\\"incumbents\\\"", "Pick at most ten", "never two notices of the same docket",
+                      "No sentence of yours names a source", "Never guess a status or a round", "last twelve months"):
+            self.assertIn(words, text, words)
+        self.assertLessEqual(round(sum(R.MARKET_USD.values()), 2), R.RUN_USD)
+        self.assertEqual(list(R.MARKET_USD), list(R.MARKET_STAGES))
+        self.assertIn("market research companies", R.MARKET_STAGES)
+
+
+if __name__ == "__main__":
+    unittest.main()
