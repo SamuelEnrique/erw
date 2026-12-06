@@ -287,10 +287,8 @@ export async function GridYesterday({ code }: { code: string }) {
 /** Session 237: "Generation mix, as a table", every region's day side by side, as the page had it. */
 export async function MixTable() {
   const yesterday = conditionsDay();
+  const results = await Promise.all(BAS.map((b) => loadConditions(b, yesterday)));
   const reviewer = !(await internalRequest());
-  // chain 800, session 14000: a reviewer's table holds no held grid's row (PJM, MISO, NYISO, ISO-NE), as the picker above
-  // (HELD_GRID) already leaves them out; the internal view keeps all eight
-  const results = await Promise.all((reviewer ? BAS.filter((b) => !HELD_GRID.test(b.code)) : BAS).map((b) => loadConditions(b, yesterday)));
   const cols = groupsFor(FUELS, reviewer);   // session 13090 (LA15): no Storage column for a reviewer, its share in Other
   return (
       <Section title="Generation mix, as a table" id="mix-table">
