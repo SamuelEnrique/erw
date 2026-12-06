@@ -67,6 +67,8 @@ class Start(unittest.TestCase):
         self.assertIn("if (!f) return <>{fallback}</>;", self.finding)
         self.assertIn('data-start-finding="grid"', self.page)
         self.assertIn('import "@/components/research/motion/motion.css";', self.page)
+        # the mockup "Start": the finding's sentence is read before its chart
+        self.assertLess(self.finding.index('data-start-finding-sentence="1"'), self.finding.index("<Stage key={f.id} f={f} />"))
 
     def test_five_tools_each_with_a_live_figure(self):
         rows = re.findall(r'<Row id="(\w+)" href="([^"]+)" title="([^"]+)"', self.page)

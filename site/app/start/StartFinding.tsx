@@ -22,8 +22,9 @@ export function StartFinding({ approved, built, fallback }: { approved: Finding[
     <section className="flex flex-col gap-3" aria-labelledby="start-finding" data-start-finding={f.id} data-start-finding-date={f.date}>
       {/* the Stage draws the finding's own title, its chart and its source line, as on Research */}
       <h2 id="start-finding" className={H2}>{isToday ? "Today's finding" : `The finding of ${dayWords(f.date)}`}</h2>
+      {/* session 14000 (the mockup "Start"): the finding's sentence, its figure in words, is read before the chart */}
+      <p className="m-0 max-w-[68ch] font-serif text-lg font-semibold leading-snug text-ink" data-start-finding-sentence="1">{f.sentence}</p>
       <Stage key={f.id} f={f} />
-      <p className="m-0 max-w-[68ch] text-base" data-start-finding-sentence="1">{f.sentence}</p>
       <p className="m-0 text-xs text-muted">
         Table {f.table.join(", ")}, from {f.publisher}. <Link href="/research">Open Research</Link>
       </p>
