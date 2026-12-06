@@ -84,8 +84,7 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com",
                  # session 14500 (the runs of 6 December): a seller of market reports the list did not hold, an options-flow
                  # site's blog and company-profile aggregators, each cited for a funding round or a company's status
-                 "verishkainfo.com", "cheddarflow.com", "geothermalinsider.com", "discoveryalert.com", "cbinsights.com",
-                 "tracxn.com", "craft.co", "zoominfo.com", "growjo.com", "owler.com", "dealroom.co")
+                 "verishkainfo.com", "cheddarflow.com", "geothermalinsider.com", "discoveryalert.com")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
