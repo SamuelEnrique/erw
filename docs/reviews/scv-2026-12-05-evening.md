@@ -1,0 +1,98 @@
+# For Samuel, 5 December evening: the pages to the mockups (a 30-minute read)
+
+Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are a reviewer's first screen at 1280 px, from local builds with the reviewer link on (before: main at 17:50 PST; after: the branch as gated). Your earlier page, [`scv-2026-12-04.md`](scv-2026-12-04.md), still holds the reviewer link's steps.
+
+## Where it stands
+
+- L27 landed (`bc53ce78a`, deployed 19:17 PST): `/start`, the counts, the six-item menu, Research, Grid Mix, findings 1 to 14, question 15, questions 13, 16, 18.
+- L27's snapshot of the 29 live pages: 348 differences, all one change, expected: the menu in the HTML every browser first receives (12 lines a page) is now the reviewer's six links, where it was the filtered dropdowns; since session 12210 that HTML always carries the reviewer's menu, so no battery or game name is in it. A visitor's browser shows no menu link, before and after (checked on `/demos` and `/`).
+- L28 (gating since 18:56 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title.
+- The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
+- Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
+
+## Done on your word tonight
+
+- Findings 1 to 14 approved. The seven for 18 to 24 December are not in the file and stay unapproved. `/research` and `/start` pick the day's finding by Pacific date: on 5 December, "U.S. LNG exports as a share of dry gas production".
+- Question 15: "Transmission and interconnection software" is off a reviewer's Thesis showcase and shut at its own address to a reviewer; the internal view keeps it. A reviewer sees one report, nuclear restarts.
+- Defaults applied: 13 (`/start` and `/ask` say 15 questions a day, the count the server enforces); 16 (a held grid's Network panel says "for ERCOT, CAISO and SPP" to a reviewer); 18 ("Datacenters" in the tab, the method notes' titles, the All grids CSV heads and two Research cards).
+
+## Start (`/start`)
+
+- Before / after: ![before](scv-2026-12-05-evening/start_before.jpg) ![after](scv-2026-12-05-evening/start_after.jpg)
+- Changed: one answer first (grid, size, Show: the same three figures Datacenters gives for that load), then today's finding with its chart, then the five tools as a table, one live figure each.
+- Counts lead with STATUS.md: 200,449,841 rows, 718 tables; 601 tables and 176,100,660 rows public. Then the site: 84 tables with public rows, 19,667,701 rows. Your "200M+ rows" matches.
+
+Questions (the default holds if you say nothing):
+1. "Public" on the warehouse line is STATUS.md's word (601 tables); the site's line says "84 tables with public rows". Keep both? Default: yes.
+2. The Research row shows findings shown so far ("2 findings"), not one finding's figure as in the mockup: a finding's file has no single headline field. Keep? Default: yes.
+3. The Thesis Builder row shows "24 sources" (the nuclear report), not the mockup's "3 to 5 minutes", a typed expectation. Keep? Default: yes.
+4. The finding's chart plays once as it scrolls into view, as on Research. Keep? Default: yes.
+
+## Thesis Builder (`/thesis`)
+
+- Before / after: ![before](scv-2026-12-05-evening/thesis_before.jpg) ![after](scv-2026-12-05-evening/thesis_after.jpg)
+- Changed: leads with "3 to 5 minutes a report" and "7 tabs, each cited", then the table "What a report holds" (from the page's stage list), then the one finished report.
+
+Questions:
+1. Show "USD a run" beside the minutes, as the mockup does? Default: no; the cost stays on the report card.
+2. "Where it comes from" keeps the page's words ("EIA data", "Web sources"), not the mockup's. Keep? Default: yes.
+
+## About (`/about`)
+
+- Before / after: ![before](scv-2026-12-05-evening/about_before.jpg) ![after](scv-2026-12-05-evening/about_after.jpg)
+- Changed: the warehouse's counts lead; the site's four counts are their second line. About, Data and methods, Terms beside the title. The three grids' raw rows are one short table (full tables fold under it); "Where it comes from" and "Who is behind it" are one section; the glossary folds. 749 visible words to 556.
+
+## Data and methods (`/data`)
+
+- Before / after: ![before](scv-2026-12-05-evening/data_before.jpg) ![after](scv-2026-12-05-evening/data_after.jpg)
+- Changed: the counts under the title; every long list (all tables, publishers, Python/Stata/R, the data standard) folds under one row. 3,320 visible words to 378; every row and source is inside its fold.
+
+Questions:
+1. Keep the "On this page" link row now that its sections fold? Default: yes.
+
+## Ask (`/ask`)
+
+- Before / after: ![before](scv-2026-12-05-evening/ask_before.jpg) ![after](scv-2026-12-05-evening/ask_after.jpg)
+- Changed: the question in a sand panel at the left with four starter questions (four more in a fold); the answer at the right; the hover's words became the fold "What Ask can answer, and what it cannot".
+
+Questions:
+1. Fill the first starter question into the box at first sight, as the mockup does? Default: no; the box stays empty with its placeholder.
+2. The limit line says "Up to 15 questions a day", not the mockup's "on this link" (the 15 is per address, for everyone). Keep? Default: yes.
+
+## Research (`/research`)
+
+- Before / after: ![before](scv-2026-12-05-evening/research_before.jpg) ![after](scv-2026-12-05-evening/research_after.jpg)
+- Changed: today's finding leads with its latest value large (14.0% in 2025, with 2015 and 2024 beside it), its sentence, then the chart narrower. A chart with no single series over time leads with its sentence alone.
+
+Questions:
+1. Lead with the chart's latest value as the large figure? Default: yes.
+
+## Grid Mix (`/grid?view=mix`)
+
+- Before / after: ![before](scv-2026-12-05-evening/gridmix_before.jpg) ![after](scv-2026-12-05-evening/gridmix_after.jpg)
+- Changed: demand large first, the same hour a week earlier and carbon intensity beside it; the five largest sources as bars; the opening paragraph folds under "About these figures". 945 words to 831.
+
+Questions:
+1. For the Lower 48, the week-earlier demand replaces "Net export: by grid" beside demand, as the mockup shows. Keep? Default: yes.
+
+## All grids (`/cost-of-power?view=allgrids`)
+
+- Before / after: ![before](scv-2026-12-05-evening/allgrids_before.jpg) ![after](scv-2026-12-05-evening/allgrids_after.jpg)
+- Changed: the counts are the headline (19 hubs and load zones priced, 3 of 7 grids, 48 rows); the count line folds; sort line and download under the table. Held grids' rows still read "license needed".
+- Not closed: the table is wider than the column, so the right-hand columns scroll (as before). The mockup's five columns would mean folding columns: left for your word.
+
+Questions:
+1. Fold the table to the mockup's five columns (the rest one click away)? Default: no, not before Sunday.
+
+## Datacenters (`/cost-of-power`), not on tonight's list
+
+- Its mockup ends after "What it costs" with four folds (assumptions, each month, Texas delivery, method). The page draws five more sections open below that (how often power was scarce, how clean, how soon, which option is better, what matters most): about 7,600 px at 1280.
+
+Questions:
+1. Fold those five sections under "What it costs", each a Fold that states its answer, as the mockup's folds do? Default: no, not before Sunday (it is the page with the most tests pinned to its layout).
+
+## Found, left as it is
+
+- SPP's Grid page shows "storage" once to a reviewer: the news outlet "Energy-Storage.news" in `datacenter_facilities`' source list, new in the live data. A publisher's name, as your question 20 (default keep).
+- A reviewer's Grid Mix "Generation mix, as a table" fold lists the held grids' EIA rows, as before tonight (your question 11, default keep).
+- The two siting cards' pictures on Research still print "What a datacenter pays" and an older run's figures; redrawing them is a data step not run tonight.
