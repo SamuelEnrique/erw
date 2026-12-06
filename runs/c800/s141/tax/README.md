@@ -74,7 +74,7 @@ See the session report lines in the chain's own report for the sha and the test 
    with or without the federal bonus; losses used as they arise or carried at the 80 percent limit (172(a)(2)); debt by
    the scenario's share or sized on contracted cash by a coverage target (sculpted or level, optional cap); augmentation
    capitalized or expensed. Outputs: NPV, IRR, payback, coverage, every year's lines, a grid of capex by adders by price.
-2. `site/scripts/test-battery-aftertax.mjs`: 43 checks, hand-worked; the page's own flows reproduced as a special case.
+2. `site/scripts/test-battery-aftertax.mjs`: 42 checks, hand-worked; the page's own flows reproduced as a special case.
 3. `tests/test_session14100.py`, `docs/methods/battery_after_tax.md`.
 4. `site/app/cost-of-power/battery/AfterTax.tsx`, drawn by `page.tsx` only when `internal` is true; `Scenarios.tsx`
    exports its `useBattery` hook (one word). Neither file is in the reviewer freeze list; the battery page is shut to a
