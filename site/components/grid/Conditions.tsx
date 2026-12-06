@@ -16,6 +16,7 @@ import { Fold } from "@/components/look";  // chain 800 (the Grid's look B, sess
 // reviewer, decided on the server (lib/reviewerfuels.ts, lib/internalview.ts); the late-day notes into a hover tip
 import { Tip } from "@/components/tool/ToolPage";
 import { internalRequest } from "@/lib/internalview";
+import { HELD_GRID } from "@/lib/reviewer";  // chain 800, session 14000: the mix table's rows for a reviewer
 import { foldedKey, groupsFor } from "@/lib/reviewerfuels";
 
 // Session 237: this file holds what app/grid/page.tsx ("Grid conditions", sessions 15 to 118) drew. The Grid tool is the
