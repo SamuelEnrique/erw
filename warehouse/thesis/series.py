@@ -755,4 +755,25 @@ def describe(s):
     if first[1]:
         ch = (last[1] - first[1]) / abs(first[1]) * 100
         extra = [f"change from {first[0]} to {last[0]}: {ch:.0f}% ({ch:.1f}%)", f"ratio {last[1] / first[1]:.1f}"]
+    # Session 14500 (6 December 2026): the changes a reader asks of a series first, so that the sentence may state them
+    # and the number check finds them: from the period before the latest, from the same period a year earlier (a
+    # series within the year), and since its highest value; and the highest and lowest values with their periods.
+    def change(a, b, words):
+        if a[1] and a[0] != b[0]:
+            c = (b[1] - a[1]) / abs(a[1]) * 100
+            extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}")
+    vals = [p for p in pts if p[1] is not None]
+    if len(vals) >= 3:
+        # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given
+        if str(vals[-2][0])[:4] != str(last[0])[:4]:
+            change(vals[-2], last, "change from the period before,")
+        ago = str(last[0])
+        ago = f"{int(ago[:4]) - 1}{ago[4:]}" if ago[:4].isdigit() else ""
+        year_ago = next((p for p in vals if str(p[0]) == ago), None)
+        if year_ago is not None and year_ago[0] != vals[-2][0]:
+            change(year_ago, last, "change from a year earlier,")
+        hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
+        extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
+        if hi[0] not in (first[0], last[0]):
+            change(hi, last, "change since the highest value,")
     return f"{s['title']} ({s['unit']}), {s['source']}: " + "; ".join(lines_ + extra) + f"; {len(pts)} values"

@@ -298,7 +298,9 @@ class FakeR(R.Careful):
         self.calls += 1
 
     def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None):
-        self.research_args = {"model": model, "erw_tools": erw_tools, "max_searches": max_searches, "prompt": prompt}
+        # session 14500: two research passes; research_args stays the market pass (the first), research_calls holds both
+        self.research_calls = getattr(self, "research_calls", []) + [{"model": model, "erw_tools": erw_tools, "max_searches": max_searches, "prompt": prompt}]
+        self.research_args = self.research_calls[0]
         self.source("https://test.invalid/a", "A page written for the test", cited="2 kinds; 2025; 12 million; written for the test")
         return "notes written for the test [S1]"
 
@@ -342,11 +344,17 @@ class MarketRun(unittest.TestCase):
         self.assertFalse(r.research_args["erw_tools"])
         self.assertIn("Do not search for lists of startups", r.research_args["prompt"])
         self.assertIn("never argues which company or approach will win", r.research_args["prompt"])
-        # chain 805: the trends' structure is written by the run's writer model (None: r.model), the rest by the small one
-        self.assertEqual(r.structure_models, [None, R.SMALL])
+        # session 14500: a second pass, on the small model too, asks for the companies' status and latest round, the last
+        # twelve months and the open questions; it builds no list of startups and reads no licensed database
+        self.assertEqual(len(r.research_calls), 2)
+        self.assertEqual(r.research_calls[1]["model"], R.SMALL)
+        self.assertIn("last twelve months", r.research_calls[1]["prompt"])
+        self.assertIn("Never guess a status or a round", r.research_calls[1]["prompt"])
+        # chain 805: the trends' structure is written by the run's writer model (None: r.model); session 14500: the rest too
+        self.assertEqual(r.structure_models, [None, None])
         models = [k["model"] for k in self.client.asked]
         self.assertEqual(models, [R.SMALL, "stand-in-sonnet"])                          # the pick on the small model, the writing on the run's
-        self.assertEqual(r.guarded, ["market research", "market structure", "market structure rest", "series pick", "market write"])
+        self.assertEqual(r.guarded, ["market research", "market research companies", "market structure", "market structure rest", "series pick", "market write"])
         self.assertEqual(request["companies"], [])
         self.assertIn("This run names no company", request["paste_text"])
         self.assertIn("erw-pitchbook-1", request["paste_text"])
@@ -391,7 +399,7 @@ class MarketRun(unittest.TestCase):
 
     def test_the_stages_fit_the_run_and_one_stops_before_it_starts(self):
         self.assertLessEqual(sum(R.MARKET_USD[k] for k in R.MARKET_STAGES), R.RUN_USD)
-        r = FakeR(self.client, cap=0.30)
+        r = FakeR(self.client, cap=0.20)      # session 14500: the market pass now reserves USD 0.30 (it was 0.45 under a cap of 0.30)
         with self.assertRaises(R.tb.Budget):
             R.execute_market(r, "20261009T070000Z-test02", "Geothermal mapping and sensing", "", "", lambda *_: None)
         self.assertEqual(r.guarded, ["market research"])
