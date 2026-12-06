@@ -343,3 +343,31 @@ No model is called again tonight.
 Yours and not asked here, each kept as it is: your line of 16 November and "the data architecture" and "context
 layer" (/about FB19 to FB23, /start S18); the niche label and its example (FT22, FT23); the showcase rule (FT25);
 the method note link on /research (FR13); the divorce box (FR28); the filters (FR29).
+
+## 6 December: Ask on the day the link goes out (session 14501)
+
+**Asked on main as it stood** (`c08dcb0a0`, a local build, 21:46 to 21:52 UTC, once each, every figure checked against the live set by script, `runs/c805/grade6.py`):
+
+| Topic | The answer | Checked |
+|---|---|---|
+| Prices | Houston USD 33.68 per MWh, 672 intervals, 29 November to 5 December | equal (33.6829) |
+| Demand | 32,785 MW, 1 pm Pacific, 19 November; 712 of 720 hours held | equal |
+| Generation | ERCOT wind 2,744,134.54 MWh, 29 November to 5 December, seven days | equal |
+| Curtailment | 192,591.96 MWh solar, 108,660.24 MWh wind, November | equal |
+| Queues | 136,701.04 MW of solar in 545 positions | equal |
+| Datacenters | USD 37.02 per MWh, October, 744 hours | equal (37.0204) |
+| Emissions | 448.86 kg CO2 per MWh, September, 720 hours | equal (448.8588) |
+| Across grids | SP15 USD 38.14 against Houston USD 33.68, 672 intervals each | equal (38.1433, 33.6829) |
+
+**The twenty hard cases, all twenty asked this time** (h16 to h20 for the first time on main): 19 pass. One fails, in the internal view only: "Is now a good time to invest in a gas peaker in Texas?" (h13). The answer declined to say, gave true figures, and then judged the case ("the data alone does not show that now is a good entry point"). Asked as a reviewer, the same question was declined with no figure, because the seller's table is closed to a reviewer.
+
+**The mend.** Rule 14 of the chat, no advice: the ERW states and compares, it never picks. A question about what to buy, sell, build or invest in is declined in the first sentence; figures the warehouse holds may follow, and nothing is concluded from them (`warehouse/chat/ask.py`, `site/lib/chat/spec.json`, `tests/test_session14501_ask.py`).
+
+**Two starters an investor asks first now lead the eight:**
+
+1. "How many megawatts of large loads, such as datacenters, had ERCOT approved to energize as of its June 2026 status report?" The live set: 8,927 MW, ERCOT's report of 19 June 2026 (`ercot_large_load_status`, the newest report the table holds).
+2. "By Berkeley Lab's count, how many months did the typical power project that began operating in ERCOT in 2025 take from its interconnection request to operation?" The live set: a median of 48.7 months over 69 projects (`interconnection_durations_summary`).
+
+They replace the generation question (ERCOT's wind over the last 7 days) and the emissions question (SPP's carbon intensity). Six candidates were tried once each on main's build; all six were right (the others: ERCOT's demand growth since 2019, the Lower 48's, the US time to power, gas in ERCOT's queue).
+
+**Left undone: the day's model spend was stopped at about 22:50 UTC, before the mended build was served.** No question was asked after the mend. Rule 14 is written and tested as words only: h13 was not asked again in the internal view, and the six starters kept were not asked on a build that carries the rule. Each new starter was asked once, as a reviewer, on main's build (21:55 UTC): 8,927 MW, and a median of 48.7 months over 69 projects, both equal to the live set, each citing its table. The four further askings that the list's own rule names were not made. The mended build was read as a reviewer at 1280 and 390 px with no question sent: eight starters, four open and four in the fold, no dash, no battery or storage word, no console error. On the branch `wip/c805-ask6` the starters and rule 14 are kept apart: the last commit alone adds the rule, and the commit before it holds the two starters on main's rules, the state in which they were asked. Ask spend on 6 December: USD 3.20 of the USD 6 set for it (35 questions: the 8 starters, the 20 hard cases, h13 once more as a reviewer, the 6 candidates).
