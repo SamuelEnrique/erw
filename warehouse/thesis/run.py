@@ -1705,6 +1705,10 @@ def no_second_figure(text, s, log, where):
             x = float(raw.replace(",", ""))
             places = len(raw.split(".")[1]) if "." in raw else 0
             after = sent[m.end():m.end() + 45].lower()
+            # the series' own value for an earlier period the sentence names ("down 2% from 10,000,000 SWU in 2020") is no
+            # second figure: the final round of 6 December lost two such sentences to this rule
+            if any(round(float(v), places) == x and str(p)[:4] in sent for p, v in pts[:-1]):
+                continue
             if x and abs(x - latest) / abs(latest) <= 0.05 and round(latest, places) != x and not re.match(r"\s*(?:million|billion|trillion|percent)", after) \
                     and ((unit and len(unit) > 1 and re.match(rf"\s*{re.escape(unit)}\b", after)) or any(re.search(rf"\b{w}", after) for w in nouns)):
                 twin = raw
@@ -1942,6 +1946,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         row = {"name": name, "kind": clean(p["kind"]), "ticker": ticker, "metric": clean(p["metric"]) or "Role in the niche",
                "value": C(p["value"], ids, f"company {name}"), "as_of": iso_of(p["as_of"]),
                "sources": ids, "status": status}
+        if not isinstance(row["value"], str):
+            # the final round of 6 December lost Centrus from an enrichment report this way (one figure, "up to 20%", in
+            # no cited passage): what the line says before its first figure stays, when that is a statement of its own
+            lead = re.split(r",?\s+(?:and|while|with|which|after|where)\s+(?=[^,;]*\d)|;\s*|\s*\(", _REMARK.sub("", clean(p["value"])), maxsplit=1)[0].strip(" ,")
+            if len(lead.split()) >= 4 and not re.search(r"\d", lead) and not NOT_SHOWN_TEXT.search(lead):
+                row["value"] = lead.rstrip(".") + "."
+                log(f"    company {name}: its line's figure is in no cited passage; the line is kept up to that figure: {row['value'][:100]!r}")
         if not isinstance(row["value"], str):
             log(f"    company {name}: nothing of its line is in a cited passage; the row is left out")
             continue

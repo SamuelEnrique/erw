@@ -286,6 +286,11 @@ class Writer(unittest.TestCase):
         kept = ("The median time from queue entry to operation was 65.3 months in 2025. The median project built in 2025 took 65 months "
                 "from interconnection request to commercial operation, against 38 months in 2015.")
         self.assertEqual(R.no_second_figure(kept, months, log, "trend 1 fact"), kept)      # the same figure, rounded, and one far from it
+        # the series' own value for an earlier year the sentence names is no second figure
+        origin = {"title": "enrichment foreign origin, United States", "unit": "SWU", "points": [["2020-01-01", 10000000.0], ["2024-01-01", 12300000.0], ["2025-01-01", 9800000.0]]}
+        own = ("US reactor owners bought 9,800,000 SWU of enrichment of foreign origin in 2025. Over five years the figure is down 2% from "
+               "10,000,000 SWU in 2020.")
+        self.assertEqual(R.no_second_figure(own, origin, log, "trend 1 fact"), own)
         swu = {"title": "enrichment price, United States", "unit": "USD/SWU", "points": [["2024-01-01", 97.66], ["2025-01-01", 108.7]]}
         other = "The enrichment price was USD 108.7 per SWU in 2025. DOE has awarded USD 2.7 billion in task orders, and 110 million came later."
         self.assertEqual(R.no_second_figure(other, swu, log, "trend 2 fact"), other)      # a figure of something else
