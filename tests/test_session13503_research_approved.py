@@ -42,7 +42,9 @@ class ApprovedOnly(unittest.TestCase):
         self.assertIn("{daily ? <Daily approved={approvedFindings()} built={todayPacific()} /> : null}", self.page)
         self.assertIn('{daily ? <a className="inline-block py-1" href="#finding">Today&apos;s finding</a> : null}', self.page)
         self.assertLess(self.page.index("const daily = "), self.page.index("return ("))
-        self.assertIn("lead={daily ? <>", self.page)
+        # session 14000 (look B, the mockup "Research"): with the daily part the lead folds into "Method" (methodFold)
+        self.assertIn("lead={daily ? undefined : <>", self.page)
+        self.assertIn("const methodFold = daily ? (", self.page)
         self.assertIn("The findings library: questions put to the warehouse", self.page)
 
     def test_the_library_is_drawn_for_every_reader_and_first_without_the_daily_part(self):
