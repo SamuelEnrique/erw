@@ -23,35 +23,30 @@ class LookB(unittest.TestCase):
     def test_the_counts_are_one_sentence_and_still_read(self):
         self.assertNotIn("<dl className=\"mb-6 grid", self.page)   # the four boxes are gone
         self.assertNotIn("<Tip ", self.page)
-        for k in ("tables", "rows", "publishers", "refresh"):
-            self.assertIn(f'data-start-count="{k}">{{v.{k}}}</span>', self.page, k)
-        # each value is the cells' own expression, read from the catalogue and the registry, never typed
-        self.assertIn("Object.fromEntries(cells.map(([k, , value]) => [k, value] as const))", self.page)
+        # session 14000 (the mockup "Start"): the warehouse's counts lead (components/look/WarehouseCounts.tsx, from
+        # STATUS.md); the four site counts keep data-start-count, each with its tip, in the Fold at the foot
+        self.assertIn('data-start-count={k}>{value}</span>', self.page)
         self.assertIn('c ? c.tables.toLocaleString("en-US")', self.page)
-        sentence = re.search(r'data-start-counts="1">(.*?)</p>', self.page, flags=re.S).group(1)
-        words = re.sub(r"\{.*?\}", "", sentence)
-        self.assertIsNone(re.search(r"\d", words), words)
+        self.assertIn("<WarehouseCounts status={DOCS.warehouse_status}", self.page)
 
     def test_no_tip_word_is_lost(self):
         # the tips' words stand in the Fold at the foot, from the same cells
         self.assertIn('<Fold label="How these are counted">', self.page)
-        self.assertIn("{cells.map(([k, label, , tip]) => (", self.page)
+        self.assertIn("{cells.map(([k, label, value, tip]) => (", self.page)   # session 14000: the value beside its label
         self.assertIn("<dd>{tip}</dd>", self.page)
         for words in ("(the catalogue on Data and methods)", "(the source registry on Terms)", "The latest time a table on the site was loaded."):
             self.assertIn(words, self.page)
 
     def test_two_wide_doors_then_a_ruled_list_each_with_its_steps_folded(self):
-        self.assertIn('const WIDE = ["grid", "datacenters"];', self.page)
-        self.assertIn('data-start-wide="1"', self.page)
-        self.assertIn('data-start-rest="1"', self.page)
+        # session 14000 (the mockup "Start"): the doors became the five tools' table; every door's line and three steps
+        # stand in one Fold at the foot, so nothing a reader reached is lost
         self.assertIn('<Fold label="Try this"', self.page)
+        self.assertIn("{DOORS.map((d) => <Steps key={d.id} d={d} />)}", self.page)
         self.assertNotIn("uppercase", self.page)
-        self.assertIn('import { Fold } from "@/components/look";', self.page)
-        # a door title in the smaller list is a brand h2 unless its classes carry ! (tokens.css stands outside the layers)
-        self.assertIn("font-sans! text-sm! font-medium!", self.page)
+        self.assertIn('data-start-tools="1"', self.page)
 
     def test_first_visit_cuts(self):
-        self.assertIn('className="underline decoration-1 underline-offset-2">{d.title}</Link>', self.page)  # S2
+        self.assertIn('<Link href={d.href}>{d.title}</Link>', self.page)  # S2 (session 14000: a link in the Fold's text)
         self.assertIn('title: { absolute: "Energy Research Warehouse" }', self.page)                          # S3
         self.assertIn('line: "What a datacenter pays for power, grid by grid.",', self.lib)                   # S4
         self.assertIn('["refresh", "Last updated",', self.page)                                               # S12

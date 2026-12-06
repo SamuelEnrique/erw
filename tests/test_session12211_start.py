@@ -101,9 +101,9 @@ class Limits(unittest.TestCase):
         # drawn under the doors, after the four counts
         # session 13030 (look B, Samuel's choice of 5 December 2026): the doors are drawn as two wide ones and a ruled
         # list of the rest (wide.map, rest.map, both filtered from DOORS), no longer by one DOORS.map; the line follows the last
-        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("rest.map"))
-        self.assertGreater(page.index("rest.map"), page.index("wide.map"))
-        self.assertIn("DOORS.filter", page)
+        # session 14000 (the mockup "Start"): the line closes the page, after the tools' table and the doors' steps
+        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("DOORS.map"))
+        self.assertGreater(page.index("DOORS.map"), page.index('data-start-tools="1"'))
 
 
 class OtherDoors(unittest.TestCase):
