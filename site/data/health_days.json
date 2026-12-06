@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-05T17:37Z",
+ "written": "2026-12-06T17:00Z",
  "green_days": 0,
- "counted_to": "2026-12-04",
+ "counted_to": "2026-12-05",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -5593,6 +5593,115 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 81 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-05": {
+   "rows": 799,
+   "failed": 5,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 485,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "daily prices": {
+     "ok": 34,
+     "skipped": 11,
+     "retried": 1,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 6,
+     "retried": 0,
+     "failed": 0,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 131,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 4,
+     "runs": 139
+    },
+    "local:lab-desktop": {
+     "ok": 11,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 11
+    },
+    "local:portable-laptop": {
+     "ok": 18,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 18
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-05T04:26",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_datacenter_page",
+     "reason": "TypeError: argument of type 'int' is not a container or iterable"
+    },
+    {
+     "at": "2026-12-05T05:49",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_findings_recompute",
+     "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Shared\\\\Documents\\\\erw\\\\site\\\\data\\\\findings\\\\findings.json'"
+    },
+    {
+     "at": "2026-12-05T06:18",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_replication",
+     "reason": "dm_datacenter_page did not finish; the group was put back as committed"
+    },
+    {
+     "at": "2026-12-05T06:52",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 3 failing tests: test_audit_storage_7.EnergyNotPower.test_battery_power_is_below_solar_power_on_the_grids_held, test_predict.TheLongerBacktest.test_years_add_up_and_the_method_is"
+    },
+    {
+     "at": "2026-12-05T15:35",
+     "workflow": "daily prices",
+     "step": "supply_page",
+     "reason": "FileNotFoundError: caiso_fuel_supply_history is not in /home/runner/work/erw/erw/warehouse/output: California's gas burn on CAISO's own supply throughout needs it"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-05T15:39",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-05T15:43",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 82 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-05T18:36",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 82 days old (limit 28)"
     }
    ]
   }
