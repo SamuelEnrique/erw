@@ -8,7 +8,7 @@ Chain 800, session 14000, one window on the desktop from 17:45 PST. Pictures are
 - L27's snapshot of the 29 live pages: 348 differences, all one change, expected: the menu in the HTML every browser first receives (12 lines a page) is now the reviewer's six links, where it was the filtered dropdowns; since session 12210 that HTML always carries the reviewer's menu, so no battery or game name is in it. A visitor's browser shows no menu link, before and after (checked on `/demos` and `/`).
 - L28 landed (`1942a9a89`, deployed 20:22 PST): Thesis, About, Data, Ask, All grids; the menu in ink; one more question 18 title. Snapshot of the 29 live pages: no difference.
 - L29 landed (`382aadb61`, deployed 21:00 PST): Research tabs and library, Grid Mix navigation. Snapshot of the 29 live pages: no difference.
-- L30 (gated, every check passed; pushed 21:11 PST): Thesis closing folds, the Data page's "What Datacenters reads" table.
+- L30 landed (`46d8989c4`, deployed 21:42 PST): Thesis closing folds, the Data page's "What Datacenters reads" table. Snapshot of the 29 live pages: no difference.
 - L31 (gating since 21:20 PST): `/start` finding sentence first and the newest demand hour; `/ask` stored answer.
 - The site stays private; the reviewer link stays off. No figure changed: every page computes what it did. Nothing is lost: what left the first screen folds.
 - Reviewer walk on the combined build: the menu reads Grid, Datacenters, Ask, Research, Thesis Builder, About on every page; `/about` and `/data` now show no held-grid or storage word at first sight.
