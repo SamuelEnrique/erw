@@ -30,7 +30,8 @@ class ThesisWords(unittest.TestCase):
         self.assertIn("Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.", start)
         self.assertIn("export const THESIS_REVIEW_CAP: number | null = null;", start)
         form = src("site", "components", "thesis", "RunForm.tsx")
-        self.assertIn('import { runBoxLine } from "@/lib/thesis/runwords";', form)
+        # session 14000 (look B): the fold's short count (runBoxValue) is read from the same module
+        self.assertIn('import { runBoxLine, runBoxValue } from "@/lib/thesis/runwords";', form)
         self.assertIn("runBoxLine({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })", form)
         # the old words typed in the form are gone from it (they live in runwords.ts)
         self.assertNotIn("runs left with this link", form)
@@ -45,7 +46,7 @@ class ThesisWords(unittest.TestCase):
         r = subprocess.run([node, "--no-warnings", "--import", "./scripts/alias-register.mjs", "scripts/test-thesis-runwords.mjs"],
                            cwd=SITE, capture_output=True, text=True, timeout=120)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertIn("5 tests passed", r.stdout)
+        self.assertIn("6 tests passed", r.stdout)   # session 14000: the fold's short count (runBoxValue) is the sixth
 
 
 class GridByGrid(unittest.TestCase):

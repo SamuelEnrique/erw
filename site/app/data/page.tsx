@@ -8,6 +8,8 @@ import { Section } from "@/components/Section";
 import { catalogue } from "@/lib/data";
 import { open } from "@/lib/about";  // session 12410 (M3, S1): the one count of tables with public rows
 import { counts } from "@/lib/about";  // session 14000: the site's counts under the warehouse's, as /about and /start count
+import { lineage } from "@/lib/about";  // session 14000 (look B, the mockup "Data"): the tables Datacenters reads, as /about's map names them
+import { PAGES } from "@/lib/pages";
 import { tableListed } from "@/lib/about";  // session 12410 (window 1's reviewer walk): the battery tool's own tables, not listed; session 13520 (LB51): the battery, storage and shoulder tables too
 import { count, day, utc } from "@/lib/format";
 import { DOCS, render } from "@/lib/markdown";
@@ -54,6 +56,23 @@ function rowStatus(r: { table_name: string; license: string }): string {
   if (refusal(r.table_name)) return verdictOf(r.table_name);
   return r.license;
 }
+
+/** Session 14000 (look B, the mockup "Data"): a source's report as the table "What Datacenters reads" writes it: the
+ * registry's words without the builder's brackets (plainReport) and without the repository path in parentheses, which the
+ * Kind cell links as the method note instead. */
+function readsReport(r: string): string {
+  return plainReport(r).replace(/\s*\(docs\/[^)]*\)/g, "");
+}
+/** The method note a source's report names ("(docs/methods/cost_of_power.md)"), when the site holds it. */
+function readsMethod(r: string): string | null {
+  const m = r.match(/docs\/methods\/([a-z0-9_]+)\.md/);
+  return m && DOCS.methods[m[1]] ? m[1] : null;
+}
+const READS_COLUMNS: CostColumn[] = [
+  { key: "table", label: "Table" },
+  { key: "report", label: "Publisher and report" },
+  { key: "kind", label: "Kind" },
+];
 
 /** Chain 800, session 13012 (P8): what a reviewer's form of the page says where the install lines stand (they name the
  *  repository). Words for Samuel's ruling. */
@@ -113,6 +132,21 @@ export default async function Data() {
   const full = fullView();
   const gh = (file: string, words: string) => (full ? <a href={`${site.repository}/blob/main/${file}`}>{words}</a> : <code className="font-mono" data-repo-file={file}>{words}</code>);
   const refused = (table: string) => { const r = refusal(table); return r && !full ? withoutRepoText(r) : r; };
+  // session 14000 (look B, the mockup "Data"): the tables the Datacenters tool names (lib/pages.ts), as /about's lineage map
+  // reads them (lib/about.ts lineage: public, not held, no battery or storage name, a tool a reviewer may open), each with
+  // its publisher and report from the source registry (sources.csv) and its kind from the catalogue's derived flag
+  const dcTool = cat.ok ? lineage(PAGES, cat.data).tools.find((t) => t.href === "/cost-of-power") : undefined;
+  const dcRows: CostRow[] = dcTool && cat.ok ? dcTool.tables.map((name) => {
+    const r = cat.data.find((x) => x.table_name === name)!;
+    const src = DOCS.sources.find((x) => x.source === r.source_report);
+    const method = src ? readsMethod(src.report) : null;
+    const kind = r.derived === "yes" ? "Derived" : "Source";
+    return { key: name, cells: {
+      table: <a href={`#${name}`} className="font-mono text-[13px] font-normal">{name}</a>,
+      report: src ? `${src.publisher}. ${readsReport(src.report)}` : <span className="font-mono text-xs">{r.source_report}</span>,
+      kind: method ? <Link href={`/data/methods/${method}`}>{kind}</Link> : <span className="text-muted">{kind}</span>,
+    } };
+  }) : [];
   return (
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
@@ -141,6 +175,17 @@ export default async function Data() {
         <WarehouseCounts size="sm" status={DOCS.warehouse_status} site={read.ok ? (({ tables, rows }) => ({ tables, rows }))(counts(read.data, DOCS.sources)) : null} />
       </div>
       {/* session 13051 (look B): the index in the page's new order; its words are window 2's */}
+      {/* session 14000 (look B, the mockup "Data"): under the counts, the tables one tool reads and where each comes from;
+          no figure of its own (the rows of each table stay in "Every table" below), so nothing on the page is drawn twice */}
+      {dcTool && dcRows.length ? (
+        <section aria-label="What Datacenters reads" className="mb-8" data-data-reads={dcRows.length}>
+          <h2 className="mb-2 font-serif text-[22px] font-semibold text-ink">What <Link href={dcTool.href}>{dcTool.label}</Link> reads, and where it comes from</h2>
+          <CostTable caption="What Datacenters reads" columns={READS_COLUMNS} rows={dcRows}
+            source={<>A source table holds a publisher&apos;s own figures in the ERW&apos;s shape. A derived table is computed from source
+              tables, and its method note says how. Source: the tables the {dcTool.label} page names, the ERW&apos;s catalogue of its own
+              tables and its source registry.</>} />
+        </section>
+      ) : null}
       <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#sources">Sources</a><a href="#access">Access</a><a href="#tools">Python, Stata, R</a><a href="#dictionary">Data dictionary</a>
       </nav>

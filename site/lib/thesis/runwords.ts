@@ -18,6 +18,15 @@ export function thesisRuns(perDay: number, cap: number | null): string {
   return `up to ${cap} runs in all, a failed run not counted${cap > perDay ? `, and at most ${perDay} a day` : ""}`;
 }
 
+/** Session 14000 (look B, the mockup "Thesis"): the Run box's line folds under "Runs from this link", and the fold's
+ *  summary states the count in short, the same counts as runBoxLine: "up to 2 a day", "1 of 2 left", "none left". */
+export function runBoxValue(r: { preview: boolean; cap: number; perDay: number; left: number | null }): string {
+  if (r.preview) return "none from a preview";
+  if (r.left === null) return `up to ${r.perDay} a day`;
+  if (r.left === 0) return "none left";
+  return `${r.left} of ${r.cap} left${r.cap > r.perDay ? `, at most ${r.perDay} a day` : ""}`;
+}
+
 /** The Run box's line for a reviewer, before the minutes a run takes: the same counts as thesisRuns, said of this link. */
 export function runBoxLine(r: { preview: boolean; cap: number; perDay: number; left: number | null }): string {
   if (r.preview) return "Preview: this box starts no run.";
