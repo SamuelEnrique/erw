@@ -17,6 +17,7 @@ const site = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (...p) => fs.readFileSync(path.join(site, ...p), "utf-8");
 let count = 0;
 const test = async (name, fn) => { await fn(); count += 1; console.log(`ok   ${name}`); };
+const sc = await import("../lib/thesis/showcase.ts");
 const never = async () => { throw new Error("the model was asked"); };
 const REFUSED = ["geothermal", "oil & gas", "oil & gas demand", "energy", "AI data centers"];
 // chain 805: the third chip is no longer a battery niche (Samuel's ruling of 4 December 2026)
@@ -27,7 +28,11 @@ await test("the form's words are the owner's, word for word", () => {
   assert.equal(n.NICHE_LABEL, "Niche: one product or business, for one customer");
   assert.equal(n.NICHE_PLACEHOLDER, PLACEHOLDER);
   assert.equal(n.NICHE_HELP, "Name what a startup sells and to whom. A sector such as \"geothermal\" or \"oil & gas\" is too wide.");
-  assert.deepEqual([...n.NICHE_EXAMPLES], CHIPS);
+  // session 14502 (Samuel's ruling of 6 December 2026): the examples are no longer three niches typed in the module
+  // (CHIPS above, which still pass the gate below); they are the niches of the finished reports the reader is shown
+  assert.equal(n.NICHE_EXAMPLES, undefined);
+  assert.deepEqual(n.nicheExamples(true), sc.showcaseFor(true).map((s) => s.niche));
+  assert.deepEqual(n.nicheExamples(false), sc.showcaseFor(false).map((s) => s.niche));
   assert.equal(n.refusalWords("oil & gas demand"), "“oil & gas demand” is a sector or a market topic, not a niche. Pick one of these, or write your own:");
   assert.equal(n.RUN_ANYWAY, "Run anyway");
 });
@@ -186,7 +191,7 @@ await test("the same module decides in the form and in the route", () => {
   assert.match(route, /await judge\(niche, gateModel\(\)\)/);
   assert.match(route, /refused: true/);
   assert.match(route, /submitForced\(niche, stage, geography, forced\)/);
-  for (const w of ["NICHE_LABEL", "NICHE_PLACEHOLDER", "NICHE_HELP", "NICHE_EXAMPLES", "RUN_ANYWAY", "refusalWords"]) assert.ok(form.includes(w), `the form does not use ${w}`);
+  for (const w of ["NICHE_LABEL", "NICHE_PLACEHOLDER", "NICHE_HELP", "nicheExamples(!!reviewer)", "RUN_ANYWAY", "refusalWords"]) assert.ok(form.includes(w), `the form does not use ${w}`);
   // the form and the pure module hold no key and call no model; the call lives in the server's module alone
   const pure = read("lib", "thesis", "niche.ts");
   for (const text of [form, pure]) for (const w of ["@anthropic-ai/sdk", "process.env", "server-only", "fetch(\"https"]) assert.ok(!text.includes(w), `holds ${w}`);

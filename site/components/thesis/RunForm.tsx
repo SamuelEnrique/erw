@@ -10,15 +10,16 @@
 // way. The box is unticked whenever the niche's words change, so it only ever speaks for the input it was ticked on.
 import { useRouter } from "next/navigation";
 import { useRef, useState, type FormEvent } from "react";
-import { CONTROL, Field, Fold } from "@/components/look";
-import { NICHE_EXAMPLES, NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, refusalWords } from "@/lib/thesis/niche";
-import { EXPECT_MIN } from "@/lib/thesis/progress";
-import { runBoxLine, runBoxValue } from "@/lib/thesis/runwords";  // session 13070 (laptop audit LA5): the cap's words, shared with /start
+import { CONTROL, Field } from "@/components/look";
+import { NICHE_HELP, NICHE_LABEL, NICHE_PLACEHOLDER, NOT_OPEN_WORDS, NOT_SHOWN, RUN_ANYWAY, forReviewer, gate, nicheExamples, refusalWords } from "@/lib/thesis/niche";
+import { REVIEWER_RUNS_OFF, runsOffWords } from "@/lib/thesis/runwords";  // session 14502: Run is off for a reviewer; the words are the route's too
 
 type Refusal = { message: string; suggestions: string[] };
-/** Chain 805: a reviewer's Run box (lib/thesis/access.ts): no "Run anyway"; the runs left over the review when the
- *  database counts them (migration 041, `used`), else the number a day the link allows; a preview starts no run. */
-export type ReviewerBox = { preview: boolean; cap: number; perDay: number; used: number | null } | null;
+/** Chain 805: a reviewer's Run box (lib/thesis/access.ts): no "Run anyway"; a preview starts no run. Session 14502
+ *  (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer. The form is drawn, its Run button disabled, and
+ *  one plain line under it says so (`reports`: how many finished reports the page lists for the reviewer). The count of
+ *  runs a link had left, and the minutes a reviewer's run would take, are no longer said: no run is promised. */
+export type ReviewerBox = { preview: boolean; reports: number } | null;
 
 export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
   const router = useRouter();
@@ -28,6 +29,8 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
   const [said, setSaid] = useState("");
   const [refusal, setRefusal] = useState<Refusal | null>(null);
   const [anyway, setAnyway] = useState(false);
+  const off = !!reviewer && REVIEWER_RUNS_OFF;            // session 14502: the route refuses a reviewer's run as well (403)
+  const closed = !!reviewer && (off || reviewer.preview);
 
   function type(v: string) {
     setNiche(v);
@@ -42,7 +45,7 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
 
   async function send(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (busy) return;
+    if (busy || closed) return;                           // session 14502: a closed box sends nothing, however it is submitted
     const f = new FormData(e.currentTarget);
     const asked = String(f.get("niche") ?? niche).replace(/\s+/g, " ").trim();      // the box as it stands, whatever set it
     setSaid("");
@@ -108,8 +111,9 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
       ))}
     </span>
   );
-  const left = reviewer && reviewer.used !== null ? Math.max(0, reviewer.cap - reviewer.used) : null;
-  const closed = !!reviewer && (reviewer.preview || left === 0);
+  // session 14502: the examples are the niches of the finished reports this reader is shown (lib/thesis/niche.ts
+  // nicheExamples, read from the showcase's list); a click fills the box and sends nothing, as before
+  const examples = nicheExamples(!!reviewer);
   return (
     <form onSubmit={send} className="flex flex-col gap-4" data-thesis-form="1" data-thesis-form-for={reviewer ? "reviewer" : "internal"}>
       <div className="flex flex-col gap-1.5">
@@ -118,7 +122,7 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
             onChange={(e) => type(e.target.value)} aria-describedby="thesis-niche-help" className={input} />
         </Field>
         <p id="thesis-niche-help" className="sr-only">{NICHE_HELP}</p>
-        <p className="m-0 grid grid-cols-[auto_minmax(0,1fr)] gap-x-1.5 text-sm leading-snug" data-thesis-examples="1"><span className="min-h-6 py-0.5">Try:</span>{words(NICHE_EXAMPLES, "example")}</p>
+        {examples.length ? <p className="m-0 grid grid-cols-[auto_minmax(0,1fr)] gap-x-1.5 text-sm leading-snug" data-thesis-examples={examples.length}><span className="min-h-6 py-0.5">Try:</span>{words(examples, "example")}</p> : null}
       </div>
       <Field id="thesis-stage" label="Stage">
         <input id="thesis-stage" name="stage" type="text" maxLength={80} autoComplete="off" placeholder="Seed to Series B" className={input} />
@@ -126,18 +130,12 @@ export function RunForm({ reviewer = null }: { reviewer?: ReviewerBox }) {
       <Field id="thesis-geography" label="Geography">
         <input id="thesis-geography" name="geography" type="text" maxLength={80} autoComplete="off" placeholder="United States" className={input} />
       </Field>
-      <button type="submit" disabled={busy || closed} className="min-h-[44px] w-full cursor-pointer border-0 bg-accent px-4 text-sm font-medium text-white disabled:cursor-default disabled:opacity-60" data-primary="1" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
-      {/* session 14000 (look B, the mockup "Thesis"): the line under Run folds, closed, under "Runs from this link", the
-          summary stating the count in short (lib/thesis/runwords.ts runBoxValue); the line itself unchanged inside */}
-      {reviewer ? (
-        <Fold label="Runs from this link" value={runBoxValue({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })}>
-        <p className="m-0 max-w-[68ch] text-xs" data-thesis-left={left === null ? "day" : left}>
-          {runBoxLine({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })}
-          {/* session 13505 (first-visit FT9): the minutes from progress.ts, and only while the box can start a run */}
-          {closed ? null : <>{" "}A run takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes; the report opens on this page.</>}
-        </p>
-        </Fold>
-      ) : null}
+      <button type="submit" disabled={busy || closed} aria-describedby={off ? "thesis-run-off" : undefined} className="min-h-[44px] w-full cursor-pointer border-0 bg-accent px-4 text-sm font-medium text-white disabled:cursor-default disabled:opacity-60" data-primary="1" data-thesis-run="1">{busy ? "Sending" : "Run"}</button>
+      {/* session 14502 (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer, and one plain line says so, open
+          under the button. The fold "Runs from this link" (session 14000), its count of runs left and "A run takes
+          about ... the report opens on this page" promised a reviewer runs and are gone; the internal view's box holds
+          no such line and is as it was. */}
+      {off && reviewer ? <p id="thesis-run-off" className="m-0 max-w-[68ch] text-sm leading-snug text-ink" data-thesis-off="1">{runsOffWords(reviewer.reports)}</p> : null}
       {refusal ? (
         <div role="alert" className="border border-accent bg-white px-3 py-2 text-sm" data-thesis-refused="1">
           <p>{refusal.message}</p>

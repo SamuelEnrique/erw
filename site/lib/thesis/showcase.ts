@@ -33,11 +33,30 @@
 // Session 14000 (look B; Samuel's word of 5 December 17:47 PST): transmission and interconnection software is off a
 // reviewer's showcase and stays in the internal view (internalOnly). A reviewer's list is showcaseFor(true) (/start reads
 // it too), and a reviewer may no longer open that run by its address either: isShowcase reads the same list.
+// Session 14500 (the final run of 6 December 2026, the owner's word: each report shown is one a venture investor would
+// gain from and forward to a partner, judged by a second agent reading as a skeptical principal at a climate fund; "A
+// report that does not reach the bar is not shown; three strong ones or fewer, never a weak third"). Six niches were
+// run on this machine against the warehouse's tables, the builder mended between rounds (docs/methods/thesis.md, "Since
+// 6 December 2026"), 28 runs in all. The second agents' verdicts, each with web search on every company and capital
+// row (runs/c805/verdicts6/): the report that stood here since 5 December (20261205T101610Z-de9e8d, nuclear) 3 of 10,
+// so it is off the list; round five's nuclear, enrichment and datacenter reports 4 of 10 each; the final round's
+// nuclear (20261206T225530Z-ee3ed0) and enrichment (20261206T225533Z-113bb8) 5 of 10 each; datacenter grid access drew
+// two trends of four and was not judged; geothermal mapping, methane leak detection and grid-enhancing technologies
+// drew two of three or one strong chart (the warehouse holds too few series of them) and are not listed. The nuclear
+// report listed now (20261206T234951Z-b8277f) was written from the research three of the day's nuclear runs kept and
+// one short pass of searches (run 20261206T231931Z-47b4dd), then assembled again, with no model call, under the checks
+// mended after each reading: the first assembly (20261206T232827Z-d29458) was judged 6 of 10
+// (runs/c805/verdicts6/r8_nucl.md), the second, under the ninth round's checks, 6 of 10
+// (runs/c805/verdicts6/r9_nucl.md), so it is kept for the internal view and a reviewer is shown no report.
+// Its minutes and dollars are those of the four runs it rests on, together. Uranium enrichment and HALEU
+// (20261206T235016Z-0dab26, the final round's run assembled again under the same checks) is kept for the internal
+// view: its verdict named a wrong owner of Urenco and a list of the last twelve months that ends in September.
 export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number; internalOnly?: true };
 
 export const SHOWCASE: Showcase[] = [
+  { run_id: "20261206T234951Z-b8277f", niche: "Nuclear restarts and new reactors", minutes: 10.7, usd: 2.26, drawn: 3, sources: 50, internalOnly: true },
+  { run_id: "20261206T235016Z-0dab26", niche: "Uranium enrichment and HALEU fuel supply", minutes: 2.8, usd: 0.61, drawn: 4, sources: 33, internalOnly: true },
   { run_id: "20261205T100847Z-aaea5a", niche: "Transmission and interconnection software", minutes: 2.3, usd: 0.36, drawn: 3, sources: 29, internalOnly: true },
-  { run_id: "20261205T101610Z-de9e8d", niche: "Nuclear restarts and new reactors", minutes: 2.7, usd: 0.37, drawn: 4, sources: 24 },
 ];
 
 /** The finished reports a reader is shown: a reviewer none marked internalOnly, the internal view SHOWCASE whole. */

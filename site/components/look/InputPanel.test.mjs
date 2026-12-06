@@ -67,6 +67,14 @@ test("inputs at the left, results at the right, one column on a phone", () => {
   assert.match(html, /class="grid gap-8 lg:grid-cols-\[320px_minmax\(0,1fr\)\]"><div><form><\/form><\/div><div[^>]*><p>Result<\/p>/);
 });
 
+// session 14502: /thesis as a reviewer reads it puts the results over the inputs on a phone
+test("resultsFirst puts the results over the inputs in a phone's one column, and each class list is whole", () => {
+  const html = render(h(InputsAndResults, { inputs: h("form", null), resultsFirst: true }, h("p", null, "Result")));
+  assert.match(html, /<div class="order-2 lg:order-none"><form><\/form><\/div><div class="order-1 flex min-w-0 flex-col gap-12 lg:order-none"><p>Result<\/p>/);
+  // a class name joined to a template expression is not read by the stylesheet's scan (the results lost their gap so)
+  assert.ok(!/[a-z0-9\]]\$\{/.test(SRC));
+});
+
 test("no visible grey paragraph, no dash in the markup or the file", () => {
   const html = panel();
   assert.equal(inner(html, "p").length, 0);
