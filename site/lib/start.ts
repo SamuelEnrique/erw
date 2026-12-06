@@ -8,6 +8,8 @@ export const ERW_SENTENCE = "The Energy Research Warehouse is a new live, harmon
 import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES, THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
 // session 13070 (laptop audit LA5): Thesis Builder's cap in the words the Run box on /thesis uses (one function)
 import { thesisRuns } from "@/lib/thesis/runwords";
+// session 14000 (review page question 13, its default): Ask's daily count per address, as the server reads it
+import { readLimits } from "@/lib/chat/limits";
 
 /** The count of Thesis runs over the whole review, or null while only the day's count holds. Null: migration 041 is not
  *  applied (Samuel's question 4 on docs/reviews/scv-2026-12-04.md, default no). Applying it is the moment to set this to
@@ -56,4 +58,15 @@ export const DOORS: Door[] = [
 /** Hostile read P10 (4 December 2026): the reviewer's limits in one line under the doors, read from lib/reviewer.ts,
  * never typed: the link's last day (EXPIRES, a UTC moment) and the caps lib/reviewercap.ts counts a day. Session 13070
  * (laptop audit LA5): Thesis Builder's part is thesisRuns(), the words of the Run box's own line, from the same constant. */
-export const REVIEW_LIMITS = `Your review link works until the end of ${new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })} (UTC). With it, Ask answers up to ${ASK_QUESTIONS_PER_TOKEN_DAY} questions a day and Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.`;
+/** Session 14000 (review page question 13, its default; the first-visit read's K17): the number of questions a day Ask
+ * answers a reviewer, as the server counts it. Two daily counts hold at once in app/api/ask/route.ts: the address's
+ * (lib/chat/limits.ts readLimits, per_visitor_per_day: 15 in lib/chat/limits.json unless the server's
+ * ASK_PER_VISITOR_PER_DAY says otherwise) and the link's (lib/reviewercap.ts, ASK_QUESTIONS_PER_TOKEN_DAY: 20). The
+ * smaller binds; until this session the line said the link's 20 while the server stopped a reviewer at 15. When the
+ * ceilings cannot be read the server answers no question at all, and the line keeps the link's count. */
+export function askReviewDay(env: Record<string, string | undefined> = process.env): number {
+  const perAddress = readLimits(env)?.per_visitor_per_day;
+  return perAddress === undefined ? ASK_QUESTIONS_PER_TOKEN_DAY : Math.min(perAddress, ASK_QUESTIONS_PER_TOKEN_DAY);
+}
+
+export const REVIEW_LIMITS = `Your review link works until the end of ${new Date(EXPIRES).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })} (UTC). With it, Ask answers up to ${askReviewDay()} questions a day and Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.`;

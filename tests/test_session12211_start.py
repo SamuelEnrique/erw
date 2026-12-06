@@ -82,7 +82,9 @@ class Limits(unittest.TestCase):
         line = re.search(r"export const REVIEW_LIMITS = `(.*?)`;", lib).group(1)
         # session 13070 (laptop audit LA5): Thesis Builder's cap is read through thesisRuns (lib/thesis/runwords.ts), the
         # Run box's own words, from the same constant; no longer the constant alone with "runs a day" typed after it
-        for name in ("${new Date(EXPIRES)", "${ASK_QUESTIONS_PER_TOKEN_DAY}", "${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}"):
+        # session 14000 (review page question 13): Ask's count is askReviewDay(), the smaller of the address's daily count
+        # the server reads (lib/chat/limits.ts) and the link's (ASK_QUESTIONS_PER_TOKEN_DAY); tests.test_session14000_ask_limit
+        for name in ("${new Date(EXPIRES)", "${askReviewDay()}", "${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}"):
             self.assertIn(name, line)
         self.assertIn('import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES, THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";', lib)
         # no figure typed into the line: the only digits are none
