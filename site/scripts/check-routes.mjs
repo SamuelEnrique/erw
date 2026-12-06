@@ -233,12 +233,12 @@ for (const page of PAGES) {
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/'/g, "&#x27;");
   // session 203: the menu shows a page's short menu name where it has one ("Batteries" for "What a battery earns")
   const shownOf = (p) => p.menu ?? p.label;
-  for (const g of GROUPS.filter((x) => !x.aside)) {
-    const pages = g.pages.filter((p) => reviewerMay(p.href)), sub = (g.sub?.pages ?? []).filter((p) => reviewerMay(p.href));
-    // a group of one page is a plain link under the group's name, with no sub-group (Nav.tsx)
-    const want = pages.length === 1 ? [g.label] : [...pages, ...sub].map(shownOf);
-    if (pages.length + sub.length > 0 && pages.length !== 1) want.push(g.label);
-    for (const w of want) if (!home.html.includes(esc(w))) msgs.push(`the reviewer's menu does not name "${w}"`);
+  // session 14000 (look B, the mockup's header): the reviewer's menu is lib/reviewer.ts REVIEWER_NAV, six plain names,
+  // where until 14000 it was lib/pages.ts's groups filtered by reviewerMay
+  const { REVIEWER_NAV } = await import("../lib/reviewer.ts");
+  for (const n of REVIEWER_NAV) {
+    if (!reviewerMay(n.href)) msgs.push(`the reviewer's menu names "${n.label}" (${n.href}), a page the reviewer link does not open`);
+    if (!home.html.includes(`data-reviewer-nav="${n.href}"`)) msgs.push(`the reviewer's menu does not name "${n.label}"`);
   }
   for (const p of LISTED.filter((x) => NEVER.test(x.href))) {
     if (home.html.includes(`>${esc(shownOf(p))}<`)) msgs.push(`the HTML names the closed page "${shownOf(p)}" (${p.href})`);
