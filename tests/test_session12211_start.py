@@ -114,7 +114,7 @@ class OtherDoors(unittest.TestCase):
         self.assertEqual(steps[0], "Under Your question, type a question about US power or gas and press Ask.")
         self.assertEqual(steps[2], "Under Table, open a table it cites.")
         w = src("site", "app", "ask", "AskWarehouse.tsx")
-        self.assertIn('className="block text-sm font-semibold">Your question</label>', w)
+        self.assertIn('className="block font-serif text-xl font-semibold text-ink">Your question</label>', w)   # session 14000 (look B): the panel's name, in the serif
         self.assertIn('"Ask"}', w)
         self.assertIn('font-normal">Table</th>', w)
 

@@ -4,6 +4,8 @@ import { SiteLink as Link } from "@/components/SiteLink";
 import { NoData } from "@/components/NoData";
 import { Tip } from "@/components/tool/ToolPage";
 import { BeforeAfter } from "@/components/about/BeforeAfter";
+import { Fold } from "@/components/look";
+import { OpenFoldOnHash } from "@/components/tool/OpenFoldOnHash";
 import { LineageMap } from "@/components/about/LineageMap";
 import { counts, lineage } from "@/lib/about";
 import { catalogue } from "@/lib/data";
@@ -41,9 +43,19 @@ export default async function About() {
       {/* chain 800 (session 13050, look B, Samuel's choice of 5 December 2026): the bordered frame goes, so the page is not
           boxes within a box; data-about stays */}
       <article className="py-6 text-ink" data-about="1">
+        {/* session 14000 (look B, the mockup "About"): the title in ink at 38 px with the views at its right (About, Data
+            and methods, Terms), and Samuel's line under it in the body face at 17 px, as the mockup sets its lead
+            sentence, in place of a second serif headline */}
         <header className="border-b border-rule pb-5">
-          <h1 className="font-serif text-3xl text-accent">About the ERW</h1>
-          <p className="mt-3 max-w-[68ch] font-serif text-2xl leading-snug" data-about-line="1">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3">
+            <h1 className="m-0 font-serif text-[32px] font-semibold leading-tight text-ink sm:text-[38px]">About the ERW</h1>
+            <nav aria-label="Views" className="flex flex-wrap items-baseline gap-x-6 gap-y-1 text-[15px]" data-about-views="1">
+              <span aria-current="page" className="border-b-2 border-accent pb-0.5 font-semibold text-ink">About</span>
+              <Link href="/data">Data and methods</Link>
+              <Link href="/terms">Terms</Link>
+            </nav>
+          </div>
+          <p className="mb-0 mt-3 max-w-[68ch] text-[17px] leading-normal" data-about-line="1">
             The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford&apos;s GSE,
             Doerr, and Engineering schools.
           </p>
@@ -88,10 +100,12 @@ export default async function About() {
           <h2 id="gets-in" className="font-serif text-2xl">How data gets in</h2>
           {/* session 13050 (look B): one numbered list in ink, the verb in weight, in place of five columns each under a
               cardinal rule; the words are window 2's */}
-          <ol className="mt-3 max-w-[68ch] list-decimal pl-6 leading-relaxed" data-about-steps={STEPS.length}>
+          {/* session 14000 (look B, the mockup "About"): the five steps ruled between rows under one ink rule, the
+              numbered verb in a column of its own and the line beside it, the same words */}
+          <ol className="m-0 mt-3 max-w-[68ch] list-none border-t border-ink p-0 text-sm leading-normal" data-about-steps={STEPS.length}>
             {STEPS.map((s) => (
-              <li key={s.n} className="py-0.5" data-about-step={s.n}>
-                <span className="font-semibold">{s.title}.</span> {s.line}
+              <li key={s.n} className="flex gap-4 border-b border-rule py-2.5" data-about-step={s.n}>
+                <span className="w-24 shrink-0 font-semibold">{s.n}. {s.title}</span><span>{s.line}</span>
               </li>
             ))}
           </ol>
@@ -108,8 +122,14 @@ export default async function About() {
           </p>
         </section>
 
-        <section className="mt-10" aria-labelledby="origin">
-          <h2 id="origin" className="font-serif text-2xl">Where it comes from</h2>
+        {/* session 14000 (look B, the mockup "About"): who builds it and where its design comes from, one section under
+            the mockup's heading, the names first; the words of both as they were. The old anchor #origin still lands
+            here */}
+        <section className="mt-10" aria-labelledby="who" id="origin">
+          <h2 id="who" className="font-serif text-2xl">Who builds it</h2>
+          <p className="mt-2 max-w-[68ch] leading-relaxed" data-about-who="1">
+            Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.
+          </p>
           <p className="mt-2 max-w-[68ch] leading-relaxed">
             The ERW is built on the design of the{" "}
             <a href="https://github.com/ben-domingue/irw">Item Response Warehouse</a>, made at Stanford&apos;s Graduate
@@ -117,25 +137,24 @@ export default async function About() {
           </p>
         </section>
 
-        <section className="mt-10" aria-labelledby="who">
-          <h2 id="who" className="font-serif text-2xl">Who is behind it</h2>
-          <p className="mt-2 max-w-[68ch] leading-relaxed" data-about-who="1">
-            Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.
-          </p>
-        </section>
-
         {/* the acronyms every page's Term links to (components/Term.tsx: /about#<id>), and the anchor the digests' and
             the Roundup's "How this is made" link names (warehouse/news): both kept, so no link elsewhere breaks */}
-        <section className="mt-10" aria-labelledby="glossary">
-          <h2 id="glossary" className="font-serif text-2xl">Words used on this site</h2>
-          <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
-            {Object.entries(GLOSSARY).map(([t, d]) => (
-              <div key={t} id={glossaryId(t)} className="contents">
-                <dt className="font-mono">{t}</dt>
-                <dd>{d}</dd>
-              </div>
-            ))}
-          </dl>
+        {/* session 14000 (look B, the mockup "About"): the glossary folds under the mockup's row "Words this site uses",
+            closed; a link to /about#<word> or #glossary opens it (components/tool/OpenFoldOnHash.tsx). The
+            Digest's anchor stays open below it */}
+        <section className="mt-10" aria-label="Words used on this site">
+          <OpenFoldOnHash />
+          <Fold label="Words this site uses" id="glossary-fold">
+            <span id="glossary" />
+            <dl className="mt-1 grid max-w-[76ch] grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
+              {Object.entries(GLOSSARY).map(([t, d]) => (
+                <div key={t} id={glossaryId(t)} className="contents">
+                  <dt className="font-mono">{t}</dt>
+                  <dd>{d}</dd>
+                </div>
+              ))}
+            </dl>
+          </Fold>
           <p id="digest" className="mt-4 text-sm">
             How the Digest and the Roundup are made: <Link href="/data/methods/periodicals">their method</Link>.
           </p>

@@ -117,8 +117,17 @@ export default async function Data() {
     <Brand>
       {/* chain 805 (session 12405, part C 2): one clean index, the sources and the method notes first; the words that were
           grey under the title are in the tip, unchanged */}
-      <h1 className="mb-1 font-serif text-3xl text-accent">Data and methods</h1>
-      <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug">
+      {/* session 14000 (look B, the mockup "Data"): the title in ink at 38 px with the views at its right (About, Data and
+          methods, Terms), the line under it in the body face at 17 px in place of a second serif headline */}
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-4">
+        <h1 className="m-0 font-serif text-[32px] font-semibold leading-tight text-ink sm:text-[38px]">Data and methods</h1>
+        <nav aria-label="Views" className="flex flex-wrap items-baseline gap-x-6 gap-y-1 text-[15px]" data-data-views="1">
+          <Link href="/about">About</Link>
+          <span aria-current="page" className="border-b-2 border-accent pb-0.5 font-semibold text-ink">Data and methods</span>
+          <Link href="/terms">Terms</Link>
+        </nav>
+      </div>
+      <p className="mb-6 max-w-[68ch] text-[17px] leading-normal">
         Every table in the site&apos;s catalogue, the publisher it comes from, and how each tool computes what it shows.
         <Tip label="what is listed" id="data-listed">
           The tables in the site&apos;s catalogue, open or held for a license. Tables licensed for internal use only are not listed, and
@@ -155,6 +164,9 @@ export default async function Data() {
         {!cat.ok ? (
           <NoData what="the coverage table" reason={cat.reason} />
         ) : (
+          // session 14000 (look B, the mockup "Data"): the long table of every table folds, closed, under one row; the
+          // count above it stays where it was. Its rows, figures, check keys and notes are unchanged inside
+          <Fold label="Every table" value="its dates, rows, source report, license and download">
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
@@ -245,6 +257,7 @@ export default async function Data() {
               </tbody>
             </table>
           </div>
+          </Fold>
         )}
         {/* session 13508 (first-visit /data FD18): the source of the counts and dates in words, no file path */}
         <p className="mt-2 text-xs text-muted" data-data-source="1">
@@ -282,6 +295,8 @@ export default async function Data() {
       {/* session 13051 (look B): the publishers whose tables are in the list above, in a CostTable; the rest in a Fold that
           says their count. Both counted from the one list the aside counts (lib/datasources.ts publishers), never typed */}
       <Section title="Sources, by publisher" id="sources" aside={<>{count(pubs.length)} names in the source registry</>}>
+        {/* session 14000 (look B, the mockup "Data"): the publishers fold under one row, as the mockup's "Every publisher" */}
+        <Fold label="Every publisher" value="its tables, source reports and license">
         <div data-sources-index={pubs.length} data-sources-listed={withTables.length}>
           {withTables.length > 0 ? (
             <CostTable caption="The sources by publisher" columns={SOURCE_COLUMNS} rows={sourceRows(withTables)} fmt={(v) => count(v)} />
@@ -294,6 +309,7 @@ export default async function Data() {
             </div>
           ) : null}
         </div>
+        </Fold>
       </Section>
 
       <Section title="Access" id="access">
@@ -317,6 +333,8 @@ export default async function Data() {
         <p className="mb-3 max-w-3xl text-sm">
           <Link href="/data/methods/packages">Method note</Link>.
         </p>
+        {/* session 14000 (look B, the mockup "Data"): the three packages' panels fold under one row */}
+        <Fold label="Python, Stata and R" value="the calls for each package">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3 [&>*]:min-w-0" data-tools="1">
           {PANELS.map((p) => (
             <div key={p.name}>
@@ -339,6 +357,7 @@ export default async function Data() {
             </div>
           ))}
         </div>
+        </Fold>
         <p className="mt-3 max-w-3xl text-xs text-muted">
           The citation each package writes: <code className="font-mono">{PACKAGES_CITATION}</code>
         </p>
@@ -357,7 +376,11 @@ export default async function Data() {
         <p className="mb-3 max-w-3xl text-sm text-muted">
           Every ERW table is one of three shapes: series, entities, events.
         </p>
+        {/* session 14000 (look B, the mockup "Data"): the data standard folds under one row, as the mockup's "The data
+            standard and the data dictionary" */}
+        <Fold label="The data standard" value="every column of the three shapes">
         <div className="prose-erw max-w-none overflow-x-auto text-sm" dangerouslySetInnerHTML={{ __html: render(dictionary(DOCS.datastandard), "docs/datastandard.md") }} />
+        </Fold>
       </Section>
 
     </Brand>
