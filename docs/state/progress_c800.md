@@ -143,3 +143,4 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - 06:34 UTC: s14100: the tax branch pushed to task/c800-tax at 06:15 (snapshot c800-tax-before).
 - 06:50 UTC: s14100: the tax branch landed as 38cebc170 (merged 06:45, deployed 06:49); snapshots c800-tax-before/after: 0 differences. The generator branch (70c3dfacb) pushed to task/c800-gen at 06:50 (snapshot c800-gen-before).
 - 07:09 UTC: s14100: the battery after-tax section reads on production in the internal view ('After tax, to an operator's depth'), absent for a visitor.
+- 07:19 UTC: s14100: the generator landed as ebc89befe (deployed 07:18), read in the internal view on production; snapshots c800-gen-before/after: 0 differences. Part F done for this run: battery after-tax and the generator election, internal view only. Session report archive/sessions/SESSION_14100_REPORT.md.
