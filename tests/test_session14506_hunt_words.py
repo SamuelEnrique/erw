@@ -186,5 +186,26 @@ class ThePrintedFigures(unittest.TestCase):
         self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), {"first": 23.5, "last": 0.5, "change": 1.0}), (1, 1))
 
 
+class TheDirectionLine(unittest.TestCase):
+    """Fault 5, NOT mended (its words are the owner's to rule on): this documents what "The direction holds in k of the
+    n full years after the first" counts today. k is test 1's count, the later full years whose value lies on the
+    claim's side of the first year's value (years_held, the same number as the box "years on its side"); it is not a
+    count of yearly moves. The count decides test 1 and is left as it is."""
+
+    def test_the_line_prints_test_1s_count_of_sides_not_the_yearly_moves(self):
+        card, c = built("caiso")
+        values = [CAISO[y][0] for y in c["years"]]
+        self.assertEqual((c["years"][0], c["years"][-1], c["direction"]), ("2019", "2025", "down"))
+        below_the_first = sum(1 for v in values[1:] if v < values[0])
+        moves_down = sum(1 for a, b in zip(values, values[1:]) if b < a)
+        moves_up = sum(1 for a, b in zip(values, values[1:]) if b > a)
+        self.assertEqual((below_the_first, len(values) - 1), (5, 6))                # by sides: 5 of the 6 later years lie below 2019's value
+        self.assertEqual((moves_down, moves_up), (2, 4))                            # by yearly moves: 2 down and 4 up
+        self.assertEqual((c["years_held"], c["years_after"]), (5, 6))               # what the claim holds, and test 1 reads
+        self.assertEqual(c["tests"][0]["words"], "5 of the 6 full years after 2019 lie below 2019's value")
+        self.assertTrue(card["subtitle"].endswith("The direction holds in 5 of the 6 full years after 2019."), card["subtitle"])
+        self.assertEqual(card["callouts"][2]["before"], {"period": "years on its side", "text": "5 of 6"})
+
+
 if __name__ == "__main__":
     unittest.main()
