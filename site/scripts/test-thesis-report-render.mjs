@@ -132,7 +132,7 @@ const now = marketReportNew();
   const line = /<p[^>]*data-thesis-off="1"[^>]*>([\s\S]*?)<\/p>/.exec(rev)?.[1] ?? "";
   ok(runwords.REVIEWER_RUNS_OFF === true && rev.includes('data-thesis-form-for="reviewer"') && /<input[^>]*name="niche"/.test(rev) && /<input[^>]*name="stage"/.test(rev) && /<input[^>]*name="geography"/.test(rev) && /\sdisabled=""/.test(button),
     "a reviewer still sees the form, and its Run button is disabled");
-  ok(text(line) === runwords.runsOffWords(reviewerList.length) && text(line).startsWith("Runs are switched off during the review.") && /aria-describedby="thesis-run-off"/.test(button),
+  ok(text(line) === runwords.runsOffWords(reviewerList.length) && text(line).startsWith("Live runs are off for this preview: each run calls a paid model.") && /aria-describedby="thesis-run-off"/.test(button),
     `one plain line under it says so: "${text(line)}"`);
   ok(!/Runs from this link|runs? left|runs a day|A run takes about|the report opens on this page|data-thesis-left|data-look="fold"/.test(rev), "nothing in a reviewer's box promises a run: no count of runs, no minutes, no fold");
   ok(same(examples(rev), reviewerList.map((s) => s.niche)), `a reviewer's Try examples are the niches of the reports a reviewer is shown, in order (${examples(rev).join("; ") || "none"})`);
@@ -146,8 +146,8 @@ const now = marketReportNew();
 }
 
 // ---- the words of the closed box, for no, one and several reports
-ok(runwords.runsOffWords(0) === "Runs are switched off during the review." && runwords.runsOffWords(1) === "Runs are switched off during the review. The finished report on this page shows what a run writes."
-  && runwords.runsOffWords(3) === "Runs are switched off during the review. The finished reports on this page show what a run writes.", "the line names the finished report, or reports, only when one is listed");
+ok(runwords.runsOffWords(0) === "Live runs are off for this preview: each run calls a paid model." && runwords.runsOffWords(1) === "Live runs are off for this preview: each run calls a paid model. The report on this page was written by this tool."
+  && runwords.runsOffWords(3) === "Live runs are off for this preview: each run calls a paid model. The reports on this page were written by this tool.", "the line names the finished report, or reports, only when one is listed");
 
 // ---- the steps of a run
 {

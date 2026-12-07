@@ -51,7 +51,7 @@ const OFF = runwords.runsOffWords(showcase.showcaseFor(true).length);
 await test("the cookie of this test is a reviewer's, and the switch is on", async () => {
   assert.equal(await rv.reviewerOf(reviewerCookie, process.env, new Date()), new Date() < new Date(rv.EXPIRES) ? "reviewer-3" : null);
   assert.equal(runwords.REVIEWER_RUNS_OFF, true);
-  assert.match(OFF, /^Runs are switched off during the review\./);
+  assert.match(OFF, /^Live runs are off for this preview: each run calls a paid model\./);
 });
 
 await test("a reviewer's POST is refused with 403 and the Run box's own line, and nothing is sent or queued", async () => {

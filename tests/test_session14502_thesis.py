@@ -43,7 +43,7 @@ class RunIsOffForAReviewer(unittest.TestCase):
     def test_the_words_are_one_function_s(self):
         words = src("site", "lib", "thesis", "runwords.ts")
         self.assertIn("export const REVIEWER_RUNS_OFF = true as boolean;", words)
-        self.assertIn('const off = "Runs are switched off during the review.";', words)
+        self.assertIn('const off = "Live runs are off for this preview: each run calls a paid model.";', words)
         self.assertIsNone(re.search(r"^import ", words, re.M))   # the Run box is drawn in the browser
         # /start's line still compiles: the functions it reads are where they were
         for name in ("export function thesisRuns(", "export function runBoxLine(", "export function runBoxValue("):
