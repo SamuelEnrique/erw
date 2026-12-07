@@ -130,7 +130,8 @@ class TheHeader(unittest.TestCase):
 
     def test_a_menu_on_a_phone_spans_the_menus_width(self):
         nav = src("site", "components", "Nav.tsx")
-        self.assertIn('className="relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm"', nav)
+        # session 14100 (Samuel's ruling B3): the reviewer's six links take their own row under 640 px, two lines at 390 px
+        self.assertIn('className={`relative flex min-w-0 flex-1 flex-wrap gap-x-5 gap-y-1 text-sm${reviewer ? " max-sm:basis-full" : ""}`}', nav)
         self.assertIn('className="sm:relative"', nav)
         self.assertIn('absolute left-0 right-0 ${gi >= 3 ? "sm:left-auto sm:right-0" : "sm:right-auto"}', nav)
 

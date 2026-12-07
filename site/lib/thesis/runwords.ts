@@ -34,3 +34,21 @@ export function runBoxLine(r: { preview: boolean; cap: number; perDay: number; l
   if (r.left === 0) return `This link has started its ${r.cap} runs.`;
   return `${r.left} of ${r.cap} runs left with this link${r.cap > r.perDay ? `, at most ${r.perDay} a day` : ""}.`;
 }
+
+/** Session 14502 (chain 805, Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer. A reviewer still sees
+ *  the form, its Run button disabled with the line below under it, and the route refuses a reviewer's POST with the same
+ *  words (app/api/thesis/run/route.ts, HTTP 403, before anything is read, counted or queued). The internal view runs as
+ *  before. Typed as a boolean, not as `true`, so the route's code for a reviewer's run still type-checks as written for
+ *  the day the switch is turned; the three functions above are then the Run box's words again (git, session 14000). */
+export const REVIEWER_RUNS_OFF = true as boolean;
+
+/** What a reviewer reads under the disabled Run button, and the route's refusal: `reports` is the number of finished
+ *  reports the reviewer's page lists (lib/thesis/showcase.ts showcaseFor(true)). Session 14504 (the ruling's own words,
+ *  B1: "one plain line says live runs are off for this preview because each run calls a paid model, and that the
+ *  reports beside it were written by this tool"): the line gives the reason, and names the reports only when the page
+ *  lists one. Until then it read "Runs are switched off during the review.", which gave no reason. */
+export function runsOffWords(reports: number): string {
+  const off = "Live runs are off for this preview: each run calls a paid model.";
+  if (reports <= 0) return off;
+  return `${off} ${reports === 1 ? "The report on this page was" : "The reports on this page were"} written by this tool.`;
+}

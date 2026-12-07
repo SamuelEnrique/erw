@@ -19,6 +19,7 @@
 // How the two rules meet (decided in session 169, written in the session's report): an input every word of which is
 // a sector word still passes when it names a customer after "for" and something before it ("storage for data
 // centers"); "for data centers" alone, or "AI for energy" (energy is not a customer), does not.
+import { SHOWCASE, showcaseFor } from "./showcase";   // session 14502: the examples are the showcase's niches (no I/O there either)
 
 // ------------------------------------------------------------------ the form's words (the owner's, word for word)
 
@@ -27,7 +28,13 @@ export const NICHE_PLACEHOLDER = "For example: AI software that maps hidden geot
 export const NICHE_HELP = "Name what a startup sells and to whom. A sector such as \"geothermal\" or \"oil & gas\" is too wide.";
 // chain 805: the third example was a battery niche ("Long-duration storage for data centers"); batteries are out of
 // what a reviewer is shown (Samuel's ruling of 4 December 2026)
-export const NICHE_EXAMPLES = ["Geothermal mapping and sensing", "Methane leak detection for oil and gas operators", "Interconnection study automation software"] as const;
+// Session 14502 (Samuel's ruling of 6 December 2026): the "Try" examples name the niches of the finished reports the
+// reader is shown, in the same order and the same words. They are read from the showcase's own list (showcaseFor,
+// lib/thesis/showcase.ts) and typed nowhere else, so the two cannot differ; a reader shown no finished report is
+// offered no example. Until this session three niches were typed here as NICHE_EXAMPLES ("Geothermal mapping and
+// sensing", "Methane leak detection for oil and gas operators", "Interconnection study automation software"), none of
+// which had a report on the page.
+export const nicheExamples = (reviewer: boolean): string[] => [...new Set(showcaseFor(reviewer).map((s) => s.niche))];
 /** The refusal's sentence; the chips follow it. */
 export const refusalWords = (input: string) => `“${input.replace(/\s+/g, " ").trim()}” is a sector or a market topic, not a niche. Pick one of these, or write your own:`;
 export const RUN_ANYWAY = "Run anyway";
@@ -157,7 +164,7 @@ export type Why = "few_words" | "sector_only" | "sells" | "customer" | "curated"
 const plain = (s: string) => String(s ?? "").toLowerCase().replace(/\s+/g, " ").trim().replace(/[.;:,!?]+$/, "");
 /** The niches this module itself offers: the table's chips, the form's examples and its placeholder's own example.
  * Each is a niche by the curation that wrote it, so a chip never leads to a second question. */
-const CURATED = new Set([...TABLE.flatMap((t) => t.suggestions), ...DEFAULT_SUGGESTIONS, ...NICHE_EXAMPLES, NICHE_PLACEHOLDER.replace(/^For example:\s*/, "")].map(plain));
+const CURATED = new Set([...TABLE.flatMap((t) => t.suggestions), ...DEFAULT_SUGGESTIONS, ...SHOWCASE.map((s) => s.niche), NICHE_PLACEHOLDER.replace(/^For example:\s*/, "")].map(plain));
 export type Gate = {
   /** refuse: the rules refuse it. pass: it names something sold, or a customer. unsure: neither rule speaks (two or
    * more content words, not all of them sector words, nothing sold and no customer named). */

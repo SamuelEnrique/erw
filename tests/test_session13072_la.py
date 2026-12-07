@@ -26,13 +26,16 @@ def src(*parts):
 class ThesisWords(unittest.TestCase):
     def test_both_pages_read_the_one_function(self):
         start = src("site", "lib", "start.ts")
-        self.assertIn('import { thesisRuns } from "@/lib/thesis/runwords";', start)
-        self.assertIn("Thesis Builder starts ${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}.", start)
+        # session 14100 (Samuel's ruling B1 of 6 December 2026): /start no longer promises Thesis runs
+        self.assertNotIn("import { thesisRuns }", start)
+        self.assertNotIn("Thesis Builder starts", start)
         self.assertIn("export const THESIS_REVIEW_CAP: number | null = null;", start)
         form = src("site", "components", "thesis", "RunForm.tsx")
-        # session 14000 (look B): the fold's short count (runBoxValue) is read from the same module
-        self.assertIn('import { runBoxLine, runBoxValue } from "@/lib/thesis/runwords";', form)
-        self.assertIn("runBoxLine({ preview: reviewer.preview, cap: reviewer.cap, perDay: reviewer.perDay, left })", form)
+        # session 14502 (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer, so the Run box no longer says
+        # a count of runs (runBoxLine, runBoxValue); it reads the switch and its one line from the same module
+        self.assertIn('import { REVIEWER_RUNS_OFF, runsOffWords } from "@/lib/thesis/runwords";', form)
+        self.assertNotIn("runBoxLine", form)
+        self.assertNotIn("runBoxValue", form)
         # the old words typed in the form are gone from it (they live in runwords.ts)
         self.assertNotIn("runs left with this link", form)
         # runwords.ts imports nothing: the Run box is drawn in the browser

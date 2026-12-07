@@ -129,7 +129,8 @@ class Page(unittest.TestCase):
         self.assertIn('if (p[0] === "allgrids")', cv)
         view = src("site", "app", "cost-of-power", "AllGridsView.tsx")
         self.assertIn('check="allgrids|rows|nodes"', view)
-        self.assertIn('check="allgrids|rows|hubs"', view)
+        # ruling B2 (6 December 2026): the rows in all are the table's, each held grid one row (lib/siting.ts, tableRows)
+        self.assertIn('check="allgrids|rows|table"', view)
 
     def test_no_em_dash_in_the_files_of_this_session(self):
         for p in [("site", "lib", "siting.ts"), ("site", "lib", "sitingdata.ts"), ("site", "app", "cost-of-power", "AllGridsView.tsx"),

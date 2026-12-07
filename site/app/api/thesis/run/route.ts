@@ -3,6 +3,9 @@
 //   GET  /api/thesis/run?id=<run_id>                        answers { status, note, requested_at, started_at } of one run, nothing else
 // Chain 805: a reviewer let in by the reviewer link (lib/thesis/access.ts) may start runs up to the cap the database
 // counts (migration 041, thesis_submit_by) and read the showcase's runs and its own; never a forced run.
+// Session 14502 (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer; a reviewer's POST is answered
+//   403 { ok: false, reason: "Live runs are off for this preview: each run calls a paid model. ..." }
+// before anything is read, counted or queued. A reviewer still reads the showcase's runs through GET.
 // /api/* is not behind the release gate, so this route protects itself: it answers only a browser in the internal view
 // (the cookie /internal/unlock sets, as the proxy checks it). Anything else gets 404 with an empty body, as if the
 // route were not there. The database function counts the day's runs and dispatches the workflow (migration 024).
@@ -20,7 +23,8 @@ import { NOT_OPEN_WORDS, NOT_SHOWN, forReviewer, forcedOf, judge } from "@/lib/t
 import { gateModel } from "@/lib/thesis/nicheModel";
 import { COOKIE } from "@/lib/release";
 import { NO_STORE, getRun, internalOk, runBy, submitBy, submitForced, submitRun } from "@/lib/thesis/server";
-import { isShowcase } from "@/lib/thesis/showcase";
+import { isShowcase, showcaseFor } from "@/lib/thesis/showcase";
+import { REVIEWER_RUNS_OFF, runsOffWords } from "@/lib/thesis/runwords";
 import { REFUSED, reviewerCap } from "@/lib/reviewercap";
 import { RUN_ID } from "@/lib/thesis/view";
 import { sameOrigin } from "@/lib/guard";
@@ -39,6 +43,11 @@ export async function POST(req: NextRequest) {
   const internal = await internalOk(req.cookies.get(COOKIE)?.value);
   const viewer = await viewerOf(req.cookies, null, internal);
   if (!viewer) return hidden();
+  // session 14502 (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer. Refused here, first: before the
+  // body is read, before the gate's model call, before the day's cap counts a run and before anything is queued,
+  // whatever the cap says. The words are the Run box's own (lib/thesis/runwords.ts). The reviewer's code below stays as
+  // it was written, for the day the switch is turned.
+  if (viewer.kind === "reviewer" && REVIEWER_RUNS_OFF) return json({ ok: false, reason: runsOffWords(showcaseFor(true).length) }, 403);
   let body: { niche?: unknown; stage?: unknown; geography?: unknown; run_anyway?: unknown };
   try {
     const raw = await req.text();
@@ -107,8 +116,9 @@ export async function GET(req: NextRequest) {
     if (!run) return json({ status: null, note: "" }, 404);
     // chain 805: a reviewer reads the showcase's runs and the runs that reviewer started, and no other (lib/thesis/access.ts)
     if (viewer.kind === "reviewer" && !isShowcase(id, true)) {
-      const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
-      if (!reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);
+      // session 14502: while Run is off for a reviewer no reviewer holds a run of their own: the listed reports only
+      const by = REVIEWER_RUNS_OFF ? null : await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
+      if (REVIEWER_RUNS_OFF || !reviewerMayRead(viewer, run, false, by)) return json({ status: null, note: "" }, 404);
     }
     // chain 805: the run's two times as well, for the minutes since Run on the progress box (lib/thesis/progress.ts)
     return json({ status: run.status, note: typeof run.note === "string" ? run.note : "", requested_at: run.requested_at ?? null, started_at: run.started_at ?? null });

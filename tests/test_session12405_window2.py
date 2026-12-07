@@ -141,7 +141,8 @@ class AskPage(unittest.TestCase):
     def test_eight_starters_across_the_system_none_about_a_battery(self):
         s = src("site", "lib", "chat", "starters.ts")
         topics = re.findall(r'topic: "([^"]+)"', s)
-        self.assertEqual(topics, ["prices", "demand", "generation mix", "curtailment", "queues", "datacenters", "emissions", "across grids"])
+        # session 14501 (6 December): the two an investor asks first lead the list; the generation mix and emissions made room
+        self.assertEqual(topics, ["large loads", "time to power", "prices", "demand", "curtailment", "queues", "datacenters", "across grids"])
         for q in re.findall(r'question: "([^"]+)"', s):
             self.assertNotRegex(q.lower(), r"batter|storage")
 
@@ -224,7 +225,8 @@ class AskPage(unittest.TestCase):
             self.assertIn(words, rules)
             self.assertIn(words, src("site", "lib", "chat", "spec.json"))
         st = src("site", "lib", "chat", "starters.ts")
-        for words in ("curtail in November 2026?", "hub average in October 2026", "generation in September 2026"):
+        # session 14501: SPP's September question left the list; the two new starters name a closed report and a closed year
+        for words in ("curtail in November 2026?", "hub average in October 2026", "as of its June 2026 status report?", "began operating in ERCOT in 2025"):
             self.assertIn(words, st)
         for words in ("What did power cost", "latest complete month", "curtail last month"):
             self.assertNotIn(words, st)

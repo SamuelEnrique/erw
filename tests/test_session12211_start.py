@@ -84,9 +84,13 @@ class Limits(unittest.TestCase):
         # Run box's own words, from the same constant; no longer the constant alone with "runs a day" typed after it
         # session 14000 (review page question 13): Ask's count is askReviewDay(), the smaller of the address's daily count
         # the server reads (lib/chat/limits.ts) and the link's (ASK_QUESTIONS_PER_TOKEN_DAY); tests.test_session14000_ask_limit
-        for name in ("${new Date(EXPIRES)", "${askReviewDay()}", "${thesisRuns(THESIS_RUNS_PER_TOKEN, THESIS_REVIEW_CAP)}"):
+        # session 14100 (Samuel's ruling B1 of 6 December 2026): a reviewer cannot start a Thesis run, so the line names
+        # no Thesis runs
+        for name in ("${new Date(EXPIRES)", "${askReviewDay()}"):
             self.assertIn(name, line)
-        self.assertIn('import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES, THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";', lib)
+        self.assertNotIn("Thesis", line)
+        self.assertNotIn("import { thesisRuns }", lib)
+        self.assertIn('import { ASK_QUESTIONS_PER_TOKEN_DAY, EXPIRES } from "@/lib/reviewer";', lib)
         # no figure typed into the line: the only digits are none
         words = re.sub(r"\$\{.*?\}", "", line.replace('"numeric"', ""))
         self.assertIsNone(re.search(r"\d", words), words)
@@ -104,8 +108,9 @@ class Limits(unittest.TestCase):
         # session 13030 (look B, Samuel's choice of 5 December 2026): the doors are drawn as two wide ones and a ruled
         # list of the rest (wide.map, rest.map, both filtered from DOORS), no longer by one DOORS.map; the line follows the last
         # session 14000 (the mockup "Start"): the line closes the page, after the tools' table and the doors' steps
-        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("DOORS.map"))
-        self.assertGreater(page.index("DOORS.map"), page.index('data-start-tools="1"'))
+        # session 14100 (ruling B1): the doors are drawn by doorsFor, whose Thesis steps follow the reviewer's showcase
+        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("doorsFor(showcaseFor(true).length).map"))
+        self.assertGreater(page.index("doorsFor(showcaseFor(true).length).map"), page.index('data-start-tools="1"'))
 
 
 class OtherDoors(unittest.TestCase):
@@ -120,7 +125,16 @@ class OtherDoors(unittest.TestCase):
 
     def test_thesis_names_its_references_tab(self):
         steps = steps_of("thesis")
-        self.assertEqual(steps[2], "Read the report, tab by tab, and its References.")
+        # session 14100 (Samuel's ruling B1 of 6 December 2026): a reviewer reads the finished reports; Run is off
+        self.assertEqual(steps[0], "Open one of the finished reports.")
+        self.assertEqual(steps[1], "Read it tab by tab, with its charts and References.")
+        self.assertNotIn("Press Run", " ".join(steps))
+        # with no finished report in a reviewer's showcase, no step sends the reader to one (lib/start.ts doorsFor)
+        lib = src("site", "lib", "start.ts")
+        self.assertIn('return DOORS.map((d) => (d.id === "thesis" && reports === 0 ? { ...d, steps: THESIS_STEPS_NONE } : d));', lib)
+        none = re.search(r"export const THESIS_STEPS_NONE: \[string, string, string\] = \[(.*?)\];", lib).group(1)
+        self.assertNotIn("report", none.split(",")[0].replace("builds a report", ""))
+        self.assertNotIn("finished", none)
         self.assertIn('{ id: "references", label: "References" }', src("site", "lib", "thesis", "view.ts"))
         self.assertIn('export const NICHE_LABEL = "Niche:', src("site", "lib", "thesis", "niche.ts"))
         self.assertIn('{busy ? "Sending" : "Run"}', src("site", "components", "thesis", "RunForm.tsx"))
