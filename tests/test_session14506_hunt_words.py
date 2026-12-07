@@ -1,7 +1,8 @@
 """Session 14506 (chain 805): three plain faults of words or precision on the weekly hunt's card.
 
 The review of 7 December 2026 re-did the hunt's run of 5 December by hand and read its two open drafts, net imports on
-stress days for CAISO and for ERCOT. Three of its five faults are mended here, each with its test:
+stress days for CAISO and for ERCOT. Two of its five faults are mended here, each with its test, and a third is
+documented and left for the owner's ruling (faults 2 and 3 are his words to rule on and are not touched):
 
     1  the card's third box was labelled "The three tests" and printed "5 of 3": the tests passed over a fixed 3, under
        a label that named a count, where five tests decide. The box now gives the tests passed over the tests that
@@ -11,8 +12,9 @@ stress days for CAISO and for ERCOT. Three of its five faults are mended here, e
        pattern's own or more (hunt.claim_decimals): no value is printed coarser than its own first digit, and the
        printed last value less the printed first value is the printed change.
     5  "The direction holds in 5 of the 6 full years after 2019" stood over CAISO's series, whose yearly moves are 2
-       down and 4 up: the line printed test 1's count (the later years below the first year's value). It now counts
-       what it says, the yearly moves in the direction of the whole change (hunt.moves_with).
+       down and 4 up: the line prints test 1's count, the later full years whose value lies on the claim's side of the
+       first year's value (5 of 6). NOT mended: the count decides test 1 and stays, and the line's words are the
+       owner's to rule on. One test here documents what the number counts.
 
 The yearly values below are the two drafts' own CSVs of 5 December 2026 (computed by hunt_measures.stress_day_imports
 from the ERW tables eia930_daily_demand and eia930_daily_total_interchange, EIA's Form 930 figures for ERCOT and CAISO).
@@ -103,6 +105,85 @@ class TheTestsBox(unittest.TestCase):
         card, c = built("caiso")
         self.assertEqual(card["callouts"][2]["before"], {"period": "years on its side", "text": "5 of 6"})
         self.assertEqual((c["years_held"], c["years_after"]), (5, 6))
+
+
+class ThePrintedFigures(unittest.TestCase):
+    """Fault 4: the claim's two values and its change are printed so that none is coarser than its own first digit and
+    the three subtract as printed."""
+
+    def test_ercots_fact_line_prints_its_last_value_to_its_first_digit(self):
+        card, _ = built("ercot")
+        self.assertIn("0.05 percent of demand in 2025, down from 0.54 percent of demand in 2019.", card["subtitle"])
+        self.assertNotIn("0.1 percent of demand in 2025", card["subtitle"])
+
+    def test_ercots_caption_subtracts(self):
+        card, _ = built("ercot")
+        self.assertIn("2019: 0.54 percent of demand. 2025: 0.05 percent of demand. A change of -0.49 percent of demand.", card["hunt"]["caption"])
+
+    def test_ercots_first_box_and_its_pictures_labels(self):
+        card, _ = built("ercot")
+        box = card["callouts"][0]
+        self.assertEqual((box["before"]["text"], box["after"]["text"]), ("0.54 percent of demand", "0.05 percent of demand"))
+        self.assertEqual(card["chart"]["decimals"], 2)           # card_image prints the marked point and the first year's line with it
+
+    def test_caisos_figures_print_as_before(self):
+        card, _ = built("caiso")
+        self.assertIn("11.5 percent of demand in 2025, down from 21.6 percent of demand in 2019.", card["subtitle"])
+        self.assertIn("2019: 21.6 percent of demand. 2025: 11.5 percent of demand. A change of -10.1 percent of demand.", card["hunt"]["caption"])
+        self.assertEqual(card["chart"]["decimals"], 1)
+
+    def test_the_three_printed_numbers_subtract_on_both_drafts(self):
+        for region in ("caiso", "ercot"):
+            first, last, change = (decimal.Decimal(x) for x in claim_line(built(region)[0]))
+            self.assertEqual(last - first, change, region)
+
+    def test_no_printed_value_is_off_by_more_than_half_its_own_first_digit(self):
+        for region in ("caiso", "ercot"):
+            card, c = built(region)
+            first, last, change = (float(x) for x in claim_line(card))
+            for printed, v in ((first, c["first"]), (last, c["last"]), (change, c["change"])):
+                self.assertLessEqual(abs(printed - v), 0.5 * 10 ** math.floor(math.log10(abs(v))) + 1e-12, (region, printed, v))
+
+    def test_the_cards_numbers_are_the_unrounded_ones(self):
+        card, c = built("ercot")
+        self.assertEqual((card["numbers"]["first"], card["numbers"]["last"]), (0.538294195847192, 0.051981430528207064))
+        self.assertEqual(card["numbers"]["change"], 0.051981430528207064 - 0.538294195847192)
+        self.assertEqual(card["chart"]["mark"]["value"], 0.051981)
+        self.assertTrue(c["passed"])
+
+    # the rule itself, on made-up numbers: (decimals of the two values, decimals of the change)
+    def claim(self, first, last):
+        return {"first": first, "last": last, "change": last - first}
+
+    def test_the_rule_on_the_two_drafts(self):
+        self.assertEqual(hunt.claim_decimals(P, built("ercot")[1]), (2, 2))
+        self.assertEqual(hunt.claim_decimals(P, built("caiso")[1]), (1, 1))
+
+    def test_a_pattern_whose_figures_already_print_right_keeps_its_decimals(self):
+        self.assertEqual(hunt.claim_decimals(dict(P, decimals=2), self.claim(1.0, 5.0)), (2, 2))
+        self.assertEqual(hunt.claim_decimals(dict(P, decimals=0), self.claim(3.0, 7.0)), (0, 0))        # whole numbers stay whole
+        self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), self.claim(0.0, 2.5)), (1, 1))        # a zero is printed as it is
+
+    def test_one_more_decimal_when_the_rounded_numbers_do_not_subtract(self):
+        # 1.0 and 2.1 with a change of 1.0 at one decimal; 1.04, 2.06 and 1.02 at two
+        self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), self.claim(1.04, 2.06)), (2, 2))
+
+    def test_a_small_change_is_not_printed_as_zero(self):
+        # 21.6 and 21.6 with a change of 0.0 at one decimal; 21.60, 21.64 and 0.04 at two
+        self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), self.claim(21.60, 21.64)), (2, 2))
+
+    def test_at_most_four_decimals_more_then_the_change_is_printed_finer(self):
+        # made up so that the rounded numbers subtract at none of one to five decimals: the two values are printed to
+        # their first digit and the change with one decimal more, so a reader sees it is not their difference
+        c = self.claim(0.04545455, 1.05454546)
+        values, change = hunt.claim_decimals(dict(P, decimals=1), c)
+        self.assertEqual((values, change), (2, 3))
+        cap = hunt.caption_of(dict(P, decimals=1), "ERCOT, made up", dict(c, first_year="2019", last_year="2025", tests=built("ercot")[1]["tests"]), "Source: none.")
+        self.assertIn("2019: 0.05 percent of demand. 2025: 1.05 percent of demand. A change of +1.009 percent of demand.", cap)
+
+    def test_a_clock_claim_whose_values_do_not_subtract_by_design_keeps_its_decimals(self):
+        # chain 795: an hour of the day that wraps at midnight is printed as measured (23.5, then 0.5) and its change is one hour
+        self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), {"first": 23.5, "last": 0.5, "change": 1.0}), (1, 1))
 
 
 if __name__ == "__main__":

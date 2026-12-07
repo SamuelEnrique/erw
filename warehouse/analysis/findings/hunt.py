@@ -56,6 +56,7 @@ finding's pattern, the measure's own list for a family).
 import argparse
 import base64
 import datetime as dt
+import decimal
 import hashlib
 import io
 import json
@@ -379,7 +380,44 @@ def val(v, P):
     return f"{common.fmt(v, P['decimals'])} {P['unit']}"
 
 
+MORE_DECIMALS = 4   # session 14506: a claim's figures are printed with at most this many decimals more than the pattern's own
+
+
+def _printed(v, nd):
+    """A number as common.fmt prints it at nd decimals, read back exactly."""
+    return decimal.Decimal(common.fmt(v, nd).replace(",", ""))
+
+
+def claim_decimals(P, c):
+    """Session 14506: (the decimals the claim's two values are printed with, the decimals its change is printed with).
+    The pattern's own count printed ERCOT's 0.052 percent of demand as "0.1", and "0.5", "0.1" and "a change of -0.5"
+    did not subtract (the review of 7 December 2026). Both counts are the smallest from the pattern's own up to
+    MORE_DECIMALS more at which
+      a. none of the first value, the last value and the change, when not zero, is smaller than one unit of the last
+         printed digit: a figure is printed at least to its own first digit, so the rounding moves it by no more than
+         half a unit of that digit; and
+      b. the printed last value less the printed first value is the printed change.
+    When no count in that span does both, the two values are printed at the smallest count that does (a) (the largest
+    of the span when none does) and the change with one decimal more, so a reader sees that it is taken from the
+    unrounded values. An hour of the day that wraps at midnight (chain 795) is printed as measured and its two values
+    do not subtract to its change by design: for it only (a) applies. No number of the claim changes, only how the
+    three are printed."""
+    first, last, change = c["first"], c["last"], c["change"]
+    line = abs((last - first) - change) <= 1e-9 * max(1.0, abs(change))
+    span = range(P["decimals"], P["decimals"] + MORE_DECIMALS + 1)
+    to_its_digit = [nd for nd in span if all(v == 0 or abs(v) >= 10 ** -nd for v in (first, last, change))]
+
+    def subtracts(nd):
+        return not line or _printed(last, nd) - _printed(first, nd) == _printed(change, nd)
+    for nd in to_its_digit:
+        if subtracts(nd):
+            return nd, nd
+    nd = to_its_digit[0] if to_its_digit else span[-1]
+    return (nd, nd) if subtracts(nd) else (nd, nd + 1)
+
+
 def fact_of(P, words, c, beside=""):
+    P = dict(P, decimals=claim_decimals(P, c)[0])        # session 14506: the two values at the claim's own count of decimals
     return (f"{words}: {P['label']}, {val(c['last'], P)} in {c['last_year']}, {c['direction']} from {val(c['first'], P)} in {c['first_year']}. "
             f"The direction holds in {c['years_held']} of the {c['years_after']} full years after {c['first_year']}.{beside}")
 
@@ -461,9 +499,11 @@ def sources_comment(region, tables, helpers=(), other_years=()):
 def caption_of(P, words, c, source_line, beside=""):
     """The LinkedIn caption, computed from the claim's numbers. A draft for a person to edit: it states and does not explain."""
     t = {x["name"]: x["words"] for x in c["tests"]}
+    nd, nd_change = claim_decimals(P, c)                 # session 14506: the three numbers subtract as printed
+    V, C = dict(P, decimals=nd), dict(P, decimals=nd_change)
     return "\n".join([
         f"{words}: {P['label']}.",
-        f"{c['first_year']}: {val(c['first'], P)}. {c['last_year']}: {val(c['last'], P)}. A change of {'+' if c['change'] > 0 else '-'}{val(abs(c['change']), P)}.",
+        f"{c['first_year']}: {val(c['first'], V)}. {c['last_year']}: {val(c['last'], V)}. A change of {'+' if c['change'] > 0 else '-'}{val(abs(c['change']), C)}.",
         *([beside.strip()] if beside else []),
         "",
         "Checked three ways before it was drafted:",
@@ -586,6 +626,7 @@ def build_draft(P, region, words, series, c, why, module_card, tables, out_dir, 
         source_line = source_line_of(P, region, tables, helpers)
         read_words = f"read by year from the rows of the finding {P['module']} computed on this run's tables"
     shown = list(c["years"])                             # the full years the claim rests on; the CSV holds every year
+    V = dict(P, decimals=claim_decimals(P, c)[0])        # session 14506: the claim's two values, on the box and on the picture's labels
     tests_words = " ".join(f"{t['name'].capitalize()}: {t['words']} ({'passed' if t['passed'] else 'failed'})." for t in c["tests"])
     files = [f"{did}.csv", f"{did}.do", f"{did}.py", f"{did}_1200x627.png", f"{did}_1080x1080.png", f"{did}_caption.txt"]
     card = {"id": "hunt_pattern", "card_id": did, "title": f"{P['title']}: {words.upper()}", "kind": "visual", "subtitle": fact, "draft": True,
@@ -593,8 +634,8 @@ def build_draft(P, region, words, series, c, why, module_card, tables, out_dir, 
             "chart": {"kind": "flag_line", "x": shown, "x_label": "full years held; the last one is marked",
                       "series": [{"name": f"{words}: {P['label']}", "type": "line", "unit": P["unit"], "values": [common.round6(series[y][0]) for y in shown]}],
                       "mark": {"x": c["last_year"], "value": common.round6(c["last"]), "label": "the last full year"},
-                      "ref_lines": [{"name": f"{c['first_year']}", "value": common.round6(c["first"])}], "y_left_label": P["unit"], "decimals": P["decimals"]},
-            "callouts": [common.callout("The claim", c["first_year"], val(c["first"], P), c["last_year"], val(c["last"], P)),
+                      "ref_lines": [{"name": f"{c['first_year']}", "value": common.round6(c["first"])}], "y_left_label": P["unit"], "decimals": V["decimals"]},
+            "callouts": [common.callout("The claim", c["first_year"], val(c["first"], V), c["last_year"], val(c["last"], V)),
                          common.callout("How large", "typical yearly move", val(c["typical_move"], P), "this change, in those", common.fmt(c["strength"], 1)),
                          # session 14506: the tests passed over the tests that decided (it printed "5 of 3" under "The three
                          # tests" since session 316 made them five); the label names no count, as deep/builder.py's does
