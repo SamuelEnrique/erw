@@ -3,12 +3,20 @@
 
 Energy Research Warehouse (ERW). The audit of 26 November 2026 (docs/reviews/analysis-model-audit-2026-11-26.md) found
 that the hunt's five tests let through drafts a reader would take wrongly: a step read as a trend (finding 6), a
-change over fewer than eight years (finding 7), a mean of clock hours across midnight (finding 4), hours chosen by net
-load (finding 3), a held grid's figure (finding 2). This file writes those findings as checks, adds four of the same
+mean of clock hours across midnight (finding 4), hours chosen by net load (finding 3), a held grid's figure
+(finding 2). This file writes those findings as checks, adds four of the same
 kind seen on 7 December (a year that leaves and comes back, a typical move near zero, years missing inside the window,
 years that do not follow the two end years, a battery or storage word), and runs them over every draft of docs/findings. A draft with a flag is not wrong: the
 flag names what a reader should look at before the sentence is used. A draft with no flag is not approved: only the
 owner approves, at /internal/findings, having run the Stata himself (the ruling of 12 October 2026).
+
+The rulings decided on 29 November 2026 (docs/reviews/rulings-decided-2026-11-29.md) hold here. "A floor of eight
+years? No": fewer than eight full years is a note beside a draft (NOTES), never a flag, and keeps no draft off the
+list. "Tight hours by demand? No": the flag says how the hours are chosen and changes nothing. "Which test against
+chance? Left": no check here is one. The statistics block that ruling landed (deep/whole_hunt.py: the step-or-trend
+shape, the claims counted over the whole hunt) is the lasting place for the shape; this file reads the same rule
+(findings_common.step_or_trend) from each draft's yearly file, because no card of a deep draft held the block on
+7 December.
 
 It reads files of the repository only: the draft audit of 19 November (docs/reviews/findings-audit-2026-11-19: the
 inventory, the verdict table, what a publisher already prints), the shortlist of forty, each draft's yearly CSV and
@@ -43,7 +51,7 @@ RANKED = os.path.join("docs", "reviews", "findings-ranked-2026-11-06.md")
 DRAFTS = os.path.join("docs", "findings")
 CONSEQUENCE = os.path.join("docs", "reviews", "findings-next-2026-12-07", "consequence_2026-11-19.csv")
 
-MIN_YEARS = 8            # finding 7: nine of the forty rested on six or seven years
+NOTE_YEARS = 8           # finding 7's count (nine of the forty rest on six or seven years): a note, not a floor (ruled 29 November)
 SPIKE_MOVES = 3.0        # a year that leaves and comes back: both moves around it larger than this many typical moves
 ZERO_SHARE = 0.4         # this share of the yearly moves equal to zero: the typical move is near zero
 P_TREND = 0.05           # a straight line through the full years (findings_common.trend_p, the weekly hunt's) above this
@@ -67,14 +75,19 @@ FLAGS = {
     "held_grid": "names a held grid, or a region EIA names for one",
     "battery": "a battery or storage word",
     "no_claim": "the yearly file does not hold the claim's first and last year",
-    "short": f"fewer than {MIN_YEARS} full years (finding 7)",
     "step": "a step by the engine's own rule, written as a change between two years (finding 6)",
     "spike": "one year leaves and comes back",
     "flat": "the typical yearly move is near zero, so the strength divides by almost nothing",
     "gaps": "years missing inside the window",
     "no_trend": f"the years between do not follow the two end years: a straight line through them is not told from flat (p above {P_TREND})",
-    "clock": "a mean of clock hours (finding 4)",
-    "net_load": "hours chosen by net load (finding 3)",
+    "clock": "a mean of clock hours (finding 4): the measure is a circular mean since 29 November, and the draft's stored figure moves when the hunt next runs",
+    "net_load": "hours chosen by net load, as the method note defines them (finding 3; ruled on 29 November to stay so)",
+}
+
+# Beside a draft, never a reason to leave it off the list.
+NOTES = {
+    "short": f"fewer than {NOTE_YEARS} full years (finding 7; no floor of eight years, ruled 29 November)",
+    "one_a_year": "one observation a year: the test 'sample large enough' cannot fail",
 }
 
 
@@ -125,8 +138,6 @@ def flags(m, candidate="", text="", verdict="passed", license="public"):
     if m is None:
         out.append("no_claim")
     else:
-        if m["years"] < MIN_YEARS:
-            out.append("short")
         if m["shape"] == "step":
             out.append("step")
         if m["spike_years"]:
@@ -141,6 +152,16 @@ def flags(m, candidate="", text="", verdict="passed", license="public"):
         out.append("clock")
     if candidate.startswith("tight_") or "tightest hours" in text:
         out.append("net_load")
+    return out
+
+
+def notes(m, one_a_year=False):
+    """The keys of NOTES a draft carries."""
+    out = []
+    if m is not None and m["years"] < NOTE_YEARS:
+        out.append("short")
+    if one_a_year:
+        out.append("one_a_year")
     return out
 
 
@@ -244,7 +265,8 @@ def drafts(root=ROOT):
                "in_forty": "yes" if slug in forty else "no", "verdict": verdict.get(slug, ""), "known": known.get(slug, ""),
                "license": r["license"], "consequence": c if c is not None else "", "novelty": nov,
                "rank_sum": (c + nov + st) if (c is not None and st is not None) else "",
-               "flags": ";".join(fl), "one_observation_a_year": "yes" if obs is not None and obs <= 1 else "no",
+               "flags": ";".join(fl), "notes": ";".join(notes(m, obs is not None and obs <= 1)),
+               "one_observation_a_year": "yes" if obs is not None and obs <= 1 else "no",
                "tables": r["tables"], "sentence": r["sentence"]}
         for k in ("first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "zero_moves", "gaps"):
             v = "" if m is None or m[k] is None else m[k]
@@ -268,7 +290,7 @@ def reading_list(rows):
 
 COLS = ["family", "slug", "draft_id", "chain", "candidate", "region", "in_forty", "verdict", "known", "license", "consequence", "novelty", "rank_sum",
         "first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "spike_years", "zero_moves",
-        "gaps", "one_observation_a_year", "flags", "tables", "sentence"]
+        "gaps", "one_observation_a_year", "flags", "notes", "tables", "sentence"]
 
 
 FIGURES = ("first", "last", "change", "typical_move")
@@ -300,11 +322,13 @@ def site_file(rows, kept, day):
     clean = sum(1 for r in rows if r["in_forty"] == "no" and not r["flags"])
     out = {"made": day, "made_by": "warehouse/analysis/findings/deep/review.py",
            "audit": "docs/reviews/analysis-model-audit-2026-11-26.md", "doc": "docs/reviews/findings-next-2026-12-07.md",
-           "flags": FLAGS, "counts": {"drafts": len(rows), "forty_no_flag": clean40, "rest_no_flag": clean, "listed": len(kept)},
+           "rulings": "docs/reviews/rulings-decided-2026-11-29.md",
+           "flags": FLAGS, "notes": NOTES, "counts": {"drafts": len(rows), "forty_no_flag": clean40, "rest_no_flag": clean, "listed": len(kept)},
            "list": [r["draft_id"] for r in kept], "drafts": {}}
     for r in rows:
         out["drafts"][r["draft_id"]] = {
-            "flags": [k for k in r["flags"].split(";") if k], "years": r["years"] if r["years"] != "" else None,
+            "flags": [k for k in r["flags"].split(";") if k], "notes": [k for k in r["notes"].split(";") if k],
+            "years": r["years"] if r["years"] != "" else None,
             "first_year": r["first_year"] if r["first_year"] != "" else None, "last_year": r["last_year"] if r["last_year"] != "" else None,
             "shape": r["shape"] or None, "break_year": r["break_year"] or None,
             "p_trend": round(float(r["p_trend"]), 4) if r["p_trend"] != "" else None,
@@ -321,6 +345,12 @@ def counts(rows):
     return out
 
 
+def note_counts(rows):
+    """For each note, how many of the forty and how many of the other drafts carry it."""
+    return {key: (sum(1 for r in rows if r["in_forty"] == "yes" and key in r["notes"].split(";")),
+                  sum(1 for r in rows if r["in_forty"] == "no" and key in r["notes"].split(";"))) for key in NOTES}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="The hunt's drafts with the audit's checks as flags, and a reading list.")
     ap.add_argument("--out", help="the folder the two CSV files are written to (docs/reviews/findings-next-<day>); none: print only")
@@ -332,6 +362,8 @@ def main(argv=None):
     print(f"drafts {len(rows)}; the forty {sum(1 for r in rows if r['in_forty'] == 'yes')}; with no flag: {sum(1 for r in rows if r['in_forty'] == 'yes' and not r['flags'])} of the forty, {len(clean)} of the rest; listed at two regions a candidate: {len(kept)}")
     for key, (a40, rest) in counts(rows).items():
         print(f"  {key}: the forty {a40}, the rest {rest}  ({FLAGS[key]})")
+    for key, (a40, rest) in note_counts(rows).items():
+        print(f"  note {key}: the forty {a40}, the rest {rest}  ({NOTES[key]})")
     if a.out:
         os.makedirs(a.out, exist_ok=True)
         src = "warehouse/analysis/findings/deep/review.py from the draft audit of 19 November 2026, each draft's yearly CSV and the ranking of 6 November"

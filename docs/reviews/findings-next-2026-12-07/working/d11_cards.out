@@ -1,0 +1,8 @@
+C:\Users\Shared\Documents\erw-w2\runs\c805\partd\d11_cards.py:38: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  f.write("# Chain 805 (s14505, part D): the statistics block on the deep drafts of the review list (scanner_drafts), read " + __import__("datetime").datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ") + chr(10))
+columns: ['id', 'flag_key', 'rule', 'table_name', 'series_key', 'flag_date', 'value', 'strength', 'scanner_version', 'flag', 'card', 'state', 'raised_at', 'state_at', 'state_history', 'request_id', 'files']
+deep drafts in the review list: 549 [('draft', 549)]
+with the block: 0 by state: [(('draft', 'no'), 549)]
+keys: []
+step: [('', 549)]
+one block: None

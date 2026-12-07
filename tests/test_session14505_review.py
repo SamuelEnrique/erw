@@ -29,12 +29,16 @@ class Checks(unittest.TestCase):
         self.assertEqual((m["shape"], m["break_year"]), ("step", "2020"))
         self.assertIn("step", review.flags(m))
 
-    def test_fewer_than_eight_years_is_flagged(self):
+    def test_fewer_than_eight_years_is_a_note_and_never_a_flag(self):
+        # the ruling decided on 29 November 2026: "A floor of eight years? No." The count stays beside the draft.
         m = review.measure(list(range(2019, 2026)), [1, 2, 3, 4, 5, 6, 7])
         self.assertEqual(m["years"], 7)
-        self.assertIn("short", review.flags(m))
+        self.assertNotIn("short", review.FLAGS)
+        self.assertNotIn("short", review.flags(m))
+        self.assertEqual(review.notes(m), ["short"])
         m8 = review.measure(list(range(2018, 2026)), [1, 2, 3, 4, 5, 6, 7, 8.5])
-        self.assertNotIn("short", review.flags(m8))
+        self.assertEqual(review.notes(m8), [])
+        self.assertEqual(review.notes(m8, one_a_year=True), ["one_a_year"])
 
     def test_a_year_that_leaves_and_comes_back(self):
         years = list(range(2016, 2026))
@@ -109,6 +113,9 @@ class Files(unittest.TestCase):
         self.assertEqual(c["clock"][0], 1)
         self.assertEqual(c["held_grid"][0], 2)
         self.assertEqual(c["audit"][0], 0)                             # the forty were chosen from the drafts that passed
+        # finding 7: nine of the forty on six or seven years; the tenth is draft 2 of the sheet, counted here from
+        # its yearly file's full years
+        self.assertEqual(review.note_counts(self.rows)["short"][0], 10)
 
     def test_a_real_draft_with_a_year_that_leaves_and_returns(self):
         r = self.by["ba-load-factor-ba-nwmt"]                          # 73.4, 72.3, 49.0, 68.6, ... percent: 2021 stands alone
@@ -162,9 +169,13 @@ class Files(unittest.TestCase):
         self.assertEqual(held["counts"], {"drafts": 549, "forty_no_flag": sum(1 for r in self.rows if r["in_forty"] == "yes" and not r["flags"]),
                                           "rest_no_flag": len(clean), "listed": len(kept)})
         for row in held["drafts"].values():                            # no sentence and no figure: the page has the draft's own
-            self.assertEqual(sorted(row), ["break_year", "first_year", "flags", "last_year", "order", "p_trend", "shape", "spike_years", "years"])
+            self.assertEqual(sorted(row), ["break_year", "first_year", "flags", "last_year", "notes", "order", "p_trend", "shape", "spike_years", "years"])
             for k in row["flags"]:
                 self.assertIn(k, held["flags"])
+            for k in row["notes"]:
+                self.assertIn(k, held["notes"])
+        self.assertNotIn("short", held["flags"])                       # no floor of eight years (ruled 29 November 2026)
+        self.assertEqual(held["rulings"], "docs/reviews/rulings-decided-2026-11-29.md")
 
     def test_the_internal_page_draws_the_line_beside_each_draft(self):
         page = open(os.path.join(ROOT, "site", "app", "internal", "findings", "page.tsx"), encoding="utf-8").read()
@@ -181,7 +192,8 @@ class Files(unittest.TestCase):
     def test_the_reading_list(self):
         clean, kept = review.reading_list(self.rows)
         self.assertTrue(all(r["in_forty"] == "no" and not r["flags"] for r in clean))
-        self.assertTrue(all(r["verdict"] in ("passed", "passed after a fix") and r["years"] >= review.MIN_YEARS and r["shape"] == "trend" for r in clean))
+        self.assertTrue(all(r["verdict"] in ("passed", "passed after a fix") and r["shape"] == "trend" for r in clean))
+        self.assertTrue(any("short" in r["notes"].split(";") for r in kept))   # no floor of eight years: such a draft is listed, with its note
         seen = {}
         for r in kept:
             seen[r["candidate"]] = seen.get(r["candidate"], 0) + 1

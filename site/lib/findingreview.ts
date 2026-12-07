@@ -1,7 +1,8 @@
 // Energy Research Warehouse (ERW) site, chain 805 (session 14505): the hunt's drafts read again, beside each draft at
 // /internal/findings. The audit of 26 November 2026 (docs/reviews/analysis-model-audit-2026-11-26.md) found that the
-// hunt's five tests let through drafts a reader would take wrongly: a step read as a change between two years, fewer
-// than eight years, a mean of clock hours, hours chosen by net load, a held grid. warehouse/analysis/findings/deep/
+// hunt's five tests let through drafts a reader would take wrongly: a step read as a change between two years, a mean
+// of clock hours, hours chosen by net load, a held grid. Fewer than eight years is a note and not a flag (the ruling
+// decided on 29 November 2026: no floor of eight years). warehouse/analysis/findings/deep/
 // review.py runs those findings as checks over every draft's own yearly file and writes data/findings_review.json,
 // read here at build. A flag names what to look at before the sentence is used; it does not say the figure is wrong,
 // and a draft with no flag is not approved: only the owner approves. Server code only, the internal view only.
@@ -9,11 +10,11 @@ import "server-only";
 import file from "@/data/findings_review.json";
 
 export type ReviewRow = {
-  flags: string[]; years: number | null; first_year: number | null; last_year: number | null;
+  flags: string[]; notes: string[]; years: number | null; first_year: number | null; last_year: number | null;
   shape: string | null; break_year: string | null; p_trend: number | null; spike_years: string; order: number;
 };
 export type ReviewFile = {
-  made: string; made_by: string; audit: string; doc: string; flags: Record<string, string>;
+  made: string; made_by: string; audit: string; rulings: string; doc: string; flags: Record<string, string>; notes: Record<string, string>;
   counts: { drafts: number; forty_no_flag: number; rest_no_flag: number; listed: number };
   list: string[]; drafts: Record<string, ReviewRow>;
 };
@@ -30,6 +31,11 @@ export function reviewWords(row: ReviewRow): string {
   }
   const words = row.flags.map((k) => REVIEW.flags[k] ?? k);
   return `${row.flags.length} ${row.flags.length === 1 ? "flag" : "flags"}: ${words.join("; ")}`;
+}
+
+/** The notes beside a draft, in the checks' own words: never a flag, and no reason to leave a draft off the list. */
+export function reviewNotes(row: ReviewRow): string {
+  return (row.notes ?? []).map((k) => REVIEW.notes[k] ?? k).join("; ");
 }
 
 /** What the checks measured, for the hover: the years, the shape by the engine's own rule, the straight line's p. */

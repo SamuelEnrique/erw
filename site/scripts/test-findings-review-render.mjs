@@ -13,7 +13,7 @@ import { createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const { REVIEW, reviewOf, reviewWords, reviewMeasures } = await import("../lib/findingreview.ts");
+const { REVIEW, reviewOf, reviewWords, reviewMeasures, reviewNotes } = await import("../lib/findingreview.ts");
 const { AUDIT, SHEET } = await import("../lib/findingaudit.ts");
 const { ReviewLine } = await import("../components/analysis/ReviewLine.tsx");
 const fails = [];
@@ -56,7 +56,17 @@ const d3 = SHEET.find((s) => REVIEW.drafts[s.id].flags.includes("net_load"));
 html = unesc(renderToStaticMarkup(h(ReviewLine, { id: d3.id, row: reviewOf(d3.id) })));
 const row3 = reviewOf(d3.id);
 check(html.includes(`${row3.flags.length} ${row3.flags.length === 1 ? "flag" : "flags"}: `) && row3.flags.every((k) => html.includes(REVIEW.flags[k])), `the line's words for a flagged draft: ${html.slice(0, 300)}`);
-check(reviewWords(row3).includes("hours chosen by net load (finding 3)"), "the flag is not written in the checks' words");
+check(reviewWords(row3).includes("hours chosen by net load, as the method note defines them (finding 3; ruled on 29 November to stay so)"), "the flag is not written in the checks' words");
+
+// fewer than eight full years is a note and never a flag (the ruling decided on 29 November 2026: no floor of eight
+// years): such a draft can be on the reading list, and its line says "Noted"
+check(!REVIEW.flags.short && Boolean(REVIEW.notes.short), "fewer than eight years is a flag, or has no words as a note");
+const shortListed = REVIEW.list.find((id) => REVIEW.drafts[id].notes.includes("short"));
+check(Boolean(shortListed) && REVIEW.drafts[shortListed].years < 8, "no draft of under eight years is on the reading list");
+html = unesc(renderToStaticMarkup(h(ReviewLine, { id: shortListed, row: reviewOf(shortListed) })));
+check(html.includes('data-review-flags="0"') && html.includes(`data-review-notes="${shortListed}"`) && html.includes(`Noted: ${reviewNotes(reviewOf(shortListed))}.`) && html.includes("no floor of eight years"), `the line of a listed draft of under eight years: ${html.slice(0, 400)}`);
+const noNote = REVIEW.list.find((id) => REVIEW.drafts[id].notes.length === 0);
+check(!noNote || !renderToStaticMarkup(h(ReviewLine, { id: noNote, row: reviewOf(noNote) })).includes("Noted:"), "a draft with no note says Noted");
 
 // a step names its year; a year that leaves and comes back is named
 const step = ids.find((id) => REVIEW.drafts[id].shape === "step");
@@ -73,7 +83,7 @@ check(reviewOf("scan-record-000000000000") === null && renderToStaticMarkup(h(Re
 const text = fs.readFileSync(path.join(here, "..", "data", "findings_review.json"), "utf-8");
 const keys = new Set();
 for (const id of ids) for (const k of Object.keys(REVIEW.drafts[id])) keys.add(k);
-check([...keys].sort().join(",") === "break_year,first_year,flags,last_year,order,p_trend,shape,spike_years,years", `a row holds another field: ${[...keys].sort().join(",")}`);
+check([...keys].sort().join(",") === "break_year,first_year,flags,last_year,notes,order,p_trend,shape,spike_years,years", `a row holds another field: ${[...keys].sort().join(",")}`);
 check(!text.includes(String.fromCharCode(0x2014)) && !text.includes(String.fromCharCode(0x2013)), "a dash in findings_review.json");
 
 if (fails.length) {
