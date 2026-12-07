@@ -1,0 +1,5 @@
+27566:FAIL: test_the_copy_is_byte_for_byte (test_session1011.Route.test_the_copy_is_byte_for_byte)
+27575:FAIL: test_no_hunt_draft_is_kept_as_a_file_in_git (test_session258.EveryCardFileInGit.test_no_hunt_draft_is_kept_as_a_file_in_git)
+27585:Ran 12896 tests in 1178.006s
+27587:FAILED (failures=2, skipped=659)
+exit=1 seconds=1197 end=2026-12-07T01:40:16Z

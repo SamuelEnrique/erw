@@ -1,0 +1,9 @@
+forty with a note: 20 with a flag: 19
+all with no flag: 198
+event 30 no_claim 16 both 0
+shape column: Counter({'trend': 302, 'step': 225, '': 22})
+shape by event/no_claim: Counter({(False, False, True): 503, (True, False, True): 24, (False, True, False): 16, (True, False, False): 6})
+p_trend present: 528
+chains: Counter({'502': 364, '164': 185})
+forty by chain: Counter({'502': 22, '164': 18})
+list by chain: Counter({'502': 74, '164': 73})

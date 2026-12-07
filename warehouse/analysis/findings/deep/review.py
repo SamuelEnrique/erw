@@ -21,7 +21,10 @@ shape, the claims counted over the whole hunt) is the lasting place for the shap
 Samuel's answers of 30 November 2026 (docs/reviews/for-samuel-2026-11-30.md) hold too. Answer 4: "Your hold covers
 those grids' own prices. EIA publishes their demand, generation and carbon free of any license." So a draft that
 names a held grid or its area on another publisher's rows carries a note (held_area), not a flag; a table that needs
-a license is the flag. The two lists still repeat no sentence and no figure of such a draft: the draft holds them.
+a license is the flag. The answer names EIA's figures; a draft noted so on another table (the regional weather table,
+FERC Form 714's filed forecasts) is covered by no answer, and the note says only what the words name. The two lists
+still repeat no sentence and no yearly value of such a draft (its count of years, its strength and its p are kept):
+the draft holds them.
 
 It reads files of the repository only: the draft audit of 19 November (docs/reviews/findings-audit-2026-11-19: the
 inventory, the verdict table, what a publisher already prints), the shortlist of forty, each draft's yearly CSV and
@@ -99,7 +102,7 @@ FLAGS = {
 NOTES = {
     "short": f"fewer than {NOTE_YEARS} full years (finding 7; no floor of eight years, ruled 29 November)",
     "one_a_year": "one observation a year: the test 'sample large enough' cannot fail",
-    "held_area": "names a held grid or its area on another publisher's rows (EIA's, LBNL's): public by the answer of 30 November; the lists repeat no figure of it",
+    "held_area": "names a held grid or its area on another publisher's rows: EIA's are public by the answer of 30 November, which names no other publisher; the lists repeat no sentence and no yearly value of it",
     "big_year": "one year's move is larger than the whole change the sentence states",
 }
 

@@ -1,0 +1,102 @@
+=== OLD
+One read was made of the review list (`scanner_drafts`, over the database, nothing written); nothing else was asked of a service. Seven readers worked side by side, each with its own scripts, and an eighth read this file and the reading list cold; their working papers, scripts and outputs are in [`findings-next-2026-12-07/working/`](https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-next-2026-12-07/working/) (where a paper says `runs/c805/partd/`, it means that folder).
+=== NEW
+The review list (`scanner_drafts`) was read twice, nothing written: once over the database, and once by the internal page of a local build (item 7); nothing else was asked of a service. Seven readers worked side by side, each with its own scripts, and two more read this file and the reading list cold, one after the other; their working papers, scripts and outputs are in `docs/reviews/findings-next-2026-12-07/working/` on the branch `wip/c805-partd` (where a paper says `runs/c805/partd/`, it means that folder).
+=== OLD
+Your answer 4 settles EIA's rows for those grids' areas (public), and your answer 5 SPP's prices (read).
+=== NEW
+Your answer 4 settles EIA's rows for those grids' areas (public). Your answer 5 has SPP's real-time energy prices read on two pages, where its day-ahead ones already were; it does not name SPP's curtailment, its regulation prices or the hunt (for your ruling, 5).
+=== OLD
+Its arithmetic is right in every row that could be re-done.
+=== NEW
+Its arithmetic equals its file wherever it was re-done (every field of 43 of the 96 claims; the other 53 by one check).
+=== OLD
+By your answer 4 of 30 November, rows of EIA about those areas are public; whether each of the 59 is EIA's row or a grid's own was not sorted.
+=== NEW
+Your answer 4 of 30 November makes EIA's rows for New York, New England and the Midwest public (it names those three; its reason, that EIA's figures carry no license, would reach SPP's area too); whether each of the 59 is EIA's row or a grid's own was not sorted.
+=== OLD
+0.79 in 2019 and 0.76 in 2025: flat, not a rise. So:
+=== NEW
+0.79 in 2019 and 0.76 in 2025: no rise between those two years, on one hour of each. So:
+=== OLD
+Both were ruled on 29 November: the shape goes on the card as a caveat (item 8), and there is no floor of eight years.
+=== NEW
+Both were ruled on 29 November: the statistics block goes on the deep drafts' cards (as landed it carries the step-or-trend shape; item 8), and there is no floor of eight years.
+=== OLD
+| changed; SPP's prices are read by your answer 5 |
+=== NEW
+| changed; the control is a day-ahead price of SPP, of the kind the pages already read (the premise of your answer 5, not its answer) |
+=== OLD
+SPP's figures in the impact download, 16 gallery charts and one watch line are a grid's prices you have said may be read. The ten `forecast_error` charts for the areas of NYISO, ISO-NE, MISO, SPP and PJM and the findings download on EIA-930's rows are EIA's figures, public.
+=== NEW
+Less than this file's first correction said. Your answer 5 reads SPP's real-time energy prices on the trader week and the hub pages, where its day-ahead ones already were. The impact download's control and the 16 gallery charts are SPP's energy prices, of that kind, and no answer names them. The watch line is SPP's curtailment and the old watch chart its regulation prices: neither is a price your answer names (for your ruling, 5). The ten `forecast_error` charts and the findings download on EIA-930's rows are EIA's figures: public by your answer 4 for the areas it names (New York, New England, the Midwest), and by its reason, not its words, for SPP's and PJM's.
+=== OLD
+Each ruling on Automated Analysis, against
+=== NEW
+Eight of the ten rulings on Automated Analysis (the other two, the stored chart of 12 November corrected and the words "Hover reads them" taken out, landed as `c56efda13` and were not measured here), against
+=== OLD
+The audit left one test for each finding, "the test that shows it", on nine branches
+=== NEW
+The audit left a test for nine of its 13 findings, "the test that shows it", on nine branches
+=== OLD
+13 still show what the audit found, 6 no longer do.
+=== NEW
+13 still pass, which is how they show what the audit found, and 6 now fail.
+=== OLD
+(its files are of 6 November); the hunt has not run since |
+=== NEW
+(its files are of 6 November); no hunt has rewritten it since the ruling |
+=== OLD
+It found the answers of 30 November, which the first versions had not read (the rulings of 29 November had been found by then), statements stronger than their papers, and counts that were wrong or misattributed.
+=== NEW
+It found the answers of 30 November, which the first versions had not read; the rulings of 29 November asked again, in the state it read (found by then); statements stronger than their papers; and counts that were wrong or misattributed.
+=== OLD
+both are mended there. What it did not check is listed at its end.
+=== NEW
+both are mended there. What it did not check is listed at its end. A second reader then read the corrected files (`d17_report.md`). It found the command under "To finish" pointed at a checkout that does not hold the run files; answer 5 cited for more than it says, and answer 4 for tables that are not EIA's; "six no longer failed", the reverse of the fact; and smaller points. Each is corrected in the present text, and what it did not reach is listed at its end.
+=== OLD
+(and SPP's beside it, which your answer 5 no longer holds)
+=== NEW
+(and SPP's regulation chart beside it, which no answer names)
+=== OLD
+5. **SPP in the hunt's own list.** `daily_chart.HELD` still holds SPP after your answer 5. Whether the hunt and the daily chart read SPP again. Default: as it is, the cautious side.
+=== NEW
+5. **SPP beyond the two pages of your answer 5.** `daily_chart.HELD` still holds SPP, so the hunt and the daily chart leave it out; the weekly results carry a line of SPP's curtailment; the gallery holds 16 charts of SPP's energy prices and one old chart of its regulation prices; the impact study's default control is SPP's South Hub. Whether each follows the answer's reason ("may be public" unless the ERW sells something) or the line of 12 October. Default: each as it is.
+=== OLD
+and the pages are frozen.
+=== NEW
+and by your word of 6 December the reviewer pages are not touched after 21:00 PST (there is no `REVIEW_FREEZE` file).
+=== OLD
+and six no longer failed as written;
+=== NEW
+and six of them failed (each passes while its fault stands, so a failure meant something had been mended);
+=== OLD
+- **Three sentences on EIA's Midwest region** stood, with their figures, in the reading list between 00:52 and 01:04 UTC (one commit of `wip/c805-partd`, `e67595ff0`). They are EIA's figures, public by your answer 4; this chain's own rule is to repeat no figure of a held grid's area, and the present files repeat none.
+=== NEW
+- **Three sentences on the Midwest region** stood, with their figures, in the reading list between 00:52 and 01:04 UTC (one commit, `e67595ff0`, which stays in the pushed branch's history on GitHub). Two are EIA's figures, public by your answer 4; the third is a temperature from the ERW's regional weather table, no grid's figure. This chain's own rule is to repeat no figure of a held grid's area, and the present files repeat none.
+- **The command under "To finish" was wrong for an hour.** It sent the write to the main checkout without `--runs`. Chain 502's run files are in window 2's folder, and the write would have put "not held" on its cards. Found by the second reader and, at the same time, by a search for chain 164's files; both forms were then run without `--write` (`d21_whole502_main.out`: not held; `d21_whole502_runs.out`: 2,277 and 1,418). Nobody had run the wrong one.
+=== OLD
+- This file, and [`findings-next-2026-12-07.md`](https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-next-2026-12-07.md): the review file of the next findings.
+=== NEW
+- This file, and `docs/reviews/findings-next-2026-12-07.md`: the review file of the next findings. Both are on the branch only: a link to main would open nothing until a landing.
+=== OLD
+`d10_` (the cold read),
+=== NEW
+`d10_` and `d17_` (the two cold reads), `d19_` (the page read), `d20_` (the suite on the merged branch), `d21_` (the count run both ways),
+=== OLD
+as were the rerun papers that state a figure of EIA's Midwest region.
+=== NEW
+as were the rerun papers that state a figure of a draft on the Midwest region.
+=== OLD
+EIA's rows and SPP answered on 30 November;
+=== NEW
+EIA's rows answered on 30 November, SPP in part;
+=== OLD
+SPP's prices on the pages (answered: read).
+=== NEW
+SPP's real-time prices on the trader week and the hub pages (answered: read).
+=== OLD
+First without `--write`, to read the line it prints: it should be the 2,277 and 1,418 of item 8.
+=== NEW
+First without `--write`, to read the line it prints: it should be the 2,277 and 1,418 of item 8 (both forms were run so at 01:22 UTC: `d21_whole502_main.out`, `d21_whole502_runs.out`). Those run files (208 MB, 4,816 files, the folder `runs/deep/2026-11-19` of window 2's worktree) are in no repository and in that one place: removing the worktree deletes them.
+=== END

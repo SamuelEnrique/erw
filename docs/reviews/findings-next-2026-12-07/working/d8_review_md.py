@@ -97,6 +97,22 @@ full_changed = [r for r in ran if not re.fullmatch(r"none|changed: 2026", runs[r
 groups = {g: [r for r in listed if r["known"] == g] for g in ("new as far as found", "known in part", "known")}
 assert sum(len(v) for v in groups.values()) == len(listed), [len(v) for v in groups.values()]
 p001 = sum(1 for r in listed if float(r["p_trend"]) < 0.001)
+held_other = [r for r in listed if held(r) and "eia930" not in r["tables"]]
+held_all = [r for r in allrows if held(r)]
+held_by = {"EIA's tables alone": 0, "FERC Form 714's filed forecasts": 0, "the ERW's regional weather table": 0, "another table": 0}
+for r in held_all:
+    ts = r["tables"].split(";")
+    if all(t.startswith("eia930") for t in ts):
+        held_by["EIA's tables alone"] += 1
+    elif any("ferc714" in t for t in ts):
+        held_by["FERC Form 714's filed forecasts"] += 1
+    elif any("region_weather" in t for t in ts):
+        held_by["the ERW's regional weather table"] += 1
+    else:
+        held_by["another table"] += 1
+assert sum(held_by.values()) == len(held_all)
+held_split = ", ".join(f"{v} on {k}" for k, v in held_by.items() if v)
+held_other = [r for r in listed if held(r) and not all(t.startswith("eia930") for t in r["tables"].split(";"))]
 unranked = [r for r in listed if r["rank_sum"] == ""]
 mixed = {}
 for r in allrows:
@@ -113,7 +129,7 @@ A("")
 A("## In one screen")
 A("")
 A(f"- **What was done.** The audit of 26 November ([`analysis-model-audit-2026-11-26.md`]({GH}docs/reviews/analysis-model-audit-2026-11-26.md)) found what the hunt's five tests let through. Its findings are now checks that a script runs over every draft's own yearly file: `warehouse/analysis/findings/deep/review.py` (branch `wip/c805-partd`, tests `tests/test_session14505_review.py`). A flag names what to look at before a sentence is used. It does not say the figure is wrong, it changes no draft's state, and a draft with no flag is not approved.")
-A(f"- **Your rulings of 29 November and your answers of 30 November hold here** ([`rulings-decided-2026-11-29.md`]({GH}docs/reviews/rulings-decided-2026-11-29.md), Automated Analysis; [`for-samuel-2026-11-30.md`]({GH}docs/reviews/for-samuel-2026-11-30.md), answer 4). No floor of eight years: a draft of fewer than eight full years is on the list with a note, {ln['short']} of them. Tight hours stay by net load: the flag says how the hours are chosen and asks nothing. The test against chance was left: no check here is one. EIA's own figures for a held grid's area are public: such a draft carries a note and is on the list ({ln['held_area']} of them), by name only, since this file repeats no figure of one. The statistics block you ruled in (the step-or-trend shape and the hunt's count of claims on each deep draft's card) is the lasting place for the shape; on 7 December no card of the 549 held it (the open-items file, item 8), so the same rule is read here from each draft's yearly file.")
+A(f"- **Your rulings of 29 November and your answers of 30 November hold here** ([`rulings-decided-2026-11-29.md`]({GH}docs/reviews/rulings-decided-2026-11-29.md), Automated Analysis; [`for-samuel-2026-11-30.md`]({GH}docs/reviews/for-samuel-2026-11-30.md), answer 4). No floor of eight years: a draft of fewer than eight full years is on the list with a note, {ln['short']} of them. Tight hours stay by net load: the flag says how the hours are chosen and asks nothing. The test against chance was left: no check here is one. A draft that names a held grid's area carries a note and is on the list ({ln['held_area']} of them): EIA's own figures for New York, New England and the Midwest are public by your answer 4, and {len(held_other)} of the listed {'rests' if len(held_other) == 1 else 'rest'} on a table that is not EIA's ({', '.join(sorted({'`' + t + '`' for r in held_other for t in r['tables'].split(';') if not t.startswith('eia930')}))}), which no answer names. Each is listed by name with its count of years, its strength and its p; this file repeats no sentence and no yearly value of one. The statistics block you ruled in (the step-or-trend shape and the hunt's count of claims on each deep draft's card) is the lasting place for the shape; on 7 December no card of the 549 held it (the open-items file, item 8), so the same rule is read here from each draft's yearly file.")
 A(f"- **The counts.** {len(allrows)} drafts in `docs/findings`. Of the sheet's forty, {len(clean40)} carry no flag and {len(forty) - len(clean40)} carry at least one. Of the other {len(rest)}, {len(clean)} carry no flag; at two regions a candidate (the builder's own rule) that is the list below: **{len(listed)} drafts**.")
 t = "- **Against today's tables.** " + (f"All {len(listed)}" if not not_ran else f"{len(ran)} of the {len(listed)}") + f" were run again from the tables on the data machine, each with its own `reproduce.py`: {len(out_same)} give the sentence's figures at the sentence's decimals (one of them by a rule added for a rounding tie), {len(out_moved) or 'none'} moved, {len(out_not) or 'none'} could not be run."
 if not_ran:
@@ -122,7 +138,7 @@ t += f" {len(newer) or 'None'} " + ("has" if len(newer) <= 1 else "have") + " a 
 t += f". The run is weaker than it sounds: for {n_old} of the {len(ran)} the table's file is older than the draft, so nothing could have moved; in the other {n_new} " + ("no full year changed" if not full_changed else f"a full year changed in {len(full_changed)}") + ". (`findings-next-2026-12-07/working/`: " + ", ".join(f"`{n}`" for n in run_files) + ".)"
 A(t)
 A(f"- **Already printed by a publisher?** By the draft audit's search of 19 November: {len(groups['new as far as found'])} of the {len(listed)} were not found printed (\"new as far as found\"), {len(groups['known in part'])} are known in part, {len(groups['known'])} are known. The list is given in those three groups. The verdict is of a search, region by region: one candidate can be \"new\" in one state and \"known\" in the next.")
-A(f"- **What the list is not.** It is not a test against chance. The hunt of 19 November tested 2,277 claims over 26 families and 1,418 passed (`whole_hunt.py --chain 502`, the count your ruling put on the cards); among the 23 families tested by the five tests, 2,140 were tested and 1,360 passed, 63.6 percent (the open-items file, item 1). A straight line's p under 0.05, the one check here that asks about the years between, is passed by 58 percent of random walks of 11 years (the audit's finding 1); the list's drafts run from {min(int(r['years']) for r in listed)} to {max(int(r['years']) for r in listed)} years. {p001} of the {len(listed)} have a p under 0.001. And a rerun is the hunt's own script on the ERW's own copy of a table: not a second source.")
+A(f"- **What the list is not.** It is not a test against chance. The hunt of 19 November tested 2,277 claims over 26 families and 1,418 passed (`whole_hunt.py --chain 502`, the count your ruling put on the cards); among the 23 families tested by the five tests, 2,140 were tested and 1,360 passed, 63.6 percent (the open-items file, item 1). A straight line's p under 0.05, the nearest thing here to a test, is passed by 58 percent of random walks of 11 years (the audit's finding 1); the list's drafts run from {min(int(r['years']) for r in listed)} to {max(int(r['years']) for r in listed)} years. {p001} of the {len(listed)} have a p under 0.001. And a rerun is the hunt's own script on the ERW's own copy of a table: not a second source.")
 A("")
 A("## The checks")
 A("")
@@ -152,7 +168,7 @@ A("| Note | What it is | Of the forty | Of the other 509 | Of the list |")
 A("|---|---|---:|---:|---:|")
 nsrc = {"short": ("Under eight years", "finding 7's count. Not a floor: \"A floor of eight years? No\" (ruled 29 November)"),
         "one_a_year": ("One observation a year", "a yearly table, where the test \"sample large enough\" cannot fail (finding 3, \"also\")"),
-        "held_area": ("A held grid's area", "the words name a held grid, or EIA's region for one (New York, New England, the Midwest, Central) on EIA's tables. Public by your answer 4 of 30 November; listed by name, its figures not repeated here"),
+        "held_area": ("A held grid's area", f"the words name a held grid, or the region of one (New York, New England, the Midwest, Central) on EIA's tables or the regional weather table. Of the {len(held_all)}: {held_split}. EIA's figures are public by your answer 4 of 30 November, which names the first three regions and no other publisher. Listed by name; no sentence and no yearly value repeated here"),
         "big_year": ("One year larger than the change", "one yearly move is larger than the whole change the sentence states")}
 assert set(nsrc) == set(review.NOTES)
 for key in review.NOTES:
@@ -185,7 +201,10 @@ if unranked:
     A(f"The last {len(unranked)} of the list ({unranked[0]['order']} to {unranked[-1]['order']}) have no consequence score on file, so they stand after the ranked drafts, by strength.")
 A("")
 
-HELD_LINE = "Its sentence and figures are in the draft: it names a held grid's area on EIA's rows (public by your answer 4 of 30 November); this file repeats none."
+def held_line(r):
+    if "eia930" in r["tables"]:
+        return "Its sentence and figures are in the draft: it names a held grid's area on EIA's rows (public by your answer 4 of 30 November); this file repeats none."
+    return f"Its sentence and figures are in the draft: it names a held grid's area on `{r['tables'].replace(';', '`, `')}`, which is no grid's own figure and which no answer of yours names; this file repeats none."
 
 
 def today(r):
@@ -228,7 +247,7 @@ def entry(r):
     A(f"**{r['order']}. {inv[r['slug']]['title']}** (`{r['family']}/{r['slug']}`, `{r['draft_id']}`)")
     A("")
     if held(r):
-        A(f"- {HELD_LINE}")
+        A(f"- {held_line(r)}")
     else:
         A(f"- {r['sentence']}")
         A(f"- By year: {by_year(r)}.")
@@ -245,7 +264,7 @@ def rows(rs):
     A("| List | Draft | The sentence | Years | Moves | p | Noted | Today |")
     A("|---:|---|---|---:|---:|---:|---|---|")
     for r in rs:
-        sent = "(a held grid's area on EIA's rows: see the draft)" if held(r) else r["sentence"].replace("|", "/")
+        sent = "(a held grid's area: see the draft)" if held(r) else r["sentence"].replace("|", "/")
         A(f"| {r['order']} | `{r['family']}/{r['slug']}` | {sent} | {r['years']} | {float(r['strength']):.1f} | {pw(r)} | {'; '.join(note_words(r))} | {today(r)} |")
     A("")
 
@@ -290,15 +309,15 @@ if out_moved or out_not or newer or cannot:
     A("")
 CARE = [
     (["wind-solar-cf-ercot-wind-solar-cf"],
-     "divides by the installed capacity of `grid_stress_yearly`. The open-items file (item 2) found that capacity short for ERCOT's solar: output stands above 100 percent of it in up to 380 hours a year. Whether this draft's fall is the fleet's or the denominator's was not tested."),
+     "divides by the installed capacity of `grid_stress_yearly`. The open-items file (item 2) found that capacity short for ERCOT's solar from 2020 on (output above 100 percent of it in up to 380 hours a year; no such hour for wind). A capacity that is short raises the later years' figure, so it would understate a fall, not make one; by how much was not tested."),
     (["request-size-us-type-wind-size"],
-     "is a median of request sizes that stands at or within 1 MW of 200 MW in seven of the eight years from 2017 to 2024 (250 MW in 2023): requests gather at round sizes, the change the sentence states had happened by 2017, and the year the window ends in decides the figure. The table now holds 2025."),
+     "is a median of request sizes that stands at or within 1 MW of 200 MW in seven of the eight years from 2017 to 2024 (250 MW in 2023): the values sit at round sizes, the change the sentence states had happened by 2017, and the year the window ends in decides the figure. The table now holds 2025."),
     (["hosting-jobs-jobs518-ca"],
      "by the draft's own limit the industry's definition widened with the 2022 codes; 36 percent of the 2012 to 2023 change is the one move into 2023 (the cold read's count from the draft's file)."),
     (["solar-midday-share-ercot-mix", "solar-midday-share-caiso-mix"],
      "the sentence's last year, 2025, rests on 11 of 12 months: December 2025 is not in `generation_mix_hourly_profile` for either grid (found by the rerun)."),
     (["ami-share-ami-il", "ami-share-ami-us"],
-     "the series ends in 2019 because the table's advanced meter rows stop there, while its all-meters rows run to 2024; the sentence does not say so (found by the rerun)."),
+     "the series ends in 2019 because the table's advanced meter rows stop there, while its all-meters rows run to 2024; the sentence does not say so, the draft's limits line does, and these two stand in section B's rows, where no limits are printed (found by the rerun)."),
     (["util-commercial-price-u861-13756-in", "util-commercial-price-u861-15500-wa"],
      "the measure is revenue over sales in nominal dollars, not a tariff; the title, \"What commercial customers pay\", says more than the measure."),
     (["months-by-region-pjm-lbnl-months", "sub-p99-pjm-sub-dom", "sub-night-share-pjm-sub-bc", "sub-night-share-pjm-sub-ce"],
@@ -312,7 +331,7 @@ care = [(rs, words) for rs, words in care if rs]
 if care:
     A("## Read with care: seen by a reader, not caught by a check")
     A("")
-    A("None of these carries a flag, and each is on the list above. The ten drafts that entered section A with the notes of under eight years were not read this way.")
+    A("None of these carries a flag, and each is on the list above. The reader went through section A as it stood before the drafts of under eight years entered; of the ten that entered it then, only those named below were read this way.")
     A("")
     for rs, words in care:
         A("- **" + ", ".join(r["order"] for r in rs) + "** (" + ", ".join(f"`{r['slug']}`" for r in rs) + "): " + words)
@@ -337,10 +356,10 @@ A("")
 A("## Files")
 A("")
 A("- `warehouse/analysis/findings/deep/review.py`: the checks, the notes and the two lists. `tests/test_session14505_review.py`: 19 tests. `site/scripts/test-findings-review-render.mjs`: 25 checks.")
-A("- `docs/reviews/findings-next-2026-12-07/all_drafts.csv`: all 549 drafts, one row each, with every measure, flag and note. A row on a licensed table, a held grid's area or a battery word repeats no sentence and no figure.")
+A("- `docs/reviews/findings-next-2026-12-07/all_drafts.csv`: all 549 drafts, one row each, with every measure, flag and note. A row on a licensed table, a held grid's area or a battery word repeats no sentence and no yearly value; its count of years, its strength and its p are kept.")
 A("- `docs/reviews/findings-next-2026-12-07/reading_list.csv`: the list above, one row each.")
 A("- `docs/reviews/findings-next-2026-12-07/consequence_2026-11-19.csv`: the consequence each draft of 19 November was given, copied from its card on the data machine.")
-A("- `docs/reviews/findings-next-2026-12-07/working/`: the working papers and scripts of 7 December (each number's script and output), the cold read of this file among them (`d10_report.md`).")
+A("- `docs/reviews/findings-next-2026-12-07/working/`: the working papers and scripts of 7 December (each number's script and output), the two cold reads of this file among them (`d10_report.md`, `d17_report.md`).")
 A("- `site/data/findings_review.json`: what the internal page draws; no sentence and no figure in it.")
 text = NL.join(L) + NL
 assert chr(0x2014) not in text and chr(0x2013) not in text, "a dash"

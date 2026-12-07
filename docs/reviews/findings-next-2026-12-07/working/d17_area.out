@@ -1,0 +1,27 @@
+held_area rows: 31
+   11 eia930_region_pair_hourly | sources.csv publisher: Energy Research Warehouse (from U.S. Energy Information Admi
+   9 eia930_ba_demand_hourly | sources.csv publisher: (no source row found)
+   6 ferc714_planning_area_forecasts | sources.csv publisher: "Catalyst Cooperative (PUDL)
+   4 eia930_region_hourly | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2018 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2019 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2020 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2021 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2022 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2023 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2024 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2025 | sources.csv publisher: (no source row found)
+   4 eia930_ba_interchange_hourly_2026 | sources.csv publisher: (no source row found)
+   3 region_weather_hourly | sources.csv publisher: Energy Research Warehouse
+   2 eia930_all_emissions | sources.csv publisher: (no source row found)
+   2 eia930_ba_supply_hourly | sources.csv publisher: (no source row found)
+held_area rows on a table whose name does not begin with eia:
+   cross_family/peak-vs-3y-xp3-isne | eia930_ba_demand_hourly;ferc714_planning_area_forecasts | in list: False
+   cross_family/peak-vs-3y-xp3-miso | eia930_ba_demand_hourly;ferc714_planning_area_forecasts | in list: False
+   cross_family/peak-vs-5y-xp5-isne | eia930_ba_demand_hourly;ferc714_planning_area_forecasts | in list: False
+   cross_family/peak-vs-5y-xp5-nyis | eia930_ba_demand_hourly;ferc714_planning_area_forecasts | in list: False
+   forecasts/energy-growth-pa-203 | ferc714_planning_area_forecasts | in list: False
+   forecasts/summer-revision-pa-146 | ferc714_planning_area_forecasts | in list: False
+   weather/cdd-wd-midw | region_weather_hourly | in list: False
+   weather/hot-mw-wx-midw | region_weather_hourly;eia930_ba_demand_hourly | in list: False
+   weather/max-temp-wt-midw | region_weather_hourly | in list: True

@@ -1,0 +1,148 @@
+order to slug as the section names them:
+   132 wind-solar-cf-ercot-wind-solar-cf OK | notes short;one_a_year | known new as far as found | years 7 2019 2025 | tables grid_stress_yearly
+   124 request-size-us-type-wind-size OK | notes one_a_year | known new as far as found | years 20 2005 2024 | tables lbnl_interconnection_queue
+   104 hosting-jobs-jobs518-ca OK | notes one_a_year | known new as far as found | years 12 2012 2023 | tables census_cbp_hosting_annual
+   118 solar-midday-share-ercot-mix OK | notes short | known known in part | years 7 2019 2025 | tables generation_mix_hourly_profile
+   128 solar-midday-share-caiso-mix OK | notes short | known known in part | years 7 2019 2025 | tables generation_mix_hourly_profile
+   125 ami-share-ami-il OK | notes short;one_a_year | known known in part | years 7 2013 2019 | tables eia_meters_state_annual
+   126 ami-share-ami-us OK | notes short;one_a_year | known known in part | years 7 2013 2019 | tables eia_meters_state_annual
+   111 util-commercial-price-u861-13756-in OK | notes  | known new as far as found | years 9 2017 2025 | tables eia861m_utility_sales_monthly
+   112 util-commercial-price-u861-15500-wa OK | notes  | known new as far as found | years 9 2017 2025 | tables eia861m_utility_sales_monthly
+   65 months-by-region-pjm-lbnl-months OK | notes one_a_year | known known in part | years 20 2005 2024 | tables lbnl_interconnection_queue
+   74 sub-p99-pjm-sub-dom OK | notes short | known known in part | years 7 2019 2025 | tables eia930_subba_demand_hourly_2019;eia930_subba_demand_hourly_2020;eia930_subba_demand_hourly_2021;eia930_subba_demand_hourly_2022;eia930_subba_demand_hourly_2023;eia930_subba_demand_hourly_2024;eia930_subba_demand_hourly_2025
+   108 sub-night-share-pjm-sub-bc OK | notes short | known new as far as found | years 7 2019 2025 | tables eia930_subba_demand_hourly_2019;eia930_subba_demand_hourly_2020;eia930_subba_demand_hourly_2021;eia930_subba_demand_hourly_2022;eia930_subba_demand_hourly_2023;eia930_subba_demand_hourly_2024;eia930_subba_demand_hourly_2025
+   114 sub-night-share-pjm-sub-ce OK | notes short | known new as far as found | years 7 2019 2025 | tables eia930_subba_demand_hourly_2019;eia930_subba_demand_hourly_2020;eia930_subba_demand_hourly_2021;eia930_subba_demand_hourly_2022;eia930_subba_demand_hourly_2023;eia930_subba_demand_hourly_2024;eia930_subba_demand_hourly_2025
+   55 months-by-region-us-lbnl-months OK | notes one_a_year | known known | years 20 2005 2024 | tables lbnl_interconnection_queue
+   56 months-by-type-us-type-wind-months OK | notes one_a_year | known known in part | years 20 2005 2024 | tables lbnl_interconnection_queue
+   77 months-by-type-us-type-solar-months OK | notes one_a_year | known known | years 14 2011 2024 | tables lbnl_interconnection_queue
+list rows naming pjm: [('65', 'months-by-region-pjm-lbnl-months'), ('74', 'sub-p99-pjm-sub-dom'), ('108', 'sub-night-share-pjm-sub-bc'), ('114', 'sub-night-share-pjm-sub-ce')]
+list rows on the queue table or lbnl: [('55', 'months-by-region-us-lbnl-months', 'lbnl_interconnection_queue'), ('56', 'months-by-type-us-type-wind-months', 'lbnl_interconnection_queue'), ('65', 'months-by-region-pjm-lbnl-months', 'lbnl_interconnection_queue'), ('77', 'months-by-type-us-type-solar-months', 'lbnl_interconnection_queue'), ('96', 'res-pv-price-tts-res-ma', 'lbnl_tracking_the_sun'), ('124', 'request-size-us-type-wind-size', 'lbnl_interconnection_queue')]
+list rows on grid_stress_yearly: [('132', 'wind-solar-cf-ercot-wind-solar-cf')]
+list rows on generation_mix_hourly_profile: [('118', 'solar-midday-share-ercot-mix'), ('128', 'solar-midday-share-caiso-mix')]
+list rows of candidate ami or util_commercial_price: [('86', 'hosting-revenue-us-rev518', 'hosting_revenue'), ('104', 'hosting-jobs-jobs518-ca', 'hosting_jobs'), ('110', 'hosting-jobs-jobs518-us', 'hosting_jobs'), ('111', 'util-commercial-price-u861-13756-in', 'util_commercial_price'), ('112', 'util-commercial-price-u861-15500-wa', 'util_commercial_price'), ('125', 'ami-share-ami-il', 'ami_share'), ('126', 'ami-share-ami-us', 'ami_share'), ('136', 'hosting-pay-pay518-us', 'hosting_pay'), ('137', 'hosting-pay-pay518-ny', 'hosting_pay')]
+
+===== queues_deals_datacenters/request-size-us-type-wind-size
+  csv comment lines 4
+    region,year,value,n_observations,full_year
+    us_type_wind_size,2005,81.0,1.0,1
+    us_type_wind_size,2006,100.0,1.0,1
+    us_type_wind_size,2007,150.0,1.0,1
+    us_type_wind_size,2008,150.0,1.0,1
+    us_type_wind_size,2009,104.0,1.0,1
+    us_type_wind_size,2010,100.8,1.0,1
+    us_type_wind_size,2011,111.0,1.0,1
+    us_type_wind_size,2012,99.0,1.0,1
+    us_type_wind_size,2013,120.0,1.0,1
+    us_type_wind_size,2014,149.5,1.0,1
+    us_type_wind_size,2015,197.8,1.0,1
+    us_type_wind_size,2016,151.2,1.0,1
+    us_type_wind_size,2017,200.0,1.0,1
+    us_type_wind_size,2018,200.0,1.0,1
+    us_type_wind_size,2019,200.0,1.0,1
+    us_type_wind_size,2020,199.25,1.0,1
+    us_type_wind_size,2021,200.0,1.0,1
+    us_type_wind_size,2022,200.0,1.0,1
+    us_type_wind_size,2023,250.0,1.0,1
+    us_type_wind_size,2024,200.0,1.0,1
+  md: # The size of a request: wind requests in the United States
+  md: **The finding.** The median size of wind requests in the United States was 200.0 MW in 2024, against 81.0 MW in 2005, the first year of the window the hunt read; the table holds the measure from 2000.
+  md: **Its limits.** Berkeley Lab's Queued Up as the ERW holds it (CC BY 4.0, Lawrence Berkeley National Laboratory and GridTracker); a request's dates are those its transmission provider published, and some providers list no withdrawal date. A request's MW is its first type's; a year needs at least ten requests of the type.
+
+===== queues_deals_datacenters/hosting-jobs-jobs518-ca
+  csv comment lines 4
+    region,year,value,n_observations,full_year
+    jobs518_CA,2012,70508.0,1.0,1
+    jobs518_CA,2013,75253.0,1.0,1
+    jobs518_CA,2014,83660.0,1.0,1
+    jobs518_CA,2015,86606.0,1.0,1
+    jobs518_CA,2016,78464.0,1.0,1
+    jobs518_CA,2017,90616.0,1.0,1
+    jobs518_CA,2018,92485.0,1.0,1
+    jobs518_CA,2019,93391.0,1.0,1
+    jobs518_CA,2020,97978.0,1.0,1
+    jobs518_CA,2021,100903.0,1.0,1
+    jobs518_CA,2022,104709.0,1.0,1
+    jobs518_CA,2023,123859.0,1.0,1
+  md: # Jobs in data processing and hosting: California
+  md: **The finding.** The mid-March employment of data processing and hosting establishments in California was 123,859 employees in 2023, against 70,508 employees in 2012, the first full year the ERW holds.
+  md: **Its limits.** County Business Patterns counts establishments by their main activity, so a data center run inside another firm's establishment is not in it; the Census Bureau adds noise to protect respondents, and NAICS 518210's definition widened with the 2022 codes.
+
+===== markets_operations/wind-solar-cf-ercot-wind-solar-cf
+  csv comment lines 4
+    region,year,value,n_observations,full_year
+    ercot_wind_solar_cf,2019,32.588279382857465,1.0,1
+    ercot_wind_solar_cf,2020,33.25616216050706,1.0,1
+    ercot_wind_solar_cf,2021,31.308365929849156,1.0,1
+    ercot_wind_solar_cf,2022,32.005063892329716,1.0,1
+    ercot_wind_solar_cf,2023,30.853063890558357,1.0,1
+    ercot_wind_solar_cf,2024,29.873403973466342,1.0,1
+    ercot_wind_solar_cf,2025,29.71165455541875,1.0,1
+    ercot_wind_solar_cf,2026,32.95596748073961,1.0,0
+  md: # Wind and solar's capacity factor: ERCOT
+  md: **The finding.** Wind and solar's mean output in ERCOT as a share of their capacity was 29.7 percent of capacity in 2025, against 32.6 percent of capacity in 2019, the first year the ERW's table holds.
+  md: ![Wind and solar's capacity factor, ERCOT](wind-solar-cf-ercot-wind-solar-cf.png)
+  md: **The figure by full year** (percent of capacity): 2019: 32.6, 2020: 33.3, 2021: 31.3, 2022: 32.0, 2023: 30.9, 2024: 29.9, 2025: 29.7.
+  md: **Its strength.** The change is 2.31 typical yearly moves (a typical move is 1.2 percent of capacity, 1.4826 times the median absolute change between full years). Holds in more than one year: 5 of the 6 full years after 2019 lie below 2019's value. Survives a change of window: from 2020 to 2025 the change is -3.5, from 2019 to 2024 it is -2.7. Sample large enough: 2019 holds 1 and 2025 holds 1 observations; the floor is 1. Half the change remains without the first year: from 2020 to 2025 the change is -3.5, 123.2 percent of the change from 2019. At least one typical yearly move: the change is 
+  md: **Its limits.** The ERW's derived grid_stress_yearly (EIA-930 hourly by source, EIA's generator inventory); the tightest hours are the year's hours of highest net load, and a grid whose capacity grew late in a year shows a share of a capacity it held only in part. 
+
+===== tariffs_policy/ami-share-ami-il
+  csv comment lines 4
+    region,year,value,n_observations,full_year
+    ami_IL,2013,6.441290808326287,1.0,1
+    ami_IL,2014,16.80663228321409,1.0,1
+    ami_IL,2015,38.072047455618566,1.0,1
+    ami_IL,2016,60.47239590067555,1.0,1
+    ami_IL,2017,78.39921828138,1.0,1
+    ami_IL,2018,90.49601564692728,1.0,1
+    ami_IL,2019,92.82178479267023,1.0,1
+  md: # Smart meters: Illinois
+  md: **The finding.** The share of meters in Illinois that are advanced (AMI) was 92.8 percent of meters in 2019, against 6.4 percent of meters in 2013, the first year EIA's meter table holds.
+  md: **Its limits.** EIA's figures as published, nominal dollars where a price; the latest months are preliminary. EIA-861's meter counts by type, as utilities report them; the ERW's table splits out advanced meters by state only to 2019.
+
+===== other_us/util-commercial-price-u861-13756-in
+  csv comment lines 4
+    region,year,value,n_observations,full_year
+    u861_13756_in,2017,132.60380456897684,12.0,1
+    u861_13756_in,2018,128.61154575937476,12.0,1
+    u861_13756_in,2019,129.92133958364346,12.0,1
+    u861_13756_in,2020,135.80726238561343,12.0,1
+    u861_13756_in,2021,145.0701297922524,12.0,1
+    u861_13756_in,2022,154.6707052590975,12.0,1
+    u861_13756_in,2023,160.509823401982,12.0,1
+    u861_13756_in,2024,168.3298625703115,12.0,1
+    u861_13756_in,2025,192.4340897043523,12.0,1
+    u861_13756_in,2026,202.24528152648614,7.0,0
+  md: # What commercial customers pay: Northern Indiana Pub Serv Co in IN
+  md: **The finding.** The average price of electricity to commercial customers of Northern Indiana Pub Serv Co in IN (revenue over sales, nominal) was 192.4 USD per MWh in 2025, against 132.6 USD per MWh in 2017, the first full year the ERW holds.
+  md: ![What commercial customers pay, Northern Indiana Pub Serv Co in IN](util-commercial-price-u861-13756-in.png)
+  md: **Its limits.** EIA Form 861M as the utility filed it, in one state, its sales to the customers it serves; states with retail or community choice are not read; a utility that merged or changed its EIA number starts again under its new number; the latest year's months may be preliminary. Nominal dollars.
+
+===== generation_pipeline/solar-midday-share-ercot-mix
+  csv comment lines 4
+    region,year,value,n_observations,full_year
+    ercot_mix,2019,2.542085360087159,12.0,1
+    ercot_mix,2020,4.959247313132491,12.0,1
+    ercot_mix,2021,9.041166319977718,12.0,1
+    ercot_mix,2022,12.783238813494007,12.0,1
+    ercot_mix,2023,16.816677863454427,12.0,1
+    ercot_mix,2024,24.29907119185901,12.0,1
+    ercot_mix,2025,32.39481014694546,11.0,1
+    ercot_mix,2026,37.259974206270506,10.0,0
+  md: # Solar at midday: ERCOT
+  md: **The finding.** Solar's share of ERCOT's generation from 11 AM to 4 PM was 32.4 percent of generation in 2025, against 2.5 percent of generation in 2019, the first full year the ERW holds.
+  md: **Its limits.** EIA-930 hourly generation as the ERW's monthly profile holds it; a month is the mean of its complete days, and behind-the-meter solar is not in it.
+
+ d13_result_public.csv cold-2026-fla table_written_after_draft: yes | years_differ: none
+
+ d13_result_public.csv east-heat-2025-car table_written_after_draft: yes | years_differ: none
+the 147: table written after the draft: {'no': 105, 'yes': 42}
+  by (written after, years that differ): {('no', 'none'): 105, ('yes', 'changed: 2026'): 31, ('yes', 'none'): 11}
+
+reviewer.ts lines with pjm: ["* grids whose figures are held (PJM stays internal). Session 12410 (chain 805, window 3's hostile read A2): the two", '* end: every method note whose name names a held grid (pjm, miso, nyiso, isone, and the codes nyis and isne: 21 notes on', 'export const NEVER = /batter|storage|shoulder|\\/play(\\/|$)|game|seller|\\/demos(\\/|$)|^\\/grid\\/(pjm|miso|nyiso|isone)(\\/|$)|^\\/data\\/methods\\/ask(_ercot)?([?#/]|$)|^\\/data\\/methods\\/[^/?#]*(pjm|miso|ny', "* page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */"]
+
+md lines naming a held grid or region word (line numbers only, with the word):
+   39 New York | / A held grid's area / the words name a held grid, or EIA's region for
+   168 Midwest | **122. Where the two sides' reports disagree: the Midwest and the Sout
+   198 New York | **137. Pay in data processing and hosting: New York** (`queues_deals_d
+   200 New York | - The annual payroll per employee of data processing and hosting estab
+   214 Midwest | **141. The year's hottest hour: the Midwest (EIA's region)** (`weather

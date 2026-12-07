@@ -8544,7 +8544,7 @@
  "made_by": "warehouse/analysis/findings/deep/review.py",
  "notes": {
   "big_year": "one year's move is larger than the whole change the sentence states",
-  "held_area": "names a held grid or its area on another publisher's rows (EIA's, LBNL's): public by the answer of 30 November; the lists repeat no figure of it",
+  "held_area": "names a held grid or its area on another publisher's rows: EIA's are public by the answer of 30 November, which names no other publisher; the lists repeat no sentence and no yearly value of it",
   "one_a_year": "one observation a year: the test 'sample large enough' cannot fail",
   "short": "fewer than 8 full years (finding 7; no floor of eight years, ruled 29 November)"
  },

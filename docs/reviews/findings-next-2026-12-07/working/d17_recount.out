@@ -1,0 +1,156 @@
+all_drafts: comment lines 3 rows 549
+reading_list: comment lines 3 rows 147
+forty 40 other 509
+forty no flag 21 flagged 19
+other no flag 177
+
+FLAGS token: forty, other
+   audit 0 110
+   battery 1 21
+   clock 1 1
+   event 2 28
+   flat 0 4
+   gaps 1 29
+   license 0 13
+   net_load 1 2
+   no_claim 1 15
+   no_trend 2 88
+   spike 0 29
+   step 12 203
+
+NOTES token: forty, other, list
+   big_year 4 76 5
+   held_area 2 29 5
+   one_a_year 10 220 67
+   short 9 139 27
+one_observation_a_year column yes: forty 10 other 220 list 67
+
+list flags present? 0
+list rows not among flagless others: []
+max per candidate in list: 2 candidates 98
+expected list size at two a candidate: 147
+known: Counter({'known in part': 71, 'known': 56, 'new as far as found': 20})
+p_trend present 147 under 0.001: 125 under 0.05: 147 max p 0.04876
+years min max 6 53 under 8: 27
+no consequence: [('142', 'ba-mean-mw-ba-fpl'), ('143', 'ba-mean-mw-ba-sc'), ('144', 'ba-peak-mw-ba-gcpd'), ('145', 'ba-peak-mw-ba-srp'), ('146', 'ba-co2-intensity-ba-isne'), ('147', 'ba-co2-intensity-ba-miso')]
+no rank_sum: ['142', '143', '144', '145', '146', '147']
+orders: 1 to 147 sequential True
+
+section A drafts 20 distinct candidates 17 candidates with a known/known in part draft elsewhere (all 549): 13 ; counted by draft: 15
+  same, within the list only: 7
+  A orders: ['31', '49', '58', '81', '82', '104', '108', '111', '112', '114', '117', '122', '124', '132', '135', '137', '140', '141', '142', '143']
+  A with short note: 10 ['49', '82', '108', '114', '117', '122', '132', '141', '142', '143']
+
+HELD AREA rows of the list:
+   122 pair-side-gap-rg-midw-se | value columns filled: [] | sentence: (not repeated here: the draft holds it)
+   133 pair-flow-rp-can-midw | value columns filled: [] | sentence: (not repeated here: the draft holds it)
+   141 max-temp-wt-midw | value columns filled: [] | sentence: (not repeated here: the draft holds it)
+   146 ba-co2-intensity-ba-isne | value columns filled: [] | sentence: (not repeated here: the draft holds it)
+   147 ba-co2-intensity-ba-miso | value columns filled: [] | sentence: (not repeated here: the draft holds it)
+held_area in all_drafts: 31 with a value column filled: 0 with a sentence: 0
+list rows with an area token or word and no held_area note:
+   137 queues_deals_datacenters hosting-pay-pay518-ny | region pay518_ | token ny | word New York | tables census_cbp_hosting_annual
+list rows with a battery or storage word: []
+
+ reading list md em dashes 0 en dashes 0 lines 527
+
+ open items md em dashes 0 en dashes 0 lines 185
+  all_drafts.csv em 0 en 0
+  reading_list.csv em 0 en 0
+battery/storage words in the list section of the md: []
+non-held sentences missing from md: 0
+  held entry 122 md line 168 numbers in its block: (count 4)
+  held entry 133 md line 410 numbers in its block: (count 3)
+  held entry 141 md line 214 numbers in its block: (count 4)
+  held entry 146 md line 416 numbers in its block: (count 3)
+  held entry 147 md line 417 numbers in its block: (count 3)
+
+FORTY flagged rows from all_drafts (slug | flags | years | first-last year | p):
+   uranium-price-us-uranium-price | step | 23 2003 2025 | 0.008115
+   us-enrichment-share-us-enrich-origin | step | 23 2003 2025 | 0.002441
+   us-origin-uranium-us-uranium-origin | gaps | 20 2003 2025 | 0.000226
+   battery-per-peak-caiso-bat-peak | battery | 7 2019 2025 | 0.000231
+   cold-2026-tex | event | 8 2019 2026 | 0.01167
+   elliott-2022-car | event | 5 2018 2022 | 0.249275
+   wog-gas-exports-wog-usa | step | 45 1980 2024 | 0.0
+   tariff-min-bill-pct | no_claim |    | 
+   reactor-power-rp-us | step;no_trend | 6 2020 2025 | 0.080604
+   tight-solar-ercot-tight-solar | net_load | 7 2019 2025 | 0.002904
+   us-liquids-share-us-world-liquids | step | 33 1993 2025 | 2e-06
+   util-commercial-u861-14127-ne | step | 9 2017 2025 | 0.024307
+   cheapest-hour-ercot-hb-north | clock | 11 2015 2025 | 1.7e-05
+   evening-premium-ercot-hb-south | step | 11 2015 2025 | 0.014405
+   henry-hub-volatility-us-henry-hub | step;no_trend | 29 1997 2025 | 0.149582
+   dc-construction-us-dc-build | step | 12 2014 2025 | 0.000519
+   pair-flow-rp-can-ny | step | 7 2019 2025 | (held area: p not printed here)
+   region-against-rn-ne | step | 7 2019 2025 | (held area: p not printed here)
+   cdd-wd-tex | step | 6 2019 2024 | 0.044397
+
+RERUN RESULTS
+d9_result.csv comment lines 4 rows 119
+  columns: ['order', 'family', 'slug', 'tables', 'on_disk', 'outcome', 'sentence_figures', 'today_figures', 'expected_equal_6_decimals', 'years_differ_from_draft_csv', 'newer_full_year', 'later_years_not_full', 'full_year_rule', 'year_window', 'changed_year_figures', 'changed_year_observations', 'only_today_figures', 'same_figure_other_observations', 'points', 'first_year', 'last_year', 'full_years', 'table_file_date_utc', 'draft_computed_utc', 'table_written_after_draft', 'ran_on', 'control', 'seconds', 'candidate', 'region', 'draft_id', 'note']
+    on_disk {'yes': 119}
+    outcome {'same': 119}
+    expected_equal_6_decimals {'yes': 119}
+    years_differ_from_draft_csv {'none': 100, 'changed: 2026': 19}
+    newer_full_year {'none': 114, 'cannot tell: 2025, 60.829569 (from a variant with the window lifted, 296 rows; the script itself prints no year after 2024)': 1, 'cannot tell: 2025, 85.322382 (from a variant with the window lifted, 43 rows; the script itself prints no year after 2024)': 1, 'cannot tell: 2025, 83.088296 (from a variant with the window lifted, 47 rows; the script itself prints no year after 2024)': 1, 'cannot tell: 2025, 71.030801 (from a variant with the window lifted, 127 rows; the script itself prints no year after 2024)': 1, 'cannot tell: 2025, 250.000000 (from a variant with the window lifted, 197 rows; the script itself prints no year after 2024)': 1}
+    only_today_figures {'': 119}
+    same_figure_other_observations {'none': 119}
+    last_year {'2024': 45, '2025': 18, '2026': 45, '2022': 3, '2023': 8}
+    table_written_after_draft {'no': 94, 'yes': 25}
+    ran_on {'the disk table itself': 92, 'extract of the disk table': 27}
+    control {'': 92, 'equal': 26, 'not run (the table is too large to hold whole)': 1}
+d13_result_public.csv comment lines 4 rows 27
+  columns: ['order', 'family', 'slug', 'tables', 'on_disk', 'outcome', 'sentence_figures', 'today_figures', 'expected_equal_6_decimals', 'years_differ_from_draft_csv', 'newer_full_year', 'later_years_not_full', 'full_year_rule', 'year_window', 'changed_year_figures', 'changed_year_observations', 'only_today_figures', 'same_figure_other_observations', 'points', 'first_year', 'last_year', 'full_years', 'table_file_date_utc', 'draft_computed_utc', 'table_written_after_draft', 'ran_on', 'control', 'seconds', 'candidate', 'region', 'draft_id', 'note']
+    on_disk {'yes': 27}
+    outcome {'same': 27}
+    expected_equal_6_decimals {'yes': 27}
+    years_differ_from_draft_csv {'none': 17, 'changed: 2026': 10}
+    newer_full_year {'none': 27}
+    year_window {'': 20, "the script's window ends at 2025, the last full calendar year: no later year can be full yet": 5, "an event of 2026: the years after it that the run prints (none) are already among the sentence's other years": 1, "an event of 2025: the years after it that the run prints (2026) are already among the sentence's other years": 1}
+    only_today_figures {'': 24, 'not printed (held area)': 3}
+    same_figure_other_observations {'2026: 307 then, 336 today': 2, 'none': 23, '2026: 7688 then, 8144 today': 1, '2026: 7684 then, 8135 today': 1}
+    points {'8': 9, '7': 7, '9': 10, '6': 1}
+    first_year {'2019': 14, '2018': 10, '2013': 2, '2021': 1}
+    last_year {'2026': 20, '2025': 5, '2019': 2}
+    full_years {'7': 23, '6': 2, '': 2}
+    table_written_after_draft {'yes': 17, 'no': 10}
+    ran_on {'the disk table itself': 12, 'extract of the disk table': 15}
+    control {'': 12, 'equal': 9, 'not run (the table is too large to hold whole)': 6}
+d16_result.csv comment lines 4 rows 3
+  columns: ['order', 'family', 'slug', 'tables', 'on_disk', 'outcome', 'sentence_figures', 'today_figures', 'expected_equal_6_decimals', 'years_differ_from_draft_csv', 'newer_full_year', 'later_years_not_full', 'full_year_rule', 'year_window', 'changed_year_figures', 'changed_year_observations', 'only_today_figures', 'same_figure_other_observations', 'points', 'first_year', 'last_year', 'full_years', 'table_file_date_utc', 'draft_computed_utc', 'table_written_after_draft', 'ran_on', 'control', 'seconds', 'candidate', 'region', 'draft_id', 'note']
+    order {'137': 1, '146': 1, '147': 1}
+    family {'queues_deals_datacenters': 1, 'authorities': 2}
+    slug {'hosting-pay-pay518-ny': 1, 'ba-co2-intensity-ba-isne': 1, 'ba-co2-intensity-ba-miso': 1}
+    tables {'census_cbp_hosting_annual': 1, 'eia930_all_emissions; eia930_ba_supply_hourly': 2}
+    on_disk {'yes': 3}
+    outcome {'same': 3}
+    sentence_figures {'2023: 247.2; 2012: 101.1 (USD thousand a year)': 1, 'not printed (held area)': 2}
+    today_figures {'2023: 247.172313; 2012: 101.093778': 1, 'not printed (held area)': 2}
+    expected_equal_6_decimals {'yes': 3}
+    years_differ_from_draft_csv {'none': 1, 'changed: 2026': 2}
+    newer_full_year {'none': 3}
+    later_years_not_full {'none': 1, '2026 (7704 observations)': 1, '2026 (7632 observations)': 1}
+    full_year_rule {'every year prints the same count of observations': 1, "at least 90 percent of the fullest year's observations (8784 today) and not 2026, the rule that reproduces every full_year flag of the .csv": 1, "at least 90 percent of the fullest year's observations (8760 today) and not 2026, the rule that reproduces every full_year flag of the .csv": 1}
+    year_window {'': 3}
+    changed_year_figures {'': 1, 'not printed (held area)': 2}
+    changed_year_observations {'': 1, '2026: 7584 then, 7704 today': 1, '2026: 7512 then, 7632 today': 1}
+    only_today_figures {'': 1, 'not printed (held area)': 2}
+    same_figure_other_observations {'none': 3}
+    points {'12': 1, '9': 2}
+    first_year {'2012': 1, '2018': 2}
+    last_year {'2023': 1, '2026': 2}
+    full_years {'12': 1, '7': 2}
+    table_file_date_utc {'2026-10-24T00:26:43Z': 1, '2026-11-30T04:56:01Z; 2026-12-06T18:37:10Z': 2}
+    draft_computed_utc {'2026-11-06T12:16:31Z': 1, '2026-11-19T11:43:43Z': 1, '2026-11-19T11:43:42Z': 1}
+    table_written_after_draft {'no': 1, 'yes': 2}
+    ran_on {'the disk table itself': 1, 'extract of the disk table': 2}
+    control {'': 1, 'not run (the tables are too large to hold whole)': 2}
+    seconds {'0.4': 3}
+    candidate {'hosting_pay': 1, 'ba_co2_intensity': 2}
+    region {'pay518_': 1, 'ba_isne': 1, 'ba_miso': 1}
+    draft_id {'scan-deep-5617da2c6d05': 1, 'scan-deep-c046d3a731c3': 1, 'scan-deep-54712df77ec7': 1}
+    note {"the sentence compares 2023 with 2012 (USD thousand a year); at the sentence's precision today: 2023: 247.2; 2012: 101.1; at the sentence's precision, today's figure is the sentence's text: 2023: yes; 2012: yes; years of the draft: full years in the .csv: 12 (2012 to 2023); the list's years column: 12; years of the draft: an earlier year is held and not full: none; years of the draft: every year prints one observation: whether a year is full cannot be read from the script's output": 1, "held area: no figure of this draft is written; the sentence compared is the finding line of the draft's .md: the list does not repeat a held area draft's sentence; the sentence compares 2025 with 2019 (kg CO2 per MWh); at the sentence's precision, today's figure is the sentence's text: 2025: yes; 2019: yes; years of the draft: full years in the .csv: 7 (2019 to 2025); the list's years column: 7; years of the draft: an earlier year is held and not full: 2018 (4392 observations); years of the draft: thinnest full year: 2019, 8760 of the fullest year's 8784 observations (99.7 percent); the sentence's first year 2019: 8760 (99.7 percent); its last year 2025: 8760 (99.7 percent)": 1, "held area: no figure of this draft is written; the sentence compared is the finding line of the draft's .md: the list does not repeat a held area draft's sentence; the sentence compares 2025 with 2019 (kg CO2 per MWh); at the sentence's precision, today's figure is the sentence's text: 2025: yes; 2019: yes; years of the draft: full years in the .csv: 7 (2019 to 2025); the list's years column: 7; years of the draft: an earlier year is held and not full: 2018 (4320 observations); years of the draft: thinnest full year: 2019, 8592 of the fullest year's 8760 observations (98.1 percent); the sentence's first year 2019: 8592 (98.1 percent); its last year 2025: 8712 (99.5 percent)": 1}
+rows in the three: 149
+distinct drafts: 149 repeated: []
+list slugs with no result row: [] | result rows not in the list: ['cold-2026-fla', 'east-heat-2025-car']
