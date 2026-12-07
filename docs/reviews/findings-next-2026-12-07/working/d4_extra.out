@@ -1,0 +1,51 @@
+# d4_extra.py, 2026-12-07T00:21:44Z
+
+== 1. draft 18: the filings behind the minimum bill
+table C:/Users/Shared/Documents/erw/warehouse/output/utility_large_load_tariffs.csv: 86 rows, columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage', 'x_eia_id', 'x_utility', 'x_sector', 'x_state', 'x_grid', 'x_schedule', 'x_tariff_sheet', 'x_voltage', 'x_commission', 'x_docket', 'x_document', 'x_page', 'x_printed', 'x_min_bill', 'x_collateral', 'x_exit_fee', 'x_ramp', 'x_term', 'x_status', 'x_license', 'x_notes']
+rows with variable min_bill_pct and a number: 11; columns shown: ['entity', 'ts_utc', 'value', 'unit', 'x_utility', 'x_state', 'x_status', 'geo']
+  filed:14624:rate_schedule_no_15_large_industrial_service_with_rate_sched | 2026-04-01T00:00:00Z | 75.0 | pct | Public Utility District No. 2 of Grant County | WA | adopted | US-WA
+  filed:5416:large_load_tariff_llt_with_schedule_hlf | 2027-01-01T00:00:00Z | 75.0 | pct | Duke Energy Carolinas, LLC | NC | proposed | US-NC
+  filed:10000:schedule_llps_large_load_power_service | 2026-03-09T00:00:00Z | 80.0 | pct | Evergy Metro, Inc. d/b/a Evergy Missouri Metro | MO | adopted | US-MO
+  filed:12698:schedule_llps_large_load_power_service | 2026-03-09T00:00:00Z | 80.0 | pct | Evergy Missouri West, Inc. d/b/a Evergy Missouri West | MO | adopted | US-MO
+  filed:14715:rate_schedule_lp_6_large_load_interconnections | 2026-07-01T00:00:00Z | 80.0 | pct | PPL Electric Utilities Corporation | PA | adopted | US-PA
+  filed:19436:service_classification_no_11_m_large_load_customer_service_l | 2026-01-04T00:00:00Z | 80.0 | pct | Union Electric Company d/b/a Ameren Missouri | MO | adopted | US-MO
+  filed:14006:schedule_dct_data_center_tariff_as_the_puco_s_opinion_and_or | 2025-07-09T00:00:00Z | 85.0 | pct | Ohio Power Company (AEP Ohio) | OH | adopted | US-OH
+  filed:19876:rate_schedule_gs_5 | 2027-01-01T00:00:00Z | 85.0 | pct | Virginia Electric and Power Company (Dominion Energy Virginia) | VA | ordered | US-VA
+  filed:13407:form_large_load_electric_service_agreement_llesa | 2026-05-07T00:00:00Z | 90.0 | pct | Nevada Power Company d/b/a NV Energy (and Sierra Pacific Power Company) | NV | proposed | US-NV
+  filed:15248:schedule_96_data_centers_of_20_mw_and_above | 2026-07-08T00:00:00Z | 90.0 | pct | Portland General Electric Company | OR | adopted | US-OR
+  filed:17543:schedule_l_25_ll_large_light_and_power_experimental_large_lo | 2025-04-25T00:00:00Z | 100.0 | pct | South Carolina Public Service Authority (Santee Cooper) | SC | adopted | US-SC
+effective years of those rows (ts_utc): 2025 to 2027
+the draft's csv C:/Users/Shared/Documents/erw-w2/docs/findings/large_load/tariff-min-bill-pct.csv: 11 filings
+  75.0 | Duke Energy Carolinas, North Carolina (proposed, 2027-01-01)
+  75.0 | Public Utility District No. 2 of Grant County, Washington (adopted, 2026-04-01)
+  80.0 | Evergy Metro, Missouri (adopted, 2026-03-09)
+  80.0 | Evergy Missouri West, Missouri (adopted, 2026-03-09)
+  80.0 | PPL Electric Utilities, Pennsylvania (adopted, 2026-07-01)
+  80.0 | Union Electric, Missouri (adopted, 2026-01-04)
+  85.0 | Ohio Power, Ohio (adopted, 2025-07-09)
+  85.0 | Virginia Electric and Power, Virginia (ordered, 2027-01-01)
+  90.0 | Nevada Power, Nevada (proposed, 2026-05-07)
+  90.0 | Portland General Electric, Oregon (adopted, 2026-07-08)
+  100.0 | South Carolina Public Service Authority, South Carolina (adopted, 2025-04-25)
+(value, effective date) pairs of the draft's csv equal to the table's today: True
+
+== 2. counts over d4_result.csv
+C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_result.csv: 40 rows
+outcome: {'same': 40}
+on_disk: {'yes': 40}
+table_written_after_draft: {'no': 20, 'yes': 20}
+equal_to_expected_6_decimals: {'yes': 40}
+ran_on: {'extract of the disk table': 20, 'the disk table itself': 20}
+held_grid: {'no': 38, 'held grid: NYISO (EIA-930 rows for New York)': 1, 'held grid: ISO-NE (EIA-930 rows for New England)': 1}
+table file written after the draft was computed: 4, 5, 6, 8, 9, 10, 11, 16, 17, 18, 19, 20, 21, 22, 26, 28, 29, 30, 31, 39
+  of them, a year changed: 4 (2026), 5 (2026), 6 (2026), 8 (2026), 9 (2026), 11 (2026), 16 (2026), 17 (2026), 19 (2026), 20 (2026), 31 (2026), 39 (2026)
+  of them, no year changed: 10, 18, 21, 22, 26, 28, 29, 30
+every table file older than the draft: 1, 2, 3, 7, 12, 13, 14, 15, 23, 24, 25, 27, 32, 33, 34, 35, 36, 37, 38, 40
+  of them, a year changed: none
+distinct tables the forty's scripts read: 35; on disk: 35
+what the sentence compares: {'two single years': 37, 'a summary': 1, 'one event year': 2}
+full years (draft's csv) of the 37 yearly drafts: lowest 6, highest 45; under eight: [(1, 7), (3, 7), (8, 7), (9, 7), (10, 7), (11, 7), (19, 7), (33, 6), (39, 6)]; four to seven: [(1, 7), (3, 7), (8, 7), (9, 7), (10, 7), (11, 7), (19, 7), (33, 6), (39, 6)]
+step_or_trend on the draft's full years: step 12: ['5', '7', '8', '9', '12', '16', '23', '27', '33', '37', '38', '39']; trend 25: ['1', '2', '3', '4', '6', '10', '11', '13', '14', '15', '17', '19', '20', '24', '25', '26', '28', '29', '30', '31', '32', '34', '35', '36', '40']
+steps among the drafts under eight full years: [8, 9, 33, 39]
+C:/Users/Shared/Documents/erw/warehouse/output: 739 entries, 732 of them .csv files
+time of the forty runs, summed: 12.6 s; slowest: 6 at 1.6 s

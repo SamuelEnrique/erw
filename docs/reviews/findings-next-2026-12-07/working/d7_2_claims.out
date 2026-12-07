@@ -1,0 +1,78 @@
+rows 137 | with a claim 96 | rows carrying 'years' or 'values': 0
+
+PART A. The 96 claims against their own printed numbers
+claims checked 96; consistent on every check 96; with a fault 0
+tests the rounded words cannot decide (counted apart, not faults): 1
+    ('record_days|caiso', 'test 2', 'from 2021 to 2025 the change is 0, from 2020 to 2024 it is -10', False)
+
+PART B. The claims with yearly values on hand, recomputed in full
+
+B1. The two drafts, from their own CSVs (runs/hunt/2026-12-05/<id>.csv: year, value, n_observations; the full_year flag is recomputed, not read)
+
+  stress_day_imports|caiso (scan-hunt-b0e45172c6b7.csv): full years [2019, 2020, 2021, 2022, 2023, 2024, 2025]; the file's full_year flags agree with my rule: True
+    first 21.578031391616015 (2019), last 11.479876538325403 (2025), change -10.098154853290612, direction down
+    absolute changes between neighbouring full years: [0.802791, 3.491686, 0.319778, 11.278201, 2.81614, 0.733024]
+    typical move 2.6827137465275244; strength 3.7642; years on its side 5 of 6; change from the second year -10.90094587008058 (107.9499 percent); to the year before the last -10.83117860777258
+    tests 1 to 5: [True, True, True, True, True]; passed True; p_trend 0.014312698896723028; shape {'step_better': True, 'break_year': '2023', 'before': 20.51422604531628, 'after': 10.05248061936498, 'bic_step': 11.6167, 'bic_line': 18.313}
+    against hunt.json's row: the same on every field
+    against the card's numbers, chart and statistics (scan-hunt-b0e45172c6b7.json): the same
+
+  stress_day_imports|ercot (scan-hunt-cff83bb684c8.csv): full years [2019, 2020, 2021, 2022, 2023, 2024, 2025]; the file's full_year flags agree with my rule: True
+    first 0.538294195847192 (2019), last 0.051981430528207064 (2025), change -0.4863127653189849, direction down
+    absolute changes between neighbouring full years: [0.087167, 0.252996, 0.09764, 0.303827, 0.349245, 0.096711]
+    typical move 0.259926911931013; strength 1.871; years on its side 4 of 6; change from the second year -0.3991460318494674 (82.0760 percent); to the year before the last -0.3896022581750479
+    tests 1 to 5: [True, True, True, True, True]; passed True; p_trend 0.12050967384913797; shape {'step_better': True, 'break_year': '2024', 'before': 0.5986493101668015, 'after': 0.10033668410017554, 'bic_step': -24.4395, 'bic_line': -19.0705}
+    against hunt.json's row: the same on every field
+    against the card's numbers, chart and statistics (scan-hunt-cff83bb684c8.json): the same
+
+B2. The series recomputed from the tables (d7_3a_series.csv, d7_3d_series.csv)
+key | full years | file: passed, strength, p_trend, step | mine: passed, strength, p_trend, step | tests 1 to 5 mine | result
+battery_evening_discharge|caiso | 7 | True, 4.8346, 0.04704182494265288, True | True, 4.8346, 0.047041824942652924, True | PPPPP | the same on every field
+curtailment_share|caiso | 11 | True, 11.2289, 2.451032131394342e-06, False | True, 11.2289, 2.4510321313943164e-06, False | PPPPP | the same on every field
+da_rt_spread|ercot_HB_HOUSTON_evening | 11 | False, 0.5634, 0.23036080485777694, True | False, 0.5634, 0.2303608048577766, True | PPPPF | the same on every field
+da_rt_spread|ercot_HB_HOUSTON_late | 11 | False, 1.8413, 0.4816322663797531, False | False, 1.8413, 0.48163226637975287, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_HOUSTON_midday | 11 | False, 0.3312, 0.9845501523262885, True | False, 0.3312, 0.9845501523262945, True | PFPFF | the same on every field
+da_rt_spread|ercot_HB_HOUSTON_morning | 11 | False, 0.4482, 0.8868393043880829, True | False, 0.4482, 0.8868393043880826, True | PFPFF | the same on every field
+da_rt_spread|ercot_HB_HOUSTON_night | 11 | False, 2.2875, 0.20902071405416173, False | False, 2.2875, 0.20902071405416203, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_HUBAVG_evening | 11 | False, 0.8425, 0.13831921989267748, True | False, 0.8425, 0.13831921989267762, True | PPPPF | the same on every field
+da_rt_spread|ercot_HB_HUBAVG_late | 11 | False, 1.86, 0.3718365336802623, False | False, 1.86, 0.3718365336802624, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_HUBAVG_midday | 11 | False, 0.4069, 0.7116011734655066, False | False, 0.4069, 0.7116011734655061, False | PFPFF | the same on every field
+da_rt_spread|ercot_HB_HUBAVG_morning | 11 | False, 0.5616, 0.7519477611846551, False | False, 0.5616, 0.7519477611846562, False | PFPFF | the same on every field
+da_rt_spread|ercot_HB_HUBAVG_night | 11 | False, 2.4501, 0.08556870335340587, False | False, 2.4501, 0.08556870335340587, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_NORTH_evening | 11 | False, 0.8585, 0.09708034885236694, True | False, 0.8585, 0.09708034885236681, True | PPPPF | the same on every field
+da_rt_spread|ercot_HB_NORTH_late | 11 | False, 2.0512, 0.22019340670617665, False | False, 2.0512, 0.22019340670617665, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_NORTH_midday | 11 | False, 0.397, 0.48999379386301284, False | False, 0.397, 0.4899937938630128, False | PFPFF | the same on every field
+da_rt_spread|ercot_HB_NORTH_morning | 11 | False, 0.4676, 0.6688711492351832, False | False, 0.4676, 0.6688711492351832, False | PFPPF | the same on every field
+da_rt_spread|ercot_HB_NORTH_night | 11 | False, 2.2454, 0.08663626250725576, False | False, 2.2454, 0.08663626250725576, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_SOUTH_evening | 11 | False, 0.3222, 0.2484032746685588, True | False, 0.3222, 0.24840327466855916, True | PPPPF | the same on every field
+da_rt_spread|ercot_HB_SOUTH_late | 11 | False, 1.7424, 0.48822514615847157, False | False, 1.7424, 0.48822514615847107, False | PFPPP | the same on every field
+da_rt_spread|ercot_HB_SOUTH_midday | 11 | False, 0.1919, 0.9524344815118724, False | False, 0.1919, 0.9524344815118654, False | PFPFF | the same on every field
+da_rt_spread|ercot_HB_SOUTH_morning | 11 | False, 0.45, 0.8631735684442561, False | False, 0.45, 0.8631735684442563, False | PFPFF | the same on every field
+da_rt_spread|ercot_HB_SOUTH_night | 11 | True, 2.3824, 0.12305356983376516, False | True, 2.3824, 0.12305356983376504, False | PPPPP | the same on every field
+da_rt_spread|ercot_HB_WEST_evening | 11 | False, 0.7258, 0.0780971273617374, True | False, 0.7258, 0.07809712736173746, True | PPPPF | the same on every field
+da_rt_spread|ercot_HB_WEST_late | 11 | False, 0.8241, 0.11493586537413222, False | False, 0.8241, 0.11493586537413218, False | PPPPF | the same on every field
+da_rt_spread|ercot_HB_WEST_midday | 11 | False, 0.5753, 0.4608103134795338, True | False, 0.5753, 0.46081031347953405, True | PFPFF | the same on every field
+da_rt_spread|ercot_HB_WEST_morning | 11 | False, 0.8815, 0.4453126151700595, False | False, 0.8815, 0.44531261517006004, False | PPPPF | the same on every field
+da_rt_spread|ercot_HB_WEST_night | 11 | True, 3.1617, 0.0013955745003060675, False | True, 3.1617, 0.001395574500306064, False | PPPPP | the same on every field
+demand_growth_weather_adjusted|caiso | 4 | True, 5.4636, 0.13700153754026664, True | True, 5.4636, 0.13700153754026678, True | PPPPP | the same on every field
+demand_growth_weather_adjusted|ercot | 4 | True, 2.0466, 0.0013539629272449893, False | True, 2.0466, 0.0013539629272449408, False | PPPPP | the same on every field
+demand_growth_weather_adjusted|pjm | 4 | True, 1.954, 0.05999187241226156, False | True, 1.954, 0.059991872412261484, False | PPPPP | the same on every field
+evening_ramp|caiso | 7 | True, 4.3635, 1.09912506921804e-05, False | True, 4.3635, 1.0991250692181099e-05, False | PPPPP | the same on every field
+evening_ramp|ercot | 7 | True, 10.3386, 0.008479692282096279, True | True, 10.3386, 0.008479692282096305, True | PPPPP | the same on every field
+evening_ramp|pjm | 7 | True, 3.7398, 0.0014882827471120045, False | True, 3.7398, 0.0014882827471120101, False | PPPPP | the same on every field
+implied_heat_rate|ercot_HB_HOUSTON | 11 | True, 1.3526, 0.026176356343138626, True | True, 1.3526, 0.026176356343138626, True | PPPPP | the same on every field
+implied_heat_rate|ercot_HB_HUBAVG | 11 | False, 0.8638, 0.0439075765982601, True | False, 0.8638, 0.0439075765982601, True | PPPPF | the same on every field
+implied_heat_rate|ercot_HB_NORTH | 11 | False, 0.654, 0.04504883493369205, True | False, 0.654, 0.04504883493369205, True | PPPPF | the same on every field
+implied_heat_rate|ercot_HB_SOUTH | 11 | False, 0.9231, 0.07109046507858899, True | False, 0.9231, 0.07109046507858899, True | PPPPF | the same on every field
+implied_heat_rate|ercot_HB_WEST | 11 | True, 1.4878, 0.02553654834097863, True | True, 1.4878, 0.02553654834097855, True | PPPPP | the same on every field
+record_days|caiso | 6 | False, 1.6862, 0.11617714306055281, False | False, 1.6862, 0.11617714306055281, False | PFPFP | the same on every field
+record_days|ercot | 6 | no claim (no claim: fewer than two full years, or no change) | no claim (no change: 2020 0.0, 2025 0.0) | | the same
+record_days|pjm | 6 | False, 0.0, 0.10361414690849671, False | False, 0.0, 0.10361414690849684, False | PPPPF | the same on every field
+stress_day_imports|caiso | 7 | True, 3.7642, 0.014312698896723014, True | True, 3.7642, 0.014312698896723028, True | PPPPP | the same on every field
+stress_day_imports|ercot | 7 | True, 1.871, 0.12050967384913797, True | True, 1.871, 0.12050967384913797, True | PPPPP | the same on every field
+stress_day_imports|pjm | 7 | False, 0.2981, 0.41670576602921006, True | False, 0.2981, 0.41670576602921017, True | PFPPF | the same on every field
+
+claims recomputed in full from yearly values: 43; the same as the file on every field: 43; differing: 0; rows the file calls no claim and mine also: 1
+of the file's 96 claims, yearly values were on hand for 43; for the other 53 only Part A's check was possible
+passing claims recomputed in full: 14 of 25
+by pattern, recomputed in full: {'battery_evening_discharge': 1, 'curtailment_share': 1, 'da_rt_spread': 25, 'demand_growth_weather_adjusted': 3, 'evening_ramp': 3, 'implied_heat_rate': 5, 'record_days': 2, 'stress_day_imports': 3}

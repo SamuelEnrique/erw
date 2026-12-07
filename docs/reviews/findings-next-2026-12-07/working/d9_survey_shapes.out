@@ -1,0 +1,908 @@
+
+################ shape 4bf5870c: 7 script(s): [1, 8, 10, 12, 13, 25, 35]
+#### in full (docstring left out): 1 gas/wog-gas-wog-chn
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia_intl:CHN:26') & (d['variable'] == 'production')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    if int(r['ts_utc'][:4]) >= 1980:
+        print(int(r['ts_utc'][:4]), round(float(r['value']), 6), 1)
+#### 8 gas/wog-gas-wog-irn: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:IRN:26') & (d['variable'] == 'production')].copy()
+#### 10 oil_products_world/wog-crude-wog-bra: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:BRA:57') & (d['variable'] == 'production')].copy()
+#### 12 oil_products_world/wog-oil-use-wog-chn: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:CHN:5') & (d['variable'] == 'consumption')].copy()
+#### 13 oil_products_world/wog-oil-use-wog-ind: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:IND:5') & (d['variable'] == 'consumption')].copy()
+#### 25 oil_products_world/wog-crude-wog-can: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:CAN:57') & (d['variable'] == 'production')].copy()
+#### 35 gas/wog-gas-exports-wog-worl: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:WORL:26') & (d['variable'] == 'exports')].copy()
+
+################ shape 910047cb: 6 script(s): [2, 3, 4, 5, 9, 20]
+#### in full (docstring left out): 2 emissions_climate/co2-coal-co2-ind
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia_intl:IND:4002') & (d['variable'] == 'emissions')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    if int(r['ts_utc'][:4]) >= 1980:
+        print(int(r['ts_utc'][:4]), round(float(r['value'] / 1e6), 6), 1)
+#### 3 emissions_climate/co2-total-co2-idn: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:IDN:4008') & (d['variable'] == 'emissions')].copy()
+#### 4 emissions_climate/co2-gas-co2-irn: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:IRN:4010') & (d['variable'] == 'emissions')].copy()
+#### 5 emissions_climate/co2-total-co2-ind: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:IND:4008') & (d['variable'] == 'emissions')].copy()
+#### 9 emissions_climate/co2-coal-co2-chn: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:CHN:4002') & (d['variable'] == 'emissions')].copy()
+#### 20 emissions_climate/co2-gas-co2-worl: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:WORL:4010') & (d['variable'] == 'emissions')].copy()
+
+################ shape 9a11a3a4: 6 script(s): [6, 7, 15, 17, 19, 28]
+#### in full (docstring left out): 6 coal_uranium_metals/wc-consumption-wc-chn
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia_intl:CHN:7') & (d['variable'] == 'consumption')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 1e6), 6), 1)
+#### 7 coal_uranium_metals/wc-production-wc-ind: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:IND:7') & (d['variable'] == 'production')].copy()
+#### 15 coal_uranium_metals/wc-production-wc-chn: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:CHN:7') & (d['variable'] == 'production')].copy()
+#### 17 coal_uranium_metals/wc-consumption-wc-worl: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:WORL:7') & (d['variable'] == 'consumption')].copy()
+#### 19 coal_uranium_metals/wc-exports-wc-worl: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:WORL:7') & (d['variable'] == 'exports')].copy()
+#### 28 coal_uranium_metals/wc-exports-wc-aus: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_intl:AUS:7') & (d['variable'] == 'exports')].copy()
+
+################ shape 6354e292: 6 script(s): [11, 42, 44, 51, 52, 100]
+#### in full (docstring left out): 11 generation_pipeline/solar-share-state-sun-nv
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d = d[d["entity"].isin(["eia:generation:NV:ALL", "eia:generation:NV:SUN"]) & (d["variable"] == "net_generation")].copy()
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["src"] = d["entity"].str.split(":").str[3]
+w = d.pivot_table(index="ts_utc", columns="src", values="value")
+w = w.dropna(subset=["ALL"])
+w = w[w["ALL"] > 0]
+w["v"] = w["SUN"].fillna(0.0) if "SUN" in w else 0.0
+w["year"] = w.index.str[:4].astype(int)
+for y, s in w.groupby("year"):
+    print(y, round(float(100 * s["v"].sum() / s["ALL"].sum()), 6), len(s))
+#### 42 generation_pipeline/wind-share-state-wnd-us: 2 line(s) differ
+    d = d[d["entity"].isin(["eia:generation:US:ALL", "eia:generation:US:WND"]) & (d["variable"] == "net_generation")].copy()
+    w["v"] = w["WND"].fillna(0.0) if "WND" in w else 0.0
+#### 44 generation_pipeline/coal-share-state-cow-us: 2 line(s) differ
+    d = d[d["entity"].isin(["eia:generation:US:ALL", "eia:generation:US:COW"]) & (d["variable"] == "net_generation")].copy()
+    w["v"] = w["COW"].fillna(0.0) if "COW" in w else 0.0
+#### 51 generation_pipeline/gas-share-state-ng-us: 2 line(s) differ
+    d = d[d["entity"].isin(["eia:generation:US:ALL", "eia:generation:US:NG"]) & (d["variable"] == "net_generation")].copy()
+    w["v"] = w["NG"].fillna(0.0) if "NG" in w else 0.0
+#### 52 generation_pipeline/wind-share-state-wnd-sd: 2 line(s) differ
+    d = d[d["entity"].isin(["eia:generation:SD:ALL", "eia:generation:SD:WND"]) & (d["variable"] == "net_generation")].copy()
+    w["v"] = w["WND"].fillna(0.0) if "WND" in w else 0.0
+#### 100 generation_pipeline/hydro-share-state-hyc-id: 2 line(s) differ
+    d = d[d["entity"].isin(["eia:generation:ID:ALL", "eia:generation:ID:HYC"]) & (d["variable"] == "net_generation")].copy()
+    w["v"] = w["HYC"].fillna(0.0) if "HYC" in w else 0.0
+
+################ shape 403aa928: 9 script(s): [14, 21, 23, 24, 26, 32, 37, 41, 43]
+#### in full (docstring left out): 14 tariffs_policy/seds-elec-spend-sd-ca
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'ts_utc', 'value'])
+d = d[d['entity'] == 'eia_seds:ESTCV:CA'].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 1000000000.0), 6), 1)
+#### 21 tariffs_policy/seds-price-ind-sd-ca: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESICD:CA'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 0.29308323563892147), 6), 1)
+#### 23 tariffs_policy/seds-elec-spend-sd-us: 1 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESTCV:US'].copy()
+#### 24 tariffs_policy/seds-price-comm-sd-ak: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESCCD:AK'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 0.29308323563892147), 6), 1)
+#### 26 tariffs_policy/seds-price-comm-sd-us: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESCCD:US'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 0.29308323563892147), 6), 1)
+#### 32 demand/seds-elec-comm-sd-fl: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESCCB:FL'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 3.412), 6), 1)
+#### 37 demand/seds-elec-comm-sd-ga: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESCCB:GA'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 3.412), 6), 1)
+#### 41 demand/seds-elec-ind-sd-tx: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESICB:TX'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 3.412), 6), 1)
+#### 43 tariffs_policy/seds-price-ind-sd-us: 2 line(s) differ
+    d = d[d['entity'] == 'eia_seds:ESICD:US'].copy()
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 0.29308323563892147), 6), 1)
+
+################ shape af0043d7: 4 script(s): [16, 50, 58, 87]
+#### in full (docstring left out): 16 gas/state-production-share-prod-wv
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+num = d[d["entity"].str.contains('^eia_gas_production:SWV:', regex=True) & d["variable"].isin(['marketed_production'])]
+den = d[d["entity"].str.contains('^eia_gas_production:NUS:', regex=True) & d["variable"].isin(['marketed_production'])]
+for y, s in num.groupby("year"):
+    b = den.loc[den["year"] == y, "value"].sum()
+    if b != 0:
+        print(y, round(float(s["value"].sum() * 100.0 / b), 6), s["ts_utc"].nunique())
+#### 50 gas/shale-share-us-shale: 2 line(s) differ
+    num = d[d["entity"].str.contains('^eia_gas_production:NUS:', regex=True) & d["variable"].isin(['shale_withdrawals'])]
+    den = d[d["entity"].str.contains('^eia_gas_production:NUS:', regex=True) & d["variable"].isin(['gross_withdrawals'])]
+#### 58 gas/power-share-us-power-burn: 2 line(s) differ
+    num = d[d["entity"].str.contains('^gas_balance:US$', regex=True) & d["variable"].isin(['power_burn'])]
+    den = d[d["entity"].str.contains('^gas_balance:US$', regex=True) & d["variable"].isin(['consumption'])]
+#### 87 gas/flared-share-flare-la: 2 line(s) differ
+    num = d[d["entity"].str.contains('^eia_gas_production:SLA:', regex=True) & d["variable"].isin(['vented_flared'])]
+    den = d[d["entity"].str.contains('^eia_gas_production:SLA:', regex=True) & d["variable"].isin(['gross_withdrawals'])]
+
+################ shape 22e7eb27: 3 script(s): [18, 30, 47]
+#### in full (docstring left out): 18 demand/seds-gas-power-sd-pa
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'ts_utc', 'value'])
+d = d[d['entity'] == 'eia_seds:NGEIB:PA'].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    print(int(r['ts_utc'][:4]), round(float(r['value']), 6), 1)
+#### 30 demand/seds-gas-power-sd-fl: 1 line(s) differ
+    d = d[d['entity'] == 'eia_seds:NGEIB:FL'].copy()
+#### 47 demand/seds-total-sd-tx: 1 line(s) differ
+    d = d[d['entity'] == 'eia_seds:TETCB:TX'].copy()
+
+################ shape 73d9b36b: 1 script(s): [22]
+#### in full (docstring left out): 22 oil_products_world/gulf-gas-gulf
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[d['variable'] == 'gas_production'].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d['year'] = d['ts_utc'].str[:4].astype(int)
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum() / (366 if y % 4 == 0 else 365)), 6), s['ts_utc'].str[:7].nunique())
+
+################ shape c47aba36: 2 script(s): [27, 62]
+#### in full (docstring left out): 27 tariffs_policy/res-price-res-price-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[(d['entity'] == 'eia:retail_price:US:RES') & (d['variable'] == 'retail_price')]
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].mean()), 6), len(s))
+#### 62 tariffs_policy/res-price-res-price-hi: 1 line(s) differ
+    d = d[(d['entity'] == 'eia:retail_price:HI:RES') & (d['variable'] == 'retail_price')]
+
+################ shape 86b08c8d: 2 script(s): [29, 39]
+#### in full (docstring left out): 29 gas/gas-net-receipts-gn-nd
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['variable'] == 'net_receipts') & d['entity'].str.endswith(':SND-Z0S')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 1000), 6), 1)
+#### 39 gas/gas-net-receipts-gn-fl: 1 line(s) differ
+    d = d[(d['variable'] == 'net_receipts') & d['entity'].str.endswith(':SFL-Z0S')].copy()
+
+################ shape 92d7b8ca: 1 script(s): [31]
+#### in full (docstring left out): 31 generation_pipeline/gas-heat-rate-hr-gas-fl
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=['entity', 'variable', 'ts_utc', 'value', 'geo'], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+p = d['entity'].str.split(':', expand=True)
+d = d[p[2].isin(['NG']) & (p[2] != 'ALL')]
+d = d[d['geo'] == 'US-FL']
+t = d.pivot_table(index='year', columns='variable', values='value', aggfunc='sum')
+for y, r in t.iterrows():
+    if r.get('net_generation', 0) > 0 and r.get('fuel_consumed', 0) > 0:
+        print(y, round(float(r['fuel_consumed'] * 1e6 / r['net_generation']), 6), 1)
+
+################ shape c00bf4c7: 1 script(s): [33]
+#### in full (docstring left out): 33 queues_deals_datacenters/dc-share-us-dc-share
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['entity'].isin(['census_c30:private:data_center', 'census_c30:private:nonresidential']) & (d['variable'] == 'value_put_in_place')]
+w = d.pivot_table(index=['year', 'ts_utc'], columns='entity', values='value').dropna().reset_index()
+for y, s in w.groupby('year'):
+    print(y, round(float(100 * s['census_c30:private:data_center'].sum() / s['census_c30:private:nonresidential'].sum()), 6), len(s))
+
+################ shape f34ece76: 1 script(s): [34]
+#### in full (docstring left out): 34 oil_products_world/state-crude-share-crude-tx
+[def read(path): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1])
+d = d[d['variable'] == 'field_production_per_day'].drop_duplicates(['entity', 'ts_utc'])
+d['code'], d['year'] = d['entity'].str.split(':').str[1], d['ts_utc'].str[:4].astype(int)
+tot = d[d['code'] == 'NUS'].groupby('year')['value'].sum()
+for y, s in d[d['code'] == 'STX'].groupby('year'):
+    if tot.get(y, 0) > 0:
+        print(y, round(float(100 * s['value'].sum() / tot[y]), 6), len(s))
+
+################ shape eaebb513: 1 script(s): [36]
+#### in full (docstring left out): 36 tariffs_policy/commercial-sales-com-sales-tx
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[(d['entity'] == 'eia:retail_sales:TX:COM') & (d['variable'] == 'retail_sales')]
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum() / 1e6), 6), len(s))
+
+################ shape 52b7c5e0: 3 script(s): [38, 46, 112]
+#### in full (docstring left out): 38 regions/coal-share-st-sw-cow
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+sts = ['AZ', 'NM']
+d = d[(d['variable'] == 'net_generation') & d['entity'].isin([f'eia:generation:{s}:{f}' for s in sts for f in ('ALL', 'COW')])].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d['state'], d['fuel'] = d['entity'].str.split(':').str[2], d['entity'].str.split(':').str[3]
+d['year'] = d['ts_utc'].str[:4].astype(int)
+for y, s in d.groupby('year'):
+    a = s[s['fuel'] == 'ALL']
+    months = a.groupby('state')['ts_utc'].nunique()
+    if len(months) < len(sts) or months.min() < 12:
+        continue
+    print(y, round(float(s[s['fuel'] == 'COW']['value'].sum() / a['value'].sum() * 100), 6), 12)
+#### 46 regions/gas-share-st-car-ng: 3 line(s) differ
+    sts = ['NC', 'SC']
+    d = d[(d['variable'] == 'net_generation') & d['entity'].isin([f'eia:generation:{s}:{f}' for s in sts for f in ('ALL', 'NG')])].copy()
+    print(y, round(float(s[s['fuel'] == 'NG']['value'].sum() / a['value'].sum() * 100), 6), 12)
+#### 112 regions/nuclear-share-st-se-nuc: 3 line(s) differ
+    sts = ['GA', 'AL']
+    d = d[(d['variable'] == 'net_generation') & d['entity'].isin([f'eia:generation:{s}:{f}' for s in sts for f in ('ALL', 'NUC')])].copy()
+    print(y, round(float(s[s['fuel'] == 'NUC']['value'].sum() / a['value'].sum() * 100), 6), 12)
+
+################ shape 429b5f40: 2 script(s): [40, 79]
+#### in full (docstring left out): 40 queues_deals_datacenters/power-construction-us-power-build
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[(d['entity'] == 'census_c30:private:electric') & (d['variable'] == 'value_put_in_place')]
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum() / 1e9), 6), len(s))
+#### 79 queues_deals_datacenters/hosting-revenue-us-rev518: 1 line(s) differ
+    d = d[(d['entity'] == 'census_qss:518') & (d['variable'] == 'total_revenue')]
+
+################ shape 64f2f1e6: 1 script(s): [45]
+#### in full (docstring left out): 45 emissions_climate/coal-co2-share-us-coal-co2-share
+[def read(path, cols): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[d['variable'] == 'co2']
+p = d['entity'].str.split(':', expand=True)
+d['st'], d['sec'], d['fuel'], d['year'] = p[1], p[2], p[3], d['ts_utc'].str[:4].astype(int)
+d = d[d['year'] >= 2001]
+a = d[(d['st'] == 'US') & (d['sec'] == 'TT') & (d['fuel'] == 'CO')].groupby('year')['value'].sum()
+b = d[(d['st'] == 'US') & (d['sec'] == 'TT') & (d['fuel'] == 'TO')].groupby('year')['value'].sum()
+for y in a.index:
+    if b.get(y, 0) > 0:
+        print(y, round(float(100 * a[y] / b[y]), 6), 1)
+
+################ shape 70946ad1: 1 script(s): [48]
+#### in full (docstring left out): 48 generation_pipeline/added-mw-add-solar-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d = d[d['technology'] == 'Solar Photovoltaic']
+d['mw'], d['year'] = pd.to_numeric(d['nameplate_mw'], errors='coerce'), pd.to_numeric(d['operating_year'], errors='coerce')
+by = d.dropna(subset=['mw', 'year']).groupby('year')['mw'].sum()
+for y in range(2010, 2026):
+    print(y, round(float(by.get(y, 0.0)), 6), 1)
+
+################ shape f6c1e47d: 1 script(s): [49]
+#### in full (docstring left out): 49 other_us/renewable-share-us-renewable-share
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['entity'].isin(['eia:REPRBUS', 'eia:TEPRBUS'])].drop_duplicates(['entity', 'ts_utc'])
+w = d.pivot_table(index='ts_utc', columns='entity', values='value').dropna()
+for y, s in w.groupby(w.index.str[:4].astype(int)):
+    print(y, round(float(100 * s['eia:REPRBUS'].sum() / s['eia:TEPRBUS'].sum()), 6), len(s))
+
+################ shape 16ad74ba: 1 script(s): [53]
+#### in full (docstring left out): 53 emissions_climate/power-co2-per-mwh-co2mwh-ia
+[def read(path, cols): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[d['variable'] == 'co2']
+p = d['entity'].str.split(':', expand=True)
+d['st'], d['sec'], d['fuel'], d['year'] = p[1], p[2], p[3], d['ts_utc'].str[:4].astype(int)
+d = d[d['year'] >= 2001]
+co2 = d[(d['st'] == 'IA') & (d['sec'] == 'EC') & (d['fuel'] == 'TO')].groupby('year')['value'].sum()
+g = read(sys.argv[2], ['entity', 'variable', 'ts_utc', 'value'])
+g = g[(g['entity'] == 'eia:generation:IA:ALL') & (g['variable'] == 'net_generation')]
+g['year'] = g['ts_utc'].str[:4].astype(int)
+gen = g.groupby('year').agg(mwh=('value', 'sum'), months=('value', 'size'))
+for y, v in co2.items():
+    if y in gen.index and gen.loc[y, 'months'] == 12 and gen.loc[y, 'mwh'] > 0:
+        print(y, round(float(1000 * v / gen.loc[y, 'mwh']), 6), 1)
+
+################ shape 90217a7e: 1 script(s): [54]
+#### in full (docstring left out): 54 queues_deals_datacenters/months-by-region-us-lbnl-months
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+for c in ('q_date', 'on_date', 'wd_date'):
+    d[c] = pd.to_datetime(d[c], errors='coerce')
+d['mw'], d['q_year'] = pd.to_numeric(d['mw_1'], errors='coerce'), pd.to_numeric(d['q_year'], errors='coerce')
+d = d.dropna(subset=['q_date', 'on_date'])
+d = d[d['on_date'] >= d['q_date']]
+d['months'], d['year'] = (d['on_date'] - d['q_date']).dt.days / 30.4375, d['on_date'].dt.year
+for y, s in d.groupby('year'):
+    if 2005 <= y <= 2024 and len(s) >= 10:
+        print(int(y), round(float(s['months'].median()), 6), 1)
+
+################ shape 96d65181: 3 script(s): [55, 64, 74]
+#### in full (docstring left out): 55 queues_deals_datacenters/months-by-type-us-type-wind-months
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+for c in ('q_date', 'on_date', 'wd_date'):
+    d[c] = pd.to_datetime(d[c], errors='coerce')
+d['mw'], d['q_year'] = pd.to_numeric(d['mw_1'], errors='coerce'), pd.to_numeric(d['q_year'], errors='coerce')
+d = d[d['type_clean'] == 'Wind']
+d = d.dropna(subset=['q_date', 'on_date'])
+d = d[d['on_date'] >= d['q_date']]
+d['months'], d['year'] = (d['on_date'] - d['q_date']).dt.days / 30.4375, d['on_date'].dt.year
+for y, s in d.groupby('year'):
+    if 2005 <= y <= 2024 and len(s) >= 10:
+        print(int(y), round(float(s['months'].median()), 6), 1)
+#### 64 queues_deals_datacenters/months-by-region-pjm-lbnl-months: 1 line(s) differ
+    d = d[d['region'] == 'PJM']
+#### 74 queues_deals_datacenters/months-by-type-us-type-solar-months: 1 line(s) differ
+    d = d[d['type_clean'] == 'Solar']
+
+################ shape ffb26dd7: 1 script(s): [56]
+#### in full (docstring left out): 56 oil_products_world/net-imports-us-net-imports
+[def read(path): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1])
+d = d[(d['entity'] == 'eia_net_imports:MTTNTUS2') & (d['variable'] == 'net_imports_crude_and_products')].drop_duplicates('ts_utc')
+for y, s in d.groupby(d['ts_utc'].str[:4].astype(int)):
+    print(y, round(float(s['value'].mean()), 6), len(s))
+
+################ shape 1c00be6b: 5 script(s): [57, 61, 66, 67, 73]
+#### in full (docstring left out): 57 other_us/util-industrial-u861-12341-ia
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia861m:12341:IA') & (d['variable'] == 'industrial_sales')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+for y, s in d.groupby(d['ts_utc'].str[:4]):
+    print(y, round(float(s['value'].sum() / 1e6), 6), len(s))
+#### 61 other_us/util-total-u861-12341-ia: 1 line(s) differ
+    d = d[(d['entity'] == 'eia861m:12341:IA') & (d['variable'] == 'total_sales')].copy()
+#### 66 other_us/util-industrial-u861-15248-or: 1 line(s) differ
+    d = d[(d['entity'] == 'eia861m:15248:OR') & (d['variable'] == 'industrial_sales')].copy()
+#### 67 other_us/util-commercial-u861-16572-az: 1 line(s) differ
+    d = d[(d['entity'] == 'eia861m:16572:AZ') & (d['variable'] == 'commercial_sales')].copy()
+#### 73 other_us/util-total-u861-14063-ok: 1 line(s) differ
+    d = d[(d['entity'] == 'eia861m:14063:OK') & (d['variable'] == 'total_sales')].copy()
+
+################ shape 7bf4bf34: 1 script(s): [59]
+#### in full (docstring left out): 59 emissions_climate/power-co2-us-power-co2
+[def read(path, cols): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[d['variable'] == 'co2']
+p = d['entity'].str.split(':', expand=True)
+d['st'], d['sec'], d['fuel'], d['year'] = p[1], p[2], p[3], d['ts_utc'].str[:4].astype(int)
+d = d[d['year'] >= 2001]
+s = d[(d['st'] == 'US') & (d['sec'] == 'EC') & (d['fuel'] == 'TO')].groupby('year')['value'].sum()
+for y, v in s.items():
+    print(y, round(float(v / 1e6), 6), 1)
+
+################ shape 9fb551c6: 4 script(s): [60, 63, 65, 72]
+#### in full (docstring left out): 60 oil_products_world/exp-crude-dest-xc-nnl
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia_petroleum_exports:NUS-NNL:EPC0') & (d['variable'] == 'exports')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d['year'] = d['ts_utc'].str[:4].astype(int)
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum() / (366 if y % 4 == 0 else 365)), 6), len(s))
+#### 63 oil_products_world/exp-product-xp-epllea: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_petroleum_exports:NUS-Z00:EPLLEA') & (d['variable'] == 'exports')].copy()
+#### 65 oil_products_world/exp-product-xp-epc0: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_petroleum_exports:NUS-Z00:EPC0') & (d['variable'] == 'exports')].copy()
+#### 72 oil_products_world/exp-crude-dest-xc-nks: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_petroleum_exports:NUS-NKS:EPC0') & (d['variable'] == 'exports')].copy()
+
+################ shape eb7955d9: 1 script(s): [68]
+#### in full (docstring left out): 68 oil_products_world/import-share-imp-ni
+[def read(path): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1])
+d = d[d['entity'].isin(['eia:MCRIMUS2', 'eia:MCRIMUSNI2']) & (d['variable'] == 'imports')].drop_duplicates(['entity', 'ts_utc'])
+d['year'] = d['ts_utc'].str[:4].astype(int)
+tot = d[d['entity'] == 'eia:MCRIMUS2'].groupby('year')['value'].sum()
+for y, s in d[d['entity'] == 'eia:MCRIMUSNI2'].groupby('year'):
+    if tot.get(y, 0) > 0:
+        print(y, round(float(100 * s['value'].sum() / tot[y]), 6), len(s))
+
+################ shape 4cbaa0fe: 2 script(s): [69, 71]
+#### in full (docstring left out): 69 emissions_climate/ghg-onshore-basin-ghgon-345
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['variable', 'ts_utc', 'value', 'geo', 'x_sectors', 'x_basin'])
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d = d[(d['variable'] == 'emissions_onshore_production') & d['x_basin'].str.lower().str.startswith('345 - ')]
+for y, s in d.groupby(d['ts_utc'].str[:4]):
+    print(y, round(float(s['value'].sum() / 1e6), 6), 1)
+#### 71 emissions_climate/ghg-onshore-basin-ghgon-535: 1 line(s) differ
+    d = d[(d['variable'] == 'emissions_onshore_production') & d['x_basin'].str.lower().str.startswith('535 - ')]
+
+################ shape 6050ecd6: 2 script(s): [70, 116]
+#### in full (docstring left out): 70 markets_operations/coal-stocks-dec-cst-mi
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia_power_stocks:MI:98:COL') & (d['ts_utc'].str[5:7] == '12')].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+for _, r in d.dropna(subset=['value']).sort_values('ts_utc').iterrows():
+    print(int(r['ts_utc'][:4]), round(float(r['value'] / 1e6), 6), 1)
+#### 116 markets_operations/coal-stocks-dec-cst-oh: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_power_stocks:OH:98:COL') & (d['ts_utc'].str[5:7] == '12')].copy()
+
+################ shape 4756ac19: 2 script(s): [75, 76]
+#### in full (docstring left out): 75 emissions_climate/ghg-power-state-ghgpp-ky
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['variable', 'ts_utc', 'value', 'geo', 'x_sectors', 'x_basin'])
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d = d[(d['variable'] == 'emissions_direct') & d['x_sectors'].str.contains('Power Plants', regex=False) & (d['geo'] == 'US-KY')]
+for y, s in d.groupby(d['ts_utc'].str[:4]):
+    print(y, round(float(s['value'].sum() / 1e6), 6), 1)
+#### 76 emissions_climate/ghg-power-state-ghgpp-al: 1 line(s) differ
+    d = d[(d['variable'] == 'emissions_direct') & d['x_sectors'].str.contains('Power Plants', regex=False) & (d['geo'] == 'US-AL')]
+
+################ shape cf9d82c1: 4 script(s): [77, 81, 84, 85]
+#### in full (docstring left out): 77 prices/residential-markup-state-res-ca
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["ts"] = pd.to_datetime(d["ts_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True)
+d = d[(d['geo'] == 'US-CA') & d['variable'].isin(['price_residential', 'price_citygate'])]
+w = d.pivot_table(index='ts', columns='variable', values='value').dropna()
+gap = w['price_residential'] - w['price_citygate']
+for y, s in gap.groupby(gap.index.year):
+    print(y, round(float(s.mean()), 6), len(s))
+#### 81 prices/residential-markup-state-res-vt: 1 line(s) differ
+    d = d[(d['geo'] == 'US-VT') & d['variable'].isin(['price_residential', 'price_citygate'])]
+#### 84 prices/industrial-vs-citygate-state-ind-ca: 2 line(s) differ
+    d = d[(d['geo'] == 'US-CA') & d['variable'].isin(['price_industrial', 'price_citygate'])]
+    gap = w['price_industrial'] - w['price_citygate']
+#### 85 prices/industrial-vs-citygate-state-ind-mi: 2 line(s) differ
+    d = d[(d['geo'] == 'US-MI') & d['variable'].isin(['price_industrial', 'price_citygate'])]
+    gap = w['price_industrial'] - w['price_citygate']
+
+################ shape f760654c: 2 script(s): [78, 83]
+#### in full (docstring left out): 78 tariffs_policy/res-over-ind-res-ind-gap-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['entity'].isin(['eia:retail_price:US:RES', 'eia:retail_price:US:IND']) & (d['variable'] == 'retail_price')]
+d['sec'] = d['entity'].str.split(':').str[3]
+w = d.pivot_table(index=['year', 'ts_utc'], columns='sec', values='value').dropna().reset_index()
+for y, s in w.groupby('year'):
+    print(y, round(float((s['RES'] - s['IND']).mean()), 6), len(s))
+#### 83 tariffs_policy/res-over-ind-res-ind-gap-mi: 1 line(s) differ
+    d = d[d['entity'].isin(['eia:retail_price:MI:RES', 'eia:retail_price:MI:IND']) & (d['variable'] == 'retail_price')]
+
+################ shape b5526ca7: 1 script(s): [80]
+#### in full (docstring left out): 80 oil_products_world/gulf-leases-gulf
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'ts_utc', 'value'])
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d[d['value'] > 0]
+for y, s in d.groupby(d['ts_utc'].str[:4]):
+    print(y, s['entity'].nunique(), s['ts_utc'].str[:7].nunique())
+
+################ shape f4e4a5d0: 2 script(s): [82, 86]
+#### in full (docstring left out): 82 generation_pipeline/turbine-kw-us-turbine-kw
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d = d[d['offshore'].isin(['0', '0.0', 'False', 'false'])]
+d['year'], d['v'] = pd.to_numeric(d['project_year'], errors='coerce'), pd.to_numeric(d['turbine_capacity_kw'], errors='coerce')
+d = d.dropna(subset=['year', 'v'])
+for y, s in d.groupby('year'):
+    if 2005 <= y <= 2025:
+        print(int(y), round(float(s['v'].mean()), 6), 1)
+#### 86 generation_pipeline/turbine-rotor-us-turbine-rotor: 1 line(s) differ
+    d['year'], d['v'] = pd.to_numeric(d['project_year'], errors='coerce'), pd.to_numeric(d['rotor_diameter_m'], errors='coerce')
+
+################ shape 06ce14c3: 1 script(s): [88]
+#### in full (docstring left out): 88 oil_products_world/pump-over-spot-us-pump-spot
+[def read(path): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+r = read(sys.argv[1])
+r = r[(r['entity'] == 'eia:EMM_EPMR_PTE_NUS_DPG') & (r['variable'] == 'retail_price')]
+p = read(sys.argv[2])
+p = p[(p['entity'] == 'eia:EER_EPMRU_PF4_RGC_DPG') & (p['variable'] == 'spot_price')]
+py = p.groupby(p['ts_utc'].str[:4].astype(int))['value'].mean()
+for y, s in r.groupby(r['ts_utc'].str[:4].astype(int)):
+    if y in py.index:
+        print(y, round(float(s['value'].mean() - py[y]), 6), len(s))
+
+################ shape da614218: 1 script(s): [89]
+#### in full (docstring left out): 89 generation_pipeline/res-pv-price-tts-res-ma
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d = d[(d['entity'] == 'tts:ma_res') & d['variable'].isin(['price_median', 'systems_priced'])]
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+w = d.pivot_table(index='ts_utc', columns='variable', values='value').dropna()
+w = w[w['systems_priced'] >= 500]
+for ts, r in w.iterrows():
+    print(int(ts[:4]), round(float(r['price_median']), 6), 1)
+
+################ shape b502c7ad: 1 script(s): [90]
+#### in full (docstring left out): 90 demand/seds-renew-share-sd-sd
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'ts_utc', 'value'])
+d = d[d['entity'].isin(['eia_seds:RETCB:SD', 'eia_seds:TETCB:SD'])].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+w = d.pivot_table(index='ts_utc', columns='entity', values='value', aggfunc='first').dropna()
+for ts, r in w.iterrows():
+    if r['eia_seds:TETCB:SD'] > 0:
+        print(int(ts[:4]), round(float(r['eia_seds:RETCB:SD'] / r['eia_seds:TETCB:SD'] * 100), 6), 1)
+
+################ shape 54d1f151: 1 script(s): [91]
+#### in full (docstring left out): 91 other_us/dcfast-ports-dcfast-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['variable'] == 'ev_dcfast_ports']
+d = d[d['entity'].str.split(':').str[1].str.upper().isin(['AK', 'AL', 'AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'IA', 'ID', 'IL', 'IN', 'KS', 'KY', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'MT', 'NC', 'ND', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OH', 'OK', 'OR', 'PA', 'RI', 'SC', 'SD', 'TN', 'TX', 'US', 'UT', 'VA', 'VT', 'WA', 'WI', 'WV', 'WY'])]
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum()), 6), 1)
+
+################ shape e9c27269: 1 script(s): [92]
+#### in full (docstring left out): 92 gas/state-power-share-burn-pa
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+num = d[d["entity"].str.contains(':SPA$', regex=True) & d["variable"].isin(['consumption_electric_power'])]
+den = d[d["entity"].str.contains(':SPA$', regex=True) & d["variable"].isin(['consumption_residential', 'consumption_commercial', 'consumption_industrial', 'consumption_electric_power'])]
+for y, s in num.groupby("year"):
+    b = den.loc[den["year"] == y, "value"].sum()
+    if b != 0:
+        print(y, round(float(s["value"].sum() * 100.0 / b), 6), s["ts_utc"].nunique())
+
+################ shape 443a4060: 1 script(s): [93]
+#### in full (docstring left out): 93 oil_products_world/refining-capacity-us-refining-capacity
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"]).drop_duplicates(["entity", "variable", "ts_utc"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+a = d[(d["entity"] == 'eia_refinery_utilization:MOCLEUS2') & (d["variable"] == 'operable_capacity')]
+for y, s in a.groupby('year'):
+    print(y, round(float(s['value'].mean() * 1.0), 6), len(s))
+
+################ shape 5ce0106e: 2 script(s): [94, 96]
+#### in full (docstring left out): 94 generation_pipeline/small-solar-ratio-state-dpv-ma
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d = d[d["entity"].isin(["eia:generation:MA:ALL", "eia:generation:MA:DPV"]) & (d["variable"] == "net_generation")].copy()
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["src"] = d["entity"].str.split(":").str[3]
+w = d.pivot_table(index="ts_utc", columns="src", values="value")
+w = w.dropna(subset=["ALL", "DPV"])
+w = w[w["ALL"] > 0]
+w["v"] = w["DPV"].fillna(0.0) if "DPV" in w else 0.0
+w["year"] = w.index.str[:4].astype(int)
+for y, s in w.groupby("year"):
+    print(y, round(float(100 * s["v"].sum() / s["ALL"].sum()), 6), len(s))
+#### 96 generation_pipeline/small-solar-ratio-state-dpv-us: 1 line(s) differ
+    d = d[d["entity"].isin(["eia:generation:US:ALL", "eia:generation:US:DPV"]) & (d["variable"] == "net_generation")].copy()
+
+################ shape aff4be22: 2 script(s): [95, 99]
+#### in full (docstring left out): 95 tariffs_policy/net-metered-nem-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[(d['entity'] == 'eia_net_metering:US:all_technologies:TOT') & (d['variable'] == 'capacity')]
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum()), 6), 1)
+#### 99 tariffs_policy/net-metered-nem-ca: 1 line(s) differ
+    d = d[(d['entity'] == 'eia_net_metering:CA:all_technologies:TOT') & (d['variable'] == 'capacity')]
+
+################ shape 7f422bf3: 1 script(s): [97]
+#### in full (docstring left out): 97 queues_deals_datacenters/hosting-jobs-jobs518-ca
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['entity'] == 'census_cbp_518210:ca']
+d = d[d['variable'] == 'employment']
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum()), 6), 1)
+
+################ shape 35b24443: 1 script(s): [98]
+#### in full (docstring left out): 98 other_us/dcfast-ports-dcfast-ca
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['variable'] == 'ev_dcfast_ports']
+d = d[d['entity'].str.split(':').str[1].str.upper() == 'CA']
+d = d[d['entity'].str.split(':').str[1].str.upper().isin(['AK', 'AL', 'AR', 'AZ', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'IA', 'ID', 'IL', 'IN', 'KS', 'KY', 'LA', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS', 'MT', 'NC', 'ND', 'NE', 'NH', 'NJ', 'NM', 'NV', 'NY', 'OH', 'OK', 'OR', 'PA', 'RI', 'SC', 'SD', 'TN', 'TX', 'US', 'UT', 'VA', 'VT', 'WA', 'WI', 'WV', 'WY'])]
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum()), 6), 1)
+
+################ shape 2267fa67: 1 script(s): [101]
+#### in full (docstring left out): 101 queues_deals_datacenters/hosting-jobs-jobs518-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+d = d[d['variable'] == 'employment']
+for y, s in d.groupby('year'):
+    print(y, round(float(s['value'].sum()), 6), 1)
+
+################ shape 2cd040a8: 2 script(s): [102, 103]
+#### in full (docstring left out): 102 other_us/util-commercial-price-u861-13756-in
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eia861m:13756:IN') & d['variable'].isin(['commercial_sales', 'commercial_revenue'])].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d['year'] = d['ts_utc'].str[:4].astype(int)
+g = d.groupby(['year', 'variable'])['value'].agg(['sum', 'size']).unstack('variable')
+for y, r in g.iterrows():
+    if r[('sum', 'commercial_sales')] > 0:
+        print(y, round(float(r[('sum', 'commercial_revenue')] / r[('sum', 'commercial_sales')]), 6), int(min(r[('size', 'commercial_sales')], r[('size', 'commercial_revenue')])))
+#### 103 other_us/util-commercial-price-u861-15500-wa: 1 line(s) differ
+    d = d[(d['entity'] == 'eia861m:15500:WA') & d['variable'].isin(['commercial_sales', 'commercial_revenue'])].copy()
+
+################ shape 2030a852: 1 script(s): [104]
+#### in full (docstring left out): 104 coal_uranium_metals/underground-share-us-underground
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"]).drop_duplicates(["entity", "variable", "ts_utc"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+a = d[(d["entity"] == 'eia_coal_production:US:TOT:UND') & (d["variable"] == 'production')]
+b = d[(d['entity'] == 'eia_coal_production:US:TOT:ALL') & (d['variable'] == 'production')]
+m = a.merge(b[['ts_utc', 'value']], on='ts_utc', suffixes=('', '_den'))
+for y, s in m.groupby('year'):
+    if s['value_den'].sum() != 0:
+        print(y, round(float(s['value'].sum() * 100.0 / s['value_den'].sum()), 6), 1)
+
+################ shape 5858fc77: 4 script(s): [105, 107, 108, 109]
+#### in full (docstring left out): 105 world_power/eu-share-solar-eu-nl
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+d = d[(d['entity'] == 'eurostat_elec:NL') & d['variable'].isin(['net_production:RA400', 'net_production:TOTAL'])].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d['year'] = d['ts_utc'].str[:4].astype(int)
+g = d.groupby(['variable', 'year'])['value'].agg(['sum', 'size']).reset_index()
+g = g[g['size'] == 12]
+w = g.pivot_table(index='year', columns='variable', values='sum').dropna()
+for y, t in w.iterrows():
+    print(y, round(float(t['net_production:RA400'] / t['net_production:TOTAL'] * 100), 6), 12)
+#### 107 world_power/eu-share-coal-eu-pl: 2 line(s) differ
+    d = d[(d['entity'] == 'eurostat_elec:PL') & d['variable'].isin(['net_production:C0000', 'net_production:TOTAL'])].copy()
+    print(y, round(float(t['net_production:C0000'] / t['net_production:TOTAL'] * 100), 6), 12)
+#### 108 world_power/eu-share-wind-eu-nl: 2 line(s) differ
+    d = d[(d['entity'] == 'eurostat_elec:NL') & d['variable'].isin(['net_production:RA300', 'net_production:TOTAL'])].copy()
+    print(y, round(float(t['net_production:RA300'] / t['net_production:TOTAL'] * 100), 6), 12)
+#### 109 world_power/eu-share-wind-eu-eu27-2020: 2 line(s) differ
+    d = d[(d['entity'] == 'eurostat_elec:EU27_2020') & d['variable'].isin(['net_production:RA300', 'net_production:TOTAL'])].copy()
+    print(y, round(float(t['net_production:RA300'] / t['net_production:TOTAL'] * 100), 6), 12)
+
+################ shape bab6addd: 1 script(s): [106]
+#### in full (docstring left out): 106 generation_pipeline/coal-heat-rate-hr-coal-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=['entity', 'variable', 'ts_utc', 'value', 'geo'], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+p = d['entity'].str.split(':', expand=True)
+d = d[p[2].isin(['BIT', 'SUB', 'LIG', 'RC', 'WC', 'ANT', 'SC']) & (p[2] != 'ALL')]
+t = d.pivot_table(index='year', columns='variable', values='value', aggfunc='sum')
+for y, r in t.iterrows():
+    if r.get('net_generation', 0) > 0 and r.get('fuel_consumed', 0) > 0:
+        print(y, round(float(r['fuel_consumed'] * 1e6 / r['net_generation']), 6), 1)
+
+################ shape 94d7bd40: 1 script(s): [110]
+#### in full (docstring left out): 110 oil_products_world/jet-crack-crack-jet
+[def read(path): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+p = read(sys.argv[1])
+p = p[(p['entity'] == 'eia:EER_EPJK_PF4_RGC_DPG') & (p['variable'] == 'spot_price')]
+p = p.assign(day=p['ts_utc'].str[:10]).set_index('day')['value'] * 42.0
+w = read(sys.argv[2])
+w = w[(w['entity'] == 'eia:wti_cushing') & (w['variable'] == 'spot_price')]
+w = w.assign(day=w['ts_utc'].str[:10]).set_index('day')['value']
+b = p.to_frame('p').join(w.rename('w'), how='inner')
+for y, s in b.groupby(b.index.str[:4].astype(int)):
+    print(y, round(float((s['p'] - s['w']).mean()), 6), len(s))
+
+################ shape 2d45402e: 1 script(s): [111]
+#### in full (docstring left out): 111 queues_deals_datacenters/request-size-us-type-wind-size
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, dtype=str)
+for c in ('q_date', 'on_date', 'wd_date'):
+    d[c] = pd.to_datetime(d[c], errors='coerce')
+d['mw'], d['q_year'] = pd.to_numeric(d['mw_1'], errors='coerce'), pd.to_numeric(d['q_year'], errors='coerce')
+d = d.dropna(subset=['mw', 'q_year'])
+d = d[d['type_clean'] == 'Wind']
+for y, s in d.groupby('q_year'):
+    if 2005 <= y <= 2024 and len(s) >= 10:
+        print(int(y), round(float(s['mw'].median()), 6), 1)
+
+################ shape 58f31d9a: 1 script(s): [113]
+#### in full (docstring left out): 113 regions/nuclear-share-st-ten-nuc
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value'])
+sts = ['TN']
+d = d[(d['variable'] == 'net_generation') & d['entity'].isin([f'eia:generation:{s}:{f}' for s in sts for f in ('ALL', 'NUC')])].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+d = d.dropna(subset=['value'])
+d['state'], d['fuel'] = d['entity'].str.split(':').str[2], d['entity'].str.split(':').str[3]
+d['year'] = d['ts_utc'].str[:4].astype(int)
+for y, s in d.groupby('year'):
+    a = s[s['fuel'] == 'ALL']
+    months = a.groupby('state')['ts_utc'].nunique()
+    if len(months) < len(sts) or months.min() < 12:
+        continue
+    print(y, round(float(s[s['fuel'] == 'NUC']['value'].sum() / a['value'].sum() * 100), 6), 12)
+
+################ shape 6a117d6c: 1 script(s): [114]
+#### in full (docstring left out): 114 oil_products_world/propane-to-crude-us-propane-crude
+[def read(path, entities, variable): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d
+p = read(sys.argv[1], ['eia:EER_EPLLPA_PF4_Y44MB_DPG'], 'spot_price').set_index('day')['value'] * 42.0
+w = read(sys.argv[2], ['eia:wti_cushing'], 'spot_price').set_index('day')['value']
+b = p.to_frame('p').join(w.rename('w'), how='inner')
+b = b[b['w'] > 0]
+r = 100 * b['p'] / b['w']
+for y, s in r.groupby(r.index.str[:4].astype(int)):
+    print(y, round(float(s.mean()), 6), len(s))
+
+################ shape 47a1167c: 1 script(s): [115]
+#### in full (docstring left out): 115 coal_uranium_metals/coal-mode-share-cm-truck
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str, keep_default_na=False)
+[def drop_flow_faults: p99 helper, as in D4]
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value', 'x_mine_basin', 'x_transport_mode'])
+d = d[d['variable'].isin(['quantity', 'sulfur_content'])].copy()
+d['value'] = pd.to_numeric(d['value'], errors='coerce')
+w = d.pivot_table(index=['entity', 'ts_utc', 'x_mine_basin', 'x_transport_mode'], columns='variable', values='value', aggfunc='first').reset_index()
+w = w.dropna(subset=['quantity'])
+w['year'] = w['ts_utc'].str[:4].astype(int)
+tot = w.groupby('year')['quantity'].sum()
+by = w[w['x_transport_mode'] == 'Truck'].groupby('year')['quantity'].sum()
+for y, q in by.items():
+    print(y, round(float(q / tot[y] * 100), 6), 1)
+
+################ shape 86462e33: 1 script(s): [117]
+#### in full (docstring left out): 117 queues_deals_datacenters/hosting-pay-pay518-us
+[with open(sys.argv[1]) as f: count # lines into skip]
+d = pd.read_csv(sys.argv[1], skiprows=skip, usecols=["entity", "variable", "ts_utc", "value"], dtype=str)
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["year"] = d["ts_utc"].str[:4].astype(int)
+p = d[d['variable'].isin(['annual_payroll', 'employment'])].pivot_table(index=['year', 'entity'], columns='variable', values='value').dropna()
+for y, s in p.groupby('year'):
+    print(y, round(float(s['annual_payroll'].sum() / s['employment'].sum() / 1000), 6), 1)
+
+################ shape f1e83eb2: 1 script(s): [118]
+#### in full (docstring left out): 118 emissions_climate/conus-temperature-conus-temp
+[def read(path, cols): ... counts # lines, skiprows]
+    d = pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str)
+    d["value"] = pd.to_numeric(d["value"], errors="coerce")
+    return d.dropna(subset=["value"])
+d = read(sys.argv[1], ['entity', 'variable', 'ts_utc', 'value', 'x_mean_1901_2000'])
+d = d[(d['entity'] == 'noaa_climdiv:110') & (d['variable'] == 'temp_avg')].copy()
+d['norm'] = pd.to_numeric(d['x_mean_1901_2000'], errors='coerce')
+d = d.dropna(subset=['norm'])
+d['year'] = d['ts_utc'].str[:4].astype(int)
+d = d[d['year'] >= 2000]
+for y, s in d.groupby('year'):
+    print(y, round(float((s['value'] - s['norm']).mean()), 6), len(s))
+
+################ shape 31d54ef4: 1 script(s): [119]
+#### in full (docstring left out): 119 prices/da-above-rt-share-ercot-lz-south
+[def read(path, cols): ... counts # lines, skiprows]
+    return pd.read_csv(path, skiprows=skip, usecols=cols, dtype=str)
+d = read(sys.argv[1], ["ts_utc", "value", "market", "node"])
+d = d[d["market"].isin(["ercot_rtm", "ercot_dam"]) & (d["node"] == 'LZ_SOUTH')].copy()
+d["value"] = pd.to_numeric(d["value"], errors="coerce")
+d = d.dropna(subset=["value"])
+d["hour"] = pd.to_datetime(d["ts_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True).dt.floor("h")
+d["kind"] = d["market"].str[-3:]
+w = d.groupby(["kind", "hour"])["value"].mean().unstack("kind").dropna()
+w["year"] = w.index.tz_convert("America/Chicago").year
+out = {}
+for y, s in w.groupby("year"):
+    out[y] = (100 * (s["dam"] > s["rtm"]).mean(), len(s))
+for y in sorted(out):
+    print(y, round(out[y][0], 6), out[y][1])

@@ -1,0 +1,98 @@
+file: C:/Users/Shared/Documents/erw/runs/hunt/2026-12-05/hunt.json
+hunt_version 1.3.0 | day 2026-12-05 | computed_at 2026-12-05T20:03:26Z | dry_run False
+claims (rows) 137 | passed 25 | drafts 2 | loaded 0 | failed []
+blocked_grids ['isone', 'miso', 'nyiso', 'spp']
+multiple_comparisons:
+    claims_tested = 96
+    claims_passing = 25
+    claims_with_a_trend_p = 70
+    method = Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)
+    caveat = Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass.
+
+1a. The 20 patterns (order of the file's 'patterns')
+pattern | module | rows | no figure: held or licensed grid | no claim | tested | passing | failing | drafted | passing by reason
+spikes_against_median | batteries_lunch | 6 | 0 | 0 | 6 | 0 | 6 | 0 | {}
+spikes_against_median_grids | batteries_lunch_grids | 5 | 3 | 0 | 2 | 0 | 2 | 0 | {}
+hours_above_1000 | batteries_lunch_grids | 5 | 3 | 1 | 1 | 0 | 1 | 0 | {}
+gas_sets_price | gas_sets_price | 3 | 1 | 0 | 2 | 0 | 2 | 0 | {}
+negative_prices | negative_prices_west | 5 | 1 | 0 | 4 | 3 | 1 | 0 | {'not new, not changed': 3}
+peak_hour_evening | peak_hour_grids | 3 | 1 | 0 | 2 | 1 | 1 | 0 | {'not new, not changed': 1}
+peak_hour_midday | peak_hour_grids | 3 | 1 | 0 | 2 | 1 | 1 | 0 | {'not new, not changed': 1}
+solar_capture_rate | hunt_measures | 5 | 3 | 0 | 2 | 0 | 2 | 0 | {}
+evening_ramp | hunt_measures | 7 | 4 | 0 | 3 | 3 | 0 | 0 | {'not new, not changed': 3}
+battery_evening_discharge | hunt_measures | 2 | 0 | 1 | 1 | 1 | 0 | 0 | {'not new, not changed': 1}
+implied_heat_rate | hunt_measures | 8 | 0 | 0 | 8 | 2 | 6 | 0 | {'not new, not changed': 2}
+negative_hours_zones | hunt_measures | 7 | 0 | 0 | 7 | 2 | 5 | 0 | {'not new, not changed': 2}
+da_rt_spread | hunt_measures | 40 | 0 | 0 | 40 | 2 | 38 | 0 | {'not new, not changed': 2}
+scarcity_hours | hunt_measures | 1 | 0 | 0 | 1 | 1 | 0 | 0 | {'measure ended': 1}
+curtailment_share | hunt_measures | 2 | 1 | 0 | 1 | 1 | 0 | 0 | {'not new, not changed': 1}
+stress_day_imports | hunt_measures | 7 | 4 | 0 | 3 | 2 | 1 | 2 | {'drafted': 2}
+demand_growth_weather_adjusted | hunt_measures | 7 | 4 | 0 | 3 | 3 | 0 | 0 | {'not new, not changed': 3}
+peak_hour_carbon | hunt_measures | 7 | 4 | 0 | 3 | 1 | 2 | 0 | {'not new, not changed': 1}
+wind_night_share | hunt_measures | 7 | 4 | 0 | 3 | 2 | 1 | 0 | {'not new, not changed': 2}
+record_days | hunt_measures | 7 | 4 | 1 | 2 | 0 | 2 | 0 | {}
+total | {'rows': 137, 'held': 38, 'noclaim': 3, 'tested': 96, 'ok': 25, 'drafted': 2}
+patterns in the file: 20 | patterns with a row: 20
+reasons of rows with no claim: {'ISO-NE needs a license or is held: never drafted': 9, 'NYISO needs a license or is held: never drafted': 8, 'SPP needs a license or is held: never drafted': 14, 'no claim: fewer than two full years, or no change': 3, 'MISO needs a license or is held: never drafted': 7}
+held or licensed rows by grid named in the reason (counts only): {'ISO-NE': 9, 'NYISO': 8, 'SPP': 14, 'MISO': 7}
+tested rows: 96 | with p_trend: 70 | with q_bh: 70 | with shape: 70
+tested rows by full years (years_after + 1): {2: 26, 4: 3, 6: 3, 7: 28, 11: 36}
+failing rows by the tests they fail:
+    50 half the change remains without the first year
+    57 at least one typical yearly move
+    26 holds in more than one year
+    46 survives a change of window
+
+1b. Benjamini-Hochberg over the 70 trend p-values, recomputed here: largest absolute difference from the file's q_bh = 0
+    of the 70 claims with a p: p under 0.05: 22 | q under 0.05: 9 | q under 0.10: 15
+    if the round were all 96 tested claims (the 26 without a p have under three full years and can have no trend p): the q-values rest on 70 claims, as the file's block says
+
+1c. The passing claims (the file's own fields)
+key | full years | first_year to last_year | direction | strength | p_trend | q_bh | shape | break_year | drafted | reason
+battery_evening_discharge|caiso | 7 | 2019 to 2025 | up | 4.8346 | 0.04704 | 0.1497 | step | 2021 | False | passes its tests; not new and not changed past its threshold since the last hunt
+curtailment_share|caiso | 11 | 2015 to 2025 | up | 11.2289 | 2.451e-06 | 0.0001716 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+da_rt_spread|ercot_HB_SOUTH_night | 11 | 2015 to 2025 | up | 2.3824 | 0.1231 | 0.2328 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+da_rt_spread|ercot_HB_WEST_night | 11 | 2015 to 2025 | up | 3.1617 | 0.001396 | 0.01302 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+demand_growth_weather_adjusted|caiso | 4 | 2022 to 2025 | up | 5.4636 | 0.137 | 0.2483 | step | 2024 | False | passes its tests; not new and not changed past its threshold since the last hunt
+demand_growth_weather_adjusted|ercot | 4 | 2022 to 2025 | up | 2.0466 | 0.001354 | 0.01302 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+demand_growth_weather_adjusted|pjm | 4 | 2022 to 2025 | up | 1.954 | 0.05999 | 0.175 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+evening_ramp|caiso | 7 | 2019 to 2025 | up | 4.3635 | 1.099e-05 | 0.0003847 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+evening_ramp|ercot | 7 | 2019 to 2025 | up | 10.3386 | 0.00848 | 0.05396 | step | 2024 | False | passes its tests; not new and not changed past its threshold since the last hunt
+evening_ramp|pjm | 7 | 2019 to 2025 | up | 3.7398 | 0.001488 | 0.01302 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+implied_heat_rate|ercot_HB_HOUSTON | 11 | 2015 to 2025 | up | 1.3526 | 0.02618 | 0.1078 | step | 2023 | False | passes its tests; not new and not changed past its threshold since the last hunt
+implied_heat_rate|ercot_HB_WEST | 11 | 2015 to 2025 | up | 1.4878 | 0.02554 | 0.1078 | step | 2023 | False | passes its tests; not new and not changed past its threshold since the last hunt
+negative_hours_zones|ercot_LZ_NORTH | 11 | 2015 to 2025 | up | 2.376 | 0.01366 | 0.06679 | step | 2021 | False | passes its tests; not new and not changed past its threshold since the last hunt
+negative_hours_zones|ercot_LZ_WEST | 11 | 2015 to 2025 | up | 3.6615 | 0.007246 | 0.05072 | step | 2020 | False | passes its tests; not new and not changed past its threshold since the last hunt
+negative_prices|ercot_houston | 7 | 2019 to 2025 | up | 2.2801 | 0.0545 | 0.1659 | step | 2021 | False | passes its tests; not new and not changed past its threshold since the last hunt
+negative_prices|ercot_north | 7 | 2019 to 2025 | up | 2.5932 | 0.01418 | 0.06679 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+negative_prices|ercot_south | 7 | 2019 to 2025 | up | 3.3095 | 0.1144 | 0.2324 | step | 2021 | False | passes its tests; not new and not changed past its threshold since the last hunt
+peak_hour_carbon|caiso | 7 | 2019 to 2025 | down | 3.942 | 0.009902 | 0.05776 | step | 2024 | False | passes its tests; not new and not changed past its threshold since the last hunt
+peak_hour_evening|ercot | 7 | 2019 to 2025 | up | 3.3503 | 2.113e-05 | 0.0004931 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+peak_hour_midday|ercot | 7 | 2019 to 2025 | down | 3.1043 | 0.0001195 | 0.002091 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+scarcity_hours|ercot | 11 | 2015 to 2025 | down | 2.4532 | 0.04664 | 0.1497 | step | 2024 | False | passes its tests; the measure ended on 2025-12-04 (ERCOT's on-line reserve price adder (RT
+stress_day_imports|caiso | 7 | 2019 to 2025 | down | 3.7642 | 0.01431 | 0.06679 | step | 2023 | True | a newer last full year (2025; it was 2024)
+stress_day_imports|ercot | 7 | 2019 to 2025 | down | 1.871 | 0.1205 | 0.2328 | step | 2024 | True | a newer last full year (2025; it was 2024)
+wind_night_share|caiso | 7 | 2019 to 2025 | up | 1.0246 | 0.6699 | 0.7443 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+wind_night_share|pjm | 6 | 2019 to 2025 | up | 2.9772 | 0.0006077 | 0.008507 | trend |  | False | passes its tests; not new and not changed past its threshold since the last hunt
+
+1d. Counts over the 25 passing claims
+   with a p_trend: 25
+   p_trend under 0.05: 18
+   q_bh under 0.05: 8
+   q_bh under 0.10: 14
+   q_bh 0.10 or more: 11
+   a step by the engine's rule (shape.step_better true): 13
+   a trend by the engine's rule: 12
+   by full years: {4: 3, 6: 1, 7: 13, 11: 8}
+   on fewer than 8 full years: 17
+   a step and q under 0.05: 0 | a trend and q under 0.05: 8
+   a trend, q under 0.05 and 8 or more full years: 2
+   by pattern: {'battery_evening_discharge': 1, 'curtailment_share': 1, 'da_rt_spread': 2, 'demand_growth_weather_adjusted': 3, 'evening_ramp': 3, 'implied_heat_rate': 2, 'negative_hours_zones': 2, 'negative_prices': 3, 'peak_hour_carbon': 1, 'peak_hour_evening': 1, 'peak_hour_midday': 1, 'scarcity_hours': 1, 'stress_day_imports': 2, 'wind_night_share': 2}
+   claims with four or more full years (the fewest that can pass all five tests): 70; passing among them: 25 = 35.7 percent; claims on two full years (tests 2 and 4 fail by rule): 26, passing among them: 0
+   4 full years: 3 claims, 3 passing, 1 of the passing a step
+   6 full years: 3 claims, 1 passing, 0 of the passing a step
+   7 full years: 28 claims, 13 passing, 7 of the passing a step
+   11 full years: 36 claims, 8 passing, 5 of the passing a step
+   passing, a trend by the rule, q under 0.05, 8 or more full years: ['curtailment_share|caiso', 'da_rt_spread|ercot_HB_WEST_night']
+   passing with p_trend 0.05 or more: [('da_rt_spread|ercot_HB_SOUTH_night', 0.123), ('demand_growth_weather_adjusted|caiso', 0.137), ('demand_growth_weather_adjusted|pjm', 0.06), ('negative_prices|ercot_houston', 0.054), ('negative_prices|ercot_south', 0.114), ('stress_day_imports|ercot', 0.121), ('wind_night_share|caiso', 0.67)]
+   the two drafted: [('stress_day_imports|caiso', 'scan-hunt-b0e45172c6b7', 0.0143, 0.0668, True, '2023', 7), ('stress_day_imports|ercot', 'scan-hunt-cff83bb684c8', 0.1205, 0.2328, True, '2024', 7)]

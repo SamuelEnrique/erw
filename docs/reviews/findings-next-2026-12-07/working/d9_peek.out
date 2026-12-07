@@ -1,0 +1,21 @@
+boem_ogor_lease_production_monthly: 244,601,488 bytes; 10 '#' lines; 1,131,562 rows; 13 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']
+   # Energy Research Warehouse (ERW): BOEM, offshore oil and gas production by lease, a month, the Gulf of America, from OGOR-A well production (session 611)
+   by ['variable', 'market']: {('gas_production', ''): 565781, ('oil_production', ''): 565781}
+eia_coal_receipts_annual: 145,969,423 bytes; 10 '#' lines; 270,547 rows; 24 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage', 'x_msha_id', 'x_mine_state', 'x_mine_county', 'x_mine_basin', 'x_mine_type', 'x_plant_id', 'x_plant_state', 'x_supplier', 'x_rank', 'x_contract_type', 'x_transport_mode']
+   # Energy Research Warehouse (ERW): EIA, coal receipts at power plants: each mine to each plant by supplier, rank, contract type and transport mode, a year (session 875)
+   by ['variable', 'market']: {('ash_content', ''): 56858, ('heat_content', ''): 56858, ('price', ''): 43115, ('quantity', ''): 56858, ('sulfur_content', ''): 56858}
+eia_state_generation_monthly: 200,138,161 bytes; 13 '#' lines; 201,776 rows; 13 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']
+   # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+   by ['variable', 'market']: {('net_generation', ''): 201776}
+eia861m_utility_sales_monthly: 261,855,951 bytes; 9 '#' lines; 1,051,488 rows; 17 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage', 'x_utility_number', 'x_state', 'x_ownership', 'x_data_status']
+   # Energy Research Warehouse (ERW): Form EIA-861M, each sampled utility's retail sales, revenue and customers by state and sector, a month (session 511)
+   by ['variable', 'market']: {('commercial_customers', ''): 70152, ('commercial_revenue', ''): 70147, ('commercial_sales', ''): 70148, ('industrial_customers', ''): 70121, ('industrial_revenue', ''): 70109, ('industrial_sales', ''): 70109, ('residential_customers', ''): 69916, ('residential_revenue', ''): 69905, ('residential_sales', ''): 69908, ('total_customers', ''): 70181, ('total_revenue', ''): 70181, ('total_sales', ''): 70180, ('transportation_customers', ''): 70143, ('transportation_revenue', ''): 70145, ('transportation_sales', ''): 70143}
+eia923_plant_fuel_annual: 314,569,651 bytes; 10 '#' lines; 872,492 rows; 13 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']
+   # Energy Research Warehouse (ERW): Form EIA-923, each power plant's net generation and fuel consumed, by fuel, a year (session 510)
+   by ['variable', 'market']: {('fuel_consumed', ''): 436246, ('net_generation', ''): 436246}
+eia_retail_sales_monthly: 104,081,976 bytes; 13 '#' lines; 229,691 rows; 13 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']
+   # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+   by ['variable', 'market']: {('customers', ''): 114765, ('retail_sales', ''): 114926}
+ercot_zone_prices_history: 575,777,281 bytes; 19 '#' lines; 2,505,600 rows; 14 columns: ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage', 'year']
+   # Energy Research Warehouse (ERW): ERCOT load zone settlement point prices, day-ahead (hourly, the eight load zones) and real time (15-minute, the four competitive load zones), one row per interval of
+   by ['variable', 'market']: {('spp_dam', 'ercot_dam'): 835200, ('spp_rtm', 'ercot_rtm'): 1670400}

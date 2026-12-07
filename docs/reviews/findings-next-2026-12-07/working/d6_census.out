@@ -1,0 +1,335 @@
+d6_census.py, run 2026-12-07T00:22:57Z today (UTC) 2026-12-07
+
+======== A. Which grids are held, by source
+license_status.csv: rows 50 | status counts {'license needed': 50} | from values {'2026-10-21': 50}
+A1 license_status.csv, held_grids() restated (publishers of a 'license needed' row today, among the 7 grids): ['ISO-NE', 'MISO', 'NYISO']
+   tables 'license needed' today that name each grid as a deciding publisher: {'ISO-NE': 30, 'MISO': 28, 'NYISO': 35}
+   rows naming SPP as a publisher: 0 | naming PJM: 0 | with a permission recorded: 0
+   'license needed' tables whose own name begins with a grid: ['isone_dam_zone_prices', 'isone_interconnection_queue', 'isone_rtm_zone_prices', 'isone_rtm_zone_prices_hourly', 'miso_interconnection_queue', 'nyiso_as_prices', 'nyiso_dam_cleared_energy', 'nyiso_dam_zone_prices', 'nyiso_interconnection_queue', 'nyiso_load_queue', 'nyiso_rtm_zone_prices', 'nyiso_zone_load_hourly']
+A2 paused_sources.csv scopes: [('miso', '2026-10-04'), ('vascc', '2026-10-10')]
+A3 daily_chart.HELD (parsed from the file): ('nyiso', 'spp')
+A4 hunt.blocked_grids() (copied): ['isone', 'miso', 'nyiso', 'spp']
+   the copy matches the file's text: True True
+A5 run.held_isos() (the gallery; copied): ['isone', 'miso', 'nyiso']
+A6 watch.held_grids() (the watch lines; copied, license grids plus the literal nyiso and spp): ['isone', 'miso', 'nyiso', 'spp']
+A7 findings_common.held_grid_codes() (the cards; copied): ['isone', 'miso', 'nyiso'] | impact_study.held_reason reads license_status.held_grids(): ['ISO-NE', 'MISO', 'NYISO']
+A8 site/data/license_status.json (written 2026-12-05 ), lib/license.ts licenseHeldGrids restated: ['isone', 'miso', 'nyiso'] | tables in it: 50 | same table set as the csv: True
+A9 site/app/research/page.tsx HELD: ['isone', 'miso', 'nyiso', 'pjm']
+A10 site/lib/reviewer.ts HELD_GRID_WORD: /(?:^|[^a-z])(?:pjm|miso|nyiso|isone|iso-ne|nyis|isne)(?:[^a-z]|$)/i
+A11 site/proxy.ts HELD_FILES, grid names in its gallery rule: (?:pjm|miso|nyiso|isone|nyis|isne) | names 'spp' as a grid word: False | names watch_spp_regup: True
+A12 docs/licenses_holds.csv: rows 14 | grids named: ['ISO-NE', 'NYISO'] | days: ['2026-10-21']
+A13 coverage.csv, tables by iso and license, with how many of the public ones license_status.csv marks 'license needed' today:
+   iso=nyiso: {'public': 7}; public and license needed: 7 of 7
+   iso=isone: {}; public and license needed: 0 of 0
+   iso=miso: {'internal': 1, 'public': 1}; public and license needed: 1 of 1
+   iso=spp: {'public': 7}; public and license needed: 0 of 7
+   iso=pjm: {'internal': 1}; public and license needed: 0 of 0
+
+======== B. Place 1: the impact study's default card and its download
+site/public/findings/erw_2026_impact_event_control.csv | header lines 4 | data rows 56 | columns ['day', 't', 'period', 'after', 'in_window', 'series_value', 'control_value', 'diff']
+    # Computed 2026-12-04T21:35:36Z by warehouse/analysis/findings/impact_study.py; method /data/methods/automated_analysis_findings on the ERW site
+    # Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: SPP South Hub day-ahead price (iso_zone_prices_history); date 2021-02-07; window 14 days
+   rows with a control_value: 56 | with a series_value: 56 | first and last day: 2020-12-27 2021-02-20
+   the header names NYISO or New York: False | names SPP: True
+   catalogue.json impact_study input series: default = 'ercot_north_rt' (ERCOT North Hub real-time price)
+   catalogue.json impact_study input control: default = 'spp_south_da' (SPP South Hub day-ahead price)
+   catalogue.json impact_study input event: default = 'uri_2021' (Winter Storm Uri (from 2021-02-07))
+   catalogue.json impact_study input window: default = 14 (14 days)
+   catalogue.json control choices that are a held grid's own price (nyiso_, by name): ['nyiso_nyc_rt', 'nyiso_nyc_da', 'nyiso_capital_da', 'nyiso_west_da', 'nyiso_longil_da'] | spp_: ['spp_south_da']
+   site/data/findings/impact_study.json: computed_at 2026-12-04T21:35:36Z | params {'series': 'ercot_north_rt', 'control': 'spp_south_da', 'event': 'uri_2021', 'window': 14} | rows 56 | csv_name erw_2026_impact_event_control.csv
+   impact_study.py INPUTS control default: spp_south_da
+   method note line 62: ... its download; EIA's own demand rows are not held here. The default control is NYISO New York City, so the default card is that refusal until a person picks another control. The same rule holds for every card: `findings_common.withhold`, run by `run_finding.py`, takes a held grid's rows out of a download, its numbers out of the card, its panels and its sentences with a figure out, and pu...
+   site/public/findings, every text file: data rows and header lines that name a held grid (this script's word list), counts only
+      batteries_lunch_grids.do: lines 73; {'row:isone': 1, 'row:nyiso': 1, 'row:spp': 1}
+      batteries_lunch_grids.py: lines 461; {'row:isne': 2, 'row:iso-ne': 8, 'row:isone': 6, 'row:miso': 4, 'row:new york': 3, 'row:nyis': 2, 'row:nyiso': 17, 'row:spp': 9, 'row:swpp': 2}
+      erw_2026_event_interchange_flips.csv: lines 76; {'row:isne': 1, 'row:iso-ne': 1, 'row:miso': 1, 'row:nyis': 1, 'row:nyiso': 1, 'row:spp': 1, 'row:swpp': 1}
+      erw_2026_gas_share_hours.csv: lines 29; {'row:spp': 8}
+      erw_2026_grids_peak_hour_solar.csv: lines 581; {'header:miso': 1, 'row:spp': 192}
+      erw_2026_grids_spikes_batteries.csv: lines 182; {'header:miso': 1, 'row:spp': 29}
+      erw_2026_impact_event_control.csv: lines 61; {'header:spp': 1}
+      erw_2026_negative_hours_hubs.csv: lines 45; {'row:spp': 8}
+      erw_2026_research_replication.py: lines 424; {'row:iso-ne': 1, 'row:isone': 2, 'row:nyiso': 2, 'row:spp': 2}
+      gas_sets_price.py: lines 236; {'header:spp': 1, 'row:miso': 3, 'row:spp': 10}
+      impact_study.py: lines 490; {'row:isne': 1, 'row:iso-ne': 3, 'row:isone': 2, 'row:miso': 3, 'row:new york': 2, 'row:nyis': 1, 'row:nyiso': 9, 'row:spp': 6, 'row:swpp': 1}
+      negative_prices_west.py: lines 213; {'row:spp': 11}
+      peak_hour_grids.py: lines 328; {'row:isne': 1, 'row:isone': 1, 'row:miso': 4, 'row:nyis': 1, 'row:nyiso': 1, 'row:spp': 7, 'row:swpp': 2}
+      who_rescues_whom.py: lines 238; {'row:isne': 1, 'row:iso-ne': 1, 'row:miso': 1, 'row:nyis': 1, 'row:nyiso': 1, 'row:spp': 1, 'row:swpp': 1}
+
+======== C. Place 2: the gallery, docs/analysis/gallery, by iso= value
+docs/analysis/gallery | chart files 150
+   by iso= in the file name: {'(no iso= in the name)': 62, 'caiso': 24, 'ercot': 48, 'spp': 16}
+   by the file's own params.iso: {'(no iso param)': 62, 'caiso': 24, 'ercot': 48, 'spp': 16}
+      da_rt_spread_by_hour: {'caiso': 6, 'ercot': 12, 'spp': 4}
+      implied_heat_rate: {'caiso': 6, 'ercot': 12, 'spp': 4}
+      negative_price_hours: {'caiso': 6, 'ercot': 12, 'spp': 4}
+      peak_premium_block: {'caiso': 6, 'ercot': 12, 'spp': 4}
+      watch_curtailment_spp: {'(no iso param)': 1}
+      watch_nyiso_reg: {'(no iso param)': 1}
+      watch_spp_regup: {'(no iso param)': 1}
+site/public/analysis-files/gallery | chart files 150
+   by iso= in the file name: {'(no iso= in the name)': 62, 'caiso': 24, 'ercot': 48, 'spp': 16}
+   by the file's own params.iso: {'(no iso param)': 62, 'caiso': 24, 'ercot': 48, 'spp': 16}
+   the audit's count on 26 November: nyiso 88, isone 54, miso 48, spp 12
+   gallery/index.json computed_at 2026-12-06T23:39:31Z | templates 38
+   index.json combos of nyiso, isone, miso, spp, pjm by state: {('isone', 'held'): 72, ('miso', 'held'): 92, ('nyiso', 'held'): 88, ('spp', 'file'): 16, ('spp', 'no file, other reason'): 102}
+   templates in index.json named for a held grid: ['watch_curtailment_spp']
+   docs/analysis/gallery/watch_nyiso_reg/.json: computed_at 2026-11-08T23:25:56Z; tables named in its source line: ['nyiso_as_prices']; plotted points 104; in index.json: False; same file in site/public/analysis-files: True
+   docs/analysis/gallery/watch_spp_regup/.json: computed_at 2026-11-08T23:25:57Z; tables named in its source line: ['spp_as_prices']; plotted points 104; in index.json: False; same file in site/public/analysis-files: True
+   docs/analysis/gallery/watch_curtailment_spp/.json: computed_at 2026-12-06T23:39:30Z; tables named in its source line: ['spp_curtailment_daily']; plotted points 104; in index.json: True; same file in site/public/analysis-files: True
+   run.py reads license_status: True | gallery() skips params iso in held_isos(): True | removes the old file: True
+
+======== D. Place 3: the weekly results, docs/analysis/2026-W*/results.json
+watch.py: lines written in WATCH: 31 | watch_nyiso_reg in the list as written: True | watch_spp_regup: True
+   HELD_WATCH rule in the file: HELD_WATCH = [s for s in WATCH if s["entity"].split(":", 1)[0] in held_grids() and "price" in s["table"]]   # watch_nyiso_reg, watch_spp_regup
+   WATCH is cut to the lines not in HELD_WATCH: True
+   lines the rule removes (worked here from the text): ['watch_nyiso_reg', 'watch_spp_regup']
+   lines kept whose entity names a held, paused or blocked grid (name, table, entity): [('watch_curtailment_spp', 'spp_curtailment_daily', 'spp:SPP')]
+2026-W39: computed_at 2026-09-28T08:51:11Z; results 9; picked peak_premium_block; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 0 (held names among them: [])
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     chart_of_the_week.json: template peak_premium_block; names a held grid in its own words: False; also_moved naming one: []
+     whole file, occurrences of each word: {'nyiso': 4}
+       datacenters_by_state .citations[] names nyiso: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+     frame rows naming a held grid, by template: {}
+2026-W40: computed_at 2026-10-04T23:04:04Z; results 9; picked deals_by_month; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 0 (held names among them: [])
+     names a held grid: ('peak_premium_block', 'value present', 'source_line')
+     names a held grid: ('da_rt_spread_by_hour', 'value present', 'source_line')
+     names a held grid: ('curtailment_midday', 'value present', 'source_line')
+     names a held grid: ('negative_price_hours', 'value present', 'source_line')
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     chart_of_the_week.json: template deals_by_month; names a held grid in its own words: False; also_moved naming one: []
+     whole file, occurrences of each word: {'miso': 40, 'nyiso': 4, 'spp': 14}
+       curtailment_midday .citations[] names miso: 1 string(s)
+       curtailment_midday .citations[] names spp: 1 string(s)
+       curtailment_midday .source_line names miso: 1 string(s)
+       curtailment_midday .source_line names spp: 1 string(s)
+       da_rt_spread_by_hour .citations[] names miso: 2 string(s)
+       da_rt_spread_by_hour .citations[] names spp: 2 string(s)
+       da_rt_spread_by_hour .source_line names miso: 1 string(s)
+       da_rt_spread_by_hour .source_line names spp: 1 string(s)
+       datacenters_by_state .citations[] names nyiso: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+       negative_price_hours .citations[] names miso: 1 string(s)
+       negative_price_hours .citations[] names spp: 1 string(s)
+       negative_price_hours .source_line names miso: 1 string(s)
+       negative_price_hours .source_line names spp: 1 string(s)
+       peak_premium_block .citations[] names miso: 1 string(s)
+       peak_premium_block .citations[] names spp: 1 string(s)
+       peak_premium_block .source_line names miso: 1 string(s)
+       peak_premium_block .source_line names spp: 1 string(s)
+     frame rows naming a held grid, by template: {}
+2026-W41: computed_at 2026-10-11T23:11:42Z; results 37; picked watch_battery_discharge_us; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 1 (held names among them: [])
+     names a held grid: ('peak_premium_block', 'value present', 'source_line')
+     names a held grid: ('da_rt_spread_by_hour', 'value present', 'source_line')
+     names a held grid: ('curtailment_midday', 'value present', 'source_line')
+     names a held grid: ('negative_price_hours', 'value present', 'source_line')
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     names a held grid: ('watch_curtailment_spp', 'value present', 'template,title,label,tables,source_line')
+     chart_of_the_week.json: template watch_battery_discharge_us; names a held grid in its own words: False; also_moved naming one: []
+     whole file, occurrences of each word: {'miso': 40, 'nyiso': 4, 'spp': 131}
+       curtailment_midday .citations[] names miso: 1 string(s)
+       curtailment_midday .citations[] names spp: 1 string(s)
+       curtailment_midday .source_line names miso: 1 string(s)
+       curtailment_midday .source_line names spp: 1 string(s)
+       da_rt_spread_by_hour .citations[] names miso: 2 string(s)
+       da_rt_spread_by_hour .citations[] names spp: 2 string(s)
+       da_rt_spread_by_hour .source_line names miso: 1 string(s)
+       da_rt_spread_by_hour .source_line names spp: 1 string(s)
+       datacenters_by_state .citations[] names nyiso: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+       negative_price_hours .citations[] names miso: 1 string(s)
+       negative_price_hours .citations[] names spp: 1 string(s)
+       negative_price_hours .source_line names miso: 1 string(s)
+       negative_price_hours .source_line names spp: 1 string(s)
+       peak_premium_block .citations[] names miso: 1 string(s)
+       peak_premium_block .citations[] names spp: 1 string(s)
+       peak_premium_block .source_line names miso: 1 string(s)
+       peak_premium_block .source_line names spp: 1 string(s)
+       watch_curtailment_spp .citations[] names spp: 1 string(s)
+       watch_curtailment_spp .facts[] names spp: 1 string(s)
+       watch_curtailment_spp .frame[].table names spp: 104 string(s)
+       watch_curtailment_spp .headline.label names spp: 1 string(s)
+       watch_curtailment_spp .option.series[].name names spp: 1 string(s)
+       watch_curtailment_spp .option.toolbox.feature.saveAsImage.name names spp: 1 string(s)
+       watch_curtailment_spp .source_line names spp: 1 string(s)
+       watch_curtailment_spp .subtitle names spp: 1 string(s)
+       watch_curtailment_spp .tables[] names spp: 1 string(s)
+       watch_curtailment_spp .title names spp: 1 string(s)
+     frame rows naming a held grid, by template: {'watch_curtailment_spp': 104}
+2026-W43: computed_at 2026-10-25T23:17:28Z; results 38; picked watch_caiso_regup; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 0 (held names among them: [])
+     names a held grid: ('peak_premium_block', 'value present', 'source_line')
+     names a held grid: ('da_rt_spread_by_hour', 'value present', 'source_line')
+     names a held grid: ('curtailment_midday', 'value present', 'source_line')
+     names a held grid: ('negative_price_hours', 'value present', 'source_line')
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     names a held grid: ('watch_curtailment_spp', 'value present', 'template,title,label,tables,source_line')
+     chart_of_the_week.json: template watch_caiso_regup; names a held grid in its own words: False; also_moved naming one: []
+     whole file, occurrences of each word: {'miso': 36, 'nyiso': 1, 'spp': 125}
+       curtailment_midday .citations[] names miso: 1 string(s)
+       curtailment_midday .citations[] names spp: 1 string(s)
+       curtailment_midday .source_line names miso: 1 string(s)
+       curtailment_midday .source_line names spp: 1 string(s)
+       da_rt_spread_by_hour .citations[] names miso: 2 string(s)
+       da_rt_spread_by_hour .citations[] names spp: 2 string(s)
+       da_rt_spread_by_hour .source_line names miso: 1 string(s)
+       da_rt_spread_by_hour .source_line names spp: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+       negative_price_hours .citations[] names miso: 1 string(s)
+       negative_price_hours .citations[] names spp: 1 string(s)
+       negative_price_hours .source_line names miso: 1 string(s)
+       negative_price_hours .source_line names spp: 1 string(s)
+       peak_premium_block .citations[] names miso: 1 string(s)
+       peak_premium_block .citations[] names spp: 1 string(s)
+       peak_premium_block .source_line names miso: 1 string(s)
+       peak_premium_block .source_line names spp: 1 string(s)
+       watch_curtailment_spp .citations[] names spp: 1 string(s)
+       watch_curtailment_spp .facts[] names spp: 1 string(s)
+       watch_curtailment_spp .frame[].table names spp: 104 string(s)
+       watch_curtailment_spp .headline.label names spp: 1 string(s)
+       watch_curtailment_spp .option.series[].name names spp: 1 string(s)
+       watch_curtailment_spp .option.toolbox.feature.saveAsImage.name names spp: 1 string(s)
+       watch_curtailment_spp .source_line names spp: 1 string(s)
+       watch_curtailment_spp .subtitle names spp: 1 string(s)
+       watch_curtailment_spp .tables[] names spp: 1 string(s)
+       watch_curtailment_spp .title names spp: 1 string(s)
+     frame rows naming a held grid, by template: {'watch_curtailment_spp': 104}
+2026-W44: computed_at 2026-11-01T23:24:51Z; results 38; picked watch_wti; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 0 (held names among them: [])
+     names a held grid: ('peak_premium_block', 'value present', 'source_line')
+     names a held grid: ('da_rt_spread_by_hour', 'value present', 'source_line')
+     names a held grid: ('curtailment_midday', 'value present', 'source_line')
+     names a held grid: ('negative_price_hours', 'value present', 'source_line')
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     names a held grid: ('watch_curtailment_spp', 'value present', 'template,title,label,tables,source_line')
+     chart_of_the_week.json: template watch_wti; names a held grid in its own words: False; also_moved naming one: []
+     whole file, occurrences of each word: {'miso': 36, 'nyiso': 1, 'spp': 125}
+       curtailment_midday .citations[] names miso: 1 string(s)
+       curtailment_midday .citations[] names spp: 1 string(s)
+       curtailment_midday .source_line names miso: 1 string(s)
+       curtailment_midday .source_line names spp: 1 string(s)
+       da_rt_spread_by_hour .citations[] names miso: 2 string(s)
+       da_rt_spread_by_hour .citations[] names spp: 2 string(s)
+       da_rt_spread_by_hour .source_line names miso: 1 string(s)
+       da_rt_spread_by_hour .source_line names spp: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+       negative_price_hours .citations[] names miso: 1 string(s)
+       negative_price_hours .citations[] names spp: 1 string(s)
+       negative_price_hours .source_line names miso: 1 string(s)
+       negative_price_hours .source_line names spp: 1 string(s)
+       peak_premium_block .citations[] names miso: 1 string(s)
+       peak_premium_block .citations[] names spp: 1 string(s)
+       peak_premium_block .source_line names miso: 1 string(s)
+       peak_premium_block .source_line names spp: 1 string(s)
+       watch_curtailment_spp .citations[] names spp: 1 string(s)
+       watch_curtailment_spp .facts[] names spp: 1 string(s)
+       watch_curtailment_spp .frame[].table names spp: 104 string(s)
+       watch_curtailment_spp .headline.label names spp: 1 string(s)
+       watch_curtailment_spp .option.series[].name names spp: 1 string(s)
+       watch_curtailment_spp .option.toolbox.feature.saveAsImage.name names spp: 1 string(s)
+       watch_curtailment_spp .source_line names spp: 1 string(s)
+       watch_curtailment_spp .subtitle names spp: 1 string(s)
+       watch_curtailment_spp .tables[] names spp: 1 string(s)
+       watch_curtailment_spp .title names spp: 1 string(s)
+     frame rows naming a held grid, by template: {'watch_curtailment_spp': 104}
+2026-W45: computed_at 2026-11-08T23:22:47Z; results 38; picked watch_battery_discharge_us; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 0 (held names among them: [])
+     names a held grid: ('peak_premium_block', 'value present', 'source_line')
+     names a held grid: ('da_rt_spread_by_hour', 'value present', 'source_line')
+     names a held grid: ('curtailment_midday', 'value present', 'source_line')
+     names a held grid: ('negative_price_hours', 'value present', 'source_line')
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     names a held grid: ('watch_curtailment_spp', 'value present', 'template,title,label,tables,source_line')
+     chart_of_the_week.json: template watch_battery_discharge_us; names a held grid in its own words: False; also_moved naming one: []
+     whole file, occurrences of each word: {'miso': 36, 'nyiso': 1, 'spp': 125}
+       curtailment_midday .citations[] names miso: 1 string(s)
+       curtailment_midday .citations[] names spp: 1 string(s)
+       curtailment_midday .source_line names miso: 1 string(s)
+       curtailment_midday .source_line names spp: 1 string(s)
+       da_rt_spread_by_hour .citations[] names miso: 2 string(s)
+       da_rt_spread_by_hour .citations[] names spp: 2 string(s)
+       da_rt_spread_by_hour .source_line names miso: 1 string(s)
+       da_rt_spread_by_hour .source_line names spp: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+       negative_price_hours .citations[] names miso: 1 string(s)
+       negative_price_hours .citations[] names spp: 1 string(s)
+       negative_price_hours .source_line names miso: 1 string(s)
+       negative_price_hours .source_line names spp: 1 string(s)
+       peak_premium_block .citations[] names miso: 1 string(s)
+       peak_premium_block .citations[] names spp: 1 string(s)
+       peak_premium_block .source_line names miso: 1 string(s)
+       peak_premium_block .source_line names spp: 1 string(s)
+       watch_curtailment_spp .citations[] names spp: 1 string(s)
+       watch_curtailment_spp .facts[] names spp: 1 string(s)
+       watch_curtailment_spp .frame[].table names spp: 104 string(s)
+       watch_curtailment_spp .headline.label names spp: 1 string(s)
+       watch_curtailment_spp .option.series[].name names spp: 1 string(s)
+       watch_curtailment_spp .option.toolbox.feature.saveAsImage.name names spp: 1 string(s)
+       watch_curtailment_spp .source_line names spp: 1 string(s)
+       watch_curtailment_spp .subtitle names spp: 1 string(s)
+       watch_curtailment_spp .tables[] names spp: 1 string(s)
+       watch_curtailment_spp .title names spp: 1 string(s)
+     frame rows naming a held grid, by template: {'watch_curtailment_spp': 104}
+2026-W49: computed_at 2026-12-06T23:34:27Z; results 38; picked watch_retail_sales; watch_nyiso_reg in results: False; watch_spp_regup: False; skipped 0 (held names among them: [])
+     names a held grid: ('peak_premium_block', 'value present', 'source_line')
+     names a held grid: ('da_rt_spread_by_hour', 'value present', 'source_line')
+     names a held grid: ('curtailment_midday', 'value present', 'source_line')
+     names a held grid: ('negative_price_hours', 'value present', 'source_line')
+     names a held grid: ('datacenters_by_state', 'value present', 'source_line')
+     names a held grid: ('watch_curtailment_spp', 'value present', 'template,title,label,tables,source_line')
+     chart_of_the_week.json: template watch_retail_sales; names a held grid in its own words: False; also_moved naming one: ['watch_curtailment_spp']
+     whole file, occurrences of each word: {'miso': 36, 'nyiso': 1, 'spp': 125}
+       curtailment_midday .citations[] names miso: 1 string(s)
+       curtailment_midday .citations[] names spp: 1 string(s)
+       curtailment_midday .source_line names miso: 1 string(s)
+       curtailment_midday .source_line names spp: 1 string(s)
+       da_rt_spread_by_hour .citations[] names miso: 2 string(s)
+       da_rt_spread_by_hour .citations[] names spp: 2 string(s)
+       da_rt_spread_by_hour .source_line names miso: 1 string(s)
+       da_rt_spread_by_hour .source_line names spp: 1 string(s)
+       datacenters_by_state .source_line names nyiso: 1 string(s)
+       negative_price_hours .citations[] names miso: 1 string(s)
+       negative_price_hours .citations[] names spp: 1 string(s)
+       negative_price_hours .source_line names miso: 1 string(s)
+       negative_price_hours .source_line names spp: 1 string(s)
+       peak_premium_block .citations[] names miso: 1 string(s)
+       peak_premium_block .citations[] names spp: 1 string(s)
+       peak_premium_block .source_line names miso: 1 string(s)
+       peak_premium_block .source_line names spp: 1 string(s)
+       watch_curtailment_spp .citations[] names spp: 1 string(s)
+       watch_curtailment_spp .facts[] names spp: 1 string(s)
+       watch_curtailment_spp .frame[].table names spp: 104 string(s)
+       watch_curtailment_spp .headline.label names spp: 1 string(s)
+       watch_curtailment_spp .option.series[].name names spp: 1 string(s)
+       watch_curtailment_spp .option.toolbox.feature.saveAsImage.name names spp: 1 string(s)
+       watch_curtailment_spp .source_line names spp: 1 string(s)
+       watch_curtailment_spp .subtitle names spp: 1 string(s)
+       watch_curtailment_spp .tables[] names spp: 1 string(s)
+       watch_curtailment_spp .title names spp: 1 string(s)
+     frame rows naming a held grid, by template: {'watch_curtailment_spp': 104}
+docs/analysis/history.csv: lines 214 | lines naming: {'watch_curtailment_spp': 5} | lines with iso=nyiso, isone, miso, spp: {'nyiso': 0, 'isone': 0, 'miso': 0, 'spp': 0}
+build-content.mjs: copies docs/analysis whole to public/analysis-files (cpSync with a filter on .png, .json, .txt only): True | names a held grid or license_status near that step: False
+
+======== E. Place 4: the deep hunt's drafts 8 and 9
+   grid_of('rp_can_ny') = 'rp'; in blocked_grids(): False
+   grid_of('rn_ne') = 'rn'; in blocked_grids(): False
+   grid_of('nyiso') = 'nyiso'; in blocked_grids(): True
+   grid_of('nyiso:N.Y.C.') = 'nyiso'; in blocked_grids(): True
+   grid_of('isone_x') = 'isone'; in blocked_grids(): True
+   grid_of('spp:SPPSOUTH_HUB') = 'spp'; in blocked_grids(): True
+   grid_of('NYIS') = 'nyis'; in blocked_grids(): False
+   grid_of('ISNE') = 'isne'; in blocked_grids(): False
+   grid_of('SWPP') = 'swpp'; in blocked_grids(): False
+   builder.run still decides by hunt.grid_of(region) in blocked: True
+   method note line 165: - **Never drafted, as before:** a region of a grid that needs a license or is held (ISO-NE, MISO, NYISO, SPP), whoever published the rows, EIA's rows about that grid among them. PJM's regions are drafted from EIA's rows; no PJM price is held. This is the weekly hunt's rule; the deep hunt (the section below) checks the region's name only.
+   method note line 177: - **Held grids.** A region is left out when `hunt.grid_of(region)` names a grid of `hunt.blocked_grids()` (ISO-NE, MISO, NYISO, SPP). A region named otherwise is not: the deep hunt drafts EIA's own rows for New York and New England (regions `rp_can_ny`, `rn_ne`; chain 502's choice, under "For Samuel's ruling" in its plan), where the weekly hunt's rule above leaves them out.
+   draft file on disk: docs/findings/trade/pair-against-summer-rp-can-ny.md
+   draft file on disk: docs/findings/trade/pair-flow-rp-can-ny.md
+   draft file on disk: docs/findings/trade/region-against-rn-ne.md
+   draft file on disk: docs/findings/trade/region-net-rn-ne.md
+
+======== F. Place 5: the scanner and the daily chart
+   public_time_tables body: lines 29 | names license_status: False | names HELD or held: False | its one license test: True
+   findings_scanner.py anywhere names license_status: False | names daily_chart.HELD or blocked_grids: False
+   daily_chart.HELD today: ('nyiso', 'spp') | daily_chart.public_tables subtracts license_status 'license needed' tables: True | held_series() tests the entity prefix against HELD only: True
+   coverage.csv public tables: 601; of them 'license needed' today in license_status.csv: 50
+   of those, named for one grid: ['isone_dam_zone_prices', 'isone_interconnection_queue', 'isone_rtm_zone_prices', 'isone_rtm_zone_prices_hourly', 'miso_interconnection_queue', 'nyiso_as_prices', 'nyiso_dam_cleared_energy', 'nyiso_dam_zone_prices', 'nyiso_interconnection_queue', 'nyiso_load_queue', 'nyiso_rtm_zone_prices', 'nyiso_zone_load_hourly']
+   nyiso_rtm_zone_prices: coverage license public | in license_status needed: True
+   scanner.yaml: lines naming nyiso, isone, miso, spp (counts): {'nyiso': 0, 'isone': 0, 'miso': 0, 'spp': 2} | has exclude_tables: True

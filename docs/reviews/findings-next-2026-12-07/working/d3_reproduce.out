@@ -1,0 +1,137 @@
+scan of 2026-12-06: computed_at 2026-12-06T16:37:23Z, scanner version 1.1.0; thresholds from C:/Users/Shared/Documents/erw/warehouse/config/scanner.yaml (version 1.1.0)
+fresh_days {'daily': 10, 'weekly': 21, 'monthly': 130, 'yearly': 120}; settle_days_default 2; record_min_points {'daily': 1095, 'weekly': 156, 'monthly': 60, 'yearly': 10}; record_stood_points {'daily': 365, 'weekly': 52, 'monthly': 24, 'yearly': 5}; record_min_margin_sigmas 0.5; weekly: range 5 years, min 3 years, min days 6, excess share 0.1
+==============================================================================================================
+draft 1: scan-record-6e2a43b7de22   rule record   table onrr_revenue_monthly
+  series: entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=Red River, Louisiana: Other revenues, Oil & gas (pre-production)|freq=P1M
+  table file: 162547684 bytes, last written 2026-10-23T12:16:47Z (the scan was computed 2026-12-06T16:37:23Z: the file is older than the scan)
+  read: 10 header lines skipped by count; 413554 data rows read in chunks (413554 data lines counted as text); key columns ['entity', 'variable', 'market', 'node', 'freq']
+  data lines holding '#': 0 in the table, 0 among the lines of this entity (the scanner's comment='#' read would cut those)
+  series rows 128; rows without a number or a date 0; projected rows 0; units ['USD']; sources ['onrr:revenue_data']; geo ['US-LA']; grain monthly; note ''
+  points 128, 2010-08-01 to 2026-08-01
+  settled(): n = 128 (points whose period ended by 2026-12-04), first fresh index f = 127 (fresh points: [('2026-08-01', -29834.4)])
+  the copied rule_record returns 1 flag(s): [('low', '2026-08-01')]
+  stored:     value -29834.4 USD on 2026-08-01, direction low, threshold -1720.17, strength 552.5288
+              compared {"old_record": -1720.17, "old_record_date": "2022-01-01", "stood_points": 48, "margin": -28114.230000000003, "margin_sigmas": 552.5288, "sigma": 50.882832}
+              history {"first": "2010-08-01", "last": "2026-05-01", "points": 127, "years": 15.75}
+  recomputed: value -29834.4 on 2026-08-01, direction low, threshold -1720.17, strength 552.5288
+              compared {"old_record": -1720.17, "old_record_date": "2022-01-01", "stood_points": 48, "margin": -28114.230000000003, "margin_sigmas": 552.5288, "sigma": 50.882832}
+              history {"first": "2010-08-01", "last": "2026-05-01", "points": 127, "years": 15.75}
+  REPRODUCED: the date, the value, the direction, the threshold, the strength, every 'compared' field and the history are the stored ones (floats to 1e-9 relative)
+  the comparison the rule makes: the fresh window's lowest value -29834.4 against the lowest of the 127 points before it, -1720.17 (on 2022-01-01); margin over robust sigma: |-28114.230000000003| / 50.882832 = 552.5288, asked 0.5
+  the 127 points before the fresh window: median 8.06, median absolute deviation 34.32 (robust sigma = 1.4826 x MAD = 50.882832), min -1720.17, max 60171.88, values equal to zero 2, below zero 37, distinct values 124
+  months from the first point to the last settled one: 193; months held: 128; months with no row: 65
+  the last 8 settled points: [('2025-07', 2.56), ('2025-12', 60171.88), ('2026-01', 166.0), ('2026-02', -166.0), ('2026-03', 373.22), ('2026-04', 74.16), ('2026-05', 20000.0), ('2026-08', -29834.4)]
+==============================================================================================================
+draft 2: scan-record-0e43863943af   rule record   table onrr_revenue_monthly
+  series: entity=onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil|variable=revenue|market=|node=Garfield, Oklahoma: Royalties, Oil, Oil|freq=P1M
+  table file: 162547684 bytes, last written 2026-10-23T12:16:47Z (the scan was computed 2026-12-06T16:37:23Z: the file is older than the scan)
+  read: 10 header lines skipped by count; 413554 data rows read in chunks (413554 data lines counted as text); key columns ['entity', 'variable', 'market', 'node', 'freq']
+  data lines holding '#': 0 in the table, 0 among the lines of this entity (the scanner's comment='#' read would cut those)
+  series rows 80; rows without a number or a date 0; projected rows 0; units ['USD']; sources ['onrr:revenue_data']; geo ['US-OK']; grain monthly; note ''
+  points 80, 2003-01-01 to 2026-07-01
+  settled(): n = 80 (points whose period ended by 2026-12-04), first fresh index f = 79 (fresh points: [('2026-07-01', 5461.2)])
+  the copied rule_record returns 1 flag(s): [('high', '2026-07-01')]
+  stored:     value 5461.2 USD on 2026-07-01, direction high, threshold 720.4, strength 433.8705
+              compared {"old_record": 720.4, "old_record_date": "2009-02-01", "stood_points": 49, "margin": 4740.8, "margin_sigmas": 433.8705, "sigma": 10.926761999999998}
+              history {"first": "2003-01-01", "last": "2026-03-01", "points": 79, "years": 23.16}
+  recomputed: value 5461.2 on 2026-07-01, direction high, threshold 720.4, strength 433.8705
+              compared {"old_record": 720.4, "old_record_date": "2009-02-01", "stood_points": 49, "margin": 4740.8, "margin_sigmas": 433.8705, "sigma": 10.926761999999998}
+              history {"first": "2003-01-01", "last": "2026-03-01", "points": 79, "years": 23.16}
+  REPRODUCED: the date, the value, the direction, the threshold, the strength, every 'compared' field and the history are the stored ones (floats to 1e-9 relative)
+  the comparison the rule makes: the fresh window's highest value 5461.2 against the highest of the 79 points before it, 720.4 (on 2009-02-01); margin over robust sigma: |4740.8| / 10.926761999999998 = 433.8705, asked 0.5
+  the 79 points before the fresh window: median 18.09, median absolute deviation 7.369999999999999 (robust sigma = 1.4826 x MAD = 10.926761999999998), min -0.06, max 720.4, values equal to zero 2, below zero 2, distinct values 76
+  months from the first point to the last settled one: 283; months held: 80; months with no row: 203
+  the last 8 settled points: [('2020-07', 112.19), ('2020-11', 12.27), ('2021-01', 2.94), ('2022-11', 0.15), ('2024-05', 4.97), ('2025-09', 4.97), ('2026-03', 4.41), ('2026-07', 5461.2)]
+==============================================================================================================
+draft 3: scan-record-5fcb8dd65838   rule record   table merchant_revenue_monthly
+  series: entity=ercot:HB_HUBAVG|variable=solar_hours|market=ercot_rtm|node=HB_HUBAVG|freq=P1M|ba=erco
+  table file: 2131544 bytes, last written 2026-11-30T06:00:27Z (the scan was computed 2026-12-06T16:37:23Z: the file is older than the scan)
+  read: 12 header lines skipped by count; 9031 data rows read in chunks (9031 data lines counted as text); key columns ['entity', 'variable', 'market', 'node', 'freq', 'ba']
+  data lines holding '#': 0 in the table, 0 among the lines of this entity (the scanner's comment='#' read would cut those)
+  series rows 101; rows without a number or a date 0; projected rows 0; units ['count']; sources ['erw:merchant_revenue']; geo ['US-TX']; grain monthly; note ''
+  points 101, 2018-07-01 to 2026-11-01
+  settled(): n = 101 (points whose period ended by 2026-12-04), first fresh index f = 96 (fresh points: [('2026-07-01', 744.0), ('2026-08-01', 744.0), ('2026-09-01', 720.0), ('2026-10-01', 744.0), ('2026-11-01', 529.0)])
+  the copied rule_record returns 1 flag(s): [('low', '2026-11-01')]
+  stored:     value 529.0 count on 2026-11-01, direction low, threshold 672.0, strength 96.4522
+              compared {"old_record": 672.0, "old_record_date": "2019-02-01", "stood_points": 93, "margin": -143.0, "margin_sigmas": 96.4522, "sigma": 1.4826}
+              history {"first": "2018-07-01", "last": "2026-06-01", "points": 96, "years": 7.92}
+  recomputed: value 529.0 on 2026-11-01, direction low, threshold 672.0, strength 96.4522
+              compared {"old_record": 672.0, "old_record_date": "2019-02-01", "stood_points": 93, "margin": -143.0, "margin_sigmas": 96.4522, "sigma": 1.4826}
+              history {"first": "2018-07-01", "last": "2026-06-01", "points": 96, "years": 7.92}
+  REPRODUCED: the date, the value, the direction, the threshold, the strength, every 'compared' field and the history are the stored ones (floats to 1e-9 relative)
+  the comparison the rule makes: the fresh window's lowest value 529.0 against the lowest of the 96 points before it, 672.0 (on 2019-02-01); margin over robust sigma: |-143.0| / 1.4826 = 96.4522, asked 0.5
+  the 96 points before the fresh window: median 743.0, median absolute deviation 1.0 (robust sigma = 1.4826 x MAD = 1.4826), min 672.0, max 744.0, values equal to zero 0, below zero 0, distinct values 7
+  months from the first point to the last settled one: 101; months held: 101; months with no row: 0
+  the last 8 settled points: [('2026-04', 720.0), ('2026-05', 744.0), ('2026-06', 720.0), ('2026-07', 744.0), ('2026-08', 744.0), ('2026-09', 720.0), ('2026-10', 744.0), ('2026-11', 529.0)]
+  every value of the history and how often: [(672.0, 6), (696.0, 2), (697.0, 1), (720.0, 26), (721.0, 7), (743.0, 8), (744.0, 46)]
+==============================================================================================================
+draft 4: scan-record-ddc9b4044a39   rule record   table onrr_revenue_monthly
+  series: entity=onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber|variable=revenue|market=|node=Eddy, New Mexico: Royalties, Oil, Inlet Scrubber|freq=P1M
+  table file: 162547684 bytes, last written 2026-10-23T12:16:47Z (the scan was computed 2026-12-06T16:37:23Z: the file is older than the scan)
+  read: 10 header lines skipped by count; 413554 data rows read in chunks (413554 data lines counted as text); key columns ['entity', 'variable', 'market', 'node', 'freq']
+  data lines holding '#': 0 in the table, 0 among the lines of this entity (the scanner's comment='#' read would cut those)
+  series rows 138; rows without a number or a date 0; projected rows 0; units ['USD']; sources ['onrr:revenue_data']; geo ['US-NM']; grain monthly; note ''
+  points 138, 2014-03-01 to 2026-08-01
+  settled(): n = 138 (points whose period ended by 2026-12-04), first fresh index f = 136 (fresh points: [('2026-07-01', 317384.03), ('2026-08-01', 987691.47)])
+  the copied rule_record returns 1 flag(s): [('high', '2026-08-01')]
+  stored:     value 987691.47 USD on 2026-08-01, direction high, threshold 716219.37, strength 89.276
+              compared {"old_record": 716219.37, "old_record_date": "2023-08-01", "stood_points": 36, "margin": 271472.1, "margin_sigmas": 89.276, "sigma": 3040.820013}
+              history {"first": "2014-03-01", "last": "2026-06-01", "points": 136, "years": 12.25}
+  recomputed: value 987691.47 on 2026-08-01, direction high, threshold 716219.37, strength 89.276
+              compared {"old_record": 716219.37, "old_record_date": "2023-08-01", "stood_points": 36, "margin": 271472.1, "margin_sigmas": 89.276, "sigma": 3040.820013}
+              history {"first": "2014-03-01", "last": "2026-06-01", "points": 136, "years": 12.25}
+  REPRODUCED: the date, the value, the direction, the threshold, the strength, every 'compared' field and the history are the stored ones (floats to 1e-9 relative)
+  the comparison the rule makes: the fresh window's highest value 987691.47 against the highest of the 136 points before it, 716219.37 (on 2023-08-01); margin over robust sigma: |271472.1| / 3040.820013 = 89.276, asked 0.5
+  the 136 points before the fresh window: median 2051.84, median absolute deviation 2051.005 (robust sigma = 1.4826 x MAD = 3040.820013), min -90431.36, max 716219.37, values equal to zero 0, below zero 10, distinct values 136
+  months from the first point to the last settled one: 150; months held: 138; months with no row: 12
+  the last 8 settled points: [('2026-01', 3056.63), ('2026-02', 664.06), ('2026-03', 1593.08), ('2026-04', 121363.67), ('2026-05', 8952.36), ('2026-06', 389261.14), ('2026-07', 317384.03), ('2026-08', 987691.47)]
+==============================================================================================================
+draft 5: scan-record-814e626fc703   rule record   table eurostat_gas_balance_monthly
+  series: entity=eurostat_gas_balance:AT|variable=statistical_differences|market=|node=AT natural gas STATDIFF|freq=P1M
+  table file: 15528390 bytes, last written 2026-10-24T07:46:43Z (the scan was computed 2026-12-06T16:37:23Z: the file is older than the scan)
+  read: 10 header lines skipped by count; 53214 data rows read in chunks (53214 data lines counted as text); key columns ['entity', 'variable', 'market', 'node', 'freq']
+  data lines holding '#': 0 in the table, 0 among the lines of this entity (the scanner's comment='#' read would cut those)
+  series rows 81; rows without a number or a date 0; projected rows 0; units ['MWh']; sources ['eurostat:nrg_cb_gasm']; geo ['AT']; grain monthly; note ''
+  points 81, 2020-01-01 to 2026-09-01
+  settled(): n = 81 (points whose period ended by 2026-12-04), first fresh index f = 78 (fresh points: [('2026-07-01', -51793.889), ('2026-08-01', 61480.556), ('2026-09-01', 3937541.944)])
+  the copied rule_record returns 1 flag(s): [('high', '2026-09-01')]
+  stored:     value 3937541.944 MWh on 2026-09-01, direction high, threshold 376174.722, strength 58.183
+              compared {"old_record": 376174.722, "old_record_date": "2023-02-01", "stood_points": 43, "margin": 3561367.222, "margin_sigmas": 58.183, "sigma": 61209.759244199995}
+              history {"first": "2020-01-01", "last": "2026-06-01", "points": 78, "years": 6.41}
+  recomputed: value 3937541.944 on 2026-09-01, direction high, threshold 376174.722, strength 58.183
+              compared {"old_record": 376174.722, "old_record_date": "2023-02-01", "stood_points": 43, "margin": 3561367.222, "margin_sigmas": 58.183, "sigma": 61209.759244199995}
+              history {"first": "2020-01-01", "last": "2026-06-01", "points": 78, "years": 6.41}
+  REPRODUCED: the date, the value, the direction, the threshold, the strength, every 'compared' field and the history are the stored ones (floats to 1e-9 relative)
+  the comparison the rule makes: the fresh window's highest value 3937541.944 against the highest of the 78 points before it, 376174.722 (on 2023-02-01); margin over robust sigma: |3561367.222| / 61209.759244199995 = 58.183, asked 0.5
+  the 78 points before the fresh window: median -917.2225000000001, median absolute deviation 41285.417 (robust sigma = 1.4826 x MAD = 61209.759244199995), min -307904.722, max 376174.722, values equal to zero 0, below zero 41, distinct values 78
+  months from the first point to the last settled one: 81; months held: 81; months with no row: 0
+  the last 8 settled points: [('2026-02', 71609.444), ('2026-03', -38218.333), ('2026-04', -47992.5), ('2026-05', 58151.389), ('2026-06', 58559.167), ('2026-07', -51793.889), ('2026-08', 61480.556), ('2026-09', 3937541.944)]
+==============================================================================================================
+draft 6: scan-weekly-c1a617c7fd72   rule weekly   table ercot_hub_prices_daily
+  series: entity=ercot:HB_BUSAVG|variable=da_hours_below_zero|market=ercot_dam|node=HB_BUSAVG|freq=P1D
+  table file: 79639368 bytes, last written 2026-12-06T17:35:27Z (the scan was computed 2026-12-06T16:37:23Z: the file is NEWER than the scan)
+  read: 12 header lines skipped by count; 350220 data rows read in chunks (350220 data lines counted as text); key columns ['entity', 'variable', 'market', 'node', 'freq']
+  data lines holding '#': 0 in the table, 0 among the lines of this entity (the scanner's comment='#' read would cut those)
+  series rows 4356; rows without a number or a date 0; projected rows 0; units ['count']; sources ['erw:ercot_hub_prices_daily']; geo ['US-TX']; grain daily; note ''
+  points 4356, 2015-01-01 to 2026-12-06
+  settled(): n = 4354 (points whose period ended by 2026-12-04), first fresh index f = 4345 (fresh points: [('2026-11-26', 0.0), ('2026-11-27', 0.0), ('2026-11-28', 5.0), ('2026-11-29', 6.0), ('2026-11-30', 0.0), ('2026-12-01', 0.0), ('2026-12-02', 0.0), ('2026-12-03', 0.0), ('2026-12-04', 0.0)])
+  the copied rule_weekly returns 1 flag(s): [('high', '2026-12-04')]
+  stored:     value 1.5714285714285714 count on 2026-12-04, direction high, threshold 1.0, strength 3.4564
+              compared {"change": 1.5714285714285714, "range_low": -1.5714285714285714, "range_high": 1.0, "range_low_date": "2026-03-07", "range_high_date": "2026-03-22", "range_points": 1801, "range_first": "2021-12-04", "week_mean": 1.5714285714285714, "week_before_mean": 0.0}
+              history {"first": "2021-12-04", "last": "2026-11-14", "points": 1801, "years": 4.94}
+  recomputed: value 1.5714285714285714 on 2026-12-04, direction high, threshold 1.0, strength 3.4564
+              compared {"change": 1.5714285714285714, "range_low": -1.5714285714285714, "range_high": 1.0, "range_low_date": "2026-03-07", "range_high_date": "2026-03-22", "range_points": 1801, "range_first": "2021-12-04", "week_mean": 1.5714285714285714, "week_before_mean": 0.0}
+              history {"first": "2021-12-04", "last": "2026-11-14", "points": 1801, "years": 4.94}
+  REPRODUCED: the date, the value, the direction, the threshold, the strength, every 'compared' field and the history are the stored ones (floats to 1e-9 relative)
+  the comparison the rule makes: mean of the 7 days to 2026-12-04 (1.5714285714285714) minus the mean of the 7 days before (0.0) = 1.5714285714285714; the range of such changes from 2021-12-04 to 14 days before: -1.5714285714285714 to 1.0 (1801 changes)
+  past the range's end by 0.5714285714285714; asked: at least 0.1 of the width 2.571428571428571 = 0.2571428571428571; robust sigma of the changes 0.16532318188164877 (strength = excess / sigma); share of the range's changes equal to zero 0.9100
+  the newest 14 settled days: [('2026-11-21', 0.0), ('2026-11-22', 0.0), ('2026-11-23', 0.0), ('2026-11-24', 0.0), ('2026-11-25', 0.0), ('2026-11-26', 0.0), ('2026-11-27', 0.0), ('2026-11-28', 5.0), ('2026-11-29', 6.0), ('2026-11-30', 0.0), ('2026-12-01', 0.0), ('2026-12-02', 0.0), ('2026-12-03', 0.0), ('2026-12-04', 0.0)]
+  daily values of the last 5 years (1825 days): equal to zero on 1804, above zero on 21, max 8.0
+
+verdicts:
+  draft 1 scan-record-6e2a43b7de22: reproduced
+  draft 2 scan-record-0e43863943af: reproduced
+  draft 3 scan-record-5fcb8dd65838: reproduced
+  draft 4 scan-record-ddc9b4044a39: reproduced
+  draft 5 scan-record-814e626fc703: reproduced
+  draft 6 scan-weekly-c1a617c7fd72: reproduced

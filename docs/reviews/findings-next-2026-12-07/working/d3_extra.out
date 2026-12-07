@@ -1,0 +1,77 @@
+A. TURNOVER between consecutive held days (flag ids; the month is the flagged point's 'date')
+  from        to          flags_from  flags_to  left  entered  left by month of the flagged point      entered by month
+  2026-10-21  2026-10-22          12       176     0      164  {}   {'2026-06': 26, '2026-07': 109, '2026-10': 29}
+      entered by table: [('eia861m_utility_sales_monthly', 83), ('eia_petroleum_snd_monthly', 33), ('eia_heating_fuel_prices_weekly', 29), ('eia_padd_rail_barge_movements_monthly', 4), ('eia_product_supplied_monthly', 4), ('eia_gas_consumption_state_monthly', 2)]; by rule {'record': 160, 'weekly': 4}
+  2026-10-22  2026-10-23         176       211     0       35  {}   {'2026-06': 11, '2026-07': 17, '2026-08': 6, '2026-10': 1}
+      entered by table: [('onrr_revenue_monthly', 24), ('eia_petroleum_exports_by_destination', 7), ('eia_power_fuel_stocks_monthly', 3), ('eia930_daily_demand', 1)]; by rule {'record': 34, 'weekly': 1}
+  2026-10-23  2026-10-24         211       316     5      110  {'2026-06': 1, '2026-07': 3, '2026-10': 1}   {'2026-06': 22, '2026-07': 37, '2026-08': 42, '2026-09': 6, '2026-10': 3}
+      left by table: [('eia_state_generation_monthly', 3), ('eia930_daily_demand', 1), ('eia_retail_sales_monthly', 1)]; by rule {'record': 4, 'weekly': 1}
+      entered by table: [('eurostat_oil_monthly', 43), ('eia_state_generation_monthly', 10), ('eurostat_gas_balance_monthly', 8), ('eurostat_electricity_monthly', 7), ('eurostat_crude_imports_monthly', 5), ('eia_petroleum_stocks_state_monthly', 5)]; by rule {'record': 108, 'weekly': 2}
+  2026-10-26  2026-10-27         315       290    25        0  {'2026-10': 25}   {}
+      left by table: [('eia_heating_fuel_prices_weekly', 24), ('spp_curtailment_daily', 1)]; by rule {'spike': 1, 'record': 24}
+  2026-11-07  2026-11-08         295       203    93        1  {'2026-06': 60, '2026-07': 30, '2026-08': 2, '2026-09': 1}   {'2026-07': 1}
+      left by table: [('eia_petroleum_snd_monthly', 23), ('eurostat_oil_monthly', 19), ('eia861m_utility_sales_monthly', 16), ('onrr_revenue_monthly', 9), ('eia_product_supplied_monthly', 4), ('eia_padd_rail_barge_movements_monthly', 3)]; by rule {'record': 93}
+  2026-11-29  2026-11-30         205       202     6        3  {'2026-10': 4, '2026-11': 2}   {'2026-11': 3}
+      left by table: [('merchant_revenue_monthly', 4), ('eia930_ba_wind_solar_hourly', 1), ('eia930_ba_demand_hourly', 1)]; by rule {'record': 5, 'weekly': 1}
+  (pairs with fewer than 5 flags leaving and fewer than 5 entering are not listed)
+
+  by the copied settled() with fresh_days monthly = 130 and settle days 2: a series whose newest month is July 2026
+    scan of 2026-12-06: July 2026 fresh: True
+    scan of 2026-12-07: July 2026 fresh: True
+    scan of 2026-12-08: July 2026 fresh: True
+    scan of 2026-12-09: July 2026 fresh: False
+    scan of 2026-12-10: July 2026 fresh: False
+    scan of 2026-12-11: July 2026 fresh: False
+    scan of 2026-12-12: July 2026 fresh: False
+    scan of 2026-12-13: July 2026 fresh: False
+    scan of 2026-12-14: July 2026 fresh: False
+    scan of 2026-12-15: July 2026 fresh: False
+    scan of 2026-12-16: July 2026 fresh: False
+    scan of 2026-12-17: July 2026 fresh: False
+  the last scan date on which a July 2026 point is fresh: 2026-12-08; the latest day's monthly record flags by month of the flagged point: {'2026-07': 141, '2026-08': 46, '2026-09': 9, '2026-10': 2, '2026-11': 2}
+  (a series that also holds a later month keeps its fresh window: the rule then looks at the later months only, against a history that now includes July)
+  the same step a month earlier: flags dated June 2026 by scan day: {'2026-11-06': 60, '2026-11-07': 60, '2026-11-08': 0, '2026-11-09': 0} (June's period ended 2026-06-30; 130 days later is 2026-11-07)
+  flags dated May 2026 on the first held days: {'2026-10-11': 0, '2026-10-12': 0, '2026-10-13': 0}
+
+==============================================================================================================
+B. the latest day's flags on a held grid's series, and in tables marked 'license needed' (2026-12-06; counts only)
+  flags whose table, key or label names ISO-NE, MISO, NYISO or SPP: 2 of 203
+    table interchange_pair_monthly, rule record, entity eia930:MISO-SWPP, draft False (entity=eia930:MISO-SWPP; words of the text)
+    table clean_energy_summary, rule record, entity iso:spp, draft False (entity=iso:spp; words of the text)
+  flags in a table license_status.csv marks 'license needed': 3
+    table merchant_revenue_monthly, rule record, entity ercot:HB_HUBAVG, draft True, status 'license needed', publishers 'ISO-NE; MISO; NYISO'
+    table clean_energy_summary, rule record, entity iso:spp, draft False, status 'license needed', publishers 'ISO-NE; MISO; NYISO'
+    table merchant_revenue_monthly, rule record, entity ercot:HB_HUBAVG, draft False, status 'license needed', publishers 'ISO-NE; MISO; NYISO'
+  the latest day's flags by their table's status in license_status.csv: {'(no row in license_status.csv)': 200, 'license needed': 3}
+  suppressed flags of the latest day on a held grid's series by the same test: 2 of 18
+  drafts of the latest day on a held grid's series: 0 of 6; drafts in a 'license needed' table: ['merchant_revenue_monthly']
+
+==============================================================================================================
+C. draft 3's month in its own table (merchant_revenue_monthly, entity ercot:HB_HUBAVG, market ercot_rtm; ERCOT is not a held grid)
+  rows read 9031 (12 header lines skipped by count); the entity's variables holding 'hours', September to November 2026:
+    battery_2h_hours (count): 2026-09 30.0, 2026-10 31.0, 2026-11 27.0
+    battery_4h_hours (count): 2026-09 30.0, 2026-10 31.0, 2026-11 27.0
+    hours_in_month (count): 2026-09 720.0, 2026-10 744.0, 2026-11 721.0
+    peaker_hours (count): 2026-09 720.0, 2026-10 744.0, 2026-11 673.0
+    solar_hours (count): 2026-09 720.0, 2026-10 744.0, 2026-11 529.0
+    wind_hours (count): 2026-09 720.0, 2026-10 744.0, 2026-11 529.0
+  hours in November 2026 by the calendar: 720; the header's own line: 'File holds 9031 rows, 2018-06-01T00:00:00Z to 2026-11-01T00:00:00Z', retrieved 20261130T055830Z (the table was built on 30 November 05:58 UTC)
+  the header's line on the inputs, its ERCOT part: # Inputs per ISO: ercot: prices iso_rtm_hub_prices and ercot_all_hub_prices_history; fuel warehouse\raw\eia930_emissions\20261123T182516Z\20261123T182552.914131Z_00004_ERCO.xlsx; capacity eia860m_operating_generators and eia860m_retired_generators (2026-10)
+  arithmetic only: 22 days of 24 hours plus one hour (the clock change of 1 November 2026) = 529
+  other entities' solar_hours in 2026-11 (ERCOT and CAISO only printed; held grids' rows counted, not printed):
+    caiso:TH_SP15_GEN-APND (caiso_rtm): 505.0
+    ercot:HB_HUBAVG (ercot_rtm): 529.0
+    rows of other grids not printed: 2
+
+==============================================================================================================
+D. the daily chart and the audit's finding 8 (the largest of N scores)
+  2026-12-02: 36 candidates = 25 scanner + 11 watch; scanner candidates with a plain name: 1; watch scores [91.7, 91.7, 77.8, 72.2, 47.2, 44.4, 38.9, 28.6, 27.8, 19.4, 16.7]
+  2026-12-03: 36 candidates = 25 scanner + 11 watch; scanner candidates with a plain name: 1; watch scores [91.7, 91.7, 77.8, 72.2, 47.2, 44.4, 38.9, 28.6, 27.8, 19.4, 16.7]
+  2026-12-04: 36 candidates = 25 scanner + 11 watch; scanner candidates with a plain name: 1; watch scores [91.7, 91.7, 77.8, 72.2, 47.2, 44.4, 38.9, 28.6, 27.8, 19.4, 16.7]
+  2026-12-05: 37 candidates = 25 scanner + 12 watch; scanner candidates with a plain name: 1; watch scores [100.0, 94.2, 93.3, 89.4, 88.9, 81.7, 80.8, 54.8, 52.8, 51.9, 47.2, 47.1]
+  2026-12-06: 36 candidates = 25 scanner + 11 watch; scanner candidates with a plain name: 1; watch scores [91.7, 91.7, 77.8, 72.2, 47.2, 44.4, 38.9, 28.6, 27.8, 19.4, 16.7]
+  latest day 2026-12-06: 11 watch scores. Under the audit's assumption in finding 8 (no measure moved more than usual: each score uniform on 0 to 100, independent):
+    P(the largest of 11 is at or above 91.7) = 1 - 0.917^11 = 0.614
+    P(at least 2 of 11 are at or above 91.7) = 0.231
+    P(at least 3 of 11 are at or above 77.8) = 0.455
+    (the rule shows the largest not shown before; on this day my copy of the rule, without the stories and the dismissed list, reaches the third: see d3_drafts.out)

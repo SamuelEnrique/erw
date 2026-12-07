@@ -1,0 +1,551 @@
+run at 2026-12-07T00:28:00Z
+
+==============================================================================================================
+caiso_fuel_supply_history.csv 149,158,331 bytes, modified 2026-10-10T20:46:30Z
+   # Energy Research Warehouse (ERW): CAISO supply by fuel source, hourly (Today's Outlook), June 2018 to May 2025 (session 133)
+   # Shape: series (docs/datastandard.md v0). freq PT1H; ts_utc is the hour's start. value: the mean of the hour's twelve 5-minute values, MW (also the hour's MWh). Variables are CAISO's columns: solar, wind, geothermal, biomass, biogas, small_hydro, coal, nuclear, natural_gas, large_hydro, batteries (positive discharging), imports, other, each _mw. The same reading as caiso_fuel_supply, which holds 
+   # Window: Pacific days 2018-06-01 to 2025-05-31; 2509 complete days written; a day short of any 5-minute interval is not written (48 skipped: 2018-09-22: 0 of 288 intervals; 2018-11-04: AmbiguousTimeError('2018-11-04 01:00:00'); 2018-11-27: 286 of 288 intervals; 2019-01-02: 0 of 288 intervals; 2019-02-14: 286 of 288 intervals; 2019-03-10: NonExistentTimeError('2019-03-10 02:00:00'); 2019-03-13: 0 
+   # Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py
+   # Run log: warehouse/output/logs/caiso_fuel_supply_history_20261006T091710Z.log
+   # Raw files: warehouse/raw/caiso_fuel_supply_history/20261006T091710Z/ (not in git)
+   # Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)
+   # page: https://www.caiso.com/todays-outlook/supply
+   # Rows: 782,808 of the 800,000 ceiling. Nothing is filled.
+   # License: public (CAISO public system data; cite "California ISO, Today's Outlook").
+   # File holds 782808 rows, 2018-06-01T07:00:00Z to 2025-06-01T06:00:00Z. This run wrote 782808 rows: 782808 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Restored from the Redivis draft (energy_research_warehouse) by scripts/sync.py; the connector rewrites this header when it merges
+  header lines: 12
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage
+   caiso:ISO,batteries_mw,2018-06-01T07:00:00Z,-10.1667,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource_history,https://www.caiso.com/outlook/history/20180601/fuelsource.csv,2026-10-06T09:17:10Z,
+   caiso:ISO,batteries_mw,2018-06-01T08:00:00Z,-13.0833,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource_history,https://www.caiso.com/outlook/history/20180601/fuelsource.csv,2026-10-06T09:17:10Z,
+   caiso:ISO,batteries_mw,2018-06-01T09:00:00Z,-1.4167,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource_history,https://www.caiso.com/outlook/history/20180601/fuelsource.csv,2026-10-06T09:17:10Z,
+   caiso:ISO,batteries_mw,2018-06-01T10:00:00Z,-2.0,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource_history,https://www.caiso.com/outlook/history/20180601/fuelsource.csv,2026-10-06T09:17:10Z,
+
+==============================================================================================================
+caiso_fuel_supply.csv 31,204,098 bytes, modified 2026-12-06T17:31:06Z
+   # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261206T160006Z-github (2026-12-06T16:00:06Z); that run's own header of the table follows
+   # Energy Research Warehouse (ERW): CAISO supply by fuel source, hourly (Today's Outlook)
+   # Shape: series (docs/datastandard.md v0). freq PT1H; ts_utc is the hour's start. value: the mean of the hour's twelve 5-minute values, MW (also the hour's MWh). Variables are CAISO's columns: solar, wind, geothermal, biomass, biogas, small_hydro, coal, nuclear, natural_gas, large_hydro, batteries (positive discharging), imports, other, each _mw.
+   # Window: this run pulled Pacific days 2026-12-03 to 2026-12-05; the table holds the complete days pulled since 2025-06-01 (session 73's approved pull, ceiling 300,000 rows a run; session 82's approved daily pull of the last days, merged in); a day short of any 5-minute interval is not written.
+   # Retrieved: 20261206T145028Z (UTC) by warehouse/connectors/caiso_fuel_supply.py
+   # Run log: warehouse/output/logs/caiso_fuel_supply_20261206T145028Z.log
+   # Raw files: warehouse/raw/caiso_fuel_supply/20261206T145028Z/ (not in git)
+   # Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)
+   # page: https://www.caiso.com/todays-outlook/supply
+   # License: public (CAISO public system data; cite "California ISO, Today's Outlook").
+   # File holds 170963 rows, 2025-06-01T07:00:00Z to 2026-12-06T07:00:00Z. This run wrote 936 rows: 312 new, 624 replacing earlier rows with the same (entity, variable, ts_utc); 170027 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 11
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage
+   caiso:ISO,batteries_mw,2025-06-01T08:00:00Z,-19.4167,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource,https://www.caiso.com/outlook/history/20250601/fuelsource.csv,2026-10-03T09:42:30Z,
+   caiso:ISO,batteries_mw,2025-06-01T10:00:00Z,-72.8333,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource,https://www.caiso.com/outlook/history/20250601/fuelsource.csv,2026-10-03T09:42:30Z,
+   caiso:ISO,batteries_mw,2025-06-01T14:00:00Z,-1722.5833,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource,https://www.caiso.com/outlook/history/20250601/fuelsource.csv,2026-10-03T09:42:30Z,
+   caiso:ISO,batteries_mw,2025-06-03T13:00:00Z,449.6667,MW,PT1H,US-CA,,,caiso:todays_outlook_fuelsource,https://www.caiso.com/outlook/history/20250603/fuelsource.csv,2026-10-03T09:42:30Z,
+
+==============================================================================================================
+iso_curtailment_monthly.csv 655,955 bytes, modified 2026-12-02T17:34:04Z
+   # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+   # Energy Research Warehouse (ERW): Wind and solar curtailment by ISO, monthly, MWh (derived from the daily curtailment tables; platform tool 22)
+   # Shape: series (docs/datastandard.md v0). freq P1M: ts_utc is the first of the month, 00:00:00Z; the month is the daily tables' local operating days. Method and meaning: docs/methods/curtailment.md.
+   # Retrieved: 20261202T134724Z (UTC) by warehouse/derived/iso_curtailment_monthly.py
+   # Run log: warehouse/output/logs/curtailment_monthly_20261202T134724Z.log
+   # Source: erw:iso_curtailment_monthly ERW derived table, curtailment method (docs/methods/curtailment.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md
+   # Derived from: caiso_curtailment_daily; spp_curtailment_daily; ercot_wind_solar_hsl_daily
+   # input sources: caiso:daily_renewable_report; caiso:production_curtailments; ercot:np4_732_745; spp:ver_curtailments
+   # A variable's month is the exact sum of its daily values, written only when every day of the month is present; the month in progress is never written. 116 entity-variable-months were not complete in this run.
+   # Session 144: share_curtailed_pct, share_curtailed_mwh, share_output_mwh, share_hours_held, share_hours_in_month for caiso:ISO and spp:SPP: curtailed MWh over curtailed plus wind and solar output MWh, over the days both are held, written when they hold at least 95 percent of the month's hours (warehouse/derived/curtailment_shares.py). CAISO's output is CAISO's own; SPP's is EIA-930's hourly net g
+   # License: public. A derived table inherits the most restrictive license of its inputs (Decision 23).
+   # File holds 3275 rows, 2014-03-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 3275 rows: 6 new, 3269 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 12
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage
+   caiso:ISO,curtailed_solar_local_mwh,2023-01-01T00:00:00Z,46938.847,MWh,P1M,US-CA,,,erw:iso_curtailment_monthly,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md,2026-09-29T01:09:38Z,
+   caiso:ISO,curtailed_solar_mwh,2016-05-01T00:00:00Z,21864.594,MWh,P1M,US-CA,,,erw:iso_curtailment_monthly,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md,2026-09-29T01:09:38Z,
+   caiso:ISO,curtailed_solar_mwh,2016-08-01T00:00:00Z,5565.807,MWh,P1M,US-CA,,,erw:iso_curtailment_monthly,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md,2026-09-29T01:09:38Z,
+   caiso:ISO,curtailed_solar_mwh,2018-04-01T00:00:00Z,60708.297,MWh,P1M,US-CA,,,erw:iso_curtailment_monthly,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md,2026-09-29T01:09:38Z,
+
+==============================================================================================================
+eia930_demand_weather.csv 244,568 bytes, modified 2026-11-30T20:21:46Z
+   # Energy Research Warehouse (ERW): demand growth with the weather taken out, the seven ISO balancing authorities, by year (session 126)
+   # Shape: series (docs/datastandard.md v0), partition column ba; freq P1Y, ts_utc the first day of the local year. For each of energy (the mean of the year's hours), summer_peak (the highest hour of June to September), winter_peak (the highest hour of December of the year before to February) and overnight_min (the mean over the year's days of the lowest hour from midnight to 6 am, local): <figure>_
+   # The remainder is growth the temperature does not explain: population, electrification, industry, datacenters, solar behind the meter, prices and efficiency together. The warehouse cannot split them.
+   # Retrieved: 20261130T201923Z (UTC) by warehouse/derived/demand_weather.py
+   # Run log: warehouse/output/logs/demand_weather_20261130T201923Z.log
+   # Source: erw:demand_weather ERW derived table, demand growth with the weather taken out (docs/methods/demand_weather.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md
+   # Derived from: noaa_grid_weather_hourly
+   # Demand: EIA-930 hourly demand (EIA's Adjusted demand), read from the workbooks warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190026.129174Z_00004_ERCO.xlsx, warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190001.169794Z_00002_CISO.xlsx, warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190204.063399Z_00012_PJM.xlsx, warehouse/raw/eia930_emissions/20261130T185957Z/20261
+   # input sources: eia:gridmonitor (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); noaa:isd_lite; noaa:lcd_v2
+   # An hour of demand is used when it passes impossible_hours.screen (session 118). The fit: 2019 to 2021, 48 kinds of hour, terms hd, hd2, cd, cd2, hd24, cd24, hum, hum24. The newest year is through 2026-11-08 (local days); its energy and overnight minimum are compared over the same days of 2019 to 2021.
+   # License: public. A derived table inherits the most restrictive license of its inputs (Decision 23).
+   # Method: docs/methods/demand_weather.md
+   # File holds 1057 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 1057 rows: 1057 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 13
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage,ba,x_finding,x_window,x_at,x_used
+   eia930:CISO,energy_base_mw,2022-01-01T00:00:00Z,24775.2,MW,P1Y,US-CA,,,erw:demand_weather,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md,2026-11-30T20:19:26Z,,ciso,,the year,,8734
+   eia930:CISO,energy_base_mw,2023-01-01T00:00:00Z,24775.2,MW,P1Y,US-CA,,,erw:demand_weather,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md,2026-11-30T20:19:26Z,,ciso,,the year,,8726
+   eia930:CISO,energy_base_mw,2024-01-01T00:00:00Z,24775.2,MW,P1Y,US-CA,,,erw:demand_weather,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md,2026-11-30T20:19:26Z,,ciso,,the year,,8706
+   eia930:CISO,energy_base_mw,2025-01-01T00:00:00Z,24775.2,MW,P1Y,US-CA,,,erw:demand_weather,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md,2026-11-30T20:19:26Z,,ciso,,the year,,8629
+
+==============================================================================================================
+grid_stress_yearly.csv 461,677 bytes, modified 2026-10-10T21:11:53Z
+   # Energy Research Warehouse (ERW): how hard each grid works, by year: the evening ramp of net load, the lowest net load, what each fuel gives in the 100 tightest hours as a share of its installed capacity, and the longest dark, calm stretch (derived, session 123)
+   # Shape: series (docs/datastandard.md v0). freq P1Y; ts_utc the local year's first day; entity iso:<grid>; x_at the hour (UTC, its start) a record or a stretch begins at. Variables and definitions: the header of warehouse/derived/mix_stress.py and docs/methods/grid_stress.md. Net load is demand less wind less solar. The evening is the local hours starting 14:00 to 22:00. The tightest hours are the
+   # Window: from 2019-01. A year is written when it holds at least 90% of its hours to date; the newest year is not a whole one. Installed capacity: EIA's generator inventory; for natural gas, coal, nuclear, and hydro and storage together, from 2019 only (units retired before then are not in the inventory read; hydro and storage are one line because grids do not report pumped storage under one name)
+   # Retrieved: 20261006T095058Z (UTC) by warehouse/derived/mix_stress.py
+   # Run log: warehouse/output/logs/mix_stress_20261006T095058Z.log
+   # Derived from: eia860m_operating_generators; eia860m_retired_generators_all; storage_buildout_monthly; caiso_fuel_supply
+   # Source: erw:grid_stress EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), read by this run from warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021550.248664Z_00002_CISO.xlsx; warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021615.318504Z_00004_ERCO.xlsx; warehouse/ra
+   # License: public
+   # File holds 2394 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Restored from the Redivis draft (energy_research_warehouse) by scripts/sync.py; the connector rewrites this header when it merges
+  header lines: 10
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage,x_at
+   iso:caiso,calm_hours,2022-01-01T00:00:00Z,2605.0,count,P1Y,US-CA,,,erw:grid_stress,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_stress.md,2026-10-06T09:50:58Z,,
+   iso:caiso,calm_hours,2019-01-01T00:00:00Z,2180.0,count,P1Y,US-CA,,,erw:grid_stress,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_stress.md,2026-10-06T09:50:58Z,,
+   iso:caiso,calm_hours,2026-01-01T00:00:00Z,1522.0,count,P1Y,US-CA,,,erw:grid_stress,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_stress.md,2026-10-06T09:50:58Z,,
+   iso:caiso,calm_hours,2021-01-01T00:00:00Z,2167.0,count,P1Y,US-CA,,,erw:grid_stress,https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_stress.md,2026-10-06T09:50:58Z,,
+
+==============================================================================================================
+ercot_all_hub_prices_history.csv 724,349,049 bytes, modified 2026-12-06T18:21:03Z
+   # Energy Research Warehouse (ERW): ERCOT trading hub prices, day-ahead and real-time, one row per interval of each operating year from 2015 (the yearly history)
+   # Shape: series (docs/datastandard.md v0), a consolidated table (session 29): the 24 tables it replaced are its rows, told apart by the partition columns market, year (docs/migrations/2026-09-29-consolidation.md; the map is warehouse/metadata/table_migrations.csv). ts_utc is interval start, UTC.
+   # Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
+   # Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # File holds 3136896 rows, the sum of its members' rows. Columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, year. Written by warehouse/consolidate.py build from the members the connectors write.
+   # Member ercot_dam_hub_prices_2015: market=ercot_dam; year=2015 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2015: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2015: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2015
+   # Member ercot_dam_hub_prices_2015: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2015: Window: ERCOT operating days 2015-01-01 to 2015-12-31 (America/Chicago), [2015-01-01T06:00:00Z, 2016-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2015: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2015: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2015: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2015: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2015: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2015: 1 document(s) used, published 2016-01-01T14:03:08Z to 2016-01-01T14:03:08Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2015: History table (session 8): ERCOT operating year 2015. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2015: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2015: File holds 52560 rows, 2015-01-01T06:00:00Z to 2016-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2016: market=ercot_dam; year=2016 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2016: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2016: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2016
+   # Member ercot_dam_hub_prices_2016: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2016: Window: ERCOT operating days 2016-01-01 to 2016-12-31 (America/Chicago), [2016-01-01T06:00:00Z, 2017-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2016: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2016: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2016: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2016: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2016: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2016: 1 document(s) used, published 2017-01-01T14:03:36Z to 2017-01-01T14:03:36Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2016: History table (session 8): ERCOT operating year 2016. 6 hubs x 8784 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2016: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2016: File holds 52704 rows, 2016-01-01T06:00:00Z to 2017-01-01T05:00:00Z. This run wrote 52704 rows: 52704 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2017: market=ercot_dam; year=2017 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2017: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2017: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2017
+   # Member ercot_dam_hub_prices_2017: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2017: Window: ERCOT operating days 2017-01-01 to 2017-12-31 (America/Chicago), [2017-01-01T06:00:00Z, 2018-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2017: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2017: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2017: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2017: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2017: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2017: 1 document(s) used, published 2018-01-01T14:02:53Z to 2018-01-01T14:02:53Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2017: History table (session 8): ERCOT operating year 2017. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2017: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2017: File holds 52560 rows, 2017-01-01T06:00:00Z to 2018-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2018: market=ercot_dam; year=2018 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2018: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2018: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2018
+   # Member ercot_dam_hub_prices_2018: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2018: Window: ERCOT operating days 2018-01-01 to 2018-12-31 (America/Chicago), [2018-01-01T06:00:00Z, 2019-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2018: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2018: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2018: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2018: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2018: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2018: 1 document(s) used, published 2019-01-01T14:02:39Z to 2019-01-01T14:02:39Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2018: History table (session 8): ERCOT operating year 2018. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2018: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2018: File holds 52560 rows, 2018-01-01T06:00:00Z to 2019-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2019: market=ercot_dam; year=2019 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2019: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2019: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2019
+   # Member ercot_dam_hub_prices_2019: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2019: Window: ERCOT operating days 2019-01-01 to 2019-12-31 (America/Chicago), [2019-01-01T06:00:00Z, 2020-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2019: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2019: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2019: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2019: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2019: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2019: 1 document(s) used, published 2020-01-01T14:03:19Z to 2020-01-01T14:03:19Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2019: History table (session 8): ERCOT operating year 2019. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2019: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2019: File holds 52560 rows, 2019-01-01T06:00:00Z to 2020-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2020: market=ercot_dam; year=2020 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2020: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2020: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2020
+   # Member ercot_dam_hub_prices_2020: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2020: Window: ERCOT operating days 2020-01-01 to 2020-12-31 (America/Chicago), [2020-01-01T06:00:00Z, 2021-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2020: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2020: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2020: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2020: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2020: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2020: 1 document(s) used, published 2021-01-01T14:08:09Z to 2021-01-01T14:08:09Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2020: History table (session 8): ERCOT operating year 2020. 6 hubs x 8784 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2020: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2020: File holds 52704 rows, 2020-01-01T06:00:00Z to 2021-01-01T05:00:00Z. This run wrote 52704 rows: 52704 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2021: market=ercot_dam; year=2021 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2021: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2021: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2021
+   # Member ercot_dam_hub_prices_2021: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2021: Window: ERCOT operating days 2021-01-01 to 2021-12-31 (America/Chicago), [2021-01-01T06:00:00Z, 2022-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2021: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2021: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2021: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2021: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2021: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2021: 1 document(s) used, published 2022-01-01T14:13:33Z to 2022-01-01T14:13:33Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2021: History table (session 8): ERCOT operating year 2021. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2021: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2021: File holds 52560 rows, 2021-01-01T06:00:00Z to 2022-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2022: market=ercot_dam; year=2022 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2022: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2022: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2022
+   # Member ercot_dam_hub_prices_2022: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2022: Window: ERCOT operating days 2022-01-01 to 2022-12-31 (America/Chicago), [2022-01-01T06:00:00Z, 2023-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2022: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2022: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2022: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2022: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2022: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2022: 1 document(s) used, published 2023-01-01T14:11:13Z to 2023-01-01T14:11:13Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2022: History table (session 8): ERCOT operating year 2022. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2022: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2022: File holds 52560 rows, 2022-01-01T06:00:00Z to 2023-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2023: market=ercot_dam; year=2023 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2023: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2023: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2023
+   # Member ercot_dam_hub_prices_2023: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2023: Window: ERCOT operating days 2023-01-01 to 2023-12-31 (America/Chicago), [2023-01-01T06:00:00Z, 2024-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2023: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2023: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2023: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2023: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2023: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2023: 1 document(s) used, published 2024-01-01T14:10:11Z to 2024-01-01T14:10:11Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2023: History table (session 8): ERCOT operating year 2023. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2023: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2023: File holds 52560 rows, 2023-01-01T06:00:00Z to 2024-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2024: market=ercot_dam; year=2024 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2024: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2024: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2024
+   # Member ercot_dam_hub_prices_2024: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2024: Window: ERCOT operating days 2024-01-01 to 2024-12-31 (America/Chicago), [2024-01-01T06:00:00Z, 2025-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2024: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2024: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2024: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2024: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2024: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2024: 1 document(s) used, published 2025-01-01T14:07:33Z to 2025-01-01T14:07:33Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2024: History table (session 8): ERCOT operating year 2024. 6 hubs x 8784 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2024: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2024: File holds 52704 rows, 2024-01-01T06:00:00Z to 2025-01-01T05:00:00Z. This run wrote 52704 rows: 52704 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2025: market=ercot_dam; year=2025 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2025: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2025: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2025
+   # Member ercot_dam_hub_prices_2025: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2025: Window: ERCOT operating days 2025-01-01 to 2025-12-31 (America/Chicago), [2025-01-01T06:00:00Z, 2026-01-01T06:00:00Z)
+   # Member ercot_dam_hub_prices_2025: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2025: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2025: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2025: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2025: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2025: 1 document(s) used, published 2026-01-01T14:44:09Z to 2026-01-01T14:44:09Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2025: History table (session 8): ERCOT operating year 2025. 6 hubs x 8760 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2025: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2025: File holds 52560 rows, 2025-01-01T06:00:00Z to 2026-01-01T05:00:00Z. This run wrote 52560 rows: 52560 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: market=ercot_dam; year=2026 (its rows; its own provenance header follows)
+   # Member ercot_dam_hub_prices_2026: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_dam_hub_prices_2026: Energy Research Warehouse (ERW): ERCOT day-ahead market, hourly settlement point prices, trading hubs, 2026
+   # Member ercot_dam_hub_prices_2026: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_dam_hub_prices_2026: Window: ERCOT operating days 2026-01-01 to 2026-08-25 (America/Chicago), [2026-01-01T06:00:00Z, 2026-08-26T05:00:00Z)
+   # Member ercot_dam_hub_prices_2026: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_dam_hub_prices_2026: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_dam_hub_prices_2026: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_dam_hub_prices_2026: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+   # Member ercot_dam_hub_prices_2026: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13060
+   # Member ercot_dam_hub_prices_2026: 1 document(s) used, published 2026-09-20T13:03:03Z to 2026-09-20T13:03:03Z; rows from each: see source_url and vintage columns
+   # Member ercot_dam_hub_prices_2026: History table (session 8): ERCOT operating year 2026, up to the first interval of ercot_dam_hub_prices (2026-08-26T05:00:00Z). 6 hubs x 5687 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_dam_hub_prices_2026: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_dam_hub_prices_2026: File holds 34122 rows, 2026-01-01T06:00:00Z to 2026-08-26T04:00:00Z. This run wrote 34122 rows: 34122 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 41178 rows, 2026-01-01T06:00:00Z to 2026-10-14T04:00:00Z. This run wrote 7056 rows: 7056 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 34122 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 41322 rows, 2026-01-01T06:00:00Z to 2026-10-15T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 41178 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 41466 rows, 2026-01-01T06:00:00Z to 2026-10-16T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 41322 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 42186 rows, 2026-01-01T06:00:00Z to 2026-10-21T04:00:00Z. This run wrote 720 rows: 720 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 41466 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 42330 rows, 2026-01-01T06:00:00Z to 2026-10-22T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 42186 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 42474 rows, 2026-01-01T06:00:00Z to 2026-10-23T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 42330 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 42618 rows, 2026-01-01T06:00:00Z to 2026-10-24T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 42474 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 42762 rows, 2026-01-01T06:00:00Z to 2026-10-25T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 42618 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 42906 rows, 2026-01-01T06:00:00Z to 2026-10-26T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 42762 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 43050 rows, 2026-01-01T06:00:00Z to 2026-10-27T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 42906 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 43194 rows, 2026-01-01T06:00:00Z to 2026-10-28T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 43050 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 43338 rows, 2026-01-01T06:00:00Z to 2026-10-29T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 43194 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 43482 rows, 2026-01-01T06:00:00Z to 2026-10-30T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 43338 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 43626 rows, 2026-01-01T06:00:00Z to 2026-10-31T04:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 43482 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 44640 rows, 2026-01-01T06:00:00Z to 2026-11-07T05:00:00Z. This run wrote 1014 rows: 1014 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 43626 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 45360 rows, 2026-01-01T06:00:00Z to 2026-11-14T05:00:00Z. This run wrote 720 rows: 720 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 44640 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 45648 rows, 2026-01-01T06:00:00Z to 2026-11-16T05:00:00Z. This run wrote 288 rows: 288 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 45360 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 45792 rows, 2026-01-01T06:00:00Z to 2026-11-17T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 45648 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 46368 rows, 2026-01-01T06:00:00Z to 2026-11-21T05:00:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 45792 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 46512 rows, 2026-01-01T06:00:00Z to 2026-11-22T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 46368 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 46656 rows, 2026-01-01T06:00:00Z to 2026-11-23T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 46512 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 46800 rows, 2026-01-01T06:00:00Z to 2026-11-24T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 46656 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 46944 rows, 2026-01-01T06:00:00Z to 2026-11-25T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 46800 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 47088 rows, 2026-01-01T06:00:00Z to 2026-11-26T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 46944 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 47232 rows, 2026-01-01T06:00:00Z to 2026-11-27T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 47088 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 47376 rows, 2026-01-01T06:00:00Z to 2026-11-28T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 47232 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 47520 rows, 2026-01-01T06:00:00Z to 2026-11-29T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 47376 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 47664 rows, 2026-01-01T06:00:00Z to 2026-11-30T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 47520 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 47808 rows, 2026-01-01T06:00:00Z to 2026-12-01T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 47664 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 48096 rows, 2026-01-01T06:00:00Z to 2026-12-03T05:00:00Z. This run wrote 288 rows: 288 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 47808 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 48384 rows, 2026-01-01T06:00:00Z to 2026-12-05T05:00:00Z. This run wrote 288 rows: 288 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 48096 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: File holds 48528 rows, 2026-01-01T06:00:00Z to 2026-12-06T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 48384 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_dam_hub_prices_2026: Session 271: appended from the live window: the rows after the workbook's last interval are iso_dam_hub_prices's, each row's source, source_url and retrieved_at its own (ERCOT's daily reports); newest appended run 20261206T182024Z (UTC) by warehouse/connectors/hub_history.py append-ercot. A workbook read later replaces them.
+   # Member ercot_dam_hub_prices_2026: File holds 48672 rows, 2026-01-01T06:00:00Z to 2026-12-07T05:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 48528 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2015: market=ercot_rtm; year=2015 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2015: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2015: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2015
+   # Member ercot_rtm_hub_prices_2015: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2015: Window: ERCOT operating days 2015-01-01 to 2015-12-31 (America/Chicago), [2015-01-01T06:00:00Z, 2016-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2015: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2015: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2015: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2015: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2015: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2015: 1 document(s) used, published 2016-01-01T14:21:39Z to 2016-01-01T14:21:39Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2015: History table (session 8): ERCOT operating year 2015. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2015: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2015: File holds 210240 rows, 2015-01-01T06:00:00Z to 2016-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2016: market=ercot_rtm; year=2016 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2016: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2016: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2016
+   # Member ercot_rtm_hub_prices_2016: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2016: Window: ERCOT operating days 2016-01-01 to 2016-12-31 (America/Chicago), [2016-01-01T06:00:00Z, 2017-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2016: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2016: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2016: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2016: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2016: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2016: 1 document(s) used, published 2017-01-01T14:33:00Z to 2017-01-01T14:33:00Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2016: History table (session 8): ERCOT operating year 2016. 6 hubs x 35136 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2016: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2016: File holds 210816 rows, 2016-01-01T06:00:00Z to 2017-01-01T05:45:00Z. This run wrote 210816 rows: 210816 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2017: market=ercot_rtm; year=2017 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2017: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2017: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2017
+   # Member ercot_rtm_hub_prices_2017: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2017: Window: ERCOT operating days 2017-01-01 to 2017-12-31 (America/Chicago), [2017-01-01T06:00:00Z, 2018-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2017: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2017: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2017: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2017: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2017: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2017: 1 document(s) used, published 2018-01-01T14:24:25Z to 2018-01-01T14:24:25Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2017: History table (session 8): ERCOT operating year 2017. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2017: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2017: File holds 210240 rows, 2017-01-01T06:00:00Z to 2018-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2018: market=ercot_rtm; year=2018 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2018: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2018: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2018
+   # Member ercot_rtm_hub_prices_2018: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2018: Window: ERCOT operating days 2018-01-01 to 2018-12-31 (America/Chicago), [2018-01-01T06:00:00Z, 2019-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2018: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2018: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2018: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2018: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2018: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2018: 1 document(s) used, published 2019-01-01T14:25:24Z to 2019-01-01T14:25:24Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2018: History table (session 8): ERCOT operating year 2018. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2018: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2018: File holds 210240 rows, 2018-01-01T06:00:00Z to 2019-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2019: market=ercot_rtm; year=2019 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2019: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2019: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2019
+   # Member ercot_rtm_hub_prices_2019: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2019: Window: ERCOT operating days 2019-01-01 to 2019-12-31 (America/Chicago), [2019-01-01T06:00:00Z, 2020-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2019: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2019: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2019: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2019: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2019: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2019: 1 document(s) used, published 2020-01-01T14:25:15Z to 2020-01-01T14:25:15Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2019: History table (session 8): ERCOT operating year 2019. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2019: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2019: File holds 210240 rows, 2019-01-01T06:00:00Z to 2020-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2020: market=ercot_rtm; year=2020 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2020: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2020: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2020
+   # Member ercot_rtm_hub_prices_2020: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2020: Window: ERCOT operating days 2020-01-01 to 2020-12-31 (America/Chicago), [2020-01-01T06:00:00Z, 2021-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2020: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2020: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2020: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2020: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2020: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2020: 1 document(s) used, published 2021-01-01T14:41:25Z to 2021-01-01T14:41:25Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2020: History table (session 8): ERCOT operating year 2020. 6 hubs x 35136 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2020: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2020: File holds 210816 rows, 2020-01-01T06:00:00Z to 2021-01-01T05:45:00Z. This run wrote 210816 rows: 210816 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2021: market=ercot_rtm; year=2021 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2021: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2021: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2021
+   # Member ercot_rtm_hub_prices_2021: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2021: Window: ERCOT operating days 2021-01-01 to 2021-12-31 (America/Chicago), [2021-01-01T06:00:00Z, 2022-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2021: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2021: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2021: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2021: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2021: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2021: 1 document(s) used, published 2022-01-01T14:38:17Z to 2022-01-01T14:38:17Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2021: History table (session 8): ERCOT operating year 2021. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2021: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2021: File holds 210240 rows, 2021-01-01T06:00:00Z to 2022-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2022: market=ercot_rtm; year=2022 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2022: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2022: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2022
+   # Member ercot_rtm_hub_prices_2022: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2022: Window: ERCOT operating days 2022-01-01 to 2022-12-31 (America/Chicago), [2022-01-01T06:00:00Z, 2023-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2022: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2022: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2022: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2022: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2022: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2022: 1 document(s) used, published 2023-01-01T14:34:04Z to 2023-01-01T14:34:04Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2022: History table (session 8): ERCOT operating year 2022. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2022: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2022: File holds 210240 rows, 2022-01-01T06:00:00Z to 2023-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2023: market=ercot_rtm; year=2023 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2023: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2023: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2023
+   # Member ercot_rtm_hub_prices_2023: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2023: Window: ERCOT operating days 2023-01-01 to 2023-12-31 (America/Chicago), [2023-01-01T06:00:00Z, 2024-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2023: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2023: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2023: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2023: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2023: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2023: 1 document(s) used, published 2024-01-01T14:19:08Z to 2024-01-01T14:19:08Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2023: History table (session 8): ERCOT operating year 2023. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2023: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2023: File holds 210240 rows, 2023-01-01T06:00:00Z to 2024-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2024: market=ercot_rtm; year=2024 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2024: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2024: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2024
+   # Member ercot_rtm_hub_prices_2024: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2024: Window: ERCOT operating days 2024-01-01 to 2024-12-31 (America/Chicago), [2024-01-01T06:00:00Z, 2025-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2024: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2024: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2024: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2024: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2024: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2024: 1 document(s) used, published 2025-01-01T14:18:28Z to 2025-01-01T14:18:28Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2024: History table (session 8): ERCOT operating year 2024. 6 hubs x 35136 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2024: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2024: File holds 210816 rows, 2024-01-01T06:00:00Z to 2025-01-01T05:45:00Z. This run wrote 210816 rows: 210816 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2025: market=ercot_rtm; year=2025 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2025: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2025: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2025
+   # Member ercot_rtm_hub_prices_2025: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2025: Window: ERCOT operating days 2025-01-01 to 2025-12-31 (America/Chicago), [2025-01-01T06:00:00Z, 2026-01-01T06:00:00Z)
+   # Member ercot_rtm_hub_prices_2025: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2025: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2025: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2025: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2025: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2025: 1 document(s) used, published 2026-01-01T19:25:58Z to 2026-01-01T19:25:58Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2025: History table (session 8): ERCOT operating year 2025. 6 hubs x 35040 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2025: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2025: File holds 210240 rows, 2025-01-01T06:00:00Z to 2026-01-01T05:45:00Z. This run wrote 210240 rows: 210240 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: market=ercot_rtm; year=2026 (its rows; its own provenance header follows)
+   # Member ercot_rtm_hub_prices_2026: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20260928T232704Z-local (2026-09-28T23:27:04Z); that run's own header of the table follows
+   # Member ercot_rtm_hub_prices_2026: Energy Research Warehouse (ERW): ERCOT real-time market, 15-minute settlement point prices, trading hubs, 2026
+   # Member ercot_rtm_hub_prices_2026: Shape: series (docs/datastandard.md v0). Units: USD/MWh. ts_utc is interval start, UTC.
+   # Member ercot_rtm_hub_prices_2026: Window: ERCOT operating days 2026-01-01 to 2026-08-25 (America/Chicago), [2026-01-01T06:00:00Z, 2026-08-26T05:00:00Z)
+   # Member ercot_rtm_hub_prices_2026: Retrieved: 20260926T000958Z (UTC) by warehouse/connectors/iso_prices.py via gridstatus Ercot
+   # Member ercot_rtm_hub_prices_2026: Run log: warehouse/output/logs/ercot_prices_20260926T000958Z.log (every source document, by name)
+   # Member ercot_rtm_hub_prices_2026: Raw files: warehouse/raw/ercot/20260926T000958Z/ (not in git; manifest.csv lists each file and URL)
+   # Member ercot_rtm_hub_prices_2026: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+   # Member ercot_rtm_hub_prices_2026: document list: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061
+   # Member ercot_rtm_hub_prices_2026: 1 document(s) used, published 2026-09-20T13:07:30Z to 2026-09-20T13:07:30Z; rows from each: see source_url and vintage columns
+   # Member ercot_rtm_hub_prices_2026: History table (session 8): ERCOT operating year 2026, up to the first interval of ercot_rtm_hub_prices (2026-08-26T05:00:00Z). 6 hubs x 22748 intervals. Written once from the yearly archive; the live table carries later intervals.
+   # Member ercot_rtm_hub_prices_2026: DST: interval starts are UTC. The spring-forward hour does not exist; the fall-back hour appears twice in ERCOT's local time (DSTFlag) and as two distinct UTC hours here.
+   # Member ercot_rtm_hub_prices_2026: File holds 136488 rows, 2026-01-01T06:00:00Z to 2026-08-26T04:45:00Z. This run wrote 136488 rows: 136488 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 164136 rows, 2026-01-01T06:00:00Z to 2026-10-13T04:45:00Z. This run wrote 27648 rows: 27648 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 136488 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 164712 rows, 2026-01-01T06:00:00Z to 2026-10-14T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 164136 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 165288 rows, 2026-01-01T06:00:00Z to 2026-10-15T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 164712 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 167592 rows, 2026-01-01T06:00:00Z to 2026-10-20T04:45:00Z. This run wrote 2304 rows: 2304 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 165288 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 168168 rows, 2026-01-01T06:00:00Z to 2026-10-21T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 167592 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 168744 rows, 2026-01-01T06:00:00Z to 2026-10-22T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 168168 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 169320 rows, 2026-01-01T06:00:00Z to 2026-10-23T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 168744 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 169896 rows, 2026-01-01T06:00:00Z to 2026-10-24T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 169320 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 170472 rows, 2026-01-01T06:00:00Z to 2026-10-25T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 169896 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 171048 rows, 2026-01-01T06:00:00Z to 2026-10-26T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 170472 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 171624 rows, 2026-01-01T06:00:00Z to 2026-10-27T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 171048 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 172200 rows, 2026-01-01T06:00:00Z to 2026-10-28T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 171624 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 172776 rows, 2026-01-01T06:00:00Z to 2026-10-29T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 172200 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 173352 rows, 2026-01-01T06:00:00Z to 2026-10-30T04:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 172776 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 176832 rows, 2026-01-01T06:00:00Z to 2026-11-05T05:45:00Z. This run wrote 3480 rows: 3480 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 173352 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 179136 rows, 2026-01-01T06:00:00Z to 2026-11-13T05:45:00Z. This run wrote 2304 rows: 2304 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 176832 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 180288 rows, 2026-01-01T06:00:00Z to 2026-11-15T05:45:00Z. This run wrote 1152 rows: 1152 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 179136 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 183168 rows, 2026-01-01T06:00:00Z to 2026-11-15T05:45:00Z. This run wrote 2880 rows: 2880 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 180288 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 183744 rows, 2026-01-01T06:00:00Z to 2026-11-16T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 183168 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 184320 rows, 2026-01-01T06:00:00Z to 2026-11-17T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 183744 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 184896 rows, 2026-01-01T06:00:00Z to 2026-11-18T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 184320 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 185472 rows, 2026-01-01T06:00:00Z to 2026-11-19T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 184896 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 186048 rows, 2026-01-01T06:00:00Z to 2026-11-20T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 185472 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 186624 rows, 2026-01-01T06:00:00Z to 2026-11-21T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 186048 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 187200 rows, 2026-01-01T06:00:00Z to 2026-11-22T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 186624 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 187776 rows, 2026-01-01T06:00:00Z to 2026-11-23T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 187200 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: Session 7015: whole days filled from ercot_rtm_node_prices: a Central day neither this member nor iso_rtm_hub_prices held, taken whole from ercot_rtm_node_prices (the same ERCOT report, NP6-905-CD), each row's source, source_url and retrieved_at its own; newest run 20261124T175414Z (UTC) by warehouse/connectors/hub_history.py append-ercot. A workbook read later 
+   # Member ercot_rtm_hub_prices_2026: File holds 188352 rows, 2026-01-01T06:00:00Z to 2026-11-24T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 187776 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 188928 rows, 2026-01-01T06:00:00Z to 2026-11-25T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 188352 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 189504 rows, 2026-01-01T06:00:00Z to 2026-11-26T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 188928 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 190080 rows, 2026-01-01T06:00:00Z to 2026-11-27T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 189504 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 190656 rows, 2026-01-01T06:00:00Z to 2026-11-28T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 190080 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 191232 rows, 2026-01-01T06:00:00Z to 2026-11-29T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 190656 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 191808 rows, 2026-01-01T06:00:00Z to 2026-11-30T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 191232 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 192960 rows, 2026-01-01T06:00:00Z to 2026-12-02T05:45:00Z. This run wrote 1152 rows: 1152 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 191808 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 194112 rows, 2026-01-01T06:00:00Z to 2026-12-04T05:45:00Z. This run wrote 1152 rows: 1152 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 192960 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: File holds 194688 rows, 2026-01-01T06:00:00Z to 2026-12-05T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 194112 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+   # Member ercot_rtm_hub_prices_2026: Session 271: appended from the live window: the rows after the workbook's last interval are iso_rtm_hub_prices's, each row's source, source_url and retrieved_at its own (ERCOT's daily reports); newest appended run 20261206T182024Z (UTC) by warehouse/connectors/hub_history.py append-ercot. A workbook read later replaces them.
+   # Member ercot_rtm_hub_prices_2026: File holds 195264 rows, 2026-01-01T06:00:00Z to 2026-12-06T05:45:00Z. This run wrote 576 rows: 576 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 194688 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 416
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage,year
+   ercot:HB_BUSAVG,spp_dam,2015-01-13T10:00:00Z,20.96,USD/MWh,PT1H,US-TX,ercot_dam,HB_BUSAVG,ercot:NP4-180-ER,https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=505281022,2026-09-26T00:11:02Z,2016-01-01T14:03:08Z,2015
+   ercot:HB_BUSAVG,spp_dam,2015-06-03T05:00:00Z,15.1,USD/MWh,PT1H,US-TX,ercot_dam,HB_BUSAVG,ercot:NP4-180-ER,https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=505281022,2026-09-26T00:11:02Z,2016-01-01T14:03:08Z,2015
+   ercot:HB_BUSAVG,spp_dam,2015-01-24T22:00:00Z,20.9,USD/MWh,PT1H,US-TX,ercot_dam,HB_BUSAVG,ercot:NP4-180-ER,https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=505281022,2026-09-26T00:11:02Z,2016-01-01T14:03:08Z,2015
+   ercot:HB_BUSAVG,spp_dam,2015-04-16T02:00:00Z,24.07,USD/MWh,PT1H,US-TX,ercot_dam,HB_BUSAVG,ercot:NP4-180-ER,https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=505281022,2026-09-26T00:11:02Z,2016-01-01T14:03:08Z,2015
+
+==============================================================================================================
+eia_fuel_spot_prices.csv 9,148,187 bytes, modified 2026-12-04T17:49:24Z
+   # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
+   # Energy Research Warehouse (ERW): Daily fuel spot prices: Henry Hub natural gas, WTI Cushing crude, Brent crude
+   # Shape: series (docs/datastandard.md v0). Units: USD/MMBtu (Henry Hub), USD/bbl (WTI, Brent). freq P1D: ts_utc is the trading date at 00:00:00Z, a date, not an instant.
+   # Window: the full daily history the EIA API v2 offers; each run merges it into the table held (a revised value replaces the old; a row EIA stops giving stays).
+   # Retrieved: 20261204T145446Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2
+   # Run log: warehouse/output/logs/eia_fuels_20261204T145446Z.log (every API request, key removed)
+   # Raw files: warehouse/raw/eia_fuels/20261204T145446Z/ (not in git; manifest.csv lists each file and URL)
+   # Source: eia:natural-gas/pri/fut Natural Gas Spot and Futures Prices (NYMEX), daily, https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm
+   # document list: https://api.eia.gov/v2/natural-gas/pri/fut/
+   # Source: eia:petroleum/pri/spt Spot Prices for Crude Oil and Petroleum Products, daily, https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm
+   # document list: https://api.eia.gov/v2/petroleum/pri/spt/
+   # Series: eia:henry_hub = RNGWHHD, eia:wti_cushing = RWTC, eia:brent = RBRTE. Trading days only: dates without a value are not in the table. Dates EIA lists with no value, omitted: {'eia:henry_hub': 1, 'eia:wti_cushing': 0, 'eia:brent': 0}. Negative values are real.
+   # File holds 27854 rows, 1986-01-02T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 27854 rows: 27854 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 13
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage
+   eia:brent,spot_price,1987-05-21T00:00:00Z,18.45,USD/bbl,P1D,,,,eia:petroleum/pri/spt,https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&offset=0&length=5000,202
+   eia:brent,spot_price,1987-06-04T00:00:00Z,18.78,USD/bbl,P1D,,,,eia:petroleum/pri/spt,https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&offset=0&length=5000,202
+   eia:brent,spot_price,1987-06-17T00:00:00Z,19.03,USD/bbl,P1D,,,,eia:petroleum/pri/spt,https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&offset=0&length=5000,202
+   eia:brent,spot_price,1987-06-25T00:00:00Z,18.7,USD/bbl,P1D,,,,eia:petroleum/pri/spt,https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&offset=0&length=5000,2026

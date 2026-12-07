@@ -1,0 +1,24 @@
+d6_scanner.py, run 2026-12-07T00:19:58Z | run days on disk: 56 2026-10-11 to 2026-12-06
+shape of 2026-12-06/flags.json: list; top keys -; items 203; first item's keys ['compared', 'date', 'direction', 'draft', 'flag_key', 'geo', 'history', 'id', 'label', 'note', 'rule', 'scan_date', 'scanner_version', 'series', 'series_key', 'source']
+shape of 2026-12-06/drafts.json: list; top keys -; items 6; first item's keys ['card', 'flag', 'flag_date', 'flag_key', 'id', 'rule', 'scanner_version', 'series_key', 'strength', 'table_name', 'value']
+shape of 2026-12-06/scan_summary.json: dict; top keys ['by_rule', 'computed_at', 'drafts', 'flags_expected_by_chance', 'flags_raised', 'flags_suppressed_by_known_faults', 'in_dir', 'key_incomplete', 'no_grain', 'no_grain_tables', 'not_scanned', 'pairs_tested', 'paused', 'projected_rows']; items 0; first item's keys -
+
+per run day from 2026-11-26: flags, and those on a license-needed table or a held grid's entity (entity prefix nyiso, isone, miso, spp)
+2026-11-26: flags 203; on a license-needed table 5; on a held grid's entity 0; both 0 | drafts 5; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-11-27: flags 203; on a license-needed table 5; on a held grid's entity 0; both 0 | drafts 5; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-11-28: flags 204; on a license-needed table 5; on a held grid's entity 0; both 0 | drafts 6; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-11-29: flags 205; on a license-needed table 5; on a held grid's entity 0; both 0 | drafts 6; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-11-30: flags 202; on a license-needed table 1; on a held grid's entity 0; both 0 | drafts 8; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-12-01: flags 202; on a license-needed table 1; on a held grid's entity 0; both 0 | drafts 8; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-12-02: flags 204; on a license-needed table 3; on a held grid's entity 0; both 0 | drafts 8; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-12-03: flags 202; on a license-needed table 3; on a held grid's entity 0; both 0 | drafts 7; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-12-04: flags 201; on a license-needed table 3; on a held grid's entity 0; both 0 | drafts 6; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-12-05: flags 201; on a license-needed table 3; on a held grid's entity 0; both 0 | drafts 6; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+2026-12-06: flags 203; on a license-needed table 3; on a held grid's entity 0; both 0 | drafts 6; drafts on a held grid's entity 0; drafts naming a license-needed table 0
+totals over those days: {'flags': 2230, 'on_table': 37, 'on_entity': 0, 'drafts': 71, 'drafts_entity': 0, 'drafts_table': 0}
+flags on a license-needed table, by table: {'merchant_revenue_monthly': 26, 'clean_energy_summary': 11}
+flags on a held grid's entity, by (table, grid): {}
+
+2026-12-06/scan_summary.json: key 'tables', 463 entries
+   scanned tables that are license needed today: 25 ['ai_power_regions', 'battery_stack_review_monthly', 'clean_energy_hourly', 'clean_energy_summary', 'cost_of_power_carbon', 'cost_of_power_monthly', 'grid_stress_days', 'hub_price_comparison', 'iso_dam_hub_prices', 'iso_hub_prices_history', 'iso_queue_statistics', 'iso_rt_top_intervals', 'iso_rtm_hub_prices', 'iso_trader_daily', 'iso_zone_prices_history', 'isone_dam_zone_prices', 'isone_rtm_zone_prices', 'isone_rtm_zone_prices_hourly', 'merchant_revenue_monthly', 'nyiso_as_prices', 'nyiso_dam_cleared_energy', 'nyiso_dam_zone_prices', 'nyiso_rtm_zone_prices', 'nyiso_zone_load_hourly', 'scarcity_hours_by_grid']
+   scanned tables named for one held grid: ['isone_dam_zone_prices', 'isone_rtm_zone_prices', 'isone_rtm_zone_prices_hourly', 'nyiso_as_prices', 'nyiso_dam_cleared_energy', 'nyiso_dam_zone_prices', 'nyiso_rtm_zone_prices', 'nyiso_zone_load_hourly', 'spp_as_prices', 'spp_as_quantities', 'spp_curtailment_daily', 'spp_dam_cleared_energy', 'spp_mtlf_hourly']

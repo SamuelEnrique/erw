@@ -1,0 +1,263 @@
+PART 5: the drafts of 2026-12-06 (C:/Users/Shared/Documents/erw/runs/scanner\2026-12-06\drafts.json): 6
+--------------------------------------------------------------------------------------------------------------
+draft 1: id scan-record-6e2a43b7de22
+  rule: record   table: onrr_revenue_monthly   (coverage.csv: iso 'onrr', interval 'P1M', license 'public', tier 'source', derived 'no')
+  table file in warehouse/output: yes, 162547684 bytes
+  series: {"entity": "onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none", "variable": "revenue", "market": "", "node": "Red River, Louisiana: Other revenues, Oil & gas (pre-production)", "freq": "P1M"}
+  entity: onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none   variable: revenue   geo: 'US-LA'   source: 'onrr:revenue_data'
+  flagged date: 2026-08-01   window: ['2026-08-01', '2026-08-01']   direction: low   statistic: monthly value   scan date: 2026-12-06
+  held grid: no (nothing in the table, the key or the words names ISO-NE, MISO, NYISO or SPP)
+  headline: RECORD LOW
+  sentence (card.subtitle): onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -29,834 on 2026-08-01, the lowest monthly value of 127 held
+  callout: {"label": "The record", "before": {"period": "until now (2022-01-01)", "text": "USD -1,720.2"}, "after": {"period": "2026-08-01", "text": "USD -29,834"}, "unit": ""}
+  callout: {"label": "How far past it", "before": {"period": "margin", "text": "USD -28,114"}, "after": {"period": "in robust standard deviations", "text": "552.53"}, "unit": ""}
+  callout: {"label": "History held", "before": {"period": "first point", "text": "2010-08-01"}, "after": {"period": "points before this one", "text": "127"}, "unit": ""}
+  value: -29834.4 USD   strength: 552.5288
+  threshold: {"name": "record low", "value": -1720.17, "statistic": "the lowest monthly value of the held history", "config": {"record_min_points": 60, "record_stood_points": 24, "record_min_margin_sigmas": 0.5}}
+  compared: {"old_record": -1720.17, "old_record_date": "2022-01-01", "stood_points": 48, "margin": -28114.230000000003, "margin_sigmas": 552.5288, "sigma": 50.882832}
+  history: {"first": "2010-08-01", "last": "2026-05-01", "points": 127, "years": 15.75}   note: ''
+  footnote: A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: onrr_revenue_monthly, series entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=Red River, Louisiana: Other revenues, Oil & gas (pre-production)|freq=P1M (source onrr:revenue_data). Statistic: the lowest monthly value of the held history. History compared: 2010-08-01 to 2026-05-01, 127 observations, 15.8 years. Rule: record (record low); threshold crossed: USD -1,720.2; thresholds of warehouse/config/scanner.yaml: record_min_points = 60; record_stood_points = 24; record_min_margin_sigmas = 0.5. Sub-daily series are read by UTC day; the newest 2 days are not evaluated (they can still be revised). Method: docs/methods/automated_analysis_scanner.md.
+  full_card: null   publisher figure on the card: none
+--------------------------------------------------------------------------------------------------------------
+draft 2: id scan-record-0e43863943af
+  rule: record   table: onrr_revenue_monthly   (coverage.csv: iso 'onrr', interval 'P1M', license 'public', tier 'source', derived 'no')
+  table file in warehouse/output: yes, 162547684 bytes
+  series: {"entity": "onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil", "variable": "revenue", "market": "", "node": "Garfield, Oklahoma: Royalties, Oil, Oil", "freq": "P1M"}
+  entity: onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil   variable: revenue   geo: 'US-OK'   source: 'onrr:revenue_data'
+  flagged date: 2026-07-01   window: ['2026-07-01', '2026-07-01']   direction: high   statistic: monthly value   scan date: 2026-12-06
+  held grid: no (nothing in the table, the key or the words names ISO-NE, MISO, NYISO or SPP)
+  headline: RECORD HIGH
+  sentence (card.subtitle): onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil revenue: USD 5,461.2 on 2026-07-01, the highest monthly value of 79 held
+  callout: {"label": "The record", "before": {"period": "until now (2009-02-01)", "text": "USD 720.4"}, "after": {"period": "2026-07-01", "text": "USD 5,461.2"}, "unit": ""}
+  callout: {"label": "How far past it", "before": {"period": "margin", "text": "USD 4,740.8"}, "after": {"period": "in robust standard deviations", "text": "433.87"}, "unit": ""}
+  callout: {"label": "History held", "before": {"period": "first point", "text": "2003-01-01"}, "after": {"period": "points before this one", "text": "79"}, "unit": ""}
+  value: 5461.2 USD   strength: 433.8705
+  threshold: {"name": "record high", "value": 720.4, "statistic": "the highest monthly value of the held history", "config": {"record_min_points": 60, "record_stood_points": 24, "record_min_margin_sigmas": 0.5}}
+  compared: {"old_record": 720.4, "old_record_date": "2009-02-01", "stood_points": 49, "margin": 4740.8, "margin_sigmas": 433.8705, "sigma": 10.926761999999998}
+  history: {"first": "2003-01-01", "last": "2026-03-01", "points": 79, "years": 23.16}   note: ''
+  footnote: A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: onrr_revenue_monthly, series entity=onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil|variable=revenue|market=|node=Garfield, Oklahoma: Royalties, Oil, Oil|freq=P1M (source onrr:revenue_data). Statistic: the highest monthly value of the held history. History compared: 2003-01-01 to 2026-03-01, 79 observations, 23.2 years. Rule: record (record high); threshold crossed: USD 720.4; thresholds of warehouse/config/scanner.yaml: record_min_points = 60; record_stood_points = 24; record_min_margin_sigmas = 0.5. Sub-daily series are read by UTC day; the newest 2 days are not evaluated (they can still be revised). Method: docs/methods/automated_analysis_scanner.md.
+  full_card: null   publisher figure on the card: none
+--------------------------------------------------------------------------------------------------------------
+draft 3: id scan-record-5fcb8dd65838
+  rule: record   table: merchant_revenue_monthly   (coverage.csv: iso 'CAISO;ERCOT;ISO-NE;MISO;NYISO;SPP', interval 'P1M', license 'public', tier 'derived', derived 'yes')
+  table file in warehouse/output: yes, 2131544 bytes
+  series: {"entity": "ercot:HB_HUBAVG", "variable": "solar_hours", "market": "ercot_rtm", "node": "HB_HUBAVG", "freq": "P1M", "ba": "erco"}
+  entity: ercot:HB_HUBAVG   variable: solar_hours   geo: 'US-TX'   source: 'erw:merchant_revenue'
+  flagged date: 2026-11-01   window: ['2026-11-01', '2026-11-01']   direction: low   statistic: monthly value   scan date: 2026-12-06
+  held grid: no (nothing in the table, the key or the words names ISO-NE, MISO, NYISO or SPP)
+  headline: RECORD LOW
+  sentence (card.subtitle): ercot:HB_HUBAVG solar_hours (ercot_rtm), ba erco: 529.0 count on 2026-11-01, the lowest monthly value of 96 held
+  callout: {"label": "The record", "before": {"period": "until now (2019-02-01)", "text": "672.0 count"}, "after": {"period": "2026-11-01", "text": "529.0 count"}, "unit": ""}
+  callout: {"label": "How far past it", "before": {"period": "margin", "text": "-143.0 count"}, "after": {"period": "in robust standard deviations", "text": "96.45"}, "unit": ""}
+  callout: {"label": "History held", "before": {"period": "first point", "text": "2018-07-01"}, "after": {"period": "points before this one", "text": "96"}, "unit": ""}
+  value: 529.0 count   strength: 96.4522
+  threshold: {"name": "record low", "value": 672.0, "statistic": "the lowest monthly value of the held history", "config": {"record_min_points": 60, "record_stood_points": 24, "record_min_margin_sigmas": 0.5}}
+  compared: {"old_record": 672.0, "old_record_date": "2019-02-01", "stood_points": 93, "margin": -143.0, "margin_sigmas": 96.4522, "sigma": 1.4826}
+  history: {"first": "2018-07-01", "last": "2026-06-01", "points": 96, "years": 7.92}   note: ''
+  footnote: A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: merchant_revenue_monthly, series entity=ercot:HB_HUBAVG|variable=solar_hours|market=ercot_rtm|node=HB_HUBAVG|freq=P1M|ba=erco (source erw:merchant_revenue). Statistic: the lowest monthly value of the held history. History compared: 2018-07-01 to 2026-06-01, 96 observations, 7.9 years. Rule: record (record low); threshold crossed: 672.0 count; thresholds of warehouse/config/scanner.yaml: record_min_points = 60; record_stood_points = 24; record_min_margin_sigmas = 0.5. Sub-daily series are read by UTC day; the newest 2 days are not evaluated (they can still be revised). Method: docs/methods/automated_analysis_scanner.md.
+  full_card: null   publisher figure on the card: none
+--------------------------------------------------------------------------------------------------------------
+draft 4: id scan-record-ddc9b4044a39
+  rule: record   table: onrr_revenue_monthly   (coverage.csv: iso 'onrr', interval 'P1M', license 'public', tier 'source', derived 'no')
+  table file in warehouse/output: yes, 162547684 bytes
+  series: {"entity": "onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber", "variable": "revenue", "market": "", "node": "Eddy, New Mexico: Royalties, Oil, Inlet Scrubber", "freq": "P1M"}
+  entity: onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber   variable: revenue   geo: 'US-NM'   source: 'onrr:revenue_data'
+  flagged date: 2026-08-01   window: ['2026-08-01', '2026-08-01']   direction: high   statistic: monthly value   scan date: 2026-12-06
+  held grid: no (nothing in the table, the key or the words names ISO-NE, MISO, NYISO or SPP)
+  headline: RECORD HIGH
+  sentence (card.subtitle): onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber revenue: USD 987,691 on 2026-08-01, the highest monthly value of 136 held
+  callout: {"label": "The record", "before": {"period": "until now (2023-08-01)", "text": "USD 716,219"}, "after": {"period": "2026-08-01", "text": "USD 987,691"}, "unit": ""}
+  callout: {"label": "How far past it", "before": {"period": "margin", "text": "USD 271,472"}, "after": {"period": "in robust standard deviations", "text": "89.28"}, "unit": ""}
+  callout: {"label": "History held", "before": {"period": "first point", "text": "2014-03-01"}, "after": {"period": "points before this one", "text": "136"}, "unit": ""}
+  value: 987691.47 USD   strength: 89.276
+  threshold: {"name": "record high", "value": 716219.37, "statistic": "the highest monthly value of the held history", "config": {"record_min_points": 60, "record_stood_points": 24, "record_min_margin_sigmas": 0.5}}
+  compared: {"old_record": 716219.37, "old_record_date": "2023-08-01", "stood_points": 36, "margin": 271472.1, "margin_sigmas": 89.276, "sigma": 3040.820013}
+  history: {"first": "2014-03-01", "last": "2026-06-01", "points": 136, "years": 12.25}   note: ''
+  footnote: A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: onrr_revenue_monthly, series entity=onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber|variable=revenue|market=|node=Eddy, New Mexico: Royalties, Oil, Inlet Scrubber|freq=P1M (source onrr:revenue_data). Statistic: the highest monthly value of the held history. History compared: 2014-03-01 to 2026-06-01, 136 observations, 12.2 years. Rule: record (record high); threshold crossed: USD 716,219; thresholds of warehouse/config/scanner.yaml: record_min_points = 60; record_stood_points = 24; record_min_margin_sigmas = 0.5. Sub-daily series are read by UTC day; the newest 2 days are not evaluated (they can still be revised). Method: docs/methods/automated_analysis_scanner.md.
+  full_card: null   publisher figure on the card: none
+--------------------------------------------------------------------------------------------------------------
+draft 5: id scan-record-814e626fc703
+  rule: record   table: eurostat_gas_balance_monthly   (coverage.csv: iso 'eurostat', interval 'P1M', license 'public', tier 'source', derived 'no')
+  table file in warehouse/output: yes, 15528390 bytes
+  series: {"entity": "eurostat_gas_balance:AT", "variable": "statistical_differences", "market": "", "node": "AT natural gas STATDIFF", "freq": "P1M"}
+  entity: eurostat_gas_balance:AT   variable: statistical_differences   geo: 'AT'   source: 'eurostat:nrg_cb_gasm'
+  flagged date: 2026-09-01   window: ['2026-09-01', '2026-09-01']   direction: high   statistic: monthly value   scan date: 2026-12-06
+  held grid: no (nothing in the table, the key or the words names ISO-NE, MISO, NYISO or SPP)
+  headline: RECORD HIGH
+  sentence (card.subtitle): eurostat_gas_balance:AT statistical_differences: 3,937,542 MWh on 2026-09-01, the highest monthly value of 78 held
+  callout: {"label": "The record", "before": {"period": "until now (2023-02-01)", "text": "376,175 MWh"}, "after": {"period": "2026-09-01", "text": "3,937,542 MWh"}, "unit": ""}
+  callout: {"label": "How far past it", "before": {"period": "margin", "text": "3,561,367 MWh"}, "after": {"period": "in robust standard deviations", "text": "58.18"}, "unit": ""}
+  callout: {"label": "History held", "before": {"period": "first point", "text": "2020-01-01"}, "after": {"period": "points before this one", "text": "78"}, "unit": ""}
+  value: 3937541.944 MWh   strength: 58.183
+  threshold: {"name": "record high", "value": 376174.722, "statistic": "the highest monthly value of the held history", "config": {"record_min_points": 60, "record_stood_points": 24, "record_min_margin_sigmas": 0.5}}
+  compared: {"old_record": 376174.722, "old_record_date": "2023-02-01", "stood_points": 43, "margin": 3561367.222, "margin_sigmas": 58.183, "sigma": 61209.759244199995}
+  history: {"first": "2020-01-01", "last": "2026-06-01", "points": 78, "years": 6.41}   note: ''
+  footnote: A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: eurostat_gas_balance_monthly, series entity=eurostat_gas_balance:AT|variable=statistical_differences|market=|node=AT natural gas STATDIFF|freq=P1M (source eurostat:nrg_cb_gasm). Statistic: the highest monthly value of the held history. History compared: 2020-01-01 to 2026-06-01, 78 observations, 6.4 years. Rule: record (record high); threshold crossed: 376,175 MWh; thresholds of warehouse/config/scanner.yaml: record_min_points = 60; record_stood_points = 24; record_min_margin_sigmas = 0.5. Sub-daily series are read by UTC day; the newest 2 days are not evaluated (they can still be revised). Method: docs/methods/automated_analysis_scanner.md.
+  full_card: null   publisher figure on the card: none
+--------------------------------------------------------------------------------------------------------------
+draft 6: id scan-weekly-c1a617c7fd72
+  rule: weekly   table: ercot_hub_prices_daily   (coverage.csv: iso 'ERCOT', interval 'P1D', license 'public', tier 'derived', derived 'yes')
+  table file in warehouse/output: yes, 79639368 bytes
+  series: {"entity": "ercot:HB_BUSAVG", "variable": "da_hours_below_zero", "market": "ercot_dam", "node": "HB_BUSAVG", "freq": "P1D"}
+  entity: ercot:HB_BUSAVG   variable: da_hours_below_zero   geo: 'US-TX'   source: 'erw:ercot_hub_prices_daily'
+  flagged date: 2026-12-04   window: ['2026-11-21', '2026-12-04']   direction: high   statistic: the mean of the newest 7 days minus the mean of the 7 days before   scan date: 2026-12-06
+  held grid: no (nothing in the table, the key or the words names ISO-NE, MISO, NYISO or SPP)
+  headline: WEEKLY CHANGE OUTSIDE ITS FIVE-YEAR RANGE
+  sentence (card.subtitle): ercot:HB_BUSAVG da_hours_below_zero (ercot_dam): a weekly change of 1.57 count to 2026-12-04, outside its range since 2021-12-04
+  callout: {"label": "The two weeks", "before": {"period": "the 7 days before", "text": "0.0000 count"}, "after": {"period": "the 7 days to 2026-12-04", "text": "1.57 count"}, "unit": ""}
+  callout: {"label": "The change against its range", "before": {"period": "largest rise before (2026-03-22)", "text": "1.00 count"}, "after": {"period": "this change", "text": "1.57 count"}, "unit": ""}
+  callout: {"label": "History compared", "before": {"period": "since", "text": "2021-12-04"}, "after": {"period": "weekly changes", "text": "1,801"}, "unit": ""}
+  value: 1.5714285714285714 count   strength: 3.4564
+  threshold: {"name": "the 5-year range of the weekly change", "value": 1.0, "statistic": "the mean of the newest 7 days minus the mean of the 7 days before", "config": {"weekly_range_years": 5, "weekly_min_years": 3, "weekly_min_days": 6, "weekly_min_excess_share": 0.1}}
+  compared: {"change": 1.5714285714285714, "range_low": -1.5714285714285714, "range_high": 1.0, "range_low_date": "2026-03-07", "range_high_date": "2026-03-22", "range_points": 1801, "range_first": "2021-12-04", "week_mean": 1.5714285714285714, "week_before_mean": 0.0}
+  history: {"first": "2021-12-04", "last": "2026-11-14", "points": 1801, "years": 4.94}   note: ''
+  footnote: A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: ercot_hub_prices_daily, series entity=ercot:HB_BUSAVG|variable=da_hours_below_zero|market=ercot_dam|node=HB_BUSAVG|freq=P1D (source erw:ercot_hub_prices_daily). Statistic: the mean of the newest 7 days minus the mean of the 7 days before. History compared: 2021-12-04 to 2026-11-14, 1,801 observations, 4.9 years. Rule: weekly (the 5-year range of the weekly change); threshold crossed: 1.00 count; thresholds of warehouse/config/scanner.yaml: weekly_range_years = 5; weekly_min_years = 3; weekly_min_days = 6; weekly_min_excess_share = 0.1. Sub-daily series are read by UTC day; the newest 2 days are not evaluated (they can still be revised). Method: docs/methods/automated_analysis_scanner.md.
+  full_card: null   publisher figure on the card: none
+
+drafts by rule: {'record': 5, 'weekly': 1}  by table: {'onrr_revenue_monthly': 3, 'merchant_revenue_monthly': 1, 'eurostat_gas_balance_monthly': 1, 'ercot_hub_prices_daily': 1}
+each draft is a flag of flags.json marked draft: True
+the day's flags by strength, first 14 (the caps of scanner.yaml: 12 a day, 3 a table, 5 a rule, 1 an entity and rule):
+  strength 552.5288  record  onrr_revenue_monthly  draft=True  date 2026-08-01
+  strength 433.8705  record  onrr_revenue_monthly  draft=True  date 2026-07-01
+  strength 96.4522  record  merchant_revenue_monthly  draft=True  date 2026-11-01
+  strength 89.276  record  onrr_revenue_monthly  draft=True  date 2026-08-01
+  strength 63.3311  record  onrr_revenue_monthly  draft=False  date 2026-08-01
+  strength 58.183  record  eurostat_gas_balance_monthly  draft=True  date 2026-09-01
+  strength 36.1314  record  onrr_revenue_monthly  draft=False  date 2026-07-01
+  strength 35.786  record  onrr_revenue_monthly  draft=False  date 2026-07-01
+  strength 34.8381  record  eurostat_crude_imports_monthly  draft=False  date 2026-08-01
+  strength 21.3933  record  eia_gas_trade_monthly  draft=False  date 2026-09-01
+  strength 19.2984  record  onrr_revenue_monthly  draft=False  date 2026-08-01
+  strength 13.8271  record  eia_petroleum_stocks_state_monthly  draft=False  date 2026-07-01
+  strength 11.4571  record  eurostat_gas_imports_monthly  draft=False  date 2026-09-01
+  strength 10.6333  record  eia_state_generation_monthly  draft=False  date 2026-09-01
+first held day on which each draft's id appears in a drafts.json:
+  scan-record-6e2a43b7de22 (onrr_revenue_monthly, 2026-08-01): first 2026-10-23, in drafts.json on 44 of 56 days
+  scan-record-0e43863943af (onrr_revenue_monthly, 2026-07-01): first 2026-10-23, in drafts.json on 44 of 56 days
+  scan-record-5fcb8dd65838 (merchant_revenue_monthly, 2026-11-01): first 2026-12-02, in drafts.json on 5 of 56 days
+  scan-record-ddc9b4044a39 (onrr_revenue_monthly, 2026-08-01): first 2026-10-23, in drafts.json on 43 of 56 days
+  scan-record-814e626fc703 (eurostat_gas_balance_monthly, 2026-09-01): first 2026-10-24, in drafts.json on 29 of 56 days
+  scan-weekly-c1a617c7fd72 (ercot_hub_prices_daily, 2026-12-04): first 2026-12-06, in drafts.json on 1 of 56 days
+
+==============================================================================================================
+PART 6: the daily chart's candidates of 2026-12-06 (C:/Users/Shared/Documents/erw/runs/scanner\2026-12-06\daily_chart.json)
+keys of the file: ['day', 'computed_at', 'scanner_version', 'candidates']; day 2026-12-06, computed_at 2026-12-06T16:38:48Z; candidates 36: {'scanner': 25, 'watch': 11}
+keys of a scanner candidate: ['source', 'key', 'rank', 'fact', 'table', 'series_key', 'flag', 'card']
+keys of a watch candidate: ['source', 'key', 'fact', 'table', 'series_key', 'score', 'z', 'period', 'card', 'rank']
+the day's flags: 203; in a table a chart may read (coverage public, not 'license needed' in license_status.csv, iso not ('nyiso', 'spp')) and not a held series: 200; left out by table: {'merchant_revenue_monthly': 2, 'clean_energy_summary': 1}
+the first 25 by the rule's rank become candidates; the file holds 25; same ids in the same order as my copy of the rule: True
+so the scanner candidates are 25 of 200 eligible flags of 203 raised; 175 eligible flags are below the cut
+Digest chart records in C:/Users/Shared/Documents/erw/docs/digest/charts: 13 keys shown (not proofs), the newest record 2026-12-04; held.json: 49 keys, 49 held before 2026-12-06
+
+the candidates, in the file's order (a held grid's fact is not printed; watch facts are the watch list's own sentences):
+  rank source  rule    strength/score  table                                   readable  past cap 50  under floor 1.5  record jump  shown before  key
+  1  scanner  record  552.5288  onrr_revenue_monthly  False  True  False  1634%  2026-11-06  scan-record-6e2a43b7de22
+        fact: onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -29,834 in August 2026, the lowest monthly value held since August 2010. The record until now was USD -1,720.2, in January 2022.
+  2  scanner  record  433.8705  onrr_revenue_monthly  False  True  False  658%  no  scan-record-0e43863943af
+        fact: onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil revenue: USD 5,461.2 in July 2026, the highest monthly value held since January 2003. The record until now was USD 720.4, in February 2009.
+  3  scanner  record  89.276  onrr_revenue_monthly  False  True  False  38%  no  scan-record-ddc9b4044a39
+        fact: onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber revenue: USD 987,691 in August 2026, the highest monthly value held since March 2014. The record until now was USD 716,219, in August 2023.
+  4  scanner  record  63.3311  onrr_revenue_monthly  False  True  False  866%  no  scan-record-1866f27ef040
+        fact: onrr_revenue:federal:onshore:56043_washakie:royalties:oil_gas:gas:unprocessed_gas revenue: USD -174,643 in August 2026, the lowest monthly value held since January 2005. The record until now was USD -18,084, in November 2013.
+  5  scanner  record  58.183  eurostat_gas_balance_monthly  False  True  False  947%  no  scan-record-814e626fc703
+        fact: eurostat_gas_balance:AT statistical_differences: 3,937,542 MWh in September 2026, the highest monthly value held since January 2020. The record until now was 376,175 MWh, in February 2023.
+  6  scanner  record  36.1314  onrr_revenue_monthly  False  False  False  98%  no  scan-record-dd1846b47741
+        fact: onrr_revenue:federal:onshore:35025_lea:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -55,775,828 in July 2026, the lowest monthly value held since January 2003. The record until now was USD -28,216,197, in March 2023.
+  7  scanner  record  35.786  onrr_revenue_monthly  False  False  False  78%  no  scan-record-631a46066fb2
+        fact: onrr_revenue:federal:onshore:38053_mckenzie:bonus:oil_gas:oil_gas_pre_production:none revenue: USD 47,575,506 in July 2026, the highest monthly value held since January 2003. The record until now was USD 26,724,350, in September 2013.
+  8  scanner  record  34.8381  eurostat_crude_imports_monthly  False  False  False  355%  no  scan-record-c5301cbcf246
+        fact: eurostat_crude_imp:BE:OM imports: 111,500 t in August 2026, the highest monthly value held since January 2016. The record until now was 24,500 t, in June 2023.
+  9  scanner  record  21.3933  eia_gas_trade_monthly  False  False  False  140% waits  no  scan-record-da832520dda2
+        fact: eia:N9102MX2 import_volume: 2,308.0 MMcf in September 2026, the highest monthly value held since January 2015. The record until now was 960.0 MMcf, in July 2018.
+  10  scanner  record  19.2984  onrr_revenue_monthly  False  False  False  183950%  no  scan-record-5c2546cca358
+        fact: onrr_revenue:federal:onshore:38023_divide:royalties:oil_gas:gas:pipeline_fuel_loss revenue: USD -441.2 in August 2026, the lowest monthly value held since January 2020. The record until now was USD 0.2400, in December 2020.
+  11  scanner  record  13.8271  eia_petroleum_stocks_state_monthly  False  False  False  207%  no  scan-record-9ae3c418d640
+        fact: eia_petroleum_stocks_state:E_EPOBGC0_STR_SCT_MBBL stocks_refineries_terminals_gas_plants: 304.0 kbbl in July 2026, the highest monthly value held since May 2017. The record until now was 99.00 kbbl, in November 2018.
+  12  scanner  record  11.4571  eurostat_gas_imports_monthly  False  False  False  73%  no  scan-record-83124e413737
+        fact: eurostat_gas_imports:IT:G3000:SI imports: 703,739 MWh in September 2026, the highest monthly value held since July 2015. The record until now was 407,226 MWh, in August 2026. Before the months new in this scan, the record was 222,222 MWh, in December 2017.
+  13  scanner  record  10.6333  eia_state_generation_monthly  True  False  False  559%  2026-12-01  scan-record-3fcd8574141e
+        fact: Net generation from wind in Rhode Island: 166,608 MWh in September 2026, the highest monthly value held since January 2010. The record until now was 25,293 MWh, in December 2022.
+  14  scanner  record  9.3895  onrr_revenue_monthly  False  False  False  46%  no  scan-record-6db88727a0a0
+        fact: onrr_revenue:federal:onshore:22085_sabine:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -1,974.5 in August 2026, the lowest monthly value held since February 2014. The record until now was USD -1,357.0, in May 2023.
+  15  scanner  record  7.5608  eurostat_gas_imports_monthly  False  False  False  164%  no  scan-record-dffebc9da8ac
+        fact: eurostat_gas_imports:NO:G3000:SE imports: 40,616 MWh in July 2026, the highest monthly value held since June 2021. The record until now was 15,379 MWh, in February 2022.
+  16  scanner  record  6.2454  onrr_revenue_monthly  False  False  False  5%  no  scan-record-b8c18a7ad3ed
+        fact: onrr_revenue:federal:onshore:40045_ellis:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD 165,543 in July 2026, the highest monthly value held since January 2003. The record until now was USD 158,110, in August 2013.
+  17  scanner  record  6.223  onrr_revenue_monthly  False  False  False  72%  no  scan-record-471057df956d
+        fact: onrr_revenue:federal:onshore:49047_uintah:rents:oil_gas:oil_gas_pre_production:none revenue: USD 407,768 in July 2026, the highest monthly value held since January 2003. The record until now was USD 237,673, in June 2003.
+  18  scanner  record  5.6658  eurostat_crude_imports_monthly  False  False  False  18%  no  scan-record-57e3aa97291c
+        fact: eurostat_crude_imp:DE:BR imports: 288,170 t in August 2026, the highest monthly value held since January 2016. The record until now was 244,229 t, in December 2023.
+  19  scanner  record  5.5983  eia_petroleum_stocks_state_monthly  False  False  False  160%  no  scan-record-46c289da4589
+        fact: eia_petroleum_stocks_state:E_EPOBGC0_STR_SRI_MBBL stocks_refineries_terminals_gas_plants: 135.0 kbbl in July 2026, the highest monthly value held since February 2021. The record until now was 52.00 kbbl, in September 2023.
+  20  scanner  record  5.4138  eurostat_gas_balance_monthly  False  False  False  100%  no  scan-record-3ce24ced948d
+        fact: eurostat_gas_balance:ES imports: 0.0000 MWh in August 2026, the lowest monthly value held since January 2015. The record until now was 23,264,167 MWh, in April 2020.
+  21  scanner  record  4.9211  eurostat_oil_monthly  False  False  False  61%  no  scan-record-8e355f61727f
+        fact: eurostat_oil:IE:O4661XR5230B flow:STATDIFF: 14,577 t in July 2026, the highest monthly value held since December 2019. The record until now was 9,032.0 t, in January 2023.
+  22  scanner  record  held grid  interchange_pair_monthly  False  False  False  held grid  no  scan-record-e49d75a2bb61
+        fact: HELD GRID (entity=eia930:MISO-SWPP; words of the text): not printed
+  23  scanner  record  4.3921  eia_petroleum_exports_by_destination  False  False  False  75%  no  scan-record-637bb0a0e27a
+        fact: eia_petroleum_exports:NUS-NDR:EPLLPA exports: 3,243.0 kbbl in July 2026, the highest monthly value held since January 2015. The record until now was 1,856.0 kbbl, in December 2020.
+  24  scanner  record  4.0469  eia_petroleum_exports_by_destination  False  False  False  75%  no  scan-record-c042c99bf3cf
+        fact: eia_petroleum_exports:NUS-NDR:EPLLPA exports_per_day: 105.0 kbbl/d in July 2026, the highest monthly value held since January 2015. The record until now was 60.00 kbbl/d, in December 2020.
+  25  scanner  record  4.011  eia861m_utility_sales_monthly  False  False  False  8%  2026-10-22  scan-record-5490aa78dbc9
+        fact: eia861m:4911:NE industrial_sales: 87,866 MWh in July 2026, the highest monthly value held since January 2017. The record until now was 81,361 MWh, in August 2023.
+  1  watch  -  91.7  storage_buildout_monthly  True  -  -  -  2026-12-02  watch|watch_storage_buildout_ercot|2026-09
+        fact: ERCOT operating battery storage: 19,194.6 MW in September 2026, up 990.1 from 18,204.5 in August 2026. Of the 36 month-to-month moves before it, 3 were as large.
+  2  watch  -  91.7  eia_retail_sales_monthly  True  -  -  -  2026-12-04  watch|watch_retail_sales|2026-08
+        fact: US retail electricity sales: 412,568,374 MWh in August 2026, up 18,149,509 from 394,418,865 a year earlier. Of the 36 year-over-year moves before it, 3 were as large.
+  3  watch  -  77.8  eia_retail_electricity_prices  True  -  -  -  no  watch|watch_retail_price|2026-08
+        fact: US average retail electricity price: 148.7 USD/MWh in August 2026, up 7.2 from 141.5 a year earlier. Of the 36 year-over-year moves before it, 8 were as large.
+  4  watch  -  72.2  storage_buildout_monthly  True  -  -  -  no  watch|watch_storage_buildout|2026-09
+        fact: US operating battery storage: 56,120.7 MW in September 2026, up 1,511.7 from 54,609 in August 2026. Of the 36 month-to-month moves before it, 10 were as large.
+  5  watch  -  47.2  iso_curtailment_monthly  True  -  -  -  no  watch|watch_curtailment_caiso|2026-10
+        fact: California wind and solar curtailed: 182,465 MWh in October 2026, down 73,937.4 from 256,403 a year earlier. Of the 36 year-over-year moves before it, 19 were as large.
+  6  watch  -  44.4  eia_crude_imports_by_country  True  -  -  -  no  watch|watch_crude_imports|2026-08
+        fact: US crude oil imports: 6,594 kbbl/d in August 2026, up 311 from 6,283 a year earlier. Of the 36 year-over-year moves before it, 20 were as large.
+  7  watch  -  38.9  shoulder_hours_monthly  True  -  -  -  no  watch|watch_shoulder_ercot|2026-09
+        fact: Texas shoulder hours needed: 3.35 hours in September 2026, down 1.81 from 5.16 a year earlier. Of the 36 year-over-year moves before it, 22 were as large.
+  8  watch  -  28.6  shoulder_hours_monthly  True  -  -  -  no  watch|watch_shoulder_caiso|2026-09
+        fact: California shoulder hours needed: 3.81 hours in September 2026, down 0.23 from 4.04 in August 2026. Of the 14 month-to-month moves before it, 10 were as large.
+  9  watch  -  27.8  state_generation_mix_monthly  True  -  -  -  no  watch|watch_us_solar_share|2026-08
+        fact: Utility-scale solar's share of US net generation: 8.64 percent in August 2026, up 0.92 from 7.72 a year earlier. Of the 36 year-over-year moves before it, 26 were as large.
+  10  watch  -  19.4  state_generation_mix_monthly  True  -  -  -  no  watch|watch_us_gas_share|2026-08
+        fact: Natural gas's share of US net generation: 46.69 percent in August 2026, up 0.67 from 46.02 a year earlier. Of the 36 year-over-year moves before it, 29 were as large.
+  11  watch  -  16.7  battery_stack_monthly  True  -  -  -  no  watch|watch_battery_model_ercot|2026-09
+        fact: Modelled revenue of a 2-hour battery at the ERCOT hub average: 4,889.06 USD/MW in September 2026, up 1,023.15 from 3,865.91 a year earlier. Of the 36 year-over-year moves before it, 30 were as large.
+
+scanner candidates: 25; with a plain name (readable): 1; past the cap of 50 among the readable: 0; under the floor of 1.5: 0; readable, under the cap and over the floor: 1
+   passes the three filters: rank 13 scan-record-3fcd8574141e eia_state_generation_monthly; shown before: 2026-12-01; record jump 559 percent; held before 2026-12-06: True
+watch candidates: 11; readable: 11; shown before: 2; readable and not shown before: [(3, 'watch|watch_retail_price|2026-08', 77.8), (4, 'watch|watch_storage_buildout|2026-09', 72.2), (5, 'watch|watch_curtailment_caiso|2026-10', 47.2), (6, 'watch|watch_crude_imports|2026-08', 44.4), (7, 'watch|watch_shoulder_ercot|2026-09', 38.9), (8, 'watch|watch_shoulder_caiso|2026-09', 28.6), (9, 'watch|watch_us_solar_share|2026-08', 27.8), (10, 'watch|watch_us_gas_share|2026-08', 19.4), (11, 'watch|watch_battery_model_ercot|2026-09', 16.7)]
+
+rank 1 of the file: scan-record-6e2a43b7de22 onrr_revenue_monthly rule record strength 552.5288 readable False past the cap True
+
+my copy of the rule choose(), WITHOUT the day's stories (relevance) and WITHOUT the dismissed drafts (both are not on this disk for this day):
+  no scanner flag is left (1 pass the filters, 1 of them shown before, 0 held a day by the record guard); the watch list's first readable change not shown before:
+  watch rank 3 key watch|watch_retail_price|2026-08 table eia_retail_electricity_prices score 77.8
+  fact: US average retail electricity price: 148.7 USD/MWh in August 2026, up 7.2 from 141.5 a year earlier. Of the 36 year-over-year moves before it, 8 were as large.
+  watch candidates with a score at or above this one's: 3 of 11
+
+what the Digests on disk record (docs/digest/charts/<date>.json), the last five:
+  2026-11-30.json: source watch, key watch|watch_retail_sales|2026-09, table eia_retail_sales_monthly, proof False
+      why: all 1 of the scanner's flags were shown before or held: the watch list's largest change of the latest period not shown before (rank 1, larger than 100.0 percent of its own earlier changes); 1 record(s) more than 25 percent past the old one held a day by the guard; 24 candidate(s) whose series has no plain name passed over
+      candidates_from: the scan of 2026-11-30 (computed 2026-11-30T03:04:27+00:00)
+      numbers: score 100.0, earlier 36, as_large 0; relevance null
+  2026-12-01.json: source scanner, key scan-record-3fcd8574141e, table eia_state_generation_monthly, proof False
+      why: the strongest of the scanner's 1 flag(s) of the day that no Digest has shown (rank 12; rule record, strength 10.6333); 24 candidate(s) whose series has no plain name passed over
+      candidates_from: the scan of 2026-12-01 (computed 2026-12-01T05:20:31+00:00)
+      numbers: score None, earlier None, as_large None; relevance null
+  2026-12-02.json: source watch, key watch|watch_storage_buildout_ercot|2026-09, table storage_buildout_monthly, proof False
+      why: all 1 of the scanner's flags were shown before or held: the watch list's largest change of the latest period not shown before (rank 1, larger than 91.7 percent of its own earlier changes); 24 candidate(s) whose series has no plain name passed over
+      candidates_from: the scan of 2026-12-01 (computed 2026-12-01T17:40:11+00:00): the scan of 2026-12-02 was not there after 0 seconds
+      numbers: score 91.7, earlier 36, as_large 3; relevance null
+  2026-12-03.json: source watch, key watch|watch_gasoline_retail|2026-11-23 to 2026-11-29, table eia_retail_fuel_prices, proof False
+      why: all 1 of the scanner's flags were shown before or held: the watch list's largest change of the latest period not shown before (rank 2, larger than 94.2 percent of its own earlier changes); 24 candidate(s) whose series has no plain name passed over
+      candidates_from: the scan of 2026-12-03 (computed 2026-12-03T03:11:37+00:00)
+      numbers: score 94.2, earlier 104, as_large 6; relevance null
+  2026-12-04.json: source watch, key watch|watch_retail_sales|2026-08, table eia_retail_sales_monthly, proof False
+      why: all 1 of the scanner's flags were shown before or held: the watch list's largest change of the latest period not shown before (rank 2, larger than 91.7 percent of its own earlier changes); 24 candidate(s) whose series has no plain name passed over
+      candidates_from: the scan of 2026-12-03 (computed 2026-12-03T17:19:40+00:00): the scan of 2026-12-04 was not there after 0 seconds
+      numbers: score 91.7, earlier 36, as_large 3; relevance null
+
+the watch candidates' scores of the latest day (the share of the measure's own earlier changes that the newest exceeds):
+   [91.7, 91.7, 77.8, 72.2, 47.2, 44.4, 38.9, 28.6, 27.8, 19.4, 16.7]
+daily_chart.json held on 54 of 56 days; candidates a day over the last 7 days held: [('2026-11-30', 36), ('2026-12-01', 36), ('2026-12-02', 36), ('2026-12-03', 36), ('2026-12-04', 36), ('2026-12-05', 37), ('2026-12-06', 36)]

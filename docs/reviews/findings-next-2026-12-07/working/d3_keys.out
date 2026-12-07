@@ -1,0 +1,555 @@
+days held: 56, first 2026-10-11, last 2026-12-06
+====================================================================================================
+2026-10-11/flags.json: 22071 bytes
+list, 15 items
+  first item:
+    dict, 23 keys
+      id: str = 'scan-spike-4c52d4239fe9'
+      flag_key: str = 'spike|caiso_as_prices|entity=caiso:AS_CAISO_EXP|variable=as_price_dam_nr|market=caiso_dam|node=AS_CAISO_EXP|fr'
+      rule: str = 'spike'
+      table: str = 'caiso_as_prices'
+      series:
+        dict, 5 keys
+          entity: str = 'caiso:AS_CAISO_EXP'
+          variable: str = 'as_price_dam_nr'
+          market: str = 'caiso_dam'
+          node: str = 'AS_CAISO_EXP'
+          freq: str = 'PT1H'
+      series_key: str = 'entity=caiso:AS_CAISO_EXP|variable=as_price_dam_nr|market=caiso_dam|node=AS_CAISO_EXP|freq=PT1H'
+      label: str = 'caiso:AS_CAISO_EXP as_price_dam_nr (caiso_dam)'
+      date: str = '2026-10-06'
+      value: float = '20.645565833333333'
+      unit: str = 'USD/MW-hour'
+      geo: str = 'US-CA'
+      statistic: str = 'daily mean'
+      direction: str = 'high'
+      threshold:
+        dict, 4 keys
+          name: str = '2 times the 99th percentile of the prior 3 years'
+          value: float = '15.956779400000151'
+          statistic: str = "the daily mean against the 99th percentile of the series' daily means in the prior 3 years"
+          config:
+            dict, 5 keys
+              keys: ['spike_multiple', 'spike_percentile', 'spike_history_years', 'spike_min_points', 'spike_max_negative_share']
+      compared:
+        dict, 5 keys
+          percentile_value: float = '7.978389700000076'
+          median: float = '0.6077966666666667'
+          multiple_of_percentile: float = '2.5877'
+          prior_points: int = '755'
+          prior_max: float = '48.31822541666667'
+      history:
+        dict, 4 keys
+          first: str = '2024-09-02'
+          last: str = '2026-09-30'
+          points: int = '755'
+          years: float = '2.08'
+      strength: float = '27.3363'
+      source: str = 'caiso:PRC_AS'
+      note: str = ''
+      scanner_version: str = '1.1.0'
+      scan_date: str = '2026-10-11'
+      window:
+        list, 2 items
+          first item:
+            str = '2026-10-06'
+      draft: bool = 'True'
+====================================================================================================
+2026-10-11/suppressed.json: 33806 bytes
+list, 23 items
+  first item:
+    dict, 23 keys
+      id: str = 'scan-record-6b33db2e185d'
+      flag_key: str = 'record|ba_supply_monthly|entity=eia930:MISO|variable=demand_all_days_mwh|market=|node=|freq=P1M|ba=miso|x_to_b'
+      rule: str = 'record'
+      table: str = 'ba_supply_monthly'
+      series:
+        dict, 7 keys
+          entity: str = 'eia930:MISO'
+          variable: str = 'demand_all_days_mwh'
+          market: str = ''
+          node: str = ''
+          freq: str = 'P1M'
+          ba: str = 'miso'
+          x_to_ba: str = ''
+      series_key: str = 'entity=eia930:MISO|variable=demand_all_days_mwh|market=|node=|freq=P1M|ba=miso|x_to_ba='
+      label: str = 'eia930:MISO demand_all_days_mwh, ba miso'
+      date: str = '2026-07-01'
+      value: float = '69227411.0'
+      unit: str = 'MWh'
+      geo: str = ''
+      statistic: str = 'monthly value'
+      direction: str = 'high'
+      threshold:
+        dict, 4 keys
+          name: str = 'record high'
+          value: float = '64270158.0'
+          statistic: str = 'the highest monthly value of the held history'
+          config:
+            dict, 3 keys
+              keys: ['record_min_points', 'record_stood_points', 'record_min_margin_sigmas']
+      compared:
+        dict, 6 keys
+          old_record: float = '64270158.0'
+          old_record_date: str = '2020-07-01'
+          stood_points: int = '72'
+          margin: float = '4957253.0'
+          margin_sigmas: float = '1.1386'
+          sigma: float = '4353840.225'
+      history:
+        dict, 4 keys
+          first: str = '2019-01-01'
+          last: str = '2026-05-01'
+          points: int = '89'
+          years: float = '7.33'
+      strength: float = '1.1386'
+      source: str = 'erw:ba_supply'
+      note: str = ''
+      scanner_version: str = '1.1.0'
+      scan_date: str = '2026-10-11'
+      window:
+        list, 2 items
+          first item:
+            str = '2026-07-01'
+      suppressed_by: str = 'data_fault:eia930_interchange_impossible_pair_days'
+====================================================================================================
+2026-10-11/drafts.json: 103856 bytes
+list, 7 items
+  first item:
+    dict, 11 keys
+      id: str = 'scan-spike-4c52d4239fe9'
+      flag_key: str = 'spike|caiso_as_prices|entity=caiso:AS_CAISO_EXP|variable=as_price_dam_nr|market=caiso_dam|node=AS_CAISO_EXP|fr'
+      rule: str = 'spike'
+      table_name: str = 'caiso_as_prices'
+      series_key: str = 'entity=caiso:AS_CAISO_EXP|variable=as_price_dam_nr|market=caiso_dam|node=AS_CAISO_EXP|freq=PT1H'
+      flag_date: str = '2026-10-06'
+      value: float = '20.645565833333333'
+      strength: float = '27.3363'
+      scanner_version: str = '1.1.0'
+      flag:
+        dict, 22 keys
+          id: str = 'scan-spike-4c52d4239fe9'
+          flag_key: str = 'spike|caiso_as_prices|entity=caiso:AS_CAISO_EXP|variable=as_price_dam_nr|market=caiso_dam|node=AS_CAISO_EXP|fr'
+          rule: str = 'spike'
+          table: str = 'caiso_as_prices'
+          series:
+            dict, 5 keys
+              keys: ['entity', 'variable', 'market', 'node', 'freq']
+          series_key: str = 'entity=caiso:AS_CAISO_EXP|variable=as_price_dam_nr|market=caiso_dam|node=AS_CAISO_EXP|freq=PT1H'
+          label: str = 'caiso:AS_CAISO_EXP as_price_dam_nr (caiso_dam)'
+          date: str = '2026-10-06'
+          value: float = '20.645565833333333'
+          unit: str = 'USD/MW-hour'
+          geo: str = 'US-CA'
+          statistic: str = 'daily mean'
+          direction: str = 'high'
+          threshold:
+            dict, 4 keys
+              keys: ['name', 'value', 'statistic', 'config']
+          compared:
+            dict, 5 keys
+              keys: ['percentile_value', 'median', 'multiple_of_percentile', 'prior_points', 'prior_max']
+          history:
+            dict, 4 keys
+              keys: ['first', 'last', 'points', 'years']
+          strength: float = '27.3363'
+          source: str = 'caiso:PRC_AS'
+          note: str = ''
+          scanner_version: str = '1.1.0'
+          scan_date: str = '2026-10-11'
+          window:
+            list, 2 items
+              first item:
+                str = '2026-10-06'
+      card:
+        dict, 18 keys
+          id: str = 'scanner_flag'
+          card_id: str = 'scan-spike-4c52d4239fe9'
+          title: str = 'SPIKE BEYOND ITS OWN HISTORY'
+          kind: str = 'visual'
+          subtitle: str = 'caiso:AS_CAISO_EXP as_price_dam_nr (caiso_dam): USD 20.65 per MW-hour on 2026-10-06, 2.6 times the 99th percen'
+          draft: bool = 'True'
+          params:
+            dict, 3 keys
+              keys: ['rule', 'table', 'date']
+          inputs_words:
+            dict, 2 keys
+              keys: ['table', 'flagged']
+          chart:
+            dict, 8 keys
+              keys: ['kind', 'x', 'x_label', 'series', 'mark', 'y_left_label', 'decimals', 'ref_lines']
+          callouts:
+            list, 3 items
+              first item:
+                dict, 4 keys
+                  keys: ['label', 'before', 'after', 'unit']
+          why: str = ''
+          footnote: str = 'A draft raised by the scanner, version 1.1.0, on its run of 2026-10-11; not reviewed. Data: caiso_as_prices, s'
+          numbers:
+            dict, 10 keys
+              keys: ['value', 'threshold', 'history_points', 'history_years', 'strength', 'percentile_value', 'median', 'multiple_of_percentile', 'prior_points', 'prior_max']
+          source_line: str = 'Source: ERW table caiso_as_prices (caiso:PRC_AS). Found by the scanner.'
+          tables:
+            list, 1 items
+              first item:
+                str = 'caiso_as_prices'
+          computed_at: str = '2026-10-11T17:27:02Z'
+          method: str = 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_scanner.md'
+          scanner:
+            dict, 6 keys
+              keys: ['version', 'rule', 'date', 'flag_id', 'strength', 'full_card']
+====================================================================================================
+2026-10-11/scan_summary.json: 18722 bytes
+dict, 26 keys
+  scanner_version: str = '1.1.0'
+  scan_date: str = '2026-10-11'
+  in_dir: str = 'C:\\Users\\Shared\\Documents\\erw\\warehouse\\output'
+  tables_scanned: int = '117'
+  tables:
+    list, 117 items
+      first item:
+        dict, 5 keys
+          keys: ['table', 'series', 'scanned', 'flags', 'seconds']
+  not_scanned:
+    list, 19 items
+      first item:
+        dict, 2 keys
+          keys: ['table', 'reason']
+  public_tables_not_series:
+    list, 28 items
+      first item:
+        str = 'caiso_grid_emergencies'
+  repeats_of_a_source_table: int = '2'
+  series_seen: int = '36859'
+  series_scanned: int = '6813'
+  stale: int = '7304'
+  too_short: int = '20503'
+  unit_change: int = '0'
+  key_incomplete: int = '2'
+  source_change: int = '173'
+  no_grain: int = '2098'
+  paused: int = '139'
+  pairs_tested: int = '105'
+  no_grain_tables:
+    dict, 4 keys
+      ai_power_regions: int = '187'
+      census_metro_population: int = '1650'
+      noaa_grid_weather_stations: int = '245'
+      noaa_isd_hourly: int = '16'
+  repeats_by_lineage:
+    list, 3 items
+      first item:
+        dict, 9 keys
+          keys: ['id', 'table', 'label', 'date', 'rule', 'value', 'repeat_of', 'repeat_of_table', 'repeat_of_label']
+  flags_raised: int = '15'
+  flags_suppressed_by_known_faults: int = '23'
+  drafts: int = '7'
+  by_rule:
+    dict, 5 keys
+      record: int = '11'
+      negative: int = '0'
+      spike: int = '3'
+      weekly: int = '1'
+      pair: int = '0'
+  seconds: float = '112.9'
+  computed_at: str = '2026-10-11T17:27:02Z'
+====================================================================================================
+2026-10-11/daily_chart.json: NOT HELD
+====================================================================================================
+2026-12-06/flags.json: 313120 bytes
+list, 203 items
+  first item:
+    dict, 23 keys
+      id: str = 'scan-record-6e2a43b7de22'
+      flag_key: str = 'record|onrr_revenue_monthly|entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas'
+      rule: str = 'record'
+      table: str = 'onrr_revenue_monthly'
+      series:
+        dict, 5 keys
+          entity: str = 'onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none'
+          variable: str = 'revenue'
+          market: str = ''
+          node: str = 'Red River, Louisiana: Other revenues, Oil & gas (pre-production)'
+          freq: str = 'P1M'
+      series_key: str = 'entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none|variabl'
+      label: str = 'onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none revenue'
+      date: str = '2026-08-01'
+      value: float = '-29834.4'
+      unit: str = 'USD'
+      geo: str = 'US-LA'
+      statistic: str = 'monthly value'
+      direction: str = 'low'
+      threshold:
+        dict, 4 keys
+          name: str = 'record low'
+          value: float = '-1720.17'
+          statistic: str = 'the lowest monthly value of the held history'
+          config:
+            dict, 3 keys
+              keys: ['record_min_points', 'record_stood_points', 'record_min_margin_sigmas']
+      compared:
+        dict, 6 keys
+          old_record: float = '-1720.17'
+          old_record_date: str = '2022-01-01'
+          stood_points: int = '48'
+          margin: float = '-28114.230000000003'
+          margin_sigmas: float = '552.5288'
+          sigma: float = '50.882832'
+      history:
+        dict, 4 keys
+          first: str = '2010-08-01'
+          last: str = '2026-05-01'
+          points: int = '127'
+          years: float = '15.75'
+      strength: float = '552.5288'
+      source: str = 'onrr:revenue_data'
+      note: str = ''
+      scanner_version: str = '1.1.0'
+      scan_date: str = '2026-12-06'
+      window:
+        list, 2 items
+          first item:
+            str = '2026-08-01'
+      draft: bool = 'True'
+====================================================================================================
+2026-12-06/suppressed.json: 26463 bytes
+list, 18 items
+  first item:
+    dict, 23 keys
+      id: str = 'scan-record-6b33db2e185d'
+      flag_key: str = 'record|ba_supply_monthly|entity=eia930:MISO|variable=demand_all_days_mwh|market=|node=|freq=P1M|ba=miso|x_to_b'
+      rule: str = 'record'
+      table: str = 'ba_supply_monthly'
+      series:
+        dict, 7 keys
+          entity: str = 'eia930:MISO'
+          variable: str = 'demand_all_days_mwh'
+          market: str = ''
+          node: str = ''
+          freq: str = 'P1M'
+          ba: str = 'miso'
+          x_to_ba: str = ''
+      series_key: str = 'entity=eia930:MISO|variable=demand_all_days_mwh|market=|node=|freq=P1M|ba=miso|x_to_ba='
+      label: str = 'eia930:MISO demand_all_days_mwh, ba miso'
+      date: str = '2026-07-01'
+      value: float = '69227411.0'
+      unit: str = 'MWh'
+      geo: str = ''
+      statistic: str = 'monthly value'
+      direction: str = 'high'
+      threshold:
+        dict, 4 keys
+          name: str = 'record high'
+          value: float = '64270158.0'
+          statistic: str = 'the highest monthly value of the held history'
+          config:
+            dict, 3 keys
+              keys: ['record_min_points', 'record_stood_points', 'record_min_margin_sigmas']
+      compared:
+        dict, 6 keys
+          old_record: float = '64270158.0'
+          old_record_date: str = '2020-07-01'
+          stood_points: int = '72'
+          margin: float = '4957253.0'
+          margin_sigmas: float = '1.1604'
+          sigma: float = '4272011.8245'
+      history:
+        dict, 4 keys
+          first: str = '2019-01-01'
+          last: str = '2026-06-01'
+          points: int = '90'
+          years: float = '7.41'
+      strength: float = '1.1604'
+      source: str = 'erw:ba_supply'
+      note: str = ''
+      scanner_version: str = '1.1.0'
+      scan_date: str = '2026-12-06'
+      window:
+        list, 2 items
+          first item:
+            str = '2026-07-01'
+      suppressed_by: str = 'data_fault:eia930_ciso_generation_break'
+====================================================================================================
+2026-12-06/drafts.json: 74537 bytes
+list, 6 items
+  first item:
+    dict, 11 keys
+      id: str = 'scan-record-6e2a43b7de22'
+      flag_key: str = 'record|onrr_revenue_monthly|entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas'
+      rule: str = 'record'
+      table_name: str = 'onrr_revenue_monthly'
+      series_key: str = 'entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none|variabl'
+      flag_date: str = '2026-08-01'
+      value: float = '-29834.4'
+      strength: float = '552.5288'
+      scanner_version: str = '1.1.0'
+      flag:
+        dict, 22 keys
+          id: str = 'scan-record-6e2a43b7de22'
+          flag_key: str = 'record|onrr_revenue_monthly|entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas'
+          rule: str = 'record'
+          table: str = 'onrr_revenue_monthly'
+          series:
+            dict, 5 keys
+              keys: ['entity', 'variable', 'market', 'node', 'freq']
+          series_key: str = 'entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none|variabl'
+          label: str = 'onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none revenue'
+          date: str = '2026-08-01'
+          value: float = '-29834.4'
+          unit: str = 'USD'
+          geo: str = 'US-LA'
+          statistic: str = 'monthly value'
+          direction: str = 'low'
+          threshold:
+            dict, 4 keys
+              keys: ['name', 'value', 'statistic', 'config']
+          compared:
+            dict, 6 keys
+              keys: ['old_record', 'old_record_date', 'stood_points', 'margin', 'margin_sigmas', 'sigma']
+          history:
+            dict, 4 keys
+              keys: ['first', 'last', 'points', 'years']
+          strength: float = '552.5288'
+          source: str = 'onrr:revenue_data'
+          note: str = ''
+          scanner_version: str = '1.1.0'
+          scan_date: str = '2026-12-06'
+          window:
+            list, 2 items
+              first item:
+                str = '2026-08-01'
+      card:
+        dict, 18 keys
+          id: str = 'scanner_flag'
+          card_id: str = 'scan-record-6e2a43b7de22'
+          title: str = 'RECORD LOW'
+          kind: str = 'visual'
+          subtitle: str = 'onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -'
+          draft: bool = 'True'
+          params:
+            dict, 3 keys
+              keys: ['rule', 'table', 'date']
+          inputs_words:
+            dict, 2 keys
+              keys: ['table', 'flagged']
+          chart:
+            dict, 8 keys
+              keys: ['kind', 'x', 'x_label', 'series', 'mark', 'y_left_label', 'decimals', 'ref_lines']
+          callouts:
+            list, 3 items
+              first item:
+                dict, 4 keys
+                  keys: ['label', 'before', 'after', 'unit']
+          why: str = ''
+          footnote: str = 'A draft raised by the scanner, version 1.1.0, on its run of 2026-12-06; not reviewed. Data: onrr_revenue_month'
+          numbers:
+            dict, 10 keys
+              keys: ['value', 'threshold', 'history_points', 'history_years', 'strength', 'old_record', 'stood_points', 'margin', 'margin_sigmas', 'sigma']
+          source_line: str = 'Source: ERW table onrr_revenue_monthly (onrr:revenue_data). Found by the scanner.'
+          tables:
+            list, 1 items
+              first item:
+                str = 'onrr_revenue_monthly'
+          computed_at: str = '2026-12-06T16:37:23Z'
+          method: str = 'https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_scanner.md'
+          scanner:
+            dict, 6 keys
+              keys: ['version', 'rule', 'date', 'flag_id', 'strength', 'full_card']
+====================================================================================================
+2026-12-06/scan_summary.json: 63739 bytes
+dict, 28 keys
+  scanner_version: str = '1.1.0'
+  scan_date: str = '2026-12-06'
+  in_dir: str = 'C:\\Users\\Shared\\Documents\\erw\\warehouse\\output'
+  tables_scanned: int = '463'
+  tables:
+    list, 463 items
+      first item:
+        dict, 5 keys
+          keys: ['table', 'series', 'scanned', 'flags', 'seconds']
+  not_scanned:
+    list, 28 items
+      first item:
+        dict, 2 keys
+          keys: ['table', 'reason']
+  public_tables_not_series:
+    list, 110 items
+      first item:
+        str = 'ai_energy_published'
+  repeats_of_a_source_table: int = '24'
+  series_seen: int = '1988866'
+  series_scanned: int = '44879'
+  stale: int = '668576'
+  too_short: int = '1253517'
+  unit_change: int = '0'
+  key_incomplete: int = '24'
+  source_change: int = '3605'
+  no_grain: int = '21728'
+  paused: int = '142'
+  pairs_tested: int = '108'
+  no_grain_tables:
+    dict, 22 keys
+      ai_power_regions: int = '187'
+      censtatd_hk_electricity: int = '5'
+      census_county_population: int = '3143'
+      census_metro_population: int = '1650'
+      census_qss_utilities_hosting_quarterly: int = '13'
+      desnz_uk_electricity_quarterly: int = '84'
+      desnz_uk_gas_quarterly: int = '21'
+      desnz_uk_renewables_quarterly: int = '31'
+      eia_coal_distribution_quarterly: int = '351'
+      eia_uranium_production_quarterly: int = '14'
+      equity_fundamentals_quarterly: int = '826'
+      ercot_cdr_reserve_margins: int = '1600'
+      iso_queue_snapshot_summary: int = '140'
+      iso_reserve_margin_reports: int = '5'
+      msha_coal_production_quarterly: int = '10134'
+      noaa_grid_weather_stations: int = '245'
+      noaa_isd_hourly: int = '16'
+      noaa_region_stations: int = '271'
+      price_years_by_window: int = '2754'
+      statsbots_botswana_electricity_monthly: int = '6'
+      usgs_mcs_critical_minerals: int = '146'
+      utility_large_load_tariffs: int = '86'
+  projected_rows: int = '202258'
+  repeats_by_lineage:
+    list, 0 items
+  flags_raised: int = '203'
+  flags_suppressed_by_known_faults: int = '18'
+  drafts: int = '6'
+  by_rule:
+    dict, 5 keys
+      record: int = '202'
+      negative: int = '0'
+      spike: int = '0'
+      weekly: int = '1'
+      pair: int = '0'
+  flags_expected_by_chance:
+    dict, 3 keys
+      independent days: float = '29.6'
+      persistent days: float = '194.8'
+      fat-tailed days: float = '239.7'
+  seconds: float = '2381.7'
+  computed_at: str = '2026-12-06T16:37:23Z'
+====================================================================================================
+2026-12-06/daily_chart.json: 308449 bytes
+dict, 4 keys
+  day: str = '2026-12-06'
+  computed_at: str = '2026-12-06T16:38:48Z'
+  scanner_version: str = '1.1.0'
+  candidates:
+    list, 36 items
+      first item:
+        dict, 8 keys
+          source: str = 'scanner'
+          key: str = 'scan-record-6e2a43b7de22'
+          rank: int = '1'
+          fact: str = 'onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -'
+          table: str = 'onrr_revenue_monthly'
+          series_key: str = 'entity=onrr_revenue:federal:onshore:22081_red_river:other_revenues:oil_gas:oil_gas_pre_production:none|variabl'
+          flag:
+            dict, 22 keys
+              keys: ['id', 'flag_key', 'rule', 'table', 'series', 'series_key', 'label', 'date', 'value', 'unit', 'geo', 'statistic', 'direction', 'threshold', 'compared', 'history', 'strength', 'source', 'note', 'scanner_version', 'scan_date', 'window']
+          card:
+            dict, 18 keys
+              keys: ['id', 'card_id', 'title', 'kind', 'subtitle', 'draft', 'params', 'inputs_words', 'chart', 'callouts', 'why', 'footnote', 'numbers', 'source_line', 'tables', 'computed_at', 'method', 'scanner']

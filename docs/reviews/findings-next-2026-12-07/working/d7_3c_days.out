@@ -1,0 +1,56 @@
+run at 2026-12-07T00:27:33Z
+sources of the daily interchange rows of the two authorities: {'eia930:daily_total_interchange': 5641, 'eia:gridmonitor/sixMonthFiles': 89}
+
+====================================================================================================
+caiso eia930:CISO
+year | days that count | of them: whole day of hourly interchange | part of a day | no hour at all | daily value equals the sum of the hours held (whole days) | (part days) | stress days k | stress days whole in hourly interchange | part | none | stress days whole in hourly demand
+2019 | 365 | 365 | 0 | 0 | 365 of 365 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 21.5780; on the 365 days whole in hourly interchange (19 stress days) 21.5780
+2020 | 366 | 366 | 0 | 0 | 366 of 366 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 22.3808; on the 366 days whole in hourly interchange (19 stress days) 22.3808
+2021 | 363 | 363 | 0 | 0 | 363 of 363 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 18.8891; on the 363 days whole in hourly interchange (19 stress days) 18.8891
+2022 | 365 | 365 | 0 | 0 | 365 of 365 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 19.2089; on the 365 days whole in hourly interchange (19 stress days) 19.2089
+2023 | 357 | 357 | 0 | 0 | 357 of 357 | 0 of 0 | 18 | 18 | 0 | 0 | 18
+      measure as the hunt computes it 7.9307; on the 357 days whole in hourly interchange (18 stress days) 7.9307
+2024 | 345 | 251 | 27 | 67 | 251 of 251 | 0 of 27 | 18 | 0 | 2 | 16 | 18
+      stress day 2024-09-06: demand 902,304 MWh; daily interchange -94,142 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-24: demand 877,916 MWh; daily interchange -78,291 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-25: demand 874,719 MWh; daily interchange -61,042 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-09-05: demand 872,459 MWh; daily interchange -83,777 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-09-09: demand 870,905 MWh; daily interchange -144,016 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-23: demand 859,243 MWh; daily interchange -85,276 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-11: demand 843,235 MWh; daily interchange -88,120 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-09-07: demand 835,727 MWh; daily interchange -94,601 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-09-04: demand 829,458 MWh; daily interchange -79,121 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-26: demand 827,021 MWh; daily interchange -55,618 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-08-07: demand 824,329 MWh; daily interchange -94,581 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-12: demand 823,209 MWh; daily interchange -95,771 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-08-06: demand 820,690 MWh; daily interchange -89,626 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-10: demand 818,240 MWh; daily interchange -61,398 MWh (eia930:daily_total_interchange); hourly interchange hours held 3 of 24, their sum -6,871
+      stress day 2024-07-03: demand 818,144 MWh; daily interchange -146,036 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-09-08: demand 817,995 MWh; daily interchange -112,990 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-08-05: demand 803,772 MWh; daily interchange -59,456 MWh (eia930:daily_total_interchange); hourly interchange hours held 0 of 24, their sum nan
+      stress day 2024-07-22: demand 798,995 MWh; daily interchange -100,886 MWh (eia930:daily_total_interchange); hourly interchange hours held 3 of 24, their sum -11,884
+      measure as the hunt computes it 10.7469; on the 251 days whole in hourly interchange (13 stress days) 10.2461
+2025 | 361 | 361 | 0 | 0 | 361 of 361 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 11.4799; on the 361 days whole in hourly interchange (19 stress days) 11.4799
+
+====================================================================================================
+ercot eia930:ERCO
+year | days that count | of them: whole day of hourly interchange | part of a day | no hour at all | daily value equals the sum of the hours held (whole days) | (part days) | stress days k | stress days whole in hourly interchange | part | none | stress days whole in hourly demand
+2019 | 363 | 363 | 0 | 0 | 363 of 363 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 0.5383; on the 363 days whole in hourly interchange (19 stress days) 0.5383
+2020 | 366 | 366 | 0 | 0 | 366 of 366 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 0.4511; on the 366 days whole in hourly interchange (19 stress days) 0.4511
+2021 | 363 | 363 | 0 | 0 | 363 of 363 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 0.7041; on the 363 days whole in hourly interchange (19 stress days) 0.7041
+2022 | 365 | 365 | 0 | 0 | 365 of 365 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 0.8018; on the 365 days whole in hourly interchange (19 stress days) 0.8018
+2023 | 360 | 360 | 0 | 0 | 360 of 360 | 0 of 0 | 18 | 18 | 0 | 0 | 18
+      measure as the hunt computes it 0.4979; on the 360 days whole in hourly interchange (18 stress days) 0.4979
+2024 | 365 | 365 | 0 | 0 | 365 of 365 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 0.1487; on the 365 days whole in hourly interchange (19 stress days) 0.1487
+2025 | 362 | 362 | 0 | 0 | 362 of 362 | 0 of 0 | 19 | 19 | 0 | 0 | 19
+      measure as the hunt computes it 0.0520; on the 362 days whole in hourly interchange (19 stress days) 0.0520

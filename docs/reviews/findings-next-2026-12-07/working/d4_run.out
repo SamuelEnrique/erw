@@ -1,0 +1,673 @@
+# d4_run.py, started 2026-12-07T00:21:17Z. The sheet: C:/Users/Shared/Documents/erw-w2/docs/reviews/findings-shortlist-2026-11-19.md (40 drafts). Tables: C:/Users/Shared/Documents/erw/warehouse/output (read only).
+# Tolerance: 'same' when today's figure, written with the decimals the sentence prints, is the sentence's own text.
+# Held grid drafts (no figure printed): {8: 'NYISO (EIA-930 rows for New York)', 9: 'ISO-NE (EIA-930 rows for New England)'}
+
+== 1 demand/sub-mean-pjm-sub-dom: A sub-region's mean hour: Dominion Virginia Power zone (DOM, a sub-region of PJM)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/sub-mean-pjm-sub-dom.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/1/sub-mean-pjm-sub-dom.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_subba_demand_hourly_2019: on disk yes, 233,885,207 bytes, file date 2026-10-23T02:07:48Z; run on extract eia930_subba_demand_hourly_2019__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+table: eia930_subba_demand_hourly_2020: on disk yes, 244,626,207 bytes, file date 2026-10-23T01:02:21Z; run on extract eia930_subba_demand_hourly_2020__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+table: eia930_subba_demand_hourly_2021: on disk yes, 241,647,461 bytes, file date 2026-10-22T10:45:44Z; run on extract eia930_subba_demand_hourly_2021__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+table: eia930_subba_demand_hourly_2022: on disk yes, 242,294,738 bytes, file date 2026-10-22T05:59:09Z; run on extract eia930_subba_demand_hourly_2022__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+table: eia930_subba_demand_hourly_2023: on disk yes, 243,817,780 bytes, file date 2026-10-22T04:39:41Z; run on extract eia930_subba_demand_hourly_2023__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+table: eia930_subba_demand_hourly_2024: on disk yes, 247,035,531 bytes, file date 2026-10-22T03:15:44Z; run on extract eia930_subba_demand_hourly_2024__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+table: eia930_subba_demand_hourly_2025: on disk yes, 245,986,681 bytes, file date 2026-10-22T01:59:11Z; run on extract eia930_subba_demand_hourly_2025__PJM_DOM.csv (rows passing {'entity': ['eia930_subba:PJM:DOM'], 'variable': ['demand_mw']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/sub-mean-pjm-sub-dom.csv: 7 rows, years 2019 to 2025, full years (full_year=1): 7; computed 2026-11-06T11:36:35Z; a table file written after it: no
+sentence: The mean hour of demand in Dominion Virginia Power zone (DOM, a sub-region of PJM) was 15,403 MW in 2025, against 11,687 MW in 2019, the first full year the ERW holds.
+sentence's figures: 2025: 15,403; 2019: 11,687 (MW)
+today's figures:    2025: 15403.008477; 2019: 11686.987407
+  at the sentence's precision today: 2025: 15,403; 2019: 11,687
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better False, break_year 2024, bic_step 97.3005, bic_line 84.8636, before 12401.8, after 14801
+time 0.7 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:18Z
+
+== 2 other_us/util-commercial-u861-19876-va: What a utility sells to commercial customers: Virginia Electric & Power Co in VA
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-u861-19876-va.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/2/util-commercial-u861-19876-va.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__19876_VA_com.csv (rows passing {'entity': ['eia861m:19876:VA'], 'variable': ['commercial_sales']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-u861-19876-va.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:31Z; a table file written after it: no
+sentence: The retail electricity sales to commercial customers of Virginia Electric & Power Co in VA were 60.09 TWh in 2025, against 41.54 TWh in 2017, the first full year the ERW holds.
+sentence's figures: 2025: 60.09; 2017: 41.54 (TWh)
+today's figures:    2025: 60.088203; 2017: 41.535599
+  at the sentence's precision today: 2025: 60.09; 2017: 41.54
+compares: two single years (2017 and 2025), the first and last of 9 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 9 rows with full_year=1 of the draft's csv (2017 to 2025): step_better False, break_year 2023, bic_step 24.045, bic_line 18.6533, before 44.2944, after 56.3727
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:18Z
+
+== 3 markets_operations/tight-solar-ercot-tight-solar: Solar in the tightest hours: ERCOT
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/tight-solar-ercot-tight-solar.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/3/tight-solar-ercot-tight-solar.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: grid_stress_yearly: on disk yes, 461,677 bytes, file date 2026-10-10T21:11:53Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/tight-solar-ercot-tight-solar.csv: 8 rows, years 2019 to 2026, full years (full_year=1): 7; computed 2026-11-06T14:13:16Z; a table file written after it: no
+sentence: Solar's output in ERCOT's tightest hours, as a share of its solar capacity, was 5.0 percent of solar capacity in 2025, against 71.1 percent of solar capacity in 2019, the first year the ERW's table holds.
+sentence's figures: 2025: 5.0; 2019: 71.1 (percent of solar capacity)
+today's figures:    2025: 5.022000; 2019: 71.103000
+  at the sentence's precision today: 2025: 5.0; 2019: 71.1
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better False, break_year 2024, bic_step 39.6206, bic_line 34.5257, before 64.5252, after 19.0805
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:18Z
+
+== 4 prices/midday-discount-ercot-lz-west: The midday price: ERCOT's West load zone (LZ_WEST)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/midday-discount-ercot-lz-west.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/4/midday-discount-ercot-lz-west.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: ercot_zone_prices_history: on disk yes, 575,777,281 bytes, file date 2026-12-05T04:16:19Z; run on extract ercot_zone_prices_history__rtm_LZ_WEST.csv (rows passing {'market': ['ercot_rtm'], 'node': ['LZ_WEST']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/midday-discount-ercot-lz-west.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-06T11:16:10Z; a table file written after it: yes
+sentence: The midday real-time price at ERCOT's West load zone (LZ_WEST) was 48.9 percent of the all-hours mean in 2025, against 128.9 percent of the all-hours mean in 2015, the first full year the ERW holds.
+sentence's figures: 2025: 48.9; 2015: 128.9 (percent of the all-hours mean)
+today's figures:    2025: 48.931538; 2015: 128.949269
+  at the sentence's precision today: 2025: 48.9; 2015: 128.9
+compares: two single years (2015 and 2025), the first and last of 11 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 50.326925 then, 50.619743 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 7295 then, 7968 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 11 rows with full_year=1 of the draft's csv (2015 to 2025): step_better False, break_year 2023, bic_step 67.8135, bic_line 60.751, before 113.917, after 57.7089
+time 1.5 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:20Z
+
+== 5 prices/evening-premium-ercot-hb-south: The evening price: ERCOT's South hub (HB_SOUTH)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/evening-premium-ercot-hb-south.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/5/evening-premium-ercot-hb-south.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: ercot_all_hub_prices_history: on disk yes, 724,349,049 bytes, file date 2026-12-06T18:21:03Z; run on extract ercot_all_hub_prices_history__rtm_HB_SOUTH.csv (rows passing {'market': ['ercot_rtm'], 'node': ['HB_SOUTH']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/evening-premium-ercot-hb-south.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-06T11:16:11Z; a table file written after it: yes
+sentence: The evening real-time price at ERCOT's South hub (HB_SOUTH) was 161.0 percent of the all-hours mean in 2025, against 109.5 percent of the all-hours mean in 2015, the first full year the ERW holds.
+sentence's figures: 2025: 161.0; 2015: 109.5 (percent of the all-hours mean)
+today's figures:    2025: 160.993812; 2015: 109.548828
+  at the sentence's precision today: 2025: 161.0; 2015: 109.5
+compares: two single years (2015 and 2025), the first and last of 11 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 154.239798 then, 153.692350 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 7223 then, 8136 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 11 rows with full_year=1 of the draft's csv (2015 to 2025): step_better True, break_year 2023, bic_step 68.692, bic_line 77.2294, before 112.899, after 190.401
+time 1.5 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:21Z
+
+== 6 prices/cheapest-hour-ercot-hb-north: The cheapest hour of the day: ERCOT's North hub (HB_NORTH)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/cheapest-hour-ercot-hb-north.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/6/cheapest-hour-ercot-hb-north.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: ercot_all_hub_prices_history: on disk yes, 724,349,049 bytes, file date 2026-12-06T18:21:03Z; run on extract ercot_all_hub_prices_history__rtm_HB_NORTH.csv (rows passing {'market': ['ercot_rtm'], 'node': ['HB_NORTH']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/cheapest-hour-ercot-hb-north.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-06T11:24:47Z; a table file written after it: yes
+sentence: The mean local hour of the day's cheapest real-time hour at ERCOT's North hub (HB_NORTH) was 10.7 hours after local midnight in 2025, against 6.0 hours after local midnight in 2015, the first full year the ERW holds.
+sentence's figures: 2025: 10.7; 2015: 6.0 (hours after local midnight)
+today's figures:    2025: 10.673973; 2015: 6.035616
+  at the sentence's precision today: 2025: 10.7; 2015: 6.0
+compares: two single years (2015 and 2025), the first and last of 11 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 11.043189 then, 11.085546 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 301 then, 339 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 11 rows with full_year=1 of the draft's csv (2015 to 2025): step_better False, break_year 2021, bic_step 2.8375, bic_line -13.893, before 7.19596, after 9.10185
+time 1.6 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:23Z
+
+== 7 other_us/util-commercial-u861-14127-ne: What a utility sells to commercial customers: Omaha Public Power District in NE
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-u861-14127-ne.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/7/util-commercial-u861-14127-ne.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__14127_NE_com.csv (rows passing {'entity': ['eia861m:14127:NE'], 'variable': ['commercial_sales']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-u861-14127-ne.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:33Z; a table file written after it: no
+sentence: The retail electricity sales to commercial customers of Omaha Public Power District in NE were 7.88 TWh in 2025, against 3.67 TWh in 2017, the first full year the ERW holds.
+sentence's figures: 2025: 7.88; 2017: 3.67 (TWh)
+today's figures:    2025: 7.875213; 2017: 3.666359
+  at the sentence's precision today: 2025: 7.88; 2017: 3.67
+compares: two single years (2017 and 2025), the first and last of 9 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 9 rows with full_year=1 of the draft's csv (2017 to 2025): step_better True, break_year 2024, bic_step -12.2143, bic_line 4.3975, before 3.70451, after 7.14529
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:23Z
+
+== 8 trade/pair-flow-rp-can-ny: Who sends power to whom: Canada to New York
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/trade/pair-flow-rp-can-ny.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/8/pair-flow-rp-can-ny.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_region_pair_hourly: on disk yes, 249,481,190 bytes, file date 2026-12-06T18:42:32Z; run on extract eia930_region_pair_hourly__CAN_NY.csv (rows passing {'entity': ['eia930:CAN-NY']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/trade/pair-flow-rp-can-ny.csv: 9 rows, years 2018 to 2026, full years (full_year=1): 7; computed 2026-11-19T11:05:19Z; a table file written after it: yes
+sentence: [held grid: the sentence holds figures, not printed]
+sentence's figures: [held grid: not printed]
+today's figures:    [held grid: not printed]
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026 | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 7661 then, 8117 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better True, break_year 2023, bic_step 78.7886, bic_line 79.3483
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:23Z
+
+== 9 trade/region-against-rn-ne: Hours a region trades the other way: New England (EIA's region), a net importer over 2019 to 2025
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/trade/region-against-rn-ne.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/9/region-against-rn-ne.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_region_hourly: on disk yes, 405,714,747 bytes, file date 2026-12-06T18:37:08Z; run on extract eia930_region_hourly__NE_ti.csv (rows passing {'entity': ['eia930:NE'], 'variable': ['total_interchange_mw']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/trade/region-against-rn-ne.csv: 9 rows, years 2018 to 2026, full years (full_year=1): 7; computed 2026-11-19T11:05:26Z; a table file written after it: yes
+sentence: [held grid: the sentence holds figures, not printed]
+sentence's figures: [held grid: not printed]
+today's figures:    [held grid: not printed]
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026 | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 7682 then, 8138 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better True, break_year 2024, bic_step 22.2389, bic_line 27.9649
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:23Z
+
+== 10 cross_family/battery-per-peak-caiso-bat-peak: Batteries against the peak: CAISO
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/cross_family/battery-per-peak-caiso-bat-peak.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/10/battery-per-peak-caiso-bat-peak.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: storage_buildout_monthly: on disk yes, 4,308,003 bytes, file date 2026-11-25T17:40:35Z; run on the disk file itself
+table: eia930_daily_demand: on disk yes, 91,885,688 bytes, file date 2026-12-06T17:34:05Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/cross_family/battery-per-peak-caiso-bat-peak.csv: 7 rows, years 2019 to 2025, full years (full_year=1): 7; computed 2026-11-06T13:55:46Z; a table file written after it: yes
+sentence: The battery fleet of CAISO at the year's end, against the average GW of its ten highest days of demand, was 46.6 percent of peak-day demand in 2025, against 0.6 percent of peak-day demand in 2019, the first year both tables hold.
+sentence's figures: 2025: 46.6; 2019: 0.6 (percent of peak-day demand)
+today's figures:    2025: 46.619278; 2019: 0.554036
+  at the sentence's precision today: 2025: 46.6; 2019: 0.6
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better False, break_year 2023, bic_step 33.5458, bic_line 22.1844, before 5.75814, after 34.4727
+time 0.4 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:23Z
+
+== 11 authorities/ba-load-factor-ba-erco: An authority's load factor: ERCOT (ERCO, EIA-930 balancing authority)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/authorities/ba-load-factor-ba-erco.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/11/ba-load-factor-ba-erco.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_ba_demand_hourly: on disk yes, 1,008,319,535 bytes, file date 2026-12-06T18:37:09Z; run on extract eia930_ba_demand_hourly__ERCO_demand.csv (rows passing {'entity': ['eia930:ERCO'], 'variable': ['demand_mw']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/authorities/ba-load-factor-ba-erco.csv: 9 rows, years 2018 to 2026, full years (full_year=1): 7; computed 2026-11-19T12:57:36Z; a table file written after it: yes
+sentence: The load factor of ERCOT (ERCO, EIA-930 balancing authority) (its mean hour of demand as a percent of its highest) was 66.6 percent in 2025, against 58.8 percent in 2019, the first full year the ERW holds.
+sentence's figures: 2025: 66.6; 2019: 58.8 (percent)
+today's figures:    2025: 66.647667; 2019: 58.761983
+  at the sentence's precision today: 2025: 66.6; 2019: 58.8
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 65.063901 then, 64.568840 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 7686 then, 8142 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better False, break_year 2024, bic_step 13.0493, bic_line 9.6902, before 59.9018, after 64.1723
+time 0.2 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:24Z
+
+== 12 queues_deals_datacenters/dc-construction-us-dc-build: Building data centers: US private data center construction
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/dc-construction-us-dc-build.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/12/dc-construction-us-dc-build.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: census_c30_construction_monthly: on disk yes, 22,597,585 bytes, file date 2026-10-24T04:56:03Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/dc-construction-us-dc-build.csv: 13 rows, years 2014 to 2026, full years (full_year=1): 12; computed 2026-11-06T12:16:28Z; a table file written after it: no
+sentence: The value of private data center construction put in place in the US was 49.74 USD billion in 2025, against 1.80 USD billion in 2014, the first full year the ERW holds.
+sentence's figures: 2025: 49.74; 2014: 1.80 (USD billion)
+today's figures:    2025: 49.737000; 2014: 1.797000
+  at the sentence's precision today: 2025: 49.74; 2014: 1.80
+compares: two single years (2014 and 2025), the first and last of 12 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 12 rows with full_year=1 of the draft's csv (2014 to 2025): step_better True, break_year 2024, bic_step 48.7715, bic_line 53.0635, before 8.0504, after 42.267
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:24Z
+
+== 13 demand/seds-elec-comm-sd-va: Electricity for commerce: Virginia
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-comm-sd-va.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/13/seds-elec-comm-sd-va.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-comm-sd-va.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:16Z; a table file written after it: no
+sentence: The electricity sold to the commercial sector of Virginia was 78.7 TWh in 2024, against 28.1 TWh in 1990, the first full year the ERW holds.
+sentence's figures: 2024: 78.7; 1990: 28.1 (TWh)
+today's figures:    2024: 78.710727; 1990: 28.081770
+  at the sentence's precision today: 2024: 78.7; 1990: 28.1
+compares: two single years (1990 and 2024), the first and last of 35 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 35 rows with full_year=1 of the draft's csv (1990 to 2024): step_better False, break_year 2021, bic_step 152.507, bic_line 109.8722, before 41.9899, after 69.9494
+time 0.2 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:24Z
+
+== 14 generation_pipeline/gas-heat-rate-hr-gas-us: The gas fleet's heat rate: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/gas-heat-rate-hr-gas-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/14/gas-heat-rate-hr-gas-us.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia923_plant_fuel_annual: on disk yes, 314,569,651 bytes, file date 2026-10-21T21:13:15Z; run on extract eia923_plant_fuel_annual__fuel_NG.csv (rows passing {'entity#part2': ['NG']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/gas-heat-rate-hr-gas-us.csv: 24 rows, years 2001 to 2024, full years (full_year=1): 24; computed 2026-11-06T11:50:06Z; a table file written after it: no
+sentence: The gas-fired fleet's fuel per MWh in the United States was 8.30 MMBtu per MWh in 2024, against 10.84 MMBtu per MWh in 2001, the first full year the ERW holds.
+sentence's figures: 2024: 8.30; 2001: 10.84 (MMBtu per MWh)
+today's figures:    2024: 8.297602; 2001: 10.840893
+  at the sentence's precision today: 2024: 8.30; 2001: 10.84
+compares: two single years (2001 and 2024), the first and last of 24 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 24 rows with full_year=1 of the draft's csv (2001 to 2024): step_better False, break_year 2007, bic_step -43.5422, bic_line -50.089, before 9.95232, after 8.57072
+time 0.3 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:24Z
+
+== 15 gas/lng-share-us-lng: Lng's share of us gas: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/lng-share-us-lng.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/15/lng-share-us-lng.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: gas_balance_weekly: on disk yes, 8,626,457 bytes, file date 2026-11-06T08:28:35Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/lng-share-us-lng.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-06T12:02:13Z; a table file written after it: no
+sentence: US LNG exports as a share of US dry gas production were 14.0 percent of dry production in 2025, against 0.1 percent of dry production in 2015, the first full year the ERW holds.
+sentence's figures: 2025: 14.0; 2015: 0.1 (percent of dry production)
+today's figures:    2025: 14.022202; 2015: 0.104861
+  at the sentence's precision today: 2025: 14.0; 2015: 0.1
+compares: two single years (2015 and 2025), the first and last of 11 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 11 rows with full_year=1 of the draft's csv (2015 to 2025): step_better False, break_year 2020, bic_step 22.4202, bic_line -1.222, before 2.45649, after 10.8627
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:24Z
+
+== 16 prices/henry-hub-volatility-us-henry-hub: Henry hub's daily move: Henry Hub, Louisiana
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/henry-hub-volatility-us-henry-hub.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/16/henry-hub-volatility-us-henry-hub.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_fuel_spot_prices: on disk yes, 9,148,187 bytes, file date 2026-12-04T17:49:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/henry-hub-volatility-us-henry-hub.csv: 30 rows, years 1997 to 2026, full years (full_year=1): 29; computed 2026-11-06T11:24:49Z; a table file written after it: yes
+sentence: The median absolute daily change of the spot gas price at Henry Hub, Louisiana was 3.19 percent a day in 2025, against 2.01 percent a day in 1997, the first full year the ERW holds.
+sentence's figures: 2025: 3.19; 1997: 2.01 (percent a day)
+today's figures:    2025: 3.188406; 1997: 2.013445
+  at the sentence's precision today: 2025: 3.19; 1997: 2.01
+compares: two single years (1997 and 2025), the first and last of 29 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 2.681092 then, 2.580645 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 212 then, 231 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 29 rows with full_year=1 of the draft's csv (1997 to 2025): step_better True, break_year 2020, bic_step -24.8061, bic_line -11.0326, before 1.93735, after 3.25753
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:24Z
+
+== 17 oil_products_world/gasoline-crack-crack-gasoline: The gasoline crack: Gulf Coast conventional gasoline
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/gasoline-crack-crack-gasoline.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/17/gasoline-crack-crack-gasoline.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_product_spot_prices: on disk yes, 58,993,345 bytes, file date 2026-12-04T17:49:52Z; run on the disk file itself
+table: eia_fuel_spot_prices: on disk yes, 9,148,187 bytes, file date 2026-12-04T17:49:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/gasoline-crack-crack-gasoline.csv: 41 rows, years 1986 to 2026, full years (full_year=1): 39; computed 2026-11-06T12:32:45Z; a table file written after it: yes
+sentence: The mean spread of Gulf Coast gasoline over WTI crude was 19.33 USD per barrel in 2025, against 2.04 USD per barrel in 1987, the first full year the ERW holds.
+sentence's figures: 2025: 19.33; 1987: 2.04 (USD per barrel)
+today's figures:    2025: 19.329960; 1987: 2.036968
+  at the sentence's precision today: 2025: 19.33; 1987: 2.04
+compares: two single years (1987 and 2025), the first and last of 39 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 40.695621 then, 38.790539 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 211 then, 230 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 39 rows with full_year=1 of the draft's csv (1987 to 2025): step_better False, break_year 2011, bic_step 120.3795, bic_line 120.1822, before 5.18867, after 17.627
+time 0.3 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:25Z
+
+== 18 large_load/tariff-min-bill-pct: Large-load tariffs: the minimum bill (a percent of contracted demand)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/large_load/tariff-min-bill-pct.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/18/tariff-min-bill-pct.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: utility_large_load_tariffs: on disk yes, 199,657 bytes, file date 2026-11-19T13:10:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/large_load/tariff-min-bill-pct.csv: 11 rows, one row a filing, no years; computed 2026-11-19T11:54:23Z; a table file written after it: yes
+sentence: The minimum bill (a percent of contracted demand), in the large-load tariffs the ERW holds, is 80 percent at the median of the 11 filings that state it (effective 2025 to 2027), from 75 percent (Duke Energy Carolinas, North Carolina) to 100 percent (South Carolina Public Service Authority, South Carolina).
+sentence's figures: median 80; lowest 75; highest 100; filings 11
+today's figures:    median 80.0; lowest 75.0; highest 100.0; filings 11.0
+compares: a summary over 11 filings (median, lowest, highest), no years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+step_or_trend not applied: the draft's csv has one row a filing, no years
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:25Z
+
+== 19 authorities/ba-co2-intensity-ba-erco: Co2 per mwh generated: ERCOT (ERCO, EIA-930 balancing authority)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/authorities/ba-co2-intensity-ba-erco.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/19/ba-co2-intensity-ba-erco.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_all_emissions: on disk yes, 1,109,959,929 bytes, file date 2026-11-30T04:56:01Z; run on extract eia930_all_emissions__ERCO_co2gen.csv (rows passing {'entity': ['eia930:ERCO'], 'variable': ['co2_emissions_generated']})
+table: eia930_ba_supply_hourly: on disk yes, 1,231,825,550 bytes, file date 2026-12-06T18:37:10Z; run on extract eia930_ba_supply_hourly__ERCO_netgen.csv (rows passing {'entity': ['eia930:ERCO'], 'variable': ['net_generation_mw']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/authorities/ba-co2-intensity-ba-erco.csv: 9 rows, years 2018 to 2026, full years (full_year=1): 7; computed 2026-11-19T11:43:41Z; a table file written after it: yes
+sentence: The CO2 emitted per MWh generated by the generators of ERCOT (ERCO, EIA-930 balancing authority) was 315 kg CO2 per MWh in 2025, against 408 kg CO2 per MWh in 2019, the first full year the ERW holds.
+sentence's figures: 2025: 315; 2019: 408 (kg CO2 per MWh)
+today's figures:    2025: 315.408474; 2019: 408.474734
+  at the sentence's precision today: 2025: 315; 2019: 408
+compares: two single years (2019 and 2025), the first and last of 7 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 306.963430 then, 307.460305 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 7584 then, 7704 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 7 rows with full_year=1 of the draft's csv (2019 to 2025): step_better False, break_year 2022, bic_step 43.9632, bic_line 26.0139, before 387.53, after 334.557
+time 0.3 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:25Z
+
+== 20 prices/wide-spread-days-ercot-lz-west: Days with a wide spread: ERCOT's West load zone (LZ_WEST)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/wide-spread-days-ercot-lz-west.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/20/wide-spread-days-ercot-lz-west.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: ercot_zone_prices_history: on disk yes, 575,777,281 bytes, file date 2026-12-05T04:16:19Z; run on extract ercot_zone_prices_history__rtm_LZ_WEST.csv (rows passing {'market': ['ercot_rtm'], 'node': ['LZ_WEST']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/wide-spread-days-ercot-lz-west.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-06T11:24:48Z; a table file written after it: yes
+sentence: The share of days at ERCOT's West load zone (LZ_WEST) whose highest hourly real-time price was at least USD 50 per MWh above its lowest was 84.1 percent of days in 2025, against 28.8 percent of days in 2015, the first full year the ERW holds.
+sentence's figures: 2025: 84.1; 2015: 28.8 (percent of days)
+today's figures:    2025: 84.109589; 2015: 28.767123
+  at the sentence's precision today: 2025: 84.1; 2015: 28.8
+compares: two single years (2015 and 2025), the first and last of 11 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 59.210526 then, 60.240964 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 304 then, 332 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 11 rows with full_year=1 of the draft's csv (2015 to 2025): step_better False, break_year 2022, bic_step 60.0908, bic_line 51.1061, before 42.3601, after 78.58
+time 1.6 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:27Z
+
+== 21 events/cold-2026-tex: The late january 2026 cold: Texas (EIA's region)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/events/cold-2026-tex.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/21/cold-2026-tex.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_ba_demand_hourly: on disk yes, 1,008,319,535 bytes, file date 2026-12-06T18:37:09Z; run on extract eia930_ba_demand_hourly__region_TEX_demand.csv (rows passing {'variable': ['demand_mw'], 'x_region': ['TEX']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/events/cold-2026-tex.csv: 8 rows, years 2019 to 2026, full years (full_year=1): 0; computed 2026-11-19T11:32:41Z; a table file written after it: yes
+sentence: The highest hour of demand in Texas (EIA's region) from 23 January 2026 to 2 February 2026, the days /events gives to the late January 2026 cold, was 75,599 MW, 32.9 percent above the mean of the same days' highest hours in the other 7 years held, 2019 to 2025 (56,873 MW).
+sentence's figures: 2026: 75,599 MW; 32.9 percent above the mean of the other 7 years, 2019 to 2025 (56,873 MW)
+today's figures:    2026: 75599.000000 MW; 32.925993 percent above the mean of the other 7 years, 2019 to 2025 (56873.000000 MW)
+compares: one event year (2026) against the mean of the other 7 years held (2019 to 2025), not a trend
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on ALL 8 rows of the draft's csv, the event year among them (the file has no full_year column; the audit's a8 left the events out): step_better False, break_year 2025, bic_step 142.4608, bic_line 141.465
+time 0.2 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:27Z
+
+== 22 events/elliott-2022-car: Winter storm elliott: the Carolinas (EIA's region)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/events/elliott-2022-car.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/22/elliott-2022-car.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia930_ba_demand_hourly: on disk yes, 1,008,319,535 bytes, file date 2026-12-06T18:37:09Z; run on extract eia930_ba_demand_hourly__region_CAR_demand.csv (rows passing {'variable': ['demand_mw'], 'x_region': ['CAR']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/events/elliott-2022-car.csv: 8 rows, years 2018 to 2025, full years (full_year=1): 0; computed 2026-11-19T11:32:38Z; a table file written after it: yes
+sentence: The highest hour of demand in the Carolinas (EIA's region) from 19 December 2022 to 29 December 2022, the days /events gives to Winter Storm Elliott, was 44,630 MW, 24.3 percent above the mean of the same days' highest hours in the other 7 years held, 2018 to 2025 (35,902 MW).
+sentence's figures: 2022: 44,630 MW; 24.3 percent above the mean of the other 7 years, 2018 to 2025 (35,902 MW)
+today's figures:    2022: 44630.000000 MW; 24.311118 percent above the mean of the other 7 years, 2018 to 2025 (35901.857143 MW)
+compares: one event year (2022) against the mean of the other 7 years held (2018 to 2025), not a trend
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on ALL 8 rows of the draft's csv, the event year among them (the file has no full_year column; the audit's a8 left the events out): step_better True, break_year 2022, bic_step 134.5233, bic_line 135.1205
+time 0.6 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:27Z
+
+== 23 coal_uranium_metals/uranium-price-us-uranium-price: What us reactors pay for uranium: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/uranium-price-us-uranium-price.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/23/uranium-price-us-uranium-price.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_uranium_marketing_annual: on disk yes, 191,323 bytes, file date 2026-10-23T07:01:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/uranium-price-us-uranium-price.csv: 23 rows, years 2003 to 2025, full years (full_year=1): 23; computed 2026-11-06T14:08:46Z; a table file written after it: no
+sentence: The average price US reactor owners paid for uranium was 58.46 USD per pound U3O8e in 2025, against 10.81 USD per pound U3O8e in 2003, the first year EIA's report holds.
+sentence's figures: 2025: 58.46; 2003: 10.81 (USD per pound U3O8e)
+today's figures:    2025: 58.460000; 2003: 10.810000
+  at the sentence's precision today: 2025: 58.46; 2003: 10.81
+compares: two single years (2003 and 2025), the first and last of 23 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 23 rows with full_year=1 of the draft's csv (2003 to 2025): step_better True, break_year 2007, bic_step 99.7678, bic_line 118.2036, before 14.0975, after 44.3989
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:27Z
+
+== 24 coal_uranium_metals/us-origin-uranium-us-uranium-origin: Uranium of us origin: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/us-origin-uranium-us-uranium-origin.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/24/us-origin-uranium-us-uranium-origin.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_uranium_marketing_annual: on disk yes, 191,323 bytes, file date 2026-10-23T07:01:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/us-origin-uranium-us-uranium-origin.csv: 20 rows, years 2003 to 2025, full years (full_year=1): 20; computed 2026-11-06T14:08:46Z; a table file written after it: no
+sentence: The share of the uranium bought for US reactors that was of US origin was 7.2 percent of uranium purchased in 2025, against 18.0 percent of uranium purchased in 2003, the first year EIA's report holds.
+sentence's figures: 2025: 7.2; 2003: 18.0 (percent of uranium purchased)
+today's figures:    2025: 7.249467; 2003: 18.036497
+  at the sentence's precision today: 2025: 7.2; 2003: 18.0
+compares: two single years (2003 and 2025), the first and last of 20 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 20 rows with full_year=1 of the draft's csv (2003 to 2025): step_better False, break_year 2014, bic_step 54.8248, bic_line 52.9268, before 14.3335, after 7.14146
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 25 coal_uranium_metals/wc-consumption-wc-ind: Coal by country: consumption: India
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-consumption-wc-ind.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/25/wc-consumption-wc-ind.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-consumption-wc-ind.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:10Z; a table file written after it: no
+sentence: The coal consumption of India was 1,371.1 million short tons in 2024, against 107.8 million short tons in 1980, the first full year the ERW holds.
+sentence's figures: 2024: 1,371.1; 1980: 107.8 (million short tons)
+today's figures:    2024: 1371.121134; 1980: 107.796000
+  at the sentence's precision today: 2024: 1,371.1; 1980: 107.8
+compares: two single years (1980 and 2024), the first and last of 45 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 45 rows with full_year=1 of the draft's csv (1980 to 2024): step_better False, break_year 2009, bic_step 468.764, bic_line 425.1225, before 290.432, after 964.102
+time 0.3 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 26 emissions_climate/power-co2-per-mwh-co2mwh-us: The power sector's co2 per mwh: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/power-co2-per-mwh-co2mwh-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/26/power-co2-per-mwh-co2mwh-us.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_co2_state_annual: on disk yes, 21,514,077 bytes, file date 2026-10-21T21:47:55Z; run on the disk file itself
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__US_ALL.csv (rows passing {'entity': ['eia:generation:US:ALL'], 'variable': ['net_generation']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/power-co2-per-mwh-co2mwh-us.csv: 22 rows, years 2001 to 2022, full years (full_year=1): 22; computed 2026-11-06T14:11:08Z; a table file written after it: yes
+sentence: The power sector's CO2 per MWh generated in the United States was 362 kg CO2 per MWh in 2022, against 604 kg CO2 per MWh in 2001, the first year this measure counts.
+sentence's figures: 2022: 362; 2001: 604 (kg CO2 per MWh)
+today's figures:    2022: 362.127499; 2001: 604.462421
+  at the sentence's precision today: 2022: 362; 2001: 604
+compares: two single years (2001 and 2022), the first and last of 22 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 22 rows with full_year=1 of the draft's csv (2001 to 2022): step_better False, break_year 2015, bic_step 168.1418, bic_line 134.7516, before 558.083, after 405.512
+time 0.2 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 27 coal_uranium_metals/us-enrichment-share-us-enrich-origin: Enrichment of us origin: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/us-enrichment-share-us-enrich-origin.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/27/us-enrichment-share-us-enrich-origin.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_uranium_marketing_annual: on disk yes, 191,323 bytes, file date 2026-10-23T07:01:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/us-enrichment-share-us-enrich-origin.csv: 23 rows, years 2003 to 2025, full years (full_year=1): 23; computed 2026-11-06T14:08:47Z; a table file written after it: no
+sentence: The share of the enrichment bought for US reactors that was done in the US was 22.8 percent of enrichment services in 2025, against 13.9 percent of enrichment services in 2003, the first year EIA's report holds.
+sentence's figures: 2025: 22.8; 2003: 13.9 (percent of enrichment services)
+today's figures:    2025: 22.834646; 2003: 13.883098
+  at the sentence's precision today: 2025: 22.8; 2003: 13.9
+compares: two single years (2003 and 2025), the first and last of 23 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 23 rows with full_year=1 of the draft's csv (2003 to 2025): step_better True, break_year 2013, bic_step 90.9895, bic_line 99.2221, before 14.998, after 29.8633
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 28 regions/coal-share-st-se-cow: What a region burns: coal: Georgia and Alabama (the core of EIA's Southeast region)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/coal-share-st-se-cow.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/28/coal-share-st-se-cow.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__GA_AL_COW.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:GA:ALL', 'eia:generation:GA:COW', 'eia:generation:AL:ALL', 'eia:generation:AL:COW']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/coal-share-st-se-cow.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:46Z; a table file written after it: yes
+sentence: Coal's share of the net generation of Georgia and Alabama (the core of EIA's Southeast region) was 14.4 percent in 2025, against 60.2 percent in 2001, the first full year the ERW holds.
+sentence's figures: 2025: 14.4; 2001: 60.2 (percent)
+today's figures:    2025: 14.427176; 2001: 60.230710
+  at the sentence's precision today: 2025: 14.4; 2001: 60.2
+compares: two single years (2001 and 2025), the first and last of 25 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 25 rows with full_year=1 of the draft's csv (2001 to 2025): step_better False, break_year 2012, bic_step 105.8152, bic_line 78.6717, before 55.0224, after 21.8517
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 29 regions/gas-share-st-fla-ng: What a region burns: natural gas: Florida (the state)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/gas-share-st-fla-ng.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/29/gas-share-st-fla-ng.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__FL_NG.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:FL:ALL', 'eia:generation:FL:NG']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/gas-share-st-fla-ng.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:46Z; a table file written after it: yes
+sentence: Natural gas's share of the net generation of Florida (the state) was 73.0 percent in 2025, against 22.8 percent in 2001, the first full year the ERW holds.
+sentence's figures: 2025: 73.0; 2001: 22.8 (percent)
+today's figures:    2025: 72.952655; 2001: 22.817946
+  at the sentence's precision today: 2025: 73.0; 2001: 22.8
+compares: two single years (2001 and 2025), the first and last of 25 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 25 rows with full_year=1 of the draft's csv (2001 to 2025): step_better False, break_year 2009, bic_step 107.6337, bic_line 86.0582, before 36.7012, after 68.042
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 30 regions/solar-share-st-sw-sun: What a region generates: solar: Arizona and New Mexico (the core of EIA's Southwest region)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/solar-share-st-sw-sun.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/30/solar-share-st-sw-sun.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__AZ_NM_SUN.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AZ:ALL', 'eia:generation:AZ:SUN', 'eia:generation:NM:ALL', 'eia:generation:NM:SUN']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/solar-share-st-sw-sun.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:51Z; a table file written after it: yes
+sentence: Utility-scale solar's share of the net generation of Arizona and New Mexico (the core of EIA's Southwest region) was 14.0 percent in 2025, against 0.0 percent in 2001, the first full year the ERW holds.
+sentence's figures: 2025: 14.0; 2001: 0.0 (percent)
+today's figures:    2025: 13.962588; 2001: 0.000396
+  at the sentence's precision today: 2025: 14.0; 2001: 0.0
+compares: two single years (2001 and 2025), the first and last of 25 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 25 rows with full_year=1 of the draft's csv (2001 to 2025): step_better False, break_year 2017, bic_step 44.2557, bic_line 31.514, before 0.704239, after 6.78447
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 31 tariffs_policy/commercial-sales-com-sales-us: What businesses buy: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/commercial-sales-com-sales-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/31/commercial-sales-com-sales-us.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_retail_sales_monthly: on disk yes, 104,081,976 bytes, file date 2026-11-28T17:59:20Z; run on extract eia_retail_sales_monthly__US_COM.csv (rows passing {'entity': ['eia:retail_sales:US:COM'], 'variable': ['retail_sales']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/commercial-sales-com-sales-us.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:22:25Z; a table file written after it: yes
+sentence: Retail electricity sales to the commercial sector in the United States were 1,503.3 TWh in 2025, against 1,083.1 TWh in 2001, the first full year the ERW holds.
+sentence's figures: 2025: 1,503.3; 2001: 1,083.1 (TWh)
+today's figures:    2025: 1503.309991; 2001: 1083.068516
+  at the sentence's precision today: 2025: 1,503.3; 2001: 1,083.1
+compares: two single years (2001 and 2025), the first and last of 25 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 1041.104129 then, 1184.249966 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 8 then, 9 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 25 rows with full_year=1 of the draft's csv (2001 to 2025): step_better False, break_year 2005, bic_step 208.6894, bic_line 203.0147, before 1154.18, after 1353.39
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 32 world_power/eu-share-coal-eu-el: Europe's electricity: coal and manufactured gases: Greece
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-coal-eu-el.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/32/eu-share-coal-eu-el.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-coal-eu-el.csv: 9 rows, years 2017 to 2025, full years (full_year=1): 9; computed 2026-11-19T13:14:45Z; a table file written after it: no
+sentence: The share of coal and manufactured gases in the net electricity production of Greece was 5.3 percent in 2025, against 31.8 percent in 2017, the first full year the ERW holds.
+sentence's figures: 2025: 5.3; 2017: 31.8 (percent)
+today's figures:    2025: 5.292061; 2017: 31.831455
+  at the sentence's precision today: 2025: 5.3; 2017: 31.8
+compares: two single years (2017 and 2025), the first and last of 9 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 9 rows with full_year=1 of the draft's csv (2017 to 2025): step_better False, break_year 2020, bic_step 28.1928, bic_line 27.252, before 28.0135, after 9.19038
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:28Z
+
+== 33 weather/cdd-wd-tex: Cooling degree days: Texas (EIA's region)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/weather/cdd-wd-tex.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/33/cdd-wd-tex.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: region_weather_hourly: on disk yes, 79,738,990 bytes, file date 2026-11-18T02:53:32Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/weather/cdd-wd-tex.csv: 9 rows, years 2018 to 2026, full years (full_year=1): 6; computed 2026-11-19T12:45:27Z; a table file written after it: no
+sentence: The mean cooling degree days a day in Texas (EIA's region) (base 65 F, from its hourly temperature) was 9.94 degree days a day in 2024, against 8.93 degree days a day in 2019, the first full year the ERW holds.
+sentence's figures: 2024: 9.94; 2019: 8.93 (degree days a day)
+today's figures:    2024: 9.936603; 2019: 8.933953
+  at the sentence's precision today: 2024: 9.94; 2019: 8.93
+compares: two single years (2019 and 2024), the first and last of 6 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 6 rows with full_year=1 of the draft's csv (2019 to 2024): step_better True, break_year 2022, bic_step -25.7882, bic_line -9.8424, before 8.81434, after 9.95371
+time 0.6 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:29Z
+
+== 34 world_power/eu-share-solar-eu-eu27-2020: Europe's electricity: solar: the European Union (27)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-solar-eu-eu27-2020.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/34/eu-share-solar-eu-eu27-2020.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-solar-eu-eu27-2020.csv: 9 rows, years 2017 to 2025, full years (full_year=1): 9; computed 2026-11-19T13:14:43Z; a table file written after it: no
+sentence: The share of solar in the net electricity production of the European Union (27) was 13.0 percent in 2025, against 3.8 percent in 2017, the first full year the ERW holds.
+sentence's figures: 2025: 13.0; 2017: 3.8 (percent)
+today's figures:    2025: 13.005123; 2017: 3.795076
+  at the sentence's precision today: 2025: 13.0; 2017: 3.8
+compares: two single years (2017 and 2025), the first and last of 9 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 9 rows with full_year=1 of the draft's csv (2017 to 2025): step_better False, break_year 2023, bic_step 12.9014, bic_line 0.9204, before 5.16663, after 10.8909
+time 0.2 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:29Z
+
+== 35 world_power/eu-net-imports-eu-pt: Europe's electricity: net imports: Portugal
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-net-imports-eu-pt.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/35/eu-net-imports-eu-pt.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-net-imports-eu-pt.csv: 10 rows, years 2016 to 2025, full years (full_year=1): 10; computed 2026-11-19T13:14:44Z; a table file written after it: no
+sentence: The net imports of electricity of Portugal as a percent of the electricity available to it were 17.7 percent in 2025, against -10.0 percent in 2016, the first full year the ERW holds.
+sentence's figures: 2025: 17.7; 2016: -10.0 (percent)
+today's figures:    2025: 17.664467; 2016: -9.975870
+  at the sentence's precision today: 2025: 17.7; 2016: -10.0
+compares: two single years (2016 and 2025), the first and last of 10 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 10 rows with full_year=1 of the draft's csv (2016 to 2025): step_better False, break_year 2021, bic_step 39.9602, bic_line 30.8807, before -2.17791, after 17.6013
+time 0.2 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:29Z
+
+== 36 world_power/eu-share-wind-eu-fi: Europe's electricity: wind: Finland
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-wind-eu-fi.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/36/eu-share-wind-eu-fi.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-wind-eu-fi.csv: 10 rows, years 2016 to 2025, full years (full_year=1): 10; computed 2026-11-19T13:14:45Z; a table file written after it: no
+sentence: The share of wind in the net electricity production of Finland was 27.9 percent in 2025, against 4.6 percent in 2016, the first full year the ERW holds.
+sentence's figures: 2025: 27.9; 2016: 4.6 (percent)
+today's figures:    2025: 27.916419; 2016: 4.621397
+  at the sentence's precision today: 2025: 27.9; 2016: 4.6
+compares: two single years (2016 and 2025), the first and last of 10 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 10 rows with full_year=1 of the draft's csv (2016 to 2025): step_better False, break_year 2022, bic_step 31.7784, bic_line 18.5788, before 8.84383, after 22.0465
+time 0.1 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:29Z
+
+== 37 oil_products_world/us-liquids-share-us-world-liquids: The us share of world oil: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/us-liquids-share-us-world-liquids.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/37/us-liquids-share-us-world-liquids.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_world_oil_monthly: on disk yes, 120,534,165 bytes, file date 2026-10-23T10:10:59Z; run on extract eia_world_oil_monthly__USA_WORL_53.csv (rows passing {'entity': ['eia_intl:USA:53', 'eia_intl:WORL:53'], 'variable': ['production']})
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/us-liquids-share-us-world-liquids.csv: 34 rows, years 1993 to 2026, full years (full_year=1): 33; computed 2026-11-06T12:35:12Z; a table file written after it: no
+sentence: The US share of world petroleum and other liquids production was 22.3 percent of world production in 2025, against 14.5 percent of world production in 1993, the first full year the ERW holds.
+sentence's figures: 2025: 22.3; 1993: 14.5 (percent of world production)
+today's figures:    2025: 22.322314; 1993: 14.473440
+  at the sentence's precision today: 2025: 22.3; 1993: 14.5
+compares: two single years (1993 and 2025), the first and last of 33 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 33 rows with full_year=1 of the draft's csv (1993 to 2025): step_better True, break_year 2018, bic_step 48.1521, bic_line 71.2554, before 12.4016, after 20.3847
+time 0.0 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:29Z
+
+== 38 gas/wog-gas-exports-wog-usa: By country: dry natural gas exports: the United States
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-exports-wog-usa.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/38/wog-gas-exports-wog-usa.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-exports-wog-usa.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T13:25:07Z; a table file written after it: no
+sentence: The dry natural gas exports of the United States were 7,707 billion cubic feet in 2024, against 49 billion cubic feet in 1980, the first full year the ERW holds.
+sentence's figures: 2024: 7,707; 1980: 49 (billion cubic feet)
+today's figures:    2024: 7707.044811; 1980: 48.731000
+  at the sentence's precision today: 2024: 7,707; 1980: 49
+compares: two single years (1980 and 2024), the first and last of 45 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 45 rows with full_year=1 of the draft's csv (1980 to 2024): step_better True, break_year 2018, bic_step 622.0749, bic_line 653.2501, before 624.707, after 6060.84
+time 0.4 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:30Z
+
+== 39 markets_operations/reactor-power-rp-us: How hard reactors run: the US reactor fleet
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/reactor-power-rp-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/39/reactor-power-rp-us.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: nrc_reactor_status: on disk yes, 54,100,671 bytes, file date 2026-12-06T18:14:23Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/reactor-power-rp-us.csv: 7 rows, years 2020 to 2026, full years (full_year=1): 6; computed 2026-11-19T13:04:12Z; a table file written after it: yes
+sentence: The mean daily power level of the US reactor fleet was 91.1 percent of full power in 2025, against 89.4 percent of full power in 2020, the first full year the ERW holds.
+sentence's figures: 2025: 91.1; 2020: 89.4 (percent of full power)
+today's figures:    2025: 91.081251; 2020: 89.442116
+  at the sentence's precision today: 2025: 91.1; 2020: 89.4
+compares: two single years (2020 and 2025), the first and last of 6 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026: 90.390127 then, 90.397938 today | only in today's run: none | only in the draft's csv: none
+observations of the changed years: 2026: 322 then, 337 today | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 6 rows with full_year=1 of the draft's csv (2020 to 2025): step_better True, break_year 2022, bic_step -10.459, bic_line -7.2624, before 89.8073, after 90.9969
+time 0.3 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:30Z
+
+== 40 coal_uranium_metals/wc-exports-wc-idn: Coal by country: exports: Indonesia
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-exports-wc-idn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/40/wc-exports-wc-idn.reproduce.py; sha256 equal: True
+script reads: the CSV paths of its command line only (open for reading, pandas.read_csv); writes nothing; no request (read by hand before the run)
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-exports-wc-idn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:10Z; a table file written after it: no
+sentence: The coal exports of Indonesia were 614.8 million short tons in 2024, against 0.4 million short tons in 1980, the first full year the ERW holds.
+sentence's figures: 2024: 614.8; 1980: 0.4 (million short tons)
+today's figures:    2024: 614.820480; 1980: 0.423883
+  at the sentence's precision today: 2024: 614.8; 1980: 0.4
+compares: two single years (1980 and 2024), the first and last of 45 full years
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: none | only in today's run: none | only in the draft's csv: none
+observations of the changed years: none changed | years whose figure is the same and whose observations differ: none
+step_or_trend(years, values) on the 45 rows with full_year=1 of the draft's csv (1980 to 2024): step_better False, break_year 2009, bic_step 398.4736, bic_line 384.797, before 52.4592, after 435.243
+time 0.3 s; memory of this process after it not measured (no psutil); 2026-12-07T00:21:30Z
+
+== control: the same copy run on the disk table itself, for the extract-run drafts whose tables are small enough to read whole
+control 1 sub-mean-pjm-sub-dom: output on the disk table equal to the output on the extract, character for character: True; 7 lines; 5.2 s; memory not measured (no psutil)
+control 2 util-commercial-u861-19876-va: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 1.0 s; memory not measured (no psutil)
+control 7 util-commercial-u861-14127-ne: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 1.0 s; memory not measured (no psutil)
+control 14 gas-heat-rate-hr-gas-us: output on the disk table equal to the output on the extract, character for character: True; 24 lines; 2.1 s; memory not measured (no psutil)
+control 26 power-co2-per-mwh-co2mwh-us: output on the disk table equal to the output on the extract, character for character: True; 22 lines; 0.7 s; memory not measured (no psutil)
+control 28 coal-share-st-se-cow: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s; memory not measured (no psutil)
+control 29 gas-share-st-fla-ng: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s; memory not measured (no psutil)
+control 30 solar-share-st-sw-sun: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s; memory not measured (no psutil)
+control 31 commercial-sales-com-sales-us: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.6 s; memory not measured (no psutil)
+control 37 us-liquids-share-us-world-liquids: output on the disk table equal to the output on the extract, character for character: True; 34 lines; 0.7 s; memory not measured (no psutil)
+control: 10 of 10 equal
+
+== tally over 40 drafts: {'same': 40}
+same: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40
+moved: none
+could not run: none
+not equal to the script's expected figures at 6 decimals: none
+a year of the draft's csv changed: 4 (2026), 5 (2026), 6 (2026), 8 (2026), 9 (2026), 11 (2026), 16 (2026), 17 (2026), 19 (2026), 20 (2026), 31 (2026), 39 (2026)
+a year only in today's run: none
+a year only in the draft's csv: none
+step_or_trend on the draft's full years: a step fits better in 12 of 37: [5, 7, 8, 9, 12, 16, 23, 27, 33, 37, 38, 39]
+under eight full years (draft's csv): [(1, 7), (3, 7), (8, 7), (9, 7), (10, 7), (11, 7), (19, 7), (33, 6), (39, 6)]
+held grid: [8, 9]
+result table: C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_result.csv
+# finished 2026-12-07T00:21:43Z

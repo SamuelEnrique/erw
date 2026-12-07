@@ -1,0 +1,5 @@
+run at 2026-12-07T00:13:07Z
+workbook C:/Users/Shared/Documents/erw/warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190001.169794Z_00002_CISO.xlsx: 98,789,023 bytes, modified 2026-11-30T19:00:01Z
+columns found: demand, net_generation, interchange, NG, COL, NUC, WND, WNB, SUN, SNB, WAT, BAT, PS, OES, UES, OIL, GEO, OTH, UNK
+source codes with no Adjusted column in this workbook: none
+78,153 hours, 2017-12-31T23:00:00Z to 2026-12-01T07:00:00Z -> d2_wb_ciso_20261130.csv

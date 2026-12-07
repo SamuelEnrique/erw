@@ -1,0 +1,55 @@
+run at 2026-12-07T00:18:50Z
+
+== 1. ERCOT: hours held in one basis only
+  ercot: 67,991 hours from 2019-01-01 to 2026-10-04T04:00Z, 67,894 held, 97 not (net generation blank or not positive, the sources off it by more than 5%, or, 0 of them, a main source blank: natural_gas, coal, nuclear, wind, solar)
+  ercot: 69,384 hours from 2019-01-01 to 2026-12-01T05:00Z, 69,287 held, 97 not (net generation blank or not positive, the sources off it by more than 5%, or, 0 of them, a main source blank: natural_gas, coal, nuclear, wind, solar)
+    eia930_ba_demand_hourly, eia930:ERCO demand_mw: 73,849 rows; x_basis {'adjusted': 73849}
+    eia930_ba_supply_hourly, eia930:ERCO: {'net_generation_mw': 73849, 'total_interchange_mw': 73789}; x_basis {'adjusted': 147638}
+    eia930_ba_wind_solar_hourly, eia930:ERCO: {'net_generation_solar_mw': 73849, 'net_generation_wind_mw': 73849}
+    eia930_region_fuel_hourly, eia930:TEX: {'net_generation_coal_mw': 73800, 'net_generation_hydro_mw': 73800, 'net_generation_natural_gas_mw': 73800, 'net_generation_nuclear_mw': 73800, 'net_generation_other_mw': 73800, 'net_generation_solar_mw': 73800, 'net_generation_wind_mw': 73800, 'net_generation_storage_mw': 21268}; x_bas (authorities summed) {'1': 537868}
+    wind: region TEX and authority ERCO both held in 73,800 hours; differing in 0
+    solar: region TEX and authority ERCO both held in 73,800 hours; differing in 0
+  ercot: 69,504 hours from 2019-01-01 to 2026-12-06T05:00Z, 69,431 held, 73 not (net generation blank or not positive, the sources off it by more than 5%, or, 49 of them, a main source blank: natural_gas, coal, nuclear, wind, solar)
+  wb20261004 against wb20261130, demand: 24 hours: 2026-10-03T05:00Z to 2026-10-04T04:00Z (wb20261004 blank, wb20261130 holds)
+  wb20261004 against wb20261130, solar: 24 hours: 2026-10-03T05:00Z to 2026-10-04T04:00Z (wb20261004 blank, wb20261130 holds)
+  wb20261004 against wb20261130, natural_gas: 24 hours: 2026-10-03T05:00Z to 2026-10-04T04:00Z (wb20261004 blank, wb20261130 holds)
+  wb20261004 against csv20261206, demand: 24 hours: 2026-10-03T05:00Z to 2026-10-04T04:00Z (wb20261004 blank, csv20261206 holds)
+  wb20261004 against csv20261206, solar: 24 hours: 2026-10-03T05:00Z to 2026-10-04T04:00Z (wb20261004 blank, csv20261206 holds)
+  wb20261004 against csv20261206, natural_gas: 73 hours: 2025-12-06T14:00Z to 2025-12-06T14:00Z (wb20261004 holds, csv20261206 blank); 2025-12-06T19:00Z to 2025-12-06T21:00Z (wb20261004 holds, csv20261206 blank); 2025-12-06T23:00Z to 2025-12-07T00:00Z (wb20261004 holds, csv20261206 blank); 2025-12-07T16:00Z to 2025-12-07T17:00Z (wb20261004 holds, csv20261206 blank); 2025-12-07T23:00Z to 2025-12-08T00:00Z (wb20261004 holds, csv20261206 blank); 2025-12-08T12:00Z to 2025-12-08T14:00Z (wb20261004 holds, csv20261206 blank); 2025-12-08T19:00Z to 2025-12-08T20:00Z (wb20261004 holds, csv20261206 blank); 2025-12-08T23:00Z to 2025-12-08T23:00Z (wb20261004 holds, csv20261206 blank); 2025-12-09T12:00Z to 2025-12-09T14:00Z (wb20261004 holds, csv20261206 blank); 2025-12-09T20:00Z to 2025-12-09T21:00Z (wb20261004 holds, csv20261206 blank); 2025-12-09T23:00Z to 2025-12-10T00:00Z (wb20261004 holds, csv20261206 blank); 2025-12-10T13:00Z to 2025-12-10T16:00Z (wb20261004 holds, csv20261206 blank) ...
+  wb20261130 against csv20261206, demand: 24 hours: 2026-11-30T06:00Z to 2026-12-01T05:00Z (wb20261130 blank, csv20261206 holds)
+  wb20261130 against csv20261206, solar: 24 hours: 2026-11-30T06:00Z to 2026-12-01T05:00Z (wb20261130 blank, csv20261206 holds)
+  wb20261130 against csv20261206, natural_gas: 73 hours: 2025-12-06T14:00Z to 2025-12-06T14:00Z (wb20261130 holds, csv20261206 blank); 2025-12-06T19:00Z to 2025-12-06T21:00Z (wb20261130 holds, csv20261206 blank); 2025-12-06T23:00Z to 2025-12-07T00:00Z (wb20261130 holds, csv20261206 blank); 2025-12-07T16:00Z to 2025-12-07T17:00Z (wb20261130 holds, csv20261206 blank); 2025-12-07T23:00Z to 2025-12-08T00:00Z (wb20261130 holds, csv20261206 blank); 2025-12-08T12:00Z to 2025-12-08T14:00Z (wb20261130 holds, csv20261206 blank); 2025-12-08T19:00Z to 2025-12-08T20:00Z (wb20261130 holds, csv20261206 blank); 2025-12-08T23:00Z to 2025-12-08T23:00Z (wb20261130 holds, csv20261206 blank); 2025-12-09T12:00Z to 2025-12-09T14:00Z (wb20261130 holds, csv20261206 blank); 2025-12-09T20:00Z to 2025-12-09T21:00Z (wb20261130 holds, csv20261206 blank); 2025-12-09T23:00Z to 2025-12-10T00:00Z (wb20261130 holds, csv20261206 blank); 2025-12-10T13:00Z to 2025-12-10T16:00Z (wb20261130 holds, csv20261206 blank) ...
+  wb20261004: 2026 hours 6,623; demand blank after the screen in 24; held 6,599; blank hours: 2026-10-03T05:00Z, 2026-10-03T06:00Z, 2026-10-03T07:00Z, 2026-10-03T08:00Z, 2026-10-03T09:00Z, 2026-10-03T10:00Z, 2026-10-03T11:00Z, 2026-10-03T12:00Z, 2026-10-03T13:00Z, 2026-10-03T14:00Z, 2026-10-03T15:00Z, 2026-10-03T16:00Z, 2026-10-03T17:00Z, 2026-10-03T18:00Z, 2026-10-03T19:00Z, 2026-10-03T20:00Z, 2026-10-03T21:00Z, 2026-10-03T22:00Z, 2026-10-03T23:00Z, 2026-10-04T00:00Z, 2026-10-04T01:00Z, 2026-10-04T02:00Z, 2026-10-04T03:00Z, 2026-10-04T04:00Z
+  wb20261130: 2026 hours 8,016; demand blank after the screen in 24; held 7,992; blank hours: 2026-11-30T06:00Z, 2026-11-30T07:00Z, 2026-11-30T08:00Z, 2026-11-30T09:00Z, 2026-11-30T10:00Z, 2026-11-30T11:00Z, 2026-11-30T12:00Z, 2026-11-30T13:00Z, 2026-11-30T14:00Z, 2026-11-30T15:00Z, 2026-11-30T16:00Z, 2026-11-30T17:00Z, 2026-11-30T18:00Z, 2026-11-30T19:00Z, 2026-11-30T20:00Z, 2026-11-30T21:00Z, 2026-11-30T22:00Z, 2026-11-30T23:00Z, 2026-12-01T00:00Z, 2026-12-01T01:00Z, 2026-12-01T02:00Z, 2026-12-01T03:00Z, 2026-12-01T04:00Z, 2026-12-01T05:00Z
+  csv20261206: 2026 hours 8,136; demand blank after the screen in 0; held 8,136; blank hours: 
+  wb20261004: of its 24 blank demand hours of 2026, the workbook itself is blank in 24 and holds a value the screen refuses in 0
+  wb20261130: of its 24 blank demand hours of 2026, the workbook itself is blank in 24 and holds a value the screen refuses in 0
+
+== 2. units in both inventory files, ERCO and CISO (operating vintage 2026-10; retired, vintage 2026-08)
+  operating: 28,780 units, vintage {'2026-10': 28780}; retired: 7,334 units, vintage {'2026-08': 7334}
+  units listed in both files with ERCO or CISO: 0
+  operating file, ERCO and CISO solar, wind and gas units: 3,446; retrieved_at {'2026-11-25': 3446}
+    no ERCO or CISO solar, wind or gas unit with a generator id NA or blank
+  retired file, ERCO and CISO solar, wind and gas units: 554; with a blank status_date: 0
+    retired file CISO natural_gas: 208 units, 15,839.8 MW; retired from 2026-01: 0 units, 0.0 MW; newest status_date 2025-03-01
+    retired file CISO solar: 144 units, 391.6 MW; retired from 2026-01: 0 units, 0.0 MW; newest status_date 2025-04-01
+    retired file CISO wind: 43 units, 930.7 MW; retired from 2026-01: 0 units, 0.0 MW; newest status_date 2023-06-01
+    retired file ERCO natural_gas: 150 units, 17,739.9 MW; retired from 2026-01: 0 units, 0.0 MW; newest status_date 2024-05-01
+    retired file ERCO solar: 1 units, 1.2 MW; retired from 2026-01: 0 units, 0.0 MW; newest status_date 2025-12-01
+    retired file ERCO wind: 8 units, 367.3 MW; retired from 2026-01: 0 units, 0.0 MW; newest status_date 2023-12-01
+  today's capacity ERCO solar, 2019-08 1,914.8, 2025-08 26,695.2 MW
+  today's capacity ERCO wind, 2019-08 23,868.3, 2025-08 39,656.8 MW
+  today's capacity ERCO natural_gas, 2019-08 65,445.9, 2025-08 68,750.1 MW
+  today's capacity CISO solar, 2019-08 12,458.0, 2025-08 24,189.6 MW
+  today's capacity CISO wind, 2019-08 5,934.6, 2025-08 6,343.8 MW
+  today's capacity CISO natural_gas, 2019-08 34,049.2, 2025-08 32,259.1 MW
+
+== 3. the highest hourly output over the installed capacity of the hour's month, used hours, by year
+  ercot: of 67,894 held hours with a demand, 22 not used because EIA's own balance does not close (35 hours with interchange blank, demand over net generation outside 0.98 to 1.02) and 0 because the hour repeats the hour before to the MW
+  ercot solar: 2019: highest 87.4 pct, hours above 100 pct 0; 2020: highest 117.8 pct, hours above 100 pct 124; 2021: highest 111.3 pct, hours above 100 pct 124; 2022: highest 104.4 pct, hours above 100 pct 31; 2023: highest 110.9 pct, hours above 100 pct 380; 2024: highest 114.3 pct, hours above 100 pct 353; 2025: highest 112.6 pct, hours above 100 pct 233; 2026: highest 107.5 pct, hours above 100 pct 181
+  ercot wind: 2019: highest 87.3 pct, hours above 100 pct 0; 2020: highest 79.6 pct, hours above 100 pct 0; 2021: highest 80.4 pct, hours above 100 pct 0; 2022: highest 79.4 pct, hours above 100 pct 0; 2023: highest 73.6 pct, hours above 100 pct 0; 2024: highest 73.1 pct, hours above 100 pct 0; 2025: highest 72.3 pct, hours above 100 pct 0; 2026: highest 71.6 pct, hours above 100 pct 0
+  caiso: the months of the hydro gap from CAISO's own supply (7,967 hours of caiso_fuel_supply_history; 25 left out as impossible); CAISO's own from the join, 6,959 hours
+  caiso: 67,845 hours from 2019-01-01 to 2026-10-04T06:00Z, 67,773 held, 72 not (net generation blank or not positive, the sources off it by more than 5%, or, 34 of them, a main source blank: natural_gas, nuclear, wind, solar, hydro)
+  caiso: of 67,713 held hours with a demand, 127 not used because EIA's own balance does not close (2,376 hours with interchange blank, demand over net generation outside 0.85 to 2.02) and 20 because the hour repeats the hour before to the MW
+  caiso solar: 2019: highest 89.4 pct, hours above 100 pct 0; 2020: highest 88.9 pct, hours above 100 pct 0; 2021: highest 85.0 pct, hours above 100 pct 0; 2022: highest 81.9 pct, hours above 100 pct 0; 2023: highest 84.8 pct, hours above 100 pct 0; 2024: highest 79.6 pct, hours above 100 pct 0; 2025: highest 79.8 pct, hours above 100 pct 0; 2026: highest 91.7 pct, hours above 100 pct 0
+  caiso wind: 2019: highest 88.8 pct, hours above 100 pct 0; 2020: highest 88.3 pct, hours above 100 pct 0; 2021: highest 90.3 pct, hours above 100 pct 0; 2022: highest 88.5 pct, hours above 100 pct 0; 2023: highest 86.5 pct, hours above 100 pct 0; 2024: highest 94.7 pct, hours above 100 pct 0; 2025: highest 92.0 pct, hours above 100 pct 0; 2026: highest 112.1 pct, hours above 100 pct 33

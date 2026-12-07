@@ -1,0 +1,55 @@
+# d4_cleanup.py, 2026-12-07T00:23:42Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2019__PJM_DOM.csv (3,002,740 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2019__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2019 PJM_DOM rows=8735 of 687952; source file date 2026-10-23T02:07:48Z; made 2026-12-07T00:14:44Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2020__PJM_DOM.csv (3,002,817 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2020__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2020 PJM_DOM rows=8736 of 719312; source file date 2026-10-23T01:02:21Z; made 2026-12-07T00:14:45Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2021__PJM_DOM.csv (3,012,357 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2021__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2021 PJM_DOM rows=8760 of 710831; source file date 2026-10-22T10:45:44Z; made 2026-12-07T00:14:46Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2022__PJM_DOM.csv (2,996,727 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2022__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2022 PJM_DOM rows=8713 of 712831; source file date 2026-10-22T05:59:09Z; made 2026-12-07T00:14:48Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2023__PJM_DOM.csv (2,996,495 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2023__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2023 PJM_DOM rows=8711 of 717332; source file date 2026-10-22T04:39:41Z; made 2026-12-07T00:14:49Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2024__PJM_DOM.csv (3,004,934 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2024__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2024 PJM_DOM rows=8735 of 726716; source file date 2026-10-22T03:15:44Z; made 2026-12-07T00:14:50Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2025__PJM_DOM.csv (3,004,590 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_subba_demand_hourly_2025__PJM_DOM.csv.done (127 bytes): eia930_subba_demand_hourly_2025 PJM_DOM rows=8734 of 723617; source file date 2026-10-22T01:59:11Z; made 2026-12-07T00:14:51Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia861m_utility_sales_monthly__19876_VA_com.csv (29,620 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia861m_utility_sales_monthly__19876_VA_com.csv.done (130 bytes): eia861m_utility_sales_monthly 19876_VA_com rows=115 of 1051488; source file date 2026-10-23T00:18:39Z; made 2026-12-07T00:14:53Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/ercot_zone_prices_history__rtm_LZ_WEST.csv (95,258,026 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/ercot_zone_prices_history__rtm_LZ_WEST.csv.done (128 bytes): ercot_zone_prices_history rtm_LZ_WEST rows=417600 of 2505600; source file date 2026-12-05T04:16:19Z; made 2026-12-07T00:14:57Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/ercot_all_hub_prices_history__rtm_HB_SOUTH.csv (96,238,670 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/ercot_all_hub_prices_history__rtm_HB_SOUTH.csv.done (132 bytes): ercot_all_hub_prices_history rtm_HB_SOUTH rows=418272 of 3136896; source file date 2026-12-06T18:21:03Z; made 2026-12-07T00:15:04Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/ercot_all_hub_prices_history__rtm_HB_NORTH.csv (96,235,263 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/ercot_all_hub_prices_history__rtm_HB_NORTH.csv.done (132 bytes): ercot_all_hub_prices_history rtm_HB_NORTH rows=418272 of 3136896; source file date 2026-12-06T18:21:03Z; made 2026-12-07T00:15:04Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia861m_utility_sales_monthly__14127_NE_com.csv (30,007 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia861m_utility_sales_monthly__14127_NE_com.csv.done (130 bytes): eia861m_utility_sales_monthly 14127_NE_com rows=115 of 1051488; source file date 2026-10-23T00:18:39Z; made 2026-12-07T00:14:53Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_region_pair_hourly__CAN_NY.csv (9,709,428 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_region_pair_hourly__CAN_NY.csv.done (122 bytes): eia930_region_pair_hourly CAN_NY rows=73897 of 1831534; source file date 2026-12-06T18:42:32Z; made 2026-12-07T00:15:06Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_region_hourly__NE_ti.csv (9,900,171 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_region_hourly__NE_ti.csv.done (116 bytes): eia930_region_hourly NE_ti rows=73916 of 3082826; source file date 2026-12-06T18:37:08Z; made 2026-12-07T00:15:10Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_demand_hourly__ERCO_demand.csv (9,600,237 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_demand_hourly__ERCO_demand.csv.done (125 bytes): eia930_ba_demand_hourly ERCO_demand rows=73849 of 7878046; source file date 2026-12-06T18:37:09Z; made 2026-12-07T00:15:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia923_plant_fuel_annual__fuel_NG.csv (39,603,647 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia923_plant_fuel_annual__fuel_NG.csv.done (122 bytes): eia923_plant_fuel_annual fuel_NG rows=109894 of 872492; source file date 2026-10-21T21:13:15Z; made 2026-12-07T00:15:22Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_all_emissions__ERCO_co2gen.csv (16,247,512 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_all_emissions__ERCO_co2gen.csv.done (122 bytes): eia930_all_emissions ERCO_co2gen rows=72984 of 4388304; source file date 2026-11-30T04:56:01Z; made 2026-12-07T00:15:29Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_supply_hourly__ERCO_netgen.csv (10,191,029 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_supply_hourly__ERCO_netgen.csv.done (125 bytes): eia930_ba_supply_hourly ERCO_netgen rows=73849 of 9191596; source file date 2026-12-06T18:37:10Z; made 2026-12-07T00:15:39Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_demand_hourly__region_TEX_demand.csv (9,600,237 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_demand_hourly__region_TEX_demand.csv.done (131 bytes): eia930_ba_demand_hourly region_TEX_demand rows=73849 of 7878046; source file date 2026-12-06T18:37:09Z; made 2026-12-07T00:15:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_demand_hourly__region_CAR_demand.csv (46,421,542 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia930_ba_demand_hourly__region_CAR_demand.csv.done (132 bytes): eia930_ba_demand_hourly region_CAR_demand rows=369234 of 7878046; source file date 2026-12-06T18:37:09Z; made 2026-12-07T00:15:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__US_ALL.csv (306,963 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__US_ALL.csv.done (122 bytes): eia_state_generation_monthly US_ALL rows=309 of 201776; source file date 2026-11-28T17:59:31Z; made 2026-12-07T00:15:39Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__GA_AL_COW.csv (1,229,278 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__GA_AL_COW.csv.done (126 bytes): eia_state_generation_monthly GA_AL_COW rows=1236 of 201776; source file date 2026-11-28T17:59:31Z; made 2026-12-07T00:15:39Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__FL_NG.csv (614,649 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__FL_NG.csv.done (121 bytes): eia_state_generation_monthly FL_NG rows=618 of 201776; source file date 2026-11-28T17:59:31Z; made 2026-12-07T00:15:39Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__AZ_NM_SUN.csv (1,111,722 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_state_generation_monthly__AZ_NM_SUN.csv.done (126 bytes): eia_state_generation_monthly AZ_NM_SUN rows=1119 of 201776; source file date 2026-11-28T17:59:31Z; made 2026-12-07T00:15:39Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_retail_sales_monthly__US_COM.csv (140,897 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_retail_sales_monthly__US_COM.csv.done (118 bytes): eia_retail_sales_monthly US_COM rows=309 of 229691; source file date 2026-11-28T17:59:20Z; made 2026-12-07T00:15:40Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_world_oil_monthly__USA_WORL_53.csv (189,984 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts/eia_world_oil_monthly__USA_WORL_53.csv.done (120 bytes): eia_world_oil_monthly USA_WORL_53 rows=804 of 541215; source file date 2026-10-23T10:10:59Z; made 2026-12-07T00:15:40Z
+removed the empty folder C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d4_work/_extracts
+extracts removed: 26; bytes freed: 463,682,811

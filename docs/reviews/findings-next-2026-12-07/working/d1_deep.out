@@ -1,0 +1,161 @@
+source: C:/Users/Shared/Documents/erw-w2/runs/deep/2026-11-19/<folder>/<family>.json (written by warehouse/analysis/findings/deep/builder.py run(), lines 362 to 366;
+        events and large_load by their own modules' run()). Keys read: candidates, claims, passed, drafts, loaded, dry_run, results.
+claims = the file's key 'claims' = its rows (len(results)): one a region of a candidate, held-grid and no-claim rows included.
+tested = rows that carry the key 'passed' (a claim the tests were run on; whole_hunt.read's rule).
+
+| folder | file | cand(key) | cand(rows) | claims | held | noclaim | tested | passed | drafts | loaded | dry | files | tested/draft | claims/draft | pass/tested |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| authorities | authorities.json | 2 | 2 | 79 | 0 | 19 | 60 | 13 | 7 | 7 | False | 7 | 8.57 | 11.29 | 0.22 |
+| boem502 | boem502.json | 3 | 3 | 3 | 0 | 0 | 3 | 3 | 3 | 3 | False | 3 | 1.00 | 1.00 | 1.00 |
+| cross502 | cross502.json | 4 | 4 | 28 | 0 | 0 | 28 | 10 | 9 | 9 | False | 9 | 3.11 | 3.11 | 0.36 |
+| cross502_util | cross502_util.json | 2 | 2 | 26 | 0 | 0 | 26 | 12 | 8 | 8 | False | 8 | 3.25 | 3.25 | 0.46 |
+| events | events.json | none | 9 | 113 | 0 | 0 | 113 | 42 | 30 | 30 | False | 30 | 3.77 | 3.77 | 0.37 |
+| forecasts | forecasts.json | 3 | 3 | 108 | 0 | 0 | 108 | 67 | 18 | 18 | False | 18 | 6.00 | 6.00 | 0.62 |
+| forecasts_revisions | forecasts_revisions.json | 2 | 2 | 74 | 0 | 0 | 74 | 25 | 12 | 12 | False | 12 | 6.17 | 6.17 | 0.34 |
+| gas502 | gas502.json | 2 | 2 | 94 | 0 | 0 | 94 | 31 | 10 | 10 | False | 10 | 9.40 | 9.40 | 0.33 |
+| large_load | large_load.json | none | 17 | 17 | 0 | 0 | 17 | 15 | 15 | 15 | False | 15 | 1.13 | 1.13 | 0.88 |
+| large_load_size | large_load.json | none | 7 | 7 | 0 | 0 | 7 | 1 | 1 | 1 | False | 1 | 7.00 | 7.00 | 0.14 |
+| misc502 | misc502.json | 2 | 2 | 100 | 0 | 0 | 100 | 5 | 5 | 5 | False | 5 | 20.00 | 20.00 | 0.05 |
+| oilx502 | oilx502.json | 2 | 2 | 87 | 0 | 51 | 36 | 13 | 12 | 12 | False | 12 | 3.00 | 7.25 | 0.36 |
+| ops502 | ops502.json | 4 | 4 | 89 | 0 | 1 | 88 | 27 | 10 | 10 | False | 10 | 8.80 | 8.90 | 0.31 |
+| part_d | part_d.json | 6 | 6 | 156 | 0 | 4 | 152 | 102 | 20 | 20 | False | 20 | 7.60 | 7.80 | 0.67 |
+| regions | regions.json | 10 | 10 | 57 | 0 | 2 | 55 | 35 | 27 | 27 | False | 27 | 2.04 | 2.11 | 0.64 |
+| rte502 | rte502.json | 6 | 6 | 6 | 0 | 0 | 6 | 3 | 3 | 3 | False | 3 | 2.00 | 2.00 | 0.50 |
+| seds502 | seds502.json | 5 | 5 | 258 | 0 | 2 | 256 | 243 | 18 | 18 | False | 18 | 14.22 | 14.33 | 0.95 |
+| seds502_tariffs | seds502_tariffs.json | 3 | 3 | 156 | 0 | 0 | 156 | 156 | 12 | 12 | False | 12 | 13.00 | 13.00 | 1.00 |
+| the_rest | the_rest.json | 2 | 2 | 19 | 0 | 1 | 18 | 9 | 8 | 0 | True | 8 | 2.25 | 2.38 | 0.50 |
+| trade | trade.json | 9 | 9 | 196 | 0 | 1 | 195 | 76 | 34 | 34 | False | 34 | 5.74 | 5.76 | 0.39 |
+| utilities861 | utilities861.json | 4 | 4 | 276 | 0 | 0 | 276 | 187 | 17 | 17 | False | 17 | 16.24 | 16.24 | 0.68 |
+| weather | weather.json | 2 | 2 | 26 | 0 | 0 | 26 | 3 | 3 | 3 | False | 18 | 8.67 | 8.67 | 0.12 |
+| world_power | world_power.json | 6 | 6 | 96 | 0 | 8 | 88 | 74 | 16 | 16 | False | 16 | 5.50 | 6.00 | 0.84 |
+| worldco2 | worldco2.json | 3 | 3 | 93 | 0 | 1 | 92 | 89 | 12 | 12 | False | 12 | 7.67 | 7.75 | 0.97 |
+| worldcoal | worldcoal.json | 3 | 3 | 57 | 0 | 0 | 57 | 49 | 12 | 12 | False | 12 | 4.75 | 4.75 | 0.86 |
+| worldoil | worldoil.json | 4 | 4 | 156 | 0 | 10 | 146 | 128 | 16 | 16 | False | 16 | 9.12 | 9.75 | 0.88 |
+
+== consistency of each file with itself ==
+  authorities: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  boem502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  cross502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  cross502_util: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  events: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  forecasts: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  forecasts_revisions: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  gas502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  large_load: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  large_load_size: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  misc502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  oilx502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  ops502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  part_d: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  regions: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  rte502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  seds502: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  seds502_tariffs: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  the_rest: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  trade: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  utilities861: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  weather: drafts key 3 but 18 scan-deep-<id>.json files in the folder
+  world_power: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  worldco2: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  worldcoal: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+  worldoil: agrees (claims = rows, passed, drafts, files, rows = tested + held + no claim)
+
+== totals ==
+  all 26 folders: folders 26; candidates by key 89 (in 23 files; 3 files have no key), candidates with rows 122; claims 2377; held grid 0; no claim 100; tested 2277; passed 1418; drafts 338; loaded 330; draft files 353; tested per draft 6.74; claims per draft 7.03; tested per loaded draft 6.90; passed of tested 0.62; passed per draft 4.20
+  the 23 folders tested by hunt.test_claim (the five tests): folders 23; candidates by key 89 (in 23 files; 0 files have no key), candidates with rows 89; claims 2240; held grid 0; no claim 100; tested 2140; passed 1360; drafts 292; loaded 284; draft files 307; tested per draft 7.33; claims per draft 7.67; tested per loaded draft 7.54; passed of tested 0.64; passed per draft 4.66
+  events, large_load, large_load_size (their own tests, not the five): folders 3; candidates by key 0 (in 0 files; 3 files have no key), candidates with rows 33; claims 137; held grid 0; no claim 0; tested 137; passed 58; drafts 46; loaded 46; draft files 46; tested per draft 2.98; claims per draft 2.98; tested per loaded draft 2.98; passed of tested 0.42; passed per draft 1.26
+  the 25 folders that are not a dry run: folders 25; candidates by key 87 (in 22 files; 3 files have no key), candidates with rows 120; claims 2358; held grid 0; no claim 99; tested 2259; passed 1409; drafts 330; loaded 330; draft files 345; tested per draft 6.85; claims per draft 7.15; tested per loaded draft 6.85; passed of tested 0.62; passed per draft 4.27
+  the five-test folders that are not a dry run (22): folders 22; candidates by key 87 (in 22 files; 0 files have no key), candidates with rows 87; claims 2221; held grid 0; no claim 99; tested 2122; passed 1351; drafts 284; loaded 284; draft files 299; tested per draft 7.47; claims per draft 7.82; tested per loaded draft 7.47; passed of tested 0.64; passed per draft 4.76
+
+== is a claim counted twice across folders? (candidate, region) pairs ==
+  rows 2377; distinct (candidate, region) 2377; pairs in more than one row 0
+  distinct candidate names with rows, all folders: 122; in more than one folder: []
+
+== the folder's draft files against the family file's 'drafts' ==
+  weather: 18 draft files, 3 ids in weather.json; 15 files not listed, 0 listed without a file
+    the files not listed, by candidate (flag.pattern): {'hot_hours': 1, 'winter_temp': 2, 'hot_mw': 3, 'cold_hours': 1, 'cold_ratio': 1, 'summer_temp': 1, 'cold_mw': 3, 'min_temp': 1, 'hot_ratio': 1, 'max_temp': 1}
+    their card.computed_at, to the minute: {'2026-11-19T11:23': 15}
+    weather.json: computed_at 2026-11-19T12:45:29Z, candidates ['cdd', 'hdd']
+    candidates of the unlisted files that have rows in weather.json: []; that have none: ['cold_hours', 'cold_mw', 'cold_ratio', 'hot_hours', 'hot_mw', 'hot_ratio', 'max_temp', 'min_temp', 'summer_temp', 'winter_temp']
+
+== tested claims: why a claim failed (the tests named in 'reason'), the five-test folders ==
+  tested 2140; failed 780
+    failed 'at least one typical yearly move': 541
+    failed 'half the change remains without the first year': 465
+    failed 'survives a change of window': 397
+    failed 'holds in more than one year': 38
+    failed 'sample large enough': 32
+
+== tested claims by span of years (last_year minus first_year plus 1), the five-test folders ==
+    span 2: tested 9, passed 0
+    span 3: tested 7, passed 0
+    span 4: tested 16, passed 3
+    span 5: tested 34, passed 11
+    span 6: tested 127, passed 12
+    span 7: tested 325, passed 123
+    span 8: tested 8, passed 3
+    span 9: tested 404, passed 280
+    span 10: tested 41, passed 35
+    span 11: tested 11, passed 7
+    span 12: tested 2, passed 1
+    span 13: tested 2, passed 2
+    span 15: tested 2, passed 0
+    span 16: tested 8, passed 3
+    span 17: tested 8, passed 1
+    span 18: tested 57, passed 31
+    span 19: tested 118, passed 37
+    span 20: tested 81, passed 51
+    span 21: tested 1, passed 0
+    span 23: tested 2, passed 1
+    span 25: tested 25, passed 23
+    span 28: tested 49, passed 38
+    span 30: tested 3, passed 3
+    span 33: tested 27, passed 17
+    span 34: tested 13, passed 11
+    span 35: tested 440, passed 421
+    span 36: tested 94, passed 31
+    span 42: tested 12, passed 11
+    span 45: tested 184, passed 178
+    span 46: tested 30, passed 26
+  (a span is the most full years a claim can rest on; a year between may be missing. The files do not keep the count of full years.)
+  grouped:
+    span 2 to 5: tested 66, passed 14, passed of tested 0.21
+    span 6 to 8: tested 460, passed 138, passed of tested 0.30
+    span 9 to 12: tested 458, passed 323, passed of tested 0.71
+    span 13 to 24: tested 279, passed 126, passed of tested 0.45
+    span 25 to 36: tested 651, passed 544, passed of tested 0.84
+    span 37 to 46: tested 226, passed 215, passed of tested 0.95
+    all spans: tested 2140, passed 1360
+
+== rows whose region words name a held or paused grid (ISO-NE, MISO, NYISO, SPP): counts only, no figure ==
+  builder.run marks a row 'a grid that needs a license or is held' only when hunt.grid_of(region) names one; rows so marked, all folders: 0
+  rows whose 'words' or 'region' carry one of those grids' names: 59; tested 55; passed 19; drafted 11 (of them outside the dry run the_rest: 10)
+      drafted, cross502: region xp5_isne: words: ISO New England (ISNE; FERC 714 planning area 76)
+      drafted, cross502: region xp5_nyis: words: the New York ISO (NYIS; FERC 714 planning area 100)
+      drafted, cross502: region xp3_isne: words: ISO New England (ISNE; FERC 714 planning area 76)
+      drafted, cross502: region xp3_miso: words: MISO (MISO; FERC 714 planning area 203)
+      drafted, forecasts: region pa_203: words: MISO (FERC 714 planning area 203)
+      drafted, forecasts_revisions: region pa_146: words: Southwest Power Pool (FERC 714 planning area 146)
+      drafted, the_rest: region ci_miso: words: MISO's balancing authority
+      drafted, trade: region bt_hqt_nyis: words: Hydro-Quebec (HQT) to the New York ISO (NYIS)
+      drafted, trade: region bt_ieso_miso: words: Ontario's IESO (IESO) to MISO (MISO)
+      drafted, trade: region bt_mheb_miso: words: Manitoba Hydro (MHEB) to MISO (MISO)
+      drafted, trade: region bt_miso_tva: words: MISO (MISO) to the Tennessee Valley Authority (TVA)
+    authorities: rows 8, tested 5, passed 0, drafted 0: drafted slugs []
+    cross502: rows 16, tested 16, passed 5, drafted 4: drafted slugs ['peak-vs-5y-xp5-isne', 'peak-vs-5y-xp5-nyis', 'peak-vs-3y-xp3-isne', 'peak-vs-3y-xp3-miso']
+    forecasts: rows 12, tested 12, passed 7, drafted 1: drafted slugs ['energy-growth-pa-203']
+    forecasts_revisions: rows 8, tested 8, passed 1, drafted 1: drafted slugs ['summer-revision-pa-146']
+    the_rest: rows 4, tested 3, passed 1, drafted 1: drafted slugs ['carbon-consumed-ci-miso']
+    trade: rows 11, tested 11, passed 5, drafted 4: drafted slugs ['tie-flow-bt-hqt-nyis', 'tie-flow-bt-ieso-miso', 'tie-flow-bt-mheb-miso', 'tie-flow-bt-miso-tva']
+  (EIA's own regions for New York and New England, such as rp_can_ny and rn_ne of the trade folder, carry no grid name and are not in this count;
+   docs/methods/automated_analysis_findings.md line 177 names them.)
+
+== item 3: what the audit's own rates give (docs/reviews/analysis-model-audit-2026-11-26.md lines 85 to 89; a1.out.txt) ==
+  The audit states no single per-claim false pass rate. It states a share passing all five tests for three kinds of series with no trend,
+  at six lengths (a1.out.txt, share_passing_all_five). Lowest and highest of each row, times the claims tested here:
+  five-test folders, all 23: N tested 2140, k passed 1360, k/N 0.6355
+    independent years (iid): 0.1148 to 0.1555 of N = 245.7 to 332.8 passes if every claim were such a series and the claims were independent
+    persistent years (AR(1), rho 0.7): 0.3775 to 0.4320 of N = 807.9 to 924.5 passes if every claim were such a series and the claims were independent
+    a random walk: 0.5025 to 0.8277 of N = 1075.3 to 1771.3 passes if every claim were such a series and the claims were independent
+  Not said by this arithmetic: the claims are not independent (regions of one candidate share years and causes), the series are not of one kind,
+  and a1 ran with n_floor 1 (the 'sample large enough' test always passed), where the hunt's candidates set their own floors.

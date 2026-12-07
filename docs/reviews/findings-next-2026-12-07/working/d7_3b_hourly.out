@@ -1,0 +1,58 @@
+run at 2026-12-07T00:26:50Z
+eia930_ba_demand_hourly demand_mw: 147,746 rows, 0 second rows of an hour, no number 0, basis {'adjusted': 147746}
+   value equals x_value_adjusted where adjusted is held: 147746 of 147746 | value equals x_value_reported: 147545 of 147545
+eia930_ba_supply_hourly total_interchange_mw: 145,258 rows, 0 second rows of an hour, no number 0, basis {'adjusted': 145258}
+   value equals x_value_adjusted where adjusted is held: 145258 of 145258 | value equals x_value_reported: 145249 of 145258
+
+Step 1. How EIA's day is cut: days of 2019 to 2025 on which my sum of hours equals the daily table's value (to 0.5 MWh)
+variable | column summed | timestamp is the hour's | day in | days compared | equal | share
+demand | value | start | America/New_York | 5114 | 5007 | 0.9791
+demand | value | start | EST | 5114 | 1680 | 0.3285
+demand | value | end | America/New_York | 5113 | 2 | 0.0004
+demand | value | end | EST | 5113 | 2 | 0.0004
+demand | x_value_reported | start | America/New_York | 5112 | 4988 | 0.9757
+demand | x_value_reported | start | EST | 5112 | 1674 | 0.3275
+demand | x_value_reported | end | America/New_York | 5111 | 2 | 0.0004
+demand | x_value_reported | end | EST | 5111 | 2 | 0.0004
+demand | x_value_adjusted | start | America/New_York | 5114 | 5007 | 0.9791
+demand | x_value_adjusted | start | EST | 5114 | 1680 | 0.3285
+demand | x_value_adjusted | end | America/New_York | 5113 | 2 | 0.0004
+demand | x_value_adjusted | end | EST | 5113 | 2 | 0.0004
+total interchange | value | start | America/New_York | 4999 | 4972 | 0.9946
+total interchange | value | start | EST | 4999 | 1790 | 0.3581
+total interchange | value | end | America/New_York | 4999 | 43 | 0.0086
+total interchange | value | end | EST | 4999 | 21 | 0.0042
+total interchange | x_value_reported | start | America/New_York | 4999 | 4972 | 0.9946
+total interchange | x_value_reported | start | EST | 4999 | 1790 | 0.3581
+total interchange | x_value_reported | end | America/New_York | 4999 | 43 | 0.0086
+total interchange | x_value_reported | end | EST | 4999 | 21 | 0.0042
+total interchange | x_value_adjusted | start | America/New_York | 4999 | 4972 | 0.9946
+total interchange | x_value_adjusted | start | EST | 4999 | 1790 | 0.3581
+total interchange | x_value_adjusted | end | America/New_York | 4999 | 43 | 0.0086
+total interchange | x_value_adjusted | end | EST | 4999 | 21 | 0.0042
+best for demand: column value, timestamp the hour's start, day in America/New_York: 5007 of 5114 days equal
+best for total interchange: column value, timestamp the hour's start, day in America/New_York: 4972 of 4999 days equal
+
+Step 2. The measure from hourly rows summed to days by the best way of step 1
+
+caiso (eia930:CISO): days with every hour of demand 3077 of 3081; with every hour of interchange 2948 of 3006; both 2948
+year | days that count (hourly route) | k | measure from hourly rows | the draft's value (daily tables) | difference | the draft's n | same to the printed 1 decimal
+2019 | 365 | 19 | 21.578031 | 21.578031 | +0.000000 | 365 | yes
+2020 | 366 | 19 | 22.380822 | 22.380822 | +0.000000 | 366 | yes
+2021 | 363 | 19 | 18.889136 | 18.889136 | +0.000000 | 363 | yes
+2022 | 365 | 19 | 19.208914 | 19.208914 | +0.000000 | 365 | yes
+2023 | 359 | 18 | 7.930713 | 7.930713 | +0.000000 | 357 | yes
+2024 | 253 | 13 | 10.246057 | 10.746853 | -0.500796 | 345 | NO
+2025 | 361 | 19 | 11.479877 | 11.479877 | -0.000000 | 361 | yes
+2026 | 333 | 17 | 9.196090 | 9.196090 | +0.000000 | 329 | yes
+
+ercot (eia930:ERCO): days with every hour of demand 3074 of 3080; with every hour of interchange 3061 of 3078; both 3061
+year | days that count (hourly route) | k | measure from hourly rows | the draft's value (daily tables) | difference | the draft's n | same to the printed 1 decimal
+2019 | 363 | 19 | 0.538294 | 0.538294 | +0.000000 | 363 | yes
+2020 | 366 | 19 | 0.451127 | 0.451127 | +0.000000 | 366 | yes
+2021 | 363 | 19 | 0.704124 | 0.704124 | +0.000000 | 363 | yes
+2022 | 365 | 19 | 0.801764 | 0.801764 | +0.000000 | 365 | yes
+2023 | 360 | 18 | 0.497937 | 0.497937 | +0.000000 | 360 | yes
+2024 | 365 | 19 | 0.148692 | 0.148692 | +0.000000 | 365 | yes
+2025 | 362 | 19 | 0.051981 | 0.051981 | +0.000000 | 362 | yes
+2026 | 339 | 17 | 0.114252 | 0.114252 | +0.000000 | 327 | yes

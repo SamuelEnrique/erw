@@ -1,0 +1,223 @@
+PART 3: persistence
+latest day 2026-12-06: 203 flags; distinct flag_key 203; distinct (rule, table, entity, variable) 203; distinct series (table, series_key) 203; distinct ids 203
+  series of the latest day carrying more than one flag: 0
+  (rule, table, entity, variable) keys shared by more than one flag of the latest day: 0 (they differ in node, market, freq or an extra key column)
+  flags of the latest day marked draft: 6
+
+of the latest day's flags, how many were also flagged on each earlier day
+  day         flags_that_day  same flag_key  same (rule,table,entity,variable)  same id (same date too)  share of latest (flag_key)
+  2026-10-11              15             10                                 10                        6  0.049
+  2026-10-12              15             10                                 10                        6  0.049
+  2026-10-13              15             10                                 10                        6  0.049
+  2026-10-14              11             10                                 10                        6  0.049
+  2026-10-15              11             10                                 10                        6  0.049
+  2026-10-16              11             10                                 10                        6  0.049
+  2026-10-17              11             10                                 10                        6  0.049
+  2026-10-18              11             10                                 10                        6  0.049
+  2026-10-19              11             10                                 10                        6  0.049
+  2026-10-20              12             10                                 10                        6  0.049
+  2026-10-21              12             10                                 10                        6  0.049
+  2026-10-22             176             95                                 95                       91  0.468
+  2026-10-23             211            118                                118                      114  0.581
+  2026-10-24             316            190                                190                      190  0.936
+  2026-10-25             315            190                                190                      190  0.936
+  2026-10-26             315            190                                190                      190  0.936
+  2026-10-27             290            190                                190                      190  0.936
+  2026-10-28             290            190                                190                      190  0.936
+  2026-10-29             291            190                                190                      190  0.936
+  2026-10-30             289            190                                190                      190  0.936
+  2026-10-31             289            190                                190                      190  0.936
+  2026-11-01             290            190                                190                      190  0.936
+  2026-11-02             293            192                                192                      190  0.946
+  2026-11-03             292            192                                192                      190  0.946
+  2026-11-04             292            192                                192                      190  0.946
+  2026-11-05             292            192                                192                      190  0.946
+  2026-11-06             292            192                                192                      190  0.946
+  2026-11-07             295            193                                193                      191  0.951
+  2026-11-08             203            194                                194                      192  0.956
+  2026-11-09             202            194                                194                      192  0.956
+  2026-11-10             198            194                                194                      192  0.956
+  2026-11-12             197            194                                194                      192  0.956
+  2026-11-13             197            194                                194                      192  0.956
+  2026-11-14             197            194                                194                      192  0.956
+  2026-11-15             197            194                                194                      192  0.956
+  2026-11-16             198            194                                194                      192  0.956
+  2026-11-17             197            194                                194                      192  0.956
+  2026-11-18             196            194                                194                      192  0.956
+  2026-11-19             198            196                                196                      194  0.966
+  2026-11-20             201            197                                197                      195  0.970
+  2026-11-21             201            197                                197                      195  0.970
+  2026-11-22             201            197                                197                      195  0.970
+  2026-11-23             200            197                                197                      195  0.970
+  2026-11-24             200            197                                197                      195  0.970
+  2026-11-25             202            198                                198                      196  0.975
+  2026-11-26             203            198                                198                      196  0.975
+  2026-11-27             203            198                                198                      196  0.975
+  2026-11-28             204            198                                198                      196  0.975
+  2026-11-29             205            199                                199                      197  0.980
+  2026-11-30             202            197                                197                      197  0.970
+  2026-12-01             202            199                                199                      197  0.980
+  2026-12-02             204            201                                201                      199  0.990
+  2026-12-03             202            201                                201                      199  0.990
+  2026-12-04             201            201                                201                      199  0.990
+  2026-12-05             201            201                                201                      199  0.990
+  2026-12-06             203            203                                203                      203  1.000
+
+flagged on every day of a window (same flag_key; the same count by (rule, table, entity, variable) in brackets; same id, that is the same flagged date, in braces)
+  all 56 days held (56 days, 2026-10-11 to 2026-12-06): 10 [10] {6}; distinct series 10; of the latest day's 203 flag keys: 4.9 percent
+  the days from 2026-10-22 (first day over 170 flags) (45 days, 2026-10-22 to 2026-12-06): 95 [95] {91}; distinct series 95; of the latest day's 203 flag keys: 46.8 percent
+  the days from 2026-11-08 (first day near 200 flags) (28 days, 2026-11-08 to 2026-12-06): 192 [192] {192}; distinct series 192; of the latest day's 203 flag keys: 94.6 percent
+  the last 30 days held (30 days, 2026-11-06 to 2026-12-06): 190 [190] {190}; distinct series 190; of the latest day's 203 flag keys: 93.6 percent
+  the last 14 days held (14 days, 2026-11-23 to 2026-12-06): 195 [195] {195}; distinct series 195; of the latest day's 203 flag keys: 96.1 percent
+  the last 7 days held (7 days, 2026-11-30 to 2026-12-06): 197 [197] {197}; distinct series 197; of the latest day's 203 flag keys: 97.0 percent
+  the last 5 days held (5 days, 2026-12-02 to 2026-12-06): 201 [201] {199}; distinct series 201; of the latest day's 203 flag keys: 99.0 percent
+  the last 2 days held (2 days, 2026-12-05 to 2026-12-06): 201 [201] {199}; distinct series 201; of the latest day's 203 flag keys: 99.0 percent
+
+days (of 56) on which each of the latest day's 203 flag keys was flagged: min 1, median 44, max 56
+  1 to 10 days: 5
+  11 to 20 days: 4
+  21 to 30 days: 2
+  31 to 40 days: 2
+  41 to 50 days: 180
+  51 to 60 days: 10
+first held day on which each of the latest day's flag keys was flagged:
+  2026-10-11: 10
+  2026-10-22: 85
+  2026-10-23: 23
+  2026-10-24: 72
+  2026-11-02: 2
+  2026-11-07: 1
+  2026-11-08: 1
+  2026-11-19: 2
+  2026-11-20: 1
+  2026-11-25: 1
+  2026-11-29: 1
+  2026-12-01: 2
+  2026-12-06: 2
+
+new each day: flag ids and flag keys not seen on any earlier held day (the first day has no earlier day)
+  day         flags  new ids  new flag_keys  new by rule (ids)
+  2026-10-11     15       15             15  {'spike': 3, 'record': 11, 'weekly': 1}
+  2026-10-12     15        0              0  {}
+  2026-10-13     15        0              0  {}
+  2026-10-14     11        0              0  {}
+  2026-10-15     11        0              0  {}
+  2026-10-16     11        0              0  {}
+  2026-10-17     11        0              0  {}
+  2026-10-18     11        0              0  {}
+  2026-10-19     11        0              0  {}
+  2026-10-20     12        1              1  {'spike': 1}
+  2026-10-21     12        0              0  {}
+  2026-10-22    176      164            164  {'record': 160, 'weekly': 4}
+  2026-10-23    211       35             35  {'record': 34, 'weekly': 1}
+  2026-10-24    316      110            104  {'record': 108, 'weekly': 2}
+  2026-10-25    315        0              0  {}
+  2026-10-26    315        0              0  {}
+  2026-10-27    290        0              0  {}
+  2026-10-28    290        1              1  {'weekly': 1}
+  2026-10-29    291        2              1  {'weekly': 2}
+  2026-10-30    289        0              0  {}
+  2026-10-31    289        0              0  {}
+  2026-11-01    290        1              1  {'weekly': 1}
+  2026-11-02    293        4              4  {'record': 4}
+  2026-11-03    292        0              0  {}
+  2026-11-04    292        0              0  {}
+  2026-11-05    292        0              0  {}
+  2026-11-06    292        0              0  {}
+  2026-11-07    295        3              3  {'record': 3}
+  2026-11-08    203        1              1  {'record': 1}
+  2026-11-09    202        0              0  {}
+  2026-11-10    198        0              0  {}
+  2026-11-12    197        0              0  {}
+  2026-11-13    197        0              0  {}
+  2026-11-14    197        0              0  {}
+  2026-11-15    197        0              0  {}
+  2026-11-16    198        1              1  {'record': 1}
+  2026-11-17    197        0              0  {}
+  2026-11-18    196        0              0  {}
+  2026-11-19    198        2              2  {'record': 2}
+  2026-11-20    201        3              3  {'weekly': 2, 'record': 1}
+  2026-11-21    201        2              0  {'weekly': 2}
+  2026-11-22    201        2              1  {'weekly': 1, 'record': 1}
+  2026-11-23    200        0              0  {}
+  2026-11-24    200        0              0  {}
+  2026-11-25    202        2              2  {'record': 2}
+  2026-11-26    203        1              1  {'record': 1}
+  2026-11-27    203        0              0  {}
+  2026-11-28    204        1              1  {'weekly': 1}
+  2026-11-29    205        2              1  {'record': 1, 'weekly': 1}
+  2026-11-30    202        3              2  {'weekly': 2, 'spike': 1}
+  2026-12-01    202        3              2  {'weekly': 2, 'record': 1}
+  2026-12-02    204        4              0  {'record': 2, 'weekly': 2}
+  2026-12-03    202        1              0  {'weekly': 1}
+  2026-12-04    201        1              0  {'weekly': 1}
+  2026-12-05    201        1              0  {'weekly': 1}
+  2026-12-06    203        4              2  {'record': 3, 'weekly': 1}
+  the days of 463 tables (2026-11-30 to 2026-12-06, 7 days): new ids a day [3, 3, 4, 1, 1, 1, 4], sum 17
+  the days from 2026-11-08 (28 days): new ids a day min 0, median 1.0, max 4, sum 34
+  distinct flag ids over all 56 days: 370; distinct flag keys: 348
+
+the latest day's flags by the month (or day) of the flagged point ('date'), with the scan date 2026-12-06
+  2026-07  record  monthly value    141
+  2026-08  record  monthly value    46
+  2026-09  record  monthly value    9
+  2026-10  record  monthly value    2
+  2026-11  record  monthly value    2
+  2026-12  record  daily value      2
+  2026-12  weekly  weekly change    1
+  direction: {'low': 45, 'high': 158}
+  history points of the 200 monthly record flags ('history.points'): min 61, lower quartile 114, median 114.0, upper quartile 138, max 306
+  margin in robust standard deviations of the 202 record flags ('compared.margin_sigmas'): min 0.0258, lower quartile 0.6474, median 0.9218999999999999, upper quartile 1.8287, max 552.5288
+    margin_sigmas from 0.5 to under 1: 93
+    margin_sigmas from 1 to under 2: 45
+    margin_sigmas from 2 to under 5: 24
+    margin_sigmas from 5 to under 50: 15
+    margin_sigmas from 50 to under inf: 6
+  points the old record stood ('compared.stood_points'): min 24, median 49.0, max 2115
+  record flags with a 'held_record' beside the record until now (a fresh point before had already beaten the held record): 23
+
+tables with the most flags on 2026-12-06 (flags.json 'table'; series scanned from scan_summary.json 'tables[].scanned')
+  tables with at least one flag: 33 of 463 scanned; tables with series scanned > 0: 171
+  rank  table                                              flags  share of the day's flags  cumulative  series scanned  flags per 1,000 scanned  rules
+     1  eia861m_utility_sales_monthly                         67                     33.0%       33.0%            5769                    11.61  {'record': 67}
+     2  eurostat_oil_monthly                                  25                     12.3%       45.3%            1882                    13.28  {'record': 25}
+     3  onrr_revenue_monthly                                  15                      7.4%       52.7%            1592                     9.42  {'record': 15}
+     4  eia_state_generation_monthly                          12                      5.9%       58.6%             705                    17.02  {'record': 12}
+     5  eia_petroleum_snd_monthly                             10                      4.9%       63.5%            3459                     2.89  {'record': 10}
+     6  eurostat_gas_balance_monthly                           7                      3.4%       67.0%             313                    22.36  {'record': 7}
+     7  eurostat_electricity_monthly                           7                      3.4%       70.4%             802                     8.73  {'record': 7}
+     8  eia_retail_sales_monthly                               7                      3.4%       73.9%             612                    11.44  {'record': 7}
+     9  eia_petroleum_exports_by_destination                   6                      3.0%       76.8%             648                     9.26  {'record': 6}
+    10  eia_retail_electricity_prices                          6                      3.0%       79.8%             351                    17.09  {'record': 6}
+    11  eurostat_crude_imports_monthly                         4                      2.0%       81.8%             362                    11.05  {'record': 4}
+    12  eia_net_imports_monthly                                4                      2.0%       83.7%             271                    14.76  {'record': 4}
+    13  eia_petroleum_stocks_state_monthly                     3                      1.5%       85.2%             511                     5.87  {'record': 3}
+    14  statcan_petroleum_products_monthly                     3                      1.5%       86.7%             778                     3.86  {'record': 3}
+  the flag counts by table in full: [('eia861m_utility_sales_monthly', 67), ('eurostat_oil_monthly', 25), ('onrr_revenue_monthly', 15), ('eia_state_generation_monthly', 12), ('eia_petroleum_snd_monthly', 10), ('eurostat_gas_balance_monthly', 7), ('eurostat_electricity_monthly', 7), ('eia_retail_sales_monthly', 7), ('eia_petroleum_exports_by_destination', 6), ('eia_retail_electricity_prices', 6), ('eurostat_crude_imports_monthly', 4), ('eia_net_imports_monthly', 4), ('eia_petroleum_stocks_state_monthly', 3), ('statcan_petroleum_products_monthly', 3), ('merchant_revenue_monthly', 2), ('eurostat_gas_imports_monthly', 2), ('interchange_pair_monthly', 2), ('eia_gas_consumption_state_monthly', 2), ('eia_refinery_production_monthly', 2), ('ree_spain_balance_monthly', 2), ('eia_power_fuel_stocks_monthly', 2), ('interchange_pair_daily', 2), ('eia_gas_trade_monthly', 1), ('eurostat_solid_fuels_monthly', 1), ('ercot_hub_prices_daily', 1), ('eia_padd_rail_barge_movements_monthly', 1), ('eia_oxygenate_production_monthly', 1), ('constraints_binding_monthly', 1), ('eurostat_crude_imports_by_field_monthly', 1), ('eia_crude_imports_detail_monthly', 1), ('clean_energy_summary', 1), ('statcan_oil_gas_supply_monthly', 1), ('emi_nz_generation_demand_monthly', 1)]
+  tables whose count in flags.json differs from scan_summary.json 'tables[].flags' (the summary counts before repeats and suppression): [('merchant_revenue_monthly', 2, 3), ('eurostat_gas_balance_monthly', 7, 11), ('eurostat_gas_imports_monthly', 2, 3), ('eurostat_oil_monthly', 25, 26), ('eurostat_electricity_monthly', 7, 8), ('eia_oxygenate_production_monthly', 1, 4), ('eia_net_imports_monthly', 4, 5), ('eia_petroleum_snd_monthly', 10, 13), ('statcan_oil_gas_supply_monthly', 1, 2)]
+
+  by the first word of the table's name: [('eia861m', 67), ('eia', 58), ('eurostat', 47), ('onrr', 15), ('interchange', 4), ('statcan', 4), ('merchant', 2), ('ree', 2), ('ercot', 1), ('constraints', 1), ('clean', 1), ('emi', 1)]
+  by the publisher prefix of the flag's 'source': [('eia', 125), ('eurostat', 47), ('onrr', 15), ('erw', 9), ('statcan', 4), ('ree', 2), ('emi', 1)]
+  flags with a 'geo' value: {True: 193, False: 10}
+
+==============================================================================================================
+PART 4: the flags suppressed by known faults (suppressed.json)
+2026-12-06: 18 suppressed flags
+  data_fault:eia930_ciso_generation_break: 18
+      ba_supply_monthly (record): 7
+      shoulder_hours_monthly (record): 11
+      entities: {'eia930:MISO': 2, 'eia930:CISO': 1, 'eia930:AZPS': 1, 'eia930:WWA': 2, 'eia930:ERCO': 1, 'iso:ercot': 11}
+      flagged dates: {'2026-07-01': 5, '2026-08-01': 13}
+  by rule: {'record': 18}; by table: {'ba_supply_monthly': 7, 'shoulder_hours_monthly': 11}
+
+over all days held: suppressed by reason, days on which the reason appears, and its tables
+  data_fault:eia930_ciso_generation_break: 848 flag-days on 56 days (2026-10-11 to 2026-12-06); distinct flag keys 25; rules {'spike': 10, 'weekly': 19, 'record': 819}
+      tables (flag-days): {'eia930_all_emissions': 29, 'shoulder_hours_monthly': 672, 'ba_supply_monthly': 147}
+  data_fault:eia930_interchange_impossible_pair_days: 267 flag-days on 35 days (2026-10-11 to 2026-11-15); distinct flag keys 14; rules {'record': 245, 'weekly': 22}
+      tables (flag-days): {'ba_supply_monthly': 245, 'eia930_daily_interchange': 22}
+  data_fault:eia930_daily_interchange_missing_days: 25 flag-days on 16 days (2026-10-21 to 2026-12-02); distinct flag keys 7; rules {'weekly': 25}
+      tables (flag-days): {'eia930_daily_interchange': 25}
+  data_fault:iso_realtime_price_gaps: 7 flag-days on 7 days (2026-11-23 to 2026-11-29); distinct flag keys 1; rules {'pair': 7}
+      tables (flag-days): {'iso_hub_prices_history': 7}
+  suppressed flag keys present on every one of the 56 days: 18; of the latest day's 18 suppressed keys, on every day: 18
+  suppressed a day: min 18, median 20.0, max 29

@@ -1,0 +1,20 @@
+28 November: 88 tested, 25 passing, 70 with a trend p; rows 143
+5 December: 96 tested, 25 passing, 70 with a trend p; rows 137
+keys whose state differs: 14
+   da_rt_spread|caiso_ZP26_evening | no claim -> failing, 2 full years
+   da_rt_spread|caiso_ZP26_late | no claim -> failing, 2 full years
+   da_rt_spread|caiso_ZP26_midday | no claim -> failing, 2 full years
+   da_rt_spread|caiso_ZP26_morning | no claim -> failing, 2 full years
+   da_rt_spread|caiso_ZP26_night | no claim -> failing, 2 full years
+   gas_sets_price|caiso | no claim -> failing, 2 full years
+   gas_sets_price|isone | no figure (held or licensed grid) -> no row
+   gas_sets_price|nyiso | no figure (held or licensed grid) -> no row
+   implied_heat_rate|caiso_ZP26 | no claim -> failing, 2 full years
+   negative_hours_zones|caiso_ZP26 | no claim -> failing, 2 full years
+   peak_hour_evening|isone | no figure (held or licensed grid) -> no row
+   peak_hour_evening|nyiso | no figure (held or licensed grid) -> no row
+   peak_hour_midday|isone | no figure (held or licensed grid) -> no row
+   peak_hour_midday|nyiso | no figure (held or licensed grid) -> no row
+stress_day_imports|caiso | 28 November: p 0.014312698896723014 q 0.06679259485137407 | 5 December: p 0.014312698896723014 q 0.06679259485137407
+stress_day_imports|ercot | 28 November: p 0.12050967384913797 q 0.232804051036853 | 5 December: p 0.12050967384913797 q 0.232804051036853
+passing keys the same on both days: True 25 25

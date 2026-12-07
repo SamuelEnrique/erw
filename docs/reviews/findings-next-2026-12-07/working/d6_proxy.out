@@ -1,0 +1,49 @@
+d6_proxy.mjs, run 2026-12-07T00:23:23.705Z
+HELD_FILES length 782 flags i | CLOSED_FILES ^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$ | matcher length 401
+
+== named addresses: eight files on disk today; three not on disk, asked as a rule test; one with its extension in capitals
+   (Windows finds it on disk whatever the case); then five other downloads of site/public/findings
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/erw_2026_impact_event_control.csv
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/impact_study.py
+404 for both             | on disk true  | matcher runs true  | HELD_FILES true  | /analysis-files/gallery/watch_nyiso_reg/.json
+404 for both             | on disk true  | matcher runs true  | HELD_FILES true  | /analysis-files/gallery/watch_spp_regup/.json
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /analysis-files/gallery/watch_curtailment_spp/.json
+404 for both             | on disk true  | matcher runs true  | HELD_FILES true  | /analysis-files/gallery/index.json
+404 for both             | on disk true  | matcher runs true  | HELD_FILES true  | /analysis-files/2026-W49/results.json
+404 for both             | on disk true  | matcher runs true  | HELD_FILES true  | /analysis-files/2026-W45/results.json
+served (open)            | on disk false | matcher runs true  | HELD_FILES false | /analysis-files/gallery/peak_premium_block/hub=CAPITL_iso=nyiso_window=7.json
+served (open)            | on disk false | matcher runs true  | HELD_FILES false | /analysis-files/gallery/peak_premium_block/hub=.H.INTERNAL_HUB_iso=isone_window=7.json
+served (open)            | on disk false | matcher runs true  | HELD_FILES false | /analysis-files/gallery/peak_premium_block/hub=INDIANA.HUB_iso=miso_window=7.json
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/erw_2026_impact_event_control.CSV
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/erw_2026_event_interchange_flips.csv
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/erw_2026_grids_peak_hour_solar.csv
+404 for both             | on disk true  | matcher runs true  | HELD_FILES true  | /findings/erw_2026_grids_spikes_batteries.csv
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/erw_2026_gas_share_hours.csv
+served (open)            | on disk true  | matcher runs true  | HELD_FILES false | /findings/erw_2026_negative_hours_hubs.csv
+
+== site/public/analysis-files: 216 files; by answer: {"404 for both":62,"served (open)":154}
+   files whose path carries nyiso, isone, iso-ne, miso, spp (any case): 21
+      2  miso | analysis-files/gallery/forecast_error | .json | served (open)
+      1  nyiso | analysis-files/gallery/watch_nyiso_reg | (none) | 404 for both
+      4  spp | analysis-files/gallery/da_rt_spread_by_hour | .json | served (open)
+      4  spp | analysis-files/gallery/implied_heat_rate | .json | served (open)
+      4  spp | analysis-files/gallery/negative_price_hours | .json | served (open)
+      4  spp | analysis-files/gallery/peak_premium_block | .json | served (open)
+      1  spp | analysis-files/gallery/watch_curtailment_spp | (none) | served (open)
+      1  spp | analysis-files/gallery/watch_spp_regup | (none) | 404 for both
+   by word and answer: {"spp":{"served (open)":17,"404 for both":1},"miso":{"served (open)":2},"nyiso":{"404 for both":1}}
+   by a file name's ba= or iso= value (nyis, isne, miso, swpp, pjm, nyiso, isone, spp):
+      2  ba=isne | analysis-files/gallery/forecast_error | served (open)
+      2  ba=miso | analysis-files/gallery/forecast_error | served (open)
+      2  ba=nyis | analysis-files/gallery/forecast_error | served (open)
+      2  ba=pjm | analysis-files/gallery/forecast_error | served (open)
+      2  ba=swpp | analysis-files/gallery/forecast_error | served (open)
+      4  iso=spp | analysis-files/gallery/da_rt_spread_by_hour | served (open)
+      4  iso=spp | analysis-files/gallery/implied_heat_rate | served (open)
+      4  iso=spp | analysis-files/gallery/negative_price_hours | served (open)
+      4  iso=spp | analysis-files/gallery/peak_premium_block | served (open)
+
+== site/public/findings: 65 files; by answer: {"404 for both":42,"served (open)":23}
+   files whose path carries nyiso, isone, iso-ne, miso, spp (any case): 0
+   by word and answer: {}
+   by a file name's ba= or iso= value (nyis, isne, miso, swpp, pjm, nyiso, isone, spp):

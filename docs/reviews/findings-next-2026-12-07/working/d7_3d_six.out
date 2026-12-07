@@ -1,0 +1,106 @@
+run at 2026-12-07T00:29:25Z
+
+The fixed rule: patterns in alphabetical order, the passing claim whose key sorts first
+  battery_evening_discharge: battery_evening_discharge|caiso  <- taken (1 of 6); passing keys of the pattern: ['battery_evening_discharge|caiso']
+  curtailment_share: curtailment_share|caiso  <- taken (2 of 6); passing keys of the pattern: ['curtailment_share|caiso']
+  da_rt_spread: da_rt_spread|ercot_HB_SOUTH_night  <- taken (3 of 6); passing keys of the pattern: ['da_rt_spread|ercot_HB_SOUTH_night', 'da_rt_spread|ercot_HB_WEST_night']
+  demand_growth_weather_adjusted: demand_growth_weather_adjusted|caiso  <- taken (4 of 6); passing keys of the pattern: ['demand_growth_weather_adjusted|caiso', 'demand_growth_weather_adjusted|ercot', 'demand_growth_weather_adjusted|pjm']
+  evening_ramp: evening_ramp|caiso  <- taken (5 of 6); passing keys of the pattern: ['evening_ramp|caiso', 'evening_ramp|ercot', 'evening_ramp|pjm']
+  gas_sets_price: no passing claim
+  hours_above_1000: no passing claim
+  implied_heat_rate: implied_heat_rate|ercot_HB_HOUSTON  <- taken (6 of 6); passing keys of the pattern: ['implied_heat_rate|ercot_HB_HOUSTON', 'implied_heat_rate|ercot_HB_WEST']
+  negative_hours_zones: negative_hours_zones|ercot_LZ_NORTH (not reached: six patterns taken)
+  negative_prices: negative_prices|ercot_houston (not reached: six patterns taken)
+  peak_hour_carbon: peak_hour_carbon|caiso (not reached: six patterns taken)
+  peak_hour_evening: peak_hour_evening|ercot (not reached: six patterns taken)
+  peak_hour_midday: peak_hour_midday|ercot (not reached: six patterns taken)
+  record_days: no passing claim
+  scarcity_hours: scarcity_hours|ercot (not reached: six patterns taken)
+  solar_capture_rate: no passing claim
+  spikes_against_median: no passing claim
+  spikes_against_median_grids: no passing claim
+  stress_day_imports: the two drafts, done in d7_3a_stress.py
+  wind_night_share: wind_night_share|caiso (not reached: six patterns taken)
+chosen: ['battery_evening_discharge|caiso', 'curtailment_share|caiso', 'da_rt_spread|ercot_HB_SOUTH_night', 'demand_growth_weather_adjusted|caiso', 'evening_ramp|caiso', 'implied_heat_rate|ercot_HB_HOUSTON']
+
+[battery_evening_discharge] caiso_fuel_supply_history then caiso_fuel_supply, variable batteries_mw, entity caiso:ISO
+  read caiso_fuel_supply_history.csv (149,158,331 bytes, modified 2026-10-10T20:46:30Z): 782,808 rows, 60,216 kept, 1 s
+  read caiso_fuel_supply.csv (31,204,098 bytes, modified 2026-12-06T17:31:06Z): 170,963 rows, 13,151 kept, 0 s
+  history 60,216 hours, live 13,151 hours; hours in both tables 0 (the history's row is kept)
+
+[curtailment_share] iso_curtailment_monthly, variables share_curtailed_mwh, share_output_mwh, share_hours_held
+  read iso_curtailment_monthly.csv (655,955 bytes, modified 2026-12-02T17:34:04Z): 3,275 rows, 747 kept, 0 s
+  entities with these variables (names only): ['caiso:ISO', 'spp:SPP']
+  caiso rows: 450 | second rows of an entity, variable and month: 0
+
+[demand_growth_weather_adjusted] eia930_demand_weather, variable energy_unexplained_pct, x_window 'the year'
+  read eia930_demand_weather.csv (244,568 bytes, modified 2026-11-30T20:21:46Z): 1,057 rows, 12 kept, 0 s
+
+[evening_ramp] grid_stress_yearly, variables evening_ramp_median_mw_per_h and hours_held
+  read grid_stress_yearly.csv (461,677 bytes, modified 2026-10-10T21:11:53Z): 2,394 rows, 48 kept, 0 s
+
+[record_days] eia930_daily_demand, the days above the highest day of every earlier year held
+  read eia930_daily_demand.csv (91,885,688 bytes, modified 2026-12-06T17:34:05Z): 194,519 rows, 8,678 kept, 0 s
+
+[da_rt_spread, implied_heat_rate] ercot_all_hub_prices_history, markets ercot_rtm and ercot_dam, the five hubs; eia_fuel_spot_prices, Henry Hub
+  read ercot_all_hub_prices_history.csv (724,349,049 bytes, modified 2026-12-06T18:21:03Z): 3,136,896 rows, 2,614,080 kept, 8 s
+  rows with a number: real-time 2,091,360, day-ahead 522,720
+  real-time intervals held in an hour (count of hours): {4: 522840}
+  read eia_fuel_spot_prices.csv (9,148,187 bytes, modified 2026-12-04T17:49:24Z): 27,854 rows, 7,516 kept, 0 s
+  Henry Hub: 7,516 trading days with a price above zero, 1997-01-07 to 2026-12-01; second rows of a day 0
+
+==============================================================================================================
+Each series against the hunt file's row (first and last full year). 'printed' is the pattern's decimals on a card.
+pattern | region | chosen by the rule | full years mine | file's first_year to last_year | first: file, mine, difference | last: file, mine, difference | same to the printed precision | same to 1e-9
+battery_evening_discharge | caiso | CHOSEN | 7: 2019 to 2025 | 2019 to 2025 (7) | 38.54253192849894, 38.54253192849894, +0 | 70.80355244164103, 70.80355244164103, +0 | yes | yes
+curtailment_share | caiso | CHOSEN | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.6672109751751173, 0.6672109751751173, +0 | 4.532151833071181, 4.532151833071181, +0 | yes | yes
+demand_growth_weather_adjusted | caiso | CHOSEN | 4: 2022 to 2025 | 2022 to 2025 (4) | 2.048, 2.048, +0 | 4.551, 4.551, +0 | yes | yes
+demand_growth_weather_adjusted | ercot |  | 4: 2022 to 2025 | 2022 to 2025 (4) | 7.826, 7.826, +0 | 24.178, 24.178, +0 | yes | yes
+demand_growth_weather_adjusted | pjm |  | 4: 2022 to 2025 | 2022 to 2025 (4) | 2.054, 2.054, +0 | 6.585, 6.585, +0 | yes | yes
+evening_ramp | caiso | CHOSEN | 7: 2019 to 2025 | 2019 to 2025 (7) | 4472.792, 4472.792, +0 | 7122.0, 7122.0, +0 | yes | yes
+evening_ramp | ercot |  | 7: 2019 to 2025 | 2019 to 2025 (7) | 1123.0, 1123.0, +0 | 6871.0, 6871.0, +0 | yes | yes
+evening_ramp | pjm |  | 7: 2019 to 2025 | 2019 to 2025 (7) | 2484.0, 2484.0, +0 | 3805.0, 3805.0, +0 | yes | yes
+record_days | caiso |  | 6: 2020 to 2025 | 2020 to 2025 (6) | 10.0, 10.0, +0 | 0.0, 0.0, +0 | yes | yes
+record_days | ercot | | 6 full years [2020, 2021, 2022, 2023, 2024, 2025] | the file has no claim: no claim: fewer than two full years, or no change
+record_days | pjm |  | 6: 2020 to 2025 | 2020 to 2025 (6) | 0.0, 0.0, +0 | 7.0, 7.0, +0 | yes | yes
+da_rt_spread | ercot_HB_HUBAVG_night |  | 11: 2015 to 2025 | 2015 to 2025 (11) | -0.43124999999999947, -0.43124999999999947, +0 | 1.0512499999999978, 1.0512499999999978, +0 | yes | yes
+da_rt_spread | ercot_HB_HUBAVG_morning |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.7474999999999987, 0.7474999999999987, +0 | 1.4500000000000028, 1.4500000000000028, +0 | yes | yes
+da_rt_spread | ercot_HB_HUBAVG_midday |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 1.700000000000001, 1.700000000000001, +0 | 2.5524999999999998, 2.5524999999999998, +0 | yes | yes
+da_rt_spread | ercot_HB_HUBAVG_evening |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 3.6925000000000026, 3.6925000000000026, +0 | 5.535, 5.535, +0 | yes | yes
+da_rt_spread | ercot_HB_HUBAVG_late |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.9250000000000007, 0.9250000000000007, +0 | 2.6174999999999997, 2.6174999999999997, +0 | yes | yes
+implied_heat_rate | ercot_HB_HUBAVG |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 8.477841157160274, 8.477841157160274, +0 | 9.327501467136152, 9.327501467136152, +0 | yes | yes
+da_rt_spread | ercot_HB_NORTH_night |  | 11: 2015 to 2025 | 2015 to 2025 (11) | -0.4837499999999997, -0.4837499999999997, +0 | 1.1349999999999998, 1.1349999999999998, +0 | yes | yes
+da_rt_spread | ercot_HB_NORTH_morning |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.6374999999999993, 0.6374999999999993, +0 | 1.4849999999999994, 1.4849999999999994, +0 | yes | yes
+da_rt_spread | ercot_HB_NORTH_midday |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 1.5024999999999977, 1.5024999999999977, +0 | 2.344999999999999, 2.344999999999999, +0 | yes | yes
+da_rt_spread | ercot_HB_NORTH_evening |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 3.4924999999999997, 3.4924999999999997, +0 | 5.895000000000003, 5.895000000000003, +0 | yes | yes
+da_rt_spread | ercot_HB_NORTH_late |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.8199999999999967, 0.8199999999999967, +0 | 2.9450000000000003, 2.9450000000000003, +0 | yes | yes
+implied_heat_rate | ercot_HB_NORTH |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 8.392333994793667, 8.392333994793667, +0 | 9.126497196738024, 9.126497196738024, +0 | yes | yes
+da_rt_spread | ercot_HB_HOUSTON_night |  | 11: 2015 to 2025 | 2015 to 2025 (11) | -0.4574999999999996, -0.4574999999999996, +0 | 0.9774999999999991, 0.9774999999999991, +0 | yes | yes
+da_rt_spread | ercot_HB_HOUSTON_morning |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.7425000000000033, 0.7425000000000033, +0 | 1.517500000000001, 1.517500000000001, +0 | yes | yes
+da_rt_spread | ercot_HB_HOUSTON_midday |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 1.9450000000000003, 1.9450000000000003, +0 | 2.7950000000000017, 2.7950000000000017, +0 | yes | yes
+da_rt_spread | ercot_HB_HOUSTON_evening |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 4.052500000000002, 4.052500000000002, +0 | 5.412500000000001, 5.412500000000001, +0 | yes | yes
+da_rt_spread | ercot_HB_HOUSTON_late |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.9100000000000001, 0.9100000000000001, +0 | 2.780000000000001, 2.780000000000001, +0 | yes | yes
+implied_heat_rate | ercot_HB_HOUSTON | CHOSEN | 11: 2015 to 2025 | 2015 to 2025 (11) | 8.553006847993828, 8.553006847993828, +0 | 9.507079590818364, 9.507079590818364, +0 | yes | yes
+da_rt_spread | ercot_HB_SOUTH_night | CHOSEN | 11: 2015 to 2025 | 2015 to 2025 (11) | -0.375, -0.375, +0 | 0.9649999999999999, 0.9649999999999999, +0 | yes | yes
+da_rt_spread | ercot_HB_SOUTH_morning |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.8500000000000014, 0.8500000000000014, +0 | 1.4874999999999972, 1.4874999999999972, +0 | yes | yes
+da_rt_spread | ercot_HB_SOUTH_midday |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 1.922500000000003, 1.922500000000003, +0 | 2.282499999999999, 2.282499999999999, +0 | yes | yes
+da_rt_spread | ercot_HB_SOUTH_evening |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 3.8949999999999996, 3.8949999999999996, +0 | 4.835000000000001, 4.835000000000001, +0 | yes | yes
+da_rt_spread | ercot_HB_SOUTH_late |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.8999999999999986, 0.8999999999999986, +0 | 2.7325000000000017, 2.7325000000000017, +0 | yes | yes
+implied_heat_rate | ercot_HB_SOUTH |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 8.454014189587872, 8.454014189587872, +0 | 9.241205867082035, 9.241205867082035, +0 | yes | yes
+da_rt_spread | ercot_HB_WEST_night |  | 11: 2015 to 2025 | 2015 to 2025 (11) | -0.43249999999999833, -0.43249999999999833, +0 | 1.5362500000000003, 1.5362500000000003, +0 | yes | yes
+da_rt_spread | ercot_HB_WEST_morning |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.6449999999999996, 0.6449999999999996, +0 | 1.717499999999994, 1.717499999999994, +0 | yes | yes
+da_rt_spread | ercot_HB_WEST_midday |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 1.4600000000000009, 1.4600000000000009, +0 | 2.3775000000000013, 2.3775000000000013, +0 | yes | yes
+da_rt_spread | ercot_HB_WEST_evening |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 3.5024999999999977, 3.5024999999999977, +0 | 5.2525, 5.2525, +0 | yes | yes
+da_rt_spread | ercot_HB_WEST_late |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 0.932500000000001, 0.932500000000001, +0 | 2.2099999999999937, 2.2099999999999937, +0 | yes | yes
+implied_heat_rate | ercot_HB_WEST |  | 11: 2015 to 2025 | 2015 to 2025 (11) | 8.380588194568077, 8.380588194568077, +0 | 9.754565329218106, 9.754565329218106, +0 | yes | yes
+series set against a claim of the file: 40; first and last the same to 1e-9 with the same full years: 40
+
+The six chosen claims, every year (value at the card's decimals and in full, n)
+  battery_evening_discharge|caiso: 2018 (not full): 49.6 [49.61749736729086] n 5,064; 2019: 38.5 [38.54253192849894] n 8,520; 2020: 38.3 [38.2914639764998] n 8,664; 2021: 76.0 [76.01650654536141] n 8,520; 2022: 68.7 [68.69361878890915] n 8,520; 2023: 74.0 [74.00494482697405] n 8,712; 2024: 74.5 [74.49395863867886] n 8,616; 2025: 70.8 [70.80355244164103] n 8,712; 2026 (not full): 67.1 [67.05933045020558] n 8,039
+  curtailment_share|caiso: 2014 (not full): 0.29 [0.28961083316209446] n 5,857; 2015: 0.67 [0.6672109751751173] n 8,760; 2016: 0.86 [0.8643020052610924] n 8,784; 2017: 0.96 [0.9554641620549577] n 8,760; 2018: 1.03 [1.0294708870506868] n 8,760; 2019: 2.12 [2.1194851918939284] n 8,736; 2020: 3.32 [3.3244302394933505] n 8,784; 2021: 2.76 [2.759753193247604] n 8,760; 2022: 4.22 [4.2227311600286175] n 8,760; 2023: 4.20 [4.200695065297527] n 8,760; 2024: 4.47 [4.4679198706635415] n 8,784; 2025: 4.53 [4.532151833071181] n 8,760; 2026 (not full): 6.52 [6.517386683444397] n 7,247
+  da_rt_spread|ercot_HB_SOUTH_night: 2015: -0.38 [-0.375] n 2,190; 2016: -0.14 [-0.13999999999999968] n 2,196; 2017: 0.16 [0.15874999999999773] n 2,190; 2018: 0.40 [0.40249999999999986] n 2,190; 2019: -0.22 [-0.21749999999999936] n 2,190; 2020: -0.10 [-0.10250000000000004] n 2,196; 2021: 0.17 [0.16625000000000156] n 2,190; 2022: 0.79 [0.7874999999999979] n 2,190; 2023: 0.15 [0.14874999999999972] n 2,190; 2024: -0.31 [-0.31125000000000114] n 2,196; 2025: 0.96 [0.9649999999999999] n 2,190; 2026 (not full): 0.63 [0.6262499999999989] n 2,022
+  demand_growth_weather_adjusted|caiso: 2022: 2.0 [2.048] n 8,734; 2023: 2.0 [2.016] n 8,726; 2024: 4.9 [4.86] n 8,706; 2025: 4.6 [4.551] n 8,629
+  evening_ramp|caiso: 2019: 4,473 [4472.792] n 8,621; 2020: 4,602 [4601.625] n 8,710; 2021: 5,403 [5403.0] n 8,755; 2022: 5,759 [5759.0] n 8,757; 2023: 6,058 [6057.5] n 8,730; 2024: 6,659 [6659.0] n 8,735; 2025: 7,122 [7122.0] n 8,708; 2026 (not full): 8,619 [8619.417] n 6,527
+  implied_heat_rate|ercot_HB_HOUSTON: 2015: 8.55 [8.553006847993828] n 256; 2016: 8.40 [8.403177458033573] n 261; 2017: 8.05 [8.048549107142858] n 259; 2018: 8.55 [8.548454259805126] n 248; 2019: 9.08 [9.07976977657005] n 256; 2020: 9.53 [9.531389353400222] n 251; 2021: 8.36 [8.358173076923078] n 251; 2022: 8.27 [8.265773720714932] n 250; 2023: 10.53 [10.529198232323234] n 249; 2024: 10.75 [10.750830314009663] n 251; 2025: 9.51 [9.507079590818364] n 247; 2026 (not full): 10.57 [10.567675781249998] n 231
+
+wrote d7_3d_series.csv: 439 rows of 41 series

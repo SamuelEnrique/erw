@@ -1,0 +1,21 @@
+run at 2026-12-07T00:12:08Z
+
+eia930_ba_demand_hourly.csv: 1,008,319,535 bytes, modified 2026-12-06T18:37:09Z; 25 header lines; 7,878,046 data rows; 58 entities
+  columns: entity,variable,ts_utc,value,unit,freq,source,ba,x_region,x_basis,x_value_reported,x_value_adjusted,x_file
+  entities like ERC, CISO, TEX, CAL: eia930:CISO (147,697), eia930:ERCO (147,650)
+  kept 295,347 rows of eia930:ERCO, eia930:CISO -> d2_x_eia930_ba_demand_hourly.csv; 2 s
+
+eia930_ba_supply_hourly.csv: 1,231,825,550 bytes, modified 2026-12-06T18:37:10Z; 25 header lines; 9,191,596 data rows; 70 entities
+  columns: entity,variable,ts_utc,value,unit,freq,source,ba,x_region,x_basis,x_value_reported,x_value_adjusted,x_file
+  entities like ERC, CISO, TEX, CAL: eia930:CISO (145,366), eia930:ERCO (147,638)
+  kept 293,004 rows of eia930:ERCO, eia930:CISO -> d2_x_eia930_ba_supply_hourly.csv; 2 s
+
+eia930_ba_wind_solar_hourly.csv: 1,255,678,139 bytes, modified 2026-12-06T18:39:47Z; 25 header lines; 5,079,131 data rows; 49 entities
+  columns: entity,variable,ts_utc,value,unit,freq,source,source_url,retrieved_at,vintage,ba,x_file
+  entities like ERC, CISO, TEX, CAL: eia930:CISO (147,770), eia930:ERCO (147,698)
+  kept 295,468 rows of eia930:ERCO, eia930:CISO -> d2_x_eia930_ba_wind_solar_hourly.csv; 2 s
+
+eia930_region_fuel_hourly.csv: 800,205,613 bytes, modified 2026-12-06T18:38:23Z; 10 header lines; 6,776,803 data rows; 13 entities
+  columns: entity,variable,ts_utc,value,unit,freq,source,ba,x_bas,x_file
+  entities like ERC, CISO, TEX, CAL: eia930:CAL (535,100), eia930:TEX (537,868)
+  kept 537,868 rows of eia930:TEX -> d2_x_eia930_region_fuel_hourly.csv; 2 s

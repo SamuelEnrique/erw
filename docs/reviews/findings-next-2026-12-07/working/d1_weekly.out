@@ -1,0 +1,132 @@
+folder listing of C:/Users/Shared/Documents/erw/runs/hunt: ['2026-10-13', '2026-10-14', '2026-10-17', '2026-10-19', '2026-10-24', '2026-10-31', '2026-11-07', '2026-11-14', '2026-11-21', '2026-11-28', '2026-12-05', 'state.json']
+
+log: C:/Users/Shared/Documents/erw/runs/weekly_hunt.log: 213 lines; summary lines ('hunt <version> on <day>: ...'): 8, days ['2026-10-17', '2026-10-24', '2026-10-31', '2026-11-07', '2026-11-14', '2026-11-21', '2026-11-28', '2026-12-05']
+log: first line: '  spikes_against_median HB_HUBAVG: 102 rows, 1 region(s), 8.1 s'
+    line 27: version 1.1.0, day 2026-10-17: patterns 20, claims 143, pass 50 ('the three tests'), drafts 8, added 8, patterns not run 0
+    line 53: version 1.3.0, day 2026-10-24: patterns 20, claims 143, pass 25 ('the three tests'), drafts 0, added 0, patterns not run 0
+    line 79: version 1.3.0, day 2026-10-31: patterns 20, claims 143, pass 25 ('the three tests'), drafts 0, added 0, patterns not run 0
+    line 105: version 1.3.0, day 2026-11-07: patterns 20, claims 143, pass 25 ('the three tests'), drafts 0, added 0, patterns not run 0
+    line 132: version 1.3.0, day 2026-11-14: patterns 20, claims 143, pass 25 ('the three tests'), drafts 2, added 0, patterns not run 0
+    line 159: version 1.3.0, day 2026-11-21: patterns 20, claims 143, pass 25 ('the three tests'), drafts 2, added 0, patterns not run 0
+    line 186: version 1.3.0, day 2026-11-28: patterns 20, claims 143, pass 25 ('the three tests'), drafts 2, added 0, patterns not run 0
+    line 213: version 1.3.0, day 2026-12-05: patterns 20, claims 137, pass 25 ('the three tests'), drafts 2, added 0, patterns not run 0
+
+| day | version | patterns | claims | held | no claim | tested | passed | drafts | added to the review list | dry run | tested/draft | round (multiple_comparisons) | the log's line agrees |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-10-13 | 1.1.0 | 20 | 143 | 44 | 29 | 70 | 50 | 12 | 12 | False | 5.83 | none | no line in the log |
+| 2026-10-14 | 1.1.0 | 20 | 143 | 44 | 12 | 87 | 50 | 12 | 12 | False | 7.25 | none | no line in the log |
+| 2026-10-17 | 1.1.0 | 20 | 143 | 44 | 12 | 87 | 50 | 8 | 8 | False | 10.88 | none | yes |
+| 2026-10-19 | 1.2.0 | 20 | 143 | 44 | 12 | 87 | 50 | 1 | 0 | True | 87.00 | none | no line in the log |
+| 2026-10-24 | 1.3.0 | 20 | 143 | 44 | 11 | 88 | 25 | 0 | 0 | False | none | tested 88, passing 25 | yes |
+| 2026-10-31 | 1.3.0 | 20 | 143 | 44 | 11 | 88 | 25 | 0 | 0 | False | none | tested 88, passing 25 | yes |
+| 2026-11-07 | 1.3.0 | 20 | 143 | 44 | 11 | 88 | 25 | 0 | 0 | False | none | tested 88, passing 25 | yes |
+| 2026-11-14 | 1.3.0 | 20 | 143 | 44 | 11 | 88 | 25 | 2 | 0 | False | 44.00 | tested 88, passing 25 | yes |
+| 2026-11-21 | 1.3.0 | 20 | 143 | 44 | 11 | 88 | 25 | 2 | 0 | False | 44.00 | tested 88, passing 25 | yes |
+| 2026-11-28 | 1.3.0 | 20 | 143 | 44 | 11 | 88 | 25 | 2 | 0 | False | 44.00 | tested 88, passing 25 | yes |
+| 2026-12-05 | 1.3.0 | 20 | 137 | 38 | 3 | 96 | 25 | 2 | 0 | False | 48.00 | tested 96, passing 25 | yes |
+
+== each file against itself ==
+  2026-10-13: agrees; tests a tested claim carries: {3: 70}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'passes its tests': 12, 'no claim': 29, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'failed': 20, 'passes its tests and is news': 26, 'MISO needs a license or is held': 7, 'new': 12}
+  2026-10-14: agrees; tests a tested claim carries: {3: 87}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'passes its tests': 24, 'failed': 37, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 12, 'new': 12, 'MISO needs a license or is held': 7, 'passes its tests and is news': 14}
+  2026-10-17: agrees; tests a tested claim carries: {3: 87}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'passes its tests': 36, 'failed': 37, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 12, 'MISO needs a license or is held': 7, 'new': 8, 'passes its tests and is news': 6}
+  2026-10-19: agrees; tests a tested claim carries: {3: 87}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'passes its tests': 44, 'failed': 37, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 12, 'MISO needs a license or is held': 7, 'passes its tests and is news': 5, 'new': 1}
+  2026-10-24: agrees; tests a tested claim carries: {5: 88}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 63, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 11, 'passes its tests': 25, 'MISO needs a license or is held': 7}
+      multiple_comparisons: {'claims_tested': 88, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+  2026-10-31: agrees; tests a tested claim carries: {5: 88}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 63, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 11, 'passes its tests': 25, 'MISO needs a license or is held': 7}
+      multiple_comparisons: {'claims_tested': 88, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+  2026-11-07: agrees; tests a tested claim carries: {5: 88}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 63, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 11, 'passes its tests': 25, 'MISO needs a license or is held': 7}
+      multiple_comparisons: {'claims_tested': 88, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+  2026-11-14: agrees; tests a tested claim carries: {5: 88}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 63, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 11, 'passes its tests': 23, 'MISO needs a license or is held': 7, 'a newer last full year': 2}
+      multiple_comparisons: {'claims_tested': 88, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+  2026-11-21: agrees; tests a tested claim carries: {5: 88}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 63, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 11, 'passes its tests': 23, 'MISO needs a license or is held': 7, 'a newer last full year': 2}
+      multiple_comparisons: {'claims_tested': 88, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+  2026-11-28: agrees; tests a tested claim carries: {5: 88}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 63, 'ISO-NE needs a license or is held': 12, 'NYISO needs a license or is held': 11, 'SPP needs a license or is held': 14, 'no claim': 11, 'passes its tests': 23, 'MISO needs a license or is held': 7, 'a newer last full year': 2}
+      multiple_comparisons: {'claims_tested': 88, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+  2026-12-05: agrees; tests a tested claim carries: {5: 96}; patterns failed: 0
+      reasons (the words before the first colon, semicolon or bracket): {'failed': 71, 'ISO-NE needs a license or is held': 9, 'NYISO needs a license or is held': 8, 'SPP needs a license or is held': 14, 'no claim': 3, 'passes its tests': 23, 'MISO needs a license or is held': 7, 'a newer last full year': 2}
+      multiple_comparisons: {'claims_tested': 96, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'method': "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", 'caveat': "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+
+== over the runs (each run tests the same patterns again: these sums count a claim once a run) ==
+  all runs in the folder: runs 11; claims 1567; held grid 478; no claim 134; tested 955; passed 375; drafts 41; added 32; tested per draft 23.29; claims per draft 38.22; tested per draft added 29.84; passed of tested 0.39
+  runs that are not a dry run: runs 10; claims 1424; held grid 434; no claim 122; tested 868; passed 325; drafts 40; added 32; tested per draft 21.70; claims per draft 35.60; tested per draft added 27.12; passed of tested 0.37
+  the weekly runs 2026-11-07 to 2026-12-05: runs 5; claims 709; held grid 214; no claim 47; tested 448; passed 125; drafts 8; added 0; tested per draft 56.00; claims per draft 88.62; tested per draft added none; passed of tested 0.28
+  version 1.3.0 (five tests): runs 7; claims 995; held grid 302; no claim 69; tested 624; passed 175; drafts 8; added 0; tested per draft 78.00; claims per draft 124.38; tested per draft added none; passed of tested 0.28
+  versions before 1.3.0: runs 4; claims 572; held grid 176; no claim 65; tested 331; passed 200; drafts 33; added 32; tested per draft 10.03; claims per draft 17.33; tested per draft added 10.34; passed of tested 0.60
+  the runs the log names: runs 8; claims 1138; held grid 346; no claim 81; tested 711; passed 225; drafts 16; added 8; tested per draft 44.44; claims per draft 71.12; tested per draft added 88.88; passed of tested 0.32
+
+== counted once over all runs (a claim is a result row's 'key') ==
+  distinct keys in any run: 143; ever tested: 96; ever passing: 50
+  distinct draft ids in any run's rows: 35; distinct keys drafted: 33
+    scan-hunt-93c9518aa8b7: battery_evening_discharge|caiso: days ['2026-10-13']
+    scan-hunt-64af52af05e4: curtailment_share|caiso: days ['2026-10-13']
+    scan-hunt-b0be36367f04: da_rt_spread|ercot_HB_WEST_night: days ['2026-10-13']
+    scan-hunt-896268eaf427: demand_growth_weather_adjusted|caiso: days ['2026-10-13']
+    scan-hunt-eb88fc07112e: evening_ramp|caiso: days ['2026-10-13']
+    scan-hunt-5ed296972954: evening_ramp|ercot: days ['2026-10-13']
+    scan-hunt-218d72573b8e: negative_hours_zones|ercot_LZ_SOUTH: days ['2026-10-13']
+    scan-hunt-ab16dcb071fb: negative_hours_zones|ercot_LZ_WEST: days ['2026-10-13']
+    scan-hunt-dafe6c88cbd4: peak_hour_carbon|caiso: days ['2026-10-13']
+    scan-hunt-deb675c56b2a: stress_day_imports|caiso: days ['2026-10-13']
+    scan-hunt-81c8eceefbb2: wind_night_share|ercot: days ['2026-10-13']
+    scan-hunt-a3f52d9a2b65: wind_night_share|pjm: days ['2026-10-13']
+    scan-hunt-6040ef25cbd6: da_rt_spread|ercot_HB_SOUTH_night: days ['2026-10-14']
+    scan-hunt-4aa7db84eaa1: demand_growth_weather_adjusted|ercot: days ['2026-10-14']
+    scan-hunt-0a27000ec580: demand_growth_weather_adjusted|pjm: days ['2026-10-14']
+    scan-hunt-7a9b1b9695e1: evening_ramp|pjm: days ['2026-10-14']
+    scan-hunt-fc2cbd068294: implied_heat_rate|ercot_HB_HOUSTON: days ['2026-10-14']
+    scan-hunt-b8cdd74f952b: implied_heat_rate|ercot_HB_WEST: days ['2026-10-14']
+    scan-hunt-f7df3c239056: negative_hours_zones|ercot_LZ_HOUSTON: days ['2026-10-14']
+    scan-hunt-a1f89315595c: negative_hours_zones|ercot_LZ_NORTH: days ['2026-10-14']
+    scan-hunt-e80da58b1903: negative_prices|ercot_houston: days ['2026-10-14']
+    scan-hunt-dc66d4095dfc: peak_hour_carbon|pjm: days ['2026-10-14']
+    scan-hunt-ff565ef92fa1: scarcity_hours|ercot: days ['2026-10-14']
+    scan-hunt-a97fbd7cc709: solar_capture_rate|ercot: days ['2026-10-14']
+    scan-hunt-774819577a07: da_rt_spread|ercot_HB_NORTH_evening: days ['2026-10-17']
+    scan-hunt-e8cab52a212e: da_rt_spread|ercot_HB_WEST_morning: days ['2026-10-17']
+    scan-hunt-5d8cf9a82095: implied_heat_rate|ercot_HB_HUBAVG: days ['2026-10-17']
+    scan-hunt-098a413f63b5: implied_heat_rate|ercot_HB_SOUTH: days ['2026-10-17']
+    scan-hunt-5deea140ada8: peak_hour_carbon|ercot: days ['2026-10-17']
+    scan-hunt-05adfdf2d887: record_days|pjm: days ['2026-10-17']
+    scan-hunt-6de9b90fa751: stress_day_imports|ercot: days ['2026-10-17']
+    scan-hunt-17bc51aabb23: wind_night_share|caiso: days ['2026-10-17']
+    scan-hunt-48cce48a225d: da_rt_spread|ercot_HB_WEST_late: days ['2026-10-19']
+    scan-hunt-b0e45172c6b7: stress_day_imports|caiso: days ['2026-11-14', '2026-11-21', '2026-11-28', '2026-12-05']
+    scan-hunt-cff83bb684c8: stress_day_imports|ercot: days ['2026-11-14', '2026-11-21', '2026-11-28', '2026-12-05']
+  keys ever tested per key ever drafted: 2.91; per distinct draft id: 2.74
+
+== item 3 for the weekly hunt: the audit's rates (analysis-model-audit-2026-11-26.md lines 85 to 89; a1.out.txt) times N ==
+  The audit states no single per-claim false pass rate: it states the share of no-trend series passing all five tests, by kind and length.
+  Only version 1.3.0 runs carry five tests a claim; the runs before carry three, which the audit did not simulate.
+  run 2026-10-24: N tested 88, k passed 25, k/N 0.2841
+    independent years (iid): 0.1148 to 0.1555 of N = 10.1 to 13.7 passes if every claim were such a series and the claims were independent
+    persistent years (AR(1), rho 0.7): 0.3775 to 0.4320 of N = 33.2 to 38.0 passes if every claim were such a series and the claims were independent
+    a random walk: 0.5025 to 0.8277 of N = 44.2 to 72.8 passes if every claim were such a series and the claims were independent
+  run 2026-12-05: N tested 96, k passed 25, k/N 0.2604
+    independent years (iid): 0.1148 to 0.1555 of N = 11.0 to 14.9 passes if every claim were such a series and the claims were independent
+    persistent years (AR(1), rho 0.7): 0.3775 to 0.4320 of N = 36.2 to 41.5 passes if every claim were such a series and the claims were independent
+    a random walk: 0.5025 to 0.8277 of N = 48.2 to 79.5 passes if every claim were such a series and the claims were independent
+  (the runs of 2026-10-31 to 2026-11-28 have the same N 88 and k 25 as 2026-10-24.)
+  run 2026-12-05, tested claims by 'years_after' (the full years after the first; hunt.py line 355): {1: 26, 3: 3, 5: 3, 6: 28, 10: 36}
+
+== files in each day's folder (the drafts' files beside hunt.json) ==
+  2026-10-13: 141 files; distinct draft ids among their names: 20
+  2026-10-14: 85 files; distinct draft ids among their names: 12
+  2026-10-17: 57 files; distinct draft ids among their names: 8
+  2026-10-19: 8 files; distinct draft ids among their names: 1
+  2026-10-24: 1 files; distinct draft ids among their names: 0
+  2026-10-31: 1 files; distinct draft ids among their names: 0
+  2026-11-07: 1 files; distinct draft ids among their names: 0
+  2026-11-14: 15 files; distinct draft ids among their names: 2
+  2026-11-21: 15 files; distinct draft ids among their names: 2
+  2026-11-28: 15 files; distinct draft ids among their names: 2
+  2026-12-05: 15 files; distinct draft ids among their names: 2

@@ -1,0 +1,105 @@
+run at 2026-12-07T00:26:03Z
+
+eia930_daily_demand.csv: 91,885,688 bytes, modified 2026-12-06T17:34:05Z
+  header lines 10; {'rows': 194519, 'wanted': 8678, 'no number': 0, 'zero or less': 0, 'second row of a day': 0, 'other variable': 0}
+  eia930:CISO: 2893 days, 2019-01-01 to 2026-12-05; retrieved_at from 2026-10-04T21:50:39Z to 2026-12-06T15:24:15Z
+  eia930:ERCO: 2893 days, 2019-01-01 to 2026-12-05; retrieved_at from 2026-10-04T21:50:39Z to 2026-12-06T15:24:15Z
+  eia930:PJM: 2892 days, 2019-01-01 to 2026-12-05; retrieved_at from 2026-10-04T21:50:39Z to 2026-12-06T15:24:15Z
+
+eia930_daily_total_interchange.csv: 107,370,048 bytes, modified 2026-12-06T18:07:18Z
+  header lines 10; {'rows': 218405, 'wanted': 8614, 'no number': 0, 'zero or less': 0, 'second row of a day': 0, 'other variable': 0}
+  eia930:CISO: 2855 days, 2019-01-01 to 2026-12-05; retrieved_at from 2026-10-13T03:04:09Z to 2026-12-06T18:07:14Z
+  eia930:ERCO: 2875 days, 2019-01-01 to 2026-12-05; retrieved_at from 2026-10-13T03:04:09Z to 2026-12-06T18:07:14Z
+  eia930:PJM: 2884 days, 2019-01-01 to 2026-12-05; retrieved_at from 2026-10-13T03:04:09Z to 2026-12-06T18:07:14Z
+
+====================================================================================================
+caiso eia930:CISO
+  the fullest year holds 366 days; a full year holds at least 329.4; full years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  year | demand days | dropped by the fault rule | days without an interchange row | n (days that count) | k stress days | lowest demand of a stress day, MWh | measure, percent of demand | the same over every day of the year | stress days by demand alone that have no interchange row
+  2019 | 365 | 0  | 0 | 365 | 19 | 767,961 | 21.578031391616015 | 25.1312 | 0 
+  2020 | 366 | 0  | 0 | 366 | 19 | 764,532 | 22.380822408405983 | 27.2446 | 0 
+  2021 | 365 | 0  | 2 | 363 | 19 | 770,115 | 18.88913635038117 | 24.8969 | 0 
+  2022 | 365 | 0  | 0 | 365 | 19 | 789,889 | 19.208914030861962 | 21.7632 | 0 
+  2023 | 365 | 0  | 8 | 357 | 18 | 769,508 | 7.930712535926099 | 13.2442 | 0 
+  2024 | 366 | 0  | 21 | 345 | 18 | 798,995 | 10.746852783843435 | 14.2337 | 0 
+  2025 | 365 | 0  | 4 | 361 | 19 | 762,589 | 11.479876538325403 | 16.0683 | 0 
+  2026 | 336 | 0  | 6 | 330 | 17 | 839,418 | 9.196090477802962 | 16.1655 | 0 
+
+  against the draft's file scan-hunt-b0e45172c6b7.csv (written 5 December 2026 20:03 UTC):
+  year | draft value | mine | difference | draft n | mine n | draft full_year | mine full | same to 1e-9 | same to the printed 1 decimal
+  2019 | 21.578031391616015 | 21.578031391616015 | +0 | 365 | 365 | 1 | 1 | yes | yes
+  2020 | 22.380822408405983 | 22.380822408405983 | +0 | 366 | 366 | 1 | 1 | yes | yes
+  2021 | 18.88913635038117 | 18.88913635038117 | +0 | 363 | 363 | 1 | 1 | yes | yes
+  2022 | 19.208914030861962 | 19.208914030861962 | +0 | 365 | 365 | 1 | 1 | yes | yes
+  2023 | 7.930712535926099 | 7.930712535926099 | +0 | 357 | 357 | 1 | 1 | yes | yes
+  2024 | 10.746852783843435 | 10.746852783843435 | +0 | 345 | 345 | 1 | 1 | yes | yes
+  2025 | 11.479876538325403 | 11.479876538325403 | +0 | 361 | 361 | 1 | 1 | yes | yes
+  2026 | 9.196090477802962 | 9.196090477802962 | +0 | 329 | 330 | 0 | 0 | NO | yes
+  rows 8: same value to 1e-9 and same n: 7; same to one printed decimal: 8
+
+  the stress days of each full year (day, demand MWh, total interchange MWh, positive is a net export):
+  2019: 19 days, by month {'06': 2, '07': 4, '08': 9, '09': 4}; importing days (interchange under zero): 19; sum demand 15,028,535, sum interchange -3,242,862
+  2020: 19 days, by month {'08': 15, '09': 3, '10': 1}; importing days (interchange under zero): 19; sum demand 15,552,735, sum interchange -3,480,830
+  2021: 19 days, by month {'06': 2, '07': 9, '08': 5, '09': 3}; importing days (interchange under zero): 19; sum demand 14,920,391, sum interchange -2,818,333
+  2022: 19 days, by month {'07': 1, '08': 9, '09': 9}; importing days (interchange under zero): 19; sum demand 16,136,628, sum interchange -3,099,671
+  2023: 18 days, by month {'07': 10, '08': 8}; importing days (interchange under zero): 16; sum demand 14,326,632, sum interchange -1,136,204
+  2024: 18 days, by month {'07': 9, '08': 3, '09': 6}; importing days (interchange under zero): 18; sum demand 15,118,361, sum interchange -1,624,748
+  2025: 19 days, by month {'08': 11, '09': 8}; importing days (interchange under zero): 19; sum demand 15,064,108, sum interchange -1,729,341
+
+====================================================================================================
+ercot eia930:ERCO
+  the fullest year holds 366 days; a full year holds at least 329.4; full years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  year | demand days | dropped by the fault rule | days without an interchange row | n (days that count) | k stress days | lowest demand of a stress day, MWh | measure, percent of demand | the same over every day of the year | stress days by demand alone that have no interchange row
+  2019 | 365 | 0  | 2 | 363 | 19 | 1,364,154 | 0.538294195847192 | 0.1564 | 0 
+  2020 | 366 | 0  | 0 | 366 | 19 | 1,355,211 | 0.4511274623776745 | 0.3401 | 0 
+  2021 | 365 | 0  | 2 | 363 | 19 | 1,391,108 | 0.7041239252152268 | 0.3196 | 0 
+  2022 | 365 | 0  | 0 | 365 | 19 | 1,503,763 | 0.8017640628511846 | 0.3668 | 0 
+  2023 | 365 | 0  | 5 | 360 | 18 | 1,648,745 | 0.4979369045427293 | 0.1939 | 0 
+  2024 | 366 | 0  | 1 | 365 | 19 | 1,634,667 | 0.14869193767214403 | -0.0231 | 0 
+  2025 | 365 | 0  | 3 | 362 | 19 | 1,634,706 | 0.051981430528207064 | 0.0601 | 0 
+  2026 | 336 | 0  | 8 | 328 | 17 | 1,767,273 | 0.11425177987595342 | 0.0918 | 0 
+
+  against the draft's file scan-hunt-cff83bb684c8.csv (written 5 December 2026 20:03 UTC):
+  year | draft value | mine | difference | draft n | mine n | draft full_year | mine full | same to 1e-9 | same to the printed 1 decimal
+  2019 | 0.538294195847192 | 0.538294195847192 | +0 | 363 | 363 | 1 | 1 | yes | yes
+  2020 | 0.4511274623776745 | 0.4511274623776745 | +0 | 366 | 366 | 1 | 1 | yes | yes
+  2021 | 0.7041239252152268 | 0.7041239252152268 | +0 | 363 | 363 | 1 | 1 | yes | yes
+  2022 | 0.8017640628511846 | 0.8017640628511846 | +0 | 365 | 365 | 1 | 1 | yes | yes
+  2023 | 0.4979369045427293 | 0.4979369045427293 | +0 | 360 | 360 | 1 | 1 | yes | yes
+  2024 | 0.14869193767214403 | 0.14869193767214403 | +0 | 365 | 365 | 1 | 1 | yes | yes
+  2025 | 0.051981430528207064 | 0.051981430528207064 | +0 | 362 | 362 | 1 | 1 | yes | yes
+  2026 | 0.11425177987595342 | 0.11425177987595342 | +0 | 327 | 328 | 0 | 0 | NO | yes
+  rows 8: same value to 1e-9 and same n: 7; same to one printed decimal: 8
+
+  the stress days of each full year (day, demand MWh, total interchange MWh, positive is a net export):
+  2019: 19 days, by month {'07': 1, '08': 18}; importing days (interchange under zero): 19; sum demand 26,556,296, sum interchange -142,951
+  2020: 19 days, by month {'07': 7, '08': 11, '09': 1}; importing days (interchange under zero): 19; sum demand 26,524,211, sum interchange -119,658
+  2021: 19 days, by month {'02': 3, '06': 2, '07': 3, '08': 9, '09': 2}; importing days (interchange under zero): 18; sum demand 26,863,169, sum interchange -189,150
+  2022: 19 days, by month {'02': 1, '06': 1, '07': 13, '08': 3, '12': 1}; importing days (interchange under zero): 19; sum demand 29,244,763, sum interchange -234,474
+  2023: 18 days, by month {'08': 16, '09': 2}; importing days (interchange under zero): 18; sum demand 30,107,429, sum interchange -149,916
+  2024: 19 days, by month {'01': 2, '06': 1, '07': 2, '08': 14}; importing days (interchange under zero): 13; sum demand 31,753,571, sum interchange -47,215
+  2025: 19 days, by month {'01': 2, '02': 2, '07': 6, '08': 9}; importing days (interchange under zero): 14; sum demand 31,534,338, sum interchange -16,392
+
+====================================================================================================
+pjm eia930:PJM
+  the fullest year holds 364 days; a full year holds at least 327.6; full years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  year | demand days | dropped by the fault rule | days without an interchange row | n (days that count) | k stress days | lowest demand of a stress day, MWh | measure, percent of demand | the same over every day of the year | stress days by demand alone that have no interchange row
+  2019 | 365 | 0  | 1 | 364 | 19 | 2,689,092 | -3.107466162808618 | -3.9151 | 0 
+  2020 | 366 | 0  | 2 | 364 | 19 | 2,685,904 | -4.860806919059158 | -5.4208 | 0 
+  2021 | 365 | 0  | 1 | 364 | 19 | 2,728,692 | -4.81759407909251 | -4.7430 | 0 
+  2022 | 365 | 0  | 2 | 363 | 19 | 2,716,729 | -3.0669794035021436 | -3.9184 | 0 
+  2023 | 364 | 0  | 0 | 364 | 19 | 2,607,641 | -5.112327257995681 | -5.0921 | 0 
+  2024 | 366 | 0  | 2 | 364 | 19 | 2,838,024 | -3.2310478028888694 | -4.0135 | 0 
+  2025 | 365 | 0  | 1 | 364 | 19 | 2,900,387 | -2.3330622423528418 | -2.1370 | 0 
+  2026 | 336 | 0  | 2 | 334 | 17 | 2,986,153 | -0.7763806311739619 | -1.1118 | 0 
+
+  the stress days of each full year (day, demand MWh, total interchange MWh, positive is a net export):
+  2019: 19 days, by month {'01': 4, '02': 1, '07': 11, '08': 3}; importing days (interchange under zero): 0; sum demand 53,842,678, sum interchange 1,673,143
+  2020: 19 days, by month {'07': 13, '08': 6}; importing days (interchange under zero): 0; sum demand 52,543,560, sum interchange 2,554,041
+  2021: 19 days, by month {'06': 3, '07': 7, '08': 9}; importing days (interchange under zero): 0; sum demand 53,509,365, sum interchange 2,577,864
+  2022: 19 days, by month {'01': 2, '06': 2, '07': 7, '08': 7, '12': 1}; importing days (interchange under zero): 0; sum demand 53,542,355, sum interchange 1,642,133
+  2023: 19 days, by month {'02': 1, '07': 12, '08': 3, '09': 3}; importing days (interchange under zero): 0; sum demand 51,718,168, sum interchange 2,644,002
+  2024: 19 days, by month {'01': 1, '06': 5, '07': 7, '08': 6}; importing days (interchange under zero): 0; sum demand 55,260,928, sum interchange 1,785,507
+  2025: 19 days, by month {'01': 4, '02': 2, '06': 4, '07': 7, '08': 1, '12': 1}; importing days (interchange under zero): 0; sum demand 57,724,778, sum interchange 1,346,755
+
+wrote d7_3a_series.csv

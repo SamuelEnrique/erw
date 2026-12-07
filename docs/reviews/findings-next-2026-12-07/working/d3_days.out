@@ -1,0 +1,277 @@
+PART 1: every day held
+folder C:/Users/Shared/Documents/erw/runs/scanner: 56 days, 2026-10-11 to 2026-12-06
+calendar days from 2026-10-11 to 2026-12-06 with no folder: ['2026-11-11']
+log C:/Users/Shared/Documents/erw/runs/findings_worker.log: 42 'done: scan of' lines, 40 distinct days; days in the log with no folder: []; folder days with no log line: 16
+
+day  computed_at  tables  seen  scanned  pairs  flags  suppr  drafts  rec  neg  spk  wk  pair  flags/1000  log_lines  log_last(t,s,f,sup,d)  added_sum  log=file
+2026-10-11  2026-10-11T17:27:02Z  117  36859  6813  105  15  23  7  11  0  3  1  0  2.202  2  117,6813,16,25,7  0  NO
+2026-10-12  2026-10-12T17:29:36Z  117  36861  7052  105  15  23  7  11  0  3  1  0  2.127  1  117,7052,16,25,7  0  NO
+2026-10-13  2026-10-13T17:42:01Z  117  36864  7239  105  15  25  7  11  0  3  1  0  2.072  2  117,7249,15,25,7  0  NO
+2026-10-14  2026-10-14T18:53:33Z  118  36885  7138  105  11  25  5  11  0  0  0  0  1.541  1  118,7137,12,25,6  0  NO
+2026-10-15  2026-10-15T17:56:23Z  118  36884  7109  105  11  24  5  11  0  0  0  0  1.547  1  118,7109,11,24,5  0  yes
+2026-10-16  2026-10-16T17:44:24Z  118  36884  7113  105  11  29  5  11  0  0  0  0  1.546  0  -  -  no log line
+2026-10-17  2026-10-17T17:46:58Z  118  36884  7092  105  11  26  5  11  0  0  0  0  1.551  0  -  -  no log line
+2026-10-18  2026-10-18T17:48:21Z  118  36884  7092  105  11  24  5  11  0  0  0  0  1.551  0  -  -  no log line
+2026-10-19  2026-10-19T17:57:56Z  120  36980  7223  105  11  22  5  11  0  0  0  0  1.523  1  120,7083,11,22,5  0  NO
+2026-10-20  2026-10-20T17:47:10Z  127  55103  20056  105  12  23  6  11  0  1  0  0  0.598  1  123,14654,11,23,5  0  NO
+2026-10-21  2026-10-21T18:01:12Z  129  62176  20075  105  12  24  6  11  0  1  0  0  0.598  1  129,20075,12,24,6  0  yes
+2026-10-22  2026-10-22T17:53:28Z  186  315551  35626  105  176  25  9  171  0  1  4  0  4.94  1  186,35626,175,25,9  7  NO
+2026-10-23  2026-10-23T15:45:04Z  230  1090697  39165  105  211  24  10  205  0  1  5  0  5.387  1  230,39165,211,24,10  4  yes
+2026-10-24  2026-10-24T18:05:02Z  344  1751512  48089  105  316  24  11  309  0  1  6  0  6.571  1  344,48029,316,24,11  3  NO
+2026-10-25  2026-10-25T18:05:56Z  367  1797845  48125  105  315  22  10  309  0  1  5  0  6.545  1  364,48125,315,22,10  0  NO
+2026-10-26  2026-10-26T18:47:39Z  403  1863817  48127  105  315  21  10  309  0  1  5  0  6.545  1  403,48126,315,21,10  0  NO
+2026-10-27  2026-10-27T18:10:34Z  403  1863820  48100  105  290  21  9  285  0  0  5  0  6.029  1  403,48100,290,21,9  0  yes
+2026-10-28  2026-10-28T18:11:24Z  403  1863820  47980  105  290  21  10  284  0  0  6  0  6.044  1  403,47980,290,21,10  1  yes
+2026-10-29  2026-10-29T18:11:58Z  403  1863814  47976  105  291  21  10  284  0  0  7  0  6.066  1  403,47976,291,21,10  0  yes
+2026-10-30  2026-10-30T18:17:29Z  403  1863816  47948  105  289  21  9  284  0  0  5  0  6.027  1  403,47948,289,21,9  0  yes
+2026-10-31  2026-10-31T17:53:21Z  403  1863816  45242  105  289  20  9  284  0  0  5  0  6.388  0  -  -  no log line
+2026-11-01  2026-11-01T17:57:42Z  403  1863816  44728  105  290  22  10  284  0  0  6  0  6.484  0  -  -  no log line
+2026-11-02  2026-11-02T18:35:52Z  403  1863816  44675  105  293  22  9  288  0  0  5  0  6.558  0  -  -  no log line
+2026-11-03  2026-11-03T18:01:56Z  403  1863996  44662  105  292  20  9  287  0  0  5  0  6.538  0  -  -  no log line
+2026-11-04  2026-11-04T17:55:07Z  403  1863996  44658  105  292  20  9  287  0  0  5  0  6.539  0  -  -  no log line
+2026-11-05  2026-11-05T17:55:21Z  403  1863996  44517  105  292  20  9  287  0  0  5  0  6.559  0  -  -  no log line
+2026-11-06  2026-11-06T17:59:45Z  410  1868510  44582  105  292  20  9  287  0  0  5  0  6.55  1  403,44492,292,20,9  0  NO
+2026-11-07  2026-11-07T17:58:39Z  412  1870722  44449  105  295  20  9  290  0  0  5  0  6.637  1  412,44449,295,20,9  1  yes
+2026-11-08  2026-11-08T17:59:25Z  412  1870722  41232  105  203  18  9  198  0  0  5  0  4.923  0  -  -  no log line
+2026-11-09  2026-11-09T18:31:17Z  412  1870722  41242  105  202  18  9  197  0  0  5  0  4.898  0  -  -  no log line
+2026-11-10  2026-11-10T17:58:06Z  412  1870722  41081  105  198  18  6  197  0  0  1  0  4.82  0  -  -  no log line
+2026-11-12  2026-11-12T18:02:18Z  412  1870793  41014  105  197  18  5  197  0  0  0  0  4.803  1  412,40779,197,18,5  0  NO
+2026-11-13  2026-11-13T18:48:20Z  413  1870815  41035  105  197  18  5  197  0  0  0  0  4.801  1  413,40943,197,18,5  0  NO
+2026-11-14  2026-11-14T18:07:55Z  413  1870783  40690  105  197  18  5  197  0  0  0  0  4.841  1  413,40690,197,18,5  0  yes
+2026-11-15  2026-11-15T18:34:01Z  413  1870782  40597  105  197  18  5  197  0  0  0  0  4.853  1  413,40592,197,18,5  0  NO
+2026-11-16  2026-11-16T19:24:11Z  413  1871472  41324  105  198  18  5  198  0  0  0  0  4.791  1  413,41135,198,18,5  0  NO
+2026-11-17  2026-11-17T18:14:45Z  416  1888090  41209  105  197  18  5  197  0  0  0  0  4.781  0  -  -  no log line
+2026-11-18  2026-11-18T18:24:07Z  442  1899716  41812  105  196  18  5  196  0  0  0  0  4.688  0  -  -  no log line
+2026-11-19  2026-11-19T18:55:35Z  449  1904977  42264  105  198  18  5  198  0  0  0  0  4.685  0  -  -  no log line
+2026-11-20  2026-11-20T20:44:35Z  455  1987020  44357  105  201  18  7  199  0  0  2  0  4.531  1  455,44357,200,18,6  1  NO
+2026-11-21  2026-11-21T19:17:50Z  455  1987033  44363  105  201  18  7  199  0  0  2  0  4.531  1  455,44364,201,18,7  0  NO
+2026-11-22  2026-11-22T19:32:50Z  455  1987048  44365  105  201  18  6  200  0  0  1  0  4.531  1  455,44366,202,18,7  0  NO
+2026-11-23  2026-11-23T20:57:38Z  455  1987072  44368  105  200  19  5  200  0  0  0  0  4.508  1  455,44368,200,19,5  0  yes
+2026-11-24  2026-11-24T19:23:08Z  455  1987082  44363  105  200  19  5  200  0  0  0  0  4.508  1  455,44356,200,19,5  0  NO
+2026-11-25  2026-11-25T19:44:40Z  455  1987083  44360  105  202  19  5  202  0  0  0  0  4.554  1  455,44361,201,19,5  0  NO
+2026-11-26  2026-11-26T21:10:37Z  456  1987389  44339  105  203  19  5  203  0  0  0  0  4.578  1  456,44339,203,19,5  0  yes
+2026-11-27  2026-11-27T18:10:12Z  458  1994965  44357  105  203  20  5  203  0  0  0  0  4.577  1  458,44357,203,20,5  0  yes
+2026-11-28  2026-11-28T16:46:19Z  460  1995070  44491  106  204  20  6  203  0  0  1  0  4.585  1  460,44491,204,20,6  0  yes
+2026-11-29  2026-11-29T16:20:59Z  460  1995317  44502  108  205  19  6  204  0  0  1  0  4.607  1  460,44502,205,19,6  0  yes
+2026-11-30  2026-11-30T17:05:42Z  463  1995564  44692  108  202  19  8  199  0  1  2  0  4.52  1  463,44692,202,19,8  2  yes
+2026-12-01  2026-12-01T17:38:41Z  463  1995736  44733  108  202  18  8  199  0  1  2  0  4.516  1  463,44733,202,18,8  0  yes
+2026-12-02  2026-12-02T15:48:22Z  463  1995736  44869  108  204  19  8  201  0  1  2  0  4.547  1  463,44869,204,19,8  0  yes
+2026-12-03  2026-12-03T17:18:13Z  463  1995800  44880  108  202  18  7  200  0  1  1  0  4.501  1  463,44880,202,18,7  0  yes
+2026-12-04  2026-12-04T16:55:48Z  463  1995800  44884  108  201  18  6  200  0  0  1  0  4.478  1  463,44884,201,18,6  0  yes
+2026-12-05  2026-12-05T05:38:55Z  463  1995971  44903  108  201  18  6  200  0  0  1  0  4.476  0  -  -  no log line
+2026-12-06  2026-12-06T16:37:23Z  463  1988866  44879  108  203  18  6  202  0  0  1  0  4.523  1  463,44879,203,18,6  0  yes
+
+internal checks that failed (summary against its own files): 0
+scanner versions held: ['1.1.0']
+
+ranges over the 56 days (scan_summary.json and the files' lengths):
+  tables_scanned: min 117, median 412, max 463
+  series_seen: min 36859, median 1.87072e+06, max 1.99597e+06
+  series_scanned: min 6813, median 44361.5, max 48127
+  pairs_tested: min 105, median 105, max 108
+  flags: min 11, median 201.5, max 316
+  suppressed: min 18, median 20, max 29
+  drafts: min 5, median 6.5, max 11
+  flags_per_1000_scanned: min 0.598, median 4.646, max 6.637
+  added (the log only; 42 lines): total 19; lines with added > 0: [('2026-10-22', 7, 'log line 139'), ('2026-10-23', 4, 'log line 144'), ('2026-10-24', 3, 'log line 149'), ('2026-10-28', 1, 'log line 169'), ('2026-11-07', 1, 'log line 191'), ('2026-11-20', 1, 'log line 232'), ('2026-11-30', 2, 'log line 310')]
+  days whose log line differs from the files (a later run of the day rewrote the folder): ['2026-10-11', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-19', '2026-10-20', '2026-10-22', '2026-10-24', '2026-10-25', '2026-10-26', '2026-11-06', '2026-11-12', '2026-11-13', '2026-11-15', '2026-11-16', '2026-11-20', '2026-11-21', '2026-11-22', '2026-11-24', '2026-11-25']
+  days with more than one log line: {'2026-10-11': 2, '2026-10-13': 2}
+
+last 5 days held (5 days, 2026-12-02 to 2026-12-06):
+  tables_scanned: min 463, median 463, max 463
+  series_scanned: min 44869, median 44880, max 44903
+  flags: min 201, median 202, max 204
+  suppressed: min 18, median 18, max 19
+  drafts: min 6, median 6, max 8
+  flags_per_1000_scanned: min 4.476, median 4.501, max 4.547
+days of 463 tables (7 days, 2026-11-30 to 2026-12-06):
+  tables_scanned: min 463, median 463, max 463
+  series_scanned: min 44692, median 44879, max 44903
+  flags: min 201, median 202, max 204
+  suppressed: min 18, median 18, max 19
+  drafts: min 6, median 7, max 8
+  flags_per_1000_scanned: min 4.476, median 4.516, max 4.547
+days of 400 tables or more (41 days, 2026-10-26 to 2026-12-06):
+  tables_scanned: min 403, median 413, max 463
+  series_scanned: min 40597, median 44491, max 48127
+  flags: min 196, median 202, max 315
+  suppressed: min 18, median 19, max 22
+  drafts: min 5, median 7, max 10
+  flags_per_1000_scanned: min 4.476, median 4.791, max 6.637
+days under 130 tables (11 days, 2026-10-11 to 2026-10-21):
+  tables_scanned: min 117, median 118, max 129
+  series_scanned: min 6813, median 7113, max 20075
+  flags: min 11, median 11, max 15
+  suppressed: min 22, median 24, max 29
+  drafts: min 5, median 5, max 7
+  flags_per_1000_scanned: min 0.598, median 1.547, max 2.202
+
+==============================================================================================================
+PART 2: flags by rule, per 1,000 series scanned, beside the audit's simulated rates
+the audit's file C:/Users/Shared/Documents/erw-w2/docs/reviews/analysis-model-audit-2026-11-26/a6.out.txt:
+  line 1: scan date 2025-10-02; settle 2 days; fresh window 10 days
+  line 2: kind,rule,share_of_series_flagged,expected_flags_over_6797_series
+  line 3: iid,record,0.0007,4.5
+  line 4: iid,spike,0.0000,0.0
+  line 5: iid,weekly,0.0000,0.0
+  line 6: iid,any,0.0007,4.5
+  line 7: ar,record,0.0030,20.4
+  line 8: ar,spike,0.0027,18.1
+  line 9: ar,weekly,0.0017,11.3
+  line 10: ar,any,0.0043,29.5
+  line 11: t3,record,0.0030,20.4
+  line 12: t3,spike,0.0010,6.8
+  line 13: t3,weekly,0.0017,11.3
+  line 14: t3,any,0.0053,36.3
+  (share_of_series_flagged: of 3,000 simulated daily series of 2,100 days, one scan each; 0.0000 is 0 of 3,000, so under 0.33 per 1,000)
+
+by rule by day, per 1,000 series scanned (flags.json counted by 'rule', over scan_summary.json 'series_scanned'):
+  day         scanned  record  negative  spike  weekly  pair(per 1,000 series)  pair/pairs_tested
+  2026-10-11     6813   1.615       0.0   0.44   0.147     0.0                 0/105
+  2026-10-12     7052    1.56       0.0  0.425   0.142     0.0                 0/105
+  2026-10-13     7239    1.52       0.0  0.414   0.138     0.0                 0/105
+  2026-10-14     7138   1.541       0.0    0.0     0.0     0.0                 0/105
+  2026-10-15     7109   1.547       0.0    0.0     0.0     0.0                 0/105
+  2026-10-16     7113   1.546       0.0    0.0     0.0     0.0                 0/105
+  2026-10-17     7092   1.551       0.0    0.0     0.0     0.0                 0/105
+  2026-10-18     7092   1.551       0.0    0.0     0.0     0.0                 0/105
+  2026-10-19     7223   1.523       0.0    0.0     0.0     0.0                 0/105
+  2026-10-20    20056   0.548       0.0   0.05     0.0     0.0                 0/105
+  2026-10-21    20075   0.548       0.0   0.05     0.0     0.0                 0/105
+  2026-10-22    35626     4.8       0.0  0.028   0.112     0.0                 0/105
+  2026-10-23    39165   5.234       0.0  0.026   0.128     0.0                 0/105
+  2026-10-24    48089   6.426       0.0  0.021   0.125     0.0                 0/105
+  2026-10-25    48125   6.421       0.0  0.021   0.104     0.0                 0/105
+  2026-10-26    48127   6.421       0.0  0.021   0.104     0.0                 0/105
+  2026-10-27    48100   5.925       0.0    0.0   0.104     0.0                 0/105
+  2026-10-28    47980   5.919       0.0    0.0   0.125     0.0                 0/105
+  2026-10-29    47976    5.92       0.0    0.0   0.146     0.0                 0/105
+  2026-10-30    47948   5.923       0.0    0.0   0.104     0.0                 0/105
+  2026-10-31    45242   6.277       0.0    0.0   0.111     0.0                 0/105
+  2026-11-01    44728   6.349       0.0    0.0   0.134     0.0                 0/105
+  2026-11-02    44675   6.447       0.0    0.0   0.112     0.0                 0/105
+  2026-11-03    44662   6.426       0.0    0.0   0.112     0.0                 0/105
+  2026-11-04    44658   6.427       0.0    0.0   0.112     0.0                 0/105
+  2026-11-05    44517   6.447       0.0    0.0   0.112     0.0                 0/105
+  2026-11-06    44582   6.438       0.0    0.0   0.112     0.0                 0/105
+  2026-11-07    44449   6.524       0.0    0.0   0.112     0.0                 0/105
+  2026-11-08    41232   4.802       0.0    0.0   0.121     0.0                 0/105
+  2026-11-09    41242   4.777       0.0    0.0   0.121     0.0                 0/105
+  2026-11-10    41081   4.795       0.0    0.0   0.024     0.0                 0/105
+  2026-11-12    41014   4.803       0.0    0.0     0.0     0.0                 0/105
+  2026-11-13    41035   4.801       0.0    0.0     0.0     0.0                 0/105
+  2026-11-14    40690   4.841       0.0    0.0     0.0     0.0                 0/105
+  2026-11-15    40597   4.853       0.0    0.0     0.0     0.0                 0/105
+  2026-11-16    41324   4.791       0.0    0.0     0.0     0.0                 0/105
+  2026-11-17    41209   4.781       0.0    0.0     0.0     0.0                 0/105
+  2026-11-18    41812   4.688       0.0    0.0     0.0     0.0                 0/105
+  2026-11-19    42264   4.685       0.0    0.0     0.0     0.0                 0/105
+  2026-11-20    44357   4.486       0.0    0.0   0.045     0.0                 0/105
+  2026-11-21    44363   4.486       0.0    0.0   0.045     0.0                 0/105
+  2026-11-22    44365   4.508       0.0    0.0   0.023     0.0                 0/105
+  2026-11-23    44368   4.508       0.0    0.0     0.0     0.0                 0/105
+  2026-11-24    44363   4.508       0.0    0.0     0.0     0.0                 0/105
+  2026-11-25    44360   4.554       0.0    0.0     0.0     0.0                 0/105
+  2026-11-26    44339   4.578       0.0    0.0     0.0     0.0                 0/105
+  2026-11-27    44357   4.577       0.0    0.0     0.0     0.0                 0/105
+  2026-11-28    44491   4.563       0.0    0.0   0.022     0.0                 0/106
+  2026-11-29    44502   4.584       0.0    0.0   0.022     0.0                 0/108
+  2026-11-30    44692   4.453       0.0  0.022   0.045     0.0                 0/108
+  2026-12-01    44733   4.449       0.0  0.022   0.045     0.0                 0/108
+  2026-12-02    44869    4.48       0.0  0.022   0.045     0.0                 0/108
+  2026-12-03    44880   4.456       0.0  0.022   0.022     0.0                 0/108
+  2026-12-04    44884   4.456       0.0    0.0   0.022     0.0                 0/108
+  2026-12-05    44903   4.454       0.0    0.0   0.022     0.0                 0/108
+  2026-12-06    44879   4.501       0.0    0.0   0.022     0.0                 0/108
+
+all 56 days: 56 scans, 2083856 series-scans in all
+  record    10438 flags, pooled 5.009 per 1,000 series scanned (by day: min 0.548, median 4.634, max 6.524)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 3): real/simulated 7.16; ar 3.0 (a6.out.txt line 7): real/simulated 1.67; t3 3.0 (a6.out.txt line 11): real/simulated 1.67
+  negative      0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  spike        20 flags, pooled 0.010 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.440)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 4): simulated 0 of 3,000, ratio not defined; ar 2.7 (a6.out.txt line 8): real/simulated 0.00; t3 1.0 (a6.out.txt line 12): real/simulated 0.01
+  weekly      120 flags, pooled 0.058 per 1,000 series scanned (by day: min 0.000, median 0.023, max 0.147)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 5): simulated 0 of 3,000, ratio not defined; ar 1.7 (a6.out.txt line 9): real/simulated 0.03; t3 1.7 (a6.out.txt line 13): real/simulated 0.03
+  pair          0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  any       10578 flags, pooled 5.076 per 1,000 series scanned (by day: min 0.598, median 4.646, max 6.637)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 6): real/simulated 7.25; ar 4.3 (a6.out.txt line 10): real/simulated 1.18; t3 5.3 (a6.out.txt line 14): real/simulated 0.96
+
+days of 400 tables or more: 41 scans, 1808849 series-scans in all
+  record     9323 flags, pooled 5.154 per 1,000 series scanned (by day: min 4.449, median 4.781, max 6.524)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 3): real/simulated 7.36; ar 3.0 (a6.out.txt line 7): real/simulated 1.72; t3 3.0 (a6.out.txt line 11): real/simulated 1.72
+  negative      0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  spike         5 flags, pooled 0.003 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.022)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 4): simulated 0 of 3,000, ratio not defined; ar 2.7 (a6.out.txt line 8): real/simulated 0.00; t3 1.0 (a6.out.txt line 12): real/simulated 0.00
+  weekly       97 flags, pooled 0.054 per 1,000 series scanned (by day: min 0.000, median 0.024, max 0.146)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 5): simulated 0 of 3,000, ratio not defined; ar 1.7 (a6.out.txt line 9): real/simulated 0.03; t3 1.7 (a6.out.txt line 13): real/simulated 0.03
+  pair          0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  any        9425 flags, pooled 5.210 per 1,000 series scanned (by day: min 4.476, median 4.791, max 6.637)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 6): real/simulated 7.44; ar 4.3 (a6.out.txt line 10): real/simulated 1.21; t3 5.3 (a6.out.txt line 14): real/simulated 0.98
+
+last 5 days held: 5 scans, 224415 series-scans in all
+  record     1003 flags, pooled 4.469 per 1,000 series scanned (by day: min 4.454, median 4.456, max 4.501)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 3): real/simulated 6.38; ar 3.0 (a6.out.txt line 7): real/simulated 1.49; t3 3.0 (a6.out.txt line 11): real/simulated 1.49
+  negative      0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  spike         2 flags, pooled 0.009 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.022)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 4): simulated 0 of 3,000, ratio not defined; ar 2.7 (a6.out.txt line 8): real/simulated 0.00; t3 1.0 (a6.out.txt line 12): real/simulated 0.01
+  weekly        6 flags, pooled 0.027 per 1,000 series scanned (by day: min 0.022, median 0.022, max 0.045)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 5): simulated 0 of 3,000, ratio not defined; ar 1.7 (a6.out.txt line 9): real/simulated 0.02; t3 1.7 (a6.out.txt line 13): real/simulated 0.02
+  pair          0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  any        1011 flags, pooled 4.505 per 1,000 series scanned (by day: min 4.476, median 4.501, max 4.547)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 6): real/simulated 6.44; ar 4.3 (a6.out.txt line 10): real/simulated 1.05; t3 5.3 (a6.out.txt line 14): real/simulated 0.85
+
+latest day 2026-12-06: 1 scans, 44879 series-scans in all
+  record      202 flags, pooled 4.501 per 1,000 series scanned (by day: min 4.501, median 4.501, max 4.501)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 3): real/simulated 6.43; ar 3.0 (a6.out.txt line 7): real/simulated 1.50; t3 3.0 (a6.out.txt line 11): real/simulated 1.50
+  negative      0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  spike         0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 4): simulated 0 of 3,000, ratio not defined; ar 2.7 (a6.out.txt line 8): real/simulated 0.00; t3 1.0 (a6.out.txt line 12): real/simulated 0.00
+  weekly        1 flags, pooled 0.022 per 1,000 series scanned (by day: min 0.022, median 0.022, max 0.022)
+             simulated per 1,000: iid 0.0 (a6.out.txt line 5): simulated 0 of 3,000, ratio not defined; ar 1.7 (a6.out.txt line 9): real/simulated 0.01; t3 1.7 (a6.out.txt line 13): real/simulated 0.01
+  pair          0 flags, pooled 0.000 per 1,000 series scanned (by day: min 0.000, median 0.000, max 0.000)
+             simulated: the audit's a6 did not simulate this rule
+  any         203 flags, pooled 4.523 per 1,000 series scanned (by day: min 4.523, median 4.523, max 4.523)
+             simulated per 1,000: iid 0.7 (a6.out.txt line 6): real/simulated 6.46; ar 4.3 (a6.out.txt line 10): real/simulated 1.05; t3 5.3 (a6.out.txt line 14): real/simulated 0.85
+
+NOTE: 'any' in the audit is the share of series with at least one flag; the real 'any' here is flags over series (a series can carry two flags). See d3_persist.py for series counted once.
+
+the latest day's flags by grain (the flag's own 'statistic'), and the series scanned by the table's interval in coverage.csv
+  day 2026-12-06: sum of tables[].scanned 44879 against series_scanned 44879; tables of the run not in coverage.csv today: []
+  flags by the flag's own grain: {"daily": {"record": 2, "weekly": 1}, "monthly": {"record": 200}}
+  flags whose own grain differs from their table's interval in coverage.csv: 1
+  grain (table interval)        tables  series scanned  flags by rule                         flags per 1,000 scanned
+  monthly                          116           37863  {"record": 199}                       5.256
+  daily                            138            6332  {"record": 2, "weekly": 1}            0.474
+  other (P1D;P1M;P1Y)                1             276  {}                                    0.000
+  other (P1M;P1Y)                    5             272  {"record": 1}                         3.676
+  weekly                            14             115  {}                                    0.000
+  other (P1M;P1W)                    1               9  {}                                    0.000
+  other (P1D;PT1H;PT5M)              1               6  {}                                    0.000
+  other (P1M;P3M)                    2               6  {}                                    0.000
+  yearly                           164               0  {}                                    no series
+  other (blank)                      7               0  {}                                    no series
+  other (;P1Y)                       2               0  {}                                    no series
+  other (P3M)                        7               0  {}                                    no series
+  other (P1D;P1M)                    1               0  {}                                    no series
+  other (P1Y;P3M)                    1               0  {}                                    no series
+  other (;P12M;P3M;P6M;P9M)          1               0  {}                                    no series
+  other (P106M;P10M;P12M;P142M;P25M;P26M;P36M;P39M;P40M;P4M;P5M;P6M;P84M;P94M;P9M)       1               0  {}                                    no series
+  other (P1Y;P4Y)                    1               0  {}                                    no series
+
+  the simulated series of a6 are daily (grain 'daily', 2,100 days). Daily-interval tables of the latest day, by rule, against a6:
+    record  2 flags over 6332 series scanned = 0.316 per 1,000; simulated: iid 0.7 (line 3): ratio 0.45; ar 3.0 (line 7): ratio 0.11; t3 3.0 (line 11): ratio 0.11
+    spike   0 flags over 6332 series scanned = 0.000 per 1,000; simulated: iid 0.0 (line 4): simulated 0 of 3,000; ar 2.7 (line 8): ratio 0.00; t3 1.0 (line 12): ratio 0.00
+    weekly  1 flags over 6332 series scanned = 0.158 per 1,000; simulated: iid 0.0 (line 5): simulated 0 of 3,000; ar 1.7 (line 9): ratio 0.09; t3 1.7 (line 13): ratio 0.09
+
+  the run's own scan_summary.json 'flags_expected_by_chance' on 2026-12-06: {"independent days": 29.6, "persistent days": 194.8, "fat-tailed days": 239.7} against flags raised 203
+    independent days: raised/expected 6.86
+    persistent days: raised/expected 1.04
+    fat-tailed days: raised/expected 0.85
+  first held day whose scan_summary.json carries flags_expected_by_chance: 2026-11-30

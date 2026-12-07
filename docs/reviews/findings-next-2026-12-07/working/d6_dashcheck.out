@@ -1,0 +1,17 @@
+d6_census.out: em 0, en 0, bytes 28679
+d6_census.py: em 0, en 0, bytes 23790
+d6_dashcheck.out: em 0, en 0, bytes 0
+d6_dashcheck.py: em 0, en 0, bytes 623
+d6_extra.out: em 0, en 0, bytes 9189
+d6_extra.py: em 0, en 0, bytes 4512
+d6_peek.out: em 0, en 0, bytes 10939
+d6_peek.py: em 0, en 0, bytes 1770
+d6_proxy.mjs: em 0, en 0, bytes 6599
+d6_proxy.out: em 0, en 0, bytes 4606
+d6_report.md: em 0, en 0, bytes 16738
+d6_scanner.out: em 0, en 0, bytes 4240
+d6_scanner.py: em 0, en 0, bytes 4725
+d6_scanner2.out: em 0, en 0, bytes 3504
+d6_scanner2.py: em 0, en 0, bytes 3334
+total dashes: 0
+report words: 2459 | lines: 116

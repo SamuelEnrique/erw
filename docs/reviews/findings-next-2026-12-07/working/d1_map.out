@@ -1,0 +1,261 @@
+== docs/findings: the drafts on this disk (one .md a draft; _top40 left out) ==
+  source: C:/Users/Shared/Documents/erw-w2/docs/findings/<family>/<slug>.md, the line 'Draft `<id>` ... (chain N), <day>'
+  drafts: 549; whose line could not be read: 0
+    chain 164, day 2026-11-06: 185
+    chain 502, day 2026-11-19: 364
+
+== each family of docs/findings: drafts, by chain, and how many join a run folder of 2026-11-19 ==
+| family of docs/findings | drafts | chain 164 | chain 502 | joined to a run folder | by id | by docs only or slug only | not joined | run folders joined |
+|---|---|---|---|---|---|---|---|---|
+| authorities | 26 | 0 | 26 | 7 | 7 | 0 | 19 | authorities (7) |
+| coal_uranium_metals | 25 | 8 | 17 | 17 | 17 | 0 | 8 | part_d (5), worldcoal (12) |
+| cross_family | 25 | 8 | 17 | 17 | 17 | 0 | 8 | cross502 (9), cross502_util (8) |
+| demand | 30 | 12 | 18 | 18 | 18 | 0 | 12 | seds502 (18) |
+| emissions_climate | 28 | 7 | 21 | 21 | 21 | 0 | 7 | part_d (9), worldco2 (12) |
+| events | 30 | 0 | 30 | 30 | 30 | 0 | 0 | events (30) |
+| forecasts | 30 | 0 | 30 | 30 | 30 | 0 | 0 | forecasts (18), forecasts_revisions (12) |
+| gas | 35 | 11 | 24 | 24 | 24 | 0 | 11 | gas502 (10), part_d (6), worldoil (8) |
+| generation_pipeline | 35 | 35 | 0 | 0 | 0 | 0 | 35 | none |
+| large_load | 16 | 0 | 16 | 16 | 16 | 0 | 0 | large_load (15), large_load_size (1) |
+| markets_operations | 20 | 7 | 13 | 13 | 13 | 0 | 7 | misc502 (3), ops502 (10) |
+| oil_products_world | 41 | 18 | 23 | 23 | 23 | 0 | 18 | boem502 (3), oilx502 (12), worldoil (8) |
+| other_us | 26 | 7 | 19 | 19 | 19 | 0 | 7 | misc502 (2), utilities861 (17) |
+| prices | 33 | 33 | 0 | 0 | 0 | 0 | 33 | none |
+| queues_deals_datacenters | 27 | 27 | 0 | 0 | 0 | 0 | 27 | none |
+| regions | 27 | 0 | 27 | 27 | 27 | 0 | 0 | regions (27) |
+| tariffs_policy | 24 | 12 | 12 | 12 | 12 | 0 | 12 | seds502_tariffs (12) |
+| trade | 34 | 0 | 34 | 34 | 34 | 0 | 0 | trade (34) |
+| weather | 18 | 0 | 18 | 18 | 18 | 0 | 0 | weather (18) |
+| world_power | 19 | 0 | 19 | 19 | 19 | 0 | 0 | rte502 (3), world_power (16) |
+| total | 549 | 185 | 364 | 345 | 345 | 0 | 204 | |
+  drafts joined to more than one folder: 0
+  drafts whose routes disagree: 0
+
+== chain 502's drafts of docs/findings that join no run folder here ==
+  19 drafts
+    authorities: 19: ba-co2-intensity-ba-erco, ba-co2-intensity-ba-isne, ba-co2-intensity-ba-miso, ba-coal-co2-share-ba-erco, ba-gen-ratio-ba-bpat, ba-gen-ratio-ba-gcpd, ba-gen-ratio-ba-pacw, ba-gen-ratio-ba-srp, ba-gen-ratio-ba-tepc, ba-mean-mw-ba-azps, ba-mean-mw-ba-fpl, ba-mean-mw-ba-gcpd, ba-mean-mw-ba-sc, ba-mean-mw-ba-srp, ba-peak-mw-ba-azps, ba-peak-mw-ba-epe, ba-peak-mw-ba-gcpd, ba-peak-mw-ba-sc, ba-peak-mw-ba-srp
+== chain 164's drafts of docs/findings that join a run folder here ==
+  0 drafts
+
+== draft files of the run folders that are not in docs/findings (by id) ==
+  draft files in the run folders: 353; of them in docs/findings by id: 345; not: 8
+    the_rest: 8 (dry run: True); of them with a draft of the same slug in docs/findings under another id: 0
+
+== the chain named in each run folder's draft files (card.hunt.why) and their flag.module (the docs/findings family, not the Python file) ==
+    authorities: modules ['deep.authorities']; {'chain 502': 7}
+    boem502: modules ['deep.oil_products_world']; {'chain 502': 3}
+    cross502: modules ['deep.cross_family']; {'chain 502': 9}
+    cross502_util: modules ['deep.cross_family']; {'chain 502': 8}
+    events: modules ['deep.events']; {'new: the findings hunt of chain 502, events': 30}
+    forecasts: modules ['deep.forecasts']; {'chain 502': 18}
+    forecasts_revisions: modules ['deep.forecasts']; {'chain 502': 12}
+    gas502: modules ['deep.gas']; {'chain 502': 10}
+    large_load: modules ['deep.large_load']; {'new: the findings hunt of chain 502, large loads': 15}
+    large_load_size: modules ['deep.large_load']; {'new: the findings hunt of chain 502, large loads': 1}
+    misc502: modules ['deep.markets_operations', 'deep.other_us']; {'chain 502': 5}
+    oilx502: modules ['deep.oil_products_world']; {'chain 502': 12}
+    ops502: modules ['deep.markets_operations']; {'chain 502': 10}
+    part_d: modules ['deep.coal_uranium_metals', 'deep.emissions_climate', 'deep.gas']; {'chain 502': 20}
+    regions: modules ['deep.regions']; {'chain 502': 27}
+    rte502: modules ['deep.world_power']; {'chain 502': 3}
+    seds502: modules ['deep.demand']; {'chain 502': 18}
+    seds502_tariffs: modules ['deep.tariffs_policy']; {'chain 502': 12}
+    the_rest: modules ['deep.the_rest']; {'chain 502': 8}
+    trade: modules ['deep.trade']; {'chain 502': 34}
+    utilities861: modules ['deep.other_us']; {'chain 502': 17}
+    weather: modules ['deep.weather']; {'chain 502': 18}
+    world_power: modules ['deep.world_power']; {'chain 502': 16}
+    worldco2: modules ['deep.emissions_climate']; {'chain 502': 12}
+    worldcoal: modules ['deep.coal_uranium_metals']; {'chain 502': 12}
+    worldoil: modules ['deep.gas', 'deep.oil_products_world']; {'chain 502': 16}
+
+== the audit of every draft (findings-audit-2026-11-19.md): its rows and their '19 Nov' mark ==
+  source: C:/Users/Shared/Documents/erw-w2/docs/reviews/findings-audit-2026-11-19.md, the table 'One row a draft' (columns Family, Draft, Date)
+  rows: 549; by Date: {'19 Nov': 364, '2026-11-06': 185}
+  rows with no .md in docs/findings now: 0 []
+  .md files in docs/findings now with no row in the audit: 0 []
+  '19 Nov' rows: 364; of them joined to a run folder here: 345; not joined: 19
+  the chain those '19 Nov' rows' .md files name: {502: 364}
+
+== candidates: the audit's 234 (a7.out.txt, one line a module) against the run files ==
+  source: C:/Users/Shared/Documents/erw-w2/docs/reviews/analysis-model-audit-2026-11-26/a7.out.txt; modules listed 41; candidates summed 234; modules with 'no CANDIDATES': ['events', 'hourly930', 'large_load']
+  each module's own lines (the evidence for the folder names):
+    authorities.py: FAMILY = authorities; builder.run first argument: FAMILY; taken as ['authorities']
+    boem502.py: FAMILY = oil_products_world; builder.run first argument: "boem502"; taken as ['boem502']
+    buildout.py: FAMILY = generation_pipeline; builder.run first argument: FAMILY + "_buildout"; taken as ['generation_pipeline_buildout']
+    coal.py: FAMILY = coal_uranium_metals; builder.run first argument: FAMILY; taken as ['coal_uranium_metals']
+    cross.py: FAMILY = cross_family; builder.run first argument: FAMILY; taken as ['cross_family']
+    cross502.py: FAMILY = cross_family; builder.run first argument: "cross502_util" if a.utilities else "cross502"; taken as ['cross502', 'cross502_util']
+    datacenters.py: FAMILY = queues_deals_datacenters; builder.run first argument: FAMILY + "_datacenters"; taken as ['queues_deals_datacenters_datacenters']
+    demand.py: FAMILY = demand; builder.run first argument: FAMILY; taken as ['demand']
+    emissions.py: FAMILY = emissions_climate; builder.run first argument: FAMILY; taken as ['emissions_climate']
+    events.py: FAMILY = events; builder.run first argument: no builder.run call; taken as ['events']
+    ferc714.py: FAMILY = forecasts; builder.run first argument: FAMILY + ("_revisions" if a.revisions else ""); taken as ['forecasts', 'forecasts_revisions']
+    fuels_carbon.py: FAMILY = prices; builder.run first argument: FAMILY + "_fuels"; taken as ['prices_fuels']
+    gas.py: FAMILY = gas; builder.run first argument: FAMILY; taken as ['gas']
+    gas502.py: FAMILY = gas; builder.run first argument: "gas502"; taken as ['gas502']
+    generation.py: FAMILY = generation_pipeline; builder.run first argument: FAMILY + "_mix"; taken as ['generation_pipeline_mix']
+    hourly930.py: FAMILY = not set; builder.run first argument: no builder.run call; taken as []
+    large_load.py: FAMILY = large_load; builder.run first argument: no builder.run call; taken as ['large_load', 'large_load_size']
+    misc502.py: FAMILY = not set; builder.run first argument: "misc502"; taken as ['misc502']
+    nuclear_fleet.py: FAMILY = generation_pipeline; builder.run first argument: FAMILY + "_fleets"; taken as ['generation_pipeline_fleets']
+    oil.py: FAMILY = oil_products_world; builder.run first argument: FAMILY + "_oil"; taken as ['oil_products_world_oil']
+    oil_regional.py: FAMILY = oil_products_world; builder.run first argument: FAMILY + "_regional"; taken as ['oil_products_world_regional']
+    oil_world.py: FAMILY = oil_products_world; builder.run first argument: FAMILY + "_world"; taken as ['oil_products_world_world']
+    oilx502.py: FAMILY = oil_products_world; builder.run first argument: "oilx502"; taken as ['oilx502']
+    ops502.py: FAMILY = markets_operations; builder.run first argument: "ops502"; taken as ['ops502']
+    other_us.py: FAMILY = other_us; builder.run first argument: FAMILY; taken as ['other_us']
+    partd.py: FAMILY = not set; builder.run first argument: "part_d"; taken as ['part_d']
+    prices.py: FAMILY = prices; builder.run first argument: FAMILY; taken as ['prices']
+    prices_markets.py: FAMILY = prices; builder.run first argument: FAMILY + "_markets"; taken as ['prices_markets']
+    queues.py: FAMILY = queues_deals_datacenters; builder.run first argument: FAMILY + "_queues"; taken as ['queues_deals_datacenters_queues']
+    regions.py: FAMILY = regions; builder.run first argument: FAMILY; taken as ['regions']
+    retail.py: FAMILY = tariffs_policy; builder.run first argument: FAMILY + "_retail"; taken as ['tariffs_policy_retail']
+    rte502.py: FAMILY = world_power; builder.run first argument: "rte502"; taken as ['rte502']
+    seds502.py: FAMILY = demand; builder.run first argument: "seds502_tariffs" if a.tariffs else "seds502"; taken as ['seds502', 'seds502_tariffs']
+    stress.py: FAMILY = markets_operations; builder.run first argument: FAMILY; taken as ['markets_operations']
+    trade.py: FAMILY = trade; builder.run first argument: FAMILY; taken as ['trade']
+    utilities861.py: FAMILY = other_us; builder.run first argument: "utilities861"; taken as ['utilities861']
+    weather.py: FAMILY = weather; builder.run first argument: FAMILY; taken as ['weather']
+    world_power.py: FAMILY = world_power; builder.run first argument: FAMILY; taken as ['world_power']
+    worldco2.py: FAMILY = emissions_climate; builder.run first argument: "worldco2"; taken as ['worldco2']
+    worldcoal.py: FAMILY = coal_uranium_metals; builder.run first argument: "worldcoal"; taken as ['worldcoal']
+    worldoil.py: FAMILY = not set; builder.run first argument: "worldoil"; taken as ['worldoil']
+  | module (a7) | candidates in the module's CANDIDATES (a7) | chain (whole_hunt.HUNTS) | folders its run writes | of them here | candidates with rows in those files |
+  |---|---|---|---|---|---|
+  | authorities | 7 | 502 | authorities | authorities | 2 |
+  | boem502 | 3 | 502 | boem502 | boem502 | 3 |
+  | buildout | 8 | 164 | generation_pipeline_buildout | none | no run file here |
+  | coal | 9 | 164 | coal_uranium_metals | none | no run file here |
+  | cross | 3 | 164 | cross_family | none | no run file here |
+  | cross502 | 4 | 502 | cross502, cross502_util | cross502, cross502_util | 6 |
+  | datacenters | 7 | 164 | queues_deals_datacenters_datacenters | none | no run file here |
+  | demand | 8 | 164 | demand | none | no run file here |
+  | emissions | 6 | 164 | emissions_climate | none | no run file here |
+  | events | none listed | 502 | events | events | 9 |
+  | ferc714 | 3 | 502 | forecasts, forecasts_revisions | forecasts, forecasts_revisions | 5 |
+  | fuels_carbon | 9 | 164 | prices_fuels | none | no run file here |
+  | gas | 8 | 164 | gas | none | no run file here |
+  | gas502 | 2 | 502 | gas502 | gas502 | 2 |
+  | generation | 7 | 164 | generation_pipeline_mix | none | no run file here |
+  | hourly930 | none listed | none | none | none | no run file here |
+  | large_load | none listed | 502 | large_load, large_load_size | large_load, large_load_size | 24 |
+  | misc502 | 2 | 502 | misc502 | misc502 | 2 |
+  | nuclear_fleet | 7 | 164 | generation_pipeline_fleets | none | no run file here |
+  | oil | 8 | 164 | oil_products_world_oil | none | no run file here |
+  | oil_regional | 4 | 164 | oil_products_world_regional | none | no run file here |
+  | oil_world | 10 | 164 | oil_products_world_world | none | no run file here |
+  | oilx502 | 2 | 502 | oilx502 | oilx502 | 2 |
+  | ops502 | 4 | 502 | ops502 | ops502 | 4 |
+  | other_us | 4 | 164 | other_us | none | no run file here |
+  | partd | 6 | 502 | part_d | part_d | 6 |
+  | prices | 8 | 164 | prices | none | no run file here |
+  | prices_markets | 10 | 164 | prices_markets | none | no run file here |
+  | queues | 8 | 164 | queues_deals_datacenters_queues | none | no run file here |
+  | regions | 10 | 502 | regions | regions | 10 |
+  | retail | 6 | 164 | tariffs_policy_retail | none | no run file here |
+  | rte502 | 6 | 502 | rte502 | rte502 | 6 |
+  | seds502 | 8 | 502 | seds502, seds502_tariffs | seds502, seds502_tariffs | 8 |
+  | stress | 5 | 164 | markets_operations | none | no run file here |
+  | trade | 9 | 502 | trade | trade | 9 |
+  | utilities861 | 4 | 502 | utilities861 | utilities861 | 4 |
+  | weather | 13 | 502 | weather | weather | 2 |
+  | world_power | 6 | 502 | world_power | world_power | 6 |
+  | worldco2 | 3 | 502 | worldco2 | worldco2 | 3 |
+  | worldcoal | 3 | 502 | worldcoal | worldcoal | 3 |
+  | worldoil | 4 | 502 | worldoil | worldoil | 4 |
+  a7's candidates in chain 164's modules (no run folder here): 135; in chain 502's modules: 99; sum 234
+  chain 164's folders (whole_hunt.HUNTS[164]) that are here: []
+  candidates with rows in the 26 family files: 122 (of them in the 23 five-test files: 89)
+  candidates with rows in the files of chain 502's modules that a7 counts: 87 (a7 counts a module's CANDIDATES list; cross502's UTIL list, ferc714's REVISIONS list and the_rest are outside it)
+  of those 87, in cross502_util and forecasts_revisions (lists a7 does not count): 4; so of a7's 99 candidates of chain 502's modules, 83 have rows in a file here and 16 have none
+  the_rest: its file's candidates ['queue_entered', 'carbon_consumed']; cross502_util: ['util_vs_5y', 'util_vs_3y']; forecasts_revisions: ['summer_revision', 'energy_revision']
+  authorities.json candidates ['ba_top_winter', 'ba_load_factor']; weather.json candidates ['cdd', 'hdd']
+
+== chain 502's drafts that join no run folder: when their own CSV says they were computed ==
+    authorities/ba-co2-intensity-ba-erco: candidate ba_co2_intensity, computed 2026-11-19T11:43:41Z
+    authorities/ba-co2-intensity-ba-isne: candidate ba_co2_intensity, computed 2026-11-19T11:43:43Z
+    authorities/ba-co2-intensity-ba-miso: candidate ba_co2_intensity, computed 2026-11-19T11:43:42Z
+    authorities/ba-coal-co2-share-ba-erco: candidate ba_coal_co2_share, computed 2026-11-19T11:43:46Z
+    authorities/ba-gen-ratio-ba-bpat: candidate ba_gen_ratio, computed 2026-11-19T11:43:43Z
+    authorities/ba-gen-ratio-ba-gcpd: candidate ba_gen_ratio, computed 2026-11-19T11:43:43Z
+    authorities/ba-gen-ratio-ba-pacw: candidate ba_gen_ratio, computed 2026-11-19T11:43:43Z
+    authorities/ba-gen-ratio-ba-srp: candidate ba_gen_ratio, computed 2026-11-19T11:43:42Z
+    authorities/ba-gen-ratio-ba-tepc: candidate ba_gen_ratio, computed 2026-11-19T11:43:44Z
+    authorities/ba-mean-mw-ba-azps: candidate ba_mean_mw, computed 2026-11-19T11:43:44Z
+    authorities/ba-mean-mw-ba-fpl: candidate ba_mean_mw, computed 2026-11-19T11:43:46Z
+    authorities/ba-mean-mw-ba-gcpd: candidate ba_mean_mw, computed 2026-11-19T11:43:45Z
+    authorities/ba-mean-mw-ba-sc: candidate ba_mean_mw, computed 2026-11-19T11:43:44Z
+    authorities/ba-mean-mw-ba-srp: candidate ba_mean_mw, computed 2026-11-19T11:43:45Z
+    authorities/ba-peak-mw-ba-azps: candidate ba_peak_mw, computed 2026-11-19T11:43:45Z
+    authorities/ba-peak-mw-ba-epe: candidate ba_peak_mw, computed 2026-11-19T11:43:45Z
+    authorities/ba-peak-mw-ba-gcpd: candidate ba_peak_mw, computed 2026-11-19T11:43:45Z
+    authorities/ba-peak-mw-ba-sc: candidate ba_peak_mw, computed 2026-11-19T11:43:44Z
+    authorities/ba-peak-mw-ba-srp: candidate ba_peak_mw, computed 2026-11-19T11:43:46Z
+
+== item 4: the forty of the sheet ==
+  source: C:/Users/Shared/Documents/erw-w2/docs/reviews/findings-shortlist-2026-11-19.md, each '### n.' heading and its 'The chart:' line (docs/findings/<family>/<slug>.png)
+  read: 40
+| n | docs/findings family | slug | chain, day | run folder | joined by | candidate | folder: claims | tested | passed | drafts | candidate: rows | tested | passed | drafted |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | demand | sub-mean-pjm-sub-dom | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 2 | other_us | util-commercial-u861-19876-va | 502, 2026-11-19 | utilities861 | docs+id+slug | util_commercial | 276 | 276 | 187 | 17 | 69 | 69 | 42 | 6 |
+| 3 | markets_operations | tight-solar-ercot-tight-solar | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 4 | prices | midday-discount-ercot-lz-west | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 5 | prices | evening-premium-ercot-hb-south | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 6 | prices | cheapest-hour-ercot-hb-north | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 7 | other_us | util-commercial-u861-14127-ne | 502, 2026-11-19 | utilities861 | docs+id+slug | util_commercial | 276 | 276 | 187 | 17 | 69 | 69 | 42 | 6 |
+| 8 | trade | pair-flow-rp-can-ny | 502, 2026-11-19 | trade | docs+id+slug | pair_flow | 196 | 195 | 76 | 34 | 21 | 21 | 9 | 8 |
+| 9 | trade | region-against-rn-ne | 502, 2026-11-19 | trade | docs+id+slug | region_against | 196 | 195 | 76 | 34 | 10 | 10 | 6 | 2 |
+| 10 | cross_family | battery-per-peak-caiso-bat-peak | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 11 | authorities | ba-load-factor-ba-erco | 502, 2026-11-19 | authorities | docs+id+slug | ba_load_factor | 79 | 60 | 13 | 7 | 42 | 42 | 11 | 5 |
+| 12 | queues_deals_datacenters | dc-construction-us-dc-build | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 13 | demand | seds-elec-comm-sd-va | 502, 2026-11-19 | seds502 | docs+id+slug | seds_elec_comm | 258 | 256 | 243 | 18 | 50 | 50 | 50 | 4 |
+| 14 | generation_pipeline | gas-heat-rate-hr-gas-us | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 15 | gas | lng-share-us-lng | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 16 | prices | henry-hub-volatility-us-henry-hub | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 17 | oil_products_world | gasoline-crack-crack-gasoline | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 18 | large_load | tariff-min-bill-pct | 502, 2026-11-19 | large_load | docs+id | tariff_min_bill_pct | 17 | 17 | 15 | 15 | 1 | 1 | 1 | 1 |
+| 19 | authorities | ba-co2-intensity-ba-erco | 502, 2026-11-19 | no run folder here | | | | | | | | | | |
+| 20 | prices | wide-spread-days-ercot-lz-west | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 21 | events | cold-2026-tex | 502, 2026-11-19 | events | docs+id+slug | cold_2026 | 113 | 113 | 42 | 30 | 12 | 12 | 7 | 5 |
+| 22 | events | elliott-2022-car | 502, 2026-11-19 | events | docs+id+slug | elliott_2022 | 113 | 113 | 42 | 30 | 13 | 13 | 10 | 5 |
+| 23 | coal_uranium_metals | uranium-price-us-uranium-price | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 24 | coal_uranium_metals | us-origin-uranium-us-uranium-origin | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 25 | coal_uranium_metals | wc-consumption-wc-ind | 502, 2026-11-19 | worldcoal | id+slug | wc_consumption | 57 | 57 | 49 | 12 | 19 | 19 | 17 | 4 |
+| 26 | emissions_climate | power-co2-per-mwh-co2mwh-us | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 27 | coal_uranium_metals | us-enrichment-share-us-enrich-origin | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 28 | regions | coal-share-st-se-cow | 502, 2026-11-19 | regions | docs+id+slug | coal_share | 57 | 55 | 35 | 27 | 6 | 6 | 6 | 4 |
+| 29 | regions | gas-share-st-fla-ng | 502, 2026-11-19 | regions | docs+id+slug | gas_share | 57 | 55 | 35 | 27 | 6 | 6 | 6 | 4 |
+| 30 | regions | solar-share-st-sw-sun | 502, 2026-11-19 | regions | docs+id+slug | solar_share | 57 | 55 | 35 | 27 | 6 | 6 | 6 | 3 |
+| 31 | tariffs_policy | commercial-sales-com-sales-us | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 32 | world_power | eu-share-coal-eu-el | 502, 2026-11-19 | world_power | docs+id+slug | eu_share_coal | 96 | 88 | 74 | 16 | 16 | 15 | 12 | 3 |
+| 33 | weather | cdd-wd-tex | 502, 2026-11-19 | weather | docs+id+slug | cdd | 26 | 26 | 3 | 3 | 13 | 13 | 2 | 2 |
+| 34 | world_power | eu-share-solar-eu-eu27-2020 | 502, 2026-11-19 | world_power | docs+id+slug | eu_share_solar | 96 | 88 | 74 | 16 | 16 | 16 | 14 | 2 |
+| 35 | world_power | eu-net-imports-eu-pt | 502, 2026-11-19 | world_power | docs+id+slug | eu_net_imports | 96 | 88 | 74 | 16 | 16 | 16 | 11 | 3 |
+| 36 | world_power | eu-share-wind-eu-fi | 502, 2026-11-19 | world_power | docs+id+slug | eu_share_wind | 96 | 88 | 74 | 16 | 16 | 16 | 16 | 3 |
+| 37 | oil_products_world | us-liquids-share-us-world-liquids | 164, 2026-11-06 | no run folder here | | | | | | | | | | |
+| 38 | gas | wog-gas-exports-wog-usa | 502, 2026-11-19 | worldoil | docs+id+slug | wog_gas_exports | 156 | 146 | 128 | 16 | 39 | 33 | 26 | 4 |
+| 39 | markets_operations | reactor-power-rp-us | 502, 2026-11-19 | misc502 | docs+id+slug | reactor_power | 100 | 100 | 5 | 5 | 95 | 95 | 3 | 3 |
+| 40 | coal_uranium_metals | wc-exports-wc-idn | 502, 2026-11-19 | worldcoal | id+slug | wc_exports | 57 | 57 | 49 | 12 | 19 | 19 | 15 | 4 |
+  joined to one run folder: 21 (of them with their candidate's rows in the family file: 21); not joined: 19
+    not joined: 1. demand/sub-mean-pjm-sub-dom: chain 164, 2026-11-06: no run folder here
+    not joined: 3. markets_operations/tight-solar-ercot-tight-solar: chain 164, 2026-11-06: no run folder here
+    not joined: 4. prices/midday-discount-ercot-lz-west: chain 164, 2026-11-06: no run folder here
+    not joined: 5. prices/evening-premium-ercot-hb-south: chain 164, 2026-11-06: no run folder here
+    not joined: 6. prices/cheapest-hour-ercot-hb-north: chain 164, 2026-11-06: no run folder here
+    not joined: 10. cross_family/battery-per-peak-caiso-bat-peak: chain 164, 2026-11-06: no run folder here
+    not joined: 12. queues_deals_datacenters/dc-construction-us-dc-build: chain 164, 2026-11-06: no run folder here
+    not joined: 14. generation_pipeline/gas-heat-rate-hr-gas-us: chain 164, 2026-11-06: no run folder here
+    not joined: 15. gas/lng-share-us-lng: chain 164, 2026-11-06: no run folder here
+    not joined: 16. prices/henry-hub-volatility-us-henry-hub: chain 164, 2026-11-06: no run folder here
+    not joined: 17. oil_products_world/gasoline-crack-crack-gasoline: chain 164, 2026-11-06: no run folder here
+    not joined: 19. authorities/ba-co2-intensity-ba-erco: chain 502, 2026-11-19: no run folder here
+    not joined: 20. prices/wide-spread-days-ercot-lz-west: chain 164, 2026-11-06: no run folder here
+    not joined: 23. coal_uranium_metals/uranium-price-us-uranium-price: chain 164, 2026-11-06: no run folder here
+    not joined: 24. coal_uranium_metals/us-origin-uranium-us-uranium-origin: chain 164, 2026-11-06: no run folder here
+    not joined: 26. emissions_climate/power-co2-per-mwh-co2mwh-us: chain 164, 2026-11-06: no run folder here
+    not joined: 27. coal_uranium_metals/us-enrichment-share-us-enrich-origin: chain 164, 2026-11-06: no run folder here
+    not joined: 31. tariffs_policy/commercial-sales-com-sales-us: chain 164, 2026-11-06: no run folder here
+    not joined: 37. oil_products_world/us-liquids-share-us-world-liquids: chain 164, 2026-11-06: no run folder here
+  the forty by chain: {164: 18, 502: 22}

@@ -1,0 +1,63 @@
+run at 2026-12-07T00:23:46Z
+
+==============================================================================================================
+eia930_daily_demand.csv 91,885,688 bytes, modified 2026-12-06T17:34:05Z
+   # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261206T160006Z-github (2026-12-06T16:00:06Z); that run's own header of the table follows
+   # Energy Research Warehouse (ERW): demand of every EIA-930 respondent (balancing authorities, EIA's regions and US48: a sum over entities double counts), daily, from 2019 (session 109)
+   # Shape: series (docs/datastandard.md v0), partition column ba; entity eia930:<BA>; demand_mwh, MWh over the day, the balancing authority's demand as EIA sums it over the day's hours (EIA type D), its faulty hours included; ts_utc the day at 00:00:00Z (Decision 11); EIA's Eastern day (x_timezone). Nothing filled: a day EIA does not report is absent.
+   # Rows: of the 300,000-row ceiling, from 2019-01-01; this run asked for 2026-12-01 to EIA's newest day (2026-12-05); 0 rows without a number not written.
+   # Retrieved: 20261206T152414Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (334 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+   # Run log: warehouse/output/logs/eia930_daily_demand_20261206T152414Z.log
+   # Raw files: warehouse/raw/eia930_daily_demand/ (pages per run, month checkpoints; not in git)
+   # Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+   # License: public domain (U.S. Government data, EIA).
+   # File holds 194519 rows, 2019-01-01T00:00:00Z to 2026-12-05T00:00:00Z. This run wrote 334 rows: 68 new, 266 replacing earlier rows with the same (entity, variable, ts_utc); 194185 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 10
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage,ba,x_timezone
+   eia930:AEC,demand_mwh,2019-02-07T00:00:00Z,9835.0,MWh,P1D,,,,eia930:daily_demand,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=D&start=2019-02-01&end=2019-02-28&sort%5B0%5D%5
+   eia930:AEC,demand_mwh,2019-03-15T00:00:00Z,9696.0,MWh,P1D,,,,eia930:daily_demand,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=D&start=2019-03-01&end=2019-03-31&sort%5B0%5D%5
+   eia930:AEC,demand_mwh,2019-03-28T00:00:00Z,10225.0,MWh,P1D,,,,eia930:daily_demand,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=D&start=2019-03-01&end=2019-03-31&sort%5B0%5D%
+   eia930:AEC,demand_mwh,2019-04-03T00:00:00Z,10217.0,MWh,P1D,,,,eia930:daily_demand,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=D&start=2019-04-01&end=2019-04-30&sort%5B0%5D%
+
+==============================================================================================================
+eia930_daily_total_interchange.csv 107,370,048 bytes, modified 2026-12-06T18:07:18Z
+   # Energy Research Warehouse (ERW): total interchange of every balancing authority, EIA-930, daily, from 2019 (session 68)
+   # Shape: series (docs/datastandard.md v0), partition column ba; entity eia930:<BA>; total_interchange_mwh, MWh over the day, the balancing authority's own reported net flow with all its neighbours (EIA type TI), positive when it exports; ts_utc the day at 00:00:00Z (Decision 11); EIA's Eastern day (x_timezone). Nothing filled: a day EIA does not report is absent.
+   # Rows: 218,405 of the 300,000-row ceiling, 2019-01-01 to 2026-12-05; 2 rows without a number not written.
+   # Retrieved: 20261206T180707Z (UTC) by warehouse/connectors/eia930_daily_total_interchange.py (1,422 rows pulled this run; earlier months from checkpoints)
+   # Run log: warehouse/output/logs/eia930_daily_total_interchange_20261206T180707Z.log
+   # Raw files: warehouse/raw/eia930_daily_total_interchange/ (pages per run, month checkpoints; not in git)
+   # Source: eia930:daily_total_interchange U.S. Energy Information Administration, Form EIA-930, daily total interchange by balancing authority (API route electricity/rto/daily-region-data, type TI), https://www.eia.gov/electricity/gridmonitor/
+   # Filled: 2,779 balancing authority days of past months the API answers short (2025-11, 2025-12), from eia:gridmonitor/sixMonthFiles (https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/), the hourly 'Total Interchange (MW) (Adjusted)' summed over the Eastern day when every hour is held (session 3941); each such row's source names the file
+   # License: public domain (U.S. Government data, EIA).
+   # File holds 218405 rows, 2019-01-01T00:00:00Z to 2026-12-05T00:00:00Z. This run wrote 218405 rows: 218405 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+  header lines: 10
+   entity,variable,ts_utc,value,unit,freq,geo,market,node,source,source_url,retrieved_at,vintage,ba,x_timezone
+   eia930:AEC,total_interchange_mwh,2019-01-02T00:00:00Z,401.0,MWh,P1D,,,,eia930:daily_total_interchange,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=TI&start=2019-01-01&end=20
+   eia930:AEC,total_interchange_mwh,2019-01-03T00:00:00Z,433.0,MWh,P1D,,,,eia930:daily_total_interchange,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=TI&start=2019-01-01&end=20
+   eia930:AEC,total_interchange_mwh,2019-01-04T00:00:00Z,962.0,MWh,P1D,,,,eia930:daily_total_interchange,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=TI&start=2019-01-01&end=20
+   eia930:AEC,total_interchange_mwh,2019-01-07T00:00:00Z,-592.0,MWh,P1D,,,,eia930:daily_total_interchange,https://api.eia.gov/v2/electricity/rto/daily-region-data/data/?api_key=REDACTED&frequency=daily&data%5B0%5D=value&facets%5Btimezone%5D%5B%5D=Eastern&facets%5Btype%5D%5B%5D=TI&start=2019-01-01&end=2
+
+==============================================================================================================
+d2_x_eia930_ba_demand_hourly.csv 38,984,589 bytes, modified 2026-12-07T00:12:10Z
+  header lines: 0
+   entity,variable,ts_utc,value,unit,freq,source,ba,x_region,x_basis,x_value_reported,x_value_adjusted,x_file
+   eia930:CISO,demand_forecast_mw,2018-07-01T07:00:00Z,24684,MW,PT1H,eia:gridmonitor/sixMonthFiles,ciso,CAL,reported,24684,,2018_Jul_Dec
+   eia930:CISO,demand_forecast_mw,2018-07-01T08:00:00Z,23331,MW,PT1H,eia:gridmonitor/sixMonthFiles,ciso,CAL,reported,23331,,2018_Jul_Dec
+   eia930:CISO,demand_forecast_mw,2018-07-01T09:00:00Z,22325,MW,PT1H,eia:gridmonitor/sixMonthFiles,ciso,CAL,reported,22325,,2018_Jul_Dec
+   ('eia930:CISO', 'demand_forecast_mw') 73800 2018-07-01T07:00:00Z to 2026-12-07T07:00:00Z
+   ('eia930:CISO', 'demand_mw') 73897 2018-07-01T07:00:00Z to 2026-12-06T07:00:00Z
+   ('eia930:ERCO', 'demand_forecast_mw') 73801 2018-07-03T05:00:00Z to 2026-12-07T05:00:00Z
+   ('eia930:ERCO', 'demand_mw') 73849 2018-07-02T05:00:00Z to 2026-12-06T05:00:00Z
+
+==============================================================================================================
+d2_x_eia930_ba_supply_hourly.csv 40,433,039 bytes, modified 2026-12-07T00:12:12Z
+  header lines: 0
+   entity,variable,ts_utc,value,unit,freq,source,ba,x_region,x_basis,x_value_reported,x_value_adjusted,x_file
+   eia930:CISO,net_generation_mw,2018-07-01T07:00:00Z,16053,MW,PT1H,eia:gridmonitor/sixMonthFiles,ciso,CAL,adjusted,16053,16053,2018_Jul_Dec
+   eia930:CISO,net_generation_mw,2018-07-01T08:00:00Z,14442,MW,PT1H,eia:gridmonitor/sixMonthFiles,ciso,CAL,adjusted,14442,14442,2018_Jul_Dec
+   eia930:CISO,net_generation_mw,2018-07-01T09:00:00Z,13701,MW,PT1H,eia:gridmonitor/sixMonthFiles,ciso,CAL,adjusted,13701,13701,2018_Jul_Dec
+   ('eia930:CISO', 'net_generation_mw') 73897 2018-07-01T07:00:00Z to 2026-12-06T07:00:00Z
+   ('eia930:CISO', 'total_interchange_mw') 71469 2018-07-01T07:00:00Z to 2026-12-06T07:00:00Z
+   ('eia930:ERCO', 'net_generation_mw') 73849 2018-07-02T05:00:00Z to 2026-12-06T05:00:00Z
+   ('eia930:ERCO', 'total_interchange_mw') 73789 2018-07-02T05:00:00Z to 2026-12-06T05:00:00Z

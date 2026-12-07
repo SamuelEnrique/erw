@@ -1,0 +1,123 @@
+==============================================================================================================
+scan-hunt-b0e45172c6b7 stress_day_imports|caiso
+
+ the CSV's full years: {2019: 21.578, 2020: 22.3808, 2021: 18.8891, 2022: 19.2089, 2023: 7.9307, 2024: 10.7469, 2025: 11.4799} | the year under way: {2026: (9.1961, 329)}
+ yearly moves between neighbouring full years: [0.803, -3.492, 0.32, -11.278, 2.816, 0.733] | moves down: 2 of 6 | moves up: 4
+ full years below the first year's value: 5 of 6
+
+ the caption, line by line:
+    1 | CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.
+    2 | 2019: 21.6 percent of demand. 2025: 11.5 percent of demand. A change of -10.1 percent of demand.
+    3 | 
+    4 | Checked three ways before it was drafted:
+    5 | 1. More than one year: 5 of the 6 full years after 2019 lie below 2019's value.
+    6 | 2. Another window: from 2020 to 2025 the change is -10.9, from 2019 to 2024 it is -10.8.
+    7 | 3. The sample: 2019 holds 365 and 2025 holds 361 observations; the floor is 330.
+    8 | 
+    9 | Source: the rows for CAISO of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).
+   10 | Computed by the Energy Research Warehouse (ERW). Every number names the table it came from.
+   11 | 
+
+ caption's numbers against the CSV:
+   first: caption 2019: 21.6 | CSV 2019: 21.578031391616015 -> 21.6 | same
+   last: caption 2025: 11.5 | CSV 2025: 11.479876538325403 -> 11.5 | same
+   change: caption -10.1 | CSV -10.098154853290612 -> -10.1 | same
+   the caption's own two printed figures subtracted: -10.1; the change it prints: -10.1
+   the last figure in full 11.479876538325403, printed 11.5: the printed figure is 1.00 times the figure
+   test 1: caption 5 of 6 below | CSV 5 of 6 | same
+   test 2: caption -10.9 and -10.8 | CSV -10.90094587008058 -> -10.9, -10.83117860777258 -> -10.8 | same
+   test 3: caption 365 and 361, floor 330 | CSV 365 and 361 | same
+
+ caption: words of cause [] | of forecast [] | of advice []
+ caption says 'step': False | says 'trend': False | names a q-value: False | says how many claims the hunt tested: False | says the tests number: ['three'] | names tests 4 and 5: False
+ caption names the year under way's figure: False | says a day is EIA's Eastern day: False | says how many days are stress days: False
+
+ the card (JSON):
+   title: NET IMPORTS ON STRESS DAYS: CAISO
+   subtitle: CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 11.5 percent of demand in 2025, down from 21.6 percent of demand in 2019. The direction holds in 5 of the 6 full years after 2019.
+   subtitle says 'step': False | words of cause [] | forecast [] | advice []
+   box: The claim | 2019 = 21.6 percent of demand | 2025 = 11.5 percent of demand
+   box: How large | typical yearly move = 2.7 percent of demand | this change, in those = 3.8
+   box: The three tests | years on its side = 5 of 6 | tests passed = 5 of 3
+   numbers: typical_move 2.6827137465275244 (box prints 2.7 percent of demand), strength 3.7642 (box prints 3.8)
+   tests in the card: 5 passed 5 | the box's label: The three tests | the box prints: 5 of 3
+   footnote, its last sentences: The claim states a change; it does not say what caused it. Method: docs/methods/automated_analysis_findings.md. Its shape: a step, not a trend: the years before 2023 average 20.51 and the years from 2023 10.05, and two levels fit them better than a straight line. This hunt tested 96 claims and 25 passed its tests; this claim's q-value over the round is 0.067 (a caveat, not a test).
+   statistics.shape: {'step_better': True, 'break_year': '2023', 'before': 20.51422604531628, 'after': 10.05248061936498, 'bic_step': 11.6167, 'bic_line': 18.313}
+   statistics.round: {'claims_tested': 96, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'p_trend': 0.014312698896723014, 'q_bh': 0.06679259485137407}
+   the two levels from the CSV: before 2023 mean 20.5142 over 4 years; from 2023 mean 10.0525 over 3 years; moves inside the second level: [2.816, 0.733]
+   where the words 'a step, not a trend' are: footnote True | subtitle False | caption False | callouts False | title False | chart labels False
+   footnote: words of cause ['caused'] | forecast [] | advice []
+==============================================================================================================
+scan-hunt-cff83bb684c8 stress_day_imports|ercot
+
+ the CSV's full years: {2019: 0.5383, 2020: 0.4511, 2021: 0.7041, 2022: 0.8018, 2023: 0.4979, 2024: 0.1487, 2025: 0.052} | the year under way: {2026: (0.1143, 327)}
+ yearly moves between neighbouring full years: [-0.087, 0.253, 0.098, -0.304, -0.349, -0.097] | moves down: 4 of 6 | moves up: 2
+ full years below the first year's value: 4 of 6
+
+ the caption, line by line:
+    1 | ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.
+    2 | 2019: 0.5 percent of demand. 2025: 0.1 percent of demand. A change of -0.5 percent of demand.
+    3 | 
+    4 | Checked three ways before it was drafted:
+    5 | 1. More than one year: 4 of the 6 full years after 2019 lie below 2019's value.
+    6 | 2. Another window: from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4.
+    7 | 3. The sample: 2019 holds 363 and 2025 holds 362 observations; the floor is 330.
+    8 | 
+    9 | Source: the rows for ERCOT of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).
+   10 | Computed by the Energy Research Warehouse (ERW). Every number names the table it came from.
+   11 | 
+
+ caption's numbers against the CSV:
+   first: caption 2019: 0.5 | CSV 2019: 0.538294195847192 -> 0.5 | same
+   last: caption 2025: 0.1 | CSV 2025: 0.051981430528207064 -> 0.1 | same
+   change: caption -0.5 | CSV -0.4863127653189849 -> -0.5 | same
+   the caption's own two printed figures subtracted: -0.4; the change it prints: -0.5  <- the printed change is not the printed last minus the printed first
+   the last figure in full 0.051981430528207064, printed 0.1: the printed figure is 1.92 times the figure
+   test 1: caption 4 of 6 below | CSV 4 of 6 | same
+   test 2: caption -0.4 and -0.4 | CSV -0.3991460318494674 -> -0.4, -0.3896022581750479 -> -0.4 | same
+   test 3: caption 363 and 362, floor 330 | CSV 363 and 362 | same
+
+ caption: words of cause [] | of forecast [] | of advice []
+ caption says 'step': False | says 'trend': False | names a q-value: False | says how many claims the hunt tested: False | says the tests number: ['three'] | names tests 4 and 5: False
+ caption names the year under way's figure: False | says a day is EIA's Eastern day: False | says how many days are stress days: False
+
+ the card (JSON):
+   title: NET IMPORTS ON STRESS DAYS: ERCOT
+   subtitle: ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 0.1 percent of demand in 2025, down from 0.5 percent of demand in 2019. The direction holds in 4 of the 6 full years after 2019.
+   subtitle says 'step': False | words of cause [] | forecast [] | advice []
+   box: The claim | 2019 = 0.5 percent of demand | 2025 = 0.1 percent of demand
+   box: How large | typical yearly move = 0.3 percent of demand | this change, in those = 1.9
+   box: The three tests | years on its side = 4 of 6 | tests passed = 5 of 3
+   numbers: typical_move 0.259926911931013 (box prints 0.3 percent of demand), strength 1.871 (box prints 1.9)
+   tests in the card: 5 passed 5 | the box's label: The three tests | the box prints: 5 of 3
+   footnote, its last sentences: The claim states a change; it does not say what caused it. Method: docs/methods/automated_analysis_findings.md. Its shape: a step, not a trend: the years before 2024 average 0.5986 and the years from 2024 0.1003, and two levels fit them better than a straight line. This hunt tested 96 claims and 25 passed its tests; this claim's q-value over the round is 0.233 (a caveat, not a test).
+   statistics.shape: {'step_better': True, 'break_year': '2024', 'before': 0.5986493101668015, 'after': 0.10033668410017554, 'bic_step': -24.4395, 'bic_line': -19.0705}
+   statistics.round: {'claims_tested': 96, 'claims_passing': 25, 'claims_with_a_trend_p': 70, 'p_trend': 0.12050967384913797, 'q_bh': 0.232804051036853}
+   the two levels from the CSV: before 2024 mean 0.5986 over 5 years; from 2024 mean 0.1003 over 2 years; moves inside the second level: [-0.097]
+   where the words 'a step, not a trend' are: footnote True | subtitle False | caption False | callouts False | title False | chart labels False
+   footnote: words of cause ['caused'] | forecast [] | advice []
+
+==============================================================================================================
+The same two drafts on earlier Saturdays (their files in runs/hunt/<day>/), and the hunt's memory
+2026-11-07 | claims 143 | passed 25 | drafts 0 | loaded 0 | tested 88 | caiso: 2019 to 2024, change -10.831179, drafted False, id None, reason passes its tests; not new and not changed past its threshold | ercot: 2019 to 2024, change -0.389602, drafted False, id None, reason passes its tests; not new and not changed past its threshold
+2026-11-14 | claims 143 | passed 25 | drafts 2 | loaded 0 | tested 88 | caiso: 2019 to 2025, change -10.098155, drafted True, id scan-hunt-b0e45172c6b7, reason a newer last full year (2025; it was 2024) | ercot: 2019 to 2025, change -0.486313, drafted True, id scan-hunt-cff83bb684c8, reason a newer last full year (2025; it was 2024)
+2026-11-21 | claims 143 | passed 25 | drafts 2 | loaded 0 | tested 88 | caiso: 2019 to 2025, change -10.098155, drafted True, id scan-hunt-b0e45172c6b7, reason a newer last full year (2025; it was 2024) | ercot: 2019 to 2025, change -0.486313, drafted True, id scan-hunt-cff83bb684c8, reason a newer last full year (2025; it was 2024)
+2026-11-28 | claims 143 | passed 25 | drafts 2 | loaded 0 | tested 88 | caiso: 2019 to 2025, change -10.098155, drafted True, id scan-hunt-b0e45172c6b7, reason a newer last full year (2025; it was 2024) | ercot: 2019 to 2025, change -0.486313, drafted True, id scan-hunt-cff83bb684c8, reason a newer last full year (2025; it was 2024)
+2026-12-05 | claims 137 | passed 25 | drafts 2 | loaded 0 | tested 96 | caiso: 2019 to 2025, change -10.098155, drafted True, id scan-hunt-b0e45172c6b7, reason a newer last full year (2025; it was 2024) | ercot: 2019 to 2025, change -0.486313, drafted True, id scan-hunt-cff83bb684c8, reason a newer last full year (2025; it was 2024)
+rows of 28 November not in 5 December: 6 | by pattern: {'gas_sets_price': 2, 'peak_hour_evening': 2, 'peak_hour_midday': 2} | regions (a held grid's name only, no figure): ['isone', 'nyiso']
+rows of 5 December not in 28 November: []
+state.json stress_day_imports|caiso {'change': -10.83117860777258, 'first_year': '2019', 'last_year': '2024'}
+state.json stress_day_imports|ercot {'change': -0.3896022581750479, 'first_year': '2019', 'last_year': '2024'}
+  log: 8 draft(s) added to scanner_drafts; 0 already there or with an open draft
+  log: hunt 1.1.0 on 2026-10-17: 20 patterns, 143 claims, 50 pass the three tests, 8 drafts, 8 added to the review list; 0 pattern(s) not run
+  log: hunt 1.3.0 on 2026-10-24: 20 patterns, 143 claims, 25 pass the three tests, 0 drafts, 0 added to the review list; 0 pattern(s) not run
+  log: hunt 1.3.0 on 2026-10-31: 20 patterns, 143 claims, 25 pass the three tests, 0 drafts, 0 added to the review list; 0 pattern(s) not run
+  log: hunt 1.3.0 on 2026-11-07: 20 patterns, 143 claims, 25 pass the three tests, 0 drafts, 0 added to the review list; 0 pattern(s) not run
+  log: 0 draft(s) added to scanner_drafts; 2 already there or with an open draft
+  log: hunt 1.3.0 on 2026-11-14: 20 patterns, 143 claims, 25 pass the three tests, 2 drafts, 0 added to the review list; 0 pattern(s) not run
+  log: 0 draft(s) added to scanner_drafts; 2 already there or with an open draft
+  log: hunt 1.3.0 on 2026-11-21: 20 patterns, 143 claims, 25 pass the three tests, 2 drafts, 0 added to the review list; 0 pattern(s) not run
+  log: 0 draft(s) added to scanner_drafts; 2 already there or with an open draft
+  log: hunt 1.3.0 on 2026-11-28: 20 patterns, 143 claims, 25 pass the three tests, 2 drafts, 0 added to the review list; 0 pattern(s) not run
+  log: 0 draft(s) added to scanner_drafts; 2 already there or with an open draft
+  log: hunt 1.3.0 on 2026-12-05: 20 patterns, 137 claims, 25 pass the three tests, 2 drafts, 0 added to the review list; 0 pattern(s) not run

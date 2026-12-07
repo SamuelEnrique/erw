@@ -1,0 +1,35 @@
+flags 203 | with a table key: 203 | with series.entity: 203
+series keys of the first flag: ['entity', 'freq', 'market', 'node', 'variable']
+entity prefixes: {'eia861m': 67, 'eia': 26, 'eurostat_oil': 25, 'onrr_revenue': 15, 'eia_petroleum_snd': 10, 'eurostat_gas_balance': 7, 'eurostat_elec': 7, 'eia_petroleum_exports': 6, 'eurostat_crude_imp': 4, 'eia930': 4, 'eia_net_imports': 4, 'ercot': 3, 'eia_petroleum_stocks_state': 3, 'statcan_pp': 3, 'eurostat_gas_imports': 2, 'eia_gas_consumption': 2, 'eia_refinery_production': 2, 'ree': 2, 'eia_power_stocks': 2, 'eurostat_sff': 1, 'eia_padd_movements': 1, 'eia_oxygenate_production': 1, 'caiso': 1, 'eurostat_crude_field': 1, 'eia_crude_imports': 1, 'iso': 1, 'statcan_gas': 1, 'emi': 1}
+flags whose series_key, label or table names a held grid or its EIA code (field, word, table):
+     1  label names miso | table interchange_pair_monthly
+     1  label names spp | table clean_energy_summary
+     1  label names swpp | table interchange_pair_daily
+     1  label names swpp | table interchange_pair_monthly
+     1  series_key names miso | table interchange_pair_monthly
+     1  series_key names spp | table clean_energy_summary
+     1  series_key names swpp | table interchange_pair_daily
+     1  series_key names swpp | table interchange_pair_monthly
+every run day from 2026-11-26: flags and drafts whose series_key or label names a held grid or its EIA code (this word list), by word
+   2026-11-26: flags 203, naming {'miso': 1, 'nyis': 1, 'spp': 1, 'swpp': 1}; drafts 5, naming {}
+   2026-11-27: flags 203, naming {'miso': 1, 'nyis': 1, 'spp': 1, 'swpp': 1}; drafts 5, naming {}
+   2026-11-28: flags 204, naming {'miso': 1, 'nyis': 1, 'spp': 1, 'swpp': 1}; drafts 6, naming {}
+   2026-11-29: flags 205, naming {'miso': 1, 'nyis': 1, 'spp': 1, 'swpp': 1}; drafts 6, naming {}
+   2026-11-30: flags 202, naming {'miso': 1, 'spp': 1, 'swpp': 1}; drafts 8, naming {}
+   2026-12-01: flags 202, naming {'miso': 1, 'spp': 1, 'swpp': 1}; drafts 8, naming {}
+   2026-12-02: flags 204, naming {'miso': 1, 'spp': 1, 'swpp': 1}; drafts 8, naming {}
+   2026-12-03: flags 202, naming {'miso': 1, 'spp': 1, 'swpp': 1}; drafts 7, naming {}
+   2026-12-04: flags 201, naming {'miso': 1, 'spp': 1, 'swpp': 1}; drafts 6, naming {}
+   2026-12-05: flags 201, naming {'miso': 1, 'spp': 1, 'swpp': 1}; drafts 6, naming {}
+   2026-12-06: flags 203, naming {'miso': 1, 'spp': 1, 'swpp': 2}; drafts 6, naming {}
+scan_summary keys: ['by_rule', 'computed_at', 'drafts', 'flags_expected_by_chance', 'flags_raised', 'flags_suppressed_by_known_faults', 'in_dir', 'key_incomplete', 'no_grain', 'no_grain_tables', 'not_scanned', 'pairs_tested', 'paused', 'projected_rows', 'public_tables_not_series', 'repeats_by_lineage', 'repeats_of_a_source_table', 'scan_date', 'scanner_version', 'seconds', 'series_scanned', 'series_seen', 'source_change', 'stale', 'tables', 'tables_scanned', 'too_short', 'unit_change']
+paused: 142
+not_scanned: 28 | reasons:
+    12  a forecast: its time axis is the future, not an observation
+     5  a table about past events: its days are chosen, not a running calendar
+     3  an average shape by hour and month, not a time series of observations
+     3  the price board's presentation tables repeat rows of the source tables, which are scanned
+     2  a known gap (known_gaps.csv): the scheduled run cannot refresh it
+     2  a seven-day replay window, rewritten whole each day
+     1  a table of records already
+   reasons that name a license or a hold: 0

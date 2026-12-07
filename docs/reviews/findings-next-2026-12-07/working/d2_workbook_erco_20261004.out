@@ -1,0 +1,5 @@
+run at 2026-12-07T00:12:23Z
+workbook C:/Users/Shared/Documents/erw/warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021615.318504Z_00004_ERCO.xlsx: 74,484,624 bytes, modified 2026-10-04T02:16:15Z
+columns found: demand, net_generation, interchange, NG, COL, NUC, WND, WNB, SUN, SNB, WAT, BAT, PS, OES, UES, OIL, GEO, OTH, UNK
+source codes with no Adjusted column in this workbook: none
+76,758 hours, 2017-12-31T23:00:00Z to 2026-10-04T04:00:00Z -> d2_wb_erco_20261004.csv

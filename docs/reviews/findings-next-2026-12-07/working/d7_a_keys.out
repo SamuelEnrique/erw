@@ -1,0 +1,840 @@
+top keys: ['hunt_version', 'day', 'computed_at', 'patterns', 'not_yet', 'blocked_grids', 'claims', 'passed', 'drafts', 'loaded', 'dry_run', 'failed', 'multiple_comparisons', 'results']
+  hunt_version = "1.3.0"
+  day = "2026-12-05"
+  computed_at = "2026-12-05T20:03:26Z"
+  patterns = ["spikes_against_median", "spikes_against_median_grids", "hours_above_1000", "gas_sets_price", "negative_prices", "peak_hour_evening", "peak_hour_midday", "solar_capture_rate", "evening_ramp", "battery_evening_discharge", "implied_heat_rate", "negative_hours_zones", "da_rt_spread", "scarcity_hours", "curtailment_share", "stress_day_imports", "demand_growth_weather_adjusted", "peak_hour_carbon", "wind_night_share", "record_days"]
+  not_yet = {"queue_divorce": "a level by technology over one cohort of requests, not a measure by year: its tests (the level across cohorts) are not written", "who_rescues_whom": "one event is one episode: 'holds in more than one year' has to be defined across events before it can be tested", "batteries_curtailment": "a regression coefficient over 14 months: its tests (the coefficient by year, the sample by month) need two full years of CAISO's battery intervals", "batteries_curtailment_hourly": "a regression coefficient by hour: its tests (the coefficient year by year, which the card already says does not hold in every year) are not written as a pattern", "peak_hour_moved": "covered by peak_hour_grids, which computes the same measure for every grid (ERCOT and CAISO among them)", "impact_study": "needs an event or a date chosen by a person: it is asked for at /analysis, not hunted"}
+  blocked_grids = ["isone", "miso", "nyiso", "spp"]
+  claims = 137
+  passed = 25
+  drafts = 2
+  loaded = 0
+  dry_run = false
+  failed = []
+  multiple_comparisons = {"claims_tested": 96, "claims_passing": 25, "claims_with_a_trend_p": 70, "method": "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)", "caveat": "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass."}
+rows: 137
+68 rows with keys ('pattern', 'module', 'region', 'region_words', 'key', 'drafted', 'reason', 'first_year', 'last_year', 'first', 'last', 'change', 'direction', 'strength', 'passed', 'years_held', 'years_after', 'p_trend', 'shape', 'tests', 'q_bh')
+   e.g. ['spikes_against_median|HB_HUBAVG', 'spikes_against_median|HB_NORTH', 'spikes_against_median|HB_SOUTH']
+26 rows with keys ('pattern', 'module', 'region', 'region_words', 'key', 'drafted', 'reason', 'first_year', 'last_year', 'first', 'last', 'change', 'direction', 'strength', 'passed', 'years_held', 'years_after', 'p_trend', 'shape', 'tests')
+   e.g. ['spikes_against_median_grids|caiso', 'gas_sets_price|caiso', 'peak_hour_evening|caiso']
+41 rows with keys ('pattern', 'module', 'region', 'region_words', 'key', 'drafted', 'reason')
+   e.g. ['spikes_against_median_grids|isone', 'spikes_against_median_grids|nyiso', 'spikes_against_median_grids|spp']
+2 rows with keys ('pattern', 'module', 'region', 'region_words', 'key', 'drafted', 'reason', 'first_year', 'last_year', 'first', 'last', 'change', 'direction', 'strength', 'passed', 'years_held', 'years_after', 'p_trend', 'shape', 'tests', 'q_bh', 'draft_id', 'fact')
+   e.g. ['stress_day_imports|caiso', 'stress_day_imports|ercot']
+
+first row with a claim, whole:
+{
+ "pattern": "spikes_against_median",
+ "module": "batteries_lunch",
+ "region": "HB_HUBAVG",
+ "region_words": "ERCOT, HB_HUBAVG",
+ "key": "spikes_against_median|HB_HUBAVG",
+ "drafted": false,
+ "reason": "failed: half the change remains without the first year; at least one typical yearly move",
+ "first_year": "2019",
+ "last_year": "2025",
+ "first": 126.63168694285758,
+ "last": 12.141762850467437,
+ "change": -114.48992409239014,
+ "direction": "down",
+ "strength": 0.4926,
+ "passed": false,
+ "years_held": 4,
+ "years_after": 6,
+ "p_trend": 0.5032197638843589,
+ "shape": {
+  "step_better": false,
+  "break_year": "2024",
+  "before": 164.08833974124624,
+  "after": 28.612274282377008,
+  "bic_step": 70.122,
+  "bic_line": 69.7625,
+  "words": "a trend: a straight line fits the years better than one step"
+ },
+ "tests": [
+  {
+   "name": "holds in more than one year",
+   "passed": true,
+   "words": "4 of the 6 full years after 2019 lie below 2019's value"
+  },
+  {
+   "name": "survives a change of window",
+   "passed": true,
+   "words": "from 2020 to 2025 the change is -34.3, from 2019 to 2024 it is -81.5"
+  },
+  {
+   "name": "sample large enough",
+   "passed": true,
+   "words": "2019 holds 35,040 and 2025 holds 35,040 observations; the floor is 30,000"
+  },
+  {
+   "name": "half the change remains without the first year",
+   "passed": false,
+   "words": "from 2020 to 2025 the change is -34.3, 30.0 percent of the change from 2019"
+  },
+  {
+   "name": "at least one typical yearly move",
+   "passed": false,
+   "words": "the change is 0.49 typical yearly moves (232.4 times the median a year, the median move between full years); the floor is 1"
+  }
+ ],
+ "q_bh": 0.6030191796910206
+}
+
+the drafted rows, whole:
+{
+ "pattern": "stress_day_imports",
+ "module": "hunt_measures",
+ "region": "caiso",
+ "region_words": "CAISO",
+ "key": "stress_day_imports|caiso",
+ "drafted": true,
+ "reason": "a newer last full year (2025; it was 2024)",
+ "first_year": "2019",
+ "last_year": "2025",
+ "first": 21.578031391616015,
+ "last": 11.479876538325403,
+ "change": -10.098154853290612,
+ "direction": "down",
+ "strength": 3.7642,
+ "passed": true,
+ "years_held": 5,
+ "years_after": 6,
+ "p_trend": 0.014312698896723014,
+ "shape": {
+  "step_better": true,
+  "break_year": "2023",
+  "before": 20.51422604531628,
+  "after": 10.05248061936498,
+  "bic_step": 11.6167,
+  "bic_line": 18.313,
+  "words": "a step, not a trend: the years before 2023 average 20.51 and the years from 2023 10.05, and two levels fit them better than a straight line"
+ },
+ "tests": [
+  {
+   "name": "holds in more than one year",
+   "passed": true,
+   "words": "5 of the 6 full years after 2019 lie below 2019's value"
+  },
+  {
+   "name": "survives a change of window",
+   "passed": true,
+   "words": "from 2020 to 2025 the change is -10.9, from 2019 to 2024 it is -10.8"
+  },
+  {
+   "name": "sample large enough",
+   "passed": true,
+   "words": "2019 holds 365 and 2025 holds 361 observations; the floor is 330"
+  },
+  {
+   "name": "half the change remains without the first year",
+   "passed": true,
+   "words": "from 2020 to 2025 the change is -10.9, 107.9 percent of the change from 2019"
+  },
+  {
+   "name": "at least one typical yearly move",
+   "passed": true,
+   "words": "the change is 3.76 typical yearly moves (2.7 percent of demand a year, the median move between full years); the floor is 1"
+  }
+ ],
+ "q_bh": 0.06679259485137407,
+ "draft_id": "scan-hunt-b0e45172c6b7",
+ "fact": "CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 11.5 percent of demand in 2025, down from 21.6 percent of demand in 2019. The direction holds in 5 of the 6 full years after 2019."
+}
+{
+ "pattern": "stress_day_imports",
+ "module": "hunt_measures",
+ "region": "ercot",
+ "region_words": "ERCOT",
+ "key": "stress_day_imports|ercot",
+ "drafted": true,
+ "reason": "a newer last full year (2025; it was 2024)",
+ "first_year": "2019",
+ "last_year": "2025",
+ "first": 0.538294195847192,
+ "last": 0.051981430528207064,
+ "change": -0.4863127653189849,
+ "direction": "down",
+ "strength": 1.871,
+ "passed": true,
+ "years_held": 4,
+ "years_after": 6,
+ "p_trend": 0.12050967384913797,
+ "shape": {
+  "step_better": true,
+  "break_year": "2024",
+  "before": 0.5986493101668015,
+  "after": 0.10033668410017554,
+  "bic_step": -24.4395,
+  "bic_line": -19.0705,
+  "words": "a step, not a trend: the years before 2024 average 0.5986 and the years from 2024 0.1003, and two levels fit them better than a straight line"
+ },
+ "tests": [
+  {
+   "name": "holds in more than one year",
+   "passed": true,
+   "words": "4 of the 6 full years after 2019 lie below 2019's value"
+  },
+  {
+   "name": "survives a change of window",
+   "passed": true,
+   "words": "from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4"
+  },
+  {
+   "name": "sample large enough",
+   "passed": true,
+   "words": "2019 holds 363 and 2025 holds 362 observations; the floor is 330"
+  },
+  {
+   "name": "half the change remains without the first year",
+   "passed": true,
+   "words": "from 2020 to 2025 the change is -0.4, 82.1 percent of the change from 2019"
+  },
+  {
+   "name": "at least one typical yearly move",
+   "passed": true,
+   "words": "the change is 1.87 typical yearly moves (0.3 percent of demand a year, the median move between full years); the floor is 1"
+  }
+ ],
+ "q_bh": 0.232804051036853,
+ "draft_id": "scan-hunt-cff83bb684c8",
+ "fact": "ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 0.1 percent of demand in 2025, down from 0.5 percent of demand in 2019. The direction holds in 4 of the 6 full years after 2019."
+}
+====================================================================================================
+scan-hunt-b0e45172c6b7
+------------------------------ .csv
+# Energy Research Warehouse (ERW): the weekly hunt, pattern stress_day_imports, region caiso (CAISO)
+# Computed 2026-12-05T20:03:25Z by warehouse/analysis/findings/hunt.py from hunt_measures.stress_day_imports; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md
+# Rows: one per year held: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand (percent of demand), the observations it rests on, and whether the year is full
+# Sources: eia930_daily_demand, eia930_daily_total_interchange
+region,year,value,n_observations,full_year
+caiso,2019,21.578031391616015,365.0,1
+caiso,2020,22.380822408405983,366.0,1
+caiso,2021,18.88913635038117,363.0,1
+caiso,2022,19.208914030861962,365.0,1
+caiso,2023,7.930712535926099,357.0,1
+caiso,2024,10.746852783843435,345.0,1
+caiso,2025,11.479876538325403,361.0,1
+caiso,2026,9.196090477802962,329.0,0
+
+------------------------------ _caption.txt
+CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.
+2019: 21.6 percent of demand. 2025: 11.5 percent of demand. A change of -10.1 percent of demand.
+
+Checked three ways before it was drafted:
+1. More than one year: 5 of the 6 full years after 2019 lie below 2019's value.
+2. Another window: from 2020 to 2025 the change is -10.9, from 2019 to 2024 it is -10.8.
+3. The sample: 2019 holds 365 and 2025 holds 361 observations; the floor is 330.
+
+Source: the rows for CAISO of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).
+Computed by the Energy Research Warehouse (ERW). Every number names the table it came from.
+
+------------------------------ .py
+"""ERW weekly hunt: the Python mirror of a draft. Reads the draft's CSV and recomputes the claim and its three tests.
+
+    python scan-hunt-b0e45172c6b7.py scan-hunt-b0e45172c6b7.csv
+
+Pattern stress_day_imports, region caiso. Floor of the sample: 330. A full year is not the year under way and holds
+at least 0.9 of the fullest year's observations. No package beyond the standard library.
+"""
+import csv
+import sys
+
+rows = [r for r in csv.DictReader(ln for ln in open(sys.argv[1] if len(sys.argv) > 1 else "scan-hunt-b0e45172c6b7.csv", encoding="utf-8") if not ln.startswith("#"))]
+series = {r["year"]: (float(r["value"]), float(r["n_observations"])) for r in rows}
+full = [r["year"] for r in rows if r["full_year"] == "1"]
+sign = lambda x: (x > 0) - (x < 0)  # noqa: E731
+y0, y1 = full[0], full[-1]
+v0, v1 = series[y0][0], series[y1][0]
+change = v1 - v0
+print(f"claim: {v0} in {y0}, {v1} in {y1}; change {change}")
+held = [y for y in full[1:] if sign(series[y][0] - v0) == sign(change)]
+print(f"test 1, more than one year: {len(held)} of {len(full) - 1} full years after {y0} on the claim's side: {'pass' if len(held) >= 2 else 'fail'}")
+if len(full) >= 4:
+    a, b = series[full[1]][0], series[full[-2]][0]
+    ok = sign(v1 - a) == sign(change) and sign(b - v0) == sign(change)
+    print(f"test 2, another window: from {full[1]} the change is {v1 - a}, to {full[-2]} it is {b - v0}: {'pass' if ok else 'fail'}")
+else:
+    print(f"test 2, another window: only {len(full)} full years, four needed: fail")
+n0, n1 = series[y0][1], series[y1][1]
+print(f"test 3, the sample: {n0} and {n1} observations, floor 330: {'pass' if min(n0, n1) >= 330 else 'fail'}")
+
+------------------------------ .do
+* ERW weekly hunt, pattern stress_day_imports, region caiso. Reproduces the draft's numbers from scan-hunt-b0e45172c6b7.csv.
+
+* The CSV's first four lines are comments; its fifth line holds the variable names.
+
+clear all
+
+import delimited "scan-hunt-b0e45172c6b7.csv", varnames(5) rowrange(6) stringcols(_all) clear
+
+destring year, replace force
+
+destring value, replace force
+
+destring n_observations, replace force
+
+destring full_year, replace force
+
+replace year = . if year == -999
+
+replace value = . if value == -999
+
+replace n_observations = . if n_observations == -999
+
+replace full_year = . if full_year == -999
+
+sort year
+
+list year value n_observations full_year, noobs
+
+* The claim: the last full year against the first full year.
+
+summarize value if year == 2019
+
+scalar first_value = r(mean)
+
+summarize value if year == 2025
+
+scalar last_value = r(mean)
+
+display "change, last full year minus first full year: " last_value - first_value
+
+* Test 1, more than one year: full years after the first on the claim's side of the first year's value.
+
+count if full_year == 1 & year > 2019 & sign(value - first_value) == sign(last_value - first_value)
+
+* Test 2, another window: one year later at the start, one year earlier at the end.
+
+generate byte keep_full = full_year == 1
+
+sort keep_full year
+
+by keep_full: generate rank_full = _n if keep_full == 1
+
+by keep_full: generate count_full = _N if keep_full == 1
+
+summarize value if rank_full == 2
+
+display "from the second full year: " last_value - r(mean)
+
+summarize value if rank_full == count_full - 1
+
+display "to the year before the last: " r(mean) - first_value
+
+* Test 3, the sample: the observations of the two end years.
+
+list year n_observations if year == 2019 | year == 2025, noobs
+
+------------------------------ .json keys: ['id', 'card_id', 'title', 'kind', 'subtitle', 'draft', 'params', 'inputs_words', 'chart', 'callouts', 'why', 'footnote', 'numbers', 'source_line', 'tables', 'computed_at', 'method', 'scanner', 'hunt', 'statistics']
+{
+ "id": "hunt_pattern",
+ "card_id": "scan-hunt-b0e45172c6b7",
+ "title": "NET IMPORTS ON STRESS DAYS: CAISO",
+ "kind": "visual",
+ "subtitle": "CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 11.5 percent of demand in 2025, down from 21.6 percent of demand in 2019. The direction holds in 5 of the 6 full years after 2019.",
+ "draft": true,
+ "params": {
+  "pattern": "stress_day_imports",
+  "region": "caiso"
+ },
+ "inputs_words": {
+  "pattern": "stress_day_imports",
+  "region": "CAISO"
+ },
+ "chart": {
+  "kind": "flag_line",
+  "x": [
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "x_label": "full years held; the last one is marked",
+  "series": [
+   {
+    "name": "CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand",
+    "type": "line",
+    "unit": "percent of demand",
+    "values": [
+     21.578031,
+     22.380822,
+     18.889136,
+     19.208914,
+     7.930713,
+     10.746853,
+     11.479877
+    ]
+   }
+  ],
+  "mark": {
+   "x": "2025",
+   "value": 11.479877,
+   "label": "the last full year"
+  },
+  "ref_lines": [
+   {
+    "name": "2019",
+    "value": 21.578031
+   }
+  ],
+  "y_left_label": "percent of demand",
+  "decimals": 1
+ },
+ "callouts": [
+  {
+   "label": "The claim",
+   "before": {
+    "period": "2019",
+    "text": "21.6 percent of demand"
+   },
+   "after": {
+    "period": "2025",
+    "text": "11.5 percent of demand"
+   },
+   "unit": ""
+  },
+  {
+   "label": "How large",
+   "before": {
+    "period": "typical yearly move",
+    "text": "2.7 percent of demand"
+   },
+   "after": {
+    "period": "this change, in those",
+    "text": "3.8"
+   },
+   "unit": ""
+  },
+  {
+   "label": "The three tests",
+   "before": {
+    "period": "years on its side",
+    "text": "5 of 6"
+   },
+   "after": {
+    "period": "tests passed",
+    "text": "5 of 3"
+   },
+   "unit": ""
+  }
+ ],
+ "why": "",
+ "footnote": "A draft raised by the weekly hunt, version 1.3.0, on 2026-12-05; not reviewed. Pattern stress_day_imports: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, computed by year by the hunt's measure stress_day_imports (hunt_measures.py) on this run's tables. Region: CAISO (caiso). Holds in more than one year: 5 of the 6 full years after 2019 lie below 2019's value (passed). Survives a change of window: from 2020 to 2025 the change is -10.9, from 2019 to 2024 it is -10.8 (passed). Sample large enough: 2019 holds 365 and 2025 holds 361 observations; the floor is 330 (passed). Half the change remains without the first year: from 2020 to 2025 the change is -10.9, 107.9 percent of the change from 2019 (passed). At least one typical yearly move: the change is 3.76 typical yearly moves (2.7 percent of demand a year, the median move between full years); the floor is 1 (passed). Why it was drafted: a newer last full year (2025; it was 2024). A full year is not the year under way and holds at least 90 percent of the fullest year's observations. The claim states a change; it does not say what caused it. Method: docs/methods/automated_analysis_findings.md. Its shape: a step, not a trend: the years before 2023 average 20.51 and the years from 2023 10.05, and two levels fit them better than a straight line. This hunt tested 96 claims and 25 passed its tests; this claim's q-value over the round is 0.067 (a caveat, not a test).",
+ "numbers": {
+  "first": 21.578031391616015,
+  "last": 11.479876538325403,
+  "change": -10.098154853290612,
+  "first_year": 2019,
+  "last_year": 2025,
+  "years_held": 5,
+  "years_after": 6,
+  "n_first": 365.0,
+  "n_last": 361.0,
+  "typical_move": 2.6827137465275244,
+  "strength": 3.7642,
+  "full_years": 7
+ },
+ "source_line": "Source: the rows for CAISO of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py). Found by the weekly hunt.",
+ "tables": [
+  "eia930_daily_demand",
+  "eia930_daily_total_interchange"
+ ],
+ "computed_at": "2026-12-05T20:03:25Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+ "scanner": {
+  "version": "1.3.0",
+  "rule": "hunt",
+  "date": "2025-12-31",
+  "flag_id": "scan-hunt-b0e45172c6b7",
+  "strength": 3.7642,
+  "full_card": null
+ },
+ "hunt": {
+  "pattern": "stress_day_imports",
+  "module": "hunt_measures",
+  "region": "caiso",
+  "region_words": "CAISO",
+  "why": "a newer last full year (2025; it was 2024)",
+  "tests": [
+   {
+    "name": "holds in more than one year",
+    "passed": true,
+    "words": "5 of the 6 full years after 2019 lie below 2019's value"
+   },
+   {
+    "name": "survives a change of window",
+    "passed": true,
+    "words": "from 2020 to 2025 the change is -10.9, from 2019 to 2024 it is -10.8"
+   },
+   {
+    "name": "sample large enough",
+    "passed": true,
+    "words": "2019 holds 365 and 2025 holds 361 observations; the floor is 330"
+   },
+   {
+    "name": "half the change remains without the first year",
+    "passed": true,
+    "words": "from 2020 to 2025 the change is -10.9, 107.9 percent of the change from 2019"
+   },
+   {
+    "name": "at least one typical yearly move",
+    "passed": true,
+    "words": "the change is 3.76 typical yearly moves (2.7 percent of demand a year, the median move between full years); the floor is 1"
+   }
+  ],
+  "files": [
+   "scan-hunt-b0e45172c6b7.csv",
+   "scan-hunt-b0e45172c6b7.do",
+   "scan-hunt-b0e45172c6b7.py",
+   "scan-hunt-b0e45172c6b7_1200x627.png",
+   "scan-hunt-b0e45172c6b7_1080x1080.png",
+   "scan-hunt-b0e45172c6b7_caption.txt"
+  ],
+  "measure": "stress_day_imports",
+  "caption": "CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.\n2019: 21.6 percent of demand. 2025: 11.5 percent of demand. A change of -10.1 percent of demand.\n\nChecked three ways before it was drafted:\n1. More than one year: 5 of the 6 full years after 2019 lie below 2019's value.\n2. Another window: from 2020 to 2025 the change is -10.9, from 2019 to 2024 it is -10.8.\n3. The sample: 2019 holds 365 and 2025 holds 361 observations; the floor is 330.\n\nSource: the rows for CAISO of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).\nComputed by the Energy Research Warehouse (ERW). Every number names the table it came from."
+ },
+ "statistics": {
+  "session": 361,
+  "round": {
+   "claims_tested": 96,
+   "claims_passing": 25,
+   "claims_with_a_trend_p": 70,
+   "method": "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)",
+   "caveat": "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass.",
+   "q_bh": 0.06679259485137407,
+   "p_trend": 0.014312698896723014
+  },
+  "shape": {
+   "step_better": true,
+   "break_year": "2023",
+   "before": 20.51422604531628,
+   "after": 10.05248061936498,
+   "bic_step": 11.6167,
+   "bic_line": 18.313,
+   "words": "a step, not a trend: the years before 2023 average 20.51 and the years from 2023 10.05, and two levels fit them better than a straight line"
+  }
+ }
+}
+====================================================================================================
+scan-hunt-cff83bb684c8
+------------------------------ .csv
+# Energy Research Warehouse (ERW): the weekly hunt, pattern stress_day_imports, region ercot (ERCOT)
+# Computed 2026-12-05T20:03:26Z by warehouse/analysis/findings/hunt.py from hunt_measures.stress_day_imports; method https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md
+# Rows: one per year held: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand (percent of demand), the observations it rests on, and whether the year is full
+# Sources: eia930_daily_demand, eia930_daily_total_interchange
+region,year,value,n_observations,full_year
+ercot,2019,0.538294195847192,363.0,1
+ercot,2020,0.4511274623776745,366.0,1
+ercot,2021,0.7041239252152268,363.0,1
+ercot,2022,0.8017640628511846,365.0,1
+ercot,2023,0.4979369045427293,360.0,1
+ercot,2024,0.14869193767214403,365.0,1
+ercot,2025,0.051981430528207064,362.0,1
+ercot,2026,0.11425177987595342,327.0,0
+
+------------------------------ _caption.txt
+ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.
+2019: 0.5 percent of demand. 2025: 0.1 percent of demand. A change of -0.5 percent of demand.
+
+Checked three ways before it was drafted:
+1. More than one year: 4 of the 6 full years after 2019 lie below 2019's value.
+2. Another window: from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4.
+3. The sample: 2019 holds 363 and 2025 holds 362 observations; the floor is 330.
+
+Source: the rows for ERCOT of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).
+Computed by the Energy Research Warehouse (ERW). Every number names the table it came from.
+
+------------------------------ .py
+"""ERW weekly hunt: the Python mirror of a draft. Reads the draft's CSV and recomputes the claim and its three tests.
+
+    python scan-hunt-cff83bb684c8.py scan-hunt-cff83bb684c8.csv
+
+Pattern stress_day_imports, region ercot. Floor of the sample: 330. A full year is not the year under way and holds
+at least 0.9 of the fullest year's observations. No package beyond the standard library.
+"""
+import csv
+import sys
+
+rows = [r for r in csv.DictReader(ln for ln in open(sys.argv[1] if len(sys.argv) > 1 else "scan-hunt-cff83bb684c8.csv", encoding="utf-8") if not ln.startswith("#"))]
+series = {r["year"]: (float(r["value"]), float(r["n_observations"])) for r in rows}
+full = [r["year"] for r in rows if r["full_year"] == "1"]
+sign = lambda x: (x > 0) - (x < 0)  # noqa: E731
+y0, y1 = full[0], full[-1]
+v0, v1 = series[y0][0], series[y1][0]
+change = v1 - v0
+print(f"claim: {v0} in {y0}, {v1} in {y1}; change {change}")
+held = [y for y in full[1:] if sign(series[y][0] - v0) == sign(change)]
+print(f"test 1, more than one year: {len(held)} of {len(full) - 1} full years after {y0} on the claim's side: {'pass' if len(held) >= 2 else 'fail'}")
+if len(full) >= 4:
+    a, b = series[full[1]][0], series[full[-2]][0]
+    ok = sign(v1 - a) == sign(change) and sign(b - v0) == sign(change)
+    print(f"test 2, another window: from {full[1]} the change is {v1 - a}, to {full[-2]} it is {b - v0}: {'pass' if ok else 'fail'}")
+else:
+    print(f"test 2, another window: only {len(full)} full years, four needed: fail")
+n0, n1 = series[y0][1], series[y1][1]
+print(f"test 3, the sample: {n0} and {n1} observations, floor 330: {'pass' if min(n0, n1) >= 330 else 'fail'}")
+
+------------------------------ .do
+* ERW weekly hunt, pattern stress_day_imports, region ercot. Reproduces the draft's numbers from scan-hunt-cff83bb684c8.csv.
+
+* The CSV's first four lines are comments; its fifth line holds the variable names.
+
+clear all
+
+import delimited "scan-hunt-cff83bb684c8.csv", varnames(5) rowrange(6) stringcols(_all) clear
+
+destring year, replace force
+
+destring value, replace force
+
+destring n_observations, replace force
+
+destring full_year, replace force
+
+replace year = . if year == -999
+
+replace value = . if value == -999
+
+replace n_observations = . if n_observations == -999
+
+replace full_year = . if full_year == -999
+
+sort year
+
+list year value n_observations full_year, noobs
+
+* The claim: the last full year against the first full year.
+
+summarize value if year == 2019
+
+scalar first_value = r(mean)
+
+summarize value if year == 2025
+
+scalar last_value = r(mean)
+
+display "change, last full year minus first full year: " last_value - first_value
+
+* Test 1, more than one year: full years after the first on the claim's side of the first year's value.
+
+count if full_year == 1 & year > 2019 & sign(value - first_value) == sign(last_value - first_value)
+
+* Test 2, another window: one year later at the start, one year earlier at the end.
+
+generate byte keep_full = full_year == 1
+
+sort keep_full year
+
+by keep_full: generate rank_full = _n if keep_full == 1
+
+by keep_full: generate count_full = _N if keep_full == 1
+
+summarize value if rank_full == 2
+
+display "from the second full year: " last_value - r(mean)
+
+summarize value if rank_full == count_full - 1
+
+display "to the year before the last: " r(mean) - first_value
+
+* Test 3, the sample: the observations of the two end years.
+
+list year n_observations if year == 2019 | year == 2025, noobs
+
+------------------------------ .json keys: ['id', 'card_id', 'title', 'kind', 'subtitle', 'draft', 'params', 'inputs_words', 'chart', 'callouts', 'why', 'footnote', 'numbers', 'source_line', 'tables', 'computed_at', 'method', 'scanner', 'hunt', 'statistics']
+{
+ "id": "hunt_pattern",
+ "card_id": "scan-hunt-cff83bb684c8",
+ "title": "NET IMPORTS ON STRESS DAYS: ERCOT",
+ "kind": "visual",
+ "subtitle": "ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 0.1 percent of demand in 2025, down from 0.5 percent of demand in 2019. The direction holds in 4 of the 6 full years after 2019.",
+ "draft": true,
+ "params": {
+  "pattern": "stress_day_imports",
+  "region": "ercot"
+ },
+ "inputs_words": {
+  "pattern": "stress_day_imports",
+  "region": "ERCOT"
+ },
+ "chart": {
+  "kind": "flag_line",
+  "x": [
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "x_label": "full years held; the last one is marked",
+  "series": [
+   {
+    "name": "ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand",
+    "type": "line",
+    "unit": "percent of demand",
+    "values": [
+     0.538294,
+     0.451127,
+     0.704124,
+     0.801764,
+     0.497937,
+     0.148692,
+     0.051981
+    ]
+   }
+  ],
+  "mark": {
+   "x": "2025",
+   "value": 0.051981,
+   "label": "the last full year"
+  },
+  "ref_lines": [
+   {
+    "name": "2019",
+    "value": 0.538294
+   }
+  ],
+  "y_left_label": "percent of demand",
+  "decimals": 1
+ },
+ "callouts": [
+  {
+   "label": "The claim",
+   "before": {
+    "period": "2019",
+    "text": "0.5 percent of demand"
+   },
+   "after": {
+    "period": "2025",
+    "text": "0.1 percent of demand"
+   },
+   "unit": ""
+  },
+  {
+   "label": "How large",
+   "before": {
+    "period": "typical yearly move",
+    "text": "0.3 percent of demand"
+   },
+   "after": {
+    "period": "this change, in those",
+    "text": "1.9"
+   },
+   "unit": ""
+  },
+  {
+   "label": "The three tests",
+   "before": {
+    "period": "years on its side",
+    "text": "4 of 6"
+   },
+   "after": {
+    "period": "tests passed",
+    "text": "5 of 3"
+   },
+   "unit": ""
+  }
+ ],
+ "why": "",
+ "footnote": "A draft raised by the weekly hunt, version 1.3.0, on 2026-12-05; not reviewed. Pattern stress_day_imports: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, computed by year by the hunt's measure stress_day_imports (hunt_measures.py) on this run's tables. Region: ERCOT (ercot). Holds in more than one year: 4 of the 6 full years after 2019 lie below 2019's value (passed). Survives a change of window: from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4 (passed). Sample large enough: 2019 holds 363 and 2025 holds 362 observations; the floor is 330 (passed). Half the change remains without the first year: from 2020 to 2025 the change is -0.4, 82.1 percent of the change from 2019 (passed). At least one typical yearly move: the change is 1.87 typical yearly moves (0.3 percent of demand a year, the median move between full years); the floor is 1 (passed). Why it was drafted: a newer last full year (2025; it was 2024). A full year is not the year under way and holds at least 90 percent of the fullest year's observations. The claim states a change; it does not say what caused it. Method: docs/methods/automated_analysis_findings.md. Its shape: a step, not a trend: the years before 2024 average 0.5986 and the years from 2024 0.1003, and two levels fit them better than a straight line. This hunt tested 96 claims and 25 passed its tests; this claim's q-value over the round is 0.233 (a caveat, not a test).",
+ "numbers": {
+  "first": 0.538294195847192,
+  "last": 0.051981430528207064,
+  "change": -0.4863127653189849,
+  "first_year": 2019,
+  "last_year": 2025,
+  "years_held": 4,
+  "years_after": 6,
+  "n_first": 363.0,
+  "n_last": 362.0,
+  "typical_move": 0.259926911931013,
+  "strength": 1.871,
+  "full_years": 7
+ },
+ "source_line": "Source: the rows for ERCOT of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py). Found by the weekly hunt.",
+ "tables": [
+  "eia930_daily_demand",
+  "eia930_daily_total_interchange"
+ ],
+ "computed_at": "2026-12-05T20:03:26Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
+ "scanner": {
+  "version": "1.3.0",
+  "rule": "hunt",
+  "date": "2025-12-31",
+  "flag_id": "scan-hunt-cff83bb684c8",
+  "strength": 1.871,
+  "full_card": null
+ },
+ "hunt": {
+  "pattern": "stress_day_imports",
+  "module": "hunt_measures",
+  "region": "ercot",
+  "region_words": "ERCOT",
+  "why": "a newer last full year (2025; it was 2024)",
+  "tests": [
+   {
+    "name": "holds in more than one year",
+    "passed": true,
+    "words": "4 of the 6 full years after 2019 lie below 2019's value"
+   },
+   {
+    "name": "survives a change of window",
+    "passed": true,
+    "words": "from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4"
+   },
+   {
+    "name": "sample large enough",
+    "passed": true,
+    "words": "2019 holds 363 and 2025 holds 362 observations; the floor is 330"
+   },
+   {
+    "name": "half the change remains without the first year",
+    "passed": true,
+    "words": "from 2020 to 2025 the change is -0.4, 82.1 percent of the change from 2019"
+   },
+   {
+    "name": "at least one typical yearly move",
+    "passed": true,
+    "words": "the change is 1.87 typical yearly moves (0.3 percent of demand a year, the median move between full years); the floor is 1"
+   }
+  ],
+  "files": [
+   "scan-hunt-cff83bb684c8.csv",
+   "scan-hunt-cff83bb684c8.do",
+   "scan-hunt-cff83bb684c8.py",
+   "scan-hunt-cff83bb684c8_1200x627.png",
+   "scan-hunt-cff83bb684c8_1080x1080.png",
+   "scan-hunt-cff83bb684c8_caption.txt"
+  ],
+  "measure": "stress_day_imports",
+  "caption": "ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.\n2019: 0.5 percent of demand. 2025: 0.1 percent of demand. A change of -0.5 percent of demand.\n\nChecked three ways before it was drafted:\n1. More than one year: 4 of the 6 full years after 2019 lie below 2019's value.\n2. Another window: from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4.\n3. The sample: 2019 holds 363 and 2025 holds 362 observations; the floor is 330.\n\nSource: the rows for ERCOT of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).\nComputed by the Energy Research Warehouse (ERW). Every number names the table it came from."
+ },
+ "statistics": {
+  "session": 361,
+  "round": {
+   "claims_tested": 96,
+   "claims_passing": 25,
+   "claims_with_a_trend_p": 70,
+   "method": "Benjamini-Hochberg over each claim's straight-line trend p-value (the full years)",
+   "caveat": "Many claims were tested in this hunt; a claim's q-value is the false discovery rate at which its trend would still be kept over all of them. A caveat, not a test a draft had to pass.",
+   "q_bh": 0.232804051036853,
+   "p_trend": 0.12050967384913797
+  },
+  "shape": {
+   "step_better": true,
+   "break_year": "2024",
+   "before": 0.5986493101668015,
+   "after": 0.10033668410017554,
+   "bic_step": -24.4395,
+   "bic_line": -19.0705,
+   "words": "a step, not a trend: the years before 2024 average 0.5986 and the years from 2024 0.1003, and two levels fit them better than a straight line"
+  }
+ }
+}

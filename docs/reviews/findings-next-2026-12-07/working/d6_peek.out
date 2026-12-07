@@ -1,0 +1,546 @@
+== docs/analysis/2026-W45/results.json
+{
+ "week": "str",
+ "computed_at": "str",
+ "picked": "str",
+ "results": [
+  "list of 38",
+  {
+   "template": "str",
+   "params": "{hub,iso,window}",
+   "title": "str",
+   "subtitle": "str",
+   "headline": "{label,period,unit,value}",
+   "history_n": "int",
+   "notability_z": "float",
+   "percentile": "float",
+   "about": "str",
+   "compare": "str",
+   "change": "float",
+   "change_score": "float",
+   "change_z": "float",
+   "earlier_changes": "int",
+   "new_this_week": "bool",
+   "source_line": "str",
+   "tables": [
+    "list of 1",
+    "str"
+   ],
+   "citations": [
+    "list of 1",
+    "str"
+   ],
+   "facts": [
+    "list of 2",
+    "str"
+   ],
+   "option": "{backgroundColor,color,grid,legend,series,textStyle,toolbox,tooltip,xAxis,yAxis}",
+   "frame": [
+    "list of 18",
+    "{block,first_day,last_day,measure,midday_median,n_intervals,node,peak_median,period,stat,table,unit}"
+   ]
+  }
+ ],
+ "skipped": []
+}
+== docs/analysis/2026-W49/results.json
+{
+ "week": "str",
+ "computed_at": "str",
+ "picked": "str",
+ "results": [
+  "list of 38",
+  {
+   "template": "str",
+   "params": "{hub,iso,window}",
+   "title": "str",
+   "subtitle": "str",
+   "headline": "{label,period,unit,value}",
+   "history_n": "int",
+   "notability_z": "float",
+   "percentile": "float",
+   "about": "str",
+   "compare": "str",
+   "change": "float",
+   "change_score": "float",
+   "change_z": "float",
+   "earlier_changes": "int",
+   "new_this_week": "bool",
+   "source_line": "str",
+   "tables": [
+    "list of 2",
+    "str"
+   ],
+   "citations": [
+    "list of 2",
+    "str"
+   ],
+   "facts": [
+    "list of 2",
+    "str"
+   ],
+   "option": "{backgroundColor,color,grid,legend,series,textStyle,toolbox,tooltip,xAxis,yAxis}",
+   "frame": [
+    "list of 35",
+    "{block,first_day,last_day,measure,midday_median,n_intervals,node,peak_median,period,stat,table,unit}"
+   ]
+  }
+ ],
+ "skipped": []
+}
+== docs/analysis/2026-W45/chart_of_the_week.json
+{
+ "week": "str",
+ "template": "str",
+ "title": "str",
+ "subtitle": "str",
+ "note": "str",
+ "caption": "str",
+ "note_by": "str",
+ "source_line": "str",
+ "citations": [
+  "list of 1",
+  "str"
+ ],
+ "tables": [
+  "list of 1",
+  "str"
+ ],
+ "params": {},
+ "headline": {
+  "label": "str",
+  "value": "float",
+  "unit": "str",
+  "period": "str"
+ },
+ "notability_z": "float",
+ "percentile": "float",
+ "history_n": "int",
+ "files": {
+  "email": "str",
+  "social_wide": "str",
+  "social_square": "str"
+ },
+ "option": {
+  "color": [
+   "list of 1",
+   "str"
+  ],
+  "backgroundColor": "str",
+  "textStyle": {
+   "fontFamily": "str",
+   "color": "str"
+  },
+  "grid": {
+   "left": "int",
+   "right": "int",
+   "top": "int",
+   "bottom": "int",
+   "containLabel": "bool"
+  },
+  "tooltip": {
+   "trigger": "str",
+   "backgroundColor": "str",
+   "borderColor": "str",
+   "textStyle": "{color,fontSize}",
+   "confine": "bool"
+  },
+  "legend": {
+   "show": "bool",
+   "top": "int",
+   "textStyle": "{color,fontSize}"
+  },
+  "toolbox": {
+   "right": "int",
+   "top": "int",
+   "itemSize": "int",
+   "iconStyle": "{borderColor}",
+   "feature": "{saveAsImage}"
+  },
+  "xAxis": {
+   "axisLine": "{lineStyle}",
+   "axisTick": "{lineStyle}",
+   "axisLabel": "{color,fontSize,hideOverlap}",
+   "splitLine": "{lineStyle}",
+   "nameTextStyle": "{color,fontSize}",
+   "type": "str",
+   "data": [
+    "list of 104",
+    "str"
+   ],
+   "name": "str",
+   "nameLocation": "str",
+   "nameGap": "int"
+  },
+  "yAxis": {
+   "axisLine": "{lineStyle}",
+   "axisTick": "{lineStyle}",
+   "axisLabel": "{color,fontSize}",
+   "splitLine": "{lineStyle}",
+   "nameTextStyle": "{color,fontSize}",
+   "type": "str",
+   "name": "str",
+   "scale": "bool"
+  },
+  "series": [
+   "list of 1",
+   "{data,itemStyle,lineStyle,markPoint,name,showSymbol,symbolSize,type,yAxisIndex}"
+  ]
+ },
+ "chart": {
+  "kind": "str",
+  "x": [
+   "list of 104",
+   "str"
+  ],
+  "x_label": "str",
+  "y_label": "str",
+  "series": [
+   "list of 1",
+   "{name,values}"
+  ],
+  "title": "str",
+  "subtitle": "str",
+  "source": "str",
+  "name": "str",
+  "mark": {
+   "series": "int",
+   "at": "int",
+   "label": "str",
+   "key": "str"
+  }
+ },
+ "finding": "str",
+ "model_caption": "str",
+ "change": {
+  "compare": "str",
+  "delta": "float",
+  "previous_period": "str",
+  "previous_value": "float",
+  "score": "float",
+  "z": "float",
+  "earlier_changes": "int",
+  "new_this_week": "bool"
+ },
+ "picked_by": "str",
+ "also_moved": [
+  "list of 3",
+  {
+   "template": "str",
+   "title": "str",
+   "score": "float",
+   "change_z": "float",
+   "new_this_week": "bool",
+   "finding": "st
+== docs/analysis/gallery/index.json
+{
+ "computed_at": "str",
+ "templates": [
+  "list of 38",
+  {
+   "template": "str",
+   "title": "str",
+   "combos": "{hub=.H.INTERNAL_HUB_iso=isone_window=30,hub=.H.INTERNAL_HUB_iso=isone_window=7,hub=.Z.CONNECTICUT_iso=isone_window=30,hub=.Z.CONNECTICUT_iso=isone_window=7,hub=.Z.MAINE_iso=isone_window=30,hub=.Z.MAINE_iso=isone_window=7,hub=.Z.NEMASSBOST_iso=isone_window=30,hub=.Z.NEMASSBOST_iso=isone_window=7,hub=.Z.NEWHAMPSHIRE_iso=isone_window=30,hub=.Z.NEWHAMPSHIRE_iso=isone_window=7,hub=.Z.RHODEISLAND_iso=isone_window=30,hub=.Z.RHODEISLAND_iso=isone_window=7}",
+   "default": "str"
+  }
+ ]
+}
+== docs/analysis/templates.json
+{
+ "templates": [
+  "list of 39",
+  {
+   "template": "str",
+   "title": "str",
+   "public": "bool",
+   "method": "str",
+   "params": "{hub,iso,window}",
+   "tables": [
+    "list of 4",
+    "str"
+   ]
+  }
+ ]
+}
+== site/data/findings/impact_study.json
+{
+ "id": "str",
+ "title": "str",
+ "kind": "str",
+ "params": {
+  "series": "str",
+  "control": "str",
+  "event": "str",
+  "year": "int",
+  "month": "int",
+  "day": "int",
+  "window": "int"
+ },
+ "inputs_words": {
+  "series": "str",
+  "control": "str",
+  "date": "str",
+  "window": "str"
+ },
+ "tables": [
+  "list of 2",
+  "str"
+ ],
+ "computed_at": "str",
+ "method": "str",
+ "csv_header": [
+  "list of 4",
+  "str"
+ ],
+ "source_line": "str",
+ "subtitle": "str",
+ "chart": {
+  "kind": "str",
+  "x": [
+   "list of 28",
+   "str"
+  ],
+  "x_label": "str",
+  "series": [
+   "list of 2",
+   "{name,type,unit,values}"
+  ],
+  "mark_area": {
+   "from": "str",
+   "to": "str",
+   "label": "str"
+  },
+  "y_left_label": "str",
+  "decimals": "int"
+ },
+ "more_charts": [
+  "list of 1",
+  {
+   "title": "str",
+   "spec": "{decimals,kind,ref_lines,series,x,x_label,y_left_label}"
+  }
+ ],
+ "callouts": [
+  "list of 3",
+  {
+   "label": "str",
+   "before": "{period,text}",
+   "after": "{period,text}",
+   "unit": "str"
+  }
+ ],
+ "why": "str",
+ "effect_table": {
+  "columns": [
+   "list of 6",
+   "str"
+  ],
+  "rows": [
+   "list of 3",
+   "{coef_per_gw,measure,n,p,r2,se}"
+  ],
+  "in_words": "str"
+ },
+ "footnote": "str",
+ "numbers": {
+  "n_pre": "int",
+  "n_post": "int",
+  "n": "int",
+  "series_pre": "float",
+  "series_post": "float",
+  "control_pre": "float",
+  "control_post": "float",
+  "series_change": "float",
+  "control_change": "float",
+  "did": "float",
+  "reg_const": "float",
+  "reg_const_se": "float",
+  "reg_const_p": "float",
+  "reg_did": "float",
+  "reg_did_se": "float",
+  "reg_did_p": "float",
+  "reg_n": "int",
+  "reg_lags": "int",
+  "reg_r2": "float",
+  "did_low": "float",
+  "did_high": "float",
+  "control_change_se": "float",
+  "control_lead_min": "float",
+  "control_lead_max": "float",
+  "n_lead": "int",
+  "pre_slope": "float",
+  "pre_slope_se": "float",
+  "pre_slope_p": "float",
+  "pre_lags": "int",
+  "pre_r2": "float",
+  "series_pre_abs": "float",
+  "series_post_abs": "float",
+  "control_pre_abs": "float",
+  "control_post_abs": "float",
+  "series_change_abs": "float",
+  "control_change_abs": "float",
+  "did_abs": "float",
+  "reg_did_abs": "float",
+  "reg_const_abs": "float",
+  "pre_slope_abs": "float"
+ },
+ "rows": [
+  "list of 56",
+  {
+   "day": "str",
+   "t": "int",
+   "period": "str",
+   "after": "int",
+   "in_window": "int",
+   "series_value": "float",
+   "control_value": "float",
+   "diff": "float"
+  }
+ ],
+ "csv_name": "str",
+ "do_file": "str",
+ "card_id": "str",
+ "meta": {
+  "series": "str",
+  "control": "str",
+  "series_words": "str",
+  "control_words": "str",
+  "unit": "str"
+== catalogue.json list 11
+{
+ "id": "str",
+ "title": "str",
+ "kind": "str",
+ "tables": [
+  "list of 1",
+  "str"
+ ],
+ "inputs": {
+  "series": {
+   "label": "str",
+   "default": "str",
+   "choices": [
+    "list of 23",
+    "str"
+   ],
+   "words": {
+    "ercot_north_rt": "str",
+    "ercot_north_da": "str",
+    "ercot_houston_rt": "str",
+    "ercot_south_rt": "str",
+    "ercot_west_rt": "str",
+    "ercot_west_da": "str",
+    "nyiso_nyc_rt": "str",
+    "nyiso_nyc_da": "str",
+    "nyiso_capital_da": "str",
+    "nyiso_west_da": "str",
+    "nyiso_longil_da": "str",
+    "spp_south_da": "str",
+    "caiso_zp26_da": "str",
+    "henry_hub": "str",
+    "wti": "str",
+    "brent": "str",
+    "demand_ercot": "str",
+    "demand_caiso": "str",
+    "demand_pjm": "str",
+    "demand_miso": "str",
+    "demand_nyiso": "str",
+    "demand_isone": "str",
+    "demand_spp": "str"
+   }
+  },
+  "control": {
+   "label": "str",
+   "default": "str",
+   "choices": [
+    "list of 23",
+    "str"
+   ],
+   "words": {
+    "ercot_north_rt": "str",
+    "ercot_north_da": "str",
+    "ercot_houston_rt": "str",
+    "ercot_south_rt": "str",
+    "ercot_west_rt": "str",
+    "ercot_west_da": "str",
+    "nyiso_nyc_rt": "str",
+    "nyiso_nyc_da": "str",
+    "nyiso_capital_da": "str",
+    "nyiso_west_da": "str",
+    "nyiso_longil_da": "str",
+    "spp_south_da": "str",
+    "caiso_zp26_da": "str",
+    "henry_hub": "str",
+    "wti": "str",
+    "brent": "str",
+    "demand_ercot": "str",
+    "demand_caiso": "str",
+    "demand_pjm": "str",
+    "demand_miso": "str",
+    "demand_nyiso": "str",
+    "demand_isone": "str",
+    "demand_spp": "str"
+   }
+  },
+  "event": {
+   "label": "str",
+   "default": "str",
+   "choices": [
+    "list of 9",
+    "str"
+   ],
+   "words": {
+    "uri_2021": "str",
+    "covid_2020": "str",
+    "caiso_heat_2020": "str",
+    "caiso_heat_2022": "str",
+    "elliott_2022": "str",
+    "ercot_heat_2023": "str",
+    "cold_2025": "str",
+    "east_heat_2025": "str",
+    "date": "str"
+   }
+  },
+  "year": {
+   "label": "str",
+   "default": "int",
+   "choices": [
+    "list of 12",
+    "int"
+   ],
+   "words": {}
+  },
+  "month": {
+   "label": "str",
+   "default": "int",
+   "choices": [
+    "list of 12",
+    "int"
+   ],
+   "words": {
+    "1": "str",
+    "2": "str",
+    "3": "str",
+    "4": "str",
+    "5": "str",
+    "6": "str",
+    "7": "str",
+    "8": "str",
+    "9": "str",
+    "10": "str",
+    "11": "str",
+    "12": "str"
+   }
+  },
+  "day": {
+   "label": "str",
+   "default": "int",
+   "choices": [
+    "list of 31",
+    "int"
+   ],
+ 
+  input series default = ercot_north_rt | words of default = ERCOT North Hub real-time price
+  input control default = spp_south_da | words of default = SPP South Hub day-ahead price
+  input event default = uri_2021 | words of default = Winter Storm Uri (from 2021-02-07)
+  input window default = 14 | words of default = 14 days

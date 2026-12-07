@@ -1,0 +1,1763 @@
+# d9_run.py, started 2026-12-07T00:36:28Z. The list: C:/Users/Shared/Documents/erw-w2d/docs/reviews/findings-next-2026-12-07/reading_list.csv (119 drafts). Tables: C:/Users/Shared/Documents/erw/warehouse/output (read only).
+# Tolerance: 'same' when today's figure, written with the decimals the sentence prints, is the sentence's own text.
+
+== 1 gas/wog-gas-wog-chn (scan-deep-a9bbf9d408aa, candidate wog_gas, region wog_chn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-wog-chn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/1/wog-gas-wog-chn.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-wog-chn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T13:25:09Z; a table file written after it: no
+sentence (the list's): The dry natural gas production of China was 9,127 billion cubic feet in 2024, against 505 billion cubic feet in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 9,127; 1980: 505 (billion cubic feet)
+today's figures:    2024: 9126.850389; 1980: 505.000000
+  at the sentence's precision today: 2024: 9,127; 1980: 505
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.8 s; 2026-12-07T00:36:29Z
+
+== 2 emissions_climate/co2-coal-co2-ind (scan-deep-f414f9db7079, candidate co2_coal, region co2_ind)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-coal-co2-ind.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/2/co2-coal-co2-ind.reproduce.py; sha256 equal: True
+table: eia_world_energy_co2_annual: on disk yes, 58,657,632 bytes, file date 2026-10-23T11:02:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-coal-co2-ind.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:42:11Z; a table file written after it: no
+sentence (the list's): The CO2 from coal and coke of India was 2,117.1 million t CO2 in 2024, against 175.2 million t CO2 in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 2,117.1; 1980: 175.2 (million t CO2)
+today's figures:    2024: 2117.058610; 1980: 175.177461
+  at the sentence's precision today: 2024: 2,117.1; 1980: 175.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:29Z
+
+== 3 emissions_climate/co2-total-co2-idn (scan-deep-6037e2f7f846, candidate co2_total, region co2_idn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-total-co2-idn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/3/co2-total-co2-idn.reproduce.py; sha256 equal: True
+table: eia_world_energy_co2_annual: on disk yes, 58,657,632 bytes, file date 2026-10-23T11:02:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-total-co2-idn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:42:11Z; a table file written after it: no
+sentence (the list's): The CO2 from all energy of Indonesia was 886.8 million t CO2 in 2024, against 72.2 million t CO2 in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 886.8; 1980: 72.2 (million t CO2)
+today's figures:    2024: 886.784535; 1980: 72.183110
+  at the sentence's precision today: 2024: 886.8; 1980: 72.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:29Z
+
+== 4 emissions_climate/co2-gas-co2-irn (scan-deep-dd61393bae46, candidate co2_gas, region co2_irn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-gas-co2-irn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/4/co2-gas-co2-irn.reproduce.py; sha256 equal: True
+table: eia_world_energy_co2_annual: on disk yes, 58,657,632 bytes, file date 2026-10-23T11:02:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-gas-co2-irn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:42:12Z; a table file written after it: no
+sentence (the list's): The CO2 from natural gas of Iran was 521.9 million t CO2 in 2024, against 13.0 million t CO2 in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 521.9; 1980: 13.0 (million t CO2)
+today's figures:    2024: 521.930282; 1980: 12.998459
+  at the sentence's precision today: 2024: 521.9; 1980: 13.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:29Z
+
+== 5 emissions_climate/co2-total-co2-ind (scan-deep-d2a51e0b9f3d, candidate co2_total, region co2_ind)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-total-co2-ind.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/5/co2-total-co2-ind.reproduce.py; sha256 equal: True
+table: eia_world_energy_co2_annual: on disk yes, 58,657,632 bytes, file date 2026-10-23T11:02:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-total-co2-ind.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:42:11Z; a table file written after it: no
+sentence (the list's): The CO2 from all energy of India was 2,871.8 million t CO2 in 2024, against 270.0 million t CO2 in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 2,871.8; 1980: 270.0 (million t CO2)
+today's figures:    2024: 2871.775026; 1980: 269.953801
+  at the sentence's precision today: 2024: 2,871.8; 1980: 270.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:30Z
+
+== 6 coal_uranium_metals/wc-consumption-wc-chn (scan-deep-4a7ff3a1ff65, candidate wc_consumption, region wc_chn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-consumption-wc-chn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/6/wc-consumption-wc-chn.reproduce.py; sha256 equal: True
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-consumption-wc-chn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:09Z; a table file written after it: no
+sentence (the list's): The coal consumption of China was 5,453.4 million short tons in 2024, against 678.8 million short tons in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 5,453.4; 1980: 678.8 (million short tons)
+today's figures:    2024: 5453.444829; 1980: 678.819456
+  at the sentence's precision today: 2024: 5,453.4; 1980: 678.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:30Z
+
+== 7 coal_uranium_metals/wc-production-wc-ind (scan-deep-8b122efeb8ff, candidate wc_production, region wc_ind)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-production-wc-ind.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/7/wc-production-wc-ind.reproduce.py; sha256 equal: True
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-production-wc-ind.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:10Z; a table file written after it: no
+sentence (the list's): The coal production of India was 1,116.6 million short tons in 2024, against 121.5 million short tons in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 1,116.6; 1980: 121.5 (million short tons)
+today's figures:    2024: 1116.581655; 1980: 121.502120
+  at the sentence's precision today: 2024: 1,116.6; 1980: 121.5
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:30Z
+
+== 8 gas/wog-gas-wog-irn (scan-deep-a94309fbefae, candidate wog_gas, region wog_irn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-wog-irn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/8/wog-gas-wog-irn.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-wog-irn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T13:25:09Z; a table file written after it: no
+sentence (the list's): The dry natural gas production of Iran was 9,853 billion cubic feet in 2024, against 250 billion cubic feet in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 9,853; 1980: 250 (billion cubic feet)
+today's figures:    2024: 9852.843534; 1980: 250.000000
+  at the sentence's precision today: 2024: 9,853; 1980: 250
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.4 s; 2026-12-07T00:36:31Z
+
+== 9 emissions_climate/co2-coal-co2-chn (scan-deep-a33f01717c2b, candidate co2_coal, region co2_chn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-coal-co2-chn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/9/co2-coal-co2-chn.reproduce.py; sha256 equal: True
+table: eia_world_energy_co2_annual: on disk yes, 58,657,632 bytes, file date 2026-10-23T11:02:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-coal-co2-chn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:42:11Z; a table file written after it: no
+sentence (the list's): The CO2 from coal and coke of China was 9,949.7 million t CO2 in 2024, against 1,310.0 million t CO2 in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 9,949.7; 1980: 1,310.0 (million t CO2)
+today's figures:    2024: 9949.739293; 1980: 1309.985254
+  at the sentence's precision today: 2024: 9,949.7; 1980: 1,310.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:31Z
+
+== 10 oil_products_world/wog-crude-wog-bra (scan-deep-00a941c53327, candidate wog_crude, region wog_bra)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-crude-wog-bra.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/10/wog-crude-wog-bra.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-crude-wog-bra.csv: 42 rows, years 1984 to 2025, full years (full_year=1): 42; computed 2026-11-19T13:25:10Z; a table file written after it: no
+sentence (the list's): The crude oil production of Brazil was 3,769 thousand barrels a day in 2025, against 460 thousand barrels a day in 1984, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 3,769; 1984: 460 (thousand barrels a day)
+today's figures:    2025: 3769.407010; 1984: 459.874317
+  at the sentence's precision today: 2025: 3,769; 1984: 460
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.4 s; 2026-12-07T00:36:31Z
+
+== 11 generation_pipeline/solar-share-state-sun-nv (scan-deep-e6f61807b161, candidate solar_share, region state_sun_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/solar-share-state-sun-nv.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/11/solar-share-state-sun-nv.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/solar-share-state-sun-nv.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:44:25Z; a table file written after it: yes
+sentence (the list's): Utility-scale solar's share of net generation in Nevada was 30.8 percent of net generation in 2025, against 0.0 percent of net generation in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 30.8; 2001: 0.0 (percent of net generation)
+today's figures:    2025: 30.786025; 2001: 0.000000
+  at the sentence's precision today: 2025: 30.8; 2001: 0.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 31.758384 then, 31.077410 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:31Z
+
+== 12 oil_products_world/wog-oil-use-wog-chn (scan-deep-07e8fed15fcb, candidate wog_oil_use, region wog_chn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-oil-use-wog-chn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/12/wog-oil-use-wog-chn.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-oil-use-wog-chn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T13:25:08Z; a table file written after it: no
+sentence (the list's): The petroleum and other liquids consumption of China was 16,371 thousand barrels a day in 2024, against 1,940 thousand barrels a day in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 16,371; 1980: 1,940 (thousand barrels a day)
+today's figures:    2024: 16370.536200; 1980: 1940.000000
+  at the sentence's precision today: 2024: 16,371; 1980: 1,940
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.4 s; 2026-12-07T00:36:32Z
+
+== 13 oil_products_world/wog-oil-use-wog-ind (scan-deep-6d69eefde4da, candidate wog_oil_use, region wog_ind)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-oil-use-wog-ind.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/13/wog-oil-use-wog-ind.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-oil-use-wog-ind.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T13:25:09Z; a table file written after it: no
+sentence (the list's): The petroleum and other liquids consumption of India was 5,599 thousand barrels a day in 2024, against 643 thousand barrels a day in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 5,599; 1980: 643 (thousand barrels a day)
+today's figures:    2024: 5598.890000; 1980: 643.000000
+  at the sentence's precision today: 2024: 5,599; 1980: 643
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.4 s; 2026-12-07T00:36:32Z
+
+== 14 tariffs_policy/seds-elec-spend-sd-ca (scan-deep-e1e93340babe, candidate seds_elec_spend, region sd_ca)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-elec-spend-sd-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/14/seds-elec-spend-sd-ca.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-elec-spend-sd-ca.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:30:33Z; a table file written after it: no
+sentence (the list's): The total expenditure on electricity of California was 66.02 billion USD in 2024, against 18.42 billion USD in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 66.02; 1990: 18.42 (billion USD)
+today's figures:    2024: 66.018300; 1990: 18.415200
+  at the sentence's precision today: 2024: 66.02; 1990: 18.42
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:32Z
+
+== 15 coal_uranium_metals/wc-production-wc-chn (scan-deep-b175c5885e51, candidate wc_production, region wc_chn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-production-wc-chn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/15/wc-production-wc-chn.reproduce.py; sha256 equal: True
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-production-wc-chn.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:10Z; a table file written after it: no
+sentence (the list's): The coal production of China was 4,852.9 million short tons in 2024, against 683.6 million short tons in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 4,852.9; 1980: 683.6 (million short tons)
+today's figures:    2024: 4852.926893; 1980: 683.587367
+  at the sentence's precision today: 2024: 4,852.9; 1980: 683.6
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:32Z
+
+== 16 gas/state-production-share-prod-wv (scan-deep-0578ec6db1b6, candidate state_production_share, region prod_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/state-production-share-prod-wv.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/16/state-production-share-prod-wv.reproduce.py; sha256 equal: True
+table: eia_gas_production_state_monthly: on disk yes, 22,036,775 bytes, file date 2026-10-21T21:14:20Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/state-production-share-prod-wv.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:02:13Z; a table file written after it: no
+sentence (the list's): West Virginia's share of US marketed gas production was 8.3 percent of US marketed production in 2025, against 0.9 percent of US marketed production in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 8.3; 2001: 0.9 (percent of US marketed production)
+today's figures:    2025: 8.327696; 2001: 0.901815
+  at the sentence's precision today: 2025: 8.3; 2001: 0.9
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:33Z
+
+== 17 coal_uranium_metals/wc-consumption-wc-worl (scan-deep-c1b1d0b5aefa, candidate wc_consumption, region wc_worl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-consumption-wc-worl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/17/wc-consumption-wc-worl.reproduce.py; sha256 equal: True
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-consumption-wc-worl.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:08Z; a table file written after it: no
+sentence (the list's): The coal consumption of the world was 9,717.9 million short tons in 2024, against 4,060.6 million short tons in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 9,717.9; 1980: 4,060.6 (million short tons)
+today's figures:    2024: 9717.925142; 1980: 4060.649761
+  at the sentence's precision today: 2024: 9,717.9; 1980: 4,060.6
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:33Z
+
+== 18 demand/seds-gas-power-sd-pa (scan-deep-a590d871ffdb, candidate seds_gas_power, region sd_pa)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-gas-power-sd-pa.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/18/seds-gas-power-sd-pa.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-gas-power-sd-pa.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:15Z; a table file written after it: no
+sentence (the list's): The natural gas consumed by the electric power sector of Pennsylvania was 1,032 TBtu in 2024, against 14 TBtu in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 1,032; 1990: 14 (TBtu)
+today's figures:    2024: 1032.211000; 1990: 13.972000
+  at the sentence's precision today: 2024: 1,032; 1990: 14
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:33Z
+
+== 19 coal_uranium_metals/wc-exports-wc-worl (scan-deep-3339c97be60c, candidate wc_exports, region wc_worl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-exports-wc-worl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/19/wc-exports-wc-worl.reproduce.py; sha256 equal: True
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-exports-wc-worl.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:08Z; a table file written after it: no
+sentence (the list's): The coal exports of the world were 1,688.1 million short tons in 2024, against 298.2 million short tons in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 1,688.1; 1980: 298.2 (million short tons)
+today's figures:    2024: 1688.136492; 1980: 298.194207
+  at the sentence's precision today: 2024: 1,688.1; 1980: 298.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:33Z
+
+== 20 emissions_climate/co2-gas-co2-worl (scan-deep-cf8fa7dc7b5f, candidate co2_gas, region co2_worl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-gas-co2-worl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/20/co2-gas-co2-worl.reproduce.py; sha256 equal: True
+table: eia_world_energy_co2_annual: on disk yes, 58,657,632 bytes, file date 2026-10-23T11:02:37Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/co2-gas-co2-worl.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:42:09Z; a table file written after it: no
+sentence (the list's): The CO2 from natural gas of the world was 8,224.4 million t CO2 in 2024, against 2,842.3 million t CO2 in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 8,224.4; 1980: 2,842.3 (million t CO2)
+today's figures:    2024: 8224.391679; 1980: 2842.337165
+  at the sentence's precision today: 2024: 8,224.4; 1980: 2,842.3
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:33Z
+
+== 21 tariffs_policy/seds-price-ind-sd-ca (scan-deep-8094fe221198, candidate seds_price_ind, region sd_ca)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-ind-sd-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/21/seds-price-ind-sd-ca.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-ind-sd-ca.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:30:32Z; a table file written after it: no
+sentence (the list's): The average electricity price to the industrial sector of California was 215.3 USD per MWh in 2024, against 72.8 USD per MWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 215.3; 1990: 72.8 (USD per MWh)
+today's figures:    2024: 215.263080; 1990: 72.846200
+  at the sentence's precision today: 2024: 215.3; 1990: 72.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:34Z
+
+== 22 oil_products_world/gulf-gas-gulf (scan-deep-4e59592589dd, candidate gulf_gas, region gulf)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/gulf-gas-gulf.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/22/gulf-gas-gulf.reproduce.py; sha256 equal: True
+table: boem_ogor_lease_production_monthly: on disk yes, 244,601,488 bytes, file date 2026-10-22T02:50:50Z; run on extract boem_ogor_lease_production_monthly__d9_cols4.csv (rows passing no filter: every row; columns ['entity', 'variable', 'ts_utc', 'value'])
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/gulf-gas-gulf.csv: 31 rows, years 1996 to 2026, full years (full_year=1): 30; computed 2026-11-19T13:17:38Z; a table file written after it: no
+sentence (the list's): The gas production of the Gulf of America's federal offshore leases was 2,079 million cubic feet a day in 2025, against 14,196 million cubic feet a day in 1996, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 2,079; 1996: 14,196 (million cubic feet a day)
+today's figures:    2025: 2078.979877; 1996: 14196.494899
+  at the sentence's precision today: 2025: 2,079; 1996: 14,196
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (6 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.8 s; 2026-12-07T00:36:34Z
+
+== 23 tariffs_policy/seds-elec-spend-sd-us (scan-deep-523858d61b24, candidate seds_elec_spend, region sd_us)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-elec-spend-sd-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/23/seds-elec-spend-sd-us.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-elec-spend-sd-us.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:30:30Z; a table file written after it: no
+sentence (the list's): The total expenditure on electricity of the United States was 511.10 billion USD in 2024, against 176.69 billion USD in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 511.10; 1990: 176.69 (billion USD)
+today's figures:    2024: 511.099900; 1990: 176.690900
+  at the sentence's precision today: 2024: 511.10; 1990: 176.69
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:35Z
+
+== 24 tariffs_policy/seds-price-comm-sd-ak (scan-deep-5756429d321d, candidate seds_price_comm, region sd_ak)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-comm-sd-ak.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/24/seds-price-comm-sd-ak.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-comm-sd-ak.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:30:32Z; a table file written after it: no
+sentence (the list's): The average electricity price to the commercial sector of Alaska was 215.7 USD per MWh in 2024, against 93.2 USD per MWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 215.7; 1990: 93.2 (USD per MWh)
+today's figures:    2024: 215.672520; 1990: 93.249960
+  at the sentence's precision today: 2024: 215.7; 1990: 93.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:35Z
+
+== 25 oil_products_world/wog-crude-wog-can (scan-deep-14eabd12f2fd, candidate wog_crude, region wog_can)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-crude-wog-can.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/25/wog-crude-wog-can.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/wog-crude-wog-can.csv: 46 rows, years 1980 to 2025, full years (full_year=1): 46; computed 2026-11-19T13:25:10Z; a table file written after it: no
+sentence (the list's): The crude oil production of Canada was 4,964 thousand barrels a day in 2025, against 1,435 thousand barrels a day in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 4,964; 1980: 1,435 (thousand barrels a day)
+today's figures:    2025: 4963.934907; 1980: 1435.202186
+  at the sentence's precision today: 2025: 4,964; 1980: 1,435
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.4 s; 2026-12-07T00:36:35Z
+
+== 26 tariffs_policy/seds-price-comm-sd-us (scan-deep-b4c932303b8a, candidate seds_price_comm, region sd_us)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-comm-sd-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/26/seds-price-comm-sd-us.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-comm-sd-us.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:30:30Z; a table file written after it: no
+sentence (the list's): The average electricity price to the commercial sector of the United States was 127.5 USD per MWh in 2024, against 72.3 USD per MWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 127.5; 1990: 72.3 (USD per MWh)
+today's figures:    2024: 127.540560; 1990: 72.334400
+  at the sentence's precision today: 2024: 127.5; 1990: 72.3
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:35Z
+
+== 27 tariffs_policy/res-price-res-price-us (scan-deep-3a7bd234ee53, candidate res_price, region res_price_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-price-res-price-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/27/res-price-res-price-us.reproduce.py; sha256 equal: True
+table: eia_retail_electricity_prices: on disk yes, 52,245,907 bytes, file date 2026-11-25T17:34:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-price-res-price-us.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:22:26Z; a table file written after it: yes
+sentence (the list's): The average residential electricity price in the United States was 172.6 USD per MWh in 2025, against 85.8 USD per MWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 172.6; 2001: 85.8 (USD per MWh)
+today's figures:    2025: 172.633333; 2001: 85.841667
+  at the sentence's precision today: 2025: 172.6; 2001: 85.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 182.275000 then, 182.211111 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.3 s; 2026-12-07T00:36:36Z
+
+== 28 coal_uranium_metals/wc-exports-wc-aus (scan-deep-2beb8a1fa493, candidate wc_exports, region wc_aus)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-exports-wc-aus.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/28/wc-exports-wc-aus.reproduce.py; sha256 equal: True
+table: eia_world_coal_annual: on disk yes, 67,572,638 bytes, file date 2026-10-23T11:02:14Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/wc-exports-wc-aus.csv: 45 rows, years 1980 to 2024, full years (full_year=1): 45; computed 2026-11-19T12:37:11Z; a table file written after it: no
+sentence (the list's): The coal exports of Australia were 399.1 million short tons in 2024, against 46.7 million short tons in 1980, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 399.1; 1980: 46.7 (million short tons)
+today's figures:    2024: 399.082771; 1980: 46.720307
+  at the sentence's precision today: 2024: 399.1; 1980: 46.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:36Z
+
+== 29 gas/gas-net-receipts-gn-nd (scan-deep-bccc7411c1a3, candidate gas_net_receipts, region gn_nd)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/gas-net-receipts-gn-nd.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/29/gas-net-receipts-gn-nd.reproduce.py; sha256 equal: True
+table: eia_gas_interstate_annual: on disk yes, 17,138,580 bytes, file date 2026-10-21T22:16:43Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/gas-net-receipts-gn-nd.csv: 28 rows, years 1997 to 2024, full years (full_year=1): 28; computed 2026-11-19T12:11:34Z; a table file written after it: no
+sentence (the list's): The net of the interstate receipts and deliveries of natural gas of North Dakota (negative: it sent more to other states than it received) was -1,234 Bcf in 2024, against -47 Bcf in 1997, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: -1,234; 1997: -47 (Bcf)
+today's figures:    2024: -1234.106000; 1997: -46.569000
+  at the sentence's precision today: 2024: -1,234; 1997: -47
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:36Z
+
+== 30 demand/seds-gas-power-sd-fl (scan-deep-7149f4e07987, candidate seds_gas_power, region sd_fl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-gas-power-sd-fl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/30/seds-gas-power-sd-fl.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-gas-power-sd-fl.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:14Z; a table file written after it: no
+sentence (the list's): The natural gas consumed by the electric power sector of Florida was 1,493 TBtu in 2024, against 192 TBtu in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 1,493; 1990: 192 (TBtu)
+today's figures:    2024: 1493.238000; 1990: 191.639000
+  at the sentence's precision today: 2024: 1,493; 1990: 192
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:36Z
+
+== 31 generation_pipeline/gas-heat-rate-hr-gas-fl (scan-deep-9fd4e326766e, candidate gas_heat_rate, region hr_gas_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/gas-heat-rate-hr-gas-fl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/31/gas-heat-rate-hr-gas-fl.reproduce.py; sha256 equal: True
+table: eia923_plant_fuel_annual: on disk yes, 314,569,651 bytes, file date 2026-10-21T21:13:15Z; run on extract eia923_plant_fuel_annual__d9_NG_FL.csv (rows passing {'entity#part2': ['NG'], 'geo': ['US-FL']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/gas-heat-rate-hr-gas-fl.csv: 24 rows, years 2001 to 2024, full years (full_year=1): 24; computed 2026-11-06T11:50:07Z; a table file written after it: no
+sentence (the list's): The gas-fired fleet's fuel per MWh in Florida was 7.48 MMBtu per MWh in 2024, against 9.39 MMBtu per MWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 7.48; 2001: 9.39 (MMBtu per MWh)
+today's figures:    2024: 7.479120; 2001: 9.387254
+  at the sentence's precision today: 2024: 7.48; 2001: 9.39
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:36Z
+
+== 32 demand/seds-elec-comm-sd-fl (scan-deep-376b8866aa52, candidate seds_elec_comm, region sd_fl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-comm-sd-fl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/32/seds-elec-comm-sd-fl.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-comm-sd-fl.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:16Z; a table file written after it: no
+sentence (the list's): The electricity sold to the commercial sector of Florida was 99.2 TWh in 2024, against 55.8 TWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 99.2; 1990: 55.8 (TWh)
+today's figures:    2024: 99.197538; 1990: 55.769343
+  at the sentence's precision today: 2024: 99.2; 1990: 55.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:36Z
+
+== 33 queues_deals_datacenters/dc-share-us-dc-share (scan-deep-a1a72bdb3de0, candidate dc_share, region us_dc_share)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/dc-share-us-dc-share.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/33/dc-share-us-dc-share.reproduce.py; sha256 equal: True
+table: census_c30_construction_monthly: on disk yes, 22,597,585 bytes, file date 2026-10-24T04:56:03Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/dc-share-us-dc-share.csv: 13 rows, years 2014 to 2026, full years (full_year=1): 12; computed 2026-11-06T12:16:29Z; a table file written after it: no
+sentence (the list's): Data centers' share of US private nonresidential construction was 6.35 percent of private nonresidential construction in 2025, against 0.50 percent of private nonresidential construction in 2014, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 6.35; 2014: 0.50 (percent of private nonresidential construction)
+today's figures:    2025: 6.346093; 2014: 0.496812
+  at the sentence's precision today: 2025: 6.35; 2014: 0.50
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (8 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:36Z
+
+== 34 oil_products_world/state-crude-share-crude-tx (scan-deep-deffa03e8721, candidate state_crude_share, region crude_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/state-crude-share-crude-tx.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/34/state-crude-share-crude-tx.reproduce.py; sha256 equal: True
+table: eia_crude_production_state_monthly: on disk yes, 9,053,469 bytes, file date 2026-10-21T21:14:12Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/state-crude-share-crude-tx.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:32:45Z; a table file written after it: no
+sentence (the list's): Texas's share of US crude oil production was 42.2 percent of US crude production in 2025, against 20.0 percent of US crude production in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 42.2; 2001: 20.0 (percent of US crude production)
+today's figures:    2025: 42.166911; 2001: 20.041946
+  at the sentence's precision today: 2025: 42.2; 2001: 20.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:36Z
+
+== 35 gas/wog-gas-exports-wog-worl (scan-deep-91917ef36f46, candidate wog_gas_exports, region wog_worl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-exports-wog-worl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/35/wog-gas-exports-wog-worl.reproduce.py; sha256 equal: True
+table: eia_world_oil_gas_annual: on disk yes, 97,072,025 bytes, file date 2026-10-23T09:47:11Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/wog-gas-exports-wog-worl.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T13:25:07Z; a table file written after it: no
+sentence (the list's): The dry natural gas exports of the world were 43,810 billion cubic feet in 2024, against 10,898 billion cubic feet in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 43,810; 1990: 10,898 (billion cubic feet)
+today's figures:    2024: 43810.117244; 1990: 10898.187515
+  at the sentence's precision today: 2024: 43,810; 1990: 10,898
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.4 s; 2026-12-07T00:36:37Z
+
+== 36 tariffs_policy/commercial-sales-com-sales-tx (scan-deep-cea999e8b1d3, candidate commercial_sales, region com_sales_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/commercial-sales-com-sales-tx.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/36/commercial-sales-com-sales-tx.reproduce.py; sha256 equal: True
+table: eia_retail_sales_monthly: on disk yes, 104,081,976 bytes, file date 2026-11-28T17:59:20Z; run on extract eia_retail_sales_monthly__d9_TX_COM.csv (rows passing {'entity': ['eia:retail_sales:TX:COM'], 'variable': ['retail_sales']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/commercial-sales-com-sales-tx.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:22:27Z; a table file written after it: yes
+sentence (the list's): Retail electricity sales to the commercial sector in Texas were 174.7 TWh in 2025, against 87.9 TWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 174.7; 2001: 87.9 (TWh)
+today's figures:    2025: 174.683009; 2001: 87.912113
+  at the sentence's precision today: 2025: 174.7; 2001: 87.9
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 124.985516 then, 142.668598 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:37Z
+
+== 37 demand/seds-elec-comm-sd-ga (scan-deep-55167cb67c7c, candidate seds_elec_comm, region sd_ga)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-comm-sd-ga.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/37/seds-elec-comm-sd-ga.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-comm-sd-ga.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:16Z; a table file written after it: no
+sentence (the list's): The electricity sold to the commercial sector of Georgia was 55.2 TWh in 2024, against 23.7 TWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 55.2; 1990: 23.7 (TWh)
+today's figures:    2024: 55.172626; 1990: 23.714830
+  at the sentence's precision today: 2024: 55.2; 1990: 23.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:37Z
+
+== 38 regions/coal-share-st-sw-cow (scan-deep-31ba19ff68cb, candidate coal_share, region st_sw_cow)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/coal-share-st-sw-cow.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/38/coal-share-st-sw-cow.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/coal-share-st-sw-cow.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:47Z; a table file written after it: yes
+sentence (the list's): Coal's share of the net generation of Arizona and New Mexico (the core of EIA's Southwest region) was 11.2 percent in 2025, against 55.4 percent in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 11.2; 2001: 55.4 (percent)
+today's figures:    2025: 11.160537; 2001: 55.425895
+  at the sentence's precision today: 2025: 11.2; 2001: 55.4
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.1 s; 2026-12-07T00:36:37Z
+
+== 39 gas/gas-net-receipts-gn-fl (scan-deep-7c4a7d3109e8, candidate gas_net_receipts, region gn_fl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/gas-net-receipts-gn-fl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/39/gas-net-receipts-gn-fl.reproduce.py; sha256 equal: True
+table: eia_gas_interstate_annual: on disk yes, 17,138,580 bytes, file date 2026-10-21T22:16:43Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/gas-net-receipts-gn-fl.csv: 28 rows, years 1997 to 2024, full years (full_year=1): 28; computed 2026-11-19T12:11:33Z; a table file written after it: no
+sentence (the list's): The net of the interstate receipts and deliveries of natural gas of Florida (negative: it sent more to other states than it received) was 1,731 Bcf in 2024, against 503 Bcf in 1997, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 1,731; 1997: 503 (Bcf)
+today's figures:    2024: 1731.368000; 1997: 503.126000
+  at the sentence's precision today: 2024: 1,731; 1997: 503
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:37Z
+
+== 40 queues_deals_datacenters/power-construction-us-power-build (scan-deep-ee79f812b00a, candidate power_construction, region us_power_build)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/power-construction-us-power-build.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/40/power-construction-us-power-build.reproduce.py; sha256 equal: True
+table: census_c30_construction_monthly: on disk yes, 22,597,585 bytes, file date 2026-10-24T04:56:03Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/power-construction-us-power-build.csv: 34 rows, years 1993 to 2026, full years (full_year=1): 33; computed 2026-11-06T12:16:29Z; a table file written after it: no
+sentence (the list's): The value of private electric power construction put in place in the US was 128.04 USD billion in 2025, against 16.39 USD billion in 1993, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 128.04; 1993: 16.39 (USD billion)
+today's figures:    2025: 128.041000; 1993: 16.386000
+  at the sentence's precision today: 2025: 128.04; 1993: 16.39
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (8 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:37Z
+
+== 41 demand/seds-elec-ind-sd-tx (scan-deep-4b23eb489e6a, candidate seds_elec_ind, region sd_tx)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-ind-sd-tx.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/41/seds-elec-ind-sd-tx.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-elec-ind-sd-tx.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:15Z; a table file written after it: no
+sentence (the list's): The electricity sold to the industrial sector of Texas was 176.1 TWh in 2024, against 84.1 TWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 176.1; 1990: 84.1 (TWh)
+today's figures:    2024: 176.135111; 1990: 84.087046
+  at the sentence's precision today: 2024: 176.1; 1990: 84.1
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:37Z
+
+== 42 generation_pipeline/wind-share-state-wnd-us (scan-deep-f02c2bc8cd8a, candidate wind_share, region state_wnd_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/wind-share-state-wnd-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/42/wind-share-state-wnd-us.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/wind-share-state-wnd-us.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:44:23Z; a table file written after it: yes
+sentence (the list's): Wind's share of net generation in the United States was 10.4 percent of net generation in 2025, against 0.2 percent of net generation in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 10.4; 2001: 0.2 (percent of net generation)
+today's figures:    2025: 10.431043; 2001: 0.180304
+  at the sentence's precision today: 2025: 10.4; 2001: 0.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 10.847882 then, 10.582814 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:37Z
+
+== 43 tariffs_policy/seds-price-ind-sd-us (scan-deep-54ac40855a5a, candidate seds_price_ind, region sd_us)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-ind-sd-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/43/seds-price-ind-sd-us.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/seds-price-ind-sd-us.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:30:31Z; a table file written after it: no
+sentence (the list's): The average electricity price to the industrial sector of the United States was 81.5 USD per MWh in 2024, against 47.5 USD per MWh in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 81.5; 1990: 47.5 (USD per MWh)
+today's figures:    2024: 81.546800; 1990: 47.495040
+  at the sentence's precision today: 2024: 81.5; 1990: 47.5
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:38Z
+
+== 44 generation_pipeline/coal-share-state-cow-us (scan-deep-c7c053517090, candidate coal_share, region state_cow_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/coal-share-state-cow-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/44/coal-share-state-cow-us.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/coal-share-state-cow-us.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:44:22Z; a table file written after it: yes
+sentence (the list's): Coal's share of net generation in the United States was 16.6 percent of net generation in 2025, against 51.0 percent of net generation in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 16.6; 2001: 51.0 (percent of net generation)
+today's figures:    2025: 16.608446; 2001: 50.953640
+  at the sentence's precision today: 2025: 16.6; 2001: 51.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 14.923297 then, 15.077574 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:38Z
+
+== 45 emissions_climate/coal-co2-share-us-coal-co2-share (scan-deep-fed28b9d315c, candidate coal_co2_share, region us_coal_co2_share)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/coal-co2-share-us-coal-co2-share.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/45/coal-co2-share-us-coal-co2-share.reproduce.py; sha256 equal: True
+table: eia_co2_state_annual: on disk yes, 21,514,077 bytes, file date 2026-10-21T21:47:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/coal-co2-share-us-coal-co2-share.csv: 22 rows, years 2001 to 2022, full years (full_year=1): 22; computed 2026-11-06T14:11:09Z; a table file written after it: no
+sentence (the list's): Coal's share of US energy-related CO2 was 19.2 percent of US energy CO2 in 2022, against 36.2 percent of US energy CO2 in 2001, the first year of the window the hunt read; the table holds the measure from 1970.
+the draft's .md states the same sentence: yes
+sentence's figures: 2022: 19.2; 2001: 36.2 (percent of US energy CO2)
+today's figures:    2022: 19.156949; 2001: 36.249130
+  at the sentence's precision today: 2022: 19.2; 2001: 36.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:38Z
+
+== 46 regions/gas-share-st-car-ng (scan-deep-7d8c7c828717, candidate gas_share, region st_car_ng)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/gas-share-st-car-ng.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/46/gas-share-st-car-ng.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/gas-share-st-car-ng.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:48Z; a table file written after it: yes
+sentence (the list's): Natural gas's share of the net generation of North and South Carolina (EIA's Carolinas region) was 32.4 percent in 2025, against 1.3 percent in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 32.4; 2001: 1.3 (percent)
+today's figures:    2025: 32.427984; 2001: 1.311592
+  at the sentence's precision today: 2025: 32.4; 2001: 1.3
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.1 s; 2026-12-07T00:36:38Z
+
+== 47 demand/seds-total-sd-tx (scan-deep-ee04ea02afb4, candidate seds_total, region sd_tx)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-total-sd-tx.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/47/seds-total-sd-tx.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-total-sd-tx.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:14Z; a table file written after it: no
+sentence (the list's): The total energy consumption of Texas was 14,537 TBtu in 2024, against 10,080 TBtu in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 14,537; 1990: 10,080 (TBtu)
+today's figures:    2024: 14536.890000; 1990: 10079.993000
+  at the sentence's precision today: 2024: 14,537; 1990: 10,080
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:38Z
+
+== 48 generation_pipeline/added-mw-add-solar-us (scan-deep-a222729a0c70, candidate added_mw, region add_solar_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/added-mw-add-solar-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/48/added-mw-add-solar-us.reproduce.py; sha256 equal: True
+table: eia860m_operating_generators: on disk yes, 11,310,585 bytes, file date 2026-12-06T17:31:35Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/added-mw-add-solar-us.csv: 16 rows, years 2010 to 2025, full years (full_year=1): 16; computed 2026-11-06T12:13:10Z; a table file written after it: yes
+sentence (the list's): The nameplate capacity of the solar photovoltaic units in the United States that entered service in the year and still operate was 29,709 MW in 2025, against 243 MW in 2010, the first year of the window the hunt read; the table holds the measure from 2001.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 29,709; 2010: 243 (MW)
+today's figures:    2025: 29709.200000; 2010: 242.600000
+  at the sentence's precision today: 2025: 29,709; 2010: 243
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:38Z
+
+== 49 other_us/renewable-share-us-renewable-share (scan-deep-03ee2f7ee6fd, candidate renewable_share, region us_renewable_share)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/renewable-share-us-renewable-share.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/49/renewable-share-us-renewable-share.reproduce.py; sha256 equal: True
+table: eia_primary_energy_monthly: on disk yes, 16,234,320 bytes, file date 2026-11-25T17:34:45Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/renewable-share-us-renewable-share.csv: 54 rows, years 1973 to 2026, full years (full_year=1): 53; computed 2026-11-06T14:15:27Z; a table file written after it: yes
+sentence (the list's): Renewables' share of US primary energy production was 8.6 percent of primary energy production in 2025, against 4.0 percent of primary energy production in 1973, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 8.6; 1973: 4.0 (percent of primary energy production)
+today's figures:    2025: 8.618382; 1973: 4.019065
+  at the sentence's precision today: 2025: 8.6; 1973: 4.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 9.044465 then, 8.940859 today
+  observations of the changed years: 2026: 7 then, 8 today
+a newer full year than the sentence's last: none; later years not full: 2026 (8 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:38Z
+
+== 50 gas/shale-share-us-shale (scan-deep-d6e14ebad25b, candidate shale_share, region us_shale)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/shale-share-us-shale.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/50/shale-share-us-shale.reproduce.py; sha256 equal: True
+table: eia_gas_production_state_monthly: on disk yes, 22,036,775 bytes, file date 2026-10-21T21:14:20Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/shale-share-us-shale.csv: 18 rows, years 2007 to 2024, full years (full_year=1): 18; computed 2026-11-06T12:02:12Z; a table file written after it: no
+sentence (the list's): Shale gas's share of US gross gas withdrawals was 76.5 percent of gross withdrawals in 2024, against 8.1 percent of gross withdrawals in 2007, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 76.5; 2007: 8.1 (percent of gross withdrawals)
+today's figures:    2024: 76.545041; 2007: 8.069148
+  at the sentence's precision today: 2024: 76.5; 2007: 8.1
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:38Z
+
+== 51 generation_pipeline/gas-share-state-ng-us (scan-deep-9c2774360dec, candidate gas_share, region state_ng_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/gas-share-state-ng-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/51/gas-share-state-ng-us.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/gas-share-state-ng-us.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:44:23Z; a table file written after it: yes
+sentence (the list's): Natural gas's share of net generation in the United States was 40.9 percent of net generation in 2025, against 17.1 percent of net generation in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 40.9; 2001: 17.1 (percent of net generation)
+today's figures:    2025: 40.926371; 2001: 17.104364
+  at the sentence's precision today: 2025: 40.9; 2001: 17.1
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 40.720203 then, 41.179973 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:38Z
+
+== 52 generation_pipeline/wind-share-state-wnd-sd (scan-deep-169f53d4acf2, candidate wind_share, region state_wnd_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/wind-share-state-wnd-sd.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/52/wind-share-state-wnd-sd.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/wind-share-state-wnd-sd.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:44:24Z; a table file written after it: yes
+sentence (the list's): Wind's share of net generation in South Dakota was 58.2 percent of net generation in 2025, against 0.0 percent of net generation in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 58.2; 2001: 0.0 (percent of net generation)
+today's figures:    2025: 58.209507; 2001: 0.011769
+  at the sentence's precision today: 2025: 58.2; 2001: 0.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 55.200106 then, 55.269072 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:39Z
+
+== 53 emissions_climate/power-co2-per-mwh-co2mwh-ia (scan-deep-cd77164267f1, candidate power_co2_per_mwh, region co2mwh_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/power-co2-per-mwh-co2mwh-ia.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/53/power-co2-per-mwh-co2mwh-ia.reproduce.py; sha256 equal: True
+table: eia_co2_state_annual: on disk yes, 21,514,077 bytes, file date 2026-10-21T21:47:55Z; run on the disk file itself
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/power-co2-per-mwh-co2mwh-ia.csv: 22 rows, years 2001 to 2022, full years (full_year=1): 22; computed 2026-11-06T14:11:09Z; a table file written after it: yes
+sentence (the list's): The power sector's CO2 per MWh generated in Iowa was 282 kg CO2 per MWh in 2022, against 895 kg CO2 per MWh in 2001, the first year this measure counts.
+the draft's .md states the same sentence: yes
+sentence's figures: 2022: 282; 2001: 895 (kg CO2 per MWh)
+today's figures:    2022: 281.778606; 2001: 895.259915
+  at the sentence's precision today: 2022: 282; 2001: 895
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.2 s; 2026-12-07T00:36:39Z
+
+== 54 queues_deals_datacenters/months-by-region-us-lbnl-months (scan-deep-3a40649cbec1, candidate months_by_region, region us_lbnl_months)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-region-us-lbnl-months.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/54/months-by-region-us-lbnl-months.reproduce.py; sha256 equal: True
+table: lbnl_interconnection_queue: on disk yes, 16,038,497 bytes, file date 2026-10-20T20:09:47Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-region-us-lbnl-months.csv: 20 rows, years 2005 to 2024, full years (full_year=1): 20; computed 2026-11-06T12:13:02Z; a table file written after it: no
+sentence (the list's): The median months from interconnection request to commercial operation in the United States was 62.8 months in 2024, against 17.6 months in 2005, the first year of the window the hunt read; the table holds the measure from 2000.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 62.8; 2005: 17.6 (months)
+today's figures:    2024: 62.751540; 2005: 17.626283
+  at the sentence's precision today: 2024: 62.8; 2005: 17.6
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: cannot tell: 2025, 60.829569 (from a variant with the window lifted, 296 rows; the script itself prints no year after 2024); later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2024, so its output cannot show a later year; a variant of the copy with the window lifted (it gives the script's own 20 years again) finds in the table: 2025: 60.829569 on 296 rows; of them 2025 pass the script's floor of ten rows a year
+time 0.2 s; 2026-12-07T00:36:39Z
+
+== 55 queues_deals_datacenters/months-by-type-us-type-wind-months (scan-deep-462f0003f4c4, candidate months_by_type, region us_type_wind_months)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-type-us-type-wind-months.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/55/months-by-type-us-type-wind-months.reproduce.py; sha256 equal: True
+table: lbnl_interconnection_queue: on disk yes, 16,038,497 bytes, file date 2026-10-20T20:09:47Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-type-us-type-wind-months.csv: 20 rows, years 2005 to 2024, full years (full_year=1): 20; computed 2026-11-06T12:19:11Z; a table file written after it: no
+sentence (the list's): The median months from interconnection request to commercial operation of wind projects in the United States was 81.1 months in 2024, against 21.1 months in 2005, the first year of the window the hunt read; the table holds the measure from 2003.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 81.1; 2005: 21.1 (months)
+today's figures:    2024: 81.117043; 2005: 21.092402
+  at the sentence's precision today: 2024: 81.1; 2005: 21.1
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: cannot tell: 2025, 85.322382 (from a variant with the window lifted, 43 rows; the script itself prints no year after 2024); later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2024, so its output cannot show a later year; a variant of the copy with the window lifted (it gives the script's own 20 years again) finds in the table: 2025: 85.322382 on 43 rows; of them 2025 pass the script's floor of ten rows a year
+time 0.2 s; 2026-12-07T00:36:40Z
+
+== 56 oil_products_world/net-imports-us-net-imports (scan-deep-10e0e2c5d386, candidate net_imports, region us_net_imports)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/net-imports-us-net-imports.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/56/net-imports-us-net-imports.reproduce.py; sha256 equal: True
+table: eia_net_imports_monthly: on disk yes, 29,035,462 bytes, file date 2026-10-24T11:22:32Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/net-imports-us-net-imports.csv: 17 rows, years 2010 to 2026, full years (full_year=1): 16; computed 2026-11-06T12:32:45Z; a table file written after it: no
+sentence (the list's): US net imports of crude oil and petroleum products were -2,850 thousand barrels a day in 2025, against 9,440 thousand barrels a day in 2010, the first year the ERW's table holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: -2,850; 2010: 9,440 (thousand barrels a day)
+today's figures:    2025: -2850.333333; 2010: 9439.916667
+  at the sentence's precision today: 2025: -2,850; 2010: 9,440
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:40Z
+
+== 57 other_us/util-industrial-u861-12341-ia (scan-deep-99bfc0c7e209, candidate util_industrial, region u861_12341_ia)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-industrial-u861-12341-ia.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/57/util-industrial-u861-12341-ia.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-industrial-u861-12341-ia.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:31Z; a table file written after it: no
+sentence (the list's): The retail electricity sales to industrial customers of MidAmerican Energy Co in IA were 19.38 TWh in 2025, against 12.18 TWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 19.38; 2017: 12.18 (TWh)
+today's figures:    2025: 19.377447; 2017: 12.181642
+  at the sentence's precision today: 2025: 19.38; 2017: 12.18
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:40Z
+
+== 58 gas/power-share-us-power-burn (scan-deep-7c1da7c0bbd9, candidate power_share, region us_power_burn)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/power-share-us-power-burn.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/58/power-share-us-power-burn.reproduce.py; sha256 equal: True
+table: gas_balance_weekly: on disk yes, 8,626,457 bytes, file date 2026-11-06T08:28:35Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/power-share-us-power-burn.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:02:12Z; a table file written after it: no
+sentence (the list's): The gas burned for power as a share of US gas consumption was 38.9 percent of consumption in 2025, against 24.0 percent of consumption in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 38.9; 2001: 24.0 (percent of consumption)
+today's figures:    2025: 38.949701; 2001: 24.022625
+  at the sentence's precision today: 2025: 38.9; 2001: 24.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:40Z
+
+== 59 emissions_climate/power-co2-us-power-co2 (scan-deep-13f51f12c4f5, candidate power_co2, region us_power_co2)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/power-co2-us-power-co2.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/59/power-co2-us-power-co2.reproduce.py; sha256 equal: True
+table: eia_co2_state_annual: on disk yes, 21,514,077 bytes, file date 2026-10-21T21:47:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/power-co2-us-power-co2.csv: 22 rows, years 2001 to 2022, full years (full_year=1): 22; computed 2026-11-06T14:11:54Z; a table file written after it: no
+sentence (the list's): The CO2 the US electric power sector emitted was 1,532.0 million tCO2 in 2022, against 2,258.7 million tCO2 in 2001, the first year of the window the hunt read; the table holds the measure from 1970.
+the draft's .md states the same sentence: yes
+sentence's figures: 2022: 1,532.0; 2001: 2,258.7 (million tCO2)
+today's figures:    2022: 1532.041064; 2001: 2258.660668
+  at the sentence's precision today: 2022: 1,532.0; 2001: 2,258.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:40Z
+
+== 60 oil_products_world/exp-crude-dest-xc-nnl (scan-deep-0342ef98178d, candidate exp_crude_dest, region xc_nnl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-crude-dest-xc-nnl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/60/exp-crude-dest-xc-nnl.reproduce.py; sha256 equal: True
+table: eia_petroleum_exports_by_destination: on disk yes, 48,688,174 bytes, file date 2026-10-23T05:35:42Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-crude-dest-xc-nnl.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:51:14Z; a table file written after it: no
+sentence (the list's): US crude oil exports to the Netherlands were 862 thousand barrels a day in 2025, against 92 thousand barrels a day in 2017, the first year with all twelve months listed.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 862; 2017: 92 (thousand barrels a day)
+today's figures:    2025: 862.082192; 2017: 92.186301
+  at the sentence's precision today: 2025: 862; 2017: 92
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:40Z
+
+== 61 other_us/util-total-u861-12341-ia (scan-deep-9aac7342018d, candidate util_total, region u861_12341_ia)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-total-u861-12341-ia.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/61/util-total-u861-12341-ia.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-total-u861-12341-ia.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:31Z; a table file written after it: no
+sentence (the list's): The retail electricity sales of MidAmerican Energy Co in IA were 30.81 TWh in 2025, against 22.37 TWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 30.81; 2017: 22.37 (TWh)
+today's figures:    2025: 30.810704; 2017: 22.365099
+  at the sentence's precision today: 2025: 30.81; 2017: 22.37
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:40Z
+
+== 62 tariffs_policy/res-price-res-price-hi (scan-deep-3e07973c5f92, candidate res_price, region res_price_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-price-res-price-hi.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/62/res-price-res-price-hi.reproduce.py; sha256 equal: True
+table: eia_retail_electricity_prices: on disk yes, 52,245,907 bytes, file date 2026-11-25T17:34:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-price-res-price-hi.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:22:27Z; a table file written after it: yes
+sentence (the list's): The average residential electricity price in Hawaii was 404.7 USD per MWh in 2025, against 163.4 USD per MWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 404.7; 2001: 163.4 (USD per MWh)
+today's figures:    2025: 404.750000; 2001: 163.358333
+  at the sentence's precision today: 2025: 404.8; 2001: 163.4
+  a tie in rounding, not a move: 2025 prints 404.750000 today (6 decimals), which rounds to 404.8; the draft's .csv holds 404.74999999999994, equal at 6 decimals, which rounds to the sentence's 404.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 464.425000 then, 466.500000 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.3 s; 2026-12-07T00:36:41Z
+
+== 63 oil_products_world/exp-product-xp-epllea (scan-deep-1622d4e19218, candidate exp_product, region xp_epllea)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-product-xp-epllea.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/63/exp-product-xp-epllea.reproduce.py; sha256 equal: True
+table: eia_petroleum_exports_by_destination: on disk yes, 48,688,174 bytes, file date 2026-10-23T05:35:42Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-product-xp-epllea.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-19T12:51:14Z; a table file written after it: no
+sentence (the list's): US exports of ethane were 577 thousand barrels a day in 2025, against 65 thousand barrels a day in 2015, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 577; 2015: 65 (thousand barrels a day)
+today's figures:    2025: 577.243836; 2015: 64.709589
+  at the sentence's precision today: 2025: 577; 2015: 65
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:41Z
+
+== 64 queues_deals_datacenters/months-by-region-pjm-lbnl-months (scan-deep-b087f09de0f6, candidate months_by_region, region pjm_lbnl_months)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-region-pjm-lbnl-months.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/64/months-by-region-pjm-lbnl-months.reproduce.py; sha256 equal: True
+table: lbnl_interconnection_queue: on disk yes, 16,038,497 bytes, file date 2026-10-20T20:09:47Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-region-pjm-lbnl-months.csv: 20 rows, years 2005 to 2024, full years (full_year=1): 20; computed 2026-11-06T12:13:03Z; a table file written after it: no
+sentence (the list's): The median months from interconnection request to commercial operation in PJM was 70.3 months in 2024, against 15.0 months in 2005, the first year of the window the hunt read; the table holds the measure from 2000.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 70.3; 2005: 15.0 (months)
+today's figures:    2024: 70.324435; 2005: 14.965092
+  at the sentence's precision today: 2024: 70.3; 2005: 15.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: cannot tell: 2025, 83.088296 (from a variant with the window lifted, 47 rows; the script itself prints no year after 2024); later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2024, so its output cannot show a later year; a variant of the copy with the window lifted (it gives the script's own 20 years again) finds in the table: 2025: 83.088296 on 47 rows; of them 2025 pass the script's floor of ten rows a year
+time 0.2 s; 2026-12-07T00:36:41Z
+
+== 65 oil_products_world/exp-product-xp-epc0 (scan-deep-ea98c36eb6c9, candidate exp_product, region xp_epc0)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-product-xp-epc0.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/65/exp-product-xp-epc0.reproduce.py; sha256 equal: True
+table: eia_petroleum_exports_by_destination: on disk yes, 48,688,174 bytes, file date 2026-10-23T05:35:42Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-product-xp-epc0.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-19T12:51:13Z; a table file written after it: no
+sentence (the list's): US exports of crude oil were 3,961 thousand barrels a day in 2025, against 465 thousand barrels a day in 2015, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 3,961; 2015: 465 (thousand barrels a day)
+today's figures:    2025: 3961.279452; 2015: 465.041096
+  at the sentence's precision today: 2025: 3,961; 2015: 465
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:41Z
+
+== 66 other_us/util-industrial-u861-15248-or (scan-deep-2712f475c08e, candidate util_industrial, region u861_15248_or)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-industrial-u861-15248-or.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/66/util-industrial-u861-15248-or.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-industrial-u861-15248-or.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:34Z; a table file written after it: no
+sentence (the list's): The retail electricity sales to industrial customers of Portland General Electric Co in OR were 5.98 TWh in 2025, against 3.00 TWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 5.98; 2017: 3.00 (TWh)
+today's figures:    2025: 5.975992; 2017: 3.000252
+  at the sentence's precision today: 2025: 5.98; 2017: 3.00
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:41Z
+
+== 67 other_us/util-commercial-u861-16572-az (scan-deep-077d3b859569, candidate util_commercial, region u861_16572_az)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-u861-16572-az.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/67/util-commercial-u861-16572-az.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-u861-16572-az.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:33Z; a table file written after it: no
+sentence (the list's): The retail electricity sales to commercial customers of Salt River Project in AZ were 14.70 TWh in 2025, against 11.54 TWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 14.70; 2017: 11.54 (TWh)
+today's figures:    2025: 14.700975; 2017: 11.544189
+  at the sentence's precision today: 2025: 14.70; 2017: 11.54
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:41Z
+
+== 68 oil_products_world/import-share-imp-ni (scan-deep-fea3cf0e9244, candidate import_share, region imp_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/import-share-imp-ni.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/68/import-share-imp-ni.reproduce.py; sha256 equal: True
+table: eia_crude_imports_by_country: on disk yes, 9,687,143 bytes, file date 2026-12-04T17:49:13Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/import-share-imp-ni.csv: 54 rows, years 1973 to 2026, full years (full_year=1): 53; computed 2026-11-06T12:32:45Z; a table file written after it: yes
+sentence (the list's): Nigeria's share of US crude oil imports was 2.2 percent of US crude imports in 2025, against 13.8 percent of US crude imports in 1973, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 2.2; 1973: 13.8 (percent of US crude imports)
+today's figures:    2025: 2.221712; 1973: 13.823333
+  at the sentence's precision today: 2025: 2.2; 1973: 13.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 0.987454 then, 1.051244 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:41Z
+
+== 69 emissions_climate/ghg-onshore-basin-ghgon-345 (scan-deep-8c7519b8ead3, candidate ghg_onshore_basin, region ghgon_345)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-onshore-basin-ghgon-345.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/69/ghg-onshore-basin-ghgon-345.reproduce.py; sha256 equal: True
+table: epa_ghgrp_facility_emissions: on disk yes, 23,903,495 bytes, file date 2026-10-23T20:36:07Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-onshore-basin-ghgon-345.csv: 9 rows, years 2015 to 2023, full years (full_year=1): 9; computed 2026-11-19T12:11:36Z; a table file written after it: no
+sentence (the list's): The sum of the emissions reported for onshore oil and gas production in the Arkoma Basin was 0.51 million t CO2e in 2023, against 3.20 million t CO2e in 2015, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 0.51; 2015: 3.20 (million t CO2e)
+today's figures:    2023: 0.507675; 2015: 3.201937
+  at the sentence's precision today: 2023: 0.51; 2015: 3.20
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:42Z
+
+== 70 markets_operations/coal-stocks-dec-cst-mi (scan-deep-23e2258c353e, candidate coal_stocks_dec, region cst_mi)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/coal-stocks-dec-cst-mi.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/70/coal-stocks-dec-cst-mi.reproduce.py; sha256 equal: True
+table: eia_power_fuel_stocks_monthly: on disk yes, 24,594,276 bytes, file date 2026-10-23T10:05:30Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/coal-stocks-dec-cst-mi.csv: 18 rows, years 2008 to 2025, full years (full_year=1): 18; computed 2026-11-19T12:24:26Z; a table file written after it: no
+sentence (the list's): The coal held by the power plants of Michigan at the end of December was 2.6 million short tons in 2025, against 7.7 million short tons in 2008, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 2.6; 2008: 7.7 (million short tons)
+today's figures:    2025: 2.554363; 2008: 7.673689
+  at the sentence's precision today: 2025: 2.6; 2008: 7.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:42Z
+
+== 71 emissions_climate/ghg-onshore-basin-ghgon-535 (scan-deep-6a3a0490c23b, candidate ghg_onshore_basin, region ghgon_535)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-onshore-basin-ghgon-535.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/71/ghg-onshore-basin-ghgon-535.reproduce.py; sha256 equal: True
+table: epa_ghgrp_facility_emissions: on disk yes, 23,903,495 bytes, file date 2026-10-23T20:36:07Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-onshore-basin-ghgon-535.csv: 9 rows, years 2015 to 2023, full years (full_year=1): 9; computed 2026-11-19T12:11:36Z; a table file written after it: no
+sentence (the list's): The sum of the emissions reported for onshore oil and gas production in the Green River Basin was 1.45 million t CO2e in 2023, against 3.21 million t CO2e in 2015, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 1.45; 2015: 3.21 (million t CO2e)
+today's figures:    2023: 1.445788; 2015: 3.209127
+  at the sentence's precision today: 2023: 1.45; 2015: 3.21
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:42Z
+
+== 72 oil_products_world/exp-crude-dest-xc-nks (scan-deep-8650698d9d92, candidate exp_crude_dest, region xc_nks)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-crude-dest-xc-nks.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/72/exp-crude-dest-xc-nks.reproduce.py; sha256 equal: True
+table: eia_petroleum_exports_by_destination: on disk yes, 48,688,174 bytes, file date 2026-10-23T05:35:42Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/exp-crude-dest-xc-nks.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:51:15Z; a table file written after it: no
+sentence (the list's): US crude oil exports to South Korea were 505 thousand barrels a day in 2025, against 56 thousand barrels a day in 2017, the first year with all twelve months listed.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 505; 2017: 56 (thousand barrels a day)
+today's figures:    2025: 504.791781; 2017: 55.594521
+  at the sentence's precision today: 2025: 505; 2017: 56
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:42Z
+
+== 73 other_us/util-total-u861-14063-ok (scan-deep-9c377fff3c22, candidate util_total, region u861_14063_ok)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-total-u861-14063-ok.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/73/util-total-u861-14063-ok.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-total-u861-14063-ok.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:32Z; a table file written after it: no
+sentence (the list's): The retail electricity sales of Oklahoma Gas & Electric Co in OK were 30.92 TWh in 2025, against 23.73 TWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 30.92; 2017: 23.73 (TWh)
+today's figures:    2025: 30.923512; 2017: 23.730041
+  at the sentence's precision today: 2025: 30.92; 2017: 23.73
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:42Z
+
+== 74 queues_deals_datacenters/months-by-type-us-type-solar-months (scan-deep-1e1ec3f4c6cf, candidate months_by_type, region us_type_solar_months)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-type-us-type-solar-months.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/74/months-by-type-us-type-solar-months.reproduce.py; sha256 equal: True
+table: lbnl_interconnection_queue: on disk yes, 16,038,497 bytes, file date 2026-10-20T20:09:47Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/months-by-type-us-type-solar-months.csv: 14 rows, years 2011 to 2024, full years (full_year=1): 14; computed 2026-11-06T12:19:12Z; a table file written after it: no
+sentence (the list's): The median months from interconnection request to commercial operation of solar projects in the United States was 69.8 months in 2024, against 22.2 months in 2011, the first year this measure counts.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 69.8; 2011: 22.2 (months)
+today's figures:    2024: 69.831622; 2011: 22.193018
+  at the sentence's precision today: 2024: 69.8; 2011: 22.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: cannot tell: 2025, 71.030801 (from a variant with the window lifted, 127 rows; the script itself prints no year after 2024); later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2024, so its output cannot show a later year; a variant of the copy with the window lifted (it gives the script's own 14 years again) finds in the table: 2025: 71.030801 on 127 rows; of them 2025 pass the script's floor of ten rows a year
+time 0.2 s; 2026-12-07T00:36:42Z
+
+== 75 emissions_climate/ghg-power-state-ghgpp-ky (scan-deep-b7ed08748e5b, candidate ghg_power_state, region ghgpp_ky)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-power-state-ghgpp-ky.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/75/ghg-power-state-ghgpp-ky.reproduce.py; sha256 equal: True
+table: epa_ghgrp_facility_emissions: on disk yes, 23,903,495 bytes, file date 2026-10-23T20:36:07Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-power-state-ghgpp-ky.csv: 9 rows, years 2015 to 2023, full years (full_year=1): 9; computed 2026-11-19T12:11:35Z; a table file written after it: no
+sentence (the list's): The sum of the direct emissions reported by the power plants of Kentucky that report to EPA was 50.4 million t CO2e in 2023, against 77.0 million t CO2e in 2015, the first year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 50.4; 2015: 77.0 (million t CO2e)
+today's figures:    2023: 50.388633; 2015: 76.956980
+  at the sentence's precision today: 2023: 50.4; 2015: 77.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:43Z
+
+== 76 emissions_climate/ghg-power-state-ghgpp-al (scan-deep-2380949dc720, candidate ghg_power_state, region ghgpp_al)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-power-state-ghgpp-al.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/76/ghg-power-state-ghgpp-al.reproduce.py; sha256 equal: True
+table: epa_ghgrp_facility_emissions: on disk yes, 23,903,495 bytes, file date 2026-10-23T20:36:07Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/ghg-power-state-ghgpp-al.csv: 9 rows, years 2015 to 2023, full years (full_year=1): 9; computed 2026-11-19T12:11:35Z; a table file written after it: no
+sentence (the list's): The sum of the direct emissions reported by the power plants of Alabama that report to EPA was 45.4 million t CO2e in 2023, against 66.9 million t CO2e in 2015, the first year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 45.4; 2015: 66.9 (million t CO2e)
+today's figures:    2023: 45.383180; 2015: 66.879832
+  at the sentence's precision today: 2023: 45.4; 2015: 66.9
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:43Z
+
+== 77 prices/residential-markup-state-res-ca (scan-deep-36df813be89c, candidate residential_markup, region state_res_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/residential-markup-state-res-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/77/residential-markup-state-res-ca.reproduce.py; sha256 equal: True
+table: eia_gas_prices_state_monthly: on disk yes, 34,934,601 bytes, file date 2026-10-21T20:17:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/residential-markup-state-res-ca.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 24; computed 2026-11-06T11:29:29Z; a table file written after it: no
+sentence (the list's): The mean residential gas price in California above its citygate price was 15.51 USD per Mcf in 2024, against 3.96 USD per Mcf in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 15.51; 2001: 3.96 (USD per Mcf)
+today's figures:    2024: 15.507500; 2001: 3.958333
+  at the sentence's precision today: 2024: 15.51; 2001: 3.96
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2025 (9 observations); 2026 (5 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:43Z
+
+== 78 tariffs_policy/res-over-ind-res-ind-gap-us (scan-deep-45a2cdbdc53c, candidate res_over_ind, region res_ind_gap_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-over-ind-res-ind-gap-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/78/res-over-ind-res-ind-gap-us.reproduce.py; sha256 equal: True
+table: eia_retail_electricity_prices: on disk yes, 52,245,907 bytes, file date 2026-11-25T17:34:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-over-ind-res-ind-gap-us.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:22:27Z; a table file written after it: yes
+sentence (the list's): The residential electricity price in the United States above the industrial price was 87.7 USD per MWh in 2025, against 35.4 USD per MWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 87.7; 2001: 35.4 (USD per MWh)
+today's figures:    2025: 87.700000; 2001: 35.425000
+  at the sentence's precision today: 2025: 87.7; 2001: 35.4
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 91.475000 then, 90.922222 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.3 s; 2026-12-07T00:36:43Z
+
+== 79 queues_deals_datacenters/hosting-revenue-us-rev518 (scan-deep-14b8c3d3809e, candidate hosting_revenue, region us_rev518)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-revenue-us-rev518.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/79/hosting-revenue-us-rev518.reproduce.py; sha256 equal: True
+table: census_qss_utilities_hosting_quarterly: on disk yes, 194,780 bytes, file date 2026-10-24T04:51:58Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-revenue-us-rev518.csv: 22 rows, years 2003 to 2024, full years (full_year=1): 21; computed 2026-11-06T12:16:30Z; a table file written after it: no
+sentence (the list's): The revenue of US data processing and hosting firms (NAICS 518) was 374.9 USD billion in 2024, against 55.4 USD billion in 2004, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 374.9; 2004: 55.4 (USD billion)
+today's figures:    2024: 374.936000; 2004: 55.394000
+  at the sentence's precision today: 2024: 374.9; 2004: 55.4
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: at least 90 percent of the fullest year's observations (4 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:43Z
+
+== 80 oil_products_world/gulf-leases-gulf (scan-deep-4bada312e541, candidate gulf_leases, region gulf)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/gulf-leases-gulf.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/80/gulf-leases-gulf.reproduce.py; sha256 equal: True
+table: boem_ogor_lease_production_monthly: on disk yes, 244,601,488 bytes, file date 2026-10-22T02:50:50Z; run on extract boem_ogor_lease_production_monthly__d9_cols4.csv (rows passing no filter: every row; columns ['entity', 'variable', 'ts_utc', 'value'])
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/gulf-leases-gulf.csv: 31 rows, years 1996 to 2026, full years (full_year=1): 30; computed 2026-11-19T13:17:39Z; a table file written after it: no
+sentence (the list's): The count of the Gulf of America's federal offshore leases that produced any oil or gas was 526 leases in 2025, against 1,752 leases in 1996, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 526; 1996: 1,752 (leases)
+today's figures:    2025: 526.000000; 1996: 1752.000000
+  at the sentence's precision today: 2025: 526; 1996: 1,752
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (6 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.8 s; 2026-12-07T00:36:44Z
+
+== 81 prices/residential-markup-state-res-vt (scan-deep-434f65fce867, candidate residential_markup, region state_res_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/residential-markup-state-res-vt.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/81/residential-markup-state-res-vt.reproduce.py; sha256 equal: True
+table: eia_gas_prices_state_monthly: on disk yes, 34,934,601 bytes, file date 2026-10-21T20:17:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/residential-markup-state-res-vt.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:29:29Z; a table file written after it: no
+sentence (the list's): The mean residential gas price in Vermont above its citygate price was 16.98 USD per Mcf in 2025, against 6.54 USD per Mcf in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 16.98; 2001: 6.54 (USD per Mcf)
+today's figures:    2025: 16.980000; 2001: 6.545000
+  at the sentence's precision today: 2025: 16.98; 2001: 6.54
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:44Z
+
+== 82 generation_pipeline/turbine-kw-us-turbine-kw (scan-deep-ca16b8ec9d96, candidate turbine_kw, region us_turbine_kw)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/turbine-kw-us-turbine-kw.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/82/turbine-kw-us-turbine-kw.reproduce.py; sha256 equal: True
+table: uswtdb_wind_turbines: on disk yes, 26,057,623 bytes, file date 2026-10-21T18:33:45Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/turbine-kw-us-turbine-kw.csv: 21 rows, years 2005 to 2025, full years (full_year=1): 21; computed 2026-11-06T12:13:12Z; a table file written after it: no
+sentence (the list's): The mean rated capacity of the US onshore wind turbines of the year's projects was 3,804 kW in 2025, against 1,512 kW in 2005, the first year of the window the hunt read; the table holds the measure from 1982.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 3,804; 2005: 1,512 (kW)
+today's figures:    2025: 3804.358172; 2005: 1512.371506
+  at the sentence's precision today: 2025: 3,804; 2005: 1,512
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2025, the last full calendar year: no later year can be full yet
+time 0.4 s; 2026-12-07T00:36:45Z
+
+== 83 tariffs_policy/res-over-ind-res-ind-gap-mi (scan-deep-25c23e4885ff, candidate res_over_ind, region res_ind_gap_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-over-ind-res-ind-gap-mi.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/83/res-over-ind-res-ind-gap-mi.reproduce.py; sha256 equal: True
+table: eia_retail_electricity_prices: on disk yes, 52,245,907 bytes, file date 2026-11-25T17:34:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/res-over-ind-res-ind-gap-mi.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:22:28Z; a table file written after it: yes
+sentence (the list's): The residential electricity price in Michigan above the industrial price was 115.2 USD per MWh in 2025, against 31.4 USD per MWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 115.2; 2001: 31.4 (USD per MWh)
+today's figures:    2025: 115.191667; 2001: 31.425000
+  at the sentence's precision today: 2025: 115.2; 2001: 31.4
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 123.537500 then, 125.077778 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.3 s; 2026-12-07T00:36:45Z
+
+== 84 prices/industrial-vs-citygate-state-ind-ca (scan-deep-9305cfa9e8d7, candidate industrial_vs_citygate, region state_ind_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/industrial-vs-citygate-state-ind-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/84/industrial-vs-citygate-state-ind-ca.reproduce.py; sha256 equal: True
+table: eia_gas_prices_state_monthly: on disk yes, 34,934,601 bytes, file date 2026-10-21T20:17:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/industrial-vs-citygate-state-ind-ca.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 24; computed 2026-11-06T11:29:29Z; a table file written after it: no
+sentence (the list's): The mean industrial gas price in California against the state's citygate price was 7.85 USD per Mcf in 2024, against 0.47 USD per Mcf in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 7.85; 2001: 0.47 (USD per Mcf)
+today's figures:    2024: 7.854167; 2001: 0.470833
+  at the sentence's precision today: 2024: 7.85; 2001: 0.47
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2025 (9 observations); 2026 (6 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:45Z
+
+== 85 prices/industrial-vs-citygate-state-ind-mi (scan-deep-71847f516518, candidate industrial_vs_citygate, region state_ind_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/industrial-vs-citygate-state-ind-mi.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/85/industrial-vs-citygate-state-ind-mi.reproduce.py; sha256 equal: True
+table: eia_gas_prices_state_monthly: on disk yes, 34,934,601 bytes, file date 2026-10-21T20:17:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/industrial-vs-citygate-state-ind-mi.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:29:29Z; a table file written after it: no
+sentence (the list's): The mean industrial gas price in Michigan against the state's citygate price was 4.56 USD per Mcf in 2025, against 0.95 USD per Mcf in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 4.56; 2001: 0.95 (USD per Mcf)
+today's figures:    2025: 4.563333; 2001: 0.947500
+  at the sentence's precision today: 2025: 4.56; 2001: 0.95
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (6 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:45Z
+
+== 86 generation_pipeline/turbine-rotor-us-turbine-rotor (scan-deep-4dd4f313b2f6, candidate turbine_rotor, region us_turbine_rotor)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/turbine-rotor-us-turbine-rotor.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/86/turbine-rotor-us-turbine-rotor.reproduce.py; sha256 equal: True
+table: uswtdb_wind_turbines: on disk yes, 26,057,623 bytes, file date 2026-10-21T18:33:45Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/turbine-rotor-us-turbine-rotor.csv: 21 rows, years 2005 to 2025, full years (full_year=1): 21; computed 2026-11-06T12:13:12Z; a table file written after it: no
+sentence (the list's): The mean rotor diameter of the US onshore wind turbines of the year's projects was 141.0 m in 2025, against 80.6 m in 2005, the first year of the window the hunt read; the table holds the measure from 1984.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 141.0; 2005: 80.6 (m)
+today's figures:    2025: 141.006826; 2005: 80.618231
+  at the sentence's precision today: 2025: 141.0; 2005: 80.6
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2025, the last full calendar year: no later year can be full yet
+time 0.4 s; 2026-12-07T00:36:46Z
+
+== 87 gas/flared-share-flare-la (scan-deep-4631e32a866a, candidate flared_share, region flare_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/flared-share-flare-la.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/87/flared-share-flare-la.reproduce.py; sha256 equal: True
+table: eia_gas_production_state_monthly: on disk yes, 22,036,775 bytes, file date 2026-10-21T21:14:20Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/flared-share-flare-la.csv: 24 rows, years 2001 to 2024, full years (full_year=1): 24; computed 2026-11-06T12:02:14Z; a table file written after it: no
+sentence (the list's): The share of Louisiana's gross gas withdrawals vented or flared was 0.05 percent of gross withdrawals in 2024, against 0.77 percent of gross withdrawals in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 0.05; 2001: 0.77 (percent of gross withdrawals)
+today's figures:    2024: 0.051088; 2001: 0.770657
+  at the sentence's precision today: 2024: 0.05; 2001: 0.77
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:46Z
+
+== 88 oil_products_world/pump-over-spot-us-pump-spot (scan-deep-4ec5d417fc01, candidate pump_over_spot, region us_pump_spot)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/pump-over-spot-us-pump-spot.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/88/pump-over-spot-us-pump-spot.reproduce.py; sha256 equal: True
+table: eia_retail_fuel_prices: on disk yes, 2,728,354 bytes, file date 2026-12-02T17:32:17Z; run on the disk file itself
+table: eia_product_spot_prices: on disk yes, 58,993,345 bytes, file date 2026-12-04T17:49:52Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/pump-over-spot-us-pump-spot.csv: 37 rows, years 1990 to 2026, full years (full_year=1): 35; computed 2026-11-06T12:32:46Z; a table file written after it: yes
+sentence (the list's): The mean US retail price of regular gasoline above the Gulf Coast spot price was 1.080 USD per gallon in 2025, against 0.462 USD per gallon in 1991, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 1.080; 1991: 0.462 (USD per gallon)
+today's figures:    2025: 1.080384; 1991: 0.462322
+  at the sentence's precision today: 2025: 1.080; 1991: 0.462
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 0.830171 then, 0.862141 today
+  observations of the changed years: 2026: 44 then, 48 today
+a newer full year than the sentence's last: none; later years not full: 2026 (48 observations); the rule: at least 90 percent of the fullest year's observations (53 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:46Z
+
+== 89 generation_pipeline/res-pv-price-tts-res-ma (scan-deep-1684caf0fa14, candidate res_pv_price, region tts_res_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/res-pv-price-tts-res-ma.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/89/res-pv-price-tts-res-ma.reproduce.py; sha256 equal: True
+table: lbnl_tracking_the_sun: on disk yes, 2,497,613 bytes, file date 2026-10-23T18:53:26Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/res-pv-price-tts-res-ma.csv: 15 rows, years 2009 to 2023, full years (full_year=1): 15; computed 2026-11-06T12:13:12Z; a table file written after it: no
+sentence (the list's): The median installed price of residential systems in Massachusetts was 3,916 USD per kW DC in 2023, against 8,025 USD per kW DC in 2009, the first year this measure counts.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 3,916; 2009: 8,025 (USD per kW DC)
+today's figures:    2023: 3916.317332; 2009: 8024.953373
+  at the sentence's precision today: 2023: 3,916; 2009: 8,025
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:46Z
+
+== 90 demand/seds-renew-share-sd-sd (scan-deep-fdffa4fe6232, candidate seds_renew_share, region sd_sd)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-renew-share-sd-sd.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/90/seds-renew-share-sd-sd.reproduce.py; sha256 equal: True
+table: eia_seds_state_energy: on disk yes, 57,226,601 bytes, file date 2026-10-21T21:54:15Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/demand/seds-renew-share-sd-sd.csv: 35 rows, years 1990 to 2024, full years (full_year=1): 35; computed 2026-11-19T12:27:18Z; a table file written after it: no
+sentence (the list's): Renewable energy's share of the total energy consumption of South Dakota was 40.7 percent in 2024, against 8.7 percent in 1990, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 40.7; 1990: 8.7 (percent)
+today's figures:    2024: 40.691958; 1990: 8.721320
+  at the sentence's precision today: 2024: 40.7; 1990: 8.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.2 s; 2026-12-07T00:36:46Z
+
+== 91 other_us/dcfast-ports-dcfast-us (scan-deep-7f8c9d720532, candidate dcfast_ports, region dcfast_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/dcfast-ports-dcfast-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/91/dcfast-ports-dcfast-us.reproduce.py; sha256 equal: True
+table: afdc_ev_charging_state_annual: on disk yes, 759,428 bytes, file date 2026-10-24T00:02:46Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/dcfast-ports-dcfast-us.csv: 12 rows, years 2014 to 2025, full years (full_year=1): 12; computed 2026-11-06T14:15:27Z; a table file written after it: no
+sentence (the list's): The count of public DC fast charging ports in the United States was 68,599 ports in 2025, against 1,494 ports in 2014, the first year the ERW's table holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 68,599; 2014: 1,494 (ports)
+today's figures:    2025: 68599.000000; 2014: 1494.000000
+  at the sentence's precision today: 2025: 68,599; 2014: 1,494
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:46Z
+
+== 92 gas/state-power-share-burn-pa (scan-deep-776d5abbc30d, candidate state_power_share, region burn_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/state-power-share-burn-pa.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/92/state-power-share-burn-pa.reproduce.py; sha256 equal: True
+table: eia_gas_consumption_state_monthly: on disk yes, 30,329,537 bytes, file date 2026-10-21T20:22:20Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/gas/state-power-share-burn-pa.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T12:02:13Z; a table file written after it: no
+sentence (the list's): The share of Pennsylvania's delivered gas that went to power plants was 61.6 percent of delivered gas in 2025, against 3.8 percent of delivered gas in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 61.6; 2001: 3.8 (percent of delivered gas)
+today's figures:    2025: 61.639880; 2001: 3.799874
+  at the sentence's precision today: 2025: 61.6; 2001: 3.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.2 s; 2026-12-07T00:36:47Z
+
+== 93 oil_products_world/refining-capacity-us-refining-capacity (scan-deep-5166e2ebeea5, candidate refining_capacity, region us_refining_capacity)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/refining-capacity-us-refining-capacity.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/93/refining-capacity-us-refining-capacity.reproduce.py; sha256 equal: True
+table: eia_refinery_utilization_monthly: on disk yes, 18,190,151 bytes, file date 2026-10-24T07:46:55Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/refining-capacity-us-refining-capacity.csv: 42 rows, years 1985 to 2026, full years (full_year=1): 41; computed 2026-11-06T12:35:13Z; a table file written after it: no
+sentence (the list's): US operable crude oil distillation capacity was 18,181 thousand barrels a day in 2025, against 15,671 thousand barrels a day in 1985, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 18,181; 1985: 15,671 (thousand barrels a day)
+today's figures:    2025: 18181.000000; 1985: 15670.750000
+  at the sentence's precision today: 2025: 18,181; 1985: 15,671
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 94 generation_pipeline/small-solar-ratio-state-dpv-ma (scan-deep-bb58cb4d30cb, candidate small_solar_ratio, region state_dpv_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/small-solar-ratio-state-dpv-ma.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/94/small-solar-ratio-state-dpv-ma.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/small-solar-ratio-state-dpv-ma.csv: 13 rows, years 2014 to 2026, full years (full_year=1): 12; computed 2026-11-06T11:44:26Z; a table file written after it: yes
+sentence (the list's): EIA's estimate of small-scale solar generation in Massachusetts, as a percent of the state's net generation, was 18.7 percent of net generation in 2025, against 2.0 percent of net generation in 2014, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 18.7; 2014: 2.0 (percent of net generation)
+today's figures:    2025: 18.712054; 2014: 2.008968
+  at the sentence's precision today: 2025: 18.7; 2014: 2.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 25.571442 then, 26.246655 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 95 tariffs_policy/net-metered-nem-us (scan-deep-8b410b7a1fb4, candidate net_metered, region nem_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/net-metered-nem-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/95/net-metered-nem-us.reproduce.py; sha256 equal: True
+table: eia_net_metering_state_annual: on disk yes, 6,076,735 bytes, file date 2026-10-21T21:48:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/net-metered-nem-us.csv: 12 rows, years 2013 to 2024, full years (full_year=1): 12; computed 2026-11-06T12:22:27Z; a table file written after it: no
+sentence (the list's): The net-metered capacity in the United States was 55,809 MW in 2024, against 5,462 MW in 2013, the first year EIA's net metering table holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 55,809; 2013: 5,462 (MW)
+today's figures:    2024: 55808.760000; 2013: 5461.602000
+  at the sentence's precision today: 2024: 55,809; 2013: 5,462
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 96 generation_pipeline/small-solar-ratio-state-dpv-us (scan-deep-270472592e21, candidate small_solar_ratio, region state_dpv_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/small-solar-ratio-state-dpv-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/96/small-solar-ratio-state-dpv-us.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/small-solar-ratio-state-dpv-us.csv: 13 rows, years 2014 to 2026, full years (full_year=1): 12; computed 2026-11-06T11:44:25Z; a table file written after it: yes
+sentence (the list's): EIA's estimate of small-scale solar generation in the United States, as a percent of the state's net generation, was 2.1 percent of net generation in 2025, against 0.3 percent of net generation in 2014, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 2.1; 2014: 0.3 (percent of net generation)
+today's figures:    2025: 2.102598; 2014: 0.274398
+  at the sentence's precision today: 2025: 2.1; 2014: 0.3
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 2.400356 then, 2.394767 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 97 queues_deals_datacenters/hosting-jobs-jobs518-ca (scan-deep-4b922e23058f, candidate hosting_jobs, region jobs518_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-jobs-jobs518-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/97/hosting-jobs-jobs518-ca.reproduce.py; sha256 equal: True
+table: census_cbp_hosting_annual: on disk yes, 423,065 bytes, file date 2026-10-24T00:26:43Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-jobs-jobs518-ca.csv: 12 rows, years 2012 to 2023, full years (full_year=1): 12; computed 2026-11-06T12:16:30Z; a table file written after it: no
+sentence (the list's): The mid-March employment of data processing and hosting establishments in California was 123,859 employees in 2023, against 70,508 employees in 2012, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 123,859; 2012: 70,508 (employees)
+today's figures:    2023: 123859.000000; 2012: 70508.000000
+  at the sentence's precision today: 2023: 123,859; 2012: 70,508
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 98 other_us/dcfast-ports-dcfast-ca (scan-deep-e38ab51241fa, candidate dcfast_ports, region dcfast_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/dcfast-ports-dcfast-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/98/dcfast-ports-dcfast-ca.reproduce.py; sha256 equal: True
+table: afdc_ev_charging_state_annual: on disk yes, 759,428 bytes, file date 2026-10-24T00:02:46Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/dcfast-ports-dcfast-ca.csv: 12 rows, years 2014 to 2025, full years (full_year=1): 12; computed 2026-11-06T14:15:28Z; a table file written after it: no
+sentence (the list's): The count of public DC fast charging ports in California was 17,344 ports in 2025, against 381 ports in 2014, the first year the ERW's table holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 17,344; 2014: 381 (ports)
+today's figures:    2025: 17344.000000; 2014: 381.000000
+  at the sentence's precision today: 2025: 17,344; 2014: 381
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 99 tariffs_policy/net-metered-nem-ca (scan-deep-1902482e45f7, candidate net_metered, region nem_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/net-metered-nem-ca.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/99/net-metered-nem-ca.reproduce.py; sha256 equal: True
+table: eia_net_metering_state_annual: on disk yes, 6,076,735 bytes, file date 2026-10-21T21:48:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/tariffs_policy/net-metered-nem-ca.csv: 12 rows, years 2013 to 2024, full years (full_year=1): 12; computed 2026-11-06T12:22:28Z; a table file written after it: no
+sentence (the list's): The net-metered capacity in California was 18,822 MW in 2024, against 2,125 MW in 2013, the first year EIA's net metering table holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 18,822; 2013: 2,125 (MW)
+today's figures:    2024: 18822.433000; 2013: 2125.309000
+  at the sentence's precision today: 2024: 18,822; 2013: 2,125
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 100 generation_pipeline/hydro-share-state-hyc-id (scan-deep-5b3aa3ba26bb, candidate hydro_share, region state_hyc_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/hydro-share-state-hyc-id.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/100/hydro-share-state-hyc-id.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/hydro-share-state-hyc-id.csv: 26 rows, years 2001 to 2026, full years (full_year=1): 25; computed 2026-11-06T11:50:08Z; a table file written after it: yes
+sentence (the list's): Conventional hydro's share of net generation in Idaho was 43.6 percent of net generation in 2025, against 77.3 percent of net generation in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 43.6; 2001: 77.3 (percent of net generation)
+today's figures:    2025: 43.630824; 2001: 77.277970
+  at the sentence's precision today: 2025: 43.6; 2001: 77.3
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 48.581433 then, 47.051473 today
+  observations of the changed years: 2026: 8 then, 9 today
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 101 queues_deals_datacenters/hosting-jobs-jobs518-us (scan-deep-5ef3c6f444d9, candidate hosting_jobs, region jobs518_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-jobs-jobs518-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/101/hosting-jobs-jobs518-us.reproduce.py; sha256 equal: True
+table: census_cbp_hosting_annual: on disk yes, 423,065 bytes, file date 2026-10-24T00:26:43Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-jobs-jobs518-us.csv: 12 rows, years 2012 to 2023, full years (full_year=1): 12; computed 2026-11-06T12:16:29Z; a table file written after it: no
+sentence (the list's): The mid-March employment of data processing and hosting establishments in the United States was 629,527 employees in 2023, against 433,438 employees in 2012, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 629,527; 2012: 433,438 (employees)
+today's figures:    2023: 629527.000000; 2012: 433438.000000
+  at the sentence's precision today: 2023: 629,527; 2012: 433,438
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 102 other_us/util-commercial-price-u861-13756-in (scan-deep-7ea1d0afa8f1, candidate util_commercial_price, region u861_13756_in)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-price-u861-13756-in.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/102/util-commercial-price-u861-13756-in.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-price-u861-13756-in.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:34Z; a table file written after it: no
+sentence (the list's): The average price of electricity to commercial customers of Northern Indiana Pub Serv Co in IN (revenue over sales, nominal) was 192.4 USD per MWh in 2025, against 132.6 USD per MWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 192.4; 2017: 132.6 (USD per MWh)
+today's figures:    2025: 192.434090; 2017: 132.603805
+  at the sentence's precision today: 2025: 192.4; 2017: 132.6
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 103 other_us/util-commercial-price-u861-15500-wa (scan-deep-78d7e812ebe9, candidate util_commercial_price, region u861_15500_wa)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-price-u861-15500-wa.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/103/util-commercial-price-u861-15500-wa.reproduce.py; sha256 equal: True
+table: eia861m_utility_sales_monthly: on disk yes, 261,855,951 bytes, file date 2026-10-23T00:18:39Z; run on extract eia861m_utility_sales_monthly__d9_six_utilities.csv (rows passing {'entity': ['eia861m:12341:IA', 'eia861m:15248:OR', 'eia861m:16572:AZ', 'eia861m:14063:OK', 'eia861m:13756:IN', 'eia861m:15500:WA']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/other_us/util-commercial-price-u861-15500-wa.csv: 10 rows, years 2017 to 2026, full years (full_year=1): 9; computed 2026-11-19T12:15:34Z; a table file written after it: no
+sentence (the list's): The average price of electricity to commercial customers of Puget Sound Energy Inc in WA (revenue over sales, nominal) was 156.6 USD per MWh in 2025, against 99.4 USD per MWh in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 156.6; 2017: 99.4 (USD per MWh)
+today's figures:    2025: 156.619106; 2017: 99.435435
+  at the sentence's precision today: 2025: 156.6; 2017: 99.4
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (7 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.0 s; 2026-12-07T00:36:47Z
+
+== 104 coal_uranium_metals/underground-share-us-underground (scan-deep-df7d4d19e204, candidate underground_share, region us_underground)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/underground-share-us-underground.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/104/underground-share-us-underground.reproduce.py; sha256 equal: True
+table: eia_coal_production_annual: on disk yes, 7,812,825 bytes, file date 2026-10-22T10:51:48Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/underground-share-us-underground.csv: 24 rows, years 2001 to 2024, full years (full_year=1): 24; computed 2026-11-06T14:08:47Z; a table file written after it: no
+sentence (the list's): The share of US coal mined underground was 40.2 percent of US coal production in 2024, against 33.8 percent of US coal production in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 40.2; 2001: 33.8 (percent of US coal production)
+today's figures:    2024: 40.224634; 2001: 33.752825
+  at the sentence's precision today: 2024: 40.2; 2001: 33.8
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 105 world_power/eu-share-solar-eu-nl (scan-deep-22f4fef1531f, candidate eu_share_solar, region eu_nl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-solar-eu-nl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/105/eu-share-solar-eu-nl.reproduce.py; sha256 equal: True
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-solar-eu-nl.csv: 9 rows, years 2017 to 2025, full years (full_year=1): 9; computed 2026-11-19T13:14:46Z; a table file written after it: no
+sentence (the list's): The share of solar in the net electricity production of the Netherlands was 19.4 percent in 2025, against 1.7 percent in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 19.4; 2017: 1.7 (percent)
+today's figures:    2025: 19.367247; 2017: 1.683988
+  at the sentence's precision today: 2025: 19.4; 2017: 1.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 106 generation_pipeline/coal-heat-rate-hr-coal-us (scan-deep-86882524bc40, candidate coal_heat_rate, region hr_coal_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/coal-heat-rate-hr-coal-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/106/coal-heat-rate-hr-coal-us.reproduce.py; sha256 equal: True
+table: eia923_plant_fuel_annual: on disk yes, 314,569,651 bytes, file date 2026-10-21T21:13:15Z; run on extract eia923_plant_fuel_annual__d9_coal.csv (rows passing {'entity#part2': ['BIT', 'SUB', 'LIG', 'RC', 'WC', 'ANT', 'SC']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/generation_pipeline/coal-heat-rate-hr-coal-us.csv: 24 rows, years 2001 to 2024, full years (full_year=1): 24; computed 2026-11-06T11:50:08Z; a table file written after it: no
+sentence (the list's): The coal-fired fleet's fuel per MWh in the United States was 11.02 MMBtu per MWh in 2024, against 10.63 MMBtu per MWh in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 11.02; 2001: 10.63 (MMBtu per MWh)
+today's figures:    2024: 11.019346; 2001: 10.626453
+  at the sentence's precision today: 2024: 11.02; 2001: 10.63
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 107 world_power/eu-share-coal-eu-pl (scan-deep-5d609057f264, candidate eu_share_coal, region eu_pl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-coal-eu-pl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/107/eu-share-coal-eu-pl.reproduce.py; sha256 equal: True
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-coal-eu-pl.csv: 9 rows, years 2017 to 2025, full years (full_year=1): 9; computed 2026-11-19T13:14:45Z; a table file written after it: no
+sentence (the list's): The share of coal and manufactured gases in the net electricity production of Poland was 51.1 percent in 2025, against 78.2 percent in 2017, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 51.1; 2017: 78.2 (percent)
+today's figures:    2025: 51.079679; 2017: 78.242721
+  at the sentence's precision today: 2025: 51.1; 2017: 78.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.1 s; 2026-12-07T00:36:47Z
+
+== 108 world_power/eu-share-wind-eu-nl (scan-deep-24a5e99510de, candidate eu_share_wind, region eu_nl)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-wind-eu-nl.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/108/eu-share-wind-eu-nl.reproduce.py; sha256 equal: True
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-wind-eu-nl.csv: 10 rows, years 2016 to 2025, full years (full_year=1): 10; computed 2026-11-19T13:14:46Z; a table file written after it: no
+sentence (the list's): The share of wind in the net electricity production of the Netherlands was 24.3 percent in 2025, against 7.2 percent in 2016, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 24.3; 2016: 7.2 (percent)
+today's figures:    2025: 24.313723; 2016: 7.158442
+  at the sentence's precision today: 2025: 24.3; 2016: 7.2
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.2 s; 2026-12-07T00:36:48Z
+
+== 109 world_power/eu-share-wind-eu-eu27-2020 (scan-deep-d3e40795ebab, candidate eu_share_wind, region eu_eu27_2020)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-wind-eu-eu27-2020.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/109/eu-share-wind-eu-eu27-2020.reproduce.py; sha256 equal: True
+table: eurostat_electricity_monthly: on disk yes, 37,928,838 bytes, file date 2026-10-24T02:13:38Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/world_power/eu-share-wind-eu-eu27-2020.csv: 10 rows, years 2016 to 2025, full years (full_year=1): 10; computed 2026-11-19T13:14:44Z; a table file written after it: no
+sentence (the list's): The share of wind in the net electricity production of the European Union (27) was 17.7 percent in 2025, against 10.0 percent in 2016, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 17.7; 2016: 10.0 (percent)
+today's figures:    2025: 17.739489; 2016: 10.001020
+  at the sentence's precision today: 2025: 17.7; 2016: 10.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.2 s; 2026-12-07T00:36:48Z
+
+== 110 oil_products_world/jet-crack-crack-jet (scan-deep-bb200e252fa1, candidate jet_crack, region crack_jet)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/jet-crack-crack-jet.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/110/jet-crack-crack-jet.reproduce.py; sha256 equal: True
+table: eia_product_spot_prices: on disk yes, 58,993,345 bytes, file date 2026-12-04T17:49:52Z; run on the disk file itself
+table: eia_fuel_spot_prices: on disk yes, 9,148,187 bytes, file date 2026-12-04T17:49:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/jet-crack-crack-jet.csv: 37 rows, years 1990 to 2026, full years (full_year=1): 35; computed 2026-11-06T12:32:46Z; a table file written after it: yes
+sentence (the list's): The mean spread of Gulf Coast jet fuel over WTI crude was 23.40 USD per barrel in 2025, against 3.99 USD per barrel in 1991, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 23.40; 1991: 3.99 (USD per barrel)
+today's figures:    2025: 23.399218; 1991: 3.990531
+  at the sentence's precision today: 2025: 23.40; 1991: 3.99
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 60.597251 then, 61.295052 today
+  observations of the changed years: 2026: 211 then, 230 today
+a newer full year than the sentence's last: none; later years not full: 2026 (230 observations); the rule: at least 90 percent of the fullest year's observations (257 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.3 s; 2026-12-07T00:36:48Z
+
+== 111 queues_deals_datacenters/request-size-us-type-wind-size (scan-deep-b02935a8e929, candidate request_size, region us_type_wind_size)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/request-size-us-type-wind-size.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/111/request-size-us-type-wind-size.reproduce.py; sha256 equal: True
+table: lbnl_interconnection_queue: on disk yes, 16,038,497 bytes, file date 2026-10-20T20:09:47Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/request-size-us-type-wind-size.csv: 20 rows, years 2005 to 2024, full years (full_year=1): 20; computed 2026-11-06T12:19:18Z; a table file written after it: no
+sentence (the list's): The median size of wind requests in the United States was 200.0 MW in 2024, against 81.0 MW in 2005, the first year of the window the hunt read; the table holds the measure from 2000.
+the draft's .md states the same sentence: yes
+sentence's figures: 2024: 200.0; 2005: 81.0 (MW)
+today's figures:    2024: 200.000000; 2005: 81.000000
+  at the sentence's precision today: 2024: 200.0; 2005: 81.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: cannot tell: 2025, 250.000000 (from a variant with the window lifted, 197 rows; the script itself prints no year after 2024); later years not full: none; the rule: every year prints the same count of observations
+year window: the script's window ends at 2024, so its output cannot show a later year; a variant of the copy with the window lifted (it gives the script's own 20 years again) finds in the table: 2025: 250.000000 on 197 rows; of them 2025 pass the script's floor of ten rows a year
+time 0.2 s; 2026-12-07T00:36:49Z
+
+== 112 regions/nuclear-share-st-se-nuc (scan-deep-5b6813a8c822, candidate nuclear_share, region st_se_nuc)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/nuclear-share-st-se-nuc.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/112/nuclear-share-st-se-nuc.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/nuclear-share-st-se-nuc.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:52Z; a table file written after it: yes
+sentence (the list's): Nuclear's share of the net generation of Georgia and Alabama (the core of EIA's Southeast region) was 32.5 percent in 2025, against 26.3 percent in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 32.5; 2001: 26.3 (percent)
+today's figures:    2025: 32.526127; 2001: 26.281840
+  at the sentence's precision today: 2025: 32.5; 2001: 26.3
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.1 s; 2026-12-07T00:36:49Z
+
+== 113 regions/nuclear-share-st-ten-nuc (scan-deep-5f80e7755fda, candidate nuclear_share, region st_ten_nuc)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/nuclear-share-st-ten-nuc.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/113/nuclear-share-st-ten-nuc.reproduce.py; sha256 equal: True
+table: eia_state_generation_monthly: on disk yes, 200,138,161 bytes, file date 2026-11-28T17:59:31Z; run on extract eia_state_generation_monthly__d9_union.csv (rows passing {'variable': ['net_generation'], 'entity': ['eia:generation:AL:ALL', 'eia:generation:AL:NUC', 'eia:generation:AZ:ALL', 'eia:generation:AZ:COW', 'eia:generation:GA:ALL', 'eia:generation:GA:NUC', 'eia:generation:IA:ALL', 'eia:generation:
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/regions/nuclear-share-st-ten-nuc.csv: 25 rows, years 2001 to 2025, full years (full_year=1): 25; computed 2026-11-19T11:17:51Z; a table file written after it: yes
+sentence (the list's): Nuclear's share of the net generation of Tennessee (the state, the core of the Tennessee Valley Authority) was 38.9 percent in 2025, against 29.7 percent in 2001, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 38.9; 2001: 29.7 (percent)
+today's figures:    2025: 38.879580; 2001: 29.698445
+  at the sentence's precision today: 2025: 38.9; 2001: 29.7
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: the script prints a year only when all twelve months are held
+time 0.1 s; 2026-12-07T00:36:49Z
+
+== 114 oil_products_world/propane-to-crude-us-propane-crude (scan-deep-479fe9a50745, candidate propane_to_crude, region us_propane_crude)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/propane-to-crude-us-propane-crude.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/114/propane-to-crude-us-propane-crude.reproduce.py; sha256 equal: True
+table: eia_product_spot_prices: on disk yes, 58,993,345 bytes, file date 2026-12-04T17:49:52Z; run on the disk file itself
+table: eia_fuel_spot_prices: on disk yes, 9,148,187 bytes, file date 2026-12-04T17:49:24Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/oil_products_world/propane-to-crude-us-propane-crude.csv: 35 rows, years 1992 to 2026, full years (full_year=1): 33; computed 2026-11-06T12:38:03Z; a table file written after it: yes
+sentence (the list's): The Mont Belvieu propane price as a share of WTI's, a barrel against a barrel, was 48.0 percent of WTI in 2025, against 71.0 percent of WTI in 1993, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 48.0; 1993: 71.0 (percent of WTI)
+today's figures:    2025: 48.023539; 1993: 71.018373
+  at the sentence's precision today: 2025: 48.0; 1993: 71.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 37.367430 then, 38.380625 today
+  observations of the changed years: 2026: 209 then, 228 today
+a newer full year than the sentence's last: none; later years not full: 2026 (228 observations); the rule: at least 90 percent of the fullest year's observations (255 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.3 s; 2026-12-07T00:36:49Z
+
+== 115 coal_uranium_metals/coal-mode-share-cm-truck (scan-deep-eae8b433cacc, candidate coal_mode_share, region cm_truck)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/coal-mode-share-cm-truck.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/115/coal-mode-share-cm-truck.reproduce.py; sha256 equal: True
+table: eia_coal_receipts_annual: on disk yes, 145,969,423 bytes, file date 2026-10-23T03:40:07Z; run on extract eia_coal_receipts_annual__d9_quantity_sulfur.csv (rows passing {'variable': ['quantity', 'sulfur_content']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/coal_uranium_metals/coal-mode-share-cm-truck.csv: 18 rows, years 2008 to 2025, full years (full_year=1): 18; computed 2026-11-19T12:11:37Z; a table file written after it: no
+sentence (the list's): The share of coal delivered by truck in the coal US power plants received was 7.6 percent in 2025, against 9.9 percent in 2008, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 7.6; 2008: 9.9 (percent)
+today's figures:    2025: 7.602664; 2008: 9.905878
+  at the sentence's precision today: 2025: 7.6; 2008: 9.9
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.3 s; 2026-12-07T00:36:49Z
+
+== 116 markets_operations/coal-stocks-dec-cst-oh (scan-deep-525a21b9fc5c, candidate coal_stocks_dec, region cst_oh)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/coal-stocks-dec-cst-oh.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/116/coal-stocks-dec-cst-oh.reproduce.py; sha256 equal: True
+table: eia_power_fuel_stocks_monthly: on disk yes, 24,594,276 bytes, file date 2026-10-23T10:05:30Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/markets_operations/coal-stocks-dec-cst-oh.csv: 18 rows, years 2008 to 2025, full years (full_year=1): 18; computed 2026-11-19T12:24:26Z; a table file written after it: no
+sentence (the list's): The coal held by the power plants of Ohio at the end of December was 4.0 million short tons in 2025, against 7.4 million short tons in 2008, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 4.0; 2008: 7.4 (million short tons)
+today's figures:    2025: 4.029264; 2008: 7.397077
+  at the sentence's precision today: 2025: 4.0; 2008: 7.4
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.1 s; 2026-12-07T00:36:49Z
+
+== 117 queues_deals_datacenters/hosting-pay-pay518-us (scan-deep-1f413dfcbd8e, candidate hosting_pay, region pay518_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-pay-pay518-us.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/117/hosting-pay-pay518-us.reproduce.py; sha256 equal: True
+table: census_cbp_hosting_annual: on disk yes, 423,065 bytes, file date 2026-10-24T00:26:43Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/queues_deals_datacenters/hosting-pay-pay518-us.csv: 12 rows, years 2012 to 2023, full years (full_year=1): 12; computed 2026-11-06T12:16:31Z; a table file written after it: no
+sentence (the list's): The annual payroll per employee of data processing and hosting establishments in the United States was 147.7 USD thousand a year in 2023, against 90.0 USD thousand a year in 2012, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2023: 147.7; 2012: 90.0 (USD thousand a year)
+today's figures:    2023: 147.665185; 2012: 89.983038
+  at the sentence's precision today: 2023: 147.7; 2012: 90.0
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: none; the rule: every year prints the same count of observations
+time 0.0 s; 2026-12-07T00:36:49Z
+
+== 118 emissions_climate/conus-temperature-conus-temp (scan-deep-0cc95d0b9b3b, candidate conus_temperature, region conus_temp)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/conus-temperature-conus-temp.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/118/conus-temperature-conus-temp.reproduce.py; sha256 equal: True
+table: noaa_climdiv_state_monthly: on disk yes, 6,756,541 bytes, file date 2026-10-23T18:52:22Z; run on the disk file itself
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/emissions_climate/conus-temperature-conus-temp.csv: 27 rows, years 2000 to 2026, full years (full_year=1): 26; computed 2026-11-06T14:11:51Z; a table file written after it: no
+sentence (the list's): The contiguous US's average temperature was 2.61 degrees F above the 1901 to 2000 mean in 2025, against 1.24 degrees F above the 1901 to 2000 mean in 2000, the first year this measure counts.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 2.61; 2000: 1.24 (degrees F above the 1901 to 2000 mean)
+today's figures:    2025: 2.607500; 2000: 1.240833
+  at the sentence's precision today: 2025: 2.61; 2000: 1.24
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): none
+a newer full year than the sentence's last: none; later years not full: 2026 (9 observations); the rule: at least 90 percent of the fullest year's observations (12 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 0.1 s; 2026-12-07T00:36:49Z
+
+== 119 prices/da-above-rt-share-ercot-lz-south (scan-deep-8144236bc4fd, candidate da_above_rt_share, region ercot_)
+script: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/da-above-rt-share-ercot-lz-south.reproduce.py; copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/119/da-above-rt-share-ercot-lz-south.reproduce.py; sha256 equal: True
+table: ercot_zone_prices_history: on disk yes, 575,777,281 bytes, file date 2026-12-05T04:16:19Z; run on extract ercot_zone_prices_history__d9_LZ_SOUTH.csv (rows passing {'market': ['ercot_rtm', 'ercot_dam'], 'node': ['LZ_SOUTH']}; columns all)
+draft csv: C:/Users/Shared/Documents/erw-w2/docs/findings/prices/da-above-rt-share-ercot-lz-south.csv: 12 rows, years 2015 to 2026, full years (full_year=1): 11; computed 2026-11-06T11:24:50Z; a table file written after it: yes
+sentence (the list's): The share of hours in which the day-ahead price at ERCOT's South load zone (LZ_SOUTH) was above the real-time price was 60.9 percent of hours in 2025, against 67.9 percent of hours in 2015, the first full year the ERW holds.
+the draft's .md states the same sentence: yes
+sentence's figures: 2025: 60.9; 2015: 67.9 (percent of hours)
+today's figures:    2025: 60.856164; 2015: 67.888128
+  at the sentence's precision today: 2025: 60.9; 2015: 67.9
+OUTCOME: same; equal to the script's own expected figures at 6 decimals: yes
+year by year against the draft's csv (6 decimals): changed: 2026
+  changed: 2026 (not full in the draft): 58.080877 then, 59.425201 today
+  observations of the changed years: 2026: 7295 then, 7968 today
+a newer full year than the sentence's last: none; later years not full: 2026 (7968 observations); the rule: at least 90 percent of the fullest year's observations (8784 today) and not 2026, the rule that reproduces every full_year flag of the .csv
+time 1.6 s; 2026-12-07T00:36:51Z
+
+== control: the same copy run on the disk table itself, for the extract-run drafts (not those on a table held out in d9_spec.NO_CONTROL_TABLES)
+control 11 solar-share-state-sun-nv: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.5 s
+control 22 gulf-gas-gulf: output on the disk table equal to the output on the extract, character for character: True; 31 lines; 1.2 s
+control 31 gas-heat-rate-hr-gas-fl: output on the disk table equal to the output on the extract, character for character: True; 24 lines; 2.1 s
+control 36 commercial-sales-com-sales-tx: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.6 s
+control 38 coal-share-st-sw-cow: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s
+control 42 wind-share-state-wnd-us: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.5 s
+control 44 coal-share-state-cow-us: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.5 s
+control 46 gas-share-st-car-ng: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s
+control 51 gas-share-state-ng-us: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.5 s
+control 52 wind-share-state-wnd-sd: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.5 s
+control 53 power-co2-per-mwh-co2mwh-ia: output on the disk table equal to the output on the extract, character for character: True; 22 lines; 0.7 s
+control 57 util-industrial-u861-12341-ia: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 1.0 s
+control 61 util-total-u861-12341-ia: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 1.2 s
+control 66 util-industrial-u861-15248-or: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 1.0 s
+control 67 util-commercial-u861-16572-az: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 0.9 s
+control 73 util-total-u861-14063-ok: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 1.0 s
+control 80 gulf-leases-gulf: output on the disk table equal to the output on the extract, character for character: True; 31 lines; 1.2 s
+control 94 small-solar-ratio-state-dpv-ma: output on the disk table equal to the output on the extract, character for character: True; 13 lines; 0.5 s
+control 96 small-solar-ratio-state-dpv-us: output on the disk table equal to the output on the extract, character for character: True; 13 lines; 0.5 s
+control 100 hydro-share-state-hyc-id: output on the disk table equal to the output on the extract, character for character: True; 26 lines; 0.5 s
+control 102 util-commercial-price-u861-13756-in: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 0.9 s
+control 103 util-commercial-price-u861-15500-wa: output on the disk table equal to the output on the extract, character for character: True; 10 lines; 0.9 s
+control 106 coal-heat-rate-hr-coal-us: output on the disk table equal to the output on the extract, character for character: True; 24 lines; 2.1 s
+control 112 nuclear-share-st-se-nuc: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s
+control 113 nuclear-share-st-ten-nuc: output on the disk table equal to the output on the extract, character for character: True; 25 lines; 0.5 s
+control 115 coal-mode-share-cm-truck: output on the disk table equal to the output on the extract, character for character: True; 18 lines; 0.6 s
+control 119 da-above-rt-share-ercot-lz-south: not run: ['ercot_zone_prices_history'] would be held whole as text (2.5 million rows)
+control: 26 of 26 equal; extract-run drafts 27; without a control 1
+
+== tally over 119 drafts: {'same': 119}
+moved: none
+could not run: none
+not equal to the script's expected figures at 6 decimals: none
+a year differs from the draft's csv: 11, 27, 36, 42, 44, 49, 51, 52, 62, 68, 78, 83, 88, 94, 96, 100, 110, 114, 119
+a FULL year of the draft changed: none
+a newer full year: none
+cannot tell whether a later year is full: 54, 55, 64, 74, 111
+a year window in the script: 54, 55, 64, 74, 82, 86, 111
+table file written after the draft: 11, 27, 36, 38, 42, 44, 46, 48, 49, 51, 52, 53, 62, 68, 78, 83, 88, 94, 96, 100, 110, 112, 113, 114, 119
+notes: none
+seconds, summed: 22.0; slowest: 119 at 1.6 s
+result table: C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_result.csv
+# finished 2026-12-07T00:37:12Z

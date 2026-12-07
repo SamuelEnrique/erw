@@ -1,0 +1,100 @@
+d6_extra.py, run 2026-12-07T00:18:56Z
+license needed today: 50 tables; decided by grid operators alone: 37 ; with another publisher: 13
+
+== 1. each week's results: tables named by a result that are 'license needed' today
+2026-W39: results 9; results naming a license-needed table: 2
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     params.iso or ba of the results: {'-': 4, 'erco': 1, 'ercot': 4}
+2026-W40: results 9; results naming a license-needed table: 7
+     peak_premium_block (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     da_rt_spread_by_hour (iso=ercot, ba=-): iso_dam_hub_prices [MISO; held by grid], iso_rtm_hub_prices [MISO; held by grid]
+     curtailment_midday (iso=-, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     implied_heat_rate (iso=ercot, ba=-): iso_trader_daily [ISO-NE+MISO+NYISO; held by grid]
+     negative_price_hours (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     params.iso or ba of the results: {'-': 4, 'erco': 1, 'ercot': 4}
+2026-W41: results 37; results naming a license-needed table: 8
+     peak_premium_block (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     da_rt_spread_by_hour (iso=ercot, ba=-): iso_dam_hub_prices [MISO; held by grid], iso_rtm_hub_prices [MISO; held by grid]
+     curtailment_midday (iso=-, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     implied_heat_rate (iso=ercot, ba=-): iso_trader_daily [ISO-NE+MISO+NYISO; held by grid]
+     negative_price_hours (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     watch_ercot_cost_of_power (iso=-, ba=-): cost_of_power_monthly [ISO-NE+MISO+NYISO; held by grid]
+     params.iso or ba of the results: {'-': 32, 'erco': 1, 'ercot': 4}
+2026-W43: results 38; results naming a license-needed table: 8
+     peak_premium_block (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     da_rt_spread_by_hour (iso=ercot, ba=-): iso_dam_hub_prices [MISO; held by grid], iso_rtm_hub_prices [MISO; held by grid]
+     curtailment_midday (iso=-, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     implied_heat_rate (iso=ercot, ba=-): iso_trader_daily [ISO-NE+MISO+NYISO; held by grid]
+     negative_price_hours (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     watch_ercot_cost_of_power (iso=-, ba=-): cost_of_power_monthly [ISO-NE+MISO+NYISO; held by grid]
+     params.iso or ba of the results: {'-': 33, 'erco': 1, 'ercot': 4}
+2026-W44: results 38; results naming a license-needed table: 8
+     peak_premium_block (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     da_rt_spread_by_hour (iso=ercot, ba=-): iso_dam_hub_prices [MISO; held by grid], iso_rtm_hub_prices [MISO; held by grid]
+     curtailment_midday (iso=-, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     implied_heat_rate (iso=ercot, ba=-): iso_trader_daily [ISO-NE+MISO+NYISO; held by grid]
+     negative_price_hours (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     watch_ercot_cost_of_power (iso=-, ba=-): cost_of_power_monthly [ISO-NE+MISO+NYISO; held by grid]
+     params.iso or ba of the results: {'-': 33, 'erco': 1, 'ercot': 4}
+2026-W45: results 38; results naming a license-needed table: 8
+     peak_premium_block (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     da_rt_spread_by_hour (iso=ercot, ba=-): iso_dam_hub_prices [MISO; held by grid], iso_rtm_hub_prices [MISO; held by grid]
+     curtailment_midday (iso=-, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     implied_heat_rate (iso=ercot, ba=-): iso_trader_daily [ISO-NE+MISO+NYISO; held by grid]
+     negative_price_hours (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     watch_ercot_cost_of_power (iso=-, ba=-): cost_of_power_monthly [ISO-NE+MISO+NYISO; held by grid]
+     params.iso or ba of the results: {'-': 33, 'erco': 1, 'ercot': 4}
+2026-W49: results 38; results naming a license-needed table: 8
+     peak_premium_block (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     da_rt_spread_by_hour (iso=ercot, ba=-): iso_dam_hub_prices [MISO; held by grid], iso_rtm_hub_prices [MISO; held by grid]
+     curtailment_midday (iso=-, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     implied_heat_rate (iso=ercot, ba=-): iso_trader_daily [ISO-NE+MISO+NYISO; held by grid]
+     negative_price_hours (iso=ercot, ba=-): iso_rtm_hub_prices [MISO; held by grid]
+     deals_by_month (iso=-, ba=-): energy_deals [no grid; held whole]
+     datacenters_by_state (iso=-, ba=-): datacenter_facilities [ISO-NE+MISO+NYISO; held whole]
+     watch_ercot_cost_of_power (iso=-, ba=-): cost_of_power_monthly [ISO-NE+MISO+NYISO; held by grid]
+     params.iso or ba of the results: {'-': 33, 'erco': 1, 'ercot': 4}
+
+== 2. the gallery's files by ba= value, docs/analysis/gallery
+{('forecast_error', 'ciso'): 2, ('forecast_error', 'erco'): 2, ('forecast_error', 'isne'): 2, ('forecast_error', 'miso'): 2, ('forecast_error', 'nyis'): 2, ('forecast_error', 'pjm'): 2, ('forecast_error', 'swpp'): 2, ('forecast_error', 'us48'): 2}
+forecast_error in templates.json: tables ['eia930_all_demand'] | public True | a table of it license needed today: []
+
+== 3. commits (git log, read only)
+   582fa1f74 | author 2026-11-26T03:40:42-08:00 | commit 2026-11-26T03:40:47-08:00 | Session 10204: the analysis engine audit with its 13 findings and branches, and the session report (chain 710 part C)
+   8fcf85de3 | author 2026-11-26T11:29:36-08:00 | commit 2026-11-26T11:29:36-08:00 | Session 10000 (chain 701): no price file of a grid held for a license is served (done-line request 576)
+   66d07052c | author 2026-11-26T20:42:16Z | commit 2026-11-26T20:42:16Z | Merge task/c701-g9: checks passed (run 45890931838)
+   3fc0f4ff5 | author 2026-11-28T05:04:44-08:00 | commit 2026-11-28T05:04:44-08:00 | Session 11405: decision 1, the analysis builders' public files hold no held grid's figure (wip/ready-held-out part)
+   6649885e1 | author 2026-11-29T15:46:57-08:00 | commit 2026-11-29T15:46:57-08:00 | Merge wip/ready-held-out (decision 1, Samuel's yes of 29 November): the two conflicts are main's newer files with the branch's rule applied
+   db21651f3 | author 2026-11-29T17:10:35-08:00 | commit 2026-11-29T17:10:35-08:00 | Merge wip/c760-g7 (chain 760's gated branch of 28 November) into wip/c790-g5: the impact card takes SPP South Hub's control, the held cards stay withheld
+   c40c624de | author 2026-12-05T04:06:43-08:00 | commit 2026-12-05T04:06:43-08:00 | Chain 800 (s13060, s13061): rows LA1, LA2, LA10, LA11, LA28, LA48: held grids by ba, node and any spelling; their names left out of the Grid picker, chips and select; a
+   007c148d1 | author 2026-12-05T05:46:40-08:00 | commit 2026-12-05T05:46:40-08:00 | Chain 800 (s13000): watch_spp_regup's old chart file shut and left out of /research's gallery (held by HELD_WATCH)
+   4dd518b02 | author 2026-12-06T23:39:36Z | commit 2026-12-06T23:39:36Z | Energy Roundup 2026-W45
+   8fcf85de3 is an ancestor of HEAD: True
+   3fc0f4ff5 is an ancestor of HEAD: True
+   db21651f3 is an ancestor of HEAD: True
+   c40c624de is an ancestor of HEAD: True
+   4dd518b02 is an ancestor of HEAD: True
+   HEAD: 97c1b3d9c | 2026-12-06T16:05:09-08:00 | Chain 805 (s14504): the line under a reviewer's disabled Run button gives the reason, in the ruling's words: 'Live runs are off for this preview: each run calls
+   last commits of docs/analysis/gallery/watch_nyiso_reg/.json:
+       78b8666f9 2026-11-08T23:26:22Z Energy Roundup 2026-W45
+       0a8437be1 2026-11-01T23:28:44Z Energy Roundup 2026-W44
+       tracked in git: True
+   last commits of docs/analysis/gallery/watch_spp_regup/.json:
+       78b8666f9 2026-11-08T23:26:22Z Energy Roundup 2026-W45
+       0a8437be1 2026-11-01T23:28:44Z Energy Roundup 2026-W44
+       tracked in git: True
+   last commits of site/public/findings/erw_2026_impact_event_control.csv:
+       fbc9370aa 2026-12-05T05:57:27-08:00 Chain 810 (s13515): laptop audit LB32: the findings' CSV downloads name the method note's page on the site, not the repository's address (generators' csv_header via
+       f99f9b258 2026-12-04T14:06:31-08:00 Chain 805 (s12410): hostile read L2 to L10 on Research's library cards, rebuilt from the data machine's tables: ERCOT load zones only (L2), CAISO and SPP from the h
+       tracked in git: True

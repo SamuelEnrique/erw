@@ -1,0 +1,19 @@
+# d9_cleanup.py, 2026-12-07T00:38:48Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia_state_generation_monthly__d9_union.csv (8,214,275 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia_state_generation_monthly__d9_union.csv.done (125 bytes): eia_state_generation_monthly d9_union rows=8268 of 201776; source file date 2026-11-28T17:59:31Z; made 2026-12-07T00:36:14Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia861m_utility_sales_monthly__d9_six_utilities.csv (2,626,241 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia861m_utility_sales_monthly__d9_six_utilities.csv.done (136 bytes): eia861m_utility_sales_monthly d9_six_utilities rows=10350 of 1051488; source file date 2026-10-23T00:18:39Z; made 2026-12-07T00:36:16Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia923_plant_fuel_annual__d9_NG_FL.csv (1,509,736 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia923_plant_fuel_annual__d9_NG_FL.csv.done (121 bytes): eia923_plant_fuel_annual d9_NG_FL rows=4172 of 872492; source file date 2026-10-21T21:13:15Z; made 2026-12-07T00:36:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia923_plant_fuel_annual__d9_coal.csv (12,834,627 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia923_plant_fuel_annual__d9_coal.csv.done (121 bytes): eia923_plant_fuel_annual d9_coal rows=36394 of 872492; source file date 2026-10-21T21:13:15Z; made 2026-12-07T00:36:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia_retail_sales_monthly__d9_TX_COM.csv (141,454 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia_retail_sales_monthly__d9_TX_COM.csv.done (121 bytes): eia_retail_sales_monthly d9_TX_COM rows=309 of 229691; source file date 2026-11-28T17:59:20Z; made 2026-12-07T00:36:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/boem_ogor_lease_production_monthly__d9_cols4.csv (67,680,974 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/boem_ogor_lease_production_monthly__d9_cols4.csv.done (135 bytes): boem_ogor_lease_production_monthly d9_cols4 rows=1131562 of 1131562; source file date 2026-10-22T02:50:50Z; made 2026-12-07T00:36:21Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia_coal_receipts_annual__d9_quantity_sulfur.csv (61,451,792 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/eia_coal_receipts_annual__d9_quantity_sulfur.csv.done (133 bytes): eia_coal_receipts_annual d9_quantity_sulfur rows=113716 of 270547; source file date 2026-10-23T03:40:07Z; made 2026-12-07T00:36:23Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/ercot_zone_prices_history__d9_LZ_SOUTH.csv (120,024,568 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts/ercot_zone_prices_history__d9_LZ_SOUTH.csv.done (128 bytes): ercot_zone_prices_history d9_LZ_SOUTH rows=522000 of 2505600; source file date 2026-12-05T04:16:19Z; made 2026-12-07T00:36:28Z
+removed the empty folder C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d9_work/_extracts
+extracts removed: 8; bytes freed: 274,484,687

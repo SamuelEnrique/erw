@@ -1,0 +1,568 @@
+run at 2026-12-07T00:16:24Z
+grid_stress_yearly.csv: modified 2026-10-10T21:11:53Z; 727 rows of iso:ercot and iso:caiso; retrieved_at ['2026-10-06T09:50:58Z']; keys held twice: 0
+eia860m_operating_generators.csv: modified 2026-12-06T17:31:35Z; header: # Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261206T160006Z-github (2026-12-06T16:00:06Z); that  | # Energy Research Warehouse (ERW): EIA-860M operating generators, vintage 2026-10 | # Shape: entities (docs/datastandard.md v0). One row per generator; entity_id eia860:<plant id>:<generator id>; capacity_mw is EIA nameplate
+eia860m_retired_generators_all.csv: modified 2026-10-10T20:49:31Z; header: # Energy Research Warehouse (ERW): EIA-860M, every retired generator EIA lists, vintage 2026-08 (session 133) | # Shape: entities (docs/datastandard.md v0). One row per generator; entity_id eia860:<plant id>:<generator id>; capacity_mw is EIA nameplate | # Retrieved: 20261006T095425Z (UTC) by warehouse/connectors/eia860m_retired_all.py
+  capacity CISO natural_gas: 2019-01 34,110.1, 2019-12 32,448.8, 2022-12 33,165.9, 2024-12 32,266.6, 2025-12 32,259.1, 2026-12 32,259.1 MW
+  capacity CISO solar: 2019-01 12,046.1, 2019-12 12,936.0, 2022-12 17,930.8, 2024-12 23,118.0, 2025-12 24,959.4, 2026-12 26,728.9 MW
+  capacity CISO wind: 2019-01 5,932.8, 2019-12 5,984.1, 2022-12 6,101.0, 2024-12 6,305.6, 2025-12 6,343.8, 2026-12 10,126.8 MW
+  capacity ERCO natural_gas: 2019-01 65,343.9, 2019-12 65,478.7, 2022-12 67,198.7, 2024-12 68,568.9, 2025-12 68,756.5, 2026-12 69,929.6 MW
+  capacity ERCO solar: 2019-01 1,893.1, 2019-12 2,592.3, 2022-12 11,361.7, 2024-12 22,201.4, 2025-12 30,017.7, 2026-12 33,880.1 MW
+  capacity ERCO wind: 2019-01 22,418.6, 2019-12 25,706.9, 2022-12 35,395.0, 2024-12 38,580.7, 2025-12 40,247.8, 2026-12 40,732.8 MW
+
+==== ERCOT ====
+
+-- ERCOT, basis wb20261004: the workbook's hours (d2_wb_erco_20261004.csv)
+  ercot: 67,991 hours from 2019-01-01 to 2026-10-04T04:00Z, 67,894 held, 97 not (net generation blank or not positive, the sources off it by more than 5%, or, 0 of them, a main source blank: natural_gas, coal, nuclear, wind, solar)
+  ercot: of 67,894 held hours with a demand, 22 not used because EIA's own balance does not close (35 hours with interchange blank, demand over net generation outside 0.98 to 1.02) and 0 because the hour repeats the hour before to the MW
+
+  ERCOT, basis wb20261004: by year. 'table' is grid_stress_yearly's stored value; 'net' the 100 used hours of highest net load (the table's rule, recomputed); 'demand' the 100 used hours of highest demand. Shares are percent of installed capacity.
+
+  2019: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 74,533 MW at 2019-08-12T21:00Z (table 74,533.000 at 2019-08-12T21:00:00Z); peak net load 68,268 MW at 2019-08-13T20:00Z (table 68,268.000 at 2019-08-13T20:00:00Z)
+    mean net load of the 100 net-load hours 64,708.400 MW (table tight_net_load_mw 64,708.400); of the 100 demand hours: net load 63,132.270, demand 71,522.100; demand of the net-load hours 70,293.540
+    hours in both sets: 54 of 100
+    local hour of day (America/Chicago), hour:count  net load: 12:1 13:10 14:19 15:24 16:22 17:17 18:7
+    local hour of day (America/Chicago), hour:count  demand:   13:4 14:10 15:24 16:26 17:21 18:12 19:3
+    local month, month:count              net load: 07:20 08:68 09:12
+    local month, month:count              demand:   07:13 08:87
+    solar        table share 71.103 (MW 1,360.030, capacity 1,912.800) | net share 71.103 (MW 1,360.030, capacity 1,912.800), net less table -0.000 | demand share 68.884 (MW 1,318.030, capacity 1,913.500)
+    wind         table share 17.693 (MW 4,225.110, capacity 23,933.872) | net share 17.683 (MW 4,225.110, capacity 23,947.872), net less table -0.010 | demand share 29.655 (MW 7,071.800, capacity 23,848.293)
+    natural_gas  table share 70.398 (MW 45,604.430, capacity 64,780.964) | net share 69.671 (MW 45,604.430, capacity 65,456.564), net less table -0.727 | demand share 67.740 (MW 44,333.410, capacity 65,445.952)
+
+  2020: hours used 8,784 of 8,784 due (table hours_held 8,784.000, hours_in_year 8,784.000)
+    peak demand 74,166 MW at 2020-08-13T21:00Z (table 74,166.000 at 2020-08-13T21:00:00Z); peak net load 67,142 MW at 2020-08-14T20:00Z (table 67,142.000 at 2020-08-14T20:00:00Z)
+    mean net load of the 100 net-load hours 62,301.210 MW (table tight_net_load_mw 62,301.210); of the 100 demand hours: net load 60,174.790, demand 71,835.400; demand of the net-load hours 70,069.820
+    hours in both sets: 54 of 100
+    local hour of day (America/Chicago), hour:count  net load: 12:2 13:9 14:17 15:21 16:20 17:16 18:10 19:5
+    local hour of day (America/Chicago), hour:count  demand:   13:6 14:13 15:19 16:23 17:19 18:16 19:4
+    local month, month:count              net load: 07:16 08:84
+    local month, month:count              demand:   07:37 08:63
+    solar        table share 73.844 (MW 2,937.340, capacity 3,979.900) | net share 73.844 (MW 2,937.340, capacity 3,979.900), net less table +0.000 | demand share 75.836 (MW 2,996.470, capacity 3,954.700)
+    wind         table share 18.126 (MW 4,831.270, capacity 26,654.100) | net share 18.116 (MW 4,831.270, capacity 26,668.100), net less table -0.010 | demand share 32.489 (MW 8,664.140, capacity 26,668.100)
+    natural_gas  table share 66.825 (MW 43,454.330, capacity 65,027.232) | net share 66.138 (MW 43,454.330, capacity 65,702.832), net less table -0.687 | demand share 63.334 (MW 41,611.980, capacity 65,701.824)
+
+  2021: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 73,476 MW at 2021-08-31T21:00Z (table 73,476.000 at 2021-08-31T21:00:00Z); peak net load 64,745 MW at 2021-07-27T21:00Z (table 64,745.000 at 2021-07-27T21:00:00Z)
+    mean net load of the 100 net-load hours 61,478.970 MW (table tight_net_load_mw 61,478.970); of the 100 demand hours: net load 57,464.950, demand 71,692.650; demand of the net-load hours 69,719.860
+    hours in both sets: 42 of 100
+    local hour of day (America/Chicago), hour:count  net load: 00:1 12:2 13:10 14:14 15:18 16:18 17:14 18:10 19:6 20:4 21:1 22:1 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:2 14:17 15:22 16:24 17:25 18:10
+    local month, month:count              net load: 02:7 06:17 07:43 08:25 09:8
+    local month, month:count              demand:   07:26 08:57 09:17
+    solar        table share 71.434 (MW 4,581.810, capacity 6,388.186) | net share 71.434 (MW 4,581.810, capacity 6,388.186), net less table -0.000 | demand share 74.727 (MW 5,189.660, capacity 6,997.264)
+    wind         table share 12.345 (MW 3,659.080, capacity 29,748.181) | net share 12.339 (MW 3,659.080, capacity 29,762.181), net less table -0.006 | demand share 29.935 (MW 9,038.040, capacity 30,139.316)
+    natural_gas  table share 67.999 (MW 44,490.700, capacity 65,427.670) | net share 67.304 (MW 44,490.700, capacity 66,103.270), net less table -0.695 | demand share 61.435 (MW 40,720.480, capacity 66,285.836)
+
+  2022: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 79,830 MW at 2022-07-20T21:00Z (table 79,830.000 at 2022-07-20T21:00:00Z); peak net load 65,682 MW at 2022-07-13T20:00Z (table 65,682.000 at 2022-07-13T20:00:00Z)
+    mean net load of the 100 net-load hours 63,151.660 MW (table tight_net_load_mw 63,151.660); of the 100 demand hours: net load 60,193.500, demand 77,468.030; demand of the net-load hours 74,934.820
+    hours in both sets: 44 of 100
+    local hour of day (America/Chicago), hour:count  net load: 07:1 08:1 12:2 13:7 14:11 15:15 16:14 17:12 18:12 19:11 20:10 21:2 22:1 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:1 14:11 15:24 16:26 17:23 18:14 19:1
+    local month, month:count              net load: 06:1 07:63 08:27 12:9
+    local month, month:count              demand:   06:9 07:70 08:21
+    solar        table share 57.590 (MW 5,748.030, capacity 10,100.381) | net share 57.590 (MW 5,748.030, capacity 10,100.381), net less table -0.000 | demand share 79.858 (MW 7,947.420, capacity 9,953.599)
+    wind         table share 17.647 (MW 6,035.130, capacity 34,223.207) | net share 17.640 (MW 6,035.130, capacity 34,237.207), net less table -0.007 | demand share 27.334 (MW 9,327.110, capacity 34,122.700)
+    natural_gas  table share 69.206 (MW 45,781.160, capacity 66,150.750) | net share 68.507 (MW 45,781.160, capacity 66,826.350), net less table -0.699 | demand share 64.171 (MW 42,855.780, capacity 66,784.089)
+
+  2023: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 85,432 MW at 2023-08-10T22:00Z (table 85,432.000 at 2023-08-10T22:00:00Z); peak net load 70,443 MW at 2023-08-26T00:00Z (table 70,443.000 at 2023-08-26T00:00:00Z)
+    mean net load of the 100 net-load hours 66,156.550 MW (table tight_net_load_mw 66,156.550); of the 100 demand hours: net load 62,691.620, demand 83,766.710; demand of the net-load hours 79,292.290
+    hours in both sets: 27 of 100
+    local hour of day (America/Chicago), hour:count  net load: 13:1 14:6 15:9 16:10 17:12 18:12 19:26 20:19 21:4 22:1
+    local hour of day (America/Chicago), hour:count  demand:   14:12 15:23 16:24 17:26 18:15
+    local month, month:count              net load: 07:7 08:73 09:20
+    local month, month:count              demand:   07:3 08:88 09:9
+    solar        table share 48.655 (MW 5,994.320, capacity 12,316.655) | net share 48.655 (MW 5,994.320, capacity 12,316.655), net less table -0.000 | demand share 90.870 (MW 11,196.920, capacity 12,321.866)
+    wind         table share 19.608 (MW 7,141.420, capacity 36,421.100) | net share 19.600 (MW 7,141.420, capacity 36,435.100), net less table -0.008 | demand share 27.112 (MW 9,878.170, capacity 36,435.100)
+    natural_gas  table share 71.696 (MW 48,136.040, capacity 67,139.100) | net share 70.982 (MW 48,136.040, capacity 67,814.700), net less table -0.714 | demand share 66.941 (MW 45,396.040, capacity 67,814.700)
+
+  2024: hours used 8,784 of 8,784 due (table hours_held 8,784.000, hours_in_year 8,784.000)
+    peak demand 85,544 MW at 2024-08-20T22:00Z (table 85,544.000 at 2024-08-20T22:00:00Z); peak net load 69,865 MW at 2024-08-21T00:00Z (table 69,865.000 at 2024-08-21T00:00:00Z)
+    mean net load of the 100 net-load hours 63,612.010 MW (table tight_net_load_mw 63,612.010); of the 100 demand hours: net load 57,475.670, demand 82,615.960; demand of the net-load hours 77,193.090
+    hours in both sets: 31 of 100
+    local hour of day (America/Chicago), hour:count  net load: 03:1 04:2 05:2 06:2 07:2 08:2 09:1 10:1 11:1 12:1 14:1 15:5 16:7 17:8 18:12 19:21 20:18 21:12 22:1
+    local hour of day (America/Chicago), hour:count  demand:   13:9 14:14 15:16 16:20 17:19 18:16 19:6
+    local month, month:count              net load: 01:21 06:1 08:74 09:4
+    local month, month:count              demand:   07:10 08:90
+    solar        table share 33.139 (MW 6,094.360, capacity 18,027.523) | net share 33.139 (MW 6,094.360, capacity 18,027.523), net less table +0.000 | demand share 88.656 (MW 16,446.740, capacity 18,549.750)
+    wind         table share 19.530 (MW 7,486.720, capacity 38,289.042) | net share 19.523 (MW 7,486.720, capacity 38,303.042), net less table -0.007 | demand share 22.571 (MW 8,693.550, capacity 38,545.680)
+    natural_gas  table share 66.657 (MW 45,038.510, capacity 67,569.848) | net share 65.997 (MW 45,038.510, capacity 68,245.448), net less table -0.660 | demand share 59.946 (MW 40,953.700, capacity 68,317.700)
+
+  2025: hours used 8,665 of 8,760 due (table hours_held 8,665.000, hours_in_year 8,760.000)
+    peak demand 83,597 MW at 2025-08-18T22:00Z (table 83,597.000 at 2025-08-18T22:00:00Z); peak net load 69,167 MW at 2025-02-20T13:00Z (table 69,167.000 at 2025-02-20T13:00:00Z)
+    mean net load of the 100 net-load hours 63,596.750 MW (table tight_net_load_mw 63,596.750); of the 100 demand hours: net load 49,443.170, demand 81,524.290; demand of the net-load hours 73,036.070
+    hours in both sets: 0 of 100
+    local hour of day (America/Chicago), hour:count  net load: 00:1 01:1 02:1 03:1 04:1 05:1 06:2 07:3 08:2 18:5 19:33 20:29 21:15 22:4 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:5 14:14 15:21 16:24 17:22 18:12 19:2
+    local month, month:count              net load: 01:2 02:22 07:13 08:44 09:17 10:2
+    local month, month:count              demand:   07:27 08:73
+    solar        table share 5.022 (MW 1,318.520, capacity 25,938.546) | net share 5.022 (MW 1,318.520, capacity 25,938.546), net less table -0.000 | demand share 85.446 (MW 22,635.610, capacity 26,507.550)
+    wind         table share 20.562 (MW 8,120.800, capacity 39,514.196) | net share 20.555 (MW 8,120.800, capacity 39,528.196), net less table -0.007 | demand share 23.818 (MW 9,445.510, capacity 39,656.800)
+    natural_gas  table share 65.917 (MW 44,827.760, capacity 68,007.900) | net share 65.269 (MW 44,827.760, capacity 68,683.500), net less table -0.648 | demand share 52.097 (MW 35,791.030, capacity 68,701.500)
+
+  2026 (part year, to the hour starting 2026-10-04T04:00Z): hours used 6,599 of 6,623 due (table hours_held 6,599.000, hours_in_year 6,623.000)
+    peak demand 91,075 MW at 2026-07-22T22:00Z (table 91,075.000 at 2026-07-22T22:00:00Z); peak net load 75,208 MW at 2026-07-23T01:00Z (table 75,208.000 at 2026-07-23T01:00:00Z)
+    mean net load of the 100 net-load hours 67,920.010 MW (table tight_net_load_mw 67,920.010); of the 100 demand hours: net load 51,716.000, demand 89,084.450; demand of the net-load hours 80,069.920
+    hours in both sets: 3 of 100
+    local hour of day (America/Chicago), hour:count  net load: 01:1 04:1 05:1 06:1 07:1 18:3 19:37 20:35 21:15 22:4 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:2 14:13 15:20 16:24 17:23 18:15 19:3
+    local month, month:count              net load: 01:11 07:13 08:48 09:28
+    local month, month:count              demand:   07:27 08:73
+    solar        table share 5.215 (MW 1,704.970, capacity 32,469.199) | net share 5.187 (MW 1,704.970, capacity 32,754.771), net less table -0.028 | demand share 87.013 (MW 28,409.010, capacity 32,654.770)
+    wind         table share 25.804 (MW 10,444.940, capacity 40,465.220) | net share 25.795 (MW 10,444.940, capacity 40,479.220), net less table -0.009 | demand share 22.143 (MW 8,959.440, capacity 40,470.085)
+    natural_gas  table share 64.422 (MW 44,522.780, capacity 69,124.959) | net share 63.799 (MW 44,522.780, capacity 69,800.559), net less table -0.623 | demand share 53.067 (MW 37,109.720, capacity 69,929.600)
+
+-- ERCOT, basis wb20261130: the workbook's hours (d2_wb_erco_20261130.csv)
+  ercot: 69,384 hours from 2019-01-01 to 2026-12-01T05:00Z, 69,287 held, 97 not (net generation blank or not positive, the sources off it by more than 5%, or, 0 of them, a main source blank: natural_gas, coal, nuclear, wind, solar)
+  ercot: of 69,287 held hours with a demand, 22 not used because EIA's own balance does not close (35 hours with interchange blank, demand over net generation outside 0.98 to 1.02) and 0 because the hour repeats the hour before to the MW
+
+  ERCOT, basis wb20261130: by year. 'table' is grid_stress_yearly's stored value; 'net' the 100 used hours of highest net load (the table's rule, recomputed); 'demand' the 100 used hours of highest demand. Shares are percent of installed capacity.
+
+  2019: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 74,533 MW at 2019-08-12T21:00Z (table 74,533.000 at 2019-08-12T21:00:00Z); peak net load 68,268 MW at 2019-08-13T20:00Z (table 68,268.000 at 2019-08-13T20:00:00Z)
+    mean net load of the 100 net-load hours 64,708.400 MW (table tight_net_load_mw 64,708.400); of the 100 demand hours: net load 63,132.270, demand 71,522.100; demand of the net-load hours 70,293.540
+    hours in both sets: 54 of 100
+    local hour of day (America/Chicago), hour:count  net load: 12:1 13:10 14:19 15:24 16:22 17:17 18:7
+    local hour of day (America/Chicago), hour:count  demand:   13:4 14:10 15:24 16:26 17:21 18:12 19:3
+    local month, month:count              net load: 07:20 08:68 09:12
+    local month, month:count              demand:   07:13 08:87
+    solar        table share 71.103 (MW 1,360.030, capacity 1,912.800) | net share 71.103 (MW 1,360.030, capacity 1,912.800), net less table -0.000 | demand share 68.884 (MW 1,318.030, capacity 1,913.500)
+    wind         table share 17.693 (MW 4,225.110, capacity 23,933.872) | net share 17.683 (MW 4,225.110, capacity 23,947.872), net less table -0.010 | demand share 29.655 (MW 7,071.800, capacity 23,848.293)
+    natural_gas  table share 70.398 (MW 45,604.430, capacity 64,780.964) | net share 69.671 (MW 45,604.430, capacity 65,456.564), net less table -0.727 | demand share 67.740 (MW 44,333.410, capacity 65,445.952)
+
+  2020: hours used 8,784 of 8,784 due (table hours_held 8,784.000, hours_in_year 8,784.000)
+    peak demand 74,166 MW at 2020-08-13T21:00Z (table 74,166.000 at 2020-08-13T21:00:00Z); peak net load 67,142 MW at 2020-08-14T20:00Z (table 67,142.000 at 2020-08-14T20:00:00Z)
+    mean net load of the 100 net-load hours 62,301.210 MW (table tight_net_load_mw 62,301.210); of the 100 demand hours: net load 60,174.790, demand 71,835.400; demand of the net-load hours 70,069.820
+    hours in both sets: 54 of 100
+    local hour of day (America/Chicago), hour:count  net load: 12:2 13:9 14:17 15:21 16:20 17:16 18:10 19:5
+    local hour of day (America/Chicago), hour:count  demand:   13:6 14:13 15:19 16:23 17:19 18:16 19:4
+    local month, month:count              net load: 07:16 08:84
+    local month, month:count              demand:   07:37 08:63
+    solar        table share 73.844 (MW 2,937.340, capacity 3,979.900) | net share 73.844 (MW 2,937.340, capacity 3,979.900), net less table +0.000 | demand share 75.836 (MW 2,996.470, capacity 3,954.700)
+    wind         table share 18.126 (MW 4,831.270, capacity 26,654.100) | net share 18.116 (MW 4,831.270, capacity 26,668.100), net less table -0.010 | demand share 32.489 (MW 8,664.140, capacity 26,668.100)
+    natural_gas  table share 66.825 (MW 43,454.330, capacity 65,027.232) | net share 66.138 (MW 43,454.330, capacity 65,702.832), net less table -0.687 | demand share 63.334 (MW 41,611.980, capacity 65,701.824)
+
+  2021: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 73,476 MW at 2021-08-31T21:00Z (table 73,476.000 at 2021-08-31T21:00:00Z); peak net load 64,745 MW at 2021-07-27T21:00Z (table 64,745.000 at 2021-07-27T21:00:00Z)
+    mean net load of the 100 net-load hours 61,478.970 MW (table tight_net_load_mw 61,478.970); of the 100 demand hours: net load 57,464.950, demand 71,692.650; demand of the net-load hours 69,719.860
+    hours in both sets: 42 of 100
+    local hour of day (America/Chicago), hour:count  net load: 00:1 12:2 13:10 14:14 15:18 16:18 17:14 18:10 19:6 20:4 21:1 22:1 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:2 14:17 15:22 16:24 17:25 18:10
+    local month, month:count              net load: 02:7 06:17 07:43 08:25 09:8
+    local month, month:count              demand:   07:26 08:57 09:17
+    solar        table share 71.434 (MW 4,581.810, capacity 6,388.186) | net share 71.434 (MW 4,581.810, capacity 6,388.186), net less table -0.000 | demand share 74.727 (MW 5,189.660, capacity 6,997.264)
+    wind         table share 12.345 (MW 3,659.080, capacity 29,748.181) | net share 12.339 (MW 3,659.080, capacity 29,762.181), net less table -0.006 | demand share 29.935 (MW 9,038.040, capacity 30,139.316)
+    natural_gas  table share 67.999 (MW 44,490.700, capacity 65,427.670) | net share 67.304 (MW 44,490.700, capacity 66,103.270), net less table -0.695 | demand share 61.435 (MW 40,720.480, capacity 66,285.836)
+
+  2022: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 79,830 MW at 2022-07-20T21:00Z (table 79,830.000 at 2022-07-20T21:00:00Z); peak net load 65,682 MW at 2022-07-13T20:00Z (table 65,682.000 at 2022-07-13T20:00:00Z)
+    mean net load of the 100 net-load hours 63,151.660 MW (table tight_net_load_mw 63,151.660); of the 100 demand hours: net load 60,193.500, demand 77,468.030; demand of the net-load hours 74,934.820
+    hours in both sets: 44 of 100
+    local hour of day (America/Chicago), hour:count  net load: 07:1 08:1 12:2 13:7 14:11 15:15 16:14 17:12 18:12 19:11 20:10 21:2 22:1 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:1 14:11 15:24 16:26 17:23 18:14 19:1
+    local month, month:count              net load: 06:1 07:63 08:27 12:9
+    local month, month:count              demand:   06:9 07:70 08:21
+    solar        table share 57.590 (MW 5,748.030, capacity 10,100.381) | net share 57.590 (MW 5,748.030, capacity 10,100.381), net less table -0.000 | demand share 79.858 (MW 7,947.420, capacity 9,953.599)
+    wind         table share 17.647 (MW 6,035.130, capacity 34,223.207) | net share 17.640 (MW 6,035.130, capacity 34,237.207), net less table -0.007 | demand share 27.334 (MW 9,327.110, capacity 34,122.700)
+    natural_gas  table share 69.206 (MW 45,781.160, capacity 66,150.750) | net share 68.507 (MW 45,781.160, capacity 66,826.350), net less table -0.699 | demand share 64.171 (MW 42,855.780, capacity 66,784.089)
+
+  2023: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 85,432 MW at 2023-08-10T22:00Z (table 85,432.000 at 2023-08-10T22:00:00Z); peak net load 70,443 MW at 2023-08-26T00:00Z (table 70,443.000 at 2023-08-26T00:00:00Z)
+    mean net load of the 100 net-load hours 66,156.550 MW (table tight_net_load_mw 66,156.550); of the 100 demand hours: net load 62,691.620, demand 83,766.710; demand of the net-load hours 79,292.290
+    hours in both sets: 27 of 100
+    local hour of day (America/Chicago), hour:count  net load: 13:1 14:6 15:9 16:10 17:12 18:12 19:26 20:19 21:4 22:1
+    local hour of day (America/Chicago), hour:count  demand:   14:12 15:23 16:24 17:26 18:15
+    local month, month:count              net load: 07:7 08:73 09:20
+    local month, month:count              demand:   07:3 08:88 09:9
+    solar        table share 48.655 (MW 5,994.320, capacity 12,316.655) | net share 48.655 (MW 5,994.320, capacity 12,316.655), net less table -0.000 | demand share 90.870 (MW 11,196.920, capacity 12,321.866)
+    wind         table share 19.608 (MW 7,141.420, capacity 36,421.100) | net share 19.600 (MW 7,141.420, capacity 36,435.100), net less table -0.008 | demand share 27.112 (MW 9,878.170, capacity 36,435.100)
+    natural_gas  table share 71.696 (MW 48,136.040, capacity 67,139.100) | net share 70.982 (MW 48,136.040, capacity 67,814.700), net less table -0.714 | demand share 66.941 (MW 45,396.040, capacity 67,814.700)
+
+  2024: hours used 8,784 of 8,784 due (table hours_held 8,784.000, hours_in_year 8,784.000)
+    peak demand 85,544 MW at 2024-08-20T22:00Z (table 85,544.000 at 2024-08-20T22:00:00Z); peak net load 69,865 MW at 2024-08-21T00:00Z (table 69,865.000 at 2024-08-21T00:00:00Z)
+    mean net load of the 100 net-load hours 63,612.010 MW (table tight_net_load_mw 63,612.010); of the 100 demand hours: net load 57,475.670, demand 82,615.960; demand of the net-load hours 77,193.090
+    hours in both sets: 31 of 100
+    local hour of day (America/Chicago), hour:count  net load: 03:1 04:2 05:2 06:2 07:2 08:2 09:1 10:1 11:1 12:1 14:1 15:5 16:7 17:8 18:12 19:21 20:18 21:12 22:1
+    local hour of day (America/Chicago), hour:count  demand:   13:9 14:14 15:16 16:20 17:19 18:16 19:6
+    local month, month:count              net load: 01:21 06:1 08:74 09:4
+    local month, month:count              demand:   07:10 08:90
+    solar        table share 33.139 (MW 6,094.360, capacity 18,027.523) | net share 33.139 (MW 6,094.360, capacity 18,027.523), net less table +0.000 | demand share 88.656 (MW 16,446.740, capacity 18,549.750)
+    wind         table share 19.530 (MW 7,486.720, capacity 38,289.042) | net share 19.523 (MW 7,486.720, capacity 38,303.042), net less table -0.007 | demand share 22.571 (MW 8,693.550, capacity 38,545.680)
+    natural_gas  table share 66.657 (MW 45,038.510, capacity 67,569.848) | net share 65.997 (MW 45,038.510, capacity 68,245.448), net less table -0.660 | demand share 59.946 (MW 40,953.700, capacity 68,317.700)
+
+  2025: hours used 8,665 of 8,760 due (table hours_held 8,665.000, hours_in_year 8,760.000)
+    peak demand 83,597 MW at 2025-08-18T22:00Z (table 83,597.000 at 2025-08-18T22:00:00Z); peak net load 69,167 MW at 2025-02-20T13:00Z (table 69,167.000 at 2025-02-20T13:00:00Z)
+    mean net load of the 100 net-load hours 63,596.750 MW (table tight_net_load_mw 63,596.750); of the 100 demand hours: net load 49,443.170, demand 81,524.290; demand of the net-load hours 73,036.070
+    hours in both sets: 0 of 100
+    local hour of day (America/Chicago), hour:count  net load: 00:1 01:1 02:1 03:1 04:1 05:1 06:2 07:3 08:2 18:5 19:33 20:29 21:15 22:4 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:5 14:14 15:21 16:24 17:22 18:12 19:2
+    local month, month:count              net load: 01:2 02:22 07:13 08:44 09:17 10:2
+    local month, month:count              demand:   07:27 08:73
+    solar        table share 5.022 (MW 1,318.520, capacity 25,938.546) | net share 5.022 (MW 1,318.520, capacity 25,938.546), net less table -0.000 | demand share 85.446 (MW 22,635.610, capacity 26,507.550)
+    wind         table share 20.562 (MW 8,120.800, capacity 39,514.196) | net share 20.555 (MW 8,120.800, capacity 39,528.196), net less table -0.007 | demand share 23.818 (MW 9,445.510, capacity 39,656.800)
+    natural_gas  table share 65.917 (MW 44,827.760, capacity 68,007.900) | net share 65.269 (MW 44,827.760, capacity 68,683.500), net less table -0.648 | demand share 52.097 (MW 35,791.030, capacity 68,701.500)
+
+  2026 (part year, to the hour starting 2026-12-01T05:00Z): hours used 7,992 of 8,016 due (table hours_held 6,599.000, hours_in_year 6,623.000)
+    peak demand 91,075 MW at 2026-07-22T22:00Z (table 91,075.000 at 2026-07-22T22:00:00Z); peak net load 75,208 MW at 2026-07-23T01:00Z (table 75,208.000 at 2026-07-23T01:00:00Z)
+    mean net load of the 100 net-load hours 67,920.010 MW (table tight_net_load_mw 67,920.010); of the 100 demand hours: net load 51,716.000, demand 89,084.450; demand of the net-load hours 80,069.920
+    hours in both sets: 3 of 100
+    local hour of day (America/Chicago), hour:count  net load: 01:1 04:1 05:1 06:1 07:1 18:3 19:37 20:35 21:15 22:4 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:2 14:13 15:20 16:24 17:23 18:15 19:3
+    local month, month:count              net load: 01:11 07:13 08:48 09:28
+    local month, month:count              demand:   07:27 08:73
+    solar        table share 5.215 (MW 1,704.970, capacity 32,469.199) | net share 5.187 (MW 1,704.970, capacity 32,754.771), net less table -0.028 | demand share 87.013 (MW 28,409.010, capacity 32,654.770)
+    wind         table share 25.804 (MW 10,444.940, capacity 40,465.220) | net share 25.795 (MW 10,444.940, capacity 40,479.220), net less table -0.009 | demand share 22.143 (MW 8,959.440, capacity 40,470.085)
+    natural_gas  table share 64.422 (MW 44,522.780, capacity 69,124.959) | net share 63.799 (MW 44,522.780, capacity 69,800.559), net less table -0.623 | demand share 53.067 (MW 37,109.720, capacity 69,929.600)
+
+-- ERCOT, basis csv20261206: the warehouse's hourly CSV tables (d2_x_*.csv)
+    eia930_ba_demand_hourly, eia930:ERCO demand_mw: 73,849 rows; x_basis {'adjusted': 73849}
+    eia930_ba_supply_hourly, eia930:ERCO: {'net_generation_mw': 73849, 'total_interchange_mw': 73789}; x_basis {'adjusted': 147638}
+    eia930_ba_wind_solar_hourly, eia930:ERCO: {'net_generation_solar_mw': 73849, 'net_generation_wind_mw': 73849}
+    eia930_region_fuel_hourly, eia930:TEX: {'net_generation_coal_mw': 73800, 'net_generation_hydro_mw': 73800, 'net_generation_natural_gas_mw': 73800, 'net_generation_nuclear_mw': 73800, 'net_generation_other_mw': 73800, 'net_generation_solar_mw': 73800, 'net_generation_wind_mw': 73800, 'net_generation_storage_mw': 21268}; x_bas (authorities summed) {'1': 537868}
+    wind: region TEX and authority ERCO both held in 73,800 hours; differing in 0
+    solar: region TEX and authority ERCO both held in 73,800 hours; differing in 0
+  ercot: 69,504 hours from 2019-01-01 to 2026-12-06T05:00Z, 69,431 held, 73 not (net generation blank or not positive, the sources off it by more than 5%, or, 49 of them, a main source blank: natural_gas, coal, nuclear, wind, solar)
+  ercot: of 69,431 held hours with a demand, 22 not used because EIA's own balance does not close (35 hours with interchange blank, demand over net generation outside 0.98 to 1.02) and 0 because the hour repeats the hour before to the MW
+
+  ERCOT, basis csv20261206: by year. 'table' is grid_stress_yearly's stored value; 'net' the 100 used hours of highest net load (the table's rule, recomputed); 'demand' the 100 used hours of highest demand. Shares are percent of installed capacity.
+
+  2019: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 74,533 MW at 2019-08-12T21:00Z (table 74,533.000 at 2019-08-12T21:00:00Z); peak net load 68,268 MW at 2019-08-13T20:00Z (table 68,268.000 at 2019-08-13T20:00:00Z)
+    mean net load of the 100 net-load hours 64,708.400 MW (table tight_net_load_mw 64,708.400); of the 100 demand hours: net load 63,132.270, demand 71,522.100; demand of the net-load hours 70,293.540
+    hours in both sets: 54 of 100
+    local hour of day (America/Chicago), hour:count  net load: 12:1 13:10 14:19 15:24 16:22 17:17 18:7
+    local hour of day (America/Chicago), hour:count  demand:   13:4 14:10 15:24 16:26 17:21 18:12 19:3
+    local month, month:count              net load: 07:20 08:68 09:12
+    local month, month:count              demand:   07:13 08:87
+    solar        table share 71.103 (MW 1,360.030, capacity 1,912.800) | net share 71.103 (MW 1,360.030, capacity 1,912.800), net less table -0.000 | demand share 68.884 (MW 1,318.030, capacity 1,913.500)
+    wind         table share 17.693 (MW 4,225.110, capacity 23,933.872) | net share 17.683 (MW 4,225.110, capacity 23,947.872), net less table -0.010 | demand share 29.655 (MW 7,071.800, capacity 23,848.293)
+    natural_gas  table share 70.398 (MW 45,604.430, capacity 64,780.964) | net share 69.671 (MW 45,604.430, capacity 65,456.564), net less table -0.727 | demand share 67.740 (MW 44,333.410, capacity 65,445.952)
+
+  2020: hours used 8,784 of 8,784 due (table hours_held 8,784.000, hours_in_year 8,784.000)
+    peak demand 74,166 MW at 2020-08-13T21:00Z (table 74,166.000 at 2020-08-13T21:00:00Z); peak net load 67,142 MW at 2020-08-14T20:00Z (table 67,142.000 at 2020-08-14T20:00:00Z)
+    mean net load of the 100 net-load hours 62,301.210 MW (table tight_net_load_mw 62,301.210); of the 100 demand hours: net load 60,174.790, demand 71,835.400; demand of the net-load hours 70,069.820
+    hours in both sets: 54 of 100
+    local hour of day (America/Chicago), hour:count  net load: 12:2 13:9 14:17 15:21 16:20 17:16 18:10 19:5
+    local hour of day (America/Chicago), hour:count  demand:   13:6 14:13 15:19 16:23 17:19 18:16 19:4
+    local month, month:count              net load: 07:16 08:84
+    local month, month:count              demand:   07:37 08:63
+    solar        table share 73.844 (MW 2,937.340, capacity 3,979.900) | net share 73.844 (MW 2,937.340, capacity 3,979.900), net less table +0.000 | demand share 75.836 (MW 2,996.470, capacity 3,954.700)
+    wind         table share 18.126 (MW 4,831.270, capacity 26,654.100) | net share 18.116 (MW 4,831.270, capacity 26,668.100), net less table -0.010 | demand share 32.489 (MW 8,664.140, capacity 26,668.100)
+    natural_gas  table share 66.825 (MW 43,454.330, capacity 65,027.232) | net share 66.138 (MW 43,454.330, capacity 65,702.832), net less table -0.687 | demand share 63.334 (MW 41,611.980, capacity 65,701.824)
+
+  2021: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 73,476 MW at 2021-08-31T21:00Z (table 73,476.000 at 2021-08-31T21:00:00Z); peak net load 64,745 MW at 2021-07-27T21:00Z (table 64,745.000 at 2021-07-27T21:00:00Z)
+    mean net load of the 100 net-load hours 61,478.970 MW (table tight_net_load_mw 61,478.970); of the 100 demand hours: net load 57,464.950, demand 71,692.650; demand of the net-load hours 69,719.860
+    hours in both sets: 42 of 100
+    local hour of day (America/Chicago), hour:count  net load: 00:1 12:2 13:10 14:14 15:18 16:18 17:14 18:10 19:6 20:4 21:1 22:1 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:2 14:17 15:22 16:24 17:25 18:10
+    local month, month:count              net load: 02:7 06:17 07:43 08:25 09:8
+    local month, month:count              demand:   07:26 08:57 09:17
+    solar        table share 71.434 (MW 4,581.810, capacity 6,388.186) | net share 71.434 (MW 4,581.810, capacity 6,388.186), net less table -0.000 | demand share 74.727 (MW 5,189.660, capacity 6,997.264)
+    wind         table share 12.345 (MW 3,659.080, capacity 29,748.181) | net share 12.339 (MW 3,659.080, capacity 29,762.181), net less table -0.006 | demand share 29.935 (MW 9,038.040, capacity 30,139.316)
+    natural_gas  table share 67.999 (MW 44,490.700, capacity 65,427.670) | net share 67.304 (MW 44,490.700, capacity 66,103.270), net less table -0.695 | demand share 61.435 (MW 40,720.480, capacity 66,285.836)
+
+  2022: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 79,830 MW at 2022-07-20T21:00Z (table 79,830.000 at 2022-07-20T21:00:00Z); peak net load 65,682 MW at 2022-07-13T20:00Z (table 65,682.000 at 2022-07-13T20:00:00Z)
+    mean net load of the 100 net-load hours 63,151.660 MW (table tight_net_load_mw 63,151.660); of the 100 demand hours: net load 60,193.500, demand 77,468.030; demand of the net-load hours 74,934.820
+    hours in both sets: 44 of 100
+    local hour of day (America/Chicago), hour:count  net load: 07:1 08:1 12:2 13:7 14:11 15:15 16:14 17:12 18:12 19:11 20:10 21:2 22:1 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:1 14:11 15:24 16:26 17:23 18:14 19:1
+    local month, month:count              net load: 06:1 07:63 08:27 12:9
+    local month, month:count              demand:   06:9 07:70 08:21
+    solar        table share 57.590 (MW 5,748.030, capacity 10,100.381) | net share 57.590 (MW 5,748.030, capacity 10,100.381), net less table -0.000 | demand share 79.858 (MW 7,947.420, capacity 9,953.599)
+    wind         table share 17.647 (MW 6,035.130, capacity 34,223.207) | net share 17.640 (MW 6,035.130, capacity 34,237.207), net less table -0.007 | demand share 27.334 (MW 9,327.110, capacity 34,122.700)
+    natural_gas  table share 69.206 (MW 45,781.160, capacity 66,150.750) | net share 68.507 (MW 45,781.160, capacity 66,826.350), net less table -0.699 | demand share 64.171 (MW 42,855.780, capacity 66,784.089)
+
+  2023: hours used 8,760 of 8,760 due (table hours_held 8,760.000, hours_in_year 8,760.000)
+    peak demand 85,432 MW at 2023-08-10T22:00Z (table 85,432.000 at 2023-08-10T22:00:00Z); peak net load 70,443 MW at 2023-08-26T00:00Z (table 70,443.000 at 2023-08-26T00:00:00Z)
+    mean net load of the 100 net-load hours 66,156.550 MW (table tight_net_load_mw 66,156.550); of the 100 demand hours: net load 62,691.620, demand 83,766.710; demand of the net-load hours 79,292.290
+    hours in both sets: 27 of 100
+    local hour of day (America/Chicago), hour:count  net load: 13:1 14:6 15:9 16:10 17:12 18:12 19:26 20:19 21:4 22:1
+    local hour of day (America/Chicago), hour:count  demand:   14:12 15:23 16:24 17:26 18:15
+    local month, month:count              net load: 07:7 08:73 09:20
+    local month, month:count              demand:   07:3 08:88 09:9
+    solar        table share 48.655 (MW 5,994.320, capacity 12,316.655) | net share 48.655 (MW 5,994.320, capacity 12,316.655), net less table -0.000 | demand share 90.870 (MW 11,196.920, capacity 12,321.866)
+    wind         table share 19.608 (MW 7,141.420, capacity 36,421.100) | net share 19.600 (MW 7,141.420, capacity 36,435.100), net less table -0.008 | demand share 27.112 (MW 9,878.170, capacity 36,435.100)
+    natural_gas  table share 71.696 (MW 48,136.040, capacity 67,139.100) | net share 70.982 (MW 48,136.040, capacity 67,814.700), net less table -0.714 | demand share 66.941 (MW 45,396.040, capacity 67,814.700)
+
+  2024: hours used 8,784 of 8,784 due (table hours_held 8,784.000, hours_in_year 8,784.000)
+    peak demand 85,544 MW at 2024-08-20T22:00Z (table 85,544.000 at 2024-08-20T22:00:00Z); peak net load 69,865 MW at 2024-08-21T00:00Z (table 69,865.000 at 2024-08-21T00:00:00Z)
+    mean net load of the 100 net-load hours 63,612.010 MW (table tight_net_load_mw 63,612.010); of the 100 demand hours: net load 57,475.670, demand 82,615.960; demand of the net-load hours 77,193.090
+    hours in both sets: 31 of 100
+    local hour of day (America/Chicago), hour:count  net load: 03:1 04:2 05:2 06:2 07:2 08:2 09:1 10:1 11:1 12:1 14:1 15:5 16:7 17:8 18:12 19:21 20:18 21:12 22:1
+    local hour of day (America/Chicago), hour:count  demand:   13:9 14:14 15:16 16:20 17:19 18:16 19:6
+    local month, month:count              net load: 01:21 06:1 08:74 09:4
+    local month, month:count              demand:   07:10 08:90
+    solar        table share 33.139 (MW 6,094.360, capacity 18,027.523) | net share 33.139 (MW 6,094.360, capacity 18,027.523), net less table +0.000 | demand share 88.656 (MW 16,446.740, capacity 18,549.750)
+    wind         table share 19.530 (MW 7,486.720, capacity 38,289.042) | net share 19.523 (MW 7,486.720, capacity 38,303.042), net less table -0.007 | demand share 22.571 (MW 8,693.550, capacity 38,545.680)
+    natural_gas  table share 66.657 (MW 45,038.510, capacity 67,569.848) | net share 65.997 (MW 45,038.510, capacity 68,245.448), net less table -0.660 | demand share 59.946 (MW 40,953.700, capacity 68,317.700)
+
+  2025: hours used 8,665 of 8,760 due (table hours_held 8,665.000, hours_in_year 8,760.000)
+    peak demand 83,597 MW at 2025-08-18T22:00Z (table 83,597.000 at 2025-08-18T22:00:00Z); peak net load 69,167 MW at 2025-02-20T13:00Z (table 69,167.000 at 2025-02-20T13:00:00Z)
+    mean net load of the 100 net-load hours 63,596.750 MW (table tight_net_load_mw 63,596.750); of the 100 demand hours: net load 49,443.170, demand 81,524.290; demand of the net-load hours 73,036.070
+    hours in both sets: 0 of 100
+    local hour of day (America/Chicago), hour:count  net load: 00:1 01:1 02:1 03:1 04:1 05:1 06:2 07:3 08:2 18:5 19:33 20:29 21:15 22:4 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:5 14:14 15:21 16:24 17:22 18:12 19:2
+    local month, month:count              net load: 01:2 02:22 07:13 08:44 09:17 10:2
+    local month, month:count              demand:   07:27 08:73
+    solar        table share 5.022 (MW 1,318.520, capacity 25,938.546) | net share 5.022 (MW 1,318.520, capacity 25,938.546), net less table -0.000 | demand share 85.446 (MW 22,635.610, capacity 26,507.550)
+    wind         table share 20.562 (MW 8,120.800, capacity 39,514.196) | net share 20.555 (MW 8,120.800, capacity 39,528.196), net less table -0.007 | demand share 23.818 (MW 9,445.510, capacity 39,656.800)
+    natural_gas  table share 65.917 (MW 44,827.760, capacity 68,007.900) | net share 65.269 (MW 44,827.760, capacity 68,683.500), net less table -0.648 | demand share 52.097 (MW 35,791.030, capacity 68,701.500)
+
+  2026 (part year, to the hour starting 2026-12-06T05:00Z): hours used 8,136 of 8,136 due (table hours_held 6,599.000, hours_in_year 6,623.000)
+    peak demand 91,075 MW at 2026-07-22T22:00Z (table 91,075.000 at 2026-07-22T22:00:00Z); peak net load 75,208 MW at 2026-07-23T01:00Z (table 75,208.000 at 2026-07-23T01:00:00Z)
+    mean net load of the 100 net-load hours 67,920.010 MW (table tight_net_load_mw 67,920.010); of the 100 demand hours: net load 51,716.000, demand 89,084.450; demand of the net-load hours 80,069.920
+    hours in both sets: 3 of 100
+    local hour of day (America/Chicago), hour:count  net load: 01:1 04:1 05:1 06:1 07:1 18:3 19:37 20:35 21:15 22:4 23:1
+    local hour of day (America/Chicago), hour:count  demand:   13:2 14:13 15:20 16:24 17:23 18:15 19:3
+    local month, month:count              net load: 01:11 07:13 08:48 09:28
+    local month, month:count              demand:   07:27 08:73
+    solar        table share 5.215 (MW 1,704.970, capacity 32,469.199) | net share 5.187 (MW 1,704.970, capacity 32,754.771), net less table -0.028 | demand share 87.013 (MW 28,409.010, capacity 32,654.770)
+    wind         table share 25.804 (MW 10,444.940, capacity 40,465.220) | net share 25.795 (MW 10,444.940, capacity 40,479.220), net less table -0.009 | demand share 22.143 (MW 8,959.440, capacity 40,470.085)
+    natural_gas  table share 64.422 (MW 44,522.780, capacity 69,124.959) | net share 63.799 (MW 44,522.780, capacity 69,800.559), net less table -0.623 | demand share 53.067 (MW 37,109.720, capacity 69,929.600)
+
+-- ERCOT: the three bases hour by hour
+
+  wb20261004 against wb20261130: 67,991 hours in both
+    demand          both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    net_generation  both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    interchange     both held 67,908; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    wind            both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    solar           both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    natural_gas     both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    held flag differs in 24 hours
+
+  wb20261130 against csv20261206: 69,384 hours in both
+    demand          both held 69,336; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    net_generation  both held 69,336; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    interchange     both held 69,301; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    wind            both held 69,336; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    solar           both held 69,336; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    natural_gas     both held 69,287; differing 0 (largest 0 MW; by UTC year {}); held in one only 73
+    held flag differs in 24 hours
+
+  wb20261004 against csv20261206: 67,991 hours in both
+    demand          both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    net_generation  both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    interchange     both held 67,908; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    wind            both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    solar           both held 67,943; differing 0 (largest 0 MW; by UTC year {}); held in one only 24
+    natural_gas     both held 67,894; differing 0 (largest 0 MW; by UTC year {}); held in one only 73
+    held flag differs in 24 hours
+
+==== CAISO ====
+
+-- CAISO, basis wb20261004: the workbook's hours (d2_wb_ciso_20261004.csv), CAISO's own supply in the hydro gap and from the join
+  caiso: the months of the hydro gap from CAISO's own supply (7,967 hours of caiso_fuel_supply_history; 25 left out as impossible); CAISO's own from the join, 6,959 hours
+  caiso: 67,845 hours from 2019-01-01 to 2026-10-04T06:00Z, 67,773 held, 72 not (net generation blank or not positive, the sources off it by more than 5%, or, 34 of them, a main source blank: natural_gas, nuclear, wind, solar, hydro)
+  caiso: of 67,713 held hours with a demand, 127 not used because EIA's own balance does not close (2,376 hours with interchange blank, demand over net generation outside 0.85 to 2.02) and 20 because the hour repeats the hour before to the MW
+
+  CAISO, basis wb20261004: by year. 'table' is grid_stress_yearly's stored value; 'net' the 100 used hours of highest net load (the table's rule, recomputed); 'demand' the 100 used hours of highest demand. Shares are percent of installed capacity.
+
+  2019: hours used 8,621 of 8,760 due (table hours_held 8,621.000, hours_in_year 8,760.000)
+    peak demand 43,849 MW at 2019-08-16T00:00Z (table 43,849.000 at 2019-08-16T00:00:00Z); peak net load 40,536 MW at 2019-08-15T01:00Z (table 40,536.000 at 2019-08-15T01:00:00Z)
+    mean net load of the 100 net-load hours 37,314.610 MW (table tight_net_load_mw 37,314.610); of the 100 demand hours: net load 35,467.870, demand 41,404.450; demand of the net-load hours 40,240.980
+    hours in both sets: 55 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 16:1 17:17 18:34 19:23 20:21 21:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   14:3 15:12 16:19 17:25 18:22 19:13 20:6
+    local month, month:count              net load: 06:10 07:22 08:33 09:35
+    local month, month:count              demand:   06:8 07:25 08:40 09:27
+    solar        table share 7.054 (MW 876.660, capacity 12,435.439) | net share 7.054 (MW 876.660, capacity 12,435.439), net less table -0.000 | demand share 30.844 (MW 3,834.590, capacity 12,432.192)
+    wind         table share 34.538 (MW 2,049.710, capacity 5,934.600) | net share 34.538 (MW 2,049.710, capacity 5,934.600), net less table +0.000 | demand share 35.419 (MW 2,101.990, capacity 5,934.600)
+    natural_gas  table share 54.285 (MW 18,476.980, capacity 34,037.330) | net share 54.285 (MW 18,476.980, capacity 34,037.330), net less table -0.000 | demand share 54.325 (MW 18,492.030, capacity 34,040.054)
+
+  2020: hours used 8,710 of 8,784 due (table hours_held 8,710.000, hours_in_year 8,784.000)
+    peak demand 46,643 MW at 2020-08-18T22:00Z (table 46,643.000 at 2020-08-18T22:00:00Z); peak net load 44,026 MW at 2020-09-06T01:00Z (table 44,026.000 at 2020-09-06T01:00:00Z)
+    mean net load of the 100 net-load hours 38,231.128 MW (table tight_net_load_mw 38,231.128); of the 100 demand hours: net load 36,532.283, demand 43,050.590; demand of the net-load hours 41,558.760
+    hours in both sets: 56 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 14:1 15:2 16:8 17:20 18:23 19:25 20:13 21:6 22:2
+    local hour of day (America/Los_Angeles), hour:count  demand:   12:2 13:5 14:9 15:14 16:17 17:20 18:18 19:8 20:7
+    local month, month:count              net load: 07:3 08:54 09:30 10:13
+    local month, month:count              demand:   07:3 08:69 09:22 10:6
+    solar        table share 11.860 (MW 1,601.791, capacity 13,507.245) | net share 11.860 (MW 1,601.791, capacity 13,507.245), net less table +0.000 | demand share 36.507 (MW 4,930.219, capacity 13,505.707)
+    wind         table share 29.433 (MW 1,725.842, capacity 5,863.700) | net share 29.433 (MW 1,725.842, capacity 5,863.700), net less table -0.000 | demand share 27.083 (MW 1,588.088, capacity 5,863.700)
+    natural_gas  table share 68.533 (MW 22,697.900, capacity 33,119.847) | net share 68.533 (MW 22,697.900, capacity 33,119.847), net less table -0.000 | demand share 69.101 (MW 22,885.611, capacity 33,119.032)
+
+  2021: hours used 8,755 of 8,760 due (table hours_held 8,755.000, hours_in_year 8,760.000)
+    peak demand 43,615 MW at 2021-09-09T00:00Z (table 43,615.000 at 2021-09-09T00:00:00Z); peak net load 40,495 MW at 2021-09-09T01:00Z (table 40,495.000 at 2021-09-09T01:00:00Z)
+    mean net load of the 100 net-load hours 36,278.390 MW (table tight_net_load_mw 36,278.390); of the 100 demand hours: net load 33,692.460, demand 40,750.700; demand of the net-load hours 39,412.660
+    hours in both sets: 46 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:8 18:39 19:35 20:16 21:2
+    local hour of day (America/Los_Angeles), hour:count  demand:   14:2 15:9 16:22 17:28 18:24 19:15
+    local month, month:count              net load: 06:8 07:29 08:29 09:34
+    local month, month:count              demand:   06:7 07:36 08:34 09:23
+    solar        table share 4.173 (MW 622.990, capacity 14,948.561) | net share 4.173 (MW 622.990, capacity 14,948.561), net less table -0.000 | demand share 30.574 (MW 4,559.230, capacity 14,916.036)
+    wind         table share 41.581 (MW 2,511.280, capacity 6,044.968) | net share 41.581 (MW 2,511.280, capacity 6,044.968), net less table -0.000 | demand share 41.405 (MW 2,499.010, capacity 6,038.921)
+    natural_gas  table share 63.542 (MW 21,046.350, capacity 33,122.024) | net share 63.542 (MW 21,046.350, capacity 33,122.024), net less table -0.000 | demand share 64.659 (MW 21,416.760, capacity 33,122.546)
+
+  2022: hours used 8,757 of 8,760 due (table hours_held 8,757.000, hours_in_year 8,760.000)
+    peak demand 51,104 MW at 2022-09-07T00:00Z (table 51,104.000 at 2022-09-07T00:00:00Z); peak net load 47,464 MW at 2022-09-07T01:00Z (table 47,464.000 at 2022-09-07T01:00:00Z)
+    mean net load of the 100 net-load hours 39,840.280 MW (table tight_net_load_mw 39,840.280); of the 100 demand hours: net load 38,177.760, demand 44,245.220; demand of the net-load hours 43,098.720
+    hours in both sets: 65 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 15:2 16:3 17:6 18:16 19:25 20:24 21:11 22:9 23:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   12:2 13:3 14:5 15:7 16:12 17:13 18:18 19:17 20:11 21:8 22:4
+    local month, month:count              net load: 06:5 07:4 08:33 09:58
+    local month, month:count              demand:   06:1 07:1 08:29 09:69
+    solar        table share 7.341 (MW 1,249.900, capacity 17,010.590) | net share 7.341 (MW 1,249.900, capacity 17,010.590), net less table -0.000 | demand share 25.224 (MW 4,297.270, capacity 17,031.615)
+    wind         table share 32.925 (MW 2,008.540, capacity 6,100.496) | net share 32.925 (MW 2,008.540, capacity 6,100.496), net less table -0.000 | demand share 29.016 (MW 1,770.190, capacity 6,100.888)
+    natural_gas  table share 67.938 (MW 22,530.150, capacity 33,162.344) | net share 67.938 (MW 22,530.150, capacity 33,162.344), net less table +0.000 | demand share 69.131 (MW 22,928.790, capacity 33,167.132)
+
+  2023: hours used 8,730 of 8,760 due (table hours_held 8,730.000, hours_in_year 8,760.000)
+    peak demand 44,007 MW at 2023-08-17T01:00Z (table 44,007.000 at 2023-08-17T01:00:00Z); peak net load 41,764 MW at 2023-08-16T02:00Z (table 41,764.000 at 2023-08-16T02:00:00Z)
+    mean net load of the 100 net-load hours 36,938.110 MW (table tight_net_load_mw 36,938.110); of the 100 demand hours: net load 35,049.690, demand 40,660.570; demand of the net-load hours 39,661.850
+    hours in both sets: 67 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:1 18:9 19:35 20:28 21:20 22:7
+    local hour of day (America/Los_Angeles), hour:count  demand:   15:1 16:6 17:14 18:19 19:23 20:20 21:14 22:3
+    local month, month:count              net load: 07:40 08:51 09:5 10:4
+    local month, month:count              demand:   07:50 08:50
+    solar        table share 3.111 (MW 581.740, capacity 18,721.744) | net share 3.111 (MW 581.740, capacity 18,721.744), net less table -0.000 | demand share 17.548 (MW 3,271.510, capacity 18,647.150)
+    wind         table share 35.281 (MW 2,142.000, capacity 6,071.300) | net share 35.281 (MW 2,142.000, capacity 6,071.300), net less table -0.000 | demand share 38.532 (MW 2,339.370, capacity 6,071.300)
+    natural_gas  table share 65.655 (MW 21,773.130, capacity 33,163.001) | net share 65.651 (MW 21,773.130, capacity 33,165.001), net less table -0.004 | demand share 67.805 (MW 22,487.720, capacity 33,165.100)
+
+  2024: hours used 8,735 of 8,784 due (table hours_held 8,735.000, hours_in_year 8,784.000)
+    peak demand 47,571 MW at 2024-09-06T00:00Z (table 47,571.000 at 2024-09-06T00:00:00Z); peak net load 42,393 MW at 2024-09-06T02:00Z (table 42,393.000 at 2024-09-06T02:00:00Z)
+    mean net load of the 100 net-load hours 37,044.530 MW (table tight_net_load_mw 37,044.530); of the 100 demand hours: net load 33,427.290, demand 42,696.080; demand of the net-load hours 40,492.120
+    hours in both sets: 45 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:2 18:17 19:33 20:27 21:17 22:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   12:1 13:1 14:3 15:7 16:14 17:19 18:23 19:18 20:11 21:3
+    local month, month:count              net load: 07:43 08:16 09:32 10:9
+    local month, month:count              demand:   07:50 08:9 09:40 10:1
+    solar        table share 4.214 (MW 914.910, capacity 21,724.202) | net share 4.214 (MW 914.910, capacity 21,724.202), net less table +0.000 | demand share 32.455 (MW 7,045.420, capacity 21,708.880)
+    wind         table share 40.316 (MW 2,532.680, capacity 6,282.100) | net share 40.316 (MW 2,532.680, capacity 6,282.100), net less table -0.000 | demand share 35.392 (MW 2,223.370, capacity 6,282.100)
+    natural_gas  table share 64.554 (MW 20,851.300, capacity 32,300.220) | net share 64.547 (MW 20,851.300, capacity 32,303.420), net less table -0.007 | demand share 65.060 (MW 21,021.540, capacity 32,310.780)
+
+  2025: hours used 8,708 of 8,760 due (table hours_held 8,708.000, hours_in_year 8,760.000)
+    peak demand 43,860 MW at 2025-08-22T01:00Z (table 43,860.000 at 2025-08-22T01:00:00Z); peak net load 39,787 MW at 2025-08-22T02:00Z (table 39,787.000 at 2025-08-22T02:00:00Z)
+    mean net load of the 100 net-load hours 34,865.350 MW (table tight_net_load_mw 34,865.350); of the 100 demand hours: net load 30,617.050, demand 39,567.640; demand of the net-load hours 37,626.970
+    hours in both sets: 44 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:1 18:20 19:32 20:25 21:18 22:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   14:4 15:8 16:13 17:24 18:22 19:16 20:11 21:2
+    local month, month:count              net load: 05:2 07:2 08:55 09:41
+    local month, month:count              demand:   07:4 08:59 09:37
+    solar        table share 3.140 (MW 758.960, capacity 24,175.191) | net share 3.140 (MW 758.960, capacity 24,175.191), net less table +0.000 | demand share 29.144 (MW 7,046.700, capacity 24,178.187)
+    wind         table share 31.570 (MW 2,002.660, capacity 6,343.576) | net share 31.570 (MW 2,002.660, capacity 6,343.576), net less table -0.000 | demand share 30.012 (MW 1,903.890, capacity 6,343.800)
+    natural_gas  table share 53.516 (MW 17,262.210, capacity 32,255.868) | net share 53.511 (MW 17,262.210, capacity 32,259.068), net less table -0.005 | demand share 55.093 (MW 17,772.460, capacity 32,259.100)
+
+  2026 (part year, to the hour starting 2026-10-04T06:00Z): hours used 6,550 of 6,623 due (table hours_held 6,527.000, hours_in_year 6,623.000)
+    peak demand 49,959 MW at 2026-09-10T00:00Z (table 49,959.000 at 2026-09-10T00:00:00Z); peak net load 44,433 MW at 2026-09-10T02:00Z (table 44,432.750 at 2026-09-10T02:00:00Z)
+    mean net load of the 100 net-load hours 35,695.244 MW (table tight_net_load_mw 35,695.244); of the 100 demand hours: net load 27,970.969, demand 43,407.160; demand of the net-load hours 40,132.290
+    hours in both sets: 28 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:2 18:10 19:34 20:30 21:17 22:4 23:3
+    local hour of day (America/Los_Angeles), hour:count  demand:   09:1 10:4 11:4 12:3 13:4 14:5 15:11 16:13 17:19 18:17 19:10 20:6 21:3
+    local month, month:count              net load: 03:3 07:22 08:50 09:19 10:6
+    local month, month:count              demand:   07:12 08:52 09:34 10:2
+    solar        table share 3.278 (MW 845.981, capacity 25,784.335) | net share 3.260 (MW 845.981, capacity 25,941.249), net less table -0.018 | demand share 46.705 (MW 12,127.397, capacity 25,965.180)
+    wind         table share 36.130 (MW 3,591.065, capacity 9,884.494) | net share 36.040 (MW 3,591.065, capacity 9,917.694), net less table -0.090 | demand share 32.970 (MW 3,308.794, capacity 10,041.808)
+    natural_gas  table share 51.690 (MW 16,673.131, capacity 32,255.900) | net share 51.685 (MW 16,673.131, capacity 32,259.100), net less table -0.005 | demand share 50.513 (MW 16,295.181, capacity 32,259.100)
+
+-- CAISO, basis wb20261130: the workbook's hours (d2_wb_ciso_20261130.csv), CAISO's own supply in the hydro gap and from the join
+  caiso: the months of the hydro gap from CAISO's own supply (7,967 hours of caiso_fuel_supply_history; 25 left out as impossible); CAISO's own from the join, 8,303 hours
+  caiso: 69,189 hours from 2019-01-01 to 2026-12-01T07:00Z, 69,117 held, 72 not (net generation blank or not positive, the sources off it by more than 5%, or, 34 of them, a main source blank: natural_gas, nuclear, wind, solar, hydro)
+  caiso: of 69,057 held hours with a demand, 127 not used because EIA's own balance does not close (2,376 hours with interchange blank, demand over net generation outside 0.85 to 2.02) and 20 because the hour repeats the hour before to the MW
+
+  CAISO, basis wb20261130: by year. 'table' is grid_stress_yearly's stored value; 'net' the 100 used hours of highest net load (the table's rule, recomputed); 'demand' the 100 used hours of highest demand. Shares are percent of installed capacity.
+
+  2019: hours used 8,621 of 8,760 due (table hours_held 8,621.000, hours_in_year 8,760.000)
+    peak demand 43,849 MW at 2019-08-16T00:00Z (table 43,849.000 at 2019-08-16T00:00:00Z); peak net load 40,536 MW at 2019-08-15T01:00Z (table 40,536.000 at 2019-08-15T01:00:00Z)
+    mean net load of the 100 net-load hours 37,314.610 MW (table tight_net_load_mw 37,314.610); of the 100 demand hours: net load 35,467.870, demand 41,404.450; demand of the net-load hours 40,240.980
+    hours in both sets: 55 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 16:1 17:17 18:34 19:23 20:21 21:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   14:3 15:12 16:19 17:25 18:22 19:13 20:6
+    local month, month:count              net load: 06:10 07:22 08:33 09:35
+    local month, month:count              demand:   06:8 07:25 08:40 09:27
+    solar        table share 7.054 (MW 876.660, capacity 12,435.439) | net share 7.054 (MW 876.660, capacity 12,435.439), net less table -0.000 | demand share 30.844 (MW 3,834.590, capacity 12,432.192)
+    wind         table share 34.538 (MW 2,049.710, capacity 5,934.600) | net share 34.538 (MW 2,049.710, capacity 5,934.600), net less table +0.000 | demand share 35.419 (MW 2,101.990, capacity 5,934.600)
+    natural_gas  table share 54.285 (MW 18,476.980, capacity 34,037.330) | net share 54.285 (MW 18,476.980, capacity 34,037.330), net less table -0.000 | demand share 54.325 (MW 18,492.030, capacity 34,040.054)
+
+  2020: hours used 8,710 of 8,784 due (table hours_held 8,710.000, hours_in_year 8,784.000)
+    peak demand 46,643 MW at 2020-08-18T22:00Z (table 46,643.000 at 2020-08-18T22:00:00Z); peak net load 44,026 MW at 2020-09-06T01:00Z (table 44,026.000 at 2020-09-06T01:00:00Z)
+    mean net load of the 100 net-load hours 38,231.128 MW (table tight_net_load_mw 38,231.128); of the 100 demand hours: net load 36,532.283, demand 43,050.590; demand of the net-load hours 41,558.760
+    hours in both sets: 56 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 14:1 15:2 16:8 17:20 18:23 19:25 20:13 21:6 22:2
+    local hour of day (America/Los_Angeles), hour:count  demand:   12:2 13:5 14:9 15:14 16:17 17:20 18:18 19:8 20:7
+    local month, month:count              net load: 07:3 08:54 09:30 10:13
+    local month, month:count              demand:   07:3 08:69 09:22 10:6
+    solar        table share 11.860 (MW 1,601.791, capacity 13,507.245) | net share 11.860 (MW 1,601.791, capacity 13,507.245), net less table +0.000 | demand share 36.507 (MW 4,930.219, capacity 13,505.707)
+    wind         table share 29.433 (MW 1,725.842, capacity 5,863.700) | net share 29.433 (MW 1,725.842, capacity 5,863.700), net less table -0.000 | demand share 27.083 (MW 1,588.088, capacity 5,863.700)
+    natural_gas  table share 68.533 (MW 22,697.900, capacity 33,119.847) | net share 68.533 (MW 22,697.900, capacity 33,119.847), net less table -0.000 | demand share 69.101 (MW 22,885.611, capacity 33,119.032)
+
+  2021: hours used 8,755 of 8,760 due (table hours_held 8,755.000, hours_in_year 8,760.000)
+    peak demand 43,615 MW at 2021-09-09T00:00Z (table 43,615.000 at 2021-09-09T00:00:00Z); peak net load 40,495 MW at 2021-09-09T01:00Z (table 40,495.000 at 2021-09-09T01:00:00Z)
+    mean net load of the 100 net-load hours 36,278.390 MW (table tight_net_load_mw 36,278.390); of the 100 demand hours: net load 33,692.460, demand 40,750.700; demand of the net-load hours 39,412.660
+    hours in both sets: 46 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:8 18:39 19:35 20:16 21:2
+    local hour of day (America/Los_Angeles), hour:count  demand:   14:2 15:9 16:22 17:28 18:24 19:15
+    local month, month:count              net load: 06:8 07:29 08:29 09:34
+    local month, month:count              demand:   06:7 07:36 08:34 09:23
+    solar        table share 4.173 (MW 622.990, capacity 14,948.561) | net share 4.173 (MW 622.990, capacity 14,948.561), net less table -0.000 | demand share 30.574 (MW 4,559.230, capacity 14,916.036)
+    wind         table share 41.581 (MW 2,511.280, capacity 6,044.968) | net share 41.581 (MW 2,511.280, capacity 6,044.968), net less table -0.000 | demand share 41.405 (MW 2,499.010, capacity 6,038.921)
+    natural_gas  table share 63.542 (MW 21,046.350, capacity 33,122.024) | net share 63.542 (MW 21,046.350, capacity 33,122.024), net less table -0.000 | demand share 64.659 (MW 21,416.760, capacity 33,122.546)
+
+  2022: hours used 8,757 of 8,760 due (table hours_held 8,757.000, hours_in_year 8,760.000)
+    peak demand 51,104 MW at 2022-09-07T00:00Z (table 51,104.000 at 2022-09-07T00:00:00Z); peak net load 47,464 MW at 2022-09-07T01:00Z (table 47,464.000 at 2022-09-07T01:00:00Z)
+    mean net load of the 100 net-load hours 39,840.280 MW (table tight_net_load_mw 39,840.280); of the 100 demand hours: net load 38,177.760, demand 44,245.220; demand of the net-load hours 43,098.720
+    hours in both sets: 65 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 15:2 16:3 17:6 18:16 19:25 20:24 21:11 22:9 23:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   12:2 13:3 14:5 15:7 16:12 17:13 18:18 19:17 20:11 21:8 22:4
+    local month, month:count              net load: 06:5 07:4 08:33 09:58
+    local month, month:count              demand:   06:1 07:1 08:29 09:69
+    solar        table share 7.341 (MW 1,249.900, capacity 17,010.590) | net share 7.341 (MW 1,249.900, capacity 17,010.590), net less table -0.000 | demand share 25.224 (MW 4,297.270, capacity 17,031.615)
+    wind         table share 32.925 (MW 2,008.540, capacity 6,100.496) | net share 32.925 (MW 2,008.540, capacity 6,100.496), net less table -0.000 | demand share 29.016 (MW 1,770.190, capacity 6,100.888)
+    natural_gas  table share 67.938 (MW 22,530.150, capacity 33,162.344) | net share 67.938 (MW 22,530.150, capacity 33,162.344), net less table +0.000 | demand share 69.131 (MW 22,928.790, capacity 33,167.132)
+
+  2023: hours used 8,730 of 8,760 due (table hours_held 8,730.000, hours_in_year 8,760.000)
+    peak demand 44,007 MW at 2023-08-17T01:00Z (table 44,007.000 at 2023-08-17T01:00:00Z); peak net load 41,764 MW at 2023-08-16T02:00Z (table 41,764.000 at 2023-08-16T02:00:00Z)
+    mean net load of the 100 net-load hours 36,938.110 MW (table tight_net_load_mw 36,938.110); of the 100 demand hours: net load 35,049.690, demand 40,660.570; demand of the net-load hours 39,661.850
+    hours in both sets: 67 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:1 18:9 19:35 20:28 21:20 22:7
+    local hour of day (America/Los_Angeles), hour:count  demand:   15:1 16:6 17:14 18:19 19:23 20:20 21:14 22:3
+    local month, month:count              net load: 07:40 08:51 09:5 10:4
+    local month, month:count              demand:   07:50 08:50
+    solar        table share 3.111 (MW 581.740, capacity 18,721.744) | net share 3.111 (MW 581.740, capacity 18,721.744), net less table -0.000 | demand share 17.548 (MW 3,271.510, capacity 18,647.150)
+    wind         table share 35.281 (MW 2,142.000, capacity 6,071.300) | net share 35.281 (MW 2,142.000, capacity 6,071.300), net less table -0.000 | demand share 38.532 (MW 2,339.370, capacity 6,071.300)
+    natural_gas  table share 65.655 (MW 21,773.130, capacity 33,163.001) | net share 65.651 (MW 21,773.130, capacity 33,165.001), net less table -0.004 | demand share 67.805 (MW 22,487.720, capacity 33,165.100)
+
+  2024: hours used 8,735 of 8,784 due (table hours_held 8,735.000, hours_in_year 8,784.000)
+    peak demand 47,571 MW at 2024-09-06T00:00Z (table 47,571.000 at 2024-09-06T00:00:00Z); peak net load 42,393 MW at 2024-09-06T02:00Z (table 42,393.000 at 2024-09-06T02:00:00Z)
+    mean net load of the 100 net-load hours 37,044.530 MW (table tight_net_load_mw 37,044.530); of the 100 demand hours: net load 33,427.290, demand 42,696.080; demand of the net-load hours 40,492.120
+    hours in both sets: 45 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:2 18:17 19:33 20:27 21:17 22:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   12:1 13:1 14:3 15:7 16:14 17:19 18:23 19:18 20:11 21:3
+    local month, month:count              net load: 07:43 08:16 09:32 10:9
+    local month, month:count              demand:   07:50 08:9 09:40 10:1
+    solar        table share 4.214 (MW 914.910, capacity 21,724.202) | net share 4.214 (MW 914.910, capacity 21,724.202), net less table +0.000 | demand share 32.455 (MW 7,045.420, capacity 21,708.880)
+    wind         table share 40.316 (MW 2,532.680, capacity 6,282.100) | net share 40.316 (MW 2,532.680, capacity 6,282.100), net less table -0.000 | demand share 35.392 (MW 2,223.370, capacity 6,282.100)
+    natural_gas  table share 64.554 (MW 20,851.300, capacity 32,300.220) | net share 64.547 (MW 20,851.300, capacity 32,303.420), net less table -0.007 | demand share 65.060 (MW 21,021.540, capacity 32,310.780)
+
+  2025: hours used 8,708 of 8,760 due (table hours_held 8,708.000, hours_in_year 8,760.000)
+    peak demand 43,860 MW at 2025-08-22T01:00Z (table 43,860.000 at 2025-08-22T01:00:00Z); peak net load 39,787 MW at 2025-08-22T02:00Z (table 39,787.000 at 2025-08-22T02:00:00Z)
+    mean net load of the 100 net-load hours 34,865.350 MW (table tight_net_load_mw 34,865.350); of the 100 demand hours: net load 30,617.050, demand 39,567.640; demand of the net-load hours 37,626.970
+    hours in both sets: 44 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:1 18:20 19:32 20:25 21:18 22:4
+    local hour of day (America/Los_Angeles), hour:count  demand:   14:4 15:8 16:13 17:24 18:22 19:16 20:11 21:2
+    local month, month:count              net load: 05:2 07:2 08:55 09:41
+    local month, month:count              demand:   07:4 08:59 09:37
+    solar        table share 3.140 (MW 758.960, capacity 24,175.191) | net share 3.140 (MW 758.960, capacity 24,175.191), net less table +0.000 | demand share 29.144 (MW 7,046.700, capacity 24,178.187)
+    wind         table share 31.570 (MW 2,002.660, capacity 6,343.576) | net share 31.570 (MW 2,002.660, capacity 6,343.576), net less table -0.000 | demand share 30.012 (MW 1,903.890, capacity 6,343.800)
+    natural_gas  table share 53.516 (MW 17,262.210, capacity 32,255.868) | net share 53.511 (MW 17,262.210, capacity 32,259.068), net less table -0.005 | demand share 55.093 (MW 17,772.460, capacity 32,259.100)
+
+  2026 (part year, to the hour starting 2026-12-01T07:00Z): hours used 7,894 of 8,016 due (table hours_held 6,527.000, hours_in_year 6,623.000)
+    peak demand 49,959 MW at 2026-09-10T00:00Z (table 49,959.000 at 2026-09-10T00:00:00Z); peak net load 44,433 MW at 2026-09-10T02:00Z (table 44,432.750 at 2026-09-10T02:00:00Z)
+    mean net load of the 100 net-load hours 36,993.537 MW (table tight_net_load_mw 35,695.244); of the 100 demand hours: net load 28,938.147, demand 43,884.430; demand of the net-load hours 40,786.400
+    hours in both sets: 30 of 100
+    local hour of day (America/Los_Angeles), hour:count  net load: 17:4 18:13 19:29 20:29 21:19 22:5 23:1
+    local hour of day (America/Los_Angeles), hour:count  demand:   09:1 10:2 11:4 12:3 13:5 14:7 15:11 16:17 17:18 18:17 19:11 20:3 21:1
+    local month, month:count              net load: 07:13 08:39 09:17 10:31
+    local month, month:count              demand:   07:8 08:37 09:30 10:25
+    solar        table share 3.278 (MW 845.981, capacity 25,784.335) | net share 3.244 (MW 850.352, capacity 26,178.446), net less table -0.034 | demand share 46.864 (MW 12,250.855, capacity 26,150.094)
+    wind         table share 36.130 (MW 3,591.065, capacity 9,884.494) | net share 29.324 (MW 2,942.511, capacity 10,057.744), net less table -6.806 | demand share 26.832 (MW 2,695.428, capacity 10,067.040)
+    natural_gas  table share 51.690 (MW 16,673.131, capacity 32,255.900) | net share 55.167 (MW 17,796.537, capacity 32,259.100), net less table +3.477 | demand share 53.168 (MW 17,151.494, capacity 32,259.100)
+
+wrote C:\Users\Shared\Documents\erw-w2\runs\c805\partd\d2_result.csv: 120 rows
+
+Draft 3's sentence (docs/findings/markets_operations/tight-solar-ercot-tight-solar.md), ERCOT, basis wb20261004:
+  as it reads (table): 5.0 percent in 2025 against 71.1 percent in 2019
+  hours by net load, recomputed: 5.0 percent in 2025 against 71.1 percent in 2019
+  hours by demand: 85.4 percent in 2025 against 68.9 percent in 2019
