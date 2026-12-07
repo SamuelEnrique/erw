@@ -24,7 +24,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EM = chr(0x2014)
 FILES = [
     "site/lib/generator/election.ts", "site/app/cost-of-power/seller/GeneratorElection.tsx", "site/app/cost-of-power/seller/page.tsx",
-    "site/scripts/test-generator-election.mjs", "docs/methods/generator_earns_algorithm.md", "tests/test_session14101_generator.py",
+    "site/scripts/test-generator-election.mjs", "site/scripts/test-generator-election-render.mjs", "site/scripts/alias-loader.mjs",
+    "docs/methods/generator_earns_algorithm.md", "tests/test_session14101_generator.py", "tests/test_session12213_grid_payload.py",
 ]
 HYBRID_BUILT = "2026-11-30T03:36:28Z"   # the pair file the note's figures were computed on
 
@@ -298,6 +299,21 @@ class TheView(unittest.TestCase):
                         if re.search(r'^import [^;]*[{ ]GeneratorElection[ }]', fh.read(), re.M):
                             users.append(os.path.relpath(os.path.join(base, n), ROOT).replace(os.sep, "/"))
         self.assertEqual(users, ["site/app/cost-of-power/seller/page.tsx"])
+
+    def test_a_visitor_is_drawn_none_of_it(self):
+        # the page drawn without a build (scripts/tsx-register.mjs needs the site's packages: react-dom), as a visitor, with a
+        # cookie that is not the token's digest, and as the internal view
+        if not os.path.isdir(os.path.join(ROOT, "site", "node_modules", "react-dom")):
+            raise unittest.SkipTest("the site's packages are not installed")
+        try:
+            out = subprocess.run(["node", "--no-warnings", "--import", "./scripts/tsx-register.mjs", "scripts/test-generator-election-render.mjs"],
+                                 cwd=os.path.join(ROOT, "site"), capture_output=True, text=True, timeout=300)
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            raise unittest.SkipTest(f"node did not answer: {exc}")
+        self.assertEqual(out.returncode, 0, out.stdout[-2000:] + out.stderr[-1000:])
+        self.assertIn("all passed", out.stdout)
+        self.assertIn("ok   a visitor's page holds none of the section (the defaults)", out.stdout)
+        self.assertIn("ok   a cookie that is not the token's digest draws none of it", out.stdout)
 
     def test_the_note_cites_its_sections(self):
         sec = src("docs", "methods", "generator_earns_algorithm.md").split("## 14. ")[1]
