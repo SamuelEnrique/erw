@@ -140,3 +140,4 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - 05:34 UTC: s14100: freeze gate suite passed (12881 tests, test 14100 among them).
 - 06:06 UTC: s14100: freeze gated (every step passed) and pushed to task/c800-freeze at 05:46; snapshot c800-freeze-before taken.
 - 06:15 UTC: s14100: the freeze landed as 4ddffaf47 (merged 06:11, deployed 06:14); snapshots c800-freeze-before/after: 0 differences. Test 14100 now refuses a change to any of the 339 files until 20 December unless docs/reviews/scv-freeze-waivers.md holds Samuel's words. Next: the tax branch (fcd9f740c), then the generator (70c3dfacb).
+- 06:34 UTC: s14100: the tax branch pushed to task/c800-tax at 06:15 (snapshot c800-tax-before).
