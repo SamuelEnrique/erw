@@ -108,8 +108,9 @@ class Limits(unittest.TestCase):
         # session 13030 (look B, Samuel's choice of 5 December 2026): the doors are drawn as two wide ones and a ruled
         # list of the rest (wide.map, rest.map, both filtered from DOORS), no longer by one DOORS.map; the line follows the last
         # session 14000 (the mockup "Start"): the line closes the page, after the tools' table and the doors' steps
-        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("DOORS.map"))
-        self.assertGreater(page.index("DOORS.map"), page.index('data-start-tools="1"'))
+        # session 14100 (ruling B1): the doors are drawn by doorsFor, whose Thesis steps follow the reviewer's showcase
+        self.assertGreater(page.index("{REVIEW_LIMITS}</p>"), page.index("doorsFor(showcaseFor(true).length).map"))
+        self.assertGreater(page.index("doorsFor(showcaseFor(true).length).map"), page.index('data-start-tools="1"'))
 
 
 class OtherDoors(unittest.TestCase):
@@ -128,6 +129,12 @@ class OtherDoors(unittest.TestCase):
         self.assertEqual(steps[0], "Open one of the finished reports.")
         self.assertEqual(steps[1], "Read it tab by tab, with its charts and References.")
         self.assertNotIn("Press Run", " ".join(steps))
+        # with no finished report in a reviewer's showcase, no step sends the reader to one (lib/start.ts doorsFor)
+        lib = src("site", "lib", "start.ts")
+        self.assertIn('return DOORS.map((d) => (d.id === "thesis" && reports === 0 ? { ...d, steps: THESIS_STEPS_NONE } : d));', lib)
+        none = re.search(r"export const THESIS_STEPS_NONE: \[string, string, string\] = \[(.*?)\];", lib).group(1)
+        self.assertNotIn("report", none.split(",")[0].replace("builds a report", ""))
+        self.assertNotIn("finished", none)
         self.assertIn('{ id: "references", label: "References" }', src("site", "lib", "thesis", "view.ts"))
         self.assertIn('export const NICHE_LABEL = "Niche:', src("site", "lib", "thesis", "niche.ts"))
         self.assertIn('{busy ? "Sending" : "Run"}', src("site", "components", "thesis", "RunForm.tsx"))

@@ -19,6 +19,15 @@ export const THESIS_REVIEW_CAP: number | null = null;
 
 export type Door = { id: string; href: string; title: string; line: string; steps: [string, string, string] };
 
+/** Session 14100 (Samuel's ruling B1 of 6 December 2026): the Thesis door's steps while a reviewer's showcase holds no
+ * finished report (showcaseFor(true) empty): no step sends the reader to a report the page does not show. */
+export const THESIS_STEPS_NONE: [string, string, string] = ["Read how a run builds a report, in order.", "Read what each tab of a report holds.", "See the form a run starts from; live runs are off here."];
+
+/** The six doors as /start draws them: the Thesis door's steps follow the reviewer's showcase. */
+export function doorsFor(reports: number): Door[] {
+  return DOORS.map((d) => (d.id === "thesis" && reports === 0 ? { ...d, steps: THESIS_STEPS_NONE } : d));
+}
+
 /** The six doors, each a title, one line and three short steps, each step tried by hand on a local build before it
  * was written (docs/reviews/scv-2026-12-04.md, "The start page"). */
 export const DOORS: Door[] = [

@@ -2,7 +2,30 @@
 // report covers" ("How a run works" until session 13505, first-visit FT13) above the reports: the seven stages of a report in order, each with one line and the kind of source it reads
 // (site/lib/thesis/progress.ts, STAGES). A visual, read in fifteen seconds: numbered steps joined by a rule, the line
 // under each, the source as a small caption. While a run is running, `at` marks the stage it is working on.
-import { STAGES } from "@/lib/thesis/progress";
+import { RUN_STEPS, STAGES } from "@/lib/thesis/progress";
+
+/** Session 14502 (Samuel's ruling of 6 December 2026: "how a run works, in order"): the steps of a run, drawn open as a
+ *  numbered strip, so the page explains itself to a reader who starts no run. Each step is a numbered box joined to the
+ *  next by a rule, a short name and one line (lib/thesis/progress.ts RUN_STEPS, the runner's own order). One column on a
+ *  phone, the number beside the words; two columns from 640 px, four from 1280 px. No paragraph, no fold. */
+export function RunSteps() {
+  return (
+    <ol className="m-0 grid list-none grid-cols-1 gap-x-5 gap-y-4 p-0 sm:grid-cols-2 xl:grid-cols-4" data-thesis-steps={RUN_STEPS.length}>
+      {RUN_STEPS.map((s, i) => (
+        <li key={s.id} className="grid min-w-0 grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3 sm:block" data-thesis-step={s.id}>
+          <div className="flex items-center gap-2">
+            <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center border border-ink bg-white font-mono text-xs tabular-nums text-ink" aria-hidden="true">{i + 1}</span>
+            <span className="hidden h-px flex-1 bg-rule sm:block" aria-hidden="true" />
+          </div>
+          <div className="min-w-0 sm:mt-2">
+            <p className="m-0 text-sm font-semibold leading-snug text-ink">{s.label}</p>
+            <p className="m-0 mt-0.5 max-w-[68ch] text-xs leading-normal text-ink">{s.line}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 export function HowItWorks({ at = null, compact = false }: { at?: number | null; compact?: boolean }) {
   // chain 800 (session 13081, look B, from chain 820's wiring-thesis.patch): the page's strip is a plain numbered list

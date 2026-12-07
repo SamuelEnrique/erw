@@ -151,7 +151,9 @@ test("the address holds the run and the tab; what it cannot be is dropped", () =
   assert.deepEqual(v.choiceOf({ run: "a b;drop", tab: "export" }), { run: null, tab: "scope" });
   assert.deepEqual(v.choiceOf({ run: [RUN, "x"], tab: ["policy"] }), { run: RUN, tab: "policy" });
   // session 169, the owner's ruling: the market research's tabs first, then the connector tabs
-  assert.deepEqual(v.TABS.map((t) => t.label), ["Scope and definitions", "Trends", "Capital", "Policy", "Risks", "Incumbents", "Timing", "References",
+  // session 14502 (Samuel's ruling of 6 December 2026): the tab "Incumbents" reads "Companies"; its id is unchanged
+  assert.equal(v.TABS.find((t) => t.id === "incumbents").label, "Companies");
+  assert.deepEqual(v.TABS.map((t) => t.label), ["Scope and definitions", "Trends", "Capital", "Policy", "Risks", "Companies", "Timing", "References",
     "Company landscape", "Deal funnel", "Pipeline map", "Success stories", "Investors"]);
 });
 test("a cell is a number only when it reads as one; anything else is not drawn", () => {

@@ -81,7 +81,22 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "marketreportanalytics.com", "openpr.com",
                  # sites of machine-written "statistics" and "best software" lists, with no publisher behind a figure
                  # (a run of 5 December ranked a company "first among the best" from one of them)
-                 "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com")
+                 "gitnux.org", "zipdo.co", "worldmetrics.org", "wifitalents.com",
+                 # session 14500 (the runs of 6 December): a seller of market reports the list did not hold, an options-flow
+                 # site's blog and company-profile aggregators, each cited for a funding round or a company's status
+                 "verishkainfo.com", "cheddarflow.com", "geothermalinsider.com", "discoveryalert.com",
+                 # the second agents' verdicts of 6 December: stock-tip and pitch sites, a blog platform and an encyclopedia
+                 # stood as the only source of a round, a status or a figure
+                 "newmarketpitch.com", "noreva.ai", "greenstocksresearch.com", "ipo.club", "fool.com", "seekingalpha.com",
+                 "enkiai.com", "dev.to", "quasa.io", "multiples.vc", "exoswan.com", "ventureatlas.org", "qai.io", "yellowcakeanalytics.com",
+    "survxcom.com", "winssolutions.org", "energyfactbook.com", "nuclearnewsnetwork.com", "energy.media",      # not medium.com or substack.com (companies publish their own announcements there) and not wikipedia.org: the saved pages of session 147 cite both, and its tests read them
+                 # the verdicts on the final round of 6 December: personal sites, stock-tip letters, content farms and
+                 # round aggregators stood behind a loan total, a company's decision and four funding rounds, where the
+                 # company's release or the established press gives the same fact
+                 "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
+                 "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
+                 "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
+                 "techwiredaily.net", "dopeswagyolo.com", "unite.ai")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
@@ -91,6 +106,30 @@ NEWSWIRES = ("globenewswire.com", "prnewswire.com", "businesswire.com", "einpres
              "newswire.com", "prweb.com")
 MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analysis|research|study|insights|trends|growth)"
                           r"|\bcagr\b|[-_/](19|20)\d\d[-_](20)\d\d[-_/]", re.I)
+
+
+MILL_PATH = re.compile(r"/(?:reports?|industry-reports?|market-reports?|industry-analysis)/[^/]*|market[-_](?:size|share|forecast)|[-_]cagr[-_]|[-_]market[-_](?:report|outlook)[-_](?:19|20)\d\d", re.I)
+
+
+# Session 14500 (the verdict on run d29458): pages a reader knows, for the rule that a figure is cited to one of them
+# when the run holds one that states it (run.py, resourced). Not a list of what may be read: every other page is read
+# as before. A government page (.gov) counts as well.
+ESTABLISHED = {
+    "reuters.com", "bloomberg.com", "bgov.com", "wsj.com", "ft.com", "nytimes.com", "washingtonpost.com", "cnbc.com", "axios.com",
+    "techcrunch.com", "finance.yahoo.com", "apnews.com", "businesswire.com", "prnewswire.com", "globenewswire.com", "morningstar.com",
+    "ans.org", "powermag.com", "utilitydive.com", "world-nuclear-news.org", "world-nuclear.org", "spglobal.com", "latitudemedia.com",
+    "canarymedia.com", "heatmap.news", "eenews.net", "power-eng.com", "neimagazine.com", "datacenterdynamics.com", "exchangemonitor.com",
+    "fortune.com", "semafor.com", "politico.com", "theinformation.com", "economist.com", "iea.org", "nei.org", "congress.gov"}
+
+
+def established(url):
+    """Is an address on a page a reader knows (ESTABLISHED, with any subdomain, or a .gov host)?"""
+    try:
+        import urllib.parse
+        host = (urllib.parse.urlsplit(url or "").hostname or "").lower()
+    except ValueError:
+        return False
+    return bool(host) and (host.endswith(".gov") or any(host == h or host.endswith("." + h) for h in ESTABLISHED))
 
 
 def blocked_host(url):
@@ -106,6 +145,10 @@ def blocked_host(url):
     hit = next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
     if not hit and any(host == h or host.endswith("." + h) for h in NEWSWIRES) and MILL_RELEASE.search(u.path or ""):
         hit = f"{host} (a market-report release)"
+    # session 14500: a seller the list does not know yet is known by its address, on a commercial host only (a public
+    # body's or a laboratory's own market report, nlr.gov's "2025 U.S. Geothermal Market Report", stays readable)
+    if not hit and host.rsplit(".", 1)[-1] in ("com", "co", "io", "net", "biz", "info", "in") and MILL_PATH.search(u.path or ""):
+        hit = f"{host} (a market-report page)"
     return hit
 
 SEARCH_USD = 10 / 1000
