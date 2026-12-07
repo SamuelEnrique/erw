@@ -48,5 +48,12 @@ For Samuel. Every page a reviewer link opens, read as a reviewer on production t
 ## Still open
 
 1. **Thesis: no report shown.** Window 2 assembled the nuclear report again under mended checks; fresh second readers gave it 6 of 10 twice. The fault left is in the data: the fleet table counts Palisades in 2026, 95 reactors against EIA's 94. Mending it needs a model call, and window 2's USD 20 was spent. To show it anyway: one line in `site/lib/thesis/showcase.ts`, and a landing after the freeze on your word.
-2. **ERCOT's prices stop at 29 November,** and the data machine's `dm_datacenter_page` step fails every day. Datacenters' ERCOT window is therefore a month behind. A helper is reading both now. A data refresh is allowed under the freeze.
+2. **ERCOT's zone prices stop at 29 November,** so Datacenters' ERCOT window is a month behind CAISO and SPP. This is not a code fault.
+   - ERCOT posts the zone workbooks once a week, on Sundays. Today's was posted at about 14:00 UTC.
+   - The data machine's daily runs of 5 and 6 December were both closed at the step `dm_predict_ahead`, before the zone refresh and the page builder ran. Task result 0xC000013A, a console close; the cause of the close is not found.
+   - The `dm_datacenter_page` TypeError in the log is from 4 December. It was mended on 5 December.
+   - I did not refresh by hand: main on the data machine holds the dead run's files.
+   - The 17:00 UTC run on 7 December refreshes both by itself if it gets past `dm_predict_ahead`. The freeze allows it, as a data refresh.
+   - The by-hand commands are in the session 14100 report.
+   - A lasting mend for your ruling: keep the load zones the daily ERCOT reports already carry. That is a table change.
 3. **Model spend:** window 2 spent USD 19.60 of the 20 its word allowed. This window spent none.
