@@ -37,6 +37,7 @@ For Samuel. Every page a reviewer link opens, read as a reviewer on production t
 - **Controls:** every button, tab, fold and select on 13 pages, at both widths (up to 40 a page), used once each: 0 faults, 0 page errors (`controls.mjs`).
 - **Payload:** the reviewer payload scan, read from production. It found no battery figure and no held figure, only the two hidden names above.
 - **Ask:** no question was sent from this window (no model spend here). Window 2 asked one.
+- **Rechecked at 20:30 PST (04:30 UTC):** the walk at 1280 px again opened 66 pages and 872 links, with 0 console errors. The one flag is `/demos/battery`, which has been a public demo page since 30 November.
 
 ## Landed tonight (each gated in full; snapshot of the 29 live pages before and after: 0 differences each)
 
