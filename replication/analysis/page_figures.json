@@ -1,6 +1,6 @@
 {
  "_about": "Research (/research): the figures the page prints, each with its check key (a callout's Num key; the weekly chart's finding sentence has none), the text the page shows, the number in it, its decimals and the tolerance to which the replication must meet it (half of the last shown digit), the figure of the card's numbers it is, and the download it is rebuilt from. Written by figures_of_the_page.py from the cards' own files (site/data/findings/<card>.json, which site/scripts/check-values.mjs holds the page to) and the newest Roundup's chart. A figure the page prints as \"license needed\" has no number here.",
- "written_for_day": "2026-12-04",
+ "written_for_day": "2026-12-06",
  "held_grids": [
   "isone",
   "miso",
@@ -21,8 +21,8 @@
   "queue_divorce": "2026-12-04T21:34:42Z",
   "who_rescues_whom": "2026-11-12T18:03:01Z",
   "siting_battery_swing": "2026-11-12T18:04:10Z",
-  "siting_flexible": "2026-12-04T21:34:00Z",
-  "siting_gigawatt": "2026-12-04T21:34:00Z"
+  "siting_flexible": "2026-12-06T21:48:28Z",
+  "siting_gigawatt": "2026-12-06T21:48:28Z"
  },
  "week": "2026-W45",
  "week_card": "",

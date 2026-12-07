@@ -7,6 +7,8 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Tip } from "@/components/tool/ToolPage";
+import { useReviewerView } from "@/components/grid/ReviewerSafe";
+import { heldWord } from "@/lib/reviewer";
 import { COLUMNS, CURTAIL_WORDS, GRID_NAMES, GRID_ORDER, PROFILES, PROFILE_ORDER, SITING_DEFAULTS, SITING_LIMITS, SORT_WORDS, hasStrike, sitingHref, type ColumnId, type ProfileId, type SitingInputs } from "@/lib/siting";
 
 const field = "mt-1 block w-full max-w-full border border-rule bg-white px-2 py-1 text-sm text-ink";
@@ -16,6 +18,7 @@ const two = (v: number) => v.toFixed(2);
 // every cost part is held) and the two rows set side by side as A and B, each folded under its own heading.
 export function AllGridsForm({ x, rows }: { x: SitingInputs; rows: { id: string; label: string }[] }) {
   const router = useRouter();
+  const reviewer = useReviewerView();  // chain 800, session 14100 (audit F4)
   const p = PROFILES[x.profile];
   const go = (change: Partial<SitingInputs>) => router.push(sitingHref(x, change), { scroll: false });
   const reset = (name: string, label: string, change: Partial<SitingInputs>) => (
@@ -102,7 +105,12 @@ export function AllGridsForm({ x, rows }: { x: SitingInputs; rows: { id: string;
         </label>
         <fieldset className="mt-2"><legend className="text-sm">Grids shown</legend>
           <span className="mt-1 grid grid-cols-2 gap-x-2 text-sm">
-            {GRID_ORDER.map((g) => <label key={g} className="flex items-center gap-1"><input type="checkbox" name="grid" value={g} defaultChecked={x.grids.includes(g)} key={`g${g}${x.grids.join()}`} />{GRID_NAMES[g]}</label>)}
+            {/* chain 800, session 14100 (audit F4; Samuel's rule of 6 December 2026: every control on a reviewer page leads to a
+                page a reviewer can open): a held grid ticked and shown sent a reviewer to ?grid=pjm, which the proxy answers with
+                the in-review page (lib/reviewer.ts queryMay). The held grids' boxes are not drawn for a reviewer: the server's
+                HTML is the reviewer's (useReviewerView is true until /api/reviewer answers), and data-grid lets
+                app/globals.css hide one as it hides the Datacenters page's grid list */}
+            {GRID_ORDER.filter((g) => !(reviewer && heldWord(g))).map((g) => <label key={g} className="flex items-center gap-1" data-grid={g}><input type="checkbox" name="grid" value={g} defaultChecked={x.grids.includes(g)} key={`g${g}${x.grids.join()}`} />{GRID_NAMES[g]}</label>)}
           </span>
           <span className="mt-1 block text-xs text-muted" data-default="grid">Default: none ticked, every grid</span>
         </fieldset>

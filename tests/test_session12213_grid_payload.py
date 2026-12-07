@@ -213,6 +213,13 @@ class TheCacheIsKept(unittest.TestCase):
         for f in readers_13120:
             self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
         allowed = allowed | readers_13120
+        # chain 800, session 14100 (the reviewer link audit's F1 to F3): Datacenters draws its three CSV links for the
+        # internal view alone (their routes answer 404 to anyone else while the page is in review); the page is drawn
+        # for each request already (force-dynamic), so nothing cached is lost
+        readers_14100 = {"app/cost-of-power/page.tsx"}
+        for f in readers_14100:
+            self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
+        allowed = allowed | readers_14100
         self.assertEqual({q for q, s in files.items() if re.search(r'from "[^"]*/ExchangeView"', code_of(s))}, {"app/grid/page.tsx"})
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)

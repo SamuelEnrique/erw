@@ -1563,7 +1563,7 @@ The tools' pages, Analysis:
 - /research (Research): Ask for an analysis, today's chart and this week's, and the findings library: one card a screen, by grid and topic, each with its data and, where the card has them, its Python and Stata files.
 - /events (Events): What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids, the August 2020 heat in CAISO, Winter Storm Elliott and the summer 2023 heat in ERCOT.
 - /policy (Policy): Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones.
-- /thesis (Thesis Builder): Type a niche and get a sourced market report of it: scope and definitions, five trends each drawn with a real series, capital, incumbents, risks, policy and timing, every figure with its source; the company landscape, deal funnel and pipeline fill from a data provider's answer you paste from your own account. Internal.
+- /thesis (Thesis Builder): Type a niche and get a sourced market report of it: scope and definitions, up to five trends each drawn with a real series, capital, the companies its sources name, risks, policy and timing, every figure with its source; the company landscape, deal funnel and pipeline fill from a data provider's answer you paste from your own account. Internal.
 - /ai-energy (Energy per AI query, as published): Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own words, with its date and what it measures; nothing averaged, summed or ranked.
 
 The tools' pages, Games:

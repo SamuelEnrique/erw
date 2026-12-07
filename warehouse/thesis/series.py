@@ -561,8 +561,11 @@ def narrow(cat, text, n=NARROW_TO, us_first=True, primary=""):
         us = 0
         if us_first:
             us = (2 if is_us(e.get("table")) else 0) + (1 if re.search(r"(^|[^a-z])(us|usa|nus|us-total|lower 48|us48|national)([^a-z]|$)", str(e.get("entity", "")).lower()) else 0)
-        scored.append((us > 0, hit, us, e.get("n", 0), e))
-    scored.sort(key=lambda x: (-int(x[0]), -x[1], -x[2], -x[3], x[4]["id"]))
+        scored.append((us > 0, hit, us, e.get("n", 0), e, len(first & have)))
+    # session 14500: the niche's own words first, then a US table, then the other words. A US table with one loose word
+    # no longer ranks above a grid's table that names the niche's subject (California's curtailment, in a table whose
+    # name does not say US, never reached a transmission niche's list of eighty).
+    scored.sort(key=lambda x: (-min(x[5], 3), -int(x[0]), -x[1], -x[2], -x[3], x[4]["id"]))
     return [s[4] for s in scored[:max(0, n - len(outside))]] + outside
 
 
@@ -744,7 +747,7 @@ def _env_key(name):
         return None
 
 
-def describe(s):
+def describe(s, for_writer=False):
     """The series' numbers as text, for the literal-number check of the sentence written about it: every value with
     its period, then the first and the latest value and the change between them, as the sentence may state them."""
     pts = s["points"]
@@ -755,4 +758,47 @@ def describe(s):
     if first[1]:
         ch = (last[1] - first[1]) / abs(first[1]) * 100
         extra = [f"change from {first[0]} to {last[0]}: {ch:.0f}% ({ch:.1f}%)", f"ratio {last[1] / first[1]:.1f}"]
+    # Session 14500 (6 December 2026): the changes a reader asks of a series first, so that the sentence may state them
+    # and the number check finds them: from the period before the latest, from the same period a year earlier (a
+    # series within the year), and since its highest value; and the highest and lowest values with their periods.
+    def change(a, b, words):
+        if a[1] and a[0] != b[0]:
+            c = (b[1] - a[1]) / abs(a[1]) * 100
+            extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}")
+    vals = [p for p in pts if p[1] is not None]
+    recent = annual = False
+    if len(vals) >= 3:
+        # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given
+        # an annual series is one by its frequency: a warehouse table writes a year as 2025-01-01, the EIA's API as 2025
+        annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly") or len(str(last[0])) <= 4
+        dated = str(last[0])[:4].isdigit()
+        back = lambda n: next((p for p in vals if str(p[0]) == f"{int(str(last[0])[:4]) - n}{str(last[0])[4:]}"), None) if dated else None      # noqa: E731
+        if annual:
+            change(vals[-2], last, "change from the period before,")
+        year_ago = back(1)
+        if year_ago is not None and year_ago[0] != vals[-2][0]:
+            change(year_ago, last, "change from a year earlier,")
+            recent = True
+        # an annual series long enough: the change over five and over ten years (a reader's "how fast lately", where the
+        # first year of a long series is decades back)
+        if annual:
+            for n, words in ((5, "change over five years,"), (10, "change over ten years,")):
+                then = back(n)
+                if then is not None and then[0] != first[0]:
+                    change(then, last, words)
+                    recent = True
+        hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
+        extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
+        if hi[0] not in (first[0], last[0]):
+            change(hi, last, "change since the highest value,")
+    if for_writer and recent:
+        # the writer is shown the last twelve values and no change from a first year decades back: it then states the
+        # five- or ten-year change (the check's own text, for_writer False, keeps every value and every change)
+        extra = [x for x in extra if not x.startswith(f"change from {first[0]} to ") and not x.startswith("ratio ")]
+        lines_ = lines_[-13:]
+    if for_writer and annual:
+        # a yearly value is the year's (the warehouse stamps it with the year's first day): the writer reads "2026", and
+        # does not write "on 1 January 2026"
+        lines_ = [re.sub(r"\b(\d{4})-01-01\b", r"\1", x) for x in lines_]
+        extra = [re.sub(r"\b(\d{4})-01-01\b", r"\1", x) for x in extra]
     return f"{s['title']} ({s['unit']}), {s['source']}: " + "; ".join(lines_ + extra) + f"; {len(pts)} values"

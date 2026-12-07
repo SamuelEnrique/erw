@@ -39,6 +39,7 @@ import { PriceControls, priceLine, priceRange as mapPriceRange, priceValue, useP
 import { netFromPage, netToPage } from "@/lib/gridtool";
 import { useInternal } from "@/components/Internal";
 import { useReviewer } from "@/components/Reviewer";
+import { heldWord } from "@/lib/reviewer";  // chain 800, session 14100 (audit F5)
 import { GRAVITY_CENTER, GRAVITY_GRIDS, netImportAt, notDrawnWords } from "@/lib/networkGravity";
 // chain 800, session 13094 (the laptop's audit rows LA58, LA61, LA63): the hour's notes and the gravity key in hover tips,
 // the trace's note in a Fold, the counts computed from the snapshot, two notes held to the measure
@@ -515,7 +516,9 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const shared = v3 ? sharedQuery({ view: view.key as ViewKey, t: view.key === "live" && hour === openHour ? null : (isDayView ? ts.slice(0, 10) : ts),
-    grid: pick?.id ?? null, batteries: batteriesOn, prices: pricesOn, trace: traceOn }) : "";
+    // chain 800, session 14100 (audit F5; Samuel's rule of 6 December 2026): a reviewer's pick of a held grid (PJM, MISO, NYIS,
+    // ISNE) is not written into the address, which the proxy would answer with the in-review page on a reload or a copy
+    grid: pick && !(reviewer && heldWord(pick.id)) ? pick.id : null, batteries: batteriesOn, prices: pricesOn, trace: traceOn }) : "";
   useEffect(() => {
     if (!v3 || !restored || playing) return;  // while it plays the address would change five times a second
     window.history.replaceState(null, "", `${window.location.pathname}${page ? netToPage(page.keep, withShape(shared, shape)) : withShape(shared, shape)}`);
