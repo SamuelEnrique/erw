@@ -1,0 +1,10 @@
+unlock: 303
+stranger /internal/findings: 404; 13145 bytes; 'Read again' lines 0; in review words: False
+stranger /research: 200; 18642 bytes; 'Read again' lines 0; in review words: True
+internal /internal/findings: 200; 18095373 bytes; dashes 0
+drafts drawn 42 (distinct 42); 'Read again' lines 40; with a flag 19; with no flag 21; with a note 20; with a place on the list 0
+the file: drafts 549; counts {'drafts': 549, 'forty_no_flag': 21, 'listed': 147, 'rest_no_flag': 177}
+lines whose flag count differs from the file's: 0 ; drawn drafts with no line: 2
+first line as drawn: Read again, 7 December 2026 : no flag Noted: fewer than 8 full years (finding 7; no floor of eight years, ruled 29 November) . i 7 full years, 2019 to 2025. By the engine's own rule: a trend. A straight line through the years: p 0.0004. A flag names what to look at before the sentence is used; it does not say the figure is wrong, and a draft with no flag is not approved. 
+held-area drafts in the file 31; their lines with a decimal figure before the hover text: 2
+internal /research: 200; 829415 bytes; 'Read again' lines 0; dashes 0; title Research | ERW

@@ -13,7 +13,7 @@ Between the audit and this pass you decided most of it: the rulings of 29 Novemb
 - **The scanner's real flags (finding 10).** 56 days of runs are here. On 6 December: 203 flags over 44,879 series. The audit's simulated rates were for daily series; 200 of the 203 flags are records of monthly series, so the two cannot be set side by side. In the daily and sub-daily tables alone there were 3 flags where the audit's lowest share gives 4.2: no difference at that size. 197 of the 203 were also flagged on each of the last seven days, and 141 are one month's points (July 2026).
 - **Finding 2 today: changed in part, and answered in part.** By the landings of 26 to 30 November the gallery, the weekly results and the impact study's download no longer carry ISO-NE's, MISO's or NYISO's prices, with one file left: a NYISO watch chart of 8 November, 104 plotted points, is still in the public repository. Your answer 4 settles EIA's rows for those grids' areas (public), and your answer 5 SPP's prices (read). The hunt's and the scanner's own license checks are as the audit found them.
 - **The weekly hunt (the first open item).** Its arithmetic is right in every row that could be re-done. Its two open drafts carry five faults of words or precision (a card box that reads "5 of 3", a caption that names three tests where five decided, a step said only in a footnote, 0.052 printed as "0.1", a direction line that does not match its years), and they were built again on four Saturdays and added on none.
-- **Still open.** No Stata on this machine either. No page was drawn in this pass (the build lock was with the landing desk); the reading in the internal view follows after the freeze and will be added under item 7.
+- **Still open.** No Stata on this machine either. The internal page was read on a local build of the branch (item 7): a line for each of the 549 deep drafts, none on a page a reviewer is shown; no browser drew it.
 
 ## The items
 
@@ -25,7 +25,7 @@ Between the audit and this pass you decided most of it: the rulings of 29 Novemb
 | 4 | The scanner's real `flags.json` | 56 days read; rates by rule and by grain; persistence; the six drafts of 6 December recomputed | `d3_report.md` |
 | 5 | Finding 2, which the audit put first | Each of its five places read again against the files of this checkout; your answers of 30 November read | `d6_report.md` |
 | 6 | The weekly hunt's 20 patterns not re-run | The run of 5 December read; its claim arithmetic and seven measures re-done by hand | `d7_report.md` |
-| 7 | No Stata, no page | Stata: none here. The page: after the freeze | below |
+| 7 | No Stata, no page | Stata: none here. The internal page: read on a local build of the branch | `d19_read.out` |
 | 8 | (not in the audit) What you decided on 29 and 30 November | Each read against today's code, runs and review list; the audit's own 19 tests run again | `d11_audit_tests.out`, `d11_whole502.out`, `d11_whole164.out`, `d11_cards.out` |
 | 9 | (not in the audit) A cold read of this file and the reading list | A reader that saw none of the argument checked each figure against its paper | `d10_report.md` |
 
@@ -116,7 +116,8 @@ What was read: the files of this checkout (the branch `wip/c805-dec6`, which hol
 ### 7. Stata, and the page
 
 - **Stata:** none on this machine (no `stata` on the path, none under Program Files). Every do-file is still read, not run.
-- **The page:** not yet read. After 05:00 UTC a local build of `wip/c805-partd` will be read in the internal view (`/internal/findings` with its new line beside each draft, and `/research`), and the result added here.
+- **The page, read on a local build of `wip/c805-partd`** (01:14 to 01:16 UTC, port 4819, never production; `d19_read.out`). A stranger gets 404 at `/internal/findings` and the in-review page at `/research`. In the internal view `/internal/findings` answers 200: the review list gives it 623 drafts (620 waiting, 1 asked for a full card, 1 approved, 1 dismissed); the sheet's forty are drawn first, each with its line "Read again" (19 with a flag, 21 with none, 20 with a note), and the page holds a line for every one of the 549 deep drafts, shown as the browser's filters reach them (198 with no flag, 147 with a place on the reading list; every flag count and place equal to the tool's file). A line gives the flags, the notes, the years and the straight line's p; it gives no figure of the draft's measure, for a held-area draft or any other. `/research` in the internal view answers 200 and carries no such line. Neither page holds a dash. The branch changes five files under `site/`, all of the internal page (its page file, one component, one library file, one data file, one test); no page a reviewer is shown reads any of them.
+- **What the read did not do.** No browser drew the page: the 509 drafts beyond the forty were counted in the page's payload, not seen drawn after a filter. No click was made (approve, dismiss), and none should be by a session.
 
 ### 8. What you decided on 29 and 30 November, today
 
