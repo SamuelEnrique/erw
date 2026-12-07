@@ -39,7 +39,7 @@ None. Every landing's snapshot of the 29 live pages, before and after, showed 0 
 - **Ask:** window 2 asked one question on production (USD 0.17), and the answer was right.
 - **Payload scan** (a copy of `check-reviewer-payload.mjs` reading production): no battery figure and no held figure. Two findings were left as they are:
   - The note `price_board_v4` carries NYISO and ISO-NE as names, with no figure.
-  - The scan's own list holds a stale card address that answers 404. No page links it.
+  - The scan built its list from this machine's `site/data/findings`, which holds an untracked hand-run card (`queue_divorce__first_year-2010`). Production does not have that card, so it answered 404. The walk found no page linking it.
 - **Result:** `docs/reviews/scv-go.md` (pushed 02:30 UTC, `60e584574`), one row a page with its pictures.
 
 ## E. The freeze (05:00 UTC)
@@ -49,7 +49,13 @@ See "To finish" if it is not yet landed when this report is read.
 ## F. Forward work
 
 - **Battery after-tax model** (`wip/c800-s141-tax`): ITC under 48E with its adders, the 50 percent basis reduction, MACRS computed from the statute, bonus depreciation, the NOL 80 percent limit, the credit floor and its carryforward, and transfer. Internal view only; it lands after the freeze.
-- **Generator tool** (the seller page, internal view only): begun on `wip/c800-s141-gen`.
+- **Generator tool** (the seller page, internal view only), on `wip/c800-s141-gen`, gated as `70c3dfacb`:
+  - What negative prices do to a plant's sales: stopping below zero, or below minus the credit over one less the tax rate when the plant earns a production credit.
+  - The 45Y against 48E election for three owners: a tax-paying owner, a project company alone (loss carryforward, the credit floor, the 22-year carryforward), and a project that sells the credit (6418).
+  - The breakeven production credit. At the page's defaults: ERCOT solar USD 27.22 per MWh, CAISO solar 35.97.
+  - Statute citations read at law.cornell.edu on 7 December. The helper's first draft had cited the 10-year period and the inflation factor wrongly; both are corrected.
+  - The 48(a)(12)(C) domestic content increase (2 or 10 points) confirms the battery module's constants.
+- **Data:** ERCOT zone prices end on 29 November. This is not a code fault: ERCOT posts a weekly workbook, and the data machine's runs of 5 and 6 December were closed at `dm_predict_ahead`, before the refresh. Task result 0xC000013A; the cause was not found. The 17:00 UTC run on 7 December refreshes them. By hand, after that run lets go of the lock: `warehouse/connectors/ercot_zone_prices.py --refresh` under `lock.py run`, then the validator, coverage, archive and the Redivis draft for that table, then `bash runs/c800/rebuild_d14.sh`.
 
 ## Decisions made without Samuel
 
