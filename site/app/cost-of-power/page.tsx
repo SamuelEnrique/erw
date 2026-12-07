@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Brand } from "@/components/Brand";
+import { InternalOnly } from "@/components/grid/InternalOnly";  // chain 800, session 14100: the CSV links, internal view alone
 import { Num } from "@/components/Num";
 import { ParamChoice } from "@/components/tool/ParamChoice";
 import { PriceYearsNav } from "@/components/tool/PriceYearsNav";
@@ -379,10 +380,15 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 <p className="mt-2 max-w-3xl text-xs text-muted" data-grid-links="1">
                   The grid&apos;s own figures<Tip label="the grid's own figures" id="dc-grid-links">On their pages: <Link href={`/demand?area=${x.grid}`}>demand growth</Link>, <Link href={`/grid?view=mix&grid=${x.grid}&mix=stress`}>how hard the grid works</Link>, <Link href={`/grid?view=clean&grid=${x.grid}`}>how clean, and when</Link>, <Link href={`/queues?grid=${x.grid}&tech=all`}>interconnection queues</Link>, <Link href="/datacenters">the datacenter tracker</Link>.</Tip>
                 </p>
+                {/* chain 800, session 14100 (audit F1, F2; Samuel's rule of 6 December 2026: every link on a reviewer page opens):
+                    the two CSV routes answer 404 to all but the internal view while the page is in review (months.csv and
+                    tables.csv, route.ts), so the links are drawn for the internal view alone, decided on the server */}
+                <InternalOnly>
                 <p className="mt-2 max-w-3xl text-xs text-muted" data-months-csv="1">
                   <a href={`${MONTHS_CSV}${suffix}`} download>Every month, CSV</a><Tip label="every month, CSV" id="dc-months">A flat load&apos;s price, this load&apos;s, the foreseen price, the hours off and the cost for {size}, each month and each year held, and the hours at or above the scarcity level and the grid&apos;s carbon intensity in each.</Tip>
                   {" "}<a href={`${TABLES_CSV}${suffix}`} download>The other tables, CSV</a><Tip label="the other tables, CSV" id="dc-tables">The three answers below (the scarce hours by month and clock hour, the carbon by way and by year, the large load reports), the grid&apos;s own figures as the page drew them until session 213 (the queue, the large load, how long a large load waits by stage, the rules in motion), every region of {g.name} over its own last twelve months, {x.grid === "ercot" ? "Texas's delivery tariffs line by line as filed, " : ""}the Commission&apos;s transmission charge matrix{x.grid === "nyiso" && NY_SHOWN ? `, and New York's load in line, request by request (${whole(NYLOAD.total.requests)})` : ""}.</Tip>
                 </p>
+                </InternalOnly>
                 </Fold>
                 <Fold label="Method" value="how the figures are computed">
                   <p className="text-sm"><Link href={METHOD}>Method note</Link>. <Link href={ALGORITHM}>The algorithm, step by step</Link>.</p>
@@ -512,7 +518,8 @@ function DeliveryTable({ parts, mw, size, href }: { parts: UtilityDelivery[]; mw
       <p className="mt-2 max-w-3xl text-xs text-muted" data-delivery-note="1">
         How these are counted<Tip label="how these charges are counted" id="dc-delivery">For a flat {size} load served at transmission voltage, in the area of each of Texas&apos;s four large wires utilities, as one retail customer. A component is the sum of that utility&apos;s tariff lines of that kind ({lines} lines in all): a rate per kW a month is counted on the load&apos;s size, a rate per retail customer a month is spread over the year&apos;s energy, a rate per kWh stands as it is. Two conversions are not the tariff&apos;s: a rate per kVA needs the load&apos;s power factor and a rate per meter or per ESI ID the site&apos;s count of meters, so a figure resting on either is marked conditional and is left out of the first total; the second total counts them at a power factor of 1 and one meter.
         {left ? ` In neither total, because the tariff applies them only to some loads: ${named.join("; ")}.` : ""}{unread ? ` ${unread} lines whose unit names no basis are left out too.` : ""} Each figure is rounded to the cent, so a total can differ from the sum of its rows by a cent. These charges are never added to the market cost above; to count one in a scenario, type its total as that scenario&apos;s delivery and other charges.
-        {" "}<a href={href} download>The tariff lines as filed, CSV</a>: each schedule&apos;s name, its rate and unit as printed, its page, its date and its document (the table &quot;delivery&quot;).</Tip>
+        {/* chain 800, session 14100 (audit F3): the tables.csv route answers 404 to all but the internal view (see above) */}
+        <InternalOnly>{" "}<a href={href} download>The tariff lines as filed, CSV</a>: each schedule&apos;s name, its rate and unit as printed, its page, its date and its document (the table &quot;delivery&quot;).</InternalOnly></Tip>
       </p>
     </div>
   );
