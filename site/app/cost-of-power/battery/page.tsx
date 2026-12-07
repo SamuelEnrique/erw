@@ -17,6 +17,7 @@ import { parseView } from "@/lib/battery/view";
 import { attempt } from "@/lib/supabase";
 import { STORAGE_VARS as nodeVars, storageRows } from "@/lib/nodebasisread";
 import { CostTabs } from "../Tabs";
+import { AfterTax } from "./AfterTax";
 import { Income } from "./Income";
 import { V } from "./nums";
 import { NODE_LIST, placeNotes } from "./place";
@@ -291,6 +292,8 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
                 <div data-question="2">
                 <ToolSection title="Is it worth building?" id="scenarios">
                   <Scenarios x={x} />
+                  {/* chain 800, session 14100: the after-tax model to an operator's depth, the internal view only (AfterTax.tsx) */}
+                  {internal ? <AfterTax mw={x.mw} /> : null}
                 </ToolSection>
                 </div>
 
