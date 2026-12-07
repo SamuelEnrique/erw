@@ -1,0 +1,261 @@
+FFFF.FFFF.FFFFF.FFF.F.FF                                                 [100%]
+================================== FAILURES ===================================
+__________ TheTestsBox.test_no_box_prints_more_passed_than_there_are __________
+
+self = <test_session14506_hunt_words.TheTestsBox testMethod=test_no_box_prints_more_passed_than_there_are>
+
+    def test_no_box_prints_more_passed_than_there_are(self):
+        for region in SERIES:
+            a, b = built(region)[0]["callouts"][2]["after"]["text"].split(" of ")
+>           self.assertLessEqual(int(a), int(b), region)
+E           AssertionError: 5 not less than or equal to 3 : caiso
+
+tests\test_session14506_hunt_words.py:92: AssertionError
+__________ TheTestsBox.test_the_count_is_over_the_tests_that_decided __________
+
+self = <test_session14506_hunt_words.TheTestsBox testMethod=test_the_count_is_over_the_tests_that_decided>
+
+    def test_the_count_is_over_the_tests_that_decided(self):
+        card, c = built("ercot_made_up")
+        passed = sum(1 for t in c["tests"] if t["passed"])
+        self.assertLess(passed, len(c["tests"]))
+>       self.assertEqual(card["callouts"][2]["after"]["text"], f"{passed} of {len(c['tests'])}")
+E       AssertionError: '2 of 3' != '2 of 5'
+E       - 2 of 3
+E       ?      ^
+E       + 2 of 5
+E       ?      ^
+
+tests\test_session14506_hunt_words.py:87: AssertionError
+_________________ TheTestsBox.test_the_label_names_no_number __________________
+
+self = <test_session14506_hunt_words.TheTestsBox testMethod=test_the_label_names_no_number>
+
+    def test_the_label_names_no_number(self):
+        for region in SERIES:
+            label = built(region)[0]["callouts"][2]["label"]
+            self.assertTrue(label.strip(), region)
+            self.assertNotRegex(label, r"\d", region)
+            for w in NUMBER_WORDS:
+>               self.assertNotRegex(label.lower(), rf"\b{w}\b", region)
+E               AssertionError: Regex matched: 'three' matches '\\bthree\\b' in 'the three tests' : caiso
+
+tests\test_session14506_hunt_words.py:100: AssertionError
+_____________ TheTestsBox.test_the_two_drafts_passed_five_of_five _____________
+
+self = <test_session14506_hunt_words.TheTestsBox testMethod=test_the_two_drafts_passed_five_of_five>
+
+    def test_the_two_drafts_passed_five_of_five(self):
+        for region in ("caiso", "ercot"):
+            card, c = built(region)
+            self.assertEqual(len(c["tests"]), 5, region)
+            self.assertTrue(c["passed"], region)
+>           self.assertEqual(card["callouts"][2]["after"], {"period": "tests passed", "text": "5 of 5"}, region)
+E           AssertionError: {'period': 'tests passed', 'text': '5 of 3'} != {'period': 'tests passed', 'text': '5 of 5'}
+E           - {'period': 'tests passed', 'text': '5 of 3'}
+E           ?                                          ^
+E           
+E           + {'period': 'tests passed', 'text': '5 of 5'}
+E           ?                                          ^
+E            : caiso
+
+tests\test_session14506_hunt_words.py:81: AssertionError
+_ ThePrintedFigures.test_a_clock_claim_whose_values_do_not_subtract_by_design_keeps_its_decimals _
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_a_clock_claim_whose_values_do_not_subtract_by_design_keeps_its_decimals>
+
+    def test_a_clock_claim_whose_values_do_not_subtract_by_design_keeps_its_decimals(self):
+        # chain 795: an hour of the day that wraps at midnight is printed as measured (23.5, then 0.5) and its change is one hour
+>       self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), {"first": 23.5, "last": 0.5, "change": 1.0}), (1, 1))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'claim_decimals'
+
+tests\test_session14506_hunt_words.py:184: AttributeError
+_ ThePrintedFigures.test_a_pattern_whose_figures_already_print_right_keeps_its_decimals _
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_a_pattern_whose_figures_already_print_right_keeps_its_decimals>
+
+    def test_a_pattern_whose_figures_already_print_right_keeps_its_decimals(self):
+>       self.assertEqual(hunt.claim_decimals(dict(P, decimals=2), self.claim(1.0, 5.0)), (2, 2))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'claim_decimals'
+
+tests\test_session14506_hunt_words.py:161: AttributeError
+________ ThePrintedFigures.test_a_small_change_is_not_printed_as_zero _________
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_a_small_change_is_not_printed_as_zero>
+
+    def test_a_small_change_is_not_printed_as_zero(self):
+        # 21.6 and 21.6 with a change of 0.0 at one decimal; 21.60, 21.64 and 0.04 at two
+>       self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), self.claim(21.60, 21.64)), (2, 2))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'claim_decimals'
+
+tests\test_session14506_hunt_words.py:171: AttributeError
+_ ThePrintedFigures.test_at_most_four_decimals_more_then_the_change_is_printed_finer _
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_at_most_four_decimals_more_then_the_change_is_printed_finer>
+
+    def test_at_most_four_decimals_more_then_the_change_is_printed_finer(self):
+        # made up so that the rounded numbers subtract at none of one to five decimals: the two values are printed to
+        # their first digit and the change with one decimal more, so a reader sees it is not their difference
+        c = self.claim(0.04545455, 1.05454546)
+>       values, change = hunt.claim_decimals(dict(P, decimals=1), c)
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'claim_decimals'
+
+tests\test_session14506_hunt_words.py:177: AttributeError
+_______________ ThePrintedFigures.test_ercots_caption_subtracts _______________
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_ercots_caption_subtracts>
+
+    def test_ercots_caption_subtracts(self):
+        card, _ = built("ercot")
+>       self.assertIn("2019: 0.54 percent of demand. 2025: 0.05 percent of demand. A change of -0.49 percent of demand.", card["hunt"]["caption"])
+E       AssertionError: '2019: 0.54 percent of demand. 2025: 0.05 percent of demand. A change of -0.49 percent of demand.' not found in "ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand.\n2019: 0.5 percent of demand. 2025: 0.1 percent of demand. A change of -0.5 percent of demand.\n\nChecked three ways before it was drafted:\n1. More than one year: 4 of the 6 full years after 2019 lie below 2019's value.\n2. Another window: from 2020 to 2025 the change is -0.4, from 2019 to 2024 it is -0.4.\n3. The sample: 2019 holds 363 and 2025 holds 362 observations; the floor is 330.\n\nSource: the rows for ERCOT of the ERW tables eia930_daily_demand, eia930_daily_total_interchange; computed by the hunt's measure stress_day_imports (warehouse/analysis/findings/hunt_measures.py).\nComputed by the Energy Research Warehouse (ERW). Every number names the table it came from."
+
+tests\test_session14506_hunt_words.py:119: AssertionError
+_ ThePrintedFigures.test_ercots_fact_line_prints_its_last_value_to_its_first_digit _
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_ercots_fact_line_prints_its_last_value_to_its_first_digit>
+
+    def test_ercots_fact_line_prints_its_last_value_to_its_first_digit(self):
+        card, _ = built("ercot")
+>       self.assertIn("0.05 percent of demand in 2025, down from 0.54 percent of demand in 2019.", card["subtitle"])
+E       AssertionError: '0.05 percent of demand in 2025, down from 0.54 percent of demand in 2019.' not found in "ERCOT: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 0.1 percent of demand in 2025, down from 0.5 percent of demand in 2019. The direction holds in 4 of the 6 full years after 2019."
+
+tests\test_session14506_hunt_words.py:114: AssertionError
+_______ ThePrintedFigures.test_ercots_first_box_and_its_pictures_labels _______
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_ercots_first_box_and_its_pictures_labels>
+
+    def test_ercots_first_box_and_its_pictures_labels(self):
+        card, _ = built("ercot")
+        box = card["callouts"][0]
+>       self.assertEqual((box["before"]["text"], box["after"]["text"]), ("0.54 percent of demand", "0.05 percent of demand"))
+E       AssertionError: Tuples differ: ('0.5 percent of demand', '0.1 percent of demand') != ('0.54 percent of demand', '0.05 percent of demand')
+E       
+E       First differing element 0:
+E       '0.5 percent of demand'
+E       '0.54 percent of demand'
+E       
+E       - ('0.5 percent of demand', '0.1 percent of demand')
+E       ?                              ^
+E       
+E       + ('0.54 percent of demand', '0.05 percent of demand')
+E       ?      +                        ^^
+
+tests\test_session14506_hunt_words.py:124: AssertionError
+_ ThePrintedFigures.test_no_printed_value_is_off_by_more_than_half_its_own_first_digit _
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_no_printed_value_is_off_by_more_than_half_its_own_first_digit>
+
+    def test_no_printed_value_is_off_by_more_than_half_its_own_first_digit(self):
+        for region in ("caiso", "ercot"):
+            card, c = built(region)
+            first, last, change = (float(x) for x in claim_line(card))
+            for printed, v in ((first, c["first"]), (last, c["last"]), (change, c["change"])):
+>               self.assertLessEqual(abs(printed - v), 0.5 * 10 ** math.floor(math.log10(abs(v))) + 1e-12, (region, printed, v))
+E               AssertionError: 0.04801856947179294 not less than or equal to 0.0050000000010000005 : ('ercot', 0.1, 0.051981430528207064)
+
+tests\test_session14506_hunt_words.py:143: AssertionError
+_ ThePrintedFigures.test_one_more_decimal_when_the_rounded_numbers_do_not_subtract _
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_one_more_decimal_when_the_rounded_numbers_do_not_subtract>
+
+    def test_one_more_decimal_when_the_rounded_numbers_do_not_subtract(self):
+        # 1.0 and 2.1 with a change of 1.0 at one decimal; 1.04, 2.06 and 1.02 at two
+>       self.assertEqual(hunt.claim_decimals(dict(P, decimals=1), self.claim(1.04, 2.06)), (2, 2))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'claim_decimals'
+
+tests\test_session14506_hunt_words.py:167: AttributeError
+______________ ThePrintedFigures.test_the_rule_on_the_two_drafts ______________
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_the_rule_on_the_two_drafts>
+
+    def test_the_rule_on_the_two_drafts(self):
+>       self.assertEqual(hunt.claim_decimals(P, built("ercot")[1]), (2, 2))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'claim_decimals'
+
+tests\test_session14506_hunt_words.py:157: AttributeError
+__ ThePrintedFigures.test_the_three_printed_numbers_subtract_on_both_drafts ___
+
+self = <test_session14506_hunt_words.ThePrintedFigures testMethod=test_the_three_printed_numbers_subtract_on_both_drafts>
+
+    def test_the_three_printed_numbers_subtract_on_both_drafts(self):
+        for region in ("caiso", "ercot"):
+            first, last, change = (decimal.Decimal(x) for x in claim_line(built(region)[0]))
+>           self.assertEqual(last - first, change, region)
+E           AssertionError: Decimal('-0.4') != Decimal('-0.5') : ercot
+
+tests\test_session14506_hunt_words.py:136: AssertionError
+_ TheDirectionLine.test_a_clock_claim_counts_its_moves_on_the_line_the_tests_read _
+
+self = <test_session14506_hunt_words.TheDirectionLine testMethod=test_a_clock_claim_counts_its_moves_on_the_line_the_tests_read>
+
+    def test_a_clock_claim_counts_its_moves_on_the_line_the_tests_read(self):
+        # chain 795, made up: an hour of the day moving later past midnight (22.5, 23.5, 0.5, 1.5) moves up three times
+        s = {str(2019 + i): (v, 365.0) for i, v in enumerate([22.5, 23.5, 0.5, 1.5])}
+        c = hunt.test_claim(s, dict(P, period=24.0), 2026)
+>       self.assertEqual((c["direction"], c["moves_with"], c["moves"]), ("up", 3, 3))
+                                          ^^^^^^^^^^^^^^^
+E       KeyError: 'moves_with'
+
+tests\test_session14506_hunt_words.py:225: KeyError
+_________ TheDirectionLine.test_caisos_line_counts_its_two_moves_down _________
+
+self = <test_session14506_hunt_words.TheDirectionLine testMethod=test_caisos_line_counts_its_two_moves_down>
+
+    def test_caisos_line_counts_its_two_moves_down(self):
+        card, c = built("caiso")
+        values = [CAISO[y][0] for y in c["years"]]
+        down = sum(1 for a, b in zip(values, values[1:]) if b < a)
+        self.assertEqual((c["direction"], down, len(values) - 1), ("down", 2, 6))
+>       self.assertTrue(card["subtitle"].endswith("The direction holds in 2 of the 6 full years after 2019."), card["subtitle"])
+E       AssertionError: False is not true : CAISO: net imports as a percent of demand on the year's stress days, its 5 percent of days with the highest demand, 11.5 percent of demand in 2025, down from 21.6 percent of demand in 2019. The direction holds in 5 of the 6 full years after 2019.
+
+tests\test_session14506_hunt_words.py:196: AssertionError
+_______ TheDirectionLine.test_the_claim_holds_the_count_beside_test_1s ________
+
+self = <test_session14506_hunt_words.TheDirectionLine testMethod=test_the_claim_holds_the_count_beside_test_1s>
+
+    def test_the_claim_holds_the_count_beside_test_1s(self):
+        c = built("caiso")[1]
+>       self.assertEqual((c["moves_with"], c["moves"]), (2, 6))
+                          ^^^^^^^^^^^^^^^
+E       KeyError: 'moves_with'
+
+tests\test_session14506_hunt_words.py:210: KeyError
+_____________ TheDirectionLine.test_the_count_is_of_yearly_moves ______________
+
+self = <test_session14506_hunt_words.TheDirectionLine testMethod=test_the_count_is_of_yearly_moves>
+
+    def test_the_count_is_of_yearly_moves(self):
+>       self.assertEqual(hunt.moves_with([CAISO[str(y)][0] for y in range(2019, 2026)], -1.0), (2, 6))
+                         ^^^^^^^^^^^^^^^
+E       AttributeError: module 'hunt' has no attribute 'moves_with'
+
+tests\test_session14506_hunt_words.py:203: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session14506_hunt_words.py::TheTestsBox::test_no_box_prints_more_passed_than_there_are
+FAILED tests/test_session14506_hunt_words.py::TheTestsBox::test_the_count_is_over_the_tests_that_decided
+FAILED tests/test_session14506_hunt_words.py::TheTestsBox::test_the_label_names_no_number
+FAILED tests/test_session14506_hunt_words.py::TheTestsBox::test_the_two_drafts_passed_five_of_five
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_a_clock_claim_whose_values_do_not_subtract_by_design_keeps_its_decimals
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_a_pattern_whose_figures_already_print_right_keeps_its_decimals
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_a_small_change_is_not_printed_as_zero
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_at_most_four_decimals_more_then_the_change_is_printed_finer
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_ercots_caption_subtracts
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_ercots_fact_line_prints_its_last_value_to_its_first_digit
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_ercots_first_box_and_its_pictures_labels
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_no_printed_value_is_off_by_more_than_half_its_own_first_digit
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_one_more_decimal_when_the_rounded_numbers_do_not_subtract
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_the_rule_on_the_two_drafts
+FAILED tests/test_session14506_hunt_words.py::ThePrintedFigures::test_the_three_printed_numbers_subtract_on_both_drafts
+FAILED tests/test_session14506_hunt_words.py::TheDirectionLine::test_a_clock_claim_counts_its_moves_on_the_line_the_tests_read
+FAILED tests/test_session14506_hunt_words.py::TheDirectionLine::test_caisos_line_counts_its_two_moves_down
+FAILED tests/test_session14506_hunt_words.py::TheDirectionLine::test_the_claim_holds_the_count_beside_test_1s
+FAILED tests/test_session14506_hunt_words.py::TheDirectionLine::test_the_count_is_of_yearly_moves
+19 failed, 5 passed in 3.97s

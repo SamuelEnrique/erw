@@ -1,0 +1,5 @@
+rows: 137 | keys of the first: ['change', 'direction', 'drafted', 'first', 'first_year', 'key', 'last', 'last_year', 'module', 'p_trend', 'passed', 'pattern', 'q_bh', 'reason', 'region', 'region_words', 'shape', 'strength', 'tests', 'years_after', 'years_held']
+rows with a claim's three numbers: 96
+all: 96 claims; values printed with more decimals than the pattern's: 30; change printed with one more decimal than the values: 0
+passing: 25 claims; values printed with more decimals than the pattern's: 9; change printed with one more decimal than the values: 0
+how many more decimals, over all claims: {1: 25, 2: 3, 3: 1, 4: 1}
