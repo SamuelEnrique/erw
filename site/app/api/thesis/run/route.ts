@@ -4,7 +4,7 @@
 // Chain 805: a reviewer let in by the reviewer link (lib/thesis/access.ts) may start runs up to the cap the database
 // counts (migration 041, thesis_submit_by) and read the showcase's runs and its own; never a forced run.
 // Session 14502 (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer; a reviewer's POST is answered
-//   403 { ok: false, reason: "Runs are switched off during the review. ..." }
+//   403 { ok: false, reason: "Live runs are off for this preview: each run calls a paid model. ..." }
 // before anything is read, counted or queued. A reviewer still reads the showcase's runs through GET.
 // /api/* is not behind the release gate, so this route protects itself: it answers only a browser in the internal view
 // (the cookie /internal/unlock sets, as the proxy checks it). Anything else gets 404 with an empty body, as if the

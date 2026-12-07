@@ -43,9 +43,12 @@ export function runBoxLine(r: { preview: boolean; cap: number; perDay: number; l
 export const REVIEWER_RUNS_OFF = true as boolean;
 
 /** What a reviewer reads under the disabled Run button, and the route's refusal: `reports` is the number of finished
- *  reports the reviewer's page lists (lib/thesis/showcase.ts showcaseFor(true)). */
+ *  reports the reviewer's page lists (lib/thesis/showcase.ts showcaseFor(true)). Session 14504 (the ruling's own words,
+ *  B1: "one plain line says live runs are off for this preview because each run calls a paid model, and that the
+ *  reports beside it were written by this tool"): the line gives the reason, and names the reports only when the page
+ *  lists one. Until then it read "Runs are switched off during the review.", which gave no reason. */
 export function runsOffWords(reports: number): string {
-  const off = "Runs are switched off during the review.";
+  const off = "Live runs are off for this preview: each run calls a paid model.";
   if (reports <= 0) return off;
-  return `${off} ${reports === 1 ? "The finished report on this page shows" : "The finished reports on this page show"} what a run writes.`;
+  return `${off} ${reports === 1 ? "The report on this page was" : "The reports on this page were"} written by this tool.`;
 }
