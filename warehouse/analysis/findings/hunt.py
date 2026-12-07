@@ -596,8 +596,10 @@ def build_draft(P, region, words, series, c, why, module_card, tables, out_dir, 
                       "ref_lines": [{"name": f"{c['first_year']}", "value": common.round6(c["first"])}], "y_left_label": P["unit"], "decimals": P["decimals"]},
             "callouts": [common.callout("The claim", c["first_year"], val(c["first"], P), c["last_year"], val(c["last"], P)),
                          common.callout("How large", "typical yearly move", val(c["typical_move"], P), "this change, in those", common.fmt(c["strength"], 1)),
-                         common.callout("The three tests", "years on its side", f"{c['years_held']} of {c['years_after']}",
-                                        "tests passed", f"{sum(1 for t in c['tests'] if t['passed'])} of 3")],
+                         # session 14506: the tests passed over the tests that decided (it printed "5 of 3" under "The three
+                         # tests" since session 316 made them five); the label names no count, as deep/builder.py's does
+                         common.callout("The tests", "years on its side", f"{c['years_held']} of {c['years_after']}",
+                                        "tests passed", f"{sum(1 for t in c['tests'] if t['passed'])} of {len(c['tests'])}")],
             "why": "", "footnote": (f"A draft raised by the weekly hunt, version {VERSION}, on {common.now_iso()[:10]}; not reviewed. Pattern {P['name']}: {P['label']}, "
                                     f"{read_words}. Region: {words} ({region}). {tests_words}{beside}{' That second number is stated, not tested.' if beside else ''} "
                                     f"Why it was drafted: {why}. A full year is not the year under way and holds at least {int(FULL_SHARE * 100)} percent of the fullest "
