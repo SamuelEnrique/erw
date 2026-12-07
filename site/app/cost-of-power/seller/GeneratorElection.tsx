@@ -88,13 +88,13 @@ export function GeneratorElection({ grid, fuel, a, mw, transferPrice }: { grid: 
         {bt !== null
           ? <>For a tax-paying owner the production credit is worth more than a {itc30} percent investment credit above USD <Fig k="be|taxpayer" v={bt} text={two(bt)} /> per MWh in each of its {PTC_TERM} years.</>
           : <>For a tax-paying owner no production credit under USD 200 per MWh is worth a {itc30} percent investment credit.</>}
-        {" "}The statute writes the credit as {PTC_ALTERNATIVE_CENTS} cents per kWh (USD {two(PTC_ALTERNATIVE_CENTS * 10)} per MWh) with the wage and apprenticeship requirements met, in its own dollars, raised each year by the IRS&apos;s inflation factor, which this repository does not hold: compare the price here with the year&apos;s published amount.
+        {" "}The statute writes the credit as {PTC_ALTERNATIVE_CENTS} cents per kWh (USD {two(PTC_ALTERNATIVE_CENTS * 10)} per MWh) with the wage and apprenticeship requirements met (45Y(a)(2)(B)), in 1992 dollars, raised each year by the inflation adjustment factor of 45Y(c) and rounded to a tenth of a cent; the year&apos;s amount is not held in this repository: compare the price here with the year&apos;s published amount.
         {be.standalone === null ? <> A project company alone has no taxable income to use either credit against in its life at these revenues, so a credit it cannot sell is lost.</> : null}
         {" "}Energy community: {ITC_EC_ALTERNATIVE} points on the investment credit, 10 percent on the production credit.
       </p>
       <p className="mt-2 max-w-3xl text-xs text-muted">
         Sources: IRC 45Y, 48E, 50(c), 172, 38(c), 39 and 6418 as section 14 of the algorithm note cites them; the hours, data/seller/hybrid.json (warehouse/derived/seller_hybrid.py, the page&apos;s own file). A credit sold is priced only when the address gives gq (USD per USD of credit); no price is held.
-        Wind and solar facilities: Pub. L. 119-21 ends both credits for a facility placed in service after 2027 unless its construction began by 4 July 2026; whether a project qualifies is not on this page.
+        Wind and solar facilities: 45Y(d)(4)(A) and 48E(e)(4)(A), added by Pub. L. 119-21, end both credits for a wind or solar facility placed in service after 31 December 2027; under that law&apos;s sections 70512 and 70513 the change applies to facilities whose construction begins after 4 July 2026 (12 months after its enactment). Whether a project qualifies is not on this page.
       </p>
     </div>
   );

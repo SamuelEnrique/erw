@@ -23,29 +23,33 @@
 import { MACRS5, PTC_YEARS, debtService, debtYears, interestInYear, irr, npv, type Assumptions } from "@/lib/seller/finance";
 
 // ---------------------------------------------------------------------------------------------------------------------
-// Statutory parameters. Each names its section of the Internal Revenue Code (Title 26 of the United States Code). The
-// 48E figures are the ones the battery's after-tax module on wip/c800-s141-tax read on 6 December 2026 for storage
-// (48E(a)(2)(B)); for a qualified facility, 48E(a)(2)(A) gives the same two rates. The 45Y figures were written from
-// the statute's structure and are to be read against its text before this branch lands (the method note says so).
+// Statutory parameters. Each names its section of the Internal Revenue Code (Title 26 of the United States Code), as
+// amended by Pub. L. 119-21 (4 July 2025), read on 7 December 2026 at law.cornell.edu/uscode/text/26/45Y and /48E.
 
 /** IRC 11(b): 21 percent of taxable income, the federal corporate rate (finance.ts's TAX_RATE is the same figure). */
 export const FEDERAL_RATE = 21;
-/** IRC 48E(a)(2)(A): the applicable percentage for a qualified facility, 6 percent, or 30 percent where the prevailing
- * wage and apprenticeship requirements are met (or the facility is under 1 MW). */
+/** IRC 48E(a)(2)(A)(i): the applicable percentage for a qualified facility, 6 percent; 48E(a)(2)(A)(ii): the
+ * alternative, 30 percent, where the prevailing wage and apprenticeship requirements are met (or the facility is under
+ * 1 MW, or its construction began within the statute's window after the guidance). */
 export const ITC_BASE = 6, ITC_ALTERNATIVE = 30;
 /** IRC 48E(a)(3)(A): the energy community increase, 2 percentage points at the base rate and 10 at the alternative. */
 export const ITC_EC_BASE = 2, ITC_EC_ALTERNATIVE = 10;
-/** IRC 48E(a)(3)(B): the domestic content increase, 2 percentage points at the base rate and 10 at the alternative. */
+/** IRC 48E(a)(3)(B), applying the rules of IRC 48(a)(12): the domestic content increase of the credit, 2 percentage
+ * points at the base rate and 10 at the alternative. */
 export const ITC_DC_BASE = 2, ITC_DC_ALTERNATIVE = 10;
-/** IRC 45Y(a)(2): the production credit's amount, 0.3 cent per kWh, or 1.5 cents (five times) where the prevailing wage
- * and apprenticeship requirements are met, in the statute's own dollars: IRC 45Y(c) adjusts both each calendar year by
- * the inflation adjustment factor of IRC 45(e)(2), rounded to the nearest 0.05 cent. That factor is published by the
- * IRS each year and is not held in this repository, so no adjusted amount is written here. */
+/** IRC 45Y(a)(1): the credit is the kWh produced and sold times the applicable amount. 45Y(a)(2)(A): the amount is
+ * "0.3 cents"; 45Y(a)(2)(B): the alternative amount, "1.5 cents", for a facility under 1 MW (alternating current), one
+ * whose construction began before 60 days after the guidance on the requirements of 45Y(g)(9) and (g)(10), or one that
+ * meets them (prevailing wage and apprenticeship). Both "Subject to subsection (g)(7)". In the statute's own dollars:
+ * IRC 45Y(c)(1) adjusts each calendar year by the inflation adjustment factor, the 0.3 cent amount rounded to the
+ * nearest multiple of 0.05 cent and the 1.5 cent amount to the nearest multiple of 0.1 cent; 45Y(c)(3) defines the
+ * factor from the GDP implicit price deflator with 1992 as the base year. The adjusted amount the IRS publishes for
+ * each year is not held in this repository, so no adjusted amount is written here. */
 export const PTC_BASE_CENTS = 0.3, PTC_ALTERNATIVE_CENTS = 1.5;
 /** IRC 45Y(g)(7) (energy community) and 45Y(g)(11) (domestic content): each raises the production credit by 10 percent. */
 export const PTC_EC_BONUS = 0.1, PTC_DC_BONUS = 0.1;
-/** IRC 45Y(a)(1): the credit is for electricity sold in the 10 years from the facility's placed-in-service date
- * (finance.ts's PTC_YEARS). */
+/** IRC 45Y(b)(1)(B): "a facility shall only be treated as a qualified facility during the 10-year period beginning on
+ * the date the facility was originally placed in service" (finance.ts's PTC_YEARS). */
 export const PTC_TERM = PTC_YEARS;
 /** IRC 50(c)(1) and (c)(3)(A): the depreciable basis is cut by half an investment credit (finance.ts applies the same). */
 export const BASIS_REDUCTION = 0.5;
@@ -59,14 +63,14 @@ export const CREDIT_FLOOR_SHARE = 0.25, CREDIT_FLOOR_USD = 25000;
  * forward 22 years. The 3-year carryback reaches no year of a new project company and is not modeled. */
 export const CREDIT_CARRY_YEARS = 22;
 
-/** The investment credit's rate, percent of the qualified investment, under 48E(a)(2)(A) and (a)(3). */
+/** The investment credit's rate, percent of the qualified investment, under 48E(a)(2)(A)(i) and (ii) and (a)(3). */
 export function itcRate(alternative: boolean, energyCommunity: boolean, domesticContent: boolean): number {
   return (alternative ? ITC_ALTERNATIVE : ITC_BASE)
     + (energyCommunity ? (alternative ? ITC_EC_ALTERNATIVE : ITC_EC_BASE) : 0)
     + (domesticContent ? (alternative ? ITC_DC_ALTERNATIVE : ITC_DC_BASE) : 0);
 }
-/** The production credit's amount in cents per kWh in the statute's own dollars, before 45Y(c)'s inflation adjustment:
- * 45Y(a)(2), raised 10 percent for an energy community and 10 percent for domestic content (each on the amount
+/** The production credit's amount in cents per kWh in the statute's own dollars, before 45Y(c)(1)'s inflation
+ * adjustment: 45Y(a)(2), raised 10 percent for an energy community and 10 percent for domestic content (each on the amount
  * otherwise determined). Times 10 gives USD per MWh in those dollars. */
 export function ptcStatuteCents(alternative: boolean, energyCommunity: boolean, domesticContent: boolean): number {
   const base = alternative ? PTC_ALTERNATIVE_CENTS : PTC_BASE_CENTS;

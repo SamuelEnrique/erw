@@ -265,14 +265,21 @@ class TheModule(unittest.TestCase):
 
     def test_each_statutory_parameter_names_its_section(self):
         s = src("site", "lib", "generator", "election.ts")
-        for name, cite in [("FEDERAL_RATE = 21", "IRC 11(b)"), ("ITC_BASE = 6, ITC_ALTERNATIVE = 30", "48E(a)(2)(A)"),
-                           ("ITC_EC_BASE = 2, ITC_EC_ALTERNATIVE = 10", "48E(a)(3)(A)"), ("ITC_DC_BASE = 2, ITC_DC_ALTERNATIVE = 10", "48E(a)(3)(B)"),
-                           ("PTC_BASE_CENTS = 0.3, PTC_ALTERNATIVE_CENTS = 1.5", "45Y(a)(2)"), ("PTC_EC_BONUS = 0.1, PTC_DC_BONUS = 0.1", "45Y(g)(7)"),
-                           ("PTC_TERM = PTC_YEARS", "45Y(a)(1)"), ("BASIS_REDUCTION = 0.5", "50(c)"), ("NOL_LIMIT = 0.8", "172(a)(2)"),
+        for name, cite in [("FEDERAL_RATE = 21", "IRC 11(b)"), ("ITC_BASE = 6, ITC_ALTERNATIVE = 30", "48E(a)(2)(A)(ii)"),
+                           ("ITC_EC_BASE = 2, ITC_EC_ALTERNATIVE = 10", "48E(a)(3)(A)"), ("ITC_DC_BASE = 2, ITC_DC_ALTERNATIVE = 10", "48(a)(12)"),
+                           ("PTC_BASE_CENTS = 0.3, PTC_ALTERNATIVE_CENTS = 1.5", "45Y(c)(3)"), ("PTC_EC_BONUS = 0.1, PTC_DC_BONUS = 0.1", "45Y(g)(7)"),
+                           ("PTC_TERM = PTC_YEARS", "45Y(b)(1)(B)"), ("BASIS_REDUCTION = 0.5", "50(c)"), ("NOL_LIMIT = 0.8", "172(a)(2)"),
                            ("CREDIT_FLOOR_SHARE = 0.25, CREDIT_FLOOR_USD = 25000", "38(c)(1)"), ("CREDIT_CARRY_YEARS = 22", "39(a)(4)")]:
             self.assertIn(name, s)
             at = s.index(name)
             self.assertIn(cite, s[max(0, at - 700):at], f"{name} without {cite} in the comment above it")
+        # the statute as read on 7 December 2026 (law.cornell.edu, as amended by Pub. L. 119-21): the 10-year period is
+        # 45Y(b)(1)(B), the amounts 45Y(a)(2)(A) and (B), the inflation factor 45Y(c), not 45(e)(2)
+        for cite in ['45Y(a)(2)(A)', '45Y(a)(2)(B)', '"0.3 cents"', '"1.5 cents"', 'nearest multiple of 0.05 cent', 'nearest multiple of 0.1 cent',
+                     '45Y(c)(1)', '1992 as the base year', '48E(a)(2)(A)(i)', 'read on 7 December 2026']:
+            self.assertIn(cite, s)
+        self.assertNotIn("45(e)(2)", s)
+        self.assertNotIn("structure", s)
         # the module imports only the page's own finance; the inflation-adjusted credit is not written anywhere
         self.assertEqual(re.findall(r'^import .* from "([^"]+)";', s, re.M), ["@/lib/seller/finance"])
         self.assertIn("transferPrice?: number;", s)
@@ -288,6 +295,10 @@ class TheView(unittest.TestCase):
         self.assertEqual(page.count("<GeneratorElection"), 1)
         comp = src("site", "app", "cost-of-power", "seller", "GeneratorElection.tsx")
         self.assertNotIn('"use client"', comp)   # a server component: what it does not return is never serialised
+        # the termination as the statute reads (45Y(d)(4)(A), 48E(e)(4)(A)) and its effective date (Pub. L. 119-21, 70512 and 70513)
+        self.assertIn("45Y(d)(4)(A) and 48E(e)(4)(A)", comp)
+        self.assertIn("sections 70512 and 70513", comp)
+        self.assertNotIn("unless its construction began by", comp)
         # nothing else in the site imports it (a comment may name it)
         users = []
         for base, _, names in os.walk(os.path.join(ROOT, "site")):
@@ -317,7 +328,12 @@ class TheView(unittest.TestCase):
 
     def test_the_note_cites_its_sections(self):
         sec = src("docs", "methods", "generator_earns_algorithm.md").split("## 14. ")[1]
-        for c in ["45Y(a)(1)", "45Y(a)(2)", "45Y(c)", "45(e)(2)", "45Y(g)(7)", "45Y(g)(11)", "48E(a)(2)(A)", "48E(a)(3)(A)", "48E(a)(3)(B)",
+        self.assertNotIn("45(e)(2)", sec)
+        self.assertNotIn("before this branch lands", sec)
+        self.assertNotIn("written from the statute", sec)
+        for c in ["45Y(a)(1)", "45Y(a)(2)(A)", "45Y(a)(2)(B)", "45Y(b)(1)(B)", "45Y(c)(1)", "45Y(c)(3)", "nearest multiple of 0.1 cent",
+                  "45Y(d)(4)(A)", "45Y(d)(4)(B)", "48E(e)(4)(A)", "48E(e)(4)(C)", "sections 70512 and 70513", "read on 7 December 2026",
+                  "law.cornell.edu/uscode/text/26/45Y", "45Y(g)(7)", "45Y(g)(11)", "48E(a)(2)(A)(i)", "48E(a)(2)(A)(ii)", "48E(a)(3)(A)", "48E(a)(3)(B)", "48(a)(12)",
                   "50(c)", "172(a)(2)", "38(c)(1)", "39(a)(4)", "6418(b)", "6418(g)(3)", "11(b)", "Pub. L. 119-21", "internalRequest",
                   "data/seller/hybrid.json", "finding 6"]:
             self.assertIn(c, sec)
