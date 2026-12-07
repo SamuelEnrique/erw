@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-06T17:00Z",
- "green_days": 0,
- "counted_to": "2026-12-05",
+ "written": "2026-12-07T17:09Z",
+ "green_days": 1,
+ "counted_to": "2026-12-06",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -5702,6 +5702,85 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 82 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-06": {
+   "rows": 727,
+   "failed": 0,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 11,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    },
+    "energy roundup": {
+     "ok": 6,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 6,
+     "retried": 0,
+     "failed": 0,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 76,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 78
+    },
+    "local:lab-desktop": {
+     "ok": 14,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 14
+    },
+    "weekly vacuum": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [],
+   "stale": [
+    {
+     "at": "2026-12-06T15:16",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-06T17:56",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 83 days old (limit 28)"
     }
    ]
   }
