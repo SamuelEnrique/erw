@@ -1,0 +1,69 @@
+# d13_extra.py, 2026-12-07T00:57:54Z
+C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_result.csv: 27 rows
+outcome: {'same': 27}
+on_disk: {'yes': 27}
+expected_equal_6_decimals: {'yes': 27}
+table_written_after_draft: {'yes': 17, 'no': 10}
+ran_on: {'the disk table itself': 12, 'extract of the disk table': 15}
+control: {'': 12, 'equal': 9, 'not run (the table is too large to hold whole)': 6}
+newer_full_year: {'none': 27}
+full_years: {'7': 23, '6': 2, '': 2}
+table file written after the draft: 17: 49, 72, 82, 83, 107, 117, 118, 122, 128, 133, 134, 135, 136, 143, 144, 145, 146
+  a year differs: 10: 72: changed: 2026; 82: changed: 2026; 107: changed: 2026; 118: changed: 2026; 122: changed: 2026; 128: changed: 2026; 133: changed: 2026; 134: changed: 2026; 143: changed: 2026; 144: changed: 2026
+  same figure, other observations: 4: 49: 2026: 307 then, 336 today; 83: 2026: 307 then, 336 today; 145: 2026: 7688 then, 8144 today; 146: 2026: 7684 then, 8135 today
+  neither: 117, 135, 136
+  a year differs and the table file is older than the draft: none
+distinct tables: 15; on disk: 15; over 100 MB: ['eia930_ba_demand_hourly', 'eia930_region_pair_hourly', 'eia930_subba_demand_hourly_2019', 'eia930_subba_demand_hourly_2020', 'eia930_subba_demand_hourly_2021', 'eia930_subba_demand_hourly_2022', 'eia930_subba_demand_hourly_2023', 'eia930_subba_demand_hourly_2024', 'eia930_subba_demand_hourly_2025']
+seconds summed 12.6
+later years not full, order 49 (top-days-ercot-ba): 2026 (336 observations)
+later years not full, order 72 (mean-day-ercot-ba): 2026 (336 observations)
+later years not full, order 82 (pair-flow-rp-se-car): 2026 (8117 observations)
+later years not full, order 83 (top-days-us48): 2026 (336 observations)
+later years not full, order 107 (lcfs-credit-price-us-ca-lcfs): 2026 (45 observations)
+later years not full, order 117 (pair-against-summer-rp-se-car): 2026 (2208 observations)
+later years not full, order 118 (solar-midday-share-ercot-mix): 2026 (11 observations)
+later years not full, order 122 (pair-side-gap-rg-midw-se): 2026 (8117 observations)
+later years not full, order 128 (solar-midday-share-caiso-mix): 2026 (11 observations)
+later years not full, order 132 (wind-solar-cf-ercot-wind-solar-cf): 2026 (1 observations)
+later years not full, order 133 (pair-flow-rp-can-midw): 2026 (8117 observations)
+later years not full, order 134 (mean-day-us48): 2026 (336 observations)
+later years not full, order 139 (winter-temp-wt-sw): 2026 (1416 observations)
+later years not full, order 142 (max-temp-wt-midw): 2026 (3424 observations)
+later years not full, order 143 (ba-mean-mw-ba-fpl): 2026 (8141 observations)
+later years not full, order 144 (ba-mean-mw-ba-sc): 2026 (8093 observations)
+later years not full, order 145 (ba-peak-mw-ba-gcpd): 2026 (8144 observations)
+later years not full, order 146 (ba-peak-mw-ba-srp): 2026 (8135 observations)
+order 117 out.txt: 2025 7.880435 2208
+order 117 out.txt: 2026 0.407609 2208
+eia_meters_state_annual header: # Energy Research Warehouse (ERW): EIA, state electricity profiles, each state's meters by technology and sector, a year (session 570)
+eia_meters_state_annual header: # Shape: series (docs/datastandard.md v0). entity eia_meters:<state>:<technology slug>:<sector>; variable meters (count); ts_utc the year's 1 January; freq P1Y. Sectors RES, COM, IND, TRN and TOT (all), technologies all_meters and its kinds: a sum takes one level.
+eia_meters_state_annual header: # Source: eia:electricity/state-electricity-profiles/meters U.S. Energy Information Administration, State Electricity Profiles, advanced metering (API v2, route electricity/state-electricity-profiles/meters), https://www.eia.gov/electricity/state/
+eia_meters_state_annual: 8578 rows; years held over the whole table: ['2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024']; variables ['meters']
+  eia_meters:IL:advanced_meter_infrastructure:TOT: rows 7; years ['2013', '2014', '2015', '2016', '2017', '2018', '2019']
+  eia_meters:IL:all_meters:TOT: rows 12; years ['2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024']
+  eia_meters:US:advanced_meter_infrastructure:TOT: rows 7; years ['2013', '2014', '2015', '2016', '2017', '2018', '2019']
+  eia_meters:US:all_meters:TOT: rows 12; years ['2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024']
+  the third part of the table's entities: ['advanced_meter_infrastructure', 'all_meters', 'automatic_meter_reading', 'standard_meters']
+generation_mix_hourly_profile header: # Energy Research Warehouse (ERW): the energy mix by hour, the average day of each month, the seven ISO grids (session 94)
+generation_mix_hourly_profile header: # Shape: series (docs/datastandard.md v0). freq P1M; ts_utc is the first day of the local month at 00:00:00Z. avg_<source>_mw_hHH is the mean, over the month's complete days, of that source's MW in local hour HH; <source>_mwh and <source>_share_pct are over the same days. Sources: natural_gas, coal,
+generation_mix_hourly_profile header: # Window: from 2019-01. An hour is held when its net generation is positive, its sources add up to it within 5% (PJM: 15%) and no source with at least 5% of the grid's generation is blank; a month is written when at least 90% of its days are complete; California's 2025-12 is not written (the month o
+generation_mix_hourly_profile iso:ercot: months with a solar value from 11 to 15 h: 2019: 12; 2020: 12; 2021: 12; 2022: 12; 2023: 12; 2024: 12; 2025: 11 (missing ['12']); 2026: 11 (missing ['12'])
+    months the entity holds in any variable: first 2019-01, last 2026-11, 94 in all; of 2025: ['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11']
+generation_mix_hourly_profile iso:caiso: months with a solar value from 11 to 15 h: 2019: 11 (missing ['09']); 2020: 11 (missing ['10']); 2021: 12; 2022: 12; 2023: 12; 2024: 12; 2025: 11 (missing ['12']); 2026: 11 (missing ['12'])
+    months the entity holds in any variable: first 2019-01, last 2026-11, 92 in all; of 2025: ['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11']
+grid_stress_yearly header: # Energy Research Warehouse (ERW): how hard each grid works, by year: the evening ramp of net load, the lowest net load, what each fuel gives in the 100 tightest hours as a share of its installed capacity, and the longest dark, calm stretch (derived, session 123)
+grid_stress_yearly header: # Shape: series (docs/datastandard.md v0). freq P1Y; ts_utc the local year's first day; entity iso:<grid>; x_at the hour (UTC, its start) a record or a stretch begins at. Variables and definitions: the header of warehouse/derived/mix_stress.py and docs/methods/grid_stress.md. Net load is demand less
+grid_stress_yearly header: # Window: from 2019-01. A year is written when it holds at least 90% of its hours to date; the newest year is not a whole one. Installed capacity: EIA's generator inventory; for natural gas, coal, nuclear, and hydro and storage together, from 2019 only (units retired before then are not in the inven
+grid_stress_yearly iso:ercot: variables ['calm_hours', 'calm_longest_fleet_energy_multiples', 'calm_longest_fleet_full_power_hours', 'calm_longest_fleet_mw', 'calm_longest_fleet_mwh', 'calm_longest_hours', 'calm_longest_missing_mwh', 'calm_stretches_ge24h', 'capacity_coal_mw', 'capacity_hydro_storage_mw', 'capacity_natural_gas_mw', 'capacity_nuclear_mw', 'capacity_solar_mw', 'capacity_wind_mw', 'evening_ramp_3h_max_mw', 'evening_ramp_3h_max_share_of_peak_pct', 'evening_ramp_max_mw_per_h', 'evening_ramp_max_share_of_peak_pct', 'evening_ramp_median_mw_per_h', 'hours_held', 'hours_in_year', 'months_held', 'net_load_min_mw', 'net_load_min_share_of_peak_pct', 'net_load_min_wind_solar_share_pct', 'net_load_peak_mw', 'peak_demand_mw', 'solar_reported', 'tight_coal_mw', 'tight_coal_share_of_capacity_pct', 'tight_hydro_mw', 'tight_hydro_storage_mw', 'tight_hydro_storage_share_of_capacity_pct', 'tight_natural_gas_mw', 'tight_natural_gas_share_of_capacity_pct', 'tight_net_load_mw', 'tight_nuclear_mw', 'tight_nuclear_share_of_capacity_pct', 'tight_solar_mw', 'tight_solar_share_of_capacity_pct', 'tight_storage_mw', 'tight_wind_mw', 'tight_wind_share_of_capacity_pct', 'wind_reported', 'wind_solar_capacity_mw', 'wind_solar_mean_mw']
+    calm_hours: 2019: 396.0; 2020: 281.0; 2021: 296.0; 2022: 392.0; 2023: 425.0; 2024: 597.0; 2025: 592.0; 2026: 281.0
+    calm_longest_fleet_full_power_hours: 2019: 1684.817; 2020: 695.806; 2021: 188.545; 2022: 109.772; 2023: 231.837; 2024: 54.277; 2025: 37.799; 2026: 15.492
+    calm_longest_hours: 2019: 19.0; 2020: 16.0; 2021: 14.0; 2022: 15.0; 2023: 38.0; 2024: 17.0; 2025: 18.0; 2026: 12.0
+    evening_ramp_median_mw_per_h: 2019: 1123.0; 2020: 1185.0; 2021: 1486.0; 2022: 1905.0; 2023: 2236.0; 2024: 4432.5; 2025: 6871.0; 2026: 8067.0
+    hours_held: 2019: 8760.0; 2020: 8784.0; 2021: 8760.0; 2022: 8760.0; 2023: 8760.0; 2024: 8784.0; 2025: 8665.0; 2026: 6599.0
+    hours_in_year: 2019: 8760.0; 2020: 8784.0; 2021: 8760.0; 2022: 8760.0; 2023: 8760.0; 2024: 8784.0; 2025: 8760.0; 2026: 6623.0
+    net_load_min_mw: 2019: 13289.0; 2020: 12710.0; 2021: 10665.0; 2022: 10551.0; 2023: 12398.0; 2024: 10628.0; 2025: 9586.0; 2026: 6978.0
+    net_load_min_share_of_peak_pct: 2019: 17.83; 2020: 17.137; 2021: 14.515; 2022: 13.217; 2023: 14.512; 2024: 12.424; 2025: 11.467; 2026: 7.662
+    net_load_min_wind_solar_share_pct: 2019: 57.463; 2020: 56.775; 2021: 64.758; 2022: 67.857; 2023: 66.014; 2024: 75.828; 2025: 77.802; 2026: 85.141
+    wind_solar_mean_mw: 2019: 9217.66; 2020: 10861.13; 2021: 12638.342; 2022: 14960.031; 2023: 15965.319; 2024: 18153.5; 2025: 20872.883; 2026: 24156.098
+eia930_ba_demand_hourly: entities with x_region MIDW: ['eia930:AECI', 'eia930:LGEE', 'eia930:MISO']
+extracts on disk now: 261,259,342 bytes

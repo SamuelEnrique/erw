@@ -1,0 +1,4 @@
+files read: 26; files with a forbidden dash: 0
+d4_, d9_ and d13_ files written since two minutes before this run's first file (2026-12-07T01:03:27Z): ['d13_result_public.csv']
+entries of d16_work: 137: ['hosting-pay-pay518-ny.reproduce.py', 'out.txt']; 146: ['out.txt']; 147: ['out.txt']
+__pycache__ files written since then: none

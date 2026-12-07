@@ -1,0 +1,47 @@
+license column over the 146 rows: {'public': 146}
+49 top-days-ercot-ba: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+72 mean-day-ercot-ba: in_forty 'no'; verdict 'passed'; known 'known'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+74 sub-p99-pjm-sub-dom: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+78 sub-mean-ercot-sub-fwes: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 6; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+80 sub-p99-ercot-sub-fwes: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 6; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+82 pair-flow-rp-se-car: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+83 top-days-us48: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+107 lcfs-credit-price-us-ca-lcfs: in_forty 'no'; verdict 'passed'; known 'known'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+108 sub-night-share-pjm-sub-bc: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+114 sub-night-share-pjm-sub-ce: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+117 pair-against-summer-rp-se-car: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+118 solar-midday-share-ercot-mix: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+122 pair-side-gap-rg-midw-se: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+125 ami-share-ami-il: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'yes'; gaps '0'; flags ''; notes 'short;one_a_year'
+126 ami-share-ami-us: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'yes'; gaps '0'; flags ''; notes 'short;one_a_year'
+128 solar-midday-share-caiso-mix: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+132 wind-solar-cf-ercot-wind-solar-cf: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'yes'; gaps '0'; flags ''; notes 'short;one_a_year'
+133 pair-flow-rp-can-midw: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+134 mean-day-us48: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+135 cold-2026-fla: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 6; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+136 east-heat-2025-car: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+139 winter-temp-wt-sw: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+142 max-temp-wt-midw: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+143 ba-mean-mw-ba-fpl: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+144 ba-mean-mw-ba-sc: in_forty 'no'; verdict 'passed'; known 'new as far as found'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+145 ba-peak-mw-ba-gcpd: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+146 ba-peak-mw-ba-srp: in_forty 'no'; verdict 'passed'; known 'known in part'; license 'public'; years 7; one_observation_a_year 'no'; gaps '0'; flags ''; notes 'short'
+eia930_ba_demand_hourly: 1,008,319,535 bytes; 25 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'source', 'ba', 'x_region', 'x_basis', 'x_value_reported', 'x_value_adjusted', 'x_file']; rows 7,878,046; bytes a row 128; rows passing the scripts' first filters 1,192,301 (about 153 MB with every column); entities passing: 17
+eia930_region_pair_hourly: 249,481,190 bytes; 26 '#' lines; 15 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'source', 'x_first', 'x_second', 'x_basis', 'x_first_report', 'x_second_report', 'x_gap', 'x_ties', 'x_file']; rows 1,831,534; bytes a row 136; rows passing the scripts' first filters 221,538 (about 30 MB with every column); entities passing: 3
+    {'eia930:CAN-MIDW': 73840, 'eia930:CAR-SE': 73801, 'eia930:MIDW-SE': 73897}
+eia930_subba_demand_hourly_2019: 233,885,207 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 687,952; bytes a row 340; rows passing the scripts' first filters 31,456 (about 11 MB with every column); entities passing: 4
+    {'eia930_subba:PJM:BC': 8735, 'eia930_subba:PJM:CE': 8735, 'eia930_subba:PJM:DOM': 8735, 'eia930_subba:ERCO:FWES': 5251}
+eia930_subba_demand_hourly_2020: 244,626,207 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 719,312; bytes a row 340; rows passing the scripts' first filters 34,992 (about 12 MB with every column); entities passing: 4
+    {'eia930_subba:ERCO:FWES': 8784, 'eia930_subba:PJM:BC': 8736, 'eia930_subba:PJM:CE': 8736, 'eia930_subba:PJM:DOM': 8736}
+eia930_subba_demand_hourly_2021: 241,647,461 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 710,831; bytes a row 340; rows passing the scripts' first filters 35,040 (about 12 MB with every column); entities passing: 4
+    {'eia930_subba:PJM:BC': 8760, 'eia930_subba:PJM:CE': 8760, 'eia930_subba:PJM:DOM': 8760, 'eia930_subba:ERCO:FWES': 8760}
+eia930_subba_demand_hourly_2022: 242,294,738 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 712,831; bytes a row 340; rows passing the scripts' first filters 34,899 (about 12 MB with every column); entities passing: 4
+    {'eia930_subba:ERCO:FWES': 8760, 'eia930_subba:PJM:BC': 8713, 'eia930_subba:PJM:CE': 8713, 'eia930_subba:PJM:DOM': 8713}
+eia930_subba_demand_hourly_2023: 243,817,780 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 717,332; bytes a row 340; rows passing the scripts' first filters 34,893 (about 12 MB with every column); entities passing: 4
+    {'eia930_subba:ERCO:FWES': 8760, 'eia930_subba:PJM:BC': 8711, 'eia930_subba:PJM:CE': 8711, 'eia930_subba:PJM:DOM': 8711}
+eia930_subba_demand_hourly_2024: 247,035,531 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 726,716; bytes a row 340; rows passing the scripts' first filters 34,983 (about 12 MB with every column); entities passing: 4
+    {'eia930_subba:ERCO:FWES': 8778, 'eia930_subba:PJM:BC': 8735, 'eia930_subba:PJM:CE': 8735, 'eia930_subba:PJM:DOM': 8735}
+eia930_subba_demand_hourly_2025: 245,986,681 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 723,617; bytes a row 340; rows passing the scripts' first filters 34,898 (about 12 MB with every column); entities passing: 4
+    {'eia930_subba:PJM:BC': 8734, 'eia930_subba:PJM:CE': 8734, 'eia930_subba:PJM:DOM': 8734, 'eia930_subba:ERCO:FWES': 8696}
+eia930_subba_demand_hourly_2026: 231,617,480 bytes; 10 '#' lines; 13 columns ['entity', 'variable', 'ts_utc', 'value', 'unit', 'freq', 'geo', 'market', 'node', 'source', 'source_url', 'retrieved_at', 'vintage']; rows 678,568; bytes a row 341; rows passing the scripts' first filters 31,339 (about 11 MB with every column); entities passing: 4
+    {'eia930_subba:PJM:BC': 7852, 'eia930_subba:PJM:CE': 7852, 'eia930_subba:PJM:DOM': 7852, 'eia930_subba:ERCO:FWES': 7783}

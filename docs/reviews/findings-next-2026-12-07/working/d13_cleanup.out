@@ -1,0 +1,21 @@
+# d13_cleanup.py, 2026-12-07T01:00:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_ba_demand_hourly__d13_four_authorities_two_regions.csv (148,245,865 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_ba_demand_hourly__d13_four_authorities_two_regions.csv.done (148 bytes): eia930_ba_demand_hourly d13_four_authorities_two_regions rows=1192301 of 7878046; source file date 2026-12-06T18:37:09Z; made 2026-12-07T00:54:08Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_region_pair_hourly__d13_three_pairs.csv (30,451,485 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_region_pair_hourly__d13_three_pairs.csv.done (132 bytes): eia930_region_pair_hourly d13_three_pairs rows=221538 of 1831534; source file date 2026-12-06T18:42:32Z; made 2026-12-07T00:54:11Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2019__d13_four_subregions.csv (10,763,514 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2019__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2019 d13_four_subregions rows=31456 of 687952; source file date 2026-10-23T02:07:48Z; made 2026-12-07T00:54:12Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2020__d13_four_subregions.csv (11,978,458 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2020__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2020 d13_four_subregions rows=34992 of 719312; source file date 2026-10-23T01:02:21Z; made 2026-12-07T00:54:14Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2021__d13_four_subregions.csv (11,996,698 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2021__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2021 d13_four_subregions rows=35040 of 710831; source file date 2026-10-22T10:45:44Z; made 2026-12-07T00:54:15Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2022__d13_four_subregions.csv (11,949,208 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2022__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2022 d13_four_subregions rows=34899 of 712831; source file date 2026-10-22T05:59:09Z; made 2026-12-07T00:54:16Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2023__d13_four_subregions.csv (11,946,843 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2023__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2023 d13_four_subregions rows=34893 of 717332; source file date 2026-10-22T04:39:41Z; made 2026-12-07T00:54:18Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2024__d13_four_subregions.csv (11,978,025 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2024__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2024 d13_four_subregions rows=34983 of 726716; source file date 2026-10-22T03:15:44Z; made 2026-12-07T00:54:19Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2025__d13_four_subregions.csv (11,949,246 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts/eia930_subba_demand_hourly_2025__d13_four_subregions.csv.done (140 bytes): eia930_subba_demand_hourly_2025 d13_four_subregions rows=34898 of 723617; source file date 2026-10-22T01:59:11Z; made 2026-12-07T00:54:21Z
+removed the empty folder C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_work/_extracts
+extracts removed: 9; bytes freed: 261,260,602

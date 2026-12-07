@@ -1,0 +1,38 @@
+# d16_public.py, 2026-12-07T01:09:01Z
+A. row of pair-side-gap-rg-midw-se (line 18 of the file): fields changed ['sentence_figures', 'today_figures', 'changed_year_figures', 'only_today_figures', 'note']; a figure of the draft left in the row: 0
+A. row of pair-flow-rp-can-midw (line 23 of the file): fields changed ['sentence_figures', 'today_figures', 'changed_year_figures', 'only_today_figures', 'note']; a figure of the draft left in the row: 0
+A. row of max-temp-wt-midw (line 28 of the file): fields changed ['sentence_figures', 'today_figures', 'changed_year_figures', 'only_today_figures', 'note']; a figure of the draft left in the row: 0
+A. wrote C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d13_result_public.csv at 2026-12-07T01:09:01Z: 32 lines (32 in d13_result.csv); lines equal byte for byte: 29; lines changed: 3; rows changed 3; fields changed 15 (the four columns in each row, and note in each row); bytes 29,910 against 29,939
+A. d13_result.csv read only: its bytes now equal the bytes read: True
+B. d13_report.md: 123 lines. Lines that state a figure of one of the three drafts (the line names the draft by slug or by its order in d13, and holds a figure of it):
+   line 11 names pair-side-gap-rg-midw-se (order 122) and holds no figure of its measure (years, counts of observations or words only)
+   line 11 names pair-flow-rp-can-midw (order 133) and holds no figure of its measure (years, counts of observations or words only)
+   line 15 names pair-side-gap-rg-midw-se (order 122) and holds no figure of its measure (years, counts of observations or words only)
+   line 15 names pair-flow-rp-can-midw (order 133) and holds no figure of its measure (years, counts of observations or words only)
+   line 15 names max-temp-wt-midw (order 142) and holds no figure of its measure (years, counts of observations or words only)
+   line 35 (the table under 'The drafts'), pair-side-gap-rg-midw-se (order 122 in d13): the sentence's two figures; today's two figures at 6 decimals
+   line 40 (the table under 'The drafts'), pair-flow-rp-can-midw (order 133 in d13): the sentence's two figures; today's two figures at 6 decimals
+   line 45 (the table under 'The drafts'), max-temp-wt-midw (order 142 in d13): the sentence's two figures; today's two figures at 6 decimals
+   line 63 (the table under 'Drafts that moved'), pair-side-gap-rg-midw-se (order 122 in d13): the 2026 figure then and today
+   line 65 (the table under 'Drafts that moved'), pair-flow-rp-can-midw (order 133 in d13): the 2026 figure then and today
+   line 92 names pair-side-gap-rg-midw-se (order 122) and holds no figure of its measure (years, counts of observations or words only)
+   line 93 names pair-flow-rp-can-midw (order 133) and holds no figure of its measure (years, counts of observations or words only)
+   line 95 names max-temp-wt-midw (order 142) and holds no figure of its measure (years, counts of observations or words only)
+   line 104 names max-temp-wt-midw (order 142) and holds no figure of its measure (years, counts of observations or words only)
+B. lines of d13_report.md that state a figure of the three: 5
+B. other d13_ files: lines that hold a 6-decimal figure of the three, or the sentence's figures on a line naming the draft (counts only):
+   d13_result.csv: 3 line(s)
+   d13_run.out: 5 line(s)
+   d13_survey.out: 3 line(s)
+   d13_work/122/out.txt: 3 line(s)
+   d13_work/122/pair-side-gap-rg-midw-se.reproduce.py: 1 line(s)
+   d13_work/133/out.txt: 3 line(s)
+   d13_work/133/pair-flow-rp-can-midw.reproduce.py: 1 line(s)
+   d13_work/142/max-temp-wt-midw.reproduce.py: 1 line(s)
+   d13_work/142/out.txt: 2 line(s)
+   (a script's byte copy under d13_work holds its own '# Expected' line; an out.txt holds the script's output; d13_result_public.csv is counted above if any figure is left in it.
+    The counts are a floor: a line that states a sentence without naming the draft, as d13_survey.out and d13_run.out do, is not counted.)
+C. figures looked for: 128 forms of the two held area drafts' values; ba-co2-intensity-ba-isne: today's values included (one more run in memory); ba-co2-intensity-ba-miso: today's values included (one more run in memory)
+   d16_work/146/ba-co2-intensity-ba-isne.reproduce.py: 1 line(s) hold one of those forms
+   d16_work/147/ba-co2-intensity-ba-miso.reproduce.py: 1 line(s) hold one of those forms
+C. files read: 21; lines holding a figure of a held area draft: 2

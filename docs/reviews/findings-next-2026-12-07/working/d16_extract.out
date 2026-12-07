@@ -1,0 +1,7 @@
+# d16_extract.py, started 2026-12-07T01:03:42Z; tables to read: 2
+2026-12-07T01:03:50Z eia930_all_emissions [d16_two_authorities_co2] rows passing (variable co2_emissions_generated and entity in ['eia930:ISNE', 'eia930:MISO']); columns all 14: 146256 rows of 4388304; 41,150,198 bytes (source 1,109,959,929 bytes, 9 '#' lines, file date 2026-11-30T04:56:01Z); 8 s
+    counted a second way, by authority: {'eia930:ISNE': 73464, 'eia930:MISO': 72792}; their sum equals the extract's rows: True
+2026-12-07T01:04:00Z eia930_ba_supply_hourly [d16_two_authorities_generation] rows passing (variable net_generation_mw and entity in ['eia930:ISNE', 'eia930:MISO']); columns all 13: 147841 rows of 9191596; 20,342,116 bytes (source 1,231,825,550 bytes, 25 '#' lines, file date 2026-12-06T18:37:10Z); 10 s
+    counted a second way, by authority: {'eia930:ISNE': 73921, 'eia930:MISO': 73920}; their sum equals the extract's rows: True
+# extracts on disk now: 61,492,314 bytes in all (limit 500,000,000)
+# finished 2026-12-07T01:04:00Z

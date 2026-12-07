@@ -1,0 +1,11 @@
+# d16_cleanup.py, 2026-12-07T01:09:03Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/_extracts/eia930_all_emissions__d16_two_authorities_co2.csv (41,150,198 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/_extracts/eia930_all_emissions__d16_two_authorities_co2.csv.done (135 bytes): eia930_all_emissions d16_two_authorities_co2 rows=146256 of 4388304; source file date 2026-11-30T04:56:01Z; made 2026-12-07T01:03:50Z
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/_extracts/eia930_ba_supply_hourly__d16_two_authorities_generation.csv (20,342,116 bytes)
+removed C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/_extracts/eia930_ba_supply_hourly__d16_two_authorities_generation.csv.done (145 bytes): eia930_ba_supply_hourly d16_two_authorities_generation rows=147841 of 9191596; source file date 2026-12-06T18:37:10Z; made 2026-12-07T01:04:00Z
+removed the empty folder C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/_extracts
+extracts removed: 2; bytes freed: 61,492,594
+removed the held area draft's script copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/146/ba-co2-intensity-ba-isne.reproduce.py: sha256 989cf4275cc00e13648cf208557d6b85b8da2e5a23967f746e3b3b35a66fdc00, equal to the original's (C:/Users/Shared/Documents/erw-w2/docs/findings/authorities/ba-co2-intensity-ba-isne.reproduce.py, left as it is)
+   left in C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/146: ['out.txt']
+removed the held area draft's script copy C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/147/ba-co2-intensity-ba-miso.reproduce.py: sha256 5d598b25daa5a9d243af5eb242245848f8070256de17e75a21e41fc8749ac265, equal to the original's (C:/Users/Shared/Documents/erw-w2/docs/findings/authorities/ba-co2-intensity-ba-miso.reproduce.py, left as it is)
+   left in C:/Users/Shared/Documents/erw-w2/runs/c805/partd/d16_work/147: ['out.txt']
