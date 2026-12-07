@@ -66,7 +66,8 @@ export type Peak = { kw: number; label: string } | null;
 // page's own last twelve months, the default)
 type Held = { d: Assumptions; steps: Steps; state: StepState; revenue: (rte: number, cycles: number) => Revenue | null; ctx: Ctx; peak: Peak; ws: PriceYear[]; win: PriceYear | null };
 const Battery = createContext<Held | null>(null);
-const useBattery = () => useContext(Battery)!;
+// chain 800, session 14100: exported for the internal view's after-tax panel (AfterTax.tsx), which reads the same revenue and context
+export const useBattery = () => useContext(Battery)!;
 /** The parameters of the address the scenarios replace: their own, the two old names read as scenario A's, and
  * (session 296) the view's. */
 const drop = (name: string) => isScenarioParam(name) || isOldParam(name) || isViewParam(name);
