@@ -220,6 +220,13 @@ class TheCacheIsKept(unittest.TestCase):
         for f in readers_14100:
             self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
         allowed = allowed | readers_14100
+        # chain 800, session 14100 (helper, wip/c800-s141-gen; Samuel's part F): What a generator earns draws its section on
+        # negative prices and the credit election for the internal view alone (GeneratorElection.tsx); the page is drawn
+        # for each request already (force-dynamic), so nothing cached is lost
+        readers_14101 = {"app/cost-of-power/seller/page.tsx"}
+        for f in readers_14101:
+            self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
+        allowed = allowed | readers_14101
         self.assertEqual({q for q, s in files.items() if re.search(r'from "[^"]*/ExchangeView"', code_of(s))}, {"app/grid/page.tsx"})
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)

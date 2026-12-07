@@ -16,6 +16,11 @@ const STUBS = {
   // Next (process.env.NEXT_RUNTIME). Here it runs the function and notes each call in globalThis.__erwCacheCalls, so
   // scripts/test-failed-read.mjs can see the mark; no script that leaves NEXT_RUNTIME unset ever reaches it
   "next/cache": "export const unstable_cache = (cb, keyParts, options) => async (...a) => { (globalThis.__erwCacheCalls ??= []).push({ keyParts, options }); return cb(...a); };",
+  // chain 800, session 14100 (helper, wip/c800-s141-gen): a page drawn by a script (scripts/test-seller-read.mjs draws
+  // /cost-of-power/seller) may ask the request for the internal view's cookie (lib/internalview.ts). A script has no
+  // request: it holds no cookie, so it draws the page as a visitor does, unless it sets globalThis.__erwCookies (an
+  // object of name to value) to draw it as a request holding those cookies (scripts/test-generator-election-render.mjs)
+  "next/headers": "export const cookies = async () => { const c = globalThis.__erwCookies ?? {}; return { get: (n) => (Object.hasOwn(c, n) ? { name: n, value: c[n] } : undefined), has: (n) => Object.hasOwn(c, n), getAll: () => Object.entries(c).map(([name, value]) => ({ name, value })) }; }; export const headers = async () => new Headers();",
 };
 
 // session 503: the files the build generates (git ignores them), each with the script that writes it, as `npm run
