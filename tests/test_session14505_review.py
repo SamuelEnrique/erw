@@ -138,6 +138,17 @@ class Files(unittest.TestCase):
         self.assertNotIn(chr(0x2014), text)
         self.assertNotIn(chr(0x2013), text)
 
+    def test_years_that_do_not_follow_the_two_end_years(self):
+        # the share of ERCOT West's dearest hours that fell in winter: 12.5, 14.8, 35.2, 12.5, 0, 42.0, 100, 17.0, 1.1,
+        # 18.2, 64.8 percent. The last year is above the first and the five tests pass; the years between follow no line.
+        r = self.by["winter-top-share-ercot-lz-west"]
+        self.assertGreater(float(r["p_trend"]), review.P_TREND)
+        self.assertIn("no_trend", r["flags"].split(";"))
+        # Florida's gas fleet's fuel per MWh, 2001 to 2024: every stretch of years points the same way
+        r = self.by["gas-heat-rate-hr-gas-fl"]
+        self.assertLess(float(r["p_trend"]), 0.001)
+        self.assertNotIn("no_trend", r["flags"].split(";"))
+
     def test_the_reading_list(self):
         clean, kept = review.reading_list(self.rows)
         self.assertTrue(all(r["in_forty"] == "no" and not r["flags"] for r in clean))

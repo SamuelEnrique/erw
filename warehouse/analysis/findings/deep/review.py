@@ -6,7 +6,7 @@ that the hunt's five tests let through drafts a reader would take wrongly: a ste
 change over fewer than eight years (finding 7), a mean of clock hours across midnight (finding 4), hours chosen by net
 load (finding 3), a held grid's figure (finding 2). This file writes those findings as checks, adds four of the same
 kind seen on 7 December (a year that leaves and comes back, a typical move near zero, years missing inside the window,
-a battery or storage word), and runs them over every draft of docs/findings. A draft with a flag is not wrong: the
+years that do not follow the two end years, a battery or storage word), and runs them over every draft of docs/findings. A draft with a flag is not wrong: the
 flag names what a reader should look at before the sentence is used. A draft with no flag is not approved: only the
 owner approves, at /internal/findings, having run the Stata himself (the ruling of 12 October 2026).
 
@@ -44,6 +44,7 @@ CONSEQUENCE = os.path.join("docs", "reviews", "findings-next-2026-12-07", "conse
 MIN_YEARS = 8            # finding 7: nine of the forty rested on six or seven years
 SPIKE_MOVES = 3.0        # a year that leaves and comes back: both moves around it larger than this many typical moves
 ZERO_SHARE = 0.4         # this share of the yearly moves equal to zero: the typical move is near zero
+P_TREND = 0.05           # a straight line through the full years (findings_common.trend_p, the weekly hunt's) above this
 MAX_PER_CANDIDATE = 2    # builder.MAX_PER_CANDIDATE
 
 # deep/rank.py's NOVELTY, by candidate (its main reads the review list over the network; nothing of it runs here)
@@ -69,6 +70,7 @@ FLAGS = {
     "spike": "one year leaves and comes back",
     "flat": "the typical yearly move is near zero, so the strength divides by almost nothing",
     "gaps": "years missing inside the window",
+    "no_trend": f"the years between do not follow the two end years: a straight line through them is not told from flat (p above {P_TREND})",
     "clock": "a mean of clock hours (finding 4)",
     "net_load": "hours chosen by net load (finding 3)",
 }
@@ -102,6 +104,7 @@ def measure(years, values):
             "typical_move": sp, "strength": (abs(v[-1] - v[0]) / sp) if sp > 0 else None,
             "shape": None if shape is None else ("step" if shape["step_better"] else "trend"),
             "break_year": shape["break_year"] if shape and shape["step_better"] else None,
+            "p_trend": common.trend_p(list(years), v),
             "spike_years": spikes(list(years), v), "zero_moves": float((d == 0).mean()) if len(d) else 0.0,
             "gaps": (int(years[-1]) - int(years[0]) + 1) - len(v)}
 
@@ -130,6 +133,8 @@ def flags(m, candidate="", text="", verdict="passed", license="public"):
             out.append("flat")
         if m["gaps"] > 0:
             out.append("gaps")
+        if m["p_trend"] is None or m["p_trend"] > P_TREND:
+            out.append("no_trend")
     if CLOCK_HOURS.search(candidate) or "hour of the day" in text:
         out.append("clock")
     if candidate.startswith("tight_") or "tightest hours" in text:
@@ -239,7 +244,7 @@ def drafts(root=ROOT):
                "rank_sum": (c + nov + st) if (c is not None and st is not None) else "",
                "flags": ";".join(fl), "one_observation_a_year": "yes" if obs is not None and obs <= 1 else "no",
                "tables": r["tables"], "sentence": r["sentence"]}
-        for k in ("first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "zero_moves", "gaps"):
+        for k in ("first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "zero_moves", "gaps"):
             v = "" if m is None or m[k] is None else m[k]
             row[k] = round(v, 6) if isinstance(v, float) else v
         row["spike_years"] = "" if m is None else ";".join(str(y) for y in m["spike_years"])
@@ -260,7 +265,7 @@ def reading_list(rows):
 
 
 COLS = ["family", "slug", "draft_id", "chain", "candidate", "region", "in_forty", "verdict", "known", "license", "consequence", "novelty", "rank_sum",
-        "first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "spike_years", "zero_moves",
+        "first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "spike_years", "zero_moves",
         "gaps", "one_observation_a_year", "flags", "tables", "sentence"]
 
 
