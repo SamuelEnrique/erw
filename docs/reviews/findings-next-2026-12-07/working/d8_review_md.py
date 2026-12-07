@@ -1,7 +1,8 @@
 """Chain 805 (s14505, part D): docs/reviews/findings-next-2026-12-07.md of the part D worktree (erw-w2d), the review
 file of the next findings for Samuel. Every number is read from a file: the tool's two CSV files, the draft audit's
 inventory, each draft's own files (its yearly CSV, its limits line), the shortlist's order and the reading list's runs
-on today's tables (d9_result.csv, d13_result.csv and d16_result.csv). A draft that names a held grid's area is listed
+on today's tables (d9_result.csv, d13_result_public.csv and d16_result.csv; the public copy of d13's result leaves
+out the figures of three drafts on EIA's Midwest region). A draft that names a held grid's area is listed
 by its name and place only: this file repeats no sentence and no figure of it.
 """
 import csv
@@ -59,7 +60,7 @@ allrows = table(R + "docs/reviews/findings-next-2026-12-07/all_drafts.csv")
 listed = table(R + "docs/reviews/findings-next-2026-12-07/reading_list.csv")
 inv = {r["slug"]: r for r in csv.DictReader(io.open(R + "docs/reviews/findings-audit-2026-11-19/inventory.csv", encoding="utf-8", newline=""))}
 runs, run_files = {}, []
-for name in ("d9_result.csv", "d13_result.csv", "d16_result.csv"):
+for name in ("d9_result.csv", "d13_result_public.csv", "d16_result.csv"):
     if os.path.exists(W + name):
         run_files.append(name)
         for r in table(W + name):
@@ -114,10 +115,10 @@ A("")
 A(f"- **What was done.** The audit of 26 November ([`analysis-model-audit-2026-11-26.md`]({GH}docs/reviews/analysis-model-audit-2026-11-26.md)) found what the hunt's five tests let through. Its findings are now checks that a script runs over every draft's own yearly file: `warehouse/analysis/findings/deep/review.py` (branch `wip/c805-partd`, tests `tests/test_session14505_review.py`). A flag names what to look at before a sentence is used. It does not say the figure is wrong, it changes no draft's state, and a draft with no flag is not approved.")
 A(f"- **Your rulings of 29 November and your answers of 30 November hold here** ([`rulings-decided-2026-11-29.md`]({GH}docs/reviews/rulings-decided-2026-11-29.md), Automated Analysis; [`for-samuel-2026-11-30.md`]({GH}docs/reviews/for-samuel-2026-11-30.md), answer 4). No floor of eight years: a draft of fewer than eight full years is on the list with a note, {ln['short']} of them. Tight hours stay by net load: the flag says how the hours are chosen and asks nothing. The test against chance was left: no check here is one. EIA's own figures for a held grid's area are public: such a draft carries a note and is on the list ({ln['held_area']} of them), by name only, since this file repeats no figure of one. The statistics block you ruled in (the step-or-trend shape and the hunt's count of claims on each deep draft's card) is the lasting place for the shape; on 7 December no card of the 549 held it (the open-items file, item 8), so the same rule is read here from each draft's yearly file.")
 A(f"- **The counts.** {len(allrows)} drafts in `docs/findings`. Of the sheet's forty, {len(clean40)} carry no flag and {len(forty) - len(clean40)} carry at least one. Of the other {len(rest)}, {len(clean)} carry no flag; at two regions a candidate (the builder's own rule) that is the list below: **{len(listed)} drafts**.")
-t = f"- **Against today's tables.** {len(ran)} of the {len(listed)} were run again from the tables on the data machine, each with its own `reproduce.py`: {len(out_same)} give the sentence's figures at the sentence's decimals (one of them by a rule added for a rounding tie), {len(out_moved)} moved, {len(out_not)} could not be run."
+t = "- **Against today's tables.** " + (f"All {len(listed)}" if not not_ran else f"{len(ran)} of the {len(listed)}") + f" were run again from the tables on the data machine, each with its own `reproduce.py`: {len(out_same)} give the sentence's figures at the sentence's decimals (one of them by a rule added for a rounding tie), {len(out_moved) or 'none'} moved, {len(out_not) or 'none'} could not be run."
 if not_ran:
     t += f" The other {len(not_ran)} have not been run again yet."
-t += f" {len(newer)} have a newer full year in today's table than the sentence uses" + (f"; for {len(cannot)} (drafts of the interconnection queue table, whose scripts stop at 2024 while the table now holds requests through 2025) the script's output cannot say" if cannot else "")
+t += f" {len(newer) or 'None'} " + ("has" if len(newer) <= 1 else "have") + " a newer full year in today's table than the sentence uses" + (f"; for {len(cannot)} (drafts of the interconnection queue table, whose scripts stop at 2024 while the table now holds requests through 2025) the script's output cannot say" if cannot else "")
 t += f". The run is weaker than it sounds: for {n_old} of the {len(ran)} the table's file is older than the draft, so nothing could have moved; in the other {n_new} " + ("no full year changed" if not full_changed else f"a full year changed in {len(full_changed)}") + ". (`findings-next-2026-12-07/working/`: " + ", ".join(f"`{n}`" for n in run_files) + ".)"
 A(t)
 A(f"- **Already printed by a publisher?** By the draft audit's search of 19 November: {len(groups['new as far as found'])} of the {len(listed)} were not found printed (\"new as far as found\"), {len(groups['known in part'])} are known in part, {len(groups['known'])} are known. The list is given in those three groups. The verdict is of a search, region by region: one candidate can be \"new\" in one state and \"known\" in the next.")
