@@ -1,0 +1,7345 @@
+{
+ "audit": "docs/reviews/analysis-model-audit-2026-11-26.md",
+ "counts": {
+  "drafts": 549,
+  "forty_no_flag": 19,
+  "listed": 119,
+  "rest_no_flag": 144
+ },
+ "doc": "docs/reviews/findings-next-2026-12-07.md",
+ "drafts": {
+  "scan-deep-000629281953": {
+   "break_year": "2024",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0173,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-00a941c53327": {
+   "break_year": null,
+   "first_year": 1984,
+   "flags": [],
+   "last_year": 2025,
+   "order": 10,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 42
+  },
+  "scan-deep-00c2877cfdb5": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0026,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-0193ea025da7": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-0226feeb5cde": {
+   "break_year": "2020",
+   "first_year": 1997,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1496,
+   "shape": "step",
+   "spike_years": "",
+   "years": 29
+  },
+  "scan-deep-0342ef98178d": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 60,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-0358bf8e86a1": {
+   "break_year": "2021",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-035a684f6018": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "held_grid",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-036bd3f07a8e": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-03ec44ef5f8b": {
+   "break_year": "2024",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0299,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-03ee2f7ee6fd": {
+   "break_year": null,
+   "first_year": 1973,
+   "flags": [],
+   "last_year": 2025,
+   "order": 49,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 53
+  },
+  "scan-deep-0432d100ffa9": {
+   "break_year": "2007",
+   "first_year": 2003,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0081,
+   "shape": "step",
+   "spike_years": "",
+   "years": 23
+  },
+  "scan-deep-0575d94ee4a2": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.8077,
+   "shape": "step",
+   "spike_years": "2021",
+   "years": 7
+  },
+  "scan-deep-0578ec6db1b6": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 16,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-05c99ca8013f": {
+   "break_year": "2017",
+   "first_year": 2015,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0029,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-0607c5f8ab90": {
+   "break_year": "2018",
+   "first_year": 1985,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0734,
+   "shape": "step",
+   "spike_years": "",
+   "years": 41
+  },
+  "scan-deep-063e044dc0a5": {
+   "break_year": "2012",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-06890168c703": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-06e35cf45a39": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-073062bf3969": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-073b9aa6867a": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.1304,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-077d3b859569": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 67,
+   "p_trend": 0.0015,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-07e8fed15fcb": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 12,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-08067f5a918f": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-083166eed77d": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0516,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-097fdfb34ec3": {
+   "break_year": null,
+   "first_year": 2020,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0093,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-09c1f19e914e": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-0a0c8d322a1a": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0086,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-0b0551d5e652": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-0cb24ac523f2": {
+   "break_year": "2016",
+   "first_year": 1980,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0044,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-0cc95d0b9b3b": {
+   "break_year": null,
+   "first_year": 2000,
+   "flags": [],
+   "last_year": 2025,
+   "order": 118,
+   "p_trend": 0.0218,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 26
+  },
+  "scan-deep-0d557825aa45": {
+   "break_year": null,
+   "first_year": 2020,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0007,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-0d6a432f0ee2": {
+   "break_year": "1994",
+   "first_year": 1990,
+   "flags": [
+    "step",
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.8652,
+   "shape": "step",
+   "spike_years": "2009",
+   "years": 35
+  },
+  "scan-deep-0d768034cd5f": {
+   "break_year": "2013",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-0e6bf1f40748": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "held_grid",
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.4229,
+   "shape": "trend",
+   "spike_years": "2010",
+   "years": 19
+  },
+  "scan-deep-0ecaaaeeddf1": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0025,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-0f5a1fecd0f8": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0018,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-0ff3c59ac283": {
+   "break_year": "2023",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0144,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-0ffe99affaf3": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-1073ac2d4c9f": {
+   "break_year": "2006",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "step",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-107f94e3adad": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 46
+  },
+  "scan-deep-10e0e2c5d386": {
+   "break_year": null,
+   "first_year": 2010,
+   "flags": [],
+   "last_year": 2025,
+   "order": 56,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 16
+  },
+  "scan-deep-11407a6e536e": {
+   "break_year": "2020",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.162,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-118efafef19d": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-1301f727f25e": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-1304854e183c": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0238,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-13f51f12c4f5": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2022,
+   "order": 59,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 22
+  },
+  "scan-deep-140097c6934a": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0284,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-145ad1bd3d51": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-147e03c2b391": {
+   "break_year": "2020",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0006,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-1483006a7d41": {
+   "break_year": "2024",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0429,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-14b8c3d3809e": {
+   "break_year": null,
+   "first_year": 2004,
+   "flags": [],
+   "last_year": 2024,
+   "order": 79,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 21
+  },
+  "scan-deep-14eabd12f2fd": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2025,
+   "order": 25,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 46
+  },
+  "scan-deep-15ac3afd0745": {
+   "break_year": "2014",
+   "first_year": 1973,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 53
+  },
+  "scan-deep-1622d4e19218": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 63,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-1684caf0fa14": {
+   "break_year": null,
+   "first_year": 2009,
+   "flags": [],
+   "last_year": 2023,
+   "order": 89,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 15
+  },
+  "scan-deep-168f305dce32": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-169f53d4acf2": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 52,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-16ffaab139ce": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-177cacb373f4": {
+   "break_year": null,
+   "first_year": 2020,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1404,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-1880d7ad2ddf": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0495,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-188786c7a181": {
+   "break_year": "2020",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-18a4dcd0ad9f": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0851,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-18be6067be31": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0037,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-1902482e45f7": {
+   "break_year": null,
+   "first_year": 2013,
+   "flags": [],
+   "last_year": 2024,
+   "order": 99,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-19bbb7ecebde": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-19dc7638d37e": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-19f46cadd3be": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.01,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-1ac5542d4cba": {
+   "break_year": null,
+   "first_year": 1997,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 28
+  },
+  "scan-deep-1ad75828d8b3": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "flat",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-1ae83c196fbc": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0574,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-1b1b2ad15b2e": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "2008",
+   "years": 35
+  },
+  "scan-deep-1b1fda59a791": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-1c62f8b48336": {
+   "break_year": "2012",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0035,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-1db607c0194f": {
+   "break_year": "2022",
+   "first_year": 2018,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0037,
+   "shape": "step",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-1df42fc6e86d": {
+   "break_year": "1997",
+   "first_year": 1985,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 41
+  },
+  "scan-deep-1e1ec3f4c6cf": {
+   "break_year": null,
+   "first_year": 2011,
+   "flags": [],
+   "last_year": 2024,
+   "order": 74,
+   "p_trend": 0.0032,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 14
+  },
+  "scan-deep-1ed9c7f4234e": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0173,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-1f413dfcbd8e": {
+   "break_year": null,
+   "first_year": 2012,
+   "flags": [],
+   "last_year": 2023,
+   "order": 117,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-1f60eeb79427": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0257,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-1fd8bb1d1483": {
+   "break_year": "2020",
+   "first_year": 2005,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-201f5379da4a": {
+   "break_year": "2020",
+   "first_year": 2017,
+   "flags": [
+    "step",
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.4311,
+   "shape": "step",
+   "spike_years": "2020",
+   "years": 9
+  },
+  "scan-deep-203bbd89f068": {
+   "break_year": "2022",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-20665fdde4b8": {
+   "break_year": "2025",
+   "first_year": 2019,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2026,
+   "order": 0,
+   "p_trend": 0.057,
+   "shape": "step",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-20b1b2a70f28": {
+   "break_year": "2013",
+   "first_year": 2003,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0024,
+   "shape": "step",
+   "spike_years": "",
+   "years": 23
+  },
+  "scan-deep-219a4092f007": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-21bfe2511e0e": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0571,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-22ab3fa85a34": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-22f4fef1531f": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 105,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-2380949dc720": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2023,
+   "order": 76,
+   "p_trend": 0.0026,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-23e2258c353e": {
+   "break_year": null,
+   "first_year": 2008,
+   "flags": [],
+   "last_year": 2025,
+   "order": 70,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-240ca67deccf": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-246cb7930280": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "clock"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-24a5e99510de": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [],
+   "last_year": 2025,
+   "order": 108,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-2518036a5eca": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.0612,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-2529c550a4f6": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "spike",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1307,
+   "shape": "step",
+   "spike_years": "2023",
+   "years": 6
+  },
+  "scan-deep-2575e2a95070": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "clock"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-25a9da72a987": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-25c23e4885ff": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 83,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-270472592e21": {
+   "break_year": null,
+   "first_year": 2014,
+   "flags": [],
+   "last_year": 2025,
+   "order": 96,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-2712f475c08e": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 66,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-278b6c0e9bba": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0216,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 4
+  },
+  "scan-deep-279bdd41bc18": {
+   "break_year": "2022",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0071,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-2826d961bd4f": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-28a4c5e17500": {
+   "break_year": "2022",
+   "first_year": 2016,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "step",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-28ad8b19b018": {
+   "break_year": "2010",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0007,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-2933c5f2e98d": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-2b91680ae020": {
+   "break_year": "2015",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 22
+  },
+  "scan-deep-2beb8a1fa493": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 28,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-2c8308a5a95a": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0016,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-2cbabef143b0": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.7685,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-2cc8e0f36fd0": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0253,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-2cdfd4d39926": {
+   "break_year": "2016",
+   "first_year": 1996,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 30
+  },
+  "scan-deep-2cece337b9a6": {
+   "break_year": null,
+   "first_year": 2021,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0445,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 4
+  },
+  "scan-deep-2cef2774e56c": {
+   "break_year": "2021",
+   "first_year": 2018,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.1651,
+   "shape": "step",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-2d084fa894ec": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "battery"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-2f409a77aca6": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-2fcfc5e72653": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [],
+   "last_year": 2026,
+   "order": 0,
+   "p_trend": 0.0117,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-31425ae0f32b": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2634,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-314ff537b8ce": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0259,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-31ba19ff68cb": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 38,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-3339c97be60c": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 19,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-351e7822b9d9": {
+   "break_year": null,
+   "first_year": 2021,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0646,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-3635f5b2ce66": {
+   "break_year": "1996",
+   "first_year": 1980,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "2020",
+   "years": 46
+  },
+  "scan-deep-36df813be89c": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 77,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-376b8866aa52": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 32,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-377b97f45425": {
+   "break_year": null,
+   "first_year": 2003,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-3998a4a76087": {
+   "break_year": "2024",
+   "first_year": 2020,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0187,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-3a40649cbec1": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [],
+   "last_year": 2024,
+   "order": 54,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-3a7bd234ee53": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 27,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-3ad64568fb85": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "battery"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-3bed96cc151a": {
+   "break_year": "2018",
+   "first_year": 1993,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-3d3746ca4b65": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0125,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-3da968045e4d": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0165,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-3e07973c5f92": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 62,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-3e515c514c2d": {
+   "break_year": null,
+   "first_year": 2002,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0089,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-3ed027c1bddb": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0507,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-3ee6d8b07b0c": {
+   "break_year": "2024",
+   "first_year": 2020,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1431,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-3f1caaff9a19": {
+   "break_year": "2021",
+   "first_year": 2005,
+   "flags": [
+    "battery",
+    "step",
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "step",
+   "spike_years": "2023",
+   "years": 20
+  },
+  "scan-deep-3fae7db27325": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0678,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-41e126a41753": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0598,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-42891ac362d0": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0022,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-42c7b168c0a1": {
+   "break_year": "2023",
+   "first_year": 2015,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-43469004e647": {
+   "break_year": "2022",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-434f65fce867": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 81,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-4462659b804c": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-44e0a89d8b9f": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0287,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-452a9453718a": {
+   "break_year": "2024",
+   "first_year": 2016,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1809,
+   "shape": "step",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-45a2cdbdc53c": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 78,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-462f0003f4c4": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [],
+   "last_year": 2024,
+   "order": 55,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-4631e32a866a": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 87,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-472be85a818a": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0011,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-479fe9a50745": {
+   "break_year": null,
+   "first_year": 1993,
+   "flags": [],
+   "last_year": 2025,
+   "order": 114,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-47f67551e2cc": {
+   "break_year": "2024",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0243,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-4914ceed2d33": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-4a7ff3a1ff65": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 6,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-4af800b86a3a": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0059,
+   "shape": "step",
+   "spike_years": "2022",
+   "years": 11
+  },
+  "scan-deep-4b23eb489e6a": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 41,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-4b922e23058f": {
+   "break_year": null,
+   "first_year": 2012,
+   "flags": [],
+   "last_year": 2023,
+   "order": 97,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-4bada312e541": {
+   "break_year": null,
+   "first_year": 1996,
+   "flags": [],
+   "last_year": 2025,
+   "order": 80,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 30
+  },
+  "scan-deep-4d2d647be64d": {
+   "break_year": "2023",
+   "first_year": 2015,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1156,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-4d557ca1c6bb": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-4d7190efa748": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0674,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-4dd4f313b2f6": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [],
+   "last_year": 2025,
+   "order": 86,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 21
+  },
+  "scan-deep-4e59592589dd": {
+   "break_year": null,
+   "first_year": 1996,
+   "flags": [],
+   "last_year": 2025,
+   "order": 22,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 30
+  },
+  "scan-deep-4ea41746e6f5": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-4ec5d417fc01": {
+   "break_year": null,
+   "first_year": 1991,
+   "flags": [],
+   "last_year": 2025,
+   "order": 88,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-4f826d74be45": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0191,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-4fcc17900596": {
+   "break_year": "2020",
+   "first_year": 2007,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-4ff2bcb0d82f": {
+   "break_year": "2024",
+   "first_year": 2016,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0062,
+   "shape": "step",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-50b5c3098344": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0414,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5166e2ebeea5": {
+   "break_year": null,
+   "first_year": 1985,
+   "flags": [],
+   "last_year": 2025,
+   "order": 93,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 41
+  },
+  "scan-deep-516ff5645088": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-51d81ab35c9f": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0014,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-51da98ad4331": {
+   "break_year": "2022",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0025,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-522465acb129": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0043,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-523858d61b24": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 23,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-52399852db2c": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1922,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-525a21b9fc5c": {
+   "break_year": null,
+   "first_year": 2008,
+   "flags": [],
+   "last_year": 2025,
+   "order": 116,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-52742c0dd6c4": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-52b977df2db1": {
+   "break_year": "2014",
+   "first_year": 2007,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-53cfe409febd": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-54120c3d5ea6": {
+   "break_year": null,
+   "first_year": 2021,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2026,
+   "order": 0,
+   "p_trend": 0.0411,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-54712df77ec7": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.005,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5498dfb70ce7": {
+   "break_year": "2015",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "2007",
+   "years": 25
+  },
+  "scan-deep-54ac40855a5a": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 43,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-5508f13c2cbd": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-55167cb67c7c": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 37,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-55524ecf63ef": {
+   "break_year": "2001",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-55cf9c67bd30": {
+   "break_year": "2019",
+   "first_year": 2005,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-55e4412f65bd": {
+   "break_year": "2022",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-5617da2c6d05": {
+   "break_year": null,
+   "first_year": 2012,
+   "flags": [
+    "held_grid"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-5631ee7e3585": {
+   "break_year": "2002",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-5671faf8f993": {
+   "break_year": "2022",
+   "first_year": 2013,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 13
+  },
+  "scan-deep-5756429d321d": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 24,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-589fcb48f186": {
+   "break_year": "2022",
+   "first_year": 2016,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0016,
+   "shape": "step",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-58bdd2d65c59": {
+   "break_year": "2014",
+   "first_year": 2008,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.003,
+   "shape": "step",
+   "spike_years": "2023",
+   "years": 17
+  },
+  "scan-deep-58c11e815e84": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.4447,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-59529a3fa91e": {
+   "break_year": "2017",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0007,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-5987edda5477": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.077,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-5a156ff00cf3": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0087,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-5aaddd49168d": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "net_load"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0029,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5b3aa3ba26bb": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 100,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-5b51761b5249": {
+   "break_year": "2018",
+   "first_year": 1980,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0051,
+   "shape": "step",
+   "spike_years": "2019",
+   "years": 46
+  },
+  "scan-deep-5b6813a8c822": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 112,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-5babf7fbb462": {
+   "break_year": null,
+   "first_year": 2009,
+   "flags": [
+    "audit",
+    "held_grid",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0009,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 16
+  },
+  "scan-deep-5c07f11c3be5": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0288,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5cae45311577": {
+   "break_year": "2022",
+   "first_year": 2015,
+   "flags": [
+    "battery",
+    "short",
+    "step",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0995,
+   "shape": "step",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-5cb264a55ad0": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0021,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5cc217621bd8": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "audit"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0026,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-5cc5f28ebc3c": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-5d09ce2221a0": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-5d357242de6d": {
+   "break_year": null,
+   "first_year": 2020,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-5d609057f264": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 107,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-5d99205b850f": {
+   "break_year": null,
+   "first_year": 2013,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2019,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5db48e6f9a35": {
+   "break_year": "2022",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0112,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-5e34cba13e22": {
+   "break_year": "2009",
+   "first_year": 2007,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0135,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-5ef3c6f444d9": {
+   "break_year": null,
+   "first_year": 2012,
+   "flags": [],
+   "last_year": 2023,
+   "order": 101,
+   "p_trend": 0.0004,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-5f1311606943": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0013,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-5f1d006e0f13": {
+   "break_year": null,
+   "first_year": 2010,
+   "flags": [
+    "battery",
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.7814,
+   "shape": "trend",
+   "spike_years": "2012",
+   "years": 15
+  },
+  "scan-deep-5f80e7755fda": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 113,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-602c1f95afe4": {
+   "break_year": "2011",
+   "first_year": 1988,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "step",
+   "spike_years": "",
+   "years": 38
+  },
+  "scan-deep-6037e2f7f846": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 3,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-6095c41406d2": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-60e6cbd9b000": {
+   "break_year": "2019",
+   "first_year": 2009,
+   "flags": [
+    "battery",
+    "step",
+    "spike",
+    "flat"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0011,
+   "shape": "step",
+   "spike_years": "2021",
+   "years": 16
+  },
+  "scan-deep-6285188aecdd": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0194,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-64e34aef7b05": {
+   "break_year": "2017",
+   "first_year": 2012,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "step",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-64eac9daa401": {
+   "break_year": null,
+   "first_year": 2021,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.1237,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 4
+  },
+  "scan-deep-651294f23fc1": {
+   "break_year": "2017",
+   "first_year": 2012,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "step",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-653a6d6ac682": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 22
+  },
+  "scan-deep-65a2034813c5": {
+   "break_year": "2024",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1001,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-65c4a017ae13": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0183,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-65ce4118807a": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0008,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-67c9a7d7f911": {
+   "break_year": "2023",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0578,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-67ed24112ca7": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0042,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-682141b37ffd": {
+   "break_year": "2001",
+   "first_year": 1997,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 28
+  },
+  "scan-deep-684a81e89b92": {
+   "break_year": "2014",
+   "first_year": 1980,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-690abcb5ea2a": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-691859bc9a8b": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0038,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-6946a9ef098b": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "battery",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0041,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-696631abc0dc": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0462,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-699a4ec2bc71": {
+   "break_year": "2009",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-6a037055fad9": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0374,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-6a07fca7c946": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-6a34396af3ae": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0594,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-6a3a0490c23b": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2023,
+   "order": 71,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-6b52a987779b": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0241,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-6bddc873871e": {
+   "break_year": "2016",
+   "first_year": 1990,
+   "flags": [
+    "step",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-6ca546fc88a0": {
+   "break_year": null,
+   "first_year": 2008,
+   "flags": [
+    "battery",
+    "gaps"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 14
+  },
+  "scan-deep-6cdd4b63d0a0": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.079,
+   "shape": "step",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-6d69eefde4da": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 13,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-6deaba8ca881": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0863,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-6e08de91b940": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-6e90345db863": {
+   "break_year": "2022",
+   "first_year": 2020,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0806,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-6f0131013626": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.4028,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-6f040b90b9e4": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-7025a58d53b5": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1893,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-7056679e00ea": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend",
+    "net_load"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2168,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-7149f4e07987": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 30,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-71847f516518": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 85,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-71a55d721af9": {
+   "break_year": "2008",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 21
+  },
+  "scan-deep-725086dd2707": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2981,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-72e9a2889ce4": {
+   "break_year": "2008",
+   "first_year": 2005,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.3625,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-73c169f77127": {
+   "break_year": "2019",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0035,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-74021747c7c1": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.006,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-743f21cefc73": {
+   "break_year": "2025",
+   "first_year": 2019,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2026,
+   "order": 0,
+   "p_trend": 0.0647,
+   "shape": "step",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-7492cc1cffe3": {
+   "break_year": "2016",
+   "first_year": 1980,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0531,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-74babf6df9f2": {
+   "break_year": "2021",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-74d24dc0ef94": {
+   "break_year": "2024",
+   "first_year": 2007,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0492,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-74e4f078b15b": {
+   "break_year": "2021",
+   "first_year": 2010,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "step",
+   "spike_years": "",
+   "years": 16
+  },
+  "scan-deep-760854da4476": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2021,
+   "order": 0,
+   "p_trend": 0.2435,
+   "shape": null,
+   "spike_years": "",
+   "years": 3
+  },
+  "scan-deep-762769e65c49": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1038,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-76e534a25b94": {
+   "break_year": "2024",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.8794,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-776d5abbc30d": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 92,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-7874e9910971": {
+   "break_year": "2016",
+   "first_year": 1990,
+   "flags": [
+    "step",
+    "spike",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "2001",
+   "years": 33
+  },
+  "scan-deep-7890f31be73b": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2962,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-78d7e812ebe9": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 103,
+   "p_trend": 0.0006,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-7a08a1e87143": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2020,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": 2
+  },
+  "scan-deep-7a9268841c79": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0027,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-7aafd49adf1e": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.038,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-7b2d88672148": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-7bfd2eb8c1b9": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.5447,
+   "shape": "trend",
+   "spike_years": "2021",
+   "years": 11
+  },
+  "scan-deep-7c1da7c0bbd9": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 58,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-7c4a7d3109e8": {
+   "break_year": null,
+   "first_year": 1997,
+   "flags": [],
+   "last_year": 2024,
+   "order": 39,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 28
+  },
+  "scan-deep-7c7ba78c393d": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-7d44de16571d": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0011,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-7d8c7c828717": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 46,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-7dd3aeae0971": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-7dfd2bf8b8c6": {
+   "break_year": "2024",
+   "first_year": 2015,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.8659,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-7ea1d0afa8f1": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 102,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-7f0f8e202fcb": {
+   "break_year": "2024",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.025,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-7f8c9d720532": {
+   "break_year": null,
+   "first_year": 2014,
+   "flags": [],
+   "last_year": 2025,
+   "order": 91,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-7f9685056a5a": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-806f7662cfe8": {
+   "break_year": "2008",
+   "first_year": 2006,
+   "flags": [
+    "step",
+    "spike",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.4406,
+   "shape": "step",
+   "spike_years": "2022;2023",
+   "years": 19
+  },
+  "scan-deep-8094fe221198": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 21,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-8144236bc4fd": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 119,
+   "p_trend": 0.0047,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-81b63e086cbb": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-8387ce33c16e": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0297,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-83ca4deea096": {
+   "break_year": "2023",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0159,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-8402c86c8d63": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-8435505023e3": {
+   "break_year": "2012",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-851387f08db6": {
+   "break_year": "2021",
+   "first_year": 2010,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "step",
+   "spike_years": "2024",
+   "years": 16
+  },
+  "scan-deep-8650698d9d92": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 72,
+   "p_trend": 0.0038,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-8686ad3a7888": {
+   "break_year": null,
+   "first_year": 2002,
+   "flags": [
+    "spike",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2399,
+   "shape": "trend",
+   "spike_years": "2021",
+   "years": 21
+  },
+  "scan-deep-86882524bc40": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 106,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-879dc6e37a47": {
+   "break_year": "2011",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-87f03367a49a": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-8810578c6175": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "short",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.2773,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 4
+  },
+  "scan-deep-883110dbaf5c": {
+   "break_year": "2023",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0375,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-885c37505719": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.4786,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-891fb72648a6": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1346,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-892470772209": {
+   "break_year": "2021",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0048,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-89a5d3fb3dff": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0288,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-8a38fc7985c5": {
+   "break_year": "2004",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.6299,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-8a517c868c02": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "battery",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0015,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-8b122efeb8ff": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 7,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-8b404ff9c84f": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-8b410b7a1fb4": {
+   "break_year": null,
+   "first_year": 2013,
+   "flags": [],
+   "last_year": 2024,
+   "order": 95,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-8b7c6e0ddc91": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0026,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-8c7519b8ead3": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2023,
+   "order": 69,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-8ccc0cf88aa8": {
+   "break_year": "2023",
+   "first_year": 2020,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0497,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-8d4c08a1fc82": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "battery",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-8d8de085a3e7": {
+   "break_year": null,
+   "first_year": 2021,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0168,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-8fd014fab959": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0541,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-8fe6e7776fc5": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-9069dd42f5a2": {
+   "break_year": "2024",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0026,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-907fb96bc601": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2708,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-90f9e6ba2296": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0058,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-91917ef36f46": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 35,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-92152fa1deb6": {
+   "break_year": "2020",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "2023",
+   "years": 24
+  },
+  "scan-deep-9288fafd220e": {
+   "break_year": "2009",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-929da82b2a16": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-9305cfa9e8d7": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 84,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-93e08e83729d": {
+   "break_year": "2007",
+   "first_year": 2005,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.8867,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-943a409f7b1e": {
+   "break_year": null,
+   "first_year": 2006,
+   "flags": [
+    "audit"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-960efb8eb1e1": {
+   "break_year": null,
+   "first_year": 1987,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 39
+  },
+  "scan-deep-9619f43f0ceb": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0371,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-96d974164952": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-978aff242ee6": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.3947,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-981d7817ada5": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.1415,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-990976f24787": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0191,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-992ff5bf34d9": {
+   "break_year": "2024",
+   "first_year": 2015,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.5572,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-998f86c36de8": {
+   "break_year": "2003",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2842,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-9996493a9202": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [
+    "battery"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-99a9fa233018": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-99bfc0c7e209": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 57,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-9aac7342018d": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 61,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-9b98b58b35f1": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-9c2774360dec": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 51,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-9c377fff3c22": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 73,
+   "p_trend": 0.0009,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-9c50aad59286": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0013,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-9e2c143415fc": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.281,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-9fa18e56c335": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [
+    "audit"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-9fd4e326766e": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 31,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-a1a72bdb3de0": {
+   "break_year": null,
+   "first_year": 2014,
+   "flags": [],
+   "last_year": 2025,
+   "order": 33,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-a1b3df8569b3": {
+   "break_year": "2023",
+   "first_year": 2010,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.5095,
+   "shape": "step",
+   "spike_years": "",
+   "years": 15
+  },
+  "scan-deep-a222729a0c70": {
+   "break_year": null,
+   "first_year": 2010,
+   "flags": [],
+   "last_year": 2025,
+   "order": 48,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 16
+  },
+  "scan-deep-a2e22707d072": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-a2fb435c85d9": {
+   "break_year": "2014",
+   "first_year": 1980,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-a33f01717c2b": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 9,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-a4449b343aba": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0714,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-a4d189b0e77a": {
+   "break_year": "2025",
+   "first_year": 2019,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2026,
+   "order": 0,
+   "p_trend": 0.1304,
+   "shape": "step",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-a590d871ffdb": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 18,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-a5caf43db2a2": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2020,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": 2
+  },
+  "scan-deep-a614a8d88a86": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0106,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-a67c82d1bd27": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "spike",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.7898,
+   "shape": "step",
+   "spike_years": "2023",
+   "years": 6
+  },
+  "scan-deep-a6939e956936": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "held_grid",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-a76fd4282570": {
+   "break_year": "2009",
+   "first_year": 2007,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1157,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-a8eaa4f421ba": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1054,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-a91f49dbedae": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-a94309fbefae": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 8,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-a980d2a74e65": {
+   "break_year": "2024",
+   "first_year": 2017,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0013,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-a9bbf9d408aa": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 1,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-a9e0d283dfa9": {
+   "break_year": "2024",
+   "first_year": 2021,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1104,
+   "shape": "step",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-ac1de0ab330b": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [
+    "battery"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-ac47e568173b": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0446,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-ae6a93543b16": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.1704,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-ae89247e0230": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0118,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-af2dc7748c3c": {
+   "break_year": "2012",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 23
+  },
+  "scan-deep-af6762084c7d": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0048,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 8
+  },
+  "scan-deep-af80a863cc26": {
+   "break_year": "2024",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0423,
+   "shape": "step",
+   "spike_years": "2009",
+   "years": 20
+  },
+  "scan-deep-aff73c06925b": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b02935a8e929": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [],
+   "last_year": 2024,
+   "order": 111,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-b03457614699": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0658,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b087f09de0f6": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [],
+   "last_year": 2024,
+   "order": 64,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-b094931bd30c": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0316,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b14ed0c2b39d": {
+   "break_year": "2024",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0539,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-b175c5885e51": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 15,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-b2af2986a6d5": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0427,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b300df04e3ec": {
+   "break_year": "2018",
+   "first_year": 1980,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-b3345081b769": {
+   "break_year": "2005",
+   "first_year": 1980,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-b38edf7114f8": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "2020",
+   "years": 45
+  },
+  "scan-deep-b4157b4bec27": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0786,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b47116558e70": {
+   "break_year": "2024",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0103,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-b4c932303b8a": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 26,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-b4dd2d23a5cc": {
+   "break_year": "2013",
+   "first_year": 1997,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 28
+  },
+  "scan-deep-b65761b2cde3": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "battery"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-b78c565774a1": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b7b0aab3de39": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0456,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b7deb5ff111c": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1226,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-b7ed08748e5b": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2023,
+   "order": 75,
+   "p_trend": 0.0009,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-bb200e252fa1": {
+   "break_year": null,
+   "first_year": 1991,
+   "flags": [],
+   "last_year": 2025,
+   "order": 110,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-bb58cb4d30cb": {
+   "break_year": null,
+   "first_year": 2014,
+   "flags": [],
+   "last_year": 2025,
+   "order": 94,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-bc00f466620a": {
+   "break_year": "2016",
+   "first_year": 1980,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0223,
+   "shape": "step",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-bc17ba25950a": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1452,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-bccc7411c1a3": {
+   "break_year": null,
+   "first_year": 1997,
+   "flags": [],
+   "last_year": 2024,
+   "order": 29,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 28
+  },
+  "scan-deep-bd4ddaf8e303": {
+   "break_year": null,
+   "first_year": 2013,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2019,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-bddcaa827f30": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "held_grid",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-bdfa79de7a36": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.0888,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-be4dee164027": {
+   "break_year": "2021",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-bfb3c3ca9ba1": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0014,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-bfccc073027e": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2584,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-bffc70ff1a51": {
+   "break_year": "2022",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0388,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-c046d3a731c3": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0048,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-c06cac21a85d": {
+   "break_year": "2017",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0033,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-c0b390bbb1b0": {
+   "break_year": "1996",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-c17e0814cc1d": {
+   "break_year": "2018",
+   "first_year": 1993,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-c1844f71112a": {
+   "break_year": "1998",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-c1984e18092f": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0006,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-c1b1d0b5aefa": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 17,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-c207f3dad1c8": {
+   "break_year": "2022",
+   "first_year": 2017,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0555,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-c2618145ef19": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-c30883b9241a": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0676,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-c37a60dac2cf": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2252,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-c3c1e2adc4de": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-c41ae534ead9": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [
+    "battery"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-c4352975cec0": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0187,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-c45132b23ef7": {
+   "break_year": "2016",
+   "first_year": 1997,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 28
+  },
+  "scan-deep-c5a4b3e84189": {
+   "break_year": "2023",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1616,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-c5ef3d62427b": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-c6236cf5912b": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0949,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-c678962b2230": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.2493,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 5
+  },
+  "scan-deep-c7c053517090": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 44,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-c92ac6cd623b": {
+   "break_year": "2010",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-ca16b8ec9d96": {
+   "break_year": null,
+   "first_year": 2005,
+   "flags": [],
+   "last_year": 2025,
+   "order": 82,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 21
+  },
+  "scan-deep-cace35476103": {
+   "break_year": "2024",
+   "first_year": 2015,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0013,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-cb0428da3115": {
+   "break_year": "2020",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0015,
+   "shape": "step",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-cba407a2d1b7": {
+   "break_year": null,
+   "first_year": 1992,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-cd256ca7e55a": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-cd77164267f1": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2022,
+   "order": 53,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 22
+  },
+  "scan-deep-cdf5f79c521a": {
+   "break_year": "2016",
+   "first_year": 2005,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "2022",
+   "years": 20
+  },
+  "scan-deep-ce7614f638b8": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0953,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-cea999e8b1d3": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 36,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-cf436ef0d0c2": {
+   "break_year": "2022",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0016,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-cf4d23928672": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-cf539de868d7": {
+   "break_year": null,
+   "first_year": 2008,
+   "flags": [
+    "audit"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0019,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-cf8550f568c9": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0032,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-cf8fa7dc7b5f": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 20,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-cfa6f85b5301": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.2153,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-d05447657902": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.031,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d074479d2458": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0013,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d182382892ea": {
+   "break_year": "2021",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0367,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-d28f71cf7b3f": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0454,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d2a51e0b9f3d": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 5,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-d319970c5c19": {
+   "break_year": "2017",
+   "first_year": 2015,
+   "flags": [
+    "battery",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0542,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-d3e40795ebab": {
+   "break_year": null,
+   "first_year": 2016,
+   "flags": [],
+   "last_year": 2025,
+   "order": 109,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 10
+  },
+  "scan-deep-d4403f54182e": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.005,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d4d616fb9b71": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-d522305cdb18": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.125,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d52decf44c60": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0009,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d53eead8d129": {
+   "break_year": "2013",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0011,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-d60a16ef9696": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0531,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-d6e14ebad25b": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [],
+   "last_year": 2024,
+   "order": 50,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-d6e2173a680c": {
+   "break_year": "2009",
+   "first_year": 2000,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 26
+  },
+  "scan-deep-d91fa27e95e0": {
+   "break_year": "2014",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0016,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-da4082338af9": {
+   "break_year": null,
+   "first_year": 2018,
+   "flags": [
+    "audit",
+    "short",
+    "gaps",
+    "no_trend"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.1971,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 4
+  },
+  "scan-deep-da4f4bfadd76": {
+   "break_year": "2015",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0007,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-dabe68fcc283": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-db5b815d848d": {
+   "break_year": "2022",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-dbdda8d8c6f2": {
+   "break_year": "2023",
+   "first_year": 2010,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0005,
+   "shape": "step",
+   "spike_years": "",
+   "years": 16
+  },
+  "scan-deep-dc86397ca7c4": {
+   "break_year": "2015",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "spike",
+    "flat"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "2007",
+   "years": 25
+  },
+  "scan-deep-dd585d3c607b": {
+   "break_year": "2024",
+   "first_year": 2014,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0005,
+   "shape": "step",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-dd61393bae46": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 4,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-dddea4d22ef3": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short",
+    "flat",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0697,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-de3c20a9ed97": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0006,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-de3d0bce06a7": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-de563b9d5c57": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1791,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-deffa03e8721": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 34,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-df7d4d19e204": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 104,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-e117f130cc0c": {
+   "break_year": "2023",
+   "first_year": 2007,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.2271,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-e1e93340babe": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 14,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-e1e9c3188f87": {
+   "break_year": "2001",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-e24be514fff5": {
+   "break_year": "2012",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-e2560a13ea53": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1507,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e2d04b7011cc": {
+   "break_year": "2008",
+   "first_year": 2001,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.056,
+   "shape": "step",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-e2d50c7f41f2": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.087,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e2d515f4e468": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 24
+  },
+  "scan-deep-e34f89d79574": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2020,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": 2
+  },
+  "scan-deep-e37d839faceb": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0272,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e38ab51241fa": {
+   "break_year": null,
+   "first_year": 2014,
+   "flags": [],
+   "last_year": 2025,
+   "order": 98,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 12
+  },
+  "scan-deep-e4e6ad904e51": {
+   "break_year": "2021",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0012,
+   "shape": "step",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-e4ec068bcbd3": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0357,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e5d88216e30d": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "audit"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0068,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-e68a3453e8ec": {
+   "break_year": null,
+   "first_year": 1995,
+   "flags": [
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "2008;2022",
+   "years": 31
+  },
+  "scan-deep-e6952da61753": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0022,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-e6f61807b161": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 11,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-e7375da4bac2": {
+   "break_year": null,
+   "first_year": 2017,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-e774c2577588": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0606,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e7d82fef5f95": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e814d43a8641": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0045,
+   "shape": "step",
+   "spike_years": "2022",
+   "years": 11
+  },
+  "scan-deep-e94c824d3eb6": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0632,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-e9841ce1dca1": {
+   "break_year": "2021",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0011,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-ea1c1945e985": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0552,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-ea98c36eb6c9": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 65,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-eae8b433cacc": {
+   "break_year": null,
+   "first_year": 2008,
+   "flags": [],
+   "last_year": 2025,
+   "order": 115,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-eb172f7d4510": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "held_grid",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-ebca4792f7b0": {
+   "break_year": "2021",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0147,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-ec0579edc9b9": {
+   "break_year": "1996",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0008,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-ec2251cf2ae7": {
+   "break_year": null,
+   "first_year": 2015,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-eccae85c28d5": {
+   "break_year": "2016",
+   "first_year": 2001,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2022,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 22
+  },
+  "scan-deep-ed8cf06c8a93": {
+   "break_year": null,
+   "first_year": 2021,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.2128,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 4
+  },
+  "scan-deep-ee04ea02afb4": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 47,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-ee79f812b00a": {
+   "break_year": null,
+   "first_year": 1993,
+   "flags": [],
+   "last_year": 2025,
+   "order": 40,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 33
+  },
+  "scan-deep-ef8cbff7ab3e": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "held_grid",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0028,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f01a569678ac": {
+   "break_year": "2021",
+   "first_year": 2000,
+   "flags": [
+    "step",
+    "spike"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0013,
+   "shape": "step",
+   "spike_years": "2022",
+   "years": 26
+  },
+  "scan-deep-f02c2bc8cd8a": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 42,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-f03fb0f0b061": {
+   "break_year": null,
+   "first_year": null,
+   "flags": [
+    "audit",
+    "license",
+    "no_claim"
+   ],
+   "last_year": null,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": null
+  },
+  "scan-deep-f08efef24081": {
+   "break_year": "2022",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  },
+  "scan-deep-f0b21dea527c": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1323,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f19b94d125fd": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend",
+    "net_load"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0584,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f1c04aa6be10": {
+   "break_year": "2024",
+   "first_year": 2019,
+   "flags": [
+    "held_grid",
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0201,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f2126b1a315f": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [
+    "spike"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "2008",
+   "years": 35
+  },
+  "scan-deep-f2ce1cfcab52": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "gaps"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0068,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-f30dd29c8a4a": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0444,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-f414f9db7079": {
+   "break_year": null,
+   "first_year": 1980,
+   "flags": [],
+   "last_year": 2024,
+   "order": 2,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 45
+  },
+  "scan-deep-f5245faff4eb": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f537cd623487": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2020,
+   "order": 0,
+   "p_trend": null,
+   "shape": null,
+   "spike_years": "",
+   "years": 2
+  },
+  "scan-deep-f65330177ee3": {
+   "break_year": "2024",
+   "first_year": 2020,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0772,
+   "shape": "step",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-f703dda8e911": {
+   "break_year": "2023",
+   "first_year": 2015,
+   "flags": [
+    "battery",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0005,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-f7a932c0685c": {
+   "break_year": "2016",
+   "first_year": 1990,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2024,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-f971afb66cad": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0004,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f9d3818c2a04": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.098,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-f9d57631f536": {
+   "break_year": "2017",
+   "first_year": 2008,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0001,
+   "shape": "step",
+   "spike_years": "",
+   "years": 18
+  },
+  "scan-deep-f9e530bab496": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0002,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-fa9adfc32032": {
+   "break_year": null,
+   "first_year": 2020,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0003,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 6
+  },
+  "scan-deep-fafffdc2c9f0": {
+   "break_year": "2024",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0426,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-fc2e875ea6e1": {
+   "break_year": "2015",
+   "first_year": 1973,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "step",
+   "spike_years": "",
+   "years": 53
+  },
+  "scan-deep-fc5e1d762a8e": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 25
+  },
+  "scan-deep-fcd27f711944": {
+   "break_year": "2023",
+   "first_year": 2019,
+   "flags": [
+    "short",
+    "step"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0185,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-fd75816434cd": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0028,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-fd76c0c06802": {
+   "break_year": "2024",
+   "first_year": 2015,
+   "flags": [
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.1675,
+   "shape": "step",
+   "spike_years": "",
+   "years": 11
+  },
+  "scan-deep-fdffa4fe6232": {
+   "break_year": null,
+   "first_year": 1990,
+   "flags": [],
+   "last_year": 2024,
+   "order": 90,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 35
+  },
+  "scan-deep-fea3cf0e9244": {
+   "break_year": null,
+   "first_year": 1973,
+   "flags": [],
+   "last_year": 2025,
+   "order": 68,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 53
+  },
+  "scan-deep-fea98bcf9313": {
+   "break_year": null,
+   "first_year": 2007,
+   "flags": [
+    "audit"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0152,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 19
+  },
+  "scan-deep-feb9754d6bbb": {
+   "break_year": null,
+   "first_year": 2019,
+   "flags": [
+    "short"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.0488,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-fed28b9d315c": {
+   "break_year": null,
+   "first_year": 2001,
+   "flags": [],
+   "last_year": 2022,
+   "order": 45,
+   "p_trend": 0.0,
+   "shape": "trend",
+   "spike_years": "",
+   "years": 22
+  },
+  "scan-deep-fed4befff622": {
+   "break_year": "2022",
+   "first_year": 2019,
+   "flags": [
+    "audit",
+    "short",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.066,
+   "shape": "step",
+   "spike_years": "",
+   "years": 7
+  },
+  "scan-deep-ff1b2d71d45d": {
+   "break_year": "2018",
+   "first_year": 2015,
+   "flags": [
+    "step"
+   ],
+   "last_year": 2023,
+   "order": 0,
+   "p_trend": 0.0205,
+   "shape": "step",
+   "spike_years": "",
+   "years": 9
+  },
+  "scan-deep-ffab0457b6e0": {
+   "break_year": "2024",
+   "first_year": 2006,
+   "flags": [
+    "audit",
+    "step",
+    "no_trend"
+   ],
+   "last_year": 2025,
+   "order": 0,
+   "p_trend": 0.142,
+   "shape": "step",
+   "spike_years": "",
+   "years": 20
+  }
+ },
+ "flags": {
+  "audit": "the draft audit of 19 November did not pass it",
+  "battery": "a battery or storage word",
+  "clock": "a mean of clock hours (finding 4)",
+  "flat": "the typical yearly move is near zero, so the strength divides by almost nothing",
+  "gaps": "years missing inside the window",
+  "held_grid": "names a held grid, or a region EIA names for one",
+  "license": "a table that needs a license or is internal",
+  "net_load": "hours chosen by net load (finding 3)",
+  "no_claim": "the yearly file does not hold the claim's first and last year",
+  "no_trend": "the years between do not follow the two end years: a straight line through them is not told from flat (p above 0.05)",
+  "short": "fewer than 8 full years (finding 7)",
+  "spike": "one year leaves and comes back",
+  "step": "a step by the engine's own rule, written as a change between two years (finding 6)"
+ },
+ "list": [
+  "scan-deep-a9bbf9d408aa",
+  "scan-deep-f414f9db7079",
+  "scan-deep-6037e2f7f846",
+  "scan-deep-dd61393bae46",
+  "scan-deep-d2a51e0b9f3d",
+  "scan-deep-4a7ff3a1ff65",
+  "scan-deep-8b122efeb8ff",
+  "scan-deep-a94309fbefae",
+  "scan-deep-a33f01717c2b",
+  "scan-deep-00a941c53327",
+  "scan-deep-e6f61807b161",
+  "scan-deep-07e8fed15fcb",
+  "scan-deep-6d69eefde4da",
+  "scan-deep-e1e93340babe",
+  "scan-deep-b175c5885e51",
+  "scan-deep-0578ec6db1b6",
+  "scan-deep-c1b1d0b5aefa",
+  "scan-deep-a590d871ffdb",
+  "scan-deep-3339c97be60c",
+  "scan-deep-cf8fa7dc7b5f",
+  "scan-deep-8094fe221198",
+  "scan-deep-4e59592589dd",
+  "scan-deep-523858d61b24",
+  "scan-deep-5756429d321d",
+  "scan-deep-14eabd12f2fd",
+  "scan-deep-b4c932303b8a",
+  "scan-deep-3a7bd234ee53",
+  "scan-deep-2beb8a1fa493",
+  "scan-deep-bccc7411c1a3",
+  "scan-deep-7149f4e07987",
+  "scan-deep-9fd4e326766e",
+  "scan-deep-376b8866aa52",
+  "scan-deep-a1a72bdb3de0",
+  "scan-deep-deffa03e8721",
+  "scan-deep-91917ef36f46",
+  "scan-deep-cea999e8b1d3",
+  "scan-deep-55167cb67c7c",
+  "scan-deep-31ba19ff68cb",
+  "scan-deep-7c4a7d3109e8",
+  "scan-deep-ee79f812b00a",
+  "scan-deep-4b23eb489e6a",
+  "scan-deep-f02c2bc8cd8a",
+  "scan-deep-54ac40855a5a",
+  "scan-deep-c7c053517090",
+  "scan-deep-fed28b9d315c",
+  "scan-deep-7d8c7c828717",
+  "scan-deep-ee04ea02afb4",
+  "scan-deep-a222729a0c70",
+  "scan-deep-03ee2f7ee6fd",
+  "scan-deep-d6e14ebad25b",
+  "scan-deep-9c2774360dec",
+  "scan-deep-169f53d4acf2",
+  "scan-deep-cd77164267f1",
+  "scan-deep-3a40649cbec1",
+  "scan-deep-462f0003f4c4",
+  "scan-deep-10e0e2c5d386",
+  "scan-deep-99bfc0c7e209",
+  "scan-deep-7c1da7c0bbd9",
+  "scan-deep-13f51f12c4f5",
+  "scan-deep-0342ef98178d",
+  "scan-deep-9aac7342018d",
+  "scan-deep-3e07973c5f92",
+  "scan-deep-1622d4e19218",
+  "scan-deep-b087f09de0f6",
+  "scan-deep-ea98c36eb6c9",
+  "scan-deep-2712f475c08e",
+  "scan-deep-077d3b859569",
+  "scan-deep-fea3cf0e9244",
+  "scan-deep-8c7519b8ead3",
+  "scan-deep-23e2258c353e",
+  "scan-deep-6a3a0490c23b",
+  "scan-deep-8650698d9d92",
+  "scan-deep-9c377fff3c22",
+  "scan-deep-1e1ec3f4c6cf",
+  "scan-deep-b7ed08748e5b",
+  "scan-deep-2380949dc720",
+  "scan-deep-36df813be89c",
+  "scan-deep-45a2cdbdc53c",
+  "scan-deep-14b8c3d3809e",
+  "scan-deep-4bada312e541",
+  "scan-deep-434f65fce867",
+  "scan-deep-ca16b8ec9d96",
+  "scan-deep-25c23e4885ff",
+  "scan-deep-9305cfa9e8d7",
+  "scan-deep-71847f516518",
+  "scan-deep-4dd4f313b2f6",
+  "scan-deep-4631e32a866a",
+  "scan-deep-4ec5d417fc01",
+  "scan-deep-1684caf0fa14",
+  "scan-deep-fdffa4fe6232",
+  "scan-deep-7f8c9d720532",
+  "scan-deep-776d5abbc30d",
+  "scan-deep-5166e2ebeea5",
+  "scan-deep-bb58cb4d30cb",
+  "scan-deep-8b410b7a1fb4",
+  "scan-deep-270472592e21",
+  "scan-deep-4b922e23058f",
+  "scan-deep-e38ab51241fa",
+  "scan-deep-1902482e45f7",
+  "scan-deep-5b3aa3ba26bb",
+  "scan-deep-5ef3c6f444d9",
+  "scan-deep-7ea1d0afa8f1",
+  "scan-deep-78d7e812ebe9",
+  "scan-deep-df7d4d19e204",
+  "scan-deep-22f4fef1531f",
+  "scan-deep-86882524bc40",
+  "scan-deep-5d609057f264",
+  "scan-deep-24a5e99510de",
+  "scan-deep-d3e40795ebab",
+  "scan-deep-bb200e252fa1",
+  "scan-deep-b02935a8e929",
+  "scan-deep-5b6813a8c822",
+  "scan-deep-5f80e7755fda",
+  "scan-deep-479fe9a50745",
+  "scan-deep-eae8b433cacc",
+  "scan-deep-525a21b9fc5c",
+  "scan-deep-1f413dfcbd8e",
+  "scan-deep-0cc95d0b9b3b",
+  "scan-deep-8144236bc4fd"
+ ],
+ "made": "7 December 2026",
+ "made_by": "warehouse/analysis/findings/deep/review.py"
+}

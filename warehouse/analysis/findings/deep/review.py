@@ -15,6 +15,7 @@ inventory, the verdict table, what a publisher already prints), the shortlist of
 the ranking of 6 November. It reads no table, asks no service and no model, and changes no draft.
 
     python warehouse/analysis/findings/deep/review.py --out docs/reviews/findings-next-2026-12-07
+        (and: --site site/data/findings_review.json --day "7 December 2026")
 
 The order is the hunt's own (deep/rank.py): consequence + novelty + strength (3 at two typical yearly moves, else 2),
 ties by the strength; at most two regions of one candidate (builder.MAX_PER_CANDIDATE).
@@ -23,6 +24,7 @@ ties by the strength; at most two regions of one candidate (builder.MAX_PER_CAND
 import argparse
 import csv
 import io
+import json
 import os
 import re
 import sys
@@ -290,6 +292,26 @@ def write_csv(path, rows, head, cols=COLS):
                        {k: (NOT_REPEATED if k == "sentence" else "" if k in FIGURES else r.get(k, "")) for k in cols})
 
 
+def site_file(rows, kept, day):
+    """What /internal/findings draws beside each draft (site/data/findings_review.json): by draft id, the flags' keys,
+    the years, the shape and the place on the reading list. No sentence and no figure: the page has the draft's own."""
+    order = {r["draft_id"]: i for i, r in enumerate(kept, 1)}
+    clean40 = sum(1 for r in rows if r["in_forty"] == "yes" and not r["flags"])
+    clean = sum(1 for r in rows if r["in_forty"] == "no" and not r["flags"])
+    out = {"made": day, "made_by": "warehouse/analysis/findings/deep/review.py",
+           "audit": "docs/reviews/analysis-model-audit-2026-11-26.md", "doc": "docs/reviews/findings-next-2026-12-07.md",
+           "flags": FLAGS, "counts": {"drafts": len(rows), "forty_no_flag": clean40, "rest_no_flag": clean, "listed": len(kept)},
+           "list": [r["draft_id"] for r in kept], "drafts": {}}
+    for r in rows:
+        out["drafts"][r["draft_id"]] = {
+            "flags": [k for k in r["flags"].split(";") if k], "years": r["years"] if r["years"] != "" else None,
+            "first_year": r["first_year"] if r["first_year"] != "" else None, "last_year": r["last_year"] if r["last_year"] != "" else None,
+            "shape": r["shape"] or None, "break_year": r["break_year"] or None,
+            "p_trend": round(float(r["p_trend"]), 4) if r["p_trend"] != "" else None,
+            "spike_years": r["spike_years"], "order": order.get(r["draft_id"], 0)}
+    return out
+
+
 def counts(rows):
     """For each flag, how many of the forty and how many of the other drafts carry it."""
     out = {}
@@ -303,6 +325,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="The hunt's drafts with the audit's checks as flags, and a reading list.")
     ap.add_argument("--out", help="the folder the two CSV files are written to (docs/reviews/findings-next-<day>); none: print only")
     ap.add_argument("--day", default="", help="the day the list is made, for the files' first lines")
+    ap.add_argument("--site", help="also write what /internal/findings draws beside each draft (site/data/findings_review.json)")
     a = ap.parse_args(argv)
     rows = drafts()
     clean, kept = reading_list(rows)
@@ -322,6 +345,11 @@ def main(argv=None):
                    "Made by " + src, "Nothing here is approved: each is a draft until the owner approves it at /internal/findings. No table was read."],
                   cols=["order"] + COLS)
         print(f"written: {a.out}/all_drafts.csv ({len(rows)} rows), {a.out}/reading_list.csv ({len(kept)} rows)")
+    if a.site:
+        with io.open(a.site, "w", encoding="utf-8", newline=chr(10)) as f:
+            json.dump(site_file(rows, kept, a.day), f, ensure_ascii=False, indent=1, sort_keys=True)
+            f.write(chr(10))
+        print(f"written: {a.site}")
     return 0
 
 

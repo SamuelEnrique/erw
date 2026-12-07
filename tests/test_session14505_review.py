@@ -149,6 +149,35 @@ class Files(unittest.TestCase):
         self.assertLess(float(r["p_trend"]), 0.001)
         self.assertNotIn("no_trend", r["flags"].split(";"))
 
+    def test_the_internal_pages_file_is_what_the_tool_writes(self):
+        import json
+        p = os.path.join(ROOT, "site", "data", "findings_review.json")
+        if not os.path.exists(p):
+            self.skipTest("site/data/findings_review.json is not in this checkout")
+        held = json.load(open(p, encoding="utf-8"))
+        clean, kept = review.reading_list(self.rows)
+        made = review.site_file(self.rows, kept, held["made"])
+        self.assertEqual(json.loads(json.dumps(made)), held)
+        self.assertEqual(len(held["drafts"]), 549)
+        self.assertEqual(held["counts"], {"drafts": 549, "forty_no_flag": sum(1 for r in self.rows if r["in_forty"] == "yes" and not r["flags"]),
+                                          "rest_no_flag": len(clean), "listed": len(kept)})
+        for row in held["drafts"].values():                            # no sentence and no figure: the page has the draft's own
+            self.assertEqual(sorted(row), ["break_year", "first_year", "flags", "last_year", "order", "p_trend", "shape", "spike_years", "years"])
+            for k in row["flags"]:
+                self.assertIn(k, held["flags"])
+
+    def test_the_internal_page_draws_the_line_beside_each_draft(self):
+        page = open(os.path.join(ROOT, "site", "app", "internal", "findings", "page.tsx"), encoding="utf-8").read()
+        self.assertEqual(page.count("<ReviewLine id={d.id} row={reviewOf(d.id)} />"), 1)
+        self.assertEqual(page.count("<ReviewLine id={id} row={reviewOf(id)} />"), 1)
+        self.assertIn("data-review-source={REVIEW.counts.drafts}", page)
+        lib = open(os.path.join(ROOT, "site", "lib", "findingreview.ts"), encoding="utf-8").read()
+        self.assertIn('import "server-only";', lib)                    # the internal view only: never in a browser bundle
+        for name in ("site/lib/findingreview.ts", "site/components/analysis/ReviewLine.tsx", "site/scripts/test-findings-review-render.mjs"):
+            text = open(os.path.join(ROOT, *name.split("/")), encoding="utf-8").read()
+            self.assertNotIn(chr(0x2014), text)
+            self.assertNotIn(chr(0x2013), text)
+
     def test_the_reading_list(self):
         clean, kept = review.reading_list(self.rows)
         self.assertTrue(all(r["in_forty"] == "no" and not r["flags"] for r in clean))

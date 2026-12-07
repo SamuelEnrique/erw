@@ -14,6 +14,8 @@ import { Tip } from "@/components/tool/ToolPage";
 import { AUDIT, SHEET, auditOf, blockedReason } from "@/lib/findingaudit";
 import type { BrowseItem } from "@/lib/findingauditwords";
 import { internalOk } from "@/lib/thesis/server";
+import { ReviewLine } from "@/components/analysis/ReviewLine";
+import { REVIEW, reviewOf } from "@/lib/findingreview";
 
 // Session 181: the scanner's review list (docs/methods/automated_analysis_scanner.md). Internal: no nav link, not
 // indexed, never cached, and behind the internal view as /internal/usage is, with one difference: this page takes no
@@ -110,6 +112,7 @@ function DraftBlock({ d }: { d: Draft }) {
         <span className="font-mono">{d.table_name}</span>; flagged {d.flag_date}
       </p>
       <AuditPanel id={d.id} row={audit} />
+      <ReviewLine id={d.id} row={reviewOf(d.id)} />
       <VerdictLine id={d.id} />
       <PublisherLine d={d} />
       <FindingCard card={d.card} roundup={false} />
@@ -131,6 +134,7 @@ function SheetOnlyBlock({ id }: { id: string }) {
         Not among the drafts the review list returned<Tip label="why not listed" id={`unlisted-${id}`}>The database function returns the newest 500 drafts; this one is older. Migration 039 (scanner_drafts_list_from) reads every page; until it is applied the state shown is taken as a draft, and a ruling may answer &quot;no such draft&quot;.</Tip>
       </p>
       <AuditPanel id={id} row={audit} />
+      <ReviewLine id={id} row={reviewOf(id)} />
       <DraftReview id={id} state="draft" history={[]} requestId={null} fullCard="this draft is not in the list the page read; ask after migration 039 is applied" blocked={blockedReason(id)} />
     </div>
   );
@@ -195,6 +199,11 @@ export default async function FindingsReviewPage() {
           <span data-audit-capped={auditedNotListed}>; the review list stopped at 500 drafts, and {auditedNotListed} audited drafts are not in it
             <Tip label="the 500 limit" id="audit-capped">The database function returns the newest 500. Migration 039 (scanner_drafts_list_from) reads every page; until it is applied the sheet&apos;s drafts beyond the 500 are drawn from the audit with the state taken as a draft, and the others are not shown.</Tip></span>
         ) : null}
+      </p>
+      {/* chain 805 (session 14505): the hunt's drafts read again with the checks of the audit of 26 November 2026 */}
+      <p className="mb-4 text-sm" data-review-source={REVIEW.counts.drafts}>
+        Each draft of the findings hunt read again on {REVIEW.made}: {REVIEW.counts.forty_no_flag} of the sheet&apos;s forty and {REVIEW.counts.rest_no_flag} of the other drafts carry no flag
+        <Tip label="the checks" id="review-source">The audit of 26 November 2026 ({REVIEW.audit}) found what the hunt&apos;s five tests let through: a step read as a change between two years, fewer than eight years, a mean of clock hours, hours chosen by net load, a held grid. {REVIEW.made_by} runs those as checks over each draft&apos;s own yearly file, with four more of the same kind. A flag names what to look at before the sentence is used; it does not say the figure is wrong. The {REVIEW.counts.listed} drafts outside the forty with no flag, at most two regions a candidate, are listed in the hunt&apos;s own order in {REVIEW.doc}.</Tip>
       </p>
       <Section title="Waiting for a ruling" aside={`${openItems.length}`}>
         {openItems.length === 0 ? <p className="text-sm text-muted" data-open-drafts="0">No draft waits.</p> : (
