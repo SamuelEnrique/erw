@@ -66,12 +66,15 @@ export function InputPanel({ title, showTitle = true, submit, action, method = "
 }
 
 /** The page's two columns: the inputs at the left (320 px), the results at the right; one column on a phone, the
- *  inputs first. */
-export function InputsAndResults({ inputs, children }: { inputs: ReactNode; children: ReactNode }) {
+ *  inputs first. Session 14502 (/thesis as a reviewer reads it, whose form starts nothing): `resultsFirst` puts the
+ *  results over the inputs in the one column of a phone; the two columns are as they are, and so is every page that
+ *  does not ask for it. */
+export function InputsAndResults({ inputs, children, resultsFirst = false }: { inputs: ReactNode; children: ReactNode; resultsFirst?: boolean }) {
   return (
     <div data-look="inputs-and-results" className="grid gap-8 lg:grid-cols-[320px_minmax(0,1fr)]">
-      <div>{inputs}</div>
-      <div className="flex min-w-0 flex-col gap-12">{children}</div>
+      <div className={resultsFirst ? "order-2 lg:order-none" : undefined}>{inputs}</div>
+      {/* each class list whole, so that the stylesheet's scan reads every class name (a name joined to "${" is not read) */}
+      <div className={resultsFirst ? "order-1 flex min-w-0 flex-col gap-12 lg:order-none" : "flex min-w-0 flex-col gap-12"}>{children}</div>
     </div>
   );
 }

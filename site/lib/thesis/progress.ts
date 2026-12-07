@@ -10,22 +10,47 @@
 /** The stages of a report, as the strip "What a report covers" shows them: what each holds and, where it differs from
  *  the page's lead ("from cited sources"), the kind of source it reads. Session 13505 (the first-visit read of
  *  5 December, FT2, FT3, FT10 to FT12): a run from the page holds no warehouse series and no policy table (its job
- *  restores no table), so Trends reads "EIA data" and Policy "Web sources"; the four "Web sources, cited" were cut. */
+ *  restores no table), so Trends reads "EIA data" and Policy "Web sources"; the four "Web sources, cited" were cut.
+ *  Session 14502 (Samuel's rulings of 6 December 2026): Run is off for a reviewer, so the table describes the reports
+ *  the page shows, each written on the ERW's own machine with the warehouse's tables: Trends reads "ERW tables and EIA
+ *  data" and Policy "The ERW's policy monitor" (the internal view's Run box still says what a run from the page reads).
+ *  The tab "Incumbents" is "Companies" (its id stays, so every address opens the tab it did), and the lines say what a
+ *  report written from 6 December holds: up to five trends, every one drawn; each company's status and latest round;
+ *  the open questions under the risks; what changed in the last twelve months. */
 export const STAGES = [
   { id: "scope", label: "Scope", line: "What the niche is, what is in and out, its terms.", reads: "" },
-  { id: "trends", label: "Trends", line: "Five trends, each with a number, charted where data exist.", reads: "EIA data" },
+  { id: "trends", label: "Trends", line: "Up to five trends, each with a number and a chart of a published series.", reads: "ERW tables and EIA data" },
   { id: "capital", label: "Capital", line: "Where money goes: programs, grants, loans, announced rounds.", reads: "Public sources, cited" },
-  { id: "policy", label: "Policy", line: "The policy actions that bear on the niche.", reads: "Web sources" },
-  { id: "risks", label: "Risks", line: "What could go wrong for the market, and what is not known.", reads: "" },
-  { id: "incumbents", label: "Incumbents", line: "The established companies the sources name, and their role.", reads: "" },
-  { id: "timing", label: "Timing", line: "Still in pilots, or already deploying at scale, with the evidence.", reads: "" },
+  { id: "policy", label: "Policy", line: "The policy actions that bear on the niche.", reads: "The ERW's policy monitor" },
+  { id: "risks", label: "Risks", line: "What could go wrong for the market, and the open questions.", reads: "" },
+  { id: "incumbents", label: "Companies", line: "The companies the sources name: public or private, their role, the latest round a source gives.", reads: "" },
+  { id: "timing", label: "Timing", line: "Still in pilots or deploying at scale, and what changed in the last twelve months.", reads: "" },
+] as const;
+
+/** Session 14502: how a run works, in the order the runner does it (warehouse/thesis/run.py execute_market and
+ *  MARKET_STAGES: the research, the scope and the trends, then capital, the companies and the risks, the series, the
+ *  policy actions, the check of every number, the stored report; the niche is checked first, by the form and the route,
+ *  lib/thesis/niche.ts). Drawn open on the page as numbered steps (components/thesis/HowItWorks.tsx RunSteps), so a
+ *  reader who starts no run still sees what a run does. A short name and one line each; no step is a promise of a run. */
+export const RUN_STEPS = [
+  { id: "niche", label: "The niche is checked", line: "One product for one customer. A sector or a market topic is refused." },
+  { id: "research", label: "The web is researched", line: "Cited sources only. Report mills and licensed databases are never read." },
+  { id: "scope", label: "Scope and trends are written", line: "What the niche is, and the trends its sources state." },
+  { id: "money", label: "Capital, companies and risks are written", line: "From the cited sources. No company is searched for or ranked." },
+  { id: "series", label: "Each trend is matched to a series", line: "From the ERW's tables or the EIA. A trend is drawn only when a real series measures it." },
+  { id: "policy", label: "Policy actions are picked", line: "From the ERW's policy monitor, those that bear on the niche." },
+  { id: "check", label: "Every number is checked", line: "Against its cited source. A number no source holds is not shown." },
+  { id: "open", label: "The report is stored and opened", line: "Tab by tab, every claim beside its source." },
 ] as const;
 
 /** The runner's stage names (run.py MARKET_STAGES and the queue) and the strip's stage each one is working on. */
 const RUNNER: Record<string, { at: number; words: string }> = {
   "market research": { at: 0, words: "Reading the sources" },
+  // session 14502: the runner's second research pass (from 6 December 2026), for the companies' status and latest
+  // round, the last twelve months and the open questions; the strip's stage it serves is Companies
+  "market research companies": { at: 5, words: "Reading the sources on the companies" },
   "market structure": { at: 1, words: "Writing the scope and the trends" },
-  "market structure rest": { at: 2, words: "Writing capital, incumbents and risks" },
+  "market structure rest": { at: 2, words: "Writing capital, companies and risks" },
   "series pick": { at: 1, words: "Drawing the trends' series" },
   "market write": { at: 1, words: "Writing each trend's fact" },
   "policy pick": { at: 3, words: "Reading the policy monitor" },

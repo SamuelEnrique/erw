@@ -8,16 +8,17 @@ import { PitchbookPanel, type ProviderReceived } from "@/components/thesis/Pitch
 import { ReportTabs } from "@/components/thesis/Report";
 import { RunForm } from "@/components/thesis/RunForm";
 import { RunWatch } from "@/components/thesis/RunWatch";
-import { CostTable, Fold, HeadlineFigure, InputsAndResults } from "@/components/look";
-import { THESIS_RUNS_PER_TOKEN } from "@/lib/reviewer";
-import { reviewerMayRead, runCap, viewerOf, type Viewer } from "@/lib/thesis/access";
+import { RunSteps } from "@/components/thesis/HowItWorks";
+import { CostTable, Fold, InputsAndResults } from "@/components/look";
+import { reviewerMayRead, viewerOf, type Viewer } from "@/lib/thesis/access";
 import { FORCED_MARK, FORCED_NOTE } from "@/lib/thesis/niche";
-import { EXPECT_MIN, STAGES, tell } from "@/lib/thesis/progress";
+import { EXPECT_MIN, RUN_STEPS, STAGES, tell } from "@/lib/thesis/progress";
+import { REVIEWER_RUNS_OFF } from "@/lib/thesis/runwords";
 import { isShowcase, showcaseDay, showcaseFor, type Showcase } from "@/lib/thesis/showcase";
 import { heldOf, notMapped, notMappedOf, type ProviderPayload } from "@/lib/thesis/providers";
-import { getProviderResults, getRun, listRuns, runBy, usedBy } from "@/lib/thesis/server";
+import { getProviderResults, getRun, listRuns, runBy } from "@/lib/thesis/server";
 import type { Run, RunRow } from "@/lib/thesis/types";
-import { METHOD, arr, choiceOf, hrefOf, str, whenWords } from "@/lib/thesis/view";
+import { METHOD, arr, cardFacts, choiceOf, hrefOf, str, whenWords, type CardFacts } from "@/lib/thesis/view";
 
 // Session 135: Thesis Builder as a tool of the site. One page, one address: a niche is typed, a run is queued, and the
 // report the server writes is drawn here in tabs, with the PitchBook stage's request and answer. Internal: in review
@@ -28,6 +29,11 @@ import { METHOD, arr, choiceOf, hrefOf, str, whenWords } from "@/lib/thesis/view
 // Session 150: the stage of the data providers takes PitchBook, Harmonic or Crunchbase (lib/thesis/providers.ts). The
 // person chooses the provider in the panel before copying the request; the answers of the two new providers are read
 // beside the run (migration 025) and the run's own row is read exactly as before.
+// Session 14502 (chain 805, Samuel's rulings of 6 December 2026). Run is off for a reviewer (B1): the form is drawn with
+// its button disabled and one line, the route refuses, and nothing on the page promises a reviewer a run. The finished
+// reports are the headline: each card states one finding, read from its stored run. The page explains itself without a
+// run: the steps of a run open as a numbered strip, then the table of what each tab holds. The "Try" examples are the
+// niches of the reports listed. The internal view's Run box is as it was.
 export const metadata: Metadata = { title: "Thesis Builder", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
 
@@ -38,14 +44,29 @@ const GAP = "cursor-help whitespace-nowrap border-b border-dotted border-muted t
 // HowItWorks); the mockup draws them as a table at the right, "What a report holds": the tab, its line and the kind of
 // source it reads, each word read from the strip's list (lib/thesis/progress.ts). A part whose source is the lead's
 // cited sources (reads "") says so in its cell. Trends on fog, as the mockup has it: its charts are the real series.
+// Session 14502: the table stands under the steps of a run ("how a run works, in order, and what each tab holds"); its
+// title at 20 px, a size of the brand's six, as the other section titles of the page.
 function Holds() {
   return (
     <section aria-label="What a report holds" data-thesis-holds={STAGES.length}>
-      <h2 className="mb-2 font-serif text-[22px] font-semibold text-ink">What a report holds</h2>
-      <CostTable caption="What a report holds"
-        columns={[{ key: "tab", label: "Tab" }, { key: "holds", label: "What it holds" }, { key: "from", label: "Where it comes from" }]}
-        rows={STAGES.map((st, i) => ({ key: st.id, highlight: st.id === "trends",
-          cells: { tab: `${i + 1}. ${st.label}`, holds: st.line, from: <span className="text-muted">{st.reads || "Cited sources"}</span> } }))} />
+      <h2 className="mb-2 font-serif text-[20px] font-semibold text-ink">What a report holds</h2>
+      {/* session 14502: at a phone's width the three columns left the third past the table's box (read at 390 px), so
+          under 640 px the same rows are a list, each tab with its line and where it comes from; the table from 640 px */}
+      <div className="hidden sm:block">
+        <CostTable caption="What a report holds"
+          columns={[{ key: "tab", label: "Tab" }, { key: "holds", label: "What it holds" }, { key: "from", label: "Where it comes from" }]}
+          rows={STAGES.map((st, i) => ({ key: st.id, highlight: st.id === "trends",
+            cells: { tab: `${i + 1}. ${st.label}`, holds: st.line, from: <span className="text-muted">{st.reads || "Cited sources"}</span> } }))} />
+      </div>
+      <ol className="m-0 list-none border-t border-ink p-0 sm:hidden" data-thesis-holds-list={STAGES.length}>
+        {STAGES.map((st, i) => (
+          <li key={st.id} className={`border-b border-rule px-1 py-2 ${st.id === "trends" ? "bg-paper" : ""}`}>
+            <p className="m-0 text-sm font-semibold text-ink">{i + 1}. {st.label}</p>
+            <p className="m-0 mt-0.5 text-sm leading-snug text-ink">{st.line}</p>
+            <p className="m-0 mt-0.5 text-xs text-muted">Where it comes from: {st.reads || "Cited sources"}</p>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -113,6 +134,11 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
           {viewer.kind === "internal" && report?.built ? ` | report built ${whenWords(str(report.built))}` : ""}
           </>}
         </p>
+        {/* session 14500: a report written from the research earlier runs of the niche kept says so (docs/methods/thesis.md,
+            "A report written from kept research") */}
+        {Array.isArray(report?.research_from) && report.research_from.length
+          ? <p className="mt-0.5 max-w-[68ch] text-xs text-muted" data-thesis-kept={report.research_from.length}>Written from the research of {report.research_from.length} earlier runs on this niche and one short pass of searches.</p>
+          : null}
       </header>
       {status === "queued" || status === "running" ? <RunWatch runId={run.run_id} status={status} note={str(run.note)} requestedAt={str(run.requested_at) || null} startedAt={str(run.started_at) || null} /> : null}
       {status === "failed" ? (
@@ -127,42 +153,63 @@ function Selected({ run, choice, viewer }: { run: Run; choice: ReturnType<typeof
   );
 }
 
-// session 14000 (look B, the mockup "Thesis"): the page leads with its one figure, the minutes a report takes, very large
-// in the serif and cardinal (HeadlineFigure), the count of tabs beside it, and the sentence under them; the lead sentence
-// that stood under the title is the figure's label, in the same words.
-function Lead() {
+// session 14000 (look B, the mockup "Thesis"): the page led with one figure, the minutes a report takes, very large in the
+// serif and cardinal, the count of tabs beside it. Session 14502 (the ruling for part C of 6 December 2026): the finished
+// reports are the headline, so the lead is one sentence over them and the minutes stand beside the reports as a small
+// fact (Cards). A reviewer starts no run (ruling B1): the sentence a reviewer reads names no Run; the internal view
+// keeps the sentence it had, word for word.
+// Session 14500 (6 December 2026, the owner's word: "A report that does not reach the bar is not shown; three strong ones
+// or fewer, never a weak third"): a reviewer's list may be empty. The page then says so in one plain sentence, and the
+// steps and the tabs' table below still say what a run does and what a report holds.
+const NO_REPORT_YET = "No finished report is listed yet.";
+
+function Lead({ reviewer, reports }: { reviewer: boolean; reports: number }) {
   return (
-    <section aria-label="A report" className="border-b border-rule pb-7" data-thesis-lead="1">
-      <HeadlineFigure label="A market report on one energy niche, from cited sources"
-        value={<>{EXPECT_MIN.low} to {EXPECT_MIN.high}</>} unit="minutes a report"
-        secondary={[{ value: STAGES.length, label: "Tabs, each cited" }]} />
-      {/* the mockup sets this sentence in the body face at 16 px, not as the figure's serif sentence */}
-      <p className="mb-0 mt-4 max-w-[68ch] text-base leading-normal text-ink">Name one product for one customer and press Run. A market report on that niche opens here, tab by tab, with every claim beside its source.</p>
+    <section aria-label="A report" data-thesis-lead="1">
+      <p className="m-0 max-w-[68ch] text-base leading-normal text-ink">
+        {reviewer
+          ? <>A market report on one energy niche, written from cited sources, with every claim beside its source.{" "}{reports === 0 ? NO_REPORT_YET : reports === 1 ? "Open the finished report below." : "Open a finished report below."}</>
+          : <>Name one product for one customer and press Run. A market report on that niche opens here, tab by tab, with every claim beside its source.</>}
+      </p>
     </section>
   );
 }
 
 /** The finished reports a reviewer is shown, as a list ruled between rows (lib/thesis/showcase.ts). Session 14000: the
- * list is the viewer's own (showcaseFor), so a report kept for the internal view is not drawn for a reviewer. */
-function Cards({ selected, list }: { selected: string | null; list: Showcase[] }) {
+ * list is the viewer's own (showcaseFor), so a report kept for the internal view is not drawn for a reviewer.
+ * Session 14502: the cards are the page's headline. Each states one finding, the report's own first trend Fact, word
+ * for word, read from the stored run when the page is drawn (`facts`, lib/thesis/view.ts cardFacts) and never typed;
+ * its counts of charts and of sources are the report's own when it was read, and the list's otherwise. A card whose
+ * run could not be read is drawn without the line. One, two or three rows draw alike. The minutes a run takes stand
+ * at the right of the heading as a small fact. For a reviewer the line under the list says where the reports were
+ * written (the first sentence of the internal view's fold in the Ask box, Machine). */
+function Cards({ selected, list, facts, reviewer }: { selected: string | null; list: Showcase[]; facts: Map<string, CardFacts>; reviewer: boolean }) {
   if (!list.length) return null;
   return (
     <section aria-label="Finished reports" data-thesis-cards={list.length}>
-      <h2 className="mb-2 text-sm font-semibold">Finished reports</h2>
+      <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+        <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Finished reports</h2>
+        <p className="m-0 text-xs text-muted" data-thesis-minutes="1">A run takes about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes</p>
+      </div>
       {/* chain 800 (session 13081, look B; the brand read's Thesis change 2): the boxed cards are one list ruled between
           rows, each row one link; the open report's row on fog. Window 2's words as they were. The link keeps a class
           with "border" in it (border-0), so the brand's underline of a link in a list item (app/tokens.css) leaves the
           row's two small lines alone; the title carries its own rule-colored underline, cardinal under the pointer. */}
       <ul className="m-0 list-none border-y border-rule p-0">
-        {list.map((c) => {
-          const on = c.run_id === selected;
+        {list.map((s) => {
+          const on = s.run_id === selected;
+          const read = facts.get(s.run_id) ?? null;
+          // the card as it is drawn: the report's own counts when its run was read, the list's otherwise
+          const c = read ? { ...s, drawn: read.drawn, sources: read.sources } : s;
           return (
             <li key={c.run_id} className="border-b border-rule last:border-b-0">
               <Link href={hrefOf({ run: c.run_id, tab: "trends" })} aria-current={on ? "true" : undefined} data-thesis-card={c.run_id}
                 className={`group block border-0 px-2 py-3 ${on ? "bg-paper" : "hover:bg-paper"}`}>
                 <span className="block underline decoration-rule decoration-1 underline-offset-4 group-hover:text-accent font-serif text-xl leading-snug text-ink">{c.niche}</span>
+                {/* session 14502: the finding, the report's own first trend Fact as the run wrote it */}
+                {read?.finding ? <span className="mt-1.5 block max-w-[68ch] text-sm leading-normal text-ink" data-thesis-finding="1">{read.finding}</span> : null}
                 {/* session 13501 (first-visit read FT21): plain words, the day read from the run's id, never typed */}
-                <span className="mt-1.5 block text-xs text-ink">{c.drawn} charts from published data, {c.sources} sources cited</span>
+                <span className="mt-1.5 block text-xs text-ink" data-thesis-counts={read ? "report" : "list"}>{c.drawn} charts from published data, {c.sources} sources cited</span>
                 <span className="mt-0.5 block text-xs text-muted">Written on {showcaseDay(c.run_id)} in {c.minutes} minutes, for USD {c.usd.toFixed(2)}</span>
               </Link>
             </li>
@@ -170,7 +217,10 @@ function Cards({ selected, list }: { selected: string | null; list: Showcase[] }
         })}
       </ul>
       {/* session 14000 (look B, the mockup "Thesis"): the line that stood here (data-thesis-machine) folds in the Ask box,
-          under "Charts in a run from this page: EIA series only", as the mockup has it (Machine) */}
+          under "Charts in a run from this page: EIA series only", as the mockup has it (Machine). Session 14502: that
+          fold is the internal view's alone (a reviewer starts no run from the page); a reviewer reads its first
+          sentence here, open */}
+      {reviewer ? <p className="mb-0 mt-2 max-w-[68ch] text-xs text-ink" data-thesis-machine="reviewer">{list.length === 1 ? "This report was" : "These reports were"} written on the ERW&apos;s own machine, with the warehouse&apos;s tables.</p> : null}
     </section>
   );
 }
@@ -191,23 +241,36 @@ function Machine() {
 
 /** Session 14000 (look B, the mockup "Thesis"): the page closes, as the mockup does, on two folds under the reports,
  * each stating its answer. Their words are the Method note's (docs/methods/thesis.md: "the market is the ERW's work",
- * "What the report cannot tell you"), the minutes and the count of tabs read from lib/thesis/progress.ts. */
-function Closing() {
+ * "What the report cannot tell you"), the minutes and the count of tabs read from lib/thesis/progress.ts (Closing,
+ * below Steps). */
+/** Session 14502 (Samuel's ruling of 6 December 2026: the page explains itself without a run, "how a run works, in
+ * order, and what each tab holds"): the steps of a run, open, as a numbered strip (RunSteps), over the table of the
+ * tabs (Holds). Until this session the steps were four sentences in a closed fold. */
+function Steps() {
   return (
-    <section aria-label="How a run works" data-thesis-closing="2">
-      <Fold label="How a run works, step by step" value={<>{STAGES.length} tabs in order, about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes</>}>
-        <ol className="m-0 max-w-[68ch] list-decimal pl-5 text-sm leading-snug">
-          <li>You name one product for one customer, with a stage and a geography if you like, and press Run.</li>
-          <li>The run writes the {STAGES.length} tabs in order, from {STAGES[0].label} to {STAGES[STAGES.length - 1].label}; each claim keeps the source it rests on.</li>
-          <li>A number is written only if a cited source holds it; where the sources say nothing, the cell says so.</li>
-          <li>The report opens on this page, tab by tab, about {EXPECT_MIN.low} to {EXPECT_MIN.high} minutes after Run.</li>
-        </ol>
-        <p className="mb-0 mt-2 text-sm">Every step, and the check on each number: <SiteLink href={METHOD}>Method note</SiteLink>.</p>
-      </Fold>
+    <section aria-label="How a run works" data-thesis-how="steps">
+      <h2 className="mb-3 font-serif text-[20px] font-semibold text-ink">How a run works</h2>
+      <RunSteps />
+      <p className="mb-0 mt-4 text-sm">Every step, and the check on each number: <SiteLink href={METHOD}>Method note</SiteLink>.</p>
+    </section>
+  );
+}
+
+function Closing({ stepsAbove }: { stepsAbove: boolean }) {
+  return (
+    <section aria-label={stepsAbove ? "What a report does not do" : "How a run works"} data-thesis-closing={stepsAbove ? "1" : "2"}>
+      {/* session 14502: with no run open the steps stand open above (Steps); under an open report they fold here, the
+          same strip inside */}
+      {stepsAbove ? null : (
+        <Fold label="How a run works" value={<>{RUN_STEPS.length} steps in order</>}>
+          <RunSteps />
+          <p className="mb-0 mt-4 text-sm">Every step, and the check on each number: <SiteLink href={METHOD}>Method note</SiteLink>.</p>
+        </Fold>
+      )}
       <Fold label="What a report does not do" value="pick a winner">
         <ul className="m-0 max-w-[68ch] list-disc pl-5 text-sm leading-snug">
           <li>The report is neutral: it describes the market and never argues which company or approach will win.</li>
-          <li>The ERW does not search for companies; the incumbents are the ones its sources name.</li>
+          <li>The ERW does not search for companies: the companies in a report are the ones its sources name, and it ranks none.</li>
           <li>It finds what is written down, and a source can be wrong: each claim keeps its link, so you can read the source yourself.</li>
         </ul>
       </Fold>
@@ -232,16 +295,15 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       console.error(`[erw] thesis: the runs could not be read: ${(e as Error).message}`);
     }
   }
-  // a reviewer's runs used over the review (migration 041); null while it is not applied (the cap by day stands alone)
-  let used: number | null = null;
-  if (viewer.kind === "reviewer" && !viewer.preview) {
-    try {
-      const n = await usedBy(viewer.label);
-      used = typeof n === "number" ? n : null;
-    } catch {
-      used = null;
-    }
-  }
+  // session 14502 (Samuel's ruling B1 of 6 December 2026): Run is off for a reviewer, so the count of a reviewer's runs
+  // used over the review (migration 041, thesis_used_by) is no longer read here; the Run box says no count
+  const showcase = showcaseFor(viewer.kind === "reviewer");   // session 14000: a reviewer's list leaves out the internal-only report
+  // session 14502: each listed report's card states one finding, the report's own first trend Fact, so the listed runs
+  // are read here, together, as the selected run is read below (the selected run is read once, there). A run that
+  // cannot be read leaves its card without the line; nothing else on the page waits on it.
+  const listed = Promise.all(showcase.filter((s) => s.run_id !== choice.run).map((s) => getRun(s.run_id).then(
+    (got): [string, CardFacts | null] => [s.run_id, got && typeof got === "object" ? cardFacts(got.report) : null],
+    (e: Error): [string, CardFacts | null] => { console.error(`[erw] thesis: a listed report could not be read: ${e.message}`); return [s.run_id, null]; })));
   let run: Run | null = null;
   let unread = false;
   if (choice.run) {
@@ -254,8 +316,12 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     }
     if (run && viewer.kind === "reviewer" && !isShowcase(run.run_id, true)) {
       const id = run.run_id;
-      const by = await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
-      if (!reviewerMayRead(viewer, run, false, by)) run = null;
+      // session 14502: while Run is off for a reviewer (ruling B1) no reviewer holds a run of their own, so a reviewer
+      // opens the listed reports and no other run, whatever its address. (Read on a local build as a reviewer: the
+      // report kept for the internal view opened by its address, through the rule for a reviewer's own runs while
+      // migration 041 is not applied; Samuel's word of 5 December is that it does not.)
+      const by = REVIEWER_RUNS_OFF ? null : await runBy(id).then((v) => (typeof v === "string" ? v : null), (e: Error) => (/HTTP 404/.test(e.message) ? undefined : null));
+      if (REVIEWER_RUNS_OFF || !reviewerMayRead(viewer, run, false, by)) run = null;
     }
     if (run && run.status === "done" && internal) {
       // the answers of the providers beside PitchBook, kept beside the run. A database that does not hold their
@@ -267,8 +333,10 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       }
     }
   }
-  const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, cap: runCap(), perDay: THESIS_RUNS_PER_TOKEN, used } : null;
-  const showcase = showcaseFor(viewer.kind === "reviewer");   // session 14000: a reviewer's list leaves out the internal-only report
+  const facts = new Map<string, CardFacts>();
+  for (const [id, f] of await listed) if (f) facts.set(id, f);
+  if (run && showcase.some((s) => s.run_id === run?.run_id)) { const f = cardFacts(run.report); if (f) facts.set(run.run_id, f); }
+  const reviewer = viewer.kind === "reviewer" ? { preview: viewer.preview, reports: showcase.length } : null;
   // session 13505 (FT17): no second column to draw. Session 14000: with no run open the right column holds the lead and
   // the table of tabs, so the form stands alone only beside an open run with no finished report listed
   const lone = !internal && !showcase.length && Boolean(choice.run);
@@ -276,8 +344,10 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     <section aria-label="Ask for a report" className="flex flex-col gap-4 border border-rule bg-paper p-4">
       <h2 className="m-0 font-serif text-[20px] font-semibold text-ink">Ask for a report</h2>
       <RunForm reviewer={reviewer} />
-      {/* session 14000 (look B, the mockup "Thesis"): the machine line, folded, under the form's own fold */}
-      {showcase.length ? <Machine /> : null}
+      {/* session 14000 (look B, the mockup "Thesis"): the machine line, folded, under the form's own fold. Session 14502:
+          for the internal view only, which alone starts a run from this page; a reviewer reads where the listed reports
+          were written under the reports themselves (Cards) */}
+      {internal && showcase.length ? <Machine /> : null}
     </section>
   );
 
@@ -289,7 +359,8 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
       <header className="mb-7 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-4">
         <h1 className="m-0 font-serif text-[32px] font-semibold leading-tight text-ink sm:text-[38px]">Thesis Builder</h1>
         <nav aria-label="Views" className="flex flex-wrap items-baseline gap-x-6 gap-y-1 text-[15px]">
-          <span aria-current="page" className="border-b-2 border-accent pb-0.5 font-semibold text-ink">Run a report</span>
+          {/* session 14502: a reviewer starts no run (ruling B1), so the view a reviewer is on is named for what it holds */}
+          <span aria-current="page" className="border-b-2 border-accent pb-0.5 font-semibold text-ink">{internal ? "Run a report" : "Reports"}</span>
           <SiteLink href={METHOD}>Method note</SiteLink>
           {internal ? <span className="text-xs text-muted">internal</span> : viewer.preview ? <span className="text-xs text-muted" data-thesis-preview="1">preview of a reviewer&apos;s page</span> : null}
         </nav>
@@ -307,12 +378,15 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
         {lone ? (
           <div className="max-w-[36rem]">{ask}</div>
         ) : (
-          <InputsAndResults inputs={ask}>
-            {choice.run ? null : <Lead />}
+          <InputsAndResults inputs={ask} resultsFirst={!internal}>
+            {/* session 14502 (the rulings of 6 December 2026): the finished reports first, as the headline, under one
+                sentence; then how a run works, in order, open; then what each tab holds; then what a report does not do */}
+            {choice.run ? null : <Lead reviewer={!internal} reports={showcase.length} />}
+            <Cards selected={choice.run} list={showcase} facts={facts} reviewer={!internal} />
+            {choice.run ? null : <Steps />}
             {choice.run ? null : <Holds />}
-            <Cards selected={choice.run} list={showcase} />
-            {/* session 14000 (look B, the mockup "Thesis"): the two closing folds under the reports */}
-            <Closing />
+            {/* session 14000 (look B, the mockup "Thesis"): the closing folds under the reports */}
+            <Closing stepsAbove={!choice.run} />
             {internal ? (
               <section aria-label="Runs">
                 <h2 className="mb-1 text-sm font-semibold">Runs</h2>
