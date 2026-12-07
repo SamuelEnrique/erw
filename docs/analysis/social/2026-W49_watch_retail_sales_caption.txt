@@ -1,0 +1,3 @@
+US retail electricity sales: 379,304,933 MWh in September 2026, up 31,344,378 from 347,960,555 a year earlier. It is the largest year-over-year move of the last 37.
+
+Source: EIA, Electric Power Monthly, retail sales of electricity and number of customers by state and sector, via the Energy Research Warehouse (ERW), table eia_retail_sales_monthly; data retrieved to 2026-12-06.
