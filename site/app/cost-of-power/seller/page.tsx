@@ -24,6 +24,8 @@ import { BATTERY_GRIDS, CAPTURE, HUBS, HYBRID, STANDARD, ZONES, modelOf, type Ca
 import { Missing } from "./nums";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { GENERATOR_DECISIONS } from "@/lib/decisions";
+import { internalRequest } from "@/lib/internalview";  // chain 800, session 14100: the internal view alone (GeneratorElection.tsx)
+import { GeneratorElection } from "./GeneratorElection";
 
 // Session 145: "What a generator earns", one page at one address. It holds what the seller's tab (session 51) and its
 // version 2 (session 107, /cost-of-power/seller/v2, which redirects here) each showed, in the battery page's layout,
@@ -125,6 +127,10 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
   const sp = await searchParams;
   const q = Object.fromEntries(Object.entries(sp).map(([k, v]) => [k, typeof v === "string" ? v : undefined]));
   const M = await modelOf(q);
+  // chain 800, session 14100 (Samuel's part F): negative prices and the credit election, drawn for the internal view alone,
+  // decided here on the server, so no other request receives it in the HTML or the payload
+  const internal = await internalRequest();
+  const gq = q.gq !== undefined && q.gq !== "" && Number.isFinite(Number(q.gq)) ? Math.min(1, Math.max(0, Number(q.gq))) : null;
   const { snap, iso, x, scenarioParams, g, a, cg, hub, mainHub, atHub, at, key, k, sizeLabel, fuel, peaker, money, bmw, dur, strat, held, monthRows, s, ys, line, mk, why, mine, batt, battWhy, hf, pair, facts, capView, capHub, capSpan, capWords } = M;
   const scenarioKey = `${iso}|${hub.id}|${k}|${x.mw}|${JSON.stringify(scenarioParams)}`;
   const costs = M.costsOf(k);
@@ -409,6 +415,7 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                 </div>
               ) : M.nbAsked && (M.nodeReadWhy || M.nodeWhy) ? <p className="mb-3 max-w-3xl text-sm" role="status" data-node-priced="0">{M.nodeReadWhy || M.nodeWhy}</p> : null}
               <SellerScenarios facts={facts} />
+              {internal ? <GeneratorElection grid={HYBRID.grids[iso]} fuel={fuel} a={M.A} mw={x.mw} transferPrice={gq} /> : null}
               {(() => {
                 const bw = highLow(M.pyWs);
                 if (!bw) return null;
