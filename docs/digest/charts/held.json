@@ -377,6 +377,15 @@
   "table": "eia861m_utility_sales_monthly",
   "value": 73084612.0
  },
+ "scan-record-da832520dda2": {
+  "fact": "eia:N9102MX2 import_volume: 2,308.0 MMcf in September 2026, the highest monthly value held since January 2015. The record until now was 960.0 MMcf, in July 2018.",
+  "held_on": "2026-12-07",
+  "jump_pct": 140.4,
+  "old_record": 960.0,
+  "series_key": "entity=eia:N9102MX2|variable=import_volume|market=|node=U.S. Natural Gas Pipeline Imports From Mexico|freq=P1M",
+  "table": "eia_gas_trade_monthly",
+  "value": 2308.0
+ },
  "scan-record-dd1846b47741": {
   "fact": "onrr_revenue:federal:onshore:35025_lea:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -55,775,828 in July 2026, the lowest monthly value held since January 2003. The record until now was USD -28,216,197, in March 2023.",
   "held_on": "2026-10-23",
