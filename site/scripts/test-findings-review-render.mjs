@@ -41,7 +41,10 @@ check(ids.every((id) => REVIEW.drafts[id].order === 0 || REVIEW.list[REVIEW.draf
 // the audit of 26 November's own counts on the forty: 12 a step (finding 6), one on hours by net load (finding 3), one a
 // mean of clock hours (finding 4), two on EIA's rows for a held grid's region (finding 2)
 const with40 = (k) => SHEET.filter((s) => REVIEW.drafts[s.id].flags.includes(k)).length;
-check(with40("step") === 12 && with40("net_load") === 1 && with40("clock") === 1 && with40("held_grid") === 2, "the audit's counts on the forty are not found again");
+const noted40 = (k) => SHEET.filter((s) => REVIEW.drafts[s.id].notes.includes(k)).length;
+check(with40("step") === 12 && with40("net_load") === 1 && with40("clock") === 1 && noted40("held_area") === 2 && noted40("short") === 9, "the audit's counts on the forty are not found again");
+// Samuel's answer 4 of 30 November 2026: EIA's rows for a held grid's area are public: a note, never a flag
+check(!REVIEW.flags.held_grid && Boolean(REVIEW.notes.held_area) && Boolean(REVIEW.flags.event), "held_grid is still a flag, or the event flag has no words");
 
 // the line, for a draft with no flag on the list
 const first = REVIEW.list[0];

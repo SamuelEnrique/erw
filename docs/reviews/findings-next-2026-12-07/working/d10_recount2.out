@@ -1,0 +1,76 @@
+A. all_drafts rows 549 columns ['family', 'slug', 'draft_id', 'chain', 'candidate', 'region', 'in_forty', 'verdict', 'known', 'license', 'consequence', 'novelty', 'rank_sum', 'first_year', 'last_year', 'years', 'first', 'last', 'change', 'typical_move', 'strength', 'shape', 'break_year', 'p_trend', 'spike_years', 'zero_moves', 'gaps', 'one_observation_a_year', 'flags', 'notes', 'tables', 'sentence']
+forty 40 no flag 22 | rest 509 no flag 177
+  flag audit forty 0 rest 110
+  flag battery forty 1 rest 21
+  flag clock forty 1 rest 1
+  flag flat forty 0 rest 4
+  flag gaps forty 1 rest 32
+  flag held_grid forty 2 rest 23
+  flag license forty 0 rest 13
+  flag net_load forty 1 rest 2
+  flag no_claim forty 1 rest 16
+  flag no_trend forty 3 rest 111
+  flag spike forty 0 rest 29
+  flag step forty 12 rest 213
+rest with flags exactly 'short': 0 | forty exactly 'short': 0
+one_observation_a_year yes, all: 230 listed: 66
+chain, all: {'164': 185, '502': 364}
+forty rows with flags:
+    coal_uranium_metals/uranium-price-us-uranium-price | step | years 23 2003 2025 | p 0.008115 | cand uranium_price
+    coal_uranium_metals/us-enrichment-share-us-enrich-origin | step | years 23 2003 2025 | p 0.002441 | cand us_enrichment_share
+    coal_uranium_metals/us-origin-uranium-us-uranium-origin | gaps | years 20 2003 2025 | p 0.000226 | cand us_origin_uranium
+    cross_family/battery-per-peak-caiso-bat-peak | battery | years 7 2019 2025 | p 0.000231 | cand battery_per_peak
+    events/elliott-2022-car | no_trend | years 5 2018 2022 | p 0.249275 | cand 
+    gas/wog-gas-exports-wog-usa | step | years 45 1980 2024 | p 0.0 | cand wog_gas_exports
+    large_load/tariff-min-bill-pct | no_claim | years    | p  | cand 
+    markets_operations/reactor-power-rp-us | step;no_trend | years 6 2020 2025 | p 0.080604 | cand reactor_power
+    markets_operations/tight-solar-ercot-tight-solar | net_load | years 7 2019 2025 | p 0.002904 | cand tight_solar
+    oil_products_world/us-liquids-share-us-world-liquids | step | years 33 1993 2025 | p 2e-06 | cand us_liquids_share
+    other_us/util-commercial-u861-14127-ne | step | years 9 2017 2025 | p 0.024307 | cand util_commercial
+    prices/cheapest-hour-ercot-hb-north | clock | years 11 2015 2025 | p 1.7e-05 | cand cheapest_hour
+    prices/evening-premium-ercot-hb-south | step | years 11 2015 2025 | p 0.014405 | cand evening_premium
+    prices/henry-hub-volatility-us-henry-hub | step;no_trend | years 29 1997 2025 | p 0.149582 | cand henry_hub_volatility
+    queues_deals_datacenters/dc-construction-us-dc-build | step | years 12 2014 2025 | p 0.000519 | cand dc_construction
+    trade/pair-flow-rp-can-ny | held_grid;step | years 7 2019 2025 | p 0.001065 | cand pair_flow
+    trade/region-against-rn-ne | held_grid;step | years 7 2019 2025 | p 0.02006 | cand region_against
+    weather/cdd-wd-tex | step | years 6 2019 2024 | p 0.044397 | cand cdd
+forty event or no-year drafts:
+    events/cold-2026-tex | flags  | years 8 2019 2026 | p 0.01167
+    events/elliott-2022-car | flags no_trend | years 5 2018 2022 | p 0.249275
+    large_load/tariff-min-bill-pct | flags no_claim | years    | p 
+
+B. reading_list rows 146
+known: {'known': 56, 'known in part': 71, 'new as far as found': 19}
+chain, listed: {'164': 72, '502': 74}
+p_trend < 0.001: 124 | p >= 0.001: [('49', '0.002843'), ('68', '0.001507'), ('75', '0.003787'), ('77', '0.003237'), ('81', '0.002615'), ('82', '0.001305'), ('83', '0.001277'), ('107', '0.001307'), ('108', '0.001805'), ('128', '0.002237'), ('132', '0.003808'), ('133', '0.018725'), ('134', '0.011751'), ('135', '0.041087'), ('136', '0.031048'), ('139', '0.025695'), ('140', '0.021757'), ('141', '0.004708'), ('142', '0.04876'), ('143', '0.001064'), ('144', '0.001438'), ('146', '0.002065')]
+years min 6 max 53
+listed with any flag text: []
+rule re-applied: clean 177 kept 146 same ids in same order as reading_list: True
+clean drafts with blank rank_sum: 9 | listed with blank rank_sum: 4
+listed rank_sum values: {'': 4, '6': 1, '7': 4, '8': 54, '9': 83}
+words in the list section, held : 0
+words in the list section, battery/storage : 0
+words in the list section, pjm : 10
+     ('PJM', 's night: Baltimore Gas & Electric zone (BC, a sub-region of PJM)** (`demand/sub-night-share-pjm-sub-bc`')
+     ('pjm', 'c zone (BC, a sub-region of PJM)** (`demand/sub-night-share-pjm-sub-bc`, `scan-deep-0f5a1fecd0f8`)  - T')
+     ('PJM', '6 AM) in Baltimore Gas & Electric zone (BC, a sub-region of PJM) was 86.9 percent of the all-hours mean')
+     ('PJM', "gion's night: Commonwealth Edison zone (CE, a sub-region of PJM)** (`demand/sub-night-share-pjm-sub-ce`")
+     ('pjm', 'n zone (CE, a sub-region of PJM)** (`demand/sub-night-share-pjm-sub-ce`, `scan-deep-d52decf44c60`)  - T')
+     ('PJM', 't to 6 AM) in Commonwealth Edison zone (CE, a sub-region of PJM) was 88.0 percent of the all-hours mean')
+     ('pjm', 's again | | 65 | `queues_deals_datacenters/months-by-region-pjm-lbnl-months` | The median months from i')
+     ('PJM', 'ths from interconnection request to commercial operation in PJM was 70.3 months in 2024, against 15.0 m')
+held words in the whole review file: 2
+     ('New York', " 0 | 13 | | Held grid | finding 2; EIA's rows for New York and New England count | 2 | 2")
+     ('New England', "eld grid | finding 2; EIA's rows for New York and New England count | 2 | 23 | | Battery or")
+dash characters in the review file: 0
+
+C. each listed draft against its own files
+inventory rows 549 distinct slugs 549 distinct family/slug 549
+listed drafts with any difference: 0 of 146
+
+D. the review file's printed lines against the csv values (entries written in full)
+full entries parsed: 34
+full entries with a difference: 0
+row entries parsed: 112 | full + rows: 146
+row entries with a difference: 0
+orders seen: False count distinct 146

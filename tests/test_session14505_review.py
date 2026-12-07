@@ -65,13 +65,34 @@ class Checks(unittest.TestCase):
         m = review.measure(list(range(2016, 2026)), [10, 12, 13, 15, 18, 19, 21, 24, 25, 27])
         self.assertEqual(review.flags(m, "cheapest_hour", "The cheapest hour of the day at ERCOT's West hub"), ["clock"])
         self.assertEqual(review.flags(m, "tight_solar", "Solar's output in ERCOT's tightest hours"), ["net_load"])
-        self.assertEqual(review.flags(m, "pair_flow", "The flow from Canada to New York (EIA's region)"), ["held_grid"])
-        self.assertEqual(review.flags(m, "ba_mean_mw", "Southwest Power Pool (SWPP, EIA-930 balancing authority)"), ["held_grid"])
+        # Samuel's answer 4 of 30 November 2026: EIA's own figures for a held grid's area are public. A note, never a flag.
+        self.assertEqual(review.flags(m, "pair_flow", "The flow from Canada to New York (EIA's region)"), [])
+        self.assertEqual(review.notes(m, text="The flow from Canada to New York (EIA's region)"), ["held_area"])
+        self.assertEqual(review.notes(m, text="Southwest Power Pool (SWPP, EIA-930 balancing authority)"), ["held_area"])
+        self.assertEqual(review.notes(m, text="The hottest hour in the Midwest (EIA's region)", region="wt_midw"), ["held_area"])
+        self.assertEqual(review.notes(m, text="ERCOT (ERCO, EIA-930 balancing authority)", region="ba_erco"), [])
+        # New York the state (Census, a tariff) is not EIA's region for a grid; a grid's own name always counts
+        self.assertEqual(review.notes(m, text="Pay in data processing and hosting: New York", region="pay518_NY", tables="census_cbp_hosting_annual"), [])
+        self.assertEqual(review.notes(m, text="NYISO's zone prices", tables="nyiso_zone_prices"), ["held_area"])
+        self.assertNotIn("held_grid", review.FLAGS)
         self.assertEqual(review.flags(m, "ba_mean_mw", "ERCOT (ERCO, EIA-930 balancing authority)"), [])
         self.assertEqual(review.flags(m, "queue_share", "Batteries' share of the MW requested"), ["battery"])
         self.assertEqual(review.flags(m, "x", "y", verdict="not checked"), ["audit"])
         self.assertEqual(review.flags(m, "x", "y", license="license needed: large_load_waits is internal"), ["license"])
         self.assertEqual(review.flags(None, "x", "y"), ["no_claim"])
+        # an event draft is one event against other years: none of the checks of a yearly series reads it
+        steps = review.measure(list(range(2014, 2026)), [10.0, 10.2, 9.9, 10.1, 10.0, 10.1, 20.0, 20.2, 19.9, 20.1, 20.0, 20.1])
+        self.assertEqual(review.flags(steps, "x", "y", event=True), ["event"])
+        self.assertEqual(review.flags(None, "x", "y", event=True), ["event"])
+        self.assertEqual(review.notes(steps, event=True), [])
+
+    def test_one_years_move_larger_than_the_whole_change_is_a_note(self):
+        m = review.measure(list(range(2016, 2026)), [10, 11, 12, 18, 12, 13, 13, 14, 14, 15])
+        self.assertAlmostEqual(m["largest_move_share"], 6 / 5)
+        self.assertIn(m["largest_move_year"], (2019, 2020))
+        self.assertIn("big_year", review.notes(m))
+        steady = review.measure(list(range(2016, 2026)), [10, 12, 13, 15, 18, 19, 21, 24, 25, 27])
+        self.assertNotIn("big_year", review.notes(steady))
         for key in review.flags(None, "tight_solar", "Batteries in New York, hour of the day", verdict="", license="internal"):
             self.assertIn(key, review.FLAGS)
 
@@ -111,11 +132,11 @@ class Files(unittest.TestCase):
         self.assertEqual(c["step"][0], 12)
         self.assertEqual(c["net_load"][0], 1)
         self.assertEqual(c["clock"][0], 1)
-        self.assertEqual(c["held_grid"][0], 2)
+        self.assertEqual(review.note_counts(self.rows)["held_area"][0], 2)   # drafts 8 and 9: a note since the answer of 30 November
+        self.assertEqual(c["event"][0], 2)                             # two of the forty are event drafts, not yearly series
         self.assertEqual(c["audit"][0], 0)                             # the forty were chosen from the drafts that passed
-        # finding 7: nine of the forty on six or seven years; the tenth is draft 2 of the sheet, counted here from
-        # its yearly file's full years
-        self.assertEqual(review.note_counts(self.rows)["short"][0], 10)
+        # finding 7: nine of the forty on six or seven years
+        self.assertEqual(review.note_counts(self.rows)["short"][0], 9)
 
     def test_a_real_draft_with_a_year_that_leaves_and_returns(self):
         r = self.by["ba-load-factor-ba-nwmt"]                          # 73.4, 72.3, 49.0, 68.6, ... percent: 2021 stands alone
@@ -202,8 +223,10 @@ class Files(unittest.TestCase):
         self.assertEqual(order, sorted(order))
         self.assertGreater(len(kept), 50)
         for r in kept:
-            self.assertIsNone(review.HELD_WORDS.search(r["sentence"]))
             self.assertIsNone(review.BATTERY_WORDS.search(r["sentence"]))
+            if review.HELD_NAMES.search(r["sentence"]):                # a held grid by name: listed, its figures not repeated
+                self.assertTrue(review.withheld(r))
+        self.assertFalse(any(r["family"] in review.EVENT_FAMILIES for r in kept))
 
 
 if __name__ == "__main__":

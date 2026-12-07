@@ -18,6 +18,11 @@ shape, the claims counted over the whole hunt) is the lasting place for the shap
 (findings_common.step_or_trend) from each draft's yearly file, because no card of a deep draft held the block on
 7 December.
 
+Samuel's answers of 30 November 2026 (docs/reviews/for-samuel-2026-11-30.md) hold too. Answer 4: "Your hold covers
+those grids' own prices. EIA publishes their demand, generation and carbon free of any license." So a draft that
+names a held grid or its area on another publisher's rows carries a note (held_area), not a flag; a table that needs
+a license is the flag. The two lists still repeat no sentence and no figure of such a draft: the draft holds them.
+
 It reads files of the repository only: the draft audit of 19 November (docs/reviews/findings-audit-2026-11-19: the
 inventory, the verdict table, what a publisher already prints), the shortlist of forty, each draft's yearly CSV and
 the ranking of 6 November. It reads no table, asks no service and no model, and changes no draft.
@@ -62,19 +67,25 @@ NOVELTY = {"daily_spread": 2, "spread_4h": 2, "wide_spread_days": 2, "top_days_s
            "evening_premium": 2, "midday_minus_night": 2, "cheapest_hour": 2, "solar_midday_share": 2,
            "gas_evening_share": 2, "battery_fleet_mw": 1, "fleet_hours": 1}
 
-# A held grid by its name, its EIA-930 code or the region EIA names for it: hunt.grid_of reads a region key's first
-# part, so EIA's rows for New York and New England pass it (the audit's finding 2, drafts 8 and 9).
+# A held grid by its name, its EIA-930 code or the region EIA names for it (the audit's finding 2, drafts 8 and 9), and
+# EIA's Midwest and Central regions by their region keys (MISO's and SPP's areas with smaller authorities). A note.
 HELD_WORDS = re.compile(r"ISO New England|ISO-NE|\bISNE\b|NYISO|\bNYIS\b|New York Independent|\bMISO\b|Midcontinent|\bSPP\b|"
                         r"\bSWPP\b|Southwest Power Pool|New England|New York", re.I)
+# the grids by name alone: "New York" and "New England" are EIA's regions only on EIA-930's tables, else a state or states
+HELD_NAMES = re.compile(r"ISO New England|ISO-NE|\bISNE\b|NYISO|\bNYIS\b|New York Independent|\bMISO\b|Midcontinent|\bSPP\b|"
+                        r"\bSWPP\b|Southwest Power Pool", re.I)
+HELD_REGIONS = re.compile(r"New England|New York", re.I)
+HELD_KEYS = re.compile(r"(^|_)(midw|cent)(_|$)", re.I)
+EVENT_FAMILIES = {"events"}   # one event against other years: not a yearly series
 BATTERY_WORDS = re.compile(r"batter|storage|\bBESS\b", re.I)
 CLOCK_HOURS = re.compile(r"hour of the day|_hour$|^cheapest_hour|^peak_hour|dearest_hour")
 
 FLAGS = {
     "audit": "the draft audit of 19 November did not pass it",
     "license": "a table that needs a license or is internal",
-    "held_grid": "names a held grid, or a region EIA names for one",
     "battery": "a battery or storage word",
     "no_claim": "the yearly file does not hold the claim's first and last year",
+    "event": "an event study (one event against other years), not a yearly series: the checks of a trend do not read it",
     "step": "a step by the engine's own rule, written as a change between two years (finding 6)",
     "spike": "one year leaves and comes back",
     "flat": "the typical yearly move is near zero, so the strength divides by almost nothing",
@@ -88,6 +99,8 @@ FLAGS = {
 NOTES = {
     "short": f"fewer than {NOTE_YEARS} full years (finding 7; no floor of eight years, ruled 29 November)",
     "one_a_year": "one observation a year: the test 'sample large enough' cannot fail",
+    "held_area": "names a held grid or its area on another publisher's rows (EIA's, LBNL's): public by the answer of 30 November; the lists repeat no figure of it",
+    "big_year": "one year's move is larger than the whole change the sentence states",
 }
 
 
@@ -121,21 +134,24 @@ def measure(years, values):
             "break_year": shape["break_year"] if shape and shape["step_better"] else None,
             "p_trend": common.trend_p(list(years), v),
             "spike_years": spikes(list(years), v), "zero_moves": float((d == 0).mean()) if len(d) else 0.0,
-            "gaps": (int(years[-1]) - int(years[0]) + 1) - len(v)}
+            "gaps": (int(years[-1]) - int(years[0]) + 1) - len(v),
+            "largest_move_share": (float(d.max()) / abs(v[-1] - v[0])) if len(d) and v[-1] != v[0] else None,
+            "largest_move_year": int(years[int(d.argmax()) + 1]) if len(d) else None}
 
 
-def flags(m, candidate="", text="", verdict="passed", license="public"):
-    """The keys of FLAGS a draft carries. `m` is measure()'s result, or None when the yearly file does not hold the claim."""
+def flags(m, candidate="", text="", verdict="passed", license="public", event=False):
+    """The keys of FLAGS a draft carries. `m` is measure()'s result, or None when the yearly file does not hold the claim.
+    An event draft carries `event` and none of the checks of a yearly series."""
     out = []
     if verdict not in ("passed", "passed after a fix"):
         out.append("audit")
     if license not in ("public", ""):
         out.append("license")
-    if HELD_WORDS.search(text):
-        out.append("held_grid")
     if BATTERY_WORDS.search(text):
         out.append("battery")
-    if m is None:
+    if event:
+        out.append("event")
+    elif m is None:
         out.append("no_claim")
     else:
         if m["shape"] == "step":
@@ -155,13 +171,24 @@ def flags(m, candidate="", text="", verdict="passed", license="public"):
     return out
 
 
-def notes(m, one_a_year=False):
+def held_area(text="", region="", tables="eia930"):
+    """True when the words name a held grid, or (on EIA-930's tables and the weather by EIA's regions) the region EIA
+    names for one, or the region key is EIA's Midwest or Central. New York as a state (Census, a tariff) is not one."""
+    eia = "eia930" in tables or "region_weather" in tables
+    return bool(HELD_NAMES.search(text) or (eia and (HELD_REGIONS.search(text) or HELD_KEYS.search(region))))
+
+
+def notes(m, one_a_year=False, text="", region="", event=False, tables="eia930"):
     """The keys of NOTES a draft carries."""
     out = []
-    if m is not None and m["years"] < NOTE_YEARS:
+    if m is not None and not event and m["years"] < NOTE_YEARS:
         out.append("short")
-    if one_a_year:
+    if one_a_year and not event:
         out.append("one_a_year")
+    if held_area(text, region, tables):
+        out.append("held_area")
+    if m is not None and not event and m["largest_move_share"] is not None and m["largest_move_share"] > 1.0:
+        out.append("big_year")
     return out
 
 
@@ -260,15 +287,16 @@ def drafts(root=ROOT):
                 obs = int(min(ns)) if ns else None
         c, nov = ranked.get(did, (cons.get(did), NOVELTY.get(cand, 3)))
         st = None if m is None or m["strength"] is None else (3 if m["strength"] >= 2.0 else 2)
-        fl = flags(m, cand, text, verdict.get(slug, ""), r["license"])
+        event = fam in EVENT_FAMILIES
+        fl = flags(m, cand, text, verdict.get(slug, ""), r["license"], event)
         row = {"family": fam, "slug": slug, "draft_id": did, "chain": r["chain"], "candidate": cand, "region": r["region"],
                "in_forty": "yes" if slug in forty else "no", "verdict": verdict.get(slug, ""), "known": known.get(slug, ""),
                "license": r["license"], "consequence": c if c is not None else "", "novelty": nov,
                "rank_sum": (c + nov + st) if (c is not None and st is not None) else "",
-               "flags": ";".join(fl), "notes": ";".join(notes(m, obs is not None and obs <= 1)),
+               "flags": ";".join(fl), "notes": ";".join(notes(m, obs is not None and obs <= 1, text, r["region"], event, r["tables"])),
                "one_observation_a_year": "yes" if obs is not None and obs <= 1 else "no",
                "tables": r["tables"], "sentence": r["sentence"]}
-        for k in ("first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "zero_moves", "gaps"):
+        for k in ("first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "zero_moves", "gaps", "largest_move_share", "largest_move_year"):
             v = "" if m is None or m[k] is None else m[k]
             row[k] = round(v, 6) if isinstance(v, float) else v
         row["spike_years"] = "" if m is None else ";".join(str(y) for y in m["spike_years"])
@@ -290,7 +318,7 @@ def reading_list(rows):
 
 COLS = ["family", "slug", "draft_id", "chain", "candidate", "region", "in_forty", "verdict", "known", "license", "consequence", "novelty", "rank_sum",
         "first_year", "last_year", "years", "first", "last", "change", "typical_move", "strength", "shape", "break_year", "p_trend", "spike_years", "zero_moves",
-        "gaps", "one_observation_a_year", "flags", "notes", "tables", "sentence"]
+        "gaps", "largest_move_share", "largest_move_year", "one_observation_a_year", "flags", "notes", "tables", "sentence"]
 
 
 FIGURES = ("first", "last", "change", "typical_move")
@@ -298,9 +326,9 @@ NOT_REPEATED = "(not repeated here: the draft holds it)"
 
 
 def withheld(row):
-    """A draft that names a held grid, or carries a battery or storage word: its row keeps its flags and its counts
-    of years, and repeats neither its sentence nor its figures."""
-    return bool({"held_grid", "battery"} & set(row["flags"].split(";")))
+    """A draft on a table that needs a license, one that names a held grid or its area, or one with a battery or
+    storage word: its row keeps its flags, notes and counts of years, and repeats neither its sentence nor its figures."""
+    return bool({"license", "battery"} & set(row["flags"].split(";"))) or "held_area" in row.get("notes", "").split(";")
 
 
 def write_csv(path, rows, head, cols=COLS):

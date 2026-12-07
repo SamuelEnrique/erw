@@ -2,8 +2,8 @@
  "audit": "docs/reviews/analysis-model-audit-2026-11-26.md",
  "counts": {
   "drafts": 549,
-  "forty_no_flag": 22,
-  "listed": 146,
+  "forty_no_flag": 21,
+  "listed": 147,
   "rest_no_flag": 177
  },
  "doc": "docs/reviews/findings-next-2026-12-07.md",
@@ -17,7 +17,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0173,
@@ -76,7 +77,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.1496,
    "shape": "step",
@@ -114,7 +117,6 @@
    "first_year": null,
    "flags": [
     "audit",
-    "held_grid",
     "no_claim"
    ],
    "last_year": null,
@@ -194,7 +196,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.8077,
@@ -459,8 +462,10 @@
    "first_year": 2000,
    "flags": [],
    "last_year": 2025,
-   "notes": [],
-   "order": 140,
+   "notes": [
+    "big_year"
+   ],
+   "order": 139,
    "p_trend": 0.0218,
    "shape": "trend",
    "spike_years": "",
@@ -492,7 +497,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.8652,
@@ -519,13 +525,14 @@
    "first_year": 2007,
    "flags": [
     "audit",
-    "held_grid",
     "spike",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "held_area",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.4229,
@@ -571,7 +578,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0144,
    "shape": "step",
@@ -644,7 +653,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.162,
@@ -688,7 +698,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0238,
@@ -767,7 +778,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0429,
@@ -934,13 +946,10 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "gaps",
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.0851,
    "shape": "trend",
@@ -1064,7 +1073,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0574,
@@ -1092,7 +1102,7 @@
    "break_year": null,
    "first_year": null,
    "flags": [
-    "no_claim"
+    "event"
    ],
    "last_year": null,
    "notes": [],
@@ -1185,7 +1195,7 @@
    "notes": [
     "one_a_year"
    ],
-   "order": 138,
+   "order": 136,
    "p_trend": 0.0,
    "shape": "trend",
    "spike_years": "",
@@ -1199,7 +1209,7 @@
    "notes": [
     "short"
    ],
-   "order": 139,
+   "order": 138,
    "p_trend": 0.0257,
    "shape": "trend",
    "spike_years": "",
@@ -1231,7 +1241,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.4311,
    "shape": "step",
@@ -1256,8 +1268,7 @@
    "break_year": "2025",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2026,
    "notes": [],
@@ -1275,7 +1286,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0024,
@@ -1308,7 +1320,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0571,
@@ -1414,12 +1427,10 @@
    "break_year": null,
    "first_year": 2018,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.0612,
    "shape": "trend",
@@ -1437,7 +1448,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1307,
@@ -1534,7 +1546,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0071,
    "shape": "step",
@@ -1648,7 +1662,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.7685,
    "shape": "trend",
@@ -1660,12 +1676,12 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "step"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0253,
@@ -1708,13 +1724,10 @@
    "first_year": 2018,
    "flags": [
     "audit",
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.1651,
    "shape": "step",
@@ -1752,7 +1765,9 @@
   "scan-deep-2fcfc5e72653": {
    "break_year": null,
    "first_year": 2019,
-   "flags": [],
+   "flags": [
+    "event"
+   ],
    "last_year": 2026,
    "notes": [],
    "order": 0,
@@ -1771,7 +1786,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.2634,
@@ -1787,7 +1803,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0259,
@@ -1994,7 +2011,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0165,
    "shape": "step",
@@ -2020,7 +2039,9 @@
     "gaps"
    ],
    "last_year": 2024,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0089,
    "shape": "trend",
@@ -2036,7 +2057,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0507,
@@ -2259,7 +2281,7 @@
    "notes": [
     "short"
    ],
-   "order": 143,
+   "order": 142,
    "p_trend": 0.0011,
    "shape": "trend",
    "spike_years": "",
@@ -2496,7 +2518,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0,
    "shape": "step",
@@ -2525,7 +2549,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0414,
@@ -2565,7 +2590,7 @@
    "notes": [
     "short"
    ],
-   "order": 144,
+   "order": 143,
    "p_trend": 0.0014,
    "shape": "trend",
    "spike_years": "",
@@ -2625,7 +2650,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1922,
@@ -2639,9 +2665,10 @@
    "flags": [],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
-   "order": 137,
+   "order": 135,
    "p_trend": 0.0003,
    "shape": "trend",
    "spike_years": "",
@@ -2692,12 +2719,12 @@
   "scan-deep-54120c3d5ea6": {
    "break_year": null,
    "first_year": 2021,
-   "flags": [],
-   "last_year": 2026,
-   "notes": [
-    "short"
+   "flags": [
+    "event"
    ],
-   "order": 135,
+   "last_year": 2026,
+   "notes": [],
+   "order": 0,
    "p_trend": 0.0411,
    "shape": "trend",
    "spike_years": "",
@@ -2706,14 +2733,13 @@
   "scan-deep-54712df77ec7": {
    "break_year": null,
    "first_year": 2019,
-   "flags": [
-    "held_grid"
-   ],
+   "flags": [],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
-   "order": 0,
+   "order": 147,
    "p_trend": 0.005,
    "shape": "trend",
    "spike_years": "",
@@ -2727,7 +2753,9 @@
     "spike"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0,
    "shape": "step",
@@ -2826,14 +2854,12 @@
   "scan-deep-5617da2c6d05": {
    "break_year": null,
    "first_year": 2012,
-   "flags": [
-    "held_grid"
-   ],
+   "flags": [],
    "last_year": 2023,
    "notes": [
     "one_a_year"
    ],
-   "order": 0,
+   "order": 137,
    "p_trend": 0.0,
    "shape": "trend",
    "spike_years": "",
@@ -2922,7 +2948,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.4447,
@@ -2955,7 +2982,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.077,
@@ -3043,12 +3071,12 @@
    "first_year": 2009,
    "flags": [
     "audit",
-    "held_grid",
     "gaps"
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0009,
@@ -3061,13 +3089,14 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "step"
    ],
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "held_area",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0288,
@@ -3103,7 +3132,7 @@
    "notes": [
     "short"
    ],
-   "order": 146,
+   "order": 145,
    "p_trend": 0.0021,
    "shape": "trend",
    "spike_years": "",
@@ -3261,7 +3290,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.7814,
@@ -3288,7 +3318,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0002,
    "shape": "step",
@@ -3336,7 +3368,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0011,
@@ -3385,7 +3418,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.1237,
@@ -3433,7 +3467,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1001,
@@ -3493,12 +3528,12 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "held_grid",
     "step"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0042,
@@ -3658,7 +3693,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0594,
@@ -3743,7 +3779,8 @@
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.079,
@@ -3822,7 +3859,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.4028,
    "shape": "trend",
@@ -3854,7 +3893,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1893,
@@ -3873,7 +3913,8 @@
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.2168,
@@ -3928,13 +3969,11 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "held_grid",
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.2981,
@@ -3993,8 +4032,7 @@
    "break_year": "2025",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2026,
    "notes": [],
@@ -4057,7 +4095,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0001,
@@ -4070,12 +4109,10 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "no_trend"
+    "event"
    ],
    "last_year": 2021,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.2435,
    "shape": null,
@@ -4152,13 +4189,14 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "step",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.2962,
@@ -4182,12 +4220,10 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2020,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": null,
    "shape": null,
@@ -4219,7 +4255,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.038,
@@ -4251,7 +4288,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.5447,
    "shape": "trend",
@@ -4300,12 +4339,12 @@
    "break_year": "2023",
    "first_year": 2019,
    "flags": [
-    "held_grid",
     "step"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0011,
@@ -4418,7 +4457,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.4406,
@@ -4445,8 +4485,10 @@
    "first_year": 2015,
    "flags": [],
    "last_year": 2025,
-   "notes": [],
-   "order": 141,
+   "notes": [
+    "big_year"
+   ],
+   "order": 140,
    "p_trend": 0.0047,
    "shape": "trend",
    "spike_years": "",
@@ -4489,7 +4531,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0159,
    "shape": "step",
@@ -4539,7 +4583,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0004,
@@ -4568,7 +4613,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.2399,
    "shape": "trend",
@@ -4619,13 +4666,10 @@
    "break_year": null,
    "first_year": 2018,
    "flags": [
-    "gaps",
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.2773,
    "shape": "trend",
@@ -4654,7 +4698,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.4786,
@@ -4671,7 +4716,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1346,
@@ -4787,12 +4833,12 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "audit",
-    "held_grid"
+    "audit"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0026,
@@ -4823,7 +4869,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0497,
@@ -4868,14 +4915,14 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "step",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0541,
@@ -4915,13 +4962,10 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.2708,
    "shape": "step",
@@ -5072,7 +5116,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0371,
@@ -5096,13 +5141,10 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.3947,
    "shape": "step",
@@ -5114,12 +5156,10 @@
    "first_year": 2018,
    "flags": [
     "audit",
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.1415,
    "shape": "trend",
@@ -5130,12 +5170,10 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "step"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.0191,
    "shape": "step",
@@ -5285,7 +5323,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.281,
@@ -5429,8 +5468,7 @@
    "break_year": "2025",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2026,
    "notes": [],
@@ -5458,12 +5496,10 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2020,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": null,
    "shape": null,
@@ -5497,7 +5533,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.7898,
@@ -5511,7 +5548,6 @@
    "flags": [
     "audit",
     "license",
-    "held_grid",
     "no_claim"
    ],
    "last_year": null,
@@ -5530,7 +5566,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.1157,
    "shape": "step",
@@ -5547,7 +5585,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1054,
@@ -5624,7 +5663,8 @@
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1104,
@@ -5651,11 +5691,11 @@
   "scan-deep-ac47e568173b": {
    "break_year": null,
    "first_year": 2019,
-   "flags": [],
-   "last_year": 2025,
-   "notes": [
-    "short"
+   "flags": [
+    "event"
    ],
+   "last_year": 2025,
+   "notes": [],
    "order": 0,
    "p_trend": 0.0446,
    "shape": "trend",
@@ -5667,12 +5707,10 @@
    "first_year": 2018,
    "flags": [
     "audit",
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.1704,
    "shape": "trend",
@@ -5805,12 +5843,12 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "held_grid",
     "step"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0316,
@@ -5858,7 +5896,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0427,
@@ -5924,7 +5963,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0786,
@@ -5941,7 +5981,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0103,
@@ -6001,7 +6042,8 @@
    "flags": [],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 122,
    "p_trend": 0.0001,
@@ -6064,7 +6106,9 @@
    "first_year": 1991,
    "flags": [],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 123,
    "p_trend": 0.0,
    "shape": "trend",
@@ -6108,7 +6152,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1452,
@@ -6149,7 +6194,6 @@
    "break_year": null,
    "first_year": null,
    "flags": [
-    "held_grid",
     "no_claim"
    ],
    "last_year": null,
@@ -6165,12 +6209,10 @@
    "first_year": 2018,
    "flags": [
     "audit",
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.0888,
    "shape": "trend",
@@ -6212,7 +6254,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.2584,
    "shape": "trend",
@@ -6239,14 +6283,13 @@
   "scan-deep-c046d3a731c3": {
    "break_year": null,
    "first_year": 2019,
-   "flags": [
-    "held_grid"
-   ],
+   "flags": [],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
-   "order": 0,
+   "order": 146,
    "p_trend": 0.0048,
    "shape": "trend",
    "spike_years": "",
@@ -6260,7 +6303,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0033,
@@ -6322,7 +6366,7 @@
    "notes": [
     "short"
    ],
-   "order": 145,
+   "order": 144,
    "p_trend": 0.0006,
    "shape": "trend",
    "spike_years": "",
@@ -6350,7 +6394,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0555,
    "shape": "step",
@@ -6398,7 +6444,8 @@
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.2252,
@@ -6440,7 +6487,8 @@
    "flags": [],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 133,
    "p_trend": 0.0187,
@@ -6502,13 +6550,10 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.0949,
    "shape": "step",
@@ -6519,12 +6564,10 @@
    "break_year": null,
    "first_year": 2018,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.2493,
    "shape": "trend",
@@ -6627,7 +6670,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0001,
@@ -6670,12 +6714,10 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.0953,
    "shape": "trend",
@@ -6774,12 +6816,10 @@
    "first_year": 2018,
    "flags": [
     "audit",
-    "no_trend"
+    "event"
    ],
    "last_year": 2023,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.2153,
    "shape": "trend",
@@ -6789,12 +6829,12 @@
   "scan-deep-d05447657902": {
    "break_year": null,
    "first_year": 2019,
-   "flags": [],
-   "last_year": 2025,
-   "notes": [
-    "short"
+   "flags": [
+    "event"
    ],
-   "order": 136,
+   "last_year": 2025,
+   "notes": [],
+   "order": 0,
    "p_trend": 0.031,
    "shape": "trend",
    "spike_years": "",
@@ -6823,7 +6863,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0367,
@@ -6839,7 +6880,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0454,
@@ -6870,7 +6912,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0542,
    "shape": "step",
@@ -6925,13 +6969,10 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "step",
-    "no_trend"
+    "event"
    ],
    "last_year": 2025,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.125,
    "shape": "step",
@@ -6973,12 +7014,12 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0531,
@@ -7020,7 +7061,9 @@
     "step"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0016,
    "shape": "step",
@@ -7032,13 +7075,10 @@
    "first_year": 2018,
    "flags": [
     "audit",
-    "gaps",
-    "no_trend"
+    "event"
    ],
    "last_year": 2022,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": 0.1971,
    "shape": "trend",
@@ -7159,13 +7199,13 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "held_grid",
     "flat",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0697,
@@ -7210,7 +7250,9 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1791,
@@ -7254,7 +7296,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.2271,
@@ -7313,13 +7356,13 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.1507,
@@ -7352,7 +7395,9 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.087,
@@ -7378,12 +7423,10 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2020,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": null,
    "shape": null,
@@ -7445,7 +7488,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0357,
@@ -7476,7 +7520,9 @@
     "spike"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0,
    "shape": "trend",
@@ -7542,12 +7588,12 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "audit",
-    "held_grid"
+    "audit"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0003,
@@ -7575,13 +7621,13 @@
    "first_year": 2019,
    "flags": [
     "audit",
-    "held_grid",
     "no_trend"
    ],
    "last_year": 2025,
    "notes": [
     "short",
-    "one_a_year"
+    "one_a_year",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0632,
@@ -7610,7 +7656,9 @@
     "no_trend"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0552,
    "shape": "trend",
@@ -7635,7 +7683,8 @@
    "flags": [],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 131,
    "p_trend": 0.0001,
@@ -7649,7 +7698,6 @@
    "flags": [
     "audit",
     "license",
-    "held_grid",
     "no_claim"
    ],
    "last_year": null,
@@ -7767,12 +7815,12 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "audit",
-    "held_grid"
+    "audit"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0028,
@@ -7788,7 +7836,9 @@
     "spike"
    ],
    "last_year": 2025,
-   "notes": [],
+   "notes": [
+    "big_year"
+   ],
    "order": 0,
    "p_trend": 0.0013,
    "shape": "step",
@@ -7848,7 +7898,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.1323,
@@ -7878,12 +7929,12 @@
    "break_year": "2024",
    "first_year": 2019,
    "flags": [
-    "held_grid",
     "step"
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0201,
@@ -7933,7 +7984,8 @@
    ],
    "last_year": 2024,
    "notes": [
-    "short"
+    "short",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0444,
@@ -7975,12 +8027,10 @@
    "break_year": null,
    "first_year": 2019,
    "flags": [
-    "no_trend"
+    "event"
    ],
    "last_year": 2020,
-   "notes": [
-    "short"
-   ],
+   "notes": [],
    "order": 0,
    "p_trend": null,
    "shape": null,
@@ -8162,7 +8212,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
    "order": 0,
    "p_trend": 0.0185,
@@ -8233,7 +8284,8 @@
    ],
    "last_year": 2025,
    "notes": [
-    "one_a_year"
+    "one_a_year",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.0152,
@@ -8247,9 +8299,10 @@
    "flags": [],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area"
    ],
-   "order": 142,
+   "order": 141,
    "p_trend": 0.0488,
    "shape": "trend",
    "spike_years": "",
@@ -8279,7 +8332,9 @@
    ],
    "last_year": 2025,
    "notes": [
-    "short"
+    "short",
+    "held_area",
+    "big_year"
    ],
    "order": 0,
    "p_trend": 0.066,
@@ -8326,9 +8381,9 @@
   "audit": "the draft audit of 19 November did not pass it",
   "battery": "a battery or storage word",
   "clock": "a mean of clock hours (finding 4): the measure is a circular mean since 29 November, and the draft's stored figure moves when the hunt next runs",
+  "event": "an event study (one event against other years), not a yearly series: the checks of a trend do not read it",
   "flat": "the typical yearly move is near zero, so the strength divides by almost nothing",
   "gaps": "years missing inside the window",
-  "held_grid": "names a held grid, or a region EIA names for one",
   "license": "a table that needs a license or is internal",
   "net_load": "hours chosen by net load, as the method note defines them (finding 3; ruled on 29 November to stay so)",
   "no_claim": "the yearly file does not hold the claim's first and last year",
@@ -8471,10 +8526,9 @@
   "scan-deep-691859bc9a8b",
   "scan-deep-c4352975cec0",
   "scan-deep-ae89247e0230",
-  "scan-deep-54120c3d5ea6",
-  "scan-deep-d05447657902",
   "scan-deep-525a21b9fc5c",
   "scan-deep-1f413dfcbd8e",
+  "scan-deep-5617da2c6d05",
   "scan-deep-1f60eeb79427",
   "scan-deep-0cc95d0b9b3b",
   "scan-deep-8144236bc4fd",
@@ -8482,11 +8536,15 @@
   "scan-deep-472be85a818a",
   "scan-deep-51d81ab35c9f",
   "scan-deep-c1984e18092f",
-  "scan-deep-5cb264a55ad0"
+  "scan-deep-5cb264a55ad0",
+  "scan-deep-c046d3a731c3",
+  "scan-deep-54712df77ec7"
  ],
  "made": "7 December 2026",
  "made_by": "warehouse/analysis/findings/deep/review.py",
  "notes": {
+  "big_year": "one year's move is larger than the whole change the sentence states",
+  "held_area": "names a held grid or its area on another publisher's rows (EIA's, LBNL's): public by the answer of 30 November; the lists repeat no figure of it",
   "one_a_year": "one observation a year: the test 'sample large enough' cannot fail",
   "short": "fewer than 8 full years (finding 7; no floor of eight years, ruled 29 November)"
  },

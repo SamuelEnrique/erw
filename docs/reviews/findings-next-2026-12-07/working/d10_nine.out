@@ -1,0 +1,182 @@
+====================================================================================================
+gas-heat-rate-hr-gas-fl | chain 164 | candidate gas_heat_rate | known: new as far as found | flags:  | notes: one_a_year | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 164), candidate gas_heat_rate, region hr_gas_FL (Florida)
+    # Computed 2026-11-06T11:50:07Z by warehouse/analysis/findings/deep/generation_pipeline.py (gas_heat_rate); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-06.md
+    # Rows: one per year held: the gas-fired fleet's fuel consumed over its net generation, EIA-923 (MMBtu per MWh), the observations it rests on, and whether the year is full
+    # Tables: eia923_plant_fuel_annual
+    rows: 2001:9.387(1.0,1) 2002:8.831(1.0,1) 2003:8.299(1.0,1) 2004:8.135(1.0,1) 2005:7.981(1.0,1) 2006:8.084(1.0,1) 2007:8.071(1.0,1) 2008:8.102(1.0,1) 2009:8.087(1.0,1) 2010:7.985(1.0,1) 2011:7.939(1.0,1) 2012:7.906(1.0,1) 2013:7.772(1.0,1) 2014:7.753(1.0,1) 2015:7.809(1.0,1) 2016:7.83(1.0,1) 2017:7.737(1.0,1) 2018:7.731(1.0,1) 2019:7.639(1.0,1) 2020:7.58(1.0,1) 2021:7.643(1.0,1) 2022:7.556(1.0,1) 2023:7.457(1.0,1) 2024:7.479(1.0,1)
+    change -1.908; largest one-year move -0.5565 into 2002 = 29.2 percent of the change; last move 0.02173 = -1.1 percent; first move -0.5565 = 29.2 percent
+    highest 9.387 in 2001, lowest 7.457 in 2023; zero moves 0 of 23; moves against the change 6 of 23; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2003
+    limits: EIA-923's total fuel consumed, which at combined heat and power plants includes fuel for their useful heat, so a fleet with more such plants shows a higher figure.
+    same candidate, draft audit's verdicts: {'new as far as found': 1, 'known in part': 1} | listed siblings: [('31', 'gas-heat-rate-hr-gas-fl', 'new as far as found')]
+====================================================================================================
+util-industrial-u861-12341-ia | chain 502 | candidate util_industrial | known: new as far as found | flags:  | notes:  | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 502), candidate util_industrial, region u861_12341_ia (MidAmerican Energy Co in IA)
+    # Computed 2026-11-19T12:15:31Z by warehouse/analysis/findings/deep/other_us.py (util_industrial); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+    # Rows: one per year held: the year's retail sales to industrial customers (TWh), the observations it rests on, and whether the year is full
+    # Tables: eia861m_utility_sales_monthly
+    rows: 2017:12.18(12.0,1) 2018:12.83(12.0,1) 2019:13.38(12.0,1) 2020:13.87(12.0,1) 2021:15.11(12.0,1) 2022:15.73(12.0,1) 2023:16.51(12.0,1) 2024:16.99(12.0,1) 2025:19.38(12.0,1) 2026:12.09(7.0,0)
+    change 7.196; largest one-year move 2.385 into 2025 = 33.1 percent of the change; last move 2.385 = 33.1 percent; first move 0.6525 = 9.1 percent
+    highest 19.38 in 2025, lowest 12.18 in 2017; zero moves 0 of 8; moves against the change 0 of 8; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2023
+    limits: EIA Form 861M as the utility filed it, in one state, its sales to the customers it serves; states with retail or community choice are not read; a utility that merged or changed its EIA number starts again under its new number; the latest year's months may be preliminary.
+    same candidate, draft audit's verdicts: {'known in part': 3, 'new as far as found': 1} | listed siblings: [('58', 'util-industrial-u861-12341-ia', 'new as far as found'), ('67', 'util-industrial-u861-15248-or', 'known in part')]
+====================================================================================================
+ghg-power-state-ghgpp-al | chain 502 | candidate ghg_power_state | known: new as far as found | flags:  | notes: one_a_year | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 502), candidate ghg_power_state, region ghgpp_al (the power plants of Alabama that report to EPA)
+    # Computed 2026-11-19T12:11:35Z by warehouse/analysis/findings/deep/emissions_climate.py (ghg_power_state); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+    # Rows: one per year held: the direct emissions the state's reporting power plants reported (million t CO2e), the observations it rests on, and whether the year is full
+    # Tables: epa_ghgrp_facility_emissions
+    rows: 2015:66.88(1.0,1) 2016:60.15(1.0,1) 2017:55.87(1.0,1) 2018:57.1(1.0,1) 2019:51.6(1.0,1) 2020:45.35(1.0,1) 2021:49.67(1.0,1) 2022:52.65(1.0,1) 2023:45.38(1.0,1)
+    change -21.5; largest one-year move -7.268 into 2023 = 33.8 percent of the change; last move -7.268 = 33.8 percent; first move -6.735 = 31.3 percent
+    highest 66.88 in 2015, lowest 45.35 in 2020; zero moves 0 of 8; moves against the change 3 of 8; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2017
+    limits: EPA's Greenhouse Gas Reporting Program as the facilities reported it (facilities above its 25,000 t threshold); a facility that drops below it leaves the sum.
+    same candidate, draft audit's verdicts: {'new as far as found': 1, 'known in part': 4} | listed siblings: [('79', 'ghg-power-state-ghgpp-ky', 'known in part'), ('81', 'ghg-power-state-ghgpp-al', 'new as far as found')]
+====================================================================================================
+hosting-jobs-jobs518-ca | chain 164 | candidate hosting_jobs | known: new as far as found | flags:  | notes: one_a_year | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 164), candidate hosting_jobs, region jobs518_CA (California)
+    # Computed 2026-11-06T12:16:30Z by warehouse/analysis/findings/deep/queues_deals_datacenters.py (hosting_jobs); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-06.md
+    # Rows: one per year held: mid-March employment in NAICS 518210 establishments (employees), the observations it rests on, and whether the year is full
+    # Tables: census_cbp_hosting_annual
+    rows: 2012:7.051e+04(1.0,1) 2013:7.525e+04(1.0,1) 2014:8.366e+04(1.0,1) 2015:8.661e+04(1.0,1) 2016:7.846e+04(1.0,1) 2017:9.062e+04(1.0,1) 2018:9.248e+04(1.0,1) 2019:9.339e+04(1.0,1) 2020:9.798e+04(1.0,1) 2021:1.009e+05(1.0,1) 2022:1.047e+05(1.0,1) 2023:1.239e+05(1.0,1)
+    change 5.335e+04; largest one-year move 1.915e+04 into 2023 = 35.9 percent of the change; last move 1.915e+04 = 35.9 percent; first move 4745 = 8.9 percent
+    highest 1.239e+05 in 2023, lowest 7.051e+04 in 2012; zero moves 0 of 11; moves against the change 1 of 11; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2020
+    limits: County Business Patterns counts establishments by their main activity, so a data center run inside another firm's establishment is not in it; the Census Bureau adds noise to protect respondents, and NAICS 518210's definition widened with the 2022 codes.
+    same candidate, draft audit's verdicts: {'new as far as found': 1, 'known in part': 1} | listed siblings: [('104', 'hosting-jobs-jobs518-ca', 'new as far as found'), ('110', 'hosting-jobs-jobs518-us', 'known in part')]
+====================================================================================================
+util-commercial-price-u861-13756-in | chain 502 | candidate util_commercial_price | known: new as far as found | flags:  | notes:  | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 502), candidate util_commercial_price, region u861_13756_in (Northern Indiana Pub Serv Co in IN)
+    # Computed 2026-11-19T12:15:34Z by warehouse/analysis/findings/deep/other_us.py (util_commercial_price); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+    # Rows: one per year held: the year's commercial revenue over commercial sales (USD per MWh), the observations it rests on, and whether the year is full
+    # Tables: eia861m_utility_sales_monthly
+    rows: 2017:132.6(12.0,1) 2018:128.6(12.0,1) 2019:129.9(12.0,1) 2020:135.8(12.0,1) 2021:145.1(12.0,1) 2022:154.7(12.0,1) 2023:160.5(12.0,1) 2024:168.3(12.0,1) 2025:192.4(12.0,1) 2026:202.2(7.0,0)
+    change 59.83; largest one-year move 24.1 into 2025 = 40.3 percent of the change; last move 24.1 = 40.3 percent; first move -3.992 = -6.7 percent
+    highest 192.4 in 2025, lowest 128.6 in 2018; zero moves 0 of 8; moves against the change 1 of 8; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2024
+    limits: EIA Form 861M as the utility filed it, in one state, its sales to the customers it serves; states with retail or community choice are not read; a utility that merged or changed its EIA number starts again under its new number; the latest year's months may be preliminary. Nominal dollars.
+    same candidate, draft audit's verdicts: {'new as far as found': 2, 'known in part': 1} | listed siblings: [('111', 'util-commercial-price-u861-13756-in', 'new as far as found'), ('112', 'util-commercial-price-u861-15500-wa', 'new as far as found')]
+====================================================================================================
+util-commercial-price-u861-15500-wa | chain 502 | candidate util_commercial_price | known: new as far as found | flags:  | notes:  | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 502), candidate util_commercial_price, region u861_15500_wa (Puget Sound Energy Inc in WA)
+    # Computed 2026-11-19T12:15:34Z by warehouse/analysis/findings/deep/other_us.py (util_commercial_price); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+    # Rows: one per year held: the year's commercial revenue over commercial sales (USD per MWh), the observations it rests on, and whether the year is full
+    # Tables: eia861m_utility_sales_monthly
+    rows: 2017:99.44(12.0,1) 2018:100.5(12.0,1) 2019:97.92(12.0,1) 2020:101.1(12.0,1) 2021:108.6(12.0,1) 2022:114.3(12.0,1) 2023:125.5(12.0,1) 2024:148.4(12.0,1) 2025:156.6(12.0,1) 2026:189.9(7.0,0)
+    change 57.18; largest one-year move 22.9 into 2024 = 40.0 percent of the change; last move 8.264 = 14.5 percent; first move 1.103 = 1.9 percent
+    highest 156.6 in 2025, lowest 97.92 in 2019; zero moves 0 of 8; moves against the change 1 of 8; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2024
+    limits: EIA Form 861M as the utility filed it, in one state, its sales to the customers it serves; states with retail or community choice are not read; a utility that merged or changed its EIA number starts again under its new number; the latest year's months may be preliminary. Nominal dollars.
+    same candidate, draft audit's verdicts: {'new as far as found': 2, 'known in part': 1} | listed siblings: [('111', 'util-commercial-price-u861-13756-in', 'new as far as found'), ('112', 'util-commercial-price-u861-15500-wa', 'new as far as found')]
+====================================================================================================
+request-size-us-type-wind-size | chain 164 | candidate request_size | known: new as far as found | flags:  | notes: one_a_year | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 164), candidate request_size, region us_type_wind_size (wind requests in the United States)
+    # Computed 2026-11-06T12:19:18Z by warehouse/analysis/findings/deep/queues_deals_datacenters.py (request_size); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-06.md
+    # Rows: one per year held: the median MW of the requests of the type that entered a queue in the year (MW), the observations it rests on, and whether the year is full
+    # Tables: lbnl_interconnection_queue
+    rows: 2005:81(1.0,1) 2006:100(1.0,1) 2007:150(1.0,1) 2008:150(1.0,1) 2009:104(1.0,1) 2010:100.8(1.0,1) 2011:111(1.0,1) 2012:99(1.0,1) 2013:120(1.0,1) 2014:149.5(1.0,1) 2015:197.8(1.0,1) 2016:151.2(1.0,1) 2017:200(1.0,1) 2018:200(1.0,1) 2019:200(1.0,1) 2020:199.2(1.0,1) 2021:200(1.0,1) 2022:200(1.0,1) 2023:250(1.0,1) 2024:200(1.0,1)
+    change 119; largest one-year move 50 into 2007 = 42.0 percent of the change; last move -50 = -42.0 percent; first move 19 = 16.0 percent
+    highest 250 in 2023, lowest 81 in 2005; zero moves 4 of 19; moves against the change 6 of 19; shape trend ; zero_moves col 0.210526
+    first year at which half the change is reached: 2007
+    limits: Berkeley Lab's Queued Up as the ERW holds it (CC BY 4.0, Lawrence Berkeley National Laboratory and GridTracker); a request's dates are those its transmission provider published, and some providers list no withdrawal date. A request's MW is its first type's; a year needs at least ten requests of the type.
+    same candidate, draft audit's verdicts: {'known in part': 2, 'new as far as found': 1} | listed siblings: [('124', 'request-size-us-type-wind-size', 'new as far as found')]
+====================================================================================================
+coal-stocks-dec-cst-oh | chain 502 | candidate coal_stocks_dec | known: new as far as found | flags:  | notes: one_a_year | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 502), candidate coal_stocks_dec, region cst_oh (the power plants of Ohio)
+    # Computed 2026-11-19T12:24:26Z by warehouse/analysis/findings/deep/markets_operations.py (coal_stocks_dec); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+    # Rows: one per year held: the coal stocks of the electric power sector at the end of December (million short tons), the observations it rests on, and whether the year is full
+    # Tables: eia_power_fuel_stocks_monthly
+    rows: 2008:7.397(1.0,1) 2009:9.594(1.0,1) 2010:9.127(1.0,1) 2011:7.331(1.0,1) 2012:6.34(1.0,1) 2013:4.536(1.0,1) 2014:6.566(1.0,1) 2015:8.582(1.0,1) 2016:8.028(1.0,1) 2017:5.177(1.0,1) 2018:2.797(1.0,1) 2019:6.623(1.0,1) 2020:4.693(1.0,1) 2021:3.45(1.0,1) 2022:1.728(1.0,1) 2023:4.122(1.0,1) 2024:4.173(1.0,1) 2025:4.029(1.0,1)
+    change -3.368; largest one-year move 3.826 into 2019 = -113.6 percent of the change; last move -0.1433 = 4.3 percent; first move 2.197 = -65.2 percent
+    highest 9.594 in 2009, lowest 1.728 in 2022; zero moves 0 of 17; moves against the change 6 of 17; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2013
+    limits: EIA's stocks at power plants of the electric power sector (code 98), coal excluding waste coal, at the end of December.
+    same candidate, draft audit's verdicts: {'known': 2, 'new as far as found': 2, 'known in part': 1} | listed siblings: [('71', 'coal-stocks-dec-cst-mi', 'known'), ('137', 'coal-stocks-dec-cst-oh', 'new as far as found')]
+====================================================================================================
+da-above-rt-share-ercot-lz-south | chain 164 | candidate da_above_rt_share | known: new as far as found | flags:  | notes:  | in list: True
+    # Energy Research Warehouse (ERW): findings hunt (chain 164), candidate da_above_rt_share, region ercot_LZ_SOUTH (ERCOT's South load zone (LZ_SOUTH))
+    # Computed 2026-11-06T11:24:50Z by warehouse/analysis/findings/deep/prices.py (da_above_rt_share); plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-06.md
+    # Rows: one per year held: the share of the year's hours in which the day-ahead price was above the hour's real-time price (percent of hours), the observations it rests on, and whether the year is full
+    # Tables: ercot_zone_prices_history
+    rows: 2015:67.89(8760.0,1) 2016:71.81(8784.0,1) 2017:78.01(8760.0,1) 2018:77.93(8760.0,1) 2019:69.78(8760.0,1) 2020:69.32(8784.0,1) 2021:65.15(8760.0,1) 2022:66.21(8760.0,1) 2023:61.52(8760.0,1) 2024:57.97(8784.0,1) 2025:60.86(8760.0,1) 2026:58.08(7295.0,0)
+    change -7.032; largest one-year move -8.151 into 2019 = 115.9 percent of the change; last move 2.887 = -41.1 percent; first move 3.924 = -55.8 percent
+    highest 78.01 in 2017, lowest 57.97 in 2024; zero moves 0 of 10; moves against the change 4 of 10; shape trend ; zero_moves col 0.0
+    first year at which half the change is reached: 2023
+    limits: A count of hours, not of dollars: it says how often the day-ahead price was the higher, not by how much.
+    same candidate, draft audit's verdicts: {'new as far as found': 2} | listed siblings: [('141', 'da-above-rt-share-ercot-lz-south', 'new as far as found')]
+====================================================================================================
+MidAmerican (u861-12341-ia): industrial, total and any other class drafted, by year
+    util-industrial-u861-12341-ia | known new as far as found | flags  | 2017:12.182 2018:12.834 2019:13.381 2020:13.872 2021:15.107 2022:15.730 2023:16.512 2024:16.993 2025:19.377 2026:12.095
+    util-total-u861-12341-ia | known known | flags  | 2017:22.365 2018:23.670 2019:24.073 2020:24.425 2021:25.909 2022:27.024 2023:27.555 2024:27.917 2025:30.811 2026:19.104
+utility price drafts of the two utilities, other classes:
+    util-vs-5y-xu5-15500 | known  | flags audit;step;gaps;no_trend | 2019:-24.59(1.0) 2020:-28.47(1.0) 2022:-9.499(1.0) 2023:-17.51(1.0) 2025:-7.808(1.0)
+    util-commercial-price-u861-13756-in | known new as far as found | flags  | 2017:132.6(12.0) 2018:128.6(12.0) 2019:129.9(12.0) 2020:135.8(12.0) 2021:145.1(12.0) 2022:154.7(12.0) 2023:160.5(12.0) 2024:168.3(12.0) 2025:192.4(12.0) 2026:202.2(7.0)
+    util-commercial-price-u861-15500-wa | known new as far as found | flags  | 2017:99.44(12.0) 2018:100.5(12.0) 2019:97.92(12.0) 2020:101.1(12.0) 2021:108.6(12.0) 2022:114.3(12.0) 2023:125.5(12.0) 2024:148.4(12.0) 2025:156.6(12.0) 2026:189.9(7.0)
+====================================================================================================
+event and large-load drafts as the checks read them (all_drafts.csv)
+    events/caiso-heat-2022-cal | in_forty no | years 5 2018 2022 | strength 2.089348 | p 0.061217 | shape trend | flags no_trend | notes short | list order []
+    events/caiso-heat-2022-fla | in_forty no | years 4 2018 2022 | strength 0.87562 | p 0.277335 | shape trend | flags gaps;no_trend | notes short | list order []
+    events/caiso-heat-2022-nw | in_forty no | years 5 2018 2022 | strength 1.848425 | p 0.088786 | shape trend | flags audit;no_trend | notes short | list order []
+    events/cold-2025-car | in_forty no | years 7 2019 2025 | strength 1.406438 | p 0.12495 | shape step | flags step;no_trend | notes short | list order []
+    events/cold-2025-fla | in_forty no | years 6 2019 2025 | strength 1.535564 | p 0.085127 | shape trend | flags gaps;no_trend | notes short | list order []
+    events/cold-2025-mida | in_forty no | years 7 2019 2025 | strength 0.600577 | p 0.394666 | shape step | flags step;no_trend | notes short | list order []
+    events/cold-2025-ten | in_forty no | years 7 2019 2025 | strength 1.370427 | p 0.094879 | shape step | flags step;no_trend | notes short | list order []
+    events/cold-2025-tex | in_forty no | years 7 2019 2025 | strength 2.5614 | p 0.019137 | shape step | flags step | notes short | list order []
+    events/cold-2026-cent | in_forty no | years 8 2019 2026 | strength 1.500156 | p 0.064713 | shape step | flags step;no_trend | notes  | list order []
+    events/cold-2026-fla | in_forty no | years 6 2021 2026 | strength 1.555764 | p 0.041087 | shape trend | flags  | notes short | list order ['135']
+    events/cold-2026-se | in_forty no | years 8 2019 2026 | strength 1.48837 | p 0.130384 | shape step | flags step;no_trend | notes  | list order []
+    events/cold-2026-ten | in_forty no | years 8 2019 2026 | strength 1.799372 | p 0.057023 | shape step | flags step;no_trend | notes  | list order []
+    events/cold-2026-tex | in_forty yes | years 8 2019 2026 | strength 1.863078 | p 0.01167 | shape trend | flags  | notes  | list order []
+    events/covid-2020-car | in_forty no | years 2 2019 2020 | strength 0.674491 | p  | shape  | flags no_trend | notes short | list order []
+    events/covid-2020-fla | in_forty no | years    | strength  | p  | shape  | flags no_claim | notes  | list order []
+    events/covid-2020-mida | in_forty no | years 2 2019 2020 | strength 0.674491 | p  | shape  | flags no_trend | notes short | list order []
+    events/covid-2020-se | in_forty no | years 2 2019 2020 | strength 0.674491 | p  | shape  | flags no_trend | notes short | list order []
+    events/covid-2020-ten | in_forty no | years 2 2019 2020 | strength 0.674491 | p  | shape  | flags no_trend | notes short | list order []
+    events/east-heat-2025-car | in_forty no | years 7 2019 2025 | strength 1.284677 | p 0.031048 | shape trend | flags  | notes short | list order ['136']
+    events/east-heat-2025-mida | in_forty no | years 7 2019 2025 | strength 1.273454 | p 0.270766 | shape step | flags step;no_trend | notes short | list order []
+    events/east-heat-2025-midw | in_forty no | years 7 2019 2025 | strength 1.208046 | p 0.095309 | shape trend | flags no_trend | notes short | list order []
+    events/east-heat-2025-ne | in_forty no | years 7 2019 2025 | strength 1.451889 | p 0.298082 | shape step | flags held_grid;step;no_trend | notes short | list order []
+    events/east-heat-2025-ten | in_forty no | years 7 2019 2025 | strength 1.029734 | p 0.044605 | shape trend | flags  | notes short | list order []
+    events/elliott-2022-car | in_forty yes | years 5 2018 2022 | strength 2.367943 | p 0.249275 | shape trend | flags no_trend | notes short | list order []
+    events/elliott-2022-fla | in_forty no | years 4 2018 2022 | strength 2.289243 | p 0.197068 | shape trend | flags audit;gaps;no_trend | notes short | list order []
+    events/elliott-2022-nw | in_forty no | years 5 2018 2022 | strength 1.426366 | p 0.165125 | shape step | flags audit;step;no_trend | notes short | list order []
+    events/elliott-2022-se | in_forty no | years 5 2018 2022 | strength 1.834685 | p 0.170424 | shape trend | flags audit;no_trend | notes short | list order []
+    events/elliott-2022-ten | in_forty no | years 5 2018 2022 | strength 2.742654 | p 0.141519 | shape trend | flags audit;no_trend | notes short | list order []
+    events/ercot-heat-2023-midw | in_forty no | years 6 2018 2023 | strength 1.775178 | p 0.215271 | shape trend | flags audit;no_trend | notes short | list order []
+    events/uri-2021-se | in_forty no | years 3 2019 2021 | strength 1.348982 | p 0.243472 | shape  | flags audit;no_trend | notes short | list order []
+    large_load/tariff-min-bill-pct | in_forty yes | years    | strength  | p  | shape  | flags no_claim | notes  | list order []
+    large_load/tariff-min-contract-years | in_forty no | years    | strength  | p  | shape  | flags audit;held_grid;no_claim | notes  | list order []
+    large_load/tariff-min-demand-mw | in_forty no | years    | strength  | p  | shape  | flags held_grid;no_claim | notes  | list order []
+    large_load/wait-alberta-electric-system-operat-in-stage-then-withdrawn | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-alberta-electric-system-operat-in-stage | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-alberta-electric-system-operat-request-to-energized | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-alberta-electric-system-operat-request-to-withdrawal | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-bonneville-power-administratio-in-stage-then-withdrawn | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-bonneville-power-administratio-in-stage | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-bonneville-power-administratio-request-to-agreement | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-bonneville-power-administratio-request-to-energized | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-bonneville-power-administratio-request-to-study | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-bonneville-power-administratio-request-to-withdrawal | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+    large_load/wait-new-york-iso-in-stage | in_forty no | years    | strength  | p  | shape  | flags audit;license;held_grid;no_claim | notes  | list order []
+    large_load/wait-new-york-iso-request-to-study | in_forty no | years    | strength  | p  | shape  | flags audit;license;held_grid;no_claim | notes  | list order []
+    large_load/waitsize-bonneville-power-administratio-request-to-withdrawal | in_forty no | years    | strength  | p  | shape  | flags audit;license;no_claim | notes  | list order []
+   listed event draft 135 cold-2026-fla
+      sentence: The highest hour of demand in Florida (EIA's region) from 23 January 2026 to 2 February 2026, the days /events gives to the late January 2026 cold, was 52,211 MW, 33.5 percent above the mean of the same days' highest hours in the other 5 years held, 2021 to 2025 (39,100 MW).
+      # Energy Research Warehouse (ERW): findings hunt (chain 502), event cold_2026, region FLA (Florida (EIA's region))
+      # Computed 2026-11-19T11:32:36Z by warehouse/analysis/findings/deep/events.py; plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+      # Rows: one per year held: the window's highest hour of demand (MW) from 01-23 to 02-02, the hours it rests on, and whether it is the event year
+      # Tables: eia930_ba_demand_hourly
+      rows: 2021:32499(264,None) 2022:42266(264,None) 2023:33720(264,None) 2024:43040(264,None) 2025:43974(264,None) 2026:52211(264,None)
+   listed event draft 136 east-heat-2025-car
+      sentence: The highest hour of demand in the Carolinas (EIA's region) from 20 June 2025 to 28 June 2025, the days /events gives to the June 2025 eastern heat wave, was 44,754 MW, 10.7 percent above the mean of the same days' highest hours in the other 7 years held, 2019 to 2026 (40,440 MW).
+      # Energy Research Warehouse (ERW): findings hunt (chain 502), event east_heat_2025, region CAR (the Carolinas (EIA's region))
+      # Computed 2026-11-19T11:32:41Z by warehouse/analysis/findings/deep/events.py; plan https://github.com/SamuelEnrique/erw/blob/main/docs/reviews/findings-hunt-plan-2026-11-19.md
+      # Rows: one per year held: the window's highest hour of demand (MW) from 06-20 to 06-28, the hours it rests on, and whether it is the event year
+      # Tables: eia930_ba_demand_hourly
+      rows: 2019:39320(216,None) 2020:36613(216,None) 2021:39656(216,None) 2022:42006(216,None) 2023:39007(216,None) 2024:43640(216,None) 2025:44754(216,None) 2026:42837(216,None)
+listed 'new as far as found' in the regenerated list: [('31', 'generation_pipeline/gas-heat-rate-hr-gas-fl', '24', 'one_a_year'), ('49', 'demand/top-days-ercot-ba', '7', 'short'), ('58', 'other_us/util-industrial-u861-12341-ia', '9', ''), ('81', 'emissions_climate/ghg-power-state-ghgpp-al', '9', 'one_a_year'), ('82', 'trade/pair-flow-rp-se-car', '7', 'short'), ('104', 'queues_deals_datacenters/hosting-jobs-jobs518-ca', '12', 'one_a_year'), ('108', 'demand/sub-night-share-pjm-sub-bc', '7', 'short'), ('111', 'other_us/util-commercial-price-u861-13756-in', '9', ''), ('112', 'other_us/util-commercial-price-u861-15500-wa', '9', ''), ('114', 'demand/sub-night-share-pjm-sub-ce', '7', 'short'), ('117', 'trade/pair-against-summer-rp-se-car', '7', 'short'), ('122', 'trade/pair-side-gap-rg-midw-se', '7', 'short'), ('124', 'queues_deals_datacenters/request-size-us-type-wind-size', '20', 'one_a_year'), ('132', 'markets_operations/wind-solar-cf-ercot-wind-solar-cf', '7', 'short;one_a_year'), ('137', 'markets_operations/coal-stocks-dec-cst-oh', '18', 'one_a_year'), ('141', 'prices/da-above-rt-share-ercot-lz-south', '11', ''), ('142', 'weather/max-temp-wt-midw', '7', 'short'), ('143', 'authorities/ba-mean-mw-ba-fpl', '7', 'short'), ('144', 'authorities/ba-mean-mw-ba-sc', '7', 'short')]
+listed by family: {'authorities': 4, 'coal_uranium_metals': 8, 'demand': 16, 'emissions_climate': 14, 'events': 2, 'gas': 10, 'generation_pipeline': 16, 'markets_operations': 3, 'oil_products_world': 17, 'other_us': 10, 'prices': 6, 'queues_deals_datacenters': 11, 'regions': 4, 'tariffs_policy': 15, 'trade': 4, 'weather': 2, 'world_power': 4}
+held words in the regenerated list's sentences and slugs: []
+regions of the listed EIA-930 pair and sub-area drafts: [('74', 'sub-p99-pjm-sub-dom', 'pjm_sub_'), ('78', 'sub-mean-ercot-sub-fwes', 'ercot_sub_'), ('80', 'sub-p99-ercot-sub-fwes', 'ercot_sub_'), ('82', 'pair-flow-rp-se-car', 'rp_se_car'), ('108', 'sub-night-share-pjm-sub-bc', 'pjm_sub_'), ('114', 'sub-night-share-pjm-sub-ce', 'pjm_sub_'), ('117', 'pair-against-summer-rp-se-car', 'rp_se_car'), ('122', 'pair-side-gap-rg-midw-se', 'rg_midw_se'), ('133', 'pair-flow-rp-can-midw', 'rp_can_midw'), ('143', 'ba-mean-mw-ba-fpl', 'ba_fpl'), ('144', 'ba-mean-mw-ba-sc', 'ba_sc'), ('145', 'ba-peak-mw-ba-gcpd', 'ba_gcpd'), ('146', 'ba-peak-mw-ba-srp', 'ba_srp')]
