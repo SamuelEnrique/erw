@@ -108,7 +108,8 @@
    "2026-08",
    "2026-09",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "x_label": "Month (America/Chicago)",
   "series": [
@@ -211,8 +212,9 @@
      8.071664080683222,
      21.196747337851196,
      11.594504869377051,
-     8.00893906154795,
-     6.5617759948652195
+     7.8258157099704455,
+     11.711409035409138,
+     2.485002139495098
     ]
    },
    {
@@ -309,6 +311,7 @@
      0.0,
      0.0,
      0.25,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -417,6 +420,7 @@
      18069.6,
      18204.5,
      19194.6,
+     19604.9,
      null,
      null
     ]
@@ -457,14 +461,14 @@
     "text": "87 MW"
    },
    "after": {
-    "period": "2026-09",
-    "text": "19,195 MW"
+    "period": "2026-10",
+    "text": "19,605 MW"
    },
    "unit": ""
   }
  ],
- "why": "ERCOT's operating battery fleet went from 87 MW in 2019-01 to 19,195 MW in 2026-09 (EIA-860M). Over the same years the ERCOT hub average's worst-interval multiple fell from 126.6x in 2019 to 12.1x in 2025: the 99.9th percentile went from 2,415 to 312 USD/MWh while the median went from 19.07 to 25.68. Hours at or above USD 1,000 went from 26 in 2019 to 2 in 2025; the worst month was 2019-08 at 465x. With load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a multiple 10.81 lower (standard error 2.33, p < 0.001). That is an association in a before-and-after with controls, not a cause: the same years brought the 2021 winter storm, a new offer cap, more solar and a gas price that doubled and fell back.",
- "footnote": "Data: ERCOT real-time settlement point prices at HB_HUBAVG, 15-minute intervals, 2019-01 to 2026-11-05 (274,944 intervals in 95 local months, America/Chicago; ERW tables ercot_all_hub_prices_history and iso_rtm_hub_prices from ERCOT NP6-785-ER and NP6-905-CD). Per month and per year: the median and the 99.9th percentile (numpy linear percentiles, no cap or exclusion), their ratio (the worst-interval multiple), hours at or above USD 1,000 and USD 250 (intervals over four), and hours at or above the 99th percentile of every interval in the sample (300.79 USD/MWh, one fixed threshold). Fleet: storage_buildout_monthly, iso:ercot battery_operating_mw (EIA-860M, operating units, month of the data). Load: ercot_zone_load_hourly, the ERCOT total row, monthly mean. Gas: eia_fuel_spot_prices Henry Hub daily spot, monthly mean. Regression: OLS of each monthly spike measure on battery GW, mean load in GW, Henry Hub in USD/MMBtu and eleven month-of-year dummies, 93 months 2019-01 to 2026-09 (months after the latest fleet figure are left out), HC1 standard errors, p from Student's t. No instrument, no event window: an association.",
+ "why": "ERCOT's operating battery fleet went from 87 MW in 2019-01 to 19,605 MW in 2026-10 (EIA-860M). Over the same years the ERCOT hub average's worst-interval multiple fell from 126.6x in 2019 to 12.1x in 2025: the 99.9th percentile went from 2,415 to 312 USD/MWh while the median went from 19.07 to 25.68. Hours at or above USD 1,000 went from 26 in 2019 to 2 in 2025; the worst month was 2019-08 at 465x. With load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a multiple 10.24 lower (standard error 2.20, p < 0.001). That is an association in a before-and-after with controls, not a cause: the same years brought the 2021 winter storm, a new offer cap, more solar and a gas price that doubled and fell back.",
+ "footnote": "Data: ERCOT real-time settlement point prices at HB_HUBAVG, 15-minute intervals, 2019-01 to 2026-12-07 (278,112 intervals in 96 local months, America/Chicago; ERW tables ercot_all_hub_prices_history and iso_rtm_hub_prices from ERCOT NP6-785-ER and NP6-905-CD). Per month and per year: the median and the 99.9th percentile (numpy linear percentiles, no cap or exclusion), their ratio (the worst-interval multiple), hours at or above USD 1,000 and USD 250 (intervals over four), and hours at or above the 99th percentile of every interval in the sample (296.32 USD/MWh, one fixed threshold). Fleet: storage_buildout_monthly, iso:ercot battery_operating_mw (EIA-860M, operating units, month of the data). Load: ercot_zone_load_hourly, the ERCOT total row, monthly mean. Gas: eia_fuel_spot_prices Henry Hub daily spot, monthly mean. Regression: OLS of each monthly spike measure on battery GW, mean load in GW, Henry Hub in USD/MMBtu and eleven month-of-year dummies, 94 months 2019-01 to 2026-10 (months after the latest fleet figure are left out), HC1 standard errors, p from Student's t. No instrument, no event window: an association.",
  "numbers": {
   "first_year": "2019",
   "last_full_year": "2025",
@@ -472,33 +476,33 @@
   "multiple_last": 12.141762850467437,
   "hours1000_first": 26.25,
   "hours1000_last": 2.25,
-  "hours_top1_first": 83.0,
-  "hours_top1_last": 10.0,
+  "hours_top1_first": 83.75,
+  "hours_top1_last": 10.25,
   "p999_first": 2414.866270000294,
   "p999_last": 311.80047000000377,
   "median_first": 19.07,
   "median_last": 25.68,
   "fleet_first_month": "2019-01",
   "fleet_first_mw": 87.3,
-  "fleet_last_month": "2026-09",
-  "fleet_last_mw": 19194.6,
+  "fleet_last_month": "2026-10",
+  "fleet_last_mw": 19604.9,
   "peak_multiple_month": "2019-08",
   "peak_multiple": 464.9185433884299,
-  "reg_n": 93,
+  "reg_n": 94,
   "reg_first": "2019-01",
-  "reg_last": "2026-09",
-  "reg_multiple_coef": -10.807661857382568,
-  "reg_multiple_se": 2.3308303664165764,
-  "reg_multiple_p": 1.3991515431676241e-05,
-  "reg_multiple_r2": 0.25134566966351457,
-  "reg_hours1000_coef": -1.240982123897343,
-  "reg_hours1000_se": 0.5583125637149289,
-  "reg_hours1000_p": 0.02912941299173461,
-  "reg_top1_coef": -1.9361801064942168,
-  "reg_top1_se": 0.7964880434677281,
-  "reg_top1_p": 0.01735669044278045,
-  "n_months": 95,
-  "n_intervals": 274944
+  "reg_last": "2026-10",
+  "reg_multiple_coef": -10.23946633183358,
+  "reg_multiple_se": 2.1965853260131163,
+  "reg_multiple_p": 1.2548514314152255e-05,
+  "reg_multiple_r2": 0.24858143823544088,
+  "reg_hours1000_coef": -1.1409806270281353,
+  "reg_hours1000_se": 0.5175516184604063,
+  "reg_hours1000_p": 0.03039345495739949,
+  "reg_top1_coef": -1.8092390335549329,
+  "reg_top1_se": 0.7503113790051168,
+  "reg_top1_p": 0.01821612052820866,
+  "n_months": 96,
+  "n_intervals": 278112
  },
  "effect_table": {
   "columns": [
@@ -512,30 +516,30 @@
   "rows": [
    {
     "measure": "worst-interval multiple (P99.9 over the median)",
-    "coef_per_gw": -10.807661857382568,
-    "se": 2.3308303664165764,
-    "p": 1.3991515431676241e-05,
-    "n": 93,
-    "r2": 0.25134566966351457
+    "coef_per_gw": -10.23946633183358,
+    "se": 2.1965853260131163,
+    "p": 1.2548514314152255e-05,
+    "n": 94,
+    "r2": 0.24858143823544088
    },
    {
     "measure": "hours at or above USD 1,000/MWh",
-    "coef_per_gw": -1.240982123897343,
-    "se": 0.5583125637149289,
-    "p": 0.02912941299173461,
-    "n": 93,
-    "r2": 0.16935628687873172
+    "coef_per_gw": -1.1409806270281353,
+    "se": 0.5175516184604063,
+    "p": 0.03039345495739949,
+    "n": 94,
+    "r2": 0.16629780304516717
    },
    {
     "measure": "hours in the sample's top 1 percent",
-    "coef_per_gw": -1.9361801064942168,
-    "se": 0.7964880434677281,
-    "p": 0.01735669044278045,
-    "n": 93,
-    "r2": 0.21111040205047227
+    "coef_per_gw": -1.8092390335549329,
+    "se": 0.7503113790051168,
+    "p": 0.01821612052820866,
+    "n": 94,
+    "r2": 0.20807582129798896
    }
   ],
-  "in_words": "With load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a multiple 10.81 lower (standard error 2.33, p < 0.001). That is an association in a before-and-after with controls, not a cause: the same years brought the 2021 winter storm, a new offer cap, more solar and a gas price that doubled and fell back."
+  "in_words": "With load, Henry Hub and the month of the year held fixed, each added GW of batteries goes with a multiple 10.24 lower (standard error 2.20, p < 0.001). That is an association in a before-and-after with controls, not a cause: the same years brought the 2021 winter storm, a new offer cap, more solar and a gas price that doubled and fell back."
  },
  "source_line": "Source: ERCOT (NP6-785-ER, NP6-905-CD), EIA-860M, EIA Henry Hub spot; ERW tables ercot_all_hub_prices_history, iso_rtm_hub_prices, storage_buildout_monthly, ercot_zone_load_hourly, eia_fuel_spot_prices.",
  "tables": [
@@ -545,11 +549,11 @@
   "ercot_zone_load_hourly",
   "eia_fuel_spot_prices"
  ],
- "computed_at": "2026-11-12T18:02:46Z",
+ "computed_at": "2026-12-08T04:10:21Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_lunch, BATTERIES ATE THEIR OWN LUNCH?",
-  "Computed 2026-11-12T18:02:46Z by warehouse/analysis/findings/batteries_lunch.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-08T04:10:21Z by warehouse/analysis/findings/batteries_lunch.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per local month and one per local year (kind), the thesis's spike measures, the fleet, the load and the gas price",
   "Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, storage_buildout_monthly, ercot_zone_load_hourly, eia_fuel_spot_prices"
  ],
@@ -557,33 +561,33 @@
  "meta": {
   "hub": "HB_HUBAVG",
   "first_year": 2019,
-  "top1_threshold_usd_mwh": 300.7868000000017,
-  "last_interval_utc": "2026-11-05T05:45:00Z",
-  "n_intervals_all": 274944,
+  "top1_threshold_usd_mwh": 296.32350000000207,
+  "last_interval_utc": "2026-12-07T05:45:00Z",
+  "n_intervals_all": 278112,
   "load_how": "the ERCOT total row",
-  "fleet_last_month": "2026-09",
-  "henry_hub_days": 1967
+  "fleet_last_month": "2026-10",
+  "henry_hub_days": 1986
  },
  "downloads": {
   "csv": "erw_2026_ercot_spikes_batteries.csv",
   "python": "batteries_lunch.py",
   "stata": "batteries_lunch.do"
  },
- "csv_sha256": "b69d43135b39b67cc16092692350b7b4e755f2ca185942c8d4ddda7104ae1701",
+ "csv_sha256": "6343ff27969543df29f0c66084d1cd1aac28e40f9af37b9c18b5a6ca3c89cf48",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-04",
+   "name": "the findings library's cards as computed by 2026-12-08",
    "claims_tested": 20,
-   "claims_passing": 12,
+   "claims_passing": 13,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
    "claims_of_this_card": 3,
    "q_bh": {
-    "reg_multiple_p": 3.109225651483609e-05,
-    "reg_hours1000_p": 0.05296256907588111,
-    "reg_top1_p": 0.0347133808855609
+    "reg_multiple_p": 2.788558736478279e-05,
+    "reg_hours1000_p": 0.050655758262332484,
+    "reg_top1_p": 0.03643224105641732
    }
   },
   "newey_west": {
@@ -592,37 +596,37 @@
      "spec": "worst_interval_multiple",
      "label": "worst-interval multiple (P99.9 over the median), per GW of batteries",
      "numbers_key": "reg_multiple",
-     "coef": -10.807661857382522,
-     "se_hc1": 2.330830366416212,
-     "p_hc1": 1.3991515431638938e-05,
-     "se_nw": 2.7226560204140475,
-     "p_nw": 0.00015907349588418853,
+     "coef": -10.239466331833665,
+     "se_hc1": 2.1965853260129733,
+     "p_hc1": 1.2548514314135845e-05,
+     "se_nw": 2.4668248043082603,
+     "p_nw": 8.297690349217075e-05,
      "nw_lag": 3,
-     "n": 93
+     "n": 94
     },
     {
      "spec": "hours_ge_1000",
      "label": "hours at or above USD 1,000/MWh, per GW of batteries",
      "numbers_key": "reg_hours1000",
-     "coef": -1.2409821238973422,
-     "se_hc1": 0.5583125637148283,
-     "p_hc1": 0.029129412991706558,
-     "se_nw": 0.5700762450869677,
-     "p_nw": 0.032514844181106714,
+     "coef": -1.1409806270281435,
+     "se_hc1": 0.517551618460274,
+     "p_hc1": 0.030393454957357204,
+     "se_nw": 0.524515661488471,
+     "p_nw": 0.032597575296187474,
      "nw_lag": 3,
-     "n": 93
+     "n": 94
     },
     {
      "spec": "hours_top1pct",
      "label": "hours in the sample's top 1 percent, per GW of batteries",
      "numbers_key": "reg_top1",
-     "coef": -1.9361801064942112,
-     "se_hc1": 0.7964880434677193,
-     "p_hc1": 0.01735669044277959,
-     "se_nw": 0.8089234493963382,
-     "p_nw": 0.019090231870593898,
+     "coef": -1.8092390335549473,
+     "se_hc1": 0.7503113790050502,
+     "p_hc1": 0.018216120528197814,
+     "se_nw": 0.7549407138796864,
+     "p_nw": 0.018914393605115945,
      "nw_lag": 3,
-     "n": 93
+     "n": 94
     }
    ],
    "rule": "the Bartlett kernel to floor(4 (n / 100) ^ (2 / 9)) lags (Newey and West, 1994), with HC1's n / (n - k)",

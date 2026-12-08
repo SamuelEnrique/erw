@@ -37,7 +37,7 @@
      33.15068493150685,
      32.673041894353375,
      40.89041095890411,
-     37.77200791295747
+     37.794117647058826
     ],
     "sensitivity": {
      "6.5": [
@@ -48,7 +48,7 @@
       28.51598173515982,
       27.88023679417122,
       35.3310502283105,
-      33.803165182987144
+      33.79901960784314
      ],
      "7": [
       38.75570776255708,
@@ -58,7 +58,7 @@
       33.15068493150685,
       32.673041894353375,
       40.89041095890411,
-      37.77200791295747
+      37.794117647058826
      ],
      "8": [
       58.94977168949772,
@@ -68,7 +68,7 @@
       43.04794520547945,
       41.58697632058288,
       52.84246575342466,
-      47.045004945598414
+      47.095588235294116
      ]
     },
     "hours": [
@@ -79,7 +79,7 @@
      8760,
      8784,
      8760,
-     8088
+     8160
     ]
    },
    {
@@ -94,7 +94,7 @@
      null,
      23.076047358834245,
      29.509132420091323,
-     42.55952380952381
+     42.47787610619469
     ],
     "sensitivity": {
      "6.5": [
@@ -105,7 +105,7 @@
       null,
       22.23360655737705,
       27.009132420091326,
-      40.20337301587302
+      40.117994100294986
      ],
      "7": [
       null,
@@ -115,7 +115,7 @@
       null,
       23.076047358834245,
       29.509132420091323,
-      42.55952380952381
+      42.47787610619469
      ],
      "8": [
       null,
@@ -125,7 +125,7 @@
       null,
       24.760928961748636,
       35.22831050228311,
-      47.99107142857143
+      47.89823008849557
      ]
     },
     "hours": [
@@ -136,7 +136,7 @@
      null,
      8784,
      8760,
-     8064
+     8136
     ]
    },
    {
@@ -151,7 +151,7 @@
      null,
      37.38615664845173,
      49.84018264840183,
-     52.23880597014925
+     52.29289940828402
     ],
     "sensitivity": {
      "6.5": [
@@ -162,7 +162,7 @@
       null,
       34.17577413479053,
       45.19406392694064,
-      47.885572139303484
+      47.879684418145956
      ],
      "7": [
       null,
@@ -172,7 +172,7 @@
       null,
       37.38615664845173,
       49.84018264840183,
-      52.23880597014925
+      52.29289940828402
      ],
      "8": [
       null,
@@ -182,7 +182,7 @@
       null,
       43.77276867030965,
       58.83561643835616,
-      61.430348258706466
+      61.42751479289941
      ]
     },
     "hours": [
@@ -193,7 +193,7 @@
      null,
      8784,
      8760,
-     8040
+     8112
     ]
    }
   ],
@@ -244,8 +244,8 @@
    "unit": ""
   }
  ],
- "why": "At 7 MMBtu per MWh, ERCOT's hub average sat below a gas plant's fuel cost in 38.8 percent of 2019's hours and 40.9 percent of 2025's (8,760 hours). Over the whole years held: CAISO's hub 23.1 percent in 2024 and 29.5 in 2025, 42.6 in 2026 to date (8,064 hours); SPP's hub 37.4 percent in 2024 and 49.8 in 2025, 52.2 in 2026 to date (8,040 hours). Prices are held for CAISO from 2023-07-06 and SPP from 2023-07-06, so that first part-year is not drawn. The heat rate matters: at 6.5 ERCOT's 2025 share is 35.3 percent and at 8.0 it is 52.8. An hour below fuel cost is an hour when something cheaper than gas set the price, or gas sold below its cost; the share says how often, not which. Henry Hub is the national benchmark; a hub whose gas is dearer than Henry Hub reads low.",
- "footnote": "Data: real-time prices by local hour, 2019 to 2026: ERCOT: HB_HUBAVG, the mean of the four 15-minute settlement point prices in the local hour, 2019-01-01 00:00 to 2026-12-03 23:00 (69,456 hours, America/Chicago); CAISO: TH_SP15_GEN-APND, the mean of the four 15-minute interval means in the local hour, 2023-07-06 00:00 to 2026-12-03 23:00 (29,905 hours, America/Los_Angeles); SPP: SPPSOUTH_HUB, the mean of the four 15-minute interval means in the local hour, 2023-07-06 00:00 to 2026-12-03 23:00 (29,881 hours, America/Chicago). Gas: Henry Hub daily spot (EIA), the calendar month's mean applied to every hour of the month. An hour counts when its price is below heat rate x Henry Hub; shares are percent of the year's held hours; 7 MMBtu/MWh on the card, 6.5 and 8.0 in the hover. A year a grid's history does not hold from its first hour is not held and not filled; 2026 is the year to date. MISO paused, PJM licensed: placeholders. MISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
+ "why": "At 7 MMBtu per MWh, ERCOT's hub average sat below a gas plant's fuel cost in 38.8 percent of 2019's hours and 40.9 percent of 2025's (8,760 hours). Over the whole years held: CAISO's hub 23.1 percent in 2024 and 29.5 in 2025, 42.5 in 2026 to date (8,136 hours); SPP's hub 37.4 percent in 2024 and 49.8 in 2025, 52.3 in 2026 to date (8,112 hours). Prices are held for CAISO from 2023-07-06 and SPP from 2023-07-06, so that first part-year is not drawn. The heat rate matters: at 6.5 ERCOT's 2025 share is 35.3 percent and at 8.0 it is 52.8. An hour below fuel cost is an hour when something cheaper than gas set the price, or gas sold below its cost; the share says how often, not which. Henry Hub is the national benchmark; a hub whose gas is dearer than Henry Hub reads low.",
+ "footnote": "Data: real-time prices by local hour, 2019 to 2026: ERCOT: HB_HUBAVG, the mean of the four 15-minute settlement point prices in the local hour, 2019-01-01 00:00 to 2026-12-06 23:00 (69,528 hours, America/Chicago); CAISO: TH_SP15_GEN-APND, the mean of the four 15-minute interval means in the local hour, 2023-07-06 00:00 to 2026-12-06 23:00 (29,977 hours, America/Los_Angeles); SPP: SPPSOUTH_HUB, the mean of the four 15-minute interval means in the local hour, 2023-07-06 00:00 to 2026-12-06 23:00 (29,953 hours, America/Chicago). Gas: Henry Hub daily spot (EIA), the calendar month's mean applied to every hour of the month. An hour counts when its price is below heat rate x Henry Hub; shares are percent of the year's held hours; 7 MMBtu/MWh on the card, 6.5 and 8.0 in the hover. A year a grid's history does not hold from its first hour is not held and not filled; 2026 is the year to date. MISO paused, PJM licensed: placeholders. MISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
  "numbers": {
   "heat_rate": 7.0,
   "first_year": 2019,
@@ -258,17 +258,17 @@
   "n_cells_held": 14,
   "n_cells": 24,
   "this_year": 2026,
-  "caiso_this": 42.55952380952381,
-  "spp_this": 52.23880597014925,
-  "ercot_this": 37.77200791295747,
+  "caiso_this": 42.47787610619469,
+  "spp_this": 52.29289940828402,
+  "ercot_this": 37.794117647058826,
   "caiso_first_year": 2024,
   "caiso_first": 23.076047358834245,
   "caiso_last": 29.509132420091323,
-  "caiso_hours_this": 8064,
+  "caiso_hours_this": 8136,
   "spp_first_year": 2024,
   "spp_first": 37.38615664845173,
   "spp_last": 49.84018264840183,
-  "spp_hours_this": 8040
+  "spp_hours_this": 8112
  },
  "placeholders": [
   {
@@ -289,11 +289,11 @@
   "iso_rtm_hub_prices",
   "eia_fuel_spot_prices"
  ],
- "computed_at": "2026-12-04T21:34:41Z",
+ "computed_at": "2026-12-08T04:10:36Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding gas_sets_price, GAS SETS THE PRICE LESS OFTEN?",
-  "Computed 2026-12-04T21:34:41Z by warehouse/analysis/findings/gas_sets_price.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-08T04:10:36Z by warehouse/analysis/findings/gas_sets_price.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per grid and local year: held hours and the percent of them with the real-time price below heat rate x Henry Hub (6.5, 7.0, 8.0)",
   "A blank is a year the warehouse does not hold for that grid. Sources: ercot_all_hub_prices_history, iso_hub_prices_history, iso_rtm_hub_prices, eia_fuel_spot_prices"
  ],
@@ -303,23 +303,23 @@
   "spans": {
    "ercot": {
     "first_hour": "2019-01-01 00:00",
-    "last_hour": "2026-12-03 23:00",
-    "n_hours": 69456,
+    "last_hour": "2026-12-06 23:00",
+    "n_hours": 69528,
     "how": "HB_HUBAVG, the mean of the four 15-minute settlement point prices in the local hour",
     "tz": "America/Chicago"
    },
    "caiso": {
     "first_hour": "2023-07-06 00:00",
-    "last_hour": "2026-12-03 23:00",
-    "n_hours": 29905,
+    "last_hour": "2026-12-06 23:00",
+    "n_hours": 29977,
     "how": "TH_SP15_GEN-APND, the mean of the four 15-minute interval means in the local hour",
     "tz": "America/Los_Angeles",
     "part_year_left_out": 2023
    },
    "spp": {
     "first_hour": "2023-07-06 00:00",
-    "last_hour": "2026-12-03 23:00",
-    "n_hours": 29881,
+    "last_hour": "2026-12-06 23:00",
+    "n_hours": 29953,
     "how": "SPPSOUTH_HUB, the mean of the four 15-minute interval means in the local hour",
     "tz": "America/Chicago",
     "part_year_left_out": 2023
@@ -332,13 +332,13 @@
   "python": "gas_sets_price.py",
   "stata": "gas_sets_price.do"
  },
- "csv_sha256": "01e2baefaf1422b3827053137423bb65706e88ff26605446792090d6799467be",
+ "csv_sha256": "8c5ba8310ebc115470981e4f04b9335bbe684853c0046b13fac1131d5967af4e",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-04",
+   "name": "the findings library's cards as computed by 2026-12-08",
    "claims_tested": 20,
-   "claims_passing": 12,
+   "claims_passing": 13,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",

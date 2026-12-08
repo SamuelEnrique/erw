@@ -240,11 +240,11 @@
  "tables": [
   "lbnl_interconnection_queue"
  ],
- "computed_at": "2026-12-04T21:34:42Z",
+ "computed_at": "2026-12-08T04:10:36Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding queue_divorce, TILL QUEUE DO US PART",
-  "Computed 2026-12-04T21:34:42Z by warehouse/analysis/findings/queue_divorce.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-08T04:10:36Z by warehouse/analysis/findings/queue_divorce.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per technology (and all), requests of 2000 to 2020 in Berkeley Lab's Queued Up: requested GW and the GW and percent of MW by status; the GW whose request ended (withdrawn or operational) and the percent of it withdrawn",
   "CDC/NCHS FastStats marriage and divorce rates per 1,000 population (provisional 2023), https://www.cdc.gov/nchs/fastats/marriage-divorce.htm; sources: lbnl_interconnection_queue"
  ],
@@ -260,13 +260,13 @@
   "python": "queue_divorce.py",
   "stata": "queue_divorce.do"
  },
- "csv_sha256": "86ab3055b8fdbcbeed5eb5c131b03b994701e1dc8d629ff4fea49248b1b26125",
+ "csv_sha256": "0c241500df16f8ab643c6a32f08d6b090563b41825292a9653f59c168377925e",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-04",
+   "name": "the findings library's cards as computed by 2026-12-08",
    "claims_tested": 20,
-   "claims_passing": 12,
+   "claims_passing": 13,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",

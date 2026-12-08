@@ -21,11 +21,11 @@
   "ercot_hub_prices_daily",
   "iso_zone_prices_history"
  ],
- "computed_at": "2026-12-04T21:35:36Z",
+ "computed_at": "2026-12-08T04:12:26Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): analysis impact_study: IMPACT OF AN EVENT ON A SERIES",
-  "Computed 2026-12-04T21:35:36Z by warehouse/analysis/findings/impact_study.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-08T04:12:26Z by warehouse/analysis/findings/impact_study.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per day from 3 windows before the date to the window's last day: t (days from the date); period (lead or before or after); after; in_window; series_value; control_value; diff (series minus control)",
   "Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: SPP South Hub day-ahead price (iso_zone_prices_history); date 2021-02-07; window 14 days"
  ],
@@ -958,10 +958,10 @@
   "refusal": "",
   "min_obs": 5,
   "series_first": "2015-01-01",
-  "series_last": "2026-12-03",
+  "series_last": "2026-12-06",
   "control_first": "2019-01-02",
   "control_last": "2026-11-16",
-  "series_days_held": 4355,
+  "series_days_held": 4358,
   "control_days_held": 2847
  },
  "downloads": {
@@ -969,21 +969,21 @@
   "python": "impact_study.py",
   "stata": "impact_study.do"
  },
- "csv_sha256": "85b6b43d696339ee1ab49ee0068ad10c443ee3a050e58be1bdd381faa37ed8f2",
+ "csv_sha256": "64c9c96bcdef6eaf8e05e175233830fa7278366dd56954b3947ddcaa25875010",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-04",
+   "name": "the findings library's cards as computed by 2026-12-08",
    "claims_tested": 20,
-   "claims_passing": 12,
+   "claims_passing": 13,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
    "claims_of_this_card": 3,
    "q_bh": {
     "reg_const_p": 0.8437197148716834,
-    "reg_did_p": 0.08471757732229025,
-    "pre_slope_p": 0.07459795526227413
+    "reg_did_p": 0.09036541581044294,
+    "pre_slope_p": 0.06885965101132997
    }
   }
  }

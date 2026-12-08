@@ -37,7 +37,7 @@
      727,
      858,
      638,
-     1007
+     1016
     ],
     "hours": [
      8760,
@@ -47,7 +47,7 @@
      8760,
      8784,
      8760,
-     8088
+     8160
     ]
    },
    {
@@ -72,7 +72,7 @@
      8760,
      8784,
      8760,
-     8088
+     8160
     ]
    },
    {
@@ -87,7 +87,7 @@
      125,
      189,
      224,
-     269
+     278
     ],
     "hours": [
      8760,
@@ -97,7 +97,7 @@
      8760,
      8784,
      8760,
-     8088
+     8160
     ]
    },
    {
@@ -112,7 +112,7 @@
      170,
      217,
      235,
-     166
+     168
     ],
     "hours": [
      8760,
@@ -122,7 +122,7 @@
      8760,
      8784,
      8760,
-     8088
+     8160
     ]
    },
    {
@@ -137,7 +137,7 @@
      null,
      541,
      1044,
-     824
+     834
     ],
     "hours": [
      null,
@@ -147,7 +147,7 @@
      null,
      2929,
      8760,
-     8040
+     8112
     ]
    }
   ],
@@ -192,8 +192,8 @@
    "unit": ""
   }
  ],
- "why": "ERCOT's West hub had 308 hours with a negative mean real-time price in 2019 and 638 in 2025 (3.5 and 7.3 percent of the year's held hours); Houston had 46 and 142. West's worst year was 2022 with 1,014 hours; North had 224 in 2025 and South 235. From 2019 to 2025 the count grew 2.1 times at West, 3.1 times at Houston, 4.5 times at North, 4.4 times at South. Counted by 15-minute interval West's 2025 figure is 2,650 intervals. SPP's North hub, held from 2024-09-01, had 1,044 negative hours in 2025 (11.9 percent of 8,760 held hours). So far in 2026: West 1,007 hours, Houston 129, of 8,088 held. The count says how often a hub's price was below zero, not why, and not what it cost anyone: the card holds no generation or transmission data.",
- "footnote": "Data: real-time settlement point prices, 15-minute: ERCOT West: HB_WEST, 2018-01-01 to 2026-12-03 (277,824 intervals, America/Chicago); ERCOT Houston: HB_HOUSTON, 2018-01-01 to 2026-12-03 (277,824 intervals, America/Chicago); ERCOT North: HB_NORTH, 2018-01-01 to 2026-12-03 (277,824 intervals, America/Chicago); ERCOT South: HB_SOUTH, 2018-01-01 to 2026-12-03 (277,824 intervals, America/Chicago); SPP North: SPPNORTH_HUB, 2024-09-01 to 2026-12-03 (78,916 intervals, America/Chicago). An hour is the local clock hour; its price is the mean of its held intervals; it counts as negative when that mean is below 0 USD/MWh (the threshold input); the share is of the year's held hours; the interval count is of intervals below the same threshold. The ERCOT hubs' history runs from 2015 (ercot_all_hub_prices_history, ERCOT NP6-785-ER and NP6-905-CD) and the live table from 2026-08-26; SPP North from 2024-09-01 (iso_hub_prices_history, SPP's RTBM settlement prices). A year a hub does not cover is not held and not filled. No cap, no exclusion.",
+ "why": "ERCOT's West hub had 308 hours with a negative mean real-time price in 2019 and 638 in 2025 (3.5 and 7.3 percent of the year's held hours); Houston had 46 and 142. West's worst year was 2022 with 1,014 hours; North had 224 in 2025 and South 235. From 2019 to 2025 the count grew 2.1 times at West, 3.1 times at Houston, 4.5 times at North, 4.4 times at South. Counted by 15-minute interval West's 2025 figure is 2,650 intervals. SPP's North hub, held from 2024-09-01, had 1,044 negative hours in 2025 (11.9 percent of 8,760 held hours). So far in 2026: West 1,016 hours, Houston 129, of 8,160 held. The count says how often a hub's price was below zero, not why, and not what it cost anyone: the card holds no generation or transmission data.",
+ "footnote": "Data: real-time settlement point prices, 15-minute: ERCOT West: HB_WEST, 2018-01-01 to 2026-12-06 (278,112 intervals, America/Chicago); ERCOT Houston: HB_HOUSTON, 2018-01-01 to 2026-12-06 (278,112 intervals, America/Chicago); ERCOT North: HB_NORTH, 2018-01-01 to 2026-12-06 (278,112 intervals, America/Chicago); ERCOT South: HB_SOUTH, 2018-01-01 to 2026-12-06 (278,112 intervals, America/Chicago); SPP North: SPPNORTH_HUB, 2024-09-01 to 2026-12-06 (79,204 intervals, America/Chicago). An hour is the local clock hour; its price is the mean of its held intervals; it counts as negative when that mean is below 0 USD/MWh (the threshold input); the share is of the year's held hours; the interval count is of intervals below the same threshold. The ERCOT hubs' history runs from 2015 (ercot_all_hub_prices_history, ERCOT NP6-785-ER and NP6-905-CD) and the live table from 2026-08-26; SPP North from 2024-09-01 (iso_hub_prices_history, SPP's RTBM settlement prices). A year a hub does not cover is not held and not filled. No cap, no exclusion.",
  "numbers": {
   "first_year": 2019,
   "last_full_year": 2025,
@@ -207,10 +207,10 @@
   "ercot_west_last_share": 7.283105022831051,
   "ercot_west_last_hours": 8760,
   "ercot_west_last_intervals": 2650,
-  "ercot_west_this": 1007,
-  "ercot_west_this_share": 12.450544015825916,
-  "ercot_west_this_hours": 8088,
-  "ercot_west_this_intervals": 4137,
+  "ercot_west_this": 1016,
+  "ercot_west_this_share": 12.450980392156863,
+  "ercot_west_this_hours": 8160,
+  "ercot_west_this_intervals": 4173,
   "ercot_west_peak_year": 2022,
   "ercot_west_peak": 1014,
   "ercot_west_growth": 2.0714285714285716,
@@ -224,8 +224,8 @@
   "ercot_houston_last_hours": 8760,
   "ercot_houston_last_intervals": 591,
   "ercot_houston_this": 129,
-  "ercot_houston_this_share": 1.5949554896142433,
-  "ercot_houston_this_hours": 8088,
+  "ercot_houston_this_share": 1.5808823529411764,
+  "ercot_houston_this_hours": 8160,
   "ercot_houston_this_intervals": 510,
   "ercot_houston_peak_year": 2021,
   "ercot_houston_peak": 150,
@@ -239,10 +239,10 @@
   "ercot_north_last_share": 2.5570776255707766,
   "ercot_north_last_hours": 8760,
   "ercot_north_last_intervals": 949,
-  "ercot_north_this": 269,
-  "ercot_north_this_share": 3.3259149357072206,
-  "ercot_north_this_hours": 8088,
-  "ercot_north_this_intervals": 1192,
+  "ercot_north_this": 278,
+  "ercot_north_this_share": 3.406862745098039,
+  "ercot_north_this_hours": 8160,
+  "ercot_north_this_intervals": 1228,
   "ercot_north_peak_year": 2025,
   "ercot_north_peak": 224,
   "ercot_north_growth": 4.48,
@@ -255,10 +255,10 @@
   "ercot_south_last_share": 2.682648401826484,
   "ercot_south_last_hours": 8760,
   "ercot_south_last_intervals": 992,
-  "ercot_south_this": 166,
-  "ercot_south_this_share": 2.0524233432245302,
-  "ercot_south_this_hours": 8088,
-  "ercot_south_this_intervals": 701,
+  "ercot_south_this": 168,
+  "ercot_south_this_share": 2.0588235294117645,
+  "ercot_south_this_hours": 8160,
+  "ercot_south_this_intervals": 708,
   "ercot_south_peak_year": 2021,
   "ercot_south_peak": 286,
   "ercot_south_growth": 4.433962264150943,
@@ -271,10 +271,10 @@
   "spp_north_last_share": 11.917808219178081,
   "spp_north_last_hours": 8760,
   "spp_north_last_intervals": 4481,
-  "spp_north_this": 824,
-  "spp_north_this_share": 10.248756218905472,
-  "spp_north_this_hours": 8040,
-  "spp_north_this_intervals": 3517,
+  "spp_north_this": 834,
+  "spp_north_this_share": 10.281065088757396,
+  "spp_north_this_hours": 8112,
+  "spp_north_this_intervals": 3555,
   "spp_north_peak_year": 2025,
   "spp_north_peak": 1044,
   "spp_north_growth": null,
@@ -286,11 +286,11 @@
   "iso_rtm_hub_prices",
   "iso_hub_prices_history"
  ],
- "computed_at": "2026-12-04T21:35:15Z",
+ "computed_at": "2026-12-08T04:11:25Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding negative_prices_west, HOURS BELOW ZERO, HUB BY HUB",
-  "Computed 2026-12-04T21:35:15Z by warehouse/analysis/findings/negative_prices_west.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-08T04:11:25Z by warehouse/analysis/findings/negative_prices_west.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per hub and local year: held hours, hours with a negative mean real-time price, their share, negative 15-minute intervals and held intervals, first and last day held",
   "A blank is a year the warehouse does not hold for that hub. Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, iso_hub_prices_history"
  ],
@@ -301,36 +301,36 @@
   "spans": {
    "ercot_west": {
     "first": "2018-01-01",
-    "last": "2026-12-03",
-    "n_intervals": 277824,
+    "last": "2026-12-06",
+    "n_intervals": 278112,
     "node": "HB_WEST",
     "tz": "America/Chicago"
    },
    "ercot_houston": {
     "first": "2018-01-01",
-    "last": "2026-12-03",
-    "n_intervals": 277824,
+    "last": "2026-12-06",
+    "n_intervals": 278112,
     "node": "HB_HOUSTON",
     "tz": "America/Chicago"
    },
    "ercot_north": {
     "first": "2018-01-01",
-    "last": "2026-12-03",
-    "n_intervals": 277824,
+    "last": "2026-12-06",
+    "n_intervals": 278112,
     "node": "HB_NORTH",
     "tz": "America/Chicago"
    },
    "ercot_south": {
     "first": "2018-01-01",
-    "last": "2026-12-03",
-    "n_intervals": 277824,
+    "last": "2026-12-06",
+    "n_intervals": 278112,
     "node": "HB_SOUTH",
     "tz": "America/Chicago"
    },
    "spp_north": {
     "first": "2024-09-01",
-    "last": "2026-12-03",
-    "n_intervals": 78916,
+    "last": "2026-12-06",
+    "n_intervals": 79204,
     "node": "SPPNORTH_HUB",
     "tz": "America/Chicago"
    }
@@ -342,13 +342,13 @@
   "python": "negative_prices_west.py",
   "stata": "negative_prices_west.do"
  },
- "csv_sha256": "bbb574ae60254db28ceb0476b3ac6bd61fe2026ada0e0067beea45daadda994a",
+ "csv_sha256": "b74ff2a916c0401546b39f4b0f326de9acb76709c56933149446942579bc5fbe",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-04",
+   "name": "the findings library's cards as computed by 2026-12-08",
    "claims_tested": 20,
-   "claims_passing": 12,
+   "claims_passing": 13,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
