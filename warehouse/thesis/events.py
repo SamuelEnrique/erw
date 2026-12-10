@@ -137,12 +137,36 @@ _MONTH_NO.update({m[:3].lower(): i for i, m in enumerate(tb.MONTHS, 1)})
 _MONTH_NO["sept"] = 9
 
 
+# Hosts the search tool will not read: their publishers refuse its crawler, and the API refuses a list of allowed hosts
+# that names one (HTTP 400, 10 December 2026: "The following domains are not accessible to our user agent"). They stay
+# pages a reader knows (build.ESTABLISHED): a passage of theirs can still reach a run through another search.
+NOT_SEARCHED = {"apnews.com", "economist.com", "ft.com", "nytimes.com", "politico.com", "reuters.com", "wsj.com"}
+
+
 def search_hosts(extra=()):
     """The hosts the first search is limited to: the agencies, the grid operators (never a paused publisher), the
     established press and the newswires, and the companies' own hosts given."""
     paused = set(pg.NEVER_HOSTS) | set(pg.paused_hosts() or ())
     hosts = list(AGENCIES) + sorted(OPERATORS) + sorted(tb.ESTABLISHED | PRESS_ADDED) + list(tb.NEWSWIRES) + list(extra)
-    return [h for h in dict.fromkeys(hosts) if h not in paused and not tb.blocked_host("https://" + h + "/")]
+    # world-nuclear.org is the association's library of country profiles, pages that sum up other pages (its news is
+    # world-nuclear-news.org): the search of 10 December answered six events from one profile, and none could stand
+    return [h for h in dict.fromkeys(hosts) if h not in paused and h not in NOT_SEARCHED and h != "world-nuclear.org"
+            and not tb.blocked_host("https://" + h + "/")]
+
+
+def research_on(r, what, system, prompt, searches, hosts, log):
+    """One search pass limited to the hosts given. A host the search tool refuses to read (the API names it and bills
+    nothing) is taken off the list and the pass is asked once more."""
+    import anthropic
+    try:
+        return r.research(what, system, prompt, searches, erw_tools=False, model=SMALL, domains=hosts)
+    except anthropic.BadRequestError as exc:
+        m = re.search(r"not accessible to our user agent: \[([^\]]*)\]", str(exc))
+        if not m or not hosts:
+            raise
+        refused = set(re.findall(r"[a-z0-9.-]+\.[a-z]{2,}", m.group(1)))
+        log(f"  the search tool does not read {', '.join(sorted(refused))}; asked once more without them")
+        return r.research(what, system, prompt, searches, erw_tools=False, model=SMALL, domains=[h for h in hosts if h not in refused])
 
 
 def company_hosts(state):
@@ -183,7 +207,7 @@ def page_day(age, today=None):
     return ""
 
 
-def date_checked(date, texts, page_ages=(), today=None):
+def date_checked(date, texts, page_ages=(), today=None, pages=()):
     """A date (YYYY-MM-DD or YYYY-MM) at the precision a cited page writes it: the day when a passage writes that day
     or the page itself carries it, else the month when a passage writes the month and year or the page is of that
     month, else "": a date no page holds is no date."""
@@ -194,6 +218,10 @@ def date_checked(date, texts, page_ages=(), today=None):
     pool = tb._norm(" ".join(t for t in texts if t))
     days = [page_day(a, today) for a in page_ages]
     if d and (any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]) or f"{y}-{mo}-{d}" in days):
+        return f"{y}-{mo}-{d}"
+    # the whole day written anywhere on a page the run fetched (a dateline under a long menu) is that page's word for it
+    whole = tb._norm(" ".join(t for t in pages if t))
+    if d and whole and any(tb._norm(f) in whole for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]):
         return f"{y}-{mo}-{d}"
     if any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}")) or any(x.startswith(f"{y}-{mo}") for x in days):
         return f"{y}-{mo}"
@@ -316,16 +344,24 @@ def save_store(path, store):
 
 
 def _key(e):
-    return (e["date"][:7], re.sub(r"[^a-z0-9]+", " ", e["what"].lower())[:60])
+    return (e["date"][:7], re.sub(r"[^a-z0-9]+", " ", e["what"].lower()).strip())
 
 
 def same_event(a, b):
-    """Two stored lines of one event: the same month and a page in common, or the same month and the same opening words."""
+    """Two stored lines of one event: the same month and a page in common; or parties in common and either the same
+    day, or the same month, kind and a figure in common (one commitment of USD 5 billion told by the agency and by the
+    company); or the same month and the same sentence."""
     if a["date"][:7] != b["date"][:7]:
         return False
+    pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
     if {s["url"] for s in a["sources"]} & {s["url"] for s in b["sources"]} and a["kind"] == b["kind"]:
-        pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
         if not pa or not pb or pa & pb:
+            return True
+    if pa & pb:
+        if len(a["date"]) == 10 and a["date"] == b["date"]:
+            return True
+        years = {str(y) for y in range(2000, 2100)}
+        if a["kind"] == b["kind"] and (_numbers(a["what"]) & _numbers(b["what"])) - years:
             return True
     return _key(a) == _key(b)
 
@@ -344,7 +380,7 @@ def add_event(store, e):
     return True
 
 
-def checked_events(r, rows, today, log, found_by, run_day, page_texts=None):
+def checked_events(r, rows, today, log, found_by, run_day, page_texts=None, retry=None):
     """The listed events that stand: each cites a known source, at least one of them primary; its date is written on a
     primary page it cites, inside the twelve months; every figure of its sentence is in a passage of those pages: the
     passage the search cited, or the sentences of the page itself where the run fetched it (page_texts, read_pages).
@@ -373,8 +409,9 @@ def checked_events(r, rows, today, log, found_by, run_day, page_texts=None):
             continue
         own = {s["url"]: passage_from(page_texts.get(s["url"], ""), what, parties) for s, _ in prim}
         texts = [t for s, _ in prim for t in (s.get("cited") or []) + [s.get("title") or "", own[s["url"]]]]
-        heads = [page_texts[s["url"]][:2500] for s, _ in prim if page_texts.get(s["url"])]      # a page's dateline stands in its first lines
-        got = date_checked(date, texts + heads, [s.get("page_age") or "" for s, _ in prim], today)
+        whole = [page_texts[s["url"]] for s, _ in prim if page_texts.get(s["url"])]
+        heads = [t[:6000] for t in whole]      # a page's dateline stands in its first lines, under its menu
+        got = date_checked(date, texts + heads, [s.get("page_age") or "" for s, _ in prim], today, whole)
         if not got:
             no(f"its date {date!r} is written on no primary page it cites")
             continue
@@ -382,6 +419,9 @@ def checked_events(r, rows, today, log, found_by, run_day, page_texts=None):
             no(f"its date {got} is outside the twelve months")
             continue
         miss = figures_missing(what, texts)
+        if miss and retry is not None:      # asked once more without the figures no page holds (without_figures)
+            retry.append(dict(row, missing=miss))
+            continue
         if miss:
             no("a figure no cited passage holds: " + ", ".join(miss[:4]))
             continue
@@ -537,6 +577,27 @@ def list_events(r, niche, geography, notes, today, since, what, leads=None):
     return rows
 
 
+SCHEMA_AGAIN = tb.obj({"sentences": {"type": "array", "items": tb.obj({"n": {"type": "integer"}, "what": tb.S_STR})}})
+
+
+def without_figures(r, rows):
+    """The listed events whose sentence held a figure no page holds, each written once more without that figure (one
+    small call for all of them): the event itself was read on the page, and it is not lost for a sum the notes made
+    (two readers' year opened with an agreement of 2,176 MW and 433 MW that the notes wrote as 2,609 MW)."""
+    if not rows:
+        return []
+    lines = "\n".join("{}. {} | figures to take out: {}".format(n, " ".join(str(row.get("what") or "").split()), ", ".join(row["missing"]))
+                      for n, row in enumerate(rows, 1))
+    got = ask_json(r, "events: sentences written again without a figure no page holds",
+                   "You rewrite sentences. For each numbered sentence, take out the figures named after the bar, with the words that hang on each "
+                   "(its unit, what it counts, a word such as \"totalling\"), and change nothing else: every other figure, name and word stays "
+                   "exactly as written. Never add a figure or a fact. The sentence must still read as a sentence. No em dashes.",
+                   lines, SCHEMA_AGAIN, model=SMALL, max_tokens=3000)
+    by_n = {x.get("n"): str(x.get("what") or "") for x in got.get("sentences") or []}
+    # a sentence the call did not give back is checked as it was, and then falls for its figure, with the reason kept
+    return [{k: v for k, v in dict(row, what=by_n.get(n) or row.get("what")).items() if k != "missing"} for n, row in enumerate(rows, 1)]
+
+
 def lines_of(events):
     """The stored events as the lines a reader is shown: first rank first, then newest first."""
     order = sorted(events, key=lambda e: (int(e.get("rank") or 3), [-ord(c) for c in e["date"]]))
@@ -555,13 +616,21 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
     system = SYSTEM.format(niche=niche, geography=geography or "any, US first")
     summary = {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0}
     read = read or (lambda rows: {})
+
+    def stand(rows, found_by):
+        texts, again = read(rows), []
+        kept, out = checked_events(r, rows, today, log, found_by, run_day, texts, retry=again)
+        if again:
+            k2, o2 = checked_events(r, without_figures(r, again), today, log, found_by, run_day, texts)
+            log(f"  events: {len(again)} sentences held a figure no page holds; written again without it, {len(k2)} stand")
+            kept, out = kept + k2, out + o2
+        return kept, out
     if search:
         hint = f"\n\nNames an earlier research pass holds, for your searches only (report nothing from this line): {names[:1500]}" if names else ""
-        notes = r.research("events: the year's events, kind by kind", system,
-                           EVENTS_SEARCH.format(today=day_words(today), since=day_words(since), names=hint), searches, erw_tools=False, model=SMALL,
-                           domains=hosts)
+        notes = research_on(r, "events: the year's events, kind by kind", system,
+                            EVENTS_SEARCH.format(today=day_words(today), since=day_words(since), names=hint), searches, hosts, log)
         rows = list_events(r, niche, geography, notes, today, since, "events: the list")
-        kept, out = checked_events(r, rows, today, log, "search", run_day, read(rows))
+        kept, out = stand(rows, "search")
         new = sum(1 for e in kept if add_event(store, e))
         store["left_out"] += out
         summary["new"] += new
@@ -584,7 +653,7 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
         notes = r.research("events: the reader's leads, each looked up", system,
                            LEADS_SEARCH.format(today=day_words(today), since=day_words(since), leads=lead_lines), lead_searches, erw_tools=False, model=SMALL)
         rows = list_events(r, niche, geography, notes, today, since, "events: the list from the leads", leads=leads)
-        kept, out = checked_events(r, rows, today, log, "lead", run_day, read(rows))
+        kept, out = stand(rows, "lead")
         new = sum(1 for e in kept if add_event(store, e))
         answered = {e["lead"] for e in kept if e.get("lead")}
         for x in leads:

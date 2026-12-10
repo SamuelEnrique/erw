@@ -171,7 +171,8 @@ class Stage(unittest.TestCase):
 
     def test_only_what_a_primary_page_holds_is_stored(self):
         r = Stand([("notes [S1] [S2] [S3]", PAGES)], [])
-        EV.ask_json = stand_json([dict(ROWS), {"leads": []}])
+        # the sentence with a figure no page holds is asked for once more; the answer still holds it, and the event falls
+        EV.ask_json = stand_json([dict(ROWS), {"sentences": [{"n": 1, "what": ROWS["events"][2]["what"]}]}, {"leads": []}])
         store = EV.load_store(None, "nuclear restarts and uprates", "US")
         log = []
         got = EV.build(r, "nuclear restarts and uprates", "US", store, log.append, today=TODAY)
@@ -186,6 +187,39 @@ class Stage(unittest.TestCase):
         self.assertIn("1100", why["2026-10-27"])                          # a figure the passage does not hold
         self.assertIn("no page the run read", why["2026-11-30"])          # a source the run never saw
         self.assertFalse(any("Nobody" in x["what"] for x in store["events"]))
+
+    def test_a_sum_the_notes_made_does_not_lose_the_event(self):
+        # the notes wrote 2,609 MW (2,176 and 433 added up); no page holds 2,609: the sentence is written again without it
+        r = Stand([("notes [S1]", PAGES[:1])], [])
+        row = dict(ROWS["events"][0], what="Vistra and Meta signed 20-year power purchase agreements totalling 2,609 MW, including 433 MW of uprates at Perry, Davis-Besse and Beaver Valley")
+        EV.ask_json = stand_json([{"events": [row]},
+                                  {"sentences": [{"n": 1, "what": "Vistra and Meta signed 20-year power purchase agreements, including 433 MW of uprates at Perry, Davis-Besse and Beaver Valley"}]},
+                                  {"leads": []}])
+        store = EV.load_store(None, "n", "US")
+        EV.build(r, "n", "US", store, lambda *_: None, today=TODAY)
+        self.assertEqual(len(store["events"]), 1)
+        self.assertNotIn("2,609", store["events"][0]["what"])
+        self.assertIn("433 MW", store["events"][0]["what"])
+        again = next(u for w, u in r.asked if "written again" in w)
+        self.assertIn("figures to take out: 2609", again)
+
+    def test_one_commitment_told_by_two_pages_is_one_event(self):
+        a = {"date": "2026-10-27", "what": "The Department of Energy announced a conditional commitment of up to USD 5 billion to Constellation Energy.", "kind": EV.KINDS[1],
+             "rank": 1, "parties": "Department of Energy; Constellation Energy", "sources": [{"url": "https://www.energy.gov/a"}]}
+        b = {"date": "2026-10", "what": "Constellation announced a conditional loan commitment of up to $5 billion from the Department of Energy.", "kind": EV.KINDS[1],
+             "rank": 1, "parties": "Constellation; Department of Energy", "sources": [{"url": "https://investors.constellationenergy.com/b"}]}
+        c = {"date": "2026-10-05", "what": "The Department of Energy announced a conditional commitment of up to USD 4.2 billion to Vistra Corp.", "kind": EV.KINDS[1],
+             "rank": 1, "parties": "Department of Energy; Vistra Corp.", "sources": [{"url": "https://www.energy.gov/c"}]}
+        self.assertTrue(EV.same_event(a, b))
+        self.assertFalse(EV.same_event(a, c))
+        store = {"events": [a]}
+        self.assertFalse(EV.add_event(store, b))
+        self.assertEqual((store["events"][0]["date"], len(store["events"][0]["sources"])), ("2026-10-27", 2))
+
+    def test_the_day_under_a_long_menu(self):
+        page = "Menu " * 2000 + "IRVING, Texas, Jan. 7, 2026. Constellation completed the acquisition."
+        self.assertEqual(EV.date_checked("2026-01-07", ["Constellation completed the acquisition"], [""], TODAY, [page]), "2026-01-07")
+        self.assertEqual(EV.date_checked("2026-01-08", ["Constellation completed the acquisition"], [""], TODAY, [page]), "")
 
     def test_a_figure_stands_on_the_page_the_run_fetched(self):
         # the search cited a passage without the figure; the page itself, fetched by the run, holds it
@@ -216,7 +250,7 @@ class Stage(unittest.TestCase):
         self.assertEqual(r.domains[0], ["energy.gov"])                               # the first search is limited to the hosts given
         # the same row with no fetch falls: the search's passage does not hold its figures
         r2 = Stand([("notes [S1]", [("https://www.energy.gov/articles/loan", "Energy Department Announces Loan", "44 days ago", "a conditional commitment to Constellation")])], [])
-        EV.ask_json = stand_json([{"events": [row]}])
+        EV.ask_json = stand_json([{"events": [row]}, {"sentences": []}])
         store2 = EV.load_store(None, "n", "US")
         EV.build(r2, "n", "US", store2, lambda *_: None, today=TODAY)
         self.assertEqual(store2["events"], [])
