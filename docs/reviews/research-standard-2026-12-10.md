@@ -542,6 +542,7 @@ J3. "Electricity costs twice as much in California as in Texas, 31 cents a kilow
 | 5: the page with the West Texas film (9bef33b20, 20:59 UTC; deployment recorded, as a success, 21:03:48) | `c850-p5-before`, 20:59 UTC | `c850-p5-after`, 21:06 UTC | 0 on 29 pages |
 | 6: the page with the first cut of the map (e5397dafc, 21:10 UTC; deployment recorded 21:14:37) | `c850-p6-before`, 21:10 UTC | `c850-p6-after`, 21:14:50 UTC | 0 on 29 pages |
 | 7: the page and the standard after the cold read (e0e735a84, 21:28 UTC; deployment recorded 21:32:40) | `c850-p7-before`, 21:28 UTC | `c850-p7-after`, 21:34 UTC | 0 on 29 pages |
+| 8: the page and the standard with the fourth round and the second draw (64138cb4b, 21:35 UTC; deployment recorded 21:39:14) | `c850-p8-before`, 21:34 UTC | `c850-p8-after`, 21:40 UTC | 0 on 29 pages |
 
 The comparison for the newest push of this page is in the last commit message of `wip/c850-research-standard`: a page cannot hold the result of its own push.
 
