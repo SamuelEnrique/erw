@@ -1,0 +1,57 @@
+--- a/warehouse/derived/nuclear_fleet_status.py
++++ b/warehouse/derived/nuclear_fleet_status.py
+@@ -109,20 +109,35 @@
+         fac, gen = ent.split(":")[1:3]
+         ba = bas.get(fac, "none")
+         yrs, first, last = reactor_years(g)
+-        for y, f in yrs.items():
++        was_in = first <= w["day"].min()      # held on the table's first day: in the fleet before it
++        for y, f in sorted(yrs.items()):
+             for var, val in f.items():
+                 rows.append({"entity": f"nuclear_fleet:{fac}:{gen}", "variable": var, "ts_utc": f"{y}-01-01T00:00:00Z", "value": round(val, 4) if isinstance(val, float) else val,
+                              "unit": UNITS[var], "freq": "P1Y", "geo": "US", "market": "", "node": names.get(ent, ""), "source": SOURCE, "source_url": METHOD_URL,
+                              "vintage": "", "x_facility": fac, "x_generator": gen, "x_ba": ba, "x_first": first.strftime("%Y-%m-%d"), "x_last": last.strftime("%Y-%m-%d")})
+-            if "capacity_mw" in f:
++            # chain 825 (session 15200), proposed for window 1: the fleet's reactors and capacity_mw count a reactor in a
++            # year when it is held in the last 31 days of the year held (still in the fleet at its end; a few days missing
++            # from the outage file do not drop it, a retirement in the year does) and either was in the
++            # fleet at the end of the year before or was below a full outage on at least one day of the year (it ran: a
++            # new or restarted reactor enters when it first runs), whatever its days held: EIA's end-of-period count of
++            # operable units (Monthly Energy Review table 8.1, NUOUPUS). Before, every reactor with a whole year was
++            # counted: Palisades in 2026 (341 days held, every one a full outage) gave 95 against EIA's 94, and Vogtle 4
++            # in 2024 (275 days held) was left out, 93 against 94.
++            x = g[g["day"].dt.year == y]
++            year_end = min(pd.Timestamp(f"{y}-12-31"), w["day"].max())
++            share = (x["outage"].fillna(0).clip(lower=0) / x["capacity"].where(x["capacity"] > 0)).fillna(1.0)
++            in_fleet = bool(x["day"].max() >= year_end - pd.Timedelta(days=31) and not (last < year_end and last.year == y) and (was_in or (share < FULL).any()) and x["capacity"].max() > 0)
++            was_in = in_fleet
++            if in_fleet or "capacity_mw" in f:
+                 for key in (ba, "US"):
+                     a = fleet.setdefault((key, y), {"capacity_mw": 0.0, "available_mwh": 0.0, "cap_days": 0.0, "out_days": 0.0, "reactors": 0})
+-                    a["capacity_mw"] += f["capacity_mw"]
+-                    a["available_mwh"] += f["available_mwh"]
+-                    a["reactors"] += 1
+-                    x = g[g["day"].dt.year == y]
+-                    a["cap_days"] += float(x["capacity"].sum())
+-                    a["out_days"] += float(x["outage"].fillna(0).clip(lower=0).sum())
++                    if in_fleet:
++                        a["capacity_mw"] += float(x["capacity"].max())
++                        a["reactors"] += 1
++                    if "capacity_mw" in f:
++                        a["available_mwh"] += f["available_mwh"]
++                        a["cap_days"] += float(x["capacity"].sum())
++                        a["out_days"] += float(x["outage"].fillna(0).clip(lower=0).sum())
+     for (key, y), a in sorted(fleet.items()):
+         ent = "nuclear_fleet:US" if key == "US" else f"nuclear_fleet:grid:{key}"
+         for var, val in (("capacity_mw", a["capacity_mw"]), ("available_mwh", a["available_mwh"]), ("reactors", a["reactors"]),
+@@ -139,8 +154,9 @@
+ def main(argv=None):
+     ap = argparse.ArgumentParser(description="ERW: the reactor fleet by reactor and year, and by grid (session 2955)")
+     ap.add_argument("--out-dir", help="a trial: the table under this folder")
++    ap.add_argument("--in-dir", help="chain 825: read the two input tables from this folder (read only)")
+     a = ap.parse_args(argv)
+-    folder = ip.OUT_DIR
++    folder = a.in_dir or ip.OUT_DIR
+     if a.out_dir:
+         ip.set_out_dir(a.out_dir)
+     os.makedirs(ip.LOG_DIR, exist_ok=True)

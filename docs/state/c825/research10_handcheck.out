@@ -1,0 +1,22 @@
+MATCH gas latest bcf 3834.0 3834.0
+MATCH gas year before bcf 3913.0 3913.0
+MATCH gas five-year avg bcf 3707.2 3707.2
+MATCH gas vs five-year pct 3.420371169615888 3.42
+MATCH crude NM change 185.0 185.0
+MATCH crude US change 224.0 224.0
+      (Texas change for the record: -72.0 kbbl/d; New Mexico 185.0 )
+MATCH crude top state SNM SNM
+MATCH nuclear this avg MW 8406.21119387755 8406.211
+MATCH nuclear prior avg MW 8877.116030612244 8877.116
+MATCH nuclear this worst MW 22174.962 22174.962
+MATCH nuclear this days 294 294
+MATCH carb latest auction 2026-11 2026-11
+MATCH carb year-before auction (four quarters back) 2025-11 2025-11
+MATCH carb latest USD/t 32.88 32.88
+MATCH carb year-before USD/t 28.32 28.32
+MATCH carb sold pct 100.0 100.0
+MATCH dc later 12 months USD 63043000000.0 63043000000.0
+MATCH dc earlier 12 months USD 45532000000.0 45532000000.0
+MATCH dc 2025 USD 49737000000.0 49737000000.0
+MATCH dc 2014 USD 1797000000.0 1797000000.0
+20 of 20 match
