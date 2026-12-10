@@ -350,3 +350,7 @@ EIA, "Carbon Dioxide Emissions Coefficients" (https://www.eia.gov/environment/em
 ### One word left over from three records (chain 830, 10 December 2026, 11:29 UTC): no row
 
 `wip/c820-gateC` at `f6f19da25`: `docs/methods/decision_record.md` line 24 still opens "**Three worked records**, built from real rows ..." while the list under "The worked records" now has four, and the page says "The four worked records" (`site/app/internal/decisions/page.tsx` line 32; its comment on line 10 also says three). The note is the one a reviewer is sent to from the page.
+
+### Your gate branch with window 2's row 60 merged in, tried on the laptop (chain 830, 10 December 2026, 11:32 UTC): no conflict, 193 tests pass
+
+`wip/c820-gateC` (`f6f19da25`) with `wip/c825` (`e7aad0fcb`, the head of window 2's row 60) and main merged in locally (never pushed): no conflict. Fourteen test files at 11:31 UTC (`test_session5171.py`, `408`, `5160`, `15210_research`, `15201_thesis`, `15006`, `15007`, `263`, `15001`, `15003`, `15004`, `15005`, `182`, `182_flow`): 193 passed, 1 skipped, exit 0. 147 local imports of the 24 changed site files resolve. Neither branch changes a file `scripts/scv_freeze.py files` lists. Not the whole suite and not a build: both are yours.
