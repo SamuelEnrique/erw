@@ -328,7 +328,7 @@ TITLE_WORDS = {
     ("ercot_large_load_status", "new_submissions_mw"): "large-load requests newly submitted to ERCOT, MW",
     ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
     # run 148211: "Time adjusted capacity, nuclear, all rose in 2025"
-    ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation, averaged over the year's months",
+    ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation (the year's monthly average)",
     ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
 }
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
@@ -338,10 +338,10 @@ TITLE_WORDS = {
 EVENT_SERIES = [
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_mwt_cumulative", "unit": "MWt", "freq": "P1Y",
-     "title": "power uprates the NRC has approved, megawatts thermal added in total by each year's end, United States"},
+     "title": "megawatts thermal of power uprates the NRC has approved in total, United States"},
     {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative", "source": "ERW", "table": "nrc_license_actions",
      "entity": "nrc_uprates:US", "variable": "approved_count_cumulative", "unit": "count", "freq": "P1Y",
-     "title": "power uprates the NRC has approved, in total by each year's end, United States"},
+     "title": "power uprates the NRC has approved in total, United States"},
 ]
 EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
 
@@ -477,7 +477,7 @@ def one_chart_a_measure(picks, by_id, log=None):
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
-    own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable))
+    own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable)) or next((e["title"] for e in EVENT_SERIES if (e["table"], e["entity"], e["variable"]) == (table, entity, variable)), None)
     if not words and own:
         return own      # the words name the place already
     what = words or variable.replace("_", " ")

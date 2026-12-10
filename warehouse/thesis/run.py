@@ -1984,6 +1984,24 @@ def count_changes(text, s, log=None, where=""):
     last = next((v for _, v in reversed(s["points"]) if v is not None), None)
     if last is None:
         return text
+
+    # chain 825 (run 74ecd0: "98,408 MW, which is 98,023 MW more than in 2024"): a difference written as the other year's
+    # own value is written again as the series' own difference from that value
+    def diff(m):
+        said, year = float(m.group(1).replace(",", "")), m.group(4)
+        then = pts.get(year)
+        if then is None or abs(said - then) > max(0.5, 0.0005 * abs(then)) or abs(said - abs(last - then)) <= max(0.5, 0.0005 * abs(then)):
+            return m.group(0)
+        d = last - then
+        if abs(d) <= 1e-9 * max(1.0, abs(then)):
+            new = f"the same as the {m.group(1)}{m.group(2) or ''} of {year}"
+        else:
+            nd = f"{abs(d):,.0f}" if abs(d) >= 100 else plain_num(round(abs(d), 1))
+            new = f"{nd}{m.group(2) or ''} {'more' if d > 0 else 'less'} than the {m.group(1)}{m.group(2) or ''} of {year}"
+        if log:
+            log(f"    {where}: a difference was written as {year}'s own value; written again: {new!r}")
+        return new
+    text = re.sub(r"\b([\d,]+(?:\.\d+)?)((?: [A-Za-z]+){0,2})? (more|less|fewer|higher|lower) than (?:in|at the end of|the [\w ]+ of) (\d{4})\b", diff, text)
     if clean(s.get("unit", "")).lower() not in _COUNT_UNITS or abs(last) >= 10000:
         # a measure's percent change from a year's value the series holds is the series' own change (run b8277f kept "up
         # 0.9% from 99,220 MW in 2025" after its 2026 value was read again as 99,286): written again from the series
@@ -2025,7 +2043,7 @@ _DOWN = re.compile(r"\b(?:fall(?:s|ing)?|fell|declin(?:e|es|ing|ed)|drop(?:s|pin
 
 _REACH = re.compile(r"\b(?:of all|than (?:any|all|every)|among all|all (?:other )?(?:power |energy )?sources|top of|highest of any|"
                     r"thanks to|driven by|because|as a result|have added|has added|added by|lifted by|pushed by|led by|"
-                    r"keeps? adding|(?:are|is) adding|points? to|signals?|set to|poised|on track|will\b|"
+                    r"keeps? adding|(?:are|is) adding|points? to|signals?|set to|poised|on track|will\b|would\b|could\b|planned|expected|"
                     r"while \w+ (?:help|keep|lift|drive|add)\w*|help(?:s|ed|ing)? (?:the )?(?:fleet|grid|market|industry|sector)|"
                     r"as \w+ (?:approach|near|loom|arrive|come)\w*|despite|after years)\b", re.I)
 
@@ -2407,6 +2425,21 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         date, investors = tb.capital_checked(r, x, log)
         if re.search(r"\d", x.get("amount") or ""):      # session 14500: a source of the run that holds the amount joins the row's sources
             only_confirmed(r, f"{x['amount']} {x['currency']}", ids, log, f"capital {x['company']} amount")
+        if tb.amount_in_currency(r, x, lambda *_: None) == "not disclosed":
+            # chain 825 (run 74ecd0 lost Constellation's USD 5 billion commitment from Capital while its twelve months
+            # cited a page that writes it): another page of the run that names the company and writes the amount beside
+            # its currency joins the row's sources
+            head = next((w for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", x.get("company") or "") if w.lower() not in _GENERAL_WORDS), "")
+            for src in r.sources.values():
+                if not head or src["id"] in ids or not src.get("cited") or not tb.established(src.get("url")):
+                    continue
+                if not re.search(rf"\b{re.escape(head)}\b", " ".join(src["cited"] + [src.get("title") or ""]), re.I):
+                    continue
+                if tb.amount_in_currency(r, dict(x, sources=[src["id"]]), lambda *_: None) != "not disclosed":
+                    ids.append(src["id"])
+                    x = dict(x, sources=ids)
+                    log(f"    capital {x['company']}: its amount stands beside its currency in {src['id']}, added to its sources")
+                    break
         x["amount"] = tb.amount_in_currency(r, x, log)      # session 12410 (T13): an amount its source writes in the currency
         date = date_as_sourced(r, x["date"], ids)      # session 14500: the date at the precision a cited passage writes it
         # the company and the round's name in the source's words: a remark of the writer's about its notes is taken out,
@@ -2799,6 +2832,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         changed.append({"date": row["date"], "text": {"text": text_, "sources": row["sources"]}})
         named_ += " " + text_.lower()
         log(f"    last twelve months: the Capital row of {row['company']} ({row['date']}) is listed: {text_[:100]!r}")
+    # chain 825 (runs 898a0e and 74ecd0: "Vistra announced 20-year power purchase agreements."): an agreement whose buyer or
+    # seller was cut from its sentence says nothing a reader can use, and is left out
+    for e in [e for e in changed if re.search(r"\b(?:agreements?|contracts?|deals?)\.?$", e["text"]["text"].strip()) and " with " not in e["text"]["text"]]:
+        log(f"    last twelve months: an agreement with no other party named is left out: {e['text']['text'][:100]!r}")
+    changed[:] = [e for e in changed if not (re.search(r"\b(?:agreements?|contracts?|deals?)\.?$", e["text"]["text"].strip()) and " with " not in e["text"]["text"])]
     changed.sort(key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
