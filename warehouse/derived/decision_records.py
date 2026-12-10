@@ -60,7 +60,7 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
     tz = pb.TZ["ercot"]
     dur = BATTERY["dur"]
     z = lambda: {mo: 0.0 for mo in months_window}  # noqa: E731
-    rev, days, dc, kg_d, kg_c, out_days = z(), z(), z(), z(), z(), []
+    rev, days, dc, kg_d, kg_c, out_days, by_day = z(), z(), z(), z(), z(), [], {}
     a = pd.Timestamp(months_window[0] + "-01")
     b = pd.Timestamp(months_window[-1] + "-01") + pd.offsets.MonthBegin(1) - pd.Timedelta(days=1)
     for ts in pd.date_range(a, b, freq="D"):
@@ -86,8 +86,12 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
             continue
         i0 = np.where(np.isnan(inten), 0.0, inten)
         dc[mo] += 1
-        kg_d[mo] += float(dis @ i0)
-        kg_c[mo] += float(ch @ i0)
+        kd, kc, left, kl = bc.day_kg(ch, dis, i0, bs.RTE)
+        kg_d[mo] += kd
+        kg_c[mo] += kc - kl
+        # session 15005 (the laptop's row FW10): each held day's own figures, so that the record sums both options over
+        # the days held at both: [kg discharged, kg charged and used, MWh charged, MWh discharged, MWh left at the day's end]
+        by_day[day] = [kd, kc - kl, float(ch.sum()), float(dis.sum()), left]
     if check is not None:
         bad = [f"{mo}: {rev[mo]:.4f} here, {check[mo]['revenue_total_usd_per_mw']} in {bs.NAME}" for mo in months_window
                if abs(rev[mo] - check[mo]["revenue_total_usd_per_mw"]) > TOL or days[mo] != check[mo]["days_held"]]
@@ -97,7 +101,16 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
     return dict(hub=hub, months=months_window, days=[int(days[mo]) for mo in months_window], revenue_usd_per_mw=r4(rev),
                 revenue_usd_per_mw_year=round(sum(rev.values()), 4), days_carbon=int(sum(dc.values())), days_out_list=out_days,
                 t_avoided_per_mw=round((sum(kg_d.values()) - sum(kg_c.values())) / 1000, 4),
-                t_discharged_per_mw=round(sum(kg_d.values()) / 1000, 4), t_charged_per_mw=round(sum(kg_c.values()) / 1000, 4))
+                t_discharged_per_mw=round(sum(kg_d.values()) / 1000, 4), t_charged_per_mw=round(sum(kg_c.values()) / 1000, 4),
+                by_day=by_day)
+
+
+def over_days(got, keep):
+    """One option's CO2 over the days `keep` alone (the days held at both options): per MW, rounded for the file."""
+    rows = [got["by_day"][d] for d in sorted(keep)]
+    s = [sum(r[i] for r in rows) for i in range(5)]
+    return dict(t_avoided_per_mw=round((s[0] - s[1]) / 1000, 4), t_discharged_per_mw=round(s[0] / 1000, 4), t_charged_per_mw=round(s[1] / 1000, 4),
+                mwh_charged_per_mw=round(s[2], 4), mwh_discharged_per_mw=round(s[3], 4), mwh_left_per_mw=round(s[4], 4), days_carbon=len(rows))
 
 
 def record_battery(in_dir, ci_dir, log):
@@ -126,17 +139,33 @@ def record_battery(in_dir, ci_dir, log):
                 out.append(got)
     finally:
         pb.MAIN["ercot"] = main
+    # the tons of both options over the days held at both (FW10); the dollars stay over every day solved
+    both = set(out[0]["by_day"]) & set(out[1]["by_day"])
+    left_out = sorted(set(out[0]["days_out_list"]) | set(out[1]["days_out_list"]))
+    for got in out:
+        got["t_avoided_per_mw_own_days"], got["days_carbon_own"] = got["t_avoided_per_mw"], got["days_carbon"]
+        got.update(over_days(got, both))
+        got["days_out_list"] = left_out
+        del got["by_day"]
+        log(f"  battery at {got['hub']}, over the {len(both)} days held at both: {got['t_avoided_per_mw']} t CO2 avoided per MW; "
+            f"{got['mwh_left_per_mw']} MWh per MW left at the days' ends")
     return dict(kind="battery", question="Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?",
                 grid="ercot", mw=BATTERY["mw"], hours=BATTERY["dur"], strategy=BATTERY["strat"], rte=round(bs.RTE * 100), cycles=1,
                 check=f"the same run at {main} reproduces {bs.NAME} month by month (to USD {TOL} per MW)",
                 options=out, tables=sorted(tables | {m["as_table"], bs.NAME, bc.CI_TABLE}))
 
 
-def month_intensity(ci_dir, entity, behind, first="2024-01"):
+def month_intensity(ci_dir, entity, behind, first="2024-01", both=None):
     """{month: [sum of kg per MWh over the hours held, hours held, hours in the month, [local days with an hour
-    missing]]} of one balancing authority, by month of local standard time (`behind` hours behind UTC), the months of
-    the datacenter page's year files (site/lib/datacenter.ts: hour 0 of a year is 1 January 00:00 local standard time)."""
+    missing], sum over the hours held at both grids, hours held at both]} of one balancing authority, by month of local
+    standard time (`behind` hours behind UTC), the months of the datacenter page's year files (site/lib/datacenter.ts:
+    hour 0 of a year is 1 January 00:00 local standard time). `both`: the UTC hours both balancing authorities hold
+    (session 15005, the laptop's row FW10: the two options' tons over the same hours)."""
     s = bc.read_intensity(ci_dir, entity)
+    if both is not None:
+        sb = s[s.index.isin(both)]
+        lb = sb.copy()
+        lb.index = (sb.index - pd.Timedelta(hours=behind)).tz_localize(None)
     local = s.copy()
     local.index = (s.index - pd.Timedelta(hours=behind)).tz_localize(None)
     a0 = pd.Timestamp(first + "-01")
@@ -147,7 +176,11 @@ def month_intensity(ci_dir, entity, behind, first="2024-01"):
         hrs = pd.date_range(a, b, freq="h", inclusive="left")
         v = local.reindex(hrs)
         miss = sorted({h.strftime("%Y-%m-%d") for h in hrs[v.isna().values]})
-        out[a.strftime("%Y-%m")] = [round(float(v.sum()), 4), int(v.notna().sum()), len(hrs), miss]
+        row = [round(float(v.sum()), 4), int(v.notna().sum()), len(hrs), miss]
+        if both is not None:
+            vb = lb.reindex(hrs)
+            row += [round(float(vb.sum()), 4), int(vb.notna().sum())]
+        out[a.strftime("%Y-%m")] = row
     return out
 
 
@@ -155,7 +188,10 @@ LOCAL_BEHIND = {"ercot": 6, "caiso": 8, "spp": 6}  # std_hours_behind_utc of sit
 
 
 def record_load(ci_dir, log):
-    by = {g: month_intensity(ci_dir, e, LOCAL_BEHIND[g]) for g, e in LOAD_BAS.items()}
+    # the two grids of the record (ERCOT and CAISO) over the hours both hold; SPP keeps its own hours
+    pair = [bc.read_intensity(ci_dir, LOAD_BAS[g]).index for g in ("ercot", "caiso")]
+    both = pair[0].intersection(pair[1])
+    by = {g: month_intensity(ci_dir, e, LOCAL_BEHIND[g], both=both if g in ("ercot", "caiso") else None) for g, e in LOAD_BAS.items()}
     for g, v in by.items():
         log(f"  intensity by month, {g}: {len(v)} months, {min(v)} to {max(v)}; days with an hour missing "
             f"{sum(len(r[3]) for r in v.values())}")

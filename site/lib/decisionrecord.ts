@@ -33,6 +33,12 @@ export type DecisionRecord = {
   b: Option;
   tables: TableRead[];
   page?: string;          // the address the record was made from, internal view
+  // session 15005 (the laptop's rows FW14 and FW15): the span of each figure, drawn beside it ("over the life, 20
+  // years"; "over the twelve months"), and, for a record whose options share one dispatch, the words that say the tons
+  // could not differ (in place of "0 t", and the record left out of the tons in the count)
+  usdOver?: string;
+  tOver?: string;
+  tSame?: string;
 };
 
 export const STORE = "erw.decisions.v1";
@@ -74,20 +80,25 @@ const tWords = (v: number) => `${v.toLocaleString("en-US", { maximumFractionDigi
 export function citation(r: DecisionRecord): string {
   const side = (o: Option) => `${o.label} (${o.place}, ${o.mw.toLocaleString("en-US")} MW): ${o.usd === null ? "USD not held" : usdWords(o.usd)}, ${o.t === null ? "t CO2 not held" : tWords(o.t)}`;
   const du = difference(r.a.usd, r.b.usd), dt = difference(r.a.t, r.b.t);
-  return `ERW decision record "${r.question}" ${side(r.a)}; ${side(r.b)}; B less A: ${du === null ? "USD not held" : usdWords(du)}, ${dt === null ? "t CO2 not held" : tWords(dt)}. `
-    + `${r.period}; ${r.usdWords}; ${r.tWords}. Modeled under the record's assumptions, at average carbon rates. Tables: ${r.tables.map((t) => t.table).join(", ")}. `
+  const dtw = r.tSame ? r.tSame : dt === null ? "t CO2 not held" : tWords(dt);
+  return `ERW decision record "${r.question}" ${side(r.a)}; ${side(r.b)}; B less A: ${du === null ? "USD not held" : usdWords(du)}, ${dtw}. `
+    + `${r.period}; ${r.usdOver ? `dollars ${r.usdOver}, ` : ""}${r.usdWords}; ${r.tOver ? `tons ${r.tOver}, ` : ""}${r.tWords}. Modeled under the record's assumptions, at average carbon rates. Tables: ${r.tables.map((t) => t.table).join(", ")}. `
     + `Made ${r.made.slice(0, 16).replace("T", " ")} UTC. Method: ${METHOD}`;
 }
 
-export type Count = { records: number; mw: number; tDifference: number; tHeld: number };
-/** The page's count: records, the MW of both options of every record, and the tons between the options summed (the size
- * of each difference, whichever way it runs, over the records where both tons are held). Modeled; never savings. */
+export type Count = { records: number; mw: number; tByRecord: { id: string; question: string; t: number }[]; tSame: number };
+/** The page's count (session 15005, the laptop's row FW11): records; the MW of each record's project, option A's, summed
+ * (not both options, which counted every project twice); and B less A in tons record by record, never summed, since a
+ * battery's tons avoided and a load's tons caused are two different things. A record whose options share one dispatch
+ * (tSame) has no tons difference to show and is counted apart. Modeled; never savings. */
 export function countOf(rs: DecisionRecord[]): Count {
-  let mw = 0, t = 0, held = 0;
+  let mw = 0, same = 0;
+  const by: Count["tByRecord"] = [];
   for (const r of rs) {
-    mw += (r.a.mw || 0) + (r.b.mw || 0);
+    mw += r.a.mw || 0;
+    if (r.tSame) { same++; continue; }
     const d = difference(r.a.t, r.b.t);
-    if (d !== null) { t += Math.abs(d); held++; }
+    if (d !== null) by.push({ id: r.id, question: r.question, t: d });
   }
-  return { records: rs.length, mw, tDifference: t, tHeld: held };
+  return { records: rs.length, mw, tByRecord: by, tSame: same };
 }

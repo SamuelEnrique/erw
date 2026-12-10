@@ -19,4 +19,4 @@ for (const r of recs) {
   console.log(`  citation: ${R.citation(r)}`);
 }
 const c = R.countOf(recs);
-console.log(`\ncount: ${c.records} records, ${c.mw} MW, ${c.tDifference.toFixed(1)} t between the options over ${c.tHeld} records`);
+console.log(`\ncount: ${c.records} records, ${c.mw} MW (option A of each); B less A by record: ${c.tByRecord.map((x) => `${x.id} ${x.t.toFixed(1)} t`).join("; ")}; same dispatch: ${c.tSame}`);

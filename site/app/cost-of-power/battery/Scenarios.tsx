@@ -368,7 +368,7 @@ function StressRepeats({ peak }: { peak: Peak }) {
   );
 }
 
-export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; record?: { place: string; tables: TableRead[] } | null }) {
+export function Scenarios({ x, carbon = null, carbonOn = false, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; carbonOn?: boolean; record?: { place: string; tables: TableRead[] } | null }) {
   const { s, d, steps, size, scale, cols, peak } = useBlock(x);
   const [recorded, setRecorded] = useState<"" | "kept" | "failed">("");
   const { win, ws, ctx } = useBattery();
@@ -396,13 +396,16 @@ export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carb
       (c) => (c.r ? (c.r.toll === null ? { v: "no debt", raw: null } : { v: `USD ${num(c.r.toll)}`, raw: c.r.toll }) : none)),
     row("tail", "Merchant tail after the contract", `the years after the debt's term, for ${size}, at the hurdle rate, after the federal income tax`,
       (c) => (c.r ? { v: usd(c.r.tail.pv * scale), raw: c.r.tail.pv, note: c.r.tail.years > 0 ? `years ${c.r.tail.from} to ${c.r.tail.to}` : c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} years` : `0 years: the term and the life are both ${plain(c.y.life)} years` } : none)),
-    ...(carbon ? [row("co2", "CO2 avoided, last twelve months", `metric tons, for ${size}, at the grid's average rate in each hour; negative: added`,
+    // session 15005 (FW9): drawn whenever the internal view is on, so a grid the file holds no case for says so in its cells
+    ...(carbon || carbonOn ? [row("co2", "CO2 avoided, last twelve months", `metric tons, for ${size}, at the grid's average rate in each hour; negative: added`,
       (c) => {
         const at = c.p === "a" ? co2a : co2b;
-        if (!at.ok) return { v: "not held", raw: null, note: at.why };
+        if (!at.ok) return { v: "not held", raw: null, note: carbon ? at.why : "not built for this battery: the CO2 file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
         const out = at.cell.days_out_list;
         const days = at.cell.days_out ? `over ${at.cell.days_carbon} of ${at.cell.days_solved} days; left out, no intensity held: ${out.slice(0, 4).join(", ")}${out.length > 4 ? ` and ${out.length - 4} more` : ""}` : `over all ${at.cell.days_solved} days solved`;
-        const diff = c.p === "b" && co2a.ok ? `B less A: ${tons(at.t - co2a.t, true)} t; ` : "";
+        // session 15005 (FW14): A and B with one round trip and one cycle limit share one dispatch, so no difference to find
+        const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
+        const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2a.t, true)} t; `) : "";
         return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}${days}` };
       })] : []),
   ];
@@ -423,7 +426,7 @@ export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carb
       />
       {carbon ? (
         <p className="mt-2 text-xs text-muted" data-carbon-method="1">
-          CO2 method<Tip id="carbon-method" label="the CO2 method">Each hour of the modeled dispatch: energy discharged times the grid&apos;s carbon intensity in that hour, less energy charged times the intensity of the hour it charged ({carbon.intensity.table}, {carbon.intensity.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in each hour, not a marginal rate: the warehouse holds no marginal rates yet. A day on which the battery moves energy in an hour with no intensity is left out whole; nothing is scaled up for it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved.slice(0, 10)}.</Tip>
+          CO2 method<Tip id="carbon-method" label="the CO2 method">Each hour of the modeled dispatch: energy discharged times the grid&apos;s carbon intensity in that hour, less energy charged times the intensity of the hour it charged ({carbon.intensity.table}, {carbon.intensity.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in each hour, not a marginal rate: the warehouse holds no marginal rates yet. A day on which the battery moves energy in an hour with no intensity is left out whole; nothing is scaled up for it. Each day of the model starts empty, so the charge still stored at a day&apos;s end is left out of that day&apos;s charge, at the day&apos;s average charging rate: the battery did not use it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved.slice(0, 10)}.</Tip>
           {" "}<a href={CARBON_HOURS} download>the default case hour by hour, CSV</a>, with a <a href={CARBON_DO} download>Stata do-file</a> and its <a href={CARBON_PY} download>Python mirror</a>
         </p>
       ) : null}
@@ -448,6 +451,11 @@ export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carb
               tWords: "t CO2 avoided over the twelve months at the grid's average rate in each hour, not marginal",
               a: side(cols.a, co2a, "A"), b: side(cols.b, co2b, "B"), tables: record.tables,
               page: `${window.location.pathname}${window.location.search}`,
+              // session 15005 (FW15, FW14): each figure's span; and where A and B share round trip and cycles they share one
+              // dispatch, so their tons cannot differ: the record says so in place of "0 t"
+              usdOver: cols.a.y.life === cols.b.y.life ? `over the life, ${cols.a.y.life} years` : `over each scenario's life (A ${cols.a.y.life}, B ${cols.b.y.life} years)`,
+              tOver: "over the twelve months",
+              tSame: cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles ? "The same dispatch in A and B (round trip and cycles alike), so the same CO2: the scenarios differ in money only." : undefined,
             });
             setRecorded(ok ? "kept" : "failed");
           }} data-record-button="1">Record this comparison</button>

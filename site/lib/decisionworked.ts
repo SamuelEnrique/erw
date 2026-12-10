@@ -38,7 +38,7 @@ type WorkedFile = {
   tables: Record<string, Facts>;
   records: [
     { kind: "battery"; question: string; mw: number; hours: number; strategy: string; rte: number; cycles: number; check: string; options: BatteryOption[]; tables: string[] },
-    { kind: "load"; question: string; mw: number; intensity: { months: Record<string, Record<string, [number, number, number, string[]]>> }; tables: string[] },
+    { kind: "load"; question: string; mw: number; intensity: { months: Record<string, Record<string, [number, number, number, string[], number?, number?]>> }; tables: string[] },
     { kind: "flexible"; question: string; hub: string; months: [string, string]; hours_window: number; hours_curtailed: number; hours_kept: number; energy_mwh: number; rule: string; options: FlexOption[]; tables: string[] },
   ];
 };
@@ -87,7 +87,8 @@ function batteryRecord(): DecisionRecord {
       rows: [
         ["Revenue, the twelve months", `${money(o.revenue_usd_per_mw_year * r.mw)} over ${plural(days, "day", "days")} held`],
         ["After-tax cash to equity", res ? `year 1 ${money(res.years[0].equity * kw)} (with the bonus allowance's tax saving to a tax-paying owner), year 2 ${money(res.years[1].equity * kw)}; IRR ${res.irr === null ? "none" : `${res.irr.toFixed(2)} percent`}` : "not computed"],
-        ["CO2, days left out", o.days_out_list.length ? `${plural(o.days_out_list.length, "day", "days")} with a moved hour and no intensity: ${o.days_out_list.join(", ")}` : "none"],
+        // session 15005 (FW10): the tons of both options are over the same days, those held at both hubs
+        ["CO2, days counted", `the ${plural(o.days_carbon, "day", "days")} held at both hubs${o.days_out_list.length ? `; left out of both, ${plural(o.days_out_list.length, "day", "days")} on which either hub's battery moved energy in an hour with no intensity: ${o.days_out_list.join(", ")}` : ""}`],
       ],
     };
   };
@@ -96,7 +97,10 @@ function batteryRecord(): DecisionRecord {
     id: "worked-battery", made: WORKED.built, from: "worked", question: r.question,
     period: `${span2(x.months[0], x.months[x.months.length - 1])} (the battery tab's last twelve months)`,
     usdWords: `USD of after-tax net present value to equity over the life, at the tab's hurdle rate of ${defaultsOf(COSTS[2]).hurdle} percent, from these twelve months' revenue (the tab's model); year 1 alone carries the bonus allowance's deduction, so no single year stands for the life`,
-    tWords: "t CO2 avoided over the twelve months (discharge less charge, each hour at ERCO's average rate), not marginal",
+    tWords: "t CO2 avoided over the twelve months (discharge less charge, each hour at ERCO's average rate; the charge still stored at a day's end left out, as the model's next day starts empty), not marginal",
+    // session 15005 (FW13): the tab's other after-tax figures in one line, so a reader can set this record beside them
+    usdOver: `over the life, ${a.life} years; on the tab's after-tax panel: claim the credit, turned into cash by the owner's own tax, a tax-paying owner, bonus 100 percent, state rate 0 (the tab's headline NPV is with no credit)`,
+    tOver: "over the twelve months",
     a: opt(x, `A, ${x.hub}`), b: opt(y, `B, ${y.hub}`), tables: tablesOf(r.tables),
   };
 }
@@ -124,13 +128,15 @@ function loadRecord(): DecisionRecord {
     const inten = r.intensity.months[grid] ?? {};
     if (!ms) return { label, place: `${INDEX.grids[grid].name}, ${main}`, mw: r.mw, assumptions: [], usd: null, usdWhy: "no twelve complete months held", t: null, tWhy: "no twelve complete months held", months: [] };
     const sp = span(ms);
+    // session 15005 (FW10): the tons over the hours both grids hold (fields 4 and 5 of each month), so A and B are
+    // summed over the same hours; the hours either lacks are named
     let kg = 0, held = 0, due = 0;
     const miss: string[] = [];
     const lacking: string[] = [];
     for (const m of ms) {
       const v = inten[m.m];
-      if (!v) { lacking.push(m.m); continue; }
-      kg += v[0]; held += v[1]; due += v[2]; miss.push(...v[3]);
+      if (!v || v.length < 6) { lacking.push(m.m); continue; }
+      kg += v[4] ?? 0; held += v[5] ?? 0; due += v[2]; miss.push(...v[3]);
     }
     const months = ms.map((m) => m.m);
     return {
@@ -145,7 +151,7 @@ function loadRecord(): DecisionRecord {
       tWhy: lacking.length ? `no intensity held for ${lacking.join(", ")}` : undefined,
       rows: [
         ["Price per MWh", sp.flat === null ? "not held" : `USD ${sp.flat.toFixed(2)} (${plural(sp.held, "hour", "hours")} held of ${sp.due.toLocaleString("en-US")})`],
-        ["CO2, hours left out", lacking.length ? "the tons are not shown" : due - held ? `${plural(due - held, "hour", "hours")} with no intensity, on ${[...new Set(miss)].join(", ")}; the tons are over the ${held.toLocaleString("en-US")} hours held` : "none"],
+        ["CO2, hours counted", lacking.length ? "the tons are not shown" : due - held ? `the ${held.toLocaleString("en-US")} hours of ${due.toLocaleString("en-US")} held at both grids; this grid lacks an hour on ${[...new Set(miss)].join(", ")}` : `all ${due.toLocaleString("en-US")} hours`],
         ["Wait to connect", waitWords(grid)],
       ],
     };
@@ -158,6 +164,7 @@ function loadRecord(): DecisionRecord {
     period: same ? `${per(a)} (the last twelve months complete at both grids)` : `A: ${per(a)}; B: ${per(b)}`,
     usdWords: "USD paid for energy over the twelve months at the wholesale real-time price (the datacenter page's model)",
     tWords: "t CO2 over the twelve months at the balancing authority's hourly average rate, not marginal",
+    usdOver: "over the twelve months", tOver: "over the twelve months, the hours held at both grids",
     a, b, tables: tablesOf(r.tables),
   };
 }
@@ -175,6 +182,7 @@ function flexRecord(): DecisionRecord {
     period: `${span2(r.months[0], r.months[1])} (the months CAISO's curtailment is held by the hour)`,
     usdWords: `USD paid for the same ${r.energy_mwh.toLocaleString("en-US")} MWh over the period at the wholesale real-time price`,
     tWords: "t CO2 over the period at CISO's hourly average rate, not marginal",
+    usdOver: "over the period", tOver: "over the period",
     a: opt(f, "A, in curtailment hours", `${f.mw} MW in each of the ${plural(r.hours_curtailed, "hour", "hours")} CAISO curtailed at least ${f.mw} MWh of wind and solar (${plural(r.hours_kept, "hour", "hours")} with a price and an intensity held)`),
     b: opt(g, "B, flat", `the same energy evenly over every hour, ${g.mw.toFixed(2)} MW`),
     tables: tablesOf(r.tables),
