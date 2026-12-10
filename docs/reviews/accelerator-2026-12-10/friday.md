@@ -62,7 +62,9 @@ It opens with a decision. The grid map is not on it.
 - **The third table is headed "Credit sold at USD 1.0120 per dollar"** when the price is 0.92: the page's ten percent step goes past a dollar. Typing 0.90 instead gives a top step of 0.99; the figures above are then different (the credit's cash is 0.02 x 333 = USD 6.66 per kW lower, so NPV is about USD -413.36 per kW; read it on the day).
 - **Do not type past the ends.** A price above 1, a negative price, a state rate above 100 or a qualified investment above 100 are all taken and printed as results.
 
-**The likeliest question:** "Who checked the tax?" The method note, `docs/methods/battery_after_tax.md`, with each line's section of the statute; the page's own words: "Confirm the project's eligibility, its credit rate and its tax class with counsel before use." The year table lets him check one year by hand: year 1 income 80.40, fixed O&M 22.00, interest 17.76, depreciation 943.50, so taxable income -902.86 (it does).
+**The likeliest question:** "Who checked the tax?" The method note, `docs/methods/battery_after_tax.md`, with each line's section of the statute; the page's own words: "Confirm the project's eligibility, its credit rate and its tax class with counsel before use." The year table lets him check one year by hand: year 1 income 80.40, fixed O&M 22.00, interest 17.76, depreciation 943.50, so taxable income -902.86 (it does). Window 1 did exactly that tonight, as a lender would: fourteen lines of this project's year 0 and year 1 by hand beside the model, "every line agrees to the cent" (`docs/reviews/accelerator-2026-12-10/aftertax_read.md`, on window 1's branch `wip/c820e-decisions` until it lands).
+
+**The lender's follow-ups, from the same read (listed there, not modeled; know them before he asks):** the 2025 law's rules on prohibited foreign entities, which can take the whole credit; recapture within five years; the limit on interest deductions, which binds by a little in year 1; Texas's franchise tax and local property tax, which are not income taxes and are not in the state rate; and that with 100 percent bonus depreciation a standalone project never uses USD 458 per kW of its loss (the panel shows it: "Loss unused at the end USD 458.35").
 
 **Fallback:** if the panel shows "To compute: ..." it is waiting for one of the three inputs. If it will not compute, stay on step 1's NPV, which is after federal tax at 21 percent already.
 
@@ -84,7 +86,13 @@ Built by window 1 tonight, on `wip/c820d-carbon`; on the page only after it land
 
 ### 4. The decision, written down (3:15 to 4:00)
 
-Window 1's Decisions page: not pushed as of 09:20 UTC. The address, the click and the three worked records come from `docs/reviews/accelerator-2026-12-10/window1.md` when it exists; this step is filled in at the laptop's re-read at the end of the night.
+Window 1's Decisions page: no page pushed as of 09:32 UTC. Its branch `wip/c820e-decisions` holds the builder of three worked records and their file (`warehouse/derived/decision_records.py`, `site/data/decisions/worked.json`), read as code. The three questions, in the file's own words:
+
+1. "Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?" (two ERCOT hubs, West and Houston).
+2. "A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2."
+3. "A 50 MW flexible load in California: run only in the hours of curtailment, or take the same energy flat?"
+
+Each is a choice between two things with megawatts, a place and a carbon difference: the proposal's measurement, as a record. The first is the one to show: it continues steps 1 to 3 on the same page's model. The address, the click and the figures come from `docs/reviews/accelerator-2026-12-10/window1.md` when the page exists; this step is filled in at the laptop's re-read at the end of the night, and no figure of the records is written here before it has been seen on a build.
 
 **Fallback that exists today:** the battery tab's own A and B. In the "Financing" box press "Scenario B", set "Investment tax credit" to 30, and the table "Scenarios A and B" shows both columns with "What differs" under them. Read on the build with the credit set on one scenario: NPV USD -27.67 million with a 30 percent credit against USD -58.39 million without (USD -17.43 million at 40 percent, USD -7.19 million at 50). The address then carries the scenario and can be sent to someone.
 
