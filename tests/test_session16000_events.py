@@ -127,6 +127,9 @@ class Checks(unittest.TestCase):
                 "Series G funding.\nMore\nGuide to APAC data center expansion\n09 Dec 2026\nConfident but wrong\n08 Dec 2026")
         cited = ["Form Energy has raised $750 million in Series G funding"]
         self.assertEqual(EV.dateline(page), "2026-08-13")
+        # a day inside a sentence is no dateline: a caption's day before the true dateline, a directive's day on a slide
+        self.assertEqual(EV.dateline("A data center in San Jose, California, U.S., September 16, 2026. REUTERS/File Photo\nBy A Writer\nOctober 16, 2026 2 min read\nWASHINGTON"), "2026-10-16")
+        self.assertEqual(EV.dateline("Batch Zero update\nto address Governor Abbott's August 3, 2026 directive related to the interconnection"), "")
         # the search called the page 8 days old and its side column holds December's dates: the dateline's month stands
         self.assertEqual(EV.date_checked("2026-12", cited + [page], ["8 days ago"], TODAY, [page], cited=cited), "2026-08")
         self.assertEqual(EV.date_checked("2026-12-02", cited + [page], ["8 days ago"], TODAY, [page], cited=cited), "2026-08")

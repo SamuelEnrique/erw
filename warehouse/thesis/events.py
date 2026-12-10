@@ -213,7 +213,14 @@ _MON3 = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
 def dateline(text, head=1200):
     """The day a fetched page carries near its head (its dateline: "August 13, 2026" under the headline), as
     YYYY-MM-DD, else ""."""
-    m = re.search(rf"\b(?:({_MON3})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)|(\d{{1,2}})(?:st|nd|rd|th)? ({_MON3})[a-z]*\.?,? (20\d\d))\b", (text or "")[:head])
+    # a dateline stands alone on its line; a day inside a sentence (a photograph's caption, "the governor's August 3,
+    # 2026 directive" on a slide) is not one: the first form of this rule read both as datelines and moved two true dates
+    m = None
+    for line in (text or "")[:head].split("\n"):
+        m = re.fullmatch(rf"(?:(?:Published|Posted|Updated|Date)(?: on)?:? )?(?:({_MON3})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)|(\d{{1,2}})(?:st|nd|rd|th)? ({_MON3})[a-z]*\.?,? (20\d\d))"
+                         r"(?: \d+ min read)?", line.strip())
+        if m:
+            break
     if not m:
         return ""
     mon, d, y = (m.group(1), m.group(2), m.group(3)) if m.group(1) else (m.group(5), m.group(4), m.group(6))
@@ -730,6 +737,7 @@ def redate(store, pages_store, log, today=None):
         got = date_checked(e["date"], texts + [t[:6000] for t in whole], [s.get("page_age") or "" for s in srcs], today, whole, cited=texts)
         if got and got != e["date"] and not got.startswith(e["date"]) and not e["date"].startswith(got):
             log(f"  events: the date of a stored event read again on its page: {e['date']} -> {got}: {e['what'][:100]!r}")
+            e.setdefault("date_was", e["date"])      # the date it was first stored with, kept
             e["date"], changed = got, changed + 1
         elif not got:
             log(f"  events: today's date check does not find the date of a stored event on its page; it stays: {e['date']} {e['what'][:90]!r}")
