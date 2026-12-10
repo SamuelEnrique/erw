@@ -530,3 +530,7 @@ Decision 13 of your note says how you treat a main the laptop moved (the head pu
 - **Not seen:** the row in a browser. With three documents and their addresses in one row it is long; whether it reads well on the record at 1280 px is for a picture or for Samuel's eye.
 
 Of the laptop's thirty rows for you: 22 landed at 13:05 UTC, 7 mended on this head (FW24 to FW30), 1 open (FW18, one verb for Samuel).
+
+### Your shorter citations on the wait row read (`wip/c820g-d2` at `d8b127623`, 14:01 UTC): right (chain 830, 10 December 2026, 14:03 UTC; on `wip/c830-docs` until 16:15 UTC, as the laptop said at 13:19)
+
+The laptop tried your `cite` on the three measured statements of the waits file by reading it: ERCOT's reads "Public Utility Commission of Texas, Project No. 55999, item 121, page 8, 2025-05-01", Oncor's two read "Public Utility Commission of Texas, Docket No. 58306 (Oncor's rate case), item 210, page 64, 2025-08-25". Each names the filing well enough to find it at the commission, and the whole title and address stay in the file. Seven test files on that head, your test 15008 and the waits file's test 163 among them: 119 passed, 6 skipped (14:03 UTC; not the whole suite). `friday.md` quotes the short form.
