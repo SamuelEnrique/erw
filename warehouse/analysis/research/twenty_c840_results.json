@@ -30,7 +30,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -62,7 +62,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -85,7 +85,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of regular gasoline in the latest week reported?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -115,7 +115,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "seconds": 0.9
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -137,7 +137,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -169,7 +169,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which countries sent the most crude oil to the United States in the latest month held?",
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -190,7 +190,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the WTI crude oil spot price on the latest day held?",
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -213,7 +213,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of diesel in the latest week reported?",
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -238,7 +238,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which state's crude oil production grew most over the last year?",
-   "seconds": 1.3
+   "seconds": 0.9
   },
   {
    "outcome": "refused",
@@ -284,7 +284,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US wind turbines generate in 2025?",
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -318,7 +318,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of US electricity generation came from natural gas in 2025?",
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -338,7 +338,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 1.9
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -372,7 +372,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Texas generate from solar in the latest month held?",
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -392,7 +392,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
-   "seconds": 1.1
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -412,7 +412,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 2.2
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -430,7 +430,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 13.2
+   "seconds": 9.1
   },
   {
    "outcome": "answered",
@@ -466,7 +466,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "Which fuel generated the most electricity in California in 2025?",
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -500,7 +500,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "outcome": "refused",

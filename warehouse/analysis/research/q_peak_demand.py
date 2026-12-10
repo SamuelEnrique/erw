@@ -1,11 +1,11 @@
-"""Research answer: a grid's highest hourly demand in a whole year, and its hour.
+"""Research answer: a grid's highest hourly demand in a year, and its day.
 
 Chain 840 (part D2, the twenty's p07). EIA's Hourly Electric Grid Monitor (Form EIA-930), as the warehouse holds it
 (eia930_ba_demand_hourly): each balancing authority's demand, MW over the hour (EIA's adjusted value), each hour. The
 question names the grid: ERCOT (EIA's ERCO), CAISO (CISO) or the Southwest Power Pool (SWPP). The year is the one it names,
-or the latest whole year held, which the card says; a year's hours are those of the grid's local standard time (ERCOT and
-SPP UTC-6, CAISO UTC-8), and the year is answered only when every one of its hours is held, so that no hour the table lacks
-could hold a higher figure. The hour of the peak is also given in local clock time. These are EIA's figures; the grid
+or the latest year held, which the card says; a year's hours are those of the grid's local standard time (ERCOT and
+SPP UTC-6, CAISO UTC-8), and a year is answered only when at least 99 percent of its hours are held; when some are not, the
+card says it is the highest of the hours held and names the days lacking hours. The day of the peak is given in local time. These are EIA's figures; the grid
 operator's own peak can differ slightly (CAISO's is in caiso_area_load_hourly).
 """
 
@@ -18,7 +18,7 @@ from research_common import NoData, callout, do_file, fmt, header_retrieved, rea
 
 NAME = "peak_demand_year"
 TITLE = "THE YEAR'S HIGHEST HOURLY DEMAND"
-ASKS = "What was the highest hourly demand on ERCOT, CAISO or the Southwest Power Pool in a whole year, and on which day?"
+ASKS = "What was the highest hourly demand on ERCOT, CAISO or the Southwest Power Pool in a year, and on which day?"
 MATCH = [("demand", "load"), ("highest", "peak", "maximum", "record", "most")]
 AVOID = ("large load", "large-load", "data center", "datacenter", "flat", "forecast", "growth", "grew", "weather", "batter", "curtail", "price")
 PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
@@ -54,21 +54,24 @@ def compute(in_dir=None, question=None):
     t = pd.to_datetime(d["ts_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True)
     d = d.assign(local=(t + pd.Timedelta(hours=off)).dt.tz_localize(None), utc=t)
     d["year"] = d["local"].dt.year.astype(str)
-    full = {}
+    # chain 840 (D2, the sixty's d05): a year is answered when at least 99 percent of its hours are held; the card then says it
+    # is the highest of the hours held and names the days the table lacks hours of. Fewer: not answered
+    need, held = {}, {}
     for y, g in d.groupby("year"):
-        need = len(pd.date_range(f"{y}-01-01", f"{int(y) + 1}-01-01", freq="h", inclusive="left"))
-        full[y] = g["local"].nunique() == need
-    whole = sorted(y for y, ok in full.items() if ok)
+        need[y] = pd.date_range(f"{y}-01-01", f"{int(y) + 1}-01-01", freq="h", inclusive="left")
+        held[y] = g["local"].nunique()
+    near = sorted(y for y in held if held[y] >= 0.99 * len(need[y]))
     if year is not None:
-        if not full.get(year):
-            got = int((d["year"] == year).sum())
-            raise NoData(f"the table does not hold every hour of {year} for {name} ({got} rows)")
+        if year not in near:
+            raise NoData(f"the table holds {held.get(year, 0):,} of the hours of {year} for {name}, under 99 percent")
         kind = "the year named"
     else:
-        if not whole:
-            raise NoData(f"the table holds no whole year for {name}")
-        year, kind = whole[-1], "no year was named: the latest whole year held"
+        past = [y for y in near if int(y) < pd.Timestamp.now(tz="UTC").year]      # a year not yet over is answered only when named
+        if not past:
+            raise NoData(f"the table holds no past year for {name} with 99 percent of its hours")
+        year, kind = past[-1], "no year was named: the latest past year held"
     g = d[d["year"] == year].copy()
+    lacking = sorted({h.strftime("%d %B").lstrip("0") for h in need[year].difference(pd.DatetimeIndex(g["local"].unique()))})
     g["mw"] = g["value"].astype(float)
     top = g.loc[g["mw"].idxmax()]
     month = g.assign(m=g["local"].dt.strftime("%Y-%m")).groupby("m")["mw"].max()
@@ -79,6 +82,7 @@ def compute(in_dir=None, question=None):
     # (caiso_area_load_hourly) differ by about one hour, not yet reconciled, so the card does not name a local hour
     clock = top["utc"].tz_convert(tz).strftime("%d %B %Y").lstrip("0")
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "ba": ba, "name": name, "year": year, "kind": kind, "clock": clock,
+                  "hours_in_year": len(need[year]), "lacking": lacking,
                   "asks": f"What was the highest hourly demand on {name} in {year}, and on which day? ({kind})"}
 
 
@@ -90,9 +94,14 @@ def numbers(rows):
 
 
 def card(rows, meta, n):
-    sub = f"In {meta['year']}, demand on {meta['name']} peaked at {fmt(n['peak_mw'], 0)} MW over an hour, on {meta['clock']} (local time)"
-    why = (f"EIA-930's hourly demand for {meta['ba']}, EIA's code for {meta['name']}'s balancing authority (EIA's adjusted value), over all "
-           f"{fmt(n['hours_held'], 0)} hours of {meta['year']} in local standard time ({meta['kind']}); EIA-930's hour is the one beginning "
+    whole = n["hours_held"] == meta["hours_in_year"]
+    sub = (f"In {meta['year']}, demand on {meta['name']} peaked at {fmt(n['peak_mw'], 0)} MW over an hour, on {meta['clock']} (local time)" if whole else
+           f"In {meta['year']}, the highest hourly demand on {meta['name']} among the {fmt(n['hours_held'], 0)} of {fmt(meta['hours_in_year'], 0)} hours "
+           f"held was {fmt(n['peak_mw'], 0)} MW, on {meta['clock']} (local time)")
+    gap = "" if whole else (f" The table lacks {meta['hours_in_year'] - n['hours_held']} hours of {meta['year']}, on "
+                            f"{', '.join(meta['lacking'][:8])}{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
+    why = (f"EIA-930's hourly demand for {meta['ba']}, EIA's code for {meta['name']}'s balancing authority (EIA's adjusted value), over the "
+           f"{fmt(n['hours_held'], 0)} hours of {meta['year']} held, in local standard time ({meta['kind']}).{gap} EIA-930's hour is the one beginning "
            f"{n['peak_hour_utc'][:13].replace('T', ' ')}:00 UTC. The operator's own figures can differ, by some megawatts and, around a peak, "
            "by an hour" + (" (CAISO's own load table, caiso_area_load_hourly, puts its 2025 peak an hour earlier)" if meta["ba"] == "CISO" else "")
            + "; the ERW has not reconciled the two.")

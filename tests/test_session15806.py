@@ -242,6 +242,16 @@ class Peak(unittest.TestCase):
             self.assertNotIn("local time,", c["subtitle"])      # the day, not an hour (the two tables' hours differ around a peak)
             c = engine.answer("What was CAISO's highest hourly demand in 2024?", in_dir=d, checks=False, log=lambda *a: None)
             self.assertEqual(c["id"], "research_refusal")
+        with tempfile.TemporaryDirectory() as d:      # 24 hours of one day missing: answered as the highest of the hours held, the day named
+            with open(os.path.join(d, "eia930_ba_demand_hourly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T200640Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,source,ba\n")
+                for (e, v, _, val, u), t in zip(rows, hours):
+                    if not ("2025-12-05 08:00" <= t.strftime("%Y-%m-%d %H:%M") < "2025-12-06 08:00"):
+                        f.write(f"{e},{v},{t.strftime('%Y-%m-%dT%H:00:00Z')},{val},{u},PT1H,eia,ciso\n")
+            c = engine.answer("What was CAISO's highest hourly demand in 2025, in MW?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["hours_held"], 8736)
+            self.assertIn("among the 8,736 of 8,760 hours held", c["subtitle"])
+            self.assertIn("on 5 December", c["why"])
 
 
 class Battery(unittest.TestCase):
