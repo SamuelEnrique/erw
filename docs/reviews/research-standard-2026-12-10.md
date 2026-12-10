@@ -32,7 +32,7 @@ Then three strangers get the sentence alone. One "no" kills it.
 
 **Next posts, proposed.** Tomorrow: diesel. 15 Dec: West Texas. 18 Dec: the $52 tank for the drive home. 22 Dec: Christmas keeps its evening peak, the sequel to Thanksgiving. 28 Dec: the map. January: no coal unit retired in 2026; Texas on wind and sun one hour in four. Only the first two survived the readers; the rest are marked with what the readers did.
 
-**The map, now against a year ago.** Three measures: what a household pays, by state (my pick: every reader finds their own state, and only two states fell; tested, the outsider stopped to "look for Ohio on the map"); how much electricity each area used; what was built in each state.
+**The map, now against a year ago.** Three measures: what a household pays, by state (my pick: every reader finds their own state, and only two states fell; tested, the outsider stopped to "look for Ohio on the map"); how much electricity each area used; what was built in each state. A first cut of the pick is built, as tiles and not as an outline map, and passes the check in both shapes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x.mp4
 
 ## The same, with the detail
 
@@ -76,11 +76,11 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 | Tue 15 Dec | West Texas: free power for 38 days' worth of hours while Houston paid | Survived as first worded. A mended wording ("power plants were paid nothing, or had to pay") was tested in a third round and did worse: the engineer and the outsider scrolled past. The first sentence stands. Film built, one bar a year: the square passes the check, the Reels shape fails it |
 | Fri 18 Dec, the drive home | A tank costs $52 this Christmas, $8 more than last | Outsider only. A household post; the trade scrolls past. EIA's 14 December week will move the figure |
 | Tue 22 Dec | Thanksgiving moved the peak to late morning. Christmas does not: 7 or 8 pm in seven of eight years | Outsider only, the same pattern as your Thanksgiving post got as a control. The sequel to a post that worked |
-| Mon 28 Dec | **The map**: the US now against a year ago (three choices below) | To build; no map template exists yet |
+| Mon 28 Dec | **The map**: the US now against a year ago (three choices below) | A first cut of choice A is built as a map of tiles, one a state; both shapes pass the check. As a finding the map lost two readers of three |
 | First week of January | No coal unit retired in 2026; nine were still listed to close by 31 December | Both professionals stopped; the outsider did not. Wait for the year to end, and word it as of EIA's newest inventory |
 | First week of January | In 2026 Texas got most of its power from wind and sun in more than one hour of every four | Engineer and outsider stopped; the investor tripped on "the equivalent of 90 days". The one-in-four wording is untested, and the full year has to be counted first (2,162 of 8,016 hours to 30 November) |
 
-**The map: three choices of what it measures, and my pick.**
+**The map: three choices of what it measures, and my pick.** A first cut of the pick: square https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x.mp4 , Reels https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_ig.mp4 , desktop `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-28\state_prices\`.
 
 - A. **What a household pays for electricity, by state, against a year ago** (all 50 states and DC; only Connecticut and Nevada fell, DC rose 18%). **My pick.** As a sentence it lost the outsider for one reason, in her words: "I'd look for Ohio, not find it." A map is the form in which every reader finds their own state, and the unit is cents on a bill. Tested as a map post in a third round: the outsider stopped ("I'd look for Ohio on the map to see how much mine went up"); the investor did not ("fifty numbers on a phone map are unreadable"); the engineer did not ("with inflation nearly every state rises"), "though I might glance at the map for my own". So: colour first, few numbers, the reader's state easy to find, and the rise said against inflation if a price index can be licensed.
 - B. How much electricity each grid area or state used, against a year ago (43 areas held cleanly, or 51 states; 34 of 43 areas grew, Nevada's and Arizona's largest utilities by 8%). All three readers said no to the sentence: weather is not removed, and "grid area" lost the outsider.
@@ -206,6 +206,24 @@ FAIL west_texas_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 27%  front load 13%
 With the bottom tenth of the Reels frame left out (`--safe-bottom 0.1`, the band the app's caption covers) the same film reads 19% empty and passes. As the rule is written it fails, and it is not offered for Reels (ruling 6).
 
 Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title says the finding, a large "3 days" stands beside "of hours when West Texas power cost nothing or less, and Houston's did not" and "January to November 2015", and the axis (0 to 40, the years 2015 to 2026 with 2026 in red) holds one low bar. Then a bar rises every six tenths of a second with its figure above it and the large number follows: 6, 14 (0.9 s), 18 (1.8 s), 12 (2.7 s), 23, 22 (3.6 s), 38 for 2022 (4.5 s), 24, 31 (5.4 s), 20 (6.3 s). At 7.2 the last bar is up, in red, marked "38 days", and the large number is red too. At 8.1 the source fades in; 9.0 and 9.9 hold. What a stranger may miss: that "days" means days' worth of hours and not calendar days (the words beside the number say it, in small type), and why Houston "still paid".
+
+## A first cut of the map
+
+Not asked for as a film; the prompt asked for three choices and a pick. Built so that the pick can be judged by eye and not by description.
+
+- What it shows: for each of the 50 states and Washington DC, the average price of electricity to households, the mean of the twelve monthly prices from October 2025 to September 2026 against the mean of the twelve before (EIA, by the ERW table `eia_retail_electricity_prices`, residential sector). 48 states rose; Connecticut fell 9.0% and Nevada 0.6%; Washington DC rose most, 18.4%; the United States 6.0%; Ohio 11.6%.
+- Two counts of every figure: the answering subagent's list of 10 December and the builder's own reading of the rows (`docs/research/motion/posts/2026-12-28/scripts/build_state_prices.py`, which stops if any state differs by more than 0.01 points). The yearly table is `docs/research/motion/posts/2026-12-28/data/state_household_prices.csv`.
+- A map of tiles, not of outlines: one equal tile a state, roughly where it lies, so Rhode Island reads as easily as Texas and each tile holds its own figure. No outline file was fetched.
+- Motion is the data: the tiles fill from the state that fell most to the one that rose most, one every 0.14 seconds for seven seconds, and the large figure names the state being filled; the map ends on the United States.
+
+```
+PASS state_prices_x.mp4  idle 0.5 s  final hold 1.5 s  empty 12%  front load 20%
+PASS state_prices_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 24%  front load 20%
+```
+
+Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title ("Household electricity costs more than a year ago in 48 of 50 states"), every state's empty tile with its two letters, both keys, and the first tile filling blue: "-9.0% Connecticut", over "what households pay for electricity: the 12 months to September 2026 against the 12 months before". At 0.9 the large figure is already red, "+3.2% Florida", and eight tiles are filled, pale. At 1.8 "+4.3% California"; 2.7 "+5.4% South Carolina"; 3.6 "+6.1% Kentucky", half the map filled; 4.5 "+7.8% Mississippi"; 5.4 "+10.1% Maine", the tiles now dark; 6.3 "+11.4% Virginia". At 7.2 every tile is filled, the figure reads "+6.0% United States" and "Washington DC rose most: +18.4%" stands beside its tile. At 8.1 the source fades in; 9.0 and 9.9 hold.
+
+What a stranger may miss, and what is not right: the readers' verdict stands (the investor: "fifty numbers on a phone map are unreadable"; the figures in the tiles are small on a phone, the colour carries it); the two blue tiles are filled in the first quarter second, so the two states that fell are seen only as blue squares afterwards; the prices are not adjusted for inflation, which the engineer asked for and the source line says; a plain mean of months, where the answer to Q24 led with a sales-weighted one (Connecticut -9.2% there, -9.0% here; the weighted figure cannot be made for Colorado and New Mexico, which have no 2026 sales rows).
 
 ## Last night's fourteen films through the check
 
@@ -358,6 +376,7 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 | 1 and 2: the questions; the standard (19:56 and 20:00 UTC) | none taken; window 2's `c845-a-after`, 19:34 UTC, stands in | `c850-page-before`, 20:31 UTC | 0 on 29 pages |
 | 3: this page and the standard's notes (3c4c52f21, 20:33 UTC; deployment created 20:36:46) | `c850-page-before`, 20:31 UTC | `c850-page-after2`, 20:41 UTC (a first one at 20:37 was too soon after the deployment began and was retaken) | 0 on 29 pages |
 | 4: the page with the second cut and the third round (395e2337c, 20:49 UTC; deployment created 20:53:08) | `c850-p4-before`, 20:48 UTC | `c850-p4-after2`, 20:57 UTC (a first one at 20:53 was too soon and was retaken) | 0 on 29 pages |
+| 5: the page with the West Texas film (9bef33b20, 20:59 UTC; deployment recorded, as a success, 21:03:48) | `c850-p5-before`, 20:59 UTC | `c850-p5-after`, 21:06 UTC | 0 on 29 pages |
 
 The comparison for the newest push of this page is in the last commit message of `wip/c850-research-standard`: a page cannot hold the result of its own push.
 
