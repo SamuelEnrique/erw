@@ -29,7 +29,7 @@ export default async function DecisionsPage() {
         <p className="mb-2 max-w-3xl text-sm text-muted">
           Each record puts two options side by side: dollars and tons of CO2 for each, over the period it names, and B less A. Every figure is modeled under the
           record&apos;s assumptions. Carbon is at the balancing authority&apos;s average rate in each hour, not its marginal rate. A difference is a difference, not a
-          saving, and no record says which option to take. The three worked records were built {WORKED.built.slice(0, 16).replace("T", " ")} UTC from real rows. Records
+          saving, and no record says which option to take. The four worked records were built {WORKED.built.slice(0, 16).replace("T", " ")} UTC from real rows. Records
           made with &quot;Record this comparison&quot; on the battery tab stay in this browser only. <a className="underline" href="/internal/pages">Internal pages</a>.
         </p>
         <Decisions worked={worked} />

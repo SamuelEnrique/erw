@@ -295,6 +295,48 @@ def table_facts(names):
     return out
 
 
+# Chain 820, session 15005 (part D): the large load's on-site gas alternative. Every input is published and named with
+# its address; the plant's figures are read from the documents below (fetched 10 December 2026, kept in runs/c820/aeo/ on
+# the data machine) and typed here once, each beside the page it came from.
+GAS_PLANT = dict(
+    technology="Combustion turbine--aeroderivative", size_mw=211, heat_rate_btu_per_kwh=9447, vom_usd_per_mwh=5.97,
+    fom_usd_per_kw_year=9.99, overnight_usd_per_kw=2275, dollars="2025 dollars",
+    source="EIA, Assumptions to the Annual Energy Outlook 2026: Electricity Market Module, April 2026, Table 3, \"Cost and "
+           "performance characteristics of new central station electricity generating technologies\", page 6 (page 12 of the PDF)",
+    url="https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf", retrieved="2026-12-10T11:05:00Z",
+    why="the table's gas turbine built in units near a large load's size; the table has no engine row, and its combined "
+        "cycle (6,226 Btu per kWh, 1,227 MW a unit) is given beside it",
+    beside=dict(technology="Combined-cycle--single-shaft", size_mw=627, heat_rate_btu_per_kwh=6226, vom_usd_per_mwh=3.49,
+                fom_usd_per_kw_year=16.23, overnight_usd_per_kw=1086))
+GAS_CO2 = dict(kg_per_mmbtu=52.91, lb_per_mmbtu=116.65,
+               source="EIA, Carbon Dioxide Emissions Coefficients, by fuel, natural gas (release date 18 September 2024)",
+               url="https://www.eia.gov/environment/emissions/co2_vol_mass.php", retrieved="2026-12-10T11:08:00Z",
+               basis="CO2 from burning the gas, as EIA-930's intensity counts it; not the methane lost before the plant")
+GAS_TABLE = "eia_fuel_spot_prices"
+
+
+def henry_hub_months(in_dir, first="2024-01"):
+    """{month: [mean of the trading days' Henry Hub spot price, USD per MMBtu, trading days]} from eia_fuel_spot_prices."""
+    p = os.path.join(in_dir, GAS_TABLE + ".csv")
+    df = pd.read_csv(p, comment=None, skiprows=sum(1 for ln in open(p, encoding="utf-8") if ln.startswith("#")),
+                     usecols=["entity", "variable", "ts_utc", "value", "unit"], dtype={"value": float})
+    df = df[(df["entity"] == "eia:henry_hub") & (df["variable"] == "spot_price")]
+    if df.empty or set(df["unit"]) != {"USD/MMBtu"}:
+        raise RuntimeError(f"{GAS_TABLE}: no Henry Hub spot price in USD/MMBtu")
+    df["m"] = df["ts_utc"].str[:7]
+    g = df[df["m"] >= first].groupby("m")["value"].agg(["mean", "count"])
+    return {m: [round(float(r["mean"]), 4), int(r["count"])] for m, r in g.iterrows()}
+
+
+def record_gas(in_dir, log):
+    hh = henry_hub_months(in_dir)
+    log(f"  gas: Henry Hub by month, {min(hh)} to {max(hh)}; {GAS_PLANT['technology']} at {GAS_PLANT['heat_rate_btu_per_kwh']} Btu/kWh; "
+        f"CO2 {GAS_CO2['kg_per_mmbtu']} kg/MMBtu")
+    return dict(kind="gas", question="A 300 MW flat load in Texas: join ERCOT, or build its own gas plant on site? A year's cost of energy and the CO2.",
+                mw=300, plant=GAS_PLANT, co2=GAS_CO2, henry_hub=dict(table=GAS_TABLE, entity="eia:henry_hub", unit="USD/MMBtu", months=hh),
+                tables=[GAS_TABLE])
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW: the worked decision records of /internal/decisions")
     ap.add_argument("--in-dir", default=ip.OUT_DIR)
@@ -305,7 +347,7 @@ def main(argv=None):
     ci_dir = os.path.abspath(a.ci_dir) if a.ci_dir else in_dir
     ip.OUT_DIR = in_dir
     run_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    recs = [record_battery(in_dir, ci_dir, print), record_load(ci_dir, print), record_flex(in_dir, ci_dir, print)]
+    recs = [record_battery(in_dir, ci_dir, print), record_load(ci_dir, print), record_flex(in_dir, ci_dir, print), record_gas(in_dir, print)]
     names = sorted({t.split(" ")[0] for r in recs for t in r["tables"]})
 
     def got_at(t):

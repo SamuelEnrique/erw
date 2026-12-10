@@ -121,6 +121,41 @@ class FW17To20(unittest.TestCase):
         self.assertNotIn("(the battery tab's last twelve months)`", w)
 
 
+class GasRecord(unittest.TestCase):
+    """Part D: the large load's on-site gas alternative, every input published and named with its address."""
+
+    def setUp(self):
+        self.r = json.loads(read("site", "data", "decisions", "worked.json"))["records"][3]
+
+    def test_inputs_carry_their_addresses(self):
+        p, c = self.r["plant"], self.r["co2"]
+        self.assertEqual(p["url"], "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf")
+        self.assertIn("Annual Energy Outlook 2026", p["source"])
+        self.assertIn("Table 3", p["source"])
+        self.assertEqual((p["heat_rate_btu_per_kwh"], p["vom_usd_per_mwh"], p["fom_usd_per_kw_year"], p["overnight_usd_per_kw"]), (9447, 5.97, 9.99, 2275))
+        self.assertEqual(c["url"], "https://www.eia.gov/environment/emissions/co2_vol_mass.php")
+        self.assertEqual((c["kg_per_mmbtu"], c["lb_per_mmbtu"]), (52.91, 116.65))
+        # the two units agree: 116.65 lb is 52.91 kg (0.45359237 kg a pound)
+        self.assertAlmostEqual(c["lb_per_mmbtu"] * 0.45359237, c["kg_per_mmbtu"], delta=0.005)
+        self.assertEqual(self.r["henry_hub"]["table"], "eia_fuel_spot_prices")
+
+    def test_twelve_months_of_henry_hub(self):
+        months = [f"2025-{m:02d}" for m in (11, 12)] + [f"2026-{m:02d}" for m in range(1, 11)]
+        hh = self.r["henry_hub"]["months"]
+        for m in months:
+            self.assertIn(m, hh)
+            self.assertGreater(hh[m][1], 0)
+
+    def test_page_side(self):
+        w = read("site", "lib", "decisionworked.ts")
+        self.assertIn("return [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];", w)
+        self.assertIn('"Capital, not in the dollars above"', w)
+        self.assertIn("no spare unit and no outage are counted", w)
+        # never savings, never which is better
+        for bad in ("saving", "better", "cheaper", "cleaner"):
+            self.assertNotIn(bad, w[w.index("function gasRecord"):].lower())
+
+
 class FW1To6AfterTax(unittest.TestCase):
     """The after-tax panel and the scenario table (rows FW1 to FW6)."""
 

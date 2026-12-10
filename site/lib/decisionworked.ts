@@ -33,6 +33,9 @@ import { tableReads } from "@/lib/decisiontables";
 type Facts = { publishers: string; license: string; status: string; retrieved: string };
 type BatteryOption = { hub: string; months: string[]; days: number[]; revenue_usd_per_mw_year: number; days_carbon: number; days_out_list: string[]; t_avoided_per_mw: number };
 type FlexOption = { label: string; mw: number; hours: number; cost_usd: number; t_co2: number; usd_per_mwh: number; kg_per_mwh: number };
+type PlantFigures = { technology: string; size_mw: number; heat_rate_btu_per_kwh: number; vom_usd_per_mwh: number; fom_usd_per_kw_year: number; overnight_usd_per_kw: number };
+type GasPlant = PlantFigures & { dollars: string; source: string; url: string; retrieved: string; why: string; beside: PlantFigures };
+type GasCo2 = { kg_per_mmbtu: number; lb_per_mmbtu: number; source: string; url: string; retrieved: string; basis: string };
 type WorkedFile = {
   built: string;
   tables: Record<string, Facts>;
@@ -40,6 +43,7 @@ type WorkedFile = {
     { kind: "battery"; question: string; mw: number; hours: number; strategy: string; rte: number; cycles: number; check: string; options: BatteryOption[]; tables: string[] },
     { kind: "load"; question: string; mw: number; intensity: { months: Record<string, Record<string, [number, number, number, string[], number?, number?]>> }; tables: string[] },
     { kind: "flexible"; question: string; hub: string; months: [string, string]; hours_window: number; hours_curtailed: number; hours_kept: number; energy_mwh: number; rule: string; options: FlexOption[]; tables: string[] },
+    { kind: "gas"; question: string; mw: number; plant: GasPlant; co2: GasCo2; henry_hub: { table: string; entity: string; unit: string; months: Record<string, [number, number]> }; tables: string[] },
   ];
 };
 export const WORKED = worked as unknown as WorkedFile;
@@ -196,7 +200,85 @@ function flexRecord(): DecisionRecord {
   };
 }
 
-/** The three worked records, in the order of the chain's prompt. */
+/** Chain 820, session 15005 (part D): the large load of record 2 in Texas, against its own gas plant on site. Every
+ * input is published and named with its address (worked.json, record 4: EIA's AEO2026 table, EIA's CO2 coefficient,
+ * Henry Hub from eia_fuel_spot_prices). Both sides over ERCOT's own last twelve complete months; the tons of both over
+ * the hours ERCO's intensity is held, so they count the same hours. */
+function gasRecord(): DecisionRecord {
+  const r = WORKED.records[3];
+  const ld = WORKED.records[1];
+  const p = r.plant, c = r.co2;
+  const RUN = { run: "flat", n: 0, pct: 0, shift: 0 } as const;
+  const main = INDEX.grids.ercot.main;
+  const ms = lastTwelve(monthsOf(FILES.ercot, main, "rt", RUN)) ?? [];
+  const months = ms.map((m) => m.m);
+  const inten = ld.intensity.months.ercot ?? {};
+  let kg = 0, held = 0, due = 0;
+  const lacking: string[] = [];
+  for (const m of ms) {
+    const v = inten[m.m];
+    if (!v) { lacking.push(m.m); continue; }
+    kg += v[0]; held += v[1]; due += v[2];
+  }
+  const hh = months.map((m) => r.henry_hub.months[m]);
+  const hhMissing = months.filter((_, i) => !hh[i]);
+  const mmbtuPerMwh = p.heat_rate_btu_per_kwh / 1000;
+  const mwh = ms.reduce((s, m) => s + m.due * r.mw, 0);
+  const fuel = ms.reduce((s, m, i) => s + (hh[i] ? hh[i][0] * mmbtuPerMwh * m.due * r.mw : 0), 0);
+  const vom = p.vom_usd_per_mwh * mwh, fom = p.fom_usd_per_kw_year * r.mw * 1000;
+  const hhMean = hhMissing.length ? null : fuel / (mmbtuPerMwh * mwh);
+  const tGasHeld = (r.mw * held * mmbtuPerMwh * c.kg_per_mmbtu) / 1000;
+  const tGasYear = (mwh * mmbtuPerMwh * c.kg_per_mmbtu) / 1000;
+  const sp = ms.length === 12 ? span(ms) : null;
+  const none = ms.length !== 12 ? "no twelve complete months held" : undefined;
+  const per = months.length ? span2(months[0], months[months.length - 1]) : "no months";
+  const a: Option = {
+    label: "A, the grid", place: `ERCOT, ${main}`, mw: r.mw,
+    assumptions: [
+      `a flat load of ${r.mw} MW in every hour, bought at the real-time price of ${main}, the datacenter page's main region for ERCOT (the datacenter page's own model)`,
+      "delivery charges, demand charges, taxes and the wait to connect are not in the price",
+      "CO2 at ERCO's hourly average rate (EIA-930), not marginal",
+    ],
+    usd: sp ? sp.cost * r.mw : null, usdWhy: none,
+    t: none || lacking.length ? null : (kg * r.mw) / 1000, tWhy: none ?? (lacking.length ? `no intensity held for ${lacking.join(", ")}` : undefined),
+    rows: [
+      ["Price per MWh", sp && sp.flat !== null ? `USD ${sp.flat.toFixed(2)} (${plural(sp.held, "hour", "hours")} held of ${sp.due.toLocaleString("en-US")})` : "not held"],
+      ["CO2, hours counted", `the ${held.toLocaleString("en-US")} hours of ${due.toLocaleString("en-US")} for which ERCO's intensity is held`],
+      ["Wait to connect", waitWords("ercot")],
+    ],
+  };
+  const b: Option = {
+    label: "B, its own gas plant", place: "on site, in Texas", mw: r.mw,
+    assumptions: [
+      `${p.technology}, EIA's figures: heat rate ${p.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh, variable O&M USD ${p.vom_usd_per_mwh.toFixed(2)} per MWh, fixed O&M USD ${p.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight capital USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW (${p.dollars}; ${p.source}, ${p.url}, read ${p.retrieved.slice(0, 10)})`,
+      `run at ${r.mw} MW in every hour; no spare unit and no outage are counted, though a site would need both`,
+      `gas at the Henry Hub spot price of each month (${r.henry_hub.table}, EIA); a Texas plant buys at its own hub and pays for delivery, neither of which is here`,
+      `CO2 at ${c.kg_per_mmbtu} kg per MMBtu of gas burned (${c.source}, ${c.url}, read ${c.retrieved.slice(0, 10)}): ${c.basis}`,
+    ],
+    usd: none || hhMissing.length ? null : fuel + vom + fom,
+    usdWhy: none ?? (hhMissing.length ? `no Henry Hub price held for ${hhMissing.join(", ")}` : undefined),
+    t: none || lacking.length ? null : tGasHeld, tWhy: none ?? (lacking.length ? `no intensity held for ${lacking.join(", ")}` : undefined),
+    rows: [
+      ["Fuel, the twelve months", hhMean === null ? "not held" : `${money(fuel)}: ${Math.round(mwh).toLocaleString("en-US")} MWh at ${mmbtuPerMwh.toFixed(3)} MMBtu per MWh and Henry Hub USD ${hhMean.toFixed(2)} per MMBtu on average`],
+      ["O&M, the twelve months", `variable ${money(vom)}, fixed ${money(fom)} (${p.dollars})`],
+      ["Capital, not in the dollars above", `overnight USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW, ${money(p.overnight_usd_per_kw * r.mw * 1000)} for ${r.mw} MW (${p.dollars}), before interest during construction and before any spare unit`],
+      ["CO2, hours counted", `the same ${held.toLocaleString("en-US")} hours as A; over every hour of the twelve months, ${Math.round(tGasYear).toLocaleString("en-US")} t`],
+      ["Why this plant", `${p.why}: ${p.beside.technology}, ${p.beside.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh, variable O&M USD ${p.beside.vom_usd_per_mwh.toFixed(2)} per MWh, fixed USD ${p.beside.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight USD ${p.beside.overnight_usd_per_kw.toLocaleString("en-US")} per kW`],
+    ],
+  };
+  return {
+    id: "worked-gas", made: WORKED.built, from: "worked", question: r.question,
+    period: `${per} (ERCOT's last twelve complete months when this record was built, ${builtDay(WORKED.built)})`,
+    usdWords: "USD of a year's energy: for the grid, the wholesale real-time price; for the plant, its fuel and O&M. The plant's capital is not in its figure (a row says what it is), and the grid's delivery and demand charges are not in its figure",
+    tWords: "t CO2 over the twelve months, the hours ERCO's intensity is held: the grid at ERCO's hourly average rate (not marginal), the plant at EIA's coefficient for the gas it burns",
+    usdOver: "over the twelve months; the plant's capital not included", tOver: "over the twelve months, the hours ERCO's intensity is held",
+    // the tables this record reads: ERCOT's main region's real-time prices as the datacenter index names them, the
+    // intensity, the waits file and Henry Hub (record 2's list also holds CAISO's and other grids' tables)
+    a, b, tables: tablesOf([...new Set([...(INDEX.grids.ercot.regions.find((x) => x.id === main)?.rt?.tables ?? []), "carbon_intensity_hourly", "large_load_waits", ...r.tables])]),
+  };
+}
+
+/** The worked records, in the order of the chain's prompt (the fourth, the gas plant, from its part D). */
 export function workedRecords(): DecisionRecord[] {
-  return [batteryRecord(), loadRecord(), flexRecord()];
+  return [batteryRecord(), loadRecord(), flexRecord(), gasRecord()];
 }

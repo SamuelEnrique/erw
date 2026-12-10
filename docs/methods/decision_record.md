@@ -23,7 +23,7 @@ Every figure is modeled under the record's assumptions. The carbon is at the bal
 - **The battery tab** (`/cost-of-power/battery`, internal view): "Record this comparison" keeps scenarios A and B as they are set. The dollars are each scenario's NPV to equity over the life, from the tab's own model. The tons are the CO2 avoided over the tab's last twelve months (`docs/methods/battery_carbon.md`). The record is kept in that browser's `localStorage` under `erw.decisions.v1` and is never sent anywhere. Removing it from the page removes it from the browser.
 - **Three worked records**, built from real rows by `warehouse/derived/decision_records.py` (into `site/data/decisions/worked.json`) and by `site/lib/decisionworked.ts`. No figure is typed by hand. `node --import ./scripts/alias-register.mjs scripts/c820-decisions-print.mjs`, run from `site/`, prints them as the page computes them.
 
-## The three worked records
+## The worked records
 
 1. **A 100 MW, 2-hour battery at HB_WEST against HB_HOUSTON, after tax.**
    - Revenue: the battery model itself (`battery_stack.py`, `solve_day`: perfect foresight, round trip 86 percent, one cycle a day), run at each hub's real-time price with ERCOT's system-wide ancillary prices, over the battery tab's last twelve months. The same run at HB_HUBAVG reproduces `battery_stack_monthly` month by month, to USD 0.005 per MW, or the builder stops.
@@ -39,6 +39,16 @@ Every figure is modeled under the record's assumptions. The carbon is at the bal
    - Option B takes the same MWh evenly over every hour of the window, at the mean price and mean intensity of the hours both are held.
    - Price: SP15 real time. CO2: CISO's average rate. Window: January to November 2026, the months the table holds by the hour.
    - Why at least 50 MWh: counting any curtailment at all would take 6,527 of the window's hours, most of them a few MWh of local curtailment that a 50 MW load elsewhere could not take up. At least 50 MWh is an hour in which the load could have used curtailed energy in full. This is a choice and can be changed in the builder (`FLEX_MW`).
+
+4. **The same 300 MW flat load in Texas, on the grid (ERCOT, LZ_NORTH) against its own gas plant on site** (chain 820, session 15005, part D).
+   - Both sides over ERCOT's own last twelve complete months (November 2025 to October 2026 as built on 10 December 2026). The tons of both are over the hours ERCO's intensity is held (8,664 of 8,760), so they count the same hours; the plant's tons over every hour are given in a row.
+   - The grid: record 2's option A, the datacenter page's model at the real-time price; CO2 at ERCO's hourly average rate, not marginal.
+   - The plant: EIA's "Combustion turbine--aeroderivative" (211 MW a unit), from EIA, *Assumptions to the Annual Energy Outlook 2026: Electricity Market Module*, April 2026, Table 3, page 6 (https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf, read 10 December 2026): heat rate 9,447 Btu per kWh, variable O&M USD 5.97 per MWh, fixed O&M USD 9.99 per kW a year, overnight capital USD 2,275 per kW, all in 2025 dollars. The table has no engine row; its single-shaft combined cycle (6,226 Btu per kWh, USD 1,086 per kW, 627 MW a unit) is given beside it on the record. Which plant is a choice, set in the builder (`GAS_PLANT`).
+   - Gas: the Henry Hub spot price, the mean of each month's trading days (`eia_fuel_spot_prices`, EIA). A Texas plant buys at its own hub and pays for delivery; neither is here.
+   - CO2: 52.91 kg per MMBtu of gas burned (116.65 lb), EIA, *Carbon Dioxide Emissions Coefficients*, release date 18 September 2024 (https://www.eia.gov/environment/emissions/co2_vol_mass.php, read 10 December 2026). That is CO2 from burning the gas, as EIA-930's intensity counts it; the methane lost before the plant is in neither side.
+   - The dollars of each side are a year's energy: the grid's wholesale price (no delivery or demand charges), the plant's fuel and O&M. The plant's capital (USD 682.5 million for 300 MW, overnight, before interest during construction) is not in its figure and is shown in a row; nothing is annualized, because a rate and a life would be choices no source fixes. The plant runs at 300 MW in every hour with no spare unit and no outage counted, though a site would need both.
+   - Hand check, as built: fuel 2,628,000 MWh x 9.447 MMBtu per MWh x USD 3.58 per MMBtu (the months' mean) = USD 88.9 million; variable O&M 5.97 x 2,628,000 = USD 15,689,160; fixed O&M 9.99 x 300,000 kW = USD 2,997,000; plant CO2 300 MW x 8,664 hours x 9.447 x 52.91 / 1,000 = 1,299,186 t, 499.8 kg per MWh, against the grid's 790,891 t, 304.3 kg per MWh, over the same hours.
+   - Not the wait to connect a plant: no published figure for an on-site turbine's lead time to this site is held (EIA's table states a lead time of 2 years for the unit type, not for a site).
 
 ## The count
 
