@@ -232,7 +232,15 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             return refusal(question, ("none", [why_]), in_dir)
         if why_:
             notes.append(why_)
-    rows, meta = mod.compute(in_dir)
+    # chain 840 (part D2): a written answer that reads its place, period and measure from the question (TAKES_QUESTION) is
+    # handed the question, and says what it answered in meta["asks"]; every other answer is as before
+    # chain 840 (part D2): a module that finds a row it needs not held (NoData: a week a year before, a country) refuses,
+    # naming what is not held, instead of failing; no figure is filled
+    try:
+        rows, meta = mod.compute(in_dir, question=question) if getattr(mod, "TAKES_QUESTION", False) else mod.compute(in_dir)
+    except common.NoData as exc:
+        log(f"research: {mod.NAME} not answered ({exc})")
+        return refusal(question, ("none", [str(exc)]), in_dir)
     for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
         reads = getattr(mod, "READS", {}).get(x["table"])
         if reads:
@@ -244,8 +252,12 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         rr = sorted(str(r.get("read"))[:10] for r in rows if r.get("table") == x["table"] and r.get("read"))
         if rr:
             x["read"] = rr[-1]
-    n = mod.numbers(rows)
-    words_ = mod.card(rows, meta, n)
+    try:
+        n = mod.numbers(rows)
+        words_ = mod.card(rows, meta, n)
+    except common.NoData as exc:
+        log(f"research: {mod.NAME} not answered ({exc})")
+        return refusal(question, ("none", [str(exc)]), in_dir)
     computed = common.now_iso()
     lines = meta["tables"]
     header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {question}",
@@ -260,7 +272,7 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             "footnote": ("Rows behind it: " + "; ".join(f"{x['table']} ({x['publisher']}; license {x['license']}; read {x['read']})" for x in lines)
                          + f". {len(rows)} rows in the CSV. " + "".join(f"Rows read: {x}. " for x in notes) + method_words(mod)).strip(),
             "csv_header": header, "csv_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), **words_,
-            "answers": mod.ASKS,      # chain 825 (row FV7): "This card answers", under "You asked"
+            "answers": meta.get("asks", mod.ASKS),      # chain 825 (row FV7): "This card answers", under "You asked"
             # the rows behind the number, each table with its publisher, license and read day, and the CSV itself, so
             # that the internal view shows the rows and offers the three files without a file on the deployed site
             "table_lines": lines, "rows": rows[:ROWS_SHOWN], "rows_count": len(rows), "csv_name": mod.CSV_NAME, "csv_text": text}

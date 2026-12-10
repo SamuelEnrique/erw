@@ -1,0 +1,128 @@
+"""Chain 840, session 15806 (part D2): the twenty more test questions and the written answers they called for.
+
+No model call and no network. The three oil answers (crude stocks, pump prices, crude imports by country) are run on
+small fixture tables written here, so the test does not depend on the warehouse's own copy. A row a figure needs and the
+fixture does not hold makes the engine refuse, naming what is missing; it is never filled.
+"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+RES = os.path.join(ROOT, "warehouse", "analysis", "research")
+sys.path.insert(0, RES)
+
+COLS = "entity,variable,ts_utc,value,unit,freq,source,retrieved_at"
+
+
+def write(d, table, header, rows):
+    with open(os.path.join(d, table + ".csv"), "w", encoding="utf-8", newline="\n") as f:
+        for h in header:
+            f.write("# " + h + "\n")
+        f.write("# Retrieved: 20261204T145506Z (UTC) by a test fixture\n")
+        f.write(COLS + "\n")
+        for ent, var, day, val, unit in rows:
+            f.write(f"{ent},{var},{day}T00:00:00Z,{val},{unit},P1W,eia,2026-12-04T14:55:06Z\n")
+
+
+STOCKS = [("2026-11-27", 422194), ("2025-11-28", 427503), ("2024-11-29", 423375), ("2023-12-01", 445031), ("2022-12-02", 413898),
+          ("2021-12-03", 432870)]
+
+
+class Route(unittest.TestCase):
+    def test_the_twenty(self):
+        import engine
+        with open(os.path.join(RES, "twenty_c840.json"), encoding="utf-8") as f:
+            qs = {x["id"]: x for x in json.load(f)["questions"]}
+        self.assertEqual(len(qs), 20)
+        want = {"o01": "crude_stocks_week", "o05": "crude_stocks_week", "o03": "retail_fuel_week", "o08": "retail_fuel_week",
+                "o02": "crude_imports_month", "o06": "crude_imports_month", "o09": "crude_states_growth"}
+        for k, name in want.items():
+            m, why = engine.pick(qs[k]["question"])
+            self.assertIsNotNone(m, k)
+            self.assertEqual(m.NAME, name, k)
+        for k in ("o10", "p10"):      # a year after this one, and a company's accounts: refused before any model
+            m, why = engine.pick(qs[k]["question"])
+            self.assertIsNone(m, k)
+            self.assertNotIn(why[0], ("place", "measure", "period"), k)
+
+    def test_a_state_or_a_price_is_not_taken(self):
+        import engine
+        self.assertIsNone(engine.pick("What did regular gasoline cost in California in the latest week?")[0])
+        self.assertIsNone(engine.pick("What price did the US pay for imported crude oil from Canada?")[0])
+
+
+class Stocks(unittest.TestCase):
+    def test_numbers_and_a_missing_week(self):
+        import engine
+        q = "How did US commercial crude oil stocks in the latest week compare with the same week a year before?"
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_petroleum_stocks_weekly", ["Series: WCESTUS1 = U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)"],
+                  [("eia:WCESTUS1", "stocks", day, v, "kbbl") for day, v in STOCKS])
+            c = engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "crude_stocks_week")
+            n = c["numbers"]
+            self.assertEqual(n["latest_kbbl"], 422194)
+            self.assertAlmostEqual(n["five_year_avg_kbbl"], 428535.4, places=3)
+            self.assertAlmostEqual(n["vs_year_before_pct"], -1.24, places=2)
+            self.assertIn("422.2 million barrels", c["subtitle"])
+            self.assertEqual(c["subtitle"].count(chr(0x2014)), 0)
+            write(d, "eia_petroleum_stocks_weekly", ["Series: WCESTUS1"], [("eia:WCESTUS1", "stocks", day, v, "kbbl") for day, v in STOCKS if day != "2025-11-28"])
+            c = engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "research_refusal")
+            self.assertIn("2025-11-28", c["refusal"])
+            self.assertEqual(c["numbers"], {})
+
+
+class Fuel(unittest.TestCase):
+    def test_both_fuels(self):
+        import engine
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_retail_fuel_prices", ["Series: EMM_EPMR_PTE_NUS_DPG; EMD_EPD2D_PTE_NUS_DPG"],
+                  [("eia:EMM_EPMR_PTE_NUS_DPG", "retail_price", "2026-12-07", 3.464, "USD/gal"), ("eia:EMM_EPMR_PTE_NUS_DPG", "retail_price", "2025-12-08", 2.94, "USD/gal"),
+                   ("eia:EMD_EPD2D_PTE_NUS_DPG", "retail_price", "2026-12-07", 5.286, "USD/gal"), ("eia:EMD_EPD2D_PTE_NUS_DPG", "retail_price", "2025-12-08", 3.665, "USD/gal")])
+            c = engine.answer("What was the average US retail price of diesel in the latest week reported?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "retail_fuel_week")
+            self.assertAlmostEqual(c["numbers"]["gasoline_change_usd"], 0.524, places=3)
+            self.assertAlmostEqual(c["numbers"]["diesel_change_usd"], 1.621, places=3)
+            self.assertIn("up USD 1.621", c["subtitle"])
+
+
+class Imports(unittest.TestCase):
+    HEAD = ["Series: MCRIMUS2 = U.S. Imports of Crude Oil (Thousand Barrels per Day); MCRIMUSCA2 = U.S. Imports from Canada of Crude Oil (Thousand Barrels per Day); "
+            "MCRIMUSSA2 = U.S. Imports from Saudi Arabia of Crude Oil (Thousand Barrels per Day); MCRIMUSMX2 = U.S. Imports from Mexico of Crude Oil (Thousand Barrels per Day); "
+            "MCRIMIT2 = U.S. Imports from Italy of Crude Oil (Thousand Barrels per Day); MCRIMXX2 = U.S. Imports from OPEC Countries of Crude Oil (Thousand Barrels per Day)"]
+    ROWS = [("eia:MCRIMUS2", "2026-09-01", 6351), ("eia:MCRIMUSCA2", "2026-09-01", 3954), ("eia:MCRIMUSSA2", "2026-09-01", 166), ("eia:MCRIMUSMX2", "2026-09-01", 400),
+            ("eia:MCRIMXX2", "2026-09-01", 900), ("eia:MCRIMUS2", "2025-09-01", 6399), ("eia:MCRIMUSCA2", "2025-09-01", 4071), ("eia:MCRIMUSSA2", "2025-09-01", 250)]
+
+    def run_q(self, q):
+        import engine
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_crude_imports_by_country", self.HEAD, [(e, "imports", day, v, "kbbl/d") for e, day, v in self.ROWS])
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_canada_by_default_groups_not_countries(self):
+        c = self.run_q("Which countries sent the most crude oil to the United States in the latest month held?")
+        n = c["numbers"]
+        self.assertEqual(n["named_country"], "Canada")
+        self.assertEqual(n["countries"], 3)      # the OPEC group is not a country
+        self.assertEqual(n["top1_country"], "Canada")
+        self.assertAlmostEqual(n["named_share_pct"], 62.26, places=2)
+
+    def test_the_country_named(self):
+        c = self.run_q("How much crude oil did the US import from Saudi Arabia in the latest month?")
+        self.assertEqual(c["numbers"]["named_country"], "Saudi Arabia")
+        self.assertEqual(c["numbers"]["named_rank"], 3)
+        self.assertEqual(c["numbers"]["named_year_before_kbbl_d"], 250)
+        self.assertIn("Saudi Arabia", c["answers"])
+
+    def test_a_country_with_no_row_is_refused(self):
+        c = self.run_q("How much crude oil did the US import from Italy?")
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("Italy has no figure in 2026-09", c["refusal"])
+
+
+if __name__ == "__main__":
+    unittest.main()
