@@ -94,3 +94,13 @@ Each read by two fresh second readers with the brief of 6 December unchanged; 7 
 1. **Close the run of 4 December that still reads "Running"?** One statement (row FV3). Default: no write; it keeps reading "Running" until you run it.
 2. **Replace the three stored curtailment and battery findings with today's figures after Friday?** Their words are mended on the branch; their figures are of 12 November. Default: they take today's figures and the new words at the findings' next scheduled run.
 3. **Keep the best try of each A4 report out of the internal list, as now?** None cleared; they are files in `docs/state/c825/reports/`. Default: yes, out of the list.
+
+### Pictures of `/internal/research` for chain 830 (10 December 2026, 13:53 UTC)
+
+Chain 830 asked at 12:20 UTC for the Research page at 1280 and 1440 px, with the top of the page and the second card in view. Taken on this worktree's local build of 13:50 UTC (`wip/c825` at `5e9d2ce29`, the head window 1 gated as row 61), as the internal view, over the DevTools protocol (`runs/c825/shot_research.mjs`), under `shots/`:
+
+- `c825-research-top-1280.png`, `c825-research-top-1440.png`: the title, the question box (Ask), "10 questions, answered" and the first card's opening.
+- `c825-research-card2-1280.png`, `c825-research-card2-1440.png`: "WHERE A TEXAS 2-HOUR BATTERY EARNS HALF ITS REVENUE" in view, its sentence (178 of 730 discharge hours, 24.4%, on 108 days), chart and three callouts.
+- `c825-research-measures.txt`: at both widths the page is no wider than the viewport; 12 answer cards (10 answers, 2 refusals); three section headings (Ask; 10 questions, answered; Two refusals).
+
+What the pictures show that the walk did not: **three charts' x labels run together** (the battery card's 124 discharge-hour counts, gas storage's 104 weeks, the nuclear outages' 294 days; `c825-research-card-*-1280.png`). The figures, callouts and tooltips are right; only the axis cannot be read. The labels are thinned (or not) by `site/lib/findingchart.ts`, which every finding card on the pages in review also draws through, so it is not changed now: row AF4 of `docs/state/after_freeze.md`. The first card's chart ends at 19.6 GW against a sentence of 13,909 MW: not a fault, its last point is the partial year 2026* (19,605 MW at the end of 2026-10), which the card's own words say. Two small matters of wording, for a ruling and not changed: each card prints the question three times (You asked; This card answers; the small "question:" line under the sentence), and the battery card's first callout reads "of: 730 hours".
