@@ -40,3 +40,4 @@ Short bullets, kept current. Internal view only; nothing here opens a page. Deta
 2. Load the seven Redivis-only tables named above into the live set, so Research (and Ask) can answer oil, gas and retail price questions? Default: no, nothing is loaded.
 3. Keep the general path on for typed questions on `/internal/research`, at up to USD 1.00 a day of model calls (about ten questions)? Default: yes.
 4. Answer EIA's public state figures (generation, retail prices) for Iowa, Michigan, Minnesota, Wisconsin, New York and the New England states, which Research now refuses as a held grid's places? Default: no, they stay refused.
+5. Move EIA-930's CAISO hours before 3 December 2025 one hour earlier? Through 2 December 2025 they run an hour behind CAISO's own load and its published peak time (6:07 p.m. on 21 August 2025, which EIA puts in the hour to 8 p.m.). No: the table stays as EIA publishes it and the shift is said where hours are compared. Default no.
