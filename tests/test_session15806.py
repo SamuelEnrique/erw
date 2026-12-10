@@ -326,6 +326,48 @@ class Months(unittest.TestCase):
         self.assertEqual(c["id"], "research_refusal")      # a year alone is not a month: not answered with the latest month
 
 
+class Capacity(unittest.TestCase):
+    """Chain 840 (D2, the sixty's d01 and d08): MW operating by technology from EIA-860M; one technology a question."""
+
+    def run_q(self, q):
+        import engine
+        cols = "entity_id,name,state,technology,nameplate_mw,net_summer_mw,operating_year,vintage,retrieved_at"
+        gens = [("g1", "A Solar", "TX", "Solar Photovoltaic", "100", "99", "2020"), ("g2", "B Solar", "TX", "Solar Photovoltaic", "250.5", "", "2024"),
+                ("g3", "C Thermal", "TX", "Solar Thermal with Energy Storage", "50", "50", "2015"), ("g4", "D Wind", "TX", "Onshore Wind Turbine", "300", "290", "2012"),
+                ("g5", "E Nuclear", "IL", "Nuclear", "1200", "1150", "1987"), ("g6", "F Battery", "TX", "Batteries", "80", "80", "2023")]
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "eia860m_operating_generators.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261204T145506Z (UTC) by a test fixture\n" + cols + "\n")
+                for g in gens:
+                    f.write(",".join(g) + ",2026-10,2026-12-04T14:55:06Z\n")
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_solar_in_a_state_counts_eias_solar_technologies(self):
+        c = self.run_q("How many MW of solar generators were operating in Texas in the latest month of EIA-860M?")
+        self.assertEqual(c["id"], "capacity_by_technology")
+        n = c["numbers"]
+        self.assertEqual(n["generators"], 3)                    # photovoltaic and thermal; wind and the battery are not solar
+        self.assertAlmostEqual(n["nameplate_mw"], 400.5, places=3)
+        self.assertEqual(n["with_net_summer"], 2)                # a blank net summer figure is not filled
+        self.assertIn("for the 2 that state it", c["subtitle"])
+
+    def test_nuclear_in_the_us(self):
+        c = self.run_q("How many MW of nuclear generating capacity were operating in the United States?")
+        self.assertEqual(c["numbers"]["nameplate_mw"], 1200)
+        self.assertIn("in the US", c["subtitle"])
+
+    def test_two_technologies_or_none_held_are_refused(self):
+        self.assertEqual(self.run_q("How many MW of solar and wind capacity are in Texas?")["id"], "research_refusal")
+        c = self.run_q("How much geothermal capacity is installed in Texas?")
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("no operating geothermal generators", c["refusal"])
+
+    def test_generation_and_batteries_go_elsewhere(self):
+        import engine
+        self.assertEqual(engine.pick("How much electricity did nuclear plants generate in Illinois in 2025?")[0].NAME, "generation_mix")
+        self.assertEqual(engine.pick("How much battery storage capacity does California have?")[0].NAME, "battery_capacity")
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
