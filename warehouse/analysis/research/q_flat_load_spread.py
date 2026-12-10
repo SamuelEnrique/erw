@@ -35,7 +35,7 @@ def compute(in_dir=None):
         got = []
         if grid == "ercot":
             got.append(read_table("ercot_all_hub_prices_history", in_dir, usecols=["ts_utc", "value", "market", "node", "year", "retrieved_at"],
-                                  keep=lambda c: (c["market"] == market) & (c["node"] == node) & (c["year"] == str(year)))[["ts_utc", "value", "retrieved_at"]].assign(table="ercot_all_hub_prices_history"))
+                                  keep=lambda c: (c["market"] == market) & (c["node"] == node) & c["year"].isin([str(year - 1), str(year)]) & (c["ts_utc"] >= start))[["ts_utc", "value", "retrieved_at"]].assign(table="ercot_all_hub_prices_history"))
         else:
             got.append(read_table("iso_hub_prices_history", in_dir, usecols=["ts_utc", "value", "market", "node", "retrieved_at"],
                                   keep=lambda c: (c["market"] == market) & (c["node"] == node) & (c["ts_utc"] >= start))[["ts_utc", "value", "retrieved_at"]].assign(table="iso_hub_prices_history"))
