@@ -136,7 +136,14 @@ function waitWords(grid: string): string {
   // the laptop's row FW30: each figure with its own document and page, as the waits file holds them
   if (!g) return "not held: the waits file measures no CAISO stage and states no CAISO figure";
   const measured = (g.stated ?? []).filter((s) => s.basis === "measured");
-  const said = measured.map((s) => `${s.stated_by}, ${s.figure} (${s.statistic}, ${s.covers}; ${s.document}${s.page ? `, page ${s.page}` : ""}, ${s.date}${s.url ? `, ${s.url}` : ""})`).join("; ");
+  // the filing's docket or project and item, which name the document at the commission; the whole title and the address
+  // stay in the waits file (one record keeps to one screen at 1280 px)
+  const cite = (s: Stated) => {
+    const m = s.document.match(/(Project|Docket) No\. \d+[^,]*, item \d+/);
+    const where = /Public Utility Commission of Texas|PUC /.test(s.document) ? "Public Utility Commission of Texas, " : "";
+    return m ? `${where}${m[0]}` : s.document;
+  };
+  const said = measured.map((s) => `${s.stated_by}, ${s.figure} (${s.statistic}, ${s.covers}; ${cite(s)}${s.page ? `, page ${s.page}` : ""}, ${s.date})`).join("; ");
   return `${g.state}${said ? `; stated as measured: ${said}` : ""}`;
 }
 

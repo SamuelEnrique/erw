@@ -104,7 +104,7 @@ class FW30TheWaitsTable(unittest.TestCase):
         w = read("site", "lib", "decisionworked.ts")
         self.assertIn('"large_load_statements", ...(measuredStages("ercot") ? ["large_load_waits"] : [])', w)
         # each figure's document and page beside it
-        self.assertIn("${s.document}${s.page ? `, page ${s.page}` : \"\"}", w)
+        self.assertIn("${cite(s)}${s.page ? `, page ${s.page}` : \"\"}", w)
 
 
 class FW29TheSpanBlock(unittest.TestCase):
