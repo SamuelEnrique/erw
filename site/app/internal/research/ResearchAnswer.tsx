@@ -6,10 +6,13 @@
 import { FindingCard } from "@/components/analysis/FindingCard";
 import type { Card } from "@/lib/findings";
 
-export type TableLine = { table: string; publisher: string; license: string; read: string };
+export type TableLine = { table: string; publisher: string; license: string; read: string; rows_to?: string };
 export type ResearchCard = Card & {
   question?: string; answers?: string; table_lines?: TableLine[]; rows_count?: number; csv_text?: string; python_file?: string;
   reproduced?: { python: { key: string; card: string | number; file: string; matched: boolean }[]; python_all_matched: boolean; stata: string };
+  // chain 840: the general path's card: its number (the one the Python file printed again), and what the planner cost
+  path?: string; headline?: { key: string; value: number; as_written: string };
+  general?: { kind?: string; cost_usd?: number | null; seconds?: number | null; tool_calls?: number | null; model?: string | null };
 };
 
 function save(name: string, text: string) {
@@ -21,16 +24,30 @@ function save(name: string, text: string) {
 
 const show = (v: string | number | null | undefined) => (v === null || v === undefined ? "" : String(v));
 
-export function ResearchAnswer({ card }: { card: ResearchCard }) {
+export function ResearchAnswer({ card, stored = false }: { card: ResearchCard; stored?: boolean }) {
   const rows = card.rows ?? [];
   const cols = rows.length ? Object.keys(rows[0]) : [];
   const rep = card.reproduced;
+  // chain 840 (the laptop's row FV13): a stored card was asked by the warehouse, not by the reader ("Asked as"), and the
+  // card's own line of inputs is left out where it only repeats the question
+  const inputs = Object.fromEntries(Object.entries(card.inputs_words ?? {}).filter(([k, v]) => !(k === "question" && v === card.question)));
+  const g = card.general;
   return (
-    <div className="mb-8 border border-rule p-3" data-research-answer={card.id}>
-      {card.question ? <p className="mb-2 text-sm" data-research-question="1"><span className="text-muted">You asked: </span>{card.question}</p> : null}
+    <div className="mb-8 border border-rule p-3" data-research-answer={card.id} data-research-path={card.path ?? "written"}>
+      {card.question ? <p className="mb-2 text-sm" data-research-question="1"><span className="text-muted">{stored ? "Asked as: " : "You asked: "}</span>{card.question}</p> : null}
       {/* chain 825 (the laptop's row FV7): what the card answers, so a question matched to a near answer is seen as such */}
       {card.answers ? <p className="mb-2 text-sm" data-research-answers="1"><span className="text-muted">This card answers: </span>{card.answers}</p> : null}
-      <FindingCard card={card} roundup={false} files={false} />
+      <FindingCard card={{ ...card, inputs_words: inputs }} roundup={false} files={false} />
+      {card.headline ? (
+        <p className="mt-3 text-sm" data-research-headline={card.headline.key}>
+          <span className="text-muted">The number: </span>{card.headline.as_written}, as the Python file prints it again from the CSV ({card.headline.key}).
+        </p>
+      ) : null}
+      {g && g.cost_usd !== undefined && g.cost_usd !== null ? (
+        <p className="mt-1 text-xs text-muted" data-research-planner={g.kind ?? ""}>
+          Planned by the site&apos;s Ask ({g.model ?? "model not named"}, {g.tool_calls ?? 0} reads of the warehouse): USD {Number(g.cost_usd).toFixed(3)}, {g.seconds ?? "?"} s.
+        </p>
+      ) : null}
       {card.refusal ? null : (
         <>
           {rep ? (
@@ -42,7 +59,7 @@ export function ResearchAnswer({ card }: { card: ResearchCard }) {
           {card.table_lines?.length ? (
             <ul className="mt-2 list-disc pl-5 text-xs" data-research-tables={card.table_lines.length}>
               {card.table_lines.map((t) => (
-                <li key={t.table}>Table <span className="font-mono">{t.table}</span>: publisher {t.publisher}; license {t.license}; read {t.read || "not stated in its header"}</li>
+                <li key={t.table}>Table <span className="font-mono">{t.table}</span>: publisher {t.publisher}; license {t.license}; read {t.read || "not stated in its header"}{t.rows_to ? `; rows used to ${t.rows_to}` : ""}</li>
               ))}
             </ul>
           ) : null}
