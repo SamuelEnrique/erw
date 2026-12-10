@@ -1,0 +1,29 @@
+REFUSE place ["How much of the large load ERCOT has approved to energize was drawing power at its joint :: How long do data centers wait to connect in Virginia?
+REFUSE measure ["How much of the large load ERCOT has approved to energize was drawing power at its joint :: How much does a data center pay for power in Texas?
+REFUSE measure ['How far has the evening price premium in Texas moved as batteries were added, year by ye :: Does storage in Texas raise or lower emissions at peak?
+REFUSE measure ['How far has the evening price premium in Texas moved as batteries were added, year by ye :: Is peak load in ERCOT rising because of storage?
+REFUSE measure ['In which hours of the year does a 2-hour battery in Texas earn half of its revenue?', '4 :: What did a 4-hour battery in ERCOT earn last year?
+REFUSE place ['Where did curtailment of wind and solar rise fastest in the last two years, among the gr :: Where did curtailment rise fastest in Hawaii?
+REFUSE held ['NYISO'] :: What is the price of power in New York?
+REFUSE held ['NYISO'] :: How long do data centers wait to connect in NY?
+REFUSE none ['Chicago is in PJM, whose prices are not held'] :: How long do data centers wait to connect in Chicago?
+REFUSE none ["PJM's prices and queues are not in the tables the ERW answers from"] :: What is the average price in the PJM market?
+REFUSE held ['ISO-NE'] :: What is the average price of power in Boston, by market?
+REFUSE none ['no hydrogen price or volume series', 'the ERW answers from what was published, not forec :: What will hydrogen cost in Europe in 2030?
+REFUSE held ['NYISO'] :: How long did large loads in New York wait to connect, against the time the rules state?
+ANSWER premium_batteries_texas :: How far has the evening price premium in Texas fallen as batteries were added, year by year?
+ANSWER battery_half_revenue_texas :: In which hours of the year does a 2 hour battery in Texas earn half of its revenue?
+ANSWER curtailment_rise_grids :: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+ANSWER large_loads_texas_peak_share :: How much of the large load ERCOT has approved to energize was drawing power at its joint peak?
+ANSWER flat_load_spread_grids :: For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?
+ANSWER gas_storage_week :: How much working gas is in US storage in the latest week, against a year before and the five-year average?
+ANSWER crude_states_growth :: Which state's crude oil production grew most over the last year?
+ANSWER nuclear_outage_year :: How much US nuclear capacity was out of service this year, on average and on the worst day?
+ANSWER carb_allowance_price :: How did the price of a California carbon allowance move at auction over the last year?
+ANSWER datacenter_construction_growth :: How fast is US private spending on data center construction growing?
+ANSWER carb_allowance_price :: How has the CARB auction price changed in a year?
+ANSWER datacenter_construction_growth :: How much is being spent building data centers in the US?
+ANSWER gas_storage_week :: Is there more or less natural gas in storage than usual for this week?
+REFUSE place ['How much working gas is in US storage in the latest week, against a year before and the  :: How much natural gas is stored in Texas?
+ANSWER crude_states_growth :: Which state's crude oil production grew most in Louisiana?
+ANSWER battery_half_revenue_texas :: Is any battery in Texas earning half its revenue in a few hours?
