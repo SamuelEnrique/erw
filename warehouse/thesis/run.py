@@ -1234,7 +1234,9 @@ MARKET_RESEARCH_GAPS = (
     "niche in the last twelve months that the notes do not hold, the latest sixty days first (a licence or permit, a "
     "construction start, a first operation, a loan or award, a round, a listing, a supply or offtake "
     "agreement with a buyer, an acquisition of a company in the niche, and any order of a governor, a regulator or a grid "
-    "operator that paused, froze or lifted connections, approvals or permits in the niche, with its day and whether it is "
+    "operator that paused, froze or lifted connections, approvals or permits in the niche, a grid operator's market design "
+    "going live that changes how the niche is paid, a federal agency's guidance on a credit, and a tariff that took effect, "
+    "each with its day and whether it is "
     "still in force today), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
     "or a loan authority, the law as it stands today, with its date; (5) the largest private rounds of the last twelve "
     "months in each sub-segment the notes name, whether or not the notes name the company (name, amount, month, lead "
@@ -1620,7 +1622,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     request = pitchbook_request(run_id, niche, geography, [], [{"search_phrases": [t["title"]]} for t in m1["trends"]], key)
     state = {"run_id": run_id, "niche": niche, "stage": stage, "geography": geography, "model": r.model, "small_model": SMALL, "cost": r.cost, "calls": r.calls,
              "searches": r.searches, "sources": r.sources, "erw": r.erw, "notes": notes, "m1": m1, "m2": m2, "picks": picks, "pulls": pulls,
-             "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH}
+             "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH,
+             "scope_check": getattr(r, "scope_record", None) or {}}
     if research_from:
         state["research_from"] = report["research_from"] = r.partial.get("research_from") or []
     return report, request, key, state
@@ -1973,6 +1976,8 @@ def other_figure(r, s, ids, log, where):
                 line = re.sub(r"\^\d+|\[\d+\]", "", re.sub(r"^[#>*\s]+", "", line))      # a footnote mark is not part of the sentence
                 for sent in sentences(clean(line)):
                     sent = re.sub(r"^(?:Tables?|Figures?|Summary|Overview)\s+(?=The\b)", "", sent)
+                    if not tb.established(x.get("url")):      # chain 825 (storage try 2): a vendor blog's figure is not set beside the series
+                        break
                     if 30 <= len(sent) <= 220 and not NOT_SHOWN_TEXT.search(sent) and no_second_figure(sent, s, lambda *_: None, where, every=True) != sent:
                         host = re.sub(r"^www\.", "", (urllib.parse.urlsplit(x.get("url") or "").hostname or ""))
                         log(f"    {where}: a cited passage of {i} gives another figure for the series' measure; quoted after the Fact: {sent[:120]!r}")
@@ -2485,7 +2490,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             item["chart"] = {"kind": "line", "title": clean(s["title"]), "category": 0, "values": [1], "unit": clean(s["unit"])}
             item["series"] = {"id": s["id"], "source": s["source"], "title": clean(s["title"]), "unit": clean(s["unit"]), "freq": s["freq"],
                               "url": browse_url(s) if s["source"] != "ERW" else "", "retrieved": s["retrieved"], "points": len(s["points"]), "cut": s["cut"],
-                              "source_line": series_line(s), "source_id": series_ids.get(n, "")}
+                              "source_line": series_line(s), "source_id": series_ids.get(n, ""),
+                              # chain 825, part C: the record names the license too, so that each figure opens to its table,
+                              # publisher, license, read date and row (the row is the table's own, by entity, variable and period)
+                              "license": table_license(s["url"][4:]) if s["source"] == "ERW" else ""}
             item["no_series"] = ""
         trends.append(item)
     # the verdict on the final round of 6 December: one trend's series said 95 operating reactors and the next trend's
@@ -3006,8 +3014,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     players[:], rounds[:] = gone_companies(r, players, rounds, log)
     players[:], rounds[:], changed[:] = out_of_scope(r, niche, sc, players, rounds, changed, log)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
+    by_src = {x["id"]: x for x in r.sources.values()}
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
-              "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])]),
+              "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
+                                and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
               "changed": changed[:10]}
     if not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed:
         # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
@@ -3077,6 +3087,11 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
     places outside are left out, with their Capital rows. A failed call leaves everything as it was."""
     if not (players or changed) or not sc.get("out_of_scope"):
         return players, rounds, changed
+    rec = getattr(r, "scope_record", None)
+    if rec and getattr(r, "client", None) is None:      # assembled again: the run's own answers, by company and by event
+        out_c = {n: rec["companies"][p["name"]][1] for n, p in enumerate(players, 1) if (rec.get("companies") or {}).get(p["name"], [True])[0] is False}
+        out_e = {n: rec["events"][e["text"]["text"][:160]][1] for n, e in enumerate(changed, 1) if (rec.get("events") or {}).get(e["text"]["text"][:160], [True])[0] is False}
+        return _scope_apply(players, rounds, changed, out_c, out_e, log)
     lines = "\n".join(f"- in: {clean(x.get('item', ''))}" for x in sc.get("in_scope") or []) + "\n" + \
         "\n".join(f"- out: {clean(x.get('item', ''))}" for x in sc.get("out_of_scope") or [])
     comp = "\n".join(f"{n}. {p['name']}: {p.get('kind', '')}; {p.get('role', '') if isinstance(p.get('role'), str) else ''}" for n, p in enumerate(players, 1))
@@ -3093,6 +3108,13 @@ def out_of_scope(r, niche, sc, players, rounds, changed, log):
         return players, rounds, changed
     out_c = {x["n"]: clean(x.get("why", "")) for x in got.get("companies") or [] if isinstance(x.get("n"), int) and x.get("in_scope") is False}
     out_e = {x["n"]: clean(x.get("why", "")) for x in got.get("events") or [] if isinstance(x.get("n"), int) and x.get("in_scope") is False}
+    r.scope_record = {"companies": {p["name"]: [n not in out_c, out_c.get(n, "")] for n, p in enumerate(players, 1)},
+                      "events": {e["text"]["text"][:160]: [n not in out_e, out_e.get(n, "")] for n, e in enumerate(changed, 1)}}
+    return _scope_apply(players, rounds, changed, out_c, out_e, log)
+
+
+def _scope_apply(players, rounds, changed, out_c, out_e, log):
+    """The companies and events the scope check placed outside, left out (with a company's Capital rows), each logged."""
     gone = [p["name"] for n, p in enumerate(players, 1) if n in out_c]
     for n, p in enumerate(players, 1):
         if n in out_c:
@@ -3218,6 +3240,28 @@ def series_checked(t, s, log, where):
         out = out[:a] + new + out[b:]
         shift += len(new) - len(num)
     return out
+
+
+def table_license(table):
+    """Chain 825 (part C): a table's license as the coverage file states it, and the publishers held under a license the
+    ERW does not have (license_status.csv); "" when the table is in neither."""
+    import csv
+    lic, held = "", ""
+    path = os.path.join(ROOT, "warehouse", "metadata", "coverage.csv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                if row.get("table") == table:
+                    lic = (row.get("license") or "").strip()
+                    break
+    path = os.path.join(ROOT, "warehouse", "metadata", "license_status.csv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                if row.get("table") == table and row.get("status") == "license needed":
+                    held = (row.get("publishers") or "").strip()
+                    break
+    return lic + (f" (held: {held})" if held else "")
 
 
 def table_publishers(table):
@@ -3475,6 +3519,7 @@ def assemble_again(path, log, repull=False):
     old = st["report"]
     r = tb.Researcher.__new__(tb.Researcher)
     r.sources, r.erw, r.log = st["sources"], st["erw"], log
+    r.scope_record = st.get("scope_check") or {}      # chain 825: the scope check's answers, used again with no model
     gone = [k for k, x in r.sources.items() if tb.blocked_host(x.get("url"))]
     if gone:      # a page put on the blocked list since the run is not read: its rows are read in the run's other pages
         log(f"  {len(gone)} of the run's sources are on the blocked list today and are not read: {', '.join(sorted({tb.blocked_host(r.sources[k].get('url')) for k in gone}))}")
