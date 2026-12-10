@@ -139,9 +139,13 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         log(f"research: not answered ({why[0]}: {why[1]})")
         return refusal(question, why, in_dir)
     log(f"research: {mod.NAME} picked (its words: {', '.join(why[1])})")
-    for t in mod.TABLES:      # a table held under a license the ERW does not have is never read for an answer
-        if common.license_of(t) not in ("public",):
-            return refusal(question, ("none", [f"{t} is not a public table ({common.license_of(t)})"]), in_dir)
+    notes = []
+    for t in mod.TABLES:      # a held publisher's rows are never read for an answer
+        ok, why_ = common.may_read(t, getattr(mod, "READS", {}).get(t, []))
+        if not ok:
+            return refusal(question, ("none", [why_]), in_dir)
+        if why_:
+            notes.append(why_)
     rows, meta = mod.compute(in_dir)
     n = mod.numbers(rows)
     words_ = mod.card(rows, meta, n)
@@ -150,13 +154,14 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
     header = [f"Energy Research Warehouse (ERW): Research, {mod.TITLE}", f"The question as typed: {question}",
               f"Computed {computed} by warehouse/analysis/research/{os.path.basename(mod.SOURCE_PATH)}; method {common.METHOD_PAGE}"]
     header += [f"Table {x['table']}: publisher {x['publisher']}; license {x['license']}; read {x['read'] or 'not stated in its header'}" for x in lines]
+    header += [f"Rows read: {x}" for x in notes]
     header.append("Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).")
     text = csv_text(rows, header)
     card = {"id": mod.NAME, "card_id": mod.NAME, "kind": "visual", "params": {"question": question}, "inputs_words": {"question": question},
             "numbers": n, "tables": mod.TABLES, "computed_at": computed, "method": common.METHOD_URL, "question": question,
             "source_line": "Source: " + "; ".join(f"{x['publisher']}, ERW table {x['table']}, read {x['read']}" for x in lines) + ".",
             "footnote": ("Rows behind it: " + "; ".join(f"{x['table']} ({x['publisher']}; license {x['license']}; read {x['read']})" for x in lines)
-                         + f". {len(rows)} rows in the CSV. " + method_words(mod)).strip(),
+                         + f". {len(rows)} rows in the CSV. " + "".join(f"Rows read: {x}. " for x in notes) + method_words(mod)).strip(),
             "csv_header": header, "csv_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), **words_}
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)

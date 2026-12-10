@@ -1,0 +1,113 @@
+"""Research answer: how much of the large load ERCOT has approved to energize draws power at its joint peak.
+
+It replaces the question of New York's large-load waits against the time its rules state. The warehouse cannot answer
+that one honestly: NYISO's queue is held under a license the ERW does not have (its terms ask for written permission,
+and none is recorded), the waits measured from dated copies of its queue are an internal table, and no New York rule
+stating a connection time is among the regulators' rules the ERW may show. The nearest question it can answer is
+Texas's, from ERCOT's own Large Load Interconnection Status Update (ercot_large_load_status): for each report, the MW
+of large loads with ERCOT's approval to energize, and the highest hour of those loads drawing together (the
+simultaneous peak). The share is the second over the first. A report that does not state both is not used.
+"""
+
+import os
+
+from common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "large_loads_texas_peak_share"
+TITLE = "HOW MUCH OF TEXAS'S APPROVED LARGE LOAD DRAWS AT ITS PEAK"
+ASKS = ("How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year "
+        "before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)")
+MATCH = [("large load", "large-load", "data center", "datacenter", "large loads"), ("texas", "ercot", "approved", "energize", "peak", "connect", "wait")]
+TABLES = ["ercot_large_load_status"]
+CSV_NAME = "erw_2026_research_large_loads_texas_peak_share.csv"
+
+
+def compute(in_dir=None):
+    d = read_table("ercot_large_load_status", in_dir, keep=lambda c: c["variable"].isin(["approved_to_energize_mw", "observed_simultaneous_peak_mw", "observed_nonsimultaneous_peak_mw"]))
+    if d.empty:
+        raise NoData("no large-load status rows")
+    by = {}
+    for _, r in d.iterrows():
+        by.setdefault(r["ts_utc"][:10], {})[r["variable"]] = (float(r["value"]), r["retrieved_at"], r.get("x_document", ""))
+    rows = []
+    for day in sorted(by):
+        v = by[day]
+        if "approved_to_energize_mw" not in v or "observed_simultaneous_peak_mw" not in v:
+            continue
+        a, s = v["approved_to_energize_mw"][0], v["observed_simultaneous_peak_mw"][0]
+        ns = v.get("observed_nonsimultaneous_peak_mw", (None,))[0]
+        rows.append({"report_day": day, "approved_to_energize_mw": a, "simultaneous_peak_mw": s, "nonsimultaneous_peak_mw": ns,
+                     "simultaneous_share_pct": round(s / a * 100, 4), "table": "ercot_large_load_status",
+                     "document": v["approved_to_energize_mw"][2], "read": v["approved_to_energize_mw"][1]})
+    meta = {"tables": [table_line(t, in_dir) for t in TABLES]}
+    return rows, meta
+
+
+def numbers(rows):
+    last = rows[-1]
+    import datetime as dt
+    cut = (dt.date.fromisoformat(last["report_day"]) - dt.timedelta(days=330)).isoformat()
+    before = next((r for r in reversed(rows) if r["report_day"] <= cut), rows[0])
+    return {"latest_report": last["report_day"], "approved_latest_mw": last["approved_to_energize_mw"], "peak_latest_mw": last["simultaneous_peak_mw"],
+            "share_latest_pct": round(last["simultaneous_share_pct"], 2), "earlier_report": before["report_day"],
+            "approved_earlier_mw": before["approved_to_energize_mw"], "peak_earlier_mw": before["simultaneous_peak_mw"],
+            "share_earlier_pct": round(before["simultaneous_share_pct"], 2), "reports": len(rows)}
+
+
+def card(rows, meta, n):
+    sub = (f"In ERCOT's report of {n['latest_report']}, large loads approved to energize drew {fmt(n['share_latest_pct'], 1)}% of their approved "
+           f"{fmt(n['approved_latest_mw'], 0)} MW at their highest hour together, against {fmt(n['share_earlier_pct'], 1)}% in the report of {n['earlier_report']}")
+    why = (f"ERCOT counted {fmt(n['approved_latest_mw'], 0)} MW of large loads with its approval to energize in the report of {n['latest_report']}; "
+           f"their highest hour drawing together was {fmt(n['peak_latest_mw'], 0)} MW. In the report of {n['earlier_report']} the figures were "
+           f"{fmt(n['approved_earlier_mw'], 0)} MW and {fmt(n['peak_earlier_mw'], 0)} MW. The warehouse holds {n['reports']} reports with both figures; "
+           "the last it holds is the one above, and later reports are not in it. This stands in for New York's large-load waits against its rules, "
+           "which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating "
+           "a connection time is among the rules it may show.")
+    chart = {"kind": "lines", "x": [r["report_day"] for r in rows], "x_label": "ERCOT report",
+             "series": [{"name": "Approved to energize, MW", "type": "line", "unit": "MW", "values": [r["approved_to_energize_mw"] for r in rows]},
+                        {"name": "Highest hour drawing together, MW", "type": "line", "unit": "MW", "values": [r["simultaneous_peak_mw"] for r in rows]}],
+             "y_left_label": "MW", "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout("Approved to energize", n["earlier_report"], f"{fmt(n['approved_earlier_mw'], 0)} MW", n["latest_report"], f"{fmt(n['approved_latest_mw'], 0)} MW"),
+                         callout("Highest hour together", n["earlier_report"], f"{fmt(n['peak_earlier_mw'], 0)} MW", n["latest_report"], f"{fmt(n['peak_latest_mw'], 0)} MW"),
+                         callout("Share drawn at the peak", n["earlier_report"], f"{fmt(n['share_earlier_pct'], 1)}%", n["latest_report"], f"{fmt(n['share_latest_pct'], 1)}%")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, large_loads_texas_peak_share). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip).sort_values("report_day")
+last = d.iloc[-1]
+cut = (pd.Timestamp(last["report_day"]) - pd.Timedelta(days=330)).strftime("%%Y-%%m-%%d")
+before = d[d["report_day"] <= cut].iloc[-1] if (d["report_day"] <= cut).any() else d.iloc[0]
+print("approved_latest_mw=%%.1f" %% last["approved_to_energize_mw"])
+print("peak_latest_mw=%%.1f" %% last["simultaneous_peak_mw"])
+print("share_latest_pct=%%.2f" %% (last["simultaneous_peak_mw"] / last["approved_to_energize_mw"] * 100))
+print("share_earlier_pct=%%.2f" %% (before["simultaneous_peak_mw"] / before["approved_to_energize_mw"] * 100))
+print("reports=%%d" %% len(d))
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, large_loads_texas_peak_share: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring approved_to_energize_mw simultaneous_peak_mw, replace force",
+        "gen double day = date(report_day, \"YMD\")",
+        "sort day",
+        "gen double share = simultaneous_peak_mw / approved_to_energize_mw * 100",
+        "display \"approved_latest_mw=\" %9.1f approved_to_energize_mw[_N]",
+        "display \"share_latest_pct=\" %9.2f share[_N]",
+        "gen long order = _n",
+        "quietly summarize order if day <= day[_N] - 330",
+        "local b = cond(r(N) > 0, r(max), 1)",
+        "display \"share_earlier_pct=\" %9.2f share[`b']",
+        "display \"reports=\" _N",
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)

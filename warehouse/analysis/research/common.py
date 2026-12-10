@@ -73,6 +73,29 @@ def license_of(table):
     return lic
 
 
+def held_publishers(table):
+    """The publishers of a table held under a license the ERW does not have (license_status.csv's publishers column)."""
+    p = os.path.join(ROOT, "warehouse", "metadata", "license_status.csv")
+    with open(p, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["table"] == table and r["status"] == "license needed":
+                return {x.strip() for x in r["publishers"].split(";") if x.strip()}
+    return set()
+
+
+def may_read(table, reads):
+    """(ok, why): a public table may be read; a table marked "license needed" may be read only for the rows of
+    publishers that are not held (`reads`: the publishers the module reads from it), as the findings withhold a held
+    grid's rows and show the rest."""
+    lic = license_of(table)
+    if lic == "public":
+        return True, ""
+    held = held_publishers(table)
+    if lic == "license needed" and reads and not (set(reads) & held):
+        return True, f"{table}: only the rows of {', '.join(reads)} are read; {', '.join(sorted(held))} are held and not read"
+    return False, f"{table} is not a public table ({lic})"
+
+
 def header_retrieved(table, in_dir=None):
     """The day of the table's own "Retrieved:" line, as YYYY-MM-DD (its newest retrieval)."""
     path = os.path.join(in_dir_of(in_dir), table + ".csv")
