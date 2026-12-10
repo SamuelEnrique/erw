@@ -67,6 +67,7 @@ import run_finding  # noqa: E402
 TABLE = "analysis_requests"
 TASK_NAME = "ERW findings worker"          # the scheduled task scripts/register_findings_worker.ps1 registers
 SCANNER = "scanner_daily"                  # a queued row with this finding is the daily scan, not a card
+RESEARCH_QUESTION = "research_question"   # chain 825: a typed question for /internal/research (warehouse/analysis/research)
 OWN_FILES = "findings_worker."             # the lock, the state and the stop file begin so; never a queue row
 MAX_WAIT = 900                             # seconds: the longest wait after turns that failed
 _sleep = time.sleep                        # the tests put a counter here
@@ -340,6 +341,21 @@ def load_again():
     run_finding = importlib.import_module("run_finding")
 
 
+def research_answer(params, in_dir, card_dir):
+    """Chain 825: a typed question from /internal/research answered by the research engine: the card of one of its
+    question modules, its CSV, Python and Stata files rerun, or a plain refusal saying what is held and what is not.
+    Nothing here calls a model."""
+    question = str(params.get("question") or "")[:300]
+    if len(question.strip()) < 8:
+        raise ValueError("the question is too short")
+    path = os.path.join(os.path.dirname(HERE), "research")
+    if path not in sys.path:
+        sys.path.insert(0, path)
+    engine = importlib.import_module("engine")
+    out = os.path.join(card_dir, "research")
+    return engine.answer(question, in_dir, out, log=lambda m: log("  " + m))
+
+
 _LOADED = {"stamp": code_stamp()}
 
 
@@ -383,6 +399,11 @@ def run_one(q, row, machine, in_dir, card_dir, download_dir):
         fresh_code()                                     # session 231: never an older scanner than the one on disk
         if row["finding"] == SCANNER:
             run_scanner(q, row, params, in_dir)
+            return "done"
+        if row["finding"] == RESEARCH_QUESTION:
+            card = research_answer(params, in_dir, card_dir)
+            q.update(rid, {"status": "done", "done_at": now(), "card_id": card["card_id"], "card": json.loads(json.dumps(card, default=common.round6)), "note": ""})
+            log(f"  done: {card['card_id']}")
             return "done"
         path, card = run_finding.run(row["finding"], params, in_dir, card_dir, download_dir, log=lambda m: log("  " + m))
         q.update(rid, {"status": "done", "done_at": now(), "card_id": card["card_id"], "card": json.loads(json.dumps(card, default=common.round6)), "note": ""})

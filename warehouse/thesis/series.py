@@ -319,17 +319,81 @@ def _read(path):
 # words a chart's title needs. Left out: the cohort tables (a queue's requests by the year they entered, whose "active"
 # or "withdrawn" counts are the status now of that year's entrants, not a backlog), the forecasts' revisions and the
 # pipeline's snapshot cells: read by their column names alone they were misread (the runs of 4 December 2026).
+# chain 825 (run 53088e titled a trend "Approved to energize mw, large load fell in 19 June 2026"): a source table whose
+# column names read badly as a chart's title, with the words a reader needs (the place is in the words)
+TITLE_WORDS = {
+    ("ercot_large_load_status", "approved_to_energize_mw"): "large loads with ERCOT's approval to energize",
+    ("ercot_large_load_status", "observed_nonsimultaneous_peak_mw"): "ERCOT's approved large loads' own monthly peaks added together",
+    ("ercot_large_load_status", "observed_simultaneous_peak_mw"): "ERCOT's approved large loads at their highest hour together",
+    ("ercot_large_load_status", "new_submissions_mw"): "large-load requests newly submitted to ERCOT, MW",
+    ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
+    # run 148211: "Time adjusted capacity, nuclear, all rose in 2025"
+    ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation (the year's monthly average)",
+    ("iso_curtailment_monthly", "caiso:ISO", "curtailed_solar_mwh"): "CAISO solar output curtailed in the month",
+    ("iso_curtailment_monthly", "caiso:ISO", "curtailed_wind_mwh"): "CAISO wind output curtailed in the month",
+    ("iso_curtailment_monthly", "spp:SPP", "curtailed_solar_mwh"): "SPP solar output curtailed in the month",
+    ("iso_curtailment_monthly", "spp:SPP", "curtailed_wind_mwh"): "SPP wind output curtailed in the month",
+    ("iso_curtailment_monthly", "caiso:ISO", "share_curtailed_pct"): "share of CAISO's wind and solar output curtailed in the month",
+    ("iso_curtailment_monthly", "spp:SPP", "share_curtailed_pct"): "share of SPP's wind and solar output curtailed in the month",
+    ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
+}
+# chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
+# approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
+# The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the
+# total approved through each year is drawn to the last ended year, so the years after the latest approval stand level.
+EVENT_SERIES = [
+    {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_mwt_cumulative", "source": "ERW", "table": "nrc_license_actions",
+     "entity": "nrc_uprates:US", "variable": "approved_mwt_cumulative", "unit": "MWt", "freq": "P1Y",
+     "title": "megawatts thermal of power uprates the NRC has approved in total, United States"},
+    {"id": "erw:nrc_license_actions|nrc_uprates:US|approved_count_cumulative", "source": "ERW", "table": "nrc_license_actions",
+     "entity": "nrc_uprates:US", "variable": "approved_count_cumulative", "unit": "count", "freq": "P1Y",
+     "title": "power uprates the NRC has approved in total, United States"},
+]
+EVENT_TABLES = {e["table"] for e in EVENT_SERIES}
+
+
+def event_points(table, variable, df, now):
+    """[(period, value)] of an EVENT_SERIES entry, from its events table's rows."""
+    import pandas as pd
+    if table == "nrc_license_actions":
+        u = df[(df["event_type"] == "power_uprate") & (df["status"] == "approved")].copy()
+        u["y"] = pd.to_numeric(u["event_date"].astype(str).str[:4], errors="coerce")
+        u["m"] = pd.to_numeric(u["x_uprate_mwt"], errors="coerce")
+        u = u.dropna(subset=["y"])
+        if u.empty:
+            return []
+        by = u.groupby("y").agg(n=("m", "size"), mwt=("m", "sum"))
+        out, n, mwt = [], 0, 0.0
+        for y in range(int(by.index.min()), int(now[:4])):      # to the last ended year
+            if y in by.index:
+                n, mwt = n + int(by.loc[y, "n"]), mwt + float(by.loc[y, "mwt"])
+            out.append((f"{y}-01-01", round(mwt, 1) if variable == "approved_mwt_cumulative" else float(n)))
+        return out
+    raise RuntimeError(f"no event series for {table}")
+
+
+FULL_YEARS_ONLY = {"nuclear_fleet_status"}      # chain 825: yearly rows built from daily data, drawn for ended years only
 DERIVED_OK = {
     "interconnection_queue_summary": {"mw_entered": "MW of requests entering the interconnection queue in the year",
-                                      "requests_entered": "requests entering the interconnection queue in the year",
-                                      "on_median_years_to_operation": "median years from request to operation, projects that began operating in the year"},
-    "interconnection_durations_summary": {"median_months": "median months from queue entry to operation, projects that began operating in the year",
-                                          "projects": "projects that began operating in the year, from the queue",
-                                          "mw": "MW that began operating in the year, from the queue"},
+                                      "requests_entered": "requests entering the interconnection queue in the year"},
+    # chain 825 (session 15201, part A2): the ERW's recomputed median (65.3 months in 2025) disagrees with Berkeley Lab's own
+    # published median (60.8 months, tab 38) because the public file holds about half of the projects Berkeley Lab counts:
+    # row 58 for window 1. Until it lands, the queue summary's years to operation (the same computation) and the durations'
+    # MW are not offered, and the median and sample size are the publisher's own (a corrected copy, THESIS_TABLE_OVER)
+    "interconnection_durations_summary": {"median_months": "median months from interconnection request to operation, generation projects (power plants, not loads) that began operating in the year (Berkeley Lab)",
+                                          "projects": "projects that began operating in the year in Berkeley Lab's sample"},
     "interconnection_agreements_by_grid": {"mw_signed_in_year": "MW of interconnection agreements signed in the year",
                                            "projects_signed_in_year": "interconnection agreements signed in the year"},
     "grid_peak_vs_capacity": {"peak_demand_mw": "the year's peak hourly demand", "capacity_mw": "generating capacity online at the end of the year"},
-    "nuclear_fleet_status": {"capacity_mw": "nuclear capacity", "reactors": "reactors operating"},
+    # chain 825 (session 15201): the capacity is the sum of each reactor's highest daily capacity in EIA's nuclear outage
+    # data, not EIA's net summer capacity (99,220 MW against 96,852 MW in 2025): the title says which, so that a Fact does
+    "nuclear_fleet_status": {"capacity_mw": "nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day)",
+                             "reactors": "reactors operating at the year's end"},
+    # chain 825 (session 15201, batteries back for niches): the fleet of batteries operating at each month's end, from
+    # EIA-860M (docs/methods/storage_buildout.md). The planned columns are a developer's dates, not observations: not offered
+    "storage_buildout_monthly": {"battery_operating_mw": "battery storage operating at the month's end (power)",
+                                 "battery_operating_mwh": "battery storage operating at the month's end (energy)",
+                                 "battery_operating_mw_net_added_12m": "battery storage power added, net, in the twelve months to the month"},
     "carbon_intensity_monthly": None,
     "state_generation_mix_monthly": None,
     "iso_curtailment_monthly": None,
@@ -370,7 +434,11 @@ def thin_ends(pts, counts, log=None, what=""):
 # months (the durations summary): 5.44 years is 65.3 months. A trend is not drawn with a series that measures what an
 # earlier trend's chart already measures: the same id, the same table, entity and variable, or a pair named here.
 SAME_MEASURE = {("interconnection_queue_summary", "on_median_years_to_operation"): "median time from request to operation",
-                ("interconnection_durations_summary", "median_months"): "median time from request to operation"}
+                ("interconnection_durations_summary", "median_months"): "median time from request to operation",
+                # chain 825 (run 148211 drew both as two trends): the fleet's capacity, by EIA's monthly survey and by its
+                # daily outage file, is one measure; a tuple names the place both keys share
+                ("eia_capacity_factors_annual", "time_adjusted_capacity"): ("nuclear fleet capacity", "US", "eia_epa_cf:nuclear:all"),
+                ("nuclear_fleet_status", "capacity_mw"): ("nuclear fleet capacity", "US", "nuclear_fleet:US")}
 
 
 def measure_key(e):
@@ -378,6 +446,10 @@ def measure_key(e):
     if e.get("source") == "ERW":
         same = SAME_MEASURE.get((e.get("table"), e.get("variable")))
         parts = str(e.get("entity", "")).split(":")
+        if isinstance(same, tuple):      # (measure, place, the one entity it holds for)
+            if str(e.get("entity", "")) == same[2]:
+                return ("measure", same[0], same[1])
+            same = None
         if same and (len(parts) < 3 or parts[2] == "all"):
             return ("measure", same, parts[1] if len(parts) > 1 else parts[0])
         return ("erw", e.get("table"), e.get("entity"), e.get("variable"))
@@ -386,7 +458,7 @@ def measure_key(e):
 
 def one_chart_a_measure(picks, by_id, log=None):
     """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged."""
-    out, seen = {}, {}
+    out, seen, tables = {}, {}, {}
     for n in sorted(picks):
         e = by_id.get(picks[n]["id"]) or {"id": picks[n]["id"]}
         k = measure_key(e)
@@ -394,6 +466,15 @@ def one_chart_a_measure(picks, by_id, log=None):
             if log:
                 log(f"  trend {n}: {picks[n]['id']} measures what trend {seen[k][0]}'s chart ({seen[k][1]}) measures; the trend is not drawn")
             continue
+        # chain 825 (run 53088e drew three of four trends from ERCOT's one large-load report, two of them its two peaks):
+        # at most two charts from one table
+        t = e.get("table") if e.get("source") == "ERW" else None
+        if t and tables.get(t, 0) >= 2:
+            if log:
+                log(f"  trend {n}: {picks[n]['id']} would be the third chart from the table {t}; the trend is not drawn")
+            continue
+        if t:
+            tables[t] = tables.get(t, 0) + 1
         seen[k] = (n, picks[n]["id"])
         out[n] = picks[n]
     return out
@@ -402,6 +483,9 @@ def one_chart_a_measure(picks, by_id, log=None):
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
+    own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable)) or next((e["title"] for e in EVENT_SERIES if (e["table"], e["entity"], e["variable"]) == (table, entity, variable)), None)
+    if not words and own:
+        return own      # the words name the place already
     what = words or variable.replace("_", " ")
     where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
     where = where.replace(":", ", ").replace("_", " ")
@@ -447,6 +531,9 @@ def warehouse_catalog(table_dir, log=None):
             out.append({"id": f"erw:{c['table']}|{ent}|{var}", "source": "ERW", "table": c["table"], "entity": ent, "variable": var,
                         "unit": key[2] if unit else "", "freq": c["interval"], "title": title_of(c["table"], ent, var),
                         "span": f"{part['ts_utc'].min()[:10]} to {part['ts_utc'].max()[:10]}", "n": int(len(part))})
+    for e in EVENT_SERIES:      # chain 825: series computed from an events table, when the table is on this machine
+        if os.path.exists(os.path.join(table_dir, e["table"] + ".csv")):
+            out.append(dict(e, span="from the table's first event to the last ended year", n=0))
     if log:
         log(f"    warehouse catalog: {len(out)} series in {len(keep)} tables of the coverage file")
     return out
@@ -626,9 +713,21 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     counts = None
     if src == "ERW":
         path = os.path.join(table_dir, entry["table"] + ".csv")
+        # chain 825 (session 15201): a corrected copy of a table, kept while its fix waits to land (THESIS_TABLE_OVER names
+        # the folder; the run's log and the state name the copy read), is read in place of the warehouse's own
+        over = os.environ.get("THESIS_TABLE_OVER", "")
+        if over and os.path.exists(os.path.join(over, entry["table"] + ".csv")):
+            path = os.path.join(over, entry["table"] + ".csv")
+            if log:
+                log(f"    {entry['table']}: read from the corrected copy {path} (THESIS_TABLE_OVER), not the warehouse's own")
         if not os.path.exists(path):
             path = _restore(entry["table"], os.path.join(ROOT, "runs", "thesis_tables"), log)      # never into warehouse/output
         df, head = _read(path)
+        if entry["table"] in EVENT_TABLES:      # chain 825: a series computed from an events table's rows
+            import pandas as pd
+            ev = event_points(entry["table"], entry["variable"], df, now)
+            df = pd.DataFrame({"entity": entry["entity"], "variable": entry["variable"], "unit": entry.get("unit", ""),
+                               "ts_utc": [p for p, _ in ev], "value": [v for _, v in ev]})
         part = df[(df["entity"] == entry["entity"]) & (df["variable"] == entry["variable"])]
         # session 12410 (window 3's hostile read T2): a publisher's projection (eia411's x_projected, made in 2016) is
         # not an observation, and is not drawn as one
@@ -637,11 +736,20 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if entry.get("unit") and "unit" in df.columns:
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
+        if entry["table"] in FULL_YEARS_ONLY and pts and pts[-1][0][:4] == now[:4]:
+            # chain 825 (both verdicts on run 1a6cba: "94 reactors operating at the year's end in 2026", on 10 December):
+            # a yearly figure built from daily data is drawn only for a year that has ended
+            if log:
+                log(f"    {entry['id']}: the year {now[:4]} has not ended; its value is not drawn")
+            pts = [p for p in pts if p[0][:4] != now[:4]]
         cv = COUNT_OF.get((entry["table"], entry["variable"]))      # session 12410 (T9): the counts the values rest on
         if cv:
             cnt = df[(df["entity"] == entry["entity"]) & (df["variable"] == cv)]
             counts = {r["ts_utc"][:10]: (_num(r["value"]) or 0) for _, r in cnt.iterrows()}
         retrieved = (re.search(r"[Rr]etrieved[^0-9]*(\d{4}-\d{2}-\d{2})", head) or [None, ""])[1]
+        if not retrieved:      # chain 825: "Retrieved: 20261023T205539Z (UTC)"
+            m = re.search(r"[Rr]etrieved[^0-9]*(\d{4})(\d{2})(\d{2})T", head)
+            retrieved = f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
         url, note = f"erw:{entry['table']}", f"ERW table {entry['table']}"
     elif src == "EIA":
         key = os.environ.get("EIA_API_KEY") or _env_key("EIA_API_KEY")
