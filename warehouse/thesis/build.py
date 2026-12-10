@@ -96,7 +96,25 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
                  "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
                  "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
-                 "techwiredaily.net", "dopeswagyolo.com", "unite.ai")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
+                 "techwiredaily.net", "dopeswagyolo.com", "unite.ai",
+                 # chain 825 (run 1a6cba of 10 December): an investing app's "statistics" page behind the fleet's figures,
+                 # a site of machine-written articles behind the uprates' total, a story aggregator behind the restart
+                 # dates and a writer's own site behind a restart's delay, each where EIA, the NRC or the company says it
+                 "walnutinvest.com", "energy.ai.studio", "voltgridnews.com", "rogerrapoport.com",
+                 # the verdicts on nuclear try 2 (run 6dd2ca): an advocacy aggregator behind a risk, a small-cap promotion
+                 # site behind two company rows, a personal code repository inside a trend's Fact
+                 "nuclear-news.net", "mugglehead.com", "github.com", "raw.githubusercontent.com", "gist.github.com",
+                 # the verdicts on nuclear try 3 and datacenter try 1: a scraper, a ranking site and course pages (the
+                 # data vendors they named, Dealroom and Caplight, stay readable and labeled by the ruling of 8 October 2026)
+                 "byteseu.com", "wisevoter.com", "mlq.ai", "marketscale.com",
+                 # datacenter try 2: a market-report seller, and a private-market data vendor of the PitchBook kind (the
+                 # judges' brief bars them; Dealroom and CB Insights stay readable and labeled by the ruling of 8 October)
+                 "indexbox.io", "caplight.com",
+                 # storage try 1: a market-report seller, and private-market data vendors of the PitchBook kind
+                 "nextmsc.com", "forgeglobal.com",
+                 # storage try 2: pages written by machines, a pitch-template seller, vendor lists and a personal library of PDFs
+                 "mental-momentum.ai", "quickmarketpitch.com", "exa.ai", "citizenportal.ai", "deyeess.com",
+                 "tycorunenergy.com", "sabanakman.com")      # Sacra stays readable and labeled (tests 158 and 160, the ruling of 8 October)      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires
@@ -518,7 +536,7 @@ def capital_checked(r, x, log):
         names = [n for n in names if len(n) > 2 and n.lower() not in ("not disclosed", "others", "existing investors", "lead",
                                                                            "anchor", "strategic investments from")]
         # a phrase before a name ("strategic investments from JERA") is not part of it; a name starts with a capital
-        names = [re.sub(r"^[a-z0-9$ .,%-]*from\s+", "", n).strip() for n in names]
+        names = [re.sub(r"^[a-z0-9$ .,%-]*\bfrom\s+", "", n).strip() for n in names]
         kept = [n for n in names if n[:1].isupper() and _norm(n) in pool]
         investors = "; ".join(dict.fromkeys(kept))
     if (x["investors"] or "").strip().lower().startswith(("not disclosed", "not named")):

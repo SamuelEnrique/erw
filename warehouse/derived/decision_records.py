@@ -217,16 +217,32 @@ def record_load(ci_dir, log):
     for g, v in by.items():
         log(f"  intensity by month, {g}: {len(v)} months, {min(v)} to {max(v)}; days with an hour missing "
             f"{sum(len(r[3]) for r in v.values())}")
-    return dict(kind="load", question="A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2.",
+    return dict(kind="load", question="A 300 MW flat load: Texas or California? The wholesale cost of energy, the wait where it is held, and the CO2.",
                 mw=300, options=[dict(grid="ercot"), dict(grid="caiso")], intensity=dict(table=bc.CI_TABLE, variable=bc.CI_VARIABLE,
                 entities=LOAD_BAS, months=by),
-                tables=sorted({bc.CI_TABLE, "large_load_waits"} | set(dc_index().get("tables", []))))
+                # the laptop's row FW30: the wait row's figures are stated ones (large_load_statements); large_load_waits
+                # only where the waits file measures a stage for either grid
+                tables=sorted({bc.CI_TABLE, "large_load_statements"} | wait_tables_measured(["ercot", "caiso"])
+                              | set(dc_index().get("tables", []))))
 
 
-def how_soon_built():
-    """large_load_waits reaches the site only as the aggregates of site/data/datacenter/how_soon.json: its build time."""
+def how_soon():
     with open(os.path.join(ROOT, "site", "data", "datacenter", "how_soon.json"), encoding="utf-8") as f:
-        return json.load(f).get("built_at_utc", "not stated") + " (site/data/datacenter/how_soon.json)"
+        return json.load(f)
+
+
+def how_soon_built(table="large_load_waits"):
+    """large_load_waits and large_load_statements reach the site only through site/data/datacenter/how_soon.json: the
+    table's own retrieval as that file records it, else the file's build time."""
+    h = how_soon()
+    got = (h.get("tables", {}).get(table) or {}).get("retrieved")
+    return (got or h.get("built_at_utc", "not stated")) + " (site/data/datacenter/how_soon.json)"
+
+
+def wait_tables_measured(grids):
+    """{"large_load_waits"} if the waits file measures a stage for any of the grids, else nothing (row FW30)."""
+    g = how_soon().get("grids", {})
+    return {"large_load_waits"} if any((g.get(x) or {}).get("stages") for x in grids) else set()
 
 
 def dc_index():
@@ -362,7 +378,7 @@ def main(argv=None):
         return ex.header_value(p, "Retrieved: ").split(" (UTC)")[0] if os.path.exists(p) else "not on this machine"
     facts = table_facts(names)
     for t in names:
-        facts[t]["retrieved"] = got_at(t) if t != "large_load_waits" else how_soon_built()
+        facts[t]["retrieved"] = how_soon_built(t) if t in ("large_load_waits", "large_load_statements") else got_at(t)
     doc = dict(what="ERW: the worked decision records of /internal/decisions, made from real rows (chain 820). Modeled under the "
                     "stated assumptions; average carbon rates, not marginal; never savings.",
                built=run_at, built_by="warehouse/derived/decision_records.py",

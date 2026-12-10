@@ -153,7 +153,7 @@ class EveryRoute(unittest.TestCase):
         self.assertEqual(reads, [
             "app/api/analysis/route.ts", "app/api/ask/route.ts", "app/api/play/finish/route.ts", "app/api/play/score/route.ts", "app/api/subscribe/confirm/route.ts", "app/api/subscribe/route.ts",
             "app/api/thesis/pitchbook/route.ts", "app/api/thesis/provider/route.ts", "app/api/thesis/run/route.ts", "app/api/unsubscribe/route.ts", "app/api/usage/route.ts",
-            "app/internal/findings/state/route.ts", "app/internal/unlock/route.ts",
+            "app/internal/findings/state/route.ts", "app/internal/research/ask/route.ts", "app/internal/unlock/route.ts",
         ], "a route that reads a body was added or removed: cap it, guard it, and bring this list up to date")
 
     def test_every_post_asks_the_guard_and_names_its_origin(self):

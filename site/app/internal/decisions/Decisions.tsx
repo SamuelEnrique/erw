@@ -13,14 +13,15 @@ const licenseWords = (license: string, status?: string) => (status && /license n
 const tons = (v: number | null, signed = false) => (v === null ? null : `${signed && v > 0 ? "+" : v < 0 ? "-" : ""}${Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: 0 })} t CO2`);
 
 // session 15005 (FW15): each figure's span beside it, so dollars over a life and tons over a year are not read as one period
-const Over = ({ w }: { w?: string }) => (w ? <span className="ml-1 text-xs text-muted" data-over>{w}</span> : null);
+// the laptop's row FW29: its own block under the figure, at the small type's own leading, so it does not take the figure's
+const Over = ({ w }: { w?: string }) => (w ? <span className="block text-xs leading-snug text-muted" data-over>{w}</span> : null);
 
 function Side({ o, usdOver, tOver }: { o: Option; usdOver?: string; tOver?: string }) {
   return (
     <div className="border border-rule p-2" data-option={o.label.slice(0, 1)}>
       <p className="text-sm font-semibold">{o.label}</p>
       <p className="text-xs text-muted">{o.place}, {o.mw.toLocaleString("en-US", { maximumFractionDigits: 2 })} MW</p>
-      <p className="mt-1 text-lg tabular-nums" data-usd>{usd(o.usd) ? <>{usd(o.usd)}<Over w={usdOver} /></> : <span className="text-sm text-muted">USD not held: {o.usdWhy}</span>}</p>
+      <p className="mt-1 text-lg tabular-nums" data-usd>{usd(o.usd) ? <>{usd(o.usd)}<Over w={o.usdOver ?? usdOver} /></> : <span className="text-sm text-muted">USD not held: {o.usdWhy}</span>}</p>
       <p className="text-lg tabular-nums" data-t>{tons(o.t) ? <>{tons(o.t)}<Over w={tOver} /></> : <span className="text-sm text-muted">t CO2 not held: {o.tWhy}</span>}</p>
       {o.rows?.length ? (
         <dl className="mt-1 text-xs">
@@ -30,8 +31,8 @@ function Side({ o, usdOver, tOver }: { o: Option; usdOver?: string; tOver?: stri
         </dl>
       ) : null}
       <details className="mt-1 text-xs">
-        <summary className="cursor-pointer text-muted">Assumptions ({o.assumptions.length})</summary>
-        <ul className="ml-4 list-disc">{o.assumptions.map((s) => <li key={s}>{s}</li>)}</ul>
+        <summary className="cursor-pointer text-muted">Assumptions ({(o.assumptions ?? []).length})</summary>
+        <ul className="ml-4 list-disc">{(o.assumptions ?? []).map((s) => <li key={s}>{s}</li>)}</ul>
       </details>
     </div>
   );
