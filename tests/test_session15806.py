@@ -601,6 +601,29 @@ class ReserveMargin(unittest.TestCase):
             self.assertEqual(c["id"], "research_refusal")
 
 
+class WindSolarShare(unittest.TestCase):
+    """Chain 840 (D2, the sixty's i03): wind or solar over net generation, hours both tables hold, 99 percent."""
+
+    def test_a_month_share_over_hours_both_hold(self):
+        import engine
+        import pandas as pd
+        hours = pd.date_range("2026-03-01 06:00", "2026-04-01 06:00", freq="h", inclusive="left", tz="UTC")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "eia930_ba_wind_solar_hourly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261118T002246Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,retrieved_at\n")
+                for t in hours:
+                    f.write(f"eia930:ERCO,net_generation_wind_mw,{t.strftime('%Y-%m-%dT%H:00:00Z')},250,MW,2026-11-18T00:22:46Z\n")
+            with open(os.path.join(d, "eia930_ba_supply_hourly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T200640Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit\n")
+                for t in hours[:-2]:      # two hours not held: left out of both sums
+                    f.write(f"eia930:ERCO,net_generation_mw,{t.strftime('%Y-%m-%dT%H:00:00Z')},1000,MW\n")
+            c = engine.answer("What share of ERCOT's generation came from wind in March 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "wind_solar_share")
+            self.assertEqual((n["hours"], n["share_pct"]), (742, 25.0))
+            self.assertIn("lack 2 hours of March 2026, on 31 March", c["why"])
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")

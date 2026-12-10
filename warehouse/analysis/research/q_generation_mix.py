@@ -24,7 +24,8 @@ TITLE = "WHAT GENERATED THE ELECTRICITY"
 ASKS = "How much electricity did a state or the US generate from each fuel, in a whole year or the latest month held?"
 MATCH = [("generat",), ("wind", "solar", "gas", "coal", "nuclear", "hydro", "fuel", "oil", "renewable", "source"),
          ("electricity", "power", "mwh", "twh", "gwh")]
-AVOID = ("outage", "out of service", "offline", "capacity", "curtail", "forecast", "emission", "carbon")
+AVOID = ("outage", "out of service", "offline", "capacity", "curtail", "forecast", "emission", "carbon",
+         " ercot", " caiso", " spp ", "southwest power pool")      # chain 840 (D2, i03): a grid is not a state; the grid share answer reads it
 PLACES = set(ALL_STATES)
 COVERS = set()
 TAKES_QUESTION = True
