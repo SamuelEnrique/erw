@@ -1,0 +1,152 @@
+"""Research answer: CAISO's day-ahead price at one of its three trading hubs over a year: the highest and lowest hour, the
+hours below zero, and the mean.
+
+Chain 840 (part D2, the sixty's d11 and s10, refused until now). CAISO's day-ahead locational marginal prices (OASIS
+PRC_LMP, market DAM) at its trading hubs, as the warehouse holds them (iso_hub_prices_history, variable lmp_dam, USD per
+MWh, each hour): SP15 (TH_SP15_GEN-APND), NP15 (TH_NP15_GEN-APND) and ZP26 (TH_ZP26_GEN-APND). The question names the hub
+(SP15 when it names CAISO alone, which the card says). The year is the one named, or the latest past year held; a year's
+hours are those of California's local standard time (UTC-8), and a year is answered only when at least 99 percent of its
+hours are held (the card then says which days lack hours; an hour not held is not filled). The mean is of the hours, not
+weighted by load. Real-time prices are not read here.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
+
+NAME = "hub_price_year"
+TITLE = "A CAISO HUB'S DAY-AHEAD PRICE OVER A YEAR"
+ASKS = "What was the day-ahead price at CAISO's SP15, NP15 or ZP26 hub over a year: its highest and lowest hour, its hours below zero, and its mean?"
+MATCH = [("sp15", "np15", "zp26", "caiso"), ("price", "lmp"), ("day ahead", "hour", "negative", "below zero", "highest", "lowest", "average", "mean")]
+AVOID = ("real time", "realtime", "premium", "spread", "batter", "earn", "revenue", "forecast", "carbon", "co2", "emission", "gas price", "retail",
+         "bill", "residential", "commercial", "industrial", "peak demand", "load")
+PLACES = {"caiso", "california"}
+COVERS = {"price"}
+TAKES_QUESTION = True
+ANY_YEAR = True
+TABLES = ["iso_hub_prices_history"]
+READS = {"iso_hub_prices_history": ["CAISO"]}      # only CAISO's rows; ISO-NE, MISO and NYISO are held under a license the ERW does not have and are not read
+HUBS = {"sp15": "caiso:TH_SP15_GEN-APND", "np15": "caiso:TH_NP15_GEN-APND", "zp26": "caiso:TH_ZP26_GEN-APND"}
+OFFSET = -8
+CSV_NAME = "erw_2026_research_hub_price_year.csv"
+
+
+def read_question(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    hubs = [h for h in HUBS if f" {h} " in q]
+    if len(hubs) > 1:
+        raise NoData("the question names more than one hub; this answer reads one")
+    if " this year " in q:
+        raise NoData("this year is not over; this answer reads a year named, or the latest past year")
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads one")
+    return (hubs[0] if hubs else "sp15"), bool(hubs), (years[0] if years else None)
+
+
+def compute(in_dir=None, question=None):
+    hub, named, year = read_question(question)
+    ent = HUBS[hub]
+    d = read_table("iso_hub_prices_history", in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "lmp_dam"))
+    if d.empty:
+        raise NoData(f"no day-ahead prices are held for CAISO's {hub.upper()} hub")
+    t = pd.to_datetime(d["ts_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True)
+    d = d.assign(local=(t + pd.Timedelta(hours=OFFSET)).dt.tz_localize(None))
+    d = d.drop_duplicates("local")
+    d["year"] = d["local"].dt.year.astype(str)
+    need = {y: pd.date_range(f"{y}-01-01", f"{int(y) + 1}-01-01", freq="h", inclusive="left") for y in d["year"].unique()}
+    held = d.groupby("year")["local"].nunique().to_dict()
+    near = sorted(y for y in held if held[y] >= 0.99 * len(need[y]))
+    if year is not None:
+        if year not in near:
+            raise NoData(f"the table holds {held.get(year, 0):,} of the hours of {year} at {hub.upper()}, under 99 percent")
+        kind = "the year named"
+    else:
+        past = [y for y in near if int(y) < pd.Timestamp.now(tz="UTC").year]
+        if not past:
+            raise NoData(f"the table holds no past year at {hub.upper()} with 99 percent of its hours")
+        year, kind = past[-1], "no year was named: the latest past year held"
+    g = d[d["year"] == year]
+    lacking = sorted({h.strftime("%d %B").lstrip("0") for h in need[year].difference(pd.DatetimeIndex(g["local"]))})
+    rows = [{"hub": hub.upper(), "entity": ent, "hour_utc": r["ts_utc"], "usd_per_mwh": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]}
+            for _, r in g.sort_values("ts_utc").iterrows()]
+    words = f"CAISO's {hub.upper()} hub" + ("" if named else " (the question names no hub: SP15, CAISO's southern hub, is read)")
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub.upper(), "words": words, "year": year, "kind": kind,
+                  "hours_in_year": len(need[year]), "lacking": lacking,
+                  "asks": f"What was the day-ahead price at CAISO's {hub.upper()} hub in {year}: its highest and lowest hour, its hours below zero, and its mean? ({kind})"}
+
+
+def local_day(hour_utc):
+    return (pd.Timestamp(hour_utc) + pd.Timedelta(hours=OFFSET)).strftime("%d %B %Y").lstrip("0")
+
+
+def numbers(rows):
+    v = [r["usd_per_mwh"] for r in rows]
+    hi = max(rows, key=lambda r: r["usd_per_mwh"])
+    lo = min(rows, key=lambda r: r["usd_per_mwh"])
+    return {"hours": len(v), "mean_usd": round(sum(v) / len(v), 4), "max_usd": hi["usd_per_mwh"], "max_hour_utc": hi["hour_utc"],
+            "min_usd": lo["usd_per_mwh"], "min_hour_utc": lo["hour_utc"], "negative_hours": sum(1 for x in v if x < 0),
+            "zero_or_below_hours": sum(1 for x in v if x <= 0)}
+
+
+def card(rows, meta, n):
+    whole = n["hours"] == meta["hours_in_year"]
+    span = f"all {fmt(n['hours'], 0)} hours" if whole else f"the {fmt(n['hours'], 0)} of {fmt(meta['hours_in_year'], 0)} hours held"
+    sub = (f"In {meta['year']}, the day-ahead price at CAISO's {meta['hub']} hub was below zero in {fmt(n['negative_hours'], 0)} of {span}; its highest hour "
+           f"was USD {fmt(n['max_usd'], 2)} per MWh, on {local_day(n['max_hour_utc'])}, its lowest USD {fmt(n['min_usd'], 2)}, and its mean "
+           f"USD {fmt(n['mean_usd'], 2)}")
+    gap = "" if whole else (f" The table lacks {meta['hours_in_year'] - n['hours']} hours of {meta['year']}, on {', '.join(meta['lacking'][:8])}"
+                            f"{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
+    why = (f"CAISO's day-ahead locational marginal price (OASIS PRC_LMP) at {meta['words']}, each hour of {meta['year']} in California's local standard "
+           f"time ({meta['kind']}).{gap} The highest hour is the one beginning {n['max_hour_utc'][:13].replace('T', ' ')}:00 UTC; the lowest the one "
+           f"beginning {n['min_hour_utc'][:13].replace('T', ' ')}:00 UTC. The mean is of the hours, not weighted by load; "
+           f"{fmt(n['zero_or_below_hours'], 0)} hours were at zero or below.")
+    month = {}
+    for r in rows:
+        m = (pd.Timestamp(r["hour_utc"]) + pd.Timedelta(hours=OFFSET)).strftime("%Y-%m")
+        month[m] = month.get(m, 0) + (1 if r["usd_per_mwh"] < 0 else 0)
+    ms = sorted(month)
+    chart = {"kind": "bars_free", "x": ms, "x_label": f"Month of {meta['year']}, CAISO {meta['hub']}",
+             "series": [{"name": "Hours with a day-ahead price below zero", "type": "bar", "unit": "hours", "values": [month[m] for m in ms]}],
+             "y_left_label": "hours", "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"CAISO {meta['hub']}, day-ahead", meta["year"], f"{fmt(n['negative_hours'], 0)} hours below zero",
+                                 "highest hour", f"USD {fmt(n['max_usd'], 2)}")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, hub_price_year). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+v = d["usd_per_mwh"]
+print("hours=%%d" %% len(v))
+print("mean_usd=%%.4f" %% v.mean())
+print("max_usd=%%.5f" %% v.max())
+print("min_usd=%%.5f" %% v.min())
+print("negative_hours=%%d" %% (v < 0).sum())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, hub_price_year: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring usd_per_mwh, replace force",
+        'display "hours=" _N',
+        "summarize usd_per_mwh",
+        'display "mean_usd=" %12.4f r(mean)',
+        'display "max_usd=" %12.5f r(max)',
+        'display "min_usd=" %12.5f r(min)',
+        "count if usd_per_mwh < 0",
+        'display "negative_hours=" r(N)',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)

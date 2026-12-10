@@ -368,6 +368,45 @@ class Capacity(unittest.TestCase):
         self.assertEqual(engine.pick("How much battery storage capacity does California have?")[0].NAME, "battery_capacity")
 
 
+class Hub(unittest.TestCase):
+    """Chain 840 (D2, the sixty's d11 and s10): a CAISO hub's day-ahead year; only CAISO's rows of a licensed table."""
+
+    def run_q(self, q, drop_day=None):
+        import engine
+        import pandas as pd
+        hours = pd.date_range("2025-01-01 08:00", "2026-01-01 08:00", freq="h", inclusive="left", tz="UTC")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "iso_hub_prices_history.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T200640Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,market,retrieved_at\n")
+                for i, t in enumerate(hours):
+                    if drop_day and (t - pd.Timedelta(hours=8)).strftime("%Y-%m-%d") == drop_day:
+                        continue
+                    v = -5.0 if i % 100 == 0 else 30.0 + (i % 7)
+                    if i == 5000:
+                        v = 250.0
+                    f.write(f"caiso:TH_SP15_GEN-APND,lmp_dam,{t.strftime('%Y-%m-%dT%H:00:00Z')},{v},USD/MWh,PT1H,caiso,2026-12-10T20:06:40Z\n")
+                    f.write(f"miso:INDIANA.HUB,lmp_dam,{t.strftime('%Y-%m-%dT%H:00:00Z')},999,USD/MWh,PT1H,miso,2026-12-10T20:06:40Z\n")
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_highest_hour_and_hours_below_zero(self):
+        c = self.run_q("In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?")
+        self.assertEqual(c["id"], "hub_price_year")
+        n = c["numbers"]
+        self.assertEqual(n["hours"], 8760)
+        self.assertEqual(n["negative_hours"], 87)       # every hundredth hour, 0 to 8,700, less hour 5,000 (the highest)
+        self.assertEqual(n["max_usd"], 250.0)
+        self.assertNotIn("999", c["subtitle"])           # the MISO row is held and not read
+
+    def test_a_year_short_of_hours(self):
+        c = self.run_q("What was the highest hourly day-ahead price at SP15 in 2025?", drop_day="2025-03-02")
+        self.assertEqual(c["numbers"]["hours"], 8736)
+        self.assertIn("the 8,736 of 8,760 hours held", c["subtitle"])
+        self.assertIn("2 March", c["why"])
+
+    def test_two_hubs_refused(self):
+        self.assertEqual(self.run_q("What was the day-ahead price at SP15 and NP15 in 2025?")["id"], "research_refusal")
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
