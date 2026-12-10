@@ -417,6 +417,15 @@ class Site(unittest.TestCase):
                         code = "\n".join(line for line in text.split("\n") if not line.strip().startswith(("//", "*", "/*")))
                         if re.search(r"window\.localStorage|sessionStorage\.|indexedDB\.", code):
                             users.append(f)
+        # chain 820, session 15003 (part B): the decision records are kept in the browser of the internal view alone; the
+        # battery tab hands its "Record this comparison" button its props only for the internal view, and the Decisions
+        # page answers anyone else 404, so a visitor's browser stores nothing more than the game's keys
+        if "decisionrecord.ts" in users:
+            batt = open(os.path.join(ROOT, "site", "app", "cost-of-power", "battery", "page.tsx"), encoding="utf-8").read()
+            self.assertIn("record={internal ? {", batt)
+            dec = open(os.path.join(ROOT, "site", "app", "internal", "decisions", "page.tsx"), encoding="utf-8").read()
+            self.assertIn("if (!(await internalRequest())) notFound();", dec)
+            users.remove("decisionrecord.ts")
         self.assertEqual(users, ["Game.tsx"])
         self.assertIn("tutorial", p)
         self.assertIn("settings you last chose", p)
