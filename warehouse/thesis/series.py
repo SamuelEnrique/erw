@@ -329,7 +329,10 @@ DERIVED_OK = {
     "interconnection_agreements_by_grid": {"mw_signed_in_year": "MW of interconnection agreements signed in the year",
                                            "projects_signed_in_year": "interconnection agreements signed in the year"},
     "grid_peak_vs_capacity": {"peak_demand_mw": "the year's peak hourly demand", "capacity_mw": "generating capacity online at the end of the year"},
-    "nuclear_fleet_status": {"capacity_mw": "nuclear capacity", "reactors": "reactors operating"},
+    # chain 825 (session 15201): the capacity is the sum of each reactor's highest daily capacity in EIA's nuclear outage
+    # data, not EIA's net summer capacity (99,220 MW against 96,852 MW in 2025): the title says which, so that a Fact does
+    "nuclear_fleet_status": {"capacity_mw": "nuclear capacity in EIA's daily nuclear outage data (each reactor's highest day)",
+                             "reactors": "reactors operating at the year's end"},
     # chain 825 (session 15201, batteries back for niches): the fleet of batteries operating at each month's end, from
     # EIA-860M (docs/methods/storage_buildout.md). The planned columns are a developer's dates, not observations: not offered
     "storage_buildout_monthly": {"battery_operating_mw": "battery storage operating at the month's end (power)",
