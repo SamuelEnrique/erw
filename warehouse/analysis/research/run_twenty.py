@@ -15,6 +15,7 @@ import argparse
 import json
 import os
 import sys
+import tempfile
 import time
 
 os.environ["RESEARCH_GENERAL"] = "off"
@@ -39,7 +40,8 @@ def main(argv=None):
         if planner:
             row = {"outcome": "for the planner", "answer": None, "sentence": None, "numbers": {}, "why": why[0]}
         else:
-            c = engine.answer(q["question"], in_dir=a.in_dir, checks=True, log=lambda *x: None)
+            with tempfile.TemporaryDirectory() as tmp:      # the files are written so that the Python check runs
+                c = engine.answer(q["question"], in_dir=a.in_dir, out_dir=tmp, checks=True, log=lambda *x: None)
             ok = c["id"] != "research_refusal"
             row = {"outcome": "answered" if ok else "refused", "answer": c["id"] if ok else None,
                    "sentence": c.get("subtitle") if ok else c.get("refusal", "").split(" The questions it answers today:")[0],

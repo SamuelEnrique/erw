@@ -22,12 +22,12 @@
     "vs_five_year_kbbl": -6341.4,
     "vs_five_year_pct": -1.48
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o01",
    "subject": "oil",
    "expect": "answer",
    "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
-   "seconds": 0.1
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -54,12 +54,12 @@
     "top3_kbbl_d": 271.0,
     "top3_share_pct": 4.27
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o02",
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.1
+   "seconds": 0.6
   },
   {
    "outcome": "answered",
@@ -77,12 +77,12 @@
     "diesel_year_before_usd": 3.665,
     "diesel_change_usd": 1.621
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o03",
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of regular gasoline in the latest week reported?",
-   "seconds": 0.1
+   "seconds": 0.7
   },
   {
    "outcome": "for the planner",
@@ -111,12 +111,12 @@
     "vs_five_year_kbbl": -6341.4,
     "vs_five_year_pct": -1.48
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o05",
    "subject": "oil",
    "expect": "answer",
    "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
-   "seconds": 0.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -143,12 +143,12 @@
     "top3_kbbl_d": 271.0,
     "top3_share_pct": 4.27
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o06",
    "subject": "oil",
    "expect": "answer",
    "question": "Which countries sent the most crude oil to the United States in the latest month held?",
-   "seconds": 0.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -164,12 +164,12 @@
     "days_30": 21,
     "mean_30_usd": 89.253
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o07",
    "subject": "oil",
    "expect": "answer",
    "question": "What was the WTI crude oil spot price on the latest day held?",
-   "seconds": 0.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -187,12 +187,12 @@
     "diesel_year_before_usd": 3.665,
     "diesel_change_usd": 1.621
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o08",
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of diesel in the latest week reported?",
-   "seconds": 0.1
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -212,12 +212,12 @@
     "us_latest_kbbl_d": 13948.0,
     "us_change_kbbl_d": 224.0
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "o09",
    "subject": "oil",
    "expect": "answer",
    "question": "Which state's crude oil production grew most over the last year?",
-   "seconds": 0.3
+   "seconds": 1.0
   },
   {
    "outcome": "refused",
@@ -258,12 +258,12 @@
     "wind_mwh": 461576632.02,
     "wind_share_pct": 10.43
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p01",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US wind turbines generate in 2025?",
-   "seconds": 0.2
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -292,12 +292,12 @@
     "wind_mwh": 461576632.02,
     "wind_share_pct": 10.43
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p02",
    "subject": "power",
    "expect": "answer",
    "question": "What share of US electricity generation came from natural gas in 2025?",
-   "seconds": 0.2
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -312,12 +312,12 @@
     "sales_mwh": 144872110.72,
     "customers": 145518622.0
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p03",
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 0.7
+   "seconds": 1.3
   },
   {
    "outcome": "answered",
@@ -346,12 +346,12 @@
     "wind_mwh": 9988834.87,
     "wind_share_pct": 16.72
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p04",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Texas generate from solar in the latest month held?",
-   "seconds": 0.2
+   "seconds": 0.8
   },
   {
    "outcome": "for the planner",
@@ -378,12 +378,12 @@
     "sales_mwh": 17683082.08,
     "customers": 1518950.0
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p06",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 0.7
+   "seconds": 1.6
   },
   {
    "outcome": "for the planner",
@@ -426,12 +426,12 @@
     "not_itemized_mwh": 5968.38,
     "not_itemized_share_pct": 0.0
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p08",
    "subject": "power",
    "expect": "answer",
    "question": "Which fuel generated the most electricity in California in 2025?",
-   "seconds": 0.2
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -460,12 +460,12 @@
     "wind_mwh": 461576632.02,
     "wind_share_pct": 10.43
    },
-   "reproduced": null,
+   "reproduced": true,
    "id": "p09",
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 0.2
+   "seconds": 0.9
   },
   {
    "outcome": "refused",
