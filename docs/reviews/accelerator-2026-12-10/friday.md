@@ -4,7 +4,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 
 **How this was read.** As an outside reviewer who asks one thing of every screen: what decision does this serve, for whom, and can I already get it elsewhere. Then as someone trying to break it. A local build of main at `1ba2a950a`, served on the laptop at 09:02 UTC, the internal view, 1280 px, never production. Every control of the battery tab was driven to its ends by script; the page's text at each state is kept on the laptop (`runs/c830/walk/`). The figures below are what that build printed on 10 December. A figure built from the last twelve whole months moves when a new month completes: read it again on the day.
 
-**What is walked and what is not, as of 09:42 UTC.**
+**What is walked and what is not, as of 10:06 UTC.**
 
 | Step of the path | Walked | On |
 |---|---|---|
@@ -17,6 +17,16 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | A finished Thesis Builder report | none exists yet. From window 2's commits on `wip/c825` up to 09:44 UTC: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4 against a bar of 7 from both readers) and stops there; the datacenter report's first try scored 5 and 4 | window 2 |
 
 The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and nine for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV9; the last three from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+
+**What has to land before Friday for the path to run as written** (as of 10:06 UTC none of the three had; each step below has a fallback that exists on production today):
+
+| Step | Needs | State at 10:06 UTC |
+|---|---|---|
+| 3. Tons of CO2 | window 1's carbon row (`wip/c820d-carbon`, carried in `wip/c820e-decisions`) | on its branch, not landed |
+| 4. The decision record | window 1's `wip/c820e-decisions` (the page and the button) | on its branch since 09:38 UTC, not landed |
+| 5. Research's typed answer | window 2's engine (`wip/c825`) and a page that takes the question, which is not written yet | the engine on its branch since 10:00 UTC; no page |
+
+Steps 1, 2 and 6 run on production as it is. None of the three branches changes a file of the reviewer freeze (checked against `scripts/scv_freeze.py files` at 10:05 UTC).
 
 ## Before the meeting
 
