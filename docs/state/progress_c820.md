@@ -19,6 +19,22 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - A3, the row on the page: "CO2 avoided, last twelve months" in the scenarios table (A, B, B less A), internal view only, with the method in a hover tip (Scenarios.tsx, page.tsx, lib/battery/carbon.ts). Not yet built locally.
 - A4, checks: replication (Python mirror, and a do-file not run) gives 45.0214 t per MW, 4,502 t for 100 MW; one day by hand (20 August 2026, 48.318 kg per MW) in `docs/methods/battery_carbon.md`; WattTime's November 2025 study read and compared (same sign as its marginal figure, opposite to its average-rate figure, the two reasons written).
 
+- A1, the lender's read: `docs/reviews/accelerator-2026-12-10/aftertax_read.md`, one project and one year by hand, equal to the cent to `lib/battery/aftertax.ts` (`site/scripts/c820-aftertax-year1.mjs`), and seven items a lender would ask.
+- A, the suite on `wip/c820d-carbon`: 5,782 pass and 1 fails, `test_audit_policy_4` (order-dependent: it passes alone in main and in the worktree). The gate started 09:25 UTC on fbc8443aa, port 3881, detached (`runs/c820/gateA.out`).
+
+## Part B (session 15003, branch `wip/c820e-decisions`, worktree `erw-c820a`)
+
+- B1, `/internal/pages` (the internal index, new) and `/internal/decisions`, both 404 without the internal cookie; no `release.ts`, `reviewer.ts` or `Nav.tsx` line.
+- B2, the record library (`lib/decisionrecord.ts`): kept in the browser under `erw.decisions.v1`, a citation line to copy, the count (records, MW, tons between the options; modeled, never savings).
+- B3, the battery tab's "Record this comparison", internal view only.
+- B4, the three worked records from real rows (`warehouse/derived/decision_records.py` into `site/data/decisions/worked.json`, `lib/decisionworked.ts`): HB_WEST against HB_HOUSTON at 100 MW 2 h after tax; 300 MW flat ERCOT LZ_NORTH against CAISO SP15 (cost, wait where held, CO2); 50 MW in CAISO curtailment hours (at least 50 MWh curtailed) against the same energy flat. Method `docs/methods/decision_record.md`; 18 tests pass with part A's.
+
+## Part C (session 15004)
+
+- C1, the license: ERCOT's terms (license_verdicts.csv read 2): raw data of public portions may be used in compilations, charts and analyses. The 60-day SCED disclosure is public.
+- C2, the source on this machine: 208 saved SCED zips (1 February to 27 August 2026, 11 GB) under `warehouse/raw/ercot_60d_sced/zips`, so the reduction makes no request. 2025 is no longer on ERCOT's public list; a pull of September to October 2026 waits (drive C has 8 GB free).
+- C3, a published figure: only full years were found (2025 9.8 TWh, S&P Global, May 2026, page refused to the reader; 2024 over 8 TWh, Modo). None covers February to August 2026, so the table stays internal.
+
 ## Taken over
 
 - None: no resume file of chains 800 or 805 was left in `queue/next` on 10 December.
