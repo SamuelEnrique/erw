@@ -2,6 +2,15 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
+## In six lines (11:53 UTC)
+
+1. **What is on the site's main line now:** window 1's first landing (11:40 UTC), the carbon row and the Decisions page as they stood before tonight's mends. The CO2 row prints 4,502 t; the mended one prints 4,721 t. That one figure tells you which state you are looking at.
+2. **What to open on Friday:** [`friday.md`](friday.md). Its first screen is the five minutes, what main prints now, five things not to do and a sentence for each record if it is pointed at.
+3. **The rows:** 37 with the other windows (25 for window 1, 12 for window 2). 30 are mended on their branches, none of those mends has landed, 7 are open: FW13, FW18, FW24, FW25 (window 1); FV1 and FV4 (after 20 December), FV3 (window 2's one statement for you).
+4. **Yours to decide:** the five questions at the foot of this page, the IRR ruling window 1 left for you (in the list of rows), and window 2's three questions in its `window2.md`.
+5. **What the laptop did not do:** see any of tonight's new pages in a browser (it has had 650 to 1,350 MB free since 09:59 UTC; a build needs 2,000), or finish the whole test suite (stopped for memory at 09:39 UTC and not started again). Everything it reports was read from code and data, run through the branches' own scripts, or counted again from the live set.
+6. **What it found right is said as plainly as what it found wrong:** the CO2 row by two routes, three worked records' tons and sums, the fourth record's three outside sources read at EIA, ten Research answers against their own rows, and steps 1, 2 and 6 from the live set.
+
 ## Where it stands (11:43 UTC)
 
 - **Parts A and C are done. Part B is written for all six steps of the path; its browser reads still wait. Part D goes on.**
