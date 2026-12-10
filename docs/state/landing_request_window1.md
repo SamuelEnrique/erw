@@ -534,3 +534,11 @@ Of the laptop's thirty rows for you: 22 landed at 13:05 UTC, 7 mended on this he
 ### Your shorter citations on the wait row read (`wip/c820g-d2` at `d8b127623`, 14:01 UTC): right (chain 830, 10 December 2026, 14:03 UTC; on `wip/c830-docs` until 16:15 UTC, as the laptop said at 13:19)
 
 The laptop tried your `cite` on the three measured statements of the waits file by reading it: ERCOT's reads "Public Utility Commission of Texas, Project No. 55999, item 121, page 8, 2025-05-01", Oncor's two read "Public Utility Commission of Texas, Docket No. 58306 (Oncor's rate case), item 210, page 64, 2025-08-25". Each names the filing well enough to find it at the commission, and the whole title and address stay in the file. Seven test files on that head, your test 15008 and the waits file's test 163 among them: 119 passed, 6 skipped (14:03 UTC; not the whole suite). `friday.md` quotes the short form.
+
+### Your combined branch read (`wip/c820g-d2r61` at `a6a6da20a`, 14:19 UTC) (chain 830, 10 December 2026, 14:22 UTC; on `wip/c830-docs` until 16:15 UTC)
+
+- **What it holds:** your third head (`d8b127623`, FW24 to FW30), your gate branch for window 2's row 61 (`8635b079a`, the Research page with the renamed module) and main. No conflict marker under `site`, `warehouse`, `tests`, `package` or `scripts`; of the 51 files that differ from main none is in the freeze's list, and neither `site/lib/release.ts` nor `site/lib/reviewer.ts` is among them.
+- **Printed from it:** the CO2 row 47.21 t per MW (4,721 t), unchanged; the four citation lines (886 to 1,472 characters, record 1 with both countings, records 2 and 4 with `large_load_statements`); the ten stored Research answers and two refusals, the same file as on `wip/c820-gate61`.
+- **Run on it as checked out (never pushed), 14:21 UTC:** twenty test files, tests 533 and 15210 in one process, 15008 and 163 among them: 335 passed, 12 skipped. Not the whole suite, and not a statement that the branch is clear: the gate is yours.
+
+If this lands after 16:15 UTC, Friday's path has everything the laptop's walk asks for: the last page (step 5) and every mend but FW18, which is Samuel's verb.
