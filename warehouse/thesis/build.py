@@ -109,7 +109,9 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "byteseu.com", "wisevoter.com", "mlq.ai", "marketscale.com",
                  # datacenter try 2: a market-report seller, and a private-market data vendor of the PitchBook kind (the
                  # judges' brief bars them; Dealroom and CB Insights stay readable and labeled by the ruling of 8 October)
-                 "indexbox.io", "caplight.com")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
+                 "indexbox.io", "caplight.com",
+                 # storage try 1: a market-report seller, and private-market data vendors of the PitchBook kind
+                 "nextmsc.com", "forgeglobal.com")      # Sacra stays readable and labeled (tests 158 and 160, the ruling of 8 October)      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires

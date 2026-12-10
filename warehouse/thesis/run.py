@@ -1236,7 +1236,8 @@ MARKET_RESEARCH_GAPS = (
     "still in force today), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
     "or a loan authority, the law as it stands today, with its date; (5) the largest private rounds of the last twelve "
     "months in each sub-segment the notes name, whether or not the notes name the company (name, amount, month, lead "
-    "investors); and for a law signed in the twelve months what its "
+    "investors); (6) for each company the notes name, whether it still operates today or has shut down, entered liquidation "
+    "or bankruptcy, or been acquired, with the date; and for a law signed in the twelve months what its "
     "text provides, from the law's text or the established press, not from a page written before it was signed (chain 825). One search "
     "can serve several companies (name two or three in it). Cite the page that first reports each fact: the company's "
     "release, an agency's release or the established press, never a blog, a stock-tip letter or a list of companies. Write "
@@ -2444,6 +2445,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if s:
             item["title"] = series_checked(item["title"], s, log, f"trend {n} title")      # session 12410 (T7): a title's figure too
             item["title"] = title_direction(item["title"], s, log, f"trend {n} title")
+            # chain 825 (both readers of storage try 1: the curtailment trends never said they were CAISO's)
+            grid_ = re.match(r"(?:share of )?(CAISO|ERCOT|SPP|PJM|NYISO|ISO-NE|MISO)\b", clean(s["title"]))
+            if grid_ and grid_.group(1) not in item["title"]:
+                item["title"] = f"{grid_.group(1)}: {item['title'][:1].lower() + item['title'][1:]}"
+                log(f"  trend {n} title: its series is one grid's; the title names it: {item['title']!r}")
+                first = sentences(item["fact"]["text"])
+                if first and grid_.group(1) not in first[0] and not re.match(r"[A-Z][a-z]+ [A-Z]", first[0]):
+                    item["fact"] = dict(item["fact"], text=f"In {grid_.group(1)}, {first[0][:1].lower() + first[0][1:]}" + item["fact"]["text"][len(first[0]):])
             item["table"] = {"columns": ["Period", clean(s["title"])],"rows": [[p, plain_num(v)] for p, v in s["points"]]}
             item["chart"] = {"kind": "line", "title": clean(s["title"]), "category": 0, "values": [1], "unit": clean(s["unit"])}
             item["series"] = {"id": s["id"], "source": s["source"], "title": clean(s["title"]), "unit": clean(s["unit"]), "freq": s["freq"],
@@ -2708,7 +2717,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             got = p.get("round")
             if not (figure and isinstance(got, str) and figure.group(0).rstrip(".,") in got and tb.corp_keys(row["company"]) & tb.corp_keys(p["name"])):
                 continue
-            lead = re.search(r"\b(?:(?:co-)?led by|from|with investors including) ([^.;]+)", got)
+            # chain 825 (storage try 1: "T. Rowe Price" written "T"): an initial's or a company suffix's full stop is not a sentence's end
+            lead = re.search(r"\b(?:(?:co-)?led by|from|with investors including) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
             if lead and not isinstance(row["investors"], str):
                 row["investors"] = lead.group(1).strip()
                 log(f"    capital {row['company']}: its investors from the company's confirmed round ({row['investors'][:60]!r})")
@@ -2958,6 +2968,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         log(f"    last twelve months: an agreement with no other party named is left out: {e['text']['text'][:100]!r}")
     changed[:] = [e for e in changed if not (re.search(r"\b(?:agreements?|contracts?|deals?)\.?$", e["text"]["text"].strip()) and " with " not in e["text"]["text"])]
     changed.sort(key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
+    players[:], rounds[:] = gone_companies(r, players, rounds, log)
+    players[:], rounds[:], changed[:] = out_of_scope(r, niche, sc, players, rounds, changed, log)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])]),
@@ -2986,6 +2998,77 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         elif i in erw:
             report["sources"].append({"id": i, "kind": "erw", "title": f"ERW table {erw[i]['args'].get('table') or 'query'}", "url": "", "retrieved": dt.date.today().isoformat()})
     return report
+
+
+_GONE = re.compile(r"\b(?:ceased (?:all )?operations|wound down|is winding down|winding down (?:its|the company)|entered (?:into )?liquidation|"
+                   r"(?:is|was|began|begun|being) liquidat\w*|filed for (?:Chapter 7|Chapter 11|bankruptcy)|went out of business|closed its doors|"
+                   r"shut down (?:operations|the company|its business)|has shut down|abruptly shut down|announced (?:it|that it) (?:would|will) shut down)\b", re.I)
+
+
+def gone_companies(r, players, rounds, log):
+    """Chain 825 (both readers of storage try 1: Natron Energy stood as a private sodium-ion maker building a factory; it
+    ceased operations in September 2025): a company that a passage the run cited says has shut down, entered liquidation
+    or filed for bankruptcy is left out of the companies, and its Capital rows with it. The passage must name the company
+    in the same sentence."""
+    gone = {}
+    for p in players:
+        head = next((w for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{2,}", p["name"]) if w.lower() not in _GENERAL_WORDS), "")
+        if not head:
+            continue
+        for x in r.sources.values():
+            for passage in [x.get("title") or ""] + list(x.get("cited") or []):
+                for sent in sentences(passage):
+                    if re.search(rf"\b{re.escape(head)}\b", sent) and _GONE.search(sent):
+                        gone[p["name"]] = (x["id"], sent.strip())
+                        break
+                if p["name"] in gone:
+                    break
+            if p["name"] in gone:
+                break
+    for name, (sid, sent) in gone.items():
+        log(f"    company {name}: {sid} says it has stopped operating ({sent[:120]!r}); left out, with its Capital rows")
+    keys = [tb.corp_keys(n) for n in gone]
+    return ([p for p in players if p["name"] not in gone],
+            [x for x in rounds if not any(k & tb.corp_keys(x["company"]) for k in keys)])
+
+
+SCHEMA_SCOPE = obj({"companies": ARR(obj({"n": INT, "in_scope": BOOL, "why": S})), "events": ARR(obj({"n": INT, "in_scope": BOOL, "why": S}))})
+
+
+def out_of_scope(r, niche, sc, players, rounds, changed, log):
+    """Chain 825 (both readers of storage try 1: a home-battery maker, a thermal-storage maker and a battery recycler
+    stood among the companies and the year's events of a report whose scope left all three out): one call on the small
+    model reads the report's own scope lines against each company and each event of the twelve months, and those it
+    places outside are left out, with their Capital rows. A failed call leaves everything as it was."""
+    if not (players or changed) or not sc.get("out_of_scope"):
+        return players, rounds, changed
+    lines = "\n".join(f"- in: {clean(x.get('item', ''))}" for x in sc.get("in_scope") or []) + "\n" + \
+        "\n".join(f"- out: {clean(x.get('item', ''))}" for x in sc.get("out_of_scope") or [])
+    comp = "\n".join(f"{n}. {p['name']}: {p.get('kind', '')}; {p.get('role', '') if isinstance(p.get('role'), str) else ''}" for n, p in enumerate(players, 1))
+    ev = "\n".join(f"{n}. {e['date']}: {e['text']['text'][:300]}" for n, e in enumerate(changed, 1))
+    try:
+        got = ask_json(r, "classify: companies and events against the scope", (
+            "A market report on a niche of the energy system states its scope: what is in, and what is out. For each company and "
+            "each event listed, say whether it falls inside the scope. A company is outside when its main business is a "
+            "technology or activity the scope puts out (use what you know of the company when its line says little); an "
+            "event is outside when it is about such a company or activity. When in doubt, it is inside."),
+            f"Niche: {niche}\n\nScope:\n{lines}\n\nCompanies:\n{comp or '(none)'}\n\nEvents:\n{ev or '(none)'}", SCHEMA_SCOPE, model=SMALL, max_tokens=2500)
+    except Exception as exc:      # noqa: BLE001  the check is a filter: without it the lists stand as they were
+        log(f"    scope check: the call failed ({type(exc).__name__}); nothing left out")
+        return players, rounds, changed
+    out_c = {x["n"]: clean(x.get("why", "")) for x in got.get("companies") or [] if isinstance(x.get("n"), int) and x.get("in_scope") is False}
+    out_e = {x["n"]: clean(x.get("why", "")) for x in got.get("events") or [] if isinstance(x.get("n"), int) and x.get("in_scope") is False}
+    gone = [p["name"] for n, p in enumerate(players, 1) if n in out_c]
+    for n, p in enumerate(players, 1):
+        if n in out_c:
+            log(f"    company {p['name']}: outside the report's scope ({out_c[n][:120]}); left out, with its Capital rows")
+    for n, e in enumerate(changed, 1):
+        if n in out_e:
+            log(f"    last twelve months: outside the report's scope ({out_e[n][:100]}); left out: {e['text']['text'][:100]!r}")
+    keys = [tb.corp_keys(g) for g in gone]
+    return ([p for n, p in enumerate(players, 1) if n not in out_c],
+            [x for x in rounds if not any(k & tb.corp_keys(x["company"]) for k in keys)],
+            [e for n, e in enumerate(changed, 1) if n not in out_e and not any(k & tb.corp_keys(e["text"]["text"]) for k in keys)])
 
 
 def amount_words(amount, currency):
@@ -3089,6 +3172,11 @@ def series_line(s):
     if s["source"] == "ERW":
         # session 12410 (T12): the table's own publishers first, as their licenses ask (Berkeley Lab's CC BY 4.0)
         who = table_publishers(s["url"][4:])
+        # chain 825 (storage try 1: "CAISO, ERCOT and SPP" under a series of CAISO alone): a series of one publisher's
+        # entity names that publisher
+        ent = str(s.get("id", "")).split("|")[1].split(":")[0] if str(s.get("id", "")).count("|") >= 2 else ""
+        mine = [w for w in who if ent and w.lower() == ent.lower()]
+        who = mine or who
         by = (who[0] if len(who) == 1 else ", ".join(who[:-1]) + " and " + who[-1]) + ", via " if who else ""
         return f"Source: {by}ERW table {s['url'][4:]}" + (f", retrieved {day_words(s['retrieved'])}" if s.get("retrieved") else "") + "."
     if s["source"] == "EIA":

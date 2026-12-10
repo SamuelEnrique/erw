@@ -51,6 +51,7 @@ EXEMPT = {
     "/internal/waits": "the internal view's list of what waits for the owner, not a warehouse figure",
     "/internal/holds": "the internal view's list of held figures that show (docs/licenses_holds.csv, session 587): addresses, tables and verdicts, no warehouse figure; it reaches lib/supabase.ts only through lib/thesis/server.ts's internalOk",
     "/internal/siting-gaps": "the internal view's list of the All grids tab's cells not held (site/data/siting/gaps.json, session 713): words only, no figure; it reaches lib/supabase.ts only through lib/thesis/server.ts's internalOk",
+    "/internal/research": "the internal view's answers to typed questions (chain 825): each card's figures are computed from the warehouse by warehouse/analysis/research, reprinted by its own Python file and checked by hand against the tables; it answers 404 without the internal cookie and no public page shows them",
     "/internal/findings": "draft finding cards waiting for review; a card's figures are read once it is published, on /research and /research/card/<id>",
     "/thesis": "internal (the Thesis Builder): the runs of its own tables, checked by scripts/check-thesis.mjs",
     "/about": "chain 805: counts of the live catalogue itself (public tables, their rows, publishers), not a value of a table; its before and after is a file checked against iso_rtm_hub_prices when written (site/scripts/write-about-sample.py); it draws no Num",
