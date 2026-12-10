@@ -42,7 +42,7 @@ import { HeadlineNumber, HeadlineRow, Tip } from "@/components/tool/ToolPage";
 import { STRATEGIES, badMonth, coverage, inputsKey, last36, lastTwelve, monthName, sumOf, usdShort, type Inputs, type Month, type Year } from "@/lib/batterystack";
 import {
   KEYS, MODEL, OPTIONS, SPECS, bound, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
-  noRangeOf, projection, rangesOf, resultOf, scenarioQuery, sensitivityIn, sensitivityKeys, stepState, stepsOffered, type Assumptions, type Ctx, type Key, type Mode, type Scenarios as Both, type StepCase, type StepState, type Steps,
+  irrWords, noRangeOf, projection, rangesOf, resultOf, scenarioQuery, sensitivityIn, sensitivityKeys, stepState, stepsOffered, type Assumptions, type Ctx, type Key, type Mode, type Scenarios as Both, type StepCase, type StepState, type Steps,
 } from "@/lib/battery/finance";
 import { CHARTS, HEADS, isViewParam, viewQuery, type View as PageView } from "@/lib/battery/view";
 import { U, V } from "./nums";
@@ -194,8 +194,8 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
       note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year.</> : <>No twelve consecutive months are held.</>} />,
     npv: <HeadlineNumber key="npv" label="NPV at the hurdle rate" value={r ? <span data-headline-raw={r.npv}>{money(r.npv)}</span> : none}
       note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, ", ")}: USD {num(r.npv)} per kW for {size}.</> : <>No twelve consecutive months are held.</>} />,
-    irr: <HeadlineNumber key="irr" label="IRR" value={r ? (r.irr === null ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={r.irr}>{num(r.irr, 1)}<span className="ml-1 font-sans text-sm text-muted">percent</span></span>) : none}
-      note={r ? (r.irr === null ? <>To equity, scenario A{afterTax(a, ", ")}: no single rate from -99 to 1,000 percent sets NPV to zero.</> : <>To equity, scenario A, a year{afterTax(a, ", ")}.</>) : <>No twelve consecutive months are held.</>} />,
+    irr: <HeadlineNumber key="irr" label="IRR" value={r ? (r.irr === null || r.irrWhy.kind === "noequity" ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={r.irr}>{num(r.irr, 1)}<span className="ml-1 font-sans text-sm text-muted">percent</span></span>) : none}
+      note={r ? (r.irrWhy.kind === "noequity" || r.irrWhy.kind === "several" ? <>To equity, scenario A{afterTax(a, ", ")}: {irrWords(r.irrWhy, (v) => num(v, 1))}.</> : r.irr === null ? <>To equity, scenario A{afterTax(a, ", ")}: no single rate from -99 to 1,000 percent sets NPV to zero.</> : <>To equity, scenario A, a year{afterTax(a, ", ")}.</>) : <>No twelve consecutive months are held.</>} />,
     toll: <HeadlineNumber key="toll" label="Toll for 1.25 times coverage" value={r ? (r.toll === null ? <span className="text-muted" data-headline-raw="">no debt</span> : <span data-headline-raw={r.toll}>USD {num(r.toll)}<span className="ml-1 font-sans text-sm text-muted">per kW-month</span></span>) : none}
       note={<>A toll on the whole battery at which coverage is 1.25 times, scenario A.</>} />,
     payback: <HeadlineNumber key="payback" label="Payback year" value={fl ? (payback === null ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={payback}>{payback === 0 ? "none needed" : `year ${payback}`}</span>) : none}
@@ -368,7 +368,7 @@ function StressRepeats({ peak }: { peak: Peak }) {
   );
 }
 
-export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; record?: { place: string; tables: TableRead[] } | null }) {
+export function Scenarios({ x, carbon = null, carbonOn = false, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; carbonOn?: boolean; record?: { place: string; tables: TableRead[] } | null }) {
   const { s, d, steps, size, scale, cols, peak } = useBlock(x);
   const [recorded, setRecorded] = useState<"" | "kept" | "failed">("");
   const { win, ws, ctx } = useBattery();
@@ -391,18 +391,21 @@ export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carb
     row("npv", "NPV at the hurdle rate", `to equity, for ${size}`,
       (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent${afterTax(c.y, ", ")}` } : none)),
     row("irr", "IRR", "to equity, percent a year",
-      (c) => (c.r ? (c.r.irr === null ? { v: "none", raw: null, note: `no single rate from -99 to 1,000 percent sets NPV${afterTax(c.y, ", ", ",")} to zero` } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr, note: afterTax(c.y) || undefined }) : none)),
+      (c) => (c.r ? (c.r.irrWhy.kind === "noequity" || c.r.irrWhy.kind === "several" /* chain 820, session 15005 (FW4, FW22: the value as before, the rates in the note) */ ? { v: c.r.irr === null || c.r.irrWhy.kind === "noequity" ? "none" : `${num(c.r.irr, 1)} percent`, raw: c.r.irrWhy.kind === "noequity" ? null : c.r.irr, note: `${irrWords(c.r.irrWhy, (v) => num(v, 1))}${afterTax(c.y, "; ")}` } : c.r.irr === null ? { v: "none", raw: null, note: `no single rate from -99 to 1,000 percent sets NPV${afterTax(c.y, ", ", ",")} to zero` } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr, note: afterTax(c.y) || undefined }) : none)),
     row("toll", "Toll for 1.25 times coverage", "a toll on the whole battery: the price at which coverage reaches 1.25 times, USD per kW-month",
       (c) => (c.r ? (c.r.toll === null ? { v: "no debt", raw: null } : { v: `USD ${num(c.r.toll)}`, raw: c.r.toll }) : none)),
-    row("tail", "Merchant tail after the contract", `the years after the debt's term, for ${size}, at the hurdle rate, after the federal income tax`,
-      (c) => (c.r ? { v: usd(c.r.tail.pv * scale), raw: c.r.tail.pv, note: c.r.tail.years > 0 ? `years ${c.r.tail.from} to ${c.r.tail.to}` : c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} years` : `0 years: the term and the life are both ${plain(c.y.life)} years` } : none)),
-    ...(carbon ? [row("co2", "CO2 avoided, last twelve months", `metric tons, for ${size}, at the grid's average rate in each hour; negative: added`,
+    row("tail", "Merchant tail after the debt and the contract", `the years after the debt's term (the contract is taken to run as long as the debt), for ${size}, at the hurdle rate, after the federal income tax`,
+      (c) => (c.r ? { v: usd(c.r.tail.pv * scale), raw: c.r.tail.pv, note: c.r.tail.years > 0 ? `years ${c.r.tail.from} to ${c.r.tail.to}` : c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} ${c.y.life === 1 ? "year" : "years"}` : `0 years: the term and the life are both ${plain(c.y.life)} ${c.y.life === 1 ? "year" : "years"}` } : none)),
+    // session 15005 (FW9): drawn whenever the internal view is on, so a grid the file holds no case for says so in its cells
+    ...(carbon || carbonOn ? [row("co2", "CO2 avoided, last twelve months", `metric tons, for ${size}, at the grid's average rate in each hour; negative: added`,
       (c) => {
         const at = c.p === "a" ? co2a : co2b;
-        if (!at.ok) return { v: "not held", raw: null, note: at.why };
+        if (!at.ok) return { v: "not held", raw: null, note: carbon ? at.why : "not built for this battery: the CO2 file holds ERCOT and CAISO, at 2, 4 and 8 hours, under both strategies" };
         const out = at.cell.days_out_list;
         const days = at.cell.days_out ? `over ${at.cell.days_carbon} of ${at.cell.days_solved} days; left out, no intensity held: ${out.slice(0, 4).join(", ")}${out.length > 4 ? ` and ${out.length - 4} more` : ""}` : `over all ${at.cell.days_solved} days solved`;
-        const diff = c.p === "b" && co2a.ok ? `B less A: ${tons(at.t - co2a.t, true)} t; ` : "";
+        // session 15005 (FW14): A and B with one round trip and one cycle limit share one dispatch, so no difference to find
+        const same = cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles;
+        const diff = c.p === "b" && co2a.ok ? (same ? "the same dispatch as A, so the same CO2; " : `B less A: ${tons(at.t - co2a.t, true)} t; `) : "";
         return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}${days}` };
       })] : []),
   ];
@@ -423,7 +426,7 @@ export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carb
       />
       {carbon ? (
         <p className="mt-2 text-xs text-muted" data-carbon-method="1">
-          CO2 method<Tip id="carbon-method" label="the CO2 method">Each hour of the modeled dispatch: energy discharged times the grid&apos;s carbon intensity in that hour, less energy charged times the intensity of the hour it charged ({carbon.intensity.table}, {carbon.intensity.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in each hour, not a marginal rate: the warehouse holds no marginal rates yet. A day on which the battery moves energy in an hour with no intensity is left out whole; nothing is scaled up for it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved.slice(0, 10)}.</Tip>
+          CO2 method<Tip id="carbon-method" label="the CO2 method">Each hour of the modeled dispatch: energy discharged times the grid&apos;s carbon intensity in that hour, less energy charged times the intensity of the hour it charged ({carbon.intensity.table}, {carbon.intensity.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in each hour, not a marginal rate: the warehouse holds no marginal rates yet. A day on which the battery moves energy in an hour with no intensity is left out whole; nothing is scaled up for it. Each day of the model starts empty, so the charge still stored at a day&apos;s end is left out of that day&apos;s charge, at the day&apos;s average charging rate: the battery did not use it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved.slice(0, 10)}.</Tip>
           {" "}<a href={CARBON_HOURS} download>the default case hour by hour, CSV</a>, with a <a href={CARBON_DO} download>Stata do-file</a> and its <a href={CARBON_PY} download>Python mirror</a>
         </p>
       ) : null}
@@ -448,6 +451,11 @@ export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carb
               tWords: "t CO2 avoided over the twelve months at the grid's average rate in each hour, not marginal",
               a: side(cols.a, co2a, "A"), b: side(cols.b, co2b, "B"), tables: record.tables,
               page: `${window.location.pathname}${window.location.search}`,
+              // session 15005 (FW15, FW14): each figure's span; and where A and B share round trip and cycles they share one
+              // dispatch, so their tons cannot differ: the record says so in place of "0 t"
+              usdOver: cols.a.y.life === cols.b.y.life ? `over the life, ${cols.a.y.life} years` : `over each scenario's life (A ${cols.a.y.life}, B ${cols.b.y.life} years)`,
+              tOver: "over the twelve months",
+              tSame: cols.a.y.rte === cols.b.y.rte && cols.a.y.cycles === cols.b.y.cycles ? "The same dispatch in A and B (round trip and cycles alike), so the same CO2: the scenarios differ in money only." : undefined,
             });
             setRecorded(ok ? "kept" : "failed");
           }} data-record-button="1">Record this comparison</button>

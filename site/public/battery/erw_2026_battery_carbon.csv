@@ -3,10 +3,10 @@
 # Months: 2025-11 to 2026-10 (the page's last twelve months); days the model leaves out have no rows
 # charge_mw, discharge_mw: battery_stack.py solve_day, MW per MW of rated power, each for one hour (so also MWh per MW)
 # intensity_kg_per_mwh: carbon_intensity_hourly, entity eia930:ERCO, variable intensity_demand (kg CO2 per MWh consumed); empty when not held
-# t avoided per MW = (sum of discharge_mw x intensity - sum of charge_mw x intensity) / 1000, over the rows with day_left_out 0
-# day_left_out 1: the battery moves energy in an hour of that day with no intensity, so the day is left out whole (5 days); the same sum on the page and in site/data/battery_carbon.json: 45.0214 t CO2 per MW over 359 days
-# Intensity retrieved: 20261210T054113Z; prices retrieved: 20261208T143458Z
-# Built: 2026-12-10T08:53:55Z by warehouse/derived/battery_carbon.py; model sha256 8a20a2459c63c4848d83a6d24f103a4d2f0fd64b01ea51187ad8ecea319334cd
+# t avoided per MW = (sum of discharge_mw x intensity - sum of charge_mw x intensity + each day's left x its mean charging intensity) / 1000, rows with day_left_out 0; left = max(0, sum(sqrt(0.86) x charge_mw - discharge_mw / sqrt(0.86))) / sqrt(0.86), the charge still stored at the day's end
+# day_left_out 1: the battery moves energy in an hour of that day with no intensity, so the day is left out whole (5 days); the same sum on the page and in site/data/battery_carbon.json: 47.2056 t CO2 per MW over 359 days
+# Intensity retrieved: 20261210T054113Z; prices retrieved: 20261210T052525Z
+# Built: 2026-12-10T10:27:25Z by warehouse/derived/battery_carbon.py; model sha256 8a20a2459c63c4848d83a6d24f103a4d2f0fd64b01ea51187ad8ecea319334cd
 # Method: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_carbon.md
 # Replication: erw_2026_battery_carbon_replication.do (Stata) and erw_2026_battery_carbon_replication.py (Python)
 # Average rate in each hour, not a marginal rate: the warehouse holds no marginal emission rates

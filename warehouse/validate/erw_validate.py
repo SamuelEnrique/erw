@@ -17,6 +17,7 @@ pandas and the standard library only: no network, no credentials.
 """
 
 import argparse
+import csv
 import json
 import os
 import re
@@ -320,11 +321,15 @@ def read(path):
     # session 29: the comment lines are read one by one, not the whole file as text first (the consolidated
     # ERCOT history is 0.65 GB; its lines as strings cost about as much again as the frame). A byte that is
     # not UTF-8 after the header still fails, in the CSV parse below.
-    header, first = [], None
+    header, first, bom = [], None, False
     try:
         with open(path, encoding="utf-8") as f:
             for line in f:
                 line = line.rstrip("\r\n")
+                # session 15005 (the laptop's row FW7): a byte order mark hid the first '#' line, and the file failed
+                # on required_columns, unit_present and source_present, none the cause. It is named now (validate)
+                if not header and first is None and line.startswith("﻿"):
+                    bom, line = True, line[1:]
                 if line.startswith("#"):
                     header.append(line)
                     continue
@@ -337,11 +342,15 @@ def read(path):
         raise BadInput("no header row after the comment lines")
     try:
         df = pd.read_csv(path, skiprows=n, dtype=str, keep_default_na=False,
-                         na_values=[], encoding="utf-8")
+                         na_values=[], encoding="utf-8-sig" if bom else "utf-8")
     except UnicodeDecodeError as exc:
         raise BadInput(f"not UTF-8: {exc}")
     except Exception as exc:
         raise BadInput(f"cannot parse as CSV: {exc}")
+    # session 15005 (FW7): pandas renames a repeated column ('value' twice becomes value and value.1) before any check
+    # reads the names, so duplicate_columns never fired. The header row's own names are kept for validate to read
+    df.attrs["erw_header_names"] = next(csv.reader([first]))
+    df.attrs["erw_bom"] = bom
     return header, df
 
 
@@ -369,6 +378,12 @@ def validate(path):
     header, df = read(path)
     cols = list(df.columns)
     info.append(f"rows={len(df)} columns={len(cols)} header_comment_lines={len(header)}")
+    if df.attrs.get("erw_bom"):
+        err("byte_order_mark", "the file begins with a byte order mark (U+FEFF); write UTF-8 without one")
+    names = df.attrs.get("erw_header_names") or cols
+    repeated = sorted({c for c in names if names.count(c) > 1})
+    if repeated:
+        err("duplicate_columns", f"the header row names {', '.join(repeated)} more than once")
 
     if cols[:2] == ["entity_id", "entity_type"]:  # the entities shape (session 8)
         if not EVENTS_NAME_RE.match(stem):
