@@ -227,6 +227,12 @@ class TheCacheIsKept(unittest.TestCase):
         for f in readers_14101:
             self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
         allowed = allowed | readers_14101
+        # chain 820, session 15003 (part B): the internal index and the Decisions page, two pages under /internal that
+        # answer the internal view alone (a 404 to anyone else) and are drawn for each request (force-dynamic)
+        readers_15003 = {"app/internal/pages/page.tsx", "app/internal/decisions/page.tsx"}
+        for f in readers_15003:
+            self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
+        allowed = allowed | readers_15003
         self.assertEqual({q for q, s in files.items() if re.search(r'from "[^"]*/ExchangeView"', code_of(s))}, {"app/grid/page.tsx"})
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)

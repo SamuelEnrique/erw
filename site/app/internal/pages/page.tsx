@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const PAGES: [string, string][] = [
   ["/internal/decisions", "Decisions: records of two options, dollars and CO2 each, every table read"],
-  ["/internal/waits", "Waits for Samuel"],
+  // the waits page is left out: session 188 keeps it linked for nobody (tests/test_session188_waits.py)
   ["/internal/findings", "Scanner drafts"],
   ["/internal/holds", "Held figures that show"],
   ["/internal/siting-gaps", "All grids: the cells not held"],

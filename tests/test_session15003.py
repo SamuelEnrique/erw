@@ -100,5 +100,20 @@ class Pages(unittest.TestCase):
                 self.assertRegex(around, r"not a\s+saving|not savings|never (called )?(a )?saving|never (as )?savings|no record calls it a saving|tax saving|bonus allowance", (p, around))
 
 
+class RolledDigestHour(unittest.TestCase):
+    """Session 15004: check-values notes a stored Digest's demand hour the live window has rolled past, and still fails one
+    missing inside the window (the gate on fbc8443aa, 10 December 2026, stopped on /digest/2026-11-12)."""
+
+    def test_rule(self):
+        s = read("site/scripts/check-values.mjs")
+        i = s.index("rolled out: the live set's window")
+        block = s[s.rindex("if (!pass && /^digest_demand", 0, i): i]
+        self.assertIn("(t === undefined || t === null)", block)
+        self.assertIn('order: "ts_utc.asc", limit: "1"', block)
+        self.assertIn("Date.parse(dts) < Date.parse(first.ts_utc)", block)
+        # only before the window's first row: the FAIL line follows for any other hour
+        self.assertIn('out.lines.push(`${pass ? "ok  " : "FAIL"}', s[i:i + 600])
+
+
 if __name__ == "__main__":
     unittest.main()
