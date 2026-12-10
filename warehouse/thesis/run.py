@@ -1933,6 +1933,10 @@ def series_sentence(s):
     title = clean(s["title"])
     unit = clean(s["unit"])
     unit = "" if unit.lower() in ("count", "number", "units", "unit not stated") or unit.lower() in title.lower() else " " + unit
+    if not annual and any(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(p[0])[:10]) and str(p[0])[8:10] != "01" for p in pts):
+        # chain 825 (run fec0ae: "8,927 MW in 19 June 2026"): a series of reports' days says "in the report of"
+        return (f"{title[:1].upper() + title[1:]}: {num(last[1])}{unit} in the report of {when(last[0])}, against {num(then[1])} "
+                f"in the report of {when(then[0])}.")
     return f"{title[:1].upper() + title[1:]}: {num(last[1])}{unit} in {when(last[0])}, against {num(then[1])} in {when(then[0])}."
 
 
@@ -2530,6 +2534,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if keys & _GOVERNMENT:      # a federal body whose bonds are on the SEC's list
             status = "Government"
         ticker = re.sub(r"^(?:NYSE|NASDAQ|Nasdaq|NYSEAMERICAN|AMEX|TSX|LSE|ASX)\s*:\s*", "", clean(p["ticker"]))      # chain 825: "NYSE: BEP"
+        if listed and not ticker:
+            # chain 825 (run fec0ae: Fluence, found on the SEC list as Fluence Energy, stood as Public with no ticker): the
+            # ticker the SEC list gives the issuer it matched
+            hit = next((sec[k] for k in keys if k in sec), None) or next((sec[s_] for k in keys for s_ in sec if s_.startswith(k + " ")
+                                                                           and set(s_[len(k):].split()) <= _GENERAL_WORDS and len(k) >= 6), None)
+            first = (hit or "").split()[0] if hit else ""
+            if first and tb.TICKER.fullmatch(first):
+                ticker = first
+                log(f"    company {name}: ticker {first} from the SEC list of tickers")
         if status == "Subsidiary" and (listed or ticker):
             # chain 825 (run 53088e): Tapestry, a Google X project, was given Tapestry Inc.'s ticker TPR because the two share
             # a name; a company the notes say another owns has no ticker of its own and is not made public by a name
@@ -2726,7 +2739,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if q.get("sources") and not why["sources"]:      # session 14500: every page it cited is off the list of pages read
             log(f"    open question: none of its pages is read today; left out: {ask_[:100]!r}")
             continue
-        questions.append({"question": ask_, "why": why if why["text"] != "not confirmed" else {"text": "", "sources": why["sources"]}})
+        if not why["text"] or why["text"] == "not confirmed":
+            # chain 825 (both readers of run 898a0e: "open questions with nothing under them"): a question whose every
+            # reason was cut by the number check says nothing a reader can follow, and is left out
+            log(f"    open question: its explanation was cut whole; left out: {ask_[:100]!r}")
+            continue
+        questions.append({"question": ask_, "why": why})
     # session 14500: the sentence above the actions is the one written from the notes; the pick's own sentence restated
     # the niche ("... niche encompasses regulatory approvals ...") and is no longer asked for
     policy = {"fact": clean(m1.get("policy_fact", "")), "actions": []}
