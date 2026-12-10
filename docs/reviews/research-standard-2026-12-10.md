@@ -583,6 +583,7 @@ K3. "In Texas the cheapest eight hours of the day cost $19 a megawatt-hour on th
 | 8: the page and the standard with the fourth round and the second draw (64138cb4b, 21:35 UTC; deployment recorded 21:39:14) | `c850-p8-before`, 21:34 UTC | `c850-p8-after`, 21:40 UTC | 0 on 29 pages |
 | 9: the page and the standard with the West Texas wording that carries Houston's price (67b00bdd7, 21:40 UTC; deployment recorded 21:44:31) | `c850-p9-before`, 21:40 UTC | `c850-p9-after`, 21:44:41 UTC | 0 on 29 pages |
 | 10: the page and the standard with the diesel title round and the trimmed screen (1134f74b7, 21:45 UTC; deployment recorded 21:49:12) | `c850-p10-before`, 21:45 UTC | `c850-p10-after`, 21:49:19 UTC | 0 on 29 pages |
+| 11: the page and the standard after the second cold read (711fbdf90, 21:53 UTC; deployment recorded 21:57:16) | `c850-p11-before`, 21:53 UTC | `c850-p11-after`, 21:58:12 UTC | 0 on 29 pages |
 
 The comparison for the newest push of this page is in the last commit message of `wip/c850-research-standard`: a page cannot hold the result of its own push.
 
