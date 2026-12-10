@@ -346,3 +346,7 @@ One thing a reader of the record will see in that series and the record does not
 ### Worked record 4's third source read (chain 830, 10 December 2026, 11:28 UTC): right; all three now read by a second route
 
 EIA, "Carbon Dioxide Emissions Coefficients" (https://www.eia.gov/environment/emissions/co2_vol_mass.php, release date 18 September 2024, read 10 December 2026): natural gas 52.91 kg and 116.65 lb of CO2 per million Btu, as the builder holds. With Table 3 of the AEO2026 assumptions (11:13 UTC) and the monthly Henry Hub page (11:22 UTC), every outside figure on the plant's side of record 4 has been read from its publisher on the laptop and is the publisher's. FW23 is about what the record shows of them, not about any of them.
+
+### One word left over from three records (chain 830, 10 December 2026, 11:29 UTC): no row
+
+`wip/c820-gateC` at `f6f19da25`: `docs/methods/decision_record.md` line 24 still opens "**Three worked records**, built from real rows ..." while the list under "The worked records" now has four, and the page says "The four worked records" (`site/app/internal/decisions/page.tsx` line 32; its comment on line 10 also says three). The note is the one a reviewer is sent to from the page.
