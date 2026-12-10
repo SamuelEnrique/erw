@@ -649,6 +649,26 @@ class ErcotHub(unittest.TestCase):
             self.assertIn("November 2026 is not over", c["refusal"])
 
 
+class SppHub(unittest.TestCase):
+    """Chain 840 (D2, the sixty's i09): SPP's hub day-ahead year, SPP's rows only."""
+
+    def test_spp_rows_only(self):
+        import engine
+        import pandas as pd
+        hours = pd.date_range("2025-01-01 06:00", "2026-01-01 06:00", freq="h", inclusive="left", tz="UTC")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "iso_hub_prices_history.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T060000Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,retrieved_at\n")
+                for i, t in enumerate(hours):
+                    ts = t.strftime("%Y-%m-%dT%H:00:00Z")
+                    f.write(f"spp:SPPSOUTH_HUB,lmp_dam,{ts},{-5 if i < 10 else 30},USD/MWh,2026-12-10T06:00:00Z\n")
+            c = engine.answer("What was the average day-ahead price at SPP's South hub in 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "spp_hub_year")
+            self.assertEqual((n["hours"], n["negative_hours"]), (8760, 10))
+            self.assertAlmostEqual(n["mean_usd"], round((10 * -5 + 8750 * 30) / 8760, 4), places=4)
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
