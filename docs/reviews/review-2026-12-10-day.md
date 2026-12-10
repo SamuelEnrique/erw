@@ -1,6 +1,6 @@
 # For Samuel's review tonight: chain 840 (desktop window 1), 10 December 2026
 
-Short bullets, kept current. Internal view only; nothing here opens a page. Detail: `docs/reviews/accelerator-2026-12-10/window1.md` (the section "Carbon at the marginal rate").
+Short bullets, kept current. Internal view only; nothing here opens a page. Detail: `docs/reviews/accelerator-2026-12-10/window1.md` (the section "Carbon at the marginal rate") and `docs/methods/research_typed_questions.md` (the section "The general path").
 
 ## Carbon at the marginal rate (part A)
 
@@ -13,20 +13,23 @@ Short bullets, kept current. Internal view only; nothing here opens a page. Deta
 
 ## Research answering any question (part B)
 
-- Not started yet.
-
-## The sixty questions
-
-- Not written yet.
+- **Where:** `https://erw-flame.vercel.app/internal/research` (internal view). Type a question in the box and press Ask; the data machine's worker answers within about a minute (the page looks every 15 seconds). Scroll to the end for "Sixty test questions for the general path" and open "The sixty, one line each".
+- **What you should see:** a question none of the ten written answers takes is planned by the site's Ask; the card shows the sentence, "The number: ..." as the Python file printed it again, one chart, the rows with table, publisher, license, read day and the newest row used, the three files, and "Planned by the site's Ask (...): USD ..., ... s". A question it cannot answer is refused by name; a held grid's figures are never shown.
+- **The sixty** (written and committed before any was asked): 57 asked, 3 not asked (the cap). **Unanswerable: 10 of 10 refused, none answered. Answerable: 30 answered, 17 refused; no answered number wrong** (each checked by hand by another route). 3 of the 30 were written cards for a neighbouring question (a battery's earnings per MW got the "hours that earn half" card; a single day's nuclear outage got the year's average; the November 2025 auction got November 2026's price first): mended, such questions now go to the planner; not asked again (the cap).
+- **Why most answerable questions were refused:** the planner reads the live set, and seven tables the questions needed are on Redivis only (crude imports by country, LNG exports, retail fuel prices, weekly petroleum stocks, retail electricity prices, EIA-860M generators, hub prices before November 2026). The weakest subjects: oil (2 of 5 answered) and power (6 of 11).
+- **Cost and time of one question: over USD 0.05.** USD 0.104 on average (median 0.093, dearest 0.265) for the 44 that reached the planner; 32 of 44 over USD 0.05. Time: median 13.9 s, longest 36.6 s, none over 60 s.
 
 ## Dollars spent against the cap
 
-- USD 0.00 of USD 5.00 (no model call yet).
+- **USD 4.57 of USD 5.00** (`docs/state/spend_c840.csv`; each call also in the site's ledger under `site_ask_eval`). 90 percent reached at 20:08 UTC: no model call since, and none in part D.
 
 ## What did not get done, and why
 
 - The two AVERT tables are not yet in `warehouse/output`: the data machine's daily run, stopped at 18:53 UTC and restarted at 19:12 UTC, holds the data lock. The site files are built from a trial copy of the same connector run.
+- Three of the sixty (s11, s12, s14) and part D's twenty more questions: not asked, the spending cap.
 
 ## Questions (yes or no; each has a default that holds after 24 hours)
 
 1. Lead with the marginal row and keep the average row under it, on the battery tab, the generator tab and Decisions? Default: no, the average row stays first, as now.
+2. Load the seven Redivis-only tables named above into the live set, so Research (and Ask) can answer oil, gas and retail price questions? Default: no, nothing is loaded.
+3. Keep the general path on for typed questions on `/internal/research`, at up to USD 1.00 a day of model calls (about ten questions)? Default: yes.
