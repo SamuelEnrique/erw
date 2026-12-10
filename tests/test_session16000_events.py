@@ -267,18 +267,28 @@ class Stage(unittest.TestCase):
 
         def fake(r, what, system, user, schema, model=None, max_tokens=0):
             asked["user"], asked["system"] = user, system
-            return {"not_told": [{"n": 1, "passages_say": "an environmental review was completed"}, {"n": 9, "passages_say": "no such line"}]}
-        store, said, old = {"events": [letter, loan], "left_out": []}, [], EV.ask_json
+            return {"verdicts": [{"n": 1, "passages_say": "an environmental review was completed", "verdict": "other_act"},
+                                 {"n": 2, "passages_say": "closed a loan; the amount is in the title", "verdict": "detail"},
+                                 {"n": 9, "passages_say": "no such line", "verdict": "other_act"}]}
+        earlier = {"date": "2026-02-12", "what": "Treasury issued Notice 2026-15 on storage.", "why": "the passages of its own pages do not state it; they say: Treasury and IRS issued a notice on material assistance",
+                   "sources": ["https://www.irs.gov/n"]}
+        store, said, old = {"events": [letter, loan], "left_out": [earlier], "leads": [{"expect": "an older lead", "found": False}]}, [], EV.ask_json
         EV.ask_json = fake
         try:
             self.assertEqual(EV.told_by_page(None, store, said.append), 1)
         finally:
             EV.ask_json = old
         self.assertEqual([e["date"] for e in store["events"]], ["2026-09-08"])
-        self.assertIn("an environmental review was completed", store["left_out"][0]["why"])
+        self.assertIn("an environmental review was completed", store["left_out"][-1]["why"])
+        self.assertEqual(store["left_out"][-1]["event"]["date"], "2026-07-16")       # kept whole
+        # what a recheck took out, now and earlier, is held as a lead ahead of the older leads; a lead is not a fact
+        self.assertEqual([x["expect"][:30] for x in store["leads"]],
+                         ["an environmental review was co", "Treasury and IRS issued a noti", "an older lead"])
+        self.assertTrue(any("it stays" in line for line in said))
+        self.assertEqual(EV.told_by_page(None, {"events": [], "left_out": [earlier], "leads": []}, said.append), 0)   # an earlier taking is a lead once
         self.assertIn("1. SENTENCE (2026-07-16)", asked["user"])
         self.assertIn("completed its environmental review", asked["user"])
-        self.assertIn("Use nothing you know beyond the passages", " ".join(asked["system"].split()))
+        self.assertIn("Use nothing you know beyond the titles and passages", " ".join(asked["system"].split()))
         self.assertIn("in its own verb", " ".join(EV.LIST_TASK.split()))
 
     def test_an_event_on_the_press_alone_is_told_as_its_makers_page_tells_it(self):

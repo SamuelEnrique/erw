@@ -674,42 +674,65 @@ def without_figures(r, rows):
             for n, row in enumerate(rows, 1)]
 
 
-SCHEMA_TOLD = tb.obj({"not_told": {"type": "array", "items": tb.obj({"n": {"type": "integer"}, "passages_say": tb.S_STR})}})
+SCHEMA_TOLD = tb.obj({"verdicts": {"type": "array", "items": tb.obj({
+    "n": {"type": "integer"}, "passages_say": tb.S_STR, "verdict": {"type": "string", "enum": ["stated", "detail", "other_act"]}})}})
+
+_RECHECK_WHY = "the passages of its own pages do not state it"
 
 
-def told_by_page(r, store, log):
+def told_by_page(r, store, log, run_day=""):
     """Chain 845 (all four readers of datacenter and storage try 4: a letter that completed an environmental review
     stood as "issued a federal loan guarantee", a conditional commitment as loans "given"; the date and the figures of
     each had been found on its page, and the verb was the notes'): every stored event is read once more against the
-    passages kept from its own pages, in one call of the writer's model that is told to use nothing else. An event the
-    passages do not themselves state is taken out of the store and kept under left_out with what the passages say.
-    Returns how many were taken out."""
+    passages kept from its own pages, in one call of the writer's model that is told to use nothing else and gives a
+    verdict on every sentence (the first form of this check asked only for the sentences at fault: it passed the letter
+    and took out four events for a detail). An event whose passages tell of another act or another party is taken out
+    of the store, kept whole under left_out with what the passages say, and held as a lead, which --again looks up as
+    any lead (a lead is not a fact). An event whose passages state the act and lack a detail stays. Returns how many
+    were taken out."""
+    # what an earlier recheck took out is held as a lead once, so that a search can bring back what a page does state
+    for x in store.get("left_out") or []:
+        if str(x.get("why") or "").startswith(_RECHECK_WHY) and not x.get("lead"):
+            x["lead"] = True
+            say = str(x.get("why") or "").split("they say: ", 1)[-1]
+            store.setdefault("leads", []).insert(0, {"expect": f"{say} ({x.get('date', '')})"[:300], "why": "a recheck took the stored sentence out: " + str(x.get("what") or "")[:160],
+                                                     "search": " ".join(str(x.get("what") or "").split()[:14]), "found": False, "day": run_day})
     rows = [e for e in store.get("events") or [] if any(s.get("passages") for s in e["sources"])]
     if not rows:
         return 0
 
     def block(n, e):
-        titles = "; ".join(dict.fromkeys(" ".join(str(s.get("title") or "").split())[:120] for s in e["sources"] if s.get("title")))
-        passages = " / ".join(dict.fromkeys(" ".join(str(p).split())[:600] for s in e["sources"] for p in (s.get("passages") or [])[:2]))[:1800]
+        titles = "; ".join(dict.fromkeys(" ".join(str(s.get("title") or "").split())[:140] for s in e["sources"] if s.get("title")))
+        passages = " / ".join(dict.fromkeys(" ".join(str(p).split())[:700] for s in e["sources"] for p in (s.get("passages") or [])[:3]))[:2400]
         return f"{n}. SENTENCE ({e['date']}): {e['what']}\n   PAGE TITLES: {titles}\n   PASSAGES: {passages}"
     got = ask_json(r, "events: each stored sentence read against the passages of its own pages",
                    "You check sentences against passages. Each numbered sentence says that an event happened; under it are the titles and the "
-                   "passages of the pages it was read on. Name every sentence whose event those titles and passages do not themselves state: "
-                   "they say something else was done (a review completed where the sentence says a guarantee was issued; a conditional "
-                   "commitment where the sentence says a loan was given or closed; a plan or a report of a plan where the sentence says a "
-                   "filing or a closing), or they tell of another party. A sentence the passages support is not named, also when it leaves "
-                   "details out or words it differently, and a day or a month is not your concern (it was checked on the page). Use nothing "
-                   "you know beyond the passages. When in doubt, do not name the sentence. For each one you name, say in at most fifteen "
-                   "words what the passages say was done.",
-                   "\n".join(block(n, e) for n, e in enumerate(rows, 1)), SCHEMA_TOLD, max_tokens=3000)
+                   "passages of the pages it was read on. Give a verdict on every sentence, in order, none skipped. First write passages_say: "
+                   "in at most fifteen words, who did what according to the titles and passages alone (the act in their own verb: completed a "
+                   "review, announced a conditional commitment, closed a loan, filed, plans to file). Then the verdict. other_act: the titles "
+                   "and passages tell of a different act or a different party than the sentence does (they say an environmental review was "
+                   "completed for possible inclusion in a guarantee where the sentence says a guarantee was issued; a conditional commitment "
+                   "where the sentence says a loan was given or closed; a plan, or a report that something is planned, where the sentence says "
+                   "it was filed, agreed or closed). detail: they state the same act by the same party, and the sentence adds a figure, a name "
+                   "or a purpose they do not hold. stated: they state the sentence's act, also when the sentence leaves details out or words "
+                   "it differently. A title counts as the page's own words. A day or a month is not your concern (it was checked on the page). "
+                   "Use nothing you know beyond the titles and passages.",
+                   "\n".join(block(n, e) for n, e in enumerate(rows, 1)), SCHEMA_TOLD, max_tokens=8000)
     gone = {}
-    for x in got.get("not_told") or []:
-        if isinstance(x.get("n"), int) and 1 <= x["n"] <= len(rows):
-            gone[id(rows[x["n"] - 1])] = " ".join(str(x.get("passages_say") or "").split())[:200]
+    for x in got.get("verdicts") or []:
+        if not (isinstance(x.get("n"), int) and 1 <= x["n"] <= len(rows)):
+            continue
+        e, say = rows[x["n"] - 1], " ".join(str(x.get("passages_say") or "").split())[:200]
+        if x.get("verdict") == "other_act":
+            gone[id(e)] = say
+        elif x.get("verdict") == "detail":
+            log(f"  events: its pages' passages state the act and lack a detail of the sentence; it stays: {e['date']} {e['what'][:90]!r} (the passages: {say!r})")
     for e in [e for e in store["events"] if id(e) in gone]:
         log(f"  events: its own pages' passages do not state it; taken out of the store: {e['date']} {e['what'][:110]!r} (the passages: {gone[id(e)]!r})")
-        store.setdefault("left_out", []).append({"date": e["date"], "what": e["what"], "why": f"the passages of its own pages do not state it; they say: {gone[id(e)]}",
-                                                "sources": [s["url"] for s in e["sources"]]})
+        store.setdefault("left_out", []).append({"date": e["date"], "what": e["what"], "why": f"{_RECHECK_WHY}; they say: {gone[id(e)]}",
+                                                "sources": [s["url"] for s in e["sources"]], "event": e, "lead": True})
+        store.setdefault("leads", []).insert(0, {"expect": f"{gone[id(e)]} ({e['date']})"[:300], "why": "a recheck took the stored sentence out: " + e["what"][:160],
+                                                 "search": " ".join(e["what"].split()[:14]), "found": False, "day": run_day})
     store["events"] = [e for e in store["events"] if id(e) not in gone]
     return len(gone)
 
@@ -991,7 +1014,7 @@ def main(argv=None):
         return {} if args.no_fetch else read_pages(r, rows, pages_store, run_id, dt.date.today().isoformat(), log, count)
     try:
         if args.recheck:
-            out = told_by_page(r, store, log)
+            out = told_by_page(r, store, log, dt.date.today().isoformat())
             summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": out, "leads": 0, "leads_found": 0, "recheck": True}
             store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls))
         else:
