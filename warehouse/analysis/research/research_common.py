@@ -115,3 +115,23 @@ def table_line(table, in_dir=None):
 
 def day(ts):
     return str(ts)[:10]
+
+
+MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+
+
+def named_month(question):
+    """Chain 840 (D2): the month a question names with its year ("September 2026") as "YYYY-MM", or None when it names no
+    month. A month named without a year, or more than one month, is NoData: the answer reads one month it can date."""
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    found = [(i + 1, m) for i, name in enumerate(MONTH_NAMES) for m in re.finditer(rf"\b{name}\b", q) if name != "may"]
+    found += [(5, m) for m in re.finditer(r"\bmay ((?:19|20)\d\d)\b", q)]      # "may" only before a year: it is also a verb
+    if not found:
+        return None
+    if len({k for k, _ in found}) > 1:
+        raise NoData("the question names more than one month; this answer reads one")
+    k, m = found[0]
+    y = re.match(r"\s*((?:19|20)\d\d)\b", q[m.end():]) if k != 5 else re.match(r"may ((?:19|20)\d\d)", m.group(0))
+    if not y:
+        raise NoData("the question names a month without its year; this answer reads a month it can date")
+    return f"{y.group(1)}-{k:02d}"

@@ -1,4 +1,4 @@
-"""Research answer: how much liquefied natural gas the United States exported in the latest month held, and from where.
+"""Research answer: how much liquefied natural gas the United States exported in a month (the one named, else the latest held), and from where.
 
 Chain 840 (part D2, the twenty's o04). EIA's natural gas imports and exports, as the warehouse holds them
 (eia_gas_trade_monthly): U.S. liquefied natural gas exports (series N9133US2, million cubic feet, each month; EIA's own
@@ -13,15 +13,17 @@ import os
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
 
 NAME = "lng_exports_month"
-TITLE = "US LNG EXPORTS, THE LATEST MONTH HELD"
-ASKS = "How much liquefied natural gas did the United States export in the latest month held, against a year before, and from which terminals?"
+TITLE = "US LNG EXPORTS IN A MONTH"
+ASKS = "How much liquefied natural gas did the United States export in a month (the one named, else the latest held), against a year before, and from which terminals?"
 MATCH = [("lng", "liquefied natural gas", "liquefied gas"), ("export", "ship", "sent abroad")]
 AVOID = ("application", "approv", "permit", "forecast", "capacity")
 PLACES = set()
 COVERS = set()
+TAKES_QUESTION = True
+ANY_MONTH = True      # chain 840 (D2, the sixty's i12): a month named with its year
 TABLES = ["eia_gas_trade_monthly"]
 TOTAL = "eia:N9133US2"
 TERMINAL = "eia:NGM_EPG0_ENG_Y"
@@ -33,14 +35,17 @@ def days(month):
     return calendar.monthrange(y, m)[1]
 
 
-def compute(in_dir=None):
+def compute(in_dir=None, question=None):
     d = read_table("eia_gas_trade_monthly", in_dir,
                    keep=lambda c: (c["variable"] == "export_volume") & ((c["entity"] == TOTAL) | c["entity"].str.startswith(TERMINAL)))
     tot = d[d["entity"] == TOTAL]
     if tot.empty:
         raise NoData("no rows of U.S. liquefied natural gas exports (N9133US2)")
     tot = tot.assign(month=tot["ts_utc"].str[:7])
-    month = tot["month"].max()
+    asked = named_month(question)
+    month = asked or tot["month"].max()
+    if asked and asked not in set(tot["month"]):
+        raise NoData(f"EIA's LNG exports for {pd.Period(asked, 'M').strftime('%B %Y')} are not held (the latest held is {pd.Period(tot['month'].max(), 'M').strftime('%B %Y')})")
     before = str(pd.Period(month, "M") - 12)
     yb = tot[tot["month"] == before]
     if yb.empty:
@@ -56,7 +61,9 @@ def compute(in_dir=None):
         where = str(node).replace(" Liquefied Natural Gas Exports to All Countries", "").replace(" Liquefied Natural Gas Exports", "")
         rows.append({"role": "terminal", "month": month, "entity": r["entity"], "where": where, "mmcf": float(r["value"]), "table": TABLES[0],
                      "read": r["retrieved_at"]})
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES]}
+    kind = "the month named" if asked else "no month was named: the latest month held"
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "kind": kind,
+                  "asks": f"How much liquefied natural gas did the United States export in {pd.Period(month, 'M').strftime('%B %Y')}, against a year before, and from which terminals? ({kind})"}
 
 
 def numbers(rows):

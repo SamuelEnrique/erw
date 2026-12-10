@@ -88,7 +88,9 @@ def pick(question):
     # path. A module may also name words its figure needs (NEEDS): "what did a battery earn" is not "which hours earn half"
     years = getattr(best, "YEARS", set())      # the years a module's own span is (the nuclear year: this year)
     period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
-              and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))]      # chain 840 (D2): a module that reads the year
+              and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))      # chain 840 (D2): a module that reads the year
+              and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
+                                                               or m.group(0) in MONTH_YEARS(question)))]      # or a named month and its year (a year alone is not)
     if period:
         return None, ("period", [best.ASKS, period[0]])
     needs = getattr(best, "NEEDS", ())
@@ -99,6 +101,11 @@ def pick(question):
 
 PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|"
                     r"\b\d{1,2}(st|nd|rd|th)? (of )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
+
+
+def MONTH_YEARS(question):      # noqa: N802  chain 840 (D2): the years that follow a month's name ("September 2026")
+    return set(re.findall(r"\b(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+((?:19|20)\d{2})\b",
+                          question or "", re.I))
 
 
 def refusal(question, why, in_dir=None):

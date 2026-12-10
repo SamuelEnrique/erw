@@ -272,6 +272,60 @@ class Battery(unittest.TestCase):
             self.assertEqual(c["numbers"]["nameplate_mw"], 230)
 
 
+class Months(unittest.TestCase):
+    """Chain 840 (D2, the sixty's i12 and c08): a month named with its year is read by the LNG, pump-price and crude-import
+    answers; a month without a year, a month not held, or a year alone (crude imports) is refused, never moved to the latest."""
+
+    def lng(self, q):
+        import engine
+        rows = [("eia:N9133US2", "export_volume", day, v, "MMcf") for day, v in (("2026-09-01", 532547), ("2025-09-01", 451755), ("2026-08-01", 500000),
+                                                                                 ("2025-08-01", 450000))]
+        rows += [("eia:NGM_EPG0_ENG_YSPL-Z00_MMCF", "export_volume", "2026-08-01", 120000, "MMcf"), ("eia:NGM_EPG0_ENG_YSPL-Z00_MMCF", "export_volume", "2026-09-01", 123156, "MMcf")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_gas_trade_monthly", ["Series: N9133US2 and points of exit"], rows)
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_lng_a_month_named(self):
+        c = self.lng("How much LNG did the United States export in August 2026?")
+        self.assertEqual(c["numbers"]["month"], "2026-08")
+        self.assertEqual(c["numbers"]["total_mmcf"], 500000)
+        self.assertIn("August 2026", c["answers"])
+
+    def test_lng_a_month_not_held_or_undated(self):
+        c = self.lng("How much LNG did the United States export in March 2026?")
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("March 2026 are not held", c["refusal"])
+        c = self.lng("How much LNG did the United States export in August?")
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("without its year", c["refusal"])
+
+    def test_pump_prices_a_month_is_the_mean_of_its_weeks(self):
+        import engine
+        g, dsl = "eia:EMM_EPMR_PTE_NUS_DPG", "eia:EMD_EPD2D_PTE_NUS_DPG"
+        wk = [("2026-11-02", 4.153, 6.292), ("2026-11-09", 3.995, 6.127), ("2026-11-16", 3.805, 5.937), ("2026-11-23", 3.642, 5.695), ("2026-11-30", 3.505, 5.474),
+              ("2025-11-03", 3.019, 3.753), ("2025-11-10", 3.056, 3.837), ("2025-11-17", 3.062, 3.868), ("2025-11-24", 3.061, 3.831), ("2026-12-07", 3.464, 5.286)]
+        rows = [(g, "retail_price", day, a, "USD/gal") for day, a, _ in wk] + [(dsl, "retail_price", day, b, "USD/gal") for day, _, b in wk]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_retail_fuel_prices", ["Series: EMM_EPMR_PTE_NUS_DPG; EMD_EPD2D_PTE_NUS_DPG"], rows)
+            c = engine.answer("What was the average US retail price of regular gasoline in November 2026?", in_dir=d, checks=False, log=lambda *a: None)
+        n = c["numbers"]
+        self.assertEqual(c["id"], "retail_fuel_week")
+        self.assertAlmostEqual(n["gasoline_usd"], 3.82, places=4)       # (4.153 + 3.995 + 3.805 + 3.642 + 3.505) / 5
+        self.assertAlmostEqual(n["gasoline_year_before_usd"], 3.0495, places=4)
+        self.assertEqual((n["gasoline_weeks"], n["gasoline_year_before_weeks"]), (5, 4))
+        self.assertIn("In November 2026", c["subtitle"])
+        self.assertIn("the mean of its weekly prices", c["answers"])
+
+    def test_crude_imports_a_month_named_and_a_year_alone(self):
+        imp = Imports()
+        imp.ROWS = Imports.ROWS + [("eia:MCRIMUSMX2", "2025-09-01", 380)]      # a third country that month, as the card needs
+        c = imp.run_q("Which countries sent the most crude oil to the United States in September 2025?")
+        self.assertEqual(c["numbers"]["month"], "2025-09")
+        self.assertEqual(c["numbers"]["total_kbbl_d"], 6399)
+        c = Imports().run_q("How much crude oil did the United States import from Canada in 2025?")
+        self.assertEqual(c["id"], "research_refusal")      # a year alone is not a month: not answered with the latest month
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")

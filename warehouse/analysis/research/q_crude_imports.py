@@ -1,4 +1,4 @@
-"""Research answer: where US crude oil imports came from in the latest month held, and one country's share among them.
+"""Research answer: where US crude oil imports came from in a month (the one named, else the latest held), and one country's share among them.
 
 Chain 840 (part D2, the twenty's o02 and o06; the sixty's i07 had been refused because the planner reads only the live
 set). EIA's monthly imports of crude oil by country of origin, as the warehouse holds them (eia_crude_imports_by_country,
@@ -14,15 +14,16 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, in_dir_of, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, in_dir_of, named_month, read_table, table_line
 
 NAME = "crude_imports_month"
 TITLE = "WHERE US CRUDE IMPORTS CAME FROM"
-ASKS = "Which countries sent the most crude oil to the United States in the latest month held, and how much came from Canada (or the country named)?"
+ASKS = "Which countries sent the most crude oil to the United States in a month (the one named, else the latest held), and how much came from Canada (or the country named)?"
 MATCH = [("crude",), ("import", " sent ", "came from", "country of origin", "countries of origin")]
 PLACES = {"canada", "mexico"}
 COVERS = set()
 TAKES_QUESTION = True      # the country named in the question is the one reported beside the ranking (engine.answer)
+ANY_MONTH = True           # chain 840 (D2): a month named with its year; a year alone is not read (it would need each month's rows)
 TABLES = ["eia_crude_imports_by_country"]
 TOTAL = "eia:MCRIMUS2"
 CANADA = "eia:MCRIMUSCA2"
@@ -67,7 +68,10 @@ def compute(in_dir=None, question=None):
     tot = d[d["entity"] == TOTAL]
     if tot.empty:
         raise NoData("no rows of the US total")
-    month = max(tot["ts_utc"].str[:7])
+    asked = named_month(question)
+    month = asked or max(tot["ts_utc"].str[:7])
+    if asked and asked not in set(tot["ts_utc"].str[:7]):
+        raise NoData(f"the US total of crude imports for {pd.Period(asked, 'M').strftime('%B %Y')} is not held")
     before = str(pd.Period(month, "M") - 12)
     rows = []
     for m, role in ((month, "latest"), (before, "year_before")):
@@ -80,8 +84,10 @@ def compute(in_dir=None, question=None):
                 rows.append({"role": role, "month": m, "entity": r["entity"], "country": who[r["entity"]], "named": int(r["entity"] == focus),
                              "kbbl_d": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]})
     if not any(r["named"] and r["role"] == "latest" for r in rows):
-        raise NoData(f"{who[focus]} has no figure in {month}, the latest month held")
+        raise NoData(f"{who[focus]} has no figure in {month}" + ("" if asked else ", the latest month held"))
     asks = ASKS if focus == CANADA else ASKS.replace("Canada (or the country named)", who[focus])
+    if asked:
+        asks = asks.replace("a month (the one named, else the latest held)", pd.Period(asked, "M").strftime("%B %Y"))
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asks": asks}
 
 
