@@ -316,7 +316,10 @@ class AskPage(unittest.TestCase):
         self.assertEqual(R.series_line({"source": "ERW", "url": "erw:interconnection_durations_summary", "retrieved": "2026-12-04"}),
                          "Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved 4 December 2026.")
         build = src("warehouse", "thesis", "build.py")
-        self.assertIn('"blocked_domains": SEARCH_BLOCKED}]', build)
+        # chain 845: the events stage may give the search a list of allowed hosts in place of the blocked list (the tool
+        # takes one or the other); with none given the blocked list is sent as before, and no blocked host is allowed
+        self.assertIn('{"blocked_domains": SEARCH_BLOCKED})}]', build)
+        self.assertIn('allowed = [d for d in (domains or []) if not blocked_host("https://" + d + "/")]', build)
         self.assertIn("SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)", build)
         self.assertIn('if bad and pool and "fact" in where and', build)
         self.assertIn('part = part[part["x_projected"].astype(str).str.lower() != "projected"]', src("warehouse", "thesis", "series.py"))

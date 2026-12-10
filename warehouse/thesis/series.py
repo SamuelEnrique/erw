@@ -469,6 +469,20 @@ def one_chart_a_measure(picks, by_id, log=None):
         # chain 825 (run 53088e drew three of four trends from ERCOT's one large-load report, two of them its two peaks):
         # at most two charts from one table
         t = e.get("table") if e.get("source") == "ERW" else None
+        # chain 845 (both readers of storage try 5: "Texas is named and not measured"; the table's national total and
+        # California had taken its two charts, and ERCOT's own series was refused as the third): a place's series takes
+        # the chart of the national total of the same variable, which is the sum the places make
+        if t and tables.get(t, 0) >= 2 and not str(e.get("entity", "")).startswith("us:"):
+            tot = next((m for m in out if (by_id.get(out[m]["id"]) or {}).get("table") == t
+                        and str((by_id.get(out[m]["id"]) or {}).get("entity", "")).startswith("us:")
+                        and (by_id.get(out[m]["id"]) or {}).get("variable") == e.get("variable")), None)
+            if tot is not None:
+                if log:
+                    log(f"  trend {tot}: {out[tot]['id']} is the national total of what trend {n}'s series ({picks[n]['id']}) measures in one place, "
+                        f"and the table {t} has two charts; the place is drawn and the total is not")
+                seen = {k_: v for k_, v in seen.items() if v[0] != tot}
+                del out[tot]
+                tables[t] -= 1
         if t and tables.get(t, 0) >= 2:
             if log:
                 log(f"  trend {n}: {picks[n]['id']} would be the third chart from the table {t}; the trend is not drawn")

@@ -253,6 +253,70 @@ class TheEarlierValueAfterTheComparison(unittest.TestCase):
         self.assertIn("it takes the row's date", src)
 
 
+class OneRoundOneRowAndAPlaceBeforeTheTotal(unittest.TestCase):
+    """Both readers of storage try 5: Peak Energy's one Series B stood as two Capital rows; Texas was named in the scope
+    and not measured, since the table's national total and California had taken its two charts."""
+
+    def test_two_rows_of_one_round_are_one(self):
+        rows = [{"date": "2026-11-25", "company": "Peak Energy", "kind": "Series B expanded to a total of 157 million: 132 million equity and a 25 million debt facility",
+                 "amount": "157 million USD", "investors": "HSBC (arranged the debt facility)", "sources": ["S10"]},
+                {"date": "2026-10", "company": "Peak Energy", "kind": "Series B, sodium-ion storage", "amount": "108 million USD",
+                 "investors": "GM Ventures (lead), Eclipse", "sources": ["S6"]},
+                {"date": "2026-07", "company": "Antora Energy", "kind": "Series C", "amount": "550 million USD", "investors": "G2 Venture Partners", "sources": ["S3"]},
+                {"date": "2025-12", "company": "Peak Energy", "kind": "Series A", "amount": "55 million USD", "investors": "Xora Innovation", "sources": ["S9"]}]
+        said = []
+        got = R.one_row_a_round(rows, said.append)
+        self.assertEqual([(x["company"], x["date"]) for x in got], [("Peak Energy", "2026-11-25"), ("Antora Energy", "2026-07"), ("Peak Energy", "2025-12")])
+        self.assertEqual(got[0]["amount"], "157 million USD")
+        self.assertEqual(got[0]["investors"], "GM Ventures (lead), Eclipse; HSBC (arranged the debt facility)")
+        self.assertEqual(got[0]["sources"], ["S10", "S6"])
+        self.assertEqual(len(said), 1)
+
+    def test_a_place_takes_the_chart_of_the_national_total(self):
+        ids = {n: f"erw:storage_buildout_monthly|{e}|battery_operating_mw" for n, e in ((1, "us:total"), (2, "iso:caiso"), (3, "iso:ercot"))}
+        by_id = {i: {"id": i, "source": "ERW", "table": "storage_buildout_monthly", "entity": i.split("|")[1], "variable": "battery_operating_mw"} for i in ids.values()}
+        said = []
+        got = R.sr.one_chart_a_measure({n: {"id": i} for n, i in ids.items()}, by_id, said.append)
+        self.assertEqual(sorted(got), [2, 3])
+        self.assertIn("the place is drawn and the total is not", said[0])
+        # three places of one table, no total among them: the third is refused as before
+        ids = {n: f"erw:storage_buildout_monthly|iso:{e}|battery_operating_mw" for n, e in ((1, "caiso"), (2, "ercot"), (3, "spp"))}
+        by_id = {i: {"id": i, "source": "ERW", "table": "storage_buildout_monthly", "entity": i.split("|")[1], "variable": "battery_operating_mw"} for i in ids.values()}
+        self.assertEqual(sorted(R.sr.one_chart_a_measure({n: {"id": i} for n, i in ids.items()}, by_id, said.append)), [1, 2])
+
+
+class AFigureStandsOnAPageAReaderKnows(unittest.TestCase):
+    """Both readers of storage try 5 and of datacenter try 5: a town count from vendors' blogs, a revenue figure from
+    one unnamed report, a queue's size from an unsigned post."""
+
+    SRC = {"S1": {"url": "https://carina.energy/bess-moratoriums/other-states/"}, "S2": {"url": "https://hs.getobedio.com/blog/battery-storage"},
+           "S3": {"url": "https://www.irs.gov/pub/irs-drop/n-26-15.pdf"}, "S4": {"url": "https://slb-inc.com/the-ultimate-guide/"},
+           "S5": {"url": "https://investor.vistracorp.com/2026-01-09-Vistra-and-Meta"}, "S6": {"url": "https://www.utilitydive.com/news/x/1/"}}
+
+    def test_a_risk_and_a_question_with_a_figure(self):
+        risks = [{"risk": "Local moratoriums", "how": "About one-fifth of the 101 towns have passed moratoriums.", "sources": ["S1", "S2"]},
+                 {"risk": "Sourcing rules", "how": "At least 55% of component costs must come from other sources.", "sources": ["S3", "S4"]},
+                 {"risk": "Local opposition", "how": "Towns may refuse a site.", "sources": ["S1"]},
+                 {"risk": "A contract may end", "how": "Vistra may end the agreement after 20 years.", "sources": ["S5"]}]
+        qs = [{"question": "How will developers manage?", "why": {"text": "One report puts revenue at USD 55 per kW.", "sources": ["S2"]}},
+              {"question": "What will the rule require?", "why": {"text": "The notice of 12 February 2026 gives interim rules.", "sources": ["S6"]}}]
+        trends = [{"n": 1, "title": "A queue remains large", "series": None, "fact": {"text": "About 2,060 GW wait.", "sources": ["S2"]}},
+                  {"n": 2, "title": "Batteries rise", "series": {"id": "erw:x|y|z"}, "fact": {"text": "17,266 MW in October 2026.", "sources": ["S1", "E1"]}},
+                  {"n": 3, "title": "A rule is near", "series": None, "fact": {"text": "The agency said 12 rules wait.", "sources": ["S3"]}}]
+        said = []
+        r_, q_, t_ = R.figure_floor(risks, qs, trends, self.SRC, said.append)
+        self.assertEqual([x["risk"] for x in r_], ["Sourcing rules", "Local opposition", "A contract may end"])      # a vendor's page beside the agency's stays; no figure, no floor; the company's own host is primary
+        self.assertEqual([x["question"] for x in q_], ["What will the rule require?"])
+        self.assertEqual([(t["n"], t["title"]) for t in t_], [(1, "Batteries rise"), (2, "A rule is near")])
+        self.assertEqual(len(said), 3)
+
+    def test_a_page_paid_for_and_a_roundup_of_a_licensed_database(self):
+        self.assertTrue(R.tb.blocked_host("https://www.powermag.com/partner-content/the-engineering-details/"))
+        self.assertFalse(R.tb.blocked_host("https://www.powermag.com/a-fire-at-moss-landing/"))
+        self.assertTrue(R.tb.blocked_host("https://castleplacement.com/top-10-infrastructure-capital-raises/"))
+        self.assertFalse(R.tb.blocked_host("https://app.dealroom.co/companies/x"))      # the ruling of 8 October: a data vendor stays readable and labeled
+
+
 class OneLineAnEventAndNoRemarks(unittest.TestCase):
     def test_two_lines_of_one_month_that_open_alike_are_one_event(self):
         line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731

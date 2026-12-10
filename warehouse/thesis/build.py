@@ -105,6 +105,16 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
                  "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
                  "techwiredaily.net", "dopeswagyolo.com", "unite.ai",
+                 # chain 845 (both readers of storage try 5 and of datacenter try 5): a broker's monthly roundup whose
+                 # rounds are credited to PitchBook and Crunchbase (no PitchBook figure anywhere, the owner's word of
+                 # 5 December), a press-release mirror, unsigned newsletters and story indexes behind a queue's size, a
+                 # fuel cell's delivery time and a share of capacity "likely to come online", and a list of startups
+                 # behind a company row. Vendors' own blogs stay readable (a company's site is its own word); a Risk or
+                 # an open question no longer stands on one alone (run.py, figure_floor)
+                 "castleplacement.com", "capitolhilltimes.com", "privatemarketsminute.com", "theboldnews.com",
+                 "transurfing-volatility.com", "megawatthorizon.com", "technotrenz.com", "reslink.org", "insidedeeptech.com",
+                 "abacusnews.com", "coradvisors.net", "energystartups.org", "globaldatacenterhub.com",
+                 "andreagiusepperagno.substack.com", "avanzaenergy.substack.com", "mgrid.org",
                  # chain 825 (run 1a6cba of 10 December): an investing app's "statistics" page behind the fleet's figures,
                  # a site of machine-written articles behind the uprates' total, a story aggregator behind the restart
                  # dates and a writer's own site behind a restart's delay, each where EIA, the NRC or the company says it
@@ -134,6 +144,7 @@ MILL_RELEASE = re.compile(r"market[-_](size|share|report|outlook|forecast|analys
                           r"|\bcagr\b|[-_/](19|20)\d\d[-_](20)\d\d[-_/]", re.I)
 
 
+SPONSORED_PATH = re.compile(r"/(?:partner-content|sponsored(?:-content)?|sponsor-content|brand-?voice|paid-post|advertorial)/", re.I)
 MILL_PATH = re.compile(r"/(?:reports?|industry-reports?|market-reports?|industry-analysis)/[^/]*|market[-_](?:size|share|forecast)|[-_]cagr[-_]|[-_]market[-_](?:report|outlook)[-_](?:19|20)\d\d", re.I)
 
 
@@ -171,6 +182,10 @@ def blocked_host(url):
     hit = next((h for h in SEARCH_BLOCKED if host == h or host.endswith("." + h)), "")
     if not hit and any(host == h or host.endswith("." + h) for h in NEWSWIRES) and MILL_RELEASE.search(u.path or ""):
         hit = f"{host} (a market-report release)"
+    # chain 845 (storage try 5: POWER Magazine's "partner-content" page behind a fire at a plant): a page its publisher
+    # marks as paid for is not that publisher's reporting, on any host
+    if not hit and SPONSORED_PATH.search(u.path or ""):
+        hit = f"{host} (a page paid for by a sponsor)"
     # session 14500: a seller the list does not know yet is known by its address, on a commercial host only (a public
     # body's or a laboratory's own market report, nlr.gov's "2025 U.S. Geothermal Market Report", stays readable)
     if not hit and host.rsplit(".", 1)[-1] in ("com", "co", "io", "net", "biz", "info", "in") and MILL_PATH.search(u.path or ""):

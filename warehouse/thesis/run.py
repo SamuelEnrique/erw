@@ -3638,6 +3638,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 845 (datacenter run cd09e6: rows of October, February, May, August, March, September in that order): the
     # Capital rows are read newest first, a month alone after the days of that month
     rounds.sort(key=lambda x: (x["date"] + "-00" * (2 - x["date"].count("-"))) if isinstance(x.get("date"), str) else "", reverse=True)
+    rounds[:] = one_row_a_round(rounds, log)
     F = lambda x: x if x["text"] != "not confirmed" else {"text": "", "sources": x["sources"]}      # noqa: E731  a head sentence of which nothing is confirmed is not shown
     by_src = {x["id"]: x for x in r.sources.values()}
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
@@ -3691,6 +3692,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                           if not re.match(r"[A-Z][a-z]+ [A-Z]", e["text"]["text"]) else f"The latest event, {on_} {iso_in_words(e['date'])}: {e['text']['text']}",
                           "sources": e["text"]["sources"]}
         log(f"    timing: every sentence of its line was cut; the latest event stands in its place: {timing['text']['text'][:100]!r}")
+    risks[:], questions[:], trends = figure_floor(risks, questions, trends, by_src, log)
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
@@ -3762,6 +3764,78 @@ def gone_says(head, sent):
             if len(between) <= 60 and not _A_PLANT.search(between):
                 return True
     return False
+
+
+def known_page(url, text=""):
+    """Is an address a page a reader knows (build.established) or a primary page for the sentence it is cited beside
+    (events.primary_kind: an agency, a grid operator, a newswire, the trade press, a host that carries the name of a
+    party the sentence names)?"""
+    return bool(tb.established(url) or ev.primary_kind(url, text))
+
+
+def figure_floor(risks, questions, trends, by_src, log):
+    """Chain 845 (both readers of storage try 5 and of datacenter try 5, the same fault in every try before them: a
+    town count from vendors' blogs, a revenue figure from one unnamed report, a fuel cell's delivery time from a
+    newsletter, a queue's size from an unsigned post when the laboratory's own page exists): a Risk or an open question
+    that gives a figure stands on at least one page a reader knows or a primary page, as the stage's line has since
+    chain 825, or it is left out and logged; and a trend with no series whose Fact stands on no such page is left out
+    whatever the count of trends drawn. A source the warehouse gives (a series, E1) is such a page. Nothing is cut
+    for a weak page that stands beside a known one."""
+    def ok(ids, text):
+        return any(not re.match(r"S\d", str(i)) or known_page((by_src.get(i) or {}).get("url"), text) for i in ids or [])
+
+    def hosts(ids):
+        return ", ".join(sorted({ev.host_of((by_src.get(i) or {}).get("url")) for i in ids or []} - {""})) or "no page"
+    out_r, out_q, out_t = [], [], []
+    for x in risks:
+        text = f"{x.get('risk', '')}: {x.get('how', '')}"
+        if re.search(r"\d", str(x.get("how", ""))) and not ok(x.get("sources"), text):
+            log(f"    risks: a risk whose figures stand on no page a reader knows ({hosts(x.get('sources'))}) is left out: {str(x.get('risk'))[:90]!r}")
+            continue
+        out_r.append(x)
+    for q in questions:
+        why = q.get("why") if isinstance(q.get("why"), dict) else {}
+        if re.search(r"\d", str(why.get("text", ""))) and not ok(why.get("sources"), f"{q.get('question', '')} {why.get('text', '')}"):
+            log(f"    open questions: a question whose figures stand on no page a reader knows ({hosts(why.get('sources'))}) is left out: {str(q.get('question'))[:90]!r}")
+            continue
+        out_q.append(q)
+    for t in trends:
+        fact = t.get("fact") if isinstance(t.get("fact"), dict) else {}
+        if not t.get("series") and not ok(fact.get("sources"), str(fact.get("text", ""))):
+            log(f"    trend {t.get('n')} ({t.get('title')!r}): no series, and its Fact stands on no page a reader knows ({hosts(fact.get('sources'))}); left out of the report")
+            continue
+        out_t.append(t)
+    if len(out_t) < len(trends):
+        out_t = [dict(t, n=i) for i, t in enumerate(out_t, 1)]
+    return out_r, out_q, out_t
+
+
+_ROUND_NAME = re.compile(r"\b(?:pre-)?(?:series [a-k]\d?|seed)\b", re.I)
+
+
+def one_row_a_round(rounds, log):
+    """Chain 845 (both readers of storage try 5: Peak Energy's one Series B stood as two Capital rows, its first close
+    of October and its extension of November): two rows of one company whose kinds name the same round (Series B) are
+    one round. The later row stays, since it gives the round's total, and takes the earlier row's investors where its
+    own name none that led or invested (an arranger of debt alone), with the earlier row's sources. Rows come newest
+    first."""
+    out, seen = [], {}
+    for x in rounds:
+        kind = x.get("kind") if isinstance(x.get("kind"), str) else ""
+        m = _ROUND_NAME.search(kind)
+        key = (str(x.get("company", "")).strip().lower(), m.group(0).lower()) if m and isinstance(x.get("company"), str) else None
+        if key and key in seen:
+            first = seen[key]
+            inv, mine = x.get("investors"), first.get("investors")
+            if isinstance(inv, str) and inv and (not isinstance(mine, str) or not mine or re.search(r"\((?:arranged|debt)", mine)):
+                first["investors"] = inv + ("; " + mine if isinstance(mine, str) and mine else "")
+                first["sources"] = list(dict.fromkeys(list(first.get("sources") or []) + list(x.get("sources") or [])))
+            log(f"    capital: {x.get('company')}'s {m.group(0)} is one round; the row of {x.get('date')} is told in the row of {first.get('date')}")
+            continue
+        if key:
+            seen[key] = x
+        out.append(x)
+    return out
 
 
 def gone_companies(r, players, rounds, log):

@@ -70,7 +70,9 @@ KINDS = ("agreement with a buyer or a supplier", "loan, guarantee, award or prog
 # the titles the readers of 10 December themselves read the storage, Texas and nuclear events on; each reports with its
 # own byline and names its source. A law firm's note, a tracker, a newsletter of other pages and a list of companies
 # are not primary whoever writes them.
-PRESS_ADDED = {"energy-storage.news", "pv-magazine-usa.com", "pv-magazine.com", "rtoinsider.com", "texastribune.org", "nucnet.org"}
+PRESS_ADDED = {"energy-storage.news", "pv-magazine-usa.com", "pv-magazine.com", "rtoinsider.com", "texastribune.org", "nucnet.org",
+               # chain 845: trade press the readers of tries 4 and 5 read without objection, for the floor under a figure
+               "datacenterknowledge.com", "datacenterfrontier.com", "ess-news.com", "renewablesnow.com"}
 # grid operators and the reliability body: their own releases, notices and published counts
 OPERATORS = {"ercot.com", "caiso.com", "pjm.com", "misoenergy.org", "nyiso.com", "iso-ne.com", "spp.org", "nerc.com", "westerneim.com"}
 # The agencies, commissions and offices the first search is limited to, beside the operators, the press and the
