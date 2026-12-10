@@ -20,7 +20,7 @@ Five tabs, opened before the meeting in this order ("Before the meeting" below).
 
 **Three things on this path that the earlier version had wrong or could not see, found in the browser:**
 
-1. **Do not change "Price years" on tab 1.** With 2023 chosen, the after-tax panel on the same tab prints NPV USD 200.14 million and IRR 74.6 percent, not USD -40.67 million, and the CO2 row prints "not held: computed for the last twelve months only". The 2023 figure is therefore its own tab (tab 2), and tab 1 stays on the last twelve months.
+1. **Do not change "Price years" on tab 1.** With 2023 chosen, the after-tax panel on the same tab prints NPV USD 200.14 million and IRR 74.6 percent, not USD -40.67 million, and both CO2 rows print "not held: computed for the last twelve months only". The 2023 figure is therefore its own tab (tab 2), and tab 1 stays on the last twelve months.
 2. **A reload of tab 1 is safe now.** At 19:15 UTC a reload emptied the three after-tax inputs. Since window 1's landing of 22:21 UTC they are kept in the address (`&tcy=2026&tpp=0.92&tsr=0`; row BW10, mended): the address of tab 1 below carries them, and a reload printed the same NPV at 23:20 UTC.
 3. **"Scenario B" is inside the "Financing" box, which is closed when the page loads.** Open "Financing" first; then "Scenario B" and its boxes are there.
 
