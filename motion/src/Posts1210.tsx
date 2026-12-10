@@ -529,9 +529,86 @@ export const Drop10: React.FC<{ spec: DropSpec }> = ({ spec }) => {
   );
 };
 
-export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10", "changes10", "drop10"];
+// ---- 11. tide: a day by hour, one smooth curve around a zero line, filled cardinal above it and grey below; the highest and
+// the lowest hour labelled -------------------------------------------------------------------------------------------------
+type TideSpec = Base10 & { values: number[]; yMin: number; yMax: number; yTicks: Tick[]; xLabels: { h: number; text: string }[]; hiAt: number; hiText: string; hiSub: string; loAt: number; loText: string; loSub: string };
+export const Tide24: React.FC<{ spec: TideSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 84, top = g.chartTop + 10;
+  const Y = (v: number) => g.axisY - ((v - spec.yMin) / (spec.yMax - spec.yMin)) * (g.axisY - top);
+  const n = spec.values.length, X = (h: number) => x0 + ((h + 0.5) / n) * (R - x0);   // each hour's value at its middle
+  const pts = spec.values.map((v, h) => [X(h), Y(v)] as const);
+  // straight segments between the hourly points (a smoothed curve would rise above the highest hour), flat at both ends
+  const d = `M ${x0} ${pts[0][1]} ` + pts.map(([x, y]) => `L ${x} ${y}`).join(" ") + ` L ${R} ${pts[n - 1][1]}`;
+  const y0 = Y(0);
+  const area = `${d} L ${R} ${y0} L ${x0} ${y0} Z`;
+  const rev = ramp(f, -10, 30, EIO);                                   // the day sweeps in from midnight to midnight
+  const clipW = (R - x0) * rev;
+  const [hx, hy] = pts[spec.hiAt], [lx, ly] = pts[spec.loAt];
+  return (
+    <Shell10 spec={spec}>
+      <YAxis ticks={spec.yTicks} Y={Y} x0={x0} x1={R} o={1} />
+      <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={1080} height={10}>
+        <defs>
+          <clipPath id="tide-sweep"><rect x={x0} y={0} width={clipW} height={4000} /></clipPath>
+          <clipPath id="tide-up"><rect x={0} y={0} width={1080} height={y0} /></clipPath>
+          <clipPath id="tide-down"><rect x={0} y={y0} width={1080} height={4000} /></clipPath>
+        </defs>
+        <g clipPath="url(#tide-sweep)">
+          <path d={area} fill={P.cardinal} clipPath="url(#tide-up)" opacity={0.9} />
+          <path d={area} fill={P.mark} clipPath="url(#tide-down)" opacity={0.75} />
+          <path d={d} fill="none" stroke={P.ink} strokeWidth={2.5} opacity={0.55} />
+        </g>
+        <line x1={x0} x2={R} y1={y0} y2={y0} stroke={P.ink} strokeWidth={2} />
+      </svg>
+      <Txt x={hx - 26} y={hy + 6} anchor="right" v="top" o={ramp(f, 34, 48)} style={{ color: P.cardinal, lineHeight: 1.15, textAlign: "right" }}>
+        <div style={num(36, P.cardinal)}>{spec.hiText}</div>
+        <div style={{ fontSize: 24 }}>{spec.hiSub}</div>
+      </Txt>
+      <Txt x={lx} y={ly + 22} anchor="center" o={ramp(f, 48, 62)} style={{ color: P.ink, lineHeight: 1.15, textAlign: "center" }}>
+        <div style={num(34, P.ink)}>{spec.loText}</div>
+        <div style={{ fontSize: 24, color: P.captions }}>{spec.loSub}</div>
+      </Txt>
+      {spec.xLabels.map((l) => <Txt key={l.h} x={x0 + (l.h / n) * (R - x0)} y={g.axisY + 12} anchor={l.h === 0 ? "left" : "center"} style={{ fontSize: 23, color: P.captions }}>{l.text}</Txt>)}
+    </Shell10>
+  );
+};
+
+// ---- 12. hbars: a few horizontal bars from a common left edge, the value at each bar's end inside it -------------------
+type HBarsSpec = Base10 & { bars: { label: string; value: number; text: string; hi: boolean }[]; xMax: number; xTicks: Tick[] };
+export const HBars10: React.FC<{ spec: HBarsSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const g = layout(spec);
+  const x0 = L + 96, top = g.chartTop + 6, bottom = g.axisY;
+  const X = (v: number) => x0 + (v / spec.xMax) * (R - x0);
+  const k = spec.bars.length, slot = (bottom - top) / k, bh = Math.min(170, slot * 0.66);
+  return (
+    <Shell10 spec={spec}>
+      <svg style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }} width={1080} height={10}>
+        {spec.xTicks.map((t) => <line key={t.v} x1={X(t.v)} x2={X(t.v)} y1={top} y2={bottom} stroke={t.v === 0 ? P.ink : P.rule} strokeWidth={2} />)}
+      </svg>
+      {spec.xTicks.map((t) => <Txt key={t.v} x={X(t.v)} y={bottom + 12} anchor={t.v === 0 ? "left" : t.v === spec.xMax ? "right" : "center"} style={num(19, P.captions)}>{t.label}</Txt>)}
+      {spec.bars.map((b, i) => {
+        const t = ramp(f, -10 + i * 6, 18 + i * 6, EIO);                // top to bottom, all grown by frame 30
+        const yc = top + slot * (i + 0.5), w = (X(b.value) - x0) * t;
+        return (
+          <React.Fragment key={b.label}>
+            <div style={{ position: "absolute", left: x0, top: yc - bh / 2, width: w, height: bh, background: b.hi ? P.cardinal : P.mark }} />
+            <Txt x={x0 - 18} y={yc} anchor="right" v="middle" style={{ fontSize: 30, color: b.hi ? P.cardinal : P.ink }}>{b.label}</Txt>
+            <Txt x={x0 + w - 18} y={yc} anchor="right" v="middle" o={ramp(f, 30 + i * 8, 44 + i * 8)} style={num(b.hi ? 46 : 38, P.fog)}>{b.text}</Txt>
+          </React.Fragment>
+        );
+      })}
+    </Shell10>
+  );
+};
+
+export const POSTS1210_TYPES = ["slope", "strip", "columns10", "area10", "dayline", "calendar", "steps10", "squares10", "changes10", "drop10", "tide24", "hbars10"];
 export const Posts1210: React.FC<{ spec: any }> = ({ spec }) => {
   switch (spec.type) {
+    case "tide24": return <Tide24 spec={spec} />;
+    case "hbars10": return <HBars10 spec={spec} />;
     case "changes10": return <Changes10 spec={spec} />;
     case "drop10": return <Drop10 spec={spec} />;
     case "steps10": return <Steps10 spec={spec} />;

@@ -214,6 +214,39 @@ def gasoline():
     ])
 
 
+def batteries():
+    """ERCOT battery net generation (EIA-930, fuel BAT): the average November 2026 day by hour (Central standard time,
+    UTC - 6), and the highest hour of 6 to 30 November in 2024, 2025 and 2026 (the table's 2024 begins on 6 November)."""
+    d, _ = read("eia930_all_storage", ["entity", "ts_utc", "value"])
+    x = d[d.entity == "eia930:ERCO"].copy()
+    x["ts"] = pd.to_datetime(x.ts_utc).dt.tz_localize(None)
+    x = x.drop_duplicates("ts")
+    x["ct"] = x.ts - pd.Timedelta(hours=6)
+    n = x[(x.ct >= "2026-11-01") & (x.ct < "2026-12-01")]
+    if len(n) != 720:
+        raise SystemExit(f"batteries: November 2026 has {len(n)} hours, not 720")
+    prof = n.groupby(n.ct.dt.hour).value.agg(["mean", "size"]).reset_index()
+    prof.columns = ["hour_cst", "mean_mw", "days"]
+    prof["mean_mw"] = prof.mean_mw.round(1)
+    write("battery_profile", prof, [
+        "ERCOT battery storage, net generation (MW; positive discharging, negative charging), average by hour of day, November 2026",
+        "Hour of day in Central standard time (UTC - 6), the hour of the table's ts_utc",
+        "ERW table: eia930_all_storage (entity eia930:ERCO, net_generation_battery_mw)",
+        "Original source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (form EIA-930), net generation by energy source (BAT)",
+    ])
+    rows = []
+    for y in (2024, 2025, 2026):
+        m = x[(x.ct >= f"{y}-11-06") & (x.ct < f"{y}-12-01")]
+        i = m.value.idxmax()
+        rows.append({"year": y, "max_mw": m.value.max(), "at_cst": m.loc[i, "ct"].isoformat(), "hours": len(m), "negative_hours": int((m.value < 0).sum())})
+    write("battery_max", pd.DataFrame(rows), [
+        "ERCOT battery storage, the highest hourly net generation (MW) of 6 to 30 November (Central standard time) in each year",
+        "EIA-930 shows ERCOT's batteries charging (negative) only from December 2025; before, the hours are discharge only",
+        "ERW table: eia930_all_storage (entity eia930:ERCO, net_generation_battery_mw)",
+        "Original source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (form EIA-930)",
+    ])
+
+
 def pump():
     """Regular gasoline and diesel, US average retail, on three Mondays: a year before the latest, 21 September 2026
     (gasoline's last rise before the run of declines) and the latest week."""

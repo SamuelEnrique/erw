@@ -211,9 +211,41 @@ def gasoline():
     })
 
 
+def batteries():
+    pr = rows("battery_profile")
+    assert [int(r["hour_cst"]) for r in pr] == list(range(24)) and all(r["days"] == "30" for r in pr)
+    vals = [float(r["mean_mw"]) for r in pr]
+    lo, hi = vals.index(min(vals)), vals.index(max(vals))
+    commas = lambda v: f"{int(Decimal(str(v)).quantize(Decimal(1), rounding=ROUND_HALF_UP)):,}"
+    clock = lambda h: f"{(h % 12) or 12} {'am' if h < 12 else 'pm'}"
+    span = lambda h: f"{(h % 12) or 12} to {((h + 1) % 12) or 12} {'am' if h + 1 < 12 or h + 1 == 24 else 'pm'}"
+    src = ("Source: EIA Form 930 via ERW (eia930_all_storage, ERCOT, battery net generation). Central standard time. "
+           "EIA counts ERCOT's charging, as negative, from December 2025; the hours shown are net.")
+    save({
+        "post": "texas_batteries", "option": "a", "type": "tide24", "title": "Texas grid batteries on an average November day",
+        "titleLines": 2, "source": src + " Average of the 30 days of November 2026, by hour.",
+        "unit": "MW", "legend": [{"label": "Discharging", "kind": "box", "tone": "cardinal"}, {"label": "Charging", "kind": "box", "tone": "mark"}],
+        "values": vals, "yMin": -7000, "yMax": 7000,
+        "yTicks": [{"v": v, "label": (f"+{v:,}" if v > 0 else f"{v:,}")} for v in (-6000, -4000, -2000, 0, 2000, 4000, 6000)],
+        "xLabels": [{"h": h, "text": clock(h) if h != 12 else "noon"} for h in (0, 6, 12, 18)],
+        "hiAt": hi, "hiText": "+" + commas(vals[hi]), "hiSub": span(hi),
+        "loAt": lo, "loText": commas(vals[lo]), "loSub": span(lo),
+    })
+    mx = rows("battery_max")
+    assert [r["year"] for r in mx] == ["2024", "2025", "2026"]
+    save({
+        "post": "texas_batteries", "option": "b", "type": "hbars10", "title": "Texas grid batteries’ highest hour, November 6 to 30",
+        "titleLines": 2, "source": src + " Highest hour of November 6 to 30 in each year (the table's 2024 begins on November 6).",
+        "unit": "MW", "legend": [{"label": "2026", "kind": "box", "tone": "cardinal"}, {"label": "Earlier years", "kind": "box", "tone": "mark"}],
+        "bars": [{"label": r["year"], "value": float(r["max_mw"]), "text": commas(r["max_mw"]), "hi": r["year"] == "2026"} for r in mx],
+        "xMax": 10000, "xTicks": [{"v": v, "label": f"{v:,}"} for v in (0, 5000, 10000)],
+    })
+
+
 if __name__ == "__main__":
     pjm()
     coal()
     christmas()
     dominion()
     gasoline()
+    batteries()

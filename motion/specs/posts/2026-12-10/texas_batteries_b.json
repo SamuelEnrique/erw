@@ -1,0 +1,60 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "texas_batteries",
+ "option": "b",
+ "type": "hbars10",
+ "title": "Texas grid batteries’ highest hour, November 6 to 30",
+ "titleLines": 2,
+ "source": "Source: EIA Form 930 via ERW (eia930_all_storage, ERCOT, battery net generation). Central standard time. EIA counts ERCOT's charging, as negative, from December 2025; the hours shown are net. Highest hour of November 6 to 30 in each year (the table's 2024 begins on November 6).",
+ "unit": "MW",
+ "legend": [
+  {
+   "label": "2026",
+   "kind": "box",
+   "tone": "cardinal"
+  },
+  {
+   "label": "Earlier years",
+   "kind": "box",
+   "tone": "mark"
+  }
+ ],
+ "bars": [
+  {
+   "label": "2024",
+   "value": 3695.0,
+   "text": "3,695",
+   "hi": false
+  },
+  {
+   "label": "2025",
+   "value": 7086.0,
+   "text": "7,086",
+   "hi": false
+  },
+  {
+   "label": "2026",
+   "value": 9778.0,
+   "text": "9,778",
+   "hi": true
+  }
+ ],
+ "xMax": 10000,
+ "xTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5000,
+   "label": "5,000"
+  },
+  {
+   "v": 10000,
+   "label": "10,000"
+  }
+ ],
+ "id": "texas_batteries_b"
+}

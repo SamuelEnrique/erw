@@ -1,0 +1,9 @@
+# ERCOT battery storage, the highest hourly net generation (MW) of 6 to 30 November (Central standard time) in each year
+# EIA-930 shows ERCOT's batteries charging (negative) only from December 2025; before, the hours are discharge only
+# ERW table: eia930_all_storage (entity eia930:ERCO, net_generation_battery_mw)
+# Original source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (form EIA-930)
+# computed 2026-12-10T09:25:14Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+year,max_mw,at_cst,hours,negative_hours
+2024,3695,2024-11-10T17:00:00,582,0
+2025,7086,2025-11-07T17:00:00,600,0
+2026,9778,2026-11-21T17:00:00,600,361

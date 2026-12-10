@@ -1,0 +1,107 @@
+{
+ "width": 1080,
+ "height": 1350,
+ "frames": 300,
+ "post": "texas_batteries",
+ "option": "a",
+ "type": "tide24",
+ "title": "Texas grid batteries on an average November day",
+ "titleLines": 2,
+ "source": "Source: EIA Form 930 via ERW (eia930_all_storage, ERCOT, battery net generation). Central standard time. EIA counts ERCOT's charging, as negative, from December 2025; the hours shown are net. Average of the 30 days of November 2026, by hour.",
+ "unit": "MW",
+ "legend": [
+  {
+   "label": "Discharging",
+   "kind": "box",
+   "tone": "cardinal"
+  },
+  {
+   "label": "Charging",
+   "kind": "box",
+   "tone": "mark"
+  }
+ ],
+ "values": [
+  -1129.0,
+  -1485.8,
+  -1548.5,
+  -1190.0,
+  -518.0,
+  615.4,
+  2605.1,
+  1593.9,
+  -2040.5,
+  -3379.9,
+  -3748.3,
+  -3572.4,
+  -3208.1,
+  -2899.7,
+  -2563.0,
+  -1454.7,
+  1518.0,
+  5782.1,
+  4959.1,
+  3109.7,
+  1773.9,
+  918.6,
+  -17.0,
+  -882.9
+ ],
+ "yMin": -7000,
+ "yMax": 7000,
+ "yTicks": [
+  {
+   "v": -6000,
+   "label": "-6,000"
+  },
+  {
+   "v": -4000,
+   "label": "-4,000"
+  },
+  {
+   "v": -2000,
+   "label": "-2,000"
+  },
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 2000,
+   "label": "+2,000"
+  },
+  {
+   "v": 4000,
+   "label": "+4,000"
+  },
+  {
+   "v": 6000,
+   "label": "+6,000"
+  }
+ ],
+ "xLabels": [
+  {
+   "h": 0,
+   "text": "12 am"
+  },
+  {
+   "h": 6,
+   "text": "6 am"
+  },
+  {
+   "h": 12,
+   "text": "noon"
+  },
+  {
+   "h": 18,
+   "text": "6 pm"
+  }
+ ],
+ "hiAt": 17,
+ "hiText": "+5,782",
+ "hiSub": "5 to 6 pm",
+ "loAt": 10,
+ "loText": "-3,748",
+ "loSub": "10 to 11 am",
+ "id": "texas_batteries_a"
+}

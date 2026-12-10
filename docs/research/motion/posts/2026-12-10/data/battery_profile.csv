@@ -1,0 +1,30 @@
+# ERCOT battery storage, net generation (MW; positive discharging, negative charging), average by hour of day, November 2026
+# Hour of day in Central standard time (UTC - 6), the hour of the table's ts_utc
+# ERW table: eia930_all_storage (entity eia930:ERCO, net_generation_battery_mw)
+# Original source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (form EIA-930), net generation by energy source (BAT)
+# computed 2026-12-10T09:25:14Z by docs/research/motion/posts/2026-12-10/scripts/build_data.py
+hour_cst,mean_mw,days
+0,-1129.0,30
+1,-1485.8,30
+2,-1548.5,30
+3,-1190.0,30
+4,-518.0,30
+5,615.4,30
+6,2605.1,30
+7,1593.9,30
+8,-2040.5,30
+9,-3379.9,30
+10,-3748.3,30
+11,-3572.4,30
+12,-3208.1,30
+13,-2899.7,30
+14,-2563.0,30
+15,-1454.7,30
+16,1518.0,30
+17,5782.1,30
+18,4959.1,30
+19,3109.7,30
+20,1773.9,30
+21,918.6,30
+22,-17.0,30
+23,-882.9,30
