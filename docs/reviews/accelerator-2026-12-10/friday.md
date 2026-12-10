@@ -269,7 +269,7 @@ Since 11:03 UTC five more, the stored cards six to ten: (6) "How much working ga
 - **SPP on the battery tab.** It opens with figures in the internal view and is in review until its license is answered.
 - **The Runs table at the foot of `/thesis`:** 70 rows, six failed, one "Running" since 4 December (FV3).
 - **Ask's second example** (above).
-- **The next three hold only if the CO2 row of step 3 prints 4,502 t** (the branch before window 1's mends of 10:36 UTC). If it prints 4,721 t they are mended and need no care:
+- **The next three hold only if the CO2 row of step 3 prints 4,502 t** (the branch before window 1's mends of 10:36 UTC). **That is what main prints since the first landing of 11:40 UTC, so as of now all three hold.** If it prints 4,721 t they are mended and need no care:
 - **The count at the top of the Decisions page** (step 4): do not read "869 MW" or "448,220 t" aloud, and say "three worked examples" first (FW11).
 - **"Record this comparison" with a scenario B that differs only in the credit or the financing:** the record reads "0 t CO2" between them (FW14). Use the B of step 4.
 - **"Cycles a day, at most" set to 0.5:** the CO2 row then says the battery adds carbon, and that sign comes from the model's day boundary (FW16).
