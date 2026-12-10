@@ -2,13 +2,13 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
-## In six lines (13:52 UTC)
+## In six lines (13:55 UTC)
 
 1. **What is on the site's main line now:** window 1's second landing (13:05 UTC, "checks passed"): the carbon row and the Decisions page **with every mend made up to 11:31 UTC**. Read from main's own files at 13:06 UTC: the CO2 row prints 4,721 t (the public replication file prints the same), the IRR reads "none", there are four worked records, and the `erw` package's check of a reader's own file (part C of this chain) is in. The laptop has not seen production: on the day, 4,721 t in the CO2 row tells you the deploy is the one this page describes. **Two landings are still to come, both after 16:15 UTC on 10 December by window 1's note (its chain allows no landing between 14:00 and 16:15 UTC):** the Research page that step 5 shows (failed the gate once on two modules of one name, mended by window 2 at 12:45 UTC, asked for again), and seven later mends of window 1 (FW24 to FW30, 12:27 and 13:50 UTC), which change no figure of Friday's path: words on the records, the look of step 4's screen, and the carbon note's answer to the published study that step 3 cites.
 2. **What to open on Friday:** [`friday.md`](friday.md). Its first screen is the five minutes, what main prints now, five things not to do and a sentence for each record if it is pointed at.
-3. **The rows:** 42 with the other windows (30 for window 1, 12 for window 2). 38 are mended: 22 of them landed on main at 13:05 UTC (window 1's FW1 to FW17 and FW19 to FW23), 16 are still on their branches (FW24 to FW30, and window 2's nine), 4 are open: FW18 (window 1; one verb, yours to choose); FV1 and FV4 (after 20 December), FV3 (window 2's one statement for you).
+3. **The rows:** 43 with the other windows (30 for window 1, 13 for window 2). 38 are mended: 22 of them landed on main at 13:05 UTC (window 1's FW1 to FW17 and FW19 to FW23), 16 are still on their branches (FW24 to FW30, and window 2's nine), 5 are open: FW18 (window 1; one verb, yours to choose); FV13 (window 2, low, found at 13:55 UTC in its own pictures of the Research page: "You asked" on cards nobody asked); FV1 and FV4 (after 20 December), FV3 (window 2's one statement for you).
 4. **Yours to decide:** the five questions at the foot of this page, the IRR ruling window 1 left for you (in the list of rows), and window 2's three questions in its `window2.md`.
-5. **What the laptop did not do:** see any of tonight's new pages in a browser (it has had 650 to 1,350 MB free since 09:59 UTC; a build needs 2,000; since 12:20 it has read window 1's four pictures of them at 1280 px, which is not the same thing), or finish the whole test suite (stopped for memory at 09:39 UTC and not started again). Everything it reports was read from code and data, run through the branches' own scripts, or counted again from the live set.
+5. **What the laptop did not do:** see any of tonight's new pages in a browser (it has had 530 to 1,350 MB free since 09:59 UTC; a build needs 2,000; it has read window 1's four pictures of them at 12:20 and window 2's seven at 13:56, which is not the same thing), or finish the whole test suite (stopped for memory at 09:39 UTC and not started again). Everything it reports was read from code and data, run through the branches' own scripts, or counted again from the live set.
 6. **What it found right is said as plainly as what it found wrong:** the CO2 row by two routes, three worked records' tons and sums, the fourth record's three outside sources read at EIA, ten Research answers against their own rows, and steps 1, 2 and 6 from the live set.
 
 ## Where it stands (11:43 UTC)
@@ -90,7 +90,7 @@ Each with its count: `difference.md`, section 5.
 - **Ask's monthly ceiling.** The question tools stop at USD 30 of model spend a month and answer "with a plain message" until the month turns. December stood at USD 16.16 on 10 December, nearly all from evaluation runs of 4 to 6 December (one was USD 10.49 in a day). Two more runs of that size before Friday and Ask does not answer in the room. Read `/internal/ask` on Friday morning; no window should run the Ask evaluation before the meeting unless you say so.
 - **The new CO2 row.** It shows a figure only while its file covers the page's twelve months, and the daily run does not rebuild the file (FW8). Look at the row on Friday morning. (Corrected at 10:31 UTC: this cannot happen for ERCOT before Friday, because its months cannot roll; see "Friday's figures will not move under you" at the top. One thing can break Friday unattended, not two.)
 
-## All 42 rows (as of 13:52 UTC): 4 open (two of them for after 20 December), 38 mended (two in part): 22 landed on main at 13:05 UTC, 16 still on the two windows' branches
+## All 43 rows (as of 13:55 UTC): 5 open (two of them for after 20 December), 38 mended (two in part): 22 landed on main at 13:05 UTC, 16 still on the two windows' branches
 
 One line each; the detail is in the list under this one and in the two windows' files. "W1" is window 1, "W2" window 2. This list was regrouped at 11:04 UTC and again at 11:20 UTC, after both windows answered most of what was open: the open ones come first.
 
@@ -152,7 +152,7 @@ One line each; the detail is in the list under this one and in the two windows' 
 
 **At 13:50 UTC window 1 mended FW30** on the same third head (`413ab3a8c`; read and run by the laptop at 13:52 UTC: right).
 
-That is 42 rows: 30 for window 1 (29 mended, 22 of them on main, FW6 in part by window 1's own word; 1 open: FW18, which is one verb for Samuel) and 12 for window 2 (9 mended on its branch, 3 open: FV1, FV3, FV4).
+That is 43 rows: 30 for window 1 (29 mended, 22 of them on main, FW6 in part by window 1's own word; 1 open: FW18, which is one verb for Samuel) and 13 for window 2 (9 mended on its branch, 4 open: FV1, FV3, FV4 and, since 13:55 UTC, FV13: each stored Research card opens "You asked" for a question nobody in the room asked; low). **Seen in window 2's pictures of 13:50 UTC and already its own row for after 20 December:** the one chart Friday's step 5 stops on has a bottom axis that cannot be read (its labels run together); `friday.md` has the sentence that says what the axis is.
 
 ## The faults as they were found, with their detail
 
