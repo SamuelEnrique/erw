@@ -57,6 +57,8 @@ Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December
   - **14 cards, every figure right by hand; 10 refusals, none a card about another thing.**
   - Three cards step sideways when a question adds a word the card has none for: "including the Strategic Petroleum Reserve", "premium", "to Japan" (BW27 to BW29; all can wait).
   - **One to stop before it lands (BW30, on main for window 1 at 23:48 UTC):** forty minutes later its working branch had a new card for ERCOT's hub prices that takes four of this window's questions and gives each a month's or year's mean in place of what was asked (an hour of the day, the highest price, the lowest month, a count of hours). The means are right; the answers are not the questions'. The planner had these right or honestly refused.
+  - **A second set of 24 for its cards added since** (same file, second half): 13 cards, every figure right by hand. A real-time price question is given the day-ahead price (BW31); a published reserve margin for summer 2027 is refused as "a forecast" (BW32); three cards give a year for a month, days for hours, a month for an hour of the day (BW33).
+  - **In all, 68 questions put to the written answers with no model: no wrong number on any card.** The fault that recurs is a card taking a question that carries a word it has none for. Window 1 mended the first three rows within ten minutes of reading them.
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars
