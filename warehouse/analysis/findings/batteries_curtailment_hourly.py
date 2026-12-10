@@ -316,7 +316,10 @@ def card(rows, params, meta):
            f"when solar is being turned down. On the ceiling: in {y1} charging reached {pct} percent of its trailing 30-day maximum in "
            f"{fmt(n[f'y{y1}_sat_hours'], 0)} hours, {fmt(n[f'y{y1}_sat_curt_hours'], 0)} of them with curtailment still on "
            f"({fmt(n[f'y{y1}_sat_curt_mwh'], 0)} MWh, {fmt(n[f'y{y1}_sat_curt_share_pct'], 1)} percent of the year's). {fleet_words} "
-           "The batteries are at the table when the surplus is served; this design cannot count what they ate.")
+           "The batteries are at the table when the surplus is served; this design cannot count what they ate. "
+           # chain 825 (the laptop's row FV5): the day-by-day finding stands beside this one with the other sign
+           "The day-by-day finding (BY HOW MUCH DO BATTERIES CUT CURTAILMENT) holds other things fixed (solar output and the month, by the day) "
+           "and finds days with more charging have more curtailment: the two can differ without either being wrong.")
     sat_list = "; ".join(
         f"{r['year']}: {fmt(r['sat_hours'], 0)} hours at the ceiling, {fmt(r['sat_curt_hours'], 0)} with curtailment on ({fmt(r['sat_curt_mwh'], 0)} MWh, "
         f"{fmt(r['sat_curt_share_pct'], 1)} percent of the year's; rising in {fmt(r['sat_rising_hours'], 0)}), peak hour {fmt(r['peak_charging_mw'], 0)} MW"

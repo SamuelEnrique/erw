@@ -1,4 +1,4 @@
-* ERW finding batteries_lunch_grids: BATTERIES ATE THEIR OWN LUNCH? FIVE GRIDS. Reproduces each grid's regression from erw_2026_grids_spikes_batteries.csv.
+* ERW finding batteries_lunch_grids: BATTERIES ATE THEIR OWN LUNCH? GRID BY GRID. Reproduces each grid's regression from erw_2026_grids_spikes_batteries.csv.
 
 * The CSV begins with four comment lines: the names are on line 5 and the data from line 6.
 

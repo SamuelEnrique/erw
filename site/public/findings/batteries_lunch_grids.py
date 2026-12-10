@@ -28,7 +28,7 @@ from findings_common import METHOD_PAGE, METHOD_URL, NoData, callout, do_destrin
 
 NAME = "batteries_lunch_grids"
 DATA_MACHINE_ONLY = True  # its histories are not restored on the Roundup's runner (run_finding.py --tables)
-TITLE = "BATTERIES ATE THEIR OWN LUNCH? FIVE GRIDS"
+TITLE = "BATTERIES ATE THEIR OWN LUNCH? GRID BY GRID"      # chain 825 (row FV6): the count out of the title (two of five grids are held)
 KIND = "econometric"
 INPUTS = {"first_year": {"label": "First year", "default": 2019, "choices": [2019]}}
 TABLES = ["ercot_all_hub_prices_history", "iso_rtm_hub_prices", "iso_hub_prices_history", "iso_zone_prices_history",
