@@ -367,7 +367,11 @@ def same_event(a, b):
     day, or the same month, kind and a figure in common (one commitment of USD 5 billion told by the agency and by the
     company); or the same month and the same sentence."""
     if a["date"][:7] != b["date"][:7]:
-        return False
+        try:      # 30 November and 1 December are a day apart
+            if abs((dt.date.fromisoformat(a["date"]) - dt.date.fromisoformat(b["date"])).days) > 3:
+                return False
+        except ValueError:
+            return False
     pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
     if {s["url"] for s in a["sources"]} & {s["url"] for s in b["sources"]} and a["kind"] == b["kind"]:
         if not pa or not pb or pa & pb:
@@ -377,6 +381,10 @@ def same_event(a, b):
             return True
         years = {str(y) for y in range(2000, 2100)}
         if a["kind"] == b["kind"] and (_numbers(a["what"]) & _numbers(b["what"])) - years:
+            return True
+        # one step told a day apart by two pages (fuel loaded and the head back on, 30 November and 1 December)
+        wa, wb = (set(re.findall(r"[a-z]{4,}", x["what"].lower())) for x in (a, b))
+        if len(wa & wb) >= 0.55 * len(wa | wb):
             return True
     return _key(a) == _key(b)
 
@@ -622,7 +630,7 @@ def lines_of(events):
 
 
 def build(r, niche, geography, store, log, today=None, searches=12, lead_searches=12, most_leads=12, names="", search=True, rounds=1,
-          hosts=None, read=None):
+          hosts=None, read=None, again=False):
     """The stage: search the year's events (unless search is False: the store's own list stands), list and check them,
     then a fresh reader's leads, each searched. hosts: the first search's hosts (search_hosts); read: a function that
     fetches the pages the listed rows cite and returns {address: text} (read_pages), or None for no fetch. The store is
@@ -657,13 +665,20 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
         if not store["events"]:
             log("  events: the store holds none; no reader is asked about an empty list")
             break
-        got = ask_json(r, "events: a fresh reader, what a principal would expect and is missing", READER_SYSTEM,
-                       READER_TASK.format(today=day_words(today), niche=niche, geography=geography or "any", n=len(store["events"]),
-                                          since=day_words(since), lines=lines_of(store["events"]), most=most_leads),
-                       SCHEMA_LEADS, max_tokens=4000)
-        asked = {x["expect"].lower()[:80] for x in store["leads"]}
-        leads = [x for x in (got.get("leads") or []) if x.get("expect") and x["expect"].lower()[:80] not in asked][:most_leads]
-        log(f"  events, the fresh reader (round {n_round + 1}): {len(leads)} leads")
+        if again:      # the leads no primary page answered are looked up once more; no reader is asked
+            open_ = [x for x in store["leads"] if not x.get("found") and not x.get("again")][:most_leads]
+            for x in open_:
+                x["again"] = run_day
+            leads = [dict(x) for x in open_]
+            log(f"  events, the leads no primary page answered, looked up once more: {len(leads)}")
+        else:
+            got = ask_json(r, "events: a fresh reader, what a principal would expect and is missing", READER_SYSTEM,
+                           READER_TASK.format(today=day_words(today), niche=niche, geography=geography or "any", n=len(store["events"]),
+                                              since=day_words(since), lines=lines_of(store["events"]), most=most_leads),
+                           SCHEMA_LEADS, max_tokens=4000)
+            asked = {x["expect"].lower()[:80] for x in store["leads"]}
+            leads = [x for x in (got.get("leads") or []) if x.get("expect") and x["expect"].lower()[:80] not in asked][:most_leads]
+            log(f"  events, the fresh reader (round {n_round + 1}): {len(leads)} leads")
         if not leads:
             break
         lead_lines = "\n".join(f"Lead {n}: {x['expect']} (a search: {x['search']})" for n, x in enumerate(leads, 1))
@@ -675,8 +690,13 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
         kept, out = stand(rows, "lead")
         new = sum(1 for e in kept if add_event(store, e))
         answered = {e["lead"] for e in kept if e.get("lead")}
-        for x in leads:
-            store["leads"].append({"expect": x["expect"], "why": x.get("why", ""), "search": x.get("search", ""), "found": x["expect"] in answered, "day": run_day})
+        if again:
+            for x in store["leads"]:
+                if x.get("again") == run_day and x["expect"] in answered:
+                    x["found"] = True
+        else:
+            for x in leads:
+                store["leads"].append({"expect": x["expect"], "why": x.get("why", ""), "search": x.get("search", ""), "found": x["expect"] in answered, "day": run_day})
         store["left_out"] += out
         summary["new"] += new
         summary["left_out"] += len(out)
@@ -751,6 +771,7 @@ def main(argv=None):
     ap.add_argument("--leads", type=int, default=12, help="the most leads a fresh reader may name in a round")
     ap.add_argument("--rounds", type=int, default=1, help="rounds of the fresh reader's completeness check")
     ap.add_argument("--no-search", action="store_true", help="no first search pass: the fresh reader reads the store's own list")
+    ap.add_argument("--again", action="store_true", help="no first search and no reader: the held leads no primary page answered are looked up once more, each once")
     ap.add_argument("--no-fetch", action="store_true", help="ask for no page: an event stands on the passage the search cited alone")
     ap.add_argument("--names", metavar="STATE.json", help="a saved run of the niche: the companies it names are told to the search, for its queries only")
     args = ap.parse_args(argv)
@@ -783,7 +804,7 @@ def main(argv=None):
         return {} if args.no_fetch else read_pages(r, rows, pages_store, run_id, dt.date.today().isoformat(), log, count)
     try:
         summary = build(r, args.niche, args.geography, store, log, searches=args.searches, lead_searches=args.lead_searches, most_leads=args.leads,
-                        names=names, search=not args.no_search, rounds=args.rounds, hosts=hosts, read=read)
+                        names=names, search=not args.no_search and not args.again, rounds=args.rounds, hosts=hosts, read=read, again=args.again)
     except tb.Budget as exc:
         log(f"the stage stopped at its spending limit: {exc}; what was found is kept")
         store["passes"].append({"day": dt.date.today().isoformat(), "stopped": str(exc)[:200], "usd": round(r.cost, 4), "searches": r.searches, "calls": r.calls})

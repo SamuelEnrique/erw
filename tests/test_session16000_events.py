@@ -236,6 +236,32 @@ class Stage(unittest.TestCase):
         self.assertEqual(len(st["events"]), 1)
         self.assertEqual(len(st["events"][0]["sources"]), 2)
 
+    def test_one_step_a_day_apart_is_one_event(self):
+        a = {"date": "2026-12-01", "what": "Holtec International completed nuclear fuel loading and reassembled the reactor head at the Palisades nuclear plant in Michigan.",
+             "kind": EV.KINDS[0], "rank": 1, "parties": "Holtec International", "sources": [{"url": "https://www.nucnet.org/a"}]}
+        b = dict(a, date="2026-11-30", what="Holtec International announced the Palisades Nuclear Power Plant entered cold shutdown after fuel loading was completed and the reactor head reassembled.",
+                 sources=[{"url": "https://holtecinternational.com/b"}])
+        c = dict(a, date="2026-12-04", what="Holtec International filed for an initial public offering.", sources=[{"url": "https://www.sec.gov/c"}])
+        self.assertTrue(EV.same_event(a, b))
+        self.assertFalse(EV.same_event(a, c))
+
+    def test_an_unanswered_lead_is_looked_up_once_more_and_only_once(self):
+        store = EV.load_store(None, "n", "US")
+        store["events"].append({"date": "2026-01-09", "what": "x", "kind": EV.KINDS[0], "rank": 1, "parties": "", "sources": []})
+        store["leads"] = [{"expect": "the loan closed", "search": "loan closed", "found": False, "day": "2026-12-09"},
+                          {"expect": "answered already", "search": "s", "found": True, "day": "2026-12-09"}]
+        r = Stand([("notes [S1]", PAGES[:1])], [])
+        row = dict(ROWS["events"][0], lead=1)
+        EV.ask_json = stand_json([{"events": [row]}])
+        got = EV.build(r, "n", "US", store, lambda *_: None, today=TODAY, search=False, again=True, hosts=["energy.gov"])
+        self.assertEqual(got["leads"], 1)
+        self.assertEqual([x["found"] for x in store["leads"]], [True, True])
+        self.assertEqual(len(store["leads"]), 2)
+        self.assertNotIn("a fresh reader", " ".join(w for w, _ in r.asked))
+        r2 = Stand([], [])
+        got2 = EV.build(r2, "n", "US", store, lambda *_: None, today=TODAY, search=False, again=True)
+        self.assertEqual(got2["leads"], 0)
+
     def test_the_day_under_a_long_menu(self):
         page = "Menu " * 2000 + "IRVING, Texas, Jan. 7, 2026. Constellation completed the acquisition."
         self.assertEqual(EV.date_checked("2026-01-07", ["Constellation completed the acquisition"], [""], TODAY, [page]), "2026-01-07")
