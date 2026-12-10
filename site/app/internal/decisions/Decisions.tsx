@@ -3,7 +3,7 @@
 // One record fits one screen at 1280 px: the question, the two options side by side with their assumptions, the dollars,
 // the tons and B less A, then the tables read in a small table, and a citation line to copy.
 import { useEffect, useState } from "react";
-import { citation, countOf, difference, loadRecords, removeRecord, type DecisionRecord, type Option } from "@/lib/decisionrecord";
+import { citation, countOf, loadRecords, printedDifference, removeRecord, wayWords, type DecisionRecord, type Option } from "@/lib/decisionrecord";
 
 const usd = (v: number | null, signed = false) => (v === null ? null : `${signed && v > 0 ? "+" : v < 0 ? "-" : ""}USD ${Math.abs(Math.round(v)).toLocaleString("en-US")}`);
 // session 15005 (FW12): a table that is public while some publishers' rows in it are held says which applies to the record
@@ -45,7 +45,9 @@ function Side({ o, usdOver, tOver, tm, tmWhy }: { o: Option; usdOver?: string; t
 
 function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
   const [copied, setCopied] = useState(false);
-  const du = difference(r.a.usd, r.b.usd), dt = difference(r.a.t, r.b.t);
+  // chain 840 (rows BW6, BW2): the differences of the figures as printed, and which way the tons run, in words
+  const du = printedDifference(r.a.usd, r.b.usd), dt = printedDifference(r.a.t, r.b.t);
+  const dtm = r.tm ? printedDifference(r.tm.a, r.tm.b) : null;
   const copy = async () => {
     try { await navigator.clipboard.writeText(citation(r)); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { setCopied(false); }
   };
@@ -61,8 +63,8 @@ function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
           <p className="mt-1 text-lg tabular-nums">{usd(du, true) ?? <span className="text-sm text-muted">not held</span>}</p>
           {r.tSame
             ? <p className="text-sm" data-t-same>{r.tSame}</p>
-            : <p className="text-lg tabular-nums">{tons(dt, true) ?? <span className="text-sm text-muted">not held</span>}</p>}
-          {r.tm && !r.tSame ? <p className="text-sm tabular-nums" data-tm-difference>{tons(difference(r.tm.a, r.tm.b), true) ?? <span className="text-muted">not held</span>} <span className="text-xs text-muted">at the marginal rate</span></p> : null}
+            : <><p className="text-lg tabular-nums">{tons(dt, true) ?? <span className="text-sm text-muted">not held</span>}</p>{dt !== null ? <p className="text-xs" data-t-way>{wayWords(dt, r.tWords)}</p> : null}</>}
+          {r.tm && !r.tSame ? <p className="text-sm tabular-nums" data-tm-difference>{tons(dtm, true) ?? <span className="text-muted">not held</span>} <span className="text-xs text-muted">at the marginal rate{dtm !== null ? `: ${wayWords(dtm, r.tm.words)}` : ""}</span></p> : null}
           <p className="mt-1 text-xs text-muted">Modeled. A difference, not a saving.</p>
         </div>
       </div>
@@ -104,7 +106,7 @@ export function Decisions({ worked }: { worked: DecisionRecord[] }) {
           B less A in tons, record by record (never added: a battery&apos;s tons avoided and a load&apos;s tons caused are different things):
         </p>
         <ul className="ml-4 list-disc" data-count-tons={c.tByRecord.length}>
-          {c.tByRecord.map((x) => <li key={x.id}>{tons(x.t, true)}: {x.question}</li>)}
+          {c.tByRecord.map((x) => <li key={x.id}><span data-count-way>{x.way}</span> ({tons(x.t, true)}): {x.question}</li>)}
         </ul>
         {c.tSame ? <p>{c.tSame} more with the same dispatch in A and B, so no difference in CO2 to show.</p> : null}
         <p className="text-muted">Modeled, at average rates; not savings.</p>
