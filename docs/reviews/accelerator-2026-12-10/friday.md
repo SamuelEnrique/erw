@@ -16,7 +16,7 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists yet. From window 2's commits on `wip/c825` up to 09:44 UTC: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4 against a bar of 7 from both readers) and stops there; the datacenter report's first try scored 5 and 4 | window 2 |
 
-The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and nine for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV9; the last three from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+The faults are rows for the owning windows, worst first: sixteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW16; FW8 to FW16 from its branches' code and data) and nine for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV9; the last three from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 **What has to land before Friday for the path to run as written** (as of 10:06 UTC none of the three had; each step below has a fallback that exists on production today):
 
@@ -91,7 +91,7 @@ Built by window 1 tonight, on `wip/c820d-carbon`; on the page only after it land
 
 **The likeliest question:** "Average or marginal?" Average, and the page's hover tip says so. `docs/methods/battery_carbon.md`, section 4, compares it with one published study (WattTime, November 2025): the ERW's California case has the sign of that study's marginal figure at a third of its size, and the opposite sign to its average-rate figure. The note's own sentence: "Marginal rates ... are the measure a decision should rest on. The ERW does not hold them." Say it first. A figure whose sign depends on the rate chosen is a reason to fund the marginal rates, not a result to defend.
 
-**The second question:** "Is 4,502 tons large?" No. It is 45 t per MW a year against a capital cost of USD 1,110 per kW. The row's use is the difference between two choices (B less A is printed under B), not the total.
+**The second question:** "Is 4,502 tons large?" No. It is 45 t per MW a year against a capital cost of USD 1,110 per kW. The row's use is the difference between two choices (B less A is printed under B), not the total. **And how firm is it?** It is a small difference of two large figures: per MW the battery's discharge displaces 444 t and its charging causes 399 t (the branch's file), so the 45 t left is a tenth of either, and a 1 percent error in the hours' intensity moves it by about 9 percent. Say "about 4,500 t, at average rates", not four digits.
 
 **The third:** "PUDL has emissions." PUDL's pages say the EIA-930 CO2 files "have not (yet) been integrated into PUDL" (`difference.md`, section 6, the PUDL pages read on 10 December); the ERW's hourly intensity table is built from them. Of the ERW's 19 emissions tables PUDL's pages list none as held and two as planned.
 
@@ -109,10 +109,10 @@ Window 1's branch `wip/c820e-decisions` holds the page since its commits of 09:3
 - **See:** the record just made, then three worked records, each with two options side by side (place, MW, dollars, tons, "B less A"), every table read with its publisher and read time, a line to copy as a citation, and under each difference the words "Modeled. A difference, not a saving."
 - **The figure on the day, worked record 1** (a 100 MW, 2-hour battery, November 2025 to October 2026, after tax): at ERCOT's West hub NPV USD -2,675,429 and 637 t of CO2 avoided; at the Houston hub USD -7,196,025 and 501 t; B less A USD -4,520,597 and -136 t. West is the better of two that do not clear the hurdle, and it avoids more carbon. That sentence is the proposal's measurement in one line: megawatts, place, dollars, and the carbon difference against the alternative.
 
-**Six things to know before he asks (rows FW10 to FW15 for window 1):**
+**Six things to know before he asks (rows FW10 to FW16 for window 1):**
 
 - **The dollars and the tons of a battery record are over different periods:** the dollars are NPV over the project's life, the tons are one year's. The line under the record says so; the two large figures do not. Do not let anyone divide one by the other (FW15).
-- **"Does a battery always avoid carbon?" No, and the file says so:** the same battery at half a cycle a day adds 1,108 t over the twelve months where at one cycle it avoids 4,502 (86 percent efficiency, average rates). Say it as the reason a record is kept: the sign turns on how the battery is run.
+- **Do not set "Cycles a day, at most" to 0.5, in a record or on the tab.** At half a cycle the CO2 row reads -1,108 t ("added") for this battery, and the sign is the model's, not the battery's: each day of the model starts empty, and at half a cycle it leaves 0.41 MWh per MW stored at every midnight and counts the carbon of buying it again the next day (row FW16; without that the figure would be about +30 t per MW). (Corrected at 10:14 UTC: from 09:53 this line told Samuel to quote that case as proof that a battery can add carbon. It is not proof of that.) At one cycle, the default, the effect is small and runs the safe way: the 4,502 t is understated by about 5 percent.
 
 - **Do not read out the line of the count.** It says "869 MW across both options of each" and "448,220 t CO2 between the options". The megawatts are every project twice, and 98 percent of the tons is the gap between Texas's and California's grids for a 300 MW load in record 2. The page says "not savings"; the room will remember the number.
 - **Record 2's carbon difference is over unequal hours** (Texas 8,664 held, California 8,448), so California's advantage is overstated by about 9,000 t of 440,025. Stay on record 1.
@@ -175,6 +175,7 @@ Window 2's engine reached its branch `wip/c825` between 09:54 and 10:00 UTC (`wa
 - **Ask's second example** (above).
 - **The count at the top of the Decisions page** (step 4): do not read "869 MW" or "448,220 t" aloud, and say "three worked examples" first (FW11).
 - **"Record this comparison" with a scenario B that differs only in the credit or the financing:** the record reads "0 t CO2" between them (FW14). Use the B of step 4.
+- **"Cycles a day, at most" set to 0.5:** the CO2 row then says the battery adds carbon, and that sign comes from the model's day boundary (FW16).
 
 ## On frozen reviewer pages: after 20 December
 

@@ -7,7 +7,7 @@ Energy Research Warehouse (ERW). Kept current through the night; newest state fi
 - **Parts A and C are done; part B is written for everything that exists; part D goes on.**
 - **Part C: the `erw` package now checks a reader's own file on the reader's machine and sends it nowhere** (`erw.check_file`, branch `wip/c830-own-file`, row 77 of the laptop's landing file for window 1). Its 45 tests pass, one of which fails if a socket opens. (At 09:59 UTC a second commit: tried on sixteen made-up files of the kind a spreadsheet writes, the check misread one with a decimal comma on every row; it now refuses that file and says what to write.) **The whole test suite did not finish on the laptop:** Claude Code stopped it for low memory with 43 of 73 processes ended, 42 of them OK; the one that was not is the laptop's own (Windows blocks a map library's file here), not the branch. It was not started again; window 1's gate runs it in full when it lands the branch.
 - **Part B: window 1's Decisions page reached its branch at 09:38 UTC** and is read: step 4 of [`friday.md`](friday.md) now has its address, its click and record 1's figures, and four more rows went to window 1 (FW10 to FW13, below). **Not yet seen in a browser by the laptop:** the CO2 row, the Decisions page, Ask's own controls, the battery tab at 1440 px. The laptop has had 1.3 to 1.7 GB free since 09:42 and a build needs 2; it does not close anything it did not start. Window 2's typed Research page is not pushed yet.
-- **Windows 1 and 2 have 23 rows from the walk** (15 and 8, as of 10:02 UTC). Mended so far: none.
+- **Windows 1 and 2 have 25 rows from the walk** (16 and 9, as of 10:14 UTC). Mended so far: none.
 - **Since 10:00 UTC all six steps of the path are written.** Window 2's Research engine reached its branch; step 5 of [`friday.md`](friday.md) lists the five questions it answers. **The one thing to carry into the room from it: type one of the five as written and do not hand over the keyboard.** The engine matches a question by its words, so "How long do data centers wait to connect in Virginia?" gets a confident card about Texas (FV7, below).
 
 ## Where it stood (09:19 UTC)
@@ -81,6 +81,10 @@ Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the interna
 
 15. **A record of a financing comparison reads "0 t CO2" between its options** (FW14): a scenario's tons depend on its efficiency and cycles alone, and the record does not say the carbon could not have differed. Open.
 16. **A battery record's dollars are over the project's life and its tons over one year** (FW15), under one period line; the method note says "the same period". Open.
+
+**On the CO2 row's data, found at 10:14 UTC, and a correction of the laptop's own advice:**
+
+19. **At half a cycle a day the CO2 row says the battery adds carbon (-1,108 t), and the sign is the model's day boundary, not the battery's** (FW16). Each day of the model starts empty; at half a cycle it leaves 0.41 MWh per MW stored at every midnight and counts the carbon of buying it again. Without that the figure would be about +30 t per MW in place of -11. At the default (one cycle) the effect is small: the 4,502 t is understated by about 5 percent. **From 09:53 to 10:14 `friday.md` told you to quote the half-cycle case as proof that a battery can add carbon. That advice was wrong and is taken out;** the document now says not to set cycles to 0.5 on Friday. Open.
 
 **On window 2's Research engine, read on its branch before it lands (10:02 UTC):**
 
