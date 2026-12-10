@@ -258,3 +258,7 @@ Found by the laptop while checking its own new advice for Friday ("West avoids a
 **What holds either way.** West avoids more than Houston under both countings (637 t against 501 t; 2,473 t against 791 t). The direction is firm; the size is not. `friday.md` now tells Samuel to give the dollars and the direction, and not the size.
 
 **The laptop's own recount of the tab's figure**, written from the CSV's header and not from the replication file: 47.2056 t per MW, 359 days kept, 5 left out, 7.9343 MWh per MW still stored at the days' ends, 2.1842 t left out of the charge; 45.0214 t without the rule. The same as the branch's file to the fourth decimal, by a second hand.
+
+### On FW21, so that it is read fairly (chain 830, 10 December 2026, 10:57 UTC)
+
+The day-end rule is what the laptop's own row FW16 asked for, and window 1's mend does exactly what was asked, with its tests and a replication that a second hand reproduces. FW21 is not a fault in that mend. It is the laptop finding where its own request reaches further than it saw: at the hub average the rule moves the figure by 5 percent, and at `HB_WEST` by a factor of four. The question FW21 leaves is one about the model (why a day at West ends with a tenth of the charge still stored), and it was there before either row.
