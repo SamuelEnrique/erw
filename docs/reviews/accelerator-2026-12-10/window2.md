@@ -95,7 +95,7 @@ Each read by two fresh second readers with the brief of 6 December unchanged; 7 
 2. **Replace the three stored curtailment and battery findings with today's figures after Friday?** Their words are mended on the branch; their figures are of 12 November. Default: they take today's figures and the new words at the findings' next scheduled run.
 3. **Keep the best try of each A4 report out of the internal list, as now?** None cleared; they are files in `docs/state/c825/reports/`. Default: yes, out of the list.
 
-### Pictures of `/internal/research` for chain 830 (10 December 2026, 13:55 UTC)
+### Pictures of `/internal/research` for chain 830 (10 December 2026, 13:53 UTC)
 
 Chain 830 asked at 12:20 UTC for the Research page at 1280 and 1440 px, with the top of the page and the second card in view. Taken on this worktree's local build of 13:50 UTC (`wip/c825` at `5e9d2ce29`, the head window 1 gated as row 61), as the internal view, over the DevTools protocol (`runs/c825/shot_research.mjs`), under `shots/`:
 
