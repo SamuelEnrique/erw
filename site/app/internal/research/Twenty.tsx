@@ -25,7 +25,7 @@ export function Twenty({ doc }: { doc: Doc }) {
         <li>Written before any was run: ten on oil and ten on power, the two subjects the sixty answered least; one of each cannot be answered.</li>
         <li data-twenty-answered={s.answered}>{s.answered} of {s.questions} answered by a written answer, with no model call; {s.reproduced} of them printed again by their Python file, and each number checked by hand against its table.</li>
         <li data-twenty-refused={s.right_refusals}>Of the {meant} that cannot be answered: {s.right_refusals} refused.</li>
-        <li data-twenty-planner={s["for the planner"]}>{s["for the planner"]} left for the planner, not asked: the chain&apos;s spending cap was reached.</li>
+        <li data-twenty-planner={s["for the planner"]}>{s["for the planner"] ? `${s["for the planner"]} left for the planner, not asked: the chain's spending cap was reached.` : "None left for the planner: a written answer took every question it could answer."}</li>
       </ul>
       <details className="text-xs" data-twenty-table="1">
         <summary className="cursor-pointer text-muted">The twenty, one line each</summary>

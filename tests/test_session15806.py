@@ -40,7 +40,7 @@ class Route(unittest.TestCase):
         want = {"o01": "crude_stocks_week", "o05": "crude_stocks_week", "o03": "retail_fuel_week", "o08": "retail_fuel_week",
                 "o02": "crude_imports_month", "o06": "crude_imports_month", "o09": "crude_states_growth", "o07": "spot_price_day",
                 "p01": "generation_mix", "p02": "generation_mix", "p04": "generation_mix", "p08": "generation_mix", "p09": "generation_mix",
-                "p03": "retail_power", "p06": "retail_power", "o04": "lng_exports_month"}
+                "p03": "retail_power", "p06": "retail_power", "o04": "lng_exports_month", "p05": "battery_capacity", "p07": "peak_demand_year"}
         for k, name in want.items():
             m, why = engine.pick(qs[k]["question"])
             self.assertIsNotNone(m, k)
@@ -224,6 +224,42 @@ class Lng(unittest.TestCase):
             self.assertAlmostEqual(n["total_bcf_d"], 17.752, places=3)
             self.assertAlmostEqual(n["change_pct"], 17.88, places=2)
             self.assertEqual(n["terminals"], 2)
+
+
+class Peak(unittest.TestCase):
+    def test_a_whole_year_only(self):
+        import engine
+        hours = __import__("pandas").date_range("2025-01-01 08:00", "2026-01-01 07:00", freq="h")   # 2025 in UTC-8, every hour
+        rows = [("eia930:CISO", "demand_mw", None, 30000 + (5000 if i == 5000 else 0), "MW") for i in range(len(hours))]
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "eia930_ba_demand_hourly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T200640Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,source,ba\n")
+                for (e, v, _, val, u), t in zip(rows, hours):
+                    f.write(f"{e},{v},{t.strftime('%Y-%m-%dT%H:00:00Z')},{val},{u},PT1H,eia,ciso\n")
+            c = engine.answer("What was CAISO's highest hourly demand in 2025, in MW?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["peak_mw"], 35000)
+            self.assertEqual(c["numbers"]["hours_held"], 8760)
+            self.assertNotIn("local time,", c["subtitle"])      # the day, not an hour (the two tables' hours differ around a peak)
+            c = engine.answer("What was CAISO's highest hourly demand in 2024?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "research_refusal")
+
+
+class Battery(unittest.TestCase):
+    def test_batteries_only_one_month(self):
+        import engine
+        head = "entity_id,state,technology,name,balancing_authority,nameplate_mw,energy_capacity_mwh,operating_year,vintage,retrieved_at"
+        rows = ["eia860:1:B1,TX,Batteries,A,ERCO,100,200,2024,2026-10,2026-11-25T15:07:17Z",
+                "eia860:2:B1,TX,Batteries,B,ERCO,50,100,2025,2026-10,2026-11-25T15:07:17Z",
+                "eia860:3:F1,TX,Flywheels,C,ERCO,5,4,2020,2026-10,2026-11-25T15:07:17Z",
+                "eia860:4:B1,CA,Batteries,D,CISO,80,320,2023,2026-10,2026-11-25T15:07:17Z"]
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "eia860m_operating_generators.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T055402Z (UTC) by a test fixture\n" + head + "\n" + "\n".join(rows) + "\n")
+            c = engine.answer("How many MW of battery storage were operating in Texas in the latest month held?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual((n["generators"], n["nameplate_mw"], n["energy_mwh"], n["hours"]), (2, 150, 300, 2.0))   # the flywheel left out
+            c = engine.answer("How much battery capacity is operating in the US?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["nameplate_mw"], 230)
 
 
 class Page(unittest.TestCase):

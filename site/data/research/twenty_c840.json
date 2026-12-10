@@ -1,13 +1,13 @@
 {
  "asked_on": "10 December 2026",
  "summary": {
-  "answered": 16,
+  "answered": 18,
   "refused": 2,
-  "for the planner": 2,
+  "for the planner": 0,
   "right_refusals": 2,
   "usd": 0.0,
   "questions": 20,
-  "reproduced": 16
+  "reproduced": 18
  },
  "rows": [
   {
@@ -155,10 +155,10 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "reproduced": null
+   "outcome": "answered",
+   "answer": "battery_capacity",
+   "sentence": "In October 2026, 19,805 MW of battery storage was operating in Texas (271 batteries of 1 MW or more), 33,221 MWh of energy, 1.68 hours at full power",
+   "reproduced": true
   },
   {
    "id": "p06",
@@ -175,10 +175,10 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "reproduced": null
+   "outcome": "answered",
+   "answer": "peak_demand_year",
+   "sentence": "In 2025, demand on CAISO peaked at 43,860 MW over an hour, on 21 August 2025 (local time)",
+   "reproduced": true
   },
   {
    "id": "p08",
