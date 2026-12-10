@@ -323,7 +323,7 @@ The ERW depends on Grid Status's open-source library. It depends on nothing else
 | Grid operators | Nine, with PJM, MISO and two Canadian grids [G2] | Prices from six (`README.md`). PJM's energy prices are not held: "licensed source needed". MISO is paused: "paused while terms are reviewed" (`docs/methods/miso_pause.md`, `docs/voice.md`). No Canadian grid |
 | Price detail | A nodal database of "75,000+" points; constraint-level congestion analysis [G4] | Hubs and zones only (`docs/platform-tools.md`, tool 8) |
 | An API | A public REST API with an OpenAPI specification and a Python client [G2]; Snowflake delivery [G10] | "no public API" (`docs/platform-tools.md`, tool 19). A Python package that reads local files, the Redivis draft and the Supabase live set |
-| Freshness | Data on Snowflake "within 1-2 minutes of being published via our API" [G10] | The newest real-time price every 15 minutes (`.github/workflows/latest-prices.yml`); the network page's interchange every hour (`.github/workflows/hourly-network.yml`); everything else once a day at 14:00 UTC (`.github/workflows/daily-prices.yml`) |
+| Freshness | Data on Snowflake "within 1-2 minutes of being published via our API" [G10] | The newest real-time price every 15 minutes (`.github/workflows/latest-prices.yml`); the network page's interchange every hour (`.github/workflows/hourly-network.yml`); everything else once a day at 14:00 UTC (`.github/workflows/daily-prices.yml`). **Corrected on 10 December 2026: "everything else once a day" was too much.** Counted from the register, 67 of the ERW's 158 public tables of daily or finer data are current to the week; section 6.3 |
 | History | "Historical data queryable immediately" [G11] | Uneven. ERCOT hubs from 2015; zones of CAISO, NYISO and SPP from 2019; hubs of the other grids from September 2024; the live price tables from 26 August 2026 (`docs/coverage.md`) |
 | People | A Markets team that writes commentary and takes advisory calls [G9] | One builder, working in sessions with an AI assistant, as a Stanford independent study (`README.md`, "Lineage" and "Session log"; `CLAUDE.md`) |
 | Working tools | Alerts, custom dashboards, a forecast-vintage tool [G4] | None of the three: `docs/tools.md` lists every tool |
@@ -342,6 +342,15 @@ The ERW's price connectors are built on Grid Status's library (section 5.3). On 
 | Granularity | 5-minute, 15-minute and hourly [E5] | Hourly for carbon and the fuel mix (`docs/coverage.md`) |
 | Service | A stated uptime of 99.9 percent [E4]; an API with a 14-day trial [E3] | No service level. No public API |
 | Standing | "working for 10 years" [E2]; a method it describes as peer-reviewed [E5] | Begun on 24 September 2026 (`README.md`, "Session log"). A paper is outlined, not written (`docs/paper/outline.md`) |
+
+### 6.3 Being current, counted (added 10 December 2026)
+
+Counted from the ERW's own register, `warehouse/metadata/coverage.csv` as committed at 07:14 UTC on 10 December 2026; the rule and what the count does not say are in `docs/reviews/accelerator-2026-12-10/difference.md`, section 8.
+
+- Of the ERW's 601 public tables, 158 hold daily or finer data. Of those, 67 have a newest observation no older than 7 days (42 no older than 2 days), 59 end 8 to 330 days ago, and 32 end more than 330 days ago (closed years, past events and histories).
+- Of the 59, 18 end on 21 to 23 October 2026: sources read in the days around 22 October and not since.
+- So on being current, Grid Status (section 6.1), Electricity Maps (section 6.2) and EIA's Hourly Electric Grid Monitor (section 3d.3) are each ahead of most of the ERW's tables. The word "live" is true of 67 of the 158.
+- The ERW has counted this before and acted on it: session 218 found 33 public tables behind their cadence, and session 247 put them on the data machine's daily run (`warehouse/run_data_machine_tables.sh`).
 
 ## 7. What we do not claim
 
