@@ -58,7 +58,7 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 ## What did not get done
 
 - Parts A and B landed at 11:41 UTC and part C at 13:05 UTC, with the laptop's Friday walk rows FW1 to FW23 and worked record 4; snapshots of the 29 live pages before and after each: 0 differences.
-- The laptop's rows FW24 to FW29 (record 3's hours and what its dollars leave out, record 2 as wholesale energy, the store guard, the citation line, the carbon note's reasons against the study, the spans' layout) are mended on `wip/c820g-d2` and land after 16:15 UTC; until then the page shows records 2 and 3 without those words.
+- The laptop's rows FW24 to FW30 (record 3's hours and what its dollars leave out, record 2 as wholesale energy, the store guard, the citation line, the carbon note's reasons against the study, the spans' layout, and the wait row's own table and documents) are mended and gated together with window 2's research page (its row 61) on `wip/c820g-d2r61`, every check passed at 14:52 UTC; they land after 16:15 UTC. Until then the page shows records 2 to 4 without those words.
 - California curtailment by place: CAISO's reports carry the ISO's totals only, with no place.
 - Texas curtailment for 2025 and from September 2026: not on this machine (question 1).
 - The Stata replication was not run (no Stata on this machine).
