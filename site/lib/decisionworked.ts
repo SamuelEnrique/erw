@@ -335,7 +335,8 @@ export function workedRecords(): DecisionRecord[] {
     const words = ({
       "worked-battery": `t CO2 avoided at ${at} (avert:texas), the day-end rule as above`,
       "worked-load": `t CO2 at ${at} (avert:texas and avert:california)`,
-      "worked-flexible": `t CO2 at ${at} (avert:california); AVERT gives a fossil rate in curtailment hours too`,
+      // chain 840 (part D3): the curtailed energy's own marginal rate is not held; the words say what the AVERT figure misses
+      "worked-flexible": `t CO2 at ${at} (avert:california); AVERT gives a fossil rate in curtailment hours too, though option A's energy in those hours would otherwise have been spilled and the hour's own marginal rate is near zero, a rate no table held gives (docs/methods/avert_marginal.md)`,
       "worked-gas": `the grid at ${at} (avert:texas); the plant at its own rate, as above`,
     } as Record<string, string>)[r.id] ?? `t CO2 at ${at}`;
     return { ...r, tm: { a: m.a.t, b: m.b.t, aWhy: m.a.t === null ? m.a.tWhy : undefined, bWhy: m.b.t === null ? m.b.tWhy : undefined, words } };
