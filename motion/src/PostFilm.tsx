@@ -48,7 +48,7 @@ export type PanelSpec = {
 };
 export type FilmSpec = {
   id: string; kind: "run" | "bars" | "two"; width: number; height: number; frames: number;
-  panels?: PanelSpec[]; split?: number;
+  panels?: PanelSpec[]; split?: number; tickerIn?: boolean;
   title: string; titleLines: number; source: string;
   safeTop?: number; safeBottom?: number; scale?: number; tickerScale?: number;      // Reels: clear of the app's own controls; larger type
   // run: one or two series over time
@@ -82,7 +82,7 @@ const layout = (s: FilmSpec) => {
   const titleSize = 54 * K, titleTop = headerY + 50 * K;
   const titleEnd = titleTop + s.titleLines * titleSize * 1.12;
   const tickerTop = titleEnd + 20 * K, tickerH = 112 * K * (s.tickerScale ?? 1);
-  const plotTop = tickerTop + tickerH + 18 * K;
+  const plotTop = s.tickerIn ? tickerTop - 6 * K : tickerTop + tickerH + 18 * K;   // tickerIn: the figure stands inside the plot's free corner
   const srcSize = 19 * K, srcTop = bottom - 30 - 2 * srcSize * 1.4;
   const ruleY = srcTop - 16 * K;
   const labelH = 44 * K;
@@ -218,9 +218,10 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const f = useCurrentFrame();
   const g = layout(spec);
   const rows = spec.rows!, n = rows.length, tk = spec.ticker!;
-  const x0 = g.L + 64 * g.K, x1 = g.R - 8;
+  const inside = !!spec.tickerIn;                       // tall frames: the plot runs edge to edge and holds the figure and the axis words
+  const x0 = inside ? g.L : g.L + 64 * g.K, x1 = inside ? g.R : g.R - 8;
   const top = g.plotTop + 8;
-  const slot = (x1 - x0) / n, bw = slot * 0.78;
+  const slot = (x1 - x0) / n, bw = slot * (inside ? 0.84 : 0.78);
   const Y = (v: number) => g.axisY - (v / spec.yMax!) * (g.axisY - top);
   // the sweep: bar k rises during its own slot of time; a constant pace across the film
   const pos = interpolate(f, [0, HEAD_END], [0.6, n], cl);
@@ -228,15 +229,21 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const rise = (k: number) => Math.max(0, Math.min(1, pos - k));
   const shown = rows[cur].value * (cur === n - 1 ? rise(cur) : 1);
   const endO = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
+  // the figure, its words and the row it belongs to: above the plot, or (tall frames) in the plot's free upper left corner
+  const tickerBlock = (
+    <div style={inside
+      ? { position: "absolute", left: x0 + 60 * g.K, top: top + 4 * g.K, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 12 * g.K, textShadow: HALO }
+      : { position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
+      <span style={{ ...num((inside ? 112 : 96) * g.K, rows[cur].tone === "cardinal" ? P.cardinal : P.ink), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(cur === n - 1 ? shown : rows[cur].value, tk.decimals)}{tk.suffix}</span>
+      <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+        <span style={{ fontSize: (inside ? 33 : 30) * g.K, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
+        <span style={{ ...num((inside ? 30 : 27) * g.K, P.captions), lineHeight: 1.2 }}>{rows[cur].name ?? rows[cur].label}</span>
+      </span>
+    </div>
+  );
   return (
     <Shell spec={spec}>
-      <div style={{ position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
-        <span style={{ ...num(96 * g.K, rows[cur].tone === "cardinal" ? P.cardinal : P.ink), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(cur === n - 1 ? shown : rows[cur].value, tk.decimals)}{tk.suffix}</span>
-        <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-          <span style={{ fontSize: 30 * g.K, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
-          <span style={{ ...num(27 * g.K, P.captions), lineHeight: 1.2 }}>{rows[cur].name ?? rows[cur].label}</span>
-        </span>
-      </div>
+      {spec.tickerIn ? null : tickerBlock}
       <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={spec.height}>
         {spec.yTicks!.map((k) => <line key={k.v} x1={x0} x2={x1} y1={Y(k.v)} y2={Y(k.v)} stroke={k.v === 0 ? P.ink : P.rule} strokeWidth={2} />)}
         {rows.map((r, k) => {
@@ -245,7 +252,14 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
         })}
         {spec.ref ? <line x1={x0} x2={x1} y1={Y(spec.ref.v)} y2={Y(spec.ref.v)} stroke={P.ink} strokeWidth={2.5} strokeDasharray="10 8" /> : null}
       </svg>
-      {spec.yTicks!.map((k) => <Txt key={k.v} x={x0 - 14} y={Y(k.v)} anchor="right" v="middle" style={num(21 * g.K, P.captions)}>{k.label}</Txt>)}
+      {inside
+        ? spec.yTicks!.filter((k) => k.v !== 0).map((k) => <Txt key={k.v} x={x0 + 4} y={Y(k.v) - 5} anchor="left" v="bottom" style={{ ...num(22 * g.K, P.captions), textShadow: HALO }}>{k.label}</Txt>)
+        : spec.yTicks!.map((k) => <Txt key={k.v} x={x0 - 14} y={Y(k.v)} anchor="right" v="middle" style={num(21 * g.K, P.captions)}>{k.label}</Txt>)}
+      {spec.tickerIn ? tickerBlock : null}
+      {rows.map((r, k) => (
+        <Txt key={`d${k}`} x={x0 + k * slot + slot / 2} y={Y(r.value) - 6} anchor="center" v="bottom" o={Math.max(0, Math.min(1, (rise(k) - 0.7) / 0.3))}
+          style={{ ...num(21 * g.K, r.tone === "cardinal" ? P.cardinal : P.captions), fontWeight: 500 }}>{r.display}</Txt>
+      ))}
       {rows.map((r, k) => (r.tick ? <Txt key={k} x={x0 + k * slot + slot / 2} y={g.axisY + 12 * g.K} anchor="center" style={{ fontSize: 23 * g.K, color: r.tone === "cardinal" ? P.cardinal : P.captions }}>{r.label}</Txt> : null))}
       {spec.ref ? <Txt x={x0 + 14} y={Y(spec.ref.v) - 8} v="bottom" style={{ fontSize: 24 * g.K, color: P.ink, textShadow: HALO }}>{spec.ref.label}</Txt> : null}
       {(spec.notes ?? []).map((nt, k) => {

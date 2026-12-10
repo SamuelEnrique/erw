@@ -1,0 +1,17 @@
+# Energy Research Warehouse (ERW), chain 850: quarter-hours of 1 January to 30 November of each year in which the real-time price at ERCOT's West hub was at or below zero, and those in which the Houston hub's price was above zero at the same time
+# Source: ERCOT NP6-785-ER, Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER, by the ERW table ercot_all_hub_prices_history (entities ercot:HB_WEST and ercot:HB_HOUSTON, variable spp_rtm)
+# The table's own retrieval line: Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
+# Window: UTC Y-01-01T06:00 to Y-12-01T06:00 (Central standard time, 1 January to 30 November). A day's worth is 96 quarter-hours. Nothing is filled in.
+year,quarter_hours_in_window,west_at_or_below_zero_qh,west_at_or_below_zero_and_houston_above_qh,split_hours,split_days_worth
+2015,32064,506,267,66.75,2.78
+2016,32160,1201,601,150.25,6.26
+2017,32064,1494,1320,330.00,13.75
+2018,32064,1827,1694,423.50,17.65
+2019,32064,1313,1169,292.25,12.18
+2020,32160,2483,2175,543.75,22.66
+2021,32064,2655,2082,520.50,21.69
+2022,32064,3909,3632,908.00,37.83
+2023,32064,2789,2349,587.25,24.47
+2024,32160,3527,2970,742.50,30.94
+2025,32064,2481,1894,473.50,19.73
+2026,32064,4125,3687,921.75,38.41

@@ -1,0 +1,160 @@
+{
+ "id": "west_texas",
+ "kind": "bars",
+ "frames": 300,
+ "title": "For 38 days' worth of hours this year, West Texas power was free or below zero while Houston still paid",
+ "titleLines": 3,
+ "source": "Source: ERCOT real-time prices (NP6-785-ER), via ERW (ercot_all_hub_prices_history). Hours of 1 Jan to 30 Nov with the West hub at or below $0 and the Houston hub above $0.",
+ "yMax": 45,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " days",
+  "series": 0,
+  "words": "of hours when West Texas power cost\nnothing or less, and Houston's did not"
+ },
+ "rows": [
+  {
+   "label": "2015",
+   "name": "January to November 2015",
+   "value": 2.8,
+   "display": "3",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2016",
+   "name": "January to November 2016",
+   "value": 6.3,
+   "display": "6",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2017",
+   "name": "January to November 2017",
+   "value": 13.8,
+   "display": "14",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2018",
+   "name": "January to November 2018",
+   "value": 17.6,
+   "display": "18",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2019",
+   "name": "January to November 2019",
+   "value": 12.2,
+   "display": "12",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2020",
+   "name": "January to November 2020",
+   "value": 22.7,
+   "display": "23",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2021",
+   "name": "January to November 2021",
+   "value": 21.7,
+   "display": "22",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2022",
+   "name": "January to November 2022",
+   "value": 37.8,
+   "display": "38",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2023",
+   "name": "January to November 2023",
+   "value": 24.5,
+   "display": "24",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2024",
+   "name": "January to November 2024",
+   "value": 30.9,
+   "display": "31",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2025",
+   "name": "January to November 2025",
+   "value": 19.7,
+   "display": "20",
+   "tone": "mark",
+   "tick": true
+  },
+  {
+   "label": "2026",
+   "name": "January to November 2026",
+   "value": 38.4,
+   "display": "38 days",
+   "tone": "cardinal",
+   "tick": true
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4,
+   "tickerIn": true,
+   "ticker": {
+    "prefix": "",
+    "decimals": 0,
+    "suffix": " days",
+    "series": 0,
+    "words": "of hours when West Texas\npower cost nothing or less,\nand Houston's did not"
+   }
+  }
+ },
+ "facts": {
+  "split_hours_2026": 921.75,
+  "split_days_2026": 38.41,
+  "split_hours_2025": 473.5,
+  "split_hours_2022": 908.0,
+  "west_at_or_below_zero_hours_2026": 1031.25,
+  "window": "1 January to 30 November, each year"
+ }
+}
