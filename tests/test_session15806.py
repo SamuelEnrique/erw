@@ -572,6 +572,30 @@ class ErcotBatteries(unittest.TestCase):
         self.assertIn("647 of the 744 hours of July 2026", c["refusal"])
 
 
+class ReserveMargin(unittest.TestCase):
+    """Chain 840 (D2, the sixty's c11): ERCOT's CDR, the latest report held, summer unless another season is named."""
+
+    def test_the_latest_report_and_its_own_margin(self):
+        import engine
+        head = "entity,variable,ts_utc,value,unit,node,vintage,x_report,retrieved_at\n"
+        rows = []
+        for vint, rep, cap in (("2025-05-16T00:00:00Z", "CDR_May2025.xlsx", 90000), ("2025-12-19T00:00:00Z", "CDR_Dec2025.xlsx", 100000)):
+            for y, load in (("2026", 80000), ("2027", 100000)):
+                for v, val in (("firm_peak_load", load), ("total_capacity", cap), ("reserve_margin", (cap - load) / load * 100)):
+                    rows.append(f"ercot_cdr:summer:peak_load,{v},{y}-06-01T00:00:00Z,{val},MW,\"Summer {y}, peak load hour 17\",{vint},{rep},2026-10-23T01:40:30Z")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "ercot_cdr_reserve_margins.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261023T014045Z (UTC) by a test fixture\n" + head + "\n".join(rows) + "\n")
+            c = engine.answer("What planning reserve margin did ERCOT's latest reserve margin report give?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "ercot_reserve_margin")
+            self.assertEqual((n["first_margin_pct"], n["last_margin_pct"]), (25.0, 0.0))     # the December report, not May's
+            self.assertEqual(n["recomputed_first_margin_pct"], 25.0)
+            self.assertIn("posted 19 December 2025", c["subtitle"])
+            c = engine.answer("What is ERCOT's winter reserve margin?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "research_refusal")
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
