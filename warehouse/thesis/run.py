@@ -1026,7 +1026,12 @@ HOUSE = (" In the report's own sentences write \"datacenter\" as one word, and m
          # chain 825 (session 15201), the verdict on run b8277f: "EDF's Section 1706 authority" read as the French utility
          " Write a body's or a program's name in full the first time (the Office of Energy Dominance Financing), never a bare"
          " abbreviation a reader could take for another body. A count of things (reactors, plants, units) changes by a number,"
-         " never by a percent: write \"one more than in 2025\", never \"up 1.1%\".")
+         " never by a percent: write \"one more than in 2025\", never \"up 1.1%\"."
+         # chain 825, the verdicts on runs 1a6cba and 53088e: "the same grid studies and upgrades govern datacenter loads" under
+         # a series of generators' waits; "Uprates have added" over the whole fleet's capacity
+         " A trend's title and Fact say what its series measures and nothing more: when the series measures a neighbouring"
+         " thing (generators' time in a queue, the whole fleet's capacity), say what it measures and never that it measures,"
+         " governs or was caused by the niche's own subject; a title gives no cause and no comparison its series cannot show.")
 # Session 14500: which pages a careful investor trusts. The run of 6 December cited a seller of market reports the list
 # of blocked hosts did not know, an options-flow site's blog and a company-profile aggregator.
 GOOD_SOURCES = ("Cite the page that first reports a fact: the company's own announcement, a regulator, an agency, a national "
@@ -1066,8 +1071,16 @@ MARKET_RESEARCH_2 = (
     "half, and give each event's day or month, never the year alone. "
     # chain 825 (session 15201, the verdicts on runs d29458 and b8277f: a listing of April, an IPO filing of July and the
     # year's largest offtake agreements were missing; a risk asked whether Congress would extend a credit it had kept a year before)
-    "Search each company the first pass's notes name, by its name, for its last ninety days: a listing or a filing to list, "
-    "a round or a loan, a construction start, a first operation, a supply or offtake agreement with a buyer. "
+    "Search each company the first pass's notes name, by its name, for its last twelve months, the latest first: a listing "
+    "or a filing to list (and whether that listing completed, was postponed or was withdrawn, with the date), a round or a "
+    "loan, a construction start, a first operation, a supply or offtake agreement with a buyer (a technology company's "
+    "power purchase agreement names the plant, the MW and the month). "
+    # chain 825 (the verdicts on run 1a6cba: "32 uprates expected through 2026" was the regulator's 32 applications expected
+    # through 2032; the uprate suppliers, where venture money enters, were absent)
+    "Where the niche's projects pass through a regulator or an agency with its own published list or count (applications "
+    "expected, under review, approved), cite that list itself, with its date and the period it covers. Name the suppliers "
+    "the niche buys from (equipment, fuel, engineering and services) as well as the companies that own or operate, and the "
+    "privately held ones among them. "
     "(3) The open questions the sources themselves raise about this market: what is not yet known or not yet decided. "
     "(4) The law as it stands today: the federal and state laws, tax credits, loan authorities and rules in force that bear "
     "on the niche, each with the date it was enacted or last changed, so that no question a law has since answered is "
@@ -1209,7 +1222,8 @@ MARKET_RESEARCH_GAPS = (
     "most six searches, find only what they lack, in this order: (1) for each privately held company the notes name with no "
     "funding round, or with a round cited only to a blog or a list, its latest announced round (name, amount, month, lead "
     "investors) from the company's own release or the established press; (2) a company the notes call private or planning a "
-    "listing that has since listed, or has filed to list, with the exchange, the ticker and the date; (3) what happened in the "
+    "listing that has since listed, or has filed to list, with the exchange, the ticker and the date, and whether a listing "
+    "filed or launched was completed, postponed or withdrawn; (3) what happened in the "
     "niche in the last twelve months that the notes do not hold, the latest sixty days first (a licence or permit, a "
     "construction start, a first operation, a loan or award, a round, a listing, a supply or offtake "
     "agreement with a buyer), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
@@ -1389,7 +1403,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "words: a figure is written in it only when the figure is the point of the line and a cited passage gives it. "
         # session 14500: the company's status and its latest round, only as the notes state them
         "status is Public when the notes say the company is listed on an exchange (then ticker is its ticker, else empty), "
-        "Private when the notes say it is privately held or give it a venture round and no listing, Subsidiary when the notes "
+        "Private when the notes say it is privately held or give it a venture round and no listing, or when a listing it filed "
+        "or launched was postponed or withdrawn (say so in value, with the month), Subsidiary when the notes "
         "say another company owns it (name the owner in value), State-owned, Government or Nonprofit as the notes say, and "
         "\"Not stated\" when the notes do not say: never guess a status. latest_round, for a company that is not listed: its "
         "latest announced funding round exactly as the notes give it, in the form \"Series B, USD 60 million, March 2026, led "
@@ -1561,7 +1576,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                           "a plain statement, with no word of judgment (signals, demonstrates, momentum, validates, major). Leave fact empty. "
                           "An action bears directly only when it names the niche's own subject: its technology, its product or the rule "
                           "that governs it. An action about a neighbouring technology, another fuel, a single project elsewhere or the "
-                          "grid at large is not picked; three that bear on the niche are better than ten that pad, and none is an answer. " + NEUTRAL,
+                          "grid at large is not picked; three that bear on the niche are better than ten that pad, and none is an answer. "
+                          # chain 825 (both verdicts on run 1a6cba: six of ten actions were licence renewals in a report on restarts and uprates)
+                          "An action that keeps things as they are (a licence renewed, ownership transferred in a merger, a plant's "
+                          "continued operation) is not picked unless the niche itself names renewals, ownership or that plant's restart. " + NEUTRAL,
                           f"Niche: {niche}\n\nCandidate policy actions (the ERW table policy_actions):\n" + "\n".join(
                               f"{x['event_id']} | {x['agency']} {x['action_type']} {x['event_date']} | {x['title'][:200]}" for x in pol.to_dict("records")),
                           SCHEMA_POLICY, max_tokens=2000)      # session 14500: on the run's model (the small one picked reactor permits for a datacenter niche)
@@ -1639,7 +1657,7 @@ _LEANS = re.compile(r"^(?:Next|Then|These|Those|This|That|Such|It|They|Its|Their
                     r"projects?|applications?|commitments?|numbers?|limits?|goals?)\b")
 
 
-_SIZING = re.compile(r",?\s+(?:(?:that|which) (?:would |will |also |aims? (?:for|to) |is expected to )*(?:add|support|bring|return|total|reach)s?\b|"
+_SIZING = re.compile(r",?\s+(?:(?:that|which) (?:would |will |also |aims? (?:for|to) |is expected to )*(?:add|bring|return|total|reach)s?\b|"
                      r"adding\b|totall?ing\b|to add\b|supporting (?:about|some|nearly|up to)\b|aiming (?:for|at)\b)(?:[^.;]|\.(?=\d))*\d(?:[^.;]|\.(?=\d))*")
 
 
@@ -1999,6 +2017,11 @@ _UP = re.compile(r"\b(?:ris(?:e|es|ing)|rose|grow(?:s|ing|n)?|grew|climb(?:s|ing
 _DOWN = re.compile(r"\b(?:fall(?:s|ing)?|fell|declin(?:e|es|ing|ed)|drop(?:s|ping|ped)?|shrink(?:s|ing)?|shrank|down\b|slid(?:e|es|ing)?|eas(?:e|es|ing|ed)|contract(?:s|ing|ed)?|los(?:e|es|ing)|lost)", re.I)
 
 
+_REACH = re.compile(r"\b(?:of all|than (?:any|all|every)|among all|all (?:other )?(?:power |energy )?sources|top of|highest of any|"
+                    r"thanks to|driven by|because|as a result|have added|has added|added by|lifted by|pushed by|led by|"
+                    r"as \w+ (?:approach|near|loom|arrive|come)\w*|despite|after years)\b", re.I)
+
+
 def title_direction(title, s, log=None, where=""):
     """Chain 825 (session 15201; the verdicts of rounds 5 and 6 flagged titles that say rising over figures that fell, and
     run b8277f's "ticks up" stood over a series read again at 94 and 94): a drawn trend's title that says its subject
@@ -2014,13 +2037,25 @@ def title_direction(title, s, log=None, where=""):
     d = float(last[1]) - float(prev[1])
     up, down = bool(_UP.search(title)), bool(_DOWN.search(title))
     flat = abs(d) <= 1e-9 * max(1.0, abs(float(prev[1])))
-    if not ((up and not down and d <= 0) or (down and not up and d >= 0)):
+    # chain 825 (both verdicts on run 1a6cba): "Uprates have added to the licensed capacity" over the fleet's capacity
+    # (whose rise was two new reactors), "stays at the top of all power sources" over a nuclear series alone. A title
+    # that gives a cause or a comparison its series cannot show is written again from the series, as a wrong direction is
+    reach = _REACH.search(title)
+    if reach and log:
+        log(f"    {where}: the title claims {reach.group(0)!r}, which its series cannot show")
+    if not reach and not ((up and not down and d <= 0) or (down and not up and d >= 0)):
         return title
     what = clean(s.get("title", ""))
     what = re.sub(r",\s*(?:United States|US|U\.S\.)(?:,.*)?$", "", what).strip()
+    what = re.sub(r"\s*\([^)]*\)$", "", what).strip()      # chain 825: the unit is the chart's, not the title's
     verb = "held level" if flat else ("rose" if d > 0 else "fell")
-    year = str(last[0])[:4] if str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly") else day_words(str(last[0])[:10]) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]) else str(last[0])
-    new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
+    annual = str(s.get("freq", "")).lower() in ("p1y", "annual", "a", "yearly")
+    on_day = not annual and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(last[0])[:10]))
+    year = str(last[0])[:4] if annual else day_words(str(last[0])[:10]) if on_day else str(last[0])
+    if on_day:      # chain 825 (run 53088e: "fell in 19 June 2026"): a report's day is "in the report of", against the one before
+        new = f"{what[:1].upper() + what[1:]} {verb} in the report of {year}" if what else title
+    else:
+        new = f"{what[:1].upper() + what[1:]} {verb} in {year}" if what else title
     if log and new != title:
         log(f"    {where}: the title says {'a rise' if up else 'a fall'} and the series' latest change is {plain_num(round(d, 3))}; written again: {new!r}")
     return new
@@ -2434,7 +2469,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         status = "" if status == "Not stated" or status not in STATUSES else status
         if keys & _GOVERNMENT:      # a federal body whose bonds are on the SEC's list
             status = "Government"
-        ticker = clean(p["ticker"])
+        ticker = re.sub(r"^(?:NYSE|NASDAQ|Nasdaq|NYSEAMERICAN|AMEX|TSX|LSE|ASX)\s*:\s*", "", clean(p["ticker"]))      # chain 825: "NYSE: BEP"
+        if status == "Subsidiary" and (listed or ticker):
+            # chain 825 (run 53088e): Tapestry, a Google X project, was given Tapestry Inc.'s ticker TPR because the two share
+            # a name; a company the notes say another owns has no ticker of its own and is not made public by a name
+            log(f"    company {name}: the notes say another company owns it; no ticker ({ticker or 'the SEC issuer of the same name'}) is taken for it")
+            listed, ticker = False, ""
         ticker = ticker if tb.TICKER.fullmatch(ticker) and ticker.upper() not in ("NA", "NONE", "TBD") else ""
         ticker = re.sub(r"-P[A-Z]?$", "", ticker)      # a preferred share's ticker (PCG-PE) names the company's common one
         # a government body or a state-owned company whose bonds trade (the Tennessee Valley Authority) is not a public
@@ -2471,7 +2511,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 825 (run 1a6cba lost Constellation and Southern Company this way: "... uprates at plants in Illinois,
             # Maryland and Pennsylvania that would add nearly 1.1 GWe"): a closing clause that only sizes what the line
             # already said ("that would add ...", "totalling ...") is taken out with its figure
-            bare = re.sub(r",?\s+(?:(?:that|which) (?:would |will |also )*(?:add|support|bring|return|total)s?\b|adding\b|totall?ing\b|to add\b)(?:[^.;]|\.(?=\d))*\d(?:[^.;]|\.(?=\d))*", "", bare)
+            bare = re.sub(r",?\s+(?:(?:that|which) (?:would |will |also )*(?:add|bring|return|total)s?\b|adding\b|totall?ing\b|to add\b)(?:[^.;]|\.(?=\d))*\d(?:[^.;]|\.(?=\d))*", "", bare)
             if bare != _REMARK.sub("", clean(p["value"])):
                 again = C(bare, ids, f"company {name}, read again without its size")
                 if isinstance(again, str) and len(again.split()) >= 4:
@@ -2517,6 +2557,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if when and not isinstance(row["date"], str) and iso_of(when.group(0)):
                 row["date"] = iso_of(when.group(0))
                 log(f"    capital {row['company']}: its date from the company's confirmed round ({row['date']})")
+    # chain 825 (run 53088e: "| [not confirmed] | TAR | Seed round | 27 million USD | [not disclosed] |"): a Capital row with
+    # no date a source gives is not a row a reader can place; it is left out, as the verdicts of round 9 asked of blank cells
+    for x in [x for x in rounds if isinstance(x.get("date"), dict)]:
+        log(f"    capital {x['company']}: no cited source dates it; the row is left out")
+    rounds[:] = [x for x in rounds if not isinstance(x.get("date"), dict)]
     # session 14500 (the verdict on run d29458: Kairos Power's round read "not confirmed" beside a page titled "Raises
     # $643 Million"): a company that is not listed and has no confirmed round takes it from its own Capital row, when
     # that row is not public money alone: the row's name, amount and month
@@ -3072,10 +3117,11 @@ def assemble_again(path, log, repull=False):
             if s["source"] != "ERW":
                 continue
             table, entity, variable = s["id"][4:].split("|")
+            title = sr.title_of(table, entity, variable)      # the title's words as the catalog gives them today
             entry = {"id": s["id"], "source": "ERW", "table": table, "entity": entity, "variable": variable, "unit": s["unit"],
-                     "freq": s["freq"], "title": s["title"]}
+                     "freq": s["freq"], "title": title}
             new = sr.pull(entry, sr.Count(None), TABLE_DIR or ip.OUT_DIR, log)
-            series[n] = dict(new, title=s["title"])
+            series[n] = dict(new, title=title)
             for e in r.erw:
                 if e["id"] == series_ids.get(n):
                     e["result"] = sr.describe(series[n])

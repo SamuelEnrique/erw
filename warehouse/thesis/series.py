@@ -319,6 +319,16 @@ def _read(path):
 # words a chart's title needs. Left out: the cohort tables (a queue's requests by the year they entered, whose "active"
 # or "withdrawn" counts are the status now of that year's entrants, not a backlog), the forecasts' revisions and the
 # pipeline's snapshot cells: read by their column names alone they were misread (the runs of 4 December 2026).
+# chain 825 (run 53088e titled a trend "Approved to energize mw, large load fell in 19 June 2026"): a source table whose
+# column names read badly as a chart's title, with the words a reader needs (the place is in the words)
+TITLE_WORDS = {
+    ("ercot_large_load_status", "approved_to_energize_mw"): "large loads with ERCOT's approval to energize",
+    ("ercot_large_load_status", "observed_nonsimultaneous_peak_mw"): "ERCOT's approved large loads' own monthly peaks added together",
+    ("ercot_large_load_status", "observed_simultaneous_peak_mw"): "ERCOT's approved large loads at their highest hour together",
+    ("ercot_large_load_status", "new_submissions_mw"): "large-load requests newly submitted to ERCOT, MW",
+    ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
+}
+FULL_YEARS_ONLY = {"nuclear_fleet_status"}      # chain 825: yearly rows built from daily data, drawn for ended years only
 DERIVED_OK = {
     "interconnection_queue_summary": {"mw_entered": "MW of requests entering the interconnection queue in the year",
                                       "requests_entered": "requests entering the interconnection queue in the year"},
@@ -396,7 +406,7 @@ def measure_key(e):
 
 def one_chart_a_measure(picks, by_id, log=None):
     """{trend: pick} without a pick whose series measures what a lower trend's pick measures, each refusal logged."""
-    out, seen = {}, {}
+    out, seen, tables = {}, {}, {}
     for n in sorted(picks):
         e = by_id.get(picks[n]["id"]) or {"id": picks[n]["id"]}
         k = measure_key(e)
@@ -404,6 +414,15 @@ def one_chart_a_measure(picks, by_id, log=None):
             if log:
                 log(f"  trend {n}: {picks[n]['id']} measures what trend {seen[k][0]}'s chart ({seen[k][1]}) measures; the trend is not drawn")
             continue
+        # chain 825 (run 53088e drew three of four trends from ERCOT's one large-load report, two of them its two peaks):
+        # at most two charts from one table
+        t = e.get("table") if e.get("source") == "ERW" else None
+        if t and tables.get(t, 0) >= 2:
+            if log:
+                log(f"  trend {n}: {picks[n]['id']} would be the third chart from the table {t}; the trend is not drawn")
+            continue
+        if t:
+            tables[t] = tables.get(t, 0) + 1
         seen[k] = (n, picks[n]["id"])
         out[n] = picks[n]
     return out
@@ -412,6 +431,9 @@ def one_chart_a_measure(picks, by_id, log=None):
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
+    words = words or TITLE_WORDS.get((table, variable))
+    if words and (table, variable) in TITLE_WORDS:
+        return words      # the words name the place already
     what = words or variable.replace("_", " ")
     where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
     where = where.replace(":", ", ").replace("_", " ")
@@ -654,6 +676,12 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if entry.get("unit") and "unit" in df.columns:
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
+        if entry["table"] in FULL_YEARS_ONLY and pts and pts[-1][0][:4] == now[:4]:
+            # chain 825 (both verdicts on run 1a6cba: "94 reactors operating at the year's end in 2026", on 10 December):
+            # a yearly figure built from daily data is drawn only for a year that has ended
+            if log:
+                log(f"    {entry['id']}: the year {now[:4]} has not ended; its value is not drawn")
+            pts = [p for p in pts if p[0][:4] != now[:4]]
         cv = COUNT_OF.get((entry["table"], entry["variable"]))      # session 12410 (T9): the counts the values rest on
         if cv:
             cnt = df[(df["entity"] == entry["entity"]) & (df["variable"] == cv)]
