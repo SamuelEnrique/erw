@@ -3357,6 +3357,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             m = re.search(rf"\b(\d{{1,2}}) ({_MONTHS}) (\d{{4}})\b", sent)
             if not m or re.match(r"(?:A|One|Another|The) (?:report|study|survey|analysis|estimate)\b", sent.strip()):
                 continue      # a report's day is when it was written, not an event of the niche
+            if re.search(rf"\b(?:as of|as at|by|through|until|before) {re.escape(m.group(0))}", sent):
+                # chain 845 (nuclear run e9fb4e: "had no power uprate applications under review as of 15 September 2026"
+                # stood in the list; readers of try 4 called the same line a stale status): the state of things on a day,
+                # a deadline or a target is not an event of that day
+                continue
             iso = dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%d %B %Y").date().isoformat()
             if not in_last_year(iso, today) or any(x["date"] == iso for x in changed):
                 continue
