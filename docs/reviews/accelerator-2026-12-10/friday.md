@@ -15,13 +15,21 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 4:00 | `/internal/research`, "Five questions, answered", the second card | scroll; type nothing | half of a 2-hour Texas battery's discharge revenue in 2025 came in 178 of its 730 discharge hours | window 2's branch landed |
 | 4:40 | `/ask` | the first example, then "Ask". An answer takes up to two minutes: press it at 0:00 in its own tab and come back here, or show the stored answer (step 6) | 8,927 MW of large loads approved to energize, with its table and query | production today |
 
-**Five things not to do** (rewritten at 10:45 UTC, after window 1 mended rows FW8 to FW16 on its branch): do not type into either Research box or hand over the keyboard; do not press Ask's second example; do not stop on the fifth Research card; do not open a Thesis Builder report; and do not give a ratio of two carbon figures ("three times the carbon") or the size of record 1's carbon difference: each figure is a small difference of two large ones, and the size between the hubs turns on one rule about midnight (FW21), so give the direction. Why, for each, is under "What not to click on Friday". **Three cautions of the earlier night no longer hold once the mended branch is what lands** (cycles at 0.5, the count on the Decisions page, "West avoids more carbon"): how to tell is one glance, the CO2 row of step 3. If it prints 4,721 t the mends are in. If it prints 4,502 t they are not, and the three cautions stand as they are kept under steps 3 and 4.
+**Five things not to do** (as of 10:55 UTC; why, for each, is under "What not to click on Friday"):
+
+1. Do not type into either Research box, and do not hand over the keyboard.
+2. Do not press Ask's second example.
+3. Do not stop on the fifth Research card.
+4. Do not open a Thesis Builder report.
+5. Do not give a ratio of two carbon figures ("three times the carbon"), or the size of the carbon difference between record 1's two hubs. Give the direction: West avoids more. The size turns on one rule about midnight (row FW21, step 4).
+
+**One glance tells which of window 1's heads landed: the CO2 row of step 3.** If it prints 4,721 t, the mends of 10:36 UTC are in and the figures of this page are the ones on the screen. If it prints 4,502 t, they are not: step 4 then prints 637 t against 501 t, and two older cautions return (leave "Cycles a day, at most" at 1; do not read out the count at the top of the Decisions page). Both sets are kept under steps 3 and 4.
 
 **If a branch has not landed:** step 3, show the method note and say "built this week, in review"; step 4, the battery tab's own "Scenario B"; step 5, a chosen card on `/research`. Each fallback is written under its step.
 
 **How this was read.** As an outside reviewer who asks one thing of every screen: what decision does this serve, for whom, and can I already get it elsewhere. Then as someone trying to break it. A local build of main at `1ba2a950a`, served on the laptop at 09:02 UTC, the internal view, 1280 px, never production. Every control of the battery tab was driven to its ends by script; the page's text at each state is kept on the laptop (`runs/c830/walk/`). The figures below are what that build printed on 10 December. A figure built from the last twelve whole months moves when a new month completes. **For ERCOT that cannot happen before Friday** (found at 10:31 UTC): the tab's months are November 2025 to October 2026 and stay there, because ERCOT's day-ahead ancillary prices end on 30 October in the warehouse and are not asked for again under the ruling of 6 November (ERCOT's robots file disallows the path they come from). So the figures of steps 1 to 4 stand on Friday as written, unless a table is corrected in between: read them once on the day all the same.
 
-**What is walked and what is not, as of 10:26 UTC.**
+**What is walked and what is not, as of 10:26 UTC** (steps 3 and 4 read and run again at 10:43 UTC on window 1's `wip/c820f-curtail` at `b10228cbc`, which holds both earlier branches and the mends; still not in a browser).
 
 | Step of the path | Walked | On |
 |---|---|---|
