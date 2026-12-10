@@ -2,7 +2,14 @@
 
 Energy Research Warehouse (ERW). Kept current; newest state first. Session 15400. First commit 08:29 UTC on 10 December 2026 (00:29 PST). Step by step: `docs/state/progress_c830.md`. For Samuel in plain bullets: `docs/reviews/accelerator-2026-12-10/portable.md`.
 
-## Where it stands (10:03 UTC)
+## Where it stands (10:17 UTC)
+
+- **Rows now: 16 for window 1 (FW1 to FW16), 10 for window 2 (FV1 to FV10); none mended.** Since 10:03: FV9 (two settlement points under "hub average"), FW16 (the CO2 row at half a cycle a day takes its sign from the model's day boundary; `runs/c830/carbon_midnight.py`), a question for window 1 on worked record 1's carbon beside the tab's, FV10 (a typed Research question needs the data machine's worker restarted after the landing).
+- **A correction made in place, with its time:** from 09:53 to 10:14 `friday.md` advised quoting the half-cycle CO2 figure as proof that a battery can add carbon. FW16 shows the sign is the model's. `friday.md`, `portable.md` and the note under FW15 say so now.
+- **Step 5 of `friday.md` is filled from window 2's page** (`wip/c825` at `4364ff825`, 10:13 UTC): the address, the stored second card and its figure. Read from the branch's file `site/data/research/answers.json` with `runs/c830/research_stored.py`; not seen on a build.
+- **Part C's branch is at `7fffb8d59`** (three commits and a merge of main); row 77 names that head.
+
+## Where it stood (10:03 UTC)
 
 - **All six steps of `friday.md` are written.** Step 5 from window 2's engine on `wip/c825` at `2f0bafe61` (read as code; its matching rule tried on thirty questions with `runs/c830/research_pick.py` and `runs/c830/research_questions.txt`). Rows FV7 and FV8 for window 2; FW14 and FW15 for window 1 from the code behind "Record this comparison". Windows 1 and 2 now hold 15 and 8 rows; none mended.
 - **Not run:** window 2's engine itself (none of its seven tables is on this laptop). When `/internal/research` has a page, step 5 needs its address and one answer's figures from `window2.md`.
