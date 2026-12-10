@@ -136,8 +136,9 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const at = (vals: number[]) => vals[i0] + (vals[i0 + 1] - vals[i0]) * t;
   const headX = X(pos);
   const lead = series[tk.series];
-  const shown = tk.diff ? at(series[0].values) - at(series[1].values) : at(lead.values);
   const dateI = Math.min(n - 1, Math.round(pos));
+  // the figure is the value of the week named beside it, never a value between two weeks (the line's head may lie between them)
+  const shown = tk.diff ? series[0].values[dateI] - series[1].values[dateI] : lead.values[dateI];
   const done = f >= HEAD_END;
   const endO = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
   const path = (vals: number[], Yf: (v: number) => number = Y) => {
@@ -234,15 +235,14 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const pos = lead ? interpolate(f, [LEAD_END, HEAD_END], [0, n - lead], cl) : interpolate(f, [0, HEAD_END], [0.6, n], cl);
   const rise = (k: number) => (lead && k >= n - lead ? Math.max(0, Math.min(1, posL - (k - (n - lead)))) : Math.max(0, Math.min(1, pos - k)));
   const cur = lead ? (f < LEAD_END ? Math.min(n - 1, n - lead + Math.floor(posL)) : n - 1) : Math.min(n - 1, Math.floor(pos));
-  const base = lead && cur > n - lead ? rows[cur - 1].value : 0;
-  const shown = lead ? base + (rows[cur].value - base) * rise(cur) : rows[cur].value * (cur === n - 1 ? rise(cur) : 1);
+  const shown = rows[cur].value;                        // the figure is the row's own value, never a count on the way to it: the bar's height is what moves
   const endO = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
   // the figure, its words and the row it belongs to: above the plot, or (tall frames) in the plot's free upper left corner
   const tickerBlock = (
     <div style={inside
       ? { position: "absolute", left: x0 + 60 * g.K, top: top + 4 * g.K, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 12 * g.K, textShadow: HALO }
       : { position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
-      <span style={{ ...num((inside ? 112 : 96) * g.K, rows[cur].tone === "cardinal" ? P.cardinal : P.ink), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(lead || cur === n - 1 ? shown : rows[cur].value, tk.decimals)}{tk.suffix}</span>
+      <span style={{ ...num((inside ? 112 : 96) * g.K, rows[cur].tone === "cardinal" ? P.cardinal : P.ink), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(shown, tk.decimals)}{tk.suffix}</span>
       <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
         <span style={{ fontSize: (inside ? 33 : 30) * g.K, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
         <span style={{ ...num((inside ? 30 : 27) * g.K, P.captions), lineHeight: 1.2 }}>{rows[cur].name ?? rows[cur].label}</span>
@@ -315,13 +315,14 @@ const Two: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
     let d = "";
     for (let i = 0; i <= i0; i++) d += `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(p.values[i]).toFixed(1)} `;
     d += `L${X(pos).toFixed(1)},${Y(v).toFixed(1)}`;
-    return { n, pos, v, X, Y, d, hx: X(pos), ticks: p.yTicks ?? spec.yTicks!, zero: Y(0), dateI: Math.min(n - 1, Math.round(pos)), started: f >= p.from };
+    const dateI = Math.min(n - 1, Math.round(pos));
+    return { n, pos, v, said: p.values[dateI], X, Y, d, hx: X(pos), ticks: p.yTicks ?? spec.yTicks!, zero: Y(0), dateI, started: f >= p.from };   // said: the value of the week named, for every figure in words
   });
   const lead = st[tk.series];
   return (
     <Shell spec={spec}>
       <div style={{ position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
-        <span style={{ ...num(96 * g.K * TS, P.cardinal), lineHeight: 1, letterSpacing: -2 }}>{signed(tk.prefix, lead.v, tk.decimals)}{tk.suffix}</span>
+        <span style={{ ...num(96 * g.K * TS, P.cardinal), lineHeight: 1, letterSpacing: -2 }}>{signed(tk.prefix, lead.said, tk.decimals)}{tk.suffix}</span>
         <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
           <span style={{ fontSize: 30 * g.K * TS, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
           <span style={{ ...num(27 * g.K * TS, P.captions), lineHeight: 1.2 }}>{panels[tk.series].x[lead.dateI]}</span>
@@ -343,7 +344,7 @@ const Two: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
           <Txt x={x0} y={tops[k] - wordsH + 4 * g.K} style={{ fontSize: 30 * g.K, fontWeight: 500, color: P.ink }}>{p.words}</Txt>
           {p.readout ? (
             <Txt x={x1} y={tops[k] - wordsH + 6 * g.K} anchor="right" o={st[k].started ? 1 : 0} style={num(26 * g.K, P.captions)}>
-              {p.x[st[k].dateI]}: {signed(tk.prefix, st[k].v, tk.decimals)}
+              {p.x[st[k].dateI]}: {signed(tk.prefix, st[k].said, tk.decimals)}
             </Txt>
           ) : null}
           {st[k].ticks.map((y) => <Txt key={y.v} x={x0 + 4} y={st[k].Y(y.v) - 5} anchor="left" v="bottom" style={{ ...num(22 * g.K, P.captions), textShadow: HALO }}>{y.label}</Txt>)}
