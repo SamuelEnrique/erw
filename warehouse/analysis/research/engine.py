@@ -62,6 +62,10 @@ def pick(question):
     if held:
         return None, ("held", held)
     nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})
+    # chain 840 (part D2, the twenty's o10): a year after this one is a forecast, refused before any model is asked
+    this_year = dt.datetime.now(dt.timezone.utc).year
+    if any(int(y) > this_year for y in re.findall(r"\b((?:19|20)\d\d)\b", question)):
+        nothing = sorted(set(nothing) | {"the ERW answers from what was published, not forecasts"})
     if nothing:
         return None, ("none", nothing)
     best, best_n = None, 0
