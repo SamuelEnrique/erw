@@ -8,7 +8,7 @@ Energy Research Warehouse (ERW). Kept current through the night; newest state fi
 - **[`friday.md`](friday.md) now opens with the five minutes on one screen:** six rows (time, address, what to do, the figure, what it needs), five things not to do, and the fallback for each branch that has not landed. If you read one thing, read that table.
 - **All six steps of [`friday.md`](friday.md) have an address, a click, a figure and a fallback.** Steps 1, 2 and 6 run on production today. Steps 3, 4 and 5 need three branches landed by window 1: the carbon row, `wip/c820e-decisions` and `wip/c825`. None of them changes a file of the freeze's list (checked again at 10:22 UTC).
 - **What to carry into the room, in one breath:** in step 4 make the record beforehand and do not read out the count; do not set cycles to 0.5; say the two hubs' carbon is about the same, not that West avoids more. In step 5 show the stored second card and type nothing; stay off the fifth card.
-- **30 rows are with the other windows** (19 for window 1, 11 for window 2). Mended so far: none. Worst first, below.
+- **31 rows are with the other windows** (19 for window 1, 12 for window 2). Mended so far: none. Worst first, below. **The newest is the one that matters most tonight: window 2's branch fails one test of the gate (FV12), so step 5 cannot land until one line is added.**
 - **Friday's figures will not move under you (found at 10:31 UTC).** The battery tab's ERCOT months are November 2025 to October 2026 and cannot roll before Friday: ERCOT's ancillary prices end on 30 October under your ruling of 6 November, so November has no row. Steps 1 to 4 stand as written. `friday.md` had warned that the CO2 row could turn to "not held" overnight; for ERCOT it cannot, and that warning is corrected with its time. The other side of it: someone may ask why "the last twelve months" end in October, the page does not say (FW19), and step 1 now has the sentence.
 - **Three of window 2's five stored Research answers were recomputed on the laptop from the live set (read only) and agree to the last digit.** Window 1's new Texas-by-zone file was re-added and is right in every sum. The laptop reports what is right as well as what is not.
 - **One correction of the laptop's own:** from 09:53 to 10:14 `friday.md` advised quoting the half-cycle CO2 figure as proof that a battery can add carbon. That sign comes from the model's day boundary (FW16). The advice is taken out.
@@ -74,6 +74,10 @@ Each with its count: `difference.md`, section 5.
 ## All 30 rows, worst first for Friday (as of 10:35 UTC; none mended)
 
 One line each; the detail is in the list under this one and in the two windows' files. "W1" is window 1, "W2" window 2.
+
+**First, because step 5 exists on Friday only if it is mended (found at 10:38 UTC, the 31st row):**
+
+0. **FV12 (W2). Window 2's branch does not pass the gate as it stands.** Its new Research page reads a file from the disk and is not listed in the test that lists such files (`test_session5171.py`); the suite fails on that one test. The mend is one line in the test, and the row gives it. Everything else the laptop could run on both windows' branches merged together passed (221 tests in 14 files).
 
 **On the path, and what `friday.md` does about each until it is mended:**
 
