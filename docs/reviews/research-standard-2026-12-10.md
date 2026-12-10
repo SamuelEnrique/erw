@@ -28,6 +28,8 @@ Then three strangers get the sentence alone. One "no" kills it.
 - cut A (one line across, 2019 to now), square and Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x.mp4 and https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_ig.mp4
 - desktop: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-11\diesel_gap\`
 
+**A second film, for West Texas**, one bar a year since 2015: the square passes the check; the Reels shape does not (27% of the frame empty, limit 25%) and is not offered. Square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4
+
 **Next posts, proposed.** Tomorrow: diesel. 15 Dec: West Texas. 18 Dec: the $52 tank for the drive home. 22 Dec: Christmas keeps its evening peak, the sequel to Thanksgiving. 28 Dec: the map. January: no coal unit retired in 2026; Texas on wind and sun one hour in four. Only the first two survived the readers; the rest are marked with what the readers did.
 
 **The map, now against a year ago.** Three measures: what a household pays, by state (my pick: every reader finds their own state, and only two states fell; tested, the outsider stopped to "look for Ohio on the map"); how much electricity each area used; what was built in each state.
@@ -64,12 +66,14 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 - **Cut A, one line across.** Diesel and gasoline since 2019 with the gap shaded, drawn at one speed over 7 seconds; the picture reaches its point only at the end. Square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x.mp4 . Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_ig.mp4
 - Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-11\diesel_gap\` (`diesel_gap_b_x.mp4`, `diesel_gap_b_ig.mp4`, `diesel_gap_x.mp4`, `diesel_gap_ig.mp4`, each with its `_thumb.png`).
 
+**A second film, West Texas.** One bar a year, 2015 to 2026, the days' worth of hours (January to November of each year) with the West hub at or below zero and Houston above. Square, passes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4 . Reels, fails the empty rule and is not offered: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_ig.mp4 . Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`. The bars show what the sentence alone does not: 2022 stood at 38 days too (37.8 against 38.4), and 2025 at 20.
+
 **Proposed next posts.** Each line says what the readers did, so you can weigh it.
 
 | When | Post | Standing |
 |---|---|---|
 | Fri 11 Dec | Diesel costs $1.82 a gallon more than gasoline | Survived. Film built, both shapes |
-| Tue 15 Dec | West Texas: free power for 38 days' worth of hours while Houston paid | Survived as first worded. A mended wording ("power plants were paid nothing, or had to pay") was tested in a third round and did worse: the engineer and the outsider scrolled past. The first sentence stands. Film to build: one bar a year, the days counting |
+| Tue 15 Dec | West Texas: free power for 38 days' worth of hours while Houston paid | Survived as first worded. A mended wording ("power plants were paid nothing, or had to pay") was tested in a third round and did worse: the engineer and the outsider scrolled past. The first sentence stands. Film built, one bar a year: the square passes the check, the Reels shape fails it |
 | Fri 18 Dec, the drive home | A tank costs $52 this Christmas, $8 more than last | Outsider only. A household post; the trade scrolls past. EIA's 14 December week will move the figure |
 | Tue 22 Dec | Thanksgiving moved the peak to late morning. Christmas does not: 7 or 8 pm in seven of eight years | Outsider only, the same pattern as your Thanksgiving post got as a control. The sequel to a post that worked |
 | Mon 28 Dec | **The map**: the US now against a year ago (three choices below) | To build; no map template exists yet |
@@ -82,7 +86,7 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 - B. How much electricity each grid area or state used, against a year ago (43 areas held cleanly, or 51 states; 34 of 43 areas grew, Nevada's and Arizona's largest utilities by 8%). All three readers said no to the sentence: weather is not removed, and "grid area" lost the outsider.
 - C. The new power plants switched on in each state this year, by kind (51 states; 72% of the capacity was solar and batteries). All three readers said no to the sentence, and the table gives one route only.
 
-**For your ruling** (each in full under "For Samuel's ruling"): 1, the kill rule, since it stops your proven posts; 2, the film's title is now the finding itself, against the house rule of a plain title; 3, which cut of the film; 4, whether the diesel post may say why.
+**For your ruling** (each in full under "For Samuel's ruling"): 1, the kill rule, since it stops your proven posts; 2, the film's title is now the finding itself, against the house rule of a plain title; 3, which cut of the film; 4, whether the diesel post may say why; 6, whether the check may leave out the band of a Reels frame that the app covers.
 
 ## The rebuilt film
 
@@ -168,7 +172,40 @@ The Reels film of cut A is the same ten seconds with a second chart under the fi
 - **Cut B, both shapes:** the large number rises and falls before it settles (70 cents, $1.41, 94 cents, $2.02, $1.82). That is the data.
 - **Cut A:** the title gives the finding at frame 0, but the chart reaches it only between 6.5 and 7 seconds, and seconds 4 to 6 are calm. The number wanders for six seconds (30, 64, 29, 96, 74, 59, 52, 95 cents) before it climbs. The "$2" on the axis sits partly under the two lines at the left edge; the grey line's head passes through the words "Regular gasoline" at about one second; "A year ago: +73 cents" stands near December 2025 without a mark on the line.
 - The 4:5 LinkedIn shape was not rendered: the prompt asked for the square and Reels.
-- The template also holds a bar chart (one bar a year). It is written and has not been rendered or checked.
+
+## A second film: West Texas
+
+Not asked for; built because the second survivor had a chart idea the template's bar form could test, and because a film that fails the check is worth seeing once.
+
+- Figures and spec: `docs/research/motion/posts/2026-12-15/scripts/build_west_texas.py` reads `ercot_all_hub_prices_history` (ERCOT NP6-785-ER, real-time settlement point prices, 15 minutes), counts the quarter-hours of 1 January to 30 November of each year with the West hub at or below zero and the Houston hub above zero, and stops unless every year matches the counts this session reached first by awk on the raw rows. The yearly table is `docs/research/motion/posts/2026-12-15/data/west_texas_split_hours.csv`.
+- Films: `docs/research/motion/posts/2026-12-15/west_texas/` on the branch; desktop `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`.
+
+| Year, January to November | Hours with West at or below zero and Houston above | Days' worth | All hours with West at or below zero, days' worth |
+|---|---|---|---|
+| 2015 | 66.75 | 2.8 | 5.3 |
+| 2016 | 150.25 | 6.3 | 12.5 |
+| 2017 | 330.00 | 13.8 | 15.6 |
+| 2018 | 423.50 | 17.6 | 19.0 |
+| 2019 | 292.25 | 12.2 | 13.7 |
+| 2020 | 543.75 | 22.7 | 25.9 |
+| 2021 | 520.50 | 21.7 | 27.7 |
+| 2022 | 908.00 | 37.8 | 40.7 |
+| 2023 | 587.25 | 24.5 | 29.1 |
+| 2024 | 742.50 | 30.9 | 36.7 |
+| 2025 | 473.50 | 19.7 | 25.8 |
+| 2026 | 921.75 | 38.4 | 43.0 |
+
+Three routes agree on 2022, 2025 and 2026 (the answering subagent's two and this session's awk); the other years stand on this session's awk and the script's own count, which is a second reading of the same rows in another language. 2026 is the highest of the twelve years, by a hair over 2022: "a return to 2022, twice last year" is the honest reading, and the film's bars say it.
+
+```
+PASS west_texas_x.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 18%
+FAIL west_texas_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 27%  front load 13%
+     empty: 27% of the final frame is empty (limit 25%)
+```
+
+With the bottom tenth of the Reels frame left out (`--safe-bottom 0.1`, the band the app's caption covers) the same film reads 19% empty and passes. As the rule is written it fails, and it is not offered for Reels (ruling 6).
+
+Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title says the finding, a large "3 days" stands beside "of hours when West Texas power cost nothing or less, and Houston's did not" and "January to November 2015", and the axis (0 to 40, the years 2015 to 2026 with 2026 in red) holds one low bar. Then a bar rises every six tenths of a second with its figure above it and the large number follows: 6, 14 (0.9 s), 18 (1.8 s), 12 (2.7 s), 23, 22 (3.6 s), 38 for 2022 (4.5 s), 24, 31 (5.4 s), 20 (6.3 s). At 7.2 the last bar is up, in red, marked "38 days", and the large number is red too. At 8.1 the source fades in; 9.0 and 9.9 hold. What a stranger may miss: that "days" means days' worth of hours and not calendar days (the words beside the number say it, in small type), and why Houston "still paid".
 
 ## Last night's fourteen films through the check
 
@@ -298,6 +335,8 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 4. **Why diesel.** Two of three readers asked why. The warehouse holds the prices and not the cause. A sentence on the cause needs a source of its own (EIA's weekly commentary is the place to look), read by a person or a later session, with its address and date. Until then the post says what the chart says.
 5. **The words for West Texas.** "Wholesale market" lost half the outsider, and the one mend tried did worse (third round). The sentence stands as first worded. If you want it plainer, the next wording to test keeps "free or below zero" and adds only who is paid that price, without "had to pay".
 
+6. **Reels and the app's band.** A Reels frame leaves its bottom tenth clear for the app's caption, so the quarter that may be empty is in effect a sixth of what is left. The two diesel films pass on the whole frame. The West Texas film fails at 27% and would pass at 19% with the band left out. The check has the option (`--safe-bottom`) and prints both figures; whether a film may be offered on it is yours to say. Until then the whole frame is judged.
+
 ## What was not done, and what to be careful with
 
 - **Rule 8, said plainly.** A push of documents to `main` starts a deployment of the site, and this session's first two pushes (19:56 and 20:00 UTC) went without a snapshot before and after. Checked afterwards: window 2's snapshot of 19:34 UTC, taken before both, against this session's of 20:31 UTC, taken after both: 29 pages, 0 differences. From the third push on, each has its own before and after; the comparisons are listed under "Snapshots" at the end of this section.
@@ -307,7 +346,7 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 - The PJM household price candidate (D2) leans on `pjm_rpm_capacity_prices`, whose license is internal, and on eight states chosen by the answering subagent; it could not be posted as it stands even had it survived.
 - "Texas solar ahead of California" leaves out rooftop solar; with it California leads.
 - Weather is not removed from any demand figure.
-- West Texas: the hours for 2022 and 2025 come from the answering subagent's two routes; this session checked 2026 by a third route and not the earlier years. Check them before a film shows them.
+- West Texas: every year from 2015 was counted by this session from the raw rows (the table under "A second film"); 2022, 2025 and 2026 agree with the answering subagent's two routes.
 - One note for the data chain, found in passing: `coverage.csv` says `eia_fuel_spot_prices` runs to 8 December, and the file on the machine ends on 1 December.
 - Windows 1 and 2 were not touched: nothing under `warehouse/analysis/research/` or `warehouse/thesis/` was read for writing or changed, and nothing was written in the main checkout or in `erw-w2`.
 - Only documents went to `main` (this page and the standard, `docs/methods/research_editor.md`); code, films and specs are on `wip/c850-research-standard` only. Nothing was landed on the site.
@@ -318,6 +357,7 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 |---|---|---|---|
 | 1 and 2: the questions; the standard (19:56 and 20:00 UTC) | none taken; window 2's `c845-a-after`, 19:34 UTC, stands in | `c850-page-before`, 20:31 UTC | 0 on 29 pages |
 | 3: this page and the standard's notes (3c4c52f21, 20:33 UTC; deployment created 20:36:46) | `c850-page-before`, 20:31 UTC | `c850-page-after2`, 20:41 UTC (a first one at 20:37 was too soon after the deployment began and was retaken) | 0 on 29 pages |
+| 4: the page with the second cut and the third round (395e2337c, 20:49 UTC; deployment created 20:53:08) | `c850-p4-before`, 20:48 UTC | `c850-p4-after2`, 20:57 UTC (a first one at 20:53 was too soon and was retaken) | 0 on 29 pages |
 
 The comparison for the newest push of this page is in the last commit message of `wip/c850-research-standard`: a page cannot hold the result of its own push.
 
