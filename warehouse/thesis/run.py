@@ -80,6 +80,7 @@ pg = _load("erw_thesis_pages", os.path.join(HERE, "pages.py"))      # session 14
 es = _load("erw_thesis_store", os.path.join(HERE, "store.py"))      # session 147: where the evidence store is kept
 pv = _load("erw_thesis_providers", os.path.join(HERE, "providers.py"))   # session 150: the data providers of the fetch stage
 sr = _load("erw_thesis_series", os.path.join(HERE, "series.py"))     # session 169: the real series a trend is drawn with
+ev = _load("erw_thesis_events", os.path.join(HERE, "events.py"))     # chain 845: the year's events, found before the writer
 import iso_prices as ip  # noqa: E402
 
 TABLE_DIR = None                # --in-dir: read the warehouse's tables from another folder (a working copy has few of them)
@@ -1325,8 +1326,9 @@ def asked_back(notes, what):
         raise RuntimeError(f"{what}: the research asked a question instead of answering ({m.group(0)!r}); no report is written from it")
 
 
-def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=()):
-    """The run since session 169. Returns (report, pitchbook_request, key, state)."""
+def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=(), events_from=None):
+    """The run since session 169. Returns (report, pitchbook_request, key, state). Chain 845: events_from names the
+    events store of the niche (events.py): its events, each read on a primary page, head the notes."""
     log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
         f"writer {r.model}, small model {SMALL}; stop at USD {r.max_usd:.2f}")
     sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
@@ -1360,6 +1362,17 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                            for i, e in enumerate(near, 1))
     today = dt.date.today()
     since = today - dt.timedelta(days=365)
+    # chain 845 (the eighteen verdicts of 10 December: the events of the year a principal opens the report for were
+    # missing): the events the stage before the writer found, each read on a primary page and kept in the niche's store
+    # with its date, its address and the passage, are sources of this run and head the notes both structure calls read
+    offered, block = [], ""
+    if events_from:
+        ev_store = ev.load_store(events_from)
+        offered = ev.register(r, ev_store, today)
+        block = ev.notes_block(offered, ev_store)
+        log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
+            f"store {os.path.relpath(events_from, ROOT) if os.path.isabs(events_from) else events_from}")
+    r.year_events = offered
     if research_from:
         # session 14500: the report is written from the research earlier runs of this niche kept (pooled_research), and
         # one short pass of searches looks only for what that research lacks; no search is paid for twice
@@ -1367,7 +1380,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw, "research_from": kept_runs}
         r.guard("market research gaps")
         notes3 = r.research("research: what the kept research lacks", sysm,
-                            MARKET_RESEARCH_GAPS.format(today=day_words(today.isoformat()), notes=notes), 6, erw_tools=False, model=SMALL)
+                            MARKET_RESEARCH_GAPS.format(today=day_words(today.isoformat()), notes=(block + "\n\n" + notes) if block else notes), 6, erw_tools=False, model=SMALL)
         notes = (f"Newest pass ({day_words(today.isoformat())}; where it and an older passage differ on one fact, this pass stands):\n" + notes3
                  + "\n\n" + notes)
         r.partial["notes"] = notes
@@ -1391,6 +1404,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
                             8, erw_tools=False, model=SMALL)
         notes = notes + "\n\nSecond pass (companies, the last twelve months, open questions):\n" + notes2
         r.partial["notes"] = notes
+    if block:
+        notes = block + "\n\n" + notes
+        r.partial["notes"] = notes
     # chain 805: the series the warehouse holds that share words with the niche and the notes, offered before the trends
     # are written, so that a trend is one a real series can draw where the notes support it (the run of 4 December 2026
     # at 09:23 UTC drew none of its five: they were market-report shares no public series measures)
@@ -1408,7 +1424,13 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "or its largest round, a federal loan or award, a licence or permit, a construction start, a first operation, a supply or "
         "offtake agreement with a named buyer (the buyer, the MW and the plant), spread across the whole span, not the latest "
         "months alone (chain 825: the verdicts on run 1a6cba missed agreements of January and September); when the notes "
-        "hold more than ten, the larger and the later stand. An out-of-scope line names a neighbouring subject and why it is left "
+        "hold more than ten, the larger and the later stand. "
+        # chain 845: the stage before the writer found the year's events on primary pages and ranked them
+        + ("The notes open with \"The year's events\": take timing's changed from that list first, every line of rank 1, then "
+           "the lines of rank 2, each as the line's own sentence with its date and its sources as the list gives them, before "
+           "any other event of the notes; with that list the most is twelve events, not ten, and a line of rank 1 is never "
+           "left out for a later event of lower rank. " if block else "")
+        + "An out-of-scope line names a neighbouring subject and why it is left "
         "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
         + NEUTRAL + HOUSE
@@ -1455,6 +1477,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "or round that one named recipient received: never a program, an appropriation, a funding opportunity or a group "
         "of applicants; investors names who pays (for a federal award, the agency); and each award of a set is its own "
         "row. A company's latest round and its capital row say the same thing (the same date, amount and lead investors). "
+        + ("Every loan, guarantee, award, round or project financing among the lines of \"The year's events\" that heads the "
+           "notes, to one named recipient in scope, is a capital row with that line's date, amount and sources; and a company "
+           "such a line names as acting in the niche has a row among the companies. " if block else "") +
         "Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: every company the notes name as active in the "
         "niche, the established ones and the newer ones, and never fewer private venture-backed companies than the notes "
@@ -1650,6 +1675,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
              "searches": r.searches, "sources": r.sources, "erw": r.erw, "notes": notes, "m1": m1, "m2": m2, "picks": picks, "pulls": pulls,
              "series_requests": count.n, "write": w, "policy": chosen, "company_search": COMPANY_SEARCH,
              "scope_check": getattr(r, "scope_record", None) or {}}
+    if events_from:      # chain 845: the events offered, by this run's own source ids, for a later assembly with no model
+        state["year_events"], state["events_from"] = offered, str(events_from)
     if research_from:
         state["research_from"] = report["research_from"] = r.partial.get("research_from") or []
     return report, request, key, state
@@ -3086,7 +3113,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])
                                 and (not re.search(r"\d", e.get("text", "")) or any(tb.established((by_src.get(i) or {}).get("url")) for i in keep(e["sources"])))]),
-              "changed": changed[:10]}
+              # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank)
+              "changed": ev.keep_first_rank(changed, r.year_events, 12) if getattr(r, "year_events", None) else changed[:10]}
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
             and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):
         log(f"    timing: its line's figures stand on no page a reader knows; not written: {timing['text']['text'][:100]!r}")
@@ -3094,7 +3122,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     if not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed:
         # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
         # cut, is the latest dated event of the twelve months, with its date
-        e = changed[0]
+        e = (timing["changed"] or changed)[0]
         timing["text"] = {"text": f"The latest event, in {iso_in_words(e['date'])}: {e['text']['text'][:1].lower() + e['text']['text'][1:]}"
                           if not re.match(r"[A-Z][a-z]+ [A-Z]", e["text"]["text"]) else f"The latest event, in {iso_in_words(e['date'])}: {e['text']['text']}",
                           "sources": e["text"]["sources"]}
@@ -3547,7 +3575,8 @@ def one(conn, run_id, niche, stage, geography, args, log):
         if market:          # session 169: the market research; no company search, no tie checks, no page fetch
             report, request, key, state = execute_market(r, run_id, niche, stage, geography, log,
                                                          series_count=sr.Count(getattr(args, "series_count_file", None), getattr(args, "series_cap", None) or sr.MAX_REQUESTS_RUN),
-                                                         raw_dir=getattr(args, "raw_dir", None), research_from=pooled)
+                                                         raw_dir=getattr(args, "raw_dir", None), research_from=pooled,
+                                                         events_from=getattr(args, "events_from", None))
         else:
             report, request, key, state = execute(r, run_id, niche, stage, geography, log, searches=args.searches, landscape_from=landscape_from, retrend=args.retrend, landscape_only=args.landscape_only,
                                                   evidence_path=handle, fetch=fetch)
@@ -3618,6 +3647,7 @@ def assemble_again(path, log, repull=False):
     r = tb.Researcher.__new__(tb.Researcher)
     r.sources, r.erw, r.log = st["sources"], st["erw"], log
     r.scope_record = st.get("scope_check") or {}      # chain 825: the scope check's answers, used again with no model
+    r.year_events = st.get("year_events") or []       # chain 845: the events the run's list was ranked by
     gone = [k for k, x in r.sources.items() if tb.blocked_host(x.get("url"))]
     if gone:      # a page put on the blocked list since the run is not read: its rows are read in the run's other pages
         log(f"  {len(gone)} of the run's sources are on the blocked list today and are not read: {', '.join(sorted({tb.blocked_host(r.sources[k].get('url')) for k in gone}))}")
@@ -3698,6 +3728,8 @@ def main(argv=None):
     ap.add_argument("--series-count-file", help="session 169: a file holding the series requests a session has made, raised by this run")
     ap.add_argument("--research-from", nargs="+", metavar="STATE.json",
                     help="session 14500: write the report from the research these saved runs of the niche kept, and search only for what it lacks")
+    ap.add_argument("--events-from", metavar="EVENTS.json",
+                    help="chain 845: the niche's events store (warehouse/thesis/events.py): its events, each read on a primary page, head the notes")
     ap.add_argument("--assemble-from", metavar="STATE.json",
                     help="session 14500: assemble a saved run's report again by this checkout's checks (no model call); with --store it is kept as a new run")
     ap.add_argument("--repull", action="store_true", help="chain 825: with --assemble-from, read each drawn warehouse series again from its table (or THESIS_TABLE_OVER)")

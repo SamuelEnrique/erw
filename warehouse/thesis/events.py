@@ -1,0 +1,602 @@
+"""Thesis Builder: the year's events, a stage before the writer (chain 845, session 16000, 10 December 2026).
+
+Energy Research Warehouse (ERW). Eighteen verdicts of 10 December said the same thing of three reports: every figure
+matched its table, and the events of the year a principal opens the report for were missing (docs/state/c845/
+missing_year.md: 39 leads, four causes). The search never asked for an event by its kind, the outcome of a filing or a
+pause was not followed, the list kept the newest ten and not the ones that matter, and an event stood in one section
+and not in another.
+
+This stage finds the year's events before anything is written:
+
+  1. one search pass asks for the niche's events of the last twelve months kind by kind (agreements with a named
+     buyer, loans and awards, rounds and project finance, listings and mergers, orders of a regulator or a governor,
+     laws, tax guidance and tariffs, market designs gone live, first operations and failures), and of each what became
+     of it;
+  2. the events are listed (one call), and each is kept only when a PRIMARY page the run read holds it: the company's
+     own release, an agency's, a regulator's or a grid operator's own page, an SEC filing, or the established trade
+     and business press (primary_kind); its date must be written on that page and its figures in the passage cited;
+  3. each kept event is stored with its date, the page's address and the passage (the events store, one JSON file a
+     niche), so that a later run reads it again without paying for the search;
+  4. a fresh reader, given only the niche and the list, says what a principal would expect and does not find. What it
+     names is a LEAD, not a fact: a model's memory of the year is only a list of things to search for. Each lead is
+     searched, and an event enters the store only from a page read, by the same rule as step 2.
+
+The writer's run reads the store (run.py --events-from): the events reach the notes both structure calls read, and
+the list of the last twelve months keeps the first rank before the newest (keep_first_rank).
+
+No PitchBook figure is asked for, read or stored: the search's blocked hosts are build.SEARCH_BLOCKED, as everywhere.
+
+Usage:
+  python warehouse/thesis/events.py --niche "..." --geography US --store-dir <dir> [--names STATE.json] [--max-usd 0.8]
+  python warehouse/thesis/events.py --niche "..." --geography US --store-dir <dir> --no-search     (completeness only)
+"""
+
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, HERE)
+
+
+def _load(name, path):
+    """A neighbouring module by its path, under the name run.py loads it by (one copy of build.py in a process)."""
+    import importlib.util
+    if name in sys.modules:
+        return sys.modules[name]
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+tb = _load("erw_thesis_build", os.path.join(HERE, "build.py"))
+
+SMALL = "claude-haiku-4-5"
+VERSION = 1
+KINDS = ("agreement with a buyer or a supplier", "loan, guarantee, award or programme", "private round or project finance",
+         "listing or filing to list", "acquisition or merger", "order or decision of a regulator, a commission, a governor or a court",
+         "law, tax guidance or tariff", "market design or grid operator's rule", "licence or permit",
+         "construction, first operation or restart step", "failure, fire or closure", "record or published count", "other")
+
+# The trade press the stage counts beside build.ESTABLISHED (the pages a reader knows, session 14500). These six are
+# the titles the readers of 10 December themselves read the storage, Texas and nuclear events on; each reports with its
+# own byline and names its source. A law firm's note, a tracker, a newsletter of other pages and a list of companies
+# are not primary whoever writes them.
+PRESS_ADDED = {"energy-storage.news", "pv-magazine-usa.com", "pv-magazine.com", "rtoinsider.com", "texastribune.org", "nucnet.org"}
+# grid operators and the reliability body: their own releases, notices and published counts
+OPERATORS = {"ercot.com", "caiso.com", "pjm.com", "misoenergy.org", "nyiso.com", "iso-ne.com", "spp.org", "nerc.com", "westerneim.com"}
+_HOST_LABELS = {"www", "www2", "investor", "investors", "ir", "news", "newsroom", "about", "media", "corporate", "press", "blog", "blogs",
+                "com", "org", "net", "co", "io", "us", "inc", "energy", "ai"}
+_GENERIC = {"energy", "power", "corp", "corporation", "company", "holdings", "group", "inc", "llc", "the", "and", "department", "commission",
+            "nuclear", "electric", "resources", "partners", "capital", "systems", "technologies", "solutions", "industries", "international",
+            "global", "united", "states", "national", "american", "generation", "clean", "center", "centre", "project", "plant", "services",
+            "ventures", "storage", "grid", "data", "office", "federal", "state", "public", "utility", "utilities", "regulatory", "governor",
+            "texas", "california", "station", "unit", "units", "with", "from", "infrastructure", "management", "investment", "investments",
+            "financing", "security", "treasury", "internal", "revenue", "service", "council", "reliability", "operator", "independent", "system"}
+_SUFFIX = r"(?:energy|power|corp|inc|group|co|company|holdings|international|nuclear|solar|electric|storage|global|usa|us|ai|hq|llc|plc|technologies|tech)*"
+
+
+def host_of(url):
+    try:
+        return (urllib.parse.urlsplit(url or "").hostname or "").lower()
+    except ValueError:
+        return ""
+
+
+def party_keys(parties):
+    """The words of the parties' names a company's own host would carry (four letters or more, no general word)."""
+    return [w for w in dict.fromkeys(re.findall(r"[a-z0-9]{4,}", (parties or "").lower())) if w not in _GENERIC]
+
+
+def primary_kind(url, parties=""):
+    """What kind of primary page an address is, or "" when it is none: "SEC filing", "agency or regulator" (a .gov or
+    .mil host, a state's own host), "grid operator", "company release" (a newswire, or a host that carries a party's
+    name: constellationenergy.com for Constellation, investor.vistracorp.com for Vistra), "trade or business press"
+    (build.ESTABLISHED and PRESS_ADDED). A blocked host (a licensed database, a report mill) is never primary."""
+    host = host_of(url)
+    if not host or tb.blocked_host(url):
+        return ""
+    if host == "sec.gov" or host.endswith(".sec.gov"):
+        return "SEC filing"
+    if host.endswith(".gov") or host.endswith(".mil") or re.search(r"\.state\.[a-z]{2}\.us$", host):
+        return "agency or regulator"
+    if any(host == h or host.endswith("." + h) for h in OPERATORS):
+        return "grid operator"
+    if any(host == h or host.endswith("." + h) for h in tb.NEWSWIRES):
+        return "company release"
+    labels = [x.replace("-", "") for x in host.split(".") if x not in _HOST_LABELS]
+    for k in party_keys(parties):
+        for lab in labels:
+            if re.fullmatch(re.escape(k) + _SUFFIX, lab) or (len(k) >= 6 and lab.endswith(k)):
+                return "company release"
+    if any(host == h or host.endswith("." + h) for h in (tb.ESTABLISHED | PRESS_ADDED)):
+        return "trade or business press"
+    return ""
+
+
+_MONTH_NO = {m.lower(): i for i, m in enumerate(tb.MONTHS, 1)}
+_MONTH_NO.update({m[:3].lower(): i for i, m in enumerate(tb.MONTHS, 1)})
+_MONTH_NO["sept"] = 9
+
+
+def page_day(age):
+    """The day a page carries, as YYYY-MM-DD, from the search's own words ("October 6, 2026", "6 October 2026",
+    "2026-10-06"); "" when it gives none."""
+    t = (age or "").strip()
+    m = re.search(r"\b(\d{4})-(\d{2})-(\d{2})\b", t)
+    if m:
+        return m.group(0)
+    m = re.search(r"\b([A-Za-z]{3,9})\.? (\d{1,2}), (\d{4})\b", t)
+    if m and m.group(1).lower() in _MONTH_NO:
+        return f"{m.group(3)}-{_MONTH_NO[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+    m = re.search(r"\b(\d{1,2}) ([A-Za-z]{3,9})\.? (\d{4})\b", t)
+    if m and m.group(2).lower() in _MONTH_NO:
+        return f"{m.group(3)}-{_MONTH_NO[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    return ""
+
+
+def date_checked(date, texts, page_ages=()):
+    """A date (YYYY-MM-DD or YYYY-MM) at the precision a cited page writes it: the day when a passage writes that day
+    or the page itself carries it, else the month when a passage writes the month and year or the page is of that
+    month, else "": a date no page holds is no date."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-(\d{2}))?", (date or "").strip())
+    if not m or not 1 <= int(m.group(2)) <= 12:
+        return ""
+    y, mo, d = m.groups()
+    pool = tb._norm(" ".join(t for t in texts if t))
+    days = [page_day(a) for a in page_ages]
+    if d and (any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]) or f"{y}-{mo}-{d}" in days):
+        return f"{y}-{mo}-{d}"
+    if any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}")) or any(x.startswith(f"{y}-{mo}") for x in days):
+        return f"{y}-{mo}"
+    name = tb.MONTHS[int(mo) - 1]
+    if re.search(rf"\b{name[:3]}[a-z]*\.? \d{{1,2}}(?:st|nd|rd|th)?,? {y}\b|\b\d{{1,2}}(?:st|nd|rd|th)? {name[:3]}[a-z]*\.?,? {y}\b", " ".join(t for t in texts if t), re.I):
+        return f"{y}-{mo}"
+    return ""
+
+
+_NUM = re.compile(r"(?<![A-Za-z\d.,])\d[\d,]*(?:\.\d+)?")
+_WORD_NUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10",
+             "eleven": "11", "twelve": "12", "fifteen": "15", "twenty": "20"}
+
+
+def _numbers(text):
+    out = set()
+    for m in _NUM.finditer(text or ""):
+        v = m.group(0).replace(",", "").rstrip(".")
+        out.add(v)
+        if "." in v:
+            out.add(v.rstrip("0").rstrip("."))
+    for w, v in _WORD_NUM.items():
+        if re.search(rf"\b{w}\b", text or "", re.I):
+            out.add(v)
+    return out
+
+
+def figures_missing(what, texts):
+    """The figures of an event's sentence that no cited passage holds (a sentence with none of them missing may be
+    written). A figure is compared as a number: "1,460,005" and "1460005" are one."""
+    pool = _numbers(" ".join(t for t in texts if t))
+    return sorted(v for v in _numbers(what) if v not in pool)
+
+
+def in_span(date, today, days=365):
+    """Is a date (YYYY-MM or YYYY-MM-DD) inside the twelve months that end today (from the first of the month a year back)?"""
+    m = re.fullmatch(r"(\d{4})-(\d{2})(?:-(\d{2}))?", (date or "").strip())
+    if not m:
+        return False
+    try:
+        day = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3) or 1))
+    except ValueError:
+        return False
+    since = today - dt.timedelta(days=days)
+    return dt.date(since.year, since.month, 1) <= day <= today
+
+
+# ---------------------------------------------------------------------------------------------
+# the store: one JSON file a niche, each event with its date, its pages' addresses and the passages
+# ---------------------------------------------------------------------------------------------
+
+def slug_of(niche, geography=""):
+    return re.sub(r"[^a-z0-9]+", "-", f"{niche} {geography}".lower()).strip("-")[:70]
+
+
+def store_path(store_dir, niche, geography=""):
+    return os.path.join(store_dir, f"events_{slug_of(niche, geography)}.json")
+
+
+def load_store(path, niche="", geography=""):
+    if path and os.path.exists(path):
+        st = json.load(open(path, encoding="utf-8"))
+        if st.get("version") != VERSION:
+            raise RuntimeError(f"the events store {path} is of version {st.get('version')}, this code reads {VERSION}")
+        return st
+    return {"version": VERSION, "niche": niche, "geography": geography, "events": [], "leads": [], "left_out": [], "passes": []}
+
+
+def save_store(path, store):
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+    tmp = path + ".tmp"
+    json.dump(store, open(tmp, "w", encoding="utf-8"), indent=1, default=str)
+    os.replace(tmp, path)
+
+
+def _key(e):
+    return (e["date"][:7], re.sub(r"[^a-z0-9]+", " ", e["what"].lower())[:60])
+
+
+def same_event(a, b):
+    """Two stored lines of one event: the same month and a page in common, or the same month and the same opening words."""
+    if a["date"][:7] != b["date"][:7]:
+        return False
+    if {s["url"] for s in a["sources"]} & {s["url"] for s in b["sources"]} and a["kind"] == b["kind"]:
+        pa, pb = set(party_keys(a.get("parties", ""))), set(party_keys(b.get("parties", "")))
+        if not pa or not pb or pa & pb:
+            return True
+    return _key(a) == _key(b)
+
+
+def add_event(store, e):
+    """Add an event, or its pages to the line already held. Returns True when it is new."""
+    for old in store["events"]:
+        if same_event(old, e):
+            have = {s["url"] for s in old["sources"]}
+            old["sources"] += [s for s in e["sources"] if s["url"] not in have]
+            old["rank"] = min(int(old.get("rank") or 3), int(e.get("rank") or 3))
+            if len(e["date"]) > len(old["date"]):
+                old["date"] = e["date"]
+            return False
+    store["events"].append(e)
+    return True
+
+
+def checked_events(r, rows, today, log, found_by, run_day):
+    """The listed events that stand: each cites a known source, at least one of them primary; its date is written on a
+    primary page it cites, inside the twelve months; every figure of its sentence is in a passage of those pages.
+    Returns (kept, left_out): the kept as stored lines, the left out with the reason, for the log and the store."""
+    by_id = {s["id"]: s for s in r.sources.values()}
+    kept, out = [], []
+    for row in rows:
+        what = re.sub(r"\s+", " ", str(row.get("what") or "")).strip()
+        date = str(row.get("date") or "").strip()
+        parties = str(row.get("parties") or "")
+        srcs = [by_id[i] for i in dict.fromkeys(row.get("sources") or []) if i in by_id]
+        prim = [(s, primary_kind(s["url"], parties)) for s in srcs]
+        prim = [(s, k) for s, k in prim if k]
+
+        def no(reason):
+            out.append({"date": date, "what": what, "reason": reason, "pages": [s["url"] for s in srcs][:4], "found_by": found_by, "day": run_day})
+            log(f"    event left out ({reason}): {date} {what[:110]!r}")
+        if not what or len(what.split()) < 5:
+            continue
+        if not srcs:
+            no("it cites no page the run read")
+            continue
+        if not prim:
+            no("no primary page among " + ", ".join(sorted({host_of(s["url"]) for s in srcs})[:4]))
+            continue
+        texts = [t for s, _ in prim for t in (s.get("cited") or []) + [s.get("title") or ""]]
+        got = date_checked(date, texts, [s.get("page_age") or "" for s, _ in prim])
+        if not got:
+            no(f"its date {date!r} is written on no primary page it cites")
+            continue
+        if not in_span(got, today):
+            no(f"its date {got} is outside the twelve months")
+            continue
+        miss = figures_missing(what, texts)
+        if miss:
+            no("a figure no cited passage holds: " + ", ".join(miss[:4]))
+            continue
+        kind = row.get("kind") if row.get("kind") in KINDS else "other"
+        rank = row.get("rank") if row.get("rank") in (1, 2, 3) else 3
+        kept.append({"date": got, "what": what if what.endswith(".") else what + ".", "kind": kind, "rank": rank, "parties": parties,
+                     "sources": [{"url": s["url"], "title": s.get("title") or "", "page_age": s.get("page_age") or "", "passages": list(s.get("cited") or []),
+                                  "retrieved": s.get("retrieved") or run_day, "primary": k} for s, k in prim],
+                     "found_by": found_by, "lead": str(row.get("lead_text") or ""), "day": run_day})
+    return kept, out
+
+
+# ---------------------------------------------------------------------------------------------
+# the prompts
+# ---------------------------------------------------------------------------------------------
+
+PRIMARY_PAGES = (
+    "Read primary pages only: the company's own release (its newsroom or investor pages, or its release on a newswire), "
+    "the agency's, the regulator's, the governor's or the grid operator's own page, docket or notice, an SEC filing, the "
+    "law's own text, or the established trade and business press that reports with its own byline (Reuters, Bloomberg, "
+    "Utility Dive, ANS Nuclear Newswire, World Nuclear News, POWER, E&E News, Canary Media, Latitude Media, Heatmap, "
+    "Data Center Dynamics, Energy-Storage.news, pv magazine USA, RTO Insider, The Texas Tribune, Axios, TechCrunch, S&P "
+    "Global). Never a blog, a law firm's note, a tracker, a database of companies or deals, a newsletter or a page that "
+    "sums up other pages: when only such a page gives an event, search again for the page it came from, and when you "
+    "find none, leave the event out. ")
+
+SYSTEM = (
+    "You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
+    "Geography: {geography}. Rules: state facts with their dates and numbers exactly as the page gives them, and cite the "
+    "page. Never invent a company, a number, a date, a round or an investor, and never write from memory what you did not "
+    "read on a page in this session. No one reads your reply before the report is built and no one can answer a "
+    "question: never ask one or wait for one. The report is neutral: never say what to invest in or which company or "
+    "approach is better.")
+
+EVENTS_SEARCH = (
+    "Today is {today}. You look for one thing only: the dated events of this niche from {since} to today that a principal "
+    "at a venture fund expects to find in a market report on it. Search kind by kind, and across the whole twelve months, "
+    "the first months as well as the latest weeks:\n"
+    "(1) supply or offtake agreements with a named buyer: the buyer, the seller, the plant or project, the MW, the term;\n"
+    "(2) federal and state loans, guarantees and awards, and a programme an agency opened: the agency, the recipient, the "
+    "amount, and whether it is a conditional commitment or closed;\n"
+    "(3) the largest private funding rounds and project financings in each part of the niche: the company, the round's "
+    "name, the amount, the lead investor;\n"
+    "(4) a filing to list on an exchange and what became of it (listed, postponed, withdrawn); an acquisition or a merger "
+    "of a company in the niche;\n"
+    "(5) an order or a decision of a regulator, a commission, a governor or a court that opened, paused, froze or lifted "
+    "approvals, permits or connections in the niche, and whether it is still in force today;\n"
+    "(6) a law signed, a tax credit's guidance issued, a tariff that took effect: what its text provides for the niche;\n"
+    "(7) a grid operator's market design or rule that went live and changes how the niche is paid or connected, and a "
+    "record or a count the operator or an agency published;\n"
+    "(8) a first operation, a construction start, a step of a restart, a failure, a fire, a closure.\n"
+    "Of each event that was a filing, a pause, a plan or a conditional commitment, find what became of it, with that date. "
+    + PRIMARY_PAGES +
+    "Write one short passage for each event: its day (its month when the page gives no day), who did what, and its "
+    "figures exactly as the page gives them; quote the page's own sentence that holds the date and the figures. Write "
+    "nothing about an event you did not read on a page, and nothing about what a page does not say.{names}")
+
+LEADS_SEARCH = (
+    "Today is {today}. Below are leads: a reader's expectations of events of this niche since {since}. A lead is not a "
+    "fact: the event may not have happened, and its date, parties and figures may be wrong. With web search, look each "
+    "one up, the first leads first; one search can serve two leads. For each lead a primary page confirms, write "
+    "\"Lead N:\" and one short passage: its day (its month when the page gives no day), who did what, and the figures "
+    "exactly as the page gives them, quoting the page's own sentence that holds the date and the figures; where the page "
+    "differs from the lead, the page stands. For a lead no page confirms, write \"Lead N: not found.\" and nothing more "
+    "about it. " + PRIMARY_PAGES + "Write nothing you did not read on a page.\n\nThe leads:\n{leads}")
+
+LIST_SYSTEM = (
+    "You turn research notes into a list of dated events, as JSON. Use only events the notes state and cite: each event "
+    "carries the ids of the sources (S#) its passage cites, and only ids that support it. Never add an event, a date or a "
+    "figure from your own memory.")
+
+LIST_TASK = (
+    "List every dated event of the niche \"{niche}\" ({geography}) that the notes hold from {since} to {today}. For each: "
+    "date, as YYYY-MM-DD when a cited passage or its page gives the day, else YYYY-MM; what, one sentence of at most "
+    "forty words that stands alone: who did what, each party named in full (never \"the company\"), with only the figures "
+    "that stand in the cited passages, copied exactly, and no date in it except, where the notes say what became of the "
+    "event (withdrawn, lifted, closed, still in force), that outcome and its date in words; kind; parties, the "
+    "companies, agencies and plants it names, separated by semicolons; rank, 1 when a principal at a venture fund opens "
+    "the report for it (the year's largest agreements and financings in the niche, the order, law or market rule that "
+    "changed how the niche is paid, permitted or connected), 2 when a principal expects it, 3 when it is minor or local; "
+    "sources, the ids its passage cites; lead, the number of the lead it answers, or 0. Two announcements are two events; "
+    "one event told by two pages is one event citing both. Leave out an event of a neighbouring subject, an event outside "
+    "the geography, an event the notes date by its year alone, and a line the notes mark as not found. Money is written "
+    "as USD before the figure (USD 1.9 billion). No em dashes.")
+
+READER_SYSTEM = (
+    "You are a principal at a climate venture fund. You are handed a niche and the list of dated events that a market "
+    "report on it will carry for the last twelve months, and nothing else. You did not write the list and you owe it "
+    "nothing. Say what you would expect to see in it and do not find.")
+
+READER_TASK = (
+    "Today is {today}. Niche: {niche}. Geography: {geography}. The list ({n} events since {since}):\n{lines}\n\n"
+    "Name what a principal would expect in this list and does not find, the most important first, at most {most}. Think "
+    "through each kind: the largest supply or offtake agreements with named buyers; the largest federal loans and "
+    "awards; the largest private rounds and project financings in each part of the niche; filings to list and what "
+    "became of them; acquisitions; orders and rules of regulators, commissions, governors and grid operators, and "
+    "whether each is still in force; laws, tax guidance and tariffs; market designs gone live; records an operator "
+    "published; first operations, restart steps, failures and closures. For every event in the list that was a filing, "
+    "a pause, a plan or a conditional commitment, ask for its outcome by today unless the list gives it. You may not "
+    "know what happened in the latest months: then name what must have had an outcome by today and should be looked "
+    "up. Each line of yours is a lead for a search and is never printed: expect, what you expect, naming the parties "
+    "where you can; why, one line; search, the web search that would find its primary page (the parties' names, the "
+    "kind of event, the year). Do not repeat an event the list holds, and do not ask for anything that is not a dated "
+    "event (a forecast, a market size, a comparison).")
+
+ROW = tb.obj({"date": tb.S_STR, "what": tb.S_STR, "kind": {"type": "string", "enum": list(KINDS)}, "parties": tb.S_STR,
+              "rank": {"type": "integer", "enum": [1, 2, 3]}, "sources": tb.S_IDS, "lead": {"type": "integer"}})
+SCHEMA_LIST = tb.obj({"events": {"type": "array", "items": ROW}})
+SCHEMA_LEADS = tb.obj({"leads": {"type": "array", "items": tb.obj({"expect": tb.S_STR, "why": tb.S_STR, "search": tb.S_STR})}})
+
+
+def ask_json(r, what, system, user, schema, model=None, max_tokens=8000):
+    """One call that answers JSON in the schema given, charged to the run (the cost ledger records it too)."""
+    m = model or r.model
+    resp = r.client.messages.create(
+        model=m, max_tokens=max_tokens, system=system, messages=[{"role": "user", "content": user}],
+        output_config={**({} if "haiku" in m else {"effort": "medium"}), "format": {"type": "json_schema", "schema": schema}})
+    r.charge(resp, what, model)
+    if resp.stop_reason != "end_turn":
+        raise RuntimeError(f"{what}: stop_reason {resp.stop_reason}")
+    return json.loads(next(b.text for b in resp.content if b.type == "text"))
+
+
+def day_words(day):
+    return f"{day.day} {tb.MONTHS[day.month - 1]} {day.year}"
+
+
+def sources_cited(r, notes, chars=700, spans=8):
+    """The sources the notes cite, each with its address, the day its page carries and the passages cited from it."""
+    ids = set(re.findall(r"\bS\d+\b", notes))
+    out = []
+    for s in r.sources.values():
+        if s["id"] in ids:
+            cited = " | ".join(c[:chars] for c in (s.get("cited") or [])[:spans])
+            out.append(f"{s['id']} | {(s.get('title') or '')[:140]} | {s['url']} | page dated: {s.get('page_age') or 'not given'} | cited: {cited or 'none'}")
+    return "\n".join(out)
+
+
+def list_events(r, niche, geography, notes, today, since, what, leads=None):
+    """The events the notes hold, as rows (one call on the run's model, from the notes and the sources they cite only)."""
+    lead_lines = ("\n\nThe leads the notes answer (a lead is not a fact; only what a cited page states is listed):\n"
+                  + "\n".join(f"Lead {n}: {x['expect']}" for n, x in enumerate(leads, 1))) if leads else ""
+    user = (f"Research notes (bracketed ids are the sources each passage cites):\n{notes}\n\nThe sources cited (id, title, address, the day the page "
+            f"carries, the passages cited from it):\n{sources_cited(r, notes)}{lead_lines}\n\n"
+            + LIST_TASK.format(niche=niche, geography=geography or "any", since=day_words(since), today=day_words(today)))
+    rows = ask_json(r, what, LIST_SYSTEM, user, SCHEMA_LIST, max_tokens=12000).get("events") or []
+    for row in rows:
+        n = row.get("lead") or 0
+        row["lead_text"] = leads[n - 1]["expect"] if leads and 1 <= n <= len(leads) else ""
+    return rows
+
+
+def lines_of(events):
+    """The stored events as the lines a reader is shown: first rank first, then newest first."""
+    order = sorted(events, key=lambda e: (int(e.get("rank") or 3), [-ord(c) for c in e["date"]]))
+    return "\n".join(f"- {e['date']} ({e['kind']}): {e['what']}" for e in order)
+
+
+def build(r, niche, geography, store, log, today=None, searches=12, lead_searches=12, most_leads=12, names="", search=True, rounds=1):
+    """The stage: search the year's events (unless search is False: the store's own list stands), list and check them,
+    then a fresh reader's leads, each searched. The store is changed in place; the caller saves it. Returns a summary."""
+    today = today or dt.date.today()
+    since = today - dt.timedelta(days=365)
+    run_day = today.isoformat()
+    system = SYSTEM.format(niche=niche, geography=geography or "any, US first")
+    summary = {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0}
+    if search:
+        hint = f"\n\nNames an earlier research pass holds, for your searches only (report nothing from this line): {names[:1500]}" if names else ""
+        notes = r.research("events: the year's events, kind by kind", system,
+                           EVENTS_SEARCH.format(today=day_words(today), since=day_words(since), names=hint), searches, erw_tools=False, model=SMALL)
+        rows = list_events(r, niche, geography, notes, today, since, "events: the list")
+        kept, out = checked_events(r, rows, today, log, "search", run_day)
+        new = sum(1 for e in kept if add_event(store, e))
+        store["left_out"] += out
+        summary["new"] += new
+        summary["left_out"] += len(out)
+        log(f"  events, the search: {len(rows)} listed, {len(kept)} stand on a primary page ({new} new to the store), {len(out)} left out")
+    for n_round in range(rounds):
+        if not store["events"]:
+            log("  events: the store holds none; no reader is asked about an empty list")
+            break
+        got = ask_json(r, "events: a fresh reader, what a principal would expect and is missing", READER_SYSTEM,
+                       READER_TASK.format(today=day_words(today), niche=niche, geography=geography or "any", n=len(store["events"]),
+                                          since=day_words(since), lines=lines_of(store["events"]), most=most_leads),
+                       SCHEMA_LEADS, max_tokens=4000)
+        asked = {x["expect"].lower()[:80] for x in store["leads"]}
+        leads = [x for x in (got.get("leads") or []) if x.get("expect") and x["expect"].lower()[:80] not in asked][:most_leads]
+        log(f"  events, the fresh reader (round {n_round + 1}): {len(leads)} leads")
+        if not leads:
+            break
+        lead_lines = "\n".join(f"Lead {n}: {x['expect']} (a search: {x['search']})" for n, x in enumerate(leads, 1))
+        notes = r.research("events: the reader's leads, each looked up", system,
+                           LEADS_SEARCH.format(today=day_words(today), since=day_words(since), leads=lead_lines), lead_searches, erw_tools=False, model=SMALL)
+        rows = list_events(r, niche, geography, notes, today, since, "events: the list from the leads", leads=leads)
+        kept, out = checked_events(r, rows, today, log, "lead", run_day)
+        new = sum(1 for e in kept if add_event(store, e))
+        answered = {e["lead"] for e in kept if e.get("lead")}
+        for x in leads:
+            store["leads"].append({"expect": x["expect"], "why": x.get("why", ""), "search": x.get("search", ""), "found": x["expect"] in answered, "day": run_day})
+        store["left_out"] += out
+        summary["new"] += new
+        summary["left_out"] += len(out)
+        summary["leads"] += len(leads)
+        summary["leads_found"] += len(answered)
+        log(f"  events, the leads: {len(leads)} searched, {len(answered)} answered by a primary page, {len(rows)} events listed, "
+            f"{len(kept)} stand ({new} new), {len(out)} left out")
+    store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls, search=bool(search)))
+    return summary
+
+
+# ---------------------------------------------------------------------------------------------
+# for the writer's run (run.py --events-from)
+# ---------------------------------------------------------------------------------------------
+
+def register(r, store, today=None):
+    """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
+    the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
+    offered: [{date, what, kind, rank, ids}]."""
+    today = today or dt.date.today()
+    out = []
+    for e in store.get("events") or []:
+        if not in_span(e["date"], today):
+            continue
+        ids = []
+        for s in e["sources"]:
+            sid = None
+            for passage in (s.get("passages") or [None]):
+                sid = r.source(s["url"], s.get("title", ""), s.get("page_age", ""), passage)
+            if sid:
+                r.sources[s["url"]]["retrieved"] = s.get("retrieved") or r.sources[s["url"]]["retrieved"]
+                ids.append(sid)
+        if ids:
+            out.append({"date": e["date"], "what": e["what"], "kind": e["kind"], "rank": int(e.get("rank") or 3), "ids": list(dict.fromkeys(ids))})
+    return out
+
+
+def notes_block(offered, store):
+    """The events as the head of the notes both structure calls read."""
+    if not offered:
+        return ""
+    days = sorted({p["day"] for p in store.get("passes") or [] if p.get("day")})
+    order = sorted(offered, key=lambda e: (e["rank"], [-ord(c) for c in e["date"]]))
+    lines = "\n".join(f"- {e['date']} | rank {e['rank']} | {e['kind']} | {e['what']} [{', '.join(e['ids'])}]" for e in order)
+    return (f"The year's events ({len(offered)}, found by the events stage" + (f" on {', '.join(days)}" if days else "") + "). Each line was read on the "
+            "primary page it cites: a company's own release, an agency's, a regulator's or a grid operator's own page, an SEC filing or the established "
+            "press. Rank 1 is what a principal opens the report for. Where a line and a later passage differ on one fact, the line stands:\n" + lines)
+
+
+def keep_first_rank(changed, offered, n=12):
+    """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
+    is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
+    shares a source with it; one the stage did not find ranks between the second and the third. Newest first."""
+    def rank(x):
+        ids = set(x["text"].get("sources") or [])
+        hit = [e["rank"] for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
+        return min(hit) if hit else 2.5
+    order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))[:n]
+    return sorted(order, key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Thesis Builder: the year's events of a niche, from primary pages, kept in a store")
+    ap.add_argument("--niche", required=True)
+    ap.add_argument("--geography", default="")
+    ap.add_argument("--store-dir", required=True)
+    ap.add_argument("--max-usd", type=float, default=0.8)
+    ap.add_argument("--searches", type=int, default=12)
+    ap.add_argument("--lead-searches", type=int, default=12)
+    ap.add_argument("--leads", type=int, default=12, help="the most leads a fresh reader may name in a round")
+    ap.add_argument("--rounds", type=int, default=1, help="rounds of the fresh reader's completeness check")
+    ap.add_argument("--no-search", action="store_true", help="no first search pass: the fresh reader reads the store's own list")
+    ap.add_argument("--names", metavar="STATE.json", help="a saved run of the niche: the companies it names are told to the search, for its queries only")
+    args = ap.parse_args(argv)
+    path = store_path(args.store_dir, args.niche, args.geography)
+    log_path = path[:-5] + ".log"
+
+    def log(line):
+        with open(log_path, "a", encoding="utf-8") as f:
+            f.write(f"{dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} {line}\n")
+    os.makedirs(args.store_dir, exist_ok=True)
+    store = load_store(path, args.niche, args.geography)
+    names = ""
+    if args.names:
+        st = json.load(open(args.names, encoding="utf-8"))
+        names = "; ".join(dict.fromkeys(str(p.get("name") or "") for p in ((st.get("m2") or {}).get("incumbents") or {}).get("players") or [] if p.get("name")))
+    r = tb.Researcher(log, args.max_usd)
+    log(f"events stage: niche {args.niche!r}; geography {args.geography or 'any'}; store {os.path.relpath(path, ROOT)} ({len(store['events'])} events held); "
+        f"writer {r.model}, small model {SMALL}; stop at USD {args.max_usd:.2f}")
+    rc, summary = 0, {}
+    try:
+        summary = build(r, args.niche, args.geography, store, log, searches=args.searches, lead_searches=args.lead_searches, most_leads=args.leads,
+                        names=names, search=not args.no_search, rounds=args.rounds)
+    except tb.Budget as exc:
+        log(f"the stage stopped at its spending limit: {exc}; what was found is kept")
+        store["passes"].append({"day": dt.date.today().isoformat(), "stopped": str(exc)[:200], "usd": round(r.cost, 4), "searches": r.searches, "calls": r.calls})
+        rc = 4
+    finally:
+        save_store(path, store)
+    ranks = [int(e.get("rank") or 3) for e in store["events"]]
+    line = (f"events stage: {len(store['events'])} events in the store (rank 1: {ranks.count(1)}, rank 2: {ranks.count(2)}, rank 3: {ranks.count(3)}); "
+            f"this pass: {summary.get('new', 0)} new, {summary.get('left_out', 0)} left out, {summary.get('leads_found', 0)} of {summary.get('leads', 0)} leads answered; "
+            f"{r.calls} calls, {r.searches} searches, USD {r.cost:.4f}; store {os.path.relpath(path, ROOT)}")
+    log(line)
+    print(line)
+    return rc
+
+
+if __name__ == "__main__":
+    sys.exit(main())

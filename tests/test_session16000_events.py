@@ -1,0 +1,245 @@
+"""Session 16000 (chain 845, part B): Thesis Builder's stage before the writer, the year's events.
+
+Energy Research Warehouse (ERW). No model call, no network: the researcher is a stand-in whose answers are written here.
+  - a page is primary by its host: an agency's, a grid operator's, an SEC filing, a newswire, a company's own host
+    (by a party's name), the established press; a law firm's note, a tracker and a fan site are not;
+  - an event stands only on a primary page the run read, with its date written there and every figure in the passage;
+  - a lead is not a fact: a fresh reader's lead that no page confirms adds nothing to the store;
+  - the store keeps each event with its date, its address and the passage, and a second pass adds pages, not copies;
+  - the writer's run reads the store: the events are the run's sources and head its notes;
+  - the list of the last twelve months is cut by weight, not by recency.
+"""
+
+import datetime as dt
+import importlib.util
+import os
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def _load(name, *parts):
+    if name in sys.modules:
+        return sys.modules[name]
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, *parts))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+EV = _load("erw_thesis_events", "warehouse", "thesis", "events.py")
+TODAY = dt.date(2026, 12, 10)
+
+
+class Stand(EV.tb.Researcher):
+    """A researcher with no client: its searches and its lists are the test's own."""
+
+    def __init__(self, passes, lists):
+        self.sources, self.erw, self.cost, self.calls, self.searches, self.model = {}, [], 0.0, 0, 0, "writer"
+        self.passes, self.lists, self.asked = list(passes), list(lists), []
+        self.log = lambda *_: None
+
+    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None):
+        self.asked.append((what, prompt))
+        notes, pages = self.passes.pop(0)
+        for url, title, age, passage in pages:
+            self.source(url, title, age, passage)
+        return notes
+
+
+def stand_json(answers):
+    def ask(r, what, system, user, schema, model=None, max_tokens=8000):
+        r.asked.append((what, user))
+        return answers.pop(0)
+    return ask
+
+
+class Primary(unittest.TestCase):
+    def test_hosts(self):
+        k = EV.primary_kind
+        self.assertEqual(k("https://www.sec.gov/Archives/edgar/data/1/rw.htm"), "SEC filing")
+        self.assertEqual(k("https://www.energy.gov/articles/a-loan"), "agency or regulator")
+        self.assertEqual(k("https://gov.texas.gov/news/post/x"), "agency or regulator")
+        self.assertEqual(k("https://www.ercot.com/news/release/12052025-ercot-goes-live"), "grid operator")
+        self.assertEqual(k("https://www.businesswire.com/news/home/2026/x"), "company release")
+        self.assertEqual(k("https://www.constellationenergy.com/newsroom/2026/x.html", "Constellation; Amazon"), "company release")
+        self.assertEqual(k("https://investor.vistracorp.com/2026-01-09-x", "Vistra Corp.; Meta"), "company release")
+        self.assertEqual(k("https://holtecinternational.com/hh-41-19", "Holtec International"), "company release")
+        self.assertEqual(k("https://www.gevernova.com/news/x", "GE Vernova"), "company release")
+        self.assertEqual(k("https://www.ans.org/news/2026-10-06/article-8467/"), "trade or business press")
+        self.assertEqual(k("https://www.energy-storage.news/x"), "trade or business press")
+
+    def test_not_primary(self):
+        k = EV.primary_kind
+        self.assertEqual(k("https://www.foley.com/insights/texas-large-loads", "ERCOT; Governor Abbott"), "")
+        self.assertEqual(k("https://www.teslarati.com/megapack-x", "Tesla"), "")
+        self.assertEqual(k("https://www.constellationenergy.com/x", "Vistra"), "")           # another company's page is not this party's release
+        self.assertEqual(k("https://pitchbook.com/profiles/company/1", "Peak Energy"), "")   # a blocked host is never primary
+        self.assertEqual(k("https://storagenewsletter.com/2026/05/22/voltagrid", "VoltaGrid"), "")
+        self.assertEqual(k("not an address"), "")
+
+    def test_a_general_word_is_no_key(self):
+        self.assertEqual(EV.party_keys("U.S. Department of Energy; Peak Energy; Texas"), ["peak"])
+        self.assertEqual(EV.primary_kind("https://www.energycentral.com/x", "U.S. Department of Energy"), "")
+
+
+class Checks(unittest.TestCase):
+    def test_date_at_the_page_precision(self):
+        self.assertEqual(EV.date_checked("2026-10-06", ["signed on October 6, 2026 a 20-year agreement"]), "2026-10-06")
+        self.assertEqual(EV.date_checked("2026-10-06", ["a 20-year agreement"], ["October 6, 2026"]), "2026-10-06")
+        self.assertEqual(EV.date_checked("2026-10-05", ["announced in October 2026"]), "2026-10")
+        self.assertEqual(EV.date_checked("2026-10-05", ["a release of Oct. 6, 2026"]), "2026-10")       # the day differs: the month stands
+        self.assertEqual(EV.date_checked("2026-10-06", ["a 20-year agreement"], ["2026-11-02"]), "")
+        self.assertEqual(EV.date_checked("2026", ["in 2026"]), "")                                       # a year alone is no date
+        self.assertEqual(EV.page_day("6 October 2026"), "2026-10-06")
+        self.assertEqual(EV.page_day("three weeks ago"), "")
+
+    def test_figures(self):
+        p = ["a 20-year agreement for 890 MW of uprates at eleven reactors, an investment of more than $4.3 billion; curtailment of 1,460,005 MWh"]
+        self.assertEqual(EV.figures_missing("Google signed a 20-year agreement for 890 MW at 11 reactors, USD 4.3 billion.", p), [])
+        self.assertEqual(EV.figures_missing("Curtailment reached 1460005 MWh.", p), [])
+        self.assertEqual(EV.figures_missing("Google signed for 900 MW.", p), ["900"])
+
+    def test_span(self):
+        self.assertTrue(EV.in_span("2025-12-05", TODAY))
+        self.assertTrue(EV.in_span("2026-12", TODAY))
+        self.assertFalse(EV.in_span("2025-11-18", TODAY))
+        self.assertFalse(EV.in_span("2026-12-11", TODAY))
+
+
+PAGES = [
+    ("https://investor.vistracorp.com/2026-01-09-agreements", "Vistra and Meta Announce Agreements", "January 9, 2026",
+     "20-year power purchase agreements for 2,176 MW and 433 MW of uprates at Perry, Davis-Besse and Beaver Valley"),
+    ("https://www.foley.com/insights/texas", "Texas Large Loads", "December 2, 2026", "the Governor's directive of 3 August 2026 paused approvals"),
+    ("https://www.energy.gov/articles/loan", "Energy Department Announces Loan", "October 27, 2026",
+     "a conditional commitment of up to $5 billion to Constellation on October 27, 2026"),
+]
+ROWS = {"events": [
+    {"date": "2026-01-09", "what": "Vistra and Meta signed 20-year power purchase agreements for 2,176 MW and 433 MW of uprates at Perry, Davis-Besse and Beaver Valley",
+     "kind": EV.KINDS[0], "parties": "Vistra; Meta", "rank": 1, "sources": ["S1"], "lead": 0},
+    {"date": "2026-08-03", "what": "Governor Abbott paused ERCOT approvals to energize large loads", "kind": EV.KINDS[5], "parties": "Governor Abbott; ERCOT",
+     "rank": 1, "sources": ["S2"], "lead": 0},
+    {"date": "2026-10-27", "what": "The Department of Energy announced a conditional commitment of up to USD 5 billion to Constellation for 1,100 MW",
+     "kind": EV.KINDS[1], "parties": "Department of Energy; Constellation", "rank": 1, "sources": ["S3"], "lead": 0},
+    {"date": "2026-11-30", "what": "A company nobody read about raised money in a round", "kind": EV.KINDS[2], "parties": "Nobody", "rank": 2, "sources": ["S9"], "lead": 0},
+]}
+
+
+class Stage(unittest.TestCase):
+    def setUp(self):
+        self._ask = EV.ask_json
+
+    def tearDown(self):
+        EV.ask_json = self._ask
+
+    def test_only_what_a_primary_page_holds_is_stored(self):
+        r = Stand([("notes [S1] [S2] [S3]", PAGES)], [])
+        EV.ask_json = stand_json([dict(ROWS), {"leads": []}])
+        store = EV.load_store(None, "nuclear restarts and uprates", "US")
+        log = []
+        got = EV.build(r, "nuclear restarts and uprates", "US", store, log.append, today=TODAY)
+        self.assertEqual([e["date"] for e in store["events"]], ["2026-01-09"])
+        self.assertEqual(got["new"], 1)
+        e = store["events"][0]
+        self.assertEqual(e["sources"][0]["url"], PAGES[0][0])
+        self.assertEqual(e["sources"][0]["primary"], "company release")
+        self.assertIn("433 MW", e["sources"][0]["passages"][0])
+        why = {x["date"]: x["reason"] for x in store["left_out"]}
+        self.assertIn("no primary page", why["2026-08-03"])               # a law firm's note
+        self.assertIn("1100", why["2026-10-27"])                          # a figure the passage does not hold
+        self.assertIn("no page the run read", why["2026-11-30"])          # a source the run never saw
+        self.assertFalse(any("Nobody" in x["what"] for x in store["events"]))
+
+    def test_a_lead_is_not_a_fact(self):
+        lead_page = ("https://www.ans.org/news/2026-03-13/article-7841/", "DOE launches UPRISE", "March 13, 2026",
+                     "On March 12, 2026 the Department of Energy launched UPRISE, with a goal of 5 GW from uprates and restarts by 2029")
+        r = Stand([("notes [S1]", PAGES[:1]), ("Lead 1: found [S2]. Lead 2: not found.", [lead_page])], [])
+        leads = {"leads": [{"expect": "The Department of Energy's uprate programme", "why": "it sets the target", "search": "DOE uprate program 2026"},
+                           {"expect": "Holtec listed on Nasdaq in September 2026 at USD 17 a share", "why": "the only listing", "search": "Holtec IPO priced"}]}
+        found = {"events": [{"date": "2026-03-12", "what": "The Department of Energy launched UPRISE, with a goal of 5 GW from uprates and restarts by 2029",
+                             "kind": EV.KINDS[1], "parties": "Department of Energy", "rank": 1, "sources": ["S2"], "lead": 1}]}
+        EV.ask_json = stand_json([{"events": ROWS["events"][:1]}, leads, found])
+        store = EV.load_store(None, "n", "US")
+        got = EV.build(r, "n", "US", store, lambda *_: None, today=TODAY)
+        self.assertEqual(sorted(e["date"] for e in store["events"]), ["2026-01-09", "2026-03-12"])
+        self.assertEqual((got["leads"], got["leads_found"]), (2, 1))
+        self.assertEqual([x["found"] for x in store["leads"]], [True, False])
+        self.assertFalse(any("Holtec" in e["what"] for e in store["events"]))       # the reader's memory of a listing is nowhere in the store
+        reader = next(u for w, u in r.asked if "fresh reader" in w)
+        self.assertIn("2026-01-09", reader)
+        self.assertNotIn("notes [S1]", reader)                                       # the reader is given the niche and the list, nothing else
+        search = r.asked[-2][1]
+        self.assertIn("A lead is not a fact", search)
+
+    def test_store_round_trip_and_a_second_pass(self):
+        r = Stand([("notes [S1]", PAGES[:1])], [])
+        EV.ask_json = stand_json([{"events": ROWS["events"][:1]}, {"leads": []}])
+        with tempfile.TemporaryDirectory() as d:
+            path = EV.store_path(d, "Nuclear restarts and uprates", "US")
+            store = EV.load_store(path, "Nuclear restarts and uprates", "US")
+            EV.build(r, "Nuclear restarts and uprates", "US", store, lambda *_: None, today=TODAY)
+            EV.save_store(path, store)
+            again = EV.load_store(path)
+            self.assertEqual(again["events"][0]["date"], "2026-01-09")
+            # the same event told by a second page adds the page, not a second line
+            twin = dict(again["events"][0], sources=[{"url": "https://www.ans.org/news/2026-01-12/article-7666/", "title": "t", "page_age": "", "passages": ["p"],
+                                                      "retrieved": "2026-12-10", "primary": "trade or business press"}], rank=2)
+            self.assertFalse(EV.add_event(again, twin))
+            self.assertEqual(len(again["events"]), 1)
+            self.assertEqual(len(again["events"][0]["sources"]), 2)
+            self.assertEqual(again["events"][0]["rank"], 1)
+            # the writer's run: the events are sources of the run and head its notes
+            w = Stand([], [])
+            offered = EV.register(w, again, TODAY)
+            self.assertEqual(offered[0]["ids"], ["S1", "S2"])
+            self.assertIn("433 MW", " ".join(w.texts_of(["S1"])))
+            block = EV.notes_block(offered, again)
+            self.assertTrue(block.startswith("The year's events (1,"))
+            self.assertIn("- 2026-01-09 | rank 1 |", block)
+            self.assertIn("[S1, S2]", block)
+            self.assertEqual(EV.register(w, again, dt.date(2028, 1, 1)), [])       # outside the twelve months a year on: not offered
+
+    def test_empty_store_asks_no_reader(self):
+        r = Stand([("nothing found", [])], [])
+        EV.ask_json = stand_json([{"events": []}])
+        store = EV.load_store(None, "n", "US")
+        EV.build(r, "n", "US", store, lambda *_: None, today=TODAY)
+        self.assertEqual(store["events"], [])
+        self.assertFalse(any("fresh reader" in w for w, _ in r.asked))
+
+
+class Weight(unittest.TestCase):
+    def test_the_first_rank_before_the_newest(self):
+        offered = [{"date": "2026-01-09", "what": "x", "kind": "k", "rank": 1, "ids": ["S1"]},
+                   {"date": "2026-11-20", "what": "y", "kind": "k", "rank": 3, "ids": ["S7"]}]
+        changed = [{"date": f"2026-{m:02d}", "text": {"text": f"event {m}", "sources": [f"S{m + 20}"]}} for m in range(2, 12)]
+        changed.append({"date": "2026-01-09", "text": {"text": "the year's largest agreement", "sources": ["S1"]}})
+        changed.append({"date": "2026-11-20", "text": {"text": "a county permit", "sources": ["S7"]}})
+        kept = EV.keep_first_rank(changed, offered, 10)
+        texts = [x["text"]["text"] for x in kept]
+        self.assertIn("the year's largest agreement", texts)          # January's first rank stands
+        self.assertNotIn("a county permit", texts)                    # the newest third rank is the one cut
+        self.assertEqual(kept[0]["date"], "2026-11")                  # newest first
+        self.assertEqual(kept[-1]["date"], "2026-01-09")
+        self.assertEqual(len(kept), 10)
+
+
+class Wired(unittest.TestCase):
+    def test_the_run_takes_the_store(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('ap.add_argument("--events-from"', src)
+        self.assertIn("ev.keep_first_rank(changed, r.year_events, 12)", src)
+        self.assertIn("else changed[:10]", src)                       # a run with no store is cut as before
+        self.assertIn("events_from=getattr(args, \"events_from\", None)", src)
+
+    def test_no_licensed_host_is_asked(self):
+        self.assertIn("pitchbook.com", EV.tb.SEARCH_BLOCKED)
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "events.py"), encoding="utf-8").read()
+        self.assertNotIn(chr(0x2014), src)
+
+
+if __name__ == "__main__":
+    unittest.main()
