@@ -193,6 +193,33 @@ The count is `docs/reviews/accelerator-2026-12-10/difference.csv`, one row for e
 - The released Redivis version (v1.0) holds one starter table, EIA-930 hourly demand for 2019 to 2025 (`package/README.md`, `exports/redivis-starter/README.md`); `docs/platform-tools.md`, tool 19, still says no version is released and is behind. For every other table section 4.4 stands: no released version to cite.
 - Grid Status's pages, read again on 10 December 2026 for the count only [G2] [G4]: its documentation now lists a hosted MCP server for AI clients (a changelog entry of 23 November 2026) and constraint and outage tools for more grid operators. Section 2 was not rewritten.
 - An open grid registry published since: CommonGrid, read on 10 December 2026 and set beside the ERW in `docs/reviews/accelerator-2026-12-10/difference.md`.
+- Electricity Maps' pages, read again on 10 December 2026 for the count only (`docs/reviews/accelerator-2026-12-10/difference.md`, section 7.5, whose markers are its own and not this document's): its data page now reads "Power grid data for 350+ zones", lists the day-ahead price for "Europe, Great Britain, Japan, South Korea, Türkiye" and adds "Western US: nodal prices, real-time and historical (no forecast)", which section 3.1 does not name; and a page for battery operators gives a benchmark of its forecasts (a 2 MWh battery in the German and Luxembourg zone, October 2025 to June 2026, 90.7 percent of day-ahead auction revenue captured relative to perfect foresight). Its pricing page was not read again: the prices in section 3.3 are those printed on 11 October. Sections 3 and 6.2 were not rewritten.
+
+## 3d. EIA's Hourly Electric Grid Monitor (added 10 December 2026)
+
+The federal page the ERW's largest tables come from, set beside the ERW as a neighbor for the first time. Every statement is from its own pages, read on 10 December 2026 (section 8.6).
+
+### 3d.1 What it does
+
+- Its own description of the data: "a centralized and comprehensive source for hourly operating data about the high-voltage bulk electric power grid in the Lower 48 states", collected on Form EIA-930 from the balancing authorities that operate the grid. [H7]
+- **Data elements, as its About page lists them** [H7]: demand; demand by subregion for some balancing authorities; the day-ahead demand forecast; net generation, and net generation by energy source; battery storage as an energy source from 1 January 2025; total net interchange and interchange with each neighbor; estimated CO2 emissions in total, by fuel and for imports and exports, from 1 July 2018.
+- **Carbon intensity.** "We calculate both the CO2 emissions intensity of generation ... and the CO2 emissions intensity of load ... for each BA, for every hour that has the necessary data submitted", the second by a multiregional input-output model. [H7]
+- **Timing.** "Demand for today is typically available one hour after the end of the operating hour"; generation and total interchange for yesterday "by 11:00 a.m. eastern time today"; emissions by 4:00 p.m. [H7]
+- **Access, free:** dashboards that "can be customized, saved, and shared"; an API with history from 1 January 2019; six-month CSV files; bulk files back to the start of the collection. "EIA data is provided free of charge". [H3] [H7]
+- **Its own caution:** "The information submitted by reporting entities is preliminary data and is made available 'as-is' by EIA." [H9]
+
+### 3d.2 What was not found on the pages read
+
+- A price of any kind: the About page lists none among its data elements.
+- A marginal emission rate.
+- A queue, a tariff, a project or a policy action. None is its subject, and it does not say it is.
+
+### 3d.3 The ERW beside it, counted
+
+- **35 of the ERW's 601 public tables are EIA-930 itself,** 75,790,954 rows, 42.9 percent of the ERW's public rows; 26 more tables are computed from them (`docs/reviews/accelerator-2026-12-10/difference_more_totals.md`, written and recounted by `docs/reviews/accelerator-2026-12-10/build_difference_more.py` from the rules in `docs/reviews/accelerator-2026-12-10/difference_more_rules.csv`).
+- **Where it is ahead.** It is the source, it is official, it is an hour behind the grid, and it is open to every reader today. For demand, generation by source and interchange in the Lower 48 states, the ERW adds nothing it does not already give. EIA also publishes the consumed carbon intensity the ERW's `carbon_intensity_hourly` restates (`docs/methods/emissions.md`).
+- **What the ERW adds beside it.** Prices and ancillary service prices beside those hours (41 tables), so that an hour's megawatts become a project's dollars and tons; queues, large-load tariffs, policy and projects; and one clock, where the Monitor publishes each balancing authority in a local time zone of the authority's choosing and names six that report in a zone "users might not expect". [H7]
+- **What follows.** The ERW is not a better grid monitor and should not be presented as one. Where a reader wants the grid's condition this hour, the right answer is to send them to EIA.
 
 ## 4. What the ERW does that was not found on their pages
 
@@ -404,6 +431,7 @@ Requests in all: 29 of a ceiling of 30 (`archive/sessions/SESSION_189_REPORT.md`
 | `docs/paper/outline.md`, `docs/paper/related_projects_notes.md` | The paper's outline; an earlier reading of both companies (7 October 2026), not relied on here |
 | `scripts/check_positioning.py` | The check of this document |
 | `docs/reviews/accelerator-2026-12-10/difference.csv`, `docs/reviews/accelerator-2026-12-10/build_difference.py`, `docs/reviews/accelerator-2026-12-10/difference_totals.md`, `docs/reviews/accelerator-2026-12-10/difference.md`, `exports/redivis-starter/README.md` | Sections 3a to 3c: the count of the ERW's public tables beside PUDL and Grid Status, its builder, its totals, and the one-screen reading with CommonGrid |
+| `docs/reviews/accelerator-2026-12-10/difference_more_totals.md`, `docs/reviews/accelerator-2026-12-10/build_difference_more.py`, `docs/reviews/accelerator-2026-12-10/difference_more_rules.csv` | Sections 3c and 3d: the same count beside Electricity Maps and EIA's Hourly Electric Grid Monitor, its builder and the rules read from their pages |
 
 ### 8.5 Pages read on 10 December 2026 (sections 3a to 3c)
 
@@ -430,3 +458,14 @@ Fetched between 08:31 and 08:35 UTC on 10 December 2026, 47 requests in all, eac
 | S5 | `https://sustainability-accelerator.stanford.edu/project/integrated-platform-grid-reliability-affordability-and-sustainability/` | The grid platform | `3ae02c37125f` |
 
 Grid Status's two pages read again that day are rows G2 and G4 of section 8.1 at the same addresses; the copies of 10 December are `637fad729cae` and `542ff5fec252`.
+
+### 8.6 Pages read on 10 December 2026 (section 3d, and the note on Electricity Maps in section 3c)
+
+Fetched between 09:01 and 09:22 UTC on 10 December 2026, 22 requests in all, each host's robots file first. The whole list, with Electricity Maps' pages and what could not be read (its API documentation answered 403 to a plain request and was not pushed through), is in `docs/reviews/accelerator-2026-12-10/difference.md`, sections 7.5 and 7.6. The markers [H3], [H7] and [H9] in section 3d are these rows; markers beginning with E in sections 3 and 6.2 are still those of section 8.1.
+
+| ID | Address | Read for | Copy |
+|---|---|---|---|
+| H0 | `https://www.eia.gov/robots.txt` | Whether the host may be read: its electricity and open data pages are not among the paths it disallows | `0e3264650ea9` |
+| H3 | `https://www.eia.gov/opendata/` | The open data page: the API route for hourly balancing authority data, the bulk files, "free of charge" | `a3103bddc4d0` |
+| H7 | `https://www.eia.gov/electricity/930-content/about.html` | "About the EIA-930 data": the data elements, their timing, the emissions method, the downloads | `3f99228141fd` |
+| H9 | `https://www.eia.gov/electricity/930-content/notes-sources/all-visuals.html` | The source line and disclaimer under every chart | `1065016a6a73` |
