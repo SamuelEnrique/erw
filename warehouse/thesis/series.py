@@ -321,11 +321,13 @@ def _read(path):
 # pipeline's snapshot cells: read by their column names alone they were misread (the runs of 4 December 2026).
 DERIVED_OK = {
     "interconnection_queue_summary": {"mw_entered": "MW of requests entering the interconnection queue in the year",
-                                      "requests_entered": "requests entering the interconnection queue in the year",
-                                      "on_median_years_to_operation": "median years from request to operation, projects that began operating in the year"},
-    "interconnection_durations_summary": {"median_months": "median months from queue entry to operation, projects that began operating in the year",
-                                          "projects": "projects that began operating in the year, from the queue",
-                                          "mw": "MW that began operating in the year, from the queue"},
+                                      "requests_entered": "requests entering the interconnection queue in the year"},
+    # chain 825 (session 15201, part A2): the ERW's recomputed median (65.3 months in 2025) disagrees with Berkeley Lab's own
+    # published median (60.8 months, tab 38) because the public file holds about half of the projects Berkeley Lab counts:
+    # row 58 for window 1. Until it lands, the queue summary's years to operation (the same computation) and the durations'
+    # MW are not offered, and the median and sample size are the publisher's own (a corrected copy, THESIS_TABLE_OVER)
+    "interconnection_durations_summary": {"median_months": "median months from interconnection request to operation, projects that began operating in the year (Berkeley Lab)",
+                                          "projects": "projects that began operating in the year in Berkeley Lab's sample"},
     "interconnection_agreements_by_grid": {"mw_signed_in_year": "MW of interconnection agreements signed in the year",
                                            "projects_signed_in_year": "interconnection agreements signed in the year"},
     "grid_peak_vs_capacity": {"peak_demand_mw": "the year's peak hourly demand", "capacity_mw": "generating capacity online at the end of the year"},

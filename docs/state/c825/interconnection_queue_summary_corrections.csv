@@ -1,0 +1,9 @@
+entity,variable,ts_utc,value_now,value_publisher
+queue:us:all,on_median_years_to_operation,2022-01-01T00:00:00Z,4.83,4.60
+queue:us:all,on_median_years_to_operation,2023-01-01T00:00:00Z,4.68,4.65
+queue:us:all,on_median_years_to_operation,2024-01-01T00:00:00Z,5.11,5.23
+queue:us:all,on_median_years_to_operation,2025-01-01T00:00:00Z,5.44,5.07
+queue:us:all,on_requests_dated,2022-01-01T00:00:00Z,156,176
+queue:us:all,on_requests_dated,2023-01-01T00:00:00Z,205,265
+queue:us:all,on_requests_dated,2024-01-01T00:00:00Z,257,335
+queue:us:all,on_requests_dated,2025-01-01T00:00:00Z,163,294
