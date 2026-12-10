@@ -152,7 +152,7 @@ The count is `docs/reviews/accelerator-2026-12-10/difference.csv`, one row for e
 | Not found on PUDL's pages | 506 | 92,043,696 |
 
 - **Where PUDL is ahead of the ERW.**
-  - A release that can be cited. The ERW has none: "No Redivis version released yet" (`docs/platform-tools.md`, tool 19).
+  - A release of everything it holds that can be cited. The ERW's released Redivis version (v1.0) "holds one starter table" (`package/README.md`, `exports/redivis-starter/README.md`); its other public tables are in no released version.
   - The federal forms in depth. The ERW's EIA-860 tables are a snapshot and its monthly EIA-923 is 2025 alone (`warehouse/metadata/coverage.csv`).
   - Twelve of its 23 sources, from which the ERW publishes nothing: Census DP1, EIA-176, the CAMD to EIA crosswalk, CEMS, MATS, FERC Form 1, the Electric Quarterly Report, the GridPath data, PHMSA, RUS Forms 7 and 12, and the Vibrant Clean Energy dataset. The ERW holds eight tables from the Electric Quarterly Report, all internal.
   - Linking of plants and utilities across years and across agencies; the ERW has no equal of it.
@@ -190,7 +190,7 @@ The count is `docs/reviews/accelerator-2026-12-10/difference.csv`, one row for e
 
 - Four demo pages are open to visitors; every tool page is still in review (`site/lib/release.ts`).
 - `warehouse/metadata/coverage.csv` lists 718 tables on 10 December 2026: 601 public and 117 internal. Section 4.3's count is of 11 October.
-- No Redivis version is released (`docs/platform-tools.md`, tool 19): section 4.4 stands.
+- The released Redivis version (v1.0) holds one starter table, EIA-930 hourly demand for 2019 to 2025 (`package/README.md`, `exports/redivis-starter/README.md`); `docs/platform-tools.md`, tool 19, still says no version is released and is behind. For every other table section 4.4 stands: no released version to cite.
 - Grid Status's pages, read again on 10 December 2026 for the count only [G2] [G4]: its documentation now lists a hosted MCP server for AI clients (a changelog entry of 23 November 2026) and constraint and outage tools for more grid operators. Section 2 was not rewritten.
 - An open grid registry published since: CommonGrid, read on 10 December 2026 and set beside the ERW in `docs/reviews/accelerator-2026-12-10/difference.md`.
 
@@ -403,7 +403,7 @@ Requests in all: 29 of a ceiling of 30 (`archive/sessions/SESSION_189_REPORT.md`
 | `.github/workflows/latest-prices.yml`, `.github/workflows/hourly-network.yml`, `.github/workflows/daily-prices.yml` | The schedules |
 | `docs/paper/outline.md`, `docs/paper/related_projects_notes.md` | The paper's outline; an earlier reading of both companies (7 October 2026), not relied on here |
 | `scripts/check_positioning.py` | The check of this document |
-| `docs/reviews/accelerator-2026-12-10/difference.csv`, `docs/reviews/accelerator-2026-12-10/build_difference.py`, `docs/reviews/accelerator-2026-12-10/difference_totals.md`, `docs/reviews/accelerator-2026-12-10/difference.md` | Sections 3a to 3c: the count of the ERW's public tables beside PUDL and Grid Status, its builder, its totals, and the one-screen reading with CommonGrid |
+| `docs/reviews/accelerator-2026-12-10/difference.csv`, `docs/reviews/accelerator-2026-12-10/build_difference.py`, `docs/reviews/accelerator-2026-12-10/difference_totals.md`, `docs/reviews/accelerator-2026-12-10/difference.md`, `exports/redivis-starter/README.md` | Sections 3a to 3c: the count of the ERW's public tables beside PUDL and Grid Status, its builder, its totals, and the one-screen reading with CommonGrid |
 
 ### 8.5 Pages read on 10 December 2026 (sections 3a to 3c)
 

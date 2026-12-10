@@ -22,13 +22,13 @@ Recount: `python docs/reviews/accelerator-2026-12-10/build_difference.py --check
 2. "Four of five of our public tables, 506 of 601, come from sources PUDL's pages do not list; they are the market and the rules around it, not the forms."
 3. "None of our 33 price and congestion tables, 8 ancillary service tables or 15 queue tables comes from a source PUDL lists; Grid Status covers much of that ground, faster and at the node."
 4. "On neither's pages did we find what a large load is asked to sign: 12 tables of large-load rules and tariffs, read filing by filing."
-5. "The tables are there to end in a decision: 11 tables behind what a battery or a generator earns and what a datacenter pays, with no counterpart found on either's pages. What we do not have yet is PUDL's strength: a released version anyone can cite."
+5. "The tables are there to end in a decision: 11 tables behind what a battery or a generator earns and what a datacenter pays, with no counterpart found on either's pages. What we do not have yet is PUDL's strength: a released version of the whole warehouse that anyone can cite; one starter table is released."
 
 Each with its count: `difference.md`, section 5.
 
 ## Where a neighbor is ahead (say it before they do)
 
-- **PUDL: a release a paper can cite** (a DOI for each stable release). The ERW has no released version. This is the weakest row of the comparison.
+- **PUDL: a release a paper can cite** (a DOI for each stable release, of everything it holds). The ERW's released version (v1.0) holds one starter table; the rest of the warehouse is in no released version. This is the weakest row of the comparison. (Corrected at 08:55 UTC: the first writing said "no released version", from `docs/platform-tools.md`, tool 19, which is behind `package/README.md`.)
 - **PUDL: the forms in depth.** 2001 to 2025 for EIA-860 and 861, CEMS from 1995, FERC Form 1, the Electric Quarterly Reports in the open. The ERW's EIA-860 is a snapshot and its monthly EIA-923 is 2025 alone.
 - **PUDL: users and funders it can name.** The ERW can name none.
 - **Grid Status: the node, the minute, nine grid operators, an API and since 23 November an MCP server.**
