@@ -514,6 +514,39 @@ class InterconnectionTime(unittest.TestCase):
         self.assertIn("fewer than five", c["refusal"])
 
 
+class ErcotBatteries(unittest.TestCase):
+    """Chain 840 (D2, the sixty's d03): ERCOT's battery fleet in a month, summed over resources, 99 percent of hours."""
+
+    def run_q(self, q, stop=None):
+        import engine
+        import pandas as pd
+        hours = pd.date_range("2026-07-01 06:00", "2026-08-01 06:00", freq="h", inclusive="left", tz="UTC")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "ercot_sced_esr_hourly.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261005T091845Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,retrieved_at\n")
+                for i, t in enumerate(hours[:stop]):
+                    a = 100.0 if i % 24 in (18, 19, 20) else -50.0
+                    b = 300.0 if i == 500 else a
+                    ts = t.strftime("%Y-%m-%dT%H:00:00Z")
+                    f.write(f"ercot:A_ESR1,net_output_mwh,{ts},{a},MWh,PT1H,2026-10-05T09:18:45Z\n")
+                    f.write(f"ercot:B_ESR1,net_output_mwh,{ts},{b},MWh,PT1H,2026-10-05T09:18:45Z\n")
+            return engine.answer(q, in_dir=d, checks=False, log=lambda *a: None)
+
+    def test_a_whole_month(self):
+        c = self.run_q("What was the highest hourly battery discharge in ERCOT in July 2026, in MW?")
+        n = c["numbers"]
+        self.assertEqual(c["id"], "ercot_battery_month")
+        self.assertEqual(n["hours"], 744)
+        self.assertEqual(n["max_discharge_mw"], 400)       # hour 500 (a discharging hour: 500 % 24 = 20): 100 + 300
+        self.assertEqual(n["max_charge_mw"], 100)
+        self.assertAlmostEqual(n["discharged_gwh"], (93 * 200 + 200) / 1000, places=3)
+
+    def test_a_month_short_of_hours_names_where_it_stops(self):
+        c = self.run_q("What was the highest hourly battery discharge in ERCOT in July 2026?", stop=647)
+        self.assertEqual(c["id"], "research_refusal")
+        self.assertIn("647 of the 744 hours of July 2026", c["refusal"])
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")
