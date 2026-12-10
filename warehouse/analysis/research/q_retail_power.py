@@ -8,7 +8,7 @@ names the place (a state, or the US when it names none), the sector (all sectors
 latest month held when it names no year, or a calendar year the tables hold whole. For a year, sales are the sum of the
 twelve months, customers their monthly mean, and the price the twelve monthly prices weighted by each month's sales (a
 month's price is EIA's revenue over its sales, so the weighted mean is the year's revenue over its sales). A month or a
-year not held is not filled: it is not answered.
+year not held is not filled: it is not answered. Chain 840 (part D2, the sixty's c02): a month named with its year is read too.
 """
 
 import os
@@ -18,7 +18,7 @@ import pandas as pd
 
 from engine_places import ALL_STATES
 from q_generation_mix import CODES
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line, named_month
 
 NAME = "retail_power"
 TITLE = "WHAT ELECTRICITY COST RETAIL CUSTOMERS"
@@ -29,6 +29,7 @@ PLACES = set(ALL_STATES)
 COVERS = {"price", "cost", "pay"}
 TAKES_QUESTION = True
 ANY_YEAR = True
+ANY_MONTH = True      # chain 840 (D2, c02): a month named with its year
 TABLES = ["eia_retail_electricity_prices", "eia_retail_sales_monthly"]
 SECTORS = {"RES": "residential", "COM": "commercial", "IND": "industrial", "TRA": "transportation", "ALL": "all sectors"}
 SECTOR_WORDS = [("residential", "RES"), ("household", "RES"), (" home", "RES"), ("commercial", "COM"), ("business", "COM"),
@@ -56,6 +57,7 @@ def read_question(question):
 
 def compute(in_dir=None, question=None):
     place, sector, year, measure = read_question(question)
+    month = named_month(question)
     ents = {f"eia:retail_price:{place}:{sector}": "price_usd_mwh", f"eia:retail_sales:{place}:{sector}": "sales_mwh",
             f"eia:customers:{place}:{sector}": "customers"}
     parts = [read_table(t, in_dir, keep=lambda c: c["entity"].isin(list(ents))) for t in TABLES]
@@ -68,7 +70,12 @@ def compute(in_dir=None, question=None):
     full = sorted(m for m, g in d.groupby("month") if g["what"].nunique() == 3)
     if not full:
         raise NoData(f"no month holds the price, the sales and the customers of {place}, {SECTORS[sector]}")
-    if year is not None:
+    if month is not None:
+        if month not in full:
+            raise NoData(f"the tables do not hold {pd.Period(month, 'M').strftime('%B %Y')} for {place}, {SECTORS[sector]} (the latest month held is {full[-1]})")
+        span = [month]
+        label, kind = pd.Period(month, "M").strftime("%B %Y"), "the month named"
+    elif year is not None:
         span = [m for m in full if m[:4] == year]
         if len(span) != 12:
             raise NoData(f"the tables do not hold {year} whole for {place}, {SECTORS[sector]}" + (f" ({span[0]} to {span[-1]})" if span else ""))

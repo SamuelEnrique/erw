@@ -190,6 +190,10 @@ class Retail(unittest.TestCase):
             self.assertIn("3,000 MWh", c["subtitle"])      # a small sector in MWh, not "0.00 million MWh"
             c = engine.answer("What did commercial customers in Texas pay for electricity in 2024?", in_dir=d, checks=False, log=lambda *a: None)
             self.assertEqual(c["id"], "research_refusal")
+            c = engine.answer("How much electricity was sold to commercial customers in Texas in March 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual((c["numbers"]["months"], c["numbers"]["sales_mwh"]), (1, 1000))      # chain 840 (c02): the month named
+            c = engine.answer("How much electricity was sold to commercial customers in Texas in March 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("do not hold March 2026", c["refusal"])
 
 
 class Spot(unittest.TestCase):
