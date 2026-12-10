@@ -53,6 +53,9 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - 10:45 UTC: FW7 (the validator: a column named twice, a byte order mark) on the C branch; 815 tables checked, none affected.
 - 10:47 UTC: the reviewer link walk on a local build of the AB head merged with main: 595 pages, 0 faults; scv_freeze check passes; before snapshot `s15005-AB-before` at 10:48 (29 pages, 0 failed).
 - 10:48 UTC: f95d4f780 (the gated head with main's docs-only commits) pushed to `task/c820-AB`.
+- 11:41 UTC: `task/c820-AB` merged (6dabc3e52, run 48528845482; its merge job ran the suite again because main had moved). Deploy of 93874bb6b at 11:46. Snapshots `s15005-AB-before` (10:48) against `s15005-AB-after` (11:46): 29 pages, 0 differences, expected (everything parts A and B added is in the internal view).
+- 11:52 UTC: main's documents pushed (75bbae141, 19 commits: notes, marks, window1.md and its four screenshots); deploy at 11:52; `s15005-AB-after` against `s15005-main1-after`: 0 differences, expected.
+- 11:24 to 11:45 UTC: the gate on f6f19da25 (part C with landing row 77) failed its suite on two tests, both mended on the branch: test 12213 (the decision note linked the battery carbon note) and test 148 (the battery page named its hourly reserve table twice). FW23 mended meanwhile. The gate on 09fa20bc0 started at 11:51.
 - 10:53 to 11:17 UTC, on the C branch: FW17, FW19, FW20; FW1 to FW6 (the after-tax panel); worked record 4 (the on-site gas plant, EIA's AEO2026 table and CO2 coefficient, Henry Hub); FW22 (the IRR's value as production shows it); FW21 (the energy left at midnight read by cause, both countings on record 1).
 
 ## Taken over
