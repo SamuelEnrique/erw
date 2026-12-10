@@ -119,7 +119,7 @@ The P addresses shortened with `...` begin `https://docs.catalyst.coop/pudl/en/l
 
 ## 7. Two more neighbors: Electricity Maps and EIA's Hourly Electric Grid Monitor
 
-Added in part D of chain 830 on 10 December 2026. The same count, by the same rules, beside two more public projects. Nothing above is changed. Every statement about either rests on its own public pages read today (section 7.5), and "not found" means not found on those pages. The count: `difference_more.csv`, one row a public table; `difference_more_totals.md`; both written and recounted by `build_difference_more.py` (`--check`).
+Added in part D of chain 830 on 10 December 2026. The same count, by the same rules, beside two more public projects. Nothing above is changed. Every statement about either rests on its own public pages read today (section 7.5), and "not found" means not found on those pages. The count: `difference_more.csv`, one row a public table; `difference_more_totals.md`; both written and recounted by `build_difference_more.py` (`--check`) from the rules in `difference_more_rules.csv`, one row for each thing a page was read to say.
 
 ### 7.1 Three counts
 

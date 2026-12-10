@@ -1,5 +1,5 @@
 # The difference, counted, part two: one row a public table of the ERW, beside Electricity Maps and EIA's Hourly Electric Grid Monitor
-# Written by docs/reviews/accelerator-2026-12-10/build_difference_more.py from build_difference.py's rows (coverage.csv); the rules and their page markers are in that script
+# Written by docs/reviews/accelerator-2026-12-10/build_difference_more.py from build_difference.py's rows (coverage.csv); the rules and their page markers are in difference_more_rules.csv
 # electricity_maps is by kind of data for a whole grid (its zone list was not read); eia_grid_monitor says whether the table is EIA-930 itself; "not found" means not found on the pages read on 10 December 2026 (difference.md, section 7)
 table,kind,computed_by_erw,source_report,interval,n_rows,pudl,gridstatus,electricity_maps,electricity_maps_marker,electricity_maps_note,eia_grid_monitor,eia_grid_monitor_marker,eia_grid_monitor_note
 abs_suriname_electricity_annual,outside the United States,no,abs_sr:milieustatistieken_2024_tables_7_1_7_4_7_8_7_9,P1Y,56,not listed,not found,not found,,,not found,,
