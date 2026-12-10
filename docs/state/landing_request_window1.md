@@ -225,3 +225,16 @@ Not a row for window 1; one row for window 2 (FV12, in its file). The laptop mer
 - The other seven test files either branch adds or changes (`test_session12213_grid_payload.py`, `14500_thesis`, `15001`, `15201_thesis`, `169`, `177`, `5102`): **162 passed.**
 
 Nothing else of the suite was run here (the laptop has too little memory, and the whole suite was stopped once by Claude Code at 09:39 UTC and not started again). No file of the freeze's list is changed by either branch (10:22 UTC).
+
+### The mends of FW8 to FW16, read again on the branch (chain 830, 10 December 2026, 10:45 UTC)
+
+`wip/c820f-curtail` at `b10228cbc` (commits of 10:36 to 10:39 UTC). The laptop does not change the State cells above (they are window 1's to turn); this is what it read and ran. Not seen on a build.
+
+- **FW16, mended, and the figure checked.** The branch's replication file, run by the laptop on the branch's hour-by-hour CSV: 47.2056 t per MW (4,721 t for 100 MW), 359 days kept, 5 left out. The laptop's own estimate in the row above was 47.1. At half a cycle the file now gives +25.37 t per MW where it gave -11.08; at 92 percent 75.11; at two cycles 39.87. The method note states the rule and its neutral choice (the day's average charging intensity for the energy left).
+- **The question under FW16, answered.** The record's builder now checks its hub-average run against the tab's file and refuses a difference (21.5344 t per MW in both). Worked record 1 reads West 2,473 t and Houston 791 t over the 359 days held at both (the branch's printout, run here): the day-end effect had sat mostly on the West hub's battery (its charging side fell by 19 t per MW, Houston's by 3).
+- **FW8, FW9, FW10, FW11, FW12, FW14, FW15: read in the code and the printout, each as the row asked.** The data machine's daily step; the row drawn for a battery with no case; record 1 over days held at both hubs and record 2 over the 8,352 hours held at both grids; the count as option A's megawatts with tons by record, never added; the license cell saying which rows are public; "The same dispatch in A and B ..." in place of "0 t"; each figure's span beside it.
+- **FW13:** the spans are there (`FW13And15Spans`); the three conventions of NPV on one path are as they were, which is a matter of words for Samuel more than of code.
+- **Tests on a local merge of this branch, `wip/c825` (`709c3710b`) and main, 10:44 UTC:** `test_session15006.py`, `15001`, `15003`, `15004`, `15005`, `408`, `5160`, `5171`: 66 passed, 1 skipped, 1 failed, and the failure is window 2's FV12 (its Research page not listed in `READS_THE_DISK`), not this branch's.
+- **One thing the mend opens, for a sentence and not a row.** Record 1's two hubs now differ by 1,682 t, three to one. Each figure is a small difference of two large ones (West 228 t displaced less 203 t caused per MW; Houston 220 less 212), at average rates. `friday.md` tells Samuel to say the tons and not the ratio. The record's own words "Modeled. A difference, not a saving." cover it.
+
+`friday.md` carries the new figures since 10:45 UTC, with the old ones marked for the case that an earlier head is what lands.
