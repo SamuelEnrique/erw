@@ -32,6 +32,13 @@ Lab-desktop window 2, session 16025, 10 December 2026, 23:07 to 23:12 UTC. For S
 | w02 Wind and solar SPP curtailed, November 2025 to October 2026 | an answer | 13,113,126 MWh of wind and 192,770 MWh of solar; "I did not add wind and solar into one total" | the same; together 13,305,896 MWh | right; the question asked for the two together; the card's large number is 12 |
 | w04 The cheapest month of 2025 at ERCOT's hub average, real time | an answer | March 2025, USD 26.62 per MWh, 743 of 744 hours | March, 26.62 | right |
 
+**Two of the four not asked, answered without a model.** With the general path off (`runs/c845/twenty_written.py`, 23:26 UTC, no model call), two of the twenty are taken by a written answer:
+
+- w16, datacenter construction: "USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before". Right. (The card writes "data center" in two words; the ERW's own spelling is one.)
+- w18, the large load ERCOT observed running and the report's date: the fourth card gives the date (19 June 2026) and "41.2% of their approved 8,927 MW at their highest hour together". The question asked for megawatts: 3,675 MW at the joint peak, 3,900 MW at each load's own peak, by hand. A neighbouring answer: the share is right, the megawatts are not said.
+
+w08 and w15 are taken by no written answer and were not asked.
+
 **Counts.** Twelve asked for an answer: eight answered, every figure right; four refused (two with a false reason, one honestly, one as unverified). Three should have been refused: two were, one was answered without advice but with a lean. One could go either way: refused, with a false reason.
 
 ## What it gets wrong, worst first (rows BW20 to BW23 for window 1)

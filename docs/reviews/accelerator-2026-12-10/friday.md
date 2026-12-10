@@ -142,7 +142,7 @@ At one cycle and 86 percent: 2 hours 2,153 t; 8 hours 4,839 t; day-ahead schedul
 
 **Also ready:**
 
-- **"Is this only Texas batteries?"** Scroll on: gas in storage (3,834 billion cubic feet in the week of 2026-11-27), crude by state, nuclear outages, California's carbon allowance (USD 32.88 per ton at the 2026-11 auction), data center construction (USD 63.0 billion in the twelve months to 2026-08). Do not dwell on the nuclear card: its year ends on 21 October 2026, as its own sentence says (the laptop's row FW32).
+- **"Is this only Texas batteries?"** Scroll on: gas in storage (3,834 billion cubic feet in the week of 2026-11-27), crude by state, nuclear outages, California's carbon allowance (USD 32.88 per ton at the 2026-11 auction), datacenter construction (USD 63.0 billion in the twelve months to 2026-08). Do not dwell on the nuclear card: its year ends on 21 October 2026, as its own sentence says (the laptop's row FW32).
 - **This card is not the battery tab's revenue,** and says so: a 2-hour battery paid for its two dearest hours a day at ERCOT's bus average (HB_BUSAVG), no charging cost counted. Its dollars will not match step 1's and should not.
 - **The fifth card's source lines are exact now** ("public for the rows read (CAISO, SPP); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here"), and can be read out as the license rule of the whole warehouse. One stamp on it is stale ("read 2026-09-26" beside hours of December, the laptop's row FV14).
 - **Each card opens with two lines now,** "Asked as: ..." and "This card answers: ..." (row BW8): on the first card the two differ by one word ("fallen", "moved"), which is the card declining the question's premise.
