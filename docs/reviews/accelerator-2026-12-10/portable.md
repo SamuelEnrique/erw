@@ -50,6 +50,7 @@ Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the interna
 1. **Two NPVs for one scenario on the battery tab, and no line joining them** (FW1, window 1). Scenario A reads USD -58.39 million; the after-tax panel under it reads USD -40.67 million. They are one model: with the credit off, a tax-paying owner and no bonus depreciation the panel prints USD -58.39 million to the cent. The page does not say so. Open.
 2. **"Credit sold at USD 1.0120 per dollar"** (FW2, window 1): the panel's third table when the credit's price is typed as 0.92. Open.
 3. **Thesis Builder's "Finished reports" are not finished** (FV1, window 2): three reports of 5 and 6 December, none over the bar, the first opening with a figure from the reactor table window 2 corrected tonight. Open.
+   **And one that is not on main yet, found in the code of window 1's carbon branch (FW8): the new CO2 row goes to "not held" on its own when the page's twelve months roll,** because nothing in the daily run rebuilds the file behind it. Look at the row on Friday morning. Open.
 4. **The after-tax panel takes any input** (FW3, window 1): a price of -1 or 1.5, a state rate of 150, a qualified investment of 500 percent (an NPV above zero beside an IRR of -54.5 percent). Open.
 5. **IRR "none" for two different cases, and an IRR of 100.6 percent on no equity** (FW4, window 1). Open.
 6. **The battery tab is wider than a 1280 px window in the internal view** (FW5, window 1): 1,321 px. Use 1440 px or wider on Friday until it is mended. Open.

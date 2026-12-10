@@ -82,7 +82,9 @@ Built by window 1 tonight, on `wip/c820d-carbon`; on the page only after it land
 
 **The third:** "PUDL has emissions." PUDL's pages say the EIA-930 CO2 files "have not (yet) been integrated into PUDL" (`difference.md`, section 6, the PUDL pages read on 10 December); the ERW's hourly intensity table is built from them. Of the ERW's 19 emissions tables PUDL's pages list none as held and two as planned.
 
-**Fallback:** if the row has not landed, show the method note and the replication output above, and say "built last night, in review". Do not show a branch.
+**Look at this row on Friday morning before anyone else does.** It is drawn only while the file behind it covers the page's own twelve months, and nothing in the daily run rebuilds that file (row FW8 for window 1, read in the branch's code). On the first morning after a new month completes for ERCOT, every cell of the row reads "not held", with "built for 2025-11 to 2026-10, not the page's twelve months". If it does, step 1's figure has moved too (a new twelve months): read both again, and use the fallback below for this step.
+
+**Fallback:** if the row has not landed, or reads "not held", show the method note and the replication output above, and say "built this week, in review". Do not show a branch.
 
 ### 4. The decision, written down (3:15 to 4:00)
 
