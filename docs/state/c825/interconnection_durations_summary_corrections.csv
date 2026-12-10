@@ -1,0 +1,13 @@
+entity,variable,ts_utc,value_now,value_publisher
+lbnl_durations:us,median_months,2022-01-01T00:00:00Z,57.95,55.16
+lbnl_durations:us,median_months,2023-01-01T00:00:00Z,56.20,55.75
+lbnl_durations:us,median_months,2024-01-01T00:00:00Z,61.40,62.71
+lbnl_durations:us,median_months,2025-01-01T00:00:00Z,65.30,60.82
+lbnl_durations:us,projects,2022-01-01T00:00:00Z,156,176
+lbnl_durations:us,projects,2023-01-01T00:00:00Z,205,265
+lbnl_durations:us,projects,2024-01-01T00:00:00Z,257,335
+lbnl_durations:us,projects,2025-01-01T00:00:00Z,163,294
+lbnl_durations:ercot,median_months,2022-01-01T00:00:00Z,44.50,46.45
+lbnl_durations:ercot,median_months,2025-01-01T00:00:00Z,48.70,48.05
+lbnl_durations:ercot,projects,2022-01-01T00:00:00Z,44,43
+lbnl_durations:ercot,projects,2025-01-01T00:00:00Z,69,74
