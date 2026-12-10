@@ -53,6 +53,22 @@ class APlantThatClosedIsNotACompanyThatClosed(unittest.TestCase):
         self.assertEqual([x["company"] for x in rows], ["Constellation Energy"])
 
 
+class AHeldGridAsThePlace(unittest.TestCase):
+    """The owner's bar of 6 December stands: no held grid's figure. A company's own agreement is not the grid's figure."""
+
+    def test_the_writer_keeps_the_agreement_and_cuts_the_grids_figure(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn("placed = ev.place_only(s)", src)
+        self.assertLess(src.index("placed = ev.place_only(s)"), src.index("gives a figure of a grid held for a license ({HELD_GRID.search(s).group(1)}); cut"))
+        ev = R.ev
+        own = "Meta entered into 20-year power purchase agreements for more than 2,600 megawatts from three Vistra nuclear plants in PJM."
+        self.assertFalse(R.HELD_GRID.search(ev.place_only(own)))
+        for grids in ("PJM's capacity auction cleared at USD 329 per MW-day.", "Load in PJM reached 160 GW in July 2026.",
+                      "PJM approved 11 GW of large load requests.", "The MISO queue held 300 GW of requests."):
+            self.assertEqual(ev.place_only(grids), grids)
+            self.assertTrue(R.HELD_GRID.search(grids) and R.MEASURED.search(grids))
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "

@@ -268,6 +268,10 @@ class Stage(unittest.TestCase):
                          "Meta entered into 20-year power purchase agreements for more than 2,600 megawatts from three Vistra nuclear plants, including 433 MW of uprates.")
         google = "Google and Constellation Energy announced a 20-year agreement supporting USD 4.3 billion of upgrades at 11 nuclear units in PJM to add 890 MW of capacity."
         self.assertNotIn("PJM", EV.place_only(google, "Google; Constellation Energy"))
+        # a list of parties that names the grid (the lister counts it among "the plants it names") changes nothing
+        self.assertNotIn("PJM", EV.place_only(meta, "Meta; Vistra; PJM"))
+        self.assertEqual(EV.place_only("A 20-year agreement with Google supports 890 MW of uprates at 11 PJM units."),
+                         "A 20-year agreement with Google supports 890 MW of uprates at 11 units.")
         # the grid's own figure keeps the grid's name, and the writer's rule of 6 December then cuts it
         auction = "PJM Interconnection announced its 2028/2029 Base Residual Auction cleared 525 MW of uprates."
         self.assertEqual(EV.place_only(auction, "PJM Interconnection"), auction)

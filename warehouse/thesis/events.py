@@ -338,6 +338,7 @@ _BROKEN = re.compile(r"\d-(?!\d)[.,; ]|\s[.,;]|\(\s*\)|\b(?:on|of|to|for|at|in|b
 # and the sentence says nothing a grid measures (a price, an auction, a queue, load, a record).
 _HELD_PLACE = re.compile(r",?\s+(?:in|within|across|on|inside)\s+(?:the\s+)?(?:PJM|MISO|Midcontinent ISO|Midcontinent Independent System Operator|NYISO|New York ISO|"
                          r"ISO-NE|ISO New England|SPP|Southwest Power Pool)(?:\s+Interconnection)?(?:\s+(?:region|footprint|grid|territory|market|system|area))?\b")
+_HELD_ADJ = re.compile(r"\b(?:PJM|MISO|NYISO|ISO-NE|SPP)\s+(?=(?:nuclear\s+|power\s+)?(?:units?|reactors?|plants?|sites?|stations?)\b)")
 _HELD_NAME = re.compile(r"\b(?:PJM|MISO|Midcontinent|NYISO|New York ISO|ISO-NE|ISO New England|SPP|Southwest Power Pool)\b")
 _GRID_MEASURES = re.compile(r"\bper\b|%|\bpercent|\bprices?\b|\bauctions?\b|\bcleared\b|\bqueues?\b|\bload\b|\bdemand\b|\bpeak\b|\bforecasts?\b|\brecord\b|\bcapacity market\b"
                             r"|\bcurtail|\bcongestion\b|\binterconnection requests?\b", re.I)
@@ -345,10 +346,13 @@ _GRID_MEASURES = re.compile(r"\bper\b|%|\bpercent|\bprices?\b|\bauctions?\b|\bcl
 
 def place_only(what, parties=""):
     """The sentence without a held grid's name where the grid is only the place of a company's own event."""
-    if not _HELD_NAME.search(what) or _HELD_NAME.search(parties or "") or _GRID_MEASURES.search(_HELD_PLACE.sub("", what)):
+    if not _HELD_NAME.search(what):
         return what
-    again = _HELD_PLACE.sub("", what)
-    return again if not _HELD_NAME.search(again) and whole_sentence(again) else what
+    # "at 11 PJM units" is the place too; a grid that acts ("PJM announced ...") keeps its name, and so the sentence stays whole
+    again = _HELD_ADJ.sub("", _HELD_PLACE.sub("", what))
+    if _HELD_NAME.search(again) or _GRID_MEASURES.search(again) or not whole_sentence(again):
+        return what
+    return again
 
 
 def tidy_cut(what):

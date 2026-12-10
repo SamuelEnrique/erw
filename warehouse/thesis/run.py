@@ -1796,6 +1796,14 @@ def only_confirmed(r, t, ids, log, where):
             log(f"    {where}: a {'sentence' if lost else 'clause'} gives a market size or a forecast of one; cut: {s[:140]!r}")
             continue
         if HELD_GRID.search(s) and MEASURED.search(s):
+            # chain 845: a company's own event that only stands in the grid (an agreement for the output of plants "in
+            # PJM") is written without the grid's name; a sentence the grid acts in, or one holding what a grid
+            # measures (a price, an auction, load, a queue), is cut as before (events.place_only)
+            placed = ev.place_only(s)
+            if placed != s and not HELD_GRID.search(placed):
+                log(f"    {where}: a held grid ({HELD_GRID.search(s).group(1)}) is only the place of a company's own figure; written without its name: {placed[:140]!r}")
+                s = placed
+        if HELD_GRID.search(s) and MEASURED.search(s):
             cut += 1
             lost = i == 0
             log(f"    {where}: a {'sentence' if lost else 'clause'} gives a figure of a grid held for a license ({HELD_GRID.search(s).group(1)}); cut: {s[:140]!r}")
