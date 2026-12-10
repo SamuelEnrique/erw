@@ -74,6 +74,19 @@ careful:         <what would make it misleading>
 
 The engineer's part is to refuse what is misleading or already known in the trade; the outsider's is to refuse what cannot be understood; the investor's is to refuse what does not matter. A finding that only the engineer likes is a trade note, not a post.
 
+### What the kill step is, and is not (measured on 10 December)
+
+The first run put 39 candidates and four unmarked controls before the three readers (`docs/reviews/research-standard-2026-12-10.md` has every answer). Two candidates passed all three. The controls say how to read that:
+
+- Two findings the owner had rejected were among the controls. Both were killed.
+- Two posts that had worked were among the controls, in their own words: the grid queue against the divorce rate, and the Thanksgiving peak. **Both were killed.** The investor and the engineer called each known or trivia; only the outsider stopped.
+
+So the step, as written, does not let a weak finding through, and it also stops findings that a real audience took up. A finding that passes is new to the trade and plain to a stranger at once, which is rarer than what a post needs. It is a strict filter for the few findings offered as "survived", not a forecast of what will be read, and a killed finding is not shown to be a bad post. Two things follow, both for the owner's ruling and neither applied here: whether a calendar finding the outsider would repeat at a table may go forward when both professionals call it trivia (the Thanksgiving post is the case for it), and whether a trade finding both professionals would repeat may go forward for a trade audience when the outsider cannot follow its unit.
+
+The readers are subagents of the session, not people. Their "no" is cheap and their "yes" proves little; the six things above are still the standard.
+
+A rewording that wins one reader can lose another. In the second round the El Paso plant without its megawatts won the outsider and lost both professionals, who wanted the megawatts and the names.
+
 ## The film
 
 The owner's rule (the house formula of 27 November): ten seconds; title and axes on screen from frame 0; the chart already moving; steady pacing across the film, never front-loaded with an idle tail; the payoff early enough for a fast scroller; then gentle motion or a short hold; then the source.
@@ -91,6 +104,12 @@ What the template does to pass, and why each is right for the reader and not onl
 - **Words a stranger understands, on the chart.** The title is the finding, not a label. Units are the reader's. The two or three points that tell the story are named where they are.
 - **The frame is full.** The chart takes the height the square gives it; no band of the frame is left blank.
 - **A short hold, then the source.** The source appears for the last second and a half.
+
+The template is `motion/src/PostFilm.tsx`, rendered by `motion/render_film.mjs` from a spec that a script writes from the table (`docs/research/motion/posts/2026-12-11/scripts/build_diesel_gap.py` is the first). As built: the line runs from frame 0 to 7.0 seconds at one speed, the closing words arrive by 7.7, the source fades in from 8.0 to 8.5, and the film holds for 1.5 seconds.
+
+Three things the check cannot see, which the twelve frames are for: whether the payoff is early (in the first film the title says the finding at frame 0, and the picture reaches it only near 7 seconds, because the newest weeks are the story); whether two labels collide; whether a stranger knows what the axes are.
+
+For Reels (9:16) the app draws its caption and buttons over the bottom of the frame. `--safe-bottom` and `--safe-top` leave those bands out of the empty rule and print both figures. The first film did not need them: a second panel that shows the gap alone fills the height, and the whole frame passes.
 
 A film is not offered for review until the check passes and twelve of its frames, one a second, have been looked at and described as a stranger would see them.
 
