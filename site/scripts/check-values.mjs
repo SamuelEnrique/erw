@@ -1594,6 +1594,21 @@ async function main() {
           continue;
         }
       }
+      // chain 820 (session 15004): a stored Digest issue's demand hour that the live set no longer holds because its
+      // window has rolled past it (eia930_all_demand keeps about 35 days: the issue of 12 November 2026 printed the hour
+      // 2026-11-04T22:00Z, before the window's first row on 10 December 2026) has nothing to compare with: a note naming
+      // the window's first hour, not a failure. An hour inside the window that is missing still fails
+      if (!pass && /^digest_demand\|/.test(check) && (t === undefined || t === null)) {
+        const [, dtable, dentity, dvariable, dts] = check.split("|");
+        const [dt, df] = current(dtable, { entity: `eq.${dentity}`, variable: `eq.${dvariable}` });
+        const first = (await q("series", { select: "ts_utc", table_name: `eq.${dt}`, ...df, order: "ts_utc.asc", limit: "1" }))[0];
+        if (first && Date.parse(dts) < Date.parse(first.ts_utc)) {
+          out.ok++;
+          out.n++;
+          out.lines.push(`note | ${page} | ${check} | rolled out: the live set's window of this series begins ${first.ts_utc}, after this hour; page shows "${text}" as the issue printed it | page read ${raw} | Supabase ${t}`);
+          continue;
+        }
+      }
       pass ? out.ok++ : out.bad++;
       out.n++;
       out.lines.push(`${pass ? "ok  " : "FAIL"} | ${page} | ${check} |${of} page shows "${text}" | page read ${raw} | Supabase ${t}`);
