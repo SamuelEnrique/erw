@@ -121,5 +121,45 @@ class FW17To20(unittest.TestCase):
         self.assertNotIn("(the battery tab's last twelve months)`", w)
 
 
+class FW1To6AfterTax(unittest.TestCase):
+    """The after-tax panel and the scenario table (rows FW1 to FW6)."""
+
+    def setUp(self):
+        self.at = read("site", "app", "cost-of-power", "battery", "AfterTax.tsx")
+        self.sc = read("site", "app", "cost-of-power", "battery", "Scenarios.tsx")
+        self.fin = read("site", "lib", "battery", "finance.ts")
+
+    def test_fw1_page_figure_beside(self):
+        self.assertIn('data-after-tax-beside="1"', self.at)
+        self.assertIn("resultOf(a, rev, ctx)", self.at)
+        # no default changed without Samuel's word
+        self.assertIn('useState<"taxpayer" | "standalone">("standalone")', self.at)
+        self.assertIn("useState(String(BONUS_FULL))", self.at)
+
+    def test_fw2_price_step_stops_at_one(self):
+        self.assertIn("Math.min(1, p * (1 + PCT_DEFAULT / 100))", self.at)
+
+    def test_fw3_inputs_bounded_and_said(self):
+        for w in ("within(transferPrice, 0, 1)", "within(statePct, 0, 100)", "within(eligiblePct, 0, 100)", "within(bonusPct, 0, 100)",
+                  "yearTyped < FIRST_48E", 'data-after-tax-cut="1"'):
+            self.assertIn(w, self.at)
+
+    def test_fw4_irr_words(self):
+        self.assertIn("export function irrWhy(fl: number[]): IrrWhy", self.fin)
+        self.assertIn("if (!(fl[0] < 0)) return { kind: \"noequity\", rates: [] };", self.fin)
+        self.assertIn("more than one rate sets NPV to zero", self.fin)
+        self.assertIn('r.irrWhy.kind === "several"', self.sc)
+        self.assertIn('c.r.irrWhy.kind === "noequity"', self.sc)
+
+    def test_fw5_fieldsets_shrink(self):
+        self.assertEqual(self.at.count('<fieldset className="flex min-w-0 flex-col'), 3)
+        self.assertIn('const box = "max-w-full ', self.at)
+
+    def test_fw6_words(self):
+        self.assertIn("Math.abs(v) < 0.5 * 10 ** -d ? 0 : v", self.at)
+        self.assertIn('"Merchant tail after the debt and the contract"', self.sc)
+        self.assertIn('c.y.life === 1 ? "year" : "years"', self.sc)
+
+
 if __name__ == "__main__":
     unittest.main()

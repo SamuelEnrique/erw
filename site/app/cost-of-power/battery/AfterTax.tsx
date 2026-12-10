@@ -8,19 +8,32 @@
 // nothing until it is given.
 import { useMemo, useState, type ReactNode } from "react";
 import { useScenarios } from "@/components/decisions/ScenarioBlock";
-import { PCT_DEFAULT, type Assumptions } from "@/lib/battery/finance";
+import { PCT_DEFAULT, irrWhy, irrWords, resultOf, type Assumptions } from "@/lib/battery/finance";
 import { ADDERS, BONUS_FULL, FEDERAL_RATE, RECOVERY, afterTax, check, creditRate, grid, type Recovery, type TaxInputs } from "@/lib/battery/aftertax";
 import { useBattery } from "./Scenarios";
 
-const num = (v: number, d = 2) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+// chain 820, session 15005 (the laptop's row FW6): no negative zero ("-0.00" stood in the State tax column)
+const num = (v: number, d = 2) => (Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const opt = (s: string): number | null => (s.trim() === "" || !Number.isFinite(Number(s)) ? null : Number(s));
-const box = "border border-muted bg-white px-2 py-1 text-sm";
+// FW5: a select is as wide as its longest option; max-w-full keeps it inside its fieldset
+const box = "max-w-full border border-muted bg-white px-2 py-1 text-sm";
+// FW3: the financing inputs are bounded as the scenario's own are, and a typed value that is cut says so
+type Bounded = { v: number | null; cut: string | null };
+const within = (s: string, lo: number, hi: number): Bounded => {
+  const v = opt(s);
+  if (v === null) return { v: null, cut: null };
+  if (v < lo) return { v: lo, cut: `taken as ${lo}, the least` };
+  if (v > hi) return { v: hi, cut: `taken as ${hi}, the most` };
+  return { v, cut: null };
+};
+const FIRST_48E = 2022;   // IRC 48E was enacted by Pub. L. 117-169 in 2022; an earlier year of construction is not taken
 
-function Field({ label, children, note }: { label: string; children: ReactNode; note?: string }) {
+function Field({ label, children, note, cut }: { label: string; children: ReactNode; note?: string; cut?: string | null }) {
   return (
     <label className="flex flex-col gap-1 text-sm">
       <span className="font-medium">{label}</span>
       {children}
+      {cut ? <span className="text-xs font-medium" data-after-tax-cut="1">{cut}</span> : null}
       {note ? <span className="text-xs text-muted">{note}</span> : null}
     </label>
   );
@@ -53,16 +66,25 @@ export function AfterTax({ mw }: { mw: number }) {
   const [merchantCounted, setMerchant] = useState("0");
   const [maxDebt, setMaxDebt] = useState("");
 
+  const yearTyped = opt(constructionYear);
+  const yearCut = yearTyped !== null && (yearTyped < FIRST_48E || yearTyped > 2100 || !Number.isInteger(yearTyped))
+    ? `not taken: a whole year from ${FIRST_48E}, when IRC 48E was enacted (Pub. L. 117-169)` : null;
+  const elig = within(eligiblePct, 0, 100), price = within(transferPrice, 0, 1), state = within(statePct, 0, 100);
+  const bonus = within(bonusPct, 0, 100), merchant = within(merchantCounted, 0, 100), cap = within(maxDebt, 0, 100);
   const t: TaxInputs = {
-    credit: hasCredit ? { alternative, energyCommunity, domesticContent, constructionYear: opt(constructionYear) ?? NaN, eligiblePct: opt(eligiblePct) ?? 100 } : null,
-    monetize, transferPrice: opt(transferPrice), creditYear, owner, federalPct: FEDERAL_RATE, statePct: opt(statePct), stateBonus,
-    recovery, bonusPct: Math.min(100, Math.max(0, opt(bonusPct) ?? 0)), augmentation, debt, dscr: opt(dscr), sculpt,
-    merchantCountedPct: Math.min(100, Math.max(0, opt(merchantCounted) ?? 0)), maxDebtPct: opt(maxDebt), sizeKw: mw * 1000,
+    credit: hasCredit ? { alternative, energyCommunity, domesticContent, constructionYear: yearCut ? NaN : yearTyped ?? NaN, eligiblePct: elig.v ?? 100 } : null,
+    monetize, transferPrice: price.v, creditYear, owner, federalPct: FEDERAL_RATE, statePct: state.v, stateBonus,
+    recovery, bonusPct: bonus.v ?? 0, augmentation, debt, dscr: opt(dscr), sculpt,
+    merchantCountedPct: merchant.v ?? 0, maxDebtPct: cap.v, sizeKw: mw * 1000,
   };
   const missing = check(t);
   const r = useMemo(() => (rev === null ? null : afterTax(a, rev, ctx, t)), [a, rev, ctx, JSON.stringify(t)]);  // eslint-disable-line react-hooks/exhaustive-deps
+  // FW1: the page's own figures for the same scenario (lib/battery/finance.ts, resultOf), set beside the panel's
+  const page = useMemo(() => (rev === null ? null : resultOf(a, rev, ctx)), [a, rev, ctx]);
+  const why = r ? irrWhy(r.flows) : null;
   const p = t.transferPrice;
-  const prices = p === null ? [] : [p * (1 - PCT_DEFAULT / 100), p, p * (1 + PCT_DEFAULT / 100)].map((v) => Math.round(v * 1e4) / 1e4);
+  // FW2: the price's high step stops at USD 1.00 (a buyer does not pay more than a dollar for a dollar of credit)
+  const prices = p === null ? [] : [...new Set([p * (1 - PCT_DEFAULT / 100), p, Math.min(1, p * (1 + PCT_DEFAULT / 100))].map((v) => Math.round(v * 1e4) / 1e4))];
   const capexPcts = [-PCT_DEFAULT, 0, PCT_DEFAULT];
   const cells = useMemo(() => (rev === null || !r ? [] : grid(a, rev, ctx, t, capexPcts, prices)), [r]);  // eslint-disable-line react-hooks/exhaustive-deps
   const scale = mw * 1000;
@@ -79,16 +101,16 @@ export function AfterTax({ mw }: { mw: number }) {
       </p>
 
       <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <fieldset className="flex flex-col gap-2 border border-rule p-3">
+        <fieldset className="flex min-w-0 flex-col gap-2 border border-rule p-3">
           <legend className="px-1 text-sm font-semibold">The investment credit (IRC 48E)</legend>
           <label className="text-sm"><input type="checkbox" checked={hasCredit} onChange={(e) => setHasCredit(e.target.checked)} /> Claim the credit</label>
           <label className="text-sm"><input type="checkbox" checked={alternative} onChange={(e) => setAlternative(e.target.checked)} /> The 30 percent rate (prevailing wage and apprenticeship met, or under 1 MW); else 6</label>
           <label className="text-sm"><input type="checkbox" checked={energyCommunity} onChange={(e) => setEC(e.target.checked)} /> In an energy community (+10 points, or +2 at the 6 percent rate)</label>
           <label className="text-sm"><input type="checkbox" checked={domesticContent} onChange={(e) => setDC(e.target.checked)} /> Domestic content met (+10 points, or +2)</label>
-          <Field label="Year construction began" note="48E(e): full credit to 2033, 75 percent 2034, 50 percent 2035, none after">
+          <Field label="Year construction began" cut={yearCut} note="48E(e): full credit to 2033, 75 percent 2034, 50 percent 2035, none after">
             <input className={box} inputMode="numeric" value={constructionYear} onChange={(e) => setCY(e.target.value)} aria-label="Year construction began" />
           </Field>
-          <Field label="Qualified investment, percent of capital cost" note="the share of capex that is energy storage technology">
+          <Field label="Qualified investment, percent of capital cost" cut={elig.cut} note="the share of capex that is energy storage technology">
             <input className={box} inputMode="decimal" value={eligiblePct} onChange={(e) => setElig(e.target.value)} aria-label="Qualified investment, percent of capital cost" />
           </Field>
           <Field label="Turned into cash by">
@@ -98,7 +120,7 @@ export function AfterTax({ mw }: { mw: number }) {
             </select>
           </Field>
           {monetize === "transfer" ? (
-            <Field label="Price per dollar of credit, USD" note="the buyer's cash, not income to the seller (6418(b)); no default">
+            <Field label="Price per dollar of credit, USD" cut={price.cut} note="the buyer's cash, not income to the seller (6418(b)); no default">
               <input className={box} inputMode="decimal" value={transferPrice} onChange={(e) => setPrice(e.target.value)} aria-label="Price per dollar of credit" />
             </Field>
           ) : null}
@@ -110,14 +132,14 @@ export function AfterTax({ mw }: { mw: number }) {
           </Field>
         </fieldset>
 
-        <fieldset className="flex flex-col gap-2 border border-rule p-3">
+        <fieldset className="flex min-w-0 flex-col gap-2 border border-rule p-3">
           <legend className="px-1 text-sm font-semibold">Depreciation and the owner</legend>
           <Field label="Recovery period, years" note="5 is the page's (168(e)(3)(B)(vi)); its reach after Pub. L. 119-21 is not settled here">
             <select className={box} value={recovery} onChange={(e) => setRecovery(Number(e.target.value) as Recovery)} aria-label="Recovery period">
               {RECOVERY.map((y) => <option key={y} value={y}>{y}</option>)}
             </select>
           </Field>
-          <Field label="Bonus depreciation, percent" note="168(k)(1)(A): 100 for property acquired after 19 January 2025; 0 is the election out (168(k)(7))">
+          <Field label="Bonus depreciation, percent" cut={bonus.cut} note="168(k)(1)(A): 100 for property acquired after 19 January 2025; 0 is the election out (168(k)(7))">
             <input className={box} inputMode="decimal" value={bonusPct} onChange={(e) => setBonus(e.target.value)} aria-label="Bonus depreciation, percent" />
           </Field>
           <Field label="Augmentation for tax">
@@ -132,13 +154,13 @@ export function AfterTax({ mw }: { mw: number }) {
               <option value="taxpayer">a tax-paying owner: losses and credits used as they arise</option>
             </select>
           </Field>
-          <Field label="State income tax rate, percent" note="the state's own; no default (0 for none). Federal: 21 (IRC 11(b))">
+          <Field label="State income tax rate, percent" cut={state.cut} note="the state's own; no default (0 for none). Federal: 21 (IRC 11(b))">
             <input className={box} inputMode="decimal" value={statePct} onChange={(e) => setState(e.target.value)} aria-label="State income tax rate, percent" />
           </Field>
           <label className="text-sm"><input type="checkbox" checked={stateBonus} onChange={(e) => setStateBonus(e.target.checked)} /> The state follows the federal bonus</label>
         </fieldset>
 
-        <fieldset className="flex flex-col gap-2 border border-rule p-3">
+        <fieldset className="flex min-w-0 flex-col gap-2 border border-rule p-3">
           <legend className="px-1 text-sm font-semibold">The debt</legend>
           <Field label="Sized by">
             <select className={box} value={debt} onChange={(e) => setDebt(e.target.value as "share" | "dscr")} aria-label="Debt sized by">
@@ -152,10 +174,10 @@ export function AfterTax({ mw }: { mw: number }) {
                 <input className={box} inputMode="decimal" value={dscr} onChange={(e) => setDscr(e.target.value)} aria-label="Coverage target" />
               </Field>
               <label className="text-sm"><input type="checkbox" checked={sculpt} onChange={(e) => setSculpt(e.target.checked)} /> Sculpted (else level payments)</label>
-              <Field label="Merchant revenue counted, percent" note="0: the contract alone, less fixed O&M and augmentation">
+              <Field label="Merchant revenue counted, percent" cut={merchant.cut} note="0: the contract alone, less fixed O&M and augmentation">
                 <input className={box} inputMode="decimal" value={merchantCounted} onChange={(e) => setMerchant(e.target.value)} aria-label="Merchant revenue counted, percent" />
               </Field>
-              <Field label="Cap, percent of capital cost" note="empty for none">
+              <Field label="Cap, percent of capital cost" cut={cap.cut} note="empty for none">
                 <input className={box} inputMode="decimal" value={maxDebt} onChange={(e) => setMaxDebt(e.target.value)} aria-label="Debt cap, percent of capital cost" />
               </Field>
             </>
@@ -176,12 +198,24 @@ export function AfterTax({ mw }: { mw: number }) {
               <div><dt className="text-muted">Debt</dt><dd>{money(r.debt)}</dd></div>
               <div><dt className="text-muted">Equity paid in</dt><dd>{money(r.equityIn)}</dd></div>
               <div><dt className="text-muted">NPV at {num(a.hurdle)} percent</dt><dd data-after-tax-npv={r.npv}>{money(r.npv)}; USD {num((r.npv * scale) / 1e6)} million</dd></div>
-              <div><dt className="text-muted">IRR to equity</dt><dd>{r.irr === null ? "none" : `${num(r.irr, 1)} percent`}</dd></div>
+              <div><dt className="text-muted">IRR to equity</dt><dd data-after-tax-irr={why?.kind}>{why && why.kind !== "one" ? (why.kind === "several" ? "more than one" : "none") : r.irr === null ? "none" : `${num(r.irr, 1)} percent`}</dd></div>
               <div><dt className="text-muted">Payback year</dt><dd>{r.payback === null ? "none in the life" : r.payback}</dd></div>
               <div><dt className="text-muted">Coverage, lowest and mean</dt><dd>{r.minDscr === null ? "no debt" : `${num(r.minDscr)}; ${num(r.avgDscr!)}`}</dd></div>
               <div><dt className="text-muted">Loss unused at the end</dt><dd>{money(r.nolLeft)}</dd></div>
               <div><dt className="text-muted">Credit unused; expired</dt><dd>{money(r.creditLeft)}; {money(r.creditExpired)}</dd></div>
             </dl>
+            {why && why.kind !== "one" ? <p className="mt-1 max-w-3xl text-xs text-muted" data-after-tax-irr-words="1">IRR: {irrWords(why, (v) => num(v, 1))}.</p> : null}
+            {/* FW1: the scenario's figures above and this panel's differ by their conventions; said, with the settings that join them */}
+            {page ? (
+              <p className="mt-2 max-w-3xl text-sm" data-after-tax-beside="1">
+                Scenario {s.view.toUpperCase()} above, by the page&apos;s own conventions: NPV {money(page.npv)}; USD {num((page.npv * scale) / 1e6)} million,
+                IRR {page.irrWhy.kind === "one" && page.irr !== null ? `${num(page.irr, 1)} percent` : page.irrWhy.kind === "several" ? "more than one" : "none"}.
+                The page takes the scenario&apos;s own investment tax credit (none unless set above), five-year MACRS with no bonus allowance and no state tax;
+                this panel starts from a standalone project with the 100 percent bonus. At the page&apos;s defaults (no credit set above), with &quot;Claim the
+                credit&quot; off, &quot;a tax-paying owner&quot;, bonus depreciation 0 and a state rate of 0, the panel gives the page&apos;s figures to the cent
+                (read on the build of 10 December 2026). No setting here changes the page above.
+              </p>
+            ) : null}
 
             <details className="mt-4" open>
               <summary className="cursor-pointer py-1 text-sm font-medium">Each year, USD per kW</summary>
@@ -233,7 +267,7 @@ export function AfterTax({ mw }: { mw: number }) {
                     </table>
                   </div>
                 ))}
-                <p className="mt-1 text-xs text-muted">Each cell: NPV, USD per kW; IRR to equity. Capital cost and the credit&apos;s price moved by {PCT_DEFAULT} percent, the page&apos;s own step.</p>
+                <p className="mt-1 text-xs text-muted">Each cell: NPV, USD per kW; IRR to equity. Capital cost and the credit&apos;s price moved by {PCT_DEFAULT} percent, the page&apos;s own step; the price&apos;s high step stops at USD 1.00 per dollar.</p>
               </details>
             ) : null}
           </>

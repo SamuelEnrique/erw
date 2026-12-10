@@ -305,6 +305,44 @@ export function irr(fl: number[]): number | null {
   }
   return (lo + hi) / 2;
 }
+/** Chain 820, session 15005 (the laptop's row FW4): every rate from -99 to 1,000 percent at which the NPV of `fl` is
+ * zero, found on a grid of 2,000 steps (even in log(1 + rate)) and bisected in each step where the sign changes. */
+export function irrRates(fl: number[]): number[] {
+  const n = 2000, lo = Math.log(1 + IRR_LOW / 100), hi = Math.log(1 + IRR_HIGH / 100);
+  const at = (i: number) => (Math.exp(lo + ((hi - lo) * i) / n) - 1) * 100;
+  const pos = (f: number) => f >= 0;
+  const out: number[] = [];
+  let r0 = at(0), f0 = npv(r0, fl);
+  for (let i = 1; i <= n; i++) {
+    const r1 = at(i), f1 = npv(r1, fl);
+    if (Number.isFinite(f0) && Number.isFinite(f1) && pos(f0) !== pos(f1)) {
+      let a = r0, b = r1, fa = f0;
+      for (let k = 0; k < 100 && b - a > 1e-9; k++) {
+        const m = (a + b) / 2, fm = npv(m, fl);
+        if (pos(fm) === pos(fa)) { a = m; fa = fm; } else b = m;
+      }
+      out.push((a + b) / 2);
+    }
+    r0 = r1; f0 = f1;
+  }
+  return out;
+}
+/** Why a scenario's IRR is what it is (FW4): "noequity" when no equity is paid in (year 0's flow is not negative), where
+ * a rate of return to equity means nothing; "none" when no rate in the bracket sets the NPV to zero; "several" when more
+ * than one does (the rates are given); "one" otherwise. */
+export type IrrWhy = { kind: "one" | "none" | "several" | "noequity"; rates: number[] };
+export function irrWhy(fl: number[]): IrrWhy {
+  if (!(fl[0] < 0)) return { kind: "noequity", rates: [] };
+  const rates = irrRates(fl);
+  return { kind: rates.length === 0 ? "none" : rates.length > 1 ? "several" : "one", rates };
+}
+/** The words for an IRR that is not one rate, or null when it is (FW4). */
+export function irrWords(w: IrrWhy, pct: (v: number) => string): string | null {
+  if (w.kind === "noequity") return "no equity is paid in (the debt covers the whole capital cost), so there is no rate of return to equity";
+  if (w.kind === "several") return `more than one rate sets NPV to zero (${w.rates.map(pct).join(", ")} percent), so no one IRR stands for it`;
+  if (w.kind === "none") return "no single rate from -99 to 1,000 percent sets NPV to zero";
+  return null;
+}
 /** Debt coverage on a year's revenue: the contract plus the uncontracted share of the revenue, less fixed O&M, over
  * the debt payments (session 208; at a contract share of 0, revenue less fixed O&M over the debt payments, as before).
  * Null with no debt. */
@@ -329,11 +367,13 @@ export function merchantTail(a: Assumptions, revKw: number, ctx: Ctx = {}): { ye
   return { years: Math.max(0, a.life - dy), from: dy + 1, to: a.life, pv };
 }
 
-export type Result = { debt: number; coverage: number | null; npv: number; irr: number | null; toll: number | null; tail: ReturnType<typeof merchantTail> };
+export type Result = { debt: number; coverage: number | null; npv: number; irr: number | null; irrWhy: IrrWhy; toll: number | null; tail: ReturnType<typeof merchantTail> };
 /** Everything a scenario's column shows that depends on its finance, from the last twelve months' revenue per kW. */
 export function resultOf(a: Assumptions, revKw: number, ctx: Ctx = {}): Result {
   const fl = flows(a, revKw, ctx);
-  return { debt: debtService(a), coverage: coverage(a, revKw), npv: npv(a.hurdle, fl), irr: irr(fl), toll: breakevenToll(a), tail: merchantTail(a, revKw, ctx) };
+  // FW4: why the IRR is what it is; irr stays the bisection's number (the generator tab's library is held to it), and
+  // the page shows no rate where irrWhy says no equity is paid in (a debt share of 100 printed 100.6 percent)
+  return { debt: debtService(a), coverage: coverage(a, revKw), npv: npv(a.hurdle, fl), irr: irr(fl), irrWhy: irrWhy(fl), toll: breakevenToll(a), tail: merchantTail(a, revKw, ctx) };
 }
 
 /** The assumptions the sensitivity draws for a scenario: the contract's two only with a contract (session 211);
