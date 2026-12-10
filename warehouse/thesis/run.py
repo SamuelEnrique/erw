@@ -2235,10 +2235,14 @@ def window_edge(text, s, log, where):
     first = str(pts[0][0])[:4] if pts else ""
     if not first.isdigit() or re.search(rf"\b(?:begins?|starts?|since|from) (?:in )?{first}\b", text):
         return text
-    if any(re.search(r"\b(?:highest|lowest|peak(?:ed)?|record|most|fewest)\b", sent, re.I) and re.search(rf"\b{first}\b", sent) for sent in sentences(text)):
-        log(f"    {where}: a highest or lowest is named in {first}, the first year the series holds; the Fact says where the series begins")
-        return text.rstrip() + f" The series begins in {first}."
-    return text
+    out, added = [], False
+    for sent in sentences(text):
+        out.append(sent)
+        if not added and re.search(r"\b(?:highest|lowest|peak(?:ed)?|record|most|fewest)\b", sent, re.I) and re.search(rf"\b{first}\b", sent):
+            log(f"    {where}: a highest or lowest is named in {first}, the first year the series holds; the Fact says where the series begins")
+            out.append(f"The series begins in {first}.")      # straight after the sentence it bears on
+            added = True
+    return " ".join(out) if added else text
 
 
 def title_direction(title, s, log=None, where=""):
