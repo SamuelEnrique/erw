@@ -1974,6 +1974,10 @@ def count_changes(text, s, log=None, where=""):
     change in a count of things is written as a number of them, never as a percent. "up 1.1% from 94 in 2025" becomes
     "one more than the 94 of 2025"; the percent is taken out only where the count it compares with is the series' own value
     for the year named, and the latest value is the series' own."""
+    # chain 825 (run 6dd2ca: "94 in 2025, no change from 2024 (a difference of 0), and 94 in 2020, also a difference of 0
+    # over five years"): a difference of nothing is not written
+    text = re.sub(r"\s*\(a difference of 0(?:\.0+)?\)", "", text)
+    text = re.sub(r",?\s*(?:also |again )?a difference of 0(?:\.0+)?(?: over (?:the )?(?:five|ten|\d+) years)?(?=[,.;])", "", text)
     if not s:
         return text
     pts = {str(p)[:4]: v for p, v in s["points"] if v is not None}
@@ -2022,6 +2026,7 @@ _DOWN = re.compile(r"\b(?:fall(?:s|ing)?|fell|declin(?:e|es|ing|ed)|drop(?:s|pin
 _REACH = re.compile(r"\b(?:of all|than (?:any|all|every)|among all|all (?:other )?(?:power |energy )?sources|top of|highest of any|"
                     r"thanks to|driven by|because|as a result|have added|has added|added by|lifted by|pushed by|led by|"
                     r"keeps? adding|(?:are|is) adding|points? to|signals?|set to|poised|on track|will\b|"
+                    r"while \w+ (?:help|keep|lift|drive|add)\w*|help(?:s|ed|ing)? (?:the )?(?:fleet|grid|market|industry|sector)|"
                     r"as \w+ (?:approach|near|loom|arrive|come)\w*|despite|after years)\b", re.I)
 
 
@@ -2584,6 +2589,22 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for x in [x for x in rounds if isinstance(x.get("date"), dict)]:
         log(f"    capital {x['company']}: no cited source dates it; the row is left out")
     rounds[:] = [x for x in rounds if not isinstance(x.get("date"), dict)]
+    # chain 825 (run 6dd2ca: "| 2026 | Vistra Corp. | Funding | [not disclosed] | [not disclosed] |", and power purchase
+    # agreements with no amount as Capital rows): a row is money raised, with its month; an agreement to buy power is an
+    # event of the twelve months, not a round; a row with neither amount nor investor, or dated by its year alone, goes
+    def _no_row(x):
+        if re.fullmatch(r"\d{4}", str(x.get("date", ""))):
+            return "it is dated by its year alone"
+        if not isinstance(x.get("amount"), str) and not isinstance(x.get("investors"), str):
+            return "it gives neither an amount nor an investor"
+        if not isinstance(x.get("amount"), str) and re.search(r"\b(?:purchase|offtake|supply|tolling|service) agreement|\bagreement\b|\bcontract\b", str(x.get("kind", "")), re.I):
+            return "it is an agreement to buy power or a service, with no money raised"
+        return ""
+    for x in rounds:
+        why = _no_row(x)
+        if why:
+            log(f"    capital {x['company']}: {why}; the row is left out")
+    rounds[:] = [x for x in rounds if not _no_row(x)]
     # session 14500 (the verdict on run d29458: Kairos Power's round read "not confirmed" beside a page titled "Raises
     # $643 Million"): a company that is not listed and has no confirmed round takes it from its own Capital row, when
     # that row is not public money alone: the row's name, amount and month
@@ -2766,6 +2787,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     timing = {"stage": tim["stage"], "text": F(T(w.get("timing", ""), sorted({i for e in tim["evidence"] for i in e["sources"]}), "timing")),
               "evidence": kept([T(e["text"], e["sources"], "timing evidence") for e in tim["evidence"] if keep(e["sources"])]),
               "changed": changed[:10]}
+    if not clean(timing["text"].get("text", "") if isinstance(timing["text"], dict) else "") and changed:
+        # chain 825 (run 6dd2ca: "Stage: deploying." and nothing after it): the stage's line, when every sentence of it was
+        # cut, is the latest dated event of the twelve months, with its date
+        e = changed[0]
+        timing["text"] = {"text": f"The latest event, in {iso_in_words(e['date'])}: {e['text']['text'][:1].lower() + e['text']['text'][1:]}"
+                          if not re.match(r"[A-Z][a-z]+ [A-Z]", e["text"]["text"]) else f"The latest event, in {iso_in_words(e['date'])}: {e['text']['text']}",
+                          "sources": e["text"]["sources"]}
+        log(f"    timing: every sentence of its line was cut; the latest event stands in its place: {timing['text']['text'][:100]!r}")
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
