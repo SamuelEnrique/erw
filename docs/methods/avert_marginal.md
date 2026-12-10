@@ -41,3 +41,15 @@ A second check comes from the generator tab (`docs/methods/battery_carbon.md`, s
 - `warehouse/connectors/epa_avert.py` (three requests, none while the saved files are on the machine; raw under `warehouse/raw/epa_avert/`).
 - `warehouse/derived/battery_carbon_marginal.py`, `warehouse/derived/generator_carbon_marginal.py`, and the worked records built by `warehouse/derived/decision_records.py` with the marginal reader: the site files that use the hourly table.
 - `tests/test_session15802.py`.
+
+## 5. The large-load page (chain 840, part D; kept for after 20 December 2026)
+
+The large-load cost page gives a load's carbon at the grid's monthly average, weighted by the load's energy in each month (`site/lib/datacenter/answers.ts` `l12Carbon`, drawn by `site/app/cost-of-power/LoadAnswers.tsx` `HowClean`; both frozen to the end of 20 December 2026). The marginal figure beside it is built and kept on the branch `wip/c840-D`:
+
+- `warehouse/derived/load_carbon_marginal.py` writes `site/data/load_carbon_marginal.json`: for each UTC month from January 2024 to December 2026, the mean of the month's hours at AVERT's rate for the hour's month and local standard hour (the profile of section 2), for ERCOT (avert:texas) and CAISO (avert:california). No other grid.
+- `site/lib/loadcarbonmarginal.ts` `l12Marginal`: the month values weighted by the load's energy, over the months the average figure counts, so both rows cover the same months; the tonnes a year apply the rate to the year's whole energy, as the average figure does. Only a load that draws the same power in every hour (the page's "flat" way) is computed; for the flexible and shifting ways the row says it is not computed (their rate depends on which hours they run, and the month values hold no hours).
+- `site/app/cost-of-power/LoadCarbonMarginal.tsx`: the row for site A and site B. Tests: `site/scripts/test-load-carbon-marginal.mjs`.
+
+For a flat load over December 2025 to November 2026, on the months the monthly average holds (10 of 12 at ERCOT, 6 of 12 at CAISO, as `carbon_intensity_monthly` stood on 10 December 2026): ERCOT 302.6 kg per MWh at the average, 562.1 at the marginal rate (1.86 times); CAISO 128.3 and 433.5 (3.38 times). Both figures say the load adds CO2; the marginal one says it adds more. Which row leads is Samuel's ruling; the average row stays first and unchanged.
+
+To wire it in after 20 December, two changes and nothing else: in `answers.ts`, after `const carbon = ...`, keep the flat way's months and the months the average counted (`flat: months.flat, counted: l12.filter((m) => monthly.some((r) => r.ts_utc.startsWith(m)))`) on `carbon`; in `LoadAnswers.tsx` `HowClean`, under the paragraph of the average figure, `<LoadCarbonMarginal a={{ grid: f.grid, place: f.place, flat: c.flat, counted: c.counted }} b={...the same for scenario B's site...} l12={...the page's twelve months...} way={w.a} mw={...the load's MW...} />`. Then the snapshot of the live pages, as for any deploy.
