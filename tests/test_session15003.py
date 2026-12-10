@@ -30,7 +30,8 @@ class WorkedFile(unittest.TestCase):
         cls.doc = json.loads(read(WORKED))
 
     def test_three_records_in_order(self):
-        self.assertEqual([r["kind"] for r in self.doc["records"]], ["battery", "load", "flexible"])
+        # session 15005 (part D): the fourth, the large load's own gas plant
+        self.assertEqual([r["kind"] for r in self.doc["records"]], ["battery", "load", "flexible", "gas"])
 
     def test_every_table_has_its_facts(self):
         for r in self.doc["records"]:

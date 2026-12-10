@@ -31,6 +31,11 @@ import { attempt } from "@/lib/supabase";
 import { NoData } from "@/components/NoData";
 import { LICENSE_NEEDED, licenseHeldGrid, licenseReason } from "@/lib/license";  // session 215; LICENSE_NEEDED session 11405
 import { XY } from "./Charts";
+// chain 820, session 15004 (part C): Texas by zone and hour from ERCOT's 60-day SCED disclosure, for the internal view
+// alone (no published figure covers its months, so it stays internal: docs/methods/ercot_sced_curtailment.md)
+import { internalRequest } from "@/lib/internalview";
+import zonesJson from "@/data/curtailment/ercot_zones.json";
+import { TexasZones, type ZonesFile } from "./TexasZones";
 
 // session 215: the price table whose hold the free-energy and worth sections of a grid take their words from
 const priceTableOf = (grid: string) => (grid === "isone" ? "isone_dam_zone_prices" : grid === "nyiso" ? "nyiso_dam_zone_prices" : "iso_dam_hub_prices");
@@ -46,6 +51,8 @@ import { Blank, FreeEnergy, N, Texas, Worth, ercotWholeMonths, freeChoice, type 
 // lib/freeenergy.ts); every rule and every grid's own paragraph is in the Method note (docs/methods/curtailment.md). A
 // figure that is not held is a short placeholder with its reason on hover. Every chart answers the mouse (Charts.tsx).
 export const metadata: Metadata = { title: "Curtailment" };
+// chain 820, session 15004: drawn for each request (it read its search parameters already); it reads the internal cookie
+export const dynamic = "force-dynamic";
 
 const profile = profileJson as unknown as CurtFile;
 const shares = sharesJson as unknown as SharesFile;
@@ -210,6 +217,7 @@ function California({ c, period, r }: { c: Choice; period: string; r: Row }) {
 
 export default async function CurtailmentPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
+  const internal = await internalRequest();
   const q = Object.fromEntries(Object.entries(sp).map(([k, v]) => [k, typeof v === "string" ? v : undefined]));
   const c = choiceOf(q);
   const g = gridOf(c.grid);
@@ -343,6 +351,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
           ) : null}
           {c.grid === "caiso" ? <California c={keep} period={period} r={r} /> : null}
           {c.grid === "ercot" ? <Texas file={ercot} estimate={FACE.ercot.line} /> : null}
+          {c.grid === "ercot" && internal ? <TexasZones file={zonesJson as unknown as ZonesFile} /> : null}
 
           {/* session 215: the prices behind "Where free energy is" and "What it is worth" are the grid's own hub and zone
               tables (free_energy.json and worth.json name them); a grid whose tables are "license needed" today

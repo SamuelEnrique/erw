@@ -6,15 +6,22 @@ import { useEffect, useState } from "react";
 import { citation, countOf, difference, loadRecords, removeRecord, type DecisionRecord, type Option } from "@/lib/decisionrecord";
 
 const usd = (v: number | null, signed = false) => (v === null ? null : `${signed && v > 0 ? "+" : v < 0 ? "-" : ""}USD ${Math.abs(Math.round(v)).toLocaleString("en-US")}`);
+// session 15005 (FW12): a table that is public while some publishers' rows in it are held says which applies to the record
+const licenseWords = (license: string, status?: string) => (status && /license needed/i.test(status)
+  ? `${license} for the rows this record reads; other publishers' rows in the table are held (license needed)`
+  : `${license}${status ? ` (${status})` : ""}`);
 const tons = (v: number | null, signed = false) => (v === null ? null : `${signed && v > 0 ? "+" : v < 0 ? "-" : ""}${Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: 0 })} t CO2`);
 
-function Side({ o }: { o: Option }) {
+// session 15005 (FW15): each figure's span beside it, so dollars over a life and tons over a year are not read as one period
+const Over = ({ w }: { w?: string }) => (w ? <span className="ml-1 text-xs text-muted" data-over>{w}</span> : null);
+
+function Side({ o, usdOver, tOver }: { o: Option; usdOver?: string; tOver?: string }) {
   return (
     <div className="border border-rule p-2" data-option={o.label.slice(0, 1)}>
       <p className="text-sm font-semibold">{o.label}</p>
       <p className="text-xs text-muted">{o.place}, {o.mw.toLocaleString("en-US", { maximumFractionDigits: 2 })} MW</p>
-      <p className="mt-1 text-lg tabular-nums" data-usd>{usd(o.usd) ?? <span className="text-sm text-muted">USD not held: {o.usdWhy}</span>}</p>
-      <p className="text-lg tabular-nums" data-t>{tons(o.t) ?? <span className="text-sm text-muted">t CO2 not held: {o.tWhy}</span>}</p>
+      <p className="mt-1 text-lg tabular-nums" data-usd>{usd(o.usd) ? <>{usd(o.usd)}<Over w={usdOver} /></> : <span className="text-sm text-muted">USD not held: {o.usdWhy}</span>}</p>
+      <p className="text-lg tabular-nums" data-t>{tons(o.t) ? <>{tons(o.t)}<Over w={tOver} /></> : <span className="text-sm text-muted">t CO2 not held: {o.tWhy}</span>}</p>
       {o.rows?.length ? (
         <dl className="mt-1 text-xs">
           {o.rows.map(([k, v]) => (
@@ -41,12 +48,14 @@ function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
       <h2 className="text-lg font-semibold">{r.question}</h2>
       <p className="text-xs text-muted">{r.period}. Dollars: {r.usdWords}. Tons: {r.tWords}.</p>
       <div className="mt-2 grid gap-2 md:grid-cols-[1fr_1fr_14rem]">
-        <Side o={r.a} />
-        <Side o={r.b} />
+        <Side o={r.a} usdOver={r.usdOver} tOver={r.tOver} />
+        <Side o={r.b} usdOver={r.usdOver} tOver={r.tOver} />
         <div className="border border-rule bg-panel p-2" data-difference>
           <p className="text-sm font-semibold">B less A</p>
           <p className="mt-1 text-lg tabular-nums">{usd(du, true) ?? <span className="text-sm text-muted">not held</span>}</p>
-          <p className="text-lg tabular-nums">{tons(dt, true) ?? <span className="text-sm text-muted">not held</span>}</p>
+          {r.tSame
+            ? <p className="text-sm" data-t-same>{r.tSame}</p>
+            : <p className="text-lg tabular-nums">{tons(dt, true) ?? <span className="text-sm text-muted">not held</span>}</p>}
           <p className="mt-1 text-xs text-muted">Modeled. A difference, not a saving.</p>
         </div>
       </div>
@@ -57,7 +66,7 @@ function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
             <tr key={t.table} className="border-t border-rule align-top">
               <td className="pr-2 font-mono">{t.table}</td>
               <td className="pr-2">{t.publishers}</td>
-              <td className="pr-2">{t.license}{t.status ? ` (${t.status})` : ""}</td>
+              <td className="pr-2">{licenseWords(t.license, t.status)}</td>
               <td className="whitespace-nowrap">{t.retrieved}</td>
             </tr>
           ))}
@@ -78,15 +87,21 @@ export function Decisions({ worked }: { worked: DecisionRecord[] }) {
   const [read, setRead] = useState(false);
   useEffect(() => { setMine(loadRecords()); setRead(true); }, []);
   const all = [...mine, ...worked];
-  const c = countOf(all), cw = countOf(worked);
+  const c = countOf(all);
   return (
     <>
-      <p className="mb-4 border border-rule bg-panel p-2 text-sm" data-count={c.records} role="status">
-        <strong>{c.records.toLocaleString("en-US")}</strong> records ({worked.length} worked, {read ? mine.length : "…"} made in this browser), covering{" "}
-        <strong>{c.mw.toLocaleString("en-US", { maximumFractionDigits: 0 })} MW</strong> across both options of each, and{" "}
-        <strong>{c.tDifference.toLocaleString("en-US", { maximumFractionDigits: 0 })} t CO2</strong> between the options, the size of each difference summed over the{" "}
-        {c.tHeld} records where both are held (the worked records alone: {cw.tDifference.toLocaleString("en-US", { maximumFractionDigits: 0 })} t). Modeled, at average rates; not savings.
-      </p>
+      <div className="mb-4 border border-rule bg-panel p-2 text-sm" data-count={c.records} role="status">
+        <p>
+          <strong>{c.records.toLocaleString("en-US")}</strong> records ({worked.length} worked, {read ? mine.length : "…"} made in this browser), for projects of{" "}
+          <strong>{c.mw.toLocaleString("en-US", { maximumFractionDigits: 0 })} MW</strong> in all (each record&apos;s option A{c.shared ? `; a project two records share, at the same place and size, counted once: ${c.shared} ${c.shared === 1 ? "record repeats" : "records repeat"} one, as worked records 2 and 4 share one load` : ""}).
+          B less A in tons, record by record (never added: a battery&apos;s tons avoided and a load&apos;s tons caused are different things):
+        </p>
+        <ul className="ml-4 list-disc" data-count-tons={c.tByRecord.length}>
+          {c.tByRecord.map((x) => <li key={x.id}>{tons(x.t, true)}: {x.question}</li>)}
+        </ul>
+        {c.tSame ? <p>{c.tSame} more with the same dispatch in A and B, so no difference in CO2 to show.</p> : null}
+        <p className="text-muted">Modeled, at average rates; not savings.</p>
+      </div>
       {mine.length ? <h2 className="mb-2 text-xl">Made in this browser</h2> : null}
       {mine.map((r) => <Record key={r.id} r={r} onRemove={() => { removeRecord(r.id); setMine(loadRecords()); }} />)}
       <h2 className="mb-2 text-xl">Worked records</h2>
