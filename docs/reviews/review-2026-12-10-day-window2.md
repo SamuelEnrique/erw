@@ -53,6 +53,9 @@ Lab-desktop window 2, sessions 16000 onward. Last written 23:25 UTC, 10 December
   - **No wrong number: nine answers, nine right by hand.** A false premise was corrected in the first words.
   - **Worst fault (BW20):** three refusals say the warehouse does not hold a table it holds, and that Research's own stored cards read (crude by state, gas in storage, nuclear outages). Worth mending before Friday if a typed question is shown.
   - Also: the large number on five of nine cards is not the answer (BW21); a "should I build" question was answered with a lean (BW22); "43 hours" were quarter hours added up (BW23).
+- **Research's new written answers (window 1's next branch, thirteen cards on oil and power), read with 24 questions beside them, no model call:** [`docs/state/c845/research_edge.md`](../state/c845/research_edge.md).
+  - **14 cards, every figure right by hand; 10 refusals, none a card about another thing.**
+  - Three cards step sideways when a question adds a word the card has none for: "including the Strategic Petroleum Reserve", "premium", "to Japan" (BW27 to BW29; all can wait).
 - **No fourth report niche:** none of the three cleared, so long-distance transmission was not run.
 
 ## Dollars
