@@ -1319,6 +1319,38 @@ _STATUS_WORDS = {
 _BOUGHT = r"\b(?:buys|bought|acquires|acquired|snaps up|acquisition of|completes? (?:its )?(?:purchase|acquisition) of|also owns|owns|sells)\b[^.;]{{0,90}}\b{head}\b"
 _LISTED = (r"\((?:NYSE|Nasdaq|NASDAQ|NYSE American)\s*:\s*([A-Z]{1,5})\)|\b(?:NYSE|Nasdaq|NASDAQ)\s*:\s*([A-Z]{1,5})\b|"
            r"listed on the (?:New York Stock Exchange|Nasdaq[\w ]*)[^.]{0,60}?(?:symbol|ticker)[^A-Za-z]{0,6}([A-Z]{1,5})\b")
+_MONTH_WORDS = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December", "The", "This", "That"}
+
+
+def stage_twin(part, iso, ids, events):
+    """The stage's event a Risk's dated sentence tells of: one of the same month (by its month alone, or on the same
+    day) that shares a page with the Risk and the most names with the sentence (one at least), else None."""
+    caps = lambda t: set(re.findall(r"\b[A-Z][A-Za-z]{2,}\b", t or "")) - _MONTH_WORDS      # noqa: E731
+    best, n = None, 0
+    for y in events:
+        if y["date"][:7] != iso[:7] or (len(y["date"]) > 7 and y["date"] != iso) or not set(y.get("ids") or []) & set(ids or []):
+            continue
+        k = len(caps(y.get("what")) & caps(part))
+        if k > n:
+            best, n = y, k
+    return best
+
+
+def day_from_own_text(changed, log):
+    """A line the list holds by its month whose own sentence names a day of that month ("ordered ... on 14 October
+    2026") is listed on that day (datacenter run 41dc6a: the same order stood on 2026-10 and, from a Risk, on 2026-10-14)."""
+    for x in changed:
+        if len(x["date"]) != 7:
+            continue
+        for d, mon, y in re.findall(r"\bon (\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})\b", x["text"]["text"]):
+            iso = dt.datetime.strptime(f"{d} {mon} {y}", "%d %B %Y").date().isoformat()
+            if iso[:7] == x["date"]:
+                log(f"    last twelve months: a line of {x['date']} names its own day; listed on {iso}: {x['text']['text'][:80]!r}")
+                x["date"] = iso
+                break
+    return changed
+
+
 def no_remark_parts(investors):
     """Chain 845 (storage run 9406ae, a Capital row's investors: "HSBC (arranged the debt facility); equity investors not
     named in this passage"): a part of the cell that is the writer's remark about its notes names no one and is taken out."""
@@ -3538,6 +3570,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # approvals stood in Risks with its day and not in the list): a sentence of a Risk, already checked, that names a day
     # inside the twelve months is offered to the list with the Risk's sources, when no listed event holds that day
     _MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+    day_from_own_text(changed, log)
     for rk in risks:
         how_ = rk["how"]["text"] if isinstance(rk.get("how"), dict) else str(rk.get("how") or "")
         for sent in sentences(how_):
@@ -3557,7 +3590,22 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # a flare-up ... on 18 September 2026." stood in the list): of a sentence in two parts, the part with the day
             part = next((c.strip() for c in sent.split("; ") if m.group(0) in c), sent.strip()) if "; " in sent else sent.strip()
             part = part[:1].upper() + part[1:] + ("" if part.endswith(".") else ".")
-            changed.append({"date": iso, "text": {"text": part, "sources": list(ids_ or rk.get("sources") or [])}})
+            ids_ = list(ids_ or rk.get("sources") or [])
+            # chain 845 (datacenter run 41dc6a: "Five grid operators filed responses to its show cause orders on 13 and 16
+            # November 2026.", a part of a Risk's sentence whose "its" points at the sentence before; and the governor's
+            # order stood twice, on its day from the Risk and on its month from the stage): where the stage holds the
+            # event (the same month, a page in common), its own sentence is the line, on the Risk's day
+            twin = stage_twin(part, iso, ids_, getattr(r, "year_events", None) or [])
+            if twin:
+                listed = next((x for x in changed if x["date"][:7] == iso[:7] and len(x["date"]) == 7 and set(x["text"]["sources"]) & set(twin["ids"])
+                               and x["text"]["text"][:60] == clean(twin["what"])[:60]), None)
+                if listed:
+                    log(f"    last twelve months: a Risk's sentence gives the day ({iso}) of a line the list holds by its month: {listed['text']['text'][:90]!r}")
+                    listed["date"] = iso
+                    weighty.add((iso, listed["text"]["text"]))
+                    continue
+                part, ids_ = clean(twin["what"]), list(twin["ids"])
+            changed.append({"date": iso, "text": {"text": part, "sources": ids_}})
             # both readers of datacenter try 4: the governor's audit, the commission's rule and the act of 3 December stood
             # in Risks and were cut from the list by leases and purchases of the stage's second rank
             weighty.add((iso, part))
@@ -3608,7 +3656,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # sentence stays in the year's list
             named = page_title(clean(page.get("title") or "")[:200], page["url"])
             # a letter's first line is not its title ("1 Department of Energy Washington, DC 20585 July 16, 2026")
-            titled = len(named.split()) >= 3 and not re.match(r"\d", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
+            # datacenter run 41dc6a: a press page's headline is not the action's name ("AI data centers just got a
+            # government-mandated fast lane to the grid" for the Commission's orders): the title of the maker's own page only
+            titled = (len(named.split()) >= 3 and not re.match(r"\d", named) and not re.search(r"\b[A-Z]{2} \d{5}\b|: [\w%.-]+\.(?:pdf|htm|html)$", named)
+                      and ev.primary_kind(page["url"]) in ("agency or regulator", "grid operator"))
             policy["actions"].append({"date": e["date"], "agency": actor, "title": named if titled else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \

@@ -345,6 +345,9 @@ _GRID_MEASURES = re.compile(r"\bper\b|%|\bpercent|\bprices?\b|\bauctions?\b|\bcl
                             r"|\bcurtail|\bcongestion\b|\binterconnection requests?\b", re.I)
 
 
+_GRID_WAITS = re.compile(r"\b(?:wait|waits|waiting|waited)\b[^.]{0,40}\b(?:months|years)\b|\b(?:months|years)\b[^.]{0,30}\b(?:to connect|to interconnect|in the queue)\b", re.I)
+
+
 def place_only(what, parties=""):
     """The sentence without a held grid's name where the grid is only the place of a company's own event."""
     if not _HELD_NAME.search(what):
@@ -352,6 +355,11 @@ def place_only(what, parties=""):
     # "at 11 PJM units" is the place too; a grid that acts ("PJM announced ...") keeps its name, and so the sentence stays whole
     again = _HELD_ADJ.sub("", _HELD_PLACE.sub("", what))
     if _HELD_NAME.search(again) or _GRID_MEASURES.search(again) or not whole_sentence(again):
+        return what
+    # chain 845 (datacenter run 41dc6a: "Active projects in PJM and ERCOT wait 36 to 48 months" became "Active projects and
+    # ERCOT wait 36 to 48 months"): a held grid named beside another grid ("in PJM and ERCOT") is not the place of one
+    # company's event, and how long projects wait to connect is what a grid measures: the sentence stays whole, and is cut
+    if re.search(_HELD_PLACE.pattern + r"\s*(?:,|and|or)\s+(?:the\s+)?(?:ERCOT|CAISO|[A-Z]{3,6}\b)", what) or _GRID_WAITS.search(what):
         return what
     return again
 

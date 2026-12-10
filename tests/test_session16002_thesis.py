@@ -277,6 +277,25 @@ class OneLineAnEventAndNoRemarks(unittest.TestCase):
         self.assertEqual(R.stage_keeps(Run(), changed, {1: "regulatory in nature", 2: "home batteries"}, said.append), {2: "home batteries"})
         self.assertEqual(len(said), 1)
 
+    def test_a_line_takes_the_day_its_own_sentence_names_and_a_risk_finds_the_stages_sentence(self):
+        line = lambda d, t, s: {"date": d, "text": {"text": t, "sources": s}}      # noqa: E731
+        got = R.day_from_own_text([line("2026-10", "Oregon Governor Tina Kotek ordered regulators on 14 October 2026 to pause permits.", ["S63"]),
+                                   line("2026-09", "A filing of 3 August 2026 was answered.", ["S1"])], lambda *_: None)
+        self.assertEqual([x["date"] for x in got], ["2026-10-14", "2026-09"])
+        events = [{"date": "2026-11", "what": "Five grid operators filed proposals responding to Federal Energy Regulatory Commission show cause orders.", "ids": ["S70"]},
+                  {"date": "2026-11-17", "what": "Texas Commission on Environmental Quality resumed reviewing permits.", "ids": ["S70"]},
+                  {"date": "2026-08", "what": "Texas Governor Greg Abbott announced a moratorium.", "ids": ["S59"]}]
+        twin = R.stage_twin("Five grid operators filed responses to its show cause orders on 13 and 16 November 2026.", "2026-11-16", ["S186", "S70"], events)
+        self.assertEqual(twin["date"], "2026-11")
+        self.assertIsNone(R.stage_twin("Five grid operators filed responses.", "2026-11-16", ["S5"], events))       # no page in common
+        self.assertEqual(R.stage_twin("Texas froze new grid approvals on 3 August 2026.", "2026-08-03", ["S59"], events)["date"], "2026-08")
+
+    def test_a_held_grid_beside_another_grid_is_not_a_place(self):
+        s = "Active projects in PJM and ERCOT wait 36 to 48 months in the zones where datacenters are growing."
+        self.assertEqual(R.ev.place_only(s), s)      # stays whole, and the writer's check cuts it for the held grid's figure
+        t = "Vistra signed an agreement for 2,176 MW from three nuclear plants in the PJM Interconnection."
+        self.assertNotIn("PJM", R.ev.place_only(t))
+
     def test_a_remark_about_the_notes_is_no_investor(self):
         self.assertEqual(R.no_remark_parts("HSBC (arranged the debt facility); equity investors not named in this passage"), "HSBC (arranged the debt facility)")
         self.assertEqual(R.no_remark_parts("HSBC Bank USA; SMBC"), "HSBC Bank USA; SMBC")
