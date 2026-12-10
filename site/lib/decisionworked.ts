@@ -43,6 +43,13 @@ type WorkedFile = {
   ];
 };
 export const WORKED = worked as unknown as WorkedFile;
+// chain 820, session 15005 (the laptop's row FW20): the worked records are a dated snapshot, so a period that names a
+// page's twelve months says when, from the file's own build time ("10 December 2026")
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+export const builtDay = (iso: string): string => {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? "a date the file does not state" : `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+};
 const FILES: Record<string, YearFile[]> = {
   ercot: [ercot2025, ercot2026] as unknown as YearFile[],
   caiso: [caiso2025, caiso2026] as unknown as YearFile[],
@@ -95,7 +102,7 @@ function batteryRecord(): DecisionRecord {
   const [x, y] = r.options;
   return {
     id: "worked-battery", made: WORKED.built, from: "worked", question: r.question,
-    period: `${span2(x.months[0], x.months[x.months.length - 1])} (the battery tab's last twelve months)`,
+    period: `${span2(x.months[0], x.months[x.months.length - 1])} (the battery tab's last twelve months when this record was built, ${builtDay(WORKED.built)})`,
     usdWords: `USD of after-tax net present value to equity over the life, at the tab's hurdle rate of ${defaultsOf(COSTS[2]).hurdle} percent, from these twelve months' revenue (the tab's model); year 1 alone carries the bonus allowance's deduction, so no single year stands for the life`,
     tWords: "t CO2 avoided over the twelve months (discharge less charge, each hour at ERCO's average rate; the charge still stored at a day's end left out, as the model's next day starts empty), not marginal",
     // session 15005 (FW13): the tab's other after-tax figures in one line, so a reader can set this record beside them
@@ -161,7 +168,7 @@ function loadRecord(): DecisionRecord {
   const per = (o: typeof a) => (o.months.length ? span2(o.months[0], o.months[o.months.length - 1]) : "no months");
   return {
     id: "worked-load", made: WORKED.built, from: "worked", question: r.question,
-    period: same ? `${per(a)} (the last twelve months complete at both grids)` : `A: ${per(a)}; B: ${per(b)}`,
+    period: same ? `${per(a)} (the last twelve months complete at both grids when this record was built, ${builtDay(WORKED.built)})` : `A: ${per(a)}; B: ${per(b)}`,
     usdWords: "USD paid for energy over the twelve months at the wholesale real-time price (the datacenter page's model)",
     tWords: "t CO2 over the twelve months at the balancing authority's hourly average rate, not marginal",
     usdOver: "over the twelve months", tOver: "over the twelve months, the hours held at both grids",

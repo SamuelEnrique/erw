@@ -125,6 +125,13 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   // the 10th percentile, median and 90th of the storage nodes, the hub's own spread over the same days, and the share of
   // nodes wider than the hub; the twelve months' means weighted by the days held. Shown beside the figures, added to none.
   const l12m = lastTwelve(ms)?.map((r) => r.m) ?? [];
+  // chain 820, session 15005 (the laptop's row FW19): ERCOT's twelve months stop while its ancillary prices are held
+  // (ercot_as_prices, newest hour 30 October 2026, held by the ruling of 6 November 2026). Said in the internal view only,
+  // and only while the newest month held is two or more months behind the current one (one is the usual lag)
+  const lastHeld = l12m.length === 12 ? l12m[11] : null;
+  const now = new Date();
+  const behind = lastHeld ? now.getUTCFullYear() * 12 + now.getUTCMonth() - (Number(lastHeld.slice(0, 4)) * 12 + Number(lastHeld.slice(5, 7)) - 1) : 0;
+  const ercotWaits = internal && asked.grid === "ercot" && lastHeld !== null && behind >= 2;
   const nodeRead = asked.grid === "ercot" && g.entity === "ercot:HB_HUBAVG" && l12m.length === 12 ? await storageRows() : null;
   type NodeMonth = { m: string; ts: string } & Record<(typeof nodeVars)[number], number>;
   const nodeMonths: NodeMonth[] | null = nodeRead?.ok ? (() => {
@@ -294,6 +301,14 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
 
                 <div data-question="2">
                 <ToolSection title="Is it worth building?" id="scenarios">
+                  {ercotWaits && lastHeld ? (
+                    <p className="mb-4 max-w-3xl text-sm text-muted" data-ercot-months-wait="1">
+                      ERCOT&apos;s last twelve months end with {monthName(lastHeld)} and stay there for now. The model needs ERCOT&apos;s
+                      day-ahead ancillary prices, which the warehouse holds to 30 October 2026: ERCOT publishes them on paths its robots
+                      file disallows, and since a ruling of 6 November 2026 the warehouse does not ask those paths. The months move when
+                      those prices come in by another way.
+                    </p>
+                  ) : null}
                   {/* chain 820, session 15001: the CO2 row, the internal view only (lib/battery/carbon.ts) */}
                   <Scenarios x={x} carbon={internal ? carbonCase(carbonData as unknown as CarbonFile, x.grid, x.strat, x.dur) : null} carbonOn={internal}
                     record={internal ? { place: `${g.name}, ${g.entity?.split(":")[1] ?? g.hub}`, tables: batteryTables() } : null} />

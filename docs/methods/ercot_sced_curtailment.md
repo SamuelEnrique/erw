@@ -47,7 +47,6 @@ The chain asked for calendar 2025 and 2026. ERCOT's public list no longer holds 
 No published figure covering February to August 2026 was found. The published figures found are full years:
 
 - 2025: 9.8 TWh of wind and solar curtailment, S&P Global Market Intelligence, "Renewable energy curtailment offers a surplus opportunity for Texas data centers", 5 May 2026 (https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/05/renewable-energy-curtailment-offers-a-surplus-opportunity-for-texas-data-centers). The page refused the ERW's reader, so the figures are as a search engine quoted them (read again 10 December 2026).
-- 2024: over 8 TWh, Modo Energy.
 
 A comparison of different months would not test the method, so under the chain's rule the table stays internal. The result is set out in "Results" below.
 

@@ -104,5 +104,22 @@ class FW13And15Spans(unittest.TestCase):
         self.assertIn("<Over w={usdOver} />", read("site", "app", "internal", "decisions", "Decisions.tsx"))
 
 
+class FW17To20(unittest.TestCase):
+    def test_fw17_no_published_figure_without_its_page(self):
+        self.assertNotIn("Modo Energy.", read("docs", "methods", "ercot_sced_curtailment.md"))
+
+    def test_fw19_ercot_months_wait_said_in_the_internal_view(self):
+        p = read("site", "app", "cost-of-power", "battery", "page.tsx")
+        self.assertIn('const ercotWaits = internal && asked.grid === "ercot" && lastHeld !== null && behind >= 2;', p)
+        self.assertIn('data-ercot-months-wait="1"', p)
+        self.assertIn("robots", p[p.index('data-ercot-months-wait="1"'):][:600])
+
+    def test_fw20_record_period_dated(self):
+        w = read("site", "lib", "decisionworked.ts")
+        self.assertIn("(the battery tab's last twelve months when this record was built, ${builtDay(WORKED.built)})", w)
+        self.assertIn("when this record was built, ${builtDay(WORKED.built)})", w)
+        self.assertNotIn("(the battery tab's last twelve months)`", w)
+
+
 if __name__ == "__main__":
     unittest.main()
