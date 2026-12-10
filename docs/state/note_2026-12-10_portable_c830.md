@@ -2,7 +2,30 @@
 
 Energy Research Warehouse (ERW). Kept current; newest state first. Session 15400. First commit 08:29 UTC on 10 December 2026 (00:29 PST). Step by step: `docs/state/progress_c830.md`. For Samuel in plain bullets: `docs/reviews/accelerator-2026-12-10/portable.md`.
 
-## Where it stands (10:17 UTC)
+## Where it stands (10:28 UTC)
+
+- **Rows: 18 for window 1 (FW1 to FW18), 11 for window 2 (FV1 to FV11); none mended; nothing from either window names this laptop.** Since 10:17: FV9 sized from the live set (`runs/c830/premium_two_hubs.py`), FV11 (a Research card's source line names every publisher its tables hold, MISO and the held grids included), FW17 (a published figure with no address in the new curtailment note), FW18 (the battery tab and the generator tab name one carbon figure two ways; which words is Samuel's).
+- **Checked and right, and written as right in the windows' files:** three of window 2's five stored Research answers, recomputed from the live set read only (`runs/c830/live_two_answers.py`, `premium_two_hubs.py`); window 1's Texas-by-zone page file re-added in every direction (`runs/c830/zones_file.py`); the generator tab's CO2 figures by the note's own sum.
+- **`friday.md` was read through whole at 10:26 and made to agree with itself:** step 5 shows the stored second card and the two stored refusals and types nothing; "What not to click" has four more lines; the Thesis Builder line is window 2's table (nuclear and datacenter stopped after three tries each).
+- **Branches read as code, with the heads read:** `wip/c820e-decisions` `0f995a8de`; `wip/c820f-curtail` `aad28bea1` (it carries the decisions branch, Texas by zone and the generator tab's CO2 row); `wip/c825` `92afbca03` (the Research page, its method note, Thesis Builder's mends). None changes a file of the freeze's list (10:22 UTC).
+- **To finish part B's browser reads on ONE build, when 2,000 MB is free** (10:27 UTC: 623 MB; nothing of this chain's is running). The two windows' branches merge cleanly with each other (`git merge-tree`, 10:28 UTC, exit 0), so one local merge carries steps 3, 4 and 5:
+  1. In `C:\Users\lossa\Documents\erw-look`: `git fetch origin`, `git checkout --detach origin/wip/c820f-curtail`, `git merge --no-edit origin/wip/c825`, `git merge --no-edit origin/main` (local only, never pushed).
+  2. `powershell -NoProfile -ExecutionPolicy Bypass -File runs\c780\build.ps1 -Mode build -Who c830 -Port 3780 -Checkout C:\Users\lossa\Documents\erw-look`, then the same with `-Mode serve`.
+  3. `$env:C780_BASE = "http://localhost:3780"`, then, one at a time (a browser needs 1,500 MB): `node runs\c830\walk_look.mjs > runs\c830\walk_look.out 2>&1`; `node runs\c830\walk_research.mjs > runs\c830\walk_research.out 2>&1` (written at 10:28, syntax checked, not run: it types nothing and presses nothing); `node runs\c830\walk_ask.mjs > runs\c830\walk_ask.out 2>&1`.
+  4. The build script with `-Mode stop`. Then: the walks against rows FW5, FW8 to FW16, FV9 to FV11 and steps 3 to 5 of `friday.md`. The one figure step 4 still lacks is the record's dollars at efficiency 92.
+- **Not to be done unasked:** the whole suite (stopped by Claude Code for low memory at 09:39; its guardrail says start it again only when asked). The resume file stays in `queue/next/` while the browser reads are open.
+
+## Where it stood (10:28 UTC): the section above this heading; since then
+
+- **10:31. The battery tab's ERCOT months cannot roll before Friday** (its ancillary prices end 30 October under ruling 2 of 6 November; `runs/c830/months_roll2.py`). `friday.md`'s warning that the CO2 row could turn to "not held" overnight is corrected. Row FW19 (the page does not say its months stopped).
+- **10:34. `friday.md` opens with the five minutes on one screen.** `portable.md` lists every row in one line, worst first for Friday.
+- **10:38. Row FV12 for window 2, first in weight:** `wip/c825` fails `test_session5171.py` (its Research page reads the disk and is not in `READS_THE_DISK`), so the gate stops its landing until one line is added. Found by running the tests the two branches touch on a local merge in the look worktree: 14 files, 221 passed, 1 failed. Also checked on that merge: no long dash in an added line (`dashes_in_branches.py`), every local import of the new site files resolves (`imports_resolve.py`).
+- **10:36 to 10:39. Window 1 mended FW8 to FW12 and FW14 to FW16 on `wip/c820f-curtail` (`b10228cbc`).** Re-run here: its replication (47.2056 t per MW; the row prints 4,721 t, was 4,502), its records' printout (record 1 West 2,473 t, Houston 791 t; was 637 and 501), its tests on the local merge (66 passed, the 1 failure FV12). `friday.md` and `portable.md` carry the new figures, keep the old for the case that an earlier head lands, and withdraw "do not say West avoids more carbon" with its time. Row FW20 (a worked record's words "the battery tab's last twelve months" are true only on the day it is built).
+- **The look worktree** `C:\Users\lossa\Documents\erw-look` is at local `13d3c44f8`: `wip/c820f-curtail` (`b10228cbc`) merged with `wip/c825` (`709c3710b`) and main, never pushed. Step 1 of the commands above is done for those heads; do it again if a branch has moved, then steps 2 to 4.
+- **A watch is armed** (`bash runs/c830/watch.sh 1740` under Monitor, 30 minutes an arm): it prints when a window's branch moves, code lands on main, or 2,000 MB is available on two reads. At 10:45 UTC: 689 MB.
+- **Rows now: 20 for window 1 (eight mended on its branch, none landed), 12 for window 2 (none mended).**
+
+## Where it stood (10:17 UTC)
 
 - **Rows now: 16 for window 1 (FW1 to FW16), 10 for window 2 (FV1 to FV10); none mended.** Since 10:03: FV9 (two settlement points under "hub average"), FW16 (the CO2 row at half a cycle a day takes its sign from the model's day boundary; `runs/c830/carbon_midnight.py`), a question for window 1 on worked record 1's carbon beside the tab's, FV10 (a typed Research question needs the data machine's worker restarted after the landing).
 - **A correction made in place, with its time:** from 09:53 to 10:14 `friday.md` advised quoting the half-cycle CO2 figure as proof that a battery can add carbon. FW16 shows the sign is the model's. `friday.md`, `portable.md` and the note under FW15 say so now.
