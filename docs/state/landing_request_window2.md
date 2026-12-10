@@ -183,3 +183,19 @@ Read and right in the same modules: the flat-load card prices every hub over exa
 | FV10 | `/internal/research`, the box "Ask", on the day it lands | A typed question is queued (`analysis_request`, finding `research_question`) for the data machine's findings worker, and the page reads the row every 15 seconds. The worker's loop is the file that learns the new kind (`worker.py`), and main's own words are: "a change to worker.py itself needs the worker restarted" (`fresh_code`). The loop that is running today takes every queued row but `reader_question` and hands it to `run_finding.run`, which holds no finding of that name | Between the landing and a restart of the task "ERW findings worker" on the data machine, a question typed in the room does not come back as an answer. The page's line while it waits is "queued: it waits for the data machine's worker", with no time and no word that the five stored answers below need no waiting. With a current worker the wait is up to a minute for the loop's turn (`--loop 60`), the engine's run, and up to 15 seconds for the page | The restart written as a step of the landing (and `worker.py --status` read after it); on the page, beside the box: how long an answer takes, and "the five below are stored and need no wait". The queue's own limit, 24 requests a day (`p_per_day`), is shared with every other request and worth a word too | open |
 
 Read and right: the page is closed without the internal cookie and the costs token; the route takes 8 to 300 characters, refuses another site's page, and calls no model; a stored answer carries its rows, each table's publisher, license and read day, and its three files; the five stored answers were each "asked three times in three wordings" and each headline number hand-checked by another route, the page says. One of them agrees with a figure elsewhere on Friday's path: the stored answer on large loads gives ERCOT's 8,927 MW approved to energize in the report of 19 June 2026, which is the figure Ask's first example returned on 6 December (`site/lib/chat/starters.ts`).
+
+### Row FV9 sized, and a stored answer checked by another route (chain 830, 10 December 2026, 10:19 UTC)
+
+Read from the live set, read only, table `ercot_peak_premium_annual`, variable `peak_minus_midday_median`, USD per MWh (ERCOT's prices are public; `runs/c830/premium_two_hubs.py` on the laptop):
+
+| Year | HB_BUSAVG | HB_HUBAVG |
+|---|---|---|
+| 2019 | 0.52 | 0.49 |
+| 2022 | 13.68 | 13.65 |
+| 2023 | 5.68 | 6.50 |
+| 2024 | 8.29 | 8.93 |
+| 2025 | 13.65 | 14.52 |
+
+- **The stored answer is right for the point it uses.** The card of question 1 says USD 0.52 in 2019, USD 13.65 in 2025 and a highest year of 2022 at USD 13.68: all three are the live set's figures at `HB_BUSAVG`.
+- **FV9 is not only a word.** At `HB_HUBAVG`, the point the peak-premium page opens on and the battery tab prices at, 2025 is USD 14.52 and is the highest year; 2022 is USD 13.65. So the card's sentence "its highest year was 2022, at USD 13.68" is true at the bus average and false at the hub average, under the words "ERCOT's hub average". A reader who opens the peak-premium page beside the card sees 14.52 where the card says 13.65, and a different peak year. The card's main finding does not turn on it: at either point the premium did not fall as the fleet grew.
+- The partial year differs a little between the stored card (USD 13.97 "so far in 2026") and the live set at 10:19 UTC (13.89 at `HB_BUSAVG`): a partial year moves with each load, and the card says it is partial.
