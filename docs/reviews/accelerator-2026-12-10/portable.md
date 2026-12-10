@@ -120,7 +120,7 @@ One line each; the detail is in the list under this one and in the two windows' 
   - **FW8, FW9.** The carbon file is rebuilt by the data machine's daily step; a grid with no case says so in the row.
 - **Mended 10:44 to 10:58 UTC; read by the laptop in the code, step 2 run through the branch's own library (same figures), tests pass:**
   - **FW1.** The after-tax panel now prints the page's own NPV beside its own, with the settings that join them.
-  - **FW2, FW3, FW5, FW6.** The credit's price stops at USD 1.00; a typed value outside its bounds says "taken as ..."; the fieldsets shrink at 1280 px; no "-0.00" or "1 years".
+  - **FW2, FW3, FW5, FW6.** The credit's price stops at USD 1.00; a typed value outside its bounds says "taken as ..."; the fieldsets shrink at 1280 px; no "-0.00" or "1 years". FW6 is in part, by window 1's own word: one rule for decimals, and dates in place of the session numbers a reader sees, are left for your ruling in its note (`docs/state/note_2026-12-10_data_c820.md`).
   - **FW4.** IRR says "more than one" with the rates in the note, or that no equity is paid in.
   - **FW7, FW17, FW19, FW20.** The validator blocks a header that names a column twice; the unsourced line is out of the curtailment note; the battery tab says why ERCOT's months stop at October; the worked records date their months from the file's build. Read as commits, not run here.
 - **Mended 11:12 to 11:15 UTC; the record's printout run by the laptop, the note read:**
