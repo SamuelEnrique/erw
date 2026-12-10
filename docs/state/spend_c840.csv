@@ -22,3 +22,15 @@ at_utc,what,usd,question_id,step,note
 2026-12-10T20:01:19Z,research test c13,0.118039,641f39f20159670eb98da73bd04f8bf4,site_ask_eval,planner not_in_warehouse
 2026-12-10T20:01:55Z,research test s01,0.230971,642d15553a1de83bd7e1c5af588c96ef,site_ask_eval,answered
 2026-12-10T20:02:17Z,research test s02,0.080617,06f032d1cd2ac3250f0de8aa485831ae,site_ask_eval,answered
+2026-12-10T20:02:32Z,research test i07,0.034611,7c7e0fb0cf5c5a7a25bf6e5abba584de,site_ask_eval,planner not_in_warehouse
+2026-12-10T20:03:04Z,research test i09,0.200203,3507aa5447b1cd60095c28bc62e949da,site_ask_eval,answered
+2026-12-10T20:03:13Z,research test i10,0.019326,fd61522eb6d7b9c38713d7b30e004be7,site_ask_eval,answered
+2026-12-10T20:03:21Z,research test i12,0.084244,f816c7bf4f811704b9d6d0ff459b98bf,site_ask_eval,planner not_in_warehouse
+2026-12-10T20:03:35Z,research test c05,0.118530,5fd381dd6bc3f38f9c7ffdf843310310,site_ask_eval,not reproduced
+2026-12-10T20:03:51Z,research test c07,0.086875,b9d60a2e0c0ceca534d96dcfdb910e25,site_ask_eval,answered
+2026-12-10T20:04:02Z,research test c08,0.046725,410e882d0dea943ccd39aaa8f5f41ab5,site_ask_eval,planner not_in_warehouse
+2026-12-10T20:04:14Z,research test c09,0.104992,6d32a6204d6066322d0fd71fb4091ed5,site_ask_eval,answered
+2026-12-10T20:04:32Z,research test s03,0.118816,fd66011ad02cd9b89add8dd44047836d,site_ask_eval,answered
+2026-12-10T20:05:08Z,research test s05,0.203179,c9e72b3f37ef6fc8d95093dd31d78fb5,site_ask_eval,answered
+2026-12-10T20:05:17Z,research test s06,0.028154,7fdf100c41a9a8b62dba3d92960eff91,site_ask_eval,answered
+2026-12-10T20:05:26Z,research test s08,0.055798,196550a6107389db8b861e6ae3a08d09,site_ask_eval,planner not_in_warehouse
