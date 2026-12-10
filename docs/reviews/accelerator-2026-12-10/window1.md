@@ -39,6 +39,7 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 - The replication: Python gives 47.2056 t per MW for the default case on the branch (45.0214 before the day-end rule, which is what the live page shows until part C lands). The Stata do-file is written and was not run (no Stata on this machine).
 - Record 1 at the hub average equals the tab's own carbon file to the fourth decimal (21.5344 t per MW over 360 days); the builder now refuses to write if they differ.
 - Record 4 by hand: 2,628,000 MWh x 9.447 MMBtu per MWh x USD 3.58 = USD 88.9 million of fuel; 300 MW x 8,664 hours x 9.447 x 52.91 / 1,000 = 1,299,186 t.
+- Why the energy left at midnight (row FW21): every solved day read again from the model. At the hub average and at Houston all of it backs the upward reserves of the day's last hour; at West 68 percent does and 27 percent is charge bought at negative prices beyond one cycle. Record 1 now gives its tons both ways: with the day-end rule (West 2,473 t, Houston 791 t) and with that charge counted (680 t and 501 t).
 - Against a published study: WattTime, November 2025 (BESS 3, Victorville). Its figure has the same sign as the ERW's at the marginal rate and the opposite sign at the average rate. The two reasons are written in the method note.
 
 - The generator tab's tons: the builder refuses unless each month's output per MW equals the page's own snapshot; the output-weighted rate times the energy gives the tons (ERCOT solar 246.1118 kg per MWh times 2,521.6303 MWh is 620.60 t per MW). Each fleet's rate lies below its grid's plain mean over the same months (ERCOT 304.3, CAISO 138.4 kg per MWh).
@@ -57,3 +58,4 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 2. Make the Texas zones table public, though no published figure covers its months? Default: no, it stays internal.
 3. Give the battery and generator tabs' CO2 rows one verb and one caveat ("at the grid's average rate, not marginal" on both)? Default: no, the words stay as they are until you choose.
 4. Put a date where the battery page's "Decisions on this page" shows a session number, and one rule for decimals? Default: no, unchanged until after Friday.
+5. At the battery tab's defaults, print -10.3 percent as the IRR (the greatest rate that sets NPV to zero, above which NPV stays negative), with the second rate (-54.5 percent, from the last year's outflow of USD 1.10 per kW) in the note? Default: no; the value stays "none", as production shows it, and the note gives both rates.
