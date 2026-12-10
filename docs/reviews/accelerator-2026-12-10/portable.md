@@ -28,7 +28,7 @@ Each with its count: `difference.md`, section 5.
 
 ## Where a neighbor is ahead (say it before they do)
 
-- **PUDL: a release a paper can cite** (a DOI for each stable release, of everything it holds). The ERW's released version (v1.0) holds one starter table; the rest of the warehouse is in no released version. This is the weakest row of the comparison. (Corrected at 08:55 UTC: the first writing said "no released version", from `docs/platform-tools.md`, tool 19, which is behind `package/README.md`.)
+- **PUDL: a release a paper can cite** (a DOI for each stable release, of everything it holds). The ERW's released version (v1.0) holds one starter table; the rest of the warehouse is in no released version. This is the weakest row of the comparison. (Corrected at 08:47 UTC: the first writing said "no released version", from `docs/platform-tools.md`, tool 19, which is behind `package/README.md`.)
 - **PUDL: the forms in depth.** 2001 to 2025 for EIA-860 and 861, CEMS from 1995, FERC Form 1, the Electric Quarterly Reports in the open. The ERW's EIA-860 is a snapshot and its monthly EIA-923 is 2025 alone.
 - **PUDL: users and funders it can name.** The ERW can name none.
 - **Grid Status: the node, the minute, nine grid operators, an API and since 23 November an MCP server.**
