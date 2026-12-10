@@ -30,7 +30,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -38,6 +38,7 @@
    "sentence": "In September 2026 the United States imported 6,351 thousand barrels a day of crude oil; the most came from Canada 3,954 (62.3%), Venezuela 683 (10.8%), Brazil 271 (4.3%). Canada sent 3,954 thousand barrels a day, 62.3% of the total, ranked 1 of 19 countries",
    "numbers": {
     "month": "2026-09",
+    "months": 1,
     "total_kbbl_d": 6351.0,
     "year_before_month": "2025-09",
     "total_year_before_kbbl_d": 6399.0,
@@ -46,6 +47,7 @@
     "named_rank": 1,
     "named_kbbl_d": 3954.0,
     "named_year_before_kbbl_d": 4071.0,
+    "countries_not_every_month": 0,
     "named_share_pct": 62.26,
     "top1_country": "Canada",
     "top1_kbbl_d": 3954.0,
@@ -62,7 +64,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -89,7 +91,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of regular gasoline in the latest week reported?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -119,7 +121,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -141,7 +143,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -149,6 +151,7 @@
    "sentence": "In September 2026 the United States imported 6,351 thousand barrels a day of crude oil; the most came from Canada 3,954 (62.3%), Venezuela 683 (10.8%), Brazil 271 (4.3%). Canada sent 3,954 thousand barrels a day, 62.3% of the total, ranked 1 of 19 countries",
    "numbers": {
     "month": "2026-09",
+    "months": 1,
     "total_kbbl_d": 6351.0,
     "year_before_month": "2025-09",
     "total_year_before_kbbl_d": 6399.0,
@@ -157,6 +160,7 @@
     "named_rank": 1,
     "named_kbbl_d": 3954.0,
     "named_year_before_kbbl_d": 4071.0,
+    "countries_not_every_month": 0,
     "named_share_pct": 62.26,
     "top1_country": "Canada",
     "top1_kbbl_d": 3954.0,
@@ -173,7 +177,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which countries sent the most crude oil to the United States in the latest month held?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -194,7 +198,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the WTI crude oil spot price on the latest day held?",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -221,7 +225,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of diesel in the latest week reported?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -246,7 +250,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which state's crude oil production grew most over the last year?",
-   "seconds": 0.8
+   "seconds": 1.1
   },
   {
    "outcome": "refused",
@@ -292,7 +296,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US wind turbines generate in 2025?",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -326,7 +330,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What share of US electricity generation came from natural gas in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -346,7 +350,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was the average US residential retail price of electricity in the latest month held?",
-   "seconds": 1.2
+   "seconds": 1.5
   },
   {
    "outcome": "answered",
@@ -380,7 +384,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did Texas generate from solar in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -400,7 +404,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How many MW of battery storage were operating in Texas in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -420,7 +424,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 1.2
+   "seconds": 1.5
   },
   {
    "outcome": "answered",
@@ -438,7 +442,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "What was CAISO's highest hourly demand in 2025, in MW?",
-   "seconds": 8.0
+   "seconds": 9.8
   },
   {
    "outcome": "answered",
@@ -474,7 +478,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "Which fuel generated the most electricity in California in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -508,7 +512,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity did US nuclear plants generate in 2025?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "refused",

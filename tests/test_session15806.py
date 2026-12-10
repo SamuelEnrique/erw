@@ -323,7 +323,26 @@ class Months(unittest.TestCase):
         self.assertEqual(c["numbers"]["month"], "2025-09")
         self.assertEqual(c["numbers"]["total_kbbl_d"], 6399)
         c = Imports().run_q("How much crude oil did the United States import from Canada in 2025?")
-        self.assertEqual(c["id"], "research_refusal")      # a year alone is not a month: not answered with the latest month
+        self.assertEqual(c["id"], "research_refusal")      # a year not held in every month: refused, not answered with the latest month
+
+    def test_crude_imports_a_year_weighted_by_days(self):
+        import calendar
+        imp = Imports()
+        rows = []
+        for k in range(1, 13):
+            day = f"2025-{k:02d}-01"
+            rows += [("eia:MCRIMUS2", day, 6000 + k), ("eia:MCRIMUSCA2", day, 4000), ("eia:MCRIMUSMX2", day, 300), ("eia:MCRIMUSSA2", day, 200 if k != 7 else 0)]
+        rows.append(("eia:MCRIMIT2", "2025-03-01", 50))      # Italy in one month only: left out of the year's ranking, not filled
+        imp.ROWS = rows
+        c = imp.run_q("How much crude oil did the United States import from Canada in 2025?")
+        n = c["numbers"]
+        want = sum((6000 + k) * calendar.monthrange(2025, k)[1] for k in range(1, 13)) / 365
+        self.assertEqual(c["id"], "crude_imports_month")
+        self.assertAlmostEqual(n["total_kbbl_d"], round(want, 3), places=3)
+        self.assertEqual(n["named_kbbl_d"], 4000)
+        self.assertEqual(n["countries"], 3)
+        self.assertEqual(n["countries_not_every_month"], 1)
+        self.assertIn("In 2025 the United States imported", c["subtitle"])
 
 
 class Capacity(unittest.TestCase):

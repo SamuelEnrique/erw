@@ -44,7 +44,7 @@ Twenty more test questions in the two weakest subjects, oil and power (`warehous
 
 - **Crude stocks this week** (`q_crude_stocks`): `eia_petroleum_stocks_weekly`, US commercial crude stocks excluding the SPR, against the same week a year before and the plain mean of that week in the five years before.
 - **Pump prices** (`q_retail_fuel`): `eia_retail_fuel_prices`, US regular gasoline and No. 2 diesel, the latest week against 364 days before; or a month named with its year, the mean of EIA's weekly prices in it against the same month a year before.
-- **Crude imports by country** (`q_crude_imports`): `eia_crude_imports_by_country`, a month (named, else the latest) ranked by country, the country named (else Canada) beside it; the table's groups (OPEC and the rest) are not countries. A year alone is not read.
+- **Crude imports by country** (`q_crude_imports`): `eia_crude_imports_by_country`, a month (named, else the latest) or a year (every month held, each month's barrels a day weighted by its days; a country held in only some months is left out of the year's ranking, not filled), ranked by country, the country named (else Canada) beside it; the table's groups (OPEC and the rest) are not countries.
 - **Generation by fuel** (`q_generation_mix`): `state_generation_mix_monthly`, a state or the US, a whole year or the latest month; oil, a year not held whole and two states are refused.
 - **Retail electricity** (`q_retail_power`): `eia_retail_electricity_prices` and `eia_retail_sales_monthly`, a state and sector, a year's price weighted by its months' sales.
 - **Spot prices** (`q_spot_price`): `eia_fuel_spot_prices`, WTI (else Brent or Henry Hub), the latest day.
