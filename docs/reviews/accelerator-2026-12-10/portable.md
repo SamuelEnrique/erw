@@ -2,12 +2,31 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
-## Where it stands (09:50 UTC)
+## Where it stands (11:13 UTC)
+
+- **Parts A and C are done. Part B is written for all six steps of the path; its browser reads still wait. Part D goes on.**
+- **[`friday.md`](friday.md) now opens with the five minutes on one screen:** six rows (time, address, what to do, the figure, what it needs), five things not to do, and the fallback for each branch that has not landed. If you read one thing, read that table.
+- **All six steps of [`friday.md`](friday.md) have an address, a click, a figure and a fallback.** Steps 1, 2 and 6 run on production today. Steps 3, 4 and 5 need two branches landed by window 1: its own `wip/c820f-curtail` (at `b10228cbc` it holds the carbon row, the Decisions page and tonight's mends; the two earlier branches are inside it) and window 2's `wip/c825`. Neither changes a file of the freeze's list (checked again at 10:49 UTC on the new heads).
+- **Window 1 mended eight of the laptop's rows on its branch between 10:36 and 10:39 UTC (FW8 to FW12 and FW14 to FW16; not landed), and two figures of the path changed with them.** The CO2 row reads 4,721 t where it read 4,502 t (the energy left stored at midnight is no longer counted twice). Worked record 1 reads West 2,473 t against Houston 791 t where it read 637 t against 501 t. The laptop re-ran the branch's replication and its printout and got both; window 1's tests for the mends pass on a local merge. `friday.md` carries the new figures and keeps the old ones for the case that an earlier head lands: **one glance tells which, the CO2 row (4,721 t: mended; 4,502 t: not).**
+- **What to carry into the room, in one breath (rewritten at 10:45 UTC):** in step 4 make the record beforehand; West is better than Houston by USD 4.5 million and avoids more carbon at average rates: **give the direction of the carbon difference and not its size** (the screen prints 2,473 t against 791 t; it is 136 t apart if the charge still stored at midnight is counted and 1,682 t if it is not, and West's model battery ends its days holding 9 percent of its charge for a reason nobody has written down: row FW21, found at 10:54 UTC after the laptop had itself written "about 1,700 t more" at 10:45). In step 5 show the stored second card and type nothing; stay off the fifth card. (Until 10:45 this line said the two hubs' carbon was about the same; from 10:45 to 10:54 it gave a size. Each was the figure of its hour. The direction is what holds under both.)
+- **By 10:58 UTC window 1 had mended ten more (FW1 to FW7, FW17, FW19, FW20): 18 of its 22 rows are mended on its branch, none landed.** Step 2's figures are the same on the mended panel (run through the branch's own library). One mend changes the path's first screen: the default scenario's IRR reads "more than one" (-54.5 and -10.3 percent) where production reads "none" (row FW22). **The sentence for either: "about minus 10 percent a year: USD 888 per kW of equity in, USD 482 out over twenty years."**
+- **35 rows are with the other windows** (23 for window 1, 12 for window 2). Landed so far: none; 19 are mended on the two branches; 16 are open. Open first, below. **The row that blocked step 5's landing is mended:** window 2's branch failed one test of the gate from 10:38 UTC (FV12), window 2 added the line at 11:07, and both windows' newest heads merged locally with main pass the eleven test files that touch them (111 passed, 11:08 UTC).
+- **Window 2's Research page holds ten stored answers since 11:03 UTC** (five more: gas in storage, crude by state, nuclear outages, California's allowance price, data center construction). The laptop recounted each new sentence from the card's own rows: all come back. The second card is still the one the path shows. Typing is still out: "Which state produces the most crude oil?" gets the card about New Mexico's growth (FV7).
+- **No Thesis Builder report cleared the bar tonight** (window 2, 11:04 UTC: nine tries, the best 6 and 6; the tries and their eighteen verdicts are kept for you in `docs/state/c825/reports` on its branch). The path never opened one.
+- **Friday's figures will not move under you (found at 10:31 UTC).** The battery tab's ERCOT months are November 2025 to October 2026 and cannot roll before Friday: ERCOT's ancillary prices end on 30 October under your ruling of 6 November, so November has no row. Steps 1 to 4 stand as written. `friday.md` had warned that the CO2 row could turn to "not held" overnight; for ERCOT it cannot, and that warning is corrected with its time. The other side of it: someone may ask why "the last twelve months" end in October, the page does not say (FW19), and step 1 now has the sentence.
+- **Three of window 2's five stored Research answers were recomputed on the laptop from the live set (read only) and agree to the last digit.** Window 1's new Texas-by-zone file was re-added and is right in every sum. The laptop reports what is right as well as what is not.
+- **One correction of the laptop's own:** from 09:53 to 10:14 `friday.md` advised quoting the half-cycle CO2 figure as proof that a battery can add carbon. That sign comes from the model's day boundary (FW16). The advice is taken out. **A second, at 10:45:** `friday.md` said "do not say West avoids more carbon" (136 t between the hubs). After the mend of that same day boundary the two hubs differ by 1,682 t, and at 10:45 the laptop wrote "West avoids about 1,700 t a year more". **A third, at 10:54:** it checked that figure before the night ended and found that nearly all of it is the day-end rule acting on one hub (row FW21). The advice that stands is the one that was true all night: West avoids more, and the size is not to be quoted. (The day-end rule is what the laptop's own row FW16 asked window 1 for, and window 1 built it as asked within the hour. FW21 is the laptop finding where its own request reaches further than it saw, not a fault in window 1's mend.)
+- **Not yet seen in a browser by the laptop:** the CO2 row, the Decisions page, the Research page, Ask's own controls, the battery tab at 1440 and 1920 px. The laptop has had 650 to 900 MB free since 09:59 UTC (your own applications; nothing of this chain's is running); a build needs 2 GB and a browser 1.5. It closes nothing it did not start. (Read at 10:33 UTC: Chrome holds the most, 51 processes and 3.7 GB resident, and the machine has 37 GB committed against a limit of 43; closing Chrome's windows would likely be enough.) The commands that finish the reads are in the note (`docs/state/note_2026-12-10_portable_c830.md`).
+- **The whole test suite did not finish on the laptop** (stopped by Claude Code for low memory at 09:39 UTC, 42 of 43 ended processes OK) and was not started again. Window 1's gate runs it in full when it lands `wip/c830-own-file`.
+
+## Where it stood (09:50 UTC, with lines added until 10:21)
 
 - **Parts A and C are done; part B is written for everything that exists; part D goes on.**
 - **Part C: the `erw` package now checks a reader's own file on the reader's machine and sends it nowhere** (`erw.check_file`, branch `wip/c830-own-file`, row 77 of the laptop's landing file for window 1). Its 45 tests pass, one of which fails if a socket opens. (At 09:59 UTC a second commit: tried on sixteen made-up files of the kind a spreadsheet writes, the check misread one with a decimal comma on every row; it now refuses that file and says what to write.) **The whole test suite did not finish on the laptop:** Claude Code stopped it for low memory with 43 of 73 processes ended, 42 of them OK; the one that was not is the laptop's own (Windows blocks a map library's file here), not the branch. It was not started again; window 1's gate runs it in full when it lands the branch.
 - **Part B: window 1's Decisions page reached its branch at 09:38 UTC** and is read: step 4 of [`friday.md`](friday.md) now has its address, its click and record 1's figures, and four more rows went to window 1 (FW10 to FW13, below). **Not yet seen in a browser by the laptop:** the CO2 row, the Decisions page, Ask's own controls, the battery tab at 1440 px. The laptop has had 1.3 to 1.7 GB free since 09:42 and a build needs 2; it does not close anything it did not start. Window 2's typed Research page is not pushed yet.
-- **Windows 1 and 2 have 23 rows from the walk** (15 and 8, as of 10:02 UTC). Mended so far: none.
+- **Windows 1 and 2 have 27 rows from the walk** (16 and 11, as of 10:21 UTC). Mended so far: none.
+- **Three of window 2's five stored Research answers were recomputed on the laptop from the live set (read only) and agree to the last digit** (the evening premium, curtailment, large loads). The one `friday.md` shows, the second, could not be checked here.
+- **Since 10:13 UTC window 2's Research page is on its branch with five stored answers,** and step 5 of `friday.md` has its address and its figure: on Friday show the stored second card (half of a 2-hour Texas battery's discharge revenue in 2025 came in 178 of its 730 discharge hours) and type nothing. A typed question waits on the data machine's worker, which must be restarted after the landing before it can answer (FV10).
 - **Since 10:00 UTC all six steps of the path are written.** Window 2's Research engine reached its branch; step 5 of [`friday.md`](friday.md) lists the five questions it answers. **The one thing to carry into the room from it: type one of the five as written and do not hand over the keyboard.** The engine matches a question by its words, so "How long do data centers wait to connect in Virginia?" gets a confident card about Texas (FV7, below).
 
 ## Where it stood (09:19 UTC)
@@ -54,11 +73,59 @@ Each with its count: `difference.md`, section 5.
 ## Two things that can break Friday with nobody touching a page
 
 - **Ask's monthly ceiling.** The question tools stop at USD 30 of model spend a month and answer "with a plain message" until the month turns. December stood at USD 16.16 on 10 December, nearly all from evaluation runs of 4 to 6 December (one was USD 10.49 in a day). Two more runs of that size before Friday and Ask does not answer in the room. Read `/internal/ask` on Friday morning; no window should run the Ask evaluation before the meeting unless you say so.
-- **The new CO2 row.** It shows a figure only while its file covers the page's twelve months, and the daily run does not rebuild the file (FW8). Look at the row on Friday morning.
+- **The new CO2 row.** It shows a figure only while its file covers the page's twelve months, and the daily run does not rebuild the file (FW8). Look at the row on Friday morning. (Corrected at 10:31 UTC: this cannot happen for ERCOT before Friday, because its months cannot roll; see "Friday's figures will not move under you" at the top. One thing can break Friday unattended, not two.)
 
-## The faults found on the walk, worst first
+## All 35 rows (as of 11:13 UTC): 16 open, 19 mended on the two windows' branches, none landed
 
-Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the internal view. Each is a row for the window that owns the page; the laptop changed nothing. **Mended so far: none** (written 09:19 UTC; this line is kept current).
+One line each; the detail is in the list under this one and in the two windows' files. "W1" is window 1, "W2" window 2. This list was regrouped at 11:04 UTC, when window 1 had mended most of its rows: the open ones come first.
+
+**Nothing open blocks a landing as of 11:09 UTC.** (FV12, window 2's branch failing one test of the gate, was found at 10:38 and mended by window 2 at 11:07: it is under the mended rows below.)
+
+**Open, on the path, and what `friday.md` does about each:**
+
+0. **FW23 (W1), found at 11:13 UTC. Window 1's new fourth worked record (a 300 MW Texas load on the grid against its own gas plant) shows one plant's result, and the sign of the dollars turns on the plant.** With EIA's simple-cycle turbine the grid's energy is cheaper by USD 18.0 million a year; with EIA's combined cycle, from the same table, the plant's is cheaper by USD 16.9 million (the laptop's sum), and the carbon gap falls from 508,000 t to 65,000 t. Every figure on the record is EIA's (the laptop read the table) except one: "1,227 MW a unit" should be 627. The path shows record 1; `friday.md` has the sentence if record 4 is pointed at.
+1. **FW22 (W1), found at 11:03 UTC. On window 1's newest head the battery tab's default scenario reads "IRR: more than one"** (-54.5 and -10.3 percent) where production reads "none". It is the first screen of the path. The second rate comes from a last-year outflow of USD 1.10 per kW. `friday.md` gives the sentence for either: "about minus 10 percent a year".
+2. **FW21 (W1), found at 10:54 UTC. Record 1's carbon difference between the hubs is the day-end rule's:** 136 t if the charge still stored at midnight is counted, 1,682 t if not, because West's model battery ends its days holding 9.1 percent of its charge (Houston 1.3) and the note does not say why. Three days read by the hour lean toward the larger figure being the fairer one; they are not West's days. Give the direction on Friday, not the size.
+3. **FV7 (W2). A typed question about another place or measure gets a confident card about something else.** The path types nothing.
+4. **FV11 (W2). A Research card's source line names held grids and "MISO ... read 2026-12-10"** under figures of public grids. The path stays off the fifth card.
+5. **FV10 (W2). A typed Research question waits on the data machine's worker,** which needs a restart after the landing (window 2's own summary says the same since 10:55). The path shows stored cards.
+6. **FV9 (W2). Two cards call ERCOT's bus average "the hub average";** the first card's highest year differs from the peak-premium page's. Not opened side by side.
+7. **FW13 (W1). Record 1's NPV is a third convention beside the tab's two.** The join between the tab's two is mended (FW1, below); the record's still has no line. The sentence is in step 4.
+8. **FV8 (W2). "NY", "Chicago", "Boston" and "PJM" pass the refusal for held grids** (no held figure is shown).
+9. **FV1 (W2). Thesis Builder's "Finished reports" are not finished.** Not opened. All three topics are below the bar as of 10:55 UTC (storage's second try 4 and 4, its third with its readers).
+
+**Open, off the path:**
+
+10. **FW18 (W1). The two tabs name one carbon figure two ways.** Which words is yours.
+11. **FV5 (W2). Two library cards on batteries and curtailment with opposite signs and no line joining them.**
+12. **FV3 (W2). Thesis Builder's runs list: 70 rows, six failed, one "Running" since 4 December.**
+13. **FV2 (W2). A lead sentence no person would write** ("a rise of 6,186%").
+14. **FV6 (W2). A card titled "FIVE GRIDS" with three in its Grids column.**
+15. **FV4 (W2), after 20 December. "Companies 0" and "PitchBook pending" on 55 of 70 runs** (a frozen file).
+
+**Mended on window 1's branch `wip/c820f-curtail` (head `19ed3da02`, 10:58 UTC), waiting to land. They stay listed until they do:**
+
+- **Mended 10:36 to 10:39 UTC; the laptop re-ran the figures (the replication, the records' printout, its own recount) and the branch's tests:**
+  - **FW16.** The charge still stored at a day's end is left out of the tons: the CO2 row reads 4,721 t (was 4,502), and half a cycle a day no longer reads as carbon added. (FW21, above, is where this rule reaches further than the laptop saw when it asked for it.)
+  - **FW11.** The count on the Decisions page: option A's megawatts (450 MW), tons by record, never added (was 869 MW and 448,220 t).
+  - **FW10.** Both records' tons over the days or hours held at both options. Record 2 counted again by the laptop from the live set: right to the third decimal.
+  - **FW15, FW14, FW12.** Each figure's span beside it; "the same dispatch in A and B" in place of "0 t"; the license cell says which rows are public.
+  - **FW8, FW9.** The carbon file is rebuilt by the data machine's daily step; a grid with no case says so in the row.
+- **Mended 10:44 to 10:58 UTC; read by the laptop in the code, step 2 run through the branch's own library (same figures), tests pass:**
+  - **FW1.** The after-tax panel now prints the page's own NPV beside its own, with the settings that join them.
+  - **FW2, FW3, FW5, FW6.** The credit's price stops at USD 1.00; a typed value outside its bounds says "taken as ..."; the fieldsets shrink at 1280 px; no "-0.00" or "1 years".
+  - **FW4.** IRR says "more than one" with the rates, or that no equity is paid in. (FW22, above, is the default scenario landing in that case.)
+  - **FW7, FW17, FW19, FW20.** The validator blocks a header that names a column twice; the unsourced line is out of the curtailment note; the battery tab says why ERCOT's months stop at October; the worked records date their months from the file's build. Read as commits, not run here.
+
+**Mended on window 2's branch `wip/c825` (head `27af8ab9a`, 11:07 UTC), waiting to land:**
+
+- **FV12.** The Research page is listed in the test that lists the server files reading the disk (`test_session5171.py`). The laptop merged both windows' newest heads with main locally and ran the eleven test files that touch them at 11:08 UTC: 111 passed, 1 skipped. The whole suite and the site build are the gate's.
+
+That is 35 rows: 23 for window 1 (18 mended on its branch, 5 open: FW13, FW18, FW21, FW22, FW23) and 12 for window 2 (1 mended on its branch, 11 open).
+
+## The faults as they were found, with their detail
+
+The numbers in this list are the order of finding, not of weight; the list above is the order to read. Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the internal view. Each is a row for the window that owns the page; the laptop changed nothing. **Mended so far: none** (written 09:19 UTC; this line is kept current).
 
 1. **Two NPVs for one scenario on the battery tab, and no line joining them** (FW1, window 1). Scenario A reads USD -58.39 million; the after-tax panel under it reads USD -40.67 million. They are one model: with the credit off, a tax-paying owner and no bonus depreciation the panel prints USD -58.39 million to the cent. The page does not say so. Open.
 2. **"Credit sold at USD 1.0120 per dollar"** (FW2, window 1): the panel's third table when the credit's price is typed as 0.92. Open.
@@ -82,10 +149,20 @@ Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the interna
 15. **A record of a financing comparison reads "0 t CO2" between its options** (FW14): a scenario's tons depend on its efficiency and cycles alone, and the record does not say the carbon could not have differed. Open.
 16. **A battery record's dollars are over the project's life and its tons over one year** (FW15), under one period line; the method note says "the same period". Open.
 
+**On the CO2 row's data, found at 10:14 UTC, and a correction of the laptop's own advice:**
+
+19. **At half a cycle a day the CO2 row says the battery adds carbon (-1,108 t), and the sign is the model's day boundary, not the battery's** (FW16). Each day of the model starts empty; at half a cycle it leaves 0.41 MWh per MW stored at every midnight and counts the carbon of buying it again. Without that the figure would be about +30 t per MW in place of -11. At the default (one cycle) the effect is small: the 4,502 t is understated by about 5 percent. **From 09:53 to 10:14 `friday.md` told you to quote the half-cycle case as proof that a battery can add carbon. That advice was wrong and is taken out;** the document now says not to set cycles to 0.5 on Friday. Open.
+
 **On window 2's Research engine, read on its branch before it lands (10:02 UTC):**
 
 17. **A typed question about another place or another measure gets a confident card** (FV7): Virginia's or New York's ("NY") data center waits are answered with Texas's large-load card, a 4-hour battery with the 2-hour card, an emissions question with the price premium card; and the card does not say which of its five questions it is answering. This is the worst of the night's finds for a live room, because the card is correct and looks like an answer. Open.
 18. **Short names pass the refusal for held grids** (FV8): "New York" is refused, rightly; "NY", "Chicago", "Boston" and "PJM" are not. No held figure is shown; the answer is to another question. Open.
+20. **A question typed into Research on the day it lands does not come back until the data machine's worker is restarted** (FV10), and the page's waiting line gives no time. The five stored answers on the same page need no wait. Open.
+21. **Two cards call ERCOT's bus average "the hub average"** (FV9); a third card, the battery tab and the peak-premium page use the hub average proper. Sized at 10:19 UTC: the first card names 2022 as the premium's highest year (USD 13.68); at the hub average the highest year is 2025 (USD 14.52). The finding itself holds at both. Open.
+25. **The battery tab does not say that ERCOT's months have stopped at October 2026, or why** (FW19). Honest cause (a publisher's robots file, honoured under your ruling of 6 November); no line on the page. After Friday is fine. Open.
+24. **The two tabs name one carbon figure two ways** (FW18): the battery's row is "CO2 avoided", the generator's new row is "CO2 of its output ... not the CO2 it displaces", and both are output times the grid's average rate. Which words to keep is a ruling on words, so it is yours; until you say, nothing changes. Not on Friday's path. Open.
+23. **A published figure in window 1's new curtailment note has no address** (FW17: "2024: over 8 TWh, Modo Energy"). Small, not on Friday's path. Open.
+22. **A Research card's source line names every publisher its tables hold, not the ones it read** (FV11): the flat-load card reads "ISO-NE; MISO; NYISO ... license needed" and "MISO ... read 2026-12-10" under figures of three public grids. No held figure is shown and MISO was not requested; the line says otherwise. Open.
 
 What is right on the Decisions page and worth saying: every record names its period, the hours or days it leaves out by date, each table with when it was read, and under each difference "Modeled. A difference, not a saving." A record a reader makes stays in the reader's browser, so on Friday make it in the browser you present from.
 
@@ -93,7 +170,7 @@ On frozen reviewer pages, for after 20 December (listed in `friday.md`, nothing 
 
 ## The walk
 
-[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night. (09:50 UTC: the decision record is now written from window 1's branch, with record 1's figures: a 100 MW, 2-hour battery at ERCOT's West hub against Houston, NPV USD -2.68 million against USD -7.20 million after tax, 637 t against 501 t of CO2 avoided. Research's typed answer still waits.)
+[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night. (09:50 UTC: the decision record is now written from window 1's branch, with record 1's figures: a 100 MW, 2-hour battery at ERCOT's West hub against Houston, NPV USD -2.68 million against USD -7.20 million after tax, 637 t against 501 t of CO2 avoided. Research's typed answer still waits.) (10:47 UTC: on window 1's mended branch those tons are 2,473 t against 791 t, and the CO2 row 4,721 t; `friday.md` carries both sets and says how to tell which landed.)
 
 **The one sentence for the room, from the walk:** at last year's prices the default battery (100 MW, 4 hours, ERCOT) does not pay back, with or without the credit, and the page says so. With 2023's prices it does (NPV USD 170.06 million). A tool that says no, and shows which assumption turns it to yes, is what the path shows.
 
