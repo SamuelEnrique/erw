@@ -36,6 +36,12 @@ usage:
   python scripts/check_post_film.py film.mp4 [film2.mp4 ...] [--json out.json] [--strict]
   exit 0: every film passes; 1: at least one fails; 2: a film could not be read.
 
+A film made for an app that draws its own controls over the frame (Instagram Reels:
+the caption and buttons over the bottom) may leave that band clear. --safe-top and
+--safe-bottom give the covered bands as shares of the height; they are left out of
+the empty rule only, and the result prints both the share with the bands left out
+and the share of the whole frame. Without them the whole frame is judged.
+
 It needs ffmpeg and ffprobe: --ffmpeg-dir, or the environment's ERW_FFMPEG_DIR,
 or the PATH, or the copy Remotion installs under motion/node_modules.
 """
@@ -144,7 +150,7 @@ def empty_share(rgb):
     return empty / float(rows * cols), grid
 
 
-def check(film, ffmpeg, ffprobe, strict=False):
+def check(film, ffmpeg, ffprobe, strict=False, safe_top=0.0, safe_bottom=0.0):
     info = probe(ffprobe, film)
     tmp = tempfile.mkdtemp(prefix="post_film_")
     try:
@@ -166,13 +172,18 @@ def check(film, ffmpeg, ffprobe, strict=False):
         shutil.rmtree(tmp, ignore_errors=True)
 
     changes = [change_share(greys[k], greys[k + 1]) for k in range(len(greys) - 1)]
-    empty, grid = empty_share(final_rgb)
+    whole, grid = empty_share(final_rgb)
+    empty = whole
+    if safe_top > 0 or safe_bottom > 0:
+        h = final_rgb.shape[0]
+        empty, grid = empty_share(final_rgb[int(round(h * safe_top)):h - int(round(h * safe_bottom))])
     j = judge(times, changes, empty, strict=strict)
     return {
         "film": film, "width": info["width"], "height": info["height"],
         "seconds": round(info["duration"], 2), "frames": n,
         "longest_idle_s": round(j["longest_idle_s"], 2), "idle_from_s": j["idle_from_s"],
         "final_hold_s": round(j["final_hold_s"], 2), "empty_share": round(empty, 3),
+        "empty_share_whole_frame": round(whole, 3), "safe_top": safe_top, "safe_bottom": safe_bottom,
         "front_load_share": round(j["front_load_share"], 3),
         "changes": [round(c, 5) for c in changes], "times": [round(t, 3) for t in times],
         "empty_grid": grid, "faults": j["faults"], "passes": not j["faults"],
@@ -229,6 +240,8 @@ def main(argv=None):
     ap.add_argument("--strict", action="store_true", help="a front load above 50%% fails too")
     ap.add_argument("--ffmpeg-dir", help="folder holding ffmpeg and ffprobe")
     ap.add_argument("--grid", action="store_true", help="print the final frame's grid of empty squares")
+    ap.add_argument("--safe-top", type=float, default=0.0, help="share of the height an app covers at the top (left out of the empty rule)")
+    ap.add_argument("--safe-bottom", type=float, default=0.0, help="share of the height an app covers at the bottom (left out of the empty rule)")
     args = ap.parse_args(argv)
 
     ffmpeg, ffprobe = find_tools(args.ffmpeg_dir)
@@ -242,7 +255,7 @@ def main(argv=None):
             bad_read = True
             continue
         try:
-            r = check(film, ffmpeg, ffprobe, strict=args.strict)
+            r = check(film, ffmpeg, ffprobe, strict=args.strict, safe_top=args.safe_top, safe_bottom=args.safe_bottom)
         except Exception as e:  # a film that cannot be read is said, never passed
             print("NOT READ %s: %s" % (film, e))
             bad_read = True
@@ -251,6 +264,9 @@ def main(argv=None):
         print("%s %s  idle %.1f s  final hold %.1f s  empty %.0f%%  front load %.0f%%"
               % ("PASS" if r["passes"] else "FAIL", os.path.basename(film), r["longest_idle_s"],
                  r["final_hold_s"], 100 * r["empty_share"], 100 * r["front_load_share"]))
+        if r["safe_top"] or r["safe_bottom"]:
+            print("     empty is counted without the top %.0f%% and the bottom %.0f%% (the app's own controls); the whole frame is %.0f%% empty"
+                  % (100 * r["safe_top"], 100 * r["safe_bottom"], 100 * r["empty_share_whole_frame"]))
         for f in r["faults"]:
             print("     " + f)
         if args.grid:
