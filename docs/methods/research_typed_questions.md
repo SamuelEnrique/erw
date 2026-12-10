@@ -38,6 +38,25 @@ Chosen across the system (gas, oil, nuclear, carbon, data center construction); 
 
 Each was asked three times in three wordings (fifteen asks, all agreeing, every Python file reprinting its numbers); twenty figures were checked by another route, the csv module on the raw tables with no code shared with the modules, and all twenty matched (`docs/state/c825/research10_handcheck.out`).
 
+## Written answers for the twenty and the sixty (chain 840, part D2, 10 December 2026)
+
+Twenty more test questions in the two weakest subjects, oil and power (`warehouse/analysis/research/twenty_c840.json`), and the sixty's refusals, called for these written answers. Each reads the place, period and measure from the question (`TAKES_QUESTION`), says on the card what it answered, and refuses, naming what is not held, when a row it needs is missing; none fills a gap or estimates. A year or a month is answered only when at least 99 percent of its hours are held, in the grid's local standard time, and the card names the days lacking hours.
+
+- **Crude stocks this week** (`q_crude_stocks`): `eia_petroleum_stocks_weekly`, US commercial crude stocks excluding the SPR, against the same week a year before and the plain mean of that week in the five years before.
+- **Pump prices** (`q_retail_fuel`): `eia_retail_fuel_prices`, US regular gasoline and No. 2 diesel, the latest week against 364 days before; or a month named with its year, the mean of EIA's weekly prices in it against the same month a year before.
+- **Crude imports by country** (`q_crude_imports`): `eia_crude_imports_by_country`, a month (named, else the latest) ranked by country, the country named (else Canada) beside it; the table's groups (OPEC and the rest) are not countries. A year alone is not read.
+- **Generation by fuel** (`q_generation_mix`): `state_generation_mix_monthly`, a state or the US, a whole year or the latest month; oil, a year not held whole and two states are refused.
+- **Retail electricity** (`q_retail_power`): `eia_retail_electricity_prices` and `eia_retail_sales_monthly`, a state and sector, a year's price weighted by its months' sales.
+- **Spot prices** (`q_spot_price`): `eia_fuel_spot_prices`, WTI (else Brent or Henry Hub), the latest day.
+- **LNG exports** (`q_lng_exports`): `eia_gas_trade_monthly`, EIA's US total (N9133US2) for a month (named, else the latest) against a year before, and each point of exit's share.
+- **A grid's peak hourly demand in a year** (`q_peak_demand`): `eia930_ba_demand_hourly`, ERCOT, CAISO or SPP; the day of the peak, not its hour, as EIA-930's hours of CAISO before 3 December 2025 run an hour late against CAISO's own.
+- **Battery storage operating** (`q_battery_capacity`) and **capacity by technology** (`q_capacity_by_technology`): `eia860m_operating_generators`, the latest month EIA-860M gives, a state or the US; nameplate and net summer MW, EIA's own technologies named on the card; one technology a question.
+- **A CAISO hub's day-ahead year** (`q_hub_price_year`): `iso_hub_prices_history`, SP15, NP15 or ZP26, CAISO's rows only (the table also holds licensed grids, not read): the highest and lowest hour, the hours below zero and the mean of the hours.
+- **A grid's wind or solar in a month** (`q_wind_solar_month`): `eia930_ba_wind_solar_hourly`, ERCOT, CAISO or SPP, the mean over the month's hours, the total and the day of the highest hour.
+- **A grid's exchange with its neighbours in a year** (`q_interchange_year`): `eia930_ba_interchange_hourly_<year>`, the grid's own reports only (the neighbour's report of the same tie is not read), a local-time year read across two yearly tables.
+
+Of the twenty, 18 are answered and reproduced and the 2 meant to be refused are refused (a 2027 forecast, a company's accounts); of the sixty's 27 refused and 3 not asked, 8 more are answered by these (`docs/state/note_2026-12-10_data_c840.md`, decisions 24 and 30).
+
 ## Refusing a near answer (the laptop's rows FV7 to FV11, 10 December 2026)
 
 - A held grid's place is read before any answer is picked: NYISO with "NY", "NYC", Manhattan and Long Island; ISO-NE with Boston and the six New England states; MISO with Minnesota, Michigan, Wisconsin, Iowa and their cities. PJM and its cities (Chicago, Philadelphia, Pittsburgh) are named as not held. Words are matched whole, so "any" is not "ny" (`warehouse/analysis/research/engine_places.py`).
