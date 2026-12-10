@@ -181,7 +181,8 @@ class ThePage(unittest.TestCase):
         self.assertIn("const noDebt = total !== null && cover === null;", self.scen)
         self.assertEqual(self.scen.count('<span data-no-debt="1">has no debt to cover.</span>'), 2)
         self.assertIn('<span data-no-debt="2">No debt</span>', self.scen)
-        self.assertIn("c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} years`", self.scen)
+        # chain 820, session 15005 (FW6): "1 year", not "1 years"
+        self.assertIn("c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} ${c.y.life === 1 ? \"year\" : \"years\"}`", self.scen)
 
     def test_caisos_line_says_why_the_two_differ(self):
         line = self.page[self.page.index("data-fleet-beside="):]

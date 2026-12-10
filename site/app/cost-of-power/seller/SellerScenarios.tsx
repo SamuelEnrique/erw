@@ -50,6 +50,7 @@ import {
   CREDIT_KEYS, KEYS, SPECS, TARGET, asPpa, bound, breakevenPpa, breakevenToll, contractPrice, contractUnits, contractYears, coverage as coverageOf, debtUsd, defaultsOf, ppaShare, differenceWords, differing, isOldParam, isScenarioParam, monthCoverage, parseScenarios, resultOf, scenarioQuery, sensitivity,
   type Assumptions, type Contract, type Key, type Scenarios as Both,
 } from "@/lib/seller/finance";
+import type { SellerCarbon } from "@/lib/seller/carbon";
 import { CoverageLine, MonthlyRevenue } from "./SellerCharts";
 import { Hint, Missing, U, V, count, longMonth } from "./nums";
 
@@ -200,7 +201,9 @@ function useBlock(f: Facts) {
   return { s, d, a, scale, c, cols, chart };
 }
 
-export function SellerScenarios({ facts: f }: { facts: Facts }) {
+const tonsOf = (v: number) => Math.round(v).toLocaleString("en-US");
+
+export function SellerScenarios({ facts: f, carbon = null }: { facts: Facts; carbon?: SellerCarbon | null }) {
   const { s, d, scale, cols } = useBlock(f);
   const { update } = useScenarios<Assumptions>();
   // session 235: scenario B as a PPA (a toll for a battery and a peaker): the whole plant at B's own breakeven price
@@ -271,6 +274,16 @@ export function SellerScenarios({ facts: f }: { facts: Facts }) {
       }),
     row("battery", "Revenue with and without the battery beside it", "the co-optimized pair and the plant alone, energy at day-ahead prices",
       () => (f.battery ? { v: `${usd(f.battery.withIt)} with`, raw: f.battery.withIt, note: `${usd(f.battery.without)} without; ${f.battery.words}` } : none(f.batteryWhy, "not modeled"))),
+    // chain 820, session 15005 (part A item 5): the CO2 row, the internal view only (page.tsx hands `carbon` only there,
+    // and only for solar and wind). The output is the model's, the same in A and B, so B less A is 0 t
+    ...(carbon ? [row("co2", "CO2 of its output, last twelve months", `metric tons, for ${f.size}, at the grid's average rate in each hour it produced; not the CO2 it displaces`,
+      (c) => {
+        const t = carbon.tPerMw * f.mw;
+        const out = carbon.daysOut;
+        const days = out.length ? `over ${carbon.days - out.length} of ${carbon.days} days; left out, no intensity held: ${out.slice(0, 4).join(", ")}${out.length > 4 ? ` and ${out.length - 4} more` : ""}` : `over all ${carbon.days} days`;
+        const rate = carbon.kgPerMwh === null ? "" : `${num(carbon.kgPerMwh, 1)} kg per MWh; `;
+        return { v: `${tonsOf(t)} t`, raw: Math.round(t * 1000) / 1000, note: `${c.p === "b" ? "B less A: 0 t, the two differ in money, not in output; " : ""}${longMonth(carbon.first)} to ${longMonth(carbon.last)}; ${rate}${days}` };
+      })] : []),
   ];
 
   return (
@@ -292,6 +305,11 @@ export function SellerScenarios({ facts: f }: { facts: Facts }) {
           {ppa
             ? <>Sets scenario B&apos;s contract share to 100 {u.shareUnit} and its contract price to <span data-ppa-price={ppa.cprice}>USD {num(ppa.cprice)}</span> {u.priceUnit.replace("USD ", "")}: B&apos;s breakeven {f.contract === "energy" ? "PPA price" : "toll"}, the price at which its NPV is zero with its other assumptions as they are, rounded up to the cent. A starting point to move to an offer in hand; no published price is held. A and every default stay as they are.</>
             : <>Scenario B cannot be made a contract here: {f.twelve ? "the last twelve months hold no energy to price one on" : f.twelveWhy}</>}
+          {carbon ? (
+            <span className="mt-2 block" data-carbon-method="1">
+              CO2 method<Tip id="seller-carbon-method" label="the CO2 method">Each hour of the twelve months: the plant&apos;s output in the model (its grid&apos;s whole {f.size.includes("wind") ? "wind" : "solar"} fleet that hour over the fleet&apos;s nameplate that month, EIA-930 and EIA-860M) times the grid&apos;s carbon intensity in that hour ({carbon.table}, {carbon.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in the hours the plant produced, not the CO2 its output displaces: the warehouse holds no marginal rates yet. A day with output in an hour with no intensity is left out whole; nothing is scaled up for it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved}.</Tip>
+            </span>
+          ) : null}
         </p>
       )}
     />
