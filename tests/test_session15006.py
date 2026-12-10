@@ -139,6 +139,25 @@ class GasRecord(unittest.TestCase):
         self.assertAlmostEqual(c["lb_per_mmbtu"] * 0.45359237, c["kg_per_mmbtu"], delta=0.005)
         self.assertEqual(self.r["henry_hub"]["table"], "eia_fuel_spot_prices")
 
+    def test_fw23_the_laptops_five_points(self):
+        p = self.r["plant"]
+        # (a) no unit size typed into the words; the combined cycle's is its own field, 627 MW (Table 3)
+        self.assertNotIn("1,227", p["why"])
+        self.assertEqual(p["beside"]["size_mw"], 627)
+        # (b) the question names the plant worked, and the combined cycle is worked beside it
+        self.assertIn("simple-cycle gas turbine", self.r["question"])
+        w = read("site", "lib", "decisionworked.ts")
+        self.assertIn('"The combined cycle, worked the same way"', w)
+        # (c) Texas's overnight cost from Table 4 (region 1, TRE), with its page
+        self.assertEqual((p["overnight_tx_usd_per_kw"], p["beside"]["overnight_tx_usd_per_kw"]), (2058, 980))
+        self.assertIn("Table 4", p["tx_source"])
+        self.assertIn("page 13 of the PDF", p["tx_source"])
+        # (d) a project two records share is counted once
+        d = read("site", "lib", "decisionrecord.ts")
+        self.assertIn("if (seen.has(key)) shared++;", d)
+        # (e) record 4 says what record 2 counts for the same load
+        self.assertIn('"The same load in record 2"', w)
+
     def test_twelve_months_of_henry_hub(self):
         months = [f"2025-{m:02d}" for m in (11, 12)] + [f"2026-{m:02d}" for m in range(1, 11)]
         hh = self.r["henry_hub"]["months"]

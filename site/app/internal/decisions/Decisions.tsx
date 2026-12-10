@@ -93,7 +93,7 @@ export function Decisions({ worked }: { worked: DecisionRecord[] }) {
       <div className="mb-4 border border-rule bg-panel p-2 text-sm" data-count={c.records} role="status">
         <p>
           <strong>{c.records.toLocaleString("en-US")}</strong> records ({worked.length} worked, {read ? mine.length : "…"} made in this browser), for projects of{" "}
-          <strong>{c.mw.toLocaleString("en-US", { maximumFractionDigits: 0 })} MW</strong> in all (each record&apos;s option A).
+          <strong>{c.mw.toLocaleString("en-US", { maximumFractionDigits: 0 })} MW</strong> in all (each record&apos;s option A{c.shared ? `; a project two records share, at the same place and size, counted once: ${c.shared} ${c.shared === 1 ? "record repeats" : "records repeat"} one, as worked records 2 and 4 share one load` : ""}).
           B less A in tons, record by record (never added: a battery&apos;s tons avoided and a load&apos;s tons caused are different things):
         </p>
         <ul className="ml-4 list-disc" data-count-tons={c.tByRecord.length}>

@@ -86,19 +86,24 @@ export function citation(r: DecisionRecord): string {
     + `Made ${r.made.slice(0, 16).replace("T", " ")} UTC. Method: ${METHOD}`;
 }
 
-export type Count = { records: number; mw: number; tByRecord: { id: string; question: string; t: number }[]; tSame: number };
+export type Count = { records: number; mw: number; shared: number; tByRecord: { id: string; question: string; t: number }[]; tSame: number };
 /** The page's count (session 15005, the laptop's row FW11): records; the MW of each record's project, option A's, summed
  * (not both options, which counted every project twice); and B less A in tons record by record, never summed, since a
  * battery's tons avoided and a load's tons caused are two different things. A record whose options share one dispatch
  * (tSame) has no tons difference to show and is counted apart. Modeled; never savings. */
 export function countOf(rs: DecisionRecord[]): Count {
-  let mw = 0, same = 0;
+  // the laptop's row FW23 (d): a project that two records share (the same place and MW as option A, as worked records 2
+  // and 4 share one 300 MW load) is counted once; shared says how many records repeated one
+  let mw = 0, same = 0, shared = 0;
   const by: Count["tByRecord"] = [];
+  const seen = new Set<string>();
   for (const r of rs) {
-    mw += r.a.mw || 0;
+    const key = `${r.a.place}|${r.a.mw}`;
+    if (seen.has(key)) shared++;
+    else { seen.add(key); mw += r.a.mw || 0; }
     if (r.tSame) { same++; continue; }
     const d = difference(r.a.t, r.b.t);
     if (d !== null) by.push({ id: r.id, question: r.question, t: d });
   }
-  return { records: rs.length, mw, tByRecord: by, tSame: same };
+  return { records: rs.length, mw, shared, tByRecord: by, tSame: same };
 }

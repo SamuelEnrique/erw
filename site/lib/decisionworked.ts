@@ -33,8 +33,8 @@ import { tableReads } from "@/lib/decisiontables";
 type Facts = { publishers: string; license: string; status: string; retrieved: string };
 type BatteryOption = { hub: string; months: string[]; days: number[]; revenue_usd_per_mw_year: number; days_carbon: number; days_out_list: string[]; t_avoided_per_mw: number; t_avoided_counting_left_per_mw?: number; mwh_left_per_mw?: number };
 type FlexOption = { label: string; mw: number; hours: number; cost_usd: number; t_co2: number; usd_per_mwh: number; kg_per_mwh: number };
-type PlantFigures = { technology: string; size_mw: number; heat_rate_btu_per_kwh: number; vom_usd_per_mwh: number; fom_usd_per_kw_year: number; overnight_usd_per_kw: number };
-type GasPlant = PlantFigures & { dollars: string; source: string; url: string; retrieved: string; why: string; beside: PlantFigures };
+type PlantFigures = { technology: string; size_mw: number; heat_rate_btu_per_kwh: number; vom_usd_per_mwh: number; fom_usd_per_kw_year: number; overnight_usd_per_kw: number; overnight_tx_usd_per_kw: number };
+type GasPlant = PlantFigures & { dollars: string; source: string; url: string; retrieved: string; why: string; tx_source: string; beside: PlantFigures };
 type GasCo2 = { kg_per_mmbtu: number; lb_per_mmbtu: number; source: string; url: string; retrieved: string; basis: string };
 type WorkedFile = {
   built: string;
@@ -233,6 +233,15 @@ function gasRecord(): DecisionRecord {
   const hhMean = hhMissing.length ? null : fuel / (mmbtuPerMwh * mwh);
   const tGasHeld = (r.mw * held * mmbtuPerMwh * c.kg_per_mmbtu) / 1000;
   const tGasYear = (mwh * mmbtuPerMwh * c.kg_per_mmbtu) / 1000;
+  // the laptop's row FW23 (b): the table's combined cycle worked the same way, from the same months and coefficient
+  const q = p.beside;
+  const ccRate = q.heat_rate_btu_per_kwh / 1000;
+  const ccUsd = hhMean === null ? null : fuel * (ccRate / mmbtuPerMwh) + q.vom_usd_per_mwh * mwh + q.fom_usd_per_kw_year * r.mw * 1000;
+  const ccT = (r.mw * held * ccRate * c.kg_per_mmbtu) / 1000;
+  const signed = (v: number, unit: "usd" | "t") => `${v < 0 ? "-" : "+"}${unit === "usd" ? "USD " : ""}${Math.round(Math.abs(v)).toLocaleString("en-US")}${unit === "t" ? " t" : ""}`;
+  // FW23 (e): the same load in record 2, over the hours both grids hold (fields 4 and 5 of each month)
+  let kg2 = 0, held2 = 0;
+  for (const m of ms) { const v = inten[m.m]; if (v && v.length >= 6) { kg2 += v[4] ?? 0; held2 += v[5] ?? 0; } }
   const sp = ms.length === 12 ? span(ms) : null;
   const none = ms.length !== 12 ? "no twelve complete months held" : undefined;
   const per = months.length ? span2(months[0], months[months.length - 1]) : "no months";
@@ -248,11 +257,12 @@ function gasRecord(): DecisionRecord {
     rows: [
       ["Price per MWh", sp && sp.flat !== null ? `USD ${sp.flat.toFixed(2)} (${plural(sp.held, "hour", "hours")} held of ${sp.due.toLocaleString("en-US")})` : "not held"],
       ["CO2, hours counted", `the ${held.toLocaleString("en-US")} hours of ${due.toLocaleString("en-US")} for which ERCO's intensity is held`],
+      ["The same load in record 2", `${Math.round((kg2 * r.mw) / 1000).toLocaleString("en-US")} t there, over the ${held2.toLocaleString("en-US")} hours California's intensity is also held, so that both grids count the same hours; here over ERCO's own`],
       ["Wait to connect", waitWords("ercot")],
     ],
   };
   const b: Option = {
-    label: "B, its own gas plant", place: "on site, in Texas", mw: r.mw,
+    label: "B, a gas turbine on site", place: "on site, in Texas", mw: r.mw,
     assumptions: [
       `${p.technology}, EIA's figures: heat rate ${p.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh, variable O&M USD ${p.vom_usd_per_mwh.toFixed(2)} per MWh, fixed O&M USD ${p.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight capital USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW (${p.dollars}; ${p.source}, ${p.url}, read ${p.retrieved.slice(0, 10)})`,
       `run at ${r.mw} MW in every hour; no spare unit and no outage are counted, though a site would need both`,
@@ -265,9 +275,10 @@ function gasRecord(): DecisionRecord {
     rows: [
       ["Fuel, the twelve months", hhMean === null ? "not held" : `${money(fuel)}: ${Math.round(mwh).toLocaleString("en-US")} MWh at ${mmbtuPerMwh.toFixed(3)} MMBtu per MWh and Henry Hub USD ${hhMean.toFixed(2)} per MMBtu on average`],
       ["O&M, the twelve months", `variable ${money(vom)}, fixed ${money(fom)} (${p.dollars})`],
-      ["Capital, not in the dollars above", `overnight USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW, ${money(p.overnight_usd_per_kw * r.mw * 1000)} for ${r.mw} MW (${p.dollars}), before interest during construction and before any spare unit`],
+      ["Capital, not in the dollars above", `overnight USD ${p.overnight_tx_usd_per_kw.toLocaleString("en-US")} per kW in Texas, ${money(p.overnight_tx_usd_per_kw * r.mw * 1000)} for ${r.mw} MW (${p.dollars}; ${p.tx_source}; the national figure of Table 3 is USD ${p.overnight_usd_per_kw.toLocaleString("en-US")} per kW), before interest during construction and before any spare unit`],
       ["CO2, hours counted", `the same ${held.toLocaleString("en-US")} hours as A; over every hour of the twelve months, ${Math.round(tGasYear).toLocaleString("en-US")} t`],
-      ["Why this plant", `${p.why}: ${p.beside.technology}, ${p.beside.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh, variable O&M USD ${p.beside.vom_usd_per_mwh.toFixed(2)} per MWh, fixed USD ${p.beside.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight USD ${p.beside.overnight_usd_per_kw.toLocaleString("en-US")} per kW`],
+      ["Why this plant", p.why],
+      ["The combined cycle, worked the same way", `${q.technology}, ${q.size_mw.toLocaleString("en-US")} MW a unit: ${q.heat_rate_btu_per_kwh.toLocaleString("en-US")} Btu per kWh, variable O&M USD ${q.vom_usd_per_mwh.toFixed(2)} per MWh, fixed USD ${q.fom_usd_per_kw_year.toFixed(2)} per kW a year, overnight USD ${q.overnight_tx_usd_per_kw.toLocaleString("en-US")} per kW in Texas (Table 4; USD ${q.overnight_usd_per_kw.toLocaleString("en-US")} in Table 3). In B's place, over the same months and hours: ${ccUsd === null ? "dollars not held" : `${money(ccUsd)}`} and ${Math.round(ccT).toLocaleString("en-US")} t CO2; less A: ${ccUsd === null || a.usd === null ? "dollars not held" : signed(ccUsd - a.usd, "usd")} and ${a.t === null ? "tons not held" : signed(ccT - a.t, "t")}`],
     ],
   };
   return {

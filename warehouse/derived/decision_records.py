@@ -305,10 +305,14 @@ GAS_PLANT = dict(
     source="EIA, Assumptions to the Annual Energy Outlook 2026: Electricity Market Module, April 2026, Table 3, \"Cost and "
            "performance characteristics of new central station electricity generating technologies\", page 6 (page 12 of the PDF)",
     url="https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf", retrieved="2026-12-10T11:05:00Z",
-    why="the table's gas turbine built in units near a large load's size; the table has no engine row, and its combined "
-        "cycle (6,226 Btu per kWh, 1,227 MW a unit) is given beside it",
+    why="the table's gas turbine built in units near a large load's size; the table has no engine row; its single-shaft "
+        "combined cycle is worked the same way beside it",
+    # the laptop's row FW23 (c): Texas's own overnight cost, from Table 4 of the same document (region 1, TRE)
+    overnight_tx_usd_per_kw=2058,
+    tx_source="the same document, Table 4, \"Total overnight capital costs of new electricity generating technologies by "
+              "region\", region 1 (TRE, Texas Reliability Entity), page 7 (page 13 of the PDF)",
     beside=dict(technology="Combined-cycle--single-shaft", size_mw=627, heat_rate_btu_per_kwh=6226, vom_usd_per_mwh=3.49,
-                fom_usd_per_kw_year=16.23, overnight_usd_per_kw=1086))
+                fom_usd_per_kw_year=16.23, overnight_usd_per_kw=1086, overnight_tx_usd_per_kw=980))
 GAS_CO2 = dict(kg_per_mmbtu=52.91, lb_per_mmbtu=116.65,
                source="EIA, Carbon Dioxide Emissions Coefficients, by fuel, natural gas (release date 18 September 2024)",
                url="https://www.eia.gov/environment/emissions/co2_vol_mass.php", retrieved="2026-12-10T11:08:00Z",
@@ -333,7 +337,8 @@ def record_gas(in_dir, log):
     hh = henry_hub_months(in_dir)
     log(f"  gas: Henry Hub by month, {min(hh)} to {max(hh)}; {GAS_PLANT['technology']} at {GAS_PLANT['heat_rate_btu_per_kwh']} Btu/kWh; "
         f"CO2 {GAS_CO2['kg_per_mmbtu']} kg/MMBtu")
-    return dict(kind="gas", question="A 300 MW flat load in Texas: join ERCOT, or build its own gas plant on site? A year's cost of energy and the CO2.",
+    # FW23 (b): the question names the plant worked; the combined cycle is worked beside it, in a row of B
+    return dict(kind="gas", question="A 300 MW flat load in Texas: join ERCOT, or build a simple-cycle gas turbine on site? A year's cost of energy and the CO2.",
                 mw=300, plant=GAS_PLANT, co2=GAS_CO2, henry_hub=dict(table=GAS_TABLE, entity="eia:henry_hub", unit="USD/MMBtu", months=hh),
                 tables=[GAS_TABLE])
 
