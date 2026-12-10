@@ -19,7 +19,17 @@ summed over the last twelve months, per MW of rated power, and multiplied by the
   | 89 percent, 0.5 cycles | 157.98 | 36.42 | -3.72 | 32.6959 |
   | 86 percent, 2 cycles | 3.16 | 1.02 | | 39.8654 |
 
-  At half a cycle a day the cap binds on discharge, so the battery holds energy behind its reserves all day and leaves it at midnight; the sign of that step was the day boundary's. The dollars of the half-cycle step buy the same energy again each day (`battery_scenario_steps.py`); their cost in dollars is not estimated here.
+  At half a cycle a day the cap binds on discharge, so the battery holds energy behind its reserves all day and leaves it at midnight; the sign of that step was the day boundary's.
+
+  **What the energy left is (the laptop's row FW21).** Each solved day of worked record 1's twelve months was read again from the model's own solution (`runs/c820/fw21_west.py`, 2-hour battery, perfect foresight, 86 percent, one cycle; stored MWh per MW, all 364 days solved). A day's leftover is "reserve" when it is no more than the energy that the upward reserves awarded in the day's last hour must hold, and "negative price" when it is no more than the charge bought that day in hours of negative price:
+
+  | Priced at | MWh per MW left | backing the last hour's upward reserves | charge bought at a negative price | neither |
+  |---|---:|---:|---:|---:|
+  | HB_HUBAVG | 11.14 | 100 percent (18 days) | 0 | 0 |
+  | HB_HOUSTON | 9.23 | 100 percent (16 days) | 0 | 0 |
+  | HB_WEST | 72.78 | 67.8 percent (53 days) | 26.7 percent (10 days) | 5.5 percent (2 days) |
+
+  Energy held to back a reserve at midnight would be kept by a real battery into the next day, whose first hours hold the same reserve; the rule fits it. West's charge bought at a negative price (1,055 negative hours in the twelve months, against 136 at Houston) is energy the battery is paid to take beyond what one cycle lets it sell; a real battery would keep it, and could not then take as much the next day. The dollars of the model keep that payment and the next day's charge, as its revenue note says. So worked record 1 gives its tons both ways: with the rule (West 2,473 t, Houston 791 t for 100 MW) and with the charge left at a day's end counted (680 t and 501 t, over the same 359 days). The dollars of the half-cycle step buy the same energy again each day (`battery_scenario_steps.py`); their cost in dollars is not estimated here.
 
 - **Intensity.** `carbon_intensity_hourly`, variable `intensity_demand`: EIA's CO2 emissions consumed in the balancing authority (generated plus imported minus exported) over EIA's demand, kg CO2 per MWh, from the EIA-930 workbooks ([emissions method](emissions.md)). ERCOT's hub is in balancing authority ERCO, CAISO's SP15 hub in CISO. The consumed rate, not the generated one, because a battery charging from the grid draws the grid's consumed mix, imports included.
 - **Average, not marginal.** This is the average rate of the grid in each hour. The generator that really answers a battery's charge or discharge (the marginal unit) can be much cleaner or dirtier than the average. The warehouse holds no marginal emission rates yet, and the page says so in the row's hover tip.

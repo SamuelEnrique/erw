@@ -31,7 +31,7 @@ import type { DecisionRecord, Option } from "@/lib/decisionrecord";
 import { tableReads } from "@/lib/decisiontables";
 
 type Facts = { publishers: string; license: string; status: string; retrieved: string };
-type BatteryOption = { hub: string; months: string[]; days: number[]; revenue_usd_per_mw_year: number; days_carbon: number; days_out_list: string[]; t_avoided_per_mw: number };
+type BatteryOption = { hub: string; months: string[]; days: number[]; revenue_usd_per_mw_year: number; days_carbon: number; days_out_list: string[]; t_avoided_per_mw: number; t_avoided_counting_left_per_mw?: number; mwh_left_per_mw?: number };
 type FlexOption = { label: string; mw: number; hours: number; cost_usd: number; t_co2: number; usd_per_mwh: number; kg_per_mwh: number };
 type PlantFigures = { technology: string; size_mw: number; heat_rate_btu_per_kwh: number; vom_usd_per_mwh: number; fom_usd_per_kw_year: number; overnight_usd_per_kw: number };
 type GasPlant = PlantFigures & { dollars: string; source: string; url: string; retrieved: string; why: string; beside: PlantFigures };
@@ -99,6 +99,10 @@ function batteryRecord(): DecisionRecord {
         ["Revenue, the twelve months", `${money(o.revenue_usd_per_mw_year * r.mw)} over ${plural(days, "day", "days")} held`],
         ["After-tax cash to equity", res ? `year 1 ${money(res.years[0].equity * kw)} (with the bonus allowance's tax saving to a tax-paying owner), year 2 ${money(res.years[1].equity * kw)}; IRR ${res.irr === null ? "none" : `${res.irr.toFixed(2)} percent`}` : "not computed"],
         // session 15005 (FW10): the tons of both options are over the same days, those held at both hubs
+        // session 15005 (the laptop's row FW21): the tons the other way, with the charge still stored at a day's end counted
+        ...(o.t_avoided_counting_left_per_mw !== undefined
+          ? [["CO2 if the charge left at a day's end were counted", `${Math.round(o.t_avoided_counting_left_per_mw * r.mw).toLocaleString("en-US")} t (${(o.mwh_left_per_mw ?? 0).toFixed(1)} MWh per MW left at the days' ends; the method note says why, by hub)`] as [string, string]]
+          : []),
         ["CO2, days counted", `the ${plural(o.days_carbon, "day", "days")} held at both hubs${o.days_out_list.length ? `; left out of both, ${plural(o.days_out_list.length, "day", "days")} on which either hub's battery moved energy in an hour with no intensity: ${o.days_out_list.join(", ")}` : ""}`],
       ],
     };

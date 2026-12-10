@@ -90,8 +90,9 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
         kg_d[mo] += kd
         kg_c[mo] += kc - kl
         # session 15005 (the laptop's row FW10): each held day's own figures, so that the record sums both options over
-        # the days held at both: [kg discharged, kg charged and used, MWh charged, MWh discharged, MWh left at the day's end]
-        by_day[day] = [kd, kc - kl, float(ch.sum()), float(dis.sum()), left]
+        # the days held at both: [kg discharged, kg charged and used, MWh charged, MWh discharged, MWh left at the day's end,
+        # kg of the charge left at the day's end] (the last for row FW21: the tons with that charge counted, beside)
+        by_day[day] = [kd, kc - kl, float(ch.sum()), float(dis.sum()), left, kl]
     if check is not None:
         bad = [f"{mo}: {rev[mo]:.4f} here, {check[mo]['revenue_total_usd_per_mw']} in {bs.NAME}" for mo in months_window
                if abs(rev[mo] - check[mo]["revenue_total_usd_per_mw"]) > TOL or days[mo] != check[mo]["days_held"]]
@@ -108,8 +109,8 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
 def over_days(got, keep):
     """One option's CO2 over the days `keep` alone (the days held at both options): per MW, rounded for the file."""
     rows = [got["by_day"][d] for d in sorted(keep)]
-    s = [sum(r[i] for r in rows) for i in range(5)]
-    return dict(t_avoided_per_mw=round((s[0] - s[1]) / 1000, 4), t_discharged_per_mw=round(s[0] / 1000, 4), t_charged_per_mw=round(s[1] / 1000, 4),
+    s = [sum(r[i] for r in rows) for i in range(6)]
+    return dict(t_avoided_per_mw=round((s[0] - s[1]) / 1000, 4), t_avoided_counting_left_per_mw=round((s[0] - s[1] - s[5]) / 1000, 4), t_discharged_per_mw=round(s[0] / 1000, 4), t_charged_per_mw=round(s[1] / 1000, 4),
                 mwh_charged_per_mw=round(s[2], 4), mwh_discharged_per_mw=round(s[3], 4), mwh_left_per_mw=round(s[4], 4), days_carbon=len(rows))
 
 
