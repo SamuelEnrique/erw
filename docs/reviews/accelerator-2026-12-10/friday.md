@@ -12,11 +12,11 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 | 2. The same decision after tax | yes, every input to its ends | main |
 | 3. Tons of CO2 on that decision | the method, the page's code, the data file and the replication read and run; the page's row not yet seen in a browser (the laptop has had too little memory for a second build since 09:11) | window 1's branch `wip/c820d-carbon` |
 | 4. The decision record (Decisions) | the page's code and method note read, and the three worked records printed by the branch's own script (09:48 UTC); not yet seen in a browser | window 1's branch `wip/c820e-decisions` |
-| 5. Research answering a typed question | no: `/internal/research` is not pushed yet; today's box read from window 2's own account | window 2 |
+| 5. Research answering a typed question | the engine and its five answer modules read as code, and its matching rule tried on thirty questions (10:02 UTC); no answer run or seen (none of its tables is on the laptop), and no page under `/internal/research` yet | window 2's branch `wip/c825` |
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists yet. From window 2's commits on `wip/c825` up to 09:44 UTC: the nuclear report was tried three times (4 and 4, 6 and 6, 5 and 4 against a bar of 7 from both readers) and stops there; the datacenter report's first try scored 5 and 4 | window 2 |
 
-The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and six for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV6). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
+The faults are rows for the owning windows, worst first: fifteen for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW15; FW8 to FW15 from its branches' code) and eight for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV8; the last two from its branch's code). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 ## Before the meeting
 
@@ -122,11 +122,21 @@ Each is a choice between two things with megawatts, a place and a carbon differe
 
 ### 5. Research answers a typed question (4:00 to 4:40)
 
-Window 2's typed path on `/internal/research`: not pushed as of 09:35 UTC. Filled in at the re-read.
+Window 2's engine reached its branch `wip/c825` between 09:54 and 10:00 UTC (`warehouse/analysis/research/engine.py` and five answer modules): a typed question is matched by its words to one of five answers, computed from the warehouse's tables with no model, and written as a card with its rows as a CSV, a Python and a Stata file, and a line saying whether the Python file gave the card's numbers again. A question it cannot answer gets a plain refusal that lists the five. The page under `/internal/research` was not on the branch at 10:02 UTC, and the laptop holds none of the seven tables the answers read, so no answer was run or seen here: no figure is written below.
+
+**The five questions it answers, in the engine's own words. Type one of these, as written:**
+
+1. "How far has the evening price premium in Texas moved as batteries were added, year by year?"
+2. "In which hours of the year does a 2-hour battery in Texas earn half of its revenue?" This is the one for this path: it continues the battery of steps 1 to 4.
+3. "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?"
+4. "How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?"
+5. "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?"
+
+**Do not hand him the keyboard, and do not improvise a question** (rows FV7 and FV8 for window 2). The match is by words. Tried on thirty questions a reviewer might type, by the engine's own rule: "How long do data centers wait to connect in Virginia?" gets the card of question 4, about Texas; so does the same question with "NY". "What did a 4-hour battery in ERCOT earn last year?" gets question 2's card, about a 2-hour battery. "Does storage in Texas raise or lower emissions at peak?" gets question 1's card, about prices. Each card is right and answers something that was not asked, and the card does not say which of the five it is answering. If he asks his own question, say: "It answers five today and refuses the rest; here is what a refusal looks like", and type "What is the price of power in New York?", which it refuses for the right reason (a license the ERW does not have).
 
 **How the box stands today, from window 2's own read** (`docs/reviews/accelerator-2026-12-10/window2.md` on its branch `wip/c825`, "Research today"): the box on `/research` sends a question, up to ten tables and an email, writes a queued request, and the page says the answer comes by email. "It stops there": the worker skips those requests and nothing answers them. A question typed on Friday into today's box would be a promise nobody keeps.
 
-**Do not type a question on Friday unless window 2's page has landed and its five questions are in `window2.md` with their hand checks.** Today's Research page (`https://erw-flame.vercel.app/research`) has a box headed "Ask for an analysis" ("Your question: what should the warehouse analyse?"): it takes a request; it does not answer on the spot.
+**Do not type a question on Friday unless window 2's page has landed and its five questions are in `window2.md` with their hand checks, and then only one of the five above.** Today's Research page (`https://erw-flame.vercel.app/research`) has a box headed "Ask for an analysis" ("Your question: what should the warehouse analyse?"): it takes a request; it does not answer on the spot.
 
 **Fallback that exists today:** `https://erw-flame.vercel.app/research`: 13 charts on the build, each finding with its table, its publisher, its read date and its rows as a CSV. The claim to make is the file that reproduces the number, which a dashboard does not give (`difference.md`, section 2, row "Get a finding with a file that reproduces it"). Choose the card beforehand and keep its address: the page opens on the day's finding, whatever it is (on 10 December, the United States' share of world oil production), and a finding on oil is not the decision this path is about. The library filters by topic and grid, and "a filtered view keeps its address". The card that continues this path's decision is "WHERE A BATTERY'S DAY SWINGS MOST" (ERCOT's 195 storage nodes by their day-ahead swing): where to put the battery of steps 1 to 3. Do not open the two cards on batteries and curtailment side by side without a sentence ready: one finds more curtailment on days with more charging, the other less in hours with more charging, and the page does not join them (row FV5 for window 2).
 
