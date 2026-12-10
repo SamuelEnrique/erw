@@ -624,6 +624,31 @@ class WindSolarShare(unittest.TestCase):
             self.assertIn("lack 2 hours of March 2026, on 31 March", c["why"])
 
 
+class ErcotHub(unittest.TestCase):
+    """Chain 840 (D2, the sixty's c07, d04, s03): an ERCOT hub's day-ahead and real-time means, Central prevailing time."""
+
+    def test_a_month_its_means_and_gap(self):
+        import engine
+        import pandas as pd
+        a = pd.Timestamp("2026-10-01", tz="America/Chicago").tz_convert("UTC")
+        b = pd.Timestamp("2026-11-01", tz="America/Chicago").tz_convert("UTC")
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "ercot_all_hub_prices_history.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261210T060000Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,retrieved_at\n")
+                for i, t in enumerate(pd.date_range(a, b + pd.Timedelta(hours=2), freq="h", inclusive="left")):
+                    f.write(f"ercot:HB_WEST,spp_dam,{t.strftime('%Y-%m-%dT%H:%M:%SZ')},{40 if t < b else 999},USD/MWh,2026-12-10T06:00:00Z\n")
+                for i, t in enumerate(pd.date_range(a, b + pd.Timedelta(hours=2), freq="15min", inclusive="left")):
+                    f.write(f"ercot:HB_WEST,spp_rtm,{t.strftime('%Y-%m-%dT%H:%M:%SZ')},{(30 if i % 2 else 50) if t < b else 999},USD/MWh,2026-12-10T06:00:00Z\n")
+            c = engine.answer("What was the average real-time price at ERCOT's West hub in October 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(c["id"], "ercot_hub_price")
+            self.assertEqual((n["dam_hours"], n["rtm_intervals"]), (744, 2976))     # Central time: November's first hours (999) left out
+            self.assertEqual((n["dam_mean_usd"], n["rtm_mean_usd"], n["gap_usd"]), (40.0, 40.0, 0.0))
+            self.assertTrue(c["subtitle"].startswith("The real-time price at ERCOT's West hub averaged USD 40.00"))
+            c = engine.answer("What was the average real-time price at ERCOT's West hub in November 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("November 2026 is not over", c["refusal"])
+
+
 class Page(unittest.TestCase):
     def test_the_twenty_on_the_internal_page(self):
         site = os.path.join(ROOT, "site")

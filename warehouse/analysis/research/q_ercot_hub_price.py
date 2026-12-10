@@ -1,0 +1,183 @@
+"""Research answer: the mean day-ahead and real-time price at an ERCOT trading hub over a month or a year, and the gap
+between them.
+
+Chain 840 (part D2, the sixty's c07, d04 and s03, refused until now). ERCOT's settlement point prices at its trading hubs,
+as the warehouse holds them (ercot_all_hub_prices_history): the day-ahead price each hour (spp_dam) and the real-time price
+each 15-minute interval (spp_rtm), USD per MWh, from 2015. The question names the hub (North, Houston, South, West, the hub
+average or the bus average; with none, the hub average, which the card says) and a month with its year or a year (with
+none, the latest whole month held). The period's hours are ERCOT's own, Central prevailing time (America/Chicago), and a
+period is answered only when it is over and at least 99 percent of its day-ahead hours and of its real-time intervals are
+held (an hour or interval not held is not filled). The means are plain means over the hours (day-ahead) and the intervals
+(real-time), not weighted by load; the gap is the day-ahead mean less the real-time mean.
+"""
+
+import os
+import re
+
+import pandas as pd
+
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
+
+NAME = "ercot_hub_price"
+TITLE = "AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES"
+ASKS = ("What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) "
+        "over a month or a year, and the gap between them?")
+MATCH = [("ercot", "texas"), ("hub", "real-time", "real time", "day-ahead", "day ahead"), ("price", "usd", "$", "mwh", "gap", "spread")]
+AVOID = ("forecast", "future", "henry hub", "gas", "premium", "batter", "earn", "carbon", "node", "basis", "retail", "pump", "crude")
+PLACES = {"ercot", "texas", "houston", "north", "south", "west"}
+COVERS = {"price", "cost"}
+TAKES_QUESTION = True
+ANY_YEAR = True
+ANY_MONTH = True
+TABLES = ["ercot_all_hub_prices_history"]
+HUBS = {"HB_NORTH": ("ERCOT's North hub", (" north ",)), "HB_HOUSTON": ("ERCOT's Houston hub", (" houston ",)),
+        "HB_SOUTH": ("ERCOT's South hub", (" south ",)), "HB_WEST": ("ERCOT's West hub", (" west ",)),
+        "HB_HUBAVG": ("ERCOT's hub average", (" hub average ", " hub avg ", " hubavg ")), "HB_BUSAVG": ("ERCOT's bus average", (" bus average ", " busavg "))}
+TZ = "America/Chicago"
+CSV_NAME = "erw_2026_research_ercot_hub_price.csv"
+
+
+def read_question(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    hubs = [h for h, (_, words) in HUBS.items() if any(w in q for w in words)]
+    if len(hubs) > 1:
+        raise NoData("the question names more than one hub; this answer reads one")
+    if " this month " in q or " this year " in q:
+        raise NoData("the period named is not over; this answer reads a whole month or year")
+    month = named_month(question)
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if not month and len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads one")
+    lead = "gap" if any(w in q for w in (" gap ", " spread ", " difference ", " between day ahead and real time ")) else \
+        "rtm" if (" real time " in q and " day ahead " not in q) else "dam" if (" day ahead " in q and " real time " not in q) else "both"
+    return (hubs[0] if hubs else "HB_HUBAVG"), bool(hubs), month, (years[0] if years and not month else None), lead
+
+
+def compute(in_dir=None, question=None):
+    hub, named, month, year, lead = read_question(question)
+    d = read_table("ercot_all_hub_prices_history", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                   keep=lambda c: c["entity"] == f"ercot:{hub}")
+    if d.empty:
+        raise NoData(f"no prices of {HUBS[hub][0]} are held")
+    t = pd.to_datetime(d["ts_utc"], format="%Y-%m-%dT%H:%M:%SZ", utc=True)
+    d = d.assign(t=t, local=t.dt.tz_convert(TZ)).drop_duplicates(["variable", "ts_utc"])
+    dam, rtm = d[d["variable"] == "spp_dam"], d[d["variable"] == "spp_rtm"]
+
+    def span(p):
+        a = pd.Timestamp(p.start_time).tz_localize(TZ)
+        b = pd.Timestamp((p + 1).start_time).tz_localize(TZ)
+        return a, b
+
+    def whole(p):
+        a, b = span(p)
+        hours = (b - a) / pd.Timedelta(hours=1)
+        nd = ((dam["local"] >= a) & (dam["local"] < b)).sum()
+        nr = ((rtm["local"] >= a) & (rtm["local"] < b)).sum()
+        return nd >= 0.99 * hours and nr >= 0.99 * hours * 4, int(nd), int(nr), int(hours)
+
+    newest = min(dam["local"].max(), rtm["local"].max())
+    if month or year:
+        per = pd.Period(month, "M") if month else pd.Period(year, "Y")
+        if span(per)[1] > newest:
+            raise NoData(f"{per.strftime('%B %Y') if month else year} is not over in the table (its newest interval held is {newest.strftime('%Y-%m-%d %H:%M')} Central)")
+        ok, nd, nr, hours = whole(per)
+        if not ok:
+            raise NoData(f"the table holds {nd:,} day-ahead hours and {nr:,} real-time intervals of the {hours:,} hours of {per}, under 99 percent")
+        kind = "the month named" if month else "the year named"
+    else:
+        per = pd.Period(newest.tz_localize(None), "M") - 1
+        while not whole(per)[0]:
+            per -= 1
+            if per.year < 2015:
+                raise NoData("the table holds no whole month")
+        kind = "no period was named: the latest whole month held"
+    a, b = span(per)
+    is_month = per.freqstr.startswith("M")
+    label = per.strftime("%B %Y") if is_month else str(per.year)
+    rows = []
+    for var, g in (("dam", dam), ("rtm", rtm)):
+        g = g[(g["local"] >= a) & (g["local"] < b)].sort_values("t")
+        rows += [{"hub": hub, "market": "day-ahead" if var == "dam" else "real-time", "interval_start_utc": r["ts_utc"], "usd_mwh": float(r["value"]),
+                  "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
+    words = HUBS[hub][0] + ("" if named else " (no hub was named)")
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub, "words": words, "label": label, "kind": kind, "lead": lead, "is_month": is_month,
+                  "asks": f"What were the mean day-ahead and real-time prices at {words} over {label}, and the gap between them? ({kind})"}
+
+
+def numbers(rows):
+    d = [r for r in rows if r["market"] == "day-ahead"]
+    r_ = [r for r in rows if r["market"] == "real-time"]
+    md = sum(x["usd_mwh"] for x in d) / len(d)
+    mr = sum(x["usd_mwh"] for x in r_) / len(r_)
+    hi = max(r_, key=lambda x: x["usd_mwh"])
+    return {"dam_hours": len(d), "rtm_intervals": len(r_), "dam_mean_usd": round(md, 3), "rtm_mean_usd": round(mr, 3),
+            "gap_usd": round(round(md, 3) - round(mr, 3), 3), "rtm_max_usd": hi["usd_mwh"], "rtm_max_interval_utc": hi["interval_start_utc"],
+            "rtm_negative_intervals": sum(1 for x in r_ if x["usd_mwh"] < 0)}
+
+
+def card(rows, meta, n):
+    w, lab = meta["words"], meta["label"]
+    if meta["lead"] == "rtm":
+        sub = f"The real-time price at {w} averaged USD {fmt(n['rtm_mean_usd'], 2)} per MWh over {lab}; the day-ahead price averaged USD {fmt(n['dam_mean_usd'], 2)}"
+    elif meta["lead"] == "dam":
+        sub = f"The day-ahead price at {w} averaged USD {fmt(n['dam_mean_usd'], 2)} per MWh over {lab}; the real-time price averaged USD {fmt(n['rtm_mean_usd'], 2)}"
+    else:
+        sub = (f"Over {lab}, the day-ahead price at {w} averaged USD {fmt(n['dam_mean_usd'], 2)} per MWh and the real-time price USD "
+               f"{fmt(n['rtm_mean_usd'], 2)}")
+    way = "above" if n["gap_usd"] > 0 else "below" if n["gap_usd"] < 0 else "level with"
+    sub += (f", so day-ahead ran USD {fmt(abs(n['gap_usd']), 2)} {way} real-time" if n["gap_usd"] else ", level with each other")
+    max_local = pd.Timestamp(n["rtm_max_interval_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
+    why = (f"ERCOT's settlement point prices at the hub ({meta['hub']}), as the warehouse holds them: the plain mean of the {fmt(n['dam_hours'], 0)} day-ahead "
+           f"hours and of the {fmt(n['rtm_intervals'], 0)} real-time 15-minute intervals of {lab} in Central prevailing time ({meta['kind']}); not weighted "
+           f"by load. The highest real-time interval was USD {fmt(n['rtm_max_usd'], 2)}, beginning {max_local} Central; "
+           f"{fmt(n['rtm_negative_intervals'], 0)} intervals were below zero.")
+    by = {}
+    for r in rows:
+        k = pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).strftime("%Y-%m-%d" if meta["is_month"] else "%Y-%m")
+        s, c = by.get((k, r["market"]), (0.0, 0))
+        by[(k, r["market"])] = (s + r["usd_mwh"], c + 1)
+    ks = sorted({k for k, _ in by})
+    chart = {"kind": "bars_free", "x": ks, "x_label": f"{'Day' if meta['is_month'] else 'Month'} of {lab}, {w} (Central prevailing time)",
+             "series": [{"name": f"{m.title()} mean, USD per MWh", "type": "line", "unit": "USD/MWh",
+                         "values": [round(by[(k, m)][0] / by[(k, m)][1], 2) if (k, m) in by else None for k in ks]} for m in ("day-ahead", "real-time")],
+             "y_left_label": "USD per MWh", "decimals": 2}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(w, "day-ahead", f"USD {fmt(n['dam_mean_usd'], 2)}", "real-time", f"USD {fmt(n['rtm_mean_usd'], 2)}", "per MWh")]}
+
+
+PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, ercot_hub_price). Python 3, pandas."""
+import sys
+import pandas as pd
+
+path = sys.argv[1] if len(sys.argv) > 1 else "%s"
+skip = sum(1 for line in open(path, encoding="utf-8") if line.startswith("#"))
+d = pd.read_csv(path, skiprows=skip)
+da = d.loc[d["market"] == "day-ahead", "usd_mwh"]
+rt = d.loc[d["market"] == "real-time", "usd_mwh"]
+print("dam_hours=%%d" %% len(da))
+print("rtm_intervals=%%d" %% len(rt))
+print("dam_mean_usd=%%.3f" %% da.mean())
+print("rtm_mean_usd=%%.3f" %% rt.mean())
+print("gap_usd=%%.3f" %% (round(da.mean(), 3) - round(rt.mean(), 3)))
+print("rtm_max_usd=%%.3f" %% rt.max())
+print("rtm_negative_intervals=%%d" %% (rt < 0).sum())
+''' % CSV_NAME
+
+
+def stata(nhead):
+    return do_file([
+        "* ERW Research, ercot_hub_price: reproduces the card's numbers from its CSV",
+        "clear all",
+        f'import delimited "{CSV_NAME}", varnames({nhead + 1}) rowrange({nhead + 2}) stringcols(_all) clear',
+        "destring usd_mwh, replace force",
+        'summarize usd_mwh if market == "day-ahead"',
+        "scalar da = r(mean)",
+        'display "dam_mean_usd=" %12.3f da',
+        'summarize usd_mwh if market == "real-time"',
+        'display "rtm_mean_usd=" %12.3f r(mean)',
+        'display "rtm_max_usd=" %12.3f r(max)',
+        'display "gap_usd=" %12.3f round(da, 0.001) - round(r(mean), 0.001)',
+    ])
+
+
+SOURCE_PATH = os.path.abspath(__file__)
