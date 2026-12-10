@@ -1,6 +1,6 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 19:34 UTC, 10 December 2026. Parts B and C are filled in as they finish; a line that says "not yet" is not done.
+Lab-desktop window 2, sessions 16000 onward. Last written 22:26 UTC, 10 December 2026. Parts A to C are done but for one read: Friday's path against what window 1 landed at 22:21 UTC, which is next.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
@@ -20,18 +20,41 @@ Lab-desktop window 2, sessions 16000 onward. Last written 19:34 UTC, 10 December
 - **One of the laptop's cautions does not hold as far as this window can see:** worked record 3's period (row FW33). The curtailment table on the data machine runs to 4 December 2026 07:00 UTC, past the record's last month. Window 1 confirms.
 - **Not on main at the walk:** window 1's marginal carbon row. Step 3 of the path is read again when it lands.
 
-## Thesis Builder (part B)
+## Thesis Builder (part B): no report cleared the bar
 
-- Not yet: the eighteen verdicts are read next, before any run.
+- **In one line:** not cleared. Nine tries, two fresh readers each, the reading rules of 6 December unchanged: nuclear 6 and 6, 6 and 6, 6 and 7 (stopped); storage 5 and 5 three times (stopped); datacenter 5 and 5, 4 and 4, its last try held. USD 15.63.
+- **What the missing year was, and that it is found now.** In the last tries the readers found every Capital row right on amount, month and lead, and every company's status right. That is what the eighteen verdicts of the morning said was missing. The stage that finds it (`warehouse/thesis/events.py`) holds 39, 61 and 19 dated events for the three niches, each from a page the run read.
+- **What keeps the reports under the bar now is not the year.** It is the trends (bar line 2) and the weak pages (line 5):
+  - Datacenter: the warehouse holds one table for this niche, and it ends on 19 June 2026. A page the report itself cites gives a later, higher figure.
+  - Storage: no series shows curtailment rising over a year, and the warehouse holds no curtailment for Texas.
+  - Nuclear: one reader gave 7, one 6. What the 6 named: megawatts thermal summed where megawatts electric were wanted, and one agreement's outcome.
+- **The reports and every verdict:** `docs/state/c845/reports/` (`nuc_try4` to `nuc_try6`, `dc_try4`, `dc_try5`, `st_try4` to `st_try6`, each with `_verdict_a` and `_verdict_b`).
+- **The code is on `wip/c845`, not landed.** A row for window 1 in `docs/state/landing_request_window2.md`. No frozen file is touched.
+
+**What the year was missing, and why** (the full table, by niche, with the page each was read on: [`docs/state/c845/missing_year.md`](../state/c845/missing_year.md)):
+
+| Why it was missing | What the readers saw | What was built |
+|---|---|---|
+| The search never asked for the kind of event | offtake agreements with a named buyer (nuclear, all six verdicts); market designs going live, tax guidance and tariffs (storage, all six); a governor's order (datacenter, four of six) | a stage before the writer that asks for each kind of event across the whole span, on primary pages first |
+| The outcome of an event was not followed | a filing to list told without its withdrawal (six of six); a permit pause told without its lifting (three) | the stage asks of each filing, pause or conditional commitment what became of it, with that date |
+| The list was cut by recency, not weight | a county permit kept and January's largest deal dropped | each event carries a rank; the first rank stays before the newest |
+| An event stood in one section and not in the others | a USD 5 billion commitment in Timing and Policy and not in Capital | the stage's events reach every section's notes, so one event is one fact |
 
 ## Is the ERW's value plain (part C)
 
-- Not yet.
+- **The read:** [`docs/reviews/value-read-2026-12-10.md`](value-read-2026-12-10.md). Its first screen is the five places a stranger loses the thread, worst first.
+- **The worst is the home page's first screen.** It prints nine prices with node codes and three "license needed" before it says who the ERW is for. The line that does say it ("The five groups") is at 1,240 px, under the fold. All four strangers left or guessed there. It is question 1 below, and nothing was changed.
+- **What is right:** each of the four found a tool built for them once they were on it. The battery tab answers the lender in its first sentence. Ask answered the commission's staff member in 34 seconds with each year's peak, a chart, a table and its source.
+- **Seven rows for window 1** (BW11 to BW17, none before Friday), **two for after the freeze** (AF5, AF6).
 
 ## Dollars
 
-- USD 0.21 of USD 20 at 19:25 UTC (one Ask question on the local build, under the evaluation's own ceiling).
+- USD 16.18 of USD 20 at 22:22 UTC. Thesis Builder USD 15.63 (177 calls); Ask USD 0.55 (two questions on the local build). No run starts at USD 18.
 
 ## Yes or no, each with a default that holds after 24 hours
 
-1. **May window 1 mend BW1 before Friday by handing the three charts fewer points** (a dozen in place of 122, 104 and 294), leaving the frozen card untouched? Default: yes.
+1. **Should the home page say who the ERW is for above the prices** (the line "The five groups" moved to the first screen)? Default: no change. It is a change to what the ERW says it is, so it waits for your word.
+2. **Hold datacenter's last try until the ERCOT large-load table is current?** The table ends on 19 June 2026 and both readers failed the report on it. Default: yes, held.
+3. **Does storage stay stopped?** It failed three times at 5 and 5. The brief's seventh line bars "a trend or title about batteries or storage", which no report on battery storage can meet; neither reader rested the verdict on it. Default: yes, stopped; the brief is not edited.
+4. **Keep the short search for what the companies a report already names are** (private, listed, a subsidiary and of whom)? It searches for no company; the ruling of 8 October stands. Default: yes, kept.
+5. **May window 1 mend BW1 before Friday by handing the three charts fewer points,** leaving the frozen card untouched? Default: yes. (Window 1's progress says it has: read again on the new build, below when done.)
