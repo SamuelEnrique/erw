@@ -2339,6 +2339,37 @@ def usd_amounts(text):
     return out
 
 
+def long_span_lead(said, s, log, where):
+    """Chain 825 (the laptop's row FV2: "549,988 MW in 2025, up from 8,749 MW in 1997, a rise of 6,186%" led a report on
+    software): a Fact's first sentence that sets a percent against a year more than ten years before is not the lead; the
+    series' own five-year change is written in its place, from its points (the same month five years before), and when
+    the series holds no such point the sentence is left out."""
+    sents = sentences(said or "")
+    if not sents:
+        return said
+    first = sents[0]
+    years = [int(y) for y in re.findall(r"\b(19\d\d|20\d\d)\b", first)]
+    if len(years) < 2 or max(years) - min(years) <= 10 or "%" not in first:
+        return said
+    pts = [(str(p)[:10], float(v)) for p, v in (s.get("points") or [])]
+    new = ""
+    if pts:
+        last_p, last_v = pts[-1]
+        target = f"{int(last_p[:4]) - 5}{last_p[4:]}"
+        prev = next((v for p, v in pts if p == target), None)
+        if prev:
+            annual = str(s.get("freq", "")).upper() == "P1Y"
+            label = (lambda p: p[:4] if annual else dt.date.fromisoformat(p).strftime("%B %Y"))      # noqa: E731
+            num = (lambda v: f"{v:,.0f}" if abs(v) >= 100 or v == int(v) else f"{v:,.1f}")      # noqa: E731
+            unit = {"pct": "%", "count": ""}.get(s.get("unit", ""), " " + str(s.get("unit", "")))
+            pct = (last_v - prev) / prev * 100
+            new = (f"{s['title'][:1].upper()}{s['title'][1:]}: {num(last_v)}{unit} in {label(last_p)}, {abs(pct):.0f}% "
+                   f"{'more' if pct >= 0 else 'less'} than the {num(prev)}{unit} of {label(target)}.")
+    log(f"    {where}: a percent against a year {max(years) - min(years)} years back is not the lead; "
+        + (f"the five-year change written in its place: {new!r}" if new else "the series holds no point five years back; the sentence is left out"))
+    return " ".join([new] + sents[1:]).strip() if new else " ".join(sents[1:]).strip()
+
+
 def capital_lead(fact, rounds, log):
     """Chain 825 (run 148211: "The only private-round rows are absent, so the other public items are ..."): when every
     Capital row is public money, the lead is written in code from the rows, each with its amount, company and month, so
@@ -2468,6 +2499,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         said = re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", said)
         if s:
             said = count_changes(said, s, log, f"trend {n} fact")
+            said = long_span_lead(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
         fact = {"text": said or "not confirmed", "sources": ids}

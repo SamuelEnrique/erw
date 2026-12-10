@@ -165,5 +165,23 @@ class Tables(unittest.TestCase):
         self.assertNotIn("on_median_years_to_operation", SR.DERIVED_OK["interconnection_queue_summary"])      # row 58, until it lands
 
 
+class LongSpanLead(unittest.TestCase):
+    """Chain 825, the laptop's row FV2: a 28-year percent change is not a report's lead; the five-year change is."""
+    QUEUE = {"unit": "MW", "title": "requests entering the US interconnection queue, all technologies", "freq": "P1Y",
+             "points": [("1997-01-01", 8749.0), ("2020-01-01", 300000.0), ("2025-01-01", 549988.0)]}
+
+    def test_a_percent_over_28_years_gives_way_to_five(self):
+        out = R.long_span_lead("Requests entering the US interconnection queue, all technologies, were 549,988 MW in 2025, up from 8,749 MW in 1997, "
+                               "a rise of 6,186%. Most were solar.", self.QUEUE, log, "test")
+        self.assertEqual(out, "Requests entering the US interconnection queue, all technologies: 549,988 MW in 2025, 83% more than the 300,000 MW of 2020. Most were solar.")
+
+    def test_a_short_span_and_a_missing_point(self):
+        same = "Capacity was 99,286 MW in 2026, up 0.1% from 2025."
+        self.assertEqual(R.long_span_lead(same, CAPACITY, log, "test"), same)
+        self.assertEqual(R.long_span_lead("Reactors numbered 94 in 2026, up 3% from 2001. They run.", REACTORS, log, "test"),
+                         "Reactors operating at the year's end, United States: 94 in 2026, 1% more than the 93 of 2021. They run.")
+        self.assertEqual(R.long_span_lead("Capacity was 99,286 MW in 2026, up 9% from 1990. It holds.", CAPACITY, log, "test"), "It holds.")
+
+
 if __name__ == "__main__":
     unittest.main()
