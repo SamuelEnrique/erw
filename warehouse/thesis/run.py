@@ -1459,6 +1459,11 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         + "An out-of-scope line names a neighbouring subject and why it is left "
         "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
+        # chain 845 (both readers of storage try 4: "Will deployments fall in 2026?" rested on a forecast of 2025 while
+        # the notes held nine months of 2026 counted; "now face USD 55 per kW" was a quotation a year old)
+        "A question the notes themselves answer with a later count, decision or filing is not open: ask what that later "
+        "fact leaves open instead. A forecast is never set against a later count of the same thing, and a figure is "
+        "given with the month and year its source gives it for, never as \"now\". "
         + NEUTRAL + HOUSE
         + " Write up to five trends, each about a subject that one of the series listed below measures over the years (the generation, "
         "capacity, drilling, queue, demand, price or emissions of the activity the niche serves), where the notes support them; a "
