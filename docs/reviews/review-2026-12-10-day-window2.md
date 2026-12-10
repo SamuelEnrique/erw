@@ -1,11 +1,11 @@
 # For Samuel, tonight: window 2's day of 10 December (chain 845), kept current
 
-Lab-desktop window 2, sessions 16000 onward. Last written 19:45 UTC, 10 December 2026. Parts B and C are filled in as they finish; a line that says "not yet" is not done.
+Lab-desktop window 2, sessions 16000 onward. Last written 19:34 UTC, 10 December 2026. Parts B and C are filled in as they finish; a line that says "not yet" is not done.
 
 ## Friday's path (part A): walked in a browser, and it runs
 
 - **The rewritten path:** [`docs/reviews/accelerator-2026-12-10/friday.md`](accelerator-2026-12-10/friday.md). Its first screen is the five minutes, each step with the figure the browser printed.
-- **Every figure of the six steps is on the screen as written.** A local build of main (the site as landed at 16:45 UTC), headless Chrome, the internal view, 1280 and 1440 px, 19:15 to 19:30 UTC. Production was not opened.
+- **Every figure of the six steps is on the screen as written.** A local build of main (the site as landed at 16:45 UTC), headless Chrome, the internal view, 1280 and 1440 px, 19:15 to 19:28 UTC. Production was not opened.
 - **Three things the old path had wrong, now in the document's first screen:**
   - With "Price years" left on 2023 from step 1, the after-tax panel on the same tab prints NPV USD 200.14 million, not USD -40.67 million, and the CO2 row prints "not held". The 2023 figure is now its own tab.
   - A reload empties the three after-tax inputs (they are not in the address).
