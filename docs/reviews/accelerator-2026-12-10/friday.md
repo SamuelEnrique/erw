@@ -4,26 +4,26 @@ Written by the portable laptop (chain 830, session 15402) on 10 December 2026. F
 
 **How this was read.** As an outside reviewer who asks one thing of every screen: what decision does this serve, for whom, and can I already get it elsewhere. Then as someone trying to break it. A local build of main at `1ba2a950a`, served on the laptop at 09:02 UTC, the internal view, 1280 px, never production. Every control of the battery tab was driven to its ends by script; the page's text at each state is kept on the laptop (`runs/c830/walk/`). The figures below are what that build printed on 10 December. A figure built from the last twelve whole months moves when a new month completes: read it again on the day.
 
-**What is walked and what is not, as of 09:20 UTC.**
+**What is walked and what is not, as of 09:42 UTC.**
 
 | Step of the path | Walked | On |
 |---|---|---|
 | 1. The battery decision, before tax | yes, every control | main |
 | 2. The same decision after tax | yes, every input to its ends | main |
-| 3. Tons of CO2 on that decision | the method, the data file and the replication read and run; the page's row not yet seen in a browser | window 1's branch `wip/c820d-carbon` |
-| 4. The decision record (Decisions) | no: not pushed yet | window 1 |
-| 5. Research answering a typed question | no: `/internal/research` is not pushed yet | window 2 |
+| 3. Tons of CO2 on that decision | the method, the page's code, the data file and the replication read and run; the page's row not yet seen in a browser (the laptop has had too little memory for a second build since 09:11) | window 1's branch `wip/c820d-carbon` |
+| 4. The decision record (Decisions) | no page yet; the three worked records' builder and file read as code | window 1's branch `wip/c820e-decisions` |
+| 5. Research answering a typed question | no: `/internal/research` is not pushed yet; today's box read from window 2's own account | window 2 |
 | 6. Ask, one question whose answer cites its table | the page read; no question asked (the laptop's model spend is USD 0 and its build holds no model key) | main |
 | A finished Thesis Builder report | none exists yet (window 2's count at 09:28 UTC: the night's second try scored 6 and 6 against a bar of 7; a third is with its readers) | window 2 |
 
-The faults are rows for the owning windows, worst first: seven for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW7) and four for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV4). The laptop changed nothing on any page.
+The faults are rows for the owning windows, worst first: nine for window 1 (`docs/state/landing_request_window1.md`, FW1 to FW9; the last two from its branches' code) and six for window 2 (`docs/state/landing_request_window2.md`, FV1 to FV6). The laptop changed nothing on any page. Which are mended is kept in `portable.md`.
 
 ## Before the meeting
 
 1. Open the internal view once (`https://erw-flame.vercel.app/internal/open`) and keep the browser open. The door counts every unlock.
 2. Open each address of the path in its own tab, in order, and leave them loaded. An address carries its settings, so a reload gives the same screen.
 3. Set the window to 1440 px or wider. At 1280 px the battery tab is 1,321 px wide in the internal view and shows a sideways scroll bar (FW5).
-4. Open `https://erw-flame.vercel.app/internal/ask` and read two lines: the day's spend against its ceiling of USD 3.00, and the month's against USD 30.00. On 10 December at 09:02 UTC the month stood at USD 16.1571, all but USD 0.17 of it from evaluation runs of 4 to 6 December (one of them USD 10.49 in a day). The page's own words: "When a ceiling is reached the tools answer with a plain message and call no model until the day or the month turns over." One more evaluation run of that size before Friday leaves about USD 3 of the month; two close Ask until January. If either ceiling is reached, step 6 is its fallback.
+4. Open `https://erw-flame.vercel.app/internal/ask` and read two lines: the day's spend against its ceiling of USD 3.00, and the month's against USD 30.00. On 10 December at 09:02 UTC the month stood at USD 16.1571, all but USD 0.17 of it from evaluation runs of 4 to 6 December (one of them USD 10.49 in a day). The page's own words: "When a ceiling is reached the tools answer with a plain message and call no model until the day or the month turns over." One more evaluation run of that size before Friday leaves about USD 3 of the month; two close Ask until January. If either ceiling is reached, use step 6's fallback, the stored answer.
 5. Look at the CO2 row of step 3 (see the note there: it can turn to "not held" overnight).
 
 ## The path
