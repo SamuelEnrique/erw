@@ -295,6 +295,11 @@ class Battery(unittest.TestCase):
             self.assertEqual((n["generators"], n["nameplate_mw"], n["energy_mwh"], n["hours"]), (2, 150, 300, 2.0))   # the flywheel left out
             c = engine.answer("How much battery capacity is operating in the US?", in_dir=d, checks=False, log=lambda *a: None)
             self.assertEqual(c["numbers"]["nameplate_mw"], 230)
+            c = engine.answer("How many MW of battery storage were added in Texas in 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["nameplate_mw"], 50)                    # chain 840 (d09): the year's own, still operating
+            self.assertIn("began operating in 2025 and was still operating", c["subtitle"])
+            c = engine.answer("How much battery storage was operating in Texas at the end of 2025?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "research_refusal")                         # a year-end total needs that month's own file
 
 
 class Months(unittest.TestCase):

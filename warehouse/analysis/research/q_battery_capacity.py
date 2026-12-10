@@ -6,6 +6,11 @@ nameplate capacity (MW) and, for storage, its energy capacity (MWh), as of the m
 question names the state (the US when it names none). Batteries are the generators EIA lists with the technology
 "Batteries"; flywheels and other storage are not counted. Generators under 1 MW are not in EIA-860M. The month is the file's
 own; an earlier month is not held in this table, so a question naming one is not answered here.
+
+Chain 840 (part D2, the sixty's d09): a question asking what was added (or came online, or began operating) in a year
+reads the batteries of the latest month whose operating year is that year: those still operating, said so (a battery
+that began that year and has retired since is not in the table). A year-end total ("operating at the end of 2025") is
+not read: it needs that month's own file, which this table does not hold.
 """
 
 import os
@@ -25,6 +30,8 @@ AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "c
 PLACES = set(ALL_STATES)
 COVERS = set()
 TAKES_QUESTION = True
+ANY_YEAR = True
+ADDED = (" added", " new ", " came online", " come online", " began operating", " begun operating", " commissioned", " brought online", " built")
 TABLES = ["eia860m_operating_generators"]
 CSV_NAME = "erw_2026_research_battery_capacity.csv"
 
@@ -41,9 +48,18 @@ def read_question(question):
 
 def compute(in_dir=None, question=None):
     place = read_question(question)
+    q = " " + re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower()) + " "
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) > 1:
+        raise NoData("the question names more than one year; this answer reads the batteries added in one")
+    if years and not any(w in q for w in ADDED):
+        raise NoData(f"the MW operating at a time in {years[0]} is not held (this table is EIA-860M's latest month only); "
+                     "the batteries that began operating in a year are")
     d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
+    if years:
+        d = d[d["operating_year"].astype(str).str[:4] == years[0]]
     if d.empty:
-        raise NoData(f"no operating batteries are listed for {place}")
+        raise NoData(f"no operating batteries are listed for {place}" + (f" that began operating in {years[0]}" if years else ""))
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
@@ -52,8 +68,10 @@ def compute(in_dir=None, question=None):
              "operating_year": r["operating_year"], "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
     where = "the US" if place == "US" else next(s.title() for s, c in CODES.items() if c == place)
     label = pd.Period(vint[0], "M").strftime("%B %Y")
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label,
-                  "asks": f"How many MW of battery storage were operating in {where} in {label} (EIA-860M's latest month held), and how many MWh?"}
+    added = years[0] if years else None
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "added": added,
+                  "asks": (f"How many MW of battery storage that began operating in {added} were operating in {where} in {label} (EIA-860M's latest month held)?"
+                           if added else f"How many MW of battery storage were operating in {where} in {label} (EIA-860M's latest month held), and how many MWh?")}
 
 
 def numbers(rows):
@@ -73,8 +91,13 @@ def card(rows, meta, n):
               else f"{fmt(n['energy_mwh'], 0)} MWh for the {n['with_energy']} that state it")
     sub = (f"In {meta['label']}, {fmt(n['nameplate_mw'], 0)} MW of battery storage was operating in {meta['where']} "
            f"({fmt(n['generators'], 0)} batteries of 1 MW or more), {energy}{hours}")
+    if meta.get("added"):
+        sub = (f"{fmt(n['nameplate_mw'], 0)} MW of battery storage in {meta['where']} began operating in {meta['added']} and was still operating in "
+               f"{meta['label']} ({fmt(n['generators'], 0)} batteries of 1 MW or more), {energy}{hours}")
     why = ("EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "
-           "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Generators under 1 MW, flywheels and other storage are not in it.")
+           "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Generators under 1 MW, flywheels and other storage are not in it."
+           + (f" Only those whose operating year is {meta['added']}: a battery that began operating that year and has retired since is not in this "
+              "month's list, so the figure is what was added and still runs." if meta.get("added") else ""))
     by = {}
     for r in rows:
         by[r["operating_year"]] = by.get(r["operating_year"], 0.0) + r["nameplate_mw"]
