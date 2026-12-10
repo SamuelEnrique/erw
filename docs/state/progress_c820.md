@@ -10,6 +10,15 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - start 3, the resume file `queue/next/821-resume-chain-820.md`: committed alone.
 - start 4, this file; `docs/reviews/accelerator-2026-12-10/index.md` begun.
 
+- start, the data machine's daily run: its Windows task last ran 8 December 17:00 UTC (in the stuck merge: coverage failed on the conflicted metadata, the page files were not committed) and did not run on 9 December; next run 10 December 17:00 UTC, now on a clean main. The GitHub daily runs of 8, 9 and 10 December are green.
+- start, disk: node_modules removed (rebuildable with npm ci) from seven worktrees of the finished chains 800 and 810 (no junction pointed into them): 9.7 to 14 GB free.
+
+## Part A (session 15001, branch `wip/c820d-carbon`, worktree `erw-c820a`)
+
+- A2, the tons: `warehouse/derived/battery_carbon.py` built and run (all 12 cases, 12 steps each, 5 min). Default case (ERCOT, 4 h, foresight): 45.0214 t CO2 avoided per MW over 359 of 364 days. EIA leaves 4 ERCOT days and 16 CAISO days of the window incomplete, so a strict "no figure for a year with a gap" would empty every case: whole days are left out and named instead (a decision without Samuel; `STRICT = True` reverts it). Intensity read from the 10 December archive copy (`runs/c820/ci`, restored with `restore_tables.py --out-dir`), as the local table stopped at 29 November.
+- A3, the row on the page: "CO2 avoided, last twelve months" in the scenarios table (A, B, B less A), internal view only, with the method in a hover tip (Scenarios.tsx, page.tsx, lib/battery/carbon.ts). Not yet built locally.
+- A4, checks: replication (Python mirror, and a do-file not run) gives 45.0214 t per MW, 4,502 t for 100 MW; one day by hand (20 August 2026, 48.318 kg per MW) in `docs/methods/battery_carbon.md`; WattTime's November 2025 study read and compared (same sign as its marginal figure, opposite to its average-rate figure, the two reasons written).
+
 ## Taken over
 
 - None: no resume file of chains 800 or 805 was left in `queue/next` on 10 December.
