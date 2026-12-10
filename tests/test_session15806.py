@@ -239,6 +239,24 @@ class Spot(unittest.TestCase):
             self.assertIn("a month without its year", c["refusal"])
 
 
+class CarbAuction(unittest.TestCase):
+    """Chain 840 (D2, the sixty's s09): an auction named by its month and year, against four auctions before."""
+
+    def test_the_auction_named(self):
+        import engine
+        months = ["2024-08", "2024-11", "2025-02", "2025-05", "2025-08", "2025-11", "2026-02"]
+        rows = [("carb:current_auction", "settlement_price", f"{m}-01", 20 + i, "USD/t") for i, m in enumerate(months)]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "carb_auction_allowance_prices", ["Series: carb:current_auction"], rows)
+            c = engine.answer("What was the price of a California carbon allowance at the November 2025 auction?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual((n["latest_auction"], n["latest_usd_t"], n["year_before_auction"], n["high_usd_t"]), ("2025-11", 25.0, "2024-11", 25.0))
+            c = engine.answer("What was the price of a California carbon allowance at the October 2025 auction?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("nearest held: 2025-08, 2025-11", c["refusal"])
+            c = engine.answer("How did the price of a California carbon allowance move at auction over the last year?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["numbers"]["latest_auction"], "2026-02")
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

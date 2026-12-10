@@ -5,12 +5,15 @@ The California Air Resources Board's joint auction results with Quebec, as the w
 carb:current_auction, USD per metric ton of CO2) and the allowances offered and sold. The latest auction held is compared
 with the auction four quarters before it; the highest and lowest settlement since the first auction held are named. The
 share sold is the allowances sold over those offered at the latest auction. An auction the table does not hold is not
-filled.
+filled. Chain 840 (part D2, the sixty's s09): an auction named by its month and year is read as the latest, against the auction
+four quarters before it; the high and low are then those up to it, and the card names the auction asked.
 """
 
 import os
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+import pandas as pd
+
+from research_common import NoData, callout, do_file, fmt, named_month, read_table, table_line
 
 NAME = "carb_allowance_price"
 TITLE = "CALIFORNIA CARBON ALLOWANCE PRICE AT AUCTION"
@@ -19,12 +22,15 @@ MATCH = [("carbon", "allowance", "cap-and-trade", "cap and trade", "co2", " carb
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"california", "quebec"}
 COVERS = {"price", "cost", "pay"}
+TAKES_QUESTION = True
+ANY_MONTH = True      # chain 840 (D2, s09): an auction named by its month and year
 TABLES = ["carb_auction_allowance_prices"]
 ENTITY = "carb:current_auction"
 CSV_NAME = "erw_2026_research_carb_allowance_price.csv"
 
 
-def compute(in_dir=None):
+def compute(in_dir=None, question=None):
+    asked = named_month(question)
     d = read_table("carb_auction_allowance_prices", in_dir, keep=lambda c: c["entity"] == ENTITY)
     if d.empty:
         raise NoData("no current-vintage auction rows")
@@ -39,7 +45,16 @@ def compute(in_dir=None):
         rows.append({"auction": m, "settlement_usd_t": v["settlement_price"][0],
                      "offered": v.get("allowances_offered", (None,))[0], "sold": v.get("allowances_sold", (None,))[0],
                      "table": TABLES[0], "read": max(x[1] for x in v.values())})
-    return rows, {"tables": [table_line(t, in_dir) for t in TABLES]}
+    if asked:
+        held_m = [r["auction"] for r in rows]
+        if asked not in held_m:
+            near = [m for m in held_m if abs((pd.Period(m, "M") - pd.Period(asked, "M")).n) <= 2]
+            raise NoData(f"no auction of {pd.Period(asked, 'M').strftime('%B %Y')} is held" + (f" (the nearest held: {', '.join(near)})" if near else ""))
+        rows = rows[:held_m.index(asked) + 1]
+    if len(rows) < 5:
+        raise NoData("fewer than five auctions are held up to the one asked, so none four quarters before it")
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "asked": bool(asked),
+                  "asks": (f"What did a California carbon allowance settle at in the {asked} auction, against four auctions before?" if asked else ASKS)}
 
 
 def numbers(rows):
@@ -61,7 +76,9 @@ def card(rows, meta, n):
     why = (f"CARB's joint auction results, current-vintage settlement price, {n['auctions']} auctions from {n['first_auction']} to {n['latest_auction']}: "
            f"USD {fmt(n['year_before_usd_t'], 2)} in {n['year_before_auction']}, USD {fmt(n['latest_usd_t'], 2)} in {n['latest_auction']}. The highest was "
            f"USD {fmt(n['high_usd_t'], 2)} ({n['high_auction']}), the lowest USD {fmt(n['low_usd_t'], 2)} ({n['low_auction']}). "
-           + (f"{fmt(n['latest_sold_pct'], 1)}% of the allowances offered sold at the latest auction. " if n["latest_sold_pct"] is not None else "")
+           + (f"{fmt(n['latest_sold_pct'], 1)}% of the allowances offered sold at the {'auction asked' if meta.get('asked') else 'latest auction'}. "
+              if n["latest_sold_pct"] is not None else "")
+           + ("The highest and lowest are of the auctions up to the one asked. " if meta.get("asked") else "")
            + "An auction's price is not the secondary market's.")
     chart = {"kind": "bars_free", "x": [r["auction"] for r in rows], "x_label": "Auction",
              "series": [{"name": "Settlement price, current vintage, USD per ton CO2", "type": "line", "unit": "USD/t", "values": [r["settlement_usd_t"] for r in rows]}],
