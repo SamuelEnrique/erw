@@ -1,0 +1,100 @@
+# The research editor: what a finding must have before it is worth saying
+
+Energy Research Warehouse (ERW), chain 850, session 16200, 10 December 2026.
+
+A figure can be right and still not be worth saying. This note writes down the judgment that decides which. It was derived from evidence, not from taste: four posts the owner wrote or approved and posted (17 to 27 November 2026), and the films he rejected (24 November, 30 November, and all seven findings of 10 December). The evidence is fourteen cases, so the standard is a working rule, to be corrected by the next posts. No view counts were read for this note: "worked" means the owner posted it and named it as the model; "failed" means he rejected it and said why.
+
+The seven findings of 10 December were each correct to the row (`docs/reviews/posts-2026-12-10.md`). His words on them: the film runs fast at the beginning and then sits idle for many seconds; people do not know what they are looking at; it is just not that interesting. The first fault is the film's and is handled in "The film" below and by `scripts/check_post_film.py`. The other two are the finding's, and are this note.
+
+## The standard: six things, all six
+
+A finding is said only when all six hold. Each is written into the candidate's record before a chart is drawn.
+
+1. **A question.** Someone outside the trade would ask it this week, in their own words. Write the question and who asks it. "What did the table's newest row do" is not a question anyone asks.
+2. **A comparison from the reader's world.** The number is set beside something the reader already holds in their head: a divorce rate, one company everyone watches, an ordinary Thursday, what they paid last year. Another row of the same table (2019 against 2026, these states against those states, one plant against itself) is not a comparison from the reader's world. The comparison has its own source.
+3. **A belief moved, and written down.** Either the finding overturns something the reader assumes, or it states the norm and breaks it in the same sentence, or it puts the first number on something the reader already feels. Write the belief as a sentence the reader would say. If the reader holds no belief about the subject, or the finding confirms what the trade says every day, there is nothing to move.
+4. **A person in it.** The reader's own wallet, dinner or trip, or a kind of person who gains or loses by it, named. A grid, a zone or a fleet is not a person.
+5. **One breath.** One number, two at most, in a unit the reader uses: dollars, percent, a time on the clock, a count of things. The period is whole and natural: a year, a month, a day, "in a row". Megawatts and terawatt-hours are turned into things (a city, a state, a tank) or left out. A window that exists because of where a table starts or ends ("1 January to 26 November", "the highest hour of 6 to 30 November") fails.
+6. **A reason today.** The day itself (a holiday the reader is living), the news of the day that the reader has already seen, or an argument everyone is having (what AI does to power). A thread from this week's news to the table that only the writer can follow is not a reason.
+
+Then the test nobody can argue with: three strangers who saw none of the work are given only the one sentence and the chart idea. Each must say they would stop, say what it means in a sentence of their own, and say why it matters. One "no", or one who cannot say what it means, kills it ("The kill step" below).
+
+## How the starting list was corrected against the evidence
+
+The list this note began from had six items. Four held as written. Two were wrong as written and are corrected above.
+
+| Starting item | The four posts that worked | Verdict |
+|---|---|---|
+| It answers a question a person would really ask | All four can be said as a stranger's question: will the plants we need get built; how big is one AI company against energy; what does my holiday do to the grid; what am I paying at the pump | Holds |
+| It carries a comparison to something the reader already understands | All four, and in every one the known side came from outside the table: a divorce rate, NVIDIA, a normal Thursday, last year's price of something the reader buys | Holds, and sharpened: the known side comes from the reader's world. All seven of 10 December compared a table with itself |
+| It goes against something the reader assumes | The queue post (people assume proposed plants get built) and the NVIDIA post (people assume energy is the bigger business) did. Thanksgiving had to teach the norm first ("on a normal Thursday the peak is around 6 to 7 pm") and then break it. Black Friday overturned nothing: it put a number on what the reader already felt at the pump | Wrong as written. Corrected to "a belief moved": overturned, or the norm stated and broken, or a feeling given its number |
+| Someone gains or loses by it | Queue (developers, anyone waiting for power), NVIDIA (investors), Black Friday (the reader's wallet). Thanksgiving: nobody gains or loses. What it had was the reader's own oven | Wrong as written. Corrected to "a person in it": the reader's own life counts, with no money at stake |
+| Its measure can be said in one breath | All four: three quarters withdrew; one day's gain against whole sectors; the peak moves from evening to late morning; USD 3.64, 58 cents over last year | Holds, with two additions from the evidence: one or two numbers only, and a unit the reader uses. The four used percent, dollars, clock time and dollars a gallon. Five of the seven of 10 December used MW, GW, GWh or TWh |
+| It belongs to this week or this season | Thanksgiving and Black Friday were posted on the day. NVIDIA was the day's news. The queue post had no date: it stood on the argument about AI's demand for power | Holds, widened: a standing argument is a reason. Narrowed: the reader must already know the news. "PJM opened an auction on 9 December" was the thread to three of the seven, and no reader outside the trade saw that news |
+
+One more thing the evidence shows, about the order of work. Each of the four began in the reader's world (a marriage, a company, a holiday, a sale) and went to the table for the number. The seven of 10 December began at tables with a fresh row and went looking for a headline. The hunt is now run in the first order: questions and comparisons written before a table is opened (`docs/reviews/research-standard-2026-12-10.md` holds the first such list).
+
+## The seven findings of 10 December, one line each
+
+| # | Finding | What it failed |
+|---|---|---|
+| 1 | Household power prices up 10.9% in PJM's states, 5.2% elsewhere | 2 (the other side is "the other 41 states", a group nobody belongs to; "PJM" is not in the reader's world), 5 (January to September, two percentages and four prices), 6 (the auction's opening is trade news). It had a question and a wallet: the nearest of the seven |
+| 2 | No US coal capacity retired in 2026 so far | 1 (nobody asks), 4 (no person), 5 ("so far", January to October, gigawatts), 2 (set against the table's own 2022). It did hold a belief worth breaking (coal is closing) and never wrote it down |
+| 3 | Christmas is the quietest day on the grid, 19% below December weekdays | 3 (the reader assumes a holiday is quiet: confirmed, and no number they wanted), 2 and 5 (10.0 TWh against "the average weekday of 1 to 20 December") |
+| 4 | Dominion's grid zone: average demand up 42% since 2019 | 3 (its readers already believe it: nothing moved), 1 (nobody outside the trade asks about a grid zone), 2 (megawatts against megawatts), 5 (1 January to 26 November, the table's end), 6 (the auction again) |
+| 5 | Gasoline: eleven weekly declines in a row | 3 (the reader's feeling is that gasoline is dear, and it is still above last year: a run of declines is the table's property, not the reader's experience), 2 (set against the price of 21 September, a date no reader remembers), and it repeated the subject of the Black Friday post two weeks before |
+| 6 | Texas grid batteries charge at midday and discharge at sunset | 1 (nobody asks), 3 (it states the norm and does not break it: that is what a battery is for), 4, 2, 5 (megawatts on "an average November day", "the highest hour of 6 to 30 November") |
+| 7 | J.H. Campbell made 48% of its 2025 power after the day it was due to retire | 1 and 3 (one plant most readers never heard of: no belief to move), 2 (the plant against itself), 5 (48% is seven months of twelve at a little less than usual: the number carries no news), 4 (who pays for the order is the stake, and it is not in the table) |
+
+None of the seven passed all six. No. 1 passed three, no. 5 four.
+
+## The candidate's record
+
+Before a chart is drawn, a candidate has these lines, and a blank line stops it:
+
+```
+question:        <the stranger's question, and who asks it>
+finding:         <one sentence, 25 words or fewer, no acronym, with its number>
+number:          <the one number (or two), unit, whole period, the table's newest date>
+comparison:      <the thing from the reader's world, its figure, its own source>
+belief:          <what the reader assumes, as they would say it; overturned | norm broken | feeling numbered>
+person:          <the reader's wallet, dinner or trip; or who gains or loses>
+reason today:    <the day | the day's news the reader saw | the standing argument>
+second route:    <the independent check of the number, and that it agreed>
+careful:         <what would make it misleading>
+```
+
+## The kill step
+
+1. Three fresh readers, none of whom saw the work: a busy investor, an energy engineer, someone outside the field. A subagent that has seen the tables, the scripts or the other candidates' reasoning is not fresh.
+2. Each is given only the finding's sentence and the chart idea in one line. No source, no caveat, no argument for it.
+3. Each answers three things: would you stop scrolling (yes or no); what does it mean, in one sentence of your own; so what.
+4. One "no" kills it. One reader who cannot say what it means, or says something the finding does not say, kills it. The readers are not softened and are not asked twice.
+5. At most five survive a hunt. None surviving is a result, and is reported as one.
+
+The engineer's part is to refuse what is misleading or already known in the trade; the outsider's is to refuse what cannot be understood; the investor's is to refuse what does not matter. A finding that only the engineer likes is a trade note, not a post.
+
+## The film
+
+The owner's rule (the house formula of 27 November): ten seconds; title and axes on screen from frame 0; the chart already moving; steady pacing across the film, never front-loaded with an idle tail; the payoff early enough for a fast scroller; then gentle motion or a short hold; then the source.
+
+The films of 10 December drew the whole chart in the first second and stood still for the nine that followed. `scripts/check_post_film.py` now reads a rendered film and fails it for that. It samples the film every half second and fails it when:
+
+- between 0 and 8 seconds, a stretch longer than 1.5 seconds passes with almost no change between samples;
+- the last hold, with the source on screen, is longer than 2 seconds;
+- more than a quarter of the final frame is empty.
+
+What the template does to pass, and why each is right for the reader and not only for the check:
+
+- **Motion is the data.** Time passes across the chart at the pace of the film: a line is drawn from its first date to its last over about seven seconds, and the number on the chart counts with it. Nothing is animated that is not a value.
+- **The payoff is on screen early and stays.** The finding's sentence is the title, from frame 0. A fast scroller has the point in the first second; the motion is the evidence arriving.
+- **Words a stranger understands, on the chart.** The title is the finding, not a label. Units are the reader's. The two or three points that tell the story are named where they are.
+- **The frame is full.** The chart takes the height the square gives it; no band of the frame is left blank.
+- **A short hold, then the source.** The source appears for the last second and a half.
+
+A film is not offered for review until the check passes and twelve of its frames, one a second, have been looked at and described as a stranger would see them.
+
+## What this note does not claim
+
+- That a finding which passes will be read. It claims only that the fourteen cases on record are sorted correctly by it: the four that worked pass all six, and each rejected finding fails at least two.
+- That the six are complete. A rejected post that passes all six is the evidence that corrects this note, and is added to the tables above with what it failed.

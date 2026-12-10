@@ -63,5 +63,33 @@ Each has the person who would ask it, and the comparison hoped for. Sources of t
 36. New Year's resolution: of the capacity that asked for a grid connection, how much gets built? Has the rate changed for the newest requests?
 37. The map: where did power demand grow most from 2025 to 2026, region by region?
 
-### From this week's news (added when the news read returns)
+### From this week's news (read by a subagent on 10 December, 19:54 to 19:57 UTC; still before any table was opened)
+
+The items it read, each with its address and date, are in "This week's news, as read" further down. Questions 1, 19, 21, 26 and 35 above already stand on items of that list (AAA's travel forecast, ERCOT's large-load queue, the solar industry's quarterly count, Henry Hub, the Campbell ruling). Five more:
+
+38. EIA's December outlook expects household power at 19 cents a kilowatt-hour in 2027 while oil and gas fall. How many years in a row has the household price of power risen?
+39. ERCOT told its board it added 10,508 MW since last winter, mostly solar and batteries. In last winter's coldest early morning, what did Texas's sun, wind and batteries deliver?
+40. Texas approved a 366 MW gas plant in El Paso built for one data center customer. How big is that against all the power El Paso uses?
+41. PJM's capacity auction is open this week. What has the auction's price done to a household bill in its states?
+42. AAA expects 108.4 million people to drive for the holidays. Does America burn more gasoline in Christmas week than in an ordinary week?
+
+## This week's news, as read
+
+Read by a subagent of this session on 10 December 2026 with web search; "read" means the page was opened, "snippet" that only the search result was seen. Nothing here is a figure of the ERW.
+
+| # | What happened | Publisher, date, address | Read or snippet |
+|---|---|---|---|
+| 1 | EIA's December outlook: Brent USD 96 a barrel in 2026 and 85 in 2027; Henry Hub USD 3.42 then 2.91 per MMBtu; gasoline USD 3.84 then 3.52 a gallon; household power 18 then 19 cents per kWh | EIA, 8 December 2026, https://www.eia.gov/outlooks/steo/ | read |
+| 2 | PJM's auction for 2029/30 runs 9 to 15 December and needs 158.7 GW | Modo Energy, date uncertain ("6 days ago"), https://modoenergy.com/research/en/pjm-capacity-auction-shortfall-reliability-fixes-backstop-eit | read |
+| 3 | ERCOT says it is ready for winter, having added 10,508 MW since last winter, mostly solar and batteries | FOX 7 Austin, 8 December 2026, https://www.fox7austin.com/news/ercot-winter-weather-increased-demand-preparations | read |
+| 4 | Texas large loads: 433 of 465 answered ERCOT's audit, covering about 177 GW; connecting loads of 75 MW or more stays paused; the August queue was over 474 GW | Foley and Lardner, 3 December 2026, https://www.foley.com/insights/publications/2026/12/texas-large-loads-only-half-the-freeze-was-lifted-and-the-new-standard-interconnection-agreement-is-open-for-comment/ | read |
+| 5 | Texas's commission approved El Paso Electric's 366 MW gas plant, about USD 500 million, paid for by the data center customer it serves | Utility Dive, 4 December 2026, https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/ | read |
+| 6 | Texas's advanced nuclear office received 78 applications asking USD 1.66 billion of a USD 350 million fund | Utility Dive, 7 December 2026, https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/ | read |
+| 7 | AAA forecasts 121.46 million year-end travelers (23 December to 3 January), 108.4 million by car | AAA Newsroom, 9 December 2026, https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/ | read |
+| 8 | January Henry Hub futures settled at USD 3.584 per MMBtu on 4 December; warmer than normal weather expected through 19 December | Reuters by Pipeline and Gas Journal, 4 December 2026, https://www.pgjonline.com/news/2026/december/2-us-natural-gas-futures-slide-on-near-record-output-mild-weather-and-ample-storage | read |
+| 9 | The D.C. Circuit denied DOE's request to rehear the ruling against its first J.H. Campbell order; the current order runs 15 November 2026 to 12 February 2027 | Bloomberg Government, 4 December 2026, https://news.bgov.com/environment-and-energy/energy-department-denied-rehearing-of-michigan-coal-plant-case (snippet); DOE, 14 November 2026, https://www.energy.gov/node/4861402 (read) | mixed |
+| 10 | NextEra and Dominion settled with South Carolina parties on their merger; an order is expected by 29 January 2027 | Utility Dive, 9 December 2026, https://utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809 | read |
+| 11 | The solar industry's count: 10.4 GWdc installed in the third quarter of 2026, down 13% on a year before | SEIA, date uncertain, https://seia.org/research-resources/solar-market-insight-report-q4-2026/ | snippet |
+
+Nothing was found this week on: oil settlements, a holiday weather outlook, transmission or queue news, a nuclear restart, a state rate decision, or an item from CAISO, MISO, NYISO or SPP.
 
