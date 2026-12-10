@@ -116,3 +116,78 @@ The P addresses shortened with `...` begin `https://docs.catalyst.coop/pudl/en/l
 ### 6.3 Repository files cited
 
 `warehouse/metadata/coverage.csv` (every count), `site/lib/release.ts`, `CLAUDE.md`, `ARCHITECTURE.md`, `package/README.md`, `exports/redivis-starter/README.md`, `docs/platform-tools.md`, `docs/positioning.md`, `docs/methods/battery_after_tax.md`, `docs/methods/battery_earns_algorithm.md`, `docs/methods/datacenter_cost.md`, `docs/methods/automated_analysis_findings.md`, `queue/done/830-night-10-december-portable-difference-friday-walk.md`.
+
+## 7. Two more neighbors: Electricity Maps and EIA's Hourly Electric Grid Monitor
+
+Added in part D of chain 830 on 10 December 2026. The same count, by the same rules, beside two more public projects. Nothing above is changed. Every statement about either rests on its own public pages read today (section 7.5), and "not found" means not found on those pages. The count: `difference_more.csv`, one row a public table; `difference_more_totals.md`; both written and recounted by `build_difference_more.py` (`--check`) from the rules in `difference_more_rules.csv`, one row for each thing a page was read to say.
+
+### 7.1 Three counts
+
+1. **Of the ERW's 601 public tables, 35 are EIA-930 itself,** the data the Hourly Electric Grid Monitor publishes [H7]: 75,790,954 rows, 42.9 percent of the ERW's public rows. The ERW computes 26 more tables from them. The largest single source of the ERW's rows is a federal page anyone can already open.
+2. **Electricity Maps' data page describes, for whole grids, the kind of data 54 of the 601 tables hold,** and in part 4 more [E3]: load, generation and storage by type, physical flows between zones, carbon intensity, the carbon-free share, and nodal prices in the Western US. 26 of the 35 EIA-930 tables are among them. Of the ERW's 127 tables about other countries, 15 are of a kind it describes; its page says "350+ zones".
+3. **424 of the 601 tables were found beside none of the four** (PUDL, Grid Status, Electricity Maps, the Grid Monitor); of the 474 about the United States, 312. By kind: all 8 ancillary service tables, all 12 on large-load rules and tariffs, all 14 on policy, alerts and events, 13 of 17 on storage operations and revenue, 16 of 33 on wholesale prices and congestion. On interchange, none: 20 of the 21 are EIA-930 or computed from it, and the other is of a kind Electricity Maps describes.
+
+### 7.2 What a reader can do
+
+| A reader can | The ERW | Electricity Maps | EIA's Hourly Electric Grid Monitor |
+|---|---|---|---|
+| See a grid's demand and generation this hour | Built, in review: every tool page is in review (`site/lib/release.ts`) | Yes: a public map, "real-time and historical electricity data across the world", free [E6, E8] | Yes: demand "typically available one hour after the end of the operating hour" for the Lower 48 states, on dashboards that "can be customized, saved, and shared" [H7] |
+| See the days ahead | **No:** the grid operators' own demand forecasts are held; no forecast of a price is among its tools (`docs/platform-tools.md`) | Yes: every signal forecast for 72 hours, refreshed hourly [E3, E7] | The balancing authorities' own day-ahead demand forecast [H7] |
+| Get the carbon intensity of an hour | Built: hourly, from EIA's estimates, average rate (`docs/methods/emissions.md`) | Yes: per kWh, imports traced to their origin by a published, peer-reviewed method, with life-cycle factors [E2, E3] | Yes: EIA estimates hourly CO2 and calculates an intensity of generation and of load for each balancing authority [H7] |
+| Get a marginal emission rate | **No:** the warehouse holds none (`docs/methods/battery_carbon.md` on window 1's branch) | Not found on the pages read | Not found on the pages read |
+| Get a wholesale price | Hub, zone and node prices and ancillary service prices for US grid operators (41 tables) | Day-ahead prices for Europe, Great Britain, Japan, South Korea and Türkiye; "Western US: nodal prices, real-time and historical (no forecast)" [E3] | Not found: the About page lists no price [H7] |
+| Download the history | In the draft only: the released version holds one starter table (`package/README.md`) | By its Enterprise API; free for academic research under its Free Use license, with a reference in published research; up to five free Scope 2 datasets a year [E4, E6] | Yes, "free of charge": an API from 1 January 2019 (with a registered key, 5,000 rows a call), six-month CSV files, and bulk files to the start of the collection [H3, H4, H7] |
+| Get what a battery earns, after tax | Built, in review, in the internal view: revenue, NPV and IRR for ERCOT and CAISO at the hub (`docs/methods/battery_after_tax.md`) | Forecasts "built for BESS dispatch" for 48 European bidding zones, with a published benchmark: 90.7 percent of day-ahead auction revenue captured relative to perfect foresight [E7]. A project's return after tax was not found | Not found |
+| Trust the number | A validator every table passes, its gaps listed (`warehouse/metadata/run_status.csv`), and on the battery page 25 of its figures beside published ones, each with its gap (`docs/methods/battery_earns_algorithm.md`, "Cross-checks") | Outliers flagged, gaps estimated and labeled, corrections for up to three months, and an uptime promise of 99.9 percent [E3, E4] | "Preliminary data ... made available 'as-is'", with basic imputation [H7, H9] |
+
+### 7.3 Where these two are ahead, plainly
+
+- **The Grid Monitor is the source.** 35 of the ERW's tables are its data and 26 more are computed from it. It is free, official, an hour behind the grid, and its API and bulk files are open to every reader today, while every ERW tool page is in review. For "what is demand in PJM right now" a reader needs nothing the ERW adds.
+- **EIA already publishes the consumed intensity.** The ERW's hourly carbon intensity restates EIA's own figure in kg per MWh and UTC (`docs/methods/emissions.md`); the estimate and the method are EIA's [H7].
+- **Electricity Maps covers the world, the ERW the United States first:** "350+ zones", a public map, 5-minute data, and a forecast of every signal. The ERW has no forecast of a price.
+- **Its carbon method is published and peer-reviewed** and traces imports to the plants that made them [E2]. The ERW uses EIA's average rates and says so.
+- **It states its quality in numbers** (completeness, uptime, a three-month correction window) [E3, E4]. The ERW lists its gaps and promises none of the three.
+- **It has a product for battery operators with a measured result** [E7]. The ERW's battery page is a model of a past year, in review.
+
+### 7.4 What the count says the ERW adds beside these two
+
+- **Prices joined to the hours.** The Grid Monitor's About page lists no price. Electricity Maps' prices are Europe's and others', with nodal prices in the Western US. The ERW holds hub, zone, node and ancillary service prices for US grid operators beside the EIA-930 hours, in one shape, and that join is what turns an hour's megawatts into a project's dollars and tons (the battery page).
+- **What a developer decides on, beyond operations:** queues and waits (15 tables), large-load rules and tariffs (12), policy and alerts (14), projects and places (39). None was found on either's pages; that is no fault of theirs, since neither says it is for that.
+- **One clock.** The Grid Monitor publishes each balancing authority in a local time zone the authority chose, hour ending, and names six that report in a zone "users might not expect" [H7]. The ERW's tables are UTC.
+- **What it does not add:** anything on demand, generation by source or interchange for the Lower 48 that the Grid Monitor does not already give, sooner and with more authority.
+
+One sentence for a reviewer: the ERW is not a better grid monitor and does not try to be one; it is the monitor's hours joined to prices, queues and rules, so that a question about a project can be answered with a figure.
+
+### 7.5 Pages read on 10 December 2026 for this section
+
+Fetched between 09:01 and 09:22 UTC, 22 requests in all, each host's robots file first. "Copy" as in section 6.1.
+
+| ID | Address | Read for | Copy |
+|---|---|---|---|
+| E0, E0b | `https://www.electricitymaps.com/robots.txt`, `https://app.electricitymaps.com/robots.txt` | Whether the hosts may be read: the first allows every path; the second disallows `/auth` and `/locales`, neither asked | `9c9c3b7eb6e1`, `c09aeee17e31` |
+| E1 | `https://www.electricitymaps.com/` | What it says it is, and for whom | `04bb63daa352` |
+| E1s | `https://www.electricitymaps.com/sitemap.xml` | Which pages exist | `b4e8154bbf71` |
+| E2 | `https://www.electricitymaps.com/data/methodology` | Sources, flow tracing, emission factors, estimation and its labels | `fdfde26cf827` |
+| E3 | `https://www.electricitymaps.com/data` | The signals, where each is available, history, granularity, corrections | `ceb944fad5e5` |
+| E4 | `https://www.electricitymaps.com/platform/api` | The API's routes and its stated completeness and uptime | `d4ed9927979d` |
+| E5 | `https://raw.githubusercontent.com/electricitymaps/electricitymaps-contrib/master/README.md` | Its open repository of parsers and its license (GNU AGPLv3, by the README's badge) | `ef2c2b70237c` |
+| E6 | `https://www.electricitymaps.com/free` | What is free: the map, Home Assistant, academic research, Scope 2 datasets | `a47b0113d09e` |
+| E7 | `https://www.electricitymaps.com/solutions/grid-assets-battery-storage` | Its product for battery operators and its benchmark | `e77300345f6e` |
+| E8 | `https://www.electricitymaps.com/platform/map` | The public map | `463e8dc10702` |
+| H0 | `https://www.eia.gov/robots.txt` | Whether the host may be read: `/electricity/` and `/opendata/` are not among the paths it disallows | `0e3264650ea9` |
+| H1, H2 | `https://www.eia.gov/electricity/gridmonitor/about`, `https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/US48/US48` | The Monitor's page: one script-drawn page at both addresses, no text of its own | `4b4081eeda54` |
+| H3 | `https://www.eia.gov/opendata/` | The open data page: the API route for hourly balancing authority data, the bulk files | `a3103bddc4d0` |
+| H4 | `https://www.eia.gov/opendata/documentation.php` | The API's documentation: 5,000 rows a call | `0668d156e444` |
+| H6 | `https://www.eia.gov/electricity/gridmonitor/main-KDG32MDZ.js` | The page's script, read only to learn where its About text is kept and what its dashboard panels are named | `5118299a11da` |
+| H7 | `https://www.eia.gov/electricity/930-content/about.html` | "About the EIA-930 data": the data elements, their timing, the emissions method, the downloads | `3f99228141fd` |
+| H9 | `https://www.eia.gov/electricity/930-content/notes-sources/all-visuals.html` | The source line and disclaimer under every chart | `1065016a6a73` |
+
+### 7.6 What could not be read, and what is therefore not said
+
+| What | Why | So this document does not say |
+|---|---|---|
+| `https://docs.electricitymaps.com/` (its API documentation) | Its robots file answered 403 with a challenge page to a plain request; not pushed through | Which zones, fields or limits its API has beyond what [E4] says |
+| Electricity Maps' list of zones (`app.electricitymaps.com/coverage`) | Drawn by script; not requested | Whether a given US balancing authority, or any ERW table's exact region, is a zone there. The column `electricity_maps` is therefore by kind of data, not by region |
+| Its pricing, terms of service and customers | Not requested | None of them is stated, beyond the free uses its own page lists [E6] |
+| The Grid Monitor's dashboards themselves | Drawn by script from EIA's API; only the About text and the panel names were read | What any chart showed today |
+| Two requests that returned no page of use: a notes address that EIA redirected to its electricity front page, and one mistyped address | Kept in the log on the laptop, cited nowhere | Nothing rests on either |
