@@ -257,6 +257,30 @@ class Stage(unittest.TestCase):
         self.assertIn("4.2 billion", EV.money_forms(b["what"]))
         self.assertIn("4.2b", EV.money_forms(b["what"]))
 
+    def test_an_event_its_own_pages_do_not_state_is_taken_out(self):
+        letter = {"date": "2026-07-16", "what": "The Department of Energy issued a federal loan guarantee to Georgia Power Company for a battery project in Bartow County, Georgia.",
+                  "kind": EV.KINDS[1], "rank": 2, "parties": "Department of Energy; Georgia Power",
+                  "sources": [{"url": "https://www.energy.gov/x.pdf", "title": "Letter", "passages": ["DOE has completed its environmental review of the Bowen battery for possible inclusion in the guarantee."]}]}
+        loan = {"date": "2026-09-08", "what": "The Department of Energy closed a USD 1.9 billion loan to NextEra Energy.", "kind": EV.KINDS[1], "rank": 1, "parties": "",
+                "sources": [{"url": "https://www.energy.gov/y", "title": "Energy Department Closes $1.9 Billion Loan", "passages": ["closed a $1.9 billion loan"]}]}
+        asked = {}
+
+        def fake(r, what, system, user, schema, model=None, max_tokens=0):
+            asked["user"], asked["system"] = user, system
+            return {"not_told": [{"n": 1, "passages_say": "an environmental review was completed"}, {"n": 9, "passages_say": "no such line"}]}
+        store, said, old = {"events": [letter, loan], "left_out": []}, [], EV.ask_json
+        EV.ask_json = fake
+        try:
+            self.assertEqual(EV.told_by_page(None, store, said.append), 1)
+        finally:
+            EV.ask_json = old
+        self.assertEqual([e["date"] for e in store["events"]], ["2026-09-08"])
+        self.assertIn("an environmental review was completed", store["left_out"][0]["why"])
+        self.assertIn("1. SENTENCE (2026-07-16)", asked["user"])
+        self.assertIn("completed its environmental review", asked["user"])
+        self.assertIn("Use nothing you know beyond the passages", " ".join(asked["system"].split()))
+        self.assertIn("in its own verb", " ".join(EV.LIST_TASK.split()))
+
     def test_an_event_on_the_press_alone_is_told_as_its_makers_page_tells_it(self):
         press = {"date": "2026-10-28", "what": "The Trump administration gave Constellation Energy USD 5 billion in loans to expand nuclear generating capacity at eight power plants.",
                  "kind": EV.KINDS[1], "rank": 1, "parties": "Department of Energy; Constellation Energy",

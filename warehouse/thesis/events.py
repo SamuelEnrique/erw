@@ -578,7 +578,11 @@ LIST_TASK = (
     "one event told by two pages is one event citing both. Leave out an event of a neighbouring subject, an event outside "
     "the geography, an event the notes date by its year alone, and a line the notes mark as not found. Name a grid "
     "operator (PJM, MISO, NYISO, ISO-NE, SPP, ERCOT, CAISO) only when the operator itself acted; for where a plant "
-    "stands, name its state. Money is written as USD before the figure (USD 1.9 billion). No em dashes.")
+    "stands, name its state. Say what the page itself says was done, in its own verb: a letter that completes a review "
+    "is a review completed, not the guarantee it concerns; a conditional commitment is not a loan given or closed; a "
+    "report that a filing is planned is not a filing. Rank 1 is for the niche's own subject: an agreement, a purchase or "
+    "a listing of a company that only neighbours the niche is rank 3 however large it is. "
+    "Money is written as USD before the figure (USD 1.9 billion). No em dashes.")
 
 READER_SYSTEM = (
     "You are a principal at a climate venture fund. You are handed a niche and the list of dated events that a market "
@@ -668,6 +672,46 @@ def without_figures(r, rows):
     # and so is a sentence that came back broken ("took effect on 2026-.")
     return [{k: v for k, v in dict(row, what=by_n.get(n) if whole_sentence(by_n.get(n)) else row.get("what")).items() if k != "missing"}
             for n, row in enumerate(rows, 1)]
+
+
+SCHEMA_TOLD = tb.obj({"not_told": {"type": "array", "items": tb.obj({"n": {"type": "integer"}, "passages_say": tb.S_STR})}})
+
+
+def told_by_page(r, store, log):
+    """Chain 845 (all four readers of datacenter and storage try 4: a letter that completed an environmental review
+    stood as "issued a federal loan guarantee", a conditional commitment as loans "given"; the date and the figures of
+    each had been found on its page, and the verb was the notes'): every stored event is read once more against the
+    passages kept from its own pages, in one call of the writer's model that is told to use nothing else. An event the
+    passages do not themselves state is taken out of the store and kept under left_out with what the passages say.
+    Returns how many were taken out."""
+    rows = [e for e in store.get("events") or [] if any(s.get("passages") for s in e["sources"])]
+    if not rows:
+        return 0
+
+    def block(n, e):
+        titles = "; ".join(dict.fromkeys(" ".join(str(s.get("title") or "").split())[:120] for s in e["sources"] if s.get("title")))
+        passages = " / ".join(dict.fromkeys(" ".join(str(p).split())[:600] for s in e["sources"] for p in (s.get("passages") or [])[:2]))[:1800]
+        return f"{n}. SENTENCE ({e['date']}): {e['what']}\n   PAGE TITLES: {titles}\n   PASSAGES: {passages}"
+    got = ask_json(r, "events: each stored sentence read against the passages of its own pages",
+                   "You check sentences against passages. Each numbered sentence says that an event happened; under it are the titles and the "
+                   "passages of the pages it was read on. Name every sentence whose event those titles and passages do not themselves state: "
+                   "they say something else was done (a review completed where the sentence says a guarantee was issued; a conditional "
+                   "commitment where the sentence says a loan was given or closed; a plan or a report of a plan where the sentence says a "
+                   "filing or a closing), or they tell of another party. A sentence the passages support is not named, also when it leaves "
+                   "details out or words it differently, and a day or a month is not your concern (it was checked on the page). Use nothing "
+                   "you know beyond the passages. When in doubt, do not name the sentence. For each one you name, say in at most fifteen "
+                   "words what the passages say was done.",
+                   "\n".join(block(n, e) for n, e in enumerate(rows, 1)), SCHEMA_TOLD, max_tokens=3000)
+    gone = {}
+    for x in got.get("not_told") or []:
+        if isinstance(x.get("n"), int) and 1 <= x["n"] <= len(rows):
+            gone[id(rows[x["n"] - 1])] = " ".join(str(x.get("passages_say") or "").split())[:200]
+    for e in [e for e in store["events"] if id(e) in gone]:
+        log(f"  events: its own pages' passages do not state it; taken out of the store: {e['date']} {e['what'][:110]!r} (the passages: {gone[id(e)]!r})")
+        store.setdefault("left_out", []).append({"date": e["date"], "what": e["what"], "why": f"the passages of its own pages do not state it; they say: {gone[id(e)]}",
+                                                "sources": [s["url"] for s in e["sources"]]})
+    store["events"] = [e for e in store["events"] if id(e) not in gone]
+    return len(gone)
 
 
 def lines_of(events):
@@ -916,6 +960,7 @@ def main(argv=None):
     ap.add_argument("--again", action="store_true", help="no first search and no reader: the held leads no primary page answered are looked up once more, each once")
     ap.add_argument("--no-fetch", action="store_true", help="ask for no page: an event stands on the passage the search cited alone")
     ap.add_argument("--names", metavar="STATE.json", help="a saved run of the niche: the companies it names are told to the search, for its queries only")
+    ap.add_argument("--recheck", action="store_true", help="no search and no reader: every stored event is read once more against the passages of its own pages")
     args = ap.parse_args(argv)
     path = store_path(args.store_dir, args.niche, args.geography)
     log_path = path[:-5] + ".log"
@@ -945,8 +990,13 @@ def main(argv=None):
     def read(rows):
         return {} if args.no_fetch else read_pages(r, rows, pages_store, run_id, dt.date.today().isoformat(), log, count)
     try:
-        summary = build(r, args.niche, args.geography, store, log, searches=args.searches, lead_searches=args.lead_searches, most_leads=args.leads,
-                        names=names, search=not args.no_search and not args.again, rounds=args.rounds, hosts=hosts, read=read, again=args.again)
+        if args.recheck:
+            out = told_by_page(r, store, log)
+            summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": out, "leads": 0, "leads_found": 0, "recheck": True}
+            store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls))
+        else:
+            summary = build(r, args.niche, args.geography, store, log, searches=args.searches, lead_searches=args.lead_searches, most_leads=args.leads,
+                            names=names, search=not args.no_search and not args.again, rounds=args.rounds, hosts=hosts, read=read, again=args.again)
     except tb.Budget as exc:
         log(f"the stage stopped at its spending limit: {exc}; what was found is kept")
         store["passes"].append({"day": dt.date.today().isoformat(), "stopped": str(exc)[:200], "usd": round(r.cost, 4), "searches": r.searches, "calls": r.calls})

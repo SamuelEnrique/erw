@@ -253,6 +253,21 @@ class TheEarlierValueAfterTheComparison(unittest.TestCase):
         self.assertIn("it takes the row's date", src)
 
 
+class TheYearToDateOfAMonthlyFlow(unittest.TestCase):
+    def test_the_sum_of_the_months_to_date_and_of_the_same_months_a_year_before(self):
+        vals = [[f"2025-{m:02d}-01", 100.0] for m in range(1, 13)] + [[f"2026-{m:02d}-01", 150.0] for m in range(1, 12)]
+        got = R.sr.year_to_date(vals, "MWh")
+        self.assertEqual(len(got), 1)
+        self.assertIn("sum of January to November 2026: 1650.0", got[0])
+        self.assertIn("sum of January to November 2025: 1100.0", got[0])
+        self.assertIn("50% (50.0%)", got[0])
+        self.assertEqual(R.sr.year_to_date(vals, "MW"), [])                 # a level, not a flow
+        self.assertEqual(R.sr.year_to_date(vals[3:], "MWh"), [])            # a month of the year before is not held
+        s = {"title": "CAISO solar output curtailed in the month", "unit": "MWh", "source": "ERW", "freq": "P1M", "points": vals}
+        self.assertIn("sum of January to November 2026", R.sr.describe(s))
+        self.assertIn("sum of January to November 2026", R.sr.describe(s, for_writer=True))
+
+
 class TheReferencesAreWhatTheReportCites(unittest.TestCase):
     def test_every_cited_id_and_no_other(self):
         report = {"sources": [{"id": "S99"}], "trends": [{"fact": {"text": "x", "sources": ["S1", "E1"]}, "sources": ["S2"]}],

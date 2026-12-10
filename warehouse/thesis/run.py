@@ -1516,7 +1516,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "Capital: where money goes in this niche, from public sources only (programs, grants, loans, project "
         "finance, announced rounds), each row dated and cited. Incumbents: every company the notes name as active in the "
         "niche, the established ones and the newer ones, and never fewer private venture-backed companies than the notes "
-        "name with a funding round: a reader of this table is a venture investor; kind is what the company is in the niche (for example \"Reactor "
+        "name with a funding round: a reader of this table is a venture investor; "
+        # chain 845 (all four readers of datacenter and storage try 4: no company for the sub-segment the report itself
+        # called the largest; Jupiter Power in Capital with no row; no engine or turbine supplier)
+        "each sub-segment the scope names has a company where the notes name one that works in it (for storage on a grid, "
+        "the owners and operators of the batteries there and the makers whose systems they install), and a company a capital "
+        "row names that builds, owns or operates in the niche has a row here too; kind is what the company is in the niche (for example \"Reactor "
         "developer\"); metric is \"Role in the niche\" and value is one line from the sources on what it does there, in "
         "words: a figure is written in it only when the figure is the point of the line and a cited passage gives it. "
         # session 14500: the company's status and its latest round, only as the notes state them
@@ -3419,7 +3424,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    policy: the year's event of {e['date']} is an action the section already lists that day by {actor}; not listed again")
             continue
         if page and not any(a.get("url") == page["url"] for a in policy["actions"]):
-            policy["actions"].append({"date": e["date"], "agency": actor, "title": e["text"]["text"], "why": "", "url": page["url"], "read": ""})
+            # readers of nuclear try 5 and storage try 4: "the Policy section only repeats the timeline", word for word.
+            # The action is named as its page names it (the document's own title), as the monitor's actions are; the
+            # sentence stays in the year's list
+            named = page_title(clean(page.get("title") or "")[:200], page["url"])
+            policy["actions"].append({"date": e["date"], "agency": actor, "title": named if len(named.split()) >= 3 else e["text"]["text"], "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
             and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):

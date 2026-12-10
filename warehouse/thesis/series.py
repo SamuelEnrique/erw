@@ -868,6 +868,29 @@ def _env_key(name):
         return None
 
 
+def year_to_date(vals, unit, plain=str):
+    """Chain 845 (a reader of storage try 4: one month's curtailment set against the same month a year before, "747%
+    more" off a low month, while the report never gave the year's total its own values show): for a monthly series of
+    energy (a unit in Wh), the sum of the latest year's months to date and of the same months a year earlier, with the
+    change between them, when every one of those months is held in both years. Else nothing."""
+    if not re.search(r"Wh\b", unit or "") or not vals or not re.fullmatch(r"\d{4}-\d{2}-01", str(vals[-1][0])[:10]):
+        return []
+    by = {str(p)[:7]: float(v) for p, v in vals}
+    year, last_m = int(str(vals[-1][0])[:4]), int(str(vals[-1][0])[5:7])
+    now = [by.get(f"{year}-{m:02d}") for m in range(1, last_m + 1)]
+    then = [by.get(f"{year - 1}-{m:02d}") for m in range(1, last_m + 1)]
+    if last_m < 3 or None in now or None in then or not sum(then):
+        return []
+    a, b = sum(then), sum(now)
+    c = (b - a) / abs(a) * 100
+    months = f"January to {MONTH_NAMES[last_m - 1]}"
+    return [f"sum of {months} {year}: {plain(round(b, 3))}; sum of {months} {year - 1}: {plain(round(a, 3))}; "
+            f"change in the year to date, {months} {year - 1} to {months} {year}: {c:.0f}% ({c:.1f}%)"]
+
+
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
 def describe(s, for_writer=False):
     """The series' numbers as text, for the literal-number check of the sentence written about it: every value with
     its period, then the first and the latest value and the change between them, as the sentence may state them."""
@@ -908,6 +931,7 @@ def describe(s, for_writer=False):
                 if then is not None and then[0] != first[0]:
                     change(then, last, words)
                     recent = True
+        extra += year_to_date(vals, s.get("unit") or "", plain) if not annual else []
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
         if hi[0] not in (first[0], last[0]):
