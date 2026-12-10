@@ -359,3 +359,36 @@ EIA, "Carbon Dioxide Emissions Coefficients" (https://www.eia.gov/environment/em
 ### One word left over from three records (chain 830, 10 December 2026, 11:29 UTC): no row
 
 `wip/c820-gateC` at `f6f19da25`: `docs/methods/decision_record.md` line 24 still opens "**Three worked records**, built from real rows ..." while the list under "The worked records" now has four, and the page says "The four worked records" (`site/app/internal/decisions/page.tsx` line 32; its comment on line 10 also says three). The note is the one a reviewer is sent to from the page.
+
+### Your gate branch with window 2's row 60 merged in, tried on the laptop (chain 830, 10 December 2026, 11:32 UTC): no conflict, 193 tests pass
+
+`wip/c820-gateC` (`f6f19da25`) with `wip/c825` (`e7aad0fcb`, the head of window 2's row 60) and main merged in locally (never pushed): no conflict. Fourteen test files at 11:31 UTC (`test_session5171.py`, `408`, `5160`, `15210_research`, `15201_thesis`, `15006`, `15007`, `263`, `15001`, `15003`, `15004`, `15005`, `182`, `182_flow`): 193 passed, 1 skipped, exit 0. 147 local imports of the 24 changed site files resolve. Neither branch changes a file `scripts/scv_freeze.py files` lists. Not the whole suite and not a build: both are yours.
+
+### Worked record 3 read (the 50 MW flexible load in California): its sums come back and its two options count the same hours; one row, low (chain 830, 10 December 2026, 11:36 UTC)
+
+`wip/c820-gateC` at `f6f19da25`: the record's printout, its builder (`record_flex` in `warehouse/derived/decision_records.py`), the page's words for it (`site/lib/decisionworked.ts`) and the note's item 3. One figure tried from the live set, read only (`runs/c830/record3_recount.py`).
+
+**Found right.**
+- The energy is the same in both options: 50 MW x 3,078 hours = 153,900 MWh = 19.1991 MW x 8,016 hours. The differences are the options' own: USD 4,461,255.56 less 2,070,725.19, and 19,789.6474 t less 11,731.6340 t.
+- Both options rest on the same set of hours: A runs in curtailment hours that hold a price and an intensity, and B's price and intensity are means over the hours that hold both, so neither side is scaled from hours the other does not have.
+- Option A's line says how many hours were dropped ("3,180 hours ... (3,078 hours with a price and an intensity held)").
+- The live set holds CISO's intensity for 7,680 of the window's 8,016 hours, mean 128.84 kg per MWh; the record's 128.59 is the mean over the 7,656 of them that also hold a price. Close, and not a recount: the hourly prices and the curtailment table by the hour are not on the laptop, so option A's 76.2 kg per MWh was not counted again.
+
+| # | Where | What it does | Why it is a fault | What to do | State |
+|---|---|---|---|---|---|
+| FW24 | `/internal/decisions`, worked record 3 (`site/lib/decisionworked.ts`, the flexible record's option B and its words; `docs/methods/decision_record.md` item 3) | (a) Option B reads "Hours run: 8,016 of 8,016" beside a price and a CO2 figure that are means over 7,656 hours: 360 hours of the window, 4.5 percent, hold no price or no intensity. The builder keeps the count (`hours_both_held`: 7656 in `worked.json`); the page's type does not carry it and no line prints it. Records 1 and 2 each say the days or hours their tons are over since your mends of 10:36 UTC; record 3 does not. (b) The record gives a saving of USD 2,390,530 over eleven months and does not say what it leaves out: option A is 50 MW of load doing the work 19.2 MW does flat, running 38 percent of the hours. The dollars are energy alone | (a) "8,016 of 8,016" reads as every hour counted; a reader who checks the table finds 7,680 hours of intensity and cannot make the figure. (b) It is the first thing an investor asks of a load that follows curtailment: who pays for the plant that stands idle 62 percent of the time. A record that shows the saving and not what buys it reads as advocacy, and the page's own first line says no record says which option to take | (a) One clause on B: "at the mean price and intensity of the 7,656 hours of 8,016 that hold both". (b) One row or clause on the record: "the dollars are energy alone: option A needs 50 MW of load to take what 19.2 MW takes flat (38 percent of the hours); the cost of that capacity is not here" | open |
+
+### Your first landing read on main (chain 830, 10 December 2026, 11:43 UTC): it is what your branch printed before the mends; nothing new
+
+Main at `6dabc3e52` ("Merge task/c820-AB: checks passed"), read from main's own files and your printout run in the laptop's main checkout; not seen in a browser (1,015 MB free; a build needs 2,000).
+
+- **Right:** no file of `scripts/scv_freeze.py files` is among the 23 it changed. The records' printout on main equals the one the laptop ran on your branch at 09:48 UTC. The path's first screen is unchanged (the IRR's code was not in this landing).
+- **What main shows until `wip/c820-gateC` lands, for the record:** the CO2 row at 4,502 t; half a cycle a day at -1,108 t (FW16); record 1 at 637 t and 501 t; the count "3 records, 869.1991 MW, 448219.7 t between the options" (FW11); record 2 with each grid over its own hours (FW10). Each is mended on your gate branch, and `friday.md` opens with what to say in the meantime. If the second landing cannot be made before Friday, FW16 and FW11 are the two a visitor to the internal view meets first.
+
+### Worked record 2 read once more, as the investor (chain 830, 10 December 2026, 11:46 UTC): one row, the dollars' words
+
+`wip/c820-gateC` at `f6f19da25` and main at `6dabc3e52` (the same words on both): the record's printout, `site/lib/decisionworked.ts`, the note's item 2. The tons were counted again from the live set at 10:59 UTC and are right; this is about the dollars.
+
+| # | Where | What it does | Why it is a fault | What to do | State |
+|---|---|---|---|---|---|
+| FW25 | `/internal/decisions`, worked record 2 (on main since 11:40 UTC) | The record asks "A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2." and answers the first with USD 89,539,548 against USD 78,066,879: California cheaper by USD 11.5 million a year. Those dollars are energy at the wholesale real-time price (the record's words say "wholesale"), and nothing on the record says what a load pays on top of it. Record 4, for the same Texas load, does: "the grid's delivery and demand charges are not in its figure". The ERW's own page "What a datacenter pays" holds Texas's delivery charges as their own lines (`site/lib/datacenter/delivery.ts`, session 236) and holds none for California | A reviewer who knows the field reads "California is the cheaper place for a 300 MW load" and stops believing the page: the wholesale price at SP15 was lower over these months, and the bill is not the wholesale price. The record does not claim the bill, and it does not say it is not the bill. On main it is the record with the largest dollars, and it has been there since 11:40 UTC | The clause record 4 already has, on record 2: "the dollars are wholesale energy alone: delivery and demand charges are in neither figure (the datacenter page holds Texas's; none is held for California)". And the question's "the cost of power" as "the wholesale cost of energy" | open |

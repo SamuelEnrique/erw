@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""The worked decision records of /internal/decisions (chain 820, session 15003, part B).
+
+Energy Research Warehouse (ERW). A decision record states a question, two options and, for each, the dollars a year and
+the tons of CO2 a year, with every table read. Records a reader makes are kept in their browser. The three worked
+records Samuel opens on 11 December 2026 are made here, from real rows, with no figure typed by hand:
+
+  1. battery   a 100 MW, 2-hour battery at two Texas hubs (HB_WEST and HB_HOUSTON): the battery model itself
+               (battery_stack.py, solve_day, perfect foresight, round trip 86 percent, one cycle a day) run at each hub's
+               own energy price, with ERCOT's system-wide ancillary prices, over the battery tab's last twelve months;
+               the CO2 each moves at ERCO's average rate in each hour (battery_carbon.py's rule). The after-tax figures
+               are computed on the page by lib/battery/aftertax.ts from these revenues.
+  2. load      a 300 MW flat load in Texas against the same load in California: the cost of power is the datacenter
+               page's own model (site/lib/datacenter.ts, imported unchanged by the page); this file adds each balancing
+               authority's hourly carbon intensity by month (sum and hours held), so the page can put tons beside the
+               dollars over the same months.
+  3. flexible  a 50 MW load in California run only in the hours CAISO curtailed at least 50 MWh of wind and solar (caiso_curtailment_intervals,
+               any reason, local or system), against the same energy taken flat over every hour: cost at CAISO's SP15
+               real-time hub price, CO2 at CISO's average rate, January to November 2026 (the months the table holds
+               hourly).
+
+    python warehouse/derived/decision_records.py --in-dir C:/.../warehouse/output --ci-dir runs/c820/ci
+
+It writes site/data/decisions/worked.json, nothing under warehouse/output, and needs no data lock. Method:
+docs/methods/decision_record.md.
+"""
+
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
+sys.path.insert(0, HERE)
+import battery_carbon as bc  # noqa: E402
+import battery_dispatch_export as ex  # noqa: E402
+import battery_stack as bs  # noqa: E402
+import cost_of_power as cp  # noqa: E402
+import iso_prices as ip  # noqa: E402
+import price_board as pb  # noqa: E402
+
+OUT = os.path.join(ROOT, "site", "data", "decisions", "worked.json")
+TOL = 0.005                                   # USD per MW and month, as battery_scenario_steps.py
+CURTAIL_TABLE = "caiso_curtailment_intervals"
+FLEX_MW = 50
+FLEX_FROM, FLEX_TO = "2026-01", "2026-11"     # whole months the curtailment table holds hourly (from 2026-01-01)
+LOAD_BAS = {"ercot": "eia930:ERCO", "caiso": "eia930:CISO", "spp": "eia930:SWPP"}
+BATTERY = dict(grid="ercot", hubs=["HB_WEST", "HB_HOUSTON"], dur=2, strat="foresight", mw=100)
+
+
+def battery_at(hub, energy, reserve, months_window, ci, check=None):
+    """One hub's month sums over the window, per MW: revenue, days, and the CO2 rule of battery_carbon.py."""
+    m = bs.MARKETS["ercot"]
+    tz = pb.TZ["ercot"]
+    dur = BATTERY["dur"]
+    z = lambda: {mo: 0.0 for mo in months_window}  # noqa: E731
+    rev, days, dc, kg_d, kg_c, out_days = z(), z(), z(), z(), z(), []
+    a = pd.Timestamp(months_window[0] + "-01")
+    b = pd.Timestamp(months_window[-1] + "-01") + pd.offsets.MonthBegin(1) - pd.Timedelta(days=1)
+    for ts in pd.date_range(a, b, freq="D"):
+        day = ts.strftime("%Y-%m-%d")
+        hrs = bs.day_hours(day, tz)
+        prods = [p for p in m["products"] if p["first"] is None or p["first"] <= day]
+        pr = [reserve[p["key"]].reindex(hrs) for p in prods]
+        ep = energy.reindex(hrs)
+        if any(s.isna().any() for s in pr) or ep.isna().any():
+            continue
+        spec = tuple((p["up"], bs.required_hours(p, day)[0]) for p in prods)
+        sol = bs.solve_day(ep.values, [s.values for s in pr], spec, dur)
+        bad = bs.check_day(sol, spec, dur)
+        if bad:
+            raise RuntimeError(f"{hub} {day}: a constraint does not hold: {bad[0]}")
+        mo = day[:7]
+        rev[mo] += sol["total"]
+        days[mo] += 1
+        ch, dis = np.asarray(sol["charge"], dtype=float), np.asarray(sol["discharge"], dtype=float)
+        inten = ci.reindex(hrs).values
+        if (((ch > bc.MOVE) | (dis > bc.MOVE)) & np.isnan(inten)).any():
+            out_days.append(day)
+            continue
+        i0 = np.where(np.isnan(inten), 0.0, inten)
+        dc[mo] += 1
+        kg_d[mo] += float(dis @ i0)
+        kg_c[mo] += float(ch @ i0)
+    if check is not None:
+        bad = [f"{mo}: {rev[mo]:.4f} here, {check[mo]['revenue_total_usd_per_mw']} in {bs.NAME}" for mo in months_window
+               if abs(rev[mo] - check[mo]["revenue_total_usd_per_mw"]) > TOL or days[mo] != check[mo]["days_held"]]
+        if bad:
+            raise RuntimeError(f"{hub}: the model run here is not {bs.NAME}: " + "; ".join(bad[:4]))
+    r4 = lambda d: [round(d[mo], 4) for mo in months_window]  # noqa: E731
+    return dict(hub=hub, months=months_window, days=[int(days[mo]) for mo in months_window], revenue_usd_per_mw=r4(rev),
+                revenue_usd_per_mw_year=round(sum(rev.values()), 4), days_carbon=int(sum(dc.values())), days_out_list=out_days,
+                t_avoided_per_mw=round((sum(kg_d.values()) - sum(kg_c.values())) / 1000, 4),
+                t_discharged_per_mw=round(sum(kg_d.values()) / 1000, 4), t_charged_per_mw=round(sum(kg_c.values()) / 1000, 4))
+
+
+def record_battery(in_dir, ci_dir, log):
+    monthly = ex.read_monthly(in_dir)
+    main = pb.MAIN["ercot"]
+    months = ex.months_of(monthly, f"ercot:{main}", BATTERY["strat"], BATTERY["dur"])
+    l12 = ex.last_twelve(months)
+    if not l12:
+        raise RuntimeError("no twelve consecutive months held for the ERCOT battery")
+    m = bs.MARKETS["ercot"]
+    reserve = bs.as_prices(m["as_table"], m["products"])
+    ci = bc.read_intensity(ci_dir, bc.BA["ercot"])
+    mk = bs.STRATEGIES[BATTERY["strat"]]
+    out, tables = [], set()
+    try:
+        for hub in [main] + BATTERY["hubs"]:
+            pb.MAIN["ercot"] = hub
+            energy, src = bs.energy_prices("ercot", mk, log)
+            if "not on this machine" in src:
+                raise RuntimeError(src)
+            tables.update(t.strip() for t in src.split(" and "))
+            got = battery_at(hub, energy, reserve, l12, ci, check=months if hub == main else None)
+            log(f"  battery at {hub}: USD {got['revenue_usd_per_mw_year']:,.2f} per MW over {sum(got['days'])} days; "
+                f"{got['t_avoided_per_mw']} t CO2 avoided per MW over {got['days_carbon']} days")
+            if hub != main:
+                out.append(got)
+    finally:
+        pb.MAIN["ercot"] = main
+    return dict(kind="battery", question="Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?",
+                grid="ercot", mw=BATTERY["mw"], hours=BATTERY["dur"], strategy=BATTERY["strat"], rte=round(bs.RTE * 100), cycles=1,
+                check=f"the same run at {main} reproduces {bs.NAME} month by month (to USD {TOL} per MW)",
+                options=out, tables=sorted(tables | {m["as_table"], bs.NAME, bc.CI_TABLE}))
+
+
+def month_intensity(ci_dir, entity, behind, first="2024-01"):
+    """{month: [sum of kg per MWh over the hours held, hours held, hours in the month, [local days with an hour
+    missing]]} of one balancing authority, by month of local standard time (`behind` hours behind UTC), the months of
+    the datacenter page's year files (site/lib/datacenter.ts: hour 0 of a year is 1 January 00:00 local standard time)."""
+    s = bc.read_intensity(ci_dir, entity)
+    local = s.copy()
+    local.index = (s.index - pd.Timedelta(hours=behind)).tz_localize(None)
+    a0 = pd.Timestamp(first + "-01")
+    last = local.index.max().to_period("M").to_timestamp()
+    out = {}
+    for a in pd.date_range(a0, last, freq="MS"):
+        b = a + pd.offsets.MonthBegin(1)
+        hrs = pd.date_range(a, b, freq="h", inclusive="left")
+        v = local.reindex(hrs)
+        miss = sorted({h.strftime("%Y-%m-%d") for h in hrs[v.isna().values]})
+        out[a.strftime("%Y-%m")] = [round(float(v.sum()), 4), int(v.notna().sum()), len(hrs), miss]
+    return out
+
+
+LOCAL_BEHIND = {"ercot": 6, "caiso": 8, "spp": 6}  # std_hours_behind_utc of site/data/datacenter/index.json
+
+
+def record_load(ci_dir, log):
+    by = {g: month_intensity(ci_dir, e, LOCAL_BEHIND[g]) for g, e in LOAD_BAS.items()}
+    for g, v in by.items():
+        log(f"  intensity by month, {g}: {len(v)} months, {min(v)} to {max(v)}; days with an hour missing "
+            f"{sum(len(r[3]) for r in v.values())}")
+    return dict(kind="load", question="A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2.",
+                mw=300, options=[dict(grid="ercot"), dict(grid="caiso")], intensity=dict(table=bc.CI_TABLE, variable=bc.CI_VARIABLE,
+                entities=LOAD_BAS, months=by),
+                tables=sorted({bc.CI_TABLE, "large_load_waits"} | set(dc_index().get("tables", []))))
+
+
+def how_soon_built():
+    """large_load_waits reaches the site only as the aggregates of site/data/datacenter/how_soon.json: its build time."""
+    with open(os.path.join(ROOT, "site", "data", "datacenter", "how_soon.json"), encoding="utf-8") as f:
+        return json.load(f).get("built_at_utc", "not stated") + " (site/data/datacenter/how_soon.json)"
+
+
+def dc_index():
+    """The datacenter page's index (site/data/datacenter/index.json): the price tables its cost model reads."""
+    with open(os.path.join(ROOT, "site", "data", "datacenter", "index.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def curtailment_hours(in_dir):
+    """{UTC hour start} in which CAISO curtailed at least the load's own size, FLEX_MW MWh, of wind and solar in all (every
+    hourly variable of the table summed: both fuels, every reason, local and system), January to November 2026. Any
+    curtailment at all would take 6,527 hours of the 8,016, most of them a few MWh of local curtailment a 50 MW load far
+    away could not take up; at least 50 MWh is an hour in which the load could have used curtailed energy in full."""
+    path = os.path.join(in_dir, CURTAIL_TABLE + ".csv")
+    df = pd.read_csv(path, skiprows=ip.header_rows(path), usecols=["variable", "ts_utc", "value", "freq"])
+    df = df[df["freq"] == "PT1H"]
+    tot = df.groupby("ts_utc")["value"].sum()
+    ts = pd.to_datetime(tot[tot >= FLEX_MW].index, utc=True)
+    return set(ts[(ts >= pd.Timestamp(FLEX_FROM + "-01", tz="UTC")) & (ts < pd.Timestamp("2026-12-01", tz="UTC"))])
+
+
+def record_flex(in_dir, ci_dir, log):
+    hours = pd.date_range(pd.Timestamp(FLEX_FROM + "-01", tz="UTC"), pd.Timestamp("2026-12-01", tz="UTC"), freq="h", inclusive="left")
+    df, src = cp.prices_of("caiso", "rtm", log)
+    price = cp.hourly(df).reindex(hours)
+    inten = bc.read_intensity(ci_dir, bc.BA["caiso"]).reindex(hours)
+    cur = curtailment_hours(in_dir)
+    flag = pd.Series([h in cur for h in hours], index=hours)
+    both = price.notna() & inten.notna()
+    n_cur = int(flag.sum())
+    kept = flag & both
+    energy = FLEX_MW * int(kept.sum())                          # MWh the flexible load takes, hours with price and intensity
+    flex_cost = float(FLEX_MW * price[kept].sum())
+    flex_kg = float(FLEX_MW * inten[kept].sum())
+    mean_p = float(price[both].mean())
+    mean_i = float(inten[both].mean())
+    flat_mw = energy / len(hours)
+    log(f"  flexible: {n_cur} curtailment hours, {int(kept.sum())} with price and intensity; {energy:,} MWh; "
+        f"USD {flex_cost / energy:.2f} per MWh against {mean_p:.2f} flat; {flex_kg / energy:.1f} kg per MWh against {mean_i:.1f}")
+    return dict(kind="flexible", question="A 50 MW flexible load in California: run only in the hours of curtailment, or take the same energy flat?",
+                grid="caiso", hub=pb.MAIN["caiso"], months=[FLEX_FROM, FLEX_TO], hours_window=len(hours), hours_curtailed=n_cur,
+                hours_kept=int(kept.sum()), hours_both_held=int(both.sum()), energy_mwh=energy,
+                options=[dict(label="flexible", mw=FLEX_MW, hours=int(kept.sum()), cost_usd=round(flex_cost, 2), t_co2=round(flex_kg / 1000, 4),
+                              usd_per_mwh=round(flex_cost / energy, 4), kg_per_mwh=round(flex_kg / energy, 4)),
+                         dict(label="flat", mw=round(flat_mw, 4), hours=len(hours), cost_usd=round(mean_p * energy, 2), t_co2=round(mean_i * energy / 1000, 4),
+                              usd_per_mwh=round(mean_p, 4), kg_per_mwh=round(mean_i, 4))],
+                rule="the flexible load runs at 50 MW in each hour CAISO curtailed at least 50 MWh of wind and solar in all (any reason, local or "
+                     "system) and holds a price and an intensity; the flat load takes the same MWh evenly over every hour of the "
+                     "window, at the mean price and the mean intensity of the hours both are held (as the datacenter page's flat "
+                     "load takes the mean price of the hours held)",
+                tables=sorted({t.strip() for t in src.split(" and ")} | {CURTAIL_TABLE, bc.CI_TABLE}))
+
+
+def table_facts(names):
+    """{table: {publishers, license, status}} from the repository's own registers: warehouse/metadata/license_tables.csv
+    (publishers), coverage.csv (the license column) and license_status.csv (a table whose publisher asks for a license)."""
+    meta = os.path.join(ROOT, "warehouse", "metadata")
+    lt = pd.read_csv(os.path.join(meta, "license_tables.csv"), dtype=str, keep_default_na=False).set_index("table")
+    cov = pd.read_csv(os.path.join(meta, "coverage.csv"), dtype=str, keep_default_na=False, comment=None)
+    cov = cov.drop_duplicates("table", keep="last").set_index("table")
+    stat = pd.read_csv(os.path.join(meta, "license_status.csv"), dtype=str, keep_default_na=False).set_index("table")
+    out = {}
+    for t in names:
+        out[t] = dict(publishers=lt.at[t, "publishers"] if t in lt.index else "not registered",
+                      license=cov.at[t, "license"] if t in cov.index and "license" in cov.columns else "not registered",
+                      status=stat.at[t, "status"] if t in stat.index else "")
+    return out
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="ERW: the worked decision records of /internal/decisions")
+    ap.add_argument("--in-dir", default=ip.OUT_DIR)
+    ap.add_argument("--ci-dir", default="", help=f"read {bc.CI_TABLE} from this directory instead")
+    ap.add_argument("--out", default=OUT)
+    a = ap.parse_args(argv)
+    in_dir = os.path.abspath(a.in_dir)
+    ci_dir = os.path.abspath(a.ci_dir) if a.ci_dir else in_dir
+    ip.OUT_DIR = in_dir
+    run_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    recs = [record_battery(in_dir, ci_dir, print), record_load(ci_dir, print), record_flex(in_dir, ci_dir, print)]
+    names = sorted({t.split(" ")[0] for r in recs for t in r["tables"]})
+
+    def got_at(t):
+        d = ci_dir if t == bc.CI_TABLE else in_dir
+        p = os.path.join(d, t + ".csv")
+        return ex.header_value(p, "Retrieved: ").split(" (UTC)")[0] if os.path.exists(p) else "not on this machine"
+    facts = table_facts(names)
+    for t in names:
+        facts[t]["retrieved"] = got_at(t) if t != "large_load_waits" else how_soon_built()
+    doc = dict(what="ERW: the worked decision records of /internal/decisions, made from real rows (chain 820). Modeled under the "
+                    "stated assumptions; average carbon rates, not marginal; never savings.",
+               built=run_at, built_by="warehouse/derived/decision_records.py",
+               method="https://github.com/SamuelEnrique/erw/blob/main/docs/methods/decision_record.md",
+               tables=facts, records=recs)
+    out = os.path.abspath(a.out)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out + ".tmp", "w", encoding="utf-8", newline="\n") as f:
+        json.dump(doc, f, separators=(",", ":"))
+        f.write("\n")
+    os.replace(out + ".tmp", out)
+    print(f"{os.path.basename(out)}: {len(recs)} records, bytes={os.path.getsize(out)}, built={run_at}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
