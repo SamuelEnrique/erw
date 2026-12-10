@@ -113,7 +113,7 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # an open question no longer stands on one alone (run.py, figure_floor)
                  "castleplacement.com", "capitolhilltimes.com", "privatemarketsminute.com", "theboldnews.com",
                  "transurfing-volatility.com", "megawatthorizon.com", "technotrenz.com", "reslink.org", "insidedeeptech.com",
-                 "abacusnews.com", "coradvisors.net", "energystartups.org", "globaldatacenterhub.com",
+                 "abacusnews.com", "coradvisors.net", "globaldatacenterhub.com",      # not energystartups.org: the saved pages of session 147 cite it (its list stood behind Fluence's row; the floor and the status pass now hold that row)
                  "andreagiusepperagno.substack.com", "avanzaenergy.substack.com", "mgrid.org",
                  # chain 825 (run 1a6cba of 10 December): an investing app's "statistics" page behind the fleet's figures,
                  # a site of machine-written articles behind the uprates' total, a story aggregator behind the restart
