@@ -12,6 +12,11 @@ comparisons, if the day is a trading day held), or a month with its year or a ye
 trading days, its first and last trading day, its highest and lowest, against the same period a year before. A period is
 read only once it is over (a trading day after it is held), and a year only with trading days held in each of its months.
 Two periods named a year apart ("October 2026 against October 2025", "from 2024 to 2025") read the later against the earlier.
+
+Chain 840 (part D2, the sixty's s12): EIA's refined product spot prices as the warehouse holds them (eia_product_spot_prices),
+in USD per gallon, read the same way: propane at Mont Belvieu, jet fuel on the Gulf Coast, heating oil at New York Harbor,
+and ultra-low sulfur diesel or regular gasoline when the question says spot and names the place (New York Harbor, the Gulf
+Coast or Los Angeles). A diesel or gasoline question without "spot" is the pump price (retail_fuel_week).
 """
 
 import os
@@ -24,23 +29,52 @@ from research_common import NoData, callout, do_file, fmt, read_table, table_lin
 NAME = "spot_price_day"
 TITLE = "THE SPOT PRICE, THE LATEST DAY HELD"
 ASKS = "What was the spot price of WTI crude, Brent crude or Henry Hub natural gas on the latest trading day held, against a year before?"
-MATCH = [("wti", "brent", "henry hub", "crude", "natural gas"), ("spot", "henry hub", "wti", "brent")]      # chain 840: a benchmark named is a spot price
+MATCH = [("wti", "brent", "henry hub", "crude", "natural gas", "propane", "jet fuel", "kerosene", "heating oil", "diesel", "gasoline", "ulsd", "rbob"),
+         ("spot", "henry hub", "wti", "brent", "mont belvieu", "gulf coast", "harbor")]      # chain 840: a benchmark named is a spot price
 AVOID = ("forecast", "future", "storage", "stock", "import", "export")
-PLACES = set()
+PLACES = {"los angeles", "new york"}      # chain 840: New York Harbor and Los Angeles are product spot markets
 COVERS = {"price", "cost"}
 TAKES_QUESTION = True
 ANY_YEAR = True
 ANY_MONTH = True
 ANY_DAY = True
-TABLES = ["eia_fuel_spot_prices"]
+TABLES = ["eia_fuel_spot_prices", "eia_product_spot_prices"]
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
 WHICH = {"eia:wti_cushing": ("WTI crude at Cushing", "USD per barrel", "RWTC"), "eia:brent": ("Brent crude", "USD per barrel", "RBRTE"),
-         "eia:henry_hub": ("Henry Hub natural gas", "USD per MMBtu", "RNGWHHD")}
+         "eia:henry_hub": ("Henry Hub natural gas", "USD per MMBtu", "RNGWHHD"),
+         "eia:EER_EPLLPA_PF4_Y44MB_DPG": ("Propane at Mont Belvieu", "USD per gallon", "EER_EPLLPA_PF4_Y44MB_DPG"),
+         "eia:EER_EPJK_PF4_RGC_DPG": ("Jet fuel on the US Gulf Coast", "USD per gallon", "EER_EPJK_PF4_RGC_DPG"),
+         "eia:EER_EPD2F_PF4_Y35NY_DPG": ("No. 2 heating oil at New York Harbor", "USD per gallon", "EER_EPD2F_PF4_Y35NY_DPG"),
+         "eia:EER_EPD2DXL0_PF4_Y35NY_DPG": ("Ultra-low sulfur diesel at New York Harbor", "USD per gallon", "EER_EPD2DXL0_PF4_Y35NY_DPG"),
+         "eia:EER_EPD2DXL0_PF4_RGC_DPG": ("Ultra-low sulfur diesel on the US Gulf Coast", "USD per gallon", "EER_EPD2DXL0_PF4_RGC_DPG"),
+         "eia:EER_EPD2DC_PF4_Y05LA_DPG": ("CARB diesel at Los Angeles", "USD per gallon", "EER_EPD2DC_PF4_Y05LA_DPG"),
+         "eia:EER_EPMRU_PF4_Y35NY_DPG": ("Regular gasoline at New York Harbor", "USD per gallon", "EER_EPMRU_PF4_Y35NY_DPG"),
+         "eia:EER_EPMRU_PF4_RGC_DPG": ("Regular gasoline on the US Gulf Coast", "USD per gallon", "EER_EPMRU_PF4_RGC_DPG"),
+         "eia:EER_EPMRR_PF4_Y05LA_DPG": ("RBOB gasoline at Los Angeles", "USD per gallon", "EER_EPMRR_PF4_Y05LA_DPG")}
+PLACE_WORDS = (("ny", ("new york",)), ("gc", ("gulf coast", "gulf")), ("la", ("los angeles",)))
+PRODUCTS = {"diesel": {"ny": "eia:EER_EPD2DXL0_PF4_Y35NY_DPG", "gc": "eia:EER_EPD2DXL0_PF4_RGC_DPG", "la": "eia:EER_EPD2DC_PF4_Y05LA_DPG"},
+            "gasoline": {"ny": "eia:EER_EPMRU_PF4_Y35NY_DPG", "gc": "eia:EER_EPMRU_PF4_RGC_DPG", "la": "eia:EER_EPMRR_PF4_Y05LA_DPG"}}
+
+
+def table_of(ent):
+    return "eia_product_spot_prices" if ent.startswith("eia:EER_") else "eia_fuel_spot_prices"
 CSV_NAME = "erw_2026_research_spot_price_day.csv"
 
 
 def which(question):
     q = (question or "").lower()
+    products = [e for e, words in (("eia:EER_EPLLPA_PF4_Y44MB_DPG", ("propane",)), ("eia:EER_EPJK_PF4_RGC_DPG", ("jet fuel", "kerosene")),
+                                   ("eia:EER_EPD2F_PF4_Y35NY_DPG", ("heating oil",))) if any(w in q for w in words)]
+    for prod, words in (("diesel", ("diesel", "ulsd")), ("gasoline", ("gasoline", "rbob"))):
+        if any(w in q for w in words):
+            places = [k for k, ws in PLACE_WORDS if any(w in q for w in ws)]
+            if len(places) != 1:
+                raise NoData(f"the question asks for a {prod} spot price without naming one market EIA prices it at (New York Harbor, the Gulf Coast or Los Angeles)")
+            products.append(PRODUCTS[prod][places[0]])
+    if products:
+        if len(products) > 1 or any(w in q for w in ("brent", "wti", "west texas", "henry hub")):
+            raise NoData("the question names more than one spot price; this answer reads one")
+        return products[0]
     named = [e for e, words in (("eia:brent", ("brent",)), ("eia:wti_cushing", ("wti", "west texas")), ("eia:henry_hub", ("henry hub", "natural gas")))
              if any(w in q for w in words)]
     if len(named) > 1:
@@ -82,14 +116,15 @@ def period_of(question):
 
 def compute(in_dir=None, question=None):
     ent = which(question)
-    d = read_table("eia_fuel_spot_prices", in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "spot_price"))
+    tbl = table_of(ent)
+    d = read_table(tbl, in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "spot_price"))
     if d.empty:
         raise NoData(f"no rows of {WHICH[ent][0]}")
     d["day"] = d["ts_utc"].str[:10]
     d = d.sort_values("day")
     per = period_of(question)
     if per and per[0] in ("month", "year"):
-        return compute_period(d, ent, per, in_dir)
+        return compute_period(d, ent, per, in_dir, tbl)
     last = d["day"].iloc[-1]
     if per:      # a day named: it must be a trading day held
         if per[1] not in set(d["day"]):
@@ -103,16 +138,16 @@ def compute(in_dir=None, question=None):
     if before.empty:
         raise NoData(f"no trading day of {WHICH[ent][0]} a year before {last} is held")
     month = d[d["day"] > (t - pd.Timedelta(days=30)).strftime("%Y-%m-%d")]
-    rows = [{"role": "latest", "day": last, "usd": float(d["value"].iloc[-1]), "table": TABLES[0], "read": d["retrieved_at"].iloc[-1]},
-            {"role": "year_before", "day": before["day"].iloc[-1], "usd": float(before["value"].iloc[-1]), "table": TABLES[0],
+    rows = [{"role": "latest", "day": last, "usd": float(d["value"].iloc[-1]), "table": tbl, "read": d["retrieved_at"].iloc[-1]},
+            {"role": "year_before", "day": before["day"].iloc[-1], "usd": float(before["value"].iloc[-1]), "table": tbl,
              "read": before["retrieved_at"].iloc[-1]}]
-    rows += [{"role": "last_30_days", "day": r["day"], "usd": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]} for _, r in month.iterrows()]
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "entity": ent, "day_named": bool(per),
+    rows += [{"role": "last_30_days", "day": r["day"], "usd": float(r["value"]), "table": tbl, "read": r["retrieved_at"]} for _, r in month.iterrows()]
+    return rows, {"tables": [table_line(tbl, in_dir)], "entity": ent, "day_named": bool(per),
                   "asks": (f"What was the spot price of {WHICH[ent][0]} on {last}, against a year before?" if per else
                            f"What was the spot price of {WHICH[ent][0]} on the latest trading day held, against a year before?")}
 
 
-def compute_period(d, ent, per, in_dir):
+def compute_period(d, ent, per, in_dir, tbl="eia_fuel_spot_prices"):
     kind, key = per
     p = pd.Period(key, "M" if kind == "month" else "Y")
     label = p.strftime("%B %Y") if kind == "month" else key
@@ -123,13 +158,13 @@ def compute_period(d, ent, per, in_dir):
     for role, (a, b) in (("period", (start, end)), ("period_before", ((p - 1 if kind == "year" else p - 12).start_time.strftime("%Y-%m-%d"),
                                                                        (p - 1 if kind == "year" else p - 12).end_time.strftime("%Y-%m-%d")))):
         g = d[(d["day"] >= a) & (d["day"] <= b)]
-        rows += [{"role": role, "day": r["day"], "usd": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
+        rows += [{"role": role, "day": r["day"], "usd": float(r["value"]), "table": tbl, "read": r["retrieved_at"]} for _, r in g.iterrows()]
     held = {r["day"][:7] for r in rows if r["role"] == "period"}
     need = {f"{key}-{k:02d}" for k in range(1, 13)} if kind == "year" else {key}
     if not need <= held:
         raise NoData(f"the table holds no trading day of {WHICH[ent][0]} in {', '.join(sorted(need - held))}")
     before = str(p - 1) if kind == "year" else (p - 12).strftime("%B %Y")
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "entity": ent, "label": label, "before": before,
+    return rows, {"tables": [table_line(tbl, in_dir)], "entity": ent, "label": label, "before": before,
                   "asks": f"What was the mean spot price of {WHICH[ent][0]} over {label}, how did it move, and against {before}?"}
 
 

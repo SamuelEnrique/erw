@@ -59,7 +59,8 @@ def pick(question):
     (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
     module, and a module is refused when the question names a place or a measure it does not cover."""
     w = words(question)
-    held = sorted({g for k, g in HELD.items() if f" {k} " in w})
+    wh = w.replace(" new york harbor ", " harbor ")      # chain 840 (D2): New York Harbor is EIA's product spot market, not NYISO
+    held = sorted({g for k, g in HELD.items() if f" {k} " in wh})
     if held:
         return None, ("held", held)
     nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})

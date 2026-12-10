@@ -14,6 +14,24 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RES = os.path.join(ROOT, "warehouse", "analysis", "research")
 sys.path.insert(0, RES)
 
+
+_GENERAL = None
+
+
+def setUpModule():
+    """No test here asks the planner: on GitHub it has no Supabase settings, and here the day's model budget is spent, which
+    hid two such tests from the gate (chain 840, the landing of 10 December failed on them)."""
+    global _GENERAL
+    _GENERAL = os.environ.get("RESEARCH_GENERAL")
+    os.environ["RESEARCH_GENERAL"] = "off"
+
+
+def tearDownModule():
+    if _GENERAL is None:
+        os.environ.pop("RESEARCH_GENERAL", None)
+    else:
+        os.environ["RESEARCH_GENERAL"] = _GENERAL
+
 COLS = "entity,variable,ts_utc,value,unit,freq,source,retrieved_at"
 
 
@@ -340,6 +358,27 @@ class ThirdTwenty(unittest.TestCase):
             self.assertEqual(c["id"], "queue_mw")
             self.assertEqual((c["numbers"]["projects"], c["numbers"]["mw"]), (1, 250))
             self.assertIn("lists no withdrawn projects at all, so Berkeley Lab's file is read instead", c["why"])
+
+
+class ProductSpot(unittest.TestCase):
+    """Chain 840 (D2, the sixty's s12): EIA's refined product spot prices through the spot answer; diesel or gasoline only with
+    "spot" and one market named, else the pump price."""
+
+    def test_propane_month_and_the_pump(self):
+        import engine
+        import pandas as pd
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "eia_product_spot_prices.csv"), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Retrieved: 20261128T145214Z (UTC) by a test fixture\nentity,variable,ts_utc,value,unit,freq,source,retrieved_at\n")
+                for day in pd.bdate_range("2025-10-01", "2026-11-05"):
+                    v = 0.70 if day.year == 2026 else 0.80
+                    f.write(f"eia:EER_EPLLPA_PF4_Y44MB_DPG,spot_price,{day:%Y-%m-%d}T00:00:00Z,{v},USD/gal,P1D,eia:petroleum/pri/spt,2026-11-28T14:52:14Z\n")
+            c = engine.answer("What was the average propane spot price at Mont Belvieu in October 2026?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertEqual(c["id"], "spot_price_day")
+            self.assertAlmostEqual(c["numbers"]["mean_usd"], 0.70, places=6)
+            self.assertIn("Propane at Mont Belvieu", c["subtitle"])
+        self.assertEqual(engine.pick("What did a gallon of diesel cost in the US in October 2026?")[0].NAME, "retail_fuel_week")
+        self.assertEqual(engine.pick("What was the diesel spot price at New York Harbor in October 2026?")[0].NAME, "spot_price_day")
 
 
 class Lng(unittest.TestCase):

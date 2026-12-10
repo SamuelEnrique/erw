@@ -17,6 +17,7 @@ NAME = "retail_fuel_week"
 TITLE = "US PUMP PRICES, THIS WEEK AGAINST A YEAR BEFORE"
 ASKS = "What did regular gasoline and diesel cost at the pump in the US in the latest week (or in a month named, the mean of its weeks), against a year before?"
 MATCH = [("gasoline", "diesel", "pump"), ("price", "cost", "pay")]
+AVOID = ("spot", "harbor", "gulf coast", "mont belvieu", "rbob", "ulsd")      # chain 840 (D2): a product spot price is spot_price_day's
 PLACES = set()
 COVERS = {"price", "cost", "pay"}
 TAKES_QUESTION = True
