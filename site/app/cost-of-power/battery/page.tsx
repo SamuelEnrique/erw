@@ -12,6 +12,9 @@ import {
 } from "@/lib/batterystack";
 import awardsData from "@/data/battery_awards_beside.json";
 import stepsData from "@/data/battery_scenario_steps.json";
+import carbonData from "@/data/battery_carbon.json";
+import { carbonCase, type CarbonFile } from "@/lib/battery/carbon";
+import { batteryTables } from "@/lib/decisiontables";  // chain 820, session 15003: "Record this comparison", the internal view only
 import { ATB, debtUsd, defaultsOf, isOldParam, isScenarioParam, parseScenarios, scenarioNotes, stepState, stepsOffered, type StepFile } from "@/lib/battery/finance";
 import { parseView } from "@/lib/battery/view";
 import { attempt } from "@/lib/supabase";
@@ -291,7 +294,9 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
 
                 <div data-question="2">
                 <ToolSection title="Is it worth building?" id="scenarios">
-                  <Scenarios x={x} />
+                  {/* chain 820, session 15001: the CO2 row, the internal view only (lib/battery/carbon.ts) */}
+                  <Scenarios x={x} carbon={internal ? carbonCase(carbonData as unknown as CarbonFile, x.grid, x.strat, x.dur) : null}
+                    record={internal ? { place: `${g.name}, ${g.entity?.split(":")[1] ?? g.hub}`, tables: batteryTables() } : null} />
                   {/* chain 800, session 14100: the after-tax model to an operator's depth, the internal view only (AfterTax.tsx) */}
                   {internal ? <AfterTax mw={x.mw} /> : null}
                 </ToolSection>

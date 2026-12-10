@@ -39,7 +39,7 @@ import { createContext, useCallback, useContext, useMemo, useState, type ReactNo
 import { ScenarioBlock, ScenarioPanel, ScenarioState, Sensitivity, useScenarios, type Bar as ChartBar, type Cell, type Chart, type Field, type Row, type Side, type Values, type View } from "@/components/decisions/ScenarioBlock";
 import { SeriesChart } from "@/components/tool/SeriesChart";
 import { HeadlineNumber, HeadlineRow, Tip } from "@/components/tool/ToolPage";
-import { badMonth, coverage, inputsKey, last36, lastTwelve, monthName, sumOf, usdShort, type Inputs, type Month, type Year } from "@/lib/batterystack";
+import { STRATEGIES, badMonth, coverage, inputsKey, last36, lastTwelve, monthName, sumOf, usdShort, type Inputs, type Month, type Year } from "@/lib/batterystack";
 import {
   KEYS, MODEL, OPTIONS, SPECS, bound, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
   noRangeOf, projection, rangesOf, resultOf, scenarioQuery, sensitivityIn, sensitivityKeys, stepState, stepsOffered, type Assumptions, type Ctx, type Key, type Mode, type Scenarios as Both, type StepCase, type StepState, type Steps,
@@ -49,6 +49,11 @@ import { U, V } from "./nums";
 import { ViewCtx } from "./ViewState";
 import { Num } from "@/components/Num";
 import { highLow, chosen, windowWords, type PriceYear } from "@/lib/priceyears";
+import { carbonAt, tons, type CarbonAt, type CarbonCaseView } from "@/lib/battery/carbon";
+import { addRecord, newId, type Option as DecisionOption, type TableRead } from "@/lib/decisionrecord";  // chain 820, session 15003
+
+// chain 820, session 15001: the default case's hours with the grid's intensity in each, for replication
+const CARBON_HOURS = "/battery/erw_2026_battery_carbon.csv", CARBON_DO = "/battery/erw_2026_battery_carbon_replication.do", CARBON_PY = "/battery/erw_2026_battery_carbon_replication.py";
 
 const num = (v: number, d = 2) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const plain = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 2 });
@@ -363,9 +368,15 @@ function StressRepeats({ peak }: { peak: Peak }) {
   );
 }
 
-export function Scenarios({ x }: { x: Inputs }) {
+export function Scenarios({ x, carbon = null, record = null }: { x: Inputs; carbon?: CarbonCaseView | null; record?: { place: string; tables: TableRead[] } | null }) {
   const { s, d, steps, size, scale, cols, peak } = useBlock(x);
+  const [recorded, setRecorded] = useState<"" | "kept" | "failed">("");
   const { win, ws, ctx } = useBattery();
+  // chain 820, session 15001: the CO2 row, the internal view only (page.tsx hands `carbon` only there). A window of price
+  // years is not the twelve months the file was built for, so the row then says so.
+  const co2 = (c: (typeof cols)["a"]): CarbonAt => (win ? { ok: false, why: "computed for the last twelve months only" }
+    : carbonAt(carbon, c.y.rte, c.y.cycles, x.mw, c.rev?.first ?? null, c.rev?.last ?? null));
+  const co2a = co2(cols.a), co2b = co2(cols.b);
   type Col = (typeof cols)["a"];
   const none: Cell = { v: "not held", raw: null };
   const row = (key: string, label: string, note: string, cell: (c: Col) => Cell): Row => ({ key, label, note, cell: (p) => cell(cols[p]) });
@@ -385,6 +396,15 @@ export function Scenarios({ x }: { x: Inputs }) {
       (c) => (c.r ? (c.r.toll === null ? { v: "no debt", raw: null } : { v: `USD ${num(c.r.toll)}`, raw: c.r.toll }) : none)),
     row("tail", "Merchant tail after the contract", `the years after the debt's term, for ${size}, at the hurdle rate, after the federal income tax`,
       (c) => (c.r ? { v: usd(c.r.tail.pv * scale), raw: c.r.tail.pv, note: c.r.tail.years > 0 ? `years ${c.r.tail.from} to ${c.r.tail.to}` : c.y.term > c.y.life ? `0 years: the term of ${plain(c.y.term)} years is cut to the life, ${plain(c.y.life)} years` : `0 years: the term and the life are both ${plain(c.y.life)} years` } : none)),
+    ...(carbon ? [row("co2", "CO2 avoided, last twelve months", `metric tons, for ${size}, at the grid's average rate in each hour; negative: added`,
+      (c) => {
+        const at = c.p === "a" ? co2a : co2b;
+        if (!at.ok) return { v: "not held", raw: null, note: at.why };
+        const out = at.cell.days_out_list;
+        const days = at.cell.days_out ? `over ${at.cell.days_carbon} of ${at.cell.days_solved} days; left out, no intensity held: ${out.slice(0, 4).join(", ")}${out.length > 4 ? ` and ${out.length - 4} more` : ""}` : `over all ${at.cell.days_solved} days solved`;
+        const diff = c.p === "b" && co2a.ok ? `B less A: ${tons(at.t - co2a.t, true)} t; ` : "";
+        return { v: `${tons(at.t)} t`, raw: Math.round(at.t * 1000) / 1000, note: `${diff}${days}` };
+      })] : []),
   ];
 
   return (
@@ -401,6 +421,41 @@ export function Scenarios({ x }: { x: Inputs }) {
         ) : null}
         chart={null}
       />
+      {carbon ? (
+        <p className="mt-2 text-xs text-muted" data-carbon-method="1">
+          CO2 method<Tip id="carbon-method" label="the CO2 method">Each hour of the modeled dispatch: energy discharged times the grid&apos;s carbon intensity in that hour, less energy charged times the intensity of the hour it charged ({carbon.intensity.table}, {carbon.intensity.entity}, kg CO2 per MWh consumed, EIA). This is the average rate of the grid in each hour, not a marginal rate: the warehouse holds no marginal rates yet. A day on which the battery moves energy in an hour with no intensity is left out whole; nothing is scaled up for it. Built {carbon.built.slice(0, 10)}; intensity retrieved {carbon.retrieved.slice(0, 10)}.</Tip>
+          {" "}<a href={CARBON_HOURS} download>the default case hour by hour, CSV</a>, with a <a href={CARBON_DO} download>Stata do-file</a> and its <a href={CARBON_PY} download>Python mirror</a>
+        </p>
+      ) : null}
+      {/* chain 820, session 15003 (part B): "Record this comparison", the internal view only (page.tsx hands `record`
+          only there). It keeps scenario A and B, as set now, in this browser (lib/decisionrecord.ts); nothing is sent. */}
+      {record && carbon ? (
+        <p className="mt-2 text-xs" data-record-this="1">
+          <button type="button" className="border border-rule px-2 py-0.5 underline-offset-2 hover:underline" onClick={() => {
+            const made = new Date().toISOString();
+            const side = (c: Col, at: CarbonAt, label: string): DecisionOption => ({
+              label, place: record.place, mw: x.mw,
+              assumptions: [`${x.dur}-hour battery, ${STRATEGIES[x.strat].toLowerCase()}, the tab's battery model`, ...KEYS.map((k) => `${SPECS[k].label}: ${SPECS[k].words(c.y[k])}`)],
+              usd: c.r ? c.r.npv * scale : null, usdWhy: c.r ? undefined : "not held for this scenario",
+              t: at.ok ? at.t : null, tWhy: at.ok ? undefined : at.why,
+            });
+            const months = cols.a.rev?.first && cols.a.rev?.last ? `${monthName(cols.a.rev.first)} to ${monthName(cols.a.rev.last)}` : "the last twelve months";
+            const ok = addRecord({
+              id: newId(made), made, from: "battery",
+              question: `A ${size} battery at ${record.place}: scenario A or scenario B? (${differenceWords(s.a, s.b) || "the two scenarios are the same"})`,
+              period: `${months} (the tab's last twelve months)`,
+              usdWords: "USD of NPV to equity over the life at each scenario's own hurdle rate (the tab's model, as each scenario sets the tax)",
+              tWords: "t CO2 avoided over the twelve months at the grid's average rate in each hour, not marginal",
+              a: side(cols.a, co2a, "A"), b: side(cols.b, co2b, "B"), tables: record.tables,
+              page: `${window.location.pathname}${window.location.search}`,
+            });
+            setRecorded(ok ? "kept" : "failed");
+          }} data-record-button="1">Record this comparison</button>
+          <span className="ml-2 text-muted" role="status">
+            {recorded === "kept" ? <>Kept in this browser. <a className="underline" href="/internal/decisions">Decisions</a></> : recorded === "failed" ? "This browser would not keep it (storage is off or full)." : "Keeps A and B as set now, in this browser only."}
+          </span>
+        </p>
+      ) : null}
       <ContractLine cols={[cols.a, cols.b]} />
       <YearsLine ws={ws} a={s.a} ctx={ctx} size={size} scale={scale} />
     </>
