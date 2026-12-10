@@ -19,6 +19,12 @@ Short bullets, kept current. Internal view only; nothing here opens a page. Deta
 - **Why most answerable questions were refused:** the planner reads the live set, and seven tables the questions needed are on Redivis only (crude imports by country, LNG exports, retail fuel prices, weekly petroleum stocks, retail electricity prices, EIA-860M generators, hub prices before November 2026). The weakest subjects: oil (2 of 5 answered) and power (6 of 11).
 - **Cost and time of one question: over USD 0.05.** USD 0.104 on average (median 0.093, dearest 0.265) for the 44 that reached the planner; 32 of 44 over USD 0.05. Time: median 13.9 s, longest 36.6 s, none over 60 s.
 
+## Part D (on `wip/c840-D`, not landed)
+
+- **The marginal row on the large-load page (D1):** built beside the frozen files, wired after 20 December. A flat load over the months the average row holds: ERCOT 302.6 kg/MWh average, **562.1 marginal**; CAISO 128.3 average, **433.5 marginal**.
+- **Twenty more questions, oil and power (D2), with no model call:** **15 answered**, each reproduced by its Python file and checked by hand against the table; **2 meant to be refused, refused** (a 2027 forecast, a company's net income); 3 left for the planner (LNG exports, battery MW in Texas, CAISO's peak), not asked. Six new written answers: weekly crude stocks, pump prices, crude imports by country, generation by fuel (a state or the US, a year or the latest month), retail electricity (price, sales, customers), spot prices. Examples: US 2025 generation 4,425.0 TWh, natural gas 40.9%; crude stocks 422.2 million barrels on 27 November, 1.5% below the five-year average.
+- **Curtailed energy in California at the marginal rate (D3):** record 3 at AVERT's rate gives A and B nearly the same tons (65,865 and 65,991 t; at the average rate 11,732 and 19,790 t). AVERT gives a gas rate even when the energy would otherwise be spilled; the record now says so. No figure for that hour's own rate: none is held.
+
 ## Dollars spent against the cap
 
 - **USD 4.57 of USD 5.00** (`docs/state/spend_c840.csv`; each call also in the site's ledger under `site_ask_eval`). 90 percent reached at 20:08 UTC: no model call since, and none in part D.
@@ -26,10 +32,11 @@ Short bullets, kept current. Internal view only; nothing here opens a page. Deta
 ## What did not get done, and why
 
 - The two AVERT tables are not yet in `warehouse/output`: the data machine's daily run, stopped at 18:53 UTC and restarted at 19:12 UTC, holds the data lock. The site files are built from a trial copy of the same connector run.
-- Three of the sixty (s11, s12, s14) and part D's twenty more questions: not asked, the spending cap.
+- Three of the sixty (s11, s12, s14): not asked, the spending cap. Part D's twenty were run with no model; the 3 that need the planner were not asked.
 
 ## Questions (yes or no; each has a default that holds after 24 hours)
 
 1. Lead with the marginal row and keep the average row under it, on the battery tab, the generator tab and Decisions? Default: no, the average row stays first, as now.
 2. Load the seven Redivis-only tables named above into the live set, so Research (and Ask) can answer oil, gas and retail price questions? Default: no, nothing is loaded.
 3. Keep the general path on for typed questions on `/internal/research`, at up to USD 1.00 a day of model calls (about ten questions)? Default: yes.
+4. Answer EIA's public state figures (generation, retail prices) for Iowa, Michigan, Minnesota, Wisconsin, New York and the New England states, which Research now refuses as a held grid's places? Default: no, they stay refused.
