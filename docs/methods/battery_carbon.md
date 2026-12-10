@@ -10,6 +10,17 @@ For each hour of every day the battery model solves (warehouse/derived/battery_s
 
 summed over the last twelve months, per MW of rated power, and multiplied by the battery's MW on the page. Charge is energy drawn from the grid; discharge is energy delivered to it. Round-trip losses therefore add carbon, and shifting energy from clean hours to dirty ones avoids it.
 
+- **The energy left at a day's end (session 15005, the laptop's row FW16).** Each day of the model starts empty and has no rule for its end, so energy can be left stored at midnight, and the next day charges again. The revenue note already says this energy is lost. A real battery would keep it, so counting the carbon of charging it afresh every day is the day boundary's, not the battery's. Each day, the charge still stored at its end is therefore left out of that day's charge: in grid MWh it is the state of charge at the day's end over the charging efficiency (`soc = cumsum(eta x charge - discharge / eta)`, `eta` the square root of the round trip), at the day's average intensity while charging. Which hours that energy came from is not known; the average is the neutral choice. The file gives the MWh and tons left out for each step (`mwh_left_per_mw`, `t_left_per_mw`).
+
+  | ERCOT, 4 hours, perfect foresight | MWh per MW left at the days' ends | t per MW left out of the charge | t avoided per MW, then | t avoided per MW, now |
+  |---|---:|---:|---:|---:|
+  | 86 percent, 1 cycle (the default) | 7.93 | 2.18 | 45.0214 | 47.2056 |
+  | 86 percent, 0.5 cycles | 158.86 | 36.45 | -11.08 | 25.3661 |
+  | 89 percent, 0.5 cycles | 157.98 | 36.42 | -3.72 | 32.6959 |
+  | 86 percent, 2 cycles | 3.16 | 1.02 | | 39.8654 |
+
+  At half a cycle a day the cap binds on discharge, so the battery holds energy behind its reserves all day and leaves it at midnight; the sign of that step was the day boundary's. The dollars of the half-cycle step buy the same energy again each day (`battery_scenario_steps.py`); their cost in dollars is not estimated here.
+
 - **Intensity.** `carbon_intensity_hourly`, variable `intensity_demand`: EIA's CO2 emissions consumed in the balancing authority (generated plus imported minus exported) over EIA's demand, kg CO2 per MWh, from the EIA-930 workbooks ([emissions method](emissions.md)). ERCOT's hub is in balancing authority ERCO, CAISO's SP15 hub in CISO. The consumed rate, not the generated one, because a battery charging from the grid draws the grid's consumed mix, imports included.
 - **Average, not marginal.** This is the average rate of the grid in each hour. The generator that really answers a battery's charge or discharge (the marginal unit) can be much cleaner or dirtier than the average. The warehouse holds no marginal emission rates yet, and the page says so in the row's hover tip.
 - **The dispatch.** The same days, hours and solution as the dollars: `warehouse/derived/battery_carbon.py` calls the model's own `solve_day` at each step of round-trip efficiency (86, 89, 92 percent) and cycles a day (0.5, 1, 1.5, 2) the page offers, through `battery_scenario_steps.solve`. It refuses to write unless the default step reproduces `battery_stack_monthly`, month by month, to half a cent per MW, with the same count of solved days.
@@ -32,7 +43,7 @@ The chain file asked for no figure at all for a year with a gap. Read strictly, 
 
 ## 4. Checks (10 December 2026)
 
-**The replication.** The Python mirror, run on the CSV, prints 364 days solved, 359 kept, 5 left out; charged 1,528.6246 MWh per MW at 261.28 kg per MWh and discharged 1,307.7937 MWh per MW at 339.82 kg per MWh; 45.0214 t CO2 avoided per MW, which is the JSON's figure and, for 100 MW, the page's 4,502 t.
+**The replication.** The Python mirror, run on the CSV, prints 364 days solved, 359 kept, 5 left out; charged 1,528.6246 MWh per MW at 261.28 kg per MWh and discharged 1,307.7937 MWh per MW at 339.82 kg per MWh; 7.9343 MWh per MW still stored at the days' ends (2.1842 t left out of the charge); 47.2056 t CO2 avoided per MW, which is the JSON's figure and, for 100 MW, the page's 4,721 t. (Before session 15005's day-end rule: 45.0214 t per MW, 4,502 t.)
 
 **One day by hand, from the two tables.** ERCOT, 20 August 2026 (local day; 05:00 UTC on the 20th to 04:00 UTC on the 21st), default case. The dispatch is the model's (the CSV); the intensity was read again, independently, from `carbon_intensity_hourly` (`runs/c820/handday.py`). The hours the battery moves energy:
 
@@ -50,11 +61,11 @@ The chain file asked for no figure at all for a year with a gap. Read strictly, 
 | 02:00 | 0 | 0.75 | 381.9166 | 286.437 |
 | 04:00 | 0 | 1 | 384.9867 | 384.987 |
 
-Sum: 48.318 kg per MW, 4.832 t for 100 MW. Charged 4.313 MWh at a mean of 304 kg per MWh (1,310.1 kg), discharged 3.709 MWh at a mean of 366 (1,358.4 kg): the evening's dirtier hours outweigh the 14 percent lost in the round trip. The day is one of the 359 days whose sum is the page's 4,502 t; the replication sums every one of them.
+Sum: 48.318 kg per MW, 4.832 t for 100 MW. Charged 4.313 MWh at a mean of 304 kg per MWh (1,310.1 kg), discharged 3.709 MWh at a mean of 366 (1,358.4 kg): the evening's dirtier hours outweigh the 14 percent lost in the round trip. The day ends empty (stored at its end: 0.9274 x 4.313 less 3.709 / 0.9274, nil to the third decimal), so the day-end rule leaves nothing out. The day is one of the 359 days whose sum is the page's 4,721 t; the replication sums every one of them.
 
 **Against a published study.** WattTime, "Measuring the Carbon Impact of Battery Energy Storage Systems", November 2025 (https://watttime.org/wp-content/uploads/2025/11/WattTime-Analysis-MeasuringTheCarbonImpactOfBatteryEnergyStorageSystems-202511-vFinal.pdf, read 10 December 2026). Its "BESS 3" is a 75 MW, 300 MWh battery at Victorville, California (CAISO), modeled over 2024 with perfect foresight to maximize energy-arbitrage revenue. It avoids 7,981 t CO2 at combined-margin (marginal) rates, about 106 t per MW a year, and adds 1,387 t at CAISO's hourly average rate (about 18 t per MW a year), its "Hourly Scope 2 (AOER)" measure.
 
-The ERW's nearest case, CAISO at SP15, 4 hours, perfect foresight, December 2025 to November 2026, avoids 33.9 t per MW over 340 of 364 days at CISO's hourly average consumed rate. So it has the sign of WattTime's marginal figure, at a third of its size, and the opposite sign to its average-rate figure. The two lines of why:
+The ERW's nearest case, CAISO at SP15, 4 hours, perfect foresight, December 2025 to November 2026, avoids 34.4 t per MW over 340 of 364 days at CISO's hourly average consumed rate (33.9 before the day-end rule). So it has the sign of WattTime's marginal figure, at a third of its size, and the opposite sign to its average-rate figure. The two lines of why:
 
 1. WattTime's battery trades energy alone, charging 125,373 MWh in the year (1.1 full charges a day), so its round-trip losses weigh more. The ERW's battery co-optimizes reserves under one cycle a day.
 2. WattTime's average rate is its own CAISO series for 2024. The ERW's is EIA's consumed intensity of the CISO balancing authority, imports included, in a later year with more midday solar to charge from.

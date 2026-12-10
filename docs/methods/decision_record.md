@@ -27,12 +27,12 @@ Every figure is modeled under the record's assumptions. The carbon is at the bal
 
 1. **A 100 MW, 2-hour battery at HB_WEST against HB_HOUSTON, after tax.**
    - Revenue: the battery model itself (`battery_stack.py`, `solve_day`: perfect foresight, round trip 86 percent, one cycle a day), run at each hub's real-time price with ERCOT's system-wide ancillary prices, over the battery tab's last twelve months. The same run at HB_HUBAVG reproduces `battery_stack_monthly` month by month, to USD 0.005 per MW, or the builder stops.
-   - CO2: the rule of `battery_carbon.py`. Each hour's discharge less charge is taken at ERCO's average rate. A day on which the battery moves energy in an hour with no intensity is left out whole, and those days are named.
+   - CO2: the rule of `battery_carbon.py`. Each hour's discharge less charge is taken at ERCO's average rate, and the charge still stored at a day's end is left out of that day's charge (the day-end rule, [battery_carbon.md](battery_carbon.md) section 1). A day on which either hub's battery moves energy in an hour with no intensity is left out of both options, so the two tons are over the same days (session 15005, the laptop's row FW10); those days are named, and each option's figure over its own days is kept in the file beside it.
    - After tax: the tab's model (`lib/battery/aftertax.ts`) at stated inputs, the same at both hubs: the 30 percent credit of IRC 48E claimed by a tax-paying owner, construction begun 2026, federal rate 21 percent, a state income tax rate of 0 (Texas levies none; its margin tax is not modeled), and 5-year MACRS with a 100 percent bonus allowance. Capital cost and fixed O&M are the tab's 2-hour defaults (Lazard, June 2025).
    - The dollars are the after-tax NPV to equity over the life at the tab's hurdle rate. Year 1 alone carries the bonus allowance's deduction, so its after-tax cash (shown in a row beside year 2's) is larger than that year's revenue, and no single year stands for the life.
 2. **A 300 MW flat load in Texas (ERCOT, LZ_NORTH) against the same load in California (CAISO, SP15).**
    - Cost: the datacenter page's own model (`lib/datacenter.ts`: `monthsOf`, `lastTwelve`, `span`, imported unchanged), bought in real time, over the last twelve consecutive months complete at both grids.
-   - CO2: each balancing authority's hourly average rate, summed by month of local standard time (the months of the datacenter model's year files). Hours with no intensity are named. The tons are over the hours held and are not scaled up for the hours missing.
+   - CO2: each balancing authority's hourly average rate, summed by month of local standard time (the months of the datacenter model's year files). Hours with no intensity are named. The tons are over the hours held at both grids (8,352 of 8,760 as built on 10 December 2026), so the two options count the same hours, and are not scaled up for the hours missing.
    - The wait: as `site/data/datacenter/how_soon.json` holds it. For ERCOT that is "not measured here" plus the figures it states as measured, each with its date. For CAISO the file holds nothing, and the record says so.
 3. **A 50 MW load in California run only in curtailment hours, against the same energy taken flat.**
    - Option A runs at 50 MW in each hour in which CAISO curtailed at least 50 MWh of wind and solar in all (`caiso_curtailment_intervals`, every hourly variable summed: both fuels, every reason, local and system) and both a price and an intensity are held.
@@ -45,10 +45,10 @@ Every figure is modeled under the record's assumptions. The carbon is at the bal
 The page counts:
 
 - the records shown: the worked records plus those kept in this browser;
-- the MW of both options of every record;
-- the tons between the options: the size of each record's difference, whichever way it runs, summed over the records where both tons are held.
+- the MW of option A of every record (session 15005, the laptop's row FW11: adding both options counted a site twice);
+- the tons between the options, record by record, each with its sign. They are never added across records: the records ask different questions, so a sum of their differences means nothing. A record whose two options share one dispatch (the battery tab's scenarios at the same efficiency and cycles) is counted as "the same CO2", not as zero tons.
 
-The count is labeled as modeled, at average rates, and never as savings.
+The count is labeled as modeled, at average rates, and never as savings. Each figure on a record carries its span: the after-tax NPV over the life, the tons over the twelve months.
 
 ## Limits
 
