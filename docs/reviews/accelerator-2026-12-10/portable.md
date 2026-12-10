@@ -43,6 +43,11 @@ Each with its count: `difference.md`, section 5.
 - **PUDL's release note of 8 December says:** "Due to reduced funding, 2027 will return to quarterly releases only." It is on their public page; how to use it is yours to judge.
 - **One clean technical difference to offer:** PUDL's own EIA-930 page says EIA's hourly CO2 estimates "have not (yet) been integrated into PUDL". The ERW holds them from July 2018 and computes hourly carbon intensity from them.
 
+## Two things that can break Friday with nobody touching a page
+
+- **Ask's monthly ceiling.** The question tools stop at USD 30 of model spend a month and answer "with a plain message" until the month turns. December stood at USD 16.16 on 10 December, nearly all from evaluation runs of 4 to 6 December (one was USD 10.49 in a day). Two more runs of that size before Friday and Ask does not answer in the room. Read `/internal/ask` on Friday morning; no window should run the Ask evaluation before the meeting unless you say so.
+- **The new CO2 row.** It shows a figure only while its file covers the page's twelve months, and the daily run does not rebuild the file (FW8). Look at the row on Friday morning.
+
 ## The faults found on the walk, worst first
 
 Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the internal view. Each is a row for the window that owns the page; the laptop changed nothing. **Mended so far: none** (written 09:19 UTC; this line is kept current).

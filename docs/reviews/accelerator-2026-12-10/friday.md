@@ -23,6 +23,8 @@ The faults are rows for the owning windows, worst first: seven for window 1 (`do
 1. Open the internal view once (`https://erw-flame.vercel.app/internal/open`) and keep the browser open. The door counts every unlock.
 2. Open each address of the path in its own tab, in order, and leave them loaded. An address carries its settings, so a reload gives the same screen.
 3. Set the window to 1440 px or wider. At 1280 px the battery tab is 1,321 px wide in the internal view and shows a sideways scroll bar (FW5).
+4. Open `https://erw-flame.vercel.app/internal/ask` and read two lines: the day's spend against its ceiling of USD 3.00, and the month's against USD 30.00. On 10 December at 09:02 UTC the month stood at USD 16.1571, all but USD 0.17 of it from evaluation runs of 4 to 6 December (one of them USD 10.49 in a day). The page's own words: "When a ceiling is reached the tools answer with a plain message and call no model until the day or the month turns over." One more evaluation run of that size before Friday leaves about USD 3 of the month; two close Ask until January. If either ceiling is reached, step 6 is its fallback.
+5. Look at the CO2 row of step 3 (see the note there: it can turn to "not held" overnight).
 
 ## The path
 
