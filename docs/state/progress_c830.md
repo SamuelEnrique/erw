@@ -13,6 +13,7 @@ Samuel's start line (10 December 2026): "Model spend USD 0. After part C go on t
 
 ## Steps
 
+- 11:49 UTC, part D (15403): the two branches tried against main with the first landing in it, without a checkout (`git merge-tree`): window 1's gate branch clean; the head window 2's row 60 names (`e7aad0fcb`) clean, and with the gate branch and main on the laptop sixteen test files pass (232 passed, 1 skipped); **the tip of `wip/c825` (`9dc4d0467`) conflicts with main in one document** (`docs/state/progress_c825.md`, pushed to main at 11:31 and added to on the branch after). No code in it. Told to both windows.
 - 11:46 UTC, for Samuel (15403): `portable.md`'s count of rows and of what has landed brought to 37 rows and the first landing.
 - 11:46 UTC, part B, the investor's read of what landed (15402): **row FW25.** Worked record 2, on main since 11:40, answers "the cost of power" with wholesale energy dollars (California USD 11.5 million a year under Texas) and does not say delivery and demand charges are in neither figure; record 4 says it, and the ERW's datacenter page holds Texas's delivery charges and none for California (`site/data/datacenter/`, read). `friday.md` has the sentence. Rows 37: 29 mended on the branches, 8 open.
 - 11:44 UTC, part B (15402): on main, the replication file that landed, run on the landed CSV, gives the row's figure (45.0214 t per MW, 4,502 t; 359 days kept, 5 left out), and main's printout of the worked records equals the laptop's run on the branch at 09:48 UTC line for line (compared, 42 lines). `friday.md` says so.
