@@ -49,7 +49,8 @@ ENERGY = re.compile(
     r"eia|data ?cent\w*|pipelines?|refiner\w*|refining|curtail\w*|outages?|tariffs?|ppas?|henry hub|wti|brent|propane|heat rate|"
     r"spark|hubs?|lmps?|ancillary|reserves?|plants?|turbines?|btu|mmbtu|bcf|barrels?|drilling|rigs?|wells?|frack\w*|"
     r"tax credits?|charging|watts?|commissions?|puc|psc|rates?|bills?|ratepayers?|wholesale|retail|megawatts?|terawatt\w*|"
-    r"geothermal|biomass|hydrogen|ethanol|methane|allowances?|rggi|cap-and-trade|lcfs|rec|recs|spot|futures?|degree days?)\b", re.I)
+    r"geothermal|biomass|hydrogen|ethanol|methane|allowances?|rggi|cap-and-trade|lcfs|rec|recs|spot|futures?|degree days?|"
+    r"polic\w*|regulat\w*|legislat\w*|statutes?|deals?|projects?|warehouse|hubs?|zones?|nodes?)\b", re.I)
 OFF_TOPIC = "This is not a question about the energy data the warehouse holds, so it is not answered here."
 
 
@@ -91,6 +92,10 @@ def tools_module(in_dir=None):
     return tools
 
 
+class Held(Exception):
+    """A read the warehouse's own copy answers with a hold: the grid's rows are held for a license."""
+
+
 QUERY_KEYS = ("table", "aggregation", "entity", "variable", "start", "end", "where", "percentile", "value_column", "group_by", "tz", "threshold")
 
 
@@ -120,6 +125,8 @@ def rows_of(tools, a):
     group it falls in; and the query's own result on this copy."""
     import pandas as pd
     res = tools.query(**a)
+    if res.get("held"):      # a held grid's rows: never read into the CSV, never shown
+        raise Held(res.get("grid") or "a held grid")
     df = tools._table(a["table"])
     shape = tools._shape(df)
     tz = a.get("tz") or "UTC"
@@ -163,15 +170,12 @@ def rows_of(tools, a):
     return out, res, shape
 
 
-def result_numbers(res, i):
-    """{key: value} of one read's result rows: value, count, n and the row's time, keyed by the read and its group."""
+def result_numbers(res, i, gb=None):
+    """{key: value} of one read's result rows: value, count, n and the row's time, keyed by the read and its group
+    (`gb`: the read's group_by; the group is that field of each result row)."""
     n = {}
-    gb = (res.get("filters") or {}).get("group_by")
     for r in res.get("result") or []:
-        g = None
-        for k, v in r.items():
-            if k not in ("value", "count", "n", "at", "entity", "variable", "unit", "entity_id", "projected", "projected_rows", "value_usd_per_kw"):
-                g = v
+        g = r.get(gb) if gb else None
         if g is None and r.get("entity") and len(res.get("result") or []) > 1:
             g = f"{r.get('entity')}|{r.get('variable')}"
         key = f"r{i}.{g if g is not None else 'all'}"
@@ -238,6 +242,25 @@ def stata_file(reads, nhead, csv_name):
         else:
             lines.append([f"preserve", f"keep if read_no == {no}", f"collapse ({stat[agg]}) value, by(grp)", "list, noobs", "restore"])
     return common.do_file(lines)
+
+
+def local_times(results, reads):
+    """Each result row's time ("at", UTC) as the read's own clock gives it, in the words an answer uses (a date, the hour
+    on a 24-hour and a 12-hour clock): the planner writes "4 pm Central on 13 October" for 2026-10-13T21:00:00Z."""
+    import pandas as pd
+    out = []
+    for res, a in zip(results, reads):
+        tz = a.get("tz") or "UTC"
+        for r in res.get("result") or []:
+            if not r.get("at"):
+                continue
+            try:
+                t = pd.Timestamp(str(r["at"])).tz_convert(tz)
+            except Exception:  # noqa: BLE001
+                continue
+            h12 = t.hour % 12 or 12
+            out.append(f"{t.year}-{t.month:02d}-{t.day:02d} {t.day} {t.hour:02d}:{t.minute:02d} {t.hour} {h12} {(t.hour + 1) % 24} {(t.hour + 1) % 12 or 12}")
+    return out
 
 
 def close(a, b):
@@ -331,7 +354,10 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
             frames.append(f)
             results.append(res)
             shapes.append(shape)
-            numbers.update(result_numbers(res, i))
+            numbers.update(result_numbers(res, i, a.get("group_by")))
+    except Held as exc:
+        return refusal(question, f"The question asks for {exc}'s figures, which the ERW holds only under a license it does not have "
+                                 "(\"license needed\"), so no figure is shown.", p, kind="held")
     except tools.ToolError as exc:
         return refusal(question, f"The warehouse's own copy of a table refused the read ({str(exc)[:200]}), so no figure is shown.", p, kind="local read refused")
     except FileNotFoundError as exc:
@@ -383,7 +409,7 @@ def answer(question, in_dir=None, out_dir=None, step="site_ask", left=None, plan
     # the sentence: every number in it must be one the warehouse's own copy gives again (its reads, the catalogue the
     # planner read, the question); the card's number is the first of the sentence the Python file printed again
     catalogue = [json.dumps(t.get("out"), default=str) for t in p.get("trace") or [] if t.get("tool") in ("list_tables", "describe_table", "grid_notes")]
-    local = [json.dumps(r, default=str) for r in results]
+    local = [json.dumps(r, default=str) for r in results] + local_times(results, reads)
     sentence = p.get("answer") or ""
     untraced = askpy.unverified(sentence, [question] + local + catalogue)
     file_vals = [(k, float(v)) for k, v in printed.items() if re.match(r"^-?[\d.]+(e[-+]?\d+)?$", v or "")]
