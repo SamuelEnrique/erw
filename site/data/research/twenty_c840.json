@@ -1,13 +1,13 @@
 {
  "asked_on": "10 December 2026",
  "summary": {
-  "answered": 15,
+  "answered": 16,
   "refused": 2,
-  "for the planner": 3,
+  "for the planner": 2,
   "right_refusals": 2,
   "usd": 0.0,
   "questions": 20,
-  "reproduced": 15
+  "reproduced": 16
  },
  "rows": [
   {
@@ -45,10 +45,10 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "reproduced": null
+   "outcome": "answered",
+   "answer": "lng_exports_month",
+   "sentence": "In September 2026 the United States exported 532.5 billion cubic feet of LNG, 17.75 Bcf a day, up 17.9% on September 2025; the largest terminals: Sabine Pass, LA 23.1%, Plaquemines, Louisiana 20.6%, Corpus Christi, TX 18.5%",
+   "reproduced": true
   },
   {
    "id": "o05",

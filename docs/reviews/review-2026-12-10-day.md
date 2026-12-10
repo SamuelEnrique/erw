@@ -22,7 +22,7 @@ Short bullets, kept current. Internal view only; nothing here opens a page. Deta
 ## Part D (on `wip/c840-D`, not landed)
 
 - **The marginal row on the large-load page (D1):** built beside the frozen files, wired after 20 December. A flat load over the months the average row holds: ERCOT 302.6 kg/MWh average, **562.1 marginal**; CAISO 128.3 average, **433.5 marginal**.
-- **Twenty more questions, oil and power (D2), with no model call:** **15 answered**, each reproduced by its Python file and checked by hand against the table; **2 meant to be refused, refused** (a 2027 forecast, a company's net income); 3 left for the planner (LNG exports, battery MW in Texas, CAISO's peak), not asked. Six new written answers: weekly crude stocks, pump prices, crude imports by country, generation by fuel (a state or the US, a year or the latest month), retail electricity (price, sales, customers), spot prices. Examples: US 2025 generation 4,425.0 TWh, natural gas 40.9%; crude stocks 422.2 million barrels on 27 November, 1.5% below the five-year average.
+- **Twenty more questions, oil and power (D2), with no model call:** **16 answered**, each reproduced by its Python file and checked by hand against the table; **2 meant to be refused, refused** (a 2027 forecast, a company's net income); 2 left for the planner (battery MW in Texas, CAISO's peak), not asked. Seven new written answers: weekly crude stocks, pump prices, crude imports by country (the country named, else Canada), generation by fuel (a state or the US, a year or the latest month), retail electricity (price, sales, customers), spot prices, LNG exports. On `/internal/research`: "Twenty more: oil and power", under the sixty. Examples: US 2025 generation 4,425.0 TWh, natural gas 40.9%; crude stocks 422.2 million barrels on 27 November, 1.5% below the five-year average.
 - **Curtailed energy in California at the marginal rate (D3):** record 3 at AVERT's rate gives A and B nearly the same tons (65,865 and 65,991 t; at the average rate 11,732 and 19,790 t). AVERT gives a gas rate even when the energy would otherwise be spilled; the record now says so. No figure for that hour's own rate: none is held.
 
 ## Dollars spent against the cap
@@ -32,7 +32,7 @@ Short bullets, kept current. Internal view only; nothing here opens a page. Deta
 ## What did not get done, and why
 
 - The two AVERT tables are not yet in `warehouse/output`: the data machine's daily run, stopped at 18:53 UTC and restarted at 19:12 UTC, holds the data lock. The site files are built from a trial copy of the same connector run.
-- Three of the sixty (s11, s12, s14): not asked, the spending cap. Part D's twenty were run with no model; the 3 that need the planner were not asked.
+- Three of the sixty (s11, s12, s14): not asked, the spending cap. Part D's twenty were run with no model; the 2 that need the planner were not asked.
 
 ## Questions (yes or no; each has a default that holds after 24 hours)
 

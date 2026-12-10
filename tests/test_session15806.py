@@ -40,7 +40,7 @@ class Route(unittest.TestCase):
         want = {"o01": "crude_stocks_week", "o05": "crude_stocks_week", "o03": "retail_fuel_week", "o08": "retail_fuel_week",
                 "o02": "crude_imports_month", "o06": "crude_imports_month", "o09": "crude_states_growth", "o07": "spot_price_day",
                 "p01": "generation_mix", "p02": "generation_mix", "p04": "generation_mix", "p08": "generation_mix", "p09": "generation_mix",
-                "p03": "retail_power", "p06": "retail_power"}
+                "p03": "retail_power", "p06": "retail_power", "o04": "lng_exports_month"}
         for k, name in want.items():
             m, why = engine.pick(qs[k]["question"])
             self.assertIsNotNone(m, k)
@@ -208,6 +208,22 @@ class Spot(unittest.TestCase):
             self.assertEqual(c["numbers"]["change_pct"], 50.0)
             c = engine.answer("What were the WTI and Brent spot prices on the latest day?", in_dir=d, checks=False, log=lambda *a: None)
             self.assertEqual(c["id"], "research_refusal")
+
+
+class Lng(unittest.TestCase):
+    def test_eias_total_not_the_terminals_sum(self):
+        import engine
+        rows = [("eia:N9133US2", "export_volume", "2026-09-01", 532547, "MMcf"), ("eia:N9133US2", "export_volume", "2025-09-01", 451755, "MMcf"),
+                ("eia:NGM_EPG0_ENG_YSPL-Z00_MMCF", "export_volume", "2026-09-01", 123156, "MMcf"),
+                ("eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "export_volume", "2026-09-01", 109485, "MMcf")]
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "eia_gas_trade_monthly", ["Series: N9133US2 and points of exit"], rows)
+            c = engine.answer("How much LNG did the US export in the latest month held?", in_dir=d, checks=False, log=lambda *a: None)
+            n = c["numbers"]
+            self.assertEqual(n["total_mmcf"], 532547)          # EIA's total, not 232,641 (the two terminals' sum)
+            self.assertAlmostEqual(n["total_bcf_d"], 17.752, places=3)
+            self.assertAlmostEqual(n["change_pct"], 17.88, places=2)
+            self.assertEqual(n["terminals"], 2)
 
 
 class Page(unittest.TestCase):

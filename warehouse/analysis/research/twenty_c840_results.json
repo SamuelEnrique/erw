@@ -1,13 +1,13 @@
 {
  "asked_on": "10 December 2026",
  "summary": {
-  "answered": 15,
+  "answered": 16,
   "refused": 2,
-  "for the planner": 3,
+  "for the planner": 2,
   "right_refusals": 2,
   "usd": 0.0,
   "questions": 20,
-  "reproduced": 15
+  "reproduced": 16
  },
  "rows": [
   {
@@ -30,7 +30,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve, in the latest week reported?",
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -62,7 +62,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How much crude oil did the United States import from Canada in the latest month held?",
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "outcome": "answered",
@@ -88,16 +88,34 @@
    "seconds": 0.8
   },
   {
-   "outcome": "for the planner",
-   "answer": null,
-   "sentence": null,
-   "numbers": {},
-   "why": "none",
+   "outcome": "answered",
+   "answer": "lng_exports_month",
+   "sentence": "In September 2026 the United States exported 532.5 billion cubic feet of LNG, 17.75 Bcf a day, up 17.9% on September 2025; the largest terminals: Sabine Pass, LA 23.1%, Plaquemines, Louisiana 20.6%, Corpus Christi, TX 18.5%",
+   "numbers": {
+    "month": "2026-09",
+    "total_mmcf": 532547.0,
+    "total_bcf_d": 17.752,
+    "year_before_month": "2025-09",
+    "year_before_mmcf": 451755.0,
+    "year_before_bcf_d": 15.059,
+    "change_pct": 17.88,
+    "terminals": 13,
+    "top1_where": "Sabine Pass, LA",
+    "top1_mmcf": 123156.0,
+    "top1_share_pct": 23.13,
+    "top2_where": "Plaquemines, Louisiana",
+    "top2_mmcf": 109485.0,
+    "top2_share_pct": 20.56,
+    "top3_where": "Corpus Christi, TX",
+    "top3_mmcf": 98574.0,
+    "top3_share_pct": 18.51
+   },
+   "reproduced": true,
    "id": "o04",
    "subject": "oil",
    "expect": "answer",
    "question": "How much liquefied natural gas did the United States export in the latest month held?",
-   "seconds": 0.0
+   "seconds": 0.7
   },
   {
    "outcome": "answered",
@@ -119,7 +137,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "How did US commercial crude oil stocks in the latest week compare with the same week a year before?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -151,7 +169,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "Which countries sent the most crude oil to the United States in the latest month held?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -195,7 +213,7 @@
    "subject": "oil",
    "expect": "answer",
    "question": "What was the average US retail price of diesel in the latest week reported?",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "outcome": "answered",
@@ -386,7 +404,7 @@
    "subject": "power",
    "expect": "answer",
    "question": "How much electricity was sold to commercial customers in Texas in the latest month held?",
-   "seconds": 1.5
+   "seconds": 1.7
   },
   {
    "outcome": "for the planner",
