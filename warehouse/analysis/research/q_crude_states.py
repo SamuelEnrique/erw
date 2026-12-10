@@ -17,6 +17,10 @@ NAME = "crude_states_growth"
 TITLE = "WHERE US CRUDE OUTPUT GREW MOST"
 ASKS = "Which state's crude oil production grew most over the last year?"
 MATCH = [("crude", "oil"), ("state", "states", "where", "which"), ("production", "output", "produc", "grew", "grow", "rose")]
+from engine_places import ALL_STATES  # noqa: E402
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = ALL_STATES
+COVERS = set()
 TABLES = ["eia_crude_production_state_monthly"]
 STATE = re.compile(r"^eia_crude_production:S([A-Z]{2}):M(?!ANFP)")      # Idaho's code is cut to "M" in the table; Alaska's North Slope (MANFP) is a subtotal
 GULF, US = "eia_crude_production:R3FM:MCRFP3FM", "eia_crude_production:NUS:MCRFPUS"

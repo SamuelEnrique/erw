@@ -16,6 +16,9 @@ NAME = "datacenter_construction_growth"
 TITLE = "US SPENDING ON DATA CENTER CONSTRUCTION"
 ASKS = "How fast is US private spending on data center construction growing?"
 MATCH = [("data center", "datacenter", "data centre"), ("construction", "spending", "spend", "spent", "build", "built")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = set()
+COVERS = {"cost", "spend"}
 TABLES = ["census_c30_construction_monthly"]
 ENTITY = "census_c30:private:data_center"
 CSV_NAME = "erw_2026_research_datacenter_construction_growth.csv"

@@ -8,7 +8,7 @@ import type { Card } from "@/lib/findings";
 
 export type TableLine = { table: string; publisher: string; license: string; read: string };
 export type ResearchCard = Card & {
-  question?: string; table_lines?: TableLine[]; rows_count?: number; csv_text?: string; python_file?: string;
+  question?: string; answers?: string; table_lines?: TableLine[]; rows_count?: number; csv_text?: string; python_file?: string;
   reproduced?: { python: { key: string; card: string | number; file: string; matched: boolean }[]; python_all_matched: boolean; stata: string };
 };
 
@@ -27,7 +27,9 @@ export function ResearchAnswer({ card }: { card: ResearchCard }) {
   const rep = card.reproduced;
   return (
     <div className="mb-8 border border-rule p-3" data-research-answer={card.id}>
-      {card.question ? <p className="mb-2 text-sm" data-research-question="1"><span className="text-muted">Asked: </span>{card.question}</p> : null}
+      {card.question ? <p className="mb-2 text-sm" data-research-question="1"><span className="text-muted">You asked: </span>{card.question}</p> : null}
+      {/* chain 825 (the laptop's row FV7): what the card answers, so a question matched to a near answer is seen as such */}
+      {card.answers ? <p className="mb-2 text-sm" data-research-answers="1"><span className="text-muted">This card answers: </span>{card.answers}</p> : null}
       <FindingCard card={card} roundup={false} files={false} />
       {card.refusal ? null : (
         <>

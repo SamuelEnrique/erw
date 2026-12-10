@@ -18,6 +18,9 @@ NAME = "flat_load_spread_grids"
 TITLE = "THE SAME FLAT LOAD, CHEAPEST AND DEAREST GRID"
 ASKS = "For the same flat load, how far apart are the cheapest and the dearest public grid, in USD per MWh, this year?"
 MATCH = [("flat", "same load", "baseload", "round-the-clock", "around the clock", "24/7", "average price"), ("grid", "market", "cheapest", "dearest", "expensive")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = {"texas", "ercot", "caiso", "california", "spp", "southwest power pool"}
+COVERS = {"price", "cost", "pay", "load"}
 TABLES = ["ercot_all_hub_prices_history", "iso_hub_prices_history", "iso_dam_hub_prices"]
 HUBS = [("ERCOT hub average", "ercot", "ercot_dam", "HB_HUBAVG"), ("CAISO SP15", "caiso", "caiso_dam", "TH_SP15_GEN-APND"),
         ("CAISO NP15", "caiso", "caiso_dam", "TH_NP15_GEN-APND"), ("SPP North hub", "spp", "spp_dam", "SPPNORTH_HUB"),

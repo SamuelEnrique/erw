@@ -1,6 +1,6 @@
 """Research answer: the hours in which a 2-hour battery in Texas earned half of its revenue in the last full year.
 
-A plain dispatch, stated so that anyone can redo it: a battery of 1 MW and 2 MWh at ERCOT's hub average (HB_BUSAVG)
+A plain dispatch, stated so that anyone can redo it: a battery of 1 MW and 2 MWh at ERCOT's bus average (HB_BUSAVG, ERCOT's average over the hubs' buses, not the hub average HB_HUBAVG)
 discharges once a day, in the day's two hours with the highest real-time price, each hour's price the mean of its four
 15-minute settlement prices (ercot_all_hub_prices_history, market ercot_rtm), on the local (Central) clock. Its revenue
 is what those 730 or so discharge hours are paid; charging cost, losses, ancillary services and outages are not counted,
@@ -19,6 +19,9 @@ NAME = "battery_half_revenue_texas"
 TITLE = "WHERE A TEXAS 2-HOUR BATTERY EARNS HALF ITS REVENUE"
 ASKS = "In which hours of the year does a 2-hour battery in Texas earn half of its revenue?"
 MATCH = [("batter", "storage"), ("texas", "ercot"), ("half", "50%", "revenue", "earn"), ("hour",)]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = {"texas", "ercot"}
+COVERS = {"revenue", "earn", "price", "2-hour", "2 hour", "two-hour", "two hour"}
 TABLES = ["ercot_all_hub_prices_history"]
 HUB = "HB_BUSAVG"
 TZ = "America/Chicago"
@@ -88,7 +91,7 @@ def card(rows, meta, n):
     y = n["year"]
     sub = (f"In {y}, half of a 2-hour Texas battery's discharge revenue came from {fmt(n['half_hours'], 0)} of its {fmt(n['discharge_hours'], 0)} "
            f"discharge hours ({fmt(n['half_share_of_discharge_hours_pct'], 1)}%), on {fmt(n['half_days'], 0)} days")
-    why = (f"Discharging in the two dearest real-time hours of each day at ERCOT's hub average, a 1 MW, 2 MWh battery was paid USD "
+    why = (f"Discharging in the two dearest real-time hours of each day at ERCOT's bus average (HB_BUSAVG), a 1 MW, 2 MWh battery was paid USD "
            f"{fmt(n['revenue_total_usd'], 0)} over {y}. Half of it came in the {fmt(n['half_hours'], 0)} hours priced at USD {fmt(n['half_threshold_price'], 2)} "
            f"per MWh or more; the dearest was USD {fmt(n['top_price'], 2)}. {MONTHS[n['half_top_month'] - 1]} held {fmt(n['half_top_month_share_pct'], 1)}% "
            f"of that half, and the hour starting {n['half_top_hour_start']:02d}:00 local was the most common ({fmt(n['half_top_hour_count'], 0)} of the hours). "

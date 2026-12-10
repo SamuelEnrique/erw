@@ -38,6 +38,15 @@ Chosen across the system (gas, oil, nuclear, carbon, data center construction); 
 
 Each was asked three times in three wordings (fifteen asks, all agreeing, every Python file reprinting its numbers); twenty figures were checked by another route, the csv module on the raw tables with no code shared with the modules, and all twenty matched (`docs/state/c825/research10_handcheck.out`).
 
+## Refusing a near answer (the laptop's rows FV7 to FV11, 10 December 2026)
+
+- A held grid's place is read before any answer is picked: NYISO with "NY", "NYC", Manhattan and Long Island; ISO-NE with Boston and the six New England states; MISO with Minnesota, Michigan, Wisconsin, Iowa and their cities. PJM and its cities (Chicago, Philadelphia, Pittsburgh) are named as not held. Words are matched whole, so "any" is not "ny" (`warehouse/analysis/research/engine_places.py`).
+- Each answer names the places (`PLACES`) and the measures (`COVERS`) it gives. A question that names another place (Virginia, Hawaii, a state for the national gas card) or another measure (a wait, a payment, emissions, load, a 4-hour battery) is refused, saying which answer was nearest and what it covers. Of the thirty wordings asked before this rule, one is now refused, rightly: "How long do large loads in Texas wait to connect, and how much of what ERCOT approved is drawing power?" asks a wait the card does not give.
+- Every card says, under the question as typed, what it answers ("This card answers").
+- A table's line names the publishers whose rows were read, and the newest read day of those rows; a table that also holds a held grid says so ("the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here").
+- The two cards priced at `HB_BUSAVG` call it ERCOT's bus average, as `docs/methods/ercot_peak_premium.md` does, apart from the hub average `HB_HUBAVG` the flat-load card and the battery tab use.
+- Probe of 29 questions after the mends: `docs/state/c825/research_pick_probe.out`.
+
 ## What it does not do
 
 It answers only the questions its modules know, and refuses the rest; it never guesses a table for a question it does not know. It never reads a held publisher's rows. It writes no warehouse table and takes no data lock.

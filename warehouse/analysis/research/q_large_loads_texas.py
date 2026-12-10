@@ -18,6 +18,9 @@ TITLE = "HOW MUCH OF TEXAS'S APPROVED LARGE LOAD DRAWS AT ITS PEAK"
 ASKS = ("How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year "
         "before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)")
 MATCH = [("large load", "large-load", "data center", "datacenter", "large loads"), ("texas", "ercot", "approved", "energize", "peak", "connect", "wait")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = {"texas", "ercot"}
+COVERS = {"load"}
 TABLES = ["ercot_large_load_status"]
 CSV_NAME = "erw_2026_research_large_loads_texas_peak_share.csv"
 

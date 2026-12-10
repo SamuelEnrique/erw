@@ -15,8 +15,12 @@ NAME = "curtailment_rise_grids"
 TITLE = "WHERE CURTAILMENT ROSE FASTEST"
 ASKS = "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?"
 MATCH = [("curtail",), ("rise", "rose", "fastest", "grow", "grew", "increase", "where", "most")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = {"caiso", "california", "spp", "southwest power pool"}
+COVERS = set()
 TABLES = ["iso_curtailment_monthly"]
 GRIDS = [("caiso:ISO", "CAISO"), ("spp:SPP", "SPP")]
+READS = {"iso_curtailment_monthly": ["CAISO", "SPP"]}      # row FV11: the table holds these two grids
 CSV_NAME = "erw_2026_research_curtailment_rise_grids.csv"
 
 

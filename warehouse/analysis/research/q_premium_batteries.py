@@ -1,6 +1,6 @@
 """Research answer: the Texas evening price premium, year by year, beside the battery power ERCOT had in operation.
 
-The premium is the ERCOT peak premium method's `peak_minus_midday_median` at the hub average (HB_BUSAVG): the median
+The premium is the ERCOT peak premium method's `peak_minus_midday_median` at ERCOT's bus average (HB_BUSAVG, its average over the hubs' buses, not the hub average HB_HUBAVG): the median
 real-time price from 16:00 to 21:00 local, less the median from 12:00 to 16:00, for each ERCOT operating year
 (ercot_peak_premium_annual). The battery fleet is ERCOT's battery power in operation at each year's end, from EIA-860M
 (storage_buildout_monthly, iso:ercot, battery_operating_mw, December; for the current year the latest month held). Each
@@ -16,6 +16,9 @@ NAME = "premium_batteries_texas"
 TITLE = "THE TEXAS EVENING PREMIUM AND THE BATTERY FLEET"
 ASKS = "How far has the evening price premium in Texas moved as batteries were added, year by year?"
 MATCH = [("premium", "spread", "evening", "peak"), ("texas", "ercot"), ("batter", "storage")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = {"texas", "ercot"}
+COVERS = {"price", "premium", "spread"}
 TABLES = ["ercot_peak_premium_annual", "storage_buildout_monthly"]
 HUB = "HB_BUSAVG"
 CSV_NAME = "erw_2026_research_premium_batteries_texas.csv"
@@ -70,11 +73,11 @@ def card(rows, meta, n):
            f"while ERCOT's battery power in operation grew from {fmt(bf, 0)} MW to {fmt(b1, 0)} MW")
     if n["premium_peak_year"] != y1:
         sub += f"; its highest year was {n['premium_peak_year']}, at USD {fmt(n['premium_peak'], 2)}"
-    why = (f"The premium is the median real-time price at ERCOT's hub average from 16:00 to 21:00, less the median from 12:00 to 16:00, "
+    why = (f"The premium is the median real-time price at ERCOT's bus average (HB_BUSAVG) from 16:00 to 21:00, less the median from 12:00 to 16:00, "
            f"for each year. It did not fall as batteries were added: it was USD {fmt(pf, 2)} in {yf}, the first year the fleet held 100 MW or more, "
            f"and USD {fmt(p1, 2)} in {y1}, a change of USD {fmt(n['change_from_first_fleet'], 2)}. The two series are set side by side; nothing here "
            "says one moved the other.") if moved != "fell" else (
-           f"The premium is the median real-time price at ERCOT's hub average from 16:00 to 21:00, less the median from 12:00 to 16:00, for each year. "
+           f"The premium is the median real-time price at ERCOT's bus average (HB_BUSAVG) from 16:00 to 21:00, less the median from 12:00 to 16:00, for each year. "
            f"It fell by USD {fmt(-n['change_from_first_fleet'], 2)} from {yf} to {y1}. The two series are set side by side; nothing here says one moved the other.")
     if "partial_year" in n:
         why += (f" So far in {n['partial_year']} it is USD {fmt(n['premium_partial'], 2)}, with {fmt(n['battery_partial'], 0)} MW in operation at the end of "

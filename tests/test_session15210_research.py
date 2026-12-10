@@ -45,6 +45,33 @@ class ThePick(unittest.TestCase):
         self.assertIn("NYISO", card["refusal"])
         self.assertEqual(card["chart"]["kind"], "none")
 
+    def test_the_laptops_questions_get_a_refusal_not_a_near_card(self):
+        # chain 825 (rows FV7 and FV8): another place, another measure, a held grid's short name, PJM's place
+        for q, kind in (("How long do data centers wait to connect in Virginia?", "place"),
+                        ("How much does a data center pay for power in Texas?", "measure"),
+                        ("Does storage in Texas raise or lower emissions at peak?", "measure"),
+                        ("Is peak load in ERCOT rising because of storage?", "measure"),
+                        ("What did a 4-hour battery in ERCOT earn last year?", "measure"),
+                        ("Where did curtailment rise fastest in Hawaii?", "place"),
+                        ("How long do data centers wait to connect in NY?", "held"),
+                        ("What is the average price of power in Boston, by market?", "held"),
+                        ("How long do data centers wait to connect in Chicago?", "none"),
+                        ("What is the average price in the PJM market?", "none")):
+            mod, why = engine.pick(q)
+            self.assertIsNone(mod, q)
+            self.assertEqual(why[0], kind, q)
+        self.assertIsNone(engine.pick("Is there any gas left?")[0])      # "any" holds "ny" but is not the word
+
+    def test_the_part_d_questions_go_to_their_modules(self):
+        for q, name in (("Is there more or less natural gas in storage than usual for this week?", "gas_storage_week"),
+                        ("In which state did oil output grow the most over twelve months?", "crude_states_growth"),
+                        ("How much nuclear capacity was offline on average in 2026?", "nuclear_outage_year"),
+                        ("How has the CARB auction price changed in a year?", "carb_allowance_price"),
+                        ("How much is being spent building data centers in the US?", "datacenter_construction_growth")):
+            mod, _ = engine.pick(q)
+            self.assertIsNotNone(mod, q)
+            self.assertEqual(mod.NAME, name, q)
+
     def test_a_question_no_module_knows_is_refused_with_what_is_held(self):
         card = engine.answer("What will hydrogen cost in Europe in 2030?", None, None, log=lambda *_: None)
         self.assertEqual(card["id"], "research_refusal")
@@ -67,6 +94,19 @@ class TheLicenseGuard(unittest.TestCase):
 class TheStoredAnswers(unittest.TestCase):
     def setUp(self):
         self.d = json.load(open(ANSWERS, encoding="utf-8"))
+
+    def test_each_card_says_what_it_answers_and_names_only_the_publishers_read(self):
+        # chain 825 (rows FV7, FV9 and FV11)
+        cards = {c["id"]: c for c in self.d["cards"] if not c.get("refusal")}
+        for c in cards.values():
+            self.assertTrue(c.get("answers"), c["id"])
+        flat = {t["table"]: t for t in cards["flat_load_spread_grids"]["table_lines"]}
+        self.assertEqual(flat["iso_hub_prices_history"]["publisher"], "CAISO; SPP")
+        self.assertIn("not read here", flat["iso_hub_prices_history"]["license"])
+        self.assertNotIn("ERCOT", {t["table"]: t for t in cards["curtailment_rise_grids"]["table_lines"]}["iso_curtailment_monthly"]["publisher"])
+        for k in ("premium_batteries_texas", "battery_half_revenue_texas"):
+            self.assertNotIn("hub average,", cards[k]["why"], k)
+            self.assertIn("bus average", cards[k]["why"] + cards[k]["footnote"], k)
 
     def test_ten_answers_and_two_refusals(self):
         cards = self.d["cards"]

@@ -37,12 +37,12 @@ import common  # noqa: E402
 MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curtailment_rise", "q_large_loads_texas", "q_flat_load_spread",
                                    "q_gas_storage", "q_crude_states", "q_nuclear_outages", "q_carb_allowance", "q_datacenter_construction")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
-# grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO)
-HELD = {"new york": "NYISO", "nyiso": "NYISO", "new england": "ISO-NE", "iso-ne": "ISO-NE", "isone": "ISO-NE", "miso": "MISO", "midcontinent": "MISO"}
+import engine_places as ep  # noqa: E402
+# grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
+# with the places a person types for them (chain 825, row FV8)
+HELD = ep.HELD
 # subjects the warehouse does not hold as an answerable measure today, named in a refusal when the question asks for them
-NOT_HELD = {"pjm": "PJM's prices are not in the price tables the ERW holds", "hydrogen": "no hydrogen price or volume series",
-            "europe": "the answer modules cover US grids only", "forecast": "the ERW answers from what was published, not forecasts",
-            "predict": "the ERW answers from what was published, not forecasts"}
+NOT_HELD = ep.NOT_HELD
 
 
 def load(name):
@@ -54,18 +54,29 @@ def words(q):
 
 
 def pick(question):
-    """(module or None, why): the module whose every MATCH group the question holds; the most groups wins."""
+    """(module or None, why): the module whose every MATCH group the question holds; the most groups wins. Chain 825
+    (the laptop's rows FV7 and FV8): a held grid's place, PJM's and the subjects not held are read first, before any
+    module, and a module is refused when the question names a place or a measure it does not cover."""
     w = words(question)
+    held = sorted({g for k, g in HELD.items() if f" {k} " in w})
+    if held:
+        return None, ("held", held)
+    nothing = sorted({v for k, v in NOT_HELD.items() if f" {k} " in w or (k.endswith("*") and f" {k[:-1]}" in w)})
+    if nothing:
+        return None, ("none", nothing)
     best, best_n = None, 0
     for name in MODULES:
         m = load(name)
         if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n:
             best, best_n = m, len(m.MATCH)
-    held = sorted({g for k, g in HELD.items() if f" {k} " in w or (" " in k and k in w)})
-    if held:
-        return None, ("held", held)
     if best is None:
-        return None, ("none", sorted({v for k, v in NOT_HELD.items() if f" {k}" in w}))
+        return None, ("none", [])
+    named = sorted({p for p in ep.PLACES_NAMED if f" {p} " in w} - set(best.PLACES))
+    if named:
+        return None, ("place", [best.ASKS, ", ".join(named)])
+    asked = sorted({m for m in ep.MEASURES if f" {m}" in w} - set(best.COVERS))
+    if asked:
+        return None, ("measure", [best.ASKS, ", ".join(asked)])
     return best, ("matched", [g[0] for g in best.MATCH])
 
 
@@ -75,6 +86,12 @@ def refusal(question, why, in_dir=None):
     if kind == "held":
         head = (f"The warehouse cannot answer this honestly: it names {', '.join(what)}, whose data the ERW holds only under a license it does not "
                 "have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.")
+    elif kind == "place":
+        head = (f"The warehouse cannot answer this as it is asked: it names {what[1]}, and the nearest answer it holds covers other places "
+                f"(\"{what[0]}\"). A card about another place would be right and still not the answer.")
+    elif kind == "measure":
+        head = (f"The warehouse cannot answer this as it is asked: it asks for {what[1]}, which the nearest answer it holds does not give "
+                f"(\"{what[0]}\").")
     else:
         head = "The warehouse holds no table that answers this question as it is asked."
         if what:
@@ -151,6 +168,17 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
         if why_:
             notes.append(why_)
     rows, meta = mod.compute(in_dir)
+    for x in meta["tables"]:      # chain 825 (the laptop's row FV11): the publishers read, the rows' own newest read day
+        reads = getattr(mod, "READS", {}).get(x["table"])
+        if reads:
+            x["publisher"] = "; ".join(reads)
+            held_ = sorted(common.held_publishers(x["table"]) - set(reads))
+            if held_:
+                x["license"] = (f"public for the rows read ({', '.join(reads)}); the table also holds {', '.join(held_)} under a license the ERW "
+                                "does not have, not read here")
+        rr = sorted(str(r.get("read"))[:10] for r in rows if r.get("table") == x["table"] and r.get("read"))
+        if rr:
+            x["read"] = rr[-1]
     n = mod.numbers(rows)
     words_ = mod.card(rows, meta, n)
     computed = common.now_iso()
@@ -167,6 +195,7 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             "footnote": ("Rows behind it: " + "; ".join(f"{x['table']} ({x['publisher']}; license {x['license']}; read {x['read']})" for x in lines)
                          + f". {len(rows)} rows in the CSV. " + "".join(f"Rows read: {x}. " for x in notes) + method_words(mod)).strip(),
             "csv_header": header, "csv_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), **words_,
+            "answers": mod.ASKS,      # chain 825 (row FV7): "This card answers", under "You asked"
             # the rows behind the number, each table with its publisher, license and read day, and the CSV itself, so
             # that the internal view shows the rows and offers the three files without a file on the deployed site
             "table_lines": lines, "rows": rows[:ROWS_SHOWN], "rows_count": len(rows), "csv_name": mod.CSV_NAME, "csv_text": text}

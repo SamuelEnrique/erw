@@ -8,7 +8,9 @@ import { useEffect, useState } from "react";
 import { ResearchAnswer, type ResearchCard } from "./ResearchAnswer";
 
 type Row = { id: string; status: string; note: string; card: ResearchCard | null };
-const WORDS: Record<string, string> = { queued: "queued: it waits for the data machine's worker", running: "running on the data machine", failed: "failed" };
+const WORDS: Record<string, string> = {
+  queued: "queued: the data machine's worker takes a question within about a minute, and this page looks every 15 seconds",
+  running: "running on the data machine", failed: "failed" };
 
 export function ResearchAsk() {
   const [question, setQuestion] = useState("");

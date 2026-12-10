@@ -15,6 +15,9 @@ NAME = "nuclear_outage_year"
 TITLE = "US NUCLEAR CAPACITY OUT OF SERVICE THIS YEAR"
 ASKS = "How much US nuclear capacity was out of service this year, on average and on the worst day?"
 MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off line", "down", "refuel")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = set()
+COVERS = set()
 TABLES = ["eia_nuclear_outages_daily"]
 ENTITY = "eia_nuclear_outages:US"
 CSV_NAME = "erw_2026_research_nuclear_outage_year.csv"

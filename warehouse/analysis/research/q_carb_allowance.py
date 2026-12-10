@@ -16,6 +16,9 @@ NAME = "carb_allowance_price"
 TITLE = "CALIFORNIA CARBON ALLOWANCE PRICE AT AUCTION"
 ASKS = "How did the price of a California carbon allowance move at auction over the last year?"
 MATCH = [("carbon", "allowance", "cap-and-trade", "cap and trade", "co2", " carb "), ("california", "carb", "auction")]
+# chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
+PLACES = {"california", "quebec"}
+COVERS = {"price", "cost", "pay"}
 TABLES = ["carb_auction_allowance_prices"]
 ENTITY = "carb:current_auction"
 CSV_NAME = "erw_2026_research_carb_allowance_price.csv"
