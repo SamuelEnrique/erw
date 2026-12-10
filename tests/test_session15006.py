@@ -182,7 +182,11 @@ class FW1To6AfterTax(unittest.TestCase):
     def test_fw4_irr_words(self):
         self.assertIn("export function irrWhy(fl: number[]): IrrWhy", self.fin)
         self.assertIn("if (!(fl[0] < 0)) return { kind: \"noequity\", rates: [] };", self.fin)
-        self.assertIn("more than one rate sets NPV to zero", self.fin)
+        self.assertIn("rates do (${w.rates.map(pct).join(\" and \")} percent), so no one IRR stands for it", self.fin)
+        # FW22: the value is what production shows ("none" or the number); "more than one" is never a value
+        for f in (self.sc, self.at):
+            self.assertNotIn('"more than one"', f)
+            self.assertNotIn(">more than one<", f)
         self.assertIn('r.irrWhy.kind === "several"', self.sc)
         self.assertIn('c.r.irrWhy.kind === "noequity"', self.sc)
 

@@ -339,7 +339,8 @@ export function irrWhy(fl: number[]): IrrWhy {
 /** The words for an IRR that is not one rate, or null when it is (FW4). */
 export function irrWords(w: IrrWhy, pct: (v: number) => string): string | null {
   if (w.kind === "noequity") return "no equity is paid in (the debt covers the whole capital cost), so there is no rate of return to equity";
-  if (w.kind === "several") return `more than one rate sets NPV to zero (${w.rates.map(pct).join(", ")} percent), so no one IRR stands for it`;
+  // FW22: the default scenario lands here (its last year pays out USD 1.10 per kW); the value stays "none", as before
+  if (w.kind === "several") return `no single rate from -99 to 1,000 percent sets NPV to zero: ${w.rates.length} rates do (${w.rates.map(pct).join(" and ")} percent), so no one IRR stands for it`;
   if (w.kind === "none") return "no single rate from -99 to 1,000 percent sets NPV to zero";
   return null;
 }

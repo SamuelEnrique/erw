@@ -198,7 +198,7 @@ export function AfterTax({ mw }: { mw: number }) {
               <div><dt className="text-muted">Debt</dt><dd>{money(r.debt)}</dd></div>
               <div><dt className="text-muted">Equity paid in</dt><dd>{money(r.equityIn)}</dd></div>
               <div><dt className="text-muted">NPV at {num(a.hurdle)} percent</dt><dd data-after-tax-npv={r.npv}>{money(r.npv)}; USD {num((r.npv * scale) / 1e6)} million</dd></div>
-              <div><dt className="text-muted">IRR to equity</dt><dd data-after-tax-irr={why?.kind}>{why && why.kind !== "one" ? (why.kind === "several" ? "more than one" : "none") : r.irr === null ? "none" : `${num(r.irr, 1)} percent`}</dd></div>
+              <div><dt className="text-muted">IRR to equity</dt><dd data-after-tax-irr={why?.kind}>{r.irr === null || why?.kind === "noequity" ? "none" : `${num(r.irr, 1)} percent`}</dd></div>
               <div><dt className="text-muted">Payback year</dt><dd>{r.payback === null ? "none in the life" : r.payback}</dd></div>
               <div><dt className="text-muted">Coverage, lowest and mean</dt><dd>{r.minDscr === null ? "no debt" : `${num(r.minDscr)}; ${num(r.avgDscr!)}`}</dd></div>
               <div><dt className="text-muted">Loss unused at the end</dt><dd>{money(r.nolLeft)}</dd></div>
@@ -209,7 +209,7 @@ export function AfterTax({ mw }: { mw: number }) {
             {page ? (
               <p className="mt-2 max-w-3xl text-sm" data-after-tax-beside="1">
                 Scenario {s.view.toUpperCase()} above, by the page&apos;s own conventions: NPV {money(page.npv)}; USD {num((page.npv * scale) / 1e6)} million,
-                IRR {page.irrWhy.kind === "one" && page.irr !== null ? `${num(page.irr, 1)} percent` : page.irrWhy.kind === "several" ? "more than one" : "none"}.
+                IRR {page.irr === null || page.irrWhy.kind === "noequity" ? "none" : `${num(page.irr, 1)} percent`}.
                 The page takes the scenario&apos;s own investment tax credit (none unless set above), five-year MACRS with no bonus allowance and no state tax;
                 this panel starts from a standalone project with the 100 percent bonus. At the page&apos;s defaults (no credit set above), with &quot;Claim the
                 credit&quot; off, &quot;a tax-paying owner&quot;, bonus depreciation 0 and a state rate of 0, the panel gives the page&apos;s figures to the cent
