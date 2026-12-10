@@ -843,6 +843,47 @@ def notes_block(offered, store):
             "press. Rank 1 is what a principal opens the report for. Where a line and a later passage differ on one fact, the line stands:\n" + lines)
 
 
+_OWN_PAGE = ("SEC filing", "agency or regulator", "grid operator", "company release")
+
+
+def told_by_its_maker(store, others, log=print):
+    """Chain 845 (both readers of datacenter try 4: a conditional commitment of up to USD 5 billion stood four times as
+    "loans" the administration "gave", from one press headline, while the nuclear niche's store held the Department of
+    Energy's own release of the day before): an event this store holds on the press alone, and that a store of another
+    niche in the same folder holds on a page of the agency, the operator or the company itself, is told as that page
+    tells it: its sentence, its date and its pages (this store's own pages kept after them). Returns how many changed."""
+    n = 0
+    for e in store.get("events") or []:
+        if any(primary_kind(s["url"], e.get("parties", "")) in _OWN_PAGE for s in e["sources"]):
+            continue
+        for other in others:
+            hit = next((o for o in other.get("events") or [] if o.get("kind") == e.get("kind") and same_event(e, o)
+                        and any(primary_kind(s["url"], o.get("parties", "")) in _OWN_PAGE for s in o["sources"])), None)
+            if not hit:
+                continue
+            log(f"  events: {e['date']} {e['what'][:70]!r} stands on the press alone; told as the {other.get('niche', 'other')} store's own-page event of {hit['date']}: {hit['what'][:90]!r}")
+            urls = {s["url"] for s in hit["sources"]}
+            e.update(what=hit["what"], date=hit["date"], parties=hit.get("parties", e.get("parties", "")),
+                     sources=list(hit["sources"]) + [s for s in e["sources"] if s["url"] not in urls])
+            n += 1
+            break
+    return n
+
+
+def sibling_stores(path):
+    """The other niches' stores kept in the folder of this one (read only)."""
+    out = []
+    folder = os.path.dirname(os.path.abspath(path))
+    for name in sorted(os.listdir(folder)):
+        full = os.path.join(folder, name)
+        if name.startswith("events_") and name.endswith(".json") and not name.endswith("_pages.json") and os.path.abspath(full) != os.path.abspath(path):
+            try:
+                out.append(load_store(full))
+            except Exception:      # noqa: BLE001  a sibling that cannot be read is not this run's fault
+                continue
+    return out
+
+
 def keep_first_rank(changed, offered, n=12, rounds=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that

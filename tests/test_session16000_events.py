@@ -257,6 +257,24 @@ class Stage(unittest.TestCase):
         self.assertIn("4.2 billion", EV.money_forms(b["what"]))
         self.assertIn("4.2b", EV.money_forms(b["what"]))
 
+    def test_an_event_on_the_press_alone_is_told_as_its_makers_page_tells_it(self):
+        press = {"date": "2026-10-28", "what": "The Trump administration gave Constellation Energy USD 5 billion in loans to expand nuclear generating capacity at eight power plants.",
+                 "kind": EV.KINDS[1], "rank": 1, "parties": "Department of Energy; Constellation Energy",
+                 "sources": [{"url": "https://techcrunch.com/2026/10/28/x", "title": "Constellation gets $5B", "passages": ["$5 billion in loans"]}]}
+        own = {"date": "2026-10-27", "what": "The Department of Energy announced a conditional loan commitment of up to USD 5 billion for uprates across Constellation Energy's plants.",
+               "kind": EV.KINDS[1], "rank": 1, "parties": "Department of Energy; Constellation Energy",
+               "sources": [{"url": "https://www.energy.gov/articles/a", "title": "Energy Department Announces $5 Billion Loan", "passages": ["conditional commitment of up to $5 billion"]}]}
+        store, said = {"niche": "datacenter", "events": [dict(press)]}, []
+        self.assertEqual(EV.told_by_its_maker(store, [{"niche": "nuclear", "events": [own]}], said.append), 1)
+        e = store["events"][0]
+        self.assertEqual((e["date"], e["what"]), (own["date"], own["what"]))
+        self.assertEqual([s["url"] for s in e["sources"]], ["https://www.energy.gov/articles/a", "https://techcrunch.com/2026/10/28/x"])
+        # an event already on its maker's page, and one no sibling holds, stay as they are
+        kept = {"niche": "datacenter", "events": [dict(own)]}
+        self.assertEqual(EV.told_by_its_maker(kept, [{"niche": "nuclear", "events": [dict(press)]}], said.append), 0)
+        alone = {"niche": "datacenter", "events": [dict(press)]}
+        self.assertEqual(EV.told_by_its_maker(alone, [{"niche": "storage", "events": []}], said.append), 0)
+
     def test_one_launch_told_by_the_agency_and_the_press(self):
         a = {"date": "2026-03-12", "what": "The Department of Energy launched the UPRISE Initiative, aiming for 2.5 GW by 2027 and 5 GW by 2029.", "kind": EV.KINDS[1],
              "rank": 1, "parties": "Department of Energy", "sources": [{"url": "https://www.energy.gov/a"}]}

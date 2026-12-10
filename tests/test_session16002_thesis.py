@@ -222,6 +222,15 @@ class ATitleSaysWhatItsSeriesShows(unittest.TestCase):
         got = R.title_direction("Approved uprates keep rising", self.COUNT, lambda *_: None, "trend 1 title")
         self.assertEqual(got, "Power uprates the NRC has approved in total did not change from 2021 to 2025")
 
+    def test_a_comparison_with_a_place_the_series_does_not_name(self):
+        s = {"title": "median months from interconnection request to operation, generation projects, ercot", "unit": "month", "freq": "P1Y",
+             "points": [["2023-01-01", 40.0], ["2024-01-01", 43.5], ["2025-01-01", 48.1]]}
+        got = R.title_direction("Texas power plants connect faster than the California ones", s, lambda *_: None, "trend 2 title")
+        self.assertNotIn("California", got)
+        self.assertTrue(got.endswith("rose in 2025"), got)
+        kept = "Median wait in ERCOT is longer than a decade ago"
+        self.assertEqual(R.title_direction(kept, s, lambda *_: None, "t"), kept)
+
     def test_a_highest_in_the_series_first_year(self):
         s = {"title": "reactors operating at the year's end", "unit": "count", "points": [["2007-01-01", 104], ["2015-01-01", 99], ["2025-01-01", 94]]}
         got = R.window_edge("The United States had 94 operating reactors at the end of 2025. The highest count was 104 in 2007.", s, lambda *_: None, "t")

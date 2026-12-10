@@ -1387,6 +1387,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     offered, block = [], ""
     if events_from:
         ev_store = ev.load_store(events_from)
+        ev.told_by_its_maker(ev_store, ev.sibling_stores(events_from), log)      # in this run's copy only: the store's file is not written
         offered = ev.register(r, ev_store, today)
         block = ev.notes_block(offered, ev_store)
         log(f"  the year's events: {len(offered)} of the store's {len(ev_store.get('events') or [])} offered (rank 1: {sum(1 for e in offered if e['rank'] == 1)}); "
@@ -1465,6 +1466,13 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # session 14500: two runs of 6 December wrote three trends no listed series measures, and the report drew two
         "Start from the list: first choose the five listed series that bear most directly on this niche (its own activity first, "
         "then what it serves or depends on), then write each trend about what its series measures and what the notes say of it. "
+        # chain 845 (both readers of datacenter try 4: three charts of power plants' queues, which the report's own scope
+        # called a neighbouring subject, while the list held the large loads' own series; readers of nuclear try 5: two
+        # of three trends measured the whole fleet)
+        "A series that counts the niche's own subject (for a niche about loads, the loads approved, energized or requested; "
+        "for a niche about uprates, the uprates) is named before any series of a neighbouring subject or of the whole fleet "
+        "or market, and a trend is written on a neighbouring series only when no listed series of the niche's own subject is "
+        "left without a trend. "
         "A trend that names no series id is deleted from the report, so every trend names one; when fewer than five listed series "
         "bear on the niche, write only as many trends as there are such series (three at least where the list allows). A trend's "
         "title says in plain words what is happening to its subject, and states no figure. No sentence of yours names a source "
@@ -2252,6 +2260,11 @@ def title_direction(title, s, log=None, where=""):
     # (whose rise was two new reactors), "stays at the top of all power sources" over a nuclear series alone. A title
     # that gives a cause or a comparison its series cannot show is written again from the series, as a wrong direction is
     reach = _REACH.search(title)
+    # chain 845 (both readers of datacenter try 4: "Texas power plants connect faster than the California ones" over a
+    # series of Texas alone): a comparison with a place the series' own title does not name is one it cannot show
+    other = re.search(r"\bthan (?:in |the |those (?:in|of) )?([A-Z][A-Za-z]{3,})", title)
+    if not reach and other and other.group(1).lower() not in clean(s.get("title", "")).lower():
+        reach = other
     if reach and log:
         log(f"    {where}: the title claims {reach.group(0)!r}, which its series cannot show")
     # chain 845 (both readers of nuclear try 5: "remains high" stood over the two lowest values of the eleven drawn): a

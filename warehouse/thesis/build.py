@@ -97,6 +97,10 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  # withdrawn listing where the SEC's Form RW exists; a job board's dashboard behind the fleet's capacity
                  # factor; a round aggregator beside the company's own release
                  "iposcoop.com", "plymouthcountyobserver.substack.com", "nukeworker.com", "pulse2.com", "nuclearintelligencebrief.com",
+                 # chain 845 (both readers of datacenter try 4): a definition on a leasing index's page, Berkeley Lab's
+                 # figures on two content sites, a pause relayed by a coin news site. The deal databases the same readers
+                 # faulted (dealroom.co and its like) stay readable and labeled: the ruling of 8 October 2026
+                 "gpuleaseindex.com", "cryptonews.net", "commercialbuildersandcontractors.com", "secondwatt.com",
                  "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
                  "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
                  "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
