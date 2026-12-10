@@ -71,7 +71,7 @@ Each with its count: `difference.md`, section 5.
 - **Ask's monthly ceiling.** The question tools stop at USD 30 of model spend a month and answer "with a plain message" until the month turns. December stood at USD 16.16 on 10 December, nearly all from evaluation runs of 4 to 6 December (one was USD 10.49 in a day). Two more runs of that size before Friday and Ask does not answer in the room. Read `/internal/ask` on Friday morning; no window should run the Ask evaluation before the meeting unless you say so.
 - **The new CO2 row.** It shows a figure only while its file covers the page's twelve months, and the daily run does not rebuild the file (FW8). Look at the row on Friday morning. (Corrected at 10:31 UTC: this cannot happen for ERCOT before Friday, because its months cannot roll; see "Friday's figures will not move under you" at the top. One thing can break Friday unattended, not two.)
 
-## All 30 rows, worst first for Friday (as of 10:35 UTC; none mended)
+## All 31 rows, worst first for Friday (as of 10:41 UTC; none mended)
 
 One line each; the detail is in the list under this one and in the two windows' files. "W1" is window 1, "W2" window 2.
 
@@ -113,7 +113,7 @@ One line each; the detail is in the list under this one and in the two windows' 
 27. **FW17 (W1). A published figure with no address in the new curtailment note.**
 28. **FV4 (W2), after 20 December. "Companies 0" and "PitchBook pending" on 55 of 70 runs** (a frozen file).
 
-That is 30 rows in 28 lines (lines 4 and 13 hold two each).
+That is 31 rows in 29 lines (line 0 was added at 10:38 UTC; lines 4 and 13 hold two rows each).
 
 ## The faults as they were found, with their detail
 
