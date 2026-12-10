@@ -27,6 +27,7 @@ Then three strangers get the sentence alone. One "no" kills it.
 - cut B Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_ig.mp4
 - cut A (one line across, 2019 to now), square and Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x.mp4 and https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_ig.mp4
 - desktop: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-11\diesel_gap\`
+- cut B as one picture of twelve frames: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_x_twelve.png
 
 **A second film, for West Texas**, one bar a year since 2015: the square passes the check; the Reels shape does not (27% of the frame empty, limit 25%) and is not offered. Square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4
 
@@ -66,7 +67,9 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 - **Cut A, one line across.** Diesel and gasoline since 2019 with the gap shaded, drawn at one speed over 7 seconds; the picture reaches its point only at the end. Square: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x.mp4 . Reels: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_ig.mp4
 - Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-11\diesel_gap\` (`diesel_gap_b_x.mp4`, `diesel_gap_b_ig.mp4`, `diesel_gap_x.mp4`, `diesel_gap_ig.mp4`, each with its `_thumb.png`).
 
-**A second film, West Texas.** One bar a year, 2015 to 2026, the days' worth of hours (January to November of each year) with the West hub at or below zero and Houston above. Square, passes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4 . Reels, fails the empty rule and is not offered: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_ig.mp4 . Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`. The bars show what the sentence alone does not: 2022 stood at 38 days too (37.8 against 38.4), and 2025 at 20.
+**Each square film as one picture of twelve frames**, one every 0.9 seconds, to judge a film without playing it: diesel cut B https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_b_x_twelve.png , diesel cut A https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-11/diesel_gap/diesel_gap_x_twelve.png , West Texas https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x_twelve.png , the map https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x_twelve.png .
+
+**A second film, West Texas.** One bar a year, 2015 to 2026, this year's and last year's first (38 days against 20, settled by 2.5 seconds), then the ten earlier years: the days' worth of hours (January to November of each year) with the West hub at or below zero and Houston above. Square, passes: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_x.mp4 . Reels, fails the empty rule and is not offered: https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-15/west_texas/west_texas_ig.mp4 . Desktop folder: `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-15\west_texas\`. The bars show what the sentence alone does not: 2022 stood at 38 days too (37.8 against 38.4), and 2025 at 20.
 
 **Proposed next posts.** Each line says what the readers did, so you can weigh it.
 
@@ -78,7 +81,7 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 | Tue 22 Dec | Thanksgiving moved the peak to late morning. Christmas does not: 7 or 8 pm in seven of eight years | Outsider only, the same pattern as your Thanksgiving post got as a control. The sequel to a post that worked |
 | Mon 28 Dec | **The map**: the US now against a year ago (three choices below) | A first cut of choice A is built as a map of tiles, one a state; both shapes pass the check. As a finding the map lost two readers of three |
 | First week of January | No coal unit retired in 2026; nine were still listed to close by 31 December | Both professionals stopped; the outsider did not. Wait for the year to end, and word it as of EIA's newest inventory |
-| First week of January | In 2026 Texas got most of its power from wind and sun in more than one hour of every four | Engineer and outsider stopped; the investor tripped on "the equivalent of 90 days". The one-in-four wording is untested, and the full year has to be counted first (2,162 of 8,016 hours to 30 November) |
+| First week of January | In 2026 Texas got most of its power from wind and sun in more than one hour of every four | Worded as "the equivalent of 90 days" (second round) the engineer and the outsider stopped and the investor could not say what it meant. Worded as "one hour out of every four" (third round) it did worse: only the engineer stopped. Neither wording passes. The full year has to be counted first (2,162 of 8,016 hours to 30 November) |
 
 **The map: three choices of what it measures, and my pick.** A first cut of the pick: square https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_x.mp4 , Reels https://github.com/SamuelEnrique/erw/blob/wip/c850-research-standard/docs/research/motion/posts/2026-12-28/state_prices/state_prices_ig.mp4 , desktop `C:\Users\Shared\Documents\erw-w3\docs\research\motion\posts\2026-12-28\state_prices\`.
 
@@ -86,7 +89,7 @@ Then three strangers get the sentence and nothing else. One "no" kills it.
 - B. How much electricity each grid area or state used, against a year ago (43 areas held cleanly, or 51 states; 34 of 43 areas grew, Nevada's and Arizona's largest utilities by 8%). All three readers said no to the sentence: weather is not removed, and "grid area" lost the outsider.
 - C. The new power plants switched on in each state this year, by kind (51 states; 72% of the capacity was solar and batteries). All three readers said no to the sentence, and the table gives one route only.
 
-**For your ruling** (each in full under "For Samuel's ruling"): 1, the kill rule, since it stops your proven posts; 2, the film's title is now the finding itself, against the house rule of a plain title; 3, which cut of the film; 4, whether the diesel post may say why; 6, whether the check may leave out the band of a Reels frame that the app covers.
+**For your ruling** (each in full under "For Samuel's ruling"): 1, the kill rule, since it stops your proven posts; 2, the film's title is now the finding itself, against the house rule of a plain title; 3, which cut of the film; 4, whether the diesel post may say why; 5, the words for West Texas; 6, whether the check may leave out the band of a Reels frame that the app covers; 7, the short-video checklist (no film passes all eight of its points) against the house rule of title and axes from frame 0.
 
 ## The rebuilt film
 
@@ -198,14 +201,16 @@ Not asked for; built because the second survivor had a chart idea the template's
 Three routes agree on 2022, 2025 and 2026 (the answering subagent's two and this session's awk); the other years stand on this session's awk and the script's own count, which is a second reading of the same rows in another language. 2026 is the highest of the twelve years, by a hair over 2022: "a return to 2022, twice last year" is the honest reading, and the film's bars say it.
 
 ```
-PASS west_texas_x.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 18%
-FAIL west_texas_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 27%  front load 13%
+PASS west_texas_x.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 27%
+FAIL west_texas_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 27%  front load 18%
      empty: 27% of the final frame is empty (limit 25%)
 ```
 
-With the bottom tenth of the Reels frame left out (`--safe-bottom 0.1`, the band the app's caption covers) the same film reads 19% empty and passes. As the rule is written it fails, and it is not offered for Reels (ruling 6).
+With the bottom tenth of the Reels frame left out (`--safe-bottom 0.1`, the band the app's caption covers) the same film reads 19% empty and passes. As the rule is written it fails, and it is not offered for Reels (ruling 6). One mend was tried and dropped: taller bars (the axis ending at 41 and not 45) brought the measure to the limit and put the 2022 bar under the large number, which is worse to read than a frame with room in it.
 
-Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title says the finding, a large "3 days" stands beside "of hours when West Texas power cost nothing or less, and Houston's did not" and "January to November 2015", and the axis (0 to 40, the years 2015 to 2026 with 2026 in red) holds one low bar. Then a bar rises every six tenths of a second with its figure above it and the large number follows: 6, 14 (0.9 s), 18 (1.8 s), 12 (2.7 s), 23, 22 (3.6 s), 38 for 2022 (4.5 s), 24, 31 (5.4 s), 20 (6.3 s). At 7.2 the last bar is up, in red, marked "38 days", and the large number is red too. At 8.1 the source fades in; 9.0 and 9.9 hold. What a stranger may miss: that "days" means days' worth of hours and not calendar days (the words beside the number say it, in small type), and why Houston "still paid".
+The point goes first, as the standard asks of a finding about now. The first cut raised the bars from 2015 on and reached this year at 7 seconds; it was rebuilt the same evening so that last year's bar and this year's rise first and the ten earlier years fill in after.
+
+Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title says the finding, the axis (0 to 40, the years 2015 to 2026 with 2026 in red) holds one bar rising at 2025, and a large figure counts up beside "of hours when West Texas power cost nothing or less, and Houston's did not" and "January to November 2025": 6 days. At 0.9 it reads 18 days and the 2025 bar is nearly up, marked 20. At 1.8 a red bar rises beside it at 2026 and the figure, now red, reads 29 days. At 2.7 the red bar stands at "38 days" beside last year's 20, the figure has settled on 38 days, and the first early bar starts at the left. From there a bar rises every 0.45 seconds with its figure above it: 3, 6 (3.6 s), 14, 18 (4.5 s), 12, 23 (5.4 s), 22, 38 for 2022 (6.3 s), 24, 31. At 7.2 all twelve stand. At 8.1 the source fades in; 9.0 and 9.9 hold. What a stranger may miss: that "days" means days' worth of hours and not calendar days (the words beside the number say it, in small type), why Houston "still paid", and that 2022 was as high (the grey bar marked 38 arrives at 6.3 s and nothing points at it).
 
 ## A first cut of the map
 
@@ -224,6 +229,28 @@ PASS state_prices_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 24%  front load 20
 Twelve frames of the square film, one every 0.9 seconds: at 0.0 the title ("Household electricity costs more than a year ago in 48 of 50 states"), every state's empty tile with its two letters, both keys, and the first tile filling blue: "-9.0% Connecticut", over "what households pay for electricity: the 12 months to September 2026 against the 12 months before". At 0.9 the large figure is already red, "+3.2% Florida", and eight tiles are filled, pale. At 1.8 "+4.3% California"; 2.7 "+5.4% South Carolina"; 3.6 "+6.1% Kentucky", half the map filled; 4.5 "+7.8% Mississippi"; 5.4 "+10.1% Maine", the tiles now dark; 6.3 "+11.4% Virginia". At 7.2 every tile is filled, the figure reads "+6.0% United States" and "Washington DC rose most: +18.4%" stands beside its tile. At 8.1 the source fades in; 9.0 and 9.9 hold.
 
 What a stranger may miss, and what is not right: the readers' verdict stands (the investor: "fifty numbers on a phone map are unreadable"; the figures in the tiles are small on a phone, the colour carries it); the two blue tiles are filled in the first quarter second, so the two states that fell are seen only as blue squares afterwards; the prices are not adjusted for inflation, which the engineer asked for and the source line says; a plain mean of months, where the answer to Q24 led with a sales-weighted one (Connecticut -9.2% there, -9.0% here; the weighted figure cannot be made for Colorado and New Mexico, which have no 2026 sales rows).
+
+## The first three seconds, against the short-video checklist
+
+The film check measures stillness and emptiness. It does not ask whether anyone stays past three seconds. A checklist for that is installed on this machine as a skill (`virality`, by Ootto, https://github.com/Ootto-AI/claude-virality-skill , MIT licence): eight points a hook must pass, drawn by its author from one Instagram account about another subject, with a voice. It is a hypothesis for the ERW and not a measurement of the ERW's readers. The three films were held against it at 0, 0.5, 1, 2 and 3 seconds (square diesel cut B, square West Texas, Reels map).
+
+| Point of the checklist | Diesel, cut B | West Texas | The map |
+|---|---|---|---|
+| 1. Frame 0 is already moving | yes: the line and the figure move from the first frame | yes: the first bar is rising | yes: the first tile is filling |
+| 2. Frame 0 shows something known at once | in part: the words "diesel", "gasoline" and a dollar figure; no pump, no sign | no: a title and an axis with one bar | yes: the states by their letters |
+| 3. The largest element is 40% of the frame and moves | no: the moving figure is about a twentieth of the frame, the moving chart a fifth by 3 s | no: two bars at the right edge by 3 s | nearest: the grid is over half the frame and a tile changes every 0.14 s |
+| 4. Something a viewer cannot ignore before 3 s | nearly: the figure runs from $0.70 through $1.97 and settles on $1.82 at 3.5 s, half a second late | yes, since the rebuild: the figure counts to 38 days and turns red by 2.5 s, the red bar twice the height of last year's (as first built: 23 at 3 s, the tall bars at 4.5 and 7 s) | in part: a blue "-9.0%" at frame 0; the dark tiles arrive after 5 s |
+| 5. The claim lands at 1.2 to 1.6 s, word by word, never at 0 | no: the claim is the title, whole, at frame 0 | no, the same | no, the same |
+| 6. A spoken word within half a second | no voice | no voice | no voice |
+| 7. Works without sound | yes | yes | yes |
+| 8. About the viewer's own thing | in part: a driver's or a shipper's cost, without "you" | no: a place | yes: the viewer's state |
+
+What follows from it, said plainly:
+
+- No film passes all eight, and the checklist says a hook that does not pass all eight is rewritten. Points 5 and 6 fail by decision and not by accident: the owner's film rule puts the title and the axes on screen from frame 0, and the films are silent. The two rules cannot both hold (ruling 7).
+- The checklist's list of what failed on that account includes "small red serif on a beige blur" and "small, low-contrast text". The ERW's films are a serif title on a pale ground with one red. The title here is large and dark, and the comparison is not like for like; it is still the nearest thing to a warning in the list, and the brand is the owner's (`docs/brand.md`).
+- The one change that would matter most for each, by the checklist's own method. Diesel: the figure itself as the picture for the first three seconds, a third of the frame, running from 73 cents to $1.82 and stopping by 1.5 s, the chart after. West Texas: the point first, this year's bar against last year's in the first three seconds (38 days against 20), the ten earlier years after; this one lies inside the house rule and was built (the film above). The map: the darkest tiles first, so that the frame is full of colour by 3 s and the two blue states close the film as the surprise.
+- The changes for diesel and for the map were not built. Each is a new cut to check and to read frame by frame, and the diesel one goes against "title and axes from frame 0" in part. They are candidates for an overnight run if ruling 7 allows them.
 
 ## Last night's fourteen films through the check
 
@@ -352,8 +379,9 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 3. **Which cut of the film.** Cut A runs one line at one speed from frame 0 to 7 seconds, and its point is in its last half second. Cut B answers that with two charts: the last twelve months by 3.5 seconds, then the whole record under it as the gentle motion. B is this session's pick. A is simpler to read at a glance and shows both prices; B shows only the gap, and its lower chart is thin in the square.
 4. **Why diesel.** Two of three readers asked why. The warehouse holds the prices and not the cause. A sentence on the cause needs a source of its own (EIA's weekly commentary is the place to look), read by a person or a later session, with its address and date. Until then the post says what the chart says.
 5. **The words for West Texas.** "Wholesale market" lost half the outsider, and the one mend tried did worse (third round). The sentence stands as first worded. If you want it plainer, the next wording to test keeps "free or below zero" and adds only who is paid that price, without "had to pay".
-
 6. **Reels and the app's band.** A Reels frame leaves its bottom tenth clear for the app's caption, so the quarter that may be empty is in effect a sixth of what is left. The two diesel films pass on the whole frame. The West Texas film fails at 27% and would pass at 19% with the band left out. The check has the option (`--safe-bottom`) and prints both figures; whether a film may be offered on it is yours to say. Until then the whole frame is judged.
+
+7. **The short-video checklist against the house film rule.** The checklist asks that the claim build word by word at 1.2 to 1.6 seconds and never stand at frame 0, that the largest moving thing fill 40% of the frame, and that a voice start within half a second. The house rule asks for the title and the axes from frame 0, and the films are silent. Three choices: the house rule stands and the checklist is advice for the picture under the title only; or one trial cut per film with the figure as the opening picture and the title arriving with it; or a spoken line. "The first three seconds" above has what each film does today.
 
 ## What was not done, and what to be careful with
 
@@ -377,8 +405,11 @@ Three mended wordings went to three more readers (F1 to F3, in full further down
 | 3: this page and the standard's notes (3c4c52f21, 20:33 UTC; deployment created 20:36:46) | `c850-page-before`, 20:31 UTC | `c850-page-after2`, 20:41 UTC (a first one at 20:37 was too soon after the deployment began and was retaken) | 0 on 29 pages |
 | 4: the page with the second cut and the third round (395e2337c, 20:49 UTC; deployment created 20:53:08) | `c850-p4-before`, 20:48 UTC | `c850-p4-after2`, 20:57 UTC (a first one at 20:53 was too soon and was retaken) | 0 on 29 pages |
 | 5: the page with the West Texas film (9bef33b20, 20:59 UTC; deployment recorded, as a success, 21:03:48) | `c850-p5-before`, 20:59 UTC | `c850-p5-after`, 21:06 UTC | 0 on 29 pages |
+| 6: the page with the first cut of the map (e5397dafc, 21:10 UTC; deployment recorded 21:14:37) | `c850-p6-before`, 21:10 UTC | `c850-p6-after`, 21:14:50 UTC | 0 on 29 pages |
 
 The comparison for the newest push of this page is in the last commit message of `wip/c850-research-standard`: a page cannot hold the result of its own push.
+
+The push that carries this version of the page cannot list its own comparison: it is in the newest commit message of the branch `wip/c850-research-standard`.
 
 ## The questions, written before any table was opened
 

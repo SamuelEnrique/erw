@@ -5,6 +5,7 @@
  "title": "For 38 days' worth of hours this year, West Texas power was free or below zero while Houston still paid",
  "titleLines": 3,
  "source": "Source: ERCOT real-time prices (NP6-785-ER), via ERW (ercot_all_hub_prices_history). Hours of 1 Jan to 30 Nov with the West hub at or below $0 and the Houston hub above $0.",
+ "lead": 2,
  "yMax": 45,
  "yTicks": [
   {

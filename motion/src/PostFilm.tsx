@@ -49,6 +49,7 @@ export type PanelSpec = {
 export type FilmSpec = {
   id: string; kind: "run" | "bars" | "two" | "tiles"; width: number; height: number; frames: number;
   // tiles: a map of the states as a grid of tiles, filled in the order given (lowest value first), one at a constant pace
+  lead?: number;   // bars: this many of the last rows rise first
   tiles?: { code: string; name: string; col: number; row: number; value: number; display: string }[];
   cols?: number; rowsN?: number; tileMax?: number; summary?: { display: string; name: string }; legend?: { fall: string; rise: string };
   panels?: PanelSpec[]; split?: number; tickerIn?: boolean;
@@ -227,17 +228,21 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const slot = (x1 - x0) / n, bw = slot * (inside ? 0.84 : 0.78);
   const Y = (v: number) => g.axisY - (v / spec.yMax!) * (g.axisY - top);
   // the sweep: bar k rises during its own slot of time; a constant pace across the film
-  const pos = interpolate(f, [0, HEAD_END], [0.6, n], cl);
-  const cur = Math.min(n - 1, Math.floor(pos));
-  const rise = (k: number) => Math.max(0, Math.min(1, pos - k));
-  const shown = rows[cur].value * (cur === n - 1 ? rise(cur) : 1);
+  // lead: the newest rows rise first (the point, by 2.5 s), then the earlier rows fill in from the left under a figure that has settled
+  const lead = spec.lead ?? 0, LEAD_END = 75;
+  const posL = interpolate(f, [0, LEAD_END], [0.3, lead], cl);
+  const pos = lead ? interpolate(f, [LEAD_END, HEAD_END], [0, n - lead], cl) : interpolate(f, [0, HEAD_END], [0.6, n], cl);
+  const rise = (k: number) => (lead && k >= n - lead ? Math.max(0, Math.min(1, posL - (k - (n - lead)))) : Math.max(0, Math.min(1, pos - k)));
+  const cur = lead ? (f < LEAD_END ? Math.min(n - 1, n - lead + Math.floor(posL)) : n - 1) : Math.min(n - 1, Math.floor(pos));
+  const base = lead && cur > n - lead ? rows[cur - 1].value : 0;
+  const shown = lead ? base + (rows[cur].value - base) * rise(cur) : rows[cur].value * (cur === n - 1 ? rise(cur) : 1);
   const endO = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
   // the figure, its words and the row it belongs to: above the plot, or (tall frames) in the plot's free upper left corner
   const tickerBlock = (
     <div style={inside
       ? { position: "absolute", left: x0 + 60 * g.K, top: top + 4 * g.K, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 12 * g.K, textShadow: HALO }
       : { position: "absolute", left: g.L, top: g.tickerTop, height: g.tickerH, right: g.L, display: "flex", alignItems: "center", gap: 26 * g.K }}>
-      <span style={{ ...num((inside ? 112 : 96) * g.K, rows[cur].tone === "cardinal" ? P.cardinal : P.ink), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(cur === n - 1 ? shown : rows[cur].value, tk.decimals)}{tk.suffix}</span>
+      <span style={{ ...num((inside ? 112 : 96) * g.K, rows[cur].tone === "cardinal" ? P.cardinal : P.ink), lineHeight: 1, letterSpacing: -2 }}>{tk.prefix}{fmt(lead || cur === n - 1 ? shown : rows[cur].value, tk.decimals)}{tk.suffix}</span>
       <span style={{ display: "flex", flexDirection: "column", gap: 4 }}>
         <span style={{ fontSize: (inside ? 33 : 30) * g.K, fontWeight: 500, lineHeight: 1.15, color: P.ink, whiteSpace: "pre-line" }}>{tk.words}</span>
         <span style={{ ...num((inside ? 30 : 27) * g.K, P.captions), lineHeight: 1.2 }}>{rows[cur].name ?? rows[cur].label}</span>

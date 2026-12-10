@@ -79,6 +79,7 @@ def main():
         "title": "For %.0f days' worth of hours this year, West Texas power was free or below zero while Houston still paid" % days[2026],
         "titleLines": 3,
         "source": "Source: ERCOT real-time prices (NP6-785-ER), via ERW (ercot_all_hub_prices_history). Hours of 1 Jan to 30 Nov with the West hub at or below $0 and the Houston hub above $0.",
+        "lead": 2,
         "yMax": 45, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "30"}, {"v": 40, "label": "40"}],
         "ticker": {"prefix": "", "decimals": 0, "suffix": " days", "series": 0,
                    "words": "of hours when West Texas power cost\nnothing or less, and Houston's did not"},
