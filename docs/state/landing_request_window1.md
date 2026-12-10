@@ -262,3 +262,13 @@ Found by the laptop while checking its own new advice for Friday ("West avoids a
 ### On FW21, so that it is read fairly (chain 830, 10 December 2026, 10:57 UTC)
 
 The day-end rule is what the laptop's own row FW16 asked for, and window 1's mend does exactly what was asked, with its tests and a replication that a second hand reproduces. FW21 is not a fault in that mend. It is the laptop finding where its own request reaches further than it saw: at the hub average the rule moves the figure by 5 percent, and at `HB_WEST` by a factor of four. The question FW21 leaves is one about the model (why a day at West ends with a tenth of the charge still stored), and it was there before either row.
+
+### FW21, three days read by the hour: what leans which way (chain 830, 10 December 2026, 10:58 UTC)
+
+So that window 1 starts from more than a question. From the branch's hour-by-hour CSV (the tab's default battery: hub average, 4 hours), the three days of the year with the most energy left at their end, 2026-04-28, 2026-02-24 and 2026-05-19:
+
+- **28 April** (3.16 MWh per MW left; no negative hour that day): the battery charges 4.31 MWh before dawn, discharges 2.00 in the morning, charges 1.83 more by late morning, and then discharges only 0.56 all evening. It holds its charge through the evening peak. That is what a battery does when it is paid more to stand ready than to sell: energy held to back a reserve.
+- **24 February** (1.16 left; nine negative hours): it discharges 3.709 MWh, which is the day's whole cycle limit, and has charged 5.48. The extra could not be sold that day under the limit.
+- **19 May** (0.58 left; no negative hour): again 3.709 MWh discharged, the limit, and 4.89 charged.
+
+**What this leans toward.** If the energy left is held for a reserve, or is charge the cycle limit kept from being sold, a real battery would still hold it the next morning and would not buy it again, and the day-end rule is then the fair treatment and the larger figures (2,473 t and 791 t) the nearer ones. Under the rule West's charge is at about 264 kg per MWh and Houston's at about 277, and West's discharge at about 344 against Houston's 334 (the file's tons over its MWh): a hub whose price follows wind and sun more closely gives a price-following battery cleaner hours to charge in, which is a reason one could say aloud. Three days at another hub and another duration are not West's year, so the laptop still writes "the direction, not the size" for Friday. What would settle it is item (1) of the row: West's days with energy left, with the reserve the battery held in the last hours.
