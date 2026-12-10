@@ -734,6 +734,8 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         if "x_projected" in part.columns:
             part = part[part["x_projected"].astype(str).str.lower() != "projected"]
         if entry.get("unit") and "unit" in df.columns:
+            if entry["unit"] == "percent" and not (part["unit"] == "percent").any():      # a saved run's series, shown in percent from the table's ratio
+                entry = dict(entry, unit="ratio")
             part = part[part["unit"] == entry["unit"]]
         pts = sorted((r["ts_utc"][:10], _num(r["value"])) for _, r in part.iterrows())
         if entry["table"] in FULL_YEARS_ONLY and pts and pts[-1][0][:4] == now[:4]:
@@ -825,8 +827,19 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         pts = thin_ends(pts, counts, log, entry["id"])
         if len(pts) < 3:
             raise RuntimeError(f"{len(pts)} values counting {MIN_COUNT} or more: too few to draw")
-    return {"id": entry["id"], "source": src, "title": entry["title"], "unit": entry.get("unit") or "", "freq": entry["freq"], "url": redact(url),
+    unit = entry.get("unit") or ""
+    pts, unit, note = ratio_as_percent(pts, unit, note)
+    return {"id": entry["id"], "source": src, "title": entry["title"], "unit": unit, "freq": entry["freq"], "url": redact(url),
             "retrieved": retrieved, "points": pts, "cut": cut, "note": note}
+
+
+def ratio_as_percent(pts, unit, note=""):
+    """A series its table keeps as a ratio between 0 and 1 (a capacity factor of 0.911) is handed on in percent (91.1):
+    the same figure as its publisher prints it. Chain 845: both readers of the nuclear report of 10 December met
+    "0.911" beside the publisher's own "91%". Any other series is returned as it came."""
+    if (unit or "").strip().lower() != "ratio" or not pts or not all(isinstance(v, (int, float)) and 0 <= v <= 1 for _p, v in pts):
+        return pts, unit, note
+    return [[p, round(v * 100, 4)] for p, v in pts], "percent", (note + "; " if note else "") + "the table's ratio shown as percent"
 
 
 def parse_fredgraph(body, sid):

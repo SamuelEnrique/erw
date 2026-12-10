@@ -143,6 +143,18 @@ class ASubsidiaryWithANoteOfItsOwn(unittest.TestCase):
             self.assertFalse(R.operating_utility(name), name)
 
 
+class ARatioIsShownAsItsPublisherPrintsIt(unittest.TestCase):
+    def test_a_capacity_factor_in_percent(self):
+        pts, unit, note = R.sr.ratio_as_percent([["2024-01-01", 0.908], ["2025-01-01", 0.911]], "ratio", "ERW table")
+        self.assertEqual(pts, [["2024-01-01", 90.8], ["2025-01-01", 91.1]])
+        self.assertEqual(unit, "percent")
+        self.assertIn("ratio shown as percent", note)
+
+    def test_any_other_series_is_untouched(self):
+        for pts, unit in (([["2024", 0.5], ["2025", 1.4]], "ratio"), ([["2024", 0.5], ["2025", 0.6]], "MW"), ([["2024", 0.5], ["2025", None]], "ratio"), ([], "ratio")):
+            self.assertEqual(R.sr.ratio_as_percent(pts, unit, "n"), (pts, unit, "n"))
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "
