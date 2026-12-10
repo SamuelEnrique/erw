@@ -778,7 +778,21 @@ def actor_of(what, parties):
     names = [p.strip() for p in str(parties or "").split(";") if p.strip()]
     low = what.lower()
     first = sorted((low.find(n.lower()), n) for n in names if n.lower() in low)
-    return first[0][1] if first else (names[0] if names else "")
+    return first[0][1] if first else (names[0] if names else opens_with(what))
+
+
+_NAME_WORD = r"(?:[A-Z][\w.&'-]*|of|for|the|and|on)"
+
+
+def opens_with(what):
+    """The name a sentence opens with ("The Public Utility Commission of Texas approved ..." gives "Public Utility
+    Commission of Texas"; "ERCOT transmitted ..." gives "ERCOT"), else "". Datacenter run 51e9b8 listed four of the
+    year's orders under Policy with no agency before the colon, their stored events naming no parties."""
+    m = re.match(rf"(?:The |A |An )?([A-Z][\w.&'-]*(?: {_NAME_WORD})*)", str(what or ""))
+    if not m:
+        return ""
+    name = re.sub(r"(?: (?:of|for|the|and|on))+$", "", m.group(1)).strip()
+    return name if len(name) >= 3 else ""
 
 
 def register(r, store, today=None):

@@ -2457,6 +2457,16 @@ def long_span_lead(said, s, log, where):
     return " ".join([new] + sents[1:]).strip() if new else " ".join(sents[1:]).strip()
 
 
+def same_action(action, date, actor):
+    """An action the Policy section lists already, for an event of the year: the same whole day, and the same body by its
+    name, by its initials (PUCT for the Public Utility Commission of Texas) or by a name its title opens with."""
+    if len(str(date)) != 10 or action.get("date") != date or not actor:
+        return False
+    initials = lambda s: "".join(w[0] for w in re.findall(r"[A-Z][\w.&'-]*", s))      # noqa: E731
+    names = {clean(action.get("agency") or ""), ev.opens_with(action.get("title") or "")} - {""}
+    return any(n.lower() == actor.lower() or n == initials(actor) or initials(n) == actor or n.lower() in actor.lower() or actor.lower() in n.lower() for n in names)
+
+
 def round_row(name, got, sources):
     """A Capital row from a company's confirmed latest round ("Series A, USD 33 million, February 2026, led by
     Playground Global"): its name, its amount, its month and its lead investors as the round's own words give them.
@@ -3266,8 +3276,14 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not hit or (re.search(r"USD|\$", e["text"]["text"]) and any(re.search(rf"\b{re.escape(w)}\b", e["text"]["text"]) for w in heads_)):
             continue      # money to a company the Capital table names is a Capital row, not policy
         page = next((by_src[i] for i in hit["ids"] if i in by_src and i in ids_), None)
+        actor = hit.get("actor") or ev.opens_with(e["text"]["text"])
+        if page and any(same_action(a, e["date"], actor) for a in policy["actions"]):
+            # datacenter run 51e9b8: the Texas commission's approval of 18 June stood twice, once from the policy monitor
+            # and once from the year's list
+            log(f"    policy: the year's event of {e['date']} is an action the section already lists that day by {actor}; not listed again")
+            continue
         if page and not any(a.get("url") == page["url"] for a in policy["actions"]):
-            policy["actions"].append({"date": e["date"], "agency": hit.get("actor") or "", "title": e["text"]["text"], "why": "", "url": page["url"], "read": ""})
+            policy["actions"].append({"date": e["date"], "agency": actor, "title": e["text"]["text"], "why": "", "url": page["url"], "read": ""})
             log(f"    policy: the year's event of {e['date']} ({hit['kind']}) is listed under Policy with its page: {e['text']['text'][:90]!r}")
     if isinstance(timing["text"], dict) and timing["text"].get("text") and re.search(r"\d", timing["text"]["text"]) \
             and not any(tb.established((by_src.get(i) or {}).get("url")) for i in timing["text"].get("sources") or []):

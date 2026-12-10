@@ -185,6 +185,25 @@ class ARoundTheCompaniesTableHoldsIsACapitalRow(unittest.TestCase):
         self.assertEqual(R.capital_lead(same, rounds, lambda *_: None), same)
 
 
+class AnOrderOfTheYearUnderPolicyOnce(unittest.TestCase):
+    def test_the_body_a_sentence_opens_with(self):
+        self.assertEqual(R.ev.opens_with("The Public Utility Commission of Texas approved rules for the state's grid operator."), "Public Utility Commission of Texas")
+        self.assertEqual(R.ev.opens_with("ERCOT transmitted conditional classifications for each large load."), "ERCOT")
+        self.assertEqual(R.ev.opens_with("The Federal Energy Regulatory Commission found that the rules appeared to be inadequate."), "Federal Energy Regulatory Commission")
+        self.assertEqual(R.ev.opens_with("in June the rules changed"), "")
+        self.assertEqual(R.ev.actor_of("ERCOT transmitted conditional classifications.", ""), "ERCOT")
+        self.assertEqual(R.ev.actor_of("The NRC approved the request of Holtec.", "Holtec; NRC"), "NRC")
+
+    def test_the_same_day_and_the_same_body_is_one_action(self):
+        a = {"date": "2026-06-18", "agency": "PUCT", "title": "PUCT Approves New ERCOT Process to Manage Electricity Requests from Data Centers, Large Power Users"}
+        self.assertTrue(R.same_action(a, "2026-06-18", "Public Utility Commission of Texas"))
+        self.assertFalse(R.same_action(a, "2026-06-18", "Federal Energy Regulatory Commission"))
+        self.assertFalse(R.same_action(a, "2026-06", "Public Utility Commission of Texas"))
+        self.assertFalse(R.same_action(a, "2026-09-24", "Public Utility Commission of Texas"))
+        b = {"date": "2026-12-03", "agency": "Nuclear Regulatory Commission", "title": "A final rule took effect."}
+        self.assertTrue(R.same_action(b, "2026-12-03", "NRC"))
+
+
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):
         fact = {"text": "The companies are fleet owners planning uprates (Gone Power, Vistra and Southern Company), restart owners and operators "
