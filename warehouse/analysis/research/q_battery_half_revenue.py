@@ -99,7 +99,8 @@ def card(rows, meta, n):
            f"of that half, and the hour starting {n['half_top_hour_start']:02d}:00 local was the most common ({fmt(n['half_top_hour_count'], 0)} of the hours). "
            "Charging cost, losses and ancillary services are not counted; the dispatch is the plain one the note states.")
     # the chart: the running share of the year's discharge revenue against the hours counted, dearest first
-    step = max(1, len(rows) // 120)
+    # chain 840 (row BW1): a dozen ranks, so the frozen card labels its bottom axis without the labels touching
+    step = max(1, len(rows) // 12)
     pts = [r for r in rows if r["rank"] % step == 0 or r["rank"] in (1, n["half_hours"], len(rows))]
     chart = {"kind": "lines", "x": [str(r["rank"]) for r in pts], "x_label": "Discharge hours counted, dearest first",
              "series": [{"name": "Share of the year's discharge revenue, %", "type": "line", "unit": "%", "values": [round(r["running_share_pct"], 2) for r in pts]}],

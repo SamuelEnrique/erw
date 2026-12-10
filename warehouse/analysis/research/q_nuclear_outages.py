@@ -71,7 +71,9 @@ def card(rows, meta, n):
            f"{n['this_worst_day']} at {fmt(n['this_worst_mw'], 0)} MW ({fmt(n['this_worst_share_pct'], 1)}%), against {n['prior_worst_day']} at "
            f"{fmt(n['prior_worst_mw'], 0)} MW. Refuelling outages come mostly in spring and autumn.")
     days = [r["day"][5:] for r in rows if r["year"] == n["this_year"]]
-    chart = {"kind": "bars_free", "x": days, "x_label": "Day of the year (month-day)",
+    # chain 840 (row BW1): every third week and the worst day, so the frozen card labels its axis without the labels touching
+    days = sorted(set(days[::21]) | {str(n["this_worst_day"])[5:], days[-1]}) if days else days
+    chart = {"kind": "bars_free", "x": days, "x_label": "Day of the year (month-day): every third week and the worst day",
              "series": [{"name": f"Nuclear capacity in outage, {y}, MW", "type": "line", "unit": "MW",
                          "values": [next((r["outage_mw"] for r in rows if r["year"] == y and r["day"][5:] == d_), None) for d_ in days]}
                         for y in (n["prior_year"], n["this_year"])],
