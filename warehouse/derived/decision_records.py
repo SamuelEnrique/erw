@@ -60,7 +60,7 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
     tz = pb.TZ["ercot"]
     dur = BATTERY["dur"]
     z = lambda: {mo: 0.0 for mo in months_window}  # noqa: E731
-    rev, days, dc, kg_d, kg_c, out_days = z(), z(), z(), z(), z(), []
+    rev, days, dc, kg_d, kg_c, out_days, by_day = z(), z(), z(), z(), z(), [], {}
     a = pd.Timestamp(months_window[0] + "-01")
     b = pd.Timestamp(months_window[-1] + "-01") + pd.offsets.MonthBegin(1) - pd.Timedelta(days=1)
     for ts in pd.date_range(a, b, freq="D"):
@@ -86,8 +86,13 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
             continue
         i0 = np.where(np.isnan(inten), 0.0, inten)
         dc[mo] += 1
-        kg_d[mo] += float(dis @ i0)
-        kg_c[mo] += float(ch @ i0)
+        kd, kc, left, kl = bc.day_kg(ch, dis, i0, bs.RTE)
+        kg_d[mo] += kd
+        kg_c[mo] += kc - kl
+        # session 15005 (the laptop's row FW10): each held day's own figures, so that the record sums both options over
+        # the days held at both: [kg discharged, kg charged and used, MWh charged, MWh discharged, MWh left at the day's end,
+        # kg of the charge left at the day's end] (the last for row FW21: the tons with that charge counted, beside)
+        by_day[day] = [kd, kc - kl, float(ch.sum()), float(dis.sum()), left, kl]
     if check is not None:
         bad = [f"{mo}: {rev[mo]:.4f} here, {check[mo]['revenue_total_usd_per_mw']} in {bs.NAME}" for mo in months_window
                if abs(rev[mo] - check[mo]["revenue_total_usd_per_mw"]) > TOL or days[mo] != check[mo]["days_held"]]
@@ -97,7 +102,34 @@ def battery_at(hub, energy, reserve, months_window, ci, check=None):
     return dict(hub=hub, months=months_window, days=[int(days[mo]) for mo in months_window], revenue_usd_per_mw=r4(rev),
                 revenue_usd_per_mw_year=round(sum(rev.values()), 4), days_carbon=int(sum(dc.values())), days_out_list=out_days,
                 t_avoided_per_mw=round((sum(kg_d.values()) - sum(kg_c.values())) / 1000, 4),
-                t_discharged_per_mw=round(sum(kg_d.values()) / 1000, 4), t_charged_per_mw=round(sum(kg_c.values()) / 1000, 4))
+                t_discharged_per_mw=round(sum(kg_d.values()) / 1000, 4), t_charged_per_mw=round(sum(kg_c.values()) / 1000, 4),
+                by_day=by_day)
+
+
+def over_days(got, keep):
+    """One option's CO2 over the days `keep` alone (the days held at both options): per MW, rounded for the file."""
+    rows = [got["by_day"][d] for d in sorted(keep)]
+    s = [sum(r[i] for r in rows) for i in range(6)]
+    return dict(t_avoided_per_mw=round((s[0] - s[1]) / 1000, 4), t_avoided_counting_left_per_mw=round((s[0] - s[1] - s[5]) / 1000, 4), t_discharged_per_mw=round(s[0] / 1000, 4), t_charged_per_mw=round(s[1] / 1000, 4),
+                mwh_charged_per_mw=round(s[2], 4), mwh_discharged_per_mw=round(s[3], 4), mwh_left_per_mw=round(s[4], 4), days_carbon=len(rows))
+
+
+def carbon_check(got, months, path=None):
+    """Session 15005 (the laptop's question under FW16): the same run at the hub average must give the CO2 of the battery
+    tab's file (site/data/battery_carbon.json, the 2-hour perfect-foresight case at 86 percent and one cycle) when the
+    file covers the same months; the builder refused nothing before and only logged its tons. Returns the line said."""
+    path = path or bc.OUT
+    if not os.path.exists(path):
+        return f"carbon check: {os.path.basename(path)} is not on this machine; not checked"
+    with open(path, encoding="utf-8") as f:
+        case = json.load(f)["cases"].get(f"ercot|{BATTERY['strat']}|{BATTERY['dur']}")
+    if not case or case["months"] != list(months):
+        return f"carbon check: the tab's file covers other months; not checked"
+    s = case["summary"][f"{round(bs.RTE * 100)}|1"]
+    if s["days_carbon"] != got["days_carbon"] or abs(s["t_avoided_per_mw"] - got["t_avoided_per_mw"]) > 0.0005:
+        raise RuntimeError(f"the run at the hub average gives {got['t_avoided_per_mw']} t per MW over {got['days_carbon']} days; "
+                           f"the tab's file {s['t_avoided_per_mw']} over {s['days_carbon']}: the two builders differ")
+    return f"carbon check: {got['t_avoided_per_mw']} t per MW over {got['days_carbon']} days, as the tab's file holds"
 
 
 def record_battery(in_dir, ci_dir, log):
@@ -124,19 +156,38 @@ def record_battery(in_dir, ci_dir, log):
                 f"{got['t_avoided_per_mw']} t CO2 avoided per MW over {got['days_carbon']} days")
             if hub != main:
                 out.append(got)
+            else:
+                hub_carbon = carbon_check(got, l12)
+                log(f"  {hub_carbon}")
     finally:
         pb.MAIN["ercot"] = main
+    # the tons of both options over the days held at both (FW10); the dollars stay over every day solved
+    both = set(out[0]["by_day"]) & set(out[1]["by_day"])
+    left_out = sorted(set(out[0]["days_out_list"]) | set(out[1]["days_out_list"]))
+    for got in out:
+        got["t_avoided_per_mw_own_days"], got["days_carbon_own"] = got["t_avoided_per_mw"], got["days_carbon"]
+        got.update(over_days(got, both))
+        got["days_out_list"] = left_out
+        del got["by_day"]
+        log(f"  battery at {got['hub']}, over the {len(both)} days held at both: {got['t_avoided_per_mw']} t CO2 avoided per MW; "
+            f"{got['mwh_left_per_mw']} MWh per MW left at the days' ends")
     return dict(kind="battery", question="Where does a 100 MW, 2-hour battery in Texas earn more after tax, and what does each do to CO2?",
                 grid="ercot", mw=BATTERY["mw"], hours=BATTERY["dur"], strategy=BATTERY["strat"], rte=round(bs.RTE * 100), cycles=1,
                 check=f"the same run at {main} reproduces {bs.NAME} month by month (to USD {TOL} per MW)",
                 options=out, tables=sorted(tables | {m["as_table"], bs.NAME, bc.CI_TABLE}))
 
 
-def month_intensity(ci_dir, entity, behind, first="2024-01"):
+def month_intensity(ci_dir, entity, behind, first="2024-01", both=None):
     """{month: [sum of kg per MWh over the hours held, hours held, hours in the month, [local days with an hour
-    missing]]} of one balancing authority, by month of local standard time (`behind` hours behind UTC), the months of
-    the datacenter page's year files (site/lib/datacenter.ts: hour 0 of a year is 1 January 00:00 local standard time)."""
+    missing], sum over the hours held at both grids, hours held at both]} of one balancing authority, by month of local
+    standard time (`behind` hours behind UTC), the months of the datacenter page's year files (site/lib/datacenter.ts:
+    hour 0 of a year is 1 January 00:00 local standard time). `both`: the UTC hours both balancing authorities hold
+    (session 15005, the laptop's row FW10: the two options' tons over the same hours)."""
     s = bc.read_intensity(ci_dir, entity)
+    if both is not None:
+        sb = s[s.index.isin(both)]
+        lb = sb.copy()
+        lb.index = (sb.index - pd.Timedelta(hours=behind)).tz_localize(None)
     local = s.copy()
     local.index = (s.index - pd.Timedelta(hours=behind)).tz_localize(None)
     a0 = pd.Timestamp(first + "-01")
@@ -147,7 +198,11 @@ def month_intensity(ci_dir, entity, behind, first="2024-01"):
         hrs = pd.date_range(a, b, freq="h", inclusive="left")
         v = local.reindex(hrs)
         miss = sorted({h.strftime("%Y-%m-%d") for h in hrs[v.isna().values]})
-        out[a.strftime("%Y-%m")] = [round(float(v.sum()), 4), int(v.notna().sum()), len(hrs), miss]
+        row = [round(float(v.sum()), 4), int(v.notna().sum()), len(hrs), miss]
+        if both is not None:
+            vb = lb.reindex(hrs)
+            row += [round(float(vb.sum()), 4), int(vb.notna().sum())]
+        out[a.strftime("%Y-%m")] = row
     return out
 
 
@@ -155,20 +210,39 @@ LOCAL_BEHIND = {"ercot": 6, "caiso": 8, "spp": 6}  # std_hours_behind_utc of sit
 
 
 def record_load(ci_dir, log):
-    by = {g: month_intensity(ci_dir, e, LOCAL_BEHIND[g]) for g, e in LOAD_BAS.items()}
+    # the two grids of the record (ERCOT and CAISO) over the hours both hold; SPP keeps its own hours
+    pair = [bc.read_intensity(ci_dir, LOAD_BAS[g]).index for g in ("ercot", "caiso")]
+    both = pair[0].intersection(pair[1])
+    by = {g: month_intensity(ci_dir, e, LOCAL_BEHIND[g], both=both if g in ("ercot", "caiso") else None) for g, e in LOAD_BAS.items()}
     for g, v in by.items():
         log(f"  intensity by month, {g}: {len(v)} months, {min(v)} to {max(v)}; days with an hour missing "
             f"{sum(len(r[3]) for r in v.values())}")
-    return dict(kind="load", question="A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2.",
+    return dict(kind="load", question="A 300 MW flat load: Texas or California? The wholesale cost of energy, the wait where it is held, and the CO2.",
                 mw=300, options=[dict(grid="ercot"), dict(grid="caiso")], intensity=dict(table=bc.CI_TABLE, variable=bc.CI_VARIABLE,
                 entities=LOAD_BAS, months=by),
-                tables=sorted({bc.CI_TABLE, "large_load_waits"} | set(dc_index().get("tables", []))))
+                # the laptop's row FW30: the wait row's figures are stated ones (large_load_statements); large_load_waits
+                # only where the waits file measures a stage for either grid
+                tables=sorted({bc.CI_TABLE, "large_load_statements"} | wait_tables_measured(["ercot", "caiso"])
+                              | set(dc_index().get("tables", []))))
 
 
-def how_soon_built():
-    """large_load_waits reaches the site only as the aggregates of site/data/datacenter/how_soon.json: its build time."""
+def how_soon():
     with open(os.path.join(ROOT, "site", "data", "datacenter", "how_soon.json"), encoding="utf-8") as f:
-        return json.load(f).get("built_at_utc", "not stated") + " (site/data/datacenter/how_soon.json)"
+        return json.load(f)
+
+
+def how_soon_built(table="large_load_waits"):
+    """large_load_waits and large_load_statements reach the site only through site/data/datacenter/how_soon.json: the
+    table's own retrieval as that file records it, else the file's build time."""
+    h = how_soon()
+    got = (h.get("tables", {}).get(table) or {}).get("retrieved")
+    return (got or h.get("built_at_utc", "not stated")) + " (site/data/datacenter/how_soon.json)"
+
+
+def wait_tables_measured(grids):
+    """{"large_load_waits"} if the waits file measures a stage for any of the grids, else nothing (row FW30)."""
+    g = how_soon().get("grids", {})
+    return {"large_load_waits"} if any((g.get(x) or {}).get("stages") for x in grids) else set()
 
 
 def dc_index():
@@ -238,6 +312,53 @@ def table_facts(names):
     return out
 
 
+# Chain 820, session 15005 (part D): the large load's on-site gas alternative. Every input is published and named with
+# its address; the plant's figures are read from the documents below (fetched 10 December 2026, kept in runs/c820/aeo/ on
+# the data machine) and typed here once, each beside the page it came from.
+GAS_PLANT = dict(
+    technology="Combustion turbine--aeroderivative", size_mw=211, heat_rate_btu_per_kwh=9447, vom_usd_per_mwh=5.97,
+    fom_usd_per_kw_year=9.99, overnight_usd_per_kw=2275, dollars="2025 dollars",
+    source="EIA, Assumptions to the Annual Energy Outlook 2026: Electricity Market Module, April 2026, Table 3, \"Cost and "
+           "performance characteristics of new central station electricity generating technologies\", page 6 (page 12 of the PDF)",
+    url="https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf", retrieved="2026-12-10T11:05:00Z",
+    why="the table's gas turbine built in units near a large load's size; the table has no engine row; its single-shaft "
+        "combined cycle is worked the same way beside it",
+    # the laptop's row FW23 (c): Texas's own overnight cost, from Table 4 of the same document (region 1, TRE)
+    overnight_tx_usd_per_kw=2058,
+    tx_source="the same document, Table 4, \"Total overnight capital costs of new electricity generating technologies by "
+              "region\", region 1 (TRE, Texas Reliability Entity), page 7 (page 13 of the PDF)",
+    beside=dict(technology="Combined-cycle--single-shaft", size_mw=627, heat_rate_btu_per_kwh=6226, vom_usd_per_mwh=3.49,
+                fom_usd_per_kw_year=16.23, overnight_usd_per_kw=1086, overnight_tx_usd_per_kw=980))
+GAS_CO2 = dict(kg_per_mmbtu=52.91, lb_per_mmbtu=116.65,
+               source="EIA, Carbon Dioxide Emissions Coefficients, by fuel, natural gas (release date 18 September 2024)",
+               url="https://www.eia.gov/environment/emissions/co2_vol_mass.php", retrieved="2026-12-10T11:08:00Z",
+               basis="CO2 from burning the gas, as EIA-930's intensity counts it; not the methane lost before the plant")
+GAS_TABLE = "eia_fuel_spot_prices"
+
+
+def henry_hub_months(in_dir, first="2024-01"):
+    """{month: [mean of the trading days' Henry Hub spot price, USD per MMBtu, trading days]} from eia_fuel_spot_prices."""
+    p = os.path.join(in_dir, GAS_TABLE + ".csv")
+    df = pd.read_csv(p, comment=None, skiprows=sum(1 for ln in open(p, encoding="utf-8") if ln.startswith("#")),
+                     usecols=["entity", "variable", "ts_utc", "value", "unit"], dtype={"value": float})
+    df = df[(df["entity"] == "eia:henry_hub") & (df["variable"] == "spot_price")]
+    if df.empty or set(df["unit"]) != {"USD/MMBtu"}:
+        raise RuntimeError(f"{GAS_TABLE}: no Henry Hub spot price in USD/MMBtu")
+    df["m"] = df["ts_utc"].str[:7]
+    g = df[df["m"] >= first].groupby("m")["value"].agg(["mean", "count"])
+    return {m: [round(float(r["mean"]), 4), int(r["count"])] for m, r in g.iterrows()}
+
+
+def record_gas(in_dir, log):
+    hh = henry_hub_months(in_dir)
+    log(f"  gas: Henry Hub by month, {min(hh)} to {max(hh)}; {GAS_PLANT['technology']} at {GAS_PLANT['heat_rate_btu_per_kwh']} Btu/kWh; "
+        f"CO2 {GAS_CO2['kg_per_mmbtu']} kg/MMBtu")
+    # FW23 (b): the question names the plant worked; the combined cycle is worked beside it, in a row of B
+    return dict(kind="gas", question="A 300 MW flat load in Texas: join ERCOT, or build a simple-cycle gas turbine on site? A year's cost of energy and the CO2.",
+                mw=300, plant=GAS_PLANT, co2=GAS_CO2, henry_hub=dict(table=GAS_TABLE, entity="eia:henry_hub", unit="USD/MMBtu", months=hh),
+                tables=[GAS_TABLE])
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW: the worked decision records of /internal/decisions")
     ap.add_argument("--in-dir", default=ip.OUT_DIR)
@@ -248,7 +369,7 @@ def main(argv=None):
     ci_dir = os.path.abspath(a.ci_dir) if a.ci_dir else in_dir
     ip.OUT_DIR = in_dir
     run_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    recs = [record_battery(in_dir, ci_dir, print), record_load(ci_dir, print), record_flex(in_dir, ci_dir, print)]
+    recs = [record_battery(in_dir, ci_dir, print), record_load(ci_dir, print), record_flex(in_dir, ci_dir, print), record_gas(in_dir, print)]
     names = sorted({t.split(" ")[0] for r in recs for t in r["tables"]})
 
     def got_at(t):
@@ -257,7 +378,7 @@ def main(argv=None):
         return ex.header_value(p, "Retrieved: ").split(" (UTC)")[0] if os.path.exists(p) else "not on this machine"
     facts = table_facts(names)
     for t in names:
-        facts[t]["retrieved"] = got_at(t) if t != "large_load_waits" else how_soon_built()
+        facts[t]["retrieved"] = how_soon_built(t) if t in ("large_load_waits", "large_load_statements") else got_at(t)
     doc = dict(what="ERW: the worked decision records of /internal/decisions, made from real rows (chain 820). Modeled under the "
                     "stated assumptions; average carbon rates, not marginal; never savings.",
                built=run_at, built_by="warehouse/derived/decision_records.py",

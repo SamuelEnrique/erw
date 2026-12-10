@@ -34,10 +34,12 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
    - Not in B's dollars: its capital, USD 617.4 million overnight for 300 MW at Texas's figure (Table 4, TRE, USD 2,058 per kW; nationally USD 2,275), shown in a row and not annualized. Not in A's: delivery and demand charges. No spare unit or outage is counted for B.
    - The page's count now counts the shared load once: 4 records, 450 MW.
 
-## Screenshots at 1280 px (a local build of the part C branch, internal view, 10 December 2026, 11:19 UTC)
+## Screenshots at 1280 px (internal view, 10 December 2026: the battery tab from a local build of the part C branch at 11:19 UTC; the four worked records at 14:07 UTC from a local build of `wip/c820g-d2` at `d8b127623`, the code that landed at 16:45 UTC)
 
 - [Worked record 1](shots/c820-decisions-record1-1280.png): one screen, with the row giving the tons if the charge left at a day's end were counted (680 t and 501 t).
-- [Worked record 4](shots/c820-decisions-record4-1280.png): the grid against an on-site gas plant, every input and its table.
+- [Worked record 2](shots/c820-decisions-record2-1280.png): Texas or California for a flat load, the wholesale cost of energy, the wait where it is held with each figure's docket and page, and the CO2 (942 px).
+- [Worked record 3](shots/c820-decisions-record3-1280.png): the flexible load in CAISO's curtailment hours, with the hours each option counts and what its dollars leave out.
+- [Worked record 4](shots/c820-decisions-record4-1280.png): the grid against an on-site gas plant, every input and its table (899 px).
 - [The battery tab, ERCOT](shots/c820-battery-ercot-wait-1280.png): the line on why the months stop at October, above the scenarios.
 - [The IRR row at the defaults](shots/c820-battery-irr-row-1280.png): "none", as production shows it, with the two rates that set NPV to zero in the note (row FW22).
 
@@ -57,6 +59,8 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 
 ## What did not get done
 
+- Parts A and B landed at 11:41 UTC and part C at 13:05 UTC, with the laptop's Friday walk rows FW1 to FW23 and worked record 4; snapshots of the 29 live pages before and after each: 0 differences.
+- The laptop's rows FW24 to FW30 (record 3's hours and what its dollars leave out, record 2 as wholesale energy, the store guard, the citation line, the carbon note's reasons against the study, the spans' layout, and the wait row's own table and documents) were mended and gated together with window 2's research page (its row 61) on `wip/c820g-d2r61` (every check passed at 14:52 UTC) and landed at 16:45 UTC (`1f6c4a862`); the 29 live pages: 0 differences.
 - California curtailment by place: CAISO's reports carry the ISO's totals only, with no place.
 - Texas curtailment for 2025 and from September 2026: not on this machine (question 1).
 - The Stata replication was not run (no Stata on this machine).

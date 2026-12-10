@@ -13,7 +13,8 @@ For each hour of every day the model solves in the page's last twelve months:
 
     kg avoided = discharge (MWh) x intensity of that hour - charge (MWh) x intensity of that hour
 
-summed by month, per MW of rated power, and written for the page:
+and for each day, plus the charge still stored at the day's end (in grid MWh) times the day's average intensity while
+charging: that energy was not used that day, and the model's next day starts empty (day_kg, session 15005). Summed by month, per MW of rated power, and written for the page:
 
     site/data/battery_carbon.json
 
@@ -83,6 +84,24 @@ def read_intensity(in_dir, entity):
     return s[~s.index.duplicated(keep="last")].sort_index()
 
 
+def day_kg(ch, dis, i0, rte):
+    """One solved day's carbon: (kg discharged, kg charged, MWh charged still stored at the day's end, the kg of that charge).
+
+    Session 15005 (the laptop's row FW16): each day of the model starts empty and has no rule for its end, so energy can
+    be left stored at midnight, and the next day charges again. A real battery would keep it; counting the carbon of
+    charging it afresh every day put the half-cycle cells' sign on the model's day boundary. So the charge still stored
+    at the day's end is left out of the day's tons: in grid MWh it is the state of charge at the day's end over the
+    charging efficiency (battery_stack.solve_day: soc = cumsum(eta x charge - discharge / eta), eta = sqrt(round trip)),
+    at the day's average intensity while charging (which hours that energy came from is not known; the average is the
+    neutral choice). Avoided = discharged - charged + the kg of the energy left."""
+    eta = float(np.sqrt(rte))
+    stored = max(0.0, float(np.sum(eta * ch - dis / eta)))
+    left = stored / eta
+    charged, kg_ch = float(ch.sum()), float(ch @ i0)
+    kg_left = kg_ch * min(1.0, left / charged) if charged > MOVE else 0.0
+    return float(dis @ i0), kg_ch, left, kg_left
+
+
 def build_case(grid, strat, energy, reserve, monthly, ci, log, keep_hours=False):
     """{duration: case} for one grid and strategy over the page's last twelve months, every cell."""
     m = bs.MARKETS[grid]
@@ -99,7 +118,8 @@ def build_case(grid, strat, energy, reserve, monthly, ci, log, keep_hours=False)
         b = pd.Timestamp(l12[-1] + "-01") + pd.offsets.MonthBegin(1) - pd.Timedelta(days=1)
         keys = [st.cell_key(r, c) for r in st.RTE_STEPS for c in st.CYCLE_STEPS]
         z = lambda: {mo: 0.0 for mo in l12}  # noqa: E731
-        cells = {k: dict(revenue=z(), days_carbon=z(), days_out=z(), charged=z(), discharged=z(), kg_discharged=z(), kg_charged=z()) for k in keys}
+        cells = {k: dict(revenue=z(), days_carbon=z(), days_out=z(), charged=z(), discharged=z(), kg_discharged=z(), kg_charged=z(),
+                         left=z(), kg_left=z()) for k in keys}
         miss_days = {k: [] for k in keys}
         days = {mo: 0 for mo in l12}
         t0 = time.time()
@@ -132,8 +152,11 @@ def build_case(grid, strat, energy, reserve, monthly, ci, log, keep_hours=False)
                         cl["days_carbon"][mo] += 1
                         cl["charged"][mo] += float(ch.sum())
                         cl["discharged"][mo] += float(dis.sum())
-                        cl["kg_discharged"][mo] += float(dis @ i0)
-                        cl["kg_charged"][mo] += float(ch @ i0)
+                        kd, kc, left, kl = day_kg(ch, dis, i0, r)
+                        cl["kg_discharged"][mo] += kd
+                        cl["kg_charged"][mo] += kc
+                        cl["left"][mo] += left
+                        cl["kg_left"][mo] += kl
                     if keep_hours and (grid, strat, dur) == HOURS_CASE and k == st.cell_key(bs.RTE, 1.0):
                         for j, h in enumerate(hrs):
                             hours.append(dict(hour_utc=h.strftime("%Y-%m-%dT%H:%M:%SZ"), local_day=day, local_month=mo,
@@ -154,7 +177,7 @@ def build_case(grid, strat, energy, reserve, monthly, ci, log, keep_hours=False)
         for k, cl in cells.items():
             n_out = int(sum(cl["days_out"].values()))
             n_in = int(sum(cl["days_carbon"].values()))
-            kg = sum(cl["kg_discharged"].values()) - sum(cl["kg_charged"].values())
+            kg = sum(cl["kg_discharged"].values()) - sum(cl["kg_charged"].values()) + sum(cl["kg_left"].values())
             empty = (STRICT and n_out > 0) or n_in == 0
             summary[k] = dict(
                 t_avoided_per_mw=None if empty else round(kg / 1000, 4),
@@ -163,6 +186,8 @@ def build_case(grid, strat, energy, reserve, monthly, ci, log, keep_hours=False)
                 mwh_discharged_per_mw=round(sum(cl["discharged"].values()), 4),
                 t_charged_per_mw=round(sum(cl["kg_charged"].values()) / 1000, 4),
                 t_discharged_per_mw=round(sum(cl["kg_discharged"].values()) / 1000, 4),
+                mwh_left_per_mw=round(sum(cl["left"].values()), 4),
+                t_left_per_mw=round(sum(cl["kg_left"].values()) / 1000, 4),
                 why=(f"{n_out} of {n_in + n_out} solved days left out: on each the battery charges or discharges in an hour for which "
                      f"{CI_TABLE} holds no {CI_VARIABLE} of {BA[grid]} ({', '.join(miss_days[k][:6])}{', ...' if n_out > 6 else ''})") if n_out else "")
         out[dur] = dict(months=l12, days=[days[mo] for mo in l12], intensity=dict(table=CI_TABLE, entity=BA[grid], variable=CI_VARIABLE),
@@ -185,7 +210,7 @@ def write_hours(path, hours, facts):
         f"# Months: {facts['first']} to {facts['last']} (the page's last twelve months); days the model leaves out have no rows",
         "# charge_mw, discharge_mw: battery_stack.py solve_day, MW per MW of rated power, each for one hour (so also MWh per MW)",
         f"# intensity_kg_per_mwh: {CI_TABLE}, entity {BA['ercot']}, variable {CI_VARIABLE} (kg CO2 per MWh consumed); empty when not held",
-        "# t avoided per MW = (sum of discharge_mw x intensity - sum of charge_mw x intensity) / 1000, over the rows with day_left_out 0",
+        "# t avoided per MW = (sum of discharge_mw x intensity - sum of charge_mw x intensity + each day's left x its mean charging intensity) / 1000, rows with day_left_out 0; left = max(0, sum(sqrt(0.86) x charge_mw - discharge_mw / sqrt(0.86))) / sqrt(0.86), the charge still stored at the day's end",
         f"# day_left_out 1: the battery moves energy in an hour of that day with no intensity, so the day is left out whole ({facts['days_out']} days); the same sum on the page and in site/data/battery_carbon.json: {facts['t']} t CO2 per MW over {facts['days_carbon']} days",
         f"# Intensity retrieved: {facts['ci_retrieved']}; prices retrieved: {facts['prices_retrieved']}",
         f"# Built: {facts['built']} by warehouse/derived/battery_carbon.py; model sha256 {facts['sha']}",
@@ -210,6 +235,7 @@ def main(argv=None):
     ap.add_argument("--out", default=OUT, help="the JSON to write")
     ap.add_argument("--only", default="", help="grid:strategy:duration, for a trial (for example ercot:foresight:4)")
     ap.add_argument("--hours-csv", default="", help="also write the default case's hours to this CSV, for replication")
+    ap.add_argument("--keep-same", action="store_true", help="leave the files as they are when the cases have not changed (the daily step)")
     ap.add_argument("--ci-dir", default="", help=f"read {CI_TABLE} from this directory instead (a newer copy restored from the archive)")
     a = ap.parse_args(argv)
     in_dir = os.path.abspath(a.in_dir)
@@ -270,6 +296,14 @@ def main(argv=None):
     )
     out = os.path.abspath(a.out)
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    # session 15005 (the laptop's row FW8, the data machine's daily step): with --keep-same, a file whose cases are
+    # already these is left as it is (its build time unchanged), so the daily run commits it only when a figure moves
+    if a.keep_same and os.path.exists(out):
+        with open(out, encoding="utf-8") as f:
+            old = json.load(f)
+        if old.get("cases") == json.loads(json.dumps(cases)) and old.get("model", {}).get("sha256") == sha:
+            print(f"{os.path.basename(out)}: the cases are as held (built {old.get('built')}); left as it is")
+            return 0
     with open(out + ".tmp", "w", encoding="utf-8", newline="\n") as f:
         json.dump(doc, f, separators=(",", ":"))
         f.write("\n")

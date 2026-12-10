@@ -233,6 +233,12 @@ class TheCacheIsKept(unittest.TestCase):
         for f in readers_15003:
             self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
         allowed = allowed | readers_15003
+        # chain 820, session 15004 (part C): Curtailment draws Texas by zone and hour for the internal view alone; the page
+        # read its search parameters already, so it was drawn for each request before (force-dynamic says so)
+        readers_15004 = {"app/curtailment/page.tsx"}
+        for f in readers_15004:
+            self.assertIn("export const dynamic = \"force-dynamic\";", files[f])
+        allowed = allowed | readers_15004
         self.assertEqual({q for q, s in files.items() if re.search(r'from "[^"]*/ExchangeView"', code_of(s))}, {"app/grid/page.tsx"})
         self.assertTrue(readers)
         self.assertLessEqual(readers, allowed, readers - allowed)

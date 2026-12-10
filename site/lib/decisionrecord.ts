@@ -17,6 +17,7 @@ export type Option = {
   assumptions: string[];  // each one line, as stated
   usd: number | null;     // USD over the record's period; null with usdWhy
   usdWhy?: string;
+  usdOver?: string;       // this option's own span for its dollars, where it differs from the record's (row FW29)
   t: number | null;       // t CO2 over the record's period; null with tWhy
   tWhy?: string;
   rows?: [string, string][];  // further figures, each a label and its words (a wait, an NPV, a price per MWh)
@@ -33,6 +34,15 @@ export type DecisionRecord = {
   b: Option;
   tables: TableRead[];
   page?: string;          // the address the record was made from, internal view
+  // session 15005 (the laptop's rows FW14 and FW15): the span of each figure, drawn beside it ("over the life, 20
+  // years"; "over the twelve months"), and, for a record whose options share one dispatch, the words that say the tons
+  // could not differ (in place of "0 t", and the record left out of the tons in the count)
+  usdOver?: string;
+  tOver?: string;
+  tSame?: string;
+  // the laptop's row FW27 (a): a second counting of both options' tons, with the words that name it, so the citation
+  // line carries both where the page shows both (worked record 1: the charge left at a day's end counted)
+  tAlt?: { a: number; b: number; words: string };
 };
 
 export const STORE = "erw.decisions.v1";
@@ -41,12 +51,19 @@ export const METHOD = "https://github.com/SamuelEnrique/erw/blob/main/docs/metho
 /** B less A, or null when either is not held. */
 export const difference = (a: number | null, b: number | null): number | null => (a === null || b === null ? null : b - a);
 
-/** The records kept in this browser, newest first; an unreadable store reads as none. */
+/** One kept entry has a record's shape: an id, a question, both options as objects and a list of tables (the laptop's
+ * row FW26: an entry with an id and no option threw in the count and took the page down). */
+const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
+export function wellShaped(r: unknown): r is DecisionRecord {
+  return isObj(r) && typeof r.id === "string" && typeof r.question === "string" && isObj(r.a) && isObj(r.b) && Array.isArray(r.tables);
+}
+
+/** The records kept in this browser, newest first; an unreadable store, or an entry of another shape, reads as none. */
 export function readStore(raw: string | null): DecisionRecord[] {
   if (!raw) return [];
   try {
     const v = JSON.parse(raw) as unknown;
-    return Array.isArray(v) ? (v.filter((r) => r && typeof r === "object" && typeof (r as DecisionRecord).id === "string") as DecisionRecord[]) : [];
+    return Array.isArray(v) ? v.filter(wellShaped) : [];
   } catch {
     return [];
   }
@@ -74,20 +91,34 @@ const tWords = (v: number) => `${v.toLocaleString("en-US", { maximumFractionDigi
 export function citation(r: DecisionRecord): string {
   const side = (o: Option) => `${o.label} (${o.place}, ${o.mw.toLocaleString("en-US")} MW): ${o.usd === null ? "USD not held" : usdWords(o.usd)}, ${o.t === null ? "t CO2 not held" : tWords(o.t)}`;
   const du = difference(r.a.usd, r.b.usd), dt = difference(r.a.t, r.b.t);
-  return `ERW decision record "${r.question}" ${side(r.a)}; ${side(r.b)}; B less A: ${du === null ? "USD not held" : usdWords(du)}, ${dt === null ? "t CO2 not held" : tWords(dt)}. `
-    + `${r.period}; ${r.usdWords}; ${r.tWords}. Modeled under the record's assumptions, at average carbon rates. Tables: ${r.tables.map((t) => t.table).join(", ")}. `
+  const alt = r.tAlt ? difference(r.tAlt.a, r.tAlt.b) : null;
+  const dtw = (r.tSame ? r.tSame : dt === null ? "t CO2 not held" : tWords(dt)) + (alt === null || !r.tAlt ? "" : `, or ${tWords(alt)} ${r.tAlt.words}`);
+  // FW27 (b): a span is said once: the record's span is left out where its words already hold it
+  const once = (over: string | undefined, words: string) => (!over || words.includes(over.split(";")[0].trim()) ? "" : over);
+  const uo = once(r.usdOver, r.usdWords), to = once(r.tOver, r.tWords);
+  return `ERW decision record "${r.question}" ${side(r.a)}; ${side(r.b)}; B less A: ${du === null ? "USD not held" : usdWords(du)}, ${dtw}. `
+    + `${r.period}; ${uo ? `dollars ${uo}, ` : ""}${r.usdWords}; ${to ? `tons ${to}, ` : ""}${r.tWords}. Modeled under the record's assumptions, at average carbon rates. Tables: ${r.tables.map((t) => t.table).join(", ")}. `
     + `Made ${r.made.slice(0, 16).replace("T", " ")} UTC. Method: ${METHOD}`;
 }
 
-export type Count = { records: number; mw: number; tDifference: number; tHeld: number };
-/** The page's count: records, the MW of both options of every record, and the tons between the options summed (the size
- * of each difference, whichever way it runs, over the records where both tons are held). Modeled; never savings. */
+export type Count = { records: number; mw: number; shared: number; tByRecord: { id: string; question: string; t: number }[]; tSame: number };
+/** The page's count (session 15005, the laptop's row FW11): records; the MW of each record's project, option A's, summed
+ * (not both options, which counted every project twice); and B less A in tons record by record, never summed, since a
+ * battery's tons avoided and a load's tons caused are two different things. A record whose options share one dispatch
+ * (tSame) has no tons difference to show and is counted apart. Modeled; never savings. */
 export function countOf(rs: DecisionRecord[]): Count {
-  let mw = 0, t = 0, held = 0;
+  // the laptop's row FW23 (d): a project that two records share (the same place and MW as option A, as worked records 2
+  // and 4 share one 300 MW load) is counted once; shared says how many records repeated one
+  let mw = 0, same = 0, shared = 0;
+  const by: Count["tByRecord"] = [];
+  const seen = new Set<string>();
   for (const r of rs) {
-    mw += (r.a.mw || 0) + (r.b.mw || 0);
+    const key = `${r.a.place}|${r.a.mw}`;
+    if (seen.has(key)) shared++;
+    else { seen.add(key); mw += r.a.mw || 0; }
+    if (r.tSame) { same++; continue; }
     const d = difference(r.a.t, r.b.t);
-    if (d !== null) { t += Math.abs(d); held++; }
+    if (d !== null) by.push({ id: r.id, question: r.question, t: d });
   }
-  return { records: rs.length, mw, tDifference: t, tHeld: held };
+  return { records: rs.length, mw, shared, tByRecord: by, tSame: same };
 }
