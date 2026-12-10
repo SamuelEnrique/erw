@@ -1168,9 +1168,20 @@ SCHEMA_WORDS = obj({"series_words": ARR(S), "tables": ARR(S)})
 _BROAD_WORDS = {"energy", "power", "electricity", "electric", "total", "annual", "monthly", "us", "national", "data", "market", "price", "prices", "cost", "costs"}
 
 
-def table_list(cat):
-    """The warehouse tables of a catalog, each with what it holds (its header's first line), for the table pick."""
-    names = sorted({e["table"] for e in cat if e.get("source") == "ERW" and e.get("table")})
+# chain 825 (transmission run 160bf1: a US niche was offered and picked the UK's interconnector flows, Eurostat, Germany's
+# SMARD and Spain's REE): the publishers outside the US, by the first word of a table's name, and the world tables
+NON_US_TABLE = re.compile(
+    r"^(abs|aeso|amm|aneel|arse|arsel|asli|asub|bchydro|bcrp|bfe|cbs|cea|ceb|cence|censtatd|cer|cisos|cosit|cso|csp|czso|derk|"
+    r"desnz|destatis|dfe|dosm|dst|econtrol|edf|eec|eehc|eles|elexon|emi|enercal|energinet|ens|epe|epra|erb|erc|eru|esco|eso|"
+    r"eurostat|ewa|gastat|gfz|grenada|hagstofa|hagstova|hops|ieso|ilr|imf|ine|inseed|instat|irena|je|kpx|makstat|nawec|nbs|"
+    r"ncsi|nsi|nso|nspower|nve|ons|ope|owid|pse|ree|ren|rte|sbs|scb|siea|singstat|slu|smard|sne|sors|ssb|stat|statai|statat|"
+    r"statbank|statbel|statcan|statec|statee|statfi|statgl|statnett|statsbots|statsmu|svk|vmme|wb|zimstat)_|^eia_world_")
+
+
+def table_list(cat, us=False):
+    """The warehouse tables of a catalog, each with what it holds (its header's first line), for the table pick; for a
+    US niche, no table of a publisher outside the US (chain 825)."""
+    names = sorted({e["table"] for e in cat if e.get("source") == "ERW" and e.get("table") and not (us and NON_US_TABLE.search(e["table"]))})
     return [(n, table_about(n)[:170]) for n in names]
 
 
@@ -1190,7 +1201,7 @@ def from_tables(cat, tables, words_text, us, per=8):
     return out
 
 
-def series_words(r, niche, log, tables=()):
+def series_words(r, niche, log, tables=(), geography=""):
     """Up to twelve single words that the titles of public series about the niche's own activity, and the activity it
     serves or depends on, would hold, closest first; [] when the call fails (the niche's own words are then used
     alone, as before). One call on the small model, charged to the run."""
@@ -1206,7 +1217,8 @@ def series_words(r, niche, log, tables=()):
             "niche's own activity first (for datacenter grid access, a table of large loads connecting before a table of "
             "power plants waiting in a queue), then tables of what it serves or depends on. Name no table that bears on "
             "the niche only loosely; an empty list is a fair answer."),
-            f"Niche: {niche}\n\nTables (name: what it holds):\n" + ("\n".join(f"{n}: {a}" for n, a in tables) or "none"),
+            f"Niche: {niche}\nGeography: {geography or 'any, US first'} (name only tables of that geography's data)\n\n"
+            "Tables (name: what it holds):\n" + ("\n".join(f"{n}: {a}" for n, a in tables) or "none"),
             SCHEMA_WORDS, model=SMALL, max_tokens=500)
     except Exception as exc:      # noqa: BLE001  the run goes on with the niche's own words
         log(f"  series words: the call failed ({type(exc).__name__}: {str(exc)[:120]}); the niche's own words are used alone")
@@ -1302,6 +1314,17 @@ def pooled_research(r, paths, log, max_chars=76000):
     return head + "\n\n".join(parts), kept
 
 
+ASKED_BACK = re.compile(r"(?i)\b(before I proceed|need (?:your )?clarification|please clarify|should I:|could you clarify|I need to pause)")
+
+
+def asked_back(notes, what):
+    """Chain 825 (run 160bf1: the market research paused to ask which niche was meant, with no search): research that asks
+    a question instead of answering stops the run, before a report is written from nothing."""
+    m = ASKED_BACK.search(notes or "")
+    if m:
+        raise RuntimeError(f"{what}: the research asked a question instead of answering ({m.group(0)!r}); no report is written from it")
+
+
 def execute_market(r, run_id, niche, stage, geography, log, series_count=None, raw_dir=None, research_from=()):
     """The run since session 169. Returns (report, pitchbook_request, key, state)."""
     log(f"run {run_id}: niche {niche!r}; stage {stage or 'any'}; geography {geography or 'any'}; the market research (no company search); "
@@ -1309,7 +1332,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     sysm = (f"You research one niche for an investor's market report, for the Energy Research Warehouse (ERW). Niche: {niche}. "
             f"Stage of interest: {stage or 'any'}. Geography: {geography or 'any, US first'}. Rules: state facts with their numbers "
             "exactly as the source gives them, and cite them. Write \"not disclosed\" where a source does not give a figure. Never "
-            "invent a company, a number, a round or an investor.")
+            "invent a company, a number, a round or an investor. No one reads your reply before the report is built and no one can "
+            "answer a question: never ask one or wait for one. Where the series offered do not measure the niche, research the "
+            "niche as it is named and say which series, if any, bear on it.")
     # chain 805: the series the warehouse holds nearest the niche, named to the research so that the five trends it
     # looks for are ones a real series measures (the activity the niche serves or depends on), not market-report shares
     cat = sr.catalog(TABLE_DIR or ip.OUT_DIR, log)
@@ -1320,7 +1345,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     # session 14500: the words a series about this niche would carry, from one small call. The niche's own words find
     # "transmission" for grid-enhancing technologies and miss the curtailment and queue series that measure what it
     # serves; three runs of 6 December drew one trend or none for that reason.
-    words, picked = series_words(r, niche, log, table_list(cat))
+    words, picked = series_words(r, niche, log, table_list(cat, us_geo(geography)), geography)
     near = sr.narrow(cat, f"{geography} {' '.join(words[4:])}", n=80, us_first=us_geo(geography), primary=f"{niche} {' '.join(words[:4])}")
     # the picked tables' series first (the ERCOT large-load table for datacenter grid access: no word of its name is in
     # the niche), then the series found by words, then the EIA's own
@@ -1357,6 +1382,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     else:
         r.guard("market research")
         notes = r.research("research: the market", sysm, MARKET_RESEARCH + MARKET_SERIES + near_lines, 8, erw_tools=False, model=SMALL)
+        asked_back(notes, "research: the market")
         r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw}      # a paid answer is kept
         # session 14500: the second pass (the companies' status and latest round, the last twelve months, the open questions)
         r.guard("market research companies")
