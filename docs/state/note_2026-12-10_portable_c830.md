@@ -7,6 +7,11 @@ Energy Research Warehouse (ERW). Kept current; newest state first. Session 15400
 - **All six steps of `friday.md` are written.** Step 5 from window 2's engine on `wip/c825` at `2f0bafe61` (read as code; its matching rule tried on thirty questions with `runs/c830/research_pick.py` and `runs/c830/research_questions.txt`). Rows FV7 and FV8 for window 2; FW14 and FW15 for window 1 from the code behind "Record this comparison". Windows 1 and 2 now hold 15 and 8 rows; none mended.
 - **Not run:** window 2's engine itself (none of its seven tables is on this laptop). When `/internal/research` has a page, step 5 needs its address and one answer's figures from `window2.md`.
 - **Memory fell to 742 to 892 MB from 09:59 to 10:02;** the browser reads listed below still wait.
+- **To finish part B's browser reads, in order, when 2,000 MB is free** (10:10 UTC: 807 MB; nothing of this chain's is running, the memory is held by the user's own browser and applications, which are left alone). One build serves every read, because the look worktree carries main:
+  1. In `C:\Users\lossa\Documents\erw-look`: `git fetch origin`, `git checkout --detach origin/wip/c820e-decisions`, `git merge --no-edit origin/main` (local only, never pushed; the branch moved to `0f995a8de` at 10:08).
+  2. `powershell -NoProfile -ExecutionPolicy Bypass -File runs\c780\build.ps1 -Mode build -Who c830 -Port 3780 -Checkout C:\Users\lossa\Documents\erw-look`, then the same with `-Mode serve`.
+  3. `$env:C780_BASE = "http://localhost:3780"`, then `node runs\c830\walk_look.mjs > runs\c830\walk_look.out 2>&1` (the CO2 row for the three grids, the widths at 1280, 1440 and 1920 px, a record made two ways, `/internal/decisions`, the count, `/internal/pages`) and `node runs\c830\walk_ask.mjs > runs\c830\walk_ask.out 2>&1` (Ask's own controls; the build holds no model key). The browser needs 1,500 MB.
+  4. The same script with `-Mode stop`. Then: what the walk shows against rows FW5, FW8 to FW15 and steps 3 and 4 of `friday.md` (the record's dollars for efficiency 92 are the one figure step 4 still lacks).
 
 ## Where it stood (09:50 UTC)
 
