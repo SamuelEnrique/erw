@@ -80,3 +80,29 @@ Forty minutes earlier the written answers refused all four, and at 23:10 UTC the
 - The written answers are the safe half: 14 cards, no wrong number, and where a card does not fit it mostly says why.
 - Their one habit to watch is the step sideways when a question adds a qualifier the card has no word for (a grade, a destination, "including").
 - The false "not in the warehouse" reasons of row BW20 came from the planner. The written answers' own short refusal ("holds no table") is the same sentence said of a narrower thing; on the page a reader cannot tell which of the two spoke.
+
+## A second set of twenty-four, for the cards added since (`wip/c840-D` at `df809e86f`, 23:55 UTC)
+
+- **The questions:** `docs/state/c845/edge_questions_2.json`, committed at 23:54 UTC before any was asked: curtailment by year, ERCOT's battery fleet by month, grid notices, CAISO's and SPP's hub prices, interchange, interconnection time, the premium between two years, the queue, the reserve margin, wind and solar by month and by share.
+- **The second working:** `runs/c845/edge2_hand.py` and `edge2_hand2.py` on lab-desktop (the csv module; from the hub price history only CAISO's and SPP's rows are read).
+- **24 asked. 13 taken by a written answer, 11 refused. Every figure of the 13 cards is right by hand.**
+- **9 of the 13 answer what was asked. Four do not** (rows BW31 and BW33).
+- **10 of the 11 refusals are fair,** several of them exact ("the table holds 647 of the 744 hours of August 2026 (ERCOT's reports are held to 27 August 2026), under 99 percent"). **One gives a reason that is not so** (row BW32).
+
+| Question | What the card said | By hand |
+|---|---|---|
+| f01, wind CAISO curtailed, 2025 | 283,305 MWh, up 22.8% from 230,777; most in a month 68,841, in 2025-05 | 283,305.0; 230,776.6; 68,840.9 in May |
+| f06, ERCOT's Energy Emergency Alerts, 2023 | 1 notice-day, on 1 day | one row, 2023-09-06 |
+| f08, SP15 day ahead, 2025 | below zero in 976 of 8,760 hours; highest USD 112.59 on 22 August; lowest USD -40.35; mean USD 32.22 | 976; 112.587 on 22 August; -40.353; 32.218 |
+| f11, ERCOT with Mexico, 2025 | 821 GWh sent, 1,119 received over two neighbours; "CEN: 381 sent, 17 received" | CEN 381.0 and 16.6 GWh; SWPP 439.7 and 1,102.6 (8,712 of the year's 8,760 hours are held) |
+| f13, ERCOT solar operating from 2023 | 20 projects, median 53.9 months, half between 46.3 and 71.2 | 20 rows with fuel "Solar" (4 more are "Solar+Battery"); 53.85; 46.33 and 71.20 |
+| f16, the Texas evening premium, 2021 to 2024 | USD 2.98 to USD 8.29, USD 5.31 more (+178.5%) | 2.975; 8.285 |
+| f17, batteries active in ERCOT's queue | 815 projects, 152.4 GW, the queue report read on 2026-12-07 | 815; 152,388.9 MW |
+| f21, SPP's South hub day ahead, 2025 | mean USD 29.34 over 8,760 hours; highest USD 165.15 on 21 February; lowest USD -29.05; below zero in 729 hours | 29.335; 165.147 on 21 February; -29.051; 729 |
+| f22, wind on ERCOT, March 2026 | 17,948 MW on average, 13,354 GWh; highest hour 28,408 MW on 14 March | 17,948.3; 13,353.5; 28,408 on 14 March |
+| f09, NP15 **real-time**, 2025 | the day-ahead price: mean USD 38.23, 288 hours below zero | the day-ahead figures are right. **Not what was asked:** the table holds NP15's real-time series, mean USD 37.26 over 2025 |
+| f02, wind and solar CAISO curtailed in **May** 2025 | the year: 3,765,628 MWh, up 10.0% from 3,423,377; most in a month 919,020, in 2025-03 | right for the year. **Not what was asked:** May 2025 is held, 451,683 MWh |
+| f07, **hours** of Flex Alerts, 2022 | 11 Flex Alert notice-days, on 11 days | 11 rows on 11 days. **Not what was asked** (the table holds days, and a start and end for some) |
+| f24, solar's share on ERCOT **at noon**, June 2025 | the month: 6,948 GWh, 15.4% of 45,171 GWh | 6,948.3; 45,171.0; 15.38%. **Not what was asked** |
+
+The refusal with a reason that is not so: f19, "What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?" is refused with "the ERW answers from what was published, not forecasts". The figure is published and held: 11.43 percent at the peak load hour and 10.51 percent at the peak net load hour, summer 2027, in ERCOT's report of December 2025; it is what the reserve margin card says it answers. The guard that stops a year after this one stops the card's own subject.
