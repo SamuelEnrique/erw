@@ -48,6 +48,12 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - 09:57 UTC: the gate on fbc8443aa (A alone) passed its suite (12,905 tests), build and the reviewer link walk (594 pages, 0 faults), and stopped at check_values: `/policy`'s floor (held by a license, tolerated) and `/digest/2026-11-12`'s demand hour, which the live window rolled past on 10 December. Not a fault of the branch.
 - 10:04 UTC: B's suite faults mended (the index linked the waits page; two internal readers not named in test 12213; the records' browser store not in test 177), and the check-values rule for a rolled-out Digest hour written. 77 tests pass.
 - 10:08 UTC: the gate on 0f995a8de (A and B, task `task/c820-AB`) started; the before snapshot `s15004-before` was taken at 09:53 (29 pages, 0 failed).
+- 10:36 to 10:39 UTC: the laptop's Friday walk rows FW8 to FW16 mended on `wip/c820f-curtail` (the day-end rule, the daily carbon step on the data machine, tons over days and hours held at both, the count by record); worked.json rebuilt; record 1's builder checks its hub-average run against the tab's carbon file (21.5344 t per MW in both).
+- 10:41 UTC: the gate on 0f995a8de passed every check (suite 12,916 tests, build, check_values, routes, cross-checks, CSP, the reviewer payload) and ended NOT READY on its own worktree cleanup; the leftover removed by hand.
+- 10:45 UTC: FW7 (the validator: a column named twice, a byte order mark) on the C branch; 815 tables checked, none affected.
+- 10:47 UTC: the reviewer link walk on a local build of the AB head merged with main: 595 pages, 0 faults; scv_freeze check passes; before snapshot `s15005-AB-before` at 10:48 (29 pages, 0 failed).
+- 10:48 UTC: f95d4f780 (the gated head with main's docs-only commits) pushed to `task/c820-AB`.
+- 10:53 to 11:17 UTC, on the C branch: FW17, FW19, FW20; FW1 to FW6 (the after-tax panel); worked record 4 (the on-site gas plant, EIA's AEO2026 table and CO2 coefficient, Henry Hub); FW22 (the IRR's value as production shows it); FW21 (the energy left at midnight read by cause, both countings on record 1).
 
 ## Taken over
 
