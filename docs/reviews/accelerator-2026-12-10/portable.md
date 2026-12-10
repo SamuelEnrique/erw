@@ -2,7 +2,14 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
-## Where it stands (09:19 UTC)
+## Where it stands (09:50 UTC)
+
+- **Parts A and C are done; part B is written for everything that exists; part D goes on.**
+- **Part C: the `erw` package now checks a reader's own file on the reader's machine and sends it nowhere** (`erw.check_file`, branch `wip/c830-own-file`, row 77 of the laptop's landing file for window 1). Its 43 tests pass, one of which fails if a socket opens. **The whole test suite did not finish on the laptop:** Claude Code stopped it for low memory with 43 of 73 processes ended, 42 of them OK; the one that was not is the laptop's own (Windows blocks a map library's file here), not the branch. It was not started again; window 1's gate runs it in full when it lands the branch.
+- **Part B: window 1's Decisions page reached its branch at 09:38 UTC** and is read: step 4 of [`friday.md`](friday.md) now has its address, its click and record 1's figures, and four more rows went to window 1 (FW10 to FW13, below). **Not yet seen in a browser by the laptop:** the CO2 row, the Decisions page, Ask's own controls, the battery tab at 1440 px. The laptop has had 1.3 to 1.7 GB free since 09:42 and a build needs 2; it does not close anything it did not start. Window 2's typed Research page is not pushed yet.
+- **Windows 1 and 2 have 19 rows from the walk** (13 and 6). Mended so far: none.
+
+## Where it stood (09:19 UTC)
 
 - **Part A is done:** the count, the one screen, and the two new sections of `docs/positioning.md`.
 - **Part B (the Friday walk): walked for everything that exists,** eleven fault rows written for windows 1 and 2, and [`friday.md`](friday.md) written. Still to see in a browser: window 1's CO2 row (the laptop is short of memory for a second build just now), and the two pages not pushed yet (Decisions, Research's typed question).
@@ -64,11 +71,20 @@ Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the interna
 9. **Small words on the battery tab** (FW6, window 1): "1 years", "-0.00", session numbers shown to a reader. Open.
 10. **The validator passes a file whose header names `value` twice** (FW7, window 1), found while writing part C. Open.
 
+**On window 1's Decisions page, read on its branch before it lands (09:49 UTC), worst first:**
+
+11. **The page's count is the figure a reviewer will repeat, and it is not what it sounds like** (FW11): "869 MW across both options of each" counts every project twice, and of "448,220 t CO2 between the options" 98 percent is the gap between Texas's and California's grids for one 300 MW load. The words under it say "not savings". Do not read the line out on Friday. Open.
+12. **Record 2's carbon difference is taken over unequal hours** (FW10): Texas over 8,664 hours, California over 8,448, so California's advantage of 440,025 t is overstated by about 9,000 t. Record 3 does it rightly. Open.
+13. **"public (license needed)" in one cell of the sources** (FW12), for three price tables whose rows read here are public. Open.
+14. **A third NPV convention** (FW13): record 1 is a tax-paying owner claiming the credit; the tab's headline has no credit; the tab's panel is a standalone project selling it. With FW1, three in five minutes. Open.
+
+What is right on that page and worth saying: every record names its period, the hours or days it leaves out by date, each table with when it was read, and under each difference "Modeled. A difference, not a saving." A record a reader makes stays in the reader's browser, so on Friday make it in the browser you present from.
+
 On frozen reviewer pages, for after 20 December (listed in `friday.md`, nothing changed): Ask's second example says "By Berkeley Lab's count" and returns the ERW's own median (48.7 months against Berkeley Lab's 48.05; window 2 found the table's fault tonight); Ask's stored answer cites a table held since 21 October; the heading "Finished reports"; "Companies 0, PitchBook pending" on 55 of 70 runs.
 
 ## The walk
 
-[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night.
+[`friday.md`](friday.md): the five-minute path in six steps, with what not to click. Three of its steps are walked and written (the battery decision, the same after tax, Ask); the CO2 row is checked from window 1's files and waits for a browser read; the decision record and Research's typed answer wait for windows 1 and 2 to push them. It is read again at the end of the night. (09:50 UTC: the decision record is now written from window 1's branch, with record 1's figures: a 100 MW, 2-hour battery at ERCOT's West hub against Houston, NPV USD -2.68 million against USD -7.20 million after tax, 637 t against 501 t of CO2 avoided. Research's typed answer still waits.)
 
 **The one sentence for the room, from the walk:** at last year's prices the default battery (100 MW, 4 hours, ERCOT) does not pay back, with or without the credit, and the page says so. With 2023's prices it does (NPV USD 170.06 million). A tool that says no, and shows which assumption turns it to yes, is what the path shows.
 
