@@ -35,6 +35,20 @@ One line a step: its state and session, pushed after each. The chain file is `qu
 - C2, the source on this machine: 208 saved SCED zips (1 February to 27 August 2026, 11 GB) under `warehouse/raw/ercot_60d_sced/zips`, so the reduction makes no request. 2025 is no longer on ERCOT's public list; a pull of September to October 2026 waits (drive C has 8 GB free).
 - C3, a published figure: only full years were found (2025 9.8 TWh, S&P Global, May 2026, page refused to the reader; 2024 over 8 TWh, Modo). None covers February to August 2026, so the table stays internal.
 
+- C4, the reduction (10:00 UTC): all 208 days, none left out, each day file holding only its own operating day (checked). `ercot_sced_curtailment_hourly`, 267,180 rows, 8 entities, 8 variables: the validator passes. Wind 3.767 TWh below its limit (4.8 percent), solar 3.408 TWh (6.1 percent).
+- C5, the branch `wip/c820f-curtail` (stacked on B): the script in `warehouse/derived/`, the day files moved to `warehouse/raw/ercot_60d_sced/curtail_days`, the table in `warehouse/output/analysis_internal/` with the zips' retrieval times in its header, `site/data/curtailment/ercot_zones.json`, "Texas by zone and hour" on `/curtailment` for the internal view, the method note with results, 9 tests (the 27 August replication runs on this machine).
+- C6, California by place: CAISO's curtailment reports carry the ISO's totals only (local and system reasons, no place). Not built.
+
+## Part A item 5 (session 15005, on `wip/c820f-curtail`)
+
+- The CO2 row on `/cost-of-power/seller` for solar and wind, internal view only. `warehouse/derived/generator_carbon.py` refuses unless each month's output per MW equals the snapshot's `energy_per_mw`. Per MW, November 2025 to October 2026: ERCOT solar 620.6 t, wind 867.3 t; CAISO solar 164.5 t, wind 291.6 t. B less A is 0 t. Method section 6 of `docs/methods/battery_carbon.md`; 8 tests; typecheck clean.
+
+## Landing A and B
+
+- 09:57 UTC: the gate on fbc8443aa (A alone) passed its suite (12,905 tests), build and the reviewer link walk (594 pages, 0 faults), and stopped at check_values: `/policy`'s floor (held by a license, tolerated) and `/digest/2026-11-12`'s demand hour, which the live window rolled past on 10 December. Not a fault of the branch.
+- 10:04 UTC: B's suite faults mended (the index linked the waits page; two internal readers not named in test 12213; the records' browser store not in test 177), and the check-values rule for a rolled-out Digest hour written. 77 tests pass.
+- 10:08 UTC: the gate on 0f995a8de (A and B, task `task/c820-AB`) started; the before snapshot `s15004-before` was taken at 09:53 (29 pages, 0 failed).
+
 ## Taken over
 
 - None: no resume file of chains 800 or 805 was left in `queue/next` on 10 December.
