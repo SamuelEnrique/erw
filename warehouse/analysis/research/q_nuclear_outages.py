@@ -7,6 +7,7 @@ the plain mean of the daily outage over the days held; the worst day is the day 
 does not hold is not filled, and the count of days used is written.
 """
 
+import datetime
 import os
 
 from research_common import NoData, callout, do_file, fmt, read_table, table_line
@@ -18,6 +19,8 @@ MATCH = [("nuclear", "reactor"), ("outage", "out of service", "offline", "off li
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = set()
 COVERS = set()
+# chain 840: its span is this year; a question naming this year is still its question (a day or another year is not)
+YEARS = {str(datetime.datetime.now(datetime.timezone.utc).year)}
 TABLES = ["eia_nuclear_outages_daily"]
 ENTITY = "eia_nuclear_outages:US"
 CSV_NAME = "erw_2026_research_nuclear_outage_year.csv"

@@ -77,7 +77,21 @@ def pick(question):
     asked = sorted({m for m in ep.MEASURES if f" {m}" in w} - set(best.COVERS))
     if asked:
         return None, ("measure", [best.ASKS, ", ".join(asked)])
+    # chain 840 (the sixty questions, i02, i08, s09): a written answer covers its own span ("this year", "the latest
+    # week", "the last year"); a question that names a year, a month or a day asks for another, and goes to the general
+    # path. A module may also name words its figure needs (NEEDS): "what did a battery earn" is not "which hours earn half"
+    years = getattr(best, "YEARS", set())      # the years a module's own span is (the nuclear year: this year)
+    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years]
+    if period:
+        return None, ("period", [best.ASKS, period[0]])
+    needs = getattr(best, "NEEDS", ())
+    if needs and not any(k in w for k in needs):
+        return None, ("measure", [best.ASKS, "a figure other than the one it gives"])
     return best, ("matched", [g[0] for g in best.MATCH])
+
+
+PERIOD = re.compile(r"\b(19|20)\d{2}\b|\b(january|february|march|april|june|july|august|september|october|november|december)\b|"
+                    r"\b\d{1,2}(st|nd|rd|th)? (of )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
 
 
 def refusal(question, why, in_dir=None):
@@ -91,6 +105,9 @@ def refusal(question, why, in_dir=None):
                 f"(\"{what[0]}\"). A card about another place would be right and still not the answer.")
     elif kind == "measure":
         head = (f"The warehouse cannot answer this as it is asked: it asks for {what[1]}, which the nearest answer it holds does not give "
+                f"(\"{what[0]}\").")
+    elif kind == "period":
+        head = (f"The warehouse cannot answer this as it is asked: it names {what[1]}, and the nearest answer it holds covers its own span "
                 f"(\"{what[0]}\").")
     else:
         head = "The warehouse holds no table that answers this question as it is asked."
@@ -191,7 +208,7 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
     warehouse cannot answer it."""
     question = re.sub(r"\s+", " ", (question or "")).strip()
     mod, why = pick(question)
-    if mod is None and general_on() and (why[0] in ("place", "measure") or (why[0] == "none" and not why[1])):
+    if mod is None and general_on() and (why[0] in ("place", "measure", "period") or (why[0] == "none" and not why[1])):
         # chain 840 (part B): no written answer takes it, and it names no held grid and no subject not held: the one
         # planner plans it, and the card is shown only if the warehouse's own copy reproduces every number
         log(f"research: no written answer takes it ({why[0]}); the general path")

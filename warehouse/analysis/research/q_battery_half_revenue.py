@@ -22,6 +22,8 @@ MATCH = [("batter", "storage"), ("texas", "ercot"), ("half", "50%", "revenue", "
 # chain 825 (the laptop's row FV7): the places and the measures this answer covers; a question naming another is refused (engine.pick)
 PLACES = {"texas", "ercot"}
 COVERS = {"revenue", "earn", "price", "2-hour", "2 hour", "two-hour", "two hour"}
+# chain 840 (the sixty questions, i02): the figure is the hours that earn half; "what did it earn per MW" is another
+NEEDS = (" half ", "50%", " which hour", " what hour", " share ", "concentrat")
 TABLES = ["ercot_all_hub_prices_history"]
 HUB = "HB_BUSAVG"
 TZ = "America/Chicago"
