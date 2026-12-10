@@ -35,7 +35,17 @@ def days(month):
     return calendar.monthrange(y, m)[1]
 
 
+DESTINATIONS = ("japan", "china", "korea", "taiwan", "india", "europe", "european", "united kingdom", " uk ", "britain", "france", "germany",
+                "netherlands", "spain", "italy", "poland", "turkey", "egypt", "brazil", "chile", "mexico", "argentina", "asia",
+                "which countr", "what countr", "destination", "where did", "where do", "where does", "where was", "where were")
+
+
 def compute(in_dir=None, question=None):
+    q = " " + " ".join((question or "").lower().split()) + " "
+    hit = next((w.strip() for w in DESTINATIONS if w in q), None)
+    if hit:
+        # chain 840 (D2, window 2's row BW29): exports are held by terminal, not by destination
+        raise NoData("US LNG exports are held in total and by terminal, not by destination country")
     d = read_table("eia_gas_trade_monthly", in_dir,
                    keep=lambda c: (c["variable"] == "export_volume") & ((c["entity"] == TOTAL) | c["entity"].str.startswith(TERMINAL)))
     tot = d[d["entity"] == TOTAL]

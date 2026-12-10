@@ -6,6 +6,9 @@ stocks of crude oil excluding the Strategic Petroleum Reserve (series WCESTUS1, 
 The latest week held is compared with the same week one year before (364 days earlier, the same weekday) and with the
 plain mean of the same week in each of the five years before it. A week the table does not hold is not filled: the
 average is then not given. EIA's own five-year range is computed by EIA and can differ slightly.
+
+Chain 840 (D2, window 2's row BW27): a question that asks for stocks including the reserve reads the total (WCRSTUS1), and
+one that asks for the reserve itself reads the reserve (WCSSTUS1), the same way; any other reads commercial stocks.
 """
 
 import os
@@ -17,18 +20,35 @@ from research_common import NoData, callout, do_file, fmt, read_table, table_lin
 NAME = "crude_stocks_week"
 TITLE = "US CRUDE OIL STOCKS, THIS WEEK AGAINST THE PAST"
 ASKS = "How much commercial crude oil was in US stocks in the latest week, against a year before and the five-year average?"
-MATCH = [("crude",), ("stock", "inventor", "storage", "stored")]
+MATCH = [("crude", "strategic petroleum reserve"), ("stock", "inventor", "storage", "stored", "reserve")]      # chain 840 (BW27): the reserve asked by name
+AVOID = ("proved", "proven", " reserves", "forecast")      # chain 840 (BW27): proved reserves are not the reserve's stocks
 PLACES = set()
 COVERS = set()
+TAKES_QUESTION = True
+SERIES = {"eia:WCESTUS1": ("US commercial crude oil stocks (excluding the Strategic Petroleum Reserve)", "crude oil stocks excluding the SPR"),
+          "eia:WCRSTUS1": ("US crude oil stocks including the Strategic Petroleum Reserve", "crude oil stocks including the SPR"),
+          "eia:WCSSTUS1": ("Crude oil in the US Strategic Petroleum Reserve", "crude oil in the SPR")}
 TABLES = ["eia_petroleum_stocks_weekly"]
 ENTITY = "eia:WCESTUS1"
 CSV_NAME = "erw_2026_research_crude_stocks_week.csv"
 
 
-def compute(in_dir=None):
-    d = read_table("eia_petroleum_stocks_weekly", in_dir, keep=lambda c: (c["entity"] == ENTITY) & (c["variable"] == "stocks"))
+def series_of(question):
+    q = " " + " ".join((question or "").lower().replace("-", " ").split()) + " "
+    if " strategic " not in q and " spr " not in q and " reserve " not in q:
+        return ENTITY
+    if any(w in q for w in ("exclud", " commercial ", " not counting ", " without ", " other than ", " outside ")):
+        return ENTITY
+    if any(w in q for w in ("includ", " total ", " with the ", " plus ", " and the strategic ", " and the spr ")):
+        return "eia:WCRSTUS1"
+    return "eia:WCSSTUS1"
+
+
+def compute(in_dir=None, question=None):
+    ent = series_of(question)
+    d = read_table("eia_petroleum_stocks_weekly", in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "stocks"))
     if d.empty:
-        raise NoData("no rows of U.S. crude oil stocks excluding the SPR")
+        raise NoData(f"no rows of {SERIES[ent][1]}")
     d["day"] = d["ts_utc"].str[:10]
     by = {r["day"]: (float(r["value"]), r["retrieved_at"]) for _, r in d.iterrows()}
     last = max(by)
@@ -41,7 +61,7 @@ def compute(in_dir=None):
                      "table": TABLES[0], "read": None if v is None else v[1]})
     for w in sorted(x for x in by if x > (t - pd.Timedelta(days=364 * 2)).strftime("%Y-%m-%d") and x != last):      # the chart's two years
         rows.append({"role": "chart", "week": w, "years_before": None, "stocks_kbbl": by[w][0], "table": TABLES[0], "read": by[w][1]})
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES]}
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "entity": ent}
 
 
 def numbers(rows):
@@ -67,16 +87,17 @@ def card(rows, meta, n):
         raise NoData(f"the same week a year before ({n['year_before_week']}) is not held")
     five = (f" and {fmt(abs(n['vs_five_year_pct']), 1)}% {above(n['vs_five_year_pct'])} the five-year average" if n["vs_five_year_pct"] is not None
             else "; the five-year average is not given, a week of the five is not held")
-    sub = (f"US commercial crude oil stocks (excluding the Strategic Petroleum Reserve) were {mb(n['latest_kbbl'])} million barrels in the week of "
+    ent = meta.get("entity", ENTITY)
+    sub = (f"{SERIES[ent][0]} {'was' if ent == 'eia:WCSSTUS1' else 'were'} {mb(n['latest_kbbl'])} million barrels in the week of "
            f"{n['latest_week']}, {fmt(abs(n['vs_year_before_pct']), 1)}% {above(n['vs_year_before_pct'])} a year before{five}")
-    why = (f"EIA's weekly petroleum status report, series WCESTUS1: {fmt(n['latest_kbbl'], 0)} thousand barrels on {n['latest_week']}, "
+    why = (f"EIA's weekly petroleum status report, series {ent[4:]}: {fmt(n['latest_kbbl'], 0)} thousand barrels on {n['latest_week']}, "
            f"{fmt(n['year_before_kbbl'], 0)} on {n['year_before_week']} ({fmt(n['vs_year_before_kbbl'], 0)} thousand barrels)"
            + (f", and a five-year average of {fmt(n['five_year_avg_kbbl'], 0)} thousand barrels for the same week of the five years before. "
               "The average is the plain mean of those five weeks as the table holds them; EIA computes its own range." if n["five_year_avg_kbbl"] is not None else "."))
     ch = sorted([r for r in rows if r["role"] in ("chart", "latest")], key=lambda r: r["week"])
     ch = ch[::-1][::8][::-1]     # every eighth week back from the latest, so the frozen card's axis labels do not touch (row BW1)
     chart = {"kind": "bars_free", "x": [r["week"] for r in ch], "x_label": "Report week (every eighth)",
-             "series": [{"name": "US crude oil stocks excluding the SPR, million barrels", "type": "line", "unit": "million bbl",
+             "series": [{"name": f"US {SERIES[ent][1]}, million barrels", "type": "line", "unit": "million bbl",
                          "values": [round(r["stocks_kbbl"] / 1000, 1) for r in ch]}],
              "y_left_label": "million barrels", "decimals": 1}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,

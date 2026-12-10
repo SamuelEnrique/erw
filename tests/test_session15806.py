@@ -381,6 +381,26 @@ class ProductSpot(unittest.TestCase):
         self.assertEqual(engine.pick("What was the diesel spot price at New York Harbor in October 2026?")[0].NAME, "spot_price_day")
 
 
+class WindowTwoRows(unittest.TestCase):
+    """Chain 840 (D2): window 2's rows BW27 to BW29. Stocks with the reserve read the total; premium gasoline and LNG to a
+    country are refused with what is held."""
+
+    def test_stocks_series_and_two_refusals(self):
+        import engine
+        import q_crude_stocks
+        self.assertEqual(q_crude_stocks.series_of("What were US crude oil stocks including the Strategic Petroleum Reserve last week?"), "eia:WCRSTUS1")
+        self.assertEqual(q_crude_stocks.series_of("What were US commercial crude oil stocks, excluding the Strategic Petroleum Reserve?"), "eia:WCESTUS1")
+        self.assertEqual(q_crude_stocks.series_of("How much oil is in the Strategic Petroleum Reserve?"), "eia:WCSSTUS1")
+        self.assertEqual(q_crude_stocks.series_of("How much crude oil is in storage?"), "eia:WCESTUS1")
+        self.assertIsNone(engine.pick("How large are US proved crude oil reserves?")[0])
+        with tempfile.TemporaryDirectory() as d:
+            c = engine.answer("What was the average US retail price of premium gasoline in the latest week reported?", in_dir=d, checks=False, log=lambda *a: None)
+            self.assertIn("no premium gasoline series is held", c["refusal"])
+            c = engine.answer("How much liquefied natural gas did the United States export to Japan in the latest month held?", in_dir=d, checks=False,
+                              log=lambda *a: None)
+            self.assertIn("not by destination country", c["refusal"])
+
+
 class Lng(unittest.TestCase):
     def test_eias_total_not_the_terminals_sum(self):
         import engine

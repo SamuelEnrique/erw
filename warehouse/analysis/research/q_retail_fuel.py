@@ -8,6 +8,7 @@ held is not filled.
 """
 
 import os
+import re
 
 import pandas as pd
 
@@ -28,6 +29,10 @@ CSV_NAME = "erw_2026_research_retail_fuel_week.csv"
 
 
 def compute(in_dir=None, question=None):
+    grade = re.search(r"\b(premium|mid ?grade|mid-grade|plus)\b", (question or "").lower())
+    if grade and "gasoline" in (question or "").lower() or grade and grade.group(1) == "premium":
+        # chain 840 (D2, window 2's row BW28): a grade the table does not hold is refused, not answered with regular
+        raise NoData(f"no {grade.group(1)} gasoline series is held; the table holds US regular gasoline, all grades together, and diesel")
     asked = named_month(question)
     d = read_table("eia_retail_fuel_prices", in_dir, keep=lambda c: c["entity"].isin(list(FUELS)) & (c["variable"] == "retail_price"))
     if d.empty:
