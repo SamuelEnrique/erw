@@ -1347,7 +1347,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "as the notes give it: at most ten events, newest first, each one sentence with its number as the source gives it, its date "
         "as YYYY-MM (or YYYY-MM-DD) taken from the cited source, and its sources; an event the notes do not date inside that span is "
         "left out, and so is one the notes date by its year alone. Take first the events an investor asks about: a company's listing "
-        "or its largest round, a federal loan or award, a licence or permit, a construction start, a first operation; when the notes "
+        "or its largest round, a federal loan or award, a licence or permit, a construction start, a first operation, a supply or "
+        "offtake agreement with a named buyer (the buyer, the MW and the plant), spread across the whole span, not the latest "
+        "months alone (chain 825: the verdicts on run 1a6cba missed agreements of January and September); when the notes "
         "hold more than ten, the larger and the later stand. An out-of-scope line names a neighbouring subject and why it is left "
         "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
         "known, decided or proven), each as a question, with one sentence on why it is open and the sources that raise it. "
@@ -2019,6 +2021,7 @@ _DOWN = re.compile(r"\b(?:fall(?:s|ing)?|fell|declin(?:e|es|ing|ed)|drop(?:s|pin
 
 _REACH = re.compile(r"\b(?:of all|than (?:any|all|every)|among all|all (?:other )?(?:power |energy )?sources|top of|highest of any|"
                     r"thanks to|driven by|because|as a result|have added|has added|added by|lifted by|pushed by|led by|"
+                    r"keeps? adding|(?:are|is) adding|points? to|signals?|set to|poised|on track|will\b|"
                     r"as \w+ (?:approach|near|loom|arrive|come)\w*|despite|after years)\b", re.I)
 
 
@@ -2234,6 +2237,25 @@ def usd_amounts(text):
         n, unit = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
         out.append(float(n.replace(",", "")) * (1000 if unit == "billion" else 1))
     return out
+
+
+def capital_lead(fact, rounds, log):
+    """Chain 825 (run 148211: "The only private-round rows are absent, so the other public items are ..."): when every
+    Capital row is public money, the lead is written in code from the rows, each with its amount, company and month, so
+    no sentence about rows the writer could not see is left half cut."""
+    if not rounds or not all(_PUBLIC_MONEY.search(f"{x.get('kind', '')} {x.get('investors') if isinstance(x.get('investors'), str) else ''}") for x in rounds):
+        return fact
+    if not re.search(r"\b(?:rows?|absent|only|other|Next come)\b", fact.get("text", "")) and fact.get("text"):
+        return fact
+    parts = []
+    for x in rounds[:4]:
+        amt = re.sub(r"^(up to |more than |about )?([\d.,]+) (million|billion) USD$", lambda m: f"{m.group(1) or ''}USD {m.group(2)} {m.group(3)}", x["amount"]) if isinstance(x["amount"], str) else ""
+        when = iso_in_words(x["date"]) if isinstance(x.get("date"), str) else ""
+        parts.append(f"{amt} to {x['company']}" + (f" ({when})" if when else ""))
+    lead = (", ".join(parts[:-1]) + " and " + parts[-1]) if len(parts) > 1 else parts[0]
+    text = f"The Capital rows are public money: {lead}. No private round is among them."
+    log(f"    capital fact: every row is public money; the lead is written from the rows: {text[:140]!r}")
+    return {"text": text, "sources": sorted({i for x in rounds[:4] for i in x["sources"]})}
 
 
 def largest_checked(fact, rounds, changed, log):
@@ -2747,7 +2769,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), "rounds": rounds},
+              "capital": {"fact": capital_lead(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), rounds, log), "rounds": rounds},
               "incumbents": {"fact": F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}

@@ -327,6 +327,9 @@ TITLE_WORDS = {
     ("ercot_large_load_status", "observed_simultaneous_peak_mw"): "ERCOT's approved large loads at their highest hour together",
     ("ercot_large_load_status", "new_submissions_mw"): "large-load requests newly submitted to ERCOT, MW",
     ("ercot_large_load_status", "new_submissions_count"): "large-load requests newly submitted to ERCOT",
+    # run 148211: "Time adjusted capacity, nuclear, all rose in 2025"
+    ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "time_adjusted_capacity"): "US nuclear capacity in operation, averaged over the year's months",
+    ("eia_capacity_factors_annual", "eia_epa_cf:nuclear:all", "capacity_factor"): "US nuclear capacity factor",
 }
 FULL_YEARS_ONLY = {"nuclear_fleet_status"}      # chain 825: yearly rows built from daily data, drawn for ended years only
 DERIVED_OK = {
@@ -390,7 +393,11 @@ def thin_ends(pts, counts, log=None, what=""):
 # months (the durations summary): 5.44 years is 65.3 months. A trend is not drawn with a series that measures what an
 # earlier trend's chart already measures: the same id, the same table, entity and variable, or a pair named here.
 SAME_MEASURE = {("interconnection_queue_summary", "on_median_years_to_operation"): "median time from request to operation",
-                ("interconnection_durations_summary", "median_months"): "median time from request to operation"}
+                ("interconnection_durations_summary", "median_months"): "median time from request to operation",
+                # chain 825 (run 148211 drew both as two trends): the fleet's capacity, by EIA's monthly survey and by its
+                # daily outage file, is one measure; a tuple names the place both keys share
+                ("eia_capacity_factors_annual", "time_adjusted_capacity"): ("nuclear fleet capacity", "US", "eia_epa_cf:nuclear:all"),
+                ("nuclear_fleet_status", "capacity_mw"): ("nuclear fleet capacity", "US", "nuclear_fleet:US")}
 
 
 def measure_key(e):
@@ -398,6 +405,10 @@ def measure_key(e):
     if e.get("source") == "ERW":
         same = SAME_MEASURE.get((e.get("table"), e.get("variable")))
         parts = str(e.get("entity", "")).split(":")
+        if isinstance(same, tuple):      # (measure, place, the one entity it holds for)
+            if str(e.get("entity", "")) == same[2]:
+                return ("measure", same[0], same[1])
+            same = None
         if same and (len(parts) < 3 or parts[2] == "all"):
             return ("measure", same, parts[1] if len(parts) > 1 else parts[0])
         return ("erw", e.get("table"), e.get("entity"), e.get("variable"))
@@ -431,9 +442,9 @@ def one_chart_a_measure(picks, by_id, log=None):
 def title_of(table, entity, variable):
     """A series' title as a chart shows it: what it measures, then where, without the warehouse's codes."""
     words = (DERIVED_OK.get(table) or {}).get(variable) if isinstance(DERIVED_OK.get(table), dict) else None
-    words = words or TITLE_WORDS.get((table, variable))
-    if words and (table, variable) in TITLE_WORDS:
-        return words      # the words name the place already
+    own = TITLE_WORDS.get((table, entity, variable)) or TITLE_WORDS.get((table, variable))
+    if not words and own:
+        return own      # the words name the place already
     what = words or variable.replace("_", " ")
     where = str(entity).split(":", 1)[1] if ":" in str(entity) else str(entity)
     where = where.replace(":", ", ").replace("_", " ")
