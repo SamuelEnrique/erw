@@ -27,7 +27,8 @@ import { lastTwelve, monthsOf, span, type YearFile } from "@/lib/datacenter";
 import { afterTax, FEDERAL_RATE, type TaxInputs } from "@/lib/battery/aftertax";
 import { defaultsOf } from "@/lib/battery/finance";
 import { COSTS } from "@/lib/batterystack";
-import type { DecisionRecord, Option, TableRead } from "@/lib/decisionrecord";
+import type { DecisionRecord, Option } from "@/lib/decisionrecord";
+import { tableReads } from "@/lib/decisiontables";
 
 type Facts = { publishers: string; license: string; status: string; retrieved: string };
 type BatteryOption = { hub: string; months: string[]; days: number[]; revenue_usd_per_mw_year: number; days_carbon: number; days_out_list: string[]; t_avoided_per_mw: number };
@@ -47,11 +48,7 @@ const FILES: Record<string, YearFile[]> = {
   caiso: [caiso2025, caiso2026] as unknown as YearFile[],
 };
 
-const stamp = (s: string) => (/^\d{8}T\d{6}Z$/.test(s) ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)} ${s.slice(9, 11)}:${s.slice(11, 13)} UTC` : s);
-const tablesOf = (names: string[]): TableRead[] => names.map((t) => {
-  const f = WORKED.tables[t];
-  return f ? { table: t, publishers: f.publishers, license: f.license, status: f.status, retrieved: stamp(f.retrieved) } : { table: t, publishers: "not registered", license: "not registered", retrieved: "not read" };
-});
+const tablesOf = tableReads;
 const monthWords = (m: string) => new Date(`${m}-01T00:00:00Z`).toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 const span2 = (a: string, b: string) => `${monthWords(a)} to ${monthWords(b)}`;
 const plural = (n: number, one: string, many: string) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
