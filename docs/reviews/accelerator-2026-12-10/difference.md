@@ -148,6 +148,7 @@ Added in part D of chain 830 on 10 December 2026. The same count, by the same ru
 - **Its carbon method is published and peer-reviewed** and traces imports to the plants that made them [E2]. The ERW uses EIA's average rates and says so.
 - **It states its quality in numbers** (completeness, uptime, a three-month correction window) [E3, E4]. The ERW lists its gaps and promises none of the three.
 - **It has a product for battery operators with a measured result** [E7]. The ERW's battery page is a model of a past year, in review.
+- **On the marginal rate, a third neighbor is ahead of all three (added 10 December 2026, 12:11 UTC).** The row "Get a marginal emission rate" above reads "no" or "not found" in every column. WattTime's published study of a 75 MW, 300 MWh battery in California [W1] measures that battery with marginal and combined-margin emission rates: 7,981 t of CO2 avoided over 2024 on the combined-margin rate (its page 17), where the hourly average rate shows 1,387 t added (its page 22). It says of the average-rate framework that it "is not meant to measure the emissions impact of an intervention (like operating a BESS)" (its page 21). The ERW's new battery carbon figure is at the average rate, the only rate the warehouse holds, and its method note says marginal rates "are the measure a decision should rest on" (`docs/methods/battery_carbon.md`). For what a battery does to emissions, WattTime's measure is the better one and the ERW does not have it.
 
 ### 7.4 What the count says the ERW adds beside these two
 
@@ -181,6 +182,10 @@ Fetched between 09:01 and 09:22 UTC, 22 requests in all, each host's robots file
 | H6 | `https://www.eia.gov/electricity/gridmonitor/main-KDG32MDZ.js` | The page's script, read only to learn where its About text is kept and what its dashboard panels are named | `5118299a11da` |
 | H7 | `https://www.eia.gov/electricity/930-content/about.html` | "About the EIA-930 data": the data elements, their timing, the emissions method, the downloads | `3f99228141fd` |
 | H9 | `https://www.eia.gov/electricity/930-content/notes-sources/all-visuals.html` | The source line and disclaimer under every chart | `1065016a6a73` |
+| W0 | `https://watttime.org/robots.txt` | Whether the host may be read: it disallows nothing | not kept: read through a fetch tool that saves text pages nowhere |
+| W1 | `https://watttime.org/wp-content/uploads/2025/11/WattTime-Analysis-MeasuringTheCarbonImpactOfBatteryEnergyStorageSystems-202511-vFinal.pdf` | WattTime, "Measuring the Carbon Impact of Battery Energy Storage Systems", November 2025, 31 pages: its battery "BESS 3" (page 9), the baseline run's energy and avoided CO2 (page 17), the sentence on the attributional framework (page 21), the summary table (page 22). The address is the one window 1's method note cites | `8dac8cd8cf42` |
+
+W1 was fetched at 12:07 UTC on 10 December 2026 and W0 between 12:09 and 12:11, two requests, and not in the order this section otherwise kept: the PDF first, its host's robots file after. The PDF was read as text and nothing in it was run.
 
 ### 7.6 What could not be read, and what is therefore not said
 
