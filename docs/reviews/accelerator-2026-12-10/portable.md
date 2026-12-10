@@ -2,9 +2,9 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
-## In six lines (11:53 UTC)
+## In six lines (12:56 UTC)
 
-1. **What is on the site's main line now:** window 1's first landing (11:40 UTC), the carbon row and the Decisions page as they stood before tonight's mends. The CO2 row prints 4,502 t; the mended one prints 4,721 t. That one figure tells you which state you are looking at.
+1. **What is on the site's main line now:** window 1's first landing (11:40 UTC), the carbon row and the Decisions page as they stood before tonight's mends. The CO2 row prints 4,502 t; the mended one prints 4,721 t. That one figure tells you which state you are looking at. **Three landings are still to come, in this order of need:** the second (every mend up to 11:31 UTC, the fourth record, the `erw` package's own-file check), in window 1's gate since 12:21 UTC; the Research page that step 5 shows, which failed the gate once on two modules of one name, was mended by window 2 at 12:45 UTC and is asked for again; and six later mends (FW24 to FW29, 12:27 UTC), which change no figure of Friday's path: they change words on the records, the look of step 4's screen, and the carbon note's answer to the published study that step 3 cites.
 2. **What to open on Friday:** [`friday.md`](friday.md). Its first screen is the five minutes, what main prints now, five things not to do and a sentence for each record if it is pointed at.
 3. **The rows:** 42 with the other windows (30 for window 1, 12 for window 2). 37 are mended on their branches (six of them, FW24 to FW29, since 12:27 UTC), none of those mends has landed, 5 are open: FW18 and FW30 (window 1); FV1 and FV4 (after 20 December), FV3 (window 2's one statement for you).
 4. **Yours to decide:** the five questions at the foot of this page, the IRR ruling window 1 left for you (in the list of rows), and window 2's three questions in its `window2.md`.
