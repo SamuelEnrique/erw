@@ -172,6 +172,18 @@ class ARoundTheCompaniesTableHoldsIsACapitalRow(unittest.TestCase):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("row = round_row(p[\"name\"], got, p[\"sources\"])", src)
 
+    def test_the_lead_does_not_say_no_private_round_above_one(self):
+        rounds = [{"date": "2026-10-27", "company": "Constellation Energy", "kind": "Conditional loan commitment", "amount": "up to 5 billion USD",
+                   "investors": "U.S. Department of Energy", "sources": ["S3"]},
+                  {"date": "2026-02", "company": "Alva Energy", "kind": "Series A", "amount": "33 million USD", "investors": "Playground Global", "sources": ["S148"]}]
+        fact = {"text": "Among the public money found is a conditional loan commitment of up to USD 5 billion to Constellation Energy. The rows hold no private rounds.", "sources": ["S3"]}
+        got = R.capital_lead(fact, rounds, lambda *_: None)
+        self.assertNotIn("no private", got["text"])
+        self.assertTrue(got["text"].endswith("One private round is among the rows: Alva Energy's Series A of USD 33 million (February 2026)."), got["text"])
+        self.assertEqual(got["sources"], ["S148", "S3"])
+        same = {"text": "The rows are loans and one venture round.", "sources": ["S3"]}
+        self.assertEqual(R.capital_lead(same, rounds, lambda *_: None), same)
+
 
 class TheListsOwnAnd(unittest.TestCase):
     def test_one_and(self):

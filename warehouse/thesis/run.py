@@ -2478,7 +2478,20 @@ def capital_lead(fact, rounds, log):
     """Chain 825 (run 148211: "The only private-round rows are absent, so the other public items are ..."): when every
     Capital row is public money, the lead is written in code from the rows, each with its amount, company and month, so
     no sentence about rows the writer could not see is left half cut."""
-    if not rounds or not all(_PUBLIC_MONEY.search(f"{x.get('kind', '')} {x.get('investors') if isinstance(x.get('investors'), str) else ''}") for x in rounds):
+    private = [x for x in rounds or [] if not _PUBLIC_MONEY.search(f"{x.get('kind', '')} {x.get('investors') if isinstance(x.get('investors'), str) else ''}")]
+    if private and re.search(r"\bno private rounds?\b", fact.get("text") or "", re.I):
+        # chain 845 (nuclear run 655576): the lead said "The rows hold no private rounds" above a row of Alva Energy's
+        # Series A, which the Companies table's confirmed round had made a row. The sentence goes; the rows say it
+        x = private[0]
+        amt = re.sub(r"^(up to |more than |about )?([\d.,]+) (million|billion) USD$", lambda m: f"{m.group(1) or ''}USD {m.group(2)} {m.group(3)}", x["amount"]) if isinstance(x["amount"], str) else ""
+        when = iso_in_words(x["date"]) if isinstance(x.get("date"), str) else ""
+        kept = [s_ for s_ in sentences(fact["text"]) if not re.search(r"\bno private rounds?\b", s_, re.I)]
+        if amt and isinstance(x.get("kind"), str):
+            kept.append(f"{'One private round is' if len(private) == 1 else 'Private rounds are'} among the rows{'' if len(private) == 1 else ', the latest'}: "
+                        f"{x['company']}'s {x['kind']} of {amt}" + (f" ({when})." if when else "."))
+        log(f"    capital fact: the lead said no private round and the rows hold {len(private)}; written from the rows: {kept[-1][:120]!r}")
+        return {"text": " ".join(kept), "sources": sorted(set(fact.get("sources") or []) | set(x["sources"]))}
+    if not rounds or private:
         return fact
     if not re.search(r"\b(?:rows?|absent|only|other|Next come)\b", fact.get("text", "")) and fact.get("text"):
         return fact
