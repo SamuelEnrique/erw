@@ -27,10 +27,12 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 3. **A 50 MW flexible load in California in the curtailment hours against the same energy flat** (January to November 2026):
    - A, in the 3,078 hours used of 3,180 with at least 50 MWh curtailed: 153,900 MWh, USD 2,070,725 (USD 13.46 per MWh), 11,731.6 t (76.2 kg per MWh).
    - B, the same energy flat at 19.1991 MW: USD 4,461,256 (USD 28.99 per MWh), 19,789.6 t (128.6 kg per MWh).
-4. **The same 300 MW load in Texas, on the grid or on its own gas plant** (November 2025 to October 2026; on the branch, lands with part C):
-   - A, ERCOT LZ_NORTH: USD 89,539,548 for the year's energy; 790,891 t over the 8,664 hours ERCO's intensity is held (304.3 kg per MWh).
-   - B, an aeroderivative gas turbine on site (EIA, AEO2026, Table 3: 9,447 Btu per kWh, USD 5.97 per MWh variable and USD 9.99 per kW a year fixed O&M, 2025 dollars), gas at Henry Hub by month (mean USD 3.58 per MMBtu): fuel USD 88,901,953, O&M USD 18,686,160, so USD 107,588,113; 1,299,186 t over the same hours at EIA's 52.91 kg per MMBtu (499.8 kg per MWh).
-   - Not in B's dollars: its capital, USD 682.5 million overnight for 300 MW, shown in a row and not annualized. Not in A's: delivery and demand charges. No spare unit or outage is counted for B.
+4. **The same 300 MW load in Texas, on the grid or on a simple-cycle gas turbine on site** (November 2025 to October 2026; on the branch, lands with part C; mended for the laptop's row FW23):
+   - A, ERCOT LZ_NORTH: USD 89,539,548 for the year's energy; 790,891 t over the 8,664 hours ERCO's intensity is held (304.3 kg per MWh). Record 2 counts the same load over the 8,352 hours California also holds (759,364 t); a row says so.
+   - B, an aeroderivative gas turbine on site (EIA, AEO2026, Table 3: 9,447 Btu per kWh, USD 5.97 per MWh variable and USD 9.99 per kW a year fixed O&M, 2025 dollars), gas at Henry Hub by month (mean USD 3.58 per MMBtu): USD 107,588,113; 1,299,186 t over the same hours. B less A: +USD 18,048,565 and +508,296 t.
+   - The combined cycle beside it, worked the same way (627 MW a unit, 6,226 Btu per kWh): USD 72,631,126 and 856,222 t; against A, -USD 16,908,422 and +65,332 t. The sign of the dollars turns on which plant; the record names the turbine in its question and gives both.
+   - Not in B's dollars: its capital, USD 617.4 million overnight for 300 MW at Texas's figure (Table 4, TRE, USD 2,058 per kW; nationally USD 2,275), shown in a row and not annualized. Not in A's: delivery and demand charges. No spare unit or outage is counted for B.
+   - The page's count now counts the shared load once: 4 records, 450 MW.
 
 ## Screenshots at 1280 px (a local build of the part C branch, internal view, 10 December 2026, 11:19 UTC)
 
