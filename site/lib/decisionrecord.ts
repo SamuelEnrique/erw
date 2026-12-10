@@ -43,6 +43,9 @@ export type DecisionRecord = {
   // the laptop's row FW27 (a): a second counting of both options' tons, with the words that name it, so the citation
   // line carries both where the page shows both (worked record 1: the charge left at a day's end counted)
   tAlt?: { a: number; b: number; words: string };
+  // chain 840, session 15802: the same tons at the marginal rate (EPA AVERT, 2023 fleet), beside the average figures,
+  // which are unchanged; the count stays at the average rate. Null with its why where the marginal rate is not held.
+  tm?: { a: number | null; b: number | null; aWhy?: string; bWhy?: string; words: string };
 };
 
 export const STORE = "erw.decisions.v1";
@@ -96,7 +99,9 @@ export function citation(r: DecisionRecord): string {
   // FW27 (b): a span is said once: the record's span is left out where its words already hold it
   const once = (over: string | undefined, words: string) => (!over || words.includes(over.split(";")[0].trim()) ? "" : over);
   const uo = once(r.usdOver, r.usdWords), to = once(r.tOver, r.tWords);
-  return `ERW decision record "${r.question}" ${side(r.a)}; ${side(r.b)}; B less A: ${du === null ? "USD not held" : usdWords(du)}, ${dtw}. `
+  const tmd = r.tm ? difference(r.tm.a, r.tm.b) : null;
+  const tmw = r.tm ? ` At the marginal rate (${r.tm.words}): A ${r.tm.a === null ? "not held" : tWords(r.tm.a)}, B ${r.tm.b === null ? "not held" : tWords(r.tm.b)}, B less A ${r.tSame ? "the same dispatch" : tmd === null ? "not held" : tWords(tmd)}.` : "";
+  return `ERW decision record "${r.question}" ${side(r.a)}; ${side(r.b)}; B less A: ${du === null ? "USD not held" : usdWords(du)}, ${dtw}.${tmw} `
     + `${r.period}; ${uo ? `dollars ${uo}, ` : ""}${r.usdWords}; ${to ? `tons ${to}, ` : ""}${r.tWords}. Modeled under the record's assumptions, at average carbon rates. Tables: ${r.tables.map((t) => t.table).join(", ")}. `
     + `Made ${r.made.slice(0, 16).replace("T", " ")} UTC. Method: ${METHOD}`;
 }

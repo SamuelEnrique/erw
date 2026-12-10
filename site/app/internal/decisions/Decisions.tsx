@@ -16,13 +16,18 @@ const tons = (v: number | null, signed = false) => (v === null ? null : `${signe
 // the laptop's row FW29: its own block under the figure, at the small type's own leading, so it does not take the figure's
 const Over = ({ w }: { w?: string }) => (w ? <span className="block text-xs leading-snug text-muted" data-over>{w}</span> : null);
 
-function Side({ o, usdOver, tOver }: { o: Option; usdOver?: string; tOver?: string }) {
+// chain 840, session 15802: the tons at the marginal rate, under the average figure, where the record holds them
+const Marginal = ({ t, why }: { t: number | null | undefined; why?: string }) => (t === undefined ? null
+  : <p className="text-sm tabular-nums" data-tm>{t === null ? <span className="text-muted">at the marginal rate: not held{why ? `, ${why}` : ""}</span> : <>{tons(t)} <span className="text-xs text-muted">at the marginal rate</span></>}</p>);
+
+function Side({ o, usdOver, tOver, tm, tmWhy }: { o: Option; usdOver?: string; tOver?: string; tm?: number | null; tmWhy?: string }) {
   return (
     <div className="border border-rule p-2" data-option={o.label.slice(0, 1)}>
       <p className="text-sm font-semibold">{o.label}</p>
       <p className="text-xs text-muted">{o.place}, {o.mw.toLocaleString("en-US", { maximumFractionDigits: 2 })} MW</p>
       <p className="mt-1 text-lg tabular-nums" data-usd>{usd(o.usd) ? <>{usd(o.usd)}<Over w={o.usdOver ?? usdOver} /></> : <span className="text-sm text-muted">USD not held: {o.usdWhy}</span>}</p>
       <p className="text-lg tabular-nums" data-t>{tons(o.t) ? <>{tons(o.t)}<Over w={tOver} /></> : <span className="text-sm text-muted">t CO2 not held: {o.tWhy}</span>}</p>
+      <Marginal t={tm} why={tmWhy} />
       {o.rows?.length ? (
         <dl className="mt-1 text-xs">
           {o.rows.map(([k, v]) => (
@@ -47,16 +52,17 @@ function Record({ r, onRemove }: { r: DecisionRecord; onRemove?: () => void }) {
   return (
     <article className="mb-6 border-t-2 border-ink pt-2" data-record={r.id} data-record-from={r.from}>
       <h2 className="text-lg font-semibold">{r.question}</h2>
-      <p className="text-xs text-muted">{r.period}. Dollars: {r.usdWords}. Tons: {r.tWords}.</p>
+      <p className="text-xs text-muted">{r.period}. Dollars: {r.usdWords}. Tons: {r.tWords}.{r.tm ? ` At the marginal rate: ${r.tm.words}.` : ""}</p>
       <div className="mt-2 grid gap-2 md:grid-cols-[1fr_1fr_14rem]">
-        <Side o={r.a} usdOver={r.usdOver} tOver={r.tOver} />
-        <Side o={r.b} usdOver={r.usdOver} tOver={r.tOver} />
+        <Side o={r.a} usdOver={r.usdOver} tOver={r.tOver} tm={r.tm?.a} tmWhy={r.tm?.aWhy} />
+        <Side o={r.b} usdOver={r.usdOver} tOver={r.tOver} tm={r.tm?.b} tmWhy={r.tm?.bWhy} />
         <div className="border border-rule bg-panel p-2" data-difference>
           <p className="text-sm font-semibold">B less A</p>
           <p className="mt-1 text-lg tabular-nums">{usd(du, true) ?? <span className="text-sm text-muted">not held</span>}</p>
           {r.tSame
             ? <p className="text-sm" data-t-same>{r.tSame}</p>
             : <p className="text-lg tabular-nums">{tons(dt, true) ?? <span className="text-sm text-muted">not held</span>}</p>}
+          {r.tm && !r.tSame ? <p className="text-sm tabular-nums" data-tm-difference>{tons(difference(r.tm.a, r.tm.b), true) ?? <span className="text-muted">not held</span>} <span className="text-xs text-muted">at the marginal rate</span></p> : null}
           <p className="mt-1 text-xs text-muted">Modeled. A difference, not a saving.</p>
         </div>
       </div>
