@@ -96,7 +96,11 @@ REPORT_MILLS += ("marketsandmarkets.com", "grandviewresearch.com", "precedencere
                  "karmactive.com", "safeguard.sh", "brownstoneresearch.com", "banthebots.org", "heygotrade.com",
                  "yournews.com", "streamlinefeed.co.ke", "bizpacreview.com", "fusionbenchmark.com", "smrintel.com",
                  "venturecapitaltracker.com", "jaredwatkins.com", "theinnovationattorney.com", "valueaddvc.com",
-                 "techwiredaily.net", "dopeswagyolo.com", "unite.ai")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
+                 "techwiredaily.net", "dopeswagyolo.com", "unite.ai",
+                 # chain 825 (run 1a6cba of 10 December): an investing app's "statistics" page behind the fleet's figures,
+                 # a site of machine-written articles behind the uprates' total, a story aggregator behind the restart
+                 # dates and a writer's own site behind a restart's delay, each where EIA, the NRC or the company says it
+                 "walnutinvest.com", "energy.ai.studio", "voltgridnews.com", "rogerrapoport.com")      # data vendors (cbinsights, dealroom, tracxn) stay readable and labeled: the ruling of 8 October
 SEARCH_BLOCKED = list(LICENSED_HOSTS) + list(REPORT_MILLS)
 # A report mill's release on a newswire (a run of 5 December cited "Electrical Asset Management Software Market
 # Outlook Report 2026-2035 ... 11.5% CAGR and 11.29 billion opportunity" on GlobeNewswire for its incumbents). The wires

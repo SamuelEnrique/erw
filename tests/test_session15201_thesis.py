@@ -86,6 +86,33 @@ class Investors(unittest.TestCase):
         self.assertEqual(R.lead_from_page(r, "Aalo Atomics", "100", ["S1"]), ("", ""))
 
 
+class Cuts(unittest.TestCase):
+    def test_a_sentence_that_leans_on_a_cut_one_goes_with_it(self):
+        r = researcher(("https://test.invalid/n", "A page written for the test", "Reviews are set by the Commission."))
+        text, n = R.only_confirmed(r, "Staff expect over 30 applications against targets of 6 and 9 months. Reviews that run past those targets would push capacity later.",
+                                   ["S1"], log, "risk")
+        self.assertEqual((text, n), ("", 2))
+
+    def test_a_sentence_after_a_kept_one_stays(self):
+        r = researcher(("https://test.invalid/n", "A page written for the test", "Staff expect over 30 applications."))
+        text, _ = R.only_confirmed(r, "Staff expect over 30 applications. Reviews that run past those targets would push capacity later.", ["S1"], log, "risk")
+        self.assertEqual(text, "Staff expect over 30 applications. Reviews that run past those targets would push capacity later.")
+
+    def test_a_closing_size_no_source_holds_is_cut_and_the_event_stays(self):
+        r = researcher(("https://test.invalid/v", "A page written for the test", "DOE announced a conditional commitment of up to $4.2 billion to Vistra."))
+        text, n = R.only_confirmed(r, "DOE announced a conditional commitment of up to USD 4.2 billion to Vistra for uprates at three plants that would add 433 MW.",
+                                   ["S1"], log, "last twelve months")
+        self.assertEqual((text, n), ("DOE announced a conditional commitment of up to USD 4.2 billion to Vistra for uprates at three plants.", 0))
+        text, _ = R.only_confirmed(r, "The program aims high, which aims for 2.5 GW by 2027.", ["S1"], log, "t")
+        self.assertEqual(text, "")      # what is left is too short to stand: the sentence is cut
+
+    def test_the_largest_over_a_larger_amount_is_written_among(self):
+        fact = {"text": "The largest public money is a federal loan of up to USD 5 billion. Next come two loans.", "sources": ["S1"]}
+        changed = [{"date": "2026-02", "text": {"text": "DOE closed a USD 26.5 billion federal loan package.", "sources": []}}]
+        got = R.largest_checked(fact, [], changed, log)
+        self.assertEqual(got["text"], "Among the public money is a federal loan of up to USD 5 billion. Next come two loans.")
+
+
 class Tables(unittest.TestCase):
     def test_a_corrected_copy_is_read_in_place_of_the_warehouse_table(self):
         with tempfile.TemporaryDirectory() as main, tempfile.TemporaryDirectory() as over:

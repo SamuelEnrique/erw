@@ -641,7 +641,10 @@ class NinthRound(unittest.TestCase):
                    {"date": "2026-08", "text": {"text": "Test Reactor Co disclosed a USD 1 billion Series B at a reported USD 6 billion valuation.", "sources": []}}]
         fact = {"text": "The largest public money is a federal loan of up to USD 1.9 billion. The largest private round is the USD 1 billion Series B at Test Reactor Co.", "sources": ["S1"]}
         got = R.largest_checked(fact, rounds, changed, log)
-        self.assertEqual(got["text"], "The largest private round is the USD 1 billion Series B at Test Reactor Co.")      # a valuation is no round
+        # chain 825: "The largest X is Y" over a larger amount is written "Among the X is Y" (cutting it left "Next come ...");
+        # a valuation is no round, so the private round's sentence stands
+        self.assertEqual(got["text"], "Among the public money is a federal loan of up to USD 1.9 billion. The largest private round is the USD 1 billion Series B at Test Reactor Co.")
+        self.assertNotIn("The largest public money", got["text"])
         self.assertEqual(got["sources"], ["S1"])
         self.assertEqual(R.largest_checked(fact, rounds, changed[1:], log)["text"], fact["text"])      # nothing larger: both stand
         self.assertEqual(R.usd_amounts("a USD 1 billion round at a reported USD 6 billion valuation; 470 million USD; $2.5 billion"), [1000.0, 470.0, 2500.0])

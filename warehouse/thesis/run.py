@@ -972,7 +972,7 @@ MARKET_STAGES = ("market research", "market research companies", "market structu
 # reading pass, only for one short pass on what the kept research lacks; its two structure calls read the notes of
 # several runs, so each may cost more than a plain run's. Measured on the runs of 6 December (a structure call about
 # USD 3 a million tokens read and 15 written): three runs' notes and cited sources are about 49,000 tokens read.
-POOLED_USD = {"market research gaps": 0.20, "market structure": 0.27, "market structure rest": 0.24, "series pick": 0.02,
+POOLED_USD = {"market research gaps": 0.18, "market structure": 0.27, "market structure rest": 0.24, "series pick": 0.02,
               "market write": 0.06, "policy pick": 0.03}
 CONNECTOR_NOTE = "Connect PitchBook or Harmonic to fill this"
 COMPANY_COLUMNS = ["Company", "What it sells", "Founders", "Stage", "Raised", "Investors", "Founded", "Location", "Signal", "Source"]
@@ -1634,6 +1634,15 @@ def sentences(t):
     return out
 
 
+_LEANS = re.compile(r"^(?:Next|Then|These|Those|This|That|Such|It|They|Its|Their|The rest|Both|Either|Neither)\b|"
+                    r"\b(?:th(?:ose|ese)|such|that|the same) (?:targets?|figures?|amounts?|loans?|deadlines?|dates?|reviews?|plans?|"
+                    r"projects?|applications?|commitments?|numbers?|limits?|goals?)\b")
+
+
+_SIZING = re.compile(r",?\s+(?:(?:that|which) (?:would |will |also |aims? (?:for|to) |is expected to )*(?:add|support|bring|return|total|reach)s?\b|"
+                     r"adding\b|totall?ing\b|to add\b|supporting (?:about|some|nearly|up to)\b|aiming (?:for|at)\b)(?:[^.;]|\.(?=\d))*\d(?:[^.;]|\.(?=\d))*")
+
+
 def only_confirmed(r, t, ids, log, where):
     """(the text without the sentences that hold a number no cited source holds, how many were cut). `ids` is the row's
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
@@ -1663,6 +1672,12 @@ def only_confirmed(r, t, ids, log, where):
     lost = False
     for i, s in clauses:
         if i == 0:
+            # chain 825 (run 1a6cba): a sentence that leans on the one just cut ("Reviews that run past those targets
+            # would push uprate capacity later", "Next come ...") no longer says anything alone and goes with it
+            if lost and _LEANS.search(s):
+                cut += 1
+                log(f"    {where}: a sentence leans on the one cut before it; cut: {s[:140]!r}")
+                continue
             lost = False
         if lost:
             continue
@@ -1723,6 +1738,18 @@ def only_confirmed(r, t, ids, log, where):
                 ids.extend(added)
                 pool = more
                 log(f"    {where}: its figures stand in {', '.join(added)}, added to its sources: {s[:100]!r}")
+        if bad and "without its sizing clause" not in where:
+            # chain 825 (run 1a6cba): "... to Vistra for uprates at Beaver Valley, Davis-Besse and Perry that would add
+            # 433 MW" lost the whole event for its closing size; the clause that only sizes what the sentence said goes,
+            # and the rest is read again
+            shorn = _SIZING.sub("", s).rstrip(" ,")
+            if shorn != s and len(shorn.split()) >= 6:
+                shorn = shorn if re.search(r"[.;!?]$", shorn) else shorn + ("." if s.rstrip().endswith(".") else "")
+                again, n = only_confirmed(r, shorn, ids, log, f"{where} without its sizing clause")
+                if again and not n:
+                    log(f"    {where}: a closing clause sized it with numbers no cited source holds {bad[:6]}; the clause is cut: {s[:140]!r}")
+                    kept.append(again)
+                    continue
         if bad:
             cut += 1
             lost = i == 0
@@ -2194,6 +2221,13 @@ def largest_checked(fact, rounds, changed, log):
             more = [(a, where) for a, pub, where in pool if pub == public and a > mine[0] * 1.001]
             if more:
                 a, where = max(more)
+                # chain 825 (run 1a6cba): cutting it left "Next come ..." with nothing before it. "The largest X is Y" is
+                # written "Among the X is Y", which is true of an amount the rows hold; any other form is cut
+                again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was) ", lambda m: f"Among the {m.group(1)} is ", sent)
+                if again != sent and not re.search(r"\blargest\b", again, re.I):
+                    log(f"    capital fact: a sentence names the largest amount ({mine[0]:g} million USD) and {where} states {a:g} million; written: {again[:120]!r}")
+                    kept.append(again)
+                    continue
                 log(f"    capital fact: a sentence names the largest amount ({mine[0]:g} million USD) and {where} states {a:g} million; cut: {sent[:120]!r}")
                 continue
         kept.append(sent)
@@ -2434,6 +2468,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # the run written from kept research lost NextEra this way ("Restarting the 615 MW Duane Arnold plant ..."): a
             # size written as a modifier before the thing it sizes is taken out, and the line is read again
             bare = re.sub(r"\b\d[\d,.]*[- ]?(?:MWe?|GWe?|kW|megawatts?|gigawatts?)[- ]+(?=[A-Z])", "", _REMARK.sub("", clean(p["value"])))
+            # chain 825 (run 1a6cba lost Constellation and Southern Company this way: "... uprates at plants in Illinois,
+            # Maryland and Pennsylvania that would add nearly 1.1 GWe"): a closing clause that only sizes what the line
+            # already said ("that would add ...", "totalling ...") is taken out with its figure
+            bare = re.sub(r",?\s+(?:(?:that|which) (?:would |will |also )*(?:add|support|bring|return|total)s?\b|adding\b|totall?ing\b|to add\b)(?:[^.;]|\.(?=\d))*\d(?:[^.;]|\.(?=\d))*", "", bare)
             if bare != _REMARK.sub("", clean(p["value"])):
                 again = C(bare, ids, f"company {name}, read again without its size")
                 if isinstance(again, str) and len(again.split()) >= 4:
@@ -2442,6 +2480,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if not isinstance(row["value"], str):
             log(f"    company {name}: nothing of its line is in a cited passage; the row is left out")
             continue
+        if re.match(r"(?:Its|Their) ", row["value"]):      # chain 825: a line read alone names whose it is
+            row["value"] = f"{name}'s " + row["value"].split(" ", 1)[1]
         asked = clean(p.get("latest_round", ""))
         if status != "Public":
             rids = keep(p.get("latest_round_sources"))
