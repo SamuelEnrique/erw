@@ -130,6 +130,9 @@ def run_stata(do_path, folder):
     return f"run here (exit {got.returncode}; its log is {os.path.basename(do_path)[:-3]}.log)"
 
 
+ROWS_SHOWN = 400     # rows carried in a card; the CSV carries every row
+
+
 def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
     """The card for a typed question: {card fields}, with its files written into out_dir. A refusal card when the
     warehouse cannot answer it."""
@@ -162,7 +165,10 @@ def answer(question, in_dir=None, out_dir=None, checks=True, log=print):
             "source_line": "Source: " + "; ".join(f"{x['publisher']}, ERW table {x['table']}, read {x['read']}" for x in lines) + ".",
             "footnote": ("Rows behind it: " + "; ".join(f"{x['table']} ({x['publisher']}; license {x['license']}; read {x['read']})" for x in lines)
                          + f". {len(rows)} rows in the CSV. " + "".join(f"Rows read: {x}. " for x in notes) + method_words(mod)).strip(),
-            "csv_header": header, "csv_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), **words_}
+            "csv_header": header, "csv_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), **words_,
+            # the rows behind the number, each table with its publisher, license and read day, and the CSV itself, so
+            # that the internal view shows the rows and offers the three files without a file on the deployed site
+            "table_lines": lines, "rows": rows[:ROWS_SHOWN], "rows_count": len(rows), "csv_name": mod.CSV_NAME, "csv_text": text}
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
         csv_path = os.path.join(out_dir, mod.CSV_NAME)
