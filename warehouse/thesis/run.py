@@ -2333,8 +2333,8 @@ def found_not_largest(fact, log):
     out = []
     for sent in sentences(fact.get("text", "")):
         if re.search(r"\blargest\b", sent, re.I):
-            again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
-            again = re.sub(r"^The largest ([^,.;]{3,60}?) in the rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", again)
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) in the rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", again)
             if re.search(r"\blargest\b", again, re.I):
                 log(f"    capital fact: a largest the search cannot back is not written: {sent[:120]!r}")
                 continue
