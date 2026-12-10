@@ -1,0 +1,94 @@
+"""Research: a typed question answered from the warehouse (chain 825, part B). What every answer module shares.
+
+Energy Research Warehouse (ERW). An answer module in this folder declares
+
+    NAME       the answer's id (a slug)
+    TITLE      the card's title in capitals, as the findings write it
+    ASKS       the question it answers, in words (what the engine offers when it refuses)
+    MATCH      groups of words: the question must hold a word of every group (engine.pick reads it)
+    TABLES     the warehouse tables it reads
+    compute(in_dir) -> (rows, meta): the rows behind the number, each with its table, publisher and read date
+    numbers(rows) -> {key: value}: the card's numbers, computed from the rows alone
+    card(rows, meta, n) -> the card's words and chart (engine.answer adds the rest)
+    PY, DO     the Python and the Stata file that read the rows' CSV and print the same numbers
+
+Every number on a card is a number of numbers(rows); the Python file prints them again from the CSV, and engine.answer
+runs it and writes whether they match. Nothing here calls a model, fills a gap or estimates a missing value: a table that
+is not on the machine is NoData, and the engine says so.
+"""
+
+import csv
+import datetime as dt
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+sys.path.insert(0, os.path.join(ROOT, "warehouse", "analysis", "findings"))
+import findings_common as fc  # noqa: E402
+
+NoData = fc.NoData
+read_table = fc.read_table
+fmt = fc.fmt
+callout = fc.callout
+do_file = fc.do_file
+METHOD_PAGE = "/data/methods/research_typed_questions on the ERW site"
+METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md"
+
+
+def now_iso():
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def in_dir_of(in_dir):
+    return in_dir or fc.DEFAULT_IN_DIR
+
+
+def publishers(table):
+    """The publishers of a table as the license register names them (warehouse/metadata/license_tables.csv)."""
+    p = os.path.join(ROOT, "warehouse", "metadata", "license_tables.csv")
+    with open(p, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["table"] == table:
+                return r["publishers"]
+    return "not in the license register"
+
+
+def license_of(table):
+    """The table's license as the coverage file states it (its last column), and whether a grid's license is needed."""
+    p = os.path.join(ROOT, "warehouse", "metadata", "coverage.csv")
+    lic = "not in the coverage file"
+    with open(p, encoding="utf-8", newline="") as f:
+        rows = list(csv.reader(f))
+    head = rows[0]
+    for r in rows[1:]:
+        if r and r[0] == table:
+            lic = r[head.index("license")] if "license" in head and len(r) > head.index("license") else r[-1]
+    p2 = os.path.join(ROOT, "warehouse", "metadata", "license_status.csv")
+    with open(p2, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r["table"] == table and r["status"] == "license needed":
+                return "license needed"
+    return lic
+
+
+def header_retrieved(table, in_dir=None):
+    """The day of the table's own "Retrieved:" line, as YYYY-MM-DD (its newest retrieval)."""
+    path = os.path.join(in_dir_of(in_dir), table + ".csv")
+    with open(path, encoding="utf-8", errors="replace") as f:
+        for line in f:
+            if not line.startswith("#"):
+                break
+            m = re.search(r"Retrieved:\s*(\d{4})-?(\d{2})-?(\d{2})", line)
+            if m:
+                return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+    return ""
+
+
+def table_line(table, in_dir=None):
+    return {"table": table, "publisher": publishers(table), "license": license_of(table), "read": header_retrieved(table, in_dir)}
+
+
+def day(ts):
+    return str(ts)[:10]
