@@ -3054,6 +3054,23 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
                 policy["actions"].append({"date": p.get("event_date", "")[:10], "agency": p.get("agency", ""), "title": clean(p.get("title", "")),
                                           "why": clean(x.get("why_it_matters", "")), "url": p.get("source_url", ""), "read": clean(rd.get("read", "") or rd.get("plain_read", ""))})
     tim = m1["timing"]
+    if getattr(r, "year_events", None):
+        # chain 845 (nuclear try 5's own list: asked for every first-rank line of the stage, the model left out a loan
+        # commitment of USD 4.2 billion and an agreement the companies' table names): the stage's lines of the first
+        # rank, then the second, that the model's list does not hold are added in code, each as the stage wrote it with
+        # its pages, and pass every check below as the model's own lines do
+        have_ = [(c.get("date", "")[:7], set(c.get("sources") or [])) for c in tim.get("changed") or []]
+        extra_ = []
+        for y in sorted(r.year_events, key=lambda y: (y["rank"], [-ord(c) for c in y["date"]])):
+            if y["rank"] > 2 or len(have_) >= 24:
+                break
+            if any(m_ == y["date"][:7] and ids_ & set(y["ids"]) for m_, ids_ in have_):
+                continue
+            extra_.append({"date": y["date"], "what": y["what"], "sources": list(y["ids"])})
+            have_.append((y["date"][:7], set(y["ids"])))
+        if extra_:
+            log(f"    last twelve months: {len(extra_)} lines of the stage's first and second rank were not in the model's list; added before the checks")
+            tim = dict(tim, changed=list(tim.get("changed") or []) + extra_)
     # session 14500: what changed in the last twelve months. An event is kept when its sources are known, its date is
     # inside the twelve months that end today and is written in a cited passage (the month and year, else the year
     # alone, which is then the date shown), and its sentence holds no figure the sources do not hold. Newest first.
@@ -3128,6 +3145,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             continue
         amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", row["amount"])
         lead = f", led by {row['investors']}" if isinstance(row["investors"], str) and row["investors"] and "Department of Energy" not in row["investors"] else ""
+        if "(lead" in lead:      # chain 845: "led by Playground Global (lead), Gigascale Capital" names the lead twice
+            lead = ", from " + row["investors"]
         payer = " from the U.S. Department of Energy" if isinstance(row["investors"], str) and "Department of Energy" in row["investors"] else ""
         text_ = f"{row['company']}: {row['kind']}, {amount}{payer}{lead}."
         changed.append({"date": row["date"], "text": {"text": text_, "sources": row["sources"]}})
@@ -3174,9 +3193,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         ids_ = set(e["text"].get("sources") or [])
         hit = next((y for y in getattr(r, "year_events", None) or [] if y["date"][:7] == e["date"][:7] and ids_ & set(y["ids"])
                     and y.get("kind") in ev.POLICY_KINDS), None)
-        shown_ = {round(a, 1) for row in rounds if isinstance(row.get("amount"), str) for a in usd_amounts(row["amount"])}
-        if not hit or shown_ & {round(a, 1) for a in usd_amounts(e["text"]["text"].lower())}:
-            continue
+        heads_ = [w for w in (next((w for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", str(x.get("company") or "")) if w.lower() not in _GENERAL_WORDS), "")
+                              for x in rounds) if w]
+        if not hit or (re.search(r"USD|\$", e["text"]["text"]) and any(re.search(rf"\b{re.escape(w)}\b", e["text"]["text"]) for w in heads_)):
+            continue      # money to a company the Capital table names is a Capital row, not policy
         page = next((by_src[i] for i in hit["ids"] if i in by_src and i in ids_), None)
         if page and not any(a.get("url") == page["url"] for a in policy["actions"]):
             policy["actions"].append({"date": e["date"], "agency": hit.get("actor") or "", "title": e["text"]["text"], "why": "", "url": page["url"], "read": ""})
