@@ -39,6 +39,13 @@ Lab-desktop window 2, session 16025, 10 December 2026, 23:07 to 23:12 UTC. For S
 
 w08 and w15 are taken by no written answer and were not asked.
 
+**Window 1's next branch (`task/c840-D`, at its gate at 23:19 UTC), read the same way at 23:27 UTC.** Its research folder unpacked beside this worktree, the general path off, no model call (`runs/c845/twenty_written.py` with the folder as its argument):
+
+- Three of the twenty are taken by a written answer, one more than on main: w12, California's solar share in 2025, by the new card on the generation mix: "California generated 205.1 TWh of electricity (net, all sectors); utility-scale solar 54.9 TWh, 26.8% of it". Right (26.76 percent by hand; 54,887,978 of 205,111,783 MWh).
+- **None of the new written answers takes a question it should not.** Seven of the twenty sit beside a new card and each is refused with the true reason: w07 (peak demand between two years: "the question names more than one year; this answer reads one"), w05 (battery MW in ERCOT: the card reads a state or the US), w13 (Brent between two named days: the card reads the latest day), w04, w17, w01 and w20 (a hub's price by month or hour: the card reads a year).
+- w10, w11 and w09 are refused by the written answers with a true reason there too (the card covers its own span). The false reason of row BW20 comes from the planner, which this read does not call.
+- With the general path on, as the worker runs it, a question the written answers refuse goes on to the planner: this read says nothing new about that path.
+
 **Counts.** Twelve asked for an answer: eight answered, every figure right; four refused (two with a false reason, one honestly, one as unverified). Three should have been refused: two were, one was answered without advice but with a lean. One could go either way: refused, with a false reason.
 
 ## What it gets wrong, worst first (rows BW20 to BW23 for window 1)
