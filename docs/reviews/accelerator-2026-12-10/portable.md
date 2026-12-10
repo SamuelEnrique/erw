@@ -2,7 +2,18 @@
 
 Energy Research Warehouse (ERW). Kept current through the night; newest state first. Session 15400, begun 08:26 UTC on 10 December 2026 (00:26 PST). Step by step: `docs/state/progress_c830.md`.
 
-## Where it stands (09:50 UTC)
+## Where it stands (10:24 UTC)
+
+- **Parts A and C are done. Part B is written for all six steps of the path; its browser reads still wait. Part D goes on.**
+- **All six steps of [`friday.md`](friday.md) have an address, a click, a figure and a fallback.** Steps 1, 2 and 6 run on production today. Steps 3, 4 and 5 need three branches landed by window 1: the carbon row, `wip/c820e-decisions` and `wip/c825`. None of them changes a file of the freeze's list (checked again at 10:22 UTC).
+- **What to carry into the room, in one breath:** in step 4 make the record beforehand and do not read out the count; do not set cycles to 0.5; say the two hubs' carbon is about the same, not that West avoids more. In step 5 show the stored second card and type nothing; stay off the fifth card.
+- **28 rows are with the other windows** (17 for window 1, 11 for window 2). Mended so far: none. Worst first, below.
+- **Three of window 2's five stored Research answers were recomputed on the laptop from the live set (read only) and agree to the last digit.** Window 1's new Texas-by-zone file was re-added and is right in every sum. The laptop reports what is right as well as what is not.
+- **One correction of the laptop's own:** from 09:53 to 10:14 `friday.md` advised quoting the half-cycle CO2 figure as proof that a battery can add carbon. That sign comes from the model's day boundary (FW16). The advice is taken out.
+- **Not yet seen in a browser by the laptop:** the CO2 row, the Decisions page, the Research page, Ask's own controls, the battery tab at 1440 and 1920 px. The laptop has had 650 to 900 MB free since 09:59 UTC (your own applications; nothing of this chain's is running); a build needs 2 GB and a browser 1.5. It closes nothing it did not start. The commands that finish the reads are in the note (`docs/state/note_2026-12-10_portable_c830.md`).
+- **The whole test suite did not finish on the laptop** (stopped by Claude Code for low memory at 09:39 UTC, 42 of 43 ended processes OK) and was not started again. Window 1's gate runs it in full when it lands `wip/c830-own-file`.
+
+## Where it stood (09:50 UTC, with lines added until 10:21)
 
 - **Parts A and C are done; part B is written for everything that exists; part D goes on.**
 - **Part C: the `erw` package now checks a reader's own file on the reader's machine and sends it nowhere** (`erw.check_file`, branch `wip/c830-own-file`, row 77 of the laptop's landing file for window 1). Its 45 tests pass, one of which fails if a socket opens. (At 09:59 UTC a second commit: tried on sixteen made-up files of the kind a spreadsheet writes, the check misread one with a decimal comma on every row; it now refuses that file and says what to write.) **The whole test suite did not finish on the laptop:** Claude Code stopped it for low memory with 43 of 73 processes ended, 42 of them OK; the one that was not is the laptop's own (Windows blocks a map library's file here), not the branch. It was not started again; window 1's gate runs it in full when it lands the branch.
@@ -94,6 +105,7 @@ Walked on a local build of main on 10 December (09:02 to 09:11 UTC), the interna
 18. **Short names pass the refusal for held grids** (FV8): "New York" is refused, rightly; "NY", "Chicago", "Boston" and "PJM" are not. No held figure is shown; the answer is to another question. Open.
 20. **A question typed into Research on the day it lands does not come back until the data machine's worker is restarted** (FV10), and the page's waiting line gives no time. The five stored answers on the same page need no wait. Open.
 21. **Two cards call ERCOT's bus average "the hub average"** (FV9); a third card, the battery tab and the peak-premium page use the hub average proper. Sized at 10:19 UTC: the first card names 2022 as the premium's highest year (USD 13.68); at the hub average the highest year is 2025 (USD 14.52). The finding itself holds at both. Open.
+23. **A published figure in window 1's new curtailment note has no address** (FW17: "2024: over 8 TWh, Modo Energy"). Small, not on Friday's path. Open.
 22. **A Research card's source line names every publisher its tables hold, not the ones it read** (FV11): the flat-load card reads "ISO-NE; MISO; NYISO ... license needed" and "MISO ... read 2026-12-10" under figures of three public grids. No held figure is shown and MISO was not requested; the line says otherwise. Open.
 
 What is right on the Decisions page and worth saying: every record names its period, the hours or days it leaves out by date, each table with when it was read, and under each difference "Modeled. A difference, not a saving." A record a reader makes stays in the reader's browser, so on Friday make it in the browser you present from.
