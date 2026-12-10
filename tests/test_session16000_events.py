@@ -122,6 +122,32 @@ class Checks(unittest.TestCase):
         self.assertEqual(EV.page_day("12 days ago", TODAY), "2026-11")           # an age counted back gives the month, never the day
         self.assertEqual(EV.date_checked("2026-11-28", ["an agreement"], ["12 days ago"], TODAY), "2026-11")
 
+    def test_an_event_is_not_later_than_the_dateline_of_its_page(self):
+        page = ("Form Energy raises $750m to expand West Virginia iron-air battery plant\nAugust 13, 2026\nBy A Writer\nForm Energy has raised $750 million in "
+                "Series G funding.\nMore\nGuide to APAC data center expansion\n09 Dec 2026\nConfident but wrong\n08 Dec 2026")
+        cited = ["Form Energy has raised $750 million in Series G funding"]
+        self.assertEqual(EV.dateline(page), "2026-08-13")
+        # the search called the page 8 days old and its side column holds December's dates: the dateline's month stands
+        self.assertEqual(EV.date_checked("2026-12", cited + [page], ["8 days ago"], TODAY, [page], cited=cited), "2026-08")
+        self.assertEqual(EV.date_checked("2026-12-02", cited + [page], ["8 days ago"], TODAY, [page], cited=cited), "2026-08")
+        # a date a cited passage itself writes is not moved by the head of a page that lists many dated things
+        listing = "Actions of the Commission\nJanuary 5, 2026\nOrder one\nJuly 1, 2026\nThe staff approved the request on July 1, 2026."
+        self.assertEqual(EV.date_checked("2026-07-01", ["The staff approved the request on July 1, 2026.", listing], [], TODAY, [listing],
+                                         cited=["The staff approved the request on July 1, 2026."]), "2026-07-01")
+        # an event earlier than its page's dateline is checked as before
+        self.assertEqual(EV.date_checked("2026-06", cited + [page], [], TODAY, [page], cited=cited), "")
+
+    def test_a_stored_date_is_read_again_on_its_page(self):
+        page = ("Form Energy raises $750m\nAugust 13, 2026\nBy A Writer\nForm Energy has raised $750 million in Series G funding.\nMore\n09 Dec 2026\nAnother story")
+        store = {"events": [{"date": "2026-12", "what": "Form Energy raised USD 750 million in Series G funding.",
+                             "sources": [{"url": "https://d.example/form", "title": "Form Energy raises $750m", "page_age": "8 days ago",
+                                          "passages": ["Form Energy has raised $750 million in Series G funding"]}]},
+                            {"date": "2026-07", "what": "Antora Energy closed a USD 550 million Series C round.",
+                             "sources": [{"url": "https://e.example/antora", "title": "Antora closes", "page_age": "", "passages": ["closed in July 2026 a $550 million Series C"]}]}]}
+        said = []
+        self.assertEqual(EV.redate(store, {"pages": {"https://d.example/form": {"text": page}}}, said.append, TODAY), 1)
+        self.assertEqual([e["date"] for e in store["events"]], ["2026-08", "2026-07"])
+
     def test_the_passage_of_a_fetched_page(self):
         page = ("Vistra and Meta Announce Agreements\nIRVING, Texas, Jan. 9, 2026\nVistra today announced 20-year power purchase agreements with Meta. "
                 "The agreements cover 2,176 MW of operating generation and 433 MW of uprates. Our team is proud. Vistra serves 5 million customers.")

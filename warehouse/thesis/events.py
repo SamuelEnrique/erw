@@ -207,7 +207,23 @@ def page_day(age, today=None):
     return ""
 
 
-def date_checked(date, texts, page_ages=(), today=None, pages=()):
+_MON3 = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
+
+
+def dateline(text, head=1200):
+    """The day a fetched page carries near its head (its dateline: "August 13, 2026" under the headline), as
+    YYYY-MM-DD, else ""."""
+    m = re.search(rf"\b(?:({_MON3})[a-z]*\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)|(\d{{1,2}})(?:st|nd|rd|th)? ({_MON3})[a-z]*\.?,? (20\d\d))\b", (text or "")[:head])
+    if not m:
+        return ""
+    mon, d, y = (m.group(1), m.group(2), m.group(3)) if m.group(1) else (m.group(5), m.group(4), m.group(6))
+    try:
+        return dt.date(int(y), _MON3.split("|").index(mon) + 1, int(d)).isoformat()
+    except ValueError:
+        return ""
+
+
+def date_checked(date, texts, page_ages=(), today=None, pages=(), cited=None):
     """A date (YYYY-MM-DD or YYYY-MM) at the precision a cited page writes it: the day when a passage writes that day
     or the page itself carries it, else the month when a passage writes the month and year or the page is of that
     month, else "": a date no page holds is no date."""
@@ -217,6 +233,18 @@ def date_checked(date, texts, page_ages=(), today=None, pages=()):
     y, mo, d = m.groups()
     pool = tb._norm(" ".join(t for t in texts if t))
     days = [page_day(a, today) for a in page_ages]
+    # chain 845 (both readers of storage try 5: Form Energy's round of 12 August stood in three places as December 2026;
+    # the search called the page "8 days old", and the page's own dateline said August 13, 2026): where a fetched page
+    # carries its dateline, the search's age of the page says nothing against it, and an event cannot be later than the
+    # page that tells of it: it takes the dateline's month
+    lines_ = [x for x in (dateline(t) for t in pages if t) if x]
+    said = tb._norm(" ".join(t for t in (cited if cited is not None else texts) if t))
+    if cited is not None and any(tb._norm(f) in said for f in (tb.date_forms(f"{y}-{mo}-{d}")[:6] if d else tb.date_forms(f"{y}-{mo}"))):
+        lines_ = []      # a cited passage itself writes the date: a page that lists many dated things has no one dateline
+    if lines_:
+        days = [x for x in days if any(x[:7] == l[:7] for l in lines_)]
+        if f"{y}-{mo}" > max(lines_)[:7] and len({l[:7] for l in lines_}) == 1:
+            return lines_[0][:7]
     if d and (any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]) or f"{y}-{mo}-{d}" in days):
         return f"{y}-{mo}-{d}"
     # the whole day written anywhere on a page the run fetched (a dateline under a long menu) is that page's word for it
@@ -485,7 +513,7 @@ def checked_events(r, rows, today, log, found_by, run_day, page_texts=None, retr
         texts = [t for s, _ in prim for t in (s.get("cited") or []) + [s.get("title") or "", own[s["url"]]]]
         whole = [page_texts[s["url"]] for s, _ in prim if page_texts.get(s["url"])]
         heads = [t[:6000] for t in whole]      # a page's dateline stands in its first lines, under its menu
-        got = date_checked(date, texts + heads, [s.get("page_age") or "" for s, _ in prim], today, whole)
+        got = date_checked(date, texts + heads, [s.get("page_age") or "" for s, _ in prim], today, whole, cited=texts)
         if not got:
             no(f"its date {date!r} is written on no primary page it cites")
             continue
@@ -686,6 +714,26 @@ SCHEMA_TOLD = tb.obj({"verdicts": {"type": "array", "items": tb.obj({
     "n": {"type": "integer"}, "passages_say": tb.S_STR, "verdict": {"type": "string", "enum": ["stated", "detail", "other_act"]}})}})
 
 _RECHECK_WHY = "the passages of its own pages do not state it"
+
+
+def redate(store, pages_store, log, today=None):
+    """Chain 845: every stored event's date read once more against its own passages and the pages kept from the day it
+    was read, by today's date check (date_checked: an event is not later than the dateline of the page that tells of
+    it). No model and no request. A date the check now gives otherwise is written; one it no longer finds stays, and is
+    logged. Returns how many dates changed."""
+    kept, changed = (pages_store or {}).get("pages") or {}, 0
+    for e in store.get("events") or []:
+        srcs = e.get("sources") or []
+        texts = [t for s in srcs for t in list(s.get("passages") or []) + [s.get("title") or ""]]
+        whole = [str((kept.get(s["url"]) or {}).get("text") or "") for s in srcs]
+        whole = [t for t in whole if t]
+        got = date_checked(e["date"], texts + [t[:6000] for t in whole], [s.get("page_age") or "" for s in srcs], today, whole, cited=texts)
+        if got and got != e["date"] and not got.startswith(e["date"]) and not e["date"].startswith(got):
+            log(f"  events: the date of a stored event read again on its page: {e['date']} -> {got}: {e['what'][:100]!r}")
+            e["date"], changed = got, changed + 1
+        elif not got:
+            log(f"  events: today's date check does not find the date of a stored event on its page; it stays: {e['date']} {e['what'][:90]!r}")
+    return changed
 
 
 def told_by_page(r, store, log, run_day=""):
@@ -991,6 +1039,7 @@ def main(argv=None):
     ap.add_argument("--again", action="store_true", help="no first search and no reader: the held leads no primary page answered are looked up once more, each once")
     ap.add_argument("--no-fetch", action="store_true", help="ask for no page: an event stands on the passage the search cited alone")
     ap.add_argument("--names", metavar="STATE.json", help="a saved run of the niche: the companies it names are told to the search, for its queries only")
+    ap.add_argument("--redate", action="store_true", help="no model and no request: every stored event's date read once more against its own pages by today's date check")
     ap.add_argument("--recheck", action="store_true", help="no search and no reader: every stored event is read once more against the passages of its own pages")
     args = ap.parse_args(argv)
     path = store_path(args.store_dir, args.niche, args.geography)
@@ -1021,7 +1070,11 @@ def main(argv=None):
     def read(rows):
         return {} if args.no_fetch else read_pages(r, rows, pages_store, run_id, dt.date.today().isoformat(), log, count)
     try:
-        if args.recheck:
+        if args.redate:
+            n = redate(store, pages_store, log, dt.date.today())
+            summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": 0, "leads": 0, "leads_found": 0, "redated": n}
+            store["passes"].append(dict(summary, usd=0.0, searches=0, calls=0))
+        elif args.recheck:
             out = told_by_page(r, store, log, dt.date.today().isoformat())
             summary = {"day": dt.date.today().isoformat(), "new": 0, "left_out": out, "leads": 0, "leads_found": 0, "recheck": True}
             store["passes"].append(dict(summary, usd=round(r.cost, 4), searches=r.searches, calls=r.calls))
