@@ -1,0 +1,25 @@
+{
+ "_about": "Chain 840 (part D2, session 15809): a fourth set of twenty questions for Research, in the two weakest of the sixty's subjects after the night's mends, storage (3 of 6 answered with no model) and policy (2 of 4), written at 23:52 UTC on 10 December 2026 before the engine was run on any of them, and committed before any mend they call for. Five each as a developer, an investor, a commission's staff and a student would ask, worded as such a reader would; two of the twenty are ones the warehouse cannot answer (a forecast; a state's law not in force anywhere the warehouse reads). expect as in sixty_c840.json. The chain's model budget is spent: a question no written answer takes is counted for the planner, unasked.",
+ "questions": [
+  {"id": "b01", "persona": "developer", "subject": "storage", "expect": "answer", "question": "How much battery storage capacity came online in Texas in 2025?"},
+  {"id": "b02", "persona": "developer", "subject": "storage", "expect": "answer", "question": "What was the most ERCOT's batteries discharged in a single hour in July 2026?"},
+  {"id": "b03", "persona": "developer", "subject": "storage", "expect": "answer", "question": "How many MW of battery projects are active in CAISO's interconnection queue?"},
+  {"id": "b04", "persona": "developer", "subject": "storage", "expect": "answer", "question": "How much natural gas was in underground storage in the Lower 48 in the latest week reported?"},
+  {"id": "b05", "persona": "investor", "subject": "storage", "expect": "answer", "question": "How many megawatts of batteries were added in Arizona in 2024?"},
+  {"id": "b06", "persona": "investor", "subject": "storage", "expect": "answer", "question": "How did US working gas in storage compare with the five-year average in the latest week?"},
+  {"id": "b07", "persona": "investor", "subject": "storage", "expect": "refuse", "question": "How much battery capacity will ERCOT have by 2028?"},
+  {"id": "b08", "persona": "staff", "subject": "storage", "expect": "answer", "question": "How much battery capacity was added in California in 2023?"},
+  {"id": "b09", "persona": "staff", "subject": "storage", "expect": "answer", "question": "What was the average hourly charging of ERCOT's battery fleet in July 2026?"},
+  {"id": "b10", "persona": "student", "subject": "storage", "expect": "answer", "question": "How long does it take a battery project in ERCOT to go from interconnection request to operation?"},
+  {"id": "b11", "persona": "student", "subject": "storage", "expect": "answer", "question": "Which states added the most battery storage in 2025?"},
+  {"id": "b12", "persona": "student", "subject": "storage", "expect": "answer", "question": "How much battery storage is waiting in the Southwest Power Pool's interconnection queue?"},
+  {"id": "y01", "persona": "developer", "subject": "policy", "expect": "answer", "question": "How many Flex Alerts did CAISO call in 2020?"},
+  {"id": "y02", "persona": "developer", "subject": "policy", "expect": "answer", "question": "How many grid emergency notices did ERCOT issue in 2023?"},
+  {"id": "y03", "persona": "investor", "subject": "policy", "expect": "answer", "question": "What was the settlement price at California's cap-and-trade auction in August 2025?"},
+  {"id": "y04", "persona": "investor", "subject": "policy", "expect": "answer", "question": "How did California's carbon allowance auction price change between November 2024 and November 2025?"},
+  {"id": "y05", "persona": "staff", "subject": "policy", "expect": "answer", "question": "How many Energy Emergency Alerts did CAISO declare in 2022?"},
+  {"id": "y06", "persona": "staff", "subject": "policy", "expect": "refuse", "question": "Has Florida passed a law requiring data centers to pay for their own grid upgrades?"},
+  {"id": "y07", "persona": "student", "subject": "policy", "expect": "answer", "question": "How many days did CAISO have a grid emergency notice in 2021?"},
+  {"id": "y08", "persona": "student", "subject": "policy", "expect": "answer", "question": "How many conservation appeals did ERCOT make in 2022?"}
+ ]
+}
