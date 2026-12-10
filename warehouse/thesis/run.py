@@ -2515,6 +2515,8 @@ def found_not_largest(fact, log):
         if re.search(r"\blargest\b", sent, re.I):
             again = re.sub(r"^The largest ([^,.;]{3,60}?) in the rows (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", sent)
             again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:is|was|are|were) ", lambda m: f"Among the {m.group(1)} found are ", again)
+            # chain 845: one thing found "is" among them ("Among the public money found are a conditional loan commitment")
+            again = re.sub(r"^(Among the [^,.;]{3,60}? found) are (?=(?:a|an|one)\b)(?![^.]*\band (?:a|an|the|one)\b)", r"\1 is ", again)
             if re.search(r"\blargest\b", again, re.I):
                 log(f"    capital fact: a largest the search cannot back is not written: {sent[:120]!r}")
                 continue
