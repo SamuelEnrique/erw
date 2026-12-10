@@ -161,7 +161,20 @@ def record_load(ci_dir, log):
             f"{sum(len(r[3]) for r in v.values())}")
     return dict(kind="load", question="A 300 MW flat load: Texas or California? The cost of power, the wait where it is held, and the CO2.",
                 mw=300, options=[dict(grid="ercot"), dict(grid="caiso")], intensity=dict(table=bc.CI_TABLE, variable=bc.CI_VARIABLE,
-                entities=LOAD_BAS, months=by), tables=[bc.CI_TABLE, "large_load_waits (site/data/datacenter/how_soon.json)"])
+                entities=LOAD_BAS, months=by),
+                tables=sorted({bc.CI_TABLE, "large_load_waits"} | set(dc_index().get("tables", []))))
+
+
+def how_soon_built():
+    """large_load_waits reaches the site only as the aggregates of site/data/datacenter/how_soon.json: its build time."""
+    with open(os.path.join(ROOT, "site", "data", "datacenter", "how_soon.json"), encoding="utf-8") as f:
+        return json.load(f).get("built_at_utc", "not stated") + " (site/data/datacenter/how_soon.json)"
+
+
+def dc_index():
+    """The datacenter page's index (site/data/datacenter/index.json): the price tables its cost model reads."""
+    with open(os.path.join(ROOT, "site", "data", "datacenter", "index.json"), encoding="utf-8") as f:
+        return json.load(f)
 
 
 def curtailment_hours(in_dir):
@@ -244,7 +257,7 @@ def main(argv=None):
         return ex.header_value(p, "Retrieved: ").split(" (UTC)")[0] if os.path.exists(p) else "not on this machine"
     facts = table_facts(names)
     for t in names:
-        facts[t]["retrieved"] = got_at(t) if t != "large_load_waits" else "see site/data/datacenter/how_soon.json"
+        facts[t]["retrieved"] = got_at(t) if t != "large_load_waits" else how_soon_built()
     doc = dict(what="ERW: the worked decision records of /internal/decisions, made from real rows (chain 820). Modeled under the "
                     "stated assumptions; average carbon rates, not marginal; never savings.",
                built=run_at, built_by="warehouse/derived/decision_records.py",
