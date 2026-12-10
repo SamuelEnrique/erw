@@ -972,7 +972,7 @@ MARKET_STAGES = ("market research", "market research companies", "market structu
 # reading pass, only for one short pass on what the kept research lacks; its two structure calls read the notes of
 # several runs, so each may cost more than a plain run's. Measured on the runs of 6 December (a structure call about
 # USD 3 a million tokens read and 15 written): three runs' notes and cited sources are about 49,000 tokens read.
-POOLED_USD = {"market research gaps": 0.15, "market structure": 0.27, "market structure rest": 0.24, "series pick": 0.02,
+POOLED_USD = {"market research gaps": 0.20, "market structure": 0.27, "market structure rest": 0.24, "series pick": 0.02,
               "market write": 0.06, "policy pick": 0.03}
 CONNECTOR_NOTE = "Connect PitchBook or Harmonic to fill this"
 COMPANY_COLUMNS = ["Company", "What it sells", "Founders", "Stage", "Raised", "Investors", "Founded", "Location", "Signal", "Source"]
@@ -1206,11 +1206,12 @@ def series_words(r, niche, log, tables=()):
 
 MARKET_RESEARCH_GAPS = (
     "Below are research notes kept from earlier runs on this niche, newest first. Today is {today}. Do not repeat them. With at "
-    "most four searches, find only what they lack, in this order: (1) for each privately held company the notes name with no "
+    "most six searches, find only what they lack, in this order: (1) for each privately held company the notes name with no "
     "funding round, or with a round cited only to a blog or a list, its latest announced round (name, amount, month, lead "
     "investors) from the company's own release or the established press; (2) a company the notes call private or planning a "
-    "listing that has since listed, with the exchange, the ticker and the date; (3) what happened in the niche in the last "
-    "sixty days (a licence or permit, a construction start, a loan or award, a round, a listing, a supply or offtake "
+    "listing that has since listed, or has filed to list, with the exchange, the ticker and the date; (3) what happened in the "
+    "niche in the last twelve months that the notes do not hold, the latest sixty days first (a licence or permit, a "
+    "construction start, a first operation, a loan or award, a round, a listing, a supply or offtake "
     "agreement with a buyer), each with its day; (4) for each risk or open question the notes raise about a law, a credit "
     "or a loan authority, the law as it stands today, with its date (chain 825). One search "
     "can serve several companies (name two or three in it). Cite the page that first reports each fact: the company's "
@@ -1303,7 +1304,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         r.partial = {"run_id": run_id, "niche": niche, "notes": notes, "sources": r.sources, "erw": r.erw, "research_from": kept_runs}
         r.guard("market research gaps")
         notes3 = r.research("research: what the kept research lacks", sysm,
-                            MARKET_RESEARCH_GAPS.format(today=day_words(today.isoformat()), notes=notes), 4, erw_tools=False, model=SMALL)
+                            MARKET_RESEARCH_GAPS.format(today=day_words(today.isoformat()), notes=notes), 6, erw_tools=False, model=SMALL)
         notes = (f"Newest pass ({day_words(today.isoformat())}; where it and an older passage differ on one fact, this pass stands):\n" + notes3
                  + "\n\n" + notes)
         r.partial["notes"] = notes

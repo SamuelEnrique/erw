@@ -1,0 +1,121 @@
+"""Session 15201 (chain 825, part A3): Thesis Builder's checks mended after the verdicts of 6 December 2026.
+
+Energy Research Warehouse (ERW). No model call, no network: each check is run on text and series written for the test.
+  - a count's change is written as a number of things, never a percent, from the series' own values;
+  - a measure's percent change from a year the series holds is the series' own change;
+  - a drawn trend's title that says a rise over a series that did not rise is written again from the series;
+  - a count is told by what it counts ("95 operating reactors in 2026" over a series of 94 is set to 94);
+  - a round's lead investors are read from the cited sentence that names the company and holds its amount;
+  - a corrected copy of a table (THESIS_TABLE_OVER) is read in place of the warehouse's own;
+  - batteries are back (Samuel's word of 10 December): the battery fleet is offered as a series.
+"""
+
+import importlib.util
+import os
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
+
+def _load(name, *parts):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, *parts))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+T = _load("erw_test_session169_for_15201", "tests", "test_session169.py")
+R = T.R
+SR = R.sr
+LOG = []
+log = LOG.append
+
+REACTORS = {"unit": "count", "title": "reactors operating at the year's end, United States", "freq": "P1Y",
+            "points": [("2021-01-01", 93.0), ("2024-01-01", 94.0), ("2025-01-01", 94.0), ("2026-01-01", 94.0)]}
+CAPACITY = {"unit": "MW", "title": "nuclear capacity, United States", "freq": "P1Y",
+            "points": [("2024-01-01", 99132.8), ("2025-01-01", 99219.8), ("2026-01-01", 99285.5)]}
+
+
+def researcher(*pages):
+    r = T.FakeR(None)
+    for url, title, cited in pages:
+        r.source(url, title, cited=cited)
+    return r
+
+
+class Counts(unittest.TestCase):
+    def setUp(self):
+        del LOG[:]
+
+    def test_a_count_changes_by_a_number_from_the_series_own_values(self):
+        t = "The fleet counted 94 operating reactors in 2026, up 1% (1.1%) from 94 in 2025 and up 1.1% from 94 in 2021."
+        t = R.re.sub(r"(?<![\d.])\d+% \((\d+(?:\.\d+)?%)\)", r"\1", t)
+        out = R.count_changes(t, REACTORS, log, "trend 2 fact")
+        self.assertEqual(out, "The fleet counted 94 operating reactors in 2026, the same as the 94 of 2025 and one more than the 93 of 2021.")
+
+    def test_a_percent_change_is_the_series_own(self):
+        out = R.count_changes("Nuclear capacity was 99,286 MW in 2026, up 0.9% from 99,220 MW in 2025.", CAPACITY, log, "trend 1 fact")
+        self.assertEqual(out, "Nuclear capacity was 99,286 MW in 2026, up 0.1% from 99,220 MW in 2025.")
+
+    def test_a_count_is_told_by_what_it_counts(self):
+        out = R.series_checked("The U.S. reactor fleet counted 95 operating reactors in 2026.", REACTORS, log, "trend 2 fact")
+        self.assertEqual(out, "The U.S. reactor fleet counted 94 operating reactors in 2026.")
+
+
+class Titles(unittest.TestCase):
+    def test_a_rise_over_a_level_series_is_written_again(self):
+        self.assertEqual(R.title_direction("Count of operating U.S. reactors ticks up from its low", REACTORS, log, "trend 2 title"),
+                         "Reactors operating at the year's end held level in 2026")
+
+    def test_a_title_that_agrees_with_its_series_stays(self):
+        self.assertEqual(R.title_direction("Nuclear capacity edges up", CAPACITY, log, "t"), "Nuclear capacity edges up")
+        self.assertEqual(R.title_direction("The fleet in numbers", REACTORS, log, "t"), "The fleet in numbers")
+
+
+class Investors(unittest.TestCase):
+    def test_the_lead_is_read_from_the_sentence_that_names_the_company_and_its_amount(self):
+        r = researcher(("https://test.invalid/aalo", "A release written for the test",
+                        "Aalo Atomics today announced a $100 million Series B financing led by Valor Equity Partners, with participation from others."))
+        self.assertEqual(R.lead_from_page(r, "Aalo Atomics", "100", ["S1"]), ("Valor Equity Partners", "S1"))
+
+    def test_no_lead_without_the_amount_in_the_sentence(self):
+        r = researcher(("https://test.invalid/x", "A page written for the test", "Aalo Atomics is led by its founder Matt Loszak."))
+        self.assertEqual(R.lead_from_page(r, "Aalo Atomics", "100", ["S1"]), ("", ""))
+
+
+class Tables(unittest.TestCase):
+    def test_a_corrected_copy_is_read_in_place_of_the_warehouse_table(self):
+        with tempfile.TemporaryDirectory() as main, tempfile.TemporaryDirectory() as over:
+            head = "# a table written for the test\nentity,variable,ts_utc,value,unit\n"
+            with open(os.path.join(main, "t_test.csv"), "w", encoding="utf-8") as f:
+                f.write(head + "".join(f"e:us,v,{y}-01-01T00:00:00Z,95,count\n" for y in range(2018, 2027)))
+            with open(os.path.join(over, "t_test.csv"), "w", encoding="utf-8") as f:
+                f.write(head + "".join(f"e:us,v,{y}-01-01T00:00:00Z,94,count\n" for y in range(2018, 2027)))
+            entry = {"id": "erw:t_test|e:us|v", "source": "ERW", "table": "t_test", "entity": "e:us", "variable": "v", "unit": "count",
+                     "freq": "P1Y", "title": "a test count"}
+            old = os.environ.get("THESIS_TABLE_OVER")
+            try:
+                os.environ["THESIS_TABLE_OVER"] = over
+                s = SR.pull(entry, SR.Count(None), main, log)
+                self.assertEqual(s["points"][-1][1], 94.0)
+                os.environ["THESIS_TABLE_OVER"] = ""
+                s = SR.pull(entry, SR.Count(None), main, log)
+                self.assertEqual(s["points"][-1][1], 95.0)
+            finally:
+                if old is None:
+                    os.environ.pop("THESIS_TABLE_OVER", None)
+                else:
+                    os.environ["THESIS_TABLE_OVER"] = old
+
+    def test_batteries_are_back_and_the_battery_fleet_is_offered(self):
+        self.assertTrue(R.BATTERIES_SHOWN)
+        self.assertIn("battery_operating_mw", SR.DERIVED_OK["storage_buildout_monthly"])
+        self.assertNotIn("battery_planned_mw", SR.DERIVED_OK["storage_buildout_monthly"])      # a developer's dates are not observations
+        self.assertNotIn("on_median_years_to_operation", SR.DERIVED_OK["interconnection_queue_summary"])      # row 58, until it lands
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -339,13 +339,18 @@ class Writer(unittest.TestCase):
         self.assertEqual(text, "A pilot ran in 2026.")
 
     def test_no_sentence_about_batteries_or_storage_and_no_line_about_the_niche(self):
+        # chain 825 (Samuel's word of 10 December 2026: batteries are back for niches): with BATTERIES_SHOWN a sentence about
+        # storage is kept; the rule of 6 December is kept behind the switch (NOT_SHOWN_RULES) and still tells the two apart
         r = researcher(("https://test.invalid/a", "A page written for the test", "A pilot ran in 2026."))
         text, _ = R.only_confirmed(r, "Money goes to datacenter builders. A debt facility went to solar and energy storage projects.", ["S1"], log, "capital summary")
-        self.assertEqual(text, "Money goes to datacenter builders.")
+        self.assertTrue(R.BATTERIES_SHOWN)
+        self.assertEqual(text, "Money goes to datacenter builders. A debt facility went to solar and energy storage projects.")
+        rule = R.NOT_SHOWN_RULES[1]
         for kept in ("Nuclear fuel supply and waste storage are out of scope.", "Dry cask storage of spent fuel continues."):
-            self.assertFalse(R.NOT_SHOWN_TEXT.search(kept), kept)
+            self.assertFalse(rule.search(kept), kept)
         for gone in ("Behind-the-meter storage developer", "Energy storage supplier", "installs battery systems at datacenters", "a 200 MW BESS", "storage projects"):
-            self.assertTrue(R.NOT_SHOWN_TEXT.search(gone), gone)
+            self.assertTrue(rule.search(gone), gone)
+            self.assertFalse(R.NOT_SHOWN_TEXT.search(gone), gone)
         text, _ = R.only_confirmed(r, "The niche is a multi-year bottleneck. A pilot ran in 2026.", ["S1"], log, "timing evidence")
         self.assertEqual(text, "A pilot ran in 2026.")
         text, _ = R.only_confirmed(r, "The niche is the production of fuel.", ["S1"], log, "scope definition")
@@ -359,11 +364,14 @@ class Writer(unittest.TestCase):
         self.assertFalse(R.states_latest("The queue holds 2,000 GW of projects.", self.ANNUAL))
 
     def test_no_series_and_no_title_about_batteries_or_storage(self):
+        # chain 825: the rule of 6 December, kept behind BATTERIES_SHOWN; with batteries back it matches nothing
+        rule = R.NOT_SHOWN_RULES[0]
         for text in ("erw:desnz_uk_storage_annual|desnz_st:battery_grid_scale|power_capacity".replace("_", " "),
                      "Battery additions outpace gas", "Grid-scale storage fills the evening ramp", "BESS pipelines grow"):
-            self.assertTrue(R.NOT_SHOWN_SUBJECT.search(text), text)
-        for text in ("Enrichment prices have recovered", "erw:nuclear fleet status|nuclear fleet:US|capacity mw"):
+            self.assertTrue(rule.search(text), text)
             self.assertFalse(R.NOT_SHOWN_SUBJECT.search(text), text)
+        for text in ("Enrichment prices have recovered", "erw:nuclear fleet status|nuclear fleet:US|capacity mw"):
+            self.assertFalse(rule.search(text), text)
 
     def test_the_writers_remarks_on_its_notes_are_not_written(self):
         self.assertEqual(R._REMARK.sub("", "Single US conversion facility operator (not named in the notes)"), "Single US conversion facility operator")
@@ -571,7 +579,7 @@ class KeptResearch(unittest.TestCase):
         self.assertEqual(R.no_second_figure(text, cap, log, "trend 1 fact"), text)
         with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
             run = f.read()
-        for words in ("def assemble_again(path, log):", 'ap.add_argument("--assemble-from"', 'report["assembled_from"] = st["run_id"]', "finish(conn, run_id, report, request, key, 0.0)",
+        for words in ("def assemble_again(path, log, repull=False):", 'ap.add_argument("--assemble-from"', 'report["assembled_from"] = st["run_id"]', "finish(conn, run_id, report, request, key, 0.0)",
                       "the amount offered ({asked_amount}) is in no cited passage; the row is left out", "its line is kept without a size no cited passage holds"):
             self.assertIn(words, run, words)
 
