@@ -2,6 +2,8 @@
 
 Energy Research Warehouse (ERW), session 189. Written and read on 11 October 2026 (2026-10-11).
 
+Sections 3a and 3b, on PUDL and the Stanford grid platform, were added on 10 December 2026 (chain 830, session 15400) from pages read that day (section 8.5). The other sections stand as read on 11 October 2026 and were not read again; where the repository has moved since, section 3c says so.
+
 ## 1. What this document is
 
 - A comparison of the ERW with two companies that publish electricity data: Grid Status and Electricity Maps.
@@ -106,6 +108,118 @@ Energy Research Warehouse (ERW), session 189. Written and read on 11 October 202
 - Six groups on its home page: energy trading, battery and storage, data centers and IT, utility and industry, energy management, carbon accounting. [E2]
 - "Electricity Maps has been working for 10 years with sustainability and energy professionals" [E2].
 - **Not stated here:** customer names, customer count, funding, and its terms of use. No page read gave the first three as text; the terms page could not be read (section 8.2).
+
+## 3a. PUDL, the Public Utility Data Liberation project (added 10 December 2026)
+
+### 3a.1 What it does
+
+- Its own description: "PUDL (pronounced puddle) is a data processing pipeline created by Catalyst Cooperative that cleans, integrates, and standardizes some of the most widely used public energy datasets in the US." [P1]
+- Its subject: "We focus primarily on poorly curated data published by the US government in semi-structured but machine readable formats." [P1]
+- **Sources.** Its index lists 23: Census DP1 and the Census population estimates program; EIA Forms 176, 191, 860, 861, 923 and 930, EIA's bulk API and its Annual Energy Outlook; EPA's hourly emissions monitoring (CEMS), its CAMD to EIA crosswalk and MATS; FERC Forms 1, 714 and 920 (the Electric Quarterly Report); the GridPath resource adequacy toolkit data; NREL's Annual Technology Baseline; PHMSA's annual gas report; USDA's RUS Forms 7 and 12; SEC Form 10-K; and the Vibrant Clean Energy resource adequacy dataset. [P1]
+- **Depth.** EIA-860 and EIA-861 from 2001 to 2025 [P5] [P16]; EIA-923 from 2001 to 2026 [P17]; EIA-930 from the second half of 2015 [P4]; CEMS from the first quarter of 1995 [P12].
+- **What it does to the data.** Units, missing values, names and codes made uniform; timestamps converted to UTC; plants and utilities linked across years and between FERC and EIA. [P1]
+- **Checks.** "We have a growing collection of data validation test cases that we run after every nightly build to avoid publishing data with known issues." [P1]
+
+### 3a.2 What is open, and how it is released
+
+- **License.** Data under the Creative Commons Attribution 4.0 license; code under the MIT license. [P15] [P10]
+- **Access.** Parquet, DuckDB and SQLite files in free cloud storage; a data viewer with "CSV export of up to 5 million rows"; a Kaggle dataset; a skill for AI coding agents. [P2]
+- **Versions.** "We assign a version number to our quarterly data releases"; stable releases are archived on Zenodo, each with a DOI. "Nightly builds are not archived and can't be cited." [P2]
+- **The newest release** read: v2026.12.0 of 8 December 2026, "a regular monthly PUDL data release". The same note says: "Due to reduced funding, 2027 will return to quarterly releases only." [P3]
+- **Raw inputs** are archived too, each version with a DOI. [P1]
+
+### 3a.3 Who it serves, and who supports it
+
+- "The data serve researchers, activists, journalists, and policy makers that might not have the technical expertise to access it in its raw form, the time to clean and prepare the data for bulk analysis, or the means to purchase it from existing commercial providers." [P1]
+- Its index names ten organizations that have used it, three sustainers and two grant funders. [P1]
+
+### 3a.4 What it says it does not hold yet
+
+- Its page of target datasets names four: transmission and distribution network descriptions, EIA's thermoelectric water use, MSHA's mines and production, and machine readable clean energy standards. [P9]
+- Of EIA-930's hourly CO2 estimates, its page says these spreadsheet data "have not (yet) been integrated into PUDL". [P4]
+- Of EIA's bulk API: "At present, PUDL integrates only a few specific data series related to fuel receipts and costs figures from the Bulk Electricity API." [P18]
+- **Not found on the pages read:** wholesale prices of any grid operator, ancillary service prices, interconnection queues, large-load rules or tariffs, news, deals, weather. PUDL does not say it holds these; its stated subject is the government's forms.
+
+### 3a.5 The ERW beside it, counted
+
+The count is `docs/reviews/accelerator-2026-12-10/difference.csv`, one row for each of the ERW's 601 public tables in `warehouse/metadata/coverage.csv` on 10 December 2026; `docs/reviews/accelerator-2026-12-10/build_difference.py` writes and recounts it, and `docs/reviews/accelerator-2026-12-10/difference_totals.md` holds every total.
+
+| Beside PUDL's pages | ERW tables | Rows |
+|---|---:|---:|
+| PUDL lists this source | 67 | 73,111,379 |
+| PUDL lists part of it (the same form or filing with other content, or the form whose state totals the ERW holds) | 23 | 2,221,513 |
+| PUDL names it as wanted or not yet integrated | 5 | 9,161,015 |
+| Not found on PUDL's pages | 506 | 92,043,696 |
+
+- **Where PUDL is ahead of the ERW.**
+  - A release of everything it holds that can be cited. The ERW's released Redivis version (v1.0) "holds one starter table" (`package/README.md`, `exports/redivis-starter/README.md`); its other public tables are in no released version.
+  - The federal forms in depth. The ERW's EIA-860 tables are a snapshot and its monthly EIA-923 is 2025 alone (`warehouse/metadata/coverage.csv`).
+  - Twelve of its 23 sources, from which the ERW publishes nothing: Census DP1, EIA-176, the CAMD to EIA crosswalk, CEMS, MATS, FERC Form 1, the Electric Quarterly Report, the GridPath data, PHMSA, RUS Forms 7 and 12, and the Vibrant Clean Energy dataset. The ERW holds eight tables from the Electric Quarterly Report, all internal.
+  - Linking of plants and utilities across years and across agencies; the ERW has no equal of it.
+  - Standing: users and funders it can name. The ERW can name none (section 6.1, "Commercial standing").
+- **Where the ERW repeats PUDL, and should read it instead.** 55 ERW tables, 58,748,274 rows (33 percent of the ERW's public rows): its EIA-860, 860M, 861 and 923 tables, the EIA-930 history by year, the Annual Energy Outlook and the Annual Technology Baseline. One table already reads PUDL's own table: `ferc714_planning_area_forecasts`.
+- **What the ERW holds that was not found on PUDL's pages.** The market and the rules around it: 33 tables of wholesale prices and congestion, 8 of ancillary services, 15 of queues, 12 of large-load rules and tariffs, 14 of policy, alerts and events; and EIA's hourly CO2 estimates from July 2018 (`eia930_all_emissions`), from which `carbon_intensity_hourly` is computed.
+- **What follows.** The two do different work on mostly different sources. PUDL makes the government's forms usable and citable; the ERW joins the market's daily record to them and carries it to a decision. The ERW builds on PUDL where the forms are concerned and competes with it nowhere.
+
+## 3b. The Stanford grid platform (added 10 December 2026)
+
+### 3b.1 What its page says
+
+- A project of the Stanford Sustainability Accelerator's electricity and grid systems cohort: "An integrated platform for grid reliability, affordability, and sustainability". [S5]
+- **Its aim.** "This project is developing an integrated platform to help address three major challenges facing the U.S. electricity sector: rising demand, affordability pressures, and the need for a more reliable, resilient, and sustainable grid." [S5]
+- **For whom.** It "helps utilities, regulators, investors, policymakers, and communities better understand grid conditions and identify high-impact solutions". [S5]
+- **What it will gather.** "data on electricity generation, transmission, outages, emissions, prices, weather, and demographic characteristics across the United States". [S5]
+- **What a user will do.** "users will be able to explore how reliability, affordability, sustainability, and equity vary across regions and over time". [S5]
+- **Beyond the map.** "new metrics and insights, including estimates of electricity not served during outages and assessments of investments that can improve reliability, reduce costs, lower emissions, and strengthen resilience". [S5]
+- **Its reach in time.** "Over time, the project aims to expand globally". [S5]
+- A second project of the same cohort built the Stanford Data Commons, "an open-source platform that combines university data with Google's Data Commons", where a user can "query, visualize, and download datasets in real time". [S1]
+
+### 3b.2 What was not found on the pages read
+
+- An address for the platform itself, what of it is built today, its data sources by name, its license, and its dates. The page is written in the future tense ("will serve", "will generate").
+- **Whether it draws on PUDL was not found** on the pages read, and is not said here.
+
+### 3b.3 The ERW beside it
+
+- **Where the two overlap.** Generation, emissions, prices and weather across the United States are in both: the platform's page names them [S5], and the ERW holds them (section 4.3).
+- **Where the platform's plan goes beyond the ERW.** Outages with "estimates of electricity not served" [S5]: the ERW holds emergency and disturbance events and no estimate of unserved energy. "demographic characteristics" and equity [S5]: the ERW holds county population and an energy burden table and has built no measure of equity on them. A view for regulators and communities: the ERW's tools are written for a developer, a lender and a large buyer (section 4.1).
+- **Where the ERW goes beyond what the page names.** What a project earns and whether that covers its debt (section 4.1); the rules a large load is asked to sign (12 tables); deals, companies and policy actions; an answer to a typed question with every number traced to a table (section 4.5). None of these is named on the page read. A page not read may name them.
+- **What follows.** The page describes a view of the grid's condition for the public interest. The ERW is the record under a decision about one project. The platform could read the ERW's tables, and the ERW could read the platform's outage and equity measures once they are published; neither is in place, and no conversation about either is recorded in this repository.
+
+## 3c. What has moved in this repository since 11 October 2026
+
+- Four demo pages are open to visitors; every tool page is still in review (`site/lib/release.ts`).
+- `warehouse/metadata/coverage.csv` lists 718 tables on 10 December 2026: 601 public and 117 internal. Section 4.3's count is of 11 October.
+- The released Redivis version (v1.0) holds one starter table, EIA-930 hourly demand for 2019 to 2025 (`package/README.md`, `exports/redivis-starter/README.md`); `docs/platform-tools.md`, tool 19, still says no version is released and is behind. For every other table section 4.4 stands: no released version to cite.
+- Grid Status's pages, read again on 10 December 2026 for the count only [G2] [G4]: its documentation now lists a hosted MCP server for AI clients (a changelog entry of 23 November 2026) and constraint and outage tools for more grid operators. Section 2 was not rewritten.
+- An open grid registry published since: CommonGrid, read on 10 December 2026 and set beside the ERW in `docs/reviews/accelerator-2026-12-10/difference.md`.
+- Electricity Maps' pages, read again on 10 December 2026 for the count only (`docs/reviews/accelerator-2026-12-10/difference.md`, section 7.5, whose markers are its own and not this document's): its data page now reads "Power grid data for 350+ zones", lists the day-ahead price for "Europe, Great Britain, Japan, South Korea, Türkiye" and adds "Western US: nodal prices, real-time and historical (no forecast)", which section 3.1 does not name; and a page for battery operators gives a benchmark of its forecasts (a 2 MWh battery in the German and Luxembourg zone, October 2025 to June 2026, 90.7 percent of day-ahead auction revenue captured relative to perfect foresight). Its pricing page was not read again: the prices in section 3.3 are those printed on 11 October. Sections 3 and 6.2 were not rewritten.
+
+## 3d. EIA's Hourly Electric Grid Monitor (added 10 December 2026)
+
+The federal page the ERW's largest tables come from, set beside the ERW as a neighbor for the first time. Every statement is from its own pages, read on 10 December 2026 (section 8.6).
+
+### 3d.1 What it does
+
+- Its own description of the data: "a centralized and comprehensive source for hourly operating data about the high-voltage bulk electric power grid in the Lower 48 states", collected on Form EIA-930 from the balancing authorities that operate the grid. [H7]
+- **Data elements, as its About page lists them** [H7]: demand; demand by subregion for some balancing authorities; the day-ahead demand forecast; net generation, and net generation by energy source; battery storage as an energy source from 1 January 2025; total net interchange and interchange with each neighbor; estimated CO2 emissions in total, by fuel and for imports and exports, from 1 July 2018.
+- **Carbon intensity.** "We calculate both the CO2 emissions intensity of generation ... and the CO2 emissions intensity of load ... for each BA, for every hour that has the necessary data submitted", the second by a multiregional input-output model. [H7]
+- **Timing.** "Demand for today is typically available one hour after the end of the operating hour"; generation and total interchange for yesterday "by 11:00 a.m. eastern time today"; emissions by 4:00 p.m. [H7]
+- **Access, free:** dashboards that "can be customized, saved, and shared"; an API with history from 1 January 2019; six-month CSV files; bulk files back to the start of the collection. "EIA data is provided free of charge". [H3] [H7]
+- **Its own caution:** "The information submitted by reporting entities is preliminary data and is made available 'as-is' by EIA." [H9]
+
+### 3d.2 What was not found on the pages read
+
+- A price of any kind: the About page lists none among its data elements.
+- A marginal emission rate.
+- A queue, a tariff, a project or a policy action. None is its subject, and it does not say it is.
+
+### 3d.3 The ERW beside it, counted
+
+- **35 of the ERW's 601 public tables are EIA-930 itself,** 75,790,954 rows, 42.9 percent of the ERW's public rows; 26 more tables are computed from them (`docs/reviews/accelerator-2026-12-10/difference_more_totals.md`, written and recounted by `docs/reviews/accelerator-2026-12-10/build_difference_more.py` from the rules in `docs/reviews/accelerator-2026-12-10/difference_more_rules.csv`).
+- **Where it is ahead.** It is the source, it is official, it is an hour behind the grid, and it is open to every reader today. For demand, generation by source and interchange in the Lower 48 states, the ERW adds nothing it does not already give. EIA also publishes the consumed carbon intensity the ERW's `carbon_intensity_hourly` restates (`docs/methods/emissions.md`).
+- **What the ERW adds beside it.** Prices and ancillary service prices beside those hours (41 tables), so that an hour's megawatts become a project's dollars and tons; queues, large-load tariffs, policy and projects; and one clock, where the Monitor publishes each balancing authority in a local time zone of the authority's choosing and names six that report in a zone "users might not expect". [H7]
+- **What follows.** The ERW is not a better grid monitor and should not be presented as one. Where a reader wants the grid's condition this hour, the right answer is to send them to EIA.
 
 ## 4. What the ERW does that was not found on their pages
 
@@ -316,3 +430,42 @@ Requests in all: 29 of a ceiling of 30 (`archive/sessions/SESSION_189_REPORT.md`
 | `.github/workflows/latest-prices.yml`, `.github/workflows/hourly-network.yml`, `.github/workflows/daily-prices.yml` | The schedules |
 | `docs/paper/outline.md`, `docs/paper/related_projects_notes.md` | The paper's outline; an earlier reading of both companies (7 October 2026), not relied on here |
 | `scripts/check_positioning.py` | The check of this document |
+| `docs/reviews/accelerator-2026-12-10/difference.csv`, `docs/reviews/accelerator-2026-12-10/build_difference.py`, `docs/reviews/accelerator-2026-12-10/difference_totals.md`, `docs/reviews/accelerator-2026-12-10/difference.md`, `exports/redivis-starter/README.md` | Sections 3a to 3c: the count of the ERW's public tables beside PUDL and Grid Status, its builder, its totals, and the one-screen reading with CommonGrid |
+| `docs/reviews/accelerator-2026-12-10/difference_more_totals.md`, `docs/reviews/accelerator-2026-12-10/build_difference_more.py`, `docs/reviews/accelerator-2026-12-10/difference_more_rules.csv` | Sections 3c and 3d: the same count beside Electricity Maps and EIA's Hourly Electric Grid Monitor, its builder and the rules read from their pages |
+
+### 8.5 Pages read on 10 December 2026 (sections 3a to 3c)
+
+Fetched between 08:31 and 08:35 UTC on 10 December 2026, 47 requests in all, each host's robots file first. "Copy" is the first twelve characters of the SHA-256 of the copy kept during the session (in the folder runs/c830/pages, which git ignores: the copies are the publishers' text and are not republished here). The whole list, with the pages of Grid Status and CommonGrid read for the count, is in `docs/reviews/accelerator-2026-12-10/difference.md`, section 6.
+
+| ID | Address | Read for | Copy |
+|---|---|---|---|
+| P0 | `https://docs.catalyst.coop/robots.txt` | Whether the host may be read: it states content-signal terms, sets no signal and disallows nothing | `8fa3036c68bf` |
+| P1 | `https://docs.catalyst.coop/pudl/en/latest/index.html.md` | What PUDL is, its sources, its checks, who uses and supports it | `e7f69805a96d` |
+| P2 | `https://docs.catalyst.coop/pudl/en/latest/data_access.html.md` | Formats, versions, the viewer, the agent skill, Zenodo | `bea4f8afb5b9` |
+| P3 | `https://docs.catalyst.coop/pudl/en/latest/release_notes.html.md` | The newest release and its note on 2027 | `e2b8ce8fed91` |
+| P4 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/eia930.html.md` | EIA-930: its years, the CO2 data not yet integrated | `0880e2549797` |
+| P5 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/eia860.html.md` | EIA-860 and 860M | `1acc613ecb3a` |
+| P9 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/future_data.html.md` | The datasets PUDL names as targets | `a7ed61685593` |
+| P10 | `https://docs.catalyst.coop/pudl/en/latest/LICENSE.html.md` | The MIT license | `ffbdcad6661b` |
+| P12 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/epacems.html.md` | EPA CEMS and its years | `74830b5cf6a8` |
+| P15 | `https://docs.catalyst.coop/pudl/en/latest/citations_media/how_to_cite_pudl.html.md` | How to cite; the data's license | `a9094329640c` |
+| P16 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/eia861.html.md` | EIA-861 | `c0eac502177f` |
+| P17 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/eia923.html.md` | EIA-923 | `f0b4bf732533` |
+| P18 | `https://docs.catalyst.coop/pudl/en/latest/data_sources/eiaapi.html.md` | What PUDL takes from EIA's bulk API | `521644bf0e1b` |
+| S0 | `https://sustainability-accelerator.stanford.edu/robots.txt` | Whether the host may be read: disallows nothing | `0f7f662636af` |
+| S1 | `https://sustainability-accelerator.stanford.edu/project/data-commons-climate-energy-and-sustainability/` | The Stanford Data Commons, a second project of the same cohort | `62fef6eb81f8` |
+| S3 | `https://sustainability-accelerator.stanford.edu/sdss_project-sitemap.xml` | The list of the Accelerator's project pages | `d0a3a6dca2f1` |
+| S5 | `https://sustainability-accelerator.stanford.edu/project/integrated-platform-grid-reliability-affordability-and-sustainability/` | The grid platform | `3ae02c37125f` |
+
+Grid Status's two pages read again that day are rows G2 and G4 of section 8.1 at the same addresses; the copies of 10 December are `637fad729cae` and `542ff5fec252`.
+
+### 8.6 Pages read on 10 December 2026 (section 3d, and the note on Electricity Maps in section 3c)
+
+Fetched between 09:01 and 09:22 UTC on 10 December 2026, 22 requests in all, each host's robots file first. The whole list, with Electricity Maps' pages and what could not be read (its API documentation answered 403 to a plain request and was not pushed through), is in `docs/reviews/accelerator-2026-12-10/difference.md`, sections 7.5 and 7.6. The markers [H3], [H7] and [H9] in section 3d are these rows; markers beginning with E in sections 3 and 6.2 are still those of section 8.1.
+
+| ID | Address | Read for | Copy |
+|---|---|---|---|
+| H0 | `https://www.eia.gov/robots.txt` | Whether the host may be read: its electricity and open data pages are not among the paths it disallows | `0e3264650ea9` |
+| H3 | `https://www.eia.gov/opendata/` | The open data page: the API route for hourly balancing authority data, the bulk files, "free of charge" | `a3103bddc4d0` |
+| H7 | `https://www.eia.gov/electricity/930-content/about.html` | "About the EIA-930 data": the data elements, their timing, the emissions method, the downloads | `3f99228141fd` |
+| H9 | `https://www.eia.gov/electricity/930-content/notes-sources/all-visuals.html` | The source line and disclaimer under every chart | `1065016a6a73` |
