@@ -4,7 +4,7 @@ Short bullets, kept current. Everything here is in the internal view only. Writt
 
 ## Money
 
-- Cap: USD 30 (your line of 10 December). No new run at USD 27. Spent so far: USD 2.68 at 09:14 UTC (four Thesis Builder runs, each USD 0.66 to 0.70 and 3.3 to 3.5 minutes).
+- Cap: USD 30 (your line of 10 December). No new run at USD 27. Spent so far: USD 4.05 at 09:28 UTC (six Thesis Builder runs, each USD 0.66 to 0.70 and 3.0 to 3.5 minutes).
 
 ## Why the reports of 4 to 6 December failed (part A1)
 
@@ -25,3 +25,26 @@ Points are estimated: the gap between each verdict's score and 10, shared out by
 | Thin landscape: obvious companies missing (GE Vernova Hitachi, TVA as owner; no private company for datacenter power) | nuclear r5, r9; datacenter r5 | 0.3 | the search (a company for each sub-segment the Scope names) |
 
 What held in every round and must not break: every Fact's figures equal to its table; every status right; no listed company given a venture round; the Scope sharp; Policy from primary pages; neutral throughout.
+
+## The three reports (part A4), kept current
+
+Each read by two fresh second readers with the brief of 6 December unchanged; 7 of 10 from both clears.
+
+| Report | Try | Run | Cost, time | Readers | What held it back |
+|---|---|---|---|---|---|
+| Nuclear restarts and uprates | 1 | 1a6cba | USD 0.70, 3.4 min | 4, 4 | a title crediting uprates for two new reactors' capacity; the regulator's 32 applications through 2032 read as through 2026; Holtec's withdrawn listing missing; Policy padded with renewals |
+| Nuclear restarts and uprates | 2 | 6dd2ca | USD 0.66, 3.5 min | 6, 6 | no chart measured uprates or restarts themselves (fleet totals only); offtake deals of January and September missing |
+| Nuclear restarts and uprates | 3 | 74ecd0 | USD 0.67, 3.0 min | with readers | now draws the NRC's approved uprates (count and MWt, from `nrc_license_actions`) |
+
+## Research today (part B, step 1)
+
+1. The one box is `AskForm`, on `/research` in the internal view only (`site/app/research/page.tsx:273`).
+2. It sends a question, up to ten tables and an email to `POST /api/analysis` as finding `reader_question`.
+3. The route checks the internal cookie and the fields; no table or template is chosen.
+4. `analysis_request` (migration 027) writes a `queued` row in `analysis_requests`.
+5. The page says the answer comes by email.
+6. **It stops there:** the findings worker skips `reader_question` rows (`warehouse/analysis/findings/worker.py:98`), so the row stays queued.
+7. Nothing reads those rows to answer them; the internal Requests list shows them as "answered by a person".
+8. Nothing maps free text to a template: the templates run weekly for the chart of the week, and the eleven queueable findings take fixed inputs.
+9. What a finding already gives, once run: a card with one chart, a CSV of its rows, and a Python and a Stata file that reproduce it (`findings_common.write_card`).
+10. `/internal/research` holds one route (the findings awaiting approval) and no page.
