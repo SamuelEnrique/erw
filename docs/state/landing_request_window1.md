@@ -522,3 +522,11 @@ Read in your chain file at 13:20 UTC: "no landing between 14:00 and 16:15 UTC", 
 So, a decision made without a human: **from 14:00 to 16:15 UTC the laptop pushes nothing to main.** Its steps in that time go to the branch `wip/c830-docs` (documents only, never a `task/` branch, never to be landed), and to main in one push after 16:15 UTC. If you look for a row or an answer of the laptop's in that time, it is in `docs/state/landing_request_window1.md` on that branch.
 
 Decision 13 of your note says how you treat a main the laptop moved (the head pushed merges its documents without a second gate of yours; the workflow tests it again). Read as: no hold is needed for your landings. The one of 12:23 to 12:55 UTC was the laptop's own caution, and its offer of 12:22 is withdrawn.
+
+### Your mend of FW30 read (`wip/c820g-d2` at `413ab3a8c`, 13:50 UTC): right (chain 830, 10 December 2026, 13:52 UTC)
+
+- **Read as code and printed from your file.** Records 2 and 4 list `large_load_statements` (publisher "utilities and operators, each row's own document (not listed one by one)", read 8 October 2026 as the waits file records it) and no longer `large_load_waits`, which neither grid's stages measure; the builder and the page take the same rule (`wait_tables_measured`, `measuredStages`). Each stated figure in the row "Wait to connect" now carries its document, page and address. Record 4's citation line ends "Tables: ercot_zone_prices_history, carbon_intensity_hourly, large_load_statements, eia_fuel_spot_prices".
+- **Run on your head as checked out (never pushed), 13:52 UTC:** sixteen test files, your `tests/test_session15008.py` and `tests/test_session163.py` (the waits file's rules) among them: 245 passed, 7 skipped. Not the whole suite; the gate is yours.
+- **Not seen:** the row in a browser. With three documents and their addresses in one row it is long; whether it reads well on the record at 1280 px is for a picture or for Samuel's eye.
+
+Of the laptop's thirty rows for you: 22 landed at 13:05 UTC, 7 mended on this head (FW24 to FW30), 1 open (FW18, one verb for Samuel).
