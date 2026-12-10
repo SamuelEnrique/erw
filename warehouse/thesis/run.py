@@ -985,6 +985,8 @@ CONNECTOR_TABS = {
     "investors": ["Investor", "Companies backed in this niche", "Lead in", "Latest round seen", "Source"],
 }
 NO_SERIES = "No real series that measures this trend was found in the warehouse or at the EIA, so it is not drawn."
+# chain 825: the warehouse tables of power plants waiting to connect (the supply side), never a chart in a niche about loads
+SUPPLY_TABLES = {"interconnection_durations_summary", "interconnection_queue_summary", "interconnection_agreements_by_grid", "interconnection_queue"}
 MIN_DRAWN = 3                   # session 14500: with this many trends drawn, the undrawn ones are left out of the report
 
 ARR = lambda items: {"type": "array", "items": items}      # noqa: E731
@@ -2464,6 +2466,16 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # least MIN_DRAWN trends are drawn, a trend no real series measures is left out of the report and logged; its
     # sources' other facts stay in the Capital rows and the last twelve months. With fewer drawn, all five stay, each
     # undrawn one saying "no real series: not drawn" as before.
+    # chain 825 (both readers of datacenter tries 2 and 3: two of four charts were power plants waiting to connect, in a
+    # report on loads waiting for power): for a niche about loads, a trend drawn from a table of the supply side is left
+    # out when at least two other trends stay drawn
+    if re.search(r"data ?cent|large[- ]loads?|hyperscal", niche, re.I):
+        supply = [t for t in trends if t["series"] and str(t["series"]["id"]).split("|")[0].split(":")[-1] in SUPPLY_TABLES]
+        rest = [t for t in trends if t["series"] and t not in supply]
+        if supply and len(rest) >= 2:
+            for t in supply:
+                log(f"  trend {t['n']} ({t['title']!r}): its series is of power plants, the supply side, in a niche about loads; left out of the report")
+            trends = [dict(t, n=i) for i, t in enumerate([t for t in trends if t not in supply], 1)]
     drawn = [t for t in trends if t["series"]]
     if len(drawn) >= MIN_DRAWN and len(drawn) < len(trends):
         for t in trends:
