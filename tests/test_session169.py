@@ -350,7 +350,13 @@ class MarketRun(unittest.TestCase):
         self.assertIn("never argues which company or approach will win", r.research_args["prompt"])
         # session 14500: a second pass, on the small model too, asks for the companies' status and latest round, the last
         # twelve months and the open questions; it builds no list of startups and reads no licensed database
-        self.assertEqual(len(r.research_calls), 2)
+        # chain 845: and one short pass, after the rows are written, asks what the companies the rows left without a
+        # status are (listed, privately held, whose subsidiary): it is given their names and finds no company
+        self.assertEqual(len(r.research_calls), 3)
+        self.assertEqual(r.research_calls[2]["model"], R.SMALL)
+        self.assertIn("Never guess and never answer from memory", r.research_calls[2]["prompt"])
+        self.assertIn("The companies:\n- ", r.research_calls[2]["prompt"])
+        self.assertLessEqual(r.research_calls[2]["max_searches"], 8)
         self.assertEqual(r.research_calls[1]["model"], R.SMALL)
         self.assertIn("last twelve months", r.research_calls[1]["prompt"])
         self.assertIn("Never guess a status or a round", r.research_calls[1]["prompt"])

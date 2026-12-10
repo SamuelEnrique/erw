@@ -253,6 +253,34 @@ class TheEarlierValueAfterTheComparison(unittest.TestCase):
         self.assertIn("it takes the row's date", src)
 
 
+class WhatACompanyWithoutAStatusIs(unittest.TestCase):
+    SOURCES = {"u1": {"id": "S7", "url": "u1", "title": "Jupiter Power closes financing", "cited": ["Jupiter Power, a BlackRock portfolio company, closed a facility."]},
+               "u2": {"id": "S8", "url": "u2", "title": "About us", "cited": ["Georgia Power is the largest subsidiary of Southern Company."]},
+               "u3": {"id": "S9", "url": "u3", "title": "Vistra to expand", "cited": ["Vistra Corp. (NYSE: VST) said it will expand Moss Landing."]},
+               "u4": {"id": "S10", "url": "u4", "title": "Arevon builds", "cited": ["Arevon started construction of a battery in California."]}}
+
+    def test_a_status_is_kept_only_where_a_cited_passage_says_it(self):
+        read = R.status_read
+        self.assertEqual(read("Jupiter Power", {"status": "Private", "owner": "BlackRock", "sources": ["S7"]}, self.SOURCES),
+                         {"status": "Private", "owner": "BlackRock", "ticker": "", "sources": ["S7"]})
+        self.assertEqual(read("Georgia Power Company", {"status": "Subsidiary", "owner": "Southern Company", "sources": ["S8"]}, self.SOURCES)["owner"], "Southern Company")
+        # a listing is never taken from the pass: the ticker goes on to the SEC list's check
+        self.assertEqual(read("Vistra Energy", {"status": "Public", "ticker": "NYSE: VST", "sources": ["S9"]}, self.SOURCES),
+                         {"status": "", "owner": "", "ticker": "VST", "sources": ["S9"]})
+        # the passage names the company and says nothing of what it is: nothing is taken
+        self.assertIsNone(read("Arevon", {"status": "Private", "owner": "", "sources": ["S10"]}, self.SOURCES))
+        # the answer cites a page that does not name the company
+        self.assertIsNone(read("Arevon", {"status": "Private", "sources": ["S7"]}, self.SOURCES))
+        self.assertIsNone(read("Jupiter Power", {"status": "no page found", "sources": ["S7"]}, self.SOURCES))
+        # an owner the passage does not name is not written
+        self.assertEqual(read("Jupiter Power", {"status": "Private", "owner": "Macquarie", "sources": ["S7"]}, self.SOURCES)["owner"], "")
+
+    def test_the_companies_asked_about_are_those_with_no_status(self):
+        m2 = {"incumbents": {"players": [{"name": "A Co", "status": "Not stated"}, {"name": "B Co", "status": "Public"}, {"name": "C Co", "status": ""}]}}
+        self.assertEqual(R.no_status_names(m2), ["A Co", "C Co"])
+        self.assertIn("Never guess and never answer from memory", " ".join(R.STATUS_SEARCH.split()))
+
+
 class TheYearToDateOfAMonthlyFlow(unittest.TestCase):
     def test_the_sum_of_the_months_to_date_and_of_the_same_months_a_year_before(self):
         vals = [[f"2025-{m:02d}-01", 100.0] for m in range(1, 13)] + [[f"2026-{m:02d}-01", 150.0] for m in range(1, 12)]
