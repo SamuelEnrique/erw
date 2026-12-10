@@ -6,30 +6,39 @@ Desktop window 1, sessions 15000 on, 10 December 2026. Everything here is in the
 
 1. **CO2 on the battery decision.** `/cost-of-power/battery` (internal view): "Is it worth building?". The scenarios table has a row "CO2 avoided, last twelve months", for A, B and B less A. The hover on "CO2 method" says the rate is the grid's average, not its marginal. Change scenario B's round trip or cycles and B's tons move.
 2. **Record this comparison.** On the same tab, under the table. It keeps A and B, as set, in this browser only. Then follow "Decisions".
-3. **Decisions.** `/internal/decisions`, also listed on `/internal/pages`, the new internal index. It shows the three worked records, then any you made in this browser, and a count. "Copy the citation line" copies a record in one line.
+3. **Decisions.** `/internal/decisions`, also listed on `/internal/pages`, the new internal index. It shows the worked records (four once part C lands), then any you made in this browser, and a count of MW and of tons by record (never added across records). "Copy the citation line" copies a record in one line.
 4. **Texas by zone and hour.** `/curtailment` with Texas chosen (internal view): the section "Texas by zone and hour (internal view)". Three tables: by zone, by month for all of ERCOT, by hour of the day and zone.
 5. **CO2 on the generator tab.** `/cost-of-power/seller` with solar or wind (internal view): "Is it worth building?" has a row "CO2 of its output, last twelve months". It is the same for A and B, which differ in money, not output.
+6. **The after-tax panel beside the headline** (after part C lands). `/cost-of-power/battery`, internal view, under the scenarios: "After tax, to an operator's depth". Type a year, a price and a state rate; under the results a line gives scenario A's NPV and IRR by the page's conventions and the settings that join the two. Type 1.5 as the price or 150 as the state rate: the field says what was taken.
+7. **Why ERCOT's months stop at October** (after part C lands). Same tab, ERCOT chosen: one line above the scenarios says the months wait on ERCOT's ancillary prices, held since 30 October.
 
-## The three worked records (built from real rows, nothing typed)
+## The worked records (built from real rows, nothing typed)
 
 Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/data/decisions/worked.json`. Figures for your read: modeled, not savings, and no record says which option is better.
 
 1. **A 100 MW, 2-hour battery at two Texas places, after tax** (November 2025 to October 2026, foresight dispatch, 30 percent credit, 12 percent hurdle):
-   - A, HB_WEST: NPV after tax USD -2,675,429; revenue USD 6,450,584 in the year; IRR 9.63 percent; 637.23 t CO2 avoided (4 days left out).
-   - B, HB_HOUSTON: NPV USD -7,196,025; revenue USD 5,560,661; IRR 5.10 percent; 500.89 t.
-   - B less A: USD -4,520,597 and -136.34 t.
+   - A, HB_WEST: NPV after tax USD -2,675,429; revenue USD 6,450,584 in the year; IRR 9.63 percent; 2,473.31 t CO2 avoided.
+   - B, HB_HOUSTON: NPV USD -7,196,025; revenue USD 5,560,661; IRR 5.10 percent; 791.00 t.
+   - B less A: USD -4,520,597 and -1,682.31 t. Both tons over the 359 days held at both hubs (5 left out), with the charge still stored at a day's end left out of that day. Until part C lands the live page shows the earlier tons (637.23 and 500.89 t), which counted that charge.
 2. **A 300 MW flat load in Texas against California** (November 2025 to October 2026, the hub's real-time price, the grid's average rate):
-   - A, ERCOT LZ_NORTH: USD 89,539,548 (USD 34.07 per MWh); 790,891 t (96 hours missing). Wait: not measured here; the measured figures held are stated beside it.
-   - B, CAISO SP15: USD 78,066,879 (USD 29.71 per MWh); 350,865 t (312 hours missing). Wait: not held.
+   - A, ERCOT LZ_NORTH: USD 89,539,548 (USD 34.07 per MWh); 759,364 t. Wait: not measured here; the measured figures held are stated beside it.
+   - B, CAISO SP15: USD 78,066,879 (USD 29.71 per MWh); 344,358 t. Wait: not held.
+   - Both tons over the 8,352 hours of 8,760 held at both grids (after part C lands; the live page shows 790,891 and 350,865 t, each over its own hours).
 3. **A 50 MW flexible load in California in the curtailment hours against the same energy flat** (January to November 2026):
    - A, in the 3,078 hours used of 3,180 with at least 50 MWh curtailed: 153,900 MWh, USD 2,070,725 (USD 13.46 per MWh), 11,731.6 t (76.2 kg per MWh).
    - B, the same energy flat at 19.1991 MW: USD 4,461,256 (USD 28.99 per MWh), 19,789.6 t (128.6 kg per MWh).
+4. **The same 300 MW load in Texas, on the grid or on its own gas plant** (November 2025 to October 2026; on the branch, lands with part C):
+   - A, ERCOT LZ_NORTH: USD 89,539,548 for the year's energy; 790,891 t over the 8,664 hours ERCO's intensity is held (304.3 kg per MWh).
+   - B, an aeroderivative gas turbine on site (EIA, AEO2026, Table 3: 9,447 Btu per kWh, USD 5.97 per MWh variable and USD 9.99 per kW a year fixed O&M, 2025 dollars), gas at Henry Hub by month (mean USD 3.58 per MMBtu): fuel USD 88,901,953, O&M USD 18,686,160, so USD 107,588,113; 1,299,186 t over the same hours at EIA's 52.91 kg per MMBtu (499.8 kg per MWh).
+   - Not in B's dollars: its capital, USD 682.5 million overnight for 300 MW, shown in a row and not annualized. Not in A's: delivery and demand charges. No spare unit or outage is counted for B.
 
 ## The hand checks
 
 - A lender's read of the after-tax model, one project and one year by hand: equal to the cent ([aftertax_read.md](aftertax_read.md)).
 - One day of battery CO2 by hand (20 August 2026): 48.318 kg per MW, as the builder has it (`docs/methods/battery_carbon.md`).
-- The replication: Python gives 45.0214 t per MW for the default case. The Stata do-file is written and was not run (no Stata on this machine).
+- The replication: Python gives 47.2056 t per MW for the default case on the branch (45.0214 before the day-end rule, which is what the live page shows until part C lands). The Stata do-file is written and was not run (no Stata on this machine).
+- Record 1 at the hub average equals the tab's own carbon file to the fourth decimal (21.5344 t per MW over 360 days); the builder now refuses to write if they differ.
+- Record 4 by hand: 2,628,000 MWh x 9.447 MMBtu per MWh x USD 3.58 = USD 88.9 million of fuel; 300 MW x 8,664 hours x 9.447 x 52.91 / 1,000 = 1,299,186 t.
 - Against a published study: WattTime, November 2025 (BESS 3, Victorville). Its figure has the same sign as the ERW's at the marginal rate and the opposite sign at the average rate. The two reasons are written in the method note.
 
 - The generator tab's tons: the builder refuses unless each month's output per MW equals the page's own snapshot; the output-weighted rate times the energy gives the tons (ERCOT solar 246.1118 kg per MWh times 2,521.6303 MWh is 620.60 t per MW). Each fleet's rate lies below its grid's plain mean over the same months (ERCOT 304.3, CAISO 138.4 kg per MWh).
@@ -46,3 +55,5 @@ Built 10 December 2026 by `warehouse/derived/decision_records.py` into `site/dat
 
 1. Pull ERCOT's 60-day SCED disclosure from September 2026 onward (new requests, about 1.6 GB a month)? Default: no.
 2. Make the Texas zones table public, though no published figure covers its months? Default: no, it stays internal.
+3. Give the battery and generator tabs' CO2 rows one verb and one caveat ("at the grid's average rate, not marginal" on both)? Default: no, the words stay as they are until you choose.
+4. Put a date where the battery page's "Decisions on this page" shows a session number, and one rule for decimals? Default: no, unchanged until after Friday.
