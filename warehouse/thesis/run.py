@@ -1245,6 +1245,15 @@ MARKET_RESEARCH_GAPS = (
     "a fact you did not find.\n\nThe notes:\n{notes}")
 
 
+MARKET_RESEARCH_ALIVE = (
+    "Below are research notes on a niche of the energy system. Today is {today}. With at most three searches, find for the "
+    "privately held companies the notes name, those whose newest dated fact in the notes is the oldest first, whether each "
+    "still operates today, or has shut down, ceased operations, entered liquidation or bankruptcy, or been acquired, and "
+    "the date. One search can serve two or three companies. Cite the established press or the company's own page. Write "
+    "one short dated passage for each company found to have stopped operating or to have been acquired, naming the company "
+    "in the passage, and write nothing about a company still operating or one you did not find.\n\nThe notes:\n{notes}")
+
+
 def pooled_research(r, paths, log, max_chars=76000):
     """Session 14500: the research earlier runs of one niche kept (each saved state's notes, and the sources those notes
     cite with the passages cited from them), read again as one body of notes, newest run first. A source on the blocked
@@ -1333,6 +1342,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         notes = (f"Newest pass ({day_words(today.isoformat())}; where it and an older passage differ on one fact, this pass stands):\n" + notes3
                  + "\n\n" + notes)
         r.partial["notes"] = notes
+        # chain 825 (both readers of storage tries 1 and 2: Natron Energy, which shut down in September 2025, stood as a live
+        # maker): one short pass asks whether the companies the notes name still operate
+        r.guard("market research companies alive")
+        notes4 = r.research("research: whether the companies still operate", sysm,
+                            MARKET_RESEARCH_ALIVE.format(today=day_words(today.isoformat()), notes=notes[:14000]), 3, erw_tools=False, model=SMALL)
+        if notes4.strip():
+            notes = f"Companies that stopped operating or were acquired ({day_words(today.isoformat())}):\n" + notes4 + "\n\n" + notes
+            r.partial["notes"] = notes
     else:
         r.guard("market research")
         notes = r.research("research: the market", sysm, MARKET_RESEARCH + MARKET_SERIES + near_lines, 8, erw_tools=False, model=SMALL)
@@ -1909,6 +1926,9 @@ def unit_figure_off_series(text, s, log, where):
             named = {w[:5] for w in words_of(low) if len(w) >= 5} & stems
             figs = [m.group(1) for m in re.finditer(rf"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*{re.escape(unit)}\b", sent)]
             off = [f for f in figs if not any(abs(float(f.replace(",", "")) - float(v)) <= 0.5 for v in pts)]
+            if unit == "MW":      # storage try 2: "48 GW of operating battery storage as of April 2026" beside 49,100 MW drawn
+                off += [f"{g} GW (in MW)" for g in (m.group(1) for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*GW\b", sent))
+                        if not any(abs(float(g.replace(",", "")) * 1000 - float(v)) <= 500 for v in pts)]
             if off and len(named) >= 2:
                 log(f"    {where}: a sentence writes {', '.join(off)} {unit} for the series' measure, no value of its series; not written: {sent[:140]!r}")
                 continue
@@ -2447,8 +2467,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             item["title"] = title_direction(item["title"], s, log, f"trend {n} title")
             # chain 825 (both readers of storage try 1: the curtailment trends never said they were CAISO's)
             grid_ = re.match(r"(?:share of )?(CAISO|ERCOT|SPP|PJM|NYISO|ISO-NE|MISO)\b", clean(s["title"]))
-            if grid_ and grid_.group(1) not in item["title"]:
-                item["title"] = f"{grid_.group(1)}: {item['title'][:1].lower() + item['title'][1:]}"
+            _STATE = {"CAISO": "California", "ERCOT": "Texas", "NYISO": "New York", "ISO-NE": "New England", "SPP": "Southwest Power Pool"}
+            if grid_ and grid_.group(1) not in item["title"] and _STATE.get(grid_.group(1), "@") not in item["title"]:
+                low_ = item["title"][:1].lower() + item["title"][1:] if not re.match(r"[A-Z][a-z]+ [A-Z]|[A-Z]{2,}", item["title"]) else item["title"]
+                item["title"] = f"{grid_.group(1)}: {low_}"
                 log(f"  trend {n} title: its series is one grid's; the title names it: {item['title']!r}")
                 first = sentences(item["fact"]["text"])
                 if first and grid_.group(1) not in first[0] and not re.match(r"[A-Z][a-z]+ [A-Z]", first[0]):
@@ -2465,8 +2487,15 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for item in trends:
         for n2, s2 in series.items():
             if n2 != item["n"] and s2 and item["fact"]["text"] != "not confirmed":
-                still = no_second_figure(item["fact"]["text"], s2, log, f"trend {item['n']} fact beside trend {n2}'s series", every=True,
-                                         own=series.get(item["n"]))
+                # chain 825: a trend's own series sentence, written from its series and checked against it, is not read
+                # against another trend's series (a difference is not a level)
+                text_ = item["fact"]["text"]
+                head_ = sentences(text_)[0] if series.get(item["n"]) and sentences(text_) else ""
+                head_ = head_ if head_ and clean(series[item["n"]]["title"])[:20].lower() in head_.lower() else ""
+                rest_ = text_[len(head_):].strip() if head_ else text_
+                still = no_second_figure(rest_, s2, log, f"trend {item['n']} fact beside trend {n2}'s series", every=True,
+                                         own=series.get(item["n"])) if rest_ else rest_
+                still = f"{head_} {still}".strip() if head_ else still
                 if still != item["fact"]["text"]:
                     item["fact"] = dict(item["fact"], text=still or "not confirmed")
     log(f"  the literal-number check: {checked['facts']} trend facts, {checked['unconfirmed']} written with a sentence holding a number no source holds (cut)")
