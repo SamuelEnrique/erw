@@ -282,7 +282,7 @@ export const Area10: React.FC<{ spec: Area10Spec }> = ({ spec }) => {
           <path d={`${d} L${X(y1)},${Y(0)} L${X(y0)},${Y(0)} Z`} fill={P.fill} />
           <path d={d} fill="none" stroke={P.mark} strokeWidth={5} strokeLinejoin="round" strokeLinecap="round" />
           <path d={lastSeg} fill="none" stroke={P.cardinal} strokeWidth={7} strokeLinecap="round" />
-          {pts.map((p) => <circle key={p.year} cx={X(p.year)} cy={Y(p.value)} r={p === last ? 12 : 6} fill={p === last ? P.cardinal : P.mark} stroke={P.fog} strokeWidth={p === last ? 4 : 2} />)}
+          {pts.filter((p) => p.showLabel || p === last).map((p) => <circle key={p.year} cx={X(p.year)} cy={Y(p.value)} r={p === last ? 12 : 8} fill={p === last ? P.cardinal : P.mark} stroke={P.fog} strokeWidth={p === last ? 4 : 2} />)}
         </g>
       </svg>
       {spec.xTicks.map((yr) => <Txt key={yr} x={X(yr)} y={g.axisY + 12} anchor="center" style={{ fontSize: 24, color: yr === last.year ? P.cardinal : P.ink }}>{String(yr)}</Txt>)}
@@ -335,8 +335,8 @@ export const Calendar: React.FC<{ spec: CalSpec }> = ({ spec }) => {
   const g = layout(spec);
   const rows = Math.ceil((spec.firstWeekday + spec.days.length) / 7);
   const headH = 40, availH = g.axisY + 46 - g.chartTop - headH, gapPx = 10;
-  // cells as wide as the frame allows and as tall as the space down to the x-axis line allows (at most 1.3 times their width)
-  const cw = (W - 6 * gapPx) / 7, ch = Math.min(1.3 * cw, (availH - (rows - 1) * gapPx) / rows);
+  // cells as wide as the frame allows and as tall as the space down to the x-axis line allows (at most 1.6 times their width)
+  const cw = (W - 6 * gapPx) / 7, ch = Math.min(1.6 * cw, (availH - (rows - 1) * gapPx) / rows);
   const gridW = 7 * cw + 6 * gapPx, gridH = rows * ch + (rows - 1) * gapPx, gx = L, gy = g.axisY + 46 - gridH;
   const hy = gy - headH + 4;
   const shade = (v: number) => interpolateColors(Math.max(0, Math.min(1, (v - spec.lo) / (spec.hi - spec.lo))), [0, 1], [P.pale, "#5E5A52"]);

@@ -54,7 +54,7 @@ def pjm():
     c = lambda r, y: float(r[f"usd_mwh_{y}"]) / 10              # USD/MWh to cents/kWh
     save({
         "post": "pjm_household_prices", "option": "a", "type": "slope", "title": title, "titleLines": 2, "source": source,
-        "unit": "Cents per kWh",
+        "unit": "¢/kWh",
         "legend": [{"label": "PJM states and DC", "kind": "line", "tone": "cardinal"}, {"label": f"Other {n_rest} states", "kind": "line", "tone": "mark"}],
         "periods": ["Jan to Sep 2025", "Jan to Sep 2026"], "yMax": 21,
         "yTicks": [{"v": v, "label": str(v)} for v in (0, 5, 10, 15, 20)],
@@ -70,7 +70,7 @@ def pjm():
     hi["label"], lo["label"] = hi["id"], lo["id"]
     save({
         "post": "pjm_household_prices", "option": "b", "type": "strip", "title": title, "titleLines": 2, "source": source,
-        "unit": "Change, 2026 vs 2025",
+        "unit": "% change, 2026 vs 2025",
         "legend": [{"label": "PJM state", "kind": "dot", "tone": "cardinal"}, {"label": "Other state", "kind": "dot", "tone": "mark"}, {"label": "All combined", "kind": "line", "tone": "ink"}],
         "xMin": -12, "xMax": 20,
         "xTicks": [{"v": -10, "label": "-10%"}, {"v": 0, "label": "0"}, {"v": 10, "label": "+10%"}, {"v": 20, "label": "+20%"}],
@@ -87,18 +87,18 @@ def coal():
     assert rs[-1]["year"] == "2026" and rs[-1]["through"] == "2026-10"
     gw = [(int(r["year"]), float(r["coal_retired_mw"]) / 1000) for r in rs]
     label_years = {2015, 2022, 2025, 2026}
-    title = "Coal power capacity retired in the US, by year, 2012-2026"
+    title = "Coal power capacity retired in the US, by year"
     source = ("Source: EIA-860M, retired generators, via ERW (eia860m_retired_generators_all, vintage August 2026, for 2012 to 2024; "
               "eia860m_retired_generators, vintage October 2026, for 2025 and 2026). Nameplate capacity. 2026 is January to October.")
     legend = [{"label": "Retired that year", "kind": "box", "tone": "mark"}, {"label": "2026, January to October", "kind": "box", "tone": "cardinal"}]
     save({
         "post": "coal_retirements", "option": "a", "type": "columns10", "title": title, "titleLines": 2, "source": source,
-        "unit": "Gigawatts", "legend": legend, "yMax": 17, "highlight": len(gw) - 1,
+        "unit": "GW", "legend": legend, "yMax": 17, "highlight": len(gw) - 1,
         "rows": [{"label": str(y), "value": v, "display": ("0" if v == 0 else r1(v)), "showLabel": y in label_years} for y, v in gw],
     })
     save({
         "post": "coal_retirements", "option": "b", "type": "area10", "title": title, "titleLines": 2, "source": source,
-        "unit": "Gigawatts", "legend": [{"label": "Retired that year", "kind": "box", "tone": "fill"}, {"label": "2026, January to October", "kind": "dot", "tone": "cardinal"}],
+        "unit": "GW", "legend": [{"label": "Retired that year", "kind": "box", "tone": "fill"}, {"label": "2026, January to October", "kind": "dot", "tone": "cardinal"}],
         "yMax": 17, "yTicks": [{"v": v, "label": str(v)} for v in (0, 5, 10, 15)], "xTicks": [2012, 2016, 2020, 2024, 2026],
         "points": [{"year": y, "value": v, "display": ("0" if v == 0 else r1(v)), "showLabel": y in label_years} for y, v in gw],
     })
@@ -120,7 +120,7 @@ def christmas():
               f"Christmas was December's lowest day in {', '.join(lowest_years[:-1])} and {lowest_years[-1]}.")
     save({
         "post": "christmas_demand", "option": "a", "type": "dayline", "title": title, "titleLines": 2, "source": source,
-        "unit": "Terawatt-hours a day",
+        "unit": "TWh/day",
         "legend": [{"label": "Lower 48", "kind": "line", "tone": "mark"}, {"label": "Weekdays, Dec 1 to 20", "kind": "dash", "tone": "ink"}],
         "days": vals, "yMax": 15, "yTicks": [{"v": v, "label": str(v)} for v in (0, 5, 10, 15)],
         "xTicks": [{"i": 0, "label": "Dec 1"}, {"i": 7, "label": "8"}, {"i": 14, "label": "15"}, {"i": 24, "label": "25"}, {"i": 30, "label": "31"}],
@@ -129,7 +129,7 @@ def christmas():
     })
     save({
         "post": "christmas_demand", "option": "b", "type": "calendar", "title": title, "titleLines": 2, "source": source,
-        "unit": "Terawatt-hours a day",
+        "unit": "TWh/day",
         "legend": [{"label": f"{r1(min(vals))}|{r1(max(vals))}", "kind": "scale", "tone": "ink"}, {"label": "Christmas Day", "kind": "box", "tone": "cardinal"}],
         "firstWeekday": 1, "weekdays": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
         "days": vals, "lo": min(vals), "hi": max(vals), "mark": {"i": 24, "text": r1(xmas)}, "scaleLo": r1(min(vals)), "scaleHi": r1(max(vals)),

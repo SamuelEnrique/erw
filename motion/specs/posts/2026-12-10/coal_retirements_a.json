@@ -5,10 +5,10 @@
  "post": "coal_retirements",
  "option": "a",
  "type": "columns10",
- "title": "Coal power capacity retired in the US, by year, 2012-2026",
+ "title": "Coal power capacity retired in the US, by year",
  "titleLines": 2,
  "source": "Source: EIA-860M, retired generators, via ERW (eia860m_retired_generators_all, vintage August 2026, for 2012 to 2024; eia860m_retired_generators, vintage October 2026, for 2025 and 2026). Nameplate capacity. 2026 is January to October.",
- "unit": "Gigawatts",
+ "unit": "GW",
  "legend": [
   {
    "label": "Retired that year",
