@@ -42,8 +42,9 @@ class Stand(EV.tb.Researcher):
         self.passes, self.lists, self.asked = list(passes), list(lists), []
         self.log = lambda *_: None
 
-    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None):
+    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None, domains=None):
         self.asked.append((what, prompt))
+        self.domains = getattr(self, "domains", []) + [domains]
         notes, pages = self.passes.pop(0)
         for url, title, age, passage in pages:
             self.source(url, title, age, passage)
@@ -81,6 +82,28 @@ class Primary(unittest.TestCase):
         self.assertEqual(k("https://storagenewsletter.com/2026/05/22/voltagrid", "VoltaGrid"), "")
         self.assertEqual(k("not an address"), "")
 
+    def test_a_page_that_sums_up_other_pages_is_not_primary(self):
+        self.assertEqual(EV.primary_kind("https://world-nuclear.org/information-library/country-profiles/countries-t-z/usa-nuclear-power"), "")
+        self.assertEqual(EV.primary_kind("https://www.world-nuclear-news.org/articles/crane-final-ea"), "trade or business press")
+        self.assertEqual(EV.primary_kind("https://www.utilitydive.com/topic/nuclear/"), "")
+
+    def test_the_first_search_is_limited_to_primary_hosts(self):
+        hosts = EV.search_hosts(["constellationenergy.com"])
+        self.assertIn("energy.gov", hosts)
+        self.assertIn("ercot.com", hosts)
+        self.assertIn("ans.org", hosts)
+        self.assertIn("businesswire.com", hosts)
+        self.assertIn("constellationenergy.com", hosts)
+        self.assertNotIn("misoenergy.org", hosts)                       # a paused publisher is never searched
+        self.assertFalse([h for h in hosts if EV.tb.blocked_host("https://" + h + "/")])
+        self.assertEqual(len(hosts), len(set(hosts)))
+
+    def test_a_companys_own_host_from_a_saved_run(self):
+        state = {"m2": {"incumbents": {"players": [{"name": "Constellation Energy"}, {"name": "Vistra Corp."}]}},
+                 "sources": {"a": {"url": "https://www.constellationenergy.com/newsroom/x.html"}, "b": {"url": "https://www.ans.org/news/x"},
+                             "c": {"url": "https://investor.vistracorp.com/y"}, "d": {"url": "https://www.somelist.com/constellation"}}}
+        self.assertEqual(EV.company_hosts(state), ["constellationenergy.com", "vistracorp.com"])
+
     def test_a_general_word_is_no_key(self):
         self.assertEqual(EV.party_keys("U.S. Department of Energy; Peak Energy; Texas"), ["peak"])
         self.assertEqual(EV.primary_kind("https://www.energycentral.com/x", "U.S. Department of Energy"), "")
@@ -96,6 +119,17 @@ class Checks(unittest.TestCase):
         self.assertEqual(EV.date_checked("2026", ["in 2026"]), "")                                       # a year alone is no date
         self.assertEqual(EV.page_day("6 October 2026"), "2026-10-06")
         self.assertEqual(EV.page_day("three weeks ago"), "")
+        self.assertEqual(EV.page_day("12 days ago", TODAY), "2026-11")           # an age counted back gives the month, never the day
+        self.assertEqual(EV.date_checked("2026-11-28", ["an agreement"], ["12 days ago"], TODAY), "2026-11")
+
+    def test_the_passage_of_a_fetched_page(self):
+        page = ("Vistra and Meta Announce Agreements\nIRVING, Texas, Jan. 9, 2026\nVistra today announced 20-year power purchase agreements with Meta. "
+                "The agreements cover 2,176 MW of operating generation and 433 MW of uprates. Our team is proud. Vistra serves 5 million customers.")
+        got = EV.passage_from(page, "Vistra and Meta signed 20-year agreements for 2,176 MW and 433 MW of uprates.", "Vistra; Meta")
+        self.assertIn("2,176 MW of operating generation and 433 MW", got)
+        self.assertIn("20-year", got)
+        self.assertNotIn("proud", got)
+        self.assertEqual(EV.passage_from(page, "Vistra and Meta signed for 900 MW.", "Vistra; Meta"), "")
 
     def test_figures(self):
         p = ["a 20-year agreement for 890 MW of uprates at eleven reactors, an investment of more than $4.3 billion; curtailment of 1,460,005 MWh"]
@@ -152,6 +186,52 @@ class Stage(unittest.TestCase):
         self.assertIn("1100", why["2026-10-27"])                          # a figure the passage does not hold
         self.assertIn("no page the run read", why["2026-11-30"])          # a source the run never saw
         self.assertFalse(any("Nobody" in x["what"] for x in store["events"]))
+
+    def test_a_figure_stands_on_the_page_the_run_fetched(self):
+        # the search cited a passage without the figure; the page itself, fetched by the run, holds it
+        r = Stand([("notes [S1]", [("https://www.energy.gov/articles/loan", "Energy Department Announces Loan", "44 days ago", "a conditional commitment to Constellation")])], [])
+        row = dict(ROWS["events"][2])
+        row["sources"] = ["S1"]
+        asked = []
+
+        def get(url, headers, timeout, max_bytes):
+            asked.append((url, headers.get("User-Agent")))
+            if url.endswith("/robots.txt"):
+                return 200, {"content-type": "text/plain"}, b"User-agent: *\nDisallow: /private/\n", False
+            return 200, {"content-type": "text/html; charset=utf-8"}, (
+                b"<html><body><h1>Energy Department Announces Loan</h1><p>October 27, 2026</p><p>The Department announced a conditional commitment of up to "
+                b"$5 billion to Constellation for about 1,100 MW of uprates.</p></body></html>"), False
+        pages = {}
+        EV.ask_json = stand_json([{"events": [row]}, {"leads": []}])
+        store = EV.load_store(None, "n", "US")
+        log = []
+        EV.build(r, "n", "US", store, log.append, today=TODAY, hosts=["energy.gov"],
+                 read=lambda rows: EV.read_pages(r, rows, pages, "events-test", TODAY.isoformat(), log.append, get=get))
+        self.assertEqual([e["date"] for e in store["events"]], ["2026-10-27"])
+        s = store["events"][0]["sources"][0]
+        self.assertEqual(s["read"], "the page, fetched by the run")
+        self.assertIn("1,100 MW", s["passages"][-1])
+        self.assertEqual(asked[0][0], "https://www.energy.gov/robots.txt")          # robots.txt first
+        self.assertTrue(all(ua == EV.pg.UA for _, ua in asked))                      # under the ERW's own name
+        self.assertEqual(r.domains[0], ["energy.gov"])                               # the first search is limited to the hosts given
+        # the same row with no fetch falls: the search's passage does not hold its figures
+        r2 = Stand([("notes [S1]", [("https://www.energy.gov/articles/loan", "Energy Department Announces Loan", "44 days ago", "a conditional commitment to Constellation")])], [])
+        EV.ask_json = stand_json([{"events": [row]}])
+        store2 = EV.load_store(None, "n", "US")
+        EV.build(r2, "n", "US", store2, lambda *_: None, today=TODAY)
+        self.assertEqual(store2["events"], [])
+
+    def test_a_page_robots_refuses_is_not_read(self):
+        r = Stand([("notes [S1]", [("https://www.ans.org/private/x", "t", "", "p")])], [])
+        asked = []
+
+        def get(url, headers, timeout, max_bytes):
+            asked.append(url)
+            return 200, {"content-type": "text/plain"}, b"User-agent: *\nDisallow: /private/\n", False
+        r.research("w", "s", "p", 1)
+        got = EV.read_pages(r, [{"sources": ["S1"], "parties": ""}], {}, "events-test", TODAY.isoformat(), lambda *_: None, get=get)
+        self.assertEqual(got, {})
+        self.assertEqual(asked, ["https://www.ans.org/robots.txt"])
 
     def test_a_lead_is_not_a_fact(self):
         lead_page = ("https://www.ans.org/news/2026-03-13/article-7841/", "DOE launches UPRISE", "March 13, 2026",

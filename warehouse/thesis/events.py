@@ -57,6 +57,7 @@ def _load(name, path):
 
 
 tb = _load("erw_thesis_build", os.path.join(HERE, "build.py"))
+pg = _load("erw_thesis_pages", os.path.join(HERE, "pages.py"))      # the pages a run cites, fetched in code (session 147)
 
 SMALL = "claude-haiku-4-5"
 VERSION = 1
@@ -72,6 +73,16 @@ KINDS = ("agreement with a buyer or a supplier", "loan, guarantee, award or prog
 PRESS_ADDED = {"energy-storage.news", "pv-magazine-usa.com", "pv-magazine.com", "rtoinsider.com", "texastribune.org", "nucnet.org"}
 # grid operators and the reliability body: their own releases, notices and published counts
 OPERATORS = {"ercot.com", "caiso.com", "pjm.com", "misoenergy.org", "nyiso.com", "iso-ne.com", "spp.org", "nerc.com", "westerneim.com"}
+# The agencies, commissions and offices the first search is limited to, beside the operators, the press and the
+# newswires (SEARCH_HOSTS): the search tool takes hosts by name, so the federal bodies and the two states whose grids
+# the ERW may show are named. A company's own host is added for each company an earlier run of the niche read on its
+# own page (company_hosts). The reader's leads are searched on the open web (less the blocked hosts) and are held to
+# the same rule after: only a primary page keeps an event.
+AGENCIES = ("energy.gov", "nrc.gov", "ferc.gov", "sec.gov", "federalregister.gov", "irs.gov", "treasury.gov", "congress.gov", "ustr.gov",
+            "eia.gov", "epa.gov", "whitehouse.gov", "commerce.gov", "doi.gov", "gov.texas.gov", "puc.texas.gov", "tceq.texas.gov",
+            "cpuc.ca.gov", "energy.ca.gov", "gov.ca.gov")
+# a page that sums up other pages is not primary whoever hosts it (nuclear try 3: an event read off a country profile)
+_SUMMARY = re.compile(r"world-nuclear\.org/information-library|wikipedia\.org|/(?:tags?|topics?|category|categories|search)/", re.I)
 _HOST_LABELS = {"www", "www2", "investor", "investors", "ir", "news", "newsroom", "about", "media", "corporate", "press", "blog", "blogs",
                 "com", "org", "net", "co", "io", "us", "inc", "energy", "ai"}
 _GENERIC = {"energy", "power", "corp", "corporation", "company", "holdings", "group", "inc", "llc", "the", "and", "department", "commission",
@@ -101,7 +112,7 @@ def primary_kind(url, parties=""):
     name: constellationenergy.com for Constellation, investor.vistracorp.com for Vistra), "trade or business press"
     (build.ESTABLISHED and PRESS_ADDED). A blocked host (a licensed database, a report mill) is never primary."""
     host = host_of(url)
-    if not host or tb.blocked_host(url):
+    if not host or tb.blocked_host(url) or _SUMMARY.search(url or ""):
         return ""
     if host == "sec.gov" or host.endswith(".sec.gov"):
         return "SEC filing"
@@ -126,10 +137,40 @@ _MONTH_NO.update({m[:3].lower(): i for i, m in enumerate(tb.MONTHS, 1)})
 _MONTH_NO["sept"] = 9
 
 
-def page_day(age):
+def search_hosts(extra=()):
+    """The hosts the first search is limited to: the agencies, the grid operators (never a paused publisher), the
+    established press and the newswires, and the companies' own hosts given."""
+    paused = set(pg.NEVER_HOSTS) | set(pg.paused_hosts() or ())
+    hosts = list(AGENCIES) + sorted(OPERATORS) + sorted(tb.ESTABLISHED | PRESS_ADDED) + list(tb.NEWSWIRES) + list(extra)
+    return [h for h in dict.fromkeys(hosts) if h not in paused and not tb.blocked_host("https://" + h + "/")]
+
+
+def company_hosts(state):
+    """From a saved run of the niche: the hosts of the companies it names, where the run read a company on its own
+    page (a source whose host carries the company's name). For the search's list of hosts only."""
+    names = "; ".join(str(p.get("name") or "") for p in ((state.get("m2") or {}).get("incumbents") or {}).get("players") or [])
+    out = []
+    for s in (state.get("sources") or {}).values():
+        url = s.get("url") or ""
+        host = host_of(url)
+        if not host or host.endswith(".gov") or any(host == h or host.endswith("." + h) for h in list(tb.NEWSWIRES) + sorted(tb.ESTABLISHED | PRESS_ADDED | OPERATORS)):
+            continue
+        if primary_kind(url, names) == "company release":
+            out.append(".".join(host.split(".")[-2:]))
+    return list(dict.fromkeys(out))[:25]
+
+
+def page_day(age, today=None):
     """The day a page carries, as YYYY-MM-DD, from the search's own words ("October 6, 2026", "6 October 2026",
-    "2026-10-06"); "" when it gives none."""
+    "2026-10-06", "12 days ago"); the month alone (YYYY-MM) for an age in weeks; "" when it gives none."""
     t = (age or "").strip()
+    today = today or dt.date.today()
+    m = re.fullmatch(r"(\d+) (hour|day|week)s? ago", t)
+    if m:      # an age counted back from the search's own day is good for the month, not for the day
+        n, unit = int(m.group(1)), m.group(2)
+        return (today - dt.timedelta(days=0 if unit == "hour" else n if unit == "day" else 7 * n)).isoformat()[:7]
+    if t == "yesterday":
+        return (today - dt.timedelta(days=1)).isoformat()[:7]
     m = re.search(r"\b(\d{4})-(\d{2})-(\d{2})\b", t)
     if m:
         return m.group(0)
@@ -142,7 +183,7 @@ def page_day(age):
     return ""
 
 
-def date_checked(date, texts, page_ages=()):
+def date_checked(date, texts, page_ages=(), today=None):
     """A date (YYYY-MM-DD or YYYY-MM) at the precision a cited page writes it: the day when a passage writes that day
     or the page itself carries it, else the month when a passage writes the month and year or the page is of that
     month, else "": a date no page holds is no date."""
@@ -151,7 +192,7 @@ def date_checked(date, texts, page_ages=()):
         return ""
     y, mo, d = m.groups()
     pool = tb._norm(" ".join(t for t in texts if t))
-    days = [page_day(a) for a in page_ages]
+    days = [page_day(a, today) for a in page_ages]
     if d and (any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}-{d}")[:6]) or f"{y}-{mo}-{d}" in days):
         return f"{y}-{mo}-{d}"
     if any(tb._norm(f) in pool for f in tb.date_forms(f"{y}-{mo}")) or any(x.startswith(f"{y}-{mo}") for x in days):
@@ -185,6 +226,52 @@ def figures_missing(what, texts):
     written). A figure is compared as a number: "1,460,005" and "1460005" are one."""
     pool = _numbers(" ".join(t for t in texts if t))
     return sorted(v for v in _numbers(what) if v not in pool)
+
+
+def _sentences(text):
+    out = []
+    for line in (text or "").split("\n"):
+        out += [s.strip()[:600] for s in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'(])", line) if s.strip()]
+    return out
+
+
+def passage_from(text, what, parties="", most=5):
+    """The sentences of a page the run fetched that hold the event: those that carry a figure of the event's sentence
+    (the ones that also name a party first), in the page's order; for a sentence with no figure, those that name a
+    party. "" when the page holds none."""
+    figs = _numbers(what)
+    keys = party_keys(parties)
+    hits = []
+    for n, s in enumerate(_sentences(text)):
+        got = len(figs & _numbers(s))
+        named = any(re.search(rf"\b{re.escape(k)}", s, re.I) for k in keys)
+        if got or (named and not figs):
+            hits.append((-(got + (2 if named else 0)), n, s))
+    chosen = sorted(sorted(hits)[:most], key=lambda h: h[1])
+    return " ".join(s for _, _, s in chosen)
+
+
+def read_pages(r, rows, pages_store, run_id, day, log, count=None, most=40, get=None):
+    """The primary pages the listed events cite, fetched in code (pages.fetch_run, as the owner allowed it on 7 October
+    2026: one plain GET an address under the ERW's own name, robots.txt read first and obeyed, no paused publisher, no
+    licensed database, the ceilings of pages.py). A page held from this day is not asked again. Returns {address: the
+    page's text} for the pages that gave text; a page that refuses holds none, and its event then stands or falls on
+    the passage the search itself cited."""
+    by_id = {s["id"]: s for s in r.sources.values()}
+    want = []
+    for row in rows:
+        for i in row.get("sources") or []:
+            s = by_id.get(i)
+            if s and s["url"] not in want and primary_kind(s["url"], str(row.get("parties") or "")):
+                want.append(s["url"])
+    want = want[:most]
+    if not want:
+        return {}
+    tally = pg.fetch_run(pages_store, want, run_id, day, log=log, count=count, get=get, max_run=most)
+    got = {u: pages_store["pages"][u]["text"] for u in want if pg.holds_good((pages_store.get("pages") or {}).get(u))}
+    log(f"  events, the pages: {len(want)} primary pages cited, {len(got)} gave their text ({tally.get('requested', 0)} requested, {tally.get('held', 0)} held from today, "
+        f"robots.txt refused {tally.get('robots_disallowed', 0)}, unreadable robots.txt {tally.get('robots_unreadable', 0)}, failed {tally.get('failed', 0)}; {tally.get('requests', 0)} requests)")
+    return got
 
 
 def in_span(date, today, days=365):
@@ -257,11 +344,13 @@ def add_event(store, e):
     return True
 
 
-def checked_events(r, rows, today, log, found_by, run_day):
+def checked_events(r, rows, today, log, found_by, run_day, page_texts=None):
     """The listed events that stand: each cites a known source, at least one of them primary; its date is written on a
-    primary page it cites, inside the twelve months; every figure of its sentence is in a passage of those pages.
+    primary page it cites, inside the twelve months; every figure of its sentence is in a passage of those pages: the
+    passage the search cited, or the sentences of the page itself where the run fetched it (page_texts, read_pages).
     Returns (kept, left_out): the kept as stored lines, the left out with the reason, for the log and the store."""
     by_id = {s["id"]: s for s in r.sources.values()}
+    page_texts = page_texts or {}
     kept, out = [], []
     for row in rows:
         what = re.sub(r"\s+", " ", str(row.get("what") or "")).strip()
@@ -282,8 +371,10 @@ def checked_events(r, rows, today, log, found_by, run_day):
         if not prim:
             no("no primary page among " + ", ".join(sorted({host_of(s["url"]) for s in srcs})[:4]))
             continue
-        texts = [t for s, _ in prim for t in (s.get("cited") or []) + [s.get("title") or ""]]
-        got = date_checked(date, texts, [s.get("page_age") or "" for s, _ in prim])
+        own = {s["url"]: passage_from(page_texts.get(s["url"], ""), what, parties) for s, _ in prim}
+        texts = [t for s, _ in prim for t in (s.get("cited") or []) + [s.get("title") or "", own[s["url"]]]]
+        heads = [page_texts[s["url"]][:2500] for s, _ in prim if page_texts.get(s["url"])]      # a page's dateline stands in its first lines
+        got = date_checked(date, texts + heads, [s.get("page_age") or "" for s, _ in prim], today)
         if not got:
             no(f"its date {date!r} is written on no primary page it cites")
             continue
@@ -297,7 +388,9 @@ def checked_events(r, rows, today, log, found_by, run_day):
         kind = row.get("kind") if row.get("kind") in KINDS else "other"
         rank = row.get("rank") if row.get("rank") in (1, 2, 3) else 3
         kept.append({"date": got, "what": what if what.endswith(".") else what + ".", "kind": kind, "rank": rank, "parties": parties,
-                     "sources": [{"url": s["url"], "title": s.get("title") or "", "page_age": s.get("page_age") or "", "passages": list(s.get("cited") or []),
+                     "sources": [{"url": s["url"], "title": s.get("title") or "", "page_age": s.get("page_age") or "",
+                                  "passages": list(s.get("cited") or []) + ([own[s["url"]]] if own[s["url"]] else []),
+                                  "read": "the page, fetched by the run" if page_texts.get(s["url"]) else "the passage the search cited",
                                   "retrieved": s.get("retrieved") or run_day, "primary": k} for s, k in prim],
                      "found_by": found_by, "lead": str(row.get("lead_text") or ""), "day": run_day})
     return kept, out
@@ -365,8 +458,9 @@ LIST_SYSTEM = (
 LIST_TASK = (
     "List every dated event of the niche \"{niche}\" ({geography}) that the notes hold from {since} to {today}. For each: "
     "date, as YYYY-MM-DD when a cited passage or its page gives the day, else YYYY-MM; what, one sentence of at most "
-    "forty words that stands alone: who did what, each party named in full (never \"the company\"), with only the figures "
-    "that stand in the cited passages, copied exactly, and no date in it except, where the notes say what became of the "
+    "forty words that stands alone: who did what, each party named in full (never \"the company\"), with the figures the "
+    "notes give for it, copied exactly as the notes write them (each is checked against the page afterwards, and one "
+    "wrong figure loses the event: when unsure of a figure, leave it out), and no date in it except, where the notes say what became of the "
     "event (withdrawn, lifted, closed, still in force), that outcome and its date in words; kind; parties, the "
     "companies, agencies and plants it names, separated by semicolons; rank, 1 when a principal at a venture fund opens "
     "the report for it (the year's largest agreements and financings in the niche, the order, law or market rule that "
@@ -449,20 +543,25 @@ def lines_of(events):
     return "\n".join(f"- {e['date']} ({e['kind']}): {e['what']}" for e in order)
 
 
-def build(r, niche, geography, store, log, today=None, searches=12, lead_searches=12, most_leads=12, names="", search=True, rounds=1):
+def build(r, niche, geography, store, log, today=None, searches=12, lead_searches=12, most_leads=12, names="", search=True, rounds=1,
+          hosts=None, read=None):
     """The stage: search the year's events (unless search is False: the store's own list stands), list and check them,
-    then a fresh reader's leads, each searched. The store is changed in place; the caller saves it. Returns a summary."""
+    then a fresh reader's leads, each searched. hosts: the first search's hosts (search_hosts); read: a function that
+    fetches the pages the listed rows cite and returns {address: text} (read_pages), or None for no fetch. The store is
+    changed in place; the caller saves it. Returns a summary."""
     today = today or dt.date.today()
     since = today - dt.timedelta(days=365)
     run_day = today.isoformat()
     system = SYSTEM.format(niche=niche, geography=geography or "any, US first")
     summary = {"day": run_day, "new": 0, "left_out": 0, "leads": 0, "leads_found": 0}
+    read = read or (lambda rows: {})
     if search:
         hint = f"\n\nNames an earlier research pass holds, for your searches only (report nothing from this line): {names[:1500]}" if names else ""
         notes = r.research("events: the year's events, kind by kind", system,
-                           EVENTS_SEARCH.format(today=day_words(today), since=day_words(since), names=hint), searches, erw_tools=False, model=SMALL)
+                           EVENTS_SEARCH.format(today=day_words(today), since=day_words(since), names=hint), searches, erw_tools=False, model=SMALL,
+                           domains=hosts)
         rows = list_events(r, niche, geography, notes, today, since, "events: the list")
-        kept, out = checked_events(r, rows, today, log, "search", run_day)
+        kept, out = checked_events(r, rows, today, log, "search", run_day, read(rows))
         new = sum(1 for e in kept if add_event(store, e))
         store["left_out"] += out
         summary["new"] += new
@@ -485,7 +584,7 @@ def build(r, niche, geography, store, log, today=None, searches=12, lead_searche
         notes = r.research("events: the reader's leads, each looked up", system,
                            LEADS_SEARCH.format(today=day_words(today), since=day_words(since), leads=lead_lines), lead_searches, erw_tools=False, model=SMALL)
         rows = list_events(r, niche, geography, notes, today, since, "events: the list from the leads", leads=leads)
-        kept, out = checked_events(r, rows, today, log, "lead", run_day)
+        kept, out = checked_events(r, rows, today, log, "lead", run_day, read(rows))
         new = sum(1 for e in kept if add_event(store, e))
         answered = {e["lead"] for e in kept if e.get("lead")}
         for x in leads:
@@ -516,6 +615,8 @@ def register(r, store, today=None):
             continue
         ids = []
         for s in e["sources"]:
+            if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
+                continue
             sid = None
             for passage in (s.get("passages") or [None]):
                 sid = r.source(s["url"], s.get("title", ""), s.get("page_age", ""), passage)
@@ -562,6 +663,7 @@ def main(argv=None):
     ap.add_argument("--leads", type=int, default=12, help="the most leads a fresh reader may name in a round")
     ap.add_argument("--rounds", type=int, default=1, help="rounds of the fresh reader's completeness check")
     ap.add_argument("--no-search", action="store_true", help="no first search pass: the fresh reader reads the store's own list")
+    ap.add_argument("--no-fetch", action="store_true", help="ask for no page: an event stands on the passage the search cited alone")
     ap.add_argument("--names", metavar="STATE.json", help="a saved run of the niche: the companies it names are told to the search, for its queries only")
     args = ap.parse_args(argv)
     path = store_path(args.store_dir, args.niche, args.geography)
@@ -572,23 +674,37 @@ def main(argv=None):
             f.write(f"{dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} {line}\n")
     os.makedirs(args.store_dir, exist_ok=True)
     store = load_store(path, args.niche, args.geography)
-    names = ""
+    names, own_hosts = "", []
     if args.names:
         st = json.load(open(args.names, encoding="utf-8"))
         names = "; ".join(dict.fromkeys(str(p.get("name") or "") for p in ((st.get("m2") or {}).get("incumbents") or {}).get("players") or [] if p.get("name")))
+        own_hosts = company_hosts(st)
+    hosts = search_hosts(own_hosts)
+    pages_path = path[:-5] + "_pages.json"
+    pages_store = json.load(open(pages_path, encoding="utf-8")) if os.path.exists(pages_path) else {}
+    count = pg.Count(os.path.join(args.store_dir, "fetch_count.json"))
+    now = dt.datetime.now(dt.timezone.utc)
+    run_id = "events-" + now.strftime("%Y%m%dT%H%M%SZ")
     r = tb.Researcher(log, args.max_usd)
     log(f"events stage: niche {args.niche!r}; geography {args.geography or 'any'}; store {os.path.relpath(path, ROOT)} ({len(store['events'])} events held); "
-        f"writer {r.model}, small model {SMALL}; stop at USD {args.max_usd:.2f}")
+        f"writer {r.model}, small model {SMALL}; stop at USD {args.max_usd:.2f}; the first search is limited to {len(hosts)} hosts "
+        f"({len(own_hosts)} of them companies' own: {', '.join(own_hosts) or 'none'})")
     rc, summary = 0, {}
+
+    def read(rows):
+        return {} if args.no_fetch else read_pages(r, rows, pages_store, run_id, dt.date.today().isoformat(), log, count)
     try:
         summary = build(r, args.niche, args.geography, store, log, searches=args.searches, lead_searches=args.lead_searches, most_leads=args.leads,
-                        names=names, search=not args.no_search, rounds=args.rounds)
+                        names=names, search=not args.no_search, rounds=args.rounds, hosts=hosts, read=read)
     except tb.Budget as exc:
         log(f"the stage stopped at its spending limit: {exc}; what was found is kept")
         store["passes"].append({"day": dt.date.today().isoformat(), "stopped": str(exc)[:200], "usd": round(r.cost, 4), "searches": r.searches, "calls": r.calls})
         rc = 4
     finally:
         save_store(path, store)
+        if pages_store:
+            json.dump(pages_store, open(pages_path + ".tmp", "w", encoding="utf-8"), default=str)
+            os.replace(pages_path + ".tmp", pages_path)
     ranks = [int(e.get("rank") or 3) for e in store["events"]]
     line = (f"events stage: {len(store['events'])} events in the store (rank 1: {ranks.count(1)}, rank 2: {ranks.count(2)}, rank 3: {ranks.count(3)}); "
             f"this pass: {summary.get('new', 0)} new, {summary.get('left_out', 0)} left out, {summary.get('leads_found', 0)} of {summary.get('leads', 0)} leads answered; "

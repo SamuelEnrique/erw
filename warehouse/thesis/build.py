@@ -250,15 +250,18 @@ class Researcher:
             s["cited"].append(cited)
         return s["id"]
 
-    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None):
+    def research(self, what, system, prompt, max_searches, erw_tools=True, max_turns=24, model=None, domains=None):
         """One agentic pass: web search and the warehouse's tools, until the model ends its turn. Returns the notes
         (text, with each cited passage marked with its source id). Session 169: `model` runs the pass on another
-        model than the run's; the small model (Haiku 4.5) takes the basic web search tool and no effort setting."""
+        model than the run's; the small model (Haiku 4.5) takes the basic web search tool and no effort setting.
+        Chain 845: `domains` limits the search to those hosts (the events stage's primary pages); the search tool
+        takes a list of allowed hosts or of blocked ones, never both, and no blocked host is ever on an allowed list."""
         import tools as erw_tools_mod
         m = model or self.model
         small = "haiku" in m
+        allowed = [d for d in (domains or []) if not blocked_host("https://" + d + "/")]
         tools = [{"type": "web_search_20250305" if small else "web_search_20260209", "name": "web_search", "max_uses": max_searches,
-                  "blocked_domains": SEARCH_BLOCKED}]
+                  **({"allowed_domains": allowed} if allowed else {"blocked_domains": SEARCH_BLOCKED})}]
         if erw_tools:
             tools = [dict(t) for t in erw_tools_mod.TOOLS] + tools
         msgs = [{"role": "user", "content": prompt}]
